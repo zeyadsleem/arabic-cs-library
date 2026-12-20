@@ -1,0 +1,137 @@
+{
+ "id": "game-programming-patterns/spatial-partition",
+ "book": "game-programming-patterns",
+ "title": "Intent (التقسيم المكاني)",
+ "head_left": "Game Programming Patterns (أنماط برمجة الألعاب)",
+ "head_right": "Chapter 24 (الفصل 24)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/game-programming-patterns/spatial-partition--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "game-programming-patterns-spatial-partition-p01",
+   "kicker": "النية",
+   "kicker_en": "Intent",
+   "title": "الموضع يحدّد البنية",
+   "title_en": "Position decides",
+   "items": [
+    "الكائنات في بنية منظّمة",
+    "بحسب مواضعها",
+    "فالبحث المكاني يصير سريعًا"
+   ],
+   "narration": "نية التقسيم المكاني أن تُحدَّد مواقع الكائنات بكفاءة عبر تخزينها في بنية بيانات منظّمة حسب مواضعها. فالسؤال عن ما هو قريب يصير سؤالًا عن جزء من البنية لا عن كل الكائنات.",
+   "duration": 19.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-spatial-partition-p02",
+   "kicker": "الدافع",
+   "kicker_en": "Motivation",
+   "title": "عالم كبير وكائنات كثيرة",
+   "title_en": "A big world",
+   "items": [
+    "مئات الكائنات",
+    "والسؤال: من قريب من من",
+    "والمسح الكامل مكلف"
+   ],
+   "narration": "الدافع أنّ العالم كبير والكائنات كثيرة، والسؤال «من قريب من من» يتكرّر كل إطار. والمسح الكامل لكل زوج مكلف، فتُنظَّم الكائنات مكانيًّا ليُسأل عن جيرة لا عن الكل.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-spatial-partition-p03",
+   "kicker": "الشكل",
+   "kicker_en": "The shape",
+   "title": "شبكة أو شجرة",
+   "title_en": "Grid or tree",
+   "items": [
+    "تقسيم إلى خلايا",
+    "أو شجرة تقسّم المساحة",
+    "وكل كائن في خلية واحدة"
+   ],
+   "narration": "الشكل تقسيم للمساحة: شبكة خلايا ثابتة، أو شجرة تقسم المساحة بحسب الكثافة. وكل كائن يوضع في خلية واحدة، فيُسأل عن جيرانه بلا مسح للعالم.",
+   "duration": 15.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-spatial-partition-p04",
+   "kicker": "التكيّف",
+   "kicker_en": "Adapting",
+   "title": "حين يتحرّك الكائن",
+   "title_en": "When things move",
+   "items": [
+    "الموضع يتغيّر",
+    "فالكائن يُنقل بين خلايا",
+    "والنقل عمل يُدار"
+   ],
+   "narration": "الكائنات تتحرّك، فالكائن يُنقل بين خلايا عند تغيّر موضعه. والنقل عمل يُدار بعناية، لأنّ تحديث البنية كل إطار لكل كائن قد يكلّف أكثر من المسح الذي تجنّبناه.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-spatial-partition-p05",
+   "kicker": "الأداء",
+   "kicker_en": "Performance",
+   "title": "حجم الخلية قرار",
+   "title_en": "Cell size",
+   "items": [
+    "خلية صغيرة كثيرة الخلايا",
+    "وخلية كبيرة قليلة الفائدة",
+    "والتوازن بحسب الكثافة"
+   ],
+   "narration": "حجم الخلية قرار: خلية صغيرة تعني خلايا كثيرة وإدارة أكثر، وكبيرة تعني فائدة أقل. والتوازن يُختار بحسب كثافة الكائنات في اللعبة، لا بقيمة ثابتة.",
+   "duration": 15.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-spatial-partition-p06",
+   "kicker": "متى يُستعمل",
+   "kicker_en": "When",
+   "title": "حين يتكرّر السؤال المكاني",
+   "title_en": "When space repeats",
+   "items": [
+    "استعلامات جيرة كثيرة",
+    "وكائنات كثيرة",
+    "وإلّا فالمسح أبسط"
+   ],
+   "narration": "يُستعمل حين تتكرّر استعلامات الجيرة على كائنات كثيرة. وإن كانت الكائنات قليلة فالمسح المباشر أبسط وأسرع من إدارة بنية كاملة.",
+   "duration": 14,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "game-programming-patterns-spatial-partition-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "محلية البيانات",
+   "title_en": "Intent",
+   "byline": "محلية البيانات",
+   "url": "/book/game-programming-patterns/data-locality/index/",
+   "note": "أنماط برمجة الألعاب — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · الترجمة العربية · creativecommons.org/licenses/by-nc-nd/4.0 · (CC BY-NC-ND 4.0)",
+   "narration": "في الفصل القادم ننتقل إلى محلية البيانات: لماذا صار ترتيب الذاكرة أهمّ من عدد التعليمات.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

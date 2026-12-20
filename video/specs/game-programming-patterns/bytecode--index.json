@@ -1,0 +1,153 @@
+{
+ "id": "game-programming-patterns/bytecode",
+ "book": "game-programming-patterns",
+ "title": "Intent (شيفرة البايت)",
+ "head_left": "Game Programming Patterns (أنماط برمجة الألعاب)",
+ "head_right": "Chapter 10 (الفصل 10)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/game-programming-patterns/bytecode--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "game-programming-patterns-bytecode-p01",
+   "kicker": "النية",
+   "kicker_en": "Intent",
+   "title": "السلوك بيانات",
+   "title_en": "Behaviour as data",
+   "items": [
+    "السلوك يُرمَّز تعليمات",
+    "لآلة افتراضية",
+    "فيتغيّر بلا إعادة بناء"
+   ],
+   "narration": "نية شيفرة البايت أن يُمنح السلوك مرونة البيانات: يُرمَّز كتعليمات لآلة افتراضية. وبهذا يتغيّر السلوك بتغيير البيانات لا بإعادة بناء البرنامج، وهذا ما تحتاجه لعبة تُصمَّم بالتجربة.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-bytecode-p02",
+   "kicker": "الدافع",
+   "kicker_en": "Motivation",
+   "title": "قواعد تتغيّر كثيرًا",
+   "title_en": "Rules that change",
+   "items": [
+    "أنواع كثيرة من السلوك",
+    "وتغيير متكرّر",
+    "وإعادة البناء مكلفة"
+   ],
+   "narration": "الدافع أنّ اللعبة تحتاج أنواعًا كثيرة من السلوك وتغييرًا متكرّرًا، وإعادة البناء بعد كل تغيير مكلفة. فإذا صار السلوك بيانات صار التغيير تحريرًا لا برمجة.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-bytecode-p03",
+   "kicker": "الآلة الافتراضية",
+   "kicker_en": "The VM",
+   "title": "تعليمات صغيرة",
+   "title_en": "Small instructions",
+   "items": [
+    "مجموعة تعليمات محدودة",
+    "ومكدّس للقيم",
+    "وتنفيذ خطوة خطوة"
+   ],
+   "narration": "الآلة الافتراضية تعمل بمجموعة تعليمات محدودة ومكدّس للقيم، وتنفّذ خطوة خطوة. وهي صغيرة بما يكفي لتُفهم في جلسة، وقوية بما يكفي لتُعبّر عن سلوك لعبة.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-bytecode-p04",
+   "kicker": "الترميز",
+   "kicker_en": "Encoding",
+   "title": "من الفكرة إلى تعليمات",
+   "title_en": "Idea to instructions",
+   "items": [
+    "كل سلوك يُترجم",
+    "إلى تسلسل تعليمات",
+    "يُنفَّذ بالترتيب"
+   ],
+   "narration": "الترميز يحوّل كل سلوك إلى تسلسل تعليمات يُنفَّذ بالترتيب. وبهذا يُكتب السلوك مرّة في البيانات، ويعمل على أي كائن، وهذا ما يجعل النمط عامًّا لا خاصًّا بنوع واحد.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-bytecode-p05",
+   "kicker": "المقايضة",
+   "kicker_en": "The trade",
+   "title": "مرونة مقابل سرعة",
+   "title_en": "Flexible, slower",
+   "items": [
+    "البيانات أبطأ من الشيفرة",
+    "وأسهل في التغيير",
+    "والاختيار بحسب الحاجة"
+   ],
+   "narration": "المقايضة صريحة: البيانات أبطأ من الشيفرة المترجمة، وأسهل في التغيير بكثير. والاختيار بحسب الحاجة، لا بحسب تفضيل، وهذا ما يقوله الفصل بعد أن يعرض الحالتين.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-bytecode-p06",
+   "kicker": "الاستعمال",
+   "kicker_en": "Use",
+   "title": "حيث يكون التغيير هو القاعدة",
+   "title_en": "Where change rules",
+   "items": [
+    "سلوك يُحرَّر كثيرًا",
+    "أو يأتي من خارج البرنامج",
+    "أو يُولَّد آليًّا"
+   ],
+   "narration": "يُستعمل حين يكون التغيير هو القاعدة: سلوك يُحرَّر كثيرًا، أو يأتي من ملفّ، أو يُولَّد آليًّا. أمّا السلوك الثابت فالشيفرة المباشرة أسرع وأبسط، والنمط حينها كلفة بلا مكسب.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-bytecode-p07",
+   "kicker": "الخلاصة",
+   "kicker_en": "Summary",
+   "title": "حدّ بين ما يُبرمج وما يُحرَّر",
+   "title_en": "Program or author",
+   "items": [
+    "السلوك المتغيّر بيانات",
+    "والثابت شيفرة",
+    "فالحدّ قرار تصميم"
+   ],
+   "narration": "خلاصة النمط أنّه يرسم حدًّا بين ما يُبرمج وما يُحرَّر. والحدّ نفسه قرار تصميم يُتّخذ مرّة، ومن يخطئ فيه يدفع الثمن في السرعة أو في مرونة لا تُستعمل.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "game-programming-patterns-bytecode-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "كائن النوع",
+   "title_en": "Intent",
+   "byline": "كائن النوع",
+   "url": "/book/game-programming-patterns/type-object/index/",
+   "note": "أنماط برمجة الألعاب — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · الترجمة العربية · creativecommons.org/licenses/by-nc-nd/4.0 · (CC BY-NC-ND 4.0)",
+   "narration": "في الفصل القادم ننتقل إلى كائن النوع: كيف تُضاف أنواع جديدة بلا أصناف جديدة.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

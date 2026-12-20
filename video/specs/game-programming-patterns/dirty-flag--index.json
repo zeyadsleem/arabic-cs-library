@@ -1,0 +1,137 @@
+{
+ "id": "game-programming-patterns/dirty-flag",
+ "book": "game-programming-patterns",
+ "title": "Intent (علامة الوسخ)",
+ "head_left": "Game Programming Patterns (أنماط برمجة الألعاب)",
+ "head_right": "Chapter 22 (الفصل 22)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/game-programming-patterns/dirty-flag--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "game-programming-patterns-dirty-flag-p01",
+   "kicker": "النية",
+   "kicker_en": "Intent",
+   "title": "أجّل حتى تُطلب النتيجة",
+   "title_en": "Defer until asked",
+   "items": [
+    "العمل مؤجَّل",
+    "وحتى الطلب",
+    "فلا يُحسب مرّتين"
+   ],
+   "narration": "نية علامة الوسخ أن نتجنّب العمل غير الضروري بتأجيله حتى تصبح النتيجة مطلوبة. فالعمل لا يحدث عند التغيير، بل عند أول طلب بعد التغيير.",
+   "duration": 15.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-dirty-flag-p02",
+   "kicker": "الدافع",
+   "kicker_en": "Motivation",
+   "title": "شجرة مشهد كبيرة",
+   "title_en": "A big scene graph",
+   "items": [
+    "بنية ضخمة",
+    "وتغيّرات صغيرة كثيرة",
+    "وإعادة الحساب كلها مكلفة"
+   ],
+   "narration": "الدافع من شجرة المشهد: بنية ضخمة تحتوي كل الكائنات، وتغيّرات صغيرة كثيرة تقع كل إطار. وإعادة حساب كل شيء بعد كل تغيير مكلفة جدًّا، والحلّ أن يُعلَّم ما تغيّر فقط.",
+   "duration": 18.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-dirty-flag-p03",
+   "kicker": "الشكل",
+   "kicker_en": "The shape",
+   "title": "علم على ما تغيّر",
+   "title_en": "A mark",
+   "items": [
+    "علامة تُرفع عند التغيير",
+    "وتُفحص عند الطلب",
+    "وتُنزل بعد الحساب"
+   ],
+   "narration": "الشكل علامة تُرفع عند التغيير، وتُفحص عند الطلب، وتُنزل بعد الحساب. وبهذا يُحسب العمل مرّة واحدة بعد أي عدد من التغييرات، وهذا هو المكسب كلّه.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-dirty-flag-p04",
+   "kicker": "التعشيش",
+   "kicker_en": "Nesting",
+   "title": "علامة في كل مستوى",
+   "title_en": "Per level",
+   "items": [
+    "كل عقدة تعلم عن نفسها",
+    "والأب يعلم عن أبنائه",
+    "فتُقرأ الشجرة بلا مسح كامل"
+   ],
+   "narration": "مع التعشيش تعلم كل عقدة عن نفسها، ويعلم الأب أنّ أحد أبنائه تغيّر. فتُقرأ الشجرة بلا مسح كامل، وهذا ما يجعل النمط مفيدًا في بنية كبيرة لا في كائن واحد.",
+   "duration": 18.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-dirty-flag-p05",
+   "kicker": "الخطر",
+   "kicker_en": "The risk",
+   "title": "من يرفع العلامة",
+   "title_en": "Who raises it",
+   "items": [
+    "نسيان الرفع يعطي نتيجة قديمة",
+    "ونسيان الإنزال يعطي حسابًا دائمًا",
+    "والخطآن صامتان"
+   ],
+   "narration": "الخطر أنّ العلامة تُنسى: نسيان رفعها يعطي نتيجة قديمة، ونسيان إنزالها يعطي حسابًا دائمًا. والخطآن صامتان لا يظهران كخطأ، ولهذا يُغلَّف التغيير بدالّة واحدة ترفع العلامة.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-dirty-flag-p06",
+   "kicker": "متى يُستعمل",
+   "kicker_en": "When",
+   "title": "حين يكون الحساب أغلى من الفحص",
+   "title_en": "When compute is dear",
+   "items": [
+    "الحساب مكلف",
+    "والتغيّرات أقلّ من الطلبات",
+    "وإلّا فالفحص كلفة"
+   ],
+   "narration": "يُستعمل حين يكون الحساب أغلى من فحص العلامة، والتغيّرات أقلّ من الطلبات. وإن كان الحساب رخيصًا صار الفحص كلفة زائدة، والنمط حينها تعقيد بلا مكسب.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "game-programming-patterns-dirty-flag-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مجمّع الكائنات",
+   "title_en": "Intent",
+   "byline": "مجمّع الكائنات",
+   "url": "/book/game-programming-patterns/object-pool/index/",
+   "note": "أنماط برمجة الألعاب — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · الترجمة العربية · creativecommons.org/licenses/by-nc-nd/4.0 · (CC BY-NC-ND 4.0)",
+   "narration": "في الفصل القادم ننتقل إلى مجمّع الكائنات: كيف تُعاد الكائنات بدل أن تُخصَّص وتُحرَّر.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

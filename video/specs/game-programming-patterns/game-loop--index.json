@@ -1,0 +1,137 @@
+{
+ "id": "game-programming-patterns/game-loop",
+ "book": "game-programming-patterns",
+ "title": "Intent (حلقة اللعبة)",
+ "head_left": "Game Programming Patterns (أنماط برمجة الألعاب)",
+ "head_right": "Chapter 14 (الفصل 14)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/game-programming-patterns/game-loop--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "game-programming-patterns-game-loop-p01",
+   "kicker": "النية",
+   "kicker_en": "Intent",
+   "title": "زمن اللعبة وحده",
+   "title_en": "Game time alone",
+   "items": [
+    "تقدّم الزمن منفصل",
+    "عن الإدخال",
+    "وعن سرعة المعالج"
+   ],
+   "narration": "نية حلقة اللعبة أن يُفصل تقدّم زمن اللعبة عن إدخال المستخدم وعن سرعة المعالج. فاللعبة تتقدّم بخطوات معروفة، لا بعدد المرّات التي أسرع فيها الجهاز.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-game-loop-p02",
+   "kicker": "الدافع",
+   "kicker_en": "Motivation",
+   "title": "النمط الذي لا يُستغنى عنه",
+   "title_en": "The one pattern",
+   "items": [
+    "كل لعبة تحتاجه",
+    "بأشكال مختلفة",
+    "ومن دونه لا لعبة"
+   ],
+   "narration": "إن كان في الكتاب نمط واحد لا يُستغنى عنه فهو هذا: كل لعبة تحتاجه بشكل أو بآخر. ومن دونه يصير السلوك مرتبطًا بسرعة الجهاز، فتختلف اللعبة بين حاسوبين.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-game-loop-p03",
+   "kicker": "الحلقة",
+   "kicker_en": "The loop",
+   "title": "ما دامت تعمل",
+   "title_en": "While it runs",
+   "items": [
+    "معالجة إدخال",
+    "تحديث حالة",
+    "ورسم إطار"
+   ],
+   "narration": "الحلقة تفعل ثلاثة أشياء ما دامت اللعبة تعمل: تعالج الإدخال، وتحدّث الحالة، وترسم إطارًا. والتكرار هو ما يجعل اللعبة حيّة، والترتيب هو ما يجعلها صحيحة.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-game-loop-p04",
+   "kicker": "الزمن",
+   "kicker_en": "Time",
+   "title": "خطوة ثابتة أو زمن فعلي",
+   "title_en": "Fixed or measured",
+   "items": [
+    "خطوة ثابتة تُبسّط",
+    "والزمن الفعلي يمنع التباعد",
+    "والاثنان لهما ثمن"
+   ],
+   "narration": "الزمن يُدار بطريقتين: خطوة ثابتة تُبسّط كل شيء، أو زمن فعلي يمنع تباعد اللعبة عن الواقع. والاثنان لهما ثمن، والاختيار بحسب نوع اللعبة لا بحسب تفضيل.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-game-loop-p05",
+   "kicker": "السلاسة",
+   "kicker_en": "Smoothness",
+   "title": "التقاط الأثر",
+   "title_en": "Catching up",
+   "items": [
+    "خطوة ثابتة قد تتخلّف",
+    "فتُكرَّر لعدّة خطوات",
+    "فتُلتقط الفجوة"
+   ],
+   "narration": "الخطوة الثابتة قد تتخلّف عن الزمن الفعلي، فتُكرَّر عدّة مرّات في الإطار لتُلتقط الفجوة. وهذا حلّ يبدو بسيطًا ويحتاج حدًّا أعلى، وإلّا دخلت اللعبة في حلقة لا تنتهي.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-game-loop-p06",
+   "kicker": "الخلاصة",
+   "kicker_en": "Summary",
+   "title": "فصل الزمن عن العتاد",
+   "title_en": "Time from hardware",
+   "items": [
+    "الزمن معرَّف في اللعبة",
+    "والعتاد ينفّذ فقط",
+    "فالسلوك ثابت"
+   ],
+   "narration": "خلاصة النمط أنّه يفصل الزمن عن العتاد: الزمن معرَّف في اللعبة، والعتاد ينفّذ فقط. وبهذا يبقى السلوك ثابتًا بين الأجهزة، وهذا شرط أي لعبة تُنشر على أكثر من جهاز.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "game-programming-patterns-game-loop-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "دالة التحديث",
+   "title_en": "Intent",
+   "byline": "دالة التحديث",
+   "url": "/book/game-programming-patterns/update-method/index/",
+   "note": "أنماط برمجة الألعاب — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · الترجمة العربية · creativecommons.org/licenses/by-nc-nd/4.0 · (CC BY-NC-ND 4.0)",
+   "narration": "في الفصل القادم ننتقل إلى دالة التحديث: كيف يُحدَّث كل كائن خطوة واحدة في كل إطار.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

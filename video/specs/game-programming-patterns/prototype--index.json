@@ -1,0 +1,137 @@
+{
+ "id": "game-programming-patterns/prototype",
+ "book": "game-programming-patterns",
+ "title": "The Prototype Design Pattern (النموذج الأولي)",
+ "head_left": "Game Programming Patterns (أنماط برمجة الألعاب)",
+ "head_right": "Chapter 6 (الفصل 6)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/game-programming-patterns/prototype--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "game-programming-patterns-prototype-p01",
+   "kicker": "المشكلة",
+   "kicker_en": "The problem",
+   "title": "بناء كل كائن من الصفر",
+   "title_en": "From scratch each time",
+   "items": [
+    "الكائن يحتاج إعدادًا طويلًا",
+    "والتكرار في البناء",
+    "والأنواع كثيرة"
+   ],
+   "narration": "المشكلة أنّ بناء كل كائن من الصفر يعني إعدادًا طويلًا يتكرّر، وأنواعًا كثيرة لكل منها بناء خاصّ. والحلّ أن يُبنى واحد ثم يُنسخ، فتصير الكثرة مسألة نسخ لا بناء.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-prototype-p02",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "نموذج يُنسخ",
+   "title_en": "A model to copy",
+   "items": [
+    "كائن نموذجي",
+    "ودالة تُنشئ منه",
+    "فتُضاف أنواع بلا صنف جديد"
+   ],
+   "narration": "فكرة النموذج الأولي أنّ كائنًا نموذجيًّا يُنسخ عند الحاجة، ودالّة إنشاء تعرف كيف تُنسخه. وبهذا يُضاف نوع جديد بلا صنف جديد، وهذا مكسب في لعبة تُضاف فيها أنواع كل أسبوع.",
+   "duration": 18.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-prototype-p03",
+   "kicker": "دوال الإنشاء",
+   "kicker_en": "Spawn functions",
+   "title": "دالّة لكل نموذج",
+   "title_en": "One per model",
+   "items": [
+    "دالّة تُنتج نسخة",
+    "وتُخزَّن في جدول",
+    "فيُطلب النوع باسمه"
+   ],
+   "narration": "الشكل العملي دالّة إنشاء لكل نموذج تُخزَّن في جدول، فيُطلب النوع باسمه. وبهذا لا يعرف الكود الذي يطلب النوع كيف يُبنى، بل يعرف اسمه فقط.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-prototype-p04",
+   "kicker": "القوالب",
+   "kicker_en": "Templates",
+   "title": "بيانات لا كود",
+   "title_en": "Data, not code",
+   "items": [
+    "النموذج بيانات",
+    "والإنشاء قراءة",
+    "فيُعدّل بلا إعادة بناء"
+   ],
+   "narration": "في الصورة الأبعد يصير النموذج بيانات لا كودًا، والإنشاء قراءة لها. وبهذا يمكن تعديل أنواع اللعبة بلا إعادة بناء البرنامج، وهذا ما تحتاجه الألعاب التي تُصمَّم بالتجربة.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-prototype-p05",
+   "kicker": "الأنواع من الطبقة الأولى",
+   "kicker_en": "First-class types",
+   "title": "النوع قيمة",
+   "title_en": "A type as a value",
+   "items": [
+    "النوع يُمرَّر كقيمة",
+    "ويُنسخ ويُعدَّل",
+    "فتصير اللغة نفسها مرنة"
+   ],
+   "narration": "أنواع من الطبقة الأولى تعني أنّ النوع نفسه قيمة تُمرَّر وتُنسخ وتُعدَّل. وبه تصل الفكرة إلى لغات كاملة بُنيت على هذا المبدأ، ويعرض الفصل واحدة منها ليبيّن أنّها ليست نظرية.",
+   "duration": 18.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-prototype-p06",
+   "kicker": "متى يُستعمل",
+   "kicker_en": "When",
+   "title": "حين تتشابه الأنواع",
+   "title_en": "When types resemble",
+   "items": [
+    "أنواع كثيرة متشابهة",
+    "واختلافها في بيانات",
+    "فالنموذج أنسب من صنف"
+   ],
+   "narration": "يُستعمل النمط حين تتشابه الأنواع الكثيرة ويقع اختلافها في بيانات لا في سلوك. وإن اختلف السلوك نفسه فالصنف أنسب، وهذا الحدّ يُقال صراحةً ليمنع الإفراط.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "game-programming-patterns-prototype-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المفرد",
+   "title_en": "The Singleton Pattern",
+   "byline": "المفرد",
+   "url": "/book/game-programming-patterns/singleton/index/",
+   "note": "أنماط برمجة الألعاب — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · الترجمة العربية · creativecommons.org/licenses/by-nc-nd/4.0 · (CC BY-NC-ND 4.0)",
+   "narration": "في الفصل القادم ننتقل إلى المفرد: النمط الذي يعرضه الكتاب ليبيّن كيف لا يُستعمل.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

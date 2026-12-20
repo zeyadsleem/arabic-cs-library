@@ -1,0 +1,89 @@
+{
+ "id": "game-programming-patterns/optimization-patterns",
+ "book": "game-programming-patterns",
+ "title": "The Patterns (أنماط التحسين)",
+ "head_left": "Game Programming Patterns (أنماط برمجة الألعاب)",
+ "head_right": "Chapter 21 (الفصل 21)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/game-programming-patterns/optimization-patterns--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "game-programming-patterns-optimization-patterns-p01",
+   "kicker": "القسم",
+   "kicker_en": "The section",
+   "title": "الألعاب حالة متبقّية",
+   "title_en": "The last case",
+   "items": [
+    "العتاد صار سريعًا",
+    "ومعظم البرمجيات لا تقيس",
+    "والألعاب ما زالت تقيس"
+   ],
+   "narration": "مع تسارع العتاد صار معظم البرمجيات فوق مستوى القلق من الأداء، والألعاب إحدى الحالات القليلة المتبقّية. فاللاعبون يريدون تجارب أغنى، والميزانية لا تكبر بنفس السرعة.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-optimization-patterns-p02",
+   "kicker": "لماذا يهمّ",
+   "kicker_en": "Why it matters",
+   "title": "ستّون إطارًا في الثانية",
+   "title_en": "Sixty a second",
+   "items": [
+    "ميزانية لكل إطار",
+    "تُقسم على كل شيء",
+    "فالتحسين ليس ترفًا"
+   ],
+   "narration": "الميزانية لكل إطار محدودة وتُقسم على كل شيء: فيزياء ورسم وصوت ومنطق. ولهذا كان التحسين في الألعاب جزءًا من التصميم لا عملًا لاحقًا.",
+   "duration": 14.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-optimization-patterns-p03",
+   "kicker": "الخطر",
+   "kicker_en": "The danger",
+   "title": "التحسين قبل القياس",
+   "title_en": "Before measuring",
+   "items": [
+    "الحدس يخطئ",
+    "والقياس يكشف",
+    "فالترتيب: قِس ثم حسّن"
+   ],
+   "narration": "الخطر أنّ التحسين قبل القياس يخطئ: الحدس يشير إلى مكان، والقياس يكشف غيره. والترتيب الصحيح أن يُقاس ثم يُحسَّن ثم يُقاس مرّة أخرى، وإلّا صار التحسين تعقيدًا بلا مكسب.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "game-programming-patterns-optimization-patterns-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "علامة الوسخ",
+   "title_en": "Intent",
+   "byline": "علامة الوسخ",
+   "url": "/book/game-programming-patterns/dirty-flag/index/",
+   "note": "أنماط برمجة الألعاب — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · الترجمة العربية · creativecommons.org/licenses/by-nc-nd/4.0 · (CC BY-NC-ND 4.0)",
+   "narration": "في الفصل القادم ننتقل إلى علامة الوسخ: كيف نتجنّب عملًا لن تُطلب نتيجته.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

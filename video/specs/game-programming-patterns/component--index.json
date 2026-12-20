@@ -1,0 +1,137 @@
+{
+ "id": "game-programming-patterns/component",
+ "book": "game-programming-patterns",
+ "title": "Intent (المكوّن)",
+ "head_left": "Game Programming Patterns (أنماط برمجة الألعاب)",
+ "head_right": "Chapter 17 (الفصل 17)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/game-programming-patterns/component--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "game-programming-patterns-component-p01",
+   "kicker": "النية",
+   "kicker_en": "Intent",
+   "title": "كيان واحد ومجالات كثيرة",
+   "title_en": "One entity, many domains",
+   "items": [
+    "الكيان يضمّ أجزاء",
+    "كل جزء يخصّ مجالًا",
+    "والمجالات لا تعرف بعضها"
+   ],
+   "narration": "نية المكوّن أن يُسمح لكيان واحد بالامتداد عبر مجالات متعدّدة دون ربط تلك المجالات ببعضها. فالكيان يضمّ أجزاء، وكل جزء يخصّ مجالًا، والمجالات لا تعرف بعضها.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-component-p02",
+   "kicker": "الدافع",
+   "kicker_en": "Motivation",
+   "title": "كل شيء يلمس كل شيء",
+   "title_en": "Everything touches",
+   "items": [
+    "الفيزياء والرسم والصوت",
+    "وكلها تحتاج الكيان",
+    "فالوراثة لا تكفي"
+   ],
+   "narration": "الدافع أنّ مجالات اللعبة كلها تحتاج الكيان: الفيزياء والرسم والصوت والإدخال. ولو وُضع الكلّ في صنف واحد صار صنفًا لا يُقرأ، والوراثة وحدها لا تحلّ لأنّ المجالات تتقاطع.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-component-p03",
+   "kicker": "النمط",
+   "kicker_en": "The pattern",
+   "title": "كيان يحمل أجزاء",
+   "title_en": "Entity holds parts",
+   "items": [
+    "الكيان قائمة أجزاء",
+    "وكل جزء يعرف مجاله",
+    "والنظام يمرّ على الأجزاء"
+   ],
+   "narration": "النمط أنّ الكيان قائمة من الأجزاء، وكل جزء يعرف مجاله، والنظام يمرّ على الأجزاء التي تخصّه. وبهذا يُضاف مجال جديد بجزء جديد لا بتعديل الكيان.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-component-p04",
+   "kicker": "الفصل",
+   "kicker_en": "Decoupling",
+   "title": "من يعرف من",
+   "title_en": "Who knows whom",
+   "items": [
+    "الأجزاء لا تعرف بعضها",
+    "والنظام يعرف الأجزاء",
+    "فالتعديل محصور"
+   ],
+   "narration": "الفصل هو المكسب: الأجزاء لا تعرف بعضها، والنظام يعرف الأجزاء التي تخصّه. فالتعديل في مجال لا يمسّ غيره، وهذا ما يجعل المشروع قابلًا للنموّ.",
+   "duration": 15.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-component-p05",
+   "kicker": "الأداء",
+   "kicker_en": "Performance",
+   "title": "ثمن التوزيع",
+   "title_en": "The cost",
+   "items": [
+    "الوصول يمرّ بقائمة",
+    "والذاكرة تتفرّق",
+    "فالقياس يقرّر"
+   ],
+   "narration": "للتوزيع ثمن: الوصول يمرّ بقائمة، والذاكرة تتفرّق فتقلّ محلية البيانات. وفي لعبة ثقيلة يُقاس الفرق، وقد يدفع إلى تجميع الأجزاء المتشابهة في مصفوفة واحدة.",
+   "duration": 15.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-component-p06",
+   "kicker": "متى يُستعمل",
+   "kicker_en": "When",
+   "title": "حين تتقاطع المجالات",
+   "title_en": "When domains overlap",
+   "items": [
+    "مجالات كثيرة على كيان واحد",
+    "وتغيّر متوقّع",
+    "وإلّا فالوراثة أبسط"
+   ],
+   "narration": "يُستعمل حين تتقاطع مجالات كثيرة على الكيان نفسه ويُتوقّع تغيّرها. وإن كان الكيان بسيطًا ومجالًا واحدًا فالوراثة أبسط وأسرع، والنمط حينها تجريد لا حاجة له.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "game-programming-patterns-component-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أنماط فصل الترابط",
+   "title_en": "The Patterns",
+   "byline": "أنماط فصل الترابط",
+   "url": "/book/game-programming-patterns/decoupling-patterns/index/",
+   "note": "أنماط برمجة الألعاب — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · الترجمة العربية · creativecommons.org/licenses/by-nc-nd/4.0 · (CC BY-NC-ND 4.0)",
+   "narration": "في الفصل القادم نبدأ قسم فصل الترابط: أنماط تجعل التغيير أرخص.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

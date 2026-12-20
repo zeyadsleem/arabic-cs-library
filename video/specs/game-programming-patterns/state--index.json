@@ -1,0 +1,137 @@
+{
+ "id": "game-programming-patterns/state",
+ "book": "game-programming-patterns",
+ "title": "We've All Been There (الحالة)",
+ "head_left": "Game Programming Patterns (أنماط برمجة الألعاب)",
+ "head_right": "Chapter 8 (الفصل 8)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/game-programming-patterns/state--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "game-programming-patterns-state-p01",
+   "kicker": "المشكلة",
+   "kicker_en": "The problem",
+   "title": "كائن يتصرّف بحسب حالته",
+   "title_en": "Behaviour by state",
+   "items": [
+    "حالة داخلية تحكم السلوك",
+    "وكل حالة تسمح بشيء",
+    "وتمنع آخر"
+   ],
+   "narration": "المشكلة أنّ كائنًا يتصرّف بحسب حالته: يقفز حين يقف، ويهبط حين يطير، ولا يفعل ما لا تسمح به حالته. والصعوبة في توزيع هذه القواعد بلا أن تصير شروطًا متشابكة.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-state-p02",
+   "kicker": "آلة الحالات",
+   "kicker_en": "Finite state machines",
+   "title": "حالات وانتقالات",
+   "title_en": "States and transitions",
+   "items": [
+    "مجموعة حالات محدودة",
+    "ومدخل يحدّد الانتقال",
+    "فالسلوك يُقرأ من الرسم"
+   ],
+   "narration": "آلة الحالات المنتهية تعطي الحلّ الأوّل: مجموعة حالات محدودة، ومدخل يحدّد الانتقال من حالة إلى أخرى. وبهذا يُقرأ السلوك من رسم لا من شيفرة، وهذا وحده مكسب.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-state-p03",
+   "kicker": "التعدادات",
+   "kicker_en": "Enums",
+   "title": "switch كما يفعل الجميع",
+   "title_en": "The usual switch",
+   "items": [
+    "حالة في متغيّر",
+    "وشرط لكل حالة",
+    "فيشتغل ثم يتضخّم"
+   ],
+   "narration": "التنفيذ الشائع حالة في متغيّر وشرط لكل حالة. وهو يعمل، ثم يتضخّم: كل حالة جديدة تُضاف في عدّة أماكن، ونسيان موضع واحد يعطي خطأً لا يظهر إلّا في اللعب.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-state-p04",
+   "kicker": "النمط",
+   "kicker_en": "The pattern",
+   "title": "صنف لكل حالة",
+   "title_en": "A class per state",
+   "items": [
+    "واجهة واحدة للحالة",
+    "وصنف ينفّذها",
+    "والكائن يفوّض إليه"
+   ],
+   "narration": "نمط الحالة يعطي صنفًا لكل حالة، وواجهة واحدة تنفّذها، والكائن يفوّض إلى حالته. فتصير إضافة حالة صنفًا جديدًا لا تعديلًا في عشرة أماكن، وهذا هو المكسب الحقيقي.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-state-p05",
+   "kicker": "التفويض",
+   "kicker_en": "Delegation",
+   "title": "من يعرف الانتقال",
+   "title_en": "Who decides",
+   "items": [
+    "الحالة تعرف إلى أين تنتقل",
+    "أو الكائن يقرّر",
+    "والقرار يُعلن"
+   ],
+   "narration": "التفويض يفتح سؤالًا: من يعرف الانتقال؟ الحالة نفسها، أو الكائن الذي يحملها. وكل اختيار له ثمن في الترابط، والفصل يقول ذلك صراحةً بدل أن يفرض واحدًا.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-state-p06",
+   "kicker": "متى يُستعمل",
+   "kicker_en": "When",
+   "title": "حين تكثر الحالات",
+   "title_en": "When states multiply",
+   "items": [
+    "حالات كثيرة ومتشابكة",
+    "أو تُضاف كثيرًا",
+    "وإلّا فالتعداد كافٍ"
+   ],
+   "narration": "يُستعمل حين تكثر الحالات وتتشابك أو تُضاف باستمرار. وإن كانت حالتان أو ثلاث فالتعداد والشرط أبسط وأقرأ، والنمط حينها تعقيد لا حلّ.",
+   "duration": 14,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "game-programming-patterns-state-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "صندوق الصنف الفرعي",
+   "title_en": "Intent",
+   "byline": "صندوق الصنف الفرعي",
+   "url": "/book/game-programming-patterns/subclass-sandbox/index/",
+   "note": "أنماط برمجة الألعاب — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · الترجمة العربية · creativecommons.org/licenses/by-nc-nd/4.0 · (CC BY-NC-ND 4.0)",
+   "narration": "في الفصل القادم ننتقل إلى صندوق الصنف الفرعي: كيف يُعطى الصنف الفرعي مجموعة عمليات آمنة يستعملها.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

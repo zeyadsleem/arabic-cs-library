@@ -1,0 +1,137 @@
+{
+ "id": "game-programming-patterns/service-locator",
+ "book": "game-programming-patterns",
+ "title": "Intent (محدّد الخدمات)",
+ "head_left": "Game Programming Patterns (أنماط برمجة الألعاب)",
+ "head_right": "Chapter 19 (الفصل 19)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/game-programming-patterns/service-locator--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "game-programming-patterns-service-locator-p01",
+   "kicker": "النية",
+   "kicker_en": "Intent",
+   "title": "وصول بلا معرفة الصنف",
+   "title_en": "Access without knowing",
+   "items": [
+    "نقطة وصول عامة",
+    "إلى خدمة",
+    "بلا ربط بالصنف المنفّذ"
+   ],
+   "narration": "نية محدّد الخدمات أن يوفّر نقطة وصول عامة إلى خدمة دون ربط المستخدمين بالصنف الملموس الذي ينفّذها. فيطلب المستخدم الخدمة بالاسم لا بالصنف.",
+   "duration": 14.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-service-locator-p02",
+   "kicker": "الدافع",
+   "kicker_en": "Motivation",
+   "title": "خدمات تزور كل مكان",
+   "title_en": "Services everywhere",
+   "items": [
+    "الصوت والتسجيل والحفظ",
+    "تحتاجها كائنات كثيرة",
+    "فتمريرها صريحًا يتضخّم"
+   ],
+   "narration": "الدافع أنّ بعض الأنظمة تنتشر فتزور كل زاوية: الصوت والتسجيل والحفظ. وتمريرها صريحًا إلى كل كائن يتضخّم سريعًا، فيُبحث عن نقطة واحدة تُطلب منها.",
+   "duration": 15.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-service-locator-p03",
+   "kicker": "النمط",
+   "kicker_en": "The pattern",
+   "title": "سجلّ يُسأل بالاسم",
+   "title_en": "Asked by name",
+   "items": [
+    "السجلّ يحمل الخدمات",
+    "والطلب بالاسم",
+    "والمنفّذ مخفيّ"
+   ],
+   "narration": "النمط سجلّ يحمل الخدمات ويُسأل بالاسم، والمنفّذ يبقى مخفيًّا عن الطالب. وبهذا يمكن استبدال التنفيذ بلا تعديل في من يستعمله.",
+   "duration": 14,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-service-locator-p04",
+   "kicker": "العيب",
+   "kicker_en": "The flaw",
+   "title": "متغيّر عامّ بأثر رجعي",
+   "title_en": "Global again",
+   "items": [
+    "الاعتماد يصير خفيًّا",
+    "فلا يُقرأ من التوقيع",
+    "والاختبار يتأثّر"
+   ],
+   "narration": "العيب أنّه متغيّر عامّ بأثر رجعي: الاعتماد على الخدمة لا يظهر في توقيع الدالّة، فلا يُقرأ من الشيفرة، والاختبار يتأثّر بحالة السجلّ. وهذا هو الثمن الذي يدفعه من يختاره.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-service-locator-p05",
+   "kicker": "البديل",
+   "kicker_en": "The alternative",
+   "title": "حقن صريح",
+   "title_en": "Injected",
+   "items": [
+    "الخدمة تُمرَّر",
+    "فيُعرف الاعتماد",
+    "والسجلّ يبقى للحالات الخاصّة"
+   ],
+   "narration": "البديل أن تُمرَّر الخدمة صريحة إلى من يحتاجها، فيُعرف الاعتماد بالقراءة. ويبقى السجلّ مفيدًا في حالات خاصّة كأدوات المحرّر، لا كأساس لكل شيء.",
+   "duration": 14.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-service-locator-p06",
+   "kicker": "متى يُستعمل",
+   "kicker_en": "When",
+   "title": "حين يكون الانتشار هو المشكلة",
+   "title_en": "When spread is the problem",
+   "items": [
+    "خدمة تحتاجها كل الأنظمة",
+    "وتمريرها مكلف",
+    "مع علم بالثمن"
+   ],
+   "narration": "يُستعمل حين يكون الانتشار هو المشكلة فعلًا: خدمة تحتاجها كل الأنظمة وتمريرها مكلف. مع علم بالثمن، لأنّ النمط يشتري سهولة وصول بثمن اعتماد خفيّ.",
+   "duration": 15.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "game-programming-patterns-service-locator-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أنماط التسلسل",
+   "title_en": "The Patterns",
+   "byline": "أنماط التسلسل",
+   "url": "/book/game-programming-patterns/sequencing-patterns/index/",
+   "note": "أنماط برمجة الألعاب — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · الترجمة العربية · creativecommons.org/licenses/by-nc-nd/4.0 · (CC BY-NC-ND 4.0)",
+   "narration": "في الفصل القادم نبدأ قسم أنماط التسلسل: كيف يتقدّم الزمن داخل اللعبة.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

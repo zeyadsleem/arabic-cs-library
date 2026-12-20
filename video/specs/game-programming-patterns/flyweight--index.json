@@ -1,0 +1,121 @@
+{
+ "id": "game-programming-patterns/flyweight",
+ "book": "game-programming-patterns",
+ "title": "Forest for the Trees (الوزن الخفيف)",
+ "head_left": "Game Programming Patterns (أنماط برمجة الألعاب)",
+ "head_right": "Chapter 4 (الفصل 4)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/game-programming-patterns/flyweight--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "game-programming-patterns-flyweight-p01",
+   "kicker": "المشكلة",
+   "kicker_en": "The problem",
+   "title": "ألف نسخة من الشيء نفسه",
+   "title_en": "A thousand copies",
+   "items": [
+    "غابة من أشجار",
+    "كل شجرة تحمل بياناتها",
+    "والذاكرة تنفد"
+   ],
+   "narration": "المشكلة التي يفتحها الفصل: غابة من أشجار كثيرة، كل شجرة تحمل بياناتها كاملة، والذاكرة لا تكفي. والحلّ لا يبدأ بالشيفرة بل بسؤال: أي هذه البيانات يتكرّر فعلًا؟",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-flyweight-p02",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "ما يتكرّر يُشارَك",
+   "title_en": "Share what repeats",
+   "items": [
+    "البيانات المشتركة تُفصل",
+    "وتُشارَك بين النسخ",
+    "وكل نسخة تحمل موضعها"
+   ],
+   "narration": "فكرة الوزن الخفيف أن تُفصل البيانات المشتركة عن البيانات الخاصّة: المشترك يُشارَك بين النسخ، وكل نسخة تحمل ما يخصّها كالموضع. وبهذا تصغر كل نسخة إلى ما لا بدّ منه.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-flyweight-p03",
+   "kicker": "الشكل",
+   "kicker_en": "The shape",
+   "title": "كائن مشترك ومفتاح",
+   "title_en": "A shared object",
+   "items": [
+    "كائن واحد للبيانات المشتركة",
+    "ويُطلب بمفتاح",
+    "فتُعاد النسخة نفسها"
+   ],
+   "narration": "الشكل العملي كائن واحد يحمل البيانات المشتركة، ويُطلب بمفتاح فيُعاد نفسه لكل من يطلبه. وبهذا لا تُبنى نسخة لكل شجرة، بل يُشار إلى الكائن المشترك ويُحفظ الموضع وحده.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-flyweight-p04",
+   "kicker": "الأداء",
+   "kicker_en": "Performance",
+   "title": "الكلفة تنتقل",
+   "title_en": "Cost moves",
+   "items": [
+    "الذاكرة تصغر",
+    "والوصول يمرّ بمؤشّر",
+    "فالكلفة تنتقل لا تزول"
+   ],
+   "narration": "الكلفة لا تزول بل تنتقل: الذاكرة تصغر كثيرًا، والوصول يصير عبر مؤشّر يحتاج خطوة إضافية. ومن ينسى هذا يجد نمطًا يوفّر ذاكرة ويبطئ حلقة اللعبة، وهذا ما يقيسه الفصل.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-flyweight-p05",
+   "kicker": "متى يُستعمل",
+   "kicker_en": "When",
+   "title": "حين يتكرّر الكثير",
+   "title_en": "When much repeats",
+   "items": [
+    "عدد كبير من الكائنات",
+    "والتشابه أكثر من الاختلاف",
+    "وإلّا فالضرر أكبر"
+   ],
+   "narration": "يُستعمل النمط حين يكون العدد كبيرًا والتشابه أكثر من الاختلاف. وإن كان التشابه قليلًا صار الفصل تعقيدًا بلا مكسب، وهذا شرط يُقال صراحةً لا يُترك للتجربة.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "game-programming-patterns-flyweight-p06",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المراقب",
+   "title_en": "Achievement Unlocked",
+   "byline": "المراقب",
+   "url": "/book/game-programming-patterns/observer/index/",
+   "note": "أنماط برمجة الألعاب — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · الترجمة العربية · creativecommons.org/licenses/by-nc-nd/4.0 · (CC BY-NC-ND 4.0)",
+   "narration": "في الفصل القادم ننتقل إلى المراقب: كيف يعرف كائن أنّ شيئًا تغيّر بلا أن يسأل عنه في كل إطار.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

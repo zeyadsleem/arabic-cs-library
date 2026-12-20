@@ -1,0 +1,105 @@
+{
+ "id": "game-programming-patterns/introduction",
+ "book": "game-programming-patterns",
+ "title": "What's in Store (مقدمة)",
+ "head_left": "Game Programming Patterns (أنماط برمجة الألعاب)",
+ "head_right": "Chapter 1 (الفصل 1)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/game-programming-patterns/introduction--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "game-programming-patterns-introduction-p01",
+   "kicker": "من أين جاء الكتاب",
+   "kicker_en": "Where it came from",
+   "title": "غرفة صفّ وحاسبان قديمان",
+   "title_en": "A room and two old machines",
+   "items": [
+    "حاسبان في غرفة مهجورة",
+    "وقرص معطوب يمنع التشغيل",
+    "فكل تجربة كانت تُكتب من جديد"
+   ],
+   "narration": "يبدأ الكتاب بقصّة صغيرة: حاسبان قديمان في غرفة صفّ مهجورة، وقرص معطوب يمنع تشغيل أي شيفرة محفوظة. فكان كل ما يُكتب يُكتب من جديد، وهذا ما جعل الكاتب يفكّر في الشيفرة التي تُكتب مرّة وتُستعمل كثيرًا.",
+   "duration": 22.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-introduction-p02",
+   "kicker": "ما يقدّمه",
+   "kicker_en": "What it offers",
+   "title": "أنماط لا وصفات",
+   "title_en": "Patterns, not recipes",
+   "items": [
+    "حلول لأشكال تتكرّر",
+    "تُقرأ كأفكار",
+    "لا كقوالب تُنسخ"
+   ],
+   "narration": "الكتاب يقدّم أنماطًا: حلول لأشكال تتكرّر في برمجة الألعاب، تُقرأ كأفكار لا كقوالب تُنسخ. وهذا الفرق مهمّ، لأنّ النمط الذي يُنسخ بلا فهم يصير تعقيدًا لا حلًّا.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-introduction-p03",
+   "kicker": "العلاقة بأنماط التصميم",
+   "kicker_en": "Relation to GoF",
+   "title": "خمسة وعشرون نمطًا وأخواتها",
+   "title_en": "Kin to the classics",
+   "items": [
+    "أنماط التصميم الكلاسيكية أساس",
+    "والكتاب يبني عليها",
+    "ويخالفها حين تلزم المخالفة"
+   ],
+   "narration": "العلاقة بأنماط التصميم الكلاسيكية واضحة: الكتاب يبني عليها ويسمّيها، ويخالفها حين تلزم المخالفة. ولهذا يبدأ كل نمط من هنا من فكرة معروفة ثم يقول ما يختلف في الألعاب.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-introduction-p04",
+   "kicker": "كيف يُقرأ",
+   "kicker_en": "How to read it",
+   "title": "نمط واحد في وقت",
+   "title_en": "One at a time",
+   "items": [
+    "كل فصل مستقلّ",
+    "ويُقرأ عند الحاجة",
+    "لا من الغلاف إلى الغلاف"
+   ],
+   "narration": "الكتاب يُقرأ نمطًا واحدًا في وقت: كل فصل مستقلّ، ويُرجع إليه عند الحاجة لا من الغلاف إلى الغلاف. وهذا يناسب موضوعه، لأنّ الأنماط تُستعمل واحدة واحدة لا كمنظومة تُحفظ.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "game-programming-patterns-introduction-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أنماط التصميم من جديد",
+   "title_en": "The Patterns",
+   "byline": "أنماط التصميم من جديد",
+   "url": "/book/game-programming-patterns/design-patterns-revisited/index/",
+   "note": "أنماط برمجة الألعاب — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · الترجمة العربية · creativecommons.org/licenses/by-nc-nd/4.0 · (CC BY-NC-ND 4.0)",
+   "narration": "في الفصل القادم نبدأ بالقسم الأول: أنماط التصميم من جديد، وما تغيّر في عشرين سنة.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

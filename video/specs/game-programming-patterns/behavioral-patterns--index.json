@@ -1,0 +1,89 @@
+{
+ "id": "game-programming-patterns/behavioral-patterns",
+ "book": "game-programming-patterns",
+ "title": "The Patterns (الأنماط السلوكية)",
+ "head_left": "Game Programming Patterns (أنماط برمجة الألعاب)",
+ "head_right": "Chapter 12 (الفصل 12)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/game-programming-patterns/behavioral-patterns--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "game-programming-patterns-behavioral-patterns-p01",
+   "kicker": "القسم",
+   "kicker_en": "The section",
+   "title": "بعد بناء المسرح",
+   "title_en": "After the stage",
+   "items": [
+    "الممثلون في مكانهم",
+    "والديكور جاهز",
+    "فما بقي هو السلوك"
+   ],
+   "narration": "بعد أن يُبنى المسرح ويُزيَّن بالممثلين والديكور لا يبقى إلّا أن يبدأ المشهد. والسلوك هو الكتاب المسرحي الذي يبيّن لكل كيان ما يفعله، وهذا موضوع القسم.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-behavioral-patterns-p02",
+   "kicker": "ما فيه",
+   "kicker_en": "What is in it",
+   "title": "أنماط توزيع السلوك",
+   "title_en": "Spreading behaviour",
+   "items": [
+    "صندوق الصنف الفرعي",
+    "وشيفرة البايت وكائن النوع",
+    "وأنماط أخرى في القسم"
+   ],
+   "narration": "القسم يضمّ أنماطًا توزّع السلوك: صندوق الصنف الفرعي، وشيفرة البايت، وكائن النوع. وكلها تجيب عن سؤال واحد: أين يُكتب السلوك، ومن يملكه.",
+   "duration": 14,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-behavioral-patterns-p03",
+   "kicker": "لماذا القسم",
+   "kicker_en": "Why a section",
+   "title": "السلوك أكبر مشكلة",
+   "title_en": "Behaviour is the problem",
+   "items": [
+    "كل شيفرة سلوك",
+    "والسؤال: كيف تُنظَّم",
+    "فتُقرأ وتُعدّل"
+   ],
+   "narration": "كل شيفرة سلوك، والسؤال ليس هل يُكتب سلوك بل كيف يُنظَّم ليُقرأ ويُعدَّل. ولهذا يجمع القسم أنماطًا تبدو مختلفة ويجمعها سؤال التنظيم.",
+   "duration": 14,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "game-programming-patterns-behavioral-patterns-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المخزن المزدوج",
+   "title_en": "Intent",
+   "byline": "المخزن المزدوج",
+   "url": "/book/game-programming-patterns/double-buffer/index/",
+   "note": "أنماط برمجة الألعاب — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · الترجمة العربية · creativecommons.org/licenses/by-nc-nd/4.0 · (CC BY-NC-ND 4.0)",
+   "narration": "في الفصل القادم ننتقل إلى المخزن المزدوج: كيف يُعرض شيء بينما يُحسب آخر.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

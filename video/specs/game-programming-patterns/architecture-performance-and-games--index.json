@@ -1,0 +1,105 @@
+{
+ "id": "game-programming-patterns/architecture-performance-and-games",
+ "book": "game-programming-patterns",
+ "title": "What is Software Architecture? (المعمارية والأداء والألعاب)",
+ "head_left": "Game Programming Patterns (أنماط برمجة الألعاب)",
+ "head_right": "Chapter 26 (الفصل 26)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/game-programming-patterns/architecture-performance-and-games--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "game-programming-patterns-architecture-performance-and-games-p01",
+   "kicker": "قبل الأنماط",
+   "kicker_en": "Before the patterns",
+   "title": "ما معنى المعمارية",
+   "title_en": "What architecture means",
+   "items": [
+    "قرارات يصعب تغييرها",
+    "وتحدّد ما يأتي بعدها",
+    "لا رسم صناديق"
+   ],
+   "narration": "قبل الغوص في كومة الأنماط يضع الفصل سياقًا: المعمارية هي القرارات التي يصعب تغييرها وتحدّد ما يأتي بعدها. وهي ليست رسم صناديق على سبورة، بل قرارات تُدفع كلفتها لاحقًا.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-architecture-performance-and-games-p02",
+   "kicker": "الأداء",
+   "kicker_en": "Performance",
+   "title": "قرار يقيّد التصميم",
+   "title_en": "A constraint",
+   "items": [
+    "الأداء يحدّ الخيارات",
+    "ويُقاس لا يُخمَّن",
+    "فالتصميم يبدأ به"
+   ],
+   "narration": "الأداء في الألعاب قرار معماري لا تحسينًا لاحقًا، لأنّه يحدّ الخيارات من البداية. ويُقاس لا يُخمَّن، ومن يتركه للنهاية يجد نفسه أمام إعادة كتابة لا تحسين.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-architecture-performance-and-games-p03",
+   "kicker": "التبسيط",
+   "kicker_en": "Simplicity",
+   "title": "كل طبقة ثمن",
+   "title_en": "Every layer costs",
+   "items": [
+    "كل تجريد يضيف كلفة",
+    "وكل كلفة تُدفع في كل إطار",
+    "فالبساطة قرار أداء"
+   ],
+   "narration": "كل تجريد يضيف كلفة، وكل كلفة تُدفع في كل إطار. ولهذا صار التبسيط في الألعاب قرار أداء لا ذوقًا، ومن يضيف طبقة يجب أن يعرف ما يشتريه بها.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-architecture-performance-and-games-p04",
+   "kicker": "الخلاصة",
+   "kicker_en": "The summary",
+   "title": "أدوات لا قواعد",
+   "title_en": "Tools, not rules",
+   "items": [
+    "الأنماط أدوات",
+    "تُختار بحسب الحاجة",
+    "ولا تُطبَّق بلا سبب"
+   ],
+   "narration": "خلاصة الفصل أنّ الأنماط أدوات تُختار بحسب الحاجة، لا قواعد تُطبَّق بلا سبب. ومن يعرف كلفة كل أداة يستعملها حين تنفع ويتركها حين لا تنفع، وهذا هو الفرق بين مبرمج وناسخ.",
+   "duration": 19.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "game-programming-patterns-architecture-performance-and-games-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أتممت الكتاب",
+   "title_en": "You finished the book",
+   "byline": "المعمارية والأداء والألعاب",
+   "url": "/book/game-programming-patterns/",
+   "note": "أنماط برمجة الألعاب — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · الترجمة العربية · creativecommons.org/licenses/by-nc-nd/4.0 · (CC BY-NC-ND 4.0)",
+   "narration": "بهذا ينتهي الكتاب: ستّة وعشرون فصلًا في أنماط برمجة الألعاب، من حلقة اللعبة إلى محلية البيانات.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

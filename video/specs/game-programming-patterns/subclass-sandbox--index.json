@@ -1,0 +1,121 @@
+{
+ "id": "game-programming-patterns/subclass-sandbox",
+ "book": "game-programming-patterns",
+ "title": "Intent (صندوق الصنف الفرعي)",
+ "head_left": "Game Programming Patterns (أنماط برمجة الألعاب)",
+ "head_right": "Chapter 9 (الفصل 9)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/game-programming-patterns/subclass-sandbox--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "game-programming-patterns-subclass-sandbox-p01",
+   "kicker": "النية",
+   "kicker_en": "Intent",
+   "title": "سلوك في صنف فرعي",
+   "title_en": "Behaviour in a subclass",
+   "items": [
+    "الصنف الأساس يوفّر عمليات",
+    "والصنف الفرعي يبني بها",
+    "فلا يلمس ما لا ينبغي"
+   ],
+   "narration": "نية النمط أن يُعرَّف السلوك في صنف فرعي باستعمال مجموعة عمليات يوفّرها صنفه الأساس. وبهذا يبني الفرع سلوكه بلا أن يلمس أجزاء لا ينبغي أن يعرفها.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-subclass-sandbox-p02",
+   "kicker": "الدافع",
+   "kicker_en": "Motivation",
+   "title": "أبطال خارقون",
+   "title_en": "Superheroes",
+   "items": [
+    "ألعاب الأبطال الخارقين",
+    "وأصناف كثيرة متشابهة",
+    "فتُجمع العمليات في الأساس"
+   ],
+   "narration": "الدافع من مثال الأبطال الخارقين: أصناف كثيرة متشابهة في احتياجاتها. فبدل تكرار النداءات في كل صنف تُجمع العمليات في الأساس، ويصير الفرع قصيرًا ومقروءًا.",
+   "duration": 15.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-subclass-sandbox-p03",
+   "kicker": "النمط",
+   "kicker_en": "The pattern",
+   "title": "مجموعة عمليات محميّة",
+   "title_en": "Protected operations",
+   "items": [
+    "الأساس يعلن العمليات",
+    "والفرع يستدعيها",
+    "فالتفاصيل مخفيّة"
+   ],
+   "narration": "النمط مجموعة عمليات محميّة في الصنف الأساس يستدعيها الفرع. وبهذا تبقى التفاصيل مخفيّة، ولا يعتمد الفرع على بنية داخلية قد تتغيّر.",
+   "duration": 14,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-subclass-sandbox-p04",
+   "kicker": "في بالك",
+   "kicker_en": "Keep in mind",
+   "title": "ليس صندوقًا مغلقًا",
+   "title_en": "Not a cage",
+   "items": [
+    "الأساس يجب أن يبقى مستقرًّا",
+    "وإلّا انكسر كل فرع",
+    "فالعمليات تُصمَّم بعناية"
+   ],
+   "narration": "من الاحتياطات أنّ الأساس يجب أن يبقى مستقرًّا: كل تغيير فيه ينكسر عنده كل فرع. ولهذا تُصمَّم العمليات بعناية، ويُقال صراحةً إنّ هذا النمط يزيد الترابط لا يقلّله.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-subclass-sandbox-p05",
+   "kicker": "متى يُستعمل",
+   "kicker_en": "When",
+   "title": "حين تتشابه الأصناف",
+   "title_en": "When subclasses rhyme",
+   "items": [
+    "أصناف فرعية كثيرة",
+    "تكرّر النداءات نفسها",
+    "فالتجميع يقلّل التكرار"
+   ],
+   "narration": "يُستعمل حين تتشابه الأصناف الفرعية وتكرّر النداءات نفسها. والتجميع يقلّل التكرار، لكنّه يزيد الاعتماد على الأساس، وهذا مقايضة تُقال ولا تُخفى.",
+   "duration": 14,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "game-programming-patterns-subclass-sandbox-p06",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "شيفرة البايت",
+   "title_en": "Intent",
+   "byline": "شيفرة البايت",
+   "url": "/book/game-programming-patterns/bytecode/index/",
+   "note": "أنماط برمجة الألعاب — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · الترجمة العربية · creativecommons.org/licenses/by-nc-nd/4.0 · (CC BY-NC-ND 4.0)",
+   "narration": "في الفصل القادم ننتقل إلى شيفرة البايت: كيف يُعطى السلوك مرونة البيانات عبر تعليمات لآلة افتراضية.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

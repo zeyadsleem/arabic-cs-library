@@ -1,0 +1,137 @@
+{
+ "id": "game-programming-patterns/double-buffer",
+ "book": "game-programming-patterns",
+ "title": "Intent (المخزن المزدوج)",
+ "head_left": "Game Programming Patterns (أنماط برمجة الألعاب)",
+ "head_right": "Chapter 13 (الفصل 13)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/game-programming-patterns/double-buffer--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "game-programming-patterns-double-buffer-p01",
+   "kicker": "النية",
+   "kicker_en": "Intent",
+   "title": "اعرض واحدة واحسب أخرى",
+   "title_en": "Show one, draw another",
+   "items": [
+    "مخزنان",
+    "العرض من أحدهما",
+    "والحساب في الآخر"
+   ],
+   "narration": "نية المخزن المزدوج أن يُعرض شيء بينما يُحسب آخر: مخزنان، العرض يقرأ من أحدهما والحساب يكتب في الآخر. وبهذا لا يرى المستخدم نصف صورة، ولا ينتظر انتهاء الحساب.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-double-buffer-p02",
+   "kicker": "الدافع",
+   "kicker_en": "Motivation",
+   "title": "الحاسوب تسلسلي",
+   "title_en": "Sequential machine",
+   "items": [
+    "العمل يحدث خطوة خطوة",
+    "والعرض يحتاج صورة كاملة",
+    "فالتبديل يحلّ التعارض"
+   ],
+   "narration": "الدافع أنّ الحاسوب تسلسلي: العمل يحدث خطوة خطوة، والعرض يحتاج صورة كاملة. فلو رُسم على المخزن المعروض لرأى المستخدم الرسم وهو يكتمل، والتبديل يحلّ هذا التعارض.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-double-buffer-p03",
+   "kicker": "الشكل",
+   "kicker_en": "The shape",
+   "title": "تبديل لا نسخ",
+   "title_en": "Swap, do not copy",
+   "items": [
+    "المخزنان يتبادلان الدور",
+    "بالتبديل لا بالنسخ",
+    "فالكلفة صغيرة"
+   ],
+   "narration": "الشكل أنّ المخزنين يتبادلان الدور بتبديل المؤشّرين لا بنسخ المحتوى. والكلفة صغيرة جدًّا، وهذا ما يجعل النمط عمليًّا في كل إطار.",
+   "duration": 14,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-double-buffer-p04",
+   "kicker": "المشكلة",
+   "kicker_en": "The problem",
+   "title": "من يملك التبديل",
+   "title_en": "Who swaps",
+   "items": [
+    "التبديل قرار",
+    "وفي مكان واحد",
+    "وإلّا اختلطت الأدوار"
+   ],
+   "narration": "التبديل قرار يجب أن يقع في مكان واحد، وإلّا اختلطت الأدوار ورُسم على المخزن المعروض. ولهذا يُغلَّف المخزنان في كائن واحد يعرف أيّهما معروض.",
+   "duration": 15.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-double-buffer-p05",
+   "kicker": "التكيّف",
+   "kicker_en": "Adapting",
+   "title": "مخزنان أو أكثر",
+   "title_en": "Two or more",
+   "items": [
+    "التبديل بين اثنين",
+    "أو دوران بين عدّة",
+    "بحسب ما يُعرض"
+   ],
+   "narration": "يمكن التبديل بين مخزنين، أو الدوران بين عدّة مخازن بحسب ما يُعرض. والاختيار بحسب الجهاز، لأنّ بعضها يعطي أكثر من مخزن جاهز، وهذا ما يستغلّه النمط.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-double-buffer-p06",
+   "kicker": "متى يُستعمل",
+   "kicker_en": "When",
+   "title": "حين يُرى الرسم وهو يكتمل",
+   "title_en": "When drawing shows",
+   "items": [
+    "عرض متزامن مع الحساب",
+    "أو قراءة أثناء الكتابة",
+    "فالتبديل يمنع الاثنين"
+   ],
+   "narration": "يُستعمل حين يُرى الرسم وهو يكتمل، أو حين تُقرأ بيانات وتُكتب في الوقت نفسه. والتبديل يمنع الحالتين بكلفة صغيرة، وهذا ما يجعله من أرخص الأنماط في الكتاب.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "game-programming-patterns-double-buffer-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "حلقة اللعبة",
+   "title_en": "Intent",
+   "byline": "حلقة اللعبة",
+   "url": "/book/game-programming-patterns/game-loop/index/",
+   "note": "أنماط برمجة الألعاب — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · الترجمة العربية · creativecommons.org/licenses/by-nc-nd/4.0 · (CC BY-NC-ND 4.0)",
+   "narration": "في الفصل القادم ننتقل إلى حلقة اللعبة: النمط الذي لا يستغني عنه الكتاب.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

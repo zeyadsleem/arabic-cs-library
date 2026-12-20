@@ -1,0 +1,137 @@
+{
+ "id": "game-programming-patterns/update-method",
+ "book": "game-programming-patterns",
+ "title": "Intent (دالة التحديث)",
+ "head_left": "Game Programming Patterns (أنماط برمجة الألعاب)",
+ "head_right": "Chapter 15 (الفصل 15)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/game-programming-patterns/update-method--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "game-programming-patterns-update-method-p01",
+   "kicker": "النية",
+   "kicker_en": "Intent",
+   "title": "خطوة واحدة لكل كائن",
+   "title_en": "One step each",
+   "items": [
+    "كل كائن يعالج إطاره",
+    "بدل أن يدير الجميعَ مديرٌ واحد",
+    "فتُوزَّع المعرفة"
+   ],
+   "narration": "نية دالة التحديث أن تحاكي مجموعة من الكائنات المستقلّة بإخبار كل واحد أن يعالج خطوة من سلوكه في كل إطار. فتصير المعرفة عند الكائن لا عند مدير يعرف كل شيء عن الجميع.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-update-method-p02",
+   "kicker": "الدافع",
+   "kicker_en": "Motivation",
+   "title": "مدير يعرف كل شيء",
+   "title_en": "A manager knows all",
+   "items": [
+    "كائنات كثيرة",
+    "وسلوكها في مكان واحد",
+    "فالملف يصير ضخمًا"
+   ],
+   "narration": "الدافع أنّ كائنات كثيرة تُدار من مكان واحد يعرف سلوكها كلّه، فيصير الملف ضخمًا وكل تعديل يلمس الجميع. وتوزيع الخطوة على الكائنات يقلّل ما يعرفه أي مكان عن غيره.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-update-method-p03",
+   "kicker": "الشكل",
+   "kicker_en": "The shape",
+   "title": "واجهة صغيرة",
+   "title_en": "A small interface",
+   "items": [
+    "دالة تحديث واحدة",
+    "تُستدعى في كل إطار",
+    "وكل كائن يعرف ما يفعله"
+   ],
+   "narration": "الشكل واجهة صغيرة فيها دالة تحديث واحدة تُستدعى في كل إطار. وكل كائن يعرف ما يفعله، والحلقة لا تعرف إلّا أنّ هناك قائمة كائنات لها هذه الدالة.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-update-method-p04",
+   "kicker": "الترتيب",
+   "kicker_en": "Order",
+   "title": "من يُحدَّث أولًا",
+   "title_en": "Who goes first",
+   "items": [
+    "الترتيب يؤثّر",
+    "فبعض الكائنات تعتمد على غيرها",
+    "والقرار يُعلن"
+   ],
+   "narration": "الترتيب يؤثّر: بعض الكائنات تعتمد على نتيجة غيرها في الإطار نفسه. والقرار يُعلن صراحةً، لأنّ ترتيبًا عشوائيًّا يعطي سلوكًا يختلف من تشغيل إلى آخر.",
+   "duration": 15.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-update-method-p05",
+   "kicker": "الأداء",
+   "kicker_en": "Performance",
+   "title": "كل استدعاء ثمنه",
+   "title_en": "Every call costs",
+   "items": [
+    "دوال افتراضية",
+    "وذاكرة مؤقّتة",
+    "والقياس يقرّر"
+   ],
+   "narration": "لكل استدعاء ثمنه: الدوال الافتراضية لا تُضمَّن، والقائمة تُقرأ في كل إطار. وفي لعبة ثقيلة يُقاس الفرق، وقد يدفع إلى تجميع الكائنات المتشابهة معًا، وهذا ما يعرضه الفصل.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-update-method-p06",
+   "kicker": "متى يُستعمل",
+   "kicker_en": "When",
+   "title": "حين يستقلّ السلوك",
+   "title_en": "When behaviour is independent",
+   "items": [
+    "كائنات مستقلّة",
+    "وسلوك يخصّ كل واحد",
+    "فالتوزيع أنسب"
+   ],
+   "narration": "يُستعمل حين يستقلّ سلوك كل كائن ويخصّه وحده. وإن كان السلوك مشتركًا ومتشابكًا فالمدير المركزي أبسط، والنمط حينها يوزّع ما لا يُوزَّع.",
+   "duration": 14,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "game-programming-patterns-update-method-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "طابور الأحداث",
+   "title_en": "Intent",
+   "byline": "طابور الأحداث",
+   "url": "/book/game-programming-patterns/event-queue/index/",
+   "note": "أنماط برمجة الألعاب — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · الترجمة العربية · creativecommons.org/licenses/by-nc-nd/4.0 · (CC BY-NC-ND 4.0)",
+   "narration": "في الفصل القادم ننتقل إلى طابور الأحداث: كيف تُفصل لحظة إرسال الحدث عن لحظة معالجته.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

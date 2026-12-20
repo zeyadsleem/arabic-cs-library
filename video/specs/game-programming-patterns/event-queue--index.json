@@ -1,0 +1,137 @@
+{
+ "id": "game-programming-patterns/event-queue",
+ "book": "game-programming-patterns",
+ "title": "Intent (طابور الأحداث)",
+ "head_left": "Game Programming Patterns (أنماط برمجة الألعاب)",
+ "head_right": "Chapter 16 (الفصل 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/game-programming-patterns/event-queue--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "game-programming-patterns-event-queue-p01",
+   "kicker": "النية",
+   "kicker_en": "Intent",
+   "title": "أرسل الآن وعالج لاحقًا",
+   "title_en": "Send now, handle later",
+   "items": [
+    "الإرسال لحظة",
+    "والمعالجة لحظة أخرى",
+    "فالاثنان منفصلان"
+   ],
+   "narration": "نية طابور الأحداث أن تُفصل لحظة إرسال رسالة أو حدث عن لحظة معالجته. وبهذا يستطيع المرسل أن يُكمل عمله بلا انتظار، ويُعالَج الحدث في وقت يناسب المستقبل.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-event-queue-p02",
+   "kicker": "الدافع",
+   "kicker_en": "Motivation",
+   "title": "ماذا يحدث عند الإرسال",
+   "title_en": "What sending does",
+   "items": [
+    "الإرسال المباشر ينفّذ فورًا",
+    "فيتوقّف المرسل",
+    "والطابور يفصل"
+   ],
+   "narration": "الدافع أنّ الإرسال المباشر ينفّذ المعالجة فورًا، فيتوقّف المرسل حتى تنتهي. والطابور يفصل الاثنين، فيبقى المرسل سريعًا ويُعالَج ما أرسله بالترتيب.",
+   "duration": 14,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-event-queue-p03",
+   "kicker": "الشكل",
+   "kicker_en": "The shape",
+   "title": "قائمة تُملأ وتُفرَّغ",
+   "title_en": "A list filled and drained",
+   "items": [
+    "الأحداث تُضاف",
+    "وتُعالَج في وقت محدّد",
+    "والترتيب محفوظ"
+   ],
+   "narration": "الشكل حلقة من دورين: الأحداث تُضاف إلى قائمة في أي وقت، وتُعالَج في وقت محدّد في الإطار. والترتيب محفوظ، فتُعالَج الأحداث كما وقعت لا كما اتّفق.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-event-queue-p04",
+   "kicker": "الحلقة",
+   "kicker_en": "The loop",
+   "title": "من يقرّر متى",
+   "title_en": "Who decides when",
+   "items": [
+    "الحلقة تفرّغ الطابور",
+    "أو تحدّد عددًا",
+    "فالتحكّم مركزي"
+   ],
+   "narration": "الحلقة تفرّغ الطابور كلّه أو تحدّد عددًا في الإطار. والتحكّم مركزي، وبهذا لا يستطيع حدث أن يُغرق الإطار، وهذا ما يمنع تجمّد اللعبة عند حدث ثقيل.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-event-queue-p05",
+   "kicker": "الترابط",
+   "kicker_en": "Coupling",
+   "title": "المرسل لا يعرف المستقبل",
+   "title_en": "Sender knows nobody",
+   "items": [
+    "المرسل يكتب حدثًا",
+    "ولا يعرف من يعالجه",
+    "فالأنظمة تُضاف بلا تعديل"
+   ],
+   "narration": "المكسب الحقيقي أنّ المرسل لا يعرف من يعالج: يكتب حدثًا وينتهي. وبهذا تُضاف أنظمة جديدة تسمع الأحداث بلا تعديل في المرسل، وهذا فصل ترابط لا تحسين سرعة.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-event-queue-p06",
+   "kicker": "متى يُستعمل",
+   "kicker_en": "When",
+   "title": "حين يتأخّر ما لا يصحّ تأجيله",
+   "title_en": "When now is wrong",
+   "items": [
+    "معالجة تحتاج وقتًا",
+    "أو ترتيبًا",
+    "أو مستقبلًا لم يوجد بعد"
+   ],
+   "narration": "يُستعمل حين لا يصحّ أن تُعالَج المسألة في لحظتها: معالجة تحتاج وقتًا، أو ترتيبًا معيّنًا، أو مستقبلًا لم يُنشأ بعد. وأمّا ما يجب أن يحدث فورًا فالإرسال المباشر أوضح.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "game-programming-patterns-event-queue-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المكوّن",
+   "title_en": "Intent",
+   "byline": "المكوّن",
+   "url": "/book/game-programming-patterns/component/index/",
+   "note": "أنماط برمجة الألعاب — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · الترجمة العربية · creativecommons.org/licenses/by-nc-nd/4.0 · (CC BY-NC-ND 4.0)",
+   "narration": "في الفصل القادم ننتقل إلى المكوّن: كيف يُمتدّ كيان واحد عبر مجالات متعدّدة بلا ربطها.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

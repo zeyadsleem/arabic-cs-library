@@ -1,0 +1,169 @@
+{
+ "id": "game-programming-patterns/data-locality",
+ "book": "game-programming-patterns",
+ "title": "Intent (محلية البيانات)",
+ "head_left": "Game Programming Patterns (أنماط برمجة الألعاب)",
+ "head_right": "Chapter 25 (الفصل 25)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/game-programming-patterns/data-locality--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "game-programming-patterns-data-locality-p01",
+   "kicker": "النية",
+   "kicker_en": "Intent",
+   "title": "رتّب البيانات للذاكرة المؤقتة",
+   "title_en": "Order for cache",
+   "items": [
+    "الوصول إلى الذاكرة مكلف",
+    "والترتيب يقلّله",
+    "فالبنية تُختار للعتاد"
+   ],
+   "narration": "نية محلية البيانات أن يُسرَّع الوصول إلى الذاكرة بترتيب البيانات للاستفادة من الذاكرة المؤقتة في المعالج. فليست المسألة عدد التعليمات بل عدد المرّات التي ينتظر فيها المعالج الذاكرة.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-data-locality-p02",
+   "kicker": "الدافع",
+   "kicker_en": "Motivation",
+   "title": "ما كُذب علينا",
+   "title_en": "The lie",
+   "items": [
+    "رسوم تظهر سرعة المعالج",
+    "وتخفي سرعة الذاكرة",
+    "والفجوة كبرت"
+   ],
+   "narration": "الدافع أنّ الرسوم التي تعرض سرعة المعالج تُخفي سرعة الذاكرة، والفجوة بينهما كبرت مع السنين. فصار البرنامج الذي يلمس ذاكرة متفرّقة أبطأ من برنامج يلمس ذاكرة متجاورة ولو كان أقلّ تعليمات.",
+   "duration": 19.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-data-locality-p03",
+   "kicker": "الشكل",
+   "kicker_en": "The shape",
+   "title": "بيانات متجاورة",
+   "title_en": "Contiguous",
+   "items": [
+    "الكائنات المتشابهة معًا",
+    "والوصول بالتتابع",
+    "فالخطّ المؤقّت يُستغلّ"
+   ],
+   "narration": "الشكل أن تُرتَّب البيانات المتشابهة معًا ويُوصل إليها بالتتابع، فيُستغلّ خطّ الذاكرة المؤقتة كاملًا. وهذا يقلّل الانتظار بلا تغيير في الخوارزمية.",
+   "duration": 14,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-data-locality-p04",
+   "kicker": "الثمن",
+   "kicker_en": "The cost",
+   "title": "تصميم أقلّ طبيعية",
+   "title_en": "Less natural design",
+   "items": [
+    "الكود يصير أقلّ وضوحًا",
+    "والتعديل أصعب",
+    "فالقرار يُقاس"
+   ],
+   "narration": "الثمن أنّ التصميم يصير أقلّ طبيعية: كود أقلّ وضوحًا وتعديل أصعب. ولهذا يُتّخذ القرار بالقياس لا بالمبدأ، ولا يُطبَّق على كل البرنامج بل على الحلقات الساخنة.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-data-locality-p05",
+   "kicker": "القياس",
+   "kicker_en": "Measuring",
+   "title": "عدّادات وذاكرة",
+   "title_en": "Counters",
+   "items": [
+    "عدّاد الانتظار",
+    "ونسبة الإصابة في المؤقّتة",
+    "يكشفان ما لا يكشفه الزمن"
+   ],
+   "narration": "القياس هنا يحتاج أدوات تقيس الانتظار ونسبة الإصابة في الذاكرة المؤقتة، لأنّ زمن التنفيذ وحده لا يقول السبب. ومن يقيس يجد أنّ التحسين الأكبر قد يكون في ترتيب حقول لا في خوارزمية.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-data-locality-p06",
+   "kicker": "البنية",
+   "kicker_en": "Structures",
+   "title": "مصفوفة بدل قائمة",
+   "title_en": "Array over list",
+   "items": [
+    "كائنات في مصفوفة",
+    "والوصول بالفهرس",
+    "فالمؤقّتة تعمل"
+   ],
+   "narration": "من التطبيقات الشائعة استبدال قائمة مؤشّرات بمصفوفة كائنات، فيُوصل بالفهرس وتعمل المؤقّتة. والقرار يبدو صغيرًا، وأثره في الحلقات الساخنة كبير.",
+   "duration": 14,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-data-locality-p07",
+   "kicker": "التوازن",
+   "kicker_en": "Balance",
+   "title": "حين يكون التباعد أسوأ",
+   "title_en": "When spread hurts",
+   "items": [
+    "الوصول المتفرّق يكلّف",
+    "والتجميع يغيّر التصميم",
+    "فالقياس يحكم"
+   ],
+   "narration": "القاعدة العملية أنّ الوصول المتفرّق يكلّف أكثر ممّا يبدو، والتجميع يغيّر التصميم. والقياس هو ما يحكم بين الاثنين، لا قاعدة عامّة تُطبَّق على كل مشروع.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-data-locality-p08",
+   "kicker": "الخلاصة",
+   "kicker_en": "Summary",
+   "title": "العتاد جزء من الخوارزمية",
+   "title_en": "Hardware counts",
+   "items": [
+    "الذاكرة ليست مجّانية",
+    "والترتيب جزء من التصميم",
+    "فالتعقيد النظري لا يكفي"
+   ],
+   "narration": "خلاصة النمط أنّ العتاد جزء من الخوارزمية: الوصول إلى الذاكرة ليس مجّانيًّا، وترتيب البيانات جزء من التصميم. والتعقيد النظري وحده لا يتنبّأ بالأداء، وهذا درس يُنسى كثيرًا.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "game-programming-patterns-data-locality-p09",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المعمارية والأداء والألعاب",
+   "title_en": "What is Software Architecture?",
+   "byline": "المعمارية والأداء والألعاب",
+   "url": "/book/game-programming-patterns/architecture-performance-and-games/index/",
+   "note": "أنماط برمجة الألعاب — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · الترجمة العربية · creativecommons.org/licenses/by-nc-nd/4.0 · (CC BY-NC-ND 4.0)",
+   "narration": "في الفصل القادم نختم بالمعمارية والأداء: كيف تُفكَّر البنية قبل أن تُكتب أول شيفرة.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

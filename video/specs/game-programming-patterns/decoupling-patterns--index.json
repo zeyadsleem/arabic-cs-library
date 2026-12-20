@@ -1,0 +1,89 @@
+{
+ "id": "game-programming-patterns/decoupling-patterns",
+ "book": "game-programming-patterns",
+ "title": "The Patterns (أنماط فصل الترابط)",
+ "head_left": "Game Programming Patterns (أنماط برمجة الألعاب)",
+ "head_right": "Chapter 18 (الفصل 18)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/game-programming-patterns/decoupling-patterns--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "game-programming-patterns-decoupling-patterns-p01",
+   "kicker": "القسم",
+   "kicker_en": "The section",
+   "title": "الشيفرة التي تتحمّل التغيير",
+   "title_en": "Code that survives",
+   "items": [
+    "كتابة شيفرة تعمل سهل",
+    "وكتابة شيفرة تتكيّف صعب",
+    "وهذا موضوع القسم"
+   ],
+   "narration": "بعد إتقان لغة برمجة تصير كتابة شيفرة تفعل المطلوب سهلة، والصعب أن تُكتب شيفرة يسهل تكييفها حين تتغيّر المتطلّبات. وهذا موضوع القسم، لا الأداء ولا الجمال.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-decoupling-patterns-p02",
+   "kicker": "ما فيه",
+   "kicker_en": "What is in it",
+   "title": "أنماط تقلّل المعرفة",
+   "title_en": "Less knowing",
+   "items": [
+    "طابور الأحداث والمكوّن",
+    "ومحدّد الخدمات",
+    "وكلها تقلّل من يعرف من"
+   ],
+   "narration": "القسم يضمّ طابور الأحداث والمكوّن ومحدّد الخدمات. وكلها تقلّل ما يعرفه جزء من الآخر، وهذا هو المعنى الواحد الذي يجمع أنماطًا تبدو مختلفة.",
+   "duration": 14.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-decoupling-patterns-p03",
+   "kicker": "الثمن",
+   "kicker_en": "The price",
+   "title": "مرونة بكلفة",
+   "title_en": "Flexible, costly",
+   "items": [
+    "طبقة إضافية",
+    "وقراءة تحتاج تتبّعًا",
+    "فلا تُضاف بلا حاجة"
+   ],
+   "narration": "المرونة بكلفة: طبقة إضافية، وقراءة تحتاج تتبّعًا لتعرف من ينادي من. ولهذا لا تُضاف هذه الأنماط بلا حاجة، لأنّها تشتري مرونة بمقروئية.",
+   "duration": 14,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "game-programming-patterns-decoupling-patterns-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "محدّد الخدمات",
+   "title_en": "Intent",
+   "byline": "محدّد الخدمات",
+   "url": "/book/game-programming-patterns/service-locator/index/",
+   "note": "أنماط برمجة الألعاب — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · الترجمة العربية · creativecommons.org/licenses/by-nc-nd/4.0 · (CC BY-NC-ND 4.0)",
+   "narration": "في الفصل القادم ننتقل إلى محدّد الخدمات: نقطة وصول عامة لخدمة بلا ربط بالصنف الذي ينفّذها.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

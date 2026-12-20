@@ -1,0 +1,137 @@
+{
+ "id": "game-programming-patterns/singleton",
+ "book": "game-programming-patterns",
+ "title": "The Singleton Pattern (المفرد)",
+ "head_left": "Game Programming Patterns (أنماط برمجة الألعاب)",
+ "head_right": "Chapter 7 (الفصل 7)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/game-programming-patterns/singleton--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "game-programming-patterns-singleton-p01",
+   "kicker": "ما هو",
+   "kicker_en": "What it is",
+   "title": "نسخة واحدة ووصول عام",
+   "title_en": "One instance",
+   "items": [
+    "الصنف يضمن نسخة واحدة",
+    "ونقطة وصول عامة",
+    "وهذا كل ما يفعله"
+   ],
+   "narration": "المفرد صنف يضمن أن تكون له نسخة واحدة، ويوفّر نقطة وصول عامة إليها. وهذا كل ما يفعله، ولهذا كان من أكثر الأنماط استعمالًا وأكثرها نقدًا في الوقت نفسه.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-singleton-p02",
+   "kicker": "لماذا نستخدمه",
+   "kicker_en": "Why used",
+   "title": "يبدو حلًّا لكل شيء",
+   "title_en": "Looks like everything",
+   "items": [
+    "مورد واحد كالصوت",
+    "أو مدير عامّ",
+    "فالوصول من أي مكان مريح"
+   ],
+   "narration": "يُستعمل لأنّه يبدو حلًّا لكل شيء: مورد واحد كالصوت، أو مدير عامّ تحتاجه كل الأنظمة. والوصول من أي مكان مريح، وهذه الراحة هي أوّل ما يُغري به.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-singleton-p03",
+   "kicker": "لماذا نأسف",
+   "kicker_en": "Why regret",
+   "title": "متغيّر عامّ بثوب",
+   "title_en": "A global in disguise",
+   "items": [
+    "كل منادٍ يعتمد عليه",
+    "فلا يُستبدل بسهولة",
+    "والاختبار يتأثّر بالحالة"
+   ],
+   "narration": "الفصل يشرح لماذا نأسف: هو متغيّر عامّ بثوب أنيق. كل منادٍ يعتمد عليه، فلا يمكن استبداله بسهولة، والاختبار يتأثّر بالحالة التي تركها اختبار قبله.",
+   "duration": 15.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-singleton-p04",
+   "kicker": "مشكلتان لا واحدة",
+   "kicker_en": "Two problems",
+   "title": "نسخة واحدة ووصول عامّ",
+   "title_en": "One and global",
+   "items": [
+    "ضمان النسخة الواحدة",
+    "وإتاحة الوصول العام",
+    "والثانية هي الضرر"
+   ],
+   "narration": "النمط يحلّ مشكلتين في وقت واحد: ضمان النسخة الواحدة، وإتاحة الوصول العام إليها. والثانية هي مصدر الضرر، ولو فُصلت عن الأولى لبقي النمط مفيدًا بلا كلفتها.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-singleton-p05",
+   "kicker": "التهيئة الكسولة",
+   "kicker_en": "Lazy init",
+   "title": "التحكّم يُسحب",
+   "title_en": "Control taken",
+   "items": [
+    "النسخة تُنشأ عند أول طلب",
+    "فتفقد معرفة متى تُنشأ",
+    "ويصعب التنبّؤ بالبداية"
+   ],
+   "narration": "التهيئة الكسولة تُنشئ النسخة عند أول طلب، وهذا يبدو مكسبًا لكنّه يسحب التحكّم: لا تعرف متى تُنشأ، ويصعب التنبّؤ بترتيب البداية، وتظهر الأخطاء في أوّل استعمال لا في الإقلاع.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-singleton-p06",
+   "kicker": "البديل",
+   "kicker_en": "The alternative",
+   "title": "مرّر ما تحتاجه",
+   "title_en": "Pass what you need",
+   "items": [
+    "التبعية تُمرَّر صراحةً",
+    "فيُعرف من يستعمل ماذا",
+    "والاختبار يصير ممكنًا"
+   ],
+   "narration": "البديل الذي يقترحه الفصل أن تُمرَّر التبعية صراحةً بدل أن تُطلب من مكان عامّ. فيُعرف من يستعمل ماذا بالقراءة، ويصير الاختبار ممكنًا، وهذا مكسب يدفع ثمنه سطر في الإنشاء.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "game-programming-patterns-singleton-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الحالة",
+   "title_en": "We've All Been There",
+   "byline": "الحالة",
+   "url": "/book/game-programming-patterns/state/index/",
+   "note": "أنماط برمجة الألعاب — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · الترجمة العربية · creativecommons.org/licenses/by-nc-nd/4.0 · (CC BY-NC-ND 4.0)",
+   "narration": "في الفصل القادم ننتقل إلى الحالة: آلات الحالات المنتهية، ومتى يصير النمط أنسب من التعداد.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

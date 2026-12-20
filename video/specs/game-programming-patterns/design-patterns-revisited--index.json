@@ -1,0 +1,89 @@
+{
+ "id": "game-programming-patterns/design-patterns-revisited",
+ "book": "game-programming-patterns",
+ "title": "The Patterns (أنماط التصميم من جديد)",
+ "head_left": "Game Programming Patterns (أنماط برمجة الألعاب)",
+ "head_right": "Chapter 2 (الفصل 2)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/game-programming-patterns/design-patterns-revisited--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "game-programming-patterns-design-patterns-revisited-p01",
+   "kicker": "عشرون سنة",
+   "kicker_en": "Twenty years",
+   "title": "كتاب صار كلاسيكيًّا",
+   "title_en": "A classic now",
+   "items": [
+    "أنماط التصميم بلغ سنّ النضج",
+    "وقراءته اليوم غير قراءته أوّل مرّة",
+    "فبعض النقد صار ممكنًا"
+   ],
+   "narration": "أنماط التصميم، كتاب الرباعية، بلغ سنّ النضج: عشرون سنة تكفي ليُقرأ بمسافة لا بتلقّي. وهذا القسم يعيد قراءته من موقع مبرمج الألعاب، فيأخذ ما ينفع ويترك ما لا ينفع.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-design-patterns-revisited-p02",
+   "kicker": "لماذا إعادة القراءة",
+   "kicker_en": "Why reread",
+   "title": "ما تغيّر في اللغة والعمل",
+   "title_en": "What changed",
+   "items": [
+    "لغات صارت تعبيرية أكثر",
+    "وبعض الأنماط صار جزءًا من اللغة",
+    "فالتكرار صار أقلّ لزومًا"
+   ],
+   "narration": "إعادة القراءة لازمة لأنّ اللغات تغيّرت: ما كان يحتاج نمطًا صار جزءًا من اللغة نفسها. والتكرار الذي كان حلًّا صار أحيانًا زائدًا، وهذا ما يقوله القسم بصراحة.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-design-patterns-revisited-p03",
+   "kicker": "ما بقي",
+   "kicker_en": "What remains",
+   "title": "الأفكار تبقى والأشكال تتغيّر",
+   "title_en": "Ideas outlive forms",
+   "items": [
+    "الفكرة أطول عمرًا من الشكل",
+    "والنمط يُفهم لا يُحفظ",
+    "والأمثلة تتجدّد"
+   ],
+   "narration": "ما بقي من الكتاب هو الأفكار: الفصل بين ما يتغيّر وما يثبت، وتقليل الترابط، وتأجيل العمل حتى الحاجة. أمّا الأشكال فتتغيّر مع اللغة، ولهذا تُفهم الأنماط ولا تُحفظ.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "game-programming-patterns-design-patterns-revisited-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الأمر",
+   "title_en": "Configuring Input",
+   "byline": "الأمر",
+   "url": "/book/game-programming-patterns/command/index/",
+   "note": "أنماط برمجة الألعاب — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · الترجمة العربية · creativecommons.org/licenses/by-nc-nd/4.0 · (CC BY-NC-ND 4.0)",
+   "narration": "في الفصل القادم نبدأ بأوّل نمط: الوزن الخفيف، وألف شجرة تشترك في ما بينها.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "id": "game-programming-patterns/sequencing-patterns",
+ "book": "game-programming-patterns",
+ "title": "The Patterns (أنماط التسلسل)",
+ "head_left": "Game Programming Patterns (أنماط برمجة الألعاب)",
+ "head_right": "Chapter 20 (الفصل 20)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/game-programming-patterns/sequencing-patterns--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "game-programming-patterns-sequencing-patterns-p01",
+   "kicker": "القسم",
+   "kicker_en": "The section",
+   "title": "الزمن في اللعبة",
+   "title_en": "Time inside",
+   "items": [
+    "الألعاب تنقلنا إلى عالم آخر",
+    "والعالم يحتاج زمنًا",
+    "فالزمن يُبنى لا يُفترض"
+   ],
+   "narration": "الألعاب تنقلنا إلى عالم آخر، والعالم يحتاج زمنًا خاصًّا به. وهذا القسم يبيّن أنّ الزمن في اللعبة يُبنى بقرارات لا يُفترض من الجهاز.",
+   "duration": 14.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-sequencing-patterns-p02",
+   "kicker": "ما فيه",
+   "kicker_en": "What is in it",
+   "title": "ثلاثة أنماط للزمن",
+   "title_en": "Three patterns",
+   "items": [
+    "حلقة اللعبة",
+    "ودالة التحديث",
+    "والمخزن المزدوج"
+   ],
+   "narration": "القسم يضمّ حلقة اللعبة ودالة التحديث والمخزن المزدوج. وكلها تجيب عن سؤال واحد: كيف يتقدّم العمل في اللعبة خطوة بعد خطوة بلا أن يعتمد على سرعة الجهاز.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-sequencing-patterns-p03",
+   "kicker": "لماذا الترتيب",
+   "kicker_en": "Why order",
+   "title": "الحلقة أولًا",
+   "title_en": "Loop first",
+   "items": [
+    "الحلقة الإطار العام",
+    "ثم ما يُستدعى داخلها",
+    "فالترتيب مقصود"
+   ],
+   "narration": "الحلقة أولًا لأنّها الإطار العام، ثم ما يُستدعى داخلها. والترتيب مقصود، لأنّ من يقرأ الحلقة يفهم أين تقع بقية الأنماط.",
+   "duration": 14,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "game-programming-patterns-sequencing-patterns-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أنماط التحسين",
+   "title_en": "The Patterns",
+   "byline": "أنماط التحسين",
+   "url": "/book/game-programming-patterns/optimization-patterns/index/",
+   "note": "أنماط برمجة الألعاب — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · الترجمة العربية · creativecommons.org/licenses/by-nc-nd/4.0 · (CC BY-NC-ND 4.0)",
+   "narration": "في الفصل القادم نبدأ قسم أنماط التحسين: ما بقي من الأداء بعد أن صار العتاد سريعًا.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

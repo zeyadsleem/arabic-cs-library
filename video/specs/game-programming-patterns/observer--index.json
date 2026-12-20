@@ -1,0 +1,137 @@
+{
+ "id": "game-programming-patterns/observer",
+ "book": "game-programming-patterns",
+ "title": "Achievement Unlocked (المراقب)",
+ "head_left": "Game Programming Patterns (أنماط برمجة الألعاب)",
+ "head_right": "Chapter 5 (الفصل 5)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/game-programming-patterns/observer--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "game-programming-patterns-observer-p01",
+   "kicker": "المشكلة",
+   "kicker_en": "The problem",
+   "title": "من يعرف بالتغيّر",
+   "title_en": "Who hears about it",
+   "items": [
+    "كائن يتغيّر",
+    "وكائنات كثيرة تريد أن تعرف",
+    "والسؤال المتكرّر مكلف"
+   ],
+   "narration": "المشكلة أنّ كائنًا يتغيّر، وكائنات كثيرة تريد أن تعرف بالتغيّر: واجهة، وصوت، وإنجاز. والسؤال المتكرّر في كل إطار مكلف، والحلّ أن يُبلَّغ من يهمّه الأمر بدل أن يسأل الجميع.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-observer-p02",
+   "kicker": "كيف يعمل",
+   "kicker_en": "How it works",
+   "title": "موضوع وقائمة مراقبين",
+   "title_en": "Subject and list",
+   "items": [
+    "الموضوع يحمل قائمة",
+    "ويُبلّغ عند التغيّر",
+    "والمراقب ينفّذ ما يخصّه"
+   ],
+   "narration": "النمط يقوم على موضوع يحمل قائمة مراقبين، ويُبلّغهم عند التغيّر. والمراقب لا يعرف إلّا أنّ شيئًا تغيّر، وينفّذ ما يخصّه، فتصير المعرفة موزّعة بلا أن يعرف أحد عن الآخر أكثر من ذلك.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-observer-p03",
+   "kicker": "الفيزياء",
+   "kicker_en": "Physics",
+   "title": "إنجاز يُفتح بلا طلب",
+   "title_en": "An achievement opens",
+   "items": [
+    "حدث في اللعبة",
+    "يُبلّغ نظام الإنجازات",
+    "فلا يعرف اللاعب من أين"
+   ],
+   "narration": "مثال الفيزياء: يسقط شيء، فيُبلّغ نظام الإنجازات، فيُفتح إنجاز. واللاعب لا يعرف من أين جاء الإنجاز، وهذا هو المطلوب: أن تبقى الأنظمة مستقلّة ومنفصلة في المعرفة.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-observer-p04",
+   "kicker": "الأداء",
+   "kicker_en": "Performance",
+   "title": "بطيء ثم سريع ثم معقّد",
+   "title_en": "Slow, fast, complex",
+   "items": [
+    "الإبلاغ المباشر قد يكون بطيئًا",
+    "والقوائم المؤقّتة تُسرّعه",
+    "وتزيد التعقيد"
+   ],
+   "narration": "الفصل لا يخفي الثمن: الإبلاغ المباشر قد يكون بطيئًا إذا كثر المراقبون، والقوائم المؤقّتة تُسرّعه، لكنّها تزيد التعقيد. وكل تحسين هنا له كلفة تُدفع في مكان آخر.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-observer-p05",
+   "kicker": "الذاكرة",
+   "kicker_en": "Allocation",
+   "title": "تخصيص كثير",
+   "title_en": "Much allocation",
+   "items": [
+    "كل إبلاغ قد يخصّص",
+    "وفي حلقة اللعبة هذا مكلف",
+    "فالتمثيل يُختار بعناية"
+   ],
+   "narration": "من الاعتراضات أنّ النمط يخصّص ذاكرة كثيرة، وهذا مكلف في حلقة لعبة تعمل ستّين مرّة في الثانية. والحلّ في تمثيل القائمة والاستدعاء، لا في ترك النمط، وهذا ما يعرضه الفصل بالتفصيل.",
+   "duration": 19.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-observer-p06",
+   "kicker": "الخلاصة",
+   "kicker_en": "The summary",
+   "title": "فصل بلا معرفة",
+   "title_en": "Decoupling",
+   "items": [
+    "الموضوع لا يعرف من يراقبه",
+    "والمراقب لا يعرف من بلّغه",
+    "فالاثنان يُعدَّلان وحدهما"
+   ],
+   "narration": "خلاصة النمط أنّه فصل بلا معرفة: الموضوع لا يعرف من يراقبه، والمراقب لا يعرف من بلّغه. ولهذا يمكن تعديل أحدهما بلا الآخر، وهذا هو المكسب الحقيقي لا السرعة.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "game-programming-patterns-observer-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "النموذج الأولي",
+   "title_en": "The Prototype Design Pattern",
+   "byline": "النموذج الأولي",
+   "url": "/book/game-programming-patterns/prototype/index/",
+   "note": "أنماط برمجة الألعاب — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · الترجمة العربية · creativecommons.org/licenses/by-nc-nd/4.0 · (CC BY-NC-ND 4.0)",
+   "narration": "في الفصل القادم ننتقل إلى النموذج الأولي: كيف تُنشأ كائنات كثيرة من كائن واحد بدل بناء كل واحد من الصفر.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

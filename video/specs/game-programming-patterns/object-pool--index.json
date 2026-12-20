@@ -1,0 +1,121 @@
+{
+ "id": "game-programming-patterns/object-pool",
+ "book": "game-programming-patterns",
+ "title": "Intent (مجمّع الكائنات)",
+ "head_left": "Game Programming Patterns (أنماط برمجة الألعاب)",
+ "head_right": "Chapter 23 (الفصل 23)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/game-programming-patterns/object-pool--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "game-programming-patterns-object-pool-p01",
+   "kicker": "النية",
+   "kicker_en": "Intent",
+   "title": "أعد الاستعمال لا التخصيص",
+   "title_en": "Reuse",
+   "items": [
+    "مجمّع ثابت",
+    "وكائنات تُؤخذ وتُعاد",
+    "بلا تخصيص فردي"
+   ],
+   "narration": "نية مجمّع الكائنات أن يُحسَّن الأداء واستهلاك الذاكرة بإعادة استعمال كائنات من مجمّع ثابت بدل تخصيصها وتحريرها واحدًا واحدًا. فالكائن يُؤخذ ويُعاد لا يُنشأ ويُهمل.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-object-pool-p02",
+   "kicker": "الدافع",
+   "kicker_en": "Motivation",
+   "title": "مؤثّرات بصرية كثيرة",
+   "title_en": "Many effects",
+   "items": [
+    "جزيئات تنفجر",
+    "وكائنات تُنشأ وتُهمل",
+    "والتخصيص يكلّف"
+   ],
+   "narration": "الدافع من المؤثّرات البصرية: جزيئات تنفجر، وكائنات تُنشأ وتُهمل بسرعة. والتخصيص والتحرير المتكرّر يكلّف وقتًا ويُفتّت الذاكرة، والمجمّع يعيد استعمال ما جُهّز سابقًا.",
+   "duration": 14.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-object-pool-p03",
+   "kicker": "الشكل",
+   "kicker_en": "The shape",
+   "title": "حالة الكائن تُعاد",
+   "title_en": "State reset",
+   "items": [
+    "الكائن يُعاد إلى المجمّع",
+    "وحالته تُصفَّر",
+    "فلا تنتقل بقايا"
+   ],
+   "narration": "الشكل أنّ الكائن يُعاد إلى المجمّع بعد استعماله، وحالته تُصفَّر قبل إعادة الاستخدام. ونسيان التصفير هو أشهر خطأ في هذا النمط، لأنّ الكائن يعود ببقايا استعمال سابق.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-object-pool-p04",
+   "kicker": "المقايضة",
+   "kicker_en": "The trade",
+   "title": "ذاكرة محجوزة",
+   "title_en": "Held memory",
+   "items": [
+    "المجمّع يحجز سلفًا",
+    "فالذاكرة لا تُعاد للنظام",
+    "والاختيار بحسب الحجم"
+   ],
+   "narration": "المقايضة أنّ المجمّع يحجز الذاكرة سلفًا فلا تعود إلى النظام. وهذا مقبول في لعبة تحتاج الكائنات دائمًا، وغير مقبول حين يكون الاستعمال نادرًا.",
+   "duration": 14.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-object-pool-p05",
+   "kicker": "متى يُستعمل",
+   "kicker_en": "When",
+   "title": "حين تتكرّر الدورة",
+   "title_en": "When the cycle repeats",
+   "items": [
+    "إنشاء وتحرير متكرّر",
+    "وحجم معروف",
+    "وإلّا فالتخصيص أبسط"
+   ],
+   "narration": "يُستعمل حين تتكرّر دورة الإنشاء والتحرير ويكون الحجم معروفًا. وإن كان الاستعمال نادرًا أو الحجم مجهولًا فالتخصيص العادي أبسط، والمجمّع حينها يحجز ذاكرة لا تُستعمل.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "game-programming-patterns-object-pool-p06",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التقسيم المكاني",
+   "title_en": "Intent",
+   "byline": "التقسيم المكاني",
+   "url": "/book/game-programming-patterns/spatial-partition/index/",
+   "note": "أنماط برمجة الألعاب — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · الترجمة العربية · creativecommons.org/licenses/by-nc-nd/4.0 · (CC BY-NC-ND 4.0)",
+   "narration": "في الفصل القادم ننتقل إلى التقسيم المكاني: كيف تُخزَّن الكائنات بحسب مواضعها.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

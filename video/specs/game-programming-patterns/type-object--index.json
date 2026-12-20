@@ -1,0 +1,137 @@
+{
+ "id": "game-programming-patterns/type-object",
+ "book": "game-programming-patterns",
+ "title": "Intent (كائن النوع)",
+ "head_left": "Game Programming Patterns (أنماط برمجة الألعاب)",
+ "head_right": "Chapter 11 (الفصل 11)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/game-programming-patterns/type-object--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "game-programming-patterns-type-object-p01",
+   "kicker": "النية",
+   "kicker_en": "Intent",
+   "title": "صنف واحد وأنواع كثيرة",
+   "title_en": "One class, many types",
+   "items": [
+    "صنف واحد",
+    "وكل نسخة تمثّل نوعًا",
+    "فتُضاف أنواع بلا أصناف"
+   ],
+   "narration": "نية كائن النوع أن يُسمح بإنشاء أنواع جديدة بمرونة عبر صنف واحد، كل نسخة منه تمثّل نوعًا مختلفًا من الكائنات. وبهذا تُضاف أنواع كثيرة بلا صنف جديد لكل نوع.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-type-object-p02",
+   "kicker": "الدافع",
+   "kicker_en": "Motivation",
+   "title": "لعبة أدوار وأنواع كثيرة",
+   "title_en": "Many kinds",
+   "items": [
+    "وحوش وأدوات كثيرة",
+    "وكل نوع بيانات مختلفة",
+    "وأصناف كثيرة تتشابه"
+   ],
+   "narration": "الدافع من لعبة أدوار خيالية: وحوش وأدوات كثيرة، كل نوع له بياناته، وأصناف كثيرة تتشابه في سلوكها وتختلف في بياناتها. وبناء صنف لكل نوع يصير عملًا لا ينتهي.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-type-object-p03",
+   "kicker": "النمط",
+   "kicker_en": "The pattern",
+   "title": "بيانات النوع في كائن",
+   "title_en": "Type data in an object",
+   "items": [
+    "النوع كائن يحمل بياناته",
+    "والكائنات تشير إليه",
+    "فتُضاف الأنواع بالبيانات"
+   ],
+   "narration": "النمط يجعل النوع نفسه كائنًا يحمل بياناته، والكائنات تشير إليه. فتُضاف أنواع جديدة بإضافة كائن نوع لا بصنف، وهذا ما تحتاجه لعبة تُضاف فيها أنواع بعد الإصدار.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-type-object-p04",
+   "kicker": "المقايضة",
+   "kicker_en": "The trade",
+   "title": "مرونة تدفع من السرعة",
+   "title_en": "Flexible, slower",
+   "items": [
+    "الوصول يمرّ بمؤشّر",
+    "والتغيير صار ممكنًا",
+    "فالتصميم قرار لا وصفة"
+   ],
+   "narration": "المقايضة أنّ الوصول إلى بيانات النوع يمرّ بمؤشّر، فتزيد الكلفة قليلًا، والتغيير يصير ممكنًا بلا بناء. والاختيار بين الاثنين قرار تصميم يُتّخذ مرّة، لا قاعدة تُتّبع.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-type-object-p05",
+   "kicker": "السلوك",
+   "kicker_en": "Behaviour",
+   "title": "أين تُكتب قواعد النوع",
+   "title_en": "Where rules live",
+   "items": [
+    "السلوك يبقى في الكود",
+    "أو يُقرأ من بيانات النوع",
+    "والخلط يحتاج حذرًا"
+   ],
+   "narration": "النمط يجعل النوع بيانات، لكنّ السلوك يبقى في الكود أو يُقرأ من بيانات النوع. والخلط بينهما يحتاج حذرًا، لأنّ قاعدة نصفها في الكود ونصفها في البيانات تصير صعبة التتبّع.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "game-programming-patterns-type-object-p06",
+   "kicker": "متى يُستعمل",
+   "kicker_en": "When",
+   "title": "حين تتكاثر الأنواع",
+   "title_en": "When types multiply",
+   "items": [
+    "أنواع كثيرة تُضاف",
+    "أو تُحرَّر من ملفّ",
+    "وإلّا فالصنف أبسط"
+   ],
+   "narration": "يُستعمل حين تتكاثر الأنواع أو تُحرَّر من ملفّ خارجي. وإن كانت الأنواع قليلة وثابتة فالصنف أبسط وأسرع، والنمط حينها تعقيد بلا مقابل.",
+   "duration": 14,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "game-programming-patterns-type-object-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الأنماط السلوكية",
+   "title_en": "The Patterns",
+   "byline": "الأنماط السلوكية",
+   "url": "/book/game-programming-patterns/behavioral-patterns/index/",
+   "note": "أنماط برمجة الألعاب — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · الترجمة العربية · creativecommons.org/licenses/by-nc-nd/4.0 · (CC BY-NC-ND 4.0)",
+   "narration": "في الفصل القادم نبدأ قسم الأنماط السلوكية: كيف يقرّر الكيان ما يفعله في كل إطار.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}
