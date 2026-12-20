@@ -150,7 +150,7 @@
       "title": "الحوادث وفضاءات الاحتمال",
       "title_en": "Events and Probability Spaces",
       "title_px": 96,
-      "byline": "الفصل السابع عشر · الجزء الأول",
+      "byline": "الفصل السابع عشر · الحوادث وفضاءات الاحتمال",
       "url": "/book/mathematics-for-cs/ch17-events-probability/index/",
       "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
       "id": "mathematics-for-cs-ch16-generating-functions--sec-formal-power-series-p07",
@@ -167,7 +167,7 @@
     "reconstructed": "cards transcribed from the film's own frames, narration taken from its caption track; the film was built before this spec existed",
     "film": "mathematics-for-cs--ch16-generating-functions--sec-formal-power-series.mp4 (89.67 s, sha256 770807f996d320bde0cf7c0bada5ec107a9bcb79f896342b332ba7d294540f74)",
     "measured": "scene boundaries 13.8 / 26.6 / 39.2 / 52.4 / 66.4 / 78.8 s (frame differencing at 10 fps on 96x54 grey frames, mean absolute difference above 0.9, cuts closer than 0.6 s merged, every boundary confirmed by eye on a frame either side)",
-    "closing": "the card's byline prints only الفصل السابع عشر · الجزء الأول and does not name the destination page, where the book's other chapter hand-offs print the destination's own name as a third element; reproduced as the film prints it."
+    "closing": "the served film's byline prints only الفصل السابع عشر · الجزء الأول and does not name the destination page, where the book's other chapter hand-offs print the destination's own name as a third element. The spec now prints that name (الفصل السابع عشر · الحوادث وفضاءات الاحتمال), so this card is a re-cut rather than a spec that copies the film."
   },
   "version": 1
 }
