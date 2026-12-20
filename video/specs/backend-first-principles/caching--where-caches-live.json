@@ -1,0 +1,183 @@
+{
+ "id": "backend-first-principles/caching--where-caches-live",
+ "book": "backend-first-principles",
+ "title": "DNS, the CDN, the browser and the OS (أين تسكن الذاكرة المؤقتة: الشبكة والنظام والعتاد)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter thirteen · Caching (الفصل الثالث عشر)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/caching--where-caches-live.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-caching-live-p01",
+   "eyebrow": "الفصل الثالث عشر · التخزين المؤقت",
+   "eyebrow_en": "Chapter thirteen · Caching",
+   "title": "أين تسكن الذاكرة المؤقتة",
+   "title_en": "Where the cache lives",
+   "title_px": 88,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "ثلاثة مستويات تتكرّر أمام كل مهندس خلفية.",
+   "stats": [
+    {
+     "value": "3",
+     "label": "مستويات"
+    },
+    {
+     "value": "4",
+     "label": "طبقات لجواب واحد"
+    },
+    {
+     "value": "1",
+     "label": "ذاكرة تهمّ الخلفية"
+    }
+   ],
+   "narration": "في هذا الدرس نتبع المحفوظ إلى مكانه: أين يعيش التخزين المؤقت فعلًا. وستقابل ثلاثة مستويات أكثر من غيرها: مستوى الشبكة، ومستوى العتاد، ومستوى البرمجيات. والثالث ليس برمجيًا خالصًا، فهو يستعمل العتاد تحته، لكنه يُسمّى كذلك لأنك تتعامل معه عبر مكتبة أو برنامج.",
+   "duration": 24,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-caching-live-p02",
+   "kicker": "مستوى الشبكة",
+   "kicker_en": "The network level",
+   "title": "خوادم الحافّة",
+   "title_en": "Edge servers",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "المحتوى يُحفظ أقرب جغرافيًا إلى المستخدم",
+    "الطلب يُوجَّه إلى أقرب نقطة حضور",
+    "وما يُنسخ إلى الحافّة جزء لا كل"
+   ],
+   "narration": "الفكرة كلها أن يُحفظ المحتوى على خوادم أقرب جغرافيًا إلى المستخدمين، ولهذا تُسمّى خوادم الحافّة: كل كلمة حافّة تعني أن الخدمة تحدث قريبًا منك، لا في مركز واحد بعيد. والطلب يُوجَّه إلى أقرب نقطة حضور، بحسب موقع المستخدم وحالة شبكته أيضًا، فقد تُخدَم نسخة أخفّ لمن شبكته ضعيفة.",
+   "duration": 27,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-caching-live-p03",
+   "kicker": "الإصابة والغياب",
+   "kicker_en": "Hit and miss",
+   "title": "إن كان عنده، وإن لم يكن",
+   "title_en": "Present, or fetched",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "إن كان المحتوى عنده خدمه فورًا",
+    "وإن لم يكن جلبه من الأصل وحفظه",
+    "ثم تحكم مدة الصلاحية ما يبقى"
+   ],
+   "narration": "ثم يفحص خادم الحافّة: هل هذا المحتوى موجود عنده؟ إن كان، يخدمه فورًا. وإن لم يكن، يجلبه من الخادم الأصلي ويحفظه ليخدم الطلبات التالية. وهنا تدخل مدة الصلاحية: كل محتوى يُحفظ لمدة متّفق عليها، وبعد انتهائها يُجلب من الأصل من جديد.",
+   "duration": 24,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-caching-live-p04",
+   "kicker": "نظام الأسماء",
+   "kicker_en": "The name system",
+   "title": "سلسلة طويلة تُختصر بالذاكرة",
+   "title_en": "A long chain, cached",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "جهازك يسأل مخزّنًا عوديًا",
+    "وهو يسأل الجذر ثم النطاق الأعلى ثم المسؤول",
+    "فكل طبقة تُغنيك عن السؤال الذي تحتها"
+   ],
+   "narration": "تحويل النطاق إلى عنوان رقمي يمرّ بسلسلة: جهازك يسأل مخزّنًا عوديًا، وهذا يسأل خوادم الجذر، فخادم النطاق الأعلى، ثم الخادم المسؤول عن النطاق. سلسلة طويلة ومكلفة، ولا معنى لتكرارها مع كل طلب. ولهذا يُخزَّن الجواب في أكثر من طبقة: نظام التشغيل يحتفظ بذاكرة محلية، والمتصفّح كذلك، والمخزّن العودي عند مزوّد الخدمة يحتفظ بذاكرته أيضًا.",
+   "duration": 29,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-caching-live-p05",
+   "kicker": "مستوى العتاد",
+   "kicker_en": "The hardware level",
+   "title": "من الذاكرة الأولى إلى القرص",
+   "title_en": "From main memory to disk",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "ذاكرات صغيرة داخل المعالج",
+    "ثم الذاكرة الرئيسية، ثم القرص",
+    "والوصول إلى أي عنوان فيها بالزمن نفسه"
+   ],
+   "narration": "داخل المعالج ذاكرات صغيرة متعدّدة المستويات، ثم الذاكرة الرئيسية، ثم القرص. وسبب وجودها أن الوصول إلى الذاكرة الرئيسية أسرع بكثير من الوصول إلى القرص، وأن المعالج يتوقّع ما سيُقرأ تاليًا فينقل كتلة كاملة إلى ذاكرة قريبة، ولهذا يكون المرور على مصفوفة بالترتيب أسرع من القفز فيها.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-caching-live-p06",
+   "kicker": "لماذا تهمّك",
+   "kicker_en": "Why it matters to you",
+   "title": "الذاكرة الرئيسية هي بيت أدواتك",
+   "title_en": "Main memory holds your tools",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "أدوات التخزين المؤقت الشائعة تحفظ فيها",
+    "والوصول إلى أي عنوان يكلّف الزمن نفسه",
+    "بخلاف القرص الذي يحرّك رأسًا ليجد الموضع"
+   ],
+   "narration": "أهم طبقة لهندسة الخلفية هي الذاكرة الرئيسية، لأن أدوات التخزين المؤقت الشائعة تحفظ بياناتها فيها. وهي سريعة لأن الوصول إلى أي عنوان فيها يكلّف الزمن نفسه تقريبًا، بخلاف القرص الميكانيكي الذي يحرّك رأسًا ليجد الموضع. وهذا الفرق هو ما يجعل القراءة من الذاكرة قرارًا معماريًا لا تحسينًا صغيرًا.",
+   "duration": 27,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-caching-live-p07",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "طبقات فوق بعضها",
+   "title_en": "Layers on layers",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الشبكة تحفظ قريبًا من المستخدم",
+    "والنظام يحفظ جواب الأسماء",
+    "والعتاد يحفظ ما سيُقرأ تاليًا"
+   ],
+   "narration": "ما يبقى أن التخزين المؤقت ليس مكانًا واحدًا: الشبكة تحفظ قريبًا من المستخدم، ونظام التشغيل والمتصفّح يحفظان جواب الأسماء، والعتاد يحفظ ما يتوقّع قراءته تاليًا. وكل طبقة تُغنيك عن السؤال الذي تحتها، فتعرف أين تبحث حين يتأخّر شيء.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-caching-live-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الإبطال والتقادم: مقايضات التخزين المؤقت",
+   "title_en": "Invalidation, staleness and the tradeoffs",
+   "title_px": 56,
+   "byline": "الفيديو الثالث عشر · الصلاحية والتخلّص من القديم",
+   "url": "/book/backend-first-principles/caching/invalidation-and-tradeoffs/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي يأتي الثمن: متى يصير المحفوظ قديمًا، وكيف يُبطَل، وأي مقايضة تقبلها بين السرعة والحداثة.",
+   "duration": 14,
+   "reveal_at": "auto"
+  }
+ ]
+}

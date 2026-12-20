@@ -1,0 +1,183 @@
+{
+ "id": "backend-first-principles/concurrency--race-conditions",
+ "book": "backend-first-principles",
+ "title": "Race conditions survive a single thread (حالة السباق لا تختفي بخيط واحد)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter twenty-three · Concurrency (الفصل الثالث والعشرون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/concurrency--race-conditions.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-concurrency-race-p01",
+   "eyebrow": "الفصل الثالث والعشرون · التزامن",
+   "eyebrow_en": "Chapter twenty-three · Concurrency",
+   "title": "حالة السباق لا تختفي بخيط واحد",
+   "title_en": "Races without threads",
+   "title_px": 84,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "الحدس يقول إن الخيط الواحد في مأمن. والحدس خاطئ.",
+   "stats": [
+    {
+     "value": "2",
+     "label": "مهمّتان تتشابكان"
+    },
+    {
+     "value": "1",
+     "label": "نقطة تسليم في كل انتظار"
+    },
+    {
+     "value": "3",
+     "label": "علامات تحذير"
+    }
+   ],
+   "narration": "الخطأ الكلاسيكي في التزامن: متغيّر يبدأ بصفر، ومهمّتان تزيدانه في الوقت نفسه، فينتهي الناتج إلى واحد بدل اثنين. والحدس يقول إن هذا من مشكلات الخيوط المتعدّدة، وإن نموذج الخيط الواحد في مأمن منه. هذا الدرس عن سبب خطأ هذا الحدس.",
+   "duration": 23,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-concurrency-race-p02",
+   "kicker": "المثال",
+   "kicker_en": "The example",
+   "title": "عدّاد ينتهي إلى واحد",
+   "title_en": "A counter that lands on one",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "كل مهمّة قرأت الصفر",
+    "ثم كتبت واحدًا",
+    "فمحا الثاني أثر الأول"
+   ],
+   "narration": "في المثال متغيّر يبدأ بصفر، ومهمّتان تزيدانه. تصل النتيجة إلى واحد بدل اثنين، والسبب أن كل مهمّة قرأت الصفر، ثم كتبت واحدًا، فمحا الثاني أثر الأول. ولم يخطئ أحد في سطر: كل واحدة كتبت ما حسبته صحيحًا، والخطأ في الترتيب الذي وصلت به القراءة والكتابة.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-concurrency-race-p03",
+   "kicker": "السبب",
+   "kicker_en": "The cause",
+   "title": "الانتظار نقطة تسليم",
+   "title_en": "A wait hands control over",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "كل موضع انتظار فرصة لمهمّة أخرى",
+    "فالمهمّة الثانية تعمل من أولها",
+    "وكل واحدة تكمل على قيمة قديمة"
+   ],
+   "narration": "في الشيفرة غير المتزامنة، كل موضع انتظار نقطة يمكن أن تنتقل فيها السيطرة إلى مهمّة أخرى. فالمهمّة الأولى تقرأ الرصيد، ثم تنتظر، فتُنفَّذ الثانية من أولها، فتقرأ الرصيد نفسه، ثم يُكمل كلٌّ منهما على أساس قيمة قديمة. وبهذا يلتقي الخيط الواحد بنفسه في مكانين.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-concurrency-race-p04",
+   "kicker": "المثال الثاني",
+   "kicker_en": "The second example",
+   "title": "رصيد مئة، وسحبان",
+   "title_en": "One hundred, two withdrawals",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "كل سحب يتحقّق أن الرصيد يكفي",
+    "ثم ينتظر قبل أن يخصم",
+    "فينتهي الرصيد سالبًا بمئة"
+   ],
+   "narration": "لهذا تظهر في الرسم عملية سحب مرّتين على رصيد مئة: كل واحدة تتحقّق من أن الرصيد يكفي، ثم تنتظر، ثم تخصم، فينتهي الرصيد سالبًا بمئة. ولا خطأ في السطر الواحد، الخطأ في المسافة بين التحقّق والخصم. وتلك المسافة هي كل ما تحتاجه ليقع الخطأ.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-concurrency-race-p05",
+   "kicker": "الحماية",
+   "kicker_en": "The protection",
+   "title": "حيث تُقرأ القيمة وتُكتب معًا",
+   "title_en": "Read and write in one step",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "شرط داخل جملة التحديث نفسها",
+    "أو معاملة تقفل الصفّ حتى تنتهي",
+    "والقفل في ذاكرة العملية لا يحمي نسختين"
+   ],
+   "narration": "الحماية تكون حيث تُقرأ القيمة وتُكتب في عملية لا تتجزّأ: شرط داخل جملة التحديث نفسها، أو معاملة تقفل الصفّ حتى تنتهي، أو عملية ذرّية في المخزن. أما القفل في ذاكرة العملية فلا يحمي شيئًا إن كانت عندك نسختان من الخادم، لأن كل نسخة تقفل نسختها ولا ترى الأخرى.",
+   "duration": 27,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-concurrency-race-p06",
+   "kicker": "العلامات",
+   "kicker_en": "The warning signs",
+   "title": "ثلاث علامات تكشفه قبل الإنتاج",
+   "title_en": "Three signs",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "تحقّق ثم نفّذ بينهما انتظار",
+    "قراءة قيمة ثم كتابتها بدل تعديلها",
+    "وعدّاد في الذاكرة تزيده طلبات متعدّدة"
+   ],
+   "narration": "ثلاث علامات تكشف هذا النوع قبل أن يظهر في الإنتاج: نمط تحقّق ثم نفّذ بينهما انتظار، وقراءة قيمة ثم كتابتها بدل تعديلها في مكانها، وعدّاد في الذاكرة تزيده طلبات متعدّدة. وإن وجدت واحدة منها فاسأل: هل يمكن أن يتسلّل طلب آخر بين السطرين؟",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-concurrency-race-p07",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "المسافة بين القراءة والكتابة",
+   "title_en": "The gap between read and write",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "التداخل يحتاج انتظارًا لا خيوطًا",
+    "والحماية عملية لا تتجزّأ",
+    "والقفل المحلّي لا يعبر النسخ"
+   ],
+   "narration": "ما يبقى أن حالة السباق لا تحتاج خيوطًا متعدّدة: يكفيها انتظار بين قراءة وكتابة. والحماية أن تجعل القراءة والكتابة عملية واحدة في المكان الذي يحفظ البيانات، لا في ذاكرة العملية التي تنتهي بانتهائها.",
+   "duration": 20,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-concurrency-race-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "لماذا لا يكفي قرص الخادم",
+   "title_en": "Why the server's own disk is not enough",
+   "title_px": 56,
+   "byline": "الفيديو الرابع والعشرون · تخزين الكائنات: ما تحتاج معرفته، الجزء الأول",
+   "url": "/book/backend-first-principles/object-storage/index/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+   "narration": "ينتهي الفصل هنا. في الفصل التالي ينتقل السؤال من التزامن إلى المكان: لماذا لا يكفي قرص الخادم لملفات المستخدمين، وما الذي يفعله تخزين الكائنات بدلًا منه.",
+   "duration": 17,
+   "reveal_at": "auto"
+  }
+ ]
+}

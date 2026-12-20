@@ -1,0 +1,164 @@
+{
+ "id": "backend-first-principles/databases--transactions",
+ "book": "backend-first-principles",
+ "title": "Transactions (المعاملات)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter twelve · Databases (الفصل الثاني عشر)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/databases--transactions.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-databases-transactions-p01",
+   "eyebrow": "الفصل الثاني عشر · قواعد البيانات",
+   "eyebrow_en": "Chapter twelve · Databases",
+   "title": "المعاملة: كلها أو لا شيء",
+   "title_en": "All of it, or none",
+   "title_px": 88,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "الفرق بينها وبين الأوامر المفردة يظهر عند الفشل، لا عند النجاح.",
+   "stats": [
+    {
+     "value": "2",
+     "label": "حالتان: تثبيت أو إلغاء"
+    },
+    {
+     "value": "2",
+     "label": "سؤالان: الذرّية والعزل"
+    },
+    {
+     "value": "3",
+     "label": "مستويات عزل"
+    }
+   ],
+   "narration": "المعاملة مجموعة أوامر تُنفَّذ كوحدة: إمّا وقعت كلها، وإمّا لم يقع منها شيء. تفتحها بأمر البدء وتغلقها بأمر التثبيت، وما بينهما إمّا يُثبَّت كله أو يُلغى كله. والفرق بينها وبين الأوامر المفردة يظهر عند الفشل، لا عند النجاح، ولهذا لا تراه في الاختبار السعيد.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-databases-transactions-p02",
+   "kicker": "المثال",
+   "kicker_en": "The example",
+   "title": "كتابتان، وإحداهما تفشل",
+   "title_en": "Two writes, one fails",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "مشروع يُكتب ثم عضو يُكتب",
+    "والثانية تفشل لأن المستخدم غير موجود",
+    "فبلا معاملة يبقى المشروع وحده"
+   ],
+   "narration": "خذ مشروعًا وعضوًا يُكتبان في خطوتين. لو فشلت الثانية بلا معاملة، بقي المشروع في القاعدة وحده، والطلب الذي فشل لم يقصد أن يتركه. ثم يعيد المستخدم المحاولة، فيجد مشروعين. وهكذا لا تظهر المشكلة في الطلب الأول، بل في الأثر الذي تركه بعد أن فشل.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-databases-transactions-p03",
+   "kicker": "التراجع",
+   "kicker_en": "The rollback",
+   "title": "التراجع يمحو الاثنين",
+   "title_en": "The rollback undoes both",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الجملة الثانية تفشل داخل المعاملة",
+    "فيُلغى كل ما سبقها",
+    "ولا يبقى للمشروع أثر"
+   ],
+   "narration": "داخل المعاملة تفشل الجملة الثانية، فيُلغى كل ما سبقها، ولا يبقى للمشروع أثر. فتبقى القاعدة في حالة واحدة تعرفها: إمّا المشروع وعضوّه، وإمّا لا شيء. وهذا معنى الذرّية: لا خطوة وسطى يراها أحد، ولا حالة نصف مكتوبة تنتظر من يصلحها.",
+   "duration": 23,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-databases-transactions-p04",
+   "kicker": "العزل",
+   "kicker_en": "Isolation",
+   "title": "ماذا يرى غيرك وأنت داخل",
+   "title_en": "What others see meanwhile",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "كل معاملة تعمل على صورة متّسقة",
+    "لا على كتابة نصف مكتملة",
+    "والصرامة تُشترى من التزامن"
+   ],
+   "narration": "السؤال الثاني: ماذا يرى غيرك وأنت داخل معاملتك؟ العزل أن تعمل كل معاملة على صورة متّسقة، لا على كتابة نصف مكتملة. والصرامة تُشترى من التزامن: فكلما شدّدت المستوى قلّ ما يمكن أن يجري في الوقت نفسه، وانتظرت المعاملات بعضها أكثر.",
+   "duration": 23,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-databases-transactions-p05",
+   "kicker": "المستويات",
+   "kicker_en": "The levels",
+   "title": "من المقروء المثبّت إلى التسلسلي",
+   "title_en": "From committed to serial",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الافتراضي يقرأ ما ثُبّت فقط",
+    "والمتكرّر يثبّت الصورة في المعاملة",
+    "والتسلسلي يمنع التداخل كلّه"
+   ],
+   "narration": "بوسغريس يعمل افتراضيًا بمستوى قراءة ما ثُبّت، ويشدّد إلى القراءة المتكرّرة أو التسلسلية حين تحتاج قراءةً لا تتغيّر تحت يدك. والاختيار ليس تفضيلًا: كل مستوى يشتري ضمانًا ويدفع من التزامن، فاختر أقلّ ضمان يكفيك لا أعلى ضمان موجود.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-databases-transactions-p06",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "وحدة لا تتجزّأ",
+   "title_en": "One indivisible unit",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الذرّية تمنع الحالة النصفية",
+    "والعزل يمنع أن تقرأ نصفها",
+    "والمستوى قرار تدفعه من التزامن"
+   ],
+   "narration": "ما يبقى أن المعاملة وعدان: أن الخطوات كلها تقع أو لا تقع، وأن أحدًا لا يرى نصفها. وأكثر ما يُنسى أن الفشل هو الحالة التي تُختبر فيها، لا النجاح، وأن مستوى العزل قرار معماري لا إعداد افتراضي.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-databases-transactions-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الربط بين الجداول وثمنه",
+   "title_en": "Joins and what they cost",
+   "title_px": 56,
+   "byline": "القسم التالي · الربط بين الجداول وثمنه",
+   "url": "/book/backend-first-principles/databases/joins/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل من الكتابة إلى القراءة: كيف نعيد المستخدم وملفه في ردّ واحد، وما الذي يكلّفه هذا الربط.",
+   "duration": 15,
+   "reveal_at": "auto"
+  }
+ ]
+}

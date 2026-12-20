@@ -1,0 +1,202 @@
+{
+ "id": "backend-first-principles/error-handling--propagating-and-classifying",
+ "book": "backend-first-principles",
+ "title": "Carrying an error up without losing its meaning (رفع الخطأ إلى الأعلى دون أن يفقد معناه)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter sixteen · Error handling (الفصل السادس عشر)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/error-handling--propagating-and-classifying.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-error-propagate-p01",
+   "eyebrow": "الفصل السادس عشر · معالجة الأخطاء",
+   "eyebrow_en": "Chapter sixteen · Error handling",
+   "title": "رفع الخطأ دون أن يفقد معناه",
+   "title_en": "Carry it up intact",
+   "title_px": 88,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "لا كل خطأ يُعالج في مكان وقوعه.",
+   "stats": [
+    {
+     "value": "4",
+     "label": "طبقات قد يقع فيها الخطأ"
+    },
+    {
+     "value": "3",
+     "label": "أخطاء في طلب واحد"
+    },
+    {
+     "value": "1",
+     "label": "مكان يقرأها كلها"
+    }
+   ],
+   "narration": "لا كل خطأ يُعالج في مكان وقوعه. بعضها يحتاج أن يصعد إلى طبقة أعلى، لأن هناك سياق أكبر: من أي طلب جاء، ومن أي مستخدم، وما الذي يجب أن يراه المستخدم. والدرس عن الطريق الذي يصعد به الخطأ، والمكان الذي يستقر فيه أخيرًا.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-error-propagate-p02",
+   "kicker": "الحدود",
+   "kicker_en": "The boundaries",
+   "title": "الصعود لا يكون بلا حدود",
+   "title_en": "Bounded ascent",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "عملية مستقلة ومهلة زمنية وطابور رسائل",
+    "تحمي كل خدمة جيرانها",
+    "فعطل في واحدة لا يمرّ إلى الأخرى"
+   ],
+   "narration": "الصعود لا يكون بلا حدود. فالخدمة المنفصلة عن غيرها بعملية مستقلة ومهلة زمنية وطابور رسائل تحمي جيرانها: عطل في واحدة لا يمرّ إلى الأخرى. هذه الحدود هي ما يمنع خطأً واحدًا من أن يصير عطلًا شاملًا، وهي التي تجعل صعود الخطأ نقلًا لمعنى لا انتشارًا لعدوى.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-error-propagate-p03",
+   "kicker": "المسار",
+   "kicker_en": "The path",
+   "title": "أربع طبقات قد تخطئ",
+   "title_en": "Four layers that can fail",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "التوجيه ثم المعالج الذي يتحقق",
+    "ثم خدمة تنسّق بين استدعاءات",
+    "ثم مستودع ينفّذ استعلامًا واحدًا"
+   ],
+   "narration": "المسار المعتاد في تطبيق خلفية يبدأ من التوجيه، ثم المعالج الذي يقرأ الحمولة ويتحقق منها، ثم خدمة تنسّق بين عدة استدعاءات، ثم مستودع ينفّذ استعلامًا واحدًا. والخطأ قد يظهر في أي واحدة منها، وكل واحدة تعرف عن الخطأ شيئًا لا تعرفه الأخرى.",
+   "duration": 24,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-error-propagate-p04",
+   "kicker": "المصيدة",
+   "kicker_en": "The trap",
+   "title": "طبقة أخيرة ترى كل شيء",
+   "title_en": "One layer sees all",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "برمجية وسيطة ترى كل طلب وكل ردّ",
+    "فيها تُقرأ الأخطاء وتُصنَّف",
+    "ويُبنى الردّ في مكان واحد لا في كل مكان"
+   ],
+   "narration": "الفكرة أن كل هذه الأخطاء تُرفع إلى طبقة أخيرة واحدة: برمجية وسيطة ترى كل طلب وكل ردّ. فيها تُقرأ الأخطاء وتُصنَّف، ويُبنى الردّ المناسب في مكان واحد لا في كل مكان. ولهذا تُسمّى مصيدة: لا مسار يفلت منها، ولا خطأ يخرج من التطبيق بلا أن يمرّ بها.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-error-propagate-p05",
+   "kicker": "المثال",
+   "kicker_en": "The example",
+   "title": "ثلاثة أخطاء في طلب واحد",
+   "title_en": "Three errors, one request",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "اسم أطول من الحدّ يرفضه التحقق",
+    "واسم مكرّر تردّه القاعدة بخطأ تفرّد",
+    "ومعرّف غير موجود فيردّ لا صفوف"
+   ],
+   "narration": "تخيّل واجهة لإنشاء كتاب: اسم إلزامي لا يزيد على خمس مئة حرف، ووصف اختياري. في هذا الطلب وحده يمكن أن تقع ثلاثة أخطاء مختلفة: المستخدم أرسل اسمًا من سبع مئة حرف، فالتحقق في المعالج يرفضه؛ والاسم مطابق لكتاب موجود، فتردّ القاعدة بخطأ تفرّد؛ والواجهة طلبت كتابًا بمعرّف غير موجود، فتردّ القاعدة بأنه لا توجد صفوف. ثلاثة أخطاء من ثلاث طبقات، وكلها تصعد إلى المكان نفسه.",
+   "duration": 34,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-error-propagate-p06",
+   "kicker": "الترجمة",
+   "kicker_en": "The translation",
+   "title": "كل خطأ إلى ردّه",
+   "title_en": "Each error to its answer",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "خطأ الإدخال: أربع مئة ورسائل الحقول",
+    "والتفرّد: أربع مئة برسالة أنه موجود",
+    "ولا صفوف أو مفتاح أجنبي: أربع مئة وأربعة"
+   ],
+   "narration": "الخطأ الأول خطأ إدخال، فردّه أربع مئة مع رسائل الحقول التي يجب إصلاحها. والثاني أيضًا سببه بيانات المستخدم، لكن القاعدة وحدها تعرف التفرّد، فيُترجم إلى أربع مئة برسالة تقول إن الكتاب موجود. والثالث يعني أن المورد المطلوب غير موجود، فردّه أربع مئة وأربعة برسالة تحمل المعرّف. وإن أضفت كتابًا بمعرّف مؤلف غير موجود، فالقاعدة تردّ بخطأ مفتاح أجنبي، ويُترجم إلى أربع مئة وأربعة أيضًا.",
+   "duration": 33,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-error-propagate-p07",
+   "kicker": "الاحتياط",
+   "kicker_en": "The fallback",
+   "title": "ما لا تعرف تصنيفه",
+   "title_en": "What you cannot classify",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "يبقى في النهاية خمس مئة برسالة عامة",
+    "ولا يُترك بلا ردّ",
+    "وهذه هي القيمة الكبرى: لا مسار يفلت"
+   ],
+   "narration": "أي خطأ لا تعرف كيف تصنّفه يبقى في النهاية خمس مئة برسالة عامة. وهذه هي القيمة الكبرى: لا يوجد مسار يفلت، ولا خطأ يترك الطلب معلّقًا بلا ردّ. والتصنيف نفسه صار معروفًا في مكان واحد، فإضافة نوع خطأ جديد تعديل في موضع واحد لا في كل استدعاء.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-error-propagate-p08",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "معنى يصعد، وردّ ينزل",
+   "title_en": "Meaning up, response down",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الخطأ يحمل سياقه إلى الأعلى",
+    "والحدود تمنع انتشاره بين الخدمات",
+    "وطبقة واحدة تصنّفه وتبني الردّ"
+   ],
+   "narration": "ما يبقى أن الخطأ يصعد بمعناه لا بتفاصيله، وأن الحدود بين الخدمات تمنع خطأً واحدًا من أن يصير عطلًا شاملًا، وأن طبقة واحدة في النهاية هي التي تعرف كل نوع خطأ وتبني الردّ المناسب له.",
+   "duration": 21,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-error-propagate-p09",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "ما تقوله للمستخدم وما لا تقوله أبدًا",
+   "title_en": "Mapping errors to responses, and what not to reveal",
+   "title_px": 56,
+   "byline": "القسم التالي · ما تقوله للمستخدم وما لا تقوله أبدًا",
+   "url": "/book/backend-first-principles/error-handling/responding-and-mapping/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي يأتي سؤال الصياغة: ما الذي يُقال للمستخدم، وما الذي لا يُقال أبدًا، وما الذي لا يُكتب في السجلّات أيضًا.",
+   "duration": 16,
+   "reveal_at": "auto"
+  }
+ ]
+}

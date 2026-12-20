@@ -1,0 +1,221 @@
+{
+ "id": "backend-first-principles/error-handling--preventing-and-detecting",
+ "book": "backend-first-principles",
+ "title": "Preventing errors and catching them early (أخطاء الإعدادات، والكشف قبل أن ينتشر الخطأ)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter sixteen · Error handling (الفصل السادس عشر)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/error-handling--preventing-and-detecting.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-error-prevent-p01",
+   "eyebrow": "الفصل السادس عشر · معالجة الأخطاء",
+   "eyebrow_en": "Chapter sixteen · Error handling",
+   "title": "الكشف قبل أن ينتشر الخطأ",
+   "title_en": "Catch it early",
+   "title_px": 88,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "أخطاء لا علاقة لها بالمنطق ولا بالقاعدة.",
+   "stats": [
+    {
+     "value": "2",
+     "label": "حالتان للسقوط"
+    },
+    {
+     "value": "4",
+     "label": "أنواع من الفحص"
+    },
+    {
+     "value": "3",
+     "label": "ما تراقبه معًا"
+    }
+   ],
+   "narration": "هناك نوع من الأخطاء لا علاقة له بالمنطق ولا بقاعدة البيانات: خطأ الإعدادات. متغيّر بيئة أُضيف في التطوير ونُسي في الإنتاج، أو قيمة مكتوبة بخطأ، أو مخزن أسرار لم يُقرأ. ويظهر هذا النوع عادة عند الانتقال بين بيئة وأخرى، وله حالتان، إحداهما أفضل بكثير.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-error-prevent-p02",
+   "kicker": "الحالتان",
+   "kicker_en": "The two outcomes",
+   "title": "سقوط عند الإقلاع أو عند الطلب",
+   "title_en": "At boot, or on a request",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "إن فحص التطبيق إعداداته سقط عند الإقلاع",
+    "والنسخة القديمة تبقى تعمل ويظهر السبب",
+    "وإن لم يفحص عمل ثم أسقط أول طلب"
+   ],
+   "narration": "إن كان تطبيقك يفحص إعداداته الإلزامية قبل أن يبدأ الخدمة، فسيسقط عند الإقلاع، وتبقى النسخة القديمة تعمل، ويظهر لك السبب فورًا. وإن لم يكن يفحصها، فسيعمل، ثم يسقط عند أول طلب يلمس الإعداد الناقص، ويرى المستخدم خطأ لا معنى له. والقاعدة واضحة: افحص كل إعداد إلزامي قبل أن تستقبل أول طلب، وإن كان ناقصًا أو فاسدًا فأوقف الإقلاع وقل السبب.",
+   "duration": 32,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-error-prevent-p03",
+   "kicker": "فحص الصحة",
+   "kicker_en": "The health check",
+   "title": "حيّ لا يعني أنّه يعمل",
+   "title_en": "Alive is not working",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "مسار بسيط يعيد النجاح ما دام الخادم حيًّا",
+    "لكنه لا يكفي وحده",
+    "فالخادم قد يكون حيًّا ولا يؤدي عمله"
+   ],
+   "narration": "الكشف المسبق هو أفضل معالجة، ومن أدواته فحص الصحة: مسار بسيط يعيد النجاح ما دام الخادم حيًّا. لكنه لا يكفي، لأن الخادم قد يكون حيًّا وهو لا يؤدي عمله: العملية تعمل، والمنفذ مفتوح، ولا شيء يعمل تحته. ولهذا يُضاف إليه ما يفحص الأجزاء التي يعتمد عليها.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-error-prevent-p04",
+   "kicker": "ما يُفحص تحته",
+   "kicker_en": "What to check below",
+   "title": "القاعدة والخدمات والوظيفة",
+   "title_en": "Database, services, function",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "هل يتصل التطبيق بقاعدته",
+    "وهل الاستعلام النموذجي ما زال في زمنه",
+    "ومعاملة تجريبية عند مزوّد الدفع"
+   ],
+   "narration": "يُضاف إلى فحص الصحة فحص القاعدة: هل يتصل التطبيق بها؟ وهل الاستعلامات النموذجية ما زالت في زمنها المعتاد، أم تحوّلت من نصف ثانية إلى أربع؟ وفحص الخدمات الخارجية: معاملة تجريبية عند مزوّد الدفع، ورسالة إلى بريد داخلي عند مزوّد البريد، ورمز تجريبي عند مزوّد المصادقة. ثم فحص الوظيفة الأساسية: هل حُمّلت الإعدادات؟ وهل ذاكرات التخزين المؤقت المطلوبة جاهزة؟",
+   "duration": 31,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-error-prevent-p05",
+   "kicker": "المراقبة",
+   "kicker_en": "Monitoring",
+   "title": "ثلاثة معًا لا نسبة أخطاء وحدها",
+   "title_en": "Three together",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الأخطاء من كل نوع ومن كل طبقة",
+    "والأداء: زمن الاستجابة واستهلاك الموارد",
+    "والمقاييس التجارية: عدد العمليات الناجحة"
+   ],
+   "narration": "المراقبة تكشف الخطأ وهو يقع، وتعطيك ما تحتاجه لفهمه. وأهم نقطة فيها ألّا تكتفي بنسبة الأخطاء: فتدهور الأداء يسبق الفشل عادة، وارتفاع زمن الاستجابة إشارة مبكرة. ولهذا تراقب ثلاثة معًا: الأخطاء من كل نوع ومن كل طبقة، والأداء كزمن الاستجابة واستهلاك الموارد، والمقاييس التجارية كعدد العمليات الناجحة.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-error-prevent-p06",
+   "kicker": "الإشارة الخفية",
+   "kicker_en": "The quiet signal",
+   "title": "أخطاء طبيعية ومعاملات أقل",
+   "title_en": "Normal errors, fewer deals",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "انخفاض المعاملات مع نسبة أخطاء طبيعية",
+    "يعني أن العطل في مكان لا يسجّل خطأً",
+    "فالمقياس التجاري هو ما يكشفه"
+   ],
+   "narration": "انخفاض المعاملات الناجحة مع نسبة أخطاء طبيعية يعني أن العطل في مكان لا يُسجّل خطأً صريحًا. وهذا النوع أخطر ما في المراقبة، لأن كل لوحة تبدو سليمة: الخادم يردّ بسرعة، والأخطاء قليلة، والناس لا يشترون. ولهذا يُراقب العدد الذي يهمّ العمل لا العدد الذي يريح الخادم.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-error-prevent-p07",
+   "kicker": "الردّ الأول",
+   "kicker_en": "The first response",
+   "title": "ما يُعاد وما يُحتوى",
+   "title_en": "Retry, or contain",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "ما يُتعافى منه يُعاد بفواصل متزايدة",
+    "بشرط ألّا يزيد ضغطًا على نظام مثقل",
+    "وما لا يُتعافى منه يُحتوى ويتدهور بلطف"
+   ],
+   "narration": "الخطأ الواحد قد يكون حادثًا عابرًا أو كارثة، والفرق في الغالب هو ردّك الأول. فإن كان الخطأ قابلًا للتعافي، كإرسال بريد أو نفاد اتصالات من المجمّع، فالإعادة بفواصل متزايدة حلّ جيد، بشرط ألّا تزيد ضغطًا على نظام مثقل أصلًا. وإن كان غير قابل للتعافي، فالأفضل احتواء الضرر والتدهور اللطيف: خدمة من بيانات مخزّنة، أو تعطيل ميزة غير أساسية.",
+   "duration": 31,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-error-prevent-p08",
+   "kicker": "ما يحتاج إنسانًا",
+   "kicker_en": "What needs a human",
+   "title": "خطوات مكتوبة قبل الحاجة",
+   "title_en": "Write it before you need it",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "بعض الأخطاء تحتاج تدخّلًا بشريًّا",
+    "فتُكتب خطواتها وتُختبر مسبقًا",
+    "لا أن تُبتكر في منتصف الليل"
+   ],
+   "narration": "بعض الأخطاء في الحالتين تحتاج تدخّلًا بشريًّا، وتلك تُكتب خطواتها وتُختبر قبل أن تحتاجها في منتصف الليل. والفرق بين فريقين عند العطل ليس معرفتهما بالكود، بل وجود ورقة تقول من يفعل ماذا بالترتيب، وقد جُرّبت مرة في وقت هادئ.",
+   "duration": 23,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-error-prevent-p09",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "اسقط مبكرًا وارصد أكثر",
+   "title_en": "Fail early, watch more",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الإعداد الناقص يُكشف عند الإقلاع",
+    "والحيّ لا يعني أنه يعمل",
+    "والمقياس التجاري يكشف ما لا تسجّله الأخطاء"
+   ],
+   "narration": "ما يبقى أن أرخص خطأ هو الذي يُكشف قبل أن يصل إلى مستخدم: إعداد يُفحص عند الإقلاع، وفحص صحة ينظر تحت العملية، وثلاثة أنواع من المراقبة، وخطوات مكتوبة لما يحتاج إنسانًا.",
+   "duration": 20,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-error-prevent-p10",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "رفع الخطأ إلى الأعلى دون أن يفقد معناه",
+   "title_en": "Carrying an error up without losing its meaning",
+   "title_px": 56,
+   "byline": "القسم التالي · رفع الخطأ إلى الأعلى دون أن يفقد معناه",
+   "url": "/book/backend-first-principles/error-handling/propagating-and-classifying/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي يبدأ الخطأ رحلته إلى الأعلى: كيف يصعد من الطبقة التي وقع فيها إلى طبقة واحدة تعرف أن تصنّفه.",
+   "duration": 15,
+   "reveal_at": "auto"
+  }
+ ]
+}

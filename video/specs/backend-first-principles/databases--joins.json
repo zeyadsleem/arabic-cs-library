@@ -1,0 +1,164 @@
+{
+ "id": "backend-first-principles/databases--joins",
+ "book": "backend-first-principles",
+ "title": "Joins and what they cost (الربط بين الجداول وثمنه)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter twelve · Databases (الفصل الثاني عشر)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/databases--joins.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-databases-joins-p01",
+   "eyebrow": "الفصل الثاني عشر · قواعد البيانات",
+   "eyebrow_en": "Chapter twelve · Databases",
+   "title": "الربط بين الجداول وثمنه",
+   "title_en": "Joins and their price",
+   "title_px": 88,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "نداء واحد بدل نداءين، وثمن يُدفع في القاعدة.",
+   "stats": [
+    {
+     "value": "2",
+     "label": "نوعان من الربط"
+    },
+    {
+     "value": "1",
+     "label": "ردّ واحد"
+    },
+    {
+     "value": "1",
+     "label": "فهرس يغني عن المسح"
+    }
+   ],
+   "narration": "فُصل ملف المستخدم في جدول آخر، وبقي السؤال: كيف نعيد المستخدم وملفه في ردّ واحد؟ لو قرأت الجدولين بنداءين، صار للواجهة نداءان ولكل نداء زمنه. والربط يجمعهما في استعلام واحد، وهذا الدرس عن شكل الربط وثمنه.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-databases-joins-p02",
+   "kicker": "النوعان",
+   "kicker_en": "The two kinds",
+   "title": "الداخلي يسقط من لا ملف له",
+   "title_en": "The inner join drops rows",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الربط الداخلي يشترط صفًّا في الجدولين",
+    "فيسقط من لم ينشئ ملفه بعد",
+    "والأيسر يحفظ صفّ المستخدم دائمًا"
+   ],
+   "narration": "الربط الداخلي يشترط صفًّا في الجدولين، فيسقط من لم ينشئ ملفه بعد. والربط الأيسر يحفظ صفّ المستخدم ولو لم يكن له ملف، وهو ما نحتاجه: المستخدم موجود سواء كتب نبذة أم لم يكتب. والفرق بينهما ليس تفصيلًا في الصياغة، بل فرق في من يظهر في القائمة.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-databases-joins-p03",
+   "kicker": "الشكل",
+   "kicker_en": "The shape",
+   "title": "الملف يصير عمودًا واحدًا",
+   "title_en": "The profile becomes a column",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "صفّ الملف يُحوَّل إلى قيمة واحدة",
+    "فتصل بيانات المستخدم وملفه معًا",
+    "من قراءة واحدة لا من قراءتين"
+   ],
+   "narration": "في المثال يُحوَّل صفّ الملف إلى عمود واحد داخل صفّ المستخدم، فيصل الردّ كاملًا من قراءة واحدة. وهذا يحلّ مشكلة النداءين: الواجهة لا تنتظر جوابين ولا تجمع بينهما، والخادم لا يفتح على القاعدة اتصالًا ثانيًا لكل مستخدم في القائمة.",
+   "duration": 23,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-databases-joins-p04",
+   "kicker": "الثمن",
+   "kicker_en": "The price",
+   "title": "لكل صفّ بحث عن صفوفه",
+   "title_en": "A lookup per row",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "بلا فهرس لا طريق مباشر",
+    "فإمّا مسح الجدول لكل مستخدم",
+    "وإمّا بناء جدول تجزئة مرة واحدة"
+   ],
+   "narration": "لكل صفّ في جدول المستخدمين تحتاج القاعدة أن تجد صفوفه في جدول الملفات. وبلا فهرس على عمود المستخدم لا طريق مباشر: إمّا أن تقرأ جدول الملفات كله لكل مستخدم، وإمّا أن تبنيه في جدول تجزئة مرة واحدة. والاثنان يعملان، لكن ثمنهما يظهر حين يكبر الجدول.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-databases-joins-p05",
+   "kicker": "الفهرس",
+   "kicker_en": "The index",
+   "title": "عمود المفتاح الأجنبي",
+   "title_en": "The foreign key column",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الفهرس يغني عن المسح والبناء",
+    "حين تبحث عن ملفات مستخدم واحد",
+    "ولهذا يُفهرس عمود الربط"
+   ],
+   "narration": "الفهرس يغني عن الاثنين حين تبحث عن ملفات مستخدم واحد، ولهذا يُفهرس عمود المفتاح الأجنبي. والربط نفسه ليس بطيئًا: البطيء أن تطلب من القاعدة أن تبحث بلا طريق، ثم تلوم الاستعلام بدل أن تضيف الطريق الذي ينقصه.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-databases-joins-p06",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "نداء واحد وطريق واحد",
+   "title_en": "One call, one path",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الأيسر يحفظ الصفّ الذي لا يقابل",
+    "والعمود الواحد يجمع الردّ",
+    "والفهرس يجعل البحث طريقًا لا مسحًا"
+   ],
+   "narration": "ما يبقى أن الربط قرار عن شكل الردّ وثمنه معًا: النوع الأيسر يحفظ الصفّ الذي لا يقابله شيء، والعمود الواحد يجمع الردّ، والفهرس على عمود الربط هو ما يفصل بين بحثٍ له طريق ومسحٍ كامل.",
+   "duration": 21,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-databases-joins-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "بيانات تجريبية واستعلامات تُكتب ببارامترات، مع الترقيم والتصفية",
+   "title_en": "Sample data, parameterised queries, pagination and filtering",
+   "title_px": 50,
+   "byline": "الفيديو الثاني عشر · بيانات تجريبية واستعلامات تُكتب ببارامترات",
+   "url": "/book/backend-first-principles/databases/transactions-and-queries/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي نملأ القاعدة ببيانات تجريبية، ونكتب استعلامات ببارامترات، مع الترقيم والتصفية.",
+   "duration": 12,
+   "reveal_at": "auto"
+  }
+ ]
+}

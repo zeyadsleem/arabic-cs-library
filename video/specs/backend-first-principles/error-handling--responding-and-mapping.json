@@ -1,0 +1,183 @@
+{
+ "id": "backend-first-principles/error-handling--responding-and-mapping",
+ "book": "backend-first-principles",
+ "title": "Mapping errors to responses, and what not to reveal (ما تقوله للمستخدم وما لا تقوله أبدًا)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter sixteen · Error handling (الفصل السادس عشر)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/error-handling--responding-and-mapping.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-error-respond-p01",
+   "eyebrow": "الفصل السادس عشر · معالجة الأخطاء",
+   "eyebrow_en": "Chapter sixteen · Error handling",
+   "title": "ما تقوله وما لا تقوله",
+   "title_en": "What to say, what to hide",
+   "title_px": 88,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "الرسالة التي تُخرج تفاصيل الداخل تخدم من يبحث عن ثغرة.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "معالج لكل الأخطاء"
+    },
+    {
+     "value": "1",
+     "label": "رسالة للحالتين في الدخول"
+    },
+    {
+     "value": "0",
+     "label": "بيانات حسّاسة في السجلّ"
+    }
+   ],
+   "narration": "لو تُرك لكل طبقة أن تردّ بنفسها، لصار كل استدعاء لقاعدة البيانات مسؤولًا عن فحص كل نوع خطأ ممكن: تفرّد، ومفتاح أجنبي، ولا صفوف. وأنت تكتب الفحص نفسه في كل مكان، وتنسى واحدًا في مكان واحد، فيخرج للمستخدم خطأ عام بدل رسالة مفهومة.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-error-respond-p02",
+   "kicker": "لماذا واحد",
+   "kicker_en": "Why one",
+   "title": "أقل نسيانًا وأقل تكرارًا",
+   "title_en": "Less to forget",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "المنطق كله في مكان واحد",
+    "ولا شرط يُنسى لأنه مكتوب مرة",
+    "ومكان واحد يعرف كل ما يمكن أن يقع"
+   ],
+   "narration": "المعالج الواحد يحلّ الأمرين معًا: كل المنطق في مكان واحد، ولا شرط يُنسى لأن الشرط مكتوب مرة. وهذه هي فكرة المصيدة الأخيرة: مكان واحد يعرف كل ما يمكن أن يقع، فتضيف نوع خطأ جديدًا بتعديل واحد، ولا تبحث في عشرة مواضع عن الفحص الناقص.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-error-respond-p03",
+   "kicker": "التسريب",
+   "kicker_en": "The leak",
+   "title": "لا تُسرّب الداخل",
+   "title_en": "Do not leak the inside",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "رسالة القاعدة تحمل أسماء الجداول والقيود",
+    "ولو أُرسلت كما هي صارت خريطة داخلية",
+    "فتساعد من يبحث عن ثغرة على محاولة أدقّ"
+   ],
+   "narration": "الخطأ الذي يصعد من القاعدة يحمل تفاصيل لا تخصّ المستخدم: أسماء الجداول، وأسماء القيود، وأسماء الفهارس. ولو أرسلتها كما هي، فقد أعطيت من يبحث عن ثغرة خريطة داخلية تساعد على محاولات أدقّ. ولهذا يُبنى الردّ من جديد: رسالة تخصّ المستخدم، لا نسخة من رسالة القاعدة.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-error-respond-p04",
+   "kicker": "الخطأ العام",
+   "kicker_en": "The generic error",
+   "title": "خمس مئة لا تقول شيئًا",
+   "title_en": "Five hundred says nothing",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "وصلت إليه بعد أن فحصت كل ما تعرفه",
+    "فما بقي لا يُقال",
+    "والتفاصيل تذهب إلى السجلّ وحده"
+   ],
+   "narration": "الخطأ خمس مئة بالذات يجب أن يكون عامًّا، لأنك وصلت إليه بعد أن فحصت كل ما تعرفه، فما بقي لا يُقال. والتفاصيل لا تختفي بلا أثر: تُكتب في السجلّ مع معرّف الطلب، فيقرأها من يعرف ماذا يبحث عنه، ولا يقرأها من يحاول أن يعرف شكل نظامك من الخارج.",
+   "duration": 27,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-error-respond-p05",
+   "kicker": "رسالة الدخول",
+   "kicker_en": "The login message",
+   "title": "رسالة واحدة للحالتين",
+   "title_en": "One message for both",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "لا يوجد مستخدم، أو كلمة المرور خاطئة",
+    "ولو اختلفت لعرف المهاجم أي بريد مسجّل",
+    "فيبدأ تجربة كلمات شائعة على حساب حقيقي"
+   ],
+   "narration": "في مسار تسجيل الدخول، الخطأ الأول الذي يخطر لك أن تقول لا يوجد مستخدم بهذا البريد ثم كلمة المرور خاطئة. وهذا خطأ في التصميم، لأنه يخبر المهاجم أي بريد مسجّل عندك. فبمجرد أن يعرف أن البريد موجود، يبدأ في تجربة كلمات مرور شائعة على حساب حقيقي. ولهذا تكون الرسالة واحدة في الحالتين، والمستخدم الشرعي يعرف بياناته.",
+   "duration": 30,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-error-respond-p06",
+   "kicker": "السجلّات",
+   "kicker_en": "The logs",
+   "title": "السجلّ يخرج أيضًا",
+   "title_en": "Logs leave the building",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "يُظنّ أنها داخلية ولا تخرج",
+    "وسجلّات كثيرة سُرّبت في حوادث معروفة",
+    "فلا بريد ولا كلمة مرور ولا مفاتيح"
+   ],
+   "narration": "يُظنّ أن السجلّات داخلية ولا تخرج، وهذا غير صحيح. الشركات الكبيرة تجمع سجلّات بجيجابايتات يوميًّا عبر خدمات متعددة، وسجلّات كثيرة سُرّبت في حوادث معروفة، وخرجت معها بيانات لا يجب أن تُسجَّل أصلًا. فالقاعدة: لا تُسجّل البريد ولا كلمة المرور ولا مفاتيح الواجهات ولا أرقام البطاقات، بل معرّف المستخدم الداخلي ومعرّف تتبّع للطلب.",
+   "duration": 28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-error-respond-p07",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "رسالة للمستخدم، وتفصيل للسجلّ",
+   "title_en": "One for the user, one for the log",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الردّ يُبنى من جديد لا يُنسخ",
+    "والرسالة لا تفرّق بين موجود وغير موجود",
+    "وما لا يُقال للمستخدم لا يُكتب في السجلّ بلا داعٍ"
+   ],
+   "narration": "ما يبقى أن الردّ يُبنى من جديد للمستخدم، وأن التفصيل يذهب إلى السجلّ مع معرّف الطلب، وأن أي رسالة تفرّق بين حساب موجود وحساب غير موجود هي دعوة لتجربة كلمات المرور. والقاعدة نفسها تنطبق على السجلّ، لأنه يخرج من نظامك كما تخرج الاستجابة.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-error-respond-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "ما هي الإعدادات وما ليست هي",
+   "title_en": "What configuration is, and what it is not",
+   "title_px": 56,
+   "byline": "الفيديو السابع عشر · إدارة الإعدادات بمستوى الإنتاج",
+   "url": "/book/backend-first-principles/configuration/index/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+   "narration": "ينتهي الفصل هنا. في الفصل التالي ينتقل السؤال من الأخطاء إلى ما يسبّب أكثرها: الإعدادات، وما هي وما ليست.",
+   "duration": 14,
+   "reveal_at": "auto"
+  }
+ ]
+}

@@ -1,0 +1,183 @@
+{
+ "id": "backend-first-principles/configuration--files-formats-and-precedence",
+ "book": "backend-first-principles",
+ "title": "Files, formats and which value wins (الملفات وصيغها وأي قيمة تفوز عند التعارض)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter seventeen · Configuration (الفصل السابع عشر)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/configuration--files-formats-and-precedence.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-configuration-files-p01",
+   "eyebrow": "الفصل السابع عشر · الإعدادات",
+   "eyebrow_en": "Chapter seventeen · Configuration",
+   "title": "أي قيمة تفوز",
+   "title_en": "Which value wins",
+   "title_px": 88,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "الطريق من المخزن إلى التطبيق، ثم الصيغة، ثم الأولوية.",
+   "stats": [
+    {
+     "value": "3",
+     "label": "صيغ للملفات"
+    },
+    {
+     "value": "3",
+     "label": "مصادر تُرتَّب بالأولوية"
+    },
+    {
+     "value": "4",
+     "label": "بيئات لكل منها قيمها"
+    }
+   ],
+   "narration": "قبل أن تسأل أين تُخزَّن القيم، افهم الطريق الذي تسلكه. عند النشر تجلب عملية النشر القيم من خدمة إدارة الأسرار أو من مخزن المعاملات، ثم تُحمّلها في بيئة التشغيل، ثم يقرأها التطبيق عند إقلاعه. وفي جهازك المحلي يفعل ملف صغير الشيء نفسه بدل أن تصدّر كل قيمة بيدك.",
+   "duration": 27,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-configuration-files-p02",
+   "kicker": "الصيغ",
+   "kicker_en": "The formats",
+   "title": "جيسون ويامِل وتومل",
+   "title_en": "JSON, YAML, TOML",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "جيسون صارم ولا يقبل التعليقات",
+    "ويامِل يقبلها وينظّم القيم في شجرة",
+    "وتومل شائع في المشاريع الحديثة"
+   ],
+   "narration": "الملفات تأتي بصيغ عدة. صيغة جيسون صارمة وقابلة للقراءة آليًّا، لكنها لا تقبل التعليقات، وهذه ثغرة حقيقية في الإعدادات: أنت تريد أن تكتب بجانب القيمة لماذا اختيرت. ولهذا انتشرت يامِل: تقبل التعليقات، وتنظّم القيم في شجرة واضحة، فتصير مشاركة المعرفة داخل الفريق ممكنة داخل الملف نفسه. وهناك صيغة أحدث هي تومل، تُستخدم كثيرًا في إعدادات المشاريع الحديثة.",
+   "duration": 30,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-configuration-files-p03",
+   "kicker": "مثال حقيقي",
+   "kicker_en": "A real example",
+   "title": "ملف واحد يجمع كل شيء",
+   "title_en": "One file, many settings",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "عنوان الخادم وشهاداته",
+    "ومستوى التسجيل والتخزين والإشعارات",
+    "وحدود المحاولات وإعدادات الجلسة"
+   ],
+   "narration": "المؤلف يفتح مستودع مزوّد مصادقة مفتوح المصدر مكتوبًا بلغة جو، ويُريك ملف إعداد واحدًا يجمع كل شيء: عنوان الخادم وشهاداته، ومستوى التسجيل، والتخزين، والإشعارات بالبريد، وإعدادات التحقّق من الهوية، وحدود المحاولات، والجلسة. ثم يبحث في المستودع نفسه فيجد ملفات إعداد موزّعة على وحدات كثيرة.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-configuration-files-p04",
+   "kicker": "الدرس العملي",
+   "kicker_en": "The lesson",
+   "title": "الملف يجمع، ولا يحلّ الأولوية",
+   "title_en": "It gathers, it does not decide",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الملف الواحد يجعل الإعدادات مقروءة",
+    "ولا يجيب: أي مصدر يفوز",
+    "ولا يجيب: أين يُحفظ السرّ"
+   ],
+   "narration": "الدرس العملي من هذا المثال أن الملف الواحد يجمع الإعدادات ويجعلها مقروءة، لكنه لا يحلّ وحده سؤال الأولوية ولا سؤال الأسرار. فمجرّد وجود قيمة في ملف لا يعني أنها القيمة التي ستُقرأ، ولا أن مكانها صحيح. ولهذا ينتقل الدرس من الشكل إلى الترتيب.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-configuration-files-p05",
+   "kicker": "الأولوية",
+   "kicker_en": "Precedence",
+   "title": "قرّر الترتيب مقدّمًا",
+   "title_en": "Decide the order first",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "مخزن المعاملات، ثم الملف، ثم البيئة",
+    "ويُبنى منها كائن واحد عند الإقلاع",
+    "ولكل بيئة ترتيبها وقيمها"
+   ],
+   "narration": "مع تعدّد المصادر ينشأ سؤال لا مفرّ منه: إذا وُجدت القيمة في مكانين، أيّهما يُقرأ؟ الجواب أن تقرّر الأولوية مقدّمًا، لا أن تتركها للحظّ. فمثلًا: أولًا من مخزن المعاملات السحابي، ثم من ملف الإعدادات، ثم من متغيّرات البيئة، ويُبنى من ذلك كائن إعدادات واحد عند الإقلاع، ولكل بيئة ترتيبها وقيمها.",
+   "duration": 28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-configuration-files-p06",
+   "kicker": "البيئات",
+   "kicker_en": "Environments",
+   "title": "قيم مختلفة، وشيفرة واحدة",
+   "title_en": "Different values, one codebase",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "المحلي يفضّل سرعة التطوير",
+    "والاختبار يفضّل التحقّق الآلي",
+    "والإنتاج يفضّل الاعتمادية والأمان"
+   ],
+   "narration": "لكل بيئة أولوية تخصّها. في جهازك المحلي الأولوية لسرعة التطوير وقدرتك على تتبّع الخطأ، وفي بيئة الاختبار الأولوية للتحقّق الآلي وضمان الجودة، وفي بيئة ما قبل الإنتاج الأولوية لمحاكاة الإنتاج بأقرب صورة، وفي الإنتاج الأولوية للاعتمادية والأمان والأداء. والشيفرة نفسها لا تتغيّر بين البيئات، والذي يتغيّر هو الإعدادات، وهذا هو المكسب كله.",
+   "duration": 28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-configuration-files-p07",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "ثلاثة أسئلة لكل قيمة",
+   "title_en": "Three questions per value",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "من أين تُقرأ، وبأي ترتيب",
+    "وفي أي بيئة، وبأي قيمة",
+    "وهل مكانها يحميها"
+   ],
+   "narration": "ما يبقى أن لكل قيمة ثلاثة أسئلة: من أين تُقرأ وبأي ترتيب، وفي أي بيئة وبأي قيمة، وهل مكانها يحميها. والصيغة الجيدة تجعل السؤال الأول مقروءًا، والترتيب المكتوب يجعل الثاني محسومًا، وفصل الأسرار عن غيرها يجيب الثالث.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-configuration-files-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الأسرار وتشفيرها وتدويرها",
+   "title_en": "Secrets, encryption and rotation",
+   "title_px": 56,
+   "byline": "القسم التالي · الأسرار وتشفيرها وتدويرها",
+   "url": "/book/backend-first-principles/configuration/secrets-and-encryption/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي يبقى أثقل ما في الإعدادات: الأسرار. كيف تُخزَّن مشفّرة، وكيف تُدوَّر بلا أن تسقط الخدمة في أثناء التدوير.",
+   "duration": 15,
+   "reveal_at": "auto"
+  }
+ ]
+}

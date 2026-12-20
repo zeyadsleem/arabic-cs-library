@@ -1,0 +1,183 @@
+{
+ "id": "backend-first-principles/configuration--flags-rules-and-regions",
+ "book": "backend-first-principles",
+ "title": "Feature flags, business rules and per-region settings (أعلام الميزات وقواعد العمل وإعدادات كل منطقة)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter seventeen · Configuration (الفصل السابع عشر)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/configuration--flags-rules-and-regions.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-configuration-flags-p01",
+   "eyebrow": "الفصل السابع عشر · الإعدادات",
+   "eyebrow_en": "Chapter seventeen · Configuration",
+   "title": "سبعة أنواع لا نوع واحد",
+   "title_en": "Seven kinds, not one",
+   "title_px": 88,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "خلطها في مكان واحد أول ما يوقعك في الفوضى.",
+   "stats": [
+    {
+     "value": "7",
+     "label": "أنواع من الإعدادات"
+    },
+    {
+     "value": "1",
+     "label": "عَلَم يفتح ميزة"
+    },
+    {
+     "value": "2",
+     "label": "سؤالان: أين تُخزَّن، ومن يقرأها"
+    }
+   ],
+   "narration": "ليست كل الإعدادات من طينة واحدة، وخلطها في مكان واحد بلا تمييز هو أول ما يوقعك في الفوضى. والمؤلف يعدّد الأنواع التي تقابلها يوميًّا، ولكل نوع مكان تخزينه ومن يملك قراءته. هذا الدرس عن التمييز نفسه، وعن النوع الذي يغيّر سلوك النظام في التشغيل.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-configuration-flags-p02",
+   "kicker": "النوع الأول",
+   "kicker_en": "The first kind",
+   "title": "إعدادات التطبيق",
+   "title_en": "Application settings",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "مستوى التسجيل والمنفذ",
+    "وحجم مجمّع الاتصالات والمهل",
+    "ومهلة قصيرة تُسقط طلبًا سليمًا"
+   ],
+   "narration": "أولها إعدادات التطبيق: مستوى التسجيل، والمنفذ الذي يعمل عليه، وحجم مجمّع الاتصالات، والمهل. والمهل مثالها صارخ: خادم ينتظر ستّين ثانية، وطلب يولّد صورة يحتاج ثمانين، فيسقط الطلب بمهلة انتهت مع أن الخدمة لم تفشل. وكذلك مستوى التسجيل: تفصيلي في جهازك، ومختصر في الإنتاج حتى لا يغرق سجلّك فيما لا يفيد.",
+   "duration": 28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-configuration-flags-p03",
+   "kicker": "النوعان التاليان",
+   "kicker_en": "The next two",
+   "title": "قاعدة البيانات والخدمات الخارجية",
+   "title_en": "The database and third parties",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "المضيف والمنفذ والمستخدم وكلمة المرور",
+    "وكلها معًا تصنع رابط اتصال واحدًا",
+    "وكل خدمة تضيف إعدادًا يجب أن يُحمى"
+   ],
+   "narration": "النوع الثاني إعدادات قاعدة البيانات: المضيف والمنفذ والمستخدم وكلمة المرور واسم القاعدة، وهي معًا تصنع رابط اتصال واحدًا، ومعها مهل الاستعلام. والنوع الثالث إعدادات الخدمات الخارجية: مزوّد البريد بمفتاحه، ومزوّد الدفع بمفتاحه، ومزوّد المصادقة بمفتاحه. وكل خدمة تضيفها تضيف معها إعدادًا يجب أن يُدار ويُحمى، لا أن يُكتب في مكان عابر.",
+   "duration": 28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-configuration-flags-p04",
+   "kicker": "العَلَم",
+   "kicker_en": "The flag",
+   "title": "قرار يُتّخذ في التشغيل",
+   "title_en": "A decision made at runtime",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "انشر الميزة خلف عَلَم لا للجميع",
+    "افتحه لنسبة وقارن سلوكهم",
+    "وأغلقه في لحظة إن ساءت النتيجة"
+   ],
+   "narration": "النوع الرابع هو الأكثر إثارة: أعلام الميزات. فبدل أن تنشر صفحة شراء جديدة للجميع أو لا تنشرها أبدًا، تجعلها خلف عَلَم. تفتحها لنسبة من المستخدمين، وتقارن سلوكهم بالقديمة، وتغلقها في لحظة إن ساءت النتيجة. فصار النشر قرارًا يمكن التراجع عنه بلا إعادة نشر للشيفرة.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-configuration-flags-p05",
+   "kicker": "المنطقة",
+   "kicker_en": "The region",
+   "title": "عَلَم يختلف بحسب البلد",
+   "title_en": "A flag per region",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "مفتوح لمستخدمي دولة ومغلق لغيرهم",
+    "لأن متطلبات الدفع والسلوك تختلف",
+    "فالإعداد مسألة سلوك لا سرّ فقط"
+   ],
+   "narration": "قد يعتمد العَلَم نفسه على المنطقة: مفتوح لمستخدمي دولة ومغلق لمستخدمي أخرى، لأن متطلبات الدفع أو السلوك تختلف بينهما. وهذا ما يجعل الإعدادات مسألة سلوك لا مسألة أسرار فقط، ومن هنا يبدأ الخطأ الشائع: أن تُعامل كل قيمة كأنها سرّ يُخفى، أو كأنها تفصيل لا يهمّ.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-configuration-flags-p06",
+   "kicker": "الباقي",
+   "kicker_en": "The rest",
+   "title": "البنية والأمان وقواعد العمل",
+   "title_en": "Structure, security, business rules",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "إعدادات البنية تخصّ فريق التشغيل",
+    "والأمان: سرّ الجلسة وسرّ التوقيع",
+    "وقواعد العمل تُفرض مركزيًّا لا في الشيفرة"
+   ],
+   "narration": "هناك أنواع أخرى لا تقلّ أهمية: إعدادات البنية التي تخصّ فريق التشغيل، وإعدادات الأمان مثل سرّ الجلسة وسرّ التوقيع، ومعاملات ضبط الأداء مثل عدد الأنوية المتاحة للتطبيق، وقواعد العمل التي تريد أن تفرضها مركزيًّا بدل أن تنثرها في الشيفرة. ووضع كل هذه الأنواع في قائمة واحدة ليس ترفًا نظريًّا: منه يأتي قرار أين تخزّن كل نوع، وكيف تحميه، ومن يحقّ له رؤيته.",
+   "duration": 33,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-configuration-flags-p07",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "لكل نوع مكانه وحارسه",
+   "title_en": "Each kind has its home",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "إعداد التطبيق يخصّ التشغيل",
+    "والسرّ يخصّ الأمان",
+    "والعَلَم يخصّ قرار المنتج"
+   ],
+   "narration": "ما يبقى أن الإعدادات سبعة أنواع لا نوع واحد، وأن التمييز بينها هو ما يحدّد أين تُخزَّن ومن يقرأها وكيف تُحمى. ومن يخلط السرّ مع مهلة الشبكة في ملف واحد يخسر الاثنين: يفتح السرّ لمن لا يحتاجه، ويترك المهلة بلا مراجعة.",
+   "duration": 24,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-configuration-flags-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الملفات وصيغها وأي قيمة تفوز عند التعارض",
+   "title_en": "Files, formats and which value wins",
+   "title_px": 56,
+   "byline": "القسم التالي · الملفات وصيغها وأي قيمة تفوز عند التعارض",
+   "url": "/book/backend-first-principles/configuration/files-formats-and-precedence/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى الشكل: أي صيغة تكتب بها هذه الأنواع، وأي قيمة تفوز حين توجد في أكثر من مكان.",
+   "duration": 15,
+   "reveal_at": "auto"
+  }
+ ]
+}

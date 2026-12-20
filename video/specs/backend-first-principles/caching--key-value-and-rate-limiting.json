@@ -1,0 +1,222 @@
+{
+ "id": "backend-first-principles/caching--key-value-and-rate-limiting",
+ "book": "backend-first-principles",
+ "title": "A key-value store and rate limiting (مخزن المفتاح والقيمة وحدّ الطلبات)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter thirteen · Caching (الفصل الثالث عشر)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/caching--key-value-and-rate-limiting.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-caching-kv-p01",
+   "eyebrow": "الفصل الثالث عشر · التخزين المؤقت",
+   "eyebrow_en": "Chapter thirteen · Caching",
+   "title": "مخزن المفتاح والقيمة",
+   "title_en": "A key-value store",
+   "title_px": 88,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "اسم واحد يحمل أربعة أوصاف، وكل وصف قرار في التصميم.",
+   "stats": [
+    {
+     "value": "4",
+     "label": "أوصاف في اسم واحد"
+    },
+    {
+     "value": "4",
+     "label": "مواضع للاستعمال"
+    },
+    {
+     "value": "1",
+     "label": "نافذة تُعدّ فيها الطلبات"
+    }
+   ],
+   "narration": "هذه الأدوات تُوصف بأربعة أوصاف في اسم واحد: في الذاكرة، ومفتاح وقيمة، وغير علائقية، ومخزن. وكل وصف منها ليس زينة، بل قرار في التصميم. هذا الدرس عن البنية التي تجعلها سريعة، وعن موضعين تُستعمل فيهما أكثر من غيرهما: نتيجة استعلام ثقيل، وعدّاد طلبات.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-caching-kv-p02",
+   "kicker": "الاسم",
+   "kicker_en": "The name",
+   "title": "أربعة أوصاف، لا وصف واحد",
+   "title_en": "Four descriptions, one name",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "في الذاكرة، لا على القرص",
+    "مفتاح ومعه قيمة واحدة",
+    "بلا مخطّط ولا جداول ولا علاقات",
+    "ولا تعرف الاستعلامات المعقّدة"
+   ],
+   "narration": "الوصف الأول أنها في الذاكرة، لأنها تحفظ في الذاكرة الرئيسية لا على القرص. والثاني أنها مفتاح وقيمة، فبنيتها بسيطة: مفتاح ومعه قيمة قد تكون نصًا أو قائمة أو كائنًا. والثالث أنها غير علائقية، فلا مخطّط ولا جداول ولا علاقات. والرابع أنها مخزن، لا قاعدة تعرف الاستعلامات المعقّدة.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-caching-kv-p03",
+   "kicker": "الحدّ",
+   "kicker_en": "The limit",
+   "title": "البساطة هي السرعة والحدّ",
+   "title_en": "Simple, and therefore bounded",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "تأخذ مفتاحًا وتعيد قيمة",
+    "ولا تجمع ولا تربط ولا تفرز",
+    "فما تحتاجه من استعلام يقع خارجها"
+   ],
+   "narration": "هذه البساطة هي سبب السرعة، وهي أيضًا حدّها: لا تجمع ولا تربط ولا تفرز، بل تأخذ مفتاحًا وتعيد قيمة. فكل سؤال يحتاج تجميعًا أو ربطًا بين مجموعتين يقع خارجها، ولهذا لا تُستبدل بها قاعدة البيانات، بل توضع أمامها لما يُقرأ كثيرًا ويُحسب ببطء.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-caching-kv-p04",
+   "kicker": "الاستعمال الأول",
+   "kicker_en": "The first use",
+   "title": "نتيجة استعلام ثقيل",
+   "title_en": "A heavy query's answer",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "استعلام يجمع جداول ويحسب على ملايين الصفوف",
+    "وصفحة يزورها كثيرون",
+    "فتُحفظ النتيجة بمدة صلاحية"
+   ],
+   "narration": "أول موضع للاستعمال نتيجة استعلام ثقيل: استعلام يجمع عدة جداول ويحسب تجميعات على ملايين الصفوف، ويُستدعى من صفحة يزورها كثيرون. فتحفظ نتيجته بمدة صلاحية، ويُخدم الطلب من الذاكرة بدل أن يعود الحمل إلى القاعدة في كل زيارة.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-caching-kv-p05",
+   "kicker": "الاستعمالات الباقية",
+   "kicker_en": "The other uses",
+   "title": "بيانات شبه ثابتة، وجلسة، وواجهة",
+   "title_en": "Slow data, a session, a third party",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "تفاصيل منتج وأسعار لا تتغيّر كثيرًا",
+    "رمز جلسة يقرأه كل طلب لاحق",
+    "وجواب خدمة خارجية لها حدّ وسعر"
+   ],
+   "narration": "ثم بيانات شبه ثابتة: تفاصيل منتج أو أسعار أو ملف مستخدم لا يتغيّر إلا نادرًا، فالصفحة التي يزورها الملايين لا تسأل القاعدة في كل مرة عن وصف لم يتغيّر. ثم الجلسة: رمز يُحفظ في مخزن سريع لأن كل طلب لاحق سيقرأه، ولو حُفظ في القاعدة لدفع كل طلب ثمن استعلام لا لزوم له. ثم واجهة خارجية لها حدّ للاستخدام وسعر بحسب عدد الطلبات، فتحفظ جوابها ساعة فتخفض الفاتورة وتتجنّب تجاوز الحدّ.",
+   "duration": 36,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-caching-kv-p06",
+   "kicker": "حدّ الطلبات",
+   "kicker_en": "Rate limiting",
+   "title": "برمجية وسيطة تعدّ قبل المسار",
+   "title_en": "A middleware counts first",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "تقرأ ترويسة عنوان العميل",
+    "وتعدّ طلباته في نافذة زمنية",
+    "والمفتاح يحمل الدقيقة الحالية"
+   ],
+   "narration": "حدّ الطلبات يُنفَّذ عادة في برمجية وسيطة تقف قبل المسار نفسه. تقرأ ترويسة تحمل عنوان العميل، وأشهرها تلك التي يضيفها الوسيط العكسي، ثم تعدّ الطلبات لكل عنوان في نافذة زمنية. ووضع الدقيقة الحالية في المفتاح يجعل النافذة تبدأ من جديد تلقائيًا، وأول طلب وحده هو الذي يضبط المهلة.",
+   "duration": 27,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-caching-kv-p07",
+   "kicker": "لماذا الذاكرة",
+   "kicker_en": "Why memory",
+   "title": "رقمان: الزمن والحمل",
+   "title_en": "Two numbers: latency and load",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "فرق عشرات الملّي ثانية يظهر في الواجهة",
+    "ولو كان العدّ في القاعدة لحملها كل طلب",
+    "والرمز 429 يعني: توقّف، لا أعد المحاولة"
+   ],
+   "narration": "العدّاد نفسه يُحفظ في مخزن الذاكرة لا في القاعدة العلائقية، والسبب رقمان: زمن الاستجابة والحمل. ففرق عشرين أو ثلاثين ملّي ثانية في كل طلب يظهر في زمن الواجهة، ولو كان العدّ في القاعدة لصار كل طلب يستدعي القاعدة استدعاءً لا علاقة له بالعمل المطلوب. والرمز 429 معناه أن العميل تجاوز الحدّ، وعليه أن يتوقّف لا أن يعيد المحاولة فورًا.",
+   "duration": 31,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-caching-kv-p08",
+   "kicker": "متى لا تصلح",
+   "kicker_en": "When it does not fit",
+   "title": "بيانات لا يجوز فقدانها",
+   "title_en": "Data that must not be lost",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "ما يُفقد عند إعادة التشغيل مكانه القرص",
+    "وما يحتاج استعلامات وعلاقات مكانه القاعدة",
+    "والذاكرة طبقة أمامها، لا بديلًا عنها"
+   ],
+   "narration": "البيانات الحرجة التي لا يجوز فقدانها عند إعادة التشغيل مكانها قاعدة تحفظ على القرص، وكذلك ما يحتاج استعلامات وعلاقات. والذاكرة المؤقتة تبقى طبقة أمامها لا بديلًا عنها، وهذا التمييز هو ما يمنع فقدان بيانات حقيقية في نظام بدا سريعًا.",
+   "duration": 23,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-caching-kv-p09",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "مفتاح يعيد قيمة",
+   "title_en": "A key returns a value",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "بنية بسيطة، ولذلك سريعة",
+    "تصلح لما يُقرأ كثيرًا ويُحسب ببطء",
+    "ولا تحمل بيانات لا يجوز فقدانها"
+   ],
+   "narration": "ما يبقى أن مخزن المفتاح والقيمة أداة ببنية واحدة: مفتاح يعيد قيمة. ولهذا يصلح لما يُقرأ كثيرًا ويُحسب ببطء، ويصلح لعدّ الطلبات في نافذة، ولا يصلح حاملًا لبيانات لا يجوز فقدانها ولا لسؤال يحتاج ربطًا وتجميعًا.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-caching-kv-p10",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "لماذا لا ينتظر الطلب عملًا لا يخصّه",
+   "title_en": "Why a request should not wait for the work",
+   "title_px": 56,
+   "byline": "الفيديو الرابع عشر · طوابير المهام والأعمال الخلفية",
+   "url": "/book/backend-first-principles/task-queues/index/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+   "narration": "ينتهي الفصل هنا. في الفصل التالي ينتقل السؤال من القراءة السريعة إلى العمل نفسه: لماذا لا ينتظر الطلب عملًا لا يخصّه، وكيف يخرج منه إلى طابور.",
+   "duration": 17,
+   "reveal_at": "auto"
+  }
+ ]
+}

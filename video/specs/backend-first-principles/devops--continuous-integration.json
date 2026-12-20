@@ -1,0 +1,202 @@
+{
+ "id": "backend-first-principles/devops--continuous-integration",
+ "book": "backend-first-principles",
+ "title": "The pipeline in the repository (خط الأنابيب داخل المستودع)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter thirty-one · DevOps (الفصل الحادي والثلاثون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/devops--continuous-integration.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-devops-ci-p01",
+   "eyebrow": "الفصل الحادي والثلاثون · ديف أوبس",
+   "eyebrow_en": "Chapter thirty-one · DevOps",
+   "title": "خط الأنابيب داخل المستودع",
+   "title_en": "The pipeline in the repository",
+   "title_px": 88,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "الدمج اليومي ممارسة، والخادم أداة تفرضها.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "دمج في اليوم على الأقل"
+    },
+    {
+     "value": "5",
+     "label": "كلمات في أدوات البناء"
+    },
+    {
+     "value": "1",
+     "label": "نسخة في الإنتاج"
+    }
+   ],
+   "narration": "التكامل المستمر أن يدمج كل مطوّر عمله في الفرع المشترك مرة في اليوم على الأقل، وأن يفحص كل دمج بناء آلي يشغّل الاختبارات. وحين يقول الناس التكامل المستمر فهم يقصدون الخادم الذي يشغّل الاختبارات عند كل دفع، لكن الخادم أداة تفرض الممارسة ولا تصنعها.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-devops-ci-p02",
+   "kicker": "السبب",
+   "kicker_en": "The reason",
+   "title": "الانحراف هو العدو",
+   "title_en": "Divergence is the enemy",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "فرعان لثلاثة أسابيع يتفرّقان",
+    "فيتطلّب دمجهما ساعات",
+    "ودمج يوم يُحلّ في دقائق"
+   ],
+   "narration": "السبب في مرة في اليوم هو الانحراف: فرعان يُعمل عليهما ثلاثة أسابيع يتفرّقان حتى يحتاج دمجهما ساعات، بينما دمج يوم واحد يعني أنك تقيس تغييرك على ما في الفرع المشترك الآن، والتعارض إن وقع يُحلّ في دقائق. فالدمج المتكرّر يجعل التعارض صغيرًا حين يقع، لا كبيرًا حين يُكتشف.",
+   "duration": 27,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-devops-ci-p03",
+   "kicker": "نموذج التفرّع",
+   "kicker_en": "The branching model",
+   "title": "فرع رئيسي واحد",
+   "title_en": "One trunk",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "نماذج الفروع الطويلة للبرامج المسلَّمة",
+    "وخدمة الويب تعرف نسخة واحدة في الإنتاج",
+    "ففروع ميزات عمرها يوم أو يومان"
+   ],
+   "narration": "من هنا يأتي سؤال نموذج التفرّع: نموذج فروع التطوير والإصدار والإصلاح العاجل صُمّم لبرامج تُسلَّم بنسخ يثبّتها العملاء، كتطبيقات سطح المكتب والهاتف حيث تدعم الإصدار الثاني وأنت تكتب الثالث. أما خدمة الويب فلا تعرف إلا نسخة واحدة في الإنتاج، فالأنسب فرع رئيسي واحد وفروع ميزات عمرها يوم أو يومان ثم تُحذف، والميزة الطويلة تعبر خلف عَلَم.",
+   "duration": 30,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-devops-ci-p04",
+   "kicker": "البناء",
+   "kicker_en": "The build",
+   "title": "النتيجة نفسها في كل مرة",
+   "title_en": "The same result every time",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "ترجمة واعتماديات وحزم في ملف",
+    "بنسخة مترجم محدّدة ونسخ اعتماديات محدّدة",
+    "لا بما صادف أنه مثبّت على الآلة"
+   ],
+   "narration": "البناء هو ما يحوّل الكود المصدري إلى شيء قابل للتشغيل: يترجمه، وينزّل اعتمادياته، ويحزمه في ملف. وشرطه أن لا يعتمد على ما صادف أنه مثبّت على الآلة: نسخة مترجم محددة، ونسخ اعتماديات محددة، فالنتيجة نفسها للكود نفسه في كل مرة. وفي جو هذا البناء بنسخة محدّدة مع ملف تجزئة للاعتماديات داخل المستودع.",
+   "duration": 28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-devops-ci-p05",
+   "kicker": "الأنبوب",
+   "kicker_en": "The pipeline",
+   "title": "من الرخيص إلى الغالي",
+   "title_en": "Cheap stages first",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الترجمة واختبارات الوحدة أولًا",
+    "ثم التكامل مع قاعدة حقيقية",
+    "ثم النشر، وفشل مرحلة يوقف ما بعدها"
+   ],
+   "narration": "بناءٌ واختبارات متتالية هو أنبوب النشر: مراحل يمرّ بها الكود، الأولى سريعة رخيصة كالترجمة واختبارات الوحدة، ثم أغلى كاختبارات التكامل وقاعدة بيانات حقيقية، ثم النشر. وإن فشلت مرحلة توقّف الأنبوب وأُبلغ صاحب الكوميت فورًا. والترتيب مقصود: لا تدفع ثمن بطيء قبل أن تعرف أن السريع نجح.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-devops-ci-p06",
+   "kicker": "المفاتيح",
+   "kicker_en": "The keys",
+   "title": "هوية قصيرة العمر بدل سرّ دائم",
+   "title_en": "Short-lived identity",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "السرّ في المستودع متاح لكل خطوة",
+    "وإن تسرّب بقي صالحًا حتى يُدوَّر",
+    "والهوية الموقّعة تنتهي بانتهاء العمل"
+   ],
+   "narration": "ليصل الملف الناتج إلى سحابتك يحتاج الأنبوب اعتماديات، والسرّ المحفوظ في المستودع يحلّها لكنه متاح لكل خطوة، فإن تسرّب بقي صالحًا حتى تُدوّره. والأفضل هوية موقّعة قصيرة العمر: منصّة المستودع تصدر توكنًا يقول إن هذه الخطوة من هذا المستودع على هذا الفرع، وسحابتك تثق بهذا الموقّع وبالشروط المكتوبة فيها، فتعطيك اعتماديات تنتهي بانتهاء العمل.",
+   "duration": 29,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-devops-ci-p07",
+   "kicker": "النسخة",
+   "kicker_en": "The version",
+   "title": "علامة على الكود لا رقم للعميل",
+   "title_en": "A mark on the code",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "العملاء لا يهمّهم رقم النشرة",
+    "فالعلامة تجزئة الكوميت مع معرّف بناء",
+    "تُختم في الملف وفي وسم الصورة وتُعرض بعد النشر"
+   ],
+   "narration": "أما النسخة فليست للعملاء هنا: العملاء مجرد عملاء HTTP لا يهمّهم رقم النشرة. فالنسخة لنا، وعلامتها هي تجزئة الكوميت مع معرّف البناء، تُختم في الملف الناتج وفي وسم الصورة، وتُعرض من نقطة فحص صحة الخدمة بعد النشر لتعرف أي كود يعمل الآن.",
+   "duration": 24,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-devops-ci-p08",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "دمج صغير، وبناء ثابت",
+   "title_en": "Small merges, stable builds",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الدمج اليومي يجعل التعارض صغيرًا",
+    "والبناء المحدّد يجعل النتيجة قابلة للتكرار",
+    "والأنبوب يوقف الخلل عند أرخص مرحلة"
+   ],
+   "narration": "ما يبقى أن التكامل المستمر ممارسة قبل أن يكون خادمًا: دمج صغير كل يوم، وبناء محدد يعطي النتيجة نفسها، وأنبوب يرتّب المراحل من الأرخص إلى الأغلى فيوقف الخلل عند أرخص مكان ممكن.",
+   "duration": 20,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-devops-ci-p09",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الصور والطبقات وعملية الـ daemon",
+   "title_en": "Images, daemons and layers",
+   "title_px": 56,
+   "byline": "القسم التالي · الصور والطبقات وعملية الـ daemon",
+   "url": "/book/backend-first-principles/devops/containers-and-images/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل من البناء إلى التشغيل: ما الصورة، وكيف تُبنى طبقاتها، وما الذي يفعله الـ daemon خلفها.",
+   "duration": 14,
+   "reveal_at": "auto"
+  }
+ ]
+}

@@ -1,0 +1,202 @@
+{
+ "id": "backend-first-principles/concurrency--threads",
+ "book": "backend-first-principles",
+ "title": "Threads: how the OS schedules them and what they cost (الخيوط: ما تدفعه مقابل التزامن)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter twenty-three · Concurrency (الفصل الثالث والعشرون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/concurrency--threads.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-concurrency-threads-p01",
+   "eyebrow": "الفصل الثالث والعشرون · التزامن",
+   "eyebrow_en": "Chapter twenty-three · Concurrency",
+   "title": "الخيط: ما تدفعه مقابل التزامن",
+   "title_en": "Threads: what you pay",
+   "title_px": 88,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "أول طريقة للتزامن، وأول فاتورة تدفعها.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "مكدّس لكل خيط"
+    },
+    {
+     "value": "2",
+     "label": "كلفتان: مكدّس وتبديل"
+    },
+    {
+     "value": "1",
+     "label": "ذاكرة مشتركة خطرة"
+    }
+   ],
+   "narration": "أول طريقة للتزامن أن تعطي كل مهمّة خيطًا. والخيط وحدة يعرفها نظام التشغيل، له مكدّس خاص وحالة، ويوقفه المخطِّط ويعيده بحسب أولوية أو شرط. وهذا الدرس عن الثمن: ماذا يحمل كل خيط، وماذا يكلّف التبديل بينها، ولماذا المشاركة أخطر ما فيها.",
+   "duration": 24,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-concurrency-threads-p02",
+   "kicker": "الوحدة",
+   "kicker_en": "The unit",
+   "title": "مكدّس وحالة لكل خيط",
+   "title_en": "A stack and a state",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "نظام التشغيل هو من يشغّله",
+    "والمكدّس قد يبلغ ميغابايتات",
+    "فتقلّ الخيوط قبل أن تنفد الذاكرة"
+   ],
+   "narration": "الخيط وحدة يعرفها نظام التشغيل: له مكدّس خاص، وله حالة، ويوقفه المخطِّط ويعيده بحسب أولوية أو شرط. وعمليًّا هذا يعني أن الخيوط ليست مجانية: كل خيط يحمل مكدّسه، وقد يبلغ ميغابايتات، فيقلّ عدد الخيوط التي تتحمّلها ذاكرتك قبل أن تنفد.",
+   "duration": 23,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-concurrency-threads-p03",
+   "kicker": "التبديل",
+   "kicker_en": "Switching",
+   "title": "حفظ حالة واستعادة أخرى",
+   "title_en": "Save one state, restore another",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الخيط المحجوب يُوسم وينتظر",
+    "والمخطِّط ينتقل إلى خيط آخر",
+    "فأجزاء الميكروثانية تتكرّر ملايين المرات"
+   ],
+   "narration": "حين ينتظر خيط على القرص أو الشبكة، يوسمه المخطِّط بأنه محجوب وينتقل إلى خيط آخر. والانتقال نفسه ليس مجانيًّا: حفظ حالة، واستعادة أخرى، وتنظيف ذاكرة مؤقّتة، في حدود أجزاء من الميكروثانية في العتاد الحديث. تبدو كلفة صغيرة، لكنها تتكرّر ملايين المرات في الثانية الواحدة.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-concurrency-threads-p04",
+   "kicker": "الحدّ",
+   "kicker_en": "The ceiling",
+   "title": "المضاعفة لا تضاعف الإنتاج",
+   "title_en": "Doubling is not doubling",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "بعد حدّ معيّن يذهب الوقت في التبديل",
+    "لا في تنفيذ العمل نفسه",
+    "فالخيوط الأكثر ليست الأسرع"
+   ],
+   "narration": "لهذا فإن مضاعفة عدد الخيوط لا تضاعف الإنتاج: بعد حدّ معيّن يذهب وقت المعالج في التبديل بين الخيوط بدل تنفيذ العمل. والنظام الذي يضيف خيوطًا لحلّ البطء يجد نفسه يضيف تبديلًا فوق تبديل، ويظنّ أنه زاد الطاقة وهو زاد الفاتورة.",
+   "duration": 23,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-concurrency-threads-p05",
+   "kicker": "المشاركة",
+   "kicker_en": "Sharing",
+   "title": "القوة والفتك في شيء واحد",
+   "title_en": "Strength and danger in one",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "متغيّر عام يراه كل الخيوط",
+    "وسرعة بلا نسخ من البيانات",
+    "وخطر قراءة قيمة في أثناء تعديلها"
+   ],
+   "narration": "الخيوط تتواصل بمشاركة الذاكرة نفسها: متغيّر عام، أو كائن في الكومة، يراه كل الخيوط. وهذه هي القوة والفتك في الوقت نفسه: سرعة بلا نسخ، وخطر بأن يقرأ خيط قيمة في أثناء تعديلها خيط آخر. ولهذا لا يكفي أن تعرف أن الخيوط تعمل، بل يجب أن تعرف ما تشترك فيه.",
+   "duration": 27,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-concurrency-threads-p06",
+   "kicker": "الأقفال",
+   "kicker_en": "The locks",
+   "title": "حلّ له ثمن أيضًا",
+   "title_en": "A fix with a price",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "القفل الزائد يُبطئ ويصنع اختناقًا",
+    "والقفل الناقص يصنع نتائج غريبة",
+    "وأصعب ما فيها أنها لا تتكرّر بسهولة"
+   ],
+   "narration": "من هنا تأتي أدوات القفل، وهي ليست حلًّا مجانيًّا: القفل الزائد يُبطئ ويصنع اختناقًا، والقفل الناقص يصنع نتائج غريبة يصعب تكرارها. وأصعب ما في هذا النوع من الأخطاء أنه لا يظهر في كل تشغيل، فيمرّ في الاختبار ويسقط في الإنتاج.",
+   "duration": 23,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-concurrency-threads-p07",
+   "kicker": "متى تناسبك",
+   "kicker_en": "When they fit",
+   "title": "عمل محظور بالمعالج",
+   "title_en": "Work bound by the CPU",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "توازٍ حقيقي في عمل يحسب",
+    "أو شيفرة متسلسلة يصعب تحويلها",
+    "وأما الانتظار فحمل زائد على النظام"
+   ],
+   "narration": "الخيوط مناسبة حين تحتاج توازيًا حقيقيًّا في عمل محظور بالمعالج، وحين تكون الشيفرة متسلسلة يصعب تحويلها إلى ردود نداء. أما حين يكون العمل كله انتظارًا، فالخيوط حمل زائد على نظام التشغيل، وهنا يأتي النموذج الثاني: حلقة أحداث بخيط واحد لا ينتظر.",
+   "duration": 24,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-concurrency-threads-p08",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "لكل خيط مكدّس وثمن",
+   "title_en": "Every thread costs",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "المكدّس يُحجز قبل أن يعمل",
+    "والتبديل يُدفع عند كل انتظار",
+    "والمشاركة تحتاج انضباطًا لا حماسًا"
+   ],
+   "narration": "ما يبقى أن الخيط ليس مجانًا: مكدّس يُحجز، وتبديل يُدفع عند كل انتظار، وذاكرة مشتركة تحتاج انضباطًا. وهو الخيار الصحيح للعمل المحظور بالمعالج، والخيار المكلف حين يكون العمل كله انتظارًا.",
+   "duration": 19,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-concurrency-threads-p09",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "حلقة الأحداث: خيط واحد لا ينتظر",
+   "title_en": "Event loops and callbacks",
+   "title_px": 56,
+   "byline": "حلقة الأحداث: خيط واحد لا ينتظر",
+   "url": "/book/backend-first-principles/concurrency/event-loops/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي نرى النموذج الثاني: خيط واحد يدير آلاف الانتظارات بحلقة أحداث، وكيف يفعل ذلك بلا أن يقف منتظرًا.",
+   "duration": 15,
+   "reveal_at": "auto"
+  }
+ ]
+}

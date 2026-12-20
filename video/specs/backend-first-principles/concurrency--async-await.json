@@ -1,0 +1,183 @@
+{
+ "id": "backend-first-principles/concurrency--async-await",
+ "book": "backend-first-principles",
+ "title": "async/await as a state machine (الانتظار كآلة حالات)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter twenty-three · Concurrency (الفصل الثالث والعشرون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/concurrency--async-await.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-concurrency-async-p01",
+   "eyebrow": "الفصل الثالث والعشرون · التزامن",
+   "eyebrow_en": "Chapter twenty-three · Concurrency",
+   "title": "الانتظار كآلة حالات",
+   "title_en": "Waiting as a state machine",
+   "title_px": 88,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "تكتبها متسلسلة، وتُحوَّل خلف ظهرك إلى حالات.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "كلمة انتظار في كل موضع"
+    },
+    {
+     "value": "1",
+     "label": "آلة حالات لكل دالة"
+    },
+    {
+     "value": "2",
+     "label": "ثمنان: تتابع، وتداخل"
+    }
+   ],
+   "narration": "الصياغة التي نكتب بها اليوم تُخفي التعقيد: تكتب الدالة كأنها متسلسلة، وتضع عند كل عملية انتظار كلمة واحدة، ثم تُعاد النتيجة كأن شيئًا لم يتوقّف. لكن ما يجري تحت السطح ليس سحرًا، وفهمه هو ما يفصل بين من يستخدم الأداة ومن يعرف متى تنكسر.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-concurrency-async-p02",
+   "kicker": "تحت السطح",
+   "kicker_en": "Under the surface",
+   "title": "آلة حالات، وحالة لكل انتظار",
+   "title_en": "One state per wait",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الدالة تُحوَّل إلى آلة حالات",
+    "ولكل موضع انتظار فيها حالة",
+    "وكل نتيجة تجهز تنقلها إلى التالية"
+   ],
+   "narration": "الدالة تُحوَّل إلى آلة حالات، ولكل موضع انتظار فيها حالة، وفي كل مرة تجهز نتيجة تنتقل الآلة إلى الحالة التالية. وهذا التفسير يبدّل صورتك عن الشيفرة: ما تكتبه في عشرة أسطر قد يمتد على أزمنة متباعدة، ولا يعود سطرًا واحدًا يجري من أوله إلى آخره.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-concurrency-async-p03",
+   "kicker": "لماذا الشرط",
+   "kicker_en": "Why the rule",
+   "title": "الانتظار داخل دالة غير متزامنة فقط",
+   "title_en": "Waiting only inside async",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الدالة العادية لا آلة حالات لها",
+    "ولا مكان تُحفظ فيه متغيّراتها",
+    "فلا شيء يوقفها ويعيدها"
+   ],
+   "narration": "هذا التفسير يجيب سؤالًا يبدو لغويًّا: لماذا لا يُسمح بالانتظار إلا داخل دالة مُعلَّمة بأنها غير متزامنة؟ لأن الدالة العادية لا تملك آلة حالات تُوقفها وتعيدها، ولا مكانًا تُحفظ فيه متغيّراتها المحلّية بين حالتين. فالشرط ليس ترفًا في الصياغة، بل شرط بقاء الحالة.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-concurrency-async-p04",
+   "kicker": "ثمن التتابع",
+   "kicker_en": "The cost of sequence",
+   "title": "انتظاران لا يربطهما شيء",
+   "title_en": "Two waits with nothing between",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الصياغة تشجّع على التسلسل",
+    "والتسلسل يستغرق ضعف اللازم",
+    "فأطلق العمليتين ثم انتظر نتيجتيهما"
+   ],
+   "narration": "الصياغة تشجّع على التسلسل، والتسلسل ليس دائمًا ما تريد: انتظار استعلامين لا تربط بينهما علاقة يستغرق ضعف اللازم. والحلّ أن تُطلق العمليتين معًا ثم تنتظر نتيجتيهما، بدل أن تنتظر الأولى قبل أن تبدأ الثانية. وهذا الفرق يظهر في زمن الاستجابة حين تكون العمليتان مستقلّتين فعلًا.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-concurrency-async-p05",
+   "kicker": "ما بين الانتظارين",
+   "kicker_en": "Between two waits",
+   "title": "المتغيّرات تتغيّر من تحت يدك",
+   "title_en": "Values change beneath you",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "ما تقرأه قبل الانتظار قد لا يبقى",
+    "وكل انتظار فرصة لمهمّة أخرى",
+    "فافترض التغيّر، ولا تفترض الثبات"
+   ],
+   "narration": "فهم هذا يغيّر صورتك عن الشيفرة: ما يبدو خطًّا واحدًا قد يكون ممتدًّا على أزمنة متباعدة، والمتغيّرات بين موضعَي انتظار قد تتغيّر من تحت يدك. فكل ما تقرأه قبل الانتظار ليس مضمونًا بعده، وهذه العادة الذهنية هي نصف الحماية من الأخطاء القادمة.",
+   "duration": 24,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-concurrency-async-p06",
+   "kicker": "ما لم يُحلّ",
+   "kicker_en": "What stays unsolved",
+   "title": "الشيفرة التي تنتظر تتداخل مع نفسها",
+   "title_en": "Waiting code overlaps itself",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الكلفة والشكل حُلّا",
+    "وبقي سؤال التداخل",
+    "وهو موضوع الدرس الأخير"
+   ],
+   "narration": "كل ما سبق حلّ مشكلة الكلفة وشكل الشيفرة، ولم يحلّ مشكلة أخرى: أن الشيفرة التي تنتظر يمكن أن تتداخل مع نفسها. وهذا هو الموضوع الذي ينتظرنا في الدرس الأخير من هذه المجموعة، وهو أخطر ما فيها لأنه لا يظهر في كل تشغيل.",
+   "duration": 24,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-concurrency-async-p07",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "خطّ في الظاهر، حالات في الباطن",
+   "title_en": "One line, many states",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "كل انتظار يقسّم الدالة",
+    "والتتابع ثمن تدفعه بلا داعٍ",
+    "والتداخل يبقى ولو كان الخيط واحدًا"
+   ],
+   "narration": "ما يبقى أن السطر الذي تكتبه ليس سطرًا واحدًا في التنفيذ: كل انتظار يقسّمه، وكل قسم بين انتظارين يمكن أن يتغيّر تحته. والتتابع ثمن تدفعه حين لا تحتاجه، والتداخل خطر يبقى قائمًا ولو كان الخيط واحدًا.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-concurrency-async-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "حالة السباق لا تختفي بخيط واحد",
+   "title_en": "Race conditions survive a single thread",
+   "title_px": 56,
+   "byline": "القسم التالي · حالة السباق لا تختفي بخيط واحد",
+   "url": "/book/backend-first-principles/concurrency/race-conditions/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي نرى هذا التداخل في مثال واحد: عدّاد يبدأ بصفر، ومهمّتان تزيدانه، فينتهي إلى واحد بدل اثنين.",
+   "duration": 14,
+   "reveal_at": "auto"
+  }
+ ]
+}

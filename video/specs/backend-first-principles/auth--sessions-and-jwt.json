@@ -1,0 +1,183 @@
+{
+ "id": "backend-first-principles/auth--sessions-and-jwt",
+ "book": "backend-first-principles",
+ "title": "Stateless HTTP, sessions and JWTs (HTTP بلا حالة، والجلسات، والرموز JWT)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter eight · Authentication (الفصل الثامن)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/auth--sessions-and-jwt.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-auth-sessions-p01",
+   "eyebrow": "الفصل الثامن · المصادقة",
+   "eyebrow_en": "Chapter eight · Authentication",
+   "title": "الجلسة أم الرمز",
+   "title_en": "Session or token",
+   "title_px": 88,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "الطلب يقف وحده، فكيف يتذكّر الخادم من أنت؟",
+   "stats": [
+    {
+     "value": "3",
+     "label": "قطع في الرمز"
+    },
+    {
+     "value": "2",
+     "label": "طريقان للذاكرة"
+    },
+    {
+     "value": "1",
+     "label": "مفتاح يُبطل الجميع"
+    }
+   ],
+   "narration": "بروتوكول HTTP بلا حالة: كل طلب يقف وحده، ولا يعرف الخادم في الطلب الجديد من صاحبه. وهذا مقصود في التصميم، لكنه يخلق مشكلة عملية: كيف يتذكّر متجر سلّة الشراء، وكيف يبقى المستخدم داخلًا بعد أن يسجّل الدخول؟",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-auth-sessions-p02",
+   "kicker": "الحل الأول",
+   "kicker_en": "The first answer",
+   "title": "معرّف جلسة يحفظه الخادم",
+   "title_en": "A session id, kept by the server",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الخادم يصادق بيانات الدخول",
+    "ثم ينشئ معرّف جلسة ويحفظ بيانات صاحبها",
+    "ويرسل المعرّف وحده إلى العميل"
+   ],
+   "narration": "الحل الأول هو الجلسة. يستقبل الخادم بيانات الدخول، فإن صحّت أنشأ معرّف جلسة، وحفظ بيانات المستخدم في مخزن دائم، ثم أعاد المعرّف وحده إلى العميل. وفي كل طلب تالٍ يرسل العميل المعرّف، فيجد الخادم بيانات صاحبه بلا كلمة مرور.",
+   "duration": 23,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-auth-sessions-p03",
+   "kicker": "أين تُحفظ",
+   "kicker_en": "Where it is kept",
+   "title": "مخزن مشترك على كل نسخة",
+   "title_en": "One store, every instance",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "من الملفات إلى الذاكرة السريعة",
+    "كل نسخة تحتاج المخزن نفسه",
+    "فيطول زمن التحقق ويتضاعف العبء"
+   ],
+   "narration": "المخزن نفسه انتقل من الملفات إلى الذاكرة السريعة، لأن القراءة منها أسرع وأقرب إلى كل نسخة من الخادم. لكن الجلسة تُثقل النظام حين يكبر: كل نسخة تحتاج أن تصل إلى المخزن ذاته، فيزيد زمن التحقق، ويظهر عبء تزامن بين النسخ على بيانات مشتركة.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-auth-sessions-p04",
+   "kicker": "الرمز",
+   "kicker_en": "The token",
+   "title": "ثلاث قطع مفصولة بنقاط",
+   "title_en": "Three parts, separated by dots",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "رأس يقول كيف وُقّع الرمز",
+    "وحمولة تحمل معطيات المستخدم",
+    "وتوقيع يمنع العبث بالحمولة"
+   ],
+   "narration": "من هنا جاءت الرموز. الرمز ثلاث قطع مفصولة بنقاط: رأس يحمل معطيات عن الرمز نفسه وأهمّها خوارزمية التوقيع، وحمولة تحمل ما تريد من معطيات عن المستخدم، وتوقيع يُحسب من القطعتين مع مفتاح سرّي يحتفظ به الخادم وحده.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-auth-sessions-p05",
+   "kicker": "التوقيع",
+   "kicker_en": "The signature",
+   "title": "تغيير حرف يفضح العبث",
+   "title_en": "One changed letter shows",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الحساب يتغيّر مع كل تعديل",
+    "فلا يطابق التوقيع المحفوظ",
+    "والحمولة مقروءة، وليست سرًّا"
+   ],
+   "narration": "التوقيع هو ما يجعل الرمز موثوقًا. فإن غيّر أحد حرفًا واحدًا في الحمولة تغيّر الحساب، ولم يطابق التوقيع، فيعرف الخادم أن الرمز عُبث به ويرفضه. والحمولة نفسها مقروءة لأي أحد، فليست مكانًا لسرّ.",
+   "duration": 20,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-auth-sessions-p06",
+   "kicker": "الثمن",
+   "kicker_en": "The price",
+   "title": "لا مخزن، لكن مفتاح واحد",
+   "title_en": "No store, but one key",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "التحقق يكفي فيه المفتاح",
+    "فتكبر النسخ بلا عبء مشترك",
+    "وتبديل المفتاح يُبطل رموز الجميع"
+   ],
+   "narration": "ميزة الرمز أن الخادم لا يحتاج إلى مخزن جلسات: يكفيه أن يتحقق من التوقيع بمفتاحه، فتكبر النسخ بلا عبء مشترك. وللثمن وجه آخر: المفتاح واحد، فإن غيّره الخادم ليُبطل رمزًا واحدًا بطلت رموز المستخدمين جميعًا، ولهذا تُدار المفاتيح بحكمة وتُضاف قوائم إبطال.",
+   "duration": 24,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-auth-sessions-p07",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "أين تعيش الذاكرة",
+   "title_en": "Where the memory lives",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الجلسة تضع الحالة عند الخادم",
+    "والرمز يحملها موقّعة مع العميل",
+    "وكلاهما جواب عن بروتوكول لا يتذكّر"
+   ],
+   "narration": "ما يبقى من الدرس أن HTTP لا يتذكّر، وأن كل حل يبني ذاكرة فوقه: الجلسة تضعها في مخزن عند الخادم، والرمز يحملها موقّعة مع العميل. والسؤال الذي يفصل بينهما: من يحتفظ بالحالة، ومن يدفع ثمنها حين يكبر النظام.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-auth-sessions-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "ملفات الارتباط، والمصادقة ذات الحالة وبلا حالة، ومفاتيح الواجهة",
+   "title_en": "Cookies, stateful and stateless auth, and API keys",
+   "title_px": 52,
+   "byline": "الفيديو الثامن · ملفات الارتباط، والمصادقة ذات الحالة وبلا حالة، ومفاتيح الواجهة",
+   "url": "/book/backend-first-principles/auth/stateful-and-stateless/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي نرى كيف تُحمل الجلسة والرمز في الطلب نفسه: ملفات الارتباط، والفرق بين المصادقة ذات الحالة وبلا حالة، وأين تدخل مفاتيح الواجهة.",
+   "duration": 17,
+   "reveal_at": "auto"
+  }
+ ]
+}

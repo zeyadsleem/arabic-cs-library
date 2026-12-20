@@ -1,0 +1,164 @@
+{
+ "id": "backend-first-principles/auth--oauth",
+ "book": "backend-first-principles",
+ "title": "OAuth 2.0 and authorization (OAuth 2.0 والتصريح)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter eight · Authentication (الفصل الثامن)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/auth--oauth.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-auth-oauth-p01",
+   "eyebrow": "الفصل الثامن · المصادقة",
+   "eyebrow_en": "Chapter eight · Authentication",
+   "title": "التفويض لا الهوية",
+   "title_en": "Authorization, not identity",
+   "title_px": 88,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "كيف تمنح تطبيقًا جزءًا من بياناتك، لا حسابك كله؟",
+   "stats": [
+    {
+     "value": "4",
+     "label": "أدوار"
+    },
+    {
+     "value": "1",
+     "label": "رمز حامل"
+    },
+    {
+     "value": "0",
+     "label": "كلمة مرور تُشارَك"
+    }
+   ],
+   "narration": "تطبيق سفر يريد أن يقرأ رسائل بريدك ليجد تذاكر رحلاتك. لو أعطيته كلمة مرورك لصار يملك حسابك كله، ولا سبيل إلى سحب ما أعطيته إلا بتغيير الكلمة في كل مكان. فالمشكلة ليست الهوية، بل التفويض: كيف تمنح جهةً حقّ الوصول إلى جزء من بياناتك دون أن تمنحها هويتك؟",
+   "duration": 27,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-auth-oauth-p02",
+   "kicker": "التقسيم",
+   "kicker_en": "The division",
+   "title": "أربعة أدوار",
+   "title_en": "Four roles",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "مالك المورد: صاحب البيانات",
+    "العميل: التطبيق الذي يطلب الوصول",
+    "خادم المورد وخادم التصريح"
+   ],
+   "narration": "قسّم OAuth العالم إلى أربعة أدوار: مالك المورد وهو أنت صاحب البيانات، والعميل وهو التطبيق الذي يطلب الوصول، وخادم المورد الذي يحفظ بياناتك، وخادم التصريح الذي يصادقك ويصدر الرمز. والفصل بين الخادمين هو ما يسمح بأن تُصادق حيث تُصادق، وأن تُقرأ البيانات حيث تُحفظ.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-auth-oauth-p03",
+   "kicker": "التدفق",
+   "kicker_en": "The flow",
+   "title": "موافقة أولًا، ثم رمز",
+   "title_en": "Consent first, then a token",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "خادم التصريح يصادقك ويسألك عن النطاق",
+    "فإن وافقت أصدر رمزًا محدودًا",
+    "ويعرضه التطبيق على خادم المورد"
+   ],
+   "narration": "يصادقك خادم التصريح، ثم يسألك: هل تسمح لهذا التطبيق بهذا النطاق من الوصول؟ فإن وافقت أصدر رمزًا، والتطبيق يعرضه على خادم المورد فيأتيه ما سُمح له به، لا كل شيء. والنطاق هو ما يحدّ الرمز: قراءة البريد مثلًا، لا إرسال رسائل باسمك.",
+   "duration": 24,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-auth-oauth-p04",
+   "kicker": "التبسيط",
+   "kicker_en": "The simplification",
+   "title": "رمز حامل: من حمله قُبل",
+   "title_en": "A bearer token: whoever holds it",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "التنفيذ صار أبسط",
+    "والحماية أضعف في المقابل",
+    "لأن الرمز نفسه هو المفتاح"
+   ],
+   "narration": "بسّط OAuth 2.0 هذا كله برموز حامل: من حمل الرمز قُبل. فصارت التطبيقات أبسط في التنفيذ وأقل حماية في الوقت نفسه، لأن الرمز نفسه هو المفتاح، ومن سرقه تصرّف بصلاحيته. ثم تعدّدت التدفقات بحسب نوع الجهاز: تطبيق هاتف، أو موقع، أو خدمة بلا إنسان.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-auth-oauth-p05",
+   "kicker": "الحدّ",
+   "kicker_en": "The limit",
+   "title": "تصريح لا مصادقة",
+   "title_en": "Authorization, not authentication",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الرمز يجيب: ماذا يُسمح لك",
+    "ولا يجيب: من أنت",
+    "فجاءت فوقه طبقة مصادقة"
+   ],
+   "narration": "يوضح المؤلف أن OAuth في جوهره للتصريح لا للمصادقة: يعطيك القدرة على الوصول، ويبقى السؤال «من أنت» في مكان آخر. ومن هنا احتاج الناس إلى طبقة مصادقة فوقه، وهو ما عُرف لاحقًا بـOpenID Connect، فصار الرمز يحمل هوية صاحبه أيضًا.",
+   "duration": 23,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-auth-oauth-p06",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "جزء لا كل",
+   "title_en": "A part, not the whole",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "لا تُعطِ كلمة مرورك لتطبيق",
+    "أعطه رمزًا محدود النطاق",
+    "واحفظ المفتاح في مكان لا يُقرأ"
+   ],
+   "narration": "ما يبقى أن التفويض غير الهوية: لا تُعطِ تطبيقًا كلمة مرورك لتحصل له على قراءة، بل أعطه رمزًا محدود النطاق تستطيع سحبه. والرمز الحامل يعمل عند من يحمله، فمكان حفظه هو حدّ الأمان كله.",
+   "duration": 21,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-auth-oauth-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أين تقع عملية التحقق في مسار الطلب",
+   "title_en": "Where validation sits in the request",
+   "title_px": 56,
+   "byline": "الفيديو التاسع · أين يقع التحقق",
+   "url": "/book/backend-first-principles/validation/index/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+   "narration": "ينتهي الفصل هنا. في الفصل التالي ينتقل السؤال من الهوية إلى البيانات نفسها: أين يقع التحقق منها في مسار الطلب، وما الذي يتحقق منه كل حدّ.",
+   "duration": 17,
+   "reveal_at": "auto"
+  }
+ ]
+}
