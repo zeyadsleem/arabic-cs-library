@@ -1,0 +1,101 @@
+{
+  "id": "kinney/react-performance--react-cache-api",
+  "book": "kinney",
+  "title": "The cache() API (واجهة cache())",
+  "head_left": "React Performance (أداء React)",
+  "head_right": "The cache() API",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/react-performance--react-cache-api.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-react-performance--react-cache-api-p01",
+      "kicker": "التعريف",
+      "kicker_en": "The definition",
+      "items": [
+        "تأخذ دالة نقية",
+        "فتعيدها محفوظة معزولة التكرار",
+        "على مستوى الدالة لا المكوّن"
+      ],
+      "title": "حفظ على مستوى الدالة",
+      "title_en": "Caching at the function level",
+      "narration": "تأخذ دالة الحفظ دوالَّ نقية فتحوّلها إلى دوال محفوظة النتائج ومعزولة التكرار ومستقرة في شجرة React كلها. اعتبرها نسخة معزّزة من حفظ القيم تعمل على مستوى الدالة لا على مستوى المكوّن، والأهم أنها تشارك النتائج بين المكوّنات حين تستدعي الدالة نفسها بالوسائط نفسها.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-react-performance--react-cache-api-p02",
+      "kicker": "المشكلة",
+      "kicker_en": "The problem",
+      "items": [
+        "عدة مكوّنات تحتاج البيانات نفسها",
+        "فكل واحد يستدعي بنفسه",
+        "وطلبات مكرّرة بلا داعٍ"
+      ],
+      "title": "طلبات لا داعي لها",
+      "title_en": "Needless requests",
+      "narration": "تخيّل مكوّن منشور يحتاج معلومات المستخدم، وعدة مكوّنات ابنة تحتاج هي أيضًا البيانات نفسها. فمن دون هذه الواجهة يستدعي كل مكوّن الدالة بنفسه حتى وإن كانت جميعها تطلب المستخدم نفسه، وهذا يخلق طلبات شبكة غير ضرورية، وضربات متكرّرة على قاعدة البيانات، وعقبات في الأداء.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-react-performance--react-cache-api-p03",
+      "kicker": "الاستخدام",
+      "kicker_en": "The usage",
+      "items": [
+        "غلّف الدالة النقية",
+        "والتحليل يزيل التكرار",
+        "بنفس الوسائط"
+      ],
+      "title": "تغليف واحد",
+      "title_en": "One wrap",
+      "narration": "الاستخدام بسيط: تغلّف أي دالة نقية، ويتولّى React إزالة التكرار تلقائيًّا. فكل استدعاء بنفس الوسائط داخل الشجرة نفسها يعيد النتيجة المحفوظة بدل أن ينفّذ العمل مرة أخرى، وهذا هو الفرق بين تكلفة تُدفع مرة وتكلفة تُدفع مع كل مكوّن.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-react-performance--react-cache-api-p04",
+      "kicker": "المدى",
+      "kicker_en": "The reach",
+      "items": [
+        "صُمّمت لمكوّنات الخادم أولًا",
+        "لكن فهمها ينفع في التطبيق كله",
+        "لإلغاء الحسابات المكرّرة"
+      ],
+      "title": "أبعد من الخادم",
+      "title_en": "Beyond the server",
+      "narration": "مع أن هذه الواجهة مصمّمة أساسًا لمكوّنات الخادم والتصيير على الخادم، فإن فهم طريقة عملها يمنحك أدوات قوية لتحسين العمليات المكلفة في تطبيقك كله. فتستطيع أن تلغي نداءات الواجهات المكرّرة، واستعلامات قاعدة البيانات، والحسابات الثقيلة التي كانت ستُنفَّذ مرات عدة على البيانات نفسها.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-react-performance--react-cache-api-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "دليل الانتقال إلى مصرّف React",
+      "title_en": "React Compiler Migration Guide",
+      "title_px": 58,
+      "byline": "القسم التالي · دليل الانتقال إلى مصرّف React",
+      "url": "/book/kinney/react-performance/react-compiler-migration-guide/",
+      "note": "React Performance — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "متى صار الحفظ جزءًا من الشجرة، يأتي من يؤتمته: مصرّف React ودليل الانتقال إليه.",
+      "reveal_at": "auto"
+    }
+  ]
+}

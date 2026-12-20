@@ -1,0 +1,101 @@
+{
+  "id": "kinney/react-performance--priority-hints-resource-loading",
+  "book": "kinney",
+  "title": "Priority Hints & Resource Loading (تلميحات الأولوية وتحميل الموارد)",
+  "head_left": "React Performance (أداء React)",
+  "head_right": "Priority Hints & Resource Loading",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/react-performance--priority-hints-resource-loading.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-react-performance--priority-hints-resource-loading-p01",
+      "kicker": "المشهد",
+      "kicker_en": "The scene",
+      "items": [
+        "HTML ثم أنماط ثم شيفرة",
+        "ثم خطوط وصور وشيفرة أخرى",
+        "والمستخدم ينتظر كل هذا"
+      ],
+      "title": "سيمفونية تحميل بلا قائد",
+      "title_en": "A loading symphony with no conductor",
+      "narration": "يُحمَّل تطبيق React لديك، في النهاية. أولًا الصفحة، ثم الأنماط، ثم الشيفرة، ثم الخطوط، ثم الصور، ثم مزيد من الشيفرة، ثم استدعاءات الواجهات البرمجية. وبحلول الوقت الذي يرى فيه مستخدمك أي شيء مفيد يكون قد كتب في ذهنه رسالة استقالته من تطبيقك.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-react-performance--priority-hints-resource-loading-p02",
+      "kicker": "الفرصة",
+      "kicker_en": "The opportunity",
+      "items": [
+        "المتصفّح يخمّن ما يهمّ",
+        "وأنت تعرف",
+        "فأخبره صريحًا"
+      ],
+      "title": "المتصفّح يخمّن، وأنت تعرف",
+      "title_en": "The browser guesses, you know",
+      "narration": "يبذل المتصفّح قصارى جهده، لكنه يخمّن ما هو مهم. فماذا لو استطعت إخباره بما يجب أن يعطيه الأولوية بالضبط؟ هنا تأتي تلميحات الموارد والتحميل بالأولوية، وهي ليست وسومًا تنثرها هنا وهناك آملًا في أفضل النتائج، بل أدوات دقيقة يمكنها عند استخدامها على نحو صحيح أن تخفض زمن الوصول إلى التفاعل إلى النصف.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-react-performance--priority-hints-resource-loading-p03",
+      "kicker": "الأساس",
+      "kicker_en": "The baseline",
+      "items": [
+        "لكل نوع مورد أولوية افتراضية",
+        "والترتيب يحدّد ما يراه المستخدم أولًا",
+        "فابدأ بفهمه قبل تغييره"
+      ],
+      "title": "كيف يرتّب المتصفّح",
+      "title_en": "How the browser orders",
+      "narration": "قبل أن نحسّن، لنفهم كيف يحدّد المتصفّح أولويات الموارد. فللأنماط والشيفرة والصور والخطوط أولويات افتراضية مختلفة، والترتيب الناتج هو ما يحدّد ما يراه المستخدم أولًا. ومن يغيّر الأولويات بلا فهم هذا الترتيب يخاطر بأن يؤخّر ما كان سريعًا.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-react-performance--priority-hints-resource-loading-p04",
+      "kicker": "الأداة",
+      "kicker_en": "The tool",
+      "items": [
+        "خاصية تتجاوز الافتراضي",
+        "على صورة أو خط أو شيفرة",
+        "فتقدّم ما يهمّ فعلًا"
+      ],
+      "title": "تجاوز الأولوية الافتراضية",
+      "title_en": "Overriding the default",
+      "narration": "تتيح لك خاصية أولوية الجلب تجاوز الأولويات الافتراضية للمتصفّح، فتقدّم صورة البطل أو الخط الأساسي أو الشيفرة التي يحتاجها العرض الأول، وتؤخّر ما لا يراه المستخدم في أول شاشة. والأثر هنا مباشر على مؤشرات الويب الأساسية، لأنه يغيّر ما يصل أولًا لا مجموع ما يصل.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-react-performance--priority-hints-resource-loading-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "دليل الانتقال إلى مصرّف React",
+      "title_en": "React Compiler Migration Guide",
+      "title_px": 58,
+      "byline": "القسم التالي · دليل الانتقال إلى مصرّف React",
+      "url": "/book/kinney/react-performance/react-compiler-migration-guide/",
+      "note": "React Performance — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "من ترتيب التحميل إلى ترتيب العمل داخل المكوّنات: دليل الانتقال إلى المصرّف.",
+      "reveal_at": "auto"
+    }
+  ]
+}

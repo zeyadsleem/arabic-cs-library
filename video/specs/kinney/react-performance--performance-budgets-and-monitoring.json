@@ -1,0 +1,101 @@
+{
+  "id": "kinney/react-performance--performance-budgets-and-monitoring",
+  "book": "kinney",
+  "title": "Performance Budgets and Monitoring (ميزانيات الأداء والمراقبة)",
+  "head_left": "React Performance (أداء React)",
+  "head_right": "Performance Budgets and Monitoring",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/react-performance--performance-budgets-and-monitoring.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-react-performance--performance-budgets-and-monitoring-p01",
+      "kicker": "الاقتران",
+      "kicker_en": "The pairing",
+      "items": [
+        "الميزانية تضع القيد",
+        "والمراقبة تضمن البقاء ضمنه",
+        "ولا واحدة تكفي وحدها"
+      ],
+      "title": "قيد وحراسة",
+      "title_en": "A limit and a guard",
+      "narration": "تعمل ميزانيات الأداء والمراقبة جنبًا إلى جنب على إبقاء تطبيق React لديك سريعًا: فالميزانيات تضع القيود، والمراقبة تضمن بقاءك ضمنها. وميزانية بلا مراقبة تصير رقمًا في ملف لا يقرؤه أحد، ومراقبة بلا ميزانية تصير أرقامًا بلا معنى.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-react-performance--performance-budgets-and-monitoring-p02",
+      "kicker": "الأهداف",
+      "kicker_en": "The targets",
+      "items": [
+        "أهداف واقعية لا طموحة",
+        "وميزانيات لحجم الحزمة",
+        "ولمؤشرات الويب الأساسية"
+      ],
+      "title": "ما تقيسه الميزانية",
+      "title_en": "What a budget covers",
+      "narration": "أهم الموضوعات المغطّاة: وضع أهداف ميزانية واقعية، وميزانيات حجم الحزمة، وميزانيات مؤشرات الويب الأساسية. والواقعية هي الشرط، فالميزانية التي لا يمكن بلوغها تُلغى في الأسبوع الأول، والتي لا تكسر شيئًا لا تحمي شيئًا.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-react-performance--performance-budgets-and-monitoring-p03",
+      "kicker": "الفرض",
+      "kicker_en": "Enforcement",
+      "items": [
+        "الفرض في خط الأنابيب",
+        "لا في تقرير شهري",
+        "فالقيد يعمل عند كل تغيير"
+      ],
+      "title": "أين تُفرض",
+      "title_en": "Where it is enforced",
+      "narration": "للحصول على إرشادات شاملة حول وضع ميزانيات الأداء وفرضها في خط أنابيب التكامل والنشر، يرجع هذا الدرس إلى درس ميزانيات الأداء والأتمتة. والفكرة أن الفرض يقع في الخط نفسه لا في تقرير شهري، فالقيد الذي يعمل عند كل تغيير هو القيد الذي يمنع الانحدار فعلًا.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-react-performance--performance-budgets-and-monitoring-p04",
+      "kicker": "المراقبة",
+      "kicker_en": "Monitoring",
+      "items": [
+        "الميزانية تمنع الانحدار",
+        "والمراقبة تكشف ما يفلت",
+        "فالاثنان حلقة واحدة"
+      ],
+      "title": "ما لا تلتقطه الميزانية",
+      "title_en": "What a budget misses",
+      "narration": "الميزانية تمنع الانحدار قبل الدمج، لكنها لا ترى ما يحدث عند مستخدم على شبكة بطيئة أو جهاز قديم. وهنا تأتي المراقبة لتكشف ما أفلت، فتصير الحلقة كاملة: رقم مكتوب يُفرض، وقياس حقيقي من الميدان يخبرك إن كان الرقم نفسه صحيحًا.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-react-performance--performance-budgets-and-monitoring-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "دليل تنفيذ اختبارات الأداء",
+      "title_en": "Performance Testing Implementation Guide",
+      "title_px": 58,
+      "byline": "القسم التالي · دليل تنفيذ اختبارات الأداء",
+      "url": "/book/kinney/react-performance/performance-testing-implementation/",
+      "note": "React Performance — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "بعد أن عرفت ما تقيس، يأتي كيف تنفّذه: دليل تنفيذ اختبارات الأداء.",
+      "reveal_at": "auto"
+    }
+  ]
+}
