@@ -1,0 +1,118 @@
+{
+ "id": "mathematics-for-cs/19-2-independence",
+ "book": "mathematics-for-cs",
+ "title": "Independence (الاستقلال)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 19 · Random Variables (الفصل التاسع عشر: المتغيّرات العشوائية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "template": "section",
+   "id": "mcs-19-2-independence-p01",
+   "kicker": "انتقال المفهوم",
+   "kicker_en": "The idea carries over",
+   "title": "لكل قيمة",
+   "title_en": "For every value",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "متغيّران مستقلان",
+    "إذا كانت حادثتا كل قيمة منهما مستقلتين",
+    "فالشرط على كل القيم"
+   ],
+   "reveal_at": "auto",
+   "duration": 20.0,
+   "narration": "تنتقل فكرة الاستقلال من الحوادث إلى المتغيّرات. فالمتغيّران مستقلان إذا كانت حادثتا أخذ كل قيمة من قيمهما مستقلتين، من أجل كل زوج قيم. فالشرط أقوى من استقلال حادثتين، لأنه يغطّي القيم كلها."
+  },
+  {
+   "template": "section",
+   "id": "mcs-19-2-independence-p02",
+   "kicker": "مثال",
+   "kicker_en": "An example",
+   "title": "C و M ليسا مستقلين",
+   "title_en": "C and M are not independent",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "عدد الصور يحدّد التطابق",
+    "فاحتمال اجتماعهما صفر",
+    "وحاصل الضرب ليس صفرًا"
+   ],
+   "reveal_at": "auto",
+   "duration": 26.88,
+   "narration": "هل C وM مستقلان؟ الحدس يقول لا، لأن عدد الصور يحدّد التطابق. وللتحقّق نجد قيمتين يختلف فيهما الحساب: احتمال أن يكون C اثنين وM واحدًا صفر، لأن صورتين لا يمكن أن تأتي مع تطابق القطع الثلاث، وحاصل الضرب ليس صفرًا. فالمتغيّران غير مستقلين."
+  },
+  {
+   "template": "section",
+   "id": "mcs-19-2-independence-p03",
+   "kicker": "المؤشّرات",
+   "kicker_en": "Indicators",
+   "title": "مستقلة أو لا",
+   "title_en": "Independent or not",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "استقلال الحادثتين يكافئ استقلال مؤشّريهما",
+    "ودوال المتغيّرات المستقلة مستقلة",
+    "فالمعرفة لا تفيد"
+   ],
+   "reveal_at": "auto",
+   "duration": 22.5,
+   "narration": "استقلال حادثتين يكافئ استقلال متغيّريهما المؤشّرين، وهو ما يبسّط البراهين. والأعمّ من ذلك أن دوال المتغيّرات المستقلة مستقلة، فمعرفة قيمة أحد المتغيّرين لا تعطي معلومة عن الآخر ولا عن دالة فيه. وهذا هو المعنى العملي للاستقلال."
+  },
+  {
+   "template": "takeaway",
+   "id": "mcs-19-2-independence-p04",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "استقلال المتغيّرات",
+   "title_en": "Independence of variables",
+   "title_px": 92,
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "الشرط على كل القيم",
+    "والحادثة والمؤشّر متكافئان",
+    "ودوالهما تبقى مستقلة"
+   ],
+   "reveal_at": "auto",
+   "duration": 21.25,
+   "narration": "الخلاصة: المتغيّران مستقلان إذا كانت حادثتا كل قيمة مستقلتين، وهو شرط على كل زوج قيم لا على زوج واحد. واستقلال الحوادث يكافئ استقلال مؤشّراتها، ودوال المتغيّرات المستقلة مستقلة. وهذا ما يجعل الاستقلال قابلًا للحساب."
+  },
+  {
+   "template": "closing",
+   "id": "mcs-19-2-independence-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "دوال التوزيع",
+   "title_en": "Distribution Functions",
+   "title_px": 78,
+   "byline": "القسم ١٩٫٣ · دوال التوزيع",
+   "url": "/book/mathematics-for-cs/ch19-random-variables/sec-distribution-functions/",
+   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+   "narration": "في الصفحة التالية دوال التوزيع.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch19-random-variables--sec-independence.md",
+  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

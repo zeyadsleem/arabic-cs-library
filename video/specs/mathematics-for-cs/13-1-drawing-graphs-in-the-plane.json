@@ -1,0 +1,118 @@
+{
+ "id": "mathematics-for-cs/13-1-drawing-graphs-in-the-plane",
+ "book": "mathematics-for-cs",
+ "title": "Drawing Graphs in the Plane (رسم الرسوم البيانية في المستوى)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 13 · Planar Graphs (الفصل الثالث عشر: الرسوم المستوية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "template": "section",
+   "id": "mcs-13-1-drawing-graphs-in-the-plane-p01",
+   "kicker": "بيوت الكلاب",
+   "kicker_en": "The dog houses",
+   "title": "بلا تقاطع",
+   "title_en": "Without crossings",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "ثلاثة بيوت كلاب وثلاثة بيوت بشر",
+    "مسار من كل بيت إلى كل بيت",
+    "ولا يتقاطع مساران"
+   ],
+   "reveal_at": "auto",
+   "duration": 23.75,
+   "narration": "ثلاثة بيوت للكلاب وثلاثة للبشر، والسؤال: هل تجد مسارًا من كل بيت كلب إلى كل بيت إنسان بلا أن يتقاطع مساران؟ هذا لغز قديم، وهو في الجوهر سؤال عن رسم رسم بياني في المستوى بحيث لا تتقاطع حوافه."
+  },
+  {
+   "template": "section",
+   "id": "mcs-13-1-drawing-graphs-in-the-plane-p02",
+   "kicker": "الكوادرابوس",
+   "kicker_en": "The quadrapus",
+   "title": "خمسة تصافح خمسة",
+   "title_en": "Five shaking five",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "حيوان بأربعة أذرع",
+    "وخمسة منه يصافح كل واحد الآخر",
+    "والسؤال نفسه عن التقاطع"
+   ],
+   "reveal_at": "auto",
+   "duration": 25.62,
+   "narration": "لغز آخر عن حيوان خيالي له أربعة أذرع: خمسة منه مستريحة، فهل يصافح كل واحد منها الآخرين في الوقت نفسه بلا أن تتقاطع أذرعها؟ الجواب في الحالتين لا، لكن على وشك: حذف حافة واحدة من الرسم يكفي ليمكن رسمه بلا تقاطع."
+  },
+  {
+   "template": "section",
+   "id": "mcs-13-1-drawing-graphs-in-the-plane-p03",
+   "kicker": "لماذا يهمّ",
+   "kicker_en": "Why it matters",
+   "title": "دارة ولوحة",
+   "title_en": "Boards and diagrams",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الأسلاك على السطح لا تحبّ التقاطع",
+    "وزنياك أعاد تصميم لوحة مرّات",
+    "والمخططات الانسيابية كذلك"
+   ],
+   "reveal_at": "auto",
+   "duration": 21.25,
+   "narration": "للرسوم المستوية تطبيقات حقيقية: الأسلاك على سطح لوحة دارة تحتاج إلى فتحات تمرير عند كل تقاطع، وقد أعاد وزنياك تصميم لوحة حاسوبه مرّات ليقلّلها. والمخططات الانسيابية والهياكل التنظيمية تُرسم بأقلّ تقاطعات ممكنة للسبب نفسه."
+  },
+  {
+   "template": "takeaway",
+   "id": "mcs-13-1-drawing-graphs-in-the-plane-p04",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "لا تقاطع",
+   "title_en": "No crossings",
+   "title_px": 92,
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "المسألة رسم بلا تقاطع",
+    "والجواب لا في المثالين",
+    "وحذف حافة واحدة يكفي"
+   ],
+   "reveal_at": "auto",
+   "duration": 20.0,
+   "narration": "الخلاصة: السؤال عن المسارات والأذرع سؤال عن رسم رسم بياني في المستوى بلا تقاطع. والجواب في المثالين لا، لكن حذف حافة واحدة يجعلهما قابلين للرسم. وقيمة ذلك في تصميم الدارات وعرض البيانات."
+  },
+  {
+   "template": "closing",
+   "id": "mcs-13-1-drawing-graphs-in-the-plane-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تعريفات الرسوم البيانية المستوية",
+   "title_en": "Definitions of Planar Graphs",
+   "title_px": 78,
+   "byline": "القسم ١٣٫٢ · تعريفات الرسوم البيانية المستوية",
+   "url": "/book/mathematics-for-cs/ch13-planar-graphs/sec-definitions-of-planar-graphs/",
+   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+   "narration": "في الصفحة التالية تعريفات الرسوم البيانية المستوية.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch13-planar-graphs--sec-drawing-graphs-in-the-plane.md",
+  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

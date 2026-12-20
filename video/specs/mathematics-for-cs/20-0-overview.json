@@ -1,0 +1,110 @@
+{
+ "id": "mathematics-for-cs/20-0-overview",
+ "book": "mathematics-for-cs",
+ "title": "Deviation from the Mean (الانحراف عن المتوسط)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 20 · Deviation from the Mean (الفصل العشرون: الانحراف عن المتوسط)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "mcs-20-0-overview-p01",
+   "eyebrow": "Mathematics for Computer Science",
+   "eyebrow_en": "",
+   "title": "الانحراف عن المتوسط",
+   "title_en": "Deviation from the Mean",
+   "title_px": 112,
+   "byline": "الفصل العشرون · خمسة أقسام",
+   "lede": "التوقّع وحده لا يكفي: قد لا يقترب المتغيّر من متوسطه أبدًا. هذا الفصل يعطي حدودًا لاحتمال الانحراف، وأساس التقدير بالمعاينة.",
+   "stats": [
+    {
+     "value": "5",
+     "label": "أقسام"
+    },
+    {
+     "value": "22",
+     "label": "فصلًا في الكتاب"
+    },
+    {
+     "value": "1048",
+     "label": "صفحة"
+    }
+   ],
+   "duration": 14.38,
+   "narration": "افترضنا في الفصل السابق أن التوقّع مفيد، لكن المتغيّر قد لا يقترب من متوسطه. فما احتمال أن ينحرف عنه كثيرًا؟ هذا سؤال الفصل.",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "section",
+   "id": "mcs-20-0-overview-p02",
+   "kicker": "محتوى الفصل",
+   "kicker_en": "What the chapter covers",
+   "title": "حدّان",
+   "title_en": "Two bounds",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "مبرهنة ماركوف حدّ خشن",
+    "ومبرهنة تشيبيشيف أدقّ",
+    "والتباين مقياس الانحراف"
+   ],
+   "reveal_at": "auto",
+   "duration": 21.25,
+   "narration": "أول الفصل مبرهنة ماركوف: حدّ خشن لا يحتاج إلا المتوسط وعدم السلبية. ثم مبرهنة تشيبيشيف التي تستعمل التباين فتعطي حدًّا أدقّ. والتباين متوسط مربّع المسافة عن المتوسط، وله خواصّ تجعله أنفع من الانحراف المطلق."
+  },
+  {
+   "template": "section",
+   "id": "mcs-20-0-overview-p03",
+   "kicker": "بقية الفصل",
+   "kicker_en": "The rest of the chapter",
+   "title": "التقدير بالمعاينة",
+   "title_en": "Estimation by sampling",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "التباين والانحراف المعياري",
+    "وتقدير المتوسط بالعيّنة",
+    "ومجاميع المتغيّرات المستقلة"
+   ],
+   "reveal_at": "auto",
+   "duration": 18.75,
+   "narration": "ثم نستعمل الحدود في التطبيق الأهمّ: تقدير متوسط مجتمع بعيّنة عشوائية. ونرى كيف يعطي مجموع متغيّرات مستقلة حدودًا أسّية أقوى بكثير من الحدود الحدودية، وهو أساس موازنة الحمل في الشبكات."
+  },
+  {
+   "template": "closing",
+   "id": "mcs-20-0-overview-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مبرهنة ماركوف",
+   "title_en": "Markov’s Theorem",
+   "title_px": 78,
+   "byline": "القسم ٢٠٫١ · مبرهنة ماركوف",
+   "url": "/book/mathematics-for-cs/ch20-deviation/sec-markovs-theorem/",
+   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+   "narration": "في الصفحة التالية مبرهنة ماركوف.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch20-deviation--index.md",
+  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

@@ -1,0 +1,99 @@
+{
+ "id": "mathematics-for-cs/13-3-eulers-formula",
+ "book": "mathematics-for-cs",
+ "title": "Euler’s Formula (صيغة أويلر)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 13 · Planar Graphs (الفصل الثالث عشر: الرسوم المستوية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "template": "section",
+   "id": "mcs-13-3-eulers-formula-p01",
+   "kicker": "ثلاثة أعداد",
+   "kicker_en": "Three numbers",
+   "title": "رؤوس وحواف وأوجه",
+   "title_en": "Vertices, edges, faces",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الرؤوس ناقص الحواف زائد الأوجه",
+    "يساوي اثنين",
+    "في كل تضمين مستوي لرسم متصل"
+   ],
+   "reveal_at": "auto",
+   "duration": 20.0,
+   "narration": "لرسم متصل له تضمين مستوٍ، عدد الرؤوس ناقص عدد الحواف زائد عدد الأوجه يساوي اثنين دائمًا. فالأعداد الثلاثة ليست مستقلة: اثنان منها يحدّدان الثالث. وهذا هو أول قيد يفرضه المستوى على الرسم."
+  },
+  {
+   "template": "section",
+   "id": "mcs-13-3-eulers-formula-p02",
+   "kicker": "الاستقراء البنيوي",
+   "kicker_en": "Structural induction",
+   "title": "حالة الأساس والبناء",
+   "title_en": "Base case and constructors",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "رأس واحد: واحد ناقص صفر زائد واحد",
+    "تقسيم وجه يزيد حافة ووجهًا",
+    "والجسر يدمج وجهين"
+   ],
+   "reveal_at": "auto",
+   "duration": 25.0,
+   "narration": "البرهان بالاستقراء البنيوي على تعريف التضمينات. الأساس رأس واحد: واحد ناقص صفر زائد واحد يساوي اثنين. وإضافة حافة بين رأسين على وجه واحد تزيد حافة ووجهًا، فيبقى الفرق ثابتًا. ووصل رسمين بجسر يزيد رأسًا وحافة وينقص وجهًا، فيبقى الفرق أيضًا."
+  },
+  {
+   "template": "takeaway",
+   "id": "mcs-13-3-eulers-formula-p03",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "اثنان دائمًا",
+   "title_en": "Always two",
+   "title_px": 92,
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "صيغة أويلر قيد على كل رسم مستوي",
+    "وتُبرهن بالاستقراء البنيوي",
+    "والتغيير في وجه وحافة يتعادل"
+   ],
+   "reveal_at": "auto",
+   "duration": 23.12,
+   "narration": "الخلاصة: في كل تضمين مستوي لرسم متصل يكون عدد الرؤوس ناقص الحواف زائد الأوجه اثنين. والبرهان استقراء بنيوي: كل بناء يزيد أو ينقص الأعداد بحيث يبقى الفرق ثابتًا. وهذه الصيغة أساس كل ما يأتي بعدها عن الحوافّ."
+  },
+  {
+   "template": "closing",
+   "id": "mcs-13-3-eulers-formula-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "حدّ عدد الحواف",
+   "title_en": "Bounding the Number of Edges in a Planar Graph",
+   "title_px": 78,
+   "byline": "القسم ١٣٫٤ · حدّ عدد الحواف",
+   "url": "/book/mathematics-for-cs/ch13-planar-graphs/sec-bounding-the-number-of-edges/",
+   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+   "narration": "في الصفحة التالية حدّ عدد الحواف.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch13-planar-graphs--sec-eulers-formula.md",
+  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

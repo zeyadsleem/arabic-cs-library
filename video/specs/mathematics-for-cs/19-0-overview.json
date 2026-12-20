@@ -1,0 +1,110 @@
+{
+ "id": "mathematics-for-cs/19-0-overview",
+ "book": "mathematics-for-cs",
+ "title": "Random Variables (المتغيّرات العشوائية)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 19 · Random Variables (الفصل التاسع عشر: المتغيّرات العشوائية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "mcs-19-0-overview-p01",
+   "eyebrow": "Mathematics for Computer Science",
+   "eyebrow_en": "",
+   "title": "المتغيّرات العشوائية",
+   "title_en": "Random Variables",
+   "title_px": 112,
+   "byline": "الفصل التاسع عشر · ستة أقسام",
+   "lede": "احتمال الحادثة لا يكفي: نريد أعدادًا. المتغيّر العشوائي دالة من فضاء العيّنة إلى الأعداد، ومنها التوزيع والتوقّع والتباين.",
+   "stats": [
+    {
+     "value": "6",
+     "label": "أقسام"
+    },
+    {
+     "value": "22",
+     "label": "فصلًا في الكتاب"
+    },
+    {
+     "value": "1048",
+     "label": "صفحة"
+    }
+   ],
+   "duration": 13.75,
+   "narration": "حتى الآن سألنا عن احتمال حادثة. الآن نسأل: كم؟ كم متسابقًا حتى يفوز أحدهم، وكم أخسر في ليلة مقامرة. الجواب متغيّر عشوائي.",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "section",
+   "id": "mcs-19-0-overview-p02",
+   "kicker": "محتوى الفصل",
+   "kicker_en": "What the chapter covers",
+   "title": "من الدالة إلى التوقّع",
+   "title_en": "From the function to the expectation",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "المتغيّر العشوائي دالة",
+    "والاستقلال ينتقل إليه",
+    "ودوال التوزيع تصفه"
+   ],
+   "reveal_at": "auto",
+   "duration": 18.12,
+   "narration": "المتغيّر العشوائي دالة كلية على فضاء العيّنة، وقيمه أعداد عادة. ونتعلّم أوّلًا أمثلته، ثم معنى استقلال متغيّرين، ثم دوال التوزيع التي تصف احتمال كل قيمة. وبها نصل إلى التوقّع."
+  },
+  {
+   "template": "section",
+   "id": "mcs-19-0-overview-p03",
+   "kicker": "بقية الفصل",
+   "kicker_en": "The rest of the chapter",
+   "title": "توقّع وخطّية",
+   "title_en": "Expectation and linearity",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "التوقّع متوسط مرجّح",
+    "وخطّية التوقّع بلا استقلال",
+    "وتوقّعات كبيرة في العمليات المتكرّرة"
+   ],
+   "reveal_at": "auto",
+   "duration": 16.88,
+   "narration": "ثم التوقّع: مجموع القيم مرجّحة باحتمالاتها. وأقوى نتائجه خطّية التوقّع: توقّع المجموع مجموع التوقّعات، ولا تحتاج استقلالًا. وبها نحسب ما يبدو صعبًا، كعدد المحاولات حتى أول نجاح."
+  },
+  {
+   "template": "closing",
+   "id": "mcs-19-0-overview-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أمثلة على المتغيّرات العشوائية",
+   "title_en": "Random Variable Examples",
+   "title_px": 78,
+   "byline": "القسم ١٩٫١ · أمثلة على المتغيّرات العشوائية",
+   "url": "/book/mathematics-for-cs/ch19-random-variables/sec-random-variable-examples/",
+   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+   "narration": "في الصفحة التالية أمثلة على المتغيّرات العشوائية.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch19-random-variables--index.md",
+  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

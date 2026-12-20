@@ -1,0 +1,118 @@
+{
+ "id": "mathematics-for-cs/12-7-walks-in-simple-graphs",
+ "book": "mathematics-for-cs",
+ "title": "Walks in Simple Graphs (المشي في الرسوم البيانية البسيطة)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 12 · Simple Graphs (الفصل الثاني عشر: الرسوم البيانية البسيطة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "template": "section",
+   "id": "mcs-12-7-walks-in-simple-graphs-p01",
+   "kicker": "المشي نفسه",
+   "kicker_en": "The same walk",
+   "title": "تعريف بلا اتجاه",
+   "title_en": "The definition, undirected",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "متتالية رؤوس وحواف",
+    "كل حافة بين الرأسين المتعاقبين",
+    "والطول عدد الحواف"
+   ],
+   "reveal_at": "auto",
+   "duration": 22.5,
+   "narration": "المشي والمسار في الرسوم البسيطة هما نفسهما في الموجّهة، إلا أن الحوافّ غير موجّهة. المشي متتالية متبادلة من الرؤوس والحوافّ تبدأ برأس وتنتهي برأس، وطوله عدد مرّات ظهور الحوافّ فيه، وهو أقلّ بواحد من عدد الرؤوس."
+  },
+  {
+   "template": "section",
+   "id": "mcs-12-7-walks-in-simple-graphs-p02",
+   "kicker": "الدورة هنا",
+   "kicker_en": "The cycle here",
+   "title": "ثلاثة رؤوس على الأقل",
+   "title_en": "Three vertices at least",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الذهاب والعودة على حافة ليس دورة",
+    "ولا حلقات ذاتية في البسيط",
+    "فأقصر دورة ثلاثة رؤوس"
+   ],
+   "reveal_at": "auto",
+   "duration": 22.5,
+   "narration": "في الرسوم البسيطة لا تُعدّ العودة على الحافة نفسها دورة، ولا توجد حلقات ذاتية، فأقصر دورة ثلاثة رؤوس. والدورة مشي مغلق طوله ثلاثة أو أكثر، رؤوسه مختلفة إلا رأسَي الطرفين. وهذا هو الفرق الوحيد عن الموجّهة."
+  },
+  {
+   "template": "section",
+   "id": "mcs-12-7-walks-in-simple-graphs-p03",
+   "kicker": "الدورة كرسم جزئي",
+   "kicker_en": "A cycle as a subgraph",
+   "title": "بلا بداية ولا اتجاه",
+   "title_en": "No start, no direction",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الدورة رسم جزئي متماثل مع دورة قياسية",
+    "فلا بداية لها ولا اتجاه",
+    "والرسم الجزئي رؤوسه وحوافه جزء"
+   ],
+   "reveal_at": "auto",
+   "duration": 23.75,
+   "narration": "الدورات لا بداية لها ولا اتجاه، فوصفها بمشي واحد يظلمها. والطريقة الدقيقة أن تكون الدورة رسمًا جزئيًّا متماثلًا شكلًا مع الدورة القياسية ذات الرؤوس على التوالي. والرسم الجزئي رسم رؤوسه جزء من رؤوس الأصل وحوافه جزء من حوافه."
+  },
+  {
+   "template": "takeaway",
+   "id": "mcs-12-7-walks-in-simple-graphs-p04",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "مشي ودورة",
+   "title_en": "Walks and cycles",
+   "title_px": 92,
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "المشي كما في الموجّه",
+    "والدورة ثلاثة رؤوس أو أكثر",
+    "والدورة رسم جزئي لا مشي بعينه"
+   ],
+   "reveal_at": "auto",
+   "duration": 21.88,
+   "narration": "الخلاصة: المشي في البسيط كالمشي في الموجّه بعد إسقاط الاتجاه، والطول عدد الحواف. ولا دورة من رأسين ولا حلقة ذاتية، فأقصر دورة ثلاثة. والدورة رسم جزئي متماثل مع الدورة القياسية، فلا بداية لها ولا اتجاه."
+  },
+  {
+   "template": "closing",
+   "id": "mcs-12-7-walks-in-simple-graphs-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الاتصال",
+   "title_en": "Connectivity",
+   "title_px": 78,
+   "byline": "القسم ١٢٫٨ · الاتصال",
+   "url": "/book/mathematics-for-cs/ch12-simple-graphs/sec-connectivity/",
+   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+   "narration": "في الصفحة التالية الاتصال.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch12-simple-graphs--sec-walks-in-simple-graphs.md",
+  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

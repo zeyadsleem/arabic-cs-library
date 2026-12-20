@@ -1,0 +1,118 @@
+{
+ "id": "mathematics-for-cs/21-2-random-walks-on-graphs",
+ "book": "mathematics-for-cs",
+ "title": "Random Walks on Graphs (المشي العشوائي على الرسوم البيانية)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 21 · Random Walks (الفصل الحادي والعشرون: المشي العشوائي)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "template": "section",
+   "id": "mcs-21-2-random-walks-on-graphs-p01",
+   "kicker": "الويب رسم بياني",
+   "kicker_en": "The web is a graph",
+   "title": "صفحات وحوافّ",
+   "title_en": "Pages and edges",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الرؤوس صفحات الويب",
+    "والحافة رابط من صفحة إلى أخرى",
+    "فالويب رسم موجّه هائل"
+   ],
+   "reveal_at": "auto",
+   "duration": 25.0,
+   "narration": "بنية الروابط في الويب رسم بياني موجّه: الرؤوس صفحات، والحافة من صفحة إلى أخرى تعني رابطًا بينهما. والرسم هائل له تريليونات الرؤوس. وفي عام خمسة وتسعين أدرك طالبان في ستانفورد أن بنية هذا الرسم قد تفيد في بناء محرّك بحث."
+  },
+  {
+   "template": "section",
+   "id": "mcs-21-2-random-walks-on-graphs-p02",
+   "kicker": "المشي العشوائي",
+   "kicker_en": "The random walk",
+   "title": "قفزة عشوائية",
+   "title_en": "A random jump",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "من كل صفحة اختر رابطًا عشوائيًّا",
+    "وواصل الخطوات",
+    "فالصفحات المرتبطة كثيرًا تُزار أكثر"
+   ],
+   "reveal_at": "auto",
+   "duration": 23.75,
+   "narration": "المشي العشوائي على هذا الرسم أن تقف على صفحة، ثم تختار رابطًا منها عشوائيًّا وتنتقل، وتواصل. والصفحات التي تشير إليها صفحات كثيرة تُزار أكثر في هذا المشي. فتكرار الزيارة يقيس أهمية الصفحة، وهذا هو جوهر ترتيب نتائج البحث."
+  },
+  {
+   "template": "section",
+   "id": "mcs-21-2-random-walks-on-graphs-p03",
+   "kicker": "لماذا يهمّ",
+   "kicker_en": "Why it matters",
+   "title": "الترتيب لا المطابقة",
+   "title_en": "Ranking, not matching",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "كل صفحة تحتوي الكلمة قد تُطابق",
+    "والسؤال أيّها أولًا",
+    "والمشي العشوائي يعطي ترتيبًا"
+   ],
+   "reveal_at": "auto",
+   "duration": 23.75,
+   "narration": "البحث التقليدي يعيد كل وثيقة تحتوي الكلمة، وهذا لا يكفي حين تكون المطابقات ملايين. فالسؤال أيّها أولًا. والمشي العشوائي يعطي مقياسًا للأهمية: احتمال أن تكون الصفحة في موضع المشي بعد خطوات كثيرة. فتصير الأهمية حسابًا على بنية الروابط."
+  },
+  {
+   "template": "takeaway",
+   "id": "mcs-21-2-random-walks-on-graphs-p04",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "أهمية من البنية",
+   "title_en": "Importance from structure",
+   "title_px": 92,
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "الويب رسم موجّه",
+    "والمشي العشوائي يزن الصفحات",
+    "والترتيب هو المطلوب"
+   ],
+   "reveal_at": "auto",
+   "duration": 21.88,
+   "narration": "الخلاصة: المشي العشوائي على رسم الويب يعطي كل صفحة وزنًا بحسب احتمال زيارتها في المشي، فتظهر أهميتها من بنية الروابط لا من كلماتها. وهذا أساس ترتيب نتائج البحث. والفكرة نفسها تعمل على أي رسم بياني."
+  },
+  {
+   "template": "closing",
+   "id": "mcs-21-2-random-walks-on-graphs-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التعاودات",
+   "title_en": "Recurrences",
+   "title_px": 78,
+   "byline": "الفصل ٢٢ · التعاودات",
+   "url": "/book/mathematics-for-cs/ch22-recurrences/index/",
+   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+   "narration": "في الفصل التالي التعاودات.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch21-random-walks--sec-random-walks-on-graphs.md",
+  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

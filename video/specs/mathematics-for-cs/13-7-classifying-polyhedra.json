@@ -1,0 +1,118 @@
+{
+ "id": "mathematics-for-cs/13-7-classifying-polyhedra",
+ "book": "mathematics-for-cs",
+ "title": "Classifying Polyhedra (تصنيف المجسّمات)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 13 · Planar Graphs (الفصل الثالث عشر: الرسوم المستوية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "template": "section",
+   "id": "mcs-13-7-classifying-polyhedra-p01",
+   "kicker": "كرة داخل المجسّم",
+   "kicker_en": "A sphere inside the solid",
+   "title": "من المجسّم إلى المستوى",
+   "title_en": "From the solid to the plane",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "أوجه المجسّم تُسقط على كرة",
+    "والكرة كالمستوى",
+    "فتعمل صيغة أويلر"
+   ],
+   "reveal_at": "auto",
+   "duration": 22.5,
+   "narration": "المجسّم منطقة محدّبة في الفضاء يحدّها عدد منتهٍ من الأوجه المضلّعة، ويكون منتظمًا إذا كانت أوجهه مضلّعات منتظمة متطابقة وعددها متساوٍ عند كل زاوية. وإسقاط أوجهه على كرة داخلية يعطي رسمًا مستويًا، فتعمل عليه صيغة أويلر."
+  },
+  {
+   "template": "section",
+   "id": "mcs-13-7-classifying-polyhedra-p02",
+   "kicker": "معادلتان",
+   "kicker_en": "Two equations",
+   "title": "زوّاية ووجه",
+   "title_en": "A corner and a face",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "عدد الأوجه عند كل زاوية في عدد الرؤوس ضعف الحواف",
+    "وعدد أضلاع الوجه في عدد الأوجه ضعف الحواف",
+    "وبصيغة أويلر نحصل على معادلة واحدة"
+   ],
+   "reveal_at": "auto",
+   "duration": 25.62,
+   "narration": "لِتكن m عدد الأوجه التي تلتقي عند كل زاوية، وn عدد أضلاع كل وجه. مجموع الدرجات يساوي ضعف الحوافّ، وكل وجه يسهم بحافتين، فنحصل على معادلتين. وبالتعويض في صيغة أويلر نصل إلى معادلة واحدة تربط مقلوبَي العددين بمقلوب عدد الحوافّ ونصف."
+  },
+  {
+   "template": "section",
+   "id": "mcs-13-7-classifying-polyhedra-p03",
+   "kicker": "خمسة فقط",
+   "kicker_en": "Only five",
+   "title": "القيود تحسم التصنيف",
+   "title_en": "The constraints settle it",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "كل مضلّع ثلاثة أضلاع على الأقل",
+    "وثلاثة أوجه على الأقل عند الزاوية",
+    "والحالات المتبقية خمس"
+   ],
+   "reveal_at": "auto",
+   "duration": 27.5,
+   "narration": "هذه المعادلة تفرض قيودًا قوية: n لا يقلّ عن ثلاثة، وm لا يقلّ عن ثلاثة، ولو بلغ أحدهما ستة لما بقي للطرف الأيسر متّسع. وبفحص الحالات المتبقية، وهي منتهية، لا نجد إلا خمسة حلول: رباعي الأوجه والمكعّب وثماني الأوجه وعشروني الأوجه واثنا عشري الأوجه."
+  },
+  {
+   "template": "takeaway",
+   "id": "mcs-13-7-classifying-polyhedra-p04",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "خمسة مجسّمات",
+   "title_en": "Five solids",
+   "title_px": 92,
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "الإسقاط على كرة يعطي رسمًا مستويًا",
+    "والمعادلة تحصر الاحتمالات",
+    "فلا مجسّم منتظم سادس"
+   ],
+   "reveal_at": "auto",
+   "duration": 20.62,
+   "narration": "الخلاصة: كل مجسّم منتظم يعطي رسمًا مستويًا على كرة، والعلاقة بين عدد أوجه الزاوية وأضلاع الوجه وصيغة أويلر تحصر الاحتمالات في خمسة، وهي المجسّمات الأفلاطونية. وهذا تصنيف تامّ لا مجال فيه لمجسّم سادس."
+  },
+  {
+   "template": "closing",
+   "id": "mcs-13-7-classifying-polyhedra-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "توصيف آخر للرسوم البيانية المستوية",
+   "title_en": "Another Characterization for Planar Graphs",
+   "title_px": 78,
+   "byline": "القسم ١٣٫٨ · توصيف آخر للرسوم البيانية المستوية",
+   "url": "/book/mathematics-for-cs/ch13-planar-graphs/sec-another-characterization/",
+   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+   "narration": "في الصفحة التالية توصيف آخر للرسوم البيانية المستوية.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch13-planar-graphs--sec-classifying-polyhedra.md",
+  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

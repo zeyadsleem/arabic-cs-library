@@ -1,0 +1,118 @@
+{
+ "id": "mathematics-for-cs/10-5-dags-and-scheduling",
+ "book": "mathematics-for-cs",
+ "title": "Directed Acyclic Graphs & Scheduling (الرسوم البيانية الموجّهة اللادورية والجدولة)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 10 · Directed Graphs (الفصل العاشر: الرسوم البيانية الموجّهة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "template": "section",
+   "id": "mcs-10-5-dags-and-scheduling-p01",
+   "kicker": "المتطلّبات السابقة",
+   "kicker_en": "Prerequisites",
+   "title": "رسم بلا دورات",
+   "title_en": "A graph with no cycles",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "السهم يعني متطلّبًا مباشرًا",
+    "والمتطلّب غير المباشر مشي موجب",
+    "ودورة واحدة تجعل الإنجاز مستحيلًا"
+   ],
+   "reveal_at": "auto",
+   "duration": 24.38,
+   "narration": "خذ المقرّرات رؤوسًا، وضع سهمًا من كل مقرّر إلى المقرّرات التي تشترطه. ما تحتاج إنجازه قبل مقرّر ما هو كل ما يبلغه منه مشي موجب. ولو حوى هذا الرسم دورة لما تخرّج أحد، فالرسم لا بدّ أن يكون لادوريًّا."
+  },
+  {
+   "template": "section",
+   "id": "mcs-10-5-dags-and-scheduling-p02",
+   "kicker": "الترتيب الطوبولوجي",
+   "kicker_en": "Topological sort",
+   "title": "قائمة تحترم الأسهم",
+   "title_en": "A list that respects the arrows",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "كل رأس قبل كل ما يُبلَغ منه",
+    "ولكل رسم لادوري منتهٍ ترتيب كهذا",
+    "فترتدي ثيابك بلا مخالفة"
+   ],
+   "reveal_at": "auto",
+   "duration": 21.88,
+   "narration": "الترتيب الطوبولوجي قائمة بكل الرؤوس، يظهر فيها كل رأس قبل كل رأس يُبلَغ منه. ولكل رسم لادوري منتهٍ ترتيب كهذا، وهذا برهان على أنك تستطيع ارتداء ثيابك في الصباح: كل قطعة قبل ما يعتمد عليها."
+  },
+  {
+   "template": "section",
+   "id": "mcs-10-5-dags-and-scheduling-p03",
+   "kicker": "الأدنى والأصغر",
+   "kicker_en": "Minimal and minimum",
+   "title": "أربع قطع تصلح للبداية",
+   "title_en": "Four pieces can go first",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "العنصر الأدنى لا يُبلَغ من غيره",
+    "والأصغر يُبلَغ منه كل شيء",
+    "ولمثال الثياب أربعة عناصر أدنى"
+   ],
+   "reveal_at": "auto",
+   "duration": 23.12,
+   "narration": "العنصر الأدنى رأس لا يُبلَغ من أي رأس آخر، والأصغر رأس يُبلَغ منه كل رأس آخر. وقد لا يوجد أصغر مع وجود عناصر أدنى كثيرة: لمثال الثياب أربعة عناصر أدنى. فنبني الترتيب باختيار أدنى، ثم إعادة الحساب."
+  },
+  {
+   "template": "takeaway",
+   "id": "mcs-10-5-dags-and-scheduling-p04",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "من أين تبدأ",
+   "title_en": "An order without cycles",
+   "title_px": 92,
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "الدورة تمنع أي ترتيب",
+    "والأدنى يبدأ القائمة",
+    "والحذف المتكرّر يبني الترتيب كله"
+   ],
+   "reveal_at": "auto",
+   "duration": 19.38,
+   "narration": "الخلاصة: رسم المتطلّبات لا بدّ أن يكون لادوريًّا، والترتيب الطوبولوجي قائمة تحترم كل سهم. ويُبنى باختيار عنصر أدنى وحذفه مرّة بعد مرّة. وقيمة ذلك أن الجدولة صارت مسألة ترتيب لا تخمين."
+  },
+  {
+   "template": "closing",
+   "id": "mcs-10-5-dags-and-scheduling-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الترتيبات الجزئية",
+   "title_en": "Partial Orders",
+   "title_px": 78,
+   "byline": "القسم ١٠٫٦ · الترتيبات الجزئية",
+   "url": "/book/mathematics-for-cs/ch10-directed-graphs/sec-partial-orders/",
+   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+   "narration": "في الصفحة التالية الترتيبات الجزئية.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch10-directed-graphs--sec-dags-and-scheduling.md",
+  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

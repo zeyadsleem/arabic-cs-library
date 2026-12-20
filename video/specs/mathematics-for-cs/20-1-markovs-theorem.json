@@ -1,0 +1,118 @@
+{
+ "id": "mathematics-for-cs/20-1-markovs-theorem",
+ "book": "mathematics-for-cs",
+ "title": "Markov’s Theorem (مبرهنة ماركوف)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 20 · Deviation from the Mean (الفصل العشرون: الانحراف عن المتوسط)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "template": "section",
+   "id": "mcs-20-1-markovs-theorem-p01",
+   "kicker": "حاصل الذكاء",
+   "kicker_en": "The IQ",
+   "title": "متوسط مئة",
+   "title_en": "A mean of one hundred",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "متوسط القياس مئة",
+    "فالثلث على الأكثر يبلغ ثلاث مئة",
+    "وإلا لارتفع المتوسط"
+   ],
+   "reveal_at": "auto",
+   "duration": 23.12,
+   "narration": "مبرهنة ماركوف تعطي حدًّا خشنًا لاحتمال أن يكون المتغيّر أكبر بكثير من متوسطه. مثالها حاصل الذكاء الذي متوسطه مئة: لو كان أكثر من الثلث بثلاث مئة أو أكثر لكان المتوسط أكبر من مئة. فالثلث حدّ أعلى للاحتمال."
+  },
+  {
+   "template": "section",
+   "id": "mcs-20-1-markovs-theorem-p02",
+   "kicker": "ما تحتاجه",
+   "kicker_en": "What it needs",
+   "title": "متوسط وغير سالب",
+   "title_en": "A mean and non-negativity",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "لا تحتاج إلا المتوسط",
+    "وأن تكون القيم غير سالبة",
+    "فالحدّ ضعيف لكنه عامّ"
+   ],
+   "reveal_at": "auto",
+   "duration": 22.5,
+   "narration": "قوّة المبرهنة في قلّة ما تحتاجه: متوسط غير سالب فقط، بلا توزيع ولا استقلال. ولهذا الحدّ ضعيف: يقول إن ثلثي السكان على الأكثر يبلغون مئة وخمسين، والحقيقة أقلّ بكثير. لكنه لا يمكن تحسينه بهاتين المعلومتين وحدهما."
+  },
+  {
+   "template": "section",
+   "id": "mcs-20-1-markovs-theorem-p03",
+   "kicker": "الحدّ الأدقّ",
+   "kicker_en": "The sharper bound",
+   "title": "اطرح ثم طبّق",
+   "title_en": "Subtract, then apply",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "طبّق المبرهنة على الفرق",
+    "أو على دالة من المتغيّر",
+    "فتحصل على حدّ أقوى"
+   ],
+   "reveal_at": "auto",
+   "duration": 23.75,
+   "narration": "يمكن تحسين الحدّ بتطبيق المبرهنة على متغيّر آخر: الفرق بين المتغيّر وحدّ ما، أو دالة منه. وهذه حيلة عامّة: مبرهنة واحدة تُطبّق على دوالّ مختارة بعناية فتعطي حدودًا أقوى. وأقوى هذه الاختيارات قوى القيمة المطلقة، ومنها يأتي التباين."
+  },
+  {
+   "template": "takeaway",
+   "id": "mcs-20-1-markovs-theorem-p04",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "حدّ من المتوسط",
+   "title_en": "A bound from the mean",
+   "title_px": 92,
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "ماركوف تحتاج المتوسط فقط",
+    "فتعطي حدًّا ضعيفًا لكنه عامّ",
+    "والتحسين بتطبيقها على دوالّ"
+   ],
+   "reveal_at": "auto",
+   "duration": 18.75,
+   "narration": "الخلاصة: مبرهنة ماركوف تقيّد احتمال تجاوز المتغيّر حدًّا بمعرفة متوسطه وعدم سلبيته فقط، فتكون عامّة وضعيفة. وتقوى بتطبيقها على دوالّ مختارة من المتغيّر، وأهمّها التربيع الذي يعطي التباين ومبرهنة تشيبيشيف."
+  },
+  {
+   "template": "closing",
+   "id": "mcs-20-1-markovs-theorem-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مبرهنة تشيبيشيف",
+   "title_en": "Chebyshev’s Theorem",
+   "title_px": 78,
+   "byline": "القسم ٢٠٫٢ · مبرهنة تشيبيشيف",
+   "url": "/book/mathematics-for-cs/ch20-deviation/sec-chebyshevs-theorem/",
+   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+   "narration": "في الصفحة التالية مبرهنة تشيبيشيف.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch20-deviation--sec-markovs-theorem.md",
+  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

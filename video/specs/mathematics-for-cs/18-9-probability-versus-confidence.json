@@ -1,0 +1,118 @@
+{
+ "id": "mathematics-for-cs/18-9-probability-versus-confidence",
+ "book": "mathematics-for-cs",
+ "title": "Probability versus Confidence (الاحتمال مقابل الثقة)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 18 · Conditional Probability (الفصل الثامن عشر: الاحتمال الشرطي)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "template": "section",
+   "id": "mcs-18-9-probability-versus-confidence-p01",
+   "kicker": "اختبار ممتاز",
+   "kicker_en": "An excellent test",
+   "title": "يخطئ في واحد بالمئة",
+   "title_en": "Wrong one time in a hundred",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "المصاب يُكشف دائمًا",
+    "وغير المصاب يُنفى في تسعة وتسعين بالمئة",
+    "فالثقة عالية"
+   ],
+   "reveal_at": "auto",
+   "duration": 24.38,
+   "narration": "لنأخذ اختبارًا ممتازًا للسلّ: من كان مصابًا كشفه الاختبار دائمًا، ومن لم يكن مصابًا نفاه في تسعة وتسعين بالمئة من الحالات. فالاختبار يعطي النتيجة الصحيحة في تسعة وتسعين بالمئة على الأقل، ومن هنا يبدو أن الثقة به عالية جدًّا."
+  },
+  {
+   "template": "section",
+   "id": "mcs-18-9-probability-versus-confidence-p02",
+   "kicker": "الخطأ",
+   "kicker_en": "The wrong conclusion",
+   "title": "الاحتمال المعكوس",
+   "title_en": "The reversed probability",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "النتيجة الإيجابية ليست إصابة باحتمال تسعة وتسعين",
+    "بل قد تكون خطأ نادرًا",
+    "والإصابة أندر منه"
+   ],
+   "reveal_at": "auto",
+   "duration": 23.12,
+   "narration": "يبدو أن نتيجة إيجابية تعني إصابة باحتمال تسعة وتسعين بالمئة، وهذا خطأ. فالاختبار يعطي احتمال نتيجة صحيحة بشرط الحالة، والسؤال عن احتمال الحالة بشرط النتيجة، وهما ليسا شيئًا واحدًا. فقد تكون الإصابة أندر من خطأ الاختبار نفسه."
+  },
+  {
+   "template": "section",
+   "id": "mcs-18-9-probability-versus-confidence-p03",
+   "kicker": "الاحتمالات المرجّحة",
+   "kicker_en": "Odds",
+   "title": "حدّث ثم اقسم",
+   "title_en": "Update, then divide",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "المرجّح نسبة الاحتمال إلى نقيضه",
+    "وبايز يحدّثه بنسبة القوة",
+    "ثم يعود احتمالًا"
+   ],
+   "reveal_at": "auto",
+   "duration": 23.12,
+   "narration": "الطريقة المعيارية تحديث الاحتمالات المرجّحة: نسبة احتمال الحادثة إلى نقيضها. ويحدّثها بايز بضربها في نسبة احتمال النتيجة في الحالتين، ثم تُحوَّل مرّة أخرى إلى احتمال. فإذا كانت الإصابة نادرة جدًّا، بقيت النتيجة الإيجابية مع ذلك احتمالًا صغيرًا."
+  },
+  {
+   "template": "takeaway",
+   "id": "mcs-18-9-probability-versus-confidence-p04",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "الثقة ليست الاحتمال",
+   "title_en": "Confidence is not probability",
+   "title_px": 92,
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "الاختبار يعطي احتمال النتيجة بشرط الحالة",
+    "ونحن نريد عكس الشرط",
+    "والتكرار في السكان يغيّر الجواب"
+   ],
+   "reveal_at": "auto",
+   "duration": 21.88,
+   "narration": "الخلاصة: ثقة عالية في الاختبار ليست احتمالًا عاليًا للإصابة عند نتيجة إيجابية، لأن الاتجاهين مختلفان. وبايز والاحتمالات المرجّحة تحوّل أحدهما إلى الآخر، وتكرار المرض في السكان يحدّد النتيجة. فالرقم وحده لا يكفي بلا هذا التكرار."
+  },
+  {
+   "template": "closing",
+   "id": "mcs-18-9-probability-versus-confidence-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المتغيّرات العشوائية",
+   "title_en": "Random Variables",
+   "title_px": 78,
+   "byline": "الفصل ١٩ · المتغيّرات العشوائية",
+   "url": "/book/mathematics-for-cs/ch19-random-variables/index/",
+   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+   "narration": "في الفصل التالي المتغيّرات العشوائية.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch18-conditional-probability--sec-probability-versus-confidence.md",
+  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

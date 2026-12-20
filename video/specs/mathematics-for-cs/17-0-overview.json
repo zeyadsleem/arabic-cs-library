@@ -1,0 +1,110 @@
+{
+ "id": "mathematics-for-cs/17-0-overview",
+ "book": "mathematics-for-cs",
+ "title": "Events and Probability Spaces (الحوادث وفضاءات الاحتمال)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 17 · Events and Probability Spaces (الفصل السابع عشر: الحوادث وفضاءات الاحتمال)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "mcs-17-0-overview-p01",
+   "eyebrow": "Mathematics for Computer Science",
+   "eyebrow_en": "",
+   "title": "الحوادث وفضاءات الاحتمال",
+   "title_en": "Events and Probability Spaces",
+   "title_px": 112,
+   "byline": "الفصل السابع عشر · ستة أقسام",
+   "lede": "الحدس يخدع في الاحتمال، فالحلّ طريقة منظّمة: فضاء عيّنة، ثم حوادث، ثم احتمالات، ثم حساب. يبدأ الفصل بمسألة مونتي هول وينتهي بتعريف رياضي عام.",
+   "stats": [
+    {
+     "value": "6",
+     "label": "أقسام"
+    },
+    {
+     "value": "22",
+     "label": "فصلًا في الكتاب"
+    },
+    {
+     "value": "1048",
+     "label": "صفحة"
+    }
+   ],
+   "duration": 14.38,
+   "narration": "نبدأ بمسألة صارت مضرب المثل في خداع الحدس: ثلاثة أبواب وسيارة وعنزان. ثم نبني طريقة من أربع خطوات تحلّها وتحلّ غيرها بلا حدس.",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "section",
+   "id": "mcs-17-0-overview-p02",
+   "kicker": "محتوى الفصل",
+   "kicker_en": "What the chapter covers",
+   "title": "أربع خطوات وأمثلتها",
+   "title_en": "Four steps and their examples",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "فضاء العيّنة ثم الحوادث",
+    "ثم احتمالات النتائج ثم الحساب",
+    "وأمثلة: النرد الغريب وأعياد الميلاد"
+   ],
+   "reveal_at": "auto",
+   "duration": 19.38,
+   "narration": "الطريقة أربع خطوات: إيجاد فضاء العيّنة، ثم تعريف الحوادث، ثم تحديد احتمالات النتائج، ثم حساب احتمال الحادثة. ونتدرّب عليها في مسألة النرد الغريب ومسألة أعياد الميلاد قبل أن نصوغ التعريف العام."
+  },
+  {
+   "template": "section",
+   "id": "mcs-17-0-overview-p03",
+   "kicker": "بقية الفصل",
+   "kicker_en": "The rest of the chapter",
+   "title": "من الأمثلة إلى التعريف",
+   "title_en": "From examples to the definition",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "فضاء عيّنة ودالة احتمالية",
+    "وقواعد الاحتمال من نظرية المجموعات",
+    "والاتحاد والتقاطع والمتمّم"
+   ],
+   "reveal_at": "auto",
+   "duration": 19.38,
+   "narration": "بعد الأمثلة نصوغ التعريف الرياضي: فضاء عيّنة ودالة احتمالية على نتائجه، وحادثة هي مجموعة جزئية. ثم نستخرج قواعد الاحتمال من نظريّة المجموعات: الجمع للحوادث المنفصلة، والتقاطع، والمتمّم. فتصير الحدوس قواعد مكتوبة."
+  },
+  {
+   "template": "closing",
+   "id": "mcs-17-0-overview-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "لنعقد صفقة",
+   "title_en": "Let’s Make a Deal",
+   "title_px": 78,
+   "byline": "القسم ١٧٫١ · لنعقد صفقة",
+   "url": "/book/mathematics-for-cs/ch17-events-probability/sec-lets-make-a-deal/",
+   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+   "narration": "في الصفحة التالية لنعقد صفقة.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch17-events-probability--index.md",
+  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

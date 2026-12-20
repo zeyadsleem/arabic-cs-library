@@ -1,0 +1,118 @@
+{
+ "id": "mathematics-for-cs/17-4-the-birthday-principle",
+ "book": "mathematics-for-cs",
+ "title": "The Birthday Principle (مبدأ أعياد الميلاد)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 17 · Events and Probability Spaces (الفصل السابع عشر: الحوادث وفضاءات الاحتمال)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "template": "section",
+   "id": "mcs-17-4-the-birthday-principle-p01",
+   "kicker": "خمسة وتسعون طالبًا",
+   "kicker_en": "Ninety-five students",
+   "title": "تطابق مؤكّد تقريبًا",
+   "title_en": "A match almost certain",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "خمسة وتسعون تاريخ ميلاد",
+    "وثلاث مئة وخمسة وستون يومًا",
+    "والاحتمال فوق تسعة وتسعين بالمئة"
+   ],
+   "reveal_at": "auto",
+   "duration": 21.88,
+   "narration": "في صفّ فيه خمسة وتسعون طالبًا، ما احتمال أن يتشارك اثنان تاريخ الميلاد؟ المقارنة توحي بربع، لكن الاحتمال يزيد على تسعة وتسعين بالمئة. والسبب أن عدد الأزواج الممكنة كبير جدًّا، وكل زوج فرصة صغيرة للتطابق."
+  },
+  {
+   "template": "section",
+   "id": "mcs-17-4-the-birthday-principle-p02",
+   "kicker": "الطريق الأسهل",
+   "kicker_en": "The easier route",
+   "title": "احسب العكس",
+   "title_en": "Count the opposite",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "احسب احتمال التمايز",
+    "ثم اطرحه من واحد",
+    "فتحصل على احتمال التطابق"
+   ],
+   "reveal_at": "auto",
+   "duration": 22.5,
+   "narration": "الأسهل أن نحسب احتمال أن تكون التواريخ كلها متمايزة. عدد المتتاليات كلها قوة d أس n، وعدد المتتاليات المتمايزة جداء تنازلي. فالنسبة بينهما احتمال التمايز، واحتمال التطابق واحد ناقصها. وهذه الحيلة تتكرّر في كل مسائل التطابق."
+  },
+  {
+   "template": "section",
+   "id": "mcs-17-4-the-birthday-principle-p03",
+   "kicker": "التقريب",
+   "kicker_en": "The approximation",
+   "title": "الأسّ يختصر الجداء",
+   "title_en": "The exponential shortens the product",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "كل عامل قريب من أسّ سالب",
+    "والجداء يصير أسًّا لمجموع",
+    "فيظهر النصف عند جذر d"
+   ],
+   "reveal_at": "auto",
+   "duration": 24.38,
+   "narration": "كل عامل في الجداء قريب من أسّ سالب، فيصير الجداء أسًّا لمجموع الأعداد. ومن ذلك يظهر أن الاحتمال يقارب نصفًا حين يقارب عدد الأشخاص جذر عدد الأيام. ولهذا تكفي ثلاثة وعشرون في السنة، وتكفي أعداد أكبر في الجداول المزدحمة."
+  },
+  {
+   "template": "takeaway",
+   "id": "mcs-17-4-the-birthday-principle-p04",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "التطابق أسهل من المتوقّع",
+   "title_en": "Matches come sooner",
+   "title_px": 92,
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "احسب احتمال التمايز واطرحه",
+    "والأزواج لا الأفراد",
+    "والتقريب يظهر الجذر"
+   ],
+   "reveal_at": "auto",
+   "duration": 22.5,
+   "narration": "الخلاصة: احتمال تطابق تاريخَي ميلاد في صفّ كبير يقارب الواحد، لأن الحساب على الأزواج لا على الأفراد. والطريق الأسهل حساب احتمال التمايز ثم طرحه من واحد. والتقريب بالأسّ يبيّن أن التطابق يظهر عند جذر عدد الأيام."
+  },
+  {
+   "template": "closing",
+   "id": "mcs-17-4-the-birthday-principle-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "نظرية المجموعات والاحتمال",
+   "title_en": "Set Theory and Probability",
+   "title_px": 78,
+   "byline": "القسم ١٧٫٥ · نظرية المجموعات والاحتمال",
+   "url": "/book/mathematics-for-cs/ch17-events-probability/sec-set-theory-and-probability/",
+   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+   "narration": "في الصفحة التالية نظرية المجموعات والاحتمال.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch17-events-probability--sec-the-birthday-principle.md",
+  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

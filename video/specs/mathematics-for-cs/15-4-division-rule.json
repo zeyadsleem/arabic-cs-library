@@ -1,0 +1,118 @@
+{
+ "id": "mathematics-for-cs/15-4-division-rule",
+ "book": "mathematics-for-cs",
+ "title": "The Division Rule (قاعدة القسمة)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 15 · Cardinality Rules (الفصل الخامس عشر: قواعد العددية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "template": "section",
+   "id": "mcs-15-4-division-rule-p01",
+   "kicker": "عدّ الآذان",
+   "kicker_en": "Counting ears",
+   "title": "كل شخص مرّات",
+   "title_en": "Each person several times",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "دالة تربط كل عنصر بعدد ثابت من الصور",
+    "فالعدد الكلي مضاعف",
+    "والقسمة تصحّح"
+   ],
+   "reveal_at": "auto",
+   "duration": 25.0,
+   "narration": "عدّ الآذان ثم القسمة على اثنين طريقة تبدو سخيفة، لكنها مبدأ قوي. الدالة التي تربط كل أذن بصاحبها تربط كل شخص باثنتين، فتسمّى دالة اثنين إلى واحد. وقاعدة القسمة تقول إن حجم المجال يساوي الحجم المقابل مضروبًا في ذلك العدد."
+  },
+  {
+   "template": "section",
+   "id": "mcs-15-4-division-rule-p02",
+   "kicker": "القلعتان",
+   "kicker_en": "The two rooks",
+   "title": "الترتيب الزائد",
+   "title_en": "The double count",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "ثمانية صفوف وسبعة بعدها",
+    "ثم ثمانية أعمدة وسبعة",
+    "وكل تشكيلة تُعدّ مرّتين"
+   ],
+   "reveal_at": "auto",
+   "duration": 23.12,
+   "narration": "بكم طريقة تضع قلعتين متطابقتين على رقعة بلا تشارك صفّ أو عمود؟ تُعدّ المتتاليات: صفّ أول من ثمانية، وثانٍ من سبعة، ثم عمودان كذلك. لكن كل تشكيلة تُعدّ مرّتين، لأن ترتيب القلعتين لا يهمّ، فتقسم على اثنين."
+  },
+  {
+   "template": "section",
+   "id": "mcs-15-4-division-rule-p03",
+   "kicker": "المائدة المستديرة",
+   "kicker_en": "The round table",
+   "title": "الدوران لا يغيّر الجلوس",
+   "title_en": "Rotation keeps the seating",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "ترتيب الفرسان حول المائدة",
+    "والدوران يعطي الجلوس نفسه",
+    "فكل ترتيب يُعدّ بعدد الفرسان"
+   ],
+   "reveal_at": "auto",
+   "duration": 22.5,
+   "narration": "بكم طريقة يجلس فرسان حول مائدة مستديرة؟ الجلوسان متطابقان إذا جلس كل فارس إلى يسار الفارس نفسه. والتباديل تعدّ كل بداية مرّة، والدوران يكرّر الجلوس نفسه بعدد الفرسان. فبقاعدة القسمة نقسم عدد التباديل على عدد الفرسان."
+  },
+  {
+   "template": "takeaway",
+   "id": "mcs-15-4-division-rule-p04",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "اقسم بعدّك",
+   "title_en": "Divide your count",
+   "title_px": 92,
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "إن عدّدت كل شيء عدة مرّات",
+    "فاقسم على عدد المرّات",
+    "والنتيجة عدد صحيح"
+   ],
+   "reveal_at": "auto",
+   "duration": 20.62,
+   "narration": "الخلاصة: إذا كانت الدالة تربط كل عنصر بعدد ثابت من الصور، فحجم المجال يساوي الحجم المقابل في ذلك العدد. فتُعدّ الأشياء بأكثر من طريقة ثم يُصحّح الجواب بالقسمة. وهذا يحلّ القلعتين والمائدة المستديرة."
+  },
+  {
+   "template": "closing",
+   "id": "mcs-15-4-division-rule-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "عدّ المجموعات الجزئية",
+   "title_en": "Counting Subsets",
+   "title_px": 78,
+   "byline": "القسم ١٥٫٥ · عدّ المجموعات الجزئية",
+   "url": "/book/mathematics-for-cs/ch15-cardinality-rules/sec-counting-subsets/",
+   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+   "narration": "في الصفحة التالية عدّ المجموعات الجزئية.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch15-cardinality-rules--sec-the-division-rule.md",
+  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

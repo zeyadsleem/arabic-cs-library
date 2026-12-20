@@ -1,0 +1,118 @@
+{
+ "id": "mathematics-for-cs/12-4-isomorphism",
+ "book": "mathematics-for-cs",
+ "title": "Isomorphism (التماثل الشكلي)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 12 · Simple Graphs (الفصل الثاني عشر: الرسوم البيانية البسيطة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "template": "section",
+   "id": "mcs-12-4-isomorphism-p01",
+   "kicker": "رسمان وشكل واحد",
+   "kicker_en": "Two drawings, one shape",
+   "title": "الدوران لا يغيّر شيئًا",
+   "title_en": "A rotation changes nothing",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "مربّع بقطر وبعده مربّع بقطر",
+    "الرسمان كائنان مختلفان",
+    "لكن صورتهما واحدة"
+   ],
+   "reveal_at": "auto",
+   "duration": 20.62,
+   "narration": "قد يبدو رسمان مختلفين وهما في الحقيقة الشيء نفسه. مربّع فيه قطر، ومربّع آخر هو الأول بعد تدوير تسعين درجة: كائنان رياضيًّا مختلفان، لأن أسماء الرؤوس تختلف، لكن صورتهما واحدة بعد إعادة التسمية."
+  },
+  {
+   "template": "section",
+   "id": "mcs-12-4-isomorphism-p02",
+   "kicker": "التعريف",
+   "kicker_en": "The definition",
+   "title": "تقابل يحفظ الحواف",
+   "title_en": "A bijection that keeps edges",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "تقابل بين مجموعتَي الرؤوس",
+    "حافة هنا إذا وفقط إذا حافة هناك",
+    "والحفظ في الاتجاهين معًا"
+   ],
+   "reveal_at": "auto",
+   "duration": 19.38,
+   "narration": "التماثل الشكلي تقابل بين مجموعتَي الرؤوس، بحيث توجد حافة بين رأسين في الأول إذا وفقط إذا وُجدت حافة بين صورتيهما في الثاني. فالتقابل يعيد التسمية فقط، ولا يضيف حافة ولا يحذفها."
+  },
+  {
+   "template": "section",
+   "id": "mcs-12-4-isomorphism-p03",
+   "kicker": "ما يُحفظ",
+   "kicker_en": "What is preserved",
+   "title": "الدرجات والاتصال",
+   "title_en": "Degrees and connectivity",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "عدد الرؤوس لا يتغيّر",
+    "ودرجة كل رأس تبقى لصورته",
+    "وما لا يُحفظ يميّز رسمين"
+   ],
+   "reveal_at": "auto",
+   "duration": 22.5,
+   "narration": "التماثل الشكلي يحفظ عدد الرؤوس، ويحفظ درجة كل رأس لصورته، وما يُبنى على الاتصال. فإذا كان لأحد الرسمين رأس درجته أربعة ولم يكن للآخر، فهما غير متماثلين شكلًا. وهذه الخواص المحفوظة أداة سريعة للتمييز بين رسمين."
+  },
+  {
+   "template": "takeaway",
+   "id": "mcs-12-4-isomorphism-p04",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "الشكل لا الرسم",
+   "title_en": "Shape, not drawing",
+   "title_px": 92,
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "إعادة التسمية لا تغيّر الرسم",
+    "والدرجات محفوظة",
+    "والبحث عن تماثل شكلي مسألة مفتوحة"
+   ],
+   "reveal_at": "auto",
+   "duration": 21.88,
+   "narration": "الخلاصة: التماثل الشكلي تقابل يحفظ الحواف، فلا فرق بين رسمين إلا بأسماء الرؤوس. والدرجات وعدد الرؤوس محفوظة، وهي أول ما يُفحص. ومع سهولة الحكم عمليًّا، لم يجد أحد إجراءً مضمونًا يعمل في زمن كثير الحدود."
+  },
+  {
+   "template": "closing",
+   "id": "mcs-12-4-isomorphism-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الرسوم البيانية ثنائية التجزئة والمطابقات",
+   "title_en": "Bipartite Graphs & Matchings",
+   "title_px": 78,
+   "byline": "القسم ١٢٫٥ · الرسوم البيانية ثنائية التجزئة والمطابقات",
+   "url": "/book/mathematics-for-cs/ch12-simple-graphs/sec-bipartite-graphs-and-matchings/",
+   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+   "narration": "في الصفحة التالية الرسوم البيانية ثنائية التجزئة والمطابقات.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch12-simple-graphs--sec-isomorphism.md",
+  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

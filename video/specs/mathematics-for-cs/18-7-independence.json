@@ -1,0 +1,118 @@
+{
+ "id": "mathematics-for-cs/18-7-independence",
+ "book": "mathematics-for-cs",
+ "title": "Independence (الاستقلال)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 18 · Conditional Probability (الفصل الثامن عشر: الاحتمال الشرطي)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "template": "section",
+   "id": "mcs-18-7-independence-p01",
+   "kicker": "عملتان",
+   "kicker_en": "Two coins",
+   "title": "لا أثر بينهما",
+   "title_en": "No influence between them",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "قلب عملتين في طرفَي غرفة",
+    "سقوط إحداهما لا يؤثر في الأخرى",
+    "وهذا معنى الاستقلال"
+   ],
+   "reveal_at": "auto",
+   "duration": 21.88,
+   "narration": "نقلب عملتين عادلتين في طرفَي غرفة، فلا تؤثر سقوط إحداهما في الأخرى. والمفهوم الرياضي الذي يجسّد هذا الحدس هو الاستقلال: معرفة وقوع حادثة لا تغيّر احتمال الأخرى. والتعريف يكتب ذلك بمساواة بين الاحتمال الشرطي والمجرّد."
+  },
+  {
+   "template": "section",
+   "id": "mcs-18-7-independence-p02",
+   "kicker": "صيغة بديلة",
+   "kicker_en": "An alternative form",
+   "title": "اضرب ولا تقسم",
+   "title_en": "Multiply instead of divide",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "التقاطع يساوي حاصل الضرب",
+    "والاستقلال متماثل",
+    "فتصلح الصيغة في الاتجاهين"
+   ],
+   "reveal_at": "auto",
+   "duration": 20.62,
+   "narration": "من التعريف تتبع صيغة بديلة: احتمال تقاطع الحادثتين يساوي حاصل ضرب احتمالهما. وهي متماثلة، فكون الأولى مستقلة عن الثانية يعني عكسها. وتصلح هذه الصيغة حين لا نريد القسمة على احتمال قد يكون صفرًا."
+  },
+  {
+   "template": "section",
+   "id": "mcs-18-7-independence-p03",
+   "kicker": "مزلق",
+   "kicker_en": "A trap",
+   "title": "المنفصل ليس مستقلًّا",
+   "title_en": "Disjoint is not independent",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "المنفصلان لا يقعان معًا",
+    "فمعرفة أحدهما تنفي الآخر",
+    "فلا يكونان مستقلين"
+   ],
+   "reveal_at": "auto",
+   "duration": 24.38,
+   "narration": "مزلق شائع أن الطلبة يظنّون الحوادث المنفصلة مستقلة، والحقيقة عكس ذلك. فإن كان تقاطعهما فارغًا، فمعرفة وقوع أحدهما تعني أن الآخر لم يقع، وهذا أبعد ما يكون عن الاستقلال. والمنفصلان لا يكونان مستقلين إلا إذا كان احتمال أحدهما صفرًا."
+  },
+  {
+   "template": "takeaway",
+   "id": "mcs-18-7-independence-p04",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "افتراض لا نتيجة",
+   "title_en": "An assumption, not a result",
+   "title_px": 92,
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "الاستقلال يعني لا تغيير في الاحتمال",
+    "والتقاطع حاصل الضرب",
+    "والمنفصل ليس مستقلًّا"
+   ],
+   "reveal_at": "auto",
+   "duration": 18.75,
+   "narration": "الخلاصة: الحادثتان مستقلتان إذا لم تغيّر معرفة إحداهما احتمال الأخرى، ويكافئ ذلك أن يكون احتمال التقاطع حاصل ضرب الاحتمالين. والاستقلال افتراض عند النمذجة لا نتيجة تُستنتج. والحوادث المنفصلة ليست مستقلة."
+  },
+  {
+   "template": "closing",
+   "id": "mcs-18-7-independence-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الاستقلال المتبادل",
+   "title_en": "Mutual Independence",
+   "title_px": 78,
+   "byline": "القسم ١٨٫٨ · الاستقلال المتبادل",
+   "url": "/book/mathematics-for-cs/ch18-conditional-probability/sec-mutual-independence/",
+   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+   "narration": "في الصفحة التالية الاستقلال المتبادل.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch18-conditional-probability--sec-independence.md",
+  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

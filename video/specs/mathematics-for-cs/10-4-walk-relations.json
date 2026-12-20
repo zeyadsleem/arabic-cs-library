@@ -1,0 +1,118 @@
+{
+ "id": "mathematics-for-cs/10-4-walk-relations",
+ "book": "mathematics-for-cs",
+ "title": "Walk Relations (علاقات المشي)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 10 · Directed Graphs (الفصل العاشر: الرسوم البيانية الموجّهة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "template": "section",
+   "id": "mcs-10-4-walk-relations-p01",
+   "kicker": "هل أصل",
+   "kicker_en": "Can I get there",
+   "title": "علاقة البلوغ",
+   "title_en": "The reachability relation",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "من u إلى v مشي بأي طول",
+    "فتسمّى v قابلة للبلوغ من u",
+    "وهذه علاقة على الرؤوس"
+   ],
+   "reveal_at": "auto",
+   "duration": 26.88,
+   "narration": "السؤال الأول عن أي شبكة: هل من سبيل من رأس إلى رأس؟ نجيب عنه بعلاقة على الرؤوس، فيها u مرتبط بـv إذا وُجد مشي من u إلى v بأي طول كان، ولو كان طوله صفرًا. فإذا وُجد سمّينا v قابلة للبلوغ من u."
+  },
+  {
+   "template": "section",
+   "id": "mcs-10-4-walk-relations-p02",
+   "kicker": "التركيب والقوى",
+   "kicker_en": "Composition and powers",
+   "title": "G أس n",
+   "title_en": "Composing a graph with itself",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "تركيب العلاقات يعمّم تركيب الدوال",
+    "ومركّب الرسم مع نفسه مشي بطول n",
+    "ومشي الطول صفر علاقة التساوي"
+   ],
+   "reveal_at": "auto",
+   "duration": 23.12,
+   "narration": "تركيب علاقتين يعني المرور برأس وسيط، وهو تعميم لتركيب الدوال. فإذا ركّبت الرسم G مع نفسه n مرّة حصلت على علاقة المشي بطول n بالضبط. وG أس صفر علاقة التساوي، لأن مشي الطول صفر يبقى في مكانه."
+  },
+  {
+   "template": "section",
+   "id": "mcs-10-4-walk-relations-p03",
+   "kicker": "الصيغة المختصرة",
+   "kicker_en": "The closed form",
+   "title": "حتى طول الرؤوس ناقص واحد",
+   "title_en": "Up to one less than the vertex count",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "مشي إن وُجد فثمة مسار لا أطول",
+    "وطول المسار لا يتجاوز عدد الرؤوس ناقص واحد",
+    "والتربيع المتكرّر يحسبها بأقلّ من ذلك"
+   ],
+   "reveal_at": "auto",
+   "duration": 22.5,
+   "narration": "إذا وُجد مشي وُجد مسار، وطول المسار لا يتجاوز عدد الرؤوس ناقص واحد. فحاصل البلوغ هو اتحاد القوى من صفر إلى ذلك الحدّ. وهذه الصيغة نفسها تسمح بحسابه بالتربيع المتكرّر بعدد من التركيبات لوغاريتمي لا خطّي."
+  },
+  {
+   "template": "takeaway",
+   "id": "mcs-10-4-walk-relations-p04",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "من يصل إلى من",
+   "title_en": "Reachability without a length",
+   "title_px": 92,
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "البلوغ مشي بأي طول",
+    "والتركيب يقطع المشي عند رأس وسيط",
+    "والمسار يكفي، فلا حاجة للطول"
+   ],
+   "reveal_at": "auto",
+   "duration": 21.25,
+   "narration": "الخلاصة: علاقة المشي تسأل من يصل إلى من بأي طول، والتركيب يبنيها خطوة خطوة، وG أس n هي المشي بطول n. ولأن كل مشي يُختصر إلى مسار، تكفي القوى حتى عدد الرؤوس ناقص واحد."
+  },
+  {
+   "template": "closing",
+   "id": "mcs-10-4-walk-relations-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الرسوم البيانية الموجّهة اللادورية والجدولة",
+   "title_en": "Directed Acyclic Graphs & Scheduling",
+   "title_px": 78,
+   "byline": "القسم ١٠٫٥ · الرسوم البيانية الموجّهة اللادورية والجدولة",
+   "url": "/book/mathematics-for-cs/ch10-directed-graphs/sec-dags-and-scheduling/",
+   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+   "narration": "في الصفحة التالية الرسوم البيانية الموجّهة اللادورية والجدولة.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch10-directed-graphs--sec-walk-relations.md",
+  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

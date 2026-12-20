@@ -1,0 +1,118 @@
+{
+ "id": "mathematics-for-cs/15-7-counting-practice-poker-hands",
+ "book": "mathematics-for-cs",
+ "title": "Counting Practice: Poker Hands (تدريب على العدّ: أيدي البوكر)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 15 · Cardinality Rules (الفصل الخامس عشر: قواعد العددية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "template": "section",
+   "id": "mcs-15-7-counting-practice-poker-hands-p01",
+   "kicker": "كل الأيدي",
+   "kicker_en": "All the hands",
+   "title": "خمس من اثنتين وخمسين",
+   "title_en": "Five of fifty-two",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "اليد خمس أوراق",
+    "والعدد الكلي مجموعات لا متتاليات",
+    "فالترتيب لا يهمّ"
+   ],
+   "reveal_at": "auto",
+   "duration": 23.12,
+   "narration": "في السحب بخمس أوراق يتلقّى كل لاعب خمسًا من رزمة ذات اثنتين وخمسين. وعدد الأيدي المختلفة هو عدد المجموعات ذات خمس عناصر، لا المتتاليات، لأن ترتيب الأوراق في اليد لا يهمّ. وهذا العدد يقارب مليونين وستمئة ألف."
+  },
+  {
+   "template": "section",
+   "id": "mcs-15-7-counting-practice-poker-hands-p02",
+   "kicker": "الأربع من نوع",
+   "kicker_en": "Four of a kind",
+   "title": "رتبتان وبذلة",
+   "title_en": "Two ranks and a suit",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "رتبة الأربع من ثلاثة عشر",
+    "ورتبة الخامسة من اثني عشر",
+    "وبذلتها من أربع"
+   ],
+   "reveal_at": "auto",
+   "duration": 25.0,
+   "narration": "اليد التي فيها أربع من نوع واحد تُوصف وصفًا تامًّا بثلاثة اختيارات: رتبة الأربع، ورتبة الورقة الخامسة، وبذلة تلك الورقة. فبحسب قاعدة الجداء المعمَّمة عددها ثلاثة عشر في اثني عشر في أربعة. وهي يد نادرة، واحدة من نحو أربعة آلاف."
+  },
+  {
+   "template": "section",
+   "id": "mcs-15-7-counting-practice-poker-hands-p03",
+   "kicker": "المطبّ",
+   "kicker_en": "The snag",
+   "title": "الزوجان المتماثلان",
+   "title_en": "The two pairs that swap",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "وصف الزوجين يعطي ترتيبًا زائدًا",
+    "فكل يد تُعدّ مرّتين",
+    "والقسمة على اثنين تصحّح"
+   ],
+   "reveal_at": "auto",
+   "duration": 26.25,
+   "narration": "في اليد ذات الزوجين يظهر مطبّ: إذا وصفتها برتبة الزوج الأول ثم رتبة الثاني، فكل يد تُعدّ مرّتين، لأن الزوجين متماثلان ولا ترتيب بينهما. والحلّ قسمة الجواب على اثنين. وهذا هو الدرس: كل وصف يجب أن يكون تقابلًا لا أكثر ولا أقلّ."
+  },
+  {
+   "template": "takeaway",
+   "id": "mcs-15-7-counting-practice-poker-hands-p04",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "وصف ثم عدّ",
+   "title_en": "Describe, then count",
+   "title_px": 92,
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "كل يد تُوصف باختيارات متتالية",
+    "والوصف يجب أن يكون تقابلًا",
+    "والترتيب الزائد يُصحّح بالقسمة"
+   ],
+   "reveal_at": "auto",
+   "duration": 22.5,
+   "narration": "الخلاصة: عدّ أيدي البوكر يبدأ بوصف اليد بمتتالية من الاختيارات، ثم يعدّ تلك المتتاليات بقاعدة الجداء. وإذا كان الوصف يعدّ اليد أكثر من مرّة، صحّح بالقسمة. والزوجان مثال على التصحيح، والأربع من نوع على وصف نظيف."
+  },
+  {
+   "template": "closing",
+   "id": "mcs-15-7-counting-practice-poker-hands-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مبدأ برج الحمام",
+   "title_en": "The Pigeonhole Principle",
+   "title_px": 78,
+   "byline": "القسم ١٥٫٨ · مبدأ برج الحمام",
+   "url": "/book/mathematics-for-cs/ch15-cardinality-rules/sec-the-pigeonhole-principle/",
+   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+   "narration": "في الصفحة التالية مبدأ برج الحمام.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch15-cardinality-rules--sec-counting-practice-poker-hands.md",
+  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

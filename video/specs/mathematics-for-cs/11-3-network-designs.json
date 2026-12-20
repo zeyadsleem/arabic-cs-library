@@ -1,0 +1,118 @@
+{
+ "id": "mathematics-for-cs/11-3-network-designs",
+ "book": "mathematics-for-cs",
+ "title": "Network Designs (تصاميم الشبكات)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 11 · Communication Networks (الفصل الحادي عشر: شبكات الاتصال)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "template": "section",
+   "id": "mcs-11-3-network-designs-p01",
+   "kicker": "المصفوفة ثنائية البعد",
+   "kicker_en": "The 2-D array",
+   "title": "قطر طويل وازدحام قليل",
+   "title_en": "Long diameter, low congestion",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "كل رزمة تمشي يمينًا ثم تنزل",
+    "فالقطر ضعف عدد الأطراف",
+    "لكن الازدحام اثنان فقط"
+   ],
+   "reveal_at": "auto",
+   "duration": 25.62,
+   "narration": "تصميم آخر هو المصفوفة ثنائية البعد: شبكة مربّعة يدخل فيها كل طرف من صفّ ويخرج من عمود. تسير الرزمة يمينًا على صفّها ثم تنزل على عمودها. فالقطر ضعف عدد الأطراف، أسوأ كثيرًا من الشجرة، لكن الازدحام اثنان فقط، وهو مكسب كبير."
+  },
+  {
+   "template": "section",
+   "id": "mcs-11-3-network-designs-p02",
+   "kicker": "الفراشة",
+   "kicker_en": "The butterfly",
+   "title": "بين الشجرة والمصفوفة",
+   "title_en": "Between tree and array",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "تُبنى عوديًّا من نسختين",
+    "وكل مسار يمرّ بعمود لكل بت",
+    "وعدد مبدّلاتها معتدل"
+   ],
+   "reveal_at": "auto",
+   "duration": 18.75,
+   "narration": "الفراشة حلّ وسط واسع الاستعمال. تُبنى عوديًّا: نسختان من شبكة أصغر توصلان بعمود جديد من المبدّلات. وعدد مبدّلاتها معتدل، وقطرها لوغاريتمي، وازدحامها أقلّ من الشجرة، فهي تجمع بعض خير الاثنتين."
+  },
+  {
+   "template": "section",
+   "id": "mcs-11-3-network-designs-p03",
+   "kicker": "الموازنة",
+   "kicker_en": "The trade-off",
+   "title": "لا تصميم بلا ثمن",
+   "title_en": "No design is free",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "المصفوفة كثيرة المبدّلات",
+    "والشجرة عالية الازدحام",
+    "والفراشة توازن بينهما"
+   ],
+   "reveal_at": "auto",
+   "duration": 20.62,
+   "narration": "لا تصميم بلا ثمن. المصفوفة ثنائية البعد قليلة الازدحام لكنها تحتاج مربّع عدد الأطراف من المبدّلات، فشبكة بألف طرف تطلب مليون مبدّل. والشجرة قليلة المبدّلات عالية الازدحام. والفراشة توازن بين الكلفة والقطر والازدحام."
+  },
+  {
+   "template": "takeaway",
+   "id": "mcs-11-3-network-designs-p04",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "ثلاثة تصاميم",
+   "title_en": "Three designs",
+   "title_px": 92,
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "المصفوفة: ازدحام اثنان وكلفة تربيعية",
+    "والشجرة: كلفة خطّية وازدحام كبير",
+    "والفراشة وسط بين الاثنين"
+   ],
+   "reveal_at": "auto",
+   "duration": 16.88,
+   "narration": "الخلاصة: المصفوفة ثنائية البعد تشتري الازدحام المنخفض بمبدّلات كثيرة، والشجرة تشتري قلة المبدّلات بازدحام عالٍ عند الجذر، والفراشة وسط معتدل. واختيار التصميم اختيار لأي مقياس تتحمّل خسارته."
+  },
+  {
+   "template": "closing",
+   "id": "mcs-11-3-network-designs-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الرسوم البيانية البسيطة",
+   "title_en": "Simple Graphs",
+   "title_px": 78,
+   "byline": "الفصل ١٢ · الرسوم البيانية البسيطة",
+   "url": "/book/mathematics-for-cs/ch12-simple-graphs/index/",
+   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+   "narration": "في الفصل التالي الرسوم البيانية البسيطة.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch11-communication-networks--sec-network-designs.md",
+  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

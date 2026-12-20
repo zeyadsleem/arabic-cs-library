@@ -1,0 +1,118 @@
+{
+ "id": "mathematics-for-cs/15-3-generalized-product-rule",
+ "book": "mathematics-for-cs",
+ "title": "The Generalized Product Rule (قاعدة الجداء المعمَّمة)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 15 · Cardinality Rules (الفصل الخامس عشر: قواعد العددية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "template": "section",
+   "id": "mcs-15-3-generalized-product-rule-p01",
+   "kicker": "جوائز لثلاثة",
+   "kicker_en": "Three prizes",
+   "title": "الاختيار يعتمد على ما قبله",
+   "title_en": "Each choice depends on the last",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "ثلاث جوائز لثلاثة أشخاص مختلفين",
+    "الأول من الكلّ والثاني من الباقي",
+    "والثالث من الباقي بعدهم"
+   ],
+   "reveal_at": "auto",
+   "duration": 23.12,
+   "narration": "بكم طريقة تمنح ثلاث جوائز لصفّ فيه عدد من الطلبة، بشرط أن ينالها ثلاثة مختلفون؟ الأول يُختار من الكلّ، والثاني من الباقين، والثالث ممّن بقي. فالاختيارات لا تستقلّ بعضها عن بعض، وقاعدة الجداء البسيطة لا تكفي وحدها."
+  },
+  {
+   "template": "section",
+   "id": "mcs-15-3-generalized-product-rule-p02",
+   "kicker": "القاعدة",
+   "kicker_en": "The rule",
+   "title": "اضرب الممكن في كل خطوة",
+   "title_en": "Multiply what is possible at each step",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "العدد الأول ممكن",
+    "ثم عدد أقلّ بواحد",
+    "والحاصل عدد المتتاليات"
+   ],
+   "reveal_at": "auto",
+   "duration": 20.62,
+   "narration": "قاعدة الجداء المعمَّمة: إذا كان للحدّ الأول عدد من الاختيارات، ولكل حدّ تالٍ عدد ممكن يعتمد على ما اختير قبله، فحجم المجموعة جداء هذه الأعداد. فالترتيب هنا يهمّ، والاختيار يضيق خطوة بعد خطوة."
+  },
+  {
+   "template": "section",
+   "id": "mcs-15-3-generalized-product-rule-p03",
+   "kicker": "الأوراق المعيبة",
+   "kicker_en": "Defective bills",
+   "title": "الرقم التسلسلي",
+   "title_en": "The serial number",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "كل رقم في موضعه عشرة اختيارات",
+    "والمختلفة تسعة ثم ثمانية",
+    "فالنسبة تُحسب من الجداءين"
+   ],
+   "reveal_at": "auto",
+   "duration": 28.12,
+   "narration": "لتكن الأوراق المعيبة هي التي يتكرّر رقم في رقمها التسلسلي. المقام عشر قوى ثمانية، لأن كل موضع فيه عشرة اختيارات. والبسط حاصل ضرب تسعة في ثمانية في سبعة وهكذا حتى آخر موضع، لأن كل رقم مختار يُستبعد من المواضع التالية. والنسبة بينهما تقيس شيوع العيب."
+  },
+  {
+   "template": "takeaway",
+   "id": "mcs-15-3-generalized-product-rule-p04",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "الاختيار يضيق",
+   "title_en": "The choices narrow",
+   "title_px": 92,
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "المتتاليات بلا قيود تُعدّ بالجداء",
+    "ومع القيود يُضرب الممكن في كل خطوة",
+    "والنسبة تُحسب من جداءين"
+   ],
+   "reveal_at": "auto",
+   "duration": 21.25,
+   "narration": "الخلاصة: قاعدة الجداء المعمَّمة تعدّ المتتاليات حين يعتمد كل حدّ على سابقه، بضرب عدد الممكن في كل خطوة. وهي التي تعدّ الجوائز لأشخاص مختلفين والأرقام التسلسلية بلا تكرار. والنسب بين عدّين منها تعطي الاحتمالات."
+  },
+  {
+   "template": "closing",
+   "id": "mcs-15-3-generalized-product-rule-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "قاعدة القسمة",
+   "title_en": "The Division Rule",
+   "title_px": 78,
+   "byline": "القسم ١٥٫٤ · قاعدة القسمة",
+   "url": "/book/mathematics-for-cs/ch15-cardinality-rules/sec-the-division-rule/",
+   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+   "narration": "في الصفحة التالية قاعدة القسمة.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch15-cardinality-rules--sec-the-generalized-product-rule.md",
+  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

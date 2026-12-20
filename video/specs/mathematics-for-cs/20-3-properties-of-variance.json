@@ -1,0 +1,118 @@
+{
+ "id": "mathematics-for-cs/20-3-properties-of-variance",
+ "book": "mathematics-for-cs",
+ "title": "Properties of Variance (خواص التباين)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 20 · Deviation from the Mean (الفصل العشرون: الانحراف عن المتوسط)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "template": "section",
+   "id": "mcs-20-3-properties-of-variance-p01",
+   "kicker": "لماذا التربيع",
+   "kicker_en": "Why square",
+   "title": "المسافة المطلقة أو المربّع",
+   "title_en": "Absolute distance or square",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "كان يمكن قياس المسافة المطلقة",
+    "لكن للتباين خواصّ أنفع",
+    "ولهذا اختير"
+   ],
+   "reveal_at": "auto",
+   "duration": 20.0,
+   "narration": "التباين متوسط مربّع المسافة عن المتوسط. ولماذا التربيع لا القيمة المطلقة؟ لأن للتباين خواصّ تجعله أنفع في نظرية الاحتمال: يُجمع ويُضرب بسهولة، وله صيغة بديلة، ويظهر في حدود قوية. والانحراف المعياري جذره."
+  },
+  {
+   "template": "section",
+   "id": "mcs-20-3-properties-of-variance-p02",
+   "kicker": "الصيغة",
+   "kicker_en": "The formula",
+   "title": "مربّع التوقّع",
+   "title_en": "The square of the mean",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "التباين توقّع المربّع ناقص مربّع التوقّع",
+    "وتحسبه الخطّية",
+    "فتصير الحسابات أسهل"
+   ],
+   "reveal_at": "auto",
+   "duration": 20.62,
+   "narration": "من التعريف والخطّية تتبع صيغة مريحة: التباين يساوي توقّع مربّع المتغيّر ناقص مربّع توقّعه. فتحسب توقّعًا واحدًا للمربّع وتوقّعًا واحدًا للمتغيّر، فتحصل على التباين. وهذه الصيغة أنفع من حساب الانحراف عن كل قيمة."
+  },
+  {
+   "template": "section",
+   "id": "mcs-20-3-properties-of-variance-p03",
+   "kicker": "إزاحة وقياس",
+   "kicker_en": "Shift and scale",
+   "title": "الثابت لا يغيّر التشتّت",
+   "title_en": "A constant does not scatter",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "إضافة ثابت لا تغيّر التباين",
+    "وضرب المتغيّر في ثابت يربّع الثابت",
+    "فالتشتّت يقاس بالنسبة"
+   ],
+   "reveal_at": "auto",
+   "duration": 21.88,
+   "narration": "من خواصّه أن إضافة ثابت إلى المتغيّر لا تغيّر تباينه، لأن التشتّت لا يتغيّر بإزاحة. وأما ضربه في ثابت فيضرب التباين في مربّع الثابت، لأن المسافات تتضاعف والتربيع يضاعفها مرّتين. فالتشتّت يقاس بنسبة لا بمقدار."
+  },
+  {
+   "template": "takeaway",
+   "id": "mcs-20-3-properties-of-variance-p04",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "مقياس التششتّت",
+   "title_en": "The measure of scatter",
+   "title_px": 92,
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "التباين توقّع مربّع الانحراف",
+    "وصيغته توقّع المربّع ناقص مربّع التوقّع",
+    "والإزاحة لا تغيّره"
+   ],
+   "reveal_at": "auto",
+   "duration": 18.75,
+   "narration": "الخلاصة: التباين متوسط مربّع المسافة عن المتوسط، وصيغته العملية توقّع المربّع ناقص مربّع التوقّع. والإزاحة بثابت لا تغيّره، والقياس بثابت يربّع الثابت. ولهذا هو مقياس التشتّت المعتمد في نظرية الاحتمال."
+  },
+  {
+   "template": "closing",
+   "id": "mcs-20-3-properties-of-variance-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التقدير بالمعاينة العشوائية",
+   "title_en": "Estimation by Random Sampling",
+   "title_px": 78,
+   "byline": "القسم ٢٠٫٤ · التقدير بالمعاينة العشوائية",
+   "url": "/book/mathematics-for-cs/ch20-deviation/sec-estimation-by-random-sampling/",
+   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+   "narration": "في الصفحة التالية التقدير بالمعاينة العشوائية.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch20-deviation--sec-properties-of-variance.md",
+  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

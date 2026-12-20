@@ -1,0 +1,118 @@
+{
+ "id": "mathematics-for-cs/13-8-another-characterization",
+ "book": "mathematics-for-cs",
+ "title": "Another Characterization for Planar Graphs (توصيف آخر للرسوم البيانية المستوية)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 13 · Planar Graphs (الفصل الثالث عشر: الرسوم المستوية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "template": "section",
+   "id": "mcs-13-8-another-characterization-p01",
+   "kicker": "لماذا هذان الرسمان",
+   "kicker_en": "Why these two graphs",
+   "title": "ليس للبيوت فقط",
+   "title_en": "Not only for dog houses",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الكامل على خمسة والثنائي على ثلاث وثلاث",
+    "ليسا مثالين عابرين",
+    "بل هما مفتاح التوصيف"
+   ],
+   "reveal_at": "auto",
+   "duration": 16.25,
+   "narration": "لم نختر هذين الرسمين لأنهما يمثّلان بيوت كلاب أو مصافحة كوادرابوسات، بل لأنهما يعطيان توصيفًا آخر للرسوم المستوية، وهو أشهر توصيف في نظرية الرسوم: مبرهنة كوراتوفسكي."
+  },
+  {
+   "template": "section",
+   "id": "mcs-13-8-another-characterization-p02",
+   "kicker": "الرسم الثانوي",
+   "kicker_en": "The minor",
+   "title": "حذف ودمج",
+   "title_en": "Delete and contract",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "احذف رؤوسًا أو حوافًّا",
+    "أو ادمج رأسين متجاورين",
+    "وكل ما تحصل عليه رسم ثانوي"
+   ],
+   "reveal_at": "auto",
+   "duration": 23.75,
+   "narration": "الرسم الثانوي لرسم ما هو كل ما يمكن الحصول عليه بحذف رؤوس، أو حذف حوافّ، أو دمج رأسين متجاورين، مرّة بعد مرّة وبأي ترتيب. فالثانوي أصغر من الأصل لكنه يحفظ شيئًا من بنيته، ولهذا يصلح للحكم على الاستوائية."
+  },
+  {
+   "template": "section",
+   "id": "mcs-13-8-another-characterization-p03",
+   "kicker": "مبرهنة كوراتوفسكي",
+   "kicker_en": "Kuratowski's theorem",
+   "title": "عائقان لا غير",
+   "title_en": "Two obstacles, no others",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "غير مستوٍ إذا وفقط إذا حوى أحد الرسمين ثانويًّا",
+    "فالعائقان هما الكامل الخمسي والثنائي",
+    "ولا ثالث"
+   ],
+   "reveal_at": "auto",
+   "duration": 24.38,
+   "narration": "مبرهنة كوراتوفسكي: يكون الرسم غير مستوٍ إذا وفقط إذا كان يحتوي الكامل على خمسة أو الكامل الثنائي على ثلاث وثلاث بوصفه رسمًا ثانويًّا. فالعائقان اللذان برهنّا عدم استوائيتهما هما العائقان الوحيدان، وكل رسم غير مستوٍ يحوي أحدهما في داخله."
+  },
+  {
+   "template": "takeaway",
+   "id": "mcs-13-8-another-characterization-p04",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "عائقان وحسب",
+   "title_en": "Two obstacles and no more",
+   "title_px": 92,
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "الثانوي يُحصل عليه بحذف ودمج",
+    "والعائقان هما الرسمان المعروفان",
+    "وكل غير مستوٍ يحوي أحدهما"
+   ],
+   "reveal_at": "auto",
+   "duration": 20.62,
+   "narration": "الخلاصة: الرسم الثانوي يُحصل عليه بحذف الرؤوس والحوافّ ودمج المتجاورين. ومبرهنة كوراتوفسكي تقول إن الرسم غير مستوٍ إذا وفقط إذا حوى الكامل الخمسي أو الثنائي الثلاثي ثانويًّا. فاختبار الاستوائية صار بحثًا عن عائقين."
+  },
+  {
+   "template": "closing",
+   "id": "mcs-13-8-another-characterization-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المجاميع والتقاربات",
+   "title_en": "Sums and Asymptotics",
+   "title_px": 78,
+   "byline": "الفصل ١٤ · المجاميع والتقاربات",
+   "url": "/book/mathematics-for-cs/ch14-sums-asymptotics/index/",
+   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+   "narration": "في الفصل التالي المجاميع والتقاربات.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch13-planar-graphs--sec-another-characterization.md",
+  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

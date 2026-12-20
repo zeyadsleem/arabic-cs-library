@@ -1,0 +1,118 @@
+{
+ "id": "mathematics-for-cs/20-5-sums-of-random-variables",
+ "book": "mathematics-for-cs",
+ "title": "Sums of Random Variables (مجاميع المتغيّرات العشوائية)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 20 · Deviation from the Mean (الفصل العشرون: الانحراف عن المتوسط)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "template": "section",
+   "id": "mcs-20-5-sums-of-random-variables-p01",
+   "kicker": "موازنة الحمل",
+   "kicker_en": "Load balancing",
+   "title": "خادم واحد يتردّى",
+   "title_en": "One server collapses",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "طلبات المنتدى كثيرة",
+    "والتوزيع الأبجدي فشل",
+    "فالتوزيع العشوائي أفضل"
+   ],
+   "reveal_at": "auto",
+   "duration": 22.5,
+   "narration": "موقع كبير يتلقّى منشورات كثيرة يجب أن تعالجها خوادم. التوزيع الأبجدي للمواضيع على الخوادم فشل: خادم الخصوصية انهار. والتوزيع العشوائي أفضل، لأن حمل كل خادم يصير مجموع متغيّرات عشوائية مستقلة، فحمل أي خادم لا ينحرف كثيرًا."
+  },
+  {
+   "template": "section",
+   "id": "mcs-20-5-sums-of-random-variables-p02",
+   "kicker": "حدود أقوى",
+   "kicker_en": "Stronger bounds",
+   "title": "من حدودي إلى أسّي",
+   "title_en": "From polynomial to exponential",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "تشيبيشيف تعطي حدًّا حدوديًّا",
+    "ومجاميع المستقلة تعطي حدًّا أسّيًّا",
+    "فالانحراف الكبير مستبعد جدًّا"
+   ],
+   "reveal_at": "auto",
+   "duration": 26.25,
+   "narration": "إذا كان كل ما تعرفه متوسط وتباين، فتشيبيشيف أفضل ما يمكن، وحدّها حدودي مثل واحد على مربّع الثابت. لكن حين يكون المتغيّر مجموع متغيّرات مستقلة محدودة بين صفر وواحد، تصير الحدود أسّية مثل واحد على الأسّ. فالانحراف الكبير يصير مستبعدًا استبعادًا هائلًا."
+  },
+  {
+   "template": "section",
+   "id": "mcs-20-5-sums-of-random-variables-p03",
+   "kicker": "لماذا",
+   "kicker_en": "Why",
+   "title": "التشتّت يتراكم ببطء",
+   "title_en": "Scatter grows slowly",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "تباين المجموع مجموع التباينات",
+    "فالتشتّت ينمو بالجذر",
+    "والمتوسط ينمو خطيًّا"
+   ],
+   "reveal_at": "auto",
+   "duration": 20.62,
+   "narration": "السبب أن تباين مجموع متغيّرات مستقلة هو مجموع تبايناتها، فالتشتّت ينمو بجذر عددها، والمتوسط ينمو بعددها. فالنسبة بين التشتّت والمتوسط تصغر كلّما كبر المجموع، فيتراكم المجموع قريبًا من متوقّعه. وهذه هي قوّة التجميع."
+  },
+  {
+   "template": "takeaway",
+   "id": "mcs-20-5-sums-of-random-variables-p04",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "المجموع يتماسك",
+   "title_en": "The sum concentrates",
+   "title_px": 92,
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "تباين المجموع مجموع التباينات",
+    "فالتشتّت النسبي يصغر",
+    "والحدود تصير أسّية"
+   ],
+   "reveal_at": "auto",
+   "duration": 18.75,
+   "narration": "الخلاصة: مجموع متغيّرات مستقلة يتماسك حول متوقّعه، لأن تباينه مجموع تباينات صغيرة والجذر يجعل تشتّته نسبيًّا صغيرًا. فتعطي مجاميع المستقلة حدودًا أسّية أقوى من حدود تشيبيشيف، وبها تُحلّ موازنة الحمل."
+  },
+  {
+   "template": "closing",
+   "id": "mcs-20-5-sums-of-random-variables-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المشي العشوائي",
+   "title_en": "Random Walks",
+   "title_px": 78,
+   "byline": "الفصل ٢١ · المشي العشوائي",
+   "url": "/book/mathematics-for-cs/ch21-random-walks/index/",
+   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+   "narration": "في الفصل التالي المشي العشوائي.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch20-deviation--sec-sums-of-random-variables.md",
+  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

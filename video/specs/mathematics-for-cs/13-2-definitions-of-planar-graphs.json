@@ -1,0 +1,118 @@
+{
+ "id": "mathematics-for-cs/13-2-definitions-of-planar-graphs",
+ "book": "mathematics-for-cs",
+ "title": "Definitions of Planar Graphs (تعريفات الرسوم البيانية المستوية)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 13 · Planar Graphs (الفصل الثالث عشر: الرسوم المستوية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "template": "section",
+   "id": "mcs-13-2-definitions-of-planar-graphs-p01",
+   "kicker": "الرسم والمستوي",
+   "kicker_en": "Drawing and planar",
+   "title": "نقاط ومنحنيات",
+   "title_en": "Points and curves",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الرسم ينسب نقطة لكل رأس ومنحنى لكل حافة",
+    "والمستوي رسم بلا تقاطع",
+    "والنقاط المشتركة رؤوس فقط"
+   ],
+   "reveal_at": "auto",
+   "duration": 26.25,
+   "narration": "الرسم ينسب إلى كل رأس نقطة متمايزة، وإلى كل حافة منحنى يصل بين نقطتَي طرفيها. والرسم مستوٍ إذا لم يتقاطع أي منحنى مع نفسه أو مع غيره، بحيث لا تكون النقاط المشتركة إلا رؤوسًا. والرسم البياني مستوٍ إذا كان له رسم مستوٍ."
+  },
+  {
+   "template": "section",
+   "id": "mcs-13-2-definitions-of-planar-graphs-p02",
+   "kicker": "لماذا لا تكفي الصورة",
+   "kicker_en": "Why a picture is not enough",
+   "title": "التعريف المتصل مكلف",
+   "title_en": "Continuous maths is expensive",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الاعتماد على الصور يولّد براهين زائفة",
+    "والتعريف الهندسي يطلب فصلًا كاملًا",
+    "فنحتاج تعريفًا متقطعًا"
+   ],
+   "reveal_at": "auto",
+   "duration": 22.5,
+   "narration": "التعريف بالمنحنيات دقيق لكنه يعتمد على مفاهيم هندسية لم نعرّفها، والاعتماد على الصور وحدها يولّد براهين زائفة. وإثبات الخواص بهذا التعريف يطلب رحلة فصل كامل في الرياضيات المتصلة. فالحلّ تعريف آخر لا يستعمل إلا الرياضيات المتقطعة."
+  },
+  {
+   "template": "section",
+   "id": "mcs-13-2-definitions-of-planar-graphs-p03",
+   "kicker": "الأوجه",
+   "kicker_en": "Faces",
+   "title": "المناطق والدورات",
+   "title_en": "Regions and cycles",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "المنحنيات تقسم المستوى مناطق",
+    "ويحدّ كل منطقة مشي مغلق",
+    "والجسر والدونجل يعقّدان الصورة"
+   ],
+   "reveal_at": "auto",
+   "duration": 24.38,
+   "narration": "المنحنيات في الرسم المستوي تقسم المستوى إلى مناطق متصلة تسمّى أوجهًا، وأحدها الخارجي الممتد. وفي الحالات البسيطة يحدّ كل وجه دورة من الرؤوس. لكن الجسر والدونجل يجعلان حدّ الوجه مشيًا مغلقًا لا دورة، ولهذا نعرّف الأوجه المتقطعة بالمشيات المغلقة."
+  },
+  {
+   "template": "takeaway",
+   "id": "mcs-13-2-definitions-of-planar-graphs-p04",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "ثلاث خطوات",
+   "title_en": "Three steps",
+   "title_px": 92,
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "الرسم نقاط ومنحنيات بلا تقاطع",
+    "والصور لا تكفي للبرهان",
+    "والأوجه تُعرَّف بالمشيات المغلقة"
+   ],
+   "reveal_at": "auto",
+   "duration": 20.62,
+   "narration": "الخلاصة: الرسم المستوي نقاط ومنحنيات لا تتقاطع إلا عند الرؤوس. والصورة وحدها لا تكفي للبرهان، فالتعريف المتقطع هو المعتمد. والأوجه مناطق المستوى، ويحدّ كل وجه مشي مغلق، وهو مدخل التعريف التعاودي للتضمين المستوي."
+  },
+  {
+   "template": "closing",
+   "id": "mcs-13-2-definitions-of-planar-graphs-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "صيغة أويلر",
+   "title_en": "Euler’s Formula",
+   "title_px": 78,
+   "byline": "القسم ١٣٫٣ · صيغة أويلر",
+   "url": "/book/mathematics-for-cs/ch13-planar-graphs/sec-eulers-formula/",
+   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+   "narration": "في الصفحة التالية صيغة أويلر.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch13-planar-graphs--sec-definitions-of-planar-graphs.md",
+  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

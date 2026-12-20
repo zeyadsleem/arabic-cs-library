@@ -1,0 +1,118 @@
+{
+ "id": "mathematics-for-cs/19-6-really-great-expectations",
+ "book": "mathematics-for-cs",
+ "title": "Really Great Expectations (توقّعات كبيرة حقًّا)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 19 · Random Variables (الفصل التاسع عشر: المتغيّرات العشوائية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "template": "section",
+   "id": "mcs-19-6-really-great-expectations-p01",
+   "kicker": "الرهان",
+   "kicker_en": "The bet",
+   "title": "متى تعيد المحاولة",
+   "title_en": "When you start over",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "ترمي حتى تظهر صورة",
+    "وتعيد حتى تطول متتالية الكتابات",
+    "وتدفع سنتًا في كل إعادة"
+   ],
+   "reveal_at": "auto",
+   "duration": 24.38,
+   "narration": "رهان: ترمي قطعة حتى تظهر صورة، ثم تعيد العملية. فإن ظهرت الصورة الثانية في عدد رميات مساوٍ للأول أو أقلّ بدأت من جديد. وتدفع سنتًا في كل بداية، حتى ترمي متتالية كتابات أطول من متتاليتك الأولى. فما مكسبك المتوقّع؟"
+  },
+  {
+   "template": "section",
+   "id": "mcs-19-6-really-great-expectations-p02",
+   "kicker": "عدد المحاولات",
+   "kicker_en": "The number of attempts",
+   "title": "توقّع أول فشل",
+   "title_en": "The first failure",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "كل محاولة تنجح أو تفشل",
+    "وعدد المحاولات حتى أول فشل",
+    "وتوقّعه بلا حساب طويل"
+   ],
+   "reveal_at": "auto",
+   "duration": 24.38,
+   "narration": "كل محاولة إما تنجح، فتحصل على المتتالية الأطول، وإما تفشل بصورة مبكّرة فتبدأ من جديد. فعدد مرات البدء من جديد هو عدد المحاولات حتى أول فشل. وباستعمال التوقّع بلا استقلال ولا حساب معقّد نجد أن هذا العدد صغير جدًّا."
+  },
+  {
+   "template": "section",
+   "id": "mcs-19-6-really-great-expectations-p03",
+   "kicker": "الفخّ",
+   "kicker_en": "The trap",
+   "title": "الدفع يتراكم",
+   "title_en": "The payments add up",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الدفع سنت لكل إعادة",
+    "والمكافأة تبدو سخية",
+    "لكن التوقّع يكشف الفخّ"
+   ],
+   "reveal_at": "auto",
+   "duration": 25.62,
+   "narration": "الفخّ أن الدفع يتراكم مع كل إعادة، فالمكسب المتوقّع هو المكافأة ناقص عدد الإعادات المتوقّع. وحين يُحسب ذلك يظهر أن المكافأة العادلة أصغر بكثير ممّا يبدو، وأن عرض الألف دولار سخيّ جدًّا لصاحب الرهان لا للاعب. والتوقّع يكشف ما يخفيه الحماس."
+  },
+  {
+   "template": "takeaway",
+   "id": "mcs-19-6-really-great-expectations-p04",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "احسب قبل أن تراهن",
+   "title_en": "Count before you bet",
+   "title_px": 92,
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "عدد الإعادات متغيّر عشوائي",
+    "وتوقّعه بلا حساب طويل",
+    "والمكسب المتوقّع هو الحكم"
+   ],
+   "reveal_at": "auto",
+   "duration": 19.38,
+   "narration": "الخلاصة: في العمليات المتكرّرة يصير عدد المحاولات متغيّرًا عشوائيًّا، وتوقّعه يُحسب بأدوات هذا الفصل بلا تعداد. والمكسب المتوقّع هو المكافأة ناقص الدفعات المتوقّعة. وبه يُكشف الرهان الذي يبدو رابحًا وهو خاسر."
+  },
+  {
+   "template": "closing",
+   "id": "mcs-19-6-really-great-expectations-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الانحراف عن المتوسط",
+   "title_en": "Deviation from the Mean",
+   "title_px": 78,
+   "byline": "الفصل ٢٠ · الانحراف عن المتوسط",
+   "url": "/book/mathematics-for-cs/ch20-deviation/index/",
+   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+   "narration": "في الفصل التالي الانحراف عن المتوسط.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch19-random-variables--sec-really-great-expectations.md",
+  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

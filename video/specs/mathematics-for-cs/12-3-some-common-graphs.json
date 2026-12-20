@@ -1,0 +1,118 @@
+{
+ "id": "mathematics-for-cs/12-3-some-common-graphs",
+ "book": "mathematics-for-cs",
+ "title": "Some Common Graphs (بعض الرسوم البيانية الشائعة)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 12 · Simple Graphs (الفصل الثاني عشر: الرسوم البيانية البسيطة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "template": "section",
+   "id": "mcs-12-3-some-common-graphs-p01",
+   "kicker": "الكامل والفارغ",
+   "kicker_en": "Complete and empty",
+   "title": "طرفا النقيض",
+   "title_en": "Two extremes",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الكامل حافة بين كل رأسين",
+    "وحوافه نصف n في n ناقص واحد",
+    "والفارغ لا حافة له"
+   ],
+   "reveal_at": "auto",
+   "duration": 21.25,
+   "narration": "بعض الرسوم تستحق أسماء. الرسم الكامل له حافة بين كل رأسين، فعدد حوافه نصف n في n ناقص واحد. والرسم الفارغ لا حوافّ له أصلًا، وكل رؤوسه معزولة. وهما طرفا النقيض في كثافة الحوافّ."
+  },
+  {
+   "template": "section",
+   "id": "mcs-12-3-some-common-graphs-p02",
+   "kicker": "الخطّي والدورة",
+   "kicker_en": "Line and cycle",
+   "title": "مسار ثم حلقة",
+   "title_en": "A path then a ring",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الخطّي حوافه أقلّ بواحد من رؤوسه",
+    "وبإضافة حافة واحدة يصير دورة",
+    "والخطّي اللانهائي رؤوسه الأعداد الطبيعية"
+   ],
+   "reveal_at": "auto",
+   "duration": 23.75,
+   "narration": "الرسم الخطّي ذو n رأسًا فيه n ناقص واحد حافة على التوالي، كطابور. وإذا أضفت حافة من آخره إلى أوله حصلت على دورة طولها n. وثمة خطّي لانهائي رؤوسه الأعداد غير السالبة وحوافه بين كل عدد والذي يليه."
+  },
+  {
+   "template": "section",
+   "id": "mcs-12-3-some-common-graphs-p03",
+   "kicker": "لماذا الأسماء",
+   "kicker_en": "Why the names matter",
+   "title": "أمثلة تُقاس عليها",
+   "title_en": "Yardsticks for examples",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الدورة أصغر مثال على الاتصال",
+    "والكامل أكثر الرسوم حوافًّا",
+    "وكلها متماثلة الشكل تحت إعادة التسمية"
+   ],
+   "reveal_at": "auto",
+   "duration": 23.75,
+   "narration": "هذه الرسوم ليست فضولًا: الدورة أصغر مثال على رسم متصل لا حافة قطع فيه، والكامل أكثر الرسوم حوافًّا، والخطّي أبسط شجرة. وكلها تُذكر بالاسم لأنها تُستعمل أمثلة تُقاس عليها الرسوم الأخرى، ولأن صورتها لا تتغيّر بإعادة تسمية رؤوسها."
+  },
+  {
+   "template": "takeaway",
+   "id": "mcs-12-3-some-common-graphs-p04",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "أربعة رسوم بأسماء",
+   "title_en": "Four named graphs",
+   "title_px": 92,
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "الكامل أكثرها حوافًّا",
+    "والفارغ أقلّها",
+    "والخطّي والدورة على التوالي"
+   ],
+   "reveal_at": "auto",
+   "duration": 18.75,
+   "narration": "الخلاصة: الكامل فيه حافة بين كل رأسين، والفارغ لا حوافّ له، والخطّي مسار على التوالي، والدورة خطّي أُغلقت طرفاه بحافة. وهذه الأربعة مراجع تقارن بها كل رسم آخر، فاحفظ صورها."
+  },
+  {
+   "template": "closing",
+   "id": "mcs-12-3-some-common-graphs-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التماثل الشكلي",
+   "title_en": "Isomorphism",
+   "title_px": 78,
+   "byline": "القسم ١٢٫٤ · التماثل الشكلي",
+   "url": "/book/mathematics-for-cs/ch12-simple-graphs/sec-isomorphism/",
+   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+   "narration": "في الصفحة التالية التماثل الشكلي.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch12-simple-graphs--sec-some-common-graphs.md",
+  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

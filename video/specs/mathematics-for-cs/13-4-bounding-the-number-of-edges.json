@@ -1,0 +1,118 @@
+{
+ "id": "mathematics-for-cs/13-4-bounding-the-number-of-edges",
+ "book": "mathematics-for-cs",
+ "title": "Bounding the Number of Edges in a Planar Graph (حدّ عدد الحواف)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 13 · Planar Graphs (الفصل الثالث عشر: الرسوم المستوية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "template": "section",
+   "id": "mcs-13-4-bounding-the-number-of-edges-p01",
+   "kicker": "كل حافة مرّتين",
+   "kicker_en": "Every edge twice",
+   "title": "ظهوران في حدود الأوجه",
+   "title_en": "Two appearances on face boundaries",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الحافة تظهر في حدّ وجهين",
+    "أو مرّتين في وجه واحد",
+    "فمجموع أطوال الحدود ضعف الحواف"
+   ],
+   "reveal_at": "auto",
+   "duration": 21.88,
+   "narration": "في تضمين مستوٍ لرسم متصل تظهر كل حافة مرّة في كل من وجهين، أو مرّتين في وجه واحد، كما في الجسر. فمجموع أطوال حدود الأوجه يساوي ضعف عدد الحوافّ بالضبط. هذه اللمّة الأولى التي نحتاجها."
+  },
+  {
+   "template": "section",
+   "id": "mcs-13-4-bounding-the-number-of-edges-p02",
+   "kicker": "ثلاثة على الأقل",
+   "kicker_en": "At least three",
+   "title": "طول الحدّ",
+   "title_en": "The length of a boundary",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "إذا كان في الرسم ثلاثة رؤوس",
+    "فطول كل وجه ثلاثة على الأقل",
+    "فمجموع الأطوال ثلاثة أمثال الأوجه على الأقل"
+   ],
+   "reveal_at": "auto",
+   "duration": 28.12,
+   "narration": "اللمّة الثانية: إذا كان في الرسم ثلاثة رؤوس على الأقل، فطول كل حدّ وجه ثلاثة على الأقل، لأن الرسم البسيط لا حافتين بين رأسين ولا حلقة ذاتية. إذن مجموع أطوال الحدود ثلاثة أمثال عدد الأوجه على الأقل. وبالجمع مع اللمّة الأولى نحصل على حدّ للحوافّ."
+  },
+  {
+   "template": "section",
+   "id": "mcs-13-4-bounding-the-number-of-edges-p03",
+   "kicker": "الحدّ",
+   "kicker_en": "The bound",
+   "title": "ثلاثة في الرؤوس ناقص ستة",
+   "title_en": "Three times vertices minus six",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "ثلاثة أمثال الأوجه لا تتجاوز ضعف الحواف",
+    "وبصيغة أويلر نحصل على الحدّ",
+    "فالحواف لا تتجاوز ثلاثة في الرؤوس ناقص ستة"
+   ],
+   "reveal_at": "auto",
+   "duration": 22.5,
+   "narration": "من اللمّتين: ثلاثة أمثال الأوجه لا تتجاوز ضعف الحواف. وبصيغة أويلر نستبدل الأوجه بالحوافّ والرؤوس، فنصل إلى أن عدد الحوافّ لا يتجاوز ثلاثة أمثال عدد الرؤوس ناقص ستة. فالمستوى يمنع الرسم من أن يكون كثيف الحوافّ."
+  },
+  {
+   "template": "takeaway",
+   "id": "mcs-13-4-bounding-the-number-of-edges-p04",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "قيد المستوى",
+   "title_en": "The price of the plane",
+   "title_px": 92,
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "كل حافة تظهر مرّتين في الحدود",
+    "وكل وجه طوله ثلاثة على الأقل",
+    "فالحواف لا تتجاوز ثلاثة في الرؤوس ناقص ستة"
+   ],
+   "reveal_at": "auto",
+   "duration": 23.75,
+   "narration": "الخلاصة: الحافة تظهر مرّتين في حدود الأوجه، وكل وجه طوله ثلاثة على الأقل، ومع صيغة أويلر يعطي ذلك أن الحوافّ لا تتجاوز ثلاثة أمثال الرؤوس ناقص ستة. وهذا القيد هو ما يمنع الرسوم الكثيفة من أن تُرسم مستوية."
+  },
+  {
+   "template": "closing",
+   "id": "mcs-13-4-bounding-the-number-of-edges-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "العودة إلى K5 و K3,3",
+   "title_en": "Returning to K5 and K3,3",
+   "title_px": 78,
+   "byline": "القسم ١٣٫٥ · العودة إلى K5 وK3,3",
+   "url": "/book/mathematics-for-cs/ch13-planar-graphs/sec-returning-to-k5-and-k33/",
+   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+   "narration": "في الصفحة التالية العودة إلى K5 وK3,3.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch13-planar-graphs--sec-bounding-the-number-of-edges.md",
+  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

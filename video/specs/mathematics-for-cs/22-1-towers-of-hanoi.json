@@ -1,0 +1,118 @@
+{
+ "id": "mathematics-for-cs/22-1-towers-of-hanoi",
+ "book": "mathematics-for-cs",
+ "title": "The Towers of Hanoi (أبراج هانوي)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 22 · Recurrences (الفصل الثاني والعشرون: التعاودات)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "template": "section",
+   "id": "mcs-22-1-towers-of-hanoi-p01",
+   "kicker": "خمّن ثم تحقّق",
+   "kicker_en": "Guess, then verify",
+   "title": "نمط في الأعداد",
+   "title_en": "A pattern in the numbers",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "القيم واحد وثلاثة وسبعة",
+    "والتخمين قوّة اثنين ناقص واحد",
+    "ويبقى البرهان"
+   ],
+   "reveal_at": "auto",
+   "duration": 22.5,
+   "narration": "من طرائق حلّ التعاود أن تخمّن ثم تتحقّق بالاستقراء. في أبراج هانوي القيم المحسوبة واحد وثلاثة وسبعة وخمسة عشر، فالتخمين الطبيعي أن عدد الحركات قوّة اثنين ناقص واحد. لكن التخمين لا يكفي، فلا بدّ من برهان."
+  },
+  {
+   "template": "section",
+   "id": "mcs-22-1-towers-of-hanoi-p02",
+   "kicker": "البرهان",
+   "kicker_en": "The proof",
+   "title": "بنية متشابهة",
+   "title_en": "The same shape",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الأساس من السطر الأول",
+    "والخطوة من التعاود",
+    "فالبرهان والاستقراء توأمان"
+   ],
+   "reveal_at": "auto",
+   "duration": 21.25,
+   "narration": "البرهان بالاستقراء: الأساس يتحقّق عند واحد، والخطوة تستعمل فرض الاستقراء في التعاود. والبرهان والاستقراء متشابهان في البنية، لأن حالة الأساس تقابل السطر الأول من التعاود، وخطوة الاستقراء تقابل سطر التعاود نفسه. فالتخمين يُثبت بسهولة."
+  },
+  {
+   "template": "section",
+   "id": "mcs-22-1-towers-of-hanoi-p03",
+   "kicker": "الزمن",
+   "kicker_en": "The time",
+   "title": "أكثر من عشرة أس تسعة عشر",
+   "title_en": "More than ten to the nineteen",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "أربعة وستون قرصًا",
+    "تحتاج خطوات لا تُحصى",
+    "فالأسطورة عن نهاية العالم معقولة"
+   ],
+   "reveal_at": "auto",
+   "duration": 23.12,
+   "narration": "مع أربعة وستين قرصًا يصير عدد الحركات قوّة اثنين ناقص واحد، وهو أكبر من عشرة أس تسعة عشر خطوة. فحتى بخطوة في الثانية لا ينتهي العمل في عمر الكون. ولهذا تكون أسطورة الرهبان ونهاية العالم معقولة حسابيًّا."
+  },
+  {
+   "template": "takeaway",
+   "id": "mcs-22-1-towers-of-hanoi-p04",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "خمّن وأثبت",
+   "title_en": "Guess and prove",
+   "title_px": 92,
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "النمط يوحي بالصيغة",
+    "والاستقراء يثبتها",
+    "والنموّ أسّي"
+   ],
+   "reveal_at": "auto",
+   "duration": 21.25,
+   "narration": "الخلاصة: حلّ التعاود قد يبدأ بتخمين من قيم صغيرة، ويُثبت بالاستقراء الذي تشبه بنيته بنية التعاود. وفي أبراج هانوي الحلّ قوّة اثنين ناقص واحد، وهو نموّ أسّي يفسّر حجم العدد مع أربعة وستين قرصًا."
+  },
+  {
+   "template": "closing",
+   "id": "mcs-22-1-towers-of-hanoi-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الترتيب بالدمج",
+   "title_en": "Merge Sort",
+   "title_px": 78,
+   "byline": "القسم ٢٢٫٢ · الترتيب بالدمج",
+   "url": "/book/mathematics-for-cs/ch22-recurrences/sec-merge-sort/",
+   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+   "narration": "في الصفحة التالية الترتيب بالدمج.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch22-recurrences--sec-the-towers-of-hanoi.md",
+  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

@@ -1,0 +1,118 @@
+{
+ "id": "mathematics-for-cs/11-1-routing",
+ "book": "mathematics-for-cs",
+ "title": "Routing (التوجيه)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 11 · Communication Networks (الفصل الحادي عشر: شبكات الاتصال)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "template": "section",
+   "id": "mcs-11-1-routing-p01",
+   "kicker": "أطراف ومبدّلات",
+   "kicker_en": "Terminals and switches",
+   "title": "من يدخل ومن يوجّه",
+   "title_en": "Who enters and who routes",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "المربّع طرف، والدائرة مبدّل",
+    "الطرف مصدر الرزمة ومقصدها",
+    "والمبدّل يعيد بثّها إلى الأمام"
+   ],
+   "reveal_at": "auto",
+   "duration": 22.5,
+   "narration": "الشبكة التي ننظر فيها تنقل رزمًا بين أطراف. المربّعات أطراف: مصادر الرزم ومقاصدها. والدوائر مبدّلات تستقبل الرزمة على حوافّها الداخلة وتعيد بثّها على الخارجة. فالرزمة تقفز من طرف دخل عبر متتالية من المبدّلات إلى طرف خرج."
+  },
+  {
+   "template": "section",
+   "id": "mcs-11-1-routing-p02",
+   "kicker": "الشجرة الثنائية",
+   "kicker_en": "The complete binary tree",
+   "title": "مسار وحيد لكل زوج",
+   "title_en": "One path per pair",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "لكل مدخل ومخرج مسار واحد",
+    "فلا خيار في التوجيه",
+    "والقطر لوغاريتمي في عدد الأطراف"
+   ],
+   "reveal_at": "auto",
+   "duration": 23.12,
+   "narration": "في الشجرة الثنائية الكاملة مسار وحيد بين كل زوج من الرؤوس، فلا توجد إلا طريقة واحدة لتوجيه رزمة من مدخل إلى مخرج. وقطر الشجرة لوغاريتمي في عدد الأطراف، فالتأخير الأقصى صغير جدًّا، وهذا أول ما يغرينا بها."
+  },
+  {
+   "template": "section",
+   "id": "mcs-11-1-routing-p03",
+   "kicker": "مسألة التوجيه",
+   "kicker_en": "The routing problem",
+   "title": "تبديلة تحدّد المقاصد",
+   "title_en": "A permutation sets the destinations",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "التبديلة تقرّر مخرج كل مدخل",
+    "والتوجيه مجموعة مسارات تحقّقها",
+    "فالمسألة ليست مسارًا واحدًا بل عائلة"
+   ],
+   "reveal_at": "auto",
+   "duration": 21.88,
+   "narration": "مسألة التوجيه تبديلة تحدّد لكل مدخل المخرج الذي يقصده. وحلّها مجموعة من المسارات، مسار واحد من كل مدخل إلى مخرجه المحدّد. فالسؤال ليس عن مسار واحد، بل عن عائلة مسارات تتحقّق معًا في الشبكة نفسها."
+  },
+  {
+   "template": "takeaway",
+   "id": "mcs-11-1-routing-p04",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "طرف ومبدّل ومسار",
+   "title_en": "Terminals, switches, paths",
+   "title_px": 92,
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "الأطراف تدخل والمبدّلات توجّه",
+    "والشجرة تعطي مسارًا وحيدًا",
+    "والمسألة تبديلة يلزمها حلّ كامل"
+   ],
+   "reveal_at": "auto",
+   "duration": 17.5,
+   "narration": "الخلاصة: الشبكة أطراف ومبدّلات، والرزمة تعبر من طرف إلى طرف. والشجرة الثنائية توجّه بمسار وحيد فتقصّر التأخير، ومسألة التوجيه تبديلة تحتاج حلًّا لكل المداخل معًا لا مسارًا واحدًا."
+  },
+  {
+   "template": "closing",
+   "id": "mcs-11-1-routing-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مقاييس التوجيه",
+   "title_en": "Routing Measures",
+   "title_px": 78,
+   "byline": "القسم ١١٫٢ · مقاييس التوجيه",
+   "url": "/book/mathematics-for-cs/ch11-communication-networks/sec-routing-measures/",
+   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+   "narration": "في الصفحة التالية مقاييس التوجيه.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch11-communication-networks--sec-routing.md",
+  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

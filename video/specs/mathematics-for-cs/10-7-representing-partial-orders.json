@@ -1,0 +1,118 @@
+{
+ "id": "mathematics-for-cs/10-7-representing-partial-orders",
+ "book": "mathematics-for-cs",
+ "title": "Representing Partial Orders by Set Containment (تمثيل الترتيبات الجزئية بالاحتواء المجموعي)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 10 · Directed Graphs (الفصل العاشر: الرسوم البيانية الموجّهة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "template": "section",
+   "id": "mcs-10-7-representing-partial-orders-p01",
+   "kicker": "كل ترتيب عائلة مجموعات",
+   "kicker_en": "Every order is a family of sets",
+   "title": "الاحتواء يكفي",
+   "title_en": "Containment is enough",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "لكل عنصر مجموعة ما يسبقه",
+    "والترتيب يصير احتواءً",
+    "فالشكل واحد وإن اختلفت الأسماء"
+   ],
+   "reveal_at": "auto",
+   "duration": 21.88,
+   "narration": "كل ترتيب جزئي يمكن تصويره عائلة من المجموعات تربطها علاقة الاحتواء. والفكرة أن تمثّل كل عنصر بالمجموعة التي تضمّ العناصر التي تسبقه في الترتيب، فيصير كون عنصر يسبق آخر موافقًا لكون مجموعته جزءًا من مجموعته."
+  },
+  {
+   "template": "section",
+   "id": "mcs-10-7-representing-partial-orders-p02",
+   "kicker": "مثال القسمة",
+   "kicker_en": "The divisibility example",
+   "title": "كل عدد ومجموعة قواسمه",
+   "title_en": "Each number and its divisors",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "واحد يصير مجموعة فيها واحد",
+    "واثنا عشر مجموعة فيها قواسمه",
+    "وكون ثلاثة يقسم اثني عشر يوافق الاحتواء"
+   ],
+   "reveal_at": "auto",
+   "duration": 23.75,
+   "narration": "خذ الأعداد واحدًا وثلاثة وأربعة وستة وثمانية واثني عشر بعلاقة القسمة. يمثّل كل عدد بمجموعة قواسمه من هذه المجموعة، فيصير واحد المجموعة الأصغر، واثنا عشر الأكبر. وكون ثلاثة يقسم اثني عشر يوافق احتواء مجموعته في مجموعة الاثني عشر."
+  },
+  {
+   "template": "section",
+   "id": "mcs-10-7-representing-partial-orders-p03",
+   "kicker": "معنى التماثل الشكلي",
+   "kicker_en": "What isomorphism means",
+   "title": "الشكل نفسه بأسماء أخرى",
+   "title_en": "The same shape, renamed",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "تقابل يحفظ العلاقة",
+    "ويحفظ ما يُبنى على العلاقة",
+    "فالترتيب والاحتواء شيء واحد"
+   ],
+   "reveal_at": "auto",
+   "duration": 19.38,
+   "narration": "التكافؤ هنا يسمّى تماثلًا شكليًّا: تقابل بين المجموعتين يحفظ العلاقة في الاتجاهين. فما يصحّ في الترتيب يصحّ في الاحتواء بعد إعادة التسمية. ولهذا يصحّ أن ندرس الترتيبات الجزئية بوصفها عائلات مجموعات."
+  },
+  {
+   "template": "takeaway",
+   "id": "mcs-10-7-representing-partial-orders-p04",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "الترتيب والمجموعات",
+   "title_en": "An order is a containment",
+   "title_px": 92,
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "كل عنصر يصير مجموعة سوابقه",
+    "ويصير الترتيب احتواءً",
+    "والتماثل الشكلي يحفظ الشكل"
+   ],
+   "reveal_at": "auto",
+   "duration": 18.75,
+   "narration": "الخلاصة: كل ترتيب جزئي متماثل شكلًا مع الاحتواء على عائلة مجموعات، وتمثيل كل عنصر بسوابقه هو البناء. والتماثل الشكلي تقابل يحفظ العلاقة. فما يقال عن الاحتواء يقال عن كل ترتيب."
+  },
+  {
+   "template": "closing",
+   "id": "mcs-10-7-representing-partial-orders-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الترتيبات الخطية",
+   "title_en": "Linear Orders",
+   "title_px": 78,
+   "byline": "القسم ١٠٫٨ · الترتيبات الخطية",
+   "url": "/book/mathematics-for-cs/ch10-directed-graphs/sec-linear-orders/",
+   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+   "narration": "في الصفحة التالية الترتيبات الخطية.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch10-directed-graphs--sec-representing-partial-orders.md",
+  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

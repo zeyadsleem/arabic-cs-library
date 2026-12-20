@@ -1,0 +1,118 @@
+{
+ "id": "mathematics-for-cs/16-1-infinite-series",
+ "book": "mathematics-for-cs",
+ "title": "Infinite Series (المتسلسلات اللانهائية)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 16 · Generating Functions (الفصل السادس عشر: الدوال المولِّدة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "template": "section",
+   "id": "mcs-16-1-infinite-series-p01",
+   "kicker": "المتتالية دالة",
+   "kicker_en": "The sequence becomes a function",
+   "title": "المعاملات",
+   "title_en": "The coefficients",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "المتتالية تصير معاملات متسلسلة",
+    "والمعامل يُقرأ بالترميز",
+    "فنعمل على الدالة لا على القائمة"
+   ],
+   "reveal_at": "auto",
+   "duration": 18.75,
+   "narration": "الدالة المولِّدة لمتتالية هي المتسلسلة التي معاملاتها عناصر تلك المتتالية. ولكل متتالية دالة، ولكل معامل في الدالة عنصر. وبهذا التحويل نستطيع أن نعمل على المتتالية بقواعد الجبر لا بقوائم الأعداد."
+  },
+  {
+   "template": "section",
+   "id": "mcs-16-1-infinite-series-p02",
+   "kicker": "المتسلسلة الهندسية",
+   "kicker_en": "The geometric series",
+   "title": "اطرح من نفسها",
+   "title_en": "Subtract it from itself",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الدالة تساوي واحدًا زائد x زائد مربعه",
+    "وطرح x مضروبة فيها يترك واحدًا",
+    "فالصيغة المغلقة واحد على واحد ناقص x"
+   ],
+   "reveal_at": "auto",
+   "duration": 26.25,
+   "narration": "لنأخذ متتالية الآحاد. دالتها واحد زائد x زائد x مربعًا وهكذا. اضرب الدالة في x واطرحها من نفسها، فيبقى الحدّ الأول وحده، فتحصل على واحد. وبحلّ المعادلة تصير الدالة واحدًا على واحد ناقص x. والحيلة نفسها تعطي صيغة المتتالية واحد واثنان وثلاثة."
+  },
+  {
+   "template": "section",
+   "id": "mcs-16-1-infinite-series-p03",
+   "kicker": "لا تبالِ بالتقارب",
+   "kicker_en": "Never mind convergence",
+   "title": "كائنات صورية",
+   "title_en": "Formal objects",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الصيغة تصحّ عدديًّا لـx صغيرة",
+    "ونحن نقرأها متطابقة جبرية",
+    "فلا حاجة للتقارب"
+   ],
+   "reveal_at": "auto",
+   "duration": 23.75,
+   "narration": "الصيغتان تصحّان عدديًّا فقط حين يكون x أصغر من واحد، لكننا في هذا السياق ننظر إلى المتسلسلات كائنات جبرية صورية، فالمعادلات متطابقات رمزية تصحّ لأسباب جبرية. بل ثمّة دوالّ مولِّدة لا تتقارب في أي نقطة وتُستعمل استعمالًا نافعًا."
+  },
+  {
+   "template": "takeaway",
+   "id": "mcs-16-1-infinite-series-p04",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "متسلسلة إلى صيغة",
+   "title_en": "From series to closed form",
+   "title_px": 92,
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "المتتالية تصير معاملات",
+    "والطرح من النفس يعطي صيغة مغلقة",
+    "والتقارب ليس شرطًا"
+   ],
+   "reveal_at": "auto",
+   "duration": 18.12,
+   "narration": "الخلاصة: الدالة المولِّدة تكتب المتتالية معاملات، فتصير المتتالية كائنًا جبريًّا. والطرح من النفس يعطي الصيغ المغلقة للمتسلسلة الهندسية وأخواتها. والتقارب ليس شرطًا، لأننا نعمل على الصيغ لا على الأعداد."
+  },
+  {
+   "template": "closing",
+   "id": "mcs-16-1-infinite-series-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "العدّ بالدوال المولِّدة",
+   "title_en": "Counting with Generating Functions",
+   "title_px": 78,
+   "byline": "القسم ١٦٫٢ · العدّ بالدوال المولِّدة",
+   "url": "/book/mathematics-for-cs/ch16-generating-functions/sec-counting-with-generating-functions/",
+   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+   "narration": "في الصفحة التالية العدّ بالدوال المولِّدة.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch16-generating-functions--sec-infinite-series.md",
+  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

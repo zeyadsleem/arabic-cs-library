@@ -1,0 +1,118 @@
+{
+ "id": "mathematics-for-cs/18-6-simpsons-paradox",
+ "book": "mathematics-for-cs",
+ "title": "Simpson’s Paradox (مفارقة سيمبسون)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 18 · Conditional Probability (الفصل الثامن عشر: الاحتمال الشرطي)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "template": "section",
+   "id": "mcs-18-6-simpsons-paradox-p01",
+   "kicker": "أرقام تبدو قاطعة",
+   "kicker_en": "Numbers that look decisive",
+   "title": "أربعة وأربعون وثلاثة وخمسون",
+   "title_en": "Forty-four and thirty-five",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "قُبل أربعة وأربعون بالمئة من الرجال",
+    "وخمسة وثلاثون من النساء",
+    "فيبدو التمييز واضحًا"
+   ],
+   "reveal_at": "auto",
+   "duration": 25.62,
+   "narration": "في عام ثلاثة وسبعين جرى تحقيق في جامعة بشأن التمييز: قُبل أربعة وأربعون بالمئة من المتقدمين الذكور، وخمسة وثلاثون بالمئة من المتقدمات. فيبدو الدليل قاطعًا. لكن تحليل الأقسام قلب الصورة: أكثر الأقسام لم تُظهر تحيّزًا، والقليل الذي أظهره كان لصالح النساء."
+  },
+  {
+   "template": "section",
+   "id": "mcs-18-6-simpsons-paradox-p02",
+   "kicker": "لماذا",
+   "kicker_en": "Why",
+   "title": "التوزيع لا النسبة",
+   "title_en": "Distribution, not rate",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "النساء تقدّمن إلى أقسام أكثر تنافسًا",
+    "فنسبتهن الكلية أدنى",
+    "داخل كل قسم هنّ أعلى"
+   ],
+   "reveal_at": "auto",
+   "duration": 22.5,
+   "narration": "الأعداد ليست متناقضة. النساء تقدّمن بأعداد كبيرة إلى أقسام تنافسية تقبل نسبة صغيرة، والرجال إلى أقسام تقبل نسبة كبيرة. فالنسبة الكلية تتأثر بمزيج المتقدمين لا بمعدّل القبول وحده. وداخل كل قسم كانت نسبة قبول النساء أعلى."
+  },
+  {
+   "template": "section",
+   "id": "mcs-18-6-simpsons-paradox-p03",
+   "kicker": "التعريف",
+   "kicker_en": "The definition",
+   "title": "الانقلاب عند التجميع",
+   "title_en": "The reversal on pooling",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "كل مجموعة تُظهر اتجاهًا",
+    "والمجموع يعكس الاتجاه",
+    "وهذا ممكن رياضيًّا"
+   ],
+   "reveal_at": "auto",
+   "duration": 20.62,
+   "narration": "مفارقة سيمبسون تحدث حين تُظهر مجموعات صغيرة اتجاهًا واحدًا، ثم ينقلب الاتجاه عند تجميعها. وهي ممكنة رياضيًّا لأن النسبة الكلية مزيج مرجّح بنسب أحجام المجموعات. فمن قارن المجاميع ظنّ عكس ما تقوله المجموعات."
+  },
+  {
+   "template": "takeaway",
+   "id": "mcs-18-6-simpsons-paradox-p04",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "لا تجمع قبل أن تنظر",
+   "title_en": "Look before you pool",
+   "title_px": 92,
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "المجموع قد يعكس اتجاه المجموعات",
+    "والسبب أوزان الأحجام",
+    "فالتجزئة قبل الحكم"
+   ],
+   "reveal_at": "auto",
+   "duration": 19.38,
+   "narration": "الخلاصة: مفارقة سيمبسون انقلاب اتجاه عند تجميع بيانات مجموعات، وهي ممكنة لأن النسبة الكلية مزيج مرجّح بالأحجام. والدرس ألّا يُحكم من المجموع قبل فحص المجموعات. وهي شائعة في القبول والأجور والطبّ."
+  },
+  {
+   "template": "closing",
+   "id": "mcs-18-6-simpsons-paradox-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الاستقلال",
+   "title_en": "Independence",
+   "title_px": 78,
+   "byline": "القسم ١٨٫٧ · الاستقلال",
+   "url": "/book/mathematics-for-cs/ch18-conditional-probability/sec-independence/",
+   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+   "narration": "في الصفحة التالية الاستقلال.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch18-conditional-probability--sec-simpsons-paradox.md",
+  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

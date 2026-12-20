@@ -1,0 +1,118 @@
+{
+ "id": "mathematics-for-cs/17-5-set-theory-and-probability",
+ "book": "mathematics-for-cs",
+ "title": "Set Theory and Probability (نظرية المجموعات والاحتمال)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 17 · Events and Probability Spaces (الفصل السابع عشر: الحوادث وفضاءات الاحتمال)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "template": "section",
+   "id": "mcs-17-5-set-theory-and-probability-p01",
+   "kicker": "فضاء عيّنة ودالة",
+   "kicker_en": "A sample space and a function",
+   "title": "تعريف عام",
+   "title_en": "The general definition",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "فضاء العيّنة مجموعة غير خالية",
+    "والنتيجة عنصر فيه",
+    "والحادثة مجموعة جزئية"
+   ],
+   "reveal_at": "auto",
+   "duration": 19.38,
+   "narration": "نعمّم ما فعلناه. فضاء العيّنة مجموعة غير خالية قابلة للعدّ، وعنصره يسمّى مخرَجًا، وكل مجموعة جزئية منه تسمّى حادثة. والقابلية للعدّ تكفي لتعريف الاحتمال بمجاميع لا بتكاملات، وتتجنّب مشكلات نظرية المجموعات."
+  },
+  {
+   "template": "section",
+   "id": "mcs-17-5-set-theory-and-probability-p02",
+   "kicker": "الدالة الاحتمالية",
+   "kicker_en": "The probability function",
+   "title": "غير سالبة ومجموعها واحد",
+   "title_en": "Non-negative, total one",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "دالة من الفضاء إلى الأعداد الحقيقية",
+    "كل قيمة غير سالبة",
+    "ومجموع القيم واحد"
+   ],
+   "reveal_at": "auto",
+   "duration": 22.5,
+   "narration": "الدالة الاحتمالية دالة كلية على فضاء العيّنة، كل قيمها غير سالبة، ومجموعها على كل النتائج واحد. وفضاء العيّنة مع دالة احتمالية فضاء احتمالي. واحتمال حادثة هو مجموع احتمالات نتائجها، فالتعريف كله قائمان: غير سالب ومجموع واحد."
+  },
+  {
+   "template": "section",
+   "id": "mcs-17-5-set-theory-and-probability-p03",
+   "kicker": "قواعد من المجموعات",
+   "kicker_en": "Rules from sets",
+   "title": "الاتحاد والتقاطع والمتمّم",
+   "title_en": "Union, intersection, complement",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "احتمال الاتحاد مجموع الاحتمالات إن انفصلت",
+    "والتقاطع يطرح",
+    "والمتمّم واحد ناقص"
+   ],
+   "reveal_at": "auto",
+   "duration": 19.38,
+   "narration": "قواعد الاحتمال تُستخرج من نظريّة المجموعات. فاحتمال اتحاد حوادث منفصلة مجموع احتمالاتها، وهو ما يسمح بتحليل حادثة معقّدة إلى حالات أبسط. وللتقاطع والمتمّم قواعد تقابلها في المجموعات، فتصير الحدوس حسابًا مكتوبًا."
+  },
+  {
+   "template": "takeaway",
+   "id": "mcs-17-5-set-theory-and-probability-p04",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "الاحتمال مجموعات",
+   "title_en": "Probability is sets",
+   "title_px": 92,
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "فضاء عيّنة وحوادث ومجموع واحد",
+    "والقواعد تتبع نظريّة المجموعات",
+    "فلا حاجة للحدس"
+   ],
+   "reveal_at": "auto",
+   "duration": 19.38,
+   "narration": "الخلاصة: فضاء الاحتمال فضاء عيّنة مع دالة احتمالية غير سالبة مجموعها واحد، والحادثة مجموعة جزئية واحتمالها مجموع نتائجها. وقواعد الاحتمال كلها صور لقواعد المجموعات. وبهذا التعريف يصير الاحتمال حسابًا لا حدسًا."
+  },
+  {
+   "template": "closing",
+   "id": "mcs-17-5-set-theory-and-probability-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المراجع",
+   "title_en": "References",
+   "title_px": 78,
+   "byline": "القسم ١٧٫٦ · المراجع",
+   "url": "/book/mathematics-for-cs/ch17-events-probability/sec-references/",
+   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+   "narration": "في الصفحة التالية المراجع.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch17-events-probability--sec-set-theory-and-probability.md",
+  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

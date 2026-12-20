@@ -1,0 +1,118 @@
+{
+ "id": "mathematics-for-cs/16-2-counting-with-generating-functions",
+ "book": "mathematics-for-cs",
+ "title": "Counting with Generating Functions (العدّ بالدوال المولِّدة)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 16 · Generating Functions (الفصل السادس عشر: الدوال المولِّدة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "template": "section",
+   "id": "mcs-16-2-counting-with-generating-functions-p01",
+   "kicker": "نوعان من الكعك",
+   "kicker_en": "Two kinds of cake",
+   "title": "العدد صار معاملًا",
+   "title_en": "The count becomes a coefficient",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "اختيار n كعكة من نوعين",
+    "له n زائد واحد طريقة",
+    "ودالته واحد على مربع واحد ناقص x"
+   ],
+   "reveal_at": "auto",
+   "duration": 24.38,
+   "narration": "لدينا نوعان من الكعك، فعدد طرائق اختيار n كعكة هو n زائد واحد، لأن كل اختيار يحدّده عدد كعكات النوع الثاني. ونعرّف دالة مولِّدة معاملها لهذا العدد، فتكون واحدًا على مربع واحد ناقص x. فمسألة العدّ صارت دالة معروفة."
+  },
+  {
+   "template": "section",
+   "id": "mcs-16-2-counting-with-generating-functions-p02",
+   "kicker": "القيود في الدالة",
+   "kicker_en": "Constraints live in the function",
+   "title": "سلال من ست",
+   "title_en": "Baskets of six",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "التفاح يأتي في سلال من ست",
+    "فالمعاملات صفر إلا عند المضاعفات",
+    "والدالة تصير واحدًا على واحد ناقص القوة السادسة"
+   ],
+   "reveal_at": "auto",
+   "duration": 25.0,
+   "narration": "إذا كان التفاح يأتي في سلال من ست، فلا سبيل إلى اختيار خمس تفاحات، والمعاملات صفر إلا عند مضاعفات الست. وتصير الدالة واحدًا على واحد ناقص القوة السادسة. فالقيود على العدّ تُكتب في صورة الدالة نفسها، وهذا ما يجعلها أداة."
+  },
+  {
+   "template": "section",
+   "id": "mcs-16-2-counting-with-generating-functions-p03",
+   "kicker": "جداء يعني خلطًا",
+   "kicker_en": "A product means mixing",
+   "title": "قطر الجدول",
+   "title_en": "The diagonal of the table",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "مزج تفاح وموز يعني جمع كل تقسيم",
+    "والمعامل يجمع حاصل كل زوج",
+    "فالجداء يعدّ الخلائط"
+   ],
+   "reveal_at": "auto",
+   "duration": 30.0,
+   "narration": "كم طريقة لاختيار مزيج من n تفاحة وموزة؟ لكل عدد k من التفاح عدد من الطرق، ولكل باقٍ من الموز عدد آخر، والعدد الكلي مجموع حواصل الضرب على كل k. وهذا المجموع هو بالضبط معامل x أس n في جداء الدالتين. فالجداء في الجبر هو الخلط في العدّ."
+  },
+  {
+   "template": "takeaway",
+   "id": "mcs-16-2-counting-with-generating-functions-p04",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "اضرب لتخلط",
+   "title_en": "Multiply to mix",
+   "title_px": 92,
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "القيد يصير في صورة الدالة",
+    "والجداء يعدّ الخلائط",
+    "والمعامل مجموع حواصل الضرب"
+   ],
+   "reveal_at": "auto",
+   "duration": 21.25,
+   "narration": "الخلاصة: دالة مولِّدة لكل نوع من الأشياء، والقيود على عدده تُكتب في صورتها. وجداء دالتين يعدّ خلائط النوعين، لأن معامل x أس n فيه مجموع كل تقسيم بينهما. فالعدّ صار ضربًا، والضرب صار عدًّا."
+  },
+  {
+   "template": "closing",
+   "id": "mcs-16-2-counting-with-generating-functions-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الكسور الجزئية",
+   "title_en": "Partial Fractions",
+   "title_px": 78,
+   "byline": "القسم ١٦٫٣ · الكسور الجزئية",
+   "url": "/book/mathematics-for-cs/ch16-generating-functions/sec-partial-fractions/",
+   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+   "narration": "في الصفحة التالية الكسور الجزئية.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch16-generating-functions--sec-counting-with-generating-functions.md",
+  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

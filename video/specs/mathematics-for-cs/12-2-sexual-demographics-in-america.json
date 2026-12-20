@@ -1,0 +1,118 @@
+{
+ "id": "mathematics-for-cs/12-2-sexual-demographics-in-america",
+ "book": "mathematics-for-cs",
+ "title": "Sexual Demographics in America (الديموغرافيا الجنسية في أمريكا)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 12 · Simple Graphs (الفصل الثاني عشر: الرسوم البيانية البسيطة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "template": "section",
+   "id": "mcs-12-2-sexual-demographics-in-america-p01",
+   "kicker": "رسم بياني هائل",
+   "kicker_en": "A graph too big to draw",
+   "title": "نصف السكان رؤوس",
+   "title_en": "Half a population as vertices",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الرؤوس كل الناس في أمريكا",
+    "والحوافّ بين الذكور والإناث",
+    "ولا نعرف الحوافّ ولا نحتاج"
+   ],
+   "reveal_at": "auto",
+   "duration": 20.62,
+   "narration": "لنصغ مسألة الشركاء بلغة الرسوم البيانية: الرؤوس كل الناس في أمريكا، والحافة بين ذكر وأنثى إذا كانا شريكين. هذا رسم هائل لا نعرف حوافه، لكن اتّضح أننا لا نحتاج إلى معرفتها لنقارن متوسطين."
+  },
+  {
+   "template": "section",
+   "id": "mcs-12-2-sexual-demographics-in-america-p02",
+   "kicker": "مجموعان متساويان",
+   "kicker_en": "Two equal sums",
+   "title": "كل حافة طرف واحد هنا",
+   "title_en": "One endpoint on each side",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "مجموع درجات الذكور يساوي عدد الحواف",
+    "ومجموع درجات الإناث العدد نفسه",
+    "فالمجموعان متساويان"
+   ],
+   "reveal_at": "auto",
+   "duration": 20.62,
+   "narration": "كل حافة لها طرف واحد بالضبط في جانب الذكور وطرف في جانب الإناث. إذن مجموع درجات الذكور يساوي عدد الحواف، ومجموع درجات الإناث يساوي العدد نفسه، فالمجموعان متساويان. وهذا هو مفتاح المسألة كلها."
+  },
+  {
+   "template": "section",
+   "id": "mcs-12-2-sexual-demographics-in-america-p03",
+   "kicker": "النتيجة المقلوبة",
+   "kicker_en": "The surprising ratio",
+   "title": "ثلاثة فاصل خمسة بالمئة",
+   "title_en": "Three and a half percent",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "نسبة الإناث إلى الذكور تحدّد الفرق",
+    "فمتوسط الرجال أعلى بالنسبة نفسها",
+    "والاستقصاءات أخطأت لا الناس"
+   ],
+   "reveal_at": "auto",
+   "duration": 30.62,
+   "narration": "بقسمة الطرفين على حجمَي المجموعتين يظهر أن متوسط عدد الشريكات لكل رجل يساوي متوسط عدد الشركاء لكل امرأة مضروبًا في نسبة الإناث إلى الذكور. ونسبة الإناث تزيد قليلًا، نحو ثلاثة فاصل خمسة بالمئة، فمتوسط الرجال أعلى بالنسبة نفسها. والاستقصاءات التي وجدت فرقًا كبيرًا أخطأت في الحساب لا في الواقع."
+  },
+  {
+   "template": "takeaway",
+   "id": "mcs-12-2-sexual-demographics-in-america-p04",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "لمّة المصافحة",
+   "title_en": "The handshaking lemma",
+   "title_px": 92,
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "كل حافة لها طرفان",
+    "فمجموع الدرجات ضعف عدد الحواف",
+    "والنسبة بين الجنسين تحكم المتوسطين"
+   ],
+   "reveal_at": "auto",
+   "duration": 19.38,
+   "narration": "الخلاصة: مجموع درجات الرؤوس يساوي ضعف عدد الحواف، وهي لمّة المصافحة. ومنها يتبع أن فرق المتوسطين بين مجموعتين تحدّده نسبة حجميهما لا سلوك أفرادهما. والنتيجة نفسها تفسّر استقصاءات الأقليات في الجامعات."
+  },
+  {
+   "template": "closing",
+   "id": "mcs-12-2-sexual-demographics-in-america-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "بعض الرسوم البيانية الشائعة",
+   "title_en": "Some Common Graphs",
+   "title_px": 78,
+   "byline": "القسم ١٢٫٣ · بعض الرسوم البيانية الشائعة",
+   "url": "/book/mathematics-for-cs/ch12-simple-graphs/sec-some-common-graphs/",
+   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+   "narration": "في الصفحة التالية بعض الرسوم البيانية الشائعة.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch12-simple-graphs--sec-sexual-demographics-in-america.md",
+  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

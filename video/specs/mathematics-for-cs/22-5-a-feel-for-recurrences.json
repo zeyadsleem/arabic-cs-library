@@ -1,0 +1,118 @@
+{
+ "id": "mathematics-for-cs/22-5-a-feel-for-recurrences",
+ "book": "mathematics-for-cs",
+ "title": "A Feel for Recurrences (إحساس بالتعاودات)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 22 · Recurrences (الفصل الثاني والعشرون: التعاودات)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "template": "section",
+   "id": "mcs-22-5-a-feel-for-recurrences-p01",
+   "kicker": "أربعة أمثلة",
+   "kicker_en": "Four examples",
+   "title": "تعاودات وحلولها",
+   "title_en": "Recurrences and their solutions",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "هانوي أسّي",
+    "والدمج n في لوغاريتم n",
+    "وفيبناتشي أسّي بنسبة ذهبية"
+   ],
+   "reveal_at": "auto",
+   "duration": 23.75,
+   "narration": "بعد كل هذه الحلول نتراجع خطوة لنرى القواعد العملية. جدول التعاودات التي حللناها: هانوي حلّها أسّي، والترتيب بالدمج حلّها n في لوغاريتم n، وتنويع هانوي أسّي أيضًا، وفيبوناتشي أسّي بنسبة ذهبية. فالتعاود نفسه لا يقول الحلّ، بل شكله."
+  },
+  {
+   "template": "section",
+   "id": "mcs-22-5-a-feel-for-recurrences-p02",
+   "kicker": "القوّة والضعف",
+   "kicker_en": "Strength and weakness",
+   "title": "أيّهما أهمّ",
+   "title_en": "Which matters more",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "هانوي يقسم إلى مسألتين كبيرتين",
+    "والدمج إلى مسألتين صغيرتين",
+    "فالدمج أسرع بفارق هائل"
+   ],
+   "reveal_at": "auto",
+   "duration": 26.88,
+   "narration": "لكل تعاود قوّة وضعف. في هانوي نكسر المسألة إلى مسألتين حجم كل منهما n ناقص واحد، وهو كبير، لكن الخطوة الإضافية صغيرة. وفي الدمج نكسر إلى مسألتين حجم كل منهما نصف، وهو صغير، لكن الخطوة الإضافية كبيرة. ومع ذلك الدمج أسرع بفارق هائل."
+  },
+  {
+   "template": "section",
+   "id": "mcs-22-5-a-feel-for-recurrences-p03",
+   "kicker": "الدرس",
+   "kicker_en": "The lesson",
+   "title": "صغّر المسألة",
+   "title_en": "Shrink the subproblem",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "تصغير المسائل الفرعية أهمّ",
+    "من تقليل الخطوة الإضافية",
+    "فالنموّ الأسّي يأتي من الحجم"
+   ],
+   "reveal_at": "auto",
+   "duration": 25.0,
+   "narration": "الدرس أن تصغير المسائل الفرعية أهمّ كثيرًا من تقليل الخطوات الإضافية. فتنويع هانوي زاد الخطوة من واحد إلى n ولم يتضاعف الحلّ إلا قليلًا، لأن المسائل الفرعية بقيت كبيرة. وأما الدمج فصغّرها إلى النصف فصار لوغاريتميًّا. فالحجم هو الذي يحكم."
+  },
+  {
+   "template": "takeaway",
+   "id": "mcs-22-5-a-feel-for-recurrences-p04",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "الشكل يحكم",
+   "title_en": "The shape decides",
+   "title_px": 92,
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "المسألة الفرعية الصغيرة أهمّ",
+    "والخطوة الإضافية أقلّ أثرًا",
+    "فانظر إلى الحجم أولًا"
+   ],
+   "reveal_at": "auto",
+   "duration": 21.25,
+   "narration": "الخلاصة: سرعة الخوارزمية التعاودية يحكمها حجم المسائل الفرعية أكثر من ثمن الخطوة الإضافية. فمن صغّر المسألة إلى النصف نال نموًّا لوغاريتميًّا، ومن أبقاها كبيرة نال نموًّا أسّيًّا. وهذا هو الإحساس الذي يُكتسب من التعاودات."
+  },
+  {
+   "template": "closing",
+   "id": "mcs-22-5-a-feel-for-recurrences-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "رياضيات لعلوم الحاسوب",
+   "title_en": "Mathematics for Computer Science",
+   "title_px": 78,
+   "byline": "الكتاب",
+   "url": "/book/mathematics-for-cs/",
+   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+   "narration": "بهذا يُختم الكتاب، وقد مررت من البرهان إلى الاحتمال والتعاود.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch22-recurrences--sec-a-feel-for-recurrences.md",
+  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

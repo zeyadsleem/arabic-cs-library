@@ -1,0 +1,118 @@
+{
+ "id": "mathematics-for-cs/17-1-lets-make-a-deal",
+ "book": "mathematics-for-cs",
+ "title": "Let’s Make a Deal (لنعقد صفقة)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 17 · Events and Probability Spaces (الفصل السابع عشر: الحوادث وفضاءات الاحتمال)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "template": "section",
+   "id": "mcs-17-1-lets-make-a-deal-p01",
+   "kicker": "الأبواب الثلاثة",
+   "kicker_en": "The three doors",
+   "title": "سيارة وعنزان",
+   "title_en": "A car and two goats",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "ثلاثة أبواب وسيارة خلف واحد",
+    "تختار بابًا فيفتح المقدّم بابًا بعنز",
+    "ثم يعرض عليك التغيير"
+   ],
+   "reveal_at": "auto",
+   "duration": 23.75,
+   "narration": "في برنامج مسابقات تختار بابًا من ثلاثة، خلف أحدها سيارة وخلف الآخرين عنزان. تختار بابًا، فيفتح المقدّم بابًا آخر فيه عنز، لأنه يعرف ما خلف الأبواب، ثم يسألك: هل تغيّر اختيارك؟ والسؤال ما إذا كان التغيير في مصلحتك."
+  },
+  {
+   "template": "section",
+   "id": "mcs-17-1-lets-make-a-deal-p02",
+   "kicker": "جدل كبير",
+   "kicker_en": "A famous argument",
+   "title": "آلاف الساعات",
+   "title_en": "Thousands of hours",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "كاتبة العمود أجابت بالتغيير",
+    "وكثير من الرياضيين قالوا إنها مخطئة",
+    "والصواب معها"
+   ],
+   "reveal_at": "auto",
+   "duration": 25.0,
+   "narration": "أجابت مارلين فوس سافانت بأن على المتسابق أن يغيّر، لأن احتمال أن تكون السيارة خلف أحد البابين الآخرين ضعف احتمال أن تكون خلف الباب المختار. فتلقّت سيلًا من الرسائل تقول إنها مخطئة، وصارت المسألة مثار جدل آلاف الساعات. والصواب معها."
+  },
+  {
+   "template": "section",
+   "id": "mcs-17-1-lets-make-a-deal-p03",
+   "kicker": "الافتراضات",
+   "kicker_en": "The assumptions",
+   "title": "النموذج قبل الجواب",
+   "title_en": "The model before the answer",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "السيارة موزّعة بالتساوي",
+    "والمقدّم يفتح بابًا بعنز دائمًا",
+    "وإذا خُيّر اختار بالتساوي"
+   ],
+   "reveal_at": "auto",
+   "duration": 23.75,
+   "narration": "السؤال الغامض لا جواب له قبل تحديد الافتراضات: أن تكون السيارة بالتساوي خلف الأبواب، وأن يختار اللاعب بالتساوي، وأن يفتح المقدّم بابًا بعنز دائمًا، وأن يختار بالتساوي إذا كان له خياران. بتغيير هذه الافتراضات يتغيّر الجواب، فالنموذج أولًا."
+  },
+  {
+   "template": "takeaway",
+   "id": "mcs-17-1-lets-make-a-deal-p04",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "ثلاثة أبواب",
+   "title_en": "Three doors",
+   "title_px": 92,
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "التغيير يفوز بضعف الاحتمال",
+    "والحدس يخدع هنا",
+    "والافتراضات تحدّد الجواب"
+   ],
+   "reveal_at": "auto",
+   "duration": 18.75,
+   "narration": "الخلاصة: في مسألة الأبواب الثلاثة، التغيير يفوز باحتمال الثلثين والبقاء بالثلث، لأن المقدّم يكشف عنزًا وهو يعرف. والحدس العادي يخدع في هذه المسألة، والحلّ الصحيح يبدأ بتثبيت الافتراضات قبل الحساب."
+  },
+  {
+   "template": "closing",
+   "id": "mcs-17-1-lets-make-a-deal-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "طريقة الخطوات الأربع",
+   "title_en": "The Four Step Method",
+   "title_px": 78,
+   "byline": "القسم ١٧٫٢ · طريقة الخطوات الأربع",
+   "url": "/book/mathematics-for-cs/ch17-events-probability/sec-the-four-step-method/",
+   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+   "narration": "في الصفحة التالية طريقة الخطوات الأربع.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch17-events-probability--sec-lets-make-a-deal.md",
+  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

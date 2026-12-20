@@ -1,0 +1,118 @@
+{
+ "id": "mathematics-for-cs/12-1-vertex-adjacency-and-degrees",
+ "book": "mathematics-for-cs",
+ "title": "Vertex Adjacency and Degrees (تجاور الرؤوس ودرجاتها)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 12 · Simple Graphs (الفصل الثاني عشر: الرسوم البيانية البسيطة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "template": "section",
+   "id": "mcs-12-1-vertex-adjacency-and-degrees-p01",
+   "kicker": "حافة بلا اتجاه",
+   "kicker_en": "An edge with no direction",
+   "title": "الرسم البياني البسيط",
+   "title_en": "The simple graph",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الحافة تصل رأسين ولا تشير",
+    "ولا حلقات ذاتية ولا حافتان بين رأسين",
+    "والرأس يسمّى عقدة أيضًا"
+   ],
+   "reveal_at": "auto",
+   "duration": 22.5,
+   "narration": "الرسم البياني البسيط كالموجّه إلا أن حوافه غير موجّهة: الحافة تصل رأسين من غير أن تشير إلى اتجاه بينهما. ولا يسمح فيه بحلقة ذاتية، ولا بأكثر من حافة واحدة بين الرأسين نفسيهما. والرأس يسمّى عقدة أيضًا."
+  },
+  {
+   "template": "section",
+   "id": "mcs-12-1-vertex-adjacency-and-degrees-p02",
+   "kicker": "التجاور والدرجة",
+   "kicker_en": "Adjacency and degree",
+   "title": "كم جارًا للرأس",
+   "title_en": "How many neighbours",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "رأسان متجاوران إن كانا طرفي حافة",
+    "ودرجة الرأس عدد الحواف الملامسة له",
+    "وقد تكون الدرجة صفرًا"
+   ],
+   "reveal_at": "auto",
+   "duration": 23.75,
+   "narration": "رأسان متجاوران إذا كانا طرفي الحافة نفسها، والحافة ملامسة لكل من طرفيها. ودرجة الرأس عدد الحواف الملامسة له، أي عدد جيرانه. وقد تكون درجة رأس صفرًا فلا يكون له جار، ويمكن أن يكون للرسم حوافّ أصلًا بلا حواف."
+  },
+  {
+   "template": "section",
+   "id": "mcs-12-1-vertex-adjacency-and-degrees-p03",
+   "kicker": "مثال تسعة رؤوس",
+   "kicker_en": "Nine vertices",
+   "title": "اقرأ الدرجات من الرسم",
+   "title_en": "Read the degrees off the picture",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "للرأس المعزول درجة واحد",
+    "وللرأس الوسط درجة ثلاثة",
+    "والمجموع يتبع عدد الحواف"
+   ],
+   "reveal_at": "auto",
+   "duration": 23.12,
+   "narration": "في مثال الرسم ذي الرؤوس التسعة والحوافّ الثماني: رأس درجته واحد، وآخر درجته اثنان، ورأس في الوسط درجته ثلاثة. وقراءة الدرجات من الصورة أسرع من أي حساب، ثم يتحقّق المجموع بلمّة المصافحة التي تأتي في القسم التالي."
+  },
+  {
+   "template": "takeaway",
+   "id": "mcs-12-1-vertex-adjacency-and-degrees-p04",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "حافة غير موجّهة",
+   "title_en": "Undirected edges",
+   "title_px": 92,
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "الحافة تصل ولا تشير",
+    "والدرجة عدد الجيران",
+    "ولا حلقات ولا حافتان بين رأسين"
+   ],
+   "reveal_at": "auto",
+   "duration": 19.38,
+   "narration": "الخلاصة: الرسم البياني البسيط حوافه غير موجّهة، ولا حلقات ذاتية فيه ولا حافتان بين الرأسين نفسيهما. ودرجة الرأس عدد جيرانه. وكل ما يأتي في هذا الفصل مبني على هذين التعريفين البسيطين."
+  },
+  {
+   "template": "closing",
+   "id": "mcs-12-1-vertex-adjacency-and-degrees-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الديموغرافيا الجنسية في أمريكا",
+   "title_en": "Sexual Demographics in America",
+   "title_px": 78,
+   "byline": "القسم ١٢٫٢ · الديموغرافيا الجنسية في أمريكا",
+   "url": "/book/mathematics-for-cs/ch12-simple-graphs/sec-sexual-demographics-in-america/",
+   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+   "narration": "في الصفحة التالية الديموغرافيا الجنسية في أمريكا.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch12-simple-graphs--sec-vertex-adjacency-and-degrees.md",
+  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

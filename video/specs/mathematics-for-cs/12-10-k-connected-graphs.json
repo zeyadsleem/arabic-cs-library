@@ -1,0 +1,118 @@
+{
+ "id": "mathematics-for-cs/12-10-k-connected-graphs",
+ "book": "mathematics-for-cs",
+ "title": "k-connected Graphs (الرسوم البيانية ذات الاتصال k)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 12 · Simple Graphs (الفصل الثاني عشر: الرسوم البيانية البسيطة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "template": "section",
+   "id": "mcs-12-10-k-connected-graphs-p01",
+   "kicker": "اتصال يصمد",
+   "kicker_en": "Connectivity that survives",
+   "title": "كم وصلة تتحمّل",
+   "title_en": "How many links can fail",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الاتصال لا يكفي في الشبكات الحقيقية",
+    "فنريد اتصالًا يصمد أمام تعطّل",
+    "والمقياس عدد الحوافّ اللازمة للفصل"
+   ],
+   "reveal_at": "auto",
+   "duration": 23.75,
+   "narration": "في كابلات الشبكة وأنابيب النفط لا يكفي أن يكون الرسم متصلًا، بل نريد اتصالًا يصمد أمام تعطّل مكوّن. ومقياس ذلك عدد الحوافّ التي يجب أن تتعطّل قبل أن ينفصل رأسان. فرأسان متصلان بـk إذا لزم k تعطّلًا لفصلهما."
+  },
+  {
+   "template": "section",
+   "id": "mcs-12-10-k-connected-graphs-p02",
+   "kicker": "حافة القطع",
+   "kicker_en": "The cut edge",
+   "title": "الحافة التي تفصل",
+   "title_en": "The edge that disconnects",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "حافة القطع تفصل طرفيها عند حذفها",
+    "والاتصال باثنين يعني لا حافة قطع",
+    "وحافة القطع ليست على دورة"
+   ],
+   "reveal_at": "auto",
+   "duration": 23.75,
+   "narration": "إذا كان رأسان متصلين، لكنهما انفصلا عند حذف حافة واحدة، فتلك الحافة حافة قطع. فرسم متصل بـاثنين هو رسم متصل بلا حوافّ قطع. ولمّة قصيرة تربط الأمر بالدورات: الحافة حافة قطع إذا وفقط إذا لم تكن على دورة."
+  },
+  {
+   "template": "section",
+   "id": "mcs-12-10-k-connected-graphs-p03",
+   "kicker": "مبرهنة منغر",
+   "kicker_en": "Menger's theorem",
+   "title": "مسارات منفصلة الحواف",
+   "title_en": "Edge-disjoint paths",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "k مسارات منفصلة تكفي للاتصال بـk",
+    "ومبرهنة منغر تقول إنها لازمة أيضًا",
+    "فالعدد يقرأ من المسارات"
+   ],
+   "reveal_at": "auto",
+   "duration": 28.75,
+   "narration": "إذا وُجد بين رأسين k مسارات لا تشترك في حافة، فلا بدّ أن يكونا متصلين بـk، لأن الفصل يقتضي قطع حافة من كل مسار. ومبرهنة منغر تقول إن العكس صحيح: الاتصال بـk يعني وجود k مسارات منفصلة الحواف. فالمقياس يُقرأ من المسارات لا من الحذف وحده."
+  },
+  {
+   "template": "takeaway",
+   "id": "mcs-12-10-k-connected-graphs-p04",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "كم وصلة تتحمّل",
+   "title_en": "How many links",
+   "title_px": 92,
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "الاتصال بـk يقاس بعدد الحوافّ المفصولة",
+    "وحافة القطع تكسر الاتصال باثنين",
+    "ومبرهنة منغر تعطيه مسارات منفصلة"
+   ],
+   "reveal_at": "auto",
+   "duration": 21.88,
+   "narration": "الخلاصة: الاتصال بـk يعني أن فصل الرأسين يحتاج k تعطّلًا على الأقل، وحافة القطع هي ما يفصل بحذف واحد. والاتصال باثنين يعني رسمًا بلا حوافّ قطع. ومبرهنة منغر تجعل هذا العدد عدد مسارات منفصلة الحواف."
+  },
+  {
+   "template": "closing",
+   "id": "mcs-12-10-k-connected-graphs-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الغابات والأشجار",
+   "title_en": "Forests & Trees",
+   "title_px": 78,
+   "byline": "القسم ١٢٫١١ · الغابات والأشجار",
+   "url": "/book/mathematics-for-cs/ch12-simple-graphs/sec-forests-and-trees/",
+   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+   "narration": "في الصفحة التالية الغابات والأشجار.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch12-simple-graphs--sec-k-connected-graphs.md",
+  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}
