@@ -1,108 +1,108 @@
 {
- "id": "kinney/enterprise-ui--husky-and-lint-staged",
- "book": "kinney",
- "title": "Husky and lint-staged (Husky و lint-staged: خُطّافات Git والملفات المُجهَّزة)",
- "head_left": "Enterprise UI (واجهات المؤسسات)",
- "head_right": "Lecture 4 of 16 (المحاضرة 4 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "size": [
-  1920,
-  1080
- ],
- "fps": 30,
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/kinney/enterprise-ui--husky-and-lint-staged.md",
-  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
-  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
-  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "kinney-enterprise-ui--husky-and-lint-staged-p01",
-   "kicker": "مشكلتان",
-   "kicker_en": "Two problems",
-   "title": "توصيل الخُطّاف غير تنسيق المهام",
-   "title_en": "Wiring hooks is not task running",
-   "items": [
-    "لـGit خُطّافات أصلية أصلاً",
-    "وأداة رقيقة تديرها للمشروع",
-    "وأخرى تشغّل الأوامر على المجهّز"
-   ],
-   "narration": "مشكلتان متقاربتان: لـGit خُطّافات أصلية هي برامج في مجلد الخُطّافات، وأداة رقيقة تديرها لمشروع جافاسكربت، وأخرى تشغّل الأوامر على الملفات المجهّزة وحدها داخل الخُطّاف الأول. التمييز مهم: الأولى توصيل، والثانية تنسيق مهام، ومن يخلط بينهما يصلح الطبقة الخطأ.",
-   "duration": 17.3,
-   "reveal_at": "auto"
+  "id": "kinney/enterprise-ui--husky-and-lint-staged",
+  "book": "kinney",
+  "title": "Husky and lint-staged (Husky و lint-staged: خُطّافات Git والملفات المُجهَّزة)",
+  "head_left": "Enterprise UI (واجهات المؤسسات)",
+  "head_right": "Lecture 4 of 16 (المحاضرة 4 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "kinney-enterprise-ui--husky-and-lint-staged-p02",
-   "kicker": "الخُطّافات نفسها",
-   "kicker_en": "The hooks themselves",
-   "title": "سكربتات قابلة للتجاوز",
-   "title_en": "Scripts you can skip",
-   "items": [
-    "تعيش حيث يشير الإعداد",
-    "وتُنفَّذ من جذر شجرة العمل",
-    "والتجاوز بعلم واحد إلا في حالة"
-   ],
-   "narration": "الخُطّافات سكربتات تعيش في مجلد الخُطّافات أو حيث يشير الإعداد، وتُنفَّذ من جذر شجرة العمل لا من مجلد حزمتك. وثلاثة تهمّ الفرق: واحد قبل إنشاء الإيداع، وآخر على رسالة الإيداع، وثالث أثناء الدفع. وكلها قابلة للتجاوز بعلم واحد، إلا خُطّافًا يعدّل الرسالة قبل فتح المحرر فلا يتأثر به. ولهذا يبقى خط الأنابيب هو المرجع.",
-   "duration": 24.5,
-   "reveal_at": "auto"
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "kinney-enterprise-ui--husky-and-lint-staged-p03",
-   "kicker": "التهيئة",
-   "kicker_en": "The setup",
-   "title": "تبعية تطوير وأمر تهيئة",
-   "title_en": "A dev dependency and one command",
-   "items": [
-    "تُثبَّت ثم يُشغَّل أمر التهيئة",
-    "فيُنشأ سكربت الخُطّاف",
-    "وسكربت التثبيت خفيف في الجذر"
-   ],
-   "narration": "التهيئة الموصى بها الآن قصيرة: ثبّت الأداة كتبعية تطوير، وشغّل أمر التهيئة، فيُنشأ سكربت الخُطّاف ويُحدَّث سكربت التهيئة في ملف الحزمة ليعمل عند التثبيت. وأبقِ ذلك السكربت خفيفًا وعرّفه في حزمة الجذر وحدها، لأن تعريفه في كل حزمة ينتج سلوكًا مفاجئًا وقت التثبيت.",
-   "duration": 19.5,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/kinney/enterprise-ui--husky-and-lint-staged.md",
+    "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+    "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+    "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
   },
-  {
-   "template": "section",
-   "id": "kinney-enterprise-ui--husky-and-lint-staged-p04",
-   "kicker": "التقسيم",
-   "kicker_en": "The split",
-   "title": "أبقِ الأول سريعًا",
-   "title_en": "Keep the first one fast",
-   "items": [
-    "الأول للملفات المجهّزة فقط",
-    "والثاني للرسالة والثالث للأبطأ",
-    "والبطيء يدفع الناس إلى التجاوز"
-   ],
-   "narration": "التقسيم العملي: الخُطّاف الأول للأعمال السريعة على الملفات المجهّزة، والثاني للتحقق من الرسالة، والثالث للاختبارات الأبطأ. والقاعدة ألّا يبطؤ الأول، فمن يحشوه باختبارات المشروع كله يدفع المطوّرين إلى التجاوز، وهي استجابة نظام لا مسألة أخلاق. وفي خوادم البناء والحاويات عطّل الخُطّافات بمتغيّر بيئة.",
-   "duration": 19.5,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "kinney-enterprise-ui--husky-and-lint-staged-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "خط أنابيب CI/CD",
-   "title_en": "CI/CD Pipeline",
-   "title_px": 88,
-   "byline": "القسم التالي · التمرين 7: خط أنابيب CI/CD",
-   "url": "/book/kinney/enterprise-ui/cicd-pipeline-exercise/",
-   "note": "Enterprise UI — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "narration": "في الصفحة التالية: التمرين السابع، خط أنابيب CI/CD، أي أين تعمل هذه الفحوص على كل دفع.",
-   "reveal_at": "auto",
-   "duration": 14.0
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-enterprise-ui--husky-and-lint-staged-p01",
+      "kicker": "مشكلتان",
+      "kicker_en": "Two problems",
+      "title": "توصيل الخُطّاف غير تنسيق المهام",
+      "title_en": "Wiring hooks is not task running",
+      "items": [
+        "لـGit خُطّافات أصلية أصلاً",
+        "وأداة رقيقة تديرها للمشروع",
+        "وأخرى تشغّل الأوامر على المجهّز"
+      ],
+      "narration": "مشكلتان متقاربتان: لـGit خُطّافات أصلية هي برامج في مجلد الخُطّافات، وأداة رقيقة تديرها لمشروع جافاسكربت، وأخرى تشغّل الأوامر على الملفات المجهّزة وحدها داخل الخُطّاف الأول. التمييز مهم: الأولى توصيل، والثانية تنسيق مهام، ومن يخلط بينهما يصلح الطبقة الخطأ.",
+      "duration": 17.3,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-enterprise-ui--husky-and-lint-staged-p02",
+      "kicker": "الخُطّافات نفسها",
+      "kicker_en": "The hooks themselves",
+      "title": "سكربتات قابلة للتجاوز",
+      "title_en": "Scripts you can skip",
+      "items": [
+        "تعيش حيث يشير الإعداد",
+        "وتُنفَّذ من جذر شجرة العمل",
+        "والتجاوز بعلم واحد إلا في حالة"
+      ],
+      "narration": "الخُطّافات سكربتات تعيش في مجلد الخُطّافات أو حيث يشير الإعداد، وتُنفَّذ من جذر شجرة العمل لا من مجلد حزمتك. وثلاثة تهمّ الفرق: واحد قبل إنشاء الإيداع، وآخر على رسالة الإيداع، وثالث أثناء الدفع. وكلها قابلة للتجاوز بعلم واحد، إلا خُطّافًا يعدّل الرسالة قبل فتح المحرر فلا يتأثر به. ولهذا يبقى خط الأنابيب هو المرجع.",
+      "duration": 24.5,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-enterprise-ui--husky-and-lint-staged-p03",
+      "kicker": "التهيئة",
+      "kicker_en": "The setup",
+      "title": "تبعية تطوير وأمر تهيئة",
+      "title_en": "A dev dependency and one command",
+      "items": [
+        "تُثبَّت ثم يُشغَّل أمر التهيئة",
+        "فيُنشأ سكربت الخُطّاف",
+        "وسكربت التثبيت خفيف في الجذر"
+      ],
+      "narration": "التهيئة الموصى بها الآن قصيرة: ثبّت الأداة كتبعية تطوير، وشغّل أمر التهيئة، فيُنشأ سكربت الخُطّاف ويُحدَّث سكربت التهيئة في ملف الحزمة ليعمل عند التثبيت. وأبقِ ذلك السكربت خفيفًا وعرّفه في حزمة الجذر وحدها، لأن تعريفه في كل حزمة ينتج سلوكًا مفاجئًا وقت التثبيت.",
+      "duration": 19.5,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-enterprise-ui--husky-and-lint-staged-p04",
+      "kicker": "التقسيم",
+      "kicker_en": "The split",
+      "title": "أبقِ الأول سريعًا",
+      "title_en": "Keep the first one fast",
+      "items": [
+        "الأول للملفات المجهّزة فقط",
+        "والثاني للرسالة والثالث للأبطأ",
+        "والبطيء يدفع الناس إلى التجاوز"
+      ],
+      "narration": "التقسيم العملي: الخُطّاف الأول للأعمال السريعة على الملفات المجهّزة، والثاني للتحقق من الرسالة، والثالث للاختبارات الأبطأ. والقاعدة ألّا يبطؤ الأول، فمن يحشوه باختبارات المشروع كله يدفع المطوّرين إلى التجاوز، وهي استجابة نظام لا مسألة أخلاق. وفي خوادم البناء والحاويات عطّل الخُطّافات بمتغيّر بيئة.",
+      "duration": 19.5,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-enterprise-ui--husky-and-lint-staged-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "خط أنابيب CI/CD",
+      "title_en": "CI/CD Pipeline",
+      "title_px": 88,
+      "byline": "القسم التالي · التمرين 7: خط أنابيب CI/CD",
+      "url": "/book/kinney/enterprise-ui/cicd-pipeline-exercise/",
+      "note": "Enterprise UI — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "في الصفحة التالية: التمرين السابع، خط أنابيب CI/CD، أي أين تعمل هذه الفحوص على كل دفع.",
+      "reveal_at": "auto",
+      "duration": 14.0
+    }
+  ]
 }

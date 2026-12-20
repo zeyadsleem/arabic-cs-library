@@ -1,108 +1,108 @@
 {
- "id": "kinney/aws--cloudwatch-alarms-solution",
- "book": "kinney",
- "title": "Solution (الحل)",
- "head_left": "Deploying on AWS (النشر على السحابة)",
- "head_right": "Lecture 3 of 16 (المحاضرة 3 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "size": [
-  1920,
-  1080
- ],
- "fps": 30,
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/kinney/aws--cloudwatch-alarms-solution.md",
-  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
-  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
-  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "kinney-aws--cloudwatch-alarms-solution-p01",
-   "kicker": "لماذا ينجح",
-   "kicker_en": "Why this works",
-   "title": "إشعار منفصل عن الإنذار",
-   "title_en": "Notification separate from the alarm",
-   "items": [
-    "موضوع واحد تتفرّع إليه إنذارات",
-    "فلا يتكرّر الإعداد لكل إنذار",
-    "والحدّ لا يهمّ بلا مقياس وأبعاد صحيحة"
-   ],
-   "narration": "فصل الإشعارات عن تعريفات الإنذارات هو ما يجعل الحل قابلًا للتوسّع: موضوع واحد تتفرّع إليه عدة إنذارات دون تكرار الإعداد. وحدود الإنذار لا تهمّ إلا إذا كانت تراقب المقياس والإحصاءة والأبعاد الصحيحة، ولهذا يحظى ربط المقياس بالعناية نفسها التي تحظى بها قيمة الحدّ.",
-   "duration": 19.5,
-   "reveal_at": "auto"
+  "id": "kinney/aws--cloudwatch-alarms-solution",
+  "book": "kinney",
+  "title": "Solution (الحل)",
+  "head_left": "Deploying on AWS (النشر على السحابة)",
+  "head_right": "Lecture 3 of 16 (المحاضرة 3 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "kinney-aws--cloudwatch-alarms-solution-p02",
-   "kicker": "الموضوع والاشتراك",
-   "kicker_en": "Topic and subscription",
-   "title": "أنشئ ثم اشترك ثم أكّد",
-   "title_en": "Create, subscribe, confirm",
-   "items": [
-    "أنشئ موضوع الإشعارات",
-    "واشترك ببريدك الإلكتروني",
-    "فالاشتراك يبقى معلّقًا حتى تؤكّد"
-   ],
-   "narration": "أنشئ موضوع الإشعارات أولًا، ثم اشترك ببريدك الإلكتروني عليه. والاشتراك يبقى معلّقًا حتى تنقر رابط التأكيد في بريدك، فتحقّق من حالته بعد التأكيد. وهذا هو أكثر موضع يُنسى: إنذار يعمل وإشعار لا يصل، لأن أحدًا لم يؤكّد الاشتراك.",
-   "duration": 17.3,
-   "reveal_at": "auto"
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "kinney-aws--cloudwatch-alarms-solution-p03",
-   "kicker": "الإنذاران",
-   "kicker_en": "The two alarms",
-   "title": "عدد الأخطاء والمدة",
-   "title_en": "Error count and duration",
-   "items": [
-    "إنذار على عدد الأخطاء في نافذة",
-    "وإنذار على مدة أطول من حدّ",
-    "وكلاهما على المقياس الصحيح"
-   ],
-   "narration": "إنذاران يغطّيان معظم ما يهمّ في دالة: إنذار على عدد الأخطاء في نافذة زمنية، وإنذار على المدة حين تتجاوز حدًّا. الأول يخبرك أن شيئًا يفشل، والثاني يخبرك أن شيئًا يتباطأ قبل أن يفشل. وانتبه إلى الإحصاءة والأبعاد في كليهما، فالحدّ الصحيح على مقياس خاطئ لا ينبّه أبدًا.",
-   "duration": 21.4,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/kinney/aws--cloudwatch-alarms-solution.md",
+    "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+    "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+    "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
   },
-  {
-   "template": "section",
-   "id": "kinney-aws--cloudwatch-alarms-solution-p04",
-   "kicker": "اختبر المسار",
-   "kicker_en": "Test the path",
-   "title": "أفرض الحالة قبل أن تثق",
-   "title_en": "Force the state before trusting it",
-   "items": [
-    "افرض حالة إنذار بنفسك",
-    "لتتأكّد أن الرسالة تصل",
-    "قبل أن تحتاجها في انقطاع حقيقي"
-   ],
-   "narration": "فرض حالة إنذار هو أسرع طريقة للتحقق من مسار الإشعارات قبل أن تثق به أثناء انقطاع حقيقي. افرض الحالة، وانتظر الرسالة، وتأكّد أنها وصلت وأنها مفهومة. فالإنذار الذي لم يُختبر مرة واحدة ليس إنذارًا، بل أمل.",
-   "duration": 16.4,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "kinney-aws--cloudwatch-alarms-solution-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "قائمة مراجعة الأمان",
-   "title_en": "Security Review Checklist",
-   "title_px": 88,
-   "byline": "القسم التالي · قائمة مراجعة الأمان",
-   "url": "/book/kinney/aws/security-review-checklist/",
-   "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "narration": "في الصفحة التالية: قائمة مراجعة الأمان، وهي ما تفحصه قبل أن تفتح الموقع للناس.",
-   "reveal_at": "auto",
-   "duration": 14.0
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-aws--cloudwatch-alarms-solution-p01",
+      "kicker": "لماذا ينجح",
+      "kicker_en": "Why this works",
+      "title": "إشعار منفصل عن الإنذار",
+      "title_en": "Notification separate from the alarm",
+      "items": [
+        "موضوع واحد تتفرّع إليه إنذارات",
+        "فلا يتكرّر الإعداد لكل إنذار",
+        "والحدّ لا يهمّ بلا مقياس وأبعاد صحيحة"
+      ],
+      "narration": "فصل الإشعارات عن تعريفات الإنذارات هو ما يجعل الحل قابلًا للتوسّع: موضوع واحد تتفرّع إليه عدة إنذارات دون تكرار الإعداد. وحدود الإنذار لا تهمّ إلا إذا كانت تراقب المقياس والإحصاءة والأبعاد الصحيحة، ولهذا يحظى ربط المقياس بالعناية نفسها التي تحظى بها قيمة الحدّ.",
+      "duration": 19.5,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-aws--cloudwatch-alarms-solution-p02",
+      "kicker": "الموضوع والاشتراك",
+      "kicker_en": "Topic and subscription",
+      "title": "أنشئ ثم اشترك ثم أكّد",
+      "title_en": "Create, subscribe, confirm",
+      "items": [
+        "أنشئ موضوع الإشعارات",
+        "واشترك ببريدك الإلكتروني",
+        "فالاشتراك يبقى معلّقًا حتى تؤكّد"
+      ],
+      "narration": "أنشئ موضوع الإشعارات أولًا، ثم اشترك ببريدك الإلكتروني عليه. والاشتراك يبقى معلّقًا حتى تنقر رابط التأكيد في بريدك، فتحقّق من حالته بعد التأكيد. وهذا هو أكثر موضع يُنسى: إنذار يعمل وإشعار لا يصل، لأن أحدًا لم يؤكّد الاشتراك.",
+      "duration": 17.3,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-aws--cloudwatch-alarms-solution-p03",
+      "kicker": "الإنذاران",
+      "kicker_en": "The two alarms",
+      "title": "عدد الأخطاء والمدة",
+      "title_en": "Error count and duration",
+      "items": [
+        "إنذار على عدد الأخطاء في نافذة",
+        "وإنذار على مدة أطول من حدّ",
+        "وكلاهما على المقياس الصحيح"
+      ],
+      "narration": "إنذاران يغطّيان معظم ما يهمّ في دالة: إنذار على عدد الأخطاء في نافذة زمنية، وإنذار على المدة حين تتجاوز حدًّا. الأول يخبرك أن شيئًا يفشل، والثاني يخبرك أن شيئًا يتباطأ قبل أن يفشل. وانتبه إلى الإحصاءة والأبعاد في كليهما، فالحدّ الصحيح على مقياس خاطئ لا ينبّه أبدًا.",
+      "duration": 21.4,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-aws--cloudwatch-alarms-solution-p04",
+      "kicker": "اختبر المسار",
+      "kicker_en": "Test the path",
+      "title": "أفرض الحالة قبل أن تثق",
+      "title_en": "Force the state before trusting it",
+      "items": [
+        "افرض حالة إنذار بنفسك",
+        "لتتأكّد أن الرسالة تصل",
+        "قبل أن تحتاجها في انقطاع حقيقي"
+      ],
+      "narration": "فرض حالة إنذار هو أسرع طريقة للتحقق من مسار الإشعارات قبل أن تثق به أثناء انقطاع حقيقي. افرض الحالة، وانتظر الرسالة، وتأكّد أنها وصلت وأنها مفهومة. فالإنذار الذي لم يُختبر مرة واحدة ليس إنذارًا، بل أمل.",
+      "duration": 16.4,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-aws--cloudwatch-alarms-solution-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "قائمة مراجعة الأمان",
+      "title_en": "Security Review Checklist",
+      "title_px": 88,
+      "byline": "القسم التالي · قائمة مراجعة الأمان",
+      "url": "/book/kinney/aws/security-review-checklist/",
+      "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "في الصفحة التالية: قائمة مراجعة الأمان، وهي ما تفحصه قبل أن تفتح الموقع للناس.",
+      "reveal_at": "auto",
+      "duration": 14.0
+    }
+  ]
 }

@@ -1,108 +1,108 @@
 {
- "id": "kinney/aws--creating-and-securing-an-aws-account",
- "book": "kinney",
- "title": "Creating and Securing an AWS Account (إنشاء حساب AWS وتأمينه)",
- "head_left": "Deploying on AWS (النشر على السحابة)",
- "head_right": "Lecture 3 of 16 (المحاضرة 3 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "size": [
-  1920,
-  1080
- ],
- "fps": 30,
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/kinney/aws--creating-and-securing-an-aws-account.md",
-  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
-  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
-  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "kinney-aws--creating-and-securing-an-aws-account-p01",
-   "kicker": "لماذا يهم",
-   "kicker_en": "Why it matters",
-   "title": "حدود الثقة حول كل شيء",
-   "title_en": "The trust boundary around everything",
-   "items": [
-    "الحساب ليس تسجيل دخول آخر",
-    "بل حدود الثقة حول الموارد والفوترة",
-    "فخطأ الساعة الأولى يرثه كل درس"
-   ],
-   "narration": "حسابك ليس مجرّد تسجيل دخول آخر إلى لوحة تحكم، إنه حدود الثقة حول كل شيء آخر: المستخدمين والحاويات والتوزيعات والدوال والفوترة وبيانات الإنتاج. وإن أخطأت في الساعة الأولى فكل درس لاحق يرث ذلك الخطأ، ولهذا نفعله بالطريقة الصحيحة من البداية.",
-   "duration": 18.2,
-   "reveal_at": "auto"
+  "id": "kinney/aws--creating-and-securing-an-aws-account",
+  "book": "kinney",
+  "title": "Creating and Securing an AWS Account (إنشاء حساب AWS وتأمينه)",
+  "head_left": "Deploying on AWS (النشر على السحابة)",
+  "head_right": "Lecture 3 of 16 (المحاضرة 3 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "kinney-aws--creating-and-securing-an-aws-account-p02",
-   "kicker": "الحساب",
-   "kicker_en": "The account",
-   "title": "بريد تبقى قادرًا على استعادته",
-   "title_en": "An address you can still recover",
-   "items": [
-    "اختر عنوانًا مخصّصًا للحساب",
-    "يبقى قابلًا للاستعادة سنوات",
-    "وسجّل جهة اتصال بديلة للفوترة"
-   ],
-   "narration": "ثمة قرارات في التسجيل تهمّ أكثر مما تبدو: استخدم عنوان بريد مخصّصًا، والمهم أن يظل قابلًا للاستعادة لسنوات، لأنه مفتاح استرجاع الحساب كله. وسجّل جهة اتصال بديلة للفوترة، فالحساب الذي يتحكّم بموارد حقيقية تكلّف مالًا حقيقيًا يحتاج عنوانًا يصل إليه أحد غيرك.",
-   "duration": 19.1,
-   "reveal_at": "auto"
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "kinney-aws--creating-and-securing-an-aws-account-p03",
-   "kicker": "المستخدم الجذر",
-   "kicker_en": "The root user",
-   "title": "أغلقه بعد أول دخول",
-   "title_en": "Lock it after the first login",
-   "items": [
-    "مكّن التحقّق بخطوتين فورًا",
-    "ولا تستخدمه في العمل اليومي",
-    "وأنشئ مستخدمًا إداريًا بصلاحيات محدودة"
-   ],
-   "narration": "المستخدم الجذر يملك كل شيء ولا يمكن تقييده، فأغلقه بعد أول دخول: مكّن التحقّق بخطوتين فورًا، واحفظ عامله في مكان آمن، ولا تستخدمه في العمل اليومي. ثم أنشئ مستخدمًا إداريًا للعمل، فالتجربة اليومية يجب ألا تكون على الحساب الذي لا سقف لصلاحياته.",
-   "duration": 19.1,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/kinney/aws--creating-and-securing-an-aws-account.md",
+    "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+    "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+    "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
   },
-  {
-   "template": "section",
-   "id": "kinney-aws--creating-and-securing-an-aws-account-p04",
-   "kicker": "الحواجز",
-   "kicker_en": "The rails",
-   "title": "ما ستريده لاحقًا الآن",
-   "title_en": "What you will want later, now",
-   "items": [
-    "جهات اتصال بديلة",
-    "وتسجيل نشاط الحساب من البداية",
-    "وتنبيهات على الإنفاق"
-   ],
-   "narration": "أضف الحواجز التي ستريدها لاحقًا وأنت في أول ساعة: جهات اتصال بديلة، وتسجيل نشاط الحساب من البداية حتى يكون لديك أثر لما حدث قبل أن تحتاجه، وتنبيهات على الإنفاق. فالحساب المخترق الذي يشغّل معدّنات على بطاقتك مشكلة تُمنع بالحواجز لا تُصلح بالاعتذار.",
-   "duration": 19.1,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "kinney-aws--creating-and-securing-an-aws-account-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "نموذج IAM الذهني",
-   "title_en": "The IAM Mental Model",
-   "title_px": 88,
-   "byline": "القسم التالي · نموذج IAM الذهني",
-   "url": "/book/kinney/aws/iam-mental-model/",
-   "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "narration": "في الصفحة التالية: نموذج IAM الذهني، أي كيف تُفكّر في المستخدمين والدوارات والسياسات.",
-   "reveal_at": "auto",
-   "duration": 14.0
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-aws--creating-and-securing-an-aws-account-p01",
+      "kicker": "لماذا يهم",
+      "kicker_en": "Why it matters",
+      "title": "حدود الثقة حول كل شيء",
+      "title_en": "The trust boundary around everything",
+      "items": [
+        "الحساب ليس تسجيل دخول آخر",
+        "بل حدود الثقة حول الموارد والفوترة",
+        "فخطأ الساعة الأولى يرثه كل درس"
+      ],
+      "narration": "حسابك ليس مجرّد تسجيل دخول آخر إلى لوحة تحكم، إنه حدود الثقة حول كل شيء آخر: المستخدمين والحاويات والتوزيعات والدوال والفوترة وبيانات الإنتاج. وإن أخطأت في الساعة الأولى فكل درس لاحق يرث ذلك الخطأ، ولهذا نفعله بالطريقة الصحيحة من البداية.",
+      "duration": 18.2,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-aws--creating-and-securing-an-aws-account-p02",
+      "kicker": "الحساب",
+      "kicker_en": "The account",
+      "title": "بريد تبقى قادرًا على استعادته",
+      "title_en": "An address you can still recover",
+      "items": [
+        "اختر عنوانًا مخصّصًا للحساب",
+        "يبقى قابلًا للاستعادة سنوات",
+        "وسجّل جهة اتصال بديلة للفوترة"
+      ],
+      "narration": "ثمة قرارات في التسجيل تهمّ أكثر مما تبدو: استخدم عنوان بريد مخصّصًا، والمهم أن يظل قابلًا للاستعادة لسنوات، لأنه مفتاح استرجاع الحساب كله. وسجّل جهة اتصال بديلة للفوترة، فالحساب الذي يتحكّم بموارد حقيقية تكلّف مالًا حقيقيًا يحتاج عنوانًا يصل إليه أحد غيرك.",
+      "duration": 19.1,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-aws--creating-and-securing-an-aws-account-p03",
+      "kicker": "المستخدم الجذر",
+      "kicker_en": "The root user",
+      "title": "أغلقه بعد أول دخول",
+      "title_en": "Lock it after the first login",
+      "items": [
+        "مكّن التحقّق بخطوتين فورًا",
+        "ولا تستخدمه في العمل اليومي",
+        "وأنشئ مستخدمًا إداريًا بصلاحيات محدودة"
+      ],
+      "narration": "المستخدم الجذر يملك كل شيء ولا يمكن تقييده، فأغلقه بعد أول دخول: مكّن التحقّق بخطوتين فورًا، واحفظ عامله في مكان آمن، ولا تستخدمه في العمل اليومي. ثم أنشئ مستخدمًا إداريًا للعمل، فالتجربة اليومية يجب ألا تكون على الحساب الذي لا سقف لصلاحياته.",
+      "duration": 19.1,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-aws--creating-and-securing-an-aws-account-p04",
+      "kicker": "الحواجز",
+      "kicker_en": "The rails",
+      "title": "ما ستريده لاحقًا الآن",
+      "title_en": "What you will want later, now",
+      "items": [
+        "جهات اتصال بديلة",
+        "وتسجيل نشاط الحساب من البداية",
+        "وتنبيهات على الإنفاق"
+      ],
+      "narration": "أضف الحواجز التي ستريدها لاحقًا وأنت في أول ساعة: جهات اتصال بديلة، وتسجيل نشاط الحساب من البداية حتى يكون لديك أثر لما حدث قبل أن تحتاجه، وتنبيهات على الإنفاق. فالحساب المخترق الذي يشغّل معدّنات على بطاقتك مشكلة تُمنع بالحواجز لا تُصلح بالاعتذار.",
+      "duration": 19.1,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-aws--creating-and-securing-an-aws-account-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "نموذج IAM الذهني",
+      "title_en": "The IAM Mental Model",
+      "title_px": 88,
+      "byline": "القسم التالي · نموذج IAM الذهني",
+      "url": "/book/kinney/aws/iam-mental-model/",
+      "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "في الصفحة التالية: نموذج IAM الذهني، أي كيف تُفكّر في المستخدمين والدوارات والسياسات.",
+      "reveal_at": "auto",
+      "duration": 14.0
+    }
+  ]
 }

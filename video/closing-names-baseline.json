@@ -1,7 +1,7 @@
 {
-  "failing": 364,
-  "cards": 1326,
+  "failing": 361,
+  "cards": 1399,
   "unresolved": 6,
-  "measured_at": "2026-12-19",
+  "measured_at": "2026-12-20",
   "method": "Every closing scene with a byline and a url. A card passes when its byline carries the destination's own name: the map row's label where a row exists, the page's printed title where it does not. This number is the backlog and may only fall."
 }

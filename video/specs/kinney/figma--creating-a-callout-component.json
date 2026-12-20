@@ -1,108 +1,108 @@
 {
- "id": "kinney/figma--creating-a-callout-component",
- "book": "kinney",
- "title": "Creating a Callout Component (إنشاء مكوّن صندوق توضيحي)",
- "head_left": "Figma for Developers (Figma للمطوّرين)",
- "head_right": "Lecture 5 of 16 (المحاضرة 5 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "size": [
-  1920,
-  1080
- ],
- "fps": 30,
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/kinney/figma--creating-a-callout-component.md",
-  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
-  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
-  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "kinney-figma--creating-a-callout-component-p01",
-   "kicker": "البداية",
-   "kicker_en": "The start",
-   "title": "إطار بألوان جاهزة",
-   "title_en": "A frame with ready colors",
-   "items": [
-    "إطار أساسي أولًا",
-    "ثم متغيّرا السطح والحدود",
-    "ونصف قطر من متغيّر لا من رقم"
-   ],
-   "narration": "نبني مكوّن صندوق توضيحي من المفاهيم السابقة. نبدأ بإطار أساسي، ونمنحه متغيّري الخلفية والحدود اللذين أعددناهما في قسم الألوان الدلالية، ثم نرفق متغيّر نصف قطر الحدود. فكل قيمة تأتي من نظام لا من رقم مكتوب بيد، وهذا ما يجعل المكوّن قابلًا للتغيير لاحقًا.",
-   "duration": 19.5,
-   "reveal_at": "auto"
+  "id": "kinney/figma--creating-a-callout-component",
+  "book": "kinney",
+  "title": "Creating a Callout Component (إنشاء مكوّن صندوق توضيحي)",
+  "head_left": "Figma for Developers (Figma للمطوّرين)",
+  "head_right": "Lecture 5 of 16 (المحاضرة 5 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "kinney-figma--creating-a-callout-component-p02",
-   "kicker": "البنية",
-   "kicker_en": "The structure",
-   "title": "تخطيطان تلقائيان متداخلان",
-   "title_en": "Two nested auto layouts",
-   "items": [
-    "الأصغر للأيقونة والعنوان",
-    "والأكبر للصندوق كله",
-    "والتباعد من متغيّرات"
-   ],
-   "narration": "سننتهي بتخطيطين تلقائيين: واحد للأيقونة والعنوان، وآخر للصندوق الذي يضم الأيقونة والعنوان ونص المتن. اختصار التحويل يحوّل المكوّن إلى إطار تخطيط تلقائي، ثم نضبط الحشو والفجوة من متغيّرات التباعد: تباعد طفيف بين الأيقونة والعنوان، وأساسي لحشو الصندوق والمسافة بين العنوان والمتن.",
-   "duration": 18.6,
-   "reveal_at": "auto"
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "kinney-figma--creating-a-callout-component-p03",
-   "kicker": "الخصائص",
-   "kicker_en": "Properties",
-   "title": "أظهر ما تحتاجه من الداخل",
-   "title_en": "Expose what you need from inside",
-   "items": [
-    "انقر الإضافة بجوار الخصائص",
-    "واختر الإظهار من النسخ المتداخلة",
-    "فتصل إلى الأيقونة من الخارج"
-   ],
-   "narration": "بعد إنشاء المكوّن نريد إظهار بعض خصائصه ليسهل العمل معه. فمن النسخة المتداخلة للأيقونة، ننقر الإضافة بجوار الخصائص ونختار إظهار الخصائص من النسخ المتداخلة. بهذا يستطيع من يستخدم المكوّن أن يغيّر الأيقونة من لوحة الخصائص دون الدخول إلى طبقاته.",
-   "duration": 17.7,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/kinney/figma--creating-a-callout-component.md",
+    "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+    "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+    "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
   },
-  {
-   "template": "section",
-   "id": "kinney-figma--creating-a-callout-component-p04",
-   "kicker": "مفتاح المتن",
-   "kicker_en": "A switch for the body",
-   "title": "خاصية منطقية تُخفي المتن",
-   "title_en": "A boolean that hides the body",
-   "items": [
-    "قد لا تريد المتن دائمًا",
-    "فاربطه بخاصية منطقية",
-    "فتحصل على مفتاح تشغيل وإيقاف"
-   ],
-   "narration": "قد لا نريد إظهار نص المتن في كل استخدام. فمن طبقة نص المتن ننقر الأيقونة الصغيرة أعلى اليمين، فتُنشأ خاصية منطقية تعمل كمفتاح تشغيل وإيقاف، ويظهر معها معظم ما تحتاجه جاهزًا. وهكذا يصير إخفاء المتن قرارًا في لوحة الخصائص لا تعديلًا في الطبقات.",
-   "duration": 19.5,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "kinney-figma--creating-a-callout-component-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "المكوّنات التفاعلية",
-   "title_en": "Interactive Components",
-   "title_px": 88,
-   "byline": "القسم التالي · المكوّنات التفاعلية",
-   "url": "/book/kinney/figma/interactive-components/",
-   "note": "Figma for Developers — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "narration": "في الصفحة التالية: المكوّنات التفاعلية، أي كيف تربط حالات المكوّن ببعضها.",
-   "reveal_at": "auto",
-   "duration": 14.0
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-figma--creating-a-callout-component-p01",
+      "kicker": "البداية",
+      "kicker_en": "The start",
+      "title": "إطار بألوان جاهزة",
+      "title_en": "A frame with ready colors",
+      "items": [
+        "إطار أساسي أولًا",
+        "ثم متغيّرا السطح والحدود",
+        "ونصف قطر من متغيّر لا من رقم"
+      ],
+      "narration": "نبني مكوّن صندوق توضيحي من المفاهيم السابقة. نبدأ بإطار أساسي، ونمنحه متغيّري الخلفية والحدود اللذين أعددناهما في قسم الألوان الدلالية، ثم نرفق متغيّر نصف قطر الحدود. فكل قيمة تأتي من نظام لا من رقم مكتوب بيد، وهذا ما يجعل المكوّن قابلًا للتغيير لاحقًا.",
+      "duration": 19.5,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-figma--creating-a-callout-component-p02",
+      "kicker": "البنية",
+      "kicker_en": "The structure",
+      "title": "تخطيطان تلقائيان متداخلان",
+      "title_en": "Two nested auto layouts",
+      "items": [
+        "الأصغر للأيقونة والعنوان",
+        "والأكبر للصندوق كله",
+        "والتباعد من متغيّرات"
+      ],
+      "narration": "سننتهي بتخطيطين تلقائيين: واحد للأيقونة والعنوان، وآخر للصندوق الذي يضم الأيقونة والعنوان ونص المتن. اختصار التحويل يحوّل المكوّن إلى إطار تخطيط تلقائي، ثم نضبط الحشو والفجوة من متغيّرات التباعد: تباعد طفيف بين الأيقونة والعنوان، وأساسي لحشو الصندوق والمسافة بين العنوان والمتن.",
+      "duration": 18.6,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-figma--creating-a-callout-component-p03",
+      "kicker": "الخصائص",
+      "kicker_en": "Properties",
+      "title": "أظهر ما تحتاجه من الداخل",
+      "title_en": "Expose what you need from inside",
+      "items": [
+        "انقر الإضافة بجوار الخصائص",
+        "واختر الإظهار من النسخ المتداخلة",
+        "فتصل إلى الأيقونة من الخارج"
+      ],
+      "narration": "بعد إنشاء المكوّن نريد إظهار بعض خصائصه ليسهل العمل معه. فمن النسخة المتداخلة للأيقونة، ننقر الإضافة بجوار الخصائص ونختار إظهار الخصائص من النسخ المتداخلة. بهذا يستطيع من يستخدم المكوّن أن يغيّر الأيقونة من لوحة الخصائص دون الدخول إلى طبقاته.",
+      "duration": 17.7,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-figma--creating-a-callout-component-p04",
+      "kicker": "مفتاح المتن",
+      "kicker_en": "A switch for the body",
+      "title": "خاصية منطقية تُخفي المتن",
+      "title_en": "A boolean that hides the body",
+      "items": [
+        "قد لا تريد المتن دائمًا",
+        "فاربطه بخاصية منطقية",
+        "فتحصل على مفتاح تشغيل وإيقاف"
+      ],
+      "narration": "قد لا نريد إظهار نص المتن في كل استخدام. فمن طبقة نص المتن ننقر الأيقونة الصغيرة أعلى اليمين، فتُنشأ خاصية منطقية تعمل كمفتاح تشغيل وإيقاف، ويظهر معها معظم ما تحتاجه جاهزًا. وهكذا يصير إخفاء المتن قرارًا في لوحة الخصائص لا تعديلًا في الطبقات.",
+      "duration": 19.5,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-figma--creating-a-callout-component-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المكوّنات التفاعلية",
+      "title_en": "Interactive Components",
+      "title_px": 88,
+      "byline": "القسم التالي · المكوّنات التفاعلية",
+      "url": "/book/kinney/figma/interactive-components/",
+      "note": "Figma for Developers — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "في الصفحة التالية: المكوّنات التفاعلية، أي كيف تربط حالات المكوّن ببعضها.",
+      "reveal_at": "auto",
+      "duration": 14.0
+    }
+  ]
 }

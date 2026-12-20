@@ -1,108 +1,108 @@
 {
- "id": "kinney/aws--s3-sdk-examples",
- "book": "kinney",
- "title": "S3 SDK Examples (أمثلة على SDK الخاص بـ S3)",
- "head_left": "Deploying on AWS (النشر على السحابة)",
- "head_right": "Lecture 3 of 16 (المحاضرة 3 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "size": [
-  1920,
-  1080
- ],
- "fps": 30,
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/kinney/aws--s3-sdk-examples.md",
-  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
-  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
-  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "kinney-aws--s3-sdk-examples-p01",
-   "kicker": "العميل",
-   "kicker_en": "The client",
-   "title": "تهيئة واحدة تُعاد",
-   "title_en": "One configuration, reused",
-   "items": [
-    "أنشئ العميل مرة واحدة",
-    "والمنطقة والاعتماد من البيئة",
-    "فلا تكتب مفاتيح في الشيفرة"
-   ],
-   "narration": "أنشئ العميل مرة واحدة في أعلى الملف، ولا تكتب فيه مفاتيح: المنطقة والاعتماد يُحلّان من البيئة أو من ملف التهيئة أو من دور التنفيذ افتراضيًا، ولا تحدّدهما صراحةً إلا حين يلزم. والعميل الذي يُنشأ مع كل طلب يدفع ثمن تهيئته في كل مرة بلا مقابل.",
-   "duration": 20.5,
-   "reveal_at": "auto"
+  "id": "kinney/aws--s3-sdk-examples",
+  "book": "kinney",
+  "title": "S3 SDK Examples (أمثلة على SDK الخاص بـ S3)",
+  "head_left": "Deploying on AWS (النشر على السحابة)",
+  "head_right": "Lecture 3 of 16 (المحاضرة 3 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "kinney-aws--s3-sdk-examples-p02",
-   "kicker": "العمليات",
-   "kicker_en": "The operations",
-   "title": "أوامر لكل عملية",
-   "title_en": "A command per operation",
-   "items": [
-    "رفع وتنزيل وسرد",
-    "وحذف ونسخ",
-    "وكل واحدة كائن أمر مستقل"
-   ],
-   "narration": "لكل عملية كائن أمر مستقل يُرسل عبر العميل: الرفع والتنزيل والسرد والحذف والنسخ. وهذا الشكل يجعل الشيفرة واضحة، لأن ما تفعله مكتوب في اسم الأمر، ويجعل الأخطاء قابلة للقراءة لأن كل عملية تعيد خطأها الخاص بدل خطأ عام في مكتبة واحدة كبيرة.",
-   "duration": 19.1,
-   "reveal_at": "auto"
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "kinney-aws--s3-sdk-examples-p03",
-   "kicker": "السرد",
-   "kicker_en": "Listing",
-   "title": "صفحات لا قائمة واحدة",
-   "title_en": "Pages, not one list",
-   "items": [
-    "السرد يعود بصفحات",
-    "فتابع بالرمز المخصص",
-    "وإلا رأيت جزءًا من الحاوية"
-   ],
-   "narration": "السرد لا يعيد الحاوية كلها في استجابة واحدة، بل صفحات، ولكل صفحة رمز متابعة. فإن لم تتابع بالرمز رأيت جزءًا من المحتوى وظننت أن الباقي غير موجود. وهذا خطأ صامت: لا رسالة خطأ ولا استثناء، فقط قائمة أقصر مما تتوقّع.",
-   "duration": 18.2,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/kinney/aws--s3-sdk-examples.md",
+    "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+    "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+    "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
   },
-  {
-   "template": "section",
-   "id": "kinney-aws--s3-sdk-examples-p04",
-   "kicker": "قبل الرفع",
-   "kicker_en": "Before uploading",
-   "title": "نوع المحتوى والمسار",
-   "title_en": "Content type and key",
-   "items": [
-    "حدّد المسار ونوع المحتوى",
-    "فالمتصفح يعتمد على النوع",
-    "والنوع الخطأ يجعل الصفحة تُنزَّل لا تُعرض"
-   ],
-   "narration": "عند الرفع حدّد المسار ونوع المحتوى معًا. فالمتصفح يعتمد على النوع ليقرّر كيف يعرض الملف، والنوع الخطأ يجعل صفحة تُنزَّل إلى جهازك بدل أن تُعرض، أو ورقة أنماط تُتجاهل. وكلاهما عطل يبدو كأن الملف غير موجود بينما هو موجود وسليم.",
-   "duration": 18.2,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "kinney-aws--s3-sdk-examples-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "تمرين: نشر موقع ثابت على S3",
-   "title_en": "Exercise: Deploy a Static Site to S3",
-   "title_px": 88,
-   "byline": "القسم التالي · تمرين: نشر موقع ثابت على S3",
-   "url": "/book/kinney/aws/s3-static-site-exercise/",
-   "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "narration": "في الصفحة التالية: تمرين نشر موقع ثابت على S3، أي هذه العمليات مجتمعة في سكربت واحد.",
-   "reveal_at": "auto",
-   "duration": 14.0
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-aws--s3-sdk-examples-p01",
+      "kicker": "العميل",
+      "kicker_en": "The client",
+      "title": "تهيئة واحدة تُعاد",
+      "title_en": "One configuration, reused",
+      "items": [
+        "أنشئ العميل مرة واحدة",
+        "والمنطقة والاعتماد من البيئة",
+        "فلا تكتب مفاتيح في الشيفرة"
+      ],
+      "narration": "أنشئ العميل مرة واحدة في أعلى الملف، ولا تكتب فيه مفاتيح: المنطقة والاعتماد يُحلّان من البيئة أو من ملف التهيئة أو من دور التنفيذ افتراضيًا، ولا تحدّدهما صراحةً إلا حين يلزم. والعميل الذي يُنشأ مع كل طلب يدفع ثمن تهيئته في كل مرة بلا مقابل.",
+      "duration": 20.5,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-aws--s3-sdk-examples-p02",
+      "kicker": "العمليات",
+      "kicker_en": "The operations",
+      "title": "أوامر لكل عملية",
+      "title_en": "A command per operation",
+      "items": [
+        "رفع وتنزيل وسرد",
+        "وحذف ونسخ",
+        "وكل واحدة كائن أمر مستقل"
+      ],
+      "narration": "لكل عملية كائن أمر مستقل يُرسل عبر العميل: الرفع والتنزيل والسرد والحذف والنسخ. وهذا الشكل يجعل الشيفرة واضحة، لأن ما تفعله مكتوب في اسم الأمر، ويجعل الأخطاء قابلة للقراءة لأن كل عملية تعيد خطأها الخاص بدل خطأ عام في مكتبة واحدة كبيرة.",
+      "duration": 19.1,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-aws--s3-sdk-examples-p03",
+      "kicker": "السرد",
+      "kicker_en": "Listing",
+      "title": "صفحات لا قائمة واحدة",
+      "title_en": "Pages, not one list",
+      "items": [
+        "السرد يعود بصفحات",
+        "فتابع بالرمز المخصص",
+        "وإلا رأيت جزءًا من الحاوية"
+      ],
+      "narration": "السرد لا يعيد الحاوية كلها في استجابة واحدة، بل صفحات، ولكل صفحة رمز متابعة. فإن لم تتابع بالرمز رأيت جزءًا من المحتوى وظننت أن الباقي غير موجود. وهذا خطأ صامت: لا رسالة خطأ ولا استثناء، فقط قائمة أقصر مما تتوقّع.",
+      "duration": 18.2,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-aws--s3-sdk-examples-p04",
+      "kicker": "قبل الرفع",
+      "kicker_en": "Before uploading",
+      "title": "نوع المحتوى والمسار",
+      "title_en": "Content type and key",
+      "items": [
+        "حدّد المسار ونوع المحتوى",
+        "فالمتصفح يعتمد على النوع",
+        "والنوع الخطأ يجعل الصفحة تُنزَّل لا تُعرض"
+      ],
+      "narration": "عند الرفع حدّد المسار ونوع المحتوى معًا. فالمتصفح يعتمد على النوع ليقرّر كيف يعرض الملف، والنوع الخطأ يجعل صفحة تُنزَّل إلى جهازك بدل أن تُعرض، أو ورقة أنماط تُتجاهل. وكلاهما عطل يبدو كأن الملف غير موجود بينما هو موجود وسليم.",
+      "duration": 18.2,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-aws--s3-sdk-examples-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تمرين: نشر موقع ثابت على S3",
+      "title_en": "Exercise: Deploy a Static Site to S3",
+      "title_px": 88,
+      "byline": "القسم التالي · تمرين: نشر موقع ثابت على S3",
+      "url": "/book/kinney/aws/s3-static-site-exercise/",
+      "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "في الصفحة التالية: تمرين نشر موقع ثابت على S3، أي هذه العمليات مجتمعة في سكربت واحد.",
+      "reveal_at": "auto",
+      "duration": 14.0
+    }
+  ]
 }

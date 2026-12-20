@@ -1,108 +1,108 @@
 {
- "id": "kinney/full-stack-typescript--adding-types-to-express-responses",
- "book": "kinney",
- "title": "Adding Types to Express Responses (إضافة الأنواع إلى استجابات Express)",
- "head_left": "Full-Stack TypeScript (TypeScript للويب الكامل)",
- "head_right": "Lecture 6 of 16 (المحاضرة 6 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "size": [
-  1920,
-  1080
- ],
- "fps": 30,
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/kinney/full-stack-typescript--adding-types-to-express-responses.md",
-  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
-  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
-  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "kinney-full-stack-typescript--adding-types-to-express-responses-p01",
-   "kicker": "الفكرة",
-   "kicker_en": "The idea",
-   "title": "المخرجات تحتاج أنواعًا كذلك",
-   "title_en": "Outputs need types too",
-   "items": [
-    "كما نمّطت مدخلات الطلب",
-    "نمّط شكل الاستجابة",
-    "فيُفحص فرع الخطأ أيضًا"
-   ],
-   "narration": "تمامًا كما ننمّط مدخلات الطلب، ينبغي أن ننمّط مخرجات الاستجابة لضمان اتساق الواجهة. فتعريف شكل الاستجابة يجعل المدقّق يفحص ما ترسله، لا ما تستقبله فقط، ويمتدّ الفحص إلى فرع الخطأ: الشكل الذي ترسله عند الفشل يجب أن يطابق ما أعلنته، وإلا ظهر الخطأ قبل أن يظهر عند العميل.",
-   "duration": 21.8,
-   "reveal_at": "auto"
+  "id": "kinney/full-stack-typescript--adding-types-to-express-responses",
+  "book": "kinney",
+  "title": "Adding Types to Express Responses (إضافة الأنواع إلى استجابات Express)",
+  "head_left": "Full-Stack TypeScript (TypeScript للويب الكامل)",
+  "head_right": "Lecture 6 of 16 (المحاضرة 6 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "kinney-full-stack-typescript--adding-types-to-express-responses-p02",
-   "kicker": "النمط الموحّد",
-   "kicker_en": "The standard shape",
-   "title": "غلاف واحد ودالتا مساعدة",
-   "title_en": "One envelope, two helpers",
-   "items": [
-    "نجاح وبيانات وخطأ في شكل واحد",
-    "ودالتا إرسال تغلّفان التفاصيل",
-    "فيقلّ التكرار في كل نقطة"
-   ],
-   "narration": "من أجل استجابات متسقة، عرّف نمطًا قياسيًا: غلاف يحمل علم نجاح، وبيانات اختيارية، وكائن خطأ فيه رسالة ورمز وتفاصيل اختيارية. ثم اكتب دالتَي مساعدة للإرسال: واحدة للنجاح وأخرى للخطأ. وبهذا يصير كل مسار سطرًا واحدًا، ويبقى التنسيق موحّدًا، ويقلّ التكرار في كل نقطة نهاية.",
-   "duration": 20.0,
-   "reveal_at": "auto"
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "kinney-full-stack-typescript--adding-types-to-express-responses-p03",
-   "kicker": "حدود النوع",
-   "kicker_en": "Where the type ends",
-   "title": "البث والصفحات ليسا بيانات منسّقة",
-   "title_en": "Streams and pages are not JSON",
-   "items": [
-    "ملف يُبثّ لا يمرّ بدالة الإرسال",
-    "وصفحة HTML تُرسل كنص",
-    "فالنوع العام لا يفيد هنا"
-   ],
-   "narration": "يستطيع الإطار إرسال أكثر من بيانات منسّقة، وبالنسبة إلى استجابات البث أو الأنواع المعقّدة فالنوع العام للاستجابة ليس مفيدًا كما هو، لأنك لا تستخدم دالة إرسال البيانات. والأفضل استخدام أنواع اتحادية بحسب نوع المحتوى، أو أنواع معالجات متخصّصة لكل نوع، فيصير واضحًا في كل مسار ما يخرج منه.",
-   "duration": 21.8,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/kinney/full-stack-typescript--adding-types-to-express-responses.md",
+    "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+    "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+    "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
   },
-  {
-   "template": "section",
-   "id": "kinney-full-stack-typescript--adding-types-to-express-responses-p04",
-   "kicker": "ما بعد الأساس",
-   "kicker_en": "Beyond the basics",
-   "title": "أنواع موسومة ووسيط أخطاء",
-   "title_en": "Branded types and an error middleware",
-   "items": [
-    "معرّف موسوم لا يُخلط بنص عادي",
-    "ووسيط أخطاء متنمّط شبكة أمان",
-    "وعقود مع القاعدة والواجهة"
-   ],
-   "narration": "بعد الأساسيات تأتي أدوات أقوى: أنواع موسومة للمعرّفات والرموز حتى لا يُخلط معرّف بنص عادي، وسلاسل وسيط آمنة الأنواع، ووسيط أخطاء متنمّط يعمل شبكة أمان مركزية. ثم تكامل النظام: قاعدة البيانات، وواجهات خارجية، وعقد مع الواجهة الأمامية يستهلك الأنواع نفسها بدل أن يعيد تعريفها.",
-   "duration": 20.0,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "kinney-full-stack-typescript--adding-types-to-express-responses-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "إضافة الأنواع إلى Express مع Zod",
-   "title_en": "Adding Types to Express with Zod",
-   "title_px": 88,
-   "byline": "القسم التالي · إضافة الأنواع إلى Express مع Zod",
-   "url": "/book/kinney/full-stack-typescript/typing-express-with-zod-walkthrough/",
-   "note": "Full Stack TypeScript — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "narration": "في الصفحة التالية: إضافة الأنواع إلى Express مع Zod، أي حيث يبدأ التحقق من هذه العقود وقت التشغيل.",
-   "reveal_at": "auto",
-   "duration": 14.0
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-full-stack-typescript--adding-types-to-express-responses-p01",
+      "kicker": "الفكرة",
+      "kicker_en": "The idea",
+      "title": "المخرجات تحتاج أنواعًا كذلك",
+      "title_en": "Outputs need types too",
+      "items": [
+        "كما نمّطت مدخلات الطلب",
+        "نمّط شكل الاستجابة",
+        "فيُفحص فرع الخطأ أيضًا"
+      ],
+      "narration": "تمامًا كما ننمّط مدخلات الطلب، ينبغي أن ننمّط مخرجات الاستجابة لضمان اتساق الواجهة. فتعريف شكل الاستجابة يجعل المدقّق يفحص ما ترسله، لا ما تستقبله فقط، ويمتدّ الفحص إلى فرع الخطأ: الشكل الذي ترسله عند الفشل يجب أن يطابق ما أعلنته، وإلا ظهر الخطأ قبل أن يظهر عند العميل.",
+      "duration": 21.8,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-full-stack-typescript--adding-types-to-express-responses-p02",
+      "kicker": "النمط الموحّد",
+      "kicker_en": "The standard shape",
+      "title": "غلاف واحد ودالتا مساعدة",
+      "title_en": "One envelope, two helpers",
+      "items": [
+        "نجاح وبيانات وخطأ في شكل واحد",
+        "ودالتا إرسال تغلّفان التفاصيل",
+        "فيقلّ التكرار في كل نقطة"
+      ],
+      "narration": "من أجل استجابات متسقة، عرّف نمطًا قياسيًا: غلاف يحمل علم نجاح، وبيانات اختيارية، وكائن خطأ فيه رسالة ورمز وتفاصيل اختيارية. ثم اكتب دالتَي مساعدة للإرسال: واحدة للنجاح وأخرى للخطأ. وبهذا يصير كل مسار سطرًا واحدًا، ويبقى التنسيق موحّدًا، ويقلّ التكرار في كل نقطة نهاية.",
+      "duration": 20.0,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-full-stack-typescript--adding-types-to-express-responses-p03",
+      "kicker": "حدود النوع",
+      "kicker_en": "Where the type ends",
+      "title": "البث والصفحات ليسا بيانات منسّقة",
+      "title_en": "Streams and pages are not JSON",
+      "items": [
+        "ملف يُبثّ لا يمرّ بدالة الإرسال",
+        "وصفحة HTML تُرسل كنص",
+        "فالنوع العام لا يفيد هنا"
+      ],
+      "narration": "يستطيع الإطار إرسال أكثر من بيانات منسّقة، وبالنسبة إلى استجابات البث أو الأنواع المعقّدة فالنوع العام للاستجابة ليس مفيدًا كما هو، لأنك لا تستخدم دالة إرسال البيانات. والأفضل استخدام أنواع اتحادية بحسب نوع المحتوى، أو أنواع معالجات متخصّصة لكل نوع، فيصير واضحًا في كل مسار ما يخرج منه.",
+      "duration": 21.8,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-full-stack-typescript--adding-types-to-express-responses-p04",
+      "kicker": "ما بعد الأساس",
+      "kicker_en": "Beyond the basics",
+      "title": "أنواع موسومة ووسيط أخطاء",
+      "title_en": "Branded types and an error middleware",
+      "items": [
+        "معرّف موسوم لا يُخلط بنص عادي",
+        "ووسيط أخطاء متنمّط شبكة أمان",
+        "وعقود مع القاعدة والواجهة"
+      ],
+      "narration": "بعد الأساسيات تأتي أدوات أقوى: أنواع موسومة للمعرّفات والرموز حتى لا يُخلط معرّف بنص عادي، وسلاسل وسيط آمنة الأنواع، ووسيط أخطاء متنمّط يعمل شبكة أمان مركزية. ثم تكامل النظام: قاعدة البيانات، وواجهات خارجية، وعقد مع الواجهة الأمامية يستهلك الأنواع نفسها بدل أن يعيد تعريفها.",
+      "duration": 20.0,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-full-stack-typescript--adding-types-to-express-responses-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "إضافة الأنواع إلى Express مع Zod",
+      "title_en": "Adding Types to Express with Zod",
+      "title_px": 88,
+      "byline": "القسم التالي · إضافة الأنواع إلى Express مع Zod",
+      "url": "/book/kinney/full-stack-typescript/typing-express-with-zod-walkthrough/",
+      "note": "Full Stack TypeScript — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "في الصفحة التالية: إضافة الأنواع إلى Express مع Zod، أي حيث يبدأ التحقق من هذه العقود وقت التشغيل.",
+      "reveal_at": "auto",
+      "duration": 14.0
+    }
+  ]
 }

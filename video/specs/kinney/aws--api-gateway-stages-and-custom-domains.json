@@ -1,108 +1,108 @@
 {
- "id": "kinney/aws--api-gateway-stages-and-custom-domains",
- "book": "kinney",
- "title": "Stages, Deployments, and Custom Domains (المراحل والنشر والنطاقات المخصّصة)",
- "head_left": "Deploying on AWS (النشر على السحابة)",
- "head_right": "Lecture 3 of 16 (المحاضرة 3 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "size": [
-  1920,
-  1080
- ],
- "fps": 30,
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/kinney/aws--api-gateway-stages-and-custom-domains.md",
-  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
-  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
-  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "kinney-aws--api-gateway-stages-and-custom-domains-p01",
-   "kicker": "ما بعد التطوير",
-   "kicker_en": "Beyond development",
-   "title": "ثلاث حاجات للإنتاج",
-   "title_en": "Three things production needs",
-   "items": [
-    "اسم نطاق يطابق واجهتك الأمامية",
-    "وبيئات منفصلة للتطوير والإنتاج",
-    "وعنوان لا يتغيّر عند إعادة إنشاء الواجهة"
-   ],
-   "narration": "حتى الآن لدى واجهتك مرحلة واحدة وعنوان واحد مولّد تلقائيًا، وهذا يكفي للتطوير. لكن الإنتاج يحتاج إلى المزيد: اسم نطاق مخصّص يطابق واجهتك الأمامية، وبيئات منفصلة للتطوير والإنتاج، وعنوان لا يتغيّر عند إعادة إنشاء الواجهة.",
-   "duration": 15.9,
-   "reveal_at": "auto"
+  "id": "kinney/aws--api-gateway-stages-and-custom-domains",
+  "book": "kinney",
+  "title": "Stages, Deployments, and Custom Domains (المراحل والنشر والنطاقات المخصّصة)",
+  "head_left": "Deploying on AWS (النشر على السحابة)",
+  "head_right": "Lecture 3 of 16 (المحاضرة 3 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "kinney-aws--api-gateway-stages-and-custom-domains-p02",
-   "kicker": "المراحل",
-   "kicker_en": "Stages",
-   "title": "هدف نشر مسمّى",
-   "title_en": "A named deployment target",
-   "items": [
-    "المرحلة الافتراضية تنشر تلقائيًا",
-    "وبلا بادئة في عنوانها",
-    "والمراحل المسمّاة تعزل البيئات"
-   ],
-   "narration": "المرحلة هدف نشر مسمّى لواجهتك، فكّر فيها كفروع بيئات لكل منها عنوان خاص وربما تهيئة خاصة. والمرحلة الافتراضية هي الأبسط: النشر التلقائي مفعّل والتغييرات تسري فورًا ولا بادئة مرحلة في العنوان. وإذا أردت بيئات معزولة تنشئ مراحل مسمّاة، وإذا كانت لديك واجهة واحدة لواجهة أمامية واحدة فالافتراضية كل ما تحتاجه.",
-   "duration": 22.7,
-   "reveal_at": "auto"
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "kinney-aws--api-gateway-stages-and-custom-domains-p03",
-   "kicker": "متغيّرات المرحلة",
-   "kicker_en": "Stage variables",
-   "title": "ما يختلف بين البيئات",
-   "title_en": "What differs between environments",
-   "items": [
-    "قيم تُقرأ من المرحلة لا من الشيفرة",
-    "فتشير كل مرحلة إلى مهادها",
-    "وتبقى الشيفرة واحدة"
-   ],
-   "narration": "متغيّرات المرحلة تتيح لك أن تضع ما يختلف بين البيئات في المرحلة نفسها بدل الشيفرة: اسم الحاوية، أو عنوان قاعدة البيانات، أو مفتاح التهيئة. فتشير كل مرحلة إلى مهادها، وتبقى الشيفرة واحدة ومنشورة في كل مكان. وهذا أرخص من نسختين من الشيفرة تتباعدان مع الوقت.",
-   "duration": 20.5,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/kinney/aws--api-gateway-stages-and-custom-domains.md",
+    "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+    "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+    "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
   },
-  {
-   "template": "section",
-   "id": "kinney-aws--api-gateway-stages-and-custom-domains-p04",
-   "kicker": "النطاق المخصّص",
-   "kicker_en": "Custom domain",
-   "title": "شهادة ثم تعيين ثم سجل",
-   "title_en": "A certificate, a mapping, a record",
-   "items": [
-    "شهادة في المنطقة التي يشترطها الموزّع",
-    "وتعيين يربط المسار بالمرحلة",
-    "وسجل يشير النطاق إلى الموزّع"
-   ],
-   "narration": "النطاق المخصّص ثلاث خطوات مرتبة: شهادة في المنطقة التي يشترطها موزّع المحتوى، ثم تعيين يربط النطاق بالمرحلة وبالمسار، ثم سجل في نظام الأسماء يشير إلى نطاق الموزّع. ولا تبدأ بالسجل، فالترتيب هو ما يجعل الخطوات قابلة للتحقّق واحدة واحدة.",
-   "duration": 17.7,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "kinney-aws--api-gateway-stages-and-custom-domains-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "المصادقة باستخدام API Gateway",
-   "title_en": "Authentication with API Gateway",
-   "title_px": 88,
-   "byline": "القسم التالي · المصادقة باستخدام API Gateway",
-   "url": "/book/kinney/aws/api-gateway-authentication/",
-   "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "narration": "في الصفحة التالية: المصادقة باستخدام API Gateway، وكيف تُحمي الواجهة بعد أن صار لها عنوان.",
-   "reveal_at": "auto",
-   "duration": 14.0
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-aws--api-gateway-stages-and-custom-domains-p01",
+      "kicker": "ما بعد التطوير",
+      "kicker_en": "Beyond development",
+      "title": "ثلاث حاجات للإنتاج",
+      "title_en": "Three things production needs",
+      "items": [
+        "اسم نطاق يطابق واجهتك الأمامية",
+        "وبيئات منفصلة للتطوير والإنتاج",
+        "وعنوان لا يتغيّر عند إعادة إنشاء الواجهة"
+      ],
+      "narration": "حتى الآن لدى واجهتك مرحلة واحدة وعنوان واحد مولّد تلقائيًا، وهذا يكفي للتطوير. لكن الإنتاج يحتاج إلى المزيد: اسم نطاق مخصّص يطابق واجهتك الأمامية، وبيئات منفصلة للتطوير والإنتاج، وعنوان لا يتغيّر عند إعادة إنشاء الواجهة.",
+      "duration": 15.9,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-aws--api-gateway-stages-and-custom-domains-p02",
+      "kicker": "المراحل",
+      "kicker_en": "Stages",
+      "title": "هدف نشر مسمّى",
+      "title_en": "A named deployment target",
+      "items": [
+        "المرحلة الافتراضية تنشر تلقائيًا",
+        "وبلا بادئة في عنوانها",
+        "والمراحل المسمّاة تعزل البيئات"
+      ],
+      "narration": "المرحلة هدف نشر مسمّى لواجهتك، فكّر فيها كفروع بيئات لكل منها عنوان خاص وربما تهيئة خاصة. والمرحلة الافتراضية هي الأبسط: النشر التلقائي مفعّل والتغييرات تسري فورًا ولا بادئة مرحلة في العنوان. وإذا أردت بيئات معزولة تنشئ مراحل مسمّاة، وإذا كانت لديك واجهة واحدة لواجهة أمامية واحدة فالافتراضية كل ما تحتاجه.",
+      "duration": 22.7,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-aws--api-gateway-stages-and-custom-domains-p03",
+      "kicker": "متغيّرات المرحلة",
+      "kicker_en": "Stage variables",
+      "title": "ما يختلف بين البيئات",
+      "title_en": "What differs between environments",
+      "items": [
+        "قيم تُقرأ من المرحلة لا من الشيفرة",
+        "فتشير كل مرحلة إلى مهادها",
+        "وتبقى الشيفرة واحدة"
+      ],
+      "narration": "متغيّرات المرحلة تتيح لك أن تضع ما يختلف بين البيئات في المرحلة نفسها بدل الشيفرة: اسم الحاوية، أو عنوان قاعدة البيانات، أو مفتاح التهيئة. فتشير كل مرحلة إلى مهادها، وتبقى الشيفرة واحدة ومنشورة في كل مكان. وهذا أرخص من نسختين من الشيفرة تتباعدان مع الوقت.",
+      "duration": 20.5,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-aws--api-gateway-stages-and-custom-domains-p04",
+      "kicker": "النطاق المخصّص",
+      "kicker_en": "Custom domain",
+      "title": "شهادة ثم تعيين ثم سجل",
+      "title_en": "A certificate, a mapping, a record",
+      "items": [
+        "شهادة في المنطقة التي يشترطها الموزّع",
+        "وتعيين يربط المسار بالمرحلة",
+        "وسجل يشير النطاق إلى الموزّع"
+      ],
+      "narration": "النطاق المخصّص ثلاث خطوات مرتبة: شهادة في المنطقة التي يشترطها موزّع المحتوى، ثم تعيين يربط النطاق بالمرحلة وبالمسار، ثم سجل في نظام الأسماء يشير إلى نطاق الموزّع. ولا تبدأ بالسجل، فالترتيب هو ما يجعل الخطوات قابلة للتحقّق واحدة واحدة.",
+      "duration": 17.7,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-aws--api-gateway-stages-and-custom-domains-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المصادقة باستخدام API Gateway",
+      "title_en": "Authentication with API Gateway",
+      "title_px": 88,
+      "byline": "القسم التالي · المصادقة باستخدام API Gateway",
+      "url": "/book/kinney/aws/api-gateway-authentication/",
+      "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "في الصفحة التالية: المصادقة باستخدام API Gateway، وكيف تُحمي الواجهة بعد أن صار لها عنوان.",
+      "reveal_at": "auto",
+      "duration": 14.0
+    }
+  ]
 }

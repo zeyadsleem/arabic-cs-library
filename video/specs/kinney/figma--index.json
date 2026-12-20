@@ -1,124 +1,124 @@
 {
- "id": "kinney/figma--index",
- "book": "kinney",
- "title": "Figma for Developers (Figma للمطوّرين)",
- "head_left": "Figma for Developers (Figma للمطوّرين)",
- "head_right": "Lecture 5 of 16 (المحاضرة 5 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "size": [
-  1920,
-  1080
- ],
- "fps": 30,
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/kinney/figma--index.md",
-  "authored": "2026-12-19. This page has a published film and no spec. The spec is reconstructed from the film's own artifacts: the running head, the opening card's eyebrow, title, byline, lede and three stats are read off static/media/kinney/figma--index-poster.jpg; every scene's narration is the film's own caption text from static/media/kinney/figma--index.ar.vtt; and the five durations are that film's cue times (55.97 + 27.12 + 40.96 + 13.56 + 14.50 = 152.11 s, which is the row's 2:32).",
-  "cards": "Scene 1 is the poster card verbatim, including its title template. Scenes 2 to 4 are written to the narration those blocks carry, because the poster holds scene 1 only and the film's own copy for the later cards was not recoverable.",
-  "durations": "Measured from the caption timings, not from audio.",
-  "closing": "the film hands forward to the next chapter (cues 32-34), so the closing card points at the full-stack-typescript chapter index, which has a film, rather than at this chapter's first section."
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "title",
-   "id": "kinney-figma--index-p01",
-   "title_px": 72,
-   "eyebrow": "Figma for Developers",
-   "eyebrow_en": "Figma للمطوّرين",
-   "title": "جسر بين التصميم والتطوير",
-   "title_en": "A bridge between design and code",
-   "byline": "Steve Kinney · الدورة الخامسة في هذا الكتاب",
-   "lede": "لماذا ينظر مهندس الواجهة الأمامية إلى Figma بعين مختلفة.",
-   "stats": [
+  "id": "kinney/figma--index",
+  "book": "kinney",
+  "title": "Figma for Developers (Figma للمطوّرين)",
+  "head_left": "Figma for Developers (Figma للمطوّرين)",
+  "head_right": "Lecture 5 of 16 (المحاضرة 5 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/figma--index.md",
+    "authored": "2026-12-19. This page has a published film and no spec. The spec is reconstructed from the film's own artifacts: the running head, the opening card's eyebrow, title, byline, lede and three stats are read off static/media/kinney/figma--index-poster.jpg; every scene's narration is the film's own caption text from static/media/kinney/figma--index.ar.vtt; and the five durations are that film's cue times (55.97 + 27.12 + 40.96 + 13.56 + 14.50 = 152.11 s, which is the row's 2:32).",
+    "cards": "Scene 1 is the poster card verbatim, including its title template. Scenes 2 to 4 are written to the narration those blocks carry, because the poster holds scene 1 only and the film's own copy for the later cards was not recoverable.",
+    "durations": "Measured from the caption timings, not from audio.",
+    "closing": "the film hands forward to the next chapter (cues 32-34), so the closing card points at the full-stack-typescript chapter index, which has a film, rather than at this chapter's first section."
+  },
+  "version": 1,
+  "scenes": [
     {
-     "value": "4",
-     "label": "مهارات تخرج بها"
+      "template": "title",
+      "id": "kinney-figma--index-p01",
+      "title_px": 72,
+      "eyebrow": "Figma for Developers",
+      "eyebrow_en": "Figma للمطوّرين",
+      "title": "جسر بين التصميم والتطوير",
+      "title_en": "A bridge between design and code",
+      "byline": "Steve Kinney · الدورة الخامسة في هذا الكتاب",
+      "lede": "لماذا ينظر مهندس الواجهة الأمامية إلى Figma بعين مختلفة.",
+      "stats": [
+        {
+          "value": "4",
+          "label": "مهارات تخرج بها"
+        },
+        {
+          "value": "2",
+          "label": "متطلبان لا غير"
+        },
+        {
+          "value": "1",
+          "label": "ملف مشروع مشترك"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "هذه دورة Figma، لكنها ليست عن التصميم وحده. الفكرة أن نبني جسرًا بين التصميم والتطوير، جسرًا يجعل التعاون أسهل، ويجعل تنفيذ التصميم في الشيفرة أمرًا طبيعيًا. معظم المحتوى المنتشر عن Figma كتبه مصممون وللمصممين، وهذه الدورة تأخذ زاوية أخرى: زاوية مهندس الواجهة الأمامية أو مهندس الويب الكامل. وإلى جانب استخدام الأداة سنتعلّم كيف يصل التصميم إلى التطبيق. لن تتعلم استخدام Figma فحسب، بل أن تكون متعاونًا أفضل مع المصممين عند تسليم التصميم، وأن تملك المهارات التي تنقل تصميم Figma إلى تطبيقك. وهذه هي الفائدة التي تبقى بعد الدورة.",
+      "duration": 55.97
     },
     {
-     "value": "2",
-     "label": "متطلبان لا غير"
+      "template": "section",
+      "id": "kinney-figma--index-p02",
+      "title_px": 94,
+      "kicker": "ما تخرج به",
+      "kicker_en": "What you leave with",
+      "title": "ثلاث قدرات تبقى",
+      "title_en": "Three things that stay",
+      "items": [
+        "تفهم كيف تُترجم التصميمات إلى شيفرة",
+        "وتساهم في نظام تصميم",
+        "وتعمل مع المصممين بفعالية"
+      ],
+      "reveal_at": "auto",
+      "narration": "بنهاية الدورة ستفهم كيف تترجم التصميمات إلى شيفرة، وكيف تساهم في نظام تصميم، وكيف تعمل مع المصممين بفعالية. وإن كنت مصممًا فهذه الدورة لك أيضًا: ستتعلم كيف تنظّم تصميماتك لتريح المطوّرين، فتنظيمك للتصميم يوفّر على المطوّر وقتًا.",
+      "duration": 27.12
     },
     {
-     "value": "1",
-     "label": "ملف مشروع مشترك"
+      "template": "section",
+      "id": "kinney-figma--index-p03",
+      "title_px": 94,
+      "kicker": "ما تحتاجه",
+      "kicker_en": "What you need",
+      "title": "حساب ومتصفح لا أكثر",
+      "title_en": "An account and a browser, nothing more",
+      "items": [
+        "حساب Figma ومتصفح ويب",
+        "واختياريًا تطبيق سطح المكتب",
+        "وإضافة Figma لمحرّر الشيفرة"
+      ],
+      "reveal_at": "auto",
+      "narration": "المتطلبات قليلة: حساب Figma ومتصفح ويب، لا أكثر، واختياريًا تطبيق سطح المكتب وإضافة Figma لمحرّر الشيفرة. بعض الميزات تحتاج اشتراكًا مدفوعًا، مثل وضع التطوير وأوضاع المتغيّرات، ولا يُتوقع منك اشتراك مدفوع، بل سنستكشفها حيث تسمح الخطة المجانية. وسنعمل على ملف مشروع واحد طوال الدورة، فاصنع نسخة منه وتابع معنا: النسخة تحفظ تجاربك وتبقيك قريبًا من الأصل.",
+      "duration": 40.96
+    },
+    {
+      "template": "section",
+      "id": "kinney-figma--index-p04",
+      "title_px": 94,
+      "kicker": "الخلاصة",
+      "kicker_en": "In short",
+      "title": "جسر لا أداة رسم",
+      "title_en": "A bridge, not a drawing tool",
+      "items": [
+        "تخرج بمهارة تنفيذ التصميم في الشيفرة",
+        "وبقدرة على التعاون مع المصممين بوضوح",
+        "وبملف مشروع يخصّك"
+      ],
+      "reveal_at": "auto",
+      "narration": "الخلاصة أن Figma للمطوّر جسر لا أداة رسم: تخرج منها بمهارة تنفيذ التصميم في الشيفرة، وبقدرة على التعاون مع المصممين بوضوح.",
+      "duration": 13.56
+    },
+    {
+      "template": "closing",
+      "id": "kinney-figma--index-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "TypeScript للويب الكامل",
+      "title_en": "Full-Stack TypeScript",
+      "title_px": 88,
+      "byline": "القسم التالي · الفيديو السادس · TypeScript للويب الكامل",
+      "url": "/book/kinney/full-stack-typescript/index/",
+      "note": "Figma for Developers — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "reveal_at": "auto",
+      "narration": "بهذا تنتهي النظرة العامة على Figma. والفصل التالي ينتقل إلى TypeScript للويب الكامل، حيث تلتقي الواجهة بالخادم في مشروع واحد.",
+      "duration": 14.5
     }
-   ],
-   "reveal_at": "auto",
-   "narration": "هذه دورة Figma، لكنها ليست عن التصميم وحده. الفكرة أن نبني جسرًا بين التصميم والتطوير، جسرًا يجعل التعاون أسهل، ويجعل تنفيذ التصميم في الشيفرة أمرًا طبيعيًا. معظم المحتوى المنتشر عن Figma كتبه مصممون وللمصممين، وهذه الدورة تأخذ زاوية أخرى: زاوية مهندس الواجهة الأمامية أو مهندس الويب الكامل. وإلى جانب استخدام الأداة سنتعلّم كيف يصل التصميم إلى التطبيق. لن تتعلم استخدام Figma فحسب، بل أن تكون متعاونًا أفضل مع المصممين عند تسليم التصميم، وأن تملك المهارات التي تنقل تصميم Figma إلى تطبيقك. وهذه هي الفائدة التي تبقى بعد الدورة.",
-   "duration": 55.97
-  },
-  {
-   "template": "section",
-   "id": "kinney-figma--index-p02",
-   "title_px": 94,
-   "kicker": "ما تخرج به",
-   "kicker_en": "What you leave with",
-   "title": "ثلاث قدرات تبقى",
-   "title_en": "Three things that stay",
-   "items": [
-    "تفهم كيف تُترجم التصميمات إلى شيفرة",
-    "وتساهم في نظام تصميم",
-    "وتعمل مع المصممين بفعالية"
-   ],
-   "reveal_at": "auto",
-   "narration": "بنهاية الدورة ستفهم كيف تترجم التصميمات إلى شيفرة، وكيف تساهم في نظام تصميم، وكيف تعمل مع المصممين بفعالية. وإن كنت مصممًا فهذه الدورة لك أيضًا: ستتعلم كيف تنظّم تصميماتك لتريح المطوّرين، فتنظيمك للتصميم يوفّر على المطوّر وقتًا.",
-   "duration": 27.12
-  },
-  {
-   "template": "section",
-   "id": "kinney-figma--index-p03",
-   "title_px": 94,
-   "kicker": "ما تحتاجه",
-   "kicker_en": "What you need",
-   "title": "حساب ومتصفح لا أكثر",
-   "title_en": "An account and a browser, nothing more",
-   "items": [
-    "حساب Figma ومتصفح ويب",
-    "واختياريًا تطبيق سطح المكتب",
-    "وإضافة Figma لمحرّر الشيفرة"
-   ],
-   "reveal_at": "auto",
-   "narration": "المتطلبات قليلة: حساب Figma ومتصفح ويب، لا أكثر، واختياريًا تطبيق سطح المكتب وإضافة Figma لمحرّر الشيفرة. بعض الميزات تحتاج اشتراكًا مدفوعًا، مثل وضع التطوير وأوضاع المتغيّرات، ولا يُتوقع منك اشتراك مدفوع، بل سنستكشفها حيث تسمح الخطة المجانية. وسنعمل على ملف مشروع واحد طوال الدورة، فاصنع نسخة منه وتابع معنا: النسخة تحفظ تجاربك وتبقيك قريبًا من الأصل.",
-   "duration": 40.96
-  },
-  {
-   "template": "section",
-   "id": "kinney-figma--index-p04",
-   "title_px": 94,
-   "kicker": "الخلاصة",
-   "kicker_en": "In short",
-   "title": "جسر لا أداة رسم",
-   "title_en": "A bridge, not a drawing tool",
-   "items": [
-    "تخرج بمهارة تنفيذ التصميم في الشيفرة",
-    "وبقدرة على التعاون مع المصممين بوضوح",
-    "وبملف مشروع يخصّك"
-   ],
-   "reveal_at": "auto",
-   "narration": "الخلاصة أن Figma للمطوّر جسر لا أداة رسم: تخرج منها بمهارة تنفيذ التصميم في الشيفرة، وبقدرة على التعاون مع المصممين بوضوح.",
-   "duration": 13.56
-  },
-  {
-   "template": "closing",
-   "id": "kinney-figma--index-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "TypeScript للويب الكامل",
-   "title_en": "Full-Stack TypeScript",
-   "title_px": 88,
-   "byline": "القسم التالي · الفيديو السادس · TypeScript للويب الكامل",
-   "url": "/book/kinney/full-stack-typescript/index/",
-   "note": "Figma for Developers — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "reveal_at": "auto",
-   "narration": "بهذا تنتهي النظرة العامة على Figma. والفصل التالي ينتقل إلى TypeScript للويب الكامل، حيث تلتقي الواجهة بالخادم في مشروع واحد.",
-   "duration": 14.5
-  }
- ]
+  ]
 }

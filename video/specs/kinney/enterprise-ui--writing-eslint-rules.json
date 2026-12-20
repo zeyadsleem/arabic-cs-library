@@ -1,108 +1,108 @@
 {
- "id": "kinney/enterprise-ui--writing-eslint-rules",
- "book": "kinney",
- "title": "Writing Our Own ESLint Rules (كتابة قواعد ESLint الخاصة بنا)",
- "head_left": "Enterprise UI (واجهات المؤسسات)",
- "head_right": "Lecture 4 of 16 (المحاضرة 4 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "size": [
-  1920,
-  1080
- ],
- "fps": 30,
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/kinney/enterprise-ui--writing-eslint-rules.md",
-  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
-  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
-  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "kinney-enterprise-ui--writing-eslint-rules-p01",
-   "kicker": "البداية الرخيصة",
-   "kicker_en": "The cheap start",
-   "title": "أرخص إنفاذ يكفي",
-   "title_en": "The cheapest enforcement that works",
-   "items": [
-    "معظم الأفكار إعداد لا قاعدة",
-    "أو حظر بنمط تركيبي",
-    "بمحدِّد جاهز بلا إضافة"
-   ],
-   "narration": "كتابة القاعدة تبدو أغرب مما هي: شيفرة تمشي في شجرة نحو مجردة وتقرّر إن كان هناك خطأ وتبلّغ عن إصلاح. والحيلة ليست كيف تكتبها بل متى تكون الأداة الصحيحة. فعدد مفاجئ من أفكار «نحتاج قاعدة» ليس إلا إعدادًا، أو حظرًا بنمط تركيبي يُعبَّر عنه بمحدِّد جاهز دون إضافة.",
-   "duration": 21.8,
-   "reveal_at": "auto"
+  "id": "kinney/enterprise-ui--writing-eslint-rules",
+  "book": "kinney",
+  "title": "Writing Our Own ESLint Rules (كتابة قواعد ESLint الخاصة بنا)",
+  "head_left": "Enterprise UI (واجهات المؤسسات)",
+  "head_right": "Lecture 4 of 16 (المحاضرة 4 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "kinney-enterprise-ui--writing-eslint-rules-p02",
-   "kicker": "متى تستحق",
-   "kicker_en": "When it earns its place",
-   "title": "أربعة أسباب لا أكثر",
-   "title_en": "Four reasons, no more",
-   "items": [
-    "سياسة خاصة بمشروعك",
-    "أو سياق غير بسيط أو إصلاح آمن",
-    "أو فحص يعرف الأنواع"
-   ],
-   "narration": "تستحق القاعدة الجهد في أربعة مواضع: سياسة خاصة بمشروعك لا تخص غيرك، أو سياق غير بسيط يحتاج تحليلًا حول العقدة، أو إصلاح تلقائي آمن واقتراحات، أو فحص يعرف الأنواع. وحين تخرج عن هذه الأربعة فغالبًا تكفي المحدِّدات، والقاعدة المكتوبة بلا داعٍ تصير عفريت سياسات هشًّا يكرهه الجميع.",
-   "duration": 21.4,
-   "reveal_at": "auto"
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "kinney-enterprise-ui--writing-eslint-rules-p03",
-   "kicker": "الواجهة",
-   "kicker_en": "The interface",
-   "title": "عصر الإعداد المسطح",
-   "title_en": "The flat-config era",
-   "items": [
-    "القاعدة كائن فيه وصف وإنشاء",
-    "وأدوات انتقلت إلى مصدر الشيفرة",
-    "واختبار بأسماء وخيارات جديدة"
-   ],
-   "narration": "الكتابة اليوم للإعداد المسطح: القاعدة كائن فيه وصف ودالة إنشاء، لا دالة مسطّحة كما كان. ونُقلت أدوات كثيرة من السياق إلى مصدر الشيفرة، فمن رأى خطأ توقّف دالة النطاق فليعلم أن الإضافة لم تُحدَّث. وفي الاختبار تغيّرت الأسماء: خيارات اللغة بدل خيارات المحلّل، وتحقق أشدّ على الرسائل والاقتراحات.",
-   "duration": 21.8,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/kinney/enterprise-ui--writing-eslint-rules.md",
+    "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+    "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+    "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
   },
-  {
-   "template": "section",
-   "id": "kinney-enterprise-ui--writing-eslint-rules-p04",
-   "kicker": "الشكل",
-   "kicker_en": "The shape",
-   "title": "وصف وزوار ومعرّفات",
-   "title_en": "Meta, visitors, message ids",
-   "items": [
-    "معرّفات رسائل لا نصوص مكتوبة",
-    "وإعلان الاقتراحات والمخطط",
-    "وزائر واحد بمحدِّد"
-   ],
-   "narration": "شكل القاعدة: وصف يحدّد النوع والتوثيق والرسائل والمخطط والقيم الافتراضية، ودالة إنشاء تعيد خريطة زوار. والقاعدة الجيدة تستخدم معرّفات رسائل لا نصوصًا مكتوبة، وتعلن أنها تصدر اقتراحات، وتستمع بمحدِّد واحد بدل كومة شروط متداخلة، وتعتمد القيم الافتراضية بدل دمجها يدويًا في كل مرة.",
-   "duration": 19.5,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "kinney-enterprise-ui--writing-eslint-rules-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "التدقيق المعماري",
-   "title_en": "Architectural Linting",
-   "title_px": 88,
-   "byline": "القسم التالي · تمرين 6: التدقيق المعماري",
-   "url": "/book/kinney/enterprise-ui/architectural-linting-exercise/",
-   "note": "Enterprise UI — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "narration": "في الصفحة التالية: تمرين 6، التدقيق المعماري، أي القاعدة نفسها مطبَّقة على حدود الحزم.",
-   "reveal_at": "auto",
-   "duration": 14.0
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-enterprise-ui--writing-eslint-rules-p01",
+      "kicker": "البداية الرخيصة",
+      "kicker_en": "The cheap start",
+      "title": "أرخص إنفاذ يكفي",
+      "title_en": "The cheapest enforcement that works",
+      "items": [
+        "معظم الأفكار إعداد لا قاعدة",
+        "أو حظر بنمط تركيبي",
+        "بمحدِّد جاهز بلا إضافة"
+      ],
+      "narration": "كتابة القاعدة تبدو أغرب مما هي: شيفرة تمشي في شجرة نحو مجردة وتقرّر إن كان هناك خطأ وتبلّغ عن إصلاح. والحيلة ليست كيف تكتبها بل متى تكون الأداة الصحيحة. فعدد مفاجئ من أفكار «نحتاج قاعدة» ليس إلا إعدادًا، أو حظرًا بنمط تركيبي يُعبَّر عنه بمحدِّد جاهز دون إضافة.",
+      "duration": 21.8,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-enterprise-ui--writing-eslint-rules-p02",
+      "kicker": "متى تستحق",
+      "kicker_en": "When it earns its place",
+      "title": "أربعة أسباب لا أكثر",
+      "title_en": "Four reasons, no more",
+      "items": [
+        "سياسة خاصة بمشروعك",
+        "أو سياق غير بسيط أو إصلاح آمن",
+        "أو فحص يعرف الأنواع"
+      ],
+      "narration": "تستحق القاعدة الجهد في أربعة مواضع: سياسة خاصة بمشروعك لا تخص غيرك، أو سياق غير بسيط يحتاج تحليلًا حول العقدة، أو إصلاح تلقائي آمن واقتراحات، أو فحص يعرف الأنواع. وحين تخرج عن هذه الأربعة فغالبًا تكفي المحدِّدات، والقاعدة المكتوبة بلا داعٍ تصير عفريت سياسات هشًّا يكرهه الجميع.",
+      "duration": 21.4,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-enterprise-ui--writing-eslint-rules-p03",
+      "kicker": "الواجهة",
+      "kicker_en": "The interface",
+      "title": "عصر الإعداد المسطح",
+      "title_en": "The flat-config era",
+      "items": [
+        "القاعدة كائن فيه وصف وإنشاء",
+        "وأدوات انتقلت إلى مصدر الشيفرة",
+        "واختبار بأسماء وخيارات جديدة"
+      ],
+      "narration": "الكتابة اليوم للإعداد المسطح: القاعدة كائن فيه وصف ودالة إنشاء، لا دالة مسطّحة كما كان. ونُقلت أدوات كثيرة من السياق إلى مصدر الشيفرة، فمن رأى خطأ توقّف دالة النطاق فليعلم أن الإضافة لم تُحدَّث. وفي الاختبار تغيّرت الأسماء: خيارات اللغة بدل خيارات المحلّل، وتحقق أشدّ على الرسائل والاقتراحات.",
+      "duration": 21.8,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-enterprise-ui--writing-eslint-rules-p04",
+      "kicker": "الشكل",
+      "kicker_en": "The shape",
+      "title": "وصف وزوار ومعرّفات",
+      "title_en": "Meta, visitors, message ids",
+      "items": [
+        "معرّفات رسائل لا نصوص مكتوبة",
+        "وإعلان الاقتراحات والمخطط",
+        "وزائر واحد بمحدِّد"
+      ],
+      "narration": "شكل القاعدة: وصف يحدّد النوع والتوثيق والرسائل والمخطط والقيم الافتراضية، ودالة إنشاء تعيد خريطة زوار. والقاعدة الجيدة تستخدم معرّفات رسائل لا نصوصًا مكتوبة، وتعلن أنها تصدر اقتراحات، وتستمع بمحدِّد واحد بدل كومة شروط متداخلة، وتعتمد القيم الافتراضية بدل دمجها يدويًا في كل مرة.",
+      "duration": 19.5,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-enterprise-ui--writing-eslint-rules-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "التدقيق المعماري",
+      "title_en": "Architectural Linting",
+      "title_px": 88,
+      "byline": "القسم التالي · تمرين 6: التدقيق المعماري",
+      "url": "/book/kinney/enterprise-ui/architectural-linting-exercise/",
+      "note": "Enterprise UI — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "في الصفحة التالية: تمرين 6، التدقيق المعماري، أي القاعدة نفسها مطبَّقة على حدود الحزم.",
+      "reveal_at": "auto",
+      "duration": 14.0
+    }
+  ]
 }

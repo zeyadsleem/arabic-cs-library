@@ -1,108 +1,108 @@
 {
- "id": "kinney/ai-development--claude-code-commands",
- "book": "kinney",
- "title": "Claude Code Commands and Skills (أوامر Claude Code ومهاراته)",
- "head_left": "Developing with AI Tools (التطوير بالذكاء الاصطناعي)",
- "head_right": "Lecture 1 of 16 (المحاضرة 1 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "size": [
-  1920,
-  1080
- ],
- "fps": 30,
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/kinney/ai-development--claude-code-commands.md",
-  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
-  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
-  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "kinney-ai-development--claude-code-commands-p01",
-   "kicker": "ما تغيّر",
-   "kicker_en": "What changed",
-   "title": "المهارة صارت الشكل الأساسي",
-   "title_en": "The skill is now the main shape",
-   "items": [
-    "المهارات تغلّف سير العمل القابل لإعادة الاستخدام",
-    "الأوامر المخصّصة ما زالت تعمل",
-    "لكن سير العمل الجديد الجوهري ينبغي أن يصير مهارة"
-   ],
-   "narration": "صارت المهارات هي الطريقة الأساسية لتغليف سير العمل القابل لإعادة الاستخدام في Claude Code. والأوامر المخصّصة ما زالت تعمل، لكن سير العمل الجديد الجوهري ينبغي أن يصير مهارة في العادة، لا أمرًا آخر يُضاف إلى القائمة.",
-   "duration": 16.4,
-   "reveal_at": "auto"
+  "id": "kinney/ai-development--claude-code-commands",
+  "book": "kinney",
+  "title": "Claude Code Commands and Skills (أوامر Claude Code ومهاراته)",
+  "head_left": "Developing with AI Tools (التطوير بالذكاء الاصطناعي)",
+  "head_right": "Lecture 1 of 16 (المحاضرة 1 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "kinney-ai-development--claude-code-commands-p02",
-   "kicker": "ما تحمله المهارة",
-   "kicker_en": "What a skill holds",
-   "title": "أكثر من ملف واحد",
-   "title_en": "More than one file",
-   "items": [
-    "تعليمات وسكربتات ومراجع",
-    "أدوات مسموحة وأدوات ممنوعة",
-    "وتفضيلات النموذج والجهد والخطّافات"
-   ],
-   "narration": "تستطيع المهارة أن تتضمّن الترويسة والتعليمات والسكربتات والمراجع والموجودات والأدوات المسموح بها والأدوات الممنوعة وتفضيلات النموذج والجهد والخطّافات وتهيئة الوكيل. وهذا ما يجعلها أفضل من الأمر حين يحتاج سير العمل أكثر من ملف واحد.",
-   "duration": 15.5,
-   "reveal_at": "auto"
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "kinney-ai-development--claude-code-commands-p03",
-   "kicker": "متى يكفي الأمر",
-   "kicker_en": "When a command is enough",
-   "title": "اختصار لطلب واحد",
-   "title_en": "A shortcut for one prompt",
-   "items": [
-    "الأمر الصغير اختصار لطلب واحد",
-    "فإن نما إلى خطوات أو أمثلة أو سياسة أدوات فانقله",
-    "واستخدم المهارات المدمجة قبل أن تكتب نسختك"
-   ],
-   "narration": "استخدم مجلد الأوامر لأمر شرطة مائلة صغير هو في الأغلب اختصار لطلب. وإذا نما ليشمل خطوات أو أمثلة أو سياسة أدوات، فانقله إلى مهارة. ويشحن Claude Code مهارات مدمجة للمراجعة والدفعات والتشخيص، فاستخدمها قبل أن تكتب نسختك، ولا تكتب مهارة إلا حين تكون للمستودع أعراف محلية لا تعرفها المهارة المرفقة.",
-   "duration": 22.7,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/kinney/ai-development--claude-code-commands.md",
+    "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+    "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+    "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
   },
-  {
-   "template": "section",
-   "id": "kinney-ai-development--claude-code-commands-p04",
-   "kicker": "الترحيل",
-   "kicker_en": "Migration",
-   "title": "انقل ثم احذف القديم",
-   "title_en": "Move it, then delete the old one",
-   "items": [
-    "أنشئ ملف المهارة وانقل إليه التعليمات",
-    "أضف سكربتات ومراجع بدلًا من إطالة نقطة الدخول",
-    "واحذف ملفات الأوامر البالية"
-   ],
-   "narration": "عند ترحيل أمر: أنشئ مجلد المهارة وملفها، وانقل تعليمات الأمر إليه، وأضف سكربتات أو مراجع بدلًا من إطالة نقطة الدخول، وأبقِ اسم أمر الشرطة المائلة فقط إذا كان المستخدمون يعتمدون عليه، ثم احذف ملفات الأوامر البالية. ولا تُبقِ نسختين من التعليمات نفسها، فتعليمات الوكيل المكرّرة تنحرف سريعًا.",
-   "duration": 21.4,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "kinney-ai-development--claude-code-commands-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "خطّافات Claude Code",
-   "title_en": "Claude Code's Hooks",
-   "title_px": 88,
-   "byline": "القسم التالي · خطّافات Claude Code",
-   "url": "/book/kinney/ai-development/claude-code-hooks/",
-   "note": "Developing with AI Tools — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "narration": "في الصفحة التالية: خطّافات Claude Code، وكيف تُربط بشيفرة تُنفَّذ عند أحداث الجلسة.",
-   "reveal_at": "auto",
-   "duration": 14.0
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-ai-development--claude-code-commands-p01",
+      "kicker": "ما تغيّر",
+      "kicker_en": "What changed",
+      "title": "المهارة صارت الشكل الأساسي",
+      "title_en": "The skill is now the main shape",
+      "items": [
+        "المهارات تغلّف سير العمل القابل لإعادة الاستخدام",
+        "الأوامر المخصّصة ما زالت تعمل",
+        "لكن سير العمل الجديد الجوهري ينبغي أن يصير مهارة"
+      ],
+      "narration": "صارت المهارات هي الطريقة الأساسية لتغليف سير العمل القابل لإعادة الاستخدام في Claude Code. والأوامر المخصّصة ما زالت تعمل، لكن سير العمل الجديد الجوهري ينبغي أن يصير مهارة في العادة، لا أمرًا آخر يُضاف إلى القائمة.",
+      "duration": 16.4,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-ai-development--claude-code-commands-p02",
+      "kicker": "ما تحمله المهارة",
+      "kicker_en": "What a skill holds",
+      "title": "أكثر من ملف واحد",
+      "title_en": "More than one file",
+      "items": [
+        "تعليمات وسكربتات ومراجع",
+        "أدوات مسموحة وأدوات ممنوعة",
+        "وتفضيلات النموذج والجهد والخطّافات"
+      ],
+      "narration": "تستطيع المهارة أن تتضمّن الترويسة والتعليمات والسكربتات والمراجع والموجودات والأدوات المسموح بها والأدوات الممنوعة وتفضيلات النموذج والجهد والخطّافات وتهيئة الوكيل. وهذا ما يجعلها أفضل من الأمر حين يحتاج سير العمل أكثر من ملف واحد.",
+      "duration": 15.5,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-ai-development--claude-code-commands-p03",
+      "kicker": "متى يكفي الأمر",
+      "kicker_en": "When a command is enough",
+      "title": "اختصار لطلب واحد",
+      "title_en": "A shortcut for one prompt",
+      "items": [
+        "الأمر الصغير اختصار لطلب واحد",
+        "فإن نما إلى خطوات أو أمثلة أو سياسة أدوات فانقله",
+        "واستخدم المهارات المدمجة قبل أن تكتب نسختك"
+      ],
+      "narration": "استخدم مجلد الأوامر لأمر شرطة مائلة صغير هو في الأغلب اختصار لطلب. وإذا نما ليشمل خطوات أو أمثلة أو سياسة أدوات، فانقله إلى مهارة. ويشحن Claude Code مهارات مدمجة للمراجعة والدفعات والتشخيص، فاستخدمها قبل أن تكتب نسختك، ولا تكتب مهارة إلا حين تكون للمستودع أعراف محلية لا تعرفها المهارة المرفقة.",
+      "duration": 22.7,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-ai-development--claude-code-commands-p04",
+      "kicker": "الترحيل",
+      "kicker_en": "Migration",
+      "title": "انقل ثم احذف القديم",
+      "title_en": "Move it, then delete the old one",
+      "items": [
+        "أنشئ ملف المهارة وانقل إليه التعليمات",
+        "أضف سكربتات ومراجع بدلًا من إطالة نقطة الدخول",
+        "واحذف ملفات الأوامر البالية"
+      ],
+      "narration": "عند ترحيل أمر: أنشئ مجلد المهارة وملفها، وانقل تعليمات الأمر إليه، وأضف سكربتات أو مراجع بدلًا من إطالة نقطة الدخول، وأبقِ اسم أمر الشرطة المائلة فقط إذا كان المستخدمون يعتمدون عليه، ثم احذف ملفات الأوامر البالية. ولا تُبقِ نسختين من التعليمات نفسها، فتعليمات الوكيل المكرّرة تنحرف سريعًا.",
+      "duration": 21.4,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-ai-development--claude-code-commands-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "خطّافات Claude Code",
+      "title_en": "Claude Code's Hooks",
+      "title_px": 88,
+      "byline": "القسم التالي · خطّافات Claude Code",
+      "url": "/book/kinney/ai-development/claude-code-hooks/",
+      "note": "Developing with AI Tools — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "في الصفحة التالية: خطّافات Claude Code، وكيف تُربط بشيفرة تُنفَّذ عند أحداث الجلسة.",
+      "reveal_at": "auto",
+      "duration": 14.0
+    }
+  ]
 }

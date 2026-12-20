@@ -1,108 +1,108 @@
 {
- "id": "kinney/ai-development-setup--why-systems",
- "book": "kinney",
- "title": "Towards Systems Thinking (نحو التفكير المنظومي)",
- "head_left": "AI Development Setup (تهيئة بيئة التطوير)",
- "head_right": "Lecture 2 of 16 (المحاضرة 2 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "size": [
-  1920,
-  1080
- ],
- "fps": 30,
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/kinney/ai-development-setup--why-systems.md",
-  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
-  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
-  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "kinney-ai-development-setup--why-systems-p01",
-   "kicker": "نموذج ومنصة",
-   "kicker_en": "Model and harness",
-   "title": "ما يحيط النموذج هو المنظومة",
-   "title_en": "What surrounds the model is the system",
-   "items": [
-    "النموذج يقترح الخطوة التالية",
-    "والمنصة تنفّذها وتوفّر الأدوات والسياق",
-    "وما يهمّ هو النظام لا النموذج"
-   ],
-   "narration": "غالبًا ما يُخلط بين النموذج والمنصة. فالنموذج يقترح الخطوة التالية: اقرأ هذا الملف، عدّل تلك الدالة، شغّل الاختبارات. والمنصة هي البرنامج المحيط به الذي ينفّذ تلك الخطوات ويوفّر الأدوات والسياق والأذونات والخطّافات. ولا تستطيع تعديل شيفرة المنصة، لكنك تستطيع ضبط كل شيء حولها تقريبًا، وحين أقول المنظومة أعني ذلك كله مجتمعًا.",
-   "duration": 23.2,
-   "reveal_at": "auto"
+  "id": "kinney/ai-development-setup--why-systems",
+  "book": "kinney",
+  "title": "Towards Systems Thinking (نحو التفكير المنظومي)",
+  "head_left": "AI Development Setup (تهيئة بيئة التطوير)",
+  "head_right": "Lecture 2 of 16 (المحاضرة 2 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "kinney-ai-development-setup--why-systems-p02",
-   "kicker": "الحلقة المغلقة",
-   "kicker_en": "The closed loop",
-   "title": "المعيّن هو اللعبة كلها",
-   "title_en": "The diamond is the whole game",
-   "items": [
-    "انظر ثم اختر ثم افعل ثم انظر",
-    "وإن لم تنتهِ فاختر خطوة جديدة",
-    "فإن كان الفحص حتميًا دار الوكيل وحده"
-   ],
-   "narration": "أصغر حلقة تستطيع التحقق من عملها: ينظر الوكيل إلى الحالة الراهنة، الشيفرة وخرج الاختبار، ويقوم بخطوة، ثم ينظر مرة أخرى، فإن لم يكن قد انتهى اختار خطوة جديدة بناءً على ما رآه للتو. وذلك السؤال في نهاية الحلقة هو اللعبة كلها: إن استطعت تحويل «هل فعلنا الشيء؟» إلى شيء حتمي، اختبار أو فحص أو أمر له رمز خروج، استطاع الوكيل أن يدور وحده حتى تكون الإجابة نعم.",
-   "duration": 30.5,
-   "reveal_at": "auto"
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "kinney-ai-development-setup--why-systems-p03",
-   "kicker": "الطلب ليس عقدًا",
-   "kicker_en": "A request is not a contract",
-   "title": "ثلاثة أمور غير محدّدة",
-   "title_en": "Three things left open",
-   "items": [
-    "النتيجة التي تريدها",
-    "ومدى ما يجوز للوكيل أن يمضي إليه",
-    "وما الذي سيثبت أنه نجح"
-   ],
-   "narration": "«حسّن إتمام الشراء» طلب، ويترك ثلاثة أمور غير محدّدة: النتيجة التي تريدها، ومدى ما يجوز للوكيل أن يمضي إليه، وما الذي سيثبت أنه نجح. وعقد المهمة يثبّت الثلاثة جميعًا: قلّل إخفاقات الإرسال المكرر دون تغيير دلالات الدفع، وأعد إنتاج الخلل باختبار. الآن هناك سلوك يجب تغييره، وحدّ يجب ألا يُتجاوز، وفحص يفشل قبل الإصلاح ويجب أن ينجح بعده.",
-   "duration": 26.4,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/kinney/ai-development-setup--why-systems.md",
+    "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+    "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+    "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
   },
-  {
-   "template": "section",
-   "id": "kinney-ai-development-setup--why-systems-p04",
-   "kicker": "لا تكن وسيطًا",
-   "kicker_en": "Do not be a meat proxy",
-   "title": "لا تنقل النتيجة بيدك",
-   "title_en": "Do not carry the result yourself",
-   "items": [
-    "تشغّل الاختبار وترى الفشل",
-    "ثم تعيده للوكيل بلا سبب",
-    "فتصير أنت الحلقة بدل أن تكون حاكمًا"
-   ],
-   "narration": "هناك نمط فشل متكرر: يكتب الوكيل شيفرة، فتشغّل الاختبارات وترى الفشل، ثم تعود إلى المحادثة وتنقل الخرج بيدك بدل أن تجعل الوكيل يشغّله بنفسه. فتصير أنت الحلقة المغلقة بدل أن تكون الحاكم عليها، ويصير توفير الوقت صفرًا. اجعل الفحص متاحًا للوكيل، واحتفظ لنفسك بالحكم على النتيجة.",
-   "duration": 20.9,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "kinney-ai-development-setup--why-systems-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "التخطيط وعقود المهام",
-   "title_en": "Planning and Task Contracts",
-   "title_px": 88,
-   "byline": "القسم التالي · التخطيط وعقود المهام",
-   "url": "/book/kinney/ai-development-setup/planning-and-task-contracts/",
-   "note": "AI Development Setup — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "narration": "في الصفحة التالية: التخطيط وعقود المهام، كيف تُكتب المهمة التي يستطيع الوكيل إنجازها.",
-   "reveal_at": "auto",
-   "duration": 14.0
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-ai-development-setup--why-systems-p01",
+      "kicker": "نموذج ومنصة",
+      "kicker_en": "Model and harness",
+      "title": "ما يحيط النموذج هو المنظومة",
+      "title_en": "What surrounds the model is the system",
+      "items": [
+        "النموذج يقترح الخطوة التالية",
+        "والمنصة تنفّذها وتوفّر الأدوات والسياق",
+        "وما يهمّ هو النظام لا النموذج"
+      ],
+      "narration": "غالبًا ما يُخلط بين النموذج والمنصة. فالنموذج يقترح الخطوة التالية: اقرأ هذا الملف، عدّل تلك الدالة، شغّل الاختبارات. والمنصة هي البرنامج المحيط به الذي ينفّذ تلك الخطوات ويوفّر الأدوات والسياق والأذونات والخطّافات. ولا تستطيع تعديل شيفرة المنصة، لكنك تستطيع ضبط كل شيء حولها تقريبًا، وحين أقول المنظومة أعني ذلك كله مجتمعًا.",
+      "duration": 23.2,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-ai-development-setup--why-systems-p02",
+      "kicker": "الحلقة المغلقة",
+      "kicker_en": "The closed loop",
+      "title": "المعيّن هو اللعبة كلها",
+      "title_en": "The diamond is the whole game",
+      "items": [
+        "انظر ثم اختر ثم افعل ثم انظر",
+        "وإن لم تنتهِ فاختر خطوة جديدة",
+        "فإن كان الفحص حتميًا دار الوكيل وحده"
+      ],
+      "narration": "أصغر حلقة تستطيع التحقق من عملها: ينظر الوكيل إلى الحالة الراهنة، الشيفرة وخرج الاختبار، ويقوم بخطوة، ثم ينظر مرة أخرى، فإن لم يكن قد انتهى اختار خطوة جديدة بناءً على ما رآه للتو. وذلك السؤال في نهاية الحلقة هو اللعبة كلها: إن استطعت تحويل «هل فعلنا الشيء؟» إلى شيء حتمي، اختبار أو فحص أو أمر له رمز خروج، استطاع الوكيل أن يدور وحده حتى تكون الإجابة نعم.",
+      "duration": 30.5,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-ai-development-setup--why-systems-p03",
+      "kicker": "الطلب ليس عقدًا",
+      "kicker_en": "A request is not a contract",
+      "title": "ثلاثة أمور غير محدّدة",
+      "title_en": "Three things left open",
+      "items": [
+        "النتيجة التي تريدها",
+        "ومدى ما يجوز للوكيل أن يمضي إليه",
+        "وما الذي سيثبت أنه نجح"
+      ],
+      "narration": "«حسّن إتمام الشراء» طلب، ويترك ثلاثة أمور غير محدّدة: النتيجة التي تريدها، ومدى ما يجوز للوكيل أن يمضي إليه، وما الذي سيثبت أنه نجح. وعقد المهمة يثبّت الثلاثة جميعًا: قلّل إخفاقات الإرسال المكرر دون تغيير دلالات الدفع، وأعد إنتاج الخلل باختبار. الآن هناك سلوك يجب تغييره، وحدّ يجب ألا يُتجاوز، وفحص يفشل قبل الإصلاح ويجب أن ينجح بعده.",
+      "duration": 26.4,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-ai-development-setup--why-systems-p04",
+      "kicker": "لا تكن وسيطًا",
+      "kicker_en": "Do not be a meat proxy",
+      "title": "لا تنقل النتيجة بيدك",
+      "title_en": "Do not carry the result yourself",
+      "items": [
+        "تشغّل الاختبار وترى الفشل",
+        "ثم تعيده للوكيل بلا سبب",
+        "فتصير أنت الحلقة بدل أن تكون حاكمًا"
+      ],
+      "narration": "هناك نمط فشل متكرر: يكتب الوكيل شيفرة، فتشغّل الاختبارات وترى الفشل، ثم تعود إلى المحادثة وتنقل الخرج بيدك بدل أن تجعل الوكيل يشغّله بنفسه. فتصير أنت الحلقة المغلقة بدل أن تكون الحاكم عليها، ويصير توفير الوقت صفرًا. اجعل الفحص متاحًا للوكيل، واحتفظ لنفسك بالحكم على النتيجة.",
+      "duration": 20.9,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-ai-development-setup--why-systems-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "التخطيط وعقود المهام",
+      "title_en": "Planning and Task Contracts",
+      "title_px": 88,
+      "byline": "القسم التالي · التخطيط وعقود المهام",
+      "url": "/book/kinney/ai-development-setup/planning-and-task-contracts/",
+      "note": "AI Development Setup — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "في الصفحة التالية: التخطيط وعقود المهام، كيف تُكتب المهمة التي يستطيع الوكيل إنجازها.",
+      "reveal_at": "auto",
+      "duration": 14.0
+    }
+  ]
 }

@@ -1,108 +1,108 @@
 {
- "id": "kinney/aws--ab-testing-at-the-edge",
- "book": "kinney",
- "title": "A/B Testing at the Edge (اختبار A/B على الحافة)",
- "head_left": "Deploying on AWS (النشر على السحابة)",
- "head_right": "Lecture 3 of 16 (المحاضرة 3 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "size": [
-  1920,
-  1080
- ],
- "fps": 30,
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/kinney/aws--ab-testing-at-the-edge.md",
-  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
-  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
-  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "kinney-aws--ab-testing-at-the-edge-p01",
-   "kicker": "المشكلة",
-   "kicker_en": "The problem",
-   "title": "التبديل بعد التحميل وميض",
-   "title_en": "Switching after load means a flicker",
-   "items": [
-    "مكتبة على جهة العميل تبدّل بعد التحميل",
-    "فوميض وإزاحة وتأخير ودرجة أضعف",
-    "ودوال الحافة تقرّر قبل وصول الاستجابة"
-   ],
-   "narration": "يتضمن اختبار المتغيّرين في الواجهة الأمامية عادةً مكتبة على جهة العميل تبدّل المحتوى بعد تحميل الصفحة، والمشكلة وميض للمحتوى أو إزاحة في التخطيط أو تأخير أثناء تهيئة المكتبة. ودوال الحافة تزيل هذه المشكلة تمامًا: يحدث قرار التوجيه قبل وصول الاستجابة إلى المتصفح، فيحصل المستخدم على نسخة واحدة من الصفحة بلا وميض وبلا حزمة إضافية.",
-   "duration": 24.5,
-   "reveal_at": "auto"
+  "id": "kinney/aws--ab-testing-at-the-edge",
+  "book": "kinney",
+  "title": "A/B Testing at the Edge (اختبار A/B على الحافة)",
+  "head_left": "Deploying on AWS (النشر على السحابة)",
+  "head_right": "Lecture 3 of 16 (المحاضرة 3 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "kinney-aws--ab-testing-at-the-edge-p02",
-   "kicker": "كيف يعمل",
-   "kicker_en": "How it works",
-   "title": "ثلاثة أجزاء",
-   "title_en": "Three parts",
-   "items": [
-    "تخصيص الزائر الجديد لمتغيّر",
-    "وتوجيه العائد حسب ملف تعريف الارتباط",
-    "وإعادة كتابة المسار أو ضبط رأس"
-   ],
-   "narration": "تتكون الآلية من ثلاثة أجزاء: عندما يرسل المستخدم طلبه الأول وليس لديه ملف تعريف ارتباط للتجربة تخصّصه الدالة عشوائيًا لمتغيّر وتضبط الملف، وفي الطلبات اللاحقة تقرأ الدالة الملف وتوجّه إلى المتغيّر نفسه فتصير التجربة متسقة، ثم تعدّل الطلب بإعادة كتابة المسار لتقدّم ملفات مختلفة أو بضبط رأس يستخدمه الأصل.",
-   "duration": 22.3,
-   "reveal_at": "auto"
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "kinney-aws--ab-testing-at-the-edge-p03",
-   "kicker": "التقسيم والتخزين",
-   "kicker_en": "Splits and caching",
-   "title": "نسب لا نصفين فقط",
-   "title_en": "Weights, not only halves",
-   "items": [
-    "يمكن تقسيم الزيارات بنسب مرجّحة",
-    "والكاش يعمل بالمسار المعاد كتابته",
-    "واحترس من ملف ارتباط متلاعب به"
-   ],
-   "narration": "لا يلزم أن يكون التقسيم مناصفة، فالتقسيمات المرجّحة تتيح نسبة صغيرة أولًا ثم توسيعها. والكاش يعمل بالمسار المعاد كتابته، فكل متغيّر يُخزَّن منفصلًا، وهذا ما يجعل النتيجة سريعة. واحترس من ملف تعريف ارتباط متلاعب به بالرجوع إلى متغيّر معروف، فالتطبيع جزء من الدالة لا زيادة عليها.",
-   "duration": 20.9,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/kinney/aws--ab-testing-at-the-edge.md",
+    "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+    "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+    "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
   },
-  {
-   "template": "section",
-   "id": "kinney-aws--ab-testing-at-the-edge-p04",
-   "kicker": "إنهاء التجربة",
-   "kicker_en": "Ending the experiment",
-   "title": "خطة خروج لا تجربة أبدية",
-   "title_en": "An exit plan, not a forever test",
-   "items": [
-    "قرّر قبل البدء ما الذي يقيسه الفوز",
-    "ثم أنهِ التجربة بدمج الفائز",
-    "وأزل الملف والمسار القديم"
-   ],
-   "narration": "قبل أن تبدأ قرّر ما الذي يقيسه الفوز ومتى تنتهي التجربة، وإلا بقيت تجربة أبدية تخدم نسختين إلى ما لا نهاية. وعند الانتهاء ادمج المتغيّر الفائز في المسار العادي، وأزل ملف تعريف الارتباط والمسار القديم، وإلا صار لديك دين تقني صغير اسمه التجربة.",
-   "duration": 19.5,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "kinney-aws--ab-testing-at-the-edge-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "تصحيح دوال الحافة وقيودها",
-   "title_en": "Debugging and Limitations",
-   "title_px": 88,
-   "byline": "القسم التالي · تصحيح دوال الحافة وقيودها",
-   "url": "/book/kinney/aws/edge-function-debugging-and-limitations/",
-   "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "narration": "في الصفحة التالية: تصحيح دوال الحافة وقيودها، وما لا تستطيع دالة الحافة فعله.",
-   "reveal_at": "auto",
-   "duration": 14.0
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-aws--ab-testing-at-the-edge-p01",
+      "kicker": "المشكلة",
+      "kicker_en": "The problem",
+      "title": "التبديل بعد التحميل وميض",
+      "title_en": "Switching after load means a flicker",
+      "items": [
+        "مكتبة على جهة العميل تبدّل بعد التحميل",
+        "فوميض وإزاحة وتأخير ودرجة أضعف",
+        "ودوال الحافة تقرّر قبل وصول الاستجابة"
+      ],
+      "narration": "يتضمن اختبار المتغيّرين في الواجهة الأمامية عادةً مكتبة على جهة العميل تبدّل المحتوى بعد تحميل الصفحة، والمشكلة وميض للمحتوى أو إزاحة في التخطيط أو تأخير أثناء تهيئة المكتبة. ودوال الحافة تزيل هذه المشكلة تمامًا: يحدث قرار التوجيه قبل وصول الاستجابة إلى المتصفح، فيحصل المستخدم على نسخة واحدة من الصفحة بلا وميض وبلا حزمة إضافية.",
+      "duration": 24.5,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-aws--ab-testing-at-the-edge-p02",
+      "kicker": "كيف يعمل",
+      "kicker_en": "How it works",
+      "title": "ثلاثة أجزاء",
+      "title_en": "Three parts",
+      "items": [
+        "تخصيص الزائر الجديد لمتغيّر",
+        "وتوجيه العائد حسب ملف تعريف الارتباط",
+        "وإعادة كتابة المسار أو ضبط رأس"
+      ],
+      "narration": "تتكون الآلية من ثلاثة أجزاء: عندما يرسل المستخدم طلبه الأول وليس لديه ملف تعريف ارتباط للتجربة تخصّصه الدالة عشوائيًا لمتغيّر وتضبط الملف، وفي الطلبات اللاحقة تقرأ الدالة الملف وتوجّه إلى المتغيّر نفسه فتصير التجربة متسقة، ثم تعدّل الطلب بإعادة كتابة المسار لتقدّم ملفات مختلفة أو بضبط رأس يستخدمه الأصل.",
+      "duration": 22.3,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-aws--ab-testing-at-the-edge-p03",
+      "kicker": "التقسيم والتخزين",
+      "kicker_en": "Splits and caching",
+      "title": "نسب لا نصفين فقط",
+      "title_en": "Weights, not only halves",
+      "items": [
+        "يمكن تقسيم الزيارات بنسب مرجّحة",
+        "والكاش يعمل بالمسار المعاد كتابته",
+        "واحترس من ملف ارتباط متلاعب به"
+      ],
+      "narration": "لا يلزم أن يكون التقسيم مناصفة، فالتقسيمات المرجّحة تتيح نسبة صغيرة أولًا ثم توسيعها. والكاش يعمل بالمسار المعاد كتابته، فكل متغيّر يُخزَّن منفصلًا، وهذا ما يجعل النتيجة سريعة. واحترس من ملف تعريف ارتباط متلاعب به بالرجوع إلى متغيّر معروف، فالتطبيع جزء من الدالة لا زيادة عليها.",
+      "duration": 20.9,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-aws--ab-testing-at-the-edge-p04",
+      "kicker": "إنهاء التجربة",
+      "kicker_en": "Ending the experiment",
+      "title": "خطة خروج لا تجربة أبدية",
+      "title_en": "An exit plan, not a forever test",
+      "items": [
+        "قرّر قبل البدء ما الذي يقيسه الفوز",
+        "ثم أنهِ التجربة بدمج الفائز",
+        "وأزل الملف والمسار القديم"
+      ],
+      "narration": "قبل أن تبدأ قرّر ما الذي يقيسه الفوز ومتى تنتهي التجربة، وإلا بقيت تجربة أبدية تخدم نسختين إلى ما لا نهاية. وعند الانتهاء ادمج المتغيّر الفائز في المسار العادي، وأزل ملف تعريف الارتباط والمسار القديم، وإلا صار لديك دين تقني صغير اسمه التجربة.",
+      "duration": 19.5,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-aws--ab-testing-at-the-edge-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تصحيح دوال الحافة وقيودها",
+      "title_en": "Debugging and Limitations",
+      "title_px": 88,
+      "byline": "القسم التالي · تصحيح دوال الحافة وقيودها",
+      "url": "/book/kinney/aws/edge-function-debugging-and-limitations/",
+      "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "في الصفحة التالية: تصحيح دوال الحافة وقيودها، وما لا تستطيع دالة الحافة فعله.",
+      "reveal_at": "auto",
+      "duration": 14.0
+    }
+  ]
 }

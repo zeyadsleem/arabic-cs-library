@@ -1,108 +1,108 @@
 {
- "id": "kinney/figma--auto-layout",
- "book": "kinney",
- "title": "Auto Layout (التخطيط التلقائي)",
- "head_left": "Figma for Developers (Figma للمطوّرين)",
- "head_right": "Lecture 5 of 16 (المحاضرة 5 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "size": [
-  1920,
-  1080
- ],
- "fps": 30,
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/kinney/figma--auto-layout.md",
-  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
-  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
-  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "kinney-figma--auto-layout-p01",
-   "kicker": "الفكرة",
-   "kicker_en": "The idea",
-   "title": "صندوق مرن داخل أداة التصميم",
-   "title_en": "A flexbox inside the design tool",
-   "items": [
-    "ترتيب يدوي بالبكسل متعب",
-    "فالبنية تأتي من التخطيط التلقائي",
-    "ولا يعمل إلا في الإطارات"
-   ],
-   "narration": "ضبط كل شيء يدويًا صعب، ونحن لا نرتّب واجهاتنا بالبكسل في المتصفح. فما تعرفه من صندوق مرن في CSS متاح هنا باسم التخطيط التلقائي: بنية داخل الإطار تجعل المحتوى يغيّر حجمه تلقائيًا. والقيد الأول أنه لا يعمل إلا في الإطارات، لا في كل عنصر.",
-   "duration": 20.0,
-   "reveal_at": "auto"
+  "id": "kinney/figma--auto-layout",
+  "book": "kinney",
+  "title": "Auto Layout (التخطيط التلقائي)",
+  "head_left": "Figma for Developers (Figma للمطوّرين)",
+  "head_right": "Lecture 5 of 16 (المحاضرة 5 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "kinney-figma--auto-layout-p02",
-   "kicker": "عناصر التحكّم",
-   "kicker_en": "The controls",
-   "title": "اتجاه وفاصل وحشو ومحاذاة",
-   "title_en": "Direction, gap, padding, alignment",
-   "items": [
-    "اتجاه العناصر كاتجاه الصف",
-    "والفاصل كقيمة الفجوة",
-    "والحشو من مكان واحد أو لكل جانب"
-   ],
-   "narration": "عناصر التحكّم أربعة: اتجاه العناصر كاتجاه الصف أو العمود، والفاصل بينها كقيمة الفجوة، والحشو حولها من مكان واحد لكل العناصر أو لكل جانب، ثم المحاذاة والتوزيع في الشبكة الوسطى. ومن يتقن هذه الأربعة يتوقّف عن سحب العناصر واحدًا واحدًا.",
-   "duration": 17.7,
-   "reveal_at": "auto"
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "kinney-figma--auto-layout-p03",
-   "kicker": "التحجيم",
-   "kicker_en": "Sizing",
-   "title": "احتواء وملء وثبات",
-   "title_en": "Hug, fill, fixed",
-   "items": [
-    "احتواء المحتوى يكبر مع الأبناء",
-    "وملء الحاوية يتبع الأب",
-    "ونقرة مزدوجة على الحافة"
-   ],
-   "narration": "التحجيم ثلاثة أوضاع: احتواء المحتوى فيكبر الإطار مع أبنائه، وملء الحاوية فيتبع الأب، وحجم ثابت. والنقر المزدوج على الحافة يضبط الاحتواء، ومعه مفتاح التبديل يضبط الملء. وهنا تختفي حاجة تغيير حجم الإطار يدويًا كلما أضفت عنصرًا.",
-   "duration": 16.4,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/kinney/figma--auto-layout.md",
+    "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+    "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+    "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
   },
-  {
-   "template": "section",
-   "id": "kinney-figma--auto-layout-p04",
-   "kicker": "الفاصل التلقائي",
-   "kicker_en": "Automatic gap",
-   "title": "توزيع متساوٍ وحدود لا تُحتسب",
-   "title_en": "Even distribution, uncounted strokes",
-   "items": [
-    "الفاصل التلقائي يوزّع بالتساوي",
-    "كالتوزيع بين الأطراف في CSS",
-    "والحدود لا تدخل في التحجيم"
-   ],
-   "narration": "إذا جعلت الفاصل تلقائيًا وزّع العناصر بالتساوي على طول الإطار، وهو مكافئ للتوزيع بين الأطراف في CSS، وله اختصار تبديل سريع. وتفصيل يهمّ التسليم: الحدود لا تُحتسب في التحجيم، فلا تؤثر في الأب ولا في الجيران، وهذا لا يعكس كيف ترسمها CSS، فانتبه عند تسليم التصميم للمطوّرين.",
-   "duration": 21.4,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "kinney-figma--auto-layout-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "الأنماط",
-   "title_en": "Styles",
-   "title_px": 88,
-   "byline": "القسم التالي · الأنماط",
-   "url": "/book/kinney/figma/styles/",
-   "note": "Figma for Developers — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "narration": "في الصفحة التالية: الأنماط، أي كيف تُحفظ هذه القرارات وتُعاد في كل تصميم.",
-   "reveal_at": "auto",
-   "duration": 14.0
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-figma--auto-layout-p01",
+      "kicker": "الفكرة",
+      "kicker_en": "The idea",
+      "title": "صندوق مرن داخل أداة التصميم",
+      "title_en": "A flexbox inside the design tool",
+      "items": [
+        "ترتيب يدوي بالبكسل متعب",
+        "فالبنية تأتي من التخطيط التلقائي",
+        "ولا يعمل إلا في الإطارات"
+      ],
+      "narration": "ضبط كل شيء يدويًا صعب، ونحن لا نرتّب واجهاتنا بالبكسل في المتصفح. فما تعرفه من صندوق مرن في CSS متاح هنا باسم التخطيط التلقائي: بنية داخل الإطار تجعل المحتوى يغيّر حجمه تلقائيًا. والقيد الأول أنه لا يعمل إلا في الإطارات، لا في كل عنصر.",
+      "duration": 20.0,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-figma--auto-layout-p02",
+      "kicker": "عناصر التحكّم",
+      "kicker_en": "The controls",
+      "title": "اتجاه وفاصل وحشو ومحاذاة",
+      "title_en": "Direction, gap, padding, alignment",
+      "items": [
+        "اتجاه العناصر كاتجاه الصف",
+        "والفاصل كقيمة الفجوة",
+        "والحشو من مكان واحد أو لكل جانب"
+      ],
+      "narration": "عناصر التحكّم أربعة: اتجاه العناصر كاتجاه الصف أو العمود، والفاصل بينها كقيمة الفجوة، والحشو حولها من مكان واحد لكل العناصر أو لكل جانب، ثم المحاذاة والتوزيع في الشبكة الوسطى. ومن يتقن هذه الأربعة يتوقّف عن سحب العناصر واحدًا واحدًا.",
+      "duration": 17.7,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-figma--auto-layout-p03",
+      "kicker": "التحجيم",
+      "kicker_en": "Sizing",
+      "title": "احتواء وملء وثبات",
+      "title_en": "Hug, fill, fixed",
+      "items": [
+        "احتواء المحتوى يكبر مع الأبناء",
+        "وملء الحاوية يتبع الأب",
+        "ونقرة مزدوجة على الحافة"
+      ],
+      "narration": "التحجيم ثلاثة أوضاع: احتواء المحتوى فيكبر الإطار مع أبنائه، وملء الحاوية فيتبع الأب، وحجم ثابت. والنقر المزدوج على الحافة يضبط الاحتواء، ومعه مفتاح التبديل يضبط الملء. وهنا تختفي حاجة تغيير حجم الإطار يدويًا كلما أضفت عنصرًا.",
+      "duration": 16.4,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-figma--auto-layout-p04",
+      "kicker": "الفاصل التلقائي",
+      "kicker_en": "Automatic gap",
+      "title": "توزيع متساوٍ وحدود لا تُحتسب",
+      "title_en": "Even distribution, uncounted strokes",
+      "items": [
+        "الفاصل التلقائي يوزّع بالتساوي",
+        "كالتوزيع بين الأطراف في CSS",
+        "والحدود لا تدخل في التحجيم"
+      ],
+      "narration": "إذا جعلت الفاصل تلقائيًا وزّع العناصر بالتساوي على طول الإطار، وهو مكافئ للتوزيع بين الأطراف في CSS، وله اختصار تبديل سريع. وتفصيل يهمّ التسليم: الحدود لا تُحتسب في التحجيم، فلا تؤثر في الأب ولا في الجيران، وهذا لا يعكس كيف ترسمها CSS، فانتبه عند تسليم التصميم للمطوّرين.",
+      "duration": 21.4,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-figma--auto-layout-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الأنماط",
+      "title_en": "Styles",
+      "title_px": 88,
+      "byline": "القسم التالي · الأنماط",
+      "url": "/book/kinney/figma/styles/",
+      "note": "Figma for Developers — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "في الصفحة التالية: الأنماط، أي كيف تُحفظ هذه القرارات وتُعاد في كل تصميم.",
+      "reveal_at": "auto",
+      "duration": 14.0
+    }
+  ]
 }

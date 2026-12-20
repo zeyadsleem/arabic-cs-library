@@ -1,92 +1,92 @@
 {
- "id": "kinney/testing--filtering-tests",
- "book": "kinney",
- "title": "Filtering Tests (ترشيح الاختبارات)",
- "head_left": "Introduction to Testing (مقدمة إلى الاختبارات)",
- "head_right": "Lecture 14 of 16 (المحاضرة 14 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "size": [
-  1920,
-  1080
- ],
- "fps": 30,
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/kinney/testing--filtering-tests.md",
-  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
-  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
-  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "kinney-testing--filtering-tests-p01",
-   "kicker": "بالملف والاسم",
-   "kicker_en": "By file and by name",
-   "title": "رشّح قبل أن تشغّل الكل",
-   "title_en": "Filter before you run everything",
-   "items": [
-    "وسيط إلى الأمر يرشّح بالملف",
-    "وخيار يرشّح باسم الاختبار",
-    "فلا تنتظر المجموعة كلها"
-   ],
-   "narration": "تمنحك الأداة طرقًا لتشغيل بعض اختباراتك فقط. تمرّر وسيطًا فيُرشّح بالملف، فلا يحاول مطابقة سوى ما يحمل ذلك الاسم. أو تستخدم خيار نمط الاسم لترشيح الاختبارات بالاسم الذي أطلقته عليها، وهو مفيد حين تريد اختبارًا داخل ملف بدل الملف كله، خصوصًا في مجموعة بطيئة.",
-   "duration": 20.0,
-   "reveal_at": "auto"
+  "id": "kinney/testing--filtering-tests",
+  "book": "kinney",
+  "title": "Filtering Tests (ترشيح الاختبارات)",
+  "head_left": "Introduction to Testing (مقدمة إلى الاختبارات)",
+  "head_right": "Lecture 14 of 16 (المحاضرة 14 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "kinney-testing--filtering-tests-p02",
-   "kicker": "بالمجلد",
-   "kicker_en": "By folder",
-   "title": "حدّد دليلًا فيبحث تحته",
-   "title_en": "Point at a directory",
-   "items": [
-    "علم يحدّد الدليل",
-    "ويبحث عوديًا في فروعه",
-    "بدل المشروع كله"
-   ],
-   "narration": "ثمّة علم يحدّد الدليل الذي تريد أن يبحث فيه المشغّل عن الاختبارات. فبتمرير مسار دليل يمضي في البحث عوديًا داخل ذلك الدليل وفروعه، فيتيح لك تشغيل اختبارات حزمة واحدة من مستودع كبير بدل تشغيل المشروع بأكمله. وهذا هو ما تستخدمه حين تعمل على جزء واحد وتريد تغذية راجعة سريعة.",
-   "duration": 22.3,
-   "reveal_at": "auto"
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "kinney-testing--filtering-tests-p03",
-   "kicker": "على مستوى الاختبار",
-   "kicker_en": "At the test level",
-   "title": "أربع علامات على الاختبار نفسه",
-   "title_en": "Four markers on the test",
-   "items": [
-    "تجاوز هذا الاختبار الآن",
-    "أو شغّل هذا وحده",
-    "أو ملاحظة أو فشل متوقّع"
-   ],
-   "narration": "أحيانًا لا تريد تشغيل الكل ولا ترشيح اسم، بل تعليم الاختبار نفسه. فأربع علامات: واحدة تتجاوز الاختبار الآن، وواحدة تشغّل هذا وحده وكل ما يحمل العلامة نفسها، وواحدة ملاحظة لنفسك بأن الاختبار لم يُكتب بعد، وواحدة تقول إنك تعرف أنه يفشل فلا تُفجّر بقية التشغيل. وكلها تعليم لا إخفاء، فيجب أن تبقى ظاهرة في الشيفرة.",
-   "duration": 25.0,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/kinney/testing--filtering-tests.md",
+    "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+    "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+    "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
   },
-  {
-   "template": "closing",
-   "id": "kinney-testing--filtering-tests-p04",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "قائمة الأحداث التي يمكنك إطلاقها",
-   "title_en": "List of Events You Can Fire",
-   "title_px": 88,
-   "byline": "القسم التالي · قائمة الأحداث التي يمكنك إطلاقها",
-   "url": "/book/kinney/testing/fire-event-events/",
-   "note": "Introduction to Testing — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "narration": "في الصفحة التالية: قائمة الأحداث التي يمكنك إطلاقها، أي كيف تُحاكى تفاعلات المستخدم في اختبار الواجهة.",
-   "reveal_at": "auto",
-   "duration": 14.0
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-testing--filtering-tests-p01",
+      "kicker": "بالملف والاسم",
+      "kicker_en": "By file and by name",
+      "title": "رشّح قبل أن تشغّل الكل",
+      "title_en": "Filter before you run everything",
+      "items": [
+        "وسيط إلى الأمر يرشّح بالملف",
+        "وخيار يرشّح باسم الاختبار",
+        "فلا تنتظر المجموعة كلها"
+      ],
+      "narration": "تمنحك الأداة طرقًا لتشغيل بعض اختباراتك فقط. تمرّر وسيطًا فيُرشّح بالملف، فلا يحاول مطابقة سوى ما يحمل ذلك الاسم. أو تستخدم خيار نمط الاسم لترشيح الاختبارات بالاسم الذي أطلقته عليها، وهو مفيد حين تريد اختبارًا داخل ملف بدل الملف كله، خصوصًا في مجموعة بطيئة.",
+      "duration": 20.0,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-testing--filtering-tests-p02",
+      "kicker": "بالمجلد",
+      "kicker_en": "By folder",
+      "title": "حدّد دليلًا فيبحث تحته",
+      "title_en": "Point at a directory",
+      "items": [
+        "علم يحدّد الدليل",
+        "ويبحث عوديًا في فروعه",
+        "بدل المشروع كله"
+      ],
+      "narration": "ثمّة علم يحدّد الدليل الذي تريد أن يبحث فيه المشغّل عن الاختبارات. فبتمرير مسار دليل يمضي في البحث عوديًا داخل ذلك الدليل وفروعه، فيتيح لك تشغيل اختبارات حزمة واحدة من مستودع كبير بدل تشغيل المشروع بأكمله. وهذا هو ما تستخدمه حين تعمل على جزء واحد وتريد تغذية راجعة سريعة.",
+      "duration": 22.3,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-testing--filtering-tests-p03",
+      "kicker": "على مستوى الاختبار",
+      "kicker_en": "At the test level",
+      "title": "أربع علامات على الاختبار نفسه",
+      "title_en": "Four markers on the test",
+      "items": [
+        "تجاوز هذا الاختبار الآن",
+        "أو شغّل هذا وحده",
+        "أو ملاحظة أو فشل متوقّع"
+      ],
+      "narration": "أحيانًا لا تريد تشغيل الكل ولا ترشيح اسم، بل تعليم الاختبار نفسه. فأربع علامات: واحدة تتجاوز الاختبار الآن، وواحدة تشغّل هذا وحده وكل ما يحمل العلامة نفسها، وواحدة ملاحظة لنفسك بأن الاختبار لم يُكتب بعد، وواحدة تقول إنك تعرف أنه يفشل فلا تُفجّر بقية التشغيل. وكلها تعليم لا إخفاء، فيجب أن تبقى ظاهرة في الشيفرة.",
+      "duration": 25.0,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-testing--filtering-tests-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "قائمة الأحداث التي يمكنك إطلاقها",
+      "title_en": "List of Events You Can Fire",
+      "title_px": 88,
+      "byline": "القسم التالي · قائمة الأحداث التي يمكنك إطلاقها",
+      "url": "/book/kinney/testing/fire-event-events/",
+      "note": "Introduction to Testing — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "في الصفحة التالية: قائمة الأحداث التي يمكنك إطلاقها، أي كيف تُحاكى تفاعلات المستخدم في اختبار الواجهة.",
+      "reveal_at": "auto",
+      "duration": 14.0
+    }
+  ]
 }

@@ -1,108 +1,108 @@
 {
- "id": "kinney/enterprise-ui--maintaining-a-design-system",
- "book": "kinney",
- "title": "Maintaining a Design System at Scale (صيانة نظام التصميم على نطاق واسع)",
- "head_left": "Enterprise UI (واجهات المؤسسات)",
- "head_right": "Lecture 4 of 16 (المحاضرة 4 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "size": [
-  1920,
-  1080
- ],
- "fps": 30,
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/kinney/enterprise-ui--maintaining-a-design-system.md",
-  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
-  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
-  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "kinney-enterprise-ui--maintaining-a-design-system-p01",
-   "kicker": "بعد ستة أشهر",
-   "kicker_en": "Six months later",
-   "title": "النجاح الأول لا يكفي",
-   "title_en": "The first success is not enough",
-   "items": [
-    "لفّ أحدهم زرّك لخاصية واحدة",
-    "ونسخ فريق نافذة إلى مستوده",
-    "وبقي ثالث على إصدار قديم"
-   ],
-   "narration": "الإعداد هو الجزء السهل: صيغة رموز وهيكل مكوّنات وربط بقصص ونشر أول، فيرتفع التبنّي ويسكت الجميع. ثم تمرّ ستة أشهر: أحدهم يلفّ زرّك لأن خاصية واحدة نقصت، وفريق ينسخ نافذة إلى مستوده لأن النظام تأخّر، وثالث يبقى على إصدار قديم، وملف الرموز أربعمئة مدخل وثلاثون منها مكرّر.",
-   "duration": 21.4,
-   "reveal_at": "auto"
+  "id": "kinney/enterprise-ui--maintaining-a-design-system",
+  "book": "kinney",
+  "title": "Maintaining a Design System at Scale (صيانة نظام التصميم على نطاق واسع)",
+  "head_left": "Enterprise UI (واجهات المؤسسات)",
+  "head_right": "Lecture 4 of 16 (المحاضرة 4 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "kinney-enterprise-ui--maintaining-a-design-system-p02",
-   "kicker": "التضخّم",
-   "kicker_en": "Proliferation",
-   "title": "مئة وأربع وأربعون توليفة",
-   "title_en": "One hundred and forty-four combinations",
-   "items": [
-    "متغيّر ثم حجم ثم خاصية رأس",
-    "وتوليفات لم يختبر أحد معظمها",
-    "فدقّق قبل الإضافة وركّب لا تهيّئ"
-   ],
-   "narration": "أكثر طرق التحلّل تراكم لا إهمال: متغيّر يُضاف ثم حجم ثم خاصية رأس مخصصة، فتصل التوليفات إلى مئة وأربع وأربعين لم يختبر أحد معظمها. والحل أن تجعل كلفة المتغيّر الجديد مرئية: تدقيق قبل الإضافة، وتركيب بدل تهيئة، وإزالة ما لم يُستخدم بدل انتظار دورة تنظيف لا تأتي.",
-   "duration": 21.4,
-   "reveal_at": "auto"
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "kinney-enterprise-ui--maintaining-a-design-system-p03",
-   "kicker": "التفرّع",
-   "kicker_en": "Forking",
-   "title": "نسخة أولى ثم انحراف",
-   "title_en": "A first copy, then drift",
-   "items": [
-    "التفرّع استجابة لفريق محبوس",
-    "والمشكلة ما يأتي بعده",
-    "فقلّل الضغط لا تمنع بالسياسة"
-   ],
-   "narration": "التفرّع استجابة مناعية لفريق لم يحصل على ما يحتاجه بالسرعة الكافية. والمشكلة ليست النسخة الأولى بل ما بعدها: لا إصلاحات إمكانية وصول ولا ترحيل رموز، وبعد ستة أشهر ثلاثة تطبيقات لمكوّن واحد. فلا تُلغِ التفرّع بالسياسات، بل قلّل الضغط الذي يسبّبه: مسار مساهمة سريع، ونقاط توسعة مصرّح بها، وسجل يجعله مرئيًا.",
-   "duration": 23.2,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/kinney/enterprise-ui--maintaining-a-design-system.md",
+    "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+    "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+    "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
   },
-  {
-   "template": "section",
-   "id": "kinney-enterprise-ui--maintaining-a-design-system-p04",
-   "kicker": "الإصدارات",
-   "kicker_en": "Versions",
-   "title": "ذيل طويل وسياسة بأنياب",
-   "title_en": "A long tail and a policy with teeth",
-   "items": [
-    "تتبّع أي إصدار يشغّله كل تطبيق",
-    "واجعل الأرقام تبدأ الحوار",
-    "ووقت صريح ومهلة للترقية"
-   ],
-   "narration": "الإصدارات تتشظّى افتراضيًا لأن كل فريق يرقّي وفق جدوله، وجدوله غالبًا أبدًا. فلا تصلح تشظّيًا لا تراه: تتبّع أي إصدار يشغّله كل تطبيق، واجعل الأرقام تبدأ الحوار. ثم امنح الترقية وقتًا صريحًا، وسياسة صارمة: ابقَ في نطاق إصدار رئيسي واحد، ولديك مهلة محددة بعد كل إصدار.",
-   "duration": 20.9,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "kinney-enterprise-ui--maintaining-a-design-system-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "أنظمة التصميم عبر الواجهات المصغّرة",
-   "title_en": "Design Systems Across Microfrontends",
-   "title_px": 88,
-   "byline": "القسم التالي · أنظمة التصميم عبر الواجهات المصغّرة",
-   "url": "/book/kinney/enterprise-ui/design-systems-across-microfrontends/",
-   "note": "Enterprise UI — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "narration": "في الصفحة التالية: أنظمة التصميم عبر الواجهات المصغّرة، أي كيف يبقى الاتساق حين تتعدّد حدود التشغيل.",
-   "reveal_at": "auto",
-   "duration": 14.0
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-enterprise-ui--maintaining-a-design-system-p01",
+      "kicker": "بعد ستة أشهر",
+      "kicker_en": "Six months later",
+      "title": "النجاح الأول لا يكفي",
+      "title_en": "The first success is not enough",
+      "items": [
+        "لفّ أحدهم زرّك لخاصية واحدة",
+        "ونسخ فريق نافذة إلى مستوده",
+        "وبقي ثالث على إصدار قديم"
+      ],
+      "narration": "الإعداد هو الجزء السهل: صيغة رموز وهيكل مكوّنات وربط بقصص ونشر أول، فيرتفع التبنّي ويسكت الجميع. ثم تمرّ ستة أشهر: أحدهم يلفّ زرّك لأن خاصية واحدة نقصت، وفريق ينسخ نافذة إلى مستوده لأن النظام تأخّر، وثالث يبقى على إصدار قديم، وملف الرموز أربعمئة مدخل وثلاثون منها مكرّر.",
+      "duration": 21.4,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-enterprise-ui--maintaining-a-design-system-p02",
+      "kicker": "التضخّم",
+      "kicker_en": "Proliferation",
+      "title": "مئة وأربع وأربعون توليفة",
+      "title_en": "One hundred and forty-four combinations",
+      "items": [
+        "متغيّر ثم حجم ثم خاصية رأس",
+        "وتوليفات لم يختبر أحد معظمها",
+        "فدقّق قبل الإضافة وركّب لا تهيّئ"
+      ],
+      "narration": "أكثر طرق التحلّل تراكم لا إهمال: متغيّر يُضاف ثم حجم ثم خاصية رأس مخصصة، فتصل التوليفات إلى مئة وأربع وأربعين لم يختبر أحد معظمها. والحل أن تجعل كلفة المتغيّر الجديد مرئية: تدقيق قبل الإضافة، وتركيب بدل تهيئة، وإزالة ما لم يُستخدم بدل انتظار دورة تنظيف لا تأتي.",
+      "duration": 21.4,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-enterprise-ui--maintaining-a-design-system-p03",
+      "kicker": "التفرّع",
+      "kicker_en": "Forking",
+      "title": "نسخة أولى ثم انحراف",
+      "title_en": "A first copy, then drift",
+      "items": [
+        "التفرّع استجابة لفريق محبوس",
+        "والمشكلة ما يأتي بعده",
+        "فقلّل الضغط لا تمنع بالسياسة"
+      ],
+      "narration": "التفرّع استجابة مناعية لفريق لم يحصل على ما يحتاجه بالسرعة الكافية. والمشكلة ليست النسخة الأولى بل ما بعدها: لا إصلاحات إمكانية وصول ولا ترحيل رموز، وبعد ستة أشهر ثلاثة تطبيقات لمكوّن واحد. فلا تُلغِ التفرّع بالسياسات، بل قلّل الضغط الذي يسبّبه: مسار مساهمة سريع، ونقاط توسعة مصرّح بها، وسجل يجعله مرئيًا.",
+      "duration": 23.2,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-enterprise-ui--maintaining-a-design-system-p04",
+      "kicker": "الإصدارات",
+      "kicker_en": "Versions",
+      "title": "ذيل طويل وسياسة بأنياب",
+      "title_en": "A long tail and a policy with teeth",
+      "items": [
+        "تتبّع أي إصدار يشغّله كل تطبيق",
+        "واجعل الأرقام تبدأ الحوار",
+        "ووقت صريح ومهلة للترقية"
+      ],
+      "narration": "الإصدارات تتشظّى افتراضيًا لأن كل فريق يرقّي وفق جدوله، وجدوله غالبًا أبدًا. فلا تصلح تشظّيًا لا تراه: تتبّع أي إصدار يشغّله كل تطبيق، واجعل الأرقام تبدأ الحوار. ثم امنح الترقية وقتًا صريحًا، وسياسة صارمة: ابقَ في نطاق إصدار رئيسي واحد، ولديك مهلة محددة بعد كل إصدار.",
+      "duration": 20.9,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-enterprise-ui--maintaining-a-design-system-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "أنظمة التصميم عبر الواجهات المصغّرة",
+      "title_en": "Design Systems Across Microfrontends",
+      "title_px": 88,
+      "byline": "القسم التالي · أنظمة التصميم عبر الواجهات المصغّرة",
+      "url": "/book/kinney/enterprise-ui/design-systems-across-microfrontends/",
+      "note": "Enterprise UI — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "في الصفحة التالية: أنظمة التصميم عبر الواجهات المصغّرة، أي كيف يبقى الاتساق حين تتعدّد حدود التشغيل.",
+      "reveal_at": "auto",
+      "duration": 14.0
+    }
+  ]
 }

@@ -1,108 +1,108 @@
 {
- "id": "kinney/ai-development--claude-code-hook-examples",
- "book": "kinney",
- "title": "Hook Cookbook (كتاب وصفات الخطّافات)",
- "head_left": "Developing with AI Tools (التطوير بالذكاء الاصطناعي)",
- "head_right": "Lecture 1 of 16 (المحاضرة 1 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "size": [
-  1920,
-  1080
- ],
- "fps": 30,
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/kinney/ai-development--claude-code-hook-examples.md",
-  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
-  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
-  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "kinney-ai-development--claude-code-hook-examples-p01",
-   "kicker": "القاعدة",
-   "kicker_en": "The rule",
-   "title": "خطّاف في جملة واحدة",
-   "title_en": "A hook you can explain in one sentence",
-   "items": [
-    "الأمثلة هنا أنماط لا سياسة جاهزة",
-    "وكل خطّاف صغير بما يكفي لشرحه في جملة",
-    "والنمط يُبنى على مقاس مستودعك"
-   ],
-   "narration": "ينبغي أن تكون الخطّافات صغيرة بما يكفي لتشرحها في جملة واحدة. والأمثلة في هذه الصفحة أنماط تُقاس على مستودعك، لا سياسة إنتاج جاهزة للنسخ واللصق.",
-   "duration": 14.0,
-   "reveal_at": "auto"
+  "id": "kinney/ai-development--claude-code-hook-examples",
+  "book": "kinney",
+  "title": "Hook Cookbook (كتاب وصفات الخطّافات)",
+  "head_left": "Developing with AI Tools (التطوير بالذكاء الاصطناعي)",
+  "head_right": "Lecture 1 of 16 (المحاضرة 1 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "kinney-ai-development--claude-code-hook-examples-p02",
-   "kicker": "الملفات المولَّدة",
-   "kicker_en": "Generated files",
-   "title": "احجب التعديل المولَّد",
-   "title_en": "Block edits to generated files",
-   "items": [
-    "خطّاف قبل الأداة يرفض التعديلات",
-    "على أدوات التحرير والكتابة",
-    "والسياسة في السكربت كي تُختبر"
-   ],
-   "narration": "استخدم خطّافًا قبل الأداة لرفض التعديلات تحت دليل مولَّد. ينبغي أن يفحص السكربت مدخل الخطّاف ويعيد رفضًا واضحًا عندما يكون الملف مولَّدًا، وأن تبقى سياسة المسار داخل السكربت كي يمكن اختبارها بدل أن تُدفن في التهيئة.",
-   "duration": 16.4,
-   "reveal_at": "auto"
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "kinney-ai-development--claude-code-hook-examples-p03",
-   "kicker": "الأوامر الخطيرة",
-   "kicker_en": "Dangerous commands",
-   "title": "اطلب موافقة صريحة",
-   "title_en": "Require explicit approval",
-   "items": [
-    "النشر أو الحذف أو الدفع بالقوة",
-    "أو طبع الأسرار",
-    "يحجب الخطّاف الأمر ويشرح السبب بدقة"
-   ],
-   "narration": "استخدم خطّاف صلاحيات أو خطّافًا قبل الأداة لاشتراط الموافقة على الأوامر التي تنشر أو تحذف أو تدفع بالقوة أو تطبع الأسرار. وينبغي أن يحجب الخطّاف الأمر ويخبر المستخدم بالسبب بدقة، لا برسالة عامة.",
-   "duration": 15.0,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/kinney/ai-development--claude-code-hook-examples.md",
+    "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+    "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+    "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
   },
-  {
-   "template": "section",
-   "id": "kinney-ai-development--claude-code-hook-examples-p04",
-   "kicker": "الضغط والتدقيق",
-   "kicker_en": "Compaction and audit",
-   "title": "حالة قصيرة وسجل",
-   "title_en": "A short state file and a log",
-   "items": [
-    "قبل الضغط: الهدف والملفات والفحوص والعوائق",
-    "شبكة أمان لا مخزن وحيد",
-    "وسجل محلي لتوقّف الوكلاء الفرعيين"
-   ],
-   "narration": "يستطيع خطّاف ما قبل الضغط أن يكتب ملف حالة قصيرًا فيه الهدف والملفات المتغيّرة والفحوص المكتملة والباقية والعوائق، لكن لا تجعله مخزن الحالة الوحيد، فهو شبكة أمان للجلسات الطويلة. وخطّاف توقّف الوكيل الفرعي يسجّل اسمه والأدوات التي استخدمها والملخّص المُعاد، وأبقِ هذه السجلات محلية إلا إذا اتفق الفريق على الاحتفاظ والخصوصية.",
-   "duration": 23.2,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "kinney-ai-development--claude-code-hook-examples-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "مسار تحكّم الخطّافات",
-   "title_en": "Hook Control Flow",
-   "title_px": 88,
-   "byline": "القسم التالي · مسار تحكّم الخطّافات",
-   "url": "/book/kinney/ai-development/claude-code-hook-control-flow/",
-   "note": "Developing with AI Tools — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "narration": "في الصفحة التالية: مسار تحكّم الخطّافات، وأين يتوقف الأمر ومتى يكمل.",
-   "reveal_at": "auto",
-   "duration": 14.0
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-ai-development--claude-code-hook-examples-p01",
+      "kicker": "القاعدة",
+      "kicker_en": "The rule",
+      "title": "خطّاف في جملة واحدة",
+      "title_en": "A hook you can explain in one sentence",
+      "items": [
+        "الأمثلة هنا أنماط لا سياسة جاهزة",
+        "وكل خطّاف صغير بما يكفي لشرحه في جملة",
+        "والنمط يُبنى على مقاس مستودعك"
+      ],
+      "narration": "ينبغي أن تكون الخطّافات صغيرة بما يكفي لتشرحها في جملة واحدة. والأمثلة في هذه الصفحة أنماط تُقاس على مستودعك، لا سياسة إنتاج جاهزة للنسخ واللصق.",
+      "duration": 14.0,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-ai-development--claude-code-hook-examples-p02",
+      "kicker": "الملفات المولَّدة",
+      "kicker_en": "Generated files",
+      "title": "احجب التعديل المولَّد",
+      "title_en": "Block edits to generated files",
+      "items": [
+        "خطّاف قبل الأداة يرفض التعديلات",
+        "على أدوات التحرير والكتابة",
+        "والسياسة في السكربت كي تُختبر"
+      ],
+      "narration": "استخدم خطّافًا قبل الأداة لرفض التعديلات تحت دليل مولَّد. ينبغي أن يفحص السكربت مدخل الخطّاف ويعيد رفضًا واضحًا عندما يكون الملف مولَّدًا، وأن تبقى سياسة المسار داخل السكربت كي يمكن اختبارها بدل أن تُدفن في التهيئة.",
+      "duration": 16.4,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-ai-development--claude-code-hook-examples-p03",
+      "kicker": "الأوامر الخطيرة",
+      "kicker_en": "Dangerous commands",
+      "title": "اطلب موافقة صريحة",
+      "title_en": "Require explicit approval",
+      "items": [
+        "النشر أو الحذف أو الدفع بالقوة",
+        "أو طبع الأسرار",
+        "يحجب الخطّاف الأمر ويشرح السبب بدقة"
+      ],
+      "narration": "استخدم خطّاف صلاحيات أو خطّافًا قبل الأداة لاشتراط الموافقة على الأوامر التي تنشر أو تحذف أو تدفع بالقوة أو تطبع الأسرار. وينبغي أن يحجب الخطّاف الأمر ويخبر المستخدم بالسبب بدقة، لا برسالة عامة.",
+      "duration": 15.0,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-ai-development--claude-code-hook-examples-p04",
+      "kicker": "الضغط والتدقيق",
+      "kicker_en": "Compaction and audit",
+      "title": "حالة قصيرة وسجل",
+      "title_en": "A short state file and a log",
+      "items": [
+        "قبل الضغط: الهدف والملفات والفحوص والعوائق",
+        "شبكة أمان لا مخزن وحيد",
+        "وسجل محلي لتوقّف الوكلاء الفرعيين"
+      ],
+      "narration": "يستطيع خطّاف ما قبل الضغط أن يكتب ملف حالة قصيرًا فيه الهدف والملفات المتغيّرة والفحوص المكتملة والباقية والعوائق، لكن لا تجعله مخزن الحالة الوحيد، فهو شبكة أمان للجلسات الطويلة. وخطّاف توقّف الوكيل الفرعي يسجّل اسمه والأدوات التي استخدمها والملخّص المُعاد، وأبقِ هذه السجلات محلية إلا إذا اتفق الفريق على الاحتفاظ والخصوصية.",
+      "duration": 23.2,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-ai-development--claude-code-hook-examples-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مسار تحكّم الخطّافات",
+      "title_en": "Hook Control Flow",
+      "title_px": 88,
+      "byline": "القسم التالي · مسار تحكّم الخطّافات",
+      "url": "/book/kinney/ai-development/claude-code-hook-control-flow/",
+      "note": "Developing with AI Tools — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "في الصفحة التالية: مسار تحكّم الخطّافات، وأين يتوقف الأمر ومتى يكمل.",
+      "reveal_at": "auto",
+      "duration": 14.0
+    }
+  ]
 }

@@ -1,108 +1,108 @@
 {
- "id": "kinney/enterprise-ui--strangler-fig-introduction",
- "book": "kinney",
- "title": "The Strangler Fig Pattern (نمط الشجرة الخانقة)",
- "head_left": "Enterprise UI (واجهات المؤسسات)",
- "head_right": "Lecture 4 of 16 (المحاضرة 4 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "size": [
-  1920,
-  1080
- ],
- "fps": 30,
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/kinney/enterprise-ui--strangler-fig-introduction.md",
-  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
-  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
-  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "kinney-enterprise-ui--strangler-fig-introduction-p01",
-   "kicker": "الفكرة",
-   "kicker_en": "The idea",
-   "title": "واجهة أمام النظام القائم",
-   "title_en": "A facade in front",
-   "items": [
-    "ما يواجه العميل يبقى مستقرًا",
-    "والقدرات تنتقل واحدة تلو الأخرى",
-    "حتى يمكن إيقاف القديم"
-   ],
-   "narration": "الفكرة أن تضع واجهة أو وسيطًا أمام النظام القائم، وتُبقي ما يواجه العميل مستقرًا، وتوجّه القدرات واحدة تلو الأخرى من التنفيذ القديم إلى الجديد حتى يمكن إيقاف القديم. والعميل لا يحتاج أن يعرف أي جانب يملك الميزة، وهذا ما يجعل الترحيل غير مرئي لمن يستخدم النظام.",
-   "duration": 20.9,
-   "reveal_at": "auto"
+  "id": "kinney/enterprise-ui--strangler-fig-introduction",
+  "book": "kinney",
+  "title": "The Strangler Fig Pattern (نمط الشجرة الخانقة)",
+  "head_left": "Enterprise UI (واجهات المؤسسات)",
+  "head_right": "Lecture 4 of 16 (المحاضرة 4 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "kinney-enterprise-ui--strangler-fig-introduction-p02",
-   "kicker": "الحلقة",
-   "kicker_en": "The loop",
-   "title": "حوّل وعايش ثم أزل",
-   "title_en": "Transform, coexist, remove",
-   "items": [
-    "الجديد يُبنى بالتوازي",
-    "والتنفيذان خلف التوجيه",
-    "وإزالة الواجهة خطوة تُنسى"
-   ],
-   "narration": "الحلقة ثلاثة أفعال: حوّل فتبني الجديد بالتوازي، وتعايش فيعمل التنفيذان خلف التوجيه، وأزل فتُحال الوظيفة القديمة إلى التقاعد. وهناك خطوة تنظيف تحبّ الفرق تجاوزها: إزالة الواجهة أو إبقاؤها كمهايئ مؤقت، فإن لم تفعل فأنت لم تُكمل ترحيلًا بل أضفت طبقة. والميزات الجديدة تذهب إلى الجديد دائمًا.",
-   "duration": 20.9,
-   "reveal_at": "auto"
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "kinney-enterprise-ui--strangler-fig-introduction-p03",
-   "kicker": "الشريحة",
-   "kicker_en": "The slice",
-   "title": "قدرة رأسية بمعنى تجاري",
-   "title_en": "A vertical capability",
-   "items": [
-    "لا طبقة تقنية أنيقة",
-    "قيمة يراها أصحاب المصلحة",
-    "ومالك واضح ونطاق أثر منخفض"
-   ],
-   "narration": "الشريحة قدرة رأسية بمعنى تجاري واضح واعتمادات قابلة للإدارة، لا طبقة تقنية أنيقة. والشريحة الأولى الجيدة لها قيمة يراها أصحاب المصلحة، ومالك واضح، ونطاق تأثير منخفض فلا يصير إثبات المفهوم أول انقطاع. وابدأ حيث المفاصل حقيقية لا حيث يبدو المخطط جميلًا.",
-   "duration": 18.6,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/kinney/enterprise-ui--strangler-fig-introduction.md",
+    "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+    "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+    "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
   },
-  {
-   "template": "section",
-   "id": "kinney-enterprise-ui--strangler-fig-introduction-p04",
-   "kicker": "البيانات",
-   "kicker_en": "Data",
-   "title": "القاعدة المشتركة أداة لا مقصد",
-   "title_en": "A shared database is a tool, not a goal",
-   "items": [
-    "كتابة عبر القديم ثم قاعدة جديدة",
-    "وملء تاريخي ثم كتابات متوازية",
-    "ثم تصير الجديدة نظام السجل"
-   ],
-   "narration": "البيانات هي الجزء الصعب: يقرأ الجديد ويكتب عبر القديم في البداية، ثم تُدخل قاعدة جديدة، ويُعاد ملء التاريخي، ثم تُحدَّث القاعدتان بالتوازي، ثم تصير الجديدة نظام السجل. والقاعدة أن القاعدة المشتركة والمهايئ أدوات ترحيل مقبولة، لكنها ليست المقصد؛ فإن صارت دائمة فأنت بنيت حدًا دبلوماسيًا لا ترحيلًا.",
-   "duration": 21.4,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "kinney-enterprise-ui--strangler-fig-introduction-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "أنماط ترحيل أطر العمل",
-   "title_en": "Framework Migration Patterns",
-   "title_px": 88,
-   "byline": "القسم التالي · أنماط ترحيل أطر العمل",
-   "url": "/book/kinney/enterprise-ui/framework-migration-patterns/",
-   "note": "Enterprise UI — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "narration": "في الصفحة التالية: أنماط ترحيل أطر العمل، أي ما يحدث داخل الواجهة حين يتعايش إطاران.",
-   "reveal_at": "auto",
-   "duration": 14.0
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-enterprise-ui--strangler-fig-introduction-p01",
+      "kicker": "الفكرة",
+      "kicker_en": "The idea",
+      "title": "واجهة أمام النظام القائم",
+      "title_en": "A facade in front",
+      "items": [
+        "ما يواجه العميل يبقى مستقرًا",
+        "والقدرات تنتقل واحدة تلو الأخرى",
+        "حتى يمكن إيقاف القديم"
+      ],
+      "narration": "الفكرة أن تضع واجهة أو وسيطًا أمام النظام القائم، وتُبقي ما يواجه العميل مستقرًا، وتوجّه القدرات واحدة تلو الأخرى من التنفيذ القديم إلى الجديد حتى يمكن إيقاف القديم. والعميل لا يحتاج أن يعرف أي جانب يملك الميزة، وهذا ما يجعل الترحيل غير مرئي لمن يستخدم النظام.",
+      "duration": 20.9,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-enterprise-ui--strangler-fig-introduction-p02",
+      "kicker": "الحلقة",
+      "kicker_en": "The loop",
+      "title": "حوّل وعايش ثم أزل",
+      "title_en": "Transform, coexist, remove",
+      "items": [
+        "الجديد يُبنى بالتوازي",
+        "والتنفيذان خلف التوجيه",
+        "وإزالة الواجهة خطوة تُنسى"
+      ],
+      "narration": "الحلقة ثلاثة أفعال: حوّل فتبني الجديد بالتوازي، وتعايش فيعمل التنفيذان خلف التوجيه، وأزل فتُحال الوظيفة القديمة إلى التقاعد. وهناك خطوة تنظيف تحبّ الفرق تجاوزها: إزالة الواجهة أو إبقاؤها كمهايئ مؤقت، فإن لم تفعل فأنت لم تُكمل ترحيلًا بل أضفت طبقة. والميزات الجديدة تذهب إلى الجديد دائمًا.",
+      "duration": 20.9,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-enterprise-ui--strangler-fig-introduction-p03",
+      "kicker": "الشريحة",
+      "kicker_en": "The slice",
+      "title": "قدرة رأسية بمعنى تجاري",
+      "title_en": "A vertical capability",
+      "items": [
+        "لا طبقة تقنية أنيقة",
+        "قيمة يراها أصحاب المصلحة",
+        "ومالك واضح ونطاق أثر منخفض"
+      ],
+      "narration": "الشريحة قدرة رأسية بمعنى تجاري واضح واعتمادات قابلة للإدارة، لا طبقة تقنية أنيقة. والشريحة الأولى الجيدة لها قيمة يراها أصحاب المصلحة، ومالك واضح، ونطاق تأثير منخفض فلا يصير إثبات المفهوم أول انقطاع. وابدأ حيث المفاصل حقيقية لا حيث يبدو المخطط جميلًا.",
+      "duration": 18.6,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-enterprise-ui--strangler-fig-introduction-p04",
+      "kicker": "البيانات",
+      "kicker_en": "Data",
+      "title": "القاعدة المشتركة أداة لا مقصد",
+      "title_en": "A shared database is a tool, not a goal",
+      "items": [
+        "كتابة عبر القديم ثم قاعدة جديدة",
+        "وملء تاريخي ثم كتابات متوازية",
+        "ثم تصير الجديدة نظام السجل"
+      ],
+      "narration": "البيانات هي الجزء الصعب: يقرأ الجديد ويكتب عبر القديم في البداية، ثم تُدخل قاعدة جديدة، ويُعاد ملء التاريخي، ثم تُحدَّث القاعدتان بالتوازي، ثم تصير الجديدة نظام السجل. والقاعدة أن القاعدة المشتركة والمهايئ أدوات ترحيل مقبولة، لكنها ليست المقصد؛ فإن صارت دائمة فأنت بنيت حدًا دبلوماسيًا لا ترحيلًا.",
+      "duration": 21.4,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-enterprise-ui--strangler-fig-introduction-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "أنماط ترحيل أطر العمل",
+      "title_en": "Framework Migration Patterns",
+      "title_px": 88,
+      "byline": "القسم التالي · أنماط ترحيل أطر العمل",
+      "url": "/book/kinney/enterprise-ui/framework-migration-patterns/",
+      "note": "Enterprise UI — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "في الصفحة التالية: أنماط ترحيل أطر العمل، أي ما يحدث داخل الواجهة حين يتعايش إطاران.",
+      "reveal_at": "auto",
+      "duration": 14.0
+    }
+  ]
 }

@@ -1,92 +1,92 @@
 {
- "id": "kinney/testing--testing-function-arguments",
- "book": "kinney",
- "title": "Spying on Function Arguments (التجسس على وسائط الدوال)",
- "head_left": "Introduction to Testing (مقدمة إلى الاختبارات)",
- "head_right": "Lecture 14 of 16 (المحاضرة 14 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "size": [
-  1920,
-  1080
- ],
- "fps": 30,
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/kinney/testing--testing-function-arguments.md",
-  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
-  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
-  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "kinney-testing--testing-function-arguments-p01",
-   "kicker": "لماذا",
-   "kicker_en": "Why",
-   "title": "ما مُرِّر لا ما أُعيد",
-   "title_en": "What was passed, not what came back",
-   "items": [
-    "افحص الوسائط في كل مرحلة",
-    "والدوال المرتدة خصوصًا",
-    "والخدمات الخارجية تكاملًا"
-   ],
-   "narration": "من المهام الأساسية في اختبار الوحدات التحقق من أن الدوال تُستدعى بالوسائط الصحيحة، لأن ذلك يضمن أن شيفرتك تمرّر البيانات الصحيحة عبر النظام. والأهمية تتضاعف في ثلاث حالات: تدفّق البيانات بين دوالك، والدوال المرتدة خصوصًا في الشيفرة غير المتزامنة، والخدمات الخارجية حيث يضمن الفحص تكاملًا سليمًا.",
-   "duration": 20.9,
-   "reveal_at": "auto"
+  "id": "kinney/testing--testing-function-arguments",
+  "book": "kinney",
+  "title": "Spying on Function Arguments (التجسس على وسائط الدوال)",
+  "head_left": "Introduction to Testing (مقدمة إلى الاختبارات)",
+  "head_right": "Lecture 14 of 16 (المحاضرة 14 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "kinney-testing--testing-function-arguments-p02",
-   "kicker": "الجاسوس",
-   "kicker_en": "The spy",
-   "title": "راقب بلا تغيير",
-   "title_en": "Watch without changing",
-   "items": [
-    "راقب دالة موجودة",
-    "وتتبع نداءاتها ووسائطها",
-    "دون أن يتغيّر سلوكها"
-   ],
-   "narration": "الجاسوس يراقب دالة موجودة ويتتبع كيف تُستدعى، بما في ذلك الوسائط الممرَّرة إليها، دون أن يعدّل سلوكها. فتراقب دالة السجل مثلًا، تناديها بشيء تعرفه، ثم تتحقق أنها استُدعيت بذلك الشيء بالتحديد. وبعد الاختبار تُعيدها كما كانت، وإلا بقي الأثر في الاختبار التالي.",
-   "duration": 19.1,
-   "reveal_at": "auto"
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "kinney-testing--testing-function-arguments-p03",
-   "kicker": "البديل",
-   "kicker_en": "The mock",
-   "title": "دالة تُنشأ لتُفحص",
-   "title_en": "A function built to be inspected",
-   "items": [
-    "أنشئ دالة بديلة",
-    "فتتتبع الوسائط تلقائيًا",
-    "ثم افحص ما وصل إليها"
-   ],
-   "narration": "البديل المُحاكى يُنشأ من الصفر لتُفحص به، فيتتبع الوسائط الممرَّرة إليه تلقائيًا. تناديه بوسيطين تعرفهما، ثم تتحقق أنه استُقبل بهما. والفرق عن الجاسوس أنك لا تراقب شيئًا قائمًا بل تصنع دالة للاختبار، وهذا ما يناسب الاعتماديات التي تريد استبدالها كليًا في هذا الاختبار.",
-   "duration": 19.5,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/kinney/testing--testing-function-arguments.md",
+    "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+    "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+    "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
   },
-  {
-   "template": "closing",
-   "id": "kinney-testing--testing-function-arguments-p04",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "محاكاة الطرق المدمجة والتجسس عليها",
-   "title_en": "Mocking and Spying on Built-in Methods",
-   "title_px": 88,
-   "byline": "القسم التالي · محاكاة الطرق المدمجة والتجسس عليها",
-   "url": "/book/kinney/testing/mock-spy-secret-input-example/",
-   "note": "Introduction to Testing — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "narration": "في الصفحة التالية: محاكاة الطرق المدمجة والتجسس عليها، أي حين تكون الدالة التي تراقبها من اللغة نفسها.",
-   "reveal_at": "auto",
-   "duration": 14.0
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-testing--testing-function-arguments-p01",
+      "kicker": "لماذا",
+      "kicker_en": "Why",
+      "title": "ما مُرِّر لا ما أُعيد",
+      "title_en": "What was passed, not what came back",
+      "items": [
+        "افحص الوسائط في كل مرحلة",
+        "والدوال المرتدة خصوصًا",
+        "والخدمات الخارجية تكاملًا"
+      ],
+      "narration": "من المهام الأساسية في اختبار الوحدات التحقق من أن الدوال تُستدعى بالوسائط الصحيحة، لأن ذلك يضمن أن شيفرتك تمرّر البيانات الصحيحة عبر النظام. والأهمية تتضاعف في ثلاث حالات: تدفّق البيانات بين دوالك، والدوال المرتدة خصوصًا في الشيفرة غير المتزامنة، والخدمات الخارجية حيث يضمن الفحص تكاملًا سليمًا.",
+      "duration": 20.9,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-testing--testing-function-arguments-p02",
+      "kicker": "الجاسوس",
+      "kicker_en": "The spy",
+      "title": "راقب بلا تغيير",
+      "title_en": "Watch without changing",
+      "items": [
+        "راقب دالة موجودة",
+        "وتتبع نداءاتها ووسائطها",
+        "دون أن يتغيّر سلوكها"
+      ],
+      "narration": "الجاسوس يراقب دالة موجودة ويتتبع كيف تُستدعى، بما في ذلك الوسائط الممرَّرة إليها، دون أن يعدّل سلوكها. فتراقب دالة السجل مثلًا، تناديها بشيء تعرفه، ثم تتحقق أنها استُدعيت بذلك الشيء بالتحديد. وبعد الاختبار تُعيدها كما كانت، وإلا بقي الأثر في الاختبار التالي.",
+      "duration": 19.1,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-testing--testing-function-arguments-p03",
+      "kicker": "البديل",
+      "kicker_en": "The mock",
+      "title": "دالة تُنشأ لتُفحص",
+      "title_en": "A function built to be inspected",
+      "items": [
+        "أنشئ دالة بديلة",
+        "فتتتبع الوسائط تلقائيًا",
+        "ثم افحص ما وصل إليها"
+      ],
+      "narration": "البديل المُحاكى يُنشأ من الصفر لتُفحص به، فيتتبع الوسائط الممرَّرة إليه تلقائيًا. تناديه بوسيطين تعرفهما، ثم تتحقق أنه استُقبل بهما. والفرق عن الجاسوس أنك لا تراقب شيئًا قائمًا بل تصنع دالة للاختبار، وهذا ما يناسب الاعتماديات التي تريد استبدالها كليًا في هذا الاختبار.",
+      "duration": 19.5,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-testing--testing-function-arguments-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "محاكاة الطرق المدمجة والتجسس عليها",
+      "title_en": "Mocking and Spying on Built-in Methods",
+      "title_px": 88,
+      "byline": "القسم التالي · محاكاة الطرق المدمجة والتجسس عليها",
+      "url": "/book/kinney/testing/mock-spy-secret-input-example/",
+      "note": "Introduction to Testing — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "في الصفحة التالية: محاكاة الطرق المدمجة والتجسس عليها، أي حين تكون الدالة التي تراقبها من اللغة نفسها.",
+      "reveal_at": "auto",
+      "duration": 14.0
+    }
+  ]
 }

@@ -1,108 +1,108 @@
 {
- "id": "kinney/ai-development--index",
- "book": "kinney",
- "title": "Developing with AI Tools (التطوير بأدوات الذكاء الاصطناعي)",
- "head_left": "Developing with AI Tools (التطوير بالذكاء الاصطناعي)",
- "head_right": "Lecture 1 of 16 (المحاضرة 1 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "size": [
-  1920,
-  1080
- ],
- "fps": 30,
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/kinney/ai-development--index.md",
-  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
-  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
-  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "kinney-ai-development--index-p01",
-   "kicker": "ما صار صعبًا",
-   "kicker_en": "What got hard",
-   "title": "الهدف الصحيح لا التصرّف",
-   "title_en": "The aim, not the behaviour",
-   "items": [
-    "الوكيل يعدّل الملفات ويشغّل الأوامر",
-    "وينشئ الفروع ويستدعي الخوادم",
-    "فالصعب أن يبقى موجّهًا إلى الهدف الصحيح"
-   ],
-   "narration": "عندما تمنح وكيلًا القدرة على تعديل الملفات وتشغيل الأوامر واستدعاء الخوادم وإنشاء الفروع ومراجعة التغييرات، لم يعد الجزء الصعب هو جعله يتصرّف، بل يصير الصعب هو إبقاءه موجّهًا إلى الهدف الصحيح.",
-   "duration": 14.1,
-   "reveal_at": "auto"
+  "id": "kinney/ai-development--index",
+  "book": "kinney",
+  "title": "Developing with AI Tools (التطوير بأدوات الذكاء الاصطناعي)",
+  "head_left": "Developing with AI Tools (التطوير بالذكاء الاصطناعي)",
+  "head_right": "Lecture 1 of 16 (المحاضرة 1 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "kinney-ai-development--index-p02",
-   "kicker": "العادات الدائمة",
-   "kicker_en": "Habits that last",
-   "title": "ما يبقى بعد تغيّر الأدوات",
-   "title_en": "What survives the tools changing",
-   "items": [
-    "ملفات وقواعد وأوامر تحقّق تحدّد الصحّة",
-    "قواعد للقيود ومهارات لسير العمل",
-    "وصلاحيات صريحة لأوامر الصدفة"
-   ],
-   "narration": "ستتغيّر الأدوات، أما العادات التي تُبقيك بعيدًا عن المتاعب فهي أكثر دوامًا: امنح الوكيل الملفات والقواعد وأوامر التحقّق التي تحدّد الصحّة، واستخدم القواعد للقيود الدائمة والمهارات لسير العمل القابل للتكرار، وأبقِ الصلاحيات صريحة لأوامر الصدفة والأدوات الخارجية والوكلاء السحابيين والأتمتة.",
-   "duration": 18.2,
-   "reveal_at": "auto"
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "kinney-ai-development--index-p03",
-   "kicker": "المراجعة",
-   "kicker_en": "Review",
-   "title": "راجع الفرق بنفسك",
-   "title_en": "Review the diff yourself",
-   "items": [
-    "راجع الفروق قبل النشر",
-    "وشغّل بوابات الجودة بيدك",
-    "واحفظ المعرفة في المستودع لا في محادثة"
-   ],
-   "narration": "راجع الفروق وشغّل بوابات الجودة بنفسك قبل النشر، واحفظ المعرفة الدائمة في المستودع لا في نص محادثة. وقوائم النماذج والأسعار وأرقام الإصدارات ستستمر في التغيّر، فكل ادّعاء يخصّ نموذجًا بعينه مؤرَّخ أو مصوغ على أنه متغيّر.",
-   "duration": 16.4,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/kinney/ai-development--index.md",
+    "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+    "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+    "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
   },
-  {
-   "template": "section",
-   "id": "kinney-ai-development--index-p04",
-   "kicker": "ما يخرج به القارئ",
-   "kicker_en": "What you leave with",
-   "title": "نموذج ذهني عامل",
-   "title_en": "A working mental model",
-   "items": [
-    "التعديل المضمّن والمحادثة والوكلاء المحليون",
-    "والسحابيون والفرعيون والخطّافات",
-    "والأتمتة والسياق الخارجي والتكامل المستمر"
-   ],
-   "narration": "ينبغي أن تنهي هذه الدورة بنموذج ذهني عامل لموعد استخدام التعديلات المضمّنة، والمحادثة، والوكلاء المحليين، والوكلاء السحابيين، والوكلاء الفرعيين، والخطّافات، والأتمتة، والسياق الخارجي، وتكاملات التكامل المستمر.",
-   "duration": 14.0,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "kinney-ai-development--index-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "نمط الطلب: خطّط → نفّذ → تحقّق",
-   "title_en": "Plan → Implement → Verify Prompt Pattern",
-   "title_px": 88,
-   "byline": "القسم التالي · الفيديو الأول · خطّط ثم نفّذ ثم تحقّق",
-   "url": "/book/kinney/ai-development/plan-implement-verify/",
-   "note": "Developing with AI Tools — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "narration": "القسم التالي يبدأ من أبسط سير عمل موثوق: خطّط، ثم نفّذ، ثم تحقّق.",
-   "reveal_at": "auto",
-   "duration": 14.0
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-ai-development--index-p01",
+      "kicker": "ما صار صعبًا",
+      "kicker_en": "What got hard",
+      "title": "الهدف الصحيح لا التصرّف",
+      "title_en": "The aim, not the behaviour",
+      "items": [
+        "الوكيل يعدّل الملفات ويشغّل الأوامر",
+        "وينشئ الفروع ويستدعي الخوادم",
+        "فالصعب أن يبقى موجّهًا إلى الهدف الصحيح"
+      ],
+      "narration": "عندما تمنح وكيلًا القدرة على تعديل الملفات وتشغيل الأوامر واستدعاء الخوادم وإنشاء الفروع ومراجعة التغييرات، لم يعد الجزء الصعب هو جعله يتصرّف، بل يصير الصعب هو إبقاءه موجّهًا إلى الهدف الصحيح.",
+      "duration": 14.1,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-ai-development--index-p02",
+      "kicker": "العادات الدائمة",
+      "kicker_en": "Habits that last",
+      "title": "ما يبقى بعد تغيّر الأدوات",
+      "title_en": "What survives the tools changing",
+      "items": [
+        "ملفات وقواعد وأوامر تحقّق تحدّد الصحّة",
+        "قواعد للقيود ومهارات لسير العمل",
+        "وصلاحيات صريحة لأوامر الصدفة"
+      ],
+      "narration": "ستتغيّر الأدوات، أما العادات التي تُبقيك بعيدًا عن المتاعب فهي أكثر دوامًا: امنح الوكيل الملفات والقواعد وأوامر التحقّق التي تحدّد الصحّة، واستخدم القواعد للقيود الدائمة والمهارات لسير العمل القابل للتكرار، وأبقِ الصلاحيات صريحة لأوامر الصدفة والأدوات الخارجية والوكلاء السحابيين والأتمتة.",
+      "duration": 18.2,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-ai-development--index-p03",
+      "kicker": "المراجعة",
+      "kicker_en": "Review",
+      "title": "راجع الفرق بنفسك",
+      "title_en": "Review the diff yourself",
+      "items": [
+        "راجع الفروق قبل النشر",
+        "وشغّل بوابات الجودة بيدك",
+        "واحفظ المعرفة في المستودع لا في محادثة"
+      ],
+      "narration": "راجع الفروق وشغّل بوابات الجودة بنفسك قبل النشر، واحفظ المعرفة الدائمة في المستودع لا في نص محادثة. وقوائم النماذج والأسعار وأرقام الإصدارات ستستمر في التغيّر، فكل ادّعاء يخصّ نموذجًا بعينه مؤرَّخ أو مصوغ على أنه متغيّر.",
+      "duration": 16.4,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-ai-development--index-p04",
+      "kicker": "ما يخرج به القارئ",
+      "kicker_en": "What you leave with",
+      "title": "نموذج ذهني عامل",
+      "title_en": "A working mental model",
+      "items": [
+        "التعديل المضمّن والمحادثة والوكلاء المحليون",
+        "والسحابيون والفرعيون والخطّافات",
+        "والأتمتة والسياق الخارجي والتكامل المستمر"
+      ],
+      "narration": "ينبغي أن تنهي هذه الدورة بنموذج ذهني عامل لموعد استخدام التعديلات المضمّنة، والمحادثة، والوكلاء المحليين، والوكلاء السحابيين، والوكلاء الفرعيين، والخطّافات، والأتمتة، والسياق الخارجي، وتكاملات التكامل المستمر.",
+      "duration": 14.0,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-ai-development--index-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "نمط الطلب: خطّط → نفّذ → تحقّق",
+      "title_en": "Plan → Implement → Verify Prompt Pattern",
+      "title_px": 88,
+      "byline": "القسم التالي · الفيديو الأول · خطّط ثم نفّذ ثم تحقّق",
+      "url": "/book/kinney/ai-development/plan-implement-verify/",
+      "note": "Developing with AI Tools — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "القسم التالي يبدأ من أبسط سير عمل موثوق: خطّط، ثم نفّذ، ثم تحقّق.",
+      "reveal_at": "auto",
+      "duration": 14.0
+    }
+  ]
 }

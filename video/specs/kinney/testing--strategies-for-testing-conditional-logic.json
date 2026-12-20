@@ -1,108 +1,108 @@
 {
- "id": "kinney/testing--strategies-for-testing-conditional-logic",
- "book": "kinney",
- "title": "Strategies For Testing Conditional Logic (استراتيجيات اختبار المنطق الشرطي)",
- "head_left": "Introduction to Testing (مقدمة إلى الاختبارات)",
- "head_right": "Lecture 14 of 16 (المحاضرة 14 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "size": [
-  1920,
-  1080
- ],
- "fps": 30,
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/kinney/testing--strategies-for-testing-conditional-logic.md",
-  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
-  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
-  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "kinney-testing--strategies-for-testing-conditional-logic-p01",
-   "kicker": "المشكلة",
-   "kicker_en": "The problem",
-   "title": "شروط تتسلل حتى تفيض",
-   "title_en": "Branches that creep in",
-   "items": [
-    "تبدأ بحالة حدّية واحدة",
-    "ثم تصير الشروط أكثر من الأسطر",
-    "والعطل يخرج من فرع نُسي"
-   ],
-   "narration": "المنطق الشرطي من الأمور التي تتسلل إليك دون أن تشعر: تبدأ بحالة حدّية واحدة، وقبل أن تدرك صار لديك من الشروط أكثر مما لديك من أسطر. وحين تسوء الأمور يكون السبب عادةً أن فرعًا من منطقك خرج عن السيطرة ولم يغطّه اختبار. وفكّ هذا يبدو صعبًا، لكنه خطوات.",
-   "duration": 21.8,
-   "reveal_at": "auto"
+  "id": "kinney/testing--strategies-for-testing-conditional-logic",
+  "book": "kinney",
+  "title": "Strategies For Testing Conditional Logic (استراتيجيات اختبار المنطق الشرطي)",
+  "head_left": "Introduction to Testing (مقدمة إلى الاختبارات)",
+  "head_right": "Lecture 14 of 16 (المحاضرة 14 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "kinney-testing--strategies-for-testing-conditional-logic-p02",
-   "kicker": "الخطوة الأولى",
-   "kicker_en": "Step one",
-   "title": "اعرف الشروط قبل أن تكتب",
-   "title_en": "Know the branches first",
-   "items": [
-    "اقرأ الدالة واستخرج فروعها",
-    "خصم متدرّج بعتبتين",
-    "فكل عتبة حالة اختبار"
-   ],
-   "narration": "قبل أن تكتب اختبارًا واحدًا، اعرف ما الشروط التي تتعامل معها. خُذ دالة تحسب خصمًا بحسب عدد العناصر: أكثر من عشرة يعطي خصمًا أكبر، وأكثر من خمسة حتى العشرة يعطي خصمًا أقل، وخمسة أو أقل لا خصم. ثلاثة فروع، فثلاث حالات اختبار، قبل أن تلمس لوحة المفاتيح.",
-   "duration": 21.4,
-   "reveal_at": "auto"
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "kinney-testing--strategies-for-testing-conditional-logic-p03",
-   "kicker": "التغطية",
-   "kicker_en": "Coverage",
-   "title": "كل فرع له حالة",
-   "title_en": "One case per branch",
-   "items": [
-    "حالة فوق العتبة العليا",
-    "وحالة بين العتبتين",
-    "وحالة عند الحدّ الأدنى"
-   ],
-   "narration": "القاعدة أن تختبر كل فرع، وكل شرط في شيفرتك يحتاج إلى حالة. فحالة تتجاوز العتبة العليا لتتحقق من الخصم الأكبر، وحالة تقع بين العتبتين لتتحقق من الأصغر، وحالة عند الحدّ الأدنى لتتحقق من غياب الخصم. والأهم أن تختار القيم عند الحدود نفسها، لأن الخطأ يسكن هناك لا في الوسط.",
-   "duration": 22.3,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/kinney/testing--strategies-for-testing-conditional-logic.md",
+    "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+    "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+    "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
   },
-  {
-   "template": "section",
-   "id": "kinney-testing--strategies-for-testing-conditional-logic-p04",
-   "kicker": "الكتابة",
-   "kicker_en": "Writing them",
-   "title": "منطق خالص بلا محاكاة",
-   "title_en": "Pure logic, no mocks",
-   "items": [
-    "دالة حسابية لا تعتمد على شيء خارجي",
-    "فتُختبر بقيم مباشرة",
-    "والفشل يشير إلى الفرع"
-   ],
-   "narration": "كتابة الاختبارات لا تحتاج بدائل ولا محاكاة، فالدالة منطق خالص يأخذ عددًا ويعيد نسبة. تمرّر القيم وتقارن الناتج، وكل فشل يشير إلى الفرع الذي أخطأ فيه. ولهذا يبدأ الناس بالمنطق الشرطي في تعلّم الاختبار: كل شيء مرئي، ولا شيء خارجي يخفي السبب.",
-   "duration": 19.1,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "kinney-testing--strategies-for-testing-conditional-logic-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "نمط الترتيب والتنفيذ والتحقق",
-   "title_en": "Arrange-Act-Assert (AAA) Pattern",
-   "title_px": 88,
-   "byline": "القسم التالي · نمط الترتيب والتنفيذ والتحقق",
-   "url": "/book/kinney/testing/structure-of-a-unit-test/",
-   "note": "Introduction to Testing — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "narration": "في الصفحة التالية: نمط الترتيب والتنفيذ والتحقق، أي الهيكل الذي تُكتب به هذه الحالات.",
-   "reveal_at": "auto",
-   "duration": 14.0
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-testing--strategies-for-testing-conditional-logic-p01",
+      "kicker": "المشكلة",
+      "kicker_en": "The problem",
+      "title": "شروط تتسلل حتى تفيض",
+      "title_en": "Branches that creep in",
+      "items": [
+        "تبدأ بحالة حدّية واحدة",
+        "ثم تصير الشروط أكثر من الأسطر",
+        "والعطل يخرج من فرع نُسي"
+      ],
+      "narration": "المنطق الشرطي من الأمور التي تتسلل إليك دون أن تشعر: تبدأ بحالة حدّية واحدة، وقبل أن تدرك صار لديك من الشروط أكثر مما لديك من أسطر. وحين تسوء الأمور يكون السبب عادةً أن فرعًا من منطقك خرج عن السيطرة ولم يغطّه اختبار. وفكّ هذا يبدو صعبًا، لكنه خطوات.",
+      "duration": 21.8,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-testing--strategies-for-testing-conditional-logic-p02",
+      "kicker": "الخطوة الأولى",
+      "kicker_en": "Step one",
+      "title": "اعرف الشروط قبل أن تكتب",
+      "title_en": "Know the branches first",
+      "items": [
+        "اقرأ الدالة واستخرج فروعها",
+        "خصم متدرّج بعتبتين",
+        "فكل عتبة حالة اختبار"
+      ],
+      "narration": "قبل أن تكتب اختبارًا واحدًا، اعرف ما الشروط التي تتعامل معها. خُذ دالة تحسب خصمًا بحسب عدد العناصر: أكثر من عشرة يعطي خصمًا أكبر، وأكثر من خمسة حتى العشرة يعطي خصمًا أقل، وخمسة أو أقل لا خصم. ثلاثة فروع، فثلاث حالات اختبار، قبل أن تلمس لوحة المفاتيح.",
+      "duration": 21.4,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-testing--strategies-for-testing-conditional-logic-p03",
+      "kicker": "التغطية",
+      "kicker_en": "Coverage",
+      "title": "كل فرع له حالة",
+      "title_en": "One case per branch",
+      "items": [
+        "حالة فوق العتبة العليا",
+        "وحالة بين العتبتين",
+        "وحالة عند الحدّ الأدنى"
+      ],
+      "narration": "القاعدة أن تختبر كل فرع، وكل شرط في شيفرتك يحتاج إلى حالة. فحالة تتجاوز العتبة العليا لتتحقق من الخصم الأكبر، وحالة تقع بين العتبتين لتتحقق من الأصغر، وحالة عند الحدّ الأدنى لتتحقق من غياب الخصم. والأهم أن تختار القيم عند الحدود نفسها، لأن الخطأ يسكن هناك لا في الوسط.",
+      "duration": 22.3,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-testing--strategies-for-testing-conditional-logic-p04",
+      "kicker": "الكتابة",
+      "kicker_en": "Writing them",
+      "title": "منطق خالص بلا محاكاة",
+      "title_en": "Pure logic, no mocks",
+      "items": [
+        "دالة حسابية لا تعتمد على شيء خارجي",
+        "فتُختبر بقيم مباشرة",
+        "والفشل يشير إلى الفرع"
+      ],
+      "narration": "كتابة الاختبارات لا تحتاج بدائل ولا محاكاة، فالدالة منطق خالص يأخذ عددًا ويعيد نسبة. تمرّر القيم وتقارن الناتج، وكل فشل يشير إلى الفرع الذي أخطأ فيه. ولهذا يبدأ الناس بالمنطق الشرطي في تعلّم الاختبار: كل شيء مرئي، ولا شيء خارجي يخفي السبب.",
+      "duration": 19.1,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-testing--strategies-for-testing-conditional-logic-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "نمط الترتيب والتنفيذ والتحقق",
+      "title_en": "Arrange-Act-Assert (AAA) Pattern",
+      "title_px": 88,
+      "byline": "القسم التالي · نمط الترتيب والتنفيذ والتحقق",
+      "url": "/book/kinney/testing/structure-of-a-unit-test/",
+      "note": "Introduction to Testing — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "في الصفحة التالية: نمط الترتيب والتنفيذ والتحقق، أي الهيكل الذي تُكتب به هذه الحالات.",
+      "reveal_at": "auto",
+      "duration": 14.0
+    }
+  ]
 }

@@ -1,92 +1,92 @@
 {
- "id": "kinney/testing--test-driven-development",
- "book": "kinney",
- "title": "Understanding Test-Driven Development (فهم التطوير المدفوع بالاختبارات)",
- "head_left": "Introduction to Testing (مقدمة إلى الاختبارات)",
- "head_right": "Lecture 14 of 16 (المحاضرة 14 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "size": [
-  1920,
-  1080
- ],
- "fps": 30,
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/kinney/testing--test-driven-development.md",
-  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
-  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
-  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "kinney-testing--test-driven-development-p01",
-   "kicker": "الدورة",
-   "kicker_en": "The cycle",
-   "title": "خمس خطوات لا أكثر",
-   "title_en": "Five steps, no more",
-   "items": [
-    "اكتب اختبارًا للوظيفة التالية",
-    "وشغّله وشاهده يفشل",
-    "ثم أقل شيفرة تُنجحه"
-   ],
-   "narration": "التطوير المدفوع بالاختبارات أبسط بكثير مما يحاول كثيرون أن يجعلوه يبدو. تكتب اختبارًا للجزء التالي من الوظائف، ثم تشغّله وتشاهده يفشل، ثم تكتب أقل شيفرة تجعله ينجح، ثم تعيد الهيكلة مع إبقاء الاختبارات ناجحة، ثم تكرّر مع الوظيفة التالية. خمس خطوات، والدورة تعيد نفسها.",
-   "duration": 20.0,
-   "reveal_at": "auto"
+  "id": "kinney/testing--test-driven-development",
+  "book": "kinney",
+  "title": "Understanding Test-Driven Development (فهم التطوير المدفوع بالاختبارات)",
+  "head_left": "Introduction to Testing (مقدمة إلى الاختبارات)",
+  "head_right": "Lecture 14 of 16 (المحاضرة 14 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "kinney-testing--test-driven-development-p02",
-   "kicker": "الأسماء",
-   "kicker_en": "The names",
-   "title": "أحمر وأخضر وإعادة هيكلة",
-   "title_en": "Red, green, refactor",
-   "items": [
-    "الأحمر اختبار فاشل",
-    "والأخضر شيفرة تنجحه",
-    "وإعادة الهيكلة تحسين بلا كسر"
-   ],
-   "narration": "تُسمّى هذه الدورة بالأحمر والأخضر وإعادة الهيكلة. الأحمر أن تكتب اختبارًا فاشلًا، والأخضر أن تكتب شيفرة تنجحه، وإعادة الهيكلة أن تحسّن الشيفرة والاختبارات ناجحة. والأسماء ليست ترفًا: هي ما يجعل حالة العمل واضحة في كل لحظة، فتعرف أين أنت دون أن تسأل نفسك.",
-   "duration": 19.5,
-   "reveal_at": "auto"
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "kinney-testing--test-driven-development-p03",
-   "kicker": "لماذا الفشل أولًا",
-   "kicker_en": "Why fail first",
-   "title": "اختبار يثبت أنه يقيس",
-   "title_en": "A test that proves it measures",
-   "items": [
-    "الفشل يؤكد أن الاختبار يكتشف الغياب",
-    "ولو نجح من أول مرة فأنت لا تعرف",
-    "فالخطوة ليست شكلية"
-   ],
-   "narration": "الخطوة الثانية هي التي يتخطاها الناس عادةً، وهي جوهر الأمر: تشغيل الاختبار ورؤيته يفشل يؤكد أنه يكتشف غياب الوظيفة المطلوبة. فلو كتبت اختبارًا ونجح من أول مرة، لما عرفت إن كان يقيس شيئًا أم يمرّ بلا فحص. والفشل هنا دليل لا إزعاج.",
-   "duration": 19.1,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/kinney/testing--test-driven-development.md",
+    "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+    "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+    "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
   },
-  {
-   "template": "closing",
-   "id": "kinney-testing--test-driven-development-p04",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "أي إطار اختبار ينبغي أن أستخدم؟",
-   "title_en": "Which Testing Framework Should I Use?",
-   "title_px": 88,
-   "byline": "القسم التالي · أي إطار اختبار ينبغي أن أستخدم؟",
-   "url": "/book/kinney/testing/test-runners-and-assertion-libraries/",
-   "note": "Introduction to Testing — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "narration": "في الصفحة التالية: أي إطار اختبار ينبغي أن تستخدم، أي كيف تختار الأداة بعد أن عرفت الدورة.",
-   "reveal_at": "auto",
-   "duration": 14.0
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-testing--test-driven-development-p01",
+      "kicker": "الدورة",
+      "kicker_en": "The cycle",
+      "title": "خمس خطوات لا أكثر",
+      "title_en": "Five steps, no more",
+      "items": [
+        "اكتب اختبارًا للوظيفة التالية",
+        "وشغّله وشاهده يفشل",
+        "ثم أقل شيفرة تُنجحه"
+      ],
+      "narration": "التطوير المدفوع بالاختبارات أبسط بكثير مما يحاول كثيرون أن يجعلوه يبدو. تكتب اختبارًا للجزء التالي من الوظائف، ثم تشغّله وتشاهده يفشل، ثم تكتب أقل شيفرة تجعله ينجح، ثم تعيد الهيكلة مع إبقاء الاختبارات ناجحة، ثم تكرّر مع الوظيفة التالية. خمس خطوات، والدورة تعيد نفسها.",
+      "duration": 20.0,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-testing--test-driven-development-p02",
+      "kicker": "الأسماء",
+      "kicker_en": "The names",
+      "title": "أحمر وأخضر وإعادة هيكلة",
+      "title_en": "Red, green, refactor",
+      "items": [
+        "الأحمر اختبار فاشل",
+        "والأخضر شيفرة تنجحه",
+        "وإعادة الهيكلة تحسين بلا كسر"
+      ],
+      "narration": "تُسمّى هذه الدورة بالأحمر والأخضر وإعادة الهيكلة. الأحمر أن تكتب اختبارًا فاشلًا، والأخضر أن تكتب شيفرة تنجحه، وإعادة الهيكلة أن تحسّن الشيفرة والاختبارات ناجحة. والأسماء ليست ترفًا: هي ما يجعل حالة العمل واضحة في كل لحظة، فتعرف أين أنت دون أن تسأل نفسك.",
+      "duration": 19.5,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-testing--test-driven-development-p03",
+      "kicker": "لماذا الفشل أولًا",
+      "kicker_en": "Why fail first",
+      "title": "اختبار يثبت أنه يقيس",
+      "title_en": "A test that proves it measures",
+      "items": [
+        "الفشل يؤكد أن الاختبار يكتشف الغياب",
+        "ولو نجح من أول مرة فأنت لا تعرف",
+        "فالخطوة ليست شكلية"
+      ],
+      "narration": "الخطوة الثانية هي التي يتخطاها الناس عادةً، وهي جوهر الأمر: تشغيل الاختبار ورؤيته يفشل يؤكد أنه يكتشف غياب الوظيفة المطلوبة. فلو كتبت اختبارًا ونجح من أول مرة، لما عرفت إن كان يقيس شيئًا أم يمرّ بلا فحص. والفشل هنا دليل لا إزعاج.",
+      "duration": 19.1,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-testing--test-driven-development-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "أي إطار اختبار ينبغي أن أستخدم؟",
+      "title_en": "Which Testing Framework Should I Use?",
+      "title_px": 88,
+      "byline": "القسم التالي · أي إطار اختبار ينبغي أن أستخدم؟",
+      "url": "/book/kinney/testing/test-runners-and-assertion-libraries/",
+      "note": "Introduction to Testing — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "في الصفحة التالية: أي إطار اختبار ينبغي أن تستخدم، أي كيف تختار الأداة بعد أن عرفت الدورة.",
+      "reveal_at": "auto",
+      "duration": 14.0
+    }
+  ]
 }

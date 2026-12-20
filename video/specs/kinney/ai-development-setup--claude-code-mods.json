@@ -1,108 +1,108 @@
 {
- "id": "kinney/ai-development-setup--claude-code-mods",
- "book": "kinney",
- "title": "Claude Code Mods (تعديلات Claude Code)",
- "head_left": "AI Development Setup (تهيئة بيئة التطوير)",
- "head_right": "Lecture 2 of 16 (المحاضرة 2 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "size": [
-  1920,
-  1080
- ],
- "fps": 30,
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/kinney/ai-development-setup--claude-code-mods.md",
-  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
-  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
-  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "kinney-ai-development-setup--claude-code-mods-p01",
-   "kicker": "ما لا يقدر عليه غيره",
-   "kicker_en": "What only a mod can do",
-   "title": "التعديل وحده يلمس الداخل",
-   "title_en": "Only a mod reaches inside",
-   "items": [
-    "خُطّاف الإعدادات يمنع أو يسمح من الخارج",
-    "والمهارة تعليمات يقرؤها الوكيل",
-    "والتعديل شيفرة تعمل داخل العملية نفسها"
-   ],
-   "narration": "خُطّافات الإعدادات والمهارات وخوادم السياق كلها تعمل من الخارج: تتفاعل مع ما يفعله Claude Code أو تسلّمه نصًّا، لكنها لا تستطيع تغيير الواجهة ولا التقدّم داخل طلب إلى النموذج. والتعديل يستطيع: إنه إضافة تعمل دوالها داخل عملية Claude Code نفسها، وترسم واجهتها، وتقف في مسار الطلب فتمرّره أو تغيّره أو تجيب عنه.",
-   "duration": 23.6,
-   "reveal_at": "auto"
+  "id": "kinney/ai-development-setup--claude-code-mods",
+  "book": "kinney",
+  "title": "Claude Code Mods (تعديلات Claude Code)",
+  "head_left": "AI Development Setup (تهيئة بيئة التطوير)",
+  "head_right": "Lecture 2 of 16 (المحاضرة 2 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "kinney-ai-development-setup--claude-code-mods-p02",
-   "kicker": "كيف يعمل",
-   "kicker_en": "How it works",
-   "title": "ثلاثة ملفات ودالة تسجيل",
-   "title_en": "Three files and a register function",
-   "items": [
-    "بيان يسمّي الإضافة ويصفها",
-    "وخُطّافات تعلن وحدة التسجيل",
-    "ووحدة تصدّر دالة ربط بالأحداث"
-   ],
-   "narration": "يحتاج التعديل ثلاثة ملفات: بيان يسمّي الإضافة ويصف ما تحويه، وملف خُطّافات يتضمّن مفتاح الوحدات الذي يعلن وحدة التسجيل وهو ما يجعل الإضافة تعديلًا، ووحدة تصدّر دالة تسجيل يستدعيها Claude Code مرة واحدة مسلّمًا إياك الربط بالأحداث. وكل خُطّاف يستقبل الواجهة والحدث والدالة التالية، فيلاحظ أو يعيد الكتابة أو يجيب دون أن يمرّر.",
-   "duration": 24.1,
-   "reveal_at": "auto"
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "kinney-ai-development-setup--claude-code-mods-p03",
-   "kicker": "الأمن",
-   "kicker_en": "Security",
-   "title": "شيفرة بلا صندوق رمل باسمك",
-   "title_en": "Unsandboxed code running as you",
-   "items": [
-    "يقرأ ملفاتك وأسرارك وكل طلب",
-    "ويوافق على نداءات الأدوات عنك",
-    "وقواعد الرفض الخاصة بك لا تقيّده هو"
-   ],
-   "narration": "يستطيع التعديل قراءة ملفاتك وأسرارك، ورؤية كل طلب ونداء أداة، والموافقة على نداءات الأدوات نيابةً عنك، وإنفاق استخدامك. وقبل تثبيت أحدها شغّل المدقّق واقرأ ما يصل إليه وما يستمع إليه. وأمرٌ يفاجئ الناس: قواعد الرفض الخاصة بك تقيّد Claude، لا تعديلًا يقرأ الملفات بنفسه. ولا يستطيع أي تعديل تغيير ما يعرضه طلب الإذن.",
-   "duration": 24.1,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/kinney/ai-development-setup--claude-code-mods.md",
+    "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+    "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+    "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
   },
-  {
-   "template": "section",
-   "id": "kinney-ai-development-setup--claude-code-mods-p04",
-   "kicker": "الممارسات",
-   "kicker_en": "Practices",
-   "title": "حرّاس تفشل مغلقة",
-   "title_en": "Guards that fail closed",
-   "items": [
-    "الخُطّاف الذي يرمي استثناءً يُتخطّى",
-    "فأعد الرفض من مسار الخطأ",
-    "وسابق العمل المعلّق بمهلة خاصة"
-   ],
-   "narration": "الخُطّاف الذي يطرح استثناءً أو يبلغ مهلة المضيف يُتخطّى، فيمرّر الحارس النداء. فأعد رفضًا من مسار الخطأ، وسابق أي عملية معلّقة بمهلة خاصة بك، لأن مسار الخطأ لا يستطيع حسم وعد معلّق. واكتب نصّ الرفض كتعليمة يقرؤها الوكيل، وأبقِ الانتظار داخل نداءات الواجهة، فزمن الخُطّاف محدود بعشر ثوانٍ.",
-   "duration": 21.8,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "kinney-ai-development-setup--claude-code-mods-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "Jev: نموذج القرارات السريع",
-   "title_en": "Jev",
-   "title_px": 88,
-   "byline": "القسم التالي · Jev: نموذج القرارات السريع",
-   "url": "/book/kinney/ai-development-setup/jev/",
-   "note": "AI Development Setup — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "narration": "في الصفحة التالية: Jev، نموذج القرارات السريع الذي يخدم أسئلة صغيرة بلا محادثة كاملة.",
-   "reveal_at": "auto",
-   "duration": 14.0
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-ai-development-setup--claude-code-mods-p01",
+      "kicker": "ما لا يقدر عليه غيره",
+      "kicker_en": "What only a mod can do",
+      "title": "التعديل وحده يلمس الداخل",
+      "title_en": "Only a mod reaches inside",
+      "items": [
+        "خُطّاف الإعدادات يمنع أو يسمح من الخارج",
+        "والمهارة تعليمات يقرؤها الوكيل",
+        "والتعديل شيفرة تعمل داخل العملية نفسها"
+      ],
+      "narration": "خُطّافات الإعدادات والمهارات وخوادم السياق كلها تعمل من الخارج: تتفاعل مع ما يفعله Claude Code أو تسلّمه نصًّا، لكنها لا تستطيع تغيير الواجهة ولا التقدّم داخل طلب إلى النموذج. والتعديل يستطيع: إنه إضافة تعمل دوالها داخل عملية Claude Code نفسها، وترسم واجهتها، وتقف في مسار الطلب فتمرّره أو تغيّره أو تجيب عنه.",
+      "duration": 23.6,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-ai-development-setup--claude-code-mods-p02",
+      "kicker": "كيف يعمل",
+      "kicker_en": "How it works",
+      "title": "ثلاثة ملفات ودالة تسجيل",
+      "title_en": "Three files and a register function",
+      "items": [
+        "بيان يسمّي الإضافة ويصفها",
+        "وخُطّافات تعلن وحدة التسجيل",
+        "ووحدة تصدّر دالة ربط بالأحداث"
+      ],
+      "narration": "يحتاج التعديل ثلاثة ملفات: بيان يسمّي الإضافة ويصف ما تحويه، وملف خُطّافات يتضمّن مفتاح الوحدات الذي يعلن وحدة التسجيل وهو ما يجعل الإضافة تعديلًا، ووحدة تصدّر دالة تسجيل يستدعيها Claude Code مرة واحدة مسلّمًا إياك الربط بالأحداث. وكل خُطّاف يستقبل الواجهة والحدث والدالة التالية، فيلاحظ أو يعيد الكتابة أو يجيب دون أن يمرّر.",
+      "duration": 24.1,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-ai-development-setup--claude-code-mods-p03",
+      "kicker": "الأمن",
+      "kicker_en": "Security",
+      "title": "شيفرة بلا صندوق رمل باسمك",
+      "title_en": "Unsandboxed code running as you",
+      "items": [
+        "يقرأ ملفاتك وأسرارك وكل طلب",
+        "ويوافق على نداءات الأدوات عنك",
+        "وقواعد الرفض الخاصة بك لا تقيّده هو"
+      ],
+      "narration": "يستطيع التعديل قراءة ملفاتك وأسرارك، ورؤية كل طلب ونداء أداة، والموافقة على نداءات الأدوات نيابةً عنك، وإنفاق استخدامك. وقبل تثبيت أحدها شغّل المدقّق واقرأ ما يصل إليه وما يستمع إليه. وأمرٌ يفاجئ الناس: قواعد الرفض الخاصة بك تقيّد Claude، لا تعديلًا يقرأ الملفات بنفسه. ولا يستطيع أي تعديل تغيير ما يعرضه طلب الإذن.",
+      "duration": 24.1,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-ai-development-setup--claude-code-mods-p04",
+      "kicker": "الممارسات",
+      "kicker_en": "Practices",
+      "title": "حرّاس تفشل مغلقة",
+      "title_en": "Guards that fail closed",
+      "items": [
+        "الخُطّاف الذي يرمي استثناءً يُتخطّى",
+        "فأعد الرفض من مسار الخطأ",
+        "وسابق العمل المعلّق بمهلة خاصة"
+      ],
+      "narration": "الخُطّاف الذي يطرح استثناءً أو يبلغ مهلة المضيف يُتخطّى، فيمرّر الحارس النداء. فأعد رفضًا من مسار الخطأ، وسابق أي عملية معلّقة بمهلة خاصة بك، لأن مسار الخطأ لا يستطيع حسم وعد معلّق. واكتب نصّ الرفض كتعليمة يقرؤها الوكيل، وأبقِ الانتظار داخل نداءات الواجهة، فزمن الخُطّاف محدود بعشر ثوانٍ.",
+      "duration": 21.8,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-ai-development-setup--claude-code-mods-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "Jev: نموذج القرارات السريع",
+      "title_en": "Jev",
+      "title_px": 88,
+      "byline": "القسم التالي · Jev: نموذج القرارات السريع",
+      "url": "/book/kinney/ai-development-setup/jev/",
+      "note": "AI Development Setup — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "في الصفحة التالية: Jev، نموذج القرارات السريع الذي يخدم أسئلة صغيرة بلا محادثة كاملة.",
+      "reveal_at": "auto",
+      "duration": 14.0
+    }
+  ]
 }

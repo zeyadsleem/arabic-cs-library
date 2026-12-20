@@ -1,108 +1,108 @@
 {
- "id": "kinney/full-stack-typescript--advanced-types-with-zod",
- "book": "kinney",
- "title": "Advanced Types with Zod (أنواع متقدمة مع Zod)",
- "head_left": "Full-Stack TypeScript (TypeScript للويب الكامل)",
- "head_right": "Lecture 6 of 16 (المحاضرة 6 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "size": [
-  1920,
-  1080
- ],
- "fps": 30,
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/kinney/full-stack-typescript--advanced-types-with-zod.md",
-  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
-  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
-  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "kinney-full-stack-typescript--advanced-types-with-zod-p01",
-   "kicker": "القيم المحدّدة",
-   "kicker_en": "Fixed values",
-   "title": "حرفي أو تعداد",
-   "title_en": "A literal or an enum",
-   "items": [
-    "الحرفي يقبل قيمة واحدة",
-    "والتعداد مجموعة نصية ثابتة",
-    "والتعداد أدنى للمجموعات الصغيرة"
-   ],
-   "narration": "أبسط أنواع المخططات ما يقبل قيمة واحدة بعينها، فتمرّ القيمة المطابقة ويرفض غيرها بخطأ يذكر المتوقع والواصل. وحين تسمح بعدة قيم نصية قليلة، عرّفها في تعداد بدل اتحاد حرفيات: التعداد أدنى مباشرة للمجموعات الصغيرة، ويستطيع المدقّق تفسيره كاتحاد لتلك القيم نفسها.",
-   "duration": 18.6,
-   "reveal_at": "auto"
+  "id": "kinney/full-stack-typescript--advanced-types-with-zod",
+  "book": "kinney",
+  "title": "Advanced Types with Zod (أنواع متقدمة مع Zod)",
+  "head_left": "Full-Stack TypeScript (TypeScript للويب الكامل)",
+  "head_right": "Lecture 6 of 16 (المحاضرة 6 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "kinney-full-stack-typescript--advanced-types-with-zod-p02",
-   "kicker": "الترتيب والاختيار",
-   "kicker_en": "Order and choice",
-   "title": "صفوف واتحادات",
-   "title_en": "Tuples and unions",
-   "items": [
-    "الصف يحدّد الترتيب والعدد",
-    "فمبادلة الموضعين خطأ",
-    "والاتحاد يقبل أحد أنواعه"
-   ],
-   "narration": "الصف يحدّد أنواع العناصر بترتيبها وعددها، فمبادلة نصّ ورقم تفشل، والنقص في العناصر يفشل أيضًا. والاتحاد يقبل أيًّا من أنواعه ويصف الخطأ بالصيغة نفسها: متوقع نص أو رقم، فوصل منطقي. والفرق بينهما أن الصف عقد على الشكل الكامل، والاتحاد عقد على أحد بديلين أو أكثر.",
-   "duration": 20.5,
-   "reveal_at": "auto"
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "kinney-full-stack-typescript--advanced-types-with-zod-p03",
-   "kicker": "الدمج",
-   "kicker_en": "Combining",
-   "title": "تقاطع يشترط الحقلين",
-   "title_en": "An intersection requires both",
-   "items": [
-    "مخططان مستقلان",
-    "وتقاطعهما يجمع الشروط",
-    "فغياب حقل يفشل باسمه"
-   ],
-   "narration": "التقاطع يجمع مخططين ويشترط شروط كليهما معًا: مخطط يشترط حقلًا نصيًا وآخر يشترط حقلًا رقميًا، فالكائن المقبول يحمل الحقلين، وإن غاب أحدهما فالخطأ يسمّيه. وهذا يختلف عن الاتحاد الذي يقبل بديلًا واحدًا، فاختر بينهما بحسب ما إذا كان الشكل جامعًا أم بديلًا.",
-   "duration": 19.1,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/kinney/full-stack-typescript--advanced-types-with-zod.md",
+    "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+    "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+    "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
   },
-  {
-   "template": "section",
-   "id": "kinney-full-stack-typescript--advanced-types-with-zod-p04",
-   "kicker": "إعادة الاستخدام",
-   "kicker_en": "Reuse",
-   "title": "قطع تُبنى عليها المخططات",
-   "title_en": "Pieces you build on",
-   "items": [
-    "عرّف مخططًا أساسًا",
-    "ثم وسّعه لكل حالة",
-    "واجمعها باتحاد"
-   ],
-   "narration": "عرّف المخططات كمتغيّرات أو دوال لتصير قطعًا قابلة لإعادة الاستخدام، فتعزّز المعيارية وتقلّل تكرار الشيفرة. خُذ مخططًا أساسًا بحقل معرّف وتاريخ إنشاء، ثم وسّعه لكل حالة بإضافة حقولها، ثم اجمع الحالات الموسّعة باتحاد واحد. فتصير الأنواع المشتركة معرّفة في مكان واحد.",
-   "duration": 18.6,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "kinney-full-stack-typescript--advanced-types-with-zod-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "تحسين الأنواع مع Zod",
-   "title_en": "Refining Types with Zod",
-   "title_px": 88,
-   "byline": "القسم التالي · تحسين الأنواع مع Zod",
-   "url": "/book/kinney/full-stack-typescript/refining-types-with-zod/",
-   "note": "Full Stack TypeScript — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "narration": "في الصفحة التالية: تحسين الأنواع مع Zod، أي كيف تُضاف القيود بعد أن تُركّب الشكل.",
-   "reveal_at": "auto",
-   "duration": 14.0
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-full-stack-typescript--advanced-types-with-zod-p01",
+      "kicker": "القيم المحدّدة",
+      "kicker_en": "Fixed values",
+      "title": "حرفي أو تعداد",
+      "title_en": "A literal or an enum",
+      "items": [
+        "الحرفي يقبل قيمة واحدة",
+        "والتعداد مجموعة نصية ثابتة",
+        "والتعداد أدنى للمجموعات الصغيرة"
+      ],
+      "narration": "أبسط أنواع المخططات ما يقبل قيمة واحدة بعينها، فتمرّ القيمة المطابقة ويرفض غيرها بخطأ يذكر المتوقع والواصل. وحين تسمح بعدة قيم نصية قليلة، عرّفها في تعداد بدل اتحاد حرفيات: التعداد أدنى مباشرة للمجموعات الصغيرة، ويستطيع المدقّق تفسيره كاتحاد لتلك القيم نفسها.",
+      "duration": 18.6,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-full-stack-typescript--advanced-types-with-zod-p02",
+      "kicker": "الترتيب والاختيار",
+      "kicker_en": "Order and choice",
+      "title": "صفوف واتحادات",
+      "title_en": "Tuples and unions",
+      "items": [
+        "الصف يحدّد الترتيب والعدد",
+        "فمبادلة الموضعين خطأ",
+        "والاتحاد يقبل أحد أنواعه"
+      ],
+      "narration": "الصف يحدّد أنواع العناصر بترتيبها وعددها، فمبادلة نصّ ورقم تفشل، والنقص في العناصر يفشل أيضًا. والاتحاد يقبل أيًّا من أنواعه ويصف الخطأ بالصيغة نفسها: متوقع نص أو رقم، فوصل منطقي. والفرق بينهما أن الصف عقد على الشكل الكامل، والاتحاد عقد على أحد بديلين أو أكثر.",
+      "duration": 20.5,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-full-stack-typescript--advanced-types-with-zod-p03",
+      "kicker": "الدمج",
+      "kicker_en": "Combining",
+      "title": "تقاطع يشترط الحقلين",
+      "title_en": "An intersection requires both",
+      "items": [
+        "مخططان مستقلان",
+        "وتقاطعهما يجمع الشروط",
+        "فغياب حقل يفشل باسمه"
+      ],
+      "narration": "التقاطع يجمع مخططين ويشترط شروط كليهما معًا: مخطط يشترط حقلًا نصيًا وآخر يشترط حقلًا رقميًا، فالكائن المقبول يحمل الحقلين، وإن غاب أحدهما فالخطأ يسمّيه. وهذا يختلف عن الاتحاد الذي يقبل بديلًا واحدًا، فاختر بينهما بحسب ما إذا كان الشكل جامعًا أم بديلًا.",
+      "duration": 19.1,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-full-stack-typescript--advanced-types-with-zod-p04",
+      "kicker": "إعادة الاستخدام",
+      "kicker_en": "Reuse",
+      "title": "قطع تُبنى عليها المخططات",
+      "title_en": "Pieces you build on",
+      "items": [
+        "عرّف مخططًا أساسًا",
+        "ثم وسّعه لكل حالة",
+        "واجمعها باتحاد"
+      ],
+      "narration": "عرّف المخططات كمتغيّرات أو دوال لتصير قطعًا قابلة لإعادة الاستخدام، فتعزّز المعيارية وتقلّل تكرار الشيفرة. خُذ مخططًا أساسًا بحقل معرّف وتاريخ إنشاء، ثم وسّعه لكل حالة بإضافة حقولها، ثم اجمع الحالات الموسّعة باتحاد واحد. فتصير الأنواع المشتركة معرّفة في مكان واحد.",
+      "duration": 18.6,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-full-stack-typescript--advanced-types-with-zod-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تحسين الأنواع مع Zod",
+      "title_en": "Refining Types with Zod",
+      "title_px": 88,
+      "byline": "القسم التالي · تحسين الأنواع مع Zod",
+      "url": "/book/kinney/full-stack-typescript/refining-types-with-zod/",
+      "note": "Full Stack TypeScript — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "في الصفحة التالية: تحسين الأنواع مع Zod، أي كيف تُضاف القيود بعد أن تُركّب الشكل.",
+      "reveal_at": "auto",
+      "duration": 14.0
+    }
+  ]
 }

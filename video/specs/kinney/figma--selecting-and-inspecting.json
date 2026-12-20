@@ -1,108 +1,108 @@
 {
- "id": "kinney/figma--selecting-and-inspecting",
- "book": "kinney",
- "title": "Selecting and Inspecting (التحديد والفحص)",
- "head_left": "Figma for Developers (Figma للمطوّرين)",
- "head_right": "Lecture 5 of 16 (المحاضرة 5 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "size": [
-  1920,
-  1080
- ],
- "fps": 30,
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/kinney/figma--selecting-and-inspecting.md",
-  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
-  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
-  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "kinney-figma--selecting-and-inspecting-p01",
-   "kicker": "التحديد",
-   "kicker_en": "Selecting",
-   "title": "عدة كائنات بضغطة ومربّع",
-   "title_en": "Many objects, one key or one box",
-   "items": [
-    "مفتاح التبديل يضيف إلى التحديد",
-    "والسحب يرسم مربّع تحديد",
-    "والمفتاح الآخر يفرض السحب دائمًا"
-   ],
-   "narration": "نصائح الواجهات الرسومية المعتادة تنطبق هنا أيضًا: اضغط مفتاح التبديل لتحديد عدة كائنات، أو انقر واسحب على لوحة العمل لترسم مربّعًا يحدّد ما بداخله. ونصيحة احترافية: المفتاح الآخر يتيح لك السحب لتحديد منطقة دائمًا، حتى وإن كان المتوقع أن ينتهي بك الأمر بتحديد إطار واحد.",
-   "duration": 20.5,
-   "reveal_at": "auto"
+  "id": "kinney/figma--selecting-and-inspecting",
+  "book": "kinney",
+  "title": "Selecting and Inspecting (التحديد والفحص)",
+  "head_left": "Figma for Developers (Figma للمطوّرين)",
+  "head_right": "Lecture 5 of 16 (المحاضرة 5 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "kinney-figma--selecting-and-inspecting-p02",
-   "kicker": "المتشابه",
-   "kicker_en": "Similar objects",
-   "title": "حدّد ما يشبه ما تحت المؤشر",
-   "title_en": "Select what resembles what you hover",
-   "items": [
-    "ضغط مطوّل يحدّد العنصر نفسه",
-    "وتبويب الفحص يعرض خصائصه",
-    "وقائمة التحرير تحدّد المتشابه"
-   ],
-   "narration": "لاختيار العنصر نفسه الذي تمرّ عليه، اضغط مطوّلًا على المفتاح المخصّص لذلك. ومع تحديد عنصر، افتح تبويب الفحص في الشريط الجانبي الأيمن لترى خصائصه. ومن قائمة التحرير تستطيع تحديد العناصر المتشابهة بالخصائص نفسها، لكن انتبه: التحديد يعمل داخل الإطار نفسه فقط، ولا يعبر الإطارات.",
-   "duration": 20.0,
-   "reveal_at": "auto"
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "kinney-figma--selecting-and-inspecting-p03",
-   "kicker": "القياس",
-   "kicker_en": "Measuring",
-   "title": "مسافة تظهر أثناء التحويم",
-   "title_en": "Distances that appear as you hover",
-   "items": [
-    "حدّد عنصرًا واضغط المفتاح",
-    "وحرّك المؤشر حول الصفحة",
-    "فترى المسافة إلى ما حوله"
-   ],
-   "narration": "لقياس المسافة بين الطبقات، حدّد عنصرًا ثم اضغط المفتاح المخصّص واستمرّ في الضغط، وحرّك المؤشر حول الصفحة، فترى المسافة النسبية بينه وبين الكائنات الأخرى. وهذا مفيد جدًا عند تنفيذ تصميم موجود، لأنك تقرأ الأرقام من التصميم نفسه بدل تخمينها بالنظر.",
-   "duration": 18.2,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/kinney/figma--selecting-and-inspecting.md",
+    "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+    "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+    "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
   },
-  {
-   "template": "section",
-   "id": "kinney-figma--selecting-and-inspecting-p04",
-   "kicker": "الحدّ",
-   "kicker_en": "The limit",
-   "title": "التغيير الشامل ليس هنا",
-   "title_en": "Bulk change is not here",
-   "items": [
-    "تغيير اللون يعمل في صفحتك",
-    "لا في الملف كله",
-    "والحل أنماط ومتغيّرات ومكوّنات"
-   ],
-   "narration": "رسم الكائنات ومنحها الأحجام واضح، لكن الصعب يبدأ حين تريد إعادة الهيكلة على نطاق واسع: لو أردت تغيير لون كل المربّعات الخضراء، تستطيع تحديدها كلها وضبطها، لكن ذلك يعمل في الصفحة التي تنظر إليها وحدها. ولهذا تُبنى التغييرات الواسعة على الأنماط والمتغيّرات والمكوّنات لا على التحديد اليدوي.",
-   "duration": 21.4,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "kinney-figma--selecting-and-inspecting-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "القيود",
-   "title_en": "Constraints",
-   "title_px": 88,
-   "byline": "القسم التالي · القيود",
-   "url": "/book/kinney/figma/constraints/",
-   "note": "Figma for Developers — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "narration": "في الصفحة التالية: القيود، أي كيف يتصرف العنصر حين يتغيّر حجم إطاره.",
-   "reveal_at": "auto",
-   "duration": 14.0
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-figma--selecting-and-inspecting-p01",
+      "kicker": "التحديد",
+      "kicker_en": "Selecting",
+      "title": "عدة كائنات بضغطة ومربّع",
+      "title_en": "Many objects, one key or one box",
+      "items": [
+        "مفتاح التبديل يضيف إلى التحديد",
+        "والسحب يرسم مربّع تحديد",
+        "والمفتاح الآخر يفرض السحب دائمًا"
+      ],
+      "narration": "نصائح الواجهات الرسومية المعتادة تنطبق هنا أيضًا: اضغط مفتاح التبديل لتحديد عدة كائنات، أو انقر واسحب على لوحة العمل لترسم مربّعًا يحدّد ما بداخله. ونصيحة احترافية: المفتاح الآخر يتيح لك السحب لتحديد منطقة دائمًا، حتى وإن كان المتوقع أن ينتهي بك الأمر بتحديد إطار واحد.",
+      "duration": 20.5,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-figma--selecting-and-inspecting-p02",
+      "kicker": "المتشابه",
+      "kicker_en": "Similar objects",
+      "title": "حدّد ما يشبه ما تحت المؤشر",
+      "title_en": "Select what resembles what you hover",
+      "items": [
+        "ضغط مطوّل يحدّد العنصر نفسه",
+        "وتبويب الفحص يعرض خصائصه",
+        "وقائمة التحرير تحدّد المتشابه"
+      ],
+      "narration": "لاختيار العنصر نفسه الذي تمرّ عليه، اضغط مطوّلًا على المفتاح المخصّص لذلك. ومع تحديد عنصر، افتح تبويب الفحص في الشريط الجانبي الأيمن لترى خصائصه. ومن قائمة التحرير تستطيع تحديد العناصر المتشابهة بالخصائص نفسها، لكن انتبه: التحديد يعمل داخل الإطار نفسه فقط، ولا يعبر الإطارات.",
+      "duration": 20.0,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-figma--selecting-and-inspecting-p03",
+      "kicker": "القياس",
+      "kicker_en": "Measuring",
+      "title": "مسافة تظهر أثناء التحويم",
+      "title_en": "Distances that appear as you hover",
+      "items": [
+        "حدّد عنصرًا واضغط المفتاح",
+        "وحرّك المؤشر حول الصفحة",
+        "فترى المسافة إلى ما حوله"
+      ],
+      "narration": "لقياس المسافة بين الطبقات، حدّد عنصرًا ثم اضغط المفتاح المخصّص واستمرّ في الضغط، وحرّك المؤشر حول الصفحة، فترى المسافة النسبية بينه وبين الكائنات الأخرى. وهذا مفيد جدًا عند تنفيذ تصميم موجود، لأنك تقرأ الأرقام من التصميم نفسه بدل تخمينها بالنظر.",
+      "duration": 18.2,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-figma--selecting-and-inspecting-p04",
+      "kicker": "الحدّ",
+      "kicker_en": "The limit",
+      "title": "التغيير الشامل ليس هنا",
+      "title_en": "Bulk change is not here",
+      "items": [
+        "تغيير اللون يعمل في صفحتك",
+        "لا في الملف كله",
+        "والحل أنماط ومتغيّرات ومكوّنات"
+      ],
+      "narration": "رسم الكائنات ومنحها الأحجام واضح، لكن الصعب يبدأ حين تريد إعادة الهيكلة على نطاق واسع: لو أردت تغيير لون كل المربّعات الخضراء، تستطيع تحديدها كلها وضبطها، لكن ذلك يعمل في الصفحة التي تنظر إليها وحدها. ولهذا تُبنى التغييرات الواسعة على الأنماط والمتغيّرات والمكوّنات لا على التحديد اليدوي.",
+      "duration": 21.4,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-figma--selecting-and-inspecting-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "القيود",
+      "title_en": "Constraints",
+      "title_px": 88,
+      "byline": "القسم التالي · القيود",
+      "url": "/book/kinney/figma/constraints/",
+      "note": "Figma for Developers — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "في الصفحة التالية: القيود، أي كيف يتصرف العنصر حين يتغيّر حجم إطاره.",
+      "reveal_at": "auto",
+      "duration": 14.0
+    }
+  ]
 }

@@ -1,108 +1,108 @@
 {
- "id": "kinney/aws--connecting-api-gateway-to-lambda",
- "book": "kinney",
- "title": "Connecting API Gateway to Lambda (ربط API Gateway بـ Lambda)",
- "head_left": "Deploying on AWS (النشر على السحابة)",
- "head_right": "Lecture 3 of 16 (المحاضرة 3 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "size": [
-  1920,
-  1080
- ],
- "fps": 30,
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/kinney/aws--connecting-api-gateway-to-lambda.md",
-  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
-  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
-  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "kinney-aws--connecting-api-gateway-to-lambda-p01",
-   "kicker": "القطع الثلاث",
-   "kicker_en": "Three pieces",
-   "title": "تكامل ومسار وإذن",
-   "title_en": "An integration, a route, a permission",
-   "items": [
-    "التكامل يخبر الواجهة أي خلفية تستدعي",
-    "والمسار يربط طريقة ومسارًا به",
-    "والإذن يسمح للواجهة باستدعاء الدالة"
-   ],
-   "narration": "لديك واجهة تُرجع خطأ لكل شيء، ودالة تعمل عندما تستدعيها مباشرة، والربط بينهما ثلاث خطوات: إنشاء تكامل، وإنشاء مسار، ومنح إذن. والتكامل يخبر الواجهة أي خلفية يستدعي وكيف يستدعيها، والمسار يربط طريقة ومسارًا بذلك التكامل، والإذن سياسة على الدالة تسمح للواجهة باستدعائها. وإن أغفلت أيًّا منها فسترى خطأً بلا رسالة مفيدة.",
-   "duration": 23.2,
-   "reveal_at": "auto"
+  "id": "kinney/aws--connecting-api-gateway-to-lambda",
+  "book": "kinney",
+  "title": "Connecting API Gateway to Lambda (ربط API Gateway بـ Lambda)",
+  "head_left": "Deploying on AWS (النشر على السحابة)",
+  "head_right": "Lecture 3 of 16 (المحاضرة 3 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "kinney-aws--connecting-api-gateway-to-lambda-p02",
-   "kicker": "متى لا تحتاجه",
-   "kicker_en": "When you can skip it",
-   "title": "نقطة واحدة لا تحتاج بوابة",
-   "title_en": "One endpoint does not need a gateway",
-   "items": [
-    "عنوان الدالة يعطيك نقطة مشفّرة",
-    "بلا نطاق ولا مسارات ولا مراحل",
-    "فيكفي لمستقبِل حدث أو خطّاف"
-   ],
-   "narration": "إن كان كل ما تريده نقطة نهاية واحدة لدالة واحدة، بلا نطاق مخصّص ولا مسارات ولا مصادقة ولا مراحل، فإن عنوان الدالة نفسه يفعل ذلك بأمر واحد ويعطيك عنوانًا مشفّرًا موصولًا مباشرة بالدالة. وهو لا يصلح لواجهة حقيقية تحتاج توجيهًا وتقييد معدّل ومُفوّضين، لكنه ممتاز لمستقبِل حدث أو نقطة لمرة واحدة.",
-   "duration": 23.2,
-   "reveal_at": "auto"
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "kinney-aws--connecting-api-gateway-to-lambda-p03",
-   "kicker": "المسارات",
-   "kicker_en": "Routes",
-   "title": "طريقة ومسار ومعاملات",
-   "title_en": "A method, a path, parameters",
-   "items": [
-    "المسار يربط الطريقة بالتكامل",
-    "والمعاملات تصل داخل الطلب",
-    "ومسار التقاط شامل يغطي الباقي"
-   ],
-   "narration": "المسار يربط طريقة ومسارًا بتكامل معيّن، مثل أن تربط طلب القراءة على مسار العناصر بذلك التكامل. ومعاملات المسار تصل إلى الدالة داخل الطلب لا في التهيئة. ومسار الالتقاط الشامل يغطي ما تبقّى حين تريد أن تتولّى الدالة التوجيه بنفسها بدل أن تعدّد كل مسار.",
-   "duration": 20.0,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/kinney/aws--connecting-api-gateway-to-lambda.md",
+    "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+    "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+    "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
   },
-  {
-   "template": "section",
-   "id": "kinney-aws--connecting-api-gateway-to-lambda-p04",
-   "kicker": "الإذن",
-   "kicker_en": "Permission",
-   "title": "سياسة على الدالة لا على الواجهة",
-   "title_en": "A policy on the function",
-   "items": [
-    "سياسة قائمة على المورد",
-    "تسمح لخدمة البوابة بالاستدعاء",
-    "وبدونها ترى خطأً بلا سبب واضح"
-   ],
-   "narration": "الإذن سياسة قائمة على المورد تُرفق بالدالة وتسمح لخدمة البوابة باستدعائها. وهذا هو الجزء الذي يُنسى: فالتكامل والمسار يبدوان صحيحين، ثم ترى خطأً بلا سبب واضح لأن الدالة لم تسمح للبوابة أصلًا. اختبر الاتصال بعد الإذن لا قبله، وإلا بحثت في المكان الخطأ.",
-   "duration": 19.5,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "kinney-aws--connecting-api-gateway-to-lambda-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "ربط الطلبات والاستجابات",
-   "title_en": "Request and Response Mapping",
-   "title_px": 88,
-   "byline": "القسم التالي · ربط الطلبات والاستجابات",
-   "url": "/book/kinney/aws/request-and-response-mapping/",
-   "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "narration": "في الصفحة التالية: ربط الطلبات والاستجابات، كيف يصل الطلب إلى الدالة ويعود منها.",
-   "reveal_at": "auto",
-   "duration": 14.0
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-aws--connecting-api-gateway-to-lambda-p01",
+      "kicker": "القطع الثلاث",
+      "kicker_en": "Three pieces",
+      "title": "تكامل ومسار وإذن",
+      "title_en": "An integration, a route, a permission",
+      "items": [
+        "التكامل يخبر الواجهة أي خلفية تستدعي",
+        "والمسار يربط طريقة ومسارًا به",
+        "والإذن يسمح للواجهة باستدعاء الدالة"
+      ],
+      "narration": "لديك واجهة تُرجع خطأ لكل شيء، ودالة تعمل عندما تستدعيها مباشرة، والربط بينهما ثلاث خطوات: إنشاء تكامل، وإنشاء مسار، ومنح إذن. والتكامل يخبر الواجهة أي خلفية يستدعي وكيف يستدعيها، والمسار يربط طريقة ومسارًا بذلك التكامل، والإذن سياسة على الدالة تسمح للواجهة باستدعائها. وإن أغفلت أيًّا منها فسترى خطأً بلا رسالة مفيدة.",
+      "duration": 23.2,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-aws--connecting-api-gateway-to-lambda-p02",
+      "kicker": "متى لا تحتاجه",
+      "kicker_en": "When you can skip it",
+      "title": "نقطة واحدة لا تحتاج بوابة",
+      "title_en": "One endpoint does not need a gateway",
+      "items": [
+        "عنوان الدالة يعطيك نقطة مشفّرة",
+        "بلا نطاق ولا مسارات ولا مراحل",
+        "فيكفي لمستقبِل حدث أو خطّاف"
+      ],
+      "narration": "إن كان كل ما تريده نقطة نهاية واحدة لدالة واحدة، بلا نطاق مخصّص ولا مسارات ولا مصادقة ولا مراحل، فإن عنوان الدالة نفسه يفعل ذلك بأمر واحد ويعطيك عنوانًا مشفّرًا موصولًا مباشرة بالدالة. وهو لا يصلح لواجهة حقيقية تحتاج توجيهًا وتقييد معدّل ومُفوّضين، لكنه ممتاز لمستقبِل حدث أو نقطة لمرة واحدة.",
+      "duration": 23.2,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-aws--connecting-api-gateway-to-lambda-p03",
+      "kicker": "المسارات",
+      "kicker_en": "Routes",
+      "title": "طريقة ومسار ومعاملات",
+      "title_en": "A method, a path, parameters",
+      "items": [
+        "المسار يربط الطريقة بالتكامل",
+        "والمعاملات تصل داخل الطلب",
+        "ومسار التقاط شامل يغطي الباقي"
+      ],
+      "narration": "المسار يربط طريقة ومسارًا بتكامل معيّن، مثل أن تربط طلب القراءة على مسار العناصر بذلك التكامل. ومعاملات المسار تصل إلى الدالة داخل الطلب لا في التهيئة. ومسار الالتقاط الشامل يغطي ما تبقّى حين تريد أن تتولّى الدالة التوجيه بنفسها بدل أن تعدّد كل مسار.",
+      "duration": 20.0,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-aws--connecting-api-gateway-to-lambda-p04",
+      "kicker": "الإذن",
+      "kicker_en": "Permission",
+      "title": "سياسة على الدالة لا على الواجهة",
+      "title_en": "A policy on the function",
+      "items": [
+        "سياسة قائمة على المورد",
+        "تسمح لخدمة البوابة بالاستدعاء",
+        "وبدونها ترى خطأً بلا سبب واضح"
+      ],
+      "narration": "الإذن سياسة قائمة على المورد تُرفق بالدالة وتسمح لخدمة البوابة باستدعائها. وهذا هو الجزء الذي يُنسى: فالتكامل والمسار يبدوان صحيحين، ثم ترى خطأً بلا سبب واضح لأن الدالة لم تسمح للبوابة أصلًا. اختبر الاتصال بعد الإذن لا قبله، وإلا بحثت في المكان الخطأ.",
+      "duration": 19.5,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-aws--connecting-api-gateway-to-lambda-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "ربط الطلبات والاستجابات",
+      "title_en": "Request and Response Mapping",
+      "title_px": 88,
+      "byline": "القسم التالي · ربط الطلبات والاستجابات",
+      "url": "/book/kinney/aws/request-and-response-mapping/",
+      "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "في الصفحة التالية: ربط الطلبات والاستجابات، كيف يصل الطلب إلى الدالة ويعود منها.",
+      "reveal_at": "auto",
+      "duration": 14.0
+    }
+  ]
 }

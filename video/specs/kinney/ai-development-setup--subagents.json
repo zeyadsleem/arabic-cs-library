@@ -1,108 +1,108 @@
 {
- "id": "kinney/ai-development-setup--subagents",
- "book": "kinney",
- "title": "Subagents (الوكلاء الفرعيون)",
- "head_left": "AI Development Setup (تهيئة بيئة التطوير)",
- "head_right": "Lecture 2 of 16 (المحاضرة 2 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "size": [
-  1920,
-  1080
- ],
- "fps": 30,
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/kinney/ai-development-setup--subagents.md",
-  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
-  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
-  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "kinney-ai-development-setup--subagents-p01",
-   "kicker": "معرفة أم عامل",
-   "kicker_en": "Knowledge or worker",
-   "title": "المهارة معرفة والوكيل عامل",
-   "title_en": "A skill is knowledge, a subagent is a worker",
-   "items": [
-    "المطالبة تصف مهمة",
-    "والمهارة تعبّئ طريقة لإنجازها",
-    "والوكيل الفرعي حدّ تنفيذ منفصل"
-   ],
-   "narration": "جلسة عملك الرئيسية في عمق ثلاث ساعات، قرأ الوكيل أربعين ملفًا وجرّب مقاربتين، ويُطلب منه الآن مراجعة فرق، وسياقه مملوء بكل شيء عدا زوج عينين جديدتين. تلك هي المشكلة التي يحلّها الوكيل الفرعي، وهو يخلق أيضًا بضع مشكلات جديدة. والفرق أوضح ما يكون هكذا: المطالبة تصف مهمة، والمهارة تعبّئ طريقة قابلة لإعادة الاستخدام، والوكيل الفرعي ينشئ حدًّا منفصلًا للتنفيذ والسياق.",
-   "duration": 27.3,
-   "reveal_at": "auto"
+  "id": "kinney/ai-development-setup--subagents",
+  "book": "kinney",
+  "title": "Subagents (الوكلاء الفرعيون)",
+  "head_left": "AI Development Setup (تهيئة بيئة التطوير)",
+  "head_right": "Lecture 2 of 16 (المحاضرة 2 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "kinney-ai-development-setup--subagents-p02",
-   "kicker": "ما يبدأ به وما يناله",
-   "kicker_en": "What it starts with",
-   "title": "موجز مغلق لا محادثة",
-   "title_en": "A closed brief, not a conversation",
-   "items": [
-    "يبدأ بمطالبة نظامه ورسالة المهمة",
-    "ولا ينال محادثتك ولا ملفاتك المقروءة",
-    "ويبلّغ بتقرير نهائي وحده"
-   ],
-   "narration": "الوكيل الفرعي ليس نسخة مستنسخة من الوكيل الرئيسي، إنه يعرف بالضبط ما يُسلَّم إليه. يبدأ بمطالبة نظامه ورسالة المهمة وملف التعليمات ولقطة حالة الفرع، ولا ينال أبدًا محادثتك مع الوكيل الرئيسي، ولا المهارات التي استدعيتها، ولا الملفات التي قرأتها. ويبلّغ بالتقرير النهائي وحده، والوكيل الرئيسي لا يرى محادثته. وكل ما لا يناله هو سبب أهمية الموجز: فإن نسي الوكيل الرئيسي قيدًا لم يعرف الوكيل الفرعي بذلك قط.",
-   "duration": 30.5,
-   "reveal_at": "auto"
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "kinney-ai-development-setup--subagents-p03",
-   "kicker": "كم عدد",
-   "kicker_en": "How many",
-   "title": "خمسة إلى سبعة أدوار",
-   "title_en": "Five to seven roles",
-   "items": [
-    "إغراق الوكيل بالخيارات يُفسد التفويض",
-    "والمزيد يعني أوصافًا يختار بينها",
-    "فابدأ ببضعة ضيقة النطاق"
-   ],
-   "narration": "استهدف نحو خمسة إلى سبعة تعريفات وكلاء محدودة النطاق جيدًا، أي أدوار محفوظة يستطيع الوكيل الاختيار منها. وهذا عدد ما تحتفظ به لا عدد ما يعمل في الوقت نفسه. فالمزيد من الوكلاء يعني مزيدًا من الأوصاف للاختيار بينها، فيبدأ الوكيل الرئيسي بالاختيار الخطأ، ونصيحتي أن تبدأ ببضعة وكلاء ضيقة النطاق.",
-   "duration": 22.7,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/kinney/ai-development-setup--subagents.md",
+    "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+    "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+    "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
   },
-  {
-   "template": "section",
-   "id": "kinney-ai-development-setup--subagents-p04",
-   "kicker": "متى تفوّض",
-   "kicker_en": "When to delegate",
-   "title": "نتيجة محدودة النطاق",
-   "title_en": "A bounded result",
-   "items": [
-    "فوّض نتيجة لا خطوات أكثر",
-    "ولا تفوّض ما يحتاج سياقك كله",
-    "والموجز هو كل ما سيعرفه"
-   ],
-   "narration": "استخدم وكيلًا فرعيًا حين تستطيع تفويض نتيجة محدودة النطاق، لا مجرد تقسيم المهمة إلى خطوات أكثر. ولا تفوّض عملًا يحتاج سياقك كله أو حكمك في منتصفه. وتذكّر أن الموجز هو كل ما سيعرفه الوكيل الفرعي: اكتب فيه النتيجة والقيود وما ينبغي أن يعيده، لأن ما لم تكتبه لن يصل إليه.",
-   "duration": 22.7,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "kinney-ai-development-setup--subagents-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "تهيئة الوكلاء الفرعيين",
-   "title_en": "Configuring Subagents",
-   "title_px": 88,
-   "byline": "القسم التالي · تهيئة الوكلاء الفرعيين",
-   "url": "/book/kinney/ai-development-setup/subagent-configuration/",
-   "note": "AI Development Setup — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "narration": "في الصفحة التالية: تهيئة الوكلاء الفرعيين، من التعريف والأدوات إلى سقف الأدوار.",
-   "reveal_at": "auto",
-   "duration": 14.0
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-ai-development-setup--subagents-p01",
+      "kicker": "معرفة أم عامل",
+      "kicker_en": "Knowledge or worker",
+      "title": "المهارة معرفة والوكيل عامل",
+      "title_en": "A skill is knowledge, a subagent is a worker",
+      "items": [
+        "المطالبة تصف مهمة",
+        "والمهارة تعبّئ طريقة لإنجازها",
+        "والوكيل الفرعي حدّ تنفيذ منفصل"
+      ],
+      "narration": "جلسة عملك الرئيسية في عمق ثلاث ساعات، قرأ الوكيل أربعين ملفًا وجرّب مقاربتين، ويُطلب منه الآن مراجعة فرق، وسياقه مملوء بكل شيء عدا زوج عينين جديدتين. تلك هي المشكلة التي يحلّها الوكيل الفرعي، وهو يخلق أيضًا بضع مشكلات جديدة. والفرق أوضح ما يكون هكذا: المطالبة تصف مهمة، والمهارة تعبّئ طريقة قابلة لإعادة الاستخدام، والوكيل الفرعي ينشئ حدًّا منفصلًا للتنفيذ والسياق.",
+      "duration": 27.3,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-ai-development-setup--subagents-p02",
+      "kicker": "ما يبدأ به وما يناله",
+      "kicker_en": "What it starts with",
+      "title": "موجز مغلق لا محادثة",
+      "title_en": "A closed brief, not a conversation",
+      "items": [
+        "يبدأ بمطالبة نظامه ورسالة المهمة",
+        "ولا ينال محادثتك ولا ملفاتك المقروءة",
+        "ويبلّغ بتقرير نهائي وحده"
+      ],
+      "narration": "الوكيل الفرعي ليس نسخة مستنسخة من الوكيل الرئيسي، إنه يعرف بالضبط ما يُسلَّم إليه. يبدأ بمطالبة نظامه ورسالة المهمة وملف التعليمات ولقطة حالة الفرع، ولا ينال أبدًا محادثتك مع الوكيل الرئيسي، ولا المهارات التي استدعيتها، ولا الملفات التي قرأتها. ويبلّغ بالتقرير النهائي وحده، والوكيل الرئيسي لا يرى محادثته. وكل ما لا يناله هو سبب أهمية الموجز: فإن نسي الوكيل الرئيسي قيدًا لم يعرف الوكيل الفرعي بذلك قط.",
+      "duration": 30.5,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-ai-development-setup--subagents-p03",
+      "kicker": "كم عدد",
+      "kicker_en": "How many",
+      "title": "خمسة إلى سبعة أدوار",
+      "title_en": "Five to seven roles",
+      "items": [
+        "إغراق الوكيل بالخيارات يُفسد التفويض",
+        "والمزيد يعني أوصافًا يختار بينها",
+        "فابدأ ببضعة ضيقة النطاق"
+      ],
+      "narration": "استهدف نحو خمسة إلى سبعة تعريفات وكلاء محدودة النطاق جيدًا، أي أدوار محفوظة يستطيع الوكيل الاختيار منها. وهذا عدد ما تحتفظ به لا عدد ما يعمل في الوقت نفسه. فالمزيد من الوكلاء يعني مزيدًا من الأوصاف للاختيار بينها، فيبدأ الوكيل الرئيسي بالاختيار الخطأ، ونصيحتي أن تبدأ ببضعة وكلاء ضيقة النطاق.",
+      "duration": 22.7,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-ai-development-setup--subagents-p04",
+      "kicker": "متى تفوّض",
+      "kicker_en": "When to delegate",
+      "title": "نتيجة محدودة النطاق",
+      "title_en": "A bounded result",
+      "items": [
+        "فوّض نتيجة لا خطوات أكثر",
+        "ولا تفوّض ما يحتاج سياقك كله",
+        "والموجز هو كل ما سيعرفه"
+      ],
+      "narration": "استخدم وكيلًا فرعيًا حين تستطيع تفويض نتيجة محدودة النطاق، لا مجرد تقسيم المهمة إلى خطوات أكثر. ولا تفوّض عملًا يحتاج سياقك كله أو حكمك في منتصفه. وتذكّر أن الموجز هو كل ما سيعرفه الوكيل الفرعي: اكتب فيه النتيجة والقيود وما ينبغي أن يعيده، لأن ما لم تكتبه لن يصل إليه.",
+      "duration": 22.7,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-ai-development-setup--subagents-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تهيئة الوكلاء الفرعيين",
+      "title_en": "Configuring Subagents",
+      "title_px": 88,
+      "byline": "القسم التالي · تهيئة الوكلاء الفرعيين",
+      "url": "/book/kinney/ai-development-setup/subagent-configuration/",
+      "note": "AI Development Setup — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "في الصفحة التالية: تهيئة الوكلاء الفرعيين، من التعريف والأدوات إلى سقف الأدوار.",
+      "reveal_at": "auto",
+      "duration": 14.0
+    }
+  ]
 }

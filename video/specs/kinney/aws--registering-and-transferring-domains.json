@@ -1,108 +1,108 @@
 {
- "id": "kinney/aws--registering-and-transferring-domains",
- "book": "kinney",
- "title": "Registering and Transferring Domains (تسجيل النطاقات ونقلها)",
- "head_left": "Deploying on AWS (النشر على السحابة)",
- "head_right": "Lecture 3 of 16 (المحاضرة 3 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "size": [
-  1920,
-  1080
- ],
- "fps": 30,
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/kinney/aws--registering-and-transferring-domains.md",
-  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
-  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
-  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "kinney-aws--registering-and-transferring-domains-p01",
-   "kicker": "خدمتان في واحدة",
-   "kicker_en": "Two services in one",
-   "title": "مسجّل واستضافة",
-   "title_en": "A registrar and a DNS host",
-   "items": [
-    "يمكنك استخدامهما معًا",
-    "أو واحدة منهما دون الأخرى",
-    "والمهم أن تعرف أين يعيش نطاقك"
-   ],
-   "narration": "الخدمة خدمتان في واحدة: مسجّل نطاقات وخدمة استضافة أسماء. ويمكنك استخدامها لإحداهما أو لكلتيهما أو لأيّ منهما. والمهم الآن أن تختار الطريقة التي ستتحكّم بها في اسمك، لأن الدرس التالي عن المناطق المستضافة لا يكون منطقيًا إلا بعد أن تعرف أين يعيش النطاق نفسه.",
-   "duration": 20.0,
-   "reveal_at": "auto"
+  "id": "kinney/aws--registering-and-transferring-domains",
+  "book": "kinney",
+  "title": "Registering and Transferring Domains (تسجيل النطاقات ونقلها)",
+  "head_left": "Deploying on AWS (النشر على السحابة)",
+  "head_right": "Lecture 3 of 16 (المحاضرة 3 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "kinney-aws--registering-and-transferring-domains-p02",
-   "kicker": "التسجيل",
-   "kicker_en": "Registering",
-   "title": "الامتداد يحدّد السعر",
-   "title_en": "The extension sets the price",
-   "items": [
-    "الأسعار تتفاوت تفاوتًا كبيرًا",
-    "فتحقّق من القائمة قبل الشراء",
-    "والخصوصية خيار يُدفع مقابله"
-   ],
-   "narration": "تسجيل النطاق يدعم معظم الامتدادات الشائعة، والسعر يختلف بحسب الامتداد اختلافًا كبيرًا، وهذا هو الدرس الحقيقي: تحقّق من قائمة الأسعار الحالية قبل أن تشتري نطاقًا بدافع اللحظة. والخصوصية في السجل خيار يُدفع مقابله، وهو يستحقّ النظر إن كنت لا تريد بياناتك ظاهرة.",
-   "duration": 19.1,
-   "reveal_at": "auto"
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "kinney-aws--registering-and-transferring-domains-p03",
-   "kicker": "النقل",
-   "kicker_en": "Transferring",
-   "title": "نقل يحتاج تأكيدًا ومهلة",
-   "title_en": "A transfer needs a code and a wait",
-   "items": [
-    "افتح النقل عند المسجّل القديم",
-    "وأكّده من بريدك",
-    "وانتظر المهلة قبل أن تتوقّع الاكتمال"
-   ],
-   "narration": "نقل النطاق ليس عملية فورية: تفتح النقل عند المسجّل القديم، وتحصل على رمز تفويض، وتؤكّد الطلب من بريدك، ثم تنتظر مهلة أيام قبل أن يكتمل. ومن يظنّ أن النقل فوري يعيد المحاولة فيصنع تعارضًا. والانتقال الآمن يبدأ بإزالة قفل النقل وتأكيد البريد قبل أي شيء.",
-   "duration": 20.5,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/kinney/aws--registering-and-transferring-domains.md",
+    "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+    "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+    "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
   },
-  {
-   "template": "section",
-   "id": "kinney-aws--registering-and-transferring-domains-p04",
-   "kicker": "مسجّل خارجي",
-   "kicker_en": "An external registrar",
-   "title": "منطقة مستضافة وخوادم أسماء",
-   "title_en": "A hosted zone and nameservers",
-   "items": [
-    "أنشئ منطقة مستضافة",
-    "ثم انسخ خوادم الأسماء إلى مسجّلك",
-    "وانتظر الانتشار قبل أن تحكم"
-   ],
-   "narration": "إن أبقيت نطاقك عند مسجّل خارجي وأردت إدارة أسماء النطاقات هنا، فأنشئ منطقة مستضافة ثم انسخ خوادم الأسماء الأربعة التي تعطيك إياها إلى مسجّلك. ثم انتظر الانتشار قبل أن تحكم على النتيجة: استعلام من حاسوبك قد يخبرك بجواب قديم ساعات، والحكم عليه في تلك اللحظة يدفعك إلى تغيير صحيح.",
-   "duration": 22.3,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "kinney-aws--registering-and-transferring-domains-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "المناطق المستضافة وأنواع السجلات",
-   "title_en": "Hosted Zones and Record Types",
-   "title_px": 88,
-   "byline": "القسم التالي · المناطق المستضافة وأنواع السجلات",
-   "url": "/book/kinney/aws/hosted-zones-and-record-types/",
-   "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "narration": "في الصفحة التالية: المناطق المستضافة وأنواع السجلات، أي ما تكتبه داخل المنطقة.",
-   "reveal_at": "auto",
-   "duration": 14.0
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-aws--registering-and-transferring-domains-p01",
+      "kicker": "خدمتان في واحدة",
+      "kicker_en": "Two services in one",
+      "title": "مسجّل واستضافة",
+      "title_en": "A registrar and a DNS host",
+      "items": [
+        "يمكنك استخدامهما معًا",
+        "أو واحدة منهما دون الأخرى",
+        "والمهم أن تعرف أين يعيش نطاقك"
+      ],
+      "narration": "الخدمة خدمتان في واحدة: مسجّل نطاقات وخدمة استضافة أسماء. ويمكنك استخدامها لإحداهما أو لكلتيهما أو لأيّ منهما. والمهم الآن أن تختار الطريقة التي ستتحكّم بها في اسمك، لأن الدرس التالي عن المناطق المستضافة لا يكون منطقيًا إلا بعد أن تعرف أين يعيش النطاق نفسه.",
+      "duration": 20.0,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-aws--registering-and-transferring-domains-p02",
+      "kicker": "التسجيل",
+      "kicker_en": "Registering",
+      "title": "الامتداد يحدّد السعر",
+      "title_en": "The extension sets the price",
+      "items": [
+        "الأسعار تتفاوت تفاوتًا كبيرًا",
+        "فتحقّق من القائمة قبل الشراء",
+        "والخصوصية خيار يُدفع مقابله"
+      ],
+      "narration": "تسجيل النطاق يدعم معظم الامتدادات الشائعة، والسعر يختلف بحسب الامتداد اختلافًا كبيرًا، وهذا هو الدرس الحقيقي: تحقّق من قائمة الأسعار الحالية قبل أن تشتري نطاقًا بدافع اللحظة. والخصوصية في السجل خيار يُدفع مقابله، وهو يستحقّ النظر إن كنت لا تريد بياناتك ظاهرة.",
+      "duration": 19.1,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-aws--registering-and-transferring-domains-p03",
+      "kicker": "النقل",
+      "kicker_en": "Transferring",
+      "title": "نقل يحتاج تأكيدًا ومهلة",
+      "title_en": "A transfer needs a code and a wait",
+      "items": [
+        "افتح النقل عند المسجّل القديم",
+        "وأكّده من بريدك",
+        "وانتظر المهلة قبل أن تتوقّع الاكتمال"
+      ],
+      "narration": "نقل النطاق ليس عملية فورية: تفتح النقل عند المسجّل القديم، وتحصل على رمز تفويض، وتؤكّد الطلب من بريدك، ثم تنتظر مهلة أيام قبل أن يكتمل. ومن يظنّ أن النقل فوري يعيد المحاولة فيصنع تعارضًا. والانتقال الآمن يبدأ بإزالة قفل النقل وتأكيد البريد قبل أي شيء.",
+      "duration": 20.5,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-aws--registering-and-transferring-domains-p04",
+      "kicker": "مسجّل خارجي",
+      "kicker_en": "An external registrar",
+      "title": "منطقة مستضافة وخوادم أسماء",
+      "title_en": "A hosted zone and nameservers",
+      "items": [
+        "أنشئ منطقة مستضافة",
+        "ثم انسخ خوادم الأسماء إلى مسجّلك",
+        "وانتظر الانتشار قبل أن تحكم"
+      ],
+      "narration": "إن أبقيت نطاقك عند مسجّل خارجي وأردت إدارة أسماء النطاقات هنا، فأنشئ منطقة مستضافة ثم انسخ خوادم الأسماء الأربعة التي تعطيك إياها إلى مسجّلك. ثم انتظر الانتشار قبل أن تحكم على النتيجة: استعلام من حاسوبك قد يخبرك بجواب قديم ساعات، والحكم عليه في تلك اللحظة يدفعك إلى تغيير صحيح.",
+      "duration": 22.3,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-aws--registering-and-transferring-domains-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المناطق المستضافة وأنواع السجلات",
+      "title_en": "Hosted Zones and Record Types",
+      "title_px": 88,
+      "byline": "القسم التالي · المناطق المستضافة وأنواع السجلات",
+      "url": "/book/kinney/aws/hosted-zones-and-record-types/",
+      "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "في الصفحة التالية: المناطق المستضافة وأنواع السجلات، أي ما تكتبه داخل المنطقة.",
+      "reveal_at": "auto",
+      "duration": 14.0
+    }
+  ]
 }

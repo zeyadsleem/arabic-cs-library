@@ -1,108 +1,108 @@
 {
- "id": "kinney/testing--snapshot-test-maintenance",
- "book": "kinney",
- "title": "Snapshot Test Maintenance (صيانة اختبار اللقطات)",
- "head_left": "Introduction to Testing (مقدمة إلى الاختبارات)",
- "head_right": "Lecture 14 of 16 (المحاضرة 14 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "size": [
-  1920,
-  1080
- ],
- "fps": 30,
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/kinney/testing--snapshot-test-maintenance.md",
-  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
-  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
-  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "kinney-testing--snapshot-test-maintenance-p01",
-   "kicker": "ما هي",
-   "kicker_en": "What it is",
-   "title": "نسخة متسلسلة تُقارن كل مرة",
-   "title_en": "A serialised copy compared each run",
-   "items": [
-    "المخرجات تُسلسل وتُحفظ",
-    "وتُقارن في كل تشغيل",
-    "فالتغيير يظهر لا يمرّ"
-   ],
-   "narration": "اللقطة نسخة متسلسلة من مخرجات مكوّنك أو دالتك أو أي شيء تختبره. تحفظها الأداة على القرص أول مرة، ثم تقارنها في كل تشغيل. فإن تطابقت المخرجات فكل شيء جيد، وإن اختلفت فكأن الأداة تسألك: شيء ما تغيّر، هل كنت تقصد هذا؟ وهي لا تنطبق على المكوّنات وحدها، بل على استجابات الواجهات ومخرجات السجلات وأي شيء آخر.",
-   "duration": 25.5,
-   "reveal_at": "auto"
+  "id": "kinney/testing--snapshot-test-maintenance",
+  "book": "kinney",
+  "title": "Snapshot Test Maintenance (صيانة اختبار اللقطات)",
+  "head_left": "Introduction to Testing (مقدمة إلى الاختبارات)",
+  "head_right": "Lecture 14 of 16 (المحاضرة 14 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "kinney-testing--snapshot-test-maintenance-p02",
-   "kicker": "القرار",
-   "kicker_en": "The decision",
-   "title": "مقصود أم خطأ عابر",
-   "title_en": "Intended or accidental",
-   "items": [
-    "اللقطة لا تعرف السياق",
-    "فتراجع الفرق بنفسك",
-    "وتقرر: تغيير مشروع أم عطل"
-   ],
-   "narration": "حين تفشل اللقطة لا تخبرك أن تطبيقك معطّل، بل تخبرك أن المخرجات تغيّرت. فاللقطة بيانات متسلسلة لا تفهم السياق: إن تغيّر شكل مكوّن لأنك أعدت تسمية زر، فهل هذا عطل؟ ربما لا. لكن عليك أن تنظر إلى الفرق وتقول بصراحة: تغيير مشروع، أم خطأ غير مقصود تسلّل مع تعديل آخر.",
-   "duration": 22.7,
-   "reveal_at": "auto"
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "kinney-testing--snapshot-test-maintenance-p03",
-   "kicker": "الصيانة",
-   "kicker_en": "Maintenance",
-   "title": "حدّث بقصد لا بعمى",
-   "title_en": "Update on purpose",
-   "items": [
-    "افحص الفرق أولًا",
-    "فإن كان مقصودًا فحدّث",
-    "وإن كان عطلًا فأصلح الشيفرة"
-   ],
-   "narration": "خطوات الصيانة ثلاث: افحص الاختلاف في الفرق المعروض، ثم حدّث اللقطة بقصد إن كان التغيير مقصودًا، وأخيرًا إن كشف الاختبار عطلًا لم تتوقعه فلا تُحدّث اللقطة بل أصلح شيفرتك. والتحديث الأعمى هو الاستدراج الحقيقي: يمسح العطل بدل أن يصلحه، ويجعل الاختبار يختم على الخطأ بدل أن يكشفه.",
-   "duration": 21.4,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/kinney/testing--snapshot-test-maintenance.md",
+    "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+    "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+    "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
   },
-  {
-   "template": "section",
-   "id": "kinney-testing--snapshot-test-maintenance-p04",
-   "kicker": "التضخّم",
-   "kicker_en": "Bloat",
-   "title": "لقطات صغيرة وانتقائية",
-   "title_en": "Small and selective",
-   "items": [
-    "لا لقطة لكل دالة صغيرة",
-    "بل حيث لها قيمة معنى",
-    "ولقطة بمئات الأسطر تُقسَّم"
-   ],
-   "narration": "التحكم في التضخّم: لا تحتاج لقطة لكل سطر نمطي ولا لكل دالة مساعدة صغيرة، بل حيث للقطة قيمة معنى، كمكوّن واجهة محدّد أو دالة أكبر. وأبقِ اللقطة صغيرة ومركّزة على مخرجات ذات معنى، فإن بلغت مئات الأسطر فأنت تحاول تغطية مساحة أكبر من اللازم باختبار واحد، فقسّمها.",
-   "duration": 21.4,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "kinney-testing--snapshot-test-maintenance-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "الاختبار داخل المصدر",
-   "title_en": "In-Source Testing",
-   "title_px": 88,
-   "byline": "القسم التالي · الاختبار داخل المصدر",
-   "url": "/book/kinney/testing/in-source-testing/",
-   "note": "Introduction to Testing — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "narration": "في الصفحة التالية: الاختبار داخل المصدر، أي حين يوضع الاختبار بجوار الشيفرة التي يقيسها.",
-   "reveal_at": "auto",
-   "duration": 14.0
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-testing--snapshot-test-maintenance-p01",
+      "kicker": "ما هي",
+      "kicker_en": "What it is",
+      "title": "نسخة متسلسلة تُقارن كل مرة",
+      "title_en": "A serialised copy compared each run",
+      "items": [
+        "المخرجات تُسلسل وتُحفظ",
+        "وتُقارن في كل تشغيل",
+        "فالتغيير يظهر لا يمرّ"
+      ],
+      "narration": "اللقطة نسخة متسلسلة من مخرجات مكوّنك أو دالتك أو أي شيء تختبره. تحفظها الأداة على القرص أول مرة، ثم تقارنها في كل تشغيل. فإن تطابقت المخرجات فكل شيء جيد، وإن اختلفت فكأن الأداة تسألك: شيء ما تغيّر، هل كنت تقصد هذا؟ وهي لا تنطبق على المكوّنات وحدها، بل على استجابات الواجهات ومخرجات السجلات وأي شيء آخر.",
+      "duration": 25.5,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-testing--snapshot-test-maintenance-p02",
+      "kicker": "القرار",
+      "kicker_en": "The decision",
+      "title": "مقصود أم خطأ عابر",
+      "title_en": "Intended or accidental",
+      "items": [
+        "اللقطة لا تعرف السياق",
+        "فتراجع الفرق بنفسك",
+        "وتقرر: تغيير مشروع أم عطل"
+      ],
+      "narration": "حين تفشل اللقطة لا تخبرك أن تطبيقك معطّل، بل تخبرك أن المخرجات تغيّرت. فاللقطة بيانات متسلسلة لا تفهم السياق: إن تغيّر شكل مكوّن لأنك أعدت تسمية زر، فهل هذا عطل؟ ربما لا. لكن عليك أن تنظر إلى الفرق وتقول بصراحة: تغيير مشروع، أم خطأ غير مقصود تسلّل مع تعديل آخر.",
+      "duration": 22.7,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-testing--snapshot-test-maintenance-p03",
+      "kicker": "الصيانة",
+      "kicker_en": "Maintenance",
+      "title": "حدّث بقصد لا بعمى",
+      "title_en": "Update on purpose",
+      "items": [
+        "افحص الفرق أولًا",
+        "فإن كان مقصودًا فحدّث",
+        "وإن كان عطلًا فأصلح الشيفرة"
+      ],
+      "narration": "خطوات الصيانة ثلاث: افحص الاختلاف في الفرق المعروض، ثم حدّث اللقطة بقصد إن كان التغيير مقصودًا، وأخيرًا إن كشف الاختبار عطلًا لم تتوقعه فلا تُحدّث اللقطة بل أصلح شيفرتك. والتحديث الأعمى هو الاستدراج الحقيقي: يمسح العطل بدل أن يصلحه، ويجعل الاختبار يختم على الخطأ بدل أن يكشفه.",
+      "duration": 21.4,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-testing--snapshot-test-maintenance-p04",
+      "kicker": "التضخّم",
+      "kicker_en": "Bloat",
+      "title": "لقطات صغيرة وانتقائية",
+      "title_en": "Small and selective",
+      "items": [
+        "لا لقطة لكل دالة صغيرة",
+        "بل حيث لها قيمة معنى",
+        "ولقطة بمئات الأسطر تُقسَّم"
+      ],
+      "narration": "التحكم في التضخّم: لا تحتاج لقطة لكل سطر نمطي ولا لكل دالة مساعدة صغيرة، بل حيث للقطة قيمة معنى، كمكوّن واجهة محدّد أو دالة أكبر. وأبقِ اللقطة صغيرة ومركّزة على مخرجات ذات معنى، فإن بلغت مئات الأسطر فأنت تحاول تغطية مساحة أكبر من اللازم باختبار واحد، فقسّمها.",
+      "duration": 21.4,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-testing--snapshot-test-maintenance-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الاختبار داخل المصدر",
+      "title_en": "In-Source Testing",
+      "title_px": 88,
+      "byline": "القسم التالي · الاختبار داخل المصدر",
+      "url": "/book/kinney/testing/in-source-testing/",
+      "note": "Introduction to Testing — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "في الصفحة التالية: الاختبار داخل المصدر، أي حين يوضع الاختبار بجوار الشيفرة التي يقيسها.",
+      "reveal_at": "auto",
+      "duration": 14.0
+    }
+  ]
 }

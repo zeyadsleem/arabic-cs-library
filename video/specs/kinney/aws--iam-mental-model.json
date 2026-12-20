@@ -1,108 +1,108 @@
 {
- "id": "kinney/aws--iam-mental-model",
- "book": "kinney",
- "title": "The IAM Mental Model (نموذج IAM الذهني)",
- "head_left": "Deploying on AWS (النشر على السحابة)",
- "head_right": "Lecture 3 of 16 (المحاضرة 3 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "size": [
-  1920,
-  1080
- ],
- "fps": 30,
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/kinney/aws--iam-mental-model.md",
-  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
-  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
-  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "kinney-aws--iam-mental-model-p01",
-   "kicker": "سؤالان",
-   "kicker_en": "Two questions",
-   "title": "من أنت وهل يُسمح لك",
-   "title_en": "Who are you, and may you",
-   "items": [
-    "كل استدعاء يمرّ بالتقييم",
-    "بلا استثناء من لوحة أو سطر أو دالة",
-    "وهو تحكّم وصول للبنية التحتية"
-   ],
-   "narration": "فكّر في إدارة الهوية والوصول كأنه تحكّم بالوصول قائم على الأدوار، لكن للبنية التحتية. وهو يجيب عن سؤالين في كل استدعاء على حدة: من أنت، وهل يُسمح لك بذلك. وكل طلب إلى أي خدمة، سواء جاء من لوحة التحكم أو من سطر الأوامر أو من شيفرة تعمل داخل دالة، يمرّ بهذا التقييم بلا استثناء. والمخاطر هنا أعلى قليلًا من «من يستطيع الدمج إلى الفرع الرئيسي».",
-   "duration": 29.5,
-   "reveal_at": "auto"
+  "id": "kinney/aws--iam-mental-model",
+  "book": "kinney",
+  "title": "The IAM Mental Model (نموذج IAM الذهني)",
+  "head_left": "Deploying on AWS (النشر على السحابة)",
+  "head_right": "Lecture 3 of 16 (المحاضرة 3 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "kinney-aws--iam-mental-model-p02",
-   "kicker": "الكتل الأربع",
-   "kicker_en": "Four blocks",
-   "title": "مستخدمون ومجموعات وأدوار وسياسات",
-   "title_en": "Users, groups, roles, policies",
-   "items": [
-    "المستخدم يمثّل شخصًا أو تطبيقًا",
-    "والمجموعة تجمع المستخدمين",
-    "والدور يُفترض والسياسة تُقرأ"
-   ],
-   "narration": "أربعة مفاهيم وكل ما عداها مبنيّ فوقها: المستخدم يمثّل شخصًا واحدًا أو تطبيقًا واحدًا وله اعتماده الخاص، والمجموعة تجمع مستخدمين لتُرفق بها السياسات مرة واحدة، والدور هوية تُفترض مؤقتًا، والسياسة مستند يقرّر ما يُسمح وما يُرفض. ومن استوعب الأربعة استوعب كل ما يأتي بعدها.",
-   "duration": 20.0,
-   "reveal_at": "auto"
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "kinney-aws--iam-mental-model-p03",
-   "kicker": "الافتراض",
-   "kicker_en": "Assuming a role",
-   "title": "الدور لا يملك مفتاحًا دائمًا",
-   "title_en": "A role holds no lasting key",
-   "items": [
-    "يُفترض الدور فيُمنح اعتمادًا مؤقتًا",
-    "فلا مفاتيح ثابتة على الخادم",
-    "ولهذا تُفضَّل الأدوار على المستخدمين"
-   ],
-   "narration": "الفرق العملي بين المستخدم والدور هو الزمن: المستخدم يملك اعتمادًا دائمًا، والدور يُفترض فيُمنح اعتمادًا مؤقتًا ينتهي. ولهذا تُفضَّل الأدوار للخدمات: لا مفاتيح ثابتة تُنسخ إلى خادم أو إلى مستودع، ولا سرّ يبقى صالحًا بعد أن ينتهي دوره.",
-   "duration": 17.3,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/kinney/aws--iam-mental-model.md",
+    "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+    "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+    "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
   },
-  {
-   "template": "section",
-   "id": "kinney-aws--iam-mental-model-p04",
-   "kicker": "التقييم",
-   "kicker_en": "Evaluation",
-   "title": "رفض صريح يفوز",
-   "title_en": "An explicit deny wins",
-   "items": [
-    "السياسات تُقيَّم معًا لا واحدة",
-    "والرفض الصريح يفوز دائمًا",
-    "وإن غاب الرفض منح أي سماح"
-   ],
-   "narration": "عندما تنطبق عدة سياسات على الطلب نفسه تُقيَّم معًا: أي رفض صريح في أي منها يفوز، وإن لم يوجد رفض صريح فإن سماحًا في أي منها يمنح الوصول. وهذا المنطق هو سبب أن رفضًا واحدًا في مكان بعيد يُبطل سماحًا واضحًا في مكان قريب، ولهذا تُقرأ السياسات مجتمعة لا واحدة واحدة.",
-   "duration": 23.2,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "kinney-aws--iam-mental-model-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "كتابة أول سياسة IAM لك",
-   "title_en": "Writing Your First IAM Policy",
-   "title_px": 88,
-   "byline": "القسم التالي · كتابة أول سياسة IAM لك",
-   "url": "/book/kinney/aws/writing-your-first-iam-policy/",
-   "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "narration": "في الصفحة التالية: كتابة أول سياسة IAM لك، أي المستند الأول بيدك.",
-   "reveal_at": "auto",
-   "duration": 14.0
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-aws--iam-mental-model-p01",
+      "kicker": "سؤالان",
+      "kicker_en": "Two questions",
+      "title": "من أنت وهل يُسمح لك",
+      "title_en": "Who are you, and may you",
+      "items": [
+        "كل استدعاء يمرّ بالتقييم",
+        "بلا استثناء من لوحة أو سطر أو دالة",
+        "وهو تحكّم وصول للبنية التحتية"
+      ],
+      "narration": "فكّر في إدارة الهوية والوصول كأنه تحكّم بالوصول قائم على الأدوار، لكن للبنية التحتية. وهو يجيب عن سؤالين في كل استدعاء على حدة: من أنت، وهل يُسمح لك بذلك. وكل طلب إلى أي خدمة، سواء جاء من لوحة التحكم أو من سطر الأوامر أو من شيفرة تعمل داخل دالة، يمرّ بهذا التقييم بلا استثناء. والمخاطر هنا أعلى قليلًا من «من يستطيع الدمج إلى الفرع الرئيسي».",
+      "duration": 29.5,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-aws--iam-mental-model-p02",
+      "kicker": "الكتل الأربع",
+      "kicker_en": "Four blocks",
+      "title": "مستخدمون ومجموعات وأدوار وسياسات",
+      "title_en": "Users, groups, roles, policies",
+      "items": [
+        "المستخدم يمثّل شخصًا أو تطبيقًا",
+        "والمجموعة تجمع المستخدمين",
+        "والدور يُفترض والسياسة تُقرأ"
+      ],
+      "narration": "أربعة مفاهيم وكل ما عداها مبنيّ فوقها: المستخدم يمثّل شخصًا واحدًا أو تطبيقًا واحدًا وله اعتماده الخاص، والمجموعة تجمع مستخدمين لتُرفق بها السياسات مرة واحدة، والدور هوية تُفترض مؤقتًا، والسياسة مستند يقرّر ما يُسمح وما يُرفض. ومن استوعب الأربعة استوعب كل ما يأتي بعدها.",
+      "duration": 20.0,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-aws--iam-mental-model-p03",
+      "kicker": "الافتراض",
+      "kicker_en": "Assuming a role",
+      "title": "الدور لا يملك مفتاحًا دائمًا",
+      "title_en": "A role holds no lasting key",
+      "items": [
+        "يُفترض الدور فيُمنح اعتمادًا مؤقتًا",
+        "فلا مفاتيح ثابتة على الخادم",
+        "ولهذا تُفضَّل الأدوار على المستخدمين"
+      ],
+      "narration": "الفرق العملي بين المستخدم والدور هو الزمن: المستخدم يملك اعتمادًا دائمًا، والدور يُفترض فيُمنح اعتمادًا مؤقتًا ينتهي. ولهذا تُفضَّل الأدوار للخدمات: لا مفاتيح ثابتة تُنسخ إلى خادم أو إلى مستودع، ولا سرّ يبقى صالحًا بعد أن ينتهي دوره.",
+      "duration": 17.3,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-aws--iam-mental-model-p04",
+      "kicker": "التقييم",
+      "kicker_en": "Evaluation",
+      "title": "رفض صريح يفوز",
+      "title_en": "An explicit deny wins",
+      "items": [
+        "السياسات تُقيَّم معًا لا واحدة",
+        "والرفض الصريح يفوز دائمًا",
+        "وإن غاب الرفض منح أي سماح"
+      ],
+      "narration": "عندما تنطبق عدة سياسات على الطلب نفسه تُقيَّم معًا: أي رفض صريح في أي منها يفوز، وإن لم يوجد رفض صريح فإن سماحًا في أي منها يمنح الوصول. وهذا المنطق هو سبب أن رفضًا واحدًا في مكان بعيد يُبطل سماحًا واضحًا في مكان قريب، ولهذا تُقرأ السياسات مجتمعة لا واحدة واحدة.",
+      "duration": 23.2,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-aws--iam-mental-model-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "كتابة أول سياسة IAM لك",
+      "title_en": "Writing Your First IAM Policy",
+      "title_px": 88,
+      "byline": "القسم التالي · كتابة أول سياسة IAM لك",
+      "url": "/book/kinney/aws/writing-your-first-iam-policy/",
+      "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "في الصفحة التالية: كتابة أول سياسة IAM لك، أي المستند الأول بيدك.",
+      "reveal_at": "auto",
+      "duration": 14.0
+    }
+  ]
 }

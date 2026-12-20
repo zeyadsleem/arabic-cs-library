@@ -1,108 +1,108 @@
 {
- "id": "kinney/ai-development--cursor-ghost-mode",
- "book": "kinney",
- "title": "Cursor Privacy Mode (وضع الخصوصية في Cursor)",
- "head_left": "Developing with AI Tools (التطوير بالذكاء الاصطناعي)",
- "head_right": "Lecture 1 of 16 (المحاضرة 1 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "size": [
-  1920,
-  1080
- ],
- "fps": 30,
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/kinney/ai-development--cursor-ghost-mode.md",
-  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
-  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
-  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "kinney-ai-development--cursor-ghost-mode-p01",
-   "kicker": "الاسم الحالي",
-   "kicker_en": "The current name",
-   "title": "وضع الخصوصية لا الوضع الشبحي",
-   "title_en": "Privacy mode, not ghost mode",
-   "items": [
-    "المصطلح القديم لم يعد لغة المنتج",
-    "استخدم المصطلح الحالي في التوثيق",
-    "وأعد فحص مسار البيانات بدل افتراضه"
-   ],
-   "narration": "كانت مواد Cursor الأقدم تشير أحيانًا إلى الوضع الشبحي، أما لغة المنتج الحالية فهي وضع الخصوصية. استخدم المصطلح الحالي عند توثيق الأمان والحوكمة، لكن لا تعامل الادّعاءات القديمة كمعادلة تلقائيًا لوضع الخصوصية، بل أعد فحص مسار البيانات الفعلي وضمانات الاحتفاظ.",
-   "duration": 18.2,
-   "reveal_at": "auto"
+  "id": "kinney/ai-development--cursor-ghost-mode",
+  "book": "kinney",
+  "title": "Cursor Privacy Mode (وضع الخصوصية في Cursor)",
+  "head_left": "Developing with AI Tools (التطوير بالذكاء الاصطناعي)",
+  "head_right": "Lecture 1 of 16 (المحاضرة 1 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "kinney-ai-development--cursor-ghost-mode-p02",
-   "kicker": "ما يعنيه",
-   "kicker_en": "What it means",
-   "title": "لا تدريب لا يعني لا خروج",
-   "title_en": "No training does not mean no data leaves",
-   "items": [
-    "شيفرتك لا تُستخدم لتدريب النماذج",
-    "لكن الطلب وسياق الشيفرة ما زالا يُرسلان",
-    "والفهرسة قد تخزّن تضمينات وبيانات وصفية"
-   ],
-   "narration": "عند تفعيل وضع الخصوصية تقول Cursor إن شيفرتك لا تُستخدم لتدريب Cursor أو نماذج الأطراف الثالثة. هذا هو الوعد المحوري، وهو لا يعني أن لا بيانات تغادر جهازك أبدًا. فطلبات النموذج لا تزال تحتاج الطلب وسياق الشيفرة ذا الصلة، وقد تخزّن فهرسة المستودع تضمينات ومسارات مُعمّاة وبيانات وصفية.",
-   "duration": 21.8,
-   "reveal_at": "auto"
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "kinney-ai-development--cursor-ghost-mode-p03",
-   "kicker": "وكلاء السحابة",
-   "kicker_en": "Cloud agents",
-   "title": "بيئة بعيدة تضيف تخزينًا",
-   "title_en": "A remote environment adds storage",
-   "items": [
-    "يُخزَّن ما يكفي للاستنساخ والبناء والاختبار",
-    "فاعتبره جزءًا من مراجعة مخاطر المورّد",
-    "وقرّر صراحةً ما يُسمح للمستودعات الحساسة"
-   ],
-   "narration": "يحتاج وكلاء السحابة إلى بيئة تنفيذ بعيدة، وهذا يعني أن Cursor يخزّن مؤقتًا بيانات مستودع تكفي للاستنساخ والبناء والاختبار والعمل في تلك البيئة. وينبغي أن يُعامل التخزين كجزء من مراجعة مخاطر المورّد، وأن تقرّر للمستودعات الحساسة صراحةً ما يُسمح به من وكلاء ومن أسرار ومن خوادم ومن مزوّدي نماذج.",
-   "duration": 22.3,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/kinney/ai-development--cursor-ghost-mode.md",
+    "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+    "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+    "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
   },
-  {
-   "template": "section",
-   "id": "kinney-ai-development--cursor-ghost-mode-p04",
-   "kicker": "الحوكمة",
-   "kicker_en": "Governance",
-   "title": "قاعدة تسمّي من يوافق",
-   "title_en": "A rule that names who may approve",
-   "items": [
-    "بعض النماذج لها استثناءات احتفاظ",
-    "فاكتب قاعدة تسمّي من يوافق عليها",
-    "لا قاعدة تختار نموذجًا أعمى لكل مهمة"
-   ],
-   "narration": "قد يكون لبعض النماذج أو المزوّدين سلوك احتفاظ يختلف عن الموقف الافتراضي للخصوصية، وتستطيع ضوابط المؤسسات اشتراط موافقة قبل استخدامها. فلا تكتب قاعدة فريق تختار نموذجًا بشكل أعمى لكل مهمة، بل اكتب قاعدة حوكمة تسمّي من يستطيع الموافقة على استثناءات الاحتفاظ. والأمان سير عمل، والمفتاح يساعد لكنه ليس سير العمل.",
-   "duration": 22.7,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "kinney-ai-development--cursor-ghost-mode-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "تهيئة بيئة التطوير بالذكاء الاصطناعي",
-   "title_en": "AI Development Setup",
-   "title_px": 88,
-   "byline": "القسم التالي · تهيئة بيئة التطوير بالذكاء الاصطناعي",
-   "url": "/book/kinney/ai-development-setup/index/",
-   "note": "Developing with AI Tools — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "narration": "في القسم التالي: تهيئة بيئة التطوير بالذكاء الاصطناعي، من الطرفية إلى المهارات والوكلاء.",
-   "reveal_at": "auto",
-   "duration": 14.0
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-ai-development--cursor-ghost-mode-p01",
+      "kicker": "الاسم الحالي",
+      "kicker_en": "The current name",
+      "title": "وضع الخصوصية لا الوضع الشبحي",
+      "title_en": "Privacy mode, not ghost mode",
+      "items": [
+        "المصطلح القديم لم يعد لغة المنتج",
+        "استخدم المصطلح الحالي في التوثيق",
+        "وأعد فحص مسار البيانات بدل افتراضه"
+      ],
+      "narration": "كانت مواد Cursor الأقدم تشير أحيانًا إلى الوضع الشبحي، أما لغة المنتج الحالية فهي وضع الخصوصية. استخدم المصطلح الحالي عند توثيق الأمان والحوكمة، لكن لا تعامل الادّعاءات القديمة كمعادلة تلقائيًا لوضع الخصوصية، بل أعد فحص مسار البيانات الفعلي وضمانات الاحتفاظ.",
+      "duration": 18.2,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-ai-development--cursor-ghost-mode-p02",
+      "kicker": "ما يعنيه",
+      "kicker_en": "What it means",
+      "title": "لا تدريب لا يعني لا خروج",
+      "title_en": "No training does not mean no data leaves",
+      "items": [
+        "شيفرتك لا تُستخدم لتدريب النماذج",
+        "لكن الطلب وسياق الشيفرة ما زالا يُرسلان",
+        "والفهرسة قد تخزّن تضمينات وبيانات وصفية"
+      ],
+      "narration": "عند تفعيل وضع الخصوصية تقول Cursor إن شيفرتك لا تُستخدم لتدريب Cursor أو نماذج الأطراف الثالثة. هذا هو الوعد المحوري، وهو لا يعني أن لا بيانات تغادر جهازك أبدًا. فطلبات النموذج لا تزال تحتاج الطلب وسياق الشيفرة ذا الصلة، وقد تخزّن فهرسة المستودع تضمينات ومسارات مُعمّاة وبيانات وصفية.",
+      "duration": 21.8,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-ai-development--cursor-ghost-mode-p03",
+      "kicker": "وكلاء السحابة",
+      "kicker_en": "Cloud agents",
+      "title": "بيئة بعيدة تضيف تخزينًا",
+      "title_en": "A remote environment adds storage",
+      "items": [
+        "يُخزَّن ما يكفي للاستنساخ والبناء والاختبار",
+        "فاعتبره جزءًا من مراجعة مخاطر المورّد",
+        "وقرّر صراحةً ما يُسمح للمستودعات الحساسة"
+      ],
+      "narration": "يحتاج وكلاء السحابة إلى بيئة تنفيذ بعيدة، وهذا يعني أن Cursor يخزّن مؤقتًا بيانات مستودع تكفي للاستنساخ والبناء والاختبار والعمل في تلك البيئة. وينبغي أن يُعامل التخزين كجزء من مراجعة مخاطر المورّد، وأن تقرّر للمستودعات الحساسة صراحةً ما يُسمح به من وكلاء ومن أسرار ومن خوادم ومن مزوّدي نماذج.",
+      "duration": 22.3,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-ai-development--cursor-ghost-mode-p04",
+      "kicker": "الحوكمة",
+      "kicker_en": "Governance",
+      "title": "قاعدة تسمّي من يوافق",
+      "title_en": "A rule that names who may approve",
+      "items": [
+        "بعض النماذج لها استثناءات احتفاظ",
+        "فاكتب قاعدة تسمّي من يوافق عليها",
+        "لا قاعدة تختار نموذجًا أعمى لكل مهمة"
+      ],
+      "narration": "قد يكون لبعض النماذج أو المزوّدين سلوك احتفاظ يختلف عن الموقف الافتراضي للخصوصية، وتستطيع ضوابط المؤسسات اشتراط موافقة قبل استخدامها. فلا تكتب قاعدة فريق تختار نموذجًا بشكل أعمى لكل مهمة، بل اكتب قاعدة حوكمة تسمّي من يستطيع الموافقة على استثناءات الاحتفاظ. والأمان سير عمل، والمفتاح يساعد لكنه ليس سير العمل.",
+      "duration": 22.7,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-ai-development--cursor-ghost-mode-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تهيئة بيئة التطوير بالذكاء الاصطناعي",
+      "title_en": "AI Development Setup",
+      "title_px": 88,
+      "byline": "القسم التالي · تهيئة بيئة التطوير بالذكاء الاصطناعي",
+      "url": "/book/kinney/ai-development-setup/index/",
+      "note": "Developing with AI Tools — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "في القسم التالي: تهيئة بيئة التطوير بالذكاء الاصطناعي، من الطرفية إلى المهارات والوكلاء.",
+      "reveal_at": "auto",
+      "duration": 14.0
+    }
+  ]
 }

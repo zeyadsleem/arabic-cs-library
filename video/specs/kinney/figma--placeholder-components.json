@@ -1,108 +1,108 @@
 {
- "id": "kinney/figma--placeholder-components",
- "book": "kinney",
- "title": "Placeholder Components (مكوّنات حجز المكان)",
- "head_left": "Figma for Developers (Figma للمطوّرين)",
- "head_right": "Lecture 5 of 16 (المحاضرة 5 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "size": [
-  1920,
-  1080
- ],
- "fps": 30,
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/kinney/figma--placeholder-components.md",
-  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
-  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
-  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "kinney-figma--placeholder-components-p01",
-   "kicker": "القيد",
-   "kicker_en": "The constraint",
-   "title": "لا فتحات مفتوحة في المكوّنات",
-   "title_en": "No open slots in components",
-   "items": [
-    "لا نستطيع ترك فتحة في مكوّن",
-    "بل استبدال مكوّن بمكوّن",
-    "فحيلة الحجز تسدّ الفجوة"
-   ],
-   "narration": "من الأمور التي تعلّمناها مع المكوّنات أننا لا نستطيع أن نمتلك فتحات مفتوحة فيه، بل استبدال مكوّن بمكوّن واحد لواحد فقط. والحيلة أن تصنع مكوّن حجز مكان عديم الفائدة في غير هذا الغرض، فيقف في المكان الذي ستضع فيه مكوّنًا حقيقيًا لاحقًا.",
-   "duration": 19.1,
-   "reveal_at": "auto"
+  "id": "kinney/figma--placeholder-components",
+  "book": "kinney",
+  "title": "Placeholder Components (مكوّنات حجز المكان)",
+  "head_left": "Figma for Developers (Figma للمطوّرين)",
+  "head_right": "Lecture 5 of 16 (المحاضرة 5 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "kinney-figma--placeholder-components-p02",
-   "kicker": "اثنان",
-   "kicker_en": "Two of them",
-   "title": "حاجز واضح ومُبدّل بارتفاع صفري",
-   "title_en": "A visible placeholder and a zero-height switcher",
-   "items": [
-    "الأول واضح تراه العين",
-    "والثاني بارتفاع صفري لا يشغل مساحة",
-    "وكلاهما أداة لا تصميم"
-   ],
-   "narration": "أحبّ أن أصنع اثنين: مكوّن حجز مكان واضح جدًا تراه العين في التصميم، ومُبدّل بارتفاع صفري لا يشغل مساحة ولا يظهر. والأول يقول لك أين ينقص شيء، والثاني يعمل داخل المكوّن نفسه حين تريد تبديل عنصر دون أن تضيف صندوقًا مرئيًا. وكلاهما أداة بناء لا جزء من التصميم النهائي.",
-   "duration": 22.3,
-   "reveal_at": "auto"
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "kinney-figma--placeholder-components-p03",
-   "kicker": "الضبط",
-   "kicker_en": "Setting it up",
-   "title": "املأ الحاوية في الاتجاهين",
-   "title_en": "Fill the container both ways",
-   "items": [
-    "العنصر النائب يملأ الحاوية",
-    "عرضًا وارتفاعًا",
-    "ثم إعداد تبديل النسخة"
-   ],
-   "narration": "تأكّد من ضبط العنصر النائب ليملأ الحاوية في العرض والارتفاع معًا، وإلا ظهر الحجز بحجم لا يشبه ما سيحلّ مكانه فانخدع التصميم. وبعد أن يصبح المكوّن جاهزًا، تُعدّ القدرة على تبديل نسخة مكوّن الحجز بمكوّن آخر، فتحصل على بطاقة عامة تقبل التبديل.",
-   "duration": 19.1,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/kinney/figma--placeholder-components.md",
+    "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+    "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+    "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
   },
-  {
-   "template": "section",
-   "id": "kinney-figma--placeholder-components-p04",
-   "kicker": "الحدّ",
-   "kicker_en": "The limit",
-   "title": "اختصار لا أكثر",
-   "title_en": "A shortcut, nothing more",
-   "items": [
-    "المفضّلة مجرد اختصار للقائمة",
-    "ويمكن إدراج أي مكوّن",
-    "فتستخدم الحيلة باعتدال"
-   ],
-   "narration": "يمكنك تحديد مكوّنات مفضّلة لتظهر في القائمة، لكنها مجرد اختصار، إذ يمكنك إدراج أي مكوّن تريده في التبديل. وبهذا تستطيع تبديل مكوّن آخر داخل البطاقة نفسها، وهي استراتيجية معقولة للمكوّن الأساسي أيضًا، لكنها تبقى حيلة، فاستخدمها باعتدال لا كأسلوب بناء دائم.",
-   "duration": 18.6,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "kinney-figma--placeholder-components-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "مكوّنات الشبكة المقصوصة",
-   "title_en": "Cropped Grid Components",
-   "title_px": 88,
-   "byline": "القسم التالي · مكوّنات الشبكة المقصوصة",
-   "url": "/book/kinney/figma/cropped-grid-components/",
-   "note": "Figma for Developers — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "narration": "في الصفحة التالية: مكوّنات الشبكة المقصوصة، أي كيف تُبنى الشبكات داخل المكوّن نفسه.",
-   "reveal_at": "auto",
-   "duration": 14.0
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-figma--placeholder-components-p01",
+      "kicker": "القيد",
+      "kicker_en": "The constraint",
+      "title": "لا فتحات مفتوحة في المكوّنات",
+      "title_en": "No open slots in components",
+      "items": [
+        "لا نستطيع ترك فتحة في مكوّن",
+        "بل استبدال مكوّن بمكوّن",
+        "فحيلة الحجز تسدّ الفجوة"
+      ],
+      "narration": "من الأمور التي تعلّمناها مع المكوّنات أننا لا نستطيع أن نمتلك فتحات مفتوحة فيه، بل استبدال مكوّن بمكوّن واحد لواحد فقط. والحيلة أن تصنع مكوّن حجز مكان عديم الفائدة في غير هذا الغرض، فيقف في المكان الذي ستضع فيه مكوّنًا حقيقيًا لاحقًا.",
+      "duration": 19.1,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-figma--placeholder-components-p02",
+      "kicker": "اثنان",
+      "kicker_en": "Two of them",
+      "title": "حاجز واضح ومُبدّل بارتفاع صفري",
+      "title_en": "A visible placeholder and a zero-height switcher",
+      "items": [
+        "الأول واضح تراه العين",
+        "والثاني بارتفاع صفري لا يشغل مساحة",
+        "وكلاهما أداة لا تصميم"
+      ],
+      "narration": "أحبّ أن أصنع اثنين: مكوّن حجز مكان واضح جدًا تراه العين في التصميم، ومُبدّل بارتفاع صفري لا يشغل مساحة ولا يظهر. والأول يقول لك أين ينقص شيء، والثاني يعمل داخل المكوّن نفسه حين تريد تبديل عنصر دون أن تضيف صندوقًا مرئيًا. وكلاهما أداة بناء لا جزء من التصميم النهائي.",
+      "duration": 22.3,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-figma--placeholder-components-p03",
+      "kicker": "الضبط",
+      "kicker_en": "Setting it up",
+      "title": "املأ الحاوية في الاتجاهين",
+      "title_en": "Fill the container both ways",
+      "items": [
+        "العنصر النائب يملأ الحاوية",
+        "عرضًا وارتفاعًا",
+        "ثم إعداد تبديل النسخة"
+      ],
+      "narration": "تأكّد من ضبط العنصر النائب ليملأ الحاوية في العرض والارتفاع معًا، وإلا ظهر الحجز بحجم لا يشبه ما سيحلّ مكانه فانخدع التصميم. وبعد أن يصبح المكوّن جاهزًا، تُعدّ القدرة على تبديل نسخة مكوّن الحجز بمكوّن آخر، فتحصل على بطاقة عامة تقبل التبديل.",
+      "duration": 19.1,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-figma--placeholder-components-p04",
+      "kicker": "الحدّ",
+      "kicker_en": "The limit",
+      "title": "اختصار لا أكثر",
+      "title_en": "A shortcut, nothing more",
+      "items": [
+        "المفضّلة مجرد اختصار للقائمة",
+        "ويمكن إدراج أي مكوّن",
+        "فتستخدم الحيلة باعتدال"
+      ],
+      "narration": "يمكنك تحديد مكوّنات مفضّلة لتظهر في القائمة، لكنها مجرد اختصار، إذ يمكنك إدراج أي مكوّن تريده في التبديل. وبهذا تستطيع تبديل مكوّن آخر داخل البطاقة نفسها، وهي استراتيجية معقولة للمكوّن الأساسي أيضًا، لكنها تبقى حيلة، فاستخدمها باعتدال لا كأسلوب بناء دائم.",
+      "duration": 18.6,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-figma--placeholder-components-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مكوّنات الشبكة المقصوصة",
+      "title_en": "Cropped Grid Components",
+      "title_px": 88,
+      "byline": "القسم التالي · مكوّنات الشبكة المقصوصة",
+      "url": "/book/kinney/figma/cropped-grid-components/",
+      "note": "Figma for Developers — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "في الصفحة التالية: مكوّنات الشبكة المقصوصة، أي كيف تُبنى الشبكات داخل المكوّن نفسه.",
+      "reveal_at": "auto",
+      "duration": 14.0
+    }
+  ]
 }

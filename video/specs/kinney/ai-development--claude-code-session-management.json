@@ -1,108 +1,108 @@
 {
- "id": "kinney/ai-development--claude-code-session-management",
- "book": "kinney",
- "title": "Session Management (إدارة الجلسات)",
- "head_left": "Developing with AI Tools (التطوير بالذكاء الاصطناعي)",
- "head_right": "Lecture 1 of 16 (المحاضرة 1 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "size": [
-  1920,
-  1080
- ],
- "fps": 30,
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/kinney/ai-development--claude-code-session-management.md",
-  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
-  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
-  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "kinney-ai-development--claude-code-session-management-p01",
-   "kicker": "ما هي الجلسة",
-   "kicker_en": "What a session is",
-   "title": "ذاكرة عمل مؤقتة",
-   "title_en": "Temporary working memory",
-   "items": [
-    "الجلسة ذاكرة عمل وحالة أدوات",
-    "عامِلها كمفيدة لكن مؤقتة",
-    "والمعرفة الدائمة في ملفات المستودع"
-   ],
-   "narration": "جلسات Claude Code هي ذاكرة عمل زائد حالة الأدوات. عاملها كمفيدة لكن مؤقتة. فالمعرفة الدائمة بالمشروع تنتمي إلى ملفات مثل ملف التعليمات وقواعد المشروع والمهارات والاختبارات والسكربتات، لا إلى محادثة عابرة.",
-   "duration": 14.1,
-   "reveal_at": "auto"
+  "id": "kinney/ai-development--claude-code-session-management",
+  "book": "kinney",
+  "title": "Session Management (إدارة الجلسات)",
+  "head_left": "Developing with AI Tools (التطوير بالذكاء الاصطناعي)",
+  "head_right": "Lecture 1 of 16 (المحاضرة 1 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "kinney-ai-development--claude-code-session-management-p02",
-   "kicker": "ابدأ بالاستكشاف",
-   "kicker_en": "Start with orientation",
-   "title": "طلب قراءة فقط أولًا",
-   "title_en": "A read-only prompt first",
-   "items": [
-    "اطلب ملخّص أوامر البناء والاختبار والفحص",
-    "بلا تعديل ملفات ومع ذكر المصادر",
-    "فإن اختلق أمرًا فأصلح السياق أولًا"
-   ],
-   "narration": "لمستودع جديد ابدأ بطلب للقراءة فقط: اقرأ المستودع ولخّص أوامر البناء والاختبار والفحص والنشر، بلا تعديل ملفات، مع ذكر الملفات التي استندت إليها. يمنحك ذلك إشارة سريعة إلى ما إذا كان الوكيل يفهم شكل المشروع، فإن اختلق أوامر فأصلح السياق قبل أن تطلب منه تغيير الشيفرة.",
-   "duration": 20.9,
-   "reveal_at": "auto"
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "kinney-ai-development--claude-code-session-management-p03",
-   "kicker": "حدود الجلسة",
-   "kicker_en": "Bounded sessions",
-   "title": "هدف واحد وفرق واحد",
-   "title_en": "One goal, one diff",
-   "items": [
-    "الافتراضات تتراكم في الجلسات الطويلة",
-    "ابدأ جلسة جديدة حين تتغيّر المهمة",
-    "والمتابعة حين تبقى على الهدف نفسه"
-   ],
-   "narration": "تتراكم الافتراضات في الجلسات الطويلة. وعندما تتغيّر المهمة ابدأ جلسة جديدة أو اضغطها عن قصد. فالجلسة الجيدة لها هدف واحد ومسار تحقق واحد وفرق نهائي واحد. استخدم المتابعة حين تبقى داخل الهدف نفسه، وابدأ من جديد حين تتغيّر الأهداف أو تراجع شيفرة غير ذات صلة أو تنتقل بين المستودعات.",
-   "duration": 22.3,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/kinney/ai-development--claude-code-session-management.md",
+    "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+    "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+    "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
   },
-  {
-   "template": "section",
-   "id": "kinney-ai-development--claude-code-session-management-p04",
-   "kicker": "التسليم",
-   "kicker_en": "Handoff",
-   "title": "لخّص نظام الملفات لا المحادثة",
-   "title_en": "Summarise the filesystem, not the chat",
-   "items": [
-    "حالة الفرع والفرق المختصر",
-    "والاختبارات والملفات المتغيّرة",
-    "فإن احتاج التالي نصّ المحادثة فالعمل غير محزَّم"
-   ],
-   "narration": "عندما تسلّم عملًا بين Claude Code وأداة أخرى، لخّص حالة نظام الملفات لا المحادثة: حالة الفرع، والفرق المختصر، والفرق كاملًا. ينبغي أن تستطيع الأداة التالية المتابعة من الفرع والاختبارات والملفات، وإذا احتاجت إلى نصّ المحادثة لتفهم الصحة فالعمل لم يُحزَّم جيدًا بعد.",
-   "duration": 19.1,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "kinney-ai-development--claude-code-session-management-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "ملف CLAUDE.md",
-   "title_en": "CLAUDE.md",
-   "title_px": 88,
-   "byline": "القسم التالي · ملف CLAUDE.md",
-   "url": "/book/kinney/ai-development/claude-dot-md/",
-   "note": "Developing with AI Tools — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "narration": "في الصفحة التالية: ملف CLAUDE.md، وملف التعليمات الذي يبقى بعد أن تنتهي الجلسة.",
-   "reveal_at": "auto",
-   "duration": 14.0
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-ai-development--claude-code-session-management-p01",
+      "kicker": "ما هي الجلسة",
+      "kicker_en": "What a session is",
+      "title": "ذاكرة عمل مؤقتة",
+      "title_en": "Temporary working memory",
+      "items": [
+        "الجلسة ذاكرة عمل وحالة أدوات",
+        "عامِلها كمفيدة لكن مؤقتة",
+        "والمعرفة الدائمة في ملفات المستودع"
+      ],
+      "narration": "جلسات Claude Code هي ذاكرة عمل زائد حالة الأدوات. عاملها كمفيدة لكن مؤقتة. فالمعرفة الدائمة بالمشروع تنتمي إلى ملفات مثل ملف التعليمات وقواعد المشروع والمهارات والاختبارات والسكربتات، لا إلى محادثة عابرة.",
+      "duration": 14.1,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-ai-development--claude-code-session-management-p02",
+      "kicker": "ابدأ بالاستكشاف",
+      "kicker_en": "Start with orientation",
+      "title": "طلب قراءة فقط أولًا",
+      "title_en": "A read-only prompt first",
+      "items": [
+        "اطلب ملخّص أوامر البناء والاختبار والفحص",
+        "بلا تعديل ملفات ومع ذكر المصادر",
+        "فإن اختلق أمرًا فأصلح السياق أولًا"
+      ],
+      "narration": "لمستودع جديد ابدأ بطلب للقراءة فقط: اقرأ المستودع ولخّص أوامر البناء والاختبار والفحص والنشر، بلا تعديل ملفات، مع ذكر الملفات التي استندت إليها. يمنحك ذلك إشارة سريعة إلى ما إذا كان الوكيل يفهم شكل المشروع، فإن اختلق أوامر فأصلح السياق قبل أن تطلب منه تغيير الشيفرة.",
+      "duration": 20.9,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-ai-development--claude-code-session-management-p03",
+      "kicker": "حدود الجلسة",
+      "kicker_en": "Bounded sessions",
+      "title": "هدف واحد وفرق واحد",
+      "title_en": "One goal, one diff",
+      "items": [
+        "الافتراضات تتراكم في الجلسات الطويلة",
+        "ابدأ جلسة جديدة حين تتغيّر المهمة",
+        "والمتابعة حين تبقى على الهدف نفسه"
+      ],
+      "narration": "تتراكم الافتراضات في الجلسات الطويلة. وعندما تتغيّر المهمة ابدأ جلسة جديدة أو اضغطها عن قصد. فالجلسة الجيدة لها هدف واحد ومسار تحقق واحد وفرق نهائي واحد. استخدم المتابعة حين تبقى داخل الهدف نفسه، وابدأ من جديد حين تتغيّر الأهداف أو تراجع شيفرة غير ذات صلة أو تنتقل بين المستودعات.",
+      "duration": 22.3,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-ai-development--claude-code-session-management-p04",
+      "kicker": "التسليم",
+      "kicker_en": "Handoff",
+      "title": "لخّص نظام الملفات لا المحادثة",
+      "title_en": "Summarise the filesystem, not the chat",
+      "items": [
+        "حالة الفرع والفرق المختصر",
+        "والاختبارات والملفات المتغيّرة",
+        "فإن احتاج التالي نصّ المحادثة فالعمل غير محزَّم"
+      ],
+      "narration": "عندما تسلّم عملًا بين Claude Code وأداة أخرى، لخّص حالة نظام الملفات لا المحادثة: حالة الفرع، والفرق المختصر، والفرق كاملًا. ينبغي أن تستطيع الأداة التالية المتابعة من الفرع والاختبارات والملفات، وإذا احتاجت إلى نصّ المحادثة لتفهم الصحة فالعمل لم يُحزَّم جيدًا بعد.",
+      "duration": 19.1,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-ai-development--claude-code-session-management-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "ملف CLAUDE.md",
+      "title_en": "CLAUDE.md",
+      "title_px": 88,
+      "byline": "القسم التالي · ملف CLAUDE.md",
+      "url": "/book/kinney/ai-development/claude-dot-md/",
+      "note": "Developing with AI Tools — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "في الصفحة التالية: ملف CLAUDE.md، وملف التعليمات الذي يبقى بعد أن تنتهي الجلسة.",
+      "reveal_at": "auto",
+      "duration": 14.0
+    }
+  ]
 }

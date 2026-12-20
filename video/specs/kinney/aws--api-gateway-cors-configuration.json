@@ -1,108 +1,108 @@
 {
- "id": "kinney/aws--api-gateway-cors-configuration",
- "book": "kinney",
- "title": "CORS Configuration (تهيئة CORS)",
- "head_left": "Deploying on AWS (النشر على السحابة)",
- "head_right": "Lecture 3 of 16 (المحاضرة 3 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "size": [
-  1920,
-  1080
- ],
- "fps": 30,
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/kinney/aws--api-gateway-cors-configuration.md",
-  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
-  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
-  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "kinney-aws--api-gateway-cors-configuration-p01",
-   "kicker": "لماذا",
-   "kicker_en": "Why",
-   "title": "سياسة المتصفح لا الخادم",
-   "title_en": "A browser policy, not a server one",
-   "items": [
-    "أصلان مختلفان والمتصفح يحجب",
-    "إلا أن يسمح الخادم بترويسات",
-    "وأنت تملك الواجهة فتهيّئها بنفسك"
-   ],
-   "narration": "تطبيقك يعمل على أصل أثناء التطوير، ونقطة النهاية على أصل آخر، وسياسة الأصل نفسه في المتصفح تحجب الطلبات بين أصول مختلفة ما لم يسمح بها الخادم صراحةً عبر ترويسات. فليس الأمر مفهومًا خاصًا بخدمة الواجهة، بل آلية أمان في المتصفح، والفرق الآن أنك تملك الواجهة فلم تعد تنتظر فريقًا آخر ليصلح ترويساته.",
-   "duration": 23.6,
-   "reveal_at": "auto"
+  "id": "kinney/aws--api-gateway-cors-configuration",
+  "book": "kinney",
+  "title": "CORS Configuration (تهيئة CORS)",
+  "head_left": "Deploying on AWS (النشر على السحابة)",
+  "head_right": "Lecture 3 of 16 (المحاضرة 3 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "kinney-aws--api-gateway-cors-configuration-p02",
-   "kicker": "الطلب الاستباقي",
-   "kicker_en": "Preflight",
-   "title": "خيارات قبل الطلب الحقيقي",
-   "title_en": "An OPTIONS call before the real one",
-   "items": [
-    "الطلب البسيط يمرّ مباشرة",
-    "وطلب برأس مخصّص يستبق",
-    "فيرسل خيارات وينتظر السماح"
-   ],
-   "narration": "لا يطلق كل طلب عبر الأصول طلبًا استباقيًا: الطلبات البسيطة تمرّ مباشرة ويفحص المتصفح ترويسات الاستجابة. أما الطلب الذي يحمل نوع محتوى كاملًا أو رأسًا مخصّصًا مثل رأس التصريح فيطلق طلبًا استباقيًا: يرسل المتصفح طلب خيارات إلى العنوان نفسه سائلًا هل هذا مسموح، ثم يرسل الطلب الحقيقي إن سمحت الترويسات. والواجهة تتعامل معه تلقائيًا حين تهيّئ السياسة.",
-   "duration": 25.9,
-   "reveal_at": "auto"
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "kinney-aws--api-gateway-cors-configuration-p03",
-   "kicker": "التهيئة",
-   "kicker_en": "Configuring it",
-   "title": "الأصل والأساليب والترويسات",
-   "title_en": "Origin, methods, headers",
-   "items": [
-    "حدّد الأصل المسموح لا النجمة دائمًا",
-    "مع الأساليب والترويسات المسموحة",
-    "وزمن تخزين نتيجة الاستباق"
-   ],
-   "narration": "في التهيئة تحدّد الأصل المسموح به، والأساليب المسموحة، والترويسات المسموحة، وزمن تخزين نتيجة الاستباق. وكل حقل منها يقابل ترويسة يعيدها الخادم للمتصفح. ولا تضع النجمة في الأصل مع بيانات الاعتماد، فالمتصفح يرفض ذلك، وحدّد الأصل الحقيقي بدلًا منها.",
-   "duration": 17.3,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/kinney/aws--api-gateway-cors-configuration.md",
+    "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+    "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+    "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
   },
-  {
-   "template": "section",
-   "id": "kinney-aws--api-gateway-cors-configuration-p04",
-   "kicker": "أخطاء شائعة",
-   "kicker_en": "Common mistakes",
-   "title": "أصل التطوير ليس أصل الإنتاج",
-   "title_en": "The dev origin is not the prod one",
-   "items": [
-    "نسيان رأس مخصّص يحجب الطلب كله",
-    "وأصل التطوير لا يصلح للإنتاج",
-    "والاختبار من المتصفح لا من سطر الأوامر"
-   ],
-   "narration": "أكثر الأخطاء شيوعًا: نسيان رأس مخصّص في القائمة فيُحجب الطلب كله، وترك أصل التطوير مسموحًا في الإنتاج، والاختبار بأداة سطر أوامر لا ترسل طلبات استباقية فتبدو السياسة صحيحة وهي ليست كذلك. اختبر من المتصفح نفسه، لأن المتصفح هو الذي يفرض السياسة.",
-   "duration": 18.6,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "kinney-aws--api-gateway-cors-configuration-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "المراحل والنشر والنطاقات المخصّصة",
-   "title_en": "Stages, Deployments, and Custom Domains",
-   "title_px": 88,
-   "byline": "القسم التالي · المراحل والنشر والنطاقات المخصّصة",
-   "url": "/book/kinney/aws/api-gateway-stages-and-custom-domains/",
-   "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "narration": "في الصفحة التالية: المراحل والنشر والنطاقات المخصّصة، كيف تنتقل الواجهة من نسخة تجريبية إلى عنوان ثابت.",
-   "reveal_at": "auto",
-   "duration": 14.0
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-aws--api-gateway-cors-configuration-p01",
+      "kicker": "لماذا",
+      "kicker_en": "Why",
+      "title": "سياسة المتصفح لا الخادم",
+      "title_en": "A browser policy, not a server one",
+      "items": [
+        "أصلان مختلفان والمتصفح يحجب",
+        "إلا أن يسمح الخادم بترويسات",
+        "وأنت تملك الواجهة فتهيّئها بنفسك"
+      ],
+      "narration": "تطبيقك يعمل على أصل أثناء التطوير، ونقطة النهاية على أصل آخر، وسياسة الأصل نفسه في المتصفح تحجب الطلبات بين أصول مختلفة ما لم يسمح بها الخادم صراحةً عبر ترويسات. فليس الأمر مفهومًا خاصًا بخدمة الواجهة، بل آلية أمان في المتصفح، والفرق الآن أنك تملك الواجهة فلم تعد تنتظر فريقًا آخر ليصلح ترويساته.",
+      "duration": 23.6,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-aws--api-gateway-cors-configuration-p02",
+      "kicker": "الطلب الاستباقي",
+      "kicker_en": "Preflight",
+      "title": "خيارات قبل الطلب الحقيقي",
+      "title_en": "An OPTIONS call before the real one",
+      "items": [
+        "الطلب البسيط يمرّ مباشرة",
+        "وطلب برأس مخصّص يستبق",
+        "فيرسل خيارات وينتظر السماح"
+      ],
+      "narration": "لا يطلق كل طلب عبر الأصول طلبًا استباقيًا: الطلبات البسيطة تمرّ مباشرة ويفحص المتصفح ترويسات الاستجابة. أما الطلب الذي يحمل نوع محتوى كاملًا أو رأسًا مخصّصًا مثل رأس التصريح فيطلق طلبًا استباقيًا: يرسل المتصفح طلب خيارات إلى العنوان نفسه سائلًا هل هذا مسموح، ثم يرسل الطلب الحقيقي إن سمحت الترويسات. والواجهة تتعامل معه تلقائيًا حين تهيّئ السياسة.",
+      "duration": 25.9,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-aws--api-gateway-cors-configuration-p03",
+      "kicker": "التهيئة",
+      "kicker_en": "Configuring it",
+      "title": "الأصل والأساليب والترويسات",
+      "title_en": "Origin, methods, headers",
+      "items": [
+        "حدّد الأصل المسموح لا النجمة دائمًا",
+        "مع الأساليب والترويسات المسموحة",
+        "وزمن تخزين نتيجة الاستباق"
+      ],
+      "narration": "في التهيئة تحدّد الأصل المسموح به، والأساليب المسموحة، والترويسات المسموحة، وزمن تخزين نتيجة الاستباق. وكل حقل منها يقابل ترويسة يعيدها الخادم للمتصفح. ولا تضع النجمة في الأصل مع بيانات الاعتماد، فالمتصفح يرفض ذلك، وحدّد الأصل الحقيقي بدلًا منها.",
+      "duration": 17.3,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-aws--api-gateway-cors-configuration-p04",
+      "kicker": "أخطاء شائعة",
+      "kicker_en": "Common mistakes",
+      "title": "أصل التطوير ليس أصل الإنتاج",
+      "title_en": "The dev origin is not the prod one",
+      "items": [
+        "نسيان رأس مخصّص يحجب الطلب كله",
+        "وأصل التطوير لا يصلح للإنتاج",
+        "والاختبار من المتصفح لا من سطر الأوامر"
+      ],
+      "narration": "أكثر الأخطاء شيوعًا: نسيان رأس مخصّص في القائمة فيُحجب الطلب كله، وترك أصل التطوير مسموحًا في الإنتاج، والاختبار بأداة سطر أوامر لا ترسل طلبات استباقية فتبدو السياسة صحيحة وهي ليست كذلك. اختبر من المتصفح نفسه، لأن المتصفح هو الذي يفرض السياسة.",
+      "duration": 18.6,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-aws--api-gateway-cors-configuration-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المراحل والنشر والنطاقات المخصّصة",
+      "title_en": "Stages, Deployments, and Custom Domains",
+      "title_px": 88,
+      "byline": "القسم التالي · المراحل والنشر والنطاقات المخصّصة",
+      "url": "/book/kinney/aws/api-gateway-stages-and-custom-domains/",
+      "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "في الصفحة التالية: المراحل والنشر والنطاقات المخصّصة، كيف تنتقل الواجهة من نسخة تجريبية إلى عنوان ثابت.",
+      "reveal_at": "auto",
+      "duration": 14.0
+    }
+  ]
 }

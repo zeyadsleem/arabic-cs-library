@@ -1,108 +1,108 @@
 {
- "id": "kinney/figma--generating-a-color-palette",
- "book": "kinney",
- "title": "Generating a Color Palette (توليد لوحة ألوان)",
- "head_left": "Figma for Developers (Figma للمطوّرين)",
- "head_right": "Lecture 5 of 16 (المحاضرة 5 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "size": [
-  1920,
-  1080
- ],
- "fps": 30,
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/kinney/figma--generating-a-color-palette.md",
-  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
-  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
-  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "kinney-figma--generating-a-color-palette-p01",
-   "kicker": "الطريقتان",
-   "kicker_en": "Two ways",
-   "title": "من غير الدلالي أو إليه مباشرة",
-   "title_en": "From raw tokens, or straight to semantic",
-   "items": [
-    "رموز غير دلالية تُشتق منها",
-    "أو ألوان دلالية مباشرة",
-    "والانتهاء دائمًا إلى الدلالي"
-   ],
-   "narration": "لإنشاء لوحة ألوان طريقتان: تأخذ رموزًا غير دلالية ثم تشتقّ ألوانك الدلالية منها، أو تتجاوز ذلك وتذهب مباشرة إلى الدلالي. وعلى مدى طويل ستنتهي إلى ألوان كثيرة، فالمنطقي أن تتبع الأولى، لكن ما تريد الوصول إليه دائمًا هو الثانية: أسماء تصف الدور لا اللون.",
-   "duration": 20.0,
-   "reveal_at": "auto"
+  "id": "kinney/figma--generating-a-color-palette",
+  "book": "kinney",
+  "title": "Generating a Color Palette (توليد لوحة ألوان)",
+  "head_left": "Figma for Developers (Figma للمطوّرين)",
+  "head_right": "Lecture 5 of 16 (المحاضرة 5 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "kinney-figma--generating-a-color-palette-p02",
-   "kicker": "الحجّة",
-   "kicker_en": "The argument",
-   "title": "الاسم ينجو من إعادة العلامة",
-   "title_en": "The name survives a rebrand",
-   "items": [
-    "تسمية اللون باسمه تكسر عند التغيير",
-    "فاسم الدور يبقى صالحًا",
-    "في العلامة والنجاح والخطر"
-   ],
-   "narration": "تخيّل أن علامتك حمراء، فاستخدمت اسم اللون في كل شيفرة وتصميم، ثم قررت المؤسسة إعادة بناء العلامة أو حدث اندماج. ستكون أسعد لو سمّيت الدور لا اللون. والأمر نفسه في النجاح والخطأ والمعلومات والخطر: الاسم الدلالي ينجو من تغيير الهوية، واسم اللون لا ينجو.",
-   "duration": 20.0,
-   "reveal_at": "auto"
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "kinney-figma--generating-a-color-palette-p03",
-   "kicker": "الأدوار",
-   "kicker_en": "The roles",
-   "title": "أربعة أدوار تبدأ بها",
-   "title_en": "Four roles to start from",
-   "items": [
-    "المعلومات بلون هادئ",
-    "والنجاح أخضر والتحذير برتقالي",
-    "والخطر أحمر"
-   ],
-   "narration": "أبدأ عادةً بأربعة أدوار: المعلومات بلون أزرق يدل على الوضوح والهدوء، والنجاح بالأخضر لأنه يوحي بالأمان والمضي قدمًا، والتحذير بالبرتقالي أو الأصفر للحذر دون خطر وشيك، والخطر بالأحمر لأنه يشير عالميًا إلى التوقف أو الخطأ. وهذه الأربعة تكفي لبناء معظم الواجهة.",
-   "duration": 18.6,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/kinney/figma--generating-a-color-palette.md",
+    "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+    "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+    "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
   },
-  {
-   "template": "section",
-   "id": "kinney-figma--generating-a-color-palette-p04",
-   "kicker": "التوليد",
-   "kicker_en": "Generating",
-   "title": "مولّد يخرج الأنماط والمتغيّرات",
-   "title_en": "A generator that emits styles and variables",
-   "items": [
-    "مولّد متوافق مع دلالات شائعة",
-    "يخرج الأنماط والمتغيّرات فورًا",
-    "ويمكن تصديره إلى الشيفرة"
-   ],
-   "narration": "هناك أدوات كثيرة لتوليد اللوحة، وأحدها إضافة تولّد لوحة متوافقة مع دلالات أسماء شائعة دون أن تكون مضطرًا لاستخدامها في شيفرتك. وتُخرج الأنماط والمتغيّرات فورًا، ويمكنها إنشاء دليل أنماط تراه بعينك. ثم تربط الناتج بوضع التطوير أو تصدّره، فتصل الألوان نفسها إلى الشيفرة الفعلية.",
-   "duration": 20.0,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "kinney-figma--generating-a-color-palette-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "الألوان الدلالية",
-   "title_en": "Semantic Colors",
-   "title_px": 88,
-   "byline": "القسم التالي · الألوان الدلالية",
-   "url": "/book/kinney/figma/semantic-colors/",
-   "note": "Figma for Developers — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "narration": "في الصفحة التالية: الألوان الدلالية، أي كيف تُبنى هذه الأدوار وتُسمّى في نظامك.",
-   "reveal_at": "auto",
-   "duration": 14.0
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-figma--generating-a-color-palette-p01",
+      "kicker": "الطريقتان",
+      "kicker_en": "Two ways",
+      "title": "من غير الدلالي أو إليه مباشرة",
+      "title_en": "From raw tokens, or straight to semantic",
+      "items": [
+        "رموز غير دلالية تُشتق منها",
+        "أو ألوان دلالية مباشرة",
+        "والانتهاء دائمًا إلى الدلالي"
+      ],
+      "narration": "لإنشاء لوحة ألوان طريقتان: تأخذ رموزًا غير دلالية ثم تشتقّ ألوانك الدلالية منها، أو تتجاوز ذلك وتذهب مباشرة إلى الدلالي. وعلى مدى طويل ستنتهي إلى ألوان كثيرة، فالمنطقي أن تتبع الأولى، لكن ما تريد الوصول إليه دائمًا هو الثانية: أسماء تصف الدور لا اللون.",
+      "duration": 20.0,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-figma--generating-a-color-palette-p02",
+      "kicker": "الحجّة",
+      "kicker_en": "The argument",
+      "title": "الاسم ينجو من إعادة العلامة",
+      "title_en": "The name survives a rebrand",
+      "items": [
+        "تسمية اللون باسمه تكسر عند التغيير",
+        "فاسم الدور يبقى صالحًا",
+        "في العلامة والنجاح والخطر"
+      ],
+      "narration": "تخيّل أن علامتك حمراء، فاستخدمت اسم اللون في كل شيفرة وتصميم، ثم قررت المؤسسة إعادة بناء العلامة أو حدث اندماج. ستكون أسعد لو سمّيت الدور لا اللون. والأمر نفسه في النجاح والخطأ والمعلومات والخطر: الاسم الدلالي ينجو من تغيير الهوية، واسم اللون لا ينجو.",
+      "duration": 20.0,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-figma--generating-a-color-palette-p03",
+      "kicker": "الأدوار",
+      "kicker_en": "The roles",
+      "title": "أربعة أدوار تبدأ بها",
+      "title_en": "Four roles to start from",
+      "items": [
+        "المعلومات بلون هادئ",
+        "والنجاح أخضر والتحذير برتقالي",
+        "والخطر أحمر"
+      ],
+      "narration": "أبدأ عادةً بأربعة أدوار: المعلومات بلون أزرق يدل على الوضوح والهدوء، والنجاح بالأخضر لأنه يوحي بالأمان والمضي قدمًا، والتحذير بالبرتقالي أو الأصفر للحذر دون خطر وشيك، والخطر بالأحمر لأنه يشير عالميًا إلى التوقف أو الخطأ. وهذه الأربعة تكفي لبناء معظم الواجهة.",
+      "duration": 18.6,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-figma--generating-a-color-palette-p04",
+      "kicker": "التوليد",
+      "kicker_en": "Generating",
+      "title": "مولّد يخرج الأنماط والمتغيّرات",
+      "title_en": "A generator that emits styles and variables",
+      "items": [
+        "مولّد متوافق مع دلالات شائعة",
+        "يخرج الأنماط والمتغيّرات فورًا",
+        "ويمكن تصديره إلى الشيفرة"
+      ],
+      "narration": "هناك أدوات كثيرة لتوليد اللوحة، وأحدها إضافة تولّد لوحة متوافقة مع دلالات أسماء شائعة دون أن تكون مضطرًا لاستخدامها في شيفرتك. وتُخرج الأنماط والمتغيّرات فورًا، ويمكنها إنشاء دليل أنماط تراه بعينك. ثم تربط الناتج بوضع التطوير أو تصدّره، فتصل الألوان نفسها إلى الشيفرة الفعلية.",
+      "duration": 20.0,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-figma--generating-a-color-palette-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الألوان الدلالية",
+      "title_en": "Semantic Colors",
+      "title_px": 88,
+      "byline": "القسم التالي · الألوان الدلالية",
+      "url": "/book/kinney/figma/semantic-colors/",
+      "note": "Figma for Developers — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "في الصفحة التالية: الألوان الدلالية، أي كيف تُبنى هذه الأدوار وتُسمّى في نظامك.",
+      "reveal_at": "auto",
+      "duration": 14.0
+    }
+  ]
 }

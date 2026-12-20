@@ -1,108 +1,108 @@
 {
- "id": "kinney/figma--layout-grids",
- "book": "kinney",
- "title": "Layout Grids (شبكات التخطيط)",
- "head_left": "Figma for Developers (Figma للمطوّرين)",
- "head_right": "Lecture 5 of 16 (المحاضرة 5 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "size": [
-  1920,
-  1080
- ],
- "fps": 30,
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/kinney/figma--layout-grids.md",
-  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
-  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
-  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "kinney-figma--layout-grids-p01",
-   "kicker": "ما تضيفه",
-   "kicker_en": "What grids add",
-   "title": "شبكة على الإطار لا حوله",
-   "title_en": "A grid on the frame",
-   "items": [
-    "أعمدة أو صفوف أو شبكة",
-    "لمحاذاة العناصر إلى نظام",
-    "ولا تُطبَّق إلا على الإطارات"
-   ],
-   "narration": "شبكات التخطيط تُطبّق شبكة ثابتة أو مجموعة أعمدة أو صفوف على إطار، فتحاذي العناصر إلى نظام شبكي وتتكامل مع القيود لبناء تخطيطات متجاوبة. والقيد الأول أنها لا تُطبَّق إلا على الإطارات. ويمكنك تطبيق أكثر من شبكة على الإطار نفسه، وتعديل لونها وعتامتها.",
-   "duration": 19.1,
-   "reveal_at": "auto"
+  "id": "kinney/figma--layout-grids",
+  "book": "kinney",
+  "title": "Layout Grids (شبكات التخطيط)",
+  "head_left": "Figma for Developers (Figma للمطوّرين)",
+  "head_right": "Lecture 5 of 16 (المحاضرة 5 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "kinney-figma--layout-grids-p02",
-   "kicker": "الأعمدة",
-   "kicker_en": "Columns",
-   "title": "محاذاة رأسية للويب والهاتف",
-   "title_en": "Vertical alignment for web and phone",
-   "items": [
-    "عدد الأعمدة والفاصل بينها",
-    "والهامش على الجانبين",
-    "فهي الأكثر استخدامًا"
-   ],
-   "narration": "شبكات الأعمدة مثالية لصفحات الويب وواجهات الهواتف، حيث المحاذاة الرأسية بالغة الأهمية. وفي الأداة تخصّص عدد الأعمدة، وعرض الفاصل بينها، والهامش على جانبي لوحة العمل، فتطابق الشبكة مواصفات تصميمك بدل أن تبدأ من فراغ في كل إطار.",
-   "duration": 16.8,
-   "reveal_at": "auto"
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "kinney-figma--layout-grids-p03",
-   "kicker": "الصفوف والشبكة",
-   "kicker_en": "Rows and grid",
-   "title": "أقل استخدامًا وأكثر مرونة",
-   "title_en": "Less used, more flexible",
-   "items": [
-    "الصفوف للجداول والمخططات",
-    "والشبكة تجمع الاتجاهين",
-    "ويمكن تراكب أكثر من واحدة"
-   ],
-   "narration": "شبكات الصفوف أقل استخدامًا لكنها لا تُقدَّر بثمن للمحاذاة الأفقية، كالجداول الزمنية والمخططات، وتضبط فيها العدد والارتفاع والهوامش. أما خيار الشبكة فيجمع الأعمدة والصفوف معًا، فيناسب لوحات المعلومات والتخطيطات المعقّدة، ويمكنك تراكب أكثر من شبكة على الإطار لتحصل على دليل شامل.",
-   "duration": 18.6,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/kinney/figma--layout-grids.md",
+    "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+    "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+    "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
   },
-  {
-   "template": "section",
-   "id": "kinney-figma--layout-grids-p04",
-   "kicker": "الاستخدام",
-   "kicker_en": "Using them",
-   "title": "أضف وبدّل بسرعة",
-   "title_en": "Add and toggle quickly",
-   "items": [
-    "زر الإضافة في اللوحة اليمنى",
-    "ثم اختيار النوع والتخصيص",
-    "والاختصار يخفيها ويظهرها"
-   ],
-   "narration": "للتطبيق، حدّد إطارًا ثم انقر زر الإضافة في قسم الشبكات باللوحة اليمنى، واختر النوع وخصّص خصائصه. ويمكنك تعديل الإعدادات في أي وقت لتعكس تغيّر المتطلبات. والتحقق السريع سهل: اختصار واحد أو أيقونة العين تُخفي الشبكة وتظهرها، فترى المحاذاة مع الدليل وبدونه.",
-   "duration": 18.6,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "kinney-figma--layout-grids-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "التخطيط التلقائي",
-   "title_en": "Auto Layout",
-   "title_px": 88,
-   "byline": "القسم التالي · التخطيط التلقائي",
-   "url": "/book/kinney/figma/auto-layout/",
-   "note": "Figma for Developers — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "narration": "في الصفحة التالية: التخطيط التلقائي، أي كيف تتحوّل المحاذاة من دليل تراه إلى بنية تعمل.",
-   "reveal_at": "auto",
-   "duration": 14.0
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-figma--layout-grids-p01",
+      "kicker": "ما تضيفه",
+      "kicker_en": "What grids add",
+      "title": "شبكة على الإطار لا حوله",
+      "title_en": "A grid on the frame",
+      "items": [
+        "أعمدة أو صفوف أو شبكة",
+        "لمحاذاة العناصر إلى نظام",
+        "ولا تُطبَّق إلا على الإطارات"
+      ],
+      "narration": "شبكات التخطيط تُطبّق شبكة ثابتة أو مجموعة أعمدة أو صفوف على إطار، فتحاذي العناصر إلى نظام شبكي وتتكامل مع القيود لبناء تخطيطات متجاوبة. والقيد الأول أنها لا تُطبَّق إلا على الإطارات. ويمكنك تطبيق أكثر من شبكة على الإطار نفسه، وتعديل لونها وعتامتها.",
+      "duration": 19.1,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-figma--layout-grids-p02",
+      "kicker": "الأعمدة",
+      "kicker_en": "Columns",
+      "title": "محاذاة رأسية للويب والهاتف",
+      "title_en": "Vertical alignment for web and phone",
+      "items": [
+        "عدد الأعمدة والفاصل بينها",
+        "والهامش على الجانبين",
+        "فهي الأكثر استخدامًا"
+      ],
+      "narration": "شبكات الأعمدة مثالية لصفحات الويب وواجهات الهواتف، حيث المحاذاة الرأسية بالغة الأهمية. وفي الأداة تخصّص عدد الأعمدة، وعرض الفاصل بينها، والهامش على جانبي لوحة العمل، فتطابق الشبكة مواصفات تصميمك بدل أن تبدأ من فراغ في كل إطار.",
+      "duration": 16.8,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-figma--layout-grids-p03",
+      "kicker": "الصفوف والشبكة",
+      "kicker_en": "Rows and grid",
+      "title": "أقل استخدامًا وأكثر مرونة",
+      "title_en": "Less used, more flexible",
+      "items": [
+        "الصفوف للجداول والمخططات",
+        "والشبكة تجمع الاتجاهين",
+        "ويمكن تراكب أكثر من واحدة"
+      ],
+      "narration": "شبكات الصفوف أقل استخدامًا لكنها لا تُقدَّر بثمن للمحاذاة الأفقية، كالجداول الزمنية والمخططات، وتضبط فيها العدد والارتفاع والهوامش. أما خيار الشبكة فيجمع الأعمدة والصفوف معًا، فيناسب لوحات المعلومات والتخطيطات المعقّدة، ويمكنك تراكب أكثر من شبكة على الإطار لتحصل على دليل شامل.",
+      "duration": 18.6,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-figma--layout-grids-p04",
+      "kicker": "الاستخدام",
+      "kicker_en": "Using them",
+      "title": "أضف وبدّل بسرعة",
+      "title_en": "Add and toggle quickly",
+      "items": [
+        "زر الإضافة في اللوحة اليمنى",
+        "ثم اختيار النوع والتخصيص",
+        "والاختصار يخفيها ويظهرها"
+      ],
+      "narration": "للتطبيق، حدّد إطارًا ثم انقر زر الإضافة في قسم الشبكات باللوحة اليمنى، واختر النوع وخصّص خصائصه. ويمكنك تعديل الإعدادات في أي وقت لتعكس تغيّر المتطلبات. والتحقق السريع سهل: اختصار واحد أو أيقونة العين تُخفي الشبكة وتظهرها، فترى المحاذاة مع الدليل وبدونه.",
+      "duration": 18.6,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-figma--layout-grids-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "التخطيط التلقائي",
+      "title_en": "Auto Layout",
+      "title_px": 88,
+      "byline": "القسم التالي · التخطيط التلقائي",
+      "url": "/book/kinney/figma/auto-layout/",
+      "note": "Figma for Developers — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "في الصفحة التالية: التخطيط التلقائي، أي كيف تتحوّل المحاذاة من دليل تراه إلى بنية تعمل.",
+      "reveal_at": "auto",
+      "duration": 14.0
+    }
+  ]
 }

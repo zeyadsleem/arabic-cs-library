@@ -1,92 +1,92 @@
 {
- "id": "kinney/testing--testing-the-dom-example",
- "book": "kinney",
- "title": "A Basic Example (مثال أساسي)",
- "head_left": "Introduction to Testing (مقدمة إلى الاختبارات)",
- "head_right": "Lecture 14 of 16 (المحاضرة 14 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "size": [
-  1920,
-  1080
- ],
- "fps": 30,
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/kinney/testing--testing-the-dom-example.md",
-  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
-  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
-  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "kinney-testing--testing-the-dom-example-p01",
-   "kicker": "البداية",
-   "kicker_en": "The start",
-   "title": "زر يغيّر نصّه",
-   "title_en": "A button that changes its text",
-   "items": [
-    "دالة تُنشئ زرًا وتضيف سلوكًا",
-    "النص أولًا ثم التغيير عند النقر",
-    "أبسط ما يُختبر في الصفحة"
-   ],
-   "narration": "لدينا حالة كلاسيكية: زر، وعندما تنقر عليه يحدث شيء. الدالة تُنشئ عنصر زر وتضع عليه نصًّا، وتضيف مستمعًا للنقر يغيّر النص إلى نص آخر. لا شيء مبهر، لكنها كافية لتوضيح ما نختبره: أن العنصر يُنشأ صحيحًا، وأن نصّه يتبدّل عند النقر فعلًا.",
-   "duration": 19.1,
-   "reveal_at": "auto"
+  "id": "kinney/testing--testing-the-dom-example",
+  "book": "kinney",
+  "title": "A Basic Example (مثال أساسي)",
+  "head_left": "Introduction to Testing (مقدمة إلى الاختبارات)",
+  "head_right": "Lecture 14 of 16 (المحاضرة 14 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "kinney-testing--testing-the-dom-example-p02",
-   "kicker": "الاختبار الأول",
-   "kicker_en": "The first test",
-   "title": "الشكل قبل السلوك",
-   "title_en": "Shape before behaviour",
-   "items": [
-    "افحص نوع العنصر",
-    "ثم نصّه الابتدائي",
-    "ثم سلوكه عند النقر"
-   ],
-   "narration": "نكتب ثلاث حالات: الأولى تتحقق من نوع العنصر الذي تُرجعه الدالة، والثانية من نصّه الابتدائي، والثالثة من أنه يغيّر النص عند النقر. والترتيب مقصود: الشكل أولًا ثم السلوك، فإن كان العنصر من نوع خاطئ لم يكن لاختبار السلوك معنى، وتصير رسالة الفشل واضحة في موضعها.",
-   "duration": 20.5,
-   "reveal_at": "auto"
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "kinney-testing--testing-the-dom-example-p03",
-   "kicker": "التنفيذ",
-   "kicker_en": "Running it",
-   "title": "بيئة تشبه المتصفح",
-   "title_en": "An environment that looks like a browser",
-   "items": [
-    "الشيفرة تعمل في بيئة خادم",
-    "لكن مع توابع المتصفح",
-    "فلا حاجة إلى متصفح حقيقي"
-   ],
-   "narration": "الشيفرة تعمل تقنيًا في بيئة خادم، لكنها تصل إلى توابع تجدها عادةً في المتصفح فقط. وبيئة الاختبار توفّر لك هذه التوابع كاملة، فتعمل الشيفرة كما تعمل في الصفحة دون أن تفتح متصفحًا. وهذا ما يجعل اختبار الواجهة سريعًا وقابلًا للتشغيل في كل مرة تعدّل فيها سطرًا.",
-   "duration": 20.9,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/kinney/testing--testing-the-dom-example.md",
+    "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+    "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+    "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
   },
-  {
-   "template": "closing",
-   "id": "kinney-testing--testing-the-dom-example-p04",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "اختبار التخزين المحلي",
-   "title_en": "Testing Local Storage",
-   "title_px": 88,
-   "byline": "القسم التالي · اختبار التخزين المحلي",
-   "url": "/book/kinney/testing/testing-local-storage/",
-   "note": "Introduction to Testing — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "narration": "في الصفحة التالية: اختبار التخزين المحلي، أي كيف تُختبر حالة تعيش خارج الصفحة.",
-   "reveal_at": "auto",
-   "duration": 14.0
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-testing--testing-the-dom-example-p01",
+      "kicker": "البداية",
+      "kicker_en": "The start",
+      "title": "زر يغيّر نصّه",
+      "title_en": "A button that changes its text",
+      "items": [
+        "دالة تُنشئ زرًا وتضيف سلوكًا",
+        "النص أولًا ثم التغيير عند النقر",
+        "أبسط ما يُختبر في الصفحة"
+      ],
+      "narration": "لدينا حالة كلاسيكية: زر، وعندما تنقر عليه يحدث شيء. الدالة تُنشئ عنصر زر وتضع عليه نصًّا، وتضيف مستمعًا للنقر يغيّر النص إلى نص آخر. لا شيء مبهر، لكنها كافية لتوضيح ما نختبره: أن العنصر يُنشأ صحيحًا، وأن نصّه يتبدّل عند النقر فعلًا.",
+      "duration": 19.1,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-testing--testing-the-dom-example-p02",
+      "kicker": "الاختبار الأول",
+      "kicker_en": "The first test",
+      "title": "الشكل قبل السلوك",
+      "title_en": "Shape before behaviour",
+      "items": [
+        "افحص نوع العنصر",
+        "ثم نصّه الابتدائي",
+        "ثم سلوكه عند النقر"
+      ],
+      "narration": "نكتب ثلاث حالات: الأولى تتحقق من نوع العنصر الذي تُرجعه الدالة، والثانية من نصّه الابتدائي، والثالثة من أنه يغيّر النص عند النقر. والترتيب مقصود: الشكل أولًا ثم السلوك، فإن كان العنصر من نوع خاطئ لم يكن لاختبار السلوك معنى، وتصير رسالة الفشل واضحة في موضعها.",
+      "duration": 20.5,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-testing--testing-the-dom-example-p03",
+      "kicker": "التنفيذ",
+      "kicker_en": "Running it",
+      "title": "بيئة تشبه المتصفح",
+      "title_en": "An environment that looks like a browser",
+      "items": [
+        "الشيفرة تعمل في بيئة خادم",
+        "لكن مع توابع المتصفح",
+        "فلا حاجة إلى متصفح حقيقي"
+      ],
+      "narration": "الشيفرة تعمل تقنيًا في بيئة خادم، لكنها تصل إلى توابع تجدها عادةً في المتصفح فقط. وبيئة الاختبار توفّر لك هذه التوابع كاملة، فتعمل الشيفرة كما تعمل في الصفحة دون أن تفتح متصفحًا. وهذا ما يجعل اختبار الواجهة سريعًا وقابلًا للتشغيل في كل مرة تعدّل فيها سطرًا.",
+      "duration": 20.9,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-testing--testing-the-dom-example-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "اختبار التخزين المحلي",
+      "title_en": "Testing Local Storage",
+      "title_px": 88,
+      "byline": "القسم التالي · اختبار التخزين المحلي",
+      "url": "/book/kinney/testing/testing-local-storage/",
+      "note": "Introduction to Testing — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "في الصفحة التالية: اختبار التخزين المحلي، أي كيف تُختبر حالة تعيش خارج الصفحة.",
+      "reveal_at": "auto",
+      "duration": 14.0
+    }
+  ]
 }

@@ -1,108 +1,108 @@
 {
- "id": "kinney/aws--what-is-dynamodb",
- "book": "kinney",
- "title": "What DynamoDB Is and When to Use It (ما هي DynamoDB ومتى تستخدمها)",
- "head_left": "Deploying on AWS (النشر على السحابة)",
- "head_right": "Lecture 3 of 16 (المحاضرة 3 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "size": [
-  1920,
-  1080
- ],
- "fps": 30,
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/kinney/aws--what-is-dynamodb.md",
-  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
-  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
-  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "kinney-aws--what-is-dynamodb-p01",
-   "kicker": "قاعدة بلا خادم",
-   "kicker_en": "A database with no server",
-   "title": "قائمة مهام لا تحتاج خادمًا",
-   "title_en": "A to-do list needs no server",
-   "items": [
-    "جدول تكتب فيه وتقرأ منه",
-    "والخدمة تتولى التوفير والتكرار",
-    "بلا خادم يعمل على مدار الساعة"
-   ],
-   "narration": "لا تحتاج قاعدة بيانات علائقية من أجل قائمة مهام. تحتاج مكانًا تكتب فيه وتقرأ منه، بلا وصلات ولا تجمّعات اتصالات ولا خادم يعمل على مدار الساعة ويدفع ثمنه سواء استُخدم أو لا. هذه قاعدة بيانات بلا خوادم: تنشئ جدولًا، وتتولى الخدمة التوفير والتكرار والنسخ الاحتياطي والتوسّع.",
-   "duration": 20.9,
-   "reveal_at": "auto"
+  "id": "kinney/aws--what-is-dynamodb",
+  "book": "kinney",
+  "title": "What DynamoDB Is and When to Use It (ما هي DynamoDB ومتى تستخدمها)",
+  "head_left": "Deploying on AWS (النشر على السحابة)",
+  "head_right": "Lecture 3 of 16 (المحاضرة 3 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "kinney-aws--what-is-dynamodb-p02",
-   "kicker": "التحوّل الذهني",
-   "kicker_en": "The mental shift",
-   "title": "من المخطط إلى نمط الوصول",
-   "title_en": "From schema to access pattern",
-   "items": [
-    "العلائقية تبدأ من البيانات",
-    "وهذه تبدأ من الأسئلة",
-    "فالأنماط البسيطة تكفيها"
-   ],
-   "narration": "في القاعدة العلائقية تصمّم المخطط حول بياناتك ثم تكتشف الاستعلامات. هنا العكس: تصمّم حول أنماط الوصول، أي الطرق المحددة التي يقرأ بها تطبيقك ويكتب. ولأن واجهتك الخلفية عادةً تحضر عنصرًا بمعرّفه وتسرد عناصر مستخدم وتنشئ وتحذف، فالأنماط بسيطة ومحددة.",
-   "duration": 17.7,
-   "reveal_at": "auto"
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "kinney-aws--what-is-dynamodb-p03",
-   "kicker": "نموذج البيانات",
-   "kicker_en": "The data model",
-   "title": "العنصر كائن وسماته حرة",
-   "title_en": "An item is an object with free attributes",
-   "items": [
-    "السمات تختلف بين العناصر",
-    "والمفتاح الأساسي وحده مشترك",
-    "ولا هجرة مخططات"
-   ],
-   "narration": "العنصر كائن، وسماته لا يلزم أن تتطابق مع عناصر الجدول نفسه. عنصر فيه عنوان وحالة وأولوية، وآخر فيه عنوان وتاريخ استحقاق بلا أولوية، ولا شيء مشترك إلا ما يتكوّن منه المفتاح الأساسي. ولا هجرة مخططات: تضيف الحقل في العناصر الجديدة وحدها.",
-   "duration": 18.6,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/kinney/aws--what-is-dynamodb.md",
+    "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+    "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+    "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
   },
-  {
-   "template": "section",
-   "id": "kinney-aws--what-is-dynamodb-p04",
-   "kicker": "الكلفة والاختيار",
-   "kicker_en": "Cost and choosing",
-   "title": "عند الطلب وأين لا تصلح",
-   "title_en": "On demand, and where it does not fit",
-   "items": [
-    "الدفع مقابل الطلبات لا الساعات",
-    "والطبقة المجانية للمُوفَّر فقط",
-    "ولا ربط ولا بحث نصي كامل"
-   ],
-   "narration": "التسعير عند الطلب هو الخيار لحركة لا تعرف حجمها، وتكلفة مشروع تعليمي فيه سنتات. والطبقة المجانية تغطي الجداول المُوفَّرة فقط، وهذا لا يغيّر القرار. وتتجنّبها حين تحتاج ربطًا أو بحثًا نصيًا كاملًا أو تحليلات على كل بياناتك، فهذه ليست مهمتها.",
-   "duration": 18.2,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "kinney-aws--what-is-dynamodb-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "الجداول ومفاتيح التقسيم ومفاتيح الفرز",
-   "title_en": "Tables, Partition Keys, and Sort Keys",
-   "title_px": 88,
-   "byline": "القسم التالي · الجداول ومفاتيح التقسيم ومفاتيح الفرز",
-   "url": "/book/kinney/aws/dynamodb-tables-and-keys/",
-   "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "narration": "في الصفحة التالية: الجداول ومفاتيح التقسيم ومفاتيح الفرز، أي كيف يصير التصميم حول الوصول ملموسًا.",
-   "reveal_at": "auto",
-   "duration": 14.0
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-aws--what-is-dynamodb-p01",
+      "kicker": "قاعدة بلا خادم",
+      "kicker_en": "A database with no server",
+      "title": "قائمة مهام لا تحتاج خادمًا",
+      "title_en": "A to-do list needs no server",
+      "items": [
+        "جدول تكتب فيه وتقرأ منه",
+        "والخدمة تتولى التوفير والتكرار",
+        "بلا خادم يعمل على مدار الساعة"
+      ],
+      "narration": "لا تحتاج قاعدة بيانات علائقية من أجل قائمة مهام. تحتاج مكانًا تكتب فيه وتقرأ منه، بلا وصلات ولا تجمّعات اتصالات ولا خادم يعمل على مدار الساعة ويدفع ثمنه سواء استُخدم أو لا. هذه قاعدة بيانات بلا خوادم: تنشئ جدولًا، وتتولى الخدمة التوفير والتكرار والنسخ الاحتياطي والتوسّع.",
+      "duration": 20.9,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-aws--what-is-dynamodb-p02",
+      "kicker": "التحوّل الذهني",
+      "kicker_en": "The mental shift",
+      "title": "من المخطط إلى نمط الوصول",
+      "title_en": "From schema to access pattern",
+      "items": [
+        "العلائقية تبدأ من البيانات",
+        "وهذه تبدأ من الأسئلة",
+        "فالأنماط البسيطة تكفيها"
+      ],
+      "narration": "في القاعدة العلائقية تصمّم المخطط حول بياناتك ثم تكتشف الاستعلامات. هنا العكس: تصمّم حول أنماط الوصول، أي الطرق المحددة التي يقرأ بها تطبيقك ويكتب. ولأن واجهتك الخلفية عادةً تحضر عنصرًا بمعرّفه وتسرد عناصر مستخدم وتنشئ وتحذف، فالأنماط بسيطة ومحددة.",
+      "duration": 17.7,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-aws--what-is-dynamodb-p03",
+      "kicker": "نموذج البيانات",
+      "kicker_en": "The data model",
+      "title": "العنصر كائن وسماته حرة",
+      "title_en": "An item is an object with free attributes",
+      "items": [
+        "السمات تختلف بين العناصر",
+        "والمفتاح الأساسي وحده مشترك",
+        "ولا هجرة مخططات"
+      ],
+      "narration": "العنصر كائن، وسماته لا يلزم أن تتطابق مع عناصر الجدول نفسه. عنصر فيه عنوان وحالة وأولوية، وآخر فيه عنوان وتاريخ استحقاق بلا أولوية، ولا شيء مشترك إلا ما يتكوّن منه المفتاح الأساسي. ولا هجرة مخططات: تضيف الحقل في العناصر الجديدة وحدها.",
+      "duration": 18.6,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-aws--what-is-dynamodb-p04",
+      "kicker": "الكلفة والاختيار",
+      "kicker_en": "Cost and choosing",
+      "title": "عند الطلب وأين لا تصلح",
+      "title_en": "On demand, and where it does not fit",
+      "items": [
+        "الدفع مقابل الطلبات لا الساعات",
+        "والطبقة المجانية للمُوفَّر فقط",
+        "ولا ربط ولا بحث نصي كامل"
+      ],
+      "narration": "التسعير عند الطلب هو الخيار لحركة لا تعرف حجمها، وتكلفة مشروع تعليمي فيه سنتات. والطبقة المجانية تغطي الجداول المُوفَّرة فقط، وهذا لا يغيّر القرار. وتتجنّبها حين تحتاج ربطًا أو بحثًا نصيًا كاملًا أو تحليلات على كل بياناتك، فهذه ليست مهمتها.",
+      "duration": 18.2,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-aws--what-is-dynamodb-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الجداول ومفاتيح التقسيم ومفاتيح الفرز",
+      "title_en": "Tables, Partition Keys, and Sort Keys",
+      "title_px": 88,
+      "byline": "القسم التالي · الجداول ومفاتيح التقسيم ومفاتيح الفرز",
+      "url": "/book/kinney/aws/dynamodb-tables-and-keys/",
+      "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "في الصفحة التالية: الجداول ومفاتيح التقسيم ومفاتيح الفرز، أي كيف يصير التصميم حول الوصول ملموسًا.",
+      "reveal_at": "auto",
+      "duration": 14.0
+    }
+  ]
 }

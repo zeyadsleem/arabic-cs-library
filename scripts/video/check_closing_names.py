@@ -28,6 +28,7 @@ nothing. A number that cannot grow is the same protection without the growth.
 from __future__ import annotations
 
 import argparse
+import datetime
 import glob
 import json
 import os
@@ -121,7 +122,7 @@ def main(argv=None):
     print(f"cards whose byline does not carry the destination's name: {fails}")
     print(f"  of those, destination resolves to no row and no page title: {unresolved}")
     if args.update_baseline:
-        json.dump({"failing": fails, "cards": cards, "unresolved": unresolved, "measured_at": "2026-12-19",
+        json.dump({"failing": fails, "cards": cards, "unresolved": unresolved, "measured_at": datetime.date.today().isoformat(),
                    "method": "Every closing scene with a byline and a url. A card passes when its byline carries the destination's own name: the map row's label where a row exists, the page's printed title where it does not. This number is the backlog and may only fall."},
                   open(BASELINE, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
         open(BASELINE, "a", encoding="utf-8").write("\n")

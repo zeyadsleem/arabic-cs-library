@@ -1,92 +1,92 @@
 {
- "id": "kinney/testing--testing-asynchronous-code",
- "book": "kinney",
- "title": "Testing Asynchronous Code (اختبار الشيفرة غير المتزامنة)",
- "head_left": "Introduction to Testing (مقدمة إلى الاختبارات)",
- "head_right": "Lecture 14 of 16 (المحاضرة 14 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "size": [
-  1920,
-  1080
- ],
- "fps": 30,
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/kinney/testing--testing-asynchronous-code.md",
-  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
-  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
-  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "kinney-testing--testing-asynchronous-code-p01",
-   "kicker": "الفخ",
-   "kicker_en": "The trap",
-   "title": "اختبار ينجح ولا يفحص شيئًا",
-   "title_en": "A test that passes without checking",
-   "items": [
-    "تأكيد داخل دالة مرتدة",
-    "والمشغّل ينهي الاختبار قبله",
-    "فيبدو ناجحًا وهو فارغ"
-   ],
-   "narration": "الشيفرة غير المتزامنة تجعل كل شيء أصعب. تأمّل اختبارًا فيه مؤقّت يستدعي تأكيدًا بعده: المشكلة ليست أن الاختبار جيد، بل أن التأكيد لا يُنفَّذ أبدًا. فالمشغّل ينهي الاختبار قبل أن يحين المؤقّت، فيبدو الاختبار ناجحًا بينما لم يفحص شيئًا إطلاقًا. وهذا أسوأ من فشل ظاهر، لأنه يمنح ثقة بلا مقابل.",
-   "duration": 22.7,
-   "reveal_at": "auto"
+  "id": "kinney/testing--testing-asynchronous-code",
+  "book": "kinney",
+  "title": "Testing Asynchronous Code (اختبار الشيفرة غير المتزامنة)",
+  "head_left": "Introduction to Testing (مقدمة إلى الاختبارات)",
+  "head_right": "Lecture 14 of 16 (المحاضرة 14 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "kinney-testing--testing-asynchronous-code-p02",
-   "kicker": "الإثبات",
-   "kicker_en": "Proving it",
-   "title": "اشترط عدد التأكيدات",
-   "title_en": "Demand the assertions",
-   "items": [
-    "أعلن أن التأكيدات صفر",
-    "فيقبل المشغّل النتيجة",
-    "أو اطلب وجود تأكيد فيفشل"
-   ],
-   "narration": "تستطيع أن تثبت أن تحقّقك لا يتحقّق: أعلن أن عدد التأكيدات المتوقعة صفر، فيقبل المشغّل النتيجة ويؤكد لك أن جسم الاختبار لم يفحص شيئًا. وبالعكس، إن طلبت وجود تأكيد واحد فسيفشل الاختبار لأن التأكيد داخل الدالة المرتدة لم يصل. وهذا الفحص الصغير يكشف الفخ بدل أن يخفيه.",
-   "duration": 21.4,
-   "reveal_at": "auto"
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "kinney-testing--testing-asynchronous-code-p03",
-   "kicker": "الطريق الصحيح",
-   "kicker_en": "The right way",
-   "title": "انتظر بدل أن ترتد",
-   "title_en": "Await instead of callback",
-   "items": [
-    "أسلوب الدالة المرتدة لا يعمل هنا",
-    "فاستخدم الانتظار",
-    "والمشغّل ينتظر حتى ينتهي"
-   ],
-   "narration": "أسلوب الدالة المرتدة الذي تعرفه من أطر أخرى لا يعمل في هذه الأداة، وهي أداة اخترناها لهذه الدورة لا أكثر. وما تريده فعلًا هو الانتظار: اختبار غير متزامن ينتظر العمل حتى ينتهي، فينتظره المشغّل بدوره قبل أن يحكم. وبهذا يعود التأكيد إلى مساره الصحيح، ويصير النجاح دليلًا لا صدفة.",
-   "duration": 22.3,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/kinney/testing--testing-asynchronous-code.md",
+    "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+    "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+    "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
   },
-  {
-   "template": "closing",
-   "id": "kinney-testing--testing-asynchronous-code-p04",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "التهيئة",
-   "title_en": "The Setup",
-   "title_px": 88,
-   "byline": "القسم التالي · التهيئة",
-   "url": "/book/kinney/testing/testing-the-dom/",
-   "note": "Introduction to Testing — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "narration": "في الصفحة التالية: التهيئة، أي ما يُجهَّز قبل أن تبدأ هذه الاختبارات بالعمل.",
-   "reveal_at": "auto",
-   "duration": 14.0
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-testing--testing-asynchronous-code-p01",
+      "kicker": "الفخ",
+      "kicker_en": "The trap",
+      "title": "اختبار ينجح ولا يفحص شيئًا",
+      "title_en": "A test that passes without checking",
+      "items": [
+        "تأكيد داخل دالة مرتدة",
+        "والمشغّل ينهي الاختبار قبله",
+        "فيبدو ناجحًا وهو فارغ"
+      ],
+      "narration": "الشيفرة غير المتزامنة تجعل كل شيء أصعب. تأمّل اختبارًا فيه مؤقّت يستدعي تأكيدًا بعده: المشكلة ليست أن الاختبار جيد، بل أن التأكيد لا يُنفَّذ أبدًا. فالمشغّل ينهي الاختبار قبل أن يحين المؤقّت، فيبدو الاختبار ناجحًا بينما لم يفحص شيئًا إطلاقًا. وهذا أسوأ من فشل ظاهر، لأنه يمنح ثقة بلا مقابل.",
+      "duration": 22.7,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-testing--testing-asynchronous-code-p02",
+      "kicker": "الإثبات",
+      "kicker_en": "Proving it",
+      "title": "اشترط عدد التأكيدات",
+      "title_en": "Demand the assertions",
+      "items": [
+        "أعلن أن التأكيدات صفر",
+        "فيقبل المشغّل النتيجة",
+        "أو اطلب وجود تأكيد فيفشل"
+      ],
+      "narration": "تستطيع أن تثبت أن تحقّقك لا يتحقّق: أعلن أن عدد التأكيدات المتوقعة صفر، فيقبل المشغّل النتيجة ويؤكد لك أن جسم الاختبار لم يفحص شيئًا. وبالعكس، إن طلبت وجود تأكيد واحد فسيفشل الاختبار لأن التأكيد داخل الدالة المرتدة لم يصل. وهذا الفحص الصغير يكشف الفخ بدل أن يخفيه.",
+      "duration": 21.4,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-testing--testing-asynchronous-code-p03",
+      "kicker": "الطريق الصحيح",
+      "kicker_en": "The right way",
+      "title": "انتظر بدل أن ترتد",
+      "title_en": "Await instead of callback",
+      "items": [
+        "أسلوب الدالة المرتدة لا يعمل هنا",
+        "فاستخدم الانتظار",
+        "والمشغّل ينتظر حتى ينتهي"
+      ],
+      "narration": "أسلوب الدالة المرتدة الذي تعرفه من أطر أخرى لا يعمل في هذه الأداة، وهي أداة اخترناها لهذه الدورة لا أكثر. وما تريده فعلًا هو الانتظار: اختبار غير متزامن ينتظر العمل حتى ينتهي، فينتظره المشغّل بدوره قبل أن يحكم. وبهذا يعود التأكيد إلى مساره الصحيح، ويصير النجاح دليلًا لا صدفة.",
+      "duration": 22.3,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-testing--testing-asynchronous-code-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "التهيئة",
+      "title_en": "The Setup",
+      "title_px": 88,
+      "byline": "القسم التالي · التهيئة",
+      "url": "/book/kinney/testing/testing-the-dom/",
+      "note": "Introduction to Testing — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "في الصفحة التالية: التهيئة، أي ما يُجهَّز قبل أن تبدأ هذه الاختبارات بالعمل.",
+      "reveal_at": "auto",
+      "duration": 14.0
+    }
+  ]
 }

@@ -1,108 +1,108 @@
 {
- "id": "kinney/enterprise-ui--runtime-composition-exercise",
- "book": "kinney",
- "title": "Exercise 1: Runtime Composition (تمرين 1: التركيب وقت التشغيل)",
- "head_left": "Enterprise UI (واجهات المؤسسات)",
- "head_right": "Lecture 4 of 16 (المحاضرة 4 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "size": [
-  1920,
-  1080
- ],
- "fps": 30,
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/kinney/enterprise-ui--runtime-composition-exercise.md",
-  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
-  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
-  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "kinney-enterprise-ui--runtime-composition-exercise-p01",
-   "kicker": "ما تبنيه",
-   "kicker_en": "What you build",
-   "title": "قشرة ووحدة على منفذين",
-   "title_en": "A shell and a remote, two ports",
-   "items": [
-    "المضيف يحمّل لوحة من وحدة بعيدة",
-    "تُبنى وتُقدَّم بشكل منفصل",
-    "والسياق لا يعبر حدود الاتحاد"
-   ],
-   "narration": "التمرين يربط قشرة مضيف بوحدة تحليلات بعيدة عبر اتحاد الوحدات: المضيف على منفذ والوحدة على آخر، تُبنى وتُقدَّم منفصلة. وفي الطريق تفاوض الاعتمادات المشتركة، وتكتشف أن سياق الإطار لا يعبر حدود الاتحاد، فتحلّ التواصل بمخزن مستقل عن الأطر.",
-   "duration": 17.3,
-   "reveal_at": "auto"
+  "id": "kinney/enterprise-ui--runtime-composition-exercise",
+  "book": "kinney",
+  "title": "Exercise 1: Runtime Composition (تمرين 1: التركيب وقت التشغيل)",
+  "head_left": "Enterprise UI (واجهات المؤسسات)",
+  "head_right": "Lecture 4 of 16 (المحاضرة 4 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "kinney-enterprise-ui--runtime-composition-exercise-p02",
-   "kicker": "العقد",
-   "kicker_en": "The contract",
-   "title": "بيان يُجلب قبل أي شيفرة",
-   "title_en": "A manifest fetched before any code",
-   "items": [
-    "المضيف يشير إلى عنوان البيان",
-    "ويجلبه في وقت التشغيل لا البناء",
-    "ولهذا يعمل خادمان معًا"
-   ],
-   "narration": "الربط يبدأ ببيان: المضيف يشير إلى ملف بيان الوحدة البعيدة، ويجلبه في وقت التشغيل قبل تحميل أي شيفرة منها، فيعرف ما هو متاح ويتفاوض على الاعتمادات المشتركة. ولهذا يجب أن يعمل خادما التطوير معًا، فطلب البيان يحدث عند كل تحميل صفحة، وهذا هو التفاوض في أبهى صوره.",
-   "duration": 21.4,
-   "reveal_at": "auto"
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "kinney-enterprise-ui--runtime-composition-exercise-p03",
-   "kicker": "السطح والاستيراد",
-   "kicker_en": "Surface and import",
-   "title": "ساكن يفشل وديناميكي ينجح",
-   "title_en": "Static fails, dynamic works",
-   "items": [
-    "الوحدة تعلن ما تكشفه فقط",
-    "والاستيراد الساكن لا يعرف المسار",
-    "وحدّ غير متزامن في نقطة الدخول"
-   ],
-   "narration": "الوحدة تعلن وحداتها العامة في تهيئة الكشف، والمفتاح يصير مسار الاستيراد الذي يستخدمه المستهلك. والاستيراد الساكن يفشل عند البناء لأن الوحدة غير موجودة في حزم المضيف، فالاستيراد الديناميكي وحده يعمل لأنه يُعترَض ويوجَّه عبر الشبكة. وحدّ غير متزامن في نقطة الدخول شرط، وإلا استُهلكت وحدة مشتركة قبل جهوز التفاوض.",
-   "duration": 22.3,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/kinney/enterprise-ui--runtime-composition-exercise.md",
+    "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+    "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+    "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
   },
-  {
-   "template": "section",
-   "id": "kinney-enterprise-ui--runtime-composition-exercise-p04",
-   "kicker": "الكلفة",
-   "kicker_en": "The cost",
-   "title": "عشها ثم قرّر",
-   "title_en": "Live it, then decide",
-   "items": [
-    "خادمان وبيانات مدخل وتفاوض",
-    "وحالة عابرة للحدود وإصدارات",
-    "فالقرار يُتخذ بعد دفع الثمن"
-   ],
-   "narration": "الكلفة حقيقية: خادمان وبيانات مدخل وتفاوض اعتمادات وحالة عابرة للحدود، وإدارة إصدارات لا يملكها طرف واحد. والغرض من التمرين أن تعيش هذه الكلفة بنفسك قبل أن تقرّر: التركيب في وقت التشغيل أم في وقت البناء؟ فالقرار المعماري المستنير يُتخذ بعد أن تدفع الثمن مرة، لا قبلها.",
-   "duration": 20.9,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "kinney-enterprise-ui--runtime-composition-exercise-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "Nanostores: إدارة حالة محايدة تجاه الأطر",
-   "title_en": "Nanostores",
-   "title_px": 88,
-   "byline": "القسم التالي · Nanostores: إدارة حالة محايدة تجاه الأطر",
-   "url": "/book/kinney/enterprise-ui/nanostores/",
-   "note": "Enterprise UI — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "narration": "في الصفحة التالية: Nanostores، أي مخزن حالة محايد تجاه الأطر يصلح لهذا العبور.",
-   "reveal_at": "auto",
-   "duration": 14.0
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-enterprise-ui--runtime-composition-exercise-p01",
+      "kicker": "ما تبنيه",
+      "kicker_en": "What you build",
+      "title": "قشرة ووحدة على منفذين",
+      "title_en": "A shell and a remote, two ports",
+      "items": [
+        "المضيف يحمّل لوحة من وحدة بعيدة",
+        "تُبنى وتُقدَّم بشكل منفصل",
+        "والسياق لا يعبر حدود الاتحاد"
+      ],
+      "narration": "التمرين يربط قشرة مضيف بوحدة تحليلات بعيدة عبر اتحاد الوحدات: المضيف على منفذ والوحدة على آخر، تُبنى وتُقدَّم منفصلة. وفي الطريق تفاوض الاعتمادات المشتركة، وتكتشف أن سياق الإطار لا يعبر حدود الاتحاد، فتحلّ التواصل بمخزن مستقل عن الأطر.",
+      "duration": 17.3,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-enterprise-ui--runtime-composition-exercise-p02",
+      "kicker": "العقد",
+      "kicker_en": "The contract",
+      "title": "بيان يُجلب قبل أي شيفرة",
+      "title_en": "A manifest fetched before any code",
+      "items": [
+        "المضيف يشير إلى عنوان البيان",
+        "ويجلبه في وقت التشغيل لا البناء",
+        "ولهذا يعمل خادمان معًا"
+      ],
+      "narration": "الربط يبدأ ببيان: المضيف يشير إلى ملف بيان الوحدة البعيدة، ويجلبه في وقت التشغيل قبل تحميل أي شيفرة منها، فيعرف ما هو متاح ويتفاوض على الاعتمادات المشتركة. ولهذا يجب أن يعمل خادما التطوير معًا، فطلب البيان يحدث عند كل تحميل صفحة، وهذا هو التفاوض في أبهى صوره.",
+      "duration": 21.4,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-enterprise-ui--runtime-composition-exercise-p03",
+      "kicker": "السطح والاستيراد",
+      "kicker_en": "Surface and import",
+      "title": "ساكن يفشل وديناميكي ينجح",
+      "title_en": "Static fails, dynamic works",
+      "items": [
+        "الوحدة تعلن ما تكشفه فقط",
+        "والاستيراد الساكن لا يعرف المسار",
+        "وحدّ غير متزامن في نقطة الدخول"
+      ],
+      "narration": "الوحدة تعلن وحداتها العامة في تهيئة الكشف، والمفتاح يصير مسار الاستيراد الذي يستخدمه المستهلك. والاستيراد الساكن يفشل عند البناء لأن الوحدة غير موجودة في حزم المضيف، فالاستيراد الديناميكي وحده يعمل لأنه يُعترَض ويوجَّه عبر الشبكة. وحدّ غير متزامن في نقطة الدخول شرط، وإلا استُهلكت وحدة مشتركة قبل جهوز التفاوض.",
+      "duration": 22.3,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-enterprise-ui--runtime-composition-exercise-p04",
+      "kicker": "الكلفة",
+      "kicker_en": "The cost",
+      "title": "عشها ثم قرّر",
+      "title_en": "Live it, then decide",
+      "items": [
+        "خادمان وبيانات مدخل وتفاوض",
+        "وحالة عابرة للحدود وإصدارات",
+        "فالقرار يُتخذ بعد دفع الثمن"
+      ],
+      "narration": "الكلفة حقيقية: خادمان وبيانات مدخل وتفاوض اعتمادات وحالة عابرة للحدود، وإدارة إصدارات لا يملكها طرف واحد. والغرض من التمرين أن تعيش هذه الكلفة بنفسك قبل أن تقرّر: التركيب في وقت التشغيل أم في وقت البناء؟ فالقرار المعماري المستنير يُتخذ بعد أن تدفع الثمن مرة، لا قبلها.",
+      "duration": 20.9,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-enterprise-ui--runtime-composition-exercise-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "Nanostores: إدارة حالة محايدة تجاه الأطر",
+      "title_en": "Nanostores",
+      "title_px": 88,
+      "byline": "القسم التالي · Nanostores: إدارة حالة محايدة تجاه الأطر",
+      "url": "/book/kinney/enterprise-ui/nanostores/",
+      "note": "Enterprise UI — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "في الصفحة التالية: Nanostores، أي مخزن حالة محايد تجاه الأطر يصلح لهذا العبور.",
+      "reveal_at": "auto",
+      "duration": 14.0
+    }
+  ]
 }

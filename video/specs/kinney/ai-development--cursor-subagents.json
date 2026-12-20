@@ -1,108 +1,108 @@
 {
- "id": "kinney/ai-development--cursor-subagents",
- "book": "kinney",
- "title": "Cursor Subagents (وكلاء Cursor الفرعيون)",
- "head_left": "Developing with AI Tools (التطوير بالذكاء الاصطناعي)",
- "head_right": "Lecture 1 of 16 (المحاضرة 1 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "size": [
-  1920,
-  1080
- ],
- "fps": 30,
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/kinney/ai-development--cursor-subagents.md",
-  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
-  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
-  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "kinney-ai-development--cursor-subagents-p01",
-   "kicker": "ما هي",
-   "kicker_en": "What they are",
-   "title": "وكيل متخصص بسياقه",
-   "title_en": "A specialist with its own context",
-   "items": [
-    "وكيل فرعي له سياقه الخاص",
-    "يعمل في المحرّر وسطر الأوامر والسحابة",
-    "والقيمة في العزل لا في العدد"
-   ],
-   "narration": "الوكلاء الفرعيون في Cursor وكلاء متخصصون لهم سياقهم الخاص، ويستطيعون العمل في المحرّر وواجهة سطر الأوامر ووكلاء السحابة. والقيمة في العزل: يستطيع وكيل فرعي فحص شاغل واحد بعمق دون أن يلوّث سياق الوكيل الرئيسي بكل تفصيل وسيط.",
-   "duration": 16.8,
-   "reveal_at": "auto"
+  "id": "kinney/ai-development--cursor-subagents",
+  "book": "kinney",
+  "title": "Cursor Subagents (وكلاء Cursor الفرعيون)",
+  "head_left": "Developing with AI Tools (التطوير بالذكاء الاصطناعي)",
+  "head_right": "Lecture 1 of 16 (المحاضرة 1 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "kinney-ai-development--cursor-subagents-p02",
-   "kicker": "المدمجون",
-   "kicker_en": "Built-in",
-   "title": "ثلاثة تكفي غالبًا",
-   "title_en": "Three are usually enough",
-   "items": [
-    "الاستكشاف لفحص مستودع أو فضاء تصميم",
-    "والطرفية لتحقيق كثيف",
-    "والمتصفح لفحص سلوك الويب"
-   ],
-   "narration": "يتضمن Cursor وكلاء فرعيين مدمجين مثل الاستكشاف والطرفية والمتصفح، وهم مفيدون للمهام المحدودة: فحص مستودع أو فضاء تصميم، أو تحقيق كثيف الطرفية، أو فحص سلوك الويب أو التطبيق. استخدمهم عندما يطابق شكل المهمة الأداة، ولا تجزّئ العمل فقط لكي يبدو الطلب متطورًا.",
-   "duration": 19.1,
-   "reveal_at": "auto"
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "kinney-ai-development--cursor-subagents-p03",
-   "kicker": "المخصّصون",
-   "kicker_en": "Custom",
-   "title": "تعريف في مجلد الوكلاء",
-   "title_en": "A definition in the agents folder",
-   "items": [
-    "اسم ووصف ونموذج وقراءة فقط",
-    "وتعليمات تمنع التعديل حين يلزم",
-    "ويقبل تعريفات متوافقة من أدوات أخرى"
-   ],
-   "narration": "يسكن الوكلاء الفرعيون المخصّصون في مجلد الوكلاء، ولكل واحد ترويسة فيها الاسم والوصف والنموذج وكونه للقراءة فقط، ثم تعليمات تفحص الملفات المتغيّرة وأقرب الاختبارات وتُبلغ عن التغطية الناقصة بمسارات الملفات دون أن تعدّل. ويقبل Cursor أيضًا تعريفات متوافقة من أدوات أخرى، وهو مفيد في المستودعات المختلطة الوكلاء.",
-   "duration": 21.4,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/kinney/ai-development--cursor-subagents.md",
+    "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+    "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+    "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
   },
-  {
-   "template": "section",
-   "id": "kinney-ai-development--cursor-subagents-p04",
-   "kicker": "الأمامي والخلفي",
-   "kicker_en": "Foreground and background",
-   "title": "عقد إعادة حاد",
-   "title_en": "A sharp return contract",
-   "items": [
-    "الأمامي يمنع المهمة حتى يعود",
-    "والخلفي يواصل بينما يتقدّم الرئيسي",
-    "فحدّد ما يعيده بالضبط"
-   ],
-   "narration": "يمنع الوكيل الفرعي الأمامي المهمة الرئيسية حتى يعيد، ويستطيع الوكيل الفرعي في الخلفية المواصلة بينما يتقدّم الوكيل الرئيسي. والعمل في الخلفية مفيد للبحث المستقل، لكنه يحتاج صيغة إعادة حادة تحدّد ما يعيده بالضبط: النتائج ومسارات الملفات وهل ينبغي أن تتوقف المهمة الرئيسية. ودون عقد إعادة كثيرًا ما ينشئ العمل المتوازي سياقًا أكثر مما ينشئ قيمة.",
-   "duration": 25.0,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "kinney-ai-development--cursor-subagents-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "خطّافات Cursor",
-   "title_en": "Cursor Hooks",
-   "title_px": 88,
-   "byline": "القسم التالي · خطّافات Cursor",
-   "url": "/book/kinney/ai-development/cursor-hooks/",
-   "note": "Developing with AI Tools — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "narration": "في الصفحة التالية: خطّافات Cursor، وأين تُربط بشيفرة تُنفَّذ عند أحداث الوكيل.",
-   "reveal_at": "auto",
-   "duration": 14.0
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-ai-development--cursor-subagents-p01",
+      "kicker": "ما هي",
+      "kicker_en": "What they are",
+      "title": "وكيل متخصص بسياقه",
+      "title_en": "A specialist with its own context",
+      "items": [
+        "وكيل فرعي له سياقه الخاص",
+        "يعمل في المحرّر وسطر الأوامر والسحابة",
+        "والقيمة في العزل لا في العدد"
+      ],
+      "narration": "الوكلاء الفرعيون في Cursor وكلاء متخصصون لهم سياقهم الخاص، ويستطيعون العمل في المحرّر وواجهة سطر الأوامر ووكلاء السحابة. والقيمة في العزل: يستطيع وكيل فرعي فحص شاغل واحد بعمق دون أن يلوّث سياق الوكيل الرئيسي بكل تفصيل وسيط.",
+      "duration": 16.8,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-ai-development--cursor-subagents-p02",
+      "kicker": "المدمجون",
+      "kicker_en": "Built-in",
+      "title": "ثلاثة تكفي غالبًا",
+      "title_en": "Three are usually enough",
+      "items": [
+        "الاستكشاف لفحص مستودع أو فضاء تصميم",
+        "والطرفية لتحقيق كثيف",
+        "والمتصفح لفحص سلوك الويب"
+      ],
+      "narration": "يتضمن Cursor وكلاء فرعيين مدمجين مثل الاستكشاف والطرفية والمتصفح، وهم مفيدون للمهام المحدودة: فحص مستودع أو فضاء تصميم، أو تحقيق كثيف الطرفية، أو فحص سلوك الويب أو التطبيق. استخدمهم عندما يطابق شكل المهمة الأداة، ولا تجزّئ العمل فقط لكي يبدو الطلب متطورًا.",
+      "duration": 19.1,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-ai-development--cursor-subagents-p03",
+      "kicker": "المخصّصون",
+      "kicker_en": "Custom",
+      "title": "تعريف في مجلد الوكلاء",
+      "title_en": "A definition in the agents folder",
+      "items": [
+        "اسم ووصف ونموذج وقراءة فقط",
+        "وتعليمات تمنع التعديل حين يلزم",
+        "ويقبل تعريفات متوافقة من أدوات أخرى"
+      ],
+      "narration": "يسكن الوكلاء الفرعيون المخصّصون في مجلد الوكلاء، ولكل واحد ترويسة فيها الاسم والوصف والنموذج وكونه للقراءة فقط، ثم تعليمات تفحص الملفات المتغيّرة وأقرب الاختبارات وتُبلغ عن التغطية الناقصة بمسارات الملفات دون أن تعدّل. ويقبل Cursor أيضًا تعريفات متوافقة من أدوات أخرى، وهو مفيد في المستودعات المختلطة الوكلاء.",
+      "duration": 21.4,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-ai-development--cursor-subagents-p04",
+      "kicker": "الأمامي والخلفي",
+      "kicker_en": "Foreground and background",
+      "title": "عقد إعادة حاد",
+      "title_en": "A sharp return contract",
+      "items": [
+        "الأمامي يمنع المهمة حتى يعود",
+        "والخلفي يواصل بينما يتقدّم الرئيسي",
+        "فحدّد ما يعيده بالضبط"
+      ],
+      "narration": "يمنع الوكيل الفرعي الأمامي المهمة الرئيسية حتى يعيد، ويستطيع الوكيل الفرعي في الخلفية المواصلة بينما يتقدّم الوكيل الرئيسي. والعمل في الخلفية مفيد للبحث المستقل، لكنه يحتاج صيغة إعادة حادة تحدّد ما يعيده بالضبط: النتائج ومسارات الملفات وهل ينبغي أن تتوقف المهمة الرئيسية. ودون عقد إعادة كثيرًا ما ينشئ العمل المتوازي سياقًا أكثر مما ينشئ قيمة.",
+      "duration": 25.0,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-ai-development--cursor-subagents-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "خطّافات Cursor",
+      "title_en": "Cursor Hooks",
+      "title_px": 88,
+      "byline": "القسم التالي · خطّافات Cursor",
+      "url": "/book/kinney/ai-development/cursor-hooks/",
+      "note": "Developing with AI Tools — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "في الصفحة التالية: خطّافات Cursor، وأين تُربط بشيفرة تُنفَّذ عند أحداث الوكيل.",
+      "reveal_at": "auto",
+      "duration": 14.0
+    }
+  ]
 }

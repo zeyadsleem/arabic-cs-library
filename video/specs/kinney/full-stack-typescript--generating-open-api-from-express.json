@@ -1,92 +1,92 @@
 {
- "id": "kinney/full-stack-typescript--generating-open-api-from-express",
- "book": "kinney",
- "title": "Generating OpenAPI from Express (توليد OpenAPI من Express)",
- "head_left": "Full-Stack TypeScript (TypeScript للويب الكامل)",
- "head_right": "Lecture 6 of 16 (المحاضرة 6 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "size": [
-  1920,
-  1080
- ],
- "fps": 30,
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/kinney/full-stack-typescript--generating-open-api-from-express.md",
-  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
-  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
-  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "kinney-full-stack-typescript--generating-open-api-from-express-p01",
-   "kicker": "لماذا",
-   "kicker_en": "Why",
-   "title": "عقد يخدم ثلاثة أغراض",
-   "title_en": "One contract, three uses",
-   "items": [
-    "توثيق واجهتك القائمة",
-    "وتحسين التعاون حولها",
-    "وتوليد حزم للعملاء"
-   ],
-   "narration": "إنشاء عقد من واجهة قائمة طريقة قيمة لثلاثة أغراض: توثيق ما تفعله الواجهة فعلًا، وتحسين التعاون بين من يبنون عليها، وتوليد حزم تطوير للعملاء بدل أن يكتب كل فريق عميله بيده. والدليل يوضّح خطوات التوليد من مسارات قائمة، لا من واجهة تُكتب من الصفر.",
-   "duration": 20.0,
-   "reveal_at": "auto"
+  "id": "kinney/full-stack-typescript--generating-open-api-from-express",
+  "book": "kinney",
+  "title": "Generating OpenAPI from Express (توليد OpenAPI من Express)",
+  "head_left": "Full-Stack TypeScript (TypeScript للويب الكامل)",
+  "head_right": "Lecture 6 of 16 (المحاضرة 6 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "kinney-full-stack-typescript--generating-open-api-from-express-p02",
-   "kicker": "الفحص",
-   "kicker_en": "The inspection",
-   "title": "اقرأ مساراتك قبل أن تولّد",
-   "title_en": "Read your routes before you generate",
-   "items": [
-    "اسرد النقاط وطرق الطلب",
-    "ومُعامِلات المسار والاستعلام والجسم",
-    "وهياكل الاستجابة والرؤوس والكوكيز"
-   ],
-   "narration": "قبل التوليد افحص مساراتك بعناية: اسرد كل نقطة، وحدّد طرق الطلب المستخدمة لكل واحدة، ولاحظ مُعامِلات المسار والاستعلام وهياكل جسم الطلب، ووثّق هياكل الاستجابة المتوقعة، وحدّد الرؤوس والكوكيز المخصّصة. فعقد مولَّد من مسارات لم تُقرأ جيدًا يوثّق أخطاءك بدل أن يكشفها.",
-   "duration": 18.6,
-   "reveal_at": "auto"
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "kinney-full-stack-typescript--generating-open-api-from-express-p03",
-   "kicker": "الأداة",
-   "kicker_en": "The tool",
-   "title": "أربع طرق إلى الملف نفسه",
-   "title_en": "Four routes to the same file",
-   "items": [
-    "من تعليقات في الشيفرة",
-    "أو من ملف وصف يُربط بالمسارات",
-    "أو من شيفرة ذات أنواع صحيحة"
-   ],
-   "narration": "عدة أدوات تولّد العقد من واجهة قائمة: واحدة تقرأ تعليقات منسّقة في شيفرتك، وأخرى تتيح تعريف الواجهة في ملف وصف ثم تربطه بالمسارات، وثالثة تعتمد على شيفرة ذات أنواع صحيحة لتوليد المواصفة، ورابعة تولّدها من خادم قيد التشغيل. والاختيار يعتمد على ما تملكه أصلًا: تعليقات أم أنواع أم ملف وصف.",
-   "duration": 22.7,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/kinney/full-stack-typescript--generating-open-api-from-express.md",
+    "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+    "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+    "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
   },
-  {
-   "template": "closing",
-   "id": "kinney-full-stack-typescript--generating-open-api-from-express-p04",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "من Zod إلى OpenAPI",
-   "title_en": "Zod to OpenAPI",
-   "title_px": 88,
-   "byline": "القسم التالي · من Zod إلى OpenAPI",
-   "url": "/book/kinney/full-stack-typescript/zod-to-open-api/",
-   "note": "Full Stack TypeScript — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "narration": "في الصفحة التالية: من Zod إلى OpenAPI، أي الطريق نفسه انطلاقًا من مخططات الأنواع.",
-   "reveal_at": "auto",
-   "duration": 14.0
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-full-stack-typescript--generating-open-api-from-express-p01",
+      "kicker": "لماذا",
+      "kicker_en": "Why",
+      "title": "عقد يخدم ثلاثة أغراض",
+      "title_en": "One contract, three uses",
+      "items": [
+        "توثيق واجهتك القائمة",
+        "وتحسين التعاون حولها",
+        "وتوليد حزم للعملاء"
+      ],
+      "narration": "إنشاء عقد من واجهة قائمة طريقة قيمة لثلاثة أغراض: توثيق ما تفعله الواجهة فعلًا، وتحسين التعاون بين من يبنون عليها، وتوليد حزم تطوير للعملاء بدل أن يكتب كل فريق عميله بيده. والدليل يوضّح خطوات التوليد من مسارات قائمة، لا من واجهة تُكتب من الصفر.",
+      "duration": 20.0,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-full-stack-typescript--generating-open-api-from-express-p02",
+      "kicker": "الفحص",
+      "kicker_en": "The inspection",
+      "title": "اقرأ مساراتك قبل أن تولّد",
+      "title_en": "Read your routes before you generate",
+      "items": [
+        "اسرد النقاط وطرق الطلب",
+        "ومُعامِلات المسار والاستعلام والجسم",
+        "وهياكل الاستجابة والرؤوس والكوكيز"
+      ],
+      "narration": "قبل التوليد افحص مساراتك بعناية: اسرد كل نقطة، وحدّد طرق الطلب المستخدمة لكل واحدة، ولاحظ مُعامِلات المسار والاستعلام وهياكل جسم الطلب، ووثّق هياكل الاستجابة المتوقعة، وحدّد الرؤوس والكوكيز المخصّصة. فعقد مولَّد من مسارات لم تُقرأ جيدًا يوثّق أخطاءك بدل أن يكشفها.",
+      "duration": 18.6,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-full-stack-typescript--generating-open-api-from-express-p03",
+      "kicker": "الأداة",
+      "kicker_en": "The tool",
+      "title": "أربع طرق إلى الملف نفسه",
+      "title_en": "Four routes to the same file",
+      "items": [
+        "من تعليقات في الشيفرة",
+        "أو من ملف وصف يُربط بالمسارات",
+        "أو من شيفرة ذات أنواع صحيحة"
+      ],
+      "narration": "عدة أدوات تولّد العقد من واجهة قائمة: واحدة تقرأ تعليقات منسّقة في شيفرتك، وأخرى تتيح تعريف الواجهة في ملف وصف ثم تربطه بالمسارات، وثالثة تعتمد على شيفرة ذات أنواع صحيحة لتوليد المواصفة، ورابعة تولّدها من خادم قيد التشغيل. والاختيار يعتمد على ما تملكه أصلًا: تعليقات أم أنواع أم ملف وصف.",
+      "duration": 22.7,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-full-stack-typescript--generating-open-api-from-express-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "من Zod إلى OpenAPI",
+      "title_en": "Zod to OpenAPI",
+      "title_px": 88,
+      "byline": "القسم التالي · من Zod إلى OpenAPI",
+      "url": "/book/kinney/full-stack-typescript/zod-to-open-api/",
+      "note": "Full Stack TypeScript — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "في الصفحة التالية: من Zod إلى OpenAPI، أي الطريق نفسه انطلاقًا من مخططات الأنواع.",
+      "reveal_at": "auto",
+      "duration": 14.0
+    }
+  ]
 }
