@@ -73,6 +73,13 @@ _ZONE = re.search(r"\.zone\{[^}]*?top:(\d+)px[^}]*?height:(\d+)px", CSS, re.S)
 CARD_ZONE_TOP, CARD_ZONE_HEIGHT = int(_ZONE.group(1)), int(_ZONE.group(2))
 # Nothing a card paints belongs below this row: the zone's own bottom edge.
 CARD_ZONE_BOTTOM = CARD_ZONE_TOP + CARD_ZONE_HEIGHT
+# The page's own paper. assemble.py fades segments in and out of this colour, so
+# a theme change that did not reach it would leave assembled films on the old one
+# with nothing to say so.
+_PAPER = re.search(r"body\{background:#([0-9a-fA-F]{6})", CSS)
+PAPER_HEX = _PAPER.group(1).lower()
+PAPER_RGB = tuple(int(PAPER_HEX[i:i + 2], 16) for i in (0, 2, 4))
+PAPER = "0x" + PAPER_HEX          # the form ffmpeg's color= takes
 
 
 HEAD_TMPL = """<div class="head"><div class="l">{left}</div><div>{right}</div></div>

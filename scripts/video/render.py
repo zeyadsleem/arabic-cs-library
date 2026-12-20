@@ -16,9 +16,11 @@ import re
 import subprocess
 import time
 
+import theme
+
 CHROME = os.environ.get("CHROME", "google-chrome")
 SCALE = 1.25          # render at 2400x1350, downscale to 1080p: keeps type crisp
-STAGE = (1920, 1080)
+STAGE = (theme.STAGE_W, theme.STAGE_H)   # the theme declares the stage
 
 # Bumped whenever the probe measures something new, so a card rendered by an
 # older probe is rendered again instead of passing on a check it never ran.

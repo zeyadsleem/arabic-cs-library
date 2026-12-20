@@ -39,7 +39,9 @@ from __future__ import annotations
 import subprocess
 import sys
 
-WIDTH, HEIGHT = 1920, 1080
+import theme
+
+WIDTH, HEIGHT = theme.STAGE_W, theme.STAGE_H   # the theme declares the stage
 DARK = 100          # a pixel this dark or darker is ink
 MIN_RUN = 3         # rows carrying more than this many ink pixels are ink rows
 UPPER = 0.65        # the headline sits in the upper part; below that are byline and note

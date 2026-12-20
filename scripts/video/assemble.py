@@ -19,13 +19,15 @@ import json
 import os
 import subprocess
 
+import theme
+
 FPS = 30
 CROSSFADE = 0.5
 DIP = 0.26
-PAPER = "0xf5efe3"
+PAPER = theme.PAPER          # the theme declares the paper; this reads it
 BAR = "0xba544f"
 BAR_TRACK = "0xe3d7c0"
-SIZE = (1920, 1080)
+SIZE = (theme.STAGE_W, theme.STAGE_H)
 
 
 def _run(cmd, **kw):

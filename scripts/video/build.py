@@ -1036,7 +1036,7 @@ def main(argv=None):
         if name == "media":
             return (qc.gate_timeline(spec, built, total)
                     + qc.gate_media(video_path, total, total if has_audio else None,
-                                  segments=len(built))
+                                  segments=len(built), size=spec.get("size"))
                     + qc.gate_code_dwell(spec, durations, clip_durations,
                                          clearance_notes))
         if name == "audio":

@@ -2644,7 +2644,36 @@ def gate_code_dwell(spec, durations, clip_durations=None, notes=None):
     return problems
 
 
-def gate_media(video, expected_duration, audio_duration=None, segments=1):
+PAPER_TOLERANCE_RGB = 8   # H.264 and the 4:2:0 chroma move a flat colour by a couple of levels
+
+
+def paper_mismatch(got, want=None, tolerance=PAPER_TOLERANCE_RGB):
+    """The message for a film whose background is not the theme's paper, or None.
+
+    assemble.py fills the gaps between segments and fades to the paper colour.
+    That colour used to be a constant of its own in assemble.py, so a theme change
+    left assembled films on the old paper with nothing to say so. The corner of a
+    frame is paper on every template, which is what makes this cheap to check.
+    """
+    want = want or theme.PAPER_RGB
+    if got is None or want is None:
+        return None
+    if max(abs(a - b) for a, b in zip(got, want)) <= tolerance:
+        return None
+    return (f"the film's background is rgb{tuple(got)}, the theme's paper is "
+            f"rgb{tuple(want)}: the segments were assembled on the old colour")
+
+
+def film_paper(video, at=3.0):
+    """The background colour of one frame of a delivered film, or None."""
+    res = subprocess.run(["ffmpeg", "-v", "error", "-ss", str(at), "-i", video,
+                          "-frames:v", "1", "-vf", "crop=8:8:0:0,format=rgb24",
+                          "-f", "rawvideo", "-"], capture_output=True)
+    data = res.stdout
+    return (data[0], data[1], data[2]) if len(data) >= 3 else None
+
+
+def gate_media(video, expected_duration, audio_duration=None, segments=1, size=None):
     problems = []
     info = probe(video)
     streams = info.get("streams", [])
@@ -2659,14 +2688,22 @@ def gate_media(video, expected_duration, audio_duration=None, segments=1):
     budget = (segments + 1) / 30.0 + 0.02
     if abs(duration - expected_duration) > max(budget, FPS_TOLERANCE + 0.02):
         problems.append(f"video duration {duration:.2f}s != planned {expected_duration:.2f}s")
-    if v.get("width") != 1920 or v.get("height") != 1080:
-        problems.append(f"resolution {v.get('width')}x{v.get('height')}, expected 1920x1080")
+    # The size to compare against is the one the spec declares, not a copy kept
+    # here: a spec asking for 3840x2160 was judged against this file's 1920x1080
+    # and passed. STAGE is the fallback for a spec that declares nothing.
+    want = (int(size[0]), int(size[1])) if size else STAGE
+    if (v.get("width"), v.get("height")) != want:
+        problems.append(f"resolution {v.get('width')}x{v.get('height')}, expected "
+                        f"{want[0]}x{want[1]}")
     if v.get("codec_name") != "h264":
         problems.append(f"video codec {v.get('codec_name')}, expected h264")
     if audio_duration is not None and a:
         ad = float(a.get("duration") or 0)
         if abs(ad - expected_duration) > 0.08:
             problems.append(f"audio {ad:.2f}s vs video {expected_duration:.2f}s")
+    paper = paper_mismatch(film_paper(video))
+    if paper:
+        problems.append(paper)
     return problems
 
 
