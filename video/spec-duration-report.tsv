@@ -1,7 +1,13 @@
 spec	page	film_seconds	scenes	scenes_with_duration	declared_seconds	gap_seconds	tolerance_seconds
 sicp/5-3-storage-allocation.json	content/sicp/c5-computing-with-register-machines--5-3.md	235.00	11	1	6.27	-228.73	2.75
+use-the-index-luke/sql-join-nested-loops-join-n1-problem.json	content/use-the-index-luke/sql-join-nested-loops-join-n1-problem--index.md	170.00	12	1	14.34	-155.66	3.00
+use-the-index-luke/sql-where-clause-obfuscation-concatenation.json	content/use-the-index-luke/sql-where-clause-obfuscation-concatenation--index.md	148.00	10	1	8.96	-139.04	2.50
+use-the-index-luke/sql-where-clause-obfuscation-dates.json	content/use-the-index-luke/sql-where-clause-obfuscation-dates--index.md	141.00	9	1	8.06	-132.94	2.25
+use-the-index-luke/sql-where-clause-obfuscation-numeric-strings.json	content/use-the-index-luke/sql-where-clause-obfuscation-numeric-strings--index.md	142.00	9	1	13.44	-128.56	2.25
 hello-algo/chapter_computational_complexity--performance_evaluation.json	content/hello-algo/chapter_computational_complexity--performance_evaluation.md	190.00	10	10	318.00	+128.00	2.50
+use-the-index-luke/sql-join.json	content/use-the-index-luke/sql-join--index.md	137.00	9	1	17.92	-119.08	2.25
 sql-mystery/walkthrough.json	content/sql-mystery/walkthrough--index.md	156.00	9	9	268.00	+112.00	2.25
+use-the-index-luke/sql-clustering.json	content/use-the-index-luke/sql-clustering--index.md	120.00	9	1	13.44	-106.56	2.25
 hello-algo/chapter_hello_algo--index.json	content/hello-algo/chapter_hello_algo--index.md	187.00	9	9	284.00	+97.00	2.25
 backend-first-principles/scaling.json	content/backend-first-principles/scaling--index.md	127.00	11	11	220.00	+93.00	2.75
 hello-algo/chapter_preface--about_the_book.json	content/hello-algo/chapter_preface--about_the_book.md	189.00	9	9	276.00	+87.00	2.25

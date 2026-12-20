@@ -6438,6 +6438,66 @@
       "bytes": 3291302,
       "sha256": "c60f4ca539df1e9679b4b7433858ae3fd4ea364bac5f0f865217611295cda9ce",
       "added": "2026-12-20"
+    },
+    "/book/use-the-index-luke/sql-join/index/": {
+      "label": "عملية الربط",
+      "src": "https://archive.org/download/arabic-cs-library-videos/use-the-index-luke--sql-join.mp4",
+      "poster": "/media/use-the-index-luke/sql-join--index-poster.jpg",
+      "captions": "/media/use-the-index-luke/sql-join--index.ar.vtt",
+      "duration": "2:17",
+      "bytes": 3153366,
+      "sha256": "712155aa976ea8e37b955449d7c99626ff43bd1975b1a24f7555286c4db30a1a",
+      "added": "2026-12-19"
+    },
+    "/book/use-the-index-luke/sql-join-nested-loops-join-n1-problem/index/": {
+      "label": "الحلقات المتداخلة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/use-the-index-luke--sql-join-nested-loops-join-n1-problem.mp4",
+      "poster": "/media/use-the-index-luke/sql-join-nested-loops-join-n1-problem--index-poster.jpg",
+      "captions": "/media/use-the-index-luke/sql-join-nested-loops-join-n1-problem--index.ar.vtt",
+      "duration": "2:50",
+      "bytes": 3968234,
+      "sha256": "4be9b26f608b8a8833c22b01680e9834ffc2b9cd8e46d5c3c311d8cfcc6a8180",
+      "added": "2026-12-19"
+    },
+    "/book/use-the-index-luke/sql-clustering/index/": {
+      "label": "تجميع البيانات",
+      "src": "https://archive.org/download/arabic-cs-library-videos/use-the-index-luke--sql-clustering.mp4",
+      "poster": "/media/use-the-index-luke/sql-clustering--index-poster.jpg",
+      "captions": "/media/use-the-index-luke/sql-clustering--index.ar.vtt",
+      "duration": "2:00",
+      "bytes": 2871889,
+      "sha256": "7d49a14e7969aeef2d85bf9b2fdf4d23819e9b9c789eec009d16e764f639fe4a",
+      "added": "2026-12-19"
+    },
+    "/book/use-the-index-luke/sql-where-clause-obfuscation-concatenation/index/": {
+      "label": "دمج الأعمدة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/use-the-index-luke--sql-where-clause-obfuscation-concatenation.mp4",
+      "poster": "/media/use-the-index-luke/sql-where-clause-obfuscation-concatenation--index-poster.jpg",
+      "captions": "/media/use-the-index-luke/sql-where-clause-obfuscation-concatenation--index.ar.vtt",
+      "duration": "2:28",
+      "bytes": 3590327,
+      "sha256": "5daeb0cfc648a4e3c5d435a04bdeca7544ef7714f16343c5b2a95216012714a5",
+      "added": "2026-12-19"
+    },
+    "/book/use-the-index-luke/sql-where-clause-obfuscation-dates/index/": {
+      "label": "أنواع التاريخ",
+      "src": "https://archive.org/download/arabic-cs-library-videos/use-the-index-luke--sql-where-clause-obfuscation-dates.mp4",
+      "poster": "/media/use-the-index-luke/sql-where-clause-obfuscation-dates--index-poster.jpg",
+      "captions": "/media/use-the-index-luke/sql-where-clause-obfuscation-dates--index.ar.vtt",
+      "duration": "2:21",
+      "bytes": 3433742,
+      "sha256": "36e917623507f10d4fd9581381737c5e606cf7dc6cc5f724b7b2352312b14ca8",
+      "added": "2026-12-19"
+    },
+    "/book/use-the-index-luke/sql-where-clause-obfuscation-numeric-strings/index/": {
+      "label": "السلاسل الرقمية",
+      "src": "https://archive.org/download/arabic-cs-library-videos/use-the-index-luke--sql-where-clause-obfuscation-numeric-strings.mp4",
+      "poster": "/media/use-the-index-luke/sql-where-clause-obfuscation-numeric-strings--index-poster.jpg",
+      "captions": "/media/use-the-index-luke/sql-where-clause-obfuscation-numeric-strings--index.ar.vtt",
+      "duration": "2:22",
+      "bytes": 3443141,
+      "sha256": "4536eb6faa76a0d6143094cc9c188265ce54df88eb23eadaaea0cecc6174e37b",
+      "added": "2026-12-19"
     }
   }
 }
