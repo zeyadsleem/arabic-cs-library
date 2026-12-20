@@ -5675,8 +5675,8 @@
       "poster": "/media/use-the-index-luke/sql-where-clause-searching-for-ranges-like-performance-tuning--index-poster.jpg",
       "captions": "/media/use-the-index-luke/sql-where-clause-searching-for-ranges-like-performance-tuning--index.ar.vtt",
       "duration": "2:24",
-      "bytes": 3684116,
-      "sha256": "ff4a6df76516dcab6cfb71d141cbf5c84693dfbe6e0e11cb644a3c5a792f5fd8",
+      "bytes": 3719463,
+      "sha256": "d230ffaf40a32eae7ece4cb40aa7d455a04d836c6a74580fea8d91ab1ff00916",
       "added": "2026-12-13"
     },
     "/book/use-the-index-luke/sql-where-clause-searching-for-ranges/index/": {
@@ -5684,9 +5684,9 @@
       "src": "https://archive.org/download/arabic-cs-library-videos/use-the-index-luke--sql-where-clause-searching-for-ranges.mp4",
       "poster": "/media/use-the-index-luke/sql-where-clause-searching-for-ranges--index-poster.jpg",
       "captions": "/media/use-the-index-luke/sql-where-clause-searching-for-ranges--index.ar.vtt",
-      "duration": "1:58",
-      "bytes": 3010016,
-      "sha256": "1b6bf4cd95a3ee91672ad2f7036bc1016406ca81ba95b2f07f942acbb5c280de",
+      "duration": "1:57",
+      "bytes": 3082256,
+      "sha256": "0bbc35565648e808013187fc24d321f75404b26ade2013aef3d3a181941ea30f",
       "added": "2026-12-13"
     },
     "/book/use-the-index-luke/sql-where-clause-the-equals-operator-concatenated-keys/index/": {
@@ -5695,8 +5695,8 @@
       "poster": "/media/use-the-index-luke/sql-where-clause-the-equals-operator-concatenated-keys--index-poster.jpg",
       "captions": "/media/use-the-index-luke/sql-where-clause-the-equals-operator-concatenated-keys--index.ar.vtt",
       "duration": "2:47",
-      "bytes": 4572813,
-      "sha256": "05556455b083a636a999bc3338340abaea554637a20e7f7bff1b55690ff161a6",
+      "bytes": 4628572,
+      "sha256": "6878c18777b5e4f8820103563389882bd455e2cc41effa234e5943863b78720d",
       "added": "2026-12-13"
     },
     "/book/use-the-index-luke/sql-where-clause-the-equals-operator-primary-keys/index/": {
@@ -5704,9 +5704,9 @@
       "src": "https://archive.org/download/arabic-cs-library-videos-2/use-the-index-luke--sql-where-clause-the-equals-operator-primary-keys.mp4",
       "poster": "/media/use-the-index-luke/sql-where-clause-the-equals-operator-primary-keys--index-poster.jpg",
       "captions": "/media/use-the-index-luke/sql-where-clause-the-equals-operator-primary-keys--index.ar.vtt",
-      "duration": "1:51",
-      "bytes": 2824925,
-      "sha256": "6a69da1b48464b57bcf02617c7109329cf3d5a386694f0a0ba9e1c5ad9e140f6",
+      "duration": "1:50",
+      "bytes": 2863224,
+      "sha256": "a5c2f1fcf9d18188d0f5688dd468e77ba6aa1da3ee803b4dbe08128ff5510eca",
       "added": "2026-12-13"
     },
     "/book/use-the-index-luke/sql-where-clause-the-equals-operator-slow-indexes-part-ii/index/": {
@@ -5715,8 +5715,8 @@
       "poster": "/media/use-the-index-luke/sql-where-clause-the-equals-operator-slow-indexes-part-ii--index-poster.jpg",
       "captions": "/media/use-the-index-luke/sql-where-clause-the-equals-operator-slow-indexes-part-ii--index.ar.vtt",
       "duration": "3:32",
-      "bytes": 5848386,
-      "sha256": "ab14549bc16abc919934f6088362af9f7318a3ad04720c5ba845991b4eda49d9",
+      "bytes": 5905450,
+      "sha256": "3ca4ed41589b27ecb7f099799130d083a7d788b883458254809630756427f094",
       "added": "2026-12-13"
     },
     "/book/use-the-index-luke/sql-where-clause-the-equals-operator/index/": {
@@ -5724,9 +5724,9 @@
       "src": "https://archive.org/download/arabic-cs-library-videos/use-the-index-luke--sql-where-clause-the-equals-operator.mp4",
       "poster": "/media/use-the-index-luke/sql-where-clause-the-equals-operator--index-poster.jpg",
       "captions": "/media/use-the-index-luke/sql-where-clause-the-equals-operator--index.ar.vtt",
-      "duration": "1:40",
-      "bytes": 2554048,
-      "sha256": "348966c28f49861ee14fd33bd7a87d814178ed40d793af26e661413d841361c7",
+      "duration": "1:39",
+      "bytes": 2587030,
+      "sha256": "b44b4d610b45888d02257e6cee3e9980d0a3666fa3375a8338b31e9d9b9b2efe",
       "added": "2026-12-13"
     },
     "/book/use-the-index-luke/sql-where-clause/index/": {
@@ -5735,8 +5735,8 @@
       "poster": "/media/use-the-index-luke/sql-where-clause--index-poster.jpg",
       "captions": "/media/use-the-index-luke/sql-where-clause--index.ar.vtt",
       "duration": "2:32",
-      "bytes": 3861170,
-      "sha256": "7ee01acfe9849887517af1b56d7184596a7775830e13b8f7ad9ceaf22cd6ae9c",
+      "bytes": 3897127,
+      "sha256": "3ea46ffad9d1f19201f3c7cc76346041606a2c05fde3bbb8f1d80778ac4879e9",
       "added": "2026-12-13"
     },
     "/book/xv6/unix/index/": {
