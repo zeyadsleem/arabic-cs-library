@@ -76,7 +76,7 @@ def main():
 
     cards = 0
     missing = []
-    for path in sorted(glob.glob(os.path.join(REPO, "video/specs/*/*.json"))):
+    for path in sorted(glob.glob(os.path.join(REPO, "video/specs/**/*.json"), recursive=True)):
         spec = json.load(open(path, encoding="utf-8"))
         book = spec.get("book") or ""
         row = rows.get(book)

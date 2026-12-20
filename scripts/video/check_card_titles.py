@@ -68,7 +68,7 @@ def main():
         books = {b.get("id"): b for b in manifest.get("books") or []}
     except (OSError, ValueError):
         books = {}
-    for path in sorted(glob.glob(os.path.join(args.specs, "*", "*.json"))):
+    for path in sorted(glob.glob(os.path.join(args.specs, "**", "*.json"), recursive=True)):
         try:
             spec = json.load(open(path, encoding="utf-8"))
         except (OSError, ValueError):

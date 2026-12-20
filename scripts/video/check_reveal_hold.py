@@ -25,7 +25,7 @@ HOLD = 1.0
 
 
 def main(argv=None):
-    specs = sorted(glob.glob(os.path.join(REPO, "video", "specs", "*", "*.json")))
+    specs = sorted(glob.glob(os.path.join(REPO, "video", "specs", "**", "*.json"), recursive=True))
     checked = auto = 0
     findings = []
     for path in specs:

@@ -127,7 +127,7 @@ def main(argv=None):
     doc = json.load(open(MAP, encoding="utf-8"))["videos"]
     cards = fails = unresolved = 0
     rows = []
-    for s in sorted(glob.glob(os.path.join(args.specs, "*", "*.json"))):
+    for s in sorted(glob.glob(os.path.join(args.specs, "**", "*.json"), recursive=True)):
         try:
             d = json.load(open(s, encoding="utf-8"))
         except (OSError, ValueError):
