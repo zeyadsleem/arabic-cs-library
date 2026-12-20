@@ -1,6 +1,5 @@
 spec	page	film_seconds	scenes	scenes_with_duration	declared_seconds	gap_seconds	tolerance_seconds
 effective-go/concurrency.json	content/effective-go/concurrency--index.md	406.00	8	8	209.68	-196.32	2.00
-effective-go/control-structures.json	content/effective-go/control-structures--index.md	62.00	8	8	217.24	+155.24	2.00
 backend-first-principles/real-time--fanout-and-reconnect.json	content/backend-first-principles/real-time--fanout-and-reconnect.md	45.00	8	8	190.00	+145.00	2.00
 backend-first-principles/graceful-shutdown--cleanup-and-timeouts.json	content/backend-first-principles/graceful-shutdown--cleanup-and-timeouts.md	51.00	8	8	190.00	+139.00	2.00
 hello-algo/chapter_computational_complexity--performance_evaluation.json	content/hello-algo/chapter_computational_complexity--performance_evaluation.md	189.00	10	10	318.00	+129.00	2.50

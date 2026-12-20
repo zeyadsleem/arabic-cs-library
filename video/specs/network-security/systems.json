@@ -1,0 +1,202 @@
+{
+  "id": "network-security/systems--index",
+  "book": "network-security",
+  "title": "أمن الشبكات من منظور الأنظمة",
+  "title_en": "Subsystem Security",
+  "head_left": "Network Security: A Systems Approach (أمن الشبكات: مقاربة الأنظمة)",
+  "head_right": "Chapter 7 (الفصل 7)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.6
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "الفصل السابع",
+      "eyebrow_en": "Chapter 7",
+      "title": "أمن الشبكات من منظور الأنظمة",
+      "title_en": "Subsystem Security",
+      "title_px": 92,
+      "byline": "من كتاب أمن الشبكات: مقاربة الأنظمة",
+      "lede": "ستة أنظمة فرعية، لكلٍّ تهديده، والمجموعة نفسها من لبنات الأمن تُركَّب من جديد.",
+      "stats": [
+        {
+          "value": "6",
+          "label": "أنظمة فرعية"
+        },
+        {
+          "value": "4",
+          "label": "لبنات أمنية"
+        },
+        {
+          "value": "2",
+          "label": "تقنيتان لاسلكيتان"
+        }
+      ],
+      "id": "network-security-systems-p01",
+      "reveal_at": "auto",
+      "duration": 25,
+      "narration": "هذا هو الفصل السابع من كتاب أمن الشبكات: مقاربة الأنظمة. بعد أن أمّنّا طبقة النقل بما ينفع كلّ التطبيقات، ننتقل إلى أنظمة فرعية لكلٍّ تهديده الخاص الذي يبقى قائمًا بعد TLS، ونرى كيف تُركَّب اللبنات نفسها بطرق مختلفة."
+    },
+    {
+      "template": "section",
+      "kicker": "القسم 7.1",
+      "title": "الخصوصية الجيّدة جدًّا",
+      "title_en": "Pretty Good Privacy",
+      "title_px": 92,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "بريد موقّع ومشفّر وعدم إنكار",
+        "شبكة ثقة بدل سلطة شهادات",
+        "زيمرمان 1991 ثمّ OpenPGP"
+      ],
+      "id": "network-security-systems-p02",
+      "reveal_at": "auto",
+      "duration": 19,
+      "narration": "أوّل الأنظمة البريد: PGP يوفّر المصادقة والسرّية والسلامة وعدم الإنكار في الرسائل. ابتكره زيمرمان عام 1991 ثمّ صار OpenPGP في IETF، ويستعمل شبكة الثقة في توزيع المفاتيح بدل التسلسل الهرمي."
+    },
+    {
+      "template": "section",
+      "kicker": "القسم 7.2",
+      "title": "الصدفة الآمنة",
+      "title_en": "Secure Shell",
+      "title_px": 92,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "دخول عن بُعد بدل Telnet",
+        "مصادقة قوية وسلامة للرسائل",
+        "وتنفيذ أوامر ونقل ملفات"
+      ],
+      "id": "network-security-systems-p03",
+      "reveal_at": "auto",
+      "duration": 18,
+      "narration": "الصدفة الآمنة تحلّ محلّ Telnet في الدخول عن بُعد، وتنفّذ الأوامر وتنقل الملفات. وتوفّر مصادقةً قوية بين العميل والخادم وسلامةً للرسائل، والسرّية أيضًا، فوق اللبنات نفسها التي رأيناها."
+    },
+    {
+      "template": "section",
+      "kicker": "القسم 7.3",
+      "title": "أمن IP",
+      "title_en": "IP Security",
+      "title_px": 92,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "أمن في طبقة IP نفسها",
+        "اختياري في IPv4 وإلزامي في IPv6",
+        "وهدف معلن للإصدار السادس"
+      ],
+      "id": "network-security-systems-p04",
+      "reveal_at": "auto",
+      "duration": 23,
+      "narration": "IPsec من أبكر محاولات دمج الأمن في الإنترنت، ويقع في طبقة IP نفسها. وهو اختياري في الإصدار الرابع وإلزامي في السادس، وكان الأمن الأفضل هدفًا معلنًا للإصدار السادس، ثمّ اتّضح أنّ الأفكار نفسها تلحق بالإصدار الرابع."
+    },
+    {
+      "template": "section",
+      "kicker": "القسم 7.4",
+      "title": "الشبكات الخاصة الافتراضية",
+      "title_en": "Virtual Private Networks",
+      "title_px": 92,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "نقاط نهاية متصلة",
+        "وخصوصية بين الأطراف",
+        "طبقة فوق بنية مشتركة",
+        "ومنها SD-WAN وشبكات متشابكة"
+      ],
+      "id": "network-security-systems-p05",
+      "reveal_at": "auto",
+      "duration": 24,
+      "narration": "الشبكة الخاصة الافتراضية تُبنى بتقنيات متنوّعة، لكنّها تشترك في إنشاء اتصالٍ بين نقاط نهاية وخصوصيةٍ بين الأطراف. وهي توهمٌ بأنّ الشبكة مخصّصة، والبنية في الواقع مشتركة، فتُبنى دائمًا طبقةً فوق بنيةٍ تحتيةٍ مشتركة، ومنها SD-WAN والشبكات المتشابكة."
+    },
+    {
+      "template": "section",
+      "kicker": "القسم 7.5",
+      "title": "مصادقة الويب ومفاتيح المرور",
+      "title_en": "Web Authentication and Passkeys",
+      "title_px": 92,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "كلمة السرّ تبقى نقطة الضعف",
+        "زوج مفاتيح لكلّ موقع",
+        "والربط بالموقع يحمي من التصيّد",
+        "WebAuthn تسمّيها بيانات اعتماد قابلة للاكتشاف"
+      ],
+      "id": "network-security-systems-p06",
+      "reveal_at": "auto",
+      "duration": 25,
+      "narration": "تبنّي المفتاح العام لمصادقة المستخدمين كان تحدّيًا، وما زال الغالب اسمَ مستخدمٍ وكلمةَ سرّ. ومفاتيح المرور تستبدل كلمة السرّ بمصادقةٍ قائمة على المفتاح العام: زوج مفاتيح لكلّ موقع، والمفتاح العام يُسلَّم للموقع. وتحلّ محلّ كلمات السرّ لا تكمّلها."
+    },
+    {
+      "template": "section",
+      "kicker": "القسم 7.6",
+      "title": "أمن الشبكات اللاسلكية",
+      "title_en": "Wireless Security",
+      "title_px": 92,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "الوسط مكشوف بلا حماية مادية",
+        "Wi-Fi و 802.11i و WPA3",
+        "ووحدة هوية المشترك في 5G",
+        "ومعرّف دولي ومفتاح سرّي في الوصلة"
+      ],
+      "id": "network-security-systems-p07",
+      "reveal_at": "auto",
+      "duration": 25,
+      "narration": "الوصلات اللاسلكية أشدّ عرضةً لأنّ الوسط بلا أمنٍ مادي. وWi-Fi يعالج ذلك في 802.11i، ويُستعمل WPA3 مرادفًا له. وفي 5G يتحكّم المشغّل في الأجهزة المصرّح لها عبر وحدة هوية المشترك، وفيها معرّف المشترك الدولي ومفتاح سرّي يحميان الوصلة."
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "الخلاصة",
+      "eyebrow_en": "In summary",
+      "title": "اللبنات نفسها والتركيب مختلف",
+      "title_en": "Same Blocks, Different Assembly",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 22,
+      "items": [
+        "اللبنات نفسها في كلّ طبقة",
+        "والتهديد يحدّد التركيب",
+        "ولا حلّ واحد يكفي وحده"
+      ],
+      "id": "network-security-systems-p08",
+      "reveal_at": "auto",
+      "duration": 16,
+      "narration": "الخلاصة: الأمثلة كلها تستعمل المجموعة نفسها من لبنات الأمن، وتختلف في تركيبها لأنّ التهديد يختلف. والقيمة في رؤية كيف تُجمَّع اللبنات، لا في خوارزمياتٍ جديدة."
+    },
+    {
+      "id": "network-security-systems-p09",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "أمن البنية التحتية",
+      "title_en": "Chapter 8. Infrastructure Security",
+      "title_px": 104,
+      "byline": "الفصل الثامن · أمن البنية التحتية",
+      "url": "/book/network-security/infra/index/",
+      "note": "Network Security: A Systems Approach — Peterson & Davie (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+      "narration": "بهذا نغلق هذا الدرس. وفي الصفحة التالية ننتقل إلى أمن البنية التحتية.",
+      "reveal_at": "auto",
+      "duration": 8
+    }
+  ],
+  "provenance": {
+    "page": "content/network-security/systems--index.md",
+    "narration_source": "Achird reading of the narration text in this spec; the words were written from the lesson page",
+    "durations_source": "plan, not a measurement: no film exists for this page, so each duration is the narration's word count at 1.545 words a second, the rate measured on this book's own film for chapter 2 (network-security principles, 28 cues, 317 words, 205.132 s), not a general constant"
+  },
+  "version": 1
+}

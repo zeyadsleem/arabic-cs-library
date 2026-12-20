@@ -32,6 +32,17 @@ from video.check_posters import key_for_page  # noqa: E402
 
 HALF = 0.5
 
+# The half rule catches a stub that describes a fraction of its film. It cannot catch
+# one that carries the film's whole length on a single card: kinney's full-stack-typescript
+# spec put 141.83s on its closing scene against a film of 141.832s, so the sum was exactly
+# right and the spec covered one card of ten. The census counted the page as covered and
+# this check reported zero. Shape is the measure that sees it, and each test below is a
+# separate named failure rather than a general "stub", because a stub caught by one route
+# is a stub the next one arrives around.
+CARD_MAX_SECONDS = 15.0   # this library's closing cards run 11 to 13
+SHARE_MAX = 0.25          # one silent scene carrying more than a quarter of the film
+SHAPE_MIN_FILM = 30.0     # below this a one-card film is a legitimate short film
+
 
 def film_seconds(text):
     """"3:11" or "1:02:03" to seconds; None when it is not a duration."""
@@ -67,7 +78,37 @@ def rows(specs_dir):
         have = [s.get("duration") for s in scenes]
         dated = sum(1 for d in have if isinstance(d, (int, float)))
         total = sum(float(d) for d in have if isinstance(d, (int, float)))
-        yield path, key, film, (total if dated else None), dated, len(scenes)
+        yield path, key, film, (total if dated else None), dated, len(scenes), spec
+
+
+def shape_problems(spec, film):
+    """[(rule, detail)] for a spec whose shape cannot describe the film it claims.
+
+    Three tests, each answering a different way a stub can be shaped like a spec:
+    no content scene at all, a closing card holding more than a card can hold, and a
+    single silent scene carrying a large share of the film. Each names its rule.
+    """
+    scenes = spec.get("scenes") or []
+    out = []
+    content = [sc for sc in scenes if (sc.get("template") or "") != "closing"]
+    if film >= SHAPE_MIN_FILM and not content:
+        out.append(("no-content-scene",
+                    "all %d scene(s) are closing cards against a %.0fs film, so no "
+                    "scene describes any of it" % (len(scenes), film)))
+    for sc in scenes:
+        dur = sc.get("duration")
+        if not isinstance(dur, (int, float)):
+            continue
+        if (sc.get("template") or "") == "closing" and dur > CARD_MAX_SECONDS:
+            out.append(("closing-card-too-long",
+                        "closing scene %s declares %.2fs, longer than a card can run "
+                        "(%.0fs): the film's length is parked on it"
+                        % (sc.get("id"), dur, CARD_MAX_SECONDS)))
+        if dur > film * SHARE_MAX and not (sc.get("narration") or "").strip():
+            out.append(("silent-scene-carries-film",
+                        "scene %s carries %.2fs of a %.2fs film (%.0f%%) with no "
+                        "narration" % (sc.get("id"), dur, film, 100.0 * dur / film)))
+    return out
 
 
 def main(argv=None):
@@ -77,7 +118,11 @@ def main(argv=None):
     args = ap.parse_args(argv)
 
     stubs, compared, undated = [], 0, []
-    for path, key, film, total, dated, scenes in rows(args.specs):
+    shaped = []
+    for path, key, film, total, dated, scenes, spec in rows(args.specs):
+        for rule, detail in shape_problems(spec, film):
+            shaped.append({"spec": os.path.relpath(path, REPO), "page": key,
+                           "rule": rule, "detail": detail, "film_s": film})
         rel = os.path.relpath(path, REPO)
         if total is None:
             undated.append({"spec": rel, "page": key, "film_s": film, "scenes": scenes})
@@ -88,8 +133,8 @@ def main(argv=None):
                           "film_s": film, "ratio": round(total / film, 3),
                           "dated": dated, "scenes": scenes})
     if args.json:
-        print(json.dumps({"compared": compared, "stubs": stubs, "undated": undated},
-                         ensure_ascii=False, indent=1))
+        print(json.dumps({"compared": compared, "stubs": stubs, "shaped": shaped,
+                          "undated": undated}, ensure_ascii=False, indent=1))
     for s in stubs:
         # A stub and a spec nobody has filled in yet read the same in a sum and are
         # different jobs: the first needs a film or a rewrite, the second needs its scenes
@@ -98,10 +143,14 @@ def main(argv=None):
               "%d scene(s)  %s"
               % (s["spec"], s["scenes_s"], s["film_s"], 100 * s["ratio"], s["dated"],
                  s["scenes"], s["page"]), flush=True)
-    print("spec-stub: %d spec(s) with a film compared, %d stub(s); a spec under half its "
-          "film's length is a stub, and this gate has no baseline" % (compared, len(stubs)),
+    for s in shaped:
+        print("SHAPE %-26s %s  %s" % (s["rule"], s["spec"], s["detail"]), flush=True)
+    print("spec-stub: %d spec(s) with a film compared, %d stub(s) by the half rule, %d "
+          "shaped failure(s) across %d spec(s); a spec under half its film's length is a "
+          "stub, and this gate has no baseline" % (compared, len(stubs), len(shaped),
+                                                   len({x["spec"] for x in shaped})),
           flush=True)
-    return 1 if stubs else 0
+    return 1 if (stubs or shaped) else 0
 
 
 if __name__ == "__main__":

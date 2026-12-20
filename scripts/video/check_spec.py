@@ -1088,6 +1088,11 @@ def main(argv=None):
     print(f"duration coverage: {len(fully)} of {len(loaded)} readable specs declare a duration "
           f"on every scene ({len(partial)} on some scenes only, {len(none)} on none); the "
           f"backlog is the {len(no_durations)} that are not fully timed")
+    # The old line raised on any tree with a duration lead, after the per-spec
+    # verdicts had already printed, so the tail read as a pass and the exit code was
+    # the only signal. declaring is both populations the lead can be judged against:
+    # the fully timed specs and the partially timed ones.
+    declaring = len(fully) + len(partial)
     if args.duration_baseline:
         try:
             ok, message = duration_baseline_status(len(no_durations))
@@ -1204,7 +1209,7 @@ def main(argv=None):
             if len(rows) > 3:
                 print(f"    ... and {len(rows) - 3} more of this reason")
     if duration_leads:
-        print(f"duration lead {len(duration_leads)} of {len(fully)} specs that declare "
+        print(f"duration lead {len(duration_leads)} of {declaring} specs that declare "
               f"durations. A stale set "
               f"changes no frame a reader sees; it means a rebuild from that spec would not "
               f"reproduce the file that shipped")

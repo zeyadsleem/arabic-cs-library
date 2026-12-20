@@ -509,6 +509,29 @@ def clip_peak(path):
     return float(match.group(1)) if match else None
 
 
+# Characters per second of Arabic speech, as the tree's own clips measure it.
+# A piper synthesis killed by a tool timeout leaves a wav that is valid, decodes
+# cleanly, is well over 1000 bytes, and is truncated: six clips came back at 4 to
+# 11 seconds for text that runs 20 to 26. Every other check passes such a file -
+# it is not empty, not silent, its header is fine - so the ratio of the text to
+# the seconds is the only measure that sees it. The band is deliberately wider
+# than the measured spread (263 staged clips ran 6.4 to 10.8 characters per second,
+# counting spaces as written, median 9.0) but not so wide that it misses the failure:
+# a 20 second line truncated to 11 lands near 18 a second and a 25 ceiling passed it.
+# The ceiling is 14, main's ruling on 20 Dec 2026, and it does not widen without a
+# measurement that says why.
+CPS_MIN, CPS_MAX = 5.0, 14.0
+
+
+def clip_cps(path, text):
+    """(characters, seconds, ratio) for one clip against the words it should speak."""
+    seconds = ffprobe_duration(path)
+    if not seconds or seconds <= 0:
+        return None
+    chars = len((text or "").strip())
+    return chars, seconds, chars / seconds
+
+
 def check_clips(spec, audio_dir):
     """A staged clip whose name does not match a scene id is silent, not an
     error: every scene plans as zero seconds and the section renders wrong with
@@ -516,6 +539,7 @@ def check_clips(spec, audio_dir):
     if not audio_dir:
         return
     scenes = spec["scenes"]
+    by_id = {s["id"]: s for s in scenes}
     ids = {s["id"] for s in scenes}
     staged = {os.path.splitext(f)[0] for f in os.listdir(audio_dir)
               if f.lower().endswith((".wav", ".mp3", ".m4a"))}
@@ -533,6 +557,19 @@ def check_clips(spec, audio_dir):
                 f"{stem}: clip {name} is silent (peak "
                 f"{'-inf' if peak is None else format(peak, '.1f') + ' dB'}): the "
                 f"narration for this scene is missing or empty")
+        scene = by_id.get(stem) or {}
+        text = (scene.get("narration") or "").strip()
+        if text:
+            cps = clip_cps(os.path.join(audio_dir, name), text)
+            if cps:
+                chars, seconds, ratio = cps
+                if not CPS_MIN <= ratio <= CPS_MAX:
+                    problems.append(
+                        f"{stem}: clip {name} is {chars} characters in {seconds:.1f}s "
+                        f"= {ratio:.1f} characters a second, outside the "
+                        f"{CPS_MIN:.0f}-{CPS_MAX:.0f} band for Arabic speech: a clip "
+                        f"this far from its own text is a truncated synthesis or the "
+                        f"wrong scene's clip, and it plays as a short scene")
     if unmatched:
         problems.append("clips that match no scene id: " + ", ".join(unmatched))
     if missing:

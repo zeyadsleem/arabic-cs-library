@@ -1,0 +1,181 @@
+{
+  "id": "network-security/infra--index",
+  "book": "network-security",
+  "title": "أمن البنية التحتية",
+  "title_en": "Infrastructure Security",
+  "head_left": "Network Security: A Systems Approach (أمن الشبكات: مقاربة الأنظمة)",
+  "head_right": "Chapter 8 (الفصل 8)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.6
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "الفصل الثامن",
+      "eyebrow_en": "Chapter 8",
+      "title": "أمن البنية التحتية",
+      "title_en": "Infrastructure Security",
+      "title_px": 104,
+      "byline": "من كتاب أمن الشبكات: مقاربة الأنظمة",
+      "lede": "الإنترنت نفسه بنيةٌ تحتية من موجّهاتٍ وخوادم أسماء، فمن يحميها ومن يثق بإعلاناتها.",
+      "stats": [
+        {
+          "value": "3",
+          "label": "مجالات: توجيه وأسماء وتوافر"
+        },
+        {
+          "value": "5",
+          "label": "سجلّات إنترنت إقليمية"
+        },
+        {
+          "value": "2",
+          "label": "تدبيران لمواجهة DDoS"
+        }
+      ],
+      "id": "network-security-infra-p01",
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "هذا هو الفصل الثامن من كتاب أمن الشبكات: مقاربة الأنظمة. حمينا الأنظمة الطرفية والاتصال بينها، لكنّ الإنترنت نفسه بنيةٌ تحتية من موجّهاتٍ وخوادم أسماء تحتاج الحماية أيضًا. والمجالات الثلاثة: التوجيه بين النطاقات، والأسماء، والتوافر."
+    },
+    {
+      "template": "section",
+      "kicker": "القسم 8.1",
+      "title": "BGP وأمن التوجيه",
+      "title_en": "BGP and Routing Security",
+      "title_px": 92,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "الموجّه يحتاج حماية كأيّ طرفية",
+        "والثقة بإعلان المسار هي التحدّي",
+        "ومعايير الاختيار تجارية"
+      ],
+      "id": "network-security-infra-p02",
+      "reveal_at": "auto",
+      "duration": 28,
+      "narration": "الموجّه حاسوبٌ مخصّص يحتاج الحماية كأيّ طرفية، لكنّ التحدّي الرئيسي في التوجيه أعمق: كيف تثق بإعلان مسارٍ ورد عبر BGP؟ فالمتحدّث يعلن مساراتٍ إلى بادئات، ويختار من إعلانات نظيره بمعايير تجارية. وثقة النظير لها أوجه: حماية الجلسة، وصحّة ما يُعلَن، ومن يملك البادئة."
+    },
+    {
+      "template": "section",
+      "kicker": "القسم 8.1.3",
+      "title": "التحقّق من أصل المسار",
+      "title_en": "Route Origin Validation",
+      "title_px": 92,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "تفويض أصل المسار شهادة",
+        "ومراسي الثقة في السجلّات الإقليمية",
+        "BGPsec يفحص المسار كاملًا"
+      ],
+      "id": "network-security-infra-p03",
+      "reveal_at": "auto",
+      "duration": 24,
+      "narration": "RPKI يجيب عن ملكية البادئة: تفويض أصل المسار شهادةٌ تُثبت أنّ نظامًا مستقلًّا مخوَّل بإعلان بادئاتٍ معيّنة، وتُوقَّع على كيانٍ موثوق، وسجلّات الإنترنت الإقليمية الخمسة مراسي الثقة. وROV يفحص الأصل، وBGPsec يفحص المسار كاملًا، وASPA يفوّض المزوّد."
+    },
+    {
+      "template": "section",
+      "kicker": "القسم 8.2",
+      "title": "أمن DNS والتسمية",
+      "title_en": "DNS and Naming Security",
+      "title_px": 92,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "استعلامات UDP بلا مصادقة",
+        "وتسميم الذاكرة المؤقّتة",
+        "وردٌّ مزيّف على استعلام متوقّع"
+      ],
+      "id": "network-security-infra-p04",
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "DNS مثل BGP: قديم، ووُلد في عصرٍ لم تكن الهجمات هاجسًا. فاستعلاماته مخططات UDP بلا تشفيرٍ ولا مصادقة، والمستلِم لا يعرف من أرسل الاستجابة. وتسميم الذاكرة المؤقّتة يستغلّ ذلك بردٍّ مزيّف على استعلامٍ متوقّع."
+    },
+    {
+      "template": "section",
+      "kicker": "القسم 8.2.2",
+      "title": "DNSSEC و DNS المُعمّى",
+      "title_en": "DNSSEC and Encrypted DNS",
+      "title_px": 92,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "سلاسل مفاتيح من الجذر",
+        "وقناة TLS للاستعلام",
+        "لكن لا ضمان على صحّة المعلومات"
+      ],
+      "id": "network-security-infra-p05",
+      "reveal_at": "auto",
+      "duration": 24,
+      "narration": "DNSSEC يصادق الاستجابات بسلاسل مفاتيح تتبع هرم النطاقات من الجذر. وDoH وDoT يذهبان إلى أبعد: يُرسَل الاستعلام داخل قناة TLS أو HTTPS، فلا يُقرأ ولا يُعدَّل. لكنّهما لا يضمنان صحّة المعلومات نفسها، بل هوية المحلّل وسلامة القناة."
+    },
+    {
+      "template": "section",
+      "kicker": "القسم 8.3",
+      "title": "التخفيف من حجب الخدمة",
+      "title_en": "DoS Mitigation",
+      "title_px": 92,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "التوافر هدفٌ لا السرّية",
+        "امتصاص الحركة بموارد أكبر",
+        "وترشيحها قريبًا من المصدر"
+      ],
+      "id": "network-security-infra-p06",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "هجمات حجب الخدمة تستهدف التوافر لا السرّية. وحركة DDoS تبدو مشروعة لأنّها كثيرةٌ فحسب، فلا علاج شامل بل تخفيف: امتصاص الحركة بموارد أكبر عبر شبكات توزيع المحتوى، وترشيحها قريبًا من المصدر."
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "الخلاصة",
+      "eyebrow_en": "In summary",
+      "title": "الثقة في الموارد لا في الهوية",
+      "title_en": "Trust in Resources",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 22,
+      "items": [
+        "التوقيع لا يكفي بلا ملكية",
+        "والتوافر متطلّب دائم",
+        "ولا حلّ شامل لهجمات الحجب"
+      ],
+      "id": "network-security-infra-p07",
+      "reveal_at": "auto",
+      "duration": 21,
+      "narration": "الخلاصة: البنية التحتية تُحمى بلبناتٍ عرفناها، لكنّ الثقة هنا في الموارد لا في الهوية. والتوقيع وحده لا يكفي إذا لم يعرف أحدٌ من يملك البادئة. والتوافر متطلّب دائم لا يُحلّ مرّةً واحدة."
+    },
+    {
+      "id": "network-security-infra-p08",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "جدران الحماية",
+      "title_en": "Chapter 9. Firewalls",
+      "title_px": 104,
+      "byline": "الفصل التاسع · جدران الحماية",
+      "url": "/book/network-security/firewall/index/",
+      "note": "Network Security: A Systems Approach — Peterson & Davie (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+      "narration": "بهذا نغلق هذا الدرس. وفي الصفحة التالية ننتقل إلى جدران الحماية.",
+      "reveal_at": "auto",
+      "duration": 7
+    }
+  ],
+  "provenance": {
+    "page": "content/network-security/infra--index.md",
+    "narration_source": "Achird reading of the narration text in this spec; the words were written from the lesson page",
+    "durations_source": "plan, not a measurement: no film exists for this page, so each duration is the narration's word count at 1.545 words a second, the rate measured on this book's own film for chapter 2 (network-security principles, 28 cues, 317 words, 205.132 s), not a general constant"
+  },
+  "version": 1
+}
