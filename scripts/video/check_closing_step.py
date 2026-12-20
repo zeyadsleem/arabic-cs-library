@@ -74,7 +74,17 @@ def main():
     args = ap.parse_args()
 
     orders = {}
+    filmed = {}
     findings = []
+    for path in sorted(glob.glob(os.path.join(SPECS, "*", "*.json"))):
+        try:
+            spec = json.load(open(path, encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        book = os.path.basename(os.path.dirname(path))
+        here = spec_page(spec)
+        if here:
+            filmed.setdefault(book, set()).add(here)
     for path in sorted(glob.glob(os.path.join(SPECS, "*", "*.json"))):
         try:
             spec = json.load(open(path, encoding="utf-8"))
@@ -107,7 +117,16 @@ def main():
                 at = order.index(here)
             except ValueError:
                 continue
-            if to == at + 1:
+            # The next page a reader can go to is the next page that has a film. A
+            # structure page with no spec is not a destination: installing-cursor sits
+            # between plan-implement-verify and interacting-with-cursor in kinney and
+            # carries no film, so a card that skips it steps forward by one film unit.
+            nxt = None
+            for pos in range(at + 1, len(order)):
+                if order[pos] in filmed.get(book, set()):
+                    nxt = pos
+                    break
+            if nxt is None or nxt == to:
                 continue
             if dest[1] != here[0]:
                 findings.append((book, spec.get("id"), scene.get("id"), "cross-chapter",
