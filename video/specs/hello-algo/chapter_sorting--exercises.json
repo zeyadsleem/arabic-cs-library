@@ -1,0 +1,106 @@
+{
+ "id": "hello-algo/chapter_sorting--exercises",
+ "book": "hello-algo",
+ "title": "Exercises (تمارين)",
+ "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+ "head_right": "Sorting (الترتيب)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/hello-algo/chapter_sorting--exercises.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "hello-algo-sorting--exercises-p01",
+   "kicker": "مراجعة المفاهيم",
+   "kicker_en": "Concept review",
+   "title": "الجولات الأولى",
+   "title_en": "The first rounds",
+   "items": [
+    "حاكِ جولتين من الاختيار والفقاعات",
+    "وهل يتغيّر ترتيب العناصر المتساوية",
+    "وقارن الترتيب العدّي بالجذري"
+   ],
+   "narration": "المراجعة تطلب محاكاة الجولتين الأوليين من ترتيب الاختيار وترتيب الفقاعات على مصفوفة واحدة، وكتابة المصفوفة بعد كل جولة. ثم تسأل عن العناصر المتساوية وهل يبقى ترتيبها النسبي بعد الترتيب، وتنتهي بمقارنة الترتيب العدّي بالترتيب الجذري على أرقام هوية من ثماني خانات.",
+   "duration": 28.28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-sorting--exercises-p02",
+   "kicker": "الإجابات",
+   "kicker_en": "The answers",
+   "title": "الاختيار لا يستقر",
+   "title_en": "Selection is not stable",
+   "items": [
+    "الاختيار يبدّل العنصر الأول فينقلب الترتيب",
+    "والفقاعات يحفظ ترتيب المتساويين",
+    "والجذري ثماني جولات والعدّي مدخل لكل قيمة"
+   ],
+   "narration": "ترتيب الاختيار يبحث عن الأصغر في الجولة الأولى ويبدّله بالعنصر الأول، فإن كان العنصر الأول أحد عنصرين متساويين انقلب ترتيبهما النسبي، فهو غير مستقر. وترتيب الفقاعات يقارن الجيران ويبدّل عند الحاجة، فيحفظ ترتيب المتساويين. والترتيب الجذري يحتاج جولة لكل خانة فيسير ثماني جولات، بينما يحتاج العدّي مدخلًا لكل قيمة ممكنة.",
+   "duration": 34.48,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-sorting--exercises-p03",
+   "kicker": "التمارين البرمجية",
+   "kicker_en": "Programming exercises",
+   "title": "الدمج والعدّ",
+   "title_en": "Merge and count",
+   "items": [
+    "رتّب مصفوفة بترتيب الدمج",
+    "ورتّب أعدادًا صحيحة بالترتيب العدّي",
+    "بلا دالة ترتيب جاهزة"
+   ],
+   "narration": "التمرينان يطلبان كتابة خوارزميتي ترتيب بنفسك: ترتيب الدمج على مصفوفة أعداد صحيحة، والترتيب العدّي على مصفوفة قيمها بين صفر وحد أعلى. والشرط في كليهما ألا تُستدعى دالة الترتيب المدمجة في اللغة، لأن المقصود أن تُكتب الخطوات لا أن تُستعمل.",
+   "duration": 26.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-sorting--exercises-p04",
+   "kicker": "الطريق",
+   "kicker_en": "The way in",
+   "title": "نصفان وعدّ",
+   "title_en": "Halves and counts",
+   "items": [
+    "المجال الذي طوله واحد مرتب أصلًا",
+    "اقسم ثم ادمج بمؤشرين",
+    "والعدّي يستخدم القيمة فهرسًا"
+   ],
+   "narration": "في ترتيب الدمج يكون المجال الذي لا يتجاوز طوله واحدًا مرتبًا بالفعل، فهذه حالة التوقف. ثم يُقسَم المجال من منتصفه ويُرتَّب النصفان تعاوديًا، ويُدمجان بمؤشرين ثم يُكتب الناتج في المصفوفة الأصلية. وفي الترتيب العدّي تُستعمل قيمة العنصر فهرسًا في مصفوفة عدّ، ثم تُقرأ العدادات تصاعديًا.",
+   "duration": 31.03,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hello-algo-sorting--exercises-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التقسيم والتغلب",
+   "title_en": "Divide and Conquer",
+   "title_px": 88,
+   "byline": "الفصل الثاني عشر · التقسيم والتغلب",
+   "url": "/book/hello-algo/chapter_divide_and_conquer/index/",
+   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
+   "narration": "في الفصل التالي التقسيم والتغلب: استراتيجية تُبنى عليها خوارزميات كثيرة.",
+   "reveal_at": "auto",
+   "duration": 6.9
+  }
+ ]
+}

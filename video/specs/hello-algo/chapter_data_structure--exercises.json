@@ -1,0 +1,106 @@
+{
+ "id": "hello-algo/chapter_data_structure--exercises",
+ "book": "hello-algo",
+ "title": "Exercises (تمارين)",
+ "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+ "head_right": "Data Structures (بنى البيانات)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/hello-algo/chapter_data_structure--exercises.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "hello-algo-data-structure--exercises-p01",
+   "kicker": "مراجعة المفاهيم",
+   "kicker_en": "Concept review",
+   "title": "العلاقات والبنى",
+   "title_en": "Relations and structures",
+   "items": [
+    "طلاب في صف، ثم عائلة، ثم شبكة صداقة",
+    "ترتيب منطقي في خلايا متجاورة أو موزّعة",
+    "سجل واجبات من قيم منطقية"
+   ],
+   "narration": "تسأل المراجعة عن البنية المناسبة لثلاثة مواقف: طلاب واقفون في صف واحد، وعائلة لكل فرد فيها أب واحد، وشبكة صداقة يصل فيها كل شخص بغيره. ثم تُقارن خطّتان لتخزين الترتيب المنطقي نفسه في الذاكرة، إحداهما في خلايا متجاورة والأخرى في مواقع موزّعة، وينتهي السؤال بسجل واجبات من قيم نعم ولا.",
+   "duration": 34.48,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-data-structure--exercises-p02",
+   "kicker": "الإجابات",
+   "kicker_en": "The answers",
+   "title": "خطّي وشجري وشبكي",
+   "title_en": "Linear, tree and network",
+   "items": [
+    "الصف خطّي فكل طالب بين جارين",
+    "العائلة شجرية فكل ابن لأب واحد",
+    "والمتجاور مصفوفة والموزّع قائمة"
+   ],
+   "narration": "الصف بنية خطّية لأن كل طالب له جار أمامه وجار خلفه إلا الطرفين، والعائلة بنية شجرية لأن كل ابن يتبع أبًا واحدًا والأب قد يتبع أكثر من ابن. والتخطيط المتجاور في الذاكرة يشبه المصفوفة، والتخطيط الموزّع يشبه القائمة المترابطة، وقيم الواجبات المنطقية تكفي لها مصفوفة من نوع منطقي.",
+   "duration": 33.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-data-structure--exercises-p03",
+   "kicker": "التمارين البرمجية",
+   "kicker_en": "Programming exercises",
+   "title": "عدّ الآحاد",
+   "title_en": "Counting the ones",
+   "items": [
+    "عُدّ آحاد التمثيل الثنائي لعدد صحيح",
+    "بالعمليات على البتات وحدها",
+    "بلا سلسلة نصية ولا دالة جاهزة"
+   ],
+   "narration": "التمرين يطلب عدّ الآحاد في التمثيل الثنائي لعدد صحيح غير سالب باستخدام العمليات على البتات فقط، دون تحويل العدد إلى سلسلة نصية ودون دالة جاهزة. وهذا يفرض التفكير في البتات كما هي في الذاكرة، لا كما تُكتب على الشاشة، وهو أول تمرين يلامس التمثيل نفسه بعد مراجعة العلاقات.",
+   "duration": 33.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-data-structure--exercises-p04",
+   "kicker": "الطريق",
+   "kicker_en": "The way in",
+   "title": "بت واحد في كل دورة",
+   "title_en": "One bit per round",
+   "items": [
+    "واحد & يقرأ البت الأقصى يمينًا",
+    "والإزاحة يمينًا تتخلص منه",
+    "والحلقة تنتهي حين يصير العدد صفرًا"
+   ],
+   "narration": "الطريق إلى الحل يبدأ بقراءة البت الأقصى يمينًا بعملية وواحد، فإن كان واحدًا زاد العدّاد، ثم تُزاح القيمة إلى اليمين خطوة فتسقط تلك البتة وتظهر التي تليها. وتنتهي الحلقة حين تصير القيمة صفرًا، وعدد الدورات يساوي عدد البتات في أسوأ حال، وهو عرض العدد لا قيمته.",
+   "duration": 31.72,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hello-algo-data-structure--exercises-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المصفوفات والقوائم المترابطة",
+   "title_en": "Arrays and Linked Lists",
+   "title_px": 88,
+   "byline": "الفصل الرابع · المصفوفات والقوائم المترابطة",
+   "url": "/book/hello-algo/chapter_array_and_linkedlist/index/",
+   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
+   "narration": "في الفصل التالي المصفوفات والقوائم المترابطة: البنيتان الأكثر استعمالًا.",
+   "reveal_at": "auto",
+   "duration": 6.21
+  }
+ ]
+}

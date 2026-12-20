@@ -1,0 +1,92 @@
+{
+ "id": "effective-go/control-structures--index",
+ "book": "effective-go",
+ "chapter": null,
+ "head_left": "Effective Go (الكتابة الفعّالة بـ Go)",
+ "head_right": "Chapter by chapter · Control structures (فصلاً فصلاً · بنى التحكم)",
+ "poster": {
+  "scene": 0,
+  "at": 3.5
+ },
+ "scenes": [
+  {
+   "id": "effective-go-control-structures-p01",
+   "template": "title",
+   "eyebrow": "الفصل",
+   "eyebrow_en": "Chapter",
+   "title": "بنى التحكم",
+   "title_en": "Control structures",
+   "title_px": 118,
+   "duration": 8.57,
+   "narration": "بنى التحكم في Go قريبة من بنى C في الشكل، ومختلفة عنها في التفاصيل المهمة."
+  },
+  {
+   "id": "effective-go-control-structures-p02",
+   "template": "section",
+   "kicker": "الحلقة",
+   "kicker_en": "The loop",
+   "title": "for وحدها تكفي",
+   "title_en": "One loop, three shapes",
+   "items": [
+    "لا while ولا do في Go",
+    "for مع شرط تُكتب حلقة while",
+    "for بلا شرط حلقة لا تنتهي"
+   ],
+   "duration": 11.8,
+   "narration": "لا توجد while ولا do، وإنما for وحدها: بشرطٍ تصير while، وبلا شرطٍ تصير حلقة لا تنتهي."
+  },
+  {
+   "id": "effective-go-control-structures-p03",
+   "template": "section",
+   "kicker": "الشرط",
+   "kicker_en": "The condition",
+   "title": "if مع تهيئة",
+   "title_en": "if with an initialiser",
+   "items": [
+    "جملة تهيئة قبل الشرط",
+    "المتغيّر في نطاق جملة if كلها"
+   ],
+   "code": "if v, ok := cache[key]; ok {\n    return v\n}\nreturn fetch(key)",
+   "code_caption": "مثال أصلي مكتوب لهذا الدرس",
+   "duration": 25.08,
+   "narration": "تقبل if جملة تهيئة قبل الشرط، والمتغيّر الذي تُعلنه يبقى في النطاق طوال جملة if: في الشرط، وفي الجسم، وفي أي فرع else. في المثال: إن وُجد المفتاح في الخريطة رجعنا بالقيمة، وإلا ذهبنا إلى fetch. وبعد انتهاء الجملة ينتهي نطاق المتغيّر."
+  },
+  {
+   "id": "effective-go-control-structures-p04",
+   "template": "section",
+   "kicker": "الاختيار",
+   "kicker_en": "The choice",
+   "title": "switch أنظف",
+   "title_en": "A cleaner switch",
+   "items": [
+    "كل حالة مستقلة بلا انزلاق",
+    "لا حاجة إلى break في النهاية",
+    "الحالات تُقرأ من أعلى إلى أسفل"
+   ],
+   "duration": 11.32,
+   "narration": "switch في Go أكثر مرونة: كل حالة مستقلة، ولا تحتاج إلى break في نهايتها، فتُقرأ الحالات من أعلى إلى أسفل."
+  },
+  {
+   "id": "effective-go-control-structures-p05",
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الدوال",
+   "title_en": "Functions",
+   "title_px": 104,
+   "byline": "الصفحة التالية · الدوال",
+   "url": "/book/effective-go/functions/index/",
+   "note": "Go الفعّالة — The Go Authors (CC BY 4.0) · الترجمة العربية · creativecommons.org/licenses/by/4.0",
+   "duration": 5.9,
+   "narration": "وفي الصفحة التالية ننتقل إلى الدوال في Go."
+  }
+ ],
+ "provenance": {
+  "page": "content/effective-go/control-structures--index.md",
+  "reconstructed_from": "https://archive.org/download/arabic-cs-library-videos/effective-go--control-structures--index.mp4",
+  "film_sha256": "a4940abec8fc9d438827791882ae6a2d50f47c7cfff689b82ff98c6f5ceb4d48",
+  "narration_source": "Transcribed from the delivered caption track static/media/effective-go/control-structures.ar.vtt",
+  "reconstruction": "Reconstructed on 2026-12-20 from the served film, which was published with no spec in the tree. Scene boundaries measured from the clip's own card changes at 8.57 / 20.37 / 45.45 / 56.77 s; every card string read off a frame of the scene it belongs to; narration taken cue by cue from the delivered caption track. It records what shipped, not what was intended, and cannot overrule the film it came from."
+ },
+ "version": 1
+}

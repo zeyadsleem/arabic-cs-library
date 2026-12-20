@@ -160,23 +160,25 @@
    "template": "closing",
    "eyebrow": "التالي",
    "eyebrow_en": "Next",
-   "title": "من البنية إلى الدالة",
-   "title_en": "From structure to functions",
+   "title": "الدوال",
+   "title_en": "Functions",
    "title_px": 88,
-   "byline": "Effective Go · The Go Authors",
-   "url": "https://go.dev/doc/effective_go",
+   "byline": "الصفحة التالية · الدوال",
+   "url": "/book/effective-go/functions/index/",
    "note": "Go الفعّالة — The Go Authors (CC BY 4.0) · الترجمة العربية · creativecommons.org/licenses/by/4.0",
    "id": "effective-go-control-structures-p08",
    "reveal_at": "auto",
    "item_px": 34,
    "item_pad": 18,
    "narration": "فإن أردت أن ترى كيف تُعيد الدالة أكثر من قيمة، فالقسم التالي عن الدوال.",
-   "duration": 9.66
+   "duration": 9.66,
+   "keep_headline": true
   }
  ],
  "provenance": {
   "page": "content/effective-go/control-structures--index.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent",
+  "closing_card_corrected": "Closing card corrected on 20 Dec 2026 from the film itself: the film prints the destination card - title, English title, byline and url all name the next page - and this spec carried the page-sourced \"from X to Y\" card with the source url instead. Three fields replaced and keep_headline set, because the film prints the headline and the byline as two blocks. The card still differs from the film in size and position by the pixel gate's measure, which is the closing template against these older films, not this card."
  },
  "version": 1
 }
