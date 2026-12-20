@@ -2,6 +2,7 @@
 """Shared look: design tokens, running head, page shell."""
 
 import os
+import re
 
 # scripts/video/theme.py -> the repository root, two levels up.
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -63,6 +64,17 @@ h1{font-family:"IBM Plex Sans Arabic";font-weight:600;line-height:1.28}
 # below that floor does the text itself have to shorten. Every film in the
 # series carries the same shape, so a chapter whose English name is long reads
 # like its neighbours rather than taking a different head.
+# The stage and the card zone are declared once, in the CSS below, and everything
+# that needs a number from them reads it here. A gate that carried its own copy of
+# 104 let the layout and the gate disagree while both looked right.
+_STAGE = re.search(r"html,body\{width:(\d+)px;height:(\d+)px", CSS)
+STAGE_W, STAGE_H = int(_STAGE.group(1)), int(_STAGE.group(2))
+_ZONE = re.search(r"\.zone\{[^}]*?top:(\d+)px[^}]*?height:(\d+)px", CSS, re.S)
+CARD_ZONE_TOP, CARD_ZONE_HEIGHT = int(_ZONE.group(1)), int(_ZONE.group(2))
+# Nothing a card paints belongs below this row: the zone's own bottom edge.
+CARD_ZONE_BOTTOM = CARD_ZONE_TOP + CARD_ZONE_HEIGHT
+
+
 HEAD_TMPL = """<div class="head"><div class="l">{left}</div><div>{right}</div></div>
 <div class="hrule"></div>"""
 

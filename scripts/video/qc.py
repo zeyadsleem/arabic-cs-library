@@ -16,6 +16,10 @@ import os
 import re
 import subprocess
 import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+
+import theme                     # noqa: E402
 from collections import Counter
 
 FPS_TOLERANCE = 0.05
@@ -2489,9 +2493,14 @@ def gate_render(probes):
 # off the bottom edge while every element box measured inside the frame: the
 # padding lives on the wrapper, so the box the probe watched was 22px inside the
 # one that paints. Nothing that measures boxes can see that.
-STAGE = (1920, 1080)
-PAINT_FLOOR = 24        # painted content this close to the edge is a clipped card
-PAINT_TIGHT = 64        # under this the card is tight, not wrong: reported only
+# Both numbers are the theme's, not this file's: the stage is its canvas and the
+# tight band is the gap between its card zone and the frame edge. This gate used
+# to carry 24 and 64 while the theme declared a zone ending 104px above the edge,
+# so a card that ended at 90px was inside the theme's margin and outside the
+# gate's note band, and produced nothing at all.
+STAGE = (theme.STAGE_W, theme.STAGE_H)
+PAINT_FLOOR = 24        # painted content this close to the frame edge is a clipped card
+PAINT_TIGHT = STAGE[1] - theme.CARD_ZONE_BOTTOM   # the theme's own card zone
 PAPER_TOLERANCE = 8     # grey levels of noise allowed around the card's paper
 
 
@@ -2525,8 +2534,10 @@ def gate_painted(cards):
     """cards: [(name, png)] -> (problems, notes).
 
     A card whose painted content reaches the frame edge is clipped and fails;
-    one that comes close is reported, because the theme's card zone ends 104px
-    above the edge and a card that ignores it is worth a look, not a refusal.
+    one that comes close is reported, because the theme's card zone ends
+    PAINT_TIGHT px above the edge and a card that ignores it is worth a look, not
+    a refusal. Both numbers come from the theme: the floor is the frame edge, the
+    band is where the theme says its card zone stops.
     """
     problems, notes = [], []
     for name, png in cards:
@@ -2543,7 +2554,7 @@ def gate_painted(cards):
                 f"shrink the type, or split the card.")
         elif clearance < PAINT_TIGHT:
             notes.append(f"{name}: painted content ends {clearance}px from the "
-                         f"bottom edge; the card zone keeps 104px")
+                         f"bottom edge; the card zone keeps {PAINT_TIGHT}px")
     return problems, notes
 
 

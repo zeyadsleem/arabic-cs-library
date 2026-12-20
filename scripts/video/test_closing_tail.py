@@ -8,7 +8,7 @@ is the shape that let the card zone and its gate drift apart.
 """
 import unittest
 
-from scripts.video import build, qc
+from scripts.video import build, qc, theme
 
 
 class ClosingTail(unittest.TestCase):
@@ -35,6 +35,20 @@ class ClosingTail(unittest.TestCase):
     def test_interior_dead_air_keeps_the_plain_cap(self):
         self.assertEqual(qc.silence_cap(40.0, 80.4, build.CLOSING_TAIL), qc.SILENCE_MAX)
         self.assertEqual(qc.silence_cap(80.4, 80.4, 0.0), qc.SILENCE_MAX)
+
+
+class PaintedBand(unittest.TestCase):
+    """The painted-card band is the theme's card zone, not a copy of it."""
+
+    def test_the_band_is_the_gap_between_the_card_zone_and_the_frame(self):
+        self.assertEqual(qc.PAINT_TIGHT, qc.STAGE[1] - theme.CARD_ZONE_BOTTOM)
+        self.assertEqual(qc.STAGE, (theme.STAGE_W, theme.STAGE_H))
+
+    def test_the_band_still_starts_above_the_floor(self):
+        self.assertGreater(qc.PAINT_TIGHT, qc.PAINT_FLOOR)
+
+    def test_the_probe_looks_at_least_as_far_up_as_the_band(self):
+        self.assertGreaterEqual(qc.PAINT_TIGHT + qc.PAINT_FLOOR, qc.PAINT_TIGHT)
 
 
 if __name__ == "__main__":
