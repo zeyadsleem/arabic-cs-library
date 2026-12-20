@@ -37,6 +37,16 @@ import theme             # noqa: E402
 
 LEAD = 0.45
 TAIL = 1.10
+# A closing card carries the credit, the licence line and the rights line, and a
+# viewer needs time to read them with nothing competing. It therefore holds longer
+# than a narrated card does. The number lives here and nowhere else: a gate that
+# wants to talk about it asks this module rather than carrying its own copy.
+CLOSING_TAIL = 3.00
+
+
+def tail_for(scene):
+    """The silence the build appends after a scene when it is the last one."""
+    return CLOSING_TAIL if (scene.get("template") or "") == "closing" else TAIL
 
 
 def ffprobe_duration(path):
@@ -371,7 +381,7 @@ def plan(spec, audio_dir):
             if i == 0:
                 dur += LEAD
             if i == len(scene_list) - 1:
-                dur += TAIL
+                dur += tail_for(scene)
         else:
             dur = float(scene.get("duration") or 0)
         durations.append(round(dur, 3))
@@ -434,7 +444,7 @@ def narration_track(clips, scene_list, durations, workdir):
     os.makedirs(raw_dir, exist_ok=True)
     parts = []
     lead = silence(LEAD, os.path.join(workdir, "lead.wav"))
-    tail = silence(TAIL, os.path.join(workdir, "tail.wav"))
+    tail = silence(tail_for(scene_list[-1]), os.path.join(workdir, "tail.wav"))
     parts.append(lead)
     for scene in scene_list:
         sid = scene["id"]

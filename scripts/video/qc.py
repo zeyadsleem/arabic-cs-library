@@ -2570,8 +2570,20 @@ CODE_DWELL = 15.0
 # into the clip itself, which is why the floor below is fixed and not a function
 # of the clip: a cap that moved with the clip could never be reached by padding
 # it, since padding raises both sides of the comparison by the same amount.
-LEAD = 0.45
-TAIL = 1.10
+def builder_pads(scene):
+    """The lead and tail the build gives this scene, asked of the builder itself.
+
+    These were copied into this file once, and a copy is what lets a gate's number
+    drift from the number it is judging. The import is local because the builder
+    imports this module.
+    """
+    try:
+        import build                      # PYTHONPATH=scripts/video, as the tests run it
+    except ImportError:                   # imported as a package
+        from scripts.video import build
+    lead = build.LEAD
+    tail = build.tail_for(scene) if scene is not None else build.TAIL
+    return lead, tail
 
 
 def gate_code_dwell(spec, durations, clip_durations=None, notes=None):
@@ -2612,10 +2624,11 @@ def gate_code_dwell(spec, durations, clip_durations=None, notes=None):
             more = (f" Pad up to {SILENCE_MAX:.0f}s of silence into the clip's tail, which "
                     f"is the dead-air gate's limit, to reach {CODE_DWELL:.0f}s; the "
                     "narration itself is not slowed down or cut.")
+        lead, tail = builder_pads(scene)
         problems.append(
             f"{sid}: a code card is on screen for {dur:.2f}s, under the "
             f"{CODE_DWELL:.0f}s floor. A card's length is its narration clip plus "
-            f"{LEAD:.2f}s of lead on the first scene or {TAIL:.2f}s of tail on the last."
+            f"{lead:.2f}s of lead on the first scene or {tail:.2f}s of tail on the last."
             + more)
     return problems
 
