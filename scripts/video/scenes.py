@@ -316,13 +316,50 @@ def takeaway(scene: dict) -> str:
 </div>"""
 
 
+class SceneFault(ValueError):
+    """A spec that cannot be drawn, said plainly so a caller can report it and keep going."""
+
+
+def stat_faults(scene):
+    """(index, item) for every stats entry that is not a {value, label} pair.
+
+    The shape is a pair, and a bare string here is a data fault in the spec rather than
+    something the renderer should paper over: it would print a number with no label and
+    nobody would learn that the spec was wrong until a film was cut from it.
+    """
+    stats = scene.get("stats") or []
+    if isinstance(stats, dict):
+        stats = [stats]        # one stat written without its list is still a pair
+    out = []
+    for i, item in enumerate(stats):
+        if not isinstance(item, dict) or "value" not in item or "label" not in item:
+            out.append((i, item))
+    return out
+
+
+def _stat_value(item):
+    """A stat's number. A bare string is a broken spec, and stat_faults names it.
+
+    Drawing it anyway keeps a film and the poster probe moving; the fault is reported by
+    whoever can name the page and the spec file, not swallowed here.
+    """
+    return item if not isinstance(item, dict) else item.get("value", "")
+
+
+def _stat_label(item):
+    return "" if not isinstance(item, dict) else item.get("label", "")
+
+
 def title(scene: dict) -> str:
     """Opening card: the book or course, then a column of real numbers."""
+    rows = scene.get("stats") or []
+    if isinstance(rows, dict):
+        rows = [rows]          # one stat written without its list is still a pair
     stats = "".join(
         f'<div class="stat" style="padding:16px 0;border-top:1px solid #d8cbb4">'
-        f'<div class="v" style="font-size:{52 if len(str(s["value"])) < 5 else 38}px">{esc(str(s["value"]))}</div>'
-        f'<div class="k">{esc(s["label"])}</div></div>'
-        for s in scene.get("stats", [])
+        f'<div class="v" style="font-size:{52 if len(str(_stat_value(s))) < 5 else 38}px">{esc(str(_stat_value(s)))}</div>'
+        f'<div class="k">{esc(_stat_label(s))}</div></div>'
+        for s in rows
     )
     return f"""
 <div class="zone" style="flex-direction:row;align-items:center">
@@ -400,7 +437,7 @@ def closing(scene: dict) -> str:
   <div style="height:1px;background:#b9a98d;margin:52px 0 28px;width:1450px"></div>
   <div dir="auto" style="font-size:{_byline_px(title_px) if carries else 34}px;font-weight:500;line-height:1.25">{esc(scene.get("byline", ""))}</div>
   <div class="mono" style="font-size:26px;color:#14524a;margin-top:{26 if carries else 12}px;text-align:right">{esc(scene.get("url", ""))}</div>
-  <div dir="auto" style="font-size:{scene.get("note_px", 20)}px;color:#5f646d;margin-top:34px;text-align:right">{esc_isolated(scene.get("note", ""))}</div>
+  <div dir="auto" style="font-size:{scene.get("note_px", 20)}px;color:#5f646d;margin-top:34px;text-align:right;width:1500px;margin-inline-start:auto;line-height:1.5">{esc_isolated(scene.get("note", ""))}</div>
 </div>"""
 
 

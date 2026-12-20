@@ -1,0 +1,165 @@
+{
+  "id": "better-auth/concepts/typescript",
+  "book": "better-auth",
+  "title": "TypeScript",
+  "head_left": "Better Auth — مصادقة شاملة لـ TypeScript",
+  "head_right": "Concepts (فصلاً فصلاً · المفاهيم)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 8.0
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "المفاهيم",
+      "eyebrow_en": "Concepts",
+      "title": "TypeScript",
+      "title_en": "TypeScript",
+      "title_px": 96,
+      "byline": "Better Auth · Bereket Engida",
+      "lede": "وضع صارم، واستنتاج للأنواع، وحقول إضافية تُوصف مرة.",
+      "stats": [
+        {
+          "value": "3",
+          "label": "خطوات"
+        },
+        {
+          "value": "1",
+          "label": "استنتاج"
+        }
+      ],
+      "id": "better-auth-concepts-typescript-p01",
+      "reveal_at": "auto",
+      "item_px": 34,
+      "item_pad": 18,
+      "narration": "المكتبة مكتوبة بـ TypeScript، وأكثر فائدتها تظهر حين يُفعَّل الوضع الصارم. والصفحة تعرض ذلك، ثم كيف تُستنتج الأنواع من النسخة نفسها، وكيف تُوصف الحقول الإضافية مرة فتظهر في الخادم والعميل.",
+      "duration": 20.69
+    },
+    {
+      "template": "section",
+      "kicker": "الصارم",
+      "kicker_en": "Strict",
+      "title": "فعّل الوضع",
+      "title_en": "Turn it on",
+      "title_px": 96,
+      "items": [
+        "خيار واحد في التكوين",
+        "يكشف القيم الفارغة",
+        "قبل التشغيل"
+      ],
+      "id": "better-auth-concepts-typescript-p02",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "الوضع الصارم خيار في تكوين TypeScript يجعل القيم التي قد تكون فارغة خطأً وقت الترجمة لا وقت التشغيل. والمكتبة مصمّمة لتعمل معه، فتشغيله يكشف حالات كنت ستكتشفها في الإنتاج، مثل مستخدم قد يكون غير موجود.",
+      "duration": 24.14
+    },
+    {
+      "template": "section",
+      "kicker": "الاستنتاج",
+      "kicker_en": "Infer",
+      "title": "أنواع من النسخة",
+      "title_en": "Types from the instance",
+      "title_px": 96,
+      "items": [
+        "خاصية استنتاج",
+        "تعطي نوع المستخدم",
+        "ونوع الجلسة"
+      ],
+      "id": "better-auth-concepts-typescript-p03",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "من نسخة المصادقة تُستنتج أنواع المستخدم والجلسة بخاصية واحدة، فتصير الأنواع مشتقّة من إعدادك لا مكتوبة بيدك. والفائدة أن إضافة إضافة تُوسّع الأنواع تلقائيًا، فلا تبقى الأنواع المكتوبة يدويًا ناقصة حقلًا جديدًا.",
+      "duration": 22.07
+    },
+    {
+      "template": "section",
+      "kicker": "الحقول",
+      "kicker_en": "Extra fields",
+      "title": "حقول إضافية",
+      "title_en": "Additional fields",
+      "title_px": 96,
+      "items": [
+        "تُوصف في الخيارات",
+        "وتظهر في النوع",
+        "وتُقبل في المدخل"
+      ],
+      "id": "better-auth-concepts-typescript-p04",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "الحقول الإضافية تُوصف في خيارات المستخدم، فتظهر في النوع وفي ما يقبله الإدخال. ويُحدَّد لكل حقل هل يُدخله المستخدم أم يُكتب في الخادم وحده، وهذا التمييز مهم لأن حقلًا يُقبل من المستخدم بلا قصد قد يفتح تعديل قيمة لا يجب أن يعدّلها.",
+      "duration": 28.97
+    },
+    {
+      "template": "section",
+      "kicker": "العميل",
+      "kicker_en": "Client",
+      "title": "النوع يعبر",
+      "title_en": "The type crosses over",
+      "title_px": 96,
+      "items": [
+        "أنواع في العميل أيضًا",
+        "من الإضافات نفسها",
+        "بلا تعريف ثانٍ"
+      ],
+      "id": "better-auth-concepts-typescript-p05",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "الحقول نفسها تُستنتج في العميل، فتُقرأ في الواجهة بلا تعريف ثانٍ. وهذا يمنع الاختلاف الصامت بين طرفين: حقل موجود في الخادم وغائب في العميل يظهر في الشاشة كقيمة فارغة، ويُشخَّص كخطأ في العرض لا في التعريف.",
+      "duration": 24.83
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "الخلاصة",
+      "eyebrow_en": "Takeaway",
+      "title": "الأنواع من الإعداد",
+      "title_en": "Types from the setup",
+      "title_px": 96,
+      "items": [
+        "صارم أولًا",
+        "واستنتاج من النسخة",
+        "وحقول تُوصف مرة"
+      ],
+      "id": "better-auth-concepts-typescript-p06",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 22,
+      "narration": "الخلاصة أن الأنواع تُشتق من إعدادك لا تُكتب بيدك: الوضع الصارم يكشف الفارغ، والاستنتاج يعطي المستخدم والجلسة، والحقول الإضافية تُوصف مرة فتظهر في الطرفين. ومن فعل ذلك قرأ الخطأ قبل أن يشغّل المشروع.",
+      "duration": 22.76
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المستخدمون والحسابات",
+      "title_en": "User & Accounts",
+      "title_px": 96,
+      "byline": "الصفحة التالية · المستخدمون والحسابات",
+      "url": "/book/better-auth/concepts/users-accounts/",
+      "note": "Better Auth — مصادقة شاملة لـ TypeScript — Bereket Engida (MIT) · الترجمة العربية · github.com/better-auth/better-auth/blob/main/LICENSE",
+      "id": "better-auth-concepts-typescript-closing",
+      "reveal_at": "auto",
+      "item_px": 34,
+      "item_pad": 18,
+      "narration": "بعد الأنواع ننتقل إلى ما يفعله المستخدم بحسابه: تعديله وحذفه وإدارة كلمة مروره.",
+      "duration": 8.97
+    }
+  ],
+  "provenance": {
+    "page": "content/better-auth/concepts--typescript.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1
+}

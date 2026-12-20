@@ -1,0 +1,165 @@
+{
+  "id": "better-auth/concepts",
+  "book": "better-auth",
+  "title": "API",
+  "head_left": "Better Auth — مصادقة شاملة لـ TypeScript",
+  "head_right": "Concepts (فصلاً فصلاً · المفاهيم)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 8.0
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "المفاهيم",
+      "eyebrow_en": "Concepts",
+      "title": "API",
+      "title_en": "API",
+      "title_px": 96,
+      "byline": "Better Auth · Bereket Engida",
+      "lede": "نداء نقاط النهاية من الخادم، وما يُمرَّر، وكيف يُعالَج الخطأ.",
+      "stats": [
+        {
+          "value": "4",
+          "label": "خطوات نداء"
+        },
+        {
+          "value": "1",
+          "label": "كائن واحد"
+        }
+      ],
+      "id": "better-auth-concepts-index-p01",
+      "reveal_at": "auto",
+      "item_px": 34,
+      "item_pad": 18,
+      "narration": "المفاهيم تبدأ بواجهة برمجة التطبيقات: كيف تُنادى نقطة نهاية من الخادم، وما يُمرَّر إليها من جسم وترويسات ومعاملات، وكيف يُقرأ كائن الاستجابة، وكيف يُعالَج الخطأ حين يأتي.",
+      "duration": 18.62
+    },
+    {
+      "template": "section",
+      "kicker": "النداء",
+      "kicker_en": "The call",
+      "title": "من الخادم",
+      "title_en": "From the server",
+      "title_px": 96,
+      "items": [
+        "استورد نسخة المصادقة",
+        "ونادِ نقطة النهاية",
+        "بلا طلب شبكة خارجي"
+      ],
+      "id": "better-auth-concepts-index-p02",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "النقطة تُنادى على الخادم باستيراد نسخة المصادقة ومناداة نقطة النهاية عليها. والنداء هنا ليس طلب شبكة إلى الخارج، بل استدعاء داخلي يعرف الجلسة والمستخدم، ولهذا يُستخدم في الصفحات المصيَّرة على الخادم حيث لا يوجد متصفح يُرسل ملفًا.",
+      "duration": 25.52
+    },
+    {
+      "template": "section",
+      "kicker": "المدخلات",
+      "kicker_en": "The inputs",
+      "title": "جسم وترويسات",
+      "title_en": "Body, headers, query",
+      "title_px": 96,
+      "items": [
+        "الجسم للبيانات",
+        "والترويسات للجلسة",
+        "والمعاملات للتصفية"
+      ],
+      "id": "better-auth-concepts-index-p03",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "كل نقطة تأخذ ثلاثة أنواع من المدخلات: جسم الطلب للبيانات التي تُكتب، والترويسات التي تحمل الجلسة، ومعاملات الاستعلام للتصفية أو الصفحات. وخلط هذه الثلاثة هو أكثر ما يُنتج أخطاء صامتة، لأن الخادم يتجاهل ما لا ينتظره بلا شكوى.",
+      "duration": 26.21
+    },
+    {
+      "template": "section",
+      "kicker": "الاستجابة",
+      "kicker_en": "The response",
+      "title": "كائن الاستجابة",
+      "title_en": "The response object",
+      "title_px": 96,
+      "items": [
+        "جسم وترويسات",
+        "والترويسات تحمل الكوكيز",
+        "وتُعاد إلى المتصفح"
+      ],
+      "id": "better-auth-concepts-index-p04",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "النداء يعيد استجابة تحمل جسمًا وترويسات. والمهم أن الترويسات هي ما يحمل ملفات تعريف الارتباط الجديدة، فإن لم تُعَد إلى المتصفح ضاعت الجلسة التي أنشأها الخادم، ويظل المستخدم خارجًا وهو يرى أن الدخول نجح.",
+      "duration": 23.45
+    },
+    {
+      "template": "section",
+      "kicker": "الخطأ",
+      "kicker_en": "Errors",
+      "title": "الخطأ جزء من الرد",
+      "title_en": "The error is a result",
+      "title_px": 96,
+      "items": [
+        "رمز وحالة",
+        "والمعالجة عند المستدعي",
+        "لا استثناء يُهمل"
+      ],
+      "id": "better-auth-concepts-index-p05",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "الخطأ يعود في الاستجابة برمز وحالة، وعلى المستدعي أن يفحصه ويعالجه. وتجاهله هو الخطأ الشائع، لأن الصفحة تكمل بلا بيانات فتبدو فارغة لا معطوبة، ويصل المستخدم إلى شاشة لا تقول له ما جرى ولا ما يفعل.",
+      "duration": 24.83
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "الخلاصة",
+      "eyebrow_en": "Takeaway",
+      "title": "النداء أربعة أجزاء",
+      "title_en": "A call has four parts",
+      "title_px": 96,
+      "items": [
+        "نسخة ونقطة",
+        "ومدخلات ثلاثة",
+        "واستجابة تُعاد بترويساتها"
+      ],
+      "id": "better-auth-concepts-index-p06",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 22,
+      "narration": "الخلاصة أن كل نداء أربعة أجزاء: نسخة المصادقة، ونقطة النهاية، والمدخلات من جسم وترويسات ومعاملات، والاستجابة بما فيها ترويساتها. ومن حفظ هذه الأربع قرأ أي نقطة في التوثيق بلا حاجة إلى مثال لكل واحدة.",
+      "duration": 23.45
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "CLI",
+      "title_en": "CLI",
+      "title_px": 96,
+      "byline": "الصفحة التالية · CLI",
+      "url": "/book/better-auth/concepts/cli/",
+      "note": "Better Auth — مصادقة شاملة لـ TypeScript — Bereket Engida (MIT) · الترجمة العربية · github.com/better-auth/better-auth/blob/main/LICENSE",
+      "id": "better-auth-concepts-index-closing",
+      "reveal_at": "auto",
+      "item_px": 34,
+      "item_pad": 18,
+      "narration": "بعد النداء من الشيفرة، تأتي أداة سطر الأوامر التي تولّد المخطط وتُدير الترحيلات.",
+      "duration": 8.97
+    }
+  ],
+  "provenance": {
+    "page": "content/better-auth/concepts--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1
+}

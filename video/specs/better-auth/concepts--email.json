@@ -1,0 +1,165 @@
+{
+  "id": "better-auth/concepts/email",
+  "book": "better-auth",
+  "title": "Email (البريد الإلكتروني)",
+  "head_left": "Better Auth — مصادقة شاملة لـ TypeScript",
+  "head_right": "Concepts (فصلاً فصلاً · المفاهيم)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 8.0
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "المفاهيم",
+      "eyebrow_en": "Concepts",
+      "title": "البريد الإلكتروني",
+      "title_en": "Email",
+      "title_px": 96,
+      "byline": "Better Auth · Bereket Engida",
+      "lede": "مزوّدك أنت، وتحقق من البريد، وإعادة تعيين كلمة المرور.",
+      "stats": [
+        {
+          "value": "3",
+          "label": "رسائل"
+        },
+        {
+          "value": "1",
+          "label": "مزوّد"
+        }
+      ],
+      "id": "better-auth-concepts-email-p01",
+      "reveal_at": "auto",
+      "item_px": 34,
+      "item_pad": 18,
+      "narration": "المصادقة ترسل رسائل: تحقق من البريد عند التسجيل، وإعادة تعيين كلمة المرور عند نسيانها. والصفحة تعرض كيف يُربط مزوّد بريد تختاره أنت، وكيف تُشغَّل الرسالة، وكيف يُقرأ الرابط الذي تحمله.",
+      "duration": 20.69
+    },
+    {
+      "template": "section",
+      "kicker": "المزوّد",
+      "kicker_en": "The provider",
+      "title": "بريدك أنت",
+      "title_en": "Your own mail",
+      "title_px": 96,
+      "items": [
+        "دالة إرسال واحدة",
+        "تُمرَّر في الخيارات",
+        "وأي مزوّد يصلح"
+      ],
+      "id": "better-auth-concepts-email-p02",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "المكتبة لا تفرض مزوّد بريد، بل تنتظر دالة إرسال تُمرَّر في الخيارات. وأنت من يختار المزوّد ومن يضبط نطاق المرسل، وهذا مهم لأن الرسائل التي تُرسل من نطاق غير موثَّق تُصنَّف مزعجة، فلا تصل ولا يعرف المرسل أنها لم تصل.",
+      "duration": 27.59
+    },
+    {
+      "template": "section",
+      "kicker": "التحقق",
+      "kicker_en": "Verification",
+      "title": "تأكيد الملكية",
+      "title_en": "Proving ownership",
+      "title_px": 96,
+      "items": [
+        "رمز في رابط",
+        "يُرسل بعد التسجيل",
+        "ويُفحص عند العودة"
+      ],
+      "id": "better-auth-concepts-email-p03",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "التحقق من البريد يثبت أن من سجّل يملك العنوان الذي كتبه. يُرسل رمز داخل رابط، وحين يعود المستخدم يُفحص الرمز، فإن صحّ عُدّ البريد موثّقًا. والخطوة تحمي من التسجيل بعنوان شخص آخر، ومن إغراق خدمة البريد بعناوين لا وجود لها.",
+      "duration": 27.59
+    },
+    {
+      "template": "section",
+      "kicker": "التعيين",
+      "kicker_en": "Reset",
+      "title": "نسيان كلمة المرور",
+      "title_en": "Forgetting the password",
+      "title_px": 96,
+      "items": [
+        "طلب بالبريد",
+        "ورابط محدود العمر",
+        "ثم كلمة جديدة"
+      ],
+      "id": "better-auth-concepts-email-p04",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "إعادة التعيين تبدأ بطلب يُرسل إلى البريد، فيُرسل رابط محدود العمر يُتيح وضع كلمة مرور جديدة. ومحدودية العمر ليست تفصيلًا: رابط صالح للأبد يبقى في صندوق بريد قديم، ومن يقرأه بعد سنة يستطيع الدخول بحساب صاحبه.",
+      "duration": 24.83
+    },
+    {
+      "template": "section",
+      "kicker": "الاستدعاءات",
+      "kicker_en": "Callbacks",
+      "title": "قبل وبعد",
+      "title_en": "Before and after",
+      "title_px": 96,
+      "items": [
+        "قبل الإرسال",
+        "وبعد النجاح",
+        "وعند تسجيل مكرّر"
+      ],
+      "id": "better-auth-concepts-email-p05",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "حول التحقق نقاط استدعاء: واحدة قبل الإرسال تتيح منعه، وواحدة بعد النجاح تتيح ترحيبًا أو منحًا، وواحدة عند محاولة تسجيل بعنوان موجود. وهذه الأخيرة تُستعمل لإرسال تنبيه لصاحب العنوان، لأن محاولة التسجيل بعنوانك إشارة تستحق أن يعرفها.",
+      "duration": 25.52
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "الخلاصة",
+      "eyebrow_en": "Takeaway",
+      "title": "البريد جزء من الدخول",
+      "title_en": "Mail is part of sign-in",
+      "title_px": 96,
+      "items": [
+        "مزوّد تختاره",
+        "ورمز محدود العمر",
+        "واستدعاء عند كل حدّ"
+      ],
+      "id": "better-auth-concepts-email-p06",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 22,
+      "narration": "الخلاصة أن البريد ليس خدمة جانبية: هو ما يثبت ملكية العنوان، وما يُعيد الحساب إلى صاحبه. ومزوّد موثَّق ورمز محدود العمر واستدعاء عند المحاولة المكرّرة، ثلاثة أشياء تجعل هذا المسار آمنًا وقابلًا للتشخيص.",
+      "duration": 22.76
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الخطافات",
+      "title_en": "Hooks",
+      "title_px": 96,
+      "byline": "الصفحة التالية · الخطافات",
+      "url": "/book/better-auth/concepts/hooks/",
+      "note": "Better Auth — مصادقة شاملة لـ TypeScript — Bereket Engida (MIT) · الترجمة العربية · github.com/better-auth/better-auth/blob/main/LICENSE",
+      "id": "better-auth-concepts-email-closing",
+      "reveal_at": "auto",
+      "item_px": 34,
+      "item_pad": 18,
+      "narration": "بعد الرسائل يأتي مكان تنفيذ ما تريده أنت عند كل حدث: الخطافات.",
+      "duration": 8.28
+    }
+  ],
+  "provenance": {
+    "page": "content/better-auth/concepts--email.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1
+}

@@ -1,0 +1,165 @@
+{
+  "id": "better-auth/concepts/hooks",
+  "book": "better-auth",
+  "title": "Hooks (الخطافات)",
+  "head_left": "Better Auth — مصادقة شاملة لـ TypeScript",
+  "head_right": "Concepts (فصلاً فصلاً · المفاهيم)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 8.0
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "المفاهيم",
+      "eyebrow_en": "Concepts",
+      "title": "الخطافات",
+      "title_en": "Hooks",
+      "title_px": 96,
+      "byline": "Better Auth · Bereket Engida",
+      "lede": "قبل الطلب وبعده، وسياق يُمرَّر، وخطافات قابلة لإعادة الاستخدام.",
+      "stats": [
+        {
+          "value": "2",
+          "label": "نوع خطاف"
+        },
+        {
+          "value": "1",
+          "label": "سياق"
+        }
+      ],
+      "id": "better-auth-concepts-hooks-p01",
+      "reveal_at": "auto",
+      "item_px": 34,
+      "item_pad": 18,
+      "narration": "الخطافات هي مكان الشيفرة التي تكتبها أنت داخل دورة الطلب: خطاف قبل أن يُنفَّذ يمنع أو يعدّل، وخطاف بعد أن يُنفَّذ يقرأ النتيجة ويعمل عليها. وبينهما سياق يحمل الطلب والمستخدم.",
+      "duration": 20.69
+    },
+    {
+      "template": "section",
+      "kicker": "قبل",
+      "kicker_en": "Before",
+      "title": "منع أو تعديل",
+      "title_en": "Block or change",
+      "title_px": 96,
+      "items": [
+        "يفحص الطلب",
+        "ويرفض إن لزم",
+        "أو يعدّل السياق"
+      ],
+      "id": "better-auth-concepts-hooks-p02",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "الخطاف القبلي يعمل قبل تنفيذ العملية، فيستطيع أن يفحص الطلب ويرفضه، أو أن يعدّل السياق الذي ستعمل عليه. ومثاله الأشهر تقييد التسجيل على نطاق بريد معيّن، فيُرفض من ليس من الشركة قبل أن يُنشأ له مستخدم أصلًا.",
+      "duration": 25.52
+    },
+    {
+      "template": "section",
+      "kicker": "بعد",
+      "kicker_en": "After",
+      "title": "نتيجة تُقرأ",
+      "title_en": "A result to read",
+      "title_px": 96,
+      "items": [
+        "يعمل بعد النجاح",
+        "ويقرأ المستخدم",
+        "ويرسل أو يسجّل"
+      ],
+      "id": "better-auth-concepts-hooks-p03",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "الخطاف البعدي يعمل بعد نجاح العملية، فيقرأ النتيجة ويعمل عليها: إشعار لقناة، أو سطر في سجل، أو خطوة تالية في نظام آخر. ولأنه بعدي فهو لا يستطيع منع العملية، وإن تعطّل فيها لم يُلغِ ما تمّ.",
+      "duration": 24.83
+    },
+    {
+      "template": "section",
+      "kicker": "السياق",
+      "kicker_en": "Ctx",
+      "title": "ما يُمرَّر",
+      "title_en": "What is passed",
+      "title_px": 96,
+      "items": [
+        "الطلب والاستجابة",
+        "والمستخدم",
+        "وما يحمله الوسيط"
+      ],
+      "id": "better-auth-concepts-hooks-p04",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "الخطاف يتلقّى سياقًا فيه الطلب والاستجابة وما يعرفه النظام عن المستخدم. وهذا السياق هو ما يجعل الخطاف مفيدًا بلا استعلام إضافي، فمن أراد التحقق من ملكية عنوان وجده في السياق، لا في طلب شبكة داخل الخطاف.",
+      "duration": 24.83
+    },
+    {
+      "template": "section",
+      "kicker": "الإعادة",
+      "kicker_en": "Reuse",
+      "title": "خطاف مشترك",
+      "title_en": "A shared hook",
+      "title_px": 96,
+      "items": [
+        "يُكتب مرة",
+        "ويُركَّب على عدة نقاط",
+        "ويُقرأ مرة واحدة"
+      ],
+      "id": "better-auth-concepts-hooks-p05",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "يمكن كتابة الخطاف مرة وتركيبه على عدة نقاط نهاية، فيُقرأ في موضع واحد ويُطبَّق في مواضع كثيرة. وهذا يمنع تكرار الشروط نفسها، وهو التكرار الذي يفسد حين يُحدَّث شرط في مكان ويُنسى في آخر.",
+      "duration": 23.45
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "الخلاصة",
+      "eyebrow_en": "Takeaway",
+      "title": "الشيفرة في موضعها",
+      "title_en": "Code in the right place",
+      "title_px": 96,
+      "items": [
+        "قبلي يمنع",
+        "وبعدي يتابع",
+        "وسياق يغني عن استعلام"
+      ],
+      "id": "better-auth-concepts-hooks-p06",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 22,
+      "narration": "الخلاصة أن الخطافات تضع شيفرتك في الموضع الصحيح من الدورة: القبلي يمنع أو يعدّل، والبعدي يتابع ويسجّل، والسياق يوفّر ما تحتاجه بلا استعلام. ومن وضع الشيفرة في الخطاف الصحيح لم يحتج إلى تكرارها في كل صفحة.",
+      "duration": 24.83
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "بروتوكول OAuth",
+      "title_en": "OAuth",
+      "title_px": 96,
+      "byline": "الصفحة التالية · بروتوكول OAuth",
+      "url": "/book/better-auth/concepts/oauth/",
+      "note": "Better Auth — مصادقة شاملة لـ TypeScript — Bereket Engida (MIT) · الترجمة العربية · github.com/better-auth/better-auth/blob/main/LICENSE",
+      "id": "better-auth-concepts-hooks-closing",
+      "reveal_at": "auto",
+      "item_px": 34,
+      "item_pad": 18,
+      "narration": "بعد أن صار لدينا مكان نتدخّل فيه، ننتقل إلى الدخول عبر مزوّد خارجي ببروتوكول OAuth.",
+      "duration": 10.34
+    }
+  ],
+  "provenance": {
+    "page": "content/better-auth/concepts--hooks.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1
+}

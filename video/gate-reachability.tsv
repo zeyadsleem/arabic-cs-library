@@ -7,11 +7,11 @@
 # in_*:     reached from that npm script's body, following `npm run <name>` into other npm
 #           scripts, the import graph between scripts, and the commands a .sh runs. An import
 #           counts as reached. A dash under npm_scripts means nothing names it directly.
-# scope:    85 of 262 scripts under scripts/ present themselves this way; 16 of those have no
+# scope:    85 of 262 scripts under scripts/ present themselves this way; 15 of those have no
 #           chain at all. test_* and *.test.* are excluded on both sides: a test that imports
 #           a gate is testing it, not running it. The three npm chains are read; the workflow
 #           file is not, so a "no" means no npm chain reaches it.
-# generated: 2026-12-20 from main cf38a5082689 (this line is not compared by --check)
+# generated: 2026-12-20 from main 8e66ec20520a (this line is not compared by --check)
 script	in_content	in_build	in_deploy	npm_scripts	says
 scripts/audit-content.mjs	no	no	yes	audit:content,check:heavy	(no header comment)
 scripts/check-anchors.mjs	yes	no	no	check:anchors,check:library:blocking	Report in-page anchors that address nothing, per course.
@@ -19,7 +19,7 @@ scripts/check-archive-objects.mjs	no	no	yes	check:heavy,check:network,check:vide
 scripts/check-attribution.mjs	no	yes	no	build	(no header comment)
 scripts/check-backend-first-principles.mjs	yes	no	no	check:backend-fp,check:library:blocking	* Verify the authored lessons of the "Backend from First Principles" book.
 scripts/check-bundle.py	no	no	no	check:bundle	Refuse a bundle that was cut against a tree this repository does not have.
-scripts/check-chain.mjs	no	no	no	-	Run the package chain and say plainly whether every gate actually ran.
+scripts/check-chain.mjs	yes	no	no	content:reporting:all	Run the package chain and say plainly whether every gate actually ran.
 scripts/check-conflict-markers.mjs	yes	no	no	check:library:blocking,check:markers,test:content	Conflict markers that were committed instead of resolved.
 scripts/check-deploy-size.mjs	no	yes	yes	build	(no header comment)
 scripts/check-duplicate-titles.mjs	yes	yes	no	build,check:titles,content:blocking	Fails when a page's first block is a heading that repeats its front-matter

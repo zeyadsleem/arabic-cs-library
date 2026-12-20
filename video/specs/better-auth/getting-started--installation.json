@@ -1,0 +1,165 @@
+{
+  "id": "better-auth/getting-started/installation",
+  "book": "better-auth",
+  "title": "Installation (التثبيت)",
+  "head_left": "Better Auth — مصادقة شاملة لـ TypeScript",
+  "head_right": "Getting started (فصلاً فصلاً · مقدمات)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 8.0
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "مقدمات",
+      "eyebrow_en": "Getting started",
+      "title": "التثبيت",
+      "title_en": "Installation",
+      "title_px": 96,
+      "byline": "Better Auth · Bereket Engida",
+      "lede": "الحزمة والمتغيّرات السرّية وأول مثيل، ثلاث خطوات قبل أي ميزة.",
+      "stats": [
+        {
+          "value": "3",
+          "label": "خطوات إعداد"
+        },
+        {
+          "value": "1",
+          "label": "مفتاح سرّي"
+        }
+      ],
+      "id": "better-auth-getting-started-installation-p01",
+      "reveal_at": "auto",
+      "item_px": 34,
+      "item_pad": 18,
+      "narration": "نبدأ من التثبيت: صفحة قصيرة تحمل ثلاث خطوات لا تُختصر، وهي إضافة الحزمة، وضبط المفتاح السرّي في متغيّرات البيئة، ثم إنشاء أول مثيل للمصادقة. وما بعدها في الكتاب كله يُبنى على هذه الثلاث.",
+      "duration": 22.76
+    },
+    {
+      "template": "section",
+      "kicker": "الحزمة",
+      "kicker_en": "The package",
+      "title": "أضف الحزمة",
+      "title_en": "Add the package",
+      "title_px": 96,
+      "items": [
+        "أمر واحد لمدير الحزم",
+        "ولا تُثبَّت يدويًا",
+        "والنسخة تُثبَّت في المشروع"
+      ],
+      "id": "better-auth-getting-started-installation-p02",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "الخطوة الأولى إضافة الحزمة إلى المشروع بأمر مدير الحزم الذي تستخدمه. ولا يُنسخ شيء من الموقع يدويًا، لأن الحزمة تحمل الأنواع والمحوّلات معها، ونسختها تُثبَّت في ملف الاعتماديات حتى يعرف كل من يبني المشروع ما بُني عليه.",
+      "duration": 25.52
+    },
+    {
+      "template": "section",
+      "kicker": "السرّ",
+      "kicker_en": "The secret",
+      "title": "المفتاح في البيئة",
+      "title_en": "The key in the environment",
+      "title_px": 96,
+      "items": [
+        "مفتاح سرّي واحد على الأقل",
+        "ويُقرأ من متغيّرات البيئة",
+        "ولا يُكتب في الشيفرة"
+      ],
+      "id": "better-auth-getting-started-installation-p03",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "المصادقة تحتاج مفتاحًا سرّيًا يُستخدم لتوقيع ما يُسلَّم إلى المتصفح. وهذا المفتاح يُقرأ من متغيّرات البيئة لا من الشيفرة، لأنه لو كُتب في ملف دخل المستودع، صار معروفًا لكل من يقرأ الشيفرة، وصار بإمكانه أن يزوّر ما توقّعه.",
+      "duration": 26.21
+    },
+    {
+      "template": "section",
+      "kicker": "المثيل",
+      "kicker_en": "The instance",
+      "title": "أول مثيل",
+      "title_en": "The first instance",
+      "title_px": 96,
+      "items": [
+        "دالة إنشاء واحدة",
+        "وتُمرَّر إليها الخيارات",
+        "وتُصدَّر للاستخدام"
+      ],
+      "id": "better-auth-getting-started-installation-p04",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "ثم تُنشأ نسخة المصادقة بدالة واحدة تُمرَّر إليها الخيارات: المحوّل وقاعدة البيانات والمزوّدون. وتُصدَّر هذه النسخة من ملف واحد، فيستوردها كل ما يحتاجها في الخادم والعميل، ولا تُنشأ نسخة ثانية في ملف آخر بالخطأ.",
+      "duration": 23.45
+    },
+    {
+      "template": "section",
+      "kicker": "التحقق",
+      "kicker_en": "Verify",
+      "title": "اختبر المسار",
+      "title_en": "Walk the path",
+      "title_px": 96,
+      "items": [
+        "سجّل مستخدمًا تجريبيًا",
+        "وتحقّق من الجلسة",
+        "قبل أن تبني عليه"
+      ],
+      "id": "better-auth-getting-started-installation-p05",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "قبل أن تُبنى أي ميزة، يُختبر المسار كاملًا بمستخدم تجريبي: تسجيل ثم دخول ثم قراءة الجلسة. والاختبار هنا يكشف خطأ الإعداد مبكرًا، حيث يكون تصحيحه تغييرًا في متغيّر، لا بحثًا في مئات الأسطر بعد أن تُبنى الصفحات.",
+      "duration": 25.52
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "الخلاصة",
+      "eyebrow_en": "Takeaway",
+      "title": "ثلاث خطوات لا تُختصر",
+      "title_en": "Three steps, none skippable",
+      "title_px": 96,
+      "items": [
+        "حزمة ثم سرّ",
+        "ثم مثيل واحد يُصدَّر",
+        "واختبر المسار قبل البناء"
+      ],
+      "id": "better-auth-getting-started-installation-p06",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 22,
+      "narration": "الخلاصة أن الإعداد ثلاثة أشياء فقط: حزمة ومفتاح سرّي في البيئة ومثيل واحد يُصدَّر. وكل خطأ يظهر لاحقًا في المصادقة يعود في الغالب إلى واحد من هذه الثلاثة، فمن ضبطها بترتيبها وفهمها وفّر على نفسه ساعات من التتبّع.",
+      "duration": 26.21
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الاستخدام الأساسي",
+      "title_en": "Basic Usage",
+      "title_px": 96,
+      "byline": "الصفحة التالية · الاستخدام الأساسي",
+      "url": "/book/better-auth/getting-started/basic-usage/",
+      "note": "Better Auth — مصادقة شاملة لـ TypeScript — Bereket Engida (MIT) · الترجمة العربية · github.com/better-auth/better-auth/blob/main/LICENSE",
+      "id": "better-auth-getting-started-installation-closing",
+      "reveal_at": "auto",
+      "item_px": 34,
+      "item_pad": 18,
+      "narration": "بعد أن صار الإعداد جاهزًا، تأتي الصفحة التالية لتكتب أول تسجيل دخول فعلي.",
+      "duration": 8.97
+    }
+  ],
+  "provenance": {
+    "page": "content/better-auth/getting-started--installation.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1
+}

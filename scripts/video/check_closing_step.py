@@ -258,8 +258,19 @@ def main():
         shapes[shape] = shapes.get(shape, 0) + 1
         books.setdefault(book, {}).setdefault(shape, 0)
         books[book][shape] += 1
-    print("closing-step: %d card(s) do not step to the next filmed page in their book"
-          % len(rows))
+    # The stale count belongs on this line, every build: a baseline whose rows stop flagging
+    # is the baseline rotting, and a number nobody prints is a number nobody prunes.
+    base_path = args.baseline or (DEFAULT_BASELINE if os.path.exists(DEFAULT_BASELINE) else "")
+    extra = ""
+    if base_path and os.path.exists(base_path):
+        known, _errs = load_baseline(base_path)
+        keys = {(r[1], r[2]) for r in judged}
+        stale = sum(1 for k in known if k not in keys)
+        new = sum(1 for k in keys if k not in known)
+        extra = ("; %d judged, %d in the baseline, %d new, %d stale (prune stale rows with "
+                 "--update-baseline)" % (len(judged), len(judged) - new, new, stale))
+    print("closing-step: %d card(s) do not step to the next filmed page in their book%s"
+          % (len(rows), extra))
     for shape in sorted(shapes):
         print("  %-14s %d" % (shape, shapes[shape]))
     if args.by_book:

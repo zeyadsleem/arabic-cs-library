@@ -88,4 +88,7 @@ if (failed) {
   console.log('');
   console.log('chain: PASS - every gate ran and none reported itself as not run');
 }
-process.exit(failed ? status : 0);
+// A gate that did not run is not a gate that passed. This used to exit 0 with
+// "PASS EXCEPT ..." on screen, which is the same lie in a different word: the caller reads
+// the exit code, and the caller was reading green.
+process.exit(failed ? status : (notRun.length ? 3 : 0));

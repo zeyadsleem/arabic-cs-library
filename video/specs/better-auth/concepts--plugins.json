@@ -1,0 +1,184 @@
+{
+  "id": "better-auth/concepts/plugins",
+  "book": "better-auth",
+  "title": "Plugins (الإضافات)",
+  "head_left": "Better Auth — مصادقة شاملة لـ TypeScript",
+  "head_right": "Concepts (فصلاً فصلاً · المفاهيم)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 8.0
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "المفاهيم",
+      "eyebrow_en": "Concepts",
+      "title": "الإضافات",
+      "title_en": "Plugins",
+      "title_px": 96,
+      "byline": "Better Auth · Bereket Engida",
+      "lede": "استخدام إضافة جاهزة، أو بناء إضافة: نقاط نهاية ومخطط وخطافات.",
+      "stats": [
+        {
+          "value": "4",
+          "label": "أجزاء الإضافة"
+        },
+        {
+          "value": "1",
+          "label": "نوع"
+        }
+      ],
+      "id": "better-auth-concepts-plugins-p01",
+      "reveal_at": "auto",
+      "item_px": 34,
+      "item_pad": 18,
+      "narration": "الإضافة توسّع المصادقة بما ليس في نواتها: مزوّد جديد، أو سياسة، أو جدول خاص. والصفحة تعرض كيف تُستخدم إضافة جاهزة، ثم كيف تُبنى واحدة، وما أجزاؤها من نقاط نهاية ومخطط وخطافات ووسيط.",
+      "duration": 22.07
+    },
+    {
+      "template": "section",
+      "kicker": "الاستخدام",
+      "kicker_en": "Using one",
+      "title": "إضافة إلى القائمة",
+      "title_en": "Adding to the list",
+      "title_px": 96,
+      "items": [
+        "استيراد الإضافة",
+        "وإضافتها في الخيارات",
+        "ثم ترحيل جداولها"
+      ],
+      "id": "better-auth-concepts-plugins-p02",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "استخدام إضافة يبدأ باستيرادها ثم إضافتها إلى قائمة الإضافات في خيارات المصادقة، ثم ترحيل ما تضيفه من جداول. والخطوة الثالثة هي التي تُنسى، فتعمل نقاط النهاية ويُرفض الحفظ لأن عمودًا متوقّعًا غير موجود.",
+      "duration": 22.76
+    },
+    {
+      "template": "section",
+      "kicker": "النقاط",
+      "kicker_en": "Endpoints",
+      "title": "مسارات جديدة",
+      "title_en": "New routes",
+      "title_px": 96,
+      "items": [
+        "مسار ومنهج",
+        "ومدخلات موثّقة",
+        "ومعالج يردّ"
+      ],
+      "id": "better-auth-concepts-plugins-p03",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "الإضافة تعرّف نقاط نهاية جديدة بمساراتها ومناهجها، وتُركَّب مع بقية نقاط المصادقة تحت العنوان نفسه. وهذا يعني أن ما تضيفه يخضع لوسائط المصادقة نفسها، فلا تحتاج إلى بناء حماية منفصلة لكل مسار جديد.",
+      "duration": 22.76
+    },
+    {
+      "template": "section",
+      "kicker": "المخطط",
+      "kicker_en": "Schema",
+      "title": "جداولها",
+      "title_en": "Its own tables",
+      "title_px": 96,
+      "items": [
+        "حقول تُضاف للمستخدم",
+        "أو جدول مستقل",
+        "ويُولَّد مع المخطط"
+      ],
+      "id": "better-auth-concepts-plugins-p04",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "الإضافة تصف ما تحتاجه من تخزين: حقولًا تُضاف إلى جدول المستخدم، أو جدولًا مستقلًا بمفاتيحه. ووصفها للمخطط هو ما يجعل أداة التوليد تكتب الترحيل الصحيح، بدلًا من إضافة أعمدة يدويًا في كل بيئة.",
+      "duration": 22.76
+    },
+    {
+      "template": "section",
+      "kicker": "الخطافات",
+      "kicker_en": "Hooks",
+      "title": "تدخّل داخل الدورة",
+      "title_en": "Into the cycle",
+      "title_px": 96,
+      "items": [
+        "قبل وبعد",
+        "ووسيط يفحص",
+        "وعند الطلب والاستجابة"
+      ],
+      "id": "better-auth-concepts-plugins-p05",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "الإضافة تتدخّل بخطافات قبلية وبعدية ووسيط يفحص الطلب، وبمعالجات تعمل عند الطلب وعند الاستجابة. وهذا التدرّج يسمح لها أن تمنع طلبًا، أو تعدّله، أو تضيف إلى استجابته، بلا أن تعيد كتابة مسار المصادقة كله.",
+      "duration": 23.45
+    },
+    {
+      "template": "section",
+      "kicker": "التحقق",
+      "kicker_en": "Verify",
+      "title": "اختبر ما أضفت",
+      "title_en": "Test what you added",
+      "title_px": 96,
+      "items": [
+        "مسار ناجح",
+        "ومسار مرفوض",
+        "وقاعدة تبقى سليمة"
+      ],
+      "id": "better-auth-concepts-plugins-p06",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "الإضافة تُختبر بمسارين على الأقل: مسار ينجح ومسار يجب أن يُرفض. والثاني هو الذي يُنسى، وهو الذي يكشف خطأ في الشرط. ويُتحقَّق أيضًا من أن ترحيلها لم يغيّر جدولًا قائمًا في غير ما وُصف.",
+      "duration": 23.45
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "الخلاصة",
+      "eyebrow_en": "Takeaway",
+      "title": "الإضافة عقد صغير",
+      "title_en": "A plugin is a small contract",
+      "title_px": 96,
+      "items": [
+        "نقاط ومخطط وخطافات",
+        "وتركيب تحت الحماية نفسها",
+        "واختبار للمرفوض"
+      ],
+      "id": "better-auth-concepts-plugins-p07",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 22,
+      "narration": "الخلاصة أن الإضافة عقد من أربعة أجزاء: نقاط نهاية، ومخطط، وخطافات، ووسيط. ومن كتبها بهذا الترتيب وجدها تُركَّب تحت حماية المصادقة نفسها، ولم يحتج إلى مسار موازٍ يُحمى يدويًا ويُنسى.",
+      "duration": 20.69
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تحديد المعدل",
+      "title_en": "Rate Limit",
+      "title_px": 96,
+      "byline": "الصفحة التالية · تحديد المعدل",
+      "url": "/book/better-auth/concepts/rate-limit/",
+      "note": "Better Auth — مصادقة شاملة لـ TypeScript — Bereket Engida (MIT) · الترجمة العربية · github.com/better-auth/better-auth/blob/main/LICENSE",
+      "id": "better-auth-concepts-plugins-closing",
+      "reveal_at": "auto",
+      "item_px": 34,
+      "item_pad": 18,
+      "narration": "بعد التوسيع تأتي الحماية من الإفراط: تحديد المعدل على نقاط المصادقة.",
+      "duration": 7.59
+    }
+  ],
+  "provenance": {
+    "page": "content/better-auth/concepts--plugins.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1
+}

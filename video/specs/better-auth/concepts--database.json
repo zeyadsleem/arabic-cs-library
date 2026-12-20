@@ -1,0 +1,165 @@
+{
+  "id": "better-auth/concepts/database",
+  "book": "better-auth",
+  "title": "Database (قاعدة البيانات)",
+  "head_left": "Better Auth — مصادقة شاملة لـ TypeScript",
+  "head_right": "Concepts (فصلاً فصلاً · المفاهيم)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 8.0
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "المفاهيم",
+      "eyebrow_en": "Concepts",
+      "title": "قاعدة البيانات",
+      "title_en": "Database",
+      "title_px": 96,
+      "byline": "Better Auth · Bereket Engida",
+      "lede": "محوّل واحد، وترحيلات بأمر، وجداول تُضيفها الإضافات.",
+      "stats": [
+        {
+          "value": "2",
+          "label": "خطوات"
+        },
+        {
+          "value": "1",
+          "label": "محوّل"
+        }
+      ],
+      "id": "better-auth-concepts-database-p01",
+      "reveal_at": "auto",
+      "item_px": 34,
+      "item_pad": 18,
+      "narration": "المصادقة تحتاج مكانًا تخزّن فيه المستخدمين والجلسات. والصفحة تعرض كيف يُمرَّر اتصال قاعدة البيانات عبر محوّل، وكيف تُدار الجداول بترحيلات، وكيف تُضيف الإضافات جداولها الخاصة.",
+      "duration": 17.24
+    },
+    {
+      "template": "section",
+      "kicker": "المحوّل",
+      "kicker_en": "Adapter",
+      "title": "اتصال واحد",
+      "title_en": "One connection",
+      "title_px": 96,
+      "items": [
+        "مثيل قاعدة بيانات",
+        "يمرّ في الخيارات",
+        "والمحوّل يترجم"
+      ],
+      "id": "better-auth-concepts-database-p02",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "يُمرَّر مثيل قاعدة البيانات في خيارات المصادقة، فيتولّى المحوّل ترجمة الاستعلامات إلى لهجة تلك القاعدة. والاختيار بين المحوّلات لا يغيّر ما تراه في الشيفرة كثيرًا، لكنه يغيّر ما يحدث عند الترحيل، ولهذا يُقرأ دعم المحوّل قبل البدء.",
+      "duration": 25.52
+    },
+    {
+      "template": "section",
+      "kicker": "الترحيل",
+      "kicker_en": "Migrations",
+      "title": "جداول بأمر",
+      "title_en": "Tables by command",
+      "title_px": 96,
+      "items": [
+        "توليد المخطط",
+        "ثم تطبيقه",
+        "ثم التحقق"
+      ],
+      "id": "better-auth-concepts-database-p03",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "الجداول تُنشأ بترحيل يبدأ بتوليد المخطط ثم تطبيقه على القاعدة. وبعد التطبيق يُتحقّق من وجود الجداول وأعمدتها، لأن ترحيلًا ناقصًا لا يُفشل التشغيل، بل يُفشل أول عملية كتابة، وحينها يكون الخطأ بعيدًا عن سببه.",
+      "duration": 23.45
+    },
+    {
+      "template": "section",
+      "kicker": "الجداول",
+      "kicker_en": "Extra tables",
+      "title": "ما تضيفه الإضافة",
+      "title_en": "What a plugin adds",
+      "title_px": 96,
+      "items": [
+        "جدول خاص بالإضافة",
+        "يُولَّد مع المخطط",
+        "ويُرحَّل معه"
+      ],
+      "id": "better-auth-concepts-database-p04",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "الإضافات تعرّف جداولها الخاصة، ويجب أن تُولَّد وتُرحَّل مع بقية المخطط. والخطأ الشائع أن تُضاف إضافة بعد الترحيل ثم تُنسى جداولها، فتعمل الواجهة ويُرفض الحفظ، لأن العمود الذي تنتظره الإضافة غير موجود في القاعدة.",
+      "duration": 23.45
+    },
+    {
+      "template": "section",
+      "kicker": "البيانات",
+      "kicker_en": "The data",
+      "title": "ما يُخزَّن",
+      "title_en": "What is stored",
+      "title_px": 96,
+      "items": [
+        "مستخدمون وجلسات",
+        "وحسابات مرتبطة",
+        "وكلمات مرور مُجزَّأة"
+      ],
+      "id": "better-auth-concepts-database-p05",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "ما يُخزَّن أربعة أنواع: المستخدمون، والجلسات، والحسابات المرتبطة بمزوّدين خارجيين، وكلمات المرور في صورة مُجزَّأة لا مقروءة. ولا تُخزَّن كلمة المرور نفسها في أي حال، فمن يقرأ الجدول لا يجب أن يستطيع الدخول بحساب أحد.",
+      "duration": 24.14
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "الخلاصة",
+      "eyebrow_en": "Takeaway",
+      "title": "التخزين جزء من الإعداد",
+      "title_en": "Storage is part of setup",
+      "title_px": 96,
+      "items": [
+        "محوّل واحد",
+        "وترحيل مسجَّل",
+        "وجداول الإضافات معه"
+      ],
+      "id": "better-auth-concepts-database-p06",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 22,
+      "narration": "الخلاصة أن قاعدة البيانات جزء من الإعداد لا ملحق به: محوّل يُمرَّر، وترحيل يُطبَّق ويُتحقَّق منه، وجداول الإضافات تُولَّد مع المخطط. ومن أخّر الترحيل إلى ما بعد بناء الواجهة دفع كلفة تشخيص خطأ في المكان الخطأ.",
+      "duration": 24.83
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "البريد الإلكتروني",
+      "title_en": "Email",
+      "title_px": 96,
+      "byline": "الصفحة التالية · البريد الإلكتروني",
+      "url": "/book/better-auth/concepts/email/",
+      "note": "Better Auth — مصادقة شاملة لـ TypeScript — Bereket Engida (MIT) · الترجمة العربية · github.com/better-auth/better-auth/blob/main/LICENSE",
+      "id": "better-auth-concepts-database-closing",
+      "reveal_at": "auto",
+      "item_px": 34,
+      "item_pad": 18,
+      "narration": "بعد التخزين يأتي ما يخرج من التطبيق: رسائل التحقق وإعادة تعيين كلمة المرور.",
+      "duration": 8.97
+    }
+  ],
+  "provenance": {
+    "page": "content/better-auth/concepts--database.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1
+}
