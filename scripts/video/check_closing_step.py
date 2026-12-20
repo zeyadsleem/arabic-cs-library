@@ -267,10 +267,20 @@ def main():
         keys = {(r[1], r[2]) for r in judged}
         stale = sum(1 for k in known if k not in keys)
         new = sum(1 for k in keys if k not in known)
+        new_rows = {k: r for r in judged for k in [(r[1], r[2])] if k not in known}
+        new_rows = {k: (r[4], r[5], r[6]) for k, r in new_rows.items()}
         extra = ("; %d judged, %d in the baseline, %d new, %d stale (prune stale rows with "
                  "--update-baseline)" % (len(judged), len(judged) - new, new, stale))
     print("closing-step: %d card(s) do not step to the next filmed page in their book%s"
           % (len(rows), extra))
+    # A count of new findings that does not name them is a number nobody can act on:
+    # the report mode said "2 new" and left the reader to reconstruct the pair from a
+    # tsv (main, 20 Dec 2026). The pairs print here too, in the same shape the gate
+    # prints them, so the next reader does not have to run the other mode.
+    if base_path and os.path.exists(base_path):
+        for (spec, card), row in sorted(new_rows.items()):
+            print("  FAIL %s %s - %s to %s (%s)"
+                  % (spec, card, row[0], row[1], row[2]))
     for shape in sorted(shapes):
         print("  %-14s %d" % (shape, shapes[shape]))
     if args.by_book:
