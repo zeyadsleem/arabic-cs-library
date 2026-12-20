@@ -1,0 +1,165 @@
+{
+  "id": "better-auth/getting-started/comparison",
+  "book": "better-auth",
+  "title": "Comparison (المقارنة)",
+  "head_left": "Better Auth — مصادقة شاملة لـ TypeScript",
+  "head_right": "Getting started (فصلاً فصلاً · مقدمات)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 8.0
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "مقدمات",
+      "eyebrow_en": "Getting started",
+      "title": "المقارنة",
+      "title_en": "Comparison",
+      "title_px": 96,
+      "byline": "Better Auth · Bereket Engida",
+      "lede": "ثلاثة بدائل: مكتبة أخرى، أو خدمة مُدارة، أو بناء من الصفر.",
+      "stats": [
+        {
+          "value": "3",
+          "label": "بدائل"
+        },
+        {
+          "value": "1",
+          "label": "معيار"
+        }
+      ],
+      "id": "better-auth-getting-started-comparison-p01",
+      "reveal_at": "auto",
+      "item_px": 34,
+      "item_pad": 18,
+      "narration": "صفحة المقارنة لا تبيع المكتبة، بل تضعها بين ثلاثة بدائل: مكتبة مصادقة أخرى، أو خدمة مُدارة، أو بناء الحل من الصفر. ولكل بديل كلفته، والمعيار واحد: من يحمل عبء الأمان والتحديثات.",
+      "duration": 21.38
+    },
+    {
+      "template": "section",
+      "kicker": "مكتبة",
+      "kicker_en": "Another library",
+      "title": "مكتبة أخرى",
+      "title_en": "Against another library",
+      "title_px": 96,
+      "items": [
+        "نفس الفئة تقريبًا",
+        "والفرق في الشكل",
+        "والاختيار يتبع الفريق"
+      ],
+      "id": "better-auth-getting-started-comparison-p02",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "أقرب بديل مكتبة مصادقة أخرى من نفس الفئة. والفرق بينهما في شكل الواجهة وفي ما يأتي جاهزًا وما يُكتب، لا في المبدأ. ولهذا يُختار ما يعرفه الفريق، فالمكتبة التي تُقرأ بسهولة أقل كلفة من مكتبة أقوى لا يفهمها أحد.",
+      "duration": 26.9
+    },
+    {
+      "template": "section",
+      "kicker": "خدمة",
+      "kicker_en": "Managed service",
+      "title": "خدمة مُدارة",
+      "title_en": "Against a managed service",
+      "title_px": 96,
+      "items": [
+        "لا خادم مصادقة عندك",
+        "ولا تحكّم كامل",
+        "والكلفة شهرية"
+      ],
+      "id": "better-auth-getting-started-comparison-p03",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "الخدمة المُدارة تنقل عنك بناء الخادم وصيانته، وتترك لك الواجهة فقط. ومقابل ذلك تقلّ سيطرة على البيانات، وتُضاف كلفة شهرية تنمو مع المستخدمين، ويصير الخروج منها لاحقًا مشروعًا بذاته لا تبديل مكتبة.",
+      "duration": 22.07
+    },
+    {
+      "template": "section",
+      "kicker": "البناء",
+      "kicker_en": "Roll your own",
+      "title": "بناء من الصفر",
+      "title_en": "Against building it yourself",
+      "title_px": 96,
+      "items": [
+        "تحكّم كامل",
+        "ومسؤولية كاملة",
+        "والتفاصيل هي الكلفة"
+      ],
+      "id": "better-auth-getting-started-comparison-p04",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "البناء من الصفر يمنح تحكّمًا كاملًا، ويسلّمك مسؤولية كاملة: توقيع الجلسة، وتخزين كلمة المرور، وتدوير المفاتيح، ومعالجة إعادة تعيينها. وهذه تفاصيل تبدو صغيرة حتى يُخطأ في واحدة منها، وحينها لا يكون الخطأ عيبًا في الميزة بل ثغرة.",
+      "duration": 25.52
+    },
+    {
+      "template": "section",
+      "kicker": "المعيار",
+      "kicker_en": "The criterion",
+      "title": "من يحمل الأمان",
+      "title_en": "Who carries the security",
+      "title_px": 96,
+      "items": [
+        "أين تُخزَّن البيانات؟",
+        "ومن يحدّث عند ثغرة؟",
+        "وما كلفة الخروج؟"
+      ],
+      "id": "better-auth-getting-started-comparison-p05",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "المعيار ثلاثة أسئلة: أين تُخزَّن بيانات المستخدمين، ومن يحدّث المكتبة حين تُنشر ثغرة، وما كلفة الخروج إن تغيّر القرار بعد سنتين. ومن أجاب عن الثلاثة بوضوح اختار على معرفة، ومن اختار بالشعور اختار الكلفة الأصعب لاحقًا.",
+      "duration": 24.83
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "الخلاصة",
+      "eyebrow_en": "Takeaway",
+      "title": "اختر على معرفة",
+      "title_en": "Choose knowingly",
+      "title_px": 96,
+      "items": [
+        "الفرق في الشكل لا المبدأ",
+        "والخدمة كلفة مقابل وقت",
+        "والبناء مسؤولية كاملة"
+      ],
+      "id": "better-auth-getting-started-comparison-p06",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 22,
+      "narration": "الخلاصة أن البدائل الثلاثة ليست خيرًا وشرًّا، بل توزيع مختلف للكلفة: المكتبة تكلّف كتابة، والخدمة تكلّف اشتراكًا، والبناء يكلّف مسؤولية. والقرار الصحيح هو الذي يعرف أين وقعت الكلفة قبل أن يبدأ لا بعد أن ينتهي.",
+      "duration": 24.14
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "API",
+      "title_en": "API",
+      "title_px": 96,
+      "byline": "الصفحة التالية · API",
+      "url": "/book/better-auth/concepts/index/",
+      "note": "Better Auth — مصادقة شاملة لـ TypeScript — Bereket Engida (MIT) · الترجمة العربية · github.com/better-auth/better-auth/blob/main/LICENSE",
+      "id": "better-auth-getting-started-comparison-closing",
+      "reveal_at": "auto",
+      "item_px": 34,
+      "item_pad": 18,
+      "narration": "بهذا يُترك الاختيار، وننتقل إلى المفاهيم: أولها واجهة برمجة التطبيقات التي تنادي نقاط النهاية من الخادم.",
+      "duration": 11.03
+    }
+  ],
+  "provenance": {
+    "page": "content/better-auth/getting-started--comparison.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1
+}

@@ -1,0 +1,99 @@
+{
+ "id": "frontend-architecture/designing--exercise-4-sequence-diagram",
+ "book": "frontend-architecture",
+ "title": "Exercise 4: Sequence Diagram (التمرين 4: مخطط التسلسل)",
+ "head_left": "Frontend Architecture (معمارية الواجهات الأمامية)",
+ "head_right": "Designing · Lesson 24 (التصميم · الدرس الرابع والعشرون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/frontend-architecture/designing--exercise-4-sequence-diagram.md",
+  "narration_source": "Written from that page's own Arabic transcript; every card line is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "fea-designing--exercise-4-sequence-diagram-p01",
+   "kicker": "التمرين",
+   "kicker_en": "The exercise",
+   "title": "مخطط لتسلسل",
+   "title_en": "A sequence",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "تفاعل رئيسي في التطبيق",
+    "من العميل إلى الدفع",
+    "مرسوم خطوة بخطوة"
+   ],
+   "narration": "في هذا التمرين نجمع مخطط تسلسل يمثّل أحد التفاعلات الرئيسية في التطبيق. فمخططات التسلسل طريقة رائعة لتقديم تفصيل أكثر عن تسلسل معيّن من الأحداث. فالمطلوب أن تنزل من مخطط الحاويات إلى خطوات تفاعل واحد.",
+   "reveal_at": "auto",
+   "duration": 12.0
+  },
+  {
+   "template": "section",
+   "id": "fea-designing--exercise-4-sequence-diagram-p02",
+   "kicker": "نص المشكلة",
+   "kicker_en": "Problem",
+   "title": "ما يجري عند الطلب",
+   "title_en": "The flow",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "طلب من تطبيق الويب",
+    "إلى واجهة البرمجة الأساسية",
+    "التي تنشئ الطلب وتعيد معرّف قناة"
+   ],
+   "narration": "حين يرسل عميل طلبًا، يرسل تطبيق الويب طلبًا إلى واجهة البرمجة الأساسية، وهي تنشئ الطلب وتعيد معرّف قناة. ويُستخدم معرّف القناة للاشتراك في خادم يبثّ أحداثًا لحظية عند تغيّر حالة الطلب. وإن انقطع الاتصال يبدأ التطبيق في استقصاء دوري لمعرفة آخر حالة.",
+   "reveal_at": "auto",
+   "duration": 12.0
+  },
+  {
+   "template": "section",
+   "id": "fea-designing--exercise-4-sequence-diagram-p03",
+   "kicker": "لماذا",
+   "kicker_en": "Why",
+   "title": "ما يضيفه المخطط",
+   "title_en": "What it adds",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "الحاوية لا تُظهر الترتيب",
+    "والتسلسل يظهره",
+    "فينكشف الفشل والبديل"
+   ],
+   "narration": "مخطط الحاويات يُظهر أن واجهة البرمجة تتصل بنظام الدفع، لكنه لا يُظهر ترتيب الخطوات ولا ما يحدث عند فشل الاتصال. والمخطط التسلسلي يكشف ذلك في سطر واحد. فقيمته في الأسئلة التي لا تجيب عنها المخططات الأعلى. وهذا سبب وجود المستوى الثالث.",
+   "reveal_at": "auto",
+   "duration": 12.0
+  },
+  {
+   "template": "closing",
+   "id": "fea-designing--exercise-4-sequence-diagram-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التمرين 4: الحل",
+   "title_en": "Exercise 4: Solution",
+   "title_px": 88,
+   "byline": "الدرس التالي · التمرين 4: الحل",
+   "url": "/book/frontend-architecture/designing/exercise-4-solution",
+   "note": "أساسيات معمارية الواجهات الأمامية — ماكسي فيريرا، المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+   "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن التمرين 4: الحل.",
+   "reveal_at": "auto",
+   "duration": 7
+  }
+ ]
+}

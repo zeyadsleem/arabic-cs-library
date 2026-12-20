@@ -26,6 +26,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--lab-rewrite-the-bad-claude-md-p01",
+      "duration": 36.55,
       "kicker": "المهمة",
       "kicker_en": "The task",
       "title": "أحكِم الملف أو احذف",
@@ -41,6 +42,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--lab-rewrite-the-bad-claude-md-p02",
+      "duration": 36.55,
       "kicker": "المحتوى",
       "kicker_en": "The content",
       "title": "خمس قواعد لا أقل",
@@ -56,6 +58,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--lab-rewrite-the-bad-claude-md-p03",
+      "duration": 35.17,
       "kicker": "القبول",
       "kicker_en": "Acceptance",
       "title": "كل بند يُفحص وحده",
@@ -71,6 +74,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--lab-rewrite-the-bad-claude-md-p04",
+      "duration": 39.31,
       "kicker": "الفحص",
       "kicker_en": "The check",
       "title": "ضربة واحدة ثم جولة",
@@ -86,6 +90,7 @@
     {
       "template": "closing",
       "id": "kinney-self-testing-ai-agents--lab-rewrite-the-bad-claude-md-p05",
+      "duration": 6.21,
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "الحل",

@@ -1,0 +1,169 @@
+{
+ "id": "go-production/interfaces-and-concurrency",
+ "book": "go-production",
+ "title": "When You Need Interfaces and Concurrency (الواجهات والتزامن: متى تحتاجهما فعلًا)",
+ "head_left": "Production grade Go from scratch (من الصفر إلى الإنتاج)",
+ "head_right": "Episode 28 · When You Need Interfaces and Concurrency (الحلقة الثامنة والعشرون: الواجهات والتزامن: متى تحتاجهما فعلًا)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 8.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "Production grade Go from scratch",
+   "eyebrow_en": "",
+   "title": "الواجهات والتزامن: متى تحتاجهما فعلًا",
+   "title_en": "When You Need Interfaces and Concurrency",
+   "title_px": 112,
+   "byline": "الحلقة الثامنة والعشرون · سبع وثلاثون حلقة",
+   "lede": "الحلقة الثامنة والعشرون: تجريد لا يخدم شيئًا، وتزامن مطلوب لأن اللغة تُسوَّق به.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "سبب مشروع للواجهة"
+    },
+    {
+     "value": "2",
+     "label": "سياقان مختلفان"
+    },
+    {
+     "value": "0",
+     "label": "تنفيذ ثانٍ للواجهة"
+    }
+   ],
+   "id": "go-production-interfaces-and-concurrency-p01",
+   "reveal_at": "auto",
+   "narration": "الحلقة الثامنة والعشرون تعالج عقبتين ذهنيتين: الضغط نحو تجريد كل حدّ بواجهة، والانطباع بأنك إن لم تستخدم المهام والقنوات فما جدوى كتابتك باللغة أصلًا. وكلتاهما تنشأ من خلط شيفرة المكتبات بشيفرة التطبيقات.",
+   "item_px": 34,
+   "item_pad": 18,
+   "duration": 22.07
+  },
+  {
+   "template": "section",
+   "kicker": "الضغط",
+   "kicker_en": "The pressure",
+   "title": "واجهة عند كل حدّ",
+   "title_en": "An interface at every edge",
+   "title_px": 96,
+   "items": [
+    "خدمة لها تنفيذ واحد",
+    "لا تنفيذ ثانٍ قادم",
+    "طبقة تجريد لا تخدم شيئًا"
+   ],
+   "id": "go-production-interfaces-and-concurrency-p02",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "إن قرأت ما يُكتب في المنتديات أو تصفّحت مستودعات مفتوحة، فستخرج بانطباع أن شيفرتك ليست اصطلاحية حتى تضع واجهة عند كل حدّ: خدمة مستخدمين؟ واجهة. مُرسل بريد؟ واجهة. وكل واحدة لها تنفيذ واحد، ولن يأتي ثانٍ، ومع ذلك تُكتب لأن هذا هو الأسلوب. والنتيجة طبقة تجريد لا تخدم شيئًا إلا شكل الشيفرة.",
+   "duration": 35.86
+  },
+  {
+   "template": "section",
+   "kicker": "المكتبة",
+   "kicker_en": "The library",
+   "title": "كاتب المكتبة يحتاج أكثر من تنفيذ",
+   "title_en": "A library author needs more than one",
+   "title_px": 80,
+   "items": [
+    "المكتبة لا تعرف من ينفّذ",
+    "تصف الواجهة وتطلب التنفيذ من الخارج",
+    "لهذا تكثر في المكتبة القياسية"
+   ],
+   "id": "go-production-interfaces-and-concurrency-p03",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "في المكتبات الواجهات ضرورية: من يكتب مكتبة مصادقة لا يعرف مزوّد المستخدم، فيصف الواجهة ويطلب التنفيذ من الخارج. ولهذا تجد الواجهات في كل مكان داخل المكتبة القياسية وفي أطر الخوادم وقواعد البيانات وأدوات الطرفية، لأن كاتب المكتبة يحتاج أكثر من تنفيذ، وهذا هو مبرّرها الوحيد.",
+   "duration": 31.03
+  },
+  {
+   "template": "section",
+   "kicker": "التطبيق",
+   "kicker_en": "The application",
+   "title": "حالة واحدة واضحة",
+   "title_en": "One clear case",
+   "title_px": 96,
+   "items": [
+    "الاختبار هو السبب",
+    "مستودع وهمي بدل قاعدة بيانات",
+    "خارج ذلك مرّر البنى كما هي"
+   ],
+   "id": "go-production-interfaces-and-concurrency-p04",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "في تطبيقك الواجهات ضرورية في حالة واحدة واضحة: الاختبار. إذا كانت خدمتك تعتمد على مستودع بيانات وتريد اختبارها بمستودع وهمي بدل قاعدة بيانات حقيقية، فالواجهة هي ما يجعل ذلك ممكنًا. أما خارج ذلك فمرّر البنى كما هي، فإن احتجت واجهة لاحقًا فاستخراجها من بنية موجودة عملية ميكانيكية سهلة.",
+   "duration": 33.1
+  },
+  {
+   "template": "section",
+   "kicker": "التزامن",
+   "kicker_en": "Concurrency",
+   "title": "لا تحتاج أن تقلق",
+   "title_en": "You need not worry",
+   "title_px": 96,
+   "items": [
+    "اللغة تُسوَّق بالتزامن",
+    "معظم الخدمات تعمل بلا مهام إضافية",
+    "المثال المعقّد ليس الحدّ الأدنى"
+   ],
+   "id": "go-production-interfaces-and-concurrency-p05",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "العقبة الثالثة هي الأشدّ إخافة: اللغة تُسوَّق كلغة عالية التزامن، فيشعر من يبدأ أنه إن لم يستخدم المهام والقنوات فما جدوى كتابته بها. ثم يفتح مستودعًا فيجد دالة تجمع خمسة معاملات وتفتح مهامًا لكل عامل، فيظنّ أن هذا هو المستوى المطلوب، وهو ليس كذلك.",
+   "duration": 30.34
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "Takeaway",
+   "title": "أزل التجريد لاحقًا",
+   "title_en": "Add abstraction later",
+   "title_px": 96,
+   "items": [
+    "التجريد الزائد يُلامس كل موضع",
+    "استخراج الواجهة سهل",
+    "إزالتها صعبة"
+   ],
+   "id": "go-production-interfaces-and-concurrency-p06",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "الفرق العملي أنّ استخراج واجهة من بنية موجودة عملية ميكانيكية سهلة، أما إزالة تجريد لا لزوم له فتُلامس كل موضع استُخدم فيه. ولهذا يبدأ التطبيق بالبنى المباشرة، ويُضاف التجريد عند الحاجة الحقيقية: الاختبار، أو تنفيذ ثانٍ معروف قادم، أو حدّ يتغيّر فعلًا.",
+   "duration": 28.97
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المكتبة القياسية وحقن الاعتماديات",
+   "title_en": "Leveraging standard library",
+   "title_px": 80,
+   "byline": "القسم التالي · المكتبة القياسية وحقن الاعتماديات",
+   "url": "/book/go-production/go/stdlib-and-di",
+   "note": "Production grade Go from scratch — Sriniously (YouTube playlist) (المصدر لا يذكر ترخيصًا)",
+   "id": "go-production-interfaces-and-concurrency-p07",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18,
+   "narration": "فإن أردت أن تعرف متى تكفي المكتبة القياسية ومتى تحتاج إطارًا، فالحلقة التالية تناقش هذه النصيحة.",
+   "duration": 11.03
+  }
+ ],
+ "provenance": {
+  "page": "content/go-production/go--interfaces-and-concurrency.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

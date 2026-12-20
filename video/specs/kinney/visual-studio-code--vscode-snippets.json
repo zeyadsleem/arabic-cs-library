@@ -26,6 +26,7 @@
     {
       "template": "section",
       "id": "kinney-visual-studio-code--vscode-snippets-p01",
+      "duration": 29.66,
       "kicker": "التعريف",
       "kicker_en": "The definition",
       "items": [
@@ -41,6 +42,7 @@
     {
       "template": "section",
       "id": "kinney-visual-studio-code--vscode-snippets-p02",
+      "duration": 33.1,
       "kicker": "المكسب الأول",
       "kicker_en": "The first gain",
       "items": [
@@ -56,6 +58,7 @@
     {
       "template": "section",
       "id": "kinney-visual-studio-code--vscode-snippets-p03",
+      "duration": 33.79,
       "kicker": "المكسب الثاني",
       "kicker_en": "The second gain",
       "items": [
@@ -71,6 +74,7 @@
     {
       "template": "section",
       "id": "kinney-visual-studio-code--vscode-snippets-p04",
+      "duration": 25.52,
       "kicker": "المكسب الثالث",
       "kicker_en": "The third gain",
       "items": [
@@ -86,6 +90,7 @@
     {
       "template": "section",
       "id": "kinney-visual-studio-code--vscode-snippets-p05",
+      "duration": 24.14,
       "kicker": "البنية",
       "kicker_en": "The structure",
       "items": [
@@ -101,6 +106,7 @@
     {
       "template": "closing",
       "id": "kinney-visual-studio-code--vscode-snippets-p06",
+      "duration": 6.9,
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "تمارين",

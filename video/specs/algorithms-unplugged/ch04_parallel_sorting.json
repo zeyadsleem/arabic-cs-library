@@ -1,0 +1,148 @@
+{
+  "id": "algorithms-unplugged/ch04_parallel_sorting",
+  "book": "algorithms-unplugged",
+  "title": "Parallel Sorting — The Need for Speed (الترتيب المتوازي — الحاجة إلى السرعة)",
+  "head_left": "Algorithms Unplugged (الخوارزميات بدون حاسوب)",
+  "head_right": "Chapter four (الفصل الرابع)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 9.0
+  },
+  "provenance": {
+    "page": "content/algorithms-unplugged/ch04_parallel_sorting--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "algorithms-unplugged-ch04-p01",
+      "eyebrow": "الفصل الرابع · البحث والترتيب",
+      "eyebrow_en": "Chapter four · Searching and sorting",
+      "title": "الترتيب المتوازي",
+      "title_en": "Parallel Sorting",
+      "title_px": 116,
+      "byline": "Rolf Wanka",
+      "lede": "من آلات فرز البطاقات المثقوبة إلى دوائر على رقاقة: الترتيب نفسه، لكن كل المقارنات في وقت واحد.",
+      "stats": "list",
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "من آلات هوليريث لفرز البطاقات المثقوبة إلى دوائر على رقاقة دقيقة: الفكرة واحدة، ترتيب سريع جدًا. الفصل يعرض شبكات من المقارنات تعمل كلها في الوقت نفسه، لا واحدة بعد أخرى، فتشترى السرعة بمساحة على الشريحة."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch04-p02",
+      "kicker": "الوحدة",
+      "kicker_en": "The unit",
+      "title": "المقارن",
+      "title_en": "The comparator",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "المقارن وحدة صغيرة بمدخلين ومخرجين: الأصغر يخرج على الأول والأكبر على الثاني. وبنسخ كثيرة منه نبني دائرة، والمقارنات المرسومة في العمود نفسه تُنفَّذ في اللحظة نفسها، فيصير الزمن عدد الأعمدة، لا عدد المقارنات الكلي."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch04-p03",
+      "kicker": "المثال",
+      "kicker_en": "The example",
+      "title": "ستة مقارنات وأربعة أسلاك",
+      "title_en": "Six comparators, four wires",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "مثال بأربعة أسلاك وستة مقارنات: أي متتالية تدخل، يخرج الأصغر على السلك الأعلى والأكبر على الأسفل، ويضمن المقارن الأخير ترتيب الوسطين. أربع خطوات متوازية تكفي لترتيب أربعة مفاتيح، ولا مقارن فيها زائد."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch04-p04",
+      "kicker": "لماذا لا يكفي الماضي",
+      "kicker_en": "Why the old algorithms do not transfer",
+      "title": "الدائرة تُرسم قبل الدخل",
+      "title_en": "The circuit is fixed before any input",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الترتيب بالدمج والترتيب السريع لا يُنقلان إلى دائرة مباشرة، لأن مواضع المقارنة فيهما تعتمد على الدخل نفسه، والدائرة يجب أن تُرسم قبل أن يصل أي مفتاح، فليس فيها قرار يُتخذ في وقت التشغيل."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch04-p05",
+      "kicker": "الحل",
+      "kicker_en": "The fix",
+      "title": "دائرة باتشر البيتونية",
+      "title_en": "Batcher's bitonic circuit",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "عام ألف وتسعمائة وثمانية وستين صمّم كينيث باتشر دائرة ترتيب ثابتة، تبني على فرق تسد: ترتّب نصفين ثم تدمجهما بدامج بيتوني، وعدد خطواتها المتوازية نصف لوغاريتم n في لوغاريتم n زائد واحد."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch04-p06",
+      "kicker": "الصحة",
+      "kicker_en": "Correctness",
+      "title": "مبدأ الصفر والواحد",
+      "title_en": "The zero-one principle",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "لا نحتاج لإثبات صحة الدائرة أن نجرّب كل المتتاليات: مبدأ الصفر والواحد يقول إن دائرة ترتّب كل متتالية من أصفار وآحاد لا غير، ترتّب كل متتالية من مفاتيح عشوائية، فيكفي فحص حالات قليلة."
+    },
+    {
+      "template": "takeaway",
+      "id": "algorithms-unplugged-ch04-p07",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "الثمن",
+      "title_en": "The price",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": "list",
+      "note": "بقية الفصل: تحليل الدامج البيتوني، وبرهان مبدأ الصفر والواحد، وقراءات إضافية.",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "الدائرة الثابتة تشتري السرعة بثمن: لا قرارات تعتمد على البيانات، بل مقارنات مثبّتة سلفًا، وخطوات متوازية تُقاس باللوغاريتم لا بعدد المفاتيح."
+    },
+    {
+      "template": "closing",
+      "id": "algorithms-unplugged-ch04-p08",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الترتيب الطوبولوجي — من أين أبدأ لإتمام قائمة مهامي؟",
+      "title_en": "Topological Sorting — Where Do I Start to Finish My To-Do List?",
+      "title_px": 96,
+      "byline": "القسم التالي · الترتيب الطوبولوجي — من أين أبدأ لإتمام قائمة مهامي؟",
+      "url": "/book/algorithms-unplugged/ch05_topological_sorting/index/",
+      "note": "Algorithms Unplugged — Berthold Vöcking, Helmut Alt, Martin Dietzfelbinger, Rüdiger Reischuk, Christian Scheideler, Heribert Vollmer, Dorothea Wagner (editors)",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "من ترتيب الأعداد إلى ترتيب المهام: الفصل التالي يأخذ الترتيب إلى قائمة مهام يومية، فيها اعتماديات وأسهم، ويسأل: بماذا نبدأ؟"
+    }
+  ]
+}

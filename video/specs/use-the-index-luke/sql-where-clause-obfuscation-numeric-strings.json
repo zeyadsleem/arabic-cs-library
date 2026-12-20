@@ -26,6 +26,7 @@
     {
       "template": "title",
       "id": "use-the-index-luke-sql-where-clause-obfuscation-numeric-strings-p01",
+      "duration": 15.86,
       "eyebrow": "خلط الأنواع",
       "eyebrow_en": "Mixing types",
       "title": "السلاسل الرقمية",
@@ -49,6 +50,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-where-clause-obfuscation-numeric-strings-p02",
+      "duration": 17.93,
       "kicker": "الصحيح",
       "kicker_en": "The right comparison",
       "title": "قارن سلسلة بسلسلة",
@@ -68,6 +70,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-where-clause-obfuscation-numeric-strings-p03",
+      "duration": 19.31,
       "kicker": "الخاطئ",
       "kicker_en": "The wrong comparison",
       "title": "قارن سلسلة برقم",
@@ -87,6 +90,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-where-clause-obfuscation-numeric-strings-p04",
+      "duration": 17.24,
       "kicker": "السبب",
       "kicker_en": "Why the index drops out",
       "title": "البحث على التحويل",
@@ -105,6 +109,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-where-clause-obfuscation-numeric-strings-p05",
+      "duration": 17.93,
       "kicker": "الحل",
       "kicker_en": "Turn it around",
       "title": "حوّل الطرف الآخر",
@@ -123,6 +128,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-where-clause-obfuscation-numeric-strings-p06",
+      "duration": 24.83,
       "kicker": "لماذا",
       "kicker_en": "Why the database converts",
       "title": "للرقم تمثيلات كثيرة",
@@ -141,6 +147,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-where-clause-obfuscation-numeric-strings-p07",
+      "duration": 20,
       "kicker": "فرق دلالي",
       "kicker_en": "Not only performance",
       "title": "تمثيل واحد أم كلها",
@@ -159,6 +166,7 @@
     {
       "template": "takeaway",
       "id": "use-the-index-luke-sql-where-clause-obfuscation-numeric-strings-p08",
+      "duration": 21.38,
       "eyebrow": "الدرس الباقي",
       "eyebrow_en": "The lesson that stays",
       "title": "قارن دائمًا كنص",

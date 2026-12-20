@@ -25,6 +25,7 @@
     {
       "template": "title",
       "id": "patterns-dev-progressive-hydration-p01",
+      "duration": 19.31,
       "eyebrow": "أنماط العرض",
       "eyebrow_en": "Rendering patterns",
       "title": "الترطيب التدريجي",
@@ -52,6 +53,7 @@
     {
       "template": "section",
       "id": "patterns-dev-progressive-hydration-p02",
+      "duration": 25.52,
       "kicker": "الكلفة",
       "kicker_en": "The cost",
       "title": "صفحة تبدو كاملة وهي معطلة",
@@ -70,6 +72,7 @@
     {
       "template": "section",
       "id": "patterns-dev-progressive-hydration-p03",
+      "duration": 31.72,
       "kicker": "أرقام",
       "kicker_en": "Numbers",
       "title": "ماذا يعني الترطيب دفعة واحدة",
@@ -88,6 +91,7 @@
     {
       "template": "section",
       "id": "patterns-dev-progressive-hydration-p04",
+      "duration": 35.17,
       "kicker": "شكل التقنية",
       "kicker_en": "The shape",
       "title": "خمسة شروط",
@@ -106,6 +110,7 @@
     {
       "template": "section",
       "id": "patterns-dev-progressive-hydration-p05",
+      "duration": 28.28,
       "kicker": "الأنماط",
       "kicker_en": "The modes",
       "title": "انتقائي وظهور وتفاعل",
@@ -124,6 +129,7 @@
     {
       "template": "takeaway",
       "id": "patterns-dev-progressive-hydration-p06",
+      "duration": 20.69,
       "eyebrow": "خلاصة الدرس",
       "eyebrow_en": "What stays with you",
       "title": "رطّب ما يهم أولًا",
@@ -141,6 +147,7 @@
     },
     {
       "id": "patterns-dev-react--progressive-hydration-closing",
+      "duration": 11.72,
       "template": "closing",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",

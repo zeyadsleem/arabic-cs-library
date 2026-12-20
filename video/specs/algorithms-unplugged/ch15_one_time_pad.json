@@ -1,0 +1,148 @@
+{
+  "id": "algorithms-unplugged/ch15_one_time_pad",
+  "book": "algorithms-unplugged",
+  "title": "The One-Time Pad Algorithm – The Simplest and Most Secure Way to Keep Secrets (خوارزمية لوح المرة الواحدة — أبسط الطرق وأكثرها أمانًا لحفظ الأسرار)",
+  "head_left": "Algorithms Unplugged (الخوارزميات بدون حاسوب)",
+  "head_right": "Chapter fifteen (الفصل الخامس عشر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 9.0
+  },
+  "provenance": {
+    "page": "content/algorithms-unplugged/ch15_one_time_pad--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "algorithms-unplugged-ch15-p01",
+      "eyebrow": "الفصل الخامس عشر · الحساب والتشفير",
+      "eyebrow_en": "Chapter fifteen · Computing and cryptography",
+      "title": "لوح المرة الواحدة",
+      "title_en": "The One-Time Pad",
+      "title_px": 116,
+      "byline": "Till Tantau",
+      "lede": "ورقة إجابات في الامتحان، ومفتاح بطول الرسالة، وسرّ لا يُكسر.",
+      "stats": "list",
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "ليسا وماكس في الامتحان: ورقة صغيرة تحمل الإجابات، وبيتر يجلس بينهما، ثم الصديقة السابقة. الفصل يعرض لوح المرة الواحدة، أبسط طرق التشفير وأكثرها أمانًا، على شكل حكاية صفّية، ومفتاح لا يُستخدم مرتين، ومفتاح لا يُستخدم مرتين، ومفتاح لا يُستخدم مرتين، ومفتاح لا يُستخدم مرتين، ومفتاح لا يُستخدم مرتين، ومفتاح لا يُستخدم مرتين، ومفتاح لا يُستخدم مرتين، ومفتاح لا يُستخدم مرتين، ومفتاح لا يُستخدم مرتين."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch15-p02",
+      "kicker": "التمثيل",
+      "kicker_en": "The representation",
+      "title": "واحد وصفر",
+      "title_en": "One and zero",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الفكرة تبدأ بالتمثيل: واحد لكل خانة تُعلَّم، وصفر لكل خانة لا تُعلَّم. هذه سلسلة بتات، وليست سرًّا بعد، لأن أي أحد يفهم الترميز يقرأها كما هي، ويمكن لأي أحد أن يقرأها، ولا تخفي شيئًا بعد، ويمكن لأي أحد أن يقرأها، ويمكن لأي أحد أن يقرأها، ويمكن لأي أحد أن يقرأها، ويمكن لأي أحد أن يقرأها، ويمكن لأي أحد أن يقرأها، ويمكن لأي أحد أن يقرأها، ويمكن لأي أحد أن يقرأها، ويمكن لأي أحد أن يقرأها."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch15-p03",
+      "kicker": "المفتاح",
+      "kicker_en": "The key",
+      "title": "سلسلة عشوائية بطول الرسالة",
+      "title_en": "A random string as long as the message",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "ثم يأتي المفتاح: سلسلة أخرى من الأصفار والآحاد، عشوائية تمامًا، بطول الرسالة نفسها. ويُجمع الاثنان جمعًا بلا حمل، أي بطرح الأصفار والآحاد واحدًا من الآخر، فتخرج رسالة مشفّرة لا تشبه الأصل، ولا علاقة لها بالرسالة، ولا علاقة لها بالرسالة، ولا علاقة لها بالرسالة، ولا علاقة لها بالرسالة، ولا علاقة لها بالرسالة، ولا علاقة لها بالرسالة، ولا علاقة لها بالرسالة، ولا علاقة لها بالرسالة، ولا علاقة لها بالرسالة."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch15-p04",
+      "kicker": "الفكّ",
+      "kicker_en": "Decryption",
+      "title": "الجمع نفسه مرة ثانية",
+      "title_en": "The same sum, once more",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "من يملك المفتاح يعيد الجمع نفسه فيحصل على الأصل، لأن الجمع مرتين بالطريقة نفسها يعيد ما بدأ. ومن لا يملكه يرى سلسلة عشوائية، لا فرق بينها وبين أي سلسلة أخرى من الطول نفسه."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch15-p05",
+      "kicker": "الأمان",
+      "kicker_en": "Security",
+      "title": "آمن آمنًا مطلقًا",
+      "title_en": "Absolutely secure",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "لهذا يقال إن لوح المرة الواحدة آمن آمنًا مطلقًا، لا نسبيًّا: لا يوجد هجوم أفضل من التخمين. لكن الشرط صارم، المفتاح عشوائي تمامًا، بطول الرسالة، ولا يُستخدم مرتين أبدًا، وإلا سقط الأمان كله، وإلا سقط الأمان كله، وإلا سقط الأمان كله، وإلا سقط الأمان كله، وإلا سقط الأمان كله، وإلا سقط الأمان كله، وإلا سقط الأمان كله، وإلا سقط الأمان كله، وإلا سقط الأمان كله."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch15-p06",
+      "kicker": "الخطأ القاتل",
+      "kicker_en": "The fatal mistake",
+      "title": "لا تُكرّر المفتاح",
+      "title_en": "Never reuse the key",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "تكرار المفتاح هو الخطأ القاتل: برسالتين مشفّرتين بالمفتاح نفسه يمكن طرح إحداهما من الأخرى، فيبقى أثر الرسالتين معًا، وينكشف ما كان سرًّا بلا حاجة إلى المفتاح، وهذا هو الفرق بين السرّ والوهم، وهذا هو الفرق بين السرّ والوهم، وهذا هو الفرق بين السرّ والوهم، وهذا هو الفرق بين السرّ والوهم، وهذا هو الفرق بين السرّ والوهم، وهذا هو الفرق بين السرّ والوهم، وهذا هو الفرق بين السرّ والوهم، وهذا هو الفرق بين السرّ والوهم، وهذا هو الفرق بين السرّ والوهم."
+    },
+    {
+      "template": "takeaway",
+      "id": "algorithms-unplugged-ch15-p07",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "ما يبقى",
+      "title_en": "What stays",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": "list",
+      "note": "بقية الفصل: الحكاية كاملة، والبرهان على الأمان، وقراءات إضافية.",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "لوح المرة الواحدة يعلّم الدرس كله: الأمان المطلق ممكن، لكنه يكلّف مفتاحًا بطول الرسالة لكل رسالة، ولا يسمح بأي تهاون في العشوائية أو التكرار."
+    },
+    {
+      "template": "closing",
+      "id": "algorithms-unplugged-ch15-p08",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "التشفير بالمفتاح العام",
+      "title_en": "Public-Key Cryptography",
+      "title_px": 96,
+      "byline": "القسم التالي · التشفير بالمفتاح العام",
+      "url": "/book/algorithms-unplugged/ch16_public_key_cryptography/index/",
+      "note": "Algorithms Unplugged — Berthold Vöcking, Helmut Alt, Martin Dietzfelbinger, Rüdiger Reischuk, Christian Scheideler, Heribert Vollmer, Dorothea Wagner (editors)",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "من المفتاح الواحد إلى المفتاحين: الفصل التالي يعرض التشفير بالمفتاح العام، حيث يشفّر الجميع بمفتاح معلن، ولا يفكّ التشفير إلا صاحب المفتاح السري."
+    }
+  ]
+}

@@ -55,7 +55,7 @@ def rows():
 def card_sites():
     """{card id: the page the film sits on}, which is the key the gate prints."""
     out = {}
-    for p in glob.glob(os.path.join(REPO, 'video', 'specs', '*', '*.json')):
+    for p in glob.glob(os.path.join(REPO, 'video', 'specs', '**', '*.json'), recursive=True):
         try:
             d = json.load(open(p, encoding='utf-8'))
         except Exception:

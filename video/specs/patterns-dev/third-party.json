@@ -25,6 +25,7 @@
     {
       "template": "title",
       "id": "patterns-dev-third-party-p01",
+      "duration": 18.62,
       "eyebrow": "أنماط الأداء",
       "eyebrow_en": "Performance patterns",
       "title": "تحسين تحميل الأطراف الثالثة",
@@ -52,6 +53,7 @@
     {
       "template": "section",
       "id": "patterns-dev-third-party-p02",
+      "duration": 26.21,
       "kicker": "التعريف",
       "kicker_en": "The definition",
       "title": "ما يُعدّ طرفًا ثالثًا",
@@ -70,6 +72,7 @@
     {
       "template": "section",
       "id": "patterns-dev-third-party-p03",
+      "duration": 34.48,
       "kicker": "لماذا يبطئ",
       "kicker_en": "Why it slows you down",
       "title": "أربعة أسباب",
@@ -88,6 +91,7 @@
     {
       "template": "section",
       "id": "patterns-dev-third-party-p04",
+      "duration": 31.03,
       "kicker": "القياس أولًا",
       "kicker_en": "Measure first",
       "title": "اعرف أي سكربت يضرّك",
@@ -106,6 +110,7 @@
     {
       "template": "section",
       "id": "patterns-dev-third-party-p05",
+      "duration": 34.48,
       "kicker": "التحسين",
       "kicker_en": "The optimization",
       "title": "استبدل أو رتّب التحميل",
@@ -124,6 +129,7 @@
     {
       "template": "takeaway",
       "id": "patterns-dev-third-party-p06",
+      "duration": 23.45,
       "eyebrow": "خلاصة الدرس",
       "eyebrow_en": "What stays with you",
       "title": "قِس، ثم أجّل",
@@ -141,6 +147,7 @@
     },
     {
       "id": "patterns-dev-vanilla--third-party-closing",
+      "duration": 11.03,
       "template": "closing",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",

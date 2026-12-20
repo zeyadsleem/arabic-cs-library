@@ -26,6 +26,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--performance-budgets-as-a-feedback-loop-p01",
+      "duration": 24.14,
       "kicker": "الخطأ",
       "kicker_en": "The error",
       "title": "يعمل، ويبدو صحيحًا، وصار أبطأ",
@@ -41,6 +42,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--performance-budgets-as-a-feedback-loop-p02",
+      "duration": 28.97,
       "kicker": "الميزانية",
       "kicker_en": "The budget",
       "title": "رخيصة ومملّة وقابلة للفرض",
@@ -56,6 +58,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--performance-budgets-as-a-feedback-loop-p03",
+      "duration": 44.14,
       "kicker": "لماذا",
       "kicker_en": "Why separately",
       "title": "اللقطات تقول ما تغيّر، لا ما ثقل",
@@ -71,6 +74,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--performance-budgets-as-a-feedback-loop-p04",
+      "duration": 29.66,
       "kicker": "الحدّ",
       "kicker_en": "The limit",
       "title": "رقمان لا منصة",
@@ -86,6 +90,7 @@
     {
       "template": "closing",
       "id": "kinney-self-testing-ai-agents--performance-budgets-as-a-feedback-loop-p05",
+      "duration": 10.34,
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "ملفّات الفشل: ما يحتاجه الوكلاء فعلًا من بناء أحمر",

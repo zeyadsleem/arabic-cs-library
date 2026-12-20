@@ -1,0 +1,246 @@
+{
+ "id": "database-foundations/model-conceptueel",
+ "book": "database-foundations",
+ "title": "Conceptual data model (نموذج البيانات المفاهيمي)",
+ "head_left": "Database Foundations (أسس قواعد البيانات)",
+ "head_right": "Chapter 5 · Conceptual data model (الفصل الخامس: نموذج البيانات المفاهيمي)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/database-foundations/model-conceptueel--index.md",
+  "read_from": "the served film, read frame by frame at 4 fps: card boundaries from the frame-to-frame difference, every card's text read off its own frame, every scene's narration the caption cues that start inside that cut",
+  "rebuild_guard": "Reconstruction of a film that is already served: scenes and durations are the film's, not the page's.",
+  "coverage": "the film carries the page's argument, not its exercise sets: exercises are done, not watched, so the exercise sections stay on the page and are not filmed (model-conceptueel-oefeningen is filmed because its page is the exercises)"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "الفصل الخامس",
+   "eyebrow_en": "Chapter five",
+   "title": "نموذج البيانات المفاهيمي",
+   "title_en": "Conceptual data model",
+   "title_px": 96,
+   "byline": "الفصل الخامس",
+   "lede": "قبل أن تكتب جدولًا واحدًا، ترسم ما تريد أن تعرفه عن العالم. هذا الفصل يعطيك التدوين الذي ترسم به، وطريقة قراءة نص المسألة وتحويله إلى مخطط.",
+   "stats": [
+    {
+     "value": "1976",
+     "label": "السنة التي ظهر فيها التدوين"
+    },
+    {
+     "value": "3",
+     "label": "مكوّنات: كيان وخاصية وعلاقة"
+    }
+   ],
+   "narration": "قبل أن نكتب جدولًا واحدًا، نرسم ما نريد أن نعرفه عن العالم، ونتعلّم التدوين الذي نرسم به.",
+   "reveal_at": "auto",
+   "duration": 12.75,
+   "id": "dbf-model-conceptueel-p01"
+  },
+  {
+   "template": "section",
+   "kicker": "السؤال الأول",
+   "kicker_en": "The first question",
+   "title": "ما الذي يجيب عنه النموذج؟",
+   "title_en": "What the model answers",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "يجيب عن سؤال: ما المعلومات ذات الصلة بتطبيقنا؟",
+    "تمثيل يقرأه جمهور واسع، لا المهندس وحده",
+    "والتدوين: مخطط الكيانات والعلاقات",
+    "طوّره بيتر تشن عام 1976 ثم وُسّع بعده"
+   ],
+   "narration": "النموذج المفاهيمي يجيب عن سؤال واحد: ما المعلومات ذات الصلة بتطبيقنا؟ وهو تمثيل يقرأه جمهور واسع، لا المهندس وحده. نرسمه بمخطط الكيانات والعلاقات، وقد طوّره بيتر تشن عام ألف وتسعمئة وستة وسبعين.",
+   "reveal_at": "auto",
+   "duration": 20.0,
+   "id": "dbf-model-conceptueel-p02"
+  },
+  {
+   "template": "section",
+   "kicker": "المكوّن الأول",
+   "kicker_en": "The first component",
+   "title": "الكيان ونوع الكيان",
+   "title_en": "Entity and entity type",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "الكيان شيء موجود في العالم الحقيقي",
+    "ونوع الكيان مجموعة من الكيانات المتشابهة",
+    "اسمه في المفرد وبحرف كبير: Customer",
+    "والكيان الضعيف لا يوجد إلا بملكية غيره"
+   ],
+   "narration": "الكيان شيء موجود في العالم الحقيقي: شخص أو مدينة أو سيارة. ونوع الكيان مجموعة كيانات متشابهة، نسمّيه في المفرد وبحرف كبير، مثل عميل أو سيارة. والكيان الضعيف لا يوجد إلا بملكية غيره.",
+   "reveal_at": "auto",
+   "duration": 20.75,
+   "id": "dbf-model-conceptueel-p03"
+  },
+  {
+   "template": "section",
+   "kicker": "المكوّن الثاني",
+   "kicker_en": "The second component",
+   "title": "الخاصية",
+   "title_en": "The attribute",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "الخاصية صفة واحدة نحفظها لكل كيان",
+    "وتُرسم بيضاويًا موصولًا بنوع الكيان",
+    "ومجال الخاصية لا يُرسم في المخطط",
+    "مفتاحية، ومشتقة، ومركبة، ومتعددة القيم"
+   ],
+   "narration": "نوع الكيان وحده صندوق فارغ. الخواص هي ما نحفظه عن كل كيان: الاسم وتاريخ الميلاد ومحل الإقامة. وتُرسم بيضاوية موصولة بالمستطيل. ومجال الخاصية لا يُرسم، والخاصية لا تُشارك بين نوعَي كيان.",
+   "reveal_at": "auto",
+   "duration": 22.25,
+   "id": "dbf-model-conceptueel-p04"
+  },
+  {
+   "template": "section",
+   "kicker": "المكوّن الثالث",
+   "kicker_en": "The third component",
+   "title": "العلاقة",
+   "title_en": "The relationship",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "العلاقة تربط نوعَي كيان وتعطي الرابط اسمًا",
+    "وتُرسم معيّنًا",
+    "ونوع كيان معزول يعني علاقة مفقودة"
+   ],
+   "narration": "المعلومات تنشأ حين نصل البيانات بعضها ببعض. العلاقة تربط نوعَي كيان وتعطي الرابط اسمًا، مثل يشتري بين العميل والمنتج، وتُرسم معيّنًا. ونوع الكيان المعزول يدل على علاقة مفقودة.",
+   "reveal_at": "auto",
+   "duration": 19.25,
+   "id": "dbf-model-conceptueel-p05"
+  },
+  {
+   "template": "section",
+   "kicker": "ما تحذفه",
+   "kicker_en": "What to leave out",
+   "title": "التكرار",
+   "title_en": "Redundancy",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "التكرار: معلومة يمكن اشتقاقها من غيرها",
+    "فعلاقة تربط العميل بالكراج زائدة",
+    "لكن علاقة الزيارة ليست زائدة، فقد لا تنتهي بشراء"
+   ],
+   "narration": "الغرض أبسط تمثيل ممكن. والتكرار أن نضيف معلومة يمكن اشتقاقها من غيرها. فإذا عرفنا من اشترى ماذا ومن باعها، فلا حاجة لعلاقة تربط العميل بالكراج. لكن الزيارة ليست زائدة، فقد لا تنتهي بشراء.",
+   "reveal_at": "auto",
+   "duration": 20.5,
+   "id": "dbf-model-conceptueel-p06"
+  },
+  {
+   "template": "section",
+   "kicker": "كم نوعًا تربط؟",
+   "kicker_en": "How many it joins",
+   "title": "درجة العلاقة",
+   "title_en": "The degree of a relationship",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "الدرجة عدد أنواع الكيانات التي تربطها العلاقة",
+    "أحادية: نوع كيان يشير إلى نفسه",
+    "وثنائية: الحالة الغالبة",
+    "وثلاثية تُستبدل أحيانًا بنوع كيان"
+   ],
+   "narration": "درجة العلاقة عدد أنواع الكيانات التي تربطها. أحادية مثل متزوج من، وثنائية مثل طيار رحلة، وثلاثية مثل يصف بين مريض وطبيب ودواء. ويمكن استبدال الثلاثية بنوع كيان وصفة بثلاث علاقات ثنائية.",
+   "reveal_at": "auto",
+   "duration": 23.25,
+   "id": "dbf-model-conceptueel-p07"
+  },
+  {
+   "template": "section",
+   "kicker": "أدقّ جزء",
+   "kicker_en": "The sharpest part",
+   "title": "التعددية",
+   "title_en": "Cardinality",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "زوج على طرف كل نوع كيان: حد أدنى وحد أعلى",
+    "الحد الأدنى صفر اختياري، وواحد إلزامي",
+    "والحد الأعلى واحد أو أكثر",
+    "والخطأ هنا يفسد النموذج المنطقي بعده"
+   ],
+   "narration": "التعددية تحدّد كم كيانًا يمكن أن يرتبط. تُكتب زوجًا: حد أدنى وحد أعلى. فصفر اختياري، وواحد إلزامي. والحد الأعلى واحد أو أكثر. والخطأ هنا يفسد النموذج المنطقي بعده.",
+   "reveal_at": "auto",
+   "duration": 20.5,
+   "id": "dbf-model-conceptueel-p08"
+  },
+  {
+   "template": "section",
+   "kicker": "النموذج الموسّع",
+   "kicker_en": "The extended model",
+   "title": "الأنواع الفرعية والفائقة",
+   "title_en": "Subtypes and supertypes",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "النوع الفرعي يرث خواص النوع الفائق وعلاقاته",
+    "ودائرة فيها O للمتداخلة أو D للمنفصلة",
+    "وخط مزدوج للوراثة الكلية، ومفرد للاختيارية",
+    "والتعميم والتخصيص وجهان لعملية واحدة"
+   ],
+   "narration": "وُسّع المخطط لحالات أعقد. النوع الفرعي يرث خواص نوع فائق وعلاقاته ويزيد عليها، مثل الموظف المؤقت والدائم. وتُرسم دائرة فيها O للمتداخلة أو D للمنفصلة، وخط مزدوج للوراثة الكلية.",
+   "reveal_at": "auto",
+   "duration": 19.5,
+   "id": "dbf-model-conceptueel-p09"
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "ما تحمله معك",
+   "eyebrow_en": "What you keep",
+   "title": "طريقك إلى المخطط",
+   "title_en": "The way to a diagram",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 17,
+   "items": [
+    "ابحث عن الأسماء في النص: هذه مرشّحات أنواع الكيانات",
+    "واسأل عن كل اسم: هل نحتفظ عنه بمعلومات؟",
+    "واربط الأنواع بعلاقات مسمّاة، وحدّد التعددية",
+    "واحذف كل ما يمكن اشتقاقه من غيره"
+   ],
+   "narration": "واسأل عن كل اسم: هل نحفظ عنه معلومات، وهل يوجد منه أكثر من واحد؟ ثم اربط بعلاقات مسمّاة، وحدّد التعددية، واحذف ما يمكن اشتقاقه.",
+   "reveal_at": "auto",
+   "duration": 19.5,
+   "id": "dbf-model-conceptueel-p10"
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "نموذج البيانات المفاهيمي: تمارين",
+   "title_en": "Conceptual data model: exercises",
+   "title_px": 84,
+   "byline": "الفصل السادس · نموذج البيانات المفاهيمي: تمارين",
+   "url": "/book/database-foundations/model-conceptueel-oefeningen/index/",
+   "note": "Database Foundations — Steven Engels, Jan Van Hee and Bram Van Impe (المصدر لا يذكر ترخيصًا)",
+   "narration": "وفي الفصل السادس نطبّق هذا كله: نادي الشباب، وشركة تأجير السيارات، والمكتبة.",
+   "reveal_at": "auto",
+   "duration": 10.25,
+   "id": "dbf-model-conceptueel-p11"
+  }
+ ]
+}

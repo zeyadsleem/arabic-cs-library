@@ -26,6 +26,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--dead-code-detection-p01",
+      "duration": 35.17,
       "kicker": "العادة",
       "kicker_en": "The habit",
       "title": "يضيفون ولا يطرحون",
@@ -41,6 +42,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--dead-code-detection-p02",
+      "duration": 34.48,
       "kicker": "السبب",
       "kicker_en": "The cause",
       "title": "ليس فشلًا أخلاقيًّا",
@@ -56,6 +58,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--dead-code-detection-p03",
+      "duration": 32.41,
       "kicker": "الجواب",
       "kicker_en": "The answer",
       "title": "بوابة لا مهمة تنظيف",
@@ -71,6 +74,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--dead-code-detection-p04",
+      "duration": 50.34,
       "kicker": "الأدوات",
       "kicker_en": "The tools",
       "title": "شاملة ومعمارية",
@@ -86,6 +90,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--dead-code-detection-p05",
+      "duration": 29.66,
       "kicker": "التشغيل الأول",
       "kicker_en": "The first run",
       "title": "دستة نتائج وأقلها كاذب",
@@ -101,6 +106,7 @@
     {
       "template": "closing",
       "id": "kinney-self-testing-ai-agents--dead-code-detection-p06",
+      "duration": 8.28,
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "مختبر",

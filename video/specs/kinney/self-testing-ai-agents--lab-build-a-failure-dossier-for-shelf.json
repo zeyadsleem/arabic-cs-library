@@ -26,6 +26,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--lab-build-a-failure-dossier-for-shelf-p01",
+      "duration": 24.83,
       "kicker": "المختبر",
       "kicker_en": "The lab",
       "title": "أضف البنية واكسر اختبارًا",
@@ -41,6 +42,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--lab-build-a-failure-dossier-for-shelf-p02",
+      "duration": 40.69,
       "kicker": "المخرجات",
       "kicker_en": "The outputs",
       "title": "أربعة ملفات تحت التقرير",
@@ -56,6 +58,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--lab-build-a-failure-dossier-for-shelf-p03",
+      "duration": 28.97,
       "kicker": "التهيئة",
       "kicker_en": "The config",
       "title": "ثلاثة مُبلِّغات بأدوار مختلفة",
@@ -71,6 +74,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--lab-build-a-failure-dossier-for-shelf-p04",
+      "duration": 36.55,
       "kicker": "السؤال",
       "kicker_en": "The question",
       "title": "لماذا الاحتفاظ عند الفشل فقط",
@@ -86,6 +90,7 @@
     {
       "template": "closing",
       "id": "kinney-self-testing-ai-agents--lab-build-a-failure-dossier-for-shelf-p05",
+      "duration": 5.52,
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "الحل",

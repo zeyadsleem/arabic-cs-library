@@ -1,0 +1,148 @@
+{
+  "id": "algorithms-unplugged/ch23_numbers_into_words",
+  "book": "algorithms-unplugged",
+  "title": "Converting Numbers into English Words (تحويل الأعداد إلى كلمات إنجليزية)",
+  "head_left": "Algorithms Unplugged (الخوارزميات بدون حاسوب)",
+  "head_right": "Chapter twenty-three (الفصل الثالث والعشرون)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 9.0
+  },
+  "provenance": {
+    "page": "content/algorithms-unplugged/ch23_numbers_into_words--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "algorithms-unplugged-ch23-p01",
+      "eyebrow": "الفصل الثالث والعشرون · التخطيط والتنسيق",
+      "eyebrow_en": "Chapter twenty-three · Planning and coordination",
+      "title": "تحويل الأعداد إلى كلمات",
+      "title_en": "Converting Numbers into Words",
+      "title_px": 116,
+      "byline": "Lothar Schmitz",
+      "lede": "ثلاثون ألفًا ومئتان وأربعة وستون: كيف ينطق البرنامج رقمًا إنكليزيًّا صحيحًا؟",
+      "stats": "list",
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "مبلغ من المال يُنطق كلمات، ورقم هاتف يُنطق أرقامًا، ومسافة على نظام تحديد المواقع تُنطق كلمات. الفصل يأخذ مسألة تبدو لغوية، ويبيّن أنها تجزئة إلى خانات وتعاود على أجزاء العدد، كأي مسألة حسابية."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch23-p02",
+      "kicker": "المسألة",
+      "kicker_en": "The problem",
+      "title": "عدد يُقرأ كلمات",
+      "title_en": "A number read aloud",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "المطلوب دالة تأخذ عددًا صحيحًا وتعطي كلماته الإنجليزية كما تُنطق: واحد وثلاثون ألفًا ومئتان وأربعة وستون. والقاعدة ليست اعتباطية، بل تتبع بنية العدد العشرية: مئات وعشرات وآحاد، ثم مجموعات من ثلاث خانات."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch23-p03",
+      "kicker": "التجزئة",
+      "kicker_en": "Decomposition",
+      "title": "ثلاث خانات في كل مجموعة",
+      "title_en": "Three digits per group",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "نقسم العدد إلى مجموعات من ثلاث خانات، ولكل مجموعة اسم: ألف، ومليون، ومليار. ثم ننطق كل مجموعة بالطريقة نفسها، ونضيف اسم مرتبتها. وبهذا يعمل البرنامج على أعداد ضخمة بقاعدة صغيرة لا تتغيّر."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch23-p04",
+      "kicker": "التعاود",
+      "kicker_en": "Recursion",
+      "title": "الدالة تستدعي نفسها",
+      "title_en": "The function calls itself",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الدالة تعاودية: لتنطق عددًا كبيرًا تنطق مجموعته الأولى ثم اسم مرتبتها ثم الباقي. وكل نداء يعمل على عدد أصغر، والحالة القاعدية عدد من ثلاث خانات أو أقل، فتتوقف السلسلة عندها بلا شرط آخر."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch23-p05",
+      "kicker": "التفاصيل",
+      "kicker_en": "The details",
+      "title": "عشرات شاذة ووصلات",
+      "title_en": "Irregular tens and hyphens",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "في الإنكليزية تفاصيل لا تُشتق بقاعدة: أحد عشر واثنا عشر لا يقولان عشرة وواحدًا، والعشرات تُوصل بشرطة، وتُستخدم «and» بعد المئات في البريطانية دون الأمريكية. وكل هذا يجب أن يكون في الجداول لا في الحساب."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch23-p06",
+      "kicker": "الاختبار",
+      "kicker_en": "Testing",
+      "title": "حدود وحالات شاذة",
+      "title_en": "Boundaries and edge cases",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "المسألة تُختبر عند الحدود: صفر، وواحد، وعشرة، وأحد عشر، ومئة، وألف، ومليون. فهذه المواضع هي التي يخطئ فيها البرنامج عادة، لا في الأعداد العادية التي تبدو سهلة، ولهذا تُختبر أولًا، وما بينها من الأعداد يمرّ سريعًا."
+    },
+    {
+      "template": "takeaway",
+      "id": "algorithms-unplugged-ch23-p07",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "ما يبقى",
+      "title_en": "What stays",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": "list",
+      "note": "بقية الفصل: الشيفرة كاملة، وجداول الكلمات، وحالات الاختبار.",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "المسألة اللغوية صارت حسابية حين عرفنا بنية العدد: مجموعات من ثلاث خانات، وأسماء مراتب، وجداول للشواذ. وما بقي ليس إلا تعاودًا وتجربة عند الحدود."
+    },
+    {
+      "template": "closing",
+      "id": "algorithms-unplugged-ch23-p08",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الأغلبية — من يُنتخب ممثلًا للصف؟",
+      "title_en": "Majority – Who Gets Elected Class Rep?",
+      "title_px": 96,
+      "byline": "القسم التالي · الأغلبية — من يُنتخب ممثلًا للصف؟",
+      "url": "/book/algorithms-unplugged/ch24_majority/index/",
+      "note": "Algorithms Unplugged — Berthold Vöcking, Helmut Alt, Martin Dietzfelbinger, Rüdiger Reischuk, Christian Scheideler, Heribert Vollmer, Dorothea Wagner (editors)",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "من الكلمات إلى الأصوات: الفصل التالي يسأل هل حصل مرشّح على أكثر من نصف الأصوات، ويبيّن أن لذلك طريقة أسرع من عدّ كل صوت لكل مرشّح."
+    }
+  ]
+}

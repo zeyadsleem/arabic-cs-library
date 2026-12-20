@@ -227,13 +227,71 @@ def retake(entry, spec, poster, work, log):
                 "poster_vs_a": back_a, "poster_vs_b": back_b}
 
 
+def stat_warnings(specs_dir):
+    """Every stats entry that is not a {value, label} pair, named page by page.
+
+    A bare string in a title card is a fault in the spec, not a shape the renderer should
+    accept: it prints a number with no label, and nobody learns until a film is cut from it.
+    The renderer draws it so a full run can finish; this list is what gets it fixed, so it
+    names the page, the spec file and the entry, and says whether the page is filmed.
+
+    This walks the spec directory rather than the video map, because a spec for a page that
+    has no film yet is not wired in the map and is the cheapest one to fix: the fault is
+    found here before the film exists rather than after it is cut.
+    """
+    vm = json.load(open(os.path.join(REPO, "src/lib/video-map.json"), encoding="utf-8"))["videos"]
+    out = []
+    for path in sorted(glob.glob(os.path.join(specs_dir, "**/*.json"), recursive=True)):
+        try:
+            spec = json.load(open(path, encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        page = (spec.get("provenance") or {}).get("page") or ""
+        key = key_for_page(page) or page
+        entry = vm.get(key_for_page(page) or "", {})
+        for i, scene in enumerate(spec.get("scenes") or []):
+            for j, item in sl.stat_faults(scene):
+                out.append({"page": key, "spec": os.path.relpath(path, REPO),
+                            "scene": i, "entry": "stats[%s]" % j, "value": repr(item),
+                            "film": bool(entry.get("src"))})
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--specs", default=os.path.join(REPO, "video/specs"))
     ap.add_argument("--only", default="", help="one map key")
+    ap.add_argument("--changed", nargs="?", const="HEAD^", default="",
+                    help="only the posters whose file changed against this git ref (default HEAD^); "
+                         "a full run renders every poster and takes minutes")
     ap.add_argument("--retake", action="store_true")
     ap.add_argument("--json", action="store_true")
     args = ap.parse_args()
+
+    changed = None
+    if args.changed:
+        out = subprocess.run(["git", "-C", REPO, "diff", "--name-only", args.changed, "--", "static"],
+                             capture_output=True, text=True)
+        if out.returncode != 0:
+            print("check_posters: cannot read the diff against %r: %s"
+                  % (args.changed, out.stderr.strip()), flush=True)
+            return 2
+        changed = {os.path.join(REPO, p.strip()) for p in out.stdout.splitlines() if p.strip()}
+        if not changed:
+            print("check_posters: no poster changed against %r - nothing to render" % args.changed,
+                  flush=True)
+            return 0
+
+    warns = stat_warnings(args.specs)
+    for w in warns:
+        print("STATS   page=%s  spec=%s  scene=%d %s = %s  film=%s"
+              % (w["page"], w["spec"], w["scene"], w["entry"], w["value"],
+                 "yes" if w["film"] else "no"), flush=True)
+    if warns and not args.json:
+        print("check_posters: %d malformed stat(s) in %d spec(s), %d of them on a page with "
+              "no film; the renderer draws them label-less, the specs need fixing"
+              % (len(warns), len({w["spec"] for w in warns}),
+                 sum(1 for w in warns if not w["film"])), flush=True)
 
     work = tempfile.mkdtemp(prefix="posters-")
     rows, bad = [], 0
@@ -241,6 +299,8 @@ def main():
         if args.only and key != args.only:
             continue
         poster = poster_file(entry)
+        if changed is not None and poster not in changed:
+            continue
         if not poster or not os.path.exists(poster):
             rows.append({"key": key, "verdict": "poster missing"})
             continue
@@ -248,7 +308,12 @@ def main():
         scene = (spec.get("scenes") or [{}])[idx] if spec.get("scenes") else {}
         if not (scene.get("stats") or scene.get("items")):
             continue                      # nothing reveals on this card
-        A, B = states(spec, work)
+        try:
+            A, B = states(spec, work)
+        except Exception as exc:                 # one broken spec must not stop the run
+            rows.append({"key": key, "verdict": "cannot render", "error": repr(exc)})
+            print(f"{'cannot render':22} {key}  ({exc})", flush=True)
+            continue
         pa, pb = diff_count(poster, A), diff_count(poster, B)
         v = verdict(diff_count(A, B), pa, pb)
         row = {"key": key, "at": (spec.get("poster") or {}).get("at"),

@@ -1,0 +1,183 @@
+{
+  "id": "database-foundations/model-data",
+  "book": "database-foundations",
+  "title": "Data and information (البيانات والمعلومات)",
+  "head_left": "Database Foundations (أسس قواعد البيانات)",
+  "head_right": "Unit 1 · Data and information (الوحدة 1: البيانات والمعلومات)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/database-foundations/model-data--index.md",
+    "read_from": "the served film, read frame by frame at 4 fps: card boundaries from the frame-to-frame difference, every card's text read off its own frame, every scene's narration the caption cues that start inside that cut",
+    "rebuild_guard": "Reconstruction of a film that is already served: scenes and durations are the film's, not the page's. This film ends on its takeaway card and carries no closing card at all, so this spec has none either; the hand-off every other film in this book prints is owed by a re-cut, and the page is rowed in video/recut-queue.tsv.",
+    "coverage": "the film carries the page's argument, not its exercise sets: exercises are done, not watched, so the exercise sections stay on the page and are not filmed (model-conceptueel-oefeningen is filmed because its page is the exercises)"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "kicker": "ما يميز",
+      "kicker_en": "What distinguishes",
+      "title": "البيانات ليست المعلومات",
+      "title_en": "Data is not information",
+      "title_px": 84,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "البيانات: وقائع مجردة، بلا سياق",
+        "المعلومات: المعنى الذي نبنيه من ربطها",
+        "الفرق يحدّد شكل الجداول التي ستكتبها"
+      ],
+      "narration": "الكلمتان تُستعملان في العمل اليومي كأنهما شيء واحد، وبينهما فرق يحدّد طريقة تصميمك للجداول. البيانات وقائع مجرّدة: رقم، أو اسم، أو تاريخ. والمعلومات هي المعنى الذي يربطه القارئ بهذه الوقائع.",
+      "reveal_at": "auto",
+      "duration": 32.5,
+      "id": "dbf-model-data-p01"
+    },
+    {
+      "template": "section",
+      "kicker": "مثال محلول",
+      "kicker_en": "A worked example",
+      "title": "من وقائع إلى جملة",
+      "title_en": "Facts that become a sentence",
+      "title_px": 84,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "كل مفردة وحدها لا تقول شيئًا كاملًا",
+        "الربط هو الذي ينتج المعنى",
+        "المعنى ليس في المفردة، بل في العلاقة بينها"
+      ],
+      "code": "23 · Turing · 1912 · London · Alan · June\n\"On June 23, 1912, Alan Turing was born in London.\"",
+      "code_caption": "الوقائع نفسها، والجملة التي بُنيت منها",
+      "narration": "خذ هذه الوقائع: ثلاثة وعشرون، وتورينغ، وألف وتسعمائة واثنا عشر، ولندن. كل واحدة في ذاتها لا تقول شيئًا كاملًا. لكن حين نجمعها في جملة واحدة، وُلد آلان تورينغ في لندن في الثالث والعشرين من يونيو عام ألف وتسعمائة واثني عشر، صارت معلومة. الجمع هو الذي أنتج المعنى، لا أي مفردة وحدها.",
+      "reveal_at": "auto",
+      "duration": 34.5,
+      "id": "dbf-model-data-p02"
+    },
+    {
+      "template": "section",
+      "kicker": "داخل العملية",
+      "kicker_en": "Inside the process",
+      "title": "الاستمارة تفصل",
+      "title_en": "A form splits information into fields",
+      "title_px": 84,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "الاستمارة لا تطلب قصتك، بل وقائع في حقول",
+        "كل حقل هو أصغر وحدة تخزين واسترجاع",
+        "والحفظ يتبع بنية الاستمارة نفسها"
+      ],
+      "narration": "النماذج التي تملؤها كل يوم تعمل بهذه الطريقة. استمارة التسجيل في الجامعة لا تطلب منك قصتك، بل تطلب وقائع في حقول منفصلة: الاسم، وتاريخ الميلاد، والبرنامج. وحين تُرسل الاستمارة تُخزَّن هذه الوقائع كما هي، جزءًا جزءًا، لأن الحقل الواحد هو أصغر وحدة يمكن حفظها والرجوع إليها بعد ذلك.",
+      "reveal_at": "auto",
+      "duration": 31.0,
+      "id": "dbf-model-data-p03"
+    },
+    {
+      "template": "section",
+      "kicker": "إعادة ترتيب الوقائع",
+      "kicker_en": "Reassembling the facts",
+      "title": "ثم تُقرأ بمنطق آخر",
+      "title_en": "The same data, a different question",
+      "title_px": 84,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "تشكيل الصفوف لا يهمّه تاريخ الميلاد",
+        "الجدول الدراسي يجمع التسجيلات والقاعات",
+        "وبيانات واحدة تُقرأ بطرائق متعدّدة"
+      ],
+      "narration": "ثم تعود الإدارة فتجمّع الوقائع من جديد، لكن بمنطق مختلف. تشكيل الصفوف لا يهمّه تاريخ الميلاد، بل عدد الطلبة في كل برنامج. والجدول الدراسي لا يُبنى من التسجيلات وحدها، بل معها توافر القاعات وأعضاء هيئة التدريس. أي أن البيانات نفسها تُقرأ بطرائق متعدّدة، وكل قراءة تنتج معلومة جديدة.",
+      "reveal_at": "auto",
+      "duration": 29.75,
+      "id": "dbf-model-data-p04"
+    },
+    {
+      "template": "section",
+      "kicker": "دورك كمهندس",
+      "kicker_en": "Your job as the engineer",
+      "title": "من المعلومة إلى البيانات",
+      "title_en": "Start from the information",
+      "title_px": 84,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "اسأل أولًا: أي معلومة يحتاجها النظام",
+        "ثم ابنِ البنية التي تحفظها",
+        "وعرّف المنطق الذي يعيد تكوينها"
+      ],
+      "narration": "وهنا يقع دورك. المهندس لا يكتب برنامجًا يخزّن ما يأتي فقط، بل يسأل أولًا: أي معلومة يحتاجها هذا النظام. ثم يترجم تلك المعلومة إلى بنية بيانات تحفظها، ويعرّف المنطق الذي يعيد تكوينها. والترتيب دائمًا من المعلومة إلى البيانات، لا العكس.",
+      "reveal_at": "auto",
+      "duration": 25.5,
+      "id": "dbf-model-data-p05"
+    },
+    {
+      "template": "section",
+      "kicker": "لماذا تحتاج التطبيقات للبيانات",
+      "kicker_en": "Why applications store data",
+      "title": "التخزين الدائم",
+      "title_en": "Persistent data storage",
+      "title_px": 84,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "التطبيق يجمع ويعالج ويحفظ ويسترجع",
+        "الحفظ الطويل الأمد هو التخزين الدائم",
+        "ومكوّن في المعمارية، لا ملحق بها"
+      ],
+      "narration": "والبرمجيات إنما تُبنى لهذا: أتمتة عملية كانت تُدار على الورق. ولكي تفعل ذلك تحتاج أن تجمع البيانات وتعالجها وتحفظها، ثم تسترجعها وتعرضها. وحين يطول الأمد الذي تُحفظ فيه، نسمّي ذلك تخزينًا دائمًا، وهو مكوّن في معمارية التطبيق، لا ملحق يُضاف في آخره.",
+      "reveal_at": "auto",
+      "duration": 27.75,
+      "id": "dbf-model-data-p06"
+    },
+    {
+      "template": "section",
+      "kicker": "المصطلح",
+      "kicker_en": "Database and DBMS",
+      "title": "قاعدة البيانات ونظامها",
+      "title_en": "The database and its manager",
+      "title_px": 84,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "قاعدة البيانات: مجموعة البيانات الدائمة",
+        "ونظام الإدارة: ينشئ ويصون ويؤمّن ويستعلم",
+        "PostgreSQL هو الخيار المعتاد هنا"
+      ],
+      "narration": "قاعدة البيانات هي مجموعة البيانات الدائمة تلك. والنظام الذي يديرها، فينشئها ويصونها ويؤمّنها وينفّذ الاستعلامات عليها، هو نظام إدارة قواعد البيانات. وهو الوسيط بين المستخدم والتطبيق من جهة، والبيانات من جهة أخرى. في هذا المسار نستخدم بوستجري إس كيو إل، وهو اليوم الخيار المعتاد للتخزين الدائم، وليس الخيار الوحيد.",
+      "reveal_at": "auto",
+      "duration": 30.25,
+      "id": "dbf-model-data-p07"
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة الوحدة",
+      "eyebrow_en": "What stays with you",
+      "title": "وقائع ومعنى",
+      "title_en": "Facts, then meaning",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 17,
+      "items": [
+        "البيانات وقائع، والمعلومات معنى نبنيه من ربطها",
+        "والتطبيق يحفظ الوقائع حفظًا دائمًا",
+        "ونظام إدارة قواعد البيانات يتولّى الحفظ والاسترجاع"
+      ],
+      "narration": "خلاصة الوحدة: البيانات وقائع، والمعلومات معنى نبنيه من ربطها. والتطبيق يجمع الوقائع ويحفظها حفظًا دائمًا، ونظام إدارة قواعد البيانات هو من يتولّى ذلك. وما بقي من هذا المسار كله تفصيل لهذه الجملة.",
+      "reveal_at": "auto",
+      "duration": 25.75,
+      "id": "dbf-model-data-p08"
+    }
+  ]
+}

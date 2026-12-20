@@ -1,0 +1,150 @@
+{
+  "id": "backend-first-principles/graceful-shutdown--cleanup-and-timeouts",
+  "book": "backend-first-principles",
+  "title": "Cleanup, timeouts and the second signal (التنظيف والمهل والإشارة الثانية)",
+  "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+  "head_right": "Chapter nineteen · Graceful shutdown (الفصل التاسع عشر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "content/backend-first-principles/graceful-shutdown--cleanup-and-timeouts.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "backend-first-principles-gs-cleanup-p01",
+      "eyebrow": "الفصل التاسع عشر · التوقّف",
+      "eyebrow_en": "Chapter nineteen · Graceful shutdown",
+      "title": "كم ننتظر، وماذا نُغلق",
+      "title_en": "How long to wait, what to close",
+      "title_px": 88,
+      "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+      "lede": "مهلة مناسبة، وتنظيف بترتيب معاكس، وإشارة ثانية تفرض الأمر.",
+      "stats": "list",
+      "narration": "بعد أن أغلقنا الباب وأكملنا ما في الطريق، يبقى سؤالان: كم ننتظر قبل أن نقطع، وبأي ترتيب نُغلق ما أخذناه. والجوابان معًا هما الفرق بين إغلاق نظيف وإغلاق يترك معاملات مفتوحة واتصالات معلّقة.",
+      "duration": 27,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "backend-first-principles-gs-cleanup-p02",
+      "kicker": "المهلة",
+      "kicker_en": "The timeout",
+      "title": "ثلاثون ثانية أم ستون",
+      "title_en": "Thirty seconds or sixty",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": "list",
+      "narration": "التصريف يحتاج حدًّا، والحدّ الشائع ثلاثون ثانية وقد يكون ستّون: تمنح الطلبات القائمة نافذة تكفيها عادة، فإن لم تكفها عملية عالقة فلا تنتظرها إلى الأبد. والمهلة قرار تصميم حقيقي: قصيرة جدًّا تقطع عمليات مشروعة، وطويلة جدًّا تُبطئ كل نشرة.",
+      "duration": 25,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "backend-first-principles-gs-cleanup-p03",
+      "kicker": "الاشتقاق",
+      "kicker_en": "Deriving it",
+      "title": "من طلباتك لا من مشروع آخر",
+      "title_en": "From your traffic, not another project",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": "list",
+      "narration": "لهذا لا تُنسخ المهلة من مشروع آخر، بل تُشتق من مدّة طلباتك المعتادة ومن متطلبات التشغيل عندك. خدمة عادية ثلاثون ثانية فيها واسعة، أما اتصال حيّ طويل العمر فيحتاج حسابًا آخر، لأن عمره يقاس بالدقائق لا بالميلي ثانية.",
+      "duration": 25,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "backend-first-principles-gs-cleanup-p04",
+      "kicker": "التنسيق",
+      "kicker_en": "Coordination",
+      "title": "من يعرف أن النسخة خرجت",
+      "title_en": "Who knows this instance left",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": "list",
+      "narration": "تصريف الاتصالات لا يعمل في عزلة: موازن الحمل يجب أن يعرف أن هذه النسخة لم تعد تستقبل، وأنظمة اكتشاف الخدمات يجب أن تُزيلها من القائمة، وفحص الصحة يجب أن يتوقّف عن اعتبارها سليمة قبل أن تُغلق فعلًا. من يغلق الخادم بلا هذا التنسيق يظلّ يستقبل طلبات جديدة إلى آخر لحظة.",
+      "duration": 25,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "backend-first-principles-gs-cleanup-p05",
+      "kicker": "التنظيف",
+      "kicker_en": "Cleanup",
+      "title": "بترتيب معاكس للأخذ",
+      "title_en": "Reverse the order of acquisition",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": "list",
+      "narration": "المورد هنا كل ما حصل عليه التطبيق ولم يُعده: مقابض الملفات، واتصالات الشبكة وقاعدة البيانات، والملفات المؤقتة، والكاشات. والقاعدة أن نظّف بترتيب معاكس لترتيب الأخذ: إن أخذت اتصال الكاش ثم اتصال القاعدة، فأغلق القاعدة أولًا ثم الكاش، حتى لا تُغلق أساسًا تحت شيء يعتمد عليه.",
+      "duration": 25,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "backend-first-principles-gs-cleanup-p06",
+      "kicker": "المعاملات",
+      "kicker_en": "Transactions",
+      "title": "احسم ما فتحت",
+      "title_en": "Settle what you opened",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": "list",
+      "narration": "أخطر ما يُغلق هو اتصال قاعدة البيانات: قبل أن يُغلق يجب أن تُحسم المعاملات المفتوحة، إما بالإتمام أو بالتراجع صراحةً، وإلا بقيت حالة غير متّسقة تُنتج تعارضات وفسادًا في البيانات. وهذه ليست نظافة عند الإغلاق فقط، بل تصحيح لحالة قد تبقى بعد إعادة التشغيل.",
+      "duration": 25,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "takeaway",
+      "id": "backend-first-principles-gs-cleanup-p07",
+      "eyebrow": "الخلاصة",
+      "eyebrow_en": "The takeaway",
+      "title": "مهل وترتيب",
+      "title_en": "Timeouts and order",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "اشتق المهلة من واقعك",
+        "أعلم الخارج قبل أن تُغلق",
+        "ونظّف بترتيب معاكس"
+      ],
+      "narration": "ما يبقى أن الإغلاق النظيف ثلاثة قرارات: مهلة مشتقة من طلباتك، وتنسيق مع من يوجّه إليك الطلبات، وتنظيف بترتيب معاكس للأخذ. ومن تركها افتراضية، تركها للمصادفة، والمصادفة في الإنتاج تعني معاملات مفتوحة.",
+      "duration": 21,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "backend-first-principles-gs-cleanup-p08",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الأمن طريقة تفكير لا قائمة تحقّق",
+      "title_en": "Security as a way of thinking, not a checklist",
+      "title_px": 56,
+      "byline": "الفيديو العشرون · الأمن طريقة تفكير لا قائمة تحقّق",
+      "url": "/book/backend-first-principles/security/index/",
+      "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+      "narration": "ينتهي فصل التوقّف هنا. الفصل التالي ينتقل إلى الأمن، ويبدأ من فكرة أن الأمن طريقة تفكير لا قائمة تحقّق تُنسخ، وأن أخطر الثغرات تأتي من افتراض لم يُفحص.",
+      "duration": 17,
+      "reveal_at": "auto"
+    }
+  ]
+}

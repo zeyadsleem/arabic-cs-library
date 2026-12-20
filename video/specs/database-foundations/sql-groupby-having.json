@@ -1,0 +1,247 @@
+{
+ "id": "database-foundations/sql-groupby-having",
+ "book": "database-foundations",
+ "title": "GROUP BY and HAVING (التجميع والتصفية)",
+ "head_left": "Database Foundations (أسس قواعد البيانات)",
+ "head_right": "Chapter 10 · GROUP BY and HAVING (الفصل العاشر: التجميع والتصفية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/database-foundations/sql-groupby-having--index.md",
+  "read_from": "the served film, read frame by frame at 4 fps: card boundaries from the frame-to-frame difference, every card's text read off its own frame, every scene's narration the caption cues that start inside that cut",
+  "rebuild_guard": "Reconstruction of a film that is already served: scenes and durations are the film's, not the page's.",
+  "coverage": "the film carries the page's argument, not its exercise sets: exercises are done, not watched, so the exercise sections stay on the page and are not filmed (model-conceptueel-oefeningen is filmed because its page is the exercises)"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "الفصل العاشر",
+   "eyebrow_en": "Chapter ten",
+   "title": "التجميع والتصفية",
+   "title_en": "GROUP BY and HAVING",
+   "title_px": 96,
+   "byline": "الفصل العاشر",
+   "lede": "حتى الآن كان كل صف وحده. اليوم نجمع الصفوف المتشابهة في صناديق، ونحسب لكل صندوق، ثم نقرّر أي صناديق تبقى في الناتج.",
+   "stats": [
+    {
+     "value": "15",
+     "label": "صندوقًا عند التجميع بعمودين"
+    },
+    {
+     "value": "5",
+     "label": "دوال تجميع في هذا الفصل"
+    }
+   ],
+   "narration": "حتى الآن كان كل صف وحده. اليوم نجمع الصفوف المتشابهة في صناديق، ونحسب لكل صندوق، ثم نقرّر أي صناديق تبقى في الناتج.",
+   "reveal_at": "auto",
+   "duration": 16.5,
+   "id": "dbf-sql-groupby-having-p01"
+  },
+  {
+   "template": "section",
+   "kicker": "سؤال لكل",
+   "kicker_en": "The per question",
+   "title": "الصناديق",
+   "title_en": "The boxes",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "السؤال الذي فيه كلمة لكل يعني تجميعًا",
+    "والصفوف ذات القيمة نفسها تدخل صندوقًا واحدًا",
+    "والصندوق يحمل اسم تلك القيمة",
+    "ولا يُسمح لك بفتح الصندوق ورؤية صفوفه"
+   ],
+   "narration": "السؤال الذي فيه كلمة لكل يعني تجميعًا. الصفوف التي لها القيمة نفسها في عمود معيّن تدخل صندوقًا واحدًا، ويحمل الصندوق اسم تلك القيمة. وبعد التجميع لا يُسمح لك بفتح الصندوق لترى صفوفه، بل تعرض ملخّصًا عنه فقط.",
+   "reveal_at": "auto",
+   "duration": 19.25,
+   "id": "dbf-sql-groupby-having-p02"
+  },
+  {
+   "template": "section",
+   "kicker": "الخطأ الأول",
+   "kicker_en": "The first error",
+   "title": "عمود خارج الصندوق",
+   "title_en": "A column outside the box",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "إن جمّعت فلا تطلب صفًا فرديًا",
+    "والخادم يرفض الطلب برسالة نمطية",
+    "اطلب ما يلخص الصندوق فقط",
+    "أو أضف العمود إلى التجميع نفسه"
+   ],
+   "narration": "وإن جمّعت حسب المنسّق ثم طلبت رمز المقرر واسمه، رفض الخادم الطلب برسالة تقول إن هذا العمود يجب أن يكون داخل التجميع أو داخل دالة تجميع. فاطلب ما يلخّص الصندوق فقط، أو أضف العمود إلى التجميع.",
+   "reveal_at": "auto",
+   "duration": 20.5,
+   "id": "dbf-sql-groupby-having-p03"
+  },
+  {
+   "template": "section",
+   "kicker": "دالة التجميع الأولى",
+   "kicker_en": "The first aggregate",
+   "title": "العدّ",
+   "title_en": "Counting",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "دالة العد تحسب صفوف الصندوق",
+    "والنجمة تعني عدّ الصفوف كلها",
+    "والنتيجة عمود لكل صندوق",
+    "وترتّب الناتج كما ترتّب أي استعلام"
+   ],
+   "narration": "دالة العدّ تحسب عدد الصفوف داخل كل صندوق، والنجمة تعني عدّ الصفوف كلها. فتصير الإجابة عن سؤال لكل منسّق عدد المقررات: صف واحد لكل منسّق، فيه رمزه وعدد مقرراته.",
+   "reveal_at": "auto",
+   "duration": 18.25,
+   "id": "dbf-sql-groupby-having-p04"
+  },
+  {
+   "template": "section",
+   "kicker": "الدالة الثانية",
+   "kicker_en": "The second",
+   "title": "المجموع",
+   "title_en": "Sum",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "دالة المجموع تجمع قيم عمود داخل الصندوق",
+    "ولا تعدّ الصفوف",
+    "والخلط بين العدّ والمجموع خطأ شائع",
+    "والترتيب يمكن أن يكون بالعمود المحسوب"
+   ],
+   "narration": "ودالة المجموع تجمع قيم عمود داخل الصندوق، ولا تعدّ الصفوف. والخلط بين العدّ والمجموع خطأ شائع نراه كثيرًا: مجموع النقاط ليس عدد المقررات. ويمكن أن ترتّب الناتج بحسب العمود المحسوب نفسه.",
+   "reveal_at": "auto",
+   "duration": 20.0,
+   "id": "dbf-sql-groupby-having-p05"
+  },
+  {
+   "template": "section",
+   "kicker": "البقية",
+   "kicker_en": "The rest",
+   "title": "الحد الأدنى والأعلى والمتوسط",
+   "title_en": "Min, max and average",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "ثلاث دوال تعمل على قيم الصندوق",
+    "الأصغر والأكبر والمتوسط",
+    "وكلها تتجاهل القيم الفارغة",
+    "فتأكد أن المتوسط يعني ما تظن"
+   ],
+   "narration": "وثلاث دوال أخرى تعمل على قيم الصندوق: الأصغر والأكبر والمتوسط. وكلها تتجاهل القيم الفارغة، فاحسب حسابك: المتوسط قد لا يعني ما تظن إن كانت في الصندوق صفوف بلا قيمة.",
+   "reveal_at": "auto",
+   "duration": 17.5,
+   "id": "dbf-sql-groupby-having-p06"
+  },
+  {
+   "template": "section",
+   "kicker": "التجميع بتعبير",
+   "kicker_en": "Grouping on a computation",
+   "title": "التجميع بتعبير",
+   "title_en": "Grouping by an expression",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "لا تلزمك الأعمدة كما هي",
+    "استخرج السنة من تاريخ البداية",
+    "وجمّع حسب السنة المستخرجة",
+    "فتحصل على عدد المقررات لكل سنة"
+   ],
+   "narration": "ولا يلزمك التجميع حسب عمود كما هو. فمن تاريخ البداية تستخرج السنة، ثم تجمّع حسب السنة المستخرجة، فتحصل على عدد المقررات التي دخلت المنهج في كل سنة. والتعبير نفسه يُكتب في التجميع كما في الاختيار.",
+   "reveal_at": "auto",
+   "duration": 20.25,
+   "id": "dbf-sql-groupby-having-p07"
+  },
+  {
+   "template": "section",
+   "kicker": "عمودان معًا",
+   "kicker_en": "Two columns at once",
+   "title": "التجميع بعدة أعمدة",
+   "title_en": "Grouping on several columns",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "حسب الفصل والنقاط معًا",
+    "فتصير الصناديق أدقّ",
+    "خمسة عشر صندوقًا في مثالنا",
+    "وكل صندوق يجمع الصفوف المتطابقة فيهما"
+   ],
+   "narration": "ويمكن التجميع حسب عمودين معًا: الفصل الدراسي والنقاط. فتصير الصناديق أدقّ، لأن كل صندوق يجمع الصفوف المتطابقة في العمودين. وفي مثالنا خمسة عشر صندوقًا، أولها الفصل الأول بمقررات ذات ثلاث نقاط، وفيه أربعة صفوف.",
+   "reveal_at": "auto",
+   "duration": 23.75,
+   "id": "dbf-sql-groupby-having-p08"
+  },
+  {
+   "template": "section",
+   "kicker": "البند الثاني",
+   "kicker_en": "The second clause",
+   "title": "HAVING تصفّي الصناديق",
+   "title_en": "HAVING filters the boxes",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "الشرط الأول يعمل على الصفوف قبل التجميع",
+    "والثاني يعمل على الصناديق بعده",
+    "والثاني يقرّر أي صندوق يبقى"
+   ],
+   "narration": "وهنا يخطئ الطلاب كثيرًا في الخلط بين البندين. الشرط الأول يعمل على الصفوف قبل التجميع، ويقرّر أي صف يبقى وأي صف يختفي. والثاني لا يعمل إلا بعد إنشاء الصناديق، ويقرّر أي صندوق يبقى في الناتج وأي صندوق يختفي.",
+   "reveal_at": "auto",
+   "duration": 22.5,
+   "id": "dbf-sql-groupby-having-p09"
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "ما تحمله معك",
+   "eyebrow_en": "What you keep",
+   "title": "جمّع، احسب، صفِّ",
+   "title_en": "Group, compute, filter",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 17,
+   "items": [
+    "كلمة لكل في السؤال إشارة إلى التجميع",
+    "وبعد التجميع تعرض ملخّصًا لا صفوفًا",
+    "والعدّ ليس المجموع",
+    "وصفِّ الصناديق بعد أن تُبنى"
+   ],
+   "narration": "خلاصة الفصل: كلمة لكل في السؤال إشارة إلى التجميع، وبعد التجميع تعرض ملخّصًا لا صفوفًا. والعدّ ليس المجموع، والفرق بينهما يظهر في الناتج. وأخيرًا صفِّ الصناديق بعد أن تُبنى، لا الصفوف قبلها.",
+   "reveal_at": "auto",
+   "duration": 20.5,
+   "id": "dbf-sql-groupby-having-p10"
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "بند ORDER BY بالتفصيل",
+   "title_en": "The ORDER BY clause in detail",
+   "title_px": 84,
+   "byline": "الفصل الحادي عشر · بند ORDER BY بالتفصيل",
+   "url": "/book/database-foundations/sql-orderby/index/",
+   "note": "Database Foundations — Steven Engels, Jan Van Hee and Bram Van Impe (المصدر لا يذكر ترخيصًا)",
+   "narration": "وفي الفصل الحادي عشر نأخذ بند ORDER BY بالتفصيل: كيف نرتّب الناتج، وبأي عمود، وفي أي اتجاه.",
+   "reveal_at": "auto",
+   "duration": 12.25,
+   "id": "dbf-sql-groupby-having-p11"
+  }
+ ]
+}

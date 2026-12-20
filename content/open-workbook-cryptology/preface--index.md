@@ -1,5 +1,5 @@
 ---
-title: "Preface (تصدير)"
+title: "Preface (تصدير: لماذا يحتاج الجميع قليلًا من التشفير)"
 lang: ar
 source: https://www.poritz.net/jonathan/share/owoc/
 ---

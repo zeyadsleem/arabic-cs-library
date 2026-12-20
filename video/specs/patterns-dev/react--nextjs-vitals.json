@@ -25,6 +25,7 @@
     {
       "template": "title",
       "id": "patterns-dev-nextjs-vitals-p01",
+      "duration": 20,
       "eyebrow": "أنماط العرض",
       "eyebrow_en": "Rendering patterns",
       "title": "تحسين تطبيقات Next.js وفق Core Web Vitals",
@@ -52,6 +53,7 @@
     {
       "template": "section",
       "id": "patterns-dev-nextjs-vitals-p02",
+      "duration": 26.9,
       "kicker": "الصور",
       "kicker_en": "Images",
       "title": "الحجم الصحيح دائمًا",
@@ -70,6 +72,7 @@
     {
       "template": "section",
       "id": "patterns-dev-nextjs-vitals-p03",
+      "duration": 24.83,
       "kicker": "الاستقرار",
       "kicker_en": "Stability",
       "title": "منع القفز البصري",
@@ -88,6 +91,7 @@
     {
       "template": "section",
       "id": "patterns-dev-nextjs-vitals-p04",
+      "duration": 24.14,
       "kicker": "السكربتات",
       "kicker_en": "Scripts",
       "title": "تحميل لا يحجب",
@@ -106,6 +110,7 @@
     {
       "template": "section",
       "id": "patterns-dev-nextjs-vitals-p05",
+      "duration": 22.76,
       "kicker": "الخطوط",
       "kicker_en": "Fonts",
       "title": "تحميل غير متزامن وأولوية",
@@ -124,6 +129,7 @@
     {
       "template": "takeaway",
       "id": "patterns-dev-nextjs-vitals-p06",
+      "duration": 22.07,
       "eyebrow": "خلاصة الدرس",
       "eyebrow_en": "What stays with you",
       "title": "ثلاثة مكونات ثلاثة مقاييس",
@@ -141,6 +147,7 @@
     },
     {
       "id": "patterns-dev-react--nextjs-vitals-closing",
+      "duration": 9.66,
       "template": "closing",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",

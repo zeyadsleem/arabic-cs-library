@@ -195,7 +195,11 @@ class OneUnbrokenSentence(unittest.TestCase):
         return captions.build_cues([(0.0, span or self.SPAN, self.TEXT)], [])
 
     def test_the_cue_is_long_enough_to_need_wrapping(self):
-        self.assertGreater(len(self.TEXT), captions.MAX_CHARS)
+        # The wrap happens at the readability target, not at the gate ceiling, so
+        # this fixture only has to be longer than the target. It was written as a
+        # MAX_CHARS check when both numbers were 130 and the ceiling moved to 140
+        # on the refusal evidence, which is what this assertion was really about.
+        self.assertGreater(len(self.TEXT), captions.CUE_TARGET_CHARS)
 
     def test_no_cue_exceeds_the_ceiling(self):
         cues = self.cues()

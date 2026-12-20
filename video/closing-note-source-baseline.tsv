@@ -1,0 +1,9 @@
+# Closing notes that legitimately carry a render-time signature: an allowlist, not a queue.
+# Every row names the file, the signature and the reason it is kept. A file NOT here fails
+# the run, a row with no reason fails it too, and a row whose file no longer flags is stale
+# and also fails, because a baseline that is never pruned stops meaning anything.
+#
+# signature is ISOLATE (a bidi isolate in the note) or GROUP (the register's terms group,
+# which qc.card_note appends at render time, already present in the file).
+#
+# file	signature	reason

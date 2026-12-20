@@ -26,6 +26,7 @@
     {
       "template": "title",
       "id": "patterns-dev-module-pattern-p01",
+      "duration": 20.69,
       "eyebrow": "أنماط التصميم · الفصل الأول",
       "eyebrow_en": "Design patterns · Part one",
       "title": "نمط الوحدة",
@@ -53,6 +54,7 @@
     {
       "template": "section",
       "id": "patterns-dev-module-pattern-p02",
+      "duration": 22.76,
       "kicker": "اليوم",
       "kicker_en": "Today",
       "title": "وحدات ES مواصفة في اللغة",
@@ -71,6 +73,7 @@
     {
       "template": "section",
       "id": "patterns-dev-module-pattern-p03",
+      "duration": 26.21,
       "kicker": "التاريخ",
       "kicker_en": "The history",
       "title": "ما قبل 2015",
@@ -89,6 +92,7 @@
     {
       "template": "section",
       "id": "patterns-dev-module-pattern-p04",
+      "duration": 26.9,
       "kicker": "النموذج",
       "kicker_en": "The model",
       "title": "الملف هو النطاق",
@@ -107,6 +111,7 @@
     {
       "template": "takeaway",
       "id": "patterns-dev-module-pattern-p05",
+      "duration": 26.9,
       "eyebrow": "خلاصة الدرس",
       "eyebrow_en": "What stays with you",
       "title": "الحدّ يكتبه التصدير",
@@ -125,6 +130,7 @@
     {
       "template": "closing",
       "id": "patterns-dev-module-pattern-p06",
+      "duration": 7.59,
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "نمط المراقب",

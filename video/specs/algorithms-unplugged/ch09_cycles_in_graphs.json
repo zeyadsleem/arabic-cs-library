@@ -1,0 +1,148 @@
+{
+  "id": "algorithms-unplugged/ch09_cycles_in_graphs",
+  "book": "algorithms-unplugged",
+  "title": "Cycles in Graphs (الدورات في الرسوم البيانية)",
+  "head_left": "Algorithms Unplugged (الخوارزميات بدون حاسوب)",
+  "head_right": "Chapter nine (الفصل التاسع)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 9.0
+  },
+  "provenance": {
+    "page": "content/algorithms-unplugged/ch09_cycles_in_graphs--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "algorithms-unplugged-ch09-p01",
+      "eyebrow": "الفصل التاسع · البحث والترتيب",
+      "eyebrow_en": "Chapter nine · Searching and sorting",
+      "title": "الدورات في الرسوم البيانية",
+      "title_en": "Cycles in Graphs",
+      "title_px": 116,
+      "byline": "Holger Schlingloff",
+      "lede": "مسار يعود من عقدة إلى العقدة نفسها: الدورة التي تُضيّع المسافر وتُجمّد البرنامج.",
+      "stats": "list",
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "الدورات في الرسوم البيانية: مسار يعود من عقدة إلى العقدة نفسها. الفصل يبحث عن طريقة تكتشفها، لأن الدورة في برنامج تعني حلقة لا نهائية أو حالة جمود، وفي حياة الناس تعني انتظارًا لا ينتهي."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch09-p02",
+      "kicker": "المسألة",
+      "kicker_en": "The problem",
+      "title": "دورة في مجموعة عُقد",
+      "title_en": "A cycle among nodes",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "طائرتك تحطّمت في الأدغال، والدروب تتشعّب، وبعد ساعة تعود إلى حيث بدأت: كنت تسير في حلقة. وفي مثال آخر ينتظر أربعة أصدقاء بعضهم بعضًا، فلا يذهب أحد إلى السينما، وكلهم ينتظرون واحدًا لا يأتي."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch09-p03",
+      "kicker": "التمثيل",
+      "kicker_en": "The model",
+      "title": "عقدة لكل شخص وسهم للانتظار",
+      "title_en": "A node per person, an arrow per wait",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الرسم البياني الموجَّه عُقد وأسهم: عقدة لكل شخص، وسهم من الشخص الذي ينتظر إلى الشخص المنتظَر. وهكذا تظهر الدورة بوضوح: بيني ينتظر داني، وداني تنتظر إدي، وإدي ينتظر بيني، والدورة تظهر من أول نظرة."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch09-p04",
+      "kicker": "الكشف",
+      "kicker_en": "Detection",
+      "title": "حصاة عند كل مفترق",
+      "title_en": "A pebble at every junction",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "البحث بالعمق أولًا يجد الدورات إن تركت علامة على كل عقدة تبلغها، كما تترك الحصى في الغابة. وإذا وصلت إلى عقدة معلَّمة سابقًا، فقد عدت إلى موضع تعرفه، ولا معنى لمتابعة المسار."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch09-p05",
+      "kicker": "أنواع الأضلاع",
+      "kicker_en": "Kinds of edges",
+      "title": "أمامية وجانبية وخلفية",
+      "title_en": "Forward, sideward, backward",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الأضلاع ثلاثة أنواع: أمامية تقفز إلى الأمام، وجانبية تعود إلى عقدة انتهت معالجتها، وخلفية تعود إلى عقدة لم تكتمل بعد. ولا تسبّب الدورة إلا الخلفية، فتُعلَّم العقدة بثلاث حالات، ولكل نوع أثر مختلف على البحث."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch09-p06",
+      "kicker": "الحالات الثلاث",
+      "kicker_en": "Three states",
+      "title": "لم تبدأ، قيد التنفيذ، انتهت",
+      "title_en": "Not started, in progress, finished",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "تكفي علامات بثلاث حالات: لم تبدأ، وقيد التنفيذ، وانتهت. فإذا بلغ البحث عقدة قيد التنفيذ، وجد دورة؛ وإن وجد عقدة انتهت، مضى؛ وإن وجد عقدة لم تبدأ، تعمّق فيها، فتصل الخوارزمية إلى الحكم في خطوة واحدة."
+    },
+    {
+      "template": "takeaway",
+      "id": "algorithms-unplugged-ch09-p07",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "ما يبقى",
+      "title_en": "What stays",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": "list",
+      "note": "بقية الفصل: الخوارزمية كاملة، وحالات الجمود، وقراءات إضافية.",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "الدورة عرَض لا سبب: هي ما يجعل الانتظار المتبادل جمودًا، والمسير المتكرر ضياعًا. والبحث بالعمق أولًا يكشفها بثلاث حالات لكل عقدة، بلا رسم ولا تخمين."
+    },
+    {
+      "template": "closing",
+      "id": "algorithms-unplugged-ch09-p08",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "PageRank — ما الأكثر صلة فعلًا في الشبكة العنكبوتية العالمية؟",
+      "title_en": "PageRank – What Is Really Relevant in the World-Wide Web?",
+      "title_px": 96,
+      "byline": "القسم التالي · PageRank — ما الأكثر صلة فعلًا في الشبكة العنكبوتية العالمية؟",
+      "url": "/book/algorithms-unplugged/ch10_pagerank/index/",
+      "note": "Algorithms Unplugged — Berthold Vöcking, Helmut Alt, Martin Dietzfelbinger, Rüdiger Reischuk, Christian Scheideler, Heribert Vollmer, Dorothea Wagner (editors)",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "من الرسوم البيانية إلى الشبكة العنكبوتية: الفصل التالي يسأل عن الصفحة الأكثر صلة بين مليارات الصفحات، ويجيب بخوارزمية بسيطة تقوم على التجوال العشوائي."
+    }
+  ]
+}

@@ -232,6 +232,28 @@ def resolve_base(explicit=None):
     return "origin/main", f"no deploy base ({why}), fell back to origin/main"
 
 
+PENDING = os.path.join(ROOT, "video", "spec-artefact-pending.tsv")
+
+
+def load_pending(path=PENDING):
+    """Specs whose card disagrees with the film their row serves, pending a re-cut.
+
+    The finding stays reported and failing; the row names the cause so the next reader
+    does not have to reconstruct the pair from a tsv (main, 20 Dec 2026). One row per
+    spec. The row comes out when the film is re-cut from the spec.
+    """
+    out = {}
+    if not os.path.exists(path):
+        return out
+    import csv as _csv
+    with open(path, encoding="utf-8") as fh:
+        rows = [l for l in fh if not l.startswith("#")]
+    for rec in _csv.DictReader(rows, delimiter="\t"):
+        if rec.get("spec"):
+            out[rec["spec"]] = rec
+    return out
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--base", default=None,
@@ -329,8 +351,13 @@ def main(argv=None):
           f"{len(unchecked)} unchecked (no film served), {len(problems)} problem(s)")
     for u in unchecked:
         print(f"  unchecked: {u}")
+    pending = load_pending()
     for p in problems:
-        print(f"  {p}")
+        spec = p.split(":", 1)[0].strip()
+        rec = pending.get(spec)
+        cause = ("  [pending-target: %s - %s]" % (rec.get("shape", ""), rec.get("reason", ""))
+                 if rec else "")
+        print(f"  {p}{cause}")
     if problems and not args.allow_fail:
         return 1
     return 0

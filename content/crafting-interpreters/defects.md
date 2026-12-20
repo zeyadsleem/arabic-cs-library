@@ -40,3 +40,13 @@
   «أثر معامل الاحتياج» where the source says the wrong argument count. Found while
   reading the site for the terminology pass; left as written, since fixing it is a
   sentence rewrite and not a term change.
+
+## Corrections
+
+- **`chunks-of-bytecode--index.md` title: «قطع الشيفرة بايت» -> «قطع شيفرة البايت».**
+  The old construct left بايت indefinite after the construct state. The book's own
+  term for bytecode is «شيفرة البايت»: 30 uses in that page alone, including the
+  section heading «Bytecode? (شيفرة بايت؟)», 24 in jumping-back-and-forth, 16 in
+  a-virtual-machine, 15 in calls-and-functions. The title now uses the book's term;
+  the film's running head and the closing cards that name this page follow it.
+  Corrected 20 Dec 2026.

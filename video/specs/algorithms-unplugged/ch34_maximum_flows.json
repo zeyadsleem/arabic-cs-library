@@ -1,0 +1,148 @@
+{
+  "id": "algorithms-unplugged/ch34_maximum_flows",
+  "book": "algorithms-unplugged",
+  "title": "Maximum Flows – Towards the Stadium During Rush Hour (التدفقات العظمى — نحو الملعب في ساعة الذروة)",
+  "head_left": "Algorithms Unplugged (الخوارزميات بدون حاسوب)",
+  "head_right": "Chapter thirty-four (الفصل الرابع والثلاثون)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 9.0
+  },
+  "provenance": {
+    "page": "content/algorithms-unplugged/ch34_maximum_flows--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "algorithms-unplugged-ch34-p01",
+      "eyebrow": "الفصل الرابع والثلاثون · التحسين",
+      "eyebrow_en": "Chapter thirty-four · Optimization",
+      "title": "التدفقات العظمى",
+      "title_en": "Maximum Flows",
+      "title_px": 116,
+      "byline": "Robert Görke · Steffen Mecke · Dorothea Wagner",
+      "lede": "ساعة الذروة، وملعب ممتلئ: كم سيارة يمكن أن تصل فعلًا؟",
+      "stats": "list",
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "يوجي وأمه في زحام نحو الملعب، وكل طريق يختاره يفرغ ثم يصبّ في اختناق آخر. الفصل يعرض مسألة التدفقات العظمى: كم يمكن أن يمرّ في شبكة طرق، وكيف نوجّه الحركة لتصل أكبر عدد من السيارات."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch34-p02",
+      "kicker": "النموذج",
+      "kicker_en": "The model",
+      "title": "طرق بسعة محدودة",
+      "title_en": "Roads with capacity",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الشبكة عُقد وأضلاع، ولكل ضلع سعة: أقصى ما يمكن أن يمرّ فيه في وقت معيّن. والمطلوب أكبر تدفّق ممكن من المصدر إلى المصبّ، بحيث لا يتجاوز ما يمرّ في أي ضلع سعته، ويحفظ كل تقاطع ما يدخله بما يخرج منه."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch34-p03",
+      "kicker": "الفشل الطبيعي",
+      "kicker_en": "The natural failure",
+      "title": "كل سائق يختار لنفسه",
+      "title_en": "Every driver chooses alone",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "حين يختار كل سائق أقرب طريق له، يزدحم الطريق الجيد ويتحوّل إلى اختناق، ويبقى الطريق الآخر خاليًا. والازدحام ليس نتيجة سوء تقدير فردي فقط، بل نتيجة أن القرار الأناني لا يرى الشبكة كلها."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch34-p04",
+      "kicker": "الخوارزمية",
+      "kicker_en": "The algorithm",
+      "title": "أضف مسارًا ثم حسّن",
+      "title_en": "Add a path, then improve",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الخوارزمية تبدأ بتدفّق صفر، ثم تبحث عن مسار فيه سعة متاحة، وتضيف إليه أكبر قدر ممكن، ثم تكرّر. وحين لا يبقى مسار متاح، تكون النتيجة هي التدفّق الأقصى، وهذا ما يضمنه برهان لا مجرد تجربة."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch34-p05",
+      "kicker": "القطع",
+      "kicker_en": "The cut",
+      "title": "أضيق مقطع يحكم كل شيء",
+      "title_en": "The narrowest cut decides",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "المفتاح أن التدفّق الأقصى يساوي سعة أقلّ قطع في الشبكة: أي خط يفصل المصدر عن المصبّ، مجموع سعات أضلاعه حدّ أعلى لا يمكن تجاوزه. وحين يتساوى التدفّق مع القطع، عُرف أن لا زيادة ممكنة."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch34-p06",
+      "kicker": "الاستخدام",
+      "kicker_en": "In use",
+      "title": "شبكات وموارد",
+      "title_en": "Networks and resources",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "المسألة أوسع من الطرق: أنابيب مياه، وخطوط نقل، وشبكات بيانات، وتوزيع مهام على آلات. وفي كل حالة نبحث عن أكبر إنتاج ممكن بشبكة محدودة، وعن الموضع الذي يخنق الشبكة كلها، وكل حالة لها سعة تخنقها."
+    },
+    {
+      "template": "takeaway",
+      "id": "algorithms-unplugged-ch34-p07",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "ما يبقى",
+      "title_en": "What stays",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": "list",
+      "note": "بقية الفصل: الخوارزمية، ونظرية التدفّق والقطع، وحالة الطرق.",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "التدفق العظمى يعلّم أن الاختناق ليس حيث يبدو، بل عند أضيق قطع. ولهذا لا يُصلح الازدحام بتحسين طريق واحد، بل بمعرفة القطع الذي يحدّ الشبكة كلها."
+    },
+    {
+      "template": "closing",
+      "id": "algorithms-unplugged-ch34-p08",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "وسيط الزواج",
+      "title_en": "Marriage Broker",
+      "title_px": 96,
+      "byline": "القسم التالي · وسيط الزواج",
+      "url": "/book/algorithms-unplugged/ch35_marriage_broker/index/",
+      "note": "Algorithms Unplugged — Berthold Vöcking, Helmut Alt, Martin Dietzfelbinger, Rüdiger Reischuk, Christian Scheideler, Heribert Vollmer, Dorothea Wagner (editors)",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "من توجيه السيارات إلى تكوين الأزواج: الفصل التالي يسأل كيف نكوّن أكبر عدد من الأزواج بصداقة متبادلة، وكل شخص مرة واحدة، ويبيّن أن الطمع وحده لا يكفي."
+    }
+  ]
+}

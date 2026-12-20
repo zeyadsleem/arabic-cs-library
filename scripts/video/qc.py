@@ -2094,6 +2094,21 @@ def isolate_latin_urls(text):
     return URL_RE.sub(lambda m: "\u2066" + m.group(0) + "\u2069", text)
 
 
+ARABIC_PUNCT = "\u061b\u060c\u061f"
+
+
+def tight_arabic_punct(text):
+    """Arabic punctuation attaches to the word before it and is followed by one space.
+
+    "Sriniously ؛ الترجمة" is the string that was wrong, not the renderer: ؛ belongs to the
+    word it follows, with the space after it. Composed here so the separator is written the
+    way it prints and the renderer's whitespace normalisation has nothing to do, which lets
+    the credit test compare strings exactly instead of comparing letters (main, 20 Dec 2026).
+    """
+    out = re.sub(r"\s+([" + ARABIC_PUNCT + r"])", r"\1", str(text or ""))
+    return re.sub(r"([" + ARABIC_PUNCT + r"])(?=\S)", r"\1 ", out)
+
+
 def _card_note_parts(book, note, licences):
     """The credit and the marker the table says to append, read in one place.
 
@@ -2101,7 +2116,7 @@ def _card_note_parts(book, note, licences):
     the credit already names the licence. The two forms below differ only in what
     they do with this pair, so the table is read once and cannot drift between them.
     """
-    credit = (note or "").strip()
+    credit = tight_arabic_punct((note or "").strip())
     row = (licences or {}).get(book) or {}
     marker = (row.get("marker_required") or "").strip()
     licence_id = (row.get("licence_id") or "").strip()
@@ -2962,8 +2977,17 @@ def _opens_with_ordinal(text):
     return bool(word) and word.group(1).lower() in _ORDINAL_WORDS
 
 
+ISOLATES = "\u2066\u2067\u2068\u2069"
+
+
 def note_element(scene):
-    """The rendered element that carries a closing note, as HTML, or ''."""
+    """The rendered element that carries a closing note, as HTML, or ''.
+
+    The note is found in the rendered card with the directional isolates taken out of both
+    sides, because scenes.closing wraps each bracketed clause in a pair (note-paren-isolate,
+    20 Dec 2026) and the literal spec string no longer appears in the HTML once it does. The
+    search is for the element that draws the note, not for the note's exact bytes.
+    """
     try:
         import scenes
         build = getattr(scenes, "closing", None)
@@ -2971,10 +2995,19 @@ def note_element(scene):
     except Exception:
         return ""
     note = (scene.get("note") or "").strip()
-    if not note or note not in html:
+    if not note or not html:
         return ""
-    start = html.rfind("<", 0, html.index(note))
-    return html[start:html.index(note)]
+    # Found by the style the closing template draws the note with, not by the note's own
+    # bytes: scenes.closing now wraps each bracketed clause in an isolate span, so the spec
+    # string no longer appears contiguously in the HTML and a text search finds nothing -
+    # which read as "the element carries no dir=auto" and flagged every note with a
+    # parenthetical. The style is what identifies the element; the text inside it is not.
+    at = html.rfind("color:#5f646d")
+    if at < 0:
+        return ""
+    start = html.rfind("<", 0, at)
+    end = html.find(">", at)
+    return html[start:end + 1] if start >= 0 and end > start else ""
 
 
 def note_isolates_direction(scene):

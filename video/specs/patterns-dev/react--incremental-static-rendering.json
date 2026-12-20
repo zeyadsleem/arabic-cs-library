@@ -25,6 +25,7 @@
     {
       "template": "title",
       "id": "patterns-dev-incremental-static-rendering-p01",
+      "duration": 27.59,
       "eyebrow": "أنماط العرض",
       "eyebrow_en": "Rendering patterns",
       "title": "التوليد الساكن التزايدي",
@@ -52,6 +53,7 @@
     {
       "template": "section",
       "id": "patterns-dev-incremental-static-rendering-p02",
+      "duration": 24.83,
       "kicker": "ما يفعله",
       "kicker_en": "What it does",
       "title": "ساكن يُقدَّم، ويُحدَّث لاحقًا",
@@ -70,6 +72,7 @@
     {
       "template": "section",
       "id": "patterns-dev-incremental-static-rendering-p03",
+      "duration": 28.97,
       "kicker": "نموذج السلوك",
       "kicker_en": "The behavior",
       "title": "قديم يُخدم ويُجدَّد في الخلفية",
@@ -88,6 +91,7 @@
     {
       "template": "section",
       "id": "patterns-dev-incremental-static-rendering-p04",
+      "duration": 33.79,
       "kicker": "قدرتان",
       "kicker_en": "Two abilities",
       "title": "مسارات جديدة ومسارات قديمة",
@@ -106,6 +110,7 @@
     {
       "template": "section",
       "id": "patterns-dev-incremental-static-rendering-p05",
+      "duration": 26.21,
       "kicker": "متى يناسب",
       "kicker_en": "When it fits",
       "title": "محتوى كبير يتغير ببطء",
@@ -124,6 +129,7 @@
     {
       "template": "takeaway",
       "id": "patterns-dev-incremental-static-rendering-p06",
+      "duration": 22.07,
       "eyebrow": "خلاصة الدرس",
       "eyebrow_en": "What stays with you",
       "title": "ساكن لكن حيّ",
@@ -141,6 +147,7 @@
     },
     {
       "id": "patterns-dev-react--incremental-static-rendering-closing",
+      "duration": 13.1,
       "template": "closing",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",

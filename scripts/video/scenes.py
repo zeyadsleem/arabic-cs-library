@@ -14,6 +14,8 @@ from __future__ import annotations
 
 import re
 
+import re
+
 import html as _html
 
 DEFAULT_CHAPTERS = [
@@ -224,22 +226,25 @@ def _flat(value) -> str:
 
 
 def _byline_has_title(scene: dict) -> bool:
-    """True when the card's byline already carries its title.
+    """True when the card should print its byline in the headline slot.
 
-    The byline is the destination's own label, and a label is often the title
-    with its section number in front: "القسم ٩٫١٠٫١" is chrome, but
-    "المحاضرة 19: الوراثة (Inheritance)" is the title itself. Printing both puts
-    the same words on the card twice, so the headline goes and the byline takes
-    its size. This used to depend on a `byline_carries_name` flag that a spec
-    had to set, which meant a hand-written spec could still duplicate the card;
-    the card's own content decides now, and the flag only short-circuits the
-    check for cards that were built before it existed.
+    The promotion fills a missing headline; it does not replace one that is there.
+    It used to fire whenever the byline happened to contain the title, which drew
+    the destination's whole label - chrome and all - as the title of a card that
+    already had one: model-fysiek's spec says "عميل DBSchema" and the card printed
+    "الفيديو العشرون · عميل DBSchema لـ PostgreSQL" at display size, where the film
+    prints "عميل DBSchema". 18 of the 39 films in the re-render wave were in that
+    state, so Main's ruling of 20 Dec 2026 makes it one condition: a spec with a
+    headline of its own keeps it, and the promotion serves only the 28 closing cards
+    that carry no title at all.
+
+    The old `byline_carries_name` short-circuit is gone with the old rule: a flag
+    that said "this byline is the title" could still take the headline away from a
+    spec that had written one.
     """
-    if scene.get("byline_carries_name"):
-        return True
-    byline = " ".join(str(scene.get("byline") or "").split())
-    title = " ".join(str(scene.get("title") or "").split())
-    return bool(title) and title in byline
+    if " ".join(str(scene.get("title") or "").split()):
+        return False
+    return bool(" ".join(str(scene.get("byline") or "").split()))
 
 
 def _repeats_title(scene: dict) -> bool:
@@ -316,13 +321,50 @@ def takeaway(scene: dict) -> str:
 </div>"""
 
 
+class SceneFault(ValueError):
+    """A spec that cannot be drawn, said plainly so a caller can report it and keep going."""
+
+
+def stat_faults(scene):
+    """(index, item) for every stats entry that is not a {value, label} pair.
+
+    The shape is a pair, and a bare string here is a data fault in the spec rather than
+    something the renderer should paper over: it would print a number with no label and
+    nobody would learn that the spec was wrong until a film was cut from it.
+    """
+    stats = scene.get("stats") or []
+    if isinstance(stats, dict):
+        stats = [stats]        # one stat written without its list is still a pair
+    out = []
+    for i, item in enumerate(stats):
+        if not isinstance(item, dict) or "value" not in item or "label" not in item:
+            out.append((i, item))
+    return out
+
+
+def _stat_value(item):
+    """A stat's number. A bare string is a broken spec, and stat_faults names it.
+
+    Drawing it anyway keeps a film and the poster probe moving; the fault is reported by
+    whoever can name the page and the spec file, not swallowed here.
+    """
+    return item if not isinstance(item, dict) else item.get("value", "")
+
+
+def _stat_label(item):
+    return "" if not isinstance(item, dict) else item.get("label", "")
+
+
 def title(scene: dict) -> str:
     """Opening card: the book or course, then a column of real numbers."""
+    rows = scene.get("stats") or []
+    if isinstance(rows, dict):
+        rows = [rows]          # one stat written without its list is still a pair
     stats = "".join(
         f'<div class="stat" style="padding:16px 0;border-top:1px solid #d8cbb4">'
-        f'<div class="v" style="font-size:{52 if len(str(s["value"])) < 5 else 38}px">{esc(str(s["value"]))}</div>'
-        f'<div class="k">{esc(s["label"])}</div></div>'
-        for s in scene.get("stats", [])
+        f'<div class="v" style="font-size:{52 if len(str(_stat_value(s))) < 5 else 38}px">{esc(str(_stat_value(s)))}</div>'
+        f'<div class="k">{esc(_stat_label(s))}</div></div>'
+        for s in rows
     )
     return f"""
 <div class="zone" style="flex-direction:row;align-items:center">
@@ -348,6 +390,158 @@ def _byline_px(title_px):
     return min(56, max(34, int(title_px * 0.72)))
 
 
+# The fixed Arabic glue in a closing note. The note is not prose: it is a credit line and a
+# licence URI dropped into a template whose Arabic sentences are the same every time, so the
+# phrases are known and can be kept whole. Breaking inside them reads as a page that ran out
+# of room - "هذه" ending a line and "الترجمة مرخّصة بـ" opening the next - and a word-boundary
+# rule cannot see it, because a word boundary is exactly where the break fell.
+NOTE_GLUE = (
+    "هذه الترجمة مرخّصة بـ",
+    "الترجمة العربية",
+    "المصدر لا يذكر ترخيصًا",
+)
+
+
+# A URI is the whole URL, scheme included. Without the scheme in the pattern the atom took
+# "creativecommons.org/..." and left "https://" behind in the credit, so a note written with
+# a scheme - a shape no spec in the tree uses, which is exactly why it would have bitten -
+# drew a URL that was not the URL. The atom is the copyable thing, so it carries the scheme.
+NOTE_URI = re.compile(r"(?:https?://)?[A-Za-z0-9][A-Za-z0-9.-]*\.[A-Za-z]{2,}(?:/[^\s\u00b7]*)?")
+
+
+def note_blocks(text: str):
+    """(credit, licence) for a closing note: two blocks, and the URI is an atom.
+
+    A note is a credit and a licence, and the separator between them was a typed token
+    competing with the renderer for the same space - which is where every note defect came
+    from: a line opening on it, a line ending on it, and a junction merge that swallowed a
+    URI and drew it across two lines. A drawn divider cannot land at a line edge because it
+    is not in the text, so the separator goes and the layout carries the structure.
+
+    The licence block is the glue phrase and then the URI, and the URI is its own nowrap
+    atom: a reader who copies it gets a 404 if it is broken, which makes its integrity a
+    correctness rule rather than a tidy one, and it outranks everything else on this card.
+    """
+    text = (text or "").strip()
+    uri = None
+    match = None
+    for match in NOTE_URI.finditer(text):
+        pass
+    if match:
+        # The atom carries the URL and nothing else: a note may wrap its URI in a pair of
+        # its own, and a stray isolate inside the atom would print inside the copyable text.
+        uri = match.group(0).strip("\u2066\u2067\u2068\u2069")
+        text = (text[:match.start()] + " " + text[match.end():]).strip()
+    parts = [p.strip(" \u00b7") for p in text.split("\u00b7")]
+    parts = [p for p in parts if p]
+    # A doubled separator is what is left when the URI is lifted out of the middle of the
+    # note: "\u00b7 \u00b7" collapses, and a separator at either end of the credit would strand
+    # at a line edge, which is the fault the whole layout exists to remove.
+    # No separator token is left anywhere in the flowing text, which is main's ruling of
+    # 20 Dec 2026: every separator defect came from a typed token competing with the
+    # renderer for the same space. The gap between credit segments is drawn as a wider
+    # space, and the structure is carried by the layout, not by a glyph.
+    # The licence block is the translation-and-terms sentence plus the URI, so it is a
+    # block with its own line box rather than a stray atom under whatever the credit
+    # happened to leave. Everything else is the credit.
+    def _is_licence(part):
+        return "\u0627\u0644\u062a\u0631\u062c\u0645\u0629 \u0627\u0644\u0639\u0631\u0628\u064a\u0629" in part or "\u0647\u0630\u0647 \u0627\u0644\u062a\u0631\u062c\u0645\u0629" in part
+
+    licence_parts = [p for p in parts if _is_licence(p)]
+    credit_parts = [p for p in parts if not _is_licence(p)]
+    credit = "\u00a0\u00a0\u00a0".join(credit_parts).strip(" \u00b7")
+    licence = "\u00a0\u00a0\u00a0".join(licence_parts).strip(" \u00b7")
+    return credit, licence, uri
+
+
+# Every licence identifier is an atom, not just the URI. A card carries the same identifier
+# twice - "CC BY-NC-ND 4.0 for the text / MIT for the code" near the start and "(CC BY-NC-ND
+# 4.0)" at the end - and on Crafting Interpreters ch26 the second one broke: line one ended
+# "(CC BY-NC-ND" and line two was "4.0)". The URI was the one we saw break first, not the
+# only thing of its class.
+LICENCE_RE = re.compile(r"(?:CC\s+BY(?:[\s-](?:NC|SA|ND))*\s+\d\.\d"
+                        r"|creativecommons\.org/\S+|https?://\S+)")
+
+
+def _isolate_parens(text):
+    """Wrap a bracketed clause in its own directional isolate.
+
+    go-tasker film 6 draws its note as "... in Go — Sriniously (\u0627\u0644\u0645\u0635\u062f\u0631 \u0644\u0627 \u064a\u0630\u0643\u0631 \u062a\u0631\u062e\u064a\u0635\u064b\u0627) \u0627\u0644\u0645\u0643\u062a\u0628\u0629 \u0627\u0644\u0639\u0631\u0628\u064a\u0629...", where
+    the licence parenthetical's own "(" reads as if it brackets the Latin author name: the
+    note's tail before it is Arabic, so the parenthetical joins the Arabic run, and an RTL
+    run puts its logical end at its visual left. The database-foundations cards do not show
+    it because their tail is Latin.
+
+    An isolate pair fixes the class rather than the string: the clause keeps its own
+    direction and cannot merge into whatever run sits beside it, so it reads as a separate
+    clause whether the tail is Arabic or Latin. Reordering the clauses would repair this note
+    and break on the next one.
+    """
+    return re.sub(r"\(([^()]*)\)", "\u2068(\\1)\u2069", text or "")
+
+
+def _words(text):
+    """Nowrap word units, with a separator kept interior to the unit around it.
+
+    One span per word so no break falls inside a word or a glue phrase, and the three
+    tokens "word \u00b7 word" merged into one unit so a break can fall on neither side of a
+    separator. What is left is breaks at spaces in the prose, which is where a credit may
+    break - and the URI is not in this flow at all, it is an atom in its own block.
+    """
+    text = text or ""
+    # A licence name's spaces are no-break spaces, so the name is one token and travels as
+    # one unit; the URI is the same idea and comes out of the same rule.
+    text = LICENCE_RE.sub(lambda m: m.group(0).replace(" ", "\u00a0"), text)
+    for phrase in NOTE_GLUE:
+        text = text.replace(phrase, phrase.replace(" ", "\u00a0"))
+    tokens = text.split("\u00a0\u00a0\u00a0")
+    units, i = [], 0
+    while i < len(tokens):
+        tok = tokens[i]
+        if tok == "\u00b7":
+            nxt = tokens[i + 1] if i + 1 < len(tokens) else ""
+            prev = units.pop() if units else ""
+            units.append(" ".join(x for x in (prev, "\u00b7", nxt) if x))
+            i += 2
+            continue
+        units.append(tok)
+        i += 1
+    out = []
+    for unit in units:
+        if not unit:
+            continue
+        unit = _isolate_parens(unit)
+        if LICENCE_RE.search(unit.replace("\u00a0", " ").replace("\u2068", "").replace("\u2069", "")):
+            out.append('<span data-note-atom="licence" style="white-space:nowrap">%s</span>'
+                       % esc_isolated(unit))
+        else:
+            out.append('<span style="white-space:nowrap">%s</span>' % esc_isolated(unit))
+    return " ".join(out)
+
+
+def note_segments(text: str) -> str:
+    """The note as two blocks: the credit, a drawn divider, then the licence.
+
+    No separator token is left in the text. The divider is a 1px rule at the card's own
+    width, so it cannot end a line or begin one, and the URI sits last in its block inside
+    its own nowrap atom - if that block ever wraps, the URI is alone on the second line and
+    the block's width governs the wrap rather than the card's.
+    """
+    credit, licence, uri = note_blocks(text)
+    out = []
+    if credit:
+        out.append('<div style="width:1500px;margin-inline-start:auto;text-align:right">%s</div>'
+                   % _words(credit))
+    if licence or uri:
+        glue = _words(licence) if licence else ""
+        atom = ('<span data-note-atom="licence" '
+                'style="white-space:nowrap;direction:ltr;unicode-bidi:isolate">%s</span>'
+                % esc_isolated(uri)) if uri else ""
+        out.append('<div style="width:1500px;margin-inline-start:auto;text-align:right;'
+                   'margin-top:6px">%s%s</div>' % (glue + (" " if glue and atom else ""), atom))
+    return "".join(out)
+
+
 def closing(scene: dict) -> str:
     """Last card: where the reader goes next, and the attribution.
 
@@ -369,11 +563,12 @@ def closing(scene: dict) -> str:
     only when there is a line to draw and neither rule applies, and the headline
     takes the no-line gap in exactly those cases.
 
-    The promotion has a guard, added 20 Dec: a byline that would need more than one
-    line in the headline slot keeps the card's own headline instead. The build measures
-    the promoted line with the probe and rebuilds the card with `keep_headline` when it
-    wraps, so the decision is made where the text is drawn rather than from a character
-    count. Three cards in the corpus needed it on the day it landed.
+    The promotion has two guards, both added 20 Dec. A spec with a headline of its own
+    keeps it: the promotion fills a missing headline and does not replace one. And a
+    byline that would need more than one line in the headline slot puts the card back on
+    its own headline - the build measures the promoted line with the probe and rebuilds
+    with `keep_headline` when it wraps, so the decision is made where the text is drawn
+    rather than from a character count.
 
     A mixed title can open with a Latin name and still read in Arabic order: the
     book index calls itself Go الفعّالة, and dir="auto" resolves that to LTR because
@@ -400,7 +595,7 @@ def closing(scene: dict) -> str:
   <div style="height:1px;background:#b9a98d;margin:52px 0 28px;width:1450px"></div>
   <div dir="auto" style="font-size:{_byline_px(title_px) if carries else 34}px;font-weight:500;line-height:1.25">{esc(scene.get("byline", ""))}</div>
   <div class="mono" style="font-size:26px;color:#14524a;margin-top:{26 if carries else 12}px;text-align:right">{esc(scene.get("url", ""))}</div>
-  <div dir="auto" style="font-size:{scene.get("note_px", 20)}px;color:#5f646d;margin-top:34px;text-align:right">{esc_isolated(scene.get("note", ""))}</div>
+  <div dir="auto" style="font-size:{scene.get("note_px", 20)}px;color:#5f646d;margin-top:34px;text-align:right;width:1500px;margin-inline-start:auto;line-height:1.5">{note_segments(scene.get("note", ""))}</div>
 </div>"""
 
 

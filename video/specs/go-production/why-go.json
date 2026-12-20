@@ -1,0 +1,169 @@
+{
+ "id": "go-production/why-go",
+ "book": "go-production",
+ "title": "Introduction to Go (لماذا Go؟)",
+ "head_left": "Production grade Go from scratch (من الصفر إلى الإنتاج)",
+ "head_right": "Episode 2 · Introduction to Go (الحلقة الثانية: لماذا Go؟)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 8.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "Production grade Go from scratch",
+   "eyebrow_en": "",
+   "title": "لماذا Go؟",
+   "title_en": "Introduction to Go",
+   "title_px": 112,
+   "byline": "الحلقة الثانية · سبع وثلاثون حلقة",
+   "lede": "الحلقة الثانية: ما الدافع الذي يصمد بعد الشهر الأول، وما الذي ينقلب إلى إحباط.",
+   "stats": [
+    {
+     "value": "2",
+     "label": "دافعان مقترحان"
+    },
+    {
+     "value": "1",
+     "label": "أسلوب اصطلاحي واحد"
+    },
+    {
+     "value": "4",
+     "label": "اختلافات عن لغتك السابقة"
+    }
+   ],
+   "id": "go-production-why-go-p01",
+   "reveal_at": "auto",
+   "narration": "الحلقة الثانية تبدأ من سؤال الدافع: لماذا تتعلّم Go أصلًا. القائمة الشائعة صحيحة في كل بند فيها، لكنها لا تصمد شهرًا واحدًا، لأن من يبدأ بها يجد نفسه يطارد مزايا لا تظهر في مشروع صغير.",
+   "item_px": 34,
+   "item_pad": 18,
+   "duration": 24.14
+  },
+  {
+   "template": "section",
+   "kicker": "الدافع الشائع",
+   "kicker_en": "The usual motive",
+   "title": "قائمة المزايا لا تكفي",
+   "title_en": "A list of benefits is not a motive",
+   "title_px": 88,
+   "items": [
+    "سريعة، وملف تنفيذي واحد، وتزامن قوي",
+    "كل بند صحيح، ولا بند يصمد كدافع",
+    "أول مشروع صغير لا يُظهر أيًّا منها"
+   ],
+   "id": "go-production-why-go-p02",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "الحجّة المعتادة معروفة: لغة سريعة، تُخرج ملفًا تنفيذيًا واحدًا، وفيها goroutines وقنوات أخفّ من الخيوط. كل هذا صحيح، لكن صاحب السلسلة يروي أنه بدأ بهذه القائمة نفسها، وأنهى الأساسيات، ثم توقّف في أول مشروع بعد يومين.",
+   "duration": 24.83
+  },
+  {
+   "template": "section",
+   "kicker": "الرأي الواحد",
+   "kicker_en": "One opinion",
+   "title": "طريقة واحدة للشيء",
+   "title_en": "One way to do a thing",
+   "title_px": 96,
+   "items": [
+    "لا سكر نحوي ولا أنماط ذكية",
+    "الشيفرة أطول وأصرح بالضرورة",
+    "الصراحة تمنع أخطاء الإنتاج"
+   ],
+   "id": "go-production-why-go-p03",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "السمة الثانية أنّ Go محدَّدة الرأي: في JavaScript مئات الطرق للشيء الواحد، وفي Go طريقة واحدة هي الاصطلاحية. لا أنماط ذكية ولا سكر نحوي يختصر السطور، فالشيفرة أطول وأكثر تكرارًا، ولا تظهر فائدتها إلا بعد أشهر حين تصبح الصراحة هي ما يمنع الخطأ.",
+   "duration": 29.66
+  },
+  {
+   "template": "section",
+   "kicker": "الخطأ قيمة",
+   "kicker_en": "Errors as values",
+   "title": "الخطأ في التوقيع",
+   "title_en": "The error is in the signature",
+   "title_px": 96,
+   "items": [
+    "الدالة تعيد الخطأ مع النتيجة",
+    "المستدعي ملزم بأن يقرّره ويعالجه",
+    "تكوين بدل وراثة: بنى وواجهات وتضمين"
+   ],
+   "id": "go-production-why-go-p04",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "أوضح مثال على ذلك معالجة الأخطاء. اللغات المعتادة ترمي استثناءات، فلا تعرف من توقيع الدالة إن كانت ترمي خطأ. في Go الخطأ قيمة من الدرجة الأولى تعيدها الدالة، ويظهر في توقيعها مباشرة، والمستدعي ملزم بأن يقرّر ماذا يفعل به.",
+   "duration": 26.9
+  },
+  {
+   "template": "section",
+   "kicker": "الدافعان",
+   "kicker_en": "Two motives",
+   "title": "مبتدئ أم منتقل",
+   "title_en": "New, or coming from elsewhere",
+   "title_px": 96,
+   "items": [
+    "مبتدئ: عادات صحيحة من أول يوم",
+    "منتقل: منظور جديد لا استبدال",
+    "لا تنقل أنماط لغتك القديمة"
+   ],
+   "id": "go-production-why-go-p05",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "ثم يقترح الفيديو دافعين يصمدان. إن كنت في بداية الطريق فابدأ بـ Go، لأنها تُعطيك عادات بنية المشروع ومعالجة الأخطاء من أول يوم. وإن كنت قادمًا من لغة أخرى فاجعل دافعك منظورًا جديدًا لا استبدالًا، ولا تبحث عن نسخة من أنماطك القديمة.",
+   "duration": 28.97
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "Takeaway",
+   "title": "السرعة نتيجة لا دافع",
+   "title_en": "Speed is a result, not a motive",
+   "title_px": 88,
+   "items": [
+    "ابدأ من مشكلة حقيقية",
+    "حلّها بأسلوب اللغة",
+    "تأتِ السرعة والبساطة بعدها"
+   ],
+   "id": "go-production-why-go-p06",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "السرعة والتزامن ليسا وهمًا، لكنهما نتيجة لا دافعًا. من يبدأ بمشكلة حقيقية ويحلّها بأسلوب Go يصل إليهما دون أن يطاردهما، ويجد بعد أشهر أنه يكتب شيفرة أبسط وأسرع وأقلّ اعتمادًا على المكتبات ممّا كان يكتبه قبل الانتقال.",
+   "duration": 25.52
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التوثيق الرسمي: كيف تقرأه",
+   "title_en": "Exploring Go documentation",
+   "title_px": 80,
+   "byline": "القسم التالي · التوثيق الرسمي: كيف تقرأه",
+   "url": "/book/go-production/go/documentation",
+   "note": "Production grade Go from scratch — Sriniously (YouTube playlist) (المصدر لا يذكر ترخيصًا)",
+   "id": "go-production-why-go-p07",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18,
+   "narration": "فإن أردت أن تعرف كيف يقدّم فريق Go اللغة بنفسه، وكيف تقرأ صفحة go.dev قراءةً مفيدة، فالحلقة التالية هي الخطوة الأولى.",
+   "duration": 14.48
+  }
+ ],
+ "provenance": {
+  "page": "content/go-production/go--why-go.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

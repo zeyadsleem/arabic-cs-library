@@ -1,0 +1,248 @@
+{
+ "id": "database-foundations/sql-orderby",
+ "book": "database-foundations",
+ "title": "ORDER BY in detail (بند ORDER BY بالتفصيل)",
+ "head_left": "Database Foundations (أسس قواعد البيانات)",
+ "head_right": "Chapter 11 · ORDER BY in detail (الفصل الحادي عشر: بند ORDER BY بالتفصيل)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/database-foundations/sql-orderby--index.md",
+  "read_from": "the served film, read frame by frame at 4 fps: card boundaries from the frame-to-frame difference, every card's text read off its own frame, every scene's narration the caption cues that start inside that cut",
+  "rebuild_guard": "Reconstruction of a film that is already served: scenes and durations are the film's, not the page's.",
+  "coverage": "the film carries the page's argument, not its exercise sets: exercises are done, not watched, so the exercise sections stay on the page and are not filmed (model-conceptueel-oefeningen is filmed because its page is the exercises)"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "الفصل الحادي عشر",
+   "eyebrow_en": "Chapter eleven",
+   "title": "بند ORDER BY بالتفصيل",
+   "title_en": "ORDER BY in detail",
+   "title_px": 96,
+   "byline": "الفصل الحادي عشر",
+   "lede": "الناتج الذي تراه بلا بند ترتيب لا وعد لأحد فيه. هذا الفصل يعطيك الترتيب الذي تريده، وبأي عمود، وفي أي اتجاه.",
+   "stats": [
+    {
+     "value": "2",
+     "label": "اتجاهان: تصاعدي وتنازلي"
+    },
+    {
+     "value": "3",
+     "label": "بنود تُنفَّذ بهذا الترتيب"
+    }
+   ],
+   "narration": "الناتج الذي تراه بلا بند ترتيب لا وعد لأحد فيه. وهذا الفصل يعطيك الترتيب الذي تريده، وبأي عمود، وفي أي اتجاه.",
+   "reveal_at": "auto",
+   "duration": 15.75,
+   "id": "dbf-sql-orderby-p01"
+  },
+  {
+   "template": "section",
+   "kicker": "الترتيب غير مضمون",
+   "kicker_en": "Order is not promised",
+   "title": "الترتيب غير مضمون",
+   "title_en": "Order is not promised",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "الاستعلام يعيد صفوفًا لا ترتيبًا",
+    "وقد يتغيّر الترتيب بين تنفيذ وآخر",
+    "والطريقة الوحيدة لترتيب معيّن",
+    "أن تطلبه صراحة في بند الترتيب"
+   ],
+   "narration": "إذا أعطاك الاستعلام عددًا من الصفوف، فالترتيب الذي تُعرض به غير متوقع، وقد يتغيّر بين تنفيذ وآخر. والطريقة الوحيدة للحصول على ترتيب معيّن أن تطلبه صراحة في بند الترتيب.",
+   "reveal_at": "auto",
+   "duration": 17.75,
+   "id": "dbf-sql-orderby-p02"
+  },
+  {
+   "template": "section",
+   "kicker": "الترتيب حسب عمود",
+   "kicker_en": "By column name",
+   "title": "الترتيب حسب عمود",
+   "title_en": "By column name",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "اكتب اسم العمود بعد البند",
+    "والتصاعدي هو الترتيب القياسي",
+    "والخادم ينفّذ المصدر ثم الشرط ثم الاختيار",
+    "ويأتي الترتيب أخيرًا بعدها كلها"
+   ],
+   "narration": "اكتب اسم العمود بعد بند الترتيب، فتصعد النقاط من الصغير إلى الكبير. والتصاعدي هو الترتيب القياسي، فلا حاجة لكتابته. وتذكّر ترتيب التنفيذ: المصدر، ثم الشرط، ثم التجميع، ثم الاختيار، وأخيرًا الترتيب.",
+   "reveal_at": "auto",
+   "duration": 21.5,
+   "id": "dbf-sql-orderby-p03"
+  },
+  {
+   "template": "section",
+   "kicker": "أكثر من عمود",
+   "kicker_en": "More than one column",
+   "title": "الفصل بين المتساويات",
+   "title_en": "Breaking the ties",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "داخل القيم المتساوية يبقى الترتيب حرًّا",
+    "فضّف عمودًا ثانيًا للترتيب",
+    "ويُقرأ من اليسار إلى اليمين",
+    "والثاني يعمل داخل مجموعات الأول"
+   ],
+   "narration": "وداخل الصفوف التي لها القيمة نفسها، مثل ثلاث نقاط، يبقى الترتيب حرًّا. فإن أردت حسم التعادل، أضف عمودًا ثانيًا للترتيب: النقاط أولًا، ثم الاسم أبجديًا داخل كل عدد نقاط. ويُقرأ الترتيب من اليسار إلى اليمين.",
+   "reveal_at": "auto",
+   "duration": 21.5,
+   "id": "dbf-sql-orderby-p04"
+  },
+  {
+   "template": "section",
+   "kicker": "اختصار بعيب",
+   "kicker_en": "A shortcut with a cost",
+   "title": "رقم العمود",
+   "title_en": "By column number",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "يمكنك كتابة رقم العمود بدل اسمه",
+    "ويُحسب من قائمة الاختيار",
+    "والعيب: يتغيّر الرقم إن أضفت عمودًا",
+    "فتحتاج إلى تصحيح كل الأرقام"
+   ],
+   "narration": "ويمكنك كتابة رقم العمود بدل اسمه، وهو أقصر، والأرقام تُحسب من قائمة الأعمدة في بند الاختيار. والعيب أنك إن أضفت عمودًا في الوسط، تغيّرت أرقام ما بعده، فتحتاج إلى تصحيح كل الأرقام لا رقمًا واحدًا.",
+   "reveal_at": "auto",
+   "duration": 19.75,
+   "id": "dbf-sql-orderby-p05"
+  },
+  {
+   "template": "section",
+   "kicker": "الاتجاه",
+   "kicker_en": "The direction",
+   "title": "تصاعدي وتنازلي",
+   "title_en": "Ascending and descending",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "التصاعدي هو الافتراضي فلا تكتبه",
+    "والتنازلي يُطلب صراحة",
+    "والسؤال قد يقولها بطرق كثيرة",
+    "فحدّد الاتجاه قبل أن تكتب"
+   ],
+   "narration": "التصاعدي هو الافتراضي، فلا تكتبه إن لم تحتج. والتنازلي يُطلب صراحة. والسؤال قد يقول الترتيب التنازلي بطرق كثيرة: من الكبير إلى الصغير، أو تنازليًا، أو عكس الزمني. فحدّد الاتجاه قبل أن تكتب.",
+   "reveal_at": "auto",
+   "duration": 20.0,
+   "id": "dbf-sql-orderby-p06"
+  },
+  {
+   "template": "section",
+   "kicker": "ترتيب غير مباشر",
+   "kicker_en": "By an expression",
+   "title": "الترتيب بتعبير",
+   "title_en": "By an expression",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "يمكنك الترتيب بتعبير لا بعمود",
+    "كبنية الشرط التي تصنع قيمتين",
+    "فتُرَتَّب الصفوف حسب هاتين القيمتين",
+    "كأنك أضفت عمودًا ثم رتّبت به"
+   ],
+   "narration": "ويمكنك الترتيب بتعبير لا بعمود. فبنية الشرط تصنع قيمتين: عادية للمقررات الصغيرة، وخاصة للكبيرة. ثم تُرتَّب الصفوف حسب هاتين القيمتين أبجديًا. وهو كأنك أضفت عمودًا جديدًا في الاختيار ثم رتّبت به.",
+   "reveal_at": "auto",
+   "duration": 21.0,
+   "id": "dbf-sql-orderby-p07"
+  },
+  {
+   "template": "section",
+   "kicker": "مثال",
+   "kicker_en": "An example",
+   "title": "الحرف الأخير من الرمز",
+   "title_en": "The last letter of the code",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "دالة تقتطع جزءًا من السلسلة",
+    "من الموضع السادس إلى النهاية",
+    "فتبقى آخر حرف من الرمز",
+    "وبهذا الحرف يجري الترتيب"
+   ],
+   "narration": "ومثال ثانٍ: الحرف الأخير من رمز المقرر قد يحمل معنى. ودالة تقتطع من السلسلة ما يبدأ من الموضع السادس إلى النهاية، فلا يبقى إلا الحرف الأخير، وبه يجري الترتيب.",
+   "reveal_at": "auto",
+   "duration": 17.5,
+   "id": "dbf-sql-orderby-p08"
+  },
+  {
+   "template": "section",
+   "kicker": "الحالة الخاصة",
+   "kicker_en": "NULL values",
+   "title": "القيم الفارغة",
+   "title_en": "NULL values",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "المعيار لا يحدّد موضع القيمة الفارغة",
+    "وفي PostgreSQL تُعدّ أكبر من غيرها",
+    "فتظهر في أسفل القائمة",
+    "وأنظمة أخرى تفعل العكس"
+   ],
+   "narration": "وماذا عن القيم الفارغة في عمود مرتَّب؟ المعيار لا يحدّد شيئًا. وفي PostgreSQL تُعدّ القيمة الفارغة أكبر من كل القيم، فتظهر صفوفها في أسفل القائمة. وأنظمة أخرى تفعل العكس تمامًا.",
+   "reveal_at": "auto",
+   "duration": 17.5,
+   "id": "dbf-sql-orderby-p09"
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "ما تحمله معك",
+   "eyebrow_en": "What you keep",
+   "title": "اطلب الترتيب دائمًا",
+   "title_en": "Always ask for the order",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 17,
+   "items": [
+    "بلا بند ترتيب، لا وعد بالترتيب",
+    "والاسم أوضح من رقم العمود",
+    "والعمود الثاني يحسم التعادل",
+    "والقيمة الفارغة لها موضع في كل نظام"
+   ],
+   "narration": "خلاصة الفصل: بلا بند ترتيب لا وعد بالترتيب. والاسم أوضح من رقم العمود ولو كان أطول. والعمود الثاني يحسم التعادل. والقيمة الفارغة لها موضع في كل نظام، فلا تفترض أنه في الأعلى.",
+   "reveal_at": "auto",
+   "duration": 18.5,
+   "id": "dbf-sql-orderby-p10"
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "بند LIMIT",
+   "title_en": "The LIMIT clause",
+   "title_px": 84,
+   "byline": "الفصل الثاني عشر · بند LIMIT",
+   "url": "/book/database-foundations/sql-limit/index/",
+   "note": "Database Foundations — Steven Engels, Jan Van Hee and Bram Van Impe (المصدر لا يذكر ترخيصًا)",
+   "narration": "وفي الفصل الثاني عشر نأخذ بند LIMIT: كيف نطلب أول عدد محدود من الصفوف، ولماذا لا يكون ذلك مفيدًا إلا مع ترتيب.",
+   "reveal_at": "auto",
+   "duration": 13.75,
+   "id": "dbf-sql-orderby-p11"
+  }
+ ]
+}

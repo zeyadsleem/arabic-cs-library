@@ -1,0 +1,181 @@
+{
+  "id": "network-security/authentication--index",
+  "book": "network-security",
+  "title": "المصادقة والتفويض",
+  "title_en": "Authentication Protocols",
+  "head_left": "Network Security: A Systems Approach (أمن الشبكات: مقاربة الأنظمة)",
+  "head_right": "Chapter 5 (الفصل 5)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.6
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "الفصل الخامس",
+      "eyebrow_en": "Chapter 5",
+      "title": "المصادقة والتفويض",
+      "title_en": "Authentication Protocols",
+      "title_px": 104,
+      "byline": "من كتاب أمن الشبكات: مقاربة الأنظمة",
+      "lede": "لماذا لا يكفي رمز مصادقةٍ على كلّ رسالة، وكيف يثبت الطرفان أنّ الرسالة طازجة وأنّ الشريك هو من يظنّانه.",
+      "stats": [
+        {
+          "value": "2",
+          "label": "مسألتان لم تُحلّا"
+        },
+        {
+          "value": "3",
+          "label": "تقنيات للطزاجة"
+        },
+        {
+          "value": "3",
+          "label": "أطراف في المصادقة بالسرّ"
+        }
+      ],
+      "id": "network-security-authentication-p01",
+      "reveal_at": "auto",
+      "duration": 24,
+      "narration": "هذا هو الفصل الخامس من كتاب أمن الشبكات: مقاربة الأنظمة. صار عندنا التشفير ورموز المصادقة وتوزيع المفاتيح، لكنّ إلحاق رمزٍ بكلّ رسالة لا يكفي لجعل البروتوكول آمنًا. بقي هجوم إعادة الإرسال، وإنشاء مفتاح الجلسة، وكلاهما مسألة مصادقة."
+    },
+    {
+      "template": "section",
+      "kicker": "مدخل الفصل",
+      "title": "إعادة الإرسال والطزاجة",
+      "title_en": "Replay and Freshness",
+      "title_px": 92,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "رسالة قديمة ورمزها صالح",
+        "وكبح الإعادة يؤجّل الرسالة",
+        "الطزاجة والتوقيت جانبان من السلامة"
+      ],
+      "id": "network-security-authentication-p02",
+      "reveal_at": "auto",
+      "duration": 26,
+      "narration": "خصمٌ يعيد إرسال نسخةٍ من رسالةٍ سُحبت سابقًا، ورمزُ مصادقتها يظلّ صالحًا لأنّها أُنشئت بوشكٍ ولم تُعدَّل. وفي صيغة كبح الإعادة يؤجّل الرسالة لتصل في وقتٍ لم يعد مناسبًا. فالطزاجة والتوقيت جانبان من السلامة، وضمانهما يحتاج بروتوكول استجابةٍ ذهابًا وإيابًا."
+    },
+    {
+      "template": "section",
+      "kicker": "القسم 5.1",
+      "title": "تقنيات الطزاجة والتوقيت",
+      "title_en": "Freshness and Timeliness Techniques",
+      "title_px": 92,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "ختم زمنيّ يشترط مزامنة الساعات",
+        "وقيمة عشوائية وحيدة تُتتبَّع",
+        "وتحدٍّ واستجابة يجمعهما"
+      ],
+      "id": "network-security-authentication-p03",
+      "reveal_at": "auto",
+      "duration": 27,
+      "narration": "أمامنا ثلاث تقنيات: ختمٌ زمنيّ داخل الرسالة، ويشترط مزامنة ساعاتٍ موزّعة، وجودةُ التوقيت لا تتجاوز جودة المزامنة. وقيمةٌ عشوائية وحيدة تُستعمل مرّةً واحدة، وتتطلّب تتبّع ما استُعمل منها. والجمع بينهما في تحدٍّ واستجابة: يُشفَّر الختم أو يُوقَّع، فيثبت التوقيت والمصادقة معًا."
+    },
+    {
+      "template": "section",
+      "kicker": "القسم 5.2",
+      "title": "المصادقة بالمفاتيح العامة",
+      "title_en": "Public-Key Authentication Protocols",
+      "title_px": 92,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "ختم موقَّع يثبت الهوية",
+        "وردٌّ يحمل ختم المرسِل نفسه",
+        "ثمّ مفتاح جلسة مشفَّر"
+      ],
+      "id": "network-security-authentication-p04",
+      "reveal_at": "auto",
+      "duration": 26,
+      "narration": "بالمفاتيح العامة، وقد وُزّعت مسبقًا: أليس ترسل ختمها وهويّتها موقَّعين، فيردّ بوب بالختم نفسه وختمٍ من عنده. فتقارن أليس ساعتها بختمها الذي عاد موقَّعًا، ثمّ ترسل مفتاح جلسةٍ مشفَّرًا بمفتاح بوب العامّ، ويعرف بوب أنّه طازج لأنّ الختم من ساعته."
+    },
+    {
+      "template": "section",
+      "kicker": "القسم 5.3",
+      "title": "المصادقة بالمفاتيح السرّية",
+      "title_en": "Secret-Key Authentication Protocols",
+      "title_px": 92,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "مركز توزيع المفاتيح طرفٌ ثالث",
+        "ومفتاح رئيسيّ لكلّ كيان",
+        "نيدام-شرويدر أساسها"
+      ],
+      "id": "network-security-authentication-p05",
+      "reveal_at": "auto",
+      "duration": 26,
+      "narration": "حين لا يكون توزيع المفاتيح السرّية مسبقًا عمليًّا، يتوسّط مركزُ توزيع المفاتيح، ولكلّ كيانٍ مفتاحه الرئيسيّ معه. وبروتوكول نيدام-شرويدر أساس هذا: المركز يبني ردًّا لا يفكّه إلّا أليس، فيه مفتاح الجلسة ومغلفٌ لبوب، ثمّ يتبادل الطرفان قيمةً عشوائية لإثبات الطزاجة."
+    },
+    {
+      "template": "section",
+      "kicker": "القسم 5.3.1",
+      "title": "كيربيروس",
+      "title_en": "Kerberos",
+      "title_px": 92,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "خادم مصادقة وخادم منح تذاكر",
+        "وأختام زمنية بدل القيم العشوائية",
+        "وتذكرة لكلّ خادم تريده"
+      ],
+      "id": "network-security-authentication-p06",
+      "reveal_at": "auto",
+      "duration": 24,
+      "narration": "كيربيروس يبني على نيدام-شرويدر ويضيف: يفصل الدورين في خادم مصادقةٍ وخادم منح تذاكر، ويستعمل الأختام الزمنية بدل القيم العشوائية لأنّه يفترض مزامنة ساعات. ومفتاح أليس الرئيسيّ مشتقٌّ من كلمة مرورها، فتمحو البرمجياتُ كلمةَ المرور بعد فكّ الردّ."
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "الخلاصة",
+      "eyebrow_en": "In summary",
+      "title": "الطزاجة جزء من المصادقة",
+      "title_en": "Freshness Is Part of Authentication",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 22,
+      "items": [
+        "الرمز الصالح لا يعني رسالة طازجة",
+        "ولكلّ تقنية كلفتها",
+        "والمصادقة تُنتج مفتاح الجلسة"
+      ],
+      "id": "network-security-authentication-p07",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الخلاصة: الطزاجة والتوقيت جزءٌ من المصادقة، لا زيادةٌ عليها. والختم الزمني والقيمة العشوائية والتحدّي والاستجابة ثلاث أدوات، ولكلٍّ كلفتها. والمصادقة تُنتج مفتاح الجلسة في الوقت نفسه، فتصديق الرسائل اللاحقة يصير رخيصًا."
+    },
+    {
+      "id": "network-security-authentication-p08",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "أمن طبقة النقل (TLS)",
+      "title_en": "Chapter 6. Transport Security",
+      "title_px": 104,
+      "byline": "الفصل السادس · أمن طبقة النقل (TLS)",
+      "url": "/book/network-security/tls/index/",
+      "note": "Network Security: A Systems Approach — Peterson & Davie (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+      "narration": "بهذا نغلق هذا الدرس. وفي الصفحة التالية ننتقل إلى أمن طبقة النقل.",
+      "reveal_at": "auto",
+      "duration": 8
+    }
+  ],
+  "provenance": {
+    "page": "content/network-security/authentication--index.md",
+    "narration_source": "Achird reading of the narration text in this spec; the words were written from the lesson page",
+    "durations_source": "plan, not a measurement: no film exists for this page, so each duration is the narration's word count at 1.545 words a second, the rate measured on this book's own film for chapter 2 (network-security principles, 28 cues, 317 words, 205.132 s), not a general constant"
+  },
+  "version": 1
+}

@@ -1,0 +1,133 @@
+{
+  "id": "cryptopals/set-4",
+  "book": "cryptopals",
+  "title": "Crypto Challenge Set 4 (المجموعة 4)",
+  "head_left": "The Cryptopals Crypto Challenges (تحديات كريبتوبالز)",
+  "head_right": "Set by set · Set 4 (مجموعة بعد مجموعة · المجموعة الرابعة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 7.0
+  },
+  "provenance": {
+    "page": "content/cryptopals/set-4--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "cryptopals-set-4-p01",
+      "eyebrow": "تحديات كريبتوبالز",
+      "eyebrow_en": "The Cryptopals Crypto Challenges",
+      "title": "المجموعة الرابعة",
+      "title_en": "Crypto Challenge Set 4",
+      "title_px": 108,
+      "byline": "المجموعة الرابعة · مصادقة الرسائل",
+      "lede": "ليست السرية وحدها: كيف تعرف أن الرسالة لم تُغيَّر؟",
+      "stats": "list",
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "هذه آخر مجموعة من تحديات تشفير شيفرات الكتل، وهي أيضًا تغطيتنا لمصادقة الرسائل. وهي أسهل بكثير من السابقة: مفاهيم جديدة، لكن الهجمات نفسها تتضمن شيفرة أقل، وتزداد الصعوبة بعدها."
+    },
+    {
+      "template": "section",
+      "id": "cryptopals-set-4-p02",
+      "kicker": "المجموعة الرابعة · الفكرة",
+      "kicker_en": "Set 4 · The idea",
+      "title": "السرية ليست كل شيء",
+      "title_en": "Secrecy is not everything",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "تشفير بلا مصادقة",
+        "والمصادقة بلا مفتاح",
+        "فرق يغيّر كل شيء"
+      ],
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "التشفير يحمي المحتوى من القراءة، ولا يحمي من التغيير. ومن يغيّر النص المشفَّر بلا أن يعرف مفتاحه قد يغيّر معناه عند الفكّ، ولهذا تحتاج الرسالة إلى شيء يثبت أنها لم تُمسّ: رمز مصادقة يُحسب بالمفتاح."
+    },
+    {
+      "template": "section",
+      "id": "cryptopals-set-4-p03",
+      "kicker": "المجموعة الرابعة · الطرق",
+      "kicker_en": "Set 4 · The methods",
+      "title": "CBC-MAC وطول الرسالة",
+      "title_en": "CBC-MAC and length",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "رمز من الكتل",
+        "وهجوم التمديد",
+        "ثم HMAC أخيرًا"
+      ],
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "تُبنى المصادقة على شيفرة الكتل في صورة رمز CBC-MAC، وعلى دوال التجزئة في صورة تمديد الطول، حيث يمكن لصق بيانات بعد الرسالة وتصحيح الرمز بلا مفتاح. وتنتهي المجموعة بالحل الصحيح: HMAC، ثم بثقب زمني في مقارنته."
+    },
+    {
+      "template": "section",
+      "id": "cryptopals-set-4-p04",
+      "kicker": "المجموعة الرابعة · الدرس",
+      "kicker_en": "Set 4 · The lesson",
+      "title": "المقارنة نفسها ثغرة",
+      "title_en": "The comparison is a hole",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "زمن المقارنة يكشف",
+        "والمفتاح في الطرفين",
+        "والتصميم قبل الشيفرة"
+      ],
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "أدقّ ما في المجموعة أن المقارنة نفسها قد تكون ثغرة: مقارنة تُنهي عملها عند أول بايت مختلف تكشف، بزمنها، كم بايتًا كان صحيحًا. ومن فهم ذلك عرف أن الأمان يُبنى بالتصميم، لا بإضافة دالة تشفير في النهاية."
+    },
+    {
+      "template": "takeaway",
+      "id": "cryptopals-set-4-p05",
+      "eyebrow": "خلاصة المجموعة",
+      "eyebrow_en": "In summary",
+      "title": "ما بقي معك",
+      "title_en": "What stays with you",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "السرية غير المصادقة",
+        "والتمديد خطر حقيقي",
+        "وقارن بزمن ثابت"
+      ],
+      "reveal_at": "auto",
+      "duration": 21,
+      "narration": "ما يبقى أن التشفير والمصادقة مسألتان، وأن كثيرًا من الأنظمة سقط لأنها أجابت الأولى ونسيت الثانية. ومن بنى مصادقة صحيحة وقارن بزمن ثابت، أغلق بابًا يفتحه كثيرون بلا أن يلاحظوا."
+    },
+    {
+      "template": "closing",
+      "id": "cryptopals-set-4-closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المجموعة 5",
+      "title_en": "Crypto Challenge Set 5",
+      "title_px": 104,
+      "byline": "المجموعة 5",
+      "url": "/book/cryptopals/set-5/index/",
+      "note": "The Cryptopals Crypto Challenges — Cryptopals (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا نغلق مجموعات شيفرات الكتل. وفي الصفحة التالية ينتقل الكتاب إلى التشفير النظري-العددي: مفاتيح تُبنى على أعداد كبيرة، وهجمات على بروتوكولاتها.",
+      "reveal_at": "auto",
+      "duration": 16
+    }
+  ]
+}

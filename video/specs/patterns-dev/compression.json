@@ -26,6 +26,7 @@
     {
       "template": "title",
       "id": "patterns-dev-compression-p01",
+      "duration": 24.14,
       "eyebrow": "أنماط الأداء · الفصل الأول",
       "eyebrow_en": "Performance patterns · Part one",
       "title": "الضغط",
@@ -53,6 +54,7 @@
     {
       "template": "section",
       "id": "patterns-dev-compression-p02",
+      "duration": 24.14,
       "kicker": "المكان",
       "kicker_en": "Where it sits",
       "title": "ثاني أكبر وزن في الصفحة",
@@ -71,6 +73,7 @@
     {
       "template": "section",
       "id": "patterns-dev-compression-p03",
+      "duration": 30.34,
       "kicker": "الطريقتان",
       "kicker_en": "The two methods",
       "title": "Gzip و Brotli",
@@ -89,6 +92,7 @@
     {
       "template": "section",
       "id": "patterns-dev-compression-p04",
+      "duration": 35.17,
       "kicker": "المقايضة",
       "kicker_en": "The trade-off",
       "title": "حزمة واحدة تضغط أفضل",
@@ -107,6 +111,7 @@
     {
       "template": "section",
       "id": "patterns-dev-compression-p05",
+      "duration": 28.97,
       "kicker": "الحدّ",
       "kicker_en": "The limit",
       "title": "دقة الأجزاء قد تضعّف الضغط",
@@ -125,6 +130,7 @@
     {
       "template": "takeaway",
       "id": "patterns-dev-compression-p06",
+      "duration": 24.14,
       "eyebrow": "خلاصة الدرس",
       "eyebrow_en": "What stays with you",
       "title": "اضغط، ثم قِس الأجزاء",
@@ -143,6 +149,7 @@
     {
       "template": "closing",
       "id": "patterns-dev-compression-p07",
+      "duration": 7.59,
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "الاستيراد الديناميكي",

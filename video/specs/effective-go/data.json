@@ -1,0 +1,184 @@
+{
+ "id": "effective-go/data",
+ "book": "effective-go",
+ "title": "Data (البيانات)",
+ "head_left": "Effective Go (دليل الكتابة الفعّالة)",
+ "head_right": "One lesson per section (درس لكل قسم)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 5.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "الفصل الثامن · البيانات",
+   "eyebrow_en": "Chapter 8 · Data",
+   "title": "البيانات",
+   "title_en": "Data",
+   "title_px": 118,
+   "byline": "Effective Go · The Go Authors",
+   "lede": "أداتان للتخصيص، وقيمة صفرية ينبغي أن تكون صالحة للاستعمال.",
+   "stats": [
+    {
+     "value": "2",
+     "label": "أداتان للتخصيص"
+    },
+    {
+     "value": "1",
+     "label": "قيمة صفرية جاهزة"
+    }
+   ],
+   "id": "effective-go-data-p01",
+   "reveal_at": "auto",
+   "narration": "قسم البيانات يبدأ من عمليتَي تخصيص مدمجتين تفعلان أشياء مختلفة وتنطبقان على أنواع مختلفة، وقد يكون ذلك مربكًا، لكن القواعد بسيطة. ثم ينتقل إلى فكرة أهمّ من التفريق بينهما: أن تُصمّم بنيتك بحيث تكون قيمتها الصفرية صالحة للاستعمال.",
+   "duration": 26.21
+  },
+  {
+   "template": "section",
+   "kicker": "أداتان",
+   "kicker_en": "Two tools",
+   "title": "التخصيص والتهيئة",
+   "title_en": "Allocation and initialisation",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "التخصيص لأي نوع يُعيد مؤشرًا",
+    "التهيئة للقطاعات والقوائم والقنوات",
+    "الخلط بينهما مصدر ارتباك"
+   ],
+   "id": "effective-go-data-p02",
+   "reveal_at": "auto",
+   "narration": "عمليتان مدمجتان تفعلان أشياء مختلفة: الأولى تخصّص ذاكرة لأي نوع وتُعيد عنوانها، والثانية لا تعمل إلا على ثلاثة أنواع تبدأ قيمتها الصفرية غير صالحة للاستخدام، فتحتاج إلى تهيئة حقيقية. والقاعدة التي تُحفظ أنّ التخصيص لأي نوع والتهيئة للثلاثة فقط.",
+   "duration": 26.9
+  },
+  {
+   "template": "section",
+   "kicker": "التصفير",
+   "kicker_en": "Zeroing",
+   "title": "الذاكرة تُصفَّر",
+   "title_en": "The memory is zeroed",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "لا تُهيّأ الذاكرة بل تُصفَّر",
+    "والنتيجة مؤشر إلى قيمة صفرية",
+    "فلا قيمة عشوائية تُقرأ"
+   ],
+   "id": "effective-go-data-p03",
+   "reveal_at": "auto",
+   "narration": "الأداة الأولى تخصّص ذاكرة لكنها بخلاف نظائرها في لغات أخرى لا تُهيّئها، بل تصفّرها فقط، فتُعيد مؤشرًا إلى قيمة صفرية مُخصَّصة حديثًا. وهذا الفرق هو ما يجعل السلوك محدّدًا: لا قيمة عشوائية تُقرأ من ذاكرة قديمة، ولا سلوك يتغيّر بين تشغيل وآخر.",
+   "duration": 28.97
+  },
+  {
+   "template": "section",
+   "kicker": "القيمة الصفرية",
+   "kicker_en": "The zero value",
+   "title": "اجعل الصفر صالحًا",
+   "title_en": "Make zero usable",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "بنية تجمع قفلًا ومخزنًا",
+    "جاهزة بمجرد التصريح",
+    "لا دالة تهيئة ولا مُنشئ"
+   ],
+   "id": "effective-go-data-p04",
+   "reveal_at": "auto",
+   "narration": "لأن الذاكرة مصفّرة، فمن المفيد عند تصميم بنى بياناتك أن ترتّب بحيث يمكن استعمال القيمة الصفرية لكل نوع دون تهيئة إضافية. فمخزن مؤقت صفري جاهز للاستعمال، وقفل صفري غير مقفل، وبنية تجمعهما تكون جاهزة بمجرد التصريح عنها، بلا دالة تهيئة ولا مُنشئ صريح.",
+   "duration": 29.66
+  },
+  {
+   "template": "section",
+   "kicker": "المُنشئات",
+   "kicker_en": "Constructors",
+   "title": "حين لا تكفي القيمة الصفرية",
+   "title_en": "When zero is not enough",
+   "title_px": 80,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "دالة إنشاء تُعيد مؤشرًا",
+    "تتحقّق من المدخلات أولًا",
+    "الاسم يبدأ بكلمة إنشاء"
+   ],
+   "id": "effective-go-data-p05",
+   "reveal_at": "auto",
+   "narration": "أحيانًا لا تكفي القيمة الصفرية، فيكون مُنشئ التهيئة ضروريًا: دالة تُتحقّق من المدخلات قبل البناء، وتُعيد مؤشرًا إلى النوع أو خطأً يشرح سبب الفشل. وهذا هو النمط الذي تراه في المكتبة القياسية وفي كل مشروع جدي، واسمه يبدأ بكلمة الإنشاء ليكون واضحًا عند القراءة.",
+   "duration": 30.34
+  },
+  {
+   "template": "section",
+   "kicker": "الحرفي",
+   "kicker_en": "Literals",
+   "title": "بناء وتهيئة في سطر",
+   "title_en": "Build and fill in one line",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "الحقول بالأسماء أوضح",
+    "الحقول غير المذكورة تبقى صفرية",
+    "الحرفي يغني عن سلسلة إسنادات"
+   ],
+   "id": "effective-go-data-p06",
+   "reveal_at": "auto",
+   "narration": "القيم المركّبة تسمح ببناء البنية وتهيئتها في سطر واحد، بالترتيب أو بالأسماء. والتهيئة بالأسماء أوضح وأكثر أمانًا لأنها لا تتغيّر مع تعديل ترتيب الحقول، والحقول غير المذكورة تبقى على قيمها الصفرية، وهذا يغني عن سلسلة إسنادات سطرًا سطرًا بعد التصريح.",
+   "duration": 27.59
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "Takeaway",
+   "title": "اجعل الصفر مفيدًا",
+   "title_en": "Make zero useful",
+   "title_px": 96,
+   "items": [
+    "يستعملها من يستعمل بنيتك",
+    "تقلّ الأخطاء ويقلّ الكود",
+    "وهي عادة تصميم لا صياغة"
+   ],
+   "id": "effective-go-data-p07",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "الخلاصة أنّ جعل القيمة الصفرية صالحة عادة تصميم لا صياغة: من يستعمل بنيتك يُنشئها ثم ينتقل مباشرة إلى العمل، بلا خطوة تهيئة ينساها. وهي أيضًا ما يجعل الأنواع المركّبة آمنة، لأن كل حقل داخلها يبدأ صالحًا بدل أن يبدأ عشوائيًا.",
+   "duration": 27.59
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التهيئة",
+   "title_en": "Initialization",
+   "title_px": 88,
+   "byline": "الصفحة التالية · التهيئة",
+   "url": "/book/effective-go/initialization/index/",
+   "note": "Go الفعّالة — The Go Authors (CC BY 4.0) · الترجمة العربية · creativecommons.org/licenses/by/4.0",
+   "id": "effective-go-data-p08",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18,
+   "narration": "فإن أردت أن ترى كيف تُبنى القيم المعقّدة عند الإقلاع، فالقسم التالي عن التهيئة.",
+   "duration": 9.66,
+   "keep_headline": true
+  }
+ ],
+ "provenance": {
+  "page": "content/effective-go/data--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent",
+  "closing_card_corrected": "Closing card corrected on 20 Dec 2026 from the film itself: the film prints the destination card - title, English title, byline and url all name the next page - and this spec carried the page-sourced \"from X to Y\" card with the source url instead. Three fields replaced and keep_headline set, because the film prints the headline and the byline as two blocks. The card still differs from the film in size and position by the pixel gate's measure, which is the closing template against these older films, not this card."
+ },
+ "version": 1
+}

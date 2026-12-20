@@ -1,0 +1,106 @@
+{
+ "id": "hello-algo/chapter_stack_and_queue--exercises",
+ "book": "hello-algo",
+ "title": "Exercises (تمارين)",
+ "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+ "head_right": "Stacks and Queues (المكدسات والطوابير)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/hello-algo/chapter_stack_and_queue--exercises.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "hello-algo-stack-and-queue--exercises-p01",
+   "kicker": "مراجعة المفاهيم",
+   "kicker_en": "Concept review",
+   "title": "من يخرج أولًا",
+   "title_en": "Who leaves first",
+   "items": [
+    "التسلسل نفسه على مكدس وطابور",
+    "طابور دائري مؤخرته تبلغ نهاية المصفوفة",
+    "وعمليات الطرفين في الطابور المزدوج"
+   ],
+   "narration": "المراجعة تنفّذ التسلسل نفسه من الإضافة والإزالة على مكدس وعلى طابور، وتسأل أي عنصر يخرج أولًا في كل منهما. ثم تنتقل إلى طابور دائري طوله خمسة ومؤشر مقدمته عند الفهرس ثلاثة، وتسأل أين يقع العنصر الجديد حين تتجاوز المؤخرة نهاية المصفوفة، وتنتهي بعمليات الطرفين في الطابور المزدوج.",
+   "duration": 32.41,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-stack-and-queue--exercises-p02",
+   "kicker": "الإجابات",
+   "kicker_en": "The answers",
+   "title": "آخر ما دخل وأول ما دخل",
+   "title_en": "Last in and first in",
+   "items": [
+    "المكدس يخرج الأحدث إضافة أولًا",
+    "والطابور يخرج الأقدم إضافة أولًا",
+    "والموضع الجديد هو مجموع المقدمة والحجم بمعامل الطول"
+   ],
+   "narration": "المكدس يخرج الأحدث إضافة أولًا، فيكون ترتيب الإزالة منه عكس ترتيب الإضافة، والطابور يخرج الأقدم أولًا. وفي الطابور الدائري يُحسب موضع المؤخرة بجمع فهرس المقدمة إلى الحجم ثم أخذ الباقي بالقسمة على طول المصفوفة، فيعود الموضع إلى أول المصفوفة بدل أن يتجاوزها، ويزيد الحجم واحدًا بعد الإدخال.",
+   "duration": 32.41,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-stack-and-queue--exercises-p03",
+   "kicker": "التمارين البرمجية",
+   "kicker_en": "Programming exercises",
+   "title": "فحص الأقواس",
+   "title_en": "Checking a bracket sequence",
+   "items": [
+    "تحقق من تسلسل من ثلاثة أنواع من الأقواس",
+    "بمكدس واحد لا بأكثر",
+    "ولا بد أن يفرغ المكدس في النهاية"
+   ],
+   "narration": "التمرين يطلب فحص سلسلة تحتوي الأنواع الثلاثة من الأقواس والتأكد من أن كل قوس إغلاق يقابل قوس فتح من النوع نفسه في الترتيب الصحيح. والمكدس هو البنية الطبيعية لهذا الفحص، لأنه يحفظ آخر قوس فتح لم يُغلق بعد، فيكون أول ما يُفحص عند أول إغلاق.",
+   "duration": 31.03,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-stack-and-queue--exercises-p04",
+   "kicker": "الطريق",
+   "kicker_en": "The way in",
+   "title": "الفتح والإغلاق",
+   "title_en": "Open and close",
+   "items": [
+    "اربط كل قوس إغلاق بفتحه المطابق",
+    "وافحص فراغ المكدس قبل المطابقة",
+    "ولا تنسَ المكدس بعد آخر حرف"
+   ],
+   "narration": "الطريق إلى الحل يبدأ بتعيين كل قوس إغلاق إلى قوس الفتح المطابق له. وعند مصادفة قوس إغلاق يُفحص أولًا أن المكدس غير فارغ، ثم يُفحص أن قمته هي الفتح المطابق، وإن اختلف النوع أو كان المكدس فارغًا فالتسلسل غير صحيح. وفي النهاية لا بد أن يكون المكدس فارغًا أيضًا.",
+   "duration": 33.79,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hello-algo-stack-and-queue--exercises-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التجزئة",
+   "title_en": "Hashing",
+   "title_px": 88,
+   "byline": "الفصل السادس · التجزئة",
+   "url": "/book/hello-algo/chapter_hashing/index/",
+   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
+   "narration": "في الفصل التالي التجزئة: كيف يصل الجدول إلى مفتاح في خطوة.",
+   "reveal_at": "auto",
+   "duration": 7.59
+  }
+ ]
+}

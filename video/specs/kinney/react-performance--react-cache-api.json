@@ -26,6 +26,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--react-cache-api-p01",
+      "duration": 29.66,
       "kicker": "التعريف",
       "kicker_en": "The definition",
       "items": [
@@ -41,6 +42,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--react-cache-api-p02",
+      "duration": 30.34,
       "kicker": "المشكلة",
       "kicker_en": "The problem",
       "items": [
@@ -56,6 +58,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--react-cache-api-p03",
+      "duration": 26.9,
       "kicker": "الاستخدام",
       "kicker_en": "The usage",
       "items": [
@@ -71,6 +74,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--react-cache-api-p04",
+      "duration": 29.66,
       "kicker": "المدى",
       "kicker_en": "The reach",
       "items": [
@@ -86,6 +90,7 @@
     {
       "template": "closing",
       "id": "kinney-react-performance--react-cache-api-p05",
+      "duration": 9.66,
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "دليل الانتقال إلى مصرّف React",

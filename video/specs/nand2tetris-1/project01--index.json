@@ -1,0 +1,170 @@
+{
+  "id": "nand2tetris-1/project01--index",
+  "book": "nand2tetris-1",
+  "title": "Project 1: Boolean Logic (المشروع 1: المنطق البولياني)",
+  "head_left": "Nand2Tetris Part I (الجزء الأول: من المنطق إلى المعالج)",
+  "head_right": "Project 1 · Boolean Logic (المشروع الأول: المنطق البولياني)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "content/nand2tetris-1/project01--index.md",
+    "page_commit": "476445215a6acaf79c83eb41ff5b4f64e4a4fea8",
+    "narration_source": "the served film's own captions (static/media/nand2tetris-1/project01--index.ar.vtt, 19 cues, the last ending at 00:02:17.990), each scene taking the cues that start inside its own cut, in order, word for word; nothing here was written for this spec. The closing card is the exception: the caption track stops at 2:17.990 while the film keeps speaking to 2:30.079, so that one scene's line is the film's own audio, taken down from the file's soundtrack (silencedetect puts speech from 138.29 s to 150.08 s and silence before and after it) because no caption exists for it",
+    "durations_source": "the served file's own cuts, measured on nand2tetris-1--project01--index-v2-lufs1.mp4 (3430389 bytes, sha256 4e03db859e52ab9c8ecac41627ed96622ce2d8bc3bf567c8f3b12d85fb31a223, 151.387 s) from archive.org item arabic-cs-library-videos: scene boundaries at 0.3, 19.4, 43.6, 70.2, 93.7, 116.3, 138.0 and 151.4 s, detected at 10 fps on grey 96x54 frames with a mean-absolute-difference threshold of 0.9 and cuts under 0.6 s merged. Seven scenes summing to 151.1 s against the file's 151.387 s; the 0.3 s at the head is the lead-in before the first card",
+    "observed_card_text": "The title card reads eyebrow 'Nand2Tetris Part I', title 'المشروع الأول: المنطق البولياني' with 'Project 1: Boolean Logic' under it, byline 'الجزء الأول · ستة مشاريع', the lede 'من بوّابة Nand وحدها تُبنى ست عشرة شريحة: البوّابات، ثم المزاوِدات، ثم نسخ الست عشرة بت، ثم الشرائح متعددة المسارات.' and three figures in a left column: 16 شريحة في المشروع, 6 مشاريع في الجزء الأول, 1 بوّابة أولية. The running head prints 'Nand2Tetris Part I (الجزء الأول: من المنطق إلى المعالج)' on the right and 'Project 1 · Boolean Logic (المشروع الأول: المنطق البولياني)' on the left, and this book's other specs use 'Nand2Tetris — الجزء الأول' for the part and a colon between the project number and its name; the spec keeps the film's own strings, which is what a re-cut prints. The takeaway card carries the note 'المشروع التالي: الحساب البولياني'. The closing card prints 'الحساب البولياني' with 'Boolean Arithmetic' above it, the eyebrow 'Next (التالي)', the byline 'المشروع التالي · الحساب البولياني', the url /book/nand2tetris-1/project02/index/ and the note 'Nand2Tetris Part I — Nisan & Schocken (CC BY-NC-SA 3.0) · creativecommons.org/licenses/by-nc-sa/3.0'",
+    "closing_note": "The caption track ends at 2:17.990 and has no line for the closing card, although the film speaks one from 138.29 s to 150.08 s; the spec's closing line is that audio taken down from the file and the defect is the caption file's, not the card's. The film prints no translation line in its closing note where this book's other specs carry one; the spec carries the licence table's full credit, which is what a re-cut prints.",
+    "waw": "Scenes p04 and p05 open on a bare waw ('والحكم هنا ليس رأيك', 'وهنا تسهيل يغيّر ترتيب عملك'). The narration is the film's own words, so the openings are recorded in video/reconstruction-waw-findings.tsv as re-cut findings rather than reworded."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "n2t1-p01-p01",
+      "eyebrow": "Nand2Tetris Part I",
+      "title": "المشروع الأول: المنطق البولياني",
+      "title_px": 92,
+      "title_en": "Project 1: Boolean Logic",
+      "byline": "الجزء الأول · ستة مشاريع",
+      "lede": "من بوّابة Nand وحدها تُبنى ست عشرة شريحة: البوّابات، ثم المزاوِدات، ثم نسخ الست عشرة بت، ثم الشرائح متعددة المسارات.",
+      "stats": [
+        {
+          "value": "16",
+          "label": "شريحة في المشروع"
+        },
+        {
+          "value": "6",
+          "label": "مشاريع في الجزء الأول"
+        },
+        {
+          "value": "1",
+          "label": "بوّابة أولية"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "هذا المشروع الأول من سلسلة Nand2Tetris. ست عشرة شريحة تبدأ من بوّابة Nand وحدها، وتنتهي بمجموعة الشرائح التي سيُبنى منها المعالج في المشاريع التالية. وسنمشي فيه بالترتيب الذي ورد في الفصل الأول.",
+      "duration": 19.1
+    },
+    {
+      "template": "section",
+      "id": "n2t1-p01-p02",
+      "kicker": "من أين يبدأ الحاسوب",
+      "kicker_en": "Where the computer begins",
+      "title": "من البوّابة إلى المعالج",
+      "title_en": "From one gate to a CPU",
+      "title_px": 84,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "معمارية الحاسوب تقف على بوّابات منطقية أولية",
+        "ومنها يُبنى المعالج والذاكرة في مشاريع لاحقة",
+        "والمشروع يسلّمك بناء مجموعة الشرائح الأساسية"
+      ],
+      "reveal_at": "auto",
+      "narration": "نبدأ من أصغر ما في الحاسوب: بوّابة منطقية واحدة. فمعمارية الحاسوب النمطية كلها تقف على مجموعة صغيرة من البوّابات الأولية، وهذا المشروع يسلّمك بناءها بيدك. ومن هذه اللبنات نفسها سنصل لاحقًا إلى المعالج وإلى الذاكرة.",
+      "duration": 24.2
+    },
+    {
+      "template": "section",
+      "id": "n2t1-p01-p03",
+      "kicker": "لبنة واحدة",
+      "kicker_en": "One primitive",
+      "title": "كل شيء يُبنى من Nand",
+      "title_en": "Everything is built on Nand",
+      "title_px": 84,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "Nand هي الأولية الوحيدة، وكل ما عداها فوقها",
+        "ثم المزاوِدات Mux و DMux",
+        "ثم نسخ الست عشرة بت ومتعددة المسارات"
+      ],
+      "code": "Not.hdl\n  Nand(a=in,  b=in, out=out)\n\nAnd.hdl\n  Nand(a=a, b=b, out=n)\n  Not (in=n, out=out)",
+      "reveal_at": "auto",
+      "narration": "القاعدة في هذا المشروع واحدة: البوّابة الأولية الوحيدة هي Nand، وكل ما عداها يُبنى فوقها. نبدأ بـ Not، ثم And، ثم Or، ثم Xor، ثم المزاوِدات. وكل بوّابة تصبح لبنة في التي بعدها، فلا تحتاج إلا إلى ما بنيته أنت.",
+      "duration": 26.6
+    },
+    {
+      "template": "section",
+      "id": "n2t1-p01-p04",
+      "kicker": "العقد",
+      "kicker_en": "The contract",
+      "title": "المحاكي هو الحكم",
+      "title_en": "The simulator decides",
+      "title_px": 84,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "ملفات hdl تُحمّل في محاكي العتاد المرفق",
+        "وسكربت الاختبار يوجّهه، وملف المقارنة يحمل الصحيح",
+        "وسطّر واحد مختلف يعني أن الشريحة لم تنجح"
+      ],
+      "reveal_at": "auto",
+      "narration": "والحكم هنا ليس رأيك، بل المحاكي. تُحمّل ملفات hdl في محاكي العتاد المرفق، ويشغّل سكربت الاختبار على الشريحة، ثم يقارن المخرجات بملف المقارنة سطرًا بسطر. وإن اختلف سطر واحد أبلغك المحاكي، والشرط ينطبق على كل شريحة إلا Nand.",
+      "duration": 23.5
+    },
+    {
+      "template": "section",
+      "id": "n2t1-p01-p05",
+      "kicker": "تنفيذ مدمج",
+      "kicker_en": "Built-in chips",
+      "title": "استخدمها قبل أن تبنيها",
+      "title_en": "Use a chip before you build it",
+      "title_px": 84,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "لكل شريحة تنفيذ مدمج داخل المحاكي",
+        "وإن غاب ملف Mux.hdl استدعى المدمج تلقائيًا",
+        "وأعد تسمية الملف ليتجاهل المحاكي تنفيذك"
+      ],
+      "reveal_at": "auto",
+      "narration": "وهنا تسهيل يغيّر ترتيب عملك: المحاكي يحمل تنفيذًا مدمجًا لكل شرائح المشروع. فإن لم يجد ملف Mux.hdl في المجلد استدعى المدمج تلقائيًا، فيمكنك استخدام شريحة قبل أن تبنيها. وإذا أردت أن يتجاهل المحاكي تنفيذك، أعِد تسمية الملف أو أزِله.",
+      "duration": 22.6
+    },
+    {
+      "template": "takeaway",
+      "id": "n2t1-p01-p06",
+      "eyebrow": "خلاصة المشروع",
+      "eyebrow_en": "What stays with you",
+      "title": "بوّابة واحدة تكفي",
+      "title_en": "One gate is enough",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 18,
+      "items": [
+        "Nand وحدها تكفي لتبدأ البناء",
+        "والعقد هو ملف المقارنة، لا الاجتهاد",
+        "والترتيب الذي ورد في الفصل الأول هو الطريق"
+      ],
+      "note": "المشروع التالي: الحساب البولياني",
+      "reveal_at": "auto",
+      "narration": "خلاصة المشروع: بوّابة Nand وحدها تكفي لتبدأ، والعقد هو ملف المقارنة فلا اجتهاد مع المحاكي، والترتيب الذي ورد في الفصل الأول هو الطريق الأقصر. ومن هذه الشرائح الست عشرة يُبنى المعالج في المشروع الخامس.",
+      "duration": 21.7
+    },
+    {
+      "template": "closing",
+      "id": "n2t1-p01-p07",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الحساب البولياني",
+      "title_en": "Boolean Arithmetic",
+      "title_px": 96,
+      "byline": "المشروع التالي · الحساب البولياني",
+      "url": "/book/nand2tetris-1/project02/index/",
+      "note": "Nand2Tetris Part I — Nisan & Schocken (CC BY-NC-SA 3.0) · creativecommons.org/licenses/by-nc-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 3.0",
+      "reveal_at": "auto",
+      "narration": "بهذا ينتهي المشروع الأول، وفي المشروع التالي نبني دوائر الجمع من البوابات نفسها. المشروع اثنان: الحساب البولياني.",
+      "duration": 13.4
+    }
+  ]
+}

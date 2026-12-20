@@ -1,0 +1,148 @@
+{
+  "id": "algorithms-unplugged/ch25_random_numbers",
+  "book": "algorithms-unplugged",
+  "title": "Random Numbers – How Can We Create Randomness in Computers? (الأعداد العشوائية — كيف نصنع العشوائية في الحواسيب؟)",
+  "head_left": "Algorithms Unplugged (الخوارزميات بدون حاسوب)",
+  "head_right": "Chapter twenty-five (الفصل الخامس والعشرون)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 9.0
+  },
+  "provenance": {
+    "page": "content/algorithms-unplugged/ch25_random_numbers--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "algorithms-unplugged-ch25-p01",
+      "eyebrow": "الفصل الخامس والعشرون · التخطيط والتنسيق",
+      "eyebrow_en": "Chapter twenty-five · Planning and coordination",
+      "title": "الأعداد العشوائية",
+      "title_en": "Random Numbers",
+      "title_px": 116,
+      "byline": "Bruno Müller-Clostermann · Tim Jonischkat",
+      "lede": "كيف يقلب الحاسوب قطعة نقد، وهو آلة تُتوقع كل خطوة منها؟",
+      "stats": "list",
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "الحاسوب آلة تُنفّذ ما تُؤمر به بالضبط، فكيف يقلب قطعة نقد أو يرمي نردًا؟ الفصل يبيّن أن ما يفعله ليس عشوائية حقيقية بل شبه عشوائية، وأن ذلك يكفي لكثير من الأغراض، من الألعاب إلى محاكاة مونت كارلو."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch25-p02",
+      "kicker": "الحاجة",
+      "kicker_en": "The need",
+      "title": "العشوائية في الخوارزميات",
+      "title_en": "Randomness inside algorithms",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "العشوائية ليست زينة: الترتيب السريع يختار محوره عشوائيًّا، ولوح المرة الواحدة يحتاج مفتاحًا عشوائيًّا، والبصمات تختار أوزانها عشوائيًّا. وفي الألعاب تحتاج الشخصيات إلى تنوّع، وإلا تكرّر السلوك نفسه كل مرة، وفي كل حالة يكون التنوّع مطلوبًا."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch25-p03",
+      "kicker": "المولّد",
+      "kicker_en": "The generator",
+      "title": "صيغة تُنتج ما يشبه العشوائي",
+      "title_en": "A formula that looks random",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "المولّد صيغة حسابية: نأخذ العدد السابق، نضربه في ثابت، نجمع ثابتًا آخر، ثم نأخذ الباقي بقسمة على عدد كبير. الناتج يبدو عشوائيًّا لمن لا يعرف الثوابت، لكنه محسوب بالكامل، ولهذا يُسمّى شبه عشوائي."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch25-p04",
+      "kicker": "الدورة",
+      "kicker_en": "The period",
+      "title": "سلسلة تعود إلى نفسها",
+      "title_en": "A sequence that repeats",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "لأن الحساب محدود، فلا بدّ أن تعود السلسلة إلى قيمة سابقة في يوم ما، وتتكرر من هناك. وطول الدورة يعتمد على اختيار الثوابت، ولهذا تُختار اختيارًا مدروسًا، حتى لا تتكرر السلسلة قبل ملايين الأرقام."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch25-p05",
+      "kicker": "البذرة",
+      "kicker_en": "The seed",
+      "title": "من أين تبدأ",
+      "title_en": "Where it starts",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "المولّد يحتاج نقطة بداية تُسمّى البذرة، وهي التي تحدّد السلسلة كلها. ولهذا لا تُستخدم بذرة ثابتة في التطبيقات الحقيقية، بل تُؤخذ من شيء متغيّر كالساعة، وإلا أنتج كل تشغيل السلسلة نفسها، فتتشابه التجارب بلا داعٍ."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch25-p06",
+      "kicker": "التطبيق",
+      "kicker_en": "The application",
+      "title": "لعبة ومحاكاة",
+      "title_en": "A game and a simulation",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "في محاكاة مونت كارلو تُرمى نقاط عشوائية داخل مربّع، ويُحسب منها ما يقع داخل شكل، فتُقدَّر مساحته. وهذا مثال على أن تقديرًا احتماليًّا قد يكون أسرع من حساب دقيق، وأن العشوائية أداة حسابية لا مجرد ترف."
+    },
+    {
+      "template": "takeaway",
+      "id": "algorithms-unplugged-ch25-p07",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "ما يبقى",
+      "title_en": "What stays",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": "list",
+      "note": "بقية الفصل: المولّد الخطي، وطول الدورة، ومحاكاة مونت كارلو.",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "العشوائية في الحاسوب مقايضة: تقبل أن تكون محسوبة وقابلة للتكرار مقابل أن تكون سريعة ومتاحة. ولذلك لا تُستخدم في التشفير الحقيقي إلا عشوائية من مصدر فيزيائي."
+    },
+    {
+      "template": "closing",
+      "id": "algorithms-unplugged-ch25-p08",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "استراتيجيات الفوز في لعبة أعواد الثقاب",
+      "title_en": "Winning Strategies for a Matchstick Game",
+      "title_px": 96,
+      "byline": "القسم التالي · استراتيجيات الفوز في لعبة أعواد الثقاب",
+      "url": "/book/algorithms-unplugged/ch26_matchstick_game/index/",
+      "note": "Algorithms Unplugged — Berthold Vöcking, Helmut Alt, Martin Dietzfelbinger, Rüdiger Reischuk, Christian Scheideler, Heribert Vollmer, Dorothea Wagner (editors)",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "من العشوائية إلى الحتمية: الفصل التالي يعرض لعبة أعواد ثقاب تُكسب باستراتيجية ثابتة، لا بالحظّ، إذا عرف اللاعب القاعدة الصحيحة."
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 ---
-title: "Chunks of Bytecode (قطع الشيفرة بايت)"
+title: "Chunks of Bytecode (قطع شيفرة البايت)"
 lang: ar
 source: https://craftinginterpreters.com/
 author: "Robert Nystrom"

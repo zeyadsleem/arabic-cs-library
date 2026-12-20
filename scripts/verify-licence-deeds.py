@@ -34,7 +34,7 @@ CC_DEED = {
     'CC BY-NC-SA 4.0': ('by-nc-sa/4.0', 'Attribution-NonCommercial-ShareAlike 4.0'),
     'CC BY-NC-SA 3.0': ('by-nc-sa/3.0', 'Attribution-NonCommercial-ShareAlike 3.0'),
     'CC BY-NC-ND 4.0': ('by-nc-nd/4.0', 'Attribution-NonCommercial-NoDerivatives 4.0'),
-    'CC BY-NC-ND 3.0': ('by-nc-nd/3.0', 'Attribution-NonCommercial-NoDerivatives 3.0'),
+    'CC BY-NC-ND 3.0': ('by-nc-nd/3.0', 'Attribution-NonCommercial-NoDerivs 3.0'),
 }
 
 
@@ -61,7 +61,57 @@ def ids_in_use():
     return {i for i in ids if i}
 
 
+def check():
+    """The offline half: every licence id a book cites has a deed row, pointing at its own deed.
+
+    The fetch above needs the network and a person deciding to run it. A build has neither,
+    so the chain could not ask anything of this table at all, and the table is the evidence
+    the licence gate's deed URIs rest on. This reads the two tables and answers the question
+    a build can ask on every run: is there a row for every id the register cites, and does
+    the row point at the deed that id names. It never touches the network.
+    """
+    have = previous()
+    cited = ids_in_use()
+    missing, wrong = [], []
+    for licence_id in sorted(cited):
+        row = have.get(licence_id)
+        if not row:
+            missing.append(licence_id)
+            continue
+        deed = CC_DEED.get(licence_id)
+        if deed:
+            want = 'creativecommons.org/licenses/%s' % deed[0]
+            got = (row.get('uri') or '').strip()
+            if got != want:
+                wrong.append((licence_id, got, want))
+    for licence_id, got, want in wrong:
+        print('  WRONG URI %-18s %s (the id names %s)' % (licence_id, got, want))
+    for licence_id in missing:
+        print('  NO DEED ROW %-18s cited by video/licences.tsv, no row in video/licence-deeds.tsv'
+              % licence_id)
+    print('licence deeds: %d id(s) cited, %d with a row, %d missing, %d pointing elsewhere'
+          % (len(cited), len(cited) - len(missing), len(missing), len(wrong)))
+    return 1 if (missing or wrong) else 0
+
+
 def main():
+    # Two halves, two modes. The read-only check is the default because a build runs this
+    # and a check must never write: a run of this script on 20 Dec rewrote the table the
+    # gate was reading, which is the one thing the offline half exists to prevent.
+    # Writing is opt-in with --fetch, and asking for both at once is refused out loud.
+    args = sys.argv[1:]
+    unknown = [a for a in args if a not in ('--check', '--fetch')]
+    if unknown:
+        print('refusing: unknown argument(s) %s; this script takes --check (read-only) or '
+              '--fetch (write video/licence-deeds.tsv)' % ' '.join(unknown))
+        return 2
+    want_check, want_fetch = '--check' in args, '--fetch' in args
+    if want_check and want_fetch:
+        print('refusing: --check is the read-only half and must never write; run --fetch on '
+              'its own to rewrite video/licence-deeds.tsv')
+        return 2
+    if not want_fetch:
+        return check()
     old = previous()
     today = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
     wanted = sorted(ids_in_use() | set(old) | set(CC_DEED))

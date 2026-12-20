@@ -1,0 +1,169 @@
+{
+ "id": "go-production/database-and-errors",
+ "book": "go-production",
+ "title": "Configuration, Database and Logging (الإعدادات وقاعدة البيانات والتسجيل)",
+ "head_left": "Production grade Go from scratch (من الصفر إلى الإنتاج)",
+ "head_right": "Episode 34 · Configuration, Database and Logging (الحلقة الرابعة والثلاثون: الإعدادات وقاعدة البيانات والتسجيل)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 8.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "Production grade Go from scratch",
+   "eyebrow_en": "",
+   "title": "الإعدادات وقاعدة البيانات والتسجيل",
+   "title_en": "Configuration, Database and Logging",
+   "title_px": 112,
+   "byline": "الحلقة الرابعة والثلاثون · سبع وثلاثون حلقة",
+   "lede": "الحلقة الرابعة والثلاثون: مؤشّر يفرّق بين الغياب والصفر، ومجمّع اتصالات يوفّر المصافحة.",
+   "stats": [
+    {
+     "value": "7",
+     "label": "أقسام في بنية الإعدادات"
+    },
+    {
+     "value": "1",
+     "label": "مؤشر للاختياري"
+    },
+    {
+     "value": "0",
+     "label": "اتصال جديد لكل طلب"
+    }
+   ],
+   "id": "go-production-database-and-errors-p01",
+   "reveal_at": "auto",
+   "narration": "الحلقة الرابعة والثلاثون تدخل أول وحدة تشغيلية في القالب: الإعدادات وقاعدة البيانات والتسجيل. وملف الإعدادات يقرأ من متغيّرات البيئة ويبني بنية واحدة تحتوي كل الأقسام، وفيه تفصيل دقيق واحد: إعدادات الرصد مؤشّر لا قيمة.",
+   "item_px": 34,
+   "item_pad": 18,
+   "duration": 23.45
+  },
+  {
+   "template": "section",
+   "kicker": "الإعدادات",
+   "kicker_en": "Configuration",
+   "title": "بنية واحدة",
+   "title_en": "One struct",
+   "title_px": 104,
+   "items": [
+    "قراءة من متغيّرات البيئة",
+    "بنية واحدة لكل الأقسام",
+    "قواعد تحقق على الناتج"
+   ],
+   "id": "go-production-database-and-errors-p02",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "ملف الإعدادات يقرأ من متغيّرات البيئة ويبني بنية واحدة تحتوي كل الأقسام: الخادم وقاعدة البيانات والتسجيل والرصد والمصادقة والتخزين المؤقت والتكاملات. ثم تُطبَّق قواعد التحقق على الناتج، فإن نقص إعداد إلزامي لم يُقلع التطبيق، وهذا أفضل من أن يكتشف النقص أول طلب.",
+   "duration": 28.97
+  },
+  {
+   "template": "section",
+   "kicker": "المؤشر",
+   "kicker_en": "The pointer",
+   "title": "غياب أم صفر",
+   "title_en": "Absent or zero",
+   "title_px": 104,
+   "items": [
+    "المؤشر يفرّق بين غياب وقيمة صفرية",
+    "الاختياري يُبنى افتراضيًا",
+    "هذا الجزء يُكتب مرة ولا يُلمس"
+   ],
+   "id": "go-production-database-and-errors-p03",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "إعدادات الرصد مؤشّر لا قيمة، والسبب أن هذه الإعدادات اختيارية، والمؤشّر يفرّق بين لم تُمرَّر ومُرِّرت بقيمة صفرية. فإن لم تُمرَّر يُنشأ هيكل افتراضي، ثم يُضبط اسم الخدمة من بيئة التشغيل، ثم تُطبَّق قواعد التحقق على الناتج. وهذا الجزء من المشروع يُكتب مرة ولا يُلمس بعدها.",
+   "duration": 31.72
+  },
+  {
+   "template": "section",
+   "kicker": "المجمّع",
+   "kicker_en": "The pool",
+   "title": "قاعدة البيانات خادم آخر",
+   "title_en": "The database is another server",
+   "title_px": 88,
+   "items": [
+    "قاعدة البيانات خادم آخر",
+    "اتصال جديد لكل طلب يعني مصافحة",
+    "المجمّع يحتفظ ويعيد الاستخدام"
+   ],
+   "id": "go-production-database-and-errors-p04",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "قبل الشيفرة، المبدأ: قاعدة البيانات خادم آخر، والاتصال بها يمرّ عبر الشبكة، ففتح اتصال جديد لكل طلب يعني مصافحة جديدة في كل مرة. والمجمّع يحتفظ بعدد من الاتصالات مفتوحة ويعيد استخدامها، فيصبح التطبيق أسرع وأثقل الحمل، وهذا فرق يُقاس لا يُقدَّر.",
+   "duration": 28.28
+  },
+  {
+   "template": "section",
+   "kicker": "الفحص",
+   "kicker_en": "The check",
+   "title": "قبل أول طلب",
+   "title_en": "Before the first request",
+   "title_px": 104,
+   "items": [
+    "فحص الاتصال عند الإقلاع",
+    "مهلة محدودة للفحص",
+    "الفشل يمنع الاستمرار"
+   ],
+   "id": "go-production-database-and-errors-p05",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "يفحص التطبيق الاتصال عند الإقلاع بمهلة محدودة، فإن فشل لم يستمر. والقيمة العملية أنّ الخطأ يظهر في السجل عند النشر لا عند أول طلب من مستخدم، وأن من ينشر يرى المشكلة في دقائق بدل أن ينتظر تقريرًا من الخارج. وهذا هو الفرق بين خدمة تُقلع بثقة وأخرى تُقلع وتُخفي عطبها.",
+   "duration": 34.48
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "Takeaway",
+   "title": "لماذا المؤشر",
+   "title_en": "Why a pointer",
+   "title_px": 104,
+   "items": [
+    "القيمة الصفرية قد تكون صحيحة",
+    "الغياب يحتاج تمثيلًا مستقلًا",
+    "القرار في نوع الحقل لا في الشرح"
+   ],
+   "id": "go-production-database-and-errors-p06",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "الخلاصة أنّ نوع الحقل نفسه يحمل المعلومة: القيمة الصفرية قد تكون قيمة حقيقية اختارها المستخدم، والغياب يحتاج تمثيلًا مستقلًا هو المؤشّر. ومن يجعل كل الحقول قيمًا يضطر إلى تخمين ما إذا كان الصفر مقصودًا، وهذا التخمين يُنتج أخطاء صامتة في الإعداد.",
+   "duration": 28.28
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التتبّع والاتصال بقاعدة البيانات والترحيلات",
+   "title_en": "Tracing, Database Connection and Migrations",
+   "title_px": 80,
+   "byline": "القسم التالي · التتبّع والاتصال بقاعدة البيانات والترحيلات",
+   "url": "/book/go-production/go/tracing-jobs-email",
+   "note": "Production grade Go from scratch — Sriniously (YouTube playlist) (المصدر لا يذكر ترخيصًا)",
+   "id": "go-production-database-and-errors-p07",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18,
+   "narration": "فإن أردت أن تعرف كيف يُتتبَّع الطلب من أوله إلى استعلامه، فالحلقة التالية تبدأ من هناك.",
+   "duration": 11.03
+  }
+ ],
+ "provenance": {
+  "page": "content/go-production/go--database-and-errors.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

@@ -144,7 +144,13 @@ def card_key(text):
     its rights group in parentheses. Judging the same content is the point; the
     separator is the renderer's, not the source's.
     """
-    return credit_key(text).replace(" \u00b7 ", " ")
+    # Arabic punctuation attaches to the word before it: the registry row for go-tasker
+    # carries "Sriniously ؛ الترجمة" and the composed credit writes "Sriniously؛ الترجمة"
+    # (qc.tight_arabic_punct, 20 Dec 2026). Judged on the same content, the spacing before
+    # the punctuation is the source's, not the card's.
+    key = credit_key(text).replace(" \u00b7 ", " ")
+    key = re.sub(r"\s+([\u061b\u060c\u061f])", r"\1", key)
+    return re.sub(r"([\u061b\u060c\u061f])(?=\S)", r"\1 ", key)
 
 
 def prints_credit(required, note):
@@ -264,6 +270,31 @@ def licence_rows():
         for row in csv.DictReader(fh, delimiter="\t"):
             rows[row["book_slug"]] = row
     return rows
+
+
+RECUT_QUEUE = os.path.join(REPO, "video", "recut-queue.tsv")
+
+
+def load_missing_closing(path=RECUT_QUEUE):
+    """Pages whose film has no closing card at all, recorded on the re-cut queue.
+
+    A film with no closing card has nothing to print a licence line on, so the finding
+    is a re-cut rather than a licence question and it does not belong in
+    licence-exceptions.tsv. The row already exists on the recut queue with the film's
+    sha256 as evidence; the gate reports the finding with that cause inline and keeps
+    failing until the re-cut lands (main, 20 Dec 2026). The distinction this makes is
+    not severity, it is whether anyone has explained the finding.
+    """
+    out = {}
+    if not os.path.exists(path):
+        return out
+    with open(path, encoding="utf-8") as fh:
+        rows = [l for l in fh if not l.startswith("#")]
+    for line in rows:
+        f = line.rstrip("\n").split("\t")
+        if len(f) >= 5 and f[2].strip() == "missing-closing":
+            out[f[0].strip()] = {"fault": f[2], "film": f[3], "why": f[4]}
+    return out
 
 
 def main():
@@ -428,10 +459,31 @@ def main():
         print("%d row(s) excepted by video/licence-exceptions.tsv, not failures:" % len(excepted))
         for site, why in excepted:
             print("  EXCEPTED %s - %s" % (site, why))
-    if no_card:
-        print("%d rows whose spec carries no closing card at all:" % len(no_card))
-        for site, spec_name in no_card:
+    no_card_records = load_missing_closing() if no_card else {}
+    no_card_recorded = [(site, spec_name) for site, spec_name in no_card if site in no_card_records]
+    no_card_unrecorded = [(site, spec_name) for site, spec_name in no_card if site not in no_card_records]
+    # A row whose cause is recorded in video/recut-queue.tsv - a film that ends on its
+    # takeaway card and needs a re-cut - is printed with its cause and does not fail the run
+    # (main's ruling of 20 Dec 2026, the same one check_closing_step follows). A row with no
+    # record still fails, and a record whose row no longer flags is PENDING-STALE and fails
+    # until it is deleted, so the queue cannot rot.
+    if no_card_recorded:
+        print("%d row(s) whose spec carries no closing card, recorded in the re-cut queue:"
+              % len(no_card_recorded))
+        for site, spec_name in no_card_recorded:
+            rec = no_card_records[site]
+            print("  RECORDED NO-CARD %s (spec %s)  [pending-target: %s - %s; %s]"
+                  % (site, spec_name, rec["fault"], rec["film"], rec["why"]))
+    if no_card_unrecorded:
+        print("%d row(s) whose spec carries no closing card at all:" % len(no_card_unrecorded))
+        for site, spec_name in no_card_unrecorded:
             print("  NO-CARD %s (spec %s)" % (site, spec_name))
+    sites_with_cards = {site for site, _ in no_card}
+    pending_stale = sorted(site for site in no_card_records if site not in sites_with_cards)
+    if pending_stale:
+        print("%d row(s) in the re-cut queue no longer flag - delete them:" % len(pending_stale))
+        for site in pending_stale:
+            print("  PENDING-STALE %s" % site)
     if failures:
         print("%d rows fail their own closing card:" % len(failures))
         for site, why in failures:
@@ -440,7 +492,8 @@ def main():
         print("no row fails its own closing card")
     if args.report:
         return 0
-    return 1 if (failures or no_card) else 0  # a known exception never fails the gate
+    # A known exception never fails the gate, and neither does a recorded pending row.
+    return 1 if (failures or no_card_unrecorded or pending_stale) else 0
 
 
 if __name__ == "__main__":

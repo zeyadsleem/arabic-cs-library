@@ -25,6 +25,7 @@
     {
       "template": "title",
       "id": "patterns-dev-static-import-p01",
+      "duration": 21.38,
       "eyebrow": "أنماط الأداء",
       "eyebrow_en": "Performance patterns",
       "title": "الاستيراد الساكن",
@@ -52,6 +53,7 @@
     {
       "template": "section",
       "id": "patterns-dev-static-import-p02",
+      "duration": 24.83,
       "kicker": "مثال",
       "kicker_en": "The example",
       "title": "تطبيق دردشة صغير",
@@ -70,6 +72,7 @@
     {
       "template": "section",
       "id": "patterns-dev-static-import-p03",
+      "duration": 32.41,
       "kicker": "النتيجة في البناء",
       "kicker_en": "The build result",
       "title": "حزمة واحدة كبيرة",
@@ -88,6 +91,7 @@
     {
       "template": "section",
       "id": "patterns-dev-static-import-p04",
+      "duration": 31.03,
       "kicker": "الثمن",
       "kicker_en": "The price",
       "title": "الرسم ينتظر كل الوحدات",
@@ -106,6 +110,7 @@
     {
       "template": "section",
       "id": "patterns-dev-static-import-p05",
+      "duration": 20,
       "kicker": "المخرج",
       "kicker_en": "The way out",
       "title": "استيراد عند الحاجة",
@@ -124,6 +129,7 @@
     {
       "template": "takeaway",
       "id": "patterns-dev-static-import-p06",
+      "duration": 20.69,
       "eyebrow": "خلاصة الدرس",
       "eyebrow_en": "What stays with you",
       "title": "كل import قرار حجم",
@@ -141,6 +147,7 @@
     },
     {
       "id": "patterns-dev-vanilla--static-import-closing",
+      "duration": 13.79,
       "template": "closing",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",

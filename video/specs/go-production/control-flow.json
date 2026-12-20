@@ -1,0 +1,169 @@
+{
+ "id": "go-production/control-flow",
+ "book": "go-production",
+ "title": "Loops, Conditions and Switch (الحلقات والشروط والمفاتيح)",
+ "head_left": "Production grade Go from scratch (من الصفر إلى الإنتاج)",
+ "head_right": "Episode 9 · Loops, Conditions and Switch (الحلقة التاسعة: الحلقات والشروط والمفاتيح)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 8.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "Production grade Go from scratch",
+   "eyebrow_en": "",
+   "title": "الحلقات والشروط والمفاتيح",
+   "title_en": "Loops, Conditions and Switch",
+   "title_px": 112,
+   "byline": "الحلقة التاسعة · سبع وثلاثون حلقة",
+   "lede": "الحلقة التاسعة: حلقة واحدة تكفي، ونطاق صغير ينفع، ومفتاح بلا كلمات مفتاحية.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "حلقة واحدة"
+    },
+    {
+     "value": "3",
+     "label": "فروق في المفتاح"
+    },
+    {
+     "value": "0",
+     "label": "كلمة قطع بعد الحالة"
+    }
+   ],
+   "id": "go-production-control-flow-p01",
+   "reveal_at": "auto",
+   "narration": "الحلقة التاسعة تعرض التحكّم في المسار كله من حلقة واحدة: في Go لا يوجد إلا for، وكل الأنماط تُبنى منها بتغيير أجزائها الثلاثة. ثم تأتي الشروط بنطاق صغير مفيد، ثم المفتاح بفروقه الثلاثة عن لغات أخرى.",
+   "item_px": 34,
+   "item_pad": 18,
+   "duration": 24.83
+  },
+  {
+   "template": "section",
+   "kicker": "حلقة واحدة",
+   "kicker_en": "One loop",
+   "title": "لا حلقة شرطية منفصلة",
+   "title_en": "No separate while loop",
+   "title_px": 88,
+   "items": [
+    "التهيئة ثم الشرط ثم الزيادة",
+    "المتغيّر يُعلَن في نطاق الحلقة",
+    "بعد انتهائها لا وجود له"
+   ],
+   "id": "go-production-control-flow-p02",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "في Go حلقة واحدة هي for، ولا يوجد غيرها. الترتيب هو ما تعرفه من لغات أخرى: التهيئة، ثم الشرط، ثم الزيادة بعد كل دورة. والفرق المهم أنّ متغيّر العدّاد يُعلَن في نطاق الحلقة فقط، فلا وجود له بعد انتهائها، وهذا ما يسمّى النطاق المعجمي.",
+   "duration": 30.34
+  },
+  {
+   "template": "section",
+   "kicker": "الأنماط",
+   "kicker_en": "The patterns",
+   "title": "من حلقة إلى ثلاث",
+   "title_en": "From one loop to three",
+   "title_px": 96,
+   "items": [
+    "بإسقاط الزيادة تصبح حلقة شرطية",
+    "بإسقاط الشرط تصبح بلا نهاية",
+    "الحلقة اللانهائية أساس التزامن"
+   ],
+   "id": "go-production-control-flow-p03",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "بإسقاط التهيئة والزيادة يبقى شرط وحده، فتصبح الحلقة شرطية كما في اللغات الأخرى. وبإسقاط الشرط أيضًا تصبح حلقة لا تنتهي، وهي ليست خطأً في Go، بل ستكون أساس أنماط التزامن لاحقًا، حيث تنتظر مهمة إشارة في قناة وتخرج حين تصلها.",
+   "duration": 27.59
+  },
+  {
+   "template": "section",
+   "kicker": "الشروط",
+   "kicker_en": "Conditions",
+   "title": "نطاق صغير مفيد",
+   "title_en": "A small useful scope",
+   "title_px": 96,
+   "items": [
+    "الشرط يبدأ بعبارة تنفيذ",
+    "المتغيّر داخل الفرعين فقط",
+    "يُستخدم مع الأخطاء في سطر واحد"
+   ],
+   "id": "go-production-control-flow-p04",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "يمكن للشرط أن يبدأ بعبارة تنفيذ، ومتغيّرها موجود داخل الفرعين فقط ولا يتسرّب إلى بقية الدالة. وهذه الميزة تُستخدم كثيرًا مع الأخطاء: تعلن الخطأ وتفحصه في سطر واحد، فيبقى اسمه محصورًا في الموضع الذي يُعالج فيه، ولا يبقى معلّقًا في الدالة كلها.",
+   "duration": 28.97
+  },
+  {
+   "template": "section",
+   "kicker": "المفتاح",
+   "kicker_en": "Switch",
+   "title": "ثلاثة فروق",
+   "title_en": "Three differences",
+   "title_px": 104,
+   "items": [
+    "لا كلمة قطع بعد كل حالة",
+    "الحالات تُقيَّم بالترتيب",
+    "بلا تعبير يصبح بديلًا لسلسلة الشروط"
+   ],
+   "id": "go-production-control-flow-p05",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "للمفتاح ثلاثة فروق عن لغات أخرى: لا حاجة إلى كلمة قطع بعد كل حالة لأن الخروج تلقائي، والحالات تُقيَّم بالترتيب فأول حالة صحيحة تُنفَّذ ويُخرج منها، ويمكن حذف التعبير كليًا ليصبح بديلًا أنظف لسلسلة طويلة من الشروط.",
+   "duration": 25.52
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "Takeaway",
+   "title": "الأنماط لا تتغيّر",
+   "title_en": "The patterns do not change",
+   "title_px": 96,
+   "items": [
+    "ما تراه في المثال تراه في الإنتاج",
+    "الذي يتغيّر الأسماء والسياق",
+    "اقرأ الحلقات في مشروع حقيقي"
+   ],
+   "id": "go-production-control-flow-p06",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "الأمثلة في الفيديو تُقرأ من مشروع حقيقي ومن المكتبة القياسية: حلقة تمرّ على عدد أنوية المعالج، وحلقة تبدأ من طول قائمة محسوب وقت التشغيل، وسلاسل شروط لتصنيف المدخلات. والقاعدة أنّ هذه المفاهيم لا تتغيّر حين تنتقل من المثال إلى الإنتاج، والذي يتغيّر هو الأسماء والسياق.",
+   "duration": 31.03
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "defer والأنواع المرجعية",
+   "title_en": "Defer and Reference Types",
+   "title_px": 88,
+   "byline": "القسم التالي · defer والأنواع المرجعية",
+   "url": "/book/go-production/go/defer-and-reference-types",
+   "note": "Production grade Go from scratch — Sriniously (YouTube playlist) (المصدر لا يذكر ترخيصًا)",
+   "id": "go-production-control-flow-p07",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18,
+   "narration": "فإن أردت أن تعرف كيف يُؤجَّل التنفيذ إلى ما بعد عودة الدالة، فالحلقة التالية تبدأ من هناك.",
+   "duration": 11.72
+  }
+ ],
+ "provenance": {
+  "page": "content/go-production/go--control-flow.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

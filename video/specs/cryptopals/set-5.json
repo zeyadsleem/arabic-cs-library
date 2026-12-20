@@ -1,0 +1,133 @@
+{
+  "id": "cryptopals/set-5",
+  "book": "cryptopals",
+  "title": "Crypto Challenge Set 5 (المجموعة 5)",
+  "head_left": "The Cryptopals Crypto Challenges (تحديات كريبتوبالز)",
+  "head_right": "Set by set · Set 5 (مجموعة بعد مجموعة · المجموعة الخامسة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 7.0
+  },
+  "provenance": {
+    "page": "content/cryptopals/set-5--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "cryptopals-set-5-p01",
+      "eyebrow": "تحديات كريبتوبالز",
+      "eyebrow_en": "The Cryptopals Crypto Challenges",
+      "title": "المجموعة الخامسة",
+      "title_en": "Crypto Challenge Set 5",
+      "title_px": 108,
+      "byline": "المجموعة الخامسة · التشفير النظري-العددي",
+      "lede": "مفاتيح تُتفق عليها على مسمع من الجميع، ثم تُكسر بمعطى واحد.",
+      "stats": "list",
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "هذه أول مجموعة من تحديات التشفير النظري-العددي، وهي أيضًا تغطيتنا لمصادقة الرسائل. هنا تُبنى المفاتيح على أعداد كبيرة، ويصير البروتوكول نفسه هدفًا: لا الخوارزمية وحدها، بل ما يتفق عليه الطرفان."
+    },
+    {
+      "template": "section",
+      "id": "cryptopals-set-5-p02",
+      "kicker": "المجموعة الخامسة · الاتفاق",
+      "kicker_en": "Set 5 · Agreement",
+      "title": "ديفي-هيلمان",
+      "title_en": "Diffie-Hellman",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "مفتاح على مسمع الجميع",
+        "بلا مشاركة سرّ",
+        "وحدس رياضي"
+      ],
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "تبادل مفاتيح ديفي-هيلمان يبني سرًّا مشتركًا بين طرفين على قناة مكشوفة، بلا أن يرسل أحدهما السرّ. الطرفان يتبادلان قيمًا معلنة، ويصل كل منهما إلى النتيجة نفسها، ولا يستطيع من سمِع القيمتين أن يحسبها."
+    },
+    {
+      "template": "section",
+      "id": "cryptopals-set-5-p03",
+      "kicker": "المجموعة الخامسة · الهجمات",
+      "kicker_en": "Set 5 · The attacks",
+      "title": "الوسيط يحقن معطى",
+      "title_en": "The middle injects a value",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "تثبيت المفتاح",
+        "و«g» خبيثة",
+        "وزمرة تُختار"
+      ],
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "الهجمات هنا على البروتوكول لا على الحساب: وسيط يحقن معطياته فيثبّت المفتاح، أو معطى خبيث يُختار بحيث تصير النتيجة معروفة للمهاجم، أو مجموعة تُتفاوض عليها بلا تحقّق. الحساب سليم، والخطأ في ما سُمح بتمريره."
+    },
+    {
+      "template": "section",
+      "id": "cryptopals-set-5-p04",
+      "kicker": "المجموعة الخامسة · كلمة المرور",
+      "kicker_en": "Set 5 · Passwords",
+      "title": "SRP والمفتاح الصفري",
+      "title_en": "SRP and the zero key",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "كلمة مرور بلا إرسالها",
+        "ومفتاح صفري يكسرها",
+        "وقاموس دون اتصال"
+      ],
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "ثم يأتي بروتوكول كلمة المرور الآمنة عن بُعد، حيث يثبت العميل معرفته بكلمة المرور دون إرسالها. ويُكسر بمفتاح صفري يُدخل على الخادم، وبقاموس يعمل دون اتصال حين يُبسَّط البروتوكول أكثر من اللازم."
+    },
+    {
+      "template": "takeaway",
+      "id": "cryptopals-set-5-p05",
+      "eyebrow": "خلاصة المجموعة",
+      "eyebrow_en": "In summary",
+      "title": "ما بقي معك",
+      "title_en": "What stays with you",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "البروتوكول هدف أيضًا",
+        "تحقّق من كل معطى",
+        "والبساطة قد تكسر"
+      ],
+      "reveal_at": "auto",
+      "duration": 21,
+      "narration": "ما يبقى أن أمان البروتوكول لا يقاس بقوة الحساب وحده، بل بما يسمح للمهاجم بتمريره. ومن لم يتحقق من كل معطى وصل، بنى نظامًا سليم الحساب مفتوح الباب."
+    },
+    {
+      "template": "closing",
+      "id": "cryptopals-set-5-closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المجموعة 6",
+      "title_en": "Crypto Challenge Set 6",
+      "title_px": 104,
+      "byline": "المجموعة 6",
+      "url": "/book/cryptopals/set-6/index/",
+      "note": "The Cryptopals Crypto Challenges — Cryptopals (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا نغلق هذه المجموعة. وفي الصفحة التالية آخر المجموعات الأصلية، وفيها RSA وDSA وهجمات على معطياتهما وأوراكل التكافؤ.",
+      "reveal_at": "auto",
+      "duration": 16
+    }
+  ]
+}

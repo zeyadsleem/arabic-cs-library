@@ -1,0 +1,207 @@
+{
+  "id": "open-workbook-cryptology/ch03",
+  "book": "open-workbook-cryptology",
+  "title": "Asymmetric Cryptosystems (أنظمة التشفير غير المتماثلة)",
+  "head_left": "Open Workbook of Cryptology (كرّاس التشفير المفتوح)",
+  "head_right": "Asymmetric Cryptosystems (أنظمة التشفير غير المتماثلة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.6
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "id": "owoc-ch03-p01",
+      "eyebrow": "كرّاس التشفير المفتوح",
+      "eyebrow_en": "Open Workbook of Cryptology",
+      "title": "أنظمة التشفير غير المتماثلة",
+      "title_en": "Asymmetric Cryptosystems",
+      "title_px": 88,
+      "byline": "الفصل الثالث · مفتاحان بدل مفتاح واحد",
+      "lede": "الفصلان السابقان انتهيا إلى مشكلة واحدة: على الطرفين أن يتشاركا مفتاحًا سرًّا قبل أن يتكلّما، وهذا الفصل يعرض المقاربة التي تُغني عن ذلك.",
+      "stats": [
+        {
+          "value": "5",
+          "label": "أقسام في الفصل"
+        },
+        {
+          "value": "2",
+          "label": "مفتاحان: عامّ وخاصّ"
+        },
+        {
+          "value": "1",
+          "label": "مفتاح جلسة للاتصال"
+        }
+      ],
+      "narration": "هذا هو الفصل الثالث من كرّاس التشفير المفتوح. الفصلان السابقان انتهيا إلى مشكلة واحدة: على الطرفين أن يتشاركا مفتاحًا سرًّا قبل أن يتكلّما. وهذا الفصل يعرض المقاربة التي تُغني عن ذلك: أنظمة التشفير غير المتماثلة، ثم التوقيعات، ثم إدارة المفاتيح.",
+      "reveal_at": "auto",
+      "duration": 24
+    },
+    {
+      "template": "section",
+      "id": "owoc-ch03-p02",
+      "kicker": "القسم 3.1",
+      "kicker_en": "Section 3.1",
+      "title": "متماثل وغير متماثل",
+      "title_en": "Symmetric and Asymmetric",
+      "title_px": 84,
+      "item_px": 32,
+      "item_pad": 14,
+      "items": [
+        "المتماثل يستعمل المفتاح نفسه في الاتجاهين",
+        "والمفتاح الخاصّ اسمه الآخر",
+        "وغير المتماثل يفصل مفتاح التشفير عن فكّه"
+      ],
+      "narration": "المشكلة أن المفتاح نفسه يُستخدم للتشفير وفكّه، فيجب أن يبقى بعيدًا عن Eve. ونظام التشفير المتماثل هو ما يُستخدم فيه المفتاح نفسه في الاتجاهين، ويُسمّى أيضًا نظام المفتاح الخاص. وغير المتماثل يفصل المفتاحين: عامّ للتشفير، وخاصّ لفكّه، فلا حاجة إلى سرّ مشترك مسبقًا.",
+      "reveal_at": "auto",
+      "duration": 26
+    },
+    {
+      "template": "section",
+      "id": "owoc-ch03-p03",
+      "kicker": "القسم 3.2",
+      "kicker_en": "Section 3.2",
+      "title": "RSA العاري",
+      "title_en": "Bare RSA",
+      "title_px": 84,
+      "item_px": 32,
+      "item_pad": 14,
+      "items": [
+        "أقدم الأنظمة غير المتماثلة وأكثرها استخدامًا",
+        "ومكتبة Crypto تنفّذه في بايثون",
+        "وبلا ملح يتكرّر النصّ المشفّر نفسه"
+      ],
+      "narration": "أقدم الأنظمة غير المتماثلة وأكثرها استخدامًا حتى اليوم RSA، باسم ريفست وشامير وأدلمان. ووحدة Crypto في بايثون تنفّذه بصنف RSA. لكنّ استخدامه المباشر غير آمن: بلا ملح، يشفّر النصّ الصريح نفسه إلى النصّ المشفّر نفسه دائمًا، فتتكرّر الأنماط ويُهاجَم.",
+      "reveal_at": "auto",
+      "duration": 24
+    },
+    {
+      "template": "section",
+      "id": "owoc-ch03-p04",
+      "kicker": "القسم 3.2",
+      "kicker_en": "Section 3.2",
+      "title": "حشوة ومفتاح جلسة",
+      "title_en": "Padding and a Session Key",
+      "title_px": 84,
+      "item_px": 32,
+      "item_pad": 14,
+      "items": [
+        "OAEP في المعيار PKCS رقم واحد",
+        "والتشفير يصير عشوائيًّا",
+        "ويُشفَّر الاتصال بمفتاح جلسة متماثل"
+      ],
+      "narration": "لذلك تُضاف حشوة: OAEP، الواردة في المعيار PKCS رقم واحد، تجعل التشفير عشوائيًّا فلا يتكرّر. ويُنفّذها بايثون بصنف PKCS1_OAEP. ومع ذلك يبقى RSA بطيئًا ولا يشفّر رسائل كبيرة، فتُستخدم المقاربة الكاملة لتشفير مفتاح جلسة متماثل، ويُشفَّر الاتصال كلّه بذلك المفتاح.",
+      "reveal_at": "auto",
+      "duration": 24
+    },
+    {
+      "template": "section",
+      "id": "owoc-ch03-p05",
+      "kicker": "القسم 3.3",
+      "kicker_en": "Section 3.3",
+      "title": "التوقيعات الرقمية",
+      "title_en": "Digital Signatures",
+      "title_px": 84,
+      "item_px": 32,
+      "item_pad": 14,
+      "items": [
+        "توقيع بحجم الرسالة في الصورة الساذجة",
+        "ودالة التلبيد تُلخّص الرسالة",
+        "فيُوقَّع الملخّص وحده"
+      ],
+      "narration": "التوقيع الرقمي قطعة بيانات ترافق الرسالة، وخوارزمية تحقّق تُشغَّل عليها وعلى الرسالة، فإن أعادت قبولًا برهنت أن التوقيع لا يصدر إلّا من صاحب المفتاح الخاص. والتوقيع الساذج بحجم الرسالة نفسها، لأنّه فكّ تشفير متخفٍّ. فتُلخَّص الرسالة بدالة تلبيد، ويُوقَّع الملخّص وحده.",
+      "reveal_at": "auto",
+      "duration": 25
+    },
+    {
+      "template": "section",
+      "id": "owoc-ch03-p06",
+      "kicker": "القسم 3.4",
+      "kicker_en": "Section 3.4",
+      "title": "إدارة المفاتيح والبنية التحتية",
+      "title_en": "Key Management and PKI",
+      "title_px": 76,
+      "item_px": 32,
+      "item_pad": 14,
+      "items": [
+        "من يضمن أن الموقع صاحب المفتاح",
+        "ورجل في المنتصف يبدّل المفتاح",
+        "فالحاجة إلى بنية مفاتيح عامة متينة"
+      ],
+      "narration": "تبقى إدارة المفاتيح: من يضمن أن الموقع الذي نشر عليه Aragorn مفتاحه العام هو موقعه فعلًا؟ فإذا اختُرق الموقع، أو بدّل المهاجم المفتاح، لم يبقَ للتشفير معنى. ومن هنا الحاجة إلى بنية مفاتيح عامة متينة، وشهادات تربط المفتاح بصاحبه.",
+      "reveal_at": "auto",
+      "duration": 24
+    },
+    {
+      "template": "section",
+      "id": "owoc-ch03-p07",
+      "kicker": "القسم 3.5",
+      "kicker_en": "Section 3.5",
+      "title": "خاتمة وسلسلة الكتل",
+      "title_en": "Conclusions and the Blockchain",
+      "title_px": 84,
+      "item_px": 32,
+      "item_pad": 14,
+      "items": [
+        "الأمن قائم على افتراضات لا براهين",
+        "والحاسوب الكمّي يهدّد الافتراض نفسه",
+        "وسلسلة الكتل بنية فوق هذه اللبنات"
+      ],
+      "narration": "أمن هذه الأنظمة يقوم على افتراضات معقولة لكنها ليست مبرهنة: صعوبة تحليل الأعداد مثلًا. وحاسوب كمّي يجعل الهجوم على هذا الافتراض مسألة وقت لا خيالًا. ومن هنا سؤال العقود المقبلة: تشفير غير متماثل مقاوم للكمّ. وسلسلة الكتل مثال على ما بُني على هذه اللبنات.",
+      "reveal_at": "auto",
+      "duration": 27
+    },
+    {
+      "template": "takeaway",
+      "id": "owoc-ch03-p08",
+      "eyebrow": "الخلاصة",
+      "eyebrow_en": "In summary",
+      "title": "مفتاحان بدل مفتاح",
+      "title_en": "Two Keys Instead of One",
+      "title_px": 88,
+      "item_px": 32,
+      "item_pad": 14,
+      "items": [
+        "اللقاء الأول لم يبق شرطًا",
+        "وغير المتماثل للتهيئة لا للحركة",
+        "والثقة في المفتاح مسألة بنية تحتية"
+      ],
+      "narration": "الخلاصة: مفتاحان بدل مفتاح، فتُحلّ مشكلة اللقاء الأول. والتشفير غير المتماثل للتهيئة لا للحركة، والتوقيع يثبت الصاحب لا السرّ. وما يبقى هو الثقة في المفتاح نفسه، وهي مسألة بنية تحتية لا رياضيات.",
+      "reveal_at": "auto",
+      "duration": 20
+    },
+    {
+      "template": "closing",
+      "id": "owoc-ch03-p09",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تصدير: لماذا يحتاج الجميع قليلًا من التشفير",
+      "title_en": "Preface: why everyone needs a little cryptography",
+      "title_px": 96,
+      "byline": "تصدير: لماذا يحتاج الجميع قليلًا من التشفير",
+      "url": "/book/open-workbook-cryptology/preface/index/",
+      "note": "Open Workbook of Cryptology — Jonathan A. Poritz (CC BY-SA 4.0) · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-SA 4.0",
+      "narration": "بهذا ينتهي الكتاب. ونعود إلى تصديره: لماذا يحتاج الجميع قليلًا من التشفير.",
+      "reveal_at": "auto",
+      "duration": 7
+    }
+  ],
+  "provenance": {
+    "page": "content/open-workbook-cryptology/ch03--index.md",
+    "page_commit": "97b2d56272de2d1f80ed37b62c3268f5dbe83002",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent",
+    "durations_source": "plan, not a measurement: no film exists for this page, so each duration is the narration's word count at 1.637 words a second, the rate measured on this book's own three films (preface, ch01, ch02: 812 words over 496.12 s)",
+    "_title": "Asymmetric Cryptosystems (أنظمة التشفير غير المتماثلة)",
+    "closing_note": "ch03 is the book's last chapter and nothing follows it; the card returns to the book's own preface, which is filmed, and the narration says so. The card is recorded in video/closing-forward-baseline.tsv as a design decision, the same shape as hello-algo's last-chapter card."
+  },
+  "version": 1
+}

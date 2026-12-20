@@ -1,0 +1,148 @@
+{
+  "id": "algorithms-unplugged/ch26_matchstick_game",
+  "book": "algorithms-unplugged",
+  "title": "Winning Strategies for a Matchstick Game (استراتيجيات الفوز في لعبة أعواد الثقاب)",
+  "head_left": "Algorithms Unplugged (الخوارزميات بدون حاسوب)",
+  "head_right": "Chapter twenty-six (الفصل السادس والعشرون)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 9.0
+  },
+  "provenance": {
+    "page": "content/algorithms-unplugged/ch26_matchstick_game--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "algorithms-unplugged-ch26-p01",
+      "eyebrow": "الفصل السادس والعشرون · التخطيط والتنسيق",
+      "eyebrow_en": "Chapter twenty-six · Planning and coordination",
+      "title": "لعبة أعواد الثقاب",
+      "title_en": "A Matchstick Game",
+      "title_px": 116,
+      "byline": "Jochen Könemann",
+      "lede": "ثمانية عشر عودًا، وتأخذ واحدًا إلى ثلاثة، ومن يأخذ الأخير يخسر.",
+      "stats": "list",
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "ثمانية عشر عود ثقاب على الطاولة، وكل لاعب يأخذ واحدًا أو اثنين أو ثلاثة، ومن يأخذ الأخير يخسر. اللعبة تبدو حظًّا، لكن الفصل يبيّن أنها استراتيجية، وأن من يعرف القاعدة يفوز دائمًا إذا بدأ من الموضع الصحيح."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch26-p02",
+      "kicker": "القواعد",
+      "kicker_en": "The rules",
+      "title": "خسارة لا فوز",
+      "title_en": "Losing, not winning",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "القاعدة الغريبة أن من يأخذ العود الأخير يخسر، لا يفوز. ولهذا لا يكون الهدف أخذ أكبر عدد ممكن، بل ترك الخصم في موضع لا يجد فيه إلا خيارًا يخسره. وهذا القلب هو ما يجعل اللعبة مسألة مواضع لا مسألة عدد."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch26-p03",
+      "kicker": "المواضع",
+      "kicker_en": "Positions",
+      "title": "موضع رابح وموضع خاسر",
+      "title_en": "Winning and losing positions",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "نسمّي الموضع رابحًا إن كان فيه لاعب يستطيع أن يضمن الفوز، وخاسرًا إن كان كل خيار فيه يسلّم الخصم موضعًا رابحًا. والقاعدة تُبنى من النهاية إلى البداية: موضع صفر أعواد رابح لمن عليه الدور، لأنه خصمه أخذ الأخير."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch26-p04",
+      "kicker": "النمط",
+      "kicker_en": "The pattern",
+      "title": "اترك مضاعفات الأربعة",
+      "title_en": "Leave multiples of four",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "يظهر النمط سريعًا: كل موضع بعدد يقبل القسمة على أربعة خاسر لمن عليه الدور، وما سواه رابح. فاللاعب الذي يأخذ واحدًا إلى ثلاثة يستطيع دائمًا أن يكمل ما يأخذه الخصم إلى أربعة، فيبقى الخصم عند مضاعفات الأربعة حتى النهاية."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch26-p05",
+      "kicker": "من يبدأ",
+      "kicker_en": "Who starts",
+      "title": "البداية تحدّد كل شيء",
+      "title_en": "The start decides everything",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "من هنا الجواب عن سؤال البداية: ثمانية عشر تقبل القسمة على أربعة، فمن يبدأ من موضع خاسر لا يفوز إن لعب خصمه صحيحًا. ولهذا يُقال إن الاستراتيجية معرفة، لا حدس، ومن يعرفها يختار من يبدأ لا كيف يلعب فقط."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch26-p06",
+      "kicker": "التعميم",
+      "kicker_en": "Generalisation",
+      "title": "أكثر من ثلاثة",
+      "title_en": "More than three",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "يمكن تعميم اللعبة: من يأخذ حتى k عودًا، فيصير النمط مضاعفات k زائد واحد، ويبقى المبدأ نفسه. وهكذا تتحوّل لعبة إلى صيغة، والصيغة إلى برهان، والبرهان إلى استراتيجية لا تُخطئ، ويبقى المبدأ واحدًا."
+    },
+    {
+      "template": "takeaway",
+      "id": "algorithms-unplugged-ch26-p07",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "ما يبقى",
+      "title_en": "What stays",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": "list",
+      "note": "بقية الفصل: تحليل المواضع، والتعميم، وقراءات إضافية.",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "اللعبة ليست عن الأخذ بل عن الترك: كل حركة تُقاس بما تتركه للخصم لا بما تأخذه أنت. ومن رأى المواضع بهذه العين رأى الحل قبل أن يبدأ اللعب."
+    },
+    {
+      "template": "closing",
+      "id": "algorithms-unplugged-ch26-p08",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "جدولة الدوريات والبطولات الرياضية",
+      "title_en": "Scheduling of Tournaments or Sports Leagues",
+      "title_px": 96,
+      "byline": "القسم التالي · جدولة الدوريات والبطولات الرياضية",
+      "url": "/book/algorithms-unplugged/ch27_scheduling_tournaments/index/",
+      "note": "Algorithms Unplugged — Berthold Vöcking, Helmut Alt, Martin Dietzfelbinger, Rüdiger Reischuk, Christian Scheideler, Heribert Vollmer, Dorothea Wagner (editors)",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "من اللعبة إلى البطولة: الفصل التالي يرتّب مباريات دوري بحيث يلعب كل لاعب ضد كل لاعب مرة واحدة، بلا يومين في يوم، وبأقل عدد من الأمسيات."
+    }
+  ]
+}

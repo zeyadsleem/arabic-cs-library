@@ -1,0 +1,99 @@
+{
+ "id": "frontend-architecture/designing--the-design-document",
+ "book": "frontend-architecture",
+ "title": "The Design Document (وثيقة التصميم)",
+ "head_left": "Frontend Architecture (معمارية الواجهات الأمامية)",
+ "head_right": "Designing · Lesson 26 (التصميم · الدرس السادس والعشرون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/frontend-architecture/designing--the-design-document.md",
+  "narration_source": "Written from that page's own Arabic transcript; every card line is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "fea-designing--the-design-document-p01",
+   "kicker": "ما هي",
+   "kicker_en": "What it is",
+   "title": "وثيقة غير رسمية",
+   "title_en": "An informal doc",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "نصف فيها حلّنا لمشكلة",
+    "بمستوى من التفصيل",
+    "ونشاركها لأخذ ملاحظات"
+   ],
+   "narration": "الوثائق هنا أشبه بوثائق غير رسمية نصف فيها حلّنا لمشكلة بمستوى من التفصيل، ثم نستطيع مشاركتها مع مختلف أصحاب المصلحة أو مع فريقنا والحصول على ملاحظات عن الحل. فقيمتها في المشاركة قبل البناء لا في الأرشفة بعده.",
+   "reveal_at": "auto",
+   "duration": 12.0
+  },
+  {
+   "template": "section",
+   "id": "fea-designing--the-design-document-p02",
+   "kicker": "المستويان",
+   "kicker_en": "Two levels",
+   "title": "عالي ومنخفض",
+   "title_en": "High and low",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "وثيقة عالية المستوى",
+    "ووثيقة منخفضة المستوى",
+    "وكلتاهما متشابهة في الشكل"
+   ],
+   "narration": "هناك في جوهرها مستويان من التفصيل: وثائق التصميم عالية المستوى ووثائق منخفضة المستوى، وهما متشابهتان جدًّا في الشكل ويختلفان في القدر الذي تنزل إليه. فاختيار المستوى يتبع القارئ: من يقرأ ليوافق على الاتجاه لا يحتاج تفاصيل الشيفرة.",
+   "reveal_at": "auto",
+   "duration": 12.0
+  },
+  {
+   "template": "section",
+   "id": "fea-designing--the-design-document-p03",
+   "kicker": "القيمة",
+   "kicker_en": "Why bother",
+   "title": "لماذا نكتبها",
+   "title_en": "Why write",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "تكشف الغموض مبكرًا",
+    "وتجمع الملاحظات",
+    "قبل أن يُكتب الكود"
+   ],
+   "narration": "الوثيقة تكشف الغموض قبل أن يصير شيفرة: كل موضع لا تستطيع شرحه بوضوح هو موضع ستُخطئ فيه أثناء التنفيذ. ولأنها تُشارك، تجمع الملاحظات من أصحاب المصلحة في وقت يكون التغيير رخيصًا. فالفائدة اقتصادية قبل أن تكون توثيقية.",
+   "reveal_at": "auto",
+   "duration": 12.0
+  },
+  {
+   "template": "closing",
+   "id": "fea-designing--the-design-document-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مقدمة وحدة التنفيذ",
+   "title_en": "Module Introduction",
+   "title_px": 88,
+   "byline": "الدرس التالي · مقدمة وحدة التنفيذ",
+   "url": "/book/frontend-architecture/implementing/index",
+   "note": "أساسيات معمارية الواجهات الأمامية — ماكسي فيريرا، المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+   "narration": "بهذا ينتهي هذا الدرس، وتنتهي وحدة التصميم. الدرس التالي مقدمة وحدة التنفيذ.",
+   "reveal_at": "auto",
+   "duration": 7
+  }
+ ]
+}

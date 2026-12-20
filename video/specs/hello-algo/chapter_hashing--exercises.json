@@ -1,0 +1,106 @@
+{
+ "id": "hello-algo/chapter_hashing--exercises",
+ "book": "hello-algo",
+ "title": "Exercises (تمارين)",
+ "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+ "head_right": "Hashing (التجزئة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/hello-algo/chapter_hashing--exercises.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "hello-algo-hashing--exercises-p01",
+   "kicker": "مراجعة المفاهيم",
+   "kicker_en": "Concept review",
+   "title": "التصادم والتوسّع",
+   "title_en": "Collisions and expansion",
+   "items": [
+    "خمسة مفاتيح في جدول من خمسة دلاب",
+    "إلى أين تنتقل المفاتيح بعد التوسّع",
+    "وهل يبقى المفتاح موجودًا بعد الحذف"
+   ],
+   "narration": "المراجعة تبدأ بجدول تجزئة من خمسة دلاب ودالة تأخذ باقي القسمة على خمسة، وتطلب توزيع مفاتيح متتالية على الدلاب حين تتصادم، ثم البحث عن أحدها وعدّ المقارنات. وتنتقل إلى توسيع الجدول إلى سبعة دلاب وتسأل إلى أين تذهب المفاتيح الثلاثة، وتنتهي بحذف مفتاح والبحث عن آخر بعده.",
+   "duration": 32.41,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-hashing--exercises-p02",
+   "kicker": "الإجابات",
+   "kicker_en": "The answers",
+   "title": "الدلو والحساب من جديد",
+   "title_en": "The bucket, recomputed",
+   "items": [
+    "المفاتيح الثلاثة تقع كلها في الدلو نفسه",
+    "وبعد التوسّع تتفرّق على ثلاثة دلاب",
+    "ولا تُنسخ القوائم كما هي بل يُعاد حساب الدلو"
+   ],
+   "narration": "المفاتيح واحد وستة وأحد عشر تعطي الباقي نفسه عند القسمة على خمسة، فتقع كلها في الدلو الأول وتُربط في قائمة واحدة. وبعد التوسّع إلى سبعة تتفرّق على ثلاثة دلاب، ولا يمكن نسخ القوائم كما هي لأن رقم الدلو يتغيّر، بل يُعاد حساب دلو كل مفتاح. والحذف من جدول يعتمد على البحث إلى يمين الموضع لا يقطع سلسلة البحث.",
+   "duration": 40.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-hashing--exercises-p03",
+   "kicker": "التمارين البرمجية",
+   "kicker_en": "Programming exercises",
+   "title": "مقارنة عدد الأحرف",
+   "title_en": "Comparing character counts",
+   "items": [
+    "سلسلتان من أحرف إنجليزية صغيرة",
+    "يجوز إعادة ترتيب الأولى كيف شئت",
+    "ولا يجوز زيادة حرف ولا حذفه"
+   ],
+   "narration": "التمرين يطلب تحديد ما إذا كانت إحدى السلسلتين يمكن أن تصير الأخرى بإعادة ترتيب أحرفها، مع منع الإضافة والحذف. وهو تمرين على جدول التجزئة في أبسط صوره: عدّاد لكل حرف، يزيد أثناء مسح السلسلة الأولى وينقص أثناء مسح الثانية، فإن بقي عدّاد غير صفري فالسلسلتان مختلفتان.",
+   "duration": 31.72,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-hashing--exercises-p04",
+   "kicker": "الطريق",
+   "kicker_en": "The way in",
+   "title": "عدّ ثم إنقاص",
+   "title_en": "Count then subtract",
+   "items": [
+    "اختلاف الطولين يحسم الجواب فورًا",
+    "زد العدّ أثناء مسح الأولى",
+    "وأنقصه أثناء مسح الثانية"
+   ],
+   "narration": "الطريق إلى الحل يبدأ بمقارنة الطولين، فإن اختلفا فلا حاجة إلى أي عدّ. ثم يُمسح الحرف الأول من السلسلة الأولى حرفًا حرفًا والعدّاد المقابل له يزيد، وتُمسح الثانية والعدّاد ينقص، فإن صار أي عدّاد سالبًا أو بقي غير صفري في النهاية فالجواب لا.",
+   "duration": 29.66,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hello-algo-hashing--exercises-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الشجرة",
+   "title_en": "Tree",
+   "title_px": 88,
+   "byline": "الفصل السابع · الشجرة",
+   "url": "/book/hello-algo/chapter_tree/index/",
+   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
+   "narration": "في الفصل التالي الشجرة: بنية تتفرّع فيها العلاقات.",
+   "reveal_at": "auto",
+   "duration": 5.52
+  }
+ ]
+}

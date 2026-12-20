@@ -1,0 +1,169 @@
+{
+ "id": "go-production/effective-philosophy",
+ "book": "go-production",
+ "title": "Introduction to effective go (فلسفة Go وتنسيقها وأسماؤها)",
+ "head_left": "Production grade Go from scratch (من الصفر إلى الإنتاج)",
+ "head_right": "Episode 23 · Introduction to effective go (الحلقة الثالثة والعشرون: فلسفة Go وتنسيقها وأسماؤها)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 8.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "Production grade Go from scratch",
+   "eyebrow_en": "",
+   "title": "فلسفة Go وتنسيقها وأسماؤها",
+   "title_en": "Introduction to effective go",
+   "title_px": 112,
+   "byline": "الحلقة الثالثة والعشرون · سبع وثلاثون حلقة",
+   "lede": "الحلقة الثالثة والعشرون: وثيقة كتبها فريق اللغة، وتنسيق لا يُناقش، وأسماء تُقرأ من موضع استخدامها.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "منسّق مع اللغة"
+    },
+    {
+     "value": "2",
+     "label": "قراءتان للوثيقة"
+    },
+    {
+     "value": "0",
+     "label": "نقاش في التنسيق"
+    }
+   ],
+   "id": "go-production-effective-philosophy-p01",
+   "reveal_at": "auto",
+   "narration": "الحلقة الثالثة والعشرون تفتح وثيقة الأسلوب الفعّال التي كتبها فريق Go نفسه، لا مدرّب خارجي. سبب كتابتها أنّ الناس جاءوا إلى اللغة من لغات أخرى كثيرة وبدأوا يطبّقون عليها أعراف لغاتهم السابقة، فأنتجوا شيفرة تعمل لكنها ليست Go.",
+   "item_px": 34,
+   "item_pad": 18,
+   "duration": 26.21
+  },
+  {
+   "template": "section",
+   "kicker": "الوثيقة",
+   "kicker_en": "The document",
+   "title": "قديمة وما زالت تُقرأ",
+   "title_en": "Old and still read",
+   "title_px": 88,
+   "items": [
+    "كتبها فريق اللغة لا مدرّب خارجي",
+    "لم تُحدَّث تحديثًا جوهريًا",
+    "تُقرأ مرتين: قبل الشرح وبعده"
+   ],
+   "id": "go-production-effective-philosophy-p02",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "الوثيقة كُتبت مع الإصدار الأول عام ألفين وتسعة ولم تُحدَّث تحديثًا جوهريًا بعدها، ومع ذلك ما زالت تُقرأ. ليست شاملة، ولا تغطّي ما أُضيف إلى اللغة بعدها من وحدات وأجناس، لكنها تُثبّت الأعراف الأساسية، والفيديو ينصح بقراءتها مرتين: مرة قبل الشرح ومرة بعده.",
+   "duration": 29.66
+  },
+  {
+   "template": "section",
+   "kicker": "التنسيق",
+   "kicker_en": "Formatting",
+   "title": "ليس نقاشًا",
+   "title_en": "Not a debate",
+   "title_px": 104,
+   "items": [
+    "منسّق واحد يأتي مع اللغة",
+    "لا خيارات كثيرة للضبط",
+    "الشكل نفسه إشارة إلى صحة الشيفرة"
+   ],
+   "id": "go-production-effective-philosophy-p03",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "في لغات أخرى تُنفق فرق كاملة وقتًا في اختيار منسّق الشيفرة وقواعده، أما Go فقرّرت أن هذا النقاش لا يستحق وقته وأرفقت مع اللغة برنامجًا ينسّق بطريقة واحدة. والنتيجة أن أي شيفرة Go في العالم تبدو متشابهة، فلا تدفع كلفة ذهنية في فهم أسلوب كل مشروع.",
+   "duration": 31.72
+  },
+  {
+   "template": "section",
+   "kicker": "الأسماء",
+   "kicker_en": "Names",
+   "title": "ما يُقرأ من موضع الاستخدام",
+   "title_en": "Read where it is used",
+   "title_px": 80,
+   "items": [
+    "اسم الحزمة قصير بلا شرطات",
+    "لا تُكرّر اسم الحزمة داخل أسمائها",
+    "الاسم يُقرأ من موضع استخدامه"
+   ],
+   "id": "go-production-effective-philosophy-p04",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "أكثر أقسام الوثيقة فائدة هو الأسماء: اسم الحزمة حروف صغيرة بلا شرطات ولا شرطات سفلية، قصير ومعبّر. ولا تُكرّر اسم الحزمة داخل أسمائها، فحين يكتب المستخدم اسم الحزمة أصلًا يصبح التكرار تلويثًا للاسم بمعلومة معروفة، والاسم الجيد يُقرأ من موضع استخدامه لا من موضع تعريفه.",
+   "duration": 31.03
+  },
+  {
+   "template": "section",
+   "kicker": "التصدير",
+   "kicker_en": "Exporting",
+   "title": "حرف بدل كلمة",
+   "title_en": "A letter instead of a keyword",
+   "title_px": 104,
+   "items": [
+    "الحرف الكبير هو أداة التصدير",
+    "لا بادئة جلب في الأسماء",
+    "المضيف يحمل معنى الإسناد"
+   ],
+   "id": "go-production-effective-philosophy-p05",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "الحرف الكبير هو أداة التصدير، فاستُخدم في التسمية بدلًا من كلمات مفتاحية: الحقل الداخلي بحرف صغير، والدالة المصدَّرة بالحرف الكبير. ولهذا لا توجد بادئة جلب في أسماء Go، لأنها لا تضيف معلومة، أما المضيف فيُسمّى بادئة تدلّ على الإسناد لأنها تحمل معنى.",
+   "duration": 28.97
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "Takeaway",
+   "title": "الكلفة على القارئ",
+   "title_en": "The cost to the reader",
+   "title_px": 96,
+   "items": [
+    "التنسيق ليس موضوع مراجعة",
+    "الاسم الجيد لا يحتاج شرحًا",
+    "المشروع الجديد لا يفرض أسلوبًا جديدًا"
+   ],
+   "id": "go-production-effective-philosophy-p06",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "الفكرة الجامعة أنّ كل قاعدة في هذه الوثيقة تُخفّض كلفة على القارئ: التنسيق الموحّد يُلغي نقاش المراجعة، والاسم الجيد يُغني عن الشرح، والمشروع الجديد لا يفرض على من يقرأه أسلوبًا جديدًا يتعلّمه من أوله. وهذه هي فكرة الوثيقة كلها.",
+   "duration": 26.9
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "بنى التحكّم في Go الفعّالة",
+   "title_en": "Effective Control Flow in Go",
+   "title_px": 80,
+   "byline": "القسم التالي · بنى التحكّم في Go الفعّالة",
+   "url": "/book/go-production/go/effective-control-flow",
+   "note": "Production grade Go from scratch — Sriniously (YouTube playlist) (المصدر لا يذكر ترخيصًا)",
+   "id": "go-production-effective-philosophy-p07",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18,
+   "narration": "فإن أردت أن تعرف الشكل الاصطلاحي للشروط والحلقات ومعالجة الأخطاء، فالحلقة التالية تنتقل إلى بنى التحكّم.",
+   "duration": 11.03
+  }
+ ],
+ "provenance": {
+  "page": "content/go-production/go--effective-philosophy.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

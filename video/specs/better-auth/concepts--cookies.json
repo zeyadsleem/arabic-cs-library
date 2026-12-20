@@ -1,0 +1,184 @@
+{
+  "id": "better-auth/concepts/cookies",
+  "book": "better-auth",
+  "title": "Cookies (ملفات تعريف الارتباط)",
+  "head_left": "Better Auth — مصادقة شاملة لـ TypeScript",
+  "head_right": "Concepts (فصلاً فصلاً · المفاهيم)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 8.0
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "المفاهيم",
+      "eyebrow_en": "Concepts",
+      "title": "ملفات تعريف الارتباط",
+      "title_en": "Cookies",
+      "title_px": 96,
+      "byline": "Better Auth · Bereket Engida",
+      "lede": "البادئة والخيارات والنطاقات الفرعية، وما يقطعه Safari.",
+      "stats": [
+        {
+          "value": "3",
+          "label": "إعدادات حاكمة"
+        },
+        {
+          "value": "1",
+          "label": "بادئة"
+        }
+      ],
+      "id": "better-auth-concepts-cookies-p01",
+      "reveal_at": "auto",
+      "item_px": 34,
+      "item_pad": 18,
+      "narration": "الجلسة تعيش في ملف تعريف ارتباط، وهذا الملف له بادئة تميّزه، وخيارات تحدّد نطاقه وأمانه. والصفحة تعرض ما يُضبط منه، وما يحدث حين يُشارَك بين نطاقات فرعية، وما يقطعه متصفح Safari بسياسة خاصة.",
+      "duration": 22.76
+    },
+    {
+      "template": "section",
+      "kicker": "البادئة",
+      "kicker_en": "Prefix",
+      "title": "اسم يميّزه",
+      "title_en": "A distinguishing name",
+      "title_px": 96,
+      "items": [
+        "بادئة خاصة بالمكتبة",
+        "تمنع التصادم",
+        "وتُقرأ في الوسيط"
+      ],
+      "id": "better-auth-concepts-cookies-p02",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "لكل ملف جلسة بادئة في اسمه تميّزه عن أي ملف آخر في الموقع نفسه. والباعث أن مواقع كثيرة تضع ملفاتها على النطاق ذاته، فإن تشابهت الأسماء قرأ أحدها ملف الآخر. والبادئة تجعل الوسيط يعرف أي ملف يخصّ المصادقة فيمرّره أو يمنعه.",
+      "duration": 28.28
+    },
+    {
+      "template": "section",
+      "kicker": "الخيارات",
+      "kicker_en": "Options",
+      "title": "اسم ونطاق",
+      "title_en": "Name and scope",
+      "title_px": 96,
+      "items": [
+        "اسم مخصّص",
+        "ونطاق محدّد",
+        "ومسار يقيّد الإرسال"
+      ],
+      "id": "better-auth-concepts-cookies-p03",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "يمكن تغيير اسم الملف ونطاقه ومساره. وتضييق المسار فائدة عملية: الملف لا يُرسل مع كل طلب في الموقع، بل مع ما يقع تحت مسار المصادقة. وهذا يقلّل ما يُرسل في كل مرة، ويقلّل ما يمكن أن يُقرأ إن انكشف طلب واحد.",
+      "duration": 28.28
+    },
+    {
+      "template": "section",
+      "kicker": "الآمن",
+      "kicker_en": "Secure",
+      "title": "خيارات الحماية",
+      "title_en": "The protective flags",
+      "title_px": 96,
+      "items": [
+        "منع قراءته من الشيفرة",
+        "وإرساله على HTTPS وحده",
+        "ومنع إرساله في الإطارات"
+      ],
+      "id": "better-auth-concepts-cookies-p04",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "ثلاثة خيارات تحمي الملف: منع قراءته من شيفرة الصفحة، وحصر إرساله على اتصال مشفّر، ومنع إرساله حين تُضمَّن الصفحة في إطار من موقع آخر. وكل واحد منها يقطع طريقًا مختلفًا للسرقة، ولهذا تُضبط جميعًا لا واحدًا.",
+      "duration": 24.83
+    },
+    {
+      "template": "section",
+      "kicker": "النطاقات",
+      "kicker_en": "Subdomains",
+      "title": "بين النطاقات",
+      "title_en": "Across subdomains",
+      "title_px": 96,
+      "items": [
+        "نطاق أب مشترك",
+        "أو وسيط عكسي",
+        "والاختيار بحسب النشر"
+      ],
+      "id": "better-auth-concepts-cookies-p05",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "حين يعمل التطبيق والواجهة على نطاقين فرعيين، يحتاج الملف إلى نطاق أب مشترك حتى يصل بينهما، أو إلى وسيط عكسي يجعل الطلبات تمرّ من عنوان واحد. والاختيار يتبع شكل النشر، لأن ما يصلح في التطوير قد لا يصلح خلف موزّع أحمال.",
+      "duration": 28.28
+    },
+    {
+      "template": "section",
+      "kicker": "Safari",
+      "kicker_en": "Safari",
+      "title": "سياسة تقطع",
+      "title_en": "A policy that cuts",
+      "title_px": 96,
+      "items": [
+        "حماية تتبّع ذكية",
+        "تحدّ عمر الملف",
+        "فتُعالَج بوسيط أول"
+      ],
+      "id": "better-auth-concepts-cookies-p06",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "متصفح Safari يطبّق سياسة حماية تتبّع تقصر عمر الملفات الموضوعة من نطاقات تُعدّ متتبِّعة. والنتيجة أن جلسة صحيحة قد تنتهي قبل وقتها. والحل المعتاد أن يمرّ الطلب من وسيط على النطاق الأول، فيُكتب الملف حيث لا تصل السياسة.",
+      "duration": 26.21
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "الخلاصة",
+      "eyebrow_en": "Takeaway",
+      "title": "الملف إعداد لا تفصيل",
+      "title_en": "The cookie is an arrangement",
+      "title_px": 96,
+      "items": [
+        "بادئة تمنع التصادم",
+        "وخيارات تمنع السرقة",
+        "ونطاق يوافق النشر"
+      ],
+      "id": "better-auth-concepts-cookies-p07",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 22,
+      "narration": "الخلاصة أن ملف الجلسة ليس تفصيلًا تقنيًا يُترك على وضعه الافتراضي: البادئة تمنع التصادم، والخيارات الثلاثة تمنع السرقة، والنطاق يجب أن يوافق شكل النشر. ومن ضبط الثلاثة معًا لم يفقد جلسة في متصفح، ولم يسلّمها لمن لا يستحق.",
+      "duration": 26.21
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "قاعدة البيانات",
+      "title_en": "Database",
+      "title_px": 96,
+      "byline": "الصفحة التالية · قاعدة البيانات",
+      "url": "/book/better-auth/concepts/database/",
+      "note": "Better Auth — مصادقة شاملة لـ TypeScript — Bereket Engida (MIT) · الترجمة العربية · github.com/better-auth/better-auth/blob/main/LICENSE",
+      "id": "better-auth-concepts-cookies-closing",
+      "reveal_at": "auto",
+      "item_px": 34,
+      "item_pad": 18,
+      "narration": "بعد أن عرفنا أين تُحمل الجلسة، ننتقل إلى حيث تُخزَّن: قاعدة البيانات ومحوّلاتها.",
+      "duration": 8.97
+    }
+  ],
+  "provenance": {
+    "page": "content/better-auth/concepts--cookies.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1
+}

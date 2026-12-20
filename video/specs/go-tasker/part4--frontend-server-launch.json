@@ -98,7 +98,7 @@
    "title_en": "Frontend feature demonstration",
    "byline": "الدرس التالي · استعراض الميزات في الواجهة",
    "url": "/book/go-tasker/part4/frontend-feature-demonstration/",
-   "note": "Production Ready Task Management Backend in Go — Sriniously؛ الترجمة العربية: المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+   "note": "Production Ready Task Management Backend in Go — Sriniously ؛ الترجمة العربية: المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
    "narration": "في الدرس القادم نستعرض الميزات من الواجهة: لوحة إحصاءات وقائمة مهام ومرفقات، كلها من استعلامات المستودع.",
    "reveal_at": "auto",
    "duration": 14

@@ -1,0 +1,148 @@
+{
+  "id": "algorithms-unplugged/ch24_majority",
+  "book": "algorithms-unplugged",
+  "title": "Majority – Who Gets Elected Class Rep? (الأغلبية — من يُنتخب ممثلًا للصف؟)",
+  "head_left": "Algorithms Unplugged (الخوارزميات بدون حاسوب)",
+  "head_right": "Chapter twenty-four (الفصل الرابع والعشرون)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 9.0
+  },
+  "provenance": {
+    "page": "content/algorithms-unplugged/ch24_majority--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "algorithms-unplugged-ch24-p01",
+      "eyebrow": "الفصل الرابع والعشرون · التخطيط والتنسيق",
+      "eyebrow_en": "Chapter twenty-four · Planning and coordination",
+      "title": "الأغلبية",
+      "title_en": "Majority",
+      "title_px": 116,
+      "byline": "Thomas Erlebach",
+      "lede": "سبعة وعشرون ورقة تصويت، وسؤال واحد: هل حصل أحد على أكثر من نصف الأصوات؟",
+      "stats": "list",
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "آدم يعدّ أصوات صفّه ليعرف هل حصل مرشّح على أكثر من نصف الأصوات. طريقته الأولى تعمل، لكنها تعدّ كل شيء وتنتج معلومات لا يحتاجها. الفصل يسأل: هل يمكن الجواب عن السؤال وحده، بأقل جهد وأقل ذاكرة؟"
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch24-p02",
+      "kicker": "الطريقة الساذجة",
+      "kicker_en": "The naive way",
+      "title": "عدّاد لكل اسم",
+      "title_en": "A counter per name",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "آدم يكتب كل اسم يقابله، ويضع علامة عند كل صوت. ثم ينظر إلى أكبر عدّاد، فإن تجاوز نصف الأصوات فاز صاحبه. وهي طريقة صحيحة، لكنها تحفظ كل الأسماء وكل الأعداد، مع أن السؤال لا يحتاج كل ذلك."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch24-p03",
+      "kicker": "السؤال الأضيق",
+      "kicker_en": "The narrower question",
+      "title": "أغلبية لا ترتيب",
+      "title_en": "A majority, not a ranking",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "السؤال ليس من فاز ولا كم صوتًا حصل كل مرشّح، بل هل يوجد من تجاوز النصف. وهذا سؤال أضيق بكثير، ولهذا يمكن أن يُجاب بذاكرة ثابتة تقريبًا، مهما كبر عدد الأصوات أو عدد المرشّحين."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch24-p04",
+      "kicker": "الحيلة",
+      "kicker_en": "The trick",
+      "title": "احذف اثنين مختلفين",
+      "title_en": "Delete two that differ",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الحيلة أن تحذف صوتين مختلفين معًا: إن كان لأحد مرشّح أكثر من النصف، فلن يزيله حذف زوجين مختلفين. نكرّر الحذف حتى يبقى صوت واحد أو لا يبقى شيء، ثم نتحقق من الباقي بعدّ ثانٍ."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch24-p05",
+      "kicker": "التحقق",
+      "kicker_en": "Verification",
+      "title": "عدّ ثانٍ للباقي",
+      "title_en": "A second pass on the survivor",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الخطوة الأخيرة ضرورية: الباقي مرشّح محتمل لا فائز مؤكد. نعدّ أصواته مرة أخرى، فإن تجاوزت النصف فهو الفائز، وإلا فلا أغلبية في الصف. وهذا العدّ الثاني يكلّف مرورًا واحدًا على الأوراق، وإن لم يتجاوزها فلا فائز في هذه الجولة."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch24-p06",
+      "kicker": "الفائدة",
+      "kicker_en": "The payoff",
+      "title": "ذاكرة قليلة وزمن واحد",
+      "title_en": "Little memory, one pass",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الفائدة أن الطريقة تحتاج ذاكرة ثابتة، مرشّحًا وعدّادًا، ومرورين على الأصوات على الأكثر، بدل قائمة تكبر مع عدد المرشّحين. ولهذا تُستخدم في أنظمة كبيرة، حيث لا تُحفظ كل الأصوات أصلًا، ومع ذلك يبقى الجواب صحيحًا دائمًا."
+    },
+    {
+      "template": "takeaway",
+      "id": "algorithms-unplugged-ch24-p07",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "ما يبقى",
+      "title_en": "What stays",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": "list",
+      "note": "بقية الفصل: الخوارزمية خطوة خطوة، وإثبات صحتها، وقراءات إضافية.",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "الدرس أن السؤال الدقيق يوفّر أكثر من التحسين: آدم كان يجيب عن سؤال أكبر من المطلوب، فاحتاج ذاكرة أكبر. وحين حدّد المطلوب بدقة، صار الجواب ممكنًا بمرشّح وعدّاد."
+    },
+    {
+      "template": "closing",
+      "id": "algorithms-unplugged-ch24-p08",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الأعداد العشوائية — كيف نصنع العشوائية في الحواسيب؟",
+      "title_en": "Random Numbers – How Can We Create Randomness in Computers?",
+      "title_px": 96,
+      "byline": "القسم التالي · الأعداد العشوائية — كيف نصنع العشوائية في الحواسيب؟",
+      "url": "/book/algorithms-unplugged/ch25_random_numbers/index/",
+      "note": "Algorithms Unplugged — Berthold Vöcking, Helmut Alt, Martin Dietzfelbinger, Rüdiger Reischuk, Christian Scheideler, Heribert Vollmer, Dorothea Wagner (editors)",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "من الأصوات إلى العشوائية: الفصل التالي يسأل كيف يقلب الحاسوب قطعة نقد وهو آلة تُتوقع كل خطوة منها، ولماذا نحتاج العشوائية أصلًا."
+    }
+  ]
+}

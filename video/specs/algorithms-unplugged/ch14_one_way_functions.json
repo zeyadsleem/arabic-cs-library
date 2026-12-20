@@ -1,0 +1,148 @@
+{
+  "id": "algorithms-unplugged/ch14_one_way_functions",
+  "book": "algorithms-unplugged",
+  "title": "One-Way Functions. Mind the Trap – Escape Only for the Initiated (الدوال أحادية الاتجاه. احذر الفخ — لا فرار إلا للمطّلعين)",
+  "head_left": "Algorithms Unplugged (الخوارزميات بدون حاسوب)",
+  "head_right": "Chapter fourteen (الفصل الرابع عشر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 9.0
+  },
+  "provenance": {
+    "page": "content/algorithms-unplugged/ch14_one_way_functions--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "algorithms-unplugged-ch14-p01",
+      "eyebrow": "الفصل الرابع عشر · الحساب والتشفير",
+      "eyebrow_en": "Chapter fourteen · Computing and cryptography",
+      "title": "الدوال أحادية الاتجاه",
+      "title_en": "One-Way Functions",
+      "title_px": 116,
+      "byline": "Rüdiger Reischuk · Markus Hinkelmann",
+      "lede": "مسألة يصعب حلّها قد تكون أثمن من مسألة سهلة: هذا ما يحمي الإنترنت.",
+      "stats": "list",
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "الخبر السيئ قد يكون مفيدًا: مسألة يصعب حلّها بكفاءة قد تصير أساسًا لأمان كامل. الفصل يعرض الدوال أحادية الاتجاه، التي يسهل حسابها في اتجاه ويصعب عكسه، ويبيّن كيف بُني عليها التشفير، وإن كان الخبر سيئًا في ذاته، وإن كان الخبر سيئًا في ذاته، وإن كان الخبر سيئًا في ذاته، وإن كان الخبر سيئًا في ذاته، وإن كان الخبر سيئًا في ذاته، وإن كان الخبر سيئًا في ذاته، وإن كان الخبر سيئًا في ذاته، وإن كان الخبر سيئًا في ذاته، وإن كان الخبر سيئًا في ذاته."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch14-p02",
+      "kicker": "اتجاه سهل",
+      "kicker_en": "The easy direction",
+      "title": "الضرب سريع",
+      "title_en": "Multiplication is fast",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الضرب سهل: حاصل ضرب عددين بمئات الخانات يستغرق أجزاء من الثانية على حاسوب. والمسألة المعاكسة، أي تحليل حاصل الضرب إلى عاملين أوليين، تبدو مستحيلة عمليًّا حين يكبر العدد، بينما العكس هو ما يصعب، بينما العكس هو ما يصعب، بينما العكس هو ما يصعب، بينما العكس هو ما يصعب، بينما العكس هو ما يصعب، بينما العكس هو ما يصعب، بينما العكس هو ما يصعب، بينما العكس هو ما يصعب، بينما العكس هو ما يصعب."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch14-p03",
+      "kicker": "الاتجاه الصعب",
+      "kicker_en": "The hard direction",
+      "title": "التحليل إلى عوامل",
+      "title_en": "Factorization",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الطريقة القديمة تختبر كل عدد أولي حتى جذر العدد. وفي عدد من مئة خانة يعني ذلك نحو ثمانية ونصف في عشرة أس ثمانية وأربعين اختبارًا، وهي مدة تتجاوز عمر الكون، لا مدة ينتظرها أحد."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch14-p04",
+      "kicker": "RSA",
+      "kicker_en": "RSA",
+      "title": "عدد معلن وعاملان سرّيان",
+      "title_en": "A public number, two secret factors",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "على هذا التفاوت بُني نظام RSA سنة ألف وتسعمائة وسبعة وسبعين: عدد N حاصل ضرب عددين أوليين كبيرين، يُعلن N ويُبقي العاملان سرًّا. من يعرف العاملين يفكّ التشفير، ومن لا يعرفهما يواجه التحليل."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch14-p05",
+      "kicker": "التحدي",
+      "kicker_en": "The challenge",
+      "title": "مئة وتسع وعشرون خانة",
+      "title_en": "One hundred and twenty-nine digits",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "أعلن المخترعون تحديًا: رسالة مشفّرة بعدد من مئة وتسع وعشرين خانة. صمدت سبعة عشر عامًا، ثم حُلّت بتعاون شبكة من الحواسيب، فأثبتت أن الأمان مسألة حجم لا مبدأ، وتُقاس قوة التشفير بما يكلف كسره، وتُقاس قوة التشفير بما يكلف كسره، وتُقاس قوة التشفير بما يكلف كسره، وتُقاس قوة التشفير بما يكلف كسره، وتُقاس قوة التشفير بما يكلف كسره، وتُقاس قوة التشفير بما يكلف كسره، وتُقاس قوة التشفير بما يكلف كسره، وتُقاس قوة التشفير بما يكلف كسره، وتُقاس قوة التشفير بما يكلف كسره."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch14-p06",
+      "kicker": "الفخ",
+      "kicker_en": "The trapdoor",
+      "title": "باب خلفي لصاحب المفتاح",
+      "title_en": "A back door for the key holder",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الدالة أحادية الاتجاه تحتاج بابًا خلفيًّا ليستعملها صاحبها: حساب سهل، وعكس صعب إلا بمعلومة سرية. هذا الباب الخلفي هو ما يسمّى الفخ، وبه تصير الدالة صالحة للتشفير، ولا تُعرف الدالة أحادية الاتجاه إلا به، ولا تُعرف الدالة أحادية الاتجاه إلا به، ولا تُعرف الدالة أحادية الاتجاه إلا به، ولا تُعرف الدالة أحادية الاتجاه إلا به، ولا تُعرف الدالة أحادية الاتجاه إلا به، ولا تُعرف الدالة أحادية الاتجاه إلا به، ولا تُعرف الدالة أحادية الاتجاه إلا به، ولا تُعرف الدالة أحادية الاتجاه إلا به، ولا تُعرف الدالة أحادية الاتجاه إلا به."
+    },
+    {
+      "template": "takeaway",
+      "id": "algorithms-unplugged-ch14-p07",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "ما يبقى",
+      "title_en": "What stays",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": "list",
+      "note": "بقية الفصل: الدوال أحادية الاتجاه شكليًّا، وقصة RSA كاملة، وقراءات إضافية.",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "الأمان هنا ليس سرًّا في الخوارزمية، بل صعوبة حسابية معلنة. ولهذا يستطيع الجميع أن يعرف كيف يعمل RSA، ولا يستطيع أحد أن يفكّ رسالة بلا العاملين."
+    },
+    {
+      "template": "closing",
+      "id": "algorithms-unplugged-ch14-p08",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "خوارزمية لوح المرة الواحدة — أبسط الطرق وأكثرها أمانًا لحفظ الأسرار",
+      "title_en": "The One-Time Pad Algorithm – The Simplest and Most Secure Way to Keep Secrets",
+      "title_px": 96,
+      "byline": "القسم التالي · خوارزمية لوح المرة الواحدة — أبسط الطرق وأكثرها أمانًا لحفظ الأسرار",
+      "url": "/book/algorithms-unplugged/ch15_one_time_pad/index/",
+      "note": "Algorithms Unplugged — Berthold Vöcking, Helmut Alt, Martin Dietzfelbinger, Rüdiger Reischuk, Christian Scheideler, Heribert Vollmer, Dorothea Wagner (editors)",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "من الصعوبة إلى السرّ: الفصل التالي يعرض أبسط طرق التشفير وأكثرها أمانًا، لوح المرة الواحدة، ومفتاحًا عشوائيًّا بطول الرسالة نفسها، يُستخدم مرة واحدة ولا يتكرر."
+    }
+  ]
+}

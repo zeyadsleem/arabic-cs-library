@@ -1,0 +1,185 @@
+{
+  "id": "network-security/crypto--index",
+  "book": "network-security",
+  "title": "التشفير في الشبكات",
+  "title_en": "Cryptographic Primitives",
+  "head_left": "Network Security: A Systems Approach (أمن الشبكات: مقاربة الأنظمة)",
+  "head_right": "Chapter 3 (الفصل 3)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.6
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "الفصل الثالث",
+      "eyebrow_en": "Chapter 3",
+      "title": "التشفير في الشبكات",
+      "title_en": "Cryptographic Primitives",
+      "title_px": 104,
+      "byline": "من كتاب أمن الشبكات: مقاربة الأنظمة",
+      "lede": "لماذا لا تكفي حماية الشبكة وحدها، وما اللبنات التي يُبنى بها التشفير.",
+      "stats": [
+        {
+          "value": "5",
+          "label": "أقسام في الفصل"
+        },
+        {
+          "value": "128",
+          "label": "بت في كتلة AES"
+        },
+        {
+          "value": "2048",
+          "label": "بت أدنى طول لمفتاح RSA"
+        }
+      ],
+      "id": "network-security-crypto-p01",
+      "reveal_at": "auto",
+      "duration": 23,
+      "narration": "هذا هو الفصل الثالث من كتاب أمن الشبكات: مقاربة الأنظمة. البيانات المارّة عبر الشبكة عرضة للقراءة والتعديل، والتقنية التأسيسية التي تتصدّى لذلك هي علم التشفير، فنتناوله هنا لبنةً لبنة قبل أن نبني به الحلول الكاملة."
+    },
+    {
+      "template": "section",
+      "kicker": "القسم 3.1",
+      "title": "مبادئ الشيفرات",
+      "title_en": "Principles of Ciphers",
+      "title_px": 92,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "التشفير وفكّ التشفير بمفتاح سرّي",
+        "كيرخوفس: التصميم معلن والسرّ في المفتاح",
+        "والشيفرة وحدة قابلة للتبديل"
+      ],
+      "id": "network-security-crypto-p02",
+      "reveal_at": "auto",
+      "duration": 27,
+      "narration": "التشفير يحوّل رسالةً إلى ما لا يُفهم لمن لا يملك سرّ عكس التحويل، والشيفرة هي هذا التحويل وعكسه. ومبدأ كيرخوفس منذ 1883: تصاميم التشفير تُعلَن، والسرّ في المفتاح وحده. ولأنّ الخوارزميات مكلفة الاستبدال وتُكتشف ثغراتها بعد سنوات، تُعامَل وحداتٍ قابلةً للتبديل."
+    },
+    {
+      "template": "section",
+      "kicker": "القسم 3.1.1",
+      "title": "الشيفرات الكتليّة",
+      "title_en": "Block Ciphers",
+      "title_px": 92,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "كتلة ثابتة، وغالبًا 128 بت",
+        "وضع الكتاب الإلكتروني يكرّر الكتلة",
+        "سلسلة كتل الشيفرة ومتجه التهيئة",
+        "كتل 64 بت أُهملت بعد Sweet32"
+      ],
+      "id": "network-security-crypto-p03",
+      "reveal_at": "auto",
+      "duration": 29,
+      "narration": "الشيفرات الكتليّة تأخذ كتلةً ثابتة من النصّ الصريح، وغالبًا 128 بت. ووضع الكتاب الإلكتروني يعطي الكتلة المشفّرة نفسها لقيمة صريحة واحدة، فيسهّل التحليل. فتُضاف أنماط التشغيل: سلسلة كتل الشيفرة بمتجه تهيئة، ووضع العدّاد. وكتل 64 بت أُهملت بعد أن استُغلّت هجمات عيد الميلاد عام 2016."
+    },
+    {
+      "template": "section",
+      "kicker": "القسم 3.2",
+      "title": "شيفرات المفاتيح السرّية",
+      "title_en": "Secret-Key Ciphers",
+      "title_px": 92,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "مفتاح واحد يتشاركه الطرفان",
+        "DES ثمّ 3DES ثمّ AES",
+        "AES: مفاتيح 128 أو 192 أو 256 بت"
+      ],
+      "id": "network-security-crypto-p04",
+      "reveal_at": "auto",
+      "duration": 34,
+      "narration": "في شيفرة المفاتيح السرّية يتشارك الطرفان المفتاح نفسه. وبدأت السلسلة بمعيار DES بمفتاح 56 بتًا، ثمّ DES الثلاثي الذي لم يمنع هجوم اللقاء في المنتصف، ثمّ AES بمفاتيح 128 أو 192 أو 256 بت وكتلة 128 بت. وشنير يقول إنّ إنشاء خوارزمية لا تكسرها بنفسك سهل، والصعب أن لا يكسرها أحد غيرك."
+    },
+    {
+      "template": "section",
+      "kicker": "القسم 3.3",
+      "title": "شيفرات المفاتيح العامة",
+      "title_en": "Public-Key Ciphers",
+      "title_px": 92,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "زوج مفاتيح: خاصّ وعامّ",
+        "قناة أحادية الاتجاه نحو المالك",
+        "RSA و ElGamal والمنحنيات البيضاوية",
+        "أبطأ، فتُهيّئ مفاتيح الجلسات"
+      ],
+      "id": "network-security-crypto-p05",
+      "reveal_at": "auto",
+      "duration": 27,
+      "narration": "شيفرة المفاتيح العامة تستعمل زوجًا من المفاتيح: مفتاح خاصّ يحتفظ به المالك، ومفتاح عامّ يُنشَر. فالقناة أحادية الاتجاه ومتعدّدة الأطراف نحو المالك وحده. وأشهرها RSA، ومعها ElGamal والمنحنيات البيضاوية. وهي أبطأ بمراتب من شيفرات المفاتيح السرّية، فتُستعمل للمصادقة وتهيئة مفاتيح الجلسات."
+    },
+    {
+      "template": "section",
+      "kicker": "القسم 3.4",
+      "title": "مصادقة الرسائل",
+      "title_en": "Message Authentication",
+      "title_px": 92,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "التشفير وحده لا يحمي السلامة",
+        "بصمة الرسالة تكشف العبث",
+        "HMAC يُمزج المفتاح بالتجزئة",
+        "التوقيع الرقمي يمنع الإنكار"
+      ],
+      "id": "network-security-crypto-p06",
+      "reveal_at": "auto",
+      "duration": 25,
+      "narration": "التشفير وحده لا يضمن السلامة ولا المصادقة. فرمز مصادقة الرسالة يثبت الأصل والسلامة معًا. ودالة التجزئة التشفيرية تُخرج بصمةً ثابتة الطول تكشف العبث، ويجب أن تكون ذات اتجاه واحد ومقاومةً للتصادم. وHMAC يُمزج المفتاح بالتجزئة، والتوقيع الرقمي يمنع الإنكار."
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "الخلاصة",
+      "eyebrow_en": "In summary",
+      "title": "من اللبنات إلى البروتوكولات",
+      "title_en": "From Primitives to Protocols",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 22,
+      "items": [
+        "الشيفرة لبنة لا حلّ",
+        "السرّ في المفتاح لا في التصميم",
+        "والبصمة حجّة بشرط الاتجاه الواحد",
+        "والخطوة التالية: توزيع المفاتيح"
+      ],
+      "id": "network-security-crypto-p07",
+      "reveal_at": "auto",
+      "duration": 25,
+      "narration": "الخلاصة: الشيفرة لبنة لا حلّ، والسرّ في المفتاح لا في التصميم. والاتجاه الواحد ومقاومة التصادم هما ما يجعل البصمة حجّة. والخطوة التالية، بعد أن صارت عندنا لبنات التشفير والمصادقة، هي كيف يحصل المشاركون على المفاتيح في المقام الأول."
+    },
+    {
+      "id": "network-security-crypto-p08",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "توزيع المفاتيح",
+      "title_en": "Chapter 4. Key Distribution",
+      "title_px": 104,
+      "byline": "الفصل الرابع · توزيع المفاتيح",
+      "url": "/book/network-security/key-distro/index/",
+      "note": "Network Security: A Systems Approach — Peterson & Davie (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+      "narration": "بهذا نغلق هذا الدرس. وفي الصفحة التالية ننتقل إلى توزيع المفاتيح.",
+      "reveal_at": "auto",
+      "duration": 7
+    }
+  ],
+  "provenance": {
+    "page": "content/network-security/crypto--index.md",
+    "narration_source": "Achird reading of the narration text in this spec; the words were written from the lesson page",
+    "durations_source": "plan, not a measurement: no film exists for this page, so each duration is the narration's word count at 1.545 words a second, the rate measured on this book's own film for chapter 2 (network-security principles, 28 cues, 317 words, 205.132 s), not a general constant"
+  },
+  "version": 1
+}

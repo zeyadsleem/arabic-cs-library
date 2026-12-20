@@ -1,0 +1,222 @@
+{
+ "id": "db-design/chapter-10",
+ "book": "db-design",
+ "title": "Relational Design and Redundancy (التصميم العلائقي والتكرار)",
+ "head_left": "Database Design (تصميم قواعد البيانات)",
+ "head_right": "Chapter 10 · Relational Design and Redundancy (الفصل العاشر: التصميم العلائقي والتكرار)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 8.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "الفصل العاشر",
+   "eyebrow_en": "Chapter 10",
+   "title": "التصميم العلائقي والتكرار",
+   "title_en": "Relational Design and Redundancy",
+   "title_px": 104,
+   "byline": "Database Design · Adrienne Watt & Nelson Eng",
+   "lede": "التكرار يولّد ثلاثة شذوذات، والفصل علاجها لا مجاملة.",
+   "stats": [
+    {
+     "value": "3",
+     "label": "شذوذات"
+    },
+    {
+     "value": "1",
+     "label": "سبب واحد"
+    }
+   ],
+   "id": "db-design-chapter-10-p01",
+   "reveal_at": "auto",
+   "narration": "الفصل العاشر ينتقل من وصف الكيانات إلى ما يحكم تصميم الجداول نفسها: التكرار والشذوذات الثلاثة التي ينتجها. والهدف من دراسته تعميق فهم العلاقات بين البيانات، واكتساب صرامة منطقية تكفي للتصميم العملي، لأن التكرار لا يبدو خطأً في البداية.",
+   "item_px": 34,
+   "item_pad": 18,
+   "duration": 26.21
+  },
+  {
+   "template": "section",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "التكرار وأثره",
+   "title_en": "Redundancy and its cost",
+   "title_px": 96,
+   "items": [
+    "الحقل نفسه في مواضع كثيرة",
+    "تحديث واحد يترك نسخًا قديمة",
+    "والمساحة والجهد مهدوران"
+   ],
+   "id": "db-design-chapter-10-p02",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "التكرار أن يوجد الحقل نفسه في أكثر من موضع، أو أن تُخزَّن معلومة يمكن استنتاجها من غيرها. وهو لا يبدو خطأً حين تُكتب الجداول أول مرة، لأن كل شيء متّسق. المشكلة أنه يخلق ثلاثة مواضع يمكن أن تختلف فيها النسخ، وهذا هو أصل الشذوذات التي يعالجها هذا الفصل.",
+   "duration": 33.1
+  },
+  {
+   "template": "section",
+   "kicker": "الإدخال",
+   "kicker_en": "Insertion",
+   "title": "شذوذ الإدخال",
+   "title_en": "Insertion anomaly",
+   "title_px": 104,
+   "items": [
+    "معلومة لا تُدخل إلا مع سجل كامل",
+    "أو تُدخل غير متّسقة",
+    "فتُخزَّن بيانات ناقصة"
+   ],
+   "id": "db-design-chapter-10-p03",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "شذوذ الإدخال يحدث حين لا تستطيع إدخال معلومة تخصّ كيانًا إلا مصحوبة بمعلومة عن كيان آخر، أو حين تُدخل المعلومات غير متّسقة. فمشروع جديد لا يمكن تسجيله قبل أن يُسنَد إلى موظف، مع أن المشروع موجود قبل أن يُسنَد، وهذا القيد مصدره تصميم الجدول لا واقع العمل.",
+   "duration": 32.41
+  },
+  {
+   "template": "section",
+   "kicker": "التحديث",
+   "kicker_en": "Update",
+   "title": "شذوذ التحديث",
+   "title_en": "Update anomaly",
+   "title_px": 104,
+   "items": [
+    "تغيير قيمة في موضع واحد",
+    "وتبقى أخواتها قديمة",
+    "فتتناقض القاعدة مع نفسها"
+   ],
+   "id": "db-design-chapter-10-p04",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "شذوذ التحديث هو الأخطر لأنه صامت: تُحدَّث قيمة في صفّ وتُنسى نسخها في صفوف أخرى، فتصبح القاعدة تحمل قيمتين للمعلومة نفسها. ولا يظهر الخطأ عند الكتابة، بل عند القراءة لاحقًا، حين يعتمد تقرير على النسخة التي لم تُحدَّث.",
+   "duration": 26.21
+  },
+  {
+   "template": "section",
+   "kicker": "الحذف",
+   "kicker_en": "Deletion",
+   "title": "شذوذ الحذف",
+   "title_en": "Deletion anomaly",
+   "title_px": 104,
+   "items": [
+    "حذف سجل يحمل سمات أخرى",
+    "فتضيع معلومة لا تُستعاد",
+    "كبيانات مشروع مرتبطة بموظف"
+   ],
+   "id": "db-design-chapter-10-p05",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "شذوذ الحذف يحدث حين تحذف سجلًا فيختفي معه ما لا ينبغي حذفه: بيانات مشروع كانت مخزّنة في صفّ الموظف المسؤول عنه. والنتيجة أن معلومة صحيحة تُفقد لأن مكان تخزينها خطأ، وليس لأن أحدًا قرّر حذفها، وهذا ما يجعل التكرار خطرًا لا مجرد هدر.",
+   "duration": 29.66
+  },
+  {
+   "template": "section",
+   "kicker": "التشخيص",
+   "kicker_en": "Diagnosis",
+   "title": "الاعتمادية الدالية",
+   "title_en": "Functional dependency",
+   "title_px": 96,
+   "items": [
+    "سمة تحدّد سمة أخرى",
+    "والتكرار نتيجة اعتماديات مختلطة",
+    "فالتشخيص يبدأ من العلاقات"
+   ],
+   "id": "db-design-chapter-10-p06",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "التشخيص يبدأ من الاعتمادية الدالية: علاقة بين سمتين، عادةً بين المفتاح الأساسي والسمات غير المفتاحية. وحين تحمل السمة الواحدة اعتماديات لا تخصّها، يتولّد التكرار. ولهذا لا يُصلح التكرار بحذف عمود هنا أو هناك، بل بفهم الاعتماديات أولًا ثم إعادة توزيعها على جداول.",
+   "duration": 28.97
+  },
+  {
+   "template": "section",
+   "kicker": "العلاج",
+   "kicker_en": "The fix",
+   "title": "افصل ثم اربط",
+   "title_en": "Split, then join",
+   "title_px": 104,
+   "items": [
+    "جدول لكل كيان",
+    "وربط بمفتاح أجنبي",
+    "والدمج يعيد الصورة عند الحاجة"
+   ],
+   "id": "db-design-chapter-10-p07",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "العلاج أن يُفصل الجدول إلى جدولين، لكل كيان جدوله، ويُربطا بمفتاح أجنبي. فيصبح للمشروع سجل مستقل يُدخل ويُحدَّث ويُحذف بلا أثر على الموظف. وحين تحتاج الصورة الكاملة تُعيدها عملية دمج بين الجدولين، وهي عملية عادية في النموذج العلائقي لا استثناء.",
+   "duration": 27.59
+  },
+  {
+   "template": "section",
+   "kicker": "الثمن",
+   "kicker_en": "The cost",
+   "title": "الفصل ليس مجانًا",
+   "title_en": "Splitting is not free",
+   "title_px": 96,
+   "items": [
+    "استعلام يحتاج دمجًا",
+    "والدمج كلفة عند القراءة",
+    "فالتصميم موازنة لا قاعدة عمياء"
+   ],
+   "id": "db-design-chapter-10-p08",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "الفصل ليس مجانًا: كل قراءة تحتاج الصورة الكاملة تدفع كلفة دمج، والتطبيق يصير أكثر من جدول. ولهذا فالتصميم موازنة: تقليل التكرار يشتري صحّة البيانات بكلفة قراءة أعلى قليلًا، وهي صفقة رابحة في معظم الأنظمة لأن التصحيح بعد الخطأ أغلى من دمج في استعلام.",
+   "duration": 29.66
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "Takeaway",
+   "title": "ثلاثة شذوذات",
+   "title_en": "Three anomalies",
+   "title_px": 104,
+   "items": [
+    "الإدخال والتحديث والحذف",
+    "كلها من تكرار واحد",
+    "والفصل بلا فقدان هو العلاج"
+   ],
+   "id": "db-design-chapter-10-p09",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "الخلاصة أنّ الشذوذات الثلاثة تعود إلى سبب واحد: تصميم يخلط كيانين في جدول واحد. والفصل يعالجها كلها بشرط ألّا يفقد معلومة، ولهذا يُقال فصل بلا فقدان. ومن يعرف الشذوذات يعرف أن السؤال ليس هل الجدول يعمل، بل هل يعمل حين تتغيّر البيانات.",
+   "duration": 28.97
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الاعتماديات الوظيفية",
+   "title_en": "Functional Dependencies",
+   "title_px": 88,
+   "byline": "الاعتماديات الوظيفية",
+   "url": "/book/db-design/chapter-11/index/",
+   "note": "Database Design — 2nd Edition — Adrienne Watt & Nelson Eng (CC BY 4.0) · creativecommons.org/licenses/by/4.0",
+   "id": "db-design-chapter-10-closing",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18,
+   "narration": "فإن أردت أن ترى القواعد التي تُستنتج بها الاعتماديات وتحلّل بها الجداول، فالفصل التالي عن الاعتماديات الوظيفية.",
+   "duration": 11.72
+  }
+ ],
+ "provenance": {
+  "page": "content/db-design/chapter-10--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

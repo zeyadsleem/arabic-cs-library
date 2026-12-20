@@ -1,0 +1,248 @@
+{
+ "id": "database-foundations/sql-csv",
+ "book": "database-foundations",
+ "title": "Fetching information from a data file via SQL (جلب المعلومات من ملف بيانات عبر SQL)",
+ "head_left": "Database Foundations (أسس قواعد البيانات)",
+ "head_right": "Chapter 7 · From a data file to SQL (الفصل السابع: من ملف البيانات إلى SQL)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/database-foundations/sql-csv--index.md",
+  "read_from": "the served film, read frame by frame at 4 fps: card boundaries from the frame-to-frame difference, every card's text read off its own frame, every scene's narration the caption cues that start inside that cut",
+  "rebuild_guard": "Reconstruction of a film that is already served: scenes and durations are the film's, not the page's.",
+  "coverage": "the film carries the page's argument, not its exercise sets: exercises are done, not watched, so the exercise sections stay on the page and are not filmed (model-conceptueel-oefeningen is filmed because its page is the exercises)"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "الفصل السابع",
+   "eyebrow_en": "Chapter seven",
+   "title": "من ملف البيانات إلى SQL",
+   "title_en": "From a data file to SQL",
+   "title_px": 96,
+   "byline": "الفصل السابع",
+   "lede": "مجموعة بيانات حقيقية من الإنترنت، فيها أعمدة زائدة وترميز مكسور وأعداد بتدوين مختلف. ننظّفها، نستوردها، ثم نسألها.",
+   "stats": [
+    {
+     "value": "3",
+     "label": "أعمدة في مجموعة البيانات"
+    },
+    {
+     "value": "200",
+     "label": "صفًّا في الملف"
+    }
+   ],
+   "narration": "سنأخذ مجموعة بيانات حقيقية من الإنترنت، فيها أعمدة زائدة، وترميز مكسور، وأعداد بتدوين مختلف. ننظّفها، ثم نستوردها، ثم نسألها.",
+   "reveal_at": "auto",
+   "duration": 19.5,
+   "id": "dbf-sql-csv-p01"
+  },
+  {
+   "template": "section",
+   "kicker": "أين تأتي البيانات",
+   "kicker_en": "Where the data comes from",
+   "title": "مجموعة بيانات بلا مصدر",
+   "title_en": "A dataset without a source",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "مجموعة بيانات عن سعر جيجابايت في أكثر من مئتي بلد",
+    "منشورة على كاجل، ومتاحة بلا حقوق نشر",
+    "لكن المصادر نفسها غير مذكورة",
+    "واسأل دائمًا: من أين جاءت هذه الأرقام؟"
+   ],
+   "narration": "نأخذ مجموعة بيانات عن سعر جيجابايت من الإنترنت في أكثر من مئتي بلد، نُشرت على منصة كاجل ومتاحة بلا حقوق نشر. لكن ما لا نجده فيها هو المصادر. فردّ الفعل الطبيعي أن تسأل: من أين جاءت هذه الأرقام؟",
+   "reveal_at": "auto",
+   "duration": 18.25,
+   "id": "dbf-sql-csv-p02"
+  },
+  {
+   "template": "section",
+   "kicker": "الصيغة",
+   "kicker_en": "The format",
+   "title": "ما ملف CSV؟",
+   "title_en": "What a CSV file is",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "ملف نصي عادي لتبادل البيانات",
+    "بين كل قيمتين فاصل، غالبًا فاصلة",
+    "وكل صف في سطر جديد",
+    "والسطر الأول ترويسة بأسماء الأعمدة"
+   ],
+   "narration": "ملف CSV ملف نصي عادي، مفيد لتبادل البيانات بين التطبيقات. بين كل قيمتين فاصل، غالبًا فاصلة أو فاصلة منقوطة، وكل صف في سطر جديد، والسطر الأول ترويسة بأسماء الأعمدة.",
+   "reveal_at": "auto",
+   "duration": 17.0,
+   "id": "dbf-sql-csv-p03"
+  },
+  {
+   "template": "section",
+   "kicker": "التنظيف أولًا",
+   "kicker_en": "Clean first",
+   "title": "عمود لا تحتاجه",
+   "title_en": "A column you do not need",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "لا تُستورد بيانات في جدول غير موجود",
+    "أنشئ الجدول أولًا وله مفتاح أساسي",
+    "ورمز البلد خير من رقم تسلسلي",
+    "والعمود الأول زائد، فاحذفه من الملف"
+   ],
+   "narration": "البيانات لا تُحمَّل إلا في جدول موجود، وله مفتاح أساسي. والعمود الأول رقم تسلسلي لا فائدة منه، أما رمز البلد ففريد بحكم المعيار، فهو مفتاح أفضل. فاحذفه.",
+   "reveal_at": "auto",
+   "duration": 16.75,
+   "id": "dbf-sql-csv-p04"
+  },
+  {
+   "template": "section",
+   "kicker": "التنظيف",
+   "kicker_en": "Cleaning",
+   "title": "ترميز المحارف",
+   "title_en": "Character encoding",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "اسم بلد ظهر بحروف مكسورة",
+    "الملف لم يُقرأ بترميزه الصحيح",
+    "اختر UTF-8 في المحرّر وفي الخادم",
+    "وستة أسماء تحتاج تصحيحًا يدويًا"
+   ],
+   "narration": "في الصف الخامس والثلاثين يظهر اسم بلد بحروف مكسورة، وهذه مشكلة ترميز محارف: الملف لم يُقرأ بالترميز الذي كُتب به. والحل أن نختار UTF-8 في المحرّر وفي الخادم، ثم نصحّح بأيدينا ستة أسماء فيها محارف خاصة.",
+   "reveal_at": "auto",
+   "duration": 21.75,
+   "id": "dbf-sql-csv-p05"
+  },
+  {
+   "template": "section",
+   "kicker": "التنظيف",
+   "kicker_en": "Cleaning",
+   "title": "معلومات ناقصة",
+   "title_en": "Missing information",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "صفوف كثيرة بلا مزوّد ولا سعر",
+    "وخمسة بلدان مكتوب فيها بلا حزم",
+    "احذفها في نسخة النص لا صفًا صفًا",
+    "لكن اسأل قبل أن تحذف بيانات حقيقية"
+   ],
+   "narration": "من الصف الثالث والثلاثين بعد المئتين تنقص معلومات كثيرة، لغياب المزوّد أو لعدم استقرار العملة، وخمسة بلدان مكتوب فيها بلا حزم. نحذفها من نسخة النص، لا صفًا صفًا. ومع بيانات عميل حقيقي، اسأل قبل أن تحذف.",
+   "reveal_at": "auto",
+   "duration": 20.75,
+   "id": "dbf-sql-csv-p06"
+  },
+  {
+   "template": "section",
+   "kicker": "التنظيف",
+   "kicker_en": "Cleaning",
+   "title": "الأعداد",
+   "title_en": "Number notation",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "الفاصلة تفصل الآلاف في التدوين الأمريكي",
+    "وهي نفسها الفاصل بين الأعمدة",
+    "لذا لا يمكنك حذف كل الفواصل",
+    "أزل فواصل الآلاف فقط قبل الاستيراد"
+   ],
+   "narration": "الأعداد الكبيرة تستعمل التدوين الأمريكي: فاصلة بين الآلاف، ونقطة قبل الكسور. والفاصلة نفسها هي الفاصل بين الأعمدة، لذلك لا تستطيع أن تحذف كل الفواصل. أزل فواصل الآلاف وحدها قبل الاستيراد.",
+   "reveal_at": "auto",
+   "duration": 19.5,
+   "id": "dbf-sql-csv-p07"
+  },
+  {
+   "template": "section",
+   "kicker": "الاستيراد",
+   "kicker_en": "The import",
+   "title": "الاستيراد عبر pgAdmin",
+   "title_en": "Importing through pgAdmin",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "زر الفأرة الأيمن على الجدول ثم استيراد البيانات",
+    "والصيغة csv والترميز UTF8",
+    "والملف نفسه الذي نظّفته للتو",
+    "وتوقّع خطأ في أول محاولة؛ واقرأ رسالته"
+   ],
+   "narration": "الاستيراد يجري من pgAdmin: زر الفأرة الأيمن على الجدول، ثم استيراد البيانات. تختار الصيغة csv، والترميز UTF8، والملف نفسه الذي نظّفته. وتوقّع خطأ في أول محاولة، واقرأ رسالته بدل أن تخمّن.",
+   "reveal_at": "auto",
+   "duration": 18.5,
+   "id": "dbf-sql-csv-p08"
+  },
+  {
+   "template": "section",
+   "kicker": "من البيانات إلى المعلومات",
+   "kicker_en": "From data to information",
+   "title": "اسأل الجدول",
+   "title_en": "Ask the table",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "نختار الاسم والسعر",
+    "ونرتّب بالسعر من الأرخص إلى الأغلى",
+    "فنعرف أين يقف بلدنا"
+   ],
+   "code": "SELECT name, avg_price\nFROM internet_prices\nORDER BY 2;",
+   "narration": "صار عندنا جدول، ونستطيع أن نسأله. نختار الاسم والسعر، ونرتّب بالسعر من الأرخص إلى الأغلى. فتظهر بلجيكا في المرتبة السادسة والثمانين بعد المئة، أي أن اتصالاتنا غالية.",
+   "reveal_at": "auto",
+   "duration": 17.25,
+   "id": "dbf-sql-csv-p09"
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "ما تحمله معك",
+   "eyebrow_en": "What you keep",
+   "title": "ثلاث خطوات لا تتغيّر",
+   "title_en": "Three steps",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 17,
+   "items": [
+    "نظّف الملف: أعمدة، وترميز، ونواقص، وأعداد",
+    "أنشئ الجدول بمفتاح أساسي ثم استورد",
+    "اسأل بـ SQL، ورتّب، وقارن",
+    "واسأل صاحب البيانات قبل أن تحذف منها"
+   ],
+   "narration": "ثلاث خطوات لا تتغيّر: نظّف الملف من الأعمدة الزائدة، وأصلح الترميز، واحذف النواقص، وأزل فواصل الآلاف. ثم أنشئ الجدول بمفتاحه الأساسي واستورد. ثم اسأل بـ SQL ورتّب وقارن. واسأل صاحب البيانات قبل أن تحذف منها.",
+   "reveal_at": "auto",
+   "duration": 21.5,
+   "id": "dbf-sql-csv-p10"
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "بند SELECT بالتفصيل",
+   "title_en": "The SELECT clause in detail",
+   "title_px": 84,
+   "byline": "الفصل الثامن · بند SELECT بالتفصيل",
+   "url": "/book/database-foundations/sql-select/index/",
+   "note": "Database Foundations — Steven Engels, Jan Van Hee and Bram Van Impe (المصدر لا يذكر ترخيصًا)",
+   "narration": "وفي الفصل الثامن نأخذ بند SELECT بالتفصيل، فنرى كل ما يمكن أن يفعله بالأعمدة والصفوف قبل أن نصل إلى التجميع.",
+   "reveal_at": "auto",
+   "duration": 12.5,
+   "id": "dbf-sql-csv-p11"
+  }
+ ]
+}

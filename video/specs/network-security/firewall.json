@@ -1,0 +1,181 @@
+{
+  "id": "network-security/firewall--index",
+  "book": "network-security",
+  "title": "جدران الحماية",
+  "title_en": "Firewalls",
+  "head_left": "Network Security: A Systems Approach (أمن الشبكات: مقاربة الأنظمة)",
+  "head_right": "Chapter 9 (الفصل 9)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.6
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "الفصل التاسع",
+      "eyebrow_en": "Chapter 9",
+      "title": "جدران الحماية",
+      "title_en": "Firewalls",
+      "title_px": 104,
+      "byline": "من كتاب أمن الشبكات: مقاربة الأنظمة",
+      "lede": "ما لا يحلّه التشفير: حركةٌ خبيثة، وثقةٌ بالموقع، ووصولٌ من حيث لا نتوقّع.",
+      "stats": [
+        {
+          "value": "5",
+          "label": "أقسام في الفصل"
+        },
+        {
+          "value": "1",
+          "label": "نقطة اختناق"
+        },
+        {
+          "value": "2",
+          "label": "مثالان لأجهزة الأمن"
+        }
+      ],
+      "id": "network-security-firewall-p01",
+      "reveal_at": "auto",
+      "duration": 24,
+      "narration": "هذا هو الفصل التاسع من كتاب أمن الشبكات: مقاربة الأنظمة. معظم الكتاب استعمل التشفير، لكنّ مسائل كثيرة لا تُحلّ به: برمجيات خبيثة، وحركة جانبية، ووصول من مواقع أخرى. فجدران الحماية وأجهزة الأمن تجلّي مبدأ الدفاع متعدّد الطبقات."
+    },
+    {
+      "template": "section",
+      "kicker": "القسم 9.1",
+      "title": "المبادئ الأساسية لجدران الحماية",
+      "title_en": "Basic Principles of Firewalls",
+      "title_px": 84,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "نظام بين منطقتين يحمي التدفّق",
+        "ونقطة اختناق لا تُتجاوز",
+        "ومن جهاز إلى ميزة إلى برنامج"
+      ],
+      "id": "network-security-firewall-p02",
+      "reveal_at": "auto",
+      "duration": 28,
+      "narration": "جدار الحماية نظام يجلس بين منطقتين فيحمي تدفّق الحركة بينهما، وتاريخه في أمن الحواسيب يعود إلى سولتزر وشرويدر عام 1975. وأمنه يعتمد على وجود نقطة اختناق لا تُتجاوز بمسارٍ بديل. ونُفّذ جهازًا مخصّصًا، ثمّ ميزةً على موجّه، ثمّ برنامجًا على آلة المستخدم، ثمّ موزّعًا."
+    },
+    {
+      "template": "section",
+      "kicker": "القسم 9.2",
+      "title": "نقاط القوة والضعف",
+      "title_en": "Strengths and Weaknesses",
+      "title_px": 92,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "يمنع الوصول لا يؤمّن الاتصال",
+        "ولا يقيّد المضيفات على الجانب نفسه",
+        "وشريكٌ ضعيف الأمن ثغرة"
+      ],
+      "id": "network-security-firewall-p03",
+      "reveal_at": "auto",
+      "duration": 25,
+      "narration": "الجدار يحمي من الوصول غير المرغوب من بقية الإنترنت، لكنّه لا يوفّر اتصالًا آمنًا للاتصال المشروع، ولا يقيّد الاتصال بين المضيفات على الجانب نفسه. فمن يدخل مضيفًا واحدًا يصل إلى الجميع، والأطراف التي نمنحها الوصول تصبح ثغرةً بجودة أمنها."
+    },
+    {
+      "template": "section",
+      "kicker": "القسم 9.3",
+      "title": "جدران الحماية الموزّعة",
+      "title_en": "Distributed Firewalls",
+      "title_px": 92,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "الحركة الجانبية تستغلّ المحيط",
+        "وجدران داخلية تطرح تحديات",
+        "وسياسة لكلّ تدفّق"
+      ],
+      "id": "network-security-firewall-p04",
+      "reveal_at": "auto",
+      "duration": 21,
+      "narration": "الحركة الجانبية هي استغلال ذلك: موطئ قدمٍ داخل الجدار، ثمّ انتشار. والحلّ البديهي جدران داخلية، لكنّها تطرح تحدياتٍ جديدة: جدار واحد يرشّح حركة مجموعة آلات افتراضية، فتصير سياسة كلّ تدفّق مسألة تصميم."
+    },
+    {
+      "template": "section",
+      "kicker": "القسم 9.4",
+      "title": "أمن الثقة الصفرية",
+      "title_en": "Zero Trust Security",
+      "title_px": 92,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "كلّ جهاز ومستخدم غير موثوق",
+        "ووصول دقيق بعد التصحيح",
+        "BeyondCorp مثالها"
+      ],
+      "id": "network-security-firewall-p05",
+      "reveal_at": "auto",
+      "duration": 21,
+      "narration": "الثقة الصفرية تقلب الفرضية: كلّ جهاز وكلّ مستخدم غير موثوقٍ افتراضيًّا، ويصحّح هويته ليحصل على وصولٍ محدّد. وBeyondCorp مثالها: جهازٌ مُدار بشهادة، ووكيلٌ يصادق، ومصادقة ثنائية، وتفويضٌ من قاعدة بيانات. وNIST وثّقت التعريف."
+    },
+    {
+      "template": "section",
+      "kicker": "القسم 9.5",
+      "title": "كشف التسلّل ومنعه",
+      "title_en": "Intrusion Detection and Prevention",
+      "title_px": 92,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "أجهزة أمن تعميمٌ للجدار",
+        "إنذار مقابل تصرّف فوري",
+        "وسنورت بدأ كاشفًا عام 1999"
+      ],
+      "id": "network-security-firewall-p06",
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "أجهزة الأمن تعميمٌ للجدار: توضع في أنحاء الشبكة وتراقب وتستجيب. والتحدّي التمييز بين الحركة الجيدة والسيئة. وكشف التسلّل ينذر، ومنعه يتصرّف. وسنورت بدأ كاشفًا مفتوح المصدر عام 1999 وصار مملوكًا لشركة، قائمًا على القواعد."
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "الخلاصة",
+      "eyebrow_en": "In summary",
+      "title": "الثقة بالموقع انتهت",
+      "title_en": "Trust No Longer Follows Location",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 22,
+      "items": [
+        "الجدار نقطة اختناق لا تُتجاوز",
+        "وقوّته في المنع لا في الحماية",
+        "والدفاع طبقات تُخترق يومًا"
+      ],
+      "id": "network-security-firewall-p07",
+      "reveal_at": "auto",
+      "duration": 19,
+      "narration": "الخلاصة: الجدار نقطة اختناق لا بدّ أن لا تُتجاوز، وقوّته في المنع لا في الحماية. والثقة بالموقع انتهت، فصارت الثقة تُقاس لكلّ معاملة. والدفاع طبقات، وكلّ طبقة تُخترق يومًا."
+    },
+    {
+      "id": "network-security-firewall-p08",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مبادئ تصميم الشبكات",
+      "title_en": "Design Principles",
+      "title_px": 104,
+      "byline": "الفصل الثاني · مبادئ تصميم الشبكات",
+      "url": "/book/network-security/principles/index/",
+      "note": "Network Security: A Systems Approach — Peterson & Davie (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+      "narration": "بهذا نغلق هذا الدرس، ونعود إلى المبادئ التي بُني عليها الكتاب: الفصل الثاني عن مبادئ تصميم الشبكات.",
+      "reveal_at": "auto",
+      "duration": 11
+    }
+  ],
+  "provenance": {
+    "page": "content/network-security/firewall--index.md",
+    "narration_source": "Achird reading of the narration text in this spec; the words were written from the lesson page",
+    "durations_source": "plan, not a measurement: no film exists for this page, so each duration is the narration's word count at 1.545 words a second, the rate measured on this book's own film for chapter 2 (network-security principles, 28 cues, 317 words, 205.132 s), not a general constant"
+  },
+  "version": 1
+}

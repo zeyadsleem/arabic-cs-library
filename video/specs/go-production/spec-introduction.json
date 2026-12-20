@@ -1,0 +1,169 @@
+{
+ "id": "go-production/spec-introduction",
+ "book": "go-production",
+ "title": "Introduction and syntax (المواصفة: المدخل والتصريحات)",
+ "head_left": "Production grade Go from scratch (من الصفر إلى الإنتاج)",
+ "head_right": "Episode 18 · Introduction and syntax (الحلقة الثامنة عشرة: المواصفة: المدخل والتصريحات)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 8.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "Production grade Go from scratch",
+   "eyebrow_en": "",
+   "title": "المواصفة: المدخل والتصريحات",
+   "title_en": "Introduction and syntax",
+   "title_px": 112,
+   "byline": "الحلقة الثامنة عشرة · سبع وثلاثون حلقة",
+   "lede": "الحلقة الثامنة عشرة: الوثيقة التي تقول ما هي اللغة بالضبط، وكيف تُقرأ.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "وثيقة تقول ما هي اللغة"
+    },
+    {
+     "value": "2",
+     "label": "نوعان للتعليقات"
+    },
+    {
+     "value": "0",
+     "label": "فاصلة منقوطة تكتبها"
+    }
+   ],
+   "id": "go-production-spec-introduction-p01",
+   "reveal_at": "auto",
+   "narration": "الحلقة الثامنة عشرة تفتح مواصفة اللغة: الوثيقة التي تقول ما هي Go بالضبط، كل قاعدة وكل سلوك وكل حالة حدّية. ليست درسًا ولا مقدمة بل مرجعًا، وحين يختلف الناس على سلوك برنامج فالجواب فيها، وتُقرأ إلى جانب مشروع حقيقي لأن القاعدة وحدها لا تُفهم.",
+   "item_px": 34,
+   "item_pad": 18,
+   "duration": 30.34
+  },
+  {
+   "template": "section",
+   "kicker": "ما هي",
+   "kicker_en": "What it is",
+   "title": "مرجع لا درس",
+   "title_en": "A reference, not a lesson",
+   "title_px": 104,
+   "items": [
+    "تعريف اللغة وقواعدها",
+    "الجواب عند الخلاف في السلوك",
+    "تُقرأ إلى جانب مشروع حقيقي"
+   ],
+   "id": "go-production-spec-introduction-p02",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "المواصفة تبدأ بتعريف اللغة: عامة الأغراض، صُمّمت مع برمجة الأنظمة في الحسبان، ثابتة الأنواع، ذات جامع نفايات، وفيها دعم صريح للبرمجة المتزامنة. والبرامج تُبنى من حزم، والحزم تسمح بإدارة فعّالة للاعتماديات، وهذا كله مكتوب في المدخل لا مستنتجًا من الأمثلة.",
+   "duration": 27.59
+  },
+  {
+   "template": "section",
+   "kicker": "المصدر",
+   "kicker_en": "Source code",
+   "title": "نص وترميز",
+   "title_en": "Text and encoding",
+   "title_px": 104,
+   "items": [
+    "نص بترميز عالمي",
+    "تعليق سطر وتعليق كتلة",
+    "تعليق يبدأ بالاسم يصبح وثيقة"
+   ],
+   "id": "go-production-spec-introduction-p03",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "شيفرة Go نصّ بترميز عالمي، وهذا يفسّر ما رأيناه في درس البناء: حرف صيني أو عربي في نصّ برنامجك ليس استثناءً يحتاج مكتبة، بل حالة أساسية في اللغة. والتعليقات نوعان، وتعليق السطر ليس للجمال: إذا بدأ باسم الدالة أو النوع صار وثيقة رسمية تظهر في التوثيق.",
+   "duration": 31.72
+  },
+  {
+   "template": "section",
+   "kicker": "الرموز",
+   "kicker_en": "Tokens",
+   "title": "فاصلة لا تكتبها",
+   "title_en": "A semicolon you do not write",
+   "title_px": 96,
+   "items": [
+    "المترجم يُدخل الفاصلة تلقائيًا",
+    "القوس في سطر جديد يُفسد التركيب",
+    "الكلمات المحجوزة لا تصلح أسماءً"
+   ],
+   "id": "go-production-spec-introduction-p04",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "الفاصلة المنقوطة شبه غائبة من شيفرة Go، لأن المترجم يُدخلها تلقائيًا في نهاية السطر إذا كان آخر رمز فيه معرّفًا أو قيمة حرفية أو أحد رموز الخروج. القاعدة تبدو تفصيلًا، لكنها سبب قاعدة عملية: لا تضع القوس في سطر جديد، لأن المترجم سيُدخل فاصلة قبله ويُفسد التركيب.",
+   "duration": 32.41
+  },
+  {
+   "template": "section",
+   "kicker": "الثوابت",
+   "kicker_en": "Constants",
+   "title": "يُقيَّم وقت الترجمة",
+   "title_en": "Evaluated at compile time",
+   "title_px": 88,
+   "items": [
+    "الثابت لا يتغيّر بعد الترجمة",
+    "غير النوعي يأخذ نوعه من السياق",
+    "المتغيّر غير المُسنَد يأخذ الصفر"
+   ],
+   "id": "go-production-spec-introduction-p05",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "الثابت يُقيَّم وقت الترجمة ولا يمكن تغييره بعدها، وأنواعه أعداد ونصوص ومنطقي. وله ميزة مهمة: الثابت غير النوعي يأخذ نوعه من السياق الذي يُستخدم فيه، فيصبح عددًا صحيحًا حين يُقارن بعدد، وعشريًا حين يُقارن بعشري. أما المتغيّر فموقع تخزين له اسم وعنوان.",
+   "duration": 28.97
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "Takeaway",
+   "title": "ما يمكن أخذ عنوانه",
+   "title_en": "What you can address",
+   "title_px": 96,
+   "items": [
+    "حقول البنية وعناصر المصفوفة",
+    "قيمة القائمة بلا موقع ثابت",
+    "الجدول يعيد تنظيم دلوه"
+   ],
+   "id": "go-production-spec-introduction-p06",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "المواصفة تفرّق بين ما يمكن أخذ عنوانه وما لا يمكن: عناصر المصفوفة وحقول البنية لها مواقع ثابتة فيمكن أخذ مؤشر إليها، أما قيمة داخل قائمة فليست كذلك، لأن الجدول يعيد تنظيم دلوه الداخلي مع كل إضافة أو حذف. وهذا فرق يفسّر أخطاء لا يعرف صاحبها من أين جاءت.",
+   "duration": 33.1
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "النظام النوعي والأجناس",
+   "title_en": "Advanced type system",
+   "title_px": 88,
+   "byline": "القسم التالي · النظام النوعي والأجناس",
+   "url": "/book/go-production/go/spec-type-system",
+   "note": "Production grade Go from scratch — Sriniously (YouTube playlist) (المصدر لا يذكر ترخيصًا)",
+   "id": "go-production-spec-introduction-p07",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18,
+   "narration": "فإن أردت أن تعرف كيف تُعرَّف الأنواع في المواصفة، فالحلقة التالية تنتقل إلى النظام النوعي.",
+   "duration": 10.34
+  }
+ ],
+ "provenance": {
+  "page": "content/go-production/go--spec-introduction.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

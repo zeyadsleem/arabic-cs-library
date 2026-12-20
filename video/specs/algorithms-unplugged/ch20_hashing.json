@@ -1,0 +1,148 @@
+{
+  "id": "algorithms-unplugged/ch20_hashing",
+  "book": "algorithms-unplugged",
+  "title": "Hashing (التجزئة)",
+  "head_left": "Algorithms Unplugged (الخوارزميات بدون حاسوب)",
+  "head_right": "Chapter twenty (الفصل العشرون)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 9.0
+  },
+  "provenance": {
+    "page": "content/algorithms-unplugged/ch20_hashing--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "algorithms-unplugged-ch20-p01",
+      "eyebrow": "الفصل العشرون · الحساب والتشفير",
+      "eyebrow_en": "Chapter twenty · Computing and cryptography",
+      "title": "التجزئة",
+      "title_en": "Hashing",
+      "title_px": 116,
+      "byline": "Christian Schindelhauer",
+      "lede": "آثار الأرنب في الثلج تلخّص الحيوان: التجزئة تفعل ذلك بالبيانات.",
+      "stats": "list",
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "آثار أرنب في الثلج تخبر عن حجمه ووزنه وما أكله، والفضلات تخبر أكثر. الفصل يبدأ من هذه الملاحظة ليشرح التجزئة: دالة تأخذ بيانات كبيرة وتعطي بصمة صغيرة تُعرّفها، وتُستخدم في القواميس وفي حماية كلمات المرور."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch20-p02",
+      "kicker": "الفكرة",
+      "kicker_en": "The idea",
+      "title": "بصمة الرسالة",
+      "title_en": "A message digest",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "دالة التجزئة تأخذ نصًّا طويلًا وتعطي عددًا قصيرًا ثابت الطول. وخصيصتها أن النصّ نفسه يعطي البصمة نفسها دائمًا، وأن تغييرًا صغيرًا في النصّ يغيّر البصمة تغييرًا لا يمكن توقّعه، ولو تغيّر حرف واحد لتغيّرت البصمة كلها."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch20-p03",
+      "kicker": "في القواميس",
+      "kicker_en": "In dictionaries",
+      "title": "أين أضع المفتاح؟",
+      "title_en": "Where does the key go",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "في القواميس تُستخدم التجزئة لتحديد موضع التخزين: مفتاح طويل يُلخَّص في عدد، والعدد يدلّ على خانة في الجدول، فتصل إلى القيمة في خطوة واحدة بدل البحث في كل المفاتيح، وهذا ما يجعل القاموس سريعًا في الإضافة والبحث."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch20-p04",
+      "kicker": "التصادم",
+      "kicker_en": "Collisions",
+      "title": "مفتاحان وخانة واحدة",
+      "title_en": "Two keys, one slot",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "لكن الخانات أقل من المفاتيح الممكنة، فلا بدّ أن يتصادم مفتاحان في خانة واحدة. والتعامل مع التصادم هو ما يميّز التجزئة الجيدة: تُوزَّع المفاتيح بانتظام، ويُحلّ التصادم بسلسلة أو ببحث في مكان آخر."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch20-p05",
+      "kicker": "الأمان",
+      "kicker_en": "Security",
+      "title": "لا رجوع إلى الأصل",
+      "title_en": "No way back to the original",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "في التشفير يُطلب من دالة التجزئة أكثر: أن يصعب إيجاد نصّ يعطي بصمة معيّنة، وأن يصعب إيجاد نصّين لهما البصمة نفسها. وبهذا تُحفظ كلمات المرور بصماتٍ لا نصوصًا، فلا يفيد المسرّب أن يقرأها."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch20-p06",
+      "kicker": "الحدود",
+      "kicker_en": "The limits",
+      "title": "التجزئة ليست تشفيرًا",
+      "title_en": "Hashing is not encryption",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "التجزئة ليست تشفيرًا: لا مفتاح فيها ولا رجوع، ولهذا لا تُستخدم لإخفاء رسالة بل للتحقق من سلامتها. ومن أراد أن يخفي المحتوى استعمل التشفير، ومن أراد أن يتحقق من التطابق استعمل البصمة."
+    },
+    {
+      "template": "takeaway",
+      "id": "algorithms-unplugged-ch20-p07",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "ما يبقى",
+      "title_en": "What stays",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": "list",
+      "note": "بقية الفصل: التجزئة الآمنة، والتصادم، والاستخدام في القواميس.",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "التجزئة مقايضة مقبولة: تقبل أن تفقد التفاصيل مقابل أن تكسب سرعة الوصول وبصمة تُقارَن. وكل ما يهمّ أن يكون الفقد متوقّعًا لا عشوائيًّا."
+    },
+    {
+      "template": "closing",
+      "id": "algorithms-unplugged-ch20-p08",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الشيفرات — حماية البيانات من الأخطاء والفقد",
+      "title_en": "Codes – Protecting Data Against Errors and Loss",
+      "title_px": 96,
+      "byline": "القسم التالي · الشيفرات — حماية البيانات من الأخطاء والفقد",
+      "url": "/book/algorithms-unplugged/ch21_codes/index/",
+      "note": "Algorithms Unplugged — Berthold Vöcking, Helmut Alt, Martin Dietzfelbinger, Rüdiger Reischuk, Christian Scheideler, Heribert Vollmer, Dorothea Wagner (editors)",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "من التلخيص إلى الحماية: الفصل التالي يضيف بتات بدل أن يحذفها، ليستطيع القارئ أن يكشف الخطأ ويصلحه، أو يستعيد ما فُقد من البيانات."
+    }
+  ]
+}

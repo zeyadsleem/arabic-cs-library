@@ -26,6 +26,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--accessibility-as-a-quality-gate-p01",
+      "duration": 27.59,
       "kicker": "الثغرة",
       "kicker_en": "The gap",
       "title": "محدّدات جميلة وواجهة سيئة",
@@ -41,6 +42,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--accessibility-as-a-quality-gate-p02",
+      "duration": 29.66,
       "kicker": "لماذا",
       "kicker_en": "Why",
       "title": "ضروري وغير كافٍ",
@@ -56,6 +58,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--accessibility-as-a-quality-gate-p03",
+      "duration": 36.55,
       "kicker": "الأسئلة",
       "kicker_en": "The questions",
       "title": "سؤال واحد مقابل مجموعة",
@@ -71,6 +74,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--accessibility-as-a-quality-gate-p04",
+      "duration": 36.55,
       "kicker": "البوابة",
       "kicker_en": "The gate",
       "title": "علامة توقّف لا أثر جانبي",
@@ -86,6 +90,7 @@
     {
       "template": "closing",
       "id": "kinney-self-testing-ai-agents--accessibility-as-a-quality-gate-p05",
+      "duration": 6.9,
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "مختبر",

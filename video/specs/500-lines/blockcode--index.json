@@ -27,6 +27,7 @@
   {
    "template": "title",
    "id": "500-lines-blockcode-p01",
+   "duration": 28.97,
    "eyebrow": "الكتل بدل النص",
    "eyebrow_en": "Blocks instead of text",
    "title": "بلوك كود",
@@ -54,6 +55,7 @@
   {
    "template": "section",
    "id": "500-lines-blockcode-p02",
+   "duration": 26.21,
    "kicker": "الفكرة",
    "kicker_en": "The idea",
    "title": "فائدة الكتل",
@@ -72,6 +74,7 @@
   {
    "template": "section",
    "id": "500-lines-blockcode-p03",
+   "duration": 26.9,
    "kicker": "البنية",
    "kicker_en": "The structure",
    "title": "ملف واحد للسلحفاة",
@@ -91,6 +94,7 @@
   {
    "template": "section",
    "id": "500-lines-blockcode-p04",
+   "duration": 25.52,
    "kicker": "المفتاح",
    "kicker_en": "The key idea",
    "title": "الشجرة النحوية جاهزة",
@@ -111,6 +115,7 @@
   {
    "template": "section",
    "id": "500-lines-blockcode-p05",
+   "duration": 26.21,
    "kicker": "التفاعل",
    "kicker_en": "The interaction",
    "title": "السحب يصنع اللغة",
@@ -132,6 +137,7 @@
   {
    "template": "section",
    "id": "500-lines-blockcode-p06",
+   "duration": 26.9,
    "kicker": "التشغيل",
    "kicker_en": "Running it",
    "title": "تشغيل عند كل تغيير",
@@ -152,6 +158,7 @@
   {
    "template": "takeaway",
    "id": "500-lines-blockcode-p07",
+   "duration": 26.21,
    "eyebrow": "الدرس الباقي",
    "eyebrow_en": "The lesson that stays",
    "title": "لماذا نسخة صغيرة",
@@ -171,6 +178,7 @@
   {
    "template": "closing",
    "id": "500-lines-blockcode-p08",
+   "duration": 15.86,
    "eyebrow": "التالي",
    "eyebrow_en": "Next",
    "title": "نظام تكامل مستمر",

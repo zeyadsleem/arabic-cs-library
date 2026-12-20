@@ -1,0 +1,135 @@
+{
+  "id": "backend-first-principles/real-time--server-sent-events",
+  "book": "backend-first-principles",
+  "title": "Server-sent events (بثّ في اتجاه واحد: الأحداث المُرسَلة من الخادم)",
+  "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+  "head_right": "Chapter twenty-six · Real time (الفصل السادس والعشرون)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "content/backend-first-principles/real-time--server-sent-events.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "backend-first-principles-rt-sse-p01",
+      "eyebrow": "الفصل السادس والعشرون · الزمن الحقيقي",
+      "eyebrow_en": "Chapter twenty-six · Real time",
+      "title": "طلب واحد لا ينتهي",
+      "title_en": "One request that never ends",
+      "title_px": 88,
+      "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+      "lede": "قناة في اتجاه واحد، تُفتح مرة وتظلّ مفتوحة.",
+      "stats": "list",
+      "narration": "الشكل الأول والأبسط للبثّ: يفتح المتصفّح طلبًا عاديًّا، ولا يغلقه الخادم، بل يبقي الرؤوس مرسلة ثم يكتب في الجسم سطرًا بعد سطر كلما حدث شيء. الطلب يظلّ مفتوحًا، والمحتوى يتدفّق في اتجاه واحد فقط، من الخادم إلى العميل.",
+      "duration": 27,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "backend-first-principles-rt-sse-p02",
+      "kicker": "ليس بروتوكولًا جديدًا",
+      "kicker_en": "Not a new protocol",
+      "title": "نوع محتوى معروف",
+      "title_en": "A known content type",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": "list",
+      "narration": "هذا ليس بروتوكولًا جديدًا، بل نوع محتوى معروف في بروتوكول النقل: نصّ أحداث. ولهذا يعمل عبر الوسائط نفسها، ويمرّ من الوكلاء والموازنات كما يمرّ أي طلب عادي، ولا يحتاج منفذًا آخر ولا مصافحة خاصة.",
+      "duration": 25,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "backend-first-principles-rt-sse-p03",
+      "kicker": "شكل الرسالة",
+      "kicker_en": "The message shape",
+      "title": "سطور صريحة",
+      "title_en": "Plain lines",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": "list",
+      "narration": "الصيغة نصّية صريحة، كل حدث سطر أو أكثر: سطر يسمّي نوع الحدث، وسطر يحمل البيانات، وسطر اختياري يحمل معرّفًا، وسطر فارغ يعني انتهى الحدث. وهذا الشكل مقصود: يمكن قراءته بعينك في الطرفية، ويمكن كتابته بأبسط الأدوات.",
+      "duration": 25,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "backend-first-principles-rt-sse-p04",
+      "kicker": "المعرّف",
+      "kicker_en": "The identifier",
+      "title": "ما يجعل الاستئناف ممكنًا",
+      "title_en": "What makes resuming possible",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": "list",
+      "narration": "سطر المعرّف هو ما يجعل الاستئناف ممكنًا: المتصفّح يتذكّر آخر معرّف رآه، وعند إعادة الاتصال يرسله، فيستطيع الخادم أن يبدأ من حيث انقطع لا من البداية. ومن غاب عنه هذا السطر، فقد ما فاته بلا أن يدري.",
+      "duration": 25,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "backend-first-principles-rt-sse-p05",
+      "kicker": "الحدّ",
+      "kicker_en": "The limit",
+      "title": "اتجاه واحد لا محادثة",
+      "title_en": "One direction, not a conversation",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": "list",
+      "narration": "الحدّ أن الاتجاه واحد: العميل لا يرسل شيئًا على القناة نفسها، بل يفتح طلبًا آخر إن أراد أن يقول شيئًا. ولهذا يصلح البثّ لإشعارات وتقدّم مهام ولوحات تحديث، ولا يصلح لمحادثة تحتاج ردًّا فوريًّا في الاتجاهين.",
+      "duration": 25,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "takeaway",
+      "id": "backend-first-principles-rt-sse-p06",
+      "eyebrow": "الخلاصة",
+      "eyebrow_en": "The takeaway",
+      "title": "قناة في اتجاه",
+      "title_en": "A one-way channel",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "طلب لا يُغلق",
+        "سطور ومعرّف",
+        "والعميل يستأنف بمعرّفه"
+      ],
+      "narration": "ما يبقى أن الأحداث المُرسَلة أرخص أشكال البثّ: طلب عادي، ونوع محتوى معروف، وسطور تُقرأ بالعين. ومن احتاج اتجاهين انتقل إلى القناة المفتوحة، ومن احتاج إشعارات فقط كفاه هذا.",
+      "duration": 21,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "backend-first-principles-rt-sse-p07",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "قناة ذات اتجاهين: مصافحة الويب سوكيت",
+      "title_en": "WebSocket: an HTTP upgrade",
+      "title_px": 56,
+      "byline": "الفيديو السادس والعشرون · قناة ذات اتجاهين: مصافحة الويب سوكيت",
+      "url": "/book/backend-first-principles/real-time/websocket-handshake/",
+      "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+      "narration": "يبقى الشكل الثاني: قناة تُفتح بمصافحة تبدأ طلبًا عاديًّا ثم تتحوّل. الدرس التالي يفصّل المصافحة، والإطارات التي تحمل الرسائل بعدها.",
+      "duration": 17,
+      "reveal_at": "auto"
+    }
+  ]
+}

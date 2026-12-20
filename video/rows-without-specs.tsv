@@ -26,43 +26,6 @@
 # two mathematics films from the archive, two more with the re-cut map, all on 16 Dec.
 # They fall as the specs are written; on 16 Dec four reconstructed specs took this list
 # from 56 to 52, and the rise that preceded them is the thing the rule above prevents.
-/book/backend-first-principles/caching/invalidation-and-tradeoffs/
-/book/backend-first-principles/concurrency/event-loops/
-/book/backend-first-principles/concurrency/green-threads/
-/book/backend-first-principles/graceful-shutdown/cleanup-and-timeouts/
-/book/backend-first-principles/graceful-shutdown/draining/
-/book/backend-first-principles/graceful-shutdown/signals/
-/book/backend-first-principles/object-storage-part-2/browser-uploads/
-/book/backend-first-principles/real-time/connection-limits/
-/book/backend-first-principles/real-time/fanout-and-reconnect/
-/book/backend-first-principles/real-time/server-sent-events/
-/book/backend-first-principles/real-time/websocket-handshake/
-/book/backend-first-principles/roadmap/index/
-/book/better-auth/concepts/index/
-/book/better-auth/getting-started/index/
-/book/database-foundations/model-conceptueel-oefeningen/index/
-/book/database-foundations/model-conceptueel/index/
-/book/database-foundations/model-data/index/
-/book/database-foundations/sql-csv/index/
-/book/database-foundations/sql-eenopveel/index/
-/book/database-foundations/sql-groupby-having/index/
-/book/database-foundations/sql-innerjoin/index/
-/book/database-foundations/sql-limit/index/
-/book/database-foundations/sql-orderby/index/
-/book/database-foundations/sql-select/index/
-/book/database-foundations/sql-where/index/
-/book/effective-go/concurrency/index/
-/book/effective-go/control-structures/index/
-/book/effective-go/data/index/
-/book/effective-go/embedding/index/
-/book/effective-go/errors/index/
-/book/kinney/full-stack-typescript/index/
-/book/mathematics-for-cs/ch02-well-ordering/sec-well-ordering-proofs/
-/book/mathematics-for-cs/ch16-generating-functions/sec-formal-power-series/
-/book/mathematics-for-cs/ch16-generating-functions/sec-partial-fractions/
-/book/missing-semester/security/index/
-/book/nand2tetris-1/project01/index/
-/book/pgexercises/basic/index/
 /book/use-the-index-luke/sql-anatomy-the-leaf-nodes/index/
 /book/use-the-index-luke/sql-anatomy-the-tree/index/
 /book/use-the-index-luke/sql-where-clause-the-equals-operator-concatenated-keys/index/

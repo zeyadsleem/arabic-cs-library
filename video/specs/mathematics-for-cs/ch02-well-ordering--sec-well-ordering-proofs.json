@@ -1,0 +1,251 @@
+{
+  "id": "mathematics-for-cs/ch02-well-ordering--sec-well-ordering-proofs",
+  "book": "mathematics-for-cs",
+  "title": "2.1 Well Ordering Proofs (براهين مبدأ الترتيب الجيّد)",
+  "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+  "head_right": "Chapter 2 · The Well Ordering Principle (الفصل الثاني: مبدأ الترتيب الجيّد)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "Mathematics for Computer Science",
+      "title": "مبدأ الترتيب الجيّد",
+      "title_en": "The Well Ordering Principle",
+      "title_px": 104,
+      "byline": "الفصل الثاني · القسم 2.1",
+      "lede": "كل مجموعة غير خالية من الأعداد الصحيحة غير السالبة لها أصغر عنصر. عبارة تبدو بديهية، وهي من أقوى قواعد البرهان في الرياضيات المتقطّعة.",
+      "stats": [
+        {
+          "value": "2.1",
+          "label": "القسم الذي يبدأ منه الفصل"
+        },
+        {
+          "value": "4",
+          "label": "مقاطع تليه في الفصل نفسه"
+        },
+        {
+          "value": "0",
+          "label": "حالات فاشلة تبقى بعد البرهان"
+        }
+      ],
+      "id": "mathematics-for-cs-ch02-well-ordering--sec-well-ordering-proofs-p01",
+      "reveal_at": "auto",
+      "duration": 21.2,
+      "narration": "نبدأ القسم 2.1 من الفصل الثاني. مبدأ الترتيب الجيّد يقول: كل مجموعة غير خالية من الأعداد الصحيحة غير السالبة لها أصغر عنصر. عبارة قصيرة تبدو بديهية، لكنها من أقوى قواعد البرهان في هذا الكتاب.",
+      "item_px": 34,
+      "item_pad": 18
+    },
+    {
+      "template": "section",
+      "kicker": "القسم 2.1 · الفصل الثاني",
+      "kicker_en": "Section 2.1 · Chapter 2",
+      "title": "المبدأ في سطر",
+      "title_en": "The principle in one line",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 24,
+      "items": [
+        "كل مجموعة غير خالية من الأعداد الصحيحة غير السالبة",
+        "لها أصغر عنصر",
+        "ويُختصر اسمه إلى WOP"
+      ],
+      "id": "mathematics-for-cs-ch02-well-ordering--sec-well-ordering-proofs-p02",
+      "reveal_at": "auto",
+      "duration": 17.2,
+      "narration": "صياغة المبدأ في سطر: كل مجموعة غير خالية من الأعداد الصحيحة غير السالبة لها أصغر عنصر. ويُختصر اسمه في الكتاب إلى WOP. لا إثبات له هنا، فهو يُعدّ من المسلّمات التي نبني عليها."
+    },
+    {
+      "template": "section",
+      "kicker": "صياغة محكمة",
+      "kicker_en": "A careful statement",
+      "title": "شرطان لا يُسقطان",
+      "title_en": "Two conditions that matter",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 24,
+      "items": [
+        "غير خالية: المجموعة الخالية لا عنصر لها أصلًا",
+        "أعداد صحيحة غير سالبة، لا سالبة ولا جذرية",
+        "مجموعة الجذور الموجبة لا أصغر لها"
+      ],
+      "id": "mathematics-for-cs-ch02-well-ordering--sec-well-ordering-proofs-p03",
+      "reveal_at": "auto",
+      "duration": 18.8,
+      "narration": "لاحظ كم هي محكمة الصياغة. تشترط أن تكون المجموعة غير خالية، فهي كاذبة على المجموعة الخالية. وتشترط أعدادًا صحيحة غير سالبة، فهي كاذبة على الأعداد السالبة، وكاذبة على مجموعة الجذور الموجبة التي لا أصغر لها."
+    },
+    {
+      "template": "section",
+      "kicker": "البرهان",
+      "kicker_en": "The proof",
+      "title": "أصغر مضاد",
+      "title_en": "The smallest counterexample",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "افترض وجود كسر لا يمكن اختزاله",
+        "خُذ أصغر بسط في الحالات الفاشلة، وسمّه m0",
+        "الاختزال بعامل مشترك يعطي بسطًا أصغر",
+        "تناقض، فالمجموعة الفاشلة خالية"
+      ],
+      "id": "mathematics-for-cs-ch02-well-ordering--sec-well-ordering-proofs-p04",
+      "reveal_at": "auto",
+      "duration": 19.2,
+      "narration": "البرهان نفسه في مقطع سابق، لكن من غير أن نسمّيه: أثبتنا أن أي كسر يمكن اختزاله. افترض أن الحالات الفاشلة غير خالية، وخُذ أصغر بسط فيها. الاختزال بعامل مشترك يعطي بسطًا أصغر يفشل أيضًا، وهذا تناقض.",
+      "code": "m0/n0 = (m0/p)/(n0/p)\n\nm0/p < m0",
+      "code_caption": "من القسم 2.1: الاختزال بعامل مشترك p يعطي بسطًا أصغر، فيناقض أصغرية m0"
+    },
+    {
+      "template": "section",
+      "kicker": "الدرس المنهجي",
+      "kicker_en": "The method",
+      "title": "نمط قابل لإعادة الاستعمال",
+      "title_en": "A pattern you can reuse",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "افترض أن الحالات الفاشلة غير خالية",
+        "خُذ أصغر حالة فيها",
+        "ابنِ منها حالة أصغر تفشل أيضًا",
+        "فلا توجد حالة فاشلة"
+      ],
+      "id": "mathematics-for-cs-ch02-well-ordering--sec-well-ordering-proofs-p05",
+      "reveal_at": "auto",
+      "duration": 15.9,
+      "narration": "هذا النمط أهم من النتيجة نفسها. حين تريد أن تثبت أن عملية تنتهي أو أن شيئًا موجود، افترض عدم وجوده، ثم خُذ أصغر حالة يفشل فيها، وأظهر أنك تبني حالة أصغر تفشل أيضًا."
+    },
+    {
+      "template": "section",
+      "kicker": "لماذا لا يكفي الحدس",
+      "kicker_en": "Why intuition fails",
+      "title": "الحدس لا يُنزي بعملية",
+      "title_en": "Intuition is not a proof",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 24,
+      "items": [
+        "اختصر بالعوامل المشتركة حتى لا يبقى منها شيء",
+        "هذه العبارة نفسها تحتاج برهانًا",
+        "والمبدأ يعطيها البرهان"
+      ],
+      "id": "mathematics-for-cs-ch02-well-ordering--sec-well-ordering-proofs-p06",
+      "reveal_at": "auto",
+      "duration": 15.0,
+      "narration": "قد تعترض بأن الاختزال عملية بديهية تنتهي. لكن «حتى لا يبقى منها شيء» هو بالضبط ما نحتاج إثبات أنه ينتهي، لا ما نفترضه. والمبدأ يعطي هذا البرهان من غير أن نعدّ خطوة."
+    },
+    {
+      "template": "section",
+      "kicker": "خاصية بنيوية",
+      "kicker_en": "A structural property",
+      "title": "ليست كل المجموعات كذلك",
+      "title_en": "Not every set has a least element",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 24,
+      "items": [
+        "الأعداد الصحيحة غير السالبة: لها أصغر عنصر",
+        "الجذور الموجبة: لا أصغر لها",
+        "المبدأ خاصية للأعداد الصحيحة وحدها"
+      ],
+      "id": "mathematics-for-cs-ch02-well-ordering--sec-well-ordering-proofs-p07",
+      "reveal_at": "auto",
+      "duration": 18.3,
+      "narration": "وهنا يظهر الفرق بين الأعداد الصحيحة والجذرية. لو كان الحديث عن مجموعة من الأعداد الجذرية لما صحّ الاستدلال. فالمبدأ ليس ملاحظة عامة عن الأشياء الصغيرة، بل خاصية بنيوية للأعداد الصحيحة غير السالبة."
+    },
+    {
+      "template": "section",
+      "kicker": "أين يعود",
+      "kicker_en": "Where it returns",
+      "title": "أداة تتكرّر في الكتاب",
+      "title_en": "The same tool again and again",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 24,
+      "items": [
+        "إثبات أن كثيرًا من العمليات الحاسوبية تنتهي",
+        "الاستقراء في الفصل الخامس يبني عليه",
+        "والمقطع التالي يصوغه قالبًا جاهزًا"
+      ],
+      "id": "mathematics-for-cs-ch02-well-ordering--sec-well-ordering-proofs-p08",
+      "reveal_at": "auto",
+      "duration": 16.7,
+      "narration": "لماذا يستحق المبدأ هذا الاهتمام؟ لأنه يوفّر أحد أهم قواعد البرهان، وسنستعمله لاحقًا لإثبات أن كثيرًا من العمليات الحاسوبية تنتهي ولا تدور إلى ما لا نهاية. والمقطع التالي يصوغ النمط قالبًا."
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "الخلاصة",
+      "eyebrow_en": "In summary",
+      "title": "مبدأ واحد، أدوات كثيرة",
+      "title_en": "One principle, many proofs",
+      "title_px": 96,
+      "items": [
+        "أصغر عنصر دائمًا موجود في مجموعة غير خالية",
+        "افترض الفشل، ثم أصغر الحالة",
+        "والتناقض يُنهي البرهان"
+      ],
+      "id": "mathematics-for-cs-ch02-well-ordering--sec-well-ordering-proofs-p09",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 22,
+      "duration": 14.7,
+      "narration": "الخلاصة: في كل مجموعة غير خالية من الأعداد الصحيحة غير السالبة أصغر عنصر. افترض الفشل، خُذ أصغر حالة، اصنع منها حالة أصغر، فيقع التناقض ويُغلق البرهان."
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الصيغ المنطقية",
+      "title_en": "",
+      "single_line": true,
+      "title_px": 96,
+      "byline": "الفصل الثالث",
+      "url": "/book/mathematics-for-cs/ch03-logical-formulas/sec-propositions-from-propositions/",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+      "id": "mathematics-for-cs-ch02-well-ordering--sec-well-ordering-proofs-p10",
+      "reveal_at": "auto",
+      "item_px": 34,
+      "item_pad": 18,
+      "duration": 7.6,
+      "narration": "بعد أن عرفنا المبدأ ونمط استعماله، ننتقل إلى الفصل الثالث: الصيغ المنطقية. وهناك نبني لغة دقيقة نُحلّل بها المقولات ونربط بعضها ببعض، ثم نستعملها في البراهين كلها."
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "قالب براهين مبدأ الترتيب الجيّد",
+      "title_en": "Template for WOP Proofs",
+      "title_px": 84,
+      "byline": "مبدأ الترتيب الجيّد · قالب براهين مبدأ الترتيب الجيّد",
+      "url": "/book/mathematics-for-cs/ch02-well-ordering/sec-template-for-wop-proofs/",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+      "id": "mathematics-for-cs-ch02-well-ordering--sec-well-ordering-proofs-p11",
+      "reveal_at": "auto",
+      "item_px": 34,
+      "item_pad": 18,
+      "duration": 9.13
+    }
+  ],
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch02-well-ordering--sec-well-ordering-proofs.md",
+    "narration_source": "Read off the delivered film's caption track, word for word; the film was voiced by Achird through the main agent.",
+    "reconstructed": "cards transcribed from the film's own frames, narration taken from its caption track; the film was built before this spec existed",
+    "film": "mathematics-for-cs--ch02-well-ordering--sec-well-ordering-proofs-v2.mp4 (173.73 s, sha256 20d2ea4a56acdafa79632bea23c2d9cc01dc2f41014bc3afad5f8209e56b09a6)",
+    "measured": "scene boundaries 21.2 / 38.4 / 57.2 / 76.4 / 92.3 / 107.3 / 125.6 / 142.3 / 157 / 164.6 s (frame differencing at 10 fps on 96x54 grey frames, mean absolute difference above 0.9, cuts closer than 0.6 s merged, every boundary confirmed by eye on a frame either side)",
+    "closing": "the film's two hand-off cards do not follow the book's authored closing form: the first prints a chapter name as its title (الصيغ المنطقية) with the byline الفصل الثالث while its link goes to that chapter's section URL, and the second card is silent. No other spec in the tree carries two closing scenes, so the shape is unique to this film and is reproduced here rather than corrected; whether it should change is a closing-step and re-cut question.",
+    "tail": "the film ends with two hand-off cards, a narrated one to chapter 3 at 157.00-164.60 s and a silent one to the sibling section's template page at 164.60-173.73 s, both recorded here as they are on screen"
+  },
+  "version": 1
+}

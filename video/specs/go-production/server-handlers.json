@@ -1,0 +1,169 @@
+{
+ "id": "go-production/server-handlers",
+ "book": "go-production",
+ "title": "Server architecture (بنية الخادم والوسائط والمسارات)",
+ "head_left": "Production grade Go from scratch (من الصفر إلى الإنتاج)",
+ "head_right": "Episode 36 · Server architecture (الحلقة السادسة والثلاثون: بنية الخادم والوسائط والمسارات)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 8.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "Production grade Go from scratch",
+   "eyebrow_en": "",
+   "title": "بنية الخادم والوسائط والمسارات",
+   "title_en": "Server architecture",
+   "title_px": 112,
+   "byline": "الحلقة السادسة والثلاثون · سبع وثلاثون حلقة",
+   "lede": "الحلقة السادسة والثلاثون: بنية واحدة تحمل كل شيء، ودالة إنشاء تُعيد مؤشرًا وخطأً.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "بنية تجمع كل الخدمات"
+    },
+    {
+     "value": "0",
+     "label": "إطار لتوليد الشيفرة"
+    },
+    {
+     "value": "1",
+     "label": "نمط يتكرّر في كل حزمة"
+    }
+   ],
+   "id": "go-production-server-handlers-p01",
+   "reveal_at": "auto",
+   "narration": "الحلقة السادسة والثلاثون تجمع الخدمات التي بُنيت في بنية واحدة تحمل الإعدادات والتسجيل وقاعدة البيانات والتخزين المؤقت والمهام والخادم. وهذا هو نمط حقن الاعتماديات الذي اختاره القالب: لا إطار ولا توليد شيفرة، بل بنية تُمرَّر كاملة إلى من يحتاجها.",
+   "item_px": 34,
+   "item_pad": 18,
+   "duration": 26.9
+  },
+  {
+   "template": "section",
+   "kicker": "البنية",
+   "kicker_en": "The struct",
+   "title": "كل شيء في مكان",
+   "title_en": "Everything in one place",
+   "title_px": 96,
+   "items": [
+    "بنية واحدة تحمل كل الخدمات",
+    "لا إطار ولا توليد شيفرة",
+    "كل حزمة بنية ودالة إنشاء"
+   ],
+   "id": "go-production-server-handlers-p02",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "البنية تحمل الإعدادات والتسجيل وخدمة السجل وقاعدة البيانات والتخزين المؤقت وخادم الشبكة وخدمة المهام. والتكرار مقصود: كل حزمة في المشروع تتبع النمط نفسه، بنية ثم دالة إنشاء تُعيد مؤشّرًا إليها، فيعرف من يقرأ المشروع من أين يبدأ في أي حزمة.",
+   "duration": 27.59
+  },
+  {
+   "template": "section",
+   "kicker": "الإنشاء",
+   "kicker_en": "Construction",
+   "title": "مؤشر وخطأ",
+   "title_en": "A pointer and an error",
+   "title_px": 104,
+   "items": [
+    "الإنشاء يُعيد مؤشرًا وخطأً",
+    "الخطأ يوقف الإقلاع",
+    "التبعيات تُبنى بالترتيب"
+   ],
+   "id": "go-production-server-handlers-p03",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "دالة الإنشاء تُعيد مؤشّرًا وخطأً، فإن فشل بناء أي تبعية توقّف الإقلاع وأُعيد الخطأ مع سياقه. والتبعيات تُبنى بالترتيب من الأبسط إلى الأكثر تركيبًا: الإعدادات، ثم التسجيل، ثم قاعدة البيانات، ثم التخزين المؤقت، ثم المهام، ثم الخادم الذي يستخدمها كلها.",
+   "duration": 27.59
+  },
+  {
+   "template": "section",
+   "kicker": "الوسائط",
+   "kicker_en": "Middleware",
+   "title": "طبقة قبل المعالج",
+   "title_en": "A layer before the handler",
+   "title_px": 96,
+   "items": [
+    "طبقة تعمل قبل المعالج",
+    "تسجيل وتتبّع وحماية",
+    "ترتيبها جزء من السلوك"
+   ],
+   "id": "go-production-server-handlers-p04",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "الوسائط طبقة تعمل قبل المعالج وبعده: تسجيل الطلب، وفتح نطاق تتبّع، وحماية من الطلبات المتقاطعة، ومعالجة الأخطاء المركزية. وترتيب الوسائط جزء من السلوك لا تفصيلًا شكليًا، فالوسيط الذي يقرأ الجسم لا يعمل إن جاء بعد من يستهلكه، ومن يكتب السجل يريد أن يرى كل شيء.",
+   "duration": 31.03
+  },
+  {
+   "template": "section",
+   "kicker": "المسارات",
+   "kicker_en": "Routes",
+   "title": "تسجيل في مكان واحد",
+   "title_en": "Registered in one place",
+   "title_px": 96,
+   "items": [
+    "تسجيل في مكان واحد",
+    "مجموعات للمسارات",
+    "ملفات ثابتة في مسار منفصل"
+   ],
+   "id": "go-production-server-handlers-p05",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "المسارات تُسجَّل في مكان واحد على مجموعات: مجموعة للنظام، ومجموعة للمستخدمين، ومجموعة لما يحتاج مصادقة. والملفات الثابتة تُقدَّم من مسار منفصل. والنتيجة أن خريطة الواجهة كلها تُقرأ في ملف واحد بدل أن تُجمع من عشر حزم، وهذا يُسهّل مراجعة الصلاحيات لاحقًا.",
+   "duration": 28.28
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "Takeaway",
+   "title": "التكرار المقصود",
+   "title_en": "Deliberate repetition",
+   "title_px": 96,
+   "items": [
+    "النمط نفسه في كل حزمة",
+    "القارئ يعرف أين يبدأ",
+    "لا سحر ولا توليد"
+   ],
+   "id": "go-production-server-handlers-p06",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "التكرار هنا مقصود لأنه يجعل المشروع قابلًا للقراءة: كل حزمة بنية ودالة إنشاء، وكل تبعية تُمرَّر لا تُجلَب من متغيّر عام. والبديل، وهو إطار يخفي التركيب أو توليد شيفرة، يوفّر أسطرًا لكنه يجعل من يقرأ المشروع يتعلّم لغة أخرى قبل أن يفهم منطق العمل.",
+   "duration": 30.34
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المعالج الأساسي والتركيب النهائي",
+   "title_en": "Main entry and final assembly",
+   "title_px": 80,
+   "byline": "القسم التالي · المعالج الأساسي والتركيب النهائي",
+   "url": "/book/go-production/go/main-assembly",
+   "note": "Production grade Go from scratch — Sriniously (YouTube playlist) (المصدر لا يذكر ترخيصًا)",
+   "id": "go-production-server-handlers-p07",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18,
+   "narration": "فإن أردت أن ترى كيف تُركَّب القطع كلها وتُسجَّل المسارات، فالحلقة التالية هي الأخيرة في السلسلة.",
+   "duration": 11.03
+  }
+ ],
+ "provenance": {
+  "page": "content/go-production/go--server-handlers.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

@@ -1,0 +1,165 @@
+{
+  "id": "better-auth/concepts/client",
+  "book": "better-auth",
+  "title": "Client (العميل)",
+  "head_left": "Better Auth — مصادقة شاملة لـ TypeScript",
+  "head_right": "Concepts (فصلاً فصلاً · المفاهيم)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 8.0
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "المفاهيم",
+      "eyebrow_en": "Concepts",
+      "title": "العميل",
+      "title_en": "Client",
+      "title_px": 96,
+      "byline": "Better Auth · Bereket Engida",
+      "lede": "مكتبة عميل واحدة للأطر كلها، وخطافات، وخيارات نداء.",
+      "stats": [
+        {
+          "value": "3",
+          "label": "أطر مدعومة"
+        },
+        {
+          "value": "1",
+          "label": "أساس مشترك"
+        }
+      ],
+      "id": "better-auth-concepts-client-p01",
+      "reveal_at": "auto",
+      "item_px": 34,
+      "item_pad": 18,
+      "narration": "العميل مكتبة تعمل في المتصفح وتنادي الخادم. وهي مبنية على أساس واحد لا يخصّ إطارًا بعينه، ثم تُضاف إليه طبقة لكل إطار، ولهذا تتشابه الأسماء والخطافات بين React وVue وSvelte بلا أن تُحفظ مرتين.",
+      "duration": 23.45
+    },
+    {
+      "template": "section",
+      "kicker": "الأساس",
+      "kicker_en": "The base",
+      "title": "طبقة واحدة",
+      "title_en": "One layer",
+      "title_px": 96,
+      "items": [
+        "أساس مستقل عن الإطار",
+        "وطبقة لكل إطار",
+        "والأسماء هي هي"
+      ],
+      "id": "better-auth-concepts-client-p02",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "المكتبة مبنية على أساس مستقل عن أي إطار، ثم تأتي طبقة رقيقة لكل إطار تُغلّفه. ولهذا تجد الطرق نفسها في كل الأطر، والفرق في الشكل فقط: خطاف في React، ومخزن في Vue. وهذا يخفّف الانتقال بين مشروعين بأطر مختلفة.",
+      "duration": 26.9
+    },
+    {
+      "template": "section",
+      "kicker": "الإنشاء",
+      "kicker_en": "Creating it",
+      "title": "نسخة العميل",
+      "title_en": "The client instance",
+      "title_px": 96,
+      "items": [
+        "دالة إنشاء واحدة",
+        "بعنوان الخادم",
+        "وإضافات العميل"
+      ],
+      "id": "better-auth-concepts-client-p03",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "يُنشأ العميل بدالة واحدة تُمرَّر إليها إضافات العميل وعنوان الخادم عند الحاجة. والنسخة تُصدَّر من ملف واحد كما في الخادم، حتى لا تنشأ نسختان بإعدادين مختلفين، وهو خطأ يظهر كسلوك متغيّر بين صفحتين في الموقع نفسه.",
+      "duration": 24.83
+    },
+    {
+      "template": "section",
+      "kicker": "الخطافات",
+      "kicker_en": "Hooks",
+      "title": "حالة الدخول",
+      "title_en": "The session state",
+      "title_px": 96,
+      "items": [
+        "خطاف يقرأ الجلسة",
+        "ويعيد الحالة والتحميل",
+        "ويُحدَّث بعد الدخول"
+      ],
+      "id": "better-auth-concepts-client-p04",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "أشهر خطاف في العميل هو الذي يقرأ الجلسة، فيعيد المستخدم وحالة التحميل ودالة إعادة الجلب. وعلى هذا الخطاف تُبنى واجهة الصفحة: إن كان التحميل جاريًا لا تُعرض أزرار الدخول، وإن كان المستخدم موجودًا عُرض اسمه بدلًا منها.",
+      "duration": 25.52
+    },
+    {
+      "template": "section",
+      "kicker": "الأخطاء",
+      "kicker_en": "Errors",
+      "title": "فشل النداء",
+      "title_en": "When a call fails",
+      "title_px": 96,
+      "items": [
+        "الخطأ يعود كقيمة",
+        "ويُعرض للمستخدم",
+        "لا في الطرفية وحدها"
+      ],
+      "id": "better-auth-concepts-client-p05",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "أخطاء العميل تعود كقيم لا كاستثناءات تُهمل، وعلى الواجهة أن تعرضها. والخطأ الذي يُطبع في الطرفية وحدها لا يراه المستخدم، فيضغط الزر مرة ثانية ويظن أن الموقع لا يستجيب، بينما السبب رسالة واضحة لم تُعرض له.",
+      "duration": 24.83
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "الخلاصة",
+      "eyebrow_en": "Takeaway",
+      "title": "عميل واحد لكل صفحة",
+      "title_en": "One client, every page",
+      "title_px": 96,
+      "items": [
+        "أساس مشترك بين الأطر",
+        "ونسخة واحدة تُصدَّر",
+        "وحالة تُقرأ بخطاف"
+      ],
+      "id": "better-auth-concepts-client-p06",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 22,
+      "narration": "الخلاصة أن العميل أساس مشترك وطبقة لكل إطار، وأن نسخته واحدة تُصدَّر، وأن حالته تُقرأ بخطاف يعيد المستخدم والتحميل. ومن ضبط هذه الثلاثة بنى واجهة مصادقة لا تناقض نفسها بين صفحة وأخرى.",
+      "duration": 22.07
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "ملفات تعريف الارتباط",
+      "title_en": "Cookies",
+      "title_px": 96,
+      "byline": "الصفحة التالية · ملفات تعريف الارتباط",
+      "url": "/book/better-auth/concepts/cookies/",
+      "note": "Better Auth — مصادقة شاملة لـ TypeScript — Bereket Engida (MIT) · الترجمة العربية · github.com/better-auth/better-auth/blob/main/LICENSE",
+      "id": "better-auth-concepts-client-closing",
+      "reveal_at": "auto",
+      "item_px": 34,
+      "item_pad": 18,
+      "narration": "بعد العميل يأتي ما يحمل الجلسة فعليًا بين الطلبات: ملفات تعريف الارتباط وإعداداتها.",
+      "duration": 8.97
+    }
+  ],
+  "provenance": {
+    "page": "content/better-auth/concepts--client.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1
+}

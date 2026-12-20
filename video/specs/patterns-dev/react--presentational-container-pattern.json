@@ -25,6 +25,7 @@
     {
       "template": "title",
       "id": "patterns-dev-presentational-container-pattern-p01",
+      "duration": 17.93,
       "eyebrow": "أنماط التركيب",
       "eyebrow_en": "Composition patterns",
       "title": "نمط الحاوية/العرض التقديمي",
@@ -52,6 +53,7 @@
     {
       "template": "section",
       "id": "patterns-dev-presentational-container-pattern-p02",
+      "duration": 20.69,
       "kicker": "المثال",
       "kicker_en": "The example",
       "title": "ست صور كلاب",
@@ -70,6 +72,7 @@
     {
       "template": "section",
       "id": "patterns-dev-presentational-container-pattern-p03",
+      "duration": 22.07,
       "kicker": "العرضي",
       "kicker_en": "Presentational",
       "title": "كيف تُعرض البيانات",
@@ -88,6 +91,7 @@
     {
       "template": "section",
       "id": "patterns-dev-presentational-container-pattern-p04",
+      "duration": 21.38,
       "kicker": "الحاوية",
       "kicker_en": "Container",
       "title": "ما البيانات المعروضة",
@@ -106,6 +110,7 @@
     {
       "template": "section",
       "id": "patterns-dev-presentational-container-pattern-p05",
+      "duration": 22.07,
       "kicker": "الخطافات",
       "kicker_en": "Hooks",
       "title": "الفصل بلا مكوّن ثانٍ",
@@ -124,6 +129,7 @@
     {
       "template": "takeaway",
       "id": "patterns-dev-presentational-container-pattern-p06",
+      "duration": 20.69,
       "eyebrow": "خلاصة الدرس",
       "eyebrow_en": "What stays with you",
       "title": "سؤالان لا سؤال",
@@ -141,6 +147,7 @@
     },
     {
       "id": "patterns-dev-react--presentational-container-pattern-closing",
+      "duration": 14.48,
       "template": "closing",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",

@@ -11,6 +11,10 @@
 # page, and the films were built from the English source, so wiring them would put an
 # English page into an Arabic book. Chapter one is not in this list: c1's index page
 # carries section 1.1's own title and legitimately serves the 1-1 film.
+# The Arabic text of those four sections is not missing, it is inside the chapter-opening
+# page: c2's index carries 2.1 from its heading through 2.1.4, c3's carries 3.1 through
+# 3.1.3. Giving a section its own page means moving that text out of the chapter index, not
+# writing it, and until that happens a film of the chapter-opening page covers two sections.
 #
 # film, page it was built for, what is missing
 # Hand-maintained list: no script reads this file, so nothing here is a gate.

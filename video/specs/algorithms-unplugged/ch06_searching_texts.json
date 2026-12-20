@@ -1,0 +1,133 @@
+{
+  "id": "algorithms-unplugged/ch06_searching_texts",
+  "book": "algorithms-unplugged",
+  "title": "Searching Texts – But Fast! The Boyer–Moore–Horspool Algorithm (البحث في النصوص — ولكن بسرعة! خوارزمية Boyer–Moore–Horspool)",
+  "head_left": "Algorithms Unplugged (الخوارزميات بدون حاسوب)",
+  "head_right": "Chapter six (الفصل السادس)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 9.0
+  },
+  "provenance": {
+    "page": "content/algorithms-unplugged/ch06_searching_texts--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "algorithms-unplugged-ch06-p01",
+      "eyebrow": "الفصل السادس · البحث والترتيب",
+      "eyebrow_en": "Chapter six · Searching and sorting",
+      "title": "البحث في النصوص",
+      "title_en": "Searching Texts",
+      "title_px": 116,
+      "byline": "Markus E. Nebel",
+      "lede": "كلمة تبحث عنها في نصّ طويل: كيف يجدها المتصفح بسرعة، وكيف يُبرز كل مواضعها؟",
+      "stats": "list",
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "البحث عن كلمة داخل نصّ مسألة تتكرر كل يوم: متصفح يبرز مواضع البحث، ومحرّر نصوص يجد كلمة، وخادم ويب يبحث في مستند طويل. الفصل يعرض خوارزمية تفعل ذلك بسرعة أكبر من المقارنة الساذجة التي تجرّب كل موضع."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch06-p02",
+      "kicker": "الساذجة",
+      "kicker_en": "The naive way",
+      "title": "جرّب كل موضع",
+      "title_en": "Try every position",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "النصّ مخزّن رمزًا رمزًا، فلا يمكن مقارنة كلمة بجزء منه في خطوة واحدة. الخوارزمية الساذجة تجرّب كل موضع من الأول إلى موضع n ناقص m زائد واحد، وتقارن رمزًا برمز حتى تختلف أو تنتهي الكلمة."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch06-p03",
+      "kicker": "التحسين",
+      "kicker_en": "The improvement",
+      "title": "ابدأ من آخر الكلمة",
+      "title_en": "Start at the end of the word",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "لكن المقارنة تبدأ من آخر الكلمة لا من أولها، وهذا هو مفتاح التحسين: عند أول اختلاف نعرف الرمز الذي قابلناه، فنزيح الكلمة إلى موضع أبعد بدل موضع واحد، وقد نقفز رموزًا كاملة."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch06-p04",
+      "kicker": "الجدول",
+      "kicker_en": "The table",
+      "title": "كم أزيح؟",
+      "title_en": "How far to shift",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "جدول الإزاحة يُحسب مسبقًا لكل رمز: كم يمكن أن تتحرك الكلمة إذا ظهر هذا الرمز مقابل آخرها. وبذلك تُقفز رموز كاملة دون فحص، وهذا هو عمل خوارزمية بوير ومور وهورسبول، وهي من أشهر خوارزميات مطابقة النصوص."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch06-p05",
+      "kicker": "الثمن",
+      "kicker_en": "The cost",
+      "title": "سريعة عادةً لا دائمًا",
+      "title_en": "Fast in practice, not always",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "في أسوأ حالة تبقى الخوارزمية بمربع الطول، لكنها في النصوص العادية أسرع كثيرًا من الساذجة، ولهذا تُستخدم في محرّرات النصوص وأدوات البحث اليومية، حيث النصّ طويل والكلمة قصيرة، ولا يحتاج القارئ أن يعرف كيف حُسب الجدول."
+    },
+    {
+      "template": "takeaway",
+      "id": "algorithms-unplugged-ch06-p06",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "الدرس",
+      "title_en": "The lesson",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": "list",
+      "note": "بقية الفصل: جدول الإزاحة كاملًا، وتحليل الحالات، وقراءات إضافية.",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "استغلّ المعلومة التي تعطيك إياها كل مقارنة. المقارنة من آخر الكلمة تحوّل اختلافًا واحدًا إلى قفزة، لا إلى خطوة واحدة."
+    },
+    {
+      "template": "closing",
+      "id": "algorithms-unplugged-ch06-p07",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "البحث بالعمق أولًا",
+      "title_en": "Depth-First Search",
+      "title_px": 96,
+      "byline": "القسم التالي · البحث بالعمق أولًا",
+      "url": "/book/algorithms-unplugged/ch07_depth_first_search/index/",
+      "note": "Algorithms Unplugged — Berthold Vöcking, Helmut Alt, Martin Dietzfelbinger, Rüdiger Reischuk, Christian Scheideler, Heribert Vollmer, Dorothea Wagner (editors)",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "من النصوص إلى المتاهات: الفصل التالي يعود إلى البحث، لكن في عالم لا يمكن مسحه كاملًا، ويبدأ بخيط أريادني في متاهة المينوتور."
+    }
+  ]
+}

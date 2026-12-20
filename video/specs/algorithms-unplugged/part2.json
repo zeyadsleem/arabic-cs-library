@@ -1,0 +1,133 @@
+{
+  "id": "algorithms-unplugged/part2",
+  "book": "algorithms-unplugged",
+  "title": "Part II: Arithmetic and Encryption (الجزء الثاني: الحساب والتشفير)",
+  "head_left": "Algorithms Unplugged (الخوارزميات بدون حاسوب)",
+  "head_right": "Part two (الجزء الثاني)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 9.0
+  },
+  "provenance": {
+    "page": "content/algorithms-unplugged/part2--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "algorithms-unplugged-part2-p01",
+      "eyebrow": "الجزء الثاني · الحساب والتشفير",
+      "eyebrow_en": "Part two · Computing and cryptography",
+      "title": "الحساب والتشفير",
+      "title_en": "Arithmetic and Encryption",
+      "title_px": 116,
+      "byline": "Berthold Vöcking",
+      "lede": "من ضرب الأعداد الطويلة إلى المفاتيح العامة: الفكرة الحسابية الواحدة تحمي اتصالًا كاملًا.",
+      "stats": "list",
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "الجزء الثاني عن الحساب والتشفير: من ضرب الأعداد الطويلة والخوارزمية الإقليدية إلى المفاتيح العامة وتشارك الأسرار والبصمات. كل فصل يعرض فكرة حسابية، ويبيّن أين تعمل اليوم في الإنترنت، من أول ضرب إلى آخر شيفرة."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-part2-p02",
+      "kicker": "الحساب",
+      "kicker_en": "Computing",
+      "title": "ثلاث خوارزميات قديمة",
+      "title_en": "Three old algorithms",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "في الفصل الحادي عشر ضرب أسرع بكثير من ضرب المدرسة، يكسب حين تكثر الخانات. وفي الثاني عشر الخوارزمية الإقليدية للقاسم المشترك الأكبر، عرفها القدماء وما زالت تُستخدم، وفي الثالث عشر غربال إراتوستينس للأعداد الأولية."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-part2-p03",
+      "kicker": "التشفير المتماثل",
+      "kicker_en": "Symmetric cryptography",
+      "title": "مفتاح واحد للطرفين",
+      "title_en": "One key for both sides",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "التشفير يبدأ بلوح المرة الواحدة في الفصل الخامس عشر: مفتاح سري واحد للتشفير وفكّه. ثم التشفير بالمفتاح العام في السادس عشر: مفتاح للجميع ومفتاح سري لصاحبه، وهو أساس معظم ما يحمي الإنترنت."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-part2-p04",
+      "kicker": "الأسرار والدوال",
+      "kicker_en": "Secrets and functions",
+      "title": "تشارك وبوكر ودوال أحادية",
+      "title_en": "Sharing, poker, one-way functions",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "تشارك الأسرار في السابع عشر: عصابة تتقاسم خريطة كنز، أو موظفان يفتحان خزنة لا يفتحها واحد. والبوكر بالبريد في الثامن عشر، والدوال أحادية الاتجاه في الرابع عشر، التي يسهل حسابها ويصعب عكسها."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-part2-p05",
+      "kicker": "الضغط والحماية",
+      "kicker_en": "Compression and protection",
+      "title": "البصمات والتجزئة والشيفرات",
+      "title_en": "Fingerprints, hashing, codes",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "يُختم الجزء بالبصمات والتجزئة والشيفرات: طرق تكثّف بيانات كبيرة في بضعة بتات، للتحقق من التطابق، وطرق تضيف بتات لتحمي البيانات من الأخطاء، بل لزيادة سعة الشبكة نفسها، فيُصلح الخطأ بدل كشفه فقط."
+    },
+    {
+      "template": "takeaway",
+      "id": "algorithms-unplugged-part2-p06",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "الخيط الواحد",
+      "title_en": "The single thread",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": "list",
+      "note": "بقية الجزء: عشرة فصول من الضرب إلى ترميز الشبكات.",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "الجزء الثاني يجمع الحساب والتشفير في خيط واحد: كل تشفير حديث يقوم على مسألة حسابية صعبة، لا على سرّ في الخوارزمية نفسها، بل على صعوبة عكسها."
+    },
+    {
+      "template": "closing",
+      "id": "algorithms-unplugged-part2-p07",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "ضرب الأعداد الصحيحة الطويلة — أسرع من الضرب الطويل",
+      "title_en": "Multiplication of Long Integers – Faster than Long Multiplication",
+      "title_px": 96,
+      "byline": "القسم التالي · ضرب الأعداد الصحيحة الطويلة — أسرع من الضرب الطويل",
+      "url": "/book/algorithms-unplugged/ch11_long_integer_multiplication/index/",
+      "note": "Algorithms Unplugged — Berthold Vöcking, Helmut Alt, Martin Dietzfelbinger, Rüdiger Reischuk, Christian Scheideler, Heribert Vollmer, Dorothea Wagner (editors)",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "نبدأ بالضرب: الفصل الحادي عشر يأخذ خوارزمية المدرسة الابتدائية ويبيّن أنها ليست الأسرع، وأن نصف عدد عملياتها يكفي لضرب الأعداد الطويلة."
+    }
+  ]
+}

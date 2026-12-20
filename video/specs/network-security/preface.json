@@ -1,0 +1,150 @@
+{
+  "id": "network-security/preface--index",
+  "book": "network-security",
+  "title": "المقدمة",
+  "title_en": "Preface",
+  "head_left": "Network Security: A Systems Approach (أمن الشبكات: مقاربة الأنظمة)",
+  "head_right": "Preface (المقدمة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.6
+  },
+  "provenance": {
+    "page": "content/network-security/preface--index.md",
+    "page_commit": "65449f35714fa8db227d46d76930aceb29b4028e",
+    "narration_source": "Achird reading of the narration text in this spec; the words were written from the page's own 749 words of Arabic, cut to what a film can carry and keeping its argument in its own order",
+    "durations_source": "plan, not a measurement: no film exists for this page, so each duration is the narration's word count at 1.545 words a second, the rate measured on this book's own film for chapter 2 (network-security principles, 28 cues, 317 words, 205.132 s), not a general constant"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "network-security-preface-p01",
+      "eyebrow": "المقدمة",
+      "eyebrow_en": "Preface",
+      "title": "المقدمة",
+      "title_en": "Preface",
+      "title_px": 104,
+      "byline": "بيترسون ودافي · لماذا كتاب آخر في الأمن",
+      "lede": "ما أراد المؤلفان قوله، وأين وضعا حدّ الكتاب: الشبكة، لا النظام الطرفي.",
+      "stats": [
+        {
+          "value": "1995",
+          "label": "أول طبعة من الكتاب الأكبر"
+        },
+        {
+          "value": "1",
+          "label": "فصل كامل لـ TLS"
+        },
+        {
+          "value": "9",
+          "label": "فصول في هذا الكتاب"
+        }
+      ],
+      "narration": "هذه مقدمة المؤلفين: لاري بيترسون وبروس ديفي. يقولان فيها لماذا كتبا كتابًا آخر في الأمن بعد كتاب الشبكات الكبير، وأين وضعا حدّ هذا الكتاب، ولماذا بدآ من المبادئ لا من قائمة الحلول.",
+      "reveal_at": "auto",
+      "duration": 20.7
+    },
+    {
+      "template": "section",
+      "id": "network-security-preface-p02",
+      "kicker": "لماذا كتاب آخر",
+      "kicker_en": "Why another book",
+      "title": "الأمن من موقع الشبكات",
+      "title_en": "Security from where the network is",
+      "title_px": 96,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "مجال الأمن قِدَمُه قِدَمُ الشبكات نفسها",
+        "الأمن «هدف سلبي»: نضمن ألّا توجد شقوق، ولا نُثبت أنّنا انتهينا",
+        "التصحيحات على قسم الأمن في الكتاب الأكبر تراكمت"
+      ],
+      "narration": "مجال أمن الشبكات قِدَمُه تقريبًا قِدَمُ الشبكات نفسها، والحكمة المتوارثة تقول إنّ الإنترنت الأصلي بُني دون خصائص أمنية. وليس الأمر أنّ المهندسين لم يكونوا واعين؛ فكثير منهم عمل مباشرةً على تقنيات أمنية. لكنّ الأمن هدفٌ سلبي: نحن نحاول دائمًا أن نضمن ألّا توجد شقوقٌ أكثر في دفاعاتنا، وإثبات أنّنا انتهينا أقلّ، ولهذا يستمرّ الأمن في التطور مع كلّ ضعفٍ جديد. وقد اضطرّ المؤلفان إلى تصحيحات على مدى السنين في قسم الأمن من كتابهما الكبير، ورأيا فرصةً للكتابة عن الأمن بطريقةٍ مفهومة لشخصٍ في الشبكات.",
+      "reveal_at": "auto",
+      "duration": 54.4
+    },
+    {
+      "template": "section",
+      "id": "network-security-preface-p03",
+      "kicker": "أين يقع الحدّ",
+      "kicker_en": "Where the line is drawn",
+      "title": "الشبكة لا النظام الطرفي",
+      "title_en": "The network, not the end system",
+      "title_px": 96,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "أمن أنظمة التشغيل وثغرات المعالجات خارج الحدّ",
+        "TLS داخل الحدّ، وله فصل كامل",
+        "لأنّ HTTPS و TLS يعملان في الأنظمة الطرفية نفسها"
+      ],
+      "narration": "سأل المؤلفان نفسيهما كم يريدان أن يقولا عن أمن الأنظمة الطرفية، فهناك كتبٌ كاملة عن أمن أنظمة التشغيل وعن ثغرات معمارية المعالجات وعن البرمجيات الخبيثة. وقد اتّخذا قرارًا واعيًا بأن يضعا حدًّا حول الشبكة ويركّزا عليها، مع إدراك أنّ بروتوكولات مثل HTTPS و TLS تعمل في الأنظمة الطرفية نفسها، ولذلك خصّصا لـ TLS فصلًا كاملًا، فهو حالة دراسية ممتازة لقضايا النظام التي تظهر حين تحاول تأمين حركةٍ تتدفّق بين الأنظمة عبر الإنترنت.",
+      "reveal_at": "auto",
+      "duration": 46.6
+    },
+    {
+      "template": "section",
+      "id": "network-security-preface-p04",
+      "kicker": "المبادئ قبل الحلول",
+      "kicker_en": "Principles before fixes",
+      "title": "لا قائمة حلول نقطية",
+      "title_en": "Not a list of point fixes",
+      "title_px": 96,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "أقلّ الامتياز والدفاع متعدّد الطبقات مثالان لافتان",
+        "جدران حماية المحيط جزء من استراتيجية طبقات",
+        "والموزّعة تطبيقٌ لأقلّ الامتياز في مراكز البيانات"
+      ],
+      "narration": "مع وجود مجموعةٍ لا تنتهي من التهديدات والثغرات، من السهل أن نبدأ التفكير بالأمن بوصفه مجموعةً من الحلول النقطية لما حُدِّد حتى الآن. لكنّ الواقع أنّ هناك مجموعةً راسخة من المبادئ حدّدها روّاد المجال وكتبوها، ومبدأ أقلّ الامتياز والدفاع متعدّد الطبقات مثالان لافتان. وقد خصّص المؤلفان فصلًا لبعض هذه المبادئ ثم أرَيا تطبيقها مرارًا في طول الكتاب: جدران حماية المحيط جزء من دفاع متعدّد الطبقات، وجدران الحماية الموزّعة تطبيقٌ لأقلّ الامتياز على شبكات مراكز البيانات.",
+      "reveal_at": "auto",
+      "duration": 48.5
+    },
+    {
+      "template": "takeaway",
+      "id": "network-security-preface-p05",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "الأساس قبل المشهد",
+      "title_en": "The foundation before the landscape",
+      "title_px": 104,
+      "item_px": 36,
+      "item_pad": 18,
+      "items": [
+        "إحساس بالمبادئ وهي تعمل",
+        "لبنات تُبنى بها الأنظمة الآمنة",
+        "ثم تركيبها لمشكلةٍ بعينها، من الويب إلى التوجيه"
+      ],
+      "note": "من المقدمة: الأمن مجموعة تحدّياتٍ لا تنتهي، والكتاب يضع الأساس لفهم مشهدها المتطوّر.",
+      "narration": "ما حاول المؤلفان فعله هو أن يمنحا القارئ إحساسًا بالمبادئ وهي تعمل، وباللبنات المتوفّرة لبناء أنظمةٍ آمنة، ثم أن يبيّنا كيف تجمّع هذه اللبنات لمعالجة مشكلاتٍ بعينها، من تأمين حركة الويب إلى تأمين نظام التوجيه الذي تقوم عليه الإنترنت. فالأمن مجموعة تحدّياتٍ لا تنتهي، وستكون هناك دائمًا تهديداتٌ وحلولٌ جديدة، والكتاب يضع الأساس كي تفهم مشهد أمن الشبكات وهو يتطوّر باستمرار.",
+      "reveal_at": "auto",
+      "duration": 39.5
+    },
+    {
+      "template": "closing",
+      "id": "network-security-preface-p06",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مبادئ تصميم الشبكات",
+      "title_en": "Chapter 2. Design Principles",
+      "title_px": 96,
+      "byline": "الفصل الثاني · مبادئ تصميم الشبكات",
+      "url": "/book/network-security/principles/index/",
+      "note": "Network Security: A Systems Approach — Peterson & Davie (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+      "narration": "بهذا تنتهي المقدمة. وفي الفصل الثاني نبدأ من المبادئ: ما الذي يجعل تصميماً آمناً، وكيف يظهر المبدأ نفسه في أنظمةٍ مختلفة.",
+      "reveal_at": "auto",
+      "duration": 13.6
+    }
+  ]
+}

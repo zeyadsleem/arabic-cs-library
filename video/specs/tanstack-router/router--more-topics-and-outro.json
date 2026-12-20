@@ -1,0 +1,99 @@
+{
+  "id": "tanstack-router/router--more-topics-and-outro",
+  "book": "tanstack-router",
+  "title": "More Topics & Outro (الختام: حصاد الدورة والمواضيع التالية)",
+  "head_left": "TanStack Router (دورة الموجّه الآمن)",
+  "head_right": "Router chapter · Lesson 34 (الدرس الرابع والثلاثون)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "ts-router-more-topics-and-outro-p01",
+      "kicker": "الحصاد",
+      "kicker_en": "The harvest",
+      "title": "ما صار إليه التطبيق",
+      "title_en": "What the application became",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "شجرة يولّدها نظام الملفات",
+        "وتخطيطات تعرض أبناءها",
+        "ومُحمِّلات تجلب قبل التصيير"
+      ],
+      "reveal_at": "auto",
+      "duration": 22.76,
+      "narration": "التطبيق صار طبقات متراكبة: شجرة يولّدها نظام الملفات، وتخطيطات تعرض أبناءها في منفذ واحد، ومُحمِّلات تجلب البيانات قبل التصيير، وتحقّق من معاملات البحث يجعل العنوان حالة موثوقة، وسياق يمرّر الهوية إلى الشجرة كلها."
+    },
+    {
+      "template": "section",
+      "id": "ts-router-more-topics-and-outro-p02",
+      "kicker": "الحالات",
+      "kicker_en": "The states",
+      "title": "ثلاث حالات لكل مسار",
+      "title_en": "Three states per route",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "انتظار",
+        "وخطأ",
+        "وغياب"
+      ],
+      "reveal_at": "auto",
+      "duration": 23.45,
+      "narration": "لكل مسار ثلاث حالات عرض: انتظار وخطأ وغياب، ولكل واحدة موضع تُعرَّف فيه. ومن فهم هذا التركيب أضاف مسارًا جديدًا في دقائق، لأنه يعرف سلفًا أين يقع كل جزء من الشجرة وأين تُكتب حالته."
+    },
+    {
+      "template": "section",
+      "id": "ts-router-more-topics-and-outro-p03",
+      "kicker": "الباقي",
+      "kicker_en": "What is left",
+      "title": "ما لم تغطّه الدورة",
+      "title_en": "What the course left out",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "قدرات لم تُستعمل بعد",
+        "وتوثيق رسمي يُقرأ",
+        "والخريطة أوسع من الطريق"
+      ],
+      "reveal_at": "auto",
+      "duration": 25.52,
+      "narration": "بقيت قدرات في الموجّه لم تُستعمل في الدورة، منها ما يخص التخزين المؤقت وإعادة الجلب وما يخص التقسيم على الخادم. والعناوين موجودة في التوثيق الرسمي، والخريطة أوسع من الطريق الذي مشيناه، ومن عرف التركيب قرأ الباقي وحده."
+    },
+    {
+      "template": "closing",
+      "id": "ts-router-more-topics-and-outro-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "أتممت الكتاب",
+      "title_en": "You finished the book",
+      "title_px": 96,
+      "byline": "TanStack Router Full Course",
+      "url": "/book/tanstack-router/",
+      "note": "TanStack Router Full Course — Ali Alaa (المصدر لا يذكر ترخيصًا)",
+      "reveal_at": "auto",
+      "duration": 12.41,
+      "narration": "بهذا تُختم الدورة. وإن أردت أن تعود إلى أوله، فمن صفحة الكتاب تبدأ من الدرس الأول: مقدمة الدورة."
+    }
+  ],
+  "provenance": {
+    "page": "content/tanstack-router/router--more-topics-and-outro.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

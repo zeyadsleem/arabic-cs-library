@@ -1,0 +1,106 @@
+{
+ "id": "hello-algo/chapter_heap--exercises",
+ "book": "hello-algo",
+ "title": "Exercises (تمارين)",
+ "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+ "head_right": "Heap (الكومة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/hello-algo/chapter_heap--exercises.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "hello-algo-heap--exercises-p01",
+   "kicker": "مراجعة المفاهيم",
+   "kicker_en": "Concept review",
+   "title": "الإدراج والعلاقات",
+   "title_en": "Insertion and relations",
+   "items": [
+    "أدخل عشرة في كومة عظمى من خمسة",
+    "وافحص علاقات الأب والابن في كومة صغرى",
+    "واحتفظ بأكبر ثلاثة أعداد من تدفّق"
+   ],
+   "narration": "المراجعة تبدأ بكومة عظمى ممثّلة بمصفوفة من خمسة عناصر، وتطلب إدراج العدد عشرة فيها ومتابعة صعوده حتى يستقر، ثم تفحص كومة صغرى وتسأل هل يخالف أي أب ابنه. وتنتهي بتدفّق من خمسة أعداد وكومة صغرى لا تحتفظ بأكثر من ثلاثة، مع كتابة ما يبقى فيها بعد كل عدد.",
+   "duration": 33.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-heap--exercises-p02",
+   "kicker": "الإجابات",
+   "kicker_en": "The answers",
+   "title": "الصعود والتبديل",
+   "title_en": "Sift up and swap",
+   "items": [
+    "فهرس الأب يُحسب من فهرس الابن",
+    "والعشرة أكبر من أبيها فتصعد",
+    "والابن الأيمن قد لا يكون موجودًا"
+   ],
+   "narration": "فهرس الأب يُحسب بطرح واحد من فهرس الابن ثم القسمة على اثنين، فيصعد العنصر الجديد ما دام أكبر من أبيه في الكومة العظمى. والابن الأيمن قد لا يكون موجودًا أصلًا إذا كان فهرسه خارج طول المصفوفة، فلا يُقارن به. وفي الاحتفاظ بأكبر ثلاثة تُحذف أصغر قيمة كلما تجاوز الحجم ثلاثة، فتبقى القيم الكبرى وحدها.",
+   "duration": 37.24,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-heap--exercises-p03",
+   "kicker": "التمارين البرمجية",
+   "kicker_en": "Programming exercises",
+   "title": "العنصر الأكبر بالمرتبة k",
+   "title_en": "The kth largest element",
+   "items": [
+    "أعد العنصر الذي يقع في الموضع k",
+    "لو رُتّبت المصفوفة تنازليًا",
+    "بكومة صغرى لا تتجاوز حجم k"
+   ],
+   "narration": "التمرين يطلب العنصر الأكبر بالمرتبة k في مصفوفة أعداد صحيحة، أي الذي سيقع في الموضع k لو رُتّبت من الأكبر إلى الأصغر. والحل المطلوب يستعمل كومة صغرى لا يتجاوز حجمها k، فأكبر k عددًا هو أصغرها بينها، ويكون عنصرها العلوي هو الجواب بعد انتهاء الاجتياز.",
+   "duration": 31.03,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-heap--exercises-p04",
+   "kicker": "الطريق",
+   "kicker_en": "The way in",
+   "title": "كومة بحجم k",
+   "title_en": "A heap of size k",
+   "items": [
+    "أكبر k عددًا هو أصغرها بينها",
+    "أدرج كل عدد واحذف الأصغر عند التجاوز",
+    "والعنصر العلوي هو الجواب"
+   ],
+   "narration": "الطريق إلى الحل يقوم على ملاحظة واحدة: أكبر k عددًا في المصفوفة هو أصغر هذه المجموعة. فتُدرج الأعداد واحدًا واحدًا في كومة صغرى، وكلما تجاوز الحجم k حُذف العنصر العلوي وهو الأصغر فيها، وفي النهاية يحمل العنصر العلوي الجواب دون ترتيب المصفوفة كاملة.",
+   "duration": 29.66,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hello-algo-heap--exercises-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الرسم البياني",
+   "title_en": "Graph",
+   "title_px": 88,
+   "byline": "الفصل التاسع · الرسم البياني",
+   "url": "/book/hello-algo/chapter_graph/index/",
+   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
+   "narration": "في الفصل التالي الرسم البياني: رؤوس وأضلاع تصف شبكة.",
+   "reveal_at": "auto",
+   "duration": 6.21
+  }
+ ]
+}

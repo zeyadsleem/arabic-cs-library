@@ -1,0 +1,184 @@
+{
+ "id": "effective-go/embedding",
+ "book": "effective-go",
+ "title": "Embedding (الدمج)",
+ "head_left": "Effective Go (دليل الكتابة الفعّالة)",
+ "head_right": "One lesson per section (درس لكل قسم)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 5.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "الفصل الثالث عشر · الدمج",
+   "eyebrow_en": "Chapter 13 · Embedding",
+   "title": "الدمج",
+   "title_en": "Embedding",
+   "title_px": 118,
+   "byline": "Effective Go · The Go Authors",
+   "lede": "لا وراثة في اللغة، لكن التضمين يستعير التنفيذ ويُرقّي السلوك.",
+   "stats": [
+    {
+     "value": "2",
+     "label": "ما يُضمَّن: بنية أو واجهة"
+    },
+    {
+     "value": "0",
+     "label": "وراثة قائمة على الأنواع"
+    }
+   ],
+   "id": "effective-go-embedding-p01",
+   "reveal_at": "auto",
+   "narration": "قسم الدمج يبدأ بنفي صريح: لا توفّر اللغة مفهوم الوراثة المعتاد القائم على الأنواع، لكنها تملك القدرة على استعارة أجزاء من تنفيذ ما بتضمين الأنواع داخل بنية أو واجهة. والفرق بين الاستعارة والوراثة هو ما يُفهم من هذا القسم كله.",
+   "duration": 27.59
+  },
+  {
+   "template": "section",
+   "kicker": "لا وراثة",
+   "kicker_en": "No inheritance",
+   "title": "استعارة التنفيذ",
+   "title_en": "Borrowing behaviour",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "لا وراثة قائمة على الأنواع",
+    "التضمين داخل بنية أو واجهة",
+    "والسلوك يُرقّى إلى الحاوي"
+   ],
+   "id": "effective-go-embedding-p02",
+   "reveal_at": "auto",
+   "narration": "التضمين ليس وراثة: لا توجد أنواع أب وابن، ولا تعدد، ولا شجرة أصناف. يوجد نوع يُضمَّن داخل آخر، فتُرقّى حقوله وطرائقه إلى الحاوي، فيصل إليها من يستخدم الحاوي مباشرةً كأنها حقوله. والعلاقة علاقة تركيب لا علاقة نسب.",
+   "duration": 25.52
+  },
+  {
+   "template": "section",
+   "kicker": "الواجهات",
+   "kicker_en": "Interfaces",
+   "title": "واجهة من واجهتين",
+   "title_en": "An interface from two",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "قارئ وكاتب",
+    "الدمج يذكرهما بأسمائهما",
+    "وأوضح من تكرار التوقيعات"
+   ],
+   "id": "effective-go-embedding-p03",
+   "reveal_at": "auto",
+   "narration": "تضمين الواجهات أمر بسيط جدًا: واجهة تجمع القارئ والكاتب تُعرَّف بذكر الواجهتين بأسمائهما داخل جسمها، بدل إعادة كتابة التوقيعات. والنتيجة نفسها، لكن الشكل أوضح لأنه يقول من أين جاءت الطرائق، ويجعل تعديل إحدى الواجهتين ينتقل إلى الجامعة تلقائيًا.",
+   "duration": 26.21
+  },
+  {
+   "template": "section",
+   "kicker": "البنى",
+   "kicker_en": "Structs",
+   "title": "حقول مرقّاة",
+   "title_en": "Promoted fields",
+   "title_px": 104,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "النوع المُضمَّن بلا اسم حقل",
+    "حقوله تُرقّى للحاوي",
+    "والمسار الكامل يبقى متاحًا"
+   ],
+   "id": "effective-go-embedding-p04",
+   "reveal_at": "auto",
+   "narration": "في البنية يُكتب النوع المُضمَّن بلا اسم حقل، فتُرقّى حقوله إلى الحاوي: تصل إليها مباشرةً، ويبقى المسار الكامل متاحًا لمن يريد الوضوح أو لمن يحتاج إلى رفع التباس بين حقلين بالاسم نفسه في نوعين مُضمَّنين.",
+   "duration": 24.14
+  },
+  {
+   "template": "section",
+   "kicker": "الطرائق",
+   "kicker_en": "Methods",
+   "title": "طرائق تُستعار",
+   "title_en": "Methods borrowed",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "طريقة النوع المُضمَّن تُنادى",
+    "والحاوي يشارك في عقوده",
+    "بلا سطر إضافي"
+   ],
+   "id": "effective-go-embedding-p05",
+   "reveal_at": "auto",
+   "narration": "الطرائق تُرقّى كذلك، فيُنادى على الحاوي ما عُرِّف على النوع المُضمَّن، ويشارك الحاوي في العقود التي يُحقّقها ذلك النوع بلا سطر إضافي. وهنا تظهر الفائدة العملية: نوع جديد يحصل على سلوك كامل بمجرد أن يُضمّن النوع الذي يملكه.",
+   "duration": 26.21
+  },
+  {
+   "template": "section",
+   "kicker": "الحدّ",
+   "kicker_en": "The limit",
+   "title": "ليس وراثة",
+   "title_en": "Not inheritance",
+   "title_px": 104,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "لا تعدد ولا تجاوز كامل",
+    "النوع المُضمَّن يبقى نوعه",
+    "والتصميم يبدأ من التركيب"
+   ],
+   "id": "effective-go-embedding-p06",
+   "reveal_at": "auto",
+   "narration": "الحدّ الذي يجب أن يُفهم: النوع المُضمَّن يبقى نوعه، فلا يُستبدل به في كل موضع، ولا توجد دالة تُستدعى على الحاوي فتُنفّذ نسخة النوع المُضمَّن كما في التجاوز الحقيقي. والتصميم يبدأ من التركيب: ضمّن ما تحتاجه، ولا تبنِ سلاسل عميقة.",
+   "duration": 27.59
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "Takeaway",
+   "title": "التركيب أولًا",
+   "title_en": "Composition first",
+   "title_px": 96,
+   "items": [
+    "ضمّن ما تحتاجه",
+    "لا تبنِ سلاسل عميقة",
+    "وواجهة صغيرة تُركَّب بسهولة"
+   ],
+   "id": "effective-go-embedding-p07",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "الخلاصة أنّ التركيب هو الأداة: يُضمَّن ما تحتاجه من سلوك، ويُبنى النوع الجديد من أجزاء صغيرة واضحة. والسلاسل العميقة تُنتج أنواعًا يعرف كل منها القليل عن غيره، ويصبح من الصعب معرفة أي طريقة تُنفَّذ عند نداء واحد على الحاوي.",
+   "duration": 26.9
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التزامن",
+   "title_en": "Concurrency",
+   "title_px": 88,
+   "byline": "الصفحة التالية · التزامن",
+   "url": "/book/effective-go/concurrency/index/",
+   "note": "Go الفعّالة — The Go Authors (CC BY 4.0) · الترجمة العربية · creativecommons.org/licenses/by/4.0",
+   "id": "effective-go-embedding-p08",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18,
+   "narration": "فإن أردت أن ترى كيف تُمرَّر القيم بين المهام بدل مشاركتها، فالقسم التالي عن التزامن.",
+   "duration": 10.34,
+   "keep_headline": true
+  }
+ ],
+ "provenance": {
+  "page": "content/effective-go/embedding--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent",
+  "closing_card_corrected": "Closing card corrected on 20 Dec 2026 from the film itself: the film prints the destination card - title, English title, byline and url all name the next page - and this spec carried the page-sourced \"from X to Y\" card with the source url instead. Three fields replaced and keep_headline set, because the film prints the headline and the byline as two blocks. The card still differs from the film in size and position by the pixel gate's measure, which is the closing template against these older films, not this card."
+ },
+ "version": 1
+}

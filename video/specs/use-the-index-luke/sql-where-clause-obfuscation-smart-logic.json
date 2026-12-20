@@ -26,6 +26,7 @@
     {
       "template": "title",
       "id": "use-the-index-luke-sql-where-clause-obfuscation-smart-logic-p01",
+      "duration": 19.31,
       "eyebrow": "أذكى طريقة لإبطاء SQL",
       "eyebrow_en": "The cleverest way to slow SQL",
       "title": "المنطق الذكي",
@@ -49,6 +50,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-where-clause-obfuscation-smart-logic-p02",
+      "duration": 22.07,
       "kicker": "الممارسة",
       "kicker_en": "The habit",
       "title": "شرط لكل حقل",
@@ -67,6 +69,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-where-clause-obfuscation-smart-logic-p03",
+      "duration": 22.07,
       "kicker": "المثال",
       "kicker_en": "The one-statement query",
       "title": "ثلاثة شروط في جملة",
@@ -86,6 +89,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-where-clause-obfuscation-smart-logic-p04",
+      "duration": 20,
       "kicker": "السبب",
       "kicker_en": "Why nothing works",
       "title": "خطة تخدم أسوأ حالة",
@@ -104,6 +108,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-where-clause-obfuscation-smart-logic-p05",
+      "duration": 17.24,
       "kicker": "الثمن",
       "kicker_en": "The cost",
       "title": "ذاكرة الخطط لا تنقذ",
@@ -122,6 +127,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-where-clause-obfuscation-smart-logic-p06",
+      "duration": 18.62,
       "kicker": "البديل",
       "kicker_en": "The alternative",
       "title": "ابنِ الجملة بحسب الشروط",
@@ -140,6 +146,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-where-clause-obfuscation-smart-logic-p07",
+      "duration": 15.86,
       "kicker": "القاعدة",
       "kicker_en": "The rule",
       "title": "استخدم الديناميكي",
@@ -158,6 +165,7 @@
     {
       "template": "takeaway",
       "id": "use-the-index-luke-sql-where-clause-obfuscation-smart-logic-p08",
+      "duration": 14.48,
       "eyebrow": "الدرس الباقي",
       "eyebrow_en": "The lesson that stays",
       "title": "الذكاء خارج البند",

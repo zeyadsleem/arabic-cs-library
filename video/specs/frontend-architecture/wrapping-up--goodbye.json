@@ -1,0 +1,99 @@
+{
+ "id": "frontend-architecture/wrapping-up--goodbye",
+ "book": "frontend-architecture",
+ "title": "Goodbye...? (إلى اللقاء…؟)",
+ "head_left": "Frontend Architecture (معمارية الواجهات الأمامية)",
+ "head_right": "Wrapping Up · Lesson 38 (الختام · الدرس الثامن والثلاثون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/frontend-architecture/wrapping-up--goodbye.md",
+  "narration_source": "Written from that page's own Arabic transcript; every card line is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "fea-wrapping-up--goodbye-p01",
+   "kicker": "الختام",
+   "kicker_en": "The end",
+   "title": "وصلنا إلى النهاية",
+   "title_en": "The end",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "شكر على المشاهدة",
+    "وأمل أن تكونوا استمتعتم",
+    "وتعلّمتم ما تستخدمونه"
+   ],
+   "narration": "فعلناها، وصلنا إلى نهاية الكورس. شكرًا جزيلًا على المشاهدة وعلى بقائكم حتى النهاية. والأمل أن تكونوا تعلمتم أمورًا جديدة تستطيعون استخدامها في مشاريعكم لبناء تطبيقات واجهات أمامية أكثر متانة وأكثر قابلية للتوسّع. فالغاية كانت ما بعد الكورس.",
+   "reveal_at": "auto",
+   "duration": 12.0
+  },
+  {
+   "template": "section",
+   "id": "fea-wrapping-up--goodbye-p02",
+   "kicker": "الاستبيان",
+   "kicker_en": "The survey",
+   "title": "سؤالان",
+   "title_en": "Two questions",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "استبيان قصير في الوصف",
+    "أحدهما عن الاتجاه القادم",
+    "فالمشاركة تحدّد ما يأتي"
+   ],
+   "narration": "قبل أن ننتهي ثمّة استبيان قصير جدًّا في الوصف، له سؤالان، أحدهما عن مساعدته في تحديد أين يتجه بعد ذلك. فأحد الاتجاهات تغطية مفاهيم معمارية أكثر تقدمًا على مستوى التفصيل نفسه، لكنها تغطي أدوات وتقنيات وأنشطة لمشاريع وفرق أكبر. فالمشاركة تحدّد المحتوى القادم.",
+   "reveal_at": "auto",
+   "duration": 12.0
+  },
+  {
+   "template": "section",
+   "id": "fea-wrapping-up--goodbye-p03",
+   "kicker": "ما بعده",
+   "kicker_en": "What comes next",
+   "title": "التقدّم خطوة",
+   "title_en": "One step further",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "مفاهيم أكثر تقدمًا",
+    "وفرق ومشاريع أكبر",
+    "وبالمستوى نفسه من التفصيل"
+   ],
+   "narration": "الاتجاه الذي يصفه المؤلف هو الخطوة التالية الطبيعية: مفاهيم معمارية أكثر تقدمًا، وأدوات وتقنيات للتعامل مع مشاريع وفرق أكبر، بالمستوى نفسه من التفصيل العالي. فالكورس يبني أساسًا ويترك الباب مفتوحًا. ومن أتمّه عرف أين يقف وأين يذهب.",
+   "reveal_at": "auto",
+   "duration": 12.0
+  },
+  {
+   "template": "closing",
+   "id": "fea-wrapping-up--goodbye-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أساسيات معمارية الواجهات الأمامية",
+   "title_en": "Frontend Architecture",
+   "title_px": 88,
+   "byline": "الدرس التالي · أساسيات معمارية الواجهات الأمامية",
+   "url": "/book/frontend-architecture/",
+   "note": "أساسيات معمارية الواجهات الأمامية — ماكسي فيريرا، المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+   "narration": "بهذا نصل إلى آخر الكورس، ونعود إلى صفحته الأولى.",
+   "reveal_at": "auto",
+   "duration": 7
+  }
+ ]
+}

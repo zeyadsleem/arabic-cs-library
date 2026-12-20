@@ -1,0 +1,83 @@
+{
+  "id": "ahastack/faq-real-world--index",
+  "book": "ahastack",
+  "title": "Will it work in the real world? (هل يعمل في العالم الحقيقي؟)",
+  "head_left": "The AHA Stack (حزمة الويب الحديثة)",
+  "head_right": "FAQ (الأسئلة الشائعة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "kicker": "السؤال",
+      "kicker_en": "The question",
+      "title": "هل يعمل في العالم الحقيقي؟",
+      "title_en": "Will it work in the real world?",
+      "title_px": 84,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "الجواب القصير: أنت ستخبرني",
+        "وفي الصورة تطبيق حقيقي مبنيّ بالحزمة",
+        "وتغريدة ديف هاينسون عن الموضوع"
+      ],
+      "narration": "هذا سؤال يتكرّر: هل تعمل حزمة بهذه البساطة في العالم الحقيقي؟ وجواب المؤلف ليس عرضًا ولا وعدًا: أنت ستخبرني. والدليل الذي يقدّمه صورة تطبيق حقيقي مبنيّ بالحزمة، وإشارة إلى تغريدة لديف هاينسون كتبها عن الموضوع نفسه.",
+      "reveal_at": "auto",
+      "id": "faq-real-world--index-p01",
+      "duration": 23
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "الخلاصة",
+      "eyebrow_en": "In summary",
+      "title": "دليل لا وعد",
+      "title_en": "Evidence, Not a Promise",
+      "title_px": 88,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "التطبيق الحقيقي هو الحكم",
+        "والصورة دليل يُرى لا يُوصف",
+        "والنقاش العام مفتوح لمن يريد"
+      ],
+      "narration": "الخلاصة: السؤال عن العالم الحقيقي لا يُجاب بالكلام، بل بتطبيق يعمل. فالصورة هنا دليل، والتغريدة نقاش مفتوح. ومن يريد حكمًا يبني شيئًا صغيرًا ويحكم بنفسه.",
+      "reveal_at": "auto",
+      "id": "faq-real-world--index-p02",
+      "duration": 16
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "هل يتوسّع؟",
+      "title_en": "Does it scale?",
+      "title_px": 88,
+      "byline": "",
+      "url": "/book/ahastack/faq-scale/index/",
+      "note": "The AHA Stack (Astro + htmx + Alpine.js) — Flavio Copes",
+      "narration": "السؤال التالي في الأسئلة الشائعة: هل يتوسّع هذا؟",
+      "reveal_at": "auto",
+      "id": "faq-real-world--index-p03",
+      "duration": 5
+    }
+  ],
+  "provenance": {
+    "page": "content/ahastack/faq-real-world--index.md",
+    "page_commit": "97b2d56272de2d1f80ed37b62c3268f5dbe83002",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent",
+    "durations_source": "plan, not a measurement: no film exists for this page, so each duration is the narration's word count at 1.55 words a second, the rate measured on this book's own film(s)",
+    "note": "The book's numbering skips this page: faq-why is chapter 14 and faq-scale is chapter 15, so a chapter number here would collide with faq-scale. The running head names the section the page belongs to instead of inventing a number. ahastack's own film (faq-why) gives the rate: 302 words over 194.9 s."
+  },
+  "version": 1
+}

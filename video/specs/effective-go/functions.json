@@ -1,0 +1,182 @@
+{
+ "id": "effective-go/functions",
+ "book": "effective-go",
+ "title": "Functions (الدوال)",
+ "head_left": "Effective Go (دليل الكتابة الفعّالة)",
+ "head_right": "One lesson per section (درس لكل قسم)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 5.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "الفصل السابع · الدوال",
+   "eyebrow_en": "Chapter 7 · Functions",
+   "title": "الدوال",
+   "title_en": "Functions",
+   "title_px": 118,
+   "byline": "Effective Go · The Go Authors",
+   "lede": "عوائد متعددة تُغني عن القيم الرمزية، وتأجيل ينفّذ عند العودة.",
+   "stats": [
+    {
+     "value": "2",
+     "label": "قيمة وخطأ في توقيع"
+    },
+    {
+     "value": "1",
+     "label": "قاعدة للتأجيل"
+    }
+   ],
+   "id": "effective-go-functions-p01",
+   "reveal_at": "auto",
+   "narration": "قسم الدوال يبدأ من ميزة غير معتادة: الدوال والطرائق تستطيع أن تُرجع عوائد متعددة. وهذه الصيغة تُحسّن أعرافًا متعثّرة في لغات قديمة، مثل إرجاع قيمة سالبة تدلّ على نهاية الملف، أو تعديل وسيط مُمرَّر بالعنوان لتقليد معامل مرجعي.",
+   "duration": 26.21
+  },
+  {
+   "template": "section",
+   "kicker": "العوائد",
+   "kicker_en": "Returns",
+   "title": "قيمة وخطأ",
+   "title_en": "A value and an error",
+   "title_px": 104,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "الدالة تُعيد عددًا وخطأً",
+    "العدد المكتوب يقول كم",
+    "والخطأ يقول لماذا توقّف"
+   ],
+   "id": "effective-go-functions-p02",
+   "reveal_at": "auto",
+   "narration": "في لغات قديمة يُشير خطأ الكتابة بعدد سالب مع إخفاء رمز الخطأ في موضع آخر. أما هنا فتستطيع دالة الكتابة أن تُعيد عددًا وخطأً معًا: نعم كُتبت بعض البايتات لكن ليس كلّها لأن الجهاز امتلأ. والعدد يقول كم، والخطأ يقول لماذا توقّف، والقارئ يرى الاحتمالين في توقيع واحد.",
+   "duration": 33.1
+  },
+  {
+   "template": "section",
+   "kicker": "بدل المؤشر",
+   "kicker_en": "Instead of a pointer",
+   "title": "لا وسيط مُعدَّل",
+   "title_en": "No out-parameter",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "لا تمرير مؤشر لقيمة إرجاع",
+    "الدالة تُعيد القيمة والموضع التالي",
+    "الاستدعاء يُقرأ بلا وسيط مُعدَّل"
+   ],
+   "id": "effective-go-functions-p03",
+   "reveal_at": "auto",
+   "narration": "ينتج عن الأسلوب نفسه الاستغناء عن تمرير مؤشر إلى قيمة إرجاع لتقليد معامل مرجعي. فدالة تقرأ عددًا من موضع في شريحة بايت تُعيد العدد والموضع التالي معًا، فيقرأ المستدعي النتيجة كاملة في سطر واحد بدل أن يمرّر متغيّرًا يُعدَّل داخلها ويأمل أن يكون قد تغيّر.",
+   "duration": 31.03
+  },
+  {
+   "template": "section",
+   "kicker": "الأسماء",
+   "kicker_en": "Named results",
+   "title": "عودة مجرّدة",
+   "title_en": "A bare return",
+   "title_px": 104,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "تُهيّأ قبل التنفيذ",
+    "عودة مجرّدة تُخفي ما يُعاد",
+    "الصريح أوضح في دالة طويلة"
+   ],
+   "id": "effective-go-functions-p04",
+   "reveal_at": "auto",
+   "narration": "يمكن تسمية قيم الإرجاع فتُهيّأ بقيمها الصفرية قبل التنفيذ، ويمكن أن تنتهي الدالة بعودة مجرّدة. وهي مفيدة في دالة قصيرة، لكنها في دالة طويلة تُخفي ما يُعاد، لأن القارئ يرى كلمة عودة وحدها فيعود إلى أول الدالة ليعرف القيم ثم يتتبّعها في الجسم كله.",
+   "duration": 30.34
+  },
+  {
+   "template": "section",
+   "kicker": "التأجيل",
+   "kicker_en": "Defer",
+   "title": "يُنفَّذ عند العودة",
+   "title_en": "Runs on return",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "يُدفع إلى مكدّس الدالة",
+    "يُنفَّذ عند العودة بترتيب معاكس",
+    "يُنفَّذ حتى عند التوقّف"
+   ],
+   "id": "effective-go-functions-p05",
+   "reveal_at": "auto",
+   "narration": "التأجيل يؤجّل تنفيذ تعبير إلى ما بعد عودة الدالة، ويُدفع إلى مكدّس خاص بها يُفرَّغ بترتيب معاكس، فآخر ما دُفع أول ما يُنفَّذ. وقيمته العملية أنه يُنفَّذ حتى حين تتوقّف الدالة في منتصفها، فسطر الإغلاق المكتوب بعد سطر الفتح مباشرة لا يُنسى أبدًا.",
+   "duration": 29.66
+  },
+  {
+   "template": "section",
+   "kicker": "الوسائط",
+   "kicker_en": "Arguments",
+   "title": "وسائط متغيّرة",
+   "title_en": "Variadic arguments",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "وسائط متغيّرة تُجمع في قطاع",
+    "المعامل الأول ثابت",
+    "النداء يمرّر ما يشاء بعدها"
+   ],
+   "id": "effective-go-functions-p06",
+   "reveal_at": "auto",
+   "narration": "الوسائط المتغيّرة تسمح لدالة أن تقبل عددًا غير محدّد من القيم من نوع واحد، فتُجمع كلها في قطاع داخل الدالة، ويبقى المعامل الأول ثابتًا. وهذا ما يجعل دوال الطباعة والتحقق مريحة، لكنه يفقد المترجم القدرة على فحص العدد، فمن يمرّر عددًا خاطئًا لا يعرف إلا وقت التشغيل.",
+   "duration": 32.41
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "Takeaway",
+   "title": "التوقيع يعلن",
+   "title_en": "The signature declares",
+   "title_px": 104,
+   "items": [
+    "التوقيع يقول ما يمكن أن يفشل",
+    "القارئ يرى الاحتمالين",
+    "لا شيء يحدث خلف ظهره"
+   ],
+   "id": "effective-go-functions-p07",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "الخلاصة أنّ العوائد المتعددة تجعل التوقيع يعلن ما يمكن أن يفشل: من يقرأ اسم الدالة وتوقيعها يعرف أنها قد تُعيد خطأً، فلا ينسى فحصه. وهذا هو الفرق الجوهري عن الاستثناءات، حيث يقع الخطأ خلف ظهر القارئ ولا يظهر في التوقيع أبدًا.",
+   "duration": 28.28
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "من الدالة إلى البيانات",
+   "title_en": "From functions to data",
+   "title_px": 88,
+   "byline": "Effective Go · The Go Authors",
+   "url": "https://go.dev/doc/effective_go",
+   "note": "Go الفعّالة — The Go Authors (CC BY 4.0) · الترجمة العربية · creativecommons.org/licenses/by/4.0",
+   "id": "effective-go-functions-p08",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18,
+   "narration": "فإن أردت أن ترى كيف تُخصَّص البيانات وتُهيّأ في اللغة، فالقسم التالي عن البيانات.",
+   "duration": 9.66
+  }
+ ],
+ "provenance": {
+  "page": "content/effective-go/functions--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

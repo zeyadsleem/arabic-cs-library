@@ -26,6 +26,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--instructions-that-wire-the-agent-in-p01",
+      "duration": 47.59,
       "kicker": "القاعدة",
       "kicker_en": "The rule",
       "title": "ما لا يستطيع الوكيل فعله لا يُكتب",
@@ -41,6 +42,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--instructions-that-wire-the-agent-in-p02",
+      "duration": 40.69,
       "kicker": "البديل",
       "kicker_en": "The alternative",
       "title": "أمر ومسار وواجهة",
@@ -56,6 +58,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--instructions-that-wire-the-agent-in-p03",
+      "duration": 42.07,
       "kicker": "المرتكز",
       "kicker_en": "The anchor",
       "title": "ما معنى النجاح هنا",
@@ -71,6 +74,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--instructions-that-wire-the-agent-in-p04",
+      "duration": 45.52,
       "kicker": "الحدود",
       "kicker_en": "The limits",
       "title": "الأذونات لا النثر",
@@ -86,6 +90,7 @@
     {
       "template": "closing",
       "id": "kinney-self-testing-ai-agents--instructions-that-wire-the-agent-in-p05",
+      "duration": 8.97,
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "الحل",

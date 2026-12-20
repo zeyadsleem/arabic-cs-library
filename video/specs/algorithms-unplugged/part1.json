@@ -1,0 +1,133 @@
+{
+  "id": "algorithms-unplugged/part1",
+  "book": "algorithms-unplugged",
+  "title": "Part I: Searching and Sorting (الجزء الأول: البحث والترتيب)",
+  "head_left": "Algorithms Unplugged (الخوارزميات بدون حاسوب)",
+  "head_right": "Part one (الجزء الأول)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 9.0
+  },
+  "provenance": {
+    "page": "content/algorithms-unplugged/part1--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "algorithms-unplugged-part1-p01",
+      "eyebrow": "الجزء الأول · البحث والترتيب",
+      "eyebrow_en": "Part one · Searching and sorting",
+      "title": "البحث والترتيب",
+      "title_en": "Searching and Sorting",
+      "title_px": 116,
+      "byline": "Martin Dietzfelbinger · Christian Scheideler",
+      "lede": "الجزء الأول كله عن سؤال واحد: ما الذي نعنيه بكلمة سريع، وما مدى السرعة التي نستطيع بها ترتيب الأشياء وإيجادها؟",
+      "stats": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الجزء الأول كله عن سؤال واحد: ما الذي نعنيه بكلمة سريع، وما مدى السرعة التي نستطيع بها ترتيب الأشياء وإيجادها؟ السؤال يبدو بسيطًا، لكن الجواب عنه هو ما يفصل بين خوارزمية تُنجز العمل وأخرى تنهار حين يكبر العدد."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-part1-p02",
+      "kicker": "البداية",
+      "kicker_en": "The start",
+      "title": "الترتيب قبل البحث",
+      "title_en": "Sorting before searching",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "كل طفل يعرف أن الأشياء تُوجد أسهل إذا بقيت مرتّبة، لكن الترتيب عند البشر تقسيم إلى فئات ومواضع ثابتة، وعند الحاسوب عمل يُقاس بعدد المقارنات والتبديلات، لا بالثواني ولا بالقوة، لا بعدد الثواني."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-part1-p03",
+      "kicker": "الفصول 1 إلى 5",
+      "kicker_en": "Chapters 1 to 5",
+      "title": "من البحث إلى الترتيب الطوبولوجي",
+      "title_en": "From searching to topological sorting",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الفصول الخمسة الأولى تتدرّج: البحث الثنائي في مجموعة مرتّبة، ثم ترتيب بسيط بالمقارنة والتبديل، ثم خوارزميات ترتيب سريعة، ثم ترتيب متوازٍ يعمل فيه أكثر من مساعد في وقت واحد، ثم ترتيب طوبولوجي للمهام المترابطة."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-part1-p04",
+      "kicker": "الفصل 6",
+      "kicker_en": "Chapter 6",
+      "title": "البحث داخل النصوص",
+      "title_en": "Searching inside texts",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "ثم نعود إلى البحث في الفصل السادس، لكن داخل النصوص: هل ترد سلسلة معيّنة في نصّ ما؟ الإنسان يفعلها بسهولة، أما تصميم بحث فعّال للحاسوب فليس سهلًا، لأن النصّ قد يكون ملايين الرموز."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-part1-p05",
+      "kicker": "الفصول 7 إلى 10",
+      "kicker_en": "Chapters 7 to 10",
+      "title": "عوالم لا تُفحص كاملة",
+      "title_en": "Worlds you cannot survey whole",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "بقية الجزء في عوالم لا تُفحص كاملة: متاهة تُحلّ بالبحث بالعمق أولًا، ومتاهة ببوصلة وحدها تحلّها خوارزمية Pledge، ثم كشف الحلقات في شبكة علاقات، ثم PageRank في الشبكة العنكبوتية العالمية، حيث الصفحة الأكثر صلة ليست الأكثر ذكرًا."
+    },
+    {
+      "template": "takeaway",
+      "id": "algorithms-unplugged-part1-p06",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "ما يبقى",
+      "title_en": "What stays",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": "list",
+      "note": "بقية الجزء الأول: عشرة فصول تبدأ بالبحث الثنائي وتنتهي بمحركات البحث.",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "خلاصة الجزء: الترتيب شرط للبحث السريع، والسرعة تُقاس بعدد الخطوات لا بالثواني، وكل فصل يضيف أداة على التي قبله، حتى نصل إلى محركات البحث."
+    },
+    {
+      "template": "closing",
+      "id": "algorithms-unplugged-part1-p07",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "البحث الثنائي",
+      "title_en": "Binary Search",
+      "title_px": 96,
+      "byline": "القسم التالي · البحث الثنائي",
+      "url": "/book/algorithms-unplugged/ch01_binary_search/index/",
+      "note": "Algorithms Unplugged — Berthold Vöcking, Helmut Alt, Martin Dietzfelbinger, Rüdiger Reischuk, Christian Scheideler, Heribert Vollmer, Dorothea Wagner (editors)",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "نبدأ بالبحث الثنائي، وهو أول خوارزمية في الكتاب وأوضحها: رفّ مرتّب وقرص مفقود، وفكرة واحدة تُقصّر البحث إلى قفزات قليلة، ثم تعود في الفصول التالية أداةً جاهزة."
+    }
+  ]
+}

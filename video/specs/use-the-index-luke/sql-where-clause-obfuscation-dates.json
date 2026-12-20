@@ -26,6 +26,7 @@
     {
       "template": "title",
       "id": "use-the-index-luke-sql-where-clause-obfuscation-dates-p01",
+      "duration": 15.17,
       "eyebrow": "أكثرها شيوعًا",
       "eyebrow_en": "The commonest one",
       "title": "أنواع التاريخ",
@@ -49,6 +50,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-where-clause-obfuscation-dates-p02",
+      "duration": 20.69,
       "kicker": "الممارسة الشائعة",
       "kicker_en": "The usual habit",
       "title": "TRUNC على الطرفين",
@@ -68,6 +70,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-where-clause-obfuscation-dates-p03",
+      "duration": 19.31,
       "kicker": "السبب",
       "kicker_en": "Why it fails",
       "title": "التعبير ليس العمود",
@@ -86,6 +89,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-where-clause-obfuscation-dates-p04",
+      "duration": 23.45,
       "kicker": "الحل الأول",
       "kicker_en": "Index the expression",
       "title": "فهرس على TRUNC",
@@ -105,6 +109,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-where-clause-obfuscation-dates-p05",
+      "duration": 18.62,
       "kicker": "المشكلة أوسع",
       "kicker_en": "It is not only Oracle",
       "title": "حتى الأنواع الخالصة",
@@ -123,6 +128,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-where-clause-obfuscation-dates-p06",
+      "duration": 17.93,
       "kicker": "الحل العام",
       "kicker_en": "An explicit range",
       "title": "شرط نطاق صريح",
@@ -142,6 +148,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-where-clause-obfuscation-dates-p07",
+      "duration": 20.69,
       "kicker": "تفصيل",
       "kicker_en": "A detail about BETWEEN",
       "title": "الحدّان داخلان",
@@ -160,6 +167,7 @@
     {
       "template": "takeaway",
       "id": "use-the-index-luke-sql-where-clause-obfuscation-dates-p08",
+      "duration": 19.31,
       "eyebrow": "الدرس الباقي",
       "eyebrow_en": "The lesson that stays",
       "title": "اترك العمود كما هو",

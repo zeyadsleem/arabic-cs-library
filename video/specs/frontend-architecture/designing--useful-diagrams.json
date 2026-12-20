@@ -1,0 +1,100 @@
+{
+ "id": "frontend-architecture/designing--useful-diagrams",
+ "book": "frontend-architecture",
+ "title": "Useful Diagrams (مخططات مفيدة)",
+ "head_left": "Frontend Architecture (معمارية الواجهات الأمامية)",
+ "head_right": "Designing · Lesson 23 (التصميم · الدرس الثالث والعشرون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/frontend-architecture/designing--useful-diagrams.md",
+  "narration_source": "Written from that page's own Arabic transcript; every card line is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "fea-designing--useful-diagrams-p01",
+   "kicker": "ما هي",
+   "kicker_en": "What they are",
+   "title": "أدنى من التوثيق",
+   "title_en": "Lower level",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "مخططات أقرب إلى الشيفرة",
+    "تتغيّر وتتقادم بسرعة",
+    "فلا تُستعمل في التوثيق"
+   ],
+   "narration": "أريد أن أتحدث عن أنواع مختلفة من المخططات يمكن أن تكون مفيدة في مرحلة التصميم. وخلافًا للمخططات التي رأيناها سابقًا، هذه أدنى مستوى بكثير وأقرب إلى الشيفرة، فلا يستخدمها المؤلف في التوثيق لأنها تتغير بسرعة أو تتقادم بسرعة. فالمخطط الجيّد هو الذي يعيش بالقدر الذي يعيشه موضوعه.",
+   "reveal_at": "auto",
+   "duration": 12.0
+  },
+  {
+   "template": "section",
+   "id": "fea-designing--useful-diagrams-p02",
+   "kicker": "الأنواع",
+   "kicker_en": "The kinds",
+   "title": "أربعة أنواع",
+   "title_en": "Four kinds",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "مخططات التدفق",
+    "ومخططات الحالة",
+    "ومخططات الفئات",
+    "ومخططات التسلسل"
+   ],
+   "narration": "الأنواع التي يعرضها: مخططات التدفق، ومخططات الحالة، ومخططات الفئات، ومخططات التسلسل. ولكل نوع سؤال يجيب عنه: مسار القرار، أو انتقال الحالة، أو العلاقات بين الأنواع، أو تبادل الرسائل بين الأجزاء. فاختيار النوع يتبع السؤال لا الذوق.",
+   "reveal_at": "auto",
+   "duration": 12.0
+  },
+  {
+   "template": "section",
+   "id": "fea-designing--useful-diagrams-p03",
+   "kicker": "الأدوات",
+   "kicker_en": "Tools",
+   "title": "صيغة نصية",
+   "title_en": "Plain text",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "Mermaid تكتب المخطط نصًّا",
+    "فيدخل مع الشيفرة",
+    "ويُراجع كملف"
+   ],
+   "narration": "لكل نوع صيغة نصية بأداة Mermaid، فيُكتب المخطط نصًّا لا صورة. فالمخطط يدخل مع الشيفرة ويُراجع كملف، ويتغيّر في الطلب نفسه. فالميزة ليست جمال الرسم بل أن المخطط صار جزءًا من العمل لا ملحقًا خارجه.",
+   "reveal_at": "auto",
+   "duration": 12.0
+  },
+  {
+   "template": "closing",
+   "id": "fea-designing--useful-diagrams-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التمرين 4: مخطط التسلسل",
+   "title_en": "Exercise 4: Sequence Diagram",
+   "title_px": 88,
+   "byline": "الدرس التالي · التمرين 4: مخطط التسلسل",
+   "url": "/book/frontend-architecture/designing/exercise-4-sequence-diagram",
+   "note": "أساسيات معمارية الواجهات الأمامية — ماكسي فيريرا، المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+   "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن التمرين 4: مخطط التسلسل.",
+   "reveal_at": "auto",
+   "duration": 7
+  }
+ ]
+}

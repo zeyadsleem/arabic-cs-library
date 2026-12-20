@@ -1,0 +1,182 @@
+{
+ "id": "effective-go/commentary",
+ "book": "effective-go",
+ "title": "Commentary (التعليقات)",
+ "head_left": "Effective Go (دليل الكتابة الفعّالة)",
+ "head_right": "One lesson per section (درس لكل قسم)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 5.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "الفصل الثالث · التعليقات",
+   "eyebrow_en": "Chapter 3 · Commentary",
+   "title": "التعليقات",
+   "title_en": "Commentary",
+   "title_px": 118,
+   "byline": "Effective Go · The Go Authors",
+   "lede": "تعليقان في اللغة، وأحدهما وحده هو التوثيق، والفرق بينهما في موضعه.",
+   "stats": [
+    {
+     "value": "2",
+     "label": "نمطان للتعليق"
+    },
+    {
+     "value": "1",
+     "label": "نمط يصنع التوثيق"
+    }
+   ],
+   "id": "effective-go-commentary-p01",
+   "reveal_at": "auto",
+   "narration": "هذا القسم قصير في الوثيقة لكنه يُحدّد عادة تُرى في كل ملف Go تقريبًا: تعليقان في اللغة، كتلة بنمط قديم وسطر هو القاعدة، وأحدهما وحده يصنع التوثيق حين يوضع في موضعه الصحيح.",
+   "duration": 22.07
+  },
+  {
+   "template": "section",
+   "kicker": "النمطان",
+   "kicker_en": "Two forms",
+   "title": "كتلة وسطر",
+   "title_en": "Block and line",
+   "title_px": 104,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "كتلة بنمط قديم",
+    "تعليق السطر هو القاعدة",
+    "الكتلة للحزمة أو لتعطيل شيفرة"
+   ],
+   "id": "effective-go-commentary-p02",
+   "reveal_at": "auto",
+   "narration": "اللغة توفّر تعليقات كتل بنمط قديم وتعليقات سطر بنمط آخر. وتعليقات السطر هي القاعدة في الشيفرة اليومية، أما تعليقات الكتل فتظهر غالبًا كتعليقات للحزمة، لكنها مفيدة داخل تعبير أو لتعطيل مساحات كبيرة من الشيفرة حين تريد أن تُبقيها في الملف.",
+   "duration": 27.59
+  },
+  {
+   "template": "section",
+   "kicker": "التوثيق",
+   "kicker_en": "Doc comments",
+   "title": "قبل التصريح",
+   "title_en": "Before the declaration",
+   "title_px": 104,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "التعليق الذي يسبق تصريحًا أعلى مستوى",
+    "بلا سطر فارغ بينهما",
+    "هو التوثيق الأساسي للحزمة"
+   ],
+   "id": "effective-go-commentary-p03",
+   "reveal_at": "auto",
+   "narration": "التعليقات التي تسبق التصريحات على المستوى الأعلى، من دون أسطر فارغة بينها وبين التصريح، تُعدّ توثيقًا للتصريح نفسه. وهذه تعليقات التوثيق هي التوثيق الأساسي لأي حزمة أو أمر في Go، ويُبنى عليها كل ما يعرضه التوثيق المولّد، ومن هنا جاءت العادة التي تراها في المكتبة القياسية.",
+   "duration": 31.72
+  },
+  {
+   "template": "section",
+   "kicker": "الموضع",
+   "kicker_en": "The position",
+   "title": "سطر فارغ يغيّر المعنى",
+   "title_en": "A blank line changes it",
+   "title_px": 88,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "السطر الفارغ يفصل التعليق عن التصريح",
+    "فيعود ملاحظة لا توثيقًا",
+    "والفرق يظهر في التوثيق المولّد"
+   ],
+   "id": "effective-go-commentary-p04",
+   "reveal_at": "auto",
+   "narration": "الفرق كله في المسافة: تعليق يبدأ في السطر التالي مباشرة للتصريح يُعدّ توثيقًا، وتعليق يفصله سطر فارغ يبقى ملاحظة عائمة لا تظهر مع التصريح في التوثيق. وهذا خطأ يقع كثيرًا عند إعادة الترتيب، لأنه لا يُنتج خطأ ترجمة ولا شيئًا يلاحظه أحد إلا من يقرأ التوثيق المولّد.",
+   "duration": 32.41
+  },
+  {
+   "template": "section",
+   "kicker": "التعطيل",
+   "kicker_en": "Disabling",
+   "title": "إبقاء الشيفرة",
+   "title_en": "Keeping code around",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "الكتلة تُعطّل مساحة كبيرة",
+    "السطر يعطّل عبارة واحدة",
+    "التعطيل المؤقت ليس توثيقًا"
+   ],
+   "id": "effective-go-commentary-p05",
+   "reveal_at": "auto",
+   "narration": "لتعطيل مساحة كبيرة من الشيفرة مؤقتًا تُستخدم تعليقات الكتل، ولتعطيل عبارة واحدة تُستخدم تعليقات السطر. والمهم ألّا يبقى التعطيل في الشيفرة طويلًا، لأن الشيفرة المعطّلة لا يقرأها أحد ولا تُفحص، فتبلى بصمت وتصير ضجيجًا في الملف يُربك من يقرأه بعد أشهر.",
+   "duration": 28.28
+  },
+  {
+   "template": "section",
+   "kicker": "القراءة",
+   "kicker_en": "Reading",
+   "title": "لماذا لا ماذا",
+   "title_en": "Why, not what",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "القارئ يقرأ التعليق أولًا",
+    "التعليق يشرح لماذا",
+    "الشيفرة تقول ماذا"
+   ],
+   "id": "effective-go-commentary-p06",
+   "reveal_at": "auto",
+   "narration": "القارئ يقرأ التعليق قبل الشيفرة، ولهذا يُفترض أن يقول ما لا تقوله الشيفرة: لماذا اختير هذا الأسلوب، وما القيد الذي فرضه، وما الحالة الحدّية التي يخشاها الكاتب. أما شرح ما تفعله الشيفرة سطرًا سطرًا فيُكرّر ما تراه العين ولا يضيف شيئًا.",
+   "duration": 28.28
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "Takeaway",
+   "title": "قاعدة واحدة",
+   "title_en": "One rule",
+   "title_px": 104,
+   "items": [
+    "قبل التصريح بلا سطر فارغ",
+    "يبدأ باسم التصريح",
+    "وإلا فهو ملاحظة لا توثيق"
+   ],
+   "id": "effective-go-commentary-p07",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "الخلاصة قاعدة واحدة تحكم النمط كله: تعليق التوثيق يوضع قبل التصريح بلا سطر فارغ، ويبدأ باسم التصريح نفسه، فتصير أول كلمة يقرأها من يبحث عنه هي الاسم الذي يبحث عنه. وما خرج عن ذلك ملاحظة داخلية لا تظهر في التوثيق المولّد.",
+   "duration": 28.28
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "من التعليق إلى الاسم",
+   "title_en": "From comments to names",
+   "title_px": 88,
+   "byline": "Effective Go · The Go Authors",
+   "url": "https://go.dev/doc/effective_go",
+   "note": "Go الفعّالة — The Go Authors (CC BY 4.0) · الترجمة العربية · creativecommons.org/licenses/by/4.0",
+   "id": "effective-go-commentary-p08",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18,
+   "narration": "فإن كان التعليق يشرح ما لا تقوله الشيفرة، فالاسم نفسه قد يُغني عن التعليق، وهذا موضوع القسم التالي.",
+   "duration": 12.41
+  }
+ ],
+ "provenance": {
+  "page": "content/effective-go/commentary--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

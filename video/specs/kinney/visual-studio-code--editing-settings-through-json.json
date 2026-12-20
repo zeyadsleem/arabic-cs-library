@@ -26,6 +26,7 @@
     {
       "template": "section",
       "id": "kinney-visual-studio-code--editing-settings-through-json-p01",
+      "duration": 26.9,
       "kicker": "لماذا",
       "kicker_en": "Why",
       "items": [
@@ -41,6 +42,7 @@
     {
       "template": "section",
       "id": "kinney-visual-studio-code--editing-settings-through-json-p02",
+      "duration": 33.1,
       "kicker": "الوصول",
       "kicker_en": "Access",
       "items": [
@@ -56,6 +58,7 @@
     {
       "template": "section",
       "id": "kinney-visual-studio-code--editing-settings-through-json-p03",
+      "duration": 27.59,
       "kicker": "النطاق",
       "kicker_en": "Scope",
       "items": [
@@ -71,6 +74,7 @@
     {
       "template": "section",
       "id": "kinney-visual-studio-code--editing-settings-through-json-p04",
+      "duration": 28.28,
       "kicker": "الموضع",
       "kicker_en": "The location",
       "items": [
@@ -86,6 +90,7 @@
     {
       "template": "closing",
       "id": "kinney-visual-studio-code--editing-settings-through-json-p05",
+      "duration": 8.97,
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "إعدادات Steve المفضّلة وإعدادات شائعة أخرى",

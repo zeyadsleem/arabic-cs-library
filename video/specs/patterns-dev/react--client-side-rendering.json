@@ -25,6 +25,7 @@
     {
       "template": "title",
       "id": "patterns-dev-client-side-rendering-p01",
+      "duration": 17.93,
       "eyebrow": "أنماط العرض",
       "eyebrow_en": "Rendering patterns",
       "title": "العرض في جانب العميل",
@@ -52,6 +53,7 @@
     {
       "template": "section",
       "id": "patterns-dev-client-side-rendering-p02",
+      "duration": 23.45,
       "kicker": "ما يحدث",
       "kicker_en": "What happens",
       "title": "الخادم يسلّم هيكلًا والمتصفح يبني",
@@ -70,6 +72,7 @@
     {
       "template": "section",
       "id": "patterns-dev-client-side-rendering-p03",
+      "duration": 24.14,
       "kicker": "ما أتاحه",
       "kicker_en": "What it enabled",
       "title": "تطبيق يشبه البرنامج المثبّت",
@@ -88,6 +91,7 @@
     {
       "template": "section",
       "id": "patterns-dev-client-side-rendering-p04",
+      "duration": 26.9,
       "kicker": "أين يناسب",
       "kicker_en": "Where it fits",
       "title": "لوحات محمية وأدوات داخلية",
@@ -106,6 +110,7 @@
     {
       "template": "section",
       "id": "patterns-dev-client-side-rendering-p05",
+      "duration": 30.34,
       "kicker": "أين لا يناسب",
       "kicker_en": "Where it doesn't",
       "title": "محتوى يُفهرس ويُشارك",
@@ -124,6 +129,7 @@
     {
       "template": "takeaway",
       "id": "patterns-dev-client-side-rendering-p06",
+      "duration": 23.45,
       "eyebrow": "خلاصة الدرس",
       "eyebrow_en": "What stays with you",
       "title": "ابدأ من المحتوى",
@@ -141,6 +147,7 @@
     },
     {
       "id": "patterns-dev-react--client-side-rendering-closing",
+      "duration": 11.72,
       "template": "closing",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",

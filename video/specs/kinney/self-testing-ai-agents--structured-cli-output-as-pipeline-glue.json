@@ -26,6 +26,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--structured-cli-output-as-pipeline-glue-p01",
+      "duration": 28.28,
       "kicker": "الاتجاه",
       "kicker_en": "The direction",
       "title": "سكربتك يستدعي الوكيل",
@@ -41,6 +42,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--structured-cli-output-as-pipeline-glue-p02",
+      "duration": 40,
       "kicker": "الفائدة",
       "kicker_en": "The payoff",
       "title": "حكم الوكيل خطوة في خط",
@@ -56,6 +58,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--structured-cli-output-as-pipeline-glue-p03",
+      "duration": 30.34,
       "kicker": "الإغلاق",
       "kicker_en": "Hermetic",
       "title": "لا حالة محيطة تتسرّب",
@@ -71,6 +74,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--structured-cli-output-as-pipeline-glue-p04",
+      "duration": 43.45,
       "kicker": "المصافحة",
       "kicker_en": "The handshake",
       "title": "أنت تعرّف الشكل وتملؤه",
@@ -86,6 +90,7 @@
     {
       "template": "closing",
       "id": "kinney-self-testing-ai-agents--structured-cli-output-as-pipeline-glue-p05",
+      "duration": 11.03,
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "الرأي الثاني",

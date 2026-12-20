@@ -1,0 +1,165 @@
+{
+  "id": "better-auth/concepts/cli",
+  "book": "better-auth",
+  "title": "CLI",
+  "head_left": "Better Auth — مصادقة شاملة لـ TypeScript",
+  "head_right": "Concepts (فصلاً فصلاً · المفاهيم)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 8.0
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "المفاهيم",
+      "eyebrow_en": "Concepts",
+      "title": "CLI",
+      "title_en": "CLI",
+      "title_px": 96,
+      "byline": "Better Auth · Bereket Engida",
+      "lede": "توليد المخطط وترحيله، ومفتاح سرّي، ومشروع مهيّأ بأمر.",
+      "stats": [
+        {
+          "value": "4",
+          "label": "أوامر"
+        },
+        {
+          "value": "1",
+          "label": "مخطط"
+        }
+      ],
+      "id": "better-auth-concepts-cli-p01",
+      "reveal_at": "auto",
+      "item_px": 34,
+      "item_pad": 18,
+      "narration": "أداة سطر الأوامر تأتي مع المكتبة، وتُنجز ما كان يُكتب يدويًا: توليد مخطط قاعدة البيانات من تعريفاتك، ثم ترحيله، ثم توليد مفتاح سرّي، ثم تهيئة مشروع جديد. وهي الطريق الأقصر بين التعريف وقاعدة تعمل.",
+      "duration": 23.45
+    },
+    {
+      "template": "section",
+      "kicker": "التوليد",
+      "kicker_en": "Generate",
+      "title": "من التعريف إلى المخطط",
+      "title_en": "Definition to schema",
+      "title_px": 96,
+      "items": [
+        "يقرأ تعريفاتك",
+        "ويكتب مخططًا مناسبًا",
+        "أو ملف SQL مباشرًا"
+      ],
+      "id": "better-auth-concepts-cli-p02",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "الأمر الأول يولّد المخطط المطلوب من تعريفات المصادقة. فإن كان المحوّل يتبع ORM مثل Prisma أو Drizzle كتب المخطط بصيغته، وإن كان المحوّل المدمج كتب ملف SQL يُشغَّل مباشرة. والنتيجة أن الجداول تتبع التعريف بلا كتابة يدوية تنسى عمودًا.",
+      "duration": 26.9
+    },
+    {
+      "template": "section",
+      "kicker": "الترحيل",
+      "kicker_en": "Migrate",
+      "title": "تطبيق على القاعدة",
+      "title_en": "Applying it",
+      "title_px": 96,
+      "items": [
+        "توليد ثم تطبيق",
+        "والترتيب محفوظ",
+        "والتكرار آمن"
+      ],
+      "id": "better-auth-concepts-cli-p03",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "بعد التوليد يأتي الترحيل الذي يطبّق المخطط على قاعدة البيانات. والترحيلات تُطبَّق بترتيبها، ويُسجَّل ما طُبِّق منها، فيكون تشغيلها مرة ثانية آمنًا. وهذا السجل هو ما يجعل بيئة الاختبار والإنتاج تصلان إلى الشكل نفسه.",
+      "duration": 23.45
+    },
+    {
+      "template": "section",
+      "kicker": "السرّ",
+      "kicker_en": "Secret",
+      "title": "مفتاح مولَّد",
+      "title_en": "A generated key",
+      "title_px": 96,
+      "items": [
+        "أمر يولّد المفتاح",
+        "ويُوضع في البيئة",
+        "ولا يُنسخ من مثال"
+      ],
+      "id": "better-auth-concepts-cli-p04",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "أمر مستقل يولّد مفتاحًا سرّيًا عشوائيًا يُوضع في متغيّرات البيئة. والغرض أن لا يُنسخ المفتاح من مثال في التوثيق، لأن الأمثلة منشورة، والمفتاح المنشور ليس سرًّا. والتوليد العشوائي يجعل كل بيئة بمفتاحها.",
+      "duration": 22.07
+    },
+    {
+      "template": "section",
+      "kicker": "التهيئة",
+      "kicker_en": "Init",
+      "title": "مشروع جاهز",
+      "title_en": "A prepared project",
+      "title_px": 96,
+      "items": [
+        "أمر يهيّئ المشروع",
+        "ويضيف ما يلزم",
+        "ويترك الباقي لك"
+      ],
+      "id": "better-auth-concepts-cli-p05",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "أمر التهيئة ينشئ ما يحتاجه مشروع جديد: الملفات والمتغيّرات والاستيرادات الأولى. وهو يختصر البداية لا التعلّم، فما يضيفه أمرٌ يمكن قراءته وتعديله، ومن لم يقرأه وجد نفسه أمام ملف لا يعرف من أين جاء.",
+      "duration": 23.45
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "الخلاصة",
+      "eyebrow_en": "Takeaway",
+      "title": "الأداة تختصر الطريق",
+      "title_en": "The tool shortens the road",
+      "title_px": 96,
+      "items": [
+        "مخطط من التعريف",
+        "وترحيل مسجَّل",
+        "ومفتاح لا يُنسخ"
+      ],
+      "id": "better-auth-concepts-cli-p06",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 22,
+      "narration": "الخلاصة أن الأداة تنقل العمل من اليد إلى التعريف: المخطط يُولَّد منه، والترحيل يُسجَّل بترتيبه، والمفتاح يُولَّد لا يُنسخ. ومن استخدمها بترتيبها لم يبقَ أمامه إلا أن يفهم ما وُلِّد، وهو أقل كلفة من كتابته ثم تصحيحه.",
+      "duration": 25.52
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "العميل",
+      "title_en": "Client",
+      "title_px": 96,
+      "byline": "الصفحة التالية · العميل",
+      "url": "/book/better-auth/concepts/client/",
+      "note": "Better Auth — مصادقة شاملة لـ TypeScript — Bereket Engida (MIT) · الترجمة العربية · github.com/better-auth/better-auth/blob/main/LICENSE",
+      "id": "better-auth-concepts-cli-closing",
+      "reveal_at": "auto",
+      "item_px": 34,
+      "item_pad": 18,
+      "narration": "من الخادم والأداة ننتقل إلى العميل الذي تناديه الصفحات من المتصفح.",
+      "duration": 7.59
+    }
+  ],
+  "provenance": {
+    "page": "content/better-auth/concepts--cli.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1
+}

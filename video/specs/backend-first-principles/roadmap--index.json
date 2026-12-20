@@ -1,0 +1,135 @@
+{
+  "id": "backend-first-principles/roadmap--index",
+  "book": "backend-first-principles",
+  "title": "The map of backend engineering (خريطة هندسة الخلفية)",
+  "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+  "head_right": "Chapter one · Roadmap (الفصل الأول)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "content/backend-first-principles/roadmap--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "backend-first-principles-roadmap-index-p01",
+      "eyebrow": "الفصل الأول · خريطة الطريق",
+      "eyebrow_en": "Chapter one · Roadmap",
+      "title": "الخريطة قبل الأدوات",
+      "title_en": "The map before the tools",
+      "title_px": 88,
+      "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+      "lede": "أكثر من ألف مصدر، والسؤال ليس ماذا أتعلّم بل بأيّ ترتيب.",
+      "stats": "list",
+      "narration": "أمام من يبدأ اليوم أكثر من ألف مصدر للمحتوى، والسؤال الحقيقي ليس ماذا أتعلّم، بل بأيّ ترتيب، وكيف ترتبط هذه المفاهيم بعضها ببعض. من غير خريطة تجمع الأجزاء يبقى كل مفهوم جزيرة منفصلة، ويحتاج المرء سنوات ليرى الصورة كاملة.",
+      "duration": 27,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "backend-first-principles-roadmap-index-p02",
+      "kicker": "التعريف",
+      "kicker_en": "The definition",
+      "title": "ليست واجهات وقاعدة بيانات",
+      "title_en": "Not endpoints and a database",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": "list",
+      "narration": "هندسة الخلفية ليست كتابة مجموعة من واجهات القراءة والكتابة وربطها بقاعدة بيانات، بل بناء أنظمة موثوقة تقبل التوسّع، وتصمد حين يتعطّل جزء منها، وتبقى قابلة للصيانة على المدى الطويل. والفرق بين أن يُعمل النظام وأن يعمل في الإنتاج هو موضوع السلسلة كلها.",
+      "duration": 25,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "backend-first-principles-roadmap-index-p03",
+      "kicker": "البداية",
+      "kicker_en": "The starting point",
+      "title": "لا نبدأ من إطار عمل",
+      "title_en": "We do not start from a framework",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": "list",
+      "narration": "من يبدأ من إطار عمل مثل Express أو Spring Boot أو Ruby on Rails ينظر إلى مشكلات الخلفية من خلال عدسة لغته، ولكل عدسة نقطة عمياء. ومهندس عمل سنوات مع إطار ثم انتقلت شركته إلى لغة أخرى: إن كان يعرف الإطار وحده فالقليل ينتقل معه، وإن كان يعرف النظام الذي يخدمه الإطار فمعظمه.",
+      "duration": 25,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "backend-first-principles-roadmap-index-p04",
+      "kicker": "الخريطة",
+      "kicker_en": "The map",
+      "title": "ثلاث طبقات",
+      "title_en": "Three layers",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": "list",
+      "narration": "الخريطة ثلاث طبقات: كيف يصل الطلب إلى الخادم، وكيف يُعالَج داخله، وكيف يعيش النظام في الإنتاج. الطبقة الأولى رحلة الطلب وبروتوكول النقل والتوجيه والتسلسل، والثانية الهوية والتحقق والطبقات الداخلية والبيانات، والثالثة التشغيل والتسليم، وهي نصف السلسلة تقريبًا.",
+      "duration": 25,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "backend-first-principles-roadmap-index-p05",
+      "kicker": "القراءة",
+      "kicker_en": "Reading it",
+      "title": "الترتيب مقصود",
+      "title_en": "The order is deliberate",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": "list",
+      "narration": "الترتيب مقصود لا عشوائي: بروتوكول النقل يأتي قبل التوجيه لأن التوجيه قرار داخل رسالة وصلت أصلًا، والتسلسل يأتي بعد التوجيه لأننا لا نستطيع قراءة الجسم قبل أن نعرف إلى أي معالج يذهب. والطبقات الداخلية تُقدَّم كفصل للمسؤوليات لا كمجلدات: المتحكم يستقبل، والخدمة تقرر، والمستودع يقرأ ويكتب.",
+      "duration": 25,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "takeaway",
+      "id": "backend-first-principles-roadmap-index-p06",
+      "eyebrow": "الخلاصة",
+      "eyebrow_en": "The takeaway",
+      "title": "خريطة لا مقرر",
+      "title_en": "A map, not a syllabus",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "خريطة تُستعمل لا تُحفظ",
+        "كل درس يفتح صفًّا واحدًا",
+        "والتشغيل نصف الطريق"
+      ],
+      "narration": "ما يبقى أن هذه خريطة لا مقرر: من خرج منها وقد حفظ أسماء الموضوعات لم يتعلّم شيئًا بعد، ومن خرج وقد عرف لماذا يأتي كل موضوع في موضعه فقد استعمل الدرس كما أُريد له. وكل درس لاحق يفتح صفًّا واحدًا من الجدول ويفصّله.",
+      "duration": 21,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "backend-first-principles-roadmap-index-p07",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "رحلة الطلب داخل الخادم",
+      "title_en": "The life of a request",
+      "title_px": 56,
+      "byline": "القسم التالي · رحلة الطلب داخل الخادم",
+      "url": "/book/backend-first-principles/roadmap/request-lifecycle/",
+      "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+      "narration": "نبدأ من الطبقة الأولى: الطلب يغادر المتصفح ويمرّ بالشبكة والجدار الناري حتى الخادم البعيد، ثم يعود بالاستجابة. الدرس التالي يتتبّع هذه الرحلة خطوة خطوة.",
+      "duration": 17,
+      "reveal_at": "auto"
+    }
+  ]
+}

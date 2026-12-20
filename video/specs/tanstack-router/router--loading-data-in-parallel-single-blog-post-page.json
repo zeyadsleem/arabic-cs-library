@@ -1,0 +1,99 @@
+{
+  "id": "tanstack-router/router--loading-data-in-parallel-single-blog-post-page",
+  "book": "tanstack-router",
+  "title": "Loading Data in Parallel: Single Blog Post Page (التحميل المتوازي: صفحة التدوينة المفردة)",
+  "head_left": "TanStack Router (دورة الموجّه الآمن)",
+  "head_right": "Router chapter · Lesson 22 (الدرس الثاني والعشرون)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "ts-router-loading-data-in-parallel-single-blog-post-page-p01",
+      "kicker": "موردان",
+      "kicker_en": "Two resources",
+      "title": "موردان لصفحة واحدة",
+      "title_en": "Two resources for one page",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "التدوينة نفسها",
+        "وتعليقاتها",
+        "لا يعرف أحدهما شيئًا عن الآخر"
+      ],
+      "reveal_at": "auto",
+      "duration": 20.0,
+      "narration": "مسار التدوينة المفردة يحتاج موردين: التدوينة وتعليقاتها. والطلبان مستقلّان تمامًا، لا يعرف أحدهما شيئًا عن الآخر، لكن كتابتهما على التوالي داخل المُحمِّل تجعل زمن الانتظار مجموع الزمنين لا أقصرهما."
+    },
+    {
+      "template": "section",
+      "id": "ts-router-loading-data-in-parallel-single-blog-post-page-p02",
+      "kicker": "التوازي",
+      "kicker_en": "In parallel",
+      "title": "تشغيل الطلبين معًا",
+      "title_en": "Running the two together",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "وعدان يُشغَّلان قبل الانتظار",
+        "ثم انتظار واحد للاثنين",
+        "والزمن أقصرهما لا مجموعهما"
+      ],
+      "reveal_at": "auto",
+      "duration": 22.76,
+      "narration": "نرسل الطلبين معًا ثم ننتظرهما معًا، فيصير زمن الانتظار أقصى الزمنين لا مجموعهما. والشرط أن يُنشأ الوعدان قبل الانتظار، فإن كُتب الانتظار بينهما عاد التسلسل من الباب الخلفي بلا أن يظهر في الشكل."
+    },
+    {
+      "template": "section",
+      "id": "ts-router-loading-data-in-parallel-single-blog-post-page-p03",
+      "kicker": "الحدّ",
+      "kicker_en": "The limit",
+      "title": "أين يتوقّف",
+      "title_en": "Where it stops",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "ينتظر الاثنين حتى ينتهيا",
+        "فلا شيء يظهر قبل الآخر",
+        "والتأجيل يعالج ذلك"
+      ],
+      "reveal_at": "auto",
+      "duration": 24.83,
+      "narration": "الانتظار الجماعي يوقف الصفحة حتى ينتهي الطلبان، فإن كان جزء منها يستطيع الظهور قبل الآخر صار هذا الانتظار تكلفة بلا مقابل. ويعالج الموجّه ذلك بإعادة وعد غير منتهٍ من المُحمِّل وحلّه عند حدود الانتظار في المكوّن."
+    },
+    {
+      "template": "closing",
+      "id": "ts-router-loading-data-in-parallel-single-blog-post-page-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الختام: حصاد الدورة والمواضيع التالية",
+      "title_en": "More Topics & Outro",
+      "title_px": 72,
+      "byline": "الدرس الرابع والثلاثون · الختام: حصاد الدورة والمواضيع التالية",
+      "url": "/book/tanstack-router/router/more-topics-and-outro",
+      "note": "TanStack Router Full Course — Ali Alaa (المصدر لا يذكر ترخيصًا)",
+      "reveal_at": "auto",
+      "duration": 10.34,
+      "narration": "بهذا ينتهي هذا الدرس. الدرس التالي هو ختام الدورة: حصاد ما بُني والمواضيع التي تليه."
+    }
+  ],
+  "provenance": {
+    "page": "content/tanstack-router/router--loading-data-in-parallel-single-blog-post-page.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

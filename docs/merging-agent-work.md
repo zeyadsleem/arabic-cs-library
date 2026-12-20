@@ -113,3 +113,18 @@ and do nothing, which reads as a fact about the tree when it is a fact about you
 16 December a stale local main turned a rebase of a 480-file deletion into a no-op; the
 work landed only because the pointer was checked and the commit cherry-picked onto the
 verified base instead.
+
+## 4. If a builder could not run the generator, the patch carries no generated file
+
+Three times on 20 Dec a builder's sandbox had no `node_modules` and no lockfile, so
+`scripts/build-content.mjs` could not run there, and three times the patch arrived with a
+hand-edited `src/lib/generated/...` claimed byte-identical to what a regeneration would write.
+Two of those were fine and one was not, and in every case the merge queue had a box that could
+run the generator in seconds.
+
+So the rule for builders is the simple one: **do not hand-edit a generated file.** Leave it
+out of the patch and say in the message that it is missing, because the build produces it -
+and the build's own output is the only version that cannot disagree with the next deploy.
+A hand-written copy is a claim; a build is the answer. If you do send one anyway, expect it to
+be replaced by whatever `node scripts/build-content.mjs` writes, without discussion, and to be
+told so.

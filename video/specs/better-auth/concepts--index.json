@@ -1,0 +1,199 @@
+{
+  "id": "better-auth/concepts",
+  "book": "better-auth",
+  "title": "API (واجهة برمجة التطبيقات)",
+  "head_left": "Better Auth — مصادقة شاملة لـ TypeScript",
+  "head_right": "Concepts (فصلاً فصلاً · المفاهيم)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/better-auth/concepts--index.md",
+    "read_from": "the served film, read frame by frame at 4 fps: card boundaries from the frame-to-frame difference, every card's text read off its own frame, every scene's narration the caption cues that start inside that cut",
+    "rebuild_guard": "Reconstruction of a film that is already served: scenes and durations are the film's, not the page's."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "الفصل الثاني",
+      "eyebrow_en": "The second chapter",
+      "title": "واجهة برمجة التطبيقات",
+      "title_en": "API",
+      "title_px": 96,
+      "byline": "الفصل الثاني",
+      "lede": "كيف تُمرَّر القيم وتُقرأ الاستجابة وتُعالَج الأخطاء.",
+      "stats": [
+        {
+          "value": "1",
+          "label": "كائن واحد"
+        },
+        {
+          "value": "12",
+          "label": "قسمًا في الفصل"
+        }
+      ],
+      "narration": "وكيف تُمرَّر القيم وتُقرأ الاستجابة وتُعالَج الأخطاء.",
+      "reveal_at": "auto",
+      "duration": 12.5,
+      "id": "better-auth-concepts-index-p01"
+    },
+    {
+      "template": "section",
+      "kicker": "الكائن",
+      "kicker_en": "The object",
+      "title": "كل نقطة نهاية في كائن",
+      "title_en": "Every endpoint, one object",
+      "title_px": 84,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "مثيل جديد يوفّر كائن api",
+        "يعرض كل نقطة نهاية فيه",
+        "والنواة والإضافات سواء"
+      ],
+      "narration": "عند إنشاء مثيل جديد يوفّر لك كائن api، وهو يعرض كل نقطة نهاية في المثيل. وأي نقطة تُضاف من النواة أو من إضافة تصبح متاحة عبره.",
+      "reveal_at": "auto",
+      "duration": 15.0,
+      "id": "better-auth-concepts-index-p02"
+    },
+    {
+      "template": "section",
+      "kicker": "الاستدعاء",
+      "kicker_en": "Calling",
+      "title": "دالة لا طلب شبكة",
+      "title_en": "A function call",
+      "title_px": 84,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "استورد مثيل auth",
+        "واستدع النقطة من الكائن api",
+        "فالنداء دالة عادية"
+      ],
+      "narration": "وللاستدعاء على الخادم تستورد مثيل auth وتستدعي نقطة النهاية من الكائن api. والنداء هنا دالة عادية، لا طلب شبكة.",
+      "reveal_at": "auto",
+      "duration": 13.5,
+      "id": "better-auth-concepts-index-p03"
+    },
+    {
+      "template": "section",
+      "kicker": "المعاملات",
+      "kicker_en": "Arguments",
+      "title": "متن وترويسات واستعلام",
+      "title_en": "Body, headers, query",
+      "title_px": 84,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "body للمتن",
+        "و headers للترويسات",
+        "و query لمعاملات الاستعلام"
+      ],
+      "narration": "وتمرّر القيم كائنًا واحدًا: body للمتن، وheaders للترويسات، وquery لمعاملات الاستعلام. وهذا خلافًا للعميل، الذي يمرّرها مفصولة.",
+      "reveal_at": "auto",
+      "duration": 15.75,
+      "id": "better-auth-concepts-index-p04"
+    },
+    {
+      "template": "section",
+      "kicker": "الترويسات",
+      "kicker_en": "Headers",
+      "title": "حين تحتاج الترويسات",
+      "title_en": "When you need headers",
+      "title_px": 84,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "مرّر الخيار returnHeaders",
+        "فتحصل على الترويسات",
+        "واستجابة معها"
+      ],
+      "narration": "وقد تحتاج الترويسات نفسها، مثل ملفات تعريف الارتباط. فتمرّر الخيار returnHeaders، فتحصل على كائن الترويسات مع الاستجابة.",
+      "reveal_at": "auto",
+      "duration": 12.5,
+      "id": "better-auth-concepts-index-p05"
+    },
+    {
+      "template": "section",
+      "kicker": "الاستجابة الكاملة",
+      "kicker_en": "The full response",
+      "title": "كائن الاستجابة",
+      "title_en": "The Response object",
+      "title_px": 84,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "كائن استجابة كما هو",
+        "بخيار asResponse"
+      ],
+      "narration": "وإن أردت الاستجابة كاملة بدل القيمة المستخرجة، تمرّر الخيار asResponse.",
+      "reveal_at": "auto",
+      "duration": 7.75,
+      "id": "better-auth-concepts-index-p06"
+    },
+    {
+      "template": "section",
+      "kicker": "الأخطاء",
+      "kicker_en": "Errors",
+      "title": "الخطأ يُطرح لا يُعاد",
+      "title_en": "It throws",
+      "title_px": 84,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "الفشل يُطرح خطأ",
+        "ومثيل الخطأ من APIError",
+        "فتلتقطه وتعالجه"
+      ],
+      "narration": "وعند الفشل تُطرح نقطة النهاية خطأً، ومثيل الخطأ من APIError. فتلتقطه وتعالجه كما ترى.",
+      "reveal_at": "auto",
+      "duration": 10.75,
+      "id": "better-auth-concepts-index-p07"
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "ما يتبع",
+      "eyebrow_en": "What follows",
+      "title": "اثنا عشر قسمًا",
+      "title_en": "Twelve sections",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 17,
+      "items": [
+        "سطر الأوامر، والعميل، وملفات الارتباط",
+        "وقاعدة البيانات والبريد والخطافات",
+        "ثم OAuth والإضافات وما بعدها"
+      ],
+      "narration": "وبقية الفصل اثنا عشر قسمًا: سطر الأوامر، والعميل، وملفات تعريف الارتباط، وقاعدة البيانات، والبريد، والخطافات. ثم OAuth والإضافات وتحديد المعدل وإدارة الجلسات وTypeScript والمستخدمين والحسابات.",
+      "reveal_at": "auto",
+      "duration": 21.25,
+      "id": "better-auth-concepts-index-p08"
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "CLI",
+      "title_en": "CLI",
+      "title_px": 84,
+      "byline": "الصفحة التالية · CLI",
+      "url": "/book/better-auth/concepts/cli/",
+      "note": "Better Auth — مصادقة شاملة لـ TypeScript — Bereket Engida (MIT) · الترجمة العربية · github.com/better-auth/better-auth/blob/main/LICENSE · Database Foundations — Steven Engels, Jan Van Hee and Bram Van Impe (المصدر لا يذكر ترخيصًا)",
+      "narration": "وفي الصفحة التالية ننتقل إلى CLI: أداة سطر الأوامر في Better Auth.",
+      "reveal_at": "auto",
+      "duration": 9.75,
+      "id": "better-auth-concepts-index-p09"
+    }
+  ]
+}

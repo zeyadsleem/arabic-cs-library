@@ -1,0 +1,252 @@
+{
+ "id": "database-foundations/sql-select",
+ "book": "database-foundations",
+ "title": "The SELECT clause in detail (بند SELECT بالتفصيل)",
+ "head_left": "Database Foundations (أسس قواعد البيانات)",
+ "head_right": "Chapter 8 · SELECT in detail (الفصل الثامن: بند SELECT بالتفصيل)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/database-foundations/sql-select--index.md",
+  "read_from": "the served film, read frame by frame at 4 fps: card boundaries from the frame-to-frame difference, every card's text read off its own frame, every scene's narration the caption cues that start inside that cut",
+  "rebuild_guard": "Reconstruction of a film that is already served: scenes and durations are the film's, not the page's.",
+  "coverage": "the film carries the page's argument, not its exercise sets: exercises are done, not watched, so the exercise sections stay on the page and are not filmed (model-conceptueel-oefeningen is filmed because its page is the exercises)"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "الفصل الثامن",
+   "eyebrow_en": "Chapter eight",
+   "title": "بند SELECT بالتفصيل",
+   "title_en": "SELECT in detail",
+   "title_px": 96,
+   "byline": "الفصل الثامن",
+   "lede": "حتى الآن طلبنا أعمدة موجودة. اليوم ننشئ أعمدة لم تكن في الجدول، ونغيّر أنواعها، ونعمل بالتواريخ، وكل ذلك داخل البند نفسه.",
+   "stats": [
+    {
+     "value": "3",
+     "label": "طرق لصنع عمود جديد"
+    },
+    {
+     "value": "1",
+     "label": "بند واحد لكل ذلك"
+    }
+   ],
+   "narration": "حتى الآن طلبنا أعمدة موجودة. اليوم نُنشئ أعمدة جديدة، ونغيّر أنواعها، ونشتغل بالتواريخ، وكل ذلك داخل البند نفسه.",
+   "reveal_at": "auto",
+   "duration": 16.25,
+   "id": "dbf-sql-select-p01"
+  },
+  {
+   "template": "section",
+   "kicker": "الطلب",
+   "kicker_en": "The request",
+   "title": "ماذا تطلب من الخادم",
+   "title_en": "What you ask the server",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "البند يقبل تعبيرًا، لا أعمدة فقط",
+    "والنجمة تعني كل الأعمدة",
+    "والخادم يبدأ من بند المصدر ثم ينظر في الطلب",
+    "وإن أردت عمودين فقط، فسمّهما"
+   ],
+   "code": "SELECT name, semester\nFROM course;",
+   "code_caption": "عمودان فقط من الجدول",
+   "narration": "النجمة تعني كل الأعمدة. والخادم يبدأ من بند المصدر: يحمّل الجدول كله، ثم ينظر في الطلب. فإن أردت عمودين فقط، سمّهما بالاسم.",
+   "reveal_at": "auto",
+   "duration": 20.75,
+   "id": "dbf-sql-select-p02"
+  },
+  {
+   "template": "section",
+   "kicker": "الترويسة",
+   "kicker_en": "The header",
+   "title": "اسم مستعار للعمود",
+   "title_en": "Alias for a column",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "ترويسة العمود تأتي من اسمه في الجدول",
+    "وكلمة AS تمنحه اسمًا آخر",
+    "والاسم المستعار يقرأه الإنسان لا الخادم",
+    "وبدونه تبقى الترويسة خامة"
+   ],
+   "narration": "وأحيانًا تريد ترويسة أخرى للعمود. كلمة AS تمنح العمود اسمًا مستعارًا، فتصير الترويسة مقروءة بدل اسم العمود الخام. والاسم المستعار يقرأه الإنسان، لا الخادم.",
+   "reveal_at": "auto",
+   "duration": 15.75,
+   "id": "dbf-sql-select-p03"
+  },
+  {
+   "template": "section",
+   "kicker": "أعمدة لم تكن في الجدول",
+   "kicker_en": "Columns that were never in the table",
+   "title": "عمود جديد بالحساب",
+   "title_en": "A new column by arithmetic",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "سلسلة ثابتة تتكرر في كل صف",
+    "وعدد ثابت يتكرر كذلك",
+    "وكل نقطة تقابل خمسًا وعشرين ساعة عمل",
+    "واحذف الاسم المستعار لترى الترويسة الافتراضية"
+   ],
+   "code": "SELECT code, name, credits * 25 AS \"work hours\"\nFROM course;",
+   "code_caption": "عمود جديد من عمود النقاط",
+   "narration": "والحساب يفتح بابًا: كل نقطة دراسة تقابل نحو خمس وعشرين ساعة عمل. فإذا ضربت النقاط في خمسة وعشرين حصلت على عمود جديد. واحذف الاسم المستعار لترى الترويسة الافتراضية القبيحة.",
+   "reveal_at": "auto",
+   "duration": 27.5,
+   "id": "dbf-sql-select-p04"
+  },
+  {
+   "template": "section",
+   "kicker": "النصوص",
+   "kicker_en": "Text",
+   "title": "دمج النصوص",
+   "title_en": "Joining strings",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "الأنبوب المزدوج يلصق عمودين نصيين",
+    "وعلامة مفردة للنص ومزدوجة للاسم المستعار",
+    "والسلاسل حسّاسة لحالة الأحرف",
+    "والتحويل إلى حروف صغيرة يجعل البحث آمنًا"
+   ],
+   "narration": "ويمكن دمج أعمدة نصية في عمود واحد بالأنبوب المزدوج، فيتبع اسم المقرر عدد نقاطه بين قوسين. وانتبه للفرق بين علامة الاقتباس المفردة للنص والمزدوجة للاسم المستعار. والسلاسل حسّاسة لحالة الأحرف، فالتحويل إلى حروف صغيرة يجعل البحث في الفصل القادم آمنًا.",
+   "reveal_at": "auto",
+   "duration": 23.75,
+   "id": "dbf-sql-select-p05"
+  },
+  {
+   "template": "section",
+   "kicker": "الشرط",
+   "kicker_en": "The condition",
+   "title": "تعبير CASE",
+   "title_en": "The CASE expression",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "صغير لأربع نقاط أو أقل",
+    "ومتوسط لخمس أو ست",
+    "وكبير لما فوق ذلك",
+    "وأول شرط يتحقق يُسند قيمته وتُتخطى البقية"
+   ],
+   "narration": "وبنية CASE تصنع عمودًا بشرط: صغير لمن له أربع نقاط أو أقل، ومتوسط لخمس أو ست، وكبير لما فوق ذلك. وأول شرط يتحقق يُسند قيمته، وتُتخطى البقية بعده. ولا تنس الاسم المستعار، وإلا صارت الترويسة كلمة واحدة.",
+   "reveal_at": "auto",
+   "duration": 24.0,
+   "id": "dbf-sql-select-p06"
+  },
+  {
+   "template": "section",
+   "kicker": "بلا تكرار",
+   "kicker_en": "Without repeats",
+   "title": "بلا تكرار",
+   "title_en": "DISTINCT",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "الناتج قد يعيد القيمة نفسها مرات",
+    "وكلمة DISTINCT تحذف الصفوف المكررة",
+    "تُكتب بعد كلمة الاختيار مباشرة",
+    "وتُطبّق على مجموعة الأعمدة المختارة"
+   ],
+   "narration": "والناتج قد يعيد القيمة نفسها مرات كثيرة، وكلمة DISTINCT تحذف الصفوف المكررة. تُكتب بعد كلمة الاختيار مباشرة، وتُطبَّق على مجموعة الأعمدة المختارة كلها، لا على عمود واحد.",
+   "reveal_at": "auto",
+   "duration": 18.0,
+   "id": "dbf-sql-select-p07"
+  },
+  {
+   "template": "section",
+   "kicker": "التواريخ",
+   "kicker_en": "Dates",
+   "title": "نوع التاريخ",
+   "title_en": "A real date type",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "نوع التاريخ يحمل سنة وشهرًا ويومًا",
+    "ودالة تستخرج منه السنة",
+    "وطرح تاريخين يعطي عدد الأيام",
+    "وإن غاب تاريخ الانتهاء فالنتيجة فارغة"
+   ],
+   "narration": "والتاريخ نوع بيانات كامل، لا نص. وفيه دالة تستخرج منه السنة وحدها، وطرح تاريخ من تاريخ يعطي عدد الأيام. وإن غاب تاريخ الانتهاء فلا يمكن الحساب، وتحصل على قيمة فارغة.",
+   "reveal_at": "auto",
+   "duration": 18.5,
+   "id": "dbf-sql-select-p08"
+  },
+  {
+   "template": "section",
+   "kicker": "الأنواع",
+   "kicker_en": "Types",
+   "title": "تغيير النوع",
+   "title_en": "Changing a type",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "أحيانًا يحوّل الخادم النوع بصمت",
+    "وأحيانًا عليك أن تحوّل بنفسك",
+    "إما بالدالة، وإما بنقطتين مزدوجتين",
+    "وصيغة العرض تأتي من الدالة الأخرى"
+   ],
+   "narration": "وأحيانًا يحوّل الخادم النوع بصمت، وأحيانًا عليك أن تحوّل بنفسك. والتحويل يكون بالدالة، أو بالتدوين بنقطتين مزدوجتين، وكلاهما يفعل الشيء نفسه. ولو أردت صيغة معينة لتاريخ أو عدد، فثمة دالة تعطيك الصيغة التي تريد.",
+   "reveal_at": "auto",
+   "duration": 21.5,
+   "id": "dbf-sql-select-p09"
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "ما تحمله معك",
+   "eyebrow_en": "What you keep",
+   "title": "البند يبني ما تراه",
+   "title_en": "The clause builds what you see",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 17,
+   "items": [
+    "تختار أعمدة، وتسمّيها، وتنشئ غيرها",
+    "والحساب والنصوص والشرط تصنع أعمدة جديدة",
+    "والتواريخ والأنواع تُعالج لا تُعرض كما هي",
+    "والاسم المستعار هو ما يقرأه إنسان"
+   ],
+   "narration": "خلاصة الفصل: البند يبني ما تعرضه. تختار أعمدة، وتسمّيها، وتنشئ أعمدة لم تكن في الجدول. والحساب والنصوص والشرط كلها تصنع أعمدة جديدة. والتواريخ والأنواع تُعالج لا تُعرض كما هي، والاسم المستعار هو ما يقرأه إنسان.",
+   "reveal_at": "auto",
+   "duration": 21.5,
+   "id": "dbf-sql-select-p10"
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "بند WHERE بالتفصيل",
+   "title_en": "The WHERE clause in detail",
+   "title_px": 84,
+   "byline": "الفصل التاسع · بند WHERE بالتفصيل",
+   "url": "/book/database-foundations/sql-where/index/",
+   "note": "Database Foundations — Steven Engels, Jan Van Hee and Bram Van Impe (المصدر لا يذكر ترخيصًا)",
+   "narration": "وفي الفصل التاسع نأخذ بند WHERE بالتفصيل: كيف نختار الصفوف التي نريد، ونترك الباقي خارج الناتج.",
+   "reveal_at": "auto",
+   "duration": 11.0,
+   "id": "dbf-sql-select-p11"
+  }
+ ]
+}

@@ -1,0 +1,181 @@
+{
+  "id": "network-security/tls--index",
+  "book": "network-security",
+  "title": "أمن طبقة النقل (TLS)",
+  "title_en": "Transport Security",
+  "head_left": "Network Security: A Systems Approach (أمن الشبكات: مقاربة الأنظمة)",
+  "head_right": "Chapter 6 (الفصل 6)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.6
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "الفصل السادس",
+      "eyebrow_en": "Chapter 6",
+      "title": "أمن طبقة النقل (TLS)",
+      "title_en": "Transport Security",
+      "title_px": 104,
+      "byline": "من كتاب أمن الشبكات: مقاربة الأنظمة",
+      "lede": "كيف صار للمعاملات على الويب سرّيةٌ وسلامةٌ ومصادقة، وما ثمن ذلك في زمن الاستجابة.",
+      "stats": [
+        {
+          "value": "2",
+          "label": "مرحلتان: مصافحة وسجلات"
+        },
+        {
+          "value": "4",
+          "label": "مفاتيح لجلسة واحدة"
+        },
+        {
+          "value": "0-RTT",
+          "label": "بيانات مع المصافحة"
+        }
+      ],
+      "id": "network-security-tls-p01",
+      "reveal_at": "auto",
+      "duration": 27,
+      "narration": "هذا هو الفصل السادس من كتاب أمن الشبكات: مقاربة الأنظمة. بدأت الحاجة إلى TLS مع المعاملات التجارية على الويب: سرّية بطاقة الائتمان، وسلامة مبلغ الشراء، ومصادقة الخادم. فبُني بروتوكول عامّ الغرض بين التطبيق والنقل، يمنح التطبيق ما يمنحه TCP ويزيد عليه الأمان."
+    },
+    {
+      "template": "section",
+      "kicker": "القسم 6.1",
+      "title": "بروتوكول المصافحة",
+      "title_en": "Handshake Protocol",
+      "title_px": 92,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "سرّ مشترك وتفاوض على الخوارزميات",
+        "شهادة وتوقيع يغطّي المصافحة",
+        "والتخفيض وهجمات الوسيط مستبعدة"
+      ],
+      "id": "network-security-tls-p02",
+      "reveal_at": "auto",
+      "duration": 27,
+      "narration": "المصافحة تؤسّس سرًّا مشتركًا وتتفاوض على الخوارزميات والإصدار، وتصادق الخادم اختياريًّا العميل. وتبدأ برسالة ترحيب من العميل وأخرى من الخادم تحملان قيمتين عشوائيتين ومجموعة الشيفرات. ثمّ شهادة الخادم وتوقيعٌ يغطّي المصافحة كلها، ورسالتا انتهت المصافحة بتجزئة ما جرى. فتُستبعد هجمات الوسيط والتخفيض."
+    },
+    {
+      "template": "section",
+      "kicker": "القسم 6.2",
+      "title": "بروتوكول السجلات",
+      "title_en": "Record Protocol",
+      "title_px": 92,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "تشفير ومصادقة في مجموعة واحدة",
+        "أربعة مفاتيح لجلسة واحدة",
+        "HKDF يشتقّها من سرّ واحد"
+      ],
+      "id": "network-security-tls-p03",
+      "reveal_at": "auto",
+      "duration": 25,
+      "narration": "السجلات تحمي البيانات بعد المصافحة. وفي TLS واحد ثلاثة لا توفّر كلّ مجموعة شيفرات التشفير والمصادقة معًا بتقنية AEAD، فتحتاج الجلسة أربعة مفاتيح: مفتاحٌ ومتجه تهيئة لكلّ اتجاه، تُشتقّ من سرّ واحد بدالة HKDF التي تستخلص العشوائية ثمّ توسّعها."
+    },
+    {
+      "template": "section",
+      "kicker": "القسم 6.3",
+      "title": "استئناف الجلسة وبيانات 0-RTT",
+      "title_en": "Session Resumption and Zero RTT",
+      "title_px": 92,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "تذكرة جلسة بعمر صلاحية",
+        "وربط HMAC بالجلسة السابقة",
+        "0-RTT: إعادة وأمامية أقلّ"
+      ],
+      "id": "network-security-tls-p04",
+      "reveal_at": "auto",
+      "duration": 24,
+      "narration": "استئناف الجلسة يستعمل مفتاحًا مُسبق التشارك بدل تبادل جديد، ويفتح باب بيانات 0-RTT مع المصافحة. والتذكرة تحمل مُعرِّفًا وعمر صلاحية، والربط قيمة HMAC مشتقّة من الجلسة السابقة تربط الجديدة بالقديمة. وعيبا 0-RTT: هجمات الإعادة، وفقدان السرّية الأمامية."
+    },
+    {
+      "template": "section",
+      "kicker": "القسم 6.4",
+      "title": "QUIC و HTTP/3 و TLS",
+      "title_en": "QUIC, HTTP/3 and TLS",
+      "title_px": 92,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "مصافحة TLS داخل النقل",
+        "بلا مصافحة TCP سابقة",
+        "وأول طلب مع ترحيب العميل"
+      ],
+      "id": "network-security-tls-p05",
+      "reveal_at": "auto",
+      "duration": 25,
+      "narration": "QUIC يعيد ترتيب الطبقات: مصافحة TLS داخل النقل، بلا تغليف سجلاتٍ ولا مصافحة TCP سابقة. فتكتمل مصافحة الأمان والاتصال في وقت واحد، ويمكن إرسال أول طلب مع ترحيب العميل. ويعمل فوق UDP لأنّ الوسطاء في الإنترنت لا يمرّرون غيره."
+    },
+    {
+      "template": "section",
+      "kicker": "القسم 6.5",
+      "title": "منظور الأنظمة إلى TLS",
+      "title_en": "A Systems View of TLS",
+      "title_px": 92,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "موقعه في الحزمة يحدّد أداءه",
+        "وشهادة مجانية جعلت التشفير الأصل",
+        "وعنوان تصيّد يُبطل قيمة القفل"
+      ],
+      "id": "network-security-tls-p06",
+      "reveal_at": "auto",
+      "duration": 25,
+      "narration": "منظور الأنظمة: TLS نظام يضمّ المفاتيح العامة والمتناظرة والمصادقة وسلطات الشهادات والطبقات الفرعية، وموقعه في الحزمة يحدّد أداءه. ثمّ النظام الأوسع: قفلٌ في شريط العنوان، وشهاداتٌ مجانية من Let's Encrypt جعلت التشفير هو الأصل، وعناوين تصيّدٍ تُبطل قيمة القفل."
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "الخلاصة",
+      "eyebrow_en": "In summary",
+      "title": "الثقة في المصافحة والبيانات في السجلات",
+      "title_en": "Trust in the Handshake",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 22,
+      "items": [
+        "المفاتيح العامة محصورة في البداية",
+        "وكلّ رحلة ذهاب وإياب محسوبة",
+        "والأمان نظام والمستخدم جزء منه"
+      ],
+      "id": "network-security-tls-p07",
+      "reveal_at": "auto",
+      "duration": 19,
+      "narration": "الخلاصة: المصافحة تبني الثقة والسجلات تحمل البيانات، والتكلفة الغالية للمفاتيح العامة محصورة في البداية. وكلّ رحلة ذهابٍ وإيابٍ محسوبة، ومن هنا QUIC. والدرس الأوسع: الأمان نظام، والمستخدم جزء منه."
+    },
+    {
+      "id": "network-security-tls-p08",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "أمن الشبكات من منظور الأنظمة",
+      "title_en": "Chapter 7. Subsystem Security",
+      "title_px": 88,
+      "byline": "الفصل السابع · أمن الشبكات من منظور الأنظمة",
+      "url": "/book/network-security/systems/index/",
+      "note": "Network Security: A Systems Approach — Peterson & Davie (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+      "narration": "بهذا نغلق هذا الدرس. وفي الصفحة التالية ننتقل إلى أمن الشبكات من منظور الأنظمة.",
+      "reveal_at": "auto",
+      "duration": 9
+    }
+  ],
+  "provenance": {
+    "page": "content/network-security/tls--index.md",
+    "narration_source": "Achird reading of the narration text in this spec; the words were written from the lesson page",
+    "durations_source": "plan, not a measurement: no film exists for this page, so each duration is the narration's word count at 1.545 words a second, the rate measured on this book's own film for chapter 2 (network-security principles, 28 cues, 317 words, 205.132 s), not a general constant"
+  },
+  "version": 1
+}

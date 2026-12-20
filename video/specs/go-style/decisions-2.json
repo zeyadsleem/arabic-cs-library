@@ -1,0 +1,161 @@
+{
+  "id": "go-style/decisions-2",
+  "book": "go-style",
+  "title": "Go Style Decisions (2 of 2) [قرارات أسلوب Go (2 من 2)]",
+  "head_left": "Go Style Guide (دليل الأسلوب)",
+  "head_right": "Decisions · part two (القرارات · الجزء الثاني)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 5.2
+  },
+  "provenance": {
+    "page": "content/go-style/decisions-2--index.md",
+    "narration_source": "Achird reading of the narration text in this spec"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "go-style-d2-p01",
+      "eyebrow": "الدرس الرابع",
+      "eyebrow_en": "The fourth lesson",
+      "title": "قرارات اللغة والاختبار",
+      "title_en": "Language and test decisions",
+      "title_px": 88,
+      "byline": "Google · دليل الأسلوب الرسمي",
+      "lede": "ماذا يُختار في اللغة والمكتبات، وكيف يُكتب اختبار يفيد حين يفشل.",
+      "stats": [
+        {
+          "value": "5",
+          "label": "أقسام"
+        },
+        {
+          "value": "2 من 2",
+          "label": "الجزء"
+        }
+      ],
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "الجزء الثاني من القرارات ينزل من التسمية إلى اللغة نفسها: أي صياغة تُفضَّل، وأي مكتبة شائعة تُستعمل، وكيف يُكتب الاختبار بحيث يفيد حين يفشل. وينتهي بقضايا لم يقرّرها الدليل، وتركها صريحة."
+    },
+    {
+      "template": "section",
+      "id": "go-style-d2-p02",
+      "kicker": "القرارات · اللغة",
+      "kicker_en": "Decisions · Language",
+      "title": "صياغة واحدة واضحة",
+      "title_en": "One clear form",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "تجنّب الغموض",
+        "وأعلن ما تحتاجه",
+        "ولا تُخفِ التحكم"
+      ],
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "قرارات اللغة تفضّل الصياغة التي لا تحتمل تأويلين: تصريح صريح بدل سلسلة ضمنية، وتحكم واضح بدل تعبير مختصر يصعب تتبعه. والهدف أن يعرف القارئ من أول نظرة ما يجري، لا أن يعيد قراءة السطر مرتين."
+    },
+    {
+      "template": "section",
+      "id": "go-style-d2-p03",
+      "kicker": "القرارات · المكتبات",
+      "kicker_en": "Decisions · Libraries",
+      "title": "القياسية قبل غيرها",
+      "title_en": "Standard first",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "المكتبة القياسية",
+        "ثم ما يعتمده المشروع",
+        "ولا تُضف تبعية بلا سبب"
+      ],
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "في المكتبات الشائعة يُقدَّم ما في المكتبة القياسية، ثم ما يعتمده المشروع أصلًا، ولا تُضاف تبعية جديدة إلا بسبب مكتوب. كل تبعية عبء صيانة وأمان، ولهذا يُسأل عن كل واحدة: ماذا تكسب، وماذا تلزمنا به."
+    },
+    {
+      "template": "section",
+      "id": "go-style-d2-p04",
+      "kicker": "القرارات · الاختبار",
+      "kicker_en": "Decisions · Tests",
+      "title": "فشل يقول ما كسر",
+      "title_en": "A failure that says what broke",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "رسالة تُشخّص",
+        "واسم يوصف",
+        "وتركيز في الاختبار"
+      ],
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "الاختبار الجيد يفيد حين يفشل: رسالة تقول ما توقّعناه وما جاء، واسم يصف الحالة لا الرقم، واختبار واحد لسبب واحد. والاختبار الذي يفشل بلا رسالة واضحة يكلّف من يقرأه وقتًا أطول من كتابته."
+    },
+    {
+      "template": "section",
+      "id": "go-style-d2-p05",
+      "kicker": "القرارات · ما لم يُحسم",
+      "kicker_en": "Decisions · Non-decisions",
+      "title": "ما تركه الدليل مفتوحًا",
+      "title_en": "What the guide leaves open",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "ليس كل شيء قرارًا",
+        "والسياق يحكم",
+        "والمراجعة تسأل"
+      ],
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "قسم غير المحسوم صريح: هناك ما لم يقرّره الدليل لأنه يعتمد على السياق، أو لأن الفريق لم يحسمه. وترك ذلك مكتوبًا أنفع من اختراع قاعدة، لأن القارئ يعرف أنه أمام اختيار لا أمام نصّ."
+    },
+    {
+      "template": "takeaway",
+      "id": "go-style-d2-p06",
+      "eyebrow": "الدرس الرابع",
+      "eyebrow_en": "The fourth lesson",
+      "title": "ما بقي معك",
+      "title_en": "What stays with you",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "صياغة بلا غموض",
+        "وأقل تبعية تكفي",
+        "واختبار يشرح فشله"
+      ],
+      "reveal_at": "auto",
+      "duration": 21,
+      "narration": "ما يبقى أن قرارات اللغة والاختبار كلها تخدم قارئًا واحدًا: من سيعدّل الشيفرة بعدك. ومن كتب صياغة واضحة، وقلّل التبعيات، وجعل فشل الاختبار مفهومًا، ترك مشروعًا يمكن أن يعيش بعده."
+    },
+    {
+      "template": "closing",
+      "id": "go-style-d2-p99",
+      "eyebrow": "الدرس الرابع",
+      "eyebrow_en": "The fourth lesson",
+      "title": "أفضل ممارسات أسلوب Go (1 من 2)",
+      "title_en": "Go Style Best Practices (1 of 2)",
+      "title_px": 104,
+      "byline": "دليل أسلوب Go من Google",
+      "url": "/book/go-style/best-practices-1/index/",
+      "note": "دليل أسلوب Go من Google — Google (CC BY 3.0) · الترجمة العربية · creativecommons.org/licenses/by/3.0",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "بعد القرارات تأتي الممارسات: ما يُنصح به في العمل اليومي. الدرس التالي يبدأ بالتسمية وحجم الحزمة والاستيراد ومعالجة الأخطاء والتوثيق."
+    }
+  ]
+}

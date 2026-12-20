@@ -1,0 +1,99 @@
+{
+ "id": "frontend-architecture/implementing--component-hierarchy-and-breakdown",
+ "book": "frontend-architecture",
+ "title": "Component Hierarchy & Breakdown (التسلسل الهرمي للمكونات وتقسيمها)",
+ "head_left": "Frontend Architecture (معمارية الواجهات الأمامية)",
+ "head_right": "Implementing · Lesson 30 (التنفيذ · الدرس الثلاثون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/frontend-architecture/implementing--component-hierarchy-and-breakdown.md",
+  "narration_source": "Written from that page's own Arabic transcript; every card line is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "fea-implementing--component-hierarchy-and-breakdown-p01",
+   "kicker": "المفهوم",
+   "kicker_en": "The idea",
+   "title": "التفكير بالمكونات",
+   "title_en": "Thinking in components",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "رسم صناديق حول أجزاء الواجهة",
+    "وتسمية كل صندوق",
+    "وهو نهج شائع منذ React"
+   ],
+   "narration": "إن كنت تستخدم إطارًا قائمًا على المكونات مثل React أو Vue أو Svelte فأنت تعرف على الأرجح مفهوم تقسيم الأمور إلى مكونات. وقد شاع هذا مع ظهور React، وفي مقال عن التفكير في React يقترحون تقسيم واجهة تطبيقنا: أن نرسم بصريًّا صناديق حول أجزاء الواجهة ونعطي كل مكوّن اسمًا.",
+   "reveal_at": "auto",
+   "duration": 12.0
+  },
+  {
+   "template": "section",
+   "id": "fea-implementing--component-hierarchy-and-breakdown-p02",
+   "kicker": "الخطوة الإضافية",
+   "kicker_en": "One step further",
+   "title": "هرمية لا قائمة",
+   "title_en": "A hierarchy",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "التقسيم وحده قائمة",
+    "والهرمية تنظّمها",
+    "بتسلسل واضح"
+   ],
+   "narration": "المؤلف يفعل هذا طوال الوقت، ويرى أنه منهج رائع للتوضيح ولتصميم طريقة تقسيم وحدات النظام إلى مكونات. لكنه يحب أن يخطو خطوة أبعد وأن ينظّم هذه المكونات بتسلسل هرمي. فالقائمة تخبرك بما لديك، والهرمية تخبرك بمن يحوي من.",
+   "reveal_at": "auto",
+   "duration": 12.0
+  },
+  {
+   "template": "section",
+   "id": "fea-implementing--component-hierarchy-and-breakdown-p03",
+   "kicker": "التسلسلات",
+   "kicker_en": "Two hierarchies",
+   "title": "تسلسلان",
+   "title_en": "Two schemes",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "تسلسل بسيط للعمل اليومي",
+    "وتسلسل آخر للمشاريع الكبيرة",
+    "وكلاهما قابل للتطبيق"
+   ],
+   "narration": "سيشارك تسلسلين هرميين يمكن استخدامهما: الأول هو الأكثر استخدامًا عنده، وهو تسلسل بسيط جدًّا يستخدمه في العمل وفي مشاريعه الشخصية. فوجود أكثر من تسلسل يعني أن الاختيار يتبع حجم المشروع لا صحّة مطلقة. وهذا ما يجعل النصيحة قابلة للاستعمال.",
+   "reveal_at": "auto",
+   "duration": 12.0
+  },
+  {
+   "template": "closing",
+   "id": "fea-implementing--component-hierarchy-and-breakdown-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التمرين 5: تقسيم المكونات",
+   "title_en": "Exercise 5: Component Breakdown",
+   "title_px": 88,
+   "byline": "الدرس التالي · التمرين 5: تقسيم المكونات",
+   "url": "/book/frontend-architecture/implementing/exercise-5-component-breakdown",
+   "note": "أساسيات معمارية الواجهات الأمامية — ماكسي فيريرا، المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+   "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن التمرين 5: تقسيم المكونات.",
+   "reveal_at": "auto",
+   "duration": 7
+  }
+ ]
+}

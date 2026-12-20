@@ -26,6 +26,7 @@
     {
       "template": "section",
       "id": "kinney-visual-studio-code--advanced-debugging-techniques-p01",
+      "duration": 26.21,
       "kicker": "الشرط",
       "kicker_en": "The condition",
       "items": [
@@ -41,6 +42,7 @@
     {
       "template": "section",
       "id": "kinney-visual-studio-code--advanced-debugging-techniques-p02",
+      "duration": 32.41,
       "kicker": "الضبط",
       "kicker_en": "Setting it",
       "items": [
@@ -56,6 +58,7 @@
     {
       "template": "section",
       "id": "kinney-visual-studio-code--advanced-debugging-techniques-p03",
+      "duration": 27.59,
       "kicker": "المثال",
       "kicker_en": "The example",
       "items": [
@@ -71,6 +74,7 @@
     {
       "template": "section",
       "id": "kinney-visual-studio-code--advanced-debugging-techniques-p04",
+      "duration": 32.41,
       "kicker": "الأدوات",
       "kicker_en": "The other tools",
       "items": [
@@ -86,6 +90,7 @@
     {
       "template": "section",
       "id": "kinney-visual-studio-code--advanced-debugging-techniques-p05",
+      "duration": 31.72,
       "kicker": "الأبعد",
       "kicker_en": "Further out",
       "items": [
@@ -101,6 +106,7 @@
     {
       "template": "closing",
       "id": "kinney-visual-studio-code--advanced-debugging-techniques-p06",
+      "duration": 10.34,
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "مساحات العمل متعدّدة الجذور",

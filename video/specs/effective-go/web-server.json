@@ -1,0 +1,186 @@
+{
+ "id": "effective-go/web-server",
+ "book": "effective-go",
+ "title": "A web server (خادم ويب)",
+ "head_left": "Effective Go (دليل الكتابة الفعّالة)",
+ "head_right": "One lesson per section (درس لكل قسم)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 5.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "الفصل السادس عشر · خادم ويب",
+   "eyebrow_en": "Chapter 16 · A web server",
+   "title": "خادم ويب",
+   "title_en": "A web server",
+   "title_px": 118,
+   "byline": "Effective Go · The Go Authors",
+   "lede": "برنامج كامل في صفحة واحدة، بالمكتبة القياسية وحدها.",
+   "stats": [
+    {
+     "value": "4",
+     "label": "حزم مستوردة"
+    },
+    {
+     "value": "1",
+     "label": "معالج واحد"
+    },
+    {
+     "value": "0",
+     "label": "اعتمادية خارجية"
+    }
+   ],
+   "id": "effective-go-web-server-p01",
+   "reveal_at": "auto",
+   "narration": "القسم الأخير يختم ببرنامج كامل لا مقتطف: خادم ويب يأخذ نصًّا قصيرًا ويعيد صورة رمز تُقرأ بالكاميرا. والبرنامج يأتي كاملًا ثم يأتي الشرح بعده، لأنه مثال على أنّ المكتبة القياسية وحدها تكفي لبناء خدمة صغيرة تعمل.",
+   "duration": 24.83
+  },
+  {
+   "template": "section",
+   "kicker": "البرنامج",
+   "kicker_en": "The program",
+   "title": "خادم كامل في صفحة",
+   "title_en": "A whole server on one page",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "أربع حزم من المكتبة القياسية",
+    "قالب ونموذج ومعالج",
+    "ولا اعتمادية خارجية"
+   ],
+   "id": "effective-go-web-server-p02",
+   "reveal_at": "auto",
+   "narration": "البرنامج يستورد أربع حزم من المكتبة القياسية: معاملات الطرفية، وقالب النصوص، والتسجيل، وخادم الشبكة. وفيه نموذج يُحلَّل مرة واحدة، ودالة رئيسية تُسجّل معالجًا وتبدأ الاستماع. وهذا هو البرنامج كله، لا مقتطف من مشروع أكبر، ويعمل بلا اعتمادية خارجية.",
+   "duration": 26.21
+  },
+  {
+   "template": "section",
+   "kicker": "الوظيفة",
+   "kicker_en": "What it does",
+   "title": "من نص إلى رمز",
+   "title_en": "From text to a code",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "يأخذ نصًّا قصيرًا",
+    "وينادي خدمة توليد الرمز",
+    "ويعيد صورة تُقرأ بالكاميرا"
+   ],
+   "id": "effective-go-web-server-p03",
+   "reveal_at": "auto",
+   "narration": "الوظيفة بسيطة ومفيدة: خدمة على الشبكة تنسّق البيانات تلقائيًا في رسوم، لكن استعمالها تفاعليًا صعب لأن البيانات تُوضع في عنوان الطلب. فهذا الخادم يوفّر واجهة أجمل لشكل واحد من البيانات: يأخذ نصًّا قصيرًا، ويطلب صورة رمز ترمّزه، فتُقرأ بالكاميرا بدل كتابته على لوحة هاتف صغيرة.",
+   "duration": 31.03
+  },
+  {
+   "template": "section",
+   "kicker": "التوجيه",
+   "kicker_en": "Routing",
+   "title": "معالج واحد",
+   "title_en": "One handler",
+   "title_px": 104,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "مسار واحد يقبل كل شيء",
+    "الدالة تُسجَّل على الجذر",
+    "والخادم يبدأ بالاستماع"
+   ],
+   "id": "effective-go-web-server-p04",
+   "reveal_at": "auto",
+   "narration": "التوجيه في هذا البرنامج مسار واحد يقبل كل شيء، لأن الخدمة كلها وظيفة واحدة: تقرأ معاملًا من الطلب وتُعيد صفحة. وتسجيل المعالج على الجذر يكفي، ثم يبدأ الخادم بالاستماع على العنوان المطلوب، ولا حاجة إلى موجّه ولا إلى وسائط.",
+   "duration": 26.9
+  },
+  {
+   "template": "section",
+   "kicker": "القالب",
+   "kicker_en": "The template",
+   "title": "نص ثابت يُحلَّل مرة",
+   "title_en": "Parsed once",
+   "title_px": 88,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "القالب يُحلَّل عند الإقلاع",
+    "والفشل يوقف البرنامج",
+    "فلا عمل متكرّر في كل طلب"
+   ],
+   "id": "effective-go-web-server-p05",
+   "reveal_at": "auto",
+   "narration": "القالب نصّ ثابت يُحلَّل مرة واحدة عند الإقلاع، وإن فشل التحليل توقّف البرنامج بدل أن يكتشف الخطأ عند أول طلب. وهذه عادة تستحق أن تُنقل إلى كل مشروع: كل ما يمكن تحضيره مرة، يُحضَّر عند الإقلاع لا في مسار الطلب.",
+   "duration": 27.59
+  },
+  {
+   "template": "section",
+   "kicker": "الوسائط",
+   "kicker_en": "Parameters",
+   "title": "معامل من الطرفية",
+   "title_en": "A flag from the shell",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "العنوان يُقرأ من معامل",
+    "وقيمة افتراضية للاستعمال",
+    "والتحليل قبل الاستخدام"
+   ],
+   "id": "effective-go-web-server-p06",
+   "reveal_at": "auto",
+   "narration": "عنوان الخدمة يُقرأ من معامل في الطرفية، وله قيمة افتراضية تُغني عن تمريره في الاستعمال العادي. وتحليل المعاملات يحدث قبل أي استخدام، فتصبح الخدمة قابلة للتشغيل على منفذ آخر بلا تعديل الشيفرة، وهذا فرق عملي عند التجربة والنشر.",
+   "duration": 26.21
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "Takeaway",
+   "title": "ما يُظهره المثال",
+   "title_en": "What the example shows",
+   "title_px": 96,
+   "items": [
+    "المكتبة القياسية تكفي",
+    "الحزم صغيرة وواضحة",
+    "والبرنامج كامل لا مقتطف"
+   ],
+   "id": "effective-go-web-server-p07",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "الخلاصة أنّ المثال يُظهر ما تقوله هذه الوثيقة كلها: المكتبة القياسية وحدها تكفي لخدمة صغيرة تعمل، والحزم صغيرة وواضحة، والبرنامج كامل يمكن قراءته من أوله إلى آخره في جلسة واحدة. وهذا هو المعيار الذي تُقاس به الشيفرة الجيدة.",
+   "duration": 26.21
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أتممت الكتاب",
+   "title_en": "You finished the book",
+   "title_px": 104,
+   "byline": "Effective Go · The Go Authors",
+   "url": "https://go.dev/doc/effective_go",
+   "note": "Go الفعّالة — The Go Authors (CC BY 4.0) · الترجمة العربية · creativecommons.org/licenses/by/4.0",
+   "id": "effective-go-web-server-p08",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18,
+   "narration": "فإن أردت أن تعود إلى صفحة الدليل لتراجع أقسامه، أو تبدأ من قسم بعينه، فهذه هي النهاية.",
+   "duration": 11.72
+  }
+ ],
+ "provenance": {
+  "page": "content/effective-go/web-server--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

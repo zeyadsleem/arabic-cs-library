@@ -1,0 +1,112 @@
+{
+  "id": "open-workbook-cryptology/release-notes",
+  "book": "open-workbook-cryptology",
+  "title": "Release Notes (ملاحظات الإصدار)",
+  "head_left": "Open Workbook of Cryptology (كرّاس التشفير المفتوح)",
+  "head_right": "Release Notes (ملاحظات الإصدار)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.6
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "id": "owoc-rn-p01",
+      "eyebrow": "كرّاس التشفير المفتوح",
+      "eyebrow_en": "Open Workbook of Cryptology",
+      "title": "ملاحظات الإصدار",
+      "title_en": "Release Notes",
+      "title_px": 104,
+      "byline": "ملاحظات الإصدار · مسوّدة أولى ونسختها",
+      "lede": "مسوّدة أولى لكتاب مدرسي حرّ، تُشارك على علّاتها، برخصة تسمح بالمشاركة والتكييف.",
+      "stats": [
+        {
+          "value": "1",
+          "label": "فصل دراسي واحد"
+        },
+        {
+          "value": "2021",
+          "label": "نسخة 11 يونيو"
+        },
+        {
+          "value": "4.0",
+          "label": "رخصة CC BY-SA"
+        }
+      ],
+      "narration": "هذه ملاحظات إصدار كرّاس التشفير المفتوح. المؤلف يعرّف الكتاب بأنه مسوّدة أولى لكتاب مدرسي حرّ، تُشارك على علّاتها، برخصة تسمح بالمشاركة والتكييف مع نسبة العمل إلى صاحبه.",
+      "reveal_at": "auto",
+      "duration": 16
+    },
+    {
+      "template": "section",
+      "id": "owoc-rn-p02",
+      "kicker": "لماذا هذه المسوّدة",
+      "kicker_en": "Why this draft",
+      "title": "لماذا هذه المسوّدة",
+      "title_en": "Why this draft",
+      "title_px": 84,
+      "item_px": 32,
+      "item_pad": 14,
+      "items": [
+        "كتاب حرّ بالحرية لا بالمجّانية",
+        "استُخدم في مقرّر CIS 491 ربيع 2021",
+        "وفيه فجوات حقيقية يعرفها المؤلف"
+      ],
+      "narration": "الكتاب كُتب ليدرَّس في فصل دراسي واحد، وقد استُخدم في مقرّر CIS 491 في جامعة ولاية كولورادو في بويبلو في ربيع 2021. والمؤلف يقول بصراحة إنّ النسخة خشنة وفيها فجوات حقيقية، وإنّ مدرّسًا آخر قد يحتاج تكييفًا كبيرًا، ويشاركها مع ذلك بروح الانفتاح.",
+      "reveal_at": "auto",
+      "duration": 26
+    },
+    {
+      "template": "section",
+      "id": "owoc-rn-p03",
+      "kicker": "الرخصة والنسخة",
+      "kicker_en": "The licence and the version",
+      "title": "الرخصة والنسخة",
+      "title_en": "The licence and the version",
+      "title_px": 84,
+      "item_px": 32,
+      "item_pad": 14,
+      "items": [
+        "رخصة المشاع الإبداعي: مشاركة وتكييف حتى تجاريًّا",
+        "ولا يمكن سحب هذه الحقوق",
+        "وأحدث نسخة على موقع المؤلف"
+      ],
+      "narration": "العمل صادر برخصة المشاع الإبداعي نَسب المُصنَّف والمشاركة بالمثل، أربعة صفر دولية، التي تتيح مشاركته وتكييفه حتى لغرض تجاري، بشرط نسبة العمل إلى صاحبه وترخيص ما يُبنى عليه بالمثل، ولا يمكن سحب هذه الحقوق. وهذه النسخة مؤرّخة في الحادي عشر من يونيو عام 2021، وأحدث نسخة تُلتمس من موقع المؤلف.",
+      "reveal_at": "auto",
+      "duration": 31
+    },
+    {
+      "template": "closing",
+      "id": "owoc-rn-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تصدير: لماذا يحتاج الجميع قليلًا من التشفير",
+      "title_en": "Preface: why everyone needs a little cryptography",
+      "title_px": 96,
+      "byline": "تصدير: لماذا يحتاج الجميع قليلًا من التشفير",
+      "url": "/book/open-workbook-cryptology/preface/index/",
+      "note": "Open Workbook of Cryptology — Jonathan A. Poritz (CC BY-SA 4.0) · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-SA 4.0",
+      "narration": "في الصفحة التالية تصدير الكتاب: لماذا يحتاج الجميع قليلًا من التشفير.",
+      "reveal_at": "auto",
+      "duration": 7
+    }
+  ],
+  "provenance": {
+    "page": "content/open-workbook-cryptology/release-notes--index.md",
+    "page_commit": "97b2d56272de2d1f80ed37b62c3268f5dbe83002",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent",
+    "durations_source": "plan, not a measurement: no film exists for this page, so each duration is the narration's word count at 1.637 words a second, the rate measured on this book's own three films (preface, ch01, ch02: 812 words over 496.12 s)",
+    "_title": "Release Notes (ملاحظات الإصدار)",
+    "judgement": "A front-matter page, filmed for the same reason a preface is: the author is speaking to the reader about the book itself - that it is a first draft, where it was taught, what its licence permits, which version this is. Not a stub: it carries the author's own prose, and a card set drawn from it says something a reader cannot get from the table of contents."
+  },
+  "version": 1
+}

@@ -72,7 +72,7 @@
    "kicker_en": "Enforcement",
    "title": "إضافة تُفشل البناء",
    "title_en": "A plugin that fails the build",
-   "code": "class BundleBudgetPlugin {\n  constructor(options) {\n    this.budgets = options.bundles || [];\n    this.chunkBudget = options.chunks || {};\n    this.failOnError = options.failOnError !== false;\n  }\n  apply(compiler) {\n    compiler.hooks.done.tap('BundleBudgetPlugin', (stats) => { /* check */ });\n  }\n}",
+   "code": "class BundleBudgetPlugin {\n  constructor(options) {\n    this.budgets = options.bundles || [];\n    this.chunkBudget = options.chunks || {};\n    this.failOnError = options.failOnError !== false;\n  }\n  apply(compiler) {\n    compiler.hooks.done.tap('BundleBudgetPlugin', (stats) => {\n      /* check */\n    });\n  }\n}",
    "code_caption": "فحص بعد البناء وإفشال",
    "narration": "الميزانية التي لا تُفرض تصير تعليقًا في وثيقة: إضافة في البناء تفحص الأحجام بعد الانتهاء، وتُفشل البناء عند تجاوز الحدّ. والإفشال هو ما يجعلها تعمل، لأنه يوقف التدهور في طلب الدمج لا بعد النشر. والتحذير وحده يُتجاهل بعد أسبوعين. والقاعدة أن تُقرن كل ميزانية بآلية تمنع تجاوزها.",
    "reveal_at": "auto",
@@ -88,7 +88,7 @@
    "title_px": 88,
    "byline": "القسم التالي · مراقبة الأداء في الإنتاج",
    "url": "/book/kinney/react-performance/production-performance-monitoring/",
-   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "note": "React Performance — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "للمراقبة في الإنتاج بعد أن تُفرض الميزانية، انتقل إلى مراقبة الأداء في الإنتاج.",
    "reveal_at": "auto",
    "duration": 8.2

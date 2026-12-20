@@ -13,27 +13,221 @@
     1920,
     1080
   ],
+  "poster": {
+    "scene": 0,
+    "at": 3.9
+  },
+  "provenance": {
+    "page": "content/kinney/full-stack-typescript--index.md",
+    "page_commit": "97b2d56272de2d1f80ed37b62c3268f5dbe83002",
+    "narration_source": "the served clip's own captions (static/media/kinney/full-stack-typescript--index.ar.vtt, 34 cues, the last ending at 00:02:21.830 against a 141.832 s file), each scene taking the cues that start inside its own cut, in order, word for word; nothing here was written for this spec",
+    "durations_source": "the served file's own cuts, measured on kinney--full-stack-typescript--index.mp4 (3646897 bytes, sha256 69da44e8807d9da22df498c5d8c9e04f150af5b25f09f00630a54cb013c86367, 141.832357 s) from archive.org item arabic-cs-library-videos: scene boundaries at 0.1, 10.8, 30.2, 43.4, 54.2, 73.9, 85.9, 99.5, 112.4, 129.7 and 141.83 s, detected at 10 fps on grey 96x54 frames with a mean-absolute-difference threshold of 0.9 and cuts under 0.6 s merged. Ten scenes summing to 141.73 s against the file's 141.832 s; the 0.1 s at the head and 0.13 s at the tail are the lead-in and the last frame, not scenes",
+    "observed_card_text": "The title card reads eyebrow 'Full Stack TypeScript (TypeScript للويب الكامل)', title 'أنواع آمنة من الواجهة إلى الخادم' with 'Types that hold from the client to the server' under it, byline 'Steve Kinney · الدورة السادسة في هذا الكتاب', the lede 'لماذا لا تكفي أنواع TypeScript وحدها حين تصل بيانات المستخدم الحقيقية.' and three figures in a left column: 3 مكتبات في المسار, 1 مواصفة توثيق, 1 طبقة قاعدة بيانات. The running head prints 'Full Stack TypeScript (TypeScript للويب الكامل)' on the right and 'Lecture 6 of 16 (المحاضرة 6 من 16)' on the left. The seven section cards print the English line at the left margin, as .title-en{text-align:left} supplies. The server card carries a code block under the items with the caption 'تواقيع Express العامة في TypeScript' above it. The closing card prints 'OpenClaw: مساعدك الشخصي' with no English line under it, the byline 'الفصل التالي في هذا الكتاب', the url /book/kinney/openclaw/index/ and the note 'Full Stack TypeScript — Steve Kinney، ترجمة عربية داخل هذه المكتبة.'",
+    "closing_note": "Two card defects, both the film's and not the spec's. The delivered closing card prints 'OpenClaw: مساعدك الشخصي' while its destination page prints 'OpenClaw: مساعدك الذكي الشخصي', so the card drops 'الذكي'; the spec keeps the page's words because the destination page is the authority for a card's name and a re-cut is where the film gets fixed. The delivered card's licence line also stops at 'ترجمة عربية داخل هذه المكتبة.' and omits the no-licence statement that video/licences.tsv requires on every kinney card; the spec carries the table's line, which is what a re-cut prints. Neither is written into video/closing-card-known-failures.tsv, which is the captain's file.",
+    "replaces_stub": "A closing-card-only stub stood at this path (one scene, no narration, no per-scene durations, duration 141.83 s on the closing card alone, and a byline 'الفيديو الثاني والثلاثون · OpenClaw: مساعدك الذكي الشخصي' that no frame prints). This spec replaces it with the film's ten scenes.",
+    "waw": "Scenes p07 and p08 open on a bare waw ('وإن أردت', 'وللاختبار'). The narration is the film's own words, so the openings are recorded in video/reconstruction-waw-findings.tsv as re-cut findings rather than reworded.",
+    "layout": "title_px 82 and title_dir rtl on the closing card are measured from the film, not chosen: the film's closing headline occupies rows 455-542 of 1080, which title_px 82 reproduces exactly (band 88 px against 88), and its ink runs flush to the same right margin as the byline (455 of 480), which title_dir rtl reproduces and the default dir=auto does not - a Latin-first title under dir=auto sits about 60 px of 480 left of that margin. Re-rendering the card with the film's own words at those settings lands within a few pixels of the frame; the residual the artefact gate reports comes from the one word the film's card drops."
+  },
+  "version": 1,
   "scenes": [
     {
+      "id": "kinney-full-stack-typescript--index-p01",
+      "template": "title",
+      "eyebrow": "TypeScript للويب الكامل",
+      "eyebrow_en": "Full Stack TypeScript",
+      "title": "أنواع آمنة من الواجهة إلى الخادم",
+      "title_en": "Types that hold from the client to the server",
+      "title_px": 88,
+      "byline": "Steve Kinney · الدورة السادسة في هذا الكتاب",
+      "lede": "لماذا لا تكفي أنواع TypeScript وحدها حين تصل بيانات المستخدم الحقيقية.",
+      "stats": [
+        {
+          "value": "3",
+          "label": "مكتبات في المسار"
+        },
+        {
+          "value": "1",
+          "label": "مواصفة توثيق"
+        },
+        {
+          "value": "1",
+          "label": "طبقة قاعدة بيانات"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "هذه دورة TypeScript للويب الكامل. محورها سؤال واحد. كيف تحفظ الأنواع أمانها من الواجهة إلى الخادم.",
+      "duration": 10.7
+    },
+    {
+      "id": "kinney-full-stack-typescript--index-p02",
+      "template": "section",
+      "kicker": "المشكلة",
+      "kicker_en": "The problem",
+      "title": "ما بعد وقت الترجمة",
+      "title_en": "Beyond compile time",
+      "title_px": 90,
+      "item_px": 36,
+      "item_pad": 26,
+      "items": [
+        "الأنواع تحمي وقت الترجمة",
+        "المدخلات الحقيقية تصل في التشغيل",
+        "وهناك يبدأ الألم"
+      ],
+      "reveal_at": "auto",
+      "narration": "في تطبيقات TypeScript الحديثة، التحقق من البيانات ليس رفاهية. الأنواع تحمي وقت الترجمة. أما المدخلات الحقيقية فتصل في وقت التشغيل. وهناك يبدأ الألم. والسؤال كله: من يضمن أن الشكل الذي وعدت به هو ما يصل فعلًا.",
+      "duration": 19.4
+    },
+    {
+      "id": "kinney-full-stack-typescript--index-p03",
+      "template": "section",
+      "kicker": "الحارس",
+      "kicker_en": "The runtime guard",
+      "title": "Zod يحرس التشغيل",
+      "title_en": "Zod guards the runtime",
+      "title_px": 90,
+      "item_px": 36,
+      "item_pad": 26,
+      "items": [
+        "ليس أداة تحقّق فقط",
+        "حارس كامل لوقت التشغيل",
+        "يمنع المدخلات المهملة"
+      ],
+      "reveal_at": "auto",
+      "narration": "هنا يأتي Zod. ليس أداة تحقّق فقط. بل حارس كامل لوقت التشغيل. يمنع أن تدخل بيانات المستخدم المهملة إلى شيفرتك.",
+      "duration": 13.2
+    },
+    {
+      "id": "kinney-full-stack-typescript--index-p04",
+      "template": "section",
+      "kicker": "النماذج",
+      "kicker_en": "The forms",
+      "title": "مخطط واحد، وجهان",
+      "title_en": "One schema, two sides",
+      "title_px": 90,
+      "item_px": 36,
+      "item_pad": 26,
+      "items": [
+        "مخططات مُنمّطة للنماذج",
+        "تحقّق على العميل",
+        "ثم فحص نهائي على الخادم"
+      ],
+      "reveal_at": "auto",
+      "narration": "بإقران Zod مع React Hook Form، تتحقّق المخططات المُنمّطة في العميل، ثم ينتقل الفحص للخادم ويُعاد قبل الكتابة.",
+      "duration": 10.8
+    },
+    {
+      "id": "kinney-full-stack-typescript--index-p05",
+      "template": "section",
+      "kicker": "الخادم",
+      "kicker_en": "The server",
+      "title": "Express آمن الأنواع",
+      "title_en": "A type-safe Express",
+      "title_px": 90,
+      "item_px": 36,
+      "item_pad": 26,
+      "items": [
+        "تواقيع عامة تُنمّط الطلب",
+        "استجابات API متسقة",
+        "وسيط أخطاء واحد"
+      ],
+      "reveal_at": "auto",
+      "narration": "على الخادم، يُعجن Express ليصير آمن الأنواع. عبر تواقيع عامة تُنمّط الطلب. وربط Zod للتحقق في وقت التشغيل. مع استجابات متسقة، ووسيط أخطاء واحد. وتبقى ملفات تعريف الارتباط تحت السيطرة.",
+      "duration": 19.7,
+      "code_caption": "تواقيع Express العامة في TypeScript",
+      "code": "Request<Params, ResBody, ReqBody, ReqQuery>"
+    },
+    {
+      "id": "kinney-full-stack-typescript--index-p06",
+      "template": "section",
+      "kicker": "التوثيق",
+      "kicker_en": "The documentation",
+      "title": "توثيق من الشيفرة",
+      "title_en": "Docs generated from code",
+      "title_px": 90,
+      "item_px": 36,
+      "item_pad": 26,
+      "items": [
+        "OpenAPI من شيفرة TypeScript",
+        "التوثيق يبقى متزامنًا",
+        "خطوة آلية لا مهمة يدوية"
+      ],
+      "reveal_at": "auto",
+      "narration": "ثم تأتي الخطوة التي يكرهها الجميع: التوثيق. هنا يُولَّد OpenAPI من شيفرة TypeScript، فيبقى متزامنًا مع التحقق.",
+      "duration": 12.0
+    },
+    {
+      "id": "kinney-full-stack-typescript--index-p07",
+      "template": "section",
+      "kicker": "النداءات",
+      "kicker_en": "The calls",
+      "title": "tRPC بلا تعريفات منفصلة",
+      "title_en": "tRPC without separate definitions",
+      "title_px": 90,
+      "item_px": 36,
+      "item_pad": 26,
+      "items": [
+        "استدعاءات مفحوصة الأنواع",
+        "بلا تعريفات REST منفصلة",
+        "tRPC في الواجهة والخادم"
+      ],
+      "reveal_at": "auto",
+      "narration": "وإن أردت التعمق في نقاط النهاية، فـ tRPC يلغي التعريفات المنفصلة. تستدعي الإجراءات من واجهتك مباشرة. وكل استدعاء مفحوص الأنواع.",
+      "duration": 13.6
+    },
+    {
+      "id": "kinney-full-stack-typescript--index-p08",
+      "template": "section",
+      "kicker": "الاختبار",
+      "kicker_en": "The tests",
+      "title": "كل طبقة تُختبر",
+      "title_en": "Every layer gets tested",
+      "title_px": 90,
+      "item_px": 36,
+      "item_pad": 26,
+      "items": [
+        "مخططات Zod في الاختبارات",
+        "مسارات Express عبر supertest",
+        "استدعاءات tRPC وحديًا"
+      ],
+      "reveal_at": "auto",
+      "narration": "وللاختبار نصيب. تربط مخططات Zod بأطر الاختبار. تفحص مسارات Express عبر supertest. وتختبر استدعاءات tRPC وحديًا.",
+      "duration": 12.9
+    },
+    {
+      "id": "kinney-full-stack-typescript--index-p09",
+      "template": "takeaway",
+      "eyebrow": "الخلاصة",
+      "eyebrow_en": "In summary",
+      "title": "ما تحمله معك",
+      "title_en": "What you take away",
+      "title_px": 104,
+      "item_px": 38,
+      "item_pad": 24,
+      "items": [
+        "أنواع موحّدة من القاعدة إلى الواجهة",
+        "تحقّق في الترجمة والتشغيل",
+        "تطبيق لا يفاجئك بحقل غير معرّف"
+      ],
+      "reveal_at": "auto",
+      "narration": "الخلاصة: أنواع موحّدة من قاعدة البيانات إلى الواجهة. هكذا يقلّ صداع عدم تطابق الواجهة البرمجية. ويبقى التطوير رشيقًا. وتخرج وأنت تعرف كيف تصنع تطبيقًا متينًا.",
+      "duration": 17.3
+    },
+    {
+      "id": "kinney-full-stack-typescript--index-p10",
       "template": "closing",
-      "id": "kinney-full-stack-typescript--index-closing",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
-      "title": "مساعدك الذكي الشخصي",
-      "title_en": "OpenClaw",
-      "title_px": 88,
-      "byline": "الفيديو الثاني والثلاثون · OpenClaw: مساعدك الذكي الشخصي",
+      "title": "OpenClaw: مساعدك الذكي الشخصي",
+      "title_en": "",
+      "single_line": true,
+      "title_px": 82,
+      "byline": "الفصل التالي في هذا الكتاب",
       "url": "/book/kinney/openclaw/index/",
       "note": "Full Stack TypeScript — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
       "reveal_at": "auto",
-      "duration": 141.83
+      "narration": "بهذا تنتهي النظرة العامة. الفصل التالي ينتقل إلى OpenClaw. مساعدك الذكي الشخصي، وكيف تبنيه وتشغّله.",
+      "duration": 12.13,
+      "title_dir": "rtl"
     }
-  ],
-  "provenance": {
-    "page": "content/kinney/full-stack-typescript--index.md",
-    "reconstructed": "closing-card only",
-    "read_from": "the served clip's opening frame (static/media/kinney/full-stack-typescript--index-poster.jpg) and its captions (static/media/kinney/full-stack-typescript--index.ar.vtt)",
-    "rebuild_guard": "Closing-card-only spec for a page that has a row in the video map and no spec anywhere in the tree (checked by provenance page, not by filename). head_left, head_right and the course's own Arabic card title were read from the served clip's opening frame; the destination comes from the clip's own closing narration, which says the next chapter moves to OpenClaw, and its Arabic and English names come from the manifest entry for openclaw/index. The closing frame itself was not among the artifacts available here, so the eyebrow, byline and title_px follow the book's standing card rule rather than a frame I could read. fps, size and voice are the book's renderer defaults. No narration, duration or audio reference is asserted: the splice copies the served audio untouched."
-  },
-  "version": 1
+  ]
 }

@@ -1,0 +1,169 @@
+{
+ "id": "go-production/defer-and-reference-types",
+ "book": "go-production",
+ "title": "Defer and Reference Types (defer والأنواع المرجعية)",
+ "head_left": "Production grade Go from scratch (من الصفر إلى الإنتاج)",
+ "head_right": "Episode 10 · Defer and Reference Types (الحلقة العاشرة: defer والأنواع المرجعية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 8.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "Production grade Go from scratch",
+   "eyebrow_en": "",
+   "title": "defer والأنواع المرجعية",
+   "title_en": "Defer and Reference Types",
+   "title_px": 112,
+   "byline": "الحلقة العاشرة · سبع وثلاثون حلقة",
+   "lede": "الحلقة العاشرة: تأجيل التنفيذ إلى ما بعد العودة، ثم المؤشرات في لغة تمرّر بالقيمة.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "مكدّس لكل دالة"
+    },
+    {
+     "value": "2",
+     "label": "سببان للتأجيل"
+    },
+    {
+     "value": "0",
+     "label": "استثناءات في اللغة"
+    }
+   ],
+   "id": "go-production-defer-and-reference-types-p01",
+   "reveal_at": "auto",
+   "narration": "الحلقة العاشرة تشرح التأجيل: تعبير لا يُنفَّذ في مكانه بل يُدفع إلى مكدّس الدالة ويُنفَّذ عند عودتها بترتيب معاكس. ثم تنتقل إلى الأنواع المرجعية والمؤشرات، وإلى ما يعنيه تمرير القيمة في لغة كل شيء فيها يُمرَّر بالقيمة.",
+   "item_px": 34,
+   "item_pad": 18,
+   "duration": 25.52
+  },
+  {
+   "template": "section",
+   "kicker": "كيف يعمل",
+   "kicker_en": "How it works",
+   "title": "يُقيَّم ثم يُؤجَّل",
+   "title_en": "Evaluated, then deferred",
+   "title_px": 96,
+   "items": [
+    "التعبير يُقيَّم في مكانه",
+    "يُدفع إلى مكدّس الدالة",
+    "يُفرَّغ بترتيب معاكس"
+   ],
+   "id": "go-production-defer-and-reference-types-p02",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "التأجيل لا ينفّذ السطر الذي أمامه، بل يؤجّله: التعبير يُقيَّم في مكانه ثم يُدفع إلى مكدّس خاص بالدالة، ولا يُنفَّذ حتى تعود الدالة. وحين تعود تُفرَّغ المكدّسة بترتيب معاكس، فآخر ما دُفع أول ما يُنفَّذ، ولو كرّرت التأجيل في حلقة لخُرجت النتائج معكوسة.",
+   "duration": 29.66
+  },
+  {
+   "template": "section",
+   "kicker": "لماذا",
+   "kicker_en": "Why",
+   "title": "سببان للتأجيل",
+   "title_en": "Two reasons to defer",
+   "title_px": 96,
+   "items": [
+    "النسيان وارد في الإغلاق",
+    "التوقّف المفاجئ يمنع سطر الإغلاق",
+    "التسريب نتيجة لا خطأ ظاهر"
+   ],
+   "id": "go-production-defer-and-reference-types-p03",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "السبب الأول بشري: من يفتح ملفًا أو اتصال قاعدة بيانات يجب أن يغلقه، والنسيان وارد. والسبب الثاني أخطر: البرنامج قد يتوقّف قبل أن يصل إلى سطر الإغلاق، فلو كان الإغلاق في آخر الدالة لما نُفِّذ عند التوقّف المفاجئ، ويبقى الملف أو الاتصال مفتوحًا: تسريب لا يظهر كخطأ.",
+   "duration": 32.41
+  },
+  {
+   "template": "section",
+   "kicker": "المؤشرات",
+   "kicker_en": "Pointers",
+   "title": "العنوان والمحتوى",
+   "title_en": "The address and the value",
+   "title_px": 96,
+   "items": [
+    "العنوان يُؤخذ برمز، والمحتوى يُقرأ برمز",
+    "تمرير المؤشر يعدّل الأصل",
+    "النقطة تعمل مع المؤشر دون رمز"
+   ],
+   "id": "go-production-defer-and-reference-types-p04",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "المؤشر يحمل عنوان متغيّر: يُؤخذ العنوان برمز، ويُقرأ المحتوى برمز آخر، والتعديل من خلاله يغيّر الأصل. ولماذا يهمّ هذا؟ لأن Go تمرّر كل شيء بالقيمة، فحين تمرّر بنية إلى دالة تصل نسخة منها ولا يظهر تعديلها خارجها، أما المؤشر فيجعل الدالة تعمل على الأصل.",
+   "duration": 30.34
+  },
+  {
+   "template": "section",
+   "kicker": "القرار",
+   "kicker_en": "The decision",
+   "title": "مؤشر أم قيمة",
+   "title_en": "Pointer or value",
+   "title_px": 104,
+   "items": [
+    "القيمة: بيانات صغيرة بلا تعديل",
+    "المؤشر: تعديل أو بنية كبيرة",
+    "المؤشر حين تعني الغياب"
+   ],
+   "id": "go-production-defer-and-reference-types-p05",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "يبقى سؤال دائم: متى تستخدم المؤشر ومتى تستخدم القيمة؟ القاعدة العملية أن تستخدم القيمة حين تكون البيانات صغيرة ولا تحتاج إلى تعديلها في المكان، والمؤشر حين تحتاج إلى التعديل أو حين تكون البنية كبيرة أو حين تريد أن يعني الغياب شيئًا، والتفصيل في درس البنى والطرائق.",
+   "duration": 31.72
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "Takeaway",
+   "title": "الإغلاق بجانب الفتح",
+   "title_en": "Close next to open",
+   "title_px": 88,
+   "items": [
+    "سطر التنظيف بعد سطر الفتح",
+    "القارئ يقرأ العملية كاملة",
+    "يُنفَّذ حتى عند التوقّف"
+   ],
+   "id": "go-production-defer-and-reference-types-p06",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "التأجيل يحلّ الحالتين معًا: يُكتب سطر الإغلاق في السطر التالي للفتح مباشرة، فيقرأه القارئ كجزء من العملية نفسها، ويُنفَّذ دائمًا عند عودة الدالة، سواء عادت بنجاح أو توقّفت في منتصفها. وفي مشاريع الاختبار الحقيقية يُبدأ الاتصال ثم يُؤجَّل تفكيكه في السطر التالي، فيبقى التنظيف مضمونًا.",
+   "duration": 31.03
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "البنى والمصفوفات",
+   "title_en": "Structs and Arrays",
+   "title_px": 96,
+   "byline": "القسم التالي · البنى والمصفوفات",
+   "url": "/book/go-production/go/structs-and-arrays",
+   "note": "Production grade Go from scratch — Sriniously (YouTube playlist) (المصدر لا يذكر ترخيصًا)",
+   "id": "go-production-defer-and-reference-types-p07",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18,
+   "narration": "فإن أردت أن تعرف كيف تُعرَّف البنية وتُهيَّأ، فالحلقة التالية تبدأ من هناك.",
+   "duration": 8.97
+  }
+ ],
+ "provenance": {
+  "page": "content/go-production/go--defer-and-reference-types.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

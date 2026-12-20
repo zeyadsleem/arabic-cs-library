@@ -1,0 +1,165 @@
+{
+  "id": "better-auth/concepts/rate-limit",
+  "book": "better-auth",
+  "title": "Rate Limit (تحديد المعدل)",
+  "head_left": "Better Auth — مصادقة شاملة لـ TypeScript",
+  "head_right": "Concepts (فصلاً فصلاً · المفاهيم)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 8.0
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "المفاهيم",
+      "eyebrow_en": "Concepts",
+      "title": "تحديد المعدل",
+      "title_en": "Rate Limit",
+      "title_px": 96,
+      "byline": "Better Auth · Bereket Engida",
+      "lede": "نافذة وحدّ وتخزين، وعنوان يُقرأ من الوسيط لا من الجسم.",
+      "stats": [
+        {
+          "value": "3",
+          "label": "إعدادات"
+        },
+        {
+          "value": "1",
+          "label": "نافذة"
+        }
+      ],
+      "id": "better-auth-concepts-rate-limit-p01",
+      "reveal_at": "auto",
+      "item_px": 34,
+      "item_pad": 18,
+      "narration": "نقاط المصادقة هدف مباشر للتخمين: من يجرّب كلمات مرور كثيرة يريد أن يجرّبها سريعًا. وتحديد المعدل يقطع هذا الطريق بحدّ عددي في نافذة زمنية، وبعنوان يُستخرج من الطلب لا من جسمه.",
+      "duration": 21.38
+    },
+    {
+      "template": "section",
+      "kicker": "الحدّ",
+      "kicker_en": "The limit",
+      "title": "كم في كم",
+      "title_en": "How many, how often",
+      "title_px": 96,
+      "items": [
+        "عدد محاولات",
+        "في نافذة زمنية",
+        "ثم رفض مؤقّت"
+      ],
+      "id": "better-auth-concepts-rate-limit-p02",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "التحديد رقمان: عدد المحاولات المسموح بها، والنافذة التي تُعدّ فيها. وبعد تجاوزهما تُرفض المحاولات حتى تنقضي النافذة. والرقمان يُضبطان بحسب الاستخدام الحقيقي، فحدّ ضيّق جدًا يمنع مستخدمين أبرياء، وواسع جدًا لا يمنع شيئًا.",
+      "duration": 22.76
+    },
+    {
+      "template": "section",
+      "kicker": "العنوان",
+      "kicker_en": "The address",
+      "title": "من أين يُقرأ",
+      "title_en": "Where it comes from",
+      "title_px": 96,
+      "items": [
+        "من ترويسة موثوقة",
+        "لا من جسم الطلب",
+        "وإلا تُخدع بسهولة"
+      ],
+      "id": "better-auth-concepts-rate-limit-p03",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "عنوان المتصل يُقرأ من ترويسة يضيفها الوسيط الموثوق، لا من جسم الطلب. فإن قُرئ من الجسم أمكن للمهاجم أن يغيّره في كل محاولة، فيبدو كعناوين كثيرة ولا يبلغ الحدّ أبدًا. وهذه أشهر ثغرة في تحديد المعدل.",
+      "duration": 24.83
+    },
+    {
+      "template": "section",
+      "kicker": "النافذة",
+      "kicker_en": "The window",
+      "title": "طول الفترة",
+      "title_en": "Window length",
+      "title_px": 96,
+      "items": [
+        "دقيقة أو أكثر",
+        "وتُصفَّر تلقائيًا",
+        "ولا تُحفظ للأبد"
+      ],
+      "id": "better-auth-concepts-rate-limit-p04",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "طول النافذة يوازن بين الحماية والإزعاج: نافذة قصيرة تسمح بمحاولات متفرّقة كثيرة، وطويلة تعاقب من أخطأ مرة. والاختيار المعتاد دقيقة، مع عدّاد يُصفَّر تلقائيًا، حتى لا يبقى مستخدم محجوبًا بعد أن كفّ عن المحاولة.",
+      "duration": 23.45
+    },
+    {
+      "template": "section",
+      "kicker": "التخزين",
+      "kicker_en": "Storage",
+      "title": "أين تُعدّ",
+      "title_en": "Where it is counted",
+      "title_px": 96,
+      "items": [
+        "ذاكرة العملية",
+        "أو مخزن مشترك",
+        "والاختيار بحسب الخوادم"
+      ],
+      "id": "better-auth-concepts-rate-limit-p05",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "العدّاد يُحفظ إما في ذاكرة العملية أو في مخزن مشترك. والفرق يظهر حين يعمل أكثر من خادم: عدّاد في الذاكرة يعني أن لكل خادم حدّه، فيتضاعف الحدّ الفعلي بعدد الخوادم. ولهذا يُستخدم المخزن المشترك عند التوسّع.",
+      "duration": 24.83
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "الخلاصة",
+      "eyebrow_en": "Takeaway",
+      "title": "الحماية رقمان وترويسة",
+      "title_en": "Two numbers and a header",
+      "title_px": 96,
+      "items": [
+        "حدّ ونافذة",
+        "وعنوان من الوسيط",
+        "وعدّاد مشترك عند التوسّع"
+      ],
+      "id": "better-auth-concepts-rate-limit-p06",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 22,
+      "narration": "الخلاصة أن تحديد المعدل ثلاثة قرارات: الحدّ والنافذة، ومصدر العنوان، ومكان العدّاد. وأخطرها الثاني، لأن عنوانًا يُقرأ من الطلب يجعل الحماية تبدو قائمة وهي لا تحمي، وهو خطأ لا يظهر في الاختبار المحلي.",
+      "duration": 22.76
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "إدارة الجلسات",
+      "title_en": "Session Management",
+      "title_px": 96,
+      "byline": "الصفحة التالية · إدارة الجلسات",
+      "url": "/book/better-auth/concepts/session-management/",
+      "note": "Better Auth — مصادقة شاملة لـ TypeScript — Bereket Engida (MIT) · الترجمة العربية · github.com/better-auth/better-auth/blob/main/LICENSE",
+      "id": "better-auth-concepts-rate-limit-closing",
+      "reveal_at": "auto",
+      "item_px": 34,
+      "item_pad": 18,
+      "narration": "بعد حماية المدخل ننتقل إلى ما يبقى بعد الدخول: الجلسات وعمرها وإبطالها.",
+      "duration": 8.28
+    }
+  ],
+  "provenance": {
+    "page": "content/better-auth/concepts--rate-limit.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1
+}

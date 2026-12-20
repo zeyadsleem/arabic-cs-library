@@ -1,0 +1,133 @@
+{
+  "id": "algorithms-unplugged/frontmatter",
+  "book": "algorithms-unplugged",
+  "title": "Algorithms Unplugged (الخوارزميات بدون حاسوب)",
+  "head_left": "Algorithms Unplugged (الخوارزميات بدون حاسوب)",
+  "head_right": "Front matter (مقدّمة الكتاب)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 9.0
+  },
+  "provenance": {
+    "page": "content/algorithms-unplugged/frontmatter--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "algorithms-unplugged-front-p01",
+      "eyebrow": "مقدّمة الكتاب · إحدى وأربعون مقالة",
+      "eyebrow_en": "Front matter · Forty-one essays",
+      "title": "الخوارزميات بدون حاسوب",
+      "title_en": "Algorithms Unplugged",
+      "title_px": 116,
+      "byline": "Berthold Vöcking · Helmut Alt · Martin Dietzfelbinger · Rüdiger Reischuk · Christian Scheideler · Heribert Vollmer · Dorothea Wagner",
+      "lede": "كتاب يشرح أفكار الخوارزميات بلا شيفرة وبلا حاسوب: إحدى وأربعون مقالة قصيرة بلغة مألوفة، تُفهم بالقلم والورق.",
+      "stats": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "هذا الكتاب يشرح أفكار الخوارزميات من غير شيفرة ومن غير حاسوب: إحدى وأربعون مقالة قصيرة، كتبها مؤلفون مختلفون بلغة مألوفة، لتصل إلى قارئ لا يعرف شيئًا عن الحوسبة، ولا يحتاج إلا إلى ورق وقلم."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-front-p02",
+      "kicker": "الكتاب",
+      "kicker_en": "The book",
+      "title": "إحدى وأربعون مقالة قصيرة",
+      "title_en": "Forty-one short essays",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "نشأت معظم المقالات من مبادرة بين جامعات ناطقة بالألمانية، أرادت نقل سحر الخوارزميات وعلوم الحاسوب إلى طلاب المدارس الثانوية. ثم وجد الكتاب طريقه إلى البالغين المهتمين، فصار مدخلًا لغير المتخصصين، بلا رياضيات ثقيلة ولا خبرة سابقة."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-front-p03",
+      "kicker": "البنية",
+      "kicker_en": "The shape",
+      "title": "أربعة أجزاء",
+      "title_en": "Four parts",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الكتاب أربعة أجزاء: البحث والترتيب، ثم الحساب والتشفير، ثم التخطيط والتنسيق والمحاكاة، ثم التحسين. كل جزء يضم نحو عشر مقالات، وكل مقالة قائمة بذاتها، فيمكنك أن تقرأها وحدها ثم تعود إلى غيرها في أي وقت."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-front-p04",
+      "kicker": "بيانات النشر",
+      "kicker_en": "Publication data",
+      "title": "Springer، سنة ألفين وأحد عشر",
+      "title_en": "Springer, 2011",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "صدر الكتاب عن Springer-Verlag في برلين وهايدلبرغ سنة ألفين وأحد عشر، وله ISBN وDOI معروفان، وحقوقه محفوظة للناشر. الترجمة العربية هنا غير رسمية وغير تجارية، أُنجزت بإذن صريح من الناشر، ولا تُعدّ إصدارًا معتمدًا."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-front-p05",
+      "kicker": "الترجمة",
+      "kicker_en": "The translation",
+      "title": "نقل أمين لا نسخة رسمية",
+      "title_en": "A faithful rendering, not an official edition",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الترجمة لا تُعدّها Springer إصدارًا معتمدًا منها، وحقوق الأشكال والصور كلها تعود إلى الناشر. فما تقرأه عربيًا هو نقل أمين للمعنى، لا نسخة رسمية من الكتاب، والمرجع دائمًا هو الأصل الإنجليزي عند الاختلاف."
+    },
+    {
+      "template": "takeaway",
+      "id": "algorithms-unplugged-front-p06",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "خريطة الكتاب",
+      "title_en": "The map of the book",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": "list",
+      "note": "بقية المقدّمة: التصدير، والأجزاء الأربعة، وتفاصيل المؤلفين.",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "خلاصة المقدّمة ثلاثة خيوط: الكتاب إحدى وأربعون مقالة مستقلة، وأجزاؤه أربعة، وحقوقه محفوظة مع ترجمة عربية بإذن الناشر، فاقرأ ما تشاء منها بلا ترتيب."
+    },
+    {
+      "template": "closing",
+      "id": "algorithms-unplugged-front-p07",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تصدير",
+      "title_en": "Preface",
+      "title_px": 96,
+      "byline": "القسم التالي · تصدير",
+      "url": "/book/algorithms-unplugged/preface/index/",
+      "note": "Algorithms Unplugged — Berthold Vöcking, Helmut Alt, Martin Dietzfelbinger, Rüdiger Reischuk, Christian Scheideler, Heribert Vollmer, Dorothea Wagner (editors)",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "قبل أن نبدأ بالبحث الثنائي، يشرح التصدير لماذا تستحق الخوارزميات هذا الكتاب كله، ويقف عند المواضع التي تعمل فيها في حياتنا اليومية، من محرك البحث إلى نظام تحديد المواقع."
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "id": "algorithms-unplugged/ch38_bin_packing",
+  "book": "algorithms-unplugged",
+  "title": "Bin Packing or “How Do I Get My Stuff into the Boxes?” (التعبئة في الصناديق أو «كيف أُدخل أشيائي إلى الصناديق؟»)",
+  "head_left": "Algorithms Unplugged (الخوارزميات بدون حاسوب)",
+  "head_right": "Chapter thirty-eight (الفصل الثامن والثلاثون)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 9.0
+  },
+  "provenance": {
+    "page": "content/algorithms-unplugged/ch38_bin_packing--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "algorithms-unplugged-ch38-p01",
+      "eyebrow": "الفصل الثامن والثلاثون · التحسين",
+      "eyebrow_en": "Chapter thirty-eight · Optimization",
+      "title": "التعبئة في الصناديق",
+      "title_en": "Bin Packing",
+      "title_px": 116,
+      "byline": "Joachim Gehweiler · Friedhelm Meyer auf der Heide",
+      "lede": "آلاف الأشياء وصناديق متساوية: كم صندوقًا تحتاج فعلًا؟",
+      "stats": "list",
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "الانتقال إلى مدينة الجامعة يعني تعبئة آلاف الأشياء في صناديق متساوية السعة، وأقل عدد ممكن منها يقلّل الكلفة. الفصل يعرض مسألة التعبئة، ويبيّن أن الحل الأمثل صعب، وأن طرقًا بسيطة تقترب منه بضمان."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch38-p02",
+      "kicker": "المسألة",
+      "kicker_en": "The problem",
+      "title": "أقل عدد من الصناديق",
+      "title_en": "The fewest boxes",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الأشياء أحجام، والصناديق سعة واحدة، والمطلوب توزيعها في أقل عدد ممكن من الصناديق، بلا تجاوز سعة أي صندوق. والمسألة تبدو بسيطة، لكنها من المسائل التي لا تُحلّ بسرعة في الحالة العامة، ولهذا تُقارَب لا تُحلّ دائمًا."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch38-p03",
+      "kicker": "الطرق السريعة",
+      "kicker_en": "The quick rules",
+      "title": "أول صندوق يتّسع",
+      "title_en": "The first box that fits",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "أبسط الطرق أن تأخذ كل شيء وتضعه في أول صندوق يتّسع له، أو أن ترتّب الأشياء من الأكبر إلى الأصغر ثم تفعل ذلك. القاعدة سريعة، ولا تحتاج رؤية كل الأشياء قبل البدء، لكنها لا تعطي دائمًا الحل الأمثل."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch38-p04",
+      "kicker": "الضمان",
+      "kicker_en": "The guarantee",
+      "title": "كم تبتعد عن الأفضل؟",
+      "title_en": "How far from the best",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "لهذه الطرق ضمان: لا تتجاوز عدد الصناديق الأمثل بأكثر من نسبة ثابتة، وأفضل الطرق البسيطة تضمن ألا تزيد على أحد عشر صندوقًا لكل تسعة يحتاجها الحل الأمثل. والضمان هو ما يجعلها مقبولة عمليًّا."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch38-p05",
+      "kicker": "الصعوبة",
+      "kicker_en": "The difficulty",
+      "title": "الحل الأمثل مكلف",
+      "title_en": "The optimal answer is expensive",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الحل الأمثل يحتاج بحثًا في احتمالات كثيرة، وكلفته تنمو بسرعة تفوق ما يمكن احتماله حين يكبر عدد الأشياء. ولهذا تُختار الطرق السريعة ذات الضمان، لأن فرقًا صغيرًا في عدد الصناديق لا يستحق بحثًا لا ينتهي."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch38-p06",
+      "kicker": "الاستخدام",
+      "kicker_en": "In use",
+      "title": "تعبئة وتوزيع",
+      "title_en": "Packing and allocation",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "المسألة في كل مكان: توزيع ملفات على أقراص، وحزم بيانات على قنوات، ومهام على خوادم، وحتى قطع على صفائح معدنية. وكلها تعبئة، والفرق في السعة والقاعدة، لا في الفكرة، والفكرة واحدة في كلها."
+    },
+    {
+      "template": "takeaway",
+      "id": "algorithms-unplugged-ch38-p07",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "What stays",
+      "title_en": "What stays",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": "list",
+      "note": "بقية الفصل: الطرق الثلاث، وتحليل الضمان، والحل الأمثل.",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "التعبئة تعلّم أن بعض المسائل لا تُحلّ حلًّا كاملًا في وقت معقول، وأن الخيار العملي ليس الاستسلام بل طريقة سريعة مع ضمان مكتوب: لا تزيد على كذا، وأحيانًا أقل."
+    },
+    {
+      "template": "closing",
+      "id": "algorithms-unplugged-ch38-p08",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مسألة حقيبة الظهر",
+      "title_en": "The Knapsack Problem",
+      "title_px": 96,
+      "byline": "القسم التالي · مسألة حقيبة الظهر",
+      "url": "/book/algorithms-unplugged/ch39_knapsack/index/",
+      "note": "Algorithms Unplugged — Berthold Vöcking, Helmut Alt, Martin Dietzfelbinger, Rüdiger Reischuk, Christian Scheideler, Heribert Vollmer, Dorothea Wagner (editors)",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "من الصناديق إلى الحقيبة: الفصل التالي يسأل أي التجارب تُرفع إلى محطة الفضاء بوزن محدود، لتعظيم الربح، ويبيّن لماذا يفشل الاختيار الجشع هنا."
+    }
+  ]
+}

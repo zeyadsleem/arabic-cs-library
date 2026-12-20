@@ -1,0 +1,133 @@
+{
+  "id": "algorithms-unplugged/preface",
+  "book": "algorithms-unplugged",
+  "title": "Preface (تصدير)",
+  "head_left": "Algorithms Unplugged (الخوارزميات بدون حاسوب)",
+  "head_right": "Preface (تصدير)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 9.0
+  },
+  "provenance": {
+    "page": "content/algorithms-unplugged/preface--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "algorithms-unplugged-preface-p01",
+      "eyebrow": "تصدير · كلمة المحرّرين",
+      "eyebrow_en": "Preface · A word from the editors",
+      "title": "لماذا الخوارزميات؟",
+      "title_en": "Why algorithms?",
+      "title_px": 116,
+      "byline": "Berthold Vöcking · Helmut Alt · Martin Dietzfelbinger · Rüdiger Reischuk · Christian Scheideler · Heribert Vollmer · Dorothea Wagner",
+      "lede": "كلمة المحرّرين تبدأ من ملاحظة واحدة: كثير من الإنجازات التقنية في العقود الأخيرة قام على فكرة خوارزمية.",
+      "stats": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "كلمة المحرّرين تبدأ من ملاحظة واحدة: كثير من الإنجازات التقنية في العقود الأخيرة قام على فكرة خوارزمية، لا على آلة أسرع ولا على مادة جديدة، ولا على ميزانية أكبر. الفكرة هي التي فتحت الباب، ثم جاءت الآلة تنفّذها."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-preface-p02",
+      "kicker": "الملاحظة الأولى",
+      "kicker_en": "The first observation",
+      "title": "أفكار غيّرت التقنية",
+      "title_en": "Ideas that moved technology",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "توسيع تسلسل الجينوم البشري لم يكن ممكنًا دون أفكار خوارزمية تسرّع الحساب بمراتب قدرية، ومحركات البحث تجد طريقها في غابة المعلومات بخوارزميات ترتيب واختيار ذكية، تنظم ما لا يستطيع إنسان قراءته، في وقت معقول."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-preface-p03",
+      "kicker": "الملاحظة الثانية",
+      "kicker_en": "The second observation",
+      "title": "التشفير والتنبؤ والتخطيط",
+      "title_en": "Cryptography, forecasting, planning",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "التشفير والترميز يحفظان اتصالًا موثوقًا في الإنترنت، والتنبؤ بالطقس ومحاكاة المناخ يعتمدان على خوارزميات فعّالة، وتخطيط الإنتاج واللوجستيات يحل مسائل تحسين صعبة بأفكار خوارزمية، لا بشراء أجهزة أكثر، ولا بشراء أجهزة أسرع وحدها."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-preface-p04",
+      "kicker": "خارج الحاسوب",
+      "kicker_en": "Beyond the computer",
+      "title": "معالجات في كل شيء",
+      "title_en": "Processors everywhere",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الخوارزميات لا تعمل على ما نسميه حواسيب فقط، بل على معالجات دقيقة مضمّنة في السيارات والطائرات والأجهزة المنزلية، تنظّم المحرك والكبح والتوجيه من أجل سلامتك، وقد تتولى القيادة كاملة في حالات محددة قريبًا."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-preface-p05",
+      "kicker": "أسئلة غير رياضية",
+      "kicker_en": "Questions that are not arithmetic",
+      "title": "متاهة وخريطة كنز وجولة",
+      "title_en": "A maze, a treasure map, a tour",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "بعض المسائل التي يحلها الكتاب ليست حسابية بالمعنى الضيق: كيف نخرج من متاهة، وكيف نقسّم خريطة كنز بحيث لا تُفتح إلا مجتمعة، وكيف نخطّط جولة أرخص. حلّها يحتاج استدلالًا ومخيّلة وإبداعًا، لا حسابًا فقط."
+    },
+    {
+      "template": "takeaway",
+      "id": "algorithms-unplugged-preface-p06",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "لمن هذا الكتاب",
+      "title_en": "Who the book is for",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": "list",
+      "note": "بقية التصدير: أسماء المحرّرين السبعة، ومن كتب كل مقالة.",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "خلاصة التصدير: الخوارزميات في كل تقنية حولنا، والكتاب يقدّمها بلا معرفة سابقة، في إحدى وأربعين مقالة بلغة مألوفة، لكل من يريد مدخلًا لا يحتاج إلى تخصص."
+    },
+    {
+      "template": "closing",
+      "id": "algorithms-unplugged-preface-p07",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الجزء الأول: البحث والترتيب",
+      "title_en": "Part I: Searching and Sorting",
+      "title_px": 96,
+      "byline": "القسم التالي · الجزء الأول: البحث والترتيب",
+      "url": "/book/algorithms-unplugged/part1/index/",
+      "note": "Algorithms Unplugged — Berthold Vöcking, Helmut Alt, Martin Dietzfelbinger, Rüdiger Reischuk, Christian Scheideler, Heribert Vollmer, Dorothea Wagner (editors)",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "يبدأ الجزء الأول من الكتاب بالبحث والترتيب، وهما أبسط مسألتين في الكتاب وأكثرهما حضورًا في حياتك اليومية: رفّ مرتّب، ودليل هاتف، وقائمة أسماء."
+    }
+  ]
+}

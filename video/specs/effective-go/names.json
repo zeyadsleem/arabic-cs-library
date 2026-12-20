@@ -1,0 +1,182 @@
+{
+ "id": "effective-go/names",
+ "book": "effective-go",
+ "title": "Names (التسمية)",
+ "head_left": "Effective Go (دليل الكتابة الفعّالة)",
+ "head_right": "One lesson per section (درس لكل قسم)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 5.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "الفصل الرابع · التسمية",
+   "eyebrow_en": "Chapter 4 · Names",
+   "title": "التسمية",
+   "title_en": "Names",
+   "title_px": 118,
+   "byline": "Effective Go · The Go Authors",
+   "lede": "الاسم في Go يحمل معلومة إضافية: حرفه الأول يحدّد ما يُرى من خارج الحزمة.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "حرف يحدّد الرؤية"
+    },
+    {
+     "value": "0",
+     "label": "بادئة جلب في الأسماء"
+    }
+   ],
+   "id": "effective-go-names-p01",
+   "reveal_at": "auto",
+   "narration": "قسم التسمية هو أطول ما يُقرأ في هذه الوثيقة، لأن الاسم في Go لا يدلّ على معناه فقط: حرفه الأول يحدّد ما يُرى من خارج الحزمة. ومن هنا تأتي أعراف كاملة، مثل حذف اسم الحزمة من أسماء أنواعها، وحذف بادئة الجلب من دوال القيم.",
+   "duration": 30.34
+  },
+  {
+   "template": "section",
+   "kicker": "أسماء الحزم",
+   "kicker_en": "Package names",
+   "title": "قصيرة وبكلمة واحدة",
+   "title_en": "Short, one word",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "اسم الحزمة هو أداة الوصول إلى محتواها",
+    "كلمة واحدة بحروف صغيرة",
+    "أخطئ في اتجاه الاختصار"
+   ],
+   "id": "effective-go-names-p02",
+   "reveal_at": "auto",
+   "narration": "اسم الحزمة يصير أداة الوصول إلى محتواها، فبعد استيرادها يتحدّث المستورد عن عنصر داخلها باسمها. ولهذا ينبغي أن يكون قصيرًا موجزًا مثيرًا للدلالة، وبالعرف كلمة واحدة بحروف صغيرة بلا شرطات سفلية. وأخطئ في اتجاه الاختصار، لأن كل من يستخدم حزمتك سيضطر إلى كتابة ذلك الاسم في كل موضع.",
+   "duration": 33.1
+  },
+  {
+   "template": "section",
+   "kicker": "التكرار",
+   "kicker_en": "Repetition",
+   "title": "لا تُكرّر اسم الحزمة",
+   "title_en": "Do not repeat the package name",
+   "title_px": 88,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "المستخدم يكتب الاسم أصلًا",
+    "التكرار يُطيل بلا معلومة",
+    "استعمل بنية الحزمة في الاختيار"
+   ],
+   "id": "effective-go-names-p03",
+   "reveal_at": "auto",
+   "narration": "مستورد الحزمة سيستخدم اسمها للإشارة إلى محتواها، فتستطيع الأسماء المصدَّرة أن تستثمر هذه الحقيقة لتتجنّب التكرار. فالنوع المخزَّن مؤقتًا في حزمة التخزين المؤقت يُسمّى قارئًا لا قارئًا مخزَّنًا، لأن المستخدم يراه باسم الحزمة أولًا، فيصبح الاسم الكامل واضحًا وموجزًا بلا كلمة زائدة.",
+   "duration": 28.97
+  },
+  {
+   "template": "section",
+   "kicker": "البناء",
+   "kicker_en": "Construction",
+   "title": "دالة الإنشاء",
+   "title_en": "The constructor",
+   "title_px": 104,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "النوع الوحيد في الحزمة",
+    "فالاسم يكفي بلا تكرار",
+    "الاسم الكامل يُقرأ كجملة"
+   ],
+   "id": "effective-go-names-p04",
+   "reveal_at": "auto",
+   "narration": "الدالة التي تُنشئ نسخًا جديدة من نوع وحيد تصدّره الحزمة تُسمّى باسم الإنشاء وحده، لأن اسم النوع مكرّر في اسم الحزمة أصلًا. فيقرأ المستخدم الاسم الكامل كجملة واحدة قصيرة، ولو كُرّر النوع لصار الاسم أطول بلا فائدة تُذكر، وهذا هو معيار الاختيار كله.",
+   "duration": 29.66
+  },
+  {
+   "template": "section",
+   "kicker": "الحافظات",
+   "kicker_en": "Getters",
+   "title": "بلا بادئة جلب",
+   "title_en": "No Get prefix",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "الحقل بحرف صغير",
+    "الحافظة بالحرف الكبير نفسه",
+    "والمضيفة تحمل معنى الإسناد"
+   ],
+   "id": "effective-go-names-p05",
+   "reveal_at": "auto",
+   "narration": "اللغة لا توفّر دعمًا تلقائيًا لدوال الحفظ، ولا بأس في كتابتها، لكن العرف ألّا تُوضع بادئة الجلب في الاسم. فالحقل الداخلي بحرف صغير، والدالة المصدَّرة بالحرف الكبير نفسه، والفرق بين الحرفين هو ما يميّز الحقل من الدالة، أما المضيفة فتحمل بادئة تدلّ على الإسناد لأنها تضيف معنى.",
+   "duration": 32.41
+  },
+  {
+   "template": "section",
+   "kicker": "الطول",
+   "kicker_en": "Length",
+   "title": "الطويل ليس أوضح",
+   "title_en": "Long is not clearer",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "الأسماء الطويلة لا تُحسّن القراءة",
+    "الجملة القصيرة تُقرأ بسلاسة",
+    "تعليق جيد أنفع من اسم طويل"
+   ],
+   "id": "effective-go-names-p06",
+   "reveal_at": "auto",
+   "narration": "الأسماء الطويلة لا تجعل الأمر أكثر قابلية للقراءة بالضرورة، والقاعدة العملية أنّ ما يُقرأ بسلاسة في موضع الاستخدام أفضل ممّا يُقرأ بجهد. وتعليق توثيقي جيد قد يكون أنفع من اسم طويل إضافي، لأن التعليق يشرح السياق والاسم الطويل لا يفعل أكثر من تأخير القارئ.",
+   "duration": 30.34
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "Takeaway",
+   "title": "الاسم من موضع الاستخدام",
+   "title_en": "Read the name where it is used",
+   "title_px": 88,
+   "items": [
+    "اكتب الاسم كما سيُقرأ",
+    "لا تُكرّر ما يعرفه القارئ",
+    "الحرف الأول يحمل معلومة"
+   ],
+   "id": "effective-go-names-p07",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "الخلاصة أنّ الاسم الجيد يُكتب كما سيُقرأ في موضع الاستخدام لا كما يُرى في موضع التعريف: بلا اسم حزمة مكرّر، وبلا بادئة جلب، وبلا طول يدفع القارئ إلى التوقّف. والحرف الأول ليس تفصيلًا جماليًا، بل هو ما يحمل معلومة الرؤية من خارج الحزمة.",
+   "duration": 29.66
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "من الاسم إلى الفاصلة",
+   "title_en": "From names to semicolons",
+   "title_px": 88,
+   "byline": "Effective Go · The Go Authors",
+   "url": "https://go.dev/doc/effective_go",
+   "note": "Go الفعّالة — The Go Authors (CC BY 4.0) · الترجمة العربية · creativecommons.org/licenses/by/4.0",
+   "id": "effective-go-names-p08",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18,
+   "narration": "فإن أردت أن ترى كيف تُدخل اللغة علامات الترقيم نيابة عنك، فالقسم التالي عن الفواصل المنقوطة.",
+   "duration": 11.03
+  }
+ ],
+ "provenance": {
+  "page": "content/effective-go/names--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

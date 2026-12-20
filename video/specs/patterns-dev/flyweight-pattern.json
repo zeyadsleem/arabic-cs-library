@@ -26,6 +26,7 @@
     {
       "template": "title",
       "id": "patterns-dev-flyweight-pattern-p01",
+      "duration": 27.59,
       "eyebrow": "أنماط التصميم · الفصل الأول",
       "eyebrow_en": "Design patterns · Part one",
       "title": "نمط الوزن الخفيف",
@@ -53,6 +54,7 @@
     {
       "template": "section",
       "id": "patterns-dev-flyweight-pattern-p02",
+      "duration": 33.1,
       "kicker": "المتى",
       "kicker_en": "When",
       "title": "عدد هائل من المتشابهات",
@@ -71,6 +73,7 @@
     {
       "template": "section",
       "id": "patterns-dev-flyweight-pattern-p03",
+      "duration": 31.03,
       "kicker": "الشكل",
       "kicker_en": "The shape",
       "title": "مجموعة صغيرة وحالة لكل نسخة",
@@ -89,6 +92,7 @@
     {
       "template": "section",
       "id": "patterns-dev-flyweight-pattern-p04",
+      "duration": 31.03,
       "kicker": "التقسيم",
       "kicker_en": "The split",
       "title": "داخلي وخارجي",
@@ -107,6 +111,7 @@
     {
       "template": "takeaway",
       "id": "patterns-dev-flyweight-pattern-p05",
+      "duration": 23.45,
       "eyebrow": "خلاصة الدرس",
       "eyebrow_en": "What stays with you",
       "title": "شارك الثابت واحمل المتغيّر",
@@ -125,6 +130,7 @@
     {
       "template": "closing",
       "id": "patterns-dev-flyweight-pattern-p06",
+      "duration": 8.28,
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "الاستيراد عند التفاعل",

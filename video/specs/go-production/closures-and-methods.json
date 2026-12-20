@@ -1,0 +1,169 @@
+{
+ "id": "go-production/closures-and-methods",
+ "book": "go-production",
+ "title": "Anonymous Functions, Closures and Methods (الدوال المجهولة والإغلاقات والطرائق)",
+ "head_left": "Production grade Go from scratch (من الصفر إلى الإنتاج)",
+ "head_right": "Episode 14 · Anonymous Functions, Closures and Methods (الحلقة الرابعة عشرة: الدوال المجهولة والإغلاقات والطرائق)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 8.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "Production grade Go from scratch",
+   "eyebrow_en": "",
+   "title": "الدوال المجهولة والإغلاقات والطرائق",
+   "title_en": "Anonymous Functions, Closures and Methods",
+   "title_px": 112,
+   "byline": "الحلقة الرابعة عشرة · سبع وثلاثون حلقة",
+   "lede": "الحلقة الرابعة عشرة: الدالة قيمة، والإغلاق يحتفظ بحالته، والمستقبِل يحدّد من يعدّل.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "مستقبِل لكل طريقة"
+    },
+    {
+     "value": "2",
+     "label": "نوعا مستقبِل"
+    },
+    {
+     "value": "0",
+     "label": "إعلان للانتماء"
+    }
+   ],
+   "id": "go-production-closures-and-methods-p01",
+   "reveal_at": "auto",
+   "narration": "الحلقة الرابعة عشرة تبدأ من فكرة واحدة: الدالة في Go قيمة من الدرجة الأولى، تُسند إلى متغيّر وتُمرَّر معاملًا وتُعاد من دالة. ومن هذه الفكرة يأتي الإغلاق، وتأتي الطرائق التي تُربط بالأنواع عبر مستقبِل يُكتب قبل اسمها.",
+   "item_px": 34,
+   "item_pad": 18,
+   "duration": 25.52
+  },
+  {
+   "template": "section",
+   "kicker": "قيمة",
+   "kicker_en": "A value",
+   "title": "الدوال قيم",
+   "title_en": "Functions are values",
+   "title_px": 104,
+   "items": [
+    "تُسند وتُمرَّر وتُعاد",
+    "يمكن تعريفها بلا اسم",
+    "المعامل يُكتب بتوقيعه لا باسمه"
+   ],
+   "id": "go-production-closures-and-methods-p02",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "الدالة قيمة من الدرجة الأولى: تُسند إلى متغيّر، وتُمرَّر معاملًا، وتُعاد من دالة، ويمكن تعريفها بلا اسم. وحين تكون معاملًا تُكتب بتوقيعها لا باسمها، فأي دالة بذلك التوقيع تصلح، سواء كانت من شيفرتك أو من المكتبة القياسية.",
+   "duration": 25.52
+  },
+  {
+   "template": "section",
+   "kicker": "الإغلاق",
+   "kicker_en": "The closure",
+   "title": "يحتفظ بما بعد العودة",
+   "title_en": "It keeps what outlives the call",
+   "title_px": 88,
+   "items": [
+    "دالة داخلية تحتفظ بمتغيّر خارجي",
+    "المتغيّر يبقى بعد عودة الدالة",
+    "كل نسخة تحتفظ بحالتها وحدها"
+   ],
+   "id": "go-production-closures-and-methods-p03",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "الإغلاق دالة داخلية تحتفظ بمتغيّرات الدالة الخارجية بعد أن تعود. ينتهي نطاق المتغيّر حين تعود الدالة الأم، لكن الدالة المُعادة ما زالت تحتفظ به. والمثال في الفيديو يوضّح الأثر: دالتان تُنشأ كل واحدة مرة واحدة، وكل واحدة تحتفظ بمجموعها الخاص عبر الاستدعاءات.",
+   "duration": 28.97
+  },
+  {
+   "template": "section",
+   "kicker": "الطرائق",
+   "kicker_en": "Methods",
+   "title": "سلوك على النوع",
+   "title_en": "Behaviour on a type",
+   "title_px": 96,
+   "items": [
+    "مستقبِل يُكتب قبل اسم الدالة",
+    "الطريقة تُقرأ كجملة واحدة",
+    "تعمل على أي نوع معرَّف في الحزمة"
+   ],
+   "id": "go-production-closures-and-methods-p04",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "الطريقة دالة لها مستقبِل: معامل خاص يُكتب قبل اسمها ويحدّد النوع الذي تنتمي إليه. والفرق عن الدالة العادية صغير في الشكل وكبير في المعنى، لأن الطريقة سلوك على النوع، تُقرأ كجملة واحدة، وتظهر في التوثيق تحت النوع نفسه. ويمكن تعريفها على أي نوع معرَّف في الحزمة لا على البنى وحدها.",
+   "duration": 34.48
+  },
+  {
+   "template": "section",
+   "kicker": "المستقبِل",
+   "kicker_en": "The receiver",
+   "title": "قيمة أم مؤشر",
+   "title_en": "Value or pointer",
+   "title_px": 104,
+   "items": [
+    "قيمة: التعديل يضيع",
+    "مؤشر: التعديل يصل إلى الأصل",
+    "التحويل التلقائي في اتجاه واحد"
+   ],
+   "id": "go-production-closures-and-methods-p05",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "هذا الفرق هو الأهم عمليًا: مع المستقبِل القيمي تصل نسخة، فأي إسناد داخل الطريقة لا يظهر خارجها، ومع مستقبِل المؤشر يصل العنوان فيصل التعديل إلى الأصل. وGo تتكفّل بالتحويل في اتجاه واحد، فاستدعاء الطريقة يعمل على القيمة تلقائيًا، لكن دالة تقبل قيمة لا تقبل مؤشرًا.",
+   "duration": 31.03
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "Takeaway",
+   "title": "أين تظهر في المشروع",
+   "title_en": "Where they show up",
+   "title_px": 88,
+   "items": [
+    "وسطاء الخادم دوال تُعيد دوال",
+    "خيارات التهيئة تُبنى بها",
+    "الإغلاق يُستخدم ضمنيًا أكثر ممّا يُصرَّح"
+   ],
+   "id": "go-production-closures-and-methods-p06",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "هذا النوع من التركيب هو أساس كثير من أنماط Go: وسطاء الخادم دوال تأخذ دالة وتُعيد دالة، ومعالجات الأخطاء، وخيارات التهيئة. أما الإغلاق فهو موجود في المكتبات ويُستخدم ضمنيًا أكثر مما يُستخدم صراحةً، وفهمه يصبح ضروريًا حين تبدأ بالوسطاء والمهام الخلفية.",
+   "duration": 28.28
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الواجهات",
+   "title_en": "interface",
+   "title_px": 104,
+   "byline": "القسم التالي · الواجهات",
+   "url": "/book/go-production/go/interfaces",
+   "note": "Production grade Go from scratch — Sriniously (YouTube playlist) (المصدر لا يذكر ترخيصًا)",
+   "id": "go-production-closures-and-methods-p07",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18,
+   "narration": "فإن أردت أن تعرف كيف تُفصل الشيفرة عن تنفيذها بعقد سلوك، فالحلقة التالية تشرح الواجهات.",
+   "duration": 10.34
+  }
+ ],
+ "provenance": {
+  "page": "content/go-production/go--closures-and-methods.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

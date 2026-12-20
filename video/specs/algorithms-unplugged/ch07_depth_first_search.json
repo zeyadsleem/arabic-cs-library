@@ -1,0 +1,133 @@
+{
+  "id": "algorithms-unplugged/ch07_depth_first_search",
+  "book": "algorithms-unplugged",
+  "title": "Depth-First Search (Ariadne & Co.) (البحث بالعمق أولًا)",
+  "head_left": "Algorithms Unplugged (الخوارزميات بدون حاسوب)",
+  "head_right": "Chapter seven (الفصل السابع)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 9.0
+  },
+  "provenance": {
+    "page": "content/algorithms-unplugged/ch07_depth_first_search--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "algorithms-unplugged-ch07-p01",
+      "eyebrow": "الفصل السابع · البحث والترتيب",
+      "eyebrow_en": "Chapter seven · Searching and sorting",
+      "title": "البحث بالعمق أولًا",
+      "title_en": "Depth-First Search",
+      "title_px": 116,
+      "byline": "Michael Dom · Falk Hüffner · Rolf Niedermeier",
+      "lede": "خيط أريادني في متاهة المينوتور: علامة تُترك على الطريق، وطريق عودة معروف.",
+      "stats": "list",
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "خيط أريادني في متاهة المينوتور: علامة تُترك على الطريق كي لا يتكرر المسار، وكي يبقى طريق العودة معروفًا. هذه هي فكرة البحث بالعمق أولًا، وهي أقدم فكرة بحث في المتاهات، وأساس كثير من الخوارزميات التي ستأتي بعدها."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch07-p02",
+      "kicker": "المسألة",
+      "kicker_en": "The problem",
+      "title": "متاهة تُمسح كاملة",
+      "title_en": "A maze to sweep whole",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "المتاهة ممرات ومفترقات ونهايات مسدودة، والمطلوب زيارتها كلها. نضع علامة على الممر الذي جئنا منه، وإن كان الطريق مسدودًا أو رأيناه سابقًا استدرنا وعُدنا إلى آخر مفترق، ثم جرّبنا اتجاهًا آخر، وهكذا حتى تفرغ المتاهة."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch07-p03",
+      "kicker": "القاعدة",
+      "kicker_en": "The rule",
+      "title": "تعمّق حتى تتعذّر المضيّ",
+      "title_en": "Go deep until you cannot",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "نختار دائمًا ممرًّا غير معلَّم، ونتعمّق إلى أقصى حد ممكن، ولا نعود إلا عند النهاية المسدودة أو عند موضع نعرفه سلفًا. ولهذا سُمّي البحث بالعمق: العمق أولًا، والعودة عند الضرورة فقط، ثم نعود خطوة واحدة إلى الوراء."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch07-p04",
+      "kicker": "الحلقات",
+      "kicker_en": "Cycles",
+      "title": "العلامة الثانية",
+      "title_en": "The second mark",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "العلامات تكشف الحلقات: ممر عليه علامة أولى ومعه ممرات أخرى معلَّمة يعني أننا دُرنا في دائرة، فنضع عليه علامة ثانية ونستدير، ونواصل من آخر مفترق بقي فيه اتجاه لم يُستكشف، ونستأنف من هناك في اتجاه آخر."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch07-p05",
+      "kicker": "في الحاسوب",
+      "kicker_en": "On the computer",
+      "title": "حالة لكل مفترق",
+      "title_en": "A state for every junction",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الحاسوب ينفّذ القواعد نفسها بأسطر قليلة: لكل مفترق حالة، تُضبط كلها على غير مكتشَف، والدالة تستدعي نفسها عند المفترق التالي، فتصير المتاهة شجرة استدعاء، والعلامات حالة في الذاكرة، لا خطوطًا على جدران المتاهة."
+    },
+    {
+      "template": "takeaway",
+      "id": "algorithms-unplugged-ch07-p06",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "ما يبقى",
+      "title_en": "What stays",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": "list",
+      "note": "بقية الفصل: الشيفرة الكاملة، والاستدعاء التعاودي، وقراءات إضافية.",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "البحث بالعمق أولًا يزور كل ممر مرتين على الأكثر، مرة في كل اتجاه، ويكشف الحلقات بطريقته. وهذه هي الأداة التي تُبنى عليها فصول لاحقة."
+    },
+    {
+      "template": "closing",
+      "id": "algorithms-unplugged-ch07-p07",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "خوارزمية Pledge — كيف نفرّ من متاهة مظلمة",
+      "title_en": "Pledge's Algorithm – How to Escape from a Dark Maze",
+      "title_px": 96,
+      "byline": "القسم التالي · خوارزمية Pledge — كيف نفرّ من متاهة مظلمة",
+      "url": "/book/algorithms-unplugged/ch08_pledges_algorithm/index/",
+      "note": "Algorithms Unplugged — Berthold Vöcking, Helmut Alt, Martin Dietzfelbinger, Rüdiger Reischuk, Christian Scheideler, Heribert Vollmer, Dorothea Wagner (editors)",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "ماذا لو انطفأ النور ولم يبق معك طباشير ولا خيط؟ الفصل التالي يعرض متاهة مظلمة، وبوصلة فقط، وخوارزمية اسمها Pledge."
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+ "id": "frontend-architecture/implementing--guardrails-and-constraints",
+ "book": "frontend-architecture",
+ "title": "Guardrails and Constraints (ضوابط الحماية والقيود)",
+ "head_left": "Frontend Architecture (معمارية الواجهات الأمامية)",
+ "head_right": "Implementing · Lesson 36 (التنفيذ · الدرس السادس والثلاثون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/frontend-architecture/implementing--guardrails-and-constraints.md",
+  "narration_source": "Written from that page's own Arabic transcript; every card line is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "fea-implementing--guardrails-and-constraints-p01",
+   "kicker": "المشكلة",
+   "kicker_en": "The problem",
+   "title": "المعمارية تتدهور",
+   "title_en": "Drift",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "النسخة الأولى نظيفة",
+    "ثم يزداد التعقيد والمساهمون",
+    "فتتآكل الحدود"
+   ],
+   "narration": "قد تكون النسخة الأولى من مشروعنا بمعمارية نظيفة جدًا وتصميم محدد جيدًا. لكن مع ازدياد التعقيد وعدد المساهمين تبدأ الحدود التي رسمناها في التآكل: استيراد من مكان لا يجوز، أو طبقة تتخطى أخرى. فالمشكلة ليست في التصميم بل في حفظه مع الوقت.",
+   "reveal_at": "auto",
+   "duration": 12.0
+  },
+  {
+   "template": "section",
+   "id": "fea-implementing--guardrails-and-constraints-p02",
+   "kicker": "الضوابط",
+   "kicker_en": "The guardrails",
+   "title": "قواعد يفرضها الأدوات",
+   "title_en": "Enforced rules",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "قواعد استيراد مفروضة",
+    "وحدود حجم الحزمة",
+    "وفحص تلقائي في التكامل"
+   ],
+   "narration": "الضوابط هي قواعد يفرضها الأدوات لا الوثائق: قاعدة تمنع استيرادًا بين وحدتين، وحدّ لحجم الحزمة، وفحص تلقائي يجري مع كل تغيير. فالقاعدة التي لا تُفحص آليًّا تُنسى في أول أسبوع مزدحم. وهذا هو الفرق بين نصيحة وضابط.",
+   "reveal_at": "auto",
+   "duration": 12.0
+  },
+  {
+   "template": "section",
+   "id": "fea-implementing--guardrails-and-constraints-p03",
+   "kicker": "الميزانيات",
+   "kicker_en": "Budgets",
+   "title": "ميزانية أداء",
+   "title_en": "Performance budget",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "رقم للأداء لا نيّة",
+    "يُقاس في كل بناء",
+    "فينكشف التدهور مبكرًا"
+   ],
+   "narration": "من أقوى الضوابط ميزانية الأداء: رقم معلن لحجم الحزمة أو زمن التحميل، يُقاس في كل بناء فينكشف التدهور عند حدوثه لا بعد شهور. فالميزانية تجعل «الأداء يهمّنا» رقمًا لا شعارًا. وهذا مثال على ضابط يقيس أثر القرار المعماري.",
+   "reveal_at": "auto",
+   "duration": 12.0
+  },
+  {
+   "template": "closing",
+   "id": "fea-implementing--guardrails-and-constraints-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "إلى اللقاء…؟",
+   "title_en": "Goodbye...?",
+   "title_px": 88,
+   "byline": "الدرس التالي · إلى اللقاء…؟",
+   "url": "/book/frontend-architecture/wrapping-up/goodbye",
+   "note": "أساسيات معمارية الواجهات الأمامية — ماكسي فيريرا، المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+   "narration": "بهذا ينتهي هذا الدرس. الدرس التالي هو الأخير في الكورس: إلى اللقاء…؟",
+   "reveal_at": "auto",
+   "duration": 7
+  }
+ ]
+}

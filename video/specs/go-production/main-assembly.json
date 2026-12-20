@@ -1,0 +1,169 @@
+{
+ "id": "go-production/main-assembly",
+ "book": "go-production",
+ "title": "Main entry and final assembly (المعالج الأساسي والتركيب النهائي)",
+ "head_left": "Production grade Go from scratch (من الصفر إلى الإنتاج)",
+ "head_right": "Episode 37 · Main entry and final assembly (الحلقة السابعة والثلاثون: المعالج الأساسي والتركيب النهائي)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 8.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "Production grade Go from scratch",
+   "eyebrow_en": "",
+   "title": "المعالج الأساسي والتركيب النهائي",
+   "title_en": "Main entry and final assembly",
+   "title_px": 112,
+   "byline": "الحلقة السابعة والثلاثون · سبع وثلاثون حلقة",
+   "lede": "الحلقة السابعة والثلاثون: دالة واحدة تتولّى خطوات كل معالج، وإقلاع يُغلق بلطف.",
+   "stats": [
+    {
+     "value": "5",
+     "label": "خطوات في كل معالج"
+    },
+    {
+     "value": "1",
+     "label": "دالة تتولاها"
+    },
+    {
+     "value": "0",
+     "label": "أسطر مكرّرة في المعالج"
+    }
+   ],
+   "id": "go-production-main-assembly-p01",
+   "reveal_at": "auto",
+   "narration": "الحلقة السابعة والثلاثون هي الأخيرة في السلسلة، وفيها يُركَّب كل ما بُني: دالة واحدة تتولّى الخطوات التي يكرّرها كل معالج، ثم إقلاع الخادم وإغلاقه بلطف. والفكرة أنّ المعالج يجب أن يبقى منطق عمل، لا قراءة جسم وتحقق وكتابة استجابة.",
+   "item_px": 34,
+   "item_pad": 18,
+   "duration": 26.9
+  },
+  {
+   "template": "section",
+   "kicker": "التكرار",
+   "kicker_en": "The repetition",
+   "title": "خمس خطوات في كل معالج",
+   "title_en": "Five steps in every handler",
+   "title_px": 88,
+   "items": [
+    "اقرأ الجسم وحوّله إلى بنية",
+    "تحقّق من الحقول ونفّذ المنطق",
+    "أعد الاستجابة بالشكل المتفق عليه"
+   ],
+   "id": "go-production-main-assembly-p02",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "كل معالج يكرّر الخطوات نفسها: اقرأ الجسم، وحوّله إلى بنية، وتحقّق من الحقول، ونفّذ المنطق، وأعد الاستجابة. وكتابة هذه الخطوات في كل معالج تُنتج مئات الأسطر المتشابهة، وفيها مواضع يمكن أن يُنسى فيها التحقق أو يُكتب الخطأ بصيغة مختلفة عن بقية المشروع.",
+   "duration": 28.97
+  },
+  {
+   "template": "section",
+   "kicker": "الدالة العامة",
+   "kicker_en": "The generic function",
+   "title": "قيد يفرض التحقق",
+   "title_en": "A constraint that forces validation",
+   "title_px": 96,
+   "items": [
+    "دالة واحدة تتولّى الخطوات",
+    "القيد يفرض وجود دالة تحقق",
+    "الفحص يحدث وقت الترجمة"
+   ],
+   "id": "go-production-main-assembly-p03",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "الحلّ دالة واحدة عامّة تتولّى الخطوات، ومعاملها للنوع مقيّد بواجهة تفرض أن كل بنية تُمرَّر تملك دالة تحقق خاصة بها. والتحقق من ذلك يحدث وقت الترجمة لا وقت التشغيل، فمن ينسى كتابة دالة التحقق لا تُبنى شيفرته أصلًا، ولا يصل النقص إلى الإنتاج.",
+   "duration": 29.66
+  },
+  {
+   "template": "section",
+   "kicker": "الغلاف",
+   "kicker_en": "The wrapper",
+   "title": "كل شيء في مكان واحد",
+   "title_en": "Everything in one place",
+   "title_px": 88,
+   "items": [
+    "تسجيل وقياس وتتبّع في مكان واحد",
+    "النتيجة تُسلَّم لمن يكتبها",
+    "المعالج يبقى منطقًا فقط"
+   ],
+   "id": "go-production-main-assembly-p04",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "الدالة العامة تُغلّف دالة داخلية تنفّذ التحقق والتسجيل والقياس والتتبّع كلها في مكان واحد، ثم تُسلّم النتيجة إلى من يعرف كيف يكتبها. والنتيجة أن المعالج يبقى منطق عمل قصيرًا، وأن تسجيل مسار جديد يصبح سطرًا واحدًا، وأن تغيير شكل الاستجابة يحدث في موضع واحد.",
+   "duration": 30.34
+  },
+  {
+   "template": "section",
+   "kicker": "الإقلاع",
+   "kicker_en": "Startup",
+   "title": "بناء ثم انتظار",
+   "title_en": "Build, then wait",
+   "title_px": 96,
+   "items": [
+    "بناء التبعيات ثم الخادم",
+    "إشارة الإيقاف تُغلق بلطف",
+    "الطلبات الجارية تُكمل قبل الخروج"
+   ],
+   "id": "go-production-main-assembly-p05",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "في نقطة الدخول تُبنى التبعيات ثم الخادم، ثم يبدأ الاستماع، وينتظر البرنامج إشارة إيقاف. وحين تصل الإشارة يُغلق الخادم بلطف: يتوقّف عن قبول طلبات جديدة، ويُكمل الطلبات الجارية، ثم يُغلق الاتصالات. وهذا ما يفصل نشرًا لا يلاحظه أحد عن نشر يُسقط طلبات مستخدمين.",
+   "duration": 29.66
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "Takeaway",
+   "title": "ما بعد القالب",
+   "title_en": "After the boilerplate",
+   "title_px": 96,
+   "items": [
+    "القالب نقطة بداية لا نهاية",
+    "استنسخه وامسح ما لا تحتاجه",
+    "المستودع منشور لتبدأ منه"
+   ],
+   "id": "go-production-main-assembly-p06",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "الخلاصة أنّ القالب نقطة بداية: استنسخه، وامسح ما لا تحتاجه، وأضف ميزتك الأولى في اليوم نفسه بدل أن تُعيد إعداد التوجيه والتسجيل والمصادقة من الصفر. وما بنيته هنا هو الأساس الذي ستقف عليه كل خدمة قادمة، وقد بُني مرة واحدة بترتيب مفهوم.",
+   "duration": 28.97
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أتممت الكتاب",
+   "title_en": "You finished the book",
+   "title_px": 104,
+   "byline": "برمجة Go الاحترافية من الصفر",
+   "url": "/book/go-production/",
+   "note": "Production grade Go from scratch — Sriniously (YouTube playlist) (المصدر لا يذكر ترخيصًا)",
+   "id": "go-production-main-assembly-p07",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18,
+   "narration": "فإن أردت أن تعود إلى صفحة السلسلة لتراجع حلقاتها أو تبدأ من حلقة بعينها، فهذه هي النهاية.",
+   "duration": 11.72
+  }
+ ],
+ "provenance": {
+  "page": "content/go-production/go--main-assembly.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

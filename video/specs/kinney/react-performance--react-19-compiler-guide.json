@@ -97,7 +97,7 @@
    "title_px": 88,
    "byline": "القسم التالي · جدولة React المتزامنة",
    "url": "/book/kinney/react-performance/concurrent-react-scheduling/",
-   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "note": "React Performance — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "للانتقال إلى جدولة React المتزامنة، انتقل إلى جدولة React المتزامنة.",
    "reveal_at": "auto",
    "duration": 6.8

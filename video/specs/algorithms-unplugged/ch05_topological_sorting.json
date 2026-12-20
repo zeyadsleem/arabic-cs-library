@@ -1,0 +1,133 @@
+{
+  "id": "algorithms-unplugged/ch05_topological_sorting",
+  "book": "algorithms-unplugged",
+  "title": "Topological Sorting — Where Do I Start to Finish My To-Do List? (الترتيب الطوبولوجي — من أين أبدأ لإتمام قائمة مهامي؟)",
+  "head_left": "Algorithms Unplugged (الخوارزميات بدون حاسوب)",
+  "head_right": "Chapter five (الفصل الخامس)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 9.0
+  },
+  "provenance": {
+    "page": "content/algorithms-unplugged/ch05_topological_sorting--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "algorithms-unplugged-ch05-p01",
+      "eyebrow": "الفصل الخامس · البحث والترتيب",
+      "eyebrow_en": "Chapter five · Searching and sorting",
+      "title": "الترتيب الطوبولوجي",
+      "title_en": "Topological Sorting",
+      "title_px": 116,
+      "byline": "Hagen Höpfner",
+      "lede": "قائمة مهام لا يمكن إنجازها بترتيب كتابتها، لأن كل مهمة تنتظر أخرى: من أين نبدأ؟",
+      "stats": "list",
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "قائمة مهام فيها واجب رياضيات ومقال إنجليزي وأسطوانة لحفل الليلة، لا يمكن إنجازها بترتيب كتابتها، لأن بعض المهام تعتمد على غيرها. الفصل يحوّل القائمة إلى رسم بياني، ثم يبحث عن ترتيب ممكن يحترم كل اعتمادية."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch05-p02",
+      "kicker": "الاعتماديات",
+      "kicker_en": "The dependencies",
+      "title": "أسهم بين المهام",
+      "title_en": "Arrows between tasks",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "نرسم سهمًا من شراء سائل غسل الأطباق إلى غسل الأطباق، ومن الذهاب إلى وسط المدينة إلى الشراء. ولا يمكن إنجاز مهمة إلا إذا لم تكن أي أسهم داخلة تشير إليها، فالمهمة تنتظر ما يشير إليها."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch05-p03",
+      "kicker": "البداية",
+      "kicker_en": "Where to start",
+      "title": "أربع مهام بلا اعتماد",
+      "title_en": "Four tasks with no dependencies",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "في البداية أربع مهام بلا اعتماديات: إفراغ السلة، وتلميع الحذاء، وتركيب الحاسوب، والذهاب إلى وسط المدينة. نختار واحدة، ثم نمحوها وكل الأسهم الخارجة منها، فتظهر مهام جديدة صارت جاهزة، فتكبر قائمة ما يمكن إنجازه الآن."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch05-p04",
+      "kicker": "الخوارزمية",
+      "kicker_en": "The algorithm",
+      "title": "امحُ عقدة بلا أسهم داخلة",
+      "title_en": "Delete a node with no incoming arrows",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "هكذا تتكرر الخطوة: احذف عقدة بلا أسهم داخلة، ثم احذف أسهمها الخارجة، حتى تفرغ القائمة. هذا هو الترتيب الطوبولوجي، والخوارزمية TopSort تفعله في حلقتين متداخلتين، وتطبع كل عقدة حين تُحذف، فيصير الترتيب هو تسلسل الحذف نفسه."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch05-p05",
+      "kicker": "الرسم البياني",
+      "kicker_en": "The graph",
+      "title": "العُقد والأضلاع الموجَّهة",
+      "title_en": "Nodes and directed edges",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "المهام عُقد، والاعتماديات أضلاع موجَّهة، والقائمة رسم بياني. وإذا أمكنك أن تعود إلى نقطة البداية دون رفع القلم، فالرسم دوري، أي فيه دورة تمنع أي ترتيب ممكن، ولا تفرّ منها الخوارزمية، فتبقى القائمة عالقة بلا بداية."
+    },
+    {
+      "template": "takeaway",
+      "id": "algorithms-unplugged-ch05-p06",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "أين يُستخدم",
+      "title_en": "Where it is used",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": "list",
+      "note": "بقية الفصل: وصف الخوارزمية TopSort، وحالة الدورة، وقراءات إضافية.",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "الترتيب الطوبولوجي يصلح لكل ما فيه اعتماديات: بناء البرامج، وخطة دراسية، وجدولة مهام. وغياب الترتيب الممكن يعني وجود دورة، لا خطأ في الخوارزمية."
+    },
+    {
+      "template": "closing",
+      "id": "algorithms-unplugged-ch05-p07",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "البحث في النصوص — ولكن بسرعة! خوارزمية Boyer–Moore–Horspool",
+      "title_en": "Searching Texts – But Fast! The Boyer–Moore–Horspool Algorithm",
+      "title_px": 96,
+      "byline": "القسم التالي · البحث في النصوص — ولكن بسرعة! خوارزمية Boyer–Moore–Horspool",
+      "url": "/book/algorithms-unplugged/ch06_searching_texts/index/",
+      "note": "Algorithms Unplugged — Berthold Vöcking, Helmut Alt, Martin Dietzfelbinger, Rüdiger Reischuk, Christian Scheideler, Heribert Vollmer, Dorothea Wagner (editors)",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "من ترتيب المهام إلى البحث داخل نصّ: الفصل التالي يعود إلى مسألة البحث، لكن عن كلمة داخل نصّ طويل، وبخوارزمية تقفز فوق الرموز."
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "id": "mathematics-for-cs/ch16-generating-functions--sec-formal-power-series",
+  "book": "mathematics-for-cs",
+  "title": "Formal Power Series (متسلسلات القوى الصورية)",
+  "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+  "head_right": "Chapter 16 · part 3 of 3 (الفصل السادس عشر · الجزء الثالث)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "Mathematics for Computer Science",
+      "title": "متسلسلات القوى الصورية",
+      "title_en": "Formal power series",
+      "title_px": 104,
+      "byline": "الفصل السادس عشر · الجزء الثالث",
+      "lede": "بعض الدوال المولِّدة لا تتقارب إلا عند الصفر، ومع ذلك تبقى مفيدة، لأننا نتعامل معها كرموز، لا كقيم.",
+      "stats": [
+        {
+          "value": "n!",
+          "label": "متتالية متباعدة"
+        },
+        {
+          "value": "n·n!",
+          "label": "دالة ثانية"
+        },
+        {
+          "value": "∞",
+          "label": "مطابقات من الصورية"
+        }
+      ],
+      "id": "mathematics-for-cs-ch16-generating-functions--sec-formal-power-series-p01",
+      "reveal_at": "auto",
+      "duration": 13.8,
+      "narration": "الفصل السادس عشر، الجزء الثالث: متسلسلات القوى الصورية. بعض الدوال لا تتقارب إلا عند الصفر، وتبقى مفيدة لأننا نعاملها كرموز لا كقيم.",
+      "item_px": 34,
+      "item_pad": 18
+    },
+    {
+      "template": "section",
+      "kicker": "التباعد",
+      "kicker_en": "Divergence",
+      "title": "دالة لا تتقارب",
+      "title_en": "A function that does not converge",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 24,
+      "items": [
+        "خذ الدالة المولِّدة للمتتالية n عاملي",
+        "لأن xⁿ أصغر من n! لكل x لا يساوي صفرًا",
+        "فهي لا تتقارب إلا عند الصفر"
+      ],
+      "id": "mathematics-for-cs-ch16-generating-functions--sec-formal-power-series-p02",
+      "reveal_at": "auto",
+      "duration": 12.8,
+      "narration": "خذ الدالة المولِّدة للمتتالية n عاملي. ولأن xⁿ أصغر من n عاملي لكل x لا يساوي صفرًا، فهي لا تتقارب إلا عند الصفر."
+    },
+    {
+      "template": "section",
+      "kicker": "التمييز",
+      "kicker_en": "Telling them apart",
+      "title": "دالتان، نفس القيمة",
+      "title_en": "Two functions, one value",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "دالة n عاملي ودالة n في n عاملي",
+        "كلتاهما تعطي القيمة نفسها على الأعداد الحقيقية",
+        "لكن معاملاتهما تختلف عند كل قوة أكبر من واحد",
+        "فنميّزهما كائنين صوريين"
+      ],
+      "id": "mathematics-for-cs-ch16-generating-functions--sec-formal-power-series-p03",
+      "reveal_at": "auto",
+      "duration": 12.6,
+      "narration": "دالتان تعطيان القيمة نفسها على الأعداد الحقيقية، لكن معاملاتهما تختلف عند كل قوة أكبر من واحد، فنميّزهما كائنين صوريين."
+    },
+    {
+      "template": "section",
+      "kicker": "الفكرة",
+      "kicker_en": "The idea",
+      "title": "الصورية تكفي",
+      "title_en": "Formal is enough",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 24,
+      "items": [
+        "لا نحتاج تقاربًا لنضرب ونجمع ونقسم",
+        "المعاملات وحدها هي التي تحمل المعلومة",
+        "فنستنتج متطابقات لا تُرى بالحساب المألوف"
+      ],
+      "id": "mathematics-for-cs-ch16-generating-functions--sec-formal-power-series-p04",
+      "reveal_at": "auto",
+      "duration": 13.2,
+      "narration": "لا نحتاج تقاربًا لنضرب ونجمع ونقسم، فالمعاملات وحدها هي التي تحمل المعلومة. وهكذا نستنتج متطابقات لا تُرى بالحساب المألوف."
+    },
+    {
+      "template": "section",
+      "kicker": "المتطابقة",
+      "kicker_en": "The identity",
+      "title": "متطابقة n عاملي",
+      "title_en": "An identity for n factorial",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 24,
+      "items": [
+        "اطرح واحدًا من الدالة ثم اقسم على x",
+        "فيصير معامل xⁿ هو n زائد واحد عاملي",
+        "ومنها تُستنتج متطابقة n عاملي بمجموع حدود"
+      ],
+      "id": "mathematics-for-cs-ch16-generating-functions--sec-formal-power-series-p05",
+      "reveal_at": "auto",
+      "duration": 14.0,
+      "narration": "اطرح واحدًا من الدالة ثم اقسم على x، فيصير معامل xⁿ هو n زائد واحد عاملي. ومنها تُستنتج متطابقة n عاملي بمجموع حدود."
+    },
+    {
+      "template": "section",
+      "kicker": "المراجع",
+      "kicker_en": "References",
+      "title": "المراجع",
+      "title_en": "References",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 24,
+      "items": [
+        "مثال الدالة المتباعدة من نقاش على موقع MathOverflow",
+        "وبرهان المتطابقة في مسائل الفصل الخامس عشر",
+        "والمصدر الأصلي كتاب الرياضيات لعلوم الحاسوب"
+      ],
+      "id": "mathematics-for-cs-ch16-generating-functions--sec-formal-power-series-p06",
+      "reveal_at": "auto",
+      "duration": 12.4,
+      "narration": "مثال الدالة المتباعدة من نقاش على MathOverflow، وبرهان المتطابقة في مسائل الفصل الخامس عشر، والمصدر كتاب الرياضيات لعلوم الحاسوب."
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الحوادث وفضاءات الاحتمال",
+      "title_en": "Events and Probability Spaces",
+      "title_px": 96,
+      "byline": "الفصل السابع عشر · الحوادث وفضاءات الاحتمال",
+      "url": "/book/mathematics-for-cs/ch17-events-probability/index/",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+      "id": "mathematics-for-cs-ch16-generating-functions--sec-formal-power-series-p07",
+      "reveal_at": "auto",
+      "item_px": 34,
+      "item_pad": 18,
+      "duration": 10.87,
+      "narration": "بهذا يُغلق فصل الدوال المولِّدة على أساس صوري متين. والفصل التالي ينتقل إلى الحوادث وفضاءات الاحتمال."
+    }
+  ],
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch16-generating-functions--sec-formal-power-series.md",
+    "narration_source": "Read off the delivered film's caption track, word for word; the film was voiced by Achird through the main agent.",
+    "reconstructed": "cards transcribed from the film's own frames, narration taken from its caption track; the film was built before this spec existed",
+    "film": "mathematics-for-cs--ch16-generating-functions--sec-formal-power-series.mp4 (89.67 s, sha256 770807f996d320bde0cf7c0bada5ec107a9bcb79f896342b332ba7d294540f74)",
+    "measured": "scene boundaries 13.8 / 26.6 / 39.2 / 52.4 / 66.4 / 78.8 s (frame differencing at 10 fps on 96x54 grey frames, mean absolute difference above 0.9, cuts closer than 0.6 s merged, every boundary confirmed by eye on a frame either side)",
+    "closing": "the served film's byline prints only الفصل السابع عشر · الجزء الأول and does not name the destination page, where the book's other chapter hand-offs print the destination's own name as a third element. The spec now prints that name (الفصل السابع عشر · الحوادث وفضاءات الاحتمال), so this card is a re-cut rather than a spec that copies the film."
+  },
+  "version": 1
+}

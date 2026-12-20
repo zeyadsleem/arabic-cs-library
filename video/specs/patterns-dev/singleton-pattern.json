@@ -25,6 +25,7 @@
     {
       "template": "title",
       "id": "patterns-dev-singleton-pattern-p01",
+      "duration": 21.38,
       "eyebrow": "أنماط التصميم",
       "eyebrow_en": "Design patterns",
       "title": "نمط المفرد",
@@ -52,6 +53,7 @@
     {
       "template": "section",
       "id": "patterns-dev-singleton-pattern-p02",
+      "duration": 29.66,
       "kicker": "متى يظهر",
       "kicker_en": "When it shows up",
       "title": "مورد مشترك فعلًا",
@@ -70,6 +72,7 @@
     {
       "template": "section",
       "id": "patterns-dev-singleton-pattern-p03",
+      "duration": 28.97,
       "kicker": "التنفيذ الكلاسيكي",
       "kicker_en": "The classic build",
       "title": "حقل ساكن خاص و getInstance",
@@ -88,6 +91,7 @@
     {
       "template": "section",
       "id": "patterns-dev-singleton-pattern-p04",
+      "duration": 33.79,
       "kicker": "البديل الحديث",
       "kicker_en": "The modern alternative",
       "title": "قيمة في نطاق الوحدة",
@@ -106,6 +110,7 @@
     {
       "template": "section",
       "id": "patterns-dev-singleton-pattern-p05",
+      "duration": 37.93,
       "kicker": "متى لا تستخدمه",
       "kicker_en": "When not to use it",
       "title": "أربع حالات ترفضه",
@@ -124,6 +129,7 @@
     {
       "template": "takeaway",
       "id": "patterns-dev-singleton-pattern-p06",
+      "duration": 24.83,
       "eyebrow": "خلاصة الدرس",
       "eyebrow_en": "What stays with you",
       "title": "ابدأ بنطاق الوحدة",
@@ -141,6 +147,7 @@
     },
     {
       "id": "patterns-dev-vanilla--singleton-pattern-closing",
+      "duration": 14.48,
       "template": "closing",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",

@@ -1,0 +1,169 @@
+{
+ "id": "go-production/project-setup",
+ "book": "go-production",
+ "title": "Project Setup and Folder Structure (إعداد المستودع وبنية المجلدات)",
+ "head_left": "Production grade Go from scratch (من الصفر إلى الإنتاج)",
+ "head_right": "Episode 33 · Project Setup and Folder Structure (الحلقة الثالثة والثلاثون: إعداد المستودع وبنية المجلدات)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 8.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "Production grade Go from scratch",
+   "eyebrow_en": "",
+   "title": "إعداد المستودع وبنية المجلدات",
+   "title_en": "Project Setup and Folder Structure",
+   "title_px": 112,
+   "byline": "الحلقة الثالثة والثلاثون · سبع وثلاثون حلقة",
+   "lede": "الحلقة الثالثة والثلاثون: مستودع واحد، وطبقتان، وملف لا يُرفع إلى Git.",
+   "stats": [
+    {
+     "value": "2",
+     "label": "طبقتان في المستودع"
+    },
+    {
+     "value": "1",
+     "label": "مستودع للأطراف كلها"
+    },
+    {
+     "value": "0",
+     "label": "ملف تنفيذي يُرفع"
+    }
+   ],
+   "id": "go-production-project-setup-p01",
+   "reveal_at": "auto",
+   "narration": "الحلقة الثالثة والثلاثون تبدأ من مجلد فارغ وتبني المستودع في طبقتين: طبقة مستودع أحادي في الجذر، وطبقة وحدة اللغة في مجلد التطبيق. وسبب المستودع الأحادي معلن من البداية: استخدام أدوات من نظام آخر لوصف عقود الواجهة، ومشاركة المخططات بين الأطراف.",
+   "item_px": 34,
+   "item_pad": 18,
+   "duration": 27.59
+  },
+  {
+   "template": "section",
+   "kicker": "الطبقتان",
+   "kicker_en": "The two layers",
+   "title": "جذر ووحدة",
+   "title_en": "A root and a module",
+   "title_px": 104,
+   "items": [
+    "مستودع واحد في الجذر",
+    "وحدة اللغة في مجلد التطبيق",
+    "المخططات مشتركة بين الأطراف"
+   ],
+   "id": "go-production-project-setup-p02",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "الإعداد يُبنى في طبقتين: طبقة مستودع أحادي في الجذر فيها ملفات مساحات العمل وأدوات البناء، وطبقة وحدة اللغة في مجلد التطبيق وفيها المدخل والمجلدات الداخلية والملفات الثابتة. ولمّا كان الخادم والحزم والواجهة في مستودع واحد صار من الممكن مشاركة المخططات بينها.",
+   "duration": 28.28
+  },
+  {
+   "template": "section",
+   "kicker": "السبب",
+   "kicker_en": "The reason",
+   "title": "أدوات من نظام آخر",
+   "title_en": "Tools from another ecosystem",
+   "title_px": 96,
+   "items": [
+    "أدوات من نظام آخر لوصف العقود",
+    "عميل آمن الأنواع للواجهة",
+    "مشاركة المخططات داخل مستودع واحد"
+   ],
+   "id": "go-production-project-setup-p03",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "السبب أنّنا نريد أدوات من نظام بيئي آخر لوصف عقود الواجهة وتوليد عميل آمن الأنواع للواجهة الأمامية لاحقًا. وهذا لا يعمل جيدًا عبر مستودعين منفصلين، لأن المخطط يجب أن يُقرأ من الطرفين في الوقت نفسه، ويجب أن يتغيّر في مكان واحد حين تتغيّر الواجهة.",
+   "duration": 30.34
+  },
+  {
+   "template": "section",
+   "kicker": "الجذر",
+   "kicker_en": "The root",
+   "title": "مساحات عمل وسكربتات",
+   "title_en": "Workspaces and scripts",
+   "title_px": 88,
+   "items": [
+    "تعريف مساحات العمل",
+    "سكربتات تمرّ على كل الحزم",
+    "ملف مهام للبناء والتدقيق"
+   ],
+   "id": "go-production-project-setup-p04",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "في الجذر يُعرَّف مفتاح مساحات العمل ليشمل الحزم والتطبيقات، ثم تُكتب السكربتات التي تمرّ على كل الحزم بأمر واحد: تدقيق، وتنسيق، وبناء. وملف المهام يعرّف ما يُشغَّل وكيف، فيصبح أمرًا واحدًا بدل سلسلة أوامر يحفظها كل عضو في الفريق على حدة.",
+   "duration": 28.28
+  },
+  {
+   "template": "section",
+   "kicker": "التجاهل",
+   "kicker_en": "Ignore rules",
+   "title": "ملف لا يُرفع",
+   "title_en": "A file that is not committed",
+   "title_px": 104,
+   "items": [
+    "اسم الملف التنفيذي في التجاهل",
+    "البناء يُنتج ملفًا باسم المستودع",
+    "دفعه إلى المستودع خطأ متكرّر"
+   ],
+   "id": "go-production-project-setup-p05",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "ملف التجاهل يستثني ما لا يُرفع، وأهمّه اسم الملف التنفيذي الذي يُنتجه البناء. والسبب عملي: مستودع باسم معيّن سيُنتج ملفًا تنفيذيًا بالاسم نفسه عند البناء، ودفعه إلى المستودع خطأ متكرّر يضخّم حجمه بلا فائدة ويُربك من يستنسخه.",
+   "duration": 25.52
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "Takeaway",
+   "title": "الترتيب",
+   "title_en": "The order",
+   "title_px": 104,
+   "items": [
+    "مجلد فارغ ثم طبقتان",
+    "الجذر أولًا ثم الوحدة",
+    "البنية تُشرح قبل الشيفرة"
+   ],
+   "id": "go-production-project-setup-p06",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "الخلاصة أنّ الإعداد يمشي بترتيب ثابت: مجلد فارغ، ثم طبقة الجذر، ثم وحدة اللغة، ثم المجلدات الداخلية. والبنية تُشرح قبل الشيفرة لأن من يفهم أين يضع كل ملف يكتب أسرع، ومن يبدأ بالشيفرة يجد نفسه ينقل الملفات بعد أسبوع بدل أن يضيف ميزة.",
+   "duration": 29.66
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الإعدادات وقاعدة البيانات والتسجيل",
+   "title_en": "Configuration, Database and Logging",
+   "title_px": 80,
+   "byline": "القسم التالي · الإعدادات وقاعدة البيانات والتسجيل",
+   "url": "/book/go-production/go/database-and-errors",
+   "note": "Production grade Go from scratch — Sriniously (YouTube playlist) (المصدر لا يذكر ترخيصًا)",
+   "id": "go-production-project-setup-p07",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18,
+   "narration": "فإن أردت أن تعرف كيف تُقرأ الإعدادات ويُفتح الاتصال ويُضبط التسجيل، فالحلقة التالية تبدأ من هناك.",
+   "duration": 11.03
+  }
+ ],
+ "provenance": {
+  "page": "content/go-production/go--project-setup.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

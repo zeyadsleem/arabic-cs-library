@@ -1,0 +1,169 @@
+{
+ "id": "go-production/variables",
+ "book": "go-production",
+ "title": "variables (المتغيّرات)",
+ "head_left": "Production grade Go from scratch (من الصفر إلى الإنتاج)",
+ "head_right": "Episode 8 · variables (الحلقة الثامنة: المتغيّرات)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 8.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "Production grade Go from scratch",
+   "eyebrow_en": "",
+   "title": "المتغيّرات",
+   "title_en": "variables",
+   "title_px": 112,
+   "byline": "الحلقة الثامنة · سبع وثلاثون حلقة",
+   "lede": "الحلقة الثامنة: لا متغيّر بلا قيمة، وأربع صيغ للتصريح، وأي صيغة تختار.",
+   "stats": [
+    {
+     "value": "4",
+     "label": "صيغ للتصريح"
+    },
+    {
+     "value": "0",
+     "label": "قيمة غير مهيّأة"
+    },
+    {
+     "value": "4",
+     "label": "عائلات للأنواع"
+    }
+   ],
+   "id": "go-production-variables-p01",
+   "reveal_at": "auto",
+   "narration": "الحلقة الثامنة تبدأ بقاعدة واحدة تُغيّر ما تكتبه: المتغيّر لا يكون غير مهيّأ. كل متغيّر، وكل حقل في بنية، وكل عنصر في مصفوفة، يبدأ بقيمته الصفرية، فلا تحتاج إلى فحص الوجود ولا إلى تهيئة يدوية قبل الاستخدام.",
+   "item_px": 34,
+   "item_pad": 18,
+   "duration": 25.52
+  },
+  {
+   "template": "section",
+   "kicker": "القاعدة الأولى",
+   "kicker_en": "The first rule",
+   "title": "لا متغيّر بلا قيمة",
+   "title_en": "No variable without a value",
+   "title_px": 96,
+   "items": [
+    "صفر النوع: صفر ونص فارغ وخطأ",
+    "المؤشرات والقواطع تبدأ بلا شيء",
+    "لا فحص للوجود في كل مكان"
+   ],
+   "id": "go-production-variables-p02",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "الصفر هنا يعني صفر النوع: صفر للعدد، ونص فارغ للنص، وخطأ للقيمة المنطقية، ولا شيء للمؤشرات والقواطع والقوائم والقنوات والدوال. القاعدة تبدو صغيرة، لكنها تُغيّر ما تكتبه: لا تحتاج إلى فحص هل هذا المتغيّر موجود في كل مكان، ولا إلى تهيئة يدوية قبل الاستخدام.",
+   "duration": 30.34
+  },
+  {
+   "template": "section",
+   "kicker": "الصيغ",
+   "kicker_en": "The forms",
+   "title": "أربع صيغ للتصريح",
+   "title_en": "Four declaration forms",
+   "title_px": 96,
+   "items": [
+    "خارج الدوال صيغة واحدة",
+    "داخل الدالة استنتاج وتثبيت للأنواع",
+    "الصيغة المختصرة داخل الدوال فقط"
+   ],
+   "id": "go-production-variables-p03",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "خارج الدوال، في مستوى الحزمة، لا توجد إلا صيغة var، ويمكن جمع المتغيّرات المتشابهة في كتلة. وداخل الدالة تتعدّد الصيغ: تصريح بالنوع يُهيّئ إلى الصفر، واستنتاج للنوع من القيمة، وصيغة مختصرة تفعل الشيء نفسه وهي الأكثر استخدامًا، وتثبيت صريح للنوع يرفض الإسناد الخطأ. والصيغة المختصرة لا تعمل خارج الدوال، لأن مستوى الحزمة يُصرَّح فيه لا يُنفَّذ.",
+   "duration": 38.62
+  },
+  {
+   "template": "section",
+   "kicker": "الاختيار",
+   "kicker_en": "Choosing",
+   "title": "أي صيغة تختار",
+   "title_en": "Which form to choose",
+   "title_px": 96,
+   "items": [
+    "القيمة الأولية لا تهمّ: أعلن النوع",
+    "القيمة معروفة ومهمّة: استخدم المختصرة",
+    "خارج دالة: لا خيار غير الأولى"
+   ],
+   "id": "go-production-variables-p04",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "القاعدة تُقرأ من نيّة الكاتب: حين لا تهمّ القيمة الأولية استخدم تصريحًا بالنوع، فأنت تقول للقارئ إن القيمة ستُسنَد لاحقًا وإن الصفر مقصود كحالة ابتدائية. وحين تكون القيمة الأولية معروفة ومهمّة استخدم الصيغة المختصرة، فأنت تقول إن هذا هو الثابت الابتدائي فعلًا.",
+   "duration": 28.97
+  },
+  {
+   "template": "section",
+   "kicker": "الأنواع",
+   "kicker_en": "The types",
+   "title": "الأنواع في صورة واحدة",
+   "title_en": "The types in one picture",
+   "title_px": 88,
+   "items": [
+    "أساسية وتجميعية ومرجعية",
+    "الواجهات عائلة قائمة بذاتها",
+    "أحجام الأعداد بعدد البتات"
+   ],
+   "id": "go-production-variables-p05",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "الأنواع أربع عائلات: أساسية كالأعداد والنصوص والمنطقي، وتجميعية كالمصفوفة والبنية، ومرجعية كالمؤشرات والقواطع والدوال والقنوات والقوائم، ثم الواجهات وهي عائلة قائمة بذاتها. وللأعداد أحجام: الرقم في الاسم يعني عدد البتات، ومنه يُحسب المدى، والأنواع بلا رقم تتبع معمارية الجهاز.",
+   "duration": 26.9
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "Takeaway",
+   "title": "اطبع النوع قبل القيمة",
+   "title_en": "Print the type, then the value",
+   "title_px": 88,
+   "items": [
+    "للطباعة المنسّقة أفعال لكل غرض",
+    "فعل للنوع وفعل للقيمة",
+    "لا تُحفظ القائمة، تُستخدم فتثبت"
+   ],
+   "id": "go-production-variables-p06",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "للطباعة المنسّقة تُستخدم أفعال مخصّصة: واحد للقيمة، وواحد للنوع، وواحد للنص، وواحد للنص بين علامتي تنصيص. والنصيحة العملية أنّ القائمة لا تُحفظ عن ظهر قلب، بل تُستخدم عند الحاجة فتثبت في الذهن من الاستخدام لا من الحفظ.",
+   "duration": 25.52
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الحلقات والشروط والمفاتيح",
+   "title_en": "Loops, Conditions and Switch",
+   "title_px": 80,
+   "byline": "القسم التالي · الحلقات والشروط والمفاتيح",
+   "url": "/book/go-production/go/control-flow",
+   "note": "Production grade Go from scratch — Sriniously (YouTube playlist) (المصدر لا يذكر ترخيصًا)",
+   "id": "go-production-variables-p07",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18,
+   "narration": "فإن أردت أن تعرف كيف تُكتب الحلقات والشروط والمفاتيح في Go، فالحلقة التالية تبدأ من هناك.",
+   "duration": 11.03
+  }
+ ],
+ "provenance": {
+  "page": "content/go-production/go--variables.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

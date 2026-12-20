@@ -1,0 +1,99 @@
+{
+ "id": "frontend-architecture/designing--breaking-things-down",
+ "book": "frontend-architecture",
+ "title": "Breaking Things Down (تقسيم التطبيق)",
+ "head_left": "Frontend Architecture (معمارية الواجهات الأمامية)",
+ "head_right": "Designing · Lesson 22 (التصميم · الدرس الثاني والعشرون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/frontend-architecture/designing--breaking-things-down.md",
+  "narration_source": "Written from that page's own Arabic transcript; every card line is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "fea-designing--breaking-things-down-p01",
+   "kicker": "البداية",
+   "kicker_en": "The start",
+   "title": "المستوى الثالث",
+   "title_en": "The third level",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "C4 انتهى عند الحاويات",
+    "والآن ننزل إلى محتوى الحاوية",
+    "وإلى وحدات البناء داخلها"
+   ],
+   "narration": "في الوحدة السابقة تحدثنا عن نموذج C4 ورأينا المستويين الأولين: سياق النظام والحاويات. والآن حان وقت التقريب إلى المستوى الثالث لنرى وحدات البناء داخل حاويتنا، وهي التطبيق الذي نبنيه. وفي النموذج تُسمّى هذه الوحدات مكونات.",
+   "reveal_at": "auto",
+   "duration": 12.0
+  },
+  {
+   "template": "section",
+   "id": "fea-designing--breaking-things-down-p02",
+   "kicker": "التسمية",
+   "kicker_en": "Naming",
+   "title": "وحدات لا مكونات",
+   "title_en": "Modules",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "«مكوّن» محجوزة لمكونات الواجهة",
+    "فالالتباس حقيقي",
+    "والكتاب يسمّيها وحدات"
+   ],
+   "narration": "في أنظمة الواجهات الأمامية يفضّل المؤلف كلمة وحدات بدل مكونات، لأن كلمة مكوّن تُستعمل عادةً لمكونات واجهة المستخدم مثل مكونات React. فالتسمية هنا ليست ترفًا: مصطلح واحد يحمل معنيين يجعل التصميم نفسه غامضًا. ويمكن التفكير في الوحدات كالاهتمامات العليا في التطبيق.",
+   "reveal_at": "auto",
+   "duration": 12.0
+  },
+  {
+   "template": "section",
+   "id": "fea-designing--breaking-things-down-p03",
+   "kicker": "الطريقة",
+   "kicker_en": "The method",
+   "title": "ابدأ من المسارات",
+   "title_en": "From routes",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "المسارات تعطي الطبقة الأولى",
+    "ولم تُعرَّف بعد",
+    "فتخيّلها من مواصفات الواجهة"
+   ],
+   "narration": "الطريقة التي يحبّها لاكتشاف الوحدات أن ينظر إلى المسارات. وليست لدينا مسارات بعد، لكن من الجيد أن نتخيّل شكلها بالنظر إلى مواصفات واجهة المستخدم أو إلى تعريفات مواصفات المشروع، ونخرج بقائمة أولية بالمسارات. فالقائمة ليست قرارًا نهائيًّا بل مادة للتصميم.",
+   "reveal_at": "auto",
+   "duration": 12.0
+  },
+  {
+   "template": "closing",
+   "id": "fea-designing--breaking-things-down-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مخططات مفيدة",
+   "title_en": "Useful Diagrams",
+   "title_px": 88,
+   "byline": "الدرس التالي · مخططات مفيدة",
+   "url": "/book/frontend-architecture/designing/useful-diagrams",
+   "note": "أساسيات معمارية الواجهات الأمامية — ماكسي فيريرا، المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+   "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن المخططات المفيدة في مرحلة التصميم.",
+   "reveal_at": "auto",
+   "duration": 7
+  }
+ ]
+}

@@ -1,0 +1,169 @@
+{
+ "id": "go-production/interfaces",
+ "book": "go-production",
+ "title": "interface (الواجهات)",
+ "head_left": "Production grade Go from scratch (من الصفر إلى الإنتاج)",
+ "head_right": "Episode 15 · interface (الحلقة الخامسة عشرة: الواجهات)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 8.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "Production grade Go from scratch",
+   "eyebrow_en": "",
+   "title": "الواجهات",
+   "title_en": "interface",
+   "title_px": 112,
+   "byline": "الحلقة الخامسة عشرة · سبع وثلاثون حلقة",
+   "lede": "الحلقة الخامسة عشرة: الواجهة عقد سلوك، والتحقيق فيها ضمني، واستخراج النوع هو ثمنها.",
+   "stats": [
+    {
+     "value": "0",
+     "label": "حقول في الواجهة"
+    },
+    {
+     "value": "1",
+     "label": "توقيع يكفي للخطأ"
+    },
+    {
+     "value": "2",
+     "label": "شيئان في الحاوية"
+    }
+   ],
+   "id": "go-production-interfaces-p01",
+   "reveal_at": "auto",
+   "narration": "الحلقة الخامسة عشرة تشرح الواجهة: ليست بنية ولا نوعًا بدائيًا، بل مجموعة توقيعات طرائق. تقول إن أي نوع يملك هذه الطرائق بهذه التوقيعات يُحقّقها، دون أن تعرف من هو، ودون أن تُعلن هي أو يُعلن هو شيئًا.",
+   "item_px": 34,
+   "item_pad": 18,
+   "duration": 25.52
+  },
+  {
+   "template": "section",
+   "kicker": "العقد",
+   "kicker_en": "The contract",
+   "title": "توقيعات لا حقول",
+   "title_en": "Signatures, not fields",
+   "title_px": 96,
+   "items": [
+    "لا حقول ولا حالة",
+    "لا شيء غير التوقيعات",
+    "من يملك التوقيع يُحقّقها"
+   ],
+   "id": "go-production-interfaces-p02",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "الواجهة مجموعة توقيعات طرائق فقط: لا حقول، ولا حالة، ولا بيانات. وهي بهذا عقد: تعِد بأنّ من يُحقّقها يمكن أن يُطلب منه هذا السلوك، دون أن تعرف من هو، ودون أن تحتاج إلى معرفة نوعه أو حزمته أو كيف ينفّذ ما وعد به.",
+   "duration": 29.66
+  },
+  {
+   "template": "section",
+   "kicker": "الضمنية",
+   "kicker_en": "Implicitness",
+   "title": "لا إعلان للانتماء",
+   "title_en": "No declaration of belonging",
+   "title_px": 96,
+   "items": [
+    "لا كلمة تصريح للتحقيق",
+    "الواجهة قد تُعرَّف بعد النوع",
+    "أنواع خارجية تُحقّق واجهتك"
+   ],
+   "id": "go-production-interfaces-p03",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "هنا الفرق الكبير عن اللغات الأخرى: لا توجد كلمة تصريح للتحقيق ولا ربط صريح. النوع يُحقّق الواجهة بمجرد أن يملك طرائقها، والنتيجة أن الواجهة يمكن أن تُعرَّف بعد النوع وفي حزمة أخرى، وهذا ما يجعل Go تسمح بأنواع من مكتبات خارجية تُحقّق واجهاتك أنت.",
+   "duration": 30.34
+  },
+  {
+   "template": "section",
+   "kicker": "الاستخراج",
+   "kicker_en": "Extraction",
+   "title": "تأكيد النوع",
+   "title_en": "Type assertion",
+   "title_px": 104,
+   "items": [
+    "صيغة القيمتين لا تُوقف البرنامج",
+    "صيغة القيمة الواحدة تُوقفه",
+    "مفاتيح النوع تفرّع على النوع"
+   ],
+   "id": "go-production-interfaces-p04",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "الواجهة الفارغة تقبل كل شيء، وثمن ذلك أنها تفقد المعلومة النوعية، فتحتاج إلى استخراج النوع. وصيغة القيمتين لا تُوقف البرنامج عند الفشل بل تُعيد قيمة منطقية، أما صيغة القيمة الواحدة فتُوقفه إن لم يكن النوع مطابقًا، وتُستخدم حين تكون واثقًا.",
+   "duration": 27.59
+  },
+  {
+   "template": "section",
+   "kicker": "الخطأ",
+   "kicker_en": "The error",
+   "title": "واجهة من توقيع واحد",
+   "title_en": "An interface of one signature",
+   "title_px": 88,
+   "items": [
+    "توقيع واحد يجعل النوع خطأً",
+    "الخطأ المخصّص بنية وطريقة",
+    "المستدعي يفحص الغياب فقط"
+   ],
+   "id": "go-production-interfaces-p05",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "توقيع واحد يكفي لواجهة الخطأ: أي نوع يملك طريقة تُعيد نصًّا هو خطأ. ولهذا يُعرَّف خطأ مخصّص ببنية تحمل وقت الحدوث ووصفه. والدالة تُعلن في توقيعها أنها تُعيد الواجهة وتُعيد في الواقع النوع، لأن المستدعي يريد فحصًا واحدًا: هل القيمة غياب أم لا.",
+   "duration": 29.66
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "Takeaway",
+   "title": "لماذا تكثر في Go",
+   "title_en": "Why they are everywhere",
+   "title_px": 96,
+   "items": [
+    "الفصل عن التنفيذ",
+    "واجهة صغيرة تُعرَّف عند المستهلك",
+    "الاختبار بلا شبكة ولا قاعدة بيانات"
+   ],
+   "id": "go-production-interfaces-p06",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "الواجهة هي الطريقة التي تُفصل بها الشيفرة عن التنفيذ: الدالة التي تقبل كاتبًا تكتب إلى ملف أو اتصال شبكي أو مخزن مؤقت للاختبار دون أن تعرف أيها. وهذا أساس الاختبار في Go، والنصيحة المتكرّرة أن تُعرَّف الواجهة عند المستهلك لا عند المزوّد وأن تكون صغيرة.",
+   "duration": 31.03
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الأجناس",
+   "title_en": "Generics",
+   "title_px": 104,
+   "byline": "القسم التالي · الأجناس",
+   "url": "/book/go-production/go/generics",
+   "note": "Production grade Go from scratch — Sriniously (YouTube playlist) (المصدر لا يذكر ترخيصًا)",
+   "id": "go-production-interfaces-p07",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18,
+   "narration": "فإن أردت أن تعرف كيف تُكتب دالة تعمل على أنواع كثيرة بلا واجهة ولا استخراج نوع، فالحلقة التالية تشرح الأجناس.",
+   "duration": 13.79
+  }
+ ],
+ "provenance": {
+  "page": "content/go-production/go--interfaces.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

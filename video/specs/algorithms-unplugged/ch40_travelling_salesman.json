@@ -1,0 +1,148 @@
+{
+  "id": "algorithms-unplugged/ch40_travelling_salesman",
+  "book": "algorithms-unplugged",
+  "title": "The Travelling Salesman Problem (مسألة البائع المتجول)",
+  "head_left": "Algorithms Unplugged (الخوارزميات بدون حاسوب)",
+  "head_right": "Chapter forty (الفصل الأربعون)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 9.0
+  },
+  "provenance": {
+    "page": "content/algorithms-unplugged/ch40_travelling_salesman--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "algorithms-unplugged-ch40-p01",
+      "eyebrow": "الفصل الأربعون · التحسين",
+      "eyebrow_en": "Chapter forty · Optimization",
+      "title": "مسألة البائع المتجول",
+      "title_en": "The Travelling Salesman Problem",
+      "title_px": 116,
+      "byline": "Stefan Näher",
+      "lede": "كل مدينة مرة واحدة، ثم العودة: ما أقصر جولة ممكنة؟",
+      "stats": "list",
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "بائع يريد أن يزور كل مدن منطقته مرة واحدة ويعود إلى البداية بأقصر طريق. المسألة تبدو بديهية، لكنها أشهر مسائل التحسين الصعبة، والفصل يبيّن لماذا لا تُحلّ بسرعة، وكيف تُقارَب عمليًّا، ولا أحد يعرف لها طريقة سريعة دائمًا."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch40-p02",
+      "kicker": "المسألة",
+      "kicker_en": "The problem",
+      "title": "جولة تغطي الجميع",
+      "title_en": "A tour that covers everyone",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "المدخل مدن ومسافات بينها، والمطلوب ترتيب زيارة يمرّ بكل مدينة مرة واحدة ويعود إلى نقطة البداية، ومجموع مسافاته أصغر ما يمكن. وعدد الجولات الممكنة ينمو بسرعة تفوق التصوّر حين يزيد عدد المدن."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch40-p03",
+      "kicker": "الانفجار",
+      "kicker_en": "The explosion",
+      "title": "كم جولة ممكنة",
+      "title_en": "How many tours are possible",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "بعشر مدن توجد مئات الآلاف من الجولات، وبعشرين مدينة يصير العدد أكبر من عدد ذرات الكون المعروف. ولهذا لا يمكن تجربة كل الجولات، ولا حتى جزء صغير منها، مهما كان الحاسوب سريعًا."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch40-p04",
+      "kicker": "المقاربة",
+      "kicker_en": "The approach",
+      "title": "جولة قريبة تكفي",
+      "title_en": "A near tour is enough",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الحل العملي أن نبني جولة جيدة بسرعة، ثم نحسّنها بتبديلات محلية: نأخذ جزءًا من الجولة ونعيد ترتيبه إن قصر المسار. وبعد عدد من التحسينات نقترب كثيرًا من الأفضل، مع ضمان ألا نبتعد عنه كثيرًا."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch40-p05",
+      "kicker": "الحدّ",
+      "kicker_en": "The bound",
+      "title": "كم تبعد عن الأفضل",
+      "title_en": "How far from the best",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "للطرق الجيدة ضمان: طول الجولة التي تنتجها لا يتجاوز مرة ونصف طول الجولة المثلى في أسوأ حالة، وفي الممارسة أقرب من ذلك بكثير. وهذا الضمان المكتوب هو ما يجعل الجولة مقبولة، لا الثقة بالتجربة."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch40-p06",
+      "kicker": "الاستخدام",
+      "kicker_en": "In use",
+      "title": "توصيل وحفر وشرائح",
+      "title_en": "Delivery, drilling, circuits",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "المسألة في كل مكان: شاحنة توصيل، ورأس حفر يثقب لوحة دوائر، وتخطيط رحلات، وتجميع بيانات. وكلها تبحث عن ترتيب زيارة واحد يغطي كل النقاط بأقل كلفة، وهذا هو الشكل نفسه في كل مرة."
+    },
+    {
+      "template": "takeaway",
+      "id": "algorithms-unplugged-ch40-p07",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "What stays",
+      "title_en": "What stays",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": "list",
+      "note": "بقية الفصل: طرق البناء، والتحسين المحلي، والضمانات.",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "البائع المتجول يعلّم أن بعض المسائل تُقارَب لا تُحلّ: لا نبحث عن الأفضل، بل عن جولة مع ضمان. وفي العالم الحقيقي، ضمان مكتوب أنفع من أمل في حلّ كامل لا يأتي."
+    },
+    {
+      "template": "closing",
+      "id": "algorithms-unplugged-ch40-p08",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "التلدين المحاكى",
+      "title_en": "Simulated Annealing",
+      "title_px": 96,
+      "byline": "القسم التالي · التلدين المحاكى",
+      "url": "/book/algorithms-unplugged/ch41_simulated_annealing/index/",
+      "note": "Algorithms Unplugged — Berthold Vöcking, Helmut Alt, Martin Dietzfelbinger, Rüdiger Reischuk, Christian Scheideler, Heribert Vollmer, Dorothea Wagner (editors)",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "من الجولة إلى التلدين: الفصل التالي يستعير فكرة من صناعة المعادن، ويقبل أحيانًا حلًّا أسوأ ليخرج من مأزق محلي، فيصل إلى حلّ أفضل في النهاية."
+    }
+  ]
+}

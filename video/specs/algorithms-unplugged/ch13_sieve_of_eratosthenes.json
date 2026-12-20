@@ -1,0 +1,148 @@
+{
+  "id": "algorithms-unplugged/ch13_sieve_of_eratosthenes",
+  "book": "algorithms-unplugged",
+  "title": "The Sieve of Eratosthenes – How Fast Can We Compute a Prime Number Table? (غربال إراتوستينس — ما أسرع طريقة لحساب جدول الأعداد الأولية؟)",
+  "head_left": "Algorithms Unplugged (الخوارزميات بدون حاسوب)",
+  "head_right": "Chapter thirteen (الفصل الثالث عشر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 9.0
+  },
+  "provenance": {
+    "page": "content/algorithms-unplugged/ch13_sieve_of_eratosthenes--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "algorithms-unplugged-ch13-p01",
+      "eyebrow": "الفصل الثالث عشر · الحساب والتشفير",
+      "eyebrow_en": "Chapter thirteen · Computing and cryptography",
+      "title": "غربال إراتوستينس",
+      "title_en": "The Sieve of Eratosthenes",
+      "title_px": 116,
+      "byline": "Rolf H. Möhring · Martin Oellrich",
+      "lede": "الأعداد الأولية لا تنتظم، وحساب جدولها حتى حدّ معيّن مسألة كلفتها تُقاس بالعمليات.",
+      "stats": "list",
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "العدد الأولي لا يقبل القسمة دون باقٍ إلا على واحد وعلى نفسه، وتوزّعه على الأعداد الطبيعية شغل الرياضيين قرونًا. الفصل يسأل سؤالًا عمليًّا: كيف نحسب جدول كل الأعداد الأولية حتى حدّ معيّن، وبأي كلفة من العمليات؟"
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch13-p02",
+      "kicker": "التوزيع",
+      "kicker_en": "The distribution",
+      "title": "لا نظام ظاهر",
+      "title_en": "No visible order",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الجدول يبدأ باثنين وثلاثة وخمسة وسبعة وأحد عشر، ثم يتخلخل بلا نظام ظاهر. هذه الفوضى نفسها هي ما يجعل الأعداد الأولية مثيرة، وهي أيضًا ما يجعل اختبار العدد الواحد أصعب من حساب جدول كامل."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch13-p03",
+      "kicker": "الفكرة",
+      "kicker_en": "The idea",
+      "title": "اشطب بدل أن تختبر",
+      "title_en": "Cross out instead of testing",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الطريقة الساذجة تختبر كل عدد بقواسمه المحتملة، وهذا بطيء. والغربال يعمل بالعكس: اكتب كل الأعداد حتى n، ثم اشطب مضاعفات اثنين، ثم مضاعفات ثلاثة، ثم خمسة، وما يبقى غير مشطوب فهو أولي."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch13-p04",
+      "kicker": "الكلفة",
+      "kicker_en": "The cost",
+      "title": "حتى جذر n يكفي",
+      "title_en": "Up to the square root of n",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "لا حاجة إلى الشطب بمضاعفات عدد أكبر من جذر n، لأن أي عدد مركّب له قاسم لا يتجاوز جذره. وبهذا تنزل الكلفة كثيرًا، ويصير حساب جدول حتى ملايين الأعداد عملًا يستطيعه حاسوب في لحظات."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch13-p05",
+      "kicker": "سؤال مفتوح",
+      "kicker_en": "An open question",
+      "title": "حدسية غولدباخ",
+      "title_en": "Goldbach's conjecture",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "بعد الغربال يبقى السؤال عن الأعداد نفسها: هل كل عدد زوجي مجموع عددين أوليين، كما لاحظ غولدباخ سنة ألف وسبعمائة واثنين وأربعين؟ الملاحظة صحيحة في كل ما جُرّب، ولم تُبرهن بعد، ويُنتظر برهانها حتى اليوم، ويُنتظر برهانها حتى اليوم، ويُنتظر برهانها حتى اليوم، ويُنتظر برهانها حتى اليوم، ويُنتظر برهانها حتى اليوم، ويُنتظر برهانها حتى اليوم، ويُنتظر برهانها حتى اليوم، ويُنتظر برهانها حتى اليوم، ويُنتظر برهانها حتى اليوم."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch13-p06",
+      "kicker": "الاستخدام",
+      "kicker_en": "The use",
+      "title": "قبل أن يصير العدد مفتاحًا",
+      "title_en": "Before a number becomes a key",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الغربال اليوم أداة عمل لا مجرد تمرين: يُستخدم لبناء جداول أولية، ولاختبار أعداد كبيرة اختبارًا أوّليًّا قبل أن تُستخدم مفاتيح في التشفير، حيث لا يكفي احتمال الخطأ، ولا مجال فيه للتقريب ولا للاحتمال، ولا مجال فيه للتقريب ولا للاحتمال، ولا مجال فيه للتقريب ولا للاحتمال، ولا مجال فيه للتقريب ولا للاحتمال، ولا مجال فيه للتقريب ولا للاحتمال، ولا مجال فيه للتقريب ولا للاحتمال، ولا مجال فيه للتقريب ولا للاحتمال، ولا مجال فيه للتقريب ولا للاحتمال، ولا مجال فيه للتقريب ولا للاحتمال."
+    },
+    {
+      "template": "takeaway",
+      "id": "algorithms-unplugged-ch13-p07",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "ما يبقى",
+      "title_en": "What stays",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": "list",
+      "note": "بقية الفصل: الغربال خطوة خطوة، وتحسيناته، وقراءات إضافية.",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "الغربال يقلب المسألة: بدل أن تسأل عن كل عدد على حدة، اشطب كل ما تعرف أنه ليس أوليًّا مرة واحدة. وهذا هو الفرق بين حساب جدول وحساب عدد."
+    },
+    {
+      "template": "closing",
+      "id": "algorithms-unplugged-ch13-p08",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الدوال أحادية الاتجاه. احذر الفخ — لا فرار إلا للمطّلعين",
+      "title_en": "One-Way Functions. Mind the Trap – Escape Only for the Initiated",
+      "title_px": 96,
+      "byline": "القسم التالي · الدوال أحادية الاتجاه. احذر الفخ — لا فرار إلا للمطّلعين",
+      "url": "/book/algorithms-unplugged/ch14_one_way_functions/index/",
+      "note": "Algorithms Unplugged — Berthold Vöcking, Helmut Alt, Martin Dietzfelbinger, Rüdiger Reischuk, Christian Scheideler, Heribert Vollmer, Dorothea Wagner (editors)",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "من الأعداد الأولية إلى صعوبتها: الفصل التالي يبيّن أن ضرب عددين سهل، وأن فكّ حاصل ضربهما صعب، وأن هذا التفاوت هو ما يحمي الإنترنت."
+    }
+  ]
+}

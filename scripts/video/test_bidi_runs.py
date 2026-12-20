@@ -53,13 +53,43 @@ class IsolateBecomesMarkedBdi(unittest.TestCase):
         self.assertNotIn("<bdi", html)
 
 
-class TemplatesCarryIt(unittest.TestCase):
-    def test_the_closing_note_marks_its_deed_uri(self):
-        note = "الرخصة " + LRI + "https://creativecommons.org/licenses/by-nc-sa/4.0/" + PDI
+class SchemeInsideAnIsolatePair(unittest.TestCase):
+    """A URI written with its scheme inside a note's own isolate pair keeps the scheme.
+
+    No spec in the tree is shaped this way, which is why it would have bitten: the atom's
+    pattern matched from the host name, so "https://" was left behind in the credit and the
+    card drew a URL that was not the URL - and nothing objected, because nothing was shaped
+    like it. The atom is the copyable thing, so it carries the whole URL, and it carries no
+    isolate of the note's inside it.
+    """
+
+    def test_the_atom_carries_the_scheme(self):
+        note = "الرخصة \u2066https://creativecommons.org/licenses/by-nc-sa/4.0/\u2069 الترجمة"
         html = scenes.closing({"title": "خاتمة", "title_en": "Closing", "byline": "b",
                                "url": "u", "note": note})
-        self.assertIn('<bdi dir="ltr" data-keep-whole="1">https://creativecommons.org', html)
-        self.assertNotIn(LRI, html)
+        start = html.index('data-note-atom="licence"')
+        atom = html[start:html.index("</span>", start)]
+        self.assertIn("https://creativecommons.org/licenses/by-nc-sa/4.0/", atom)
+        for isolate in ("\u2066", "\u2067", "\u2068", "\u2069"):
+            self.assertNotIn(isolate, atom)
+
+
+class TemplatesCarryIt(unittest.TestCase):
+    def test_the_closing_note_marks_its_deed_uri(self):
+        # The deed URI is drawn as its own atom since licence-atoms-0001: a nowrap span with
+        # its own direction, so it cannot be broken across a line or reordered by the Arabic
+        # run beside it. This test's job is that the URI stays whole, and it does that job on
+        # the markup that now exists rather than on the one that used to.
+        note = "الرخصة creativecommons.org/licenses/by-nc-sa/4.0/ الترجمة العربية"
+        html = scenes.closing({"title": "خاتمة", "title_en": "Closing", "byline": "b",
+                               "url": "u", "note": note})
+        self.assertIn('data-note-atom="licence"', html)
+        self.assertIn('white-space:nowrap;direction:ltr;unicode-bidi:isolate', html)
+        start = html.index('data-note-atom="licence"')
+        atom = html[start:html.index("</span>", start)]
+        self.assertIn("creativecommons.org/licenses/by-nc-sa/4.0/", atom)
+        for isolate in (LRI, "\u2067", "\u202a", "\u202b", PDI):
+            self.assertNotIn(isolate, atom)
 
     def test_the_title_card_marks_a_latin_run(self):
         html = scenes.title({"title": "لوحة " + LRI + "Server-Timing" + PDI, "title_en": "X",

@@ -1,0 +1,148 @@
+{
+  "id": "algorithms-unplugged/ch27_scheduling_tournaments",
+  "book": "algorithms-unplugged",
+  "title": "Scheduling of Tournaments or Sports Leagues (جدولة الدوريات والبطولات الرياضية)",
+  "head_left": "Algorithms Unplugged (الخوارزميات بدون حاسوب)",
+  "head_right": "Chapter twenty-seven (الفصل السابع والعشرون)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 9.0
+  },
+  "provenance": {
+    "page": "content/algorithms-unplugged/ch27_scheduling_tournaments--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "algorithms-unplugged-ch27-p01",
+      "eyebrow": "الفصل السابع والعشرون · التخطيط والتنسيق",
+      "eyebrow_en": "Chapter twenty-seven · Planning and coordination",
+      "title": "جدولة الدوريات",
+      "title_en": "Scheduling Tournaments",
+      "title_px": 116,
+      "byline": "Sigrid Knust",
+      "lede": "ستة لاعبين، خمسة عشر مباراة، خمسة أمسيات: من يلعب من ومتى؟",
+      "stats": "list",
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "نادي تنس طاولة صغير يريد بطولة: كل لاعب يلعب ضد كل لاعب مرة واحدة، ولا يلعب أحد أكثر من مباراة في المساء. الفصل يبيّن كيف تُرتَّب المباريات بلا تصادم ولا انتظار، وأن العدد نفسه يفرض الخطة."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch27-p02",
+      "kicker": "الحساب",
+      "kicker_en": "The arithmetic",
+      "title": "خمسة عشر مباراة",
+      "title_en": "Fifteen matches",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "كل لاعب يلعب خمس مباريات، فعدد المباريات ستة في خمسة على اثنين، أي خمسة عشر. وبثلاث مباريات في كل مساء نحتاج خمسة أمسيات. الحساب البسيط يحدّد الإطار قبل أن نرسم أي جدول، ويبيّن أن لا خطة أقصر."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch27-p03",
+      "kicker": "البناء",
+      "kicker_en": "The construction",
+      "title": "ثبّت واحدًا وأدر الباقي",
+      "title_en": "Fix one and rotate the rest",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الخطة تُبنى بثبات ودوران: نثبّت لاعبًا واحدًا، وندير الخمسة الباقين في دائرة. في كل جولة تُقرن المواضع المتقابلة، فيلعب كل لاعب ضد من لم يلعب معه بعد، بلا تكرار ولا صدام، وهذا ما يجعل الجدول كاملًا."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch27-p04",
+      "kicker": "التوازن",
+      "kicker_en": "Balance",
+      "title": "الملعب والراحة",
+      "title_en": "Home and away",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "في الدوريات الحقيقية تُضاف شروط: لكل فريق ملعبه، فلا بدّ أن يتوازن اللعب داخل الأرض وخارجها، وأن يحصل الفريق على راحة كافية. وهذا يجعل الجدول مسألة تحسين لا مجرد ترتيب، ويصعب الحل كلما كبر الدوري."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch27-p05",
+      "kicker": "الصعوبة",
+      "kicker_en": "The difficulty",
+      "title": "كل الشروط معًا",
+      "title_en": "All the constraints together",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "كل شرط جديد يضيّق الخيارات: بثّ تلفزيوني، وسفر طويل، وأعياد، وملاعب مشغولة. ولهذا تُحلّ الجداول الكبيرة بالحاسوب وبطرق بحث ذكية، لأن التجربة اليدوية تفشل حين يكبر العدد، ولهذا تُحسب لا تُرتّب باليد."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch27-p06",
+      "kicker": "الفكرة",
+      "kicker_en": "The idea",
+      "title": "دوران يعطي كل الأزواج",
+      "title_en": "A rotation that yields every pair",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الفكرة الجوهرية أن الدوران يعطي كل الأزواج مرة واحدة بالضبط، لأن كل لاعب يقابل كل موضع آخر مرة واحدة في دورة كاملة. وهذه هي بنية الحل التي تُبنى عليها الجداول الحقيقية، ولو أضيفت إليها شروط."
+    },
+    {
+      "template": "takeaway",
+      "id": "algorithms-unplugged-ch27-p07",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "ما يبقى",
+      "title_en": "What stays",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": "list",
+      "note": "بقية الفصل: طريقة الدائرة، والجداول بشروط، وقراءات إضافية.",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "الجدولة تُحلّ بالحساب أولًا: كم مباراة، وكم مساء، ثم كيف نرتّب بلا تصادم. والحساب يحكم سلفًا أي خطة ممكنة، قبل أن تُرسم."
+    },
+    {
+      "template": "closing",
+      "id": "algorithms-unplugged-ch27-p08",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الدورات الأويلرية",
+      "title_en": "Eulerian Circuits",
+      "title_px": 96,
+      "byline": "القسم التالي · الدورات الأويلرية",
+      "url": "/book/algorithms-unplugged/ch28_eulerian_circuits/index/",
+      "note": "Algorithms Unplugged — Berthold Vöcking, Helmut Alt, Martin Dietzfelbinger, Rüdiger Reischuk, Christian Scheideler, Heribert Vollmer, Dorothea Wagner (editors)",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "من المباريات إلى الجسور: الفصل التالي يعود إلى جسور كونيغسبرغ، ويسأل عن الطريق الذي يعبر كل جسر مرة واحدة بالضبط ويعود إلى نقطة البداية."
+    }
+  ]
+}

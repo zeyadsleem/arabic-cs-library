@@ -1,0 +1,184 @@
+{
+  "id": "better-auth/getting-started/basic-usage",
+  "book": "better-auth",
+  "title": "Basic Usage (الاستخدام الأساسي)",
+  "head_left": "Better Auth — مصادقة شاملة لـ TypeScript",
+  "head_right": "Getting started (فصلاً فصلاً · مقدمات)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 8.0
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "مقدمات",
+      "eyebrow_en": "Getting started",
+      "title": "الاستخدام الأساسي",
+      "title_en": "Basic Usage",
+      "title_px": 96,
+      "byline": "Better Auth · Bereket Engida",
+      "lede": "تسجيل ودخول وخروج، ومصادقة من الخادم، ودخول عبر مزوّد اجتماعي.",
+      "stats": [
+        {
+          "value": "3",
+          "label": "مسارات دخول"
+        },
+        {
+          "value": "1",
+          "label": "جلسة"
+        }
+      ],
+      "id": "better-auth-getting-started-basic-usage-p01",
+      "reveal_at": "auto",
+      "item_px": 34,
+      "item_pad": 18,
+      "narration": "هذه الصفحة هي أول استخدام حقيقي: تسجيل بالبريد وكلمة المرور، ثم دخول، ثم قراءة الجلسة من الخادم، ثم دخول عبر مزوّد اجتماعي، وأخيرًا خروج. وهي تعرض المسارات التي ستُبنى عليها كل صفحة تالية.",
+      "duration": 22.76
+    },
+    {
+      "template": "section",
+      "kicker": "التسجيل",
+      "kicker_en": "Sign up",
+      "title": "إنشاء حساب",
+      "title_en": "Creating an account",
+      "title_px": 96,
+      "items": [
+        "بريد وكلمة مرور",
+        "واسم اختياري",
+        "والخادم يتحقق من الشكل"
+      ],
+      "id": "better-auth-getting-started-basic-usage-p02",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "التسجيل يرسل بريدًا وكلمة مرور إلى نقطة نهاية التسجيل، فينشئ الخادم المستخدم ويعيد جلسة. والتحقق من الشكل يقع على الخادم لا على المتصفح وحده، لأن أي تحقق في المتصفح يمكن تجاوزه بإرسال الطلب مباشرة.",
+      "duration": 23.45
+    },
+    {
+      "template": "section",
+      "kicker": "الدخول",
+      "kicker_en": "Sign in",
+      "title": "دخول بجلسة",
+      "title_en": "Signing in",
+      "title_px": 96,
+      "items": [
+        "نفس البريد وكلمة المرور",
+        "والرد يحمل الجلسة",
+        "والملف يُحفظ في المتصفح"
+      ],
+      "id": "better-auth-getting-started-basic-usage-p03",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "الدخول يرسل البريد وكلمة المرور إلى نقطة نهاية الدخول، فإن طابقا أعاد الخادم جلسة وحفظها المتصفح في ملف تعريف ارتباط. ومنذ تلك اللحظة يحمل كل طلب تالٍ هذا الملف، فيعرف الخادم من صاحبه بلا أن يُرسل كلمة المرور في كل مرة.",
+      "duration": 28.28
+    },
+    {
+      "template": "section",
+      "kicker": "الخادم",
+      "kicker_en": "Server side",
+      "title": "قراءة الجلسة",
+      "title_en": "Reading the session",
+      "title_px": 96,
+      "items": [
+        "دالة واحدة على الخادم",
+        "تُمرَّر إليها الترويسات",
+        "وتعيد المستخدم أو لا شيء"
+      ],
+      "id": "better-auth-getting-started-basic-usage-p04",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "في الصفحات التي تُصيَّر على الخادم تُقرأ الجلسة بدالة واحدة تُمرَّر إليها ترويسات الطلب. فإن كانت الجلسة صالحة أعادت المستخدم، وإن لم تكن أعادت لا شيء. وهذا الفرق بين صفحة محمية وأخرى عامة في أبسط صوره.",
+      "duration": 24.83
+    },
+    {
+      "template": "section",
+      "kicker": "الاجتماعي",
+      "kicker_en": "Social",
+      "title": "مزوّد خارجي",
+      "title_en": "An outside provider",
+      "title_px": 96,
+      "items": [
+        "معرّف وسرّ للمزوّد",
+        "وتوجيه ثم عودة",
+        "والحساب يُربط بالمستخدم"
+      ],
+      "id": "better-auth-getting-started-basic-usage-p05",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "الدخول الاجتماعي يُهيَّأ بإضافة معرّف المزوّد وسرّه إلى الخيارات. وعند الاستخدام يُوجَّه المستخدم إلى المزوّد ثم يعود إلى عنوان عودة في تطبيقك، فيتحقق الخادم من الرد ويربط الحساب الخارجي بمستخدم داخلي أو ينشئه.",
+      "duration": 22.76
+    },
+    {
+      "template": "section",
+      "kicker": "الخروج",
+      "kicker_en": "Sign out",
+      "title": "إبطال الجلسة",
+      "title_en": "Ending the session",
+      "title_px": 96,
+      "items": [
+        "طلب خروج صريح",
+        "والجلسة تُحذف من الخادم",
+        "والملف يُمسح"
+      ],
+      "id": "better-auth-getting-started-basic-usage-p06",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "الخروج طلب صريح يحذف الجلسة من الخادم ويمسح ملفها من المتصفح. والمهم أن الحذف يقع على الخادم، فلو مُسح الملف وحده لبقيت الجلسة صالحة لمن يحمل نسخة منه، وهو ما يجعل الخروج الحقيقي عملًا على الخادم لا في المتصفح.",
+      "duration": 26.9
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "الخلاصة",
+      "eyebrow_en": "Takeaway",
+      "title": "المسار كاملًا",
+      "title_en": "The whole path",
+      "title_px": 96,
+      "items": [
+        "تسجيل ثم دخول",
+        "ثم قراءة الجلسة",
+        "وخروج يُبطلها على الخادم"
+      ],
+      "id": "better-auth-getting-started-basic-usage-p07",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 22,
+      "narration": "الخلاصة أن المسار أربع خطوات: تسجيل ودخول وقراءة جلسة وخروج. وكل ما يُضاف بعد ذلك من مزوّدين وإضافات وتحقق بريد يبنى على هذه الأربع، فمن فهمها فهم ما يجري حين يتعطّل شيء في المصادقة.",
+      "duration": 23.45
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المقارنة",
+      "title_en": "Comparison",
+      "title_px": 96,
+      "byline": "الصفحة التالية · المقارنة",
+      "url": "/book/better-auth/getting-started/comparison/",
+      "note": "Better Auth — مصادقة شاملة لـ TypeScript — Bereket Engida (MIT) · الترجمة العربية · github.com/better-auth/better-auth/blob/main/LICENSE",
+      "id": "better-auth-getting-started-basic-usage-closing",
+      "reveal_at": "auto",
+      "item_px": 34,
+      "item_pad": 18,
+      "narration": "قبل أن يُختار هذا الطريق على غيره، تعرض الصفحة التالية مقارنته بالمكتبات والخدمات البديلة.",
+      "duration": 9.66
+    }
+  ],
+  "provenance": {
+    "page": "content/better-auth/getting-started--basic-usage.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1
+}

@@ -195,13 +195,13 @@
       "id": "mcs-12-3-p10",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
-      "title": "المراجع",
-      "title_en": "References",
+      "title": "الرسوم البيانية المستوية",
+      "title_en": "Planar Graphs",
       "title_px": 78,
-      "byline": "القسم ١٢٫١١",
-      "url": "/book/mathematics-for-cs/ch12-simple-graphs/sec-references/",
+      "byline": "الفصل التالي · الرسوم البيانية المستوية",
+      "url": "/book/mathematics-for-cs/ch13-planar-graphs/index/",
       "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
-      "narration": "في الصفحة التالية المراجع.",
+      "narration": "في الفصل التالي ننتقل إلى الرسوم البيانية المستوية.",
       "reveal_at": "auto",
       "duration": 12
     }

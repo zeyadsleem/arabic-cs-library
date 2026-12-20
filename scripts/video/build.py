@@ -509,6 +509,29 @@ def clip_peak(path):
     return float(match.group(1)) if match else None
 
 
+# Characters per second of Arabic speech, as the tree's own clips measure it.
+# A piper synthesis killed by a tool timeout leaves a wav that is valid, decodes
+# cleanly, is well over 1000 bytes, and is truncated: six clips came back at 4 to
+# 11 seconds for text that runs 20 to 26. Every other check passes such a file -
+# it is not empty, not silent, its header is fine - so the ratio of the text to
+# the seconds is the only measure that sees it. The band is deliberately wider
+# than the measured spread (263 staged clips ran 6.4 to 10.8 characters per second,
+# counting spaces as written, median 9.0) but not so wide that it misses the failure:
+# a 20 second line truncated to 11 lands near 18 a second and a 25 ceiling passed it.
+# The ceiling is 14, main's ruling on 20 Dec 2026, and it does not widen without a
+# measurement that says why.
+CPS_MIN, CPS_MAX = 5.0, 14.0
+
+
+def clip_cps(path, text):
+    """(characters, seconds, ratio) for one clip against the words it should speak."""
+    seconds = ffprobe_duration(path)
+    if not seconds or seconds <= 0:
+        return None
+    chars = len((text or "").strip())
+    return chars, seconds, chars / seconds
+
+
 def check_clips(spec, audio_dir):
     """A staged clip whose name does not match a scene id is silent, not an
     error: every scene plans as zero seconds and the section renders wrong with
@@ -516,6 +539,7 @@ def check_clips(spec, audio_dir):
     if not audio_dir:
         return
     scenes = spec["scenes"]
+    by_id = {s["id"]: s for s in scenes}
     ids = {s["id"] for s in scenes}
     staged = {os.path.splitext(f)[0] for f in os.listdir(audio_dir)
               if f.lower().endswith((".wav", ".mp3", ".m4a"))}
@@ -533,6 +557,19 @@ def check_clips(spec, audio_dir):
                 f"{stem}: clip {name} is silent (peak "
                 f"{'-inf' if peak is None else format(peak, '.1f') + ' dB'}): the "
                 f"narration for this scene is missing or empty")
+        scene = by_id.get(stem) or {}
+        text = (scene.get("narration") or "").strip()
+        if text:
+            cps = clip_cps(os.path.join(audio_dir, name), text)
+            if cps:
+                chars, seconds, ratio = cps
+                if not CPS_MIN <= ratio <= CPS_MAX:
+                    problems.append(
+                        f"{stem}: clip {name} is {chars} characters in {seconds:.1f}s "
+                        f"= {ratio:.1f} characters a second, outside the "
+                        f"{CPS_MIN:.0f}-{CPS_MAX:.0f} band for Arabic speech: a clip "
+                        f"this far from its own text is a truncated synthesis or the "
+                        f"wrong scene's clip, and it plays as a short scene")
     if unmatched:
         problems.append("clips that match no scene id: " + ", ".join(unmatched))
     if missing:
@@ -1021,11 +1058,20 @@ def main(argv=None):
     assert_mux_outputs(video_path, poster_path)
     publish_assets(spec, poster_path, video_path)
 
+    # The paragraph span is the speech, not the scene. `durations` is the clip plus the
+    # scene's hold (tail_for on the last scene, LEAD on the first), so spreading the
+    # sentences across it put the closing sentence at the far end of the hold: on
+    # mit-6100l lecture-03--notes the closing clip is 8.87s inside a 14.03s scene and its
+    # cue landed at 156.63 to 157.905 over digital silence - every sample from 155.00 was
+    # zeros. The cue was never late by accident; it was placed against the scene's length
+    # by construction, and no clamp could see it because the clamp moves a cue's end.
     paragraphs, cursor = [], 0.0
-    for scene, dur in zip(scene_list, durations):
+    for i, (scene, dur) in enumerate(zip(scene_list, durations)):
         text = (scene.get("narration") or "").strip()
+        lead = LEAD if i == 0 else 0.0
+        speech = clip_durations.get(scene.get("id")) or dur
         if text:
-            paragraphs.append((cursor, cursor + dur, text))
+            paragraphs.append((cursor + lead, cursor + lead + speech, text))
         cursor += dur
     pauses = caps.detect_silences(audio_path) if audio_path else []
     cue_list = caps.build_cues(paragraphs, pauses)
@@ -1106,6 +1152,19 @@ def main(argv=None):
 
     pending = [g for g in GATE_NAMES if g not in gates]
     failures = {k: v for k, v in gates.items() if v}
+    # A build whose gates failed does not deliver. --allow-fail relaxes the exit code
+    # and nothing else, so until now a failing build dropped its mp4 into the delivered
+    # directory, reported status: fail, and the next build refused to start because the
+    # guard found a delivered file disagreeing with the spec - the guard was right and
+    # the file was in the wrong place. The film is staged beside it under a name the
+    # guard does not look for, because a builder needs the file to see what went wrong:
+    # the wide code line, the clipped card, the wrong head (main, 20 Dec 2026).
+    if failures and os.path.exists(video_path):
+        staged = video_path[:-4] + ".failed.mp4"
+        os.replace(video_path, staged)
+        print(f"gate failure: the film is staged at {os.path.basename(staged)}, "
+              f"not delivered; the report is {os.path.basename(report_path)}", flush=True)
+        video_path = staged
     report = dict(previous)
     report.update({
         "spec": args.spec,

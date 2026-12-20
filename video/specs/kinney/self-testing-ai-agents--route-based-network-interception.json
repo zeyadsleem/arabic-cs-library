@@ -26,6 +26,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--route-based-network-interception-p01",
+      "duration": 42.76,
       "kicker": "المكان",
       "kicker_en": "Where it fits",
       "title": "حين لا تحتاج تسجيلًا كاملًا",
@@ -41,6 +42,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--route-based-network-interception-p02",
+      "duration": 37.24,
       "kicker": "الأساسيات",
       "kicker_en": "The basics",
       "title": "نمط URL ومعالج",
@@ -56,6 +58,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--route-based-network-interception-p03",
+      "duration": 42.07,
       "kicker": "النطاق",
       "kicker_en": "The scope",
       "title": "صفحة أم سياق؟",
@@ -71,6 +74,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--route-based-network-interception-p04",
+      "duration": 50.34,
       "kicker": "القاعدة",
       "kicker_en": "The rule",
       "title": "اختر الأضيق الذي يكفي",
@@ -86,6 +90,7 @@
     {
       "template": "closing",
       "id": "kinney-self-testing-ai-agents--route-based-network-interception-p05",
+      "duration": 10.34,
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "محاكاة واجهات المتصفح البرمجية",

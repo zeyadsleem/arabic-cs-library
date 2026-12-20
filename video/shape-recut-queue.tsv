@@ -1,0 +1,15 @@
+# Films whose shape cannot be fixed by editing a spec: the card really is too long in the
+# cut, or the spec is a closing card and nothing else. Written 20 Dec 2026 from
+# check_spec_stub, which now measures a closing card off its film instead of trusting the
+# spec's declared number. Every row carries the number the film measures, so the re-cut is a
+# queue and not a hunt. Delete a row when its film is re-cut; the gate keeps failing it until
+# then, which is what a real defect does.
+# columns: spec, card, rule, measured_s, declared_s, film_s, action
+video/specs/backend-first-principles/roadmap--index.json	backend-first-principles-roadmap-index-p07	closing-card-too-long	24.56	17.0	24.56	shorten the closing card in the cut; 24.56s holds where a card may hold 15s
+video/specs/kinney/ai-development--plan-implement-verify.json	kinney-ai-development--plan-implement-verify-p05	closing-card-too-long	16.76	25.31	16.76	shorten the closing card in the cut; the plan declared 25.31s and the cut still holds 16.76s
+video/specs/use-the-index-luke/sql-anatomy--index.json	utl-sql-anatomy-p09	closing-card-too-long	24.92	16.95	24.92	shorten the closing card in the cut; the plan declared 16.95s and the cut holds 24.92s
+video/specs/use-the-index-luke/sql-anatomy-the-leaf-nodes.json	-	no-content-scene	-	154.8	154	the spec is one closing card and nothing else: write the lesson's scenes, then re-cut
+video/specs/use-the-index-luke/sql-anatomy-the-tree.json	-	no-content-scene	-	157.95	157	the spec is one closing card and nothing else: write the lesson's scenes, then re-cut
+video/specs/use-the-index-luke/sql-where-clause-the-equals-operator-concatenated-keys.json	-	no-content-scene	-	167.23	167	the spec is one closing card and nothing else: write the lesson's scenes, then re-cut
+video/specs/use-the-index-luke/sql-where-clause-the-equals-operator-slow-indexes-part-ii.json	-	no-content-scene	-	213.0	213	the spec is one closing card and nothing else: write the lesson's scenes, then re-cut
+video/specs/backend-first-principles/routing.json	backend-first-principles-routing-p09	closing-card-too-long	24.63	8.42	24.63	shorten the closing card in the cut; the plan declared 8.42s and the cut holds 24.63s, so the estimate is wrong in the other direction here

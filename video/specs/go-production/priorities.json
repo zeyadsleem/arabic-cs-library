@@ -1,0 +1,169 @@
+{
+ "id": "go-production/priorities",
+ "book": "go-production",
+ "title": "priorities (الأولويات قبل أن تكتب سطرًا)",
+ "head_left": "Production grade Go from scratch (من الصفر إلى الإنتاج)",
+ "head_right": "Episode 5 · priorities (الحلقة الخامسة: الأولويات قبل أن تكتب سطرًا)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 8.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "Production grade Go from scratch",
+   "eyebrow_en": "",
+   "title": "الأولويات قبل أن تكتب سطرًا",
+   "title_en": "priorities",
+   "title_px": 112,
+   "byline": "الحلقة الخامسة · سبع وثلاثون حلقة",
+   "lede": "الحلقة الخامسة: الجولة الرسمية كاملة في فيديو واحد، وشرط أن تكتب الشيفرة بيدك.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "فيديو للجولة كلها"
+    },
+    {
+     "value": "0",
+     "label": "أسطر تُكتب على الشاشة"
+    },
+    {
+     "value": "2",
+     "label": "متطلَّبان فقط"
+    }
+   ],
+   "id": "go-production-priorities-p01",
+   "reveal_at": "auto",
+   "narration": "هذه أول حلقة فيها شيفرة، وتبدأ بترتيب الأولويات لا بالشيفرة. المنهج هو الجولة الرسمية كاملة في فيديو واحد طويل، بلا تقسيم إلى أجزاء، لأن التقسيم يوهم المتعلّم أنّ الطريق أطول مما هو في الحقيقة.",
+   "item_px": 34,
+   "item_pad": 18,
+   "duration": 23.45
+  },
+  {
+   "template": "section",
+   "kicker": "المنهج",
+   "kicker_en": "The method",
+   "title": "الجولة كاملة",
+   "title_en": "The whole tour",
+   "title_px": 104,
+   "items": [
+    "الجولة الرسمية مرجع الدرس",
+    "الفيديو طبقة تعليق لا بديل",
+    "لمن يريد الأساسيات بأسرع طريق"
+   ],
+   "id": "go-production-priorities-p02",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "الجولة الرسمية هي مرجع هذا الدرس: تُقرأ كاملة، والفيديو يشرح ويعلّق ويربط كل مفهوم بما يقابله في مشروع حقيقي. وهو موجَّه لمن يريد أساسيات اللغة بأسرع طريق، ولمن درسها ثم انقطع عنها ويريد مراجعة سريعة قبل المشاريع.",
+   "duration": 25.52
+  },
+  {
+   "template": "section",
+   "kicker": "قرار",
+   "kicker_en": "A decision",
+   "title": "لا شيفرة على الشاشة",
+   "title_en": "No code on screen",
+   "title_px": 88,
+   "items": [
+    "المشاهدة تخدعك فتظن أنك تعرف",
+    "افتح محرّرك وانسخ الأمثلة وعدّلها",
+    "المهارة ذاكرة عضلية لا معرفة"
+   ],
+   "id": "go-production-priorities-p03",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "قرار مهم في هذا الفيديو: لا تُكتب الشيفرة على الشاشة. السبب تجربة يصفها صاحب السلسلة، وهي أنّ المشاهد المرتاح يظنّ أنه يعرف ما يراه فلا يكتبه بنفسه. والطلب واضح: افتح محرّرك، وانسخ الأمثلة، وشغّلها، وعدّل فيها.",
+   "duration": 24.83
+  },
+  {
+   "template": "section",
+   "kicker": "الفرق",
+   "kicker_en": "The difference",
+   "title": "من المفهوم إلى المشروع",
+   "title_en": "Concept to project",
+   "title_px": 88,
+   "items": [
+    "بعد كل مفهوم: مشروع إنتاجي مفتوح",
+    "يُفتح الملف الذي يستخدم المفهوم",
+    "المسافة تقصر من سنوات إلى ثوانٍ"
+   ],
+   "id": "go-production-priorities-p04",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "الجزء الذي يميّز السلسلة أنّها بعد كل مفهوم تنتقل مباشرة إلى مشروع مفتوح المصدر إنتاجي لترى المفهوم في مكانه الحقيقي. تُستنسخ مشاريع معروفة، ويُفتح الملف الذي يستخدم المفهوم، ويُقرأ، فتقصر المسافة بين التعلّم ورؤية الشيفرة في مشروع تجاري.",
+   "duration": 26.21
+  },
+  {
+   "template": "section",
+   "kicker": "كيف تتابع",
+   "kicker_en": "How to follow",
+   "title": "التمرين قبل الفيديو",
+   "title_en": "Exercises before the video",
+   "title_px": 88,
+   "items": [
+    "أنجز تمارين الجولة أولًا",
+    "ثم عُد إلى الفيديو",
+    "التثبيت وإعداد المحرّر مسؤوليتك"
+   ],
+   "id": "go-production-priorities-p05",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "الطلب الأول والأخير أن تفتح الجولة الرسمية وتنجز تمارينها ثم تعود إلى الفيديو، فهو ليس بديلًا عن الجولة ولا عن أي مرجع آخر، بل طبقة تعليق وخبرة فوقها. أما تثبيت Go وإعداد المحرّر فمسؤوليتك، لأنها تختلف بين الأنظمة.",
+   "duration": 26.21
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "Takeaway",
+   "title": "اكتب بيدك",
+   "title_en": "Write it yourself",
+   "title_px": 104,
+   "items": [
+    "الترتيب يوفّر أشهرًا",
+    "الكتابة تبني الذاكرة العضلية",
+    "المشروع الحقيقي هو المقياس"
+   ],
+   "id": "go-production-priorities-p06",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "الخلاصة أنّ البرمجة أقلّ علاقة بالموهبة وأكثر علاقةً بمطابقة الأنماط: أن تعرف الأداة المناسبة في اللحظة المناسبة. وهذه المهارة تُبنى بالكتابة والقراءة معًا، لا بالمشاهدة وحدها، ولو كان الفيديو واضحًا ومريحًا. وهي أشبه بذاكرة عضلية لا تُبنى بالنظر إلى الشاشة.",
+   "duration": 27.59
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "ملف go.mod وملف main.go",
+   "title_en": "go.mod and main.go",
+   "title_px": 88,
+   "byline": "القسم التالي · ملف go.mod وملف main.go",
+   "url": "/book/go-production/go/module-and-main",
+   "note": "Production grade Go from scratch — Sriniously (YouTube playlist) (المصدر لا يذكر ترخيصًا)",
+   "id": "go-production-priorities-p07",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18,
+   "narration": "فإن أردت أن ترى أول ملفين في أي مشروع Go، فالحلقة التالية تفتحهما سطرًا سطرًا.",
+   "duration": 10.34
+  }
+ ],
+ "provenance": {
+  "page": "content/go-production/go--priorities.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

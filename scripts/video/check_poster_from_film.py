@@ -207,7 +207,7 @@ def contrast(raw):
 def specs_by_page():
     """map key -> spec, for the specs that name a provenance page."""
     out = {}
-    for path in glob.glob(os.path.join(REPO, "video/specs/*/*.json")):
+    for path in glob.glob(os.path.join(REPO, "video/specs/**/*.json"), recursive=True):
         try:
             spec = json.load(open(path, encoding="utf-8"))
         except (OSError, ValueError):

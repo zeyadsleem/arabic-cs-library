@@ -1,0 +1,182 @@
+{
+ "id": "effective-go/methods",
+ "book": "effective-go",
+ "title": "Methods (الطرق)",
+ "head_left": "Effective Go (دليل الكتابة الفعّالة)",
+ "head_right": "One lesson per section (درس لكل قسم)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 5.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "الفصل العاشر · الطرق",
+   "eyebrow_en": "Chapter 10 · Methods",
+   "title": "الطرق",
+   "title_en": "Methods",
+   "title_px": 118,
+   "byline": "Effective Go · The Go Authors",
+   "lede": "المستقبِل يحدّد ما يعدّله الطريقة، ونوع مسمّى يكفي لحملها.",
+   "stats": [
+    {
+     "value": "2",
+     "label": "نوعا مستقبِل"
+    },
+    {
+     "value": "1",
+     "label": "قاعدة للاتساق"
+    }
+   ],
+   "id": "effective-go-methods-p01",
+   "reveal_at": "auto",
+   "narration": "قسم الطرق يبدأ من ملاحظة صغيرة: يمكن تعريف طرق لأي نوع مسمّى، ما عدا المؤشرات والواجهات، فالمستقبِل لا يلزم أن يكون بنية. ومن هذه الحرية يأتي السؤال العملي الذي يقرّر كل شيء: هل يكون المستقبِل قيمة أم مؤشرًا؟",
+   "duration": 26.21
+  },
+  {
+   "template": "section",
+   "kicker": "ما يُقبل",
+   "kicker_en": "What can carry a method",
+   "title": "أي نوع مسمّى",
+   "title_en": "Any named type",
+   "title_px": 104,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "لا يشترط أن يكون بنية",
+    "المستقبِل نوع مسمّى في الحزمة",
+    "والمؤشرات والواجهات مستثناة"
+   ],
+   "id": "effective-go-methods-p02",
+   "reveal_at": "auto",
+   "narration": "يمكن تعريف طرق لأي نوع مسمّى في الحزمة نفسها، لا للبنى وحدها، والمؤشرات والواجهات مستثناة من ذلك. فإذا عرّفت نوعًا مسمّى لشريحة بايت، أمكنك أن تُسند إليه طريقة، فتصبح العملية فعلًا على النوع لا دالة حرّة تُنادى باسمها.",
+   "duration": 26.21
+  },
+  {
+   "template": "section",
+   "kicker": "الشرائح",
+   "kicker_en": "Slices",
+   "title": "طريقة على شريحة",
+   "title_en": "A method on a slice",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "نوع مسمّى للشريحة",
+    "الطريقة تُعيد الشريحة المحدَّثة",
+    "والنداء يُقرأ كفعل على القيمة"
+   ],
+   "id": "effective-go-methods-p03",
+   "reveal_at": "auto",
+   "narration": "لتُعرّف طريقة على شريحة، تُعرّف أولًا نوعًا مسمّى يربطها به، ثم تجعل مستقبِل الطريقة قيمة من ذلك النوع. وبهذا الشكل تحتاج الطريقة إلى أن تُعيد الشريحة المحدَّثة، لأن مستقبِل القيمة نسخة، فأي إسناد داخلها لا يظهر عند المنادي.",
+   "duration": 26.21
+  },
+  {
+   "template": "section",
+   "kicker": "المؤشر",
+   "kicker_en": "The pointer",
+   "title": "تكتب فوق المنادي",
+   "title_en": "It writes over the caller",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "مستقبِل مؤشر يعدّل الأصل",
+    "فلا حاجة إلى قيمة مُعادة",
+    "والتعديل يظهر عند المنادي"
+   ],
+   "id": "effective-go-methods-p04",
+   "reveal_at": "auto",
+   "narration": "بإعادة تعريف الطريقة لتأخذ مؤشرًا كمستقبِل، تستطيع أن تكتب فوق شريحة المنادي، فيختفي التردّد في إعادة القيمة من كل نداء. وهذا هو الفرق العملي بين المستقبلين: أحدهما يعمل على نسخة والآخر على الأصل، والقارئ يرى أيّهما من التوقيع وحده.",
+   "duration": 26.9
+  },
+  {
+   "template": "section",
+   "kicker": "الواجهة",
+   "kicker_en": "The interface",
+   "title": "اسم قياسي يفتح الباب",
+   "title_en": "A standard name opens a door",
+   "title_px": 88,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "اسم الطريقة وتوقيعها المتفق عليه",
+    "أي مستهلك يقبلها",
+    "والنوع يشارك في سلوك مكتبة قديمة"
+   ],
+   "id": "effective-go-methods-p05",
+   "reveal_at": "auto",
+   "narration": "حين تأخذ الطريقة الاسم والتوقيع المتفق عليهما، يقبلها كل مستهلك يعرف ذلك العقد، ولو كانت المكتبة قد كُتبت قبل نوعك بسنوات. فتصبح الشريحة المسمّاة قابلة للكتابة في أي موضع يقبل كاتبًا، بلا أن يعرف ذلك الموضع شيئًا عن نوعك.",
+   "duration": 26.9
+  },
+  {
+   "template": "section",
+   "kicker": "الاتساق",
+   "kicker_en": "Consistency",
+   "title": "المستقبِل نفسه لكل الطرق",
+   "title_en": "One receiver for all methods",
+   "title_px": 88,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "لا تخلط قيمة ومؤشرًا",
+    "القارئ يعرف ما يعدّل",
+    "والقاعدة تمنع الالتباس"
+   ],
+   "id": "effective-go-methods-p06",
+   "reveal_at": "auto",
+   "narration": "القاعدة العملية في المشاريع أن تكون كل طرائق النوع الواحد على النوع نفسه من المستقبِل، حتى لا يختلط على القارئ ما يعدّل وما لا يعدّل. وخلط الاثنين ممكن نحويًا، لكنه يجعل من الصعب معرفة أثر نداء واحد دون الرجوع إلى تعريف الطريقة.",
+   "duration": 28.97
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "Takeaway",
+   "title": "القيمة أم المؤشر",
+   "title_en": "Value or pointer",
+   "title_px": 96,
+   "items": [
+    "القيمة للقراءة الصغيرة",
+    "المؤشر للتعديل أو البنية الكبيرة",
+    "والاتساق أولى من الجدال"
+   ],
+   "id": "effective-go-methods-p07",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "الخلاصة أنّ الاختيار بين القيمة والمؤشر يُقرأ من نيّة الطريقة: إن كانت تعدّل الحالة فمستقبِل مؤشر، وإن كانت تقرأ بيانات صغيرة فالقيمة مقبولة. والبنى الكبيرة تُمرَّر بالمؤشر لتجنّب نسخها، والاتساق داخل النوع الواحد أهمّ من الانتصار لحالة فردية.",
+   "duration": 26.21
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "من الطرق إلى الواجهات",
+   "title_en": "From methods to interfaces",
+   "title_px": 88,
+   "byline": "Effective Go · The Go Authors",
+   "url": "https://go.dev/doc/effective_go",
+   "note": "Go الفعّالة — The Go Authors (CC BY 4.0) · الترجمة العربية · creativecommons.org/licenses/by/4.0",
+   "id": "effective-go-methods-p08",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18,
+   "narration": "فإن أردت أن ترى كيف تُجمع الطرق في عقد واحد، فالقسم التالي عن الواجهات وأنواع أخرى.",
+   "duration": 11.03
+  }
+ ],
+ "provenance": {
+  "page": "content/effective-go/methods--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

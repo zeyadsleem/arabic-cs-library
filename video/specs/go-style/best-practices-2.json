@@ -1,0 +1,180 @@
+{
+  "id": "go-style/best-practices-2",
+  "book": "go-style",
+  "title": "Go Style Best Practices (2 of 2) [أفضل ممارسات أسلوب Go (2 من 2)]",
+  "head_left": "Go Style Guide (دليل الأسلوب)",
+  "head_right": "Best practices · part two (أفضل الممارسات · الجزء الثاني)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 5.2
+  },
+  "provenance": {
+    "page": "content/go-style/best-practices-2--index.md",
+    "narration_source": "Achird reading of the narration text in this spec"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "go-style-bp2-p01",
+      "eyebrow": "الدرس السادس",
+      "eyebrow_en": "The sixth lesson",
+      "title": "ممارسات الدوال والاختبار",
+      "title_en": "Functions, tests and state",
+      "title_px": 88,
+      "byline": "Google · دليل الأسلوب الرسمي",
+      "lede": "كيف تُكتب الدالة والاختبار، وكيف يُتجنّب ما يفسد المشروع.",
+      "stats": [
+        {
+          "value": "6",
+          "label": "أقسام"
+        },
+        {
+          "value": "2 من 2",
+          "label": "الجزء"
+        }
+      ],
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "الجزء الثاني من الممارسات ينتقل إلى ما يظهر في المشاريع الكبيرة: قوائم وسائط طويلة، وواجهات سطر أوامر معقّدة، واختبارات، ودمج سلاسل، وحالة عامة، وواجهات. وكلها مواضع يكثر فيها ما يُنصح بتجنّبه."
+    },
+    {
+      "template": "section",
+      "id": "go-style-bp2-p02",
+      "kicker": "الممارسات · الوسائط",
+      "kicker_en": "Best practices · Arguments",
+      "title": "وسائط قليلة ومعنى واضح",
+      "title_en": "Few arguments, clear meaning",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "اجمع المتشابه",
+        "وسمِّ المعنى",
+        "وتجنّب القيم الغامضة"
+      ],
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "حين تكثر وسائط الدالة يصير استدعاؤها لغزًا: أي قيمة تعني ماذا. والعلاج أن تُجمع المتشابهات في بنية ذات حقول مسمّاة، وأن يُكتب المعنى بدل قيمة مجرّدة، فيقرأ من ينادي الدالة ما يفعل بلا أن يعود إلى تعريفها."
+    },
+    {
+      "template": "section",
+      "id": "go-style-bp2-p03",
+      "kicker": "الممارسات · سطر الأوامر",
+      "kicker_en": "Best practices · CLIs",
+      "title": "واجهة تُفهم وحدها",
+      "title_en": "An interface that explains itself",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "أفعال وأعلام",
+        "ونصّ مساعدة",
+        "وخروج بمعنى"
+      ],
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "في واجهات سطر الأوامر المعقّدة يُنصح بأن تُبنى على أفعال وأعلام واضحة، ونصّ مساعدة يشرح كل علم، ورمز خروج يحمل معنى. وواجهة سطر الأوامر عقد بينك وبين من يستعملها في نصوصه الآلية، فتكرارها بصمت يكسر تلك النصوص."
+    },
+    {
+      "template": "section",
+      "id": "go-style-bp2-p04",
+      "kicker": "الممارسات · الاختبار",
+      "kicker_en": "Best practices · Tests",
+      "title": "اختبار يقول ما يكسر",
+      "title_en": "A test that names the break",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "اسم يوصف الحالة",
+        "ورسالة تُشخّص",
+        "ولا اعتماد على الترتيب"
+      ],
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "الاختبار يُسمّى بحالته لا برقمه، ويطبع عند الفشل ما توقّعه وما وجده. ولا يعتمد على ترتيب تشغيل الاختبارات ولا على حالة مشتركة بينها، لأن الاعتماد على الترتيب يجعل الفشل يظهر في اختبار سليم بسبب اختبار آخر."
+    },
+    {
+      "template": "section",
+      "id": "go-style-bp2-p05",
+      "kicker": "الممارسات · الحالة",
+      "kicker_en": "Best practices · Global state",
+      "title": "قلّل الحالة العامة",
+      "title_en": "Minimize global state",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "مرّر ما تحتاجه",
+        "ولا تُخفِ اعتمادًا",
+        "وسهّل الاختبار"
+      ],
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "الحالة العامة تجعل الدالة تعتمد على ما لا تراه في توقيعها، فيصعب اختبارها وتصعب معرفة من يغيّرها. والعلاج أن تُمرَّر التبعيات صريحة، فيصير كل اعتماد مكتوبًا في التوقيع، ويستطيع الاختبار أن يستبدلها بسهولة."
+    },
+    {
+      "template": "section",
+      "id": "go-style-bp2-p06",
+      "kicker": "الممارسات · الواجهات",
+      "kicker_en": "Best practices · Interfaces",
+      "title": "عرّفها حيث تُستعمل",
+      "title_en": "Define them where they are used",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "المستهلك يعرّف",
+        "وصغيرة",
+        "ولا تُسبق الحاجة"
+      ],
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "في Go تُعرَّف الواجهة عند من يستعملها لا عند من ينفّذها، وتكون صغيرة بعدد ما يحتاجه المستهلك. ومن عرّف واجهة كبيرة مقدمًا وجد نفسه ملزمًا بما لا يحتاجه، وصار كل تغيير في التنفيذ كسرًا في الواجهة."
+    },
+    {
+      "template": "takeaway",
+      "id": "go-style-bp2-p07",
+      "eyebrow": "الدرس السادس",
+      "eyebrow_en": "The sixth lesson",
+      "title": "ما بقي معك",
+      "title_en": "What stays with you",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "وسائط مسمّاة",
+        "واختبار يشرح فشله",
+        "وحالة صريحة"
+      ],
+      "reveal_at": "auto",
+      "duration": 21,
+      "narration": "ما يبقى أن هذه الممارسات تُخفّف ما يفسد المشاريع الكبيرة: استدعاء غامض، واختبار صامت، وحالة خفية. ومن جعل الاعتماد مكتوبًا في التوقيع، صار مشروعه أسهل في القراءة والاختبار والتعديل."
+    },
+    {
+      "template": "closing",
+      "id": "go-style-bp2-p99",
+      "eyebrow": "الدرس السادس",
+      "eyebrow_en": "The sixth lesson",
+      "title": "دليل أسلوب Go",
+      "title_en": "Go Style Guide",
+      "title_px": 104,
+      "byline": "دليل أسلوب Go من Google",
+      "url": "/book/go-style/",
+      "note": "دليل أسلوب Go من Google — Google (CC BY 3.0) · الترجمة العربية · creativecommons.org/licenses/by/3.0",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "بهذا تنتهي صفحات الدليل المترجمة. ومن أراد أن يبدأ من جديد فصفحة النظرة العامة تعرض المستندات الثلاثة وترتيب قراءتها، ومن قرأها كلها صار يعرف لماذا لكل قرار سببه."
+    }
+  ]
+}

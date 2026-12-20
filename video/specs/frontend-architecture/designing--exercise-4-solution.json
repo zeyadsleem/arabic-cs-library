@@ -1,0 +1,99 @@
+{
+ "id": "frontend-architecture/designing--exercise-4-solution",
+ "book": "frontend-architecture",
+ "title": "Exercise 4: Solution (التمرين 4: الحل)",
+ "head_left": "Frontend Architecture (معمارية الواجهات الأمامية)",
+ "head_right": "Designing · Lesson 25 (التصميم · الدرس الخامس والعشرون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/frontend-architecture/designing--exercise-4-solution.md",
+  "narration_source": "Written from that page's own Arabic transcript; every card line is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "fea-designing--exercise-4-solution-p01",
+   "kicker": "البداية",
+   "kicker_en": "The start",
+   "title": "من العميل إلى القناة",
+   "title_en": "To the channel",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "العميل يرسل طلبًا",
+    "والتطبيق يمرّره للواجهة",
+    "والواجهة تعيد معرّف القناة"
+   ],
+   "narration": "نبدأ التسلسل بأن يرسل العميل طلبًا عبر تطبيق الويب، ثم نرسل طلبنا إلى واجهة البرمجة الأساسية التي تعيد إلينا معرّف القناة. ونستخدم معرّف القناة من تطبيق الويب للتسجيل، أي نسجّل عملاء الموقع باستخدام تلك القناة. فالحل يبدأ من نفس نقطة المشكلة.",
+   "reveal_at": "auto",
+   "duration": 12.0
+  },
+  {
+   "template": "section",
+   "id": "fea-designing--exercise-4-solution-p02",
+   "kicker": "الحلقة",
+   "kicker_en": "The loop",
+   "title": "حلقة لحظية",
+   "title_en": "Real-time loop",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "ما دمنا متصلين",
+    "يُصدر الخادم أحداثًا",
+    "ويستقبل العميل التحديثات"
+   ],
+   "narration": "ثم تبدأ حلقة سمّاها المؤلف «لحظي»، وجوهرها أنه ما دمنا متصلين بخادم الوقت الحقيقي فسيُصدر خادم WebSocket أحداثًا لحظية، وسيستقبل العميل هذه التحديثات. فالحلقة تعبّر عن حالة الاتصال لا عن تكرار مجرّد. وهذا مفهوم جديد يستحق أن يُرى في مخطط.",
+   "reveal_at": "auto",
+   "duration": 12.0
+  },
+  {
+   "template": "section",
+   "id": "fea-designing--exercise-4-solution-p03",
+   "kicker": "البديل",
+   "kicker_en": "The fallback",
+   "title": "إذا فشل الاتصال",
+   "title_en": "Fallback",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "نخرج من الحلقة",
+    "ونبدأ استقصاءً طويلًا",
+    "فيتحقق التطبيق دوريًّا"
+   ],
+   "narration": "ثم مفهوم آخر: إذا فشل الاتصال لسبب ما، نخرج من حلقة الوقت الحقيقي ونبدأ عملية استقصاء طويل، حيث يتحقق تطبيق الويب دوريًّا من حالة الطلب لدى واجهة البرمجة الأساسية ويرسل التحديثات إلى العملاء. فالمخطط يحمل المسار الأساسي والبديل معًا. وهذا ما يجعله وثيقة تصميم لا رسمًا.",
+   "reveal_at": "auto",
+   "duration": 12.0
+  },
+  {
+   "template": "closing",
+   "id": "fea-designing--exercise-4-solution-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "وثيقة التصميم",
+   "title_en": "The Design Document",
+   "title_px": 88,
+   "byline": "الدرس التالي · وثيقة التصميم",
+   "url": "/book/frontend-architecture/designing/the-design-document",
+   "note": "أساسيات معمارية الواجهات الأمامية — ماكسي فيريرا، المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+   "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن وثيقة التصميم.",
+   "reveal_at": "auto",
+   "duration": 7
+  }
+ ]
+}

@@ -25,6 +25,7 @@
     {
       "template": "title",
       "id": "use-the-index-luke-sql-join-p01",
+      "duration": 18.62,
       "eyebrow": "الفصل الرابع",
       "eyebrow_en": "The join chapter",
       "title": "عملية الربط",
@@ -48,6 +49,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-join-p02",
+      "duration": 15.86,
       "kicker": "لماذا يبطؤ",
       "kicker_en": "Why joins are slow",
       "title": "شذرات متفرقة",
@@ -66,6 +68,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-join-p03",
+      "duration": 14.48,
       "kicker": "الخوارزميات",
       "kicker_en": "The algorithms",
       "title": "ثلاث خوارزميات",
@@ -84,6 +87,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-join-p04",
+      "duration": 16.55,
       "kicker": "قاعدة مشتركة",
       "kicker_en": "A shared rule",
       "title": "جدولان في المرة",
@@ -102,6 +106,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-join-p05",
+      "duration": 15.86,
       "kicker": "التدفّق",
       "kicker_en": "Pipelining",
       "title": "لا تُخزَّن النتيجة",
@@ -120,6 +125,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-join-p06",
+      "duration": 12.41,
       "kicker": "الترتيب",
       "kicker_en": "The join order",
       "title": "لا يغيّر النتيجة",
@@ -138,6 +144,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-join-p07",
+      "duration": 16.55,
       "kicker": "نمو مضروب",
       "kicker_en": "Factorial growth",
       "title": "الخطط تتكاثر",
@@ -156,6 +163,7 @@
     {
       "template": "takeaway",
       "id": "use-the-index-luke-sql-join-p08",
+      "duration": 16.55,
       "eyebrow": "الدرس الباقي",
       "eyebrow_en": "The lesson that stays",
       "title": "الفهرس يتبع الخوارزمية",

@@ -1,0 +1,134 @@
+{
+  "id": "cryptopals/set-2",
+  "book": "cryptopals",
+  "title": "Crypto Challenge Set 2 (المجموعة 2)",
+  "head_left": "The Cryptopals Crypto Challenges (تحديات كريبتوبالز)",
+  "head_right": "Set by set · Set 2 (مجموعة بعد مجموعة · المجموعة الثانية)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 7.0
+  },
+  "provenance": {
+    "page": "content/cryptopals/set-2--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "cryptopals-set-2-p01",
+      "eyebrow": "تحديات كريبتوبالز",
+      "eyebrow_en": "The Cryptopals Crypto Challenges",
+      "title": "المجموعة الثانية",
+      "title_en": "Crypto Challenge Set 2",
+      "title_px": 108,
+      "byline": "المجموعة الثانية · ثمانية تحديات",
+      "lede": "من الحشو إلى أوضاع التشغيل: أول دخول إلى تشفير شيفرات الكتل.",
+      "stats": "list",
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "هذه أول مجموعة من عدة مجموعات عن تشفير شيفرات الكتل، وهو التشفير الأساسي اليومي الذي تراه منفَّذًا في معظم البرمجيات الشبكية. ومن يكمل المجموعة الأولى يميل إلى إكمال هذه بسرعة، لأنها سهلة نسبيًا."
+    },
+    {
+      "template": "section",
+      "id": "cryptopals-set-2-p02",
+      "kicker": "المجموعة الثانية · التمهيد",
+      "kicker_en": "Set 2 · Introduction",
+      "title": "ماذا تبني هنا",
+      "title_en": "What you build",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "حشو PKCS#7",
+        "وضع CBC وكتلته",
+        "كشف ECB من عيّنة",
+        "وتحويل البايتات"
+      ],
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "تبدأ المجموعة بالحشو: شيفرة الكتل تحوّل كتلة ثابتة الحجم، والرسائل ليست بمضاعف للكتلة، فأشهر مخطط حشو هو PKCS#7 الذي يلحق عدد بايتات الحشو بنهاية الكتلة. ثم يأتي وضع CBC الذي يربط كل كتلة بالسابقة."
+    },
+    {
+      "template": "section",
+      "id": "cryptopals-set-2-p03",
+      "kicker": "المجموعة الثانية · القيمة",
+      "kicker_en": "Set 2 · The value",
+      "title": "ثلاثة تحديات تكسر الواقع",
+      "title_en": "Three that break the real thing",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "فك تشفير AES الافتراضي",
+        "إعادة كتابة رسائل CBC",
+        "وتحويل بتّ واحد"
+      ],
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "ثلاثة من تحديات هذه المجموعة قيّمة للغاية في كسر التشفير الواقعي: أحدها يتيح فك تشفير رسائل مشفَّرة بالوضع الافتراضي لـ AES، والآخران يتيحان إعادة كتابة رسائل مشفَّرة بأشهر أوضاع AES، بتغيير بتّات في النص المشفَّر لا في المفتاح."
+    },
+    {
+      "template": "section",
+      "id": "cryptopals-set-2-p04",
+      "kicker": "المجموعة الثانية · الطريقة",
+      "kicker_en": "Set 2 · The method",
+      "title": "اكتب الشيفرة",
+      "title_en": "Write the code",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "بايتات خام لا سلاسل",
+        "اختبر على عيّنة",
+        "ولا تقرأ حلًّا"
+      ],
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "الطريقة التي يشدّد عليها الكتاب أن تعمل على البايتات الخام لا على السلاسل المرمّزة، وأن تكتب الشيفرة بنفسك بدل أن تقرأ حلًّا جاهزًا. ومن قرأ الحل فقد التمرين، ومن كتبه حصل على مهارة تبقى معه في المجموعات التالية."
+    },
+    {
+      "template": "takeaway",
+      "id": "cryptopals-set-2-p05",
+      "eyebrow": "خلاصة المجموعة",
+      "eyebrow_en": "In summary",
+      "title": "ما بقي معك",
+      "title_en": "What stays with you",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "الحشو شرط لكل رسالة",
+        "CBC يربط الكتل",
+        "والبتّ المقلوب يكشف كثيرًا"
+      ],
+      "reveal_at": "auto",
+      "duration": 21,
+      "narration": "ما يبقى من المجموعة الثانية أن شيفرة الكتل لا تعمل على رسائل حرة بل على كتل، وأن ربط الكتل بأنماطه هو ما يفتح أبواب الهجوم. ومن فهم الحشو والربط، فهم نصف ما يأتي بعدها."
+    },
+    {
+      "template": "closing",
+      "id": "cryptopals-set-2-closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المجموعة 3",
+      "title_en": "Crypto Challenge Set 3",
+      "title_px": 104,
+      "byline": "المجموعة 3",
+      "url": "/book/cryptopals/set-3/index/",
+      "note": "The Cryptopals Crypto Challenges — Cryptopals (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا نغلق هذه المجموعة. وفي الصفحة التالية تنتقل التحديات من أوضاع التشغيل إلى هجوم على الحشو نفسه، وهو أشهر هجوم على شيفرات الكتل الحديثة.",
+      "reveal_at": "auto",
+      "duration": 16
+    }
+  ]
+}

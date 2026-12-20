@@ -1,0 +1,133 @@
+{
+  "id": "algorithms-unplugged/part3",
+  "book": "algorithms-unplugged",
+  "title": "Part III: Planning, Coordination and Simulation (الجزء الثالث: التخطيط والتنسيق والمحاكاة)",
+  "head_left": "Algorithms Unplugged (الخوارزميات بدون حاسوب)",
+  "head_right": "Part three (الجزء الثالث)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 9.0
+  },
+  "provenance": {
+    "page": "content/algorithms-unplugged/part3--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "algorithms-unplugged-part3-p01",
+      "eyebrow": "الجزء الثالث · التخطيط والتنسيق والمحاكاة",
+      "eyebrow_en": "Part three · Planning, coordination and simulation",
+      "title": "التخطيط والتنسيق",
+      "title_en": "Planning, Coordination and Simulation",
+      "title_px": 116,
+      "byline": "Helmut Alt · Rüdiger Reischuk",
+      "lede": "استراتيجية اللعبة، وخطة البث، وعدّ الأصوات: التخطيط بالخوارزميات.",
+      "stats": "list",
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "التفكير الاستراتيجي قدرة بشرية، لكن الحاسوب هزّ أساتذة الشطرنج، وبعض الألعاب تُكسب باستراتيجيات بسيطة إذا عرف اللاعب القاعدة. الجزء الثالث يعرض التخطيط والتنسيق: ألعاب، وبثّ، وانتخابات، وجدولة، ومحاكاة، وكل فصل يعرض مسألة تخطيط بحلّها."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-part3-p02",
+      "kicker": "الألعاب",
+      "kicker_en": "Games",
+      "title": "النيم واستراتيجيتها",
+      "title_en": "Nim and its strategy",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "في لعبة النيم تُكسب اللعبة باستراتيجية بسيطة، شرط أن تعرف المعلومة الصحيحة عن المواضع. ومن هنا يبدأ الجزء: كيف تتحوّل لعبة إلى حساب، وكيف تصير الاستراتيجية قاعدة لا حدسًا، فتصير الحركة الصحيحة معروفة سلفًا."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-part3-p03",
+      "kicker": "العشوائية",
+      "kicker_en": "Randomness",
+      "title": "كيف يقلب الحاسوب قطعة نقد؟",
+      "title_en": "How does a computer toss a coin",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "في كثير من الألعاب لا نريد أن يتوقّع الخصم حركتنا، والحل قرارات عشوائية. لكن كيف يقلب الحاسوب قطعة نقد وهو لا يعرف إلا الدقة؟ الفصل المخصص للأعداد العشوائية يجيب، ويبيّن كيف تُسرّع العشوائية خوارزميات كثيرة."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-part3-p04",
+      "kicker": "التنسيق",
+      "kicker_en": "Coordination",
+      "title": "البث والأغلبية والدوريات",
+      "title_en": "Broadcasting, majority, tournaments",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "المقاربة نفسها تنفع خارج الألعاب: خطة لنشر رسالة إلى شبكة بسرعة، وطريقة ذكية لتحديد الفائز في انتخابات، وجدولة دوري رياضي بحيث يلعب كل فريق في موعده وبأقل جولات، وكلها مسائل تنسيق بين أطراف كثيرة."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-part3-p05",
+      "kicker": "المحاكاة",
+      "kicker_en": "Simulation",
+      "title": "دوائر ومسائل فيزيائية",
+      "title_en": "Circuits and physics",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "يُختم الجزء بأمثلة محاكاة: دوائر أويلرية تُرسم بسرعة، ودوائر تُحسب بسرعة عالية، وطريقة Gauß-Seidel التكرارية التي تحلّ مسائل فيزيائية بتكرار يقترب من الحل، والبرمجة الديناميكية للمسافات، وفيها يقترب الحل خطوة بعد خطوة."
+    },
+    {
+      "template": "takeaway",
+      "id": "algorithms-unplugged-part3-p06",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "ما يبقى",
+      "title_en": "What stays",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": "list",
+      "note": "بقية الجزء: عشرة فصول من لعبة النيم إلى البرمجة الديناميكية.",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "الخيط الجامع أن التخطيط مسألة حسابية: متى تتحرك، وإلى من ترسل، وكيف تعدّ الأصوات، وكم تكرارًا يكفي حتى يقترب الحل. وهذه أسئلة تُحلّ بالخوارزميات لا بالحدس."
+    },
+    {
+      "template": "closing",
+      "id": "algorithms-unplugged-part3-p07",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "البث — كيف أنشر المعلومة بسرعة؟",
+      "title_en": "Broadcasting – How Can I Quickly Disseminate Information?",
+      "title_px": 96,
+      "byline": "القسم التالي · البث — كيف أنشر المعلومة بسرعة؟",
+      "url": "/book/algorithms-unplugged/ch22_broadcasting/index/",
+      "note": "Algorithms Unplugged — Berthold Vöcking, Helmut Alt, Martin Dietzfelbinger, Rüdiger Reischuk, Christian Scheideler, Heribert Vollmer, Dorothea Wagner (editors)",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "نبدأ بالبث: رسالة واحدة يجب أن تصل إلى شبكة كاملة بأقل عدد من المكالمات، وبأقل وقت، والطريقة تختلف كثيرًا بحسب من يعرف من."
+    }
+  ]
+}

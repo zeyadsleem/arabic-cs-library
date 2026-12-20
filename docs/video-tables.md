@@ -25,8 +25,8 @@ that gate's own `--update-baseline` (or `--write-derived`). It is a measurement 
 person's hand on the commit that changes it: correct to update in the same commit as the
 fix, and the gate's own message says so.
 `scripts/video/video-reports-baseline.json` (check-video-reports.mjs
-`--update-baseline`), `video/closing-names-baseline.json` (check_closing_names.py
-`--update-baseline`), `video/byline-baseline.tsv`, `video/label-baseline.tsv`,
+`--update-baseline`), `video/closing-names-accepted.tsv` (check_closing_names.py
+`--update-accepted`, a row per card), `video/byline-baseline.tsv`, `video/label-baseline.tsv`,
 `video/closing-forward-baseline.tsv`, `video/spec-pages-baseline.tsv`,
 `video/bidi-isolate-baseline.tsv`, `video/closing-coverage.json`,
 `video/duration-coverage-baseline.json`.
@@ -89,3 +89,11 @@ Prune flags, and the step a batch landing runs:
 
 Both drop exactly the rows the run named stale, and both print the count they dropped, so
 a run that prunes nothing says so rather than passing quietly.
+
+**A failed content build leaves the generated tree looking modified.** `pnpm content` writes
+as it goes, so a build that stops on a content rule leaves 300-plus files in
+`src/lib/generated` rewritten or deleted, and a commit made in that state commits a half-built
+tree. After a failed build, restore before doing anything else:
+`git checkout -- src/lib/generated content && git clean -fd src/lib/generated content`.
+Read the build's own error first - it names the page and the rule - because the restore throws
+the evidence away with the damage.

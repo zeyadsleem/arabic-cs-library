@@ -25,6 +25,7 @@
     {
       "template": "title",
       "id": "use-the-index-luke-sql-testing-scalability-response-time-throughput-p01",
+      "duration": 15.17,
       "eyebrow": "بُعدان لا بُعد واحد",
       "eyebrow_en": "Two dimensions",
       "title": "الزمن والإنتاجية",
@@ -48,6 +49,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-testing-scalability-response-time-throughput-p02",
+      "duration": 15.17,
       "kicker": "البُعدان",
       "kicker_en": "The two dimensions",
       "title": "زمن وإنتاجية",
@@ -66,6 +68,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-testing-scalability-response-time-throughput-p03",
+      "duration": 20.69,
       "kicker": "سباق انتهى",
       "kicker_en": "A race that ended",
       "title": "النواة الواحدة بلغت حدّها",
@@ -84,6 +87,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-testing-scalability-response-time-throughput-p04",
+      "duration": 17.93,
       "kicker": "التوسّع الأفقي",
       "kicker_en": "Horizontal scaling",
       "title": "خوادم أكثر لا استعلام أسرع",
@@ -102,6 +106,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-testing-scalability-response-time-throughput-p05",
+      "duration": 17.24,
       "kicker": "أقصر طريق",
       "kicker_en": "The shortest path",
       "title": "الفهرس وحده",
@@ -120,6 +125,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-testing-scalability-response-time-throughput-p06",
+      "duration": 15.17,
       "kicker": "تهاون",
       "kicker_en": "Careless indexing",
       "title": "فجوة لا يعوّضها عتاد",
@@ -138,6 +144,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-testing-scalability-response-time-throughput-p07",
+      "duration": 17.24,
       "kicker": "وعد التوسّع",
       "kicker_en": "The scaling promise",
       "title": "للكتابة غالبًا",
@@ -156,6 +163,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-testing-scalability-response-time-throughput-p08",
+      "duration": 15.17,
       "kicker": "ثمن الاتساق",
       "kicker_en": "The cost of consistency",
       "title": "تنسيق بين العُقد",
@@ -174,6 +182,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-testing-scalability-response-time-throughput-p09",
+      "duration": 17.24,
       "kicker": "تعقيد",
       "kicker_en": "Complexity adds up",
       "title": "البنية تتراكم زمنًا",
@@ -192,6 +201,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-testing-scalability-response-time-throughput-p10",
+      "duration": 17.93,
       "kicker": "القرص",
       "kicker_en": "The disk",
       "title": "ألف بحث في جملة",
@@ -210,6 +220,7 @@
     {
       "template": "takeaway",
       "id": "use-the-index-luke-sql-testing-scalability-response-time-throughput-p11",
+      "duration": 12.41,
       "eyebrow": "الدرس الباقي",
       "eyebrow_en": "The lesson that stays",
       "title": "الفهرس يشتري الزمن",

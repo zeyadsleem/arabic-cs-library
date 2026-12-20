@@ -88,7 +88,7 @@
    "title_px": 88,
    "byline": "القسم التالي · flushSync في react-dom",
    "url": "/book/kinney/react-performance/flushsync-in-react-dom/",
-   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "note": "React Performance — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "للتحكّم في التصيير المتزامن، انتقل إلى flushSync في react-dom.",
    "reveal_at": "auto",
    "duration": 8.793

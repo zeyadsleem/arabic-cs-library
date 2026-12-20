@@ -26,6 +26,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--fixtures-worker-scoped-test-scoped-p01",
+      "duration": 34.48,
       "kicker": "التعريف",
       "kicker_en": "The definition",
       "title": "كل اختبار يستخدمها أصلًا",
@@ -41,6 +42,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--fixtures-worker-scoped-test-scoped-p02",
+      "duration": 40.69,
       "kicker": "التفكيك",
       "kicker_en": "Teardown",
       "title": "ما بعد الاستخدام هو الفكرة",
@@ -56,6 +58,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--fixtures-worker-scoped-test-scoped-p03",
+      "duration": 41.38,
       "kicker": "التركيب",
       "kicker_en": "Composition",
       "title": "تجهيزة تعتمد على أخرى",
@@ -71,6 +74,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--fixtures-worker-scoped-test-scoped-p04",
+      "duration": 42.07,
       "kicker": "التجاوز",
       "kicker_en": "Overriding",
       "title": "تجهيزة تغلّف المدمجة",
@@ -86,6 +90,7 @@
     {
       "template": "closing",
       "id": "kinney-self-testing-ai-agents--fixtures-worker-scoped-test-scoped-p05",
+      "duration": 8.97,
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "أين تساعد التجهيزات فعلًا",

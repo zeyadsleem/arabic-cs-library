@@ -1,0 +1,169 @@
+{
+ "id": "go-production/generics",
+ "book": "go-production",
+ "title": "Generics (الأجناس)",
+ "head_left": "Production grade Go from scratch (من الصفر إلى الإنتاج)",
+ "head_right": "Episode 16 · Generics (الحلقة السادسة عشرة: الأجناس)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 8.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "Production grade Go from scratch",
+   "eyebrow_en": "",
+   "title": "الأجناس",
+   "title_en": "Generics",
+   "title_px": 112,
+   "byline": "الحلقة السادسة عشرة · سبع وثلاثون حلقة",
+   "lede": "الحلقة السادسة عشرة: دالتان بجسم واحد، ومعامل نوع بقيد، ومتى لا تستخدم الأجناس.",
+   "stats": [
+    {
+     "value": "2",
+     "label": "حلّان سيّئان قبلها"
+    },
+    {
+     "value": "1",
+     "label": "قيد يمنح العمليات"
+    },
+    {
+     "value": "1.18",
+     "label": "الإصدار الذي أضافها"
+    }
+   ],
+   "id": "go-production-generics-p01",
+   "reveal_at": "auto",
+   "narration": "الحلقة السادسة عشرة تبدأ من مشكلة عملية: دالتان بجسم واحد حرفًا بحرف، تبحث إحداهما عن عدد في قطاع أعداد والأخرى عن نص في قطاع نصوص، والفرق الوحيد بينهما هو النوع. الأجناس جاءت لتحلّ هذا التكرار دون أن تفقد أمان الأنواع.",
+   "item_px": 34,
+   "item_pad": 18,
+   "duration": 27.59
+  },
+  {
+   "template": "section",
+   "kicker": "المشكلة",
+   "kicker_en": "The problem",
+   "title": "جسم واحد ونوعان",
+   "title_en": "One body, two types",
+   "title_px": 96,
+   "items": [
+    "دالتان بجسم واحد ونوعين",
+    "التكرار يضاعف الشيفرة مع كل نوع",
+    "القيمة العامة تفقد أمان الأنواع"
+   ],
+   "id": "go-production-generics-p02",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "قبل الأجناس كان الحلّان المتاحان سيئين: تكرار الشيفرة لكل نوع، أو استخدام النوع العام والتحويل في كل عنصر. الأول يضاعف الشيفرة مع كل نوع جديد، والثاني يفقد أمان الأنواع الذي هو سبب اختيار Go أصلًا، فيصبح الحلّ أسوأ من المشكلة التي جاء لحلّها.",
+   "duration": 29.66
+  },
+  {
+   "template": "section",
+   "kicker": "معامل النوع",
+   "kicker_en": "Type parameters",
+   "title": "نوع بين قوسين",
+   "title_en": "A type in brackets",
+   "title_px": 96,
+   "items": [
+    "اسم نوع مع قيد يحدّ ما يُسمح به",
+    "بعد التصريح يصبح النوع قابلًا للاستخدام",
+    "الدالة الواحدة تخدم كل نوع مطابق"
+   ],
+   "id": "go-production-generics-p03",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "التصريح بمعامل نوع يكتب اسمًا لقيد، والقيد يقول ما يُسمح للنوع به. بعد هذا التصريح يصبح المعامل نوعًا يمكن استخدامه في المعاملات وفي نوع الإرجاع، فالدالة الواحدة تخدم قطاع أعداد وقطاع نصوص وأي نوع قابل للمقارنة، بلا تكرار وبلا تحويل في كل عنصر.",
+   "duration": 29.66
+  },
+  {
+   "template": "section",
+   "kicker": "الاستدلال",
+   "kicker_en": "Inference",
+   "title": "المترجم يستنتج",
+   "title_en": "The compiler infers",
+   "title_px": 96,
+   "items": [
+    "النوع يُستنتج من الوسائط",
+    "الكتابة الصريحة مسموحة",
+    "الحالة التي تحتاجها قليلة"
+   ],
+   "id": "go-production-generics-p04",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "لا تحتاج إلى كتابة النوع عند النداء، لأن المترجم يستنتجه من الوسائط: القطاع والهدف يعنيان نوعًا واحدًا. والكتابة الصريحة مسموحة حين لا يكفي الاستدلال، وهي الحالة الأقل شيوعًا في الشيفرة اليومية، فالأغلب أن يُستنتج النوع من السياق بلا عناء.",
+   "duration": 26.9
+  },
+  {
+   "template": "section",
+   "kicker": "القيود",
+   "kicker_en": "Constraints",
+   "title": "ما يُسمح للنوع به",
+   "title_en": "What the type may do",
+   "title_px": 96,
+   "items": [
+    "قيد المقارنة يسمح بالتساوي",
+    "قيد الترتيب للأعداد والنصوص",
+    "اتحاد أنواع يُبنى في واجهة"
+   ],
+   "id": "go-production-generics-p05",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "القيد هو ما يمنح الجسم عملياته: بلا قيد لا يمكنك أن تفترض في النوع أي عملية. قيد المقارنة يسمح بالتساوي، وقيد الترتيب يسمح بالمقارنة في الأعداد والنصوص، ويمكن بناء قيد كاتحاد أنواع في واجهة، فيُقبل النوع إن كان أحد أعضاء الاتحاد.",
+   "duration": 28.28
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "Takeaway",
+   "title": "متى تستخدمها",
+   "title_en": "When to use them",
+   "title_px": 104,
+   "items": [
+    "الجسم نفسه لعدة أنواع",
+    "اختلاف المنطق يعني واجهات لا أجناس",
+    "الواجهة تفصل والجنس يوحّد"
+   ],
+   "id": "go-production-generics-p06",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "القاعدة أنّ الأجناس تُستخدم حين يكون الجسم نفسه لعدة أنواع. إن اختلف المنطق بين الأنواع فالأجناس ليست الحل، والواجهات هي الحل: الواجهة تفصل السلوك وتسمح لكل نوع أن ينفّذه بطريقته، والجنس يوحّد التنفيذ حين يكون التنفيذ واحدًا والنوع مختلفًا.",
+   "duration": 26.9
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التزامن",
+   "title_en": "concurrency",
+   "title_px": 104,
+   "byline": "القسم التالي · التزامن",
+   "url": "/book/go-production/go/concurrency",
+   "note": "Production grade Go from scratch — Sriniously (YouTube playlist) (المصدر لا يذكر ترخيصًا)",
+   "id": "go-production-generics-p07",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18,
+   "narration": "فإن أردت أن تعرف كيف تعمل المهام الخفيفة والقنوات في Go، فالحلقة التالية تشرح التزامن.",
+   "duration": 10.34
+  }
+ ],
+ "provenance": {
+  "page": "content/go-production/go--generics.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

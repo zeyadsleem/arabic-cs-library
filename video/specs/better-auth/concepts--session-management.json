@@ -1,0 +1,165 @@
+{
+  "id": "better-auth/concepts/session-management",
+  "book": "better-auth",
+  "title": "Session Management (إدارة الجلسات)",
+  "head_left": "Better Auth — مصادقة شاملة لـ TypeScript",
+  "head_right": "Concepts (فصلاً فصلاً · المفاهيم)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 8.0
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "المفاهيم",
+      "eyebrow_en": "Concepts",
+      "title": "إدارة الجلسات",
+      "title_en": "Session Management",
+      "title_px": 96,
+      "byline": "Better Auth · Bereket Engida",
+      "lede": "عمر الجلسة وحداثتها، وسردها وإبطالها من أي جهاز.",
+      "stats": [
+        {
+          "value": "4",
+          "label": "عمليات"
+        },
+        {
+          "value": "1",
+          "label": "جدول"
+        }
+      ],
+      "id": "better-auth-concepts-session-management-p01",
+      "reveal_at": "auto",
+      "item_px": 34,
+      "item_pad": 18,
+      "narration": "الجلسة صفّ في جدول: لها تاريخ انتهاء، ووقت تحديث، وأجهزة تُسرد. والصفحة تعرض عمرها وحداثتها، ثم كيف تُقرأ وتُسرد وتُبطَل، لأن الإبطال هو ما يجعل الخروج حقيقيًا.",
+      "duration": 18.62
+    },
+    {
+      "template": "section",
+      "kicker": "العمر",
+      "kicker_en": "Expiration",
+      "title": "متى تنتهي",
+      "title_en": "When it ends",
+      "title_px": 96,
+      "items": [
+        "مدة محدّدة",
+        "وتُجدَّد بالاستخدام",
+        "أو تُترك ثابتة"
+      ],
+      "id": "better-auth-concepts-session-management-p02",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "لكل جلسة عمر محدّد، ويمكن أن تُجدَّد مع كل استخدام أو أن تبقى ثابتة. والتجديد يريح المستخدم لأنه لا يُطرد، لكنه يُطيل عمر جلسة مسروقة. والثابت يقطع ذلك، ولهذا يختار كثيرون عمرًا طويلًا نسبيًا مع حداثة تُفحص للعمليات الحسّاسة.",
+      "duration": 26.9
+    },
+    {
+      "template": "section",
+      "kicker": "الحداثة",
+      "kicker_en": "Freshness",
+      "title": "جلسة حديثة",
+      "title_en": "A fresh session",
+      "title_px": 96,
+      "items": [
+        "عمر قصير للعملية الحسّاسة",
+        "كإعادة تعيين كلمة المرور",
+        "وإلا طُلب الدخول"
+      ],
+      "id": "better-auth-concepts-session-management-p03",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "الحداثة معيار ثانٍ مستقل عن العمر: هل سُجّل الدخول قبل قليل؟ فالعملية التي تغيّر كلمة المرور أو البريد تطلب جلسة حديثة، وإن كانت الجلسة قديمة طُلبت إعادة الدخول. وبذلك لا تكفي جلسة مسروقة قديمة لتغيير كلمة المرور.",
+      "duration": 25.52
+    },
+    {
+      "template": "section",
+      "kicker": "السرد",
+      "kicker_en": "List",
+      "title": "أجهزتك",
+      "title_en": "Your devices",
+      "title_px": 96,
+      "items": [
+        "سرد جلسات المستخدم",
+        "بجهازها ووقتها",
+        "وإبطال واحدة منها"
+      ],
+      "id": "better-auth-concepts-session-management-p04",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "يمكن سرد جلسات المستخدم كلها بما فيها من أجهزة وأوقات، وإبطال واحدة بعينها. وهذه الميزة هي ما يجعل المستخدم قادرًا على أن يطرد جهازًا نسيه في مكان، بلا أن يغيّر كلمة مروره ويطرد نفسه من كل مكان.",
+      "duration": 25.52
+    },
+    {
+      "template": "section",
+      "kicker": "الإبطال",
+      "kicker_en": "Revoke",
+      "title": "حذف الصفّ",
+      "title_en": "Deleting the row",
+      "title_px": 96,
+      "items": [
+        "حذف من الجدول",
+        "وإبطال فوري",
+        "وإن كان الملف باقيًا"
+      ],
+      "id": "better-auth-concepts-session-management-p05",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "إبطال الجلسة حذف لصفّها من الجدول، فيصير كل طلب تالٍ يحمل ملفها مرفوضًا ولو بقي الملف في المتصفح. وهذا هو الفرق بين إبطال حقيقي ومسح ملف، فالمسح وحده لا يوقف من يحمل نسخة من الملف.",
+      "duration": 24.14
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "الخلاصة",
+      "eyebrow_en": "Takeaway",
+      "title": "الجلسة صفّ يُدار",
+      "title_en": "A session is a row",
+      "title_px": 96,
+      "items": [
+        "عمر وحداثة",
+        "وسرد للأجهزة",
+        "وإبطال بحذف الصفّ"
+      ],
+      "id": "better-auth-concepts-session-management-p06",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 22,
+      "narration": "الخلاصة أن الجلسة صفّ في جدول يُدار بأربع عمليات: قراءة وسرد وإبطال، وعمر يُضبط. والحداثة طبقة ثانية للحماية، والإبطال حذف من الخادم، وبهذه الأربع يستطيع المستخدم أن يتحكّم في أجهزته بلا أن يفقد حسابه.",
+      "duration": 23.45
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "TypeScript",
+      "title_en": "TypeScript",
+      "title_px": 96,
+      "byline": "الصفحة التالية · TypeScript",
+      "url": "/book/better-auth/concepts/typescript/",
+      "note": "Better Auth — مصادقة شاملة لـ TypeScript — Bereket Engida (MIT) · الترجمة العربية · github.com/better-auth/better-auth/blob/main/LICENSE",
+      "id": "better-auth-concepts-session-management-closing",
+      "reveal_at": "auto",
+      "item_px": 34,
+      "item_pad": 18,
+      "narration": "بعد الجلسات ننتقل إلى الأنواع التي تجعل هذه الواجهات تُقرأ بأمان في TypeScript.",
+      "duration": 8.97
+    }
+  ],
+  "provenance": {
+    "page": "content/better-auth/concepts--session-management.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1
+}

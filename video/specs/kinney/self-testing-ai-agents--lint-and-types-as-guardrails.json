@@ -26,6 +26,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--lint-and-types-as-guardrails-p01",
+      "duration": 28.97,
       "kicker": "المسلّم",
       "kicker_en": "The baseline",
       "title": "الإعداد الموصى به والوضع الصارم",
@@ -41,6 +42,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--lint-and-types-as-guardrails-p02",
+      "duration": 28.28,
       "kicker": "ما بعد الافتراضي",
       "kicker_en": "Beyond the defaults",
       "title": "القواعد التي تكتبها أنت",
@@ -56,6 +58,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--lint-and-types-as-guardrails-p03",
+      "duration": 28.97,
       "kicker": "العقلية",
       "kicker_en": "The mindset",
       "title": "كل قاعدة من الصباح مرشّحة",
@@ -71,6 +74,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--lint-and-types-as-guardrails-p04",
+      "duration": 28.28,
       "kicker": "الجانب الخادم",
       "kicker_en": "The server side",
       "title": "قواعد تحرس الهوية",
@@ -86,6 +90,7 @@
     {
       "template": "closing",
       "id": "kinney-self-testing-ai-agents--lint-and-types-as-guardrails-p05",
+      "duration": 6.9,
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "مختبر",

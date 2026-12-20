@@ -1,0 +1,148 @@
+{
+  "id": "algorithms-unplugged/ch08_pledges_algorithm",
+  "book": "algorithms-unplugged",
+  "title": "Pledge's Algorithm – How to Escape from a Dark Maze (خوارزمية Pledge — كيف نفرّ من متاهة مظلمة)",
+  "head_left": "Algorithms Unplugged (الخوارزميات بدون حاسوب)",
+  "head_right": "Chapter eight (الفصل الثامن)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 9.0
+  },
+  "provenance": {
+    "page": "content/algorithms-unplugged/ch08_pledges_algorithm--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "algorithms-unplugged-ch08-p01",
+      "eyebrow": "الفصل الثامن · البحث والترتيب",
+      "eyebrow_en": "Chapter eight · Searching and sorting",
+      "title": "خوارزمية Pledge",
+      "title_en": "Pledge's Algorithm",
+      "title_px": 116,
+      "byline": "Rolf Klein · Tom Kamphans",
+      "lede": "متاهة مظلمة، بوصلة فقط، ولا علامة تُترك على الطريق: هل يوجد مخرج دائمًا؟",
+      "stats": "list",
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "متاهة مظلمة تحت الحمامات الرومانية، ولا خيط ولا طباشير. متابعة الجدار باليد اليسرى تنجح حتى يصطدم المرء بعمود، فتدور به في حلقة مفرغة. الفصل يعرض خوارزمية تنجح دائمًا، في أي متاهة، وببوصلة فقط."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch08-p02",
+      "kicker": "محاولتان",
+      "kicker_en": "Two attempts",
+      "title": "الجدار ثم الاتجاه",
+      "title_en": "The wall, then the heading",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الفكرة الأولى: سِر مستقيمًا حتى تصطدم بجدار، ثم تابع الجدار. تفشل عند عمود. والفكرة الثانية: تابع الجدار حتى تعود إلى الاتجاه الأصلي. تفشل في متاهة أخرى. فما الذي ينقص الفكرتين؟ عدّاد للالتفاتات."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch08-p03",
+      "kicker": "العدّاد",
+      "kicker_en": "The counter",
+      "title": "يسار يزيد ويمين ينقص",
+      "title_en": "Left adds, right subtracts",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الحل عدّاد زوايا: أضف واحدًا عند كل التفافة يسارًا، واطرح واحدًا عند كل التفافة يمينًا، وتابع الجدار حتى يصير العداد صفرًا، ثم سِر مستقيمًا في اتجاه الأنف الأصلي، لا في اتجاه الجدار."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch08-p04",
+      "kicker": "الخوارزمية",
+      "kicker_en": "The algorithm",
+      "title": "لا تترك الجدار قبل الصفر",
+      "title_en": "Do not leave the wall before zero",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "خوارزمية Pledge تفعل هذا: تمشي مستقيمة، وعند الجدار تستدير يمينًا وتتابع الجدار، ولا تتركه إلا حين يعود العدّاد إلى الصفر، فتستأنف المسير في اتجاهها الأول، ثم تكرّر ذلك حتى تجد المخرج، في كل مرة تصطدم فيها بجدار."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch08-p05",
+      "kicker": "لماذا تنجح",
+      "kicker_en": "Why it works",
+      "title": "المسار لا يقطع نفسه",
+      "title_en": "The path cannot cross itself",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "تعمل في كل متاهة، لا في الأمثلة فقط. والبرهان يقوم على أن المسار لو دخل حلقة لما أمكن أن يقطع نفسه، ولما أمكن أن يعود العدّاد إلى الصفر مرتين في النقطة نفسها."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch08-p06",
+      "kicker": "الأصل",
+      "kicker_en": "Origins",
+      "title": "صبيّ في الثانية عشرة",
+      "title_en": "A twelve-year-old boy",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "يُقال إن الخوارزمية اخترعها صبيّ في الثانية عشرة اسمه جون بليدج، وهذا يذكّر بأن الفكرة الجيدة لا تحتاج إلى حاسوب ولا إلى برهان طويل كي تُفهم، وإن احتاج برهان صحتها إلى صفحات بعد ذلك."
+    },
+    {
+      "template": "takeaway",
+      "id": "algorithms-unplugged-ch08-p07",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "ما يبقى",
+      "title_en": "What stays",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": "list",
+      "note": "بقية الفصل: برهان الصحة كاملًا، وحالات المتاهات، وقراءات إضافية.",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "العدّاد هو الفرق بين متابعة الجدار بلا وعي ومتابعته بذاكرة: الاتجاه الأصلي مرجع، وكل التفافة تُحسب، ولا يُترك الجدار إلا عند الصفر."
+    },
+    {
+      "template": "closing",
+      "id": "algorithms-unplugged-ch08-p08",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الدورات في الرسوم البيانية",
+      "title_en": "Cycles in Graphs",
+      "title_px": 96,
+      "byline": "القسم التالي · الدورات في الرسوم البيانية",
+      "url": "/book/algorithms-unplugged/ch09_cycles_in_graphs/index/",
+      "note": "Algorithms Unplugged — Berthold Vöcking, Helmut Alt, Martin Dietzfelbinger, Rüdiger Reischuk, Christian Scheideler, Heribert Vollmer, Dorothea Wagner (editors)",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "من المتاهة إلى الشبكات: الفصل التالي يستخدم البحث بالعمق أولًا لكشف الحلقات في شبكة طرق أو علاقات، حيث تكشف الحلقة جمودًا لا يتقدّم."
+    }
+  ]
+}

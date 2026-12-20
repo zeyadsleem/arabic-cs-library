@@ -26,6 +26,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--priority-hints-resource-loading-p01",
+      "duration": 28.97,
       "kicker": "المشهد",
       "kicker_en": "The scene",
       "items": [
@@ -41,6 +42,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--priority-hints-resource-loading-p02",
+      "duration": 35.86,
       "kicker": "الفرصة",
       "kicker_en": "The opportunity",
       "items": [
@@ -56,6 +58,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--priority-hints-resource-loading-p03",
+      "duration": 26.21,
       "kicker": "الأساس",
       "kicker_en": "The baseline",
       "items": [
@@ -71,6 +74,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--priority-hints-resource-loading-p04",
+      "duration": 31.03,
       "kicker": "الأداة",
       "kicker_en": "The tool",
       "items": [
@@ -86,6 +90,7 @@
     {
       "template": "closing",
       "id": "kinney-react-performance--priority-hints-resource-loading-p05",
+      "duration": 8.28,
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "دليل الانتقال إلى مصرّف React",

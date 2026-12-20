@@ -26,6 +26,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--api-and-ui-hybrid-tests-p01",
+      "duration": 42.76,
       "kicker": "الفكرة",
       "kicker_en": "The idea",
       "title": "العميل إلى جانب الصفحة",
@@ -41,6 +42,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--api-and-ui-hybrid-tests-p02",
+      "duration": 45.52,
       "kicker": "النمط المضاد",
       "kicker_en": "The antipattern",
       "title": "اختبار يفعل أكثر من اللازم",
@@ -56,6 +58,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--api-and-ui-hybrid-tests-p03",
+      "duration": 35.86,
       "kicker": "النسخة المدمجة",
       "kicker_en": "The hybrid version",
       "title": "تهيئة برمجية وتأكيد بصري",
@@ -71,6 +74,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--api-and-ui-hybrid-tests-p04",
+      "duration": 46.21,
       "kicker": "الميراث",
       "kicker_en": "What it inherits",
       "title": "التجهيزة ترث تهيئتك",
@@ -86,6 +90,7 @@
     {
       "template": "closing",
       "id": "kinney-self-testing-ai-agents--api-and-ui-hybrid-tests-p05",
+      "duration": 8.97,
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "مختبر: تحصين اختبار تقييم الكتاب المتذبذب",

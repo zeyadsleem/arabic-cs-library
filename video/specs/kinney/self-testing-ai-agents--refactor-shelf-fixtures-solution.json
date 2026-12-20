@@ -26,6 +26,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--refactor-shelf-fixtures-solution-p01",
+      "duration": 35.86,
       "kicker": "الإيداع 1",
       "kicker_en": "Commit 1",
       "title": "الأسماء تصف ما توفّره",
@@ -41,6 +42,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--refactor-shelf-fixtures-solution-p02",
+      "duration": 48.28,
       "kicker": "الإيداع 2",
       "kicker_en": "Commit 2",
       "title": "نصف التفكيك بعد الاستخدام",
@@ -56,6 +58,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--refactor-shelf-fixtures-solution-p03",
+      "duration": 44.14,
       "kicker": "الإيداع 3",
       "kicker_en": "Commit 3",
       "title": "أنزل رتبة الأدوات المساعدة",
@@ -71,6 +74,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--refactor-shelf-fixtures-solution-p04",
+      "duration": 50.34,
       "kicker": "الإيداع 4",
       "kicker_en": "Commit 4",
       "title": "تعليق يسمّي النطاق وسببه",
@@ -86,6 +90,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--refactor-shelf-fixtures-solution-p05",
+      "duration": 39.31,
       "kicker": "الملف النهائي",
       "kicker_en": "The final file",
       "title": "خمس تجهيزات صارت اثنتين",
@@ -101,6 +106,7 @@
     {
       "template": "closing",
       "id": "kinney-self-testing-ai-agents--refactor-shelf-fixtures-solution-p06",
+      "duration": 9.66,
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "مختبر: تحصين اختبار تقييم الكتاب المتذبذب",

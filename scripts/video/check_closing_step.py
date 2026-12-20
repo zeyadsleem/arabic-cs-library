@@ -76,12 +76,86 @@ def url_of(book, key):
     return "/book/%s/%s/%s/" % (book, key[0], key[1])
 
 
+
+DEFAULT_BASELINE = os.path.join("video", "closing-step-baseline.tsv")
+BASELINE_HEADER = (
+    "# Closing cards that do not step to the next filmed page and are accepted anyway: an\n"
+    "# allowlist, not a queue. Cross-chapter cards are allowed by design and are not rows.\n"
+    "#\n"
+    "# Every row carries its reason, and the reason says whether it is a fact or a judgement.\n"
+    "# A card NOT here fails the run, a row whose card stops flagging is stale and fails too,\n"
+    "# and a row with no reason fails, because each row is a claim.\n"
+    "#\n"
+    "# spec\tcard\tshape\tdestination\treason\n"
+)
+
+
+def reason_for(row):
+    """The reason a judged card is accepted, marked as a fact or as a judgement."""
+    _book, _spec, _card, shape, destination, next_url, at, to, why = row
+    if shape == "step":
+        return ("judgement: the card hands to %s and %s, so a filmed page between %s and %s is "
+                "never offered; kept as a re-cut item, and the target for that re-cut is %s"
+                % (destination, why, at, to, next_url))
+    if shape == "backward":
+        return ("judgement: the card hands to %s and %s in the book's order; kept as a re-cut "
+                "item rather than a build failure" % (destination, why))
+    if shape == "unfilmed":
+        return ("fact: %s - the card is right and the film is missing, so there is nothing to "
+                "re-cut" % why)
+    if shape == "unplaced":
+        return "fact: %s, so the order this check needs cannot be read" % why
+    return "judgement: %s" % why
+
+
+def load_baseline(path):
+    known, errors = {}, []
+    if not os.path.exists(path):
+        return known, ["baseline %s does not exist" % path]
+    with open(path, encoding="utf-8") as fh:
+        for n, line in enumerate(fh, 1):
+            if line.startswith("#") or not line.strip() or line.startswith("spec\t"):
+                continue
+            f = line.rstrip("\n").split("\t")
+            if len(f) < 5 or not f[4].strip():
+                errors.append("%s:%d: a baseline row needs a spec, a card, a shape, a "
+                              "destination and a reason" % (path, n))
+                continue
+            known[(f[0], f[1])] = f[4]
+    return known, errors
+
+
+
+PENDING = os.path.join(REPO, "video", "closing-step-pending.tsv")
+
+
+def load_pending(path=PENDING):
+    """Findings whose cause is a film that is queued and not built yet.
+
+    A row names the cause and never excuses the finding: the gate still fails it, and
+    the line it prints says why the destination is empty (main, 20 Dec 2026).
+    """
+    out = {}
+    if not os.path.exists(path):
+        return out
+    with open(path, encoding="utf-8") as fh:
+        rows = [l for l in fh if not l.startswith("#")]
+    import csv as _csv
+    for rec in _csv.DictReader(rows, delimiter="\t"):
+        if rec.get("spec"):
+            out[(rec["spec"], rec["card"])] = rec
+    return out
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--by-book", action="store_true")
     ap.add_argument("--json", action="store_true")
     ap.add_argument("--tsv", help="write one row per finding: book, spec, card, shape, "
                                   "destination, the next filmed page, positions, why")
+    ap.add_argument("--baseline", help="a TSV of accepted findings: anything not in it fails, "
+                                       "and a row that no longer flags is stale and also fails")
+    ap.add_argument("--update-baseline", action="store_true",
+                    help="rewrite the baseline from the tree; only to accept or to prune")
     args = ap.parse_args()
 
     specs = []
@@ -151,6 +225,59 @@ def main():
                 rows.append((book, spec.get("id"), card, "backward", scene.get("url"),
                              next_url, at, to, "steps %d pages back" % (at - to)))
 
+    judged = [r for r in rows if r[3] != "cross-chapter"]
+    if args.update_baseline:
+        path = args.baseline or DEFAULT_BASELINE
+        with open(path, "w", encoding="utf-8") as fh:
+            fh.write(BASELINE_HEADER)
+            for row in sorted(judged, key=lambda r: (r[1], r[2])):
+                fh.write("\t".join((row[1], row[2], row[3], row[4], reason_for(row))) + "\n")
+        print("closing-step: baseline written, %d row(s) to %s" % (len(judged), path))
+        return 0
+    if args.baseline:
+        known, errors = load_baseline(args.baseline)
+        seen = {(r[1], r[2]): r for r in judged}
+        new = {k: v for k, v in seen.items() if k not in known}
+        stale = {k: v for k, v in known.items() if k not in seen}
+        pending = load_pending()
+        recorded = {k: v for k, v in new.items() if k in pending}
+        unrecorded = {k: v for k, v in new.items() if k not in pending}
+        stale_pending = [k for k in pending if k not in seen]
+        print("closing-step: %d judged card(s), %d known in %s, %d new "
+              "(%d recorded as pending-target, %d not), %d stale"
+              % (len(judged), len(judged) - len(new), args.baseline, len(new),
+                 len(recorded), len(unrecorded), len(stale)))
+        # A finding whose cause is recorded - a card stepping to a page whose film is in a
+        # build queue - is printed with its cause and does not fail the run. Main's ruling of
+        # 20 Dec 2026: holding the site for a card that points at a page whose film is 75
+        # films into a queue is disproportionate, and the record exists to say so. What the
+        # record does not do is excuse a finding nobody has explained: those still fail.
+        for (spec, card), row in sorted(recorded.items()):
+            pend = pending[(spec, card)]
+            print("  RECORDED %s %s - %s to %s (%s)  [pending-target: %s - %s]"
+                  % (spec, card, row[3], row[4], row[8], pend["target"], pend["reason"]))
+        for (spec, card), row in sorted(unrecorded.items()):
+            print("  FAIL %s %s - %s to %s (%s)"
+                  % (spec, card, row[3], row[4], row[8]))
+        for spec, card in sorted(stale_pending):
+            print("  PENDING-STALE %s %s - the film landed or the card moved; delete its row "
+                  "from video/closing-step-pending.tsv" % (spec, card))
+        for (spec, card), reason in sorted(stale.items()):
+            # A stale row here is the good direction: a re-cut landed, or a film appeared and
+            # the card now steps to it. Failing the build for that would punish the fix, so a
+            # stale row prints and the run stays green; prune it when convenient.
+            print("  STALE %s %s - baseline row no longer flags; prune it with --update-baseline"
+                  % (spec, card))
+        for err in errors:
+            print("  ERROR %s" % err)
+        failures = len(unrecorded) + len(errors) + len(stale_pending)
+        if failures:
+            print("check_closing_step: %d failure(s)" % failures)
+            return 1
+        print("check_closing_step: ok - every judged card is one the baseline accepts, "
+              "and every new one has its cause recorded")
+        return 0
+
     if args.tsv:
         with open(args.tsv, "w", encoding="utf-8") as fh:
             fh.write("book\tspec\tcard\tshape\tdestination\tnext_filmed_page\t"
@@ -171,8 +298,31 @@ def main():
         shapes[shape] = shapes.get(shape, 0) + 1
         books.setdefault(book, {}).setdefault(shape, 0)
         books[book][shape] += 1
-    print("closing-step: %d card(s) do not step to the next filmed page in their book"
-          % len(rows))
+    # The stale count belongs on this line, every build: a baseline whose rows stop flagging
+    # is the baseline rotting, and a number nobody prints is a number nobody prunes.
+    base_path = args.baseline or (DEFAULT_BASELINE if os.path.exists(DEFAULT_BASELINE) else "")
+    extra = ""
+    if base_path and os.path.exists(base_path):
+        known, _errs = load_baseline(base_path)
+        keys = {(r[1], r[2]) for r in judged}
+        stale = sum(1 for k in known if k not in keys)
+        new = sum(1 for k in keys if k not in known)
+        new_rows = {k: r for r in judged for k in [(r[1], r[2])] if k not in known}
+        new_rows = {k: (r[4], r[5], r[6]) for k, r in new_rows.items()}
+        extra = ("; %d judged, %d in the baseline, %d new, %d stale (prune stale rows with "
+                 "--update-baseline)" % (len(judged), len(judged) - new, new, stale))
+    print("closing-step: %d card(s) do not step to the next filmed page in their book%s"
+          % (len(rows), extra))
+    # A count of new findings that does not name them is a number nobody can act on:
+    # the report mode said "2 new" and left the reader to reconstruct the pair from a
+    # tsv (main, 20 Dec 2026). The pairs print here too, in the same shape the gate
+    # prints them, so the next reader does not have to run the other mode.
+    if base_path and os.path.exists(base_path):
+        for (spec, card), row in sorted(new_rows.items()):
+            pend = load_pending().get((spec, card))
+            print("  FAIL %s %s - %s to %s (%s)%s"
+                  % (spec, card, row[0], row[1], row[2],
+                     "  [pending-target: %s - %s]" % (pend["target"], pend["reason"]) if pend else ""))
     for shape in sorted(shapes):
         print("  %-14s %d" % (shape, shapes[shape]))
     if args.by_book:

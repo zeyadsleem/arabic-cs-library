@@ -7,11 +7,11 @@
 # in_*:     reached from that npm script's body, following `npm run <name>` into other npm
 #           scripts, the import graph between scripts, and the commands a .sh runs. An import
 #           counts as reached. A dash under npm_scripts means nothing names it directly.
-# scope:    84 of 258 scripts under scripts/ present themselves this way; 20 of those have no
+# scope:    90 of 268 scripts under scripts/ present themselves this way; 17 of those have no
 #           chain at all. test_* and *.test.* are excluded on both sides: a test that imports
 #           a gate is testing it, not running it. The three npm chains are read; the workflow
 #           file is not, so a "no" means no npm chain reaches it.
-# generated: 2026-12-20 from main 8c0141ad086c (this line is not compared by --check)
+# generated: 2026-12-20 from main 8b01a4b71f65 (this line is not compared by --check)
 script	in_content	in_build	in_deploy	npm_scripts	says
 scripts/audit-content.mjs	no	no	yes	audit:content,check:heavy	(no header comment)
 scripts/check-anchors.mjs	yes	no	no	check:anchors,check:library:blocking	Report in-page anchors that address nothing, per course.
@@ -19,7 +19,7 @@ scripts/check-archive-objects.mjs	no	no	yes	check:heavy,check:network,check:vide
 scripts/check-attribution.mjs	no	yes	no	build	(no header comment)
 scripts/check-backend-first-principles.mjs	yes	no	no	check:backend-fp,check:library:blocking	* Verify the authored lessons of the "Backend from First Principles" book.
 scripts/check-bundle.py	no	no	no	check:bundle	Refuse a bundle that was cut against a tree this repository does not have.
-scripts/check-chain.mjs	no	no	no	-	Run the package chain and say plainly whether every gate actually ran.
+scripts/check-chain.mjs	yes	no	no	content:reporting:all	Run the package chain and say plainly whether every gate actually ran.
 scripts/check-conflict-markers.mjs	yes	no	no	check:library:blocking,check:markers,test:content	Conflict markers that were committed instead of resolved.
 scripts/check-deploy-size.mjs	no	yes	yes	build	(no header comment)
 scripts/check-duplicate-titles.mjs	yes	yes	no	build,check:titles,content:blocking	Fails when a page's first block is a heading that repeats its front-matter
@@ -63,24 +63,28 @@ scripts/lib/gloss-match.mjs	no	no	no	-	Word-level matching for the gloss gate.
 scripts/premerge-check.sh	no	no	no	-	Premerge: does the ref you are about to merge build its own content?
 scripts/prepush.sh	no	no	no	-	Prepush: the required last step before any push.
 scripts/report_gate_reachability.py	yes	no	no	check:library:blocking	Which scripts present themselves as gates, and what actually runs them.
-scripts/verify-licence-deeds.py	no	no	no	-	Refresh video/licence-deeds.tsv: fetch each Creative Commons deed and record what it said.
+scripts/verify-licence-deeds.py	yes	no	no	check:library:blocking	Refresh video/licence-deeds.tsv: fetch each Creative Commons deed and record what it said.
 scripts/video/__init__.py	no	no	no	-	Course-video pipeline: scenes to MP4, with captions and QC gates.
 scripts/video/check-video-reports.mjs	yes	no	no	check:video-reports	The four video report checks, held to a committed baseline instead of to nothing.
 scripts/video/check_archive_matches_map.py	yes	no	yes	check:archive-map,check:heavy,check:library:blocking,check:network	Compare what the archive serves for every row against what the map records.
 scripts/video/check_captions.py	yes	no	no	check:library:blocking	Fail when a film's caption is an identifier instead of a sentence.
-scripts/video/check_card_titles.py	no	no	no	-	Report whether each closing card's headline is the destination page's own name.
+scripts/video/check_card_titles.py	yes	no	no	check:library:reporting,content:reporting:all	Report whether each closing card's headline is the destination page's own name.
 scripts/video/check_closing_complete.py	yes	no	no	check:library:blocking	Fail when a closing card is missing half of what it needs to be a card.
 scripts/video/check_closing_forward.py	yes	no	no	check:library:blocking	Report any closing card that points backward through its own book.
-scripts/video/check_closing_names.py	yes	no	no	check:library:reporting,content:reporting:all	Every closing card's byline against the name its destination actually carries.
-scripts/video/check_closing_step.py	no	no	no	-	Report closing cards that do not step exactly one filmed page forward.
+scripts/video/check_closing_names.py	yes	no	no	check:library:reporting,content:reporting:all	Every closing card's byline against the page it hands forward to.
+scripts/video/check_closing_note.py	no	no	no	-	Fail a closing note that breaks where a credit may not break.
+scripts/video/check_closing_step.py	yes	no	no	check:library:blocking	Report closing cards that do not step exactly one filmed page forward.
+scripts/video/check_cue_silence.py	no	no	no	-	Fail a caption cue that sits entirely over silence.
 scripts/video/check_film_exclusions.py	yes	no	no	check:library:blocking	The exclusions file has to be a record, not a note.
 scripts/video/check_licence_exceptions.py	yes	no	no	check:library:blocking	An exception that is no longer needed is a defect, not a record.
 scripts/video/check_licence_per_video.py	yes	no	no	check:library:blocking	Fail on the video, not on the total: every served video's own closing card.
+scripts/video/check_manifest_order.py	yes	no	no	check:library:blocking	Does each book's structure order match the order its own pages imply?
 scripts/video/check_media_present.py	yes	no	no	check:library:blocking	Every static path the video map names must be a file this repo ships.
 scripts/video/check_no_bidi_isolates.py	yes	no	no	check:library:blocking	No spec may carry a bidi isolate character.
+scripts/video/check_note_source_form.py	yes	no	no	check:library:blocking	A closing note is source, not a copy of the frame.
 scripts/video/check_poster_follows_spec.py	yes	no	no	content:blocking	A committed poster has to follow the spec that produces it.
 scripts/video/check_poster_from_film.py	yes	no	no	check:library:blocking	Judge a poster against its own film, with no derived field to trust.
-scripts/video/check_posters.py	no	no	no	-	Check that every wired poster shows the card BEFORE its reveal.
+scripts/video/check_posters.py	yes	no	no	-	Check that every wired poster shows the card BEFORE its reveal.
 scripts/video/check_reveal_hold.py	yes	no	no	check:library:blocking	Every authored reveal has to finish inside its own scene, and hold before the cut.
 scripts/video/check_row_labels.py	yes	no	no	check:library:reporting,content:reporting:all	Every row's label against the title its page prints.
 scripts/video/check_rows_have_specs.py	yes	no	no	check:library:blocking	Fail when a page carries a video that no spec under video/specs claims.
@@ -90,6 +94,8 @@ scripts/video/check_spec.py	yes	no	no	check:specs	Check a spec's text before you
 scripts/video/check_spec_against_film.py	no	no	yes	check:spec-artefact	Fail when a spec that changed cannot rebuild the film its row serves.
 scripts/video/check_spec_pages.py	yes	no	no	check:library:blocking	Report any page that more than one spec claims.
 scripts/video/check_spec_pages_exist.py	yes	no	no	check:library:blocking	Every spec must point at a page the build actually emits.
+scripts/video/check_spec_stub.py	yes	no	no	-	Fail a spec whose scenes are too short to be the film they claim to describe.
+scripts/video/check_spec_tree_clean.py	yes	no	no	content	Refuse to let a build leave specs rewritten in the working tree.
 scripts/video/check_src_host.py	yes	no	no	check:library:blocking	Fail when a row's src points somewhere other than the archive we serve from.
 scripts/video/check_test_modules_run.py	yes	no	no	check:library:blocking	Every module the video test step names must actually run tests.
 scripts/video/check_transcripts.py	no	no	no	-	Compare a spec's narration lines against transcripts of the clips that say them.

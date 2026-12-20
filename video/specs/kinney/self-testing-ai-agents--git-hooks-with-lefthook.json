@@ -26,6 +26,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--git-hooks-with-lefthook-p01",
+      "duration": 40,
       "kicker": "المشكلة",
       "kicker_en": "The problem",
       "title": "ثلاث حزم مقابل ملف",
@@ -41,6 +42,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--git-hooks-with-lefthook-p02",
+      "duration": 40,
       "kicker": "الإعداد",
       "kicker_en": "The config",
       "title": "حدث ثم أمر ثم ما يُشغَّل",
@@ -56,6 +58,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--git-hooks-with-lefthook-p03",
+      "duration": 37.24,
       "kicker": "الدفع",
       "kicker_en": "Pushing",
       "title": "البطيء ينتقل إلى الدفع",
@@ -71,6 +74,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--git-hooks-with-lefthook-p04",
+      "duration": 46.21,
       "kicker": "الأسرار",
       "kicker_en": "Secrets",
       "title": "لا تغادر بيانات الاعتماد جهازك",
@@ -86,6 +90,7 @@
     {
       "template": "closing",
       "id": "kinney-self-testing-ai-agents--git-hooks-with-lefthook-p05",
+      "duration": 12.41,
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "محدِّدات المواقع والتسلسل الهرمي لإمكانية الوصول",

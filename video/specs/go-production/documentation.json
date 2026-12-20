@@ -1,0 +1,170 @@
+{
+ "id": "go-production/documentation",
+ "book": "go-production",
+ "title": "Exploring Go documentation (التوثيق الرسمي: كيف تقرأه)",
+ "head_left": "Production grade Go from scratch (من الصفر إلى الإنتاج)",
+ "head_right": "Episode 3 · Exploring Go documentation (الحلقة الثالثة: التوثيق الرسمي: كيف تقرأه)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 8.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "Production grade Go from scratch",
+   "eyebrow_en": "",
+   "title": "التوثيق الرسمي: كيف تقرأه",
+   "title_en": "Exploring Go documentation",
+   "title_px": 112,
+   "byline": "الحلقة الثالثة · سبع وثلاثون حلقة",
+   "lede": "الحلقة الثالثة: كيف تقرأ صفحة go.dev فتعرف ما تنتظره من Go وما لا تنتظره.",
+   "stats": [
+    {
+     "value": "5",
+     "label": "مزايا يعرضها التوثيق"
+    },
+    {
+     "value": "4",
+     "label": "مجالات استخدام"
+    },
+    {
+     "value": "0",
+     "label": "اعتمادية لبناء خادم كامل"
+    }
+   ],
+   "id": "go-production-documentation-p01",
+   "reveal_at": "auto",
+   "narration": "قبل أن نتعلّم اللغة، علينا أن نعرف كيف يقدّم فريق Go اللغة بنفسه. الحلقة الثالثة تقرأ صفحة go.dev لا كما تُقرأ قائمة مزايا، بل كما تُقرأ وثيقة تحدّد التوقّعات: ما تنتظره من اللغة وما لا تنتظره منها.",
+   "item_px": 34,
+   "item_pad": 18,
+   "duration": 25.52
+  },
+  {
+   "template": "section",
+   "kicker": "من أين تبدأ",
+   "kicker_en": "Where to start",
+   "title": "صفحة go.dev",
+   "title_en": "The go.dev page",
+   "title_px": 104,
+   "items": [
+    "قسم «لماذا Go» أولًا",
+    "صفحة القصص: حالات شركات انتقلت",
+    "صفحة المجالات: أربعة استخدامات"
+   ],
+   "id": "go-production-documentation-p02",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "البداية من صفحة go.dev وقسم Why Go. فيها صفحة Case studies تجمع قصص شركات انتقلت إلى Go: لماذا انتقلت، وكيف نفّذت الانتقال، وما تغيّر بعدها. مجموع القصص لا يأخذ ساعة قراءة، ويعطيك سياقًا حقيقيًا لا تعطيه قائمة مزايا.",
+   "duration": 26.21
+  },
+  {
+   "template": "section",
+   "kicker": "المزايا",
+   "kicker_en": "The benefits",
+   "title": "خمس مزايا",
+   "title_en": "Five benefits",
+   "title_px": 104,
+   "items": [
+    "ملف تنفيذي واحد يُنقل ويعمل",
+    "أنواع ثابتة تكشف الخطأ قبل التشغيل",
+    "أداء وتزامن باستهلاك أقل",
+    "مكتبة قياسية تكفي خادمًا كاملًا"
+   ],
+   "id": "go-production-documentation-p03",
+   "reveal_at": "auto",
+   "item_px": 36,
+   "item_pad": 22,
+   "narration": "ثم تعرض الصفحة خمس مزايا. الأولى ملف تنفيذي واحد يمكن نقله إلى أي جهاز بنفس نظام التشغيل وتشغيله دون تثبيت Go، والثانية نظام أنواع ثابت يكشف الخطأ قبل التشغيل، والثالثة أداء وتزامن باستهلاك أقل، والرابعة مكتبة قياسية واسعة، والخامسة دعم ناضج للمحرّرات.",
+   "duration": 28.97
+  },
+  {
+   "template": "section",
+   "kicker": "المكتبة القياسية",
+   "kicker_en": "The standard library",
+   "title": "خادم بلا اعتماديات",
+   "title_en": "A server without dependencies",
+   "title_px": 96,
+   "items": [
+    "الموجّه والوسائط والتحقّق من القيم",
+    "التسجيل المنظّم واتصال قاعدة البيانات",
+    "ملف اعتماديات بمئات الحزم لا تعرفه Go"
+   ],
+   "id": "go-production-documentation-p04",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "الميزة الرابعة هي الأهم في هذه السلسلة: خادم REST كامل، بموجّهه ووسائطه وتسجيله المنظّم والتحقّق من قيمه واتصاله بقاعدة البيانات، يُبنى من المكتبة القياسية وحدها. ولهذا لا تعرف Go ملف اعتماديات بمئات الحزم، والاعتماديات فيها قليلة.",
+   "duration": 24.83
+  },
+  {
+   "template": "section",
+   "kicker": "ما بعد الصفحة",
+   "kicker_en": "Beyond the page",
+   "title": "توقّعات صحيحة",
+   "title_en": "Correct expectations",
+   "title_px": 96,
+   "items": [
+    "كتب وأطر عمل يوصي بها التوثيق",
+    "net/http يكفي، والأطر اختيار",
+    "من يدخل بتوقّعات صحيحة يتقدّم أسرع"
+   ],
+   "id": "go-production-documentation-p05",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "في الصفحة نفسها قائمة كتب وأطر عمل، منها Echo وGin، وبدائل أخف مثل chi. والتذكير أنّ net/http وحدها تكفي لبناء خادم، وأن الأطر مسألة اختيار حسب الحالة. فهذه الصفحة ليست درسًا في اللغة، بل درس في تحديد التوقّعات.",
+   "duration": 26.21
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "Takeaway",
+   "title": "اعرف ما تنتظره",
+   "title_en": "Know what to expect",
+   "title_px": 96,
+   "items": [
+    "اقرأ القصص والمجالات",
+    "افهم حدود المزايا",
+    "ثم ابدأ بالأساسيات"
+   ],
+   "id": "go-production-documentation-p06",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "الخلاصة أنّ من يدخل اللغة بتوقّعات صحيحة يتقدّم أسرع ممّن يدخلها باحثًا عن ميزة سمع عنها فقط. اقرأ القصص والمجالات، وافهم ما تعطيه Go فعلًا وما لا تعطيه، ثم ابدأ بالأساسيات وأنت تعرف إلى أين تمشي.",
+   "duration": 24.83
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "خريطة التعلّم ودراسة الشيفرة",
+   "title_en": "Learning roadmap",
+   "title_px": 80,
+   "byline": "القسم التالي · خريطة التعلّم ودراسة الشيفرة",
+   "url": "/book/go-production/go/learning-roadmap",
+   "note": "Production grade Go from scratch — Sriniously (YouTube playlist) (المصدر لا يذكر ترخيصًا)",
+   "id": "go-production-documentation-p07",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18,
+   "narration": "فإن أردت الترتيب الذي يجعل هذه المصادر الرسمية أسرع طريق للتعلّم، فالحلقة التالية ترتّبها خطوة خطوة.",
+   "duration": 11.03
+  }
+ ],
+ "provenance": {
+  "page": "content/go-production/go--documentation.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

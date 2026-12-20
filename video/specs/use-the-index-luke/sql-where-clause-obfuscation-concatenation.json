@@ -26,6 +26,7 @@
     {
       "template": "title",
       "id": "use-the-index-luke-sql-where-clause-obfuscation-concatenation-p01",
+      "duration": 15.86,
       "eyebrow": "بيانات مشتقة",
       "eyebrow_en": "Derived data",
       "title": "دمج الأعمدة",
@@ -49,6 +50,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-where-clause-obfuscation-concatenation-p02",
+      "duration": 20.69,
       "kicker": "المثال",
       "kicker_en": "The example",
       "title": "تاريخ ووقت في تعبير",
@@ -68,6 +70,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-where-clause-obfuscation-concatenation-p03",
+      "duration": 15.17,
       "kicker": "السبب",
       "kicker_en": "Why",
       "title": "لا مسند وصول",
@@ -86,6 +89,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-where-clause-obfuscation-concatenation-p04",
+      "duration": 15.86,
       "kicker": "الحل الأول",
       "kicker_en": "One column, one type",
       "title": "نوع يجمع الاثنين",
@@ -104,6 +108,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-where-clause-obfuscation-concatenation-p05",
+      "duration": 15.86,
       "kicker": "العائق",
       "kicker_en": "When the table cannot change",
       "title": "تغيير الجدول غير ممكن غالبًا",
@@ -122,6 +127,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-where-clause-obfuscation-concatenation-p06",
+      "duration": 17.93,
       "kicker": "الحل الثاني",
       "kicker_en": "A redundant condition",
       "title": "شرط زائد على عمود واحد",
@@ -141,6 +147,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-where-clause-obfuscation-concatenation-p07",
+      "duration": 17.24,
       "kicker": "القاعدة",
       "kicker_en": "The technique",
       "title": "شرط زائد على الأهم",
@@ -159,6 +166,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-where-clause-obfuscation-concatenation-p08",
+      "duration": 15.86,
       "kicker": "النصوص أيضًا",
       "kicker_en": "Text columns too",
       "title": "تنسيق يعطي ترتيبًا",
@@ -177,6 +185,7 @@
     {
       "template": "takeaway",
       "id": "use-the-index-luke-sql-where-clause-obfuscation-concatenation-p09",
+      "duration": 17.24,
       "eyebrow": "الدرس الباقي",
       "eyebrow_en": "The lesson that stays",
       "title": "لا تدمج ما تبحث عنه",

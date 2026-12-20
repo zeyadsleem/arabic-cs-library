@@ -1,0 +1,135 @@
+{
+  "id": "backend-first-principles/concurrency--event-loops",
+  "book": "backend-first-principles",
+  "title": "Event loops and callbacks (حلقة الأحداث: خيط واحد لا ينتظر)",
+  "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+  "head_right": "Chapter twenty-three · Concurrency (الفصل الثالث والعشرون)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "content/backend-first-principles/concurrency--event-loops.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "backend-first-principles-concurrency-event-loops-p01",
+      "eyebrow": "الفصل الثالث والعشرون · التزامن",
+      "eyebrow_en": "Chapter twenty-three · Concurrency",
+      "title": "خيط واحد لا ينتظر",
+      "title_en": "One thread that does not wait",
+      "title_px": 88,
+      "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+      "lede": "بدل خيط لكل مهمة، خيط واحد يدير كل المهام ولا يقف عند أي انتظار.",
+      "stats": "list",
+      "narration": "الطريقة المعتادة أن يُخصَّص خيط لكل مهمة، فينتظر الخيط عند القراءة من القرص أو الشبكة، ويبقى محجوزًا بلا عمل. والحلقة تعمل بالعكس: خيط واحد يبدأ العملية ويسجّل ما يجب تنفيذه عند وصول النتيجة، ثم ينتقل إلى مهمة أخرى.",
+      "duration": 27,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "backend-first-principles-concurrency-event-loops-p02",
+      "kicker": "المكسب",
+      "kicker_en": "The gain",
+      "title": "الانتظار لا يشغل شيئًا",
+      "title_en": "Waiting occupies nothing",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": "list",
+      "narration": "المكسب أن الانتظار لا يشغل شيئًا: لا مكدّس محفوظ لكل طلب، ولا تبديل عند نظام التشغيل، فقط جدول مهام يعرف أيها جاهز. ولهذا يستطيع خيط واحد أن يخدم آلاف الاتصالات المفتوحة، ما دام العمل فيها انتظارًا لا حسابًا.",
+      "duration": 25,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "backend-first-principles-concurrency-event-loops-p03",
+      "kicker": "القاعدة",
+      "kicker_en": "The rule",
+      "title": "لا تُحجب الحلقة",
+      "title_en": "Never block the loop",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": "list",
+      "narration": "في هذا النموذج قاعدة واحدة لا تُخالف: لا تُحجب الحلقة. أي حساب ثقيل داخل مهمة يوقف كل المهام الأخرى، لأن الخيط الواحد مشغول به. ولهذا تُقسم الأعمال الثقيلة إلى قطع صغيرة تُعاد للحلقة بينها، أو تُنقل إلى عمليات خارجية، أو إلى عمال منفصلين.",
+      "duration": 25,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "backend-first-principles-concurrency-event-loops-p04",
+      "kicker": "الثمن",
+      "kicker_en": "The price",
+      "title": "الشيفرة المتشعّبة",
+      "title_en": "Branching code",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": "list",
+      "narration": "الثمن الثاني شكل الشيفرة: كل عملية غير متزامنة تحتاج ما يُنفَّذ بعدها، فتتحوّل الشيفرة المتسلسلة إلى تداخل من ردود النداء، ويصعب تتبّع الترتيب وقراءة الأخطاء. وهذه المشكلة هي التي أنتجت الصياغة التي نستعملها اليوم، حيث تُكتب الشيفرة كأنها متسلسلة ويُعلَّم موضع الانتظار بكلمة واحدة.",
+      "duration": 25,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "backend-first-principles-concurrency-event-loops-p05",
+      "kicker": "الاستخدام",
+      "kicker_en": "Where it fits",
+      "title": "عمل ينتظر أكثر مما يحسب",
+      "title_en": "Work that waits more than it computes",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": "list",
+      "narration": "الحلقة تصلح حين يكون العمل انتظارًا للشبكة أو القرص أو قاعدة البيانات أكثر مما هو حساب. أما الحساب الطويل فهو عدوّها الأول، ولهذا تُعزل معالجة الصور والتقارير والترميز في عمال منفصلين، ويبقى الخيط الرئيسي يخدم الطلبات بسرعة.",
+      "duration": 25,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "takeaway",
+      "id": "backend-first-principles-concurrency-event-loops-p06",
+      "eyebrow": "الخلاصة",
+      "eyebrow_en": "The takeaway",
+      "title": "خيط لا ينتظر",
+      "title_en": "A thread that never waits",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "سجّل ما بعد النتيجة وانتقل",
+        "لا تُحجب الحلقة أبدًا",
+        "العمل الثقيل إلى عامل آخر"
+      ],
+      "narration": "ما يبقى أن الحلقة ليست خيطًا سحريًّا بل تنظيمًا للانتظار: ما دام العمل انتظارًا فالخيط الواحد يكفي، وحين يصير حسابًا لا بدّ من نقله خارج الحلقة. ومن نسي هذه القاعدة رأى خادمه كله يتجمد مع أول طلبين متزامنين.",
+      "duration": 21,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "backend-first-principles-concurrency-event-loops-p07",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الخيوط الخضراء: مخطِّط اللغة",
+      "title_en": "Green threads and the Go runtime scheduler",
+      "title_px": 56,
+      "byline": "الخيوط الخضراء: مخطِّط اللغة",
+      "url": "/book/backend-first-principles/concurrency/green-threads/",
+      "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+      "narration": "ثم يأتي سؤال آخر: ماذا لو أردنا آلاف المهام مع شيفرة تبدو متسلسلة؟ الدرس التالي يعرض الخيوط الخضراء، حيث تضع اللغة طبقتها بين الشيفرة ونظام التشغيل.",
+      "duration": 17,
+      "reveal_at": "auto"
+    }
+  ]
+}

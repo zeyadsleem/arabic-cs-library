@@ -1,0 +1,235 @@
+{
+  "id": "missing-semester/security--index",
+  "book": "missing-semester",
+  "chapter": null,
+  "head_left": "The Missing Semester (الفصل المفقود)",
+  "head_right": "Lecture 13 · Security (المحاضرة الثالثة عشرة · الأمان والتشفير)",
+  "poster": {
+    "scene": 0,
+    "at": 5.6
+  },
+  "provenance": {
+    "page": "content/missing-semester/security--index.md",
+    "page_commit": "476445215a6acaf79c83eb41ff5b4f64e4a4fea8",
+    "narration_source": "the served film's own captions (static/media/missing-semester/security--index.ar.vtt, 44 cues, the last ending at 00:03:07.110 against a 187.11 s file), each scene taking the cues that start inside its own cut, in order, word for word; nothing here was written for this spec",
+    "durations_source": "the served file's own cuts, measured on missing-semester--security--index.mp4 (5185935 bytes, sha256 71c0f62b6f9c9d2250ec5ba3fb23633c0e2cf6102640ba5d73425f50bf98890d, 187.11 s) from archive.org item arabic-cs-library-videos: scene boundaries at 0.3, 13.8, 36.5, 56.8, 72.9, 89.8, 108.4, 121.2, 139.1, 157.9, 175.7 and 187.2 s, detected at 10 fps on grey 96x54 frames with a mean-absolute-difference threshold of 0.9 and cuts under 0.6 s merged. Eleven scenes summing to 186.9 s against the file's 187.11 s; the 0.3 s at the head is the lead-in before the first card",
+    "observed_card_text": "The title card reads eyebrow 'Lecture 13 (المحاضرة الثالثة عشرة)', title 'الأمان والتشفير' with 'Security' under it, byline 'مفاهيم التشفير · دراسات حالة', the lede 'ما تحتاجه لتفهم الأدوات التي استخدمتها: الإنتروبيا والتجزئة والتشفير المتماثل وغير المتماثل، ثم كلمات المرور والمفاتيح.' and three figures in a left column: SHA1 دوال تجزئة, AES تشفير متماثل, SSH مفاتيح. Every section card carries its own kicker, 'Section 1 · Entropy (القسم الأول · الإنتروبيا)' through 'Section 8 · SSH keys (القسم الثامن · المفاتيح في العمل)'. The running head prints the lecture on the left and the book on the right, the reverse of the order this book's other twelve specs give head_left and head_right; the spec keeps the book's order, which is what a re-cut prints. The closing card prints 'بهذا يكتمل المقرر' with no English line, the eyebrow 'The end (الختام)', the byline 'ثلاث عشرة محاضرة · من الصدفة إلى الأمان', the url /book/missing-semester/ and the note 'The Missing Semester — MIT (CC BY-NC-SA 4.0)'",
+    "closing_note": "The closing card ends the course rather than pointing at a next lecture, so its url is the book root, /book/missing-semester/, which the film prints and a reader can navigate on from; it is recorded in video/closing-forward-reviewed.tsv as a bare book root rather than fixed to a page. The film prints no English line under the Arabic title and prints only the licence table's short credit; the spec carries an English line and the full note this book's other twelve specs carry, which is what a re-cut prints. Both differences are the film's and belong to a re-cut, not to this spec.",
+    "waw": "Scenes p05, p08 and p09 open on a bare waw ('وأين تُستخدم؟', 'وغير المتماثل مفتاحان', 'وعندما تولّد مفاتيحك'). The narration is the film's own words, so the openings are recorded in video/reconstruction-waw-findings.tsv as re-cut findings rather than reworded."
+  },
+  "next": null,
+  "scenes": [
+    {
+      "id": "missing-semester-security-p01",
+      "template": "title",
+      "eyebrow": "المحاضرة الثالثة عشرة",
+      "eyebrow_en": "Lecture 13",
+      "title": "الأمان والتشفير",
+      "title_en": "Security",
+      "title_px": 88,
+      "byline": "مفاهيم التشفير · دراسات حالة",
+      "lede": "ما تحتاجه لتفهم الأدوات التي استخدمتها: الإنتروبيا والتجزئة والتشفير المتماثل وغير المتماثل، ثم كلمات المرور والمفاتيح.",
+      "stats": [
+        {
+          "value": "SHA1",
+          "label": "دوال تجزئة"
+        },
+        {
+          "value": "AES",
+          "label": "تشفير متماثل"
+        },
+        {
+          "value": "SSH",
+          "label": "مفاتيح"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "المحاضرة الأخيرة: الأمان والتشفير. لا نتعلم كيف نبني نظامًا آمنًا. بل نفهم المفاهيم التي تقف خلف الأدوات التي استخدمناها في المقرر.",
+      "duration": 13.5
+    },
+    {
+      "id": "missing-semester-security-p02",
+      "template": "section",
+      "kicker": "القسم الأول · الإنتروبيا",
+      "kicker_en": "Section 1 · Entropy",
+      "title": "قياس العشوائية",
+      "title_en": "Measuring randomness",
+      "title_px": 84,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "الإنتروبيا مقياس للعشوائية، وتُقاس بالبتات",
+        "وكلمة من أربع كلمات قاموسية أقوى من كلمة قصيرة معقدة",
+        "والمهاجم يعرف النمط، ولا يعرف العشوائية",
+        "وأربعون بتًا تكفي للتخمين عبر الشبكة"
+      ],
+      "reveal_at": "auto",
+      "narration": "الإنتروبيا مقياس للعشوائية، وتُقاس بالبتات. وكلمة من أربع كلمات قاموسية أقوى من كلمة قصيرة معقدة. والمهاجم يعرف النمط، ولا يعرف العشوائية. وأربعون بتًا تكفي للتخمين عبر الشبكة، وتحتاج دونه إلى أكثر.",
+      "duration": 22.7
+    },
+    {
+      "id": "missing-semester-security-p03",
+      "template": "section",
+      "kicker": "القسم الثاني · دوال التجزئة",
+      "kicker_en": "Section 2 · Hash functions",
+      "title": "بصمة ثابتة الطول",
+      "title_en": "A fixed-size fingerprint",
+      "title_px": 84,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "تأخذ بيانات بأي حجم، وتُرجع حجمًا ثابتًا",
+        "حتمية: المدخل نفسه يعطي المخرج نفسه",
+        "وغير قابلة للعكس، ويصعب إيجاد مدخلين متصادمين",
+        "وشهرة إحداها لا تعني أنها ما زالت قوية"
+      ],
+      "reveal_at": "auto",
+      "narration": "دالة التجزئة تأخذ بيانات بأي حجم، وتُرجع حجمًا ثابتًا. وهي حتمية: المدخل نفسه يعطي المخرج نفسه. ويصعب عكسها، ويصعب إيجاد مدخلين متصادمين. وشهرة إحداها لا تعني أنها ما زالت قوية.",
+      "duration": 20.3
+    },
+    {
+      "id": "missing-semester-security-p04",
+      "template": "section",
+      "kicker": "القسم الثالث · مثال",
+      "kicker_en": "Section 3 · An example",
+      "title": "التجزئة في الطرفية",
+      "title_en": "Hashing in the shell",
+      "title_px": 84,
+      "code": "$ printf 'hello' | sha1sum\naaf4c61ddcc5e8a2dabede0f3b482cd9aea9434d\n$ printf 'hello' | sha1sum\naaf4c61ddcc5e8a2dabede0f3b482cd9aea9434d\n$ printf 'Hello' | sha1sum\nf7ff9e8b7bb2e09b70935a5d785e0cc5d9d0abf0",
+      "code_caption": "من الصفحة: المدخل نفسه يعطي التجزئة نفسها",
+      "reveal_at": "auto",
+      "narration": "مثال من الصفحة. نمرر النص إلى أداة التجزئة ثلاث مرات. المدخل نفسه يعطي التجزئة نفسها في المرتين الأوليين. وحرف كبير واحد يغيّر المخرج كله.",
+      "duration": 16.1
+    },
+    {
+      "id": "missing-semester-security-p05",
+      "template": "section",
+      "kicker": "القسم الرابع · أين تُستخدم",
+      "kicker_en": "Section 4 · Where it is used",
+      "title": "ثلاثة استخدامات",
+      "title_en": "Three uses",
+      "title_px": 84,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "تخزين موجّه بالمحتوى، فتجد الشيفرة باسم بصمتها",
+        "وملخص قصير لملف تنزّله من خادم لا تثق به",
+        "ووعد بالالتزام بقيمة قبل كشفها لاحقًا"
+      ],
+      "reveal_at": "auto",
+      "narration": "وأين تُستخدم؟ في تخزين موجّه بالمحتوى، فتجد الشيفرة باسم بصمتها. وفي ملخص قصير لملف تنزّله من خادم لا تثق به. وفي وعد بالالتزام بقيمة قبل كشفها.",
+      "duration": 16.9
+    },
+    {
+      "id": "missing-semester-security-p06",
+      "template": "section",
+      "kicker": "القسم الخامس · اشتقاق المفاتيح",
+      "kicker_en": "Section 5 · Key derivation",
+      "title": "بطيئة عن قصد",
+      "title_en": "Slow on purpose",
+      "title_px": 84,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "تحوّل عبارة مرور إلى مفتاح بطول ثابت",
+        "وبطئها عن قصد يُبطئ التخمين دون اتصال",
+        "ولكل مستخدم ملح عشوائي خاص به",
+        "ونخزّن ناتج الدالة مع الملح، لا كلمة المرور"
+      ],
+      "reveal_at": "auto",
+      "narration": "دوال اشتقاق المفاتيح تحوّل عبارة مرور إلى مفتاح. وبطئها عن قصد يبطئ التخمين دون اتصال. ولكل مستخدم ملح عشوائي. ونخزّن ناتج الدالة مع الملح، ولا نخزّن كلمة المرور.",
+      "duration": 18.6
+    },
+    {
+      "id": "missing-semester-security-p07",
+      "template": "section",
+      "kicker": "القسم السادس · التشفير المتماثل",
+      "kicker_en": "Section 6 · Symmetric",
+      "title": "مفتاح واحد للطرفين",
+      "title_en": "One key for both",
+      "title_px": 84,
+      "code": "keygen() -> key  (this function is randomized)\n\nencrypt(plaintext: array, key) -> array  (the ciphertext)\ndecrypt(ciphertext: array, key) -> array  (the plaintext)",
+      "code_caption": "من الصفحة: توليد مفتاح ثم تشفير وفك تشفير",
+      "reveal_at": "auto",
+      "narration": "في التشفير المتماثل مفتاح واحد. نولّد المفتاح مرة. ثم نشفّر به، ونفك التشفير بالمفتاح نفسه. ومن دون المفتاح يصعب استخراج النص الأصلي.",
+      "duration": 12.8
+    },
+    {
+      "id": "missing-semester-security-p08",
+      "template": "section",
+      "kicker": "القسم السابع · غير المتماثل",
+      "kicker_en": "Section 7 · Asymmetric",
+      "title": "مفتاحان ودوران",
+      "title_en": "Two keys, two roles",
+      "title_px": 84,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "مفتاح عام تشاركه، ومفتاح خاص تحتفظ به",
+        "ومثل قفل مفتوح تعطيه لصديقك، والمفتاح عندك",
+        "والتوقيع يُثبت أن الرسالة من صاحب المفتاح الخاص",
+        "والمشكلة الكبرى: ربط المفتاح العام بصاحبه"
+      ],
+      "reveal_at": "auto",
+      "narration": "وغير المتماثل مفتاحان: عام تشاركه، وخاص تحتفظ به. مثل قفل مفتوح تعطيه لصديقك. والتوقيع يُثبت أن الرسالة من صاحب المفتاح الخاص. والمشكلة الكبرى ربط المفتاح العام بصاحبه.",
+      "duration": 17.9
+    },
+    {
+      "id": "missing-semester-security-p09",
+      "template": "section",
+      "kicker": "القسم الثامن · المفاتيح في العمل",
+      "kicker_en": "Section 8 · SSH keys",
+      "title": "كيف يسجّلك الخادم",
+      "title_en": "How the server knows you",
+      "title_px": 84,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "مولّد المفاتيح يصنع زوجًا من إنتروبيا النظام",
+        "والخاص يُشفَّر على القرص بعبارة مرور",
+        "والخادم يحفظ العام في ملف المفاتيح المصرّح بها",
+        "ثم يتحداك برقم عشوائي، فتوقّعه، فيتحقق منه"
+      ],
+      "reveal_at": "auto",
+      "narration": "وعندما تولّد مفاتيحك، يُصنع زوج من إنتروبيا النظام. والخاص يُشفَّر على القرص بعبارة مرور. والخادم يحفظ العام. ثم يتحداك برقم عشوائي، فتوقّعه، فيتحقق منه.",
+      "duration": 18.8
+    },
+    {
+      "id": "missing-semester-security-p10",
+      "template": "takeaway",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "خمس عادات",
+      "title_en": "Five habits",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 18,
+      "items": [
+        "استخدم مدير كلمات مرور، ولا تُعد استخدام كلمة",
+        "وأضف عاملًا ثانيًا بمفتاح مادي لا برسالة نصية",
+        "وشفّر قرص حاسوبك المحمول كله",
+        "ولا تخترع تشفيرك الخاص دون تدريب",
+        "واحفظ مفتاحك الخاص مشفّرًا بعبارة مرور"
+      ],
+      "note": "دراسات الحالة: مديرو كلمات المرور، والمصادقة الثنائية، وتشفير القرص، والمراسلة الخاصة.",
+      "reveal_at": "auto",
+      "narration": "خمس عادات تبقى. استخدم مدير كلمات مرور. وأضف عاملًا ثانيًا بمفتاح مادي. وشفّر قرص حاسوبك. ولا تخترع تشفيرك الخاص. واحفظ مفتاحك الخاص مشفّرًا بعبارة مرور.",
+      "duration": 17.8
+    },
+    {
+      "id": "missing-semester-security-p11",
+      "template": "closing",
+      "eyebrow": "الختام",
+      "eyebrow_en": "The end",
+      "title": "بهذا يكتمل المقرر",
+      "title_en": "The course ends here",
+      "title_px": 84,
+      "byline": "ثلاث عشرة محاضرة · من الصدفة إلى الأمان",
+      "url": "/book/missing-semester/",
+      "note": "The Missing Semester — MIT (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
+      "reveal_at": "auto",
+      "narration": "بهذا يكتمل المقرر. ثلاثة عشر درسًا من الصدفة إلى الأمان. والأدوات تبقى، فارجع إليها كلما احتجت.",
+      "duration": 11.5
+    }
+  ]
+}

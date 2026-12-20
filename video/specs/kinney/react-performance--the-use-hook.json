@@ -46,7 +46,7 @@
    "kicker_en": "Old way",
    "title": "ثلاث حالات وأثر",
    "title_en": "Three states and an effect",
-   "code": "function UserProfile({ userId }) {\n  const [user, setUser] = useState(null);\n  const [loading, setLoading] = useState(true);\n  const [error, setError] = useState(null);\n\n  useEffect(() => {\n    fetchUser(userId).then(setUser).catch(setError).finally(() => setLoading(false));\n  }, [userId]);\n}",
+   "code": "function UserProfile({ userId }) {\n  const [user, setUser] = useState(null);\n  const [loading, setLoading] = useState(true);\n  const [error, setError] = useState(null);\n\n  useEffect(() => {\n    fetchUser(userId)\n      .then(setUser)\n      .catch(setError)\n      .finally(() => setLoading(false));\n  }, [userId]);\n}",
    "code_caption": "تحميل وخطأ وبيانات",
    "narration": "الطريقة القديمة تُدير ثلاث حالات وأثرًا: بيانات وتحميل وخطأ، مع ترتيب تحديثاتها. وهي تعمل، لكنها تكرّر الحالة نفسها في كل مكوّن يجلب بيانات، وتضع فرصة خطأ في كل تكرار. والحالة الثالثة التي تُنسى عادة هي الخطأ، فيظهر فراغ بلا تفسير حين يفشل الطلب.",
    "reveal_at": "auto",
@@ -91,7 +91,7 @@
    "title_px": 88,
    "byline": "القسم التالي · Suspense لجلب البيانات",
    "url": "/book/kinney/react-performance/suspense-for-data-fetching/",
-   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "note": "React Performance — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "للتعمّق في جلب البيانات بهذا الأسلوب، انتقل إلى Suspense لجلب البيانات.",
    "reveal_at": "auto",
    "duration": 7.3

@@ -1,7 +1,9 @@
 # -*- coding: utf-8 -*-
 """Shared look: design tokens, running head, page shell."""
 
+import json
 import os
+import re
 import re
 
 # scripts/video/theme.py -> the repository root, two levels up.
@@ -15,7 +17,12 @@ body{background:#f5efe3;color:#171a1f;font-family:"IBM Plex Sans Arabic",sans-se
 .stage{position:relative;width:1920px;height:1080px}
 .head{position:absolute;top:56px;right:96px;left:96px;display:flex;justify-content:space-between;
       align-items:baseline;font-size:23px;font-weight:500;color:#5f646d;
-      font-family:"IBM Plex Mono","IBM Plex Sans Arabic",sans-serif}
+      font-family:"IBM Plex Mono","IBM Plex Sans Arabic",sans-serif;gap:38px}
+/* A long left head used to eat the space between the two halves: on ocaml ch27 the largest
+   gap in the line was 20px and the halves sat jammed together, where ch26 has a 38px gutter.
+   The gutter is now a floor: the left half shrinks and clips rather than crossing it. */
+.head .l{min-width:0;white-space:nowrap}
+.head > div:last-child{flex:0 0 auto;white-space:nowrap}
 .title-en{font-family:"IBM Plex Mono","IBM Plex Sans Arabic",sans-serif;font-weight:500;
       color:#5f646d;direction:ltr;white-space:nowrap;text-align:right}
 .hrule{position:absolute;top:106px;right:96px;left:96px;height:1px;background:#d8cbb4;opacity:.85}
@@ -30,7 +37,7 @@ h1{font-family:"IBM Plex Sans Arabic";font-weight:600;line-height:1.28}
 .mono{font-family:"IBM Plex Mono";direction:ltr}
 .jade{color:#14524a}.rubric{color:#a6201e}.brass{color:#8a6a1f}
 .stat .v{font-family:"IBM Plex Mono";color:#14524a;line-height:1.05;direction:ltr;text-align:right}
-.stat .k{font-size:22px;color:#5f646d;margin-top:4px}
+.stat .k{font-size:28px;color:#4c525c;margin-top:4px}
 .row{display:flex}
 .row .stat{flex:1;padding-right:36px;border-right:1px solid #d8cbb4}
 .row .stat:first-child{border-right:none;padding-right:0}
@@ -102,6 +109,61 @@ def _require_latin(value, field):
     return value
 
 
+_FIT_CACHE = {}
+
+HEAD_FIT_HTML = """<!doctype html><html dir="rtl" lang="ar"><head><meta charset="utf-8">
+<style>%s</style></head><body><div class="stage"><div class="head">
+<div class="l"><bdi dir="ltr">%s</bdi></div><div><bdi dir="ltr">%s</bdi></div></div></div>
+<script>(function(){
+  var head = document.querySelector(".head");
+  var left = head.children[0].getBoundingClientRect().width;
+  var right = head.children[1].getBoundingClientRect().width;
+  document.documentElement.setAttribute("data-fit", JSON.stringify(
+    {left: Math.round(left), right: Math.round(right), box: head.clientWidth}));
+})();</script></body></html>"""
+
+
+def fit_head(left, right, start=23, floor=17, gutter=38):
+    """The largest head size, from start down to floor, at which both fields fit.
+
+    A long left field used to eat the gutter, and the first fix let it clip instead - which
+    deleted words off the frame a viewer reads first. Neither is acceptable, so the type steps
+    down until the full string fits beside the right field with the gutter intact, and only a
+    string that still does not fit at the floor is shortened, at its colon.
+
+    The fit is measured in the browser that will draw it: a width worked out in Python is an
+    estimate, and estimates are what put a 1933px h1 off the edge of a card. One probe per
+    distinct pair of head strings, cached, so a book pays for its head once.
+    """
+    key = (left, right, start, floor, gutter)
+    if key in _FIT_CACHE:
+        return _FIT_CACHE[key]
+    import render  # lazy: render imports this module
+    import tempfile
+    px = start
+    while px >= floor:
+        css = CSS.replace("font-size:23px", "font-size:%dpx" % px).replace("gap:38px", "gap:%dpx" % gutter)
+        work = tempfile.mkdtemp(prefix="headfit-")
+        path = os.path.join(work, "fit.html")
+        with open(path, "w", encoding="utf-8") as fh:
+            fh.write(HEAD_FIT_HTML % (css, left, right))
+        res = render._chrome(["--dump-dom", "--virtual-time-budget=1500",
+                              "--window-size=%d,%d" % (1920, 1080), "file://" + path])
+        match = re.search(r'data-fit="([^"]*)"', res.stdout)
+        if match:
+            raw = match.group(1).replace("&quot;", '"')
+            try:
+                fit = json.loads(raw)
+                if fit["left"] + fit["right"] + gutter <= fit["box"]:
+                    _FIT_CACHE[key] = px
+                    return px
+            except ValueError:
+                pass
+        px -= 1
+    _FIT_CACHE[key] = floor
+    return floor
+
+
 def page(body, state, extra="", head_right=DEFAULT_HEAD_RIGHT,
          head_left=DEFAULT_HEAD_LEFT, fonts_href=None):
     """The 1920x1080 stage. state "A" hides .late, state "B" shows it."""
@@ -114,6 +176,20 @@ def page(body, state, extra="", head_right=DEFAULT_HEAD_RIGHT,
     # render probe, 20 Dec 2026). The isolate makes each field its own left-to-right
     # run, so the mark stays with the sentence that asks the question, and the Arabic
     # parenthetical inside it stays its own right-to-left run.
+    # The head steps its type down until both fields fit beside each other with the gutter
+    # intact. Clipping was the first fix and it deleted the gloss off ch27's frame; a smaller
+    # head keeps every word and is what a reader can still read.
+    # A gloss that carries Arabic guillemets renders its closing paren outside them - the
+    # bidi run reorders the two pairs and the tail reads \u00ab\u00bb)( - because the guillemets and
+    # the bracket around them fall into one run. Each quoted run is isolated instead, so the
+    # bracket stays outside the quote and the words are untouched: the fix that worked on the
+    # closing note, applied to the head.
+    head_left = re.sub(r"\u00ab([^\u00bb]*)", "\u2068\u00ab\\1", head_left) + ""
+    head_left = re.sub(r"(\u00ab[^\u2069]*)\u00bb", "\\1\u00bb\u2069", head_left)
+    head_right = re.sub(r"\u00ab([^\u00bb]*)", "\u2068\u00ab\\1", head_right)
+    head_right = re.sub(r"(\u00ab[^\u2069]*)\u00bb", "\\1\u00bb\u2069", head_right)
+    head_px = fit_head(head_left, head_right)
+    extra = ".head{font-size:%dpx}" % head_px + (extra or "")
     head = HEAD_TMPL.format(left='<bdi dir="ltr">%s</bdi>' % head_left,
                             right='<bdi dir="ltr">%s</bdi>' % head_right)
     if fonts_href is None:

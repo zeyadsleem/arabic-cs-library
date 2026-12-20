@@ -55,7 +55,7 @@ def rows():
     budget = gate.load_budget()
     recorded = gate.load_recorded()
     out = []
-    for path in sorted(glob.glob(os.path.join(REPO, "video/specs/*/*.json"))):
+    for path in sorted(glob.glob(os.path.join(REPO, "video/specs/**/*.json"), recursive=True)):
         try:
             with open(path, encoding="utf-8") as handle:
                 spec = json.load(handle)

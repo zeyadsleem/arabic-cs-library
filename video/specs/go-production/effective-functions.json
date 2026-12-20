@@ -1,0 +1,169 @@
+{
+ "id": "go-production/effective-functions",
+ "book": "go-production",
+ "title": "Functions and return values (الدوال والتخصيص)",
+ "head_left": "Production grade Go from scratch (من الصفر إلى الإنتاج)",
+ "head_right": "Episode 25 · Functions and return values (الحلقة الخامسة والعشرون: الدوال والتخصيص)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 8.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "Production grade Go from scratch",
+   "eyebrow_en": "",
+   "title": "الدوال والتخصيص",
+   "title_en": "Functions and return values",
+   "title_px": 112,
+   "byline": "الحلقة الخامسة والعشرون · سبع وثلاثون حلقة",
+   "lede": "الحلقة الخامسة والعشرون: قيمة وخطأ معًا، وأداتان للتخصيص لا تُخلطان.",
+   "stats": [
+    {
+     "value": "2",
+     "label": "قيمة وخطأ في التوقيع"
+    },
+    {
+     "value": "2",
+     "label": "أداتان للتخصيص"
+    },
+    {
+     "value": "3",
+     "label": "أنواع للتهيئة فقط"
+    }
+   ],
+   "id": "go-production-effective-functions-p01",
+   "reveal_at": "auto",
+   "narration": "الحلقة الخامسة والعشرون تبدأ من سؤال: لماذا تُعيد الدالة في Go قيمتين؟ لأن اللغات التي تُشير إلى الفشل برمز خاص تُجبر المستدعي على التحقق من كل نداء بطريقة مختلفة. أما هنا فالتوقيع نفسه يعلن الاحتمالين، والخطأ قيمة تُعاد وتُعالج.",
+   "item_px": 34,
+   "item_pad": 18,
+   "duration": 26.9
+  },
+  {
+   "template": "section",
+   "kicker": "التوقيع",
+   "kicker_en": "The signature",
+   "title": "القيمة والخطأ",
+   "title_en": "The value and the error",
+   "title_px": 96,
+   "items": [
+    "القيمة والخطأ في توقيع واحد",
+    "المستدعي يعرف أين يبحث",
+    "لا شيء يحدث خلف ظهرك"
+   ],
+   "id": "go-production-effective-functions-p02",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "التوقيع نفسه يعلن الاحتمالين: قيمة تُعاد وخطأ معها. وهذا هو الفرق الجوهري عن الاستثناءات، إذ لا شيء يحدث خلف ظهرك، فالخطأ قيمة تُعاد ويجب أن تُعالج. والمستدعي يعرف دائمًا أين يبحث عن الخطأ، ويستطيع أن يقرّر المسار فورًا بعد النداء.",
+   "duration": 27.59
+  },
+  {
+   "template": "section",
+   "kicker": "التسمية",
+   "kicker_en": "Naming",
+   "title": "الإرجاع المسمّى",
+   "title_en": "Named returns",
+   "title_px": 96,
+   "items": [
+    "تُهيّأ قبل التنفيذ",
+    "عودة مجرّدة تُخفي ما يُعاد",
+    "الصريح أوضح في دالة طويلة"
+   ],
+   "id": "go-production-effective-functions-p03",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "يمكن تسمية قيم الإرجاع فتُهيّأ بقيمها الصفرية قبل التنفيذ، ويمكن أن تنتهي الدالة بعودة مجرّدة. والوثيقة تعرضها ثم ينصح الفيديو بتجنّبها، والسبب عملي: في دالة طويلة تُخفي العودة المجرّدة ما يُعاد، ويصبح على القارئ أن يتتبّع القيم من أول الدالة، والأنواع في التوقيع مع عودة صريحة أوضح.",
+   "duration": 32.41
+  },
+  {
+   "template": "section",
+   "kicker": "التخصيص",
+   "kicker_en": "Allocation",
+   "title": "أداتان مختلفتان",
+   "title_en": "Two different tools",
+   "title_px": 96,
+   "items": [
+    "أداة لأي نوع تُعيد مؤشرًا",
+    "أداة للثلاثة التي تبدأ بلا قيمة",
+    "الخلط بينهما مصدر ارتباك دائم"
+   ],
+   "id": "go-production-effective-functions-p04",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "أداتان مختلفتان والخلط بينهما مصدر ارتباك دائم. الأولى تُخصّص ذاكرة لأي نوع وتهيّئها بقيمتها الصفرية وتُعيد مؤشرًا. والثانية لا تعمل إلا على القطاعات والقوائم والقنوات، والسبب أن قيمتها الصفرية غير صالحة للاستخدام فتحتاج إلى تهيئة حقيقية داخلية. والقاعدة أنّ الأولى لأي نوع والثانية للثلاثة فقط.",
+   "duration": 31.03
+  },
+  {
+   "template": "section",
+   "kicker": "الباني",
+   "kicker_en": "The constructor",
+   "title": "القيمة الصفرية ليست دائمًا صالحة",
+   "title_en": "The zero value is not always valid",
+   "title_px": 80,
+   "items": [
+    "دالة إنشاء تتحقّق أولًا",
+    "تُعيد النوع وخطأً معًا",
+    "الاسم يبدأ بكلمة إنشاء"
+   ],
+   "id": "go-production-effective-functions-p05",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "لأن القيمة الصفرية ليست دائمًا حالة صالحة، تُكتب دالة إنشاء تتحقّق من المدخلات قبل بناء القيمة، وتُعيد النوع وخطأً معًا. وهذا هو النمط الذي تراه في كل مشروع Go تقريبًا: دالة إنشاء اسمها يبدأ بكلمة إنشاء، تُعيد مؤشرًا إلى النوع أو خطأً يشرح سبب الفشل.",
+   "duration": 31.03
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "Takeaway",
+   "title": "تخصيص أم تهيئة",
+   "title_en": "Allocate or initialise",
+   "title_px": 96,
+   "items": [
+    "التخصيص لأي نوع",
+    "التهيئة للثلاثة فقط",
+    "مؤشر إلى قطاع بلا قيمة عديم الفائدة"
+   ],
+   "id": "go-production-effective-functions-p06",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "القاعدة التي تُحفظ: التخصيص لأي نوع، والتهيئة للثلاثة فقط. وتخصيص قطاع بالأداة الأولى ممكن نحويًا لكنه عديم الفائدة، لأنه يُعيد مؤشرًا إلى قطاع بلا قيمة. ومن يخلط بين الأداتين يكتب شيفرة تعمل في بعض الحالات وتُوقف البرنامج في غيرها.",
+   "duration": 26.9
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التهيئة والطرائق والتزامن",
+   "title_en": "Initialization, Methods and Concurrency",
+   "title_px": 80,
+   "byline": "القسم التالي · التهيئة والطرائق والتزامن",
+   "url": "/book/go-production/go/effective-methods-concurrency",
+   "note": "Production grade Go from scratch — Sriniously (YouTube playlist) (المصدر لا يذكر ترخيصًا)",
+   "id": "go-production-effective-functions-p07",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18,
+   "narration": "فإن أردت أن تعرف كيف تُهيّأ الحزم وتُكتب الطرائق والتزامن اصطلاحيًا، فالحلقة التالية تكمل الوثيقة.",
+   "duration": 10.34
+  }
+ ],
+ "provenance": {
+  "page": "content/go-production/go--effective-functions.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

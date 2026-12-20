@@ -1,39 +1,224 @@
 {
-  "id": "pgexercises/basic--index",
-  "book": "pgexercises",
-  "title": "Simple SQL Queries (استعلامات SQL بسيطة)",
-  "head_left": "PGExercises (تمارين PostgreSQL التفاعلية)",
-  "head_right": "Category 1 · Simple SQL Queries (الفئة الأولى: استعلامات SQL بسيطة)",
-  "voice": {
-    "name": "Achird",
-    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ "id": "pgexercises/basic--index",
+ "book": "pgexercises",
+ "title": "Simple SQL Queries (استعلامات SQL بسيطة)",
+ "head_left": "PGExercises (تمارين PostgreSQL التفاعلية)",
+ "head_right": "Category 1 · Simple SQL Queries (الفئة الأولى: استعلامات SQL بسيطة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "scenes": [
+  {
+   "template": "section",
+   "kicker": "الفئة 1 · تمارين PostgreSQL",
+   "kicker_en": "Category 1 · Simple SQL Queries",
+   "title": "استعلامات SQL بسيطة",
+   "title_en": "Simple SQL Queries",
+   "title_px": 96,
+   "item_px": 32,
+   "item_pad": 16,
+   "items": [
+    "عبارتا select و where",
+    "تعبيرات case",
+    "عمليات union",
+    "ونقطة انطلاق نحو الفئات الأصعب"
+   ],
+   "narration": "الفئة الأولى من تمارين PostgreSQL: استعلامات SQL بسيطة. عبارتا select و where، وتعبيرات case، وعمليات union، ونقطة انطلاق نحو الفئات الأصعب.",
+   "reveal_at": "auto",
+   "id": "pgx-b-p01",
+   "duration": 27.75
   },
-  "fps": 30,
-  "size": [
-    1920,
-    1080
-  ],
-  "scenes": [
-    {
-      "template": "closing",
-      "id": "pgexercises-basic-closing",
-      "eyebrow": "التالي",
-      "eyebrow_en": "Next",
-      "title": "عمليات الربط والاستعلامات الفرعية",
-      "title_en": "Joins and Subqueries",
-      "title_px": 84,
-      "byline": "الفصل الثاني · عمليات الربط والاستعلامات الفرعية",
-      "url": "/book/pgexercises/joins/index/",
-      "note": "تمارين PostgreSQL التفاعلية — Alisdair Owens (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
-      "reveal_at": "auto",
-      "narration": "في الفصل التالي ننتقل إلى عمليات الربط والاستعلامات الفرعية: كيف نجمع جداول عدة في نتيجة واحدة، ونضع استعلامًا داخل استعلام. تابع معنا."
-    }
-  ],
-  "provenance": {
-    "page": "content/pgexercises/basic--index.md",
-    "reconstructed": "closing-card only",
-    "read_from": "the closing card appended to the served pgexercises--basic--index.mp4 and delivered as pgexercises--basic--index-v2.mp4, read at stream duration minus 0.4 s (254.750 s of 255.150 s); frame frames-served/pg-basic-new.png",
-    "rebuild_guard": "Closing-card-only spec for a page whose card lived only inside its clip: the served film ended on its takeaway with no closing surface and no credit line on a CC BY-SA 3.0 book, so no gate could see it. Head strip, title, title_en, title_px, byline, url and note are what the delivered card prints, read off that frame. The destination's Arabic and English names are the ones its own page carries (content/pgexercises/joins--index.md title), and its chapter number is the book's own order, the same order the sibling closing cards print. fps, size and voice are the book's sibling values; no narration, duration or audio reference is asserted: the card was appended to the served audio, not re-rendered with it."
+  {
+   "template": "section",
+   "kicker": "الكلمة الأساسية",
+   "kicker_en": "The basic building block",
+   "title": "من أين يبدأ الاستعلام",
+   "title_en": "select ... from",
+   "title_px": 88,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "select تختار الأعمدة",
+    "from تحدد الجدول",
+    "cd مخطط يجمع معلومات مترابطة",
+    "والنجمة تعني كل الأعمدة"
+   ],
+   "code": "select * from cd.facilities;",
+   "code_caption": "أول استعلام في الفئة",
+   "narration": "كل استعلام يبدأ من الكلمتين: select تختار الأعمدة، و from تحدد الجدول. وهنا الجدول cd، وهو مخطط يجمع معلومات مترابطة، والنجمة تعني كل الأعمدة.",
+   "reveal_at": "auto",
+   "id": "pgx-b-p02",
+   "duration": 31.0
   },
-  "version": 1
+  {
+   "template": "section",
+   "kicker": "عادة أفضل",
+   "kicker_en": "A habit worth keeping",
+   "title": "سمِّ الأعمدة",
+   "title_en": "Name the columns",
+   "title_px": 88,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "قائمة أسماء مفصولة بفواصل",
+    "قاعدة البيانات تعيد ما طلبته فقط",
+    "لا تفترض أن الأعمدة ثابتة"
+   ],
+   "code": "select name, membercost from cd.facilities;",
+   "narration": "عادة أفضل: سمِّ الأعمدة التي تريدها، قائمة أسماء مفصولة بفواصل. فقاعدة البيانات تعيد ما طلبته فقط، ولا تفترض أن الأعمدة ثابتة.",
+   "reveal_at": "auto",
+   "id": "pgx-b-p03",
+   "duration": 27.0
+  },
+  {
+   "template": "section",
+   "kicker": "تصفية الصفوف",
+   "kicker_en": "Filtering rows",
+   "title": "where تصفي",
+   "title_en": "where filters",
+   "title_px": 88,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "from تبني الصفوف المرشّحة",
+    "where تختار منها ما يهمك",
+    "هنا: المرافق التي تتقاضى رسمًا"
+   ],
+   "code": "select * from cd.facilities where membercost > 0;",
+   "narration": "from تبني الصفوف المرشّحة، و where تختار منها ما يهمك. وهنا نختار المرافق التي تتقاضى رسمًا.",
+   "reveal_at": "auto",
+   "id": "pgx-b-p04",
+   "duration": 22.25
+  },
+  {
+   "template": "section",
+   "kicker": "شرطان أو أكثر",
+   "kicker_en": "Two conditions or more",
+   "title": "دمج الشروط",
+   "title_en": "and, or",
+   "title_px": 88,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "AND: الشرطان معًا",
+    "OR: أحدهما يكفي",
+    "تقاطع أعمدة مختارة وصفوف مصفّاة"
+   ],
+   "code": "select facid, name from cd.facilities\nwhere membercost > 0\n  and membercost < monthlymaintenance/50.0;",
+   "narration": "لدمج شرطين: AND يعني أن الشرطين معًا، و OR يعني أن أحدهما يكفي. والنتيجة تقاطع أعمدة مختارة وصفوف مصفّاة.",
+   "reveal_at": "auto",
+   "id": "pgx-b-p05",
+   "duration": 24.5
+  },
+  {
+   "template": "section",
+   "kicker": "مطابقة الأنماط",
+   "kicker_en": "Pattern matching",
+   "title": "like و in",
+   "title_en": "LIKE and IN",
+   "title_px": 88,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "% تطابق أي نص",
+    "_ تطابق محرفًا واحدًا",
+    "IN يأخذ قائمة قيم محتملة",
+    "وقائمة القيم جدول بعمود واحد"
+   ],
+   "code": "select * from cd.facilities\nwhere name like '%Tennis%';",
+   "narration": "لمطابقة الأنماط: علامة النسبة المئوية تطابق أي نص، والشرطة السفلية تطابق محرفًا واحدًا. و IN يأخذ قائمة قيم محتملة، وقائمة القيم جدول بعمود واحد.",
+   "reveal_at": "auto",
+   "id": "pgx-b-p06",
+   "duration": 35.75
+  },
+  {
+   "template": "section",
+   "kicker": "التصنيف",
+   "kicker_en": "Bucketing rows",
+   "title": "case تصنّف",
+   "title_en": "case ... when ... end",
+   "title_px": 88,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "كل صف يدخل فئة واحدة",
+    "بين select و from أي تعبير",
+    "as يسمّي العمود الناتج"
+   ],
+   "code": "select name,\n  case when monthlymaintenance > 100\n    then 'expensive' else 'cheap' end as cost\nfrom cd.facilities;",
+   "narration": "case تصنّف: كل صف يدخل فئة واحدة. وهي تعبير يوضع بين select و from، و as يسمّي العمود الناتج.",
+   "reveal_at": "auto",
+   "id": "pgx-b-p07",
+   "duration": 28.75
+  },
+  {
+   "template": "section",
+   "kicker": "ثلاث كلمات أخرى",
+   "kicker_en": "Three more words",
+   "title": "ترتيب وإزالة تكرار",
+   "title_en": "distinct, order by, limit",
+   "title_px": 88,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "distinct تزيل التكرار",
+    "ترتيب النتائج",
+    "limit تقطع",
+    "union تدمج نتائج استعلامين"
+   ],
+   "code": "select distinct surname from cd.members\norder by surname\nlimit 10;",
+   "narration": "ثلاث كلمات أخرى: distinct تزيل التكرار، و order by ترتب النتائج، و limit تقطع. و union تدمج نتائج استعلامين.",
+   "reveal_at": "auto",
+   "id": "pgx-b-p08",
+   "duration": 28.25
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة الفئة",
+   "eyebrow_en": "What stays with you",
+   "title": "خمس كلمات تكفي",
+   "title_en": "The whole base",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 17,
+   "items": [
+    "select تختار الأعمدة",
+    "from تبني الصفوف و where تصفيها",
+    "case تصنّف و union تدمج",
+    "والدوال التجميعية تعيد قيمة واحدة"
+   ],
+   "note": "الدالة التجميعية مثل max تأخذ مجموعة صفوف وتُخرج قيمة قياسية واحدة. وهذا باب الفئة الثالثة.",
+   "narration": "خلاصة الفئة: select تختار الأعمدة، و from تبني الصفوف و where تصفيها. و case تصنّف و union تدمج، والدوال التجميعية تعيد قيمة واحدة.",
+   "reveal_at": "auto",
+   "id": "pgx-b-p09",
+   "duration": 24.5
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "عمليات الربط والاستعلامات الفرعية",
+   "title_en": "Joins and Subqueries",
+   "title_px": 84,
+   "byline": "الفصل الثاني · عمليات الربط والاستعلامات الفرعية",
+   "url": "/book/pgexercises/joins/index/",
+   "note": "تمارين PostgreSQL التفاعلية — Alisdair Owens (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+   "narration": "الفصل التالي: عمليات الربط والاستعلامات الفرعية.",
+   "reveal_at": "auto",
+   "id": "pgx-b-p10",
+   "duration": 5.5
+  }
+ ],
+ "provenance": {
+  "page": "content/pgexercises/basic--index.md",
+  "read_from": "the served film pgexercises--basic--index-v2.mp4, read frame by frame at 4 fps: nine card states and one closing card, boundaries from the frame-to-frame difference, every card's text read off its own frame",
+  "rebuild_guard": "Scenes and durations are the film's own: 10 scenes summing 255.25 s against a 255.27 s stream. The card text is what each frame prints, not the page's prose."
+ },
+ "version": 2
 }

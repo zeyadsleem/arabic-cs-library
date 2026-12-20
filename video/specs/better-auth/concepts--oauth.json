@@ -1,0 +1,184 @@
+{
+  "id": "better-auth/concepts/oauth",
+  "book": "better-auth",
+  "title": "OAuth (بروتوكول OAuth)",
+  "head_left": "Better Auth — مصادقة شاملة لـ TypeScript",
+  "head_right": "Concepts (فصلاً فصلاً · المفاهيم)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 8.0
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "المفاهيم",
+      "eyebrow_en": "Concepts",
+      "title": "بروتوكول OAuth",
+      "title_en": "OAuth",
+      "title_px": 96,
+      "byline": "Better Auth · Bereket Engida",
+      "lede": "مزوّدون اجتماعيون، وربط حساب، ورموز وصول ونطاقات.",
+      "stats": [
+        {
+          "value": "3",
+          "label": "خطوات"
+        },
+        {
+          "value": "2",
+          "label": "رمز"
+        }
+      ],
+      "id": "better-auth-concepts-oauth-p01",
+      "reveal_at": "auto",
+      "item_px": 34,
+      "item_pad": 18,
+      "narration": "OAuth هو البروتوكول الذي يجعل الدخول عبر Google أو GitHub ممكنًا بلا أن تُعرف كلمة مرور المستخدم عندك. والصفحة تعرض تهيئة المزوّدين، ثم مسار الدخول، ثم ربط الحساب، ثم الرموز التي تُتيح لك أن تنادي خدمات المزوّد.",
+      "duration": 25.52
+    },
+    {
+      "template": "section",
+      "kicker": "التهيئة",
+      "kicker_en": "Config",
+      "title": "مزوّد ومعرّف",
+      "title_en": "Provider and id",
+      "title_px": 96,
+      "items": [
+        "معرّف وسرّ",
+        "وعنوان عودة",
+        "مسجَّل عند المزوّد"
+      ],
+      "id": "better-auth-concepts-oauth-p02",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "كل مزوّد يحتاج معرّفًا وسرًّا وعنوان عودة، وهذه الثلاثة تُسجَّل عند المزوّد نفسه. وعنوان العودة هو أكثر ما يُخطأ فيه، لأنه يجب أن يطابق ما سُجِّل حرفًا بحرف، وأي فرق في المسار يُنتج رفضًا لا يقول سببه.",
+      "duration": 25.52
+    },
+    {
+      "template": "section",
+      "kicker": "الدخول",
+      "kicker_en": "Sign in",
+      "title": "توجيه وعودة",
+      "title_en": "Out and back",
+      "title_px": 96,
+      "items": [
+        "توجيه إلى المزوّد",
+        "وموافقة المستخدم",
+        "وعودة برمز"
+      ],
+      "id": "better-auth-concepts-oauth-p03",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "الدخول يبدأ بتوجيه المستخدم إلى صفحة المزوّد، فيوافق على ما يُطلب منه، ثم يعود إلى تطبيقك برمز. والرمز لا يُستعمل وحده، بل يُبادَل عند الخادم ببيانات المستخدم، ولهذا لا يُعتمد على ما يرسله المتصفح في هذه الرحلة.",
+      "duration": 25.52
+    },
+    {
+      "template": "section",
+      "kicker": "الربط",
+      "kicker_en": "Linking",
+      "title": "حسابان لشخص",
+      "title_en": "Two accounts, one person",
+      "title_px": 96,
+      "items": [
+        "ربط بحساب قائم",
+        "أو إنشاء جديد",
+        "والتحقق من البريد"
+      ],
+      "id": "better-auth-concepts-oauth-p04",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "حين يدخل مستخدم بمزوّد جديد قد يكون له حساب قائم بالبريد نفسه. والربط يصل الاثنين بدلًا من إنشاء ثالث، وهذا القرار يحتاج تحققًا من البريد، لأن الربط بلا تحقق يسمح لمن يضبط بريدًا غير موثّق أن يستولي على حساب غيره.",
+      "duration": 27.59
+    },
+    {
+      "template": "section",
+      "kicker": "الرموز",
+      "kicker_en": "Tokens",
+      "title": "رمز ووصول",
+      "title_en": "Tokens and access",
+      "title_px": 96,
+      "items": [
+        "رمز للوصول",
+        "ورمز للتحديث",
+        "ونطاقات تحدّ الصلاحية"
+      ],
+      "id": "better-auth-concepts-oauth-p05",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "بعد الدخول يُحفظ رمز وصول يُستخدم لمناداة خدمات المزوّد، ورمز تحديث يُستبدل به الأول حين ينتهي. والنطاقات تحدّد ما يُسمح لك بقراءته، ولهذا تُطلب نطاقات أقل ما تحتاج، فكل نطاق زائد يُقلّل ثقة المستخدم ويوسّع ما قد يُفقد.",
+      "duration": 26.21
+    },
+    {
+      "template": "section",
+      "kicker": "التحقق",
+      "kicker_en": "Verify",
+      "title": "بيانات المزوّد",
+      "title_en": "The provider's data",
+      "title_px": 96,
+      "items": [
+        "لا تُقبل بلا فحص",
+        "والبريد قد لا يكون موثّقًا",
+        "والحساب قد يكون قديمًا"
+      ],
+      "id": "better-auth-concepts-oauth-p06",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "بيانات المزوّد لا تُقبل كما هي: قد يكون البريد غير موثّق عنده، أو قديمًا لم يُحدَّث. ولهذا يُتحقَّق من الحقول التي تبني عليها قرارك، ومنها هل البريد موثّق، وقبل أي ربط أو منح صلاحية.",
+      "duration": 23.45
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "الخلاصة",
+      "eyebrow_en": "Takeaway",
+      "title": "المزوّد يثبت الهوية",
+      "title_en": "The provider proves identity",
+      "title_px": 96,
+      "items": [
+        "معرّف وعنوان عودة",
+        "ورمز يُبادَل عند الخادم",
+        "وربط لا بلا تحقق"
+      ],
+      "id": "better-auth-concepts-oauth-p07",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 22,
+      "narration": "الخلاصة أن OAuth يثبت الهوية عند طرف ثالث، وأن الطريق الآمن هو تبادل الرمز عند الخادم لا في المتصفح. والربط بين حسابين يحتاج تحققًا، والنطاقات تُطلب بقدر الحاجة، وبهذه الثلاثة يصير الدخول الاجتماعي ميزة لا ثغرة.",
+      "duration": 24.83
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الإضافات",
+      "title_en": "Plugins",
+      "title_px": 96,
+      "byline": "الصفحة التالية · الإضافات",
+      "url": "/book/better-auth/concepts/plugins/",
+      "note": "Better Auth — مصادقة شاملة لـ TypeScript — Bereket Engida (MIT) · الترجمة العربية · github.com/better-auth/better-auth/blob/main/LICENSE",
+      "id": "better-auth-concepts-oauth-closing",
+      "reveal_at": "auto",
+      "item_px": 34,
+      "item_pad": 18,
+      "narration": "بعد المزوّدين الخارجيين ننتقل إلى الإضافات التي توسّع المكتبة نفسها.",
+      "duration": 6.9
+    }
+  ],
+  "provenance": {
+    "page": "content/better-auth/concepts--oauth.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1
+}

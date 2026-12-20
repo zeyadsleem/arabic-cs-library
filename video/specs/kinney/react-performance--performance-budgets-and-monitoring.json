@@ -26,6 +26,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--performance-budgets-and-monitoring-p01",
+      "duration": 25.52,
       "kicker": "الاقتران",
       "kicker_en": "The pairing",
       "items": [
@@ -41,6 +42,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--performance-budgets-and-monitoring-p02",
+      "duration": 22.76,
       "kicker": "الأهداف",
       "kicker_en": "The targets",
       "items": [
@@ -56,6 +58,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--performance-budgets-and-monitoring-p03",
+      "duration": 31.03,
       "kicker": "الفرض",
       "kicker_en": "Enforcement",
       "items": [
@@ -71,6 +74,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--performance-budgets-and-monitoring-p04",
+      "duration": 27.59,
       "kicker": "المراقبة",
       "kicker_en": "Monitoring",
       "items": [
@@ -86,6 +90,7 @@
     {
       "template": "closing",
       "id": "kinney-react-performance--performance-budgets-and-monitoring-p05",
+      "duration": 8.28,
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "دليل تنفيذ اختبارات الأداء",

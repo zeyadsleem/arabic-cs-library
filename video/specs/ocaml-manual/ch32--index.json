@@ -3,7 +3,7 @@
  "book": "ocaml-manual",
  "title": "32 The unix library: Unix system calls (مكتبة unix: نداءات نظام Unix)",
  "head_left": "The OCaml Manual (دليل اللغة)",
- "head_right": "Chapter 32 · The unix library: Unix system calls (الفصل الثاني والثلاثون)",
+ "head_right": "Chapter 32 · The unix library: Unix system calls (الفصل الثاني والثلاثون: مكتبة unix: نداءات نظام Unix)",
  "voice": {
   "name": "Achird",
   "register": "فصحى تعليمية هادئة"

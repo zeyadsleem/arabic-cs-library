@@ -1,0 +1,169 @@
+{
+ "id": "go-production/structs-and-arrays",
+ "book": "go-production",
+ "title": "Structs and Arrays (البنى والمصفوفات)",
+ "head_left": "Production grade Go from scratch (من الصفر إلى الإنتاج)",
+ "head_right": "Episode 11 · Structs and Arrays (الحلقة الحادية عشرة: البنى والمصفوفات)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 8.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "Production grade Go from scratch",
+   "eyebrow_en": "",
+   "title": "البنى والمصفوفات",
+   "title_en": "Structs and Arrays",
+   "title_px": 112,
+   "byline": "الحلقة الحادية عشرة · سبع وثلاثون حلقة",
+   "lede": "الحلقة الحادية عشرة: النوع الذي ستستخدمه أكثر من غيره، وأربع طرق لتهيئته.",
+   "stats": [
+    {
+     "value": "4",
+     "label": "طرق للتهيئة"
+    },
+    {
+     "value": "1",
+     "label": "قاعدة للحقول"
+    },
+    {
+     "value": "0",
+     "label": "تغيير لحجم المصفوفة"
+    }
+   ],
+   "id": "go-production-structs-and-arrays-p01",
+   "reveal_at": "auto",
+   "narration": "الحلقة الحادية عشرة تعرّف البنية: نوع يجمع حقولًا من أنواع مختلفة تحت اسم واحد، وهو النوع الذي ستستخدمه أكثر من أي نوع آخر في الباك-إند. كل طلب من الواجهة يُفكّ إلى بنية، وكل صف من قاعدة البيانات يُقرأ في بنية، وكل استجابة تُبنى من بنية.",
+   "item_px": 34,
+   "item_pad": 18,
+   "duration": 31.03
+  },
+  {
+   "template": "section",
+   "kicker": "التعريف",
+   "kicker_en": "The definition",
+   "title": "حقول تحت اسم واحد",
+   "title_en": "Fields under one name",
+   "title_px": 96,
+   "items": [
+    "حقول متشابهة في سطر واحد",
+    "البنية أساس كل طلب واستجابة",
+    "كل صف من القاعدة يُقرأ فيها"
+   ],
+   "id": "go-production-structs-and-arrays-p02",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "البنية نوع تجميعي يجمع حقولًا من أنواع مختلفة تحت اسم واحد، والحقول المتشابهة في النوع تُكتب في سطر واحد. وهي النوع الذي ستستخدمه أكثر من أي نوع آخر في الباك-إند، لأن الطلب والصف والاستجابة كلها تُصاغ بها، ولا يكاد يخلو منها ملف في مشروع حقيقي.",
+   "duration": 31.03
+  },
+  {
+   "template": "section",
+   "kicker": "التهيئة",
+   "kicker_en": "Initialising",
+   "title": "أربع طرق",
+   "title_en": "Four ways",
+   "title_px": 104,
+   "items": [
+    "بالترتيب، وتتغيّر مع ترتيب الحقول",
+    "بالأسماء، وهي المفضّلة في المشاريع",
+    "بمؤشر: النوع يختلف لا القيمة"
+   ],
+   "id": "go-production-structs-and-arrays-p03",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "التهيئة أربع طرق: بالترتيب، وهي هشّة لأنها تتغيّر مع أي تعديل في ترتيب الحقول، وبالأسماء وهي المفضّلة في المشاريع الكبيرة، وبلا حقول فتبقى كلها على قيمها الصفرية، وبمؤشر فتُعيد عنوانًا إلى البنية، وهذا فرق في النوع لا في القيمة.",
+   "duration": 26.9
+  },
+  {
+   "template": "section",
+   "kicker": "الحقول",
+   "kicker_en": "The fields",
+   "title": "ما يُرى منها",
+   "title_en": "What is visible",
+   "title_px": 104,
+   "items": [
+    "حرف كبير: يُرى من خارج الحزمة",
+    "حرف صغير: يبقى داخلها",
+    "وسم يعرّف اسم المفتاح في التبادل"
+   ],
+   "id": "go-production-structs-and-arrays-p04",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "قاعدة الحرف الكبير تسري على الحقول أيضًا: الكبير يُرى من خارج الحزمة، والصغير يبقى داخلها، وتغيير حرف واحد يُعطّل كل شيفرة في الحزم الأخرى تصل إلى ذلك الحقل. ولأن أسماء الحقول لا تطابق عادةً أسماء المفاتيح في التبادل، يُستخدم وسم نصي يقرأه مُشفِّر التنسيق وحده ليعرف من أين يأخذ القيمة.",
+   "duration": 34.48
+  },
+  {
+   "template": "section",
+   "kicker": "المصفوفات",
+   "kicker_en": "Arrays",
+   "title": "الحجم جزء من النوع",
+   "title_en": "The size is part of the type",
+   "title_px": 96,
+   "items": [
+    "مصفوفة من عنصرين ليست من ثلاثة",
+    "لا إضافة ولا تغيير للحجم",
+    "الاستخدام اليومي للقطاعات"
+   ],
+   "id": "go-production-structs-and-arrays-p05",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "المصفوفة تجمع عناصر من نوع واحد، وحجمها جزء من نوعها: مصفوفة من عنصرين ومصفوفة من ثلاثة نوعان مختلفان لا يُسند أحدهما إلى الآخر. ولهذا لا يمكن تغيير حجمها ولا الإضافة إليها. تصلح حين تعرف عدد العناصر مسبقًا، أما الاستخدام اليومي فيعتمد على القطاعات.",
+   "duration": 29.66
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "Takeaway",
+   "title": "لماذا المؤشر إلى بنية",
+   "title_en": "Why a pointer to a struct",
+   "title_px": 88,
+   "items": [
+    "التمرير بالقيمة ينسخ البنية",
+    "النسخ غالٍ في البنى الكبيرة",
+    "المؤشر يجعل الدالة تعدّل الأصل"
+   ],
+   "id": "go-production-structs-and-arrays-p06",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "تمرير بنية إلى دالة يعني نسخها، وأي تعديل يبقى داخل النسخة. تمرير مؤشر يعني أن الدالة تعمل على الأصل، وهذا النمط هو ما ستراه في كل مشروع Go تقريبًا، لأن البنى الكبيرة تُنسخ غالية، ولأن بعض الحقول قد تحتاج إلى قيمة غياب صريحة.",
+   "duration": 29.66
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "القطاعات ودالة append",
+   "title_en": "slices",
+   "title_px": 88,
+   "byline": "القسم التالي · القطاعات ودالة append",
+   "url": "/book/go-production/go/slices-and-append",
+   "note": "Production grade Go from scratch — Sriniously (YouTube playlist) (المصدر لا يذكر ترخيصًا)",
+   "id": "go-production-structs-and-arrays-p07",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18,
+   "narration": "فإن أردت أن تعرف كيف تنمو القوائم في Go، فالحلقة التالية تشرح القطاعات ودالة الإضافة.",
+   "duration": 10.34
+  }
+ ],
+ "provenance": {
+  "page": "content/go-production/go--structs-and-arrays.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

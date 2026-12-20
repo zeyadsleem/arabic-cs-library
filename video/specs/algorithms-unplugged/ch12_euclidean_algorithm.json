@@ -1,0 +1,148 @@
+{
+  "id": "algorithms-unplugged/ch12_euclidean_algorithm",
+  "book": "algorithms-unplugged",
+  "title": "The Euclidean Algorithm (الخوارزمية الإقليدية)",
+  "head_left": "Algorithms Unplugged (الخوارزميات بدون حاسوب)",
+  "head_right": "Chapter twelve (الفصل الثاني عشر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 9.0
+  },
+  "provenance": {
+    "page": "content/algorithms-unplugged/ch12_euclidean_algorithm--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "algorithms-unplugged-ch12-p01",
+      "eyebrow": "الفصل الثاني عشر · الحساب والتشفير",
+      "eyebrow_en": "Chapter twelve · Computing and cryptography",
+      "title": "الخوارزمية الإقليدية",
+      "title_en": "The Euclidean Algorithm",
+      "title_px": 116,
+      "byline": "Friedrich Eisenbrand",
+      "lede": "قضيبان مختلفان، وقطع متساوية أطول ما يمكن: أقدم خوارزمية ما زالت تعمل.",
+      "stats": "list",
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "قضيبان بطولين مختلفين، والمطلوب قطعهما قطعًا متساوية الطول، وأطول ما يمكن. الفصل يعرض خوارزمية إقليدس للقاسم المشترك الأكبر، وهي من أقدم الخوارزميات المسجّلة، وما زالت في قلب التشفير، واسمها اليوم كما كان."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch12-p02",
+      "kicker": "المبدأ",
+      "kicker_en": "The principle",
+      "title": "اقطع الأصغر من الأكبر",
+      "title_en": "Cut the smaller from the larger",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الحالة الواضحة: إذا تساوى الطولان، فالطول المشترك هو الطول نفسه. وإن كان أحدهما أطول، فاقطع منه قطعة بطول الآخر، والباقي يقبل القطع نفسه. هذا هو المبدأ الذي تقوم عليه الخوارزمية كلها، ومن هذا المبدأ وحده تُشتق الخوارزمية."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch12-p03",
+      "kicker": "النسخة البطيئة",
+      "kicker_en": "The slow version",
+      "title": "طرح واحد في كل خطوة",
+      "title_en": "One subtraction per step",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "النسخة البطيئة تطرح الأصغر من الأكبر مرة واحدة في كل خطوة، فتصل إلى الجواب لكن بعدد خطوات قد يكون هائلًا، كأن تطرح واحدًا من ألف مليون مليون مرة قبل أن تستقر، ولا يصلح ذلك في الأعداد الكبيرة."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch12-p04",
+      "kicker": "النسخة السريعة",
+      "kicker_en": "The fast version",
+      "title": "القسمة والباقي",
+      "title_en": "Division and remainder",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "النسخة السريعة تستبدل الطرح بالقسمة: اقسم الأكبر على الأصغر وخذ الباقي، ثم كرّر مع الأصغر والباقي. الباقي يتناقص بسرعة، فيصل إلى الصفر بعد خطوات قليلة، وآخر باق غير صفري هو الجواب، وفي كل خطوة يصغر العددان معًا."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch12-p05",
+      "kicker": "لماذا تصحّ",
+      "kicker_en": "Why it is correct",
+      "title": "القاسم لا يتغيّر",
+      "title_en": "The divisor does not change",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "يعمل هذا لأن أي عدد يقسم الاثنين يقسم باقي قسمتهما، وبالعكس. فالقاسم المشترك الأكبر لا يتغيّر بين خطوتين، والحساب ينتهي حين يصير الباقي صفرًا، فيكون القاسم هو المقسوم عليه، فالجواب لا يعتمد على الطريق بل على الباقي."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch12-p06",
+      "kicker": "الكلفة",
+      "kicker_en": "The cost",
+      "title": "خمسة أضعاف الخانات",
+      "title_en": "Five times the digits",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الخوارزمية لا تحتاج إلا إلى قسمة وباقٍ، ولا تكلف أكثر من خمسة أضعاف عدد خانات العدد الأصغر، ولهذا تُستخدم في كل مكان يحتاج قاسمًا مشتركًا، ومنه التشفير بالمفتاح العام والكسور المختزلة، وكل خطوة قسمة واحدة فقط."
+    },
+    {
+      "template": "takeaway",
+      "id": "algorithms-unplugged-ch12-p07",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "ما يبقى",
+      "title_en": "What stays",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": "list",
+      "note": "بقية الفصل: الخوارزميتان كاملتين، وتحليل عدد الخطوات، وقراءات إضافية.",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "إقليدس لم يكن يكتب برنامجًا، لكن خوارزميته تحمل كل ما نطلبه اليوم: خطوات محدودة، ولا تخمين، وتوقف مضمون. ولهذا بقيت ألفين وثلاثمائة سنة، وما زالت تُدرَّس كما وُصفت."
+    },
+    {
+      "template": "closing",
+      "id": "algorithms-unplugged-ch12-p08",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "غربال إراتوستينس — ما أسرع طريقة لحساب جدول الأعداد الأولية؟",
+      "title_en": "The Sieve of Eratosthenes – How Fast Can We Compute a Prime Number Table?",
+      "title_px": 96,
+      "byline": "القسم التالي · غربال إراتوستينس — ما أسرع طريقة لحساب جدول الأعداد الأولية؟",
+      "url": "/book/algorithms-unplugged/ch13_sieve_of_eratosthenes/index/",
+      "note": "Algorithms Unplugged — Berthold Vöcking, Helmut Alt, Martin Dietzfelbinger, Rüdiger Reischuk, Christian Scheideler, Heribert Vollmer, Dorothea Wagner (editors)",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "من القاسم المشترك إلى الأعداد الأولية: الفصل التالي يعرض غربال إراتوستينس، أقدم طريقة لحساب جدول الأعداد الأولية، وما زالت عملية حتى اليوم."
+    }
+  ]
+}

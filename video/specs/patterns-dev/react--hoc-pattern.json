@@ -25,6 +25,7 @@
     {
       "template": "title",
       "id": "patterns-dev-hoc-pattern-p01",
+      "duration": 17.24,
       "eyebrow": "أنماط التركيب",
       "eyebrow_en": "Composition patterns",
       "title": "نمط المكوّن من رتبة عليا",
@@ -52,6 +53,7 @@
     {
       "template": "section",
       "id": "patterns-dev-hoc-pattern-p02",
+      "duration": 26.9,
       "kicker": "المشهد",
       "kicker_en": "The scenario",
       "title": "سلوك مطلوب في كل شاشة",
@@ -70,6 +72,7 @@
     {
       "template": "section",
       "id": "patterns-dev-hoc-pattern-p03",
+      "duration": 24.83,
       "kicker": "التعريف",
       "kicker_en": "The definition",
       "title": "دالة تأخذ مكوّنًا وتعيد مكوّنًا",
@@ -88,6 +91,7 @@
     {
       "template": "section",
       "id": "patterns-dev-hoc-pattern-p04",
+      "duration": 25.52,
       "kicker": "البناء",
       "kicker_en": "The build",
       "title": "withAnalytics في عشر أسطر",
@@ -106,6 +110,7 @@
     {
       "template": "section",
       "id": "patterns-dev-hoc-pattern-p05",
+      "duration": 29.66,
       "kicker": "التحذير",
       "kicker_en": "The caveat",
       "title": "الخطاف أولًا في الشيفرة الجديدة",
@@ -124,6 +129,7 @@
     {
       "template": "takeaway",
       "id": "patterns-dev-hoc-pattern-p06",
+      "duration": 26.21,
       "eyebrow": "خلاصة الدرس",
       "eyebrow_en": "What stays with you",
       "title": "غلاف يفصل الهموم",
@@ -141,6 +147,7 @@
     },
     {
       "id": "patterns-dev-react--hoc-pattern-closing",
+      "duration": 8.97,
       "template": "closing",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",

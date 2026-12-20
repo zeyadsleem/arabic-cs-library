@@ -1,0 +1,148 @@
+{
+  "id": "algorithms-unplugged/ch35_marriage_broker",
+  "book": "algorithms-unplugged",
+  "title": "Marriage Broker (وسيط الزواج)",
+  "head_left": "Algorithms Unplugged (الخوارزميات بدون حاسوب)",
+  "head_right": "Chapter thirty-five (الفصل الخامس والثلاثون)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 9.0
+  },
+  "provenance": {
+    "page": "content/algorithms-unplugged/ch35_marriage_broker--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "algorithms-unplugged-ch35-p01",
+      "eyebrow": "الفصل الخامس والثلاثون · التحسين",
+      "eyebrow_en": "Chapter thirty-five · Optimization",
+      "title": "وسيط الزواج",
+      "title_en": "Marriage Broker",
+      "title_px": 116,
+      "byline": "Volker Claus · Volker Diekert · Holger Petersen",
+      "lede": "أكبر عدد من الأزواج، وصداقة متبادلة، وكل شخص مرة واحدة.",
+      "stats": "list",
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "سيط زواج يريد أن يكوّن أكبر عدد ممكن من الأزواج من مجموعة رجال ونساء، بشرط صداقة متبادلة، وألا يظهر أحد في أكثر من زوج. الفصل يبيّن أن الاختيار الجشع يخفق، وأن الطريق الصحيح هو إعادة الترتيب."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch35-p02",
+      "kicker": "المسألة",
+      "kicker_en": "The problem",
+      "title": "مطابقة في رسم ثنائي",
+      "title_en": "A matching in a bipartite graph",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "نرسم الرجال في جهة والنساء في جهة، ونصل كل صداقة متبادلة بضلع، فيكون المطلوب أكبر مجموعة أضلاع لا تشترك في عقدة. وهذا ما يسمّى المطابقة، وهو شكل يظهر في توزيع المهام وفي القبول الجامعي أيضًا."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch35-p03",
+      "kicker": "الجشع",
+      "kicker_en": "Greedy",
+      "title": "الاختيار الأول قد يكلّف",
+      "title_en": "The first choice can cost",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "لو أخذ الوسيط أول زوج ممكن ثم الثاني، فقد يخسر زوجًا إضافيًّا: رجل صديق لامرأتين، وامرأة صديقة له وحده. فإن زوّج الأول من الثانية، بقي الثاني بلا زوجة. والاختيار المحلي هنا ليس آمنًا."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch35-p04",
+      "kicker": "التحسين",
+      "kicker_en": "Improvement",
+      "title": "أعِد ترتيب الأزواج",
+      "title_en": "Rearrange the pairs",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الحل أن نبحث عن طريق يعيد الترتيب: زوج جديد، ثم زوج قديم يُفكّ، ثم زوج آخر يُكوَّن، حتى يكسب الجميع زوجًا. وكل تحسين من هذا النوع يزيد العدد بواحد، ولا ينقص عدد الأزواج أبدًا."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch35-p05",
+      "kicker": "التوقف",
+      "kicker_en": "Stopping",
+      "title": "حين لا يبقى تحسين",
+      "title_en": "When no improvement is left",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "حين لا يوجد أي طريق من هذا النوع، تكون المطابقة أكبر ما يمكن، ولهذا يعمل البرهان: لو كان هناك زوج إضافي ممكن لكان هناك طريق تحسين، ولو كان هناك طريق تحسين لزاد العدد. فلا كسب بلا طريق."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch35-p06",
+      "kicker": "الكلفة",
+      "kicker_en": "The cost",
+      "title": "عدد الأزواج في كل مرة",
+      "title_en": "One pair per improvement",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الكلفة صغيرة: كل تحسين يزيد العدد واحدًا، وعدد التحسينات لا يتجاوز عدد الأشخاص، والبحث عن طريق تحسين يكلف مسحًا للشبكة. ولهذا يعمل في مجموعات كبيرة، حيث لا يمكن تجربة كل التوزيعات، وهذا ما يجعله عمليًّا."
+    },
+    {
+      "template": "takeaway",
+      "id": "algorithms-unplugged-ch35-p07",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "What stays",
+      "title_en": "What stays",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": "list",
+      "note": "بقية الفصل: المسألة، وطريق التحسين، والبرهان على الأكبرية.",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "المطابقة تعلّم درسًا يتكرر: حين يفشل الاختيار المحلي، لا نبحث عن اختيار أفضل، بل عن طريقة لإصلاح ما اخترناه. الإصلاح أرخص من إعادة كل شيء من البداية."
+    },
+    {
+      "template": "closing",
+      "id": "algorithms-unplugged-ch35-p08",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "أصغر دائرة محيطة — مساهمة من سويسرا في الديمقراطية؟",
+      "title_en": "The Smallest Enclosing Circle – A Contribution to Democracy from Switzerland?",
+      "title_px": 96,
+      "byline": "القسم التالي · أصغر دائرة محيطة — مساهمة من سويسرا في الديمقراطية؟",
+      "url": "/book/algorithms-unplugged/ch36_smallest_circle/index/",
+      "note": "Algorithms Unplugged — Berthold Vöcking, Helmut Alt, Martin Dietzfelbinger, Rüdiger Reischuk, Christian Scheideler, Heribert Vollmer, Dorothea Wagner (editors)",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "من الأزواج إلى الدوائر: الفصل التالي يبحث عن أصغر دائرة تحيط بمجموعة نقاط، كأنه يختار موقع محطة إطفاء تكون أبعد مسافة منها أقصر ما يمكن."
+    }
+  ]
+}

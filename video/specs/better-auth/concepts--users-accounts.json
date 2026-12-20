@@ -1,0 +1,165 @@
+{
+  "id": "better-auth/concepts/users-accounts",
+  "book": "better-auth",
+  "title": "User & Accounts (المستخدمون والحسابات)",
+  "head_left": "Better Auth — مصادقة شاملة لـ TypeScript",
+  "head_right": "Concepts (فصلاً فصلاً · المفاهيم)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 8.0
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "المفاهيم",
+      "eyebrow_en": "Concepts",
+      "title": "المستخدمون والحسابات",
+      "title_en": "User & Accounts",
+      "title_px": 96,
+      "byline": "Better Auth · Bereket Engida",
+      "lede": "تحديث البيانات وتغيير البريد وكلمة المرور، ثم حذف الحساب.",
+      "stats": [
+        {
+          "value": "4",
+          "label": "عمليات"
+        },
+        {
+          "value": "1",
+          "label": "تأكيد"
+        }
+      ],
+      "id": "better-auth-concepts-users-accounts-p01",
+      "reveal_at": "auto",
+      "item_px": 34,
+      "item_pad": 18,
+      "narration": "آخر صفحات المفاهيم عن الحساب نفسه: كيف تُحدَّث بياناته، وكيف يتغيّر بريده أو كلمة مروره، وكيف يُحذف. وكل عملية من هذه تغيّر ما يُعتمد عليه في الدخول، ولهذا تحتاج تحققًا لا مجرد نموذج.",
+      "duration": 22.76
+    },
+    {
+      "template": "section",
+      "kicker": "التحديث",
+      "kicker_en": "Update",
+      "title": "بيانات المستخدم",
+      "title_en": "User details",
+      "title_px": 96,
+      "items": [
+        "الاسم والصورة",
+        "وما وُصف من حقول",
+        "بلا مساس بالمفاتيح"
+      ],
+      "id": "better-auth-concepts-users-accounts-p02",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "تحديث المستخدم يغيّر الاسم والصورة وما وُصف من حقول إضافية، ولا يمسّ المعرّف ولا البريد. والفصل بين ما يُعدَّل وما لا يُعدَّل قرار تصميمي، لأن البريد هو ما يُستعاد به الحساب، فلا يُغيَّر بطلب واحد بلا تحقق.",
+      "duration": 25.52
+    },
+    {
+      "template": "section",
+      "kicker": "البريد",
+      "kicker_en": "Email",
+      "title": "عنوان جديد",
+      "title_en": "A new address",
+      "title_px": 96,
+      "items": [
+        "طلب من المستخدم",
+        "وتحقق من العنوانين",
+        "ثم يُكتب الجديد"
+      ],
+      "id": "better-auth-concepts-users-accounts-p03",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "تغيير البريد يحتاج تحققًا من العنوان الجديد قبل أن يُكتب، وتنبيهًا إلى العنوان القديم بعد أن يُكتب. والخطوة الأولى تمنع أن يُحوَّل الحساب إلى عنوان يكتبه من لا يملكه، والثانية تمنع أن يُحوَّل بلا أن يعرف صاحبه.",
+      "duration": 25.52
+    },
+    {
+      "template": "section",
+      "kicker": "المرور",
+      "kicker_en": "Password",
+      "title": "كلمة المرور",
+      "title_en": "The password",
+      "title_px": 96,
+      "items": [
+        "تغيير يحتاج القديمة",
+        "وتعيين لمن لا كلمة له",
+        "وتحقق مستقل"
+      ],
+      "id": "better-auth-concepts-users-accounts-p04",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "تغيير كلمة المرور يحتاج الكلمة الحالية، أما من دخل بمزوّد خارجي وليست له كلمة مرور فيحتاج تعيينًا أولًا. وهناك دالة للتحقق من كلمة مرور بلا تغيير، تُستعمل في تأكيد عملية حساسة أو في اختبار الترحيل من نظام قديم.",
+      "duration": 26.21
+    },
+    {
+      "template": "section",
+      "kicker": "الحذف",
+      "kicker_en": "Delete",
+      "title": "حذف الحساب",
+      "title_en": "Deleting the account",
+      "title_px": 96,
+      "items": [
+        "طلب صريح",
+        "وتأكيد",
+        "ثم حذف ومسح للجلسات"
+      ],
+      "id": "better-auth-concepts-users-accounts-p05",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 24,
+      "narration": "حذف الحساب طلب صريح يحتاج تأكيدًا، ويُتبعه مسح للجلسات المرتبطة به. وترك جلسة لحساب محذوف يعني أن من يحمل ملفها قد يصل إلى شيء بعد أن ظنّ صاحبه أن الحساب انتهى، وهو أسوأ من رفض الطلب.",
+      "duration": 24.83
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "الخلاصة",
+      "eyebrow_en": "Takeaway",
+      "title": "كل تغيير تحقق",
+      "title_en": "Every change is a check",
+      "title_px": 96,
+      "items": [
+        "البريد يُتحقق منه",
+        "وكلمة المرور تحتاج القديمة",
+        "والحذف يمسح الجلسات"
+      ],
+      "id": "better-auth-concepts-users-accounts-p06",
+      "reveal_at": "auto",
+      "item_px": 38,
+      "item_pad": 22,
+      "narration": "الخلاصة أن كل عملية على الحساب تحمل تحققًا يناسب خطرها: البريد يُتحقق من طرفيه، وكلمة المرور تحتاج الحالية، والحذف يمسح الجلسات. ومن بنى هذه الأربع على هذا الأساس لم يترك بابًا خلفيًا في أهدأ صفحات التطبيق.",
+      "duration": 24.83
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "أتممت الكتاب",
+      "title_en": "You finished the book",
+      "title_px": 96,
+      "byline": "Better Auth — مصادقة شاملة لـ TypeScript",
+      "url": "/book/better-auth/",
+      "note": "Better Auth — مصادقة شاملة لـ TypeScript — Bereket Engida (MIT) · الترجمة العربية · github.com/better-auth/better-auth/blob/main/LICENSE",
+      "id": "better-auth-concepts-users-accounts-closing",
+      "reveal_at": "auto",
+      "item_px": 34,
+      "item_pad": 18,
+      "narration": "بهذا تنتهي صفحات المفاهيم. وإن أردت أن تعود إلى أوله، فمن صفحة الكتاب تبدأ من المقدمة والتثبيت.",
+      "duration": 11.72
+    }
+  ],
+  "provenance": {
+    "page": "content/better-auth/concepts--users-accounts.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1
+}

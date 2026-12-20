@@ -1,0 +1,229 @@
+{
+  "id": "mathematics-for-cs/ch16-generating-functions--sec-partial-fractions",
+  "book": "mathematics-for-cs",
+  "title": "Partial Fractions and Recurrences (الكسور الجزئية والتعاودات)",
+  "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+  "head_right": "Chapter 16 · part 2 of 3 (الفصل السادس عشر · الجزء الثاني)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "Mathematics for Computer Science",
+      "title": "الكسور الجزئية والتعاودات",
+      "title_en": "Partial fractions and recurrences",
+      "title_px": 104,
+      "byline": "الفصل السادس عشر · الجزء الثاني",
+      "lede": "مسائل العدّ لا تأتي دائمًا مرتّبة. والكسور الجزئية تفكّ أي خارج قسمة إلى حدودٍ تعرف معاملاتها، ومنها تُحلّ التعاودات الخطية.",
+      "stats": [
+        {
+          "value": "√5",
+          "label": "في المقامين"
+        },
+        {
+          "value": "φ",
+          "label": "النسبة الذهبية"
+        },
+        {
+          "value": "2ⁿ−1",
+          "label": "أقراص هانوي"
+        }
+      ],
+      "id": "mathematics-for-cs-ch16-generating-functions--sec-partial-fractions-p01",
+      "reveal_at": "auto",
+      "duration": 14.1,
+      "narration": "الفصل السادس عشر، الجزء الثاني: الكسور الجزئية والتعاودات. الكسور الجزئية تفكّ خارج قسمة إلى حدودٍ تعرف معاملاتها، ومنها تُحلّ التعاودات.",
+      "item_px": 34,
+      "item_pad": 18
+    },
+    {
+      "template": "section",
+      "kicker": "الحاجة",
+      "kicker_en": "The need",
+      "title": "لماذا الكسور الجزئية؟",
+      "title_en": "Why partial fractions",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 24,
+      "items": [
+        "مبرهنة ماكلورين تعطي المعاملات من المشتقات",
+        "لكن صيغة المشتقة المتكرّرة لا تتوفّر دائمًا",
+        "فنحتاج طريقة آلية تعمل مع كل خارج قسمة لكثيّري حدود"
+      ],
+      "id": "mathematics-for-cs-ch16-generating-functions--sec-partial-fractions-p02",
+      "reveal_at": "auto",
+      "duration": 13.1,
+      "narration": "مبرهنة ماكلورين تعطي المعاملات من المشتقات، لكن صيغة المشتقة المتكرّرة لا تتوفّر دائمًا. فنحتاج طريقة آليّة تعمل مع كل خارج قسمة."
+    },
+    {
+      "template": "section",
+      "kicker": "الليما",
+      "kicker_en": "The lemma",
+      "title": "تفكيك المقام",
+      "title_en": "Splitting the denominator",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 24,
+      "items": [
+        "المقام ذو جذور مميّزة غير صفرية",
+        "فخارج القسمة مجموع حدود بسيطة: كل حد على واحد ناقص αx",
+        "والمقام يُحلَّل إلى عوامل خطية بجذوره"
+      ],
+      "id": "mathematics-for-cs-ch16-generating-functions--sec-partial-fractions-p03",
+      "reveal_at": "auto",
+      "duration": 10.6,
+      "narration": "إذا كان المقام ذا جذور مميّزة غير صفرية، فخارج القسمة مجموع حدود بسيطة، كل حد منها على واحد ناقص αx."
+    },
+    {
+      "template": "section",
+      "kicker": "مثال",
+      "kicker_en": "An example",
+      "title": "x على واحد ناقص x ناقص x²",
+      "title_en": "x over one minus x minus x squared",
+      "title_px": 84,
+      "item_px": 38,
+      "item_pad": 24,
+      "items": [
+        "جذرا المقام هما واحد زائد جذر خمسة على اثنين، ونظيره",
+        "والتفكيك يعطي ثابتين: واحد على جذر خمسة وسالبه",
+        "وكل حد بعد ذلك متسلسلة هندسية بسيطة"
+      ],
+      "id": "mathematics-for-cs-ch16-generating-functions--sec-partial-fractions-p04",
+      "reveal_at": "auto",
+      "duration": 15.0,
+      "narration": "للدالة x على واحد ناقص x ناقص x تربيع جذران، فيهما جذر خمسة. والتفكيك يعطي ثابتين متعاكسين، وكل حد بعده متسلسلة هندسية."
+    },
+    {
+      "template": "section",
+      "kicker": "فيبوناتشي",
+      "kicker_en": "Fibonacci",
+      "title": "دالة فيبوناتشي المولِّدة",
+      "title_en": "The Fibonacci generating function",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "التعاود: كل حد مجموع الحدّين قبله",
+        "نضرب الدالة في x وفي x تربيع ثم نطرح",
+        "فيبقى x وحدها في الطرف الأيمن",
+        "إذن الدالة هي x على واحد ناقص x ناقص x²"
+      ],
+      "id": "mathematics-for-cs-ch16-generating-functions--sec-partial-fractions-p05",
+      "reveal_at": "auto",
+      "duration": 14.6,
+      "narration": "كل حد فيبوناتشي مجموع الحدّين قبله. نضرب دالتها في x وفي x تربيع ونطرح، فيبقى x، فتكون الدالة x على واحد ناقص x ناقص x تربيع."
+    },
+    {
+      "template": "section",
+      "kicker": "النتيجة",
+      "kicker_en": "The result",
+      "title": "صيغة بينيه",
+      "title_en": "Binet's formula",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 24,
+      "items": [
+        "الدالة نفسها التي فككناها بالكسور الجزئية",
+        "فمعاملها هو واحد على جذر خمسة في فرق قوّتين",
+        "القوتان: واحد زائد جذر خمسة على اثنين، ونظيرها"
+      ],
+      "id": "mathematics-for-cs-ch16-generating-functions--sec-partial-fractions-p06",
+      "reveal_at": "auto",
+      "duration": 9.9,
+      "narration": "الدالة نفسها التي فككناها بالكسور الجزئية، فمعاملها هو صيغة بينيه: واحد على جذر خمسة في فرق قوّتين."
+    },
+    {
+      "template": "section",
+      "kicker": "لماذا تهم",
+      "kicker_en": "Why it matters",
+      "title": "صيغة مغلقة لفيبوناتشي",
+      "title_en": "A closed form for Fibonacci",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 24,
+      "items": [
+        "ليست بيّنة أنها عدد صحيح، لكنها كذلك دائمًا",
+        "وتُحسب بالتربيع المتكرّر أسرع من التنقيب في التعاود",
+        "وتُظهر النموّ الأُسّي صراحةً"
+      ],
+      "id": "mathematics-for-cs-ch16-generating-functions--sec-partial-fractions-p07",
+      "reveal_at": "auto",
+      "duration": 13.8,
+      "narration": "صيغة بينيه ليست بيّنة أنها عدد صحيح، لكنها كذلك دائمًا. وتُحسب بالتربيع المتكرّر أسرع من التنقيب، وتُظهر النموّ الأُسّي صراحةً."
+    },
+    {
+      "template": "section",
+      "kicker": "هانوي",
+      "kicker_en": "Hanoi",
+      "title": "أبراج هانوي",
+      "title_en": "The towers of Hanoi",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 24,
+      "items": [
+        "ثلاثة أعمدة، وأقراص مختلفة الأحجام",
+        "لا يجوز أن يستقرّ قرص أكبر فوق أصغر",
+        "ولنقل n قرصًا ننقل n ناقص واحد، ثم القرص، ثم نعيد"
+      ],
+      "id": "mathematics-for-cs-ch16-generating-functions--sec-partial-fractions-p08",
+      "reveal_at": "auto",
+      "duration": 13.5,
+      "narration": "في أبراج هانوي ثلاثة أعمدة، ولا يجوز أن يستقرّ قرص أكبر فوق أصغر. ولنقل n قرصًا ننقل n ناقص واحد، ثم القرص الأكبر، ثم نعيد."
+    },
+    {
+      "template": "section",
+      "kicker": "الحل",
+      "kicker_en": "The solution",
+      "title": "تعاود هانوي",
+      "title_en": "The Hanoi recurrence",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 24,
+      "items": [
+        "Tₙ يساوي اثنين Tₙ₋₁ زائد واحد",
+        "وبحلّه: Tₙ يساوي اثنين مرفوعة لـ n ناقص واحد",
+        "فأربع وستون قرصًا تحتاج أكثر من ثمانية عشر كوينتيليون نقلة"
+      ],
+      "id": "mathematics-for-cs-ch16-generating-functions--sec-partial-fractions-p09",
+      "reveal_at": "auto",
+      "duration": 17.0,
+      "narration": "تعاود هانوي: Tₙ يساوي اثنين Tₙ₋₁ زائد واحد، وحلّه أن Tₙ يساوي اثنين مرفوعة لـ n ناقص واحد. فأربع وستون قرصًا تحتاج زمنًا لا يُحصى."
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "متسلسلات القوى الصورية",
+      "title_en": "Formal Power Series",
+      "title_px": 96,
+      "byline": "القسم 16.5",
+      "url": "/book/mathematics-for-cs/ch16-generating-functions/sec-formal-power-series/",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+      "id": "mathematics-for-cs-ch16-generating-functions--sec-partial-fractions-p10",
+      "reveal_at": "auto",
+      "item_px": 34,
+      "item_pad": 18,
+      "duration": 13.35,
+      "narration": "بهذا صار التفكيك آليًّا، وصارت التعاودات تُحلّ بصيغة مغلقة. والجزء التالي يضع كل هذا على أساس صوري متين."
+    }
+  ],
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch16-generating-functions--sec-partial-fractions.md",
+    "narration_source": "Read off the delivered film's caption track, word for word; the film was voiced by Achird through the main agent.",
+    "reconstructed": "cards transcribed from the film's own frames, narration taken from its caption track; the film was built before this spec existed",
+    "film": "mathematics-for-cs--ch16-generating-functions--sec-partial-fractions.mp4 (134.95 s, sha256 71d528c420669560c0a83775feef36300320b712cd37e633f8efc0e14b0fe66b)",
+    "measured": "scene boundaries 14.1 / 27.2 / 37.8 / 52.8 / 67.4 / 77.3 / 91.1 / 104.6 / 121.6 s (frame differencing at 10 fps on 96x54 grey frames, mean absolute difference above 0.9, cuts closer than 0.6 s merged, every boundary confirmed by eye on a frame either side)"
+  },
+  "version": 1
+}

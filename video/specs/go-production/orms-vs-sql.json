@@ -1,0 +1,169 @@
+{
+ "id": "go-production/orms-vs-sql",
+ "book": "go-production",
+ "title": "ORMs vs raw SQL (ORM أم SQL مباشر)",
+ "head_left": "Production grade Go from scratch (من الصفر إلى الإنتاج)",
+ "head_right": "Episode 31 · ORMs vs raw SQL (الحلقة الحادية والثلاثون: ORM أم SQL مباشر)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 8.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "Production grade Go from scratch",
+   "eyebrow_en": "",
+   "title": "ORM أم SQL مباشر",
+   "title_en": "ORMs vs raw SQL",
+   "title_px": 112,
+   "byline": "الحلقة الحادية والثلاثون · سبع وثلاثون حلقة",
+   "lede": "الحلقة الحادية والثلاثون: جدل يومي، ووسوم تصف قاعدة البيانات، واستعلام مكتوب كما هو.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "حكم ذاتي في جزء منه"
+    },
+    {
+     "value": "6",
+     "label": "أدوات جُرّبت"
+    },
+    {
+     "value": "0",
+     "label": "انعكاس في وقت التشغيل"
+    }
+   ],
+   "id": "go-production-orms-vs-sql-p01",
+   "reveal_at": "auto",
+   "narration": "الحلقة الحادية والثلاثون تدخل جدلًا يوميًا: أتستخدم ORM أم لا، وأي واحدة أفضل؟ والرأي فيها واضح من البداية: جرّب بنفسك، لأن الأمر ذاتي في جزء كبير منه ولا يصح أن تأخذ كلام أحد كقاعدة. لكن هناك ملاحظة موضوعية يمكن الدفاع عنها.",
+   "item_px": 34,
+   "item_pad": 18,
+   "duration": 28.28
+  },
+  {
+   "template": "section",
+   "kicker": "الجدل",
+   "kicker_en": "The argument",
+   "title": "سؤال متكرّر",
+   "title_en": "A recurring question",
+   "title_px": 104,
+   "items": [
+    "سؤال يومي في المنتديات",
+    "الرأي ذاتي في جزء كبير",
+    "جرّب بنفسك أولًا"
+   ],
+   "id": "go-production-orms-vs-sql-p02",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "الأسئلة تتكرّر كل يوم على المنتديات ولها أسبابها، لأن التعامل مع البيانات قلب عمل الباك-إند. والرأي في هذا الدرس أنّ الأمر ذاتي في جزء كبير منه، ولا يصح أن تأخذ كلام أحد كقاعدة، بل أن تجرّب في مشروعك وترى أي الأسلوبين يقرأه فريقك أسرع.",
+   "duration": 30.34
+  },
+  {
+   "template": "section",
+   "kicker": "الوسوم",
+   "kicker_en": "The tags",
+   "title": "قيود القاعدة في الشيفرة",
+   "title_en": "Database rules in code",
+   "title_px": 88,
+   "items": [
+    "قيود القاعدة داخل شيفرة اللغة",
+    "لغة جديدة يتعلّمها الفريق",
+    "الاستعلامات تُبنى بسلسلة نداءات"
+   ],
+   "id": "go-production-orms-vs-sql-p03",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "انظر إلى نموذج في إحدى هذه المكتبات: كل قيود قاعدة البيانات مكتوبة في وسوم على البنية. بعض الناس يحب هذا لأنه يرى المفتاح الأساسي والقيود من نظرة واحدة، لكن المشكلة الأكبر أنّ هذه الوسوم لغة جديدة تتعلمها، وأن كل من يعمل معك في الفريق عليه تعلّمها أيضًا.",
+   "duration": 32.41
+  },
+  {
+   "template": "section",
+   "kicker": "البديل",
+   "kicker_en": "The alternative",
+   "title": "استعلام مكتوب كما هو",
+   "title_en": "A query written as it is",
+   "title_px": 88,
+   "items": [
+    "الاستعلام يُكتب كما هو",
+    "الأنواع تُولَّد من الاستعلام",
+    "لا انعكاس في وقت التشغيل"
+   ],
+   "id": "go-production-orms-vs-sql-p04",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "البديل الذي وصل إليه صاحب السلسلة بعد أن جرّب عدة أدوات: يُكتب الاستعلام كما هو، وتُولَّد الأنواع من الاستعلام نفسه، فلا انعكاس في وقت التشغيل ولا وسوم تُخفي الشكل. والنتيجة أنّ ما يُنفَّذ على قاعدة البيانات يمكن قراءته ومراجعته كاملًا، وأن الخطأ يظهر عند البناء لا عند الطلب.",
+   "duration": 33.1
+  },
+  {
+   "template": "section",
+   "kicker": "الحكم",
+   "kicker_en": "The verdict",
+   "title": "تعقيد أكبر وقراءة أقل",
+   "title_en": "More complexity, less reading",
+   "title_px": 88,
+   "items": [
+    "تعقيد أكبر وقراءة أقل",
+    "الفريق كله يدفع الثمن",
+    "الاختيار حسب الحاجة لا العادة"
+   ],
+   "id": "go-production-orms-vs-sql-p05",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "الملاحظة الموضوعية التي يدافع عنها صاحب السلسلة أنّ Go هو النظام البيئي الوحيد للباك-إند الذي تزيد فيه هذه المكتبات الأمور تعقيدًا وتقلّل القراءة مقارنة بالاستعلام المباشر. وهذا ليس حكمًا مسبقًا، فقد بدأ بإحداها وجرّب ست أدوات قبل أن يصل إلى هذا الاستنتاج.",
+   "duration": 28.97
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "Takeaway",
+   "title": "ما يقرّر الأسلوب",
+   "title_en": "What decides the style",
+   "title_px": 96,
+   "items": [
+    "الحاجة اليومية تُكتب صريحة",
+    "ما يُضبط مرة يُفوَّض لمكتبة",
+    "لا حكم مطلق لأحد"
+   ],
+   "id": "go-production-orms-vs-sql-p06",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "القاعدة التي تُحلّ الخلاف أنّ ما تلمسه كل يوم يُكتب صريحًا ويُفهم كاملًا، وما تضبطه مرة وتنساه يُفوَّض إلى مكتبة ناضجة. والتعامل مع البيانات هو معظم عمل مهندس الباك-إند، فيستحق أن يُكتب صريحًا، أما الإعدادات والتحقق فتُضبط مرة وتُنسى.",
+   "duration": 26.9
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مشروع القالب: الخطة والحزم",
+   "title_en": "Boilerplate Project: Goal and Packages",
+   "title_px": 80,
+   "byline": "القسم التالي · مشروع القالب: الخطة والحزم",
+   "url": "/book/go-production/go/boilerplate-overview",
+   "note": "Production grade Go from scratch — Sriniously (YouTube playlist) (المصدر لا يذكر ترخيصًا)",
+   "id": "go-production-orms-vs-sql-p07",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18,
+   "narration": "فإن أردت أن تبدأ السلسلة التطبيقية، فالحلقة التالية تعرض خطة القالب والحزم التي بُني بها.",
+   "duration": 10.34
+  }
+ ],
+ "provenance": {
+  "page": "content/go-production/go--orms-vs-sql.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

@@ -1,0 +1,106 @@
+{
+ "id": "hello-algo/chapter_backtracking--exercises",
+ "book": "hello-algo",
+ "title": "Exercises (تمارين)",
+ "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+ "head_right": "Backtracking (التتبّع الرجعي)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/hello-algo/chapter_backtracking--exercises.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "hello-algo-backtracking--exercises-p01",
+   "kicker": "مراجعة المفاهيم",
+   "kicker_en": "Concept review",
+   "title": "المسار والرجوع",
+   "title_en": "The path and the undo",
+   "items": [
+    "هل تفوّت خوارزمية التباديل نتائج",
+    "وهل يهم ترتيب اختيار الأعداد",
+    "وأين تجلس الملكة التالية"
+   ],
+   "narration": "المراجعة تعرض خوارزمية تتبّع رجعي تولّد التباديل وتختار الأعداد بالترتيب، وتسأل هل تولّد جميعها، ثم تسأل عن سبب فوات ما يفوت. وتنتقل إلى مسألة اختيار أعداد بترتيب غير متناقص وتسأل هل يهم ترتيب الاختيار، وتنتهي برقعة صغيرة عليها ملكتان وتطلب تحديد الموضع الوحيد الذي تصح فيه الملكة التالية.",
+   "duration": 33.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-backtracking--exercises-p02",
+   "kicker": "الإجابات",
+   "kicker_en": "The answers",
+   "title": "العلامات والبعد",
+   "title_en": "Marks and distance",
+   "items": [
+    "العلامات تبقى مرفوعة فلا يبقى عدد متاح",
+    "والترتيب لا ينشئ توليفة جديدة",
+    "والعمود والقطر يستبعدان المواضع"
+   ],
+   "narration": "الخوارزمية تفوّت نتائج لأنها ترفع علامة الاستعمال عند الإلحاق ولا تنزلها عند الرجوع، فتبقى الأعداد كلها معلّمة ولا يبقى عدد متاح للفروع اللاحقة. وفي التوليفات لا ينشئ ترتيب الاختيار إجابة مختلفة، فاشتراط ترتيب غير متناقص يتيح تجاوز فروع كاملة. وفي الملكات يُستبعد كل موضع يشارك ملكة في عمودها أو في قطرها.",
+   "duration": 35.17,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-backtracking--exercises-p03",
+   "kicker": "التمارين البرمجية",
+   "kicker_en": "Programming exercises",
+   "title": "تباديل عناصر متمايزة",
+   "title_en": "Permutations of distinct elements",
+   "items": [
+    "جميع الترتيبات الممكنة لعناصر متمايزة",
+    "كل عنصر مرة واحدة بالضبط",
+    "وبأي ترتيب في النتيجة"
+   ],
+   "narration": "التمرين يطلب توليد جميع التباديل الممكنة لمصفوفة عناصرها متمايزة، كل عنصر مرة واحدة بالضبط، بلا ترتيب مفروض على النتيجة. وهو التمرين الذي يختبر قاعدة التتبّع الرجعي كاملة: الإلحاق ثم الاستدعاء ثم الإزالة، مع علامة استعمال تُرفع وتُنزل في الموضعين نفسيهما.",
+   "duration": 27.59,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-backtracking--exercises-p04",
+   "kicker": "الطريق",
+   "kicker_en": "The way in",
+   "title": "عمق ومسار",
+   "title_en": "Depth and path",
+   "items": [
+    "العمق هو موضع التبديل الحالي",
+    "وجرّب غير المستخدم فقط",
+    "وإذا اكتمل الطول أضف نسخة من المسار"
+   ],
+   "narration": "الطريق إلى الحل يبدأ بالعمق: كل مستوى تعاودي يملأ موضعًا واحدًا في التبديل. وفي كل مستوى تُجرَّب العناصر التي لم تُستخدم بعد فقط، وعندما يساوي طول المسار طول المصفوفة تُضاف نسخة منه إلى الإجابة، ثم يُزال العنصر الأخير ويُنزل تعليمه ليبدأ الفرع التالي.",
+   "duration": 29.66,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hello-algo-backtracking--exercises-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "البرمجة الديناميكية",
+   "title_en": "Dynamic Programming",
+   "title_px": 88,
+   "byline": "الفصل الرابع عشر · البرمجة الديناميكية",
+   "url": "/book/hello-algo/chapter_dynamic_programming/index/",
+   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
+   "narration": "في الفصل التالي البرمجة الديناميكية: حفظ الحلول الفرعية والبناء عليها.",
+   "reveal_at": "auto",
+   "duration": 6.9
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+{
+  "id": "cryptopals/set-7",
+  "book": "cryptopals",
+  "title": "Crypto Challenge Set 7 (المجموعة 7)",
+  "head_left": "The Cryptopals Crypto Challenges (تحديات كريبتوبالز)",
+  "head_right": "Set by set · Set 7 (مجموعة بعد مجموعة · المجموعة السابعة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 7.0
+  },
+  "provenance": {
+    "page": "content/cryptopals/set-7--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "cryptopals-set-7-p01",
+      "eyebrow": "تحديات كريبتوبالز",
+      "eyebrow_en": "The Cryptopals Crypto Challenges",
+      "title": "المجموعة السابعة",
+      "title_en": "Crypto Challenge Set 7",
+      "title_px": 108,
+      "byline": "المجموعة السابعة · التزوير والتصادم",
+      "lede": "رسالة تبدو صحيحة وليست هي: تزوير بلا مفتاح.",
+      "stats": "list",
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "هذه أولى المجموعتين اللتين وُلّدتا بعد المجموعات الست الأصلية. وفيها التزوير والتصادم: كيف تُصنع رسالة تحمل رمزًا صحيحًا لم يوقّعه صاحبها، وكيف تُصنع رسالتان مختلفتان بالبصمة نفسها."
+    },
+    {
+      "template": "section",
+      "id": "cryptopals-set-7-p02",
+      "kicker": "المجموعة السابعة · التزوير",
+      "kicker_en": "Set 7 · Forgery",
+      "title": "CBC-MAC يُزوَّر",
+      "title_en": "CBC-MAC is forged",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "رمز من الكتل",
+        "وتمديد الطول",
+        "ونصّ يُلصق"
+      ],
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "يبدأ التزوير من CBC-MAC: رمز يُحسب بتمرير الكتل، فإذا عرف المهاجم رمز رسالة وطولها استطاع أن يلصق كتلة إضافية ويحسب الرمز الجديد بلا مفتاح. وهذه هي فكرة تمديد الطول في دوال التجزئة."
+    },
+    {
+      "template": "section",
+      "id": "cryptopals-set-7-p03",
+      "kicker": "المجموعة السابعة · التصادم",
+      "kicker_en": "Set 7 · Collisions",
+      "title": "رسالتان ببصمة واحدة",
+      "title_en": "Two messages, one digest",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "تصادمات متعددة",
+        "ورسائل قابلة للتوسع",
+        "وهجوم نوستراداموس"
+      ],
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "ثم تنتقل المجموعة إلى التصادمات: بناء رسائل كثيرة بالبصمة نفسها في دوال التجزئة المتكررة، وصنع رسائل قابلة للتوسع، ثم هجوم يُلتزم فيه ببصمة قبل أن تُعرف الرسالة، فتُكشف بعدها رسالة مطابقة."
+    },
+    {
+      "template": "section",
+      "id": "cryptopals-set-7-p04",
+      "kicker": "المجموعة السابعة · الجانب",
+      "kicker_en": "Set 7 · The side channel",
+      "title": "الضغط يكشف",
+      "title_en": "Compression leaks",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "نسبة الضغط",
+        "معلومة عن المحتوى",
+        "وقناة جانبية"
+      ],
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "فيها أيضًا هجوم قناة جانبية على نسبة الضغط: حجم الناتج المضغوط يكشف ما إذا كان النص يحتوي سلسلة معيّنة، لأن التكرار يقلّل الحجم. المعلومة هنا لا تأتي من التشفير بل من أثره في الحجم."
+    },
+    {
+      "template": "takeaway",
+      "id": "cryptopals-set-7-p05",
+      "eyebrow": "خلاصة المجموعة",
+      "eyebrow_en": "In summary",
+      "title": "ما بقي معك",
+      "title_en": "What stays with you",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "الرمز ليس توقيعًا",
+        "والتصادم ممكن",
+        "والحجم معلومة"
+      ],
+      "reveal_at": "auto",
+      "duration": 21,
+      "narration": "ما يبقى أن رمز المصادقة ليس توقيعًا، وأن التصادم ليس احتمالًا نظريًّا بل نتيجة تُبنى، وأن كل أثر جانبي — حجم أو زمن — يمكن أن يحمل معلومة. ومن صمّم بلا هذه الثلاثة، ترك أبوابًا لا تظهر في الاختبارات."
+    },
+    {
+      "template": "closing",
+      "id": "cryptopals-set-7-closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المجموعة 8",
+      "title_en": "Crypto Challenge Set 8",
+      "title_px": 104,
+      "byline": "المجموعة 8",
+      "url": "/book/cryptopals/set-8/index/",
+      "note": "The Cryptopals Crypto Challenges — Cryptopals (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا نغلق هذه المجموعة. وفي الصفحة التالية آخر مجموعات الكتاب، وفيها المنحنيات الإهليلجية وهجماتها.",
+      "reveal_at": "auto",
+      "duration": 16
+    }
+  ]
+}

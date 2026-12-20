@@ -1,0 +1,170 @@
+{
+ "id": "go-production/learning-roadmap",
+ "book": "go-production",
+ "title": "Learning roadmap (خريطة التعلّم ودراسة الشيفرة)",
+ "head_left": "Production grade Go from scratch (من الصفر إلى الإنتاج)",
+ "head_right": "Episode 4 · Learning roadmap (الحلقة الرابعة: خريطة التعلّم ودراسة الشيفرة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 8.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "Production grade Go from scratch",
+   "eyebrow_en": "",
+   "title": "خريطة التعلّم ودراسة الشيفرة",
+   "title_en": "Learning roadmap",
+   "title_px": 112,
+   "byline": "الحلقة الرابعة · سبع وثلاثون حلقة",
+   "lede": "الحلقة الرابعة: ترتيب المصادر الرسمية، ثم قراءة الشيفرة الحقيقية كخطوة تعلّم.",
+   "stats": [
+    {
+     "value": "11",
+     "label": "خطوة في المسار"
+    },
+    {
+     "value": "1",
+     "label": "وثيقة تُقرأ مرارًا"
+    },
+    {
+     "value": "أسبوع",
+     "label": "لقراءة المكتبة القياسية"
+    }
+   ],
+   "id": "go-production-learning-roadmap-p01",
+   "reveal_at": "auto",
+   "narration": "الحلقة الرابعة لا تعلّم Go، بل ترتّب المصادر الرسمية بترتيب يجعل التعلّم أسرع: من التثبيت إلى الجولة إلى المواصفة إلى دليل الأسلوب، ثم إلى الشيفرة الحقيقية التي تُقرأ لا التي تُنسخ فقط.",
+   "item_px": 34,
+   "item_pad": 18,
+   "duration": 22.07
+  },
+  {
+   "template": "section",
+   "kicker": "الترتيب",
+   "kicker_en": "The order",
+   "title": "من التثبيت إلى الأسلوب",
+   "title_en": "From install to style",
+   "title_px": 88,
+   "items": [
+    "التثبيت ثم التحية ثم الجولة الرسمية",
+    "المواصفة ومرجع الوحدات",
+    "الوثيقة الفعّالة أهم وثيقة في القائمة",
+    "دليل أسلوب الشركة قبل أول سطر"
+   ],
+   "id": "go-production-learning-roadmap-p02",
+   "reveal_at": "auto",
+   "item_px": 36,
+   "item_pad": 22,
+   "narration": "الترتيب يبدأ بالتثبيت ثم برنامج التحية ثم الجولة الرسمية، ثم الأمثلة العملية، ثم المواصفة ومرجع الوحدات، ثم الوثيقة الفعّالة وهي أهم وثيقة في القائمة، ثم شرح بنية المشروع والأسئلة الشائعة، وأخيرًا دليل أسلوب الشركة التي أنشأت اللغة.",
+   "duration": 25.52
+  },
+  {
+   "template": "section",
+   "kicker": "قبل الشيفرة",
+   "kicker_en": "Before code",
+   "title": "قواعد واضحة أولًا",
+   "title_en": "Clear rules first",
+   "title_px": 96,
+   "items": [
+    "كيف تسمّي الملفات والدوال والأخطاء",
+    "كيف تصمّم الواجهات والبنى",
+    "الوقت يذهب إلى منطق العمل لا التنسيق"
+   ],
+   "id": "go-production-learning-roadmap-p03",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "لماذا يأتي دليل الأسلوب قبل الشيفرة؟ لأنك تحصل على قواعد واضحة قبل أن تكتب سطرًا: كيف تسمّي الملفات والدوال والأخطاء، وكيف تصمّم الواجهات والبنى. حين تكون القواعد واضحة ينفق المرء وقته على منطق العمل لا على النقاش حول التنسيق.",
+   "duration": 26.9
+  },
+  {
+   "template": "section",
+   "kicker": "الخطوة الثانية",
+   "kicker_en": "The second step",
+   "title": "اقرأ المكتبة القياسية",
+   "title_en": "Read the standard library",
+   "title_px": 88,
+   "items": [
+    "افتح حزمة الخادم في المكتبة القياسية",
+    "راقب التسمية والتعليقات والاستيراد",
+    "لا تفهم كل شيء، وهذا متوقّع"
+   ],
+   "id": "go-production-learning-roadmap-p04",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "ثم تأتي الخطوة التي يشدّد عليها الفيديو: اقرأ شيفرة المكتبة القياسية نفسها. افتح مستودع golang/go ومجلد src، ثم حزمة net/http وملف client.go، وراقب كيف يسمّون الحزم والدوال والبنى، وكيف يكتبون التعليقات. لا تفهم كل شيء، فالهدف أن يتعوّد ذهنك على صياغة Go.",
+   "duration": 28.97
+  },
+  {
+   "template": "section",
+   "kicker": "مشروع مفتوح",
+   "kicker_en": "An open project",
+   "title": "من نقطة الدخول",
+   "title_en": "From the entry point",
+   "title_px": 96,
+   "items": [
+    "ابدأ من الملف الأول واتبع مسار الطلب",
+    "اسأل عن مسؤولية كل طبقة وحدودها",
+    "سجّل ما يعجبك في ملاحظاتك"
+   ],
+   "id": "go-production-learning-roadmap-p05",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "بعد المكتبة القياسية يأتي مشروع مفتوح المصدر ناجح في مجالك. ابدأ من نقطة الدخول واتبع الطريق الذي يسلكه الطلب، ولا تحاول قراءة كل ملف. اسأل عن كل طبقة: ما مسؤوليتها، وما حدودها مع الطبقة التالية، وسجّل ما يعجبك لتصنع أسلوبك.",
+   "duration": 27.59
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "Takeaway",
+   "title": "القراءة تصنع الفرق",
+   "title_en": "Reading makes the difference",
+   "title_px": 96,
+   "items": [
+    "المسار الرسمي يحدّد الترتيب",
+    "الشيفرة الحقيقية تعلّم الأسلوب",
+    "من لا يقرأ يبقى في مشروعه الأول"
+   ],
+   "id": "go-production-learning-roadmap-p06",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "الفكرة الجامعة أنّ قراءة الشيفرة ليست خطوة إضافية في التعلّم، بل هي الخطوة التي تصنع الفرق بين من يعرف قواعد اللغة ومن يكتب شيفرة تُقرأ وتُصان. ومن لا يقرأ شيفرة جيدة يبقى محصورًا في ما رآه في مشروعه الأول.",
+   "duration": 26.9
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الأولويات قبل أن تكتب سطرًا",
+   "title_en": "priorities",
+   "title_px": 80,
+   "byline": "القسم التالي · الأولويات قبل أن تكتب سطرًا",
+   "url": "/book/go-production/go/priorities",
+   "note": "Production grade Go from scratch — Sriniously (YouTube playlist) (المصدر لا يذكر ترخيصًا)",
+   "id": "go-production-learning-roadmap-p07",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18,
+   "narration": "فإن أردت أن تبدأ الشيفرة بترتيب صحيح، فالحلقة التالية تحدّد الأولويات قبل أول سطر تكتبه.",
+   "duration": 10.34
+  }
+ ],
+ "provenance": {
+  "page": "content/go-production/go--learning-roadmap.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

@@ -1,0 +1,148 @@
+{
+  "id": "algorithms-unplugged/ch28_eulerian_circuits",
+  "book": "algorithms-unplugged",
+  "title": "Eulerian Circuits (الدورات الأويلرية)",
+  "head_left": "Algorithms Unplugged (الخوارزميات بدون حاسوب)",
+  "head_right": "Chapter twenty-eight (الفصل الثامن والعشرون)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 9.0
+  },
+  "provenance": {
+    "page": "content/algorithms-unplugged/ch28_eulerian_circuits--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "algorithms-unplugged-ch28-p01",
+      "eyebrow": "الفصل الثامن والعشرون · التخطيط والتنسيق",
+      "eyebrow_en": "Chapter twenty-eight · Planning and coordination",
+      "title": "الدورات الأويلرية",
+      "title_en": "Eulerian Circuits",
+      "title_px": 116,
+      "byline": "Michael Behrisch · Amin Coja-Oghlan · Peter Liske",
+      "lede": "ارسم الشكل كله دون أن ترفع القلم ودون أن تعيد أي خط مرتين.",
+      "stats": "list",
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "بيت بابا نويل لغز صغير: ارسم الشكل كله بقلم واحد، دون أن ترفع القلم ودون أن تعيد أي خط مرتين. الفصل يعرض المسألة نفسها التي شغلت أويلر في جسور كونيغسبرغ، ويبيّن متى يوجد هذا الطريق ومتى يستحيل."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch28-p02",
+      "kicker": "اللغز",
+      "kicker_en": "The puzzle",
+      "title": "قلم واحد وخطوط لا تتكرر",
+      "title_en": "One pen, no repeated line",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "اللغز يبدو تسلية، لكنه يحمل مسألة رياضية كاملة: هل يوجد مسار يمرّ بكل ضلع في الرسم مرة واحدة بالضبط ويعود إلى نقطة البداية؟ والجواب لا يعتمد على الذكاء في الرسم، بل على بنية الرسم نفسه."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch28-p03",
+      "kicker": "الدرجات",
+      "kicker_en": "The degrees",
+      "title": "كم ضلعًا يلتقي في كل نقطة",
+      "title_en": "How many lines meet at each point",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "المفتاح هو عدد الأضلاع الملتقية في كل عقدة. فمن يدخل عقدة لا بدّ أن يخرج منها، فتحتاج العقدة الداخلية إلى عدد زوجي من الأضلاع. وإن كانت عقدة واحدة فردية، تعذّر المرور بها مرتين دون تكرار ضلع."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch28-p04",
+      "kicker": "الشرط",
+      "kicker_en": "The condition",
+      "title": "كل الدرجات زوجية",
+      "title_en": "All degrees even",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "لهذا يقول أويلر إن الدورة الأويلرية توجد إذا كان الرسم متصلًا وكل عقدة فيه ذات درجة زوجية. وفي جسور كونيغسبرغ كانت العقد فردية، فاستحالت الجولة، وهذا ما أثبته أويلر سنة ألف وسبعمائة وستة وثلاثين."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch28-p05",
+      "kicker": "الخوارزمية",
+      "kicker_en": "The algorithm",
+      "title": "امشِ وامسح الأضلاع",
+      "title_en": "Walk and erase the edges",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "إذا تحقق الشرط، فبناء الدورة سهل: ابدأ من أي عقدة، وامش في أي ضلع غير مستخدم، وامسحه بعد المرور، ولا تتوقف إلا حين تعود ولا ضلع أمامك. وإن بقيت أضلاع، أضف دورات صغيرة إلى الدورة الكبرى."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch28-p06",
+      "kicker": "التعميم",
+      "kicker_en": "Generalisation",
+      "title": "مسار بدل دورة",
+      "title_en": "A path instead of a circuit",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "إن أردنا مسارًا لا دورة، فالشرط أن تكون العقد الفردية اثنتين لا أكثر، نبدأ من إحداهما وننتهي عند الأخرى. وبهذا تصير المسألة تشخيصًا: عدد العقد الفردية يحدّد الجواب قبل أن نرسم خطًّا واحدًا."
+    },
+    {
+      "template": "takeaway",
+      "id": "algorithms-unplugged-ch28-p07",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "ما يبقى",
+      "title_en": "What stays",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": "list",
+      "note": "بقية الفصل: لغز بيت بابا نويل، وبرهان الشرط، وتطبيقات على شبكات الطرق.",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "أويلر لم يحلّ اللغز بالتجربة، بل بإيجاد خاصية تُقرأ من الرسم بلا رسم. وهذا هو الفرق بين من يجرّب كل طريق ومن يعرف سلفًا أن الطريق موجود."
+    },
+    {
+      "template": "closing",
+      "id": "algorithms-unplugged-ch28-p08",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "دوائر عالية السرعة",
+      "title_en": "High-Speed Circles",
+      "title_px": 96,
+      "byline": "القسم التالي · دوائر عالية السرعة",
+      "url": "/book/algorithms-unplugged/ch29_high_speed_circles/index/",
+      "note": "Algorithms Unplugged — Berthold Vöcking, Helmut Alt, Martin Dietzfelbinger, Rüdiger Reischuk, Christian Scheideler, Heribert Vollmer, Dorothea Wagner (editors)",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "من الجسور إلى البكسلات: الفصل التالي يرسم دوائر على الشاشة بسرعة تكفي لثلاثين إطارًا في الثانية، بلا ضرب ولا جذور تربيعية في كل نقطة."
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "id": "algorithms-unplugged/ch31_dynamic_programming",
+  "book": "algorithms-unplugged",
+  "title": "Dynamic Programming – Evolutionary Distance (البرمجة الديناميكية — المسافة التطورية)",
+  "head_left": "Algorithms Unplugged (الخوارزميات بدون حاسوب)",
+  "head_right": "Chapter thirty-one (الفصل الحادي والثلاثون)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 9.0
+  },
+  "provenance": {
+    "page": "content/algorithms-unplugged/ch31_dynamic_programming--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "algorithms-unplugged-ch31-p01",
+      "eyebrow": "الفصل الحادي والثلاثون · التخطيط والتنسيق",
+      "eyebrow_en": "Chapter thirty-one · Planning and coordination",
+      "title": "البرمجة الديناميكية",
+      "title_en": "Dynamic Programming",
+      "title_px": 116,
+      "byline": "Norbert Blum · Matthias Kretschmer",
+      "lede": "كم يبعد إنسان النياندرتال عن الإنسان العاقل؟ متتاليتان ومسافة بينهما.",
+      "stats": "list",
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "عُثر على عظام رجل نياندرتال قبل مئة وخمسين سنة، ومنذ ذلك الحين نسأل عن صلته بنا. والجواب يأتي من متتاليات الحمض النووي، ومن مسافة تُحسب بين متتاليتين. الفصل يبيّن كيف تُحسب بجدول لا بتجربة كل الاحتمالات."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch31-p02",
+      "kicker": "النموذج",
+      "kicker_en": "The model",
+      "title": "متتاليتان وطفرات",
+      "title_en": "Two sequences and mutations",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "المتتالية سلسلة حروف من أربعة، والطفرات تُدخل حرفًا أو تحذفه أو تستبدله. والمسافة بين متتاليتين هي أقل تكلفة من الطفرات التي تحوّل إحداهما إلى الأخرى، فتصير المسألة: ما أرخص تحويل ممكن؟ فتصير المسافة رقمًا يُقارن."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch31-p03",
+      "kicker": "الطريقة الساذجة",
+      "kicker_en": "The naive way",
+      "title": "تعداد ينفجر",
+      "title_en": "An exploding enumeration",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "لو جرّبنا كل تسلسل ممكن من الطفرات لانفجر العدد: كل خطوة تفتح خيارات كثيرة، ومتتالية من مئة حرف تعطي عددًا من الاحتمالات أكبر من أن يُحسب. فالحاجة إلى طريقة تختصر لا إلى حساب أسرع."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch31-p04",
+      "kicker": "الجدول",
+      "kicker_en": "The table",
+      "title": "حلّ المسائل الصغيرة أولًا",
+      "title_en": "Solve the small ones first",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "البرمجة الديناميكية تبدأ من الأصغر: مسافة بادئة من الأولى وبادئة من الثانية، تُحسب من مسافات أقصر بخطوة واحدة. نملأ جدولًا كل خانة فيه تعتمد على ثلاث خانات قبلها، فنصل إلى الخانة الأخيرة وهي الجواب."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch31-p05",
+      "kicker": "لماذا تصحّ",
+      "kicker_en": "Why it is correct",
+      "title": "كل تحويل يمرّ بخانة",
+      "title_en": "Every conversion passes through a cell",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "يصحّ هذا لأن أي تحويل أمثل ينتهي بحرف من الأولى أو الثاني أو بكليهما، وكل حالة ينتهي إليها هي حالة أصغر حُلّت سابقًا. فلا حاجة إلى إعادة حساب شيء، وهذا هو معنى كلمة ديناميكية هنا."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch31-p06",
+      "kicker": "الكلفة",
+      "kicker_en": "The cost",
+      "title": "جدول بدل شجرة",
+      "title_en": "A table instead of a tree",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الكلفة تصير حاصل ضرب الطولين لا أسًّا، فمتتاليتان من ألف حرف تعنيان مليون خانة، وهي كلفة يقبلها الحاسوب. وبهذا يُقاس التشابه بين الأنواع، وتُبنى أشجار التطور من أرقام لا من رأي، لا تقديرًا من الشكل."
+    },
+    {
+      "template": "takeaway",
+      "id": "algorithms-unplugged-ch31-p07",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "ما يبقى",
+      "title_en": "What stays",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": "list",
+      "note": "بقية الفصل: النموذج الرياضي، والجدول كاملًا، والمسافة التطورية.",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "البرمجة الديناميكية ليست حيلة حسابية بل طريقة تفكير: إذا كانت المسألة تتكوّن من مسائل أصغر متكررة، فاحسب كل مسألة صغيرة مرة واحدة واحفظها، بدل أن تعيدها في كل فرع."
+    },
+    {
+      "template": "closing",
+      "id": "algorithms-unplugged-ch31-p08",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "أقصر المسارات",
+      "title_en": "Shortest Paths",
+      "title_px": 96,
+      "byline": "القسم التالي · أقصر المسارات",
+      "url": "/book/algorithms-unplugged/ch32_shortest_paths/index/",
+      "note": "Algorithms Unplugged — Berthold Vöcking, Helmut Alt, Martin Dietzfelbinger, Rüdiger Reischuk, Christian Scheideler, Heribert Vollmer, Dorothea Wagner (editors)",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "من المسافة بين متتاليتين إلى الطريق بين نقطتين: الفصل التالي يبحث عن أقصر مسار في مدينة كاملة، ويبيّن كيف ينمو البحث دائرة من نقطة البداية حتى يبلغ الهدف."
+    }
+  ]
+}

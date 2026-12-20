@@ -37,30 +37,6 @@
       ]
     },
     {
-      "key": "systems",
-      "title": "أمن الشبكات من منظور الأنظمة",
-      "titleAr": "أمن الشبكات من منظور الأنظمة",
-      "sections": [
-        {
-          "slug": "index",
-          "title": "أمن الشبكات من منظور الأنظمة",
-          "order": 3
-        }
-      ]
-    },
-    {
-      "key": "infra",
-      "title": "أمن البنية التحتية",
-      "titleAr": "أمن البنية التحتية",
-      "sections": [
-        {
-          "slug": "index",
-          "title": "أمن البنية التحتية",
-          "order": 4
-        }
-      ]
-    },
-    {
       "key": "crypto",
       "title": "التشفير في الشبكات",
       "titleAr": "التشفير في الشبكات",
@@ -85,18 +61,6 @@
       ]
     },
     {
-      "key": "firewall",
-      "title": "جدران الحماية",
-      "titleAr": "جدران الحماية",
-      "sections": [
-        {
-          "slug": "index",
-          "title": "جدران الحماية",
-          "order": 7
-        }
-      ]
-    },
-    {
       "key": "authentication",
       "title": "المصادقة والتفويض",
       "titleAr": "المصادقة والتفويض",
@@ -117,6 +81,42 @@
           "slug": "index",
           "title": "أمن طبقة النقل (TLS)",
           "order": 9
+        }
+      ]
+    },
+    {
+      "key": "systems",
+      "title": "أمن الشبكات من منظور الأنظمة",
+      "titleAr": "أمن الشبكات من منظور الأنظمة",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "أمن الشبكات من منظور الأنظمة",
+          "order": 3
+        }
+      ]
+    },
+    {
+      "key": "infra",
+      "title": "أمن البنية التحتية",
+      "titleAr": "أمن البنية التحتية",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "أمن البنية التحتية",
+          "order": 4
+        }
+      ]
+    },
+    {
+      "key": "firewall",
+      "title": "جدران الحماية",
+      "titleAr": "جدران الحماية",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "جدران الحماية",
+          "order": 7
         }
       ]
     }

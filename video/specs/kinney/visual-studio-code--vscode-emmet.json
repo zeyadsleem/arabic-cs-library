@@ -26,6 +26,7 @@
     {
       "template": "section",
       "id": "kinney-visual-studio-code--vscode-emmet-p01",
+      "duration": 23.45,
       "kicker": "ما هو",
       "kicker_en": "What it is",
       "items": [
@@ -41,6 +42,7 @@
     {
       "template": "section",
       "id": "kinney-visual-studio-code--vscode-emmet-p02",
+      "duration": 28.28,
       "kicker": "التوسيع",
       "kicker_en": "Expansion",
       "items": [
@@ -56,6 +58,7 @@
     {
       "template": "section",
       "id": "kinney-visual-studio-code--vscode-emmet-p03",
+      "duration": 25.52,
       "kicker": "الأنماط",
       "kicker_en": "The patterns",
       "items": [
@@ -71,6 +74,7 @@
     {
       "template": "section",
       "id": "kinney-visual-studio-code--vscode-emmet-p04",
+      "duration": 28.28,
       "kicker": "السمات",
       "kicker_en": "Attributes",
       "items": [
@@ -86,6 +90,7 @@
     {
       "template": "closing",
       "id": "kinney-visual-studio-code--vscode-emmet-p05",
+      "duration": 6.9,
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "تمارين",

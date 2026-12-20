@@ -119,7 +119,13 @@ def card_key(text):
 
 
 def norm(text):
-    return ' '.join((text or '').translate(BIDI).split())
+    # Arabic punctuation attaches to the word before it and is followed by one space. The
+    # registry rows are hand-written and go-tasker's carries "Sriniously ؛ الترجمة" while
+    # the composed credit writes "Sriniously؛ الترجمة" (qc.tight_arabic_punct, 20 Dec 2026),
+    # so the spacing before the punctuation is compared away on both sides.
+    out = ' '.join((text or '').translate(BIDI).split())
+    out = re.sub(r'\s+([\u061b\u060c\u061f])', r'\1', out)
+    return re.sub(r'([\u061b\u060c\u061f])(?=\S)', r'\1 ', out)
 
 
 def short_uri(url):

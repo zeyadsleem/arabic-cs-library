@@ -1,0 +1,148 @@
+{
+  "id": "algorithms-unplugged/ch41_simulated_annealing",
+  "book": "algorithms-unplugged",
+  "title": "Simulated Annealing (التلدين المحاكى)",
+  "head_left": "Algorithms Unplugged (الخوارزميات بدون حاسوب)",
+  "head_right": "Chapter forty-one (الفصل الحادي والأربعون)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 9.0
+  },
+  "provenance": {
+    "page": "content/algorithms-unplugged/ch41_simulated_annealing--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "algorithms-unplugged-ch41-p01",
+      "eyebrow": "الفصل الحادي والأربعون · التحسين",
+      "eyebrow_en": "Chapter forty-one · Optimization",
+      "title": "التلدين المحاكى",
+      "title_en": "Simulated Annealing",
+      "title_px": 116,
+      "byline": "Peter Rossmanith",
+      "lede": "اقبل أحيانًا حلًّا أسوأ، لتصل إلى حلّ أفضل: هذه هي الحيلة.",
+      "stats": "list",
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "البحث المحلي يتحسّن خطوة خطوة، لكنه قد يعلق في قاع صغير لا يعرف كيف يخرج منه. الفصل يعرض التلدين المحاكى، الذي يستعير فكرة من تبريد المعادن، ويقبل أحيانًا خطوة أسوأ ليخرج من المأزق."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch41-p02",
+      "kicker": "المأزق",
+      "kicker_en": "The trap",
+      "title": "قاع محلي ليس الأفضل",
+      "title_en": "A local valley is not the best",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "البحث المحلي ينزل دائمًا: كل خطوة تحسّن الحل، فيتوقف عند أول قاع. لكن القاع قد يكون محليًّا لا عالميًّا، ولا يوجد فيه اتجاه يحسّن، فتبقى الخوارزمية عالقة بلا حيلة، ولا حيلة له للخروج منه."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch41-p03",
+      "kicker": "الفكرة",
+      "kicker_en": "The idea",
+      "title": "اقبل الأسوأ أحيانًا",
+      "title_en": "Sometimes accept the worse",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الحل أن نقبل أحيانًا خطوة تُسيء الحل قليلًا، لعلّها تفتح طريقًا إلى قاع أعمق. وكلما كان الحل الحالي أفضل، قلّ قبولنا للأسوأ، لأننا لا نريد أن نفسد ما وجدناه، بجرعة محسوبة لا عشوائية."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch41-p04",
+      "kicker": "الحرارة",
+      "kicker_en": "The temperature",
+      "title": "تبرّد تدريجي",
+      "title_en": "Cool down gradually",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "يُحكم ذلك بمعامل يُسمّى الحرارة: في البداية عالية فيُقبل الكثير من الخطوات السيئة، ثم تنخفض تدريجيًّا فيصير القبول نادرًا. وفي النهاية يتصرّف البحث كبحث محلي عادي، فيستقرّ في حلّ جيد، فيتوازن الاستكشاف والاستقرار."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch41-p05",
+      "kicker": "الاسم",
+      "kicker_en": "The name",
+      "title": "من صناعة المعادن",
+      "title_en": "From metallurgy",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الاسم من التلدين في المعادن: المعدن يُسخَّن ثم يُبرَّد ببطء، فتصير ذرّاته في وضع أكثر استقرارًا. والتبريد السريع يجمّد البنية في وضع غير مثالي، ولهذا يشترط في الخوارزمية أيضًا أن تبرد ببطء."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch41-p06",
+      "kicker": "الاستخدام",
+      "kicker_en": "In use",
+      "title": "حيث لا حلّ دقيق",
+      "title_en": "Where no exact answer exists",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "تُستخدم حين لا تُعرف طريقة دقيقة أو تكون مكلفة: تخطيط الدوائر، وتوزيع المكوّنات، وجدولة، وتحسين مسارات. وهي لا تضمن الأفضل، لكنها تعطي حلًّا جيدًا في وقت معقول، وهذا هو المطلوب في هذه المسائل."
+    },
+    {
+      "template": "takeaway",
+      "id": "algorithms-unplugged-ch41-p07",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "What stays",
+      "title_en": "What stays",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": "list",
+      "note": "بقية الفصل: الخوارزمية، ومعامل الحرارة، وأمثلة تطبيقية.",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "التلدين المحاكى يعترف بأن الطريق إلى الحل الأفضل قد يمرّ بحلّ أسوأ، وأن الذهاب إلى الأسوأ بجرعة محسوبة، ثم تقليلها، هو ما يفرّق بين بحث يعلق وبحث يصل."
+    },
+    {
+      "template": "closing",
+      "id": "algorithms-unplugged-ch41-p08",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تفاصيل المؤلفين",
+      "title_en": "Author Details",
+      "title_px": 96,
+      "byline": "القسم التالي · تفاصيل المؤلفين",
+      "url": "/book/algorithms-unplugged/backmatter/index/",
+      "note": "Algorithms Unplugged — Berthold Vöcking, Helmut Alt, Martin Dietzfelbinger, Rüdiger Reischuk, Christian Scheideler, Heribert Vollmer, Dorothea Wagner (editors)",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "بهذا تنتهي مقالات الكتاب. الصفحة الأخيرة تعرّف بمحرّري الكتاب ومؤلفي مقالاته، ومن كتب كل فصل من الفصول الحادية والأربعين."
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+ "id": "db-design/appendix-b",
+ "book": "db-design",
+ "title": "Sample ERD Exercises (الملحق B: تمارين مخطط الكيانات والعلاقات)",
+ "head_left": "Database Design (تصميم قواعد البيانات)",
+ "head_right": "Appendix B · Sample ERD Exercises (الملحق B: تمارين مخطط الكيانات والعلاقات)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 8.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "الملحق B",
+   "eyebrow_en": "Appendix B",
+   "title": "الملحق B: تمارين مخطط الكيانات والعلاقات",
+   "title_en": "Appendix B: Sample ERD Exercises",
+   "title_px": 104,
+   "byline": "Database Design · Adrienne Watt & Nelson Eng",
+   "lede": "تمارين على المخطط من وصف نصّي، وحدود العلاقات، وحلّ أحدها خطوة بخطوة.",
+   "stats": [
+    {
+     "value": "3",
+     "label": "تمارين"
+    },
+    {
+     "value": "1",
+     "label": "حل كامل"
+    }
+   ],
+   "id": "db-design-appendix-b-p01",
+   "reveal_at": "auto",
+   "narration": "الملحق الثاني مجموعة تمارين على مخطط الكيانات والعلاقات: يُعطى وصف نصّي ويُطلب منه المخطط. والتدريب هنا هو ما يثبّت المهارة، لأن قراءة مخطط جاهز لا تُنتج نفس الفهم الذي يُنتجه بناء مخطط من وصف.",
+   "item_px": 34,
+   "item_pad": 18,
+   "duration": 23.45
+  },
+  {
+   "template": "section",
+   "kicker": "القراءة",
+   "kicker_en": "Reading the brief",
+   "title": "من النص إلى الأسماء",
+   "title_en": "Text to nouns",
+   "title_px": 88,
+   "items": [
+    "اقرأ الوصف مرتين",
+    "واستخرج الأسماء المتكررة",
+    "واهجر الأفعال والصفات"
+   ],
+   "id": "db-design-appendix-b-p02",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "أول ما يُفعل في التمرين قراءة الوصف مرتين: مرة لفهم العمل، ومرة لاستخراج الأسماء التي تصير كيانات. والأفعال والصفات تُهجر هنا، لأنها تصير لاحقًا علاقات وخصائص، وخلطها بالكيانات في البداية هو أكثر ما يُفسد المخطط.",
+   "duration": 24.14
+  },
+  {
+   "template": "section",
+   "kicker": "الحدود",
+   "kicker_en": "Cardinality",
+   "title": "كم واحد مقابل كم",
+   "title_en": "One against many",
+   "title_px": 96,
+   "items": [
+    "واحد لواحد",
+    "وواحد لكثير",
+    "وكثير لكثير بمفتاحين"
+   ],
+   "id": "db-design-appendix-b-p03",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "بعد الأسماء تُقرأ الحدود: هل المكوّن الواحد يخصّ مورّدًا واحدًا أم عدة؟ وهل المنتج يحتاج مكوّنًا واحدًا أم عدة؟ والجواب يُقرأ من نصّ الوصف لا من العادة، لأن الحدود هي ما يحدّد موضع المفتاح الأجنبي، وخطؤها يُنتج جدولًا لا يستوعب الحالات التي وصفها المستخدم.",
+   "duration": 30.34
+  },
+  {
+   "template": "section",
+   "kicker": "الاختيار",
+   "kicker_en": "Optionality",
+   "title": "يجوز أم يجب",
+   "title_en": "May or must",
+   "title_px": 104,
+   "items": [
+    "يمكن أن يوجد دون الطرف الآخر",
+    "أو لا يمكن",
+    "والفرق يُكتب على الخط"
+   ],
+   "id": "db-design-appendix-b-p04",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "الحدود تصف العدد، ويُضاف إليها سؤال آخر: هل يجوز أن يوجد الكيان دون الطرف الآخر؟ فالمورّد قد يوجد دون أن يوفّر مكوّنًا، أما المنتج فلا يوجد دون مكوّنات. والفرق بين الحالتين يُكتب على طرفي الخط، وهو ما يُحدّد لاحقًا أين يُسمح بالفراغ وأين يُمنع.",
+   "duration": 30.34
+  },
+  {
+   "template": "section",
+   "kicker": "الحل",
+   "kicker_en": "The answer",
+   "title": "خمسة جداول",
+   "title_en": "Five tables",
+   "title_px": 104,
+   "items": [
+    "المكوّن والمنتج والمورّد",
+    "وجدولا ربط",
+    "بمفتاحين مركّبين"
+   ],
+   "id": "db-design-appendix-b-p05",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "في حلّ تمرين المكوّنات والمنتجات تظهر خمسة جداول: المكوّن والمنتج والمورّد، ثم جدول يربط المكوّن بمورّده، وجدول يربط المكوّن بالمنتج ويحمل كمية كل مكوّن في المنتج. والجدولان الأخيران مفتاح كل منهما مركّب من الطرفين.",
+   "duration": 23.45
+  },
+  {
+   "template": "section",
+   "kicker": "المراجعة",
+   "kicker_en": "Self-check",
+   "title": "راجع إجابتك",
+   "title_en": "Check your answer",
+   "title_px": 104,
+   "items": [
+    "هل كل اسم صار جدولًا؟",
+    "هل كل حدّ له مفتاح؟",
+    "وهل يجيب المخطط عن الأسئلة؟"
+   ],
+   "id": "db-design-appendix-b-p06",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "بعد الحل تُراجَع الإجابة بثلاثة أسئلة: هل صار كل اسم في الوصف جدولًا أو خاصية في مكانها؟ وهل كل حدّ ترتّب عليه مفتاح في الموضع الصحيح؟ وهل يجيب المخطط عن أسئلة العمل بلا جدول زائد؟ وما زاد من الجداول بلا سؤال فهو تعقيد لا تصميم.",
+   "duration": 31.03
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "Takeaway",
+   "title": "التدريب على الوصف",
+   "title_en": "Practise on the brief",
+   "title_px": 96,
+   "items": [
+    "الوصف هو المصدر",
+    "والحدود تُقرأ منه",
+    "والمراجعة تُغلق الحلقة"
+   ],
+   "id": "db-design-appendix-b-p07",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "الخلاصة أن التمرين يعلّم قراءة الوصف لا رسم المستطيلات: الأسماء من الوصف، والحدود من الوصف، والاختيار من الوصف. ومن تدرّب على وصف قصير بهذه الطريقة يستطيع أن يواجه وصفًا طويلًا في العمل، لأن الطريقة نفسها لا تتغيّر بتغيّر الحجم.",
+   "duration": 26.9
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الملحق D: مختبر SQL مع الحلول",
+   "title_en": "Appendix D: SQL Lab with Solution",
+   "title_px": 80,
+   "byline": "الملحق D: مختبر SQL مع الحلول",
+   "url": "/book/db-design/appendix-d/index/",
+   "note": "Database Design — 2nd Edition — Adrienne Watt & Nelson Eng (CC BY 4.0) · creativecommons.org/licenses/by/4.0",
+   "id": "db-design-appendix-b-closing",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18,
+   "narration": "فإن أردت أن تطبّق ما تعلّمته على قاعدة جاهزة، فالملحق الأخير مختبر عملي في لغة الاستعلامات مع حلوله.",
+   "duration": 12.41
+  }
+ ],
+ "provenance": {
+  "page": "content/db-design/appendix-b--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

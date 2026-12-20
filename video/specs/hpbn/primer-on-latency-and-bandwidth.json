@@ -26,6 +26,7 @@
     {
       "template": "title",
       "id": "hpbn-latency-bandwidth-p01",
+      "duration": 18.62,
       "eyebrow": "High Performance Browser Networking",
       "eyebrow_en": "",
       "title": "زمن الانتقال وعرض النطاق",
@@ -53,6 +54,7 @@
     {
       "template": "section",
       "id": "hpbn-latency-bandwidth-p02",
+      "duration": 22.07,
       "kicker": "الفصل الأول",
       "kicker_en": "Chapter 1",
       "title": "السرعة ميزة",
@@ -71,6 +73,7 @@
     {
       "template": "section",
       "id": "hpbn-latency-bandwidth-p03",
+      "duration": 24.14,
       "kicker": "مكوّنات التأخير",
       "kicker_en": "Where the time goes",
       "title": "أربعة تأخيرات في كل حزمة",
@@ -91,6 +94,7 @@
     {
       "template": "section",
       "id": "hpbn-latency-bandwidth-p04",
+      "duration": 28.97,
       "kicker": "حد فيزيائي",
       "kicker_en": "A physical limit",
       "title": "سرعة الضوء",
@@ -111,6 +115,7 @@
     {
       "template": "section",
       "id": "hpbn-latency-bandwidth-p05",
+      "duration": 22.07,
       "kicker": "الميل الأخير",
       "kicker_en": "The last mile",
       "title": "زمن الميل الأخير",
@@ -131,6 +136,7 @@
     {
       "template": "section",
       "id": "hpbn-latency-bandwidth-p06",
+      "duration": 25.52,
       "kicker": "قلب الشبكة",
       "kicker_en": "The core",
       "title": "عرض النطاق في الشبكات الأساسية",
@@ -150,6 +156,7 @@
     {
       "template": "section",
       "id": "hpbn-latency-bandwidth-p07",
+      "duration": 26.21,
       "kicker": "حافة الشبكة",
       "kicker_en": "The edge",
       "title": "عرض النطاق عند الحافة",
@@ -169,6 +176,7 @@
     {
       "template": "takeaway",
       "id": "hpbn-latency-bandwidth-p08",
+      "duration": 25.52,
       "eyebrow": "درس الفصل",
       "eyebrow_en": "The lesson",
       "title": "زمن الانتقال هو القيد",
@@ -188,6 +196,7 @@
     {
       "template": "closing",
       "id": "hpbn-latency-bandwidth-p09",
+      "duration": 15.17,
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "الوحدات الأساسية لـ TCP",

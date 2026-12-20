@@ -1,0 +1,184 @@
+{
+ "id": "effective-go/concurrency",
+ "book": "effective-go",
+ "title": "Concurrency (التزامن)",
+ "head_left": "Effective Go (دليل الكتابة الفعّالة)",
+ "head_right": "One lesson per section (درس لكل قسم)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 5.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "الفصل الرابع عشر · التزامن",
+   "eyebrow_en": "Chapter 14 · Concurrency",
+   "title": "التزامن",
+   "title_en": "Concurrency",
+   "title_px": 118,
+   "byline": "Effective Go · The Go Authors",
+   "lede": "شارك الذاكرة بالتواصل، والمهمة الخفيفة دالة تعمل بجانب غيرها.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "شعار للتصميم"
+    },
+    {
+     "value": "0",
+     "label": "مسابقات بيانات بالتصميم"
+    }
+   ],
+   "id": "effective-go-concurrency-p01",
+   "reveal_at": "auto",
+   "narration": "قسم التزامن يبدأ من فكرة واحدة تُغيّر طريقة الكتابة: القيم المشتركة تُمرَّر على القنوات ولا تُشارك أبدًا بقصد من خيوط تنفيذ منفصلة. فلا يسمح الوصول إلى القيمة في لحظة معطاة إلا لمهمة واحدة، ولا يمكن أن تحدث مسابقات بيانات بالتصميم.",
+   "duration": 27.59
+  },
+  {
+   "template": "section",
+   "kicker": "الشعار",
+   "kicker_en": "The slogan",
+   "title": "شارك بالتواصل",
+   "title_en": "Share by communicating",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "القيم تُمرَّر على القنوات",
+    "لا تُشارك بين خيوط التنفيذ",
+    "فلا مسابقات بيانات بالتصميم"
+   ],
+   "id": "effective-go-concurrency-p02",
+   "reveal_at": "auto",
+   "narration": "الشعار الذي اختاره كاتبو اللغة لتشجيع هذه الطريقة: لا تتواصل لمشاركة الذاكرة، بل شارك الذاكرة بالتواصل. ومعناه العملي أنّ التنسيق يحدث بتمرير القيم، فالوصول إلى القيمة في لحظة معطاة مقيّد بمهمة واحدة، وهذا ما يجعل مسابقات البيانات غير ممكنة إذا التُزم النمط.",
+   "duration": 28.97
+  },
+  {
+   "template": "section",
+   "kicker": "الحدّ",
+   "kicker_en": "The limit",
+   "title": "الشعار ليس مطلقًا",
+   "title_en": "The slogan has limits",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "عدّادات المراجع بقفل",
+    "القناة للتحكّم في الوصول",
+    "والوضوح هو المعيار"
+   ],
+   "id": "effective-go-concurrency-p03",
+   "reveal_at": "auto",
+   "narration": "يمكن أن يُؤخذ المنهج إلى حدّ أبعد مما ينبغي: عدّاد مراجع بسيط يُفضَّل أن يُنفَّذ بقفل حول متغيّر عددي، لأن القناة هنا تُضيف تعقيدًا بلا فائدة. وعلى المستوى العام، استعمال القنوات للتحكّم في الوصول يجعل كتابة برامج واضحة وصحيحة أسهل، لكن الوضوح هو المعيار لا الشعار.",
+   "duration": 31.72
+  },
+  {
+   "template": "section",
+   "kicker": "النموذج",
+   "kicker_en": "The model",
+   "title": "نسخ متواصلة",
+   "title_en": "Communicating processes",
+   "title_px": 104,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "برنامج أحادي لا يحتاج تزامنًا",
+    "ونسختاه لا تحتاجانه",
+    "والتواصل بينهما هو التزامن"
+   ],
+   "id": "effective-go-concurrency-p04",
+   "reveal_at": "auto",
+   "narration": "طريقة للتفكير في النموذج: برنامج أحادي الخيط يعمل على معالج واحد لا يحتاج أدوات تزامن، ونسخة أخرى منه لا تحتاجها أيضًا. فإذا جعلت النسختين تتواصلان، وكان التواصل هو أداة التزامن، فلا حاجة إلى تزامن آخر. وأنابيب نظام يونكس تناسب هذا النموذج تمامًا.",
+   "duration": 28.97
+  },
+  {
+   "template": "section",
+   "kicker": "المهمة",
+   "kicker_en": "Goroutines",
+   "title": "دالة تعمل بالتزامن",
+   "title_en": "A function running alongside",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "كلمة قبل النداء تُشغّلها",
+    "تنتهي بصمت عند الاكتمال",
+    "وأخفّ من خيط نظام التشغيل"
+   ],
+   "id": "effective-go-concurrency-p05",
+   "reveal_at": "auto",
+   "narration": "المهمة الخفيفة دالة تُنفَّذ بالتزامن مع غيرها في نطاق العناوين نفسه، وتُشغَّل بكلمة قبل النداء، وحين يكتمل النداء تنتهي في صمت. والاسم مقصود لأن المصطلحات القائمة تحمل دلالات مضلّلة، وهي خفيفة الوزن فلا تكلّف أكثر قليلًا من تخصيص مساحة مكدّس.",
+   "duration": 27.59
+  },
+  {
+   "template": "section",
+   "kicker": "المكدّس",
+   "kicker_en": "Stacks",
+   "title": "صغيرة ثم تنمو",
+   "title_en": "Small, then it grows",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "تبدأ صغيرة ورخيصة",
+    "وتنمو من الكومة عند الحاجة",
+    "وتُوزَّع على عدة خيوط"
+   ],
+   "id": "effective-go-concurrency-p06",
+   "reveal_at": "auto",
+   "narration": "المكدّسات تبدأ صغيرة فهي رخيصة، وتنمو بتخصيص وتحرير من الكومة عند الحاجة. والمهام تُوزَّع على عدة خيوط نظام تشغيل، فإن اعترى إحداها حجب أثناء انتظار إدخال أو إخراج واصلت غيرها العمل. وبهذا يُخفى كثير من تعقيدات إنشاء الخيوط وإدارتها.",
+   "duration": 26.9
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "Takeaway",
+   "title": "ابدأ بسيطًا",
+   "title_en": "Start simple",
+   "title_px": 104,
+   "items": [
+    "قناة واحدة تحلّ كثيرًا",
+    "وقفل لعدّاد مشترك",
+    "والوضوح قبل الإتقان"
+   ],
+   "id": "effective-go-concurrency-p07",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "الخلاصة أنّ التزامن يبدأ بسيطًا: قناة واحدة بين منتج ومستهلك تحلّ كثيرًا من الحالات، وقفل حول عدّاد مشترك هو الحلّ الصحيح لحالته، ولا حاجة إلى بناء شبكة قنوات في أول خدمة. والوضوح لمن يقرأ الشيفرة بعدك هو المعيار الذي يُحكم به على التصميم.",
+   "duration": 29.66
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الأخطاء",
+   "title_en": "Errors",
+   "title_px": 88,
+   "byline": "الصفحة التالية · الأخطاء",
+   "url": "/book/effective-go/errors/index/",
+   "note": "Go الفعّالة — The Go Authors (CC BY 4.0) · الترجمة العربية · creativecommons.org/licenses/by/4.0",
+   "id": "effective-go-concurrency-p08",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18,
+   "narration": "فإن أردت أن ترى كيف تُوصف الأخطاء وتُفحص، فالقسم التالي عن الأخطاء.",
+   "duration": 8.28,
+   "keep_headline": true
+  }
+ ],
+ "provenance": {
+  "page": "content/effective-go/concurrency--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent",
+  "closing_card_corrected": "Closing card corrected on 20 Dec 2026 from the film itself: the film prints the destination card - title, English title, byline and url all name the next page - and this spec carried the page-sourced \"from X to Y\" card with the source url instead. Three fields replaced and keep_headline set, because the film prints the headline and the byline as two blocks. The card still differs from the film in size and position by the pixel gate's measure, which is the closing template against these older films, not this card."
+ },
+ "version": 1
+}

@@ -186,8 +186,13 @@ def main():
             problems.append(f'{book}: {got_cards - marked} of {got_cards} card(s) print no '
                             f'marker, and the row requires {required}')
         if not required and marked:
+            # Name the cards: a count of markers in a book whose row requires none sent a
+            # reader looking through 24 specs by hand (main, 20 Dec 2026). The note that
+            # matched is printed too, because the marker regex can match a parenthesis
+            # that is not a licence at all.
+            named = [n[:110] for n in notes if MARKER.search(n)][:6]
             problems.append(f'{book}: the row requires no marker, and {marked} of {got_cards} '
-                            f'card(s) print one')
+                            f'card(s) print one' + (': ' + ' | '.join(named) if named else ''))
 
     known = {r['book_slug'] for r in rows}
     for book, notes in sorted(cards.items()):

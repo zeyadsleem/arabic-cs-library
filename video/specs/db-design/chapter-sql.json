@@ -1,0 +1,222 @@
+{
+ "id": "db-design/chapter-sql",
+ "book": "db-design",
+ "title": "SQL Structured Query Language (لغة الاستعلامات البنيوية)",
+ "head_left": "Database Design (تصميم قواعد البيانات)",
+ "head_right": "Chapter 15 · SQL Structured Query Language (الفصل الخامس عشر: لغة الاستعلامات البنيوية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 8.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "الفصل الخامس عشر",
+   "eyebrow_en": "Chapter 15",
+   "title": "لغة الاستعلامات البنيوية",
+   "title_en": "SQL Structured Query Language",
+   "title_px": 104,
+   "byline": "Database Design · Adrienne Watt & Nelson Eng",
+   "lede": "إنشاء القاعدة والجداول، والأنواع، والقيود في تعريف الجدول.",
+   "stats": [
+    {
+     "value": "3",
+     "label": "أوامر إنشاء"
+    },
+    {
+     "value": "2",
+     "label": "مستويا قيود"
+    }
+   ],
+   "id": "db-design-chapter-sql-p01",
+   "reveal_at": "auto",
+   "narration": "الفصل الخامس عشر ينتقل من التصميم إلى التنفيذ بلغة الاستعلامات البنيوية: إنشاء القاعدة، ثم إنشاء الجداول بأعمدتها وأنواعها، ثم القيود التي تُعلن في التعريف فتصير جزءًا من القاعدة لا من التطبيق.",
+   "item_px": 34,
+   "item_pad": 18,
+   "duration": 21.38
+  },
+  {
+   "template": "section",
+   "kicker": "القاعدة",
+   "kicker_en": "The database",
+   "title": "أول أمر",
+   "title_en": "The first statement",
+   "title_px": 104,
+   "items": [
+    "أمر إنشاء القاعدة",
+    "ثم اختيارها للعمل عليها",
+    "وبعده تُنشأ الجداول"
+   ],
+   "id": "db-design-chapter-sql-p02",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "الأمر الأول ينشئ القاعدة، وبعده يُختار اسم القاعدة للعمل عليها، فلا يحتاج كل أمر تالٍ إلى تكرار الاسم. وهذه الخطوة تبدو شكلية في الأمثلة، لكنها في الخوادم الحقيقية تحمي من تنفيذ أمر على قاعدة أخرى بالخطأ، وهو خطأ لا رجعة فيه.",
+   "duration": 28.28
+  },
+  {
+   "template": "section",
+   "kicker": "الجدول",
+   "kicker_en": "The table",
+   "title": "أعمدة وأنواع",
+   "title_en": "Columns and types",
+   "title_px": 104,
+   "items": [
+    "اسم لكل عمود",
+    "ونوع بيانات لكل عمود",
+    "والطول جزء من النوع"
+   ],
+   "id": "db-design-chapter-sql-p03",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "إنشاء الجدول يعني تسمية أعمدته واختيار نوع بيانات لكل عمود. والنوع ليس تفصيلًا: العدد الصحيح لا يقبل نصًّا، والنص بطول محدّد يرفض ما يزيد عليه. ولهذا يُقرأ النوع من طبيعة البيانات لا من عادة كاتب الشيفرة، والاختيار الخاطئ يظهر لاحقًا في كل استعلام.",
+   "duration": 29.66
+  },
+  {
+   "template": "section",
+   "kicker": "المفتاح",
+   "kicker_en": "The key",
+   "title": "تعريف المفتاح",
+   "title_en": "Declaring the key",
+   "title_px": 96,
+   "items": [
+    "المفتاح الأساسي في التعريف",
+    "والمفتاح الأجنبي يشير إلى جدول",
+    "والمرجع يُفحص عند الكتابة"
+   ],
+   "id": "db-design-chapter-sql-p04",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "المفتاح الأساسي يُعلن في تعريف الجدول فيصير شرطًا يفحصه النظام، والمفتاح الأجنبي يُعلن بمرجع إلى عمود في جدول آخر. وبذلك تنتقل سلامة المرجعية من نيّة المصمّم إلى قاعدة البيانات نفسها، فترفض أي صفّ يشير إلى سجل غير موجود.",
+   "duration": 26.21
+  },
+  {
+   "template": "section",
+   "kicker": "القيود",
+   "kicker_en": "Constraints",
+   "title": "مستويان للقيود",
+   "title_en": "Two levels of constraint",
+   "title_px": 96,
+   "items": [
+    "قيود على مستوى العمود",
+    "وقيود على مستوى الجدول",
+    "والمركّبة لا تُكتب إلا في الثاني"
+   ],
+   "id": "db-design-chapter-sql-p05",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "القيود تُكتب على مستويين: على مستوى العمود فيُقيَّد العمود نفسه، وعلى مستوى الجدول فتُقيَّد مجموعة أعمدة معًا. والفرق عملي: القيد الذي يخصّ عمودًا واحدًا يُكتب في مكانه، أما القيد المركّب الذي يخصّ عمودين فلا مكان له إلا مستوى الجدول.",
+   "duration": 26.9
+  },
+  {
+   "template": "section",
+   "kicker": "الاختيارية",
+   "kicker_en": "Optional",
+   "title": "قبول الفراغ",
+   "title_en": "Allowing emptiness",
+   "title_px": 104,
+   "items": [
+    "عدم الفراغ قيد صريح",
+    "والافتراضي قد يكون القبول",
+    "والقرار يُتخذ في التعريف"
+   ],
+   "id": "db-design-chapter-sql-p06",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "قبول القيمة الفارغة قرار يُتخذ في التعريف: منع الفراغ قيد صريح على العمود، وتركه يعني قبوله. والخطأ الشائع أن يُترك العمود بلا قيد ثم يُفترض أن التطبيق سيمنع الفراغ، فيصل الفراغ من مصدر آخر ويُكتشف عند قراءة التقرير.",
+   "duration": 26.21
+  },
+  {
+   "template": "section",
+   "kicker": "القيم",
+   "kicker_en": "Values",
+   "title": "توليد المعرّف",
+   "title_en": "Generating the identifier",
+   "title_px": 96,
+   "items": [
+    "قيد يولّد الرقم تلقائيًا",
+    "فلا يحتاج التطبيق إلى حسابه",
+    "ولا يتكرّر بين صفّين"
+   ],
+   "id": "db-design-chapter-sql-p07",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "لتوليد المعرّف تلقائيًا يوجد قيد خاص يُعلن على العمود فيُسنَد رقم متزايد عند كل إدراج. وقيمته أنه يُخرج توليد الهوية من التطبيق إلى القاعدة، فلا يتكرّر الرقم بين صفّين، ولا تحتاج كل كتابة جديدة إلى استعلام يبحث عن آخر رقم مستخدم.",
+   "duration": 28.28
+  },
+  {
+   "template": "section",
+   "kicker": "الحذف",
+   "kicker_en": "Dropping",
+   "title": "تغيير البنية",
+   "title_en": "Changing the structure",
+   "title_px": 104,
+   "items": [
+    "تعديل الجدول بعد إنشائه",
+    "أو حذفه وإعادة بنائه",
+    "والحذف يفقد البيانات"
+   ],
+   "id": "db-design-chapter-sql-p08",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "بعد الإنشاء يمكن تعديل الجدول بإضافة عمود أو قيد أو حذفهما، ويمكن حذف الجدول كله. والفرق أن التعديل يحفظ البيانات أما الحذف فيفقدها. ولهذا تُكتب تغييرات البنية كملفات مرقّمة تُطبَّق بالترتيب، فيكون لكل تغيير سجل يُراجَع ويُعاد على أي بيئة.",
+   "duration": 27.59
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "Takeaway",
+   "title": "القيود في التعريف",
+   "title_en": "Constraints live in the definition",
+   "title_px": 96,
+   "items": [
+    "ما يُعلن في التعريف يفحصه النظام",
+    "وما يُترك للتطبيق يُنسى",
+    "والتعريف هو التوثيق"
+   ],
+   "id": "db-design-chapter-sql-p09",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "الخلاصة أنّ كل ما يمكن إعلانه في تعريف الجدول يجب أن يُعلن فيه: المفاتيح والقيود والنوع وطول النص. فالقيود التي تُترك للتطبيق تُنسى في نسخة واحدة، أما ما في التعريف فيقرأه كل من يفتح الجدول، ويصير التعريف نفسه وثيقة تصميم لا تحتاج شرحًا.",
+   "duration": 29.66
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "معالجة البيانات في SQL",
+   "title_en": "SQL Data Manipulation Language",
+   "title_px": 88,
+   "byline": "معالجة البيانات في SQL",
+   "url": "/book/db-design/chapter-sql-dml/index/",
+   "note": "Database Design — 2nd Edition — Adrienne Watt & Nelson Eng (CC BY 4.0) · creativecommons.org/licenses/by/4.0",
+   "id": "db-design-chapter-sql-closing",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18,
+   "narration": "فإن أردت أن تنتقل من إنشاء الجداول إلى قراءة بياناتها وتعديلها، فالفصل التالي عن معالجة البيانات.",
+   "duration": 11.03
+  }
+ ],
+ "provenance": {
+  "page": "content/db-design/chapter-sql--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}
