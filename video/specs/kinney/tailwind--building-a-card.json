@@ -1,0 +1,146 @@
+{
+  "id": "kinney/tailwind--building-a-card",
+  "book": "kinney",
+  "title": "Building a Card Component (بناء مكوّن بطاقة)",
+  "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+  "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-tailwind-building-a-card-p01",
+      "kicker": "البداية",
+      "kicker_en": "The start",
+      "title": "بنية بلا تنسيق",
+      "title_en": "Structure with no styling",
+      "items": [
+        "صورة وعنوان ووصف وسعر",
+        "داخل حاوية واحدة",
+        "ونقطة انطلاق للبناء"
+      ],
+      "narration": "نبدأ ببنية HTML عارية: صورة وعنوان ووصف وسعر داخل حاوية واحدة، وهي لا تستحق النظر بعد لكنها نقطة الانطلاق.",
+      "duration": 12.7
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-building-a-card-p02",
+      "kicker": "الحاوية",
+      "kicker_en": "The container",
+      "title": "بطاقة بيضاء بظل",
+      "title_en": "A white card with a shadow",
+      "items": [
+        "خلفية بيضاء وزوايا مستديرة",
+        "وظل أعمق من ظل الزر",
+        "فالبطاقة أثقل بصريًا"
+      ],
+      "narration": "على الحاوية نضيف خلفية بيضاء وزوايا مستديرة وظلًا متوسطًا؛ والظل هنا أعمق من ظل الزر لأن البطاقة حاوية محتوى أكبر وأثقل بصريًا.",
+      "duration": 14.6
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-building-a-card-p03",
+      "kicker": "المساحة",
+      "kicker_en": "Room",
+      "title": "حشو للنص وقصّ للصورة",
+      "title_en": "Padding for text, a crop for the image",
+      "items": [
+        "حشو 24 بكسل حول النص",
+        "والصورة تملأ العرض",
+        "وتُقصّ بلا تشويه"
+      ],
+      "narration": "نضيف حشوًا بسماكة أربعة وعشرين بكسل حول النص، ونجعل الصورة تملأ عرض البطاقة بارتفاع ثابت، مع قصّ يحفظ نسبة الأبعاد بلا تشويه.",
+      "duration": 14.6
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-building-a-card-p04",
+      "kicker": "الخطوط",
+      "kicker_en": "Type",
+      "title": "تسلسل هرمي واضح",
+      "title_en": "A clear hierarchy",
+      "items": [
+        "العنوان أكبر وأثقل",
+        "والوصف رمادي أصغر",
+        "والسعر أكبر وأثقل من الاثنين"
+      ],
+      "narration": "الطباعة تبني التسلسل: عنوان أكبر بخط أثقل، ووصف أصغر بلون رمادي للمعلومات الثانوية، وسعر أكبر وأثقل لأنه غالبًا عامل القرار.",
+      "duration": 13.3
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-building-a-card-p05",
+      "kicker": "التباعد",
+      "kicker_en": "Spacing",
+      "title": "تباعد رأسي بلا هوامش",
+      "title_en": "Vertical spacing, no margins",
+      "items": [
+        "هامش علوي لكل عنصر بعد الأول",
+        "فلا هوامش يدوية",
+        "وتعديل واحد يكفي"
+      ],
+      "narration": "أداة التباعد الرأسي تضيف هامشًا علويًا لكل عنصر بعد الأول، فتحصل على مسافة متسقة وتعدّلها من موضع واحد بدل ملاحقة الهوامش.",
+      "duration": 14.0
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-building-a-card-p06",
+      "kicker": "التحويم",
+      "kicker_en": "Hover",
+      "title": "ظل يعلو بلطف",
+      "title_en": "A shadow that lifts",
+      "items": [
+        "ظل أكبر عند التحويم",
+        "وانتقال يلين التغيير",
+        "ومئتا ملّي ثانية تكفي"
+      ],
+      "narration": "عند التحويم يزيد الظل فتبدو البطاقة مرتفعة، ويجعل الانتقال التغيير سلسًا في مئتي ملّي ثانية، فيبدو التفاعل سريع الاستجابة.",
+      "duration": 12.7
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-building-a-card-p07",
+      "kicker": "العرض",
+      "kicker_en": "Width",
+      "title": "حدّ أقصى للعرض",
+      "title_en": "A maximum width",
+      "items": [
+        "max-w-sm يقيّد العرض",
+        "فتصير البطاقة أضيق",
+        "وتناسب شبكة لاحقًا"
+      ],
+      "narration": "أخيرًا نضبط حدًّا أقصى لعرض البطاقة في صغيرة، فتصير أقرب إلى الذوق وتناسب شبكة من البطاقات في الدرس اللاحق.",
+      "duration": 12.7
+    },
+    {
+      "template": "closing",
+      "id": "kinney-tailwind-building-a-card-p08",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "بناء حقل نموذج",
+      "title_en": "Building a Form Input",
+      "title_px": 88,
+      "byline": "القسم التالي · بناء حقل نموذج",
+      "url": "/book/kinney/tailwind/building-a-form-input/",
+      "note": "Tailwind CSS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا اكتملت البطاقة. الصفحة التالية تنتقل من العرض إلى الإدخال، وتبني حقل نموذج.",
+      "duration": 8.9
+    }
+  ],
+  "provenance": {
+    "page": "content/kinney/tailwind--building-a-card.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+  },
+  "version": 1
+}

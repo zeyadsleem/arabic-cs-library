@@ -1,0 +1,116 @@
+{
+  "id": "kinney/tailwind--screen-reader-support",
+  "book": "kinney",
+  "title": "Screen Reader Support (دعم قارئات الشاشة)",
+  "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+  "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-tailwind-screen-reader-support-p01",
+      "kicker": "sr-only",
+      "kicker_en": "sr-only",
+      "title": "مخفي بصريًا، مقروء صوتيًا",
+      "title_en": "Hidden, still read",
+      "items": [
+        "العنصر يبقى في الصفحة",
+        "ويُزاح خارج الشاشة",
+        "وقارئ الشاشة يجده"
+      ],
+      "narration": "أداة sr-only تزيح العنصر خارج الشاشة وتبقيه في متناول التقنيات المساعدة، وهي للتسميات والنصوص الوصفية التي يحتاجها قارئ الشاشة وحده.",
+      "duration": 13.3
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-screen-reader-support-p02",
+      "kicker": "العكس",
+      "kicker_en": "The reverse",
+      "title": "إعادة العنصر للظهور",
+      "title_en": "Bringing it back",
+      "items": [
+        "أداة not-sr-only تعكسه",
+        "فتعيد العنصر إلى الشاشة",
+        "وتناسب ما يظهر عند التركيز"
+      ],
+      "narration": "أداة not-sr-only تعكس ذلك فتعيد العنصر إلى الظهور، وهي مفيدة لروابط التخطي التي تظهر عند التركيز.",
+      "duration": 10.8
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-screen-reader-support-p03",
+      "kicker": "التركيز",
+      "kicker_en": "Focus",
+      "title": "مؤشّر لا يُلغى",
+      "title_en": "A cue you do not delete",
+      "items": [
+        "سماكة ولون للمحيط",
+        "وتُطبَّق بصيغة التركيز",
+        "واستخدام outline-hidden بدل الإزالة"
+      ],
+      "narration": "لمؤشّر التركيز اضبط سماكة المحيط ولونه بصيغة التركيز؛ وإن أخفيت محيط المتصفح الافتراضي فاستخدم outline-hidden التي تحفظه في الألوان القسرية.",
+      "duration": 13.3
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-screen-reader-support-p04",
+      "kicker": "القراءة",
+      "kicker_en": "Reading",
+      "title": "تحديد ولفّ ونعومة",
+      "title_en": "Selection, wrapping, smoothing",
+      "items": [
+        "أدوات تحديد النص",
+        "ولفّ متوازن للعناوين",
+        "وتنعيم يؤثر في التصيير"
+      ],
+      "narration": "أدوات تحديد النص ولفّه تؤثر في قابلية القراءة، فلفّ متوازن يوزّع العناوين، ولفّ جميل يمنع الكلمات اليتيمة، وتنعيم الخط يؤثر في تصيير النص.",
+      "duration": 15.2
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-screen-reader-support-p05",
+      "kicker": "القوائم",
+      "kicker_en": "Lists",
+      "title": "قائمة بلا نقاط",
+      "title_en": "A list with no markers",
+      "items": [
+        "الإعداد المسبق يزيل النقاط",
+        "وقارئ VoiceOver لا يعلنها قائمة",
+        "فأضف لها الدور صراحةً"
+      ],
+      "narration": "أنماط الإعداد المسبق تزيل النقاط من القوائم، فالمحتوى الذي هو قائمة فعلًا يحتاج دور القائمة صراحةً كي يعلنه قارئ الشاشة قائمة.",
+      "duration": 14.0
+    },
+    {
+      "template": "closing",
+      "id": "kinney-tailwind-screen-reader-support-p06",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "أداة inert",
+      "title_en": "inert",
+      "title_px": 88,
+      "byline": "القسم التالي · أداة inert",
+      "url": "/book/kinney/tailwind/inert-utility/",
+      "note": "Tailwind CSS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا تعرف أدوات دعم قارئات الشاشة. الصفحة التالية تعرض أداة inert التي تجعل العنصر غير تفاعلي تمامًا.",
+      "duration": 11.4
+    }
+  ],
+  "provenance": {
+    "page": "content/kinney/tailwind--screen-reader-support.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+  },
+  "version": 1
+}

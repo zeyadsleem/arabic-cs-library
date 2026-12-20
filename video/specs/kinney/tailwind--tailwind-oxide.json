@@ -1,0 +1,131 @@
+{
+  "id": "kinney/tailwind--tailwind-oxide",
+  "book": "kinney",
+  "title": "What Is Oxide? (ما هو Oxide؟)",
+  "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+  "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-tailwind-tailwind-oxide-p01",
+      "kicker": "المحرك",
+      "kicker_en": "The engine",
+      "title": "إعادة كتابة بـ Rust",
+      "title_en": "A rewrite in Rust",
+      "items": [
+        "محرك الإصدار الرابع",
+        "أُعيدت كتابته من أجل السرعة",
+        "وكان مخططًا للإصدار الثالث"
+      ],
+      "narration": "Oxide هو محرك Tailwind عالي الأداء، إعادة كتابة كاملة للأجزاء الحرجة بـ Rust، وكان مخططًا لها في الأصل للإصدار الثالث.",
+      "duration": 13.3
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-tailwind-oxide-p02",
+      "kicker": "الأرقام",
+      "kicker_en": "The numbers",
+      "title": "بناء أسرع بعشر مرات",
+      "title_en": "Ten times faster",
+      "items": [
+        "بناء كامل أسرع عشر مرات",
+        "وبناء تزايدي أسرع مئة مرة",
+        "و105 ملّي ثانية مقابل 960"
+      ],
+      "narration": "الأرقام التي يذكرها الفصل: بناء كامل أسرع عشر مرات، وبناء تزايدي أسرع مئة مرة، والقياس مئة وخمسة ملّي ثانية مقابل تسع مئة وستين.",
+      "duration": 15.2
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-tailwind-oxide-p03",
+      "kicker": "الأدوات",
+      "kicker_en": "Toolchain",
+      "title": "سلسلة أدوات موحّدة",
+      "title_en": "One toolchain",
+      "items": [
+        "محلّل CSS أسرع مرتين",
+        "وبادئات وتداخل مدمجة",
+        "والاعتماد الوحيد محرّك Lightning"
+      ],
+      "narration": "المحلّل المخصّص أسرع مرتين من PostCSS، والسلسلة موحّدة: استيراد مدمج وبادئات بائعين وتداخل، والاعتماد الوحيد هو Lightning CSS.",
+      "duration": 12.1
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-tailwind-oxide-p04",
+      "kicker": "بلا تهيئة",
+      "kicker_en": "Zero config",
+      "title": "يجد القوالب وحده",
+      "title_en": "It finds the templates",
+      "items": [
+        "كشف تلقائي للملفات",
+        "والتهيئة في CSS عبر theme",
+        "ولا ملف إعداد JavaScript"
+      ],
+      "narration": "لا يحتاج المحرك إلى تهيئة: يجد ملفات القوالب تلقائيًا، وتكتب التهيئة في CSS عبر theme بدل ملف إعداد JavaScript.",
+      "duration": 12.7
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-tailwind-oxide-p05",
+      "kicker": "ما تغيّر",
+      "kicker_en": "What changed",
+      "title": "قيم افتراضية وطبقات",
+      "title_en": "New defaults and layers",
+      "items": [
+        "الحد الافتراضي currentColor",
+        "apply تحتاج إلى reference",
+        "layer صارت utility"
+      ],
+      "narration": "من التغييرات أن الحد الافتراضي صار currentColor بدل الرمادي، وأن apply تحتاج reference، وأن layer صارت utility، وأن ترتيب المتغيّرات انعكس.",
+      "duration": 14.0
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-tailwind-oxide-p06",
+      "kicker": "المتصفحات",
+      "kicker_en": "Browsers",
+      "title": "حد أدنى أعلى",
+      "title_en": "A higher floor",
+      "items": [
+        "Safari 16.4 أو أحدث",
+        "Chrome 111 ثم Firefox 128",
+        "وما قبلها يبقى على الإصدار الثالث"
+      ],
+      "narration": "يطلب المحرك متصفحات حديثة: Safari ستة عشر فاصلة أربعة، وChrome مئة وأحد عشر، وFirefox مئة وثمانية وعشرين، وما قبل ذلك يبقى على الإصدار الثالث.",
+      "duration": 15.9
+    },
+    {
+      "template": "closing",
+      "id": "kinney-tailwind-tailwind-oxide-p07",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الفروق في Tailwind 4",
+      "title_en": "Differences In Tailwind 4",
+      "title_px": 88,
+      "byline": "القسم التالي · الفروق في Tailwind 4",
+      "url": "/book/kinney/tailwind/tailwind-4/",
+      "note": "Tailwind CSS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا تعرف المحرك. الصفحة التالية تعدّد فروق الإصدار الرابع وقائمة التغييرات الكاسرة.",
+      "duration": 8.2
+    }
+  ],
+  "provenance": {
+    "page": "content/kinney/tailwind--tailwind-oxide.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+  },
+  "version": 1
+}

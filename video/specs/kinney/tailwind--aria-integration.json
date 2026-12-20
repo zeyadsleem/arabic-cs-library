@@ -1,0 +1,131 @@
+{
+  "id": "kinney/tailwind--aria-integration",
+  "book": "kinney",
+  "title": "ARIA Integration (تكامل ARIA)",
+  "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+  "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-tailwind-aria-integration-p01",
+      "kicker": "الصيغة",
+      "kicker_en": "The variant",
+      "title": "تنسيق بحسب خصائص ARIA",
+      "title_en": "Styling on ARIA state",
+      "items": [
+        "الصيغة تستهدف خاصية ARIA",
+        "ولا تعمل إلا عند تحقّق شرطها",
+        "فتُترك للعنصر حالته"
+      ],
+      "narration": "صيغة ARIA تنسّق العنصر بحسب خصائص ARIA التي يحملها، ولا تطبّق الأنماط إلا عندما يتحقّق الشرط المحدّد.",
+      "duration": 11.4
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-aria-integration-p02",
+      "kicker": "المدمجة",
+      "kicker_en": "Built in",
+      "title": "تسع خصائص منطقية",
+      "title_en": "Nine boolean properties",
+      "items": [
+        "checked ثم disabled ثم expanded",
+        "hidden ثم invalid ثم pressed",
+        "readonly ثم required ثم selected"
+      ],
+      "narration": "تتضمّن Tailwind صيغًا مدمجة للخصائص المنطقية الشائعة: checked وdisabled وexpanded وhidden وinvalid وpressed وreadonly وrequired وselected.",
+      "duration": 10.8
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-aria-integration-p03",
+      "kicker": "العشوائية",
+      "kicker_en": "Arbitrary",
+      "title": "قيم خارج القائمة",
+      "title_en": "Values beyond the list",
+      "items": [
+        "قوس مربّع يحمل الشرط",
+        "فتدير أيقونة بحسب ترتيب الجدول",
+        "أو تصنع صيغة مخصّصة"
+      ],
+      "narration": "للخصائص ذات القيم المحدّدة، مثل ترتيب الجدول، تكتب الشرط بين قوسين مربعين فتدير أيقونة صاعدة أو هابطة بحسب القيمة.",
+      "duration": 12.7
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-aria-integration-p04",
+      "kicker": "الأب والشقيق",
+      "kicker_en": "Parent and sibling",
+      "title": "الحالة تنتقل",
+      "title_en": "The state travels",
+      "items": [
+        "صيغة للأب المعلَّم",
+        "وصيغة للشقيق المعلَّم",
+        "فتتنسّق التسمية بحالة حقلها"
+      ],
+      "narration": "تنسّق صيغة group حالة عنصر أب معلَّم، وصيغة peer حالة شقيق معلَّم، كأن تتنسّق تسمية حقل بحسب صلاحية الحقل نفسه.",
+      "duration": 13.3
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-aria-integration-p05",
+      "kicker": "التخصيص",
+      "kicker_en": "Custom",
+      "title": "صيغة من عندك",
+      "title_en": "Your own variant",
+      "items": [
+        "توجيه custom-variant في CSS",
+        "يضيف خاصية أو قيمة",
+        "ويطابق ما تحتاجه"
+      ],
+      "narration": "يمكنك إضافة صيغة جديدة تطابق خاصية أو قيمة معيّنة بتوجيه custom-variant داخل CSS.",
+      "duration": 8.9
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-aria-integration-p06",
+      "kicker": "الوصولية",
+      "kicker_en": "Accessibility",
+      "title": "ما يكمل الصورة",
+      "title_en": "The rest of the picture",
+      "items": [
+        "إخفاء بصري يبقي القارئ",
+        "ومؤشّر تركيز لا يختفي",
+        "وحركة مخفّضة وألوان قسرية"
+      ],
+      "narration": "تكمل الوصولية أدوات أخرى: إخفاء العنصر بصريًا مع إبقائه لقارئ الشاشة، ومؤشّر تركيز واضح، وصيغ تحترم تقليل الحركة والألوان القسرية.",
+      "duration": 13.3
+    },
+    {
+      "template": "closing",
+      "id": "kinney-tailwind-aria-integration-p07",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "دعم قارئات الشاشة",
+      "title_en": "Screen Reader Support",
+      "title_px": 88,
+      "byline": "القسم التالي · دعم قارئات الشاشة",
+      "url": "/book/kinney/tailwind/screen-reader-support/",
+      "note": "Tailwind CSS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا نعرف كيف تُربط الأنماط بحالة ARIA. الصفحة التالية تجمع أدوات دعم قارئات الشاشة.",
+      "duration": 9.5
+    }
+  ],
+  "provenance": {
+    "page": "content/kinney/tailwind--aria-integration.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+  },
+  "version": 1
+}

@@ -1,0 +1,146 @@
+{
+  "id": "kinney/tailwind--building-a-form-input",
+  "book": "kinney",
+  "title": "Building a Form Input (بناء حقل نموذج)",
+  "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+  "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-tailwind-building-a-form-input-p01",
+      "kicker": "البداية",
+      "kicker_en": "The start",
+      "title": "تسمية وحقل",
+      "title_en": "A label and an input",
+      "items": [
+        "تسمية مرتبطة بالحقل",
+        "وحقل إدخال بسيط",
+        "وبلا تنسيق بعد"
+      ],
+      "narration": "نبدأ بتسمية مرتبطة بحقلها عبر for، وحقل إدخال بسيط؛ يعمل لكنه يبدو خامًا.",
+      "duration": 8.9
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-building-a-form-input-p02",
+      "kicker": "البنية",
+      "kicker_en": "Structure",
+      "title": "التسمية سطرًا مستقلًا",
+      "title_en": "The label on its own line",
+      "items": [
+        "block يجعلها فوق الحقل",
+        "ووزن متوسط يجعلها مقروءة",
+        "ولون داكن واضح"
+      ],
+      "narration": "نجعل التسمية عنصر كتلة فتشغل العرض كله وتجلس فوق الحقل، ونضيف وزنًا متوسطًا ولونًا داكنًا للتسلسل والقراءة.",
+      "duration": 11.4
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-building-a-form-input-p03",
+      "kicker": "الفصل",
+      "kicker_en": "Separation",
+      "title": "مسافة بين الاثنين",
+      "title_en": "Space between them",
+      "items": [
+        "تباعد رأسي صغير",
+        "بلا هوامش يدوية",
+        "وتعديل واحد للمسافة"
+      ],
+      "narration": "تباعد رأسي صغير يفصل التسمية عن الحقل بلا هوامش يدوية، فتبقى المسافة قابلة للتعديل من موضع واحد.",
+      "duration": 11.4
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-building-a-form-input-p04",
+      "kicker": "الحقل",
+      "kicker_en": "The field",
+      "title": "حقل بعرض كامل",
+      "title_en": "A full-width field",
+      "items": [
+        "عرض كامل للحاوية",
+        "وحشو مريح للكتابة",
+        "واستدارة صغيرة"
+      ],
+      "narration": "الحقل يأخذ عرض الحاوية كاملًا، مع حشو أفقي اثنا عشر بكسل ورأسي ستة، واستدارة ستة بكسل لمظهر حديث وودود.",
+      "duration": 12.7
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-building-a-form-input-p05",
+      "kicker": "الحدود",
+      "kicker_en": "Borders",
+      "title": "محيط بدل حد",
+      "title_en": "An outline instead of a border",
+      "items": [
+        "خط رقيق بسماكة واحد",
+        "وإزاحة سالبة تدخله",
+        "فلا ينزاح التخطيط"
+      ],
+      "narration": "نستخدم محيطًا رقيقًا بدل الحد، بإزاحة سالبة تضع الخط داخل العنصر، فلا يتغيّر حجم الحقل ولا ينزاح التخطيط.",
+      "duration": 12.1
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-building-a-form-input-p06",
+      "kicker": "التركيز",
+      "kicker_en": "Focus",
+      "title": "خط أثخن عند التركيز",
+      "title_en": "A thicker line on focus",
+      "items": [
+        "سماكة اثنين عند التركيز",
+        "وبلون العلامة",
+        "وبلا تغيير في الأبعاد"
+      ],
+      "narration": "عند التركيز يصير المحيط أثخن بسماكة اثنين ويأخذ لون العلامة، مع الإزاحة السالبة نفسها، فتظهر حلقة واضحة دون تغيير أبعاد الحقل.",
+      "duration": 14.0
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-building-a-form-input-p07",
+      "kicker": "الخطوط",
+      "kicker_en": "Type",
+      "title": "ستة عشر بكسل تمنع التكبير",
+      "title_en": "Sixteen pixels stop the zoom",
+      "items": [
+        "حجم أساسي على الحقل",
+        "وأصغر على التسمية",
+        "ونص نائب أفتح"
+      ],
+      "narration": "نضبط حجم النص في الحقل على الأساسي، وهو ستة عشر بكسل فيمنع التكبير التلقائي على الجوّال، ونصغّر التسمية، ونجعل النص النائب أفتح.",
+      "duration": 14.6
+    },
+    {
+      "template": "closing",
+      "id": "kinney-tailwind-building-a-form-input-p08",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "حالات التركيز",
+      "title_en": "Focus States",
+      "title_px": 88,
+      "byline": "القسم التالي · حالات التركيز",
+      "url": "/book/kinney/tailwind/focus-states/",
+      "note": "Tailwind CSS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا صار الحقل جاهزًا. الصفحة التالية تتعمّق في حالات التركيز وأنواعها.",
+      "duration": 7.6
+    }
+  ],
+  "provenance": {
+    "page": "content/kinney/tailwind--building-a-form-input.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+  },
+  "version": 1
+}

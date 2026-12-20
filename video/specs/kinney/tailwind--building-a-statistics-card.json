@@ -1,0 +1,116 @@
+{
+  "id": "kinney/tailwind--building-a-statistics-card",
+  "book": "kinney",
+  "title": "Building a Statistics Card (بناء بطاقة إحصاءات)",
+  "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+  "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-tailwind-building-a-statistics-card-p01",
+      "kicker": "البداية",
+      "kicker_en": "The start",
+      "title": "ثلاث بطاقات مكدّسة",
+      "title_en": "Three stacked cards",
+      "items": [
+        "حاوية فيها ثلاث بطاقات",
+        "بلا تنسيق بعد",
+        "ومكدّسة رأسيًا"
+      ],
+      "narration": "نبدأ بحاوية فيها ثلاث بطاقات إحصاءات مكدّسة رأسيًا وبلا تنسيق، ثم نحوّلها إلى شبكة تتكيّف مع مساحة الحاوية.",
+      "duration": 12.1
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-building-a-statistics-card-p02",
+      "kicker": "الحاوية",
+      "kicker_en": "The container",
+      "title": "سياق استعلام حاوية",
+      "title_en": "A container query context",
+      "items": [
+        "صنف يجعل العنصر حاوية",
+        "فتستجيب أبناؤه لعرضه",
+        "لا لعرض النافذة"
+      ],
+      "narration": "نعلن الحاوية سياق استعلام، فتستجيب عناصرها لعرضها هي لا لعرض نافذة المتصفح، ثم نضيف للبطاقة خلفية وزوايا وظلًا وحشوًا.",
+      "duration": 12.7
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-building-a-statistics-card-p03",
+      "kicker": "الشبكة",
+      "kicker_en": "The grid",
+      "title": "أعمدة بحسب عرض الحاوية",
+      "title_en": "Columns by container width",
+      "items": [
+        "عمود واحد في الضيق",
+        "وعمودان بعد 384 بكسل",
+        "وثلاثة بعد 512"
+      ],
+      "narration": "نضيف بادئات استعلام الحاوية إلى الشبكة: عمود واحد افتراضيًا، وعمودان عندما يبلغ عرض الحاوية ثلاث مئة وأربعة وثمانين بكسل، وثلاثة عند خمس مئة واثني عشر.",
+      "duration": 16.5
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-building-a-statistics-card-p04",
+      "kicker": "السبب",
+      "kicker_en": "Why it matters",
+      "title": "المكوّن يتكيّف مع مكانه",
+      "title_en": "The component fits its slot",
+      "items": [
+        "شريط جانبي ضيّق يعرض عمودًا",
+        "ومنطقة واسعة ثلاثة",
+        "بنفس المكوّن"
+      ],
+      "narration": "الفائدة أن المكوّن نفسه يعرض عمودًا واحدًا في شريط جانبي ضيّق، وثلاثة أعمدة في منطقة المحتوى، بلا نسخة ثانية منه.",
+      "duration": 13.3
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-building-a-statistics-card-p05",
+      "kicker": "التمرين",
+      "kicker_en": "Challenges",
+      "title": "جرّب بنفسك",
+      "title_en": "Try it yourself",
+      "items": [
+        "مؤشّر اتجاه في الشبكات الواسعة",
+        "وحاوية متداخلة داخل بطاقة",
+        "وراقب كيف يتغيّر التخطيط"
+      ],
+      "narration": "التمرين يطلب مؤشّر اتجاه لا يظهر إلا في التخطيطات متعددة الأعمدة، ثم وضع الشبكة داخل بطاقة ومراقبة تكيّفها مع عرض البطاقة.",
+      "duration": 14.0
+    },
+    {
+      "template": "closing",
+      "id": "kinney-tailwind-building-a-statistics-card-p06",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تكامل ARIA",
+      "title_en": "ARIA Integration",
+      "title_px": 88,
+      "byline": "القسم التالي · تكامل ARIA",
+      "url": "/book/kinney/tailwind/aria-integration/",
+      "note": "Tailwind CSS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا تكتمل بطاقات الإحصاءات. الصفحة التالية عن تكامل ARIA، حيث تُربط الأنماط بحالة العنصر.",
+      "duration": 9.5
+    }
+  ],
+  "provenance": {
+    "page": "content/kinney/tailwind--building-a-statistics-card.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+  },
+  "version": 1
+}

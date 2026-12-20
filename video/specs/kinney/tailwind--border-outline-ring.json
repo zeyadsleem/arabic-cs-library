@@ -1,0 +1,131 @@
+{
+  "id": "kinney/tailwind--border-outline-ring",
+  "book": "kinney",
+  "title": "Borders, Outlines, and Rings (الحدود والأُطُر الخارجية والحلقات)",
+  "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+  "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-tailwind-border-outline-ring-p01",
+      "kicker": "ثلاثة",
+      "kicker_en": "Three ways",
+      "title": "خطوط حول العنصر",
+      "title_en": "Lines around an element",
+      "items": [
+        "الحدود والمحيطات والحلقات",
+        "ثلاثة أنواع من الخطوط",
+        "وكل منها يتصرّف مختلفًا"
+      ],
+      "narration": "هناك ثلاث طرق لرسم خط حول عنصر: الحدود والمحيطات والحلقات، وكل واحدة تتصرف تصرفًا مختلفًا تمامًا.",
+      "duration": 10.8
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-border-outline-ring-p02",
+      "kicker": "الحدود",
+      "kicker_en": "Borders",
+      "title": "الحد يكبّر العنصر",
+      "title_en": "A border takes space",
+      "items": [
+        "border-4 يضيف سماكة أربعة",
+        "فيصير الزر أكبر فعلًا",
+        "والتخطيط ينزاح عند التحويم"
+      ],
+      "narration": "الحد جزء من نموذج الصندوق، فإضافة حد بسماكة أربعة تجعل الزر أكبر فعلًا؛ وإضافته عند التحويم تجعل الزر يقفز ويدفع ما حوله.",
+      "duration": 14.6
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-border-outline-ring-p03",
+      "kicker": "المحيطات",
+      "kicker_en": "Outlines",
+      "title": "المحيط لا يزحزح شيئًا",
+      "title_en": "An outline moves nothing",
+      "items": [
+        "يُرسم خارج العنصر",
+        "ولا يغيّر حجمه",
+        "والإزاحة تبعده عن الحافة"
+      ],
+      "narration": "المحيط يُرسم خارج العنصر دون أن يغيّر حجمه، فتحصل على التغذية البصرية بلا قفزة في التخطيط، والإزاحة تبعده عن حافة العنصر.",
+      "duration": 14.0
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-border-outline-ring-p04",
+      "kicker": "الحلقات",
+      "kicker_en": "Rings",
+      "title": "الحلقة ظل صندوق",
+      "title_en": "A ring is a box shadow",
+      "items": [
+        "ليست خاصية في CSS",
+        "بل ظل صندوق متعدّد الطبقات",
+        "وتحترم الاستدارة"
+      ],
+      "narration": "الحلقة ليست خاصية في CSS أصلًا، بل ظل صندوق متعدّد الطبقات يبدو كمحيط، وتكسب أنها تحترم استدارة العنصر.",
+      "duration": 12.1
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-border-outline-ring-p05",
+      "kicker": "التباين العالي",
+      "kicker_en": "High contrast",
+      "title": "أين تختفي الحلقة",
+      "title_en": "Where the ring vanishes",
+      "items": [
+        "ظل الصندوق يختفي في التباين العالي",
+        "والمحيط يبقى مرئيًا",
+        "فالمحيط لمؤشّر التركيز"
+      ],
+      "narration": "في وضع التباين العالي على ويندوز يختفي ظل الصندوق، أي الحلقة، ويبقى المحيط مرئيًا ويُعدَّل إلى ألوان النظام؛ لذلك المحيط هو الخيار لمؤشّرات التركيز.",
+      "duration": 15.9
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-border-outline-ring-p06",
+      "kicker": "التكديس",
+      "kicker_en": "Stacking",
+      "title": "حلقات فوق حلقات",
+      "title_en": "Rings on rings",
+      "items": [
+        "الإزاحة تصنع فجوة حول الحلقة",
+        "والعتامة تخفّف لونها",
+        "فتظهر طبقات مصقولة"
+      ],
+      "narration": "يمكنك تكديس الحلقات: الإزاحة تصنع فجوة بين العنصر والحلقة، وإضافة نسبة عتامة في نهاية الصنف تخفّف اللون فتظهر كتوهّج.",
+      "duration": 12.7
+    },
+    {
+      "template": "closing",
+      "id": "kinney-tailwind-border-outline-ring-p07",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "بناء مكوّن بطاقة",
+      "title_en": "Building a Card Component",
+      "title_px": 88,
+      "byline": "القسم التالي · بناء مكوّن بطاقة",
+      "url": "/book/kinney/tailwind/building-a-card/",
+      "note": "Tailwind CSS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا نعرف الفرق بين الثلاثة. الصفحة التالية تبدأ البناء، وتبني مكوّن بطاقة.",
+      "duration": 8.2
+    }
+  ],
+  "provenance": {
+    "page": "content/kinney/tailwind--border-outline-ring.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+  },
+  "version": 1
+}

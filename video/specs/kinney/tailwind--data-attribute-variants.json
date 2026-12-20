@@ -1,0 +1,131 @@
+{
+  "id": "kinney/tailwind--data-attribute-variants",
+  "book": "kinney",
+  "title": "Data Attribute Variants (صيغ خصائص البيانات)",
+  "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+  "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-tailwind-data-attribute-variants-p01",
+      "kicker": "الفكرة",
+      "kicker_en": "The idea",
+      "title": "الحالة في الخاصية",
+      "title_en": "State in the attribute",
+      "items": [
+        "تنسيق بحسب خصائص البيانات",
+        "فتُترك الحالة لإطار JavaScript",
+        "والأنماط تتبعها"
+      ],
+      "narration": "تنسّق هذه الصيغ العناصر بحسب خصائص بياناتها، وهي مناسبة للحالة التي يديرها إطار JavaScript بدل أصناف مكتوبة يدويًا.",
+      "duration": 12.1
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-data-attribute-variants-p02",
+      "kicker": "الوجود",
+      "kicker_en": "Presence",
+      "title": "خاصية موجودة تكفي",
+      "title_en": "Presence is enough",
+      "items": [
+        "الصيغة تعمل عند وجودها",
+        "بلا قيمة محدّدة",
+        "وأبسط مما كانت في الثالث"
+      ],
+      "narration": "في الإصدار الرابع يكفي وجود الخاصية لتعمل الصيغة بلا قيمة، فتنسّق العنصر النشط أو الحالي أو الذي ينتظر التحميل.",
+      "duration": 12.7
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-data-attribute-variants-p03",
+      "kicker": "القيمة",
+      "kicker_en": "Value",
+      "title": "قيمة بعينها",
+      "title_en": "A specific value",
+      "items": [
+        "الشرط بين قوسين مربّعين",
+        "فتتغيّر الخلفية مع السمة",
+        "ويتوسّع المحتوى عند فتحه"
+      ],
+      "narration": "الخاصية ذات القيمة المعيّنة تحتاج شرطًا بين قوسين مربّعين، فتتغيّر خلفية الحاوية مع السمة، ويتوسّع المحتوى عندما تكون حالته مفتوحة.",
+      "duration": 13.3
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-data-attribute-variants-p04",
+      "kicker": "الأب والشقيق",
+      "kicker_en": "Parent and sibling",
+      "title": "الحالة تنتقل كما في group",
+      "title_en": "State travels like group",
+      "items": [
+        "صيغة تقرأ خاصية الأب",
+        "وصيغة تقرأ خاصية الشقيق",
+        "فتظهر رسالة الخطأ معه"
+      ],
+      "narration": "تعمل هذه الصيغ مع الأب والشقيق: يقرأ العنصر خاصية أبيه فيتلوّن حدّه عند الخطأ، ويقرأ خاصية شقيقه فتظهر الرسالة معه.",
+      "duration": 13.3
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-data-attribute-variants-p05",
+      "kicker": "الاختصارات",
+      "kicker_en": "Shorthands",
+      "title": "اسم قصير للصيغة",
+      "title_en": "A short name",
+      "items": [
+        "تعريف في theme",
+        "يحمل شرط الخاصية",
+        "ويُستخدم كصيغة قصيرة"
+      ],
+      "narration": "يمكن تعريف اختصارات قابلة لإعادة الاستخدام في theme، فيحمل كل اختصار شرط الخاصية وتستخدمه باسم قصير.",
+      "duration": 10.8
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-data-attribute-variants-p06",
+      "kicker": "الممارسة",
+      "kicker_en": "Practice",
+      "title": "أسماء دلالية ثابتة",
+      "title_en": "Semantic, stable names",
+      "items": [
+        "أبقِ الأسماء دلالية",
+        "وعرّف اختصارات للمتكرّر",
+        "وتذكّر أن الأسماء تُمسح كنص"
+      ],
+      "narration": "أبقِ أسماء الخصائص دلالية ومتسقة، وعرّف اختصارات للأنماط كثيرة الاستخدام، وتذكّر أن Tailwind يحتاج أسماء كاملة في ملفات المصدر.",
+      "duration": 12.7
+    },
+    {
+      "template": "closing",
+      "id": "kinney-tailwind-data-attribute-variants-p07",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "صيغ تفضيلات المستخدم",
+      "title_en": "User Preference Variants",
+      "title_px": 88,
+      "byline": "القسم التالي · صيغ تفضيلات المستخدم",
+      "url": "/book/kinney/tailwind/user-preference-variants/",
+      "note": "Tailwind CSS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا تعرف صيغ خصائص البيانات. الصفحة التالية تنتقل إلى تفضيلات المستخدم.",
+      "duration": 7.6
+    }
+  ],
+  "provenance": {
+    "page": "content/kinney/tailwind--data-attribute-variants.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+  },
+  "version": 1
+}

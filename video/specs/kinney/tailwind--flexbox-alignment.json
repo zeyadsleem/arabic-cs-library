@@ -1,0 +1,101 @@
+{
+  "id": "kinney/tailwind--flexbox-alignment",
+  "book": "kinney",
+  "title": "Alignment (المحاذاة)",
+  "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+  "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-tailwind-flexbox-alignment-p01",
+      "kicker": "الرئيسي",
+      "kicker_en": "Main axis",
+      "title": "توزيع على المحور الرئيسي",
+      "title_en": "Distributing along the main axis",
+      "items": [
+        "بداية أو نهاية أو توسيط",
+        "ومسافة بين العناصر",
+        "أو حولها أو بينها وبين الحواف"
+      ],
+      "narration": "أدوات المحور الرئيسي توزّع العناصر: في البداية أو النهاية أو الوسط، أو بمسافة بينها، أو حولها، أو متساوية بينها وبين الحواف.",
+      "duration": 14.0
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-flexbox-alignment-p02",
+      "kicker": "المتقاطع",
+      "kicker_en": "Cross axis",
+      "title": "محاذاة عمودية",
+      "title_en": "Aligning across",
+      "items": [
+        "بداية أو نهاية أو توسيط",
+        "أو محاذاة خطوط الأساس",
+        "والافتراضي تمدّد للملء"
+      ],
+      "narration": "المحور المتقاطع يحاذي العناصر عموديًا: إلى البداية أو النهاية أو الوسط، أو على خطوط أساس النص، والافتراضي أن تتمدّد للملء.",
+      "duration": 13.3
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-flexbox-alignment-p03",
+      "kicker": "الفردي",
+      "kicker_en": "Single item",
+      "title": "عنصر يخرج عن الحاوية",
+      "title_en": "One item breaks ranks",
+      "items": [
+        "محاذاة الحاوية تُتجاوز",
+        "لعنصر واحد بعينه",
+        "فتعلو واحدة وتهبط أخرى"
+      ],
+      "narration": "يمكن لعنصر واحد أن يتجاوز محاذاة حاويته فيأخذ محاذاة خاصة، فتبقى بقية العناصر في موضعها وهو وحده يعلو أو يهبط.",
+      "duration": 13.3
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-flexbox-alignment-p04",
+      "kicker": "الأسطر",
+      "kicker_en": "Lines",
+      "title": "حين تلتفّ العناصر",
+      "title_en": "When items wrap",
+      "items": [
+        "الأسطر كتلة واحدة",
+        "تُحزم في البداية أو الوسط",
+        "أو توزّع بينها المسافة"
+      ],
+      "narration": "مع العناصر الملتفة تحاذي أدوات المحتوى الأسطر كلها: تُحزم في البداية أو النهاية أو الوسط، أو توزّع المسافة بينها.",
+      "duration": 12.7
+    },
+    {
+      "template": "closing",
+      "id": "kinney-tailwind-flexbox-alignment-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "النمو والانكماش",
+      "title_en": "Growing and Shrinking",
+      "title_px": 88,
+      "byline": "القسم التالي · النمو والانكماش",
+      "url": "/book/kinney/tailwind/flexbox-growing-and-shrinking/",
+      "note": "Tailwind CSS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا تعرف المحاذاة في المرونة. الصفحة التالية تنتقل إلى النمو والانكماش.",
+      "duration": 7.6
+    }
+  ],
+  "provenance": {
+    "page": "content/kinney/tailwind--flexbox-alignment.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+  },
+  "version": 1
+}

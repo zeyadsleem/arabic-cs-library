@@ -1,0 +1,101 @@
+{
+  "id": "kinney/tailwind--in-utility",
+  "book": "kinney",
+  "title": "In Utility (أداة in-*)",
+  "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+  "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-tailwind-in-utility-p01",
+      "kicker": "الفكرة",
+      "kicker_en": "The idea",
+      "title": "بلا صنف على الأب",
+      "title_en": "No class on the parent",
+      "items": [
+        "الصيغة تنظر إلى أي سلف",
+        "ولا تحتاج تعليم الأب",
+        "فالترميز أنظف"
+      ],
+      "narration": "صيغة in الجديدة في الإصدار الرابع تنسّق العنصر اعتمادًا على حالة أي عنصر سلف، بلا حاجة إلى تعليم الأب بصنف group.",
+      "duration": 14.0
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-in-utility-p02",
+      "kicker": "الأنماط",
+      "kicker_en": "Patterns",
+      "title": "تحويم وتركيز متداخلان",
+      "title_en": "Nested hover and focus",
+      "items": [
+        "عنوان يتسطّر عند تحويم المقال",
+        "وتسمية تتلوّن عند تركيز الحقل",
+        "بلا أي صنف إضافي"
+      ],
+      "narration": "من الأنماط الشائعة أن يتسطّر العنوان عند تحويم المقال كله، وأن تتلوّن تسمية الحقل عند تركيزه، بلا صنف إضافي على الأب.",
+      "duration": 14.0
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-in-utility-p03",
+      "kicker": "المقارنة",
+      "kicker_en": "Compared",
+      "title": "أي الأبّين تريد",
+      "title_en": "Which parent do you mean",
+      "items": [
+        "group يستهدف أبًا بعينه",
+        "أما in فيستهدف أي أب",
+        "فالأول أدقّ والثاني أنظف"
+      ],
+      "narration": "الفرق أن group يستهدف أبًا معيّنًا بالاسم ويعطي تحكمًا أدقّ، أما in فيستهدف أي سلف ويعطي ترميزًا أنظف؛ فاختر group حين تتداخل عناصر تفاعلية.",
+      "duration": 15.9
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-in-utility-p04",
+      "kicker": "التركيب",
+      "kicker_en": "Composability",
+      "title": "تجمع مع غيرها",
+      "title_en": "Stacks with other variants",
+      "items": [
+        "حالة السلف ثم حالة العنصر",
+        "فتبني شرطًا مركّبًا",
+        "بلا CSS مخصّص"
+      ],
+      "narration": "يمكن جمع صيغة in مع غيرها، فتطلب حالة في السلف وحالة في العنصر معًا، مثل التركيز مع عدم التعطيل، دون كتابة CSS مخصّص.",
+      "duration": 15.2
+    },
+    {
+      "template": "closing",
+      "id": "kinney-tailwind-in-utility-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مقدمة إلى الاختبارات",
+      "title_en": "Introduction to Testing",
+      "title_px": 88,
+      "byline": "الفيديو الرابع عشر · مدخل إلى الاختبارات",
+      "url": "/book/kinney/testing/index/",
+      "note": "Tailwind CSS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا ينتهي فصل Tailwind. الفصل التالي مدخل إلى الاختبارات، حيث نتحقّق من كل ما بنيناه.",
+      "duration": 10.2
+    }
+  ],
+  "provenance": {
+    "page": "content/kinney/tailwind--in-utility.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+  },
+  "version": 1
+}

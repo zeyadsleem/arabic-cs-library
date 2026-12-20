@@ -1,0 +1,131 @@
+{
+  "id": "kinney/tailwind--state-variants",
+  "book": "kinney",
+  "title": "State Variants (تنويعات الحالة)",
+  "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+  "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-tailwind-state-variants-p01",
+      "kicker": "الفكرة",
+      "kicker_en": "The idea",
+      "title": "بادئة ونقطتان",
+      "title_en": "A prefix and a colon",
+      "items": [
+        "بادئة الحالة قبل الأداة",
+        "ونقطتان تفصلان",
+        "والأداة تعمل في تلك الحالة فقط"
+      ],
+      "narration": "تنويعات الحالة أدوات تعمل بشرط: تبدأ باسم الحالة ثم نقطتين ثم الأداة، فلا تُطبَّق إلا أثناء تلك الحالة.",
+      "duration": 12.1
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-state-variants-p02",
+      "kicker": "الأصناف الزائفة",
+      "kicker_en": "Pseudo-classes",
+      "title": "تفاعل وبنية ونماذج",
+      "title_en": "Interaction, structure, forms",
+      "items": [
+        "تحويم وتركيز ونقر",
+        "وأول وثانٍ وفردي وزوجي",
+        "ومطلوب ومعطّل وغير صالح"
+      ],
+      "narration": "من الأصناف الزائفة ما هو تفاعلي كالتحويم والتركيز والنقر، وما هو بنيوي كالأول والأخير والفردي والزوجي، وما يخصّ النماذج كالمطلوب والمعطّل وغير الصالح.",
+      "duration": 15.2
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-state-variants-p03",
+      "kicker": "العناصر الزائفة",
+      "kicker_en": "Pseudo-elements",
+      "title": "قبل وبعد وما يشبههما",
+      "title_en": "Before, after and friends",
+      "items": [
+        "قبل العنصر وبعده",
+        "والنص النائب والمحدّد",
+        "ونقطة القائمة والسطر الأول"
+      ],
+      "narration": "العناصر الزائفة تكسو ما قبل العنصر وما بعده، والنص النائب، والنص المحدّد، ونقطة القائمة، والسطر الأول وحرفه.",
+      "duration": 11.4
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-state-variants-p04",
+      "kicker": "الوسائط",
+      "kicker_en": "Media",
+      "title": "شاشة وحاوية وتفضيل",
+      "title_en": "Screen, container, preference",
+      "items": [
+        "نقاط توقّف للعرض",
+        "واستعلامات للحاوية",
+        "وتفضيلات كالوضع الداكن وتقليل الحركة"
+      ],
+      "narration": "استعلامات الوسائط تغطّي نقاط التوقّف لعرض الشاشة، واستعلامات الحاوية، وتفضيلات المستخدم كالوضع الداكن وتقليل الحركة والتباين الأعلى.",
+      "duration": 11.4
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-state-variants-p05",
+      "kicker": "التراكم",
+      "kicker_en": "Stacking",
+      "title": "شروط متراكبة",
+      "title_en": "Conditions stacked",
+      "items": [
+        "اجمع عدة شروط",
+        "والترتيب من اليسار لليمين",
+        "وهو تغيّر عن الإصدار الثالث"
+      ],
+      "narration": "يمكن جمع عدة شروط في تنويع واحد، وترتيب التراكم في الإصدار الرابع من اليسار إلى اليمين بعد أن كان معكوسًا.",
+      "duration": 13.3
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-state-variants-p06",
+      "kicker": "التخصيص",
+      "kicker_en": "Custom",
+      "title": "تنويع من عندك",
+      "title_en": "Your own variant",
+      "items": [
+        "صيغة عشوائية بين قوسين",
+        "أو تعريف بـ custom-variant",
+        "لإعادة استخدامه"
+      ],
+      "narration": "الحالات التي لا تغطّيها القائمة تُكتب تنويعًا عشوائيًا بين قوسين، أو تُعرَّف بـ custom-variant لإعادة استخدامها.",
+      "duration": 10.8
+    },
+    {
+      "template": "closing",
+      "id": "kinney-tailwind-state-variants-p07",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "قاعدة @property",
+      "title_en": "@property",
+      "title_px": 88,
+      "byline": "القسم التالي · قاعدة @property",
+      "url": "/book/kinney/tailwind/at-property/",
+      "note": "Tailwind CSS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا تعرف أنواع الحالات. الصفحة التالية تشرح قاعدة property التي تسجّل خصائص CSS المخصّصة.",
+      "duration": 9.5
+    }
+  ],
+  "provenance": {
+    "page": "content/kinney/tailwind--state-variants.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+  },
+  "version": 1
+}

@@ -1,0 +1,131 @@
+{
+  "id": "kinney/tailwind--truncation-and-wrapping",
+  "book": "kinney",
+  "title": "Truncation and Wrapping (الاقتطاع والالتفاف)",
+  "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+  "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-tailwind-truncation-and-wrapping-p01",
+      "kicker": "القطع",
+      "kicker_en": "Breaks",
+      "title": "أين تنكسر الكلمة",
+      "title_en": "Where a word breaks",
+      "items": [
+        "الافتراضي يقطع عند النقاط الطبيعية",
+        "وآخر يقطع في أي موضع",
+        "وثالث يحمي النصوص الآسيوية"
+      ],
+      "narration": "قطع الكلمات يحدّد أين تنكسر الكلمة: الافتراضي يقطع عند النقاط الطبيعية، وصنف آخر يقطع في أي موضع حتى داخل الكلمة، وثالث يحمي النصوص الصينية واليابانية والكورية.",
+      "duration": 17.2
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-truncation-and-wrapping-p02",
+      "kicker": "الفيض",
+      "kicker_en": "Overflow",
+      "title": "منع الفيض",
+      "title_en": "Keeping it inside",
+      "items": [
+        "الافتراضي يقطع عند المسافات",
+        "وصنف يسمح بالقطع بين الحروف",
+        "وثالث يحسب العرض ضمنيًا"
+      ],
+      "narration": "الالتفاف عند الفيض يمنع خروج النص من حاويته: الافتراضي يقطع عند المسافات والشرطات، وصنف يسمح بالقطع بين الحروف، وثالث يحتاجه حاويات المرونة الضيّقة.",
+      "duration": 15.2
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-truncation-and-wrapping-p03",
+      "kicker": "المسافات",
+      "kicker_en": "Whitespace",
+      "title": "مسافات كما كُتبت",
+      "title_en": "Spaces as written",
+      "items": [
+        "صنف يمنع الالتفاف ويفيض",
+        "وصنف يحفظ الأسطر والمسافات",
+        "وصنف يجمع الحفظ مع الالتفاف"
+      ],
+      "narration": "أدوات المسافات البيضاء تحكم التعامل مع الفراغات: صنف يمنع الالتفاف فيفيض النص، وآخر يحفظ الأسطر والمسافات كما كُتبت، وثالث يحفظها مع الالتفاف الطبيعي.",
+      "duration": 15.2
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-truncation-and-wrapping-p04",
+      "kicker": "الأعمدة",
+      "kicker_en": "Columns",
+      "title": "قطع بين الأعمدة",
+      "title_en": "Breaking between columns",
+      "items": [
+        "قطع بعد العنصر",
+        "وقطع قبله",
+        "ومنع القطع داخله"
+      ],
+      "narration": "في التخطيطات متعددة الأعمدة أو الطباعة تتحكّم أدوات القطع في موضعه: بعد العنصر أو قبله أو منع القطع داخل الكتلة.",
+      "duration": 13.3
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-truncation-and-wrapping-p05",
+      "kicker": "الوصل",
+      "kicker_en": "Hyphens",
+      "title": "شرطة الوصل",
+      "title_en": "The hyphen",
+      "items": [
+        "منع تام للوصل",
+        "أو يدوي عند نقاط محدّدة",
+        "أو تلقائي بحسب اللغة"
+      ],
+      "narration": "الوصل بالخط ثلاثة: منع تام حتى مع اقتراحات القطع، ويدوي عند نقاط محدّدة وهو الافتراضي، وتلقائي يختار فيه المتصفح مواضع الوصل بحسب اللغة.",
+      "duration": 15.2
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-truncation-and-wrapping-p06",
+      "kicker": "التوازن",
+      "kicker_en": "Balance",
+      "title": "سطور متساوية بلا يتيمة",
+      "title_en": "Even lines, no orphans",
+      "items": [
+        "توزيع متساوٍ للعناوين",
+        "ومنع الكلمة اليتيمة",
+        "والحد ستة أسطر للأداء"
+      ],
+      "narration": "أدوات التفاف النص توزّع النص بالتساوي على السطور، وهي مناسبة للعناوين مع حدّ يقارب ستة أسطر لأسباب الأداء، أو تمنع كلمة واحدة يتيمة في السطر الأخير.",
+      "duration": 17.2
+    },
+    {
+      "template": "closing",
+      "id": "kinney-tailwind-truncation-and-wrapping-p07",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "بناء نافذة منبثقة",
+      "title_en": "Popover",
+      "title_px": 88,
+      "byline": "القسم التالي · بناء نافذة منبثقة",
+      "url": "/book/kinney/tailwind/building-a-popover/",
+      "note": "Tailwind CSS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا تعرف الاقتطاع والالتفاف. الصفحة التالية تنتقل إلى بناء نافذة منبثقة.",
+      "duration": 7.6
+    }
+  ],
+  "provenance": {
+    "page": "content/kinney/tailwind--truncation-and-wrapping.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+  },
+  "version": 1
+}

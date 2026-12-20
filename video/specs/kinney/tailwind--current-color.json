@@ -1,0 +1,131 @@
+{
+  "id": "kinney/tailwind--current-color",
+  "book": "kinney",
+  "title": "currentColor (لون currentColor)",
+  "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+  "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-tailwind-current-color-p01",
+      "kicker": "المعنى",
+      "kicker_en": "The keyword",
+      "title": "لون النص نفسه",
+      "title_en": "The text colour itself",
+      "items": [
+        "كلمة مفتاحية في CSS",
+        "تعني لون نص العنصر",
+        "فتتبع المكوّن سياقه"
+      ],
+      "narration": "currentColor كلمة مفتاحية في CSS تعني ببساطة لون نص العنصر، وهي تتيح تلوينًا يتبع السياق الذي يوضع فيه المكوّن.",
+      "duration": 12.7
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-current-color-p02",
+      "kicker": "الأدوات",
+      "kicker_en": "The utilities",
+      "title": "لكل خاصية نسختها",
+      "title_en": "One per property",
+      "items": [
+        "خلفية وحد وفاصل",
+        "ومحيط وزخرفة نص",
+        "وتعبئة SVG وحدّها"
+      ],
+      "narration": "لكل خاصية أداتها المنتهية بـ current: الخلفية والحد والفاصل والمحيط وزخرفة النص وتعبئة SVG وحدّه، ومؤشّر الإدخال وظل الصندوق والحلقة.",
+      "duration": 13.3
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-current-color-p03",
+      "kicker": "الافتراضيات",
+      "kicker_en": "Defaults",
+      "title": "ما تغيّر في الإصدار الرابع",
+      "title_en": "What changed in version 4",
+      "items": [
+        "الحد صار بلون النص",
+        "والحلقة كذلك",
+        "والنص النائب بشفافية نصف"
+      ],
+      "narration": "تبنّى الإصدار الرابع لون النص في افتراضيات عدة: الحد صار بلون النص بدل الرمادي، وكذلك الحلقة، والنص النائب صار بلون النص بشفافية النصف.",
+      "duration": 15.2
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-current-color-p04",
+      "kicker": "الأنماط",
+      "kicker_en": "Patterns",
+      "title": "مكوّن يتلوّن مع محيطه",
+      "title_en": "A component that follows its context",
+      "items": [
+        "زر يأخذ لون الحاوية",
+        "وأيقونة تطابق نصها",
+        "ومؤشّر تركيز بلون النص"
+      ],
+      "narration": "من أنماطه العملية زر يأخذ حدّه من لون الحاوية، وأيقونة تطابق لون نصها، ومؤشّر تركيز يرث لون النص بدل أن يُثبَّت يدويًا.",
+      "duration": 14.6
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-current-color-p05",
+      "kicker": "العتامة",
+      "kicker_en": "Opacity",
+      "title": "نصف اللون بنفس السطر",
+      "title_en": "Half the colour, one suffix",
+      "items": [
+        "لاحقة نسبة تخفّف اللون",
+        "وتعمل مع الحد والظل",
+        "فتظهر شفافية دقيقة"
+      ],
+      "narration": "يمكن دمج الأداة مع نسبة عتامة، فتحصل على حدّ بلون النص عند نصف شفافيته، أو ظلّ بلون النص عند خمسه.",
+      "duration": 13.3
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-current-color-p06",
+      "kicker": "الممارسة",
+      "kicker_en": "Practice",
+      "title": "اضبط اللون مرة واحدة",
+      "title_en": "Set the colour once",
+      "items": [
+        "دع المكوّن يرث لونه",
+        "وانتبه إلى الافتراضيات الجديدة",
+        "واختبر الوراثة"
+      ],
+      "narration": "الوصية أن تضبط لون النص مرة واحدة وتترك المكوّن يرثه، وأن تنتبه إلى أن الافتراضيات في الإصدار الرابع تستخدمه على نطاق أوسع، وأن تختبر الوراثة.",
+      "duration": 16.5
+    },
+    {
+      "template": "closing",
+      "id": "kinney-tailwind-current-color-p07",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "لوحة ألوان OKLCH",
+      "title_en": "OKLCH Color Palette",
+      "title_px": 88,
+      "byline": "القسم التالي · لوحة ألوان OKLCH",
+      "url": "/book/kinney/tailwind/oklch-colors/",
+      "note": "Tailwind CSS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا تعرف لون النص الموروث. الصفحة التالية تنتقل إلى لوحة ألوان الإصدار الرابع.",
+      "duration": 8.9
+    }
+  ],
+  "provenance": {
+    "page": "content/kinney/tailwind--current-color.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+  },
+  "version": 1
+}

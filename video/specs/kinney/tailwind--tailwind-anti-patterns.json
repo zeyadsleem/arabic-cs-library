@@ -1,0 +1,131 @@
+{
+  "id": "kinney/tailwind--tailwind-anti-patterns",
+  "book": "kinney",
+  "title": "Anti-Patterns (الأنماط المضادة)",
+  "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+  "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-tailwind-tailwind-anti-patterns-p01",
+      "kicker": "apply",
+      "kicker_en": "The apply trap",
+      "title": "الإفراط في apply",
+      "title_en": "Overusing apply",
+      "items": [
+        "يكسر نموذج أولوية الأدوات",
+        "وينشئ أنماطًا غير مرنة",
+        "ويكبّر حزمة CSS"
+      ],
+      "narration": "أشهر نمط مضاد هو الإفراط في توجيه apply: يكسر نموذج أولوية الأدوات، وينشئ أنماطًا غير مرنة، ويكبّر حزمة CSS، فاستخدمه فقط لتجاوزات مكتبات الطرف الثالث.",
+      "duration": 16.5
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-tailwind-anti-patterns-p02",
+      "kicker": "layer",
+      "kicker_en": "Layers",
+      "title": "متغيّرات لا تسري داخل layer",
+      "title_en": "Variants that never apply",
+      "items": [
+        "الصنف يُعرَّف بلا متغيّرات",
+        "والمتغيّر hover لا يعمل",
+        "والحلّ أداة utility"
+      ],
+      "narration": "تعريف صنف داخل layer components ثم توقّع أن يعمل عليه متغيّر مثل hover لا ينجح في الإصدار الرابع، والحلّ أن تعرّفه بأداة utility.",
+      "duration": 15.2
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-tailwind-anti-patterns-p03",
+      "kicker": "المكوّنات",
+      "kicker_en": "Components",
+      "title": "تكرار بلا مكوّن",
+      "title_en": "Repetition without components",
+      "items": [
+        "ثلاثة أزرار بنفس الأصناف",
+        "والتغيير يقع في كل موضع",
+        "والإصلاح تجريد مكوّن"
+      ],
+      "narration": "كتابة الأصناف نفسها في كل زر تكرار تدفع ثمنه عند أول تغيير؛ الإصلاح أن تجرّد مكوّنًا في React أو Svelte أو أي إطار، أو حتى مكوّن ويب.",
+      "duration": 17.8
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-tailwind-anti-patterns-p04",
+      "kicker": "الرموز",
+      "kicker_en": "Tokens",
+      "title": "قيم اعتباطية بدل الرموز",
+      "title_en": "Magic values instead of tokens",
+      "items": [
+        "حشو مثل p-[123px]",
+        "ولون مكتوب يدويًا",
+        "والبديل رموز في theme"
+      ],
+      "narration": "القيم الاعتباطية مثل p-[123px] تعمل اليوم وتؤلمك بعد حين؛ عرّف رموزك في theme واستخدمها في كل موضع.",
+      "duration": 11.4
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-tailwind-anti-patterns-p05",
+      "kicker": "المتصفحات",
+      "kicker_en": "Browsers",
+      "title": "متصفحات قديمة ومعالجات CSS",
+      "title_en": "Old browsers, old preprocessors",
+      "items": [
+        "لا Sass ولا Less ولا Stylus",
+        "وما قبل Chrome 111 يبقى على 3",
+        "فالميزات الحديثة شرط"
+      ],
+      "narration": "لا تخلط Sass أو Less أو Stylus مع الإصدار الرابع، وإن احتجت متصفحات أقدم من Chrome 111 أو Safari 16.4 أو Firefox 128 فابقَ على الإصدار الثالث.",
+      "duration": 17.8
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-tailwind-anti-patterns-p06",
+      "kicker": "الخلاصة",
+      "kicker_en": "In short",
+      "title": "خمس قواعد تنجو بها",
+      "title_en": "Five rules that hold",
+      "items": [
+        "أدوات في HTML أولًا",
+        "وتجريد مكوّنات لإعادة الاستخدام",
+        "ورموز في theme وأدوات utility"
+      ],
+      "narration": "الخلاصة: تبنَّ الأدوات داخل HTML، وجرّد المكوّنات لإعادة الاستخدام، واستخدم theme للرموز وutility للأدوات المخصّصة، واعرف حدود توافق المتصفحات قبل التبنّي.",
+      "duration": 14.0
+    },
+    {
+      "template": "closing",
+      "id": "kinney-tailwind-tailwind-anti-patterns-p07",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "ما هو Oxide؟",
+      "title_en": "What Is Oxide?",
+      "title_px": 88,
+      "byline": "القسم التالي · ما هو Oxide؟",
+      "url": "/book/kinney/tailwind/tailwind-oxide/",
+      "note": "Tailwind CSS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا نكون قد رأينا ما يجب تجنّبه. الصفحة التالية تنتقل إلى المحرك الذي يشغّل الإصدار الرابع، Oxide.",
+      "duration": 11.4
+    }
+  ],
+  "provenance": {
+    "page": "content/kinney/tailwind--tailwind-anti-patterns.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+  },
+  "version": 1
+}

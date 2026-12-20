@@ -1,0 +1,146 @@
+{
+  "id": "kinney/tailwind--tailwind-transition",
+  "book": "kinney",
+  "title": "Transitions (الانتقالات)",
+  "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+  "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-tailwind-tailwind-transition-p01",
+      "kicker": "الأساس",
+      "kicker_en": "The base",
+      "title": "تحريك بدل القفز",
+      "title_en": "Animate instead of jump",
+      "items": [
+        "صنف واحد يفعّل الانتقال",
+        "ويشمل الألوان والظل والتحويل",
+        "بمدة افتراضية 150 ملّي ثانية"
+      ],
+      "narration": "صنف الانتقال الأساسي يطلب من المتصفح تحريك تغيّرات الخصائص بدل إجرائها فورًا، ويشمل الألوان والعتامة وظل الصندوق والتحويل والفلتر، بمدة افتراضية مئة وخمسين ملّي ثانية.",
+      "duration": 16.5
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-tailwind-transition-p02",
+      "kicker": "المجموعات",
+      "kicker_en": "Groups",
+      "title": "انتقال لمجموعة بعينها",
+      "title_en": "Transitioning one group",
+      "items": [
+        "كل الخصائص أو الألوان وحدها",
+        "أو العتامة أو الظل",
+        "أو التحويل وحده"
+      ],
+      "narration": "لكل مجموعة أداتها: انتقال بكل الخصائص، أو بالألوان وحدها، أو بالعتامة، أو بالظل، أو بالتحويل، وأداة تمنع الانتقال كليًا.",
+      "duration": 12.7
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-tailwind-transition-p03",
+      "kicker": "المدة",
+      "kicker_en": "Duration",
+      "title": "كم يستغرق",
+      "title_en": "How long it takes",
+      "items": [
+        "المدة بالملّي ثانية",
+        "أو بمتغيّر CSS",
+        "أو بقيمة تعسّفية"
+      ],
+      "narration": "المدة تحدّد طول الحركة بالملّي ثانية، ويمكن أخذها من متغيّر CSS أو من قيمة تعسّفية بين قوسين مربّعين.",
+      "duration": 12.1
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-tailwind-transition-p04",
+      "kicker": "التسارع",
+      "kicker_en": "Easing",
+      "title": "منحنى الحركة",
+      "title_en": "The curve",
+      "items": [
+        "سرعة ثابتة",
+        "أو بداية بطيئة وتسارع",
+        "أو بداية سريعة وتباطؤ"
+      ],
+      "narration": "دالة التوقيت تحدّد شكل الحركة: سرعة ثابتة، أو بداية بطيئة ثم تسارع، أو بداية سريعة ثم تباطؤ، والافتراضي يجمع البداية والنهاية الهادئتين.",
+      "duration": 14.6
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-tailwind-transition-p05",
+      "kicker": "التأخير",
+      "kicker_en": "Delay",
+      "title": "انتظار قبل البدء",
+      "title_en": "A pause first",
+      "items": [
+        "تأخير بالملّي ثانية",
+        "أو بمتغيّر CSS",
+        "فتتراتب الحركات"
+      ],
+      "narration": "التأخير يحدّد مدة الانتظار قبل بدء الانتقال، فترتّب الحركات على العناصر بدل أن تبدأ كلها في اللحظة نفسها.",
+      "duration": 12.1
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-tailwind-transition-p06",
+      "kicker": "الخامل",
+      "kicker_en": "Inert",
+      "title": "عنصر خارج التفاعل",
+      "title_en": "An element out of play",
+      "items": [
+        "السمة تمنع التفاعل",
+        "والصيغة تنسّق حالته",
+        "فيتلاشى أو يتغيّر مؤشّره"
+      ],
+      "narration": "سمة inert تعلن العنصر غير تفاعلي، وصيغتها تنسّق تلك الحالة، فيتلاشى العنصر أو يتغيّر شكل مؤشّره بانتقال سلس.",
+      "duration": 12.1
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-tailwind-transition-p07",
+      "kicker": "التركيب",
+      "kicker_en": "Composition",
+      "title": "مع الحالات والاستجابة",
+      "title_en": "With states and breakpoints",
+      "items": [
+        "مع التحويم والتركيز",
+        "ومع نقاط التوقّف",
+        "ومع استعلامات الحاوية"
+      ],
+      "narration": "تجمع أصناف الانتقال مع حالات التحويم والتركيز والتعطيل، ومع نقاط التوقّف واستعلامات الحاوية، فتبني حركة مختلفة لكل سياق.",
+      "duration": 12.1
+    },
+    {
+      "template": "closing",
+      "id": "kinney-tailwind-tailwind-transition-p08",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "التحويلات",
+      "title_en": "Transforms",
+      "title_px": 88,
+      "byline": "القسم التالي · التحويلات",
+      "url": "/book/kinney/tailwind/tailwind-transform/",
+      "note": "Tailwind CSS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا تعرف الانتقالات. الصفحة التالية تنتقل إلى التحويلات نفسها.",
+      "duration": 6.3
+    }
+  ],
+  "provenance": {
+    "page": "content/kinney/tailwind--tailwind-transition.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+  },
+  "version": 1
+}

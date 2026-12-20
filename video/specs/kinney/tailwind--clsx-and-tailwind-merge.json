@@ -1,0 +1,116 @@
+{
+  "id": "kinney/tailwind--clsx-and-tailwind-merge",
+  "book": "kinney",
+  "title": "Merging and Deduplicating Class Names (دمج أسماء الأصناف وإزالة التكرار منها)",
+  "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+  "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-tailwind-clsx-and-tailwind-merge-p01",
+      "kicker": "المشكلة",
+      "kicker_en": "The problem",
+      "title": "أصناف تتضارب",
+      "title_en": "Classes that collide",
+      "items": [
+        "المكوّن يسمح بأصناف إضافية",
+        "فتصل أداتان لنفس الغرض",
+        "والنتيجة تنسيق غير متوقّع"
+      ],
+      "narration": "حين يسمح المكوّن للمستخدم بإضافة أصناف، قد تصل أداتان تفعلان الشيء نفسه، فتتضارب النتيجة ويتساءل المستخدم لماذا لا يعمل تجاوزه.",
+      "duration": 13.3
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-clsx-and-tailwind-merge-p02",
+      "kicker": "clsx",
+      "kicker_en": "clsx",
+      "title": "دمج وشرط بلا نصوص",
+      "title_en": "Merging and conditions",
+      "items": [
+        "تتجاهل القيم الفارغة",
+        "وتضبط المسافات",
+        "وتقبل شروطًا بصيغة كائن"
+      ],
+      "narration": "مكتبة clsx تنظّف دمج النصوص اليدوي: تتجاهل القيم الفارغة، وتضبط المسافات، وتقبل أصنافًا شرطية بصيغة كائن، فتبقى الشيفرة مقروءة.",
+      "duration": 12.7
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-clsx-and-tailwind-merge-p03",
+      "kicker": "الدمج",
+      "kicker_en": "Merging",
+      "title": "إزالة المتضارب",
+      "title_en": "Dropping the loser",
+      "items": [
+        "تدمج ما يتعارض",
+        "فتُبقي الأحدث فقط",
+        "ويختفي الصنف السابق"
+      ],
+      "narration": "مكتبة tailwind-merge تحلّ التعارض بين الأدوات: إذا وردت حشوة أفقية مرتين، تُبقي القيمة الأخيرة وتحذف السابقة، فلا تُطبَّقان معًا.",
+      "duration": 12.7
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-clsx-and-tailwind-merge-p04",
+      "kicker": "الجمع",
+      "kicker_en": "Together",
+      "title": "دالة واحدة صغيرة",
+      "title_en": "One small helper",
+      "items": [
+        "دالة تجمع الاثنتين",
+        "تأخذ الشروط والأصناف",
+        "وتعيد سلسلة واحدة نظيفة"
+      ],
+      "narration": "من يجمعهما يصنع دالة صغيرة تأخذ الشروط والأصناف وتعيد سلسلة واحدة نظيفة، تُستخدم في كل مكوّن.",
+      "duration": 10.8
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-clsx-and-tailwind-merge-p05",
+      "kicker": "الحدود",
+      "kicker_en": "Limits",
+      "title": "متى لا تحتاجهما",
+      "title_en": "When you do not need them",
+      "items": [
+        "في الحالات البسيطة لا",
+        "ويصيران قيّمين مع التوسيع",
+        "ومع كثرة الشروط"
+      ],
+      "narration": "في الحالات البسيطة لا تحتاج المكتبتين، لكنهما تصيران قيّمتين حين يُوسَّع المكوّن بأصناف من الخارج وتكثر الشروط.",
+      "duration": 11.4
+    },
+    {
+      "template": "closing",
+      "id": "kinney-tailwind-clsx-and-tailwind-merge-p06",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تنويعات الحالة",
+      "title_en": "State Variants",
+      "title_px": 88,
+      "byline": "القسم التالي · تنويعات الحالة",
+      "url": "/book/kinney/tailwind/state-variants/",
+      "note": "Tailwind CSS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا تعرف دمج الأصناف. الصفحة التالية مرجع لأنواع تنويعات الحالة كلها.",
+      "duration": 7.6
+    }
+  ],
+  "provenance": {
+    "page": "content/kinney/tailwind--clsx-and-tailwind-merge.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+  },
+  "version": 1
+}

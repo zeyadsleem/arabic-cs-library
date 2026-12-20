@@ -1,0 +1,116 @@
+{
+  "id": "kinney/tailwind--focus-states",
+  "book": "kinney",
+  "title": "Focus States (حالات التركيز)",
+  "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+  "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-tailwind-focus-states-p01",
+      "kicker": "focus",
+      "kicker_en": "focus",
+      "title": "تركيز دائم الظهور",
+      "title_en": "Focus, always",
+      "items": [
+        "يعمل بالفأرة ولوحة المفاتيح",
+        "ويناسب حقول النماذج",
+        "وروابط التخطي تحتاجه دائمًا"
+      ],
+      "narration": "المتغيّر focus يعمل عند أي حدث تركيز، بالفأرة أو لوحة المفاتيح أو برمجيًا، وهو المطلوب لحقول النماذج وروابط التخطي والعناصر الحرجة.",
+      "duration": 14.0
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-focus-states-p02",
+      "kicker": "focus-visible",
+      "kicker_en": "focus-visible",
+      "title": "كشف ذكي",
+      "title_en": "Smart detection",
+      "items": [
+        "المتصفح يقرّر متى يظهر",
+        "غالبًا لمستخدم لوحة المفاتيح",
+        "فلا حلقة عند النقر بالفأرة"
+      ],
+      "narration": "المتغيّر focus-visible يترك للمتصفح قرار الظهور، فيُظهر الحلقة غالبًا لمن يتنقّل بلوحة المفاتيح ويتركها عند النقر بالفأرة.",
+      "duration": 11.4
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-focus-states-p03",
+      "kicker": "focus-within",
+      "kicker_en": "focus-within",
+      "title": "الأب يستجيب",
+      "title_en": "The parent answers",
+      "items": [
+        "الحاوية تتلوّن وتعلو",
+        "حين يُركَّز أي حقل بداخلها",
+        "فتبدو المجموعة وحدة"
+      ],
+      "narration": "المتغيّر focus-within ينسّق العنصر الأب عندما يكون لأي عنصر تابع تركيز، فتبرز الحاوية كلها حين يُركَّز أحد حقولها.",
+      "duration": 12.1
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-focus-states-p04",
+      "kicker": "الحالة",
+      "kicker_en": "State",
+      "title": "التركيز يخدم الخطأ",
+      "title_en": "Focus carries the error",
+      "items": [
+        "valid ثم invalid يلوّنان الخط",
+        "والمستخدم يرى الخلل",
+        "قبل أن يرسل النموذج"
+      ],
+      "narration": "يمكن ربط التركيز بحالة الحقل، فالحقل الصالح والأخرى غير الصالح يلوّنان الحدّ بلونين، ويرى المستخدم موضع الخلل قبل الإرسال.",
+      "duration": 12.7
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-focus-states-p05",
+      "kicker": "البدائل",
+      "kicker_en": "Fallbacks",
+      "title": "مؤشّر لا يختفي",
+      "title_en": "A cue that never disappears",
+      "items": [
+        "اجمع focus مع focus-visible",
+        "فيعمل في الحالتين",
+        "ولا تترك عنصرًا بلا مؤشّر"
+      ],
+      "narration": "لدعم المتصفحات الأقدم اجمع المتغيّرين معًا، فيظهر المؤشّر سواء أظهره المتصفح أم لا، ولا تترك عنصرًا تفاعليًا بلا مؤشّر.",
+      "duration": 12.7
+    },
+    {
+      "template": "closing",
+      "id": "kinney-tailwind-focus-states-p06",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مزيد من تحسينات النماذج",
+      "title_en": "Further Form Improvements",
+      "title_px": 88,
+      "byline": "القسم التالي · مزيد من تحسينات النماذج",
+      "url": "/book/kinney/tailwind/form-improvements/",
+      "note": "Tailwind CSS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا نعرف أنواع التركيز الثلاثة. الصفحة التالية تكمل تحسينات النماذج.",
+      "duration": 7.0
+    }
+  ],
+  "provenance": {
+    "page": "content/kinney/tailwind--focus-states.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+  },
+  "version": 1
+}

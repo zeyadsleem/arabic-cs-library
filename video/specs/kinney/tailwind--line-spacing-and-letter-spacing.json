@@ -1,0 +1,131 @@
+{
+  "id": "kinney/tailwind--line-spacing-and-letter-spacing",
+  "book": "kinney",
+  "title": "Line Spacing and Letter Spacing (تباعد الأسطر وتباعد الأحرف)",
+  "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+  "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-tailwind-line-spacing-and-letter-spacing-p01",
+      "kicker": "الفصل",
+      "kicker_en": "The split",
+      "title": "رأسي وأفقي",
+      "title_en": "Vertical and horizontal",
+      "items": [
+        "ارتفاع السطر يضبط الرأسي",
+        "وتباعد الأحرف يضبط الأفقي",
+        "ولكل منهما أدواته"
+      ],
+      "narration": "تباعد الأسطر هو المسافة الرأسية بين السطور وتديرها أدوات ارتفاع السطر، وتباعد الأحرف هو المسافة الأفقية بين المحارف وتديرها أدوات تباعد الأحرف.",
+      "duration": 14.6
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-line-spacing-and-letter-spacing-p02",
+      "kicker": "مع الحجم",
+      "kicker_en": "With size",
+      "title": "الحجم يحمل ارتفاعه",
+      "title_en": "A size carries its line height",
+      "items": [
+        "حجم الخط يأتي بارتفاع سطر",
+        "ويمكن جمعهما في صنف",
+        "فتتناسب الأسطر تلقائيًا"
+      ],
+      "narration": "يجمع Tailwind حجم الخط مع ارتفاع السطر للاتساق، ويمكن تحديد الاثنين في صنف واحد، فتتناسب الأسطر مع حجم النص تلقائيًا.",
+      "duration": 13.3
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-line-spacing-and-letter-spacing-p03",
+      "kicker": "مستقلًا",
+      "kicker_en": "On its own",
+      "title": "ارتفاع سطر وحده",
+      "title_en": "Line height alone",
+      "items": [
+        "أداة ارتفاع مستقلة",
+        "وقيمة واحد للضيق",
+        "والاستجابة بنقطة توقّف"
+      ],
+      "narration": "ضبط الارتفاع وحده له أدوات مستقلة، أحدها يجعل الارتفاع واحدًا للنص المضغوط، ويمكن تطبيقها عند نقطة توقّف أو استعلام حاوية.",
+      "duration": 13.3
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-line-spacing-and-letter-spacing-p04",
+      "kicker": "الأحرف",
+      "kicker_en": "Letters",
+      "title": "شدّ وإرخاء",
+      "title_en": "Tighter and wider",
+      "items": [
+        "أداة تشدّ المسافة",
+        "وأخرى توسّعها",
+        "والعادية تعيد الافتراضي"
+      ],
+      "narration": "تباعد الأحرف له أدوات جاهزة: واحدة تشدّ المسافة، وأخرى توسّعها، والعادية تعيد القيمة الافتراضية للمتصفح.",
+      "duration": 10.2
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-line-spacing-and-letter-spacing-p05",
+      "kicker": "القياس",
+      "kicker_en": "The scale",
+      "title": "مقياسك في theme",
+      "title_en": "Your scale in theme",
+      "items": [
+        "أضف قيمًا في theme",
+        "وامسح الافتراضي عند الحاجة",
+        "فتصير متغيّرات CSS"
+      ],
+      "narration": "يمكن توسيع مقياس الارتفاع أو تباعد الأحرف في theme، ومسح القيم الافتراضية عند الحاجة، وتصبح كل قيمة متغيّر CSS عاديًا.",
+      "duration": 13.3
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-line-spacing-and-letter-spacing-p06",
+      "kicker": "التعسّف",
+      "kicker_en": "Arbitrary",
+      "title": "قيمة بين قوسين",
+      "title_en": "A value in brackets",
+      "items": [
+        "ارتفاع بين قوسين مربّعين",
+        "وكذلك تباعد الأحرف",
+        "أو متغيّر CSS"
+      ],
+      "narration": "القيم الخارجة عن المقياس تُكتب بين قوسين مربّعين، للارتفاع أو للتباعد، ويمكن استخدام متغيّر CSS داخل القوسين.",
+      "duration": 11.4
+    },
+    {
+      "template": "closing",
+      "id": "kinney-tailwind-line-spacing-and-letter-spacing-p07",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "لون المؤشّر ولون التمييز",
+      "title_en": "Caret and Accent Color",
+      "title_px": 88,
+      "byline": "القسم التالي · لون المؤشّر ولون التمييز",
+      "url": "/book/kinney/tailwind/caret-and-accent-color/",
+      "note": "Tailwind CSS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا تعرف تباعد الأسطر والأحرف. الصفحة التالية تنتقل إلى ألوان المؤشّر والتمييز.",
+      "duration": 8.2
+    }
+  ],
+  "provenance": {
+    "page": "content/kinney/tailwind--line-spacing-and-letter-spacing.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+  },
+  "version": 1
+}

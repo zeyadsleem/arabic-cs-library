@@ -1,0 +1,146 @@
+{
+  "id": "kinney/tailwind--oklch-colors",
+  "book": "kinney",
+  "title": "OKLCH Color Palette (لوحة ألوان OKLCH)",
+  "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+  "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-tailwind-oklch-colors-p01",
+      "kicker": "الفضاء",
+      "kicker_en": "The space",
+      "title": "لون يوافق العين",
+      "title_en": "A space the eye agrees with",
+      "items": [
+        "متسق إدراكيًا",
+        "ويوافق الرؤية البشرية",
+        "فاللوحة الافتراضية عليه"
+      ],
+      "narration": "يستخدم Tailwind ألوان OKLCH للوحته الافتراضية، وهو فضاء لوني متسق إدراكيًا يتوافق مع الرؤية البشرية.",
+      "duration": 10.2
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-oklch-colors-p02",
+      "kicker": "المكوّنات",
+      "kicker_en": "Components",
+      "title": "أربعة أرقام في كل لون",
+      "title_en": "Four numbers per colour",
+      "items": [
+        "الإضاءة من صفر إلى واحد",
+        "والتشبّع والدرجة",
+        "وألفا للعتامة"
+      ],
+      "narration": "لكل لون أربعة مكوّنات: إضاءة من صفر إلى واحد، وتشبّع يبدأ من الرمادي، ودرجة من صفر إلى ثلاث مئة وستين على عجلة الألوان، وألفا للعتامة.",
+      "duration": 16.5
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-oklch-colors-p03",
+      "kicker": "لماذا",
+      "kicker_en": "Why",
+      "title": "أربع فوائد",
+      "title_en": "Four advantages",
+      "items": [
+        "تغيّرات إضاءة متوقّعة",
+        "ونطاق ألوان أوسع",
+        "وتدرّجات أنعم"
+      ],
+      "narration": "الفوائد أربع: اتساق إدراكي بتغيّرات إضاءة متوقّعة، ودعم النطاق الواسع، وحسابات تباين أوثق، وتدرّجات أنعم بلا ألوان وسطية عكرة.",
+      "duration": 12.7
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-oklch-colors-p04",
+      "kicker": "الاستخدام",
+      "kicker_en": "Usage",
+      "title": "ألوانك في theme",
+      "title_en": "Your colours in theme",
+      "items": [
+        "اللوحة الافتراضية جاهزة",
+        "وألوانك تُعرَّف في theme",
+        "ثم تُستخدم كأي لون"
+      ],
+      "narration": "اللوحة الافتراضية جاهزة وتُحوَّل داخليًا، وألوانك الخاصة تعرّفها في theme كرمز واحد أو لوحة كاملة، ثم تستخدمها كأي لون في Tailwind.",
+      "duration": 14.0
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-oklch-colors-p05",
+      "kicker": "التدرّجات",
+      "kicker_en": "Gradients",
+      "title": "استيفاء أنعم",
+      "title_en": "Smoother interpolation",
+      "items": [
+        "تدرّج عادي يعمل",
+        "وطريقة oklch تزيد الحيوية",
+        "فتنتقل الألوان أنعم"
+      ],
+      "narration": "في التدرّجات يعمل الاستيفاء العادي، ويمكن طلب الاستيفاء بطريقة oklch صراحةً فتصير الانتقالات أنعم وأكثر حيوية.",
+      "duration": 10.8
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-oklch-colors-p06",
+      "kicker": "الوصولية",
+      "kicker_en": "Accessibility",
+      "title": "التباين يُقاس",
+      "title_en": "Contrast is measured",
+      "items": [
+        "فرق الإضاءة يساعد",
+        "ولا يكفي وحده",
+        "فاختبر السمتين"
+      ],
+      "narration": "لفحص التباين استخدم فرق الإضاءة بين اللونين، لكنه لا يكفي وحده، فاختبر الوضعين الداكن والفاتح بأدوات الفحص.",
+      "duration": 11.4
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-oklch-colors-p07",
+      "kicker": "المتصفحات",
+      "kicker_en": "Browsers",
+      "title": "حد أدنى للمتصفح",
+      "title_en": "A browser floor",
+      "items": [
+        "Chrome 111 فأحدث",
+        "ثم Safari 15.4 أو Firefox 113",
+        "مع بدائل احتياطية في 4.1"
+      ],
+      "narration": "يتطلّب الفضاء متصفحات حديثة: Chrome مئة وأحد عشر، وSafari خمسة عشر فاصلة أربعة، وFirefox مئة وثلاثة عشر، مع بدائل احتياطية في الإصدار 4.1 وما بعده.",
+      "duration": 16.5
+    },
+    {
+      "template": "closing",
+      "id": "kinney-tailwind-oklch-colors-p08",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تكامل متغيّرات CSS",
+      "title_en": "CSS Variable Integration",
+      "title_px": 88,
+      "byline": "القسم التالي · تكامل متغيّرات CSS",
+      "url": "/book/kinney/tailwind/colors-and-css-variables/",
+      "note": "Tailwind CSS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا تعرف لوحة الألوان. الصفحة التالية تصل الألوان بمتغيّرات CSS.",
+      "duration": 7.0
+    }
+  ],
+  "provenance": {
+    "page": "content/kinney/tailwind--oklch-colors.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+  },
+  "version": 1
+}
