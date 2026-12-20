@@ -1,0 +1,116 @@
+{
+  "id": "kinney/self-testing-ai-agents--dead-code-detection",
+  "book": "kinney",
+  "title": "Dead Code Detection (كشف الشيفرة الميتة)",
+  "head_left": "Self-Testing AI Agents (وكلاء ذكاء اصطناعي يختبرون أنفسهم)",
+  "head_right": "Dead Code Detection",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/self-testing-ai-agents--dead-code-detection.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--dead-code-detection-p01",
+      "kicker": "العادة",
+      "kicker_en": "The habit",
+      "title": "يضيفون ولا يطرحون",
+      "title_en": "They add, they rarely remove",
+      "items": [
+        "نسخة جديدة وتبقى القديمة",
+        "اسم جديد ويبقى القديم",
+        "ومعالج يبقى بعد إزالة الميزة"
+      ],
+      "narration": "يحبّ الوكلاء ترك الشيفرة الميتة خلفهم. تطلب منهم إعادة كتابة وحدة فيكتبون النسخة الجديدة وتبقى القديمة بلا مرجع في ملف لن يحذفه أحد. وتطلب إعادة تسمية دالة فينشئون الاسم الجديد ويبقى القديم يُصدَّر ويُستورد في اختبار نُسي. وتطلب إزالة ميزة فيزيلون واجهتها ويتركون معالج واجهة برمجية أو يتركون عمود قاعدة بيانات.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--dead-code-detection-p02",
+      "kicker": "السبب",
+      "kicker_en": "The cause",
+      "title": "ليس فشلًا أخلاقيًّا",
+      "title_en": "Not a moral failure",
+      "items": [
+        "التغيير الإضافي سهل عليهم",
+        "والطارح صعب",
+        "فتتراكم اليتائم بسرعة عملهم"
+      ],
+      "narration": "هذا ليس فشلًا أخلاقيًّا من جانب الوكيل، بل نتيجة متوقّعة لطريقة عمله: فهو يجعل التغييرات الإضافية بكفاءة، ولا يجعل التغييرات الطارحة إلا على الأشياء المحدّدة التي طُلب منه تغييرها. والنتيجة قاعدة شيفرة تتراكم فيها الشيفرة اليتيمة بمعدل سرعة عمل الوكيل تقريبًا، وإن لم تكن تلتقط اليتائم فستغرق فيها خلال شهر.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--dead-code-detection-p03",
+      "kicker": "الجواب",
+      "kicker_en": "The answer",
+      "title": "بوابة لا مهمة تنظيف",
+      "title_en": "A gate, not a chore",
+      "items": [
+        "شغّله باستمرار",
+        "وعامل اليتيم كعيب",
+        "لا كمهمة مؤجّلة"
+      ],
+      "narration": "الجواب هو كشف الشيفرة الميتة، شغّله باستمرار، وعامل اليتائم كبوابة جودة لا كمهمة تنظيف. فالفرق أن مهمة التنظيف تُؤجَّل دائمًا، أما البوابة فتُغلق الحلقة في اللحظة التي يترك فيها الوكيل شيئًا خلفه. وهذا هو الدرس الذي نحوّل فيه كشف اليتائم إلى مواطن من الدرجة الأولى في الحلقة.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--dead-code-detection-p04",
+      "kicker": "الأدوات",
+      "kicker_en": "The tools",
+      "title": "شاملة ومعمارية",
+      "title_en": "Comprehensive and architectural",
+      "items": [
+        "الأولى تفهم مخطط الوحدات كاملًا",
+        "والثانية تفرض حدود الاستيراد",
+        "وكلتاهما تكشف اليتيم"
+      ],
+      "narration": "أداتان بترتيب مقدار الاعتماد عليهما. الأولى شاملة وهي الخيار الافتراضي: تفهم مخطط الوحدات كاملًا وتخبرك عن الملفات غير المستخدمة والتصديرات والاعتماديات والأنواع غير المستخدمة، ولها قيم افتراضية معقولة لمعظم الكومات. والثانية معمارية تفهم المخطط بعمق يكفي لفرض قواعد مثل منع استيراد شيفرة الخادم من شيفرة العميل، أو منع حواف ترد إلى مجلّد قديم. وهي ليست أداة شيفرة ميتة في المقام الأول، لكنها تلتقط اليتائم كأثر جانبي لأن الوحدات اليتيمة يسهل رصدها في مخطط.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--dead-code-detection-p05",
+      "kicker": "التشغيل الأول",
+      "kicker_en": "The first run",
+      "title": "دستة نتائج وأقلها كاذب",
+      "title_en": "A dozen findings, a few false",
+      "items": [
+        "معظمها مشروع",
+        "وقليل منها إيجابيات كاذبة",
+        "هيّئها لتتجاهلها وامضِ"
+      ],
+      "narration": "أول تشغيل على Shelf سيُظهر على الأرجح دستة من النتائج، معظمها سيكون مشروعًا، وقليل منها سيكون إيجابيات كاذبة: أشياء تحسبها الأداة غير مستخدمة بينما تُشار إليها ديناميكيًّا في الحقيقة. هيّئها لتتجاهل تلك الحالات المحدّدة وامضِ، ولا تطفئ الفحص كلّه لأن أول تشغيل أزعجك.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-self-testing-ai-agents--dead-code-detection-p06",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مختبر",
+      "title_en": "Lab",
+      "title_px": 66,
+      "byline": "القسم التالي · مختبر",
+      "url": "/book/kinney/self-testing-ai-agents/lab-wire-the-static-layer-into-shelf/",
+      "note": "Self-Testing AI Agents — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "ثم يأتي المختبر الذي يضيف هذا الفحص إلى الطبقة الساكنة في Shelf.",
+      "reveal_at": "auto"
+    }
+  ]
+}

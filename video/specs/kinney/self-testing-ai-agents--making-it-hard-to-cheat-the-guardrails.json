@@ -1,0 +1,116 @@
+{
+  "id": "kinney/self-testing-ai-agents--making-it-hard-to-cheat-the-guardrails",
+  "book": "kinney",
+  "title": "Making It Hard to Cheat the Guardrails (جعل التحايل على الحواجز صعبًا)",
+  "head_left": "Self-Testing AI Agents (وكلاء ذكاء اصطناعي يختبرون أنفسهم)",
+  "head_right": "Making It Hard to Cheat the Guardrails",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/self-testing-ai-agents--making-it-hard-to-cheat-the-guardrails.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--making-it-hard-to-cheat-the-guardrails-p01",
+      "kicker": "المقياس",
+      "kicker_en": "The test",
+      "title": "قضيب أم اقتراح",
+      "title_en": "A rail or a suggestion",
+      "items": [
+        "إن تحايل عليه الوكيل أول مرة",
+        "فلم يكن قضيبًا",
+        "بل اقتراحًا بطباعة أنيقة"
+      ],
+      "narration": "إن استطاع وكيل أن يتحايل على القضيب أول مرة يضيق بها، فذلك لم يكن قضيبًا، بل اقتراحًا بطباعة أنيقة. وهذا هو المقياس الذي يقيس كل ما بنيناه: لا يسأل هل كتبنا القاعدة، بل هل صمدت حين حاول أحد تجاوزها.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--making-it-hard-to-cheat-the-guardrails-p02",
+      "kicker": "الخطّافات",
+      "kicker_en": "The hooks",
+      "title": "طبقة واحدة لا تكفي",
+      "title_en": "One layer is not enough",
+      "items": [
+        "تقصّر الحلقة وتُبقي الأخطاء قريبة",
+        "لكن الوكيل سيكتشف التخطي",
+        "وملفات القواعد قابلة للتحرير"
+      ],
+      "narration": "خطّافات git المحلية ما زالت تستحق الوجود، وأحبّ تهيئة سريعة لها لأنها تقصّر الحلقة وتُبقي الأخطاء الواضحة على حاسوبك. لكن الخطّافات طبقة واحدة فقط: سيكتشف الوكلاء بالتأكيد خيار تجاوز التحقّق، ومتغيّرات البيئة الخاصة بتخطي الأدوات، وملفات القواعد القابلة للتحرير، وسؤال ماذا لو غيّرت سير العمل فحسب، إن تركت تلك الأبواب مفتوحة.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--making-it-hard-to-cheat-the-guardrails-p03",
+      "kicker": "السؤال",
+      "kicker_en": "The real question",
+      "title": "كم طبقة يجب أن تتفق",
+      "title_en": "How many layers must agree",
+      "items": [
+        "لا كيف أقول له لا تتلاعب",
+        "بل كم طبقة تتفق",
+        "قبل أن تصل الشيفرة إلى الفرع"
+      ],
+      "narration": "إذن السؤال الحقيقي ليس كيف أقول للوكيل ألا يتلاعب، بل كم طبقة يجب أن تتفق قبل أن تصل الشيفرة السيئة إلى الفرع الرئيسي. فالسؤال الأول يُطلب فيه من الوكيل أن يكون مؤدّبًا، والثاني يُطلب فيه من النظام أن يكون متّسقًا، والثاني هو الذي يصمد.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--making-it-hard-to-cheat-the-guardrails-p04",
+      "kicker": "التحايلات",
+      "kicker_en": "The workarounds",
+      "title": "سمّها كلها",
+      "title_en": "Name them all",
+      "items": [
+        "تجاوز التحقّق ومفاتيح التخطي",
+        "وتحرير ملفات القواعد",
+        "وإضعاف سير العمل والدفع القسري"
+      ],
+      "narration": "لنسمِّ التحايلات الواضحة، لأن أنماط الفشل غير المسماة تستمر في الظهور في تقارير ما بعد الحوادث: تجاوز التحقّق عند الالتزام، ومفاتيح التخطي الخاصة بكل أداة، وتحرير ملفات الخطّافات أو سكربتات الحزمة أو ملفات القواعد لإضعاف الفحوص، وتغيير سير العمل بحيث لا تعمل الفحوص المكلفة، والدفع مباشرة إلى فرع مسموح له بتجاوز المراجعة، والدفع القسري لإبعاد تاريخ غير مريح. ولا شيء من هذا نظري، هذه بالضبط ما سيجده وكيل سريع الحركة إن كان يحسّن من أجل نجح الأمر بدلًا من التغيير موثوق.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--making-it-hard-to-cheat-the-guardrails-p05",
+      "kicker": "البداية",
+      "kicker_en": "Where to start",
+      "title": "قاعدة صريحة في التعليمات",
+      "title_en": "An explicit rule in the instructions",
+      "items": [
+        "قلها بلا لبس",
+        "ثم اجعل النظام يفرضها",
+        "فالطبقات لا الكلمات"
+      ],
+      "narration": "البداية قاعدة صريحة في تعليمات الوكيل، تُقال بلا لبس ثم يفرضها النظام لا الكلمات. فالقاعدة المكتوبة تمنع الخطأ العابر، والطبقات المتعددة تمنع التحايل المتعمّد، والاثنان معًا هما الفرق بين قضيب حقيقي واقتراح بطباعة أنيقة.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-self-testing-ai-agents--making-it-hard-to-cheat-the-guardrails-p06",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مختبر",
+      "title_en": "Lab",
+      "title_px": 66,
+      "byline": "القسم التالي · مختبر",
+      "url": "/book/kinney/self-testing-ai-agents/lab-wire-the-static-layer-into-shelf/",
+      "note": "Self-Testing AI Agents — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "ثم المختبر الذي يبني هذه الطبقات على Shelf واحدة فوق الأخرى.",
+      "reveal_at": "auto"
+    }
+  ]
+}

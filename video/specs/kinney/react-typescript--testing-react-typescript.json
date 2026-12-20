@@ -1,0 +1,108 @@
+{
+ "id": "kinney/react-typescript--testing-react-typescript",
+ "book": "kinney",
+ "title": "Testing React TypeScript (اختبار React مع TypeScript)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Lecture 10 of 16 (المحاضرة 10 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--testing-react-typescript.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-testing-react-typescript-p01",
+   "kicker": "فجوة الضمان",
+   "kicker_en": "The gap",
+   "title": "يُصرَّف ولا يعني أنه يعمل",
+   "title_en": "Compiles is not works",
+   "items": [
+    "الأنواع تضمن الشكل لا السلوك",
+    "فمكوّن يقبل الخصائص وينهار عند النقر",
+    "والاختبار يملأ الفجوة"
+   ],
+   "narration": "TypeScript يمنحك ضمانات وقت التجميع، وبين «هذا يُصرَّف» و«هذا يعمل» فجوة: قد يقبل مكوّنك الخصائص الصحيحة ثم ينهار حين ينقر المستخدم، أو يستجيب لتفاعل على غير ما توحي به أنواعه. والاختبار يملأ هذه الفجوة وهو يعمل مع إعدادك لا ضدّه.",
+   "duration": 25.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-testing-react-typescript-p02",
+   "kicker": "ما لا يُلتقط",
+   "kicker_en": "What types miss",
+   "title": "سلوك وتوقيت وتجربة",
+   "title_en": "Behaviour, timing, use",
+   "items": [
+    "السلوك وقت التشغيل",
+    "والتوقيت اللاتزامني والحلقات",
+    "وتجربة الاستخدام نفسها"
+   ],
+   "narration": "ما لا يستطيع TypeScript التقاطه أربعة: السلوك وقت التشغيل، إذ يُصرَّف المكوّن ثم ينهار عند النقر؛ ومشاكل التكامل حيث الخصائص صحيحة ولا يستجيب المكوّن للتغيّر؛ والتوقيت اللاتزامني حيث الاعتماديات مكتوبة وتسبّب حلقة لا نهائية؛ وتجربة الاستخدام حيث يعمل المكوّن ولا يُستعمل.",
+   "duration": 25.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-testing-react-typescript-p03",
+   "kicker": "البيئة",
+   "kicker_en": "The environment",
+   "title": "أداة تشغيل وبيئة DOM",
+   "title_en": "A runner and a DOM",
+   "items": [
+    "أداة اختبار مع دعم الأنواع",
+    "وبيئة DOM للمكوّنات",
+    "ومكتبة استعلامات آمنة الأنواع"
+   ],
+   "narration": "تبدأ البيئة بأداة تشغيل تدعم TypeScript مباشرة، فتُشغّل الاختبارات بلا خطوة بناء منفصلة، وبيئة DOM تحاكي المتصفّح لتصيير المكوّنات، ومكتبة استعلامات تبحث عن العناصر كما يبحث المستخدم عنها بالدور أو النص لا بالصنف. وهذا يجعل الاختبار أقرب إلى الاستخدام وأبعد عن تفاصيل التنفيذ.",
+   "duration": 26.9,
+   "reveal_at": "auto",
+   "code": "render(<Button>حفظ</Button>)\nconst btn = screen.getByRole(\"button\", { name: \"حفظ\" })",
+   "code_caption": "استعلام بالدور والنص كما يبحث المستخدم"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-testing-react-typescript-p04",
+   "kicker": "الاختبار الجيد",
+   "kicker_en": "A good test",
+   "title": "اختبر ما يراه المستخدم",
+   "title_en": "Test what the user sees",
+   "items": [
+    "استعلام بالدور والنص",
+    "ومحاكاة تفاعل حقيقي",
+    "وانتظار النتيجة اللاتزامنية"
+   ],
+   "narration": "الاختبار الجيد يستعلم بالدور والنص كما يفعل قارئ الشاشة، ويحاكي تفاعلًا حقيقيًّا بالنقر والكتابة لا باستدعاء الدوال مباشرة، وينتظر النتيجة اللاتزامنية بدل الاعتماد على تأخير ثابت. وبهذا يمسك ما لا تمسكه الأنواع، ويبقى محفوظًا من التغيّرات الداخلية للمكوّن.",
+   "duration": 23.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript-testing-react-typescript-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "اختبار React مع TypeScript",
+   "title_en": "TypeScript React Testing",
+   "title_px": 88,
+   "byline": "القسم التالي · اختبار React مع TypeScript",
+   "url": "/book/kinney/react-typescript/typescript-react-testing/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى الاختبار مع TypeScript من جهة الأدوات.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

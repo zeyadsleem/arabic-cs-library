@@ -1,0 +1,108 @@
+{
+ "id": "kinney/react-typescript--accessibility-and-aria-typing",
+ "book": "kinney",
+ "title": "Accessibility and ARIA Typing (الوصولية وتحديد أنواع ARIA)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Lecture 10 of 16 (المحاضرة 10 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--accessibility-and-aria-typing.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-accessibility-and-aria-typing-p01",
+   "kicker": "لماذا في الأنواع",
+   "kicker_en": "Why in the types",
+   "title": "خطأ تصريف لا خطأ استخدام",
+   "title_en": "Caught before it runs",
+   "items": [
+    "الوصولية تُفحص عادةً وقت التشغيل",
+    "وقد لا تُفحص أصلًا",
+    "فنكتب قيودها في الأنواع"
+   ],
+   "narration": "TypeScript يتألّق في التقاط الأخطاء وقت التصريف، والوصولية تُفحص عادةً وقت التشغيل إن فُحصت. والسؤال: ماذا لو جعلنا حالات المكوّن غير القابلة للوصول مستحيلة التصريف؟ بترميز قيود ARIA في الأنواع نضمن أن تعمل قارئات الشاشة والتنقّل بلوحة المفاتيح قبل أن تُنفَّذ الشيفرة.",
+   "duration": 26.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-accessibility-and-aria-typing-p02",
+   "kicker": "المخالفة الشائعة",
+   "kicker_en": "The common violation",
+   "title": "زرّ معطَّل وحالة ضغط",
+   "title_en": "A disabled button with pressed",
+   "items": [
+    "عنصر معطَّل لا يملك حالة ضغط",
+    "والجمع بينهما يربك قارئ الشاشة",
+    "ونوع صحيح يحوّله إلى خطأ تصريف"
+   ],
+   "narration": "خذ المخالفة الشائعة: زرّ معطَّل وعليه خاصية حالة الضغط. العناصر المعطَّلة لا ينبغي أن تملك حالة ضغط، والجمع بينهما يربك قارئ الشاشة. ومع أنواع مكتوبة يتحوّل هذا التركيب إلى خطأ تصريف، فلا يصل إلى المستخدم أصلًا.",
+   "duration": 22.5,
+   "reveal_at": "auto",
+   "code": "type ButtonProps =\n  | { disabled: true; 'aria-pressed'?: never }\n  | { disabled?: false; 'aria-pressed'?: boolean }",
+   "code_caption": "نوع يمنع حالة الضغط على زرّ معطَّل"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-accessibility-and-aria-typing-p03",
+   "kicker": "المزايا",
+   "kicker_en": "What you gain",
+   "title": "أربع مزايا",
+   "title_en": "Four gains",
+   "items": [
+    "أمان وقت التصريف",
+    "وإكمال يرشد إلى الاستخدام الصحيح",
+    "وتوثيق حيّ وأمان عند إعادة الهيكلة"
+   ],
+   "narration": "للقيود في الأنواع أربع مزايا: أمان وقت التصريف فتصير التركيبات غير الصالحة أخطاءً، وتجربة مطوّر يرشده الإكمال التلقائي إلى الاستخدام الصحيح، وتوثيق حيّ لمتطلبات الوصولية، وأمان عند إعادة الهيكلة لأن كسر العقد يظهر فورًا لا في الاختبار.",
+   "duration": 23.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-accessibility-and-aria-typing-p04",
+   "kicker": "الحدود",
+   "kicker_en": "The limits",
+   "title": "ما لا تكفيه الأنواع",
+   "title_en": "What types cannot say",
+   "items": [
+    "الأنواع تفرض الشكل لا المعنى",
+    "والفحص الآلي يكملها",
+    "والاختبار اليدوي يبقى لازمًا"
+   ],
+   "narration": "حدود هذا النهج أنه يفرض الشكل لا المعنى: يستطيع النوع أن يمنع جمع حالتين متناقضتين، لكنه لا يعرف هل التسمية مفهومة وهل ترتيب التركيز منطقي. فتبقى أدوات الفحص الآلي والاختبار بقارئ شاشة مكمّلة له لا بديلًا عنه، والنوع يوفّر الطبقة الأولى الرخيصة.",
+   "duration": 26.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript-accessibility-and-aria-typing-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "اختبار React مع TypeScript",
+   "title_en": "Testing React TypeScript",
+   "title_px": 88,
+   "byline": "القسم التالي · اختبار React مع TypeScript",
+   "url": "/book/kinney/react-typescript/testing-react-typescript/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى اختبار React مع TypeScript.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

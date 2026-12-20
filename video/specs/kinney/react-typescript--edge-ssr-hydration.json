@@ -1,0 +1,108 @@
+{
+ "id": "kinney/react-typescript--edge-ssr-hydration",
+ "book": "kinney",
+ "title": "Edge, SSR, and Hydration Payload Types (الحوافّ، وSSR، وأنواع حمولات الترطيب)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Lecture 10 of 16 (المحاضرة 10 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--edge-ssr-hydration.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-edge-ssr-hydration-p01",
+   "kicker": "رحلة البيانات",
+   "kicker_en": "The journey",
+   "title": "من الخادم إلى المتصفّح",
+   "title_en": "Server to browser",
+   "items": [
+    "التصيير على الخادم ثم الترطيب في العميل",
+    "وبينهما تسلسل إلى JSON",
+    "وبيئات تنفيذ متعدّدة"
+   ],
+   "narration": "التصيير من جانب الخادم والبثّ في React 19 قويّان، لكن مع تعقيد خفي: على بياناتك أن تنجو من رحلة من الخادم إلى العميل، مرورًا ببيئات تنفيذ متعدّدة وحدود تسلسل ومراحل ترطيب. والترطيب هو ما يحيي HTML المصيَّر على الخادم بربطه بمعالجات الأحداث حتى يصير تفاعليًّا.",
+   "duration": 28.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-edge-ssr-hydration-p02",
+   "kicker": "ما ينكسر",
+   "kicker_en": "What breaks",
+   "title": "تاريخ يصير نصًّا",
+   "title_en": "A date becomes a string",
+   "items": [
+    "كائن التاريخ يُسلسَل نصًّا",
+    "والغائب يختفي من JSON",
+    "والمصرِّف لا يرى التسلسل"
+   ],
+   "narration": "في هذه الرحلة تنهار تطبيقات كانت آمنة الأنواع: مكوّن العميل يتوقّع كائن تاريخ ويستقبل سلسلة نصية، وخاصية اختيارية قيمتها غائبة تختفي كليًّا من JSON. وTypeScript لا يمسك هذا لأن التسلسل يقع وقت التشغيل، فيظهر عدم تطابق الترطيب في المتصفّح لا في المصرِّف.",
+   "duration": 26.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-edge-ssr-hydration-p03",
+   "kicker": "الحلّ",
+   "kicker_en": "The fix",
+   "title": "صمّم الحمولة آمنة",
+   "title_en": "Design a safe payload",
+   "items": [
+    "نوع حمولة قابل للتسلسل بطبيعته",
+    "والتواريخ نصوص معيارية",
+    "والاختياري إمّا قيمة أو null صريح"
+   ],
+   "narration": "الحلّ أن تُصمَّم أنواع الحمولة آمنة التسلسل من الأصل بدل الأمل في أن تنجو أنواع غنية. فالتواريخ تصير نصوصًا معيارية، والخصائص الاختيارية تصير قيمة أو غيابًا صريحًا، لأن التسلسل يُسقط الغائب. ثم يُتحقَّق من البنية وقت التشغيل قبل أن تصل إلى المكوّن، فتقع المشكلة في مكان واحد معروف.",
+   "duration": 30.0,
+   "reveal_at": "auto",
+   "code": "type UserPayload = {\n  createdAt: string\n  name: string | null\n}",
+   "code_caption": "تاريخ كنص واختياري كقيمة أو null"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-edge-ssr-hydration-p04",
+   "kicker": "العقد",
+   "kicker_en": "The contract",
+   "title": "عقد ترطيب صريح",
+   "title_en": "An explicit hydration contract",
+   "items": [
+    "نوع للخادم ونوع للعميل",
+    "ودالّة تحوّل بينهما",
+    "فيعرف كل طرف ما يستقبل"
+   ],
+   "narration": "أفضل صياغة أن يُكتب عقد صريح: نوع لما يُرسله الخادم ونوع لما يستقبله العميل، ودالّة تحوّل الأولى إلى الثانية وترفض ما لا يطابق. وبهذا يصير الفرق بين الشكلين مكتوبًا في مكان واحد، ويستحيل أن يمرّ تاريخ كنص إلى مكوّن يتوقّع تاريخًا.",
+   "duration": 25.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript-edge-ssr-hydration-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الوصولية وتحديد أنواع ARIA",
+   "title_en": "Accessibility and ARIA Typing",
+   "title_px": 88,
+   "byline": "القسم التالي · الوصولية وتحديد أنواع ARIA",
+   "url": "/book/kinney/react-typescript/accessibility-and-aria-typing/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى الوصولية وتحديد أنواع ARIA.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}
