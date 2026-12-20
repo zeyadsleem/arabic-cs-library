@@ -1,0 +1,106 @@
+{
+ "id": "aosabook/v1-cmake",
+ "book": "aosabook",
+ "title": "CMake",
+ "head_left": "The Architecture of Open Source Applications (معمارية تطبيقات المصادر المفتوحة)",
+ "head_right": "Volume one · chapter by chapter (المجلد الأول · فصلًا فصلًا)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/aosabook/v1-cmake--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "aosabook-v1-cmake-p01",
+   "kicker": "النشأة",
+   "kicker_en": "Origins",
+   "title": "تكليف من مكتبة طبية",
+   "title_en": "Commission",
+   "items": [
+    "المكتبة الوطنية للطب",
+    "وشركة صغيرة اسمها كِت وير",
+    "لبناء برمجيات معقّدة عبر منصّات"
+   ],
+   "narration": "في عام ألف وتسعمئة وتسعة وتسعين كلّفت المكتبة الوطنية للطب شركة صغيرة اسمها كِت وير بتطوير طريقة أفضل لضبط البرمجيات المعقّدة وبنائها ونشرها عبر منصّات مختلفة كثيرة. وكان العمل جزءًا من حزمة أدوات طبية كبيرة. فالمشكلة التي وُلدت منها الأداة كانت تنوّع المنصّات لا نقصًا في الأدوات القائمة.",
+   "duration": 30.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v1-cmake-p02",
+   "kicker": "الشرط",
+   "kicker_en": "Requirement",
+   "title": "ما طُلب من النظام",
+   "title_en": "Constraint",
+   "items": [
+    "سهل الاستخدام",
+    "ويحفظ وقت الباحث",
+    "ويخدم مشروعًا كبيرًا"
+   ],
+   "narration": "كان على النظام أن يكون سهل الاستخدام، وأن يتيح أكثر استثمار إنتاجي في وقت برمجة الباحثين، وهم الذين كتبوه لا الذين يبنون الأدوات. فمن هذا التوجيه انبثقت الأداة بديلًا لمنهج قديم شاخ في بناء البرمجيات، وصُمّمت لمعالجة نقاط ضعف الأدوات القائمة مع الحفاظ على نقاط قوّتها. فالشرط البشري هو ما شكّل التصميم.",
+   "duration": 32.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v1-cmake-p03",
+   "kicker": "العائلة",
+   "kicker_en": "Family",
+   "title": "عائلة لا أداة",
+   "title_en": "Toolchain",
+   "items": [
+    "أداة بناء",
+    "وأداة تشغيل اختبارات",
+    "وأداة تعبئة ولوحة نتائج"
+   ],
+   "narration": "إلى جانب نظام البناء تحوّلت الأداة على مدى السنين إلى عائلة: أداة البناء نفسها، وأداة تشغيل اختبارات الانحدار، وأداة تعبئة تُنشئ مثبّتات خاصة بكل منصّة، ولوحة تجمع النتائج. فالاسم صار يغطي سلسلة كاملة. ومن ظنّ أنه يتعامل مع أداة واحدة فاته أنه يتعامل مع خطّ إنتاج.",
+   "duration": 28.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v1-cmake-p04",
+   "kicker": "الدرس",
+   "kicker_en": "Lesson",
+   "title": "البديل يحفظ ما قبله",
+   "title_en": "Continuity",
+   "items": [
+    "لم تُلغِ الأدوات القديمة",
+    "بل عالجت نقاط ضعفها",
+    "وحفظت نقاط قوّتها"
+   ],
+   "narration": "الدرس أن البديل الناجح لا يلغي ما قبله بل يعالج نقاط ضعفه ويحفظ نقاط قوّته. فالأداة لم تُكتب من فراغ بل من قراءة ما شاخ في المنهج القديم. وهذا ما يجعلها تُتبنّى سريعًا في مشروع قائم. فمن أراد أن يستبدل أداة فعليه أن يعرف أولًا ما ينجح فيه القديم.",
+   "duration": 30.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "aosabook-v1-cmake-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "Eclipse",
+   "title_en": "Eclipse",
+   "byline": "الفصل التالي · Eclipse",
+   "url": "/book/aosabook/v1-eclipse/index/",
+   "note": "معمارية تطبيقات المصادر المفتوحة — Amy Brown and Greg Wilson (CC BY 3.0) · الترجمة العربية · creativecommons.org/licenses/by/3.0",
+   "narration": "في الفصل التالي ننتقل إلى Eclipse.",
+   "reveal_at": "auto",
+   "duration": 14,
+   "title_px": 80
+  }
+ ]
+}

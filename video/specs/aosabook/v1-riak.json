@@ -1,0 +1,106 @@
+{
+ "id": "aosabook/v1-riak",
+ "book": "aosabook",
+ "title": "Riak and Erlang/OTP",
+ "head_left": "The Architecture of Open Source Applications (معمارية تطبيقات المصادر المفتوحة)",
+ "head_right": "Volume one · chapter by chapter (المجلد الأول · فصلًا فصلًا)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/aosabook/v1-riak--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "aosabook-v1-riak-p01",
+   "kicker": "في لمحة",
+   "kicker_en": "In a nutshell",
+   "title": "توافر وتوسّع",
+   "title_en": "Availability",
+   "items": [
+    "قابلية توسّع خطية",
+    "في السعة والإنتاجية",
+    "وتوافر عالٍ"
+   ],
+   "narration": "تقدّم Riak ميزات نادرة في قواعد البيانات: التوافرية العالية وقابلية التوسّع الخطية في السعة وفي الإنتاجية على السواء. فالميزتان ليستا تجميلًا بل شرط للأنظمة التي لا تحتمل توقّفًا. وهذا ما جعل اختيار المنصّة التي بُنيت عليها قرارًا معماريًّا لا تفصيلًا.",
+   "duration": 25.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v1-riak-p02",
+   "kicker": "المنصّة",
+   "kicker_en": "Platform",
+   "title": "لماذا Erlang",
+   "title_en": "Erlang",
+   "items": [
+    "اتصال بين العقد",
+    "وطوابير رسائل",
+    "وكواشف أعطال جاهزة"
+   ],
+   "narration": "توفّر Erlang/OTP منصّة مثالية لتطوير أنظمة مثل Riak، لأنها توفّر الاتصال بين العقد، وطوابير الرسائل، وكواشف الأعطال، وتجريدات العميل-الخادم جاهزةً للاستخدام. فما كان سيُكتب من الصفر صار مكوّنًا في المنصّة. وهذا يفسّر سرعة بناء أنظمة موزّعة عليها.",
+   "duration": 24.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v1-riak-p03",
+   "kicker": "السلوكيات",
+   "kicker_en": "Behaviors",
+   "title": "سلوكيات OTP",
+   "title_en": "Behaviors",
+   "items": [
+    "أنماط جاهزة للتزامن",
+    "ومعالجة أخطاء موحَّدة",
+    "تحمي من المزالق الشائعة"
+   ],
+   "narration": "أكثر أنماط Erlang استخدامًا نُفِّذت في وحدات مكتبية تُعرف بسلوكيات OTP، وهي تحوي إطار الشيفرة العام للتزامن ومعالجة الأخطاء، فتبسّط البرمجة المتزامنة وتحمي المطوّر من كثير من المزالق الشائعة. فالقيمة أن الخطأ الشائع صار مستبعدًا بالبنية لا بالانتباه. وهذا فرق كبير في الأنظمة الكبيرة.",
+   "duration": 27.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v1-riak-p04",
+   "kicker": "الإشراف",
+   "kicker_en": "Supervision",
+   "title": "أشجار الإشراف",
+   "title_en": "Supervision",
+   "items": [
+    "سلوكيات تُراقَب بمشرفين",
+    "والمشرفون سلوك بحدّ ذاته",
+    "فتُبنى أشجار إشراف"
+   ],
+   "narration": "تُراقَب السلوكيات بواسطة مشرفين، وهم بدورهم سلوك بحدّ ذاته، وتُجمَّع معًا في أشجار إشراف. وتُحزَّم شجرة الإشراف داخل تطبيق، ما ينشئ لبنة بناء لبرنامج Erlang. فنظام كامل مثل Riak هو مجموعة تطبيقات مترابطة ربطًا ضعيفًا. وهذا هو شكل النظام الموزّع القابل للإصلاح.",
+   "duration": 26.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "aosabook-v1-riak-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "Selenium WebDriver",
+   "title_en": "Selenium WebDriver",
+   "byline": "الفصل التالي · Selenium WebDriver",
+   "url": "/book/aosabook/v1-selenium/index/",
+   "note": "معمارية تطبيقات المصادر المفتوحة — Amy Brown and Greg Wilson (CC BY 3.0) · الترجمة العربية · creativecommons.org/licenses/by/3.0",
+   "narration": "في الفصل التالي ننتقل إلى Selenium WebDriver.",
+   "reveal_at": "auto",
+   "duration": 14,
+   "title_px": 80
+  }
+ ]
+}

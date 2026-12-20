@@ -1,0 +1,106 @@
+{
+ "id": "aosabook/v1-hdfs",
+ "book": "aosabook",
+ "title": "The Hadoop Distributed File System (نظام الملفات الموزّع Hadoop)",
+ "head_left": "The Architecture of Open Source Applications (معمارية تطبيقات المصادر المفتوحة)",
+ "head_right": "Volume one · chapter by chapter (المجلد الأول · فصلًا فصلًا)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/aosabook/v1-hdfs--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "aosabook-v1-hdfs-p01",
+   "kicker": "الغرض",
+   "kicker_en": "Purpose",
+   "title": "تخزين ضخم موثوق",
+   "title_en": "Storage",
+   "items": [
+    "مجموعات بيانات ضخمة",
+    "تُبثّ بعرض نطاق عالٍ",
+    "إلى تطبيقات المستخدم"
+   ],
+   "narration": "صُمِّم هذا النظام ليخزّن مجموعات بيانات ضخمة موثوقيةً، وأن يبثّ تلك المجموعات بعرض نطاق عالٍ إلى تطبيقات المستخدم. فليس غرضه أن يكون نظام ملفات عامًّا بل أن يخدم نمط قراءة معيّنًا. ومن استعمله في غير هذا النمط وجد أداءً مخالفًا للتوقّع، وهذا ثمن التخصّص.",
+   "duration": 27.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v1-hdfs-p02",
+   "kicker": "العناقيد",
+   "kicker_en": "Clusters",
+   "title": "آلاف الخوادم",
+   "title_en": "Clusters",
+   "items": [
+    "تخزين موصول مباشرة",
+    "وحساب على الخادم نفسه",
+    "فينمو المورد مع الطلب"
+   ],
+   "narration": "في العناقيد الكبيرة تستضيف آلاف الخوادم تخزينًا موصولًا مباشرةً، وتنفّذ في الوقت نفسه مهامّ تطبيقات المستخدم. وبتوزيع التخزين والحساب على خوادم عديدة يمكن أن ينمو المورد مع الطلب مع بقائه اقتصاديًّا على كل حجم. فالفكرة أن تذهب الحساب إلى البيانات لا العكس.",
+   "duration": 26.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v1-hdfs-p03",
+   "kicker": "المقايضة",
+   "kicker_en": "Trade-off",
+   "title": "معايير مقابل أداء",
+   "title_en": "Compromise",
+   "items": [
+    "واجهة مستوحاة من يونكس",
+    "لكن الالتزام بالمعايير ضُحّي به",
+    "لصالح أداء التطبيقات المعنية"
+   ],
+   "narration": "الواجهة مستوحاة من نظام ملفات يونكس، لكن الالتزام بالمعايير قد أُضحّي به لصالح أداء أفضل للتطبيقات المعنية. فالمقايضة معلنة لا مخفية: تحصل على واجهة مألوفة مع سلوك لا يطابق المعيار في كل تفصيل. ومن افترض المطابقة الكاملة أخطأ في التقدير.",
+   "duration": 25.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v1-hdfs-p04",
+   "kicker": "الخبرة",
+   "kicker_en": "Experience",
+   "title": "أربعون بيتابايت",
+   "title_en": "Scale",
+   "items": [
+    "إدارة بيانات مؤسسة كاملة",
+    "في عنقود واحد",
+    "وتجربة تُروى لا تُدّعى"
+   ],
+   "narration": "يصف الفصل معمارية النظام ويبلّغ عن تجربة استخدامه لإدارة أربعين بيتابايت من بيانات المؤسسات. فالأرقام هنا خبرة تشغيل لا استعراض. وهذا ما يميّز فصلًا عن مقال نظري: كل قرار معماري فيه دُفع ثمنه في بيئة حقيقية. فاقرأه كسجلّ تجربة.",
+   "duration": 24.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "aosabook-v1-hdfs-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التكامل المستمرّ",
+   "title_en": "Continuous Integration",
+   "byline": "الفصل التالي · التكامل المستمرّ",
+   "url": "/book/aosabook/v1-integration/index/",
+   "note": "معمارية تطبيقات المصادر المفتوحة — Amy Brown and Greg Wilson (CC BY 3.0) · الترجمة العربية · creativecommons.org/licenses/by/3.0",
+   "narration": "في الفصل التالي ننتقل إلى التكامل المستمرّ.",
+   "reveal_at": "auto",
+   "duration": 14,
+   "title_px": 80
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "id": "aosabook/v1-telepathy",
+ "book": "aosabook",
+ "title": "Telepathy",
+ "head_left": "The Architecture of Open Source Applications (معمارية تطبيقات المصادر المفتوحة)",
+ "head_right": "Volume one · chapter by chapter (المجلد الأول · فصلًا فصلًا)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/aosabook/v1-telepathy--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "aosabook-v1-telepathy-p01",
+   "kicker": "الفكرة",
+   "kicker_en": "Idea",
+   "title": "الاتصالات كخدمة",
+   "title_en": "Service",
+   "items": [
+    "كما أن الطباعة خدمة",
+    "فالاتصالات خدمة كذلك",
+    "لعدة تطبيقات معًا"
+   ],
+   "narration": "فكرة Telepathy أن تُقدَّم الاتصالات كخدمة، تمامًا كما أن الطباعة خدمة متاحة للعديد من التطبيقات في الوقت نفسه. ولتحقيق ذلك يستخدم ناقل رسائل D-Bus وتصميمًا معياريًّا. فالقرار الأساسي أن يُنزع جزء الاتصالات من داخل التطبيق المفرد ويُوضع في خدمة مشتركة.",
+   "duration": 25.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v1-telepathy-p02",
+   "kicker": "المكسب",
+   "kicker_en": "Gain",
+   "title": "ما يتيحه النزع",
+   "title_en": "Uses",
+   "items": [
+    "حضور جهة اتصال في تطبيق البريد",
+    "وبدء التواصل منه",
+    "ونقل ملفات من مدير الملفات"
+   ],
+   "narration": "الاتصالات كخدمة مفيدة لأنها تتيح نزع الاتصالات من داخل تطبيق مفرد، وهذا يتيح حالات استخدام كثيرة: رؤية حضور جهة اتصال في تطبيق البريد ثم بدء التواصل معها، أو إطلاق نقل ملف إلى جهة اتصال من متصفّح الملفات. فالمكسب أن كل تطبيق يستفيد بلا أن يعيد بناء عميل اتصال.",
+   "duration": 30.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v1-telepathy-p03",
+   "kicker": "الناقل",
+   "kicker_en": "Bus",
+   "title": "ناقل الرسائل",
+   "title_en": "Bus",
+   "items": [
+    "ناقل غير متزامن بين العمليات",
+    "عمود فقري لأنظمة سطح المكتب",
+    "وبنية مشتركة"
+   ],
+   "narration": "D-Bus ناقل رسائل غير متزامن للتواصل بين العمليات، ويشكّل العمود الفقري لمعظم أنظمة جنو/لينكس، بما فيها بيئتا سطح المكتب GNOME وKDE. فهو بنية ناقل مشتركة تعتمد عليها الخدمات. وفهمه شرط لفهم كيف تتصل الخدمة بالتطبيقات التي تستعملها.",
+   "duration": 24.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v1-telepathy-p04",
+   "kicker": "الأنابيب",
+   "kicker_en": "Tubes",
+   "title": "الأنابيب",
+   "title_en": "Tubes",
+   "items": [
+    "تعاون بين جهات الاتصال",
+    "داخل التطبيقات",
+    "باسم الأنابيب"
+   ],
+   "narration": "من حالات الاستخدام التي يسمّيها المشروع الأنابيب: توفّر التعاون بين جهات الاتصال داخل التطبيقات، فيصير بإمكان تطبيقين أن يتبادلا بيانات مباشرة عبر قناة اتصال قائمة. فالناقل لم يعد للرسائل فقط بل لقنوات كاملة. وهذا ما يجعل الخدمة أساسًا لبناء تعاون لا مجرّد مراسلة.",
+   "duration": 26.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "aosabook-v1-telepathy-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "Thousand Parsec",
+   "title_en": "Thousand Parsec",
+   "byline": "الفصل التالي · Thousand Parsec",
+   "url": "/book/aosabook/v1-thousandparsec/index/",
+   "note": "معمارية تطبيقات المصادر المفتوحة — Amy Brown and Greg Wilson (CC BY 3.0) · الترجمة العربية · creativecommons.org/licenses/by/3.0",
+   "narration": "في الفصل التالي ننتقل إلى Thousand Parsec.",
+   "reveal_at": "auto",
+   "duration": 14,
+   "title_px": 80
+  }
+ ]
+}

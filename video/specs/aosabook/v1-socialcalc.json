@@ -1,0 +1,106 @@
+{
+ "id": "aosabook/v1-socialcalc",
+ "book": "aosabook",
+ "title": "SocialCalc",
+ "head_left": "The Architecture of Open Source Applications (معمارية تطبيقات المصادر المفتوحة)",
+ "head_right": "Volume one · chapter by chapter (المجلد الأول · فصلًا فصلًا)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/aosabook/v1-socialcalc--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "aosabook-v1-socialcalc-p01",
+   "kicker": "الاستعارة",
+   "kicker_en": "Metaphor",
+   "title": "ورقة حساب",
+   "title_en": "Spreadsheet",
+   "items": [
+    "صفوف وأعمدة",
+    "وخلايا فيها نصوص وأرقام وصيغ",
+    "والصيغ تستخدم خلايا أخرى"
+   ],
+   "narration": "الشبكة في ورقة الحساب لا نهائية من الصفوف والأعمدة، وخلاياها مملوءة بنصوص وأرقام وصيغ. وتُؤلَّف الصيغ من معاملات حسابية عادية ودوال مدمجة متنوّعة، ويمكن لكل صيغة أن تستخدم المحتوى الحالي لخلايا أخرى بوصفه قيمًا. فالاستعارة بسيطة لكنها تحمل تطبيقات لا تُحدّ.",
+   "duration": 25.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v1-socialcalc-p02",
+   "kicker": "الأثر",
+   "kicker_en": "Impact",
+   "title": "تطبيق قاتل",
+   "title_en": "Killer",
+   "items": [
+    "محاسبة وجرد مخزون",
+    "وإدارة قوائم",
+    "فصارت الورقة أول تطبيق قاتل"
+   ],
+   "narration": "للورقة تطبيقات عديدة: المحاسبة، وجرد المخزون، وإدارة القوائم. وكانت الإمكانات عمليًّا بلا حدود، وقد جعلت جميع هذه الاستخدامات منها أول تطبيق قاتل في عصر الحاسوب الشخصي. فالقيمة لم تكن في الحساب بل في أن غير المبرمجين صاروا يبرمجون بلا أن يسمّوا ذلك برمجة.",
+   "duration": 26.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v1-socialcalc-p03",
+   "kicker": "المشكلة",
+   "kicker_en": "Problem",
+   "title": "التعاون صعب",
+   "title_en": "Collaboration",
+   "items": [
+    "الملفات على القرص",
+    "وتُحمَّل للتحرير",
+    "فالتعاون شبه مستحيل"
+   ],
+   "narration": "كانت معظم جداول البيانات تُخزَّن كملفات على القرص وتُحمَّل في الذاكرة عند فتحها للتحرير، وكان التعاون صعبًا على وجه الخصوص في هذا النموذج: كل مستخدم يحتاج نسخة من المحرّر، ويتبادل البريد الإلكتروني والمجلدات نسخًا من الملف. فالمشكلة التي يعالجها الفصل هي التعاون لا الحساب.",
+   "duration": 27.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v1-socialcalc-p04",
+   "kicker": "التحوّل",
+   "kicker_en": "Shift",
+   "title": "من ملف إلى خدمة",
+   "title_en": "Service",
+   "items": [
+    "الورقة على الشبكة",
+    "وعدة مستخدمين معًا",
+    "فيتغيّر التصميم كله"
+   ],
+   "narration": "إذا صارت الورقة خدمة على الشبكة، وتعاون عليها عدة مستخدمين في الوقت نفسه، تغيّر التصميم كله: صار عليك أن تحلّ التزامن وحفظ الحالة على الخادم. فما كان ملفًّا صار خدمة، وما كان عملية حسابية صار عملية تنسيق. وهذا هو موضوع الفصل: كيف تُنقل ورقة حساب إلى الويب بلا أن تفقد بساطتها.",
+   "duration": 31.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "aosabook-v1-socialcalc-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "Telepathy",
+   "title_en": "Telepathy",
+   "byline": "الفصل التالي · Telepathy",
+   "url": "/book/aosabook/v1-telepathy/index/",
+   "note": "معمارية تطبيقات المصادر المفتوحة — Amy Brown and Greg Wilson (CC BY 3.0) · الترجمة العربية · creativecommons.org/licenses/by/3.0",
+   "narration": "في الفصل التالي ننتقل إلى Telepathy.",
+   "reveal_at": "auto",
+   "duration": 14,
+   "title_px": 80
+  }
+ ]
+}

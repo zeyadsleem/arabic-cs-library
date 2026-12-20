@@ -1,0 +1,106 @@
+{
+ "id": "aosabook/v1-packaging",
+ "book": "aosabook",
+ "title": "Python Packaging (تحزيم حزم بايثون)",
+ "head_left": "The Architecture of Open Source Applications (معمارية تطبيقات المصادر المفتوحة)",
+ "head_right": "Volume one · chapter by chapter (المجلد الأول · فصلًا فصلًا)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/aosabook/v1-packaging--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "aosabook-v1-packaging-p01",
+   "kicker": "المذهبان",
+   "kicker_en": "Two schools",
+   "title": "مدرستان",
+   "title_en": "Schools",
+   "items": [
+    "كل تطبيق جهاز مستقل",
+    "أو وحدات صغيرة مكتفية بذاتها",
+    "وهما فلسفتان لا أداتان"
+   ],
+   "narration": "ثمّة مذهبان في توزيع البرمجيات. الأول يتعامل مع التطبيق كجهاز مستقل قائم بذاته، فلا يعتمد تثبيته على أي شيء آخر، وإن احتاج مكتبة غير شائعة ضُمِّنت في توزيعه. والثاني يتعامل مع البرمجيات بوصفها وحدات صغيرة مكتفية بذاتها تُسمّى حزمًا. والفلسفتان تفسّران كل خلاف لاحق.",
+   "duration": 27.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v1-packaging-p02",
+   "kicker": "الحزم",
+   "kicker_en": "Packages",
+   "title": "الحزم والتبعيات",
+   "title_en": "Dependencies",
+   "items": [
+    "المكتبات داخل حزم",
+    "وحزمة قد تعتمد على أخرى",
+    "فيلزم تتبّع التبعيات"
+   ],
+   "narration": "في المذهب الثاني تُحزَّم المكتبات داخل الحزم، وقد تعتمد حزمة مكتبة ما على حزم أخرى، وقد يقتضي تثبيت تطبيق واحد العثور على إصدارات بعينها من عشرات المكتبات وتثبيتها. وتُجلب هذه التبعيات عادةً من مستودع مركزي فيه آلاف الحزم. فالتعقيد هنا نتيجة مباشرة للفلسفة لا سوء تنفيذ.",
+   "duration": 28.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v1-packaging-p03",
+   "kicker": "الثمن",
+   "kicker_en": "Cost",
+   "title": "لماذا تحتاج أدوات",
+   "title_en": "Tools",
+   "items": [
+    "منع تثبيت إصدارات متعارضة",
+    "وتتبّع التبعيات",
+    "وهذا سبب وجود الأدوات"
+   ],
+   "narration": "هذه الفلسفة هي سبب استخدام توزيعات لينكس لأنظمة إدارة حزم معقّدة لتتبّع التبعيات ومنع تثبيت تطبيقين يستخدمان إصدارات غير متوافقة من المكتبة نفسها. فأدوات التحزيم ليست بيروقراطية بل حلّ لمشكلة خلقها النموذج نفسه. ومن لم يفهم المشكلة رأى الأداة عبئًا.",
+   "duration": 25.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v1-packaging-p04",
+   "kicker": "المقارنة",
+   "kicker_en": "Comparison",
+   "title": "لكل نهج مزاياه",
+   "title_en": "Balance",
+   "items": [
+    "الأول أبسط في التوزيع",
+    "والثاني أوفر في المشاركة",
+    "والاختيار بحسب السياق"
+   ],
+   "narration": "لكل نهج مزاياه وعيوبه. فالأول أبسط في التوزيع وأقلّ عرضة للتعارض، والثاني أوفر في المشاركة وأخفّ في الحجم. والاختيار يعتمد على من يثبّت وعلى أي منصّة. فالمقال لا يرجّح مذهبًا بل يعرض الثمن، وهذا هو ما يجعله مفيدًا لمن يقرّر.",
+   "duration": 25.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "aosabook-v1-packaging-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "Riak and Erlang/OTP",
+   "title_en": "Riak and Erlang/OTP",
+   "byline": "الفصل التالي · Riak and Erlang/OTP",
+   "url": "/book/aosabook/v1-riak/index/",
+   "note": "معمارية تطبيقات المصادر المفتوحة — Amy Brown and Greg Wilson (CC BY 3.0) · الترجمة العربية · creativecommons.org/licenses/by/3.0",
+   "narration": "في الفصل التالي ننتقل إلى Riak and Erlang/OTP.",
+   "reveal_at": "auto",
+   "duration": 14,
+   "title_px": 80
+  }
+ ]
+}

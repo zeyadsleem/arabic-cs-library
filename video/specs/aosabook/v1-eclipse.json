@@ -1,0 +1,106 @@
+{
+ "id": "aosabook/v1-eclipse",
+ "book": "aosabook",
+ "title": "Eclipse",
+ "head_left": "The Architecture of Open Source Applications (معمارية تطبيقات المصادر المفتوحة)",
+ "head_right": "Volume one · chapter by chapter (المجلد الأول · فصلًا فصلًا)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/aosabook/v1-eclipse--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "aosabook-v1-eclipse-p01",
+   "kicker": "المشكلة",
+   "kicker_en": "Problem",
+   "title": "النمطية والتوافق",
+   "title_en": "Modularity",
+   "items": [
+    "تنفيذ النمطية صعب",
+    "والتوافق مع شيفرة ضخمة أصعب",
+    "وقد نجح الاثنان هنا"
+   ],
+   "narration": "يُعدّ تنفيذ النمطية مهمة صعبة على نحو شهير، كما أن التوافق البيني مع قاعدة شيفرة ضخمة كتبها مجتمع متنوّع أمر صعب في حدّ ذاته. وفي هذا المشروع تمكّنوا من النجاح في كلا البعدين. فالفصل يشرح كيف، لأن النجاح في الاثنين معًا هو الاستثناء لا القاعدة.",
+   "duration": 28.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v1-eclipse-p02",
+   "kicker": "الحجم",
+   "kicker_en": "Scale",
+   "title": "ما يبنيه مجتمع",
+   "title_en": "Community",
+   "items": [
+    "أكثر من 39 مشروعًا",
+    "و490 مُودِعًا",
+    "من أكثر من 40 شركة"
+   ],
+   "narration": "في يونيو ألفين وعشرة أتاحت المؤسسة إصدارها المنسّق مع أكثر من تسعة وثلاثين مشروعًا وأربعمئة وتسعين مُودِعًا من أكثر من أربعين شركة يعملون معًا لبناء فوق وظائف المنصّة الأساسية. فالسؤال المعماري هنا ليس أكاديميًّا: هذا العدد من الأيدي هو ما يجب أن تحتمله البنية. فالتصميم قرار اجتماعي بقدر ما هو تقني.",
+   "duration": 31.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v1-eclipse-p03",
+   "kicker": "الرؤية",
+   "kicker_en": "Vision",
+   "title": "إطار عمل لا أدوات",
+   "title_en": "Framework",
+   "items": [
+    "وُصف بأنه بيئة تطوير لكل شيء",
+    "ولا شيء بعينه",
+    "لأنه إطار معياري قابل للتوسّع"
+   ],
+   "narration": "في نوفمبر ألفين وواحد صدر المشروع باسم الإصدار الأول، ووُصف بأنه بيئة تطوير متكاملة لكل شيء ولا شيء بعينه. وكان الوصف عامًّا عن قصد، لأن الرؤية لم تكن مجموعة أدوات أخرى بل إطار عمل معياري قابل للتوسّع. فالعموم هنا ليس غموضًا بل قرار: الإطار يترك التخصّص لمن يبنيه.",
+   "duration": 30.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v1-eclipse-p04",
+   "kicker": "المنصّة",
+   "kicker_en": "Platform",
+   "title": "منصّة قائمة على المكوّنات",
+   "title_en": "Components",
+   "items": [
+    "مكوّنات أساسية",
+    "ومجتمع يبني فوقها",
+    "ويمدّها إلى ما وراء التوقّع"
+   ],
+   "narration": "قد وفّرت المنصّة أساسًا قائمًا على المكوّنات يصلح لبناء أدوات المطوّرين، وشجّع هذا التصميم القابل للتمديد المجتمعَ على البناء فوق منصّة أساسية وتمديدها إلى ما وراء ما تصوّره بناةها الأصليون. فالقيمة لم تأتِ من المكوّنات وحدها بل من الحدّ الذي تُرك مفتوحًا. وهذا هو ما يفصل الإطار عن التطبيق.",
+   "duration": 30.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "aosabook-v1-eclipse-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "Graphite",
+   "title_en": "Graphite",
+   "byline": "الفصل التالي · Graphite",
+   "url": "/book/aosabook/v1-graphite/index/",
+   "note": "معمارية تطبيقات المصادر المفتوحة — Amy Brown and Greg Wilson (CC BY 3.0) · الترجمة العربية · creativecommons.org/licenses/by/3.0",
+   "narration": "في الفصل التالي ننتقل إلى Graphite.",
+   "reveal_at": "auto",
+   "duration": 14,
+   "title_px": 80
+  }
+ ]
+}

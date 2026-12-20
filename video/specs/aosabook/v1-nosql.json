@@ -1,0 +1,106 @@
+{
+ "id": "aosabook/v1-nosql",
+ "book": "aosabook",
+ "title": "The NoSQL Ecosystem (منظومة NoSQL)",
+ "head_left": "The Architecture of Open Source Applications (معمارية تطبيقات المصادر المفتوحة)",
+ "head_right": "Volume one · chapter by chapter (المجلد الأول · فصلًا فصلًا)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/aosabook/v1-nosql--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "aosabook-v1-nosql-p01",
+   "kicker": "الاسم",
+   "kicker_en": "Naming",
+   "title": "ما في الاسم",
+   "title_en": "Name",
+   "items": [
+    "واجهة استعلام ليست SQL",
+    "أو رؤية أوسع",
+    "فالمجتمع لا يتفق على تعريف"
+   ],
+   "narration": "إذا أُخذ الاسم على حرفه فإن نظام NoSQL يقدّم للمستخدم واجهة استعلام ليست SQL. غير أن مجتمع NoSQL يتّخذ عمومًا رؤية أوسع. فالتعريف نفسه موضع خلاف، وهذا أول ما يجب أن تعرفه: أنت تتعامل مع عائلة لا مع نوع واحد. ومن بحث عن تعريف جامع ضاع في الخلاف.",
+   "duration": 30.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v1-nosql-p02",
+   "kicker": "الخيارات",
+   "kicker_en": "Space",
+   "title": "فضاء واسع",
+   "title_en": "Options",
+   "items": [
+    "أنظمة كثيرة ومختلفة",
+    "كل منها يستكشف إمكانات تخزين",
+    "فاعرف الخيارات قبل الاختيار"
+   ],
+   "narration": "إذا كنت تفكّر في استخدام نظام تخزين من هذه الأنظمة فينبغي أولًا أن تفهم اتساع الخيارات التي تمتدّ إليها. فكل أداة تستكشف إمكانات تخزين البيانات بطريقتها. فالمقارنة بلا معرفة بالفضاء كله تضيّعك في أول خيارين تسمع عنهما.",
+   "duration": 24.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v1-nosql-p03",
+   "kicker": "الثمن",
+   "kicker_en": "Cost",
+   "title": "ما تتخلّى عنه",
+   "title_en": "Trade-off",
+   "items": [
+    "تتخلّص من وسائل راحة علائقية",
+    "فتُسند إلى مصمّم التطبيق",
+    "ما كان مخفيًّا خلف حدّ النظام"
+   ],
+   "narration": "هذه الأنظمة تتخلّص من كثير من وسائل الراحة التقليدية في أنظمة قواعد البيانات العلائقية، فتصبح العمليات التي كانت مغلَّفة عادةً خلف حدّ النظام مُسنَدةً إلى مصمّمي التطبيقات. وهذا يستلزم منك أن تتولّى قبّعة مهندس الأنظمة. فالثمن جهد تصميم مقابل حرية في الشكل.",
+   "duration": 26.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v1-nosql-p04",
+   "kicker": "القرار",
+   "kicker_en": "Decision",
+   "title": "متى تختارها",
+   "title_en": "When",
+   "items": [
+    "حين يخالف شكلكُ النموذج العلائقي",
+    "وحين تحتاج توسّعًا أفقيًّا",
+    "وحين تقبل بالثمن"
+   ],
+   "narration": "الاختيار يبدأ من شكل بياناتك لا من موضة الأدوات. فإن كان نموذجك علائقيًّا بسيطًا فالتخلّي عن وسائل الراحة خسارة صافية. وإن كان شكلك غير علائقي أو تحتاج توسّعًا أفقيًّا فالخيار معقول. فالقرار هندسي، ويُتخذ بفهم الثمن لا بحماس للجديد.",
+   "duration": 24.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "aosabook-v1-nosql-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تحزيم حزم بايثون",
+   "title_en": "Python Packaging",
+   "byline": "الفصل التالي · تحزيم حزم بايثون",
+   "url": "/book/aosabook/v1-packaging/index/",
+   "note": "معمارية تطبيقات المصادر المفتوحة — Amy Brown and Greg Wilson (CC BY 3.0) · الترجمة العربية · creativecommons.org/licenses/by/3.0",
+   "narration": "في الفصل التالي ننتقل إلى تحزيم حزم بايثون.",
+   "reveal_at": "auto",
+   "duration": 14,
+   "title_px": 80
+  }
+ ]
+}

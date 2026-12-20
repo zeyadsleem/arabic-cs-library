@@ -1,0 +1,106 @@
+{
+ "id": "aosabook/v1-graphite",
+ "book": "aosabook",
+ "title": "Graphite",
+ "head_left": "The Architecture of Open Source Applications (معمارية تطبيقات المصادر المفتوحة)",
+ "head_right": "Volume one · chapter by chapter (المجلد الأول · فصلًا فصلًا)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/aosabook/v1-graphite--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "aosabook-v1-graphite-p01",
+   "kicker": "في لمحة",
+   "kicker_en": "In a nutshell",
+   "title": "مهمّتان بسيطتان",
+   "title_en": "Service",
+   "items": [
+    "تخزين أرقام تتغيّر مع الزمن",
+    "ورسمها بيانيًّا",
+    "لا أكثر"
+   ],
+   "narration": "يؤدّي Graphite مهمّتين بسيطتين إلى حدّ كبير: تخزين أرقام تتغيّر مع الزمن، ورسمها بيانيًّا. وقد كُتبت على مدى السنين برمجيات كثيرة تؤدّي المهمّتين نفسهما. أمّا ما يميّزه فهو أنه يقدّم هذه الوظائف بوصفها خدمة شبكية سهلة الاستخدام وقابلة للتوسّع إلى درجة عالية. فالقيمة في الشكل لا في الوظيفة.",
+   "duration": 30.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v1-graphite-p02",
+   "kicker": "الواجهة",
+   "kicker_en": "Interface",
+   "title": "بروتوكول بسيط",
+   "title_en": "Protocol",
+   "items": [
+    "تغذية بسيطة تُكتب يدويًّا",
+    "واسترجاع كنمط عنوان",
+    "فالدمج طبيعي"
+   ],
+   "narration": "بروتوكول تغذية Graphite بالبيانات بسيط إلى حدّ يكفي لتتعلّم كتابته يدويًّا في بضع دقائق، وهو اختبار عملي جيّد لمدى البساطة. أمّا رسم الرسوم واسترجاع نقاط البيانات فكأنّك تجلب عنوان URL فحسب. وهذا يجعل دمجه مع بقية البرمجيات طبيعيًّا، ويتيح بناء تطبيقات قوية فوقه.",
+   "duration": 26.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v1-graphite-p03",
+   "kicker": "الاستعمال",
+   "kicker_en": "Use",
+   "title": "لوحات المراقبة",
+   "title_en": "Dashboards",
+   "items": [
+    "لوحات على الويب",
+    "للمراقبة والتحليل",
+    "وهو أشيع استخداماته"
+   ],
+   "narration": "من أكثر استخدامات Graphite شيوعًا بناء لوحات معلومات قائمة على الويب لأغراض المراقبة والتحليل. فالأرقام تأتي من أنظمة أخرى، ويأتي هو بالعرض. وهذا الفصل بين الجمع والعرض هو ما يجعله يخدم فرقًا كثيرة في الوقت نفسه. فالأداة لا تفترض ماذا تقيس.",
+   "duration": 25.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v1-graphite-p04",
+   "kicker": "البيئة",
+   "kicker_en": "Origins",
+   "title": "وُلد في التجارة الإلكترونية",
+   "title_en": "Origins",
+   "items": [
+    "بيئة عالية الحجم",
+    "تفرض قابلية التوسّع",
+    "وتفرض الوصول الفوري"
+   ],
+   "narration": "وُلد Graphite في بيئة تجارة إلكترونية عالية الحجم، ويعكس تصميمه هذه البيئة: فقابلية التوسّع والوصول الفوري إلى البيانات هما الهدفان الأساسيان. فالمكوّنات التي تمكّنه من بلوغهما اختيرت لهذا الغرض لا لغيره. ومن استعمله في بيئة أصغر وجد تعقيدًا لا يحتاجه، وهو ثمن التصميم لحالة قصوى.",
+   "duration": 28.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "aosabook-v1-graphite-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "نظام الملفات الموزّع Hadoop",
+   "title_en": "The Hadoop Distributed File System",
+   "byline": "الفصل التالي · نظام الملفات الموزّع Hadoop",
+   "url": "/book/aosabook/v1-hdfs/index/",
+   "note": "معمارية تطبيقات المصادر المفتوحة — Amy Brown and Greg Wilson (CC BY 3.0) · الترجمة العربية · creativecommons.org/licenses/by/3.0",
+   "narration": "في الفصل التالي ننتقل إلى نظام الملفات الموزّع Hadoop.",
+   "reveal_at": "auto",
+   "duration": 14,
+   "title_px": 80
+  }
+ ]
+}

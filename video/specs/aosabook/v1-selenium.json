@@ -1,0 +1,106 @@
+{
+ "id": "aosabook/v1-selenium",
+ "book": "aosabook",
+ "title": "Selenium WebDriver",
+ "head_left": "The Architecture of Open Source Applications (معمارية تطبيقات المصادر المفتوحة)",
+ "head_right": "Volume one · chapter by chapter (المجلد الأول · فصلًا فصلًا)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/aosabook/v1-selenium--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "aosabook-v1-selenium-p01",
+   "kicker": "في لمحة",
+   "kicker_en": "In a nutshell",
+   "title": "أتمتة المتصفح",
+   "title_en": "Automation",
+   "items": [
+    "تُؤتمت التحكم في المتصفح",
+    "فتُؤتمت المهام المتكررة",
+    "ويبدو الأمر بسيطًا"
+   ],
+   "narration": "أداة أتمتة المتصفح تفعل تمامًا ما تتوقعه: تُؤتمت التحكم في المتصفح بحيث يمكن أتمتة المهام المتكررة. يبدو الأمر مسألة بسيطة الحل، لكن كثيرًا مما يجري في الكواليس حتى يعمل هو موضوع الفصل. فالبساطة الظاهرة في الواجهة تخفي تعقيدًا في التنفيذ.",
+   "duration": 25.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v1-selenium-p02",
+   "kicker": "الأدوات",
+   "kicker_en": "Tools",
+   "title": "ثلاث أدوات",
+   "title_en": "Three tools",
+   "items": [
+    "أداة تسجيل وإعادة تشغيل",
+    "وواجهات برمجية بعدة لغات",
+    "وشبكة توزّع المتصفحات"
+   ],
+   "narration": "على مستوى عالٍ جدًّا، Selenium مجموعة من ثلاث أدوات: أداة تسجيل وإعادة تشغيل كإضافة للمتصفح، وأداة تقدّم واجهات برمجية بعدة لغات لتتيح تحكمًا أكبر وتطبيق ممارسات تطوير معيارية، وأداة تتيح استخدام تلك الواجهات للتحكم في نسخ المتصفح الموزّعة على شبكة من الآلات. فلكل أداة جمهورها.",
+   "duration": 28.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v1-selenium-p03",
+   "kicker": "لماذا",
+   "kicker_en": "Why",
+   "title": "حدود التسجيل والإعادة",
+   "title_en": "Limits",
+   "items": [
+    "التسجيل والإعادة مقيّد",
+    "ولا يناسب كثيرًا من المستخدمين",
+    "فجاءت الواجهات البرمجية"
+   ],
+   "narration": "نموذج التسجيل وإعادة التشغيل مقيّد ولا يناسب كثيرًا من المستخدمين، ولهذا جاءت الأداة الثانية بواجهات برمجية بعدة لغات. فالانتقال من التسجيل إلى البرمجة ليس ترفًا بل ضرورة حين يكبر الاختبار. فمن جرّب التسجيل في اختبار كبير عرف لماذا تُكتب الاختبارات شيفرة.",
+   "duration": 25.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v1-selenium-p04",
+   "kicker": "التوزيع",
+   "kicker_en": "Grid",
+   "title": "على شبكة آلات",
+   "title_en": "Grid",
+   "items": [
+    "تشغيل الاختبار نفسه",
+    "على متصفحات كثيرة",
+    "وفي الوقت نفسه"
+   ],
+   "narration": "الأداة الثالثة تتيح استخدام الواجهات البرمجية للتحكم في نسخ المتصفح الموزّعة على شبكة من الآلات، ما يسمح بتشغيل الاختبار نفسه على متصفحات وأنظمة كثيرة في الوقت نفسه. فالتوزيع هنا ليس رفاهية أداء بل شرط لتغطية التنوّع. فمن اختبر على متصفح واحد لم يعرف ما سيراه المستخدم.",
+   "duration": 28.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "aosabook-v1-selenium-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "Sendmail",
+   "title_en": "Sendmail",
+   "byline": "الفصل التالي · Sendmail",
+   "url": "/book/aosabook/v1-sendmail/index/",
+   "note": "معمارية تطبيقات المصادر المفتوحة — Amy Brown and Greg Wilson (CC BY 3.0) · الترجمة العربية · creativecommons.org/licenses/by/3.0",
+   "narration": "في الفصل التالي ننتقل إلى Sendmail.",
+   "reveal_at": "auto",
+   "duration": 14,
+   "title_px": 80
+  }
+ ]
+}

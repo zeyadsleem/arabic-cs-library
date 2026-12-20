@@ -1,0 +1,106 @@
+{
+ "id": "aosabook/v1-mercurial",
+ "book": "aosabook",
+ "title": "Mercurial",
+ "head_left": "The Architecture of Open Source Applications (معمارية تطبيقات المصادر المفتوحة)",
+ "head_right": "Volume one · chapter by chapter (المجلد الأول · فصلًا فصلًا)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/aosabook/v1-mercurial--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "aosabook-v1-mercurial-p01",
+   "kicker": "السياق",
+   "kicker_en": "Context",
+   "title": "تاريخ قصير",
+   "title_en": "History",
+   "items": [
+    "التحكّم بالإصدارات اخترع للعمل المشترك",
+    "على شجرة ملفات واحدة",
+    "دون تبادل نسخ كاملة"
+   ],
+   "narration": "اختُرعت أنظمة التحكّم بالإصدارات لمساعدة المطوّرين على العمل على الأنظمة البرمجية في الوقت نفسه، دون تبادل نسخ كاملة ودون أن يتولّى كلٌّ منهم متابعة تغيّرات الملفات بنفسه. ولنعمّم هذا من شيفرة المصدر إلى أي شجرة ملفات. فالمفهوم أوسع من البرمجة، وهذا ما يفسّر تنوّع تطبيقاته.",
+   "duration": 28.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v1-mercurial-p02",
+   "kicker": "الدورة",
+   "kicker_en": "Core loop",
+   "title": "الدورة الأساسية",
+   "title_en": "Loop",
+   "items": [
+    "غيّر ملفاتك",
+    "والتقط تغييراتك",
+    "وتبادلها مع الآخرين"
+   ],
+   "narration": "من الوظائف الأساسية للتحكّم بالإصدارات تبادل التغييرات على الشجرة. والدورة الأساسية واحدة في كل الأنظمة: تغيير ثم التقاط ثم تبادل. وما يختلف بين الأنظمة هو مكان التاريخ وكيف يُشارك. فمن فهم الدورة قرأ أي نظام جديد في ساعة.",
+   "duration": 24.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v1-mercurial-p03",
+   "kicker": "البنية",
+   "kicker_en": "Architecture",
+   "title": "بنية وهياكل بيانات",
+   "title_en": "Data",
+   "items": [
+    "مستودع يحمل التاريخ",
+    "وهياكل بيانات تخدمه",
+    "وقرارات تُقرأ من الشيفرة"
+   ],
+   "narration": "يتناول الفصل أساسًا البنية المعمارية لبرمجيات Mercurial وهياكل بياناته. وكثير من المفاهيم يشترك فيها مع أنظمة التحكّم الأخرى، لكن التنفيذ هو ما يميّزها. فالفصل يبدأ بتسمية المفاهيم المشتركة ثم يعود إلى ما تفرّدت به. وهذا الترتيب يجعل المقارنة ممكنة بلا حفظ أسماء.",
+   "duration": 26.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v1-mercurial-p04",
+   "kicker": "الدرس",
+   "kicker_en": "Lesson",
+   "title": "الاختيار يظهر في التفاصيل",
+   "title_en": "Takeaway",
+   "items": [
+    "المفاهيم مشتركة",
+    "والفروق في التنفيذ",
+    "فاحكم على النظام بأدائه لا بشعاره"
+   ],
+   "narration": "الدرس أن أنظمة التحكّم بالإصدارات تتشابه في المفاهيم وتختلف في التنفيذ، وأن الفرق الحقيقي يظهر في التفاصيل: سرعة العمليات، وشكل التاريخ، وسهولة التفرّع. فمن قارن الأنظمة بشعاراتها لم يعرف شيئًا. ومن قارنها بهياكل بياناتها عرف لماذا يتصرّف كل منها كما يتصرّف.",
+   "duration": 25.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "aosabook-v1-mercurial-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "منظومة NoSQL",
+   "title_en": "The NoSQL Ecosystem",
+   "byline": "الفصل التالي · منظومة NoSQL",
+   "url": "/book/aosabook/v1-nosql/index/",
+   "note": "معمارية تطبيقات المصادر المفتوحة — Amy Brown and Greg Wilson (CC BY 3.0) · الترجمة العربية · creativecommons.org/licenses/by/3.0",
+   "narration": "في الفصل التالي ننتقل إلى منظومة NoSQL.",
+   "reveal_at": "auto",
+   "duration": 14,
+   "title_px": 80
+  }
+ ]
+}

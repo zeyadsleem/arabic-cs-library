@@ -1,0 +1,106 @@
+{
+ "id": "aosabook/v1-thousandparsec",
+ "book": "aosabook",
+ "title": "Thousand Parsec",
+ "head_left": "The Architecture of Open Source Applications (معمارية تطبيقات المصادر المفتوحة)",
+ "head_right": "Volume one · chapter by chapter (المجلد الأول · فصلًا فصلًا)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/aosabook/v1-thousandparsec--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "aosabook-v1-thousandparsec-p01",
+   "kicker": "في لمحة",
+   "kicker_en": "In a nutshell",
+   "title": "إطار لا لعبة",
+   "title_en": "Framework",
+   "items": [
+    "ليس لعبة فيديو",
+    "بل إطار عمل",
+    "ومعه أدوات بناء ألعاب"
+   ],
+   "narration": "Thousand Parsec ليست مجرد لعبة فيديو: إنها إطار عمل، ومعه مجموعة أدوات كاملة لبناء ألعاب استراتيجية لإمبراطوريات فضائية متعددة اللاعبين وقائمة على الأدوار. فالقرار المعماري الأول أن تُبنى منصّة لا لعبة. وهذا يغيّر من يكتب الشيفرة ومن يستعملها.",
+   "duration": 24.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v1-thousandparsec-p02",
+   "kicker": "البروتوكول",
+   "kicker_en": "Protocol",
+   "title": "بروتوكول لعبة عام",
+   "title_en": "Protocol",
+   "items": [
+    "يتيح تنفيذات متنوّعة",
+    "للعميل والخادم والذكاء الاصطناعي",
+    "ولألعاب كثيرة ممكنة"
+   ],
+   "narration": "يتيح بروتوكول اللعبة العام تنفيذات متنوّعة لبرمجيات العميل والخادم والذكاء الاصطناعي، فضلًا عن مجموعة هائلة من الألعاب الممكنة. فالبروتوكول هو العقد الذي يفصل الأجزاء ويسمح بأن يُستبدل كل جزء بغيره. ومن هنا جاءت المرونة، ومن هنا جاء التعقيد أيضًا.",
+   "duration": 24.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v1-thousandparsec-p03",
+   "kicker": "الثمن",
+   "kicker_en": "Cost",
+   "title": "حجم يفرض تخطيطًا",
+   "title_en": "Complexity",
+   "items": [
+    "حجم المشروع جعل التخطيط صعبًا",
+    "والتنفيذ أصعب",
+    "فالتنسيق هو العمل"
+   ],
+   "narration": "رغم أن حجم المشروع جعله يفرض تخطيطًا وتنفيذًا صعبًا، فهو يبقى مثالًا على بناء نظام يقبل التنوّع. فالتنسيق بين أجزاء يكتبها آخرون هو العمل الحقيقي في إطار عام. ومن ظنّ أن بناء إطار أسهل من بناء لعبة لم يجرّب أن يكتب عقدًا يصلح لغيره.",
+   "duration": 27.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v1-thousandparsec-p04",
+   "kicker": "الدرس",
+   "kicker_en": "Lesson",
+   "title": "الإطار عقد",
+   "title_en": "Takeaway",
+   "items": [
+    "البروتوكول عقد بين الأجزاء",
+    "والتنوّع يأتي منه",
+    "وثمنه التنسيق"
+   ],
+   "narration": "الدرس أن الإطار العام قيمته في عقده لا في شيفرته: البروتوكول هو ما يسمح بتنفيذات متعدّدة، وهو ما يجعل مشروعًا كهذا ممكنًا أصلًا. وثمن ذلك أن كل قرار في العقد يُلزم كل من يأتي بعده. فمن بنى إطارًا التزم بما لا يستطيع تغييره لاحقًا بسهولة.",
+   "duration": 28.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "aosabook-v1-thousandparsec-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "Violet",
+   "title_en": "Violet",
+   "byline": "الفصل التالي · Violet",
+   "url": "/book/aosabook/v1-violet/index/",
+   "note": "معمارية تطبيقات المصادر المفتوحة — Amy Brown and Greg Wilson (CC BY 3.0) · الترجمة العربية · creativecommons.org/licenses/by/3.0",
+   "narration": "في الفصل التالي ننتقل إلى Violet.",
+   "reveal_at": "auto",
+   "duration": 14,
+   "title_px": 80
+  }
+ ]
+}
