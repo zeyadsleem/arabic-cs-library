@@ -1915,8 +1915,15 @@ All 129 were re-written through `spec_write.write_spec` with `scenes.<n>.note` a
 field, and none was refused. The render is unchanged in every case: card_note is idempotent on its
 own plain output, so the string a card prints today is the string it printed before the fix.
 
-Expected numbers now: 1,285 differ by the pair alone, 0 match exactly, 0 in any other shape. Re-run
-it with:
+The record and the render are two different objects, and only one of them was ever checked.
+This check exists because the record is what the next author reads: a card can print the right
+line while the spec stores a shorter one, and the next pass that trusts the spec writes the short
+line back into both.
+
+Expected numbers now, on the tree where all 129 are re-written: 1,206 differ by the pair alone,
+1,436 match exactly, 0 in any other shape. The 1,285 that stood here before the last four landed
+counted those four as differing; the check below prints the numbers above on this tree. Re-run it
+with:
 
     python3 - <<'PY'
     import glob, json, sys
@@ -1944,3 +1951,21 @@ it with:
 A non-zero `other` is a note in the render shape or in an older shape, and the file and scene it
 prints are the ones to look at. This is the check that would have caught the 405 ShareAlike cards
 rewritten on 20 Dec. (video, 20 Dec)
+
+## use-the-index-luke's poster moments are hand-chosen, and four specs have none (20 Dec)
+
+The four use-the-index-luke pages rebuilt from their films on 20 Dec - `sql-anatomy-the-leaf-nodes`,
+`sql-anatomy-the-tree`, `sql-where-clause-the-equals-operator-concatenated-keys`,
+`sql-where-clause-the-equals-operator-slow-indexes-part-ii` - carry no `poster`. They inherited the
+placeholder's shape, which had none either, and the value was not invented to fill the gap.
+
+Surveyed before deciding: 83 specs in that book carry a poster, and every one points at scene 0 - no
+spec uses another scene. The moment does not follow a computable rule. It ranges from 1.6 s to 5.3 s,
+which as a fraction of the first scene is 0.059 to 0.426: `sql-dml-insert` 1.6 of 26.9 (0.059),
+`sql-dml-update` 1.6 of 22.5 (0.071), `sql-clustering-index-filter-predicates` 3.0 of 11.4 (0.263),
+`sql-anatomy-slow-indexes` 3.175 of 13.64 (0.233), `preface` 3.008 of 12.88 (0.234), `sql-anatomy` 3.5
+of 25.5 (0.137). Two clusters - a flat 1.6 across the dml and db2 pages, 3.0 to 3.5 across the rest -
+and neither is a fraction of its scene, so it reads as a value chosen per film by hand.
+
+So this is a spec-completeness gap and not a site gap: the four films exist, are served, and their own
+posters are in `static/media`. Whoever set the other 83 moments should set these four. (video, 20 Dec)
