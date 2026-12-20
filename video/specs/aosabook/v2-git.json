@@ -1,0 +1,106 @@
+{
+ "id": "aosabook/v2-git",
+ "book": "aosabook",
+ "title": "Git",
+ "head_left": "The Architecture of Open Source Applications (معمارية تطبيقات المصادر المفتوحة)",
+ "head_right": "Volume two · chapter by chapter (المجلد الثاني · فصلًا فصلًا)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/aosabook/v2-git--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "aosabook-v2-git-p01",
+   "kicker": "في لمحة",
+   "kicker_en": "In a nutshell",
+   "title": "مستودعات تتعامل كأقران",
+   "title_en": "Repositories as peers",
+   "items": [
+    "مجموعة عمل يتعاون عليها كثيرون",
+    "عبر شبكة من المستودعات",
+    "لا عبر خادم واحد"
+   ],
+   "narration": "يتيح هذا النظام صيانة مجموعة عمل رقمية، غالبًا الشيفرة البرمجية، من قِبل عدد كبير من المتعاونين عبر شبكة من المستودعات تعمل بنمط الأقران. وليس في هذه الشبكة مركز بالضرورة: لكل مستودع تاريخه الكامل، ويمكن أن يتعامل أي مستودعين مباشرة، وهذا ما يجعله مختلفًا عن الأنظمة التي كانت قبله.",
+   "duration": 30.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-git-p02",
+   "kicker": "النشأة",
+   "kicker_en": "Origins",
+   "title": "وُلد من ضيق الوقت",
+   "title_en": "Born in a hurry",
+   "items": [
+    "بدأ داخل مجتمع نواة نظام تشغيل",
+    "بعد أن فقدوا أداتهم القديمة",
+    "فكان لا بدّ من بديل سريع"
+   ],
+   "narration": "لفهم فلسفة تصميمه على نحو أفضل، من المفيد فهم الظروف التي انطلق فيها المشروع داخل مجتمع نواة نظام التشغيل. كانت النواة، قياسًا بمعظم المشاريع، تعتمد على أداة تحكّم بالإصدارات فقدت ترخيصها فجأة، فصار المجتمع بلا أداة بين ليلة وضحاها، فبُني البديل في أسابيع لا سنوات.",
+   "duration": 28.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-git-p03",
+   "kicker": "التصميم",
+   "kicker_en": "Design",
+   "title": "تاريخ على شكل رسم موجّه",
+   "title_en": "A directed graph",
+   "items": [
+    "كل حالة عقدة",
+    "وكل تعديل يشير إلى أصله",
+    "فالدمج طبيعي لا استثناء"
+   ],
+   "narration": "يختلف هذا النظام جوهريًّا في نهج تواريخ الدمج عن الأنظمة المشتقّة من الجيل الأقدم: فبعضها يمثّل تاريخ الملفات في تسلسل خطّي، بينما يمثّل هو التاريخ كاملًا كرسم موجّه، كل حالة فيه عقدة تشير إلى ما قبلها. وبهذا يصير الدمج عملية طبيعية لا استثناءً يعالجه النظام بحالات خاصة.",
+   "duration": 29.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-git-p04",
+   "kicker": "الدروس",
+   "kicker_en": "Lessons",
+   "title": "كل قرار مقايضة",
+   "title_en": "Every choice a trade-off",
+   "items": [
+    "كل قرار تصميم مقايضة",
+    "والفلسفة مستعارة من عالم الأدوات",
+    "فتناسب من يكتب السكربتات"
+   ],
+   "narration": "في البرمجيات، كل قرار تصميم هو في النهاية مقايضة. والنظام كما نعرفه اليوم يستند إلى فلسفة تصميم مصدرها عالم الأدوات في يونكس، وهي مفيدة جدًّا لكتابة السكربتات لكنها أقلّ ملاءمة لمن يريد واجهة واحدة تشرح نفسها. وهذا ليس عيبًا نسقطه بل ثمن اختيار واعٍ.",
+   "duration": 27.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "aosabook-v2-git-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "",
+   "title_en": "GPSD",
+   "byline": "الفصل التالي · GPSD",
+   "url": "/book/aosabook/v2-gpsd/index/",
+   "note": "معمارية تطبيقات المصادر المفتوحة — Amy Brown and Greg Wilson (CC BY 3.0) · الترجمة العربية · creativecommons.org/licenses/by/3.0",
+   "narration": "في الفصل التالي ننتقل إلى GPSD.",
+   "reveal_at": "auto",
+   "duration": 14,
+   "title_px": 80
+  }
+ ]
+}

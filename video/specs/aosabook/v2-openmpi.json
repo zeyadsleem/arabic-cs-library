@@ -1,0 +1,106 @@
+{
+ "id": "aosabook/v2-openmpi",
+ "book": "aosabook",
+ "title": "Open MPI",
+ "head_left": "The Architecture of Open Source Applications (معمارية تطبيقات المصادر المفتوحة)",
+ "head_right": "Volume two · chapter by chapter (المجلد الثاني · فصلًا فصلًا)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/aosabook/v2-openmpi--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "aosabook-v2-openmpi-p01",
+   "kicker": "الخلفية",
+   "kicker_en": "Background",
+   "title": "تطبيق لمعيار تمرير الرسائل",
+   "title_en": "An MPI implementation",
+   "items": [
+    "معيار لتمرير الرسائل بين العمليات",
+    "وتطبيق مفتوح يطبّقه",
+    "فلا تُكتب البرامج مرتين"
+   ],
+   "narration": "هذا التطبيق البرمجي المفتوح المصدر يطبّق معيار واجهة تمرير الرسائل، وهو المعيار الذي تتبعه برامج الحوسبة العلمية الكبيرة: برنامج واحد يعمل على آلاف العمليات ويتبادل بينها الرسائل. ووجود معيار يعني أن البرنامج يُكتب مرة ويعمل على أي تطبيق للمعيار، فلا يُعاد كتابته مع كل حاسوب عملاق.",
+   "duration": 28.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-openmpi-p02",
+   "kicker": "البنية",
+   "kicker_en": "Architecture",
+   "title": "لغة نظامية وخيار واحد",
+   "title_en": "One language choice",
+   "items": [
+    "كان الخيار بين لغتين نظاميتين",
+    "واستُبعدت إحداهما لأسباب عملية",
+    "فبقي خيار واحد"
+   ],
+   "narration": "لأسباب كثيرة تتعلّق في معظمها بالأداء أو بقابلية النقل، لم يكن هناك سوى خيارين ممكنين كلغة التنفيذ الأساسية. واستُبعدت إحداهما لأسباب عملية تتعلّق بالمترجمات وتوفّر المهارة، فبقي خيار واحد. والقرار المبكر كهذا يحدّد ما يمكن فعله بعد عشر سنوات، ولهذا يُتأنّى فيه.",
+   "duration": 26.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-openmpi-p03",
+   "kicker": "التنظيم",
+   "kicker_en": "Organisation",
+   "title": "مكوّنات تتعاون لا تتشابه",
+   "title_en": "Coexisting parts",
+   "items": [
+    "أجزاء من مشاريع سابقة",
+    "تعمل معًا تحت واجهة واحدة",
+    "بعد سنوات من التوفيق"
+   ],
+   "narration": "من أهم ما يفسّر بنية المشروع أن أجزاءه جاءت من مشاريع سابقة كانت تتنافس، ثم اجتمعت تحت واجهة واحدة. وقد استغرق التوفيق بينها سنوات، لأن كل جزء كان قد صُمّم على افتراضات تخالف غيره، وأكثر عمل المعمارية كان في الحدود بينها لا في داخل أي جزء منها.",
+   "duration": 29.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-openmpi-p04",
+   "kicker": "الدروس",
+   "kicker_en": "Lessons",
+   "title": "ما تعلّمه الفريق",
+   "title_en": "What the team learned",
+   "items": [
+    "أعضاء من خلفيات متنوعة",
+    "فتعلّم كل واحد شيئًا",
+    "وتعلّمت المجموعة أكثر"
+   ],
+   "narration": "مع هذا التنوّع من الأعضاء الأساسيين، تعلّم كل واحد من الفريق شيئًا، وتعلّمت المجموعة أشياء كثيرة. وأهمّها أن الاتفاق على الحدود بين المكوّنات أهمّ من الاتفاق على أسلوب كتابتها، وأن من يكتب الجزء لا يحتاج أن يفهم البقية، بل يحتاج أن يفهم ما يخرج منه وما يدخل إليه.",
+   "duration": 30.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "aosabook-v2-openmpi-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "",
+   "title_en": "OSCAR",
+   "byline": "الفصل التالي · OSCAR",
+   "url": "/book/aosabook/v2-oscar/index/",
+   "note": "معمارية تطبيقات المصادر المفتوحة — Amy Brown and Greg Wilson (CC BY 3.0) · الترجمة العربية · creativecommons.org/licenses/by/3.0",
+   "narration": "في الفصل التالي ننتقل إلى OSCAR.",
+   "reveal_at": "auto",
+   "duration": 14,
+   "title_px": 80
+  }
+ ]
+}

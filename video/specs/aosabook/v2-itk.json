@@ -1,0 +1,106 @@
+{
+ "id": "aosabook/v2-itk",
+ "book": "aosabook",
+ "title": "ITK",
+ "head_left": "The Architecture of Open Source Applications (معمارية تطبيقات المصادر المفتوحة)",
+ "head_right": "Volume two · chapter by chapter (المجلد الثاني · فصلًا فصلًا)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/aosabook/v2-itk--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "aosabook-v2-itk-p01",
+   "kicker": "ما هي",
+   "kicker_en": "What it is",
+   "title": "مكتبة لتحليل الصور",
+   "title_en": "An image library",
+   "items": [
+    "بدأت بمبادرة وطنية للطب",
+    "لتحليل الصور الطبية",
+    "ثم استُخدمت خارج الطب"
+   ],
+   "narration": "هذه المكتبة مكتبة لتحليل الصور، طوّرتها مبادرة وطنية للطب في الولايات المتحدة وفّرت لها التمويل والشرط معًا: أن تُبنى مكتبة مفتوحة يعاد استخدامها، لا تطبيقًا واحدًا يخدم مشروعًا واحدًا. ولهذا كان قرارها الأول أن تكون مكتبة لا برنامجًا.",
+   "duration": 23.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-itk-p02",
+   "kicker": "التناغم",
+   "kicker_en": "Symbiosis",
+   "title": "مكتبة ومجتمع يشكّلان بعضهما",
+   "title_en": "Toolkit and community",
+   "items": [
+    "المكتبة تُعدَّل باستمرار",
+    "والمجتمع يطلب ويجرّب",
+    "في دورة متكرّرة"
+   ],
+   "narration": "لمجموعات الأدوات البرمجية علاقة تكاملية شديدة التآزر مع مجتمعاتها؛ إذ يشكّل كلٌّ منهما الآخر ضمن دورة متكرّرة متواصلة. يُعدَّل البرنامج باستمرار بحسب ما يطلبه المجتمع، ويجرّب المجتمع ما يخرج فيطلب تعديلًا آخر. وهذا يعني أن المكتبة لا تُصمَّم مرة ثم تُترك، بل تُصان بعلاقتها.",
+   "duration": 27.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-itk-p03",
+   "kicker": "التصميم",
+   "kicker_en": "Design",
+   "title": "قوالب عامة بدل شيفرة مكرّرة",
+   "title_en": "Templates over repetition",
+   "items": [
+    "الخوارزميات تتشابه في هيكلها",
+    "وتختلف في الأنواع",
+    "فالقوالب تحمل الهيكل مرة"
+   ],
+   "narration": "أحد قرارات التصميم أن تُكتب الخوارزميات قوالب عامة: كثير من خوارزميات تحليل الصور تتشابه في هيكلها وتختلف في نوع الصورة والمكوّنات التي تعمل عليها. فبدل أن تُكتب الشيفرة مرة لكل نوع، يُكتب الهيكل مرة ويُعمَّم على الأنواع، فتصير إضافة نوع جديد أمرًا ممكنًا بلا نسخ.",
+   "duration": 28.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-itk-p04",
+   "kicker": "الدروس",
+   "kicker_en": "Lessons",
+   "title": "إعادة الاستخدام تجنّب التكرار",
+   "title_en": "Reuse means no repetition",
+   "items": [
+    "إعادة الاستخدام تعني تجنّب التكرار",
+    "وقد تحقّق ذلك في حالات كثيرة",
+    "لا في الشيفرة وحدها"
+   ],
+   "narration": "يمكن قراءة مبدأ إعادة الاستخدام بوصفه تجنّب التكرار، وقد تحقّق ذلك في حالات كثيرة داخل المشروع، لا في الشيفرة وحدها بل في المعرفة أيضًا: خوارزمية واحدة تُكتب مرة وتُستخدم في مجالات عدة، وقرار تصميمي واحد يوفّر على كل من يأتي بعده إعادة اكتشاف الشيء نفسه.",
+   "duration": 28.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "aosabook-v2-itk-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "",
+   "title_en": "GNU Mailman",
+   "byline": "الفصل التالي · GNU Mailman",
+   "url": "/book/aosabook/v2-mailman/index/",
+   "note": "معمارية تطبيقات المصادر المفتوحة — Amy Brown and Greg Wilson (CC BY 3.0) · الترجمة العربية · creativecommons.org/licenses/by/3.0",
+   "narration": "في الفصل التالي ننتقل إلى GNU Mailman.",
+   "reveal_at": "auto",
+   "duration": 14,
+   "title_px": 80
+  }
+ ]
+}

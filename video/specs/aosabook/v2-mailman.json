@@ -1,0 +1,106 @@
+{
+ "id": "aosabook/v2-mailman",
+ "book": "aosabook",
+ "title": "GNU Mailman",
+ "head_left": "The Architecture of Open Source Applications (معمارية تطبيقات المصادر المفتوحة)",
+ "head_right": "Volume two · chapter by chapter (المجلد الثاني · فصلًا فصلًا)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/aosabook/v2-mailman--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "aosabook-v2-mailman-p01",
+   "kicker": "الرسالة",
+   "kicker_en": "The message",
+   "title": "الرسالة كائن أساسي",
+   "title_en": "A message object",
+   "items": [
+    "كل شيء يدور حول رسالة بريد",
+    "وللرسالة كائن يمثّلها",
+    "وتعمل عليه الواجهات"
+   ],
+   "narration": "من أبرز بناه الجوهرية رسالة البريد الإلكتروني، التي يمثّلها كائن رسالة. وتأخذ كثير من الواجهات والدوال وطرق النظام ثلاثة أشياء: رسالة، وما يجب فعله بها، والسياق الذي تُعالج فيه. وبهذا يصير كل شيء في النظام عملية على رسالة، لا حالة خاصة لكل نوع من الرسائل.",
+   "duration": 28.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-mailman-p02",
+   "kicker": "التدفّق",
+   "kicker_en": "The flow",
+   "title": "عمليات مستقلة تدفع الرسالة",
+   "title_en": "Runners",
+   "items": [
+    "الرسائل تمرّ عبر عمليات مستقلة",
+    "كل واحدة تعرف خطوتها",
+    "وتسلّم ما بعدها"
+   ],
+   "narration": "يتدفّق الرسائل عبر النظام عن طريق مجموعة من العمليات المستقلة تسمّى المشغّلات، وقد صُمّمت في الأصل لمعالجة كل ملفات الرسائل المخزّنة. وكل مشغّل يعرف خطوته ويسلّم ما بعدها، فإذا تعطّل مشغّل لم تتوقّف الرسائل كلها، بل تراكمت في مرحلته، وهذا ما يجعل النظام قابلًا للصيانة.",
+   "duration": 28.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-mailman-p03",
+   "kicker": "القواعد",
+   "kicker_en": "Rules",
+   "title": "قواعد وسلاسل وخطوط معالجة",
+   "title_en": "Rules and chains",
+   "items": [
+    "الرسالة تمرّ بمراحل عدة",
+    "وكل خطوة قاعدة أو معالج",
+    "والسلسلة ترتّبها"
+   ],
+   "narration": "يمرّ المنشور في قائمة بريدية بعدة مراحل من لحظة استلامه إلى لحظة إرساله إلى الأعضاء. في الإصدار القديم كانت كل خطوة معالجة ممثّلة بدالة واحدة كبيرة، ثم صارت قواعد صغيرة وسلاسل تجمعها وخطوط معالجة تركّبها، فصار من الممكن أن يضيف مدير القائمة قاعدة بلا أن يعدّل النواة.",
+   "duration": 29.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-mailman-p04",
+   "kicker": "الدروس",
+   "kicker_en": "Lessons",
+   "title": "ثلاث إعادات كتابة في خمسة عشر عامًا",
+   "title_en": "Three rewrites",
+   "items": [
+    "المشروع عاش خمسة عشر عامًا",
+    "وثلاث إعادات كتابة كبرى",
+    "وكل واحدة تعلّمت من سابقتها"
+   ],
+   "narration": "يقدّم الفصل نظرة على بنية الإصدار الثالث ورؤية لكيفية تطوّر تلك البنية عبر خمسة عشر عامًا من وجود المشروع، شهدت ثلاث عمليات إعادة كتابة كبرى. وكل إعادة لم تكن تصحيحًا لخطأ فقط، بل نتيجة تغيّر البيئة: لغة أعيدت كتابتها، ومكتبات توفّرت، ومستخدمون طلبوا ما لم يكن ممكنًا قبله.",
+   "duration": 30.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "aosabook-v2-mailman-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "",
+   "title_en": "matplotlib",
+   "byline": "الفصل التالي · matplotlib",
+   "url": "/book/aosabook/v2-matplotlib/index/",
+   "note": "معمارية تطبيقات المصادر المفتوحة — Amy Brown and Greg Wilson (CC BY 3.0) · الترجمة العربية · creativecommons.org/licenses/by/3.0",
+   "narration": "في الفصل التالي ننتقل إلى matplotlib.",
+   "reveal_at": "auto",
+   "duration": 14,
+   "title_px": 80
+  }
+ ]
+}

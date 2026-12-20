@@ -1,0 +1,105 @@
+{
+ "id": "aosabook/v2-gpsd",
+ "book": "aosabook",
+ "title": "GPSD",
+ "head_left": "The Architecture of Open Source Applications (معمارية تطبيقات المصادر المفتوحة)",
+ "head_right": "Volume two · chapter by chapter (المجلد الثاني · فصلًا فصلًا)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/aosabook/v2-gpsd--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "aosabook-v2-gpsd-p01",
+   "kicker": "لماذا وُجد",
+   "kicker_en": "Why it exists",
+   "title": "بروتوكولات رديئة التوثيق",
+   "title_en": "Poorly documented protocols",
+   "items": [
+    "أجهزة الملاحة تتكلّم لغات مختلفة",
+    "وموثّقة توثيقًا رديئًا",
+    "فاحتاجت طبقة تفهمها كلها"
+   ],
+   "narration": "وُجد هذا البرنامج لأن بروتوكولات التطبيقات التي تشحنها أجهزة تحديد المواقع والمستشعرات الأخرى مصمّمة تصميمًا سيئًا، وموثّقة توثيقًا رديئًا، وتختلف من جهاز إلى آخر. فبدل أن يعرف كل تطبيق كل جهاز، تجمع هذه الطبقة الأجهزة وتقدّم للمستخدم صورة واحدة عنها جميعًا.",
+   "duration": 25.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-gpsd-p02",
+   "kicker": "الطبقات",
+   "kicker_en": "Layers",
+   "title": "أربع قطع تحت واجهة واحدة",
+   "title_en": "Four parts",
+   "items": [
+    "مشغّلات للأجهزة",
+    "وطبقة تفكّ ما يُقرأ",
+    "وطبقة تعرف حالة الجهاز"
+   ],
+   "narration": "ينقسم البرنامج باطنيًّا إلى أربع قطع: مشغّلات الأجهزة التي تعرف كيف تُفتح وكيف تُقرأ، وطبقة تفكّ التدفّق القادم إلى رسائل مفهومة، وطبقة تحفظ حالة كل جهاز وتتابعها، وواجهة تخدم العملاء. وكل قطعة تعرف ما تحتاجه فقط، وهذا ما جعل إضافة جهاز جديد لا تمسّ البقية.",
+   "duration": 28.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-gpsd-p03",
+   "kicker": "الإعداد",
+   "kicker_en": "Configuration",
+   "title": "صفر إعداد",
+   "title_en": "Zero configuration",
+   "items": [
+    "الخدمة تعمل بلا ملف إعداد",
+    "وتكتشف ما وُصل من أجهزة",
+    "وتخدم من يسأل"
+   ],
+   "narration": "من أبرز سمات البرنامج أنه خدمة لا تحتاج إلى أي إعداد تقريبًا: تُشغَّل فتكتشف ما وُصل من أجهزة وتفتحه، ثم تنتظر من يسأل. والسبب أن مستخدمه ليس مهندس شبكات، وأن أي خطوة إعداد هي مكان يُخطئ فيه. والاستثناء الوحيد أجهزة بلوتوث تحمل برمجيات ثابتة معطوبة، وهو استثناء موثَّق.",
+   "duration": 30.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-gpsd-p04",
+   "kicker": "التحوّل",
+   "kicker_en": "The shift",
+   "title": "بروتوكول واحد للجميع",
+   "title_en": "One protocol",
+   "items": [
+    "كان لكل جهاز صيغته",
+    "ثم صار الإبلاغ بصيغة واحدة",
+    "فصار التوسّع سهلًا"
+   ],
+   "narration": "من أهم التحوّلات في تاريخ المشروع أن الإبلاغ انتقل إلى صيغة واحدة معروفة، وتحوّل كل شيء داخله إلى تلك الصيغة قبل أن يخرج. وبهذا لم يعد على من يكتب عميلًا أن يعرف عشرة بروتوكولات، بل واحدًا، وصار إضافة مستشعر جديد مسألة ترجمة إلى الصيغة لا مسألة عقد جديد مع كل عميل.",
+   "duration": 31.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "aosabook-v2-gpsd-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "بيئة تشغيل اللغات الديناميكية ولغات Iron",
+   "title_en": "The Dynamic Language Runtime and the Iron Languages",
+   "byline": "الفصل التالي · بيئة تشغيل اللغات الديناميكية ولغات Iron",
+   "url": "/book/aosabook/v2-ironlang/index/",
+   "note": "معمارية تطبيقات المصادر المفتوحة — Amy Brown and Greg Wilson (CC BY 3.0) · الترجمة العربية · creativecommons.org/licenses/by/3.0",
+   "narration": "في الفصل التالي ننتقل إلى بيئة تشغيل اللغات الديناميكية.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

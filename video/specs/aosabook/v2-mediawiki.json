@@ -1,0 +1,106 @@
+{
+ "id": "aosabook/v2-mediawiki",
+ "book": "aosabook",
+ "title": "MediaWiki",
+ "head_left": "The Architecture of Open Source Applications (معمارية تطبيقات المصادر المفتوحة)",
+ "head_right": "Volume two · chapter by chapter (المجلد الثاني · فصلًا فصلًا)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/aosabook/v2-mediawiki--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "aosabook-v2-mediawiki-p01",
+   "kicker": "البداية",
+   "kicker_en": "The start",
+   "title": "من ويكي صغير إلى موقع عالمي",
+   "title_en": "From a small wiki",
+   "items": [
+    "بدأت تجربةً لزيادة المحتوى",
+    "بمحرّك ويكي بسيط",
+    "ثم لم يعد المحرّك يكفي"
+   ],
+   "narration": "أُطلق الموقع في يناير ألفين وواحد، وكان في معظمه تجربة لزيادة حجم المحتوى الحرّ بسرعة. وفي ذلك الحين كان يعمل بمحرّك ويكي بسيط لم يُكتب لهذا الحجم، فلمّا زاد عدد الزوار والمحرّرين لم يعد المحرّك يحتمل، فبدأت المرحلة الثانية بلغة أخرى وقاعدة بيانات علائقية.",
+   "duration": 27.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-mediawiki-p02",
+   "kicker": "الشيفرة",
+   "kicker_en": "The code",
+   "title": "قاعدة شيفرة تنمو عضويًّا",
+   "title_en": "Organic growth",
+   "items": [
+    "اللغة اختيرت عام ألفين وواحد",
+    "والشيفرة نمت منذ ذلك الحين",
+    "وما زالت تتطوّر"
+   ],
+   "narration": "اختيرت لغة البرمجة لمحرّك المرحلة الثانية عام ألفين وواحد، ومنذ ذلك الحين نمت الشيفرة عضويًّا ولا تزال تتطوّر. ومعظم مطوّري المشروع متطوّعون يعملون في أوقاتهم، وهذا يفسّر كثيرًا من شكل الشيفرة: ما يهمّ أن يعمل الشيء اليوم، وأن يفهمه من يأتي غدًا.",
+   "duration": 26.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-mediawiki-p03",
+   "kicker": "الطلب",
+   "kicker_en": "A request",
+   "title": "نقطة دخول واحدة",
+   "title_en": "One entry point",
+   "items": [
+    "ملف واحد يستقبل معظم الطلبات",
+    "ثم يوجّهها إلى ما ينفّذها",
+    "والتخزين المؤقّت يسبق كل شيء"
+   ],
+   "narration": "يشكّل ملف واحد نقطة الدخول الرئيسة ويتولّى معظم الطلبات التي يعالجها الموقع. ويستقبل الطلب، ثم يوجّهه إلى الشيفرة التي تنفّذه، ثم يجمع الناتج ويعيده. وقبل ذلك كله يأتي التخزين المؤقّت، لأن الموقع يخدم صفحات يقرأها كثيرون ولا يعدّلها إلا قليل، وهذه النسبة هي ما يجعل التخزين المؤقّت أهمّ قرار في الأداء.",
+   "duration": 31.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-mediawiki-p04",
+   "kicker": "التوسيع",
+   "kicker_en": "Extending",
+   "title": "مستويات للتخصيص",
+   "title_en": "Levels of customisation",
+   "items": [
+    "مدير النظام يثبّت إضافات",
+    "والمطوّر يكتب امتدادًا",
+    "والمستخدم يعدّل صفحته"
+   ],
+   "narration": "توفّر المعمارية طرائق مختلفة لتخصيص البرمجية وتوسيعها على مستويات وصول مختلفة: يستطيع مدير النظام تثبيت إضافات جاهزة، ويستطيع المطوّر كتابة امتداد يضيف وظيفة، ويستطيع المستخدم تعديل صفحته بأدوات داخل الموقع. وتعدّد المستويات هو ما جعل موقعًا واحدًا يخدم مجتمعات بلغات وأعراف مختلفة.",
+   "duration": 26.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "aosabook-v2-mediawiki-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "",
+   "title_en": "Moodle",
+   "byline": "الفصل التالي · Moodle",
+   "url": "/book/aosabook/v2-moodle/index/",
+   "note": "معمارية تطبيقات المصادر المفتوحة — Amy Brown and Greg Wilson (CC BY 3.0) · الترجمة العربية · creativecommons.org/licenses/by/3.0",
+   "narration": "في الفصل التالي ننتقل إلى Moodle.",
+   "reveal_at": "auto",
+   "duration": 14,
+   "title_px": 80
+  }
+ ]
+}

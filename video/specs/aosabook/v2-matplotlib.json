@@ -1,0 +1,106 @@
+{
+ "id": "aosabook/v2-matplotlib",
+ "book": "aosabook",
+ "title": "matplotlib",
+ "head_left": "The Architecture of Open Source Applications (معمارية تطبيقات المصادر المفتوحة)",
+ "head_right": "Volume two · chapter by chapter (المجلد الثاني · فصلًا فصلًا)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/aosabook/v2-matplotlib--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "aosabook-v2-matplotlib-p01",
+   "kicker": "النشأة",
+   "kicker_en": "The origin",
+   "title": "هربًا من مفتاح حماية",
+   "title_en": "Free of a dongle",
+   "items": [
+    "حزمة مملوكة كانت لازمة للتحليل",
+    "ومفتاح حماية يقف في الطريق",
+    "فبُني البديل المفتوح"
+   ],
+   "narration": "تعود نشأة المكتبة إلى محاولة أحد مؤلّفيها للتحرّر هو وبقية باحثي الصرع لديه من حزمة برمجية مملوكة تُستخدم في تحليل التخطيط الكهربائي للدماغ، وكانت تعمل بمفتاح حماية. فبُني بديل مفتوح، ثم صار البديل أفضل من الأصل لأن من يستخدمه يستطيع أن يصلحه.",
+   "duration": 26.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-matplotlib-p02",
+   "kicker": "البنية",
+   "kicker_en": "Architecture",
+   "title": "كل شيء تحت كائن واحد",
+   "title_en": "Everything under one object",
+   "items": [
+    "كائن أعلى يحتوي الرسم كله",
+    "ويتولّى إدارة عناصره",
+    "فالرسم وحدة لا مجموعة قطع"
+   ],
+   "narration": "يُسمّى الكائن الأسمى الذي يحتوي جميع عناصر رسم معيّن ويتولّى إدارته اسمًا واحدًا، وهو وحدة العمل في المكتبة. ومن المهام المعمارية الجوهرية التي كان على المكتبة حلّها أن تجعل هذا الكائن قادرًا على الإدارة بلا أن يعرف كل تفصيل عن كل عنصر تحته.",
+   "duration": 26.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-matplotlib-p03",
+   "kicker": "التحويلات",
+   "kicker_en": "Transforms",
+   "title": "أنظمة إحداثيات كثيرة",
+   "title_en": "Many coordinate systems",
+   "items": [
+    "البيانات الخام في نظام",
+    "والمحاور في نظام آخر",
+    "والشاشة في ثالث"
+   ],
+   "narration": "تقضي المكتبة وقتًا طويلًا في تحويل الإحداثيات من نظام إلى آخر: قيم البيانات الخام، وفضاء المحاور، ومساحة الشاشة بالبكسل. وكل رسم يمرّ عبر هذه الأنظمة، فجودة هذه الطبقة تحدّد إن كان الرسم صحيحًا أم لا، وأكثر أخطاء المستخدمين تظهر هنا.",
+   "duration": 25.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-matplotlib-p04",
+   "kicker": "الاختبار",
+   "kicker_en": "Testing",
+   "title": "اختبارات صور لا وحدات",
+   "title_en": "Image regression",
+   "items": [
+    "لم تكن اختبارات الوحدة كثيرة",
+    "فكان كل خطأ يُضاف نص يعيده",
+    "ثم صارت الصور تُقارن آليًّا"
+   ],
+   "narration": "تاريخيًّا لم يكن للمكتبة عدد كبير من اختبارات الوحدة منخفضة المستوى. فإذا بُلِّغ عن خطأ فادح أُضيف نص برمجي لإعادة إنتاجه إلى مجلد من النصوص، ثم صار بالإمكان مقارنة الصورة الناتجة بصورة مرجعية آليًّا. والدرس أن اختبار الصورة هو ما يناسب مكتبة رسم، لا اختبار الدوال وحدها.",
+   "duration": 29.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "aosabook-v2-matplotlib-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "",
+   "title_en": "MediaWiki",
+   "byline": "الفصل التالي · MediaWiki",
+   "url": "/book/aosabook/v2-mediawiki/index/",
+   "note": "معمارية تطبيقات المصادر المفتوحة — Amy Brown and Greg Wilson (CC BY 3.0) · الترجمة العربية · creativecommons.org/licenses/by/3.0",
+   "narration": "في الفصل التالي ننتقل إلى MediaWiki.",
+   "reveal_at": "auto",
+   "duration": 14,
+   "title_px": 80
+  }
+ ]
+}

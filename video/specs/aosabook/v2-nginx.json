@@ -1,0 +1,106 @@
+{
+ "id": "aosabook/v2-nginx",
+ "book": "aosabook",
+ "title": "nginx",
+ "head_left": "The Architecture of Open Source Applications (معمارية تطبيقات المصادر المفتوحة)",
+ "head_right": "Volume two · chapter by chapter (المجلد الثاني · فصلًا فصلًا)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/aosabook/v2-nginx--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "aosabook-v2-nginx-p01",
+   "kicker": "لماذا",
+   "kicker_en": "Why",
+   "title": "التزامن العالي صار عاديًّا",
+   "title_en": "High concurrency",
+   "items": [
+    "الإنترنت انتشر في كل مكان",
+    "وعدد الطلبات في الثانية تضاعف",
+    "فالنموذج القديم لم يعد يكفي"
+   ],
+   "narration": "صار الإنترنت منتشرًا إلى حدّ بعيد وحاضرًا في كل مكان، بحيث يصعب تخيّل أنه لم يكن موجودًا على النحو الذي نعرفه اليوم قبل عقد من الزمن. ومع انتشاره صار على الخادم أن يخدم آلاف الاتصالات المتزامنة، لا عشرات، وهذا التغيّر في الحجم هو ما كشف عيوب النماذج القديمة.",
+   "duration": 30.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-nginx-p02",
+   "kicker": "المعمارية",
+   "kicker_en": "Architecture",
+   "title": "عملية أو خيط لكل اتصال",
+   "title_en": "One per connection",
+   "items": [
+    "النموذج القديم يحجز عملية لكل اتصال",
+    "والحجز يكلّف ذاكرة وسياقًا",
+    "فيتوقّف الخادم عند حدّ"
+   ],
+   "narration": "تنطوي النماذج التقليدية القائمة على العمليات أو الخيوط لمعالجة الاتصالات المتزامنة على معالجة كل اتصال عبر عملية أو خيط منفصل، مع حجب عند القراءة والكتابة. وهذا يعمل جيدًا حتى يزيد عدد الاتصالات، فيصير ثمن الحجز والتبديل أكبر من ثمن العمل نفسه، ويتوقّف الخادم عند حدّ لا علاقة له بقدرة الجهاز.",
+   "duration": 31.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-nginx-p03",
+   "kicker": "الإعداد",
+   "kicker_en": "Configuration",
+   "title": "إعداد قابل للتوسّع",
+   "title_en": "Scalable configuration",
+   "items": [
+    "نظام الإعداد جزء من التصميم",
+    "لا ملحق يُضاف لاحقًا",
+    "وكل وحدة تعرف إعدادها"
+   ],
+   "narration": "استُوحي نظام الإعداد من تجارب المؤلف مع خادم آخر، وكانت رؤيته الأساسية أن نظام إعداد قابل للتوسّع عنصر جوهري لأي خادم ويب. وقد وُوجهت صعوبات في ذلك، لأن الإعداد ليس ملفًّا يُقرأ مرة، بل لغة يكتب بها المدير سياسة الخادم كاملة، وكل وحدة فيها تعرف ما يخصّها منه.",
+   "duration": 30.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-nginx-p04",
+   "kicker": "الداخل",
+   "kicker_en": "Inside",
+   "title": "نواة ووحدات",
+   "title_en": "Core and modules",
+   "items": [
+    "النواة توفّر أساس الخادم",
+    "والوحدات تضيف وظائف",
+    "والفصل بينهما صارم"
+   ],
+   "narration": "تتألف الشيفرة الأساسية من نواة وعدد من الوحدات: النواة مسؤولة عن توفير أساس خادم الويب ووظائف الوكيل العكسي، والوحدات تضيف ما فوق ذلك. والفصل بينهما صارم لأن النواة تُكتب مرة ويُعاد استخدامها في كل تثبيت، والوحدة تُحمَّل بحسب ما يطلبه ملف الإعداد.",
+   "duration": 26.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "aosabook-v2-nginx-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "",
+   "title_en": "Open MPI",
+   "byline": "الفصل التالي · Open MPI",
+   "url": "/book/aosabook/v2-openmpi/index/",
+   "note": "معمارية تطبيقات المصادر المفتوحة — Amy Brown and Greg Wilson (CC BY 3.0) · الترجمة العربية · creativecommons.org/licenses/by/3.0",
+   "narration": "في الفصل التالي ننتقل إلى Open MPI.",
+   "reveal_at": "auto",
+   "duration": 14,
+   "title_px": 80
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "id": "aosabook/v2-oscar",
+ "book": "aosabook",
+ "title": "OSCAR",
+ "head_left": "The Architecture of Open Source Applications (معمارية تطبيقات المصادر المفتوحة)",
+ "head_right": "Volume two · chapter by chapter (المجلد الثاني · فصلًا فصلًا)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/aosabook/v2-oscar--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "aosabook-v2-oscar-p01",
+   "kicker": "البنية",
+   "kicker_en": "Structure",
+   "title": "نموذج ومشهد ومتحكّم",
+   "title_en": "MVC",
+   "items": [
+    "تطبيق ويب يعمل على خادم جافا",
+    "ويتبع نمط النموذج والمشهد والمتحكّم",
+    "والشيفرة القديمة تخالفه"
+   ],
+   "narration": "بصفته تطبيق ويب يعمل على خادم جافا، يتبع النظام عمومًا نمط تصميم النموذج والمشهد والمتحكّم، أي أن شيفرة النموذج تحمل البيانات، وشيفرة المشهد تعرض، وشيفرة المتحكّم تنسّق. لكن المشروع قديم نسبيًّا، ولهذا توجد أجزاء من الشيفرة تتجاهل هذا النمط تمامًا، وهي ما يجعل كل تعديل جديد يحتاج قراءة أكثر من ملف.",
+   "duration": 31.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-oscar-p02",
+   "kicker": "التاريخ",
+   "kicker_en": "History",
+   "title": "مستودع بلا فحص",
+   "title_en": "Unreviewed commits",
+   "items": [
+    "استُخدم مستودع قديم سنوات",
+    "وكان الإيداع بلا فحص",
+    "فتراكم ما يصعب تتبّعه"
+   ],
+   "narration": "جرى استخدام مستودع تحكّم بالإصدارات قديم طوال الجزء الأكبر من عمر المشروع، ولم تكن الإيداعات تُفحص عادةً من حيث الاتّساق، وكان من الممكن إيداع شيفرة لا تُصرَّف. وهذا ليس تفصيلًا إداريًّا: أثرُه ظاهر في الشيفرة اليوم، لأن من يبحث عن سبب تغيير لا يجد في السجل ما يدلّه.",
+   "duration": 30.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-oscar-p03",
+   "kicker": "الوصول",
+   "kicker_en": "Data access",
+   "title": "طرق كثيرة للبيانات",
+   "title_en": "Many ways in",
+   "items": [
+    "اتصال مباشر بقاعدة البيانات",
+    "وأصناف وصول للبيانات",
+    "وطرق أخرى بينهما"
+   ],
+   "narration": "عند تصفّح الشيفرة تلاحظ أن هناك طرقًا كثيرة مختلفة للوصول إلى قاعدة البيانات: اتصال مباشر عبر صنف، وأصناف وصول للبيانات، وطرق أخرى بينهما. وتعدّد الطرق نتيجة نمو المشروع على مدى سنوات بأيدي مطوّرين مختلفين، وثمنه أن كل تغيير في المخطّط يحتاج تعديل مواضع عدة.",
+   "duration": 27.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-oscar-p04",
+   "kicker": "الدروس",
+   "kicker_en": "Lessons",
+   "title": "قرارات الأمس تفسّر اليوم",
+   "title_en": "Yesterday's decisions",
+   "items": [
+    "المشروع قديم نسبيًّا",
+    "وقراراته السابقة تفسّر شكله",
+    "ومن يقرأ الشيفرة يحتاج تاريخها"
+   ],
+   "narration": "لا يخلو المشروع من نصيبه من المشكلات فيما يتعلّق بالتصميم العام، لكنه يقدّم مجموعة متكاملة من الميزات لا يجدها المستخدم في مكان آخر. والدرس الذي يقدّمه الفصل أن قرارات الأمس تفسّر شكل الشيفرة اليوم، وأن من يقرأ الشيفرة بلا تاريخها يحكم عليها ظلمًا، أو يكرّر خطأً قديمًا.",
+   "duration": 29.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "aosabook-v2-oscar-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "",
+   "title_en": "Processing.js",
+   "byline": "الفصل التالي · Processing.js",
+   "url": "/book/aosabook/v2-pjs/index/",
+   "note": "معمارية تطبيقات المصادر المفتوحة — Amy Brown and Greg Wilson (CC BY 3.0) · الترجمة العربية · creativecommons.org/licenses/by/3.0",
+   "narration": "في الفصل التالي ننتقل إلى Processing.js.",
+   "reveal_at": "auto",
+   "duration": 14,
+   "title_px": 80
+  }
+ ]
+}

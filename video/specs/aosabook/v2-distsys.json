@@ -1,0 +1,105 @@
+{
+ "id": "aosabook/v2-distsys",
+ "book": "aosabook",
+ "title": "Scalable Web Architecture and Distributed Systems (بنية الويب القابلة للتوسّع والأنظمة الموزّعة)",
+ "head_left": "The Architecture of Open Source Applications (معمارية تطبيقات المصادر المفتوحة)",
+ "head_right": "Volume two · chapter by chapter (المجلد الثاني · فصلًا فصلًا)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/aosabook/v2-distsys--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "aosabook-v2-distsys-p01",
+   "kicker": "المبادئ",
+   "kicker_en": "Principles",
+   "title": "وصل المستخدمين بموارد بعيدة",
+   "title_en": "Users to distant resources",
+   "items": [
+    "لا شيء سوى وصل المستخدم بموارد بعيدة",
+    "لكن الوصل يجعل كل شيء صعبًا",
+    "فالبيانات تفصل بين المستخدم والخدمة"
+   ],
+   "narration": "ما الذي يعنيه تمامًا بناء موقع أو تطبيق ويب قابل للتوسّع وتشغيله؟ على المستوى البدائي، لا شيء سوى وصل المستخدمين بموارد بعيدة عبر الإنترنت. لكن هذا الوصل البسيط في وصفه هو ما يجعل كل شيء صعبًا: الموارد محدودة، والمسافة تأخذ وقتًا، والفشل يقع دائمًا في مكان ما بين الطرفين.",
+   "duration": 30.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-distsys-p02",
+   "kicker": "الأساسيات",
+   "kicker_en": "The basics",
+   "title": "القطع ثم المفاضلات",
+   "title_en": "Pieces and trade-offs",
+   "items": [
+    "ما القطع المناسبة",
+    "وكيف تتلاءم معًا",
+    "وما المفاضلات الصحيحة"
+   ],
+   "narration": "فيما يتعلق ببنية الأنظمة، هناك أمور قليلة يجب مراعاتها: ما القطع المناسبة، وكيف تتلاءم هذه القطع معًا، وما هي المفاضلات الصحيحة. والاستثمار في فهم هذه الأسئلة قبل كتابة الشيفرة هو ما يفرّق بين نظام ينمو ونظام يُعاد بناؤه كلما زاد عدد مستخدميه.",
+   "duration": 26.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-distsys-p03",
+   "kicker": "توسّع البيانات",
+   "kicker_en": "Scaling data",
+   "title": "الجزء الصعب هو الوصول إلى البيانات",
+   "title_en": "The hard part",
+   "items": [
+    "معظم التطبيقات لا تخدم مستخدمًا واحدًا",
+    "فالبيانات تتضاعف قبل الحساب",
+    "وتوسّع الوصول هو المشكلة"
+   ],
+   "narration": "بعد الاعتبارات الجوهرية في تصميم الأنظمة الموزّعة يأتي الجزء الصعب: توسّع الوصول إلى البيانات. معظم تطبيقات الويب البسيطة تخدم أكثر من مستخدم، والبيانات تنمو أسرع من الحساب، فما ينجح على جهاز واحد يفشل حين تصير القراءة من عدة أماكن في وقت واحد، وهنا تُدفع المفاضلات كلها.",
+   "duration": 28.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-distsys-p04",
+   "kicker": "الخلاصة",
+   "kicker_en": "Conclusion",
+   "title": "تصميم ممتع ومفتوح",
+   "title_en": "Fun, and well served",
+   "items": [
+    "الوصول السريع إلى بيانات كثيرة",
+    "مسألة تصميم لا مسألة أدوات",
+    "والأدوات كثيرة ومتاحة"
+   ],
+   "narration": "إن تصميم أنظمة فعّالة ذات وصول سريع إلى كميات كبيرة من البيانات أمر ممتع، وهناك أدوات عظيمة تتيح جميع أنواع التطبيقات الجديدة. وقد غطّى الفصل أمثلة من الوحدات التي تُبنى منها هذه الأنظمة، والدرس أن الاختيار بينها قرار تصميم لا قرار شراء، وأن كل اختيار يشتري شيئًا ويبيع آخر.",
+   "duration": 30.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "aosabook-v2-distsys-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "هندسة إصدارات فَيرفُكس",
+   "title_en": "Firefox Release Engineering",
+   "byline": "الفصل التالي · هندسة إصدارات فَيرفُكس",
+   "url": "/book/aosabook/v2-ffreleng/index/",
+   "note": "معمارية تطبيقات المصادر المفتوحة — Amy Brown and Greg Wilson (CC BY 3.0) · الترجمة العربية · creativecommons.org/licenses/by/3.0",
+   "narration": "في الفصل التالي ننتقل إلى هندسة إصدارات Firefox.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

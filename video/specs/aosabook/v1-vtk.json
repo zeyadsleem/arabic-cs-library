@@ -1,0 +1,106 @@
+{
+ "id": "aosabook/v1-vtk",
+ "book": "aosabook",
+ "title": "VTK",
+ "head_left": "The Architecture of Open Source Applications (معمارية تطبيقات المصادر المفتوحة)",
+ "head_right": "Volume one · chapter by chapter (المجلد الأول · فصلًا فصلًا)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/aosabook/v1-vtk--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "aosabook-v1-vtk-p01",
+   "kicker": "ما هي",
+   "kicker_en": "What it is",
+   "title": "معالجة البيانات وتصويرها",
+   "title_en": "Process and render",
+   "items": [
+    "نظام واسع لمعالجة البيانات",
+    "وتحويلها إلى صورة",
+    "يُستخدم في مجالات كثيرة"
+   ],
+   "narration": "هذه الحزمة نظام برمجي واسع الاستخدام في معالجة البيانات وتصويرها. صُوّر في الأصل بوصفه نظامًا لتصوير البيانات العلمية، ويظنّ كثيرون ممن هم خارج هذا المجال أن التمثيل المرئي هو نوع من الرسم الجميل، والحقيقة أنه سلسلة تحويلات على البيانات نفسها قبل أن تُرسم، وأن النظام يعمل في الطب والهندسة لا في المختبرات فقط.",
+   "duration": 33.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v1-vtk-p02",
+   "kicker": "البنية",
+   "kicker_en": "Architecture",
+   "title": "خط أنابيب لا دالة واحدة",
+   "title_en": "A pipeline",
+   "items": [
+    "مصدر يقرأ البيانات",
+    "ومرشّحات تعالجها بالتدريج",
+    "ومصيِّر يرسم الناتج"
+   ],
+   "narration": "البنية التي بُني عليها النظام خط أنابيب: مصدر يقرأ البيانات، ثم مرشّحات تعالجها واحدًا بعد الآخر، ثم مصيِّر يحوّل الناتج إلى صورة. وكل قطعة في الخط تعرف مدخلها ومخرجها فقط، فيمكن إدخال مرشّح جديد بين قطعتين دون أن يعرف أحدهما بالآخر، وهذا هو ما يجعل النظام قابلًا للتوسّع عشرين سنة.",
+   "duration": 31.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v1-vtk-p03",
+   "kicker": "التغليف",
+   "kicker_en": "Wrapping",
+   "title": "واجهة واحدة لأدوات كثيرة",
+   "title_en": "One face, many tools",
+   "items": [
+    "النظام مبني بلغة نظامية",
+    "ومغلَّف بلغات أخرى",
+    "فيمكن استخدامه من حيث تعمل"
+   ],
+   "narration": "من المفاهيم العليا التي أثّرت كثيرًا في تطوير النظام واستخدامه فكرة المرفق: النظام مبني بلغة نظامية للأداء، لكنه مغلَّف بلغات أخرى عالية المستوى، فيستطيع الباحث أن يستخدمه من اللغة التي يعمل بها دون أن يكتب سطرًا بلغة نظامية. والتغليف هنا جزء من المعمارية لا إضافة عليها.",
+   "duration": 28.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v1-vtk-p04",
+   "kicker": "المراجعة",
+   "kicker_en": "Retrospective",
+   "title": "ثلاثون سنة من النمو",
+   "title_en": "Still growing",
+   "items": [
+    "أول سطر كتب عام ألف وتسعمئة وثلاثة وتسعين",
+    "والنظام ما زال ينمو",
+    "ووتيرة التطوير لم تهدأ"
+   ],
+   "narration": "كان هذا النظام ناجحًا إلى حدّ هائل، ومع أن أول سطر من شيفرته كُتب عام ألف وتسعمئة وثلاثة وتسعين، فإنه ما زال وقت كتابة الفصل ينمو بقوة، بل إن وتيرة التطوير فيه لم تتباطأ. وهذا نجاح يصعب تفسيره بجودة الشيفرة وحدها، وأقرب تفسير له أن البنية سمحت لكل فريق أن يضيف قطعة دون أن ينتظر غيره.",
+   "duration": 35.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "aosabook-v1-vtk-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "",
+   "title_en": "Battle for Wesnoth",
+   "byline": "الفصل التالي · Battle for Wesnoth",
+   "url": "/book/aosabook/v1-wesnoth/index/",
+   "note": "معمارية تطبيقات المصادر المفتوحة — Amy Brown and Greg Wilson (CC BY 3.0) · الترجمة العربية · creativecommons.org/licenses/by/3.0",
+   "narration": "في الفصل التالي ننتقل إلى معركة ويسنوث.",
+   "reveal_at": "auto",
+   "duration": 14,
+   "title_px": 80
+  }
+ ]
+}

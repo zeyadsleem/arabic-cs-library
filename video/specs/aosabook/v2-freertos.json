@@ -1,0 +1,106 @@
+{
+ "id": "aosabook/v2-freertos",
+ "book": "aosabook",
+ "title": "FreeRTOS",
+ "head_left": "The Architecture of Open Source Applications (معمارية تطبيقات المصادر المفتوحة)",
+ "head_right": "Volume two · chapter by chapter (المجلد الثاني · فصلًا فصلًا)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/aosabook/v2-freertos--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "aosabook-v2-freertos-p01",
+   "kicker": "التعريف",
+   "kicker_en": "Definitions",
+   "title": "مدمج ووقت حقيقي",
+   "title_en": "Embedded and real-time",
+   "items": [
+    "المدمج نظام مخصّص لوظيفة واحدة",
+    "والوقت الحقيقي ضمان زمن الاستجابة",
+    "لا مجرّد سرعة"
+   ],
+   "narration": "قد يعبّر المدمج والوقت الحقيقي عن أشياء مختلفة لمختلف الناس. النظام المدمج نظام حاسوبي مصمّم لينفّذ وظيفة محدّدة داخل جهاز أكبر، أما الوقت الحقيقي فيعني ضمان أن تستجيب المهمة في زمن محدّد، لا أن تكون سريعة فقط: استجابة في وقتها أهمّ من استجابة سريعة متأخّرة.",
+   "duration": 28.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-freertos-p02",
+   "kicker": "الحجم",
+   "kicker_en": "Size",
+   "title": "نواة صغيرة عن قصد",
+   "title_en": "Small on purpose",
+   "items": [
+    "النواة الدنيا ثلاثة ملفات مصدر",
+    "وأقل من تسعة آلاف سطر",
+    "لأن الذاكرة في الجهاز قليلة"
+   ],
+   "narration": "النظام تطبيق صغير نسبيًّا: لا تتجاوز نواته الدنيا ثلاثة ملفات مصدر وحفنة من ملفات الترويسة، بمجموع أقل قليلًا من تسعة آلاف سطر. والصغر هنا ليس تواضعًا بل شرط: الذاكرة في الجهاز المدمج قليلة، وكل سطر يُضاف يزاحم مساحة لا تتّسع أصلًا، فالصغر قرار معماري لا نتيجة.",
+   "duration": 28.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-freertos-p03",
+   "kicker": "الجدولة",
+   "kicker_en": "Scheduling",
+   "title": "أولوية وقائمة جاهزية",
+   "title_en": "Priority and ready list",
+   "items": [
+    "لكل مهمة أولوية يحدّدها المستخدم",
+    "والجدّاد يختار الأعلى جاهزية",
+    "فالزمن محدّد سلفًا"
+   ],
+   "narration": "لكل مهمة أولوية يعيّنها المستخدم بين أدنى أولوية وقيمة عليا يحدّدها الإعداد، والجدّاد يختار من قائمة الجاهزية المهمة الأعلى أولوية. وبهذا يصير سلوك النظام متوقّعًا: من يعرف أولويات مهامه يعرف ترتيب تنفيذها، وهذا ما يجعل ضمان الزمن ممكنًا في نظام بسيط.",
+   "duration": 25.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-freertos-p04",
+   "kicker": "البنى",
+   "kicker_en": "Structures",
+   "title": "قائمة وطابور تحت كل شيء",
+   "title_en": "Lists and queues",
+   "items": [
+    "القائمة أكثر بنية مستخدمة",
+    "والطابور يصل المهام بالمقاطعات",
+    "وبنيتان تكفيان"
+   ],
+   "narration": "بعد المهام تأتي القائمة بوصفها البنية الأكثر استخدامًا: يستخدمها النظام لمتابعة المهام لأغراض الجدولة ولأغراض أخرى كثيرة. ويتيح الطابور للمهام أن تتواصل وتتزامن فيما بينها، وتستخدمه روتينات خدمة المقاطعة أيضًا. وبهاتين البنيتين يُبنى نظام كامل بلا تعقيد إضافي.",
+   "duration": 23.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "aosabook-v2-freertos-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "",
+   "title_en": "GDB",
+   "byline": "الفصل التالي · GDB",
+   "url": "/book/aosabook/v2-gdb/index/",
+   "note": "معمارية تطبيقات المصادر المفتوحة — Amy Brown and Greg Wilson (CC BY 3.0) · الترجمة العربية · creativecommons.org/licenses/by/3.0",
+   "narration": "في الفصل التالي ننتقل إلى GDB.",
+   "reveal_at": "auto",
+   "duration": 14,
+   "title_px": 80
+  }
+ ]
+}

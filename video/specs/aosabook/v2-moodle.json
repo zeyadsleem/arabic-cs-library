@@ -1,0 +1,106 @@
+{
+ "id": "aosabook/v2-moodle",
+ "book": "aosabook",
+ "title": "Moodle",
+ "head_left": "The Architecture of Open Source Applications (معمارية تطبيقات المصادر المفتوحة)",
+ "head_right": "Volume two · chapter by chapter (المجلد الثاني · فصلًا فصلًا)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/aosabook/v2-moodle--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "aosabook-v2-moodle-p01",
+   "kicker": "التثبيت",
+   "kicker_en": "Installation",
+   "title": "ثلاثة أجزاء لا أكثر",
+   "title_en": "Three parts",
+   "items": [
+    "الشيفرة في مجلد لا يُكتب فيه",
+    "والبيانات في مكان آخر",
+    "وملف إعداد يربط بينهما"
+   ],
+   "narration": "يتألّف تثبيت النظام من ثلاثة أجزاء: الشيفرة، عادةً في مجلد على الخادم، ويجب ألّا يكون هذا المجلد قابلًا للكتابة، والبيانات التي يكتبها النظام، وملف إعداد يربط بينهما. والتقسيم بسيط عن قصد، لأن من يثبّت النظام معلّم لا مدير أنظمة، وكل خطوة إضافية هي فرصة لخطأ.",
+   "duration": 28.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-moodle-p02",
+   "kicker": "الصلاحيات",
+   "kicker_en": "Permissions",
+   "title": "سؤال واحد قبل كل عمل",
+   "title_en": "One question",
+   "items": [
+    "هل يملك المستخدم صلاحية هذا؟",
+    "والجواب من نظام أدوار",
+    "والشيفرة لا تعرف التفاصيل"
+   ],
+   "narration": "يبيّن الفصل بسطرين من الشيفرة كيف يُتحقّق من أن المستخدم يملك صلاحية فعل شيء. من وجهة نظر المطوّر تبدو الواجهة البرمجية بسيطة: سؤال واحد عن صلاحية بعينها في سياق بعينه. وتحت السؤال يعيش نظام أدوار كامل يعرف من يملك ماذا وأين، ولا تحتاج الشيفرة التي تسأل إلى معرفة شيء من ذلك.",
+   "duration": 31.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-moodle-p03",
+   "kicker": "المخرجات",
+   "kicker_en": "Output",
+   "title": "كائنان عامّان للصفحة",
+   "title_en": "Two globals",
+   "items": [
+    "كائن للصفحة وكائن للإخراج",
+    "والصفحة تعرف سياقها",
+    "والإخراج يعرف كيف يرسم"
+   ],
+   "narration": "تُعالَج المخرجات أساسًا عبر كائنين عامّين: كائن الصفحة الذي يعرف سياق الصفحة الحالية ومن يشاهدها، وكائن الإخراج الذي يعرف كيف يرسم العناصر في القالب. واستخدام كائنين عامّين قرار قديم في المشروع، وله ثمنه: يجعل الشيفرة أقصر، ويجعل تتبّع من عدّل ماذا أصعب.",
+   "duration": 26.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-moodle-p04",
+   "kicker": "الدروس",
+   "kicker_en": "Lessons",
+   "title": "نظام نتج عن بحث تربوي",
+   "title_en": "From research",
+   "items": [
+    "بدأ مشروعًا بحثيًّا",
+    "فيتيح بيداغوجيا ولا يفرضها",
+    "والمرونة هي الفكرة"
+   ],
+   "narration": "من الجوانب المثيرة في العمل على النظام أنه نتج عن مشروع بحثي. فهو يتيح، من دون أن يفرض، بيداغوجيا البنّاء الاجتماعي: يمكن للمعلّم أن يبني مقرّره على المشاركة والاكتشاف، ويمكنه أيضًا أن يستخدمه كأرشيف صفحات. والمرونة هنا مقصودة، لأن الفرض كان سيجعله أداة لفكرة واحدة.",
+   "duration": 28.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "aosabook-v2-moodle-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "",
+   "title_en": "nginx",
+   "byline": "الفصل التالي · nginx",
+   "url": "/book/aosabook/v2-nginx/index/",
+   "note": "معمارية تطبيقات المصادر المفتوحة — Amy Brown and Greg Wilson (CC BY 3.0) · الترجمة العربية · creativecommons.org/licenses/by/3.0",
+   "narration": "في الفصل التالي ننتقل إلى nginx.",
+   "reveal_at": "auto",
+   "duration": 14,
+   "title_px": 80
+  }
+ ]
+}

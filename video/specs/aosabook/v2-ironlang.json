@@ -1,0 +1,106 @@
+{
+ "id": "aosabook/v2-ironlang",
+ "book": "aosabook",
+ "title": "The Dynamic Language Runtime and the Iron Languages (بيئة تشغيل اللغات الديناميكية ولغات Iron)",
+ "head_left": "The Architecture of Open Source Applications (معمارية تطبيقات المصادر المفتوحة)",
+ "head_right": "Volume two · chapter by chapter (المجلد الثاني · فصلًا فصلًا)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/aosabook/v2-ironlang--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "aosabook-v2-ironlang-p01",
+   "kicker": "التاريخ",
+   "kicker_en": "History",
+   "title": "من آلة افتراضية إلى أخرى",
+   "title_en": "From one VM to another",
+   "items": [
+    "بدأ بتنفيذ لغة على آلة افتراضية",
+    "ثم انتقل إلى بيئة أخرى",
+    "فاحتاج أساسًا مشتركًا"
+   ],
+   "narration": "يبدأ تاريخ هذه اللغات عام ألفين وثلاثة، حين كتب أحدهم تنفيذًا للغة بايثون من أجل آلة جافا الافتراضية. ثم انتقل الجهد إلى بيئة تشغيل أخرى، فاحتاج الفريق إلى أساس مشترك تحت التنفيذين، لا إلى إعادة كتابة كل لغة وحدها فوق كل منصّة.",
+   "duration": 26.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-ironlang-p02",
+   "kicker": "المبادئ",
+   "kicker_en": "Principles",
+   "title": "وقت تشغيل بُني للأنواع الثابتة",
+   "title_en": "Built for static types",
+   "items": [
+    "الأنواع مغروسة في وقت التشغيل",
+    "ومن افتراضاته أنها لا تتغيّر",
+    "واللغات الديناميكية تخالفه"
+   ],
+   "narration": "صُمِّم وقت التشغيل الأصلي مراعاةً للغات المُنمَّطة ساكنًا: معرفة الأنواع مغروسة في عمقه، ومن افتراضاته الأساسية أن تلك الأنواع لا تتغيّر، وأن المتغيّر لا يبدّل نوعه. أما اللغات الديناميكية فتعيش على تغيّر النوع، فكان لا بدّ من طبقة تُصلح هذا الافتراض دون هدم وقت التشغيل.",
+   "duration": 28.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-ironlang-p03",
+   "kicker": "الأشجار",
+   "kicker_en": "Trees",
+   "title": "شجرة تعبير مستقلة عن اللغة",
+   "title_en": "Language-neutral trees",
+   "items": [
+    "البرنامج يُمثَّل شجرة تعبيرات",
+    "في صورة أدنى مستقلة عن اللغة",
+    "ويمكن التلاعب بها وقت التشغيل"
+   ],
+   "narration": "شجرة التعبير تمثيل لبرنامج يمكن التلاعب به في وقت التشغيل، لكن في صورة أدنى ومستقلة عن اللغة. وهي ما يجعل اللغات المختلفة تتشارك التنفيذ: كل لغة تحلّل شيفرتها على طريقتها، ثم تُخرج شجرة، فيعمل عليها المحرّك نفسه الذي تعمل عليه غيرها من اللغات.",
+   "duration": 26.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-ironlang-p04",
+   "kicker": "الدروس",
+   "kicker_en": "Lessons",
+   "title": "منصّة محايدة اللغة",
+   "title_en": "A neutral platform",
+   "items": [
+    "المنصّة تخدم لغات كثيرة",
+    "فوق وقت تشغيل ساكن",
+    "والتقنيات نفسها تخدم غيرها"
+   ],
+   "narration": "المشروع مثال مفيد على منصّة محايدة اللغة للغات الديناميكية مبنية فوق وقت تشغيل ساكن. والتقنيات التي يستخدمها لتحقيق شيفرة ديناميكية عالية الأداء صعبة، لكنها ليست خاصة به: مواقع الاستدعاء وأشجار التعبيرات وبروتوكول الكائنات الوصفية يمكن أن تخدم أي لغة تُضاف لاحقًا.",
+   "duration": 25.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "aosabook-v2-ironlang-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "",
+   "title_en": "ITK",
+   "byline": "الفصل التالي · ITK",
+   "url": "/book/aosabook/v2-itk/index/",
+   "note": "معمارية تطبيقات المصادر المفتوحة — Amy Brown and Greg Wilson (CC BY 3.0) · الترجمة العربية · creativecommons.org/licenses/by/3.0",
+   "narration": "في الفصل التالي ننتقل إلى ITK.",
+   "reveal_at": "auto",
+   "duration": 14,
+   "title_px": 80
+  }
+ ]
+}

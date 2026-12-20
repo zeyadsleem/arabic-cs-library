@@ -1,0 +1,106 @@
+{
+ "id": "aosabook/v1-violet",
+ "book": "aosabook",
+ "title": "Violet",
+ "head_left": "The Architecture of Open Source Applications (معمارية تطبيقات المصادر المفتوحة)",
+ "head_right": "Volume one · chapter by chapter (المجلد الأول · فصلًا فصلًا)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/aosabook/v1-violet--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "aosabook-v1-violet-p01",
+   "kicker": "لماذا وُجد",
+   "kicker_en": "Why it exists",
+   "title": "رسم مخططات بأقل متاعب",
+   "title_en": "Diagrams with little fuss",
+   "items": [
+    "محرّر خفيف لرسوم التصميم",
+    "معدّ للطلبة والمعلّمين",
+    "لا للمهندسين المحترفين"
+   ],
+   "narration": "هذا المحرّر محرّر رسوم تصميم خفيف الوزن، معدّ للطلبة والمعلّمين والمؤلّفين الذين يحتاجون إلى إنتاج مخططات بسيطة بسرعة. تعلّمه واستعماله سهلان إلى حدّ بعيد، ولا يطمح إلى ما تطمح إليه أدوات المهندسين المحترفين، ولهذا لا يفرض على مستخدمه أن يتعلّم لغة أداة كاملة قبل أن يرسم أول شكل.",
+   "duration": 30.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v1-violet-p02",
+   "kicker": "الإطار",
+   "kicker_en": "The framework",
+   "title": "إطار رسم تحته المحرّر",
+   "title_en": "A graph framework underneath",
+   "items": [
+    "عقد وحواف بأشكال حرة",
+    "والإطار يعرض ويحرّر",
+    "والمحرّر يستخدمه لا يكرّره"
+   ],
+   "narration": "يعتمد المحرّر على إطار عام لتحرير الرسوم البيانية، قادر على عرض وتحرير عقد وحواف بأشكال اعتباطية. ومحرّر الرسوم نفسه عقد للأصناف وعقد للعلاقات بينها، لكن الإطار لا يعرف شيئًا عن الرسوم، فكل ما يفعله أن يعرض عقدة ويحرّكها ويصل بينها بحافة، وهذا الفصل هو ما يجعل الإطار قابلًا لإعادة الاستخدام.",
+   "duration": 31.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v1-violet-p03",
+   "kicker": "الحفظ",
+   "kicker_en": "Persistence",
+   "title": "الحفظ صيغة يفهمها غيرك",
+   "title_en": "A format others can read",
+   "items": [
+    "الملف يُحفظ ثم يُعاد تحميله",
+    "والصيغة القياسية كانت ثقيلة",
+    "فاختيرت صيغة أبسط"
+   ],
+   "narration": "مثل أي برنامج تحرير، يجب أن يحفظ إبداعات المستخدم في ملف ثم يعيد تحميلها لاحقًا. وقد نظر المؤلف في المواصفة القياسية لتبادل الرسوم فوجدها مصمّمة لتبادل شامل بين أدوات كبيرة، ثقيلة على أداة خفيفة كهذه، فاختار صيغة أبسط تُقرأ وتُكتب بسهولة، ولو خسر بعض ما تحمله المواصفة.",
+   "duration": 29.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v1-violet-p04",
+   "kicker": "الدروس",
+   "kicker_en": "Lessons",
+   "title": "حاجة غير ملبّاة تصنع أداة",
+   "title_en": "An unmet need",
+   "items": [
+    "وُلد من حاجة لم تكن ملبّاة",
+    "والتنازلات كانت مقصودة",
+    "والبساطة هي الميزة"
+   ],
+   "narration": "مثل كثير من مشاريع المصادر المفتوحة، وُلد هذا المحرّر من حاجة لم تكن ملبّاة: رسم مخططات بسيطة بأقل قدر من المتاعب. والتنازلات التي اتخذها المشروع كانت مقصودة لا عجزًا: ترك الميزات الكبيرة لأدوات أخرى، واشترى بذلك سرعة التعلّم، فصار الأداة التي يستعملها من لا يريد أن يتعلّم أداة.",
+   "duration": 30.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "aosabook-v1-violet-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "",
+   "title_en": "VisTrails",
+   "byline": "الفصل التالي · VisTrails",
+   "url": "/book/aosabook/v1-vistrails/index/",
+   "note": "معمارية تطبيقات المصادر المفتوحة — Amy Brown and Greg Wilson (CC BY 3.0) · الترجمة العربية · creativecommons.org/licenses/by/3.0",
+   "narration": "في الفصل التالي ننتقل إلى VisTrails.",
+   "reveal_at": "auto",
+   "duration": 14,
+   "title_px": 80
+  }
+ ]
+}

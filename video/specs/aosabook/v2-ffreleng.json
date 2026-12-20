@@ -1,0 +1,106 @@
+{
+ "id": "aosabook/v2-ffreleng",
+ "book": "aosabook",
+ "title": "Firefox Release Engineering (هندسة إصدارات فَيرفُكس)",
+ "head_left": "The Architecture of Open Source Applications (معمارية تطبيقات المصادر المفتوحة)",
+ "head_right": "Volume two · chapter by chapter (المجلد الثاني · فصلًا فصلًا)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/aosabook/v2-ffreleng--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "aosabook-v2-ffreleng-p01",
+   "kicker": "قبل أن تبدأ",
+   "kicker_en": "Before you start",
+   "title": "انظر تسع طرق قبل الإصدار",
+   "title_en": "Look before you leap",
+   "items": [
+    "كلما زادت شهرة المتصفّح",
+    "زاد ثمن خطأ في الإصدار",
+    "فالتخطيط قبل الأتمتة"
+   ],
+   "narration": "عندما بدأ الفريق مشروع تحسين عملية إصدار المتصفّح، انطلق من قناعة بأنه كلما ازدادت شهرته زاد عدد من يتأثّر بخطأ في الإصدار. فكان القرار أن يُنظر في العملية من كل جهة قبل أن تُؤتمت، لأن أتمتة عملية سيئة تُنتج أخطاءً أسرع لا جودة أعلى.",
+   "duration": 27.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-ffreleng-p02",
+   "kicker": "القرار",
+   "kicker_en": "The decision",
+   "title": "شخص واحد يقول ابدأ البناء",
+   "title_en": "One says go",
+   "items": [
+    "يُعيَّن منسّق واحد للإصدار",
+    "وهو من يعلن بدء البناء",
+    "فالمسؤولية لا تتوزّع"
+   ],
+   "narration": "قبل بدء الإصدار يُعيَّن شخص واحد يتولّى مسؤولية تنسيق الإصدار بأكمله، وهو من يعلن الانتقال إلى البناء. وقد يبدو هذا مخالفًا لروح العمل الجماعي، لكنه في عملية حرجة كهذه يمنع الحالة الأسوأ: أن يظنّ كل طرف أن غيره أعلن، فلا يعلن أحد، أو أن يبدأ اثنان في وقتين مختلفين.",
+   "duration": 30.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-ffreleng-p03",
+   "kicker": "السلسلة",
+   "kicker_en": "The chain",
+   "title": "وسم ثم بناء ثم توقيع",
+   "title_en": "Tag, build, sign",
+   "items": [
+    "الوسم الآلي يسبق البناء",
+    "وإعادة حزم التعريب تأتي بعده",
+    "والتوقيع يجعل البناء موثوقًا"
+   ],
+   "narration": "بعد قرار البدء يجري الوسم آليًّا، ثم تُبنى الملفات وتُرفع، ثم تُطلق مهامّ إعادة حزم التعريب التي تأخذ البناء وتضع فيه لغة بعينها. ثم يأتي التوقيع الرقمي، وهو ما يجعل المستخدم متأكدًا أن النسخة التي نزّلها هي البناء غير المعدّل، لا نسخة أعاد أحد تجميعها في الطريق.",
+   "duration": 29.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-ffreleng-p04",
+   "kicker": "الدروس",
+   "kicker_en": "Lessons",
+   "title": "المشكلة ليست تقنية وحدها",
+   "title_en": "Not only technical",
+   "items": [
+    "إغراء مهندس البرمجيات أن يقفز إلى الحل",
+    "لكن الإصدار يمسّ مجالات غير تقنية",
+    "فالتنسيق جزء من التصميم"
+   ],
+   "narration": "إغراء مهندس البرمجيات أن يقفز مباشرة إلى حلّ ما يراه مشكلة تقنية فورية وواضحة. لكن هندسة الإصدارات تمتدّ عبر مجالات مختلفة، تقنية وغير تقنية، من الإعلان إلى التوقيع إلى إبلاغ الفرق. والدرس أن جزءًا كبيرًا من العمل هو التنسيق نفسه، وأن تصميم العملية يسبق تصميم الأداة.",
+   "duration": 28.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "aosabook-v2-ffreleng-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "",
+   "title_en": "FreeRTOS",
+   "byline": "الفصل التالي · FreeRTOS",
+   "url": "/book/aosabook/v2-freertos/index/",
+   "note": "معمارية تطبيقات المصادر المفتوحة — Amy Brown and Greg Wilson (CC BY 3.0) · الترجمة العربية · creativecommons.org/licenses/by/3.0",
+   "narration": "في الفصل التالي ننتقل إلى FreeRTOS.",
+   "reveal_at": "auto",
+   "duration": 14,
+   "title_px": 80
+  }
+ ]
+}
