@@ -1,0 +1,116 @@
+{
+  "id": "kinney/react-performance--concurrent-react-scheduling",
+  "book": "kinney",
+  "title": "Concurrent React Scheduling (جدولة React المتزامنة)",
+  "head_left": "React Performance (أداء React)",
+  "head_right": "Concurrent React Scheduling",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/react-performance--concurrent-react-scheduling.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-react-performance--concurrent-react-scheduling-p01",
+      "kicker": "التحوّل",
+      "kicker_en": "The shift",
+      "items": [
+        "إيقاف العمل واستئنافه",
+        "فلا يُحجب الخيط الرئيسي",
+        "والتطبيق يبقى مستجيبًا"
+      ],
+      "title": "لم يعد التصيير طريقًا واحدًا",
+      "title_en": "Rendering is no longer a single lane",
+      "narration": "قدّمت React ثمانية عشر ميزات متزامنة تغيّر جذريًّا طريقة معالجة التحديثات. فبدلًا من حجب الخيط الرئيسي حتى يُصيّر كل مكوّن، يستطيع React الآن إيقاف العمل مؤقتًا واستئنافه، فيبقى تطبيقك مستجيبًا حتى أثناء العمليات المكلفة. والأمر لا يتعلّق فقط بجعل الأمور أسرع، بل بجعل الأمور الصحيحة سريعة وبضمان ألا تبدو تفاعلات المستخدم بطيئة أبدًا.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-react-performance--concurrent-react-scheduling-p02",
+      "kicker": "قبل",
+      "kicker_en": "Before",
+      "items": [
+        "مسار واحد لا يتوقّف",
+        "ومكوّن ثقيل يجمّد الكل",
+        "مئتا مللي ثانية من التجمّد"
+      ],
+      "title": "ما كان يحدث قبل الميزات المتزامنة",
+      "title_en": "What used to happen",
+      "narration": "قبل الميزات المتزامنة كان تصيير React أشبه بطريق بمسار واحد: فبمجرد أن يبدأ التصيير لا يستطيع التوقّف حتى تكتمل شجرة المكوّنات بأكملها. وإن كان لديك مكوّن ثقيل يستغرق تصييره مئتي مللي ثانية، تجمّدت واجهتك بأكملها طوال هذه المدة، ولا شيء يستجيب فيها.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-react-performance--concurrent-react-scheduling-p03",
+      "kicker": "بعد",
+      "kicker_en": "After",
+      "items": [
+        "تقسيم الزمن",
+        "وجدولة قائمة على الأولوية",
+        "ومقاطعة الأدنى عند وصول الأعلى"
+      ],
+      "title": "مرور ذكي متعدد المسارات",
+      "title_en": "Smart multi-lane traffic",
+      "narration": "يقدّم المُجدوِل المتزامن تقسيم الزمن والجدولة القائمة على الأولوية. تخيّل الأمر كترقية من طريق بمسار واحد إلى نظام مرور ذكي متعدد المسارات، له قواعد أولوية، وقدرة على إيقاف حركة الأولوية الأدنى عند حاجة مركبات الطوارئ إلى المرور. فالمُجدوِل يقاطع العمل ذا الأولوية الأدنى عند وصول عمل أعلى، فيبقى تطبيقك مستجيبًا.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-react-performance--concurrent-react-scheduling-p04",
+      "kicker": "الرؤية",
+      "kicker_en": "The insight",
+      "items": [
+        "ليست كل التحديثات سواء",
+        "نقرة الزرّ تريد استجابة فورية",
+        "وتحديث رسم يمكن أن ينتظر"
+      ],
+      "title": "تراتب الأولويات",
+      "title_en": "The priority order",
+      "narration": "الرؤية الجوهرية أن ليست كل التحديثات سواء. فالمستخدم الذي ينقر زرًّا يتوقّع استجابة فورية، بينما يمكن أن ينتظر تحديث تصوّر بياني بضع مللي ثانية. ويستخدم المُجدوِل هذا التراتب من الأولويات، وهو ما يجعل التعاون ممكنًا: تكتب مكوّنات تتعاون مع النظام بدل أن تصارعه.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-react-performance--concurrent-react-scheduling-p05",
+      "kicker": "التطبيق",
+      "kicker_en": "In practice",
+      "items": [
+        "الانتقالات أوضح أداة",
+        "تعلّم تحديثًا أنه غير عاجل",
+        "فتقاطعه أعمال أهم"
+      ],
+      "title": "الانتقالات",
+      "title_en": "Transitions",
+      "narration": "الطريقة العملية الأكثر نفعًا للاستفادة من المُجدوِل هي الانتقالات: فالانتقال يعلّم تحديثًا بأنه غير عاجل، ما يتيح لـ React مقاطعته لأجل عمل أهم. وبها تنتقل من فهم النظرية إلى تغيير سلوك واجهتك فعلًا، وأنت تعرف أي تحديث يستحق أن يُقاطع وأي تحديث لا.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-react-performance--concurrent-react-scheduling-p06",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "أداء useActionState",
+      "title_en": "useActionState Performance",
+      "title_px": 62,
+      "byline": "القسم التالي · أداء useActionState",
+      "url": "/book/kinney/react-performance/useactionstate-performance/",
+      "note": "React Performance — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "بعد الجدولة تأتي أدوات الانتقال في الاستخدام اليومي، ثم أداء حالة الإجراء.",
+      "reveal_at": "auto"
+    }
+  ]
+}

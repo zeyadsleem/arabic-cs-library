@@ -1,0 +1,101 @@
+{
+  "id": "kinney/react-performance--usedeferredvalue-patterns",
+  "book": "kinney",
+  "title": "useDeferredValue Patterns (أنماط useDeferredValue)",
+  "head_left": "React Performance (أداء React)",
+  "head_right": "useDeferredValue Patterns",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/react-performance--usedeferredvalue-patterns.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-react-performance--usedeferredvalue-patterns-p01",
+      "kicker": "الألم",
+      "kicker_en": "The pain",
+      "items": [
+        "بحث في قائمة ضخمة",
+        "كل حرف يطلق عملية مكلفة",
+        "فتبدو الواجهة خرقاء"
+      ],
+      "title": "حقل إدخال يتعلّق لجزء من الثانية",
+      "title_en": "An input that hangs for a moment",
+      "narration": "بنيت مكوّن بحث يرشّح قائمة ضخمة من المنتجات، ويبدأ مستخدموك في كتابة اسم منتج فيلاحظون فورًا أن حقل الإدخال يبدو بطيئًا، فكل ضغطة مفتاح تكاد تتعلّق لجزء من الثانية. إذ تنهال على خيط واجهة المستخدم عمليات مكلفة تُطلق مع كل تغيير حرف، فتبدو واجهتك التي كانت سريعة خرقاء.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-react-performance--usedeferredvalue-patterns-p02",
+      "kicker": "الحلّ",
+      "kicker_en": "The fix",
+      "items": [
+        "العاجل أولًا",
+        "والثقيل حين يتوفّر وقت",
+        "بلا تأجيل ثابت"
+      ],
+      "title": "قيمة مؤجَّلة تتكيّف",
+      "title_en": "A value that adapts",
+      "narration": "هنا يأتي الخطّاف كحلّ أنيق لإبقاء التحديثات عالية الأولوية مستجيبة مع السماح للتحديثات الأدنى أولوية بالحدوث عندما يتوفّر للمتصفح دورات فائضة. اعتبره طريقة واجهتك في القول: عالج الأمور العاجلة أولًا، وتولَّ العمل الثقيل حين يتوفّر الوقت. وخلافًا للتخميد الذي يؤجّل التحديثات مدة زمنية ثابتة، فهو متكيّف: لا يؤجّل إلا عندما يكون React مشغولًا بعمل أهم، وحين يكون تطبيقك خاملًا تتحدّث القيم المؤجَّلة فورًا.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-react-performance--usedeferredvalue-patterns-p03",
+      "kicker": "النمط",
+      "kicker_en": "The pattern",
+      "items": [
+        "قيمة فورية للكتابة",
+        "وقيمة مؤجَّلة للحساب",
+        "فلا يتعارضان"
+      ],
+      "title": "قيمتان من مصدر واحد",
+      "title_en": "Two values from one source",
+      "narration": "في النمط الأساسي، عندما تكتب بسرعة يتحدّث النص فورًا فيبقى حقل الإدخال مستجيبًا، أما القيمة المؤجَّلة فلا تتحدّث إلا حين يقرّر React أن ذلك آمن دون حجب تحديثات أكثر إلحاحًا. ويحصل حساب البحث المكلف على القيمة المؤجَّلة، فلا يتعارض مع الكتابة، فيرى المستخدم حرفه يظهر في الوقت الذي يكتبه فيه.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-react-performance--usedeferredvalue-patterns-p04",
+      "kicker": "الشرط",
+      "kicker_en": "The condition",
+      "items": [
+        "اقرنه بحفظ النتائج",
+        "وإلا أعيد التصيير كل تغيير",
+        "فذهبت الفائدة سدًى"
+      ],
+      "title": "لا يفيد وحده",
+      "title_en": "It does not work alone",
+      "narration": "نصيحة يجب أن تُقال صريحة: اقرن هذا الخطّاف دائمًا بحفظ النتائج أو بحفظ الدوال، وإلا فستظل مكوّناتك تُعاد للتصيير مع كل تغيير فتذهب الفائدة سدًى. فالتأجيل يؤجّل القيمة، لكنه لا يمنع إعادة الحساب إن كان الحساب نفسه يجري في كل تصيير بلا حفظ.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-react-performance--usedeferredvalue-patterns-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "أداء useActionState",
+      "title_en": "useActionState Performance",
+      "title_px": 62,
+      "byline": "القسم التالي · أداء useActionState",
+      "url": "/book/kinney/react-performance/useactionstate-performance/",
+      "note": "React Performance — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "من القيمة المؤجَّلة إلى حالة الإجراء: كيف تُقاس تكلفتها.",
+      "reveal_at": "auto"
+    }
+  ]
+}

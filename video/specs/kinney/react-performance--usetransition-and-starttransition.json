@@ -1,0 +1,101 @@
+{
+  "id": "kinney/react-performance--usetransition-and-starttransition",
+  "book": "kinney",
+  "title": "useTransition and startTransition (دليل useTransition وstartTransition)",
+  "head_left": "React Performance (أداء React)",
+  "head_right": "useTransition and startTransition",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/react-performance--usetransition-and-starttransition.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-react-performance--usetransition-and-starttransition-p01",
+      "kicker": "الفكرة",
+      "kicker_en": "The idea",
+      "items": [
+        "تحديثات أقل إلحاحًا",
+        "لا تحجب الأهم منها",
+        "كإدارة مرور بمسارات"
+      ],
+      "title": "تعليم التحديث أنه غير عاجل",
+      "title_en": "Marking an update as not urgent",
+      "narration": "قدّمت React ثمانية عشر ميزات متزامنة تساعد في إبقاء تطبيقك مستجيبًا حتى أثناء أداء عمل مكلف. وفي قلب ذلك يكمن مفهوم الانتقالات: تعليم بعض التحديثات بأنها أقل إلحاحًا حتى لا تُحجب التحديثات الأهم، مثل الاستجابة لإدخال المستخدم. تخيّل الأمر كإدارة مرور: مسارات سريعة للتحديثات العاجلة، ومسارات عادية لكل ما سواها.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-react-performance--usetransition-and-starttransition-p02",
+      "kicker": "المشكلة",
+      "kicker_en": "The problem",
+      "items": [
+        "مربع بحث يرشّح قائمة كبيرة",
+        "كل ضغطة مفتاح ترشيح مكلف",
+        "فيبدو الحقل بطيئًا"
+      ],
+      "title": "حقل إدخال يتلعثم",
+      "title_en": "A stuttering input",
+      "narration": "لنفهم ما الذي نحلّه: مكوّن بحث يرشّح قائمة كبيرة. وعندما تكتب في مربع البحث تُطلق كل ضغطة مفتاح عملية ترشيح مكلفة تحجب واجهة المستخدم، ويبدو حقل الإدخال بطيئًا لأن React لا يستطيع تحديث قيمته حتى يكتمل الترشيح. وهذه ليست التجربة السلسة التي يتوقّعها مستخدموك.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-react-performance--usetransition-and-starttransition-p03",
+      "kicker": "الحلّ",
+      "kicker_en": "The fix",
+      "items": [
+        "تحديث فوري للنص",
+        "وتحديث مؤجَّل للنتائج",
+        "فتبقى الكتابة مستجيبة"
+      ],
+      "title": "نصفان: فوري ومؤجَّل",
+      "title_en": "Two halves: immediate and deferred",
+      "narration": "يمنحك الخطّاف طريقة لتعليم تحديثات بأنها انتقالات، أي تحديثات غير عاجلة يمكن أن يقاطعها عمل أهم. وما يجري أن تحديث النص يعمل تزامنيًّا فتبقى الكتابة مستجيبة، بينما يجري الترشيح المكلف في الخلفية، فيبقى تطبيقك تفاعليًّا أثناء الحسابات الثقيلة بدل أن يتجمّد.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-react-performance--usetransition-and-starttransition-p04",
+      "kicker": "الاختيار",
+      "kicker_en": "Choosing",
+      "items": [
+        "الخطّاف حين تحتاج حالة",
+        "والدالة حين لا تحتاجها",
+        "وكلاهما للعمل غير العاجل"
+      ],
+      "title": "أيّهما تستخدم",
+      "title_en": "Which one to use",
+      "narration": "لكل من الخطّاف والدالة الدور نفسه، والفرق أن الخطّاف يعطيك حالة الانتقال لتعرف أن العمل جارٍ فتظهر مؤشّرًا أو تعطّل زرًّا، والدالة تكفي حين لا تحتاج تلك الحالة. وكلاهما لا يفيد إن غلّفت به عملًا عاجلًا، فالانتقال تعليم للنظام أيّ عمل يُقاطَع، لا مفتاح سحري لتسريع العمل نفسه.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-react-performance--usetransition-and-starttransition-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "أداء useActionState",
+      "title_en": "useActionState Performance",
+      "title_px": 62,
+      "byline": "القسم التالي · أداء useActionState",
+      "url": "/book/kinney/react-performance/useactionstate-performance/",
+      "note": "React Performance — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "ثم ننتقل من الانتقالات إلى حالة الإجراء وأدائها.",
+      "reveal_at": "auto"
+    }
+  ]
+}
