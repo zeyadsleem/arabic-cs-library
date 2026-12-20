@@ -1058,11 +1058,20 @@ def main(argv=None):
     assert_mux_outputs(video_path, poster_path)
     publish_assets(spec, poster_path, video_path)
 
+    # The paragraph span is the speech, not the scene. `durations` is the clip plus the
+    # scene's hold (tail_for on the last scene, LEAD on the first), so spreading the
+    # sentences across it put the closing sentence at the far end of the hold: on
+    # mit-6100l lecture-03--notes the closing clip is 8.87s inside a 14.03s scene and its
+    # cue landed at 156.63 to 157.905 over digital silence - every sample from 155.00 was
+    # zeros. The cue was never late by accident; it was placed against the scene's length
+    # by construction, and no clamp could see it because the clamp moves a cue's end.
     paragraphs, cursor = [], 0.0
-    for scene, dur in zip(scene_list, durations):
+    for i, (scene, dur) in enumerate(zip(scene_list, durations)):
         text = (scene.get("narration") or "").strip()
+        lead = LEAD if i == 0 else 0.0
+        speech = clip_durations.get(scene.get("id")) or dur
         if text:
-            paragraphs.append((cursor, cursor + dur, text))
+            paragraphs.append((cursor + lead, cursor + lead + speech, text))
         cursor += dur
     pauses = caps.detect_silences(audio_path) if audio_path else []
     cue_list = caps.build_cues(paragraphs, pauses)
