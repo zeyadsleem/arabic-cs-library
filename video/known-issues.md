@@ -1764,3 +1764,29 @@ and commit it on its own. Record-only commits do not get their own record, so th
 "since the last content deploy" and does not creep. This closes the window without a workflow
 change, so CI still cannot see `origin/gh-pages`, and the fallback stays the mechanism rather
 than a stopgap. (deploy, 19 Dec)
+
+## Two closing cards that no card can fix, and the slack that hides them (20 Dec)
+
+`check_closing_names --gate` counts closing cards whose byline does not carry the destination's own
+name, and holds that count to a baseline that may only fall. Two cards in the react-typescript
+chapter fail it and cannot be made to pass:
+
+- `kinney-react-typescript-compound-components-and-slots-typing-p05` -> `/book/kinney/react-typescript/forwardref-memo-and-displayname/`, whose name prints backticks around `forwardRef`, `memo` and `displayName`. A card may not print backticks.
+- `kinney-react-typescript-rsc-server-actions-p05` -> `/book/kinney/react-typescript/edge-ssr-hydration/`, whose name carries a waw glued to a Latin token, which the bidi gate refuses.
+
+Neither is excused. On the tip of 20 Dec the gate reads 360 against a baseline of 361, so those two
+are tolerated only by one card of slack left over from other fixes. Add one more failing card
+anywhere and the gate goes red naming a card that cannot be fixed, and the honest reading of that red
+is that it is not about the new card at all. The durable fix is an exemption list that
+`check_closing_names` actually reads, keyed the way `video/closing-card-known-failures.tsv` is. That
+file is not the place for these two: it is read by `gate_closing_distinct` in `scripts/video/qc.py`,
+both cards pass that gate, and a row for a passing card is reported STALE and red until its line is
+deleted, so the entry would break `check:specs` and leave the failing gate untouched.
+
+The part that will undo any later fix, found by the card author on 20 Dec: the verbatim byline passes
+every gate today. `check_closing_names`, `check_spec` and the bidi gate all return 0 with the
+destination's name printed exactly, because the glue rule in `qc.py` reads a scene's title and its
+items and never its byline. What refuses the string is the card at render time: the ticks print
+literally, and the waw takes its final form against the Latin token. So an editor who runs the gates,
+sees both candidates pass and prints the ticks will have changed a deliberate fragment into a
+rendering defect that no gate can see. The card carries the fragment on purpose. (video, 20 Dec)
