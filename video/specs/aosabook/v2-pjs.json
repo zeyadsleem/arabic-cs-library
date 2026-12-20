@@ -1,0 +1,106 @@
+{
+ "id": "aosabook/v2-pjs",
+ "book": "aosabook",
+ "title": "Processing.js",
+ "head_left": "The Architecture of Open Source Applications (معمارية تطبيقات المصادر المفتوحة)",
+ "head_right": "Volume two · chapter by chapter (المجلد الثاني · فصلًا فصلًا)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/aosabook/v2-pjs--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "aosabook-v2-pjs-p01",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "رسم داخل المتصفح",
+   "title_en": "Drawing in the browser",
+   "items": [
+    "لغة للرسم البرمجي",
+    "تعمل أصلاً على آلة جافا",
+    "فأُعيد تنفيذها في المتصفح"
+   ],
+   "narration": "طوّر مؤلّفان لغة برمجة انطلقت بوصفها بيئة رسم للمصمّمين والفنانين، تعمل على آلة جافا الافتراضية. ثم جاء من أراد أن تعمل الرسوم نفسها داخل صفحة ويب بلا إضافات، فكان المشروع: تنفيذ لتلك اللغة بلغة المتصفح، يقرأ الشيفرة نفسها ويرسم في لوحة الصفحة.",
+   "duration": 26.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-pjs-p02",
+   "kicker": "الشكل",
+   "kicker_en": "The shape",
+   "title": "ملف واحد كبير",
+   "title_en": "One big file",
+   "items": [
+    "قاعدة الشيفرة ملف واحد",
+    "يحوي المُطلِق والمفسّر والمكتبة",
+    "ومع ذلك ثلاثة مكوّنات"
+   ],
+   "narration": "من الغرابة أن قاعدة الشيفرة ملف واحد كبير، لكنه من الناحية المعمارية يمثّل ثلاثة مكوّنات مختلفة: المُطلِق الذي يجد اللوحة ويجهّزها، والمفسّر الذي يقرأ الشيفرة وينفّذها، والمكتبة التي ترسم الأشكال. والملف الواحد قرار توزيع لا قرار تصميم، لأن الفصل بين المكوّنات قائم داخل الملف.",
+   "duration": 27.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-pjs-p03",
+   "kicker": "الفروق",
+   "kicker_en": "The differences",
+   "title": "لغة بلا خيوط",
+   "title_en": "No threads",
+   "items": [
+    "للبرامج خيوطها الخاصة",
+    "والمتصفح يمكن أن يتجمّد",
+    "فالزمن يجب أن يُقسَّم"
+   ],
+   "narration": "من الفروق الجوهرية بين البيئتين أن برامج اللغة الأصلية لها خيوطها الخاصة، أما الشيفرة في المتصفح فيمكنها أن تجمّد الصفحة كلها إن طالت. فكان على التنفيذ أن يقسّم العمل على دفعات صغيرة تعود بعدها الصفحة إلى المستخدم، وهذا القيد غيّر شكل الحلقة الرئيسة في المكتبة.",
+   "duration": 28.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-pjs-p04",
+   "kicker": "الدروس",
+   "kicker_en": "Lessons",
+   "title": "النقل يعني النتيجة لا الشيفرة",
+   "title_en": "Port the result",
+   "items": [
+    "المهم أن تكون النتيجة صحيحة",
+    "لا أن تكون الشيفرة شبيهة",
+    "فالنقل إعادة تفكير لا نسخ"
+   ],
+   "narration": "أهمّ درس تعلّمه الفريق أثناء كتابة المشروع أن نقل لغة يعني أن ما يهم هو أن تكون النتيجة صحيحة، لا أن تكون الشيفرة المستخدمة شبيهة بالأصل. ومن يحاول أن ينسخ بنية الأصل حرفيًّا يجد نفسه يقاتل قيودًا لا وجود لها في البيئة الجديدة، ويخسر الميزة الوحيدة التي يمنحها إياها النقل.",
+   "duration": 31.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "aosabook-v2-pjs-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "",
+   "title_en": "Puppet",
+   "byline": "الفصل التالي · Puppet",
+   "url": "/book/aosabook/v2-puppet/index/",
+   "note": "معمارية تطبيقات المصادر المفتوحة — Amy Brown and Greg Wilson (CC BY 3.0) · الترجمة العربية · creativecommons.org/licenses/by/3.0",
+   "narration": "في الفصل التالي ننتقل إلى Puppet.",
+   "reveal_at": "auto",
+   "duration": 14,
+   "title_px": 80
+  }
+ ]
+}

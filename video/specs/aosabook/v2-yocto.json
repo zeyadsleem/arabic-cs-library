@@ -1,0 +1,106 @@
+{
+ "id": "aosabook/v2-yocto",
+ "book": "aosabook",
+ "title": "Yocto (مشروع Yocto)",
+ "head_left": "The Architecture of Open Source Applications (معمارية تطبيقات المصادر المفتوحة)",
+ "head_right": "Volume two · chapter by chapter (المجلد الثاني · فصلًا فصلًا)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/aosabook/v2-yocto--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "aosabook-v2-yocto-p01",
+   "kicker": "نقطة انطلاق",
+   "kicker_en": "A starting point",
+   "title": "أساس مشترك للأنظمة المدمجة",
+   "title_en": "A common base",
+   "items": [
+    "مشروع يوفّر أساسًا مشتركًا",
+    "لبناء أنظمة مدمجة",
+    "فلا يبدأ كل فريق من الصفر"
+   ],
+   "narration": "هذا المشروع مفتوح المصدر يوفّر نقطة انطلاق مشتركة لبناء أنظمة مدمجة: أدوات ووصفات وقواعد تُنتج صورة نظام كاملة لجهاز بعينه. وقبل وجوده كان كل فريق يبدأ من الصفر، فيعيد بناء ما بناه غيره، ويفقد التحسينات التي وصل إليها من سبقه.",
+   "duration": 25.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-yocto-p02",
+   "kicker": "البناء",
+   "kicker_en": "The build",
+   "title": "من صورة دنيا إلى صورة كاملة",
+   "title_en": "From minimal to full",
+   "items": [
+    "نظام البناء قلب المشروع",
+    "ويُنتج صورة من الحدّ الأدنى",
+    "إلى صورة كاملة بكل الأدوات"
+   ],
+   "narration": "نظام البناء هو قلب المشروع. وفي إعداده الافتراضي يمكنه توفير نواة صورة مبدئية تمتد من صورة دنيا لا تحتوي إلا ما يكفي للإقلاع، إلى صورة كاملة فيها أدوات وخدمات كثيرة. والاختيار بينهما لا يقع في الشيفرة بل في وصف يكتبه المستخدم، فيبقى البناء نفسه واحدًا.",
+   "duration": 28.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-yocto-p03",
+   "kicker": "البنية",
+   "kicker_en": "Architecture",
+   "title": "وصفات وطبقات من المكوّنات",
+   "title_en": "Recipes and layers",
+   "items": [
+    "كل مكوّن له وصفة",
+    "والوصفات تُجمَّع في طبقات",
+    "فيمكن إعادة استخدامها"
+   ],
+   "narration": "تقوم البنية على وصفات: لكل مكوّن وصفة تقول من أين يُجلب وكيف يُبنى وما يحتاجه. وتُجمَّع الوصفات في طبقات، فيمكن لفريق أن يبني طبقة فوق طبقة مشتركة دون أن ينسخها. وهذا التجميع هو ما يجعل المشروع يفيد من لا يعرف شيئًا عن بناء الأنظمة المدمجة.",
+   "duration": 28.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-yocto-p04",
+   "kicker": "المراجعة",
+   "kicker_en": "Looking back",
+   "title": "ما كان يمكن تنفيذه غيره",
+   "title_en": "What could differ",
+   "items": [
+    "قرارات كثيرة كان يمكن أن تُتخذ غيرها",
+    "والتاريخ يفسّر بعضها",
+    "والبعض الآخر لا يفسّره شيء"
+   ],
+   "narration": "في مناقشاته مع أعضاء المجتمع وفي ملاحظاته الشخصية، حدّدت الكاتبة عددًا من المجالات التي كان يمكن، ربما، أن تكون قد نُفِّذت بصورة مختلفة. وبعض هذه القرارات يفسّره تاريخ المشروع وضغط الوقت، وبعضها لا يفسّره إلا أن أحدًا لم يكن يعرف بعد ما يعرفه الفريق اليوم.",
+   "duration": 28.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "aosabook-v2-yocto-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "",
+   "title_en": "ZeroMQ",
+   "byline": "الفصل التالي · ZeroMQ",
+   "url": "/book/aosabook/v2-zeromq/index/",
+   "note": "معمارية تطبيقات المصادر المفتوحة — Amy Brown and Greg Wilson (CC BY 3.0) · الترجمة العربية · creativecommons.org/licenses/by/3.0",
+   "narration": "في الفصل التالي ننتقل إلى ZeroMQ.",
+   "reveal_at": "auto",
+   "duration": 14,
+   "title_px": 80
+  }
+ ]
+}

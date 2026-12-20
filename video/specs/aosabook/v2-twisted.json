@@ -1,0 +1,106 @@
+{
+ "id": "aosabook/v2-twisted",
+ "book": "aosabook",
+ "title": "Twisted",
+ "head_left": "The Architecture of Open Source Applications (معمارية تطبيقات المصادر المفتوحة)",
+ "head_right": "Volume two · chapter by chapter (المجلد الثاني · فصلًا فصلًا)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/aosabook/v2-twisted--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "aosabook-v2-twisted-p01",
+   "kicker": "النشأة",
+   "kicker_en": "The origin",
+   "title": "لعبة نصية كثيرة الخيوط",
+   "title_en": "A game full of threads",
+   "items": [
+    "بدأ داخل لعبة جماعية نصية",
+    "بثلاثة خيوط وأخطاء متشابكة",
+    "فبحث صاحبها عن نموذج آخر"
+   ],
+   "narration": "في عام ألفين كان مبتكر المشروع يعمل على لعبة جماعية نصية، وكانت اللعبة فوضى كبيرة من الخيوط: ثلاثة خيوط أو أكثر تتخاصم على البيانات نفسها، والأخطاء تظهر في مكان وتكون причиتها في مكان آخر. فبدأ البحث عن نموذج يخدم آلاف الاتصالات بلا خيط لكل واحد.",
+   "duration": 28.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-twisted-p02",
+   "kicker": "النموذج",
+   "kicker_en": "The model",
+   "title": "حلقة أحداث لا خيط لكل اتصال",
+   "title_en": "One loop",
+   "items": [
+    "حلقة واحدة تنتظر الأحداث",
+    "وكل اتصال يُسجَّل فيها",
+    "فلا حجب ولا خيوط"
+   ],
+   "narration": "المشروع محرّك شبكات مدفوع بالأحداث: حلقة واحدة تنتظر ما يحدث على الاتصالات كلها، وتستدعي ما سُجّل لكل حدث. وبهذا لا يحتاج الاتصال إلى خيط يحجزه في انتظار البيانات، فآلاف الاتصالات تعيش في حلقة واحدة، وهذا ما جعل النموذج ينتشر خارج اللعبة إلى خوادم وخدمات كثيرة.",
+   "duration": 28.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-twisted-p03",
+   "kicker": "الثمن",
+   "kicker_en": "The price",
+   "title": "كل شيء يصير دالة رجوع",
+   "title_en": "Callbacks everywhere",
+   "items": [
+    "لا تنتظر نتيجة",
+    "بل تسجّل ما يُفعل عند وصولها",
+    "فتنقلب الشيفرة رأسًا على عقب"
+   ],
+   "narration": "ثمن هذا النموذج أن الشيفرة تنقلب: لا تستدعي دالة وتنتظر نتيجتها، بل تسجّل ما ينبغي فعله عند وصولها. فتصير الشيفرة سلسلة من الردود بدل سطور متتابعة، ويصعب على من اعتاد التسلسل أن يتابع المسار. وهذا الثمن معروف في النموذج، وقد دفعته كل مكتبة سلكته بعده.",
+   "duration": 28.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-twisted-p04",
+   "kicker": "المراجعة",
+   "kicker_en": "Retrospective",
+   "title": "عشر سنوات على الهدف",
+   "title_en": "Ten years on",
+   "items": [
+    "احتفل المشروع بعيده العاشر",
+    "وبلغ في الغالبية العظمى هدفه",
+    "وغيّر طريقة كتابة الشبكات"
+   ],
+   "narration": "احتفل المشروع مؤخرًا بعيده العاشر. ومنذ نشوئه، وبدافعه من مشهد الألعاب الشبكية في مطلع الألفية الثانية، بلغ في الغالبية العظمى من هدفه: أن يستطيع كاتب واحد أن يخدم آلاف الاتصالات في عملية واحدة. والدرس أنه لم يكن أسرع من الخيوط في كل حالة، لكنه جعل العدد الكبير ممكنًا بلا تعقيد.",
+   "duration": 31.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "aosabook-v2-twisted-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "",
+   "title_en": "Yesod",
+   "byline": "الفصل التالي · Yesod",
+   "url": "/book/aosabook/v2-yesod/index/",
+   "note": "معمارية تطبيقات المصادر المفتوحة — Amy Brown and Greg Wilson (CC BY 3.0) · الترجمة العربية · creativecommons.org/licenses/by/3.0",
+   "narration": "في الفصل التالي ننتقل إلى Yesod.",
+   "reveal_at": "auto",
+   "duration": 14,
+   "title_px": 80
+  }
+ ]
+}

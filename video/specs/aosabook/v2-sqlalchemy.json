@@ -1,0 +1,106 @@
+{
+ "id": "aosabook/v2-sqlalchemy",
+ "book": "aosabook",
+ "title": "SQLAlchemy",
+ "head_left": "The Architecture of Open Source Applications (معمارية تطبيقات المصادر المفتوحة)",
+ "head_right": "Volume two · chapter by chapter (المجلد الثاني · فصلًا فصلًا)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/aosabook/v2-sqlalchemy--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "aosabook-v2-sqlalchemy-p01",
+   "kicker": "التحدّي",
+   "kicker_en": "The challenge",
+   "title": "التجريد ليس إخفاء التفاصيل",
+   "title_en": "Not hiding details",
+   "items": [
+    "يُفترض أن التجريد يخفي التفاصيل",
+    "لكنه في قواعد البيانات يعني غير ذلك",
+    "فالتفاصيل هي ما تحتاج التحكّم فيه"
+   ],
+   "narration": "يُفترض غالبًا أن مصطلح تجريد قاعدة البيانات يعني نظامًا للتواصل مع قاعدة البيانات يخفي معظم تفاصيل كيفية تخزين البيانات واسترجاعها. لكن في قواعد البيانات تكون التفاصيل هي المشكلة نفسها: كيف يُكتب الاستعلام، وكيف يُنفَّذ، وما يكلّفه. فالتجريد الذي يخفيها يمنعك من حلّ مشكلتك، لا من رؤيتها.",
+   "duration": 28.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-sqlalchemy-p02",
+   "kicker": "الثنائية",
+   "kicker_en": "The dichotomy",
+   "title": "أدوات تحت وواجهة عالية",
+   "title_en": "Toolkit and ORM",
+   "items": [
+    "طبقة دنيا قريبة من قاعدة البيانات",
+    "وطبقة عليا تربط الكائنات بالجداول",
+    "وكل منهما تُستخدم وحدها"
+   ],
+   "narration": "يقوم هدف المشروع على تقديم منهج مجموعة الأدوات: أن تُكشف كل طبقة من طبقات التفاعل مع قاعدة البيانات بوصفها واجهة غنية، لا أن تُخبّأ تحت واجهة واحدة. فالطبقة الدنيا تتيح لك كتابة تعبيرات قريبة من لغة الاستعلام، والطبقة العليا تربط أصنافك بجداولك، ويمكن أن تستخدم واحدة دون الأخرى.",
+   "duration": 30.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-sqlalchemy-p03",
+   "kicker": "الاستعلامات",
+   "kicker_en": "Queries",
+   "title": "تعبيرات لا نصوص",
+   "title_en": "Expressions, not strings",
+   "items": [
+    "كان المرشّح كتابة الاستعلام نصًّا",
+    "ثم صار بناء تعبيرات",
+    "فالأخطاء تظهر قبل التنفيذ"
+   ],
+   "narration": "أثناء إنشاء المشروع لم يكن منهج توليد الاستعلامات واضحًا، وكان المرشّح الأرجح لغة نصية، وهو نهج شائع يقوم جوهره في تجميع نص الاستعلام من قطع. ثم اختير بناء تعبيرات بدل النصوص، لأن التعبير يمكن فحصه وتركيبه قبل أن يُنفَّذ، فيظهر الخطأ في الشيفرة لا في وقت التشغيل.",
+   "duration": 29.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-sqlalchemy-p04",
+   "kicker": "الجلسة",
+   "kicker_en": "The session",
+   "title": "جلسة ووحدة عمل",
+   "title_en": "Session and unit of work",
+   "items": [
+    "الجلسة واجهة الاستخدام الفعلي",
+    "ووحدة العمل تعرف ما تغيّر",
+    "ثم تُفرغه دفعة واحدة"
+   ],
+   "narration": "يقدّم كائن الجلسة الواجهة العامة للاستخدام الفعلي للطبقة العليا، أي تحميل البيانات وحفظها، ويوفّر نقطة البداية للاستعلامات. وتسليم العمل إلى وحدة منفصلة تُدعى وحدة العمل، التي تعرف ما تغيّر في الكائنات ثم تُفرغه إلى قاعدة البيانات دفعة واحدة. والفصل بين الجلسة ووحدة العمل هو ما يجعل الحفظ ذا معنى واحد لا سلسلة أوامر متفرّقة.",
+   "duration": 33.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "aosabook-v2-sqlalchemy-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "",
+   "title_en": "Twisted",
+   "byline": "الفصل التالي · Twisted",
+   "url": "/book/aosabook/v2-twisted/index/",
+   "note": "معمارية تطبيقات المصادر المفتوحة — Amy Brown and Greg Wilson (CC BY 3.0) · الترجمة العربية · creativecommons.org/licenses/by/3.0",
+   "narration": "في الفصل التالي ننتقل إلى Twisted.",
+   "reveal_at": "auto",
+   "duration": 14,
+   "title_px": 80
+  }
+ ]
+}

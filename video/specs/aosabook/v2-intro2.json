@@ -1,0 +1,105 @@
+{
+ "id": "aosabook/v2-intro2",
+ "book": "aosabook",
+ "title": "Introduction (مقدّمة)",
+ "head_left": "The Architecture of Open Source Applications (معمارية تطبيقات المصادر المفتوحة)",
+ "head_right": "Volume two · chapter by chapter (المجلد الثاني · فصلًا فصلًا)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/aosabook/v2-intro2--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "aosabook-v2-intro2-p01",
+   "kicker": "الفرق الحاسم",
+   "kicker_en": "The decisive difference",
+   "title": "المهندس يدرس آلاف المباني",
+   "title_en": "Thousands of buildings",
+   "items": [
+    "المهندس المعماري يدرس آلاف المباني",
+    "والمبرمج قلّ أن يقرأ شيفرة غيره",
+    "وهذا هو الفرق الحاسم"
+   ],
+   "narration": "في مقدّمة الجزء الأول من هذه السلسلة كُتب أن عمارة المباني وعمارة البرمجيات تتشاركان في الكثير، غير أن بينهما فرقًا حاسمًا واحدًا: المهندسون المعماريون يدرسون آلاف المباني في تكوينهم وطول حياتهم المهنية، أما معظم المبرمجين فلا يعرفون إلا القليل من الشيفرة التي كتبها غيرهم.",
+   "duration": 27.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-intro2-p02",
+   "kicker": "العلاج",
+   "kicker_en": "The remedy",
+   "title": "حالات يكتبها من بناها",
+   "title_en": "Cases by their builders",
+   "items": [
+    "لكل نظام قصة قرارات",
+    "يرويها من عاشها",
+    "فيُقرأ الكتاب كنماذج"
+   ],
+   "narration": "العلاج الذي يقترحه الكتاب أن تُقرأ حالات حقيقية يرويها من بناها. فلكل نظام قصة قرارات لا تظهر في الشيفرة ولا في التوثيق: ضغط وقت، أو أداة لم تكن جاهزة، أو خطأ اكتُشف بعد سنتين. ومن يقرأ عشرين قصة كهذه يبدأ أن يرى الشكل نفسه يتكرّر في أنظمة لا صلة بينها.",
+   "duration": 31.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-intro2-p03",
+   "kicker": "المجلد الثاني",
+   "kicker_en": "Volume two",
+   "title": "أنظمة بأحجام مختلفة",
+   "title_en": "Different sizes",
+   "items": [
+    "من نواة صغيرة لجهاز مدمج",
+    "إلى خادم ويب يخدم ملايين",
+    "والأسئلة تتشابه"
+   ],
+   "narration": "يضمّ المجلد الثاني أنظمة تختلف في الحجم اختلافًا واسعًا: من نواة صغيرة تعمل في جهاز مدمج بذاكرة قليلة، إلى خادم ويب يخدم ملايين الطلبات، إلى مكتبة رسم ومحرّك لعبة. واختلاف الحجم لا يغيّر الأسئلة الكبرى: ما الحدود بين الأجزاء، ومن يحمل الحالة، وكيف يُستعاد النظام بعد فشل.",
+   "duration": 29.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-intro2-p04",
+   "kicker": "المساهمة",
+   "kicker_en": "Contributing",
+   "title": "عمل تطوّعي لم ينته",
+   "title_en": "Work still unfinished",
+   "items": [
+    "عشرات المتطوّعين عملوا عليه",
+    "وما زال هناك الكثير",
+    "والباب مفتوح للإصلاح"
+   ],
+   "narration": "عمل عشرات المتطوّعين بجدّ على إنشاء هذا الكتاب، لكن ما زال ثمة الكثير مما يجب إنجازه. ويمكنك المساعدة بالإبلاغ عن الأخطاء، أو بالمشاركة في الترجمة، أو بكتابة فصل عن نظام تعرفه. والفكرة أن هذا النوع من المعرفة لا يُنتج مرة واحدة، بل يتراكم كلما كتب من بنى نظامًا ما تعلّمه.",
+   "duration": 31.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "aosabook-v2-intro2-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "بيئة تشغيل اللغات الديناميكية ولغات Iron",
+   "title_en": "The Dynamic Language Runtime and the Iron Languages",
+   "byline": "الفصل التالي · بيئة تشغيل اللغات الديناميكية ولغات Iron",
+   "url": "/book/aosabook/v2-ironlang/index/",
+   "note": "معمارية تطبيقات المصادر المفتوحة — Amy Brown and Greg Wilson (CC BY 3.0) · الترجمة العربية · creativecommons.org/licenses/by/3.0",
+   "narration": "في القسم التالي ننتقل إلى بيئة تشغيل اللغات الديناميكية.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

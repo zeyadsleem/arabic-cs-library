@@ -1,0 +1,106 @@
+{
+ "id": "aosabook/v1-intro1",
+ "book": "aosabook",
+ "title": "Introduction (مقدّمة)",
+ "head_left": "The Architecture of Open Source Applications (معمارية تطبيقات المصادر المفتوحة)",
+ "head_right": "Volume one · chapter by chapter (المجلد الأول · فصلًا فصلًا)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/aosabook/v1-intro1--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "aosabook-v1-intro1-p01",
+   "kicker": "النجارة والعمارة",
+   "kicker_en": "Craft and architecture",
+   "title": "النجارة ليست عمارة",
+   "title_en": "Carpentry is not architecture",
+   "items": [
+    "النجارة حرفة دقيقة تُتعلَّم بالسنين",
+    "والعمارة سؤال آخر: كيف يعمل المبنى كله",
+    "والبرمجيات تعرف الفرق نفسه"
+   ],
+   "narration": "النجارة حرفة دقيقة، وقد يستغرق الناس حياتهم بأكملها في تعلّم كيفية إتقانها، لكن النجارة ليست عمارة. فإذا ابتعدت قليلًا عن وصلات القطع المائلة، تبيّن أن المباني بوصفها كيانات أكبر تُطرح أسئلة أخرى: كيف يقف المبنى، وكيف يسكنه الناس، وكيف يتعايش مع ما حوله. والبرمجيات تعرف الفرق نفسه بين من يتقن بناء الجملة ومن يفهم شكل النظام.",
+   "duration": 35.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v1-intro1-p02",
+   "kicker": "من يكتب الفصل",
+   "kicker_en": "Who writes",
+   "title": "الكاتب هو من بنى النظام",
+   "title_en": "The builder writes",
+   "items": [
+    "كل فصل يكتبه من شارك في بناء النظام",
+    "فيحكي قرارًا اتخذه هو",
+    "لا نقدًا من خارج"
+   ],
+   "narration": "الفكرة التي يقوم عليها الكتاب أن كل فصل يكتبه واحد أو أكثر ممن شاركوا في بناء النظام الذي يتحدث عنه. فما تقرأه ليس تحليلًا من خارج، بل حسابًا من الداخل: لماذا اختير هذا الشكل، وما البديل الذي رُفض، وما الذي كان سيُفعل غيره بعد عشر سنوات. وهذا النوع من الشهادة هو ما لا تجده في التوثيق.",
+   "duration": 35.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v1-intro1-p03",
+   "kicker": "ماذا تقرأ",
+   "kicker_en": "What to read for",
+   "title": "اقرأ القرار لا السطر",
+   "title_en": "Read the decision",
+   "items": [
+    "ليس المطلوب حفظ الشيفرة",
+    "بل فهم لماذا اختير هذا الشكل",
+    "وما ثمنه"
+   ],
+   "narration": "الغرض من هذه الفصول ليس أن تحفظ شيفرة أنظمة لا تعمل عليها، بل أن ترى القرار: لماذا فُصلت هذه الطبقة عن تلك، ولماذا قبل هذا المشروع تكلفة صيانة في مقابل سرعة، ولماذا اختار ذاك طريقًا صعبًا ثم ندم. والقرار هو ما ينتقل بين المشاريع، أما السطر فلا ينتقل.",
+   "duration": 30.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v1-intro1-p04",
+   "kicker": "كيف تقرأ",
+   "kicker_en": "How to read",
+   "title": "ابدأ من الشكل",
+   "title_en": "Start with the shape",
+   "items": [
+    "ما القطع التي يتكوّن منها",
+    "وكيف تتصل",
+    "وأين تدفع الثمن"
+   ],
+   "narration": "إذا أردت أن تقرأ نظامًا لم تكتبه، فابدأ من الشكل لا من التفاصيل: ما القطع التي يتكوّن منها، وكيف تتصل ببعضها، وأين يدفع ثمن اختياراته. وهذه الأسئلة هي نفسها التي تُطرح على مبنى، وهي ما يجعل فصول هذا الكتاب مفيدة لمن يقرأ الشيفرة بعد ذلك بنفسه.",
+   "duration": 28.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "aosabook-v1-intro1-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "",
+   "title_en": "Jitsi",
+   "byline": "الفصل التالي · Jitsi",
+   "url": "/book/aosabook/v1-jitsi/index/",
+   "note": "معمارية تطبيقات المصادر المفتوحة — Amy Brown and Greg Wilson (CC BY 3.0) · الترجمة العربية · creativecommons.org/licenses/by/3.0",
+   "narration": "في القسم التالي ننتقل إلى تطبيق Jitsi.",
+   "reveal_at": "auto",
+   "duration": 14,
+   "title_px": 80
+  }
+ ]
+}

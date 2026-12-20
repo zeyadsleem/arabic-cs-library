@@ -1,0 +1,140 @@
+{
+  "id": "patterns-dev/vanilla--loading-sequence",
+  "book": "patterns-dev",
+  "title": "Loading Sequence (تسلسل التحميل)",
+  "head_left": "Patterns.dev — Web Design Patterns (أنماط تصميم تطبيقات الويب)",
+  "head_right": "Web performance (الأداء في الويب)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/patterns-dev/vanilla--loading-sequence.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "patterns-dev-loading-sequence-p01",
+      "eyebrow": "أنماط الأداء · الفصل الأول",
+      "eyebrow_en": "Performance patterns · Part one",
+      "title": "تسلسل التحميل",
+      "title_en": "Loading Sequence",
+      "title_px": 112,
+      "byline": "Lydia Hallie & Addy Osmani",
+      "lede": "الموارد الحرجة تصل في وقتها، أو لا يصل الإحساس بالسرعة أبدًا. والترتيب هو ما يُحسن أو يُفسد.",
+      "stats": [
+        {
+          "value": "FCP",
+          "label": "أول رسم للمحتوى"
+        },
+        {
+          "value": "LCP",
+          "label": "أكبر محتوى مرئي"
+        },
+        {
+          "value": "FID",
+          "label": "تأخير أول إدخال"
+        }
+      ],
+      "reveal_at": 2.2,
+      "narration": "نأخذ في هذا الدرس صفحة واحدة من كتاب أنماط تصميم تطبيقات الويب: تسلسل التحميل. والفكرة أن المقاييس المهمة تعتمد مباشرة على ترتيب وصول الموارد الحرجة، فتحسين الأداء يبدأ من ترتيب التحميل لا من حجمه وحده."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-loading-sequence-p02",
+      "kicker": "النجاح",
+      "kicker_en": "Success",
+      "title": "الموارد الحرجة في وقتها",
+      "title_en": "Critical resources on time",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "في كل تحميل ناجح تصل الحرجة في وقتها",
+        "فتُقدَّم تجربة تحميل سلسة",
+        "ويدرك المستخدم أن الأداء جيد"
+      ],
+      "reveal_at": "auto",
+      "narration": "في كل تحميل ناجح لصفحة ويب تصبح بعض المكوّنات والموارد الحرجة متاحة في الوقت المناسب تمامًا لتقديم تجربة تحميل سلسة، وهذا ما يجعل المستخدمين يدركون أن أداء التطبيق ممتاز. والمطلوب أن يترجم ذلك إلى اجتياز مؤشرات الويب الأساسية."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-loading-sequence-p03",
+      "kicker": "الاعتماد",
+      "kicker_en": "The dependency",
+      "title": "المقياس يتبع الترتيب",
+      "title_en": "The metric follows the order",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "أول رسم وأكبر محتوى وتأخير الإدخال",
+        "كلها تعتمد على تسلسل الموارد الحرجة",
+        "فلا أكبر محتوى بلا مورد رئيسي"
+      ],
+      "reveal_at": "auto",
+      "narration": "المقاييس المهمة المستخدمة في قياس الأداء تعتمد مباشرة على تسلسل تحميل الموارد الحرجة. فمثلًا لا يمكن للصفحة أن تحقق أكبر محتوى مرئي إذا لم تُحمّل موردًا حرجًا مثل الصورة الرئيسية، لأن المقياس يقيس وصول شيء لم يصل بعد."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-loading-sequence-p04",
+      "kicker": "الصعوبة",
+      "kicker_en": "The difficulty",
+      "title": "لماذا يصعب التسلسل الصحيح",
+      "title_en": "Why the right order is hard",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "الترتيب ليس بيدك بالكامل",
+        "فالمتصفّح يقرّر ويقدّم ويؤخّر",
+        "فالتسلسل نتيجة قرارات كثيرة"
+      ],
+      "reveal_at": "auto",
+      "narration": "قبل أن نضع تسلسل تحميل مثاليًّا يجب أن نفهم سبب صعوبة الحصول على التسلسل الصحيح. فالترتيب ليس قرارًا واحدًا تكتبه، بل نتيجة قرارات كثيرة: ما يُعلن عنه أولًا، وما يُحمَّل بأولوية، وما يؤجّل، وما يعتمد على غيره. ولهذا يصعب تحسينه بالتقدير ويحتاج إلى قياس."
+    },
+    {
+      "template": "takeaway",
+      "id": "patterns-dev-loading-sequence-p05",
+      "eyebrow": "خلاصة الدرس",
+      "eyebrow_en": "What stays with you",
+      "title": "رتّب ثم قِس",
+      "title_en": "Order first, then measure",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "المقاييس تتبع ترتيب الموارد الحرجة",
+        "فابدأ من المورد الذي يقف عليه المقياس",
+        "وقِس بعد كل تغيير في الترتيب"
+      ],
+      "reveal_at": 2.2,
+      "narration": "الخلاصة: مؤشرات الويب الأساسية تتبع ترتيب الموارد الحرجة، فابدأ من المورد الذي يقف عليه المقياس الذي تريد تحسينه، ثم قِس بعد كل تغيير في الترتيب. فالترتيب تحسين يمكن قياسه، لا انطباع يُحكم عليه بالنظر."
+    },
+    {
+      "template": "closing",
+      "id": "patterns-dev-loading-sequence-p06",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "نمط الوسيط/البرمجيات الوسيطة",
+      "title_en": "Mediator/Middleware Pattern",
+      "title_px": 104,
+      "byline": "نمط الوسيط/البرمجيات الوسيطة",
+      "url": "/book/patterns-dev/vanilla/mediator-pattern/",
+      "note": "Patterns.dev — Lydia Hallie & Addy Osmani (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+      "narration": "بهذا نغلق هذا الدرس. وفي الصفحة التالية ننتقل إلى نمط الوسيط.",
+      "reveal_at": "auto"
+    }
+  ]
+}

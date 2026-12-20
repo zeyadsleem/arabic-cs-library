@@ -1,0 +1,106 @@
+{
+ "id": "aosabook/v2-puppet",
+ "book": "aosabook",
+ "title": "Puppet",
+ "head_left": "The Architecture of Open Source Applications (معمارية تطبيقات المصادر المفتوحة)",
+ "head_right": "Volume two · chapter by chapter (المجلد الثاني · فصلًا فصلًا)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/aosabook/v2-puppet--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "aosabook-v2-puppet-p01",
+   "kicker": "ما تفعله",
+   "kicker_en": "What it does",
+   "title": "وصف الحالة لا الأوامر",
+   "title_en": "Describe, do not command",
+   "items": [
+    "تصف ما تريد أن يكون عليه الخادم",
+    "لا الأوامر التي تنفّذها",
+    "والأداة تصل إلى هناك"
+   ],
+   "narration": "هذه الأداة لبرمجيات إدارة تقنية المعلومات، مكتوبة بلغة عالية المستوى، تُستخدم لأتمتة مراكز البيانات وإدارة الخوادم في شركات كبيرة. والفكرة أن تصف ما تريد أن يكون عليه الخادم، لا الأوامر التي تنفّذها: أن هذه الحزمة مثبّتة وهذه الخدمة تعمل، والأداة تصل إلى تلك الحالة من أي حالة توجد فيها.",
+   "duration": 30.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-puppet-p02",
+   "kicker": "المكوّنات",
+   "kicker_en": "Components",
+   "title": "وكيل ولغة وطبقة موارد",
+   "title_en": "Agent, language, resources",
+   "items": [
+    "وكيل يعمل على كل خادم",
+    "ولغة تصف الحالة",
+    "وطبقة تنفّذ على النظام"
+   ],
+   "narration": "أول مكوّن نلتقي به عند التشغيل هو الوكيل الذي يعمل على الخادم، وهو في الأصل ملف تنفيذي منفصل. ثم تأتي اللغة التي يكتب بها المدير ما يريده، ثم طبقة الموارد التي تعرف كيف تُنفّذ كل نوع من الأوامر على نظام بعينه. والفصل بين الثلاثة هو ما جعل الأداة تعمل على أنظمة تشغيل مختلفة.",
+   "duration": 33.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-puppet-p03",
+   "kicker": "الفصل",
+   "kicker_en": "Separation",
+   "title": "اللغة لا تعرف النظام",
+   "title_en": "Language stays apart",
+   "items": [
+    "اللغة منفصلة عن طبقة الموارد",
+    "والمعاملة لا تمسّ ما لا يعنيها",
+    "فكل جزء يُستبدل وحده"
+   ],
+   "narration": "من حيث التنفيذ، أكثر ما يفتخر به الفصل هو أشكال الفصل المختلفة الموجودة في الأداة: فاللغة منفصلة تمامًا عن طبقة الموارد، والمعاملة لا تستطيع أن تمسّ ما لا يعنيها. وهذا الفصل هو ما يسمح بأن تُضاف قدرة جديدة دون أن يُعاد بناء النظام، وأن يُدعم نظام تشغيل جديد بكتابة طبقة لا لغة.",
+   "duration": 32.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-puppet-p04",
+   "kicker": "الخلاصة",
+   "kicker_en": "Conclusion",
+   "title": "بسيط ومعقّد في آن",
+   "title_en": "Simple and complex",
+   "items": [
+    "أجزاء كثيرة متحرّكة",
+    "موصولة ببعضها بخفّة",
+    "وكل جزء تغيّر منذ التأسيس"
+   ],
+   "narration": "النظام بسيط ومعقّد في آن واحد: له أجزاء كثيرة متحرّكة، لكنها موصولة ببعضها بخفّة تامة، وقد تغيّر كل منها تغيّرًا لافتًا منذ تأسيسه. وهذه هي العلامة التي يعرضها الفصل على القارئ: نظام يحتمل أن يتغيّر كل جزء فيه وحده هو نظام يعيش، ونظام يُغيَّر كله في وقت واحد هو نظام يُعاد كتابته كل مرة.",
+   "duration": 33.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "aosabook-v2-puppet-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "",
+   "title_en": "PyPy",
+   "byline": "الفصل التالي · PyPy",
+   "url": "/book/aosabook/v2-pypy/index/",
+   "note": "معمارية تطبيقات المصادر المفتوحة — Amy Brown and Greg Wilson (CC BY 3.0) · الترجمة العربية · creativecommons.org/licenses/by/3.0",
+   "narration": "في الفصل التالي ننتقل إلى PyPy.",
+   "reveal_at": "auto",
+   "duration": 14,
+   "title_px": 80
+  }
+ ]
+}

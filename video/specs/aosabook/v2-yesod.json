@@ -1,0 +1,105 @@
+{
+ "id": "aosabook/v2-yesod",
+ "book": "aosabook",
+ "title": "Yesod",
+ "head_left": "The Architecture of Open Source Applications (معمارية تطبيقات المصادر المفتوحة)",
+ "head_right": "Volume two · chapter by chapter (المجلد الثاني · فصلًا فصلًا)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/aosabook/v2-yesod--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "aosabook-v2-yesod-p01",
+   "kicker": "المقارنة",
+   "kicker_en": "Comparison",
+   "title": "أقرب إلى الأطر المعروفة",
+   "title_en": "Like the big frameworks",
+   "items": [
+    "يتبع نموذج النموذج والمشهد والمتحكّم",
+    "وله أجزاء تعرفها من أطر أخرى",
+    "لكن لغته مختلفة"
+   ],
+   "narration": "بوجه عام، هذا الإطار أقرب شبهًا منه اختلافًا إلى الأطر الرائدة مثل Rails وDjango: يتبع عمومًا نموذج النموذج والمشهد والمتحكّم، وله أجزاء تعرفها من تلك الأطر. والفرق الحقيقي أنه مكتوب بلغة وظيفية صارمة، وهذا يغيّر شكل الحلّ في كل نقطة تلامس فيها قاعدة البيانات أو القوالب.",
+   "duration": 28.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-yesod-p02",
+   "kicker": "الواجهة",
+   "kicker_en": "The interface",
+   "title": "الإطار لا يدمج الخادم",
+   "title_en": "No built-in server",
+   "items": [
+    "الإطار يتكلم مع خادم مستقل",
+    "عبر واجهة معيارية",
+    "فيبقى النشر حرًّا"
+   ],
+   "narration": "يحتاج تطبيق الويب إلى وسيلة للتواصل مع خادم. وأحد النهوج الممكنة هو دمج الخادم مباشرةً داخل الإطار، لكن ذلك يقيّد خياراتك في النشر بخادم واحد بعينه. فاختير أن يتكلّم الإطار مع خادم مستقل عبر واجهة معيارية، فيبقى النشر قرارًا للمستخدم لا شرطًا يفرضه الإطار.",
+   "duration": 27.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-yesod-p03",
+   "kicker": "القوالب",
+   "kicker_en": "Templates",
+   "title": "لغة قوالب تفصل العرض",
+   "title_en": "Separate the view",
+   "items": [
+    "فصل المنطق عن العرض هدف",
+    "والقوالب تحقّق جزءًا منه",
+    "والتحقّق في وقت الترجمة"
+   ],
+   "narration": "في النموذج المعتاد، أحد الأهداف هو فصل المنطق عن العرض، ويُنجَز جزء من هذا الفصل باستخدام لغة قوالب. واللغة التي يستخدمها هذا الإطار تختلف في أنها تُفحص عند الترجمة لا عند التشغيل، فخطأ في اسم متغيّر داخل قالب يظهر قبل أن يفتح المستخدم الصفحة، لا بعد أن يراها مكسورة.",
+   "duration": 30.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-yesod-p04",
+   "kicker": "الدروس",
+   "kicker_en": "Lessons",
+   "title": "ما صدم صاحبه",
+   "title_en": "What surprised him",
+   "items": [
+    "العمل على نظام كبير",
+    "مع مطوّرين متنوعين",
+    "يعلّمك ما لم تتوقّعه"
+   ],
+   "narration": "كان المشروع مجزيًا جدًّا للعمل عليه، فقد منح صاحبه فرصة العمل على نظام كبير مع مجموعة متنوعة من المطوّرين. ومن الأمور التي صدمته حقًّا أن أكثر ما يكلّف ليس أصعب ما في التصميم، بل التفاصيل الصغيرة التي تتكرّر في كل مكان، والتي لا يراها من يكتب النظام وحده.",
+   "duration": 30.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "aosabook-v2-yesod-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مشروع Yocto",
+   "title_en": "Yocto",
+   "byline": "الفصل التالي · مشروع Yocto",
+   "url": "/book/aosabook/v2-yocto/index/",
+   "note": "معمارية تطبيقات المصادر المفتوحة — Amy Brown and Greg Wilson (CC BY 3.0) · الترجمة العربية · creativecommons.org/licenses/by/3.0",
+   "narration": "في الفصل التالي ننتقل إلى مشروع Yocto.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

@@ -1,0 +1,140 @@
+{
+  "id": "patterns-dev/vanilla--mediator-pattern",
+  "book": "patterns-dev",
+  "title": "Mediator Pattern (نمط الوسيط)",
+  "head_left": "Patterns.dev — Web Design Patterns (أنماط تصميم تطبيقات الويب)",
+  "head_right": "Design patterns (أنماط التصميم)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/patterns-dev/vanilla--mediator-pattern.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "patterns-dev-mediator-pattern-p01",
+      "eyebrow": "أنماط التصميم · الفصل الأول",
+      "eyebrow_en": "Design patterns · Part one",
+      "title": "نمط الوسيط",
+      "title_en": "Mediator Pattern",
+      "title_px": 118,
+      "byline": "Lydia Hallie & Addy Osmani",
+      "lede": "بدل أن يعرف كل مكوّن كل مكوّن، يعرف الجميع واحدًا: الوسيط الذي يقرّر ما يحدث تاليًا.",
+      "stats": [
+        {
+          "value": "N²",
+          "label": "اتصالات بلا وسيط"
+        },
+        {
+          "value": "قناة واحدة",
+          "label": "لكل مكوّن مع الوسيط"
+        },
+        {
+          "value": "قرار",
+          "label": "في موضع واحد"
+        }
+      ],
+      "reveal_at": 2.2,
+      "narration": "نأخذ في هذا الدرس صفحة واحدة من كتاب أنماط تصميم تطبيقات الويب: نمط الوسيط. والفكرة أن المكوّنات لا تحتاج أن تعرف بعضها بعضًا، بل تتحدث إلى كائن واحد في الوسط يقرّر ما ينبغي أن يحدث تاليًا."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-mediator-pattern-p02",
+      "kicker": "التشبيه",
+      "kicker_en": "The analogy",
+      "title": "مشرف في غرفة مزدحمة",
+      "title_en": "A moderator in a crowded room",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "كل رسالة تمرّ عبره",
+        "وهو يفرض القواعد",
+        "والمشاركون لا يعرفون بعضهم بالاسم"
+      ],
+      "reveal_at": "auto",
+      "narration": "تخيّل مشرفًا في غرفة محادثة مزدحمة: تمرّ كل رسالة عبره، وهو يفرض القواعد، من يحقّ له التحدّث، ومن يُكتم، وأي رسالة تُثبت. ولا يحتاج المشاركون إلى معرفة الآخرين بالاسم، كل ما يحتاجونه هو معرفة وجود مشرف يستمع إليهم."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-mediator-pattern-p03",
+      "kicker": "الكلفة",
+      "kicker_en": "The cost",
+      "title": "من تربيع إلى خطّ",
+      "title_en": "From squared to linear",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "بلا وسيط كل مكوّن يعرف البقية",
+        "وعدد الاتصالات من رتبة N²",
+        "وتغيير واحد يصيب كل شيء"
+      ],
+      "reveal_at": "auto",
+      "narration": "من دون وسيط ينتهي نظام فيه N من المكوّنات يحتاج كل منها إلى التحدّث مع جميع الآخرين إلى عدد اتصالات من رتبة N تربيع: يعرف كل مكوّن بقية المكوّنات، وتغيير واحد يجعل نطاق الضرر كل شيء. أما مع الوسيط فلدى كل مكوّن قناة اتصال واحدة إلى الوسط، والوسط هو الشيء الوحيد الذي عليه أن يفهم رقصة التنسيق."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-mediator-pattern-p04",
+      "kicker": "المثال",
+      "kicker_en": "The example",
+      "title": "خطوات نموذج متعدّدة",
+      "title_en": "A multi-step form",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "خطوات مستقلة كمكوّنات",
+        "ومعنى التالي يختلف بالحالة",
+        "فالقرار يقع على الوسيط"
+      ],
+      "reveal_at": "auto",
+      "narration": "مثال صغير يوضّح الفكرة: وسيط ينسّق خطوات معالج نموذج متعدّد الخطوات. لدى المعالج مكوّنات خطوات مستقلة، المعلومات الشخصية وعنوان الشحن والدفع، ويحتاج أحدها إلى تحديد معنى التالي وفق الحالة الحالية. وهذا القرار يقع على الوسيط، ولا يتكرّر في كل خطوة."
+    },
+    {
+      "template": "takeaway",
+      "id": "patterns-dev-mediator-pattern-p05",
+      "eyebrow": "خلاصة الدرس",
+      "eyebrow_en": "What stays with you",
+      "title": "قناة واحدة إلى الوسط",
+      "title_en": "One channel to the middle",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "أعط كل مكوّن قناة واحدة إلى الوسيط",
+        "واجمع قرار التنسيق في موضع واحد",
+        "فتنخفض الاتصالات ويقلّ أثر التغيير"
+      ],
+      "reveal_at": 2.2,
+      "narration": "الخلاصة: أعط كل مكوّن قناة واحدة إلى الوسيط بدل معرفته ببقية المكوّنات، واجمع قرار التنسيق في موضع واحد. فتنخفض الاتصالات من رتبة تربيعية إلى خطّية، ويصير أثر التغيير في موضع واحد بدل أن ينتشر في كل مكوّن."
+    },
+    {
+      "template": "closing",
+      "id": "patterns-dev-mediator-pattern-p06",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "نمط المزيج",
+      "title_en": "Mixin Pattern",
+      "title_px": 104,
+      "byline": "نمط المزيج",
+      "url": "/book/patterns-dev/vanilla/mixin-pattern/",
+      "note": "Patterns.dev — Lydia Hallie & Addy Osmani (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+      "narration": "بهذا نغلق هذا الدرس. وفي الصفحة التالية ننتقل إلى نمط المزيج.",
+      "reveal_at": "auto"
+    }
+  ]
+}

@@ -264,13 +264,13 @@
    "id": "backend-first-principles-devops-infra-p13",
    "eyebrow": "التالي",
    "eyebrow_en": "Next",
-   "title": "منهجية التطبيقات ذات الاثني عشر عاملًا",
-   "title_en": "Twelve-factor app",
+   "title": "أتممت الكتاب",
+   "title_en": "You finished the book",
    "title_px": 64,
-   "byline": "الفيديو الثامن والعشرون · منهجية التطبيقات ذات الاثني عشر عاملًا",
-   "url": "/book/backend-first-principles/twelve-factor/index/",
+   "byline": "هندسة الخلفية من المبادئ الأولى",
+   "url": "/book/backend-first-principles/",
    "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
-   "narration": "ينتهي فصل ديف أوبس هنا. القراءة التالية في هذا المسار هي الاثنا عشر عاملاً: العقد الذي يقرّر إن كان تطبيقك قابلًا لهذا كله أصلًا.",
+   "narration": "ينتهي فصل ديف أوبس هنا، وبه يكتمل الكتاب. من هذه الصفحة تختار ما تقرأه بعده: فهرس الكتاب يجمع الفصول والمسارات كلها في مكان واحد.",
    "duration": 17,
    "reveal_at": "auto"
   }

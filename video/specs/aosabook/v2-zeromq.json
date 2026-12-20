@@ -1,0 +1,105 @@
+{
+ "id": "aosabook/v2-zeromq",
+ "book": "aosabook",
+ "title": "ZeroMQ",
+ "head_left": "The Architecture of Open Source Applications (معمارية تطبيقات المصادر المفتوحة)",
+ "head_right": "Volume two · chapter by chapter (المجلد الثاني · فصلًا فصلًا)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/aosabook/v2-zeromq--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "aosabook-v2-zeromq-p01",
+   "kicker": "مكتبة لا خادم",
+   "kicker_en": "A library",
+   "title": "مراسلة داخل برنامجك",
+   "title_en": "Messaging in-process",
+   "items": [
+    "ليست خادم مراسلة",
+    "بل مكتبة تُربط ببرنامجك",
+    "فلا وسيط بين الطرفين"
+   ],
+   "narration": "هذا النظام مكتبة، لا خادم مراسلة. وقد استغرق الفريق سنوات في العمل على بروتوكول مراسلة معياري من قطاع التمويل، ثم خرج بفكرة أخرى: أن تُربط المراسلة بالبرنامج نفسه، بلا وسيط يقف بين الطرفين. فالوسيط يضيف زمنًا ونقطة فشل، والكثير من الأنظمة لا يحتاج إلا أن يتكلّم طرفاها.",
+   "duration": 29.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-zeromq-p02",
+   "kicker": "الأداء",
+   "kicker_en": "Performance",
+   "title": "الإرسال والزمن",
+   "title_en": "Throughput and latency",
+   "items": [
+    "نسبة الإرسال كم رسالة في الثانية",
+    "والزمن كم تستغرق الواحدة",
+    "والاثنان يتنازعان"
+   ],
+   "narration": "عند بدء المشروع كان هدفه الأولي تحسين الأداء، ويُعبَّر عن أداء أنظمة المراسلة بمقياسين: نسبة الإرسال، أي كم رسالة يمكن تمريرها في الثانية، والزمن، أي كم تستغرق الرسالة الواحدة من طرف إلى طرف. والمقياسان يتنازعان: تحسين أحدهما بالتجميع يزيد الآخر، والاختيار بينهما قرار المستخدم لا قرار المكتبة.",
+   "duration": 29.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-zeromq-p03",
+   "kicker": "المسار الحرج",
+   "kicker_en": "Critical path",
+   "title": "ثلاثة عوامل تحكم الأداء",
+   "title_en": "Three factors",
+   "items": [
+    "عدد عمليات تخصيص الذاكرة",
+    "وعدد استدعاءات النظام",
+    "ونموذج التزامن"
+   ],
+   "narration": "اكتشف الفريق أثناء التحسين أن ثلاثة عوامل لها تأثير حاسم في الأداء: عدد عمليات تخصيص الذاكرة، وعدد استدعاءات النظام، ونموذج التزامن. وكل تحسين في النظام كان في الحقيقة تخفيضًا في أحد هذه الثلاثة: تخصيص أقل، أو استدعاءات أقل، أو تجنّب القفل بين الخيوط. والدرس أن الأداء يُشترى بالعدّ لا بالحدس.",
+   "duration": 31.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-zeromq-p04",
+   "kicker": "الواجهة",
+   "kicker_en": "The API",
+   "title": "الواجهة أهم جزء",
+   "title_en": "The API matters most",
+   "items": [
+    "الواجهة هي ما يراه العالم",
+    "وإن أخطأت فيها انتقم منك العالم",
+    "فالتصميم يبدأ منها"
+   ],
+   "narration": "الواجهة البرمجية هي أهم جزء في أي منتج، فهي الجزء الوحيد من برنامجك الذي يراه العالم الخارجي، وإن أخطأت فيها فسينتقم منك العالم. ولذلك بُدئ في هذا المشروع من تصميم الواجهة لا من التنفيذ، لأن الواجهة هي التي تحدّد ما يمكن تحسينه بعد ذلك، وما لا يمكن إصلاحه أبدًا.",
+   "duration": 30.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "aosabook-v2-zeromq-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أتممت الكتاب",
+   "title_en": "You finished the book",
+   "byline": "معمارية تطبيقات المصادر المفتوحة · المجلد الثاني",
+   "url": "/book/aosabook/index",
+   "note": "معمارية تطبيقات المصادر المفتوحة — Amy Brown and Greg Wilson (CC BY 3.0) · الترجمة العربية · creativecommons.org/licenses/by/3.0",
+   "narration": "في القسم التالي ننتقل إلى فهرس الكتاب.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

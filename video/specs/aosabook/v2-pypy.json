@@ -1,0 +1,106 @@
+{
+ "id": "aosabook/v2-pypy",
+ "book": "aosabook",
+ "title": "PyPy",
+ "head_left": "The Architecture of Open Source Applications (معمارية تطبيقات المصادر المفتوحة)",
+ "head_right": "Volume two · chapter by chapter (المجلد الثاني · فصلًا فصلًا)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/aosabook/v2-pypy--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "aosabook-v2-pypy-p01",
+   "kicker": "التنفيذ والإطار",
+   "kicker_en": "An interpreter and a framework",
+   "title": "تنفيذ للغة وإطار لغيرها",
+   "title_en": "Two things at once",
+   "items": [
+    "تنفيذ بديل للغة بايثون",
+    "وإطار لتنفيذ لغات ديناميكية",
+    "والاثنان في مشروع واحد"
+   ],
+   "narration": "هذا المشروع شيئان في وقت واحد: تنفيذ بديل للغة بايثون، وإطار عمل لتنفيذ اللغات الديناميكية عمومًا. والفرق بين الأمرين هو ما يفسّر كثيرًا من قراراته: لو كان تنفيذًا واحدًا لغةً واحدة لكان أسرع في الوصول، لكنه كان سيصير أداة لا تُعاد استخدامها في لغة أخرى.",
+   "duration": 28.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-pypy-p02",
+   "kicker": "المفسّر",
+   "kicker_en": "The interpreter",
+   "title": "مفسّر فوق مفسّر",
+   "title_en": "Interpreter on interpreter",
+   "items": [
+    "معظم الشيفرة مكتوبة بلغة بايثون نفسها",
+    "وقليل منها بلغة نظامية",
+    "فيمكن تشغيل المفسّر فوق آخر"
+   ],
+   "narration": "كُتب المشروع بالكامل بلغة بايثون، باستثناء عدد ضئيل جدًّا من الدوال المكتوبة بلغة نظامية. وبما أن اللغة الفرعية التي كُتب بها مجموعة صارمة من بايثون، يمكن تشغيل مفسّر بايثون الخاص بالمشروع فوق تنفيذ آخر للغة بايثون من دون ترجمته. وهذا يسهّل التطوير إلى حدّ بعيد: تعدّل وتشغّل مباشرة.",
+   "duration": 30.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-pypy-p03",
+   "kicker": "المترجم",
+   "kicker_en": "The translator",
+   "title": "سلسلة تخفيض إلى لغة الهدف",
+   "title_en": "Lowering stages",
+   "items": [
+    "مراحل تعيد كتابة الشيفرة",
+    "كل مرحلة أدنى من سابقتها",
+    "حتى تصل إلى لغة الهدف"
+   ],
+   "narration": "مترجم اللغة الفرعية سلسلة أدوات تتألّف من عدة مراحل تخفيض، كل مرحلة تعيد كتابة الشيفرة في صورة أدنى من سابقتها، حتى تصل إلى لغة الهدف، وهي عادةً لغة نظامية. والمراحل العليا تعرض على المطوّر ما يعرفه، والمراحل الدنيا تعمل على ما يفهمه الجهاز، والفصل بينهما هو ما يجعل تحسين الأداء ممكنًا.",
+   "duration": 31.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "aosabook-v2-pypy-p04",
+   "kicker": "الدروس",
+   "kicker_en": "Lessons",
+   "title": "إعادة الهيكلة ضرورة",
+   "title_en": "Refactoring is necessary",
+   "items": [
+    "النظام معقّد بطبيعته",
+    "فالمنهجية جزء من التصميم",
+    "وإعادة الهيكلة عمل دائم"
+   ],
+   "narration": "من الدروس التي يستخلصها الفصل أن إعادة الهيكلة عملية ضرورية في كثير من الأحيان، لا علامة على سوء تصميم أول. والنظام معقّد بطبيعته، فتبنّى الفريق منهجيات تطوير تعترف بذلك، وتعيد ترتيب الشيفرة كلما ظهر ما يستحق. والمنهجية هنا جزء من التصميم، لأن نظامًا بهذا الحجم لا يُدار بالنية وحدها.",
+   "duration": 30.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "aosabook-v2-pypy-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "",
+   "title_en": "SQLAlchemy",
+   "byline": "الفصل التالي · SQLAlchemy",
+   "url": "/book/aosabook/v2-sqlalchemy/index/",
+   "note": "معمارية تطبيقات المصادر المفتوحة — Amy Brown and Greg Wilson (CC BY 3.0) · الترجمة العربية · creativecommons.org/licenses/by/3.0",
+   "narration": "في الفصل التالي ننتقل إلى SQLAlchemy.",
+   "reveal_at": "auto",
+   "duration": 14,
+   "title_px": 80
+  }
+ ]
+}
