@@ -68,11 +68,13 @@ TABLE = os.path.join(REPO, "video", "licences.tsv")
 KNOWN_EXCEPTIONS = {
     "/book/hono/getting-started/basic/":
         "spec has no closing scene, re-cut owed - comes out the day that page is "
-        "re-cut, and this list does not grow a second row without main saying so",
+        "re-cut, and this list does not grow a second row without main saying so "
+        "(rule ratified by main on 20 December 2026, chatevent-01MA93638QYF94DRRM94FE9YNT)",
     "/book/ostep/cpu-api/index/":
-        "cardless and frozen pending the user's rights decision "
-        "(todo-01M9VDNE61HH8M3EF84RK8TGMF); comes out when that decision lands, whether "
-        "the answer is publish with a card or pull the row",
+        "cardless, and the rights question is settled: the user answered on 16 December "
+        "2026 at 08:46 (chatevent-01M9YSMFXV0000000000000000) that he holds permission "
+        "and archive uploads go public, so what this row waits on is a card, not a "
+        "decision; it comes out when the page carries one",
 }
 
 RECORDED = os.path.join(REPO, "video", "licence-exceptions.tsv")

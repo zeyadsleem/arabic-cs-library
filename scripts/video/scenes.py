@@ -199,8 +199,8 @@ BARE_SECTION = re.compile(r"^القسم\s+([0-9][0-9.]*)$")
 
 def _bilingual(ar, en, field, scene_id):
     """English first, Arabic in parentheses. A line that carries Arabic and no
-    English fails the build: an Arabic-only label is the defect the user caught,
-    and a warning nobody reads is how it ships."""
+    English fails the build: an Arabic-only label is the defect, and a warning
+    nobody reads is how it ships."""
     ar = (ar or "").strip()
     en = (en or "").strip()
     if en and ar:
@@ -262,8 +262,8 @@ def eyebrow_html(scene: dict) -> str:
 def kicker_html(scene: dict) -> str:
     """The small rubric line above the h1, English first.
 
-    A card whose kicker is Arabic only is the same defect the user caught on
-    the 1.3 title, so a section kicker is composed here from its number rather
+    A card whose kicker is Arabic only is the same defect as the 1.3 title, so a
+    section kicker is composed here from its number rather
     than trusted from the spec: "Section 2.2 · Chapter 2 (القسم 2.2 · الفصل الثاني)".
     A spec may override with kicker_en for the sub-topic kickers.
     """

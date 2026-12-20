@@ -93,8 +93,8 @@ HEAD = HEAD_TMPL.format(left=DEFAULT_HEAD_LEFT, right=DEFAULT_HEAD_RIGHT)
 
 
 def _require_latin(value, field):
-    """A running head with no Latin in it is the bug the user caught on 1.3:
-    the Arabic-only head ships silently because the Arabic renders fine."""
+    """A running head with no Latin in it is the bug seen on 1.3: the Arabic-only
+    head ships silently because the Arabic renders fine."""
     import re
     if not re.search(r"[A-Za-z]", value or ""):
         raise ValueError(f"{field} has no English: {value!r}. Heads are "
