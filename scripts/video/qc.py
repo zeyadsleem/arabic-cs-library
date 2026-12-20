@@ -2651,7 +2651,15 @@ def painted_bottom(png, band=None):
     data = res.stdout
     if len(data) < w * band:
         return None
-    paper = Counter(data).most_common(1)[0][0]
+    # The paper comes from the margin, not from the most common byte in the band. On a card
+    # whose bottom band is mostly code block, the block's beige is close enough to the paper's
+    # count to win, and every real paper row below it then reads as ink: mit-6100l lecture-06
+    # exercises p03 reported "0px clear" where the true clearance was 14px. A mode over a band
+    # that may be full of something is a guess that is usually right; the margin is paper by
+    # construction, because the card zone starts 96px in from each edge.
+    margin = 40
+    strip = b"".join(data[r * w:r * w + margin] for r in range(band))
+    paper = Counter(strip).most_common(1)[0][0] if strip else Counter(data).most_common(1)[0][0]
     for r in range(band - 1, -1, -1):
         row = data[r * w:(r + 1) * w]
         if max(abs(b - paper) for b in row) > PAPER_TOLERANCE:
