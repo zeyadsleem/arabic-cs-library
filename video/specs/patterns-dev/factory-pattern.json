@@ -1,0 +1,140 @@
+{
+  "id": "patterns-dev/vanilla--factory-pattern",
+  "book": "patterns-dev",
+  "title": "Factory Pattern (نمط المصنع)",
+  "head_left": "Patterns.dev — Web Design Patterns (أنماط تصميم تطبيقات الويب)",
+  "head_right": "Design patterns (أنماط التصميم)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/patterns-dev/vanilla--factory-pattern.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "patterns-dev-factory-pattern-p01",
+      "eyebrow": "أنماط التصميم · الفصل الأول",
+      "eyebrow_en": "Design patterns · Part one",
+      "title": "نمط المصنع",
+      "title_en": "Factory Pattern",
+      "title_px": 118,
+      "byline": "Lydia Hallie & Addy Osmani",
+      "lede": "دالة تعيد كائنًا بدل أن يكتب المستدعي كيف يُبنى: الفكرة صغيرة، والسؤال الحقيقي متى تختارها.",
+      "stats": [
+        {
+          "value": "دالة",
+          "label": "لا تحتاج صنفًا"
+        },
+        {
+          "value": "إعداد",
+          "label": "يُحسب مرة واحدة"
+        },
+        {
+          "value": "بديل",
+          "label": "صنف أو حاوية حقن"
+        }
+      ],
+      "reveal_at": 2.2,
+      "narration": "نأخذ في هذا الدرس صفحة واحدة من كتاب أنماط تصميم تطبيقات الويب: نمط المصنع. والفكرة أن دالة تعيد كائنًا بدل أن يتعامل المستدعي مع بناء الصنف وتسلسله، والسؤال الذي يستحق التوقّف هو متى يتفوق هذا النمط على بدائله."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-factory-pattern-p02",
+      "kicker": "التعريف",
+      "kicker_en": "The definition",
+      "title": "إعادة كائن لا بناء صنف",
+      "title_en": "Returning an object, not building a class",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "قد تعيد أشكالًا مختلفة بحسب ما تمرره",
+        "بلا كلمة جديدة ولا تسلسل أصناف",
+        "وبلا معرفة النوع الملموس"
+      ],
+      "reveal_at": "auto",
+      "narration": "المصنع دالة تتمثل مهمتها في إعادة كائن، وربما بأشكال كائن مختلفة وفق ما تمرره، من دون أن يضطر المستدعي إلى التعامل مع الكلمة المفتاحية للبناء أو تسلسلات الأصناف أو معرفة النوع الملموس الذي يستلمه."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-factory-pattern-p03",
+      "kicker": "في JavaScript",
+      "kicker_en": "In JavaScript",
+      "title": "دالة تكفي",
+      "title_en": "A function is enough",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "لا تحتاج صنفًا تقريبًا",
+        "دالة تلتقط الإعداد وتعيدة كائنًا حرفيًا",
+        "فالسؤال صار متى لا كيف"
+      ],
+      "reveal_at": "auto",
+      "narration": "في JavaScript الحديثة لا تحتاج تقريبًا إلى صنف لفعل ذلك: تكفي دالة تلتقط بعض الإعدادات وتعيد كائنًا حرفيًّا. ولم تعد الأسئلة المهمة كيف أنفذ مصنعًا، بل متى يتفوق المصنع على صنف، ومتى يتفوق على اتحاد مميز أو حاوية حقن تبعيات."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-factory-pattern-p04",
+      "kicker": "الشرطان",
+      "kicker_en": "The two conditions",
+      "title": "ما يجعله مصنعًا فعلًا",
+      "title_en": "What makes it a factory",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "يضم الإعداد فيحسبه مرة واحدة",
+        "وكل استدعاء يعيد استخدام القيم المغلقة",
+        "وإلا فهو دالة تعيد كائنًا"
+      ],
+      "reveal_at": "auto",
+      "narration": "هناك أمران يجعلان الدالة مصنعًا لا مجرد دالة تعيد كائنًا. الأول أنها تضم الإعداد: فتحدث خريطة الرتب والبحث عن العتبة مرة واحدة بالضبط عند إنشاء المسجّل. والثاني أن كل استدعاء لاحق يعيد استخدام القيم المغلقة بدل أن يعيد الحساب، وهذا هو الفرق بين تغليف وتكرار."
+    },
+    {
+      "template": "takeaway",
+      "id": "patterns-dev-factory-pattern-p05",
+      "eyebrow": "خلاصة الدرس",
+      "eyebrow_en": "What stays with you",
+      "title": "المصنع قرار لا عادة",
+      "title_en": "A factory is a choice",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "دالة تعيد كائنًا وتضم إعدادها",
+        "وقارنها بالصنف وباتحاد الأنواع وحقن التبعيات",
+        "فاختر حين يوضّح لا حين يعتاد"
+      ],
+      "reveal_at": 2.2,
+      "narration": "الخلاصة: المصنع دالة تعيد كائنًا وتضم إعدادها فتحسبه مرة واحدة. وقبل أن تكتبه اسأل نفسك ما الذي يقدّمه على صنف أو اتحاد مميز أو حاوية حقن تبعيات في هذه الحالة بالذات، فالنمط قرار يُتخذ حين يوضّح الشيفرة لا حين يصير عادة."
+    },
+    {
+      "template": "closing",
+      "id": "patterns-dev-factory-pattern-p06",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "نمط الوزن الخفيف",
+      "title_en": "Flyweight Pattern",
+      "title_px": 104,
+      "byline": "نمط الوزن الخفيف",
+      "url": "/book/patterns-dev/vanilla/flyweight-pattern/",
+      "note": "Patterns.dev — Lydia Hallie & Addy Osmani (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+      "narration": "بهذا نغلق هذا الدرس. وفي الصفحة التالية ننتقل إلى نمط الوزن الخفيف.",
+      "reveal_at": "auto"
+    }
+  ]
+}

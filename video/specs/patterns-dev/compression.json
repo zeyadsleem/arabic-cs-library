@@ -1,0 +1,158 @@
+{
+  "id": "patterns-dev/vanilla--compression",
+  "book": "patterns-dev",
+  "title": "Compression (الضغط)",
+  "head_left": "Patterns.dev — Web Design Patterns (أنماط تصميم تطبيقات الويب)",
+  "head_right": "Web performance (الأداء في الويب)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/patterns-dev/vanilla--compression.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "patterns-dev-compression-p01",
+      "eyebrow": "أنماط الأداء · الفصل الأول",
+      "eyebrow_en": "Performance patterns · Part one",
+      "title": "الضغط",
+      "title_en": "Compression",
+      "title_px": 118,
+      "byline": "Lydia Hallie & Addy Osmani",
+      "lede": "الشيفرة التي تُنقل عبر الشبكة هي ما ينتظر المستخدم. والضغط يقلّل هذا الوزن قبل أن يغادر الخادم.",
+      "stats": [
+        {
+          "value": "Gzip",
+          "label": "الطريقة الأكثر شيوعًا"
+        },
+        {
+          "value": "Brotli",
+          "label": "ضغط أفضل عند المستوى نفسه"
+        },
+        {
+          "value": "15–25%",
+          "label": "ما وفّرته شركات عند التحويل"
+        }
+      ],
+      "reveal_at": 2.2,
+      "narration": "نأخذ في هذا الدرس صفحة واحدة من كتاب أنماط تصميم تطبيقات الويب: الضغط. الفكرة أن الشيفرة قبل أن تعمل لا بدّ أن تُنقل، وضغطها يقلّل الزمن الذي تمرّ فيه عبر الشبكة قبل أن يراها المستخدم."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-compression-p02",
+      "kicker": "المكان",
+      "kicker_en": "Where it sits",
+      "title": "ثاني أكبر وزن في الصفحة",
+      "title_en": "The second heaviest weight",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "الشيفرة ثاني أكبر مساهم في حجم الصفحة",
+        "وثاني أكثر مورد مطلوب بعد الصور",
+        "فالضغط يقلّل زمن نقلها"
+      ],
+      "reveal_at": "auto",
+      "narration": "الشيفرة ثاني أكبر مساهم في حجم الصفحة، وثاني أكثر مورد ويب مطلوب على الإنترنت بعد الصور. ولهذا نستخدم أنماطًا تقلّل زمن نقلها وتحميلها وتنفيذها، والضغط واحد منها: فهو يقلّل الزمن اللازم لنقل السكربتات عبر الشبكة."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-compression-p03",
+      "kicker": "الطريقتان",
+      "kicker_en": "The two methods",
+      "title": "Gzip و Brotli",
+      "title_en": "Gzip and Brotli",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "الاثنتان مدعومتان على نطاق واسع",
+        "ونسبة Brotli أفضل عند المستوى نفسه",
+        "والقياس على مواقع حقيقية يرجّحه"
+      ],
+      "reveal_at": "auto",
+      "narration": "الطريقتان الأكثر شيوعًا لضغط الشيفرة هما Gzip وBrotli، وتدعمهما المتصفحات الحديثة على نطاق واسع. ويوفّر Brotli نسبة ضغط أفضل عند مستويات ضغط متشابهة، وقد لاحظت شركات انخفاضًا في أحجام الملفات بنسبة تتراوح بين خمسة عشر وخمسة وعشرين في المئة بعد الانتقال إليه من Gzip."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-compression-p04",
+      "kicker": "المقايضة",
+      "kicker_en": "The trade-off",
+      "title": "حزمة واحدة تضغط أفضل",
+      "title_en": "One bundle compresses better",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "ضغط المجموع أصغر من مجموع الضغطين",
+        "فالتقسيم يكلّف في الضغط",
+        "ويكسب في التخزين المؤقت"
+      ],
+      "reveal_at": "auto",
+      "narration": "ثمّة قاعدة تفسّر المقايضة: ضغط مجموع جزأين أصغر من مجموع ضغط كل جزء على حدة، فالحزمة الكبيرة الواحدة تُضغط أفضل من عدة حزم صغيرة. وهذا يتعارض مع إزالة التكرار والتخزين المؤقت، لأن الأجزاء الأصغر تُخزَّن وتُحدَّث بشكل مستقل. والتقسيم الدقيق هو ما يتعامل مع هذه المقايضة بدل أن يختار أحد الطرفين."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-compression-p05",
+      "kicker": "الحدّ",
+      "kicker_en": "The limit",
+      "title": "دقة الأجزاء قد تضعّف الضغط",
+      "title_en": "Fine chunks can weaken compression",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "أجزاء كثيرة تُصعّب التخزين المؤقت",
+        "وقد تعتمد ضغطًا أضعف",
+        "فاختر استراتيجيتك بحسب العدد"
+      ],
+      "reveal_at": "auto",
+      "narration": "اضغط الشيفرة وراقب أحجام الأجزاء للحصول على أفضل أداء. فدقة الأجزاء العالية قد تساعد على إزالة التكرار والتخزين المؤقت، لكنها قد تعتمد ضغطًا أضعف وتؤثّر في التحميل عندما يكون عدد الأجزاء بين خمسين ومئة. واختيار استراتيجية الضغط يبقى قرارك أنت بحسب مشروعك."
+    },
+    {
+      "template": "takeaway",
+      "id": "patterns-dev-compression-p06",
+      "eyebrow": "خلاصة الدرس",
+      "eyebrow_en": "What stays with you",
+      "title": "اضغط، ثم قِس الأجزاء",
+      "title_en": "Compress, then measure the chunks",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "Brotli أفضل من Gzip عند المستوى نفسه",
+        "ضغط المجموع أفضل من مجموع الضغطين",
+        "وكثرة الأجزاء قد تكلّف في الضغط"
+      ],
+      "reveal_at": 2.2,
+      "narration": "الخلاصة: الضغط يقلّل زمن نقل الشيفرة، وBrotli يعطي ضغطًا أفضل من Gzip عند المستوى نفسه. وتذكّر أن ضغط المجموع أفضل من مجموع الضغطين، وأن كثرة الأجزاء قد تكلّفك في الضغط والتخزين المؤقت، فاضغط وقِس معًا."
+    },
+    {
+      "template": "closing",
+      "id": "patterns-dev-compression-p07",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الاستيراد الديناميكي",
+      "title_en": "Dynamic Import",
+      "title_px": 104,
+      "byline": "الاستيراد الديناميكي",
+      "url": "/book/patterns-dev/vanilla/dynamic-import/",
+      "note": "Patterns.dev — Lydia Hallie & Addy Osmani (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+      "narration": "بهذا نغلق هذا الدرس. وفي الصفحة التالية ننتقل إلى الاستيراد الديناميكي.",
+      "reveal_at": "auto"
+    }
+  ]
+}

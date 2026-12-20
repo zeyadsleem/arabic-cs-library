@@ -1,0 +1,140 @@
+{
+  "id": "patterns-dev/vanilla--import-on-interaction",
+  "book": "patterns-dev",
+  "title": "Import on Interaction (الاستيراد عند التفاعل)",
+  "head_left": "Patterns.dev — Web Design Patterns (أنماط تصميم تطبيقات الويب)",
+  "head_right": "Web performance (الأداء في الويب)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/patterns-dev/vanilla--import-on-interaction.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "patterns-dev-import-on-interaction-p01",
+      "eyebrow": "أنماط الأداء · الفصل الأول",
+      "eyebrow_en": "Performance patterns · Part one",
+      "title": "الاستيراد عند التفاعل",
+      "title_en": "Import on Interaction",
+      "title_px": 108,
+      "byline": "Lydia Hallie & Addy Osmani",
+      "lede": "ما لا يظهر إلا بنقرة لا يحتاج أن يُحمَّل قبلها: أجّله إلى اللحظة التي يطلبه المستخدم فيها.",
+      "stats": [
+        {
+          "value": "نقرة",
+          "label": "لحظة التحميل المناسبة"
+        },
+        {
+          "value": "FID",
+          "label": "تأخير أول إدخال"
+        },
+        {
+          "value": "TBT",
+          "label": "إجمالي وقت الحجب"
+        }
+      ],
+      "reveal_at": 2.2,
+      "narration": "نأخذ في هذا الدرس صفحة واحدة من كتاب أنماط تصميم تطبيقات الويب: الاستيراد عند التفاعل. والفكرة أن الموارد غير الحرجة تُحمَّل كسولًا في اللحظة التي يتفاعل فيها المستخدم مع الواجهة التي تحتاجها، لا قبلها."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-import-on-interaction-p02",
+      "kicker": "المشكلة",
+      "kicker_en": "The problem",
+      "title": "تحميل عاجل لما لا يلزم",
+      "title_en": "Loading urgently what is not needed",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "شيفرة لا تُرى إلا بعد نقرة أو تمرير",
+        "ومنها شيفرتك ومنها أدوات أطراف ثالثة",
+        "وتحميلها فورًا قد يحجب الخيط الرئيسي"
+      ],
+      "reveal_at": "auto",
+      "narration": "قد تحتوي صفحتك على شيفرة أو بيانات لمكوّن أو مورد ليس ضروريًّا فورًا، كجزء من الواجهة لا يراه المستخدم إلا إذا نقر أو مرّر. وينطبق هذا على شيفرة تكتبها بنفسك، وينطبق أيضًا على عناصر الأطراف الثالثة مثل مشغّلات الفيديو وأدوات الدردشة التي تحتاج عادة إلى نقرة لعرض واجهتها الرئيسية."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-import-on-interaction-p03",
+      "kicker": "الكلفة",
+      "kicker_en": "The cost",
+      "title": "حجب يؤخّر ما هو أهمّ",
+      "title_en": "Blocking that delays what matters",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "التحميل العاجل قد يحجب الخيط الرئيسي",
+        "فيؤخّر تفاعل المستخدم مع الأهم",
+        "وينعكس على مقاييس الجاهزية"
+      ],
+      "reveal_at": "auto",
+      "narration": "قد يؤدي تحميل هذه الموارد بشكل عاجل، أي فورًا، إلى حجب الخيط الرئيسي إذا كانت مكلفة، مما يؤخّر الوقت الذي يصبح فيه المستخدم قادرًا على التفاعل مع أجزاء أكثر أهمية في الصفحة. وقد يؤثّر ذلك في مقاييس جاهزية التفاعل، مثل تأخير أول إدخال، وإجمالي وقت الحجب، والزمن حتى التفاعل."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-import-on-interaction-p04",
+      "kicker": "الحل",
+      "kicker_en": "The fix",
+      "title": "لحظة أنسب للتحميل",
+      "title_en": "A better moment to load",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "عند أول تفاعل مع المكوّن",
+        "لا عند تحميل الصفحة",
+        "فتُصرف الكلفة على من طلبها"
+      ],
+      "reveal_at": "auto",
+      "narration": "بدلًا من تحميل هذه الموارد فورًا يمكنك تحميلها في لحظة أكثر ملاءمة، وأوضحها عندما ينقر المستخدم للتفاعل مع هذا المكوّن للمرة الأولى. فالكلفة تُصرف على من طلب الميزة، ولا يدفعها كل زائر للصفحة من أجل زرّ لم ينقر عليه أحد."
+    },
+    {
+      "template": "takeaway",
+      "id": "patterns-dev-import-on-interaction-p05",
+      "eyebrow": "خلاصة الدرس",
+      "eyebrow_en": "What stays with you",
+      "title": "أجّل إلى أول تفاعل",
+      "title_en": "Defer to the first interaction",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "حمّل غير الحرج عند الحاجة إليه",
+        "واحمِ الخيط الرئيسي من الحجب",
+        "فالمقاييس تتحسّن قبل أن يشتكي أحد"
+      ],
+      "reveal_at": 2.2,
+      "narration": "الخلاصة: ما لا يظهر إلا بتفاعل يُحمَّل عند أول تفاعل، لا مع الصفحة. وبهذا تحمي الخيط الرئيسي من عمل لم يطلبه أحد بعد، فتتحسّن مقاييس الجاهزية قبل أن يشتكي مستخدم من بطء لم يعرف سببه."
+    },
+    {
+      "template": "closing",
+      "id": "patterns-dev-import-on-interaction-p06",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الاستيراد عند الظهور",
+      "title_en": "Import on Visibility",
+      "title_px": 104,
+      "byline": "الاستيراد عند الظهور",
+      "url": "/book/patterns-dev/vanilla/import-on-visibility/",
+      "note": "Patterns.dev — Lydia Hallie & Addy Osmani (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+      "narration": "بهذا نغلق هذا الدرس. وفي الصفحة التالية ننتقل إلى الاستيراد عند الظهور.",
+      "reveal_at": "auto"
+    }
+  ]
+}

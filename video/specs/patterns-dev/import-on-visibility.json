@@ -1,0 +1,140 @@
+{
+  "id": "patterns-dev/vanilla--import-on-visibility",
+  "book": "patterns-dev",
+  "title": "Import on Visibility (الاستيراد عند الظهور)",
+  "head_left": "Patterns.dev — Web Design Patterns (أنماط تصميم تطبيقات الويب)",
+  "head_right": "Web performance (الأداء في الويب)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/patterns-dev/vanilla--import-on-visibility.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "patterns-dev-import-on-visibility-p01",
+      "eyebrow": "أنماط الأداء · الفصل الأول",
+      "eyebrow_en": "Performance patterns · Part one",
+      "title": "الاستيراد عند الظهور",
+      "title_en": "Import on Visibility",
+      "title_px": 108,
+      "byline": "Lydia Hallie & Addy Osmani",
+      "lede": "ما هو خارج الشاشة الآن لا يحتاج أن يُحمَّل الآن. وهذا ينطبق على الصور كما ينطبق على المكوّنات.",
+      "stats": [
+        {
+          "value": "إطار العرض",
+          "label": "ما يحدّد الظهور"
+        },
+        {
+          "value": "IntersectionObserver",
+          "label": "واجهة تقيس الظهور"
+        },
+        {
+          "value": "تمرير",
+          "label": "اللحظة التي يُطلب فيها الباقي"
+        }
+      ],
+      "reveal_at": 2.2,
+      "narration": "نأخذ في هذا الدرس صفحة واحدة من كتاب أنماط تصميم تطبيقات الويب: الاستيراد عند الظهور. فإلى جانب تفاعل المستخدم هناك مكوّنات لا تظهر في الصفحة الأولية، ولا حاجة إلى تحميلها قبل أن تدخل الشاشة."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-import-on-visibility-p02",
+      "kicker": "السابقة",
+      "kicker_en": "The precedent",
+      "title": "الصور سبقت المكوّنات",
+      "title_en": "Images got here first",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "الصور خارج إطار العرض تُحمَّل عند التمرير",
+        "وهذا يقلّل زمن التحميل الأولي",
+        "والمكوّنات تستحق المعاملة نفسها"
+      ],
+      "reveal_at": "auto",
+      "narration": "من الأمثلة الجيدة على ذلك التحميل الكسول للصور التي لا تظهر مباشرة في إطار العرض، والتي لا تُحمَّل إلا عندما يمرّر المستخدم إلى الأسفل. ولأننا لا نطلب جميع الصور فورًا يمكننا تقليل زمن التحميل الأولي، ويمكننا فعل الشيء نفسه مع المكوّنات."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-import-on-visibility-p03",
+      "kicker": "القياس",
+      "kicker_en": "The measurement",
+      "title": "كيف نعرف أنه ظهر",
+      "title_en": "How we know it is visible",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "واجهة تقيس تقاطع العنصر مع إطار العرض",
+        "أو مكتبة تغلّفها",
+        "فالشرط صار قابلًا للقياس"
+      ],
+      "reveal_at": "auto",
+      "narration": "لنعرف ما إذا كانت المكوّنات موجودة حاليًّا في إطار العرض يمكننا استخدام واجهة تقيس تقاطع العنصر مع الإطار، أو استخدام مكتبات جاهزة تضيف الاستيراد عند الظهور إلى تطبيقنا بسرعة. والمهم أن الشرط صار قابلًا للقياس لا للتقدير: ظهور أو عدم ظهور."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-import-on-visibility-p04",
+      "kicker": "الفرق",
+      "kicker_en": "The difference",
+      "title": "ظهور لا نقرة",
+      "title_en": "Visibility, not a click",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "التفاعل يحتاج نقرة",
+        "والظهور يحتاج تمريرًا",
+        "وكلاهما يؤجّل بلا أن يخفي شيئًا"
+      ],
+      "reveal_at": "auto",
+      "narration": "الفرق بين النمطين في الإشارة التي تنتظرها: الاستيراد عند التفاعل ينتظر نقرة، والاستيراد عند الظهور ينتظر تمريرًا. وكلاهما يؤجّل التحميل بلا أن يخفي شيئًا عن المستخدم، لأن ما يُؤجَّل هو ما لم يطلبه بعد لا ما طلبه ولم يجده."
+    },
+    {
+      "template": "takeaway",
+      "id": "patterns-dev-import-on-visibility-p05",
+      "eyebrow": "خلاصة الدرس",
+      "eyebrow_en": "What stays with you",
+      "title": "ما تحت الشاشة ينتظر",
+      "title_en": "Below the fold waits",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "قِس الظهور لا تخمّنه",
+        "وأجّل ما هو خارج إطار العرض",
+        "فالتحميل الأولي يبقى أخفّ"
+      ],
+      "reveal_at": 2.2,
+      "narration": "الخلاصة: قِس ظهور المكوّن بواجهة تقيس التقاطع أو بمكتبة تغلّفها، وأجّل ما هو خارج إطار العرض إلى أن يدخل. فبهذا يبقى التحميل الأولي أخفّ، ويُصرف العمل على ما يراه المستخدم فعلًا لا على ما قد يراه."
+    },
+    {
+      "template": "closing",
+      "id": "patterns-dev-import-on-visibility-p06",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تسلسل التحميل",
+      "title_en": "Loading Sequence",
+      "title_px": 104,
+      "byline": "تسلسل التحميل",
+      "url": "/book/patterns-dev/vanilla/loading-sequence/",
+      "note": "Patterns.dev — Lydia Hallie & Addy Osmani (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+      "narration": "بهذا نغلق هذا الدرس. وفي الصفحة التالية ننتقل إلى تسلسل التحميل.",
+      "reveal_at": "auto"
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "id": "patterns-dev/vanilla--flyweight-pattern",
+  "book": "patterns-dev",
+  "title": "Flyweight Pattern (نمط الوزن الخفيف)",
+  "head_left": "Patterns.dev — Web Design Patterns (أنماط تصميم تطبيقات الويب)",
+  "head_right": "Design patterns (أنماط التصميم)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/patterns-dev/vanilla--flyweight-pattern.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "patterns-dev-flyweight-pattern-p01",
+      "eyebrow": "أنماط التصميم · الفصل الأول",
+      "eyebrow_en": "Design patterns · Part one",
+      "title": "نمط الوزن الخفيف",
+      "title_en": "Flyweight Pattern",
+      "title_px": 112,
+      "byline": "Lydia Hallie & Addy Osmani",
+      "lede": "عندما تتشابه آلاف الكائنات، لا تكرّر ما لا يتغيّر: شاركه، واحتفظ لكل نسخة بما يخصّها وحدها.",
+      "stats": [
+        {
+          "value": "مشترك",
+          "label": "ما لا يتغيّر أبدًا"
+        },
+        {
+          "value": "خارجي",
+          "label": "ما يخصّ كل نسخة"
+        },
+        {
+          "value": "أسماء كثيرة",
+          "label": "منها Atomic CSS ومجمعات الكائنات"
+        }
+      ],
+      "reveal_at": 2.2,
+      "narration": "نأخذ في هذا الدرس صفحة واحدة من كتاب أنماط تصميم تطبيقات الويب: نمط الوزن الخفيف. والفكرة أن كائنات كثيرة متشابهة لا تحتاج أن تحمل كل واحدة منها بياناتها كاملة، فما لا يتغيّر يُشارك، وما يخصّ كل نسخة يُقدَّم عند الاستدعاء."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-flyweight-pattern-p02",
+      "kicker": "المتى",
+      "kicker_en": "When",
+      "title": "عدد هائل من المتشابهات",
+      "title_en": "A huge number of near-identical objects",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "عرض أو تتبّع لعدد هائل",
+        "والغالبية العظمى منها متشابهة",
+        "فتُستخرج الأجزاء الثابتة مرة واحدة"
+      ],
+      "reveal_at": "auto",
+      "narration": "الوزن الخفيف نمط هيكلي للمواقف التي يحتاج فيها تطبيق إلى العرض أو تتبّع عدد هائل من الكائنات التي تبدو متشابهة في الغالبية العظمى. وبدلًا من أن يملك كل كائن مجموعة البيانات الكاملة التي يحتاجها للعرض، تستخرج الأجزاء التي لا تتغيّر أبدًا وتخزنها مرة واحدة، متتركة بين جميع المستهلكين."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-flyweight-pattern-p03",
+      "kicker": "الشكل",
+      "kicker_en": "The shape",
+      "title": "مجموعة صغيرة وحالة لكل نسخة",
+      "title_en": "A small shared set and a per-instance state",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "مجموعة صغيرة وثابتة من المشتركات",
+        "وسياق يُقدَّم عند الاستدعاء",
+        "وهذا الشكل هو ما يجعل النمط معروفًا"
+      ],
+      "reveal_at": "auto",
+      "narration": "لم يصبح النمط نمط تصميم إلا لأنه له شكل يمكن التعرف عليه: مجموعة صغيرة وثابتة من الكائنات المشتركة، إضافة إلى سياق لكل نسخة يُقدَّم عند الاستدعاء. وهذا الشكل يظهر اليوم بأسماء كثيرة، منها العرض بنسخ مثلثة، وAtomic CSS، ومجمعات الكائنات، والأصناف المخفية، وذاكرة مؤقتة للقواعد."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-flyweight-pattern-p04",
+      "kicker": "التقسيم",
+      "kicker_en": "The split",
+      "title": "داخلي وخارجي",
+      "title_en": "Intrinsic and extrinsic",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "الداخلي نفسه لكل مستهلك وهو آمن للمشاركة",
+        "والخارجي يخصّ نسخة واحدة",
+        "والحيلة كلها في هذا التقسيم"
+      ],
+      "reveal_at": "auto",
+      "narration": "حيلة التعرف على الوزن الخفيف تقسيم الكائن إلى مجموعتين: الداخلية، وهي قيم تكون نفسها لكل مستهلك وهي آمنة للمشاركة، والخارجية، وهي ما يخصّ نسخة واحدة ولا يمكن أن يُشارك. ومن يخلط بينهما إما يشارك ما لا يصحّ مشاركته أو يكرّر ما كان يمكن أن يُشارك."
+    },
+    {
+      "template": "takeaway",
+      "id": "patterns-dev-flyweight-pattern-p05",
+      "eyebrow": "خلاصة الدرس",
+      "eyebrow_en": "What stays with you",
+      "title": "شارك الثابت واحمل المتغيّر",
+      "title_en": "Share the fixed, carry the varying",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "افصل ما لا يتغيّر عمّا يتغيّر لكل نسخة",
+        "شارك الأول وقدّم الثاني عند الاستدعاء",
+        "والنمط يظهر بأسماء كثيرة اليوم"
+      ],
+      "reveal_at": 2.2,
+      "narration": "الخلاصة: افصل في الكائن ما لا يتغيّر أبدًا عمّا يتغيّر لكل نسخة، فشارك الأول وقدّم الثاني عند الاستدعاء. وبهذا الشكل يظهر النمط في كود اليوم بأسماء كثيرة لا تحتاج أن تعرفها باسمه لتستفيد منه."
+    },
+    {
+      "template": "closing",
+      "id": "patterns-dev-flyweight-pattern-p06",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الاستيراد عند التفاعل",
+      "title_en": "Import on Interaction",
+      "title_px": 104,
+      "byline": "الاستيراد عند التفاعل",
+      "url": "/book/patterns-dev/vanilla/import-on-interaction/",
+      "note": "Patterns.dev — Lydia Hallie & Addy Osmani (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+      "narration": "بهذا نغلق هذا الدرس. وفي الصفحة التالية ننتقل إلى الاستيراد عند التفاعل.",
+      "reveal_at": "auto"
+    }
+  ]
+}

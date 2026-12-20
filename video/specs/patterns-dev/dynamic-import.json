@@ -1,0 +1,140 @@
+{
+  "id": "patterns-dev/vanilla--dynamic-import",
+  "book": "patterns-dev",
+  "title": "Dynamic Import (الاستيراد الديناميكي)",
+  "head_left": "Patterns.dev — Web Design Patterns (أنماط تصميم تطبيقات الويب)",
+  "head_right": "Web performance (الأداء في الويب)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/patterns-dev/vanilla--dynamic-import.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "patterns-dev-dynamic-import-p01",
+      "eyebrow": "أنماط الأداء · الفصل الأول",
+      "eyebrow_en": "Performance patterns · Part one",
+      "title": "الاستيراد الديناميكي",
+      "title_en": "Dynamic Import",
+      "title_px": 112,
+      "byline": "Lydia Hallie & Addy Osmani",
+      "lede": "مكوّن لا يراه المستخدم في أول شاشة لا يستحق أن يُنزَّل معها. تأجيله إلى لحظة الحاجة يقلّل ما يُنقل في البداية.",
+      "stats": [
+        {
+          "value": "1.5MiB",
+          "label": "الحزمة قبل التأجيل"
+        },
+        {
+          "value": "1.33MiB",
+          "label": "بعد تأجيل مكوّن واحد"
+        },
+        {
+          "value": "Suspense",
+          "label": "أداة التأجيل في React"
+        }
+      ],
+      "reveal_at": 2.2,
+      "narration": "نأخذ في هذا الدرس صفحة واحدة من كتاب أنماط تصميم تطبيقات الويب: الاستيراد الديناميكي. الفكرة أن مكوّنًا لا يظهر إلا بنقرة لا يحتاج أن يكون في الحزمة الأولى، وتأجيله يقلّل ما ينزّله المستخدم قبل أن يرى شيئًا."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-dynamic-import-p02",
+      "kicker": "المشكلة",
+      "kicker_en": "The problem",
+      "title": "مكوّن في الحزمة بلا داعٍ",
+      "title_en": "A component that need not be there",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "أربعة مكوّنات في تطبيق الدردشة",
+        "وثلاثة فقط تُستخدم عند التحميل الأولي",
+        "والرابع لا يظهر إلا بنقرة"
+      ],
+      "reveal_at": "auto",
+      "narration": "في تطبيق الدردشة أربعة مكوّنات رئيسية، لكن ثلاثة فقط تُستخدم فورًا عند التحميل الأولي، أما منتقي الرموز فلا يظهر مباشرة وقد لا يُعرض أصلًا إن لم ينقر المستخدم عليه. وهذا يعني أننا أضفنا وحدته بلا داعٍ إلى حزمة التحميل الأولية، مما قد يزيد زمن التحميل."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-dynamic-import-p03",
+      "kicker": "الحل",
+      "kicker_en": "The fix",
+      "title": "استيراد عند الحاجة",
+      "title_en": "Import when needed",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "استيراد ديناميكي بدل الساكن",
+        "وحدّ تعليق يعرض بديلًا أثناء التحميل",
+        "ثم يُنفَّذ المكوّن عند أول عرض"
+      ],
+      "reveal_at": "auto",
+      "narration": "لحلّ المشكلة نستورد المكوّن ديناميكيًّا بدل الاستيراد الساكن، فلا نستورده إلا عندما نريد إظهاره. وإحدى الطرق السهلة في React استخدام حدّ تعليق يستقبل المكوّن الذي ينبغي تحميله ديناميكيًّا، فيعرض التطبيق محتواه بسرعة أكبر، وعندما ينقر المستخدم تُعرض الوحدة المستوردة كسولًا، ويقبل الحدّ خاصية بديلة تُعرض أثناء التحميل."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-dynamic-import-p04",
+      "kicker": "المكسب",
+      "kicker_en": "The gain",
+      "title": "من 1.5 إلى 1.33 ميغابايت",
+      "title_en": "From 1.5 to 1.33 MiB",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "حزمة أولية أصغر",
+        "وتحميل أولي أسرع",
+        "وبديل يخبر المستخدم أنه ليس تجمّدًا"
+      ],
+      "reveal_at": "auto",
+      "narration": "بدلًا من إضافة المكوّن بلا داعٍ إلى الحزمة الأولى نقسمه إلى حزمة خاصة به ونقلّل حجم الحزمة الأولى. وحيث كانت الحزمة سابقًا بحجم واحد فاصلة خمسة ميغابايت صارت واحد فاصلة ثلاثة وثلاثين بفضل تعليق استيراد مكوّن واحد. والحزمة الأصغر تعني تحميلًا أوليًّا أسرع، والبديل يخبر المستخدم أن التطبيق لم يتجمّد بل ينتظر قليلًا."
+    },
+    {
+      "template": "takeaway",
+      "id": "patterns-dev-dynamic-import-p05",
+      "eyebrow": "خلاصة الدرس",
+      "eyebrow_en": "What stays with you",
+      "title": "أجّل ما لا يُرى أولًا",
+      "title_en": "Defer what is not seen first",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "استورد ديناميكيًّا ما لا يظهر في البداية",
+        "واعرض بديلًا أثناء التحميل",
+        "فالحزمة الأولى هي ما ينتظره المستخدم"
+      ],
+      "reveal_at": 2.2,
+      "narration": "الخلاصة: ما لا يظهر في أول شاشة يُستورد ديناميكيًّا بدل أن يُشحن مع الحزمة الأولى، ويُعرض بديل أثناء تحميله حتى يعرف المستخدم أن التطبيق يعمل. فالحزمة الأولى هي التي ينتظرها المستخدم، وكل ما يُؤجَّل منها يُختصر من ذلك الانتظار."
+    },
+    {
+      "template": "closing",
+      "id": "patterns-dev-dynamic-import-p06",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "نمط المصنع",
+      "title_en": "Factory Pattern",
+      "title_px": 104,
+      "byline": "نمط المصنع",
+      "url": "/book/patterns-dev/vanilla/factory-pattern/",
+      "note": "Patterns.dev — Lydia Hallie & Addy Osmani (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+      "narration": "بهذا نغلق هذا الدرس. وفي الصفحة التالية ننتقل إلى نمط المصنع.",
+      "reveal_at": "auto"
+    }
+  ]
+}
