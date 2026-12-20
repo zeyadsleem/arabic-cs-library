@@ -1,0 +1,86 @@
+{
+  "id": "kinney/visual-studio-code--using-dev-containers-in-vscode",
+  "book": "kinney",
+  "title": "Setting Up a Dev Container (إعداد حاوية تطوير)",
+  "head_left": "Visual Studio Code (محرّر Visual Studio Code)",
+  "head_right": "Setting Up a Dev Container",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/visual-studio-code--using-dev-containers-in-vscode.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-visual-studio-code--using-dev-containers-in-vscode-p01",
+      "kicker": "الانتقال",
+      "kicker_en": "The shift",
+      "items": [
+        "عرفنا لماذا",
+        "والآن كيف",
+        "بخطوات قابلة للتكرار"
+      ],
+      "title": "من الفكرة إلى الإعداد",
+      "title_en": "From the idea to the setup",
+      "narration": "بعد أن فهمنا لماذا، لننتقل إلى الجانب العملي ونتعلّم كيف نهيّئ حاويات التطوير في المحرّر. والفكرة التي شرحناها تصير الآن خطوات: متطلّبات، ثم إضافة، ثم ملف، ثم فتح داخل الحاوية.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-visual-studio-code--using-dev-containers-in-vscode-p02",
+      "kicker": "المتطلّبات",
+      "kicker_en": "Prerequisites",
+      "items": [
+        "محرّك حاويات عامل",
+        "والأسهل على الأنظمة المكتبية تطبيق سطح المكتب",
+        "وقبل أن تبدأ لا بعده"
+      ],
+      "title": "قبل أن تبدأ",
+      "title_en": "Before you start",
+      "narration": "قبل أن تبدأ رحلتك مع حاوية التطوير تأكّد من توفّر المتطلّبات. وأهمّها محرّك الحاويات: فعلى الأنظمة المكتبية يُعدّ تطبيق سطح المكتب أسهل طريقة لتشغيله، ونزّله وثبّته قبل أن تحاول فتح مشروعك داخل حاوية.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-visual-studio-code--using-dev-containers-in-vscode-p03",
+      "kicker": "الترتيب",
+      "kicker_en": "The order",
+      "items": [
+        "متطلّب ثم إضافة",
+        "ثم ملف الحاوية",
+        "ثم إعادة الفتح"
+      ],
+      "title": "الترتيب يوفّر الوقت",
+      "title_en": "The order saves time",
+      "narration": "الترتيب نفسه هو نصف الدرس: متطلّب مثبّت، ثم إضافة المحرّر، ثم ملف تعريف الحاوية في المستودع، ثم إعادة الفتح داخل الحاوية. ومن يقلب الترتيب يجد نفسه يشخّص فشلًا في الملف وهو في الحقيقة محرّك غير مثبّت أو إضافة غير مفعّلة.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney/visual-studio-code--using-dev-containers-in-vscode-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "Emmet في Visual Studio Code: الحلول",
+      "title_en": "Emmet in Visual Studio Code: Solutions",
+      "title_px": 56,
+      "byline": "القسم التالي · Emmet في Visual Studio Code: الحلول",
+      "url": "/book/kinney/visual-studio-code/vscode-emmet-solutions/",
+      "note": "Visual Studio Code — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "بعد الإعداد تأتي حلول التمارين، ومنها تمارين إيميت.",
+      "reveal_at": "auto"
+    }
+  ]
+}

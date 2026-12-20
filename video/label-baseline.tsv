@@ -69,7 +69,6 @@ hono/middleware-builtin--method-override#hono-mo-p04	/book/hono/middleware-built
 hono/middleware-builtin--mount#hono-mount-p04	/book/hono/middleware-builtin/pretty-json/
 hono/middleware-builtin--trailing-slash#hono-ts-p04	/book/hono/middleware-third-party/index/
 kinney/openclaw--index#kinney-koc-p11	/book/kinney/python-ai/index/
-kinney/self-testing-ai-agents--index#kinney-sta-p11	/book/kinney/storybook/index/
 kinney/tailwind--index#kinney-tw-p11	/book/kinney/testing/index/
 mathematics-for-cs/1-0-overview#mcs-1-0-overview-p04	/book/mathematics-for-cs/ch01-what-is-a-proof/sec-propositions/
 mathematics-for-cs/1-1-propositions#mcs-1-1-p06	/book/mathematics-for-cs/ch01-what-is-a-proof/sec-predicates/
@@ -239,3 +238,9 @@ pgexercises/date--index#pgx-d-p10	/book/pgexercises/arrays/index/
 # closure above applies to cards written from here, and 0046's generator is what writes them
 # now. Each byline is a true prefix of its destination label; the page supplies the title.
 kinney/ai-development--index#kinney-ai-development--index-p05	/book/kinney/ai-development/plan-implement-verify/
+
+# Added 20 Dec with the openclaw rows: automation-ideas p05 prints «القسم التالي · تكامل Gmail»
+# and the destination's label now reads «الفيديو الأربعون · تكامل Gmail وGoogle Calendar».
+# The film is served and carries the shorter line, so the card waits for a re-cut rather than
+# being edited away from the film.
+kinney/openclaw--automation-ideas#kinney-openclaw--automation-ideas-p05	/book/kinney/openclaw/gmail-and-google-calendar-integration/

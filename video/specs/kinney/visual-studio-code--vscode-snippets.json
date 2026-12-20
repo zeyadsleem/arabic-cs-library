@@ -1,0 +1,116 @@
+{
+  "id": "kinney/visual-studio-code--vscode-snippets",
+  "book": "kinney",
+  "title": "Using Snippets (استخدام المقتطفات)",
+  "head_left": "Visual Studio Code (محرّر Visual Studio Code)",
+  "head_right": "Using Snippets",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/visual-studio-code--vscode-snippets.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-visual-studio-code--vscode-snippets-p01",
+      "kicker": "التعريف",
+      "kicker_en": "The definition",
+      "items": [
+        "كتل شيفرة مكتوبة مسبقًا",
+        "تُدرج ببادئة قصيرة",
+        "وليست نصًّا ثابتًا"
+      ],
+      "title": "أكثر من قالب جامد",
+      "title_en": "More than a static template",
+      "narration": "المقتطفات كتل شيفرة مكتوبة مسبقًا يمكنك إدراجها سريعًا في محرّرك بكلمة مفتاحية أو بادئة قصيرة. ولا يظلمها من يصفها بأنها قوالب شيفرة أو اختصارات لبنى كثيرة الاستخدام، فهي في المحرّر أكثر من نص ثابت: ديناميكية وتفاعلية وتتيح لك تخصيصها وتكييفها مع احتياجاتك المحدّدة.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-visual-studio-code--vscode-snippets-p02",
+      "kicker": "المكسب الأول",
+      "kicker_en": "The first gain",
+      "items": [
+        "حلقات وتعريفات دوال وأصناف",
+        "بلا كتابة من الصفر",
+        "فيتحرّر وقت للمنطق"
+      ],
+      "title": "أتمتة المتكرّر",
+      "title_en": "Automating the repeated",
+      "narration": "أول مكسب أن المقتطفات تُغني عن كتابة أنماط الشيفرة الشائعة يدويًّا مرارًا: تخيّل كتابة الحلقات أو تعريفات الدوال أو بنى الأصناف من الصفر في كل مرة. والمقتطفات تؤتمت ذلك، فتوفّر وقتًا وجهدًا، وتقضي وقتًا أقل في كتابة الشيفرة الجاهزة المتكرّرة ووقتًا أكثر في التركيز على المنطق الأساسي لتطبيقك.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-visual-studio-code--vscode-snippets-p03",
+      "kicker": "المكسب الثاني",
+      "kicker_en": "The second gain",
+      "items": [
+        "كتل مختبَرة مسبقًا",
+        "تقلّل الأخطاء المطبعية",
+        "وفرض الاتساق في الفريق"
+      ],
+      "title": "أقلّ خطأً وأكثر اتساقًا",
+      "title_en": "Fewer errors, more consistency",
+      "narration": "ثاني مكسبين أن البرمجة اليدوية معرّضة للأخطاء، خصوصًا في المهام المتكرّرة، وتوفّر المقتطفات كتل شيفرة مختبَرة مسبقًا ما يقلّل احتمال الأخطاء المطبعية والصياغية والمنطقية. وهي أيضًا تضمن الاتساق في قاعدتك البرمجية بتوفير بنى موحّدة، وهذا مفيد بوجه خاص في مشاريع الفرق حيث الحفاظ على نمط واحد أمر بالغ الأهمية.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-visual-studio-code--vscode-snippets-p04",
+      "kicker": "المكسب الثالث",
+      "kicker_en": "The third gain",
+      "items": [
+        "مراجع للغات والأطر الجديدة",
+        "تتعوّد بها على الصياغة",
+        "وبنى شائعة تُكتب مرة"
+      ],
+      "title": "مرجع يتعلّم منه القارئ",
+      "title_en": "A reference you learn from",
+      "narration": "ثالث المكاسب أن المقتطفات تكون مراجع وأدوات تعليمية للغات أو الأطر الجديدة: فبإنشاء مقتطفات للبنى الشائعة تتعوّد على الصياغة وأفضل الممارسات. وهذا يجعلها أكثر من اختصار: تصير وثيقة صغيرة لما اتفق عليه فريقك، مكتوبة بالشيفرة لا بالكلام.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-visual-studio-code--vscode-snippets-p05",
+      "kicker": "البنية",
+      "kicker_en": "The structure",
+      "items": [
+        "كائن JSON بحقول رئيسية",
+        "بادئة ونص ووصف",
+        "فالتعريف بيانات لا سحر"
+      ],
+      "title": "المقتطف كائن JSON",
+      "title_en": "A snippet is a JSON object",
+      "narration": "يُعرَّف المقتطف في المحرّر ككائن JSON بحقول رئيسية تحدّد بادئته ونصّه ووصفه. وهذا التعريف هو ما يجعل المقتطف قابلًا للمشاركة والإيداع: ملف نصي يدخل المستودع، فيحصل عليه الفريق كله بلا إعداد يدوي عند كل جهاز.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-visual-studio-code--vscode-snippets-p06",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تمارين",
+      "title_en": "Exercises",
+      "title_px": 66,
+      "byline": "القسم التالي · تمارين",
+      "url": "/book/kinney/visual-studio-code/vscode-snippet-exercises/",
+      "note": "Visual Studio Code — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "بعد أن عرفت البنية والمكاسب، يأتي دور الكتابة: تمارين المقتطفات.",
+      "reveal_at": "auto"
+    }
+  ]
+}

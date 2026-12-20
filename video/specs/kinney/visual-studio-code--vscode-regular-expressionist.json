@@ -1,0 +1,86 @@
+{
+  "id": "kinney/visual-studio-code--vscode-regular-expressionist",
+  "book": "kinney",
+  "title": "Building an Extension with a Web View (بناء إضافة بعرض ويب)",
+  "head_left": "Visual Studio Code (محرّر Visual Studio Code)",
+  "head_right": "Building an Extension with a Web View",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/visual-studio-code--vscode-regular-expressionist.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-visual-studio-code--vscode-regular-expressionist-p01",
+      "kicker": "البداية",
+      "kicker_en": "The starting point",
+      "items": [
+        "شيفرة قالبية جاهزة",
+        "في مجلّد داخل مستودع الأمثلة",
+        "فلا تبدأ من لا شيء"
+      ],
+      "title": "قالب جاهز للبناء عليه",
+      "title_en": "A template to build on",
+      "narration": "لدينا بعض الشيفرة القالبية الجاهزة في مجلّد داخل مستودع الأمثلة، ومهمّتنا أن نشغّل عرض ويب لتحميل واجهة مستخدم مخصّصة. فالبداية من قالب موجود تجعل الدرس عن الإضافة نفسها لا عن إعداد المشروع.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-visual-studio-code--vscode-regular-expressionist-p02",
+      "kicker": "المهمة",
+      "kicker_en": "The task",
+      "items": [
+        "عرض ويب داخل المحرّر",
+        "وواجهة مخصّصة",
+        "لا صفحة في متصفّح خارجي"
+      ],
+      "title": "واجهة داخل المحرّر",
+      "title_en": "A UI inside the editor",
+      "narration": "المهمة أن يعرض المحرّر واجهة مستخدم مخصّصة داخل نافذته، لا صفحة تُفتح في متصفّح منفصل. وهذا هو الفرق بين إضافة تستخدم أدوات المحرّر وإضافة تبني واجهتها بنفسها، والفكرة أن العرض الوسيط يعطيك مساحة رسم كاملة داخل نافذة معروفة.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-visual-studio-code--vscode-regular-expressionist-p03",
+      "kicker": "الخطوة",
+      "kicker_en": "The step",
+      "items": [
+        "جرّب القالب كما هو",
+        "ثم عدّل الواجهة",
+        "فقارن ما تغيّر"
+      ],
+      "title": "شغّله أولًا",
+      "title_en": "Run it first",
+      "narration": "قبل أي تعديل شغّل القالب كما هو لترى النتيجة التي بناها غيره، ثم عدّل الواجهة وقارن ما تغيّر. فالتعديل على شيء يعمل يعطيك إشارة فورية عن أي سطر فعل ماذا، وهذا أسرع من بناء كل شيء ثم محاولة معرفة أي جزء أخطأ.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney/visual-studio-code--vscode-regular-expressionist-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "بعض اختصارات لوحة المفاتيح",
+      "title_en": "Some Keyboard Shortcuts",
+      "title_px": 58,
+      "byline": "القسم التالي · بعض اختصارات لوحة المفاتيح",
+      "url": "/book/kinney/visual-studio-code/vscode-keyboard-shortcuts/",
+      "note": "Visual Studio Code — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "من بناء إضافة إلى استخدام المحرّر يوميًّا: بعض اختصارات لوحة المفاتيح.",
+      "reveal_at": "auto"
+    }
+  ]
+}
