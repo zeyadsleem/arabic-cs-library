@@ -887,7 +887,7 @@ _CHAPTER_IN_TITLE = re.compile(r"Chapter\s+(\d+)")
 # Not every book prints the word. mathematics-for-cs titles lead with the number
 # ("12 Simple Graphs"), and a within-chapter handoff names a section ("12.6 ..."),
 # which belongs to chapter 12.
-_LEADING_NUMBER = re.compile(r"^\s*(\d+)(?:\.\d+)?\s+\S")
+_LEADING_NUMBER = re.compile(r"^\s*(\d+)(?:\.\d+)?[.)]?\s+\S")
 _ARABIC_CHAPTER = re.compile("\u0627\u0644\u0641\u0635\u0644\\s+(\\d+)")
 
 
@@ -1258,9 +1258,19 @@ def _is_interlude(title):
 
 
 def _page_chapter(title):
-    """The chapter number a page prints in its own title, or None."""
+    """The chapter number a page prints in its own title, or None.
+
+    The page's own number is the one it leads with. A title like "16. Appendix 1:
+    Chapter 1 for Java Programmers" contains the words "Chapter 1" inside it, and
+    reading that as the page's chapter made a card that prints the page's exact title
+    look like a jump of fifteen chapters (main, 20 Dec 2026). So the leading number is
+    tried first, and the worded forms only when the title does not lead with one.
+    """
     if not title:
         return None
+    m = _LEADING_NUMBER.match(title.strip()) or _ARABIC_CHAPTER.match(title.strip())
+    if m:
+        return int(m.group(1))
     for pattern in (_CHAPTER_IN_TITLE, _LEADING_NUMBER, _ARABIC_CHAPTER):
         m = pattern.search(title)
         if m:
@@ -1844,6 +1854,64 @@ def gate_label_defects(spec, page_titles, page_labels, spec_path=None, recorded=
     return out, [(key, label, message) for key, label, message, _scene in glosses]
 
 
+# Cards whose verdict is known by hand, so the ordinal rule cannot drift from its
+# reason. The shapes are dive-into-systems', where a page's title carries digits of its
+# own: "7. 64-bit x86 Assembly" is chapter 7 whose name contains 64 and 86, and
+# "16. Appendix 1: Chapter 1 for Java Programmers" is chapter 16 whose name mentions
+# chapter 1 (main, 20 Dec 2026).
+_CHAPTER_NUMBER_FIXTURES = [
+    ("7. 64-bit x86 Assembly", 7, "a page's own number is the one it leads with"),
+    ("16. Appendix 1: Chapter 1 for Java Programmers", 16,
+     "a chapter number mentioned inside the title is part of the name"),
+    ("64-bit x86 Assembly", None, "no leading number, so the page claims no chapter"),
+    ("Chapter 24 Dialogue: Virtual Memory", 24, "the worded form still reads"),
+]
+_CLOSING_NUMBER_CARD_FIXTURES = [
+    # (byline, title, page title, want_problem)
+    ("Chapter 7 · 64-bit x86 Assembly", "7. 64-bit x86 Assembly", "7. 64-bit x86 Assembly",
+     False, "a card printing its destination's exact title passes, digits and all"),
+    ("Chapter 9 · 64-bit x86 Assembly", "7. 64-bit x86 Assembly", "7. 64-bit x86 Assembly",
+     True, "a card claiming the wrong ordinal still fails"),
+    ("الفصل السابع · 64-bit x86 Assembly", "7. 64-bit x86 Assembly", "7. 64-bit x86 Assembly",
+     False, "the ordinal may be in the byline's other script"),
+]
+
+
+class _Titles(dict):
+    def __init__(self, title):
+        super().__init__()
+        self.title = title
+
+    def get(self, key, default=None):
+        return self.title
+
+
+_NUMBER_SELF_TEST_DONE = []
+
+
+def _closing_number_self_test():
+    if _NUMBER_SELF_TEST_DONE:
+        return True
+    _NUMBER_SELF_TEST_DONE.append(True)
+    bad = []
+    for title, want, what in _CHAPTER_NUMBER_FIXTURES:
+        got = _page_chapter(title)
+        if got != want:
+            bad.append("%s: wanted chapter %r, got %r" % (what, want, got))
+    for byline, card_title, page_title, want, what in _CLOSING_NUMBER_CARD_FIXTURES:
+        spec = {"scenes": [{"id": "fixture", "template": "closing",
+                            "url": "/book/x/a/b/", "byline": byline,
+                            "title": card_title, "title_en": card_title}]}
+        got = bool(gate_closing_number(spec, _Titles(page_title)))
+        if got != want:
+            bad.append("%s: wanted %s, got %s" % (what, "a finding" if want else "no finding",
+                                                  "a finding" if got else "no finding"))
+    if bad:
+        raise SystemExit("gate_closing_number refuses to run: its own fixtures disagree "
+                         "with it." + "".join(chr(10) + "  " + b for b in bad))
+    return True
+
+
 def gate_closing_number(spec, page_titles):
     """A number printed on a closing card must be the destination page's number.
 
@@ -1861,6 +1929,7 @@ def gate_closing_number(spec, page_titles):
     this must name which field a digit came from, and whoever reads a finding must
     be able to see whether the card prints an ordinal at all.
     """
+    _closing_number_self_test()
     problems = []
     for scene in spec.get("scenes") or []:
         if scene.get("template") != "closing":
@@ -1869,9 +1938,17 @@ def gate_closing_number(spec, page_titles):
         title = page_titles.get(key) if key else None
         if not title:
             continue
-        printed = []
-        for field in ("byline", "title", "title_en"):
-            printed += [n for n in _DIGITS.findall(_ascii_digits(scene.get(field) or ""))]
+        # The ordinal a card claims is the number in its own ordinal field, which the
+        # template puts at the head of the byline ("Chapter 7 · ...", "الفصل السابع · ...").
+        # Every other digit on the card is part of the destination's NAME: dive-into-
+        # systems titles read "7. 64-bit x86 Assembly" and "16. Appendix 1: Chapter 1 for
+        # Java Programmers", so a card that prints its destination's exact title - which
+        # every other gate demands - carries 64, 86, 1 and 2 as words of the name, not as
+        # claims about position. Reading any digit as the claim is a proxy for the thing
+        # this check cares about, and it failed cards for printing the page's own title
+        # (main, 20 Dec 2026).
+        ordinal_field = _ascii_digits((scene.get("byline") or "").split("·")[0])
+        printed = [n for n in _DIGITS.findall(ordinal_field)]
         if not printed:
             continue
         page_number = _LEADING_SECTION_NUMBER.match(title.strip())
