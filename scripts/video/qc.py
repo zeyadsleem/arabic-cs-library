@@ -1268,11 +1268,28 @@ def _page_chapter(title):
     return None
 
 
+# Every card the chapter-number check could not judge, and why. A count alone hides
+# the case that matters: an excluded page is exactly where a legitimate jump lives, so
+# the jump must not fail - but a silent unchecked group is also how a real backwards
+# jump hides, so each one is named (main, 20 Dec 2026).
+CHAPTER_UNCHECKED = []
+
+
 def closing_chapter_coverage(spec, page_titles):
-    """(checked, unchecked) for the chapter-number check, so a thin run shows."""
+    """(checked, unchecked) for the chapter-number check, so a thin run shows.
+
+    Every unchecked card is appended to CHAPTER_UNCHECKED with the reason it could not
+    be judged, so the run can name them instead of printing a number.
+    """
     if not _CHAPTER_IN_TITLE.search(spec.get("head_right") or ""):
-        return 0, sum(1 for s in spec.get("scenes") or []
-                      if s.get("template") == "closing" and s.get("url"))
+        scenes = [s for s in spec.get("scenes") or []
+                  if s.get("template") == "closing" and s.get("url")]
+        for scene in scenes:
+            CHAPTER_UNCHECKED.append((
+                spec.get("id") or "?", scene.get("id") or "?", scene.get("url"),
+                "this spec's own running head carries no chapter number, so the "
+                "chapter-number check does not apply to its cards"))
+        return 0, len(scenes)
     checked = unchecked = 0
     for scene in spec.get("scenes") or []:
         if scene.get("template") != "closing" or not scene.get("url"):
@@ -1281,6 +1298,10 @@ def closing_chapter_coverage(spec, page_titles):
         title = page_titles.get(key) if key else None
         if _page_chapter(title) is None:
             unchecked += 1
+            CHAPTER_UNCHECKED.append((
+                spec.get("id") or "?", scene.get("id") or "?", scene.get("url"),
+                "the destination page prints no chapter number in its title"
+                if title else "the destination page is not on disk to read"))
         else:
             checked += 1
     return checked, unchecked

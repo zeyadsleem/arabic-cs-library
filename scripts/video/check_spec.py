@@ -1129,6 +1129,20 @@ def main(argv=None):
     print(f"closing cards: {drift_checked} checked against the destination page's "
           f"chapter number, {drift_unchecked} unchecked (no Latin chapter number on "
           f"the card, or no number in the destination page's title)")
+    # Named, not counted: a silent unchecked group is how a real backwards jump hides,
+    # and an excluded page is exactly where a legitimate jump lives (main, 20 Dec 2026).
+    if qc.CHAPTER_UNCHECKED:
+        print(f"closing cards: {len(qc.CHAPTER_UNCHECKED)} card(s) the chapter-number "
+              f"check could not judge, named so none of them is silent:")
+        by_reason = {}
+        for spec_id, scene_id, url, why in qc.CHAPTER_UNCHECKED:
+            by_reason.setdefault(why, []).append("%s -> %s" % (scene_id, url))
+        for why, rows in sorted(by_reason.items()):
+            print(f"  {len(rows)} x {why}:")
+            for row in rows[:3]:
+                print(f"    {row}")
+            if len(rows) > 3:
+                print(f"    ... and {len(rows) - 3} more of this reason")
     if duration_leads:
         print(f"duration lead {len(duration_leads)} of {declaring} specs that declare "
               f"durations. A stale set "
