@@ -226,22 +226,25 @@ def _flat(value) -> str:
 
 
 def _byline_has_title(scene: dict) -> bool:
-    """True when the card's byline already carries its title.
+    """True when the card should print its byline in the headline slot.
 
-    The byline is the destination's own label, and a label is often the title
-    with its section number in front: "القسم ٩٫١٠٫١" is chrome, but
-    "المحاضرة 19: الوراثة (Inheritance)" is the title itself. Printing both puts
-    the same words on the card twice, so the headline goes and the byline takes
-    its size. This used to depend on a `byline_carries_name` flag that a spec
-    had to set, which meant a hand-written spec could still duplicate the card;
-    the card's own content decides now, and the flag only short-circuits the
-    check for cards that were built before it existed.
+    The promotion fills a missing headline; it does not replace one that is there.
+    It used to fire whenever the byline happened to contain the title, which drew
+    the destination's whole label - chrome and all - as the title of a card that
+    already had one: model-fysiek's spec says "عميل DBSchema" and the card printed
+    "الفيديو العشرون · عميل DBSchema لـ PostgreSQL" at display size, where the film
+    prints "عميل DBSchema". 18 of the 39 films in the re-render wave were in that
+    state, so Main's ruling of 20 Dec 2026 makes it one condition: a spec with a
+    headline of its own keeps it, and the promotion serves only the 28 closing cards
+    that carry no title at all.
+
+    The old `byline_carries_name` short-circuit is gone with the old rule: a flag
+    that said "this byline is the title" could still take the headline away from a
+    spec that had written one.
     """
-    if scene.get("byline_carries_name"):
-        return True
-    byline = " ".join(str(scene.get("byline") or "").split())
-    title = " ".join(str(scene.get("title") or "").split())
-    return bool(title) and title in byline
+    if " ".join(str(scene.get("title") or "").split()):
+        return False
+    return bool(" ".join(str(scene.get("byline") or "").split()))
 
 
 def _repeats_title(scene: dict) -> bool:
@@ -536,11 +539,12 @@ def closing(scene: dict) -> str:
     only when there is a line to draw and neither rule applies, and the headline
     takes the no-line gap in exactly those cases.
 
-    The promotion has a guard, added 20 Dec: a byline that would need more than one
-    line in the headline slot keeps the card's own headline instead. The build measures
-    the promoted line with the probe and rebuilds the card with `keep_headline` when it
-    wraps, so the decision is made where the text is drawn rather than from a character
-    count. Three cards in the corpus needed it on the day it landed.
+    The promotion has two guards, both added 20 Dec. A spec with a headline of its own
+    keeps it: the promotion fills a missing headline and does not replace one. And a
+    byline that would need more than one line in the headline slot puts the card back on
+    its own headline - the build measures the promoted line with the probe and rebuilds
+    with `keep_headline` when it wraps, so the decision is made where the text is drawn
+    rather than from a character count.
 
     A mixed title can open with a Latin name and still read in Arabic order: the
     book index calls itself Go الفعّالة, and dir="auto" resolves that to LTR because

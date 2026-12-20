@@ -294,15 +294,16 @@ if __name__ == "__main__":
 
 
 class BylineCarriesTheTitleItself(unittest.TestCase):
-    """The card decides from its own content, not from a flag a spec must set.
+    """The promotion fills a missing headline; it does not replace a written one.
 
     A byline is the destination's own label, and for a book whose labels are the
-    titles ("المحاضرة 19: الوراثة (Inheritance)") the byline already carries the
-    name. Printing the headline as well put the same words on the card twice, and
-    until now the only thing that stopped it was a `byline_carries_name` flag the
-    generator set - so a hand-written spec could still produce a duplicated card.
-    On 19 Dec ten mit-6100l specs did exactly that, and the checker found them by
-    comparing the printed line to the destination's label.
+    titles ("المحاضرة 19: الوراثة (Inheritance)") the byline carries the name too.
+    The card used to drop its own headline in that case and draw the whole label -
+    chrome and all - at display size: model-fysiek's spec says "عميل DBSchema" and
+    the card printed "الفيديو العشرون · عميل DBSchema لـ PostgreSQL" as its title,
+    which is not what the film prints. Main's ruling of 20 Dec 2026: 18 of the 39
+    films in the re-render wave were in that state, and the promotion serves only a
+    spec that has no headline of its own.
     """
 
     def card(self, **scene):
@@ -313,19 +314,23 @@ class BylineCarriesTheTitleItself(unittest.TestCase):
         base.update(scene)
         return scenes.build(base)
 
-    def test_a_byline_that_contains_the_title_drops_the_headline(self):
+    def test_a_spec_with_its_own_headline_keeps_it_even_when_the_byline_carries_it(self):
         html = self.card()
-        self.assertNotIn("<h1", html)
+        self.assertIn("<h1", html)
+        self.assertIn("الوراثة", html)
         self.assertIn("المحاضرة 19", html)
 
-    def test_a_byline_that_does_not_contain_the_title_keeps_the_headline(self):
-        html = self.card(title="الوراثة", byline="القسم ١٩")
+    def test_a_spec_with_no_headline_gets_the_byline_in_the_headline_slot(self):
+        from scripts.video import scenes
+        html = self.card(title="")
+        self.assertNotIn("<h1", html)
+        self.assertIn("المحاضرة 19", html)
+        self.assertIn('font-size:%dpx' % scenes._byline_px(112), html)
+
+    def test_the_flag_no_longer_takes_a_written_headline_away(self):
+        html = self.card(byline="القسم ١٩", byline_carries_name=True)
         self.assertIn("<h1", html)
         self.assertIn("القسم ١٩", html)
-
-    def test_the_flag_still_short_circuits(self):
-        html = self.card(byline="القسم ١٩", byline_carries_name=True)
-        self.assertNotIn("<h1", html)
 
     def test_an_empty_byline_keeps_the_headline(self):
         html = self.card(byline="")
@@ -359,11 +364,17 @@ class KeepHeadlineWhenThePromotionWraps(unittest.TestCase):
         self.assertIsNotNone(m, "no byline block in the card")
         return int(m.group(1))
 
-    def test_a_carrying_byline_is_promoted_by_default(self):
+    def test_a_title_less_card_is_promoted_and_measured(self):
+        """The wrap guard needs a promoted card; promotion now means no headline."""
         from scripts.video import scenes
-        html = self.card()
+        html = self.card(title="")
         self.assertNotIn("<h1", html)
         self.assertEqual(self.byline_size(html), scenes._byline_px(88))
+
+    def test_a_written_headline_is_not_promoted(self):
+        html = self.card()
+        self.assertIn("<h1", html)
+        self.assertEqual(self.byline_size(html), 34)
 
     def test_keep_headline_puts_the_headline_back(self):
         html = self.card(keep_headline=True)
