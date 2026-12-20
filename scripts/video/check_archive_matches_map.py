@@ -39,6 +39,13 @@ verified. An item the archive cannot be asked about at all, because the network
 or the archive is down, is neither: it is reported as unreachable and does not
 fail, so the chain never turns archive downtime into 471 false failures.
 
+The differ count is a read of the item's metadata record, not of the object, and
+that record lags behind a replacement: on 2026-12-20 the same unchanged tree read
+8 differs and then 14 while a run of re-cuts was uploading, and six rows it called
+different downloaded byte-identical to their rows. So a differ is a lead to
+confirm by downloading the object, never a number to act on directly, and a batch
+of uploads in flight will read high rather than wrong.
+
 Usage: python3 scripts/video/check_archive_matches_map.py [--rows] [--report-only]
 """
 import argparse
