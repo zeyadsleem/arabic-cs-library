@@ -1,0 +1,183 @@
+{
+ "id": "open-data-structures/8-scapegoat-trees",
+ "book": "open-data-structures",
+ "title": "Scapegoat Trees (أشجار كبش الفداء)",
+ "head_left": "Open Data Structures (بنى البيانات المفتوحة)",
+ "head_right": "Scapegoat Trees (أشجار كبش الفداء)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/open-data-structures/8_Scapegoat_Trees--index.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "title": "أشجار كبش الفداء",
+   "title_en": "Scapegoat Trees",
+   "title_px": 104,
+   "byline": "الفصل الثامن · أشجار كبش الفداء · 5 قسمًا",
+   "lede": "توازن بلا مؤشرات إضافية: إعادة بناء جزئية تُصلح الشجرة حين يختلّ التوازن.",
+   "stats": [
+    {
+     "value": "2",
+     "label": "أقسام"
+    },
+    {
+     "value": "1",
+     "label": "إعادة بناء"
+    },
+    {
+     "value": "14",
+     "label": "فصلًا في الكتاب"
+    }
+   ],
+   "id": "ods-8-p01",
+   "reveal_at": "auto",
+   "duration": 20.0,
+   "narration": "الفصل يعرض شجرة كبش الفداء، وهي شجرة بحث تحافظ على توازنها بإعادة بناء جزئية. فالفكرة أن يبحث التنفيذ عن العقدة المسؤولة ويُعيد بناء شجرتها الفرعية. فالتوازن يُستعاد بالعمل لا بالبيانات الإضافية."
+  },
+  {
+   "template": "section",
+   "kicker": "القسم 8.1 · الفكرة",
+   "kicker_en": "Section 8.1 · The idea",
+   "title": "كبش الفداء",
+   "title_en": "Scapegoat",
+   "title_px": 100,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "حين يسوء شيء نبحث عمّن يُلام",
+    "ثم نتركه يصلح المشكلة",
+    "فالتوازن يُستعاد بالعمل"
+   ],
+   "id": "ods-8-p02",
+   "reveal_at": "auto",
+   "duration": 20.0,
+   "narration": "تقوم البنية على الحكمة الشائعة: حين يسوء شيء فإن أول ما يلجأ إليه الناس البحث عن من يُلام، ومتى ثبتت المسؤولية يتركون كبش الفداء يصلح المشكلة. فالشجرة تبحث عن العقدة المسؤولة عن الاختلال وتُعيد بناء شجرتها. فالتوازن هنا عملية لا حالة دائمة."
+  },
+  {
+   "template": "section",
+   "kicker": "القسم 8.1 · إعادة البناء",
+   "kicker_en": "Section 8.1 · Rebuilding",
+   "title": "تفكيك وبناء",
+   "title_en": "Rebuild",
+   "title_px": 100,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "تُجمع عقد الشجرة الفرعية",
+    "في مصفوفة",
+    "ثم تُبنى متوازنة"
+   ],
+   "id": "ods-8-p03",
+   "reveal_at": "auto",
+   "duration": 20.0,
+   "narration": "إعادة البناء الجزئية تفكّك شجرة فرعية كاملة وتعيد بناءها متوازنة. وأبسط الطرق أن تُجمع العقد في مصفوفة ثم تُبنى الشجرة المتوازنة تعاوديًّا من منتصفها. فالعمل خطّي في حجم الشجرة الفرعية، لكنه يحدث نادرًا. فالثمن يُدفع على أقساط."
+  },
+  {
+   "template": "section",
+   "kicker": "القسم 8.1 · المؤشرات",
+   "kicker_en": "Section 8.1 · No extra pointers",
+   "title": "بلا ألوان ولا مؤشرات",
+   "title_en": "No bookkeeping",
+   "title_px": 100,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "لا لون ولا أولوية",
+    "فقط عدّاد للعقد",
+    "والارتفاع يُفحص"
+   ],
+   "id": "ods-8-p04",
+   "reveal_at": "auto",
+   "duration": 20.0,
+   "narration": "ما يميّز هذه البنية أنها لا تحتاج لونًا ولا أولوية لكل عقدة، بل عدّادًا لحجم الشجرة وفحصًا للارتفاع. فتوفّر الذاكرة التي تدفعها الأشجار الأخرى مقابل التوازن. فالمقايضة هنا بين ذاكرة أقل وعمل إعادة بناء أكبر. وهذا قرار هندسي واضح."
+  },
+  {
+   "template": "section",
+   "kicker": "القسم 8.1 · الزمن",
+   "kicker_en": "Section 8.1 · Running time",
+   "title": "مستهلك لا أسوأ",
+   "title_en": "Amortized",
+   "title_px": 100,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "الإضافة تُفحص",
+    "وإعادة البناء نادرة",
+    "فالزمن مستهلك"
+   ],
+   "id": "ods-8-p05",
+   "reveal_at": "auto",
+   "duration": 20.0,
+   "narration": "الزمن هنا مستهلك لا أسوأ حالة: الإضافة العادية رخيصة، وإعادة البناء مكلفة لكنها نادرة بما يكفي ليتوزّع ثمنها. فمن قاس أسوأ حالة لعملية واحدة وجد رقمًا مخيفًا، ومن قاس سلسلة عمليات وجد الرقم المعقول. فالقياس الصحيح جزء من الفهم."
+  },
+  {
+   "template": "section",
+   "kicker": "القسم 8.2 · النقاش",
+   "kicker_en": "Section 8.2 · Discussion",
+   "title": "متى تختارها",
+   "title_en": "When",
+   "title_px": 100,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "حين تقلّ الذاكرة",
+    "وحين يقبل الزمن المستهلك",
+    "وحين تريد ضمانًا لا احتمالًا"
+   ],
+   "id": "ods-8-p06",
+   "reveal_at": "auto",
+   "duration": 20.0,
+   "narration": "تُختار حين تكون الذاكرة ضيقة ويُقبل الزمن المستهلك، أو حين يُراد ضمان لا احتمال. فهي بديل معقول عن الأشجار ذات البيانات الإضافية. لكنها تُكلّف عمل إعادة بناء كبير في بعض الأنماط. فالمعيار هو نمط الاستعمال لا اسم البنية."
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "القسم 8.3 · ما يجب أن يبقى",
+   "eyebrow_en": "Section 8.3 · What should stay",
+   "title": "توازن بالعمل",
+   "title_en": "Balance by work",
+   "title_px": 104,
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "بلا بيانات إضافية",
+    "وإعادة بناء جزئية",
+    "وزمن مستهلك"
+   ],
+   "note": "العدّاد الوحيد المطلوب هو حجم الشجرة الفرعية، لا لون ولا أولوية.",
+   "id": "ods-8-p07",
+   "reveal_at": "auto",
+   "duration": 20.0,
+   "narration": "شجرة كبش الفداء تحفظ التوازن بإعادة بناء جزئية بلا بيانات إضافية لكل عقدة، فتوفر الذاكرة وتدفع الثمن عملًا موزّعًا. وضمانها مستهلك لا أسوأ حالة. فاختيارها قرار ذاكرة مقابل عمل."
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الأشجار الحمراء-السوداء",
+   "title_en": "Red-Black Trees",
+   "title_px": 88,
+   "byline": "الفصل التالي · الأشجار الحمراء-السوداء",
+   "url": "/book/open-data-structures/9_Red_Black_Trees/index/",
+   "note": "Open Data Structures — Pat Morin (CC BY 2.5 CA) · creativecommons.org/licenses/by/2.5/ca",
+   "id": "ods-8-p08",
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "في الفصل التاسع نعود إلى الضمان المطلق بأقلّ بيانات إضافية: لون واحد لكل عقدة."
+  }
+ ]
+}

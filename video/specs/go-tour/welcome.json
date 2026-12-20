@@ -1,0 +1,105 @@
+{
+ "id": "go-tour/welcome--index",
+ "book": "go-tour",
+ "title": "Welcome! (مرحبًا!)",
+ "head_left": "A Tour of Go (جولة Go التفاعلية)",
+ "head_right": "Chapter 1 · Welcome (الفصل الأول · مرحبًا!)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "go-tour/welcome/index",
+  "narration_source": "Written for this lesson from the chapter's own pages; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "go-tour-welcome-p01",
+   "kicker": "ما هي الجولة",
+   "kicker_en": "What the tour is",
+   "title": "وحدات تُقرأ بالترتيب",
+   "title_en": "Modules in order",
+   "items": [
+    "الجولة مقسّمة إلى وحدات",
+    "وكل وحدة دروس قصيرة",
+    "ومع كل درس محرّر تجرّب فيه"
+   ],
+   "narration": "هذه جولة في لغة Go مقسّمة إلى وحدات، تصل إليها من القائمة أعلى الصفحة وتقرأها بالترتيب. كل وحدة مجموعة دروس قصيرة، ومع كل درس محرّر تجرّب فيه الشيفرة نفسها التي تقرأها، فترى ما تقوله الفقرة يعمل أمامك بدل أن تتخيّله.",
+   "duration": 25.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tour-welcome-p02",
+   "kicker": "بلغتك",
+   "kicker_en": "In your language",
+   "title": "الجولة مترجمة",
+   "title_en": "Translated",
+   "items": [
+    "الجولة متاحة بلغات كثيرة",
+    "والشيفرة تبقى كما هي",
+    "والتعليقات تتبع لغتك"
+   ],
+   "narration": "الجولة متاحة بلغات كثيرة، من البرتغالية إلى اليابانية، وهذه النسخة عربية كاملة. والترجمة لا تمسّ الشيفرة: أسماء الدوال والحزم تبقى كما هي لأنها جزء من اللغة، وما يُترجم هو الشرح والتعليقات، فمن يقرأ هنا يستطيع أن ينقل الشيفرة إلى محرّره بلا تعديل.",
+   "duration": 26.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tour-welcome-p03",
+   "kicker": "ساحة التجارب",
+   "kicker_en": "The playground",
+   "title": "شيفرتك تُنفَّذ على خادم",
+   "title_en": "Runs on a server",
+   "items": [
+    "خدمة تستقبل برنامج Go",
+    "وتترجمه وتربطه وتشغّله",
+    "وتردّ الناتج إلى صفحتك"
+   ],
+   "narration": "بُنيت الجولة على ساحة تجارب، وهي خدمة ويب تستقبل برنامجًا بلغة Go، وتترجمه وتربطه وتشغّله في بيئة معزولة، ثم تردّ الناتج إلى صفحتك. ولهذا تستطيع أن تجرّب دون أن تثبّت شيئًا على جهازك، ولهذا أيضًا لا تعمل الساحة إلا بما تسمح به تلك البيئة.",
+   "duration": 27.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tour-welcome-p04",
+   "kicker": "دون اتصال",
+   "kicker_en": "Offline",
+   "title": "نسخة تعمل على جهازك",
+   "title_en": "Runs on your machine",
+   "items": [
+    "يمكن تنزيل الجولة كبرنامج",
+    "يبني الأمثلة ويشغّلها محليًّا",
+    "فتعمل بلا اتصال"
+   ],
+   "narration": "الجولة متاحة أيضًا بوصفها برنامجًا مستقلًا يمكنك استخدامه دون اتصال بالإنترنت، وهو يبني أمثلة الشيفرة ويشغّلها على جهازك مباشرة. والفائدة ليست في العمل بلا شبكة فقط، بل في أن ما تجرّبه يعمل ببيئتك أنت: إصدارك من اللغة، وأدواتك، وأخطاؤك التي لن تظهر في ساحة معزولة.",
+   "duration": 28.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "go-tour-welcome-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الحزم",
+   "title_en": "Packages",
+   "byline": "الوحدة التالية · الحزم",
+   "url": "/book/go-tour/basics/index/",
+   "note": "A Tour of Go — The Go Authors (BSD-3-Clause)",
+   "narration": "في الوحدة التالية نبدأ بالحزم والمتغيّرات والدوال، وهي أول ما تحتاجه لكتابة برنامج.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

@@ -1,0 +1,183 @@
+{
+ "id": "open-data-structures/7-random-binary-search-trees",
+ "book": "open-data-structures",
+ "title": "Random Binary Search Trees (أشجار البحث الثنائية العشوائية)",
+ "head_left": "Open Data Structures (بنى البيانات المفتوحة)",
+ "head_right": "Random Binary Search Trees (أشجار البحث الثنائية العشوائية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/open-data-structures/7_Random_Binary_Search_Tree--index.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "title": "أشجار البحث الثنائية العشوائية",
+   "title_en": "Random Binary Search Trees",
+   "title_px": 104,
+   "byline": "الفصل السابع · أشجار البحث الثنائية العشوائية · 5 قسمًا",
+   "lede": "العشوائية تعطي ارتفاعًا لوغاريتميًّا متوقعًا، ثم كومة الشجرة التي تحقّق ذلك بالبناء.",
+   "stats": [
+    {
+     "value": "2",
+     "label": "بنيتان"
+    },
+    {
+     "value": "1",
+     "label": "فكرة عشوائية"
+    },
+    {
+     "value": "14",
+     "label": "فصلًا في الكتاب"
+    }
+   ],
+   "id": "ods-7-p01",
+   "reveal_at": "auto",
+   "duration": 20.0,
+   "narration": "الفصل يعرض شجرة بحث ثنائية تستخدم التوزيع العشوائي لتحقيق زمن متوقع لوغاريتمي لكل العمليات. فالمشكلة التي يحلّها هي انحراف الشجرة عند الإدخال المرتّب. والحلّ أن تُدخل العشوائية في الشكل نفسه."
+  },
+  {
+   "template": "section",
+   "kicker": "القسم 7.1 · الفكرة",
+   "kicker_en": "Section 7.1 · The idea",
+   "title": "شكل يتبع الترتيب العشوائي",
+   "title_en": "Random order",
+   "title_px": 100,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "الإدخال المرتّب يصنع قائمة",
+    "والإدخال العشوائي يصنع شجرة متوازنة",
+    "فنطلب ترتيبًا عشوائيًّا"
+   ],
+   "id": "ods-7-p02",
+   "reveal_at": "auto",
+   "duration": 20.0,
+   "narration": "الشجرتان في الشكل 7.1 تحملان العناصر نفسها: واحدة قائمة ارتفاعها أربعة عشر، وأخرى متوازنة ارتفاعها ثلاثة. والفرق أن الثانية بُنيت بترتيب إدخال عشوائي. فالمشكلة في ترتيب الإدخال لا في البيانات. وهذا هو أصل كل ما يأتي في الفصل."
+  },
+  {
+   "template": "section",
+   "kicker": "القسم 7.1 · التوقع",
+   "kicker_en": "Section 7.1 · The expectation",
+   "title": "ارتفاع متوقع",
+   "title_en": "Expected height",
+   "title_px": 100,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "الارتفاع لوغاريتمي باحتمال عالٍ",
+    "والتوقع على الترتيب",
+    "لا على المدخلات"
+   ],
+   "id": "ods-7-p03",
+   "reveal_at": "auto",
+   "duration": 20.0,
+   "narration": "إن كان ترتيب الإدخال عشوائيًّا فإ ارتفاع الشجرة لوغاريتمي باحتمال عالٍ. والتوقع هنا على الترتيب العشوائي لا على توزيع المدخلات. فمن قرأ النتيجة كضمان لكل إدخال أخطأ. والفرق بين الضمان والتوقع هو ما يُبنى عليه القرار."
+  },
+  {
+   "template": "section",
+   "kicker": "القسم 7.2 · الكومة الشجرية",
+   "kicker_en": "Section 7.2 · The treap",
+   "title": "كومة وشجرة معًا",
+   "title_en": "Treap",
+   "title_px": 100,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "لكل عقدة أولوية عشوائية",
+    "والشجرة تحترم البحث والكومة",
+    "فالشكل يتبع الأولويات"
+   ],
+   "id": "ods-7-p04",
+   "reveal_at": "auto",
+   "duration": 20.0,
+   "narration": "كومة الشجرة تجمع خاصيتين: ترتيب البحث في المفاتيح، وترتيب الكومة في أولويات عشوائية تُسند لكل عقدة. فالشكل الناتج هو نفسه شكل شجرة بُنيت بترتيب عشوائي. فالعشوائية لم تُضف إلى الإدخال بل إلى العقد. والنتيجة أن الشكل محفوظ مهما كان ترتيب الإضافة."
+  },
+  {
+   "template": "section",
+   "kicker": "القسم 7.2 · الدوران",
+   "kicker_en": "Section 7.2 · Rotations",
+   "title": "دوران يحفظ الخصائص",
+   "title_en": "Rotations",
+   "title_px": 100,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "الإضافة قد تخالف الكومة",
+    "فنُصلح بالدوران",
+    "والبحث يبقى صحيحًا"
+   ],
+   "id": "ods-7-p05",
+   "reveal_at": "auto",
+   "duration": 20.0,
+   "narration": "الإضافة قد تخالف خاصية الكومة، فيُصلح الشكل بدوران محلي يحفظ ترتيب البحث ويستعيد ترتيب الكومة. فالدوران عملية صغيرة تُغيّر الأبوة والأبناء بلا نقل عناصر. وهي الأداة نفسها التي ستُستعمل في الأشجار الحمراء-السوداء. فمن فهمها هنا فهم نصف الفصل التاسع."
+  },
+  {
+   "template": "section",
+   "kicker": "القسم 7.3 · النقاش",
+   "kicker_en": "Section 7.3 · Discussion",
+   "title": "البساطة والثمن",
+   "title_en": "Trade-offs",
+   "title_px": 100,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "تنفيذ قصير",
+    "وضمان احتمالي",
+    "وثمن ذاكرة للأولويات"
+   ],
+   "id": "ods-7-p06",
+   "reveal_at": "auto",
+   "duration": 20.0,
+   "narration": "الميزة أن التنفيذ قصير جدًّا مقارنة بالأشجار المتوازنة، والضمان احتمالي لا مطلق. والثمن ذاكرة إضافية للأولويات. فمن احتاج ضمانًا مطلقًا لم يجده هنا، ومن احتاج بساطة وجده. وهذا الاختيار هو ما يميّز هذه البنية عن التي بعدها."
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "القسم 7.4 · ما يجب أن يبقى",
+   "eyebrow_en": "Section 7.4 · What should stay",
+   "title": "شكل عشوائي",
+   "title_en": "Random shape",
+   "title_px": 104,
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "الأولويات تحفظ التوازن",
+    "والدوران يصلح",
+    "والضمان احتمالي"
+   ],
+   "note": "التوقع على الأولويات العشوائية داخل البنية، لا على ترتيب إدخال المستخدم.",
+   "id": "ods-7-p07",
+   "reveal_at": "auto",
+   "duration": 20.0,
+   "narration": "أشجار البحث العشوائية تحفظ شكلًا متوازنًا عبر أولويات عشوائية ودوران محلي، فتعطي زمنًا متوقعًا لوغاريتميًّا بتنفيذ قصير. وضمانها احتمالي لا مطلق. فمن أراد يقينًا نظر إلى الفصل التالي."
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أشجار الكبش الفداء",
+   "title_en": "Scapegoat Trees",
+   "title_px": 88,
+   "byline": "الفصل التالي · أشجار الكبش الفداء",
+   "url": "/book/open-data-structures/8_Scapegoat_Trees/index/",
+   "note": "Open Data Structures — Pat Morin (CC BY 2.5 CA) · creativecommons.org/licenses/by/2.5/ca",
+   "id": "ods-7-p08",
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "في الفصل الثامن نعود إلى الضمان المطلق: شجرة تعيد بناء جزءًا من نفسها حين يختلّ توازنها."
+  }
+ ]
+}

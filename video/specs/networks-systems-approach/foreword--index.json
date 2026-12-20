@@ -1,0 +1,90 @@
+{
+ "id": "networks-systems-approach/foreword",
+ "book": "networks-systems-approach",
+ "title": "Foreword (تقديم)",
+ "head_left": "Computer Networks: A Systems Approach (شبكات الحاسوب: مقاربة الأنظمة)",
+ "head_right": "Foreword (تقديم)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/networks-systems-approach/foreword--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "networks-foreword-p01",
+   "kicker": "التقديم",
+   "kicker_en": "Foreword",
+   "title": "آلة الزمن إلى 1996",
+   "title_en": "Back to 1996",
+   "items": [
+    "أُوقفت الشبكة الأكاديمية للتوّ، والعصر التجاري بدأ",
+    "لا شبكات توصيل محتوى ولا سحابة",
+    "والمودم الهاتفي هو السبيل"
+   ],
+   "narration": "قبل أن تبدأ الكتاب، خذ لحظة واضبط آلة الزمن على عام 1996، ففي ذلك العام صدرت الطبعة الأولى. كانت الشبكة الأكاديمية قد أُوقفت للتوّ، وكانت المرحلة التجارية للإنترنت قد بدأت للتوّ. ولم تكن شبكات توصيل المحتوى موجودة أصلًا؛ فقد تأسست Akamai بعد ذلك بعامين، وكانت السحابة مجرّد ضباب بعيد على الأفق، والمودم الهاتفي هو السبيل إلى الشبكة.",
+   "duration": 35.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "networks-foreword-p02",
+   "kicker": "التقديم",
+   "kicker_en": "Foreword",
+   "title": "ما فعله الكتاب",
+   "title_en": "What the book did",
+   "items": [
+    "جمع معرفة ضمنية وجعلها متاحة",
+    "لم يسرد أوصاف البروتوكولات فقط",
+    "بل علّم كيف تتركّب الأجزاء بعضها مع بعض"
+   ],
+   "narration": "قد يصعب من منظور اليوم تذكّر كم كان كتاب كهذا مهمًا في 1996: فقد التقط قدرًا كبيرًا من المعرفة الضمنية وجعلها متاحة لكل من يقرأ. ولم يكتف بسرد سلسلة من أوصاف البروتوكولات، بل علّم كيف تتركّب الأجزاء بعضها مع بعض، وكيف يعمل الإنترنت، لا ما هي أجزاؤه فحسب.",
+   "duration": 30.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "networks-foreword-p03",
+   "kicker": "التقديم",
+   "kicker_en": "Foreword",
+   "title": "منظور مصمّم التطبيقات",
+   "title_en": "The application designer's view",
+   "items": [
+    "غاية الإنترنت دعم التطبيقات",
+    "في 1996 نقل الحزم والتلطيف والأسماء، وما بعدها من الصفر",
+    "واليوم: سحابة وشبكات توصيل محتوى وبيئات تطوير",
+    "لكن الأساسيات هي نفسها"
+   ],
+   "narration": "من طرق التفكير في تطوّر الإنترنت النظر إليه من منظور مصمّم التطبيقات، فغايته بوصفه نظام نقل حزم أن يدعم التطبيقات. في 1996 كانت المنظومة خدمة نقل حزم، وتلطيفًا للخسائر في طبقة الإنترنت، ونظامًا لأسماء النطاقات، وهذا كل شيء تقريبًا؛ وأي شيء آخر يحتاجه المصمّم كان عليه بناؤه من الصفر. أما اليوم فله موارد كثيرة: السحابة وشبكاتها، وشبكات توصيل المحتوى، وبيئات تطوير التطبيقات. وقد يبدو بعضها مختلفًا كثيرًا في التفاصيل، لكن الأساسيات هي نفسها: تمرير الحزم، والمشاركة الإحصائية في السعة، وبروتوكولات النقل والتوجيه، والسعي إلى العمومية والنفع الواسع.",
+   "duration": 54.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "networks-systems-approach-foreword-closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تقديم الطبعة الأولى",
+   "title_en": "Foreword to the First Edition",
+   "byline": "تقديم الطبعة الأولى",
+   "url": "/book/networks-systems-approach/foreword-1e/index/",
+   "note": "Computer Networks: A Systems Approach — Peterson & Davie (CC BY 4.0) · creativecommons.org/licenses/by/4.0",
+   "narration": "بهذا ينتهي التقديم. وفي الصفحة التالية نقرأ تقديم الطبعة الأولى، وفيه يشرح David Clark لماذا لا يُنظَّم كتاب الشبكات على النموذج الطبقي وحده.",
+   "reveal_at": "auto",
+   "duration": 14.4
+  }
+ ]
+}

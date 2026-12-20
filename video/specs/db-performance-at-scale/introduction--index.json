@@ -1,0 +1,105 @@
+{
+ "id": "db-performance-at-scale/introduction",
+ "book": "db-performance-at-scale",
+ "title": "Introduction (مقدّمة الكتاب)",
+ "head_left": "Database Performance at Scale (أداء قواعد البيانات على نطاق واسع)",
+ "head_right": "Introduction (مقدّمة الكتاب)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/db-performance-at-scale/introduction--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "db-performance-at-scale-introduction-p01",
+   "kicker": "مقدّمة الكتاب",
+   "kicker_en": "Introduction",
+   "title": "ضبط وتوسيع لا يكفيان",
+   "title_en": "Tuning and scaling are not enough",
+   "items": [
+    "ضبط الأداء والتوسّع الأفقي",
+    "أسلوبان مهمّان لا يكفيان",
+    "فلا بدّ من معالجة عوامل أخرى"
+   ],
+   "narration": "أكثر الأساليب شيوعًا لتحسين أداء قواعد البيانات هما ضبط الأداء والتوسّع الأفقي. وهما أسلوبان مهمّان، لكنّهما لا يكفيان في حالات كثيرة لتلبية توقّعات زمن استجابة صارمة عند معدّلات إنتاجية متوسّطة إلى عالية. ولكي تتجاوز هذا الهضبة لا بدّ من معالجة عوامل أخرى، وهذا ما يفعله الكتاب.",
+   "duration": 28.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "db-performance-at-scale-introduction-p02",
+   "kicker": "المنظور",
+   "kicker_en": "The perspective",
+   "title": "لا حلّ واحد للجميع",
+   "title_en": "No one solution",
+   "items": [
+    "اعتبارات يغفل عنها الناس عادةً",
+    "من الهندسة منخفضة المستوى إلى الطوبولوجيا",
+    "وإلى مؤشّرات المراقبة"
+   ],
+   "narration": "كما في أيّ تحدٍّ هندسي لا يوجد حلّ واحد يناسب الجميع. لكن ثمّة اعتبارات وفرصًا كثيرة يغفل عنها الناس عادةً، وقد تساعد الفرق على بلوغ أهدافها بسرعة أكبر وبمشكلات أقلّ. والمؤلّفون ينظرون إلى ما ينجح من تحسينات الهندسة منخفضة المستوى إلى مكوّنات البنية التحتية إلى اعتبارات الطوبولوجيا ومؤشّرات المراقبة.",
+   "duration": 30.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "db-performance-at-scale-introduction-p03",
+   "kicker": "النطاق",
+   "kicker_en": "The scale",
+   "title": "شيء مختلف لكلّ فريق",
+   "title_en": "Different for each team",
+   "items": [
+    "المراسلة: زمن استجابة ثابت",
+    "كشف الاحتيال: تحليل أسرع",
+    "والإعلان: تسامح صفري مع التأخير"
+   ],
+   "narration": "أداء قواعد البيانات على نطاق واسع يعني أشياء مختلفة لفرق مختلفة. ففي المراسلة يعني الحفاظ على زمن استجابة منخفض بثبات لآلاف إلى ملايين العمليات في الثانية. وفي كشف الاحتيال يعني تحليل مجموعة بيانات هائلة بأسرع ما يمكن. وفي تقنية الإعلان يعني استجابات فائقة السرعة بتسامح صفري مع التأخير، فمزايدة تُرسَل متأخّرة بميلي ثانية واحدة تصير بلا قيمة.",
+   "duration": 35.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "db-performance-at-scale-introduction-p04",
+   "kicker": "الحدّ",
+   "kicker_en": "The threshold",
+   "title": "بعد شهر العسل",
+   "title_en": "Past the honeymoon",
+   "items": [
+    "مرحلة كان كل شيء فيها سريعًا",
+    "وتصل الفرق إليها لأسباب مختلفة",
+    "والاستباق أفضل من الاندفاع"
+   ],
+   "narration": "أضاف المؤلّفون وصف على نطاق واسع ليؤكّدوا أنّهم يستهدفون الفرق التي خرجت من مرحلة شهر العسل، حين كان كل شيء سريعًا على نحو مُبهج مهما فعلت في الإعداد والاستخدام. وتصل الفرق المختلفة إلى نقطة الانعطاف تلك لأسباب مختلفة وعند حدود مختلفة، لكن شيئًا واحدًا يبقى ثابتًا: الاستباق والتهيّؤ أفضل من الانتظار والاندفاع بعد وقوع المشكلة.",
+   "duration": 34.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "db-performance-at-scale-introduction-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "طعم ما أنت مقبل عليه: حكايتان",
+   "title_en": "A Taste of What You’re Up Against: Two Tales",
+   "byline": "طعم ما أنت مقبل عليه: حكايتان",
+   "url": "/book/db-performance-at-scale/ch01/index/",
+   "note": "Database Performance at Scale — Cardeneti Mendes, Sarna, Emelyanov & Dunlop (CC BY 4.0) · creativecommons.org/licenses/by/4.0",
+   "narration": "في الفصل الأول حكايتان تُعطيانك طعم ما أنت مقبل عليه.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

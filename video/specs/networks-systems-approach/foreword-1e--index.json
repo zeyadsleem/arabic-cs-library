@@ -1,0 +1,89 @@
+{
+ "id": "networks-systems-approach/foreword-1e",
+ "book": "networks-systems-approach",
+ "title": "Foreword to the First Edition (تقديم الطبعة الأولى)",
+ "head_left": "Computer Networks: A Systems Approach (شبكات الحاسوب: مقاربة الأنظمة)",
+ "head_right": "Foreword, 1st ed. (تقديم الطبعة الأولى)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/networks-systems-approach/foreword-1e--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "networks-foreword-1e-p01",
+   "kicker": "تقديم الطبعة الأولى",
+   "kicker_en": "Foreword to the first edition",
+   "title": "النمطية والشيفرة السباغيتي",
+   "title_en": "Modularity and spaghetti code",
+   "items": [
+    "الشيفرة السباغيتي إهانة مفهومة عالميًا",
+    "النمطية تُغني عن فهم كل الأجزاء معًا",
+    "وللنمطية دور في عرض الأفكار في كتاب"
+   ],
+   "narration": "مصطلح الشيفرة السباغيتي مفهوم عالميًا بوصفه إهانة، وكل عالم حاسوب بارع يعبد النمطية، لأنها تجلب فوائد كثيرة، منها عدم الحاجة إلى فهم جميع أجزاء المشكلة في الوقت نفسه لحلّها. وللنمطية دور في عرض الأفكار في كتاب كما لها دور في كتابة الشيفرة: فإذا نُظّمت مادة الكتاب تنظيمًا فعّالًا، أي تنظيمًا نمطيًا، استطاع القارئ أن يبدأ من البداية وأن يصل فعلًا إلى النهاية.",
+   "duration": 38.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "networks-foreword-1e-p02",
+   "kicker": "تقديم الطبعة الأولى",
+   "kicker_en": "Foreword to the first edition",
+   "title": "فخّ النموذج الطبقي",
+   "title_en": "The layered model's trap",
+   "items": [
+    "النموذج المرجعي ذو الطبقات السبع معيار دولي",
+    "لكن الموثوقية والتحكّم في التدفّق والأمان تمسّ معظم الطبقات",
+    "فكتاب منظّم طبقًا صارمًا يحمل سمات الشيفرة السباغيتي"
+   ],
+   "narration": "قد يكون مجال بروتوكولات الشبكة فريدًا في أن النمطية الصحيحة وصلت إلينا في صورة معيار دولي: النموذج المرجعي للبروتوكولات الشبكية ذي الطبقات السبع. ويبدو من البديهي تنظيم كتاب عن الشبكات حول هذا النموذج، غير أن في ذلك خطرًا، لأن النموذج ليس ناجحًا حقًا في تنظيم المفاهيم الجوهرية: فمتطلبات أساسية مثل الموثوقية والتحكّم في التدفّق والأمان يمكن معالجتها في معظم الطبقات، إن لم يكن في جميعها. وكتاب منظّم تنظيمًا صارمًا وفق نموذج طبقي يحمل بعض سمات الشيفرة السباغيتي.",
+   "duration": 48.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "networks-foreword-1e-p03",
+   "kicker": "تقديم الطبعة الأولى",
+   "kicker_en": "Foreword to the first edition",
+   "title": "ما يفعله هذا الكتاب",
+   "title_en": "What this book does instead",
+   "items": [
+    "يتبع النموذج الطبقي دون أن يدّعي أنه يفسّر المسائل الكبرى",
+    "ينظّم المفاهيم الأساسية مستقلّة عن التطبيق الطبقي",
+    "فتُفهم الموثوقية والازدحام والتمثيل والتزامن كلٌّ على حدة"
+   ],
+   "narration": "يتبع المؤلفان النموذج الطبقي التقليدي، لكنهما لا يدّعيان أنه يساعد فعلًا في فهم المسائل الكبرى في الشبكات. بل ينظّمان مناقشة المفاهيم الأساسية على نحو مستقل عن التطبيق الطبقي، فيفهم القرّاء التحكّم في التدفّق والتحكّم في الازدحام وتعزيز الموثوقية وتمثيل البيانات والتزامن، ويفهمون بشكل منفصل آثار تناول هذه المسائل في طبقة تقليدية أو أخرى. ولهذا فما يقدّمه هذا الكتاب آنيّ وخالد في الوقت نفسه.",
+   "duration": 39.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "networks-systems-approach-foreword-1e-closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الأساس",
+   "title_en": "Foundation",
+   "byline": "الأساس",
+   "url": "/book/networks-systems-approach/ch01/index/",
+   "note": "Computer Networks: A Systems Approach — Peterson & Davie (CC BY 4.0) · creativecommons.org/licenses/by/4.0",
+   "narration": "بهذا ينتهي التقديم. وفي الصفحة التالية نبدأ الفصل الأول: الأساس، وفيه ما يميّز شبكة الحاسوب عن غيرها، وكيف تُبنى متطلباتها ثم معماريتها ثم أداؤها.",
+   "reveal_at": "auto",
+   "duration": 15.0
+  }
+ ]
+}

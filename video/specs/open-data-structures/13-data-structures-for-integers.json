@@ -1,0 +1,183 @@
+{
+ "id": "open-data-structures/13-data-structures-for-integers",
+ "book": "open-data-structures",
+ "title": "Data Structures for Integers (بنى بيانات الأعداد الصحيحة)",
+ "head_left": "Open Data Structures (بنى البيانات المفتوحة)",
+ "head_right": "Data Structures for Integers (بنى بيانات الأعداد الصحيحة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/open-data-structures/13_Data_Structures_Integers--index.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "title": "بنى بيانات الأعداد الصحيحة",
+   "title_en": "Data Structures for Integers",
+   "title_px": 104,
+   "byline": "الفصل الثالث عشر · بنى بيانات الأعداد الصحيحة · 5 قسمًا",
+   "lede": "حين تكون المفاتيح أعدادًا صحيحة بطول ثابت: ثلاث بنى تنزل من زمن الكلمة إلى زمن ثابت.",
+   "stats": [
+    {
+     "value": "3",
+     "label": "بنى"
+    },
+    {
+     "value": "1",
+     "label": "افتراض على المفاتيح"
+    },
+    {
+     "value": "14",
+     "label": "فصلًا في الكتاب"
+    }
+   ],
+   "id": "ods-13-p01",
+   "reveal_at": "auto",
+   "duration": 20.0,
+   "narration": "الفصل يعود إلى مجموعة مرتّبة، لكن بافتراض أن العناصر أعداد صحيحة بطول ثابت. ويعرض ثلاث بنى كل واحدة تبني على أفكار سابقتها. فالفائدة أن الافتراض على المفاتيح يفتح بابًا للزمن الأقلّ."
+  },
+  {
+   "template": "section",
+   "kicker": "القسم 13.1 · الشجرة الرقمية",
+   "kicker_en": "Section 13.1 · Binary trie",
+   "title": "بتّات كمستويات",
+   "title_en": "Trie",
+   "title_px": 100,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "كل مستوى يفحص بتًّا",
+    "فالعمق بطول الكلمة",
+    "والزمن ثابت"
+   ],
+   "id": "ods-13-p02",
+   "reveal_at": "auto",
+   "duration": 20.0,
+   "narration": "الشجرة الرقمية تنزل بمستوى لكل بتّ من المفتاح، فعمقها بطول الكلمة لا بعدد العناصر. فزمن العمليات ثابت لا يعتمد على الحجم. وهذا مكسب كبير إن كان الطول صغيرًا. والثمن أن الشجرة قد تكون عميقة وبطيئة الذاكرة."
+  },
+  {
+   "template": "section",
+   "kicker": "القسم 13.2 · الشجرة السريعة",
+   "kicker_en": "Section 13.2 · XFastTrie",
+   "title": "تخطّي بالمستويات",
+   "title_en": "Levels",
+   "title_px": 100,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "مستويات متعددة",
+    "مع تجزئة لكل مستوى",
+    "فالبحث لوغاريتمي في الطول"
+   ],
+   "id": "ods-13-p03",
+   "reveal_at": "auto",
+   "duration": 20.0,
+   "narration": "الشجرة السريعة تضيف مستويات متعددة مع تجزئة لكل مستوى، فيصير البحث لوغاريتميًّا في طول الكلمة بدل النزول بتًّا بتًّا. فالتحسين في الشكل لا في الفكرة. والثمن ذاكرة أكبر. فالمقايضة هنا بين زمن ومساحة داخل البنية نفسها."
+  },
+  {
+   "template": "section",
+   "kicker": "القسم 13.3 · الشجرة المدمجة",
+   "kicker_en": "Section 13.3 · YFastTrie",
+   "title": "تجميع في كتل",
+   "title_en": "Bundling",
+   "title_px": 100,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "العناصر تُجمَّع في كتل",
+    "والشجرة السريعة تدلّ عليها",
+    "فالذاكرة تقلّ"
+   ],
+   "id": "ods-13-p04",
+   "reveal_at": "auto",
+   "duration": 20.0,
+   "narration": "الشجرة المدمجة تجمع العناصر في كتل وتستعمل الشجرة السريعة للدلالة على الكتل، فتقلّ الذاكرة مع بقاء الزمن قريبًا من اللوغاريتمي. فما تعلّمناه في القائمة الموفّرة للمساحة يعود هنا. فالحلول تتكرّر بأشكال مختلفة في الكتاب."
+  },
+  {
+   "template": "section",
+   "kicker": "القسم 13.4 · الافتراض",
+   "kicker_en": "Section 13.4 · The assumption",
+   "title": "ما يُفترض",
+   "title_en": "Assumption",
+   "title_px": 100,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "المفاتيح أعداد بطول ثابت",
+    "والطول صغير",
+    "وإلا ضاع المكسب"
+   ],
+   "id": "ods-13-p05",
+   "reveal_at": "auto",
+   "duration": 20.0,
+   "narration": "كل هذه البنى تفترض أن المفاتيح أعداد صحيحة بطول ثابت وصغير. فإن كان الطول كبيرًا صار العمق كبيرًا وضاع المكسب. فالافتراض جزء من النتيجة لا تفصيل خلفها. ومن طبّقها على مفاتيح نصّية طويلة لم يجد ما وُعد به."
+  },
+  {
+   "template": "section",
+   "kicker": "القسم 13.5 · النقاش",
+   "kicker_en": "Section 13.5 · Discussion",
+   "title": "متى تستعملها",
+   "title_en": "When",
+   "title_px": 100,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "حين تكون المفاتيح أعدادًا",
+    "وحين يهمّ الزمن",
+    "وحين تُقبل الذاكرة"
+   ],
+   "id": "ods-13-p06",
+   "reveal_at": "auto",
+   "duration": 20.0,
+   "narration": "تُستعمل حين تكون المفاتيح أعدادًا صحيحة بطول معقول، وحين يهمّ الزمن أكثر من الذاكرة. وإن لم يتحقّق الافتراض فالأشجار المتوازنة أبسط وأكفأ. فالمعيار هو طبيعة المفاتيح لا اسم البنية. وهذا هو الدرس المتكرّر في الكتاب."
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "القسم 13.6 · ما يجب أن يبقى",
+   "eyebrow_en": "Section 13.6 · What should stay",
+   "title": "افتراض يفتح بابًا",
+   "title_en": "Assume to go faster",
+   "title_px": 104,
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "الشجرة الرقمية بالبتّات",
+    "والسريعة بالمستويات",
+    "والمدمجة بالكتل"
+   ],
+   "note": "طول الكلمة يحدّد العمق، فيجب أن يكون صغيرًا ليُفيد الافتراض.",
+   "id": "ods-13-p07",
+   "reveal_at": "auto",
+   "duration": 20.0,
+   "narration": "بنى الأعداد الصحيحة تنزل بمستوى لكل بتّ، ثم تتخطّى بالمستويات، ثم تجمع في كتل. وكلها تفترض مفاتيح عددية بطول ثابت. فالزمن يقلّ بفضل الافتراض لا بفضل حيلة تنفيذ. ويسقط المكسب بسقوط الافتراض."
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "البحث في الذاكرة الخارجية",
+   "title_en": "External Memory Searching",
+   "title_px": 88,
+   "byline": "الفصل التالي · البحث في الذاكرة الخارجية",
+   "url": "/book/open-data-structures/14_External_Memory_Searchin/index/",
+   "note": "Open Data Structures — Pat Morin (CC BY 2.5 CA) · creativecommons.org/licenses/by/2.5/ca",
+   "id": "ods-13-p08",
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "في الفصل الرابع عشر نخرج من الذاكرة: بنية تعمل حين تكون البيانات أكبر من أن تُحمل."
+  }
+ ]
+}

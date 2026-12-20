@@ -1,0 +1,183 @@
+{
+ "id": "open-data-structures/14-external-memory-searching",
+ "book": "open-data-structures",
+ "title": "External Memory Searching (البحث في الذاكرة الخارجية)",
+ "head_left": "Open Data Structures (بنى البيانات المفتوحة)",
+ "head_right": "External Memory Searching (البحث في الذاكرة الخارجية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/open-data-structures/14_External_Memory_Searchin--index.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "title": "البحث في الذاكرة الخارجية",
+   "title_en": "External Memory Searching",
+   "title_px": 104,
+   "byline": "الفصل الرابع عشر · البحث في الذاكرة الخارجية · 5 قسمًا",
+   "lede": "حين تكبر البيانات عن الذاكرة: مخزن كتل وأشجار B تُقلّل عدد الزيارات للقرص.",
+   "stats": [
+    {
+     "value": "2",
+     "label": "بنى"
+    },
+    {
+     "value": "1",
+     "label": "نموذج جديد"
+    },
+    {
+     "value": "14",
+     "label": "فصلًا في الكتاب"
+    }
+   ],
+   "id": "ods-14-p01",
+   "reveal_at": "auto",
+   "duration": 20.0,
+   "narration": "كل ما سبق افترض أن البيانات تتّسع في الذاكرة. الفصل الأخير يخرج من هذا الافتراض: بيانات أكبر من أي ذاكرة، وتخزين خارجي بطيء. فالمعيار يتغيّر من عدد العمليات إلى عدد الزيارات للقرص."
+  },
+  {
+   "template": "section",
+   "kicker": "القسم 14.0 · النموذج",
+   "kicker_en": "Section 14.0 · The model",
+   "title": "كلفة الزيارة",
+   "title_en": "Cost of access",
+   "title_px": 100,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "القرص أبطأ بمراتب",
+    "فالزيارة الواحدة هي الكلفة",
+    "لا العملية الحسابية"
+   ],
+   "id": "ods-14-p02",
+   "reveal_at": "auto",
+   "duration": 20.0,
+   "narration": "طوال الكتاب استُخدم نموذج كلمة ذي وصول عشوائي، ويفترض ضمنًا أن الذاكرة تكفي لتخزين البيانات كلها. وفي بعض المواقف لا يكون هذا صحيحًا: مجموعات ضخمة لا تتّسع لها أي ذاكرة. فالوصول إلى التخزين الخارجي بالغ البطء، والكلفة تُقاس بعدد الزيارات لا بعدد العمليات."
+  },
+  {
+   "template": "section",
+   "kicker": "القسم 14.1 · مخزن الكتل",
+   "kicker_en": "Section 14.1 · The block store",
+   "title": "كتل كاملة",
+   "title_en": "Blocks",
+   "title_px": 100,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "القراءة والكتابة بكتلة",
+    "لا ببايت",
+    "فنقلّل عدد الكتل"
+   ],
+   "id": "ods-14-p03",
+   "reveal_at": "auto",
+   "duration": 20.0,
+   "narration": "مخزن الكتل يقرأ ويكتب كتلة كاملة في كل مرة، لا بايتًا واحدًا. فالكلفة الحقيقية هي عدد الكتل المنقولة، وكل ما نفعله هو تقليل هذا العدد. فتصير المشكلة هندسة شكل البيانات لا سرعة الحساب. وهذا تحوّل في المعيار يجب أن يُستوعب قبل أي بنية."
+  },
+  {
+   "template": "section",
+   "kicker": "القسم 14.2 · أشجار B",
+   "kicker_en": "Section 14.2 · B-trees",
+   "title": "عقدة كبيرة",
+   "title_en": "B-trees",
+   "title_px": 100,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "كل عقدة كتلة كاملة",
+    "وفيها مفاتيح كثيرة",
+    "فالعمق صغير"
+   ],
+   "id": "ods-14-p04",
+   "reveal_at": "auto",
+   "duration": 20.0,
+   "narration": "أشجار B تجعل كل عقدة بحجم كتلة كاملة، فتحمل مفاتيح كثيرة وأبناء كثيرين. فتصير الشجرة قصيرة العمق، ويقلّ عدد الكتل التي تُزار في البحث. فالمكسب من عرض العقدة لا من توازنها فقط. وهذا هو جوهر الفصل: العرض يشتري العمق."
+  },
+  {
+   "template": "section",
+   "kicker": "القسم 14.2.2 · الإضافة",
+   "kicker_en": "Section 14.2.2 · Addition",
+   "title": "انقسام العقدة",
+   "title_en": "Splitting",
+   "title_px": 100,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "تُضاف في الورقة",
+    "فإن امتلأت انقسمت",
+    "وارتفع المفتاح الأوسط"
+   ],
+   "id": "ods-14-p05",
+   "reveal_at": "auto",
+   "duration": 20.0,
+   "narration": "الإضافة تضع المفتاح في الورقة المناسبة، فإن امتلأت الكتلة انقسمت إلى اثنتين وارتفع المفتاح الأوسط إلى الأم. فالنمو من الأعلى كما في شجرة 2-4. والحذف يعمل بالدمج. فالتناظر نفسه يتكرّر هنا بمقياس كتلة لا عقدة."
+  },
+  {
+   "template": "section",
+   "kicker": "القسم 14.3 · النقاش",
+   "kicker_en": "Section 14.3 · Discussion",
+   "title": "أين تظهر",
+   "title_en": "Where",
+   "title_px": 100,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "قواعد البيانات",
+    "وأنظمة الملفات",
+    "وكل ما يكبر عن الذاكرة"
+   ],
+   "id": "ods-14-p06",
+   "reveal_at": "auto",
+   "duration": 20.0,
+   "narration": "أشجار B هي البنية التي تعمل عليها قواعد البيانات وأنظمة الملفات، لأنها تقلّل زيارات القرص. وهي الشكل الصناعي لهذه الفكرة. فمن فهم مخزن الكتل فهم لماذا تُبنى الفهارس هكذا. وهذا هو آخر درس في الكتاب: المعيار يتغيّر بتغيّر الجهاز."
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "القسم 14.4 · ما يجب أن يبقى",
+   "eyebrow_en": "Section 14.4 · What should stay",
+   "title": "الكلفة زيارة",
+   "title_en": "Cost per access",
+   "title_px": 104,
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "نموذج جديد",
+    "وعقدة بحجم كتلة",
+    "وعمق صغير"
+   ],
+   "note": "كل أزمنة الفصل تُقاس بعدد زيارات الكتل لا بعدد العمليات.",
+   "id": "ods-14-p07",
+   "reveal_at": "auto",
+   "duration": 20.0,
+   "narration": "حين تكبر البيانات عن الذاكرة تتغيّر الكلفة من عملية إلى زيارة، وتُبنى البنى لتقليل الزيارات. وأشجار B تحقّق ذلك بعقد بحجم كتلة وعمق صغير. فالفصل يعلّم أن المعيار نفسه قرار هندسي لا ثابت."
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "بنى البيانات المفتوحة",
+   "title_en": "Open Data Structures",
+   "title_px": 88,
+   "byline": "الفصل التالي · بنى البيانات المفتوحة",
+   "url": "/book/open-data-structures/",
+   "note": "Open Data Structures — Pat Morin (CC BY 2.5 CA) · creativecommons.org/licenses/by/2.5/ca",
+   "id": "ods-14-p08",
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "بهذا نصل إلى آخر الكتاب، ونعود إلى صفحته الأولى."
+  }
+ ]
+}
