@@ -2667,6 +2667,35 @@ def painted_bottom(png, band=None):
     return None
 
 
+def painted_clearances(cards):
+    """cards: [(name, png)] -> (name, png, clearance) for every card that could be read.
+
+    One walk, so the gate that refuses a card and the runner that keeps its frame cannot
+    disagree about which card failed. A card that cannot be read is not yielded, and both
+    callers treat absence as nothing to say.
+    """
+    for name, png in cards:
+        if not png or not os.path.exists(png):
+            continue
+        low = painted_bottom(png)
+        if low is None:
+            continue
+        yield name, png, STAGE[1] - 1 - low
+
+
+def painted_failures(cards):
+    """The cards the painted gate refuses, with the clearance each was refused for.
+
+    The runner keeps these frames beside the run's output. A gate whose number cannot be
+    reproduced from a stored artifact is a gate nobody can audit, and the frame is the only
+    record of the reading: the card PNGs live in a work tree that is thrown away, so a number
+    that is questioned later has nothing left to be checked against.
+    """
+    return [(name, png, clearance)
+            for name, png, clearance in painted_clearances(cards)
+            if clearance < PAINT_FLOOR]
+
+
 def gate_painted(cards):
     """cards: [(name, png)] -> (problems, notes).
 
@@ -2677,13 +2706,7 @@ def gate_painted(cards):
     band is where the theme says its card zone stops.
     """
     problems, notes = [], []
-    for name, png in cards:
-        if not png or not os.path.exists(png):
-            continue
-        low = painted_bottom(png)
-        if low is None:
-            continue
-        clearance = STAGE[1] - 1 - low
+    for name, png, clearance in painted_clearances(cards):
         if clearance < PAINT_FLOOR:
             problems.append(
                 f"{name}: painted content runs into the bottom edge ({clearance}px "

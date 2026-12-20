@@ -694,6 +694,31 @@ def assert_mux_outputs(video_path, poster_path):
         + f"\n  rm {files}\n  then --stage mux --resume  (the segments are already built)")
 
 
+def keep_failing_cards(cards, out_dir):
+    """Copy every card the painted gate refuses beside the run's output.
+
+    The cards are rendered into the work tree, which is thrown away, so the frame a gate read
+    its number off does not survive the run. A number that cannot be re-measured from a stored
+    artifact cannot be audited or argued with: the next person gets the verdict and nothing to
+    check it against. Copying only the failures keeps the output small - a clean run writes
+    nothing - and the printed line says which card and which number, so the kept frame is
+    findable from the run's own log.
+    """
+    bad = qc.painted_failures(cards)
+    if not bad:
+        return []
+    dest = os.path.join(out_dir, "qc-frames")
+    os.makedirs(dest, exist_ok=True)
+    kept = []
+    for name, png, clearance in bad:
+        target = os.path.join(dest, f"{name}.png")
+        shutil.copyfile(png, target)
+        kept.append(target)
+        print(f"qc-frames: {name} was refused with {clearance}px clear, so its frame is kept "
+              f"at {target}", flush=True)
+    return kept
+
+
 def apply_licence_line(spec):
     """Set the closing card's licence line from video/licences.tsv, not from the spec.
 
@@ -1112,6 +1137,7 @@ def main(argv=None):
             cards += [(f"{s['id']}-B", s["b_png"]) for s in built if s.get("b_png")]
             painted_problems, notes = qc.gate_painted(cards)
             clearance_notes.extend(notes)
+            keep_failing_cards(cards, out_dir)
             return (qc.gate_text(spec) + bidi_baseline.judge_spec(spec)[1] + qc.gate_anomaly_term(spec)
                     + qc.gate_closing_bilingual(spec)
                     + qc.gate_closing_last(spec)
