@@ -1802,18 +1802,18 @@ The paragraph above still stands, and it is the reason not to print the ticks: n
 would refuse the verbatim string, and the card would then carry a rendering defect that no gate can
 see. The fragment is deliberate.
 
-## kinney, `/book/kinney/self-testing-ai-agents/index/`, a closing card built before the rule that dropped its headline (20 Dec)
+## kinney, `/book/kinney/self-testing-ai-agents/index/`, a closing card that prints five blocks where its film prints six (20 Dec)
 
-The film and its spec show different cards, and no byline edit can close the gap. The served film
+The film and its spec show different cards. The served film
 (`kinney--self-testing-ai-agents--index-v2.mp4`, built 2026-12-13) ends on six text blocks: the
 eyebrow, the English line, a separate Arabic headline `بناء أنظمة التصميم في Storybook`, the byline
-`الفصل التالي · بناء أنظمة التصميم في Storybook (Building Design Systems in Storybook)`, the URL and the
-note. The spec renders five: the same card without the separate headline, because `scenes.py` drops
+`الفصل التالي · بناء أنظمة التصميم في Storybook (Building Design Systems in Storybook)`, the URL and
+the note. The spec renders five: the same card without the separate headline, because `scenes.py` drops
 the headline when the byline already carries the title (`294aa7756a38`, 19 Dec, "a closing card reads
-its own byline instead of trusting a flag"). The film predates that rule by six days, so it is the
-film that is stale relative to the renderer, not the spec that is stale relative to the film.
+its own byline instead of trusting a flag"). The film predates that rule by six days, so it is the film
+that is stale relative to the renderer, not the spec that is stale relative to the film.
 
-Two things follow, both measured rather than reasoned:
+Three things were measured, and together they rule out both cheap fixes:
 
 - Reverting the byline to the film's own words does not restore agreement, because the missing block
   is the headline. `check_spec_against_film` still reports "the spec's card has 5 text block(s) where
@@ -1821,14 +1821,63 @@ Two things follow, both measured rather than reasoned:
 - The film's byline is itself refused by `check_spec --bylines`: it carries the destination's label
   plus a parenthetical, which is not a shortening of the label the destination page prints. Putting it
   back produces one new fatal, so the current byline stays.
+- The headline-promotion guard (next entry) does not fire on this card: the current byline
+  `الفيديو الثاني عشر · بناء أنظمة التصميم في Storybook` fits the headline slot on one line, so the
+  card still drops its headline. The byline that wraps is the film's own, and the bylines gate refuses
+  it.
 
-The fix is one re-cut of that film, which will print the current card. Until then
-`check_spec_against_film` reports this page and nothing else does.
+`keep_headline: true` on the scene is what puts the sixth block back, and the difference it makes is
+measurable: with the flag the block count matches, and `check_spec_against_film` drops to one
+difference, block 5, the byline's own words ("ink centroid +73.6 px across and +0.4 px down ... carries
+-21669 units of ink where the film carries 46000"). No spec sets that flag. The film is then the only
+thing left to rebuild, because it prints the film's byline and the card would print the accepted one.
+So the fix is the flag and a re-cut together, and a re-cut on its own makes the card worse: it would
+bake the five-block card into a new film and lose the Arabic headline this one shows.
+
+Until then `check_spec_against_film` reports this page and nothing else does.
 
     $ python3 scripts/video/check_spec_against_film.py --specs video/specs/kinney/self-testing-ai-agents--index.json
 
-Found 20 Dec while reverting four bylines that had been edited to satisfy the closing-names gate;
-the other three reverted cleanly and now agree with their films.
+Found 20 Dec while reverting four bylines that had been edited to satisfy the closing-names gate; the
+other three reverted cleanly and now agree with their films.
+
+## A promoted byline that wraps keeps the card's own headline (20 Dec)
+
+`scenes.closing` promotes the byline into the headline slot whenever the byline carries the
+destination's name, and drops the card's own headline with it. That is right only when the promoted
+line fits there. At display size (`_byline_px`: 56px under an 88px title, 54px under a 76px one) a
+byline that is the destination's whole name plus a gloss wraps mid-name, and no gate could see it: the
+card is the right height, nothing clips, and the probe's overflow check passes.
+
+The guard is a measurement taken where the text is drawn. The probe reports the visual line count of
+every `div[dir="auto"]` block as `dirAuto`; after a closing card renders, `build.py` looks up the
+byline it drew and, when that line needed more than one, sets `keep_headline` on the scene, rebuilds
+the card and renders it again. Cards that fit are not rebuilt, so the corpus pays three extra renders.
+
+Measured at `f115eaf915e5` with one page carrying every promoted byline at its own card's byline size
+in the card's 1728px column, Chrome once, line boxes counted by their top edge, then the three cards it
+named rendered for real and the pixels read:
+
+| cards | what happens |
+| --- | --- |
+| 1229 | closing cards promote a byline |
+| 1226 | the promoted line fits on one line; the card renders exactly as before |
+| 3 | the promoted line needs two lines; the card keeps its own headline |
+
+The three:
+
+| destination | scene | why it wraps |
+| --- | --- | --- |
+| `/book/kinney/aws/creating-and-securing-an-aws-account/` | `kinney-aws-p10` | the byline is the title plus "(Creating and Securing an AWS Account)" |
+| `/book/kinney/aws/edge-compute-comparison/` | `kinney-aws--deploying-scratch-lab-p05` | a long title behind a `القسم التالي ·` prefix |
+| `/book/kinney/aws/end-to-end-scratch-lab-api-exercise/` | `kinney-aws-secrets-in-lambda-solution-p05` | same shape |
+
+The first is the card that shipped the wrapped line: `/book/kinney/aws/index/` is published and its
+closing card reads `(Account` alone on the second line, which is the frame this guard was written
+from. A spec may also set `keep_headline` itself, which is what the self-testing index above needs.
+
+The tests are in `test_closing_byline.py`; two of them fail if the probe stops reporting `dirAuto` or
+the build stops reading it, because a guard that silently never fires is worse than none.
 
 ## The card_titles baseline stands at 100, and the one card that put it there (20 Dec)
 
