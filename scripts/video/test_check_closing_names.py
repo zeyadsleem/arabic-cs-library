@@ -210,3 +210,30 @@ class AcceptedList(unittest.TestCase):
         accepted, header = c.read_accepted()
         self.assertTrue(accepted)
         self.assertTrue(any("population:" in line for line in header))
+
+
+class ChapterNumbering(unittest.TestCase):
+    """Whether a book numbers its chapters is the table's fact, not the page's.
+
+    A card that says "الفصل الخامس" is checked against what the book prints. The table
+    owns that fact (main, 20 Dec 2026), and a book it has no row for is reported as
+    unconfirmable rather than silently falling back to the site's own ordering.
+    """
+
+    def test_a_book_the_table_calls_numbered_reads_as_numbered(self):
+        self.assertEqual(c.numbering_state("xv6"), "numbered")
+
+    def test_a_book_the_table_calls_unnumbered_reads_as_unnumbered(self):
+        self.assertEqual(c.numbering_state("500-lines"), "not-numbered")
+
+    def test_a_book_with_no_row_returns_nothing_rather_than_a_guess(self):
+        self.assertIsNone(c.numbering_state("no-such-book-in-the-table"))
+
+    def test_an_unnumbered_book_owns_no_chapter_number(self):
+        numbers = c.destination_numbers("500-lines", "blockcode", "index")
+        self.assertEqual(numbers["_state"], "not-numbered")
+        self.assertFalse(numbers["chapter"])
+
+    def test_a_chapter_claim_on_an_unnumbered_book_fails(self):
+        numbers = c.destination_numbers("500-lines", "blockcode", "index")
+        self.assertFalse(c.judged("الفصل الخامس", "Somewhere else entirely", numbers))

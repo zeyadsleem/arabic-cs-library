@@ -65,6 +65,7 @@ import qc  # noqa: E402
 
 MAP = os.path.join(REPO, "src/lib/video-map.json")
 ACCEPTED = os.path.join(REPO, "video/closing-names-accepted.tsv")
+NUMBERING = os.path.join(REPO, "video", "chapter-numbering.tsv")
 SPECS = os.path.join(REPO, "video/specs")
 
 
@@ -198,6 +199,33 @@ def volume_of(chapters, entry):
     return int(m.group(1)) if m else None
 
 
+_NUMBERING = None
+
+
+def numbering_state(book):
+    """Whether the book numbers its chapters, from video/chapter-numbering.tsv.
+
+    The table is the authority for that fact (main, 20 Dec 2026): a card that says
+    "الفصل الخامس" is checked against what the book prints, not against the order the site
+    happens to list its pages in. None means the table has no row for the book, and the
+    caller says so rather than falling back to a derivation that would be the second fact
+    wearing the first one's name.
+    """
+    global _NUMBERING
+    if _NUMBERING is None:
+        _NUMBERING = {}
+        try:
+            for line in open(NUMBERING, encoding="utf-8"):
+                if line.startswith("#") or not line.strip():
+                    continue
+                cells = line.rstrip("\n").split("\t")
+                if len(cells) >= 3 and cells[0] != "book_slug":
+                    _NUMBERING[cells[0]] = cells[2].strip()
+        except OSError:
+            _NUMBERING = {}
+    return _NUMBERING.get(book)
+
+
 def destination_numbers(book, chapter, page):
     """Every number the destination page owns, by family."""
     out = {"volume": set(), "chapter": set(), "section": set()}
@@ -230,6 +258,12 @@ def destination_numbers(book, chapter, page):
     # differently is not a card with a wrong number. Those claims are reported as
     # unverifiable and do not fail - the same split the manifest-order check makes
     # between "disagree" and "unverifiable".
+    state = numbering_state(book)
+    out["_state"] = state
+    if state == "not-numbered":
+        # The book prints no chapter numbers at all, so a number on the page is the site's
+        # ordering and not the book's, and a card that prints one invents it.
+        out["chapter"] = set()
     chapters = structure(book)
     entry = next((c for c in chapters if c.get("key") == chapter), None)
     if entry:
@@ -374,8 +408,12 @@ def judged(byline, target, numbers=None):
     if checkable:
         # The page prints a number of this family: the card must carry it.
         return number_names_page(checkable, numbers)
-    # The page prints no number of this family - an unnumbered book, a lesson ordinal
-    # that lives only in the row. Nothing to compare, so nothing to fail on.
+    # The page prints no number of this family. Whether that is a book that numbers
+    # nothing - where the card invents an ordinal - or a book whose numbering cannot be
+    # read off the page, is a fact video/chapter-numbering.tsv owns.
+    if numbers is not None and numbers.get("_state") == "not-numbered":
+        return False
+    # Unnumbered and unconfirmable, or no row in the table: nothing to compare.
     return True
 
 
