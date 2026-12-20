@@ -1,0 +1,105 @@
+{
+ "id": "go-tasker/part3--attachment-endpoints",
+ "book": "go-tasker",
+ "title": "Upload, download and delete endpoints (نقاط الرفع والتنزيل والحذف)",
+ "head_left": "Production Ready Task Management Backend in Go (خدمة إدارة مهام جاهزة للإنتاج)",
+ "head_right": "Part 3 · Upload, download and delete endpoints (الجزء الثالث · نقاط الرفع والتنزيل والحذف)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/go-tasker/part3--attachment-endpoints.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "go-tasker-part3-attachment-endpoints-p01",
+   "kicker": "الرفع",
+   "kicker_en": "Upload",
+   "title": "ثلاثة تحقّقات قبل أي عمل",
+   "title_en": "Three checks first",
+   "items": [
+    "النموذج ليس من نوع الملفات",
+    "لا ملف في النموذج",
+    "أكثر من ملف واحد في الطلب"
+   ],
+   "narration": "قبل أي عمل ثلاثة تحقّقات: النموذج ليس من نوع الملفات، أو لا ملف فيه، أو أكثر من ملف واحد. وكلّها أخطاء طلب خاطئ لا أخطاء خادم، وهذا التفريق مهم: الطلب الخاطئ يعود إلى العميل، والخلل الداخلي يعود إلينا.",
+   "duration": 23.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part3-attachment-endpoints-p02",
+   "kicker": "الملف",
+   "kicker_en": "The file",
+   "title": "الحِمل لا يحمل الملف",
+   "title_en": "The payload has no bytes",
+   "items": [
+    "الحِمل يحمل معرّف المهمة فقط",
+    "الملف يُقرأ من النموذج مباشرة",
+    "قراءته في بنية نصّية مستحيلة"
+   ],
+   "narration": "الحِمل الموصوف لا يحمل الملف نفسه بل معرّف المهمة فقط، والملف يمرّ من النموذج إلى الخدمة مباشرة، لأنّ قراءته في بنية نصّية مستحيلة. والاسم الذي يستخدمه العميل في النموذج ثابت، فإن غيّره لم يجد الخادم ملفًا.",
+   "duration": 22.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part3-attachment-endpoints-p03",
+   "kicker": "التنزيل والحذف",
+   "kicker_en": "Download and delete",
+   "title": "رابط مؤقّت وحذف من مكانين",
+   "title_en": "A link and two deletions",
+   "items": [
+    "التنزيل يعيد رابطًا موقّعًا لا ملفًا",
+    "الحذف يمسح الصفّ ومفتاحه",
+    "المستخدم يملك المهمة قبل كل شيء"
+   ],
+   "narration": "التنزيل لا يعيد الملف بل رابطًا موقّعًا مؤقّتًا، والحذف يمسح الصفّ من قاعدة البيانات ومفتاحه من التخزين معًا. وكل نقطة من الثلاث تتحقّق أوّلًا أنّ المهمة تخصّ المستخدم، فلا يُقرأ مرفق أو يُحذف بمعرّف مسروق.",
+   "duration": 21.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part3-attachment-endpoints-p04",
+   "kicker": "الرمز",
+   "kicker_en": "The status code",
+   "title": "201 للرفع لا 200",
+   "title_en": "201 for a new thing",
+   "items": [
+    "الرفع ينشئ كائنًا جديدًا",
+    "رمز الحالة جزء من العقد",
+    "العقد المولَّد يعرضه للعميل"
+   ],
+   "narration": "الرفع ينشئ كائنًا جديدًا، فرَمزه رمز إنشاء لا رمز نجاح عام. ورمز الحالة جزء من العقد الذي يولّده الخادم، ويظهر للعميل في الوثيقة التفاعلية، فيعرف ما يتوقّعه قبل أن يجرّب.",
+   "duration": 18.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "go-tasker-part3-attachment-endpoints-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "قوالب البريد بـ React Email",
+   "title_en": "Email templates with React Email",
+   "byline": "الدرس التالي · قوالب البريد بـ React Email",
+   "url": "/book/go-tasker/part3/email-templates/",
+   "note": "Production Ready Task Management Backend in Go — Sriniously؛ الترجمة العربية: المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الدرس القادم نكتب قوالب البريد: مكوّنات تُصيَّر إلى HTML، وخصائص هي بيانات القالب.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

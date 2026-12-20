@@ -1,0 +1,145 @@
+{
+ "id": "backend-first-principles/testing--injection-db-and-time",
+ "book": "backend-first-principles",
+ "title": "Dependency injection, the database and time (حقن التبعيات وقاعدة البيانات والزمن)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter twenty-seven · Testing (الفصل السابع والعشرون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/testing--injection-db-and-time.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-testing-inj-p01",
+   "eyebrow": "الفصل السابع والعشرون · الاختبار",
+   "eyebrow_en": "Chapter twenty-seven · Testing",
+   "title": "قاعدة البيانات والزمن",
+   "title_en": "The database and time",
+   "title_px": 84,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "الغريزة أسرع، والثمن أخطاء تختفي.",
+   "stats": [
+    {
+     "value": "2",
+     "label": "تبعيتان: القاعدة والزمن"
+    },
+    {
+     "value": "2",
+     "label": "طريقان لقاعدة حقيقية رخيصة"
+    },
+    {
+     "value": "1",
+     "label": "ساعة تُمرَّر"
+    }
+   ],
+   "narration": "الغريزة الأولى أن تُستبدل قاعدة البيانات بطبقة في الذاكرة، فتصير الاختبارات سريعة بلا تأخير. والمكسب حقيقي: سرعة وسهولة صيانة. والخسارة أن الأخطاء التي تعيش في طبقة البيانات تختفي من الاختبارات: اسم عمود خاطئ، أو فهرس ناقص، أو قيد تفرّد منسيّ، أو معاملة لا تفعل ما تتوقّع.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-testing-inj-p02",
+   "kicker": "الخسارة",
+   "kicker_en": "The loss",
+   "title": "كل ما يخصّ الطبقة المستبدلة",
+   "title_en": "What the swap hides",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الاستبدال يُخفي أخطاء الطبقة نفسها",
+    "فهي آخر ما يُفحص وأول ما يسقط",
+    "والاختبار الأخضر لا يعني أن الاستعلام صحيح"
+   ],
+   "narration": "المشكلة أن الأخطاء التي تُخفى هي بالضبط أخطاء الطبقة التي استبدلتها، وهي التي لا يراها أحد حتى الإنتاج. فالاستعلام يبدو سليمًا في الذاكرة لأنه لا يوجد فهرس ولا قيد ولا لهجة استعلام حقيقية. ولهذا يشيع أن الاختبارات خضراء والخطأ في الإنتاج: لأن ما فُحص نسخة مبسّطة من الطبقة، لا الطبقة.",
+   "duration": 28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-testing-inj-p03",
+   "kicker": "الحلّ",
+   "kicker_en": "The fix",
+   "title": "حقيقية لكن رخيصة",
+   "title_en": "Real but cheap",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "معاملة لكل اختبار تُرجَع في النهاية",
+    "أو قاعدة قالب تُنسخ في أجزاء من الثانية",
+    "وشرطها مقبض معاملة لا مقبض قاعدة"
+   ],
+   "narration": "الطريقان: معاملة لكل اختبار تُفتح ثم تُرجَع في النهاية، فتعود القاعدة نظيفة؛ وقاعدة قالب تُنسخ منها قاعدة لكل اختبار في أجزاء من الثانية، فتستطيع الاختبارات أن تعمل بالتوازي. وشرط الأول أن تقبل دالّتك مقبض معاملة لا مقبض قاعدة، وهذا يردّك إلى حقن التبعيات: الدالّة تستقبل ما تحتاجه ولا تصنعه.",
+   "duration": 27,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-testing-inj-p04",
+   "kicker": "الزمن",
+   "kicker_en": "Time",
+   "title": "الزمن تبعية أيضًا",
+   "title_en": "Time is a dependency",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "لا تقرأ الساعة مباشرة",
+    "بل مرّرها فيصير الآن قيمة",
+    "فتستقرّ اختبارات المهل والصلاحية"
+   ],
+   "narration": "الزمن يبدو خارج السيطرة لأنه دائمًا يتغيّر، لكنه ليس كذلك إن لم تقرأه من الساعة مباشرة. مرّر الساعة كما تمرّر أي تبعية، فيصير الآن قيمة يحدّدها الاختبار. وبدون ذلك تصير الاختبارات المتعلّقة بالصلاحية والمهل متذبذبة: تنجح صباحًا وتسقط ليلًا، لا لأن كودك تغيّر بل لأن الساعة تحرّكت.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-testing-inj-p05",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "احقن ثم اختبر الحقيقي",
+   "title_en": "Inject, then test the real thing",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الاستبدال السريع يُخفي أخطاء الطبقة",
+    "وقاعدة حقيقية رخيصة ممكنة بالمعاملة أو القالب",
+    "والساعة تُمرَّر لا تُقرأ"
+   ],
+   "narration": "ما يبقى أن السرعة التي يشتريها الاستبدال تُدفع من أخطاء الطبقة التي لا يراها أحد. والحلّ قاعدة حقيقية رخيصة: معاملة تُرجَع، أو قالب يُنسخ. والزمن تبعية تُمرَّر مثل غيرها، فتصير المهل والصلاحية قابلة للاختبار بلا انتظار.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-testing--tdd",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التطوير المدفوع بالاختبار",
+   "title_en": "Test-driven development",
+   "title_px": 56,
+   "byline": "القسم التالي · التطوير المدفوع بالاختبار",
+   "url": "/book/backend-first-principles/testing/tdd/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+   "narration": "القسم التالي: ماذا يشتري لك أن تكتب الاختبار قبل الكود، ولماذا لا تُترك مرحلته الثالثة.",
+   "duration": 13,
+   "reveal_at": "auto"
+  }
+ ]
+}

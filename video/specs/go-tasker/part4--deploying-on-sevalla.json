@@ -1,0 +1,105 @@
+{
+ "id": "go-tasker/part4--deploying-on-sevalla",
+ "book": "go-tasker",
+ "title": "Deploying on Sevalla (النشر على المنصّة)",
+ "head_left": "Production Ready Task Management Backend in Go (خدمة إدارة مهام جاهزة للإنتاج)",
+ "head_right": "Part 4 · Deploying on Sevalla (الجزء الرابع · النشر على المنصّة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/go-tasker/part4--deploying-on-sevalla.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "go-tasker-part4-deploying-on-sevalla-p01",
+   "kicker": "الترتيب",
+   "kicker_en": "The order",
+   "title": "أربع خطوات بتبعيات",
+   "title_en": "Four dependent steps",
+   "items": [
+    "قاعدة البيانات والذاكرة المؤقتة أولًا",
+    "الخلفية ثم الواجهة",
+    "المهام المجدولة أخيرًا"
+   ],
+   "narration": "النشر هنا ليس خطوة واحدة بل أربع، ولكل منها تبعية. قاعدة البيانات والذاكرة المؤقتة أولًا لأنّ الخلفية تحتاج عنوانيهما، ثم الخلفية ومعها متغيّرات البيئة التي تشير إليهما، ثم الواجهة لأنّ عنوان الخلفية يجب أن يكون منشورًا قبلها، والمهامّ المجدولة أخيرًا لأنّها تستخدم الملف التنفيذي نفسه.",
+   "duration": 28.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part4-deploying-on-sevalla-p02",
+   "kicker": "عند الإنشاء",
+   "kicker_en": "At creation",
+   "title": "المستودع والفرع والمنطقة",
+   "title_en": "Repo, branch, region",
+   "items": [
+    "المنطقة الأقرب إلى المستخدمين",
+    "حجم المورد",
+    "مفاتيح المصادقة"
+   ],
+   "narration": "عند إنشاء التطبيق يُختار المستودع والفرع، واسم التطبيق، والمنطقة الأقرب إلى المستخدمين، وحجم المورد، ثم متغيّرات البيئة ومنها مفاتيح المصادقة. والمنطقة ليست تفصيلًا: هي زمن الوصول لكل طلب.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part4-deploying-on-sevalla-p03",
+   "kicker": "الربط الداخلي",
+   "kicker_en": "Private networking",
+   "title": "عنوان لا يُفتح من الخارج",
+   "title_en": "A private address",
+   "items": [
+    "شبكة داخلية للقاعدة والذاكرة",
+    "الخلفية تتصل بها لا بالعنوان العام",
+    "أسرع وأقلّ تعرّضًا"
+   ],
+   "narration": "نقطة تُنسى عادةً: الربط الداخلي. قاعدة البيانات والذاكرة المؤقتة في هذه المنصّة يمكن أن تكون شبكتهما داخلية لا تُفتح من الخارج، فإذا اتصلت الخلفية بالعنوان العام أضفت زمنًا وتعرّضًا بلا داعٍ.",
+   "duration": 19.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part4-deploying-on-sevalla-p04",
+   "kicker": "بعد النشر",
+   "kicker_en": "After deploy",
+   "title": "البناء نجاحه ليس تشغيلًا",
+   "title_en": "Built is not running",
+   "items": [
+    "البناء يعني أنّ الشيفرة تُصرَّف",
+    "الإقلاع شيء آخر",
+    "التحقّق خطوة منفصلة"
+   ],
+   "narration": "البناء الناجح يعني أنّ الشيفرة تُصرَّف، لا أن الخدمة تعمل. ولهذا يكون التحقّق خطوة منفصلة بعد النشر، لا استنتاجًا من علامة النجاح في لوحة المنصّة.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "go-tasker-part4-deploying-on-sevalla-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التحقّق من النشر",
+   "title_en": "Verifying the deployment",
+   "byline": "الدرس التالي · التحقّق من النشر",
+   "url": "/book/go-tasker/part4/verifying-the-deployment/",
+   "note": "Production Ready Task Management Backend in Go — Sriniously؛ الترجمة العربية: المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الدرس القادم نتحقّق من النشر: نقطة الصحة، ثم السجلّ، ثم الواجهة على عنوانها العام.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

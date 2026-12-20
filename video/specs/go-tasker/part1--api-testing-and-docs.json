@@ -1,0 +1,107 @@
+{
+ "id": "go-tasker/part1--api-testing-and-docs",
+ "book": "go-tasker",
+ "title": "API testing and docs (اختبار الواجهة وتوثيقها)",
+ "head_left": "Production Ready Task Management Backend in Go (خدمة إدارة مهام جاهزة للإنتاج)",
+ "head_right": "Part 1 · API testing and docs (الجزء الأول · اختبار الواجهة وتوثيقها)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/go-tasker/part1--api-testing-and-docs.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "go-tasker-part1-api-testing-and-docs-p01",
+   "kicker": "أول تشغيل ناجح",
+   "kicker_en": "The first clean run",
+   "title": "الحدّ الفاصل",
+   "title_en": "The dividing line",
+   "items": [
+    "اتصال قاعدة البيانات",
+    "بدء خادم المهام الخلفية",
+    "الاستماع على المنفذ"
+   ],
+   "narration": "بعد إنشاء قاعدة البيانات يعمل الخادم كاملًا: يتصل بقاعدة البيانات، ويبدأ خادم المهام الخلفية، ثم يستمع على منفذه. وهذه اللحظة هي الحدّ الفاصل بين تهيئة المشروع وكتابة التطبيق.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part1-api-testing-and-docs-p02",
+   "kicker": "التوثيق التفاعلية",
+   "kicker_en": "Interactive docs",
+   "title": "عقد واحد يستهلكه الطرفان",
+   "title_en": "One contract, both sides",
+   "items": [
+    "الوثيقة تُولَّد من شيفرة الخادم",
+    "الطلبات تُجرَّب من الصفحة مباشرة",
+    "الواجهة الأمامية تبني أنواعها منها"
+   ],
+   "narration": "المشروع يولّد وثيقة OpenAPI من شيفرة الخادم، ويعرضها بواجهة تفاعلية يمكن تجربة الطلبات منها مباشرة. وهذا ليس ترفًا: العقد المولَّد هو نفسه الذي تستهلكه الواجهة الأمامية لبناء أنواعها، فأي تغيير في الخادم يظهر في الوثيقة وفي الواجهة معًا بدل أن يظهر كخطأ في وقت التشغيل.",
+   "duration": 28.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part1-api-testing-and-docs-p03",
+   "kicker": "فحص الصحة",
+   "kicker_en": "The health check",
+   "title": "طلب واحد، صورة كاملة",
+   "title_en": "One request, the whole picture",
+   "items": [
+    "البيئة والحالة العامة والتوقيت",
+    "حالة كل مورد على حدة وزمن استجابته",
+    "المورد المعطّل يظهر في الردّ لا في السجلّات وحدها"
+   ],
+   "narration": "أول ما يُجرَّب هو مسار فحص الصحة، وطلب واحد يعطي صورة كاملة عن حالة الخدمة: البيئة، والحالة العامة، والتوقيت، ثم حالة كل مورد على حدة مع زمن استجابته. والمعالج يبني هذا الردّ من خريطة واحدة ثم يضيف فيها نتيجة كل فحص، فقراءة الردّ تؤكّد أنّ الخادم يستجيب وأنّ قاعدة البيانات والذاكرة المؤقتة سليمتان.",
+   "duration": 33.1,
+   "reveal_at": "auto",
+   "code": "response := map[string]interface{}{\n    \"status\":      \"healthy\",\n    \"environment\": h.server.Config.Primary.Env,\n    \"checks\":      make(map[string]interface{}),\n}",
+   "code_caption": "من مستودع الدورة: معالج فحص الصحة"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part1-api-testing-and-docs-p04",
+   "kicker": "من الواجهة إلى المخطط",
+   "kicker_en": "From the API to the schema",
+   "title": "قائمة الميزات مدخل التصميم",
+   "title_en": "Features lead the design",
+   "items": [
+    "مهام لها عنوان ووصف وأولوية وتاريخ استحقاق",
+    "تصنيفات تُربط بها المهام",
+    "مرفقات تأتي في جزء لاحق"
+   ],
+   "narration": "ينتقل الفصل بعد ذلك إلى ما سنبنيه: مهام لها عنوان ووصف وأولوية وتاريخ استحقاق، وتصنيفات يمكن ربط المهام بها، ومرفقات تأتي لاحقًا. وهذه القائمة هي مدخل تصميم قاعدة البيانات، وهي الخطوة التالية مباشرة.",
+   "duration": 20.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "go-tasker-part1-api-testing-and-docs-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تصميم مخطط قاعدة البيانات",
+   "title_en": "Database schema design",
+   "byline": "الدرس التالي · تصميم مخطط قاعدة البيانات",
+   "url": "/book/go-tasker/part1/database-schema-design/",
+   "note": "Production Ready Task Management Backend in Go — Sriniously؛ الترجمة العربية: المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الدرس القادم نصمّم المخطّط: دالتان مساعدتان في ترحيل أول، ثم جداول التصنيفات والمهام والتعليقات بفهارسها ومُشغِّلاتها.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

@@ -1,0 +1,183 @@
+{
+ "id": "backend-first-principles/task-queues--idempotency-and-retries",
+ "book": "backend-first-principles",
+ "title": "Retries, timeouts and idempotency (إعادة المحاولة وأمان التكرار)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter fourteen · Task queues (الفصل الرابع عشر)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/task-queues--idempotency-and-retries.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-task-queues-idem-p01",
+   "eyebrow": "الفصل الرابع عشر · طوابير المهام",
+   "eyebrow_en": "Chapter fourteen · Task queues",
+   "title": "إعادة المحاولة وأمان التكرار",
+   "title_en": "Retries and repeat safety",
+   "title_px": 84,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "قد تُنفَّذ المهمة مرتين، فصمّمها لتحتمل ذلك.",
+   "stats": [
+    {
+     "value": "3",
+     "label": "مهامّ: متكرّرة ومتسلسلة ودفعية"
+    },
+    {
+     "value": "1",
+     "label": "شرط: تنفيذ آمن مرتين"
+    },
+    {
+     "value": "1",
+     "label": "علامة صغيرة تكفي"
+    }
+   ],
+   "narration": "الطابور لا يضمن أن مهمّتك تُنفّذ مرة واحدة. فالعامل قد يسقط قبل أن يؤكّد، فيعيد الوسيط المهمة إلى عامل آخر، وقد يكون الأول أنجز نصف العمل. ولهذا يحمل كل تصميم للطابور شرطًا واحدًا لا مفرّ منه: أن يكون تنفيذ المهمة مرتين بلا أثر مضاعف.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-task-queues-idem-p02",
+   "kicker": "المتكرّرة",
+   "kicker_en": "The recurring job",
+   "title": "ما يطلقه الوقت لا الطلب",
+   "title_en": "Time starts it",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "كل دخول وخروج يترك صفّ جلسة",
+    "والمهجورة تتراكم بلا حذف",
+    "فتُنظَّف مهمّة تعمل على جدول"
+   ],
+   "narration": "بعض المهامّ لا يطلقها طلب بل يطلقها الوقت: تقرير يُرسل كل يوم، أو صيانة تمسح ما تخلّف. وفي نظام مصادقة ذي حالة، كل دخول وخروج يترك صفًّا في جدول الجلسات، والجلسات المهجورة تتراكم لأن أحدًا لا يحذفها. فتُضاف مهمة تعمل كل شهر، تمرّ على المنتهية وتحذفها، فيبقى الجدول صغيرًا.",
+   "duration": 27,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-task-queues-idem-p03",
+   "kicker": "المتسلسلة",
+   "kicker_en": "The chained job",
+   "title": "مهمة لا تبدأ إلا بعد أبيها",
+   "title_en": "A child waits for its parent",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الترميز أب لعدّة مهامّ",
+    "والصورة المصغّرة والترجمة لا تعتمد إحداهما على الأخرى",
+    "فتعملان معًا بعد نجاح الأب"
+   ],
+   "narration": "في منصّة تعليمية يرفع المدرّب فيديو لا يمكن معالجته في طلب واحد: يُقبل الرفع ويُردّ فورًا، ثم تبدأ سلسلة. الترميز إلى درجات جودة، ثم الصورة المصغّرة، وفي الوقت ذاته يُستخرج النصّ الصوتي للترجمة. والترميز أب للجميع، أما الصورة والترجمة فلا يعتمد أحدهما على الآخر، فتعملان معًا.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-task-queues-idem-p04",
+   "kicker": "الدفعية",
+   "kicker_en": "The batch job",
+   "title": "مهمة تطلق مهامّ كثيرة",
+   "title_en": "One job spawns many",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "حذف حساب يمسّ جداول وملفّات وخوادم",
+    "فيُردّ فورًا ويُدفع العمل إلى الطابور",
+    "ثم يمرّ العامل على كل ملكية"
+   ],
+   "narration": "حذف حساب ليس عملية واحدة، فبيانات المستخدم موزّعة على جداول وملفّات وقد تكون على أكثر من خادم. تنفيذها في دورة الطلب يعني تعليق المستخدم دقيقة كاملة. فما يحدث أن الطلب يردّ بالنجاح ويُخرج المستخدم، ويُدفع إلى الطابور عمل باسم احذف الحساب، فيمرّ العامل على الملكيّات واحدة واحدة ثم يؤكّد بالبريد.",
+   "duration": 28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-task-queues-idem-p05",
+   "kicker": "الأمان",
+   "kicker_en": "Safety",
+   "title": "بوابة على الحالة أو معاملة",
+   "title_en": "A gate or a transaction",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "اجعل عمل المهمة في معاملة واحدة",
+    "أو افحص قبل العمل هل أُنجز",
+    "فالتكرار لا يُنتج أثرًا مضاعفًا"
+   ],
+   "narration": "الطريق الأول للأمان أن يكون كل ما تفعله المهمة داخل معاملة واحدة، فإن فشل جزء رجع الكل ثم أُعيدت المحاولة من الصفر. والثاني أن تفحص قبل العمل هل أُنجز سابقًا، وعلامة صغيرة محفوظة تكفي: حالة السجلّ صارت محذوفًا، أو علامة أن البريد أُرسل. والشرط في الحالتين أن يكون التنفيذ الثاني بلا أثر.",
+   "duration": 28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-task-queues-idem-p06",
+   "kicker": "الحدّ",
+   "kicker_en": "The limit",
+   "title": "التأكيد لا يكفي",
+   "title_en": "The ack is not enough",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "التأكيد يقول تمّت بعد أن يقع العمل",
+    "ولا يضمن أنه لم يبدأ قبل السقوط",
+    "فالأمان في التصميم لا في الوعد"
+   ],
+   "narration": "التأكيد يقول للوسيط إن العمل تمّ، لكنه يقع بعد العمل لا قبله، فلا يضمن أن العمل لم يبدأ حين سقط العامل. ولهذا يبقى التصميم الآمن هو الذي يجعل تكرار التنفيذ بلا أثر، لا الذي يعتمد على أن التكرار لن يحدث. ومعه تسجيل لكل فشل، لأن المهمة تعمل في عملية لا تراها عينك.",
+   "duration": 28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-task-queues-idem-p07",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "افترض التكرار دائمًا",
+   "title_en": "Assume it runs twice",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الطابور يعيد المهمة عند الشكّ",
+    "فاجعل التنفيذ الثاني بلا أثر",
+    "بمعاملة واحدة أو بوابة على الحالة"
+   ],
+   "narration": "ما يبقى أن كل مهمة في الطابور قد تُنفّذ مرتين، وأن التأكيد لا يحمي من ذلك. فالسلامة تُبنى في المهمة نفسها: معاملة تُرجع الكل عند الفشل، أو بوابة تفحص الحالة قبل العمل. ومن صمّم على هذا الأساس لم يضرّه التكرار.",
+   "duration": 23,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-task-queues-idem-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "توسيع العاملين ومعالجة الفشل",
+   "title_en": "Scaling workers and handling failure",
+   "title_px": 56,
+   "byline": "القسم التالي · توسيع العاملين ومعالجة الفشل",
+   "url": "/book/backend-first-principles/task-queues/scaling-and-failure/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+   "narration": "القسم التالي: كيف يزيد عدد العاملين حين يزداد العمل، وما يجب أن تراقبه في عملية لا تراها.",
+   "duration": 14,
+   "reveal_at": "auto"
+  }
+ ]
+}

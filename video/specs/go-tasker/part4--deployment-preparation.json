@@ -1,0 +1,107 @@
+{
+ "id": "go-tasker/part4--deployment-preparation",
+ "book": "go-tasker",
+ "title": "Deployment preparation (التهيئة للنشر)",
+ "head_left": "Production Ready Task Management Backend in Go (خدمة إدارة مهام جاهزة للإنتاج)",
+ "head_right": "Part 4 · Deployment preparation (الجزء الرابع · التهيئة للنشر)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/go-tasker/part4--deployment-preparation.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "go-tasker-part4-deployment-preparation-p01",
+   "kicker": "المشكلة",
+   "kicker_en": "The problem",
+   "title": "مستودع واحد وتطبيقان",
+   "title_en": "One repo, two apps",
+   "items": [
+    "المنصّة تبني ما تجده",
+    "هنا Go و Node في مستودع واحد",
+    "حزم مشتركة ومسارا بناء"
+   ],
+   "narration": "منصّة الاستضافة تبني ما تجد: إن وجدت ملف حزم Node بنت مشروع Node، وإن وجدت ملف وحدات Go بنت مشروع Go. أمّا هنا فالمستودع يحتوي الاثنين معًا، وحزمًا مشتركة، وتطبيقين لهما مسارا بناء مختلفان، ولهذا تُكتب إعدادات البناء صراحةً.",
+   "duration": 24.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part4-deployment-preparation-p02",
+   "kicker": "المراحل",
+   "kicker_en": "The phases",
+   "title": "أربع مراحل مكتوبة",
+   "title_en": "Four phases",
+   "items": [
+    "تثبيت Go ثم تنزيل الاعتماديات",
+    "بناء ملفين تنفيذيين",
+    "التشغيل بأحدهما"
+   ],
+   "narration": "المنصّة تستخدم أداة بناء خلف الستار، وهذا الملف يصف المراحل: تثبيت Go، ثم تنزيل الاعتماديات، ثم بناء ملفين تنفيذيين لا واحدًا، وأخيرًا تشغيل الخادم. والبناء الثاني هو ما يجعل العمليات المجدولة ممكنة لاحقًا.",
+   "duration": 20.6,
+   "reveal_at": "auto",
+   "code": "[phases.build]\ncmds = [\n  'go build -o tasker ./cmd/tasker',\n  'go build -o cron ./cmd/cron'\n]\n\n[start]\ncmd = './tasker'",
+   "code_caption": "من مستودع الدورة: إعداد بناء الخلفية"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part4-deployment-preparation-p03",
+   "kicker": "المتغيّرات",
+   "kicker_en": "The variables",
+   "title": "ثنائي بلا اعتماديات نظام",
+   "title_en": "A static binary",
+   "items": [
+    "تعطيل الاعتماد على مكتبات النظام",
+    "ملف واحد يعمل في الحاوية",
+    "لا مفاجآت في وقت التشغيل"
+   ],
+   "narration": "من متغيّرات البناء تعطيل الاعتماد على مكتبات النظام، فيخرج ملف تنفيذي واحد يعمل في الحاوية بلا مفاجآت. وهذا القرار الصغير يمنع أكثر أعطال النشر شيوعًا: ملف بُني على جهاز يعمل على غيره.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part4-deployment-preparation-p04",
+   "kicker": "الواجهة",
+   "kicker_en": "The frontend",
+   "title": "مسار بناء ثانٍ",
+   "title_en": "A second build",
+   "items": [
+    "الواجهة تُبنى بحزمها المشتركة",
+    "العنوان يُثبَّت وقت البناء",
+    "المخرجات ملفات ثابتة"
+   ],
+   "narration": "الواجهة لها مسار بناء ثانٍ لأنّها تحتاج حزمها المشتركة قبل أن تُبنى. ومخرجاتها ملفات ثابتة تُخدَم من شبكة، وعنوان الخلفية يُثبَّت فيها وقت البناء لا وقت التشغيل، وهذا سيصير أهمّ خطأ في أول نشر.",
+   "duration": 21.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "go-tasker-part4-deployment-preparation-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "إعدادات الإنتاج في الخلفية",
+   "title_en": "Backend production settings",
+   "byline": "الدرس التالي · إعدادات الإنتاج في الخلفية",
+   "url": "/book/go-tasker/part4/backend-production-settings/",
+   "note": "Production Ready Task Management Backend in Go — Sriniously؛ الترجمة العربية: المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الدرس القادم نقرأ إعدادات الإنتاج في الخلفية: بنية واحدة تحمل كل الأقسام، وما يتغيّر بين المحلي والمنشور.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

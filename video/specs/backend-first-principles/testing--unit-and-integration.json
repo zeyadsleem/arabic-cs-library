@@ -1,0 +1,164 @@
+{
+ "id": "backend-first-principles/testing--unit-and-integration",
+ "book": "backend-first-principles",
+ "title": "Unit, integration and end to end (الوحدة والتكامل والطرفان)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter twenty-seven · Testing (الفصل السابع والعشرون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/testing--unit-and-integration.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-testing-unit-p01",
+   "eyebrow": "الفصل السابع والعشرون · الاختبار",
+   "eyebrow_en": "Chapter twenty-seven · Testing",
+   "title": "الوحدة والتكامل والطرفان",
+   "title_en": "Unit, integration, end to end",
+   "title_px": 84,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "لا تعريف موحّد للوحدة، فاسأل سؤالًا آخر.",
+   "stats": [
+    {
+     "value": "4",
+     "label": "طرق للسلوك نفسه، من صفر إلى عشر ثوانٍ"
+    },
+    {
+     "value": "1",
+     "label": "سؤال: ما يلمسه هذا الاختبار"
+    },
+    {
+     "value": "3",
+     "label": "طبقات: العملية والجهاز والشبكة"
+    }
+   ],
+   "narration": "السؤال الأول في أي حديث عن اختبار الوحدة: ما الوحدة؟ دالّة، أم بنية، أم حزمة، أم خدمة كاملة؟ ولا يوجد تعريف موحّد، والدليل عملي: دالّة تنادي ثلاث دوالّ أخرى، فإن تركتها تنادي الحقيقية فهذا اختبار وحدة، وإن أعطيتها بدائل فهو اختبار وحدة أيضًا. الاثنان يُقبلان تحت الاسم نفسه.",
+   "duration": 27,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-testing-unit-p02",
+   "kicker": "الكلفة",
+   "kicker_en": "The cost",
+   "title": "الثمن في الخروج من العملية",
+   "title_en": "The price of leaving the process",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "بديل داخل العملية كلفته صفر تقريبًا",
+    "والناقل الحقيقي على منفذ يكلّف أجزاء الثانية",
+    "وقاعدة بيانات حقيقية كلّفت قرابة عشر ثوانٍ"
+   ],
+   "narration": "في تجربة على السلوك نفسه بأربع طرق: ببديل للناقل، ثم بالناقل والحافلة الحقيقيين، ثم بخادم نقل حقيقي على منفذ، ثم بقاعدة بيانات حقيقية. الأولى كلفتها صفر تقريبًا، والرابعة قرابة عشر ثوانٍ. والدرس أن الكلفة لم تأتِ من مقدار المنطق الذي جرى، بل من الخروج من العملية: ما بقي داخل برنامجك كان مجانيًّا، وما خرج صار هو الثمن.",
+   "duration": 30,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-testing-unit-p03",
+   "kicker": "الطرفان",
+   "kicker_en": "End to end",
+   "title": "التكامل يتجاوز، والطرفان لا",
+   "title_en": "Integration skips, e2e cannot",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "اختبار التكامل يفحص جزأين معًا",
+    "وأحدهما شيء لم تكتبه أنت",
+    "وطرفان يمشي المسار كاملًا بلا تجاوز"
+   ],
+   "narration": "اختبار التكامل يفحص جزأين يعملان معًا، وأحدهما عادة شيء لم تكتبه أنت كقاعدة بيانات. واختبار الطرفين يمشي في المسار الذي يمشيه المستخدم كاملًا، بدءًا من المصادقة، فيحترم كل خطوة يمرّ بها. والفرق العملي أن اختبار التكامل يستطيع أن يتجاوز المصادقة لأنه يملك منطقك الداخلي، أما اختبار الطرفين فلا يتجاوز شيئًا.",
+   "duration": 28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-testing-unit-p04",
+   "kicker": "النموذج",
+   "kicker_en": "The model",
+   "title": "ماذا يُسمح له أن يلمس",
+   "title_en": "What may it touch",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "هرم الطبقات صحيح لكنه رأي",
+    "والبديل شرط يتحقّق منه الجهاز",
+    "فاختبار صغير لا يفتح مقبسًا ولا ينام"
+   ],
+   "narration": "الهرم المألوف يقول: كثير من اختبارات الوحدة، وقليل من التكامل، وأقلّ من الطرفين، لأن الكلفة تزيد صعودًا. وهذا صحيح لكنه رأي. والبديل سؤال واحد: ما الذي يُسمح لهذا الاختبار أن يلمسه؟ فاختبار صغير لا يفتح مقبسًا ولا يلمس قرصًا ولا ينام نومًا مصطنعًا، ومتوسط يلمس ما على الجهاز نفسه، وكبير يلمس ما يشاء.",
+   "duration": 29,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-testing-unit-p05",
+   "kicker": "المكسب",
+   "kicker_en": "The gain",
+   "title": "يختفي المتذبذب",
+   "title_en": "The flaky test disappears",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الشرط قابل للتحقّق آليًّا",
+    "والتذبذب يأتي من الخارج",
+    "فاختبار لا يخرج لا يتذبذب"
+   ],
+   "narration": "الفرق أن الجهاز يستطيع أن يتحقّق من هذا الشرط، بخلاف كونه وحدة أو غيرها. ومعه يختفي ما يسمّى الاختبار المتذبذب، لأن التذبذب يأتي من الخارج: من خدمات لها ساعاتها وتأخيرها وشبكتها. فالاختبار الذي لا يخرج من العملية لا ينتظر أحدًا، والذي يخرج ينتظر كل شيء.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-testing-unit-p06",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "اسأل عمّا يلمسه",
+   "title_en": "Ask what it touches",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الوحدة اسم بلا تعريف متّفق عليه",
+    "والكلفة تأتي من الخروج من العملية",
+    "فالشرط الصالح ما يستطيع الجهاز فحصه"
+   ],
+   "narration": "ما يبقى أن اسم اختبار الوحدة لا يحدّد شيئًا، وأن السؤال النافع هو ما يلمسه الاختبار: عملية أم جهاز أم شبكة. والكلفة تتبع الجواب، والتذبذب يتبعه أيضًا. وهذا الشرط يستطيع الجهاز أن يفحصه، فيبقى الاتّفاق على معيار لا على كلمة.",
+   "duration": 23,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-testing--fakes-and-mocks",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "البدائل الخمسة والتحقّق من الحالة",
+   "title_en": "Stubs, fakes and mocks",
+   "title_px": 56,
+   "byline": "القسم التالي · البدائل الخمسة والتحقّق من الحالة",
+   "url": "/book/backend-first-principles/testing/fakes-and-mocks/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+   "narration": "القسم التالي: حين تحتاج دالّتك إلى قاعدة بيانات أو مزوّد دفع، ما الذي تعطيه إياه، وكيف تفحص النتيجة.",
+   "duration": 14,
+   "reveal_at": "auto"
+  }
+ ]
+}

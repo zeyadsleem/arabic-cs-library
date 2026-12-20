@@ -1,0 +1,183 @@
+{
+ "id": "backend-first-principles/scaling--caching-and-spikes",
+ "book": "backend-first-principles",
+ "title": "Caching, spikes and invalidation (الكاش والذروة وإبطال ما خزّنته)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter twenty-one · Scaling (الفصل الحادي والعشرون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/scaling--caching-and-spikes.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-scaling-caching-p01",
+   "eyebrow": "الفصل الحادي والعشرون · التوسيع",
+   "eyebrow_en": "Chapter twenty-one · Scaling",
+   "title": "الكاش والذروة والإبطال",
+   "title_en": "Caching, spikes, invalidation",
+   "title_px": 88,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "التخزين سهل، والإبطال هو المشكلة الحقيقية.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "رقم يحكم: نسبة الإصابة"
+    },
+    {
+     "value": "2",
+     "label": "طريقتان للإبطال"
+    },
+    {
+     "value": "2",
+     "label": "طبقتان: قريبة وبعيدة"
+    }
+   ],
+   "narration": "بعد أن تُحسّن استعلاماتك وتضيف الفهارس، يبقى سؤال: هل يجب أن يُنفَّذ هذا العمل في كل مرّة؟ إن كانت النتيجة نفسها لمن يطلبها كلهم، فاحفظها وردّها من الذاكرة بدل أن تعيد الحساب. وهذا الدرس في متى يفيد ذلك، ومتى يصير كلفة بلا مكسب.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-scaling-caching-p02",
+   "kicker": "المقياس",
+   "kicker_en": "The metric",
+   "title": "نسبة الإصابة",
+   "title_en": "The hit ratio",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "كم طلبًا وجد جوابه في الكاش",
+    "تسعون بالمئة يعني أن تسعين من العمل عاد إلى الذاكرة",
+    "ونسبة منخفضة تعني كلفة بلا مكسب"
+   ],
+   "narration": "الرقم الذي يهمّ هو نسبة الإصابة: كم طلبًا وجد جوابه في الكاش. فإن كانت تسعين بالمئة، فقد أعدت تسعين بالمئة من العمل إلى الذاكرة. وإن كانت منخفضة، فأنت تدفع كلفة الكاش ولا تكسب شيئًا، لأن كل طلب يمرّ بالكاش أولًا ثم يذهب إلى المصدر كما كان.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-scaling-caching-p03",
+   "kicker": "الإبطال",
+   "kicker_en": "Invalidation",
+   "title": "متى صارت القيمة قديمة",
+   "title_en": "When did it go stale",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "زمنية: عمر محدّد ثم يُقرأ الأصل",
+    "وحدثية: عند كل تعديل يُحذف المفتاح",
+    "ومن ينسى موضعًا يُبقي قيمة قديمة للأبد"
+   ],
+   "narration": "تخزين القيمة سهل، والصعب أن تعرف متى صارت قديمة. والطريقة الأولى زمنية: أعطِ كل قيمة عمرًا محدّدًا، وبعد انتهائه يُقرأ الأصل من جديد، وهي سهلة لكنها تعني أن بياناتك قد تكون قديمة لبعض الوقت. والثانية حدثية: عند كل تعديل احذف المفتاح المتعلّق به، وهي أدقّ لكنها تعني أن كل مسار يكتب بيانات يجب أن يتذكّر أن يُبطل ما يقابله.",
+   "duration": 31,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-scaling-caching-p04",
+   "kicker": "الطبقتان",
+   "kicker_en": "The two layers",
+   "title": "قريبة وبعيدة",
+   "title_en": "Near and far",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "المحلي سريع جدًّا لكن كل نسخة ترى صورة",
+    "والمشترك يعطي صورة واحدة بكلفة رحلة",
+    "فتُجمع: المحلي للأكثر سخونة"
+   ],
+   "narration": "الكاش المحلي داخل كل نسخة سريع جدًّا، لكنه يعني أن كل نسخة تحمل صورة مختلفة، فترى مستخدمًا قيمة قديمة عند نسخة وقيمة جديدة عند أخرى. والكاش المشترك بين النسخ، كخدمة ذاكرة خارجية، يعطي صورة واحدة بكلفة رحلة شبكة صغيرة. ولهذا تُجمع الطبقتان: المحلية للأكثر سخونة، والمشتركة لما يجب أن يتّفق عليه الجميع.",
+   "duration": 28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-scaling-caching-p05",
+   "kicker": "الأنماط",
+   "kicker_en": "The patterns",
+   "title": "من يكتب أولًا",
+   "title_en": "Who writes first",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "اقرأ من الكاش ثم من القاعدة ثم خزّن",
+    "أو اكتب في الاثنين قبل الردّ",
+    "أو اردد ثم اكتب في الخلفية"
+   ],
+   "narration": "أشهر نمط أن يقرأ تطبيقك من الكاش أولًا، فإن لم يجد جلب من قاعدة البيانات وخزّن النتيجة، وعند التعديل يُحدّث القاعدة ويحذف المفتاح. وهناك نمط يكتب في الكاش والقاعدة معًا قبل الردّ، وهو أدقّ لكنه أبطأ. ونمط يردّ ثم يكتب في الخلفية، وهو أسرع لكنه يقبل احتمال فقدان كتابة. والاختيار بحسب ما تستطيع أن تخسره.",
+   "duration": 30,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-scaling-caching-p06",
+   "kicker": "التوسيع",
+   "kicker_en": "Scaling out",
+   "title": "خادم أقوى أم خوادم أكثر",
+   "title_en": "A bigger box or more boxes",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "التقوية أبسط ولها سقف",
+    "وكل بيضك في سلّة واحدة",
+    "والنسخ تفتح أسئلة التوزيع والاتفاق"
+   ],
+   "narration": "يبقى سؤال التوسيع: هل تُقوّي الخادم أم تضيف خوادم؟ تقوية الخادم أبسط، لكن لها سقف، وتضع كل بيضك في سلّة واحدة، فتعطّل الخادم يعني توقّف الخدمة كلها. وإضافة النسخ تتفادى السقف وتعطي تكرارًا، لكنها تفتح أسئلة جديدة: من يوزّع الطلبات، وكيف تتّفق النسخ على ما تعرفه، وماذا يحدث إن تعطّلت واحدة.",
+   "duration": 28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-scaling-caching-p07",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "الكاش تابع لا سابق",
+   "title_en": "The cache follows",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "نسبة الإصابة هي الحكم على الكاش",
+    "والإبطال ما يجب أن يُصمَّم أولًا",
+    "والطبقتان بحسب ما يجب أن يتّفق عليه"
+   ],
+   "narration": "ما يبقى أن الكاش لا يُقاس بوجوده بل بنسبة إصابته، وأن تصميمه هو تصميم إبطاله، وأن الطبقتين تُجمعان بحسب ما يجب أن يتّفق عليه الجميع وما يجوز أن يختلف. ومن نسي موضع إبطال واحدًا حمل قيمة قديمة إلى الأبد.",
+   "duration": 23,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-scaling-caching-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "توسيع الخلفية وهندسة الأداء: الجزء الثاني",
+   "title_en": "Scaling, part two",
+   "title_px": 56,
+   "byline": "الفيديو الثاني والعشرون · توسيع الخلفية وهندسة الأداء: الجزء الثاني",
+   "url": "/book/backend-first-principles/scaling-part-2/index/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+   "narration": "ينتهي الفصل هنا. في الفصل التالي يبدأ السؤال من النسخ: من يستلم الطلب التالي، وكيف يعرف أنّ نسخة تعبت أو سقطت.",
+   "duration": 15,
+   "reveal_at": "auto"
+  }
+ ]
+}

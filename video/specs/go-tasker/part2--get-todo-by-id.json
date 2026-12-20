@@ -1,0 +1,107 @@
+{
+ "id": "go-tasker/part2--get-todo-by-id",
+ "book": "go-tasker",
+ "title": "Get todo by id (جلب مهمة واحدة بمعرّفها)",
+ "head_left": "Production Ready Task Management Backend in Go (خدمة إدارة مهام جاهزة للإنتاج)",
+ "head_right": "Part 2 · Get todo by id (الجزء الثاني · جلب مهمة واحدة بمعرّفها)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/go-tasker/part2--get-todo-by-id.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "go-tasker-part2-get-todo-by-id-p01",
+   "kicker": "بنية جديدة",
+   "kicker_en": "A new struct",
+   "title": "ما يجعلها مفهومة للمستخدم",
+   "title_en": "What makes it readable",
+   "items": [
+    "المهمة تحمل معرّف التصنيف لا اسمه",
+    "المستخدم يريد التصنيف والأبناء والتعليقات",
+    "بنية تُضمّن المهمة وتضيف فوقها"
+   ],
+   "narration": "بنية المهمة تحمل معرّف التصنيف، وهو رقم لا يفيد العميل وحده: لا يعرف منه اسم التصنيف ولا لونه. وعندما يفتح المستخدم مهمة يريد أن يراها كاملة: تصنيفها، وأبناءها، وتعليقاتها، ومرفقاتها. لذا تُعرَّف بنية تُضمّن المهمة وتضيف فوقها هذه الأجزاء.",
+   "duration": 24.4,
+   "reveal_at": "auto",
+   "code": "type PopulatedTodo struct {\n    Todo\n    Category    *category.Category `json:\"category\"`\n    Children    []Todo            `json:\"children\"`\n    Comments    []comment.Comment `json:\"comments\"`\n}",
+   "code_caption": "من مستودع الدورة: المهمة الكاملة"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part2-get-todo-by-id-p02",
+   "kicker": "التضمين",
+   "kicker_en": "Embedding",
+   "title": "لا شيء يُعاد تعريفه",
+   "title_en": "Nothing redefined",
+   "items": [
+    "المهمة مضمّنة لا مكرّرة",
+    "كل حقولها متاحة مباشرة",
+    "الحقول المضافة تبقى في مكان واحد"
+   ],
+   "narration": "لأنّ المهمة مُضمَّنة لا مكرّرة، تبقى كل حقولها متاحة مباشرة ولا يُعاد تعريف شيء. وهكذا يحصل العميل على كائن واحد يجمع المهمة وما حولها، بدل أن يطلب خمسة مسارات ليرسم صفحة واحدة.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part2-get-todo-by-id-p03",
+   "kicker": "التوقيع",
+   "kicker_en": "The signature",
+   "title": "معرّف مضمون الشكل",
+   "title_en": "An id already checked",
+   "items": [
+    "ثلاثة مدخلات كالمعتاد",
+    "المعرّف من نوع UUID لا نصّ",
+    "التحويل يحدث عند حدّ الخدمة"
+   ],
+   "narration": "التوقيع ثلاثة مدخلات كالمعتاد، والمخرج مؤشّر إلى المهمة الكاملة. والمعرّف من نوع UUID لا نصًّا: التحويل يحدث عند حدّ الخدمة، فيصل إلى المستودع مضمون الشكل، ولا يصل إلى قاعدة البيانات نصّ لا معنى له.",
+   "duration": 21.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part2-get-todo-by-id-p04",
+   "kicker": "الفرق عن فحص الوجود",
+   "kicker_en": "Versus the existence check",
+   "title": "الاستعلام بحسب ما سيُفعل بالنتيجة",
+   "title_en": "Query for the use",
+   "items": [
+    "فحص الوجود يعيد المهمة وحدها",
+    "التحقّق قبل التعديل لا يحتاج تصنيفًا",
+    "أربع وصلات JOIN بلا حاجة في كل تحقّق"
+   ],
+   "narration": "المستودع فيه أيضًا دالة تفحص وجود مهمة وتعيد المهمة وحدها، والفصل مقصود: التحقّق من وجود مهمة قبل تعديلها أو حذفها لا يحتاج تصنيفًا ولا تعليقات، فلو استُخدمت الدالة الكاملة لكل تحقّق لدفعنا ثمن أربع وصلات في كل مرة بلا حاجة. والاستعلام يُختار بحسب ما سيُفعل بالنتيجة.",
+   "duration": 28.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "go-tasker-part2-get-todo-by-id-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "استعلام مركّب للمهمة المكتملة",
+   "title_en": "Complex query logic",
+   "byline": "الدرس التالي · استعلام مركّب للمهمة المكتملة",
+   "url": "/book/go-tasker/part2/complex-query-logic/",
+   "note": "Production Ready Task Management Backend in Go — Sriniously؛ الترجمة العربية: المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الدرس القادم نكتب الاستعلام المركّب الذي يجمع المهمة وتصنيفها وأبناءها وتعليقاتها ومرفقاتها في طلب واحد.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

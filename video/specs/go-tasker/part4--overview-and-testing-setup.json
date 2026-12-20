@@ -1,0 +1,107 @@
+{
+ "id": "go-tasker/part4--overview-and-testing-setup",
+ "book": "go-tasker",
+ "title": "Overview and testing setup (الاختبارات التكاملية: الإعداد)",
+ "head_left": "Production Ready Task Management Backend in Go (خدمة إدارة مهام جاهزة للإنتاج)",
+ "head_right": "Part 4 · Overview and testing setup (الجزء الرابع · الاختبارات التكاملية: الإعداد)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/go-tasker/part4--overview-and-testing-setup.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "go-tasker-part4-overview-and-testing-setup-p01",
+   "kicker": "ما نختبره",
+   "kicker_en": "What we test",
+   "title": "المستودع لا المعالج",
+   "title_en": "The repository",
+   "items": [
+    "الطبقة التي تكتب SQL",
+    "لا يكشفها اختبار وهمي",
+    "الخطأ في الاستعلام نفسه"
+   ],
+   "narration": "الاختبارات هنا للمستودع: الطبقة التي تكتب SQL، والخطأ فيها ليس في Go بل في الاستعلام نفسه. ولهذا لا بدّ من قاعدة بيانات حقيقية، لا بديل وهمي يمرّ دائمًا.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part4-overview-and-testing-setup-p02",
+   "kicker": "أول اختبار",
+   "kicker_en": "The first test",
+   "title": "من خارج الحزمة",
+   "title_en": "From outside",
+   "items": [
+    "الحزمة من نوع اختبار لا الحزمة نفسها",
+    "يرى ما يراه المستخدم",
+    "لا اعتماد على دوال داخلية"
+   ],
+   "narration": "الحزمة حزمة اختبار لا الحزمة نفسها، فالاختبار من الخارج يرى ما يراه المستخدم من الحزمة، فلا يصل إلى دوال داخلية ولا يعتمد على تفاصيل تنفيذ. وهذا يجعل تغيير التنفيذ لا يكسر الاختبار ما دام السلوك لم يتغيّر.",
+   "duration": 23.1,
+   "reveal_at": "auto",
+   "code": "package repository_test\n\nfunc TestTodoRepository_CreateTodo(t *testing.T) {\n    _, testServer, cleanup := testing_pkg.SetupTest(t)\n    defer cleanup()",
+   "code_caption": "من مستودع الدورة: أول اختبار"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part4-overview-and-testing-setup-p03",
+   "kicker": "خادم الاختبار",
+   "kicker_en": "The test server",
+   "title": "قاعدة حقيقية وتنظيف",
+   "title_en": "Real database, cleaned up",
+   "items": [
+    "خادم مهيّأ لقاعدة اختبار",
+    "التنظيف مؤجَّل بعد الاختبار",
+    "الترحيلات تُشغَّل قبل الحالات"
+   ],
+   "narration": "دالة التهيئة تعيد خادمًا مهيّأً لقاعدة اختبار، وتنظيفًا مؤجَّلًا يعمل بعد الاختبار. والترحيلات تُشغَّل قبل الحالات، فالاختبار يعمل على مخطّط حقيقي لا على نسخة قد تكون تخلّفت عن الترحيلات.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part4-overview-and-testing-setup-p04",
+   "kicker": "الترتيب",
+   "kicker_en": "Arrange, act, assert",
+   "title": "جهّز ثم نفّذ ثم تحقّق",
+   "title_en": "Three steps",
+   "items": [
+    "معرّف مستخدم وحِمل كامل",
+    "نداء واحد",
+    "تحقّقات على كل حقل"
+   ],
+   "narration": "الحالة الجيدة تُقرأ بثلاث خطوات: جهّز معرّف مستخدم وحِملًا كاملًا، ثم نفّذ نداءً واحدًا، ثم تحقّق من كل حقل. والتحقّق الأول هو عدم وجود خطأ، لأنّ الاستمرار بعد فشل الإنشاء يعني التحقّق من لا شيء.",
+   "duration": 21.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "go-tasker-part4-overview-and-testing-setup-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تشغيل الواجهة الأمامية",
+   "title_en": "Frontend server launch",
+   "byline": "الدرس التالي · تشغيل الواجهة الأمامية",
+   "url": "/book/go-tasker/part4/frontend-server-launch/",
+   "note": "Production Ready Task Management Backend in Go — Sriniously؛ الترجمة العربية: المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الدرس القادم نشغّل الواجهة الأمامية: أمر واحد لعدّة خوادم، وإعداد خادم التطوير.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

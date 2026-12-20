@@ -1,0 +1,107 @@
+{
+ "id": "go-tasker/part3--cron-entrypoint",
+ "book": "go-tasker",
+ "title": "Cron entrypoint and registry (سطر الأوامر وسجلّ المهام)",
+ "head_left": "Production Ready Task Management Backend in Go (خدمة إدارة مهام جاهزة للإنتاج)",
+ "head_right": "Part 3 · Cron entrypoint and registry (الجزء الثالث · سطر الأوامر وسجلّ المهام)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/go-tasker/part3--cron-entrypoint.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "go-tasker-part3-cron-entrypoint-p01",
+   "kicker": "السجلّ",
+   "kicker_en": "The registry",
+   "title": "خريطة بالاسم",
+   "title_en": "A map by name",
+   "items": [
+    "بنية تحمل المهام في خريطة",
+    "دالة إنشاء تسجّل الأربع",
+    "قراءة بالاسم وقائمة ووصف"
+   ],
+   "narration": "بنية واحدة تحمل كل المهام في خريطة بالاسم، ودالة إنشاء تسجّل الأربع، ثم قراءة بالاسم وقائمة بالأسماء ووصف لكل مهمة. وهذا السجلّ هو ما يجعل إضافة مهمة سطرًا واحدًا.",
+   "duration": 18.1,
+   "reveal_at": "auto",
+   "code": "func NewJobRegistry() *JobRegistry {\n    registry := &JobRegistry{jobs: make(map[string]Job)}\n    registry.Register(&DueDateRemindersJob{})\n    registry.Register(&OverdueNotificationsJob{})\n    return registry\n}",
+   "code_caption": "من مستودع الدورة: سجلّ المهام"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part3-cron-entrypoint-p02",
+   "kicker": "لماذا سجلّ",
+   "kicker_en": "Why a registry",
+   "title": "لا كتلة شروط",
+   "title_en": "No switch",
+   "items": [
+    "بدون السجلّ: كتلة شروط على الاسم",
+    "وسطر جديد في مكانين لكل مهمة",
+    "بالسجلّ: سطر واحد"
+   ],
+   "narration": "بدون السجلّ كان تشغيل مهمة يعني كتلة شروط على الاسم، وسطرًا جديدًا في مكانين عند إضافة مهمة. وبالسجلّ تصير إضافة مهمة سطرًا واحدًا في دالة الإنشاء، وكل شيء آخر من الأوامر والمساعدة والتشغيل يعمل بها تلقائيًّا.",
+   "duration": 22.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part3-cron-entrypoint-p03",
+   "kicker": "سطر الأوامر",
+   "kicker_en": "The command line",
+   "title": "أمر جذري وأوامر فرعية",
+   "title_en": "A root and subcommands",
+   "items": [
+    "أمر للقائمة وأمر للتشغيل",
+    "الأوامر تُبنى من السجلّ",
+    "إضافة مهمة تُضيف أمرها"
+   ],
+   "narration": "سطر الأوامر أمر جذري تحته أوامر فرعية: قائمة تعرض المهام ووصفها، وأمر لكل مهمة. والأوامر تُبنى من السجلّ نفسه، فلا تُكتب يدويًّا ولا تنسى مهمة جديدة أمرها.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part3-cron-entrypoint-p04",
+   "kicker": "التشغيل",
+   "kicker_en": "Running it",
+   "title": "سياق يبدأ وينتهي",
+   "title_en": "A context that ends",
+   "items": [
+    "السياق يُبنى ثم يُنفَّذ",
+    "الإلغاء يوقف بأمان",
+    "العملية تنتهي بعد مهمتها"
+   ],
+   "narration": "عند التشغيل يُبنى السياق، ثم تُنفَّذ المهمة، ثم تنتهي العملية. وإلغاء الإشارة يوقفها بأمان، وهذا هو الفرق بين عملية مجدولة وخادم: لا شيء يبقى يعيش بعد أن تنتهي المهمة.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "go-tasker-part3-cron-entrypoint-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تشغيل شامل عبر اختبارات الواجهة",
+   "title_en": "End-to-end run with the API tests",
+   "byline": "الدرس التالي · تشغيل شامل عبر اختبارات الواجهة",
+   "url": "/book/go-tasker/part3/end-to-end-run/",
+   "note": "Production Ready Task Management Backend in Go — Sriniously؛ الترجمة العربية: المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الدرس القادم نشغّل السلسلة كاملة: جدول جديد، ورفع، وتنزيل، وحذف، ومهمة مجدولة تعمل فعلًا.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

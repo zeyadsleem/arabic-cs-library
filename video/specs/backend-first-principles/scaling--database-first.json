@@ -1,0 +1,145 @@
+{
+ "id": "backend-first-principles/scaling--database-first",
+ "book": "backend-first-principles",
+ "title": "The database is usually the bottleneck (قاعدة البيانات هي العنق عادة)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter twenty-one · Scaling (الفصل الحادي والعشرون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/scaling--database-first.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-scaling-db-p01",
+   "eyebrow": "الفصل الحادي والعشرون · التوسيع",
+   "eyebrow_en": "Chapter twenty-one · Scaling",
+   "title": "قاعدة البيانات هي العنق",
+   "title_en": "The database is the bottleneck",
+   "title_px": 84,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "حلقة برمجية عادية تخفي واحدًا وعشرين استعلامًا.",
+   "stats": [
+    {
+     "value": "21",
+     "label": "استعلامًا لعشرين منشورًا"
+    },
+    {
+     "value": "2",
+     "label": "استعلامان يكفيان"
+    },
+    {
+     "value": "1",
+     "label": "فهرس يغني عن مسح"
+    }
+   ],
+   "narration": "أشهر سبب لبطء خلفية يبدو سليمًا في القراءة: تجلب قائمة منشورات، ثم تمرّ عليها واحدة واحدة، ولكل واحدة تجلب بيانات كاتبها. عشرون منشورًا تعني واحدًا وعشرين استعلامًا، وألف منشور تعني ألفًا وواحدًا. والمصيبة أن الشيفرة تبدو بريئة تمامًا لأنها تشبه حلقة برمجية عادية.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-scaling-db-p02",
+   "kicker": "الثمن",
+   "kicker_en": "The price",
+   "title": "كل رحلة إلى القاعدة",
+   "title_en": "Every round trip",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الزمن لا يزيد خطيًّا فقط",
+    "بل مع كلفة كل رحلة: اتصال وشبكة وتحليل",
+    "فيصير عدد الرحلات هو المشكلة"
+   ],
+   "narration": "الزمن هنا لا يزيد خطيًّا فقط، بل يزيد مع كلفة كل رحلة إلى قاعدة البيانات: اتصال، وشبكة، وتحليل استعلام، ثم نتائج. فالمشكلة ليست في حجم البيانات بل في عدد الرحلات، ولهذا يكفي أن تُقاس مرة واحدة لتعرف أن الحلّ ليس قاعدة أسرع بل استعلامات أقل.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-scaling-db-p03",
+   "kicker": "الحل",
+   "kicker_en": "The fix",
+   "title": "اجلب بالجملة",
+   "title_en": "Fetch in bulk",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "استعلامان لا يهمّ بعدهما طول القائمة",
+    "وأغلب مكتبات الوصول تقدّم طريقة لذلك",
+    "وإن كتبت حلقة تجلب داخل حلقة فأنت تصنع المشكلة"
+   ],
+   "narration": "الحلّ أن تجلب بالجملة: استعلامان لا يهمّ بعدهما طول القائمة. وأغلب مكتبات الوصول إلى البيانات تقدّم طريقة لذلك، فإن كتبت حلقة تجلب داخل حلقة فأنت على الأرجح تصنع هذه المشكلة. والقاعدة العملية أن تعدّ الاستعلامات في مسار واحد، لا أن تعدّ الأسطر.",
+   "duration": 24,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-scaling-db-p04",
+   "kicker": "الفهرس",
+   "kicker_en": "The index",
+   "title": "مكتبة لها تصنيف",
+   "title_en": "A library with a catalogue",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "بلا فهرس تبحث القاعدة في كل صفّ",
+    "ومعه تذهب إلى الموضع مباشرة",
+    "وثمنه مساحة، وأثر في الكتابة"
+   ],
+   "narration": "الفهرس مثل مكتبة لها تصنيف: بلا تصنيف تبحث في كل كتاب، ومعه تذهب إلى الرفّ مباشرة. وثمنه مساحة إضافية، وأثر في الإدراج والتحديث والحذف، لأن القاعدة تحدّث التصنيف مع كل تغيير. ولهذا لا يُفهرس كل عمود، بل العمود الذي تبحث به فعلًا.",
+   "duration": 24,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-scaling-db-p05",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "عدّ الرحلات لا الأسطر",
+   "title_en": "Count round trips",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الحلقة التي تجلب داخل حلقة هي العنق",
+    "والجملة تعطي استعلامين مهما طالت القائمة",
+    "والفهرس يشتري سرعة قراءة بثمن كتابة"
+   ],
+   "narration": "ما يبقى أن العنق الأكثر شيوعًا ليس استعلامًا بطيئًا بل استعلامات كثيرة سريعة، وأن الحلّ جملة لا تحسين، وأن الفهرس يشتري سرعة قراءة بثمن في الكتابة والمساحة.",
+   "duration": 18,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-scaling-db-p06",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الكاش والذروة وإبطال ما خزّنته",
+   "title_en": "Caching, spikes and invalidation",
+   "title_px": 56,
+   "byline": "القسم التالي · الكاش والذروة وإبطال ما خزّنته",
+   "url": "/book/backend-first-principles/scaling/caching-and-spikes/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي: هل يجب أن يُنفَّذ هذا العمل في كل مرّة؟ وما الذي تفعله الذروة بنظام لم يُعدّ لها.",
+   "duration": 15,
+   "reveal_at": "auto"
+  }
+ ]
+}

@@ -1,0 +1,183 @@
+{
+ "id": "backend-first-principles/security--browser-and-config",
+ "book": "backend-first-principles",
+ "title": "The browser surface, misconfiguration and defence in depth (سطح المتصفّح وسوء الإعداد والدفاع بالطبقات)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter twenty · Security (الفصل العشرون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/security--browser-and-config.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-security-browser-p01",
+   "eyebrow": "الفصل العشرون · الأمن",
+   "eyebrow_en": "Chapter twenty · Security",
+   "title": "سطح المتصفّح وسوء الإعداد",
+   "title_en": "The browser surface",
+   "title_px": 84,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "شيفرة تصل إلى صفحتك تعمل بصلاحيات صفحتك.",
+   "stats": [
+    {
+     "value": "2",
+     "label": "ثغرتان: حقن وتزوير"
+    },
+    {
+     "value": "3",
+     "label": "أعلام للكوكي"
+    },
+    {
+     "value": "1",
+     "label": "إعداد منسيّ يكفي"
+    }
+   ],
+   "narration": "حتى الآن كان الخطر في مدخلات تصل إلى خادمك. وفي المتصفّح ينتقل الخطر: شيفرة تصل إلى صفحتك تُنفَّذ بصلاحيات صفحتك، فترى ما تراه، وتقرأ الكوكي التي تحمل جلسة المستخدم. وأشهر طرق وصولها أن تسمح لمستخدم بكتابة محتوى يُعرض لآخرين.",
+   "duration": 23,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-security-browser-p02",
+   "kicker": "الطريق",
+   "kicker_en": "The way in",
+   "title": "تعليق يكتبه مستخدم",
+   "title_en": "A comment someone writes",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "محتوى يكتبه مستخدم ويُعرض لغيره",
+    "فإن لم يُطهَّر صار وسمًا ينفّذ شيفرة",
+    "عند كل من يقرأ الصفحة"
+   ],
+   "narration": "أشهر طرق وصول الشيفرة أن تسمح لمستخدم بكتابة محتوى يُعرض لآخرين: تعليق، أو محتوى بتنسيق نصّي يُحوَّل إلى وسوم. فإن لم تُطهَّر هذه الكتابة، صار بوسع كاتبها أن يُدخل وسمًا ينفّذ شيفرة عند كل من يقرأ. والضحية ليس الخادم بل المتصفّح الذي يحمل جلسة قارئ بريء.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-security-browser-p03",
+   "kicker": "الحاجزان",
+   "kicker_en": "The two barriers",
+   "title": "طهّر ثم قيّد المصادر",
+   "title_en": "Sanitise, then restrict",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "عامل ما يكتبه المستخدم كمحتوى لا كشيفرة",
+    "وأخبر المتصفّح من أين تُحمّل الشيفرة",
+    "فالحاجز يخفّف الضرر ولا يُغني عن التطهير"
+   ],
+   "narration": "الوقاية الأولى أن تُعامل ما يكتبه المستخدم كمحتوى لا كشيفرة: طهّره عند التخزين أو عند العرض، واستخدم مكتبة معروفة للتحويل، ولا تُدخل وسومًا كما جاءت. والحاجز الثاني أن تُخبر المتصفّح من أين يُسمح بتحميل الشيفرة، فلا يُنفّذ إلا ما يأتي من مصدرك. وهذا الحاجز لا يُغني عن التطهير، بل يخفّف الضرر إن فاتك شيء.",
+   "duration": 29,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-security-browser-p04",
+   "kicker": "التزوير",
+   "kicker_en": "Forgery",
+   "title": "متصفحك يرسل كوكيك",
+   "title_en": "Your browser sends the cookie",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الكوكي تُرسل مع أي طلب إلى موقعك",
+    "حتى لو بدأ الطلب من صفحة أخرى",
+    "فموقع خبيث يستطيع أن يُرسل الطلب نفسه"
+   ],
+   "narration": "ثغرة أخرى تعتمد على سلوك المتصفّح لا على خطأ في شيفرتك: متصفّحك يرسل الكوكي إلى موقعك مع أي طلب يتّجه إليه، حتى لو كان الطلب قد بدأ من صفحة أخرى. فإذا كان عندك نموذج يحوّل مالًا أو يغيّر بريدًا، استطاع موقع خبيث أن يُرسل الطلب نفسه وأنت تحمل جلستك. والعلاج أن تُضبط الكوكي بحيث لا تُرسل مع الطلبات القادمة من مواقع أخرى، ومعها فحص المصدر.",
+   "duration": 34,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-security-browser-p05",
+   "kicker": "سوء الإعداد",
+   "kicker_en": "Misconfiguration",
+   "title": "أخطاء لا تحتاج مهاجمًا",
+   "title_en": "Mistakes need no attacker",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "سرّ دخل المستودع وبقي في تاريخ الإصدارات",
+    "أو نُشر التطبيق بوضع التصحيح",
+    "أو صار السجل تفصيليًّا في الإنتاج"
+   ],
+   "narration": "كثير من الحوادث لا يأتي من ثغرة معقّدة، بل من إعداد نُسي. سرّ دخل مستودع الشيفرة ثم بقي في تاريخ الإصدارات، فلا يكفي حذفه من آخر نسخة. أو نُشر التطبيق بوضع التصحيح، فصار يكشف تفاصيل داخلية لكل من يطلبها. أو ضُبط مستوى التسجيل على التفصيل في الإنتاج، فامتلأ السجل بما لا يجب أن يُقرأ.",
+   "duration": 29,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-security-browser-p06",
+   "kicker": "الطبقات",
+   "kicker_en": "The layers",
+   "title": "حين تفوت طبقة تفوت أخرى",
+   "title_en": "When one layer fails",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "رؤوس أمان تُخبر المتصفّح بما يُسمح",
+    "وتطهير يمنع الوسم أصلًا",
+    "وأعلام كوكي تمنع القراءة والإرسال"
+   ],
+   "narration": "معها رؤوس أمان يرسلها خادمك فتُخبر المتصفّح بما يُسمح: من أين تُحمّل الشيفرة، وهل يجوز عرض صفحتك داخل إطار في موقع آخر. وإغفالها يفتح أبوابًا كالنقر المخفي على أزرار صفحتك. والقاعدة أن تُبنى الطبقات بحيث لا يعتمد الأمان على طبقة واحدة، لأن كل طبقة تفوت يومًا.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-security-browser-p07",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "افترض أن طبقة تفوت",
+   "title_en": "Assume a layer fails",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "طهّر ما يكتبه المستخدم",
+    "وقيّد مصادر الشيفرة وأعلام الكوكي",
+    "وأغلق الإعدادات المنسيّة قبل أن تُفتح"
+   ],
+   "narration": "ما يبقى أن أمان المتصفّح طبقات: تطهير يمنع الوسم، ورؤوس تحدّ ما يُحمّل ويُضمّن، وأعلام كوكي تمنع القراءة والإرسال. وأن أكثر الحوادث يأتي من إعداد نُسي لا من هجوم ذكي، ولهذا يُراجع الإعداد كما تُراجع الشيفرة.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-security-browser-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الزمن والتدفّق والنسب المئوية",
+   "title_en": "Latency, throughput and percentiles",
+   "title_px": 56,
+   "byline": "الفيديو الحادي والعشرون · توسيع الخلفية وهندسة الأداء: الجزء الأول",
+   "url": "/book/backend-first-principles/scaling/index/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+   "narration": "ينتهي فصل الأمن هنا. في الفصل التالي يبدأ سؤال الأداء: الزمن والتدفّق والنسب المئوية، وكيف تُقاس قبل أن تُحسَّن.",
+   "duration": 14,
+   "reveal_at": "auto"
+  }
+ ]
+}

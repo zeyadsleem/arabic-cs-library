@@ -1,0 +1,164 @@
+{
+ "id": "backend-first-principles/security--sessions-and-tokens",
+ "book": "backend-first-principles",
+ "title": "Sessions, tokens and how long they live (الجلسات والتوكنات وكم تعيش)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter twenty · Security (الفصل العشرون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/security--sessions-and-tokens.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-security-sessions-p01",
+   "eyebrow": "الفصل العشرون · الأمن",
+   "eyebrow_en": "Chapter twenty · Security",
+   "title": "الجلسات والتوكنات",
+   "title_en": "Sessions and tokens",
+   "title_px": 84,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "بعد الدخول: كيف يعرف الخادم أنك أنت؟",
+   "stats": [
+    {
+     "value": "3",
+     "label": "أعلام للكوكي"
+    },
+    {
+     "value": "2",
+     "label": "طريقان: جلسة أو رمز"
+    },
+    {
+     "value": "1",
+     "label": "مهلة تحدّد عمر المعرفة"
+    }
+   ],
+   "narration": "بعد أن ينجح الدخول، كيف يعرف الخادم أن الطلب التالي من المستخدم نفسه؟ في الجلسات التقليدية يُنشئ الخادم معرّفًا عشوائيًا طويلًا، ويحفظ في قاعدة بياناته صفًّا لهذا المعرّف مع صاحب الجلسة ومهلة صلاحيتها، ثم يُرسل المعرّف إلى المتصفّح في كوكي.",
+   "duration": 23,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-security-sessions-p02",
+   "kicker": "الجلسة",
+   "kicker_en": "The session",
+   "title": "معرّف عشوائي وصفّ في الخادم",
+   "title_en": "A random id, a row",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "كل طلب يقرأ الكوكي ويستخرج المعرّف",
+    "ويسأل المخزن: لمن هذه الجلسة",
+    "وهل ما زالت صالحة"
+   ],
+   "narration": "في كل طلب لاحق يقرأ الخادم الكوكي ويستخرج المعرّف ويسأل مخزنه: لمن هذه الجلسة وهل ما زالت صالحة؟ ولا يمكن للمهاجم أن يخمّن المعرّف إن كان عشوائيًا بما يكفي، وهذا سبب طوله. وميزة هذا الطريق أن الإبطال فوري: احذف الصفّ فينتهي الدخول، وهذا ما لا يُمكن في الرمز الموقّع.",
+   "duration": 27,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-security-sessions-p03",
+   "kicker": "الأعلام",
+   "kicker_en": "The flags",
+   "title": "ثلاثة أعلام تحمي الكوكي",
+   "title_en": "Three flags",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "أحدها يمنع شيفرة المتصفّح من قراءتها",
+    "والثاني يُرسلها على القناة المشفّرة فقط",
+    "والثالث يمنع المواقع الأخرى من إرسالها"
+   ],
+   "narration": "الكوكي التي تحمل هويّتك يجب أن تُضبط بثلاثة أعلام. الأول يمنع شيفرة المتصفّح من قراءتها، فلا يستطيع سكربت مزروع في صفحتك أن يسرق جلستك. والثاني يجعلها تُرسل على القناة المشفّرة فقط، فلا تُقرأ في الطريق. والثالث يمنع المواقع الأخرى من إرسالها مع طلباتها. وإغفال هذه الأعلام خطأ متكرّر، وأثره أن جلسة مستخدمك تصبح في متناول من يستطيع زرع سطر واحد في صفحتك.",
+   "duration": 33,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-security-sessions-p04",
+   "kicker": "الرمز",
+   "kicker_en": "The token",
+   "title": "كل شيء في يد العميل",
+   "title_en": "Everything in the client's hands",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الخادم يبني كائنًا ويوقّعه بمفتاحه",
+    "ولا يحفظ شيئًا",
+    "ويتحقّق من التوقيع في كل طلب"
+   ],
+   "narration": "البديل هو الرمز الموقّع، وفكرته أن الخادم لا يحفظ شيئًا. عند الدخول يبني كائنًا فيه هويّة المستخدم وصلاحية الجلسة، ويوقّعه بمفتاح سرّي، ثم يُرسله للعميل. وفي كل طلب يعيد العميل الرمز، فيتحقّق الخادم من التوقيع ويعرف أن أحدًا لم يعبث به. فصار التحقّق حسابًا لا استعلامًا، وهذا مكسبه وثمنه معًا.",
+   "duration": 28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-security-sessions-p05",
+   "kicker": "العمر",
+   "kicker_en": "The lifetime",
+   "title": "كم تعيش المعرفة",
+   "title_en": "How long it lives",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "مهلة قصيرة تُقلّل أثر الرمز المسروق",
+    "وتُجبر المستخدم على الدخول أكثر",
+    "والمهلة الطويلة تُعكس المقايضة"
+   ],
+   "narration": "يبقى سؤال العمر: كم تعيش هذه المعرفة؟ فالمهلة القصيرة تُقلّل أثر رمز مسروق، وتُجبر المستخدم على الدخول أكثر. والمهلة الطويلة تُعكس المقايضة. والقاعدة العملية أن تُفصل مهلتان: واحدة للرمز نفسه قصيرة، وأخرى للتجديد أطول، فيُجدَّد الرمز بلا أن يدخل المستخدم من جديد كل ساعة.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-security-sessions-p06",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "من يحفظ ومن يُبطَل",
+   "title_en": "Who stores, who revokes",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الجلسة تُحفظ في الخادم وتُبطَل فورًا",
+    "والرمز يُتحقّق حسابيًّا ويصعب إبطاله",
+    "وأعلام الكوكي تحمي المعرّف في الطريق"
+   ],
+   "narration": "ما يبقى أن الفرق بين الجلسة والرمز في مكان الحقيقة: الجلسة تُحفظ في الخادم فتُبطَل فورًا، والرمز يُتحقّق حسابيًّا فلا يحتاج مخزنًا ويصعب إبطاله. وأعلام الكوكي هي ما يحمي المعرّف أو الرمز في الطريق وفي المتصفّح.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-security-sessions-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الصلاحيات: الملكية والأدوار والمنع افتراضيًّا",
+   "title_en": "Authorization: ownership, roles and default deny",
+   "title_px": 56,
+   "byline": "القسم التالي · الصلاحيات: الملكية والأدوار والمنع افتراضيًّا",
+   "url": "/book/backend-first-principles/security/authorization/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+   "narration": "القسم التالي ينقل السؤال من الهوية إلى الصلاحية: من أنت لا يكفي، فماذا يُسمح لك أن تفعل.",
+   "duration": 14,
+   "reveal_at": "auto"
+  }
+ ]
+}

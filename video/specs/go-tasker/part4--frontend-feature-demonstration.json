@@ -1,0 +1,105 @@
+{
+ "id": "go-tasker/part4--frontend-feature-demonstration",
+ "book": "go-tasker",
+ "title": "Frontend feature demonstration (استعراض الميزات في الواجهة)",
+ "head_left": "Production Ready Task Management Backend in Go (خدمة إدارة مهام جاهزة للإنتاج)",
+ "head_right": "Part 4 · Frontend feature demonstration (الجزء الرابع · استعراض الميزات في الواجهة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/go-tasker/part4--frontend-feature-demonstration.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "go-tasker-part4-frontend-feature-demonstration-p01",
+   "kicker": "من الواجهة",
+   "kicker_en": "From the interface",
+   "title": "كما يفعل المستخدم",
+   "title_en": "As the user does",
+   "items": [
+    "تسجيل دخول بمزوّد الهوية",
+    "لوحة إحصاءات ثم قائمة مهام",
+    "لا نداءات مباشرة"
+   ],
+   "narration": "كل ما بُني حتى الآن اختُبر بنداءات مباشرة، والآن يُختبر كما يفعل المستخدم: تسجيل دخول عبر مزوّد الهوية، ثم لوحة إحصاءات تعرض عدد المهام المنشأة والنشطة والمتأخرة والمكتملة، ثم صفحة المهام.",
+   "duration": 19.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part4-frontend-feature-demonstration-p02",
+   "kicker": "من أين تأتي الأرقام",
+   "kicker_en": "Where the numbers come from",
+   "title": "الواجهة لا تحسب شيئًا",
+   "title_en": "No maths in the client",
+   "items": [
+    "أرقام اللوحة من استعلام الإحصاءات",
+    "كل صفّ من استعلام القائمة المصفّحة",
+    "الحساب في قاعدة البيانات"
+   ],
+   "narration": "ما يستحقّ التوقّف أنّ كل الأرقام في اللوحة تأتي من استعلام الإحصاءات الذي كُتب في المستودع، وكل صفّ في القائمة من استعلام القائمة المصفّحة. والواجهة لا تحسب شيئًا بنفسها، فلا يختلف رقم عن آخر لأنّ نسختين من الحساب.",
+   "duration": 23.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part4-frontend-feature-demonstration-p03",
+   "kicker": "المرفقات",
+   "kicker_en": "Attachments",
+   "title": "تنزيل برابط موقّع",
+   "title_en": "Download by signed link",
+   "items": [
+    "المكوّن يطلب رابطًا ثم ينزّل",
+    "الحذف يستدعي نقطة الحذف",
+    "حالة التحميل تظهر للمستخدم"
+   ],
+   "narration": "مكوّن المرفقات يطلب رابطًا موقّعًا ثم ينزّل الملف من التخزين مباشرة، والحذف يستدعي نقطة الحذف التي تمسح الصفّ والمفتاح معًا. وحالة التحميل تظهر للمستخدم، فلا يبدو الزرّ معطّلًا بلا سبب.",
+   "duration": 18.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part4-frontend-feature-demonstration-p04",
+   "kicker": "ما ظهر في الاستعراض",
+   "kicker_en": "What it showed",
+   "title": "العقد يجعل الواجهة ممكنة",
+   "title_en": "The contract enables it",
+   "items": [
+    "أنواع الردّ معروفة للعميل",
+    "لا تحويل يدوي للبيانات",
+    "خطأ الشكل يظهر وقت البناء"
+   ],
+   "narration": "ما ظهر في الاستعراض أنّ العقد هو ما يجعل هذه الواجهة ممكنة: أنواع الردّ معروفة للعميل، فلا تحويل يدوي للبيانات ولا أخطاء شكل تظهر عند المستخدم. وهذا موضوع الدرس القادم بالتفصيل.",
+   "duration": 19.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "go-tasker-part4-frontend-feature-demonstration-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "عقد الواجهة كما يراه العميل",
+   "title_en": "Frontend API contract benefits",
+   "byline": "الدرس التالي · عقد الواجهة كما يراه العميل",
+   "url": "/book/go-tasker/part4/frontend-api-contract-benefits/",
+   "note": "Production Ready Task Management Backend in Go — Sriniously؛ الترجمة العربية: المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الدرس القادم نقرأ العميل المبني على العقد: كيف يصير كل مسار دالة، وأين يُوضع الرمز.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

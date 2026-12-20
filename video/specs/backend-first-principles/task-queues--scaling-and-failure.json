@@ -1,0 +1,145 @@
+{
+ "id": "backend-first-principles/task-queues--scaling-and-failure",
+ "book": "backend-first-principles",
+ "title": "Scaling workers and handling failure (توسيع العاملين ومعالجة الفشل)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter fourteen · Task queues (الفصل الرابع عشر)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/task-queues--scaling-and-failure.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-task-queues-scale-p01",
+   "eyebrow": "الفصل الرابع عشر · طوابير المهام",
+   "eyebrow_en": "Chapter fourteen · Task queues",
+   "title": "توسيع العاملين ومعالجة الفشل",
+   "title_en": "Scaling and failure",
+   "title_px": 84,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "ما لا تراقبه في عملية أخرى لا تعرفه.",
+   "stats": [
+    {
+     "value": "4",
+     "label": "أرقام: الطول والنجاح والفشل والسبب"
+    },
+    {
+     "value": "2",
+     "label": "شرطان للتوسيع"
+    },
+    {
+     "value": "1",
+     "label": "مهمة صغيرة تُعيد المحاولة بدقّة"
+    }
+   ],
+   "narration": "العمل الخلفي يحدث في عملية لا تراها، فما لا تراقبه لا تعرفه. وأقلّ ما تحتاجه أربعة أرقام: كم مهمة في الطابور الآن، وكم نجحت، وكم فشلت، وما سبب الفشل الغالب. وهذه الأرقام تخبرك أن الطابور ينمو أسرع من قدرة العاملين، أو أن خدمة خارجية تُفشل كل محاولة.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-task-queues-scale-p02",
+   "kicker": "التوسيع",
+   "kicker_en": "Scaling",
+   "title": "العامل بلا حالة تقريبًا",
+   "title_en": "The worker holds little state",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الطابور يفصل كمية العمل عن قدرة التنفيذ",
+    "فتضاعف العاملين بلا إعادة كتابة",
+    "بشرط ألّا تعتمد مهمة على ذاكرة عملية"
+   ],
+   "narration": "الطابور يفصل بين كمية العمل وقدرة التنفيذ، وهذا ما يجعله قابلًا للتوسيع: حين يزداد المستخدمون تضاعف عدد العاملين لا تعيد كتابة التطبيق. والعامل عملية بلا حالة تقريبًا، فإضافة نسخة منه لا تحتاج تنسيقًا معقّدًا. والشرط الأول أن تكون المهامّ قابلة للتوزيع، أي لا تعتمد على ذاكرة داخل عملية واحدة.",
+   "duration": 27,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-task-queues-scale-p03",
+   "kicker": "التوزيع",
+   "kicker_en": "Distribution",
+   "title": "مهمة واحدة لعامل واحد",
+   "title_en": "One job, one worker",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الوسيط يسلّم المهمة لعامل واحد",
+    "والترتيب يحتاج مفتاحًا: كل مورد إلى طابوره",
+    "وحدّ طلبات للخدمة الخارجية"
+   ],
+   "narration": "الشرط الثاني أن يعرف الوسيط كيف يوزّع: مهمة واحدة تُسلَّم لعامل واحد، لا لعاملين في الوقت نفسه. أما الترتيب فيحتاج قرارًا: بعض المهامّ يجب أن تُنفّذ بترتيب وصولها، كالتحديثات على المورد نفسه، فإن لم يضمن الوسيط الترتيب جعلت كل ما يخصّ موردًا واحدًا في طابور واحد يأخذه عامل واحد. وحدّ الطلبات شرط حين تتكلّم مهامك مع خدمة خارجية لها سقف.",
+   "duration": 32,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-task-queues-scale-p04",
+   "kicker": "الصغيرة",
+   "kicker_en": "The small job",
+   "title": "ثلاثة أثمان للمهمة الكبيرة",
+   "title_en": "Three costs of one big job",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "فشل آخر جزء يُعيد كل ما قبله",
+    "ولا تعرف أي جزء فشل",
+    "وأجزاؤها لا تُوزّع على عاملين"
+   ],
+   "narration": "المهمة التي تفعل أشياء كثيرة تدفع الثمن ثلاث مرات: إن فشل آخر جزء منها أُعيد كل ما قبله، وأنت لا تعرف أي جزء فشل، والتوسيع يصبح صعبًا لأن أجزاءها لا تُوزّع. فتقسيمها إلى مهامّ صغيرة يشتري لك إعادة محاولة دقيقة وسجلًّا واضحًا وتوزيعًا سهلًا، وإن كان بين الأجزاء ترتيب فاجعله تسلسلًا بين مهمتين لا خطوات في مهمة.",
+   "duration": 30,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-task-queues-scale-p05",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "راقب وأصغّر ووسّع",
+   "title_en": "Watch, shrink, scale",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الطابور يشتري ردًّا سريعًا وإعادة محاولة وفصلًا",
+    "وثمنه أمان التكرار والمراقبة",
+    "والمهمة الصغيرة تُخفّف الثمنين"
+   ],
+   "narration": "ما يبقى أن الطابور يشتري ثلاثة أشياء: ردًّا سريعًا لا ينتظر خدمة خارجية، وإعادة محاولة تنجّي العمل من انقطاع قصير، وفصلًا يسمح بزيادة العاملين. وثمنه أن كل مهمة يجب أن تكون آمنة عند التكرار، وأن مراقبتها جزء من تصميمها لا إضافة عليه.",
+   "duration": 24,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-search--indexing-and-querying",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "لماذا لا تكون استعلامات قاعدة البيانات بحثًا",
+   "title_en": "Why a database query is not search",
+   "title_px": 56,
+   "byline": "الفيديو الخامس عشر · البحث النصّي الكامل باستخدام Elasticsearch",
+   "url": "/book/backend-first-principles/search/index/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+   "narration": "ينتهي الفصل هنا. في الفصل التالي يبدأ سؤال البحث: لماذا لا تكفي استعلامات قاعدة البيانات حين يبحث المستخدم بكلماته.",
+   "duration": 14,
+   "reveal_at": "auto"
+  }
+ ]
+}

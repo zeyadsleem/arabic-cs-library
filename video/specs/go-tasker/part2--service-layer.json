@@ -1,0 +1,105 @@
+{
+ "id": "go-tasker/part2--service-layer",
+ "book": "go-tasker",
+ "title": "Service layer (طبقة الخدمة ومنطق العمل)",
+ "head_left": "Production Ready Task Management Backend in Go (خدمة إدارة مهام جاهزة للإنتاج)",
+ "head_right": "Part 2 · Service layer (الجزء الثاني · طبقة الخدمة ومنطق العمل)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/go-tasker/part2--service-layer.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "go-tasker-part2-service-layer-p01",
+   "kicker": "ما تضيفه الخدمة",
+   "kicker_en": "What the service adds",
+   "title": "المستودع ينفّذ والخدمة تقرّر",
+   "title_en": "Executes versus decides",
+   "items": [
+    "لا سطر SQL واحد في الخدمة",
+    "تحقّقات قبل الكتابة",
+    "سجلّ لكل خطوة"
+   ],
+   "narration": "المستودع ينفّذ والخدمة تقرّر. وفي دالة الإنشاء في الخدمة لا سطر SQL واحد، بل تحقّقات وسجلّ، ثم نداء واحد إلى المستودع.",
+   "duration": 14,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part2-service-layer-p02",
+   "kicker": "المهمة الأب",
+   "kicker_en": "The parent todo",
+   "title": "موجودة وتخصّ المستخدم",
+   "title_en": "Exists and is theirs",
+   "items": [
+    "فحص وجود المهمة الأب قبل الإنشاء",
+    "قاعدة: مهمة فرعية لا تصبح أبًا",
+    "لا شجرة بلا نهاية"
+   ],
+   "narration": "قبل أن تُنشأ المهمة يجب أن يتأكّد الخادم من أمرين لا يعرفهما المستودع. الأول المهمة الأب، إن أُرسلت: موجودة وتخصّ هذا المستخدم، وأنّها تقبل أبناءً. والدالة التي تحمل هذه القاعدة على النموذج تمنع أن تصير مهمة فرعية أبًا، فلا تتحوّل المهام إلى شجرة بلا نهاية.",
+   "duration": 28.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part2-service-layer-p03",
+   "kicker": "التصنيف",
+   "kicker_en": "The category",
+   "title": "موجود وقبله المستخدم",
+   "title_en": "Exists and theirs",
+   "items": [
+    "قراءة التصنيف قبل الإنشاء",
+    "تصنيف مستخدم آخر يُرفض",
+    "الرفض برمز طلب خاطئ لا بخطأ داخلي"
+   ],
+   "narration": "الثاني التصنيف، إن أُرسل: يُقرأ قبل الإنشاء، فإن لم يوجد أو كان لمستخدم آخر رُفض الطلب. والرفض هنا برمز طلب خاطئ لا بخطأ داخلي، لأنّ المشكلة في ما أرسله العميل لا في الخادم.",
+   "duration": 20.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part2-service-layer-p04",
+   "kicker": "السجلّ",
+   "kicker_en": "The log",
+   "title": "كل خطوة تترك أثرًا",
+   "title_en": "Every step leaves a trace",
+   "items": [
+    "السجلّ يأتي من السياق",
+    "رسالة لكل فشل",
+    "الخطأ يعود كما هو إلى المعالج"
+   ],
+   "narration": "السجلّ يُؤخذ من السياق في أوّل الدالة، ولكل فشل رسالة، والخطأ يعود كما هو إلى المعالج ليكتبه في الاستجابة. وبهذا تكون الخدمة المكان الذي يُقرأ فيه قرار العمل، لا المكان الذي تُبنى فيه الاستجابة.",
+   "duration": 21.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "go-tasker-part2-service-layer-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المعالجات",
+   "title_en": "Handlers and routes",
+   "byline": "الدرس التالي · المعالجات",
+   "url": "/book/go-tasker/part2/handlers-and-routes/",
+   "note": "Production Ready Task Management Backend in Go — Sriniously؛ الترجمة العربية: المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الدرس القادم نكتب المعالجات والمسارات: دالة قصيرة، ووسيط واحد يقرأ الجسم ويكتب الاستجابة.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

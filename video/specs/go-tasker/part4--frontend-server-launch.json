@@ -1,0 +1,107 @@
+{
+ "id": "go-tasker/part4--frontend-server-launch",
+ "book": "go-tasker",
+ "title": "Frontend server launch (تشغيل الواجهة الأمامية)",
+ "head_left": "Production Ready Task Management Backend in Go (خدمة إدارة مهام جاهزة للإنتاج)",
+ "head_right": "Part 4 · Frontend server launch (الجزء الرابع · تشغيل الواجهة الأمامية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/go-tasker/part4--frontend-server-launch.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "go-tasker-part4-frontend-server-launch-p01",
+   "kicker": "تشغيل واحد",
+   "kicker_en": "One run",
+   "title": "عدّة خوادم بالتوازي",
+   "title_en": "Several servers at once",
+   "items": [
+    "خادم البريد وعقد الواجهة",
+    "خادم المخطّطات المشتركة",
+    "الواجهة على خادم التطوير"
+   ],
+   "narration": "المستودع يحتوي تطبيقين وحزمًا مشتركة، ولكل منها عملية تطوير. والأمر الواحد الذي يشغّلها كلها يبنيها بالتوازي: خادم البريد، وخادم عقد الواجهة، وخادم المخطّطات، ثم الواجهة الأمامية.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part4-frontend-server-launch-p02",
+   "kicker": "الإعداد",
+   "kicker_en": "The config",
+   "title": "ثلاثة أسطر تستحقّ القراءة",
+   "title_en": "Three lines",
+   "items": [
+    "منفذ التطوير لا علاقة له بالإنتاج",
+    "اسم مختصر يشير إلى مجلد المصدر",
+    "اسم الحزمة يشير إلى الحزمة المشتركة"
+   ],
+   "narration": "منفذ التطوير مذكور صراحة ولا علاقة له بمنفذ الإنتاج. والاسم المختصر يشير إلى مجلد المصدر، فتصير الاستيرادات قصيرة بدل سلاسل من الرجوع بالأدلّة، وهذا ليس تجميلًا: نقل ملف لا يكسر استيراداته.",
+   "duration": 19.4,
+   "reveal_at": "auto",
+   "code": "server: { port: 3000 },\nresolve: {\n  alias: {\n    \"@\": path.resolve(__dirname, \"./src\"),\n    \"@tasker/openapi\": path.resolve(__dirname, \"../../packages/openapi/src\"),\n  },\n},",
+   "code_caption": "من مستودع الدورة: إعداد خادم التطوير"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part4-frontend-server-launch-p03",
+   "kicker": "الحزم المشتركة",
+   "kicker_en": "The shared packages",
+   "title": "الواجهة تقرأ من المصدر",
+   "title_en": "Read from source",
+   "items": [
+    "اسم الحزمة يشير إلى مجلدها المصدري",
+    "تغيير العقد يظهر بلا بناء",
+    "لا نسخ مبنية تفصل الطرفين"
+   ],
+   "narration": "أسماء الحزم المشتركة تشير في التطوير إلى مجلداتها المصدريّة لا إلى نسخ مبنية، فتغيير العقد يظهر في الواجهة بلا خطوة بناء بينهما. وهذا هو ما يجعل حلقة التطوير قصيرة: تعدّل الخادم فترى الأثر في الواجهة.",
+   "duration": 21.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part4-frontend-server-launch-p04",
+   "kicker": "متغيّرات البيئة",
+   "kicker_en": "Environment",
+   "title": "الواجهة تحتاج مفتاحًا عامًّا",
+   "title_en": "One public key",
+   "items": [
+    "مفتاح المصادقة العام في الواجهة",
+    "لا مفتاح سرّي هنا",
+    "العنوان يُترك فارغًا لأنّ العقد يحمله"
+   ],
+   "narration": "الواجهة تحتاج مفتاح المصادقة العام وحده، ولا مفتاح سرّي فيها. وعنوان الخدمة يُترك فارغًا لأنّ كل مسار في العقد يحمل عنوانه، فلو تغيّر العنوان تغيّر في مكان واحد.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "go-tasker-part4-frontend-server-launch-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "استعراض الميزات في الواجهة",
+   "title_en": "Frontend feature demonstration",
+   "byline": "الدرس التالي · استعراض الميزات في الواجهة",
+   "url": "/book/go-tasker/part4/frontend-feature-demonstration/",
+   "note": "Production Ready Task Management Backend in Go — Sriniously؛ الترجمة العربية: المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الدرس القادم نستعرض الميزات من الواجهة: لوحة إحصاءات وقائمة مهام ومرفقات، كلها من استعلامات المستودع.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

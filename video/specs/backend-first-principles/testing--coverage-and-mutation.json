@@ -1,0 +1,164 @@
+{
+ "id": "backend-first-principles/testing--coverage-and-mutation",
+ "book": "backend-first-principles",
+ "title": "Coverage, mutation testing and complexity (التغطية واختبار الطفرات والتعقيد)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter twenty-seven · Testing (الفصل السابع والعشرون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/testing--coverage-and-mutation.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-testing-cov-p01",
+   "eyebrow": "الفصل السابع والعشرون · الاختبار",
+   "eyebrow_en": "Chapter twenty-seven · Testing",
+   "title": "التغطية والطفرات",
+   "title_en": "Coverage and mutants",
+   "title_px": 84,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "رقم التغطية مؤشّر لا هدف.",
+   "stats": [
+    {
+     "value": "3",
+     "label": "أرقام للاسترشاد: ستّون وخمسة وسبعون وتسعون"
+    },
+    {
+     "value": "1",
+     "label": "مقياس أصدق: الطفرات المقتولة"
+    },
+    {
+     "value": "1",
+     "label": "عدوّ الاثنين: التعقيد"
+    }
+   ],
+   "narration": "دراسة على برامج حقيقية ولّدت آلاف المجموعات الاختبارية، وقاست تغطية كل مجموعة وعدد الأخطاء التي أمسكتها. والخلاصة أن الارتباط بين التغطية والفاعلية ضعيف إلى متوسط بعد تثبيت الحجم. أي أن رقم التغطية ليس هدفًا للجودة، وإن كان مفيدًا كإشارة إلى ما لم يُفحص أصلًا.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-testing-cov-p02",
+   "kicker": "القراءة",
+   "kicker_en": "Reading it",
+   "title": "الأسطر الحمراء لا النسبة",
+   "title_en": "The red lines, not the ratio",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "ستّون مقبول وخمسة وسبعون جيّد وتسعون ممتاز",
+    "وقيمة التقرير في الأسطر غير المغطّاة",
+    "وإلزام المئة يدفع إلى اختبارات رخيصة"
+   ],
+   "narration": "أعطت الدراسة أرقامًا للاسترشاد فقط: ستّون مقبول، وخمسة وسبعون جيّد، وتسعون ممتاز، مع تنبيه أنه لا يوجد رقم مثالي لكل منتج. والأهم من النسبة ما لم يُغطَّ: قيمة تقرير التغطية في الأسطر الحمراء لا في الرقم المطبوع. والتحذير الأخير أن جعل المئة بالمئة إلزامًا يدفع الناس إلى كتابة اختبارات رخيصة لتصل إلى الرقم ثم تتوقّف.",
+   "duration": 30,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-testing-cov-p03",
+   "kicker": "الطفرات",
+   "kicker_en": "Mutation",
+   "title": "افسد الكود عمدًا",
+   "title_en": "Corrupt the code on purpose",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الأداة تقلب مقارنة أو تبدّل جمعًا بطرح",
+    "وتشغّل اختباراتك على كل نسخة",
+    "فإن سقط اختبار فقد قُتلت الطفرة"
+   ],
+   "narration": "الطريقة الأفضل التي تشير إليها الدراسة أن تختبر الاختبارات نفسها: تأخذ الأداة كودك وتُفسده قصدًا، فتقلب أصغر من إلى أصغر من أو يساوي، أو تبدّل جمعًا بطرح، أو تُرجع صفرًا بدل قيمة. كل نسخة مُفسدة طفرة، تشغّل عليها اختباراتك. فإن سقط اختبار فقد قُتلت الطفرة، وهذا جيد: اختباراتك رأت الفرق.",
+   "duration": 28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-testing-cov-p04",
+   "kicker": "النجاة",
+   "kicker_en": "The survivor",
+   "title": "اختبار لا يفحص ما يظنّ",
+   "title_en": "A test that misses",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "نجاة الطفرة تعني اختبارًا أعمى عن تغيير السلوك",
+    "ونسبة القتل أصدق من التغطية",
+    "لأنها تسأل هل يمسك اختبارك تغييرًا"
+   ],
+   "narration": "إن نجحت الاختبارات على كود مُفسد فقد نجت الطفرة، وهذا يعني اختبارًا لا يفحص ما يظنّ أنه يفحصه. والنتيجة نسبة الطفرات المقتولة، وهي مقياس أصدق من التغطية لأنها تسأل سؤالًا مختلفًا: هل يمسك اختبارك تغييرًا في السلوك؟ فالتغطية تقول إن السطر نُفّذ، والطفرة تقول إن الخطأ في السطر أُمسك.",
+   "duration": 27,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-testing-cov-p05",
+   "kicker": "التعقيد",
+   "kicker_en": "Complexity",
+   "title": "عدوّ الاثنين",
+   "title_en": "The enemy of both",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الملف الذي يفعل شيئًا واحدًا يُختبر بسهولة",
+    "والتشعّب يزيد الحالات والطفرات الناجية",
+    "فالتبسيط يُحسّن المقياسين معًا"
+   ],
+   "narration": "الملف الذي يسهل اختباره هو الملف الذي يفعل شيئًا واحدًا. وكل ما يزيد التشعّب يزيد عدد الحالات التي يجب أن تغطّيها، ثم يزيد عدد الطفرات التي تنجو. ولهذا يسوء المقياسان معًا كلما زاد التعقيد، ويُحسّنان معًا كلما بُسّط الملف. والتبسيط هنا ليس ذوقًا في التنسيق، بل شرط في قابلية الاختبار.",
+   "duration": 28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-testing-cov-p06",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "مؤشّر ومقياس وعدوّ",
+   "title_en": "A signal, a measure, an enemy",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "التغطية مؤشّر لا هدف",
+    "والطفرات تقيس فاعلية الاختبار",
+    "والتعقيد يُفسد الاثنين"
+   ],
+   "narration": "ما يبقى ثلاثة: التغطية مؤشّر يُقرأ في أسطره الحمراء لا في نسبته، والطفرات مقياس أصدق لأنها تفحص هل يمسك اختبارك تغييرًا، والتعقيد هو ما يجعل الاثنين يسوءان معًا. والفصل يُغلق على هذا: بسّط الملف تُبسّط اختباره.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-twelve-factor--index",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "twelve-factor app: عقدٌ وقّعته خدمتك الخلفية مسبقًا",
+   "title_en": "The contract your backend already signed",
+   "title_px": 56,
+   "byline": "الفيديو الثامن والعشرون · منهجية التطبيقات ذات الاثني عشر عاملًا",
+   "url": "/book/backend-first-principles/twelve-factor/index/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+   "narration": "ينتهي الفصل هنا. في الفصل التالي يبدأ سؤال التشغيل: عقدٌ وقّعته خدمتك الخلفية مسبقًا، وما يعنيه كل بند منه.",
+   "duration": 14,
+   "reveal_at": "auto"
+  }
+ ]
+}

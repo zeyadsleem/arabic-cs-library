@@ -1,0 +1,107 @@
+{
+ "id": "go-tasker/part2--update-and-delete",
+ "book": "go-tasker",
+ "title": "Update and delete (التعديل والحذف)",
+ "head_left": "Production Ready Task Management Backend in Go (خدمة إدارة مهام جاهزة للإنتاج)",
+ "head_right": "Part 2 · Update and delete (الجزء الثاني · التعديل والحذف)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/go-tasker/part2--update-and-delete.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "go-tasker-part2-update-and-delete-p01",
+   "kicker": "تعديل جزئي",
+   "kicker_en": "Partial update",
+   "title": "PATCH لا PUT",
+   "title_en": "PATCH, not PUT",
+   "items": [
+    "لا يُستبدل المورد كلّه",
+    "تُحدَّث الحقول التي أرسلها العميل وحدها",
+    "الحِمل كله مؤشّرات"
+   ],
+   "narration": "هذه النقطة تعديل جزئي لا استبدال: لا يُستبدل المورد كلّه بل تُحدَّث الحقول التي أرسلها العميل وحدها. والحِمل هنا كله مؤشّرات حتى يُفرَّق بين «لم يُرسل» و«أُرسل فارغًا»، وهو نفس السبب الذي جعل حقول عقد التعديل مؤشّرات في الجزء الأول.",
+   "duration": 25.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part2-update-and-delete-p02",
+   "kicker": "جمل الإضافة",
+   "kicker_en": "The SET clauses",
+   "title": "النتيجة تُبنى في النهاية",
+   "title_en": "Built at the end",
+   "items": [
+    "نصّ ابتدائي وقيم معروفة سلفًا",
+    "جمل الإضافة تُجمع في قائمة",
+    "كل حقل يُضاف إن وُجد"
+   ],
+   "narration": "نصّ الاستعلام يبدأ فارغًا بعد كلمة التعديل، والقيم المعروفة سلفًا توضع في الخريطة، وجمل الإضافة تُجمع في قائمة. والنمط واحد لكل حقل: إن كان المؤشّر غير فارغ تُضاف جملة وتُضاف قيمتها، ثم تُركَّب النتيجة في النهاية لا في البداية.",
+   "duration": 24.4,
+   "reveal_at": "auto",
+   "code": "setClauses := []string{}\nif payload.Title != nil {\n    setClauses = append(setClauses, \"title = @title\")\n    args[\"title\"] = *payload.Title\n}",
+   "code_caption": "من مستودع الدورة: بناء جمل التعديل"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part2-update-and-delete-p03",
+   "kicker": "حقل يستحقّ قرارًا",
+   "kicker_en": "One field decides",
+   "title": "وقت الإكمال يتبع الحالة",
+   "title_en": "Completion follows status",
+   "items": [
+    "حالة مكتملة تضبط وقت الإكمال",
+    "أي حالة أخرى تمسحه",
+    "القرار في الاستعلام لا في العميل"
+   ],
+   "narration": "حقل واحد يستحقّ التوقّف: الحالة. حين تصير الحالة مكتملة تُضاف جملة تضبط وقت الإكمال بالوقت الحالي، وحين تخرج عن الإكمال تُضاف جملة تمسحه. وبهذا لا يبقى وقت إكمال لمهمة عادت إلى العمل، ولا يُترك حساب هذا للعميل.",
+   "duration": 23.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part2-update-and-delete-p04",
+   "kicker": "الحذف",
+   "kicker_en": "Deletion",
+   "title": "الحذف قرار خدمة لا مستودع",
+   "title_en": "Deletion is a service decision",
+   "items": [
+    "المستودع ينفّذ الحذف",
+    "الخدمة تقرّر ما يُحذف معه",
+    "التعليقات والمرفقات تتبع المهمة"
+   ],
+   "narration": "أمّا الحذف فالمستودع ينفّذه والخدمة تقرّر ما يُحذف معه. والتعليقات والمرفقات في هذا المخطّط تتبع المهمة، فحذفها معها قرار في قاعدة البيانات لا حلقة في الشيفرة، ولهذا لا تحتاج دالة الحذف إلّا شرط المهمة والمستخدم.",
+   "duration": 21.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "go-tasker-part2-update-and-delete-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الإحصاءات ومستودع التصنيفات",
+   "title_en": "Stats and category repository",
+   "byline": "الدرس التالي · الإحصاءات ومستودع التصنيفات",
+   "url": "/book/go-tasker/part2/stats-and-category-repository/",
+   "note": "Production Ready Task Management Backend in Go — Sriniously؛ الترجمة العربية: المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الدرس القادم نكتب الإحصاءات ومستودع التصنيفات: أرقام لوحة المهام، ثم قرار الحذف الذي لا يظهر في SQL.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

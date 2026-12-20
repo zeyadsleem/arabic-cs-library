@@ -1,0 +1,107 @@
+{
+ "id": "go-tasker/part4--remaining-repository-tests",
+ "book": "go-tasker",
+ "title": "Testing remaining repository methods (اختبار بقية دوال المستودع)",
+ "head_left": "Production Ready Task Management Backend in Go (خدمة إدارة مهام جاهزة للإنتاج)",
+ "head_right": "Part 4 · Testing remaining repository methods (الجزء الرابع · اختبار بقية دوال المستودع)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/go-tasker/part4--remaining-repository-tests.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "go-tasker-part4-remaining-repository-tests-p01",
+   "kicker": "التعديل",
+   "kicker_en": "Update",
+   "title": "حالة تُبنى مرّة",
+   "title_en": "Built once",
+   "items": [
+    "مهمة تُنشأ قبل الحالات",
+    "كل حالة تُعدّل حقلًا",
+    "التحقّق من وقت التعديل"
+   ],
+   "narration": "ملف التعديل يُنشئ مهمة مرّة ثم يفتح حالة لكل تعديل: تغيير العنوان، ثم الحالة، ثم عدّة حقول معًا. والتحقّق يشمل وقت التعديل، لأنّ مُشغِّل الجدول هو ما يضبطه لا الشيفرة.",
+   "duration": 18.8,
+   "reveal_at": "auto",
+   "code": "t.Run(\"update todo title successfully\", func(t *testing.T) {\n    newTitle := \"Updated Todo Title\"\n    payload := &todo.UpdateTodoPayload{ID: testTodo.ID, Title: &newTitle}\n    result, err := todoRepo.UpdateTodo(ctx, userID, payload)",
+   "code_caption": "من مستودع الدورة: اختبار التعديل"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part4-remaining-repository-tests-p02",
+   "kicker": "الحالة",
+   "kicker_en": "Status",
+   "title": "الإكمال يضبط وقته",
+   "title_en": "Completion sets its time",
+   "items": [
+    "حالة مكتملة تعني وقت إكمال",
+    "التحقّق من وجوده لا من قيمته",
+    "القرار في الاستعلام"
+   ],
+   "narration": "حين تصير الحالة مكتملة يُتحقّق من وجود وقت الإكمال لا من قيمته بالضبط، لأنّ القيمة تأتي من ساعة قاعدة البيانات. وهذا الاختبار يحمي القرار الذي كُتب في الاستعلام من أن يُحذف لاحقًا بلا أن يلاحظه أحد.",
+   "duration": 22.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part4-remaining-repository-tests-p03",
+   "kicker": "الحذف والقوائم",
+   "kicker_en": "Delete and lists",
+   "title": "ما يعود فارغًا وما يعود كاملًا",
+   "title_en": "Empty and full",
+   "items": [
+    "حذف مهمة ثم قراءتها",
+    "قائمة بلا مهام قائمة فارغة",
+    "ترقيم الصفحات يُتحقّق من أرقامه"
+   ],
+   "narration": "اختبارات الحذف تمسح المهمة ثم تقرأها فتتوقّع خطأً، واختبارات القوائم تتحقّق من أنّ قائمة مستخدم بلا مهام تعود فارغة لا خطأً. واختبارات الترقيم تتحقّق من الأرقام الأربعة لا من الصفوف وحدها.",
+   "duration": 19.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part4-remaining-repository-tests-p04",
+   "kicker": "الفائدة",
+   "kicker_en": "The payoff",
+   "title": "شبكة تُمسك الأخطاء الصامتة",
+   "title_en": "A net for silent bugs",
+   "items": [
+    "شرط ناقص يُمسَك هنا",
+    "وصلة تضاعف الصفوف تُمسَك هنا",
+    "قيمة غائبة تُمسَك هنا"
+   ],
+   "narration": "مجموعة هذه الحالات شبكة تُمسك الأخطاء الصامتة التي لا تُسقط الخادم: شرط ناقص يُرجع بيانات مستخدم آخر، أو وصلة تضاعف الصفوف فتظهر المهمة مرّتين، أو قيمة غائبة تُقرأ صفرًا. وكلها أخطاء لا تظهر في الاستخدام العادي.",
+   "duration": 22.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "go-tasker-part4-remaining-repository-tests-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التهيئة للنشر",
+   "title_en": "Deployment preparation",
+   "byline": "الدرس التالي · التهيئة للنشر",
+   "url": "/book/go-tasker/part4/deployment-preparation/",
+   "note": "Production Ready Task Management Backend in Go — Sriniously؛ الترجمة العربية: المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الدرس القادم نستعدّ للنشر: إعدادات الإنتاج، وما يجب أن يتغيّر قبل أن تخرج الخدمة إلى الإنترنت.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

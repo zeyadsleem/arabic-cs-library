@@ -1,0 +1,164 @@
+{
+ "id": "backend-first-principles/security--authorization",
+ "book": "backend-first-principles",
+ "title": "Authorization: ownership, roles and default deny (الصلاحيات: الملكية والأدوار والمنع افتراضيًّا)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter twenty · Security (الفصل العشرون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/security--authorization.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-security-authz-p01",
+   "eyebrow": "الفصل العشرون · الأمن",
+   "eyebrow_en": "Chapter twenty · Security",
+   "title": "الملكية والأدوار والمنع",
+   "title_en": "Ownership, roles, default deny",
+   "title_px": 84,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "حدٌّ يحمي الباب لا يحمي ما خلفه.",
+   "stats": [
+    {
+     "value": "2",
+     "label": "سؤالان: من أنت، وماذا يُسمح"
+    },
+    {
+     "value": "1",
+     "label": "قيد داخل الاستعلام"
+    },
+    {
+     "value": "0",
+     "label": "مسار يُمنح افتراضيًّا"
+    }
+   ],
+   "narration": "أول حماية تفكّر فيها هي حدّ يمنع غير المسجّلين: وسيط يتحقّق من الرمز أو الجلسة، فإن لم يجدها ردّ برفض. وهذا يحمي الباب، لكنه لا يحمي ما خلفه. والمشكلة الشائعة أن الفريق يضع هذا الحدّ عند المسار، ثم يظنّ أن كل من دخل صار له كل شيء.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-security-authz-p02",
+   "kicker": "الخلط",
+   "kicker_en": "The confusion",
+   "title": "دخل، فصار له كل شيء",
+   "title_en": "In, so owns everything",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "المصادقة تجيب من أنت",
+    "والتفويض يجيب ماذا يُسمح لك",
+    "ووضع الحدّ عند الباب يجيب الأولى فقط"
+   ],
+   "narration": "هذا خلط بين سؤالين: من أنت؟ وماذا يُسمح لك أن تفعل؟ والوسيط عند الباب يجيب الأول، ثم يمرّ الطلب إلى المعالج بلا سؤال ثانٍ. فكل مستخدم مسجّل يستطيع أن يفعل كل ما يستطيع المعالج فعله، وهذه هي أكثر الثغرات شيوعًا لأن النظام يبدو محميًّا من الخارج.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-security-authz-p03",
+   "kicker": "الملكية",
+   "kicker_en": "Ownership",
+   "title": "غيّر الرقم في الطلب",
+   "title_en": "Change the id in the request",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "مسار يعيد سجلًّا بمعرّفه",
+    "والواجهة تعرض سجلّات المستخدم وحده",
+    "فماذا لو غيّر المعرّف في الطلب"
+   ],
+   "narration": "تخيّل مسارًا يعيد بيانات سجلّ بمعرّفه. الواجهة تعرض للمستخدم سجلّاته وحدها، والمسار يقبل المعرّف. فماذا لو غيّر المستخدم الرقم في الطلب؟ إن لم يكن الاستعلام مقيّدًا بصاحبه، عاد إليه سجلّ ليس له. والواجهة لا تحمي شيئًا، لأن الطلب لا يمرّ بها.",
+   "duration": 24,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-security-authz-p04",
+   "kicker": "الحلّ",
+   "kicker_en": "The fix",
+   "title": "القيد داخل الاستعلام",
+   "title_en": "The check rides the query",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "اجلب السجلّ الذي معرّفه كذا وصاحبه المستخدم الحالي",
+    "فحتى لو مرّ الطلب بطبقات عدة",
+    "لا يعود ببيانات غير مالكها"
+   ],
+   "narration": "الحلّ ليس فحصًا واحدًا في المتحكّم، بل أن يكون القيد داخل الاستعلام نفسه: اجلب السجلّ الذي معرّفه كذا وصاحبه المستخدم الحالي. فحتى لو مرّ الطلب بطبقات عدة، لا يمكن أن يعود ببيانات غير مالكها. والفرق بين الفحص في طبقة والفحص في الاستعلام أن الثاني لا يُنسى عند إضافة مسار جديد.",
+   "duration": 28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-security-authz-p05",
+   "kicker": "الأدوار",
+   "kicker_en": "Roles",
+   "title": "ما يُسمح لا من أنت",
+   "title_en": "What is allowed",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الدور يجمع صلاحيات في اسم",
+    "والمنع الافتراضي يبدأ من لا شيء",
+    "فكل مسار يعلن ما يحتاجه صراحة"
+   ],
+   "narration": "الأدوار تجمع الصلاحيات في اسم: محرّر، أو مدير، أو دعم. والقاعدة التي تجعلها آمنة هي المنع افتراضيًّا: ابدأ من لا شيء، وكل مسار يعلن ما يحتاجه صراحة. فإن نُسي مسار لم يُفتح، بدل أن يُفتح بلا قيد لأن أحدًا لم يتذكّر أن يمنعه.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-security-authz-p06",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "من أنت ثم ماذا يُسمح",
+   "title_en": "Who, then what",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "المصادقة لا تُغني عن التفويض",
+    "والملكية تُفحص في الاستعلام لا في الواجهة",
+    "والمنع افتراضيًّا يجعل النسيان آمنًا"
+   ],
+   "narration": "ما يبقى أن المصادقة تفتح الباب والتفويض يحرس ما خلفه، وأن الملكية تُفحص حيث تُقرأ البيانات لا حيث تُعرض، وأن المنع افتراضيًّا هو ما يجعل الخطأ في اتجاه آمن: مسار منسيّ يبقى مغلقًا.",
+   "duration": 20,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-security-authz-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "سطح المتصفّح وسوء الإعداد والدفاع بالطبقات",
+   "title_en": "The browser surface, misconfiguration and defence in depth",
+   "title_px": 56,
+   "byline": "القسم التالي · سطح المتصفّح وسوء الإعداد والدفاع بالطبقات",
+   "url": "/book/backend-first-principles/security/browser-and-config/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+   "narration": "القسم التالي ينقل الخطر من مدخلات تصل إلى خادمك إلى شيفرة تصل إلى متصفّح غيرك، ومعها أخطاء إعداد لا تحتاج مهاجمًا ذكيًّا.",
+   "duration": 16,
+   "reveal_at": "auto"
+  }
+ ]
+}

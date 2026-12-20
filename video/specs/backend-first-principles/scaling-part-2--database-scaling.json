@@ -1,0 +1,183 @@
+{
+ "id": "backend-first-principles/scaling-part-2--database-scaling",
+ "book": "backend-first-principles",
+ "title": "Read replicas, replication lag and sharding (قاعدة البيانات: نسخ للقراءة وتقسيم للكتابة)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter twenty-two · Scaling, part two (الفصل الثاني والعشرون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/scaling-part-2--database-scaling.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-scaling-dbs-p01",
+   "eyebrow": "الفصل الثاني والعشرون · التوسيع، الجزء الثاني",
+   "eyebrow_en": "Chapter twenty-two · Scaling, part two",
+   "title": "نسخ للقراءة وتقسيم للكتابة",
+   "title_en": "Replicas and sharding",
+   "title_px": 84,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "كل النسخ تسأل المخزن نفسه.",
+   "stats": [
+    {
+     "value": "2",
+     "label": "حلّان"
+    },
+    {
+     "value": "3",
+     "label": "حلول لتأخّر النسخ"
+    },
+    {
+     "value": "1",
+     "label": "سقف للتوسيع العمودي"
+    }
+   ],
+   "narration": "بعد أن صارت الخلفية نسخًا متعدّدة، ينتقل العنق إلى الطبقة التي لا تتضاعف بمجرّد إضافة نسخة: قاعدة البيانات. كل النسخ تسأل المخزن نفسه، فالقراءة والكتابة تتراكمان في مكان واحد، ولا يفيدك أن تضيف خادم تطبيق عاشرًا.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-scaling-dbs-p02",
+   "kicker": "نسخ القراءة",
+   "kicker_en": "Read replicas",
+   "title": "أساس يكتب ونسخ تقرأ",
+   "title_en": "One writes, many read",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "نسخة أساس تستقبل الكتابة",
+    "ونسخ تُنسخ عنها وتخدم القراءة",
+    "والقراءة في أغلب التطبيقات أكثر بكثير"
+   ],
+   "narration": "أشهر حلّ وأوضحه: نسخة أساس تستقبل الكتابة، ونسخ أخرى تُنسخ عنها البيانات وتخدم القراءة. وفي أغلب التطبيقات القراءة أكثر من الكتابة بكثير، فتوزيعها على عدّة نسخ يخفّف الحمل عن الأساس ويقصّر الطوابير. والنسخ ليس مجانيًّا في الفهم: البيانات تصل إلى النسخ بعد لحظة من كتابتها في الأساس، وهذه اللحظة تُسمّى تأخّر النسخ.",
+   "duration": 28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-scaling-dbs-p03",
+   "kicker": "المشكلة",
+   "kicker_en": "The problem",
+   "title": "اسمك القديم بعد الحفظ",
+   "title_en": "Your old name after saving",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "المستخدم يغيّر اسمه فيُكتب في الأساس",
+    "ثم تُقرأ الصفحة من نسخة لم تصلها الكتابة",
+    "فيرى اسمه القديم ويظنّ أن الحفظ فشل"
+   ],
+   "narration": "هنا تظهر المشكلة التي يشرحها المؤلف بمثال: المستخدم يغيّر اسمه في صفحة حسابه، فيُكتب التغيير في الأساس، ثم يُعاد تحميل الصفحة فتقرأ من نسخة لم تصلها الكتابة بعد، فيرى اسمه القديم ويظنّ أن الحفظ فشل. وفي عمليات أخطر من الاسم، كالدفع أو الفاتورة، قد يكون الأثر أسوأ من إحراج: قرار يُبنى على رقم لم يُحدَّث.",
+   "duration": 30,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-scaling-dbs-p04",
+   "kicker": "الحلول",
+   "kicker_en": "The fixes",
+   "title": "اقرأ الأساس بعد الكتابة",
+   "title_en": "Read the primary after writing",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "اقرأ بيانات المستخدم من الأساس لمدّة قصيرة",
+    "أو مرّر وقت آخر كتابة مع الطلب",
+    "أو انتظر حتى تُلحق النسخة قبل الردّ"
+   ],
+   "narration": "للمشكلة حلول ثلاثة: أن تُقرأ بيانات المستخدم من الأساس بعد كتابته لمدّة قصيرة، أو أن يُمرَّر وقت آخر كتابة مع الطلب فتُقرأ من نسخة بلغت ذلك الوقت، أو أن يُنتظر حتى تُلحق النسخة بالأساس قبل الردّ. وكل حلّ يشتري صحّة بثمن: قراءة من الأساس أثقل، والانتظار يزيد الزمن، والوقت المرافق يحتاج أن يُحمل في كل مكان.",
+   "duration": 30,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-scaling-dbs-p05",
+   "kicker": "التقسيم",
+   "kicker_en": "Sharding",
+   "title": "جدول واحد يصير أجزاء",
+   "title_en": "One table, many pieces",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "تقسيم بحسب مفتاح، لكل جهاز جزء",
+    "فالاستعلام يمرّ على جزء لا على الكلّ",
+    "والفهرس يصغر فيدخل الذاكرة"
+   ],
+   "narration": "الحلّ الثاني للجداول الضخمة هو التقسيم: بدل أن تحمل النسخة الواحدة جدولًا فيه مليارات الصفوف، تقسّمه إلى أجزاء بحسب مفتاح، فيأخذ كل جهاز جزءًا. والمكسب مباشر: استعلام يمرّ على مليار صف ليس كاستعلام يمرّ على نصفها، والفهرس نفسه يصغر فيدخل الذاكرة، فيصير البحث أسرع لا لأن الجهاز أقوى بل لأن العمل أصغر.",
+   "duration": 28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-scaling-dbs-p06",
+   "kicker": "ثمنه",
+   "kicker_en": "Its price",
+   "title": "رحلة شبكة ومعاملة لا تتجزّأ",
+   "title_en": "A round trip, a split transaction",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "استعلام يجمع جزءين يصير رحلة شبكة",
+    "والمعاملات العابرة للأجزاء تفقد بساطتها",
+    "وإعادة التقسيم عمل شاقّ ومفتاح ساخن وارد"
+   ],
+   "narration": "الثمن لا يُهمَل: استعلام يجمع بين جزءين يصير رحلة شبكة، والمعاملات العابرة للأجزاء تفقد بساطتها، وإعادة التقسيم لاحقًا عمل شاقّ، وتوزيع المفاتيح قد يجعل جزءًا ساخنًا والبقية نائمة. لذلك يقول المؤلف: التقسيم يُؤجَّل حتى تظهر الحاجة الحقيقية، لا يُبدأ به من أول يوم.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-scaling-dbs-p07",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "نسخ للقراءة، وتقسيم أخيرًا",
+   "title_en": "Replicas first, sharding last",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "النسخ يخفّف القراءة ويُدخل تأخّرًا",
+    "والتقسيم يصغّر العمل ويفكّك المعاملة",
+    "وكلاهما يُؤجَّل حتى يُقاس الحاجة"
+   ],
+   "narration": "ما يبقى أن النسخ للقراءة أرخص وأسرع أثرًا، وثمنها تأخّر تعرفه وتعالجه في المسارات الحسّاسة. وأن التقسيم حلّ أخير: يصغّر العمل لكنه يفتح رحلة شبكة ومعاملة موزّعة ومفتاحًا قد يسخن. ومن قاس أين يقع العنق عرف أي الاثنين يحتاج.",
+   "duration": 23,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-scaling-dbs-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الزمن لا يُخترق: الكاش عند الحافّة",
+   "title_en": "Latency, CDN and edge computing",
+   "title_px": 56,
+   "byline": "القسم التالي · الزمن لا يُخترق: الكاش عند الحافّة",
+   "url": "/book/backend-first-principles/scaling-part-2/latency-and-cdn/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+   "narration": "قاعدة البيانات لم تعد العنق الوحيد بعد النسخ والتقسيم. القسم التالي ينظر إلى الزمن نفسه: كم يكلّف الطريق، وكيف يقصّره الكاش عند الحافّة.",
+   "duration": 14,
+   "reveal_at": "auto"
+  }
+ ]
+}

@@ -1,0 +1,164 @@
+{
+ "id": "backend-first-principles/task-queues--producer-and-consumer",
+ "book": "backend-first-principles",
+ "title": "Producers, consumers and acknowledgement (المنتج والمستهلك والتأكيد)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter fourteen · Task queues (الفصل الرابع عشر)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/task-queues--producer-and-consumer.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-task-queues-prod-p01",
+   "eyebrow": "الفصل الرابع عشر · طوابير المهام",
+   "eyebrow_en": "Chapter fourteen · Task queues",
+   "title": "المنتج والمستهلك والتأكيد",
+   "title_en": "Producer, consumer, ack",
+   "title_px": 84,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "خمسة أعمال لا يحتاجها الردّ، فتُخرج من الطلب.",
+   "stats": [
+    {
+     "value": "3",
+     "label": "أطراف: منتج ووسيط ومستهلك"
+    },
+    {
+     "value": "1",
+     "label": "تأكيد يُغلق المهمة"
+    },
+    {
+     "value": "1",
+     "label": "مهلة ظهور تُعيدها"
+    }
+   ],
+   "narration": "قبل أن تُدخل طابورًا، اسأل أي عمل لا يحتاج الردّ نتيجته. في تطبيق نموذجي خمسة أعمال تخرج من دورة الطلب: إرسال البريد، ومعالجة الصور والفيديو بعد الرفع، وتوليد التقارير على جدول، وإشعارات الهاتف، والنداءات إلى أي خدمة خارجية. القاسم المشترك أن نتيجتها لا يحتاجها الردّ، وأن فشلها قابل للتكرار.",
+   "duration": 27,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-task-queues-prod-p02",
+   "kicker": "الأطراف",
+   "kicker_en": "The parties",
+   "title": "من ينتج ومن يستهلك",
+   "title_en": "Who produces, who consumes",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "المنتج شيفرتك: تبني المهمة وتُسلسلها وتدفعها",
+    "والوسيط مساحة حفظ تحتفظ بها",
+    "والمستهلك عملية منفصلة تسحب وتنفّذ"
+   ],
+   "narration": "المنتج هو شيفرة تطبيقك: تبني المهمة بكل ما يحتاجه تنفيذها، وتُسلسلها إلى صيغة قابلة للنقل، وتدفعها إلى الطابور. والطابور يسمّى الوسيط، وهو مساحة حفظ مؤقتة. والمستهلك عملية منفصلة، قد تكون في الشيفرة نفسها أو في مشروع آخر، يراقب الطابور ويسحب المهمة ويشغّل المعالج الذي سُجّل لها.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-task-queues-prod-p03",
+   "kicker": "الحدّ",
+   "kicker_en": "The boundary",
+   "title": "بيانات لا كائن حيّ",
+   "title_en": "Data, not a live object",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "التسلسل عند الإدخال شرط لا تفصيل",
+    "فالمهمة تعبر عملية وجهازًا",
+    "وطابور لكل نوع عمل"
+   ],
+   "narration": "التسلسل عند الإدخال ليس تفصيلًا: المهمة تصبح بيانات لا كائنًا حيًّا في الذاكرة، ولهذا تستطيع أن تعبر من عملية إلى أخرى ومن جهاز إلى آخر. ومن هنا أيضًا يأتي فصل الطوابير: طابور للبريد، وآخر للإشعارات، وثالث للتقارير. فالفصل يمنع مهمة تقرير ثقيلة من تأخير بريد تحقّق ينتظره مستخدم.",
+   "duration": 27,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-task-queues-prod-p04",
+   "kicker": "التأكيد",
+   "kicker_en": "The ack",
+   "title": "ومهلة ظهور تحمي المهمة",
+   "title_en": "A visibility timeout",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "المستهلك يؤكّد فيُحذف العنصر",
+    "وإن سكت لا يُعرف أسقط أم يعمل",
+    "فمهلة تُعيد المهمة بعدها"
+   ],
+   "narration": "حين يُتمّ المستهلك المهمة يرسل تأكيدًا فيحذف الوسيط العنصر. وإن سكت، فلا يعرف الوسيط: هل سقط العامل أم ما زال يعمل؟ لذلك تُضبط مهلة ظهور: مدة تُعتبر فيها المهمة قيد التنفيذ، فإن انقضت بلا تأكيد أُعيدت إلى الطابور ليأخذها عامل آخر. وهي ما يمنع ضياع المهمة عند سقوط العامل، وهي أيضًا ما يفرض أمان التكرار.",
+   "duration": 30,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-task-queues-prod-p05",
+   "kicker": "الأنواع",
+   "kicker_en": "The kinds",
+   "title": "واحدة ومتسلسلة ومتكرّرة ودفعية",
+   "title_en": "Single, chained, recurring, batch",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "حدث في الطلب يطلق عملًا واحدًا",
+    "أو ناتج مهمة يصير مدخلًا لتالية",
+    "أو جدول ثابت، أو مجموعة عناصر في تشغيل"
+   ],
+   "narration": "المهامّ أربعة أنواع تتبيّن من مصدرها: مهمة واحدة يطلقها حدث في الطلب كبريد ترحيب بعد التحقّق، ومهمة متسلسلة يصير ناتج إحداها مدخلًا للتالية، ومهمة متكرّرة تُنفّذ على جدول ثابت كتقرير كل أحد، ومهمة دفعية تُعالج مجموعة كبيرة من العناصر في تشغيل واحد. ومعرفة النوع تحدّد ما تحتاجه من أمان ومراقبة.",
+   "duration": 28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-task-queues-prod-p06",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "أخرج ما لا يحتاجه الردّ",
+   "title_en": "Take it out of the request",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "منتج يدفع ومستهلك يسحب",
+    "وتأكيد يُغلق ومهلة تُعيد",
+    "وطابور منفصل لكل نوع عمل"
+   ],
+   "narration": "ما يبقى أن الطابور ثلاثة أطراف بينها عقد: منتج يدفع، ووسيط يحفظ، ومستهلك يسحب ويؤكّد. والمهلة هي ما يمنع ضياع المهمة عند سقوط العامل، والطوابير المنفصلة هي ما يمنع عملًا ثقيلًا من تأخير عمل ينتظره مستخدم.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-task-queues-prod-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "إعادة المحاولة وأمان التكرار",
+   "title_en": "Retries, timeouts and idempotency",
+   "title_px": 56,
+   "byline": "القسم التالي · إعادة المحاولة وأمان التكرار",
+   "url": "/book/backend-first-principles/task-queues/idempotency-and-retries/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+   "narration": "القسم التالي: ما يترتّب على المهلة من أن المهمة قد تُنفّذ مرتين، وكيف تُصمَّم لتحتمل ذلك.",
+   "duration": 13,
+   "reveal_at": "auto"
+  }
+ ]
+}

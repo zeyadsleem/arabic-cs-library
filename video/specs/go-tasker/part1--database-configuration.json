@@ -1,0 +1,107 @@
+{
+ "id": "go-tasker/part1--database-configuration",
+ "book": "go-tasker",
+ "title": "Database configuration (إعداد قاعدة البيانات)",
+ "head_left": "Production Ready Task Management Backend in Go (خدمة إدارة مهام جاهزة للإنتاج)",
+ "head_right": "Part 1 · Database configuration (الجزء الأول · إعداد قاعدة البيانات)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/go-tasker/part1--database-configuration.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "go-tasker-part1-database-configuration-p01",
+   "kicker": "ما يتبقّى",
+   "kicker_en": "What remains",
+   "title": "أكبر قسم في ملف البيئة",
+   "title_en": "The largest section",
+   "items": [
+    "قاعدة بيانات علائقية وحزمة Go معروفة",
+    "سلسلة الاتصال تُبنى من البيئة",
+    "لا نصّ ثابت في الشيفرة"
+   ],
+   "narration": "بعد مفاتيح المصادقة والبريد والمراقبة والتخزين يبقى أكبر قسم في ملف البيئة: قاعدة البيانات. والمشروع يستخدم قاعدة بيانات علائقية ويتصل بها عبر حزمة Go معروفة، وتُبنى سلسلة الاتصال من قيم البيئة لا من نصّ ثابت.",
+   "duration": 21.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part1-database-configuration-p02",
+   "kicker": "السلسلة",
+   "kicker_en": "The connection string",
+   "title": "سطر صغير يمنع خطأً مزعجًا",
+   "title_en": "One small line",
+   "items": [
+    "كلمة مرور فيها رموز خاصة",
+    "الخطأ يظهر كأنّه خطأ شبكة أو اسم مستخدم",
+    "الترميز قبل الوضع في السلسلة"
+   ],
+   "narration": "لاحظ في الشيفرة أنّ كلمة المرور تُرمَّز قبل وضعها في السلسلة. وهذا سطر صغير يمنع خطأً مزعجًا: كلمة مرور فيها رموز خاصة تُفسد السلسلة إن لم تُرمَّز، فيظهر الخطأ كأنّه خطأ شبكة أو اسم مستخدم، ويضيع وقت طويل في البحث عن سببه.",
+   "duration": 26.2,
+   "reveal_at": "auto",
+   "code": "encoded := url.QueryEscape(cfg.Database.Password)\ndsn := fmt.Sprintf(\"postgres://%s:%s@%s/%s\",\n    cfg.Database.User, encoded, hostPort, name)",
+   "code_caption": "من مستودع الدورة: بناء سلسلة الاتصال"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part1-database-configuration-p03",
+   "kicker": "التطوير والإنتاج",
+   "kicker_en": "Dev and production",
+   "title": "العنوان يتغيّر والشيفرة لا",
+   "title_en": "The address changes, the code does not",
+   "items": [
+    "محلّيًّا على الجهاز نفسه",
+    "في الإنتاج خدمة مُدارة بعنوان وكلمة مرور",
+    "الحدّ بين قيمة تُقرأ وقيمة مكتوبة"
+   ],
+   "narration": "في التطوير يعمل كلٌّ من قاعدة البيانات والذاكرة المؤقتة على الجهاز نفسه، وفي الإنتاج يُستبدل العنوانان بعنوان خدمة مُدارة، ولا يتغيّر في الشيفرة سطر واحد لأنّ كل شيء يُقرأ من البيئة. والمؤلف في الفيديو يشغّل خدمتيه على خادم منزلي منفصل فيبدّل اسم المضيف فقط، وهذا يبيّن أنّ الحدّ الفاصل ليس بين تطوير وإنتاج، بل بين قيمة تُقرأ وقيمة مكتوبة في الشيفرة.",
+   "duration": 38.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part1-database-configuration-p04",
+   "kicker": "الصحة ثم القاعدة",
+   "kicker_en": "Health, then the database",
+   "title": "خمس ثوانٍ وثلاثون",
+   "title_en": "Five seconds, thirty",
+   "items": [
+    "الفحص يفشل بعد خمس ثوانٍ لا بعد دقيقة",
+    "يُعاد كل نصف دقيقة",
+    "ثم تُنشأ قاعدة البيانات فيعمل الاتصال"
+   ],
+   "narration": "آخر ما يُضبط في الملف فحوص الصحة: مفعّلة، وبأي فاصل، وما المهلة، وأي الموارد تُفحص. ومهلة الفحص هنا خمس ثوانٍ والفاصل ثلاثون، وهذان الرقمان يحدّدان سلوك الخدمة عند تعطّل قاعدة البيانات. وبعد ضبط كل المتغيّرات يعمل الخادم ويحاول الاتصال فيفشل لأنّ قاعدة البيانات المطلوبة لم تُنشأ بعد، والحلّ ليس في الشيفرة بل في إنشاء القاعدة من أداة إدارتها.",
+   "duration": 36.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "go-tasker-part1-database-configuration-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "اختبار الواجهة وتوثيقها",
+   "title_en": "API testing and docs",
+   "byline": "الدرس التالي · اختبار الواجهة وتوثيقها",
+   "url": "/book/go-tasker/part1/api-testing-and-docs/",
+   "note": "Production Ready Task Management Backend in Go — Sriniously؛ الترجمة العربية: المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الدرس القادم نجرّب أول تشغيل ناجح، ونفتح صفحة التوثيق التفاعلية، ونختبر مسار فحص الصحة.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

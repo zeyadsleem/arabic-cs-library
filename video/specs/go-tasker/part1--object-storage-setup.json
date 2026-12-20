@@ -1,0 +1,107 @@
+{
+ "id": "go-tasker/part1--object-storage-setup",
+ "book": "go-tasker",
+ "title": "Object storage setup (تهيئة تخزين الملفات)",
+ "head_left": "Production Ready Task Management Backend in Go (خدمة إدارة مهام جاهزة للإنتاج)",
+ "head_right": "Part 1 · Object storage setup (الجزء الأول · تهيئة تخزين الملفات)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/go-tasker/part1--object-storage-setup.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "go-tasker-part1-object-storage-setup-p01",
+   "kicker": "لماذا لا على الخادم",
+   "kicker_en": "Why not on the server",
+   "title": "قرص الخادم ليس مكانًا آمنًا",
+   "title_en": "The disk is not safe",
+   "items": [
+    "الخادم يُعاد تشغيله ويُستبدل",
+    "أكثر من نسخة تعمل في الوقت نفسه",
+    "روابط مؤقتة محدودة الصلاحية"
+   ],
+   "narration": "المرفقات في هذا المشروع تُخزَّن في خدمة تخزين كائنات لا على قرص الخادم، والسبب عملي: الخادم قد يُعاد تشغيله أو يُستبدل بأكثر من نسخة، وقرصه ليس مكانًا آمنًا لملفات المستخدمين. وتخزين الكائنات يعطي أيضًا روابط مؤقّتة ومحدودة الصلاحية، فلا تُكشف الملفات بلا إذن.",
+   "duration": 26.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part1-object-storage-setup-p02",
+   "kicker": "متوافق مع S3",
+   "kicker_en": "S3-compatible",
+   "title": "الواجهة هي المفتاح",
+   "title_en": "The interface is the key",
+   "items": [
+    "حزمة AWS الرسمية بلا حزمة خاصة",
+    "أسماء المتغيّرات AWS رغم أنّ المزوّد ليس أمازون",
+    "الانتقال إلى S3 الحقيقي لا يغيّر الشيفرة"
+   ],
+   "narration": "الخدمة المستعملة في الدورة تُخزّن فعليًّا على بنية متوافقة مع S3، وهذا هو المفتاح: ما دامت الواجهة متوافقة يمكن استخدام حزمة AWS الرسمية للتعامل معها دون حزمة خاصة. ولهذا سُمّيت المتغيّرات باسم AWS رغم أنّ المزوّد ليس أمازون، ولو انتقل المشروع إلى S3 الحقيقي لاحقًا لما تغيّر شيء في الشيفرة.",
+   "duration": 31.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part1-object-storage-setup-p03",
+   "kicker": "أربع قيم",
+   "kicker_en": "Four values",
+   "title": "من لوحة المزوّد إلى ملف البيئة",
+   "title_en": "From the dashboard to the file",
+   "items": [
+    "اسم الحاوية والمنطقة",
+    "معرّف مفتاح الوصول والمفتاح السرّي",
+    "المنطقة الأقرب لتقليل زمن نقل الملفات"
+   ],
+   "narration": "أربع قيم فقط نحتاجها من لوحة المزوّد: اسم الحاوية، والمنطقة، ومعرّف مفتاح الوصول، والمفتاح السرّي، ثم عنوان نقطة النهاية الخاص بالمزوّد. واختيار المنطقة ليس عشوائيًّا: يختار المؤلف المنطقة الأقرب إليه جغرافيًّا لتقليل زمن نقل الملفات، والاختيار نفسه متاح لكل قارئ بحسب موقعه.",
+   "duration": 26.2,
+   "reveal_at": "auto",
+   "code": "TASKER_AWS.REGION=\"apac\"\nTASKER_AWS.UPLOAD_BUCKET=\"tasker-bucket\"\nTASKER_AWS.ENDPOINT_URL=\"\"",
+   "code_caption": "من الملف النموذجي في المستودع"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part1-object-storage-setup-p04",
+   "kicker": "الروابط الموقّعة",
+   "kicker_en": "Presigned links",
+   "title": "الملف لا يمرّ من خادمنا",
+   "title_en": "The file skips our server",
+   "items": [
+    "الخادم يمنح رابطًا موقّعًا مؤقّتًا",
+    "المستخدم يرفع عبره مباشرة",
+    "لا مفاتيح تخزين في المتصفّح"
+   ],
+   "narration": "الطريقة التي سنرفع بها الملفات في الجزء الثالث ليست تمرير الملف عبر خادمنا ثم إلى التخزين، بل أن يمنح الخادم المستخدم رابطًا موقّعًا مؤقّتًا يرفع هو عبره مباشرة. والفائدة مضاعفة: لا يمرّ الملف الكبير من خادمنا، ولا نحتاج إلى إعطاء المتصفّح مفاتيح التخزين أبدًا.",
+   "duration": 27.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "go-tasker-part1-object-storage-setup-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "إعداد قاعدة البيانات",
+   "title_en": "Database configuration",
+   "byline": "الدرس التالي · إعداد قاعدة البيانات",
+   "url": "/book/go-tasker/part1/database-configuration/",
+   "note": "Production Ready Task Management Backend in Go — Sriniously؛ الترجمة العربية: المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الدرس القادم نضبط قاعدة البيانات: نبني سلسلة الاتصال من قيم البيئة، ونفحص صحّة الاتصال قبل الاعتماد عليه.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

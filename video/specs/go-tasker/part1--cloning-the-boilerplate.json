@@ -1,0 +1,107 @@
+{
+ "id": "go-tasker/part1--cloning-the-boilerplate",
+ "book": "go-tasker",
+ "title": "Cloning the boilerplate (نسخ المشروع الأساسي)",
+ "head_left": "Production Ready Task Management Backend in Go (خدمة إدارة مهام جاهزة للإنتاج)",
+ "head_right": "Part 1 · Cloning the boilerplate (الجزء الأول · نسخ المشروع الأساسي)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/go-tasker/part1--cloning-the-boilerplate.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "go-tasker-part1-cloning-the-boilerplate-p01",
+   "kicker": "لماذا مشروع جاهز",
+   "kicker_en": "Why a ready project",
+   "title": "هيكل خدمة، لا تطبيق",
+   "title_en": "A service skeleton",
+   "items": [
+    "خادم Go وواجهة React في مستودع واحد",
+    "التسجيل والمراقبة وإعدادات البيئة جاهزة",
+    "حزم TypeScript مشتركة في مجلد واحد"
+   ],
+   "narration": "المشروع الأساسي ليس تطبيقًا، بل هيكل خدمة: خادم Go وواجهة React، ومعهما ما يتكرّر في كل مشروع خلفي من التسجيل والمراقبة وإعدادات البيئة واتصال قاعدة البيانات. إعادة بناء هذا كل مرة تُهدر ساعات في ما لا علاقة له بمنطق العمل، فالدورة تُنفَّذ على نسخة منسوخة من ذلك المستودع.",
+   "duration": 30.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part1-cloning-the-boilerplate-p02",
+   "kicker": "النسخ",
+   "kicker_en": "Copying",
+   "title": "أمر واحد واسم",
+   "title_en": "One command, one name",
+   "items": [
+    "النسخ من صفحة المستودع على GitHub",
+    "تسمية المشروع tasker",
+    "فتح المجلد في المحرّر"
+   ],
+   "narration": "الخطوة الأولى أمر نسخ واحد، ثم تسمية المشروع tasker، ثم فتح مجلّده في المحرّر. واسم المشروع هنا ليس تفصيلًا: سيتكرّر في أسماء الحزم، وفي متغيّرات البيئة، وفي مسار الأمر الذي يشغّل الخادم.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part1-cloning-the-boilerplate-p03",
+   "kicker": "أوامر المشروع",
+   "kicker_en": "Project tasks",
+   "title": "أمر واحد معروف",
+   "title_en": "One known command",
+   "items": [
+    "المهمّة run تشغّل الخادم من مجلد الأوامر",
+    "المهمّة migrations:new تنشئ ملف ترحيل",
+    "اسم الترحيل مطلوب وإلّا طُبعت طريقة الاستخدام"
+   ],
+   "narration": "المشروع يضع أوامر التطوير في ملف Taskfile.yml بدلًا من سكربتات متناثرة، والأمر واحد ومعروف وتفاصيله مخفيّة في مكان واحد. والمهمّة الثانية هي التي سنستخدمها كثيرًا في هذا الجزء: إنشاء ملف ترحيل جديد، وهي ترفض التنفيذ إن لم يُمرَّر اسم للترحيل وتطبع طريقة الاستخدام بدلًا من إنشاء ملف بلا اسم.",
+   "duration": 30.6,
+   "reveal_at": "auto",
+   "code": "run:\n  cmds:\n    - go run ./cmd/tasker",
+   "code_caption": "من ملف Taskfile.yml في المستودع"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part1-cloning-the-boilerplate-p04",
+   "kicker": "الحزم الثلاث",
+   "kicker_en": "The three packages",
+   "title": "ثلاث حزم تخدم الطرفين",
+   "title_en": "Three packages, both sides",
+   "items": [
+    "openapi يولّد عقد الواجهة من شيفرة الخادم",
+    "zod يصدّر مخططات التحقّق المشتركة",
+    "emails يبني قوالب البريد"
+   ],
+   "narration": "داخل مجلّد الحزم ثلاث حزم تعمل على TypeScript وتخدم الطرفين: واحدة تولّد عقد الواجهة من شيفرة الخادم، وواحدة تصدّر مخططات التحقّق، وواحدة تبني قوالب البريد. والواجهة الأمامية تستهلك العقد نفسه، فتكون أنواعها مطابقة لما يرسله الخادم، ولهذا يجب أن يمرّ تعديل العقد من الخادم لا من الواجهة.",
+   "duration": 29.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "go-tasker-part1-cloning-the-boilerplate-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "إعادة تسمية المشروع وتهيئته",
+   "title_en": "Project renaming and setup",
+   "byline": "الدرس التالي · إعادة تسمية المشروع وتهيئته",
+   "url": "/book/go-tasker/part1/project-renaming/",
+   "note": "Production Ready Task Management Backend in Go — Sriniously؛ الترجمة العربية: المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الدرس القادم نعيد تسمية المشروع: نستبدل الاسم القديم في الملفات وأسماء الحزم ومسارات الاستيراد، ثم نتأكّد أنّ الخادم يعمل بعد التسمية.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

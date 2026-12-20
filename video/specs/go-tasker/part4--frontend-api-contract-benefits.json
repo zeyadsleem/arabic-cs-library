@@ -1,0 +1,107 @@
+{
+ "id": "go-tasker/part4--frontend-api-contract-benefits",
+ "book": "go-tasker",
+ "title": "Frontend API contract benefits (عقد الواجهة كما يراه العميل)",
+ "head_left": "Production Ready Task Management Backend in Go (خدمة إدارة مهام جاهزة للإنتاج)",
+ "head_right": "Part 4 · Frontend API contract benefits (الجزء الرابع · عقد الواجهة كما يراه العميل)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/go-tasker/part4--frontend-api-contract-benefits.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "go-tasker-part4-frontend-api-contract-benefits-p01",
+   "kicker": "عميل من العقد",
+   "kicker_en": "A client from the contract",
+   "title": "كل مسار دالة",
+   "title_en": "Every route a function",
+   "items": [
+    "العميل يُبنى من العقد نفسه",
+    "لكل دالة مدخلاتها ومخرجاتها",
+    "لا مسار مكتوب يدويًّا"
+   ],
+   "narration": "هذا هو قلب الفكرة: إنشاء عميل من العقد نفسه يجعل كل مسار في العقد دالة في العميل، بأنواع مدخلاته ومخرجاته. فلا يُكتب مسار في الواجهة يدويًّا، ولا يختلف اسم حقل بين الطرفين.",
+   "duration": 20.0,
+   "reveal_at": "auto",
+   "code": "return initClient(apiContract, {\n    baseUrl: \"\",\n    baseHeaders: { \"Content-Type\": \"application/json\" },\n    api: async ({ path, method, headers, body }) => {",
+   "code_caption": "من مستودع الدورة: العميل المبني على العقد"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part4-frontend-api-contract-benefits-p02",
+   "kicker": "العنوان",
+   "kicker_en": "The base URL",
+   "title": "فارغ لأنّ العقد يحمله",
+   "title_en": "Empty by design",
+   "items": [
+    "كل مسار يحمل عنوانه",
+    "تغيير العنوان في مكان واحد",
+    "لا ثابت مكرّر في الملفات"
+   ],
+   "narration": "العنوان الأساسي فارغ لأنّ كل مسار في العقد يحمل عنوانه. ولو تغيّر العنوان تغيّر في مكان واحد هو العقد، لا في عشر ملفات في الواجهة.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part4-frontend-api-contract-benefits-p03",
+   "kicker": "الرمز",
+   "kicker_en": "The token",
+   "title": "يُقرأ قبل كل طلب",
+   "title_en": "Read before each call",
+   "items": [
+    "الرمز من مزوّد الهوية",
+    "يُوضع في ترويسة الطلب",
+    "لا مكوّن يعرف كود المصادقة"
+   ],
+   "narration": "دالة الطلب تقرأ الرمز من مزوّد الهوية قبل كل نداء ثم تضعه في ترويسة المصادقة. ولا يكتب أي مكوّن في الواجهة كود مصادقة، ولا يعرف أحد من المكوّنات كيف يُقرأ الرمز أصلًا.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part4-frontend-api-contract-benefits-p04",
+   "kicker": "الاستثناء",
+   "kicker_en": "The exception",
+   "title": "التنزيل ليس JSON",
+   "title_en": "Not everything is JSON",
+   "items": [
+    "الافتراضي بيانات نصّية",
+    "التنزيل يحتاج نوعًا آخر",
+    "خيار واحد في العميل يحلّها"
+   ],
+   "narration": "الافتراضي أنّ البيانات نصّية بصيغة JSON، والتنزيل استثناء يحتاج نوعًا آخر. ولهذا يحمل العميل خيارًا واحدًا يُمرَّر عند التنزيل، فلا تتكرّر نسخة ثانية من العميل لمسارات الملفات.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "go-tasker-part4-frontend-api-contract-benefits-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "اختبار إنشاء المهمة",
+   "title_en": "Todo repository integration tests",
+   "byline": "الدرس التالي · اختبار إنشاء المهمة",
+   "url": "/book/go-tasker/part4/repository-integration-tests/",
+   "note": "Production Ready Task Management Backend in Go — Sriniously؛ الترجمة العربية: المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الدرس القادم نعود إلى الخلفية: اختبارات المستودع، حالة كاملة من الإنشاء إلى التحقّق.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

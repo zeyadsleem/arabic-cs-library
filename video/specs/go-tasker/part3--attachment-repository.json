@@ -1,0 +1,107 @@
+{
+ "id": "go-tasker/part3--attachment-repository",
+ "book": "go-tasker",
+ "title": "Attachment repository and service (مستودع المرفقات وخدمتها)",
+ "head_left": "Production Ready Task Management Backend in Go (خدمة إدارة مهام جاهزة للإنتاج)",
+ "head_right": "Part 3 · Attachment repository and service (الجزء الثالث · مستودع المرفقات وخدمتها)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/go-tasker/part3--attachment-repository.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "go-tasker-part3-attachment-repository-p01",
+   "kicker": "رفع مرفق",
+   "kicker_en": "Uploading",
+   "title": "المفتاح يصل جاهزًا",
+   "title_en": "The key arrives ready",
+   "items": [
+    "ستّة مدخلات بينها مفتاح الكائن",
+    "الصفّ يُسجَّل بعد الرفع لا قبله",
+    "الصفّ يعود كاملًا بعد الإدراج"
+   ],
+   "narration": "هذه الدالة لا ترفع شيئًا إلى التخزين: مفتاح الكائن يصل إليها جاهزًا بعد أن رفعه عميل التخزين. ومدخلاتها ستّة: المهمة، والمستخدم، والمفتاح، والاسم، والحجم، والنوع.",
+   "duration": 15.6,
+   "reveal_at": "auto",
+   "code": "func (r *TodoRepository) UploadTodoAttachment(ctx context.Context,\n    todoID uuid.UUID, userID string, s3Key string,\n    fileName string, fileSize int64, mimeType string)\n    (*todo.TodoAttachment, error)",
+   "code_caption": "من مستودع الدورة: توقيع الرفع"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part3-attachment-repository-p02",
+   "kicker": "الاستعلام",
+   "kicker_en": "The query",
+   "title": "ستة أعمدة وصفّ عائد",
+   "title_en": "Six columns back",
+   "items": [
+    "معرّف المهمة ومن رفع",
+    "الاسم والحجم والنوع ومفتاح التنزيل",
+    "الصفّ يعود كاملًا للمستخدم"
+   ],
+   "narration": "الاستعلام يُدرج ستة أعمدة: المهمة، والاسم، ومن رفع، ومفتاح التنزيل، والحجم، والنوع. ويعيد الصفّ كاملًا، فيحصل العميل على معرّف المرفق الذي سيستخدمه في التنزيل والحذف.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part3-attachment-repository-p03",
+   "kicker": "الفصل",
+   "kicker_en": "The split",
+   "title": "المستودع لا يعرف التخزين",
+   "title_en": "The repository knows no storage",
+   "items": [
+    "لا نداء إلى التخزين من هنا",
+    "اختبار المستودع بلا تخزين",
+    "اختبار التخزين بلا قاعدة بيانات"
+   ],
+   "narration": "فصلٌ مقصود بين مسؤوليتين: المستودع يسجّل ما حدث، وعميل التخزين ينفّذه. ولهذا تستطيع أن تختبر المستودع بلا تخزين، وأن تختبر التخزين بلا قاعدة بيانات، وأن تفهم كل ملف وحده.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part3-attachment-repository-p04",
+   "kicker": "قبل الطابور",
+   "kicker_en": "Before the queue",
+   "title": "تعليقات تسبق العمل",
+   "title_en": "Comments before the work",
+   "items": [
+    "متطلبات المهام المجدولة مكتوبة هنا",
+    "أسماء الدوال تُعلن قبل تنفيذها",
+    "الملف نفسه يخدم أكثر من جزء"
+   ],
+   "narration": "في نهاية الملف تعليقات تعلن متطلبات المهام المجدولة قبل أن تُكتب، وأسماء الدوال التي ستُستدعى من العمليات المجدولة. وهذا ترتيب مفيد: الملف نفسه يخدم أكثر من جزء، ويُقرأ كخريطة لما سيأتي.",
+   "duration": 19.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "go-tasker-part3-attachment-repository-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "نقاط الرفع والتنزيل والحذف",
+   "title_en": "Upload, download and delete endpoints",
+   "byline": "الدرس التالي · نقاط الرفع والتنزيل والحذف",
+   "url": "/book/go-tasker/part3/attachment-endpoints/",
+   "note": "Production Ready Task Management Backend in Go — Sriniously؛ الترجمة العربية: المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الدرس القادم نكتب نقاط المرفقات: ثلاثة تحقّقات قبل أي عمل، وملف يمرّ من النموذج إلى الخدمة مباشرة.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

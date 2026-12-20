@@ -1,0 +1,109 @@
+{
+ "id": "go-tasker/part2--paginated-list",
+ "book": "go-tasker",
+ "title": "Paginated list (قائمة مُصفَّحة بالصفحات)",
+ "head_left": "Production Ready Task Management Backend in Go (خدمة إدارة مهام جاهزة للإنتاج)",
+ "head_right": "Part 2 · Paginated list (الجزء الثاني · قائمة مُصفَّحة بالصفحات)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/go-tasker/part2--paginated-list.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "go-tasker-part2-paginated-list-p01",
+   "kicker": "التوقيع",
+   "kicker_en": "The signature",
+   "title": "كل مرشّحات الصفحة في كائن",
+   "title_en": "Filters in one object",
+   "items": [
+    "المدخل الثالث كائن لا حِمل واحد",
+    "يناسب معاملات الاستعلام",
+    "المخرج صفحة كاملة لا قائمة خام"
+   ],
+   "narration": "المدخل الثالث هنا ليس حِملًا واحدًا بل كائن يحمل كل مرشّحات الصفحة، وهذا ما يجعله مناسبًا لمعاملات الاستعلام. والمخرج نوع عام يحمل أربعة أرقام يعرفها العميل: رقم الصفحة وحدّها والعدد الكلّي وعدد الصفحات، مع البيانات نفسها.",
+   "duration": 22.5,
+   "reveal_at": "auto",
+   "code": "func (r *TodoRepository) GetTodos(ctx context.Context,\n    userID string, query *todo.GetTodosQuery)\n    (*model.PaginatedResponse[todo.PopulatedTodo], error)",
+   "code_caption": "من مستودع الدورة: توقيع القائمة"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part2-paginated-list-p02",
+   "kicker": "نوع عام",
+   "kicker_en": "A generic type",
+   "title": "بنية واحدة لكل قائمة",
+   "title_en": "One shape for every list",
+   "items": [
+    "الصفحات في بقية الوحدات تستخدم البنية نفسها",
+    "لا تكرار لبنية الاستجابة",
+    "العميل يعرف الأرقام الأربعة مسبقًا"
+   ],
+   "narration": "النوع العام يعني أنّ الصفحات في بقية الوحدات من التعليقات والتصنيفات تستخدم بنية الاستجابة نفسها بلا تكرار، فيتعلّم العميل شكل الاستجابة مرّة واحدة ويعمل به في كل قائمة.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part2-paginated-list-p03",
+   "kicker": "بناء الشروط",
+   "kicker_en": "Building conditions",
+   "title": "WHERE يُبنى بحسب ما وصل",
+   "title_en": "WHERE grows with the request",
+   "items": [
+    "شرط المستخدم دائمًا",
+    "كل مرشّح يضيف شرطًا وقيمة",
+    "الاستعلام يُبنى في النهاية لا في البداية"
+   ],
+   "narration": "الاستعلام الأساسي هو نفسه استعلام الدرس السابق، والجديد هو جزء الشروط، وهو يُبنى بحسب ما وصل: شرط المستخدم دائمًا، ثم شرط لكل مرشّح أرسله العميل مع قيمته. والنتيجة أنّ الطلب الذي لا يمرّر شيئًا لا يحمل شروطًا زائدة، والطلب الذي يمرّر ثلاثة مرشّحات لا يبني استعلامًا آخر.",
+   "duration": 29.4,
+   "reveal_at": "auto",
+   "code": "conditions := []string{\"t.user_id = @user_id\"}\nif query.Status != nil {\n    conditions = append(conditions, \"t.status = @status\")\n    args[\"status\"] = *query.Status\n}",
+   "code_caption": "من مستودع الدورة: الشروط"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part2-paginated-list-p04",
+   "kicker": "الافتراضي",
+   "kicker_en": "The default",
+   "title": "بلا أب يعني الجذور وحدها",
+   "title_en": "Roots by default",
+   "items": [
+    "غياب شرط الأب يعني المهام الجذرية",
+    "المهام الفرعية تُطلب صراحةً بأبيها",
+    "قائمة واحدة لا تخلط المستويين"
+   ],
+   "narration": "إن لم يرسل العميل شرط المهمة الأب أُضيف شرط يجعل النتيجة المهام الجذرية وحدها، فالمهام الفرعية تُطلب صراحةً بأبيها. وهكذا لا تخلط قائمة واحدة بين مستويين، ولا يظهر في الصفحة الأولى ما ليس منها.",
+   "duration": 21.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "go-tasker-part2-paginated-list-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التعديل والحذف",
+   "title_en": "Update and delete",
+   "byline": "الدرس التالي · التعديل والحذف",
+   "url": "/book/go-tasker/part2/update-and-delete/",
+   "note": "Production Ready Task Management Backend in Go — Sriniously؛ الترجمة العربية: المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الدرس القادم نكتب التعديل والحذف: تعديل جزئي لا يستبدل المورد كلّه، وحقل واحد يستحقّ قرارًا خاصًّا.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

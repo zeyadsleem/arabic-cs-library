@@ -1,0 +1,107 @@
+{
+ "id": "go-tasker/part2--finalizing-create-todo",
+ "book": "go-tasker",
+ "title": "Finalizing create todo (إتمام الإنشاء وربط المرفقات)",
+ "head_left": "Production Ready Task Management Backend in Go (خدمة إدارة مهام جاهزة للإنتاج)",
+ "head_right": "Part 2 · Finalizing create todo (الجزء الثاني · إتمام الإنشاء وربط المرفقات)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/go-tasker/part2--finalizing-create-todo.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "go-tasker-part2-finalizing-create-todo-p01",
+   "kicker": "قراءة الصفّ",
+   "kicker_en": "Reading the row",
+   "title": "من أعمدة إلى بنية",
+   "title_en": "Columns into a struct",
+   "items": [
+    "مجموعة الصفوف تُجمع في صفّ واحد",
+    "الربط بالاسم لا بالترتيب",
+    "وسوم db في بنية النموذج هي الدليل"
+   ],
+   "narration": "بعد تنفيذ الاستعلام يبقى سؤال: كيف يتحوّل الصفّ القادم من قاعدة البيانات إلى بنية Go؟ الدالة الجامعة تأخذ مجموعة الصفوف وتتوقّع صفًّا واحدًا بالضبط، والدالة الثانية تربط أعمدة النتيجة بحقول البنية بالاسم، فعمود تاريخ الاستحقاق يذهب إلى حقله. ولهذا كُتبت وسوم قاعدة البيانات على بنية النموذج في الجزء الأول: بدونها لا يعرف المشغّل أين يضع كل عمود.",
+   "duration": 35.6,
+   "reveal_at": "auto",
+   "code": "todoItem, err := pgx.CollectOneRow(rows,\n    pgx.RowToStructByName[todo.Todo])",
+   "code_caption": "من مستودع الدورة: قراءة الصفّ العائد"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part2-finalizing-create-todo-p02",
+   "kicker": "RETURNING",
+   "kicker_en": "RETURNING",
+   "title": "ثمنه المدفوع هنا",
+   "title_en": "The cost, paid here",
+   "items": [
+    "القيم الافتراضية التي وضعها الجدول",
+    "المعرّف وطوابع الوقت والحقول الغائبة",
+    "يعود الكائن كاملًا لا مجرّد تأكيد"
+   ],
+   "narration": "في درس الاستعلام انتهى النصّ بإعادة الصفّ، وهذا هو ثمنه المدفوع هنا: قاعدة البيانات تعيد الصفّ كما استقرّ بعد الإدراج، بالقيم الافتراضية التي وضعها الجدول من المعرّف وطوابع الوقت والحقول التي لم يرسلها العميل. فيعود للمستخدم الكائن كاملًا لا مجرّد تأكيد.",
+   "duration": 25.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part2-finalizing-create-todo-p03",
+   "kicker": "الأخطاء",
+   "kicker_en": "Errors",
+   "title": "سطر واحد بعد أشهر",
+   "title_en": "One line months later",
+   "items": [
+    "كل خطأ يُلفّ بسياقه",
+    "معرّف المستخدم والعنوان في الرسالة",
+    "فشل الاستعلام وفشل التحويل خطآن مختلفان"
+   ],
+   "narration": "كل خطأ هنا يُلفّ بسياقه ومع معرّف المستخدم والعنوان، فحين يظهر في السجلّ بعد أشهر تقرأ سطرًا واحدًا فتعرف أي مستخدم وأي طلب سقط. والفصل بين الخطأين مقصود: فشل تنفيذ الاستعلام شيء، وفشل تحويل الصفّ شيء آخر، وقد يحدث الثاني وحده لو تغيّر شكل الجدول ولم تتغيّر البنية.",
+   "duration": 30.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part2-finalizing-create-todo-p04",
+   "kicker": "ما بعد الإدراج",
+   "kicker_en": "After the insert",
+   "title": "المرفقات تأتي لاحقًا",
+   "title_en": "Attachments come later",
+   "items": [
+    "المهمة تُنشأ أولًا",
+    "المرفقات تُرفع إلى التخزين ثم تُسجَّل صفوفًا",
+    "كل صفّ مرتبط بمعرّف المهمة"
+   ],
+   "narration": "في مسار المرفقات لاحقًا تُستكمل المهمة: المرفقات تُرفع إلى التخزين ثم تُسجَّل صفوفها في جدول المرفقات مرتبطةً بمعرّف المهمة. ولهذا تنتهي دالة الإنشاء عند المهمة وحدها، ويبقى ربط الملفات خطوة مستقلة لها مسارها.",
+   "duration": 20.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "go-tasker-part2-finalizing-create-todo-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "جلب مهمة واحدة بمعرّفها",
+   "title_en": "Get todo by id",
+   "byline": "الدرس التالي · جلب مهمة واحدة بمعرّفها",
+   "url": "/book/go-tasker/part2/get-todo-by-id/",
+   "note": "Production Ready Task Management Backend in Go — Sriniously؛ الترجمة العربية: المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الدرس القادم نجلب مهمة واحدة بمعرّفها: بنية تُضمّن المهمة وتضيف تصنيفها وأبناءها وتعليقاتها ومرفقاتها.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

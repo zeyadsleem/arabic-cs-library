@@ -1,0 +1,108 @@
+{
+ "id": "go-tasker/part2--index",
+ "book": "go-tasker",
+ "title": "Project overview (نظرة عامة على الجزء الثاني)",
+ "head_left": "Production Ready Task Management Backend in Go (خدمة إدارة مهام جاهزة للإنتاج)",
+ "head_right": "Part 2 · Project overview (الجزء الثاني · نظرة عامة على الجزء الثاني)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/go-tasker/part2--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "go-tasker-part2-index-p01",
+   "kicker": "من أين نبدأ",
+   "kicker_en": "Where we start",
+   "title": "شكل البيانات جاهز، والطريق باقٍ",
+   "title_en": "The shape is set",
+   "items": [
+    "الترحيلات والنماذج وعقود النقل جاهزة",
+    "ما يتبقّى: الطريق التي تسلكها البيانات داخل الخادم",
+    "طبقة فوق طبقة، لا كل شيء في مكان واحد"
+   ],
+   "narration": "انتهى الجزء الأول عند الترحيلات والنماذج: جداول قاعدة البيانات، وبنى Go التي تقابلها، وكائنات النقل التي تصف ما يدخل من العميل وما يخرج إليه. صار لدينا شكل البيانات، وبقيت الطريق التي تسلكها هذه البيانات داخل الخادم، وهذا الجزء يبني تلك الطريق طبقةً فوق طبقة.",
+   "duration": 27.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part2-index-p02",
+   "kicker": "الطبقات",
+   "kicker_en": "The layers",
+   "title": "خمس طبقات ولكل واحدة عمل",
+   "title_en": "Five layers, one job each",
+   "items": [
+    "المستودع: كل استعلام SQL، ولا شيء غيره",
+    "الخدمة: تجمع عدّة عمليات في قاعدة عمل واحدة",
+    "المعالج: الرمز والجسم والأخطاء",
+    "المسار يربط، وعقد OpenAPI يوثّق"
+   ],
+   "narration": "المستودعات فيها يُكتب كل استعلام SQL ولا شيء غيره، لا منطق عمل ولا تفاصيل HTTP. والخدمات تجمع عدّة عمليات مستودع لتنفيذ قاعدة عمل واحدة وتقرّر متى تُنشأ المهمة ومتى تُرفض. والمعالجات تتعامل مع دلالات HTTP من الرمز والجسم والأخطاء، ثم المسارات تربط المسار بالمعالج، وأخيرًا عقد OpenAPI ومخطّطات zod لتصبح الواجهة قابلة للاختبار في منصّة تفاعلية.",
+   "duration": 35.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part2-index-p03",
+   "kicker": "لماذا هذا الترتيب",
+   "kicker_en": "Why this order",
+   "title": "كل طبقة تُقرأ وحدها",
+   "title_en": "Each layer reads alone",
+   "items": [
+    "خطأ في استعلام مكانه المستودع",
+    "خطأ في قرار عمل مكانه الخدمة",
+    "كل شيء في المعالج يُفقد الاثنين"
+   ],
+   "narration": "هذا الترتيب لأنّ كل طبقة تُختبر وتُقرأ وحدها: حين يقع خطأ في استعلام تعرف أنّ مكانه المستودع، وحين يقع خطأ في قرار عمل تعرف أنّه الخدمة. ولو كُتب كل شيء في المعالج لاختلط الاثنان، وصار تصحيح أي خطأ بحثًا في دالة واحدة طويلة.",
+   "duration": 26.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part2-index-p04",
+   "kicker": "القالب",
+   "kicker_en": "The template",
+   "title": "مجلّد المستودع يتكرّر بالشكل نفسه",
+   "title_en": "One shape for every repository",
+   "items": [
+    "بنية تجمع المستودعات في مكان واحد",
+    "دالة إنشاء تهيّئها كلّها دفعةً واحدة",
+    "ما نتعلّمه هنا قالب لا حالة واحدة"
+   ],
+   "narration": "الطبقة الأولى التي نفتحها هي مجلّد المستودع، وفيه نضيف ملف المستودع الأول. وهذا المجلّد نفسه سيتكرّر بالشكل نفسه مع كل مستودع جديد نضيفه لاحقًا، فما نتعلّمه هنا قالبٌ لا حالةٌ واحدة، ولهذا تُجمع المستودعات في بنية واحدة ودالة إنشاء واحدة.",
+   "duration": 25.0,
+   "reveal_at": "auto",
+   "code": "type Repositories struct {\n    Todo     *TodoRepository\n    Comment  *CommentRepository\n    Category *CategoryRepository\n}",
+   "code_caption": "من مستودع الدورة: مجلّد repository"
+  },
+  {
+   "template": "closing",
+   "id": "go-tasker-part2-index-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "نمط المستودع: الطبقات والمسؤوليات",
+   "title_en": "Repository pattern setup",
+   "byline": "الدرس التالي · نمط المستودع: الطبقات والمسؤوليات",
+   "url": "/book/go-tasker/part2/repository-pattern/",
+   "note": "Production Ready Task Management Backend in Go — Sriniously؛ الترجمة العربية: المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الدرس القادم نفتح المستودع الأول: بنية تحمل مؤشّرًا إلى الخادم، ودالة إنشاء تستقبل الخادم وتعيد البنية مهيّأة.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

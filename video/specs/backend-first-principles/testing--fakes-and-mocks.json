@@ -1,0 +1,164 @@
+{
+ "id": "backend-first-principles/testing--fakes-and-mocks",
+ "book": "backend-first-principles",
+ "title": "Stubs, fakes and mocks (البدائل الخمسة والتحقّق من الحالة)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter twenty-seven · Testing (الفصل السابع والعشرون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/testing--fakes-and-mocks.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-testing-fakes-p01",
+   "eyebrow": "الفصل السابع والعشرون · الاختبار",
+   "eyebrow_en": "Chapter twenty-seven · Testing",
+   "title": "البدائل الخمسة",
+   "title_en": "The five doubles",
+   "title_px": 84,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "خمسة أسماء يسمّيها الناس كلها موك.",
+   "stats": [
+    {
+     "value": "5",
+     "label": "أنواع: ساكن ومُجيب وجاسوس وموك ووظيفي"
+    },
+    {
+     "value": "2",
+     "label": "طريقان: الحالة أو التفاعل"
+    },
+    {
+     "value": "1",
+     "label": "قاعدة: لا بديل لشيء لا تملكه"
+    }
+   ],
+   "narration": "حين تحتاج دالّتك إلى قاعدة بيانات أو مزوّد دفع أو خدمة بريد، تعطيها شيئًا يشبه الخدمة ويتصرّف مثلها. وهذا الشيء يسمّى بديلًا، واستُعير اسمه من بدلاء المشاهد الخطرة في الأفلام. وله خمسة أنواع، والناس يسمّونها كلها موك، وهذا الخلط أصل كثير من سوء الاستخدام.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-testing-fakes-p02",
+   "kicker": "الأنواع",
+   "kicker_en": "The kinds",
+   "title": "من الساكن إلى الوظيفي",
+   "title_en": "From inert to functional",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الساكن قيمة تُمرَّر ولا تُستخدم",
+    "والمُجيب جواب ثابت، والجاسوس يسجّل",
+    "والموك شروط مكتوبة، والوظيفي تنفيذ كامل في الذاكرة"
+   ],
+   "narration": "الأنواع خمسة: البديل الساكن قيمة تُمرَّر لأن التوقيع يطلبها ولا تُستخدم، والمُجيب الذي يعطي الجواب نفسه كل مرّة، والجاسوس وهو مُجيب يسجّل ما طُلب منه، والموك الذي له شروط مكتوبة سلفًا يفشل إن لم تحدث، والبديل الوظيفي وهو تنفيذ كامل لكنه ليس للإنتاج، يحفظ في ذاكرة بدل قاعدة بيانات.",
+   "duration": 27,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-testing-fakes-p03",
+   "kicker": "الخطر",
+   "kicker_en": "The risk",
+   "title": "الحالة أم التفاعل",
+   "title_en": "State or interaction",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "اسأل: هل صارت المهمة في العمود المطلوب",
+    "أو اسأل البديل: ماذا رأى",
+    "والثاني يسقط على تغيير لا يبدّل السلوك"
+   ],
+   "narration": "في اختبار واحد لمعالج الانتقال طريقان للفحص: أن تسأل الحالة الآن، هل صارت المهمة في العمود المطلوب؟ أو أن تسأل البديل ماذا رأى، هل نُودي على النشر مرّة واحدة بحدث من نوع كذا؟ والثاني يسمّى التحقّق من التفاعل، وهو خطر لأن تغييرًا لا يبدّل السلوك من الخارج قد يوقعه: دمج حدثين في حدث واحد لا يرى المستخدم فرقه، لكن عدّ النداءات يتغيّر فيسقط الاختبار.",
+   "duration": 33,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-testing-fakes-p04",
+   "kicker": "القاعدتان",
+   "kicker_en": "The two rules",
+   "title": "افحص ما صار لا كيف صار",
+   "title_en": "Check the state, not the path",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "ولا تلجأ إلى التفاعل إلا حين يكون هو المقصود",
+    "ولا تصنع بديلًا لشيء لا تملكه",
+    "فموك المزوّد يكتب توقّعاتك أنت"
+   ],
+   "narration": "القاعدة الأولى أن تفحص ما صار عليه النظام لا كيف صار، ولا تلجأ إلى التحقّق من التفاعل إلا حين يكون هو المقصود، كالتأكّد من أن رسالة أُرسلت مرّة واحدة لا مرّتين. والثانية ألّا تصنع بديلًا لشيء لا تملكه: من يكتب موكًا لمزوّد دفع يكتب توقّعاته هو، فينجح الاختبار ويفشل الإنتاج، لأن شكل النجاح والفشل عند المزوّد لم يُختبر أصلًا.",
+   "duration": 31,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-testing-fakes-p05",
+   "kicker": "البديل",
+   "kicker_en": "The alternative",
+   "title": "غلاف تملكه أنت",
+   "title_en": "A wrapper you own",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "غلّف المزوّد في واجهة صغيرة بأنواعك",
+    "واختبرها قليلًا على بيئته التجريبية",
+    "واستخدمها في الإنتاج والاختبار"
+   ],
+   "narration": "الطريق الأفضل أن تغلّف المزوّد في واجهة صغيرة تملكها أنت، بأنواعك أنت، ثم تختبر الواجهة اختبارات قليلة على بيئة المزوّد التجريبية، وتستخدم الواجهة نفسها في الإنتاج وفي الاختبار. فتصير الحاجة إلى البديل محصورة في طبقة رقيقة، وهذا يفتح الباب إلى نواة وظيفية وقشرة: منطق نقي في الوسط لا يحتاج بديلًا، وقشرة رقيقة حوله تكلّم العالم الخارجي.",
+   "duration": 30,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-testing-fakes-p06",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "افحص الحالة، واملك الحدّ",
+   "title_en": "State first, own the boundary",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "البدائل خمسة ولها أسماء مختلفة",
+    "والتفاعل يُفحص عند الحاجة فقط",
+    "وما لا تملكه يُغلَّف بغلاف تملكه"
+   ],
+   "narration": "ما يبقى أن البدائل خمسة لا واحد، وأن الاسم الجامع يخفي فرقًا يهمّ. وافحص الحالة أولًا، ولا تسأل عن النداءات إلا حين يكون عددها هو السلوك. وما لا تملكه لا تكتب له بديلًا، بل تغلّفه في واجهة صغيرة تملكها، فتختبر عقدك لا توقّعك عن غيرك.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-testing--injection-db-and-time",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "حقن التبعيات وقاعدة البيانات والزمن",
+   "title_en": "Dependency injection, the database and time",
+   "title_px": 56,
+   "byline": "القسم التالي · حقن التبعيات وقاعدة البيانات والزمن",
+   "url": "/book/backend-first-principles/testing/injection-db-and-time/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+   "narration": "القسم التالي: ماذا تخسر حين تستبدل قاعدة البيانات، وكيف تمرّر الزمن كما تمرّر أي تبعية.",
+   "duration": 13,
+   "reveal_at": "auto"
+  }
+ ]
+}

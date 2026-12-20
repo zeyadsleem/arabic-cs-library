@@ -1,0 +1,109 @@
+{
+ "id": "go-tasker/part1--data-models",
+ "book": "go-tasker",
+ "title": "Data model creation (بناء النماذج)",
+ "head_left": "Production Ready Task Management Backend in Go (خدمة إدارة مهام جاهزة للإنتاج)",
+ "head_right": "Part 1 · Data model creation (الجزء الأول · بناء النماذج)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/go-tasker/part1--data-models.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "go-tasker-part1-data-models-p01",
+   "kicker": "ما هو النموذج",
+   "kicker_en": "What the model is",
+   "title": "بين عالمين",
+   "title_en": "Between two worlds",
+   "items": [
+    "بنية Go تقابل جدولًا حقلًا بحقل",
+    "الشيفرة تتعامل مع أنواع Go",
+    "قاعدة البيانات تتعامل مع أعمدة"
+   ],
+   "narration": "النموذج بنية Go تقابل جدولًا في قاعدة البيانات حقلًا بحقل. ووجوده يفصل عالمين: الشيفرة تتعامل مع أنواع Go، وقاعدة البيانات تتعامل مع أعمدة، والوسيط بينهما هو ما يجعل الخطأ يظهر عند البناء لا عند التشغيل.",
+   "duration": 21.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part1-data-models-p02",
+   "kicker": "الحقول المشتركة",
+   "kicker_en": "Shared fields",
+   "title": "تركيب لا وراثة",
+   "title_en": "Composition, not inheritance",
+   "items": [
+    "المعرّف ووقت الإنشاء ووقت التعديل",
+    "تجميع بدل التكرار في كل نموذج",
+    "كل نموذج يضيف ما يخصّه"
+   ],
+   "narration": "كل جدول في هذا المشروع فيه ثلاثة حقول: المعرّف ووقت الإنشاء ووقت التعديل، وبدل تكرارها في كل نموذج تُجمع في بنية واحدة تُضمَّن في غيرها. والتضمين هنا ليس وراثة بل تركيب: كل نموذج يحصل على الحقول الثلاثة ويبقى قادرًا على إضافة ما يخصّه.",
+   "duration": 26.9,
+   "reveal_at": "auto",
+   "code": "type Base struct {\n    BaseWithId\n    BaseWithCreatedAt\n    BaseWithUpdatedAt\n}",
+   "code_caption": "من مستودع الدورة: الحقول المشتركة"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part1-data-models-p03",
+   "kicker": "الأنواع المحدودة",
+   "kicker_en": "Constrained types",
+   "title": "قيم معدودة وقت البناء",
+   "title_en": "Values known at build time",
+   "items": [
+    "قيم الحالة والأولوية نصّية في القاعدة",
+    "الشيفرة لا تقبل إلّا قيمًا معروفة",
+    "خطأ البناء بدل خطأ التشغيل"
+   ],
+   "narration": "قيمتا الحالة والأولوية في قاعدة البيانات نصّيتان، لكنّ الشيفرة لا تقبل أي نص: تُعرَّف أنواع خاصة لا تحمل إلّا قيمًا معدودة معروفة وقت البناء. وهذا يحوّل خطأً كان سيظهر في وقت التشغيل، بنصّ غير معروف في عمود الحالة، إلى خطأ في وقت البناء، ويجعل قائمة القيم المسموحة مقروءة في مكان واحد.",
+   "duration": 31.9,
+   "reveal_at": "auto",
+   "code": "type Status string\n\nconst (\n    StatusDraft     Status = \"draft\"\n    StatusActive    Status = \"active\"\n    StatusCompleted Status = \"completed\"\n)",
+   "code_caption": "من مستودع الدورة: أنواع الحالة"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part1-data-models-p04",
+   "kicker": "قاعدة المؤشّرات",
+   "kicker_en": "The pointer rule",
+   "title": "القيمة أم الغياب",
+   "title_en": "Value or absence",
+   "items": [
+    "عمود لا يقبل الفراغ يصير نوع قيمة",
+    "عمود يقبل الفراغ يصير مؤشّرًا",
+    "التوسيمة تحمل اسم JSON واسم العمود"
+   ],
+   "narration": "القاعدة التي تحكم النموذج بسيطة وتُطبَّق على كل النماذج: كل عمود لا يقبل الفراغ يصير نوع قيمة، وكل عمود يقبل الفراغ يصير مؤشّرًا. والسبب أنّ القيمة الصفرية للنصّ هي نصّ فارغ وللعدد صفر، فلو استُخدم نوع قيمة لعمود يقبل الفراغ لما أمكن التمييز بين «لم يُرسَل» و«أُرسل فارغًا»، أمّا المؤشّر فقيمته الصفرية لا شيء وهي إشارة صريحة إلى الغياب.",
+   "duration": 36.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "go-tasker-part1-data-models-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "كائنات النقل والتحقّق",
+   "title_en": "DTO and validation",
+   "byline": "الدرس التالي · كائنات النقل والتحقّق",
+   "url": "/book/go-tasker/part1/dto-and-validation/",
+   "note": "Production Ready Task Management Backend in Go — Sriniously؛ الترجمة العربية: المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الدرس القادم نكتب عقود الدخل والخروج: كائنات النقل والتحقّق، عقد الإنشاء وعقد التعديل، ثم أين يُستدعى التحقّق.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

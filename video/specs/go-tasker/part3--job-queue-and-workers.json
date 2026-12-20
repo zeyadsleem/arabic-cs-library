@@ -1,0 +1,105 @@
+{
+ "id": "go-tasker/part3--job-queue-and-workers",
+ "book": "go-tasker",
+ "title": "Job queue and workers (طابور المهام والعمّال)",
+ "head_left": "Production Ready Task Management Backend in Go (خدمة إدارة مهام جاهزة للإنتاج)",
+ "head_right": "Part 3 · Job queue and workers (الجزء الثالث · طابور المهام والعمّال)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/go-tasker/part3--job-queue-and-workers.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "go-tasker-part3-job-queue-and-workers-p01",
+   "kicker": "الطابور",
+   "kicker_en": "The queue",
+   "title": "ثلاثة طوابير بأوزان",
+   "title_en": "Three weighted queues",
+   "items": [
+    "حرج بوزن ستة",
+    "افتراضي بوزن ثلاثة",
+    "منخفض لما ينتظر"
+   ],
+   "narration": "الطابور يعيش في الذاكرة المؤقتة، والخدمة تُنشئ عميلًا يدفع إليه وخادمًا يسحب منه. والرسائل تُوزَّع على ثلاثة طوابير بأوزان: حرج بوزن ستة، وافتراضي بوزن ثلاثة، ومنخفض لما يمكن أن ينتظر.",
+   "duration": 18.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part3-job-queue-and-workers-p02",
+   "kicker": "لماذا الوزن",
+   "kicker_en": "Why weights",
+   "title": "تقدّم بلا تجويع",
+   "title_en": "Priority without starvation",
+   "items": [
+    "العامل يختار الأعلى وزنًا المتاح",
+    "الحرج يتقدّم",
+    "والبقية لا تُجوَّع"
+   ],
+   "narration": "الوزن ليس عددًا عشوائيًّا: العامل الواحد يختار الطابور الأعلى وزنًا المتاح، فالرسائل الحرجة تتقدّم على غيرها دون أن تُجوّع البقية. وهذا هو الفرق بين أولوية وبين انسداد.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part3-job-queue-and-workers-p03",
+   "kicker": "العامل",
+   "kicker_en": "The worker",
+   "title": "توقيع ثابت وعمل متغيّر",
+   "title_en": "A fixed signature",
+   "items": [
+    "سياق ومهمة وخطأ اختياري",
+    "فكّ التسلسل إلى بنية الحِمل",
+    "سطر سجلّ قبل العمل"
+   ],
+   "narration": "العامل دالة توقيعها ثابت: سياق ومهمة وخطأ اختياري، وما تفعله في الداخل هو ما يحدّد نوع المهمة. تبدأ بفكّ التسلسل إلى بنية الحِمل التي عرفناها، ثم تسجّل سطرًا بالنوع والمستلم قبل العمل، وحين تفشل مهمة في الإنتاج هذا السطر هو ما يخبرك هل وصلت أصلًا.",
+   "duration": 28.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part3-job-queue-and-workers-p04",
+   "kicker": "الفشل",
+   "kicker_en": "Failure",
+   "title": "الخطأ يعود ليُعاد",
+   "title_en": "Returned to retry",
+   "items": [
+    "الخطأ يعود إلى الطابور",
+    "الإعادة تحدث بعدد المحاولات",
+    "لا فشل صامت"
+   ],
+   "narration": "إن فشل الإرسال يُعاد الخطأ إلى الطابور، فتُعاد المحاولة بعدد المرّات المحدّد، ولا يضيع الفشل صامتًا. وبهذا يكون الطابور هو من يدير الإعادة، لا حلقة في الشيفرة.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "go-tasker-part3-job-queue-and-workers-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تهيئة وحدة العمليات المجدولة",
+   "title_en": "Cron module setup",
+   "byline": "الدرس التالي · تهيئة وحدة العمليات المجدولة",
+   "url": "/book/go-tasker/part3/cron-module-setup/",
+   "note": "Production Ready Task Management Backend in Go — Sriniously؛ الترجمة العربية: المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الدرس القادم نكتب العملية المجدولة: ما تحتاجه لتبني كل شيء بنفسها، ولماذا هي عملية منفصلة.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

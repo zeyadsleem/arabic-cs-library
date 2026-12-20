@@ -1,0 +1,107 @@
+{
+ "id": "go-tasker/part4--backend-production-settings",
+ "book": "go-tasker",
+ "title": "Backend production settings (إعدادات الإنتاج في الخلفية)",
+ "head_left": "Production Ready Task Management Backend in Go (خدمة إدارة مهام جاهزة للإنتاج)",
+ "head_right": "Part 4 · Backend production settings (الجزء الرابع · إعدادات الإنتاج في الخلفية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/go-tasker/part4--backend-production-settings.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "go-tasker-part4-backend-production-settings-p01",
+   "kicker": "عقد الإعداد",
+   "kicker_en": "The config contract",
+   "title": "بنية واحدة لكل الأقسام",
+   "title_en": "One struct",
+   "items": [
+    "البيئة والخادم وقاعدة البيانات",
+    "المصادقة والذاكرة المؤقتة والتكامل",
+    "المراقبة والتخزين والجدولة"
+   ],
+   "narration": "هذه البنية هي عقد الإعداد: قسم للبيئة، وللخادم، ولقاعدة البيانات، وللمصادقة، وللذاكرة المؤقتة، وللتكامل، وللمراقبة، وللتخزين، وللجدولة. ووسم الوجوب يعني أنّ الخادم يرفض الإقلاع إن نقص قسم كامل بدل أن يعمل بنصف إعداد.",
+   "duration": 20.6,
+   "reveal_at": "auto",
+   "code": "type Config struct {\n    Primary       Primary       `koanf:\"primary\" validate:\"required\"`\n    Database      DatabaseConfig `koanf:\"database\" validate:\"required\"`\n    Auth          AuthConfig     `koanf:\"auth\" validate:\"required\"`\n}",
+   "code_caption": "من مستودع الدورة: عقد الإعداد"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part4-backend-production-settings-p02",
+   "kicker": "المحلي والإنتاج",
+   "kicker_en": "Local and production",
+   "title": "نفس المفاتيح وقيم أخرى",
+   "title_en": "Same keys, other values",
+   "items": [
+    "المتغيّرات مسطّحة محليًّا",
+    "في الإنتاج تأتي من لوحة المنصّة",
+    "الشيفرة لا تعرف الفرق"
+   ],
+   "narration": "محليًّا تُقرأ المتغيّرات من ملف، وفي الإنتاج تأتي من لوحة المنصّة. والأسماء نفسها والقارئ نفسه، فالشيفرة لا تعرف في أي بيئة تعمل، وهذا هو ما يمنع فرعًا خاصًّا بالإنتاج في الشيفرة.",
+   "duration": 19.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part4-backend-production-settings-p03",
+   "kicker": "القسم الاختياري",
+   "kicker_en": "Optional sections",
+   "title": "ما لا يلزم دائمًا",
+   "title_en": "Not always needed",
+   "items": [
+    "المراقبة والجدولة اختياريتان",
+    "باقي الأقسام لازمة",
+    "الخادم يرفض الناقص"
+   ],
+   "narration": "قسمان اختياريان: المراقبة والجدولة، لأنّ خدمة تُشغَّل للتجربة لا تحتاجهما. وما عداهما لازم، والخادم يرفض الناقص، فالإعداد الغائب يظهر عند الإقلاع لا عند أول طلب يفشل.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part4-backend-production-settings-p04",
+   "kicker": "القيم الخطرة",
+   "kicker_en": "The risky values",
+   "title": "ما يتغيّر في الإنتاج",
+   "title_en": "What changes",
+   "items": [
+    "عنوان قاعدة البيانات وكلمة مرورها",
+    "أصل الواجهة المسموح به",
+    "مستوى السجلات وتفصيلها"
+   ],
+   "narration": "القيم التي تتغيّر في الإنتاج هي الخطرة: عنوان قاعدة البيانات وكلمة مرورها، وأصل الواجهة المسموح به، ومستوى السجلات. وأصل الواجهة تحديدًا هو ما يجعل المتصفّح يقبل الردّ، ونسيانه أكثر ما يُسأل عنه بعد أول نشر.",
+   "duration": 21.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "go-tasker-part4-backend-production-settings-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "النشر على المنصّة",
+   "title_en": "Deploying on Sevalla",
+   "byline": "الدرس التالي · النشر على المنصّة",
+   "url": "/book/go-tasker/part4/deploying-on-sevalla/",
+   "note": "Production Ready Task Management Backend in Go — Sriniously؛ الترجمة العربية: المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الدرس القادم ننشر: أربع خطوات بترتيب تبعيات، وقاعدة بيانات وذاكرة مؤقتة أولًا.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

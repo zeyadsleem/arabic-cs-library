@@ -1,0 +1,105 @@
+{
+ "id": "go-tasker/part4--cron-jobs-in-production",
+ "book": "go-tasker",
+ "title": "Cron jobs in production (المهامّ المجدولة في الإنتاج)",
+ "head_left": "Production Ready Task Management Backend in Go (خدمة إدارة مهام جاهزة للإنتاج)",
+ "head_right": "Part 4 · Cron jobs in production (الجزء الرابع · المهامّ المجدولة في الإنتاج)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/go-tasker/part4--cron-jobs-in-production.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "go-tasker-part4-cron-jobs-in-production-p01",
+   "kicker": "من الملف التنفيذي",
+   "kicker_en": "From the binary",
+   "title": "ملفان لا ملف واحد",
+   "title_en": "Two binaries",
+   "items": [
+    "الخادم وبرنامج الجدولة",
+    "أمر لكل مهمة مسجّلة",
+    "لا كود إضافي للنشر"
+   ],
+   "narration": "في ملف بناء الخلفية بُنيت ثلاثة ملفات تنفيذية لا واحدًا، ومنها ملف الجدولة. ولهذا تستطيع المنصّة إنشاء عملية مجدولة أمرها ذلك الملف مع اسم المهمة، وهذا هو سبب بناء السجلّ وسطر الأوامر في الجزء الثالث: كل مهمة مسجّلة تصير أمرًا، وكل أمر يصلح لعملية مجدولة.",
+   "duration": 28.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part4-cron-jobs-in-production-p02",
+   "kicker": "الجدولة",
+   "kicker_en": "Scheduling",
+   "title": "تعبير زمني لكل مهمة",
+   "title_en": "A schedule each",
+   "items": [
+    "تقرير أسبوعي كل أسبوع",
+    "التذكيرات كل يوم",
+    "الأرشفة أسبوعيًّا أو شهريًّا"
+   ],
+   "narration": "لكل مهمة تعبير زمني: التقرير الأسبوعي كل أسبوع، والتذكيرات والتنبيهات بالمتأخرات كل يوم، والأرشفة كل أسبوع أو شهر. والتعبير يُختار في المنصّة مع حجم المورد، ثم تُنشأ العملية.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part4-cron-jobs-in-production-p03",
+   "kicker": "التشغيل اليدوي",
+   "kicker_en": "Run now",
+   "title": "لا تنتظر الموعد",
+   "title_en": "No waiting",
+   "items": [
+    "تشغيل فوري من القائمة",
+    "الأثر يظهر في السجلّ",
+    "التجربة قبل الموعد الأول"
+   ],
+   "narration": "بعد إنشاء أول عملية تظهر في القائمة، ويمكن تشغيلها يدويًّا للتجربة بدل انتظار الموعد. وهذا مهمّ لأنّ أول تشغيل للمهمة هو ما يكشف خطأ الإعداد، ولا يصحّ أن يُكتشف بعد يوم كامل.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part4-cron-jobs-in-production-p04",
+   "kicker": "ما يُراقب",
+   "kicker_en": "What to watch",
+   "title": "عملية صامتة لا تعني نجاحًا",
+   "title_en": "Silence is not success",
+   "items": [
+    "سطر لكل تنفيذ",
+    "الفشل يعود في السجلّ",
+    "تنبيه على الغياب لا على الخطأ فقط"
+   ],
+   "narration": "العملية المجدولة لا تُراقب كالخادم: لا طلبات لها ولا زمن استجابة. ولهذا يُراقب أثرها في السجلّ، سطر لكل تنفيذ، وتنبيه على غياب التنفيذ لا على الخطأ وحده، لأنّ عمليةً لم تعمل أصلًا لا تُنتج خطأً.",
+   "duration": 21.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "go-tasker-part4-cron-jobs-in-production-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المراقبة ومراجعة المشروع",
+   "title_en": "Observability and final review",
+   "byline": "الدرس التالي · المراقبة ومراجعة المشروع",
+   "url": "/book/go-tasker/part4/observability-and-final-review/",
+   "note": "Production Ready Task Management Backend in Go — Sriniously؛ الترجمة العربية: المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الدرس القادم نقرأ لوحة المراقبة والسجلّات، ثم نراجع ما بُني في الدورة كلها.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

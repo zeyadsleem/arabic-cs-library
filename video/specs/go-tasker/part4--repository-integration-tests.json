@@ -1,0 +1,107 @@
+{
+ "id": "go-tasker/part4--repository-integration-tests",
+ "book": "go-tasker",
+ "title": "Todo repository integration tests (اختبار إنشاء المهمة)",
+ "head_left": "Production Ready Task Management Backend in Go (خدمة إدارة مهام جاهزة للإنتاج)",
+ "head_right": "Part 4 · Todo repository integration tests (الجزء الرابع · اختبار إنشاء المهمة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/go-tasker/part4--repository-integration-tests.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "go-tasker-part4-repository-integration-tests-p01",
+   "kicker": "حالة كاملة",
+   "kicker_en": "A full case",
+   "title": "ثلاث خطوات في حالة واحدة",
+   "title_en": "Three steps",
+   "items": [
+    "معرّف مستخدم وتاريخ وحِمل",
+    "نداء واحد إلى المستودع",
+    "تحقّق من كل حقل"
+   ],
+   "narration": "الحالة الكاملة تُقرأ بثلاث خطوات: معرّف مستخدم وتاريخ استحقاق وحِمل كامل، ثم نداء واحد إلى المستودع، ثم تحقّقات على كل حقل. وهذا الترتيب هو ما يجعل فشل الاختبار يقول أي خطوة سقطت.",
+   "duration": 20.0,
+   "reveal_at": "auto",
+   "code": "payload := &todo.CreateTodoPayload{\n    Title:    \"Test Todo\",\n    Priority: testing_pkg.Ptr(todo.PriorityHigh),\n    DueDate:  &dueDate,\n}",
+   "code_caption": "من مستودع الدورة: حِمل الحالة"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part4-repository-integration-tests-p02",
+   "kicker": "التحقّقات",
+   "kicker_en": "The assertions",
+   "title": "لا خطأ أولًا",
+   "title_en": "No error first",
+   "items": [
+    "التحقّق من الخطأ قبل غيره",
+    "ثم من الكائن ووجوده",
+    "ثم من كل قيمة"
+   ],
+   "narration": "أوّل تحقّق هو عدم وجود خطأ، لأنّ الاستمرار بعد فشل الإنشاء يعني التحقّق من كائن غير موجود. ثم يُتحقّق من أنّ الكائن ليس فارغًا، ثم من كل قيمة على حدة: المعرّف والمستخدم والعنوان والحالة.",
+   "duration": 21.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part4-repository-integration-tests-p03",
+   "kicker": "القيم الافتراضية",
+   "kicker_en": "Defaults",
+   "title": "ما وضعته القاعدة",
+   "title_en": "What the database set",
+   "items": [
+    "الحالة مسوّدة إن لم تُرسل",
+    "وقت الإكمال غائب",
+    "طوابع الوقت صحيحة"
+   ],
+   "narration": "الحالة في الحالة الجديدة مسوّدة، ووقت الإكمال غائب، وطوابع الوقت صحيحة. وهذه التحقّقات تختبر ما وضعته قاعدة البيانات لا ما أرسله الاختبار، وهذا هو الفرق بين اختبار يستحقّ اسمه واختبار يكرّر مدخلاته.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part4-repository-integration-tests-p04",
+   "kicker": "لماذا تكاملية",
+   "kicker_en": "Why integration",
+   "title": "القاعدة هي الحكم",
+   "title_en": "The database decides",
+   "items": [
+    "الاستعلام الحقيقي يُنفَّذ",
+    "المخطّط الحقيقي يُختبر",
+    "خطأ الترحيل يظهر هنا"
+   ],
+   "narration": "الاختبار ينفّذ الاستعلام الحقيقي على المخطّط الحقيقي، فخطأ الترحيل أو القيد يظهر هنا لا في الإنتاج. وهذا هو ما لا يعطيه اختبار وهمي مهما كُتب بعناية.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "go-tasker-part4-repository-integration-tests-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "اختبار بقية دوال المستودع",
+   "title_en": "Testing remaining repository methods",
+   "byline": "الدرس التالي · اختبار بقية دوال المستودع",
+   "url": "/book/go-tasker/part4/remaining-repository-tests/",
+   "note": "Production Ready Task Management Backend in Go — Sriniously؛ الترجمة العربية: المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الدرس القادم نكمل بقية دوال المستودع: التعديل والحذف والقوائم، وكل حالة على حدة.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

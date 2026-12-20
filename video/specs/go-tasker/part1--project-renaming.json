@@ -1,0 +1,107 @@
+{
+ "id": "go-tasker/part1--project-renaming",
+ "book": "go-tasker",
+ "title": "Project renaming and setup (إعادة تسمية المشروع وتهيئته)",
+ "head_left": "Production Ready Task Management Backend in Go (خدمة إدارة مهام جاهزة للإنتاج)",
+ "head_right": "Part 1 · Project renaming and setup (الجزء الأول · إعادة تسمية المشروع وتهيئته)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/go-tasker/part1--project-renaming.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "go-tasker-part1-project-renaming-p01",
+   "kicker": "المشكلة",
+   "kicker_en": "The problem",
+   "title": "الاسم القديم في كل مكان",
+   "title_en": "The old name everywhere",
+   "items": [
+    "أسماء الحزم ومسارات الاستيراد",
+    "متغيّرات البيئة والسجلّات",
+    "خلط الخدمتين عند النشر"
+   ],
+   "narration": "المشروع المنسوخ ما زال يحمل اسم المشروع الأساسي في كل مكان: في أسماء الحزم، وفي متغيّرات البيئة، وفي مسارات الاستيراد. ولو تُرك على حاله لاختلط الاسم في السجلّات وفي أدوات المراقبة، ولصعب تمييز الخدمتين عند النشر.",
+   "duration": 22.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part1-project-renaming-p02",
+   "kicker": "المرحلتان",
+   "kicker_en": "Two stages",
+   "title": "استبدال ثم استبدال",
+   "title_en": "Replace, then replace again",
+   "items": [
+    "تثبيت حزم TypeScript أولًا",
+    "البحث عن الاسم بحالتيه واستبداله",
+    "إعادة التثبيت بعد إصلاح ملفات الحزم"
+   ],
+   "narration": "تبدأ إعادة التسمية بتثبيت حزم TypeScript، ثم بحث عن الاسم القديم واستبداله بالاسم الجديد في المستودع كلّه، ثم تكرار البحث عن الشكل المكتوب بحروف كبيرة. والتكرار ضروري لأنّ الاستبدال الحسّاس لحالة الأحرف لا يلتقط الصيغتين معًا، وبعض أسماء الحزم مكتوبة بالصيغتين.",
+   "duration": 25.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part1-project-renaming-p03",
+   "kicker": "بعد التسمية",
+   "kicker_en": "After the rename",
+   "title": "اسم المشروع قبل الاسم الخاص",
+   "title_en": "Project name first",
+   "items": [
+    "كل حزمة مشتركة تحمل اسم المشروع قبل اسمها",
+    "استحالة الخلط بينها وبين حزمة من مشروع آخر",
+    "الشكل النهائي واضح في ملفات الحزم"
+   ],
+   "narration": "الشكل النهائي واضح في ملفات الحزم: كل حزمة مشتركة تحمل اسم المشروع قبل اسمها الخاص، فيصير مستحيلًا الخلط بينها وبين حزمة من مشروع آخر. وبعد الاستبدال تظهر أخطاء في هذه الملفات، فيصلحها المؤلف واحدًا واحدًا ثم يعيد التثبيت ليعيد بناء ما تغيّر من مسارات.",
+   "duration": 27.5,
+   "reveal_at": "auto",
+   "code": "\"name\": \"@tasker/openapi\"\n\"name\": \"@tasker/zod\"\n\"name\": \"@tasker/emails\"",
+   "code_caption": "أسماء الحزم بعد إعادة التسمية"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part1-project-renaming-p04",
+   "kicker": "الدرس العملي",
+   "kicker_en": "The practical lesson",
+   "title": "الفحص هو التشغيل",
+   "title_en": "The test is running it",
+   "items": [
+    "نصوص في الملفات، تعالجها الأداة النصية",
+    "أسماء حزم، تظهر في ملفات الحزم",
+    "مسارات على القرص، لا تظهر إلّا عند التشغيل"
+   ],
+   "narration": "إعادة التسمية ليست عملًا شكليًّا، لأنّ الاسم يتكرّر في ثلاثة أماكن مختلفة الطبائع: نصوص في الملفات، وأسماء حزم، ومسارات على القرص. والأداة النصية تعالج الأول، والثاني يظهر في ملفات الحزم، والثالث لا يظهر إلّا عند التشغيل حين يفشل الأمر لأنّ مجلّد الخادم ما زال باسمه القديم.",
+   "duration": 28.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "go-tasker-part1-project-renaming-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "إعداد متغيّرات البيئة",
+   "title_en": "Environment configuration",
+   "byline": "الدرس التالي · إعداد متغيّرات البيئة",
+   "url": "/book/go-tasker/part1/environment-configuration/",
+   "note": "Production Ready Task Management Backend in Go — Sriniously؛ الترجمة العربية: المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الدرس القادم نضبط متغيّرات البيئة: كل ما يحتاجه الخادم قبل أن يعمل، من قاعدة البيانات والذاكرة المؤقتة إلى مفاتيح المصادقة والبريد والمراقبة.",
+   "reveal_at": "auto",
+   "duration": 14.4
+  }
+ ]
+}

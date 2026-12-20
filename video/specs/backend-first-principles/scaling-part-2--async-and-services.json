@@ -1,0 +1,164 @@
+{
+ "id": "backend-first-principles/scaling-part-2--async-and-services",
+ "book": "backend-first-principles",
+ "title": "Background jobs, queues and service boundaries (ما لا يحتاج أن ينتظر)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter twenty-two · Scaling, part two (الفصل الثاني والعشرون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/scaling-part-2--async-and-services.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-scaling-async-p01",
+   "eyebrow": "الفصل الثاني والعشرون · التوسيع، الجزء الثاني",
+   "eyebrow_en": "Chapter twenty-two · Scaling, part two",
+   "title": "ما لا يحتاج أن ينتظر",
+   "title_en": "What need not wait",
+   "title_px": 84,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "أي جزء من الطلب يحتاج المستخدم أن ينتظره فعلًا؟",
+   "stats": [
+    {
+     "value": "3",
+     "label": "خطوات في مسار الدعوة"
+    },
+    {
+     "value": "1",
+     "label": "طابور يفصل النيّة عن التنفيذ"
+    },
+    {
+     "value": "4",
+     "label": "شروط لطابور إنتاجي"
+    }
+   ],
+   "narration": "السؤال الذي يفتح هذا الدرس: أي جزء من الطلب يحتاج المستخدم أن ينتظره فعلًا؟ في مسار الدعوة بالبريد، يُنشئ الخادم صفًّا للدعوة بحالة معلّقة، ثم يطلب من مزوّد البريد أن يرسل الرسالة، ثم يردّ على المستخدم. والمستخدم ينتظر كل هذا، مع أن الرسالة نفسها لا تخصّه: هو لا يقرأها، بل المدعوّ.",
+   "duration": 28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-scaling-async-p02",
+   "kicker": "الأسوأ",
+   "kicker_en": "The worst part",
+   "title": "فشل غيرك يُفشل طلبك",
+   "title_en": "A stranger's failure fails you",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "فشل المزوّد الخارجي يُفشل الطلب كله",
+    "فيرى المستخدم خطأً ولا شيء محفوظ",
+    "مع أن الدعوة كانت صحيحة"
+   ],
+   "narration": "الأسوأ أن فشل المزوّد الخارجي يُفشل الطلب كله، فيرى المستخدم خطأً ولا شيء محفوظ، مع أن الدعوة كانت صحيحة. وهذا خلط بين شيئين: عمل يملكه نظامك ويجب أن ينجح، وعمل يعتمد على طرف آخر قد يتأخّر أو يسقط، ولا يصحّ أن يتوقّف عليه ما هو صحيح في نظامك.",
+   "duration": 27,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-scaling-async-p03",
+   "kicker": "الحلّ",
+   "kicker_en": "The fix",
+   "title": "افصل النيّة عن التنفيذ",
+   "title_en": "Separate the intent",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "سجّل الدعوة وانشر مهمّة في طابور",
+    "وأعدّ الردّ فورًا",
+    "وعمّال يقرؤون وينفّذون ويعيدون المحاولة"
+   ],
+   "narration": "الحلّ أن تفصل النيّة عن التنفيذ: سجّل الدعوة في قاعدة البيانات، وانشر مهمّة في طابور، ثم أعدّ الردّ فورًا. وهناك عمّال يقرؤون الطابور وينفّذون المهمّة، ويستطيعون إعادة المحاولة عند الفشل، وتأخيرها بفاصل متزايد بدل أن يطرقوا المزوّد كل ثانية. فصار المستخدم ينتظر ما يخصّه، والعمل الذي لا يخصّه يجري في مكان آخر.",
+   "duration": 28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-scaling-async-p04",
+   "kicker": "الشروط",
+   "kicker_en": "The conditions",
+   "title": "طابور يُعتمد عليه",
+   "title_en": "A queue you can trust",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "يحفظ المهمّة على قرص",
+    "ويعرف متى تُعدّ منجزة، ويعيد ما لم يُؤكَّد",
+    "وله مكان لما فشل مرارًا ليفحصه إنسان"
+   ],
+   "narration": "للطابور شروط إن أردت أن تعتمد عليه في الإنتاج: أن يحفظ المهمّة على قرص، وأن يعرف متى تُعدّ منجزة، وأن يعيد ما لم يُؤكَّد، وأن يكون له مكان تُوضع فيه المهامّ التي فشلت مرّات كثيرة ليفحصها إنسان. وطابور في الذاكرة بلا هذه الشروط يبدو سريعًا حتى يُعاد تشغيل الخدمة، فتضيع المهامّ التي كانت فيه.",
+   "duration": 29,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-scaling-async-p05",
+   "kicker": "النمط نفسه",
+   "kicker_en": "The same pattern",
+   "title": "حذف الحساب، ومعالجة الفيديو",
+   "title_en": "Deleting, transcoding",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "حذف الحساب يعني جداول كثيرة",
+    "فالانتظار طويل والفشل في المنتصف وارد",
+    "والأفضل تعليمه كمحذوف ثم العمل في الخلفية"
+   ],
+   "narration": "النمط نفسه في مواضع أخرى. حذف الحساب مثال: للمستخدم جداول كثيرة، وحذفها كلها داخل الطلب يعني انتظارًا طويلًا واحتمال فشل في منتصفه. والأفضل أن يُعلَّم الحساب كمحذوف، ويُعاد الردّ بسرعة، ثم تُنفّذ عملية الحذف في الخلفية مع إمكانية إعادة المحاولة. ومثله معالجة الفيديو بعد رفع الملف، وإرسال التقارير، ومزامنة البيانات مع خدمة خارجية.",
+   "duration": 29,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-scaling-async-p06",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "ما ينتظره المستخدم",
+   "title_en": "What the user waits for",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "اسأل: هل هذا العمل يخصّه",
+    "واحفظ النيّة قبل أن تنفّذ",
+    "واجعل الطابور يحفظ ويعيد ويُفرز"
+   ],
+   "narration": "ما يبقى سؤال واحد يُطرح على كل خطوة في المسار: هل يحتاج المستخدم أن ينتظرها؟ وما لا يحتاج يُسجَّل كنيّة ثم يُنفَّذ في الخلفية بطابور يحفظ ويعيد ويُخرج ما فشل مرارًا. بهذا لا يصير فشل طرف آخر خطأً في نظامك.",
+   "duration": 23,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-scaling-async-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الحجم المناسب: التوسيع التلقائي والدوال",
+   "title_en": "Autoscaling, serverless and where to start",
+   "title_px": 56,
+   "byline": "القسم التالي · الحجم المناسب: التوسيع التلقائي والدوال",
+   "url": "/book/backend-first-principles/scaling-part-2/autoscaling-and-serverless/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي: كم نواة وكم ذاكرة؟ وكيف يتّبع الحجم الحمل بدل أن يُقدَّر بالتخمين.",
+   "duration": 13,
+   "reveal_at": "auto"
+  }
+ ]
+}

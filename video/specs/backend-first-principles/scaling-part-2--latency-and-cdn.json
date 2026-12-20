@@ -1,0 +1,164 @@
+{
+ "id": "backend-first-principles/scaling-part-2--latency-and-cdn",
+ "book": "backend-first-principles",
+ "title": "Latency, CDN and edge computing (الزمن لا يُخترق: الكاش عند الحافّة)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter twenty-two · Scaling, part two (الفصل الثاني والعشرون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/scaling-part-2--latency-and-cdn.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-scaling-cdn-p01",
+   "eyebrow": "الفصل الثاني والعشرون · التوسيع، الجزء الثاني",
+   "eyebrow_en": "Chapter twenty-two · Scaling, part two",
+   "title": "الزمن لا يُخترق",
+   "title_en": "Latency cannot be beaten",
+   "title_px": 84,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "قبل أن ينفّذ خادمك سطرًا، يكون الطلب قد قطع مسافة.",
+   "stats": [
+    {
+     "value": "200",
+     "label": "ألف كيلومتر في الثانية"
+    },
+    {
+     "value": "100ms",
+     "label": "حدّ أدنى لا يُوفَّر برمجيًّا"
+    },
+    {
+     "value": "3",
+     "label": "أشياء تكسبها من الحافّة"
+    }
+   ],
+   "narration": "سرعة الضوء سقف لا يُتجاوز: الضوء داخل الألياف يسير بحدود مئتي ألف كيلومتر في الثانية، والمسافة بين قارة وقارة قد تبلغ عشرين ألف كيلومتر ذهابًا وإيابًا، أي عُشر الثانية كحدّ أدنى لا يوفّره أي تحسين برمجي. ثم يُضاف إلى ذلك وقت المعالجة.",
+   "duration": 24,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-scaling-cdn-p02",
+   "kicker": "ما لا يُحلّ",
+   "kicker_en": "What cannot be fixed",
+   "title": "السفر لا الحساب",
+   "title_en": "Travel, not compute",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الزمن الكلّي لمستخدم بعيد يغلب عليه السفر",
+    "فلا يُحلّ بسرعة أكبر في الخادم",
+    "بل بتقريب المعلومة منه"
+   ],
+   "narration": "الزمن الكلّي لمستخدم بعيد يغلب عليه السفر لا الحساب، ولهذا لا يُحلّ بمزيد من السرعة في الخادم: قد تُضاعف سرعة المعالجة فتوفّر أجزاء من الثانية، بينما يبقى عُشر الثانية في الطريق. والقرار الصحيح أن تقرّب المعلومة من المستخدم بدل أن تقرّب منه القوة الحسابية.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-scaling-cdn-p03",
+   "kicker": "الحلّ",
+   "kicker_en": "The fix",
+   "title": "عُقد قريبة من المستخدم",
+   "title_en": "Nodes near the user",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "المحتوى الثابت يُخدم من عقدة قريبة",
+    "فيصير الزمن عشرات الملّي ثانية",
+    "والأصل يتلقّى طلبات أقلّ"
+   ],
+   "narration": "الحلّ شبكة توزيع ذات عُقد في مدن كثيرة، تخدم المحتوى الثابت من عقدة قريبة، فيصير الزمن عشرات الملّي ثانية بدل مئات. والمكسب ليس في الزمن وحده: الأصل يتلقّى طلبات أقلّ، فالنسخ التي تخدمه أخفّ حملًا، وحركة الخروج من الشبكة أرخص، والذروة تتبدّد على العُقد، وهي أيضًا تمتصّ جزءًا من هجمات الإغراق.",
+   "duration": 28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-scaling-cdn-p04",
+   "kicker": "الإبطال",
+   "kicker_en": "Invalidation",
+   "title": "كيف تعرف العُقدة أن القديم قديم",
+   "title_en": "How a node learns",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "مدّة صلاحية تخدم حتى تنتهي ثم تسأل الأصل",
+    "أو إبطال صريح عند النشر",
+    "أو اسم الملف يحمل بصمة محتواه"
+   ],
+   "narration": "المشكلة الحقيقية في التخزين المؤقّت ليست التخزين بل الإبطال: كيف تعرف العُقدة أن ما خزّنته صار قديمًا؟ الجواب الأول مدّة صلاحية: تخدم العُقدة النسخة المحفوظة حتى تنتهي مدّتها ثم تسأل الأصل. والثاني إبطال صريح عند النشر. وفي المحتوى الذي يتغيّر مع كل إصدار طريقة أنظف: أن يحمل اسم الملف بصمة محتواه، فيصير كل إصدار عنوانًا جديدًا.",
+   "duration": 30,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-scaling-cdn-p05",
+   "kicker": "الحافّة",
+   "kicker_en": "The edge",
+   "title": "منطق عند العُقدة وحدود",
+   "title_en": "Logic at the node, and its limits",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "تحقّق من رمز أو إعادة توجيه أو تخصيص بسيط",
+    "بذاكرة صغيرة ووقت تنفيذ محدود",
+    "ولا حالة تعيش بين الطلبات"
+   ],
+   "narration": "الخطوة التالية أن تُنقل قطعة من المنطق نفسه إلى العُقدة: تحقّق من رمز، أو إعادة توجيه، أو تخصيص بسيط، بدل أن يسافر الطلب إلى الأصل. لكن للموارد عند الحافّة حدودًا: ذاكرة صغيرة، ووقت تنفيذ محدود، ولا حالة تعيش بين الطلبات، ولا اتصالات طويلة العمر. لذلك تُستعمل لما يناسبها، ويبقى الأصل صاحب القرار في كل ما يحتاج بيانات كاملة.",
+   "duration": 31,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-scaling-cdn-p06",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "قرّب المعلومة",
+   "title_en": "Move the data closer",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "المسافة سقف لا يوفّره تحسين",
+    "والعُقدة القريبة تعطي الزمن والحمل",
+    "والإبطال هو ما يجب أن يُحسم أولًا"
+   ],
+   "narration": "ما يبقى أن الزمن الذي يغلبه السفر لا يُحلّ في الشيفرة بل في المكان، وأن الحافّة تعطي زمنًا وحملًا وكلفة خروج أقل، وأن سؤال الإبطال هو أول ما يجب أن يُحسم قبل أن يُوضع أي شيء على الحافّة.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-scaling-cdn-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "ما لا يحتاج أن ينتظر",
+   "title_en": "Background jobs, queues and service boundaries",
+   "title_px": 56,
+   "byline": "القسم التالي · ما لا يحتاج أن ينتظر",
+   "url": "/book/backend-first-principles/scaling-part-2/async-and-services/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+   "narration": "بعض العمل لا يحتاج أن ينتظر أحدًا. القسم التالي يخرج ما لا يحتاج نتيجة فورية إلى طوابير وخدمات خلفية، ويقف عند حدّ الخدمة الواحدة.",
+   "duration": 15,
+   "reveal_at": "auto"
+  }
+ ]
+}

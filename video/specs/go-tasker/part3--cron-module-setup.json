@@ -1,0 +1,107 @@
+{
+ "id": "go-tasker/part3--cron-module-setup",
+ "book": "go-tasker",
+ "title": "Cron module setup (تهيئة وحدة العمليات المجدولة)",
+ "head_left": "Production Ready Task Management Backend in Go (خدمة إدارة مهام جاهزة للإنتاج)",
+ "head_right": "Part 3 · Cron module setup (الجزء الثالث · تهيئة وحدة العمليات المجدولة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/go-tasker/part3--cron-module-setup.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "go-tasker-part3-cron-module-setup-p01",
+   "kicker": "ما تحتاجه",
+   "kicker_en": "What it needs",
+   "title": "تبني كل شيء بنفسها",
+   "title_en": "It builds its own world",
+   "items": [
+    "الإعدادات والسجلّ وقاعدة البيانات",
+    "الذاكرة المؤقتة والمستودعات",
+    "الحاوية تحمل ما تحتاجه فعلًا"
+   ],
+   "narration": "الخادم يُنشأ مرة واحدة ويعيش، أمّا العملية المجدولة فتعمل دقائق ثم تنتهي، فتحتاج أن تبني كل ما يحتاجه الخادم بنفسها: الإعدادات، والسجلّ، وقاعدة البيانات، والذاكرة المؤقتة، والمستودعات.",
+   "duration": 16.9,
+   "reveal_at": "auto",
+   "code": "type JobContext struct {\n    Config       *config.Config\n    Server       *server.Server\n    JobClient    *asynq.Client\n    Repositories *repository.Repositories\n}",
+   "code_caption": "من مستودع الدورة: حاوية العملية المجدولة"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part3-cron-module-setup-p02",
+   "kicker": "الحاوية",
+   "kicker_en": "The context",
+   "title": "لا معالجات ولا وسائط",
+   "title_en": "No HTTP at all",
+   "items": [
+    "الإعدادات لتعرف متى تُرسل",
+    "عميل الطابور لدفع الرسائل",
+    "المستودعات للقراءة"
+   ],
+   "narration": "الحاوية ليست نسخة من الخادم: هي ما تحتاجه المهمة المجدولة فعلًا. الإعدادات لتعرف كم ساعة قبل الاستحقاق تُرسل التذكيرات وكم حجم الدفعة، وعميل الطابور لدفع مهامّ البريد، والمستودعات للقراءة. ولا تحتوي معالجات ولا وسائط، لأنّ لا طلب هنا.",
+   "duration": 23.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part3-cron-module-setup-p03",
+   "kicker": "التكرار",
+   "kicker_en": "Duplication",
+   "title": "الترتيب نفسه مرّتين",
+   "title_en": "Same order, twice",
+   "items": [
+    "البناء بالترتيب الذي يبنيه به الخادم",
+    "التكرار مقصود",
+    "دورة حياة مختلفة لكل عملية"
+   ],
+   "narration": "دالة الإنشاء تبني كل ذلك بالترتيب نفسه الذي يبنيه به الخادم. والتكرار هنا مقصود: العمليتان مستقلّتان، ولكل منهما دورة حياة مختلفة، فلا يصحّ أن تعتمد إحداهما على الأخرى في التشغيل.",
+   "duration": 18.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part3-cron-module-setup-p04",
+   "kicker": "لماذا منفصلة",
+   "kicker_en": "Why separate",
+   "title": "لا تعيش في خادم الويب",
+   "title_en": "Not inside the web server",
+   "items": [
+    "إعادة تشغيل الخادم لا تُلغي الجدولة",
+    "فشل الجدولة لا يوقف الخدمة",
+    "كل واحدة تُنشر وتُراقب وحدها"
+   ],
+   "narration": "لماذا عملية منفصلة؟ لأنّ جدولة شيء يعمل كل يوم لا تحتاج أن تعيش في خادم الويب: لو وُضعت داخله لأُعيد تشغيلها مع كل نشر، ولأوقف فشلٌ في مهمة مجدولة خدمةً لا علاقة لها به. وبهذا يُنشر كل جزء ويُراقب وحده.",
+   "duration": 25.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "go-tasker-part3-cron-module-setup-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مهام التذكير والتنبيه بالمتأخرات",
+   "title_en": "Reminder and overdue notification jobs",
+   "byline": "الدرس التالي · مهام التذكير والتنبيه بالمتأخرات",
+   "url": "/book/go-tasker/part3/notification-jobs/",
+   "note": "Production Ready Task Management Backend in Go — Sriniously؛ الترجمة العربية: المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الدرس القادم نكتب مهمة التذكير نفسها: تقرأ ما يستحقّ قريبًا، وتدفع رسالة لكل مهمة، وتلخّص لكل مستخدم.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

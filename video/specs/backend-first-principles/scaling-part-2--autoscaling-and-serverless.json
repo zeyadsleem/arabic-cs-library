@@ -1,0 +1,183 @@
+{
+ "id": "backend-first-principles/scaling-part-2--autoscaling-and-serverless",
+ "book": "backend-first-principles",
+ "title": "Autoscaling, serverless and where to start (الحجم المناسب: التوسيع التلقائي والدوال)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter twenty-two · Scaling, part two (الفصل الثاني والعشرون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/scaling-part-2--autoscaling-and-serverless.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-scaling-auto-p01",
+   "eyebrow": "الفصل الثاني والعشرون · التوسيع، الجزء الثاني",
+   "eyebrow_en": "Chapter twenty-two · Scaling, part two",
+   "title": "الحجم المناسب",
+   "title_en": "Sizing it right",
+   "title_px": 84,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "الفائض يُخفى: لا خطأ ولا شكوى، فقط فاتورة أكبر.",
+   "stats": [
+    {
+     "value": "2",
+     "label": "اتجاهان للخطأ"
+    },
+    {
+     "value": "2",
+     "label": "حدّان للتوسيع التلقائي"
+    },
+    {
+     "value": "1",
+     "label": "بدء بارد"
+    }
+   ],
+   "narration": "كل نشر يبدأ بقرار حجم: كم نواة وكم ذاكرة. والقرار يُخطئ في اتجاهين. إن قدّرت أقلّ مما يحتاج حملك، فأول ذروة تُسقط الخادم أو تُبطئه حتى يغادر المستخدمون. وإن قدّرت أكثر، دفعت ثمن سعة لم تُستخدم. والمفارقة أن الفائض يُخفى: لا خطأ في السجلات، ولا شكوى من مستخدم، فقط فاتورة أكبر.",
+   "duration": 28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-scaling-auto-p02",
+   "kicker": "التوسيع التلقائي",
+   "kicker_en": "Autoscaling",
+   "title": "يتفاعل ولا يتوقّع",
+   "title_en": "It reacts, it does not predict",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "يُحدّد أقلّ عدد نسخ وأكثرها",
+    "ويضيف بعد أن يرى الحمل",
+    "والنسخة تحتاج وقتًا حتى تُقلع"
+   ],
+   "narration": "التوسيع التلقائي يحاول أن يجعل الحجم يتبع الحمل: تُحدّد أقلّ عدد نسخ وأكثرها، ومقياسًا يُراقب، فيُضاف أو يُزال بحسبه. لكنه يتفاعل ولا يتوقّع: يضيف النسخة بعد أن يرى الحمل، والنسخة تحتاج وقتًا حتى تُقلع وتصير جاهزة، وقد تكون الذروة انتهت قبل ذلك.",
+   "duration": 24,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-scaling-auto-p03",
+   "kicker": "الحدّان",
+   "kicker_en": "The two bounds",
+   "title": "أقلّ لهامش وأكثر لسقف",
+   "title_en": "A floor and a ceiling",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الأقلّ ليبقى لديك هامش",
+    "والأكثر لأن التوسيع بلا سقف يحوّل خطأً إلى فاتورة",
+    "والإقلاع البطيء يناسب المنحنيات التدريجية"
+   ],
+   "narration": "لذلك يُضبط بحدّين: الأقلّ ليبقى لديك هامش، والأكثر لأن التوسيع بلا سقف يحوّل خطأً برمجيًّا إلى فاتورة. ويُضاف إلى ذلك أن الإقلاع البطيء يجعل التوسيع التلقائي أنفع للمنحنيات التدريجية منه للقفزات المفاجئة، فالذروة الحادّة تصل قبل النسخة.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-scaling-auto-p04",
+   "kicker": "الدوال",
+   "kicker_en": "Functions",
+   "title": "تدفع مقابل التنفيذ وحده",
+   "title_en": "You pay for the run",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "تكتب دالّة وتُشغّلها المنصّة عند كل طلب",
+    "وحين لا يأتي طلب لا تدفع شيئًا",
+    "والثمن زمن إقلاع قبل أول طلب"
+   ],
+   "narration": "الخطوة الأبعد أن تنسى الخادم أصلًا: تكتب دالّة، وتُشغّلها المنصّة عند كل طلب، وتدفع مقابل وقت التنفيذ وحده. وحين لا يأتي طلب، لا تدفع شيئًا. والثمن زمن إقلاع: المنصّة تحتاج أن تجهّز بيئة تشغيل قبل أول طلب، وهذا ما يُسمّى بدء التشغيل البارد، ويتراوح بين أجزاء من الثانية ومئات الملّي ثانية.",
+   "duration": 28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-scaling-auto-p05",
+   "kicker": "حدودها",
+   "kicker_en": "Its limits",
+   "title": "لا حالة ولا اتصال دائم",
+   "title_en": "No state, no long connection",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "لا حالة تعيش بين الطلبات",
+    "ولا اتصالات طويلة العمر",
+    "فلا تُغني عن خادم دائم حين تحتاج ذلك"
+   ],
+   "narration": "للدوال حدود أخرى: لا حالة تعيش بين الطلبات، ولا اتصالات طويلة العمر، ولا مكان لبياناتك إلا مخزن خارجي مُدار. فهي مناسبة للعمل المتقطّع والمهامّ الصغيرة، ولا تُغني عن خادم دائم حين تحتاج حالة أو اتصالًا مستمرًّا. ومن استعملها حيث تحتاج ذلك وجد نفسه يبني الحالة في مكان آخر ويعيدها مع كل طلب.",
+   "duration": 28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-scaling-auto-p06",
+   "kicker": "الترتيب",
+   "kicker_en": "The order",
+   "title": "ابدأ بالقياس لا بالتخمين",
+   "title_en": "Start from measurement",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "لا تعرف أي طبقة تُبطئك قبل سجلاتك ومقاييسك",
+    "والتوسيع العمودي أبسط من الأفقي",
+    "فكبّر رأسيًّا حتى تقترب من السقف"
+   ],
+   "narration": "يختم المؤلف بسؤال الترتيب: بماذا تبدأ؟ الجواب: بالقياس. لا تعرف أي طبقة تُبطئك قبل أن ترى سجلاتك ومقاييسك وتتبّعك، وبعدها فقط تعرف هل تضيف ذاكرة، أم فهرسًا، أم نسخة قراءة، أم كاشًا. ولأن التوسيع العمودي أبسط بكثير من الأفقي، فالبداية الطبيعية أن تكبر رأسيًّا حتى تقترب من السقف، ثم تتوسّع أفقيًّا حين تظهر الحاجة.",
+   "duration": 29,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-scaling-auto-p07",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "الحجم قرار له ثمنان",
+   "title_en": "Sizing has two prices",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "النقص يُسقط، والفائض يُخفى في الفاتورة",
+    "والتوسيع التلقائي يتفاعل لا يتوقّع",
+    "والقياس يسبق كل قرار"
+   ],
+   "narration": "ما يبقى أن الحجم قرار له ثمنان: ثمن نقص يراه المستخدم، وثمن فائض لا يراه أحد إلا في الفاتورة. وأن التوسيع التلقائي يعالج التفاعل لا التوقّع، وأن البدء بالقياس ثم بالتكبير الرأسي أبسط طريق إلى نظام يعمل بلا تعقيد موزّع مبكّر.",
+   "duration": 24,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-scaling-auto-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التزامن ليس التوازي",
+   "title_en": "Concurrency versus parallelism, IO bound versus CPU bound",
+   "title_px": 56,
+   "byline": "الفيديو الثالث والعشرون · التزامن والتوازي",
+   "url": "/book/backend-first-principles/concurrency/index/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+   "narration": "ينتهي فصل التوسيع هنا. في الفصل التالي يبدأ سؤال التزامن: لماذا ليس التوازي، وما الفرق بين عمل ينتظر الشبكة وعمل يستهلك المعالج.",
+   "duration": 15,
+   "reveal_at": "auto"
+  }
+ ]
+}

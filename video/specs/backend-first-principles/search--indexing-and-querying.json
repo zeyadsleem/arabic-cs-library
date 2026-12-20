@@ -1,0 +1,164 @@
+{
+ "id": "backend-first-principles/search--indexing-and-querying",
+ "book": "backend-first-principles",
+ "title": "An inverted index in practice (الفهرس المقلوب عمليًا: البناء والقياس)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter fifteen · Full-text search (الفصل الخامس عشر)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/search--indexing-and-querying.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-search-index-p01",
+   "eyebrow": "الفصل الخامس عشر · البحث النصّي",
+   "eyebrow_en": "Chapter fifteen · Full-text search",
+   "title": "الفهرس المقلوب عمليًا",
+   "title_en": "The inverted index in practice",
+   "title_px": 84,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "الثمن يُدفع عند الحفظ، لا في كل استعلام.",
+   "stats": [
+    {
+     "value": "2",
+     "label": "نوعان للحقول"
+    },
+    {
+     "value": "50",
+     "label": "ألف مراجعة في التجربة"
+    },
+    {
+     "value": "0.5s",
+     "label": "مقابل ثلاث ثوانٍ"
+    }
+   ],
+   "narration": "الفهرس المقلوب جدول من كلمة إلى قائمة: كل كلمة تحمل تحتها المستندات التي وردت فيها ومواضعها. وبناء هذا الجدول يحدث عند الإدخال لا عند البحث، وهذا هو مصدر السرعة: الثمن يُدفع مرة عند الحفظ، لا في كل استعلام. وهذا الدرس في بناء هذا الجدول وقياس فرقه.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-search-index-p02",
+   "kicker": "الثمن",
+   "kicker_en": "The price",
+   "title": "مساحة وتحديث",
+   "title_en": "Space and upkeep",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الفهرس نفسه يحتاج مساحة",
+    "ويحتاج تحديثًا عند كل تعديل",
+    "فما يُفهرس هو ما تبحث فيه فعلًا"
+   ],
+   "narration": "الثمن الحقيقي أن الفهرس نفسه يحتاج مساحة، ويحتاج تحديثًا عند كل تعديل. فما يُفهرس هو ما تريد البحث فيه فعلًا، لا كل حقل في جدولك. ومن فهرس كل شيء دفع مساحة ووقت كتابة مقابل بحث لا يستعمله أحد.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-search-index-p03",
+   "kicker": "البنية",
+   "kicker_en": "The structure",
+   "title": "مستند ونوع حقل",
+   "title_en": "A document, a field type",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "وحدة التخزين مستند: حقول وقيم",
+    "ونوع نصّي يُقطَّع ويُفهرس للبحث",
+    "ونوع مطابق يُحفظ للمطابقة والتجميع"
+   ],
+   "narration": "وحدة التخزين في محرّك البحث تُسمّى مستندًا، وهي كائن بسيط من حقول وقيم. ولكل حقل نوع يحدّد كيف يُفهرس: نوع نصّي يُقطَّع إلى كلمات ويُفهرس للبحث، ونوع مطابق يُحفظ كما هو للمطابقة التامة أو التجميع. والفارق بين النوعين هو أهم قرار في التصميم: الحقل الذي تبحث فيه داخليًا يجب أن يكون نصيًا، والحقل الذي تصفّي عليه أو تجمّع بحسبه يجب أن يكون مطابقًا.",
+   "duration": 33,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-search-index-p04",
+   "kicker": "التجربة",
+   "kicker_en": "The experiment",
+   "title": "خمسون ألف مراجعة في نظامين",
+   "title_en": "Fifty thousand reviews, two systems",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الملف نفسه في قاعدة علائقية وفي محرّك بحث",
+    "والنظامان في المنطقة نفسها والشرط نفسه",
+    "فالفرق ليس في الإجابة بل في الطريق"
+   ],
+   "narration": "لتقيس الفرق بنفسك، خُذ ملفًّا فيه خمسون ألف مراجعة مع تصنيفها، وأدخلها في مكانين: جدول في قاعدة بيانات علائقية، وفهرس في محرّك بحث نصّي. ثم اجعل المسألة عادلة: النظامان في المنطقة نفسها، والشرط نفسه، والمطابقة نفسها. فالفرق الذي يظهر ليس في الإجابة بل في طريق الوصول إليها.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-search-index-p05",
+   "kicker": "النتيجة",
+   "kicker_en": "The result",
+   "title": "نصف ثانية مقابل ثلاث",
+   "title_en": "Half a second against three",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "محرّك البحث يعيدها في نصف ثانية",
+    "والقاعدة في ثلاث ثوانٍ ثم سبع ونصف",
+    "مع العدد نفسه من النتائج"
+   ],
+   "narration": "النتيجة التي ظهرت في التجربة: الكلمة نفسها تعود من محرّك البحث في نصف ثانية تقريبًا، ومن قاعدة البيانات في ثلاث ثوانٍ، ثم سبع ثوانٍ ونصف في تشغيل آخر، مع العدد نفسه من النتائج. وهذا هو الفرق بين فهرس يعرف موضع الكلمة، ومسح يقرأ الصفوف صفًّا صفًّا ليعرف هل تحتويها.",
+   "duration": 27,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-search-index-p06",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "فهرس يسبق البحث",
+   "title_en": "Index before search",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الثمن عند الحفظ لا عند الاستعلام",
+    "ونوع الحقل قرار في التصميم",
+    "والفرق يُقاس لا يُفترض"
+   ],
+   "narration": "ما يبقى أن سرعة البحث ثمنها مدفوع مقدّمًا عند الحفظ، وأن نوع الحقل هو القرار الذي يحدّد ما يمكن أن تفعله: بحث داخلي أم مطابقة وتجميع. وأن الفرق بين نظامين يُقاس بتجربة عادلة، لا يُستنتج من اسم الأداة.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-search-index-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أنواع الأخطاء التي تقابل الخلفية",
+   "title_en": "The kinds of errors a backend meets",
+   "title_px": 56,
+   "byline": "الفيديو السادس عشر · معالجة الأخطاء وبناء أنظمة تصمد للفشل",
+   "url": "/book/backend-first-principles/error-handling/index/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+   "narration": "ينتهي فصل البحث هنا. في الفصل التالي يبدأ سؤال الفشل: أنواع الأخطاء التي تقابل الخلفية، وكيف تُصنَّف وتُبلَّغ قبل أن تصير حادثة.",
+   "duration": 16,
+   "reveal_at": "auto"
+  }
+ ]
+}

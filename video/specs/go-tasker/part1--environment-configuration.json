@@ -1,0 +1,107 @@
+{
+ "id": "go-tasker/part1--environment-configuration",
+ "book": "go-tasker",
+ "title": "Environment configuration (إعداد متغيّرات البيئة)",
+ "head_left": "Production Ready Task Management Backend in Go (خدمة إدارة مهام جاهزة للإنتاج)",
+ "head_right": "Part 1 · Environment configuration (الجزء الأول · إعداد متغيّرات البيئة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/go-tasker/part1--environment-configuration.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "go-tasker-part1-environment-configuration-p01",
+   "kicker": "لماذا يفشل أول مرة",
+   "kicker_en": "Why it fails first",
+   "title": "قائمة أخطاء لا خطأ واحد",
+   "title_en": "A list of errors",
+   "items": [
+    "الإعدادات معرّفة في بنى موسومة required",
+    "غياب متغيّر واحد يرفض الإعداد كلّه",
+    "خدمة تبدأ ناقصة تفشل في وقت أسوأ"
+   ],
+   "narration": "عند تشغيل الخادم يطبع قائمة أخطاء تحقّق، لا خطأ واحدًا، لأنّ الإعدادات تُعرَّف في بنى Go موسومة بأنّها مطلوبة. وإذا غاب أي متغيّر مطلوب رُفض الإعداد كلّه ولم يبدأ الخادم، وهذا سلوك مقصود: خدمة تبدأ بلا إعدادات صحيحة تعمل بنصف طاقتها ثم تفشل في وقت أسوأ.",
+   "duration": 28.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part1-environment-configuration-p02",
+   "kicker": "ما نحتاجه",
+   "kicker_en": "What we need",
+   "title": "حسابات قبل أول تشغيل",
+   "title_en": "Accounts before the first run",
+   "items": [
+    "مزوّد مصادقة وخدمة بريد",
+    "حساب مراقبة وتخزين كائنات",
+    "قاعدة بيانات وذاكرة مؤقتة محلّيًّا"
+   ],
+   "narration": "قبل أن يبدأ الخادم يحتاج المشروع إلى حسابات خارجية: مزوّد مصادقة لمفاتيح المستخدمين، وخدمة بريد لإرسال الرسائل، وحساب مراقبة لاستقبال السجلّات، وتخزين كائنات للمرفقات. وأمّا قاعدة البيانات والذاكرة المؤقتة فتعمل محلّيًّا أثناء التطوير، ثم تُستبدل بخدمة مُدارة عند النشر.",
+   "duration": 24.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part1-environment-configuration-p03",
+   "kicker": "شكل الملف",
+   "kicker_en": "The shape of the file",
+   "title": "كل اسم مسبوق بالمشروع",
+   "title_en": "Every name prefixed",
+   "items": [
+    "قاعدة البيانات والذاكرة المؤقتة",
+    "الخادم والمراقبة والتخزين",
+    "أسماء لا تتعارض مع خدمة أخرى على الخادم نفسه"
+   ],
+   "narration": "الملف النموذجي في المستودع يبيّن كل ما يحتاجه الخادم، والأسماء كلّها مسبوقة باسم المشروع حتى لا تتعارض مع متغيّرات خدمة أخرى على الخادم نفسه. وإلى جانب قاعدة البيانات يضمّ الملف إعدادات الخادم من المنفذ والمهل وأصل الواجهة المسموح به، ثم إعدادات المراقبة وقيم التخزين الكائني.",
+   "duration": 28.1,
+   "reveal_at": "auto",
+   "code": "TASKER_DATABASE.HOST=\"localhost\"\nTASKER_DATABASE.PORT=\"5432\"\nTASKER_DATABASE.NAME=\"tasker\"\nTASKER_REDIS.ADDRESS=\"redis://localhost:6379\"",
+   "code_caption": "من الملف النموذجي في المستودع"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part1-environment-configuration-p04",
+   "kicker": "المفاتيح",
+   "kicker_en": "The keys",
+   "title": "عام في الواجهة، وسرّي في الخادم",
+   "title_en": "Public and secret",
+   "items": [
+    "تطبيق جديد عند مزوّد المصادقة باسم المشروع",
+    "مفتاح عام يوضع في الواجهة الأمامية",
+    "مفتاح سرّي لا يُكتب في ملف يصل إلى المتصفّح"
+   ],
+   "narration": "يُنشأ تطبيق جديد عند مزوّد المصادقة باسم المشروع، ويُختار فيه ما يُسمح للمستخدمين باستخدامه للتسجيل، ثم يُعطى مفتاحان: عام يوضع في الواجهة، وسرّي يوضع في الخادم فقط. والخلط بينهما خطأ أمني شائع، لأنّ المفتاح السرّي لا يُكتب في ملف يصل إلى المتصفّح. وفي الإنتاج تُستبدل عناوين الخدمات المحلّية بعنوان خدمة مُدارة، والشيفرة نفسها لا تتغيّر.",
+   "duration": 34.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "go-tasker-part1-environment-configuration-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المراقبة والبريد الإلكتروني",
+   "title_en": "Observability and email",
+   "byline": "الدرس التالي · المراقبة والبريد الإلكتروني",
+   "url": "/book/go-tasker/part1/observability-and-email/",
+   "note": "Production Ready Task Management Backend in Go — Sriniously؛ الترجمة العربية: المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الدرس القادم ننشئ حساب المراقبة وحساب البريد، ونأخذ مفتاح كل منهما ونضعه في ملف المتغيّرات.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

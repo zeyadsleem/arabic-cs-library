@@ -1,0 +1,105 @@
+{
+ "id": "go-tasker/part4--observability-and-final-review",
+ "book": "go-tasker",
+ "title": "Observability and final review (المراقبة ومراجعة المشروع)",
+ "head_left": "Production Ready Task Management Backend in Go (خدمة إدارة مهام جاهزة للإنتاج)",
+ "head_right": "Part 4 · Observability and final review (الجزء الرابع · المراقبة ومراجعة المشروع)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/go-tasker/part4--observability-and-final-review.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "go-tasker-part4-observability-and-final-review-p01",
+   "kicker": "لوحة المراقبة",
+   "kicker_en": "The dashboard",
+   "title": "كل نقطة على حدة",
+   "title_en": "Per endpoint",
+   "items": [
+    "المعاملات وأزمنتها",
+    "الأخطاء والسجلّات",
+    "اسم الخدمة يظهر بعد النشر"
+   ],
+   "narration": "كل خدمة تعمل ترسل بياناتها إلى لوحة المراقبة: المعاملات بمعدّل الطلبات وأزمنتها، والأخطاء، والسجلّات. وبعد النشر يظهر اسم الخدمة في اللوحة، ومعاملاتها هي نقاط الواجهة نفسها، فلا تراقب الخادم بل كل نقطة على حدة بعدد نداءاتها ونسبة فشلها وزمنها.",
+   "duration": 24.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part4-observability-and-final-review-p02",
+   "kicker": "السجلّات",
+   "kicker_en": "Logs",
+   "title": "سطر حدث لا سطر خطأ",
+   "title_en": "An event, not an error",
+   "items": [
+    "سطر يقول أُرسل التقرير",
+    "معه المستخدم والنوع والوقت",
+    "سؤال هل وصلت له جواب"
+   ],
+   "narration": "من بين مئات الأسطر في المثال سطر واحد يقول إنّ تقريرًا أُرسل بنجاح، ومعه معرّف المستخدم والنوع والوقت. وهذا سطر حدث عمل لا سطر خطأ، وهو ما يجعل سؤال هل وصلت الرسائل قابلًا للإجابة من السجلّ لا بالتخمين.",
+   "duration": 23.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part4-observability-and-final-review-p03",
+   "kicker": "ما بُني",
+   "kicker_en": "What was built",
+   "title": "خدمة كاملة من الصفر",
+   "title_en": "A whole service",
+   "items": [
+    "مخطّط ونماذج وعقود",
+    "مستودعات وخدمات ومعالجات",
+    "مرفقات وبريد وجدولة ونشر"
+   ],
+   "narration": "ما بُني في الدورة خدمة كاملة: مخطّط قاعدة بيانات ونماذج وعقود نقل، ثم مستودعات وخدمات ومعالجات ومسارات وعقد واجهة، ثم مرفقات وبريد وطابور ومهامّ مجدولة، ثم اختبارات ونشر ومراقبة. وكل جزء بُني حيث ينبغي أن يكون.",
+   "duration": 22.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part4-observability-and-final-review-p04",
+   "kicker": "الخيط",
+   "kicker_en": "The thread",
+   "title": "مسار الطلب من أوله إلى آخره",
+   "title_en": "The whole path",
+   "items": [
+    "المسار ثم المعالج ثم الخدمة",
+    "ثم المستودع ثم قاعدة البيانات",
+    "كل جزء أضاف طبقة إلى المسار نفسه"
+   ],
+   "narration": "الخيط الذي ربط الأجزاء هو مسار الطلب: يدخل من المسار، ويتحقّق منه المعالج، ويطبّق منطق العمل في الخدمة، ويصل إلى قاعدة البيانات عبر المستودع. وكل جزء من الدورة أضاف طبقة إلى هذا المسار نفسه، فترى المشروع كله مرّة واحدة.",
+   "duration": 24.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "go-tasker-part4-observability-and-final-review-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أتممت الدورة",
+   "title_en": "You finished the course",
+   "byline": "Production Ready Task Management Backend in Go",
+   "url": "/book/go-tasker/",
+   "note": "Production Ready Task Management Backend in Go — Sriniously؛ الترجمة العربية: المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+   "narration": "بهذا تنتهي الدورة: خدمة مهام كاملة، مبنية طبقةً فوق طبقة، ومختبرة ومنشورة ومراقَبة. وما بقي بعدها يعرفه مسار الطلب: من المسار إلى المعالج إلى الخدمة إلى المستودع.",
+   "reveal_at": "auto",
+   "duration": 16.9
+  }
+ ]
+}

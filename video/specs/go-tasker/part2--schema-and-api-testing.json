@@ -1,0 +1,107 @@
+{
+ "id": "go-tasker/part2--schema-and-api-testing",
+ "book": "go-tasker",
+ "title": "Schema and API testing (المسارات، عقد OpenAPI واختبار الواجهة)",
+ "head_left": "Production Ready Task Management Backend in Go (خدمة إدارة مهام جاهزة للإنتاج)",
+ "head_right": "Part 2 · Schema and API testing (الجزء الثاني · المسارات، عقد OpenAPI واختبار الواجهة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/go-tasker/part2--schema-and-api-testing.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "go-tasker-part2-schema-and-api-testing-p01",
+   "kicker": "لماذا الإصدار",
+   "kicker_en": "Why a version",
+   "title": "الإصدار في المسار ليس زينة",
+   "title_en": "A version in the path",
+   "items": [
+    "يسمح بإصدار ثانٍ لا يكسر العملاء",
+    "بلا إصدار كل تغيير كاسر",
+    "المجلّد يُنشأ قبل أول مسار"
+   ],
+   "narration": "قبل كتابة أي مسار يُوضع مجلّد الإصدار الأول. والإصدار في المسار ليس زينة: هو ما يسمح بإصدار ثانٍ لاحقًا يغيّر الشكل دون كسر عملاء لا يزالون على الأول، وبلا إصدار يصير كل تغيير في الاستجابة تغييرًا كاسرًا.",
+   "duration": 23.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part2-schema-and-api-testing-p02",
+   "kicker": "تسجيل المسارات",
+   "kicker_en": "Registering routes",
+   "title": "المجموعة تحمل البادئة",
+   "title_en": "The group carries the prefix",
+   "items": [
+    "مجموعة للمهام ببادئة واحدة",
+    "مجموعة فرعية تحمل المعرّف",
+    "المسارات تُقرأ كشجرة"
+   ],
+   "narration": "ملف المسارات هو الذي يحوّل المعالجات إلى واجهة برمجية. والمجموعة تحمل البادئة، فكل ما بعدها يبدأ بمسار المهام دون تكرار النصّ في كل سطر، والمجموعة الفرعية تحمل المعرّف، فتصير مسارات المهمة الواحدة تحت معرّفها.",
+   "duration": 21.2,
+   "reveal_at": "auto",
+   "code": "todos := r.Group(\"/todos\")\ntodos.Use(auth.RequireAuth)\ntodos.POST(\"\", h.CreateTodo)\ndynamicTodo := todos.Group(\"/:id\")",
+   "code_caption": "من مستودع الدورة: تسجيل المسارات"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part2-schema-and-api-testing-p03",
+   "kicker": "المصادقة",
+   "kicker_en": "Authentication",
+   "title": "وسيط على المجموعة كلها",
+   "title_en": "One middleware per group",
+   "items": [
+    "المصادقة تُطلب على المجموعة لا على كل مسار",
+    "لا مسار يُنسى",
+    "المعرّف يصل إلى المعالج من السياق"
+   ],
+   "narration": "المصادقة تُطلب على المجموعة كلها لا على كل مسار، فلا مسار يُنسى ولا يتكرّر السطر في كل سطر. وهذا هو الفرق بين واجهة محميّة وأخرى محميّة في أغلبها.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part2-schema-and-api-testing-p04",
+   "kicker": "بعد المسارات",
+   "kicker_en": "After the routes",
+   "title": "العقد يُختبر في منصّة تفاعلية",
+   "title_en": "The contract, tried",
+   "items": [
+    "عقد OpenAPI يُولَّد من الشيفرة",
+    "الطلبات تُجرَّب من الصفحة",
+    "مخطّطات zod تُبقي الواجهة مطابقة"
+   ],
+   "narration": "بعد تسجيل المسارات يصير العقد المولَّد من الشيفرة هو ما يُجرَّب في منصّة تفاعلية، ومخطّطات zod تُبقي الواجهة الأمامية مطابقة لما يرسله الخادم. وبهذا ينتهي الجزء الثاني بواجهة كاملة موثّقة ومختبَرة.",
+   "duration": 19.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "go-tasker-part2-schema-and-api-testing-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "نظرة عامة على الجزء الثالث",
+   "title_en": "Attachments models and DTOs",
+   "byline": "الدرس التالي · نظرة عامة على الجزء الثالث",
+   "url": "/book/go-tasker/part3/index/",
+   "note": "Production Ready Task Management Backend in Go — Sriniously؛ الترجمة العربية: المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+   "narration": "بهذا ينتهي الجزء الثاني: المستودعات والخدمات والمعالجات والمسارات وعقد الواجهة. في الجزء الثالث نضيف المرفقات والبريد والمهام المجدولة.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

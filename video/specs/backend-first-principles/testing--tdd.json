@@ -1,0 +1,145 @@
+{
+ "id": "backend-first-principles/testing--tdd",
+ "book": "backend-first-principles",
+ "title": "Test-driven development: what it is good for (التطوير المدفوع بالاختبار)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter twenty-seven · Testing (الفصل السابع والعشرون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/testing--tdd.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-testing-tdd-p01",
+   "eyebrow": "الفصل السابع والعشرون · الاختبار",
+   "eyebrow_en": "Chapter twenty-seven · Testing",
+   "title": "التطوير المدفوع بالاختبار",
+   "title_en": "Test-driven development",
+   "title_px": 84,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "اختبار تكتبه بعد الكود لا يعلّمك شيئًا.",
+   "stats": [
+    {
+     "value": "3",
+     "label": "مراحل: أحمر وأخضر وترتيب"
+    },
+    {
+     "value": "1",
+     "label": "لحظة فشل تُثبت أن الاختبار يرى"
+    },
+    {
+     "value": "1",
+     "label": "شرط: قاعدة عمل يجب أن تصمد"
+    }
+   ],
+   "narration": "حين تكتب الاختبار بعد الكود، فالاختبار سينجح من أول محاولة، ولن تتعلّم منه شيئًا: أنت من كتب الكود، فأنت تعرف ما سيفعل. والأسوأ أنك لن تعرف أبدًا هل نجح لأنه صحيح أم لأنه لا يفحص ما يجب أن يفحصه. والكتابة أولًا تعطيك لحظة الفشل، وهي ما يُثبت أن الاختبار يرى شيئًا.",
+   "duration": 28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-testing-tdd-p02",
+   "kicker": "الحلقة",
+   "kicker_en": "The loop",
+   "title": "أحمر ثم أخضر ثم ترتيب",
+   "title_en": "Red, green, refactor",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "اكتب اختبار سلوك غير موجود فيفشل",
+    "ثم أصغر تغيير يجعله ينجح",
+    "ثم أعِد ترتيب الكود والحزمة خضراء"
+   ],
+   "narration": "المطلوب سلوك غير موجود: مهمّة لا تنتقل من أوّلية إلى منجزة مباشرة، بل تمرّ بمرحلة قيد التنفيذ. فاكتب الاختبار أولًا، وشغّله فيفشل لأن الانتقال نجح ولم يرجع خطأ، وهذه المرحلة الحمراء. ثم أصغر تغيير يجعله ينجح: شرط واحد داخل دالّة الانتقال، فيصير أخضر. ثم المرحلة الثالثة: أعِد ترتيب الكود وأخرج الشرط إلى دالّة صغيرة، وشغّل الحزمة كاملة فتبقى خضراء.",
+   "duration": 31,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-testing-tdd-p03",
+   "kicker": "الشرط",
+   "kicker_en": "The condition",
+   "title": "الثالثة ليست اختيارية",
+   "title_en": "Stage three is not optional",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "السماح بكود سريع مشروط بالعودة إليه",
+    "ومن يتركها يجمع كودًا لم يُرتّب",
+    "والأخضر لا يعني الجودة"
+   ],
+   "narration": "السماح بكتابة كود سريع في المرحلة الثانية مشروط بالعودة إليه في الثالثة. ومن يترك الثالثة يجمع كودًا لم يُرتّب، ويظنّ أن الاختبار الأخضر يعني جودة. والفرق أن الأخضر يقول إن السلوك المفحوص يعمل، ولا يقول إن الشكل صار مقروءًا أو أن التكرار أُزيل. وهذا هو أكثر ما يُنتقد على الأسلوب، وهو في الحقيقة ترك نصفه.",
+   "duration": 30,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-testing-tdd-p04",
+   "kicker": "النقاش",
+   "kicker_en": "The argument",
+   "title": "وحدة صارت صنفًا",
+   "title_en": "Unit became class",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "فهم الوحدة على أنها صنف كسّر الاختبارات",
+    "وأي إعادة ترتيب تكسر مئات منها",
+    "والحلقة تفيد حيث توجد قاعدة تصمد"
+   ],
+   "narration": "حول هذا الأسلوب خلاف كبير، وله سببان معروفان: أن معنى الوحدة فُهم على أنه صنف، فصار لكل صنف اختبار ولكل تكامل بديل، فصار أي إعادة ترتيب تكسر مئات الاختبارات؛ وأن كثيرين نسوا المرحلة الثالثة. والخلاصة العملية أن الحلقة تفيد حين تكون عندك قاعدة عمل يجب أن تصمد، لا حين تكون تستكشف شكل الواجهة.",
+   "duration": 29,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-testing-tdd-p05",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "الفشل أولًا دليل",
+   "title_en": "Failure first is the proof",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الاختبار يُكتب قبل الكود ليُرى فاشلًا",
+    "وأصغر تغيير يُنجحه",
+    "ثم ترتيب مشروط لا متروك"
+   ],
+   "narration": "ما يبقى أن قيمة الحلقة في لحظة الفشل الأولى: هي ما يثبت أن الاختبار يرى السلوك، وهي ما يصف المطلوب قبل أن تتحوّل إلى التفاصيل. وأصغر تغيير يُنجحه يمنعك من كتابة ما لا تحتاجه. والمرحلة الثالثة ليست زينة، بل شرط السماح بالمرحلة الثانية.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-testing--coverage-and-mutation",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التغطية واختبار الطفرات والتعقيد",
+   "title_en": "Coverage, mutation testing and complexity",
+   "title_px": 56,
+   "byline": "القسم التالي · التغطية واختبار الطفرات والتعقيد",
+   "url": "/book/backend-first-principles/testing/coverage-and-mutation/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+   "narration": "القسم التالي: ماذا يقول رقم التغطية فعلًا، وكيف تختبر الاختبارات نفسها.",
+   "duration": 11,
+   "reveal_at": "auto"
+  }
+ ]
+}

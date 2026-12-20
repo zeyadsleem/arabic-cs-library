@@ -1,0 +1,107 @@
+{
+ "id": "go-tasker/part2--sql-query",
+ "book": "go-tasker",
+ "title": "SQL query implementation (كتابة الاستعلام وإرجاع الصفّ)",
+ "head_left": "Production Ready Task Management Backend in Go (خدمة إدارة مهام جاهزة للإنتاج)",
+ "head_right": "Part 2 · SQL query implementation (الجزء الثاني · كتابة الاستعلام وإرجاع الصفّ)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/go-tasker/part2--sql-query.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "go-tasker-part2-sql-query-p01",
+   "kicker": "الاستعلام",
+   "kicker_en": "The query",
+   "title": "ثمانية أعمدة ثم إعادة الصفّ",
+   "title_en": "Eight columns, then RETURNING",
+   "items": [
+    "الأعمدة الثمانية التي يقابلها العقد",
+    "قيم مسمّاة لا نصوص مدموجة",
+    "RETURNING يعيد الصفّ كما استقرّ"
+   ],
+   "narration": "الاستعلام يُنشئ الصفّ: أعمدة ثمانية يقابلها عقد النقل، ثم القيم، ثم إعادة الصفّ كاملًا بعد الإدراج. والمهمّ في هذا الاستعلام ليس الأعمدة، بل شكل القيم التي تمرّ فيه.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part2-sql-query-p02",
+   "kicker": "معاملات مسمّاة",
+   "kicker_en": "Named parameters",
+   "title": "القيمة لا تُدمج في النص",
+   "title_en": "Values stay out of the text",
+   "items": [
+    "البديل المغري: دمج نصوص العميل في الاستعلام",
+    "علامة اقتباس واحدة تقلب معنى الاستعلام",
+    "المعاملات المسمّاة ترسل القيمة منفصلة"
+   ],
+   "narration": "القيم تُكتب معاملات مسمّاة يدعمها مشغّل pgx، والبديل الذي يغري المبتدئ هو بناء الاستعلام بدمج النصوص وإلحاق قيم العميل بين علامتي اقتباس. وهذا هو مدخل هجوم حقن SQL: عنوان مهمة فيه علامة اقتباس واحدة يقلب معنى الاستعلام كلّه، ويمكن أن ينتهي بحذف جدول. والمعاملات المسمّاة تمنع ذلك لأنّ القيمة لا تُدمج في نصّ الاستعلام أبدًا بل تُرسل منفصلة عنه.",
+   "duration": 36.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part2-sql-query-p03",
+   "kicker": "البديل الموضعي",
+   "kicker_en": "Positional parameters",
+   "title": "آمنة لكنها تعدّ",
+   "title_en": "Safe but numbered",
+   "items": [
+    "المعاملات الموضعية آمنة بالقدر نفسه",
+    "ترتيبها يجب أن يطابق ترتيب القيم",
+    "خطأ واحد في الترتيب نتيجة خاطئة بلا رسالة"
+   ],
+   "narration": "يدعم المشغّل أيضًا المعاملات الموضعية، وهي آمنة بالقدر نفسه، لكن ترتيبها يجب أن يطابق ترتيب القيم، وخطأ واحد في الترتيب يعطي نتيجة خاطئة بلا رسالة. والأسماء أوضح وأقلّ عرضةً للخطأ، ولهذا اختارها المؤلف.",
+   "duration": 20.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part2-sql-query-p04",
+   "kicker": "تمرير القيم",
+   "kicker_en": "Passing values",
+   "title": "خريطة تربط الاسم بالحقل",
+   "title_en": "A map of names to fields",
+   "items": [
+    "كل اسم مربوط بالحقل الذي يقابله",
+    "الأولوية المحسوبة لا قيمة العقد",
+    "النتيجة صفوف لا صفّ واحد"
+   ],
+   "narration": "الخريطة تربط كل اسم بالحقل الذي يقابله في الحِمل، والأولوية فيها هي المتغيّر الذي حُسب قبل قليل لا قيمة العقد. والنتيجة تُجمع في صفوف لا في صفّ واحد، لأنّ الاستعلام يعيد مجموعة صفوف حتى لو كان المتوقّع منها صفًّا واحدًا.",
+   "duration": 25.0,
+   "reveal_at": "auto",
+   "code": "rows, err := r.server.DB.Pool.Query(ctx, stmt, pgx.NamedArgs{\n    \"user_id\": userID,\n    \"title\":   payload.Title,\n    \"priority\": priority,\n})",
+   "code_caption": "من مستودع الدورة: تمرير القيم"
+  },
+  {
+   "template": "closing",
+   "id": "go-tasker-part2-sql-query-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "إتمام الإنشاء وربط المرفقات",
+   "title_en": "Finalizing create todo",
+   "byline": "الدرس التالي · إتمام الإنشاء وربط المرفقات",
+   "url": "/book/go-tasker/part2/finalizing-create-todo/",
+   "note": "Production Ready Task Management Backend in Go — Sriniously؛ الترجمة العربية: المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الدرس القادم نقرأ الصفّ العائد: تحويل أعمدة قاعدة البيانات إلى بنية Go، ثم لفّ الخطأ بسياقه.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

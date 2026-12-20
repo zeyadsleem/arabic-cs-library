@@ -1,0 +1,105 @@
+{
+ "id": "go-tasker/part2--comment-and-category-logic",
+ "book": "go-tasker",
+ "title": "Comment and category logic (التعليقات ومنطق التصنيفات)",
+ "head_left": "Production Ready Task Management Backend in Go (خدمة إدارة مهام جاهزة للإنتاج)",
+ "head_right": "Part 2 · Comment and category logic (الجزء الثاني · التعليقات ومنطق التصنيفات)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/go-tasker/part2--comment-and-category-logic.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "go-tasker-part2-comment-and-category-logic-p01",
+   "kicker": "التعليقات",
+   "kicker_en": "Comments",
+   "title": "كائن تابع لمهمة",
+   "title_en": "An object that follows",
+   "items": [
+    "لا وجود لتعليق بلا مهمة",
+    "كل استعلام يحمل معرّف المهمة والمستخدم",
+    "الحذف يتبع المهمة"
+   ],
+   "narration": "التعليق في هذا المشروع كائن تابع لمهمة: لا وجود له بدونها، وكل استعلام فيه يحمل معرّف المهمة ومعرّف المستخدم معًا. وهذا يجعله بسيطًا في القاعدة وآمنًا في القراءة.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part2-comment-and-category-logic-p02",
+   "kicker": "معرّف المهمة",
+   "kicker_en": "The todo id",
+   "title": "من المسار لا من الجسم",
+   "title_en": "From the path",
+   "items": [
+    "التعليق يُضاف إلى مهمة يحدّدها المسار",
+    "ذكرها في الجسم احتمال تناقض",
+    "المعرّف جزء من التوقيع"
+   ],
+   "narration": "معرّف المهمة جزء من توقيع الدالة لا من الحِمل: التعليق يُضاف إلى مهمة، والمسار هو الذي يحدّد أي مهمة، فلا يُترك للعميل أن يذكرها في الجسم أيضًا. وذكرها في مكانين يعني احتمال تناقضهما، وهذا احتمال لا داعي له.",
+   "duration": 23.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part2-comment-and-category-logic-p03",
+   "kicker": "قائمة فارغة",
+   "kicker_en": "An empty list",
+   "title": "الفراغ ليس خطأً",
+   "title_en": "Empty is not an error",
+   "items": [
+    "النتيجة قائمة قد تكون فارغة",
+    "مهمة بلا تعليقات حالة طبيعية",
+    "خطأ غير موجود يجعل كل صفحة تبدو معطوبة"
+   ],
+   "narration": "قراءة التعليقات تعيد قائمة لا عنصرًا واحدًا، والنتيجة قد تكون فارغة. والقائمة الفارغة ليست خطأً: المهمة التي لا تعليقات لها حالة طبيعية، وإرجاع خطأ «غير موجود» هنا يجعل كل صفحة مهمة جديدة تبدو معطوبة.",
+   "duration": 21.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part2-comment-and-category-logic-p04",
+   "kicker": "مستودع منفصل",
+   "kicker_en": "A separate repository",
+   "title": "الفصل رأسي لا أفقي",
+   "title_en": "Vertical, not horizontal",
+   "items": [
+    "التعليقات جدول آخر ونمط وصول آخر",
+    "حشوها في مستودع المهام يجعل ملفًا يعرف جدولين",
+    "كل ملف مفهوم كامل وحده"
+   ],
+   "narration": "التعليقات في مستودع منفصل لأنّها جدول آخر ونمط وصول آخر: لو حُشيت في مستودع المهام لصار ملف واحد يعرف جدولين وثلاث عشرة دالة. والفصل هنا رأسي، جدول لكل مستودع، لا أفقي بدالة لكل ملف، وهو ما يجعل كل ملف مفهومًا كاملًا وحده.",
+   "duration": 26.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "go-tasker-part2-comment-and-category-logic-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "طبقة الخدمة ومنطق العمل",
+   "title_en": "Service layer",
+   "byline": "الدرس التالي · طبقة الخدمة ومنطق العمل",
+   "url": "/book/go-tasker/part2/service-layer/",
+   "note": "Production Ready Task Management Backend in Go — Sriniously؛ الترجمة العربية: المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الدرس القادم ننتقل إلى طبقة الخدمة: المستودع ينفّذ والخدمة تقرّر، وفيها التحقّقات التي لا يعرفها المستودع.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

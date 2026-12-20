@@ -1,0 +1,105 @@
+{
+ "id": "go-tasker/part3--end-to-end-run",
+ "book": "go-tasker",
+ "title": "End-to-end run with the API tests (تشغيل شامل عبر اختبارات الواجهة)",
+ "head_left": "Production Ready Task Management Backend in Go (خدمة إدارة مهام جاهزة للإنتاج)",
+ "head_right": "Part 3 · End-to-end run with the API tests (الجزء الثالث · تشغيل شامل عبر اختبارات الواجهة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/go-tasker/part3--end-to-end-run.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "go-tasker-part3-end-to-end-run-p01",
+   "kicker": "ماذا نتحقّق منه",
+   "kicker_en": "What we check",
+   "title": "السلسلة لا كل قطعة",
+   "title_en": "The chain, not the parts",
+   "items": [
+    "جدول جديد وترحيلة تعمل",
+    "رفع يعيد مفتاحًا",
+    "قراءة تعرض المرفق داخل المهمة"
+   ],
+   "narration": "بعد أن اجتمعت القطع، الاختبار الذي يهمّ هو السلسلة كاملة لا كل قطعة وحدها: جدول جديد، وترحيلة تعمل، ونقطة رفع تستقبل ملفًا، والتخزين يعيد مفتاحًا، والقراءة تعرض المرفق داخل المهمة، والرابط الموقّع ينزّل الملف فعلًا، والحذف يفرّغ التخزين وقاعدة البيانات معًا.",
+   "duration": 25.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part3-end-to-end-run-p02",
+   "kicker": "المسار العملي",
+   "kicker_en": "The practical path",
+   "title": "أربع خطوات من المنصّة",
+   "title_en": "Four steps",
+   "items": [
+    "رمز دخول في الترويسة",
+    "قراءة المهام وأخذ معرّف",
+    "رفع ملف ثم تنزيله برابطه"
+   ],
+   "narration": "المنصّة التفاعلية تُظهر النقاط الجديدة بعد إعادة بناء العقد: رفع وتنزيل وحذف. والاختبار العملي يمرّ بأربع خطوات: رمز دخول في الترويسة، ثم قراءة قائمة المهام وأخذ معرّف واحد، ثم رفع ملف إلى نقاط المهمة والتأكّد من عودة المرفق بمفتاحه ونوعه وحجمه، ثم طلب التنزيل وفتح الرابط الناتج.",
+   "duration": 29.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part3-end-to-end-run-p03",
+   "kicker": "لماذا هذا الاختبار",
+   "kicker_en": "Why this test",
+   "title": "يمرّ بالطبقات كلها",
+   "title_en": "Through every layer",
+   "items": [
+    "المعالج فالخدمة فالمستودع فالتخزين",
+    "أي خطأ يظهر هنا",
+    "لا في اختبار وحدة معزول"
+   ],
+   "narration": "ما يجعل هذا الاختبار ذا معنى أنّه يمرّ بالطبقات كلها: المعالج، فالخدمة، فالمستودع، فالتخزين. وأي خطأ في أي طبقة يظهر هنا، لا في اختبار وحدة معزول يمرّ بينما السلسلة مكسورة.",
+   "duration": 18.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part3-end-to-end-run-p04",
+   "kicker": "بعد ذلك",
+   "kicker_en": "After that",
+   "title": "اختبارات على قاعدة حقيقية",
+   "title_en": "A real database",
+   "items": [
+    "قاعدة بيانات في حاوية",
+    "اختبارات للمستودعات",
+    "الترحيلات تُشغَّل قبلها"
+   ],
+   "narration": "ثم تأتي الاختبارات التكاملية على قاعدة بيانات حقيقية داخل حاوية، تُشغَّل ترحيلاتها قبل الاختبار. وبهذا يُختبر الاستعلام نفسه لا نسخة منه، ويظهر خطأ المخطّط في الاختبار لا في الإنتاج.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "go-tasker-part3-end-to-end-run-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "نظرة عامة على الجزء الرابع",
+   "title_en": "Introduction to the deployment",
+   "byline": "الدرس التالي · نظرة عامة على الجزء الرابع",
+   "url": "/book/go-tasker/part4/index/",
+   "note": "Production Ready Task Management Backend in Go — Sriniously؛ الترجمة العربية: المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+   "narration": "بهذا ينتهي الجزء الثالث: المرفقات والبريد والطابور والمهام المجدولة تعمل. في الجزء الرابع نختبر وننشر ونراقب.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

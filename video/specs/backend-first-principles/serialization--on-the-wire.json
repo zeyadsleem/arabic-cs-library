@@ -1,0 +1,145 @@
+{
+ "id": "backend-first-principles/serialization--on-the-wire",
+ "book": "backend-first-principles",
+ "title": "Serialization on the wire (التسلسل على الشبكة)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter seven · Serialization (الفصل السابع)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/serialization--on-the-wire.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-serialization-wire-p01",
+   "eyebrow": "الفصل السابع · التسلسل",
+   "eyebrow_en": "Chapter seven · Serialization",
+   "title": "التسلسل على الشبكة",
+   "title_en": "Serialization on the wire",
+   "title_px": 84,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "لا يهمّ الآن ما يفعله المسار، بل شكل البيانات.",
+   "stats": [
+    {
+     "value": "2",
+     "label": "جسم ورأس نوعه"
+    },
+    {
+     "value": "1",
+     "label": "شكل يتّفق عليه الطرفان"
+    },
+    {
+     "value": "0",
+     "label": "بيانات تُفهم بالحدس"
+    }
+   ],
+   "narration": "يعود المؤلف إلى أداة الاعتراض نفسها، لكن بنظرة مختلفة هذه المرة: لا يهمّه الآن ما يفعله المسار، بل شكل البيانات المرسلة والمستقبلة. يطلق طلب إنشاء كتاب ويفتحه في سجل الحركة، فيرى الطلب كما يخرج من المتصفّح والردّ كما يعود إليه.",
+   "duration": 23,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-serialization-wire-p02",
+   "kicker": "الطلب",
+   "kicker_en": "The request",
+   "title": "طريقة ومسار ورأس وجسم",
+   "title_en": "Method, path, header, body",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "طريقة الإنشاء ومسار الكتب",
+    "ورأس يقول إن الجسم بيانات منظّمة",
+    "وجسم فيه كائن الكتاب"
+   ],
+   "narration": "في الطلب: طريقة الإنشاء، ومسار الكتب، ورأس نوع المحتوى يقول إن الجسم بيانات منظّمة، ثم جسم فيه كائن الكتاب. وكل جزء منها يحمل معنى للطرف الآخر: الطريقة تقول ما تريد فعله، والمسار يقول على أي مورد، والرأس يقول كيف يُقرأ الجسم، والجسم يحمل القيم نفسها.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-serialization-wire-p03",
+   "kicker": "الردّ",
+   "kicker_en": "The response",
+   "title": "المصفوفة بعد الإضافة",
+   "title_en": "The list, after the write",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "رمز النجاح ونوع المحتوى نفسه",
+    "وجسم فيه مصفوفة صارت ثلاثة",
+    "فالطرفان يتكلّمان الصيغة نفسها"
+   ],
+   "narration": "في الردّ: رمز النجاح، ورأس نوع المحتوى نفسه، ثم جسم فيه مصفوفة الكتب التي صارت ثلاثة. فالصيغة واحدة في الاتجاهين، وهذا ما يجعل التسلسل عقدًا لا قرارًا منفردًا: من يرسل بيانات منظّمة يتوقّع أن تُقرأ بالصيغة التي أعلنها، لا أن تُخمَّن من شكل النصّ.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-serialization-wire-p04",
+   "kicker": "لماذا يهمّ",
+   "kicker_en": "Why it matters",
+   "title": "الصيغة تُعلَن لا تُخمَّن",
+   "title_en": "Declared, not guessed",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الرأس يقول كيف يُفسَّر الجسم",
+    "فلا يخمّن المستقبل من أول حرف",
+    "والتغيير يُعلَن بتغيير الرأس"
+   ],
+   "narration": "إعلان الصيغة هو ما يفصل بين تبادل منظّم وحدس. فالمستقبل لا يخمّن من أول حرف ما نوع المحتوى، بل يقرأ الرأس فيعرف كيف يُفسّر الجسم. ومن هذا الإعلان يأتي أثر عملي: تغيير الشكل يعني تغيير الرأس أو نوع الوسيط، ولا يمرّ صامتًا على من يقرأ.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-serialization-wire-p05",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "شكل متّفق عليه",
+   "title_en": "An agreed shape",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الطلب والردّ بالصيغة نفسها",
+    "والرأس يعلن كيف تُقرأ",
+    "والتسلسل عقد بين طرفين لا اختيار فردي"
+   ],
+   "narration": "ما يبقى أن ما يجري على الشبكة شكل متّفق عليه: الطلب والردّ بالصيغة نفسها، والرأس يعلن كيف تُقرأ، ومن غيّر الشكل عليه أن يُعلن ذلك. وهذا هو معنى التسلسل: أن يفهم الطرفان البيانات نفسها بلا مراجعة بشرية بينهما.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-serialization-wire-p06",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "لماذا وُجدت المصادقة: من الأختام إلى كلمات المرور",
+   "title_en": "Why authentication exists, from seals to passwords",
+   "title_px": 56,
+   "byline": "الفيديو الثامن · لماذا وُجدت المصادقة",
+   "url": "/book/backend-first-principles/auth/index/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+   "narration": "ينتهي الفصل هنا. في الفصل التالي يبدأ السؤال من الهوية: لماذا وُجدت المصادقة، وكيف انتقلت من الأختام إلى كلمات المرور.",
+   "duration": 15,
+   "reveal_at": "auto"
+  }
+ ]
+}

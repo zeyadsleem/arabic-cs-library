@@ -1,0 +1,164 @@
+{
+ "id": "backend-first-principles/scaling-part-2--load-balancing",
+ "book": "backend-first-principles",
+ "title": "Load balancer algorithms and health checks (موازن الحِمل: من يستلم الطلب التالي)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter twenty-two · Scaling, part two (الفصل الثاني والعشرون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/scaling-part-2--load-balancing.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-scaling-lb-p01",
+   "eyebrow": "الفصل الثاني والعشرون · التوسيع، الجزء الثاني",
+   "eyebrow_en": "Chapter twenty-two · Scaling, part two",
+   "title": "من يستلم الطلب التالي",
+   "title_en": "Who gets the next request",
+   "title_px": 88,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "الاختيار هو ما يحدّد: توزيع متساوٍ أم تراكم على نسخة.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "عنوان يعرفه المتصفّح"
+    },
+    {
+     "value": "3",
+     "label": "خوارزميات"
+    },
+    {
+     "value": "1",
+     "label": "فحص صحة يحكم"
+    }
+   ],
+   "narration": "إذا كانت عندك نسخ متعدّدة، فلا بدّ من طرف يعرف عناوينها ويقف أمامها: موازن الحِمل. المتصفّح يعرف عنوانًا واحدًا، والموازن يختار له النسخة التي تخدم الطلب. والاختيار ليس تفصيلًا: هو الذي يحدّد هل تتوزّع الأحمال بالتساوي، أم تتراكم على نسخة واحدة بينما أخواتها فارغة.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-scaling-lb-p02",
+   "kicker": "الدوران",
+   "kicker_en": "Round robin",
+   "title": "عادل في العدد لا في الحمل",
+   "title_en": "Fair in count, not in load",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "النسخة الأولى ثم الثانية ثم الثالثة",
+    "وهو يفترض أن الطلبات متساوية",
+    "وطلب ثانيتين لا يساوي طلب أجزاء من الثانية"
+   ],
+   "narration": "أبسط خوارزمية هي الدوران: النسخة الأولى، ثم الثانية، ثم الثالثة، ثم من البداية. عادلة في عدد الطلبات، لكنها تفترض أن كل الطلبات متساوية، وهي ليست كذلك. تخيّل طلبين: أحدهما يقرأ صفًّا واحدًا ويرجع في أجزاء من الثانية، والآخر يستعلم جدولًا ضخمًا ويأخذ ثانيتين. الدوران سيرسل إلى النسخة المشغولة طلبات جديدة وهي ما تزال تعمل.",
+   "duration": 29,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-scaling-lb-p03",
+   "kicker": "الأقل اتصالًا",
+   "kicker_en": "Least connections",
+   "title": "انظر إلى الحالة لا العدّاد",
+   "title_en": "Look at state, not the counter",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "اختر النسخة التي عندها أقل اتصالات",
+    "فتُبعد الطلبات عن النسخة المتعبة",
+    "وتحلّ ما عجز عنه العدّاد"
+   ],
+   "narration": "من هنا جاءت الخوارزمية الثانية: اختر النسخة التي عندها أقل عدد اتصالات مفتوحة. فهي تنظر إلى الحالة الفعلية لا إلى العدّاد، وتُبعد الطلبات عن النسخة المتعبة. والفرق بين الخوارزميتين ليس دقة في الحساب، بل في ما تقيسه: عدد الطلبات أم ما يجري الآن.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-scaling-lb-p04",
+   "kicker": "الأوزان",
+   "kicker_en": "Weights",
+   "title": "للأقوى نصيب أكبر",
+   "title_en": "More for the stronger one",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "نسخة أقوى بضعفين تأخذ ضعف الطلبات",
+    "والوزن يجعل القدرة نصيبًا من التوزيع",
+    "ويُحدّث عند تغيّر الآلات"
+   ],
+   "narration": "فوق ذلك تأتي الأوزان: إن كانت إحدى النسخ أقوى بضعفين، فأعطها وزنًا أكبر فتُرسل إليها ضعف الطلبات. فتصير للقدرة نصيب منها، لا للعدد وحده. والوزن يحتاج مراجعة عند تغيّر الآلات، وإلا صار التوزيع القديم يعامل نسخًا مختلفة كأنها متساوية.",
+   "duration": 23,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-scaling-lb-p05",
+   "kicker": "الفحص",
+   "kicker_en": "The check",
+   "title": "من لا يجيب لا يستلم",
+   "title_en": "No answer, no traffic",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "فحص دوري على كل نسخة",
+    "وحدّ من الإخفاقات المتتالية",
+    "فنسخة ميتة لا تستلم طلبات"
+   ],
+   "narration": "خوارزمية جيدة لا تكفي إن كانت النسخة ميتة. فلكل نسخة فحص دوري: إن لم يجب في المهلة أو أخفق مرات متتالية، أُخرجت من التوزيع حتى تعود. وهذا الفحص هو ما يجعل التعطّل الجزئي لا يظهر للمستخدم، لأن الطلب يذهب إلى نسخة تعمل بدل أن يقف على باب مغلق.",
+   "duration": 27,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-scaling-lb-p06",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "وزّع ما يجري لا ما عُدّ",
+   "title_en": "Balance what is happening",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الدوران عادل في العدد فقط",
+    "والأقل اتصالًا يقرأ الحالة",
+    "والفحص هو ما يبقي التوزيع صحيحًا"
+   ],
+   "narration": "ما يبقى أن الموازن مسؤول عن قرار متكرّر: من يستلم التالي. والقرار الجيد ينظر إلى حالة النسخ لا إلى عدّاد الطلبات، ويحترم اختلاف قدرتها، ويعتمد على فحص صحة يُخرج المتعبة قبل أن يكتشفها المستخدم.",
+   "duration": 21,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-scaling-lb-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "قاعدة البيانات: نسخ للقراءة وتقسيم للكتابة",
+   "title_en": "Read replicas, replication lag and sharding",
+   "title_px": 56,
+   "byline": "القسم التالي · قاعدة البيانات: نسخ للقراءة وتقسيم للكتابة",
+   "url": "/book/backend-first-principles/scaling-part-2/database-scaling/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+   "narration": "توزيع الحمل على نسخ عدّة لا يحلّ مشكلة قاعدة البيانات وحدها. القسم التالي ينتقل إلى نسخ القراءة، وتأخّر النسخ، وتقسيم الكتابة حين يكبر الجدول.",
+   "duration": 16,
+   "reveal_at": "auto"
+  }
+ ]
+}

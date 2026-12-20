@@ -1,0 +1,107 @@
+{
+ "id": "go-tasker/part1--dto-and-validation",
+ "book": "go-tasker",
+ "title": "DTO and validation (كائنات النقل والتحقّق)",
+ "head_left": "Production Ready Task Management Backend in Go (خدمة إدارة مهام جاهزة للإنتاج)",
+ "head_right": "Part 1 · DTO and validation (الجزء الأول · كائنات النقل والتحقّق)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/go-tasker/part1--dto-and-validation.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "go-tasker-part1-dto-and-validation-p01",
+   "kicker": "العقد قبل المنطق",
+   "kicker_en": "Contract before logic",
+   "title": "كل ما يدخل ويخرج",
+   "title_en": "Everything in and out",
+   "items": [
+    "جسم الطلب ومعاملات المسار",
+    "معاملات الاستعلام وجسم الردّ",
+    "الطبقات تُصمَّم تحته لا فوقه"
+   ],
+   "narration": "كائن النقل هو كل ما يدخل التطبيق أو يخرج منه: جسم الطلب، ومعاملات المسار، ومعاملات الاستعلام، وجسم الردّ. والسبب في تعريفه قبل كتابة المستودع والخدمة بسيط: عندما تعرف شكل البيانات الداخلة والخارجة بدقّة تُصمَّم الطبقات تحته لا فوقه، فتقلّ إعادة الكتابة.",
+   "duration": 25.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part1-dto-and-validation-p02",
+   "kicker": "عقد الإنشاء",
+   "kicker_en": "The creation contract",
+   "title": "قواعد التحقّق بجانب الحقل",
+   "title_en": "Rules next to the field",
+   "items": [
+    "اسم الحقل في JSON كما يرسله العميل",
+    "الحقول الاختيارية مؤشّرات للتمييز بين الغياب والفراغ",
+    "العنوان مطلوب والأولوية من ثلاث قيم"
+   ],
+   "narration": "ثلاثة أشياء تستحقّ الوقوف في عقد الإنشاء. الأول أنّ التوسيمات تحمل اسم الحقل في JSON كما يرسله العميل، وكثيرًا ما تختلف عن اسم الحقل في Go. والثاني أنّ الحقول الاختيارية مؤشّرات، لنفس سبب النموذج: التمييز بين الغياب والقيمة الفارغة. والثالث أنّ قواعد التحقّق مكتوبة بجانب الحقل نفسه: العنوان مطلوب وطوله محدود، والأولوية يجب أن تكون واحدة من ثلاث قيم، والمعرّفات يجب أن تكون صحيحة الشكل.",
+   "duration": 40.6,
+   "reveal_at": "auto",
+   "code": "type CreateTodoPayload struct {\n    Title    string    `json:\"title\" validate:\"required,min=1,max=255\"`\n    Priority *Priority `json:\"priority\" validate:\"omitempty,oneof=low medium high\"`\n}",
+   "code_caption": "من مستودع الدورة: عقد الإنشاء"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part1-dto-and-validation-p03",
+   "kicker": "عقد التعديل",
+   "kicker_en": "The update contract",
+   "title": "لم يُرسل أم أُرسل فارغًا",
+   "title_en": "Absent or empty",
+   "items": [
+    "كل حقل تقريبًا مؤشّر",
+    "التعديل الجزئي ليس استبدالًا كاملًا",
+    "المعرّف من المسار لا من الجسم"
+   ],
+   "narration": "في عقد التعديل يظهر الفرق الجوهري عن الإنشاء: كل حقل تقريبًا مؤشّر، لأنّ التعديل الجزئي يجب أن يفرّق بين «لم يُرسل هذا الحقل فاتركه كما هو» و«أُرسل فارغًا فامسح قيمته». ولو كانت الحقول أنواع قيمة لما أمكن التفريق بين الحالتين، ولتحوّل كل تعديل جزئي إلى استبدال كامل. والمعرّف هنا يأتي من المسار لا من الجسم، ولهذا توسيمه مختلف.",
+   "duration": 36.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part1-dto-and-validation-p04",
+   "kicker": "حدود التطبيق",
+   "kicker_en": "The application boundary",
+   "title": "الرفض قبل قاعدة البيانات",
+   "title_en": "Refused before the database",
+   "items": [
+    "التحقّق يُستدعى قبل أن يصل الكائن إلى الخدمة",
+    "كل مسار يستفيد منه تلقائيًّا",
+    "رسالة الخطأ تصل قبل أي عمل جانبي"
+   ],
+   "narration": "دالة التحقّق تُستدعى على الكائن قبل أن يصل إلى الخدمة، فترفض الطلب قبل أن يلمس قاعدة البيانات. ووضع التحقّق هنا لا في المستودع يعني أنّ كل مسار يستفيد منه تلقائيًّا، وأنّ رسالة الخطأ تصل إلى العميل قبل أي عمل جانبي. وبعد إتمام العقود تصبح طبقة المستودع واضحة المطلوب، وهذا هو الترتيب الذي يتبعه الجزء الثاني بأكمله.",
+   "duration": 35.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "go-tasker-part1-dto-and-validation-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "نظرة عامة على الجزء الثاني",
+   "title_en": "Project overview",
+   "byline": "الدرس التالي · نظرة عامة على الجزء الثاني",
+   "url": "/book/go-tasker/part2/index/",
+   "note": "Production Ready Task Management Backend in Go — Sriniously؛ الترجمة العربية: المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+   "narration": "بهذا ينتهي الجزء الأول: المشروع منسوخ ومسّمّى، وبيئته مضبوطة، وقاعدته منشأة، ومخطّطه ونماذجه وعقوده مكتوبة. في الجزء الثاني نبدأ بالمستودع والخدمة والمعالجات.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

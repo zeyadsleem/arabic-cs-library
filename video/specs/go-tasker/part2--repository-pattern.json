@@ -1,0 +1,108 @@
+{
+ "id": "go-tasker/part2--repository-pattern",
+ "book": "go-tasker",
+ "title": "Repository pattern setup (نمط المستودع: الطبقات والمسؤوليات)",
+ "head_left": "Production Ready Task Management Backend in Go (خدمة إدارة مهام جاهزة للإنتاج)",
+ "head_right": "Part 2 · Repository pattern setup (الجزء الثاني · نمط المستودع: الطبقات والمسؤوليات)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/go-tasker/part2--repository-pattern.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "go-tasker-part2-repository-pattern-p01",
+   "kicker": "شكل كل مستودع",
+   "kicker_en": "The shape",
+   "title": "بنية ودالة إنشاء",
+   "title_en": "A struct and a constructor",
+   "items": [
+    "بنية تحمل مؤشّرًا إلى الخادم",
+    "دالة إنشاء تستقبل الخادم وتعيد البنية",
+    "الشكل نفسه في كل مستودع جديد"
+   ],
+   "narration": "لكل مستودع في هذا المشروع الشكل نفسه: بنية تحمل مؤشّرًا إلى الخادم، ودالة إنشاء تستقبل الخادم وتعيد البنية مهيّأة. هذه البنية هي مستودع المهام، ولا تحمل شيئًا غير مؤشّر الخادم.",
+   "duration": 18.8,
+   "reveal_at": "auto",
+   "code": "type TodoRepository struct {\n    server *server.Server\n}",
+   "code_caption": "من مستودع الدورة: مستودع المهام"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part2-repository-pattern-p02",
+   "kicker": "الخادم",
+   "kicker_en": "The server",
+   "title": "حامل كل ما تحتاجه أي طبقة",
+   "title_en": "Everything a layer needs",
+   "items": [
+    "اتصال قاعدة البيانات والسجلّ",
+    "خدمة المهام المؤجّلة والإعدادات",
+    "بلا متغيّر عامّ واحد ولا متغيّر مشترك بين الملفات"
+   ],
+   "narration": "الخادم هو حامل كل ما تحتاجه أي طبقة: اتصال قاعدة البيانات، والسجلّ، وخدمة المهام المؤجّلة، والإعدادات. وبتضمينه داخل المستودع نحصل على كل ذلك دون استيراد عامّ واحد، ودون متغيّرات مشتركة بين الملفات.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part2-repository-pattern-p03",
+   "kicker": "حقن التبعية",
+   "kicker_en": "Dependency injection",
+   "title": "المستودع لا يبني تبعياته",
+   "title_en": "Dependencies handed in",
+   "items": [
+    "التبعية تُعطى عند الإنشاء لا تُبنى في الداخل",
+    "الاختبار يمرّر خادمًا مهيّأً لقاعدة اختبار",
+    "بلا تعديل سطر في المستودع"
+   ],
+   "narration": "دالة الإنشاء تأخذ الخادم صراحةً وتعيد المستودع، وهذا هو حقن التبعية بأبسط صورة: المستودع لا يبني تبعياته بنفسه بل تُعطى له عند الإنشاء. والفائدة العملية أنّ الاختبار يستطيع أن يمرّر خادمًا مهيّأً لقاعدة اختبار دون تعديل سطر في المستودع.",
+   "duration": 24.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part2-repository-pattern-p04",
+   "kicker": "من يملك المستودع",
+   "kicker_en": "Who owns it",
+   "title": "منفذ واحد للخدمات",
+   "title_en": "One port for the services",
+   "items": [
+    "بنية Repositories تجمع كل المستودعات",
+    "الخدمة تأخذ Repositories لا مستودعًا بعينه",
+    "إضافة مستودع جديد سطران فقط"
+   ],
+   "narration": "بنية المستودعات في ملف واحد تجمع كل المستودعات، ودالة إنشائها تُنشئها كلّها دفعةً واحدة. والخدمات لا تستورد مستودع المهام مباشرة بل تأخذ البنية كلها، فتحصل على ما تحتاجه من منفذ واحد، وأضف مستودعًا جديدًا فتصير إضافته سطرًا في هذه البنية وسطرًا في دالة الإنشاء ولا يتغيّر شيء في بقية المشروع.",
+   "duration": 31.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "go-tasker-part2-repository-pattern-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "إنشاء مهمة: من الخدمة إلى الاستعلام",
+   "title_en": "Create todo method",
+   "byline": "الدرس التالي · إنشاء مهمة: من الخدمة إلى الاستعلام",
+   "url": "/book/go-tasker/part2/create-todo/",
+   "note": "Production Ready Task Management Backend in Go — Sriniously؛ الترجمة العربية: المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الدرس القادم نكتب أول عملية في المستودع: إنشاء مهمة، من توقيع الدالة إلى تمرير معرّف المستخدم والحِمل.",
+   "reveal_at": "auto",
+   "duration": 14,
+   "title_px": 68
+  }
+ ]
+}

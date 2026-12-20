@@ -1,0 +1,164 @@
+{
+ "id": "backend-first-principles/security--injection",
+ "book": "backend-first-principles",
+ "title": "When input becomes code: injection (حين يصير المدخل شيفرة: الحقن)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter twenty · Security (الفصل العشرون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/security--injection.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-security-injection-p01",
+   "eyebrow": "الفصل العشرون · الأمن",
+   "eyebrow_en": "Chapter twenty · Security",
+   "title": "حين يصير المدخل شيفرة",
+   "title_en": "When input becomes code",
+   "title_px": 84,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "لغتان في تطبيق واحد، والحدّ بينهما هو الثغرة.",
+   "stats": [
+    {
+     "value": "2",
+     "label": "لغة بيانات ولغة استعلام"
+    },
+    {
+     "value": "1",
+     "label": "فراغ تُسلَّم فيه القيمة"
+    },
+    {
+     "value": "0",
+     "label": "نصّ يُبنى بالجمع"
+    }
+   ],
+   "narration": "خلفيتك تتكلّم لغات عدّة في الوقت نفسه: لغة استعلام مع قاعدة البيانات، ولغة وسوم في المتصفّح، ولغة أوامر حين تنادي أداة على نظام التشغيل. ولكل لغة قواعدها وحروفها ذات المعنى الخاص. والحقن يحدث حين يعبر المدخل الحدّ بين لغتين: يُرسل المستخدم نصًّا فيُقرأ كأنه جزء من الشيفرة.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-security-injection-p02",
+   "kicker": "المثال",
+   "kicker_en": "The example",
+   "title": "علامة تنصيص تُغلق النص",
+   "title_en": "A quote closes the text",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "صفحة دخول تُنشئ استعلامها بجمع النصوص",
+    "فيكتب المهاجم بريدًا ينتهي بعلامة تنصيص",
+    "ثم شرطًا صحيحًا دائمًا ويُعلّق الباقي"
+   ],
+   "narration": "تخيّل صفحة دخول تُنشئ استعلامها بجمع النصوص: تفتح علامة تنصيص، ثم تضع البريد الذي كتبه المستخدم، ثم تُغلق العلامة. في الحالة الطبيعية يُقرأ البريد كما هو، ويجد الاستعلام مستخدمًا واحدًا. أما المهاجم فيكتب بريدًا ينتهي بعلامة تنصيص ثم شرطًا صحيحًا دائمًا، ثم يُعلّق بقية الاستعلام.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-security-injection-p03",
+   "kicker": "الانقلاب",
+   "kicker_en": "The reversal",
+   "title": "من مستخدم واحد إلى كل المستخدمين",
+   "title_en": "From one user to all",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الشرط المضاف صحيح في كل الحالات",
+    "فتصير الجملة تسأل عن الجميع",
+    "والخطوة التالية جملة حذف"
+   ],
+   "narration": "فتنقلب الجملة: بدل أن تسأل عن مستخدم واحد صارت تسأل عن كل المستخدمين، لأن الشرط الذي أضافه صحيح في كل الحالات. وتلك العلامة التي أغلق بها النص جعلت ما كتبه يُقرأ كشيفرة لا كبيانات. والخطوة التالية أخطر: إن كان المشغّل يسمح بتنفيذ جملتين متتاليتين، أضاف فاصلة منقوطة ثم جملة حذف، فحُذف الجدول كله.",
+   "duration": 29,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-security-injection-p04",
+   "kicker": "الحلّ",
+   "kicker_en": "The fix",
+   "title": "الشيفرة أولًا ثم القيمة",
+   "title_en": "Code first, then the value",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "تُبنى الشيفرة كاملة ويُترك فراغ للقيمة",
+    "ثم تُسلَّم القيمة على انفراد",
+    "فتصل موسومة بأنها بيانات"
+   ],
+   "narration": "الاستعلام ذو المعاملات يفعل شيئًا واحدًا بسيطًا: يبني الشيفرة أوّلًا كاملة، ويترك في مكان القيمة فراغًا، ثم يُسلّم القيمة على انفراد. فتصل إلى قاعدة البيانات موسومة بأنها بيانات، لا شيفرة. والحلّ ليس في تنقية النصّ من الحروف الخطرة، بل في ألّا يُقرأ النصّ كشيفرة أصلًا.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-security-injection-p05",
+   "kicker": "التنقية",
+   "kicker_en": "Sanitising",
+   "title": "لماذا لا تكفي",
+   "title_en": "Why it is not enough",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "قائمة حروف ممنوعة تُنسى منها واحدة",
+    "والترميز يتغيّر بين صيغة وأخرى",
+    "فالاعتماد على الفصل لا على الحجب"
+   ],
+   "narration": "هناك من يحاول تنقية النصّ بحجب حروف معيّنة، وهذا يفشل لأن قائمة الممنوع تتغيّر مع كل صيغة ترميز، وتُنسى منها واحدة فتصير الباب. والاعتماد الصحيح على الفصل بين البيانات والشيفرة، لأنه لا يحتاج أن يعرف كل حرف خطر، بل أن يضمن أن ما يأتي من الخارج لا يُفسَّر كأمر.",
+   "duration": 27,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-security-injection-p06",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "افصل ولا تُطهّر",
+   "title_en": "Separate, do not filter",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الحقن عبور بين لغتين",
+    "والمعاملات تُسلّم القيمة بيانات",
+    "وكل مكان تُبنى فيه جملة بالجمع خطر"
+   ],
+   "narration": "ما يبقى أن الحقن عبور مدخل من لغة بيانات إلى لغة شيفرة، وأن الحلّ فصل لا حجب: شيفرة تُبنى كاملة وقيمة تُسلَّم وحدها. وأن كل موضع تبني فيه جملة بجمع نصوص هو موضع تسأل فيه: هل يمكن أن يأتي هذا النصّ من الخارج؟",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-security-injection-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تخزين كلمات المرور: التجزئة وكلفتها",
+   "title_en": "Storing passwords: hashing and cost",
+   "title_px": 56,
+   "byline": "القسم التالي · تخزين كلمات المرور: التجزئة وكلفتها",
+   "url": "/book/backend-first-principles/security/passwords/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+   "narration": "القسم التالي ينقل السؤال من المدخل إلى ما تخزّنه عنه: كيف تحفظ كلمة المرور بحيث لا تعرفها أنت، ولا يفيد من يسرق قاعدتك.",
+   "duration": 16,
+   "reveal_at": "auto"
+  }
+ ]
+}

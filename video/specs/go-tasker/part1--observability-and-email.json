@@ -1,0 +1,107 @@
+{
+ "id": "go-tasker/part1--observability-and-email",
+ "book": "go-tasker",
+ "title": "Observability and email (المراقبة والبريد الإلكتروني)",
+ "head_left": "Production Ready Task Management Backend in Go (خدمة إدارة مهام جاهزة للإنتاج)",
+ "head_right": "Part 1 · Observability and email (الجزء الأول · المراقبة والبريد الإلكتروني)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/go-tasker/part1--observability-and-email.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "go-tasker-part1-observability-and-email-p01",
+   "kicker": "خدمتان بحساب",
+   "kicker_en": "Two services, two accounts",
+   "title": "تكامل لا كود من الصفر",
+   "title_en": "Integration, not new code",
+   "items": [
+    "حساب مراقبة وحساب بريد",
+    "مفتاح لكل منهما",
+    "وضعهما في ملف المتغيّرات"
+   ],
+   "narration": "المراقبة والبريد في هذا المشروع ليسا كودًا نكتبه من الصفر، بل تكامل مع خدمتين خارجيتين تحتاج كلٌّ منهما مفتاحًا. والفصل هنا عمليّ بالكامل: إنشاء الحسابين، وأخذ المفتاحين، ووضعهما في ملف المتغيّرات.",
+   "duration": 19.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part1-observability-and-email-p02",
+   "kicker": "مفتاح المراقبة",
+   "kicker_en": "The observability key",
+   "title": "يظهر مرة واحدة",
+   "title_en": "Shown once",
+   "items": [
+    "نسخه فور إنشائه",
+    "اختيار السجلّات والتتبّع الموزّع أو كليهما",
+    "الطلب الواحد يُرى من الخادم إلى قاعدة البيانات"
+   ],
+   "narration": "عند مزوّد المراقبة يُنشأ مفتاح ترخيص يُستخدم لإرسال السجلّات والآثار من الخادم إلى اللوحة، والمفتاح يظهر مرة واحدة عند إنشائه، فإن أُغلق الحوار بلا نسخه لزم إنشاء مفتاح آخر. ويُختار عند الإنشاء ما يُرسَل: السجلّات، أو التتبّع الموزّع، أو كليهما، وبهذين الخيارين يمكن أن نرى الطلب الواحد يمرّ من الخادم إلى قاعدة البيانات في لوحة واحدة.",
+   "duration": 35.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part1-observability-and-email-p03",
+   "kicker": "الإعداد في الشيفرة",
+   "kicker_en": "The config in code",
+   "title": "بنية واحدة تُتحقّق قبل الاستخدام",
+   "title_en": "One validated struct",
+   "items": [
+    "اسم الخدمة والبيئة مطلوبان دائمًا",
+    "مستوى السجلّات وصيغتها",
+    "حدّ للاستعلام البطيء"
+   ],
+   "narration": "الإعدادات ليست قيمًا مبثوثة، بل بنية واحدة تُقرأ من البيئة وتُتحقّق قبل الاستخدام. واسم الخدمة والبيئة مطلوبان دائمًا لأنّهما ما يميّز سجلّات الإنتاج عن سجلّات التطوير في اللوحة نفسها، وإعدادات السجلّات تحمل مستوى التسجيل وصيغته وحدًّا للاستعلام البطيء، فكل استعلام يتجاوز هذا الحدّ يُسجَّل، وتصير مشكلة الأداء ظاهرة قبل أن يشعر بها المستخدم.",
+   "duration": 33.1,
+   "reveal_at": "auto",
+   "code": "type ObservabilityConfig struct {\n    ServiceName string `koanf:\"service_name\" validate:\"required\"`\n    Environment string `koanf:\"environment\" validate:\"required\"`\n}",
+   "code_caption": "من مستودع الدورة: إعداد المراقبة"
+  },
+  {
+   "template": "section",
+   "id": "go-tasker-part1-observability-and-email-p04",
+   "kicker": "الصحة والبريد",
+   "kicker_en": "Health and email",
+   "title": "الحدّ الأدنى لخدمة منشورة",
+   "title_en": "The minimum for production",
+   "items": [
+    "فحوص الصحة: مفعّلة وبأي فاصل وما المهلة",
+    "القيمة الافتراضية تفحص قاعدة البيانات والذاكرة المؤقتة",
+    "مفتاح بريد واحد للقوالب"
+   ],
+   "narration": "البنية نفسها تحمل إعداد فحوص الصحة: هل تُشغَّل، وبأي فاصل زمني، وما المهلة القصوى، وأي الموارد تُفحص، والقيمة الافتراضية تفحص قاعدة البيانات والذاكرة المؤقتة، وهذا هو الحدّ الأدنى لخدمة تُنشر خلف موازن حمل. وأمّا البريد فيُؤخذ له مفتاح من مزوّد الإرسال ويوضع في متغيّر واحد، والقوالب تُكتب في حزمة مستقلّة وسنعود إليها في الجزء الثالث.",
+   "duration": 34.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "go-tasker-part1-observability-and-email-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تهيئة تخزين الملفات",
+   "title_en": "Object storage setup",
+   "byline": "الدرس التالي · تهيئة تخزين الملفات",
+   "url": "/book/go-tasker/part1/object-storage-setup/",
+   "note": "Production Ready Task Management Backend in Go — Sriniously؛ الترجمة العربية: المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الدرس القادم نهيّئ تخزين الملفات: خدمة تخزين كائنات متوافقة مع S3، وقيمها الأربع التي تُنسخ من لوحة المزوّد إلى ملف البيئة.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}
