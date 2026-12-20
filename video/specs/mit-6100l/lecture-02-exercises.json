@@ -1,0 +1,106 @@
+{
+ "id": "mit-6100l/lecture-02-exercises",
+ "book": "mit-6100l",
+ "title": "Finger exercises, lecture 2 (المحاضرة ٢: تمرين الأصابع وحلّه الرسمي)",
+ "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+ "head_right": "Lecture 2 of 26 (المحاضرة 2 من 26)",
+ "voice": {
+  "name": "Achird",
+  "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/mit-6100l/lecture-02--exercises.md",
+  "narration_source": "Written from that page's own Arabic text; the solution block is the page's own official solution, unmodified"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "mit-6100l-l02e-p01",
+   "kicker": "التمرين",
+   "kicker_en": "The exercise",
+   "title": "صنّف عددًا إلى موجب أو سالب أو صفر",
+   "title_en": "Classify a number",
+   "items": [
+    "لديك متغيّر عددي اسمه number",
+    "اطبع positive أو negative أو zero",
+    "بحسب قيمة المتغيّر"
+   ],
+   "narration": "لديك متغيّر اسمه number وله قيمة عددية، والمطلوب أن تطبع إحدى ثلاث سلاسل نصية بحسب قيمته: positive إن كان موجبًا، وnegative إن كان سالبًا، وzero إن كان صفرًا. والتمرين يبدو بديهيًّا، لكنه يختبر حالتك الأولى: هل غطّيت الحالات الثلاث كلها؟",
+   "duration": 25.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "mit-6100l-l02e-p02",
+   "kicker": "الطريق",
+   "kicker_en": "The way",
+   "title": "ثلاث حالات لا حالتان",
+   "title_en": "Three cases",
+   "items": [
+    "شرط أول للعدد الموجب",
+    "وشرط ثان للعدد السالب",
+    "وحالة أخيرة للصفر"
+   ],
+   "narration": "الطريق أن تكتب سلسلة شروط: شرط أول لعدد أكبر من صفر، ثم شرط بديل لعدد أصغر من صفر، ثم حالة أخيرة بلا شرط. والحالة الأخيرة هي المهمة هنا، لأن الصفر ليس موجبًا ولا سالبًا، ولو جعلت الشرط الثاني هو الأخير لطبع الصفر سالبًا أو لم يطبع شيئًا.",
+   "duration": 29.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "mit-6100l-l02e-p03",
+   "kicker": "الحل",
+   "kicker_en": "The solution",
+   "title": "الحل الرسمي",
+   "title_en": "The official solution",
+   "items": [
+    "شرط وبديل وبديل أخير",
+    "وكل فرع يطبع سلسلته"
+   ],
+   "narration": "الحل الرسمي يستخدم شرطًا أول لعدد أكبر من صفر، وشرطًا بديلًا لعدد أصغر من صفر، وفرعًا أخيرًا لا شرط له يطبع zero. واختيار الفرع الأخير بلا شرط هو ما يجعل الشيفرة تغطي كل الحالات الممكنة: ما لم يكن موجبًا ولا سالبًا فهو الصفر بالضرورة.",
+   "duration": 27.5,
+   "reveal_at": "auto",
+   "code": "if number > 0:\n    print('positive')\nelif number < 0:\n    print('negative')\nelse:\n    print('zero')",
+   "code_caption": "الحل الرسمي"
+  },
+  {
+   "template": "section",
+   "id": "mit-6100l-l02e-p04",
+   "kicker": "لماذا",
+   "kicker_en": "What it drills",
+   "title": "تغطية الحالات",
+   "title_en": "Covering the cases",
+   "items": [
+    "الشروط تُقرأ من أعلى",
+    "وأول شرط صحيح يفوز",
+    "وما لا شرط له يبقى للأخير"
+   ],
+   "narration": "التمرين يدرّبك على تغطية الحالات لا على كتابة شرط واحد صحيح. والشروط تُقرأ من أعلى، وأول شرط يتحقق يفوز ولا يُقرأ ما بعده. ولهذا يُوضع العام في الآخر، ويُوضع الخاص قبله. ومن يكتب الشروط بترتيب آخر يحصل على شيفرة تعمل في معظم الحالات وتخطئ في واحدة.",
+   "duration": 28.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "mit-6100l-l02e-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المحاضرة 3: التكرار",
+   "title_en": "Lecture 3: Iteration",
+   "byline": "الفيديو الثالث · التكرار",
+   "url": "/book/mit-6100l/lecture-03/index/",
+   "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · الترجمة العربية",
+   "narration": "في المحاضرة التالية ننتقل إلى التكرار.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "id": "mit-6100l/problem-sets-ps1",
+ "book": "mit-6100l",
+ "title": "Problem Set 1: Compound Interest (مجموعة المسائل 1 — الفائدة المركبة)",
+ "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+ "head_right": "Problem sets (مجموعات المسائل)",
+ "voice": {
+  "name": "Achird",
+  "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/mit-6100l/problem-sets--ps1.md",
+  "narration_source": "Written from that page's own Arabic text; the solution block is the page's own official solution, unmodified"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "mit-6100l-ps1-p01",
+   "kicker": "ما تدرّبه",
+   "kicker_en": "What it teaches",
+   "title": "الفائدة المركبة والبحث بالتنصيف",
+   "title_en": "Interest and bisection",
+   "items": [
+    "تدفّق التحكّم في بايثون",
+    "وصياغة حل حاسوبي لمشكلة",
+    "واستكشاف البحث بالتنصيف"
+   ],
+   "narration": "هذه المجموعة تدرّب ثلاثة أشياء: تدفّق التحكّم في بايثون، وصياغة حل حاسوبي لمشكلة، واستكشاف البحث بالتنصيف. والمسألة كلها عن المال: كم تدّخر لشراء بيت، وكيف يتغيّر ذلك إن ارتفع راتبك، وأي سعر فائدة يوصلك إلى هدفك في ثلاث سنوات.",
+   "duration": 24.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "mit-6100l-ps1-p02",
+   "kicker": "الأجزاء",
+   "kicker_en": "The parts",
+   "title": "ثلاثة أجزاء متتابعة",
+   "title_en": "Three parts",
+   "items": [
+    "الجزء الأول ادخار بمرتب ثابت",
+    "والثاني بمرتب يرتفع كل نصف سنة",
+    "والثالث يبحث عن سعر الفائدة"
+   ],
+   "narration": "المجموعة ثلاثة أجزاء متتابعة: الأول يحسب كم شهرًا تحتاج لتوفير الدفعة الأولى بمرتب ثابت، والثاني يعيد الحساب ومرتبك يرتفع كل نصف سنة، والثالث يعكس السؤال فيبحث عن سعر الفائدة الذي يوصلك إلى الهدف في مدة محدّدة. وكل جزء يبني على الذي قبله.",
+   "duration": 26.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "mit-6100l-ps1-p03",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "البحث بالتنصيف في مسألة مالية",
+   "title_en": "Bisection on money",
+   "items": [
+    "السعر بين صفر وواحد",
+    "وكل تخمين ينصف المجال",
+    "حتى يقترب الجواب بما يكفي"
+   ],
+   "narration": "الجزء الثالث هو قلب المجموعة: سعر الفائدة عدد بين صفر وواحد، وأنت تبحث عنه لا تحسبه. فتخمّن في المنتصف، وتحسب النتيجة عنده، فإن تجاوزت هدفك خفضت السعر، وإن قصّرت رفعته، ثم تخمّن من جديد. وهكذا ينصف المجال حتى يقترب الجواب بما يكفي، وهو البحث نفسه الذي رأيته في المحاضرات.",
+   "duration": 30.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "mit-6100l-ps1-p04",
+   "kicker": "الاختبار",
+   "kicker_en": "Testing",
+   "title": "اختبر قبل أن تسلّم",
+   "title_en": "Test before you submit",
+   "items": [
+    "ملف اختبار جاهز في المجلد",
+    "ويجب أن يكون مع ملفاتك",
+    "ويحاكي ما سيُصحَّح"
+   ],
+   "narration": "مع كل جزء ملف اختبار جاهز، وعليك أن تضعه في المجلد نفسه مع ملفاتك وتشغّله قبل التسليم. وهو يحاكي ما سيُصحَّح به، فإن نجح عندك نجح هناك. ولا تحذف تعليقات القالب المقدّم، لأن الاختبار يعتمد على أسماء المتغيّرات التي يحدّدها القالب.",
+   "duration": 25.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "mit-6100l-ps1-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مجموعة المسائل 2 — لعبة تخمين الكلمة",
+   "title_en": "Problem Set 2: Hangman",
+   "byline": "القسم التالي · مجموعة المسائل 2 — لعبة تخمين الكلمة",
+   "url": "/book/mit-6100l/problem-sets/ps2/",
+   "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · الترجمة العربية",
+   "narration": "في مجموعة المسائل الثانية ننتقل إلى لعبة تخمين الكلمة.",
+   "reveal_at": "auto",
+   "duration": 14,
+   "title_px": 68
+  }
+ ]
+}

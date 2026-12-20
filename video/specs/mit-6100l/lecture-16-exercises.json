@@ -1,0 +1,107 @@
+{
+ "id": "mit-6100l/lecture-16-exercises",
+ "book": "mit-6100l",
+ "title": "Finger Exercises Lecture 16 (التمرين القصير للمحاضرة 16)",
+ "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+ "head_right": "Lecture 16 of 26 (المحاضرة 16 من 26)",
+ "voice": {
+  "name": "Achird",
+  "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/mit-6100l/lecture-16--exercises.md",
+  "narration_source": "Written from that page's own Arabic text; the solution block is the page's own official solution, unmodified"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "mit-6100l-l16e-p01",
+   "kicker": "التمرين",
+   "kicker_en": "The exercise",
+   "title": "افرد قائمة متداخلة",
+   "title_en": "Flatten a nested list",
+   "items": [
+    "قائمة قد تحتوي قوائم فرعية",
+    "أرجع نسخة مفروضة",
+    "بلا تداخل"
+   ],
+   "narration": "التمرين يطلب دالة تأخذ قائمة قد تحتوي على قوائم فرعية، وتُرجع نسخة منها مفروضة، أي أن كل ما كان متداخلًا صار عناصر في مستوى واحد. فمثال الصفحة قائمة فيها قائمة داخل قائمة داخل قائمة، والناتج تسلسل واحد بلا أقواس.",
+   "duration": 24.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "mit-6100l-l16e-p02",
+   "kicker": "الطريق",
+   "kicker_en": "The way",
+   "title": "إن كانت قائمة فافردها",
+   "title_en": "Flatten the list case",
+   "items": [
+    "مرّ على العناصر",
+    "وإن كان العنصر قائمة فافردها بالنداء نفسه",
+    "وإلا فأضفه كما هو"
+   ],
+   "narration": "الطريق أن تمرّ على عناصر القائمة: إن كان العنصر قائمة فأنت أمام القائمة نفسها في مستوى أعمق، فتستدعي الدالة عليه وتضيف ما يعود منها. وإن كان غير ذلك أضفته كما هو. وبهذا يعمل المستوى الأول على كل المستويات، لأن كل مستوى يعالج ما تحته بالطريقة نفسها.",
+   "duration": 28.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "mit-6100l-l16e-p03",
+   "kicker": "الحل",
+   "kicker_en": "The solution",
+   "title": "الحل الرسمي",
+   "title_en": "The official solution",
+   "items": [
+    "قائمة نتيجة تبدأ فارغة",
+    "وفرعان بحسب النوع",
+    "وإرجاع النتيجة"
+   ],
+   "narration": "الحل الرسمي يبدأ بقائمة نتيجة فارغة، ثم حلقة على العناصر: إن كان العنصر قائمة مدّ النتيجة بما يُرجعه النداء عليه، وإن كان غير ذلك أضافه إلى النتيجة. وبعد الحلقة يُرجع النتيجة. ولاحظ الفرق بين الإضافة والمدّ: الإضافة تضع القائمة عنصرًا، والمدّ يضع عناصرها.",
+   "duration": 26.9,
+   "reveal_at": "auto",
+   "code": "def flatten(L):\n    result = []\n    for i in L:\n        if type(i) == list:\n            result.extend(flatten(i))\n        else:\n            result.append(i)\n    return result",
+   "code_caption": "الحل الرسمي"
+  },
+  {
+   "template": "section",
+   "id": "mit-6100l-l16e-p04",
+   "kicker": "لماذا",
+   "kicker_en": "What it drills",
+   "title": "التعاود على بنية متغيّرة العمق",
+   "title_en": "Recursion on depth",
+   "items": [
+    "العمق لا يُعرف مسبقًا",
+    "فالحلقات المتداخلة لا تكفي",
+    "والتعاود يتولّى أي عمق"
+   ],
+   "narration": "التمرين يعلّمك متى يكون التعاود ضرورة لا اختيارًا: عمق التداخل غير معروف مسبقًا، فلا يمكن أن تكتب حلقة لكل مستوى. والتعاود يتولّاه أيًّا كان العمق بالشيفرة نفسها. وهذا هو الفرق بين مسألة تُحلّ بحلقة وأخرى تحتاج إلى حلّ يعالج نفسه.",
+   "duration": 25.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "mit-6100l-l16e-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المحاضرة 17: الأصناف في بايثون",
+   "title_en": "Lecture 17: Python Classes",
+   "byline": "الفيديو السابع عشر · المحاضرة 17: الأصناف في بايثون",
+   "url": "/book/mit-6100l/lecture-17/index/",
+   "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · الترجمة العربية",
+   "narration": "في المحاضرة التالية ننتقل إلى الأصناف في بايثون.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

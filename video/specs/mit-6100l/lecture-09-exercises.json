@@ -1,0 +1,108 @@
+{
+ "id": "mit-6100l/lecture-09-exercises",
+ "book": "mit-6100l",
+ "title": "Finger Exercises, dot product (المحاضرة 9: تمرين الإصبع وحلّه الرسمي — حاصل الضرب النقطي)",
+ "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+ "head_right": "Lecture 9 of 26 (المحاضرة 9 من 26)",
+ "voice": {
+  "name": "Achird",
+  "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/mit-6100l/lecture-09--exercises.md",
+  "narration_source": "Written from that page's own Arabic text; the solution block is the page's own official solution, unmodified"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "mit-6100l-l09e-p01",
+   "kicker": "التمرين",
+   "kicker_en": "The exercise",
+   "title": "حاصل الضرب القياسي لصفّين",
+   "title_en": "Dot product",
+   "items": [
+    "صفّان من الأعداد بالطول نفسه",
+    "أرجع الطول ومجموع حواصل الضرب",
+    "في صفّ واحد"
+   ],
+   "narration": "التمرين يطلب دالة تأخذ صفّين من الأعداد بالطول نفسه، وتُرجع صفًّا فيه عنصران: الأول طول أحد الصفّين، والثاني مجموع حواصل ضرب العناصر المتناظرة. فمثال الصفحة يعطي ثلاثة واثنين وثلاثين للصفّين واحد واثنان وثلاثة، وأربعة وخمسة وستة.",
+   "duration": 22.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "mit-6100l-l09e-p02",
+   "kicker": "الطريق",
+   "kicker_en": "The way",
+   "title": "فهرس واحد للصفّين",
+   "title_en": "One index",
+   "items": [
+    "امرّ على الفهارس لا على العناصر",
+    "واضرب عنصري الصفّين عند الفهرس",
+    "واجمع في متغيّر"
+   ],
+   "narration": "الطريق أن تمرّ على الفهارس لا على العناصر، لأنك تحتاج العنصر المقابل من الصفّ الآخر. فعند كل فهرس تضرب عنصر الصفّ الأول في عنصر الصفّ الثاني وتضيف إلى مجموع يبدأ من صفر. ثم تُرجع صفًّا فيه الطول والمجموع، بالترتيب الذي طلبته المواصفة.",
+   "duration": 26.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "mit-6100l-l09e-p03",
+   "kicker": "الحل",
+   "kicker_en": "The solution",
+   "title": "الحل الرسمي",
+   "title_en": "The official solution",
+   "items": [
+    "مجموع يبدأ من صفر",
+    "وحلقة على الفهارس",
+    "وإرجاع صفّ من عنصرين"
+   ],
+   "narration": "الحل الرسمي يبدأ بمجموع صفر، ثم حلقة على المدى من صفر إلى طول الصفّ الأول، يضيف في كل دورة حاصل ضرب العنصرين عند الفهرس نفسه. وبعد الحلقة يُرجع صفًّا من عنصرين: طول الصفّ الأول، والمجموع. ولاحظ أن الطول يُؤخذ من الصفّ لا يُعدّ في الحلقة.",
+   "duration": 28.1,
+   "reveal_at": "auto",
+   "code": "def dot_product(tA, tB):\n    tot = 0\n    for i in range(len(tA)):\n        tot += tA[i]*tB[i]\n    return (len(tA), tot)",
+   "code_caption": "الحل الرسمي"
+  },
+  {
+   "template": "section",
+   "id": "mit-6100l-l09e-p04",
+   "kicker": "لماذا",
+   "kicker_en": "What it drills",
+   "title": "الفهرس وسيط بين صفّين",
+   "title_en": "Index as a bridge",
+   "items": [
+    "التكرار على العناصر لا يكفي هنا",
+    "لأن العنصر لا يعرف موضعه",
+    "فالفهرس هو الوسيط"
+   ],
+   "narration": "التمرين يعلّمك متى تتكرّر على العناصر ومتى تتكرّر على الفهارس: التكرار على العناصر مناسب حين تعمل على عنصر واحد، أما حين تحتاج العنصر المقابل من بنية أخرى فالفهرس هو الوسيط الوحيد. وهذا التمييز يظهر بعد ذلك في كل مقارنة بين قائمتين أو مصفوفتين.",
+   "duration": 26.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "mit-6100l-l09e-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المحاضرة 10: القوائم وقابلية التغيير",
+   "title_en": "Mutability",
+   "byline": "الفيديو العاشر · المحاضرة 10: القوائم وقابلية التغيير",
+   "url": "/book/mit-6100l/lecture-10/index/",
+   "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · الترجمة العربية",
+   "narration": "في المحاضرة التالية ننتقل إلى القوائم وقابلية التغيير.",
+   "reveal_at": "auto",
+   "duration": 14,
+   "title_px": 68
+  }
+ ]
+}

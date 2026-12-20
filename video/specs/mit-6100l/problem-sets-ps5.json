@@ -1,0 +1,106 @@
+{
+ "id": "mit-6100l/problem-sets-ps5",
+ "book": "mit-6100l",
+ "title": "Problem Set 5: Using Libraries (مجموعة المسائل 5 — استخدام المكتبات)",
+ "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+ "head_right": "Problem sets (مجموعات المسائل)",
+ "voice": {
+  "name": "Achird",
+  "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/mit-6100l/problem-sets--ps5.md",
+  "narration_source": "Written from that page's own Arabic text; the solution block is the page's own official solution, unmodified"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "mit-6100l-ps5-p01",
+   "kicker": "ما تدرّبه",
+   "kicker_en": "What it teaches",
+   "title": "استخدم مكتبة بدل أن تكتب",
+   "title_en": "Use a library",
+   "items": [
+    "مكتبات جاهزة تؤدي العمل",
+    "والبحث عن الدالة المناسبة",
+    "وقراءة توثيقها"
+   ],
+   "narration": "هذه المجموعة تعلّمك استخدام مكتبات موجودة مسبقًا لإنجاز هدف، لا كتابة كل شيء بنفسك. والمطلوب فيها قدر قليل جدًّا من الشيفرة، لأن العملية التعليمية هي إيجاد الدوال المفيدة داخل المكتبات وقراءة توثيقها واستخدامها. وهذا مهارة تُستخدم أكثر من كتابة الخوارزميات.",
+   "duration": 25.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "mit-6100l-ps5-p02",
+   "kicker": "المهمتان",
+   "kicker_en": "The tasks",
+   "title": "مرشّحات ورسائل مخفية",
+   "title_en": "Filters and hidden text",
+   "items": [
+    "مرشّح يحاكي عمى الألوان",
+    "ورسالة مخفية داخل صورة",
+    "وكلتاهما بمكتبة جاهزة"
+   ],
+   "narration": "المهمتان: الأولى تحاكي كيف يرى مصاب عمى الألوان صورة، فتغيّر قنوات الألوان كما تفعل المرشّحات الطبية. والثانية تكشف رسالة مخفية داخل صورة، بأن تقرأ البتّ الأخير من كل قيمة لون وتجمعها. وكلتاهما تُنجَز بمكتبة جاهزة لا بشيفرة تكتبها من الصفر.",
+   "duration": 25.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "mit-6100l-ps5-p03",
+   "kicker": "الطريق",
+   "kicker_en": "The way",
+   "title": "ابحث ثم اقرأ ثم استخدم",
+   "title_en": "Find, read, use",
+   "items": [
+    "ابحث عن الدالة التي تفعل ما تريد",
+    "واقرأ توثيقها لتعرف وسائطها",
+    "ثم استخدمها في حالتك"
+   ],
+   "narration": "الطريق ثلاث خطوات: ابحث عن الدالة التي تفعل ما تريد، ثم اقرأ توثيقها لتعرف ما تأخذه وما تُرجعه، ثم استخدمها في حالتك. والخطوة الوسطى هي التي يتخطاها المبتدئون، فيستدعون دالة بوسائط خاطئة ثم يظنون أن المكتبة لا تعمل.",
+   "duration": 23.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "mit-6100l-ps5-p04",
+   "kicker": "الدرس",
+   "kicker_en": "The lesson",
+   "title": "المكتبة جزء من لغتك",
+   "title_en": "The library is part of it",
+   "items": [
+    "من يقرأ التوثيق يحلّ أسرع",
+    "ومن يكتب كل شيء يبطؤ",
+    "والمهارة في الاختيار"
+   ],
+   "narration": "الدرس أن المكتبة الجاهزة جزء من اللغة التي تعمل بها، لا شيء خارج عنها. ومن يقرأ التوثيق ويختار الدالة المناسبة يحلّ في ساعة ما يكتبه غيره في يوم. وأما من يكتب كل شيء بنفسه فإنه يتعلّم كثيرًا ويبطؤ كثيرًا، والمهارة أن تعرف أيهما تحتاج الآن.",
+   "duration": 28.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "mit-6100l-ps5-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الجلسة التطبيقية 2: النصوص، والتكرار",
+   "title_en": "Recitation 2",
+   "byline": "القسم التالي · الجلسة التطبيقية 2: النصوص، والتكرار",
+   "url": "/book/mit-6100l/recitations/rec2/",
+   "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · الترجمة العربية",
+   "narration": "في الجلسة التطبيقية الثانية ننتقل إلى النصوص والتكرار.",
+   "reveal_at": "auto",
+   "duration": 14,
+   "title_px": 68
+  }
+ ]
+}

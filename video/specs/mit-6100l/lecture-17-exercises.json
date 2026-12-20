@@ -1,0 +1,108 @@
+{
+ "id": "mit-6100l/lecture-17-exercises",
+ "book": "mit-6100l",
+ "title": "Finger Exercises Lecture 17 (التمرين القصير للمحاضرة 17)",
+ "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+ "head_right": "Lecture 17 of 26 (المحاضرة 17 من 26)",
+ "voice": {
+  "name": "Achird",
+  "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/mit-6100l/lecture-17--exercises.md",
+  "narration_source": "Written from that page's own Arabic text; the solution block is the page's own official solution, unmodified"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "mit-6100l-l17e-p01",
+   "kicker": "التمرين",
+   "kicker_en": "The exercise",
+   "title": "صنف دائرة بست دوال",
+   "title_en": "A Circle class",
+   "items": [
+    "دالة بناء تأخذ نصف القطر",
+    "ودالتان لقراءته وتغييره",
+    "ودالة للمساحة وأخرى للمقارنة"
+   ],
+   "narration": "التمرين يطلب صنفًا يمثّل دائرة: دالة بناء تأخذ نصف القطر وتحفظه، ودالة تُرجع نصف القطر، وأخرى تغيّره، ودالة تُرجع المساحة باعتبار باي ثلاثة فاصلة أربعة عشر، ودالة تقارن دائرتين، ودالة تُرجع الأكبر بينهما.",
+   "duration": 20.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "mit-6100l-l17e-p02",
+   "kicker": "الطريق",
+   "kicker_en": "The way",
+   "title": "البيانات في الكائن والدوال حولها",
+   "title_en": "Data in the object",
+   "items": [
+    "نصف القطر صفة في الكائن",
+    "وكل دالة تأخذه من الكائن نفسه",
+    "ولا متغيّرات عامة"
+   ],
+   "narration": "الطريق أن تجعل نصف القطر صفة داخل الكائن، وتكتب كل دالة بحيث تقرأ الصفة من الكائن الذي استُدعيت عليه. فدالة المساحة تحسب من نصف القطر المحفوظ، ودالة المقارنة تقارن نصف قطرها بنصف قطر الدائرة الأخرى التي تُمرَّر لها. ولا تحتاج إلى أي متغيّر عام.",
+   "duration": 27.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "mit-6100l-l17e-p03",
+   "kicker": "الحل",
+   "kicker_en": "The solution",
+   "title": "الحل الرسمي",
+   "title_en": "The official solution",
+   "items": [
+    "البناء يحفظ نصف القطر",
+    "والدوال تقرأه وتغيّره",
+    "والمقارنة تأخذ دائرة أخرى"
+   ],
+   "narration": "الحل الرسمي يبدأ بدالة بناء تحفظ نصف القطر في صفة واحدة، ثم دالتين لقراءته وتغييره، ثم دالة مساحة تضربه في نفسه وتضرب في ثلاثة فاصلة أربعة عشر. ودالة تساوي تُرجع صحيحًا إن تساوى نصفا القطرين، ودالة أكبر تُرجع الدائرة ذات نصف القطر الأكبر.",
+   "duration": 26.9,
+   "reveal_at": "auto",
+   "code": "class Circle():\n    def __init__(self, radius):\n        self.r = radius\n    def get_radius(self):\n        return self.r\n    def set_radius(self, radius):\n        self.r = radius\n    def get_area(self):\n        return 3.14*self.r*self.r\n    def equal(self, c):\n        return (c.r == self.r)\n    def bigger(self, c):\n        if c.r > self.r:\n            return c\n        elif c.r < self.r:\n            return self\n        return self",
+   "code_caption": "الحل الرسمي"
+  },
+  {
+   "template": "section",
+   "id": "mit-6100l-l17e-p04",
+   "kicker": "لماذا",
+   "kicker_en": "What it drills",
+   "title": "الكائن يحمل حالته",
+   "title_en": "The object holds its state",
+   "items": [
+    "الحالة تعيش مع الكائن",
+    "والدوال تعمل عليها",
+    "فلا تُمرَّر البيانات في كل نداء"
+   ],
+   "narration": "التمرين يثبّت فكرة الكائن: البيانات تعيش داخله، والدوال تعمل عليها بلا أن تُمرَّر في كل نداء. فبدل أن تُمرّر نصف القطر إلى كل دالة، يُحفظ مرة ويُقرأ عند الحاجة. وهذا ما يجعل الكود أقرب إلى وصف الشيء الذي يتعامل معه البرنامج.",
+   "duration": 25.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "mit-6100l-l17e-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المحاضرة 18: المزيد من دوال الأصناف في بايثون",
+   "title_en": "Lecture 18: More Python Class Methods",
+   "byline": "الفيديو الثامن عشر · المحاضرة 18: المزيد من دوال الأصناف في بايثون",
+   "url": "/book/mit-6100l/lecture-18/index/",
+   "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · الترجمة العربية",
+   "narration": "في المحاضرة التالية ننتقل إلى المزيد من دوال الأصناف في بايثون.",
+   "reveal_at": "auto",
+   "duration": 14,
+   "title_px": 68
+  }
+ ]
+}

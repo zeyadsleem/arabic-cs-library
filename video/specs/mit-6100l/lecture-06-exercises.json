@@ -1,0 +1,108 @@
+{
+ "id": "mit-6100l/lecture-06-exercises",
+ "book": "mit-6100l",
+ "title": "Finger exercises, lecture 6 (المحاضرة ٦: تمرين الأصابع وحلّه الرسمي)",
+ "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+ "head_right": "Lecture 6 of 26 (المحاضرة 6 من 26)",
+ "voice": {
+  "name": "Achird",
+  "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/mit-6100l/lecture-06--exercises.md",
+  "narration_source": "Written from that page's own Arabic text; the solution block is the page's own official solution, unmodified"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "mit-6100l-l06e-p01",
+   "kicker": "التمرين",
+   "kicker_en": "The exercise",
+   "title": "خمّن عددًا بالتنصيف",
+   "title_en": "Guess by halving",
+   "items": [
+    "العدد بين صفر وألف",
+    "خمّن بالبحث بالتنصيف",
+    "واطبع عدد التخمينات والجواب"
+   ],
+   "narration": "لديك عدد صحيح بين صفر وألف، والمطلوب أن تخمّنه بالبحث بالتنصيف، ثم تطبع سطرين: عدد التخمينات التي استغرقتها، وقيمة العدد. والتلميح أنك إذا وقعت في المنتصف تمامًا بين عددين فاختر الأصغر، لأن هذا الاختيار يحدّد عدد التخمينات في النهاية.",
+   "duration": 24.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "mit-6100l-l06e-p02",
+   "kicker": "الطريق",
+   "kicker_en": "The way",
+   "title": "نصف المجال في كل خطوة",
+   "title_en": "Halve the range",
+   "items": [
+    "حدّ أدنى وحدّ أعلى",
+    "والتخمين في المنتصف",
+    "ثم يُضاف المجال إلى نصفه"
+   ],
+   "narration": "الطريق أن تحتفظ بحدّ أدنى وحدّ أعلى للمجال الذي ما زال ممكنًا، وتخمّن في منتصفه. فإن كان التخمين أصغر من العدد رفعت الحدّ الأدنى إليه، وإن كان أكبر خفضت الحدّ الأعلى، ثم خمّنت من جديد. وبهذا ينصف المجال في كل خطوة، ولهذا يكفي نحو عشر خطوات لألف عدد.",
+   "duration": 30.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "mit-6100l-l06e-p03",
+   "kicker": "الحل",
+   "kicker_en": "The solution",
+   "title": "الحل الرسمي",
+   "title_en": "The official solution",
+   "items": [
+    "عدّاد يبدأ بواحد",
+    "وحلقة تنتهي عند الإصابة",
+    "وطباعة السطرين"
+   ],
+   "narration": "الحل الرسمي يبدأ بحدّ أدنى صفر وحدّ أعلى ألف وواحد، ويخمّن في المنتصف، ثم يدور في حلقة ما دام التخمين مخالفًا للعدد، ويعدّل أحد الحدّين ويخمّن من جديد، ويزيد العدّاد. وبعد الحلقة يطبع عدد التخمينات والجواب في سطرين كما طُلب.",
+   "duration": 25.0,
+   "reveal_at": "auto",
+   "code": "low = 0\nhigh = 1001\nguess = (high+low)//2\ncount = 1\nwhile guess != N:\n    if guess < N:\n        low = guess\n    elif guess > N:\n        high = guess\n    guess = (high+low)//2\n    count += 1\n\nprint(\"count:\",count)\nprint(\"answer:\",guess)",
+   "code_caption": "الحل الرسمي"
+  },
+  {
+   "template": "section",
+   "id": "mit-6100l-l06e-p04",
+   "kicker": "لماذا",
+   "kicker_en": "What it drills",
+   "title": "لماذا التنصيف أسرع",
+   "title_en": "Why halving wins",
+   "items": [
+    "البحث الخطي يفحص واحدًا واحدًا",
+    "والتنصيف يطرح نصف الاحتمالات",
+    "فالفرق يظهر في الأعداد الكبيرة"
+   ],
+   "narration": "التمرين يجعلك تحسّ بالفرق بين البحث الخطي والتنصيف لا أن تحفظه: البحث الخطي يفحص عددًا واحدًا في كل خطوة، والتنصيف يطرح نصف الاحتمالات المتبقية. وفي ألف عدد يكفي عشرة تخمينات، وفي مليون يكفي عشرون، وهذا النمو البطيء هو ما ستعطيه المحاضرات التالية اسمًا ورمزًا.",
+   "duration": 27.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "mit-6100l-l06e-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المحاضرة 7: التفكيك والتجريد والدوال",
+   "title_en": "Lecture 7: Decomposition, abstraction, functions",
+   "byline": "الفيديو السابع · المحاضرة 7: التفكيك والتجريد والدوال",
+   "url": "/book/mit-6100l/lecture-07/index/",
+   "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · الترجمة العربية",
+   "narration": "في المحاضرة التالية ننتقل إلى التفكيك والتجريد والدوال.",
+   "reveal_at": "auto",
+   "duration": 14,
+   "title_px": 68
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "id": "mit-6100l/lecture-23-exercises",
+ "book": "mit-6100l",
+ "title": "Finger Exercises Lecture 23 (تمارين المحاضرة 23 وحلولها: أصناف التعقيد)",
+ "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+ "head_right": "Lecture 23 of 26 (المحاضرة 23 من 26)",
+ "voice": {
+  "name": "Achird",
+  "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/mit-6100l/lecture-23--exercises.md",
+  "narration_source": "Written from that page's own Arabic text; the solution block is the page's own official solution, unmodified"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "mit-6100l-l23e-p01",
+   "kicker": "التمرين",
+   "kicker_en": "The exercise",
+   "title": "رتّب ثلاث دوالّ",
+   "title_en": "Order three functions",
+   "items": [
+    "ثلاث دوال معطاة بالشيفرة",
+    "المطلوب رتبة النمو في أسوأ حالة",
+    "حدًّا أعلى وحدًّا أدنى"
+   ],
+   "narration": "التمرين يعطيك ثلاث دوال بالشيفرة، ويطلب رتبة نموّ كل واحدة في أسوأ حالة، حدًّا أعلى وحدًّا أدنى. والمطلوب أن تقرأ الشيفرة لا أن تشغّلها: أن تعرف من الحلقة ومن العمل داخلها كيف ينمو الزمن مع حجم المدخل.",
+   "duration": 23.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "mit-6100l-l23e-p02",
+   "kicker": "الطريق",
+   "kicker_en": "The way",
+   "title": "احسب ما يتكرّر",
+   "title_en": "Count the repetition",
+   "items": [
+    "عدد دورات الحلقة",
+    "وما يكلّفه العمل داخل الدورة",
+    "وأسوأ حالة لا المتوسطة"
+   ],
+   "narration": "الطريق أن تسأل سؤالين: كم دورة تدور الحلقة بحسب حجم المدخل، وما يكلّفه العمل داخل الدورة الواحدة. فإن كان العمل ثابتًا كانت الرتبة رتبة عدد الدورات. وإن كان العمل نفسه يتناسب مع الحجم، كالبحث في قائمة، ضربت الاثنين. وأسوأ حالة هي التي تُحسب.",
+   "duration": 26.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "mit-6100l-l23e-p03",
+   "kicker": "الحل",
+   "kicker_en": "The solution",
+   "title": "الحلول المنشورة",
+   "title_en": "The published answers",
+   "items": [
+    "الأولى خطّية",
+    "والثانية تربيعية",
+    "والثالثة لوغاريتمية"
+   ],
+   "narration": "الحلول المنشورة: الدالة الأولى خطّية، لأنها حلقة واحدة على مدى يتناسب مع حجم المدخل. والثانية تربيعية، لأنها حلقتان، وداخل الأولى بحث في قائمة طولها حجم المدخل. والثالثة لوغاريتمية، لأنها تقسم العدد على عشرة في كل دورة، فتنتهي بعدد الدورات الذي يساوي عدد أرقامه.",
+   "duration": 26.9,
+   "reveal_at": "auto",
+   "code": "def running_product(a):\n    product = 1\n    for i in range(5, a+5):\n        product *= i\n        if product == a:\n            return True\n    return False",
+   "code_caption": "الحل الرسمي"
+  },
+  {
+   "template": "section",
+   "id": "mit-6100l-l23e-p04",
+   "kicker": "لماذا",
+   "kicker_en": "What it drills",
+   "title": "العمل داخل الحلقة لا يُنسى",
+   "title_en": "The work inside",
+   "items": [
+    "حلقة واحدة لا تعني خطًّا",
+    "والبحث داخل قائمة عمل كامل",
+    "والقسمة على ثابت تنتهي بسرعة"
+   ],
+   "narration": "التمرين يعلّمك أشهر خطأ في حساب التعقيد: أن ترى حلقة واحدة فتحكم بأن الرتبة خطّية، وفي داخلها بحث في قائمة يكلّف ما يكلّفه الحجم كله. ولهذا تُحسب الحلقة وعملها معًا. وأما القسمة على ثابت في كل دورة فهي التي تجعل الدالة الثالثة لوغاريتمية لا خطّية.",
+   "duration": 28.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "mit-6100l-l23e-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المحاضرة 24: خوارزميات الترتيب",
+   "title_en": "Lecture 24: Sorting Algorithms",
+   "byline": "القسم التالي · المحاضرة 24: خوارزميات الترتيب",
+   "url": "/book/mit-6100l/lecture-24/index/",
+   "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · الترجمة العربية",
+   "narration": "في المحاضرة التالية ننتقل إلى خوارزميات الترتيب.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

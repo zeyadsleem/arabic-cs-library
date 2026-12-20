@@ -1,0 +1,106 @@
+{
+ "id": "mit-6100l/problem-sets-ps3",
+ "book": "mit-6100l",
+ "title": "Problem Set 3: Document Distance (مجموعة المسائل 3 — المسافة بين المستندات)",
+ "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+ "head_right": "Problem sets (مجموعات المسائل)",
+ "voice": {
+  "name": "Achird",
+  "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/mit-6100l/problem-sets--ps3.md",
+  "narration_source": "Written from that page's own Arabic text; the solution block is the page's own official solution, unmodified"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "mit-6100l-ps3-p01",
+   "kicker": "المسألة",
+   "kicker_en": "The problem",
+   "title": "كم يتشابه مستندان",
+   "title_en": "How similar",
+   "items": [
+    "مستندان نصيان",
+    "والمطلوب قياس تشابههما",
+    "بعدًّا حسابيًّا لا حكمًا"
+   ],
+   "narration": "المسألة أن تقيس تشابه مستندين نصيين بعدد لا بحكم: تقرأ نصين وتحسب كم يتشابهان. والفكرة أن تحوّل كل مستند إلى تمثيل رقمي، ثم تقارن التمثيلين. وهذا هو مدخل القواميس في بايثون، وهي الأداة التي تجعل الحساب ممكنًا.",
+   "duration": 23.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "mit-6100l-ps3-p02",
+   "kicker": "الخطوات",
+   "kicker_en": "The steps",
+   "title": "أربع خطوات متتابعة",
+   "title_en": "Four steps",
+   "items": [
+    "حوّل النص إلى قائمة كلمات",
+    "واحسب تكرار كل كلمة",
+    "ثم احسب التشابه بين التكرارين"
+   ],
+   "narration": "العمل أربع خطوات: تحوّل النص إلى قائمة كلمات بعد التنظيف، ثم تحسب تكرار كل كلمة في قاموس، ثم تحسب تشابه التكرارين بضرب داخلي بين المتجهين مقسومًا على طوليهما. وكل خطوة دالة مساعدة مستقلة تختبرها وحدها قبل أن تجمعها.",
+   "duration": 23.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "mit-6100l-ps3-p03",
+   "kicker": "القاموس",
+   "kicker_en": "The dictionary",
+   "title": "القاموس هو القلب",
+   "title_en": "The dictionary is the core",
+   "items": [
+    "المفتاح هو الكلمة",
+    "والقيمة هي عدد ظهورها",
+    "والقاموس يجعل العدّ سريعًا"
+   ],
+   "narration": "القاموس هو قلب هذه المجموعة: مفتاحه الكلمة وقيمته عدد ظهورها، فتمرّ على الكلمات مرة واحدة وتزيد قيمة كل كلمة. وبهذا يصير العدّ سريعًا مهما كبر النص، لأن البحث عن مفتاح في القاموس لا يمرّ على كل ما فيه. وهذه هي الميزة التي من أجلها تُستخدم القواميس.",
+   "duration": 28.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "mit-6100l-ps3-p04",
+   "kicker": "الدرس",
+   "kicker_en": "The lesson",
+   "title": "حوّل المسألة إلى بيانات",
+   "title_en": "Turn it into data",
+   "items": [
+    "المقارنة تحتاج تمثيلًا",
+    "والتمثيل الجيد يجعل الحساب بسيطًا",
+    "والتمثيل السيئ يجعله مستحيلًا"
+   ],
+   "narration": "الدرس الأكبر أن المسألة الغامضة تصير قابلة للحل حين تحوّلها إلى بيانات: مستندان لا يمكن مقارنتهما، لكن قاموسين من التكرارات يمكن ضربهما وحساب زاوية بينهما. وهذا الاختيار للتمثيل هو ما يميّز من يحلّ المسألة عمّن يدور حولها.",
+   "duration": 23.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "mit-6100l-ps3-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مجموعة المسائل 4 — العودية والتشفير",
+   "title_en": "Problem Set 4: Recursion and Caesar Cipher",
+   "byline": "القسم التالي · مجموعة المسائل 4 — العودية والتشفير",
+   "url": "/book/mit-6100l/problem-sets/ps4/",
+   "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · الترجمة العربية",
+   "narration": "في مجموعة المسائل الرابعة ننتقل إلى العودية والتشفير.",
+   "reveal_at": "auto",
+   "duration": 14,
+   "title_px": 68
+  }
+ ]
+}

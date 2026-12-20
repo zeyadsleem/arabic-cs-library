@@ -1,0 +1,106 @@
+{
+ "id": "mit-6100l/problem-sets-ps4",
+ "book": "mit-6100l",
+ "title": "Problem Set 4: Recursion and Caesar Cipher (مجموعة المسائل 4 — العودية والتشفير)",
+ "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+ "head_right": "Problem sets (مجموعات المسائل)",
+ "voice": {
+  "name": "Achird",
+  "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/mit-6100l/problem-sets--ps4.md",
+  "narration_source": "Written from that page's own Arabic text; the solution block is the page's own official solution, unmodified"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "mit-6100l-ps4-p01",
+   "kicker": "موضوعان",
+   "kicker_en": "Two topics",
+   "title": "أشجار وتشفير",
+   "title_en": "Trees and ciphers",
+   "items": [
+    "الجزء الأول عودية وأشجار",
+    "والثاني أصناف وتشفير",
+    "ولا يعتمد أحدهما على الآخر"
+   ],
+   "narration": "تنقسم هذه المجموعة إلى موضوعين: الأول يركّز على الاستدعاء الذاتي والأشجار، والثاني على الأصناف وعلم التشفير. والموضوعان غير معتمدين أحدهما على الآخر، فيمكنك العمل عليهما بالتوازي أو بترتيب مختلف. وهذه أول مرة تُعطى فيها شيفرة جاهزة يجب ألّا تغيّر أسماءها.",
+   "duration": 25.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "mit-6100l-ps4-p02",
+   "kicker": "الأشجار",
+   "kicker_en": "Trees",
+   "title": "ارتفاع الشجرة وأكوامها",
+   "title_en": "Height and heaps",
+   "items": [
+    "الشجرة تمثَّل بقوائم متداخلة",
+    "والارتفاع يُحسب بالاستدعاء الذاتي",
+    "والكومة ترتيب خاص فيها"
+   ],
+   "narration": "الجزء الأول يمثّل الشجرة بقوائم متداخلة، ويطلب حساب ارتفاعها بالاستدعاء الذاتي: ارتفاع الشجرة واحد زائد أكبر ارتفاع في أبنائها. ثم يمضي إلى الأكوام، وهي أشجار لها شرط ترتيب بين الأب وابنه، ويطلب فحص هذا الشرط على شجرة معطاة.",
+   "duration": 23.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "mit-6100l-ps4-p03",
+   "kicker": "التشفير",
+   "kicker_en": "The cipher",
+   "title": "أصناف تحمل رسالة",
+   "title_en": "Messages as objects",
+   "items": [
+    "صنف للرسالة ولها نص",
+    "وصنف للنص الواضح يرثها",
+    "وصنف للمشفّر يشفّر ويفكّ"
+   ],
+   "narration": "الجزء الثاني يبني أصنافًا للرسائل: صنف أساسي يحمل نصًّا ويعرف كيف يخبر عن نفسه، وصنف للنص الواضح يرثه ويضيف عدد الكلمات، وصنف للمشفّر يرثه ويضيف التشفير وفكّه بمفتاح. والوراثة هنا هي الأداة، لأن السلوك المشترك واحد والخاص قليل.",
+   "duration": 23.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "mit-6100l-ps4-p04",
+   "kicker": "القاعدة",
+   "kicker_en": "The rule",
+   "title": "لا تغيّر ما أُعطي لك",
+   "title_en": "Do not rename",
+   "items": [
+    "أسماء الملفات ثابتة",
+    "وأسماء الدوال والطرائق ثابتة",
+    "وسلاسل التوثيق تبقى"
+   ],
+   "narration": "قاعدة هذه المجموعة أن ما أُعطي لك يبقى كما هو: أسماء الملفات، وأسماء الدوال والطرائق، وسلاسل التوثيق. وتكتب جسم الدالة وحدها. والسبب أن التصحيح آلي ينادي على الأسماء نفسها، وأن تغييرها يجعل شيفرة صحيحة تبدو غير موجودة.",
+   "duration": 23.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "mit-6100l-ps4-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مجموعة المسائل 5 — استخدام المكتبات",
+   "title_en": "Problem Set 5: Using Libraries",
+   "byline": "القسم التالي · مجموعة المسائل 5 — استخدام المكتبات",
+   "url": "/book/mit-6100l/problem-sets/ps5/",
+   "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · الترجمة العربية",
+   "narration": "في مجموعة المسائل الخامسة ننتقل إلى استخدام المكتبات.",
+   "reveal_at": "auto",
+   "duration": 14,
+   "title_px": 68
+  }
+ ]
+}

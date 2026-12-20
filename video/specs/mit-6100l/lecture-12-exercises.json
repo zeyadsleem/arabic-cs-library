@@ -1,0 +1,108 @@
+{
+ "id": "mit-6100l/lecture-12-exercises",
+ "book": "mit-6100l",
+ "title": "Finger Exercises, count square roots (المحاضرة 12: تمرين الإصبع وحلّه الرسمي — عدّ الجذور التربيعية)",
+ "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+ "head_right": "Lecture 12 of 26 (المحاضرة 12 من 26)",
+ "voice": {
+  "name": "Achird",
+  "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/mit-6100l/lecture-12--exercises.md",
+  "narration_source": "Written from that page's own Arabic text; the solution block is the page's own official solution, unmodified"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "mit-6100l-l12e-p01",
+   "kicker": "التمرين",
+   "kicker_en": "The exercise",
+   "title": "كم عنصرًا مربّعه في القائمة",
+   "title_en": "How many are squares",
+   "items": [
+    "قائمة أعداد موجبة بلا تكرار",
+    "عدّ العناصر التي مربّعها في القائمة",
+    "وأرجع العدد"
+   ],
+   "narration": "التمرين يطلب دالة تأخذ قائمة أعداد موجبة بلا تكرار، وتُرجع كم عنصرًا فيها مربّعه موجود أيضًا في القائمة نفسها. ففي القائمة ثلاثة وأربعة واثنان وواحد وتسعة وخمسة وعشرين، ثلاثة عناصر مربّعاتها في القائمة، وهي الواحد والتسعة والخمسة والعشرون.",
+   "duration": 23.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "mit-6100l-l12e-p02",
+   "kicker": "الطريق",
+   "kicker_en": "The way",
+   "title": "مرّ على العناصر واسأل عن المربّع",
+   "title_en": "Ask about the square",
+   "items": [
+    "عدّاد يبدأ من صفر",
+    "ولكل عنصر اسأل عن مربّعه",
+    "وزد العدّاد إن وجدته"
+   ],
+   "narration": "الطريق أن تبدأ بعدّاد صفر، وتمرّ على عناصر القائمة، وتسأل عن كل عنصر: هل مربّعه موجود في القائمة؟ فإن كان موجودًا زدت العدّاد. والبحث هنا داخل القائمة نفسها، ولا تحتاج إلى قائمة مساعدة ولا إلى ترتيب، لأن السؤال مطروح على القائمة كما هي.",
+   "duration": 26.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "mit-6100l-l12e-p03",
+   "kicker": "الحل",
+   "kicker_en": "The solution",
+   "title": "الحل الرسمي",
+   "title_en": "The official solution",
+   "items": [
+    "عدّاد وحلقة واحدة",
+    "وشرط وجود المربّع",
+    "وإرجاع العدّاد"
+   ],
+   "narration": "الحل الرسمي عدّاد يبدأ من صفر، وحلقة على عناصر القائمة، وشرط واحد: إن كان مربّع العنصر موجودًا في القائمة زاد العدّاد. ثم يُرجع العدّاد. وهو حل قصير لأن المواصفة ضمنت أمرين: أن الأعداد موجبة، وأنها بلا تكرار، فلم يحتج الحل إلى حماية من التكرار.",
+   "duration": 27.5,
+   "reveal_at": "auto",
+   "code": "def count_sqrts(nums_list):\n    cnt = 0\n    for i in nums_list:\n        if i*i in nums_list:\n            cnt += 1\n    return cnt",
+   "code_caption": "الحل الرسمي"
+  },
+  {
+   "template": "section",
+   "id": "mit-6100l-l12e-p04",
+   "kicker": "لماذا",
+   "kicker_en": "What it drills",
+   "title": "قراءة المواصفة",
+   "title_en": "Read the spec",
+   "items": [
+    "المواصفة قالت بلا تكرار",
+    "فلا حاجة إلى مجموعة",
+    "وقالت موجبة فسقطت حالة الصفر"
+   ],
+   "narration": "التمرين يدرّبك على قراءة المواصفة قبل كتابة الشيفرة: لأن القائمة بلا تكرار لم يحتج الحل إلى منع عدّ العنصر مرتين، ولأن الأعداد موجبة سقطت حالة الصفر ومربّعه. وكل شرط في المواصفة يوفّر عليك حماية، ومن لا يقرأها يكتب شيفرة أطول ويظن أنها أحوط.",
+   "duration": 26.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "mit-6100l-l12e-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المحاضرة 13: الاستثناءات (Exceptions) والتأكيدات",
+   "title_en": "Assertions",
+   "byline": "الفيديو الثالث عشر · Assertions (المحاضرة 13",
+   "url": "/book/mit-6100l/lecture-13/index/",
+   "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · الترجمة العربية",
+   "narration": "في المحاضرة التالية ننتقل إلى الاستثناءات والتأكيدات.",
+   "reveal_at": "auto",
+   "duration": 14,
+   "title_px": 60
+  }
+ ]
+}

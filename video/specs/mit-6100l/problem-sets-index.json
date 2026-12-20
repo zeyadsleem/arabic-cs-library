@@ -1,0 +1,105 @@
+{
+ "id": "mit-6100l/problem-sets-index",
+ "book": "mit-6100l",
+ "title": "Problem Sets (مجموعات المسائل — المقدمة والتثبيت (PS 0))",
+ "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+ "head_right": "Problem sets (مجموعات المسائل)",
+ "voice": {
+  "name": "Achird",
+  "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/mit-6100l/problem-sets--index.md",
+  "narration_source": "Written from that page's own Arabic text; the solution block is the page's own official solution, unmodified"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "mit-6100l-ps0-p01",
+   "kicker": "ما هي",
+   "kicker_en": "What they are",
+   "title": "ست مجموعات مسائل",
+   "title_en": "Six problem sets",
+   "items": [
+    "من التثبيت إلى استخدام المكتبات",
+    "تُقيَّم ضمن المقرر",
+    "والتثبيت نفسه خارج الدرجة"
+   ],
+   "narration": "مجموعات المسائل في هذا المقرر ست: المقدمة والتثبيت، ثم الفائدة المركبة، ثم لعبة تخمين الكلمة، ثم المسافة بين المستندات، ثم العودية والتشفير، ثم استخدام المكتبات. وهي تُقيَّم ضمن المقرر، باستثناء مجموعة التثبيت فهي خارج الدرجة، لأنها لضبط أدواتك لا لاختبار فهمك.",
+   "duration": 25.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "mit-6100l-ps0-p02",
+   "kicker": "التثبيت",
+   "kicker_en": "Installation",
+   "title": "جهّز أدواتك أولًا",
+   "title_en": "Set up first",
+   "items": [
+    "ثبّت لغة بايثون وإصدارها المطلوب",
+    "وجهّز محرّرًا ينفّذ ملفاتك",
+    "وتأكد أن الأمر يعمل من الطرفية"
+   ],
+   "narration": "قبل أي مجموعة مسائل جهّز أدواتك: ثبّت إصدار بايثون المطلوب، وجهّز محرّرًا ينفّذ ملفاتك، وتأكد أنك تستطيع تشغيل ملف من الطرفية. والخطوة الأخيرة هي التي يتخطاها كثيرون، ثم يكتشفون في أول تسليم أن الشيفرة تعمل في المحرّر ولا تعمل عندهم في الطرفية.",
+   "duration": 26.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "mit-6100l-ps0-p03",
+   "kicker": "البنية",
+   "kicker_en": "The structure",
+   "title": "ملف لكل جزء وملف اختبار",
+   "title_en": "A file per part",
+   "items": [
+    "كل مجموعة مقسّمة إلى أجزاء",
+    "ولكل جزء ملف بايثون باسم محدّد",
+    "وملف اختبار تتحقق به قبل التسليم"
+   ],
+   "narration": "كل مجموعة مقسّمة إلى أجزاء، ولكل جزء ملف بايثون باسم محدّد لا تغيّره، ومعه ملف اختبار تتحقق به قبل التسليم. والتزم بأسماء المتغيّرات والدوال المطلوبة، لأن الاختبار الآلي ينادي عليها بأسمائها. والاسم المخالف يعني صفرًا ولو كانت الشيفرة صحيحة.",
+   "duration": 24.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "mit-6100l-ps0-p04",
+   "kicker": "السياسة",
+   "kicker_en": "The policy",
+   "title": "التعاون مسموح والتسليم فردي",
+   "title_en": "Collaborate, submit alone",
+   "items": [
+    "يمكن العمل مع زملاء",
+    "ولا يجوز تسليم الشيفرة نفسها",
+    "وتُذكر أسماء المتعاونين"
+   ],
+   "narration": "التعاون مسموح في هذه المجموعات، لكن كل طالب يكتب تكليفه ويسلّمه منفصلًا، ولا يجوز أن يتطابق ملفان، ولا النظر في شيفرة زميل ونسخها. وتُذكر أسماء المتعاونين في تعليق في بداية كل ملف. والقاعدة واضحة لأن الغرض أن تتعلم لا أن تُسلّم.",
+   "duration": 25.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "mit-6100l-ps0-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مجموعة المسائل 1 — الفائدة المركبة",
+   "title_en": "Problem Set 1: Compound Interest",
+   "byline": "القسم التالي · مجموعة المسائل 1 — الفائدة المركبة",
+   "url": "/book/mit-6100l/problem-sets/ps1/",
+   "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · الترجمة العربية",
+   "narration": "في مجموعة المسائل الأولى ننتقل إلى الفائدة المركبة.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}
