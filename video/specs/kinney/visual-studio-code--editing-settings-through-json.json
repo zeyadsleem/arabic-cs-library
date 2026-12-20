@@ -1,0 +1,101 @@
+{
+  "id": "kinney/visual-studio-code--editing-settings-through-json",
+  "book": "kinney",
+  "title": "Editing Settings via JSON (تحرير الإعدادات عبر JSON)",
+  "head_left": "Visual Studio Code (محرّر Visual Studio Code)",
+  "head_right": "Editing Settings via JSON",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/visual-studio-code--editing-settings-through-json.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-visual-studio-code--editing-settings-through-json-p01",
+      "kicker": "لماذا",
+      "kicker_en": "Why",
+      "items": [
+        "الواجهة المرئية مريحة",
+        "لكن الملف يمنح تحكّمًا أقدم وأعمق",
+        "وبعض التخصيصات لا توجد إلا فيه"
+      ],
+      "title": "ملف وراء الواجهة",
+      "title_en": "A file behind the interface",
+      "narration": "يوفّر محرّر الإعدادات واجهة مرئية مريحة، لكن تحرير ملف الإعدادات مباشرة يمنحك تحكّمًا أكثر تقدمًا وهو ضروري لبعض التخصيصات. وملفات الإعدادات هي ملفات نصية عادية مصاغة بتنسيق JSON، وهذا هو سبب قوّتها: نص يمكن نسخه ومقارنته وإيداعه في المستودع.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-visual-studio-code--editing-settings-through-json-p02",
+      "kicker": "الوصول",
+      "kicker_en": "Access",
+      "items": [
+        "أيقونة في محرّر الإعدادات",
+        "أو أمر من لوحة الأوامر",
+        "وكلاهما يفتح الملف نفسه"
+      ],
+      "title": "طريقان إلى الملف",
+      "title_en": "Two ways in",
+      "narration": "الوصول إلى الملف من طريقين: في محرّر الإعدادات تنقر أيقونة فتح الإعدادات بصيغة JSON في الزاوية العلوية اليمنى، وسيفتح ذلك ملف الإعدادات للنطاق المحدّد حاليًا، سواء كان المستخدم أو مساحة العمل. أو تفتح لوحة الأوامر وتنفّذ أمر فتح إعدادات المستخدم، ولفتح إعدادات مساحة العمل تنفّذ أمر مساحة العمل.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-visual-studio-code--editing-settings-through-json-p03",
+      "kicker": "النطاق",
+      "kicker_en": "Scope",
+      "items": [
+        "إعدادات المستخدم تلازمك",
+        "وإعدادات مساحة العمل تخصّ المشروع",
+        "والاختيار بينهما قرار"
+      ],
+      "title": "أي ملف تفتح",
+      "title_en": "Which file you open",
+      "narration": "الفرق بين النطاقين هو الفرق بين تفضيل يلازمك في كل مشروع وسلوك يخصّ هذا المستودع. فإعدادات المستخدم تنتقل معك، وإعدادات مساحة العمل تُشارك مع الفريق لأنها تسكن في المستودع. والاختيار بينهما قرار يُتخذ مرة لكل إعداد، لا عادة تُترك للحظة.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-visual-studio-code--editing-settings-through-json-p04",
+      "kicker": "الموضع",
+      "kicker_en": "The location",
+      "items": [
+        "مسار يختلف بنظام التشغيل",
+        "فلا تحفظه في ذاكرتك",
+        "بل افتحه من الأداة"
+      ],
+      "title": "أين يسكن الملف",
+      "title_en": "Where the file lives",
+      "narration": "حسب نظامك الأساسي يقع ملف إعدادات المستخدم في مسار مختلف: على ويندوز في مجلّد بيانات التطبيق، وعلى الأنظمة الأخرى في مجلّد الإعدادات المنزلي. والدرس العملي أن تحفظ الطريق إلى الملف لا المسار نفسه، فالطريق يبقى صحيحًا حين يتغيّر النظام أو الإصدار.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-visual-studio-code--editing-settings-through-json-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "إعدادات Steve المفضّلة وإعدادات شائعة أخرى",
+      "title_en": "Steve's Favorite and Other Popular Settings",
+      "title_px": 52,
+      "byline": "القسم التالي · إعدادات Steve المفضّلة وإعدادات شائعة أخرى",
+      "url": "/book/kinney/visual-studio-code/favorite-vs-code-settings/",
+      "note": "Visual Studio Code — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "بعد أن عرفت أين يسكن الملف، يأتي ما يُكتب فيه: إعدادات مفضّلة وشائعة.",
+      "reveal_at": "auto"
+    }
+  ]
+}

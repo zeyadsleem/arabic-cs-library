@@ -1,0 +1,101 @@
+{
+  "id": "kinney/visual-studio-code--settings-via-env-vars-vscode",
+  "book": "kinney",
+  "title": "Controlling Settings With Environment Variables (التحكّم في الإعدادات بمتغيّرات البيئة)",
+  "head_left": "Visual Studio Code (محرّر Visual Studio Code)",
+  "head_right": "Controlling Settings With Environment Variables",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/visual-studio-code--settings-via-env-vars-vscode.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-visual-studio-code--settings-via-env-vars-vscode-p01",
+      "kicker": "الفكرة",
+      "kicker_en": "The idea",
+      "items": [
+        "إعداد واحد لبيئات مختلفة",
+        "بنظام تشغيل أو مرحلة أو مستخدم",
+        "بلا نسخ ملفات"
+      ],
+      "title": "إعداد يتغيّر مع البيئة",
+      "title_en": "A setting that follows the environment",
+      "narration": "تتيح لك متغيّرات البيئة ضبط إعدادات المحرّر ديناميكيًّا بناءً على بيئة نظامك. ويفيد ذلك في تكييف الإعدادات مع أنظمة تشغيل مختلفة، أو مراحل تطوير مختلفة كالتطوير والتهيئة والإنتاج، أو تهيئات خاصة بمستخدم معيّن، بلا أن تنسخ ملف إعدادات لكل حالة.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-visual-studio-code--settings-via-env-vars-vscode-p02",
+      "kicker": "الصياغة",
+      "kicker_en": "The syntax",
+      "items": [
+        "قوسان ونقطتان واسم المتغيّر",
+        "داخل ملف الإعدادات",
+        "فيُقرأ عند التشغيل"
+      ],
+      "title": "كيف يُشار إلى المتغيّر",
+      "title_en": "How the variable is referenced",
+      "narration": "يمكنك الإشارة إلى متغيّرات البيئة في ملف الإعدادات بصياغة مخصّصة: قوسان ثم نقطتان ثم اسم المتغيّر ثم قوس إغلاق. والصياغة تُقرأ عند التشغيل، فيأخذ الإعداد قيمته من البيئة التي يعمل فيها المحرّر في تلك اللحظة.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-visual-studio-code--settings-via-env-vars-vscode-p03",
+      "kicker": "الافتراضي",
+      "kicker_en": "The default",
+      "items": [
+        "قيمة افتراضية بعد نقطتين",
+        "إن لم يُضبط المتغيّر",
+        "فلا يفشل الإعداد"
+      ],
+      "title": "قيمة احتياطية",
+      "title_en": "A fallback value",
+      "narration": "الصياغة تسمح بقيمة افتراضية تُكتب بعد اسم المتغيّر، فتُستخدم إذا لم يُضبط متغيّر البيئة. وهذا هو ما يجعل الإعداد آمنًا على جهاز زميل لم يضبط المتغيّر: يعمل بالقيمة الافتراضية بدل أن ينهار أو يفرغ.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-visual-studio-code--settings-via-env-vars-vscode-p04",
+      "kicker": "الجاهز",
+      "kicker_en": "Built in",
+      "items": [
+        "متغيّرات يدعمها المحرّر جاهزة",
+        "مثل حجم الخط",
+        "فتضبط بلا ملف إضافي"
+      ],
+      "title": "متغيّرات مدعومة أصلًا",
+      "title_en": "Variables supported out of the box",
+      "narration": "يدعم المحرّر أيضًا مجموعة من هذه المتغيّرات جاهزة، ومنها متغيّر حجم الخط الذي يضبط حجم النص ديناميكيًّا. وهذه المتغيّرات تعطيك الطريقة نفسها بلا أن تكتب ملفًا إضافيًّا، فتكفي قيمة في البيئة ليتبعها الإعداد.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney/visual-studio-code--settings-via-env-vars-vscode-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تمارين",
+      "title_en": "Exercises",
+      "title_px": 66,
+      "byline": "القسم التالي · تمارين",
+      "url": "/book/kinney/visual-studio-code/vscode-snippet-exercises/",
+      "note": "Visual Studio Code — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "بعد أن صارت الإعدادات تتبع البيئة، يأتي ما يُختصر به الكتابة: المقتطفات وتمارينها.",
+      "reveal_at": "auto"
+    }
+  ]
+}
