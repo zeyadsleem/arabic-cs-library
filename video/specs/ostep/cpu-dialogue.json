@@ -1,0 +1,116 @@
+{
+ "id": "ostep/cpu-dialogue",
+ "book": "ostep",
+ "title": "Chapter 11 Dialogue: Scheduling (الفصل 11: حوار: الجدولة)",
+ "head_left": "Operating Systems: Three Easy Pieces (أنظمة التشغيل: ثلاث قطع سهلة)",
+ "head_right": "Chapter 11 (الفصل 11)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "ostep-11-p01",
+   "title": "حوار: الجدولة",
+   "title_en": "Dialogue: Scheduling",
+   "items": [
+    "حوار ختامي",
+    "مراجعة الآليات والسياسات",
+    "وسؤال الامتحان"
+   ],
+   "narration": "يأتي هذا الفصل حوارًا ختاميًّا بعد رحلة طويلة في افتراضية المعالج. يعيد الأستاذ والطالب ترتيب ما تعلّماه: آليات تحاكي المعالج، وسياسات تختار من يعمل بعده، وأسئلة ما زالت بلا جواب نهائي.",
+   "duration": 19.51,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ostep-11-p02",
+   "kicker": "الآليات",
+   "title": "ما تعلّمناه",
+   "title_en": "What we learned",
+   "items": [
+    "آليات تحاكي المعالج",
+    "وسياسات تختار التالي",
+    "وكلتاهما لازمة"
+   ],
+   "narration": "تعلّم الطالب أنّ في نظام التشغيل حزمة من الآليات تحاكي المعالج، وحزمة من السياسات تختار أيّ المهام يعمل بعدها. والآلية بلا سياسة لا تُنجز شيئًا، والسياسة بلا آلية تبقى كلامًا.",
+   "duration": 18.97,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ostep-11-p03",
+   "kicker": "السياسات",
+   "title": "دروس السياسات",
+   "title_en": "Lessons on policies",
+   "items": [
+    "الأقصر أولًا يقلّل الانتظار",
+    "والدوران يوزّع العدل",
+    "والمتعدّد المستويات يوفّق"
+   ],
+   "narration": "من دروس السياسات أنّ تقديم المهام القصيرة يقلّل متوسّط زمن الانتظار، وأنّ الدوران يوزّع الوقت بالعدل، وأنّ المجدول متعدّد المستويات يحاول الجمع بين الفائدتين. لكنّ بناء مجدول حقيقي يبقى صعبًا.",
+   "duration": 18.97,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ostep-11-p04",
+   "kicker": "الموقف",
+   "title": "ارتياب النظام",
+   "title_en": "The OS is paranoid",
+   "items": [
+    "النظام يريد البقاء المتحكّم",
+    "والبرنامج يعمل بثقة",
+    "والقتل عقوبة الشارد"
+   ],
+   "narration": "لاحظ الطالب أنّ نظام التشغيل شديد الارتياب: يريد أن يبقى المتحكّم في الآلة، بينما يعمل البرنامج واثقًا بأن الآلة له. وحين يخرج برنامج عن حدّه، فأبسط استجابة صحيحة أن تُقتل عمليته.",
+   "duration": 19.51,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ostep-11-p05",
+   "kicker": "الخلاصة",
+   "title": "لا مجدول كامل",
+   "title_en": "No perfect scheduler",
+   "items": [
+    "الاستدارة تضادّ الاستجابة",
+    "والمعارك في لينكس شاهد",
+    "والبراغماتية تفوز"
+   ],
+   "narration": "ختم الأستاذ بأنّ لا مجدول كامل: فتحسين زمن الاستدارة يأتي على حساب زمن الاستجابة، والعكس. ولهذا لا تزال المعارك قائمة حول أيّ مجدول يُستعمل، والموقف العملي البراغماتي هو ما ينجح في النهاية.",
+   "duration": 20.04,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "ostep-11-p06",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "حوار: الذاكرة الافتراضية",
+   "title_en": "Chapter 12 Dialogue: Virtual Memory",
+   "byline": "الفصل الثاني عشر · حوار: الذاكرة الافتراضية",
+   "url": "/book/ostep/dialogue-vm/index/",
+   "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
+   "narration": "ثم ننتقل إلى حوار حول افتراضية الذاكرة.",
+   "duration": 6.64,
+   "reveal_at": "auto"
+  }
+ ],
+ "provenance": {
+  "page": "content/ostep/cpu-dialogue--index.md",
+  "page_commit": "97b2d56272de2d1f80ed37b62c3268f5dbe83002",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

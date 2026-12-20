@@ -1,0 +1,89 @@
+{
+ "id": "ahastack/similar-things",
+ "book": "ahastack",
+ "title": "Is this like Hotwire or Livewire? (هل هو مثل Hotwire أو Livewire؟)",
+ "head_left": "The AHA Stack (حزمة الويب الحديثة)",
+ "head_right": "Chapter 22 (الفصل 22)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/ahastack/similar-things--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "ahastack-similar-things-p01",
+   "kicker": "السؤال",
+   "kicker_en": "The question",
+   "title": "هل هو مثل غيرها",
+   "title_en": "Like others",
+   "items": [
+    "أدوات بأفكار مشابهة",
+    "HTML عبر الشبكة",
+    "لكن حزمًا مختلفة"
+   ],
+   "narration": "السؤال: هل هذا مثل Hotwire أو Livewire؟ الجواب أنّ الأفكار متشابهة، HTML عبر الشبكة، لكنّ الحزم مختلفة في بنائها وفي الإطار الذي تعتمد عليه.",
+   "duration": 15.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ahastack-similar-things-p02",
+   "kicker": "الاختلاف",
+   "kicker_en": "The difference",
+   "title": "ما تعتمد عليه",
+   "title_en": "What they build on",
+   "items": [
+    "Livewire على Laravel",
+    "Hotwire على Rails",
+    "والحزمة على أدوات مستقلّة"
+   ],
+   "narration": "الاختلاف في ما تعتمد عليه: Livewire مبنيّة على Laravel، وHotwire معظمها على Rails، والحزمة على أدوات مستقلّة تُستعمل مع أي إطار خلفي. وهذا ما يجعلها أوسع استعمالًا.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ahastack-similar-things-p03",
+   "kicker": "الخلاصة",
+   "kicker_en": "The summary",
+   "title": "الفكرة واحدة والطريق مختلف",
+   "title_en": "Same idea",
+   "items": [
+    "الفكرة تُقرأ مرة",
+    "والأداة تُختار بحسب مشروعك",
+    "فلا خصومة"
+   ],
+   "narration": "الخلاصة أنّ الفكرة واحدة والطريق مختلف: من فهم الفكرة قرأ الأدوات كلها، واختار بحسب مشروعه لا بحسب خصومة. وهذا ختام مناسب لكتاب يدعو إلى التجربة.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "ahastack-similar-things-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أتممت الكتاب",
+   "title_en": "You finished the book",
+   "byline": "هل هو مثل Hotwire أو Livewire؟",
+   "url": "/book/ahastack/",
+   "note": "The AHA Stack (Astro + htmx + Alpine.js) — Flavio Copes",
+   "narration": "بهذا ينتهي الكتاب: حزمة من ثلاث أدوات، ومبدأ واحد هو HTML أولًا، وأمثلة كاملة تُجرَّب لا تُصدَّق.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

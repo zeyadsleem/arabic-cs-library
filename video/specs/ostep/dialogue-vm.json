@@ -1,0 +1,101 @@
+{
+ "id": "ostep/dialogue-vm",
+ "book": "ostep",
+ "title": "Chapter 12 Dialogue: Virtual Memory (الفصل 12: حوار: الذاكرة الافتراضية)",
+ "head_left": "Operating Systems: Three Easy Pieces (أنظمة التشغيل: ثلاث قطع سهلة)",
+ "head_right": "Chapter 12 (الفصل 12)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "ostep-12-p01",
+   "title": "حوار: الذاكرة الافتراضية",
+   "title_en": "Dialogue: Virtual Memory",
+   "items": [
+    "لم تنته الافتراضية",
+    "فالذاكرة وحش آخر",
+    "والعناوين كلها افتراضية"
+   ],
+   "narration": "بعد أن جعلنا المعالج افتراضيًّا، يفتح هذا الحوار الباب على الوهم الثاني. يسأل الطالب هل انتهينا، فيجيب الأستاذ بأنّ وحشًا كبيرًا ينتظر: الذاكرة. وكلّ عنوان يولّده برنامج المستخدم عنوان افتراضي.",
+   "duration": 18.97,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ostep-12-p02",
+   "kicker": "الوهم",
+   "title": "لماذا هذا الوهم",
+   "title_en": "Why the illusion",
+   "items": [
+    "مساحة متّصلة لكل برنامج",
+    "والعزل والحماية",
+    "وسهولة الاستعمال أولًا"
+   ],
+   "narration": "الوهم يمنح كلّ برنامج مساحة عناوين كبيرة متّصلة يضع فيها شيفرته وبياناته، فيسهل على المبرمج أن يعمل. ثم إنّ العزل والحماية سبب كبير: لا نريد برنامجًا شاردًا يقرأ ذاكرة غيره أو يكتب فوقها.",
+   "duration": 20.58,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ostep-12-p03",
+   "kicker": "البداية",
+   "title": "من أين نبدأ",
+   "title_en": "Where to begin",
+   "items": [
+    "القاعدة والحدّ أولًا",
+    "ثم التجزئة",
+    "ثم الصفحات"
+   ],
+   "narration": "يبدأ الطريق بتقنيات بسيطة: القاعدة والحدّ، ثم التجزئة، ثم الصفحات. وكلّ خطوة تحلّ مشكلة الخطوة قبلها وتضيف تعقيدًا، حتى يصل النموذج إلى ما تستعمله الأنظمة الحديثة.",
+   "duration": 16.83,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ostep-12-p04",
+   "kicker": "الحماية",
+   "title": "العزل",
+   "title_en": "Isolation",
+   "items": [
+    "قراءة ذاكرة الغير ممنوعة",
+    "والكتابة أسوأ",
+    "والقتل عقوبة"
+   ],
+   "narration": "العزل يعني أنّ قراءة برنامج لذاكرة برنامج آخر ممنوعة، والكتابة فوقها أسوأ. وحين يخالف برنامج ذلك، فالاستجابة الصحيحة أن يُقتل، وهذا ما يجعل الحماية حقيقية لا وعدًا في التوثيق.",
+   "duration": 18.43,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "ostep-12-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التجريد: فضاءات العناوين",
+   "title_en": "Chapter 13 The Abstraction: Address Spaces",
+   "byline": "الفصل الثالث عشر · التجريد: فضاءات العناوين",
+   "url": "/book/ostep/vm-intro/index/",
+   "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
+   "narration": "ثم ننتقل إلى التجريد: فضاءات العناوين.",
+   "duration": 6.11,
+   "reveal_at": "auto"
+  }
+ ],
+ "provenance": {
+  "page": "content/ostep/dialogue-vm--index.md",
+  "page_commit": "97b2d56272de2d1f80ed37b62c3268f5dbe83002",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

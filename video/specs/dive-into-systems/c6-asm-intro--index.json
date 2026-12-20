@@ -1,0 +1,95 @@
+{
+  "id": "dive-into-systems/c6-asm-intro--index",
+  "book": "dive-into-systems",
+  "title": "6. Under the C: Dive into Assembly (تحت السطح: الغوص في لغة التجميع)",
+  "head_left": "Dive into Systems (الغوص في الأنظمة)",
+  "head_right": "Chapter 6 (الفصل السادس)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "dis-c6-asm-intro-p01",
+      "kicker": "الحاجة",
+      "kicker_en": "The need",
+      "title": "تحت لغة C",
+      "title_en": "Beneath C",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "قبل المصرّفات",
+        "كان المبرمجون يكتبون التجميع",
+        "لأنه أقرب إلى الآلة"
+      ],
+      "narration": "في الأيام الأولى للحوسبة كان كثير من المبرمجين يكتبون برامجهم بلغة التجميع، التي تحدّد مباشرة مجموعة التعليمات التي يتبعها الحاسوب.",
+      "duration": 13.3
+    },
+    {
+      "template": "section",
+      "id": "dis-c6-asm-intro-p02",
+      "kicker": "التعريف",
+      "kicker_en": "The definition",
+      "title": "صورة مقروءة للشيفرة",
+      "title_en": "A readable machine code",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "أقرب ما يصل إليه المبرمج",
+        "إلى مستوى الآلة",
+        "بلا كتابة آحاد وأصفار"
+      ],
+      "narration": "لغة التجميع أقرب ما يصل إليه المبرمج إلى البرمجة على مستوى الآلة من دون كتابة الشيفرة مباشرة بالآحاد والأصفار، فهي صورة مقروءة منها.",
+      "duration": 15.2
+    },
+    {
+      "template": "section",
+      "id": "dis-c6-asm-intro-p03",
+      "kicker": "الوعد",
+      "kicker_en": "The promise",
+      "title": "لماذا نتعلّمها",
+      "title_en": "Why learn it",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "لتفهم ما يفعله المصرّف",
+        "ولتقرأ أثر قراراتك",
+        "في الشيفرة الناتجة"
+      ],
+      "narration": "تعلّمها يجعلك ترى ما يفعله المصرّف بشيفرتك، فتقرأ أثر كل قرار كتابي في التعليمات الناتجة.",
+      "duration": 10.2
+    },
+    {
+      "template": "closing",
+      "id": "dis-c6-asm-intro-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تجميع x86 ذو 64 بت (x86-64)",
+      "title_en": "64-bit x86 Assembly",
+      "title_px": 88,
+      "byline": "الفصل السابع · تجميع x86 ذو 64 بت (x86-64)",
+      "url": "/book/dive-into-systems/c7-x86-64/index",
+      "note": "Dive into Systems — Suzanne J. Matthews, Tia Newhall and Kevin C. Webb (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+      "narration": "بهذا ينتهي هذا الفصل. الفصل التالي عن تجميع x86 ذو 64 بت (x86-64).",
+      "duration": 8.9
+    }
+  ],
+  "provenance": {
+    "page": "content/dive-into-systems/c6-asm-intro--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text."
+  },
+  "version": 1
+}

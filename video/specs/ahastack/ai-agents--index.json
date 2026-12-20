@@ -1,0 +1,89 @@
+{
+ "id": "ahastack/ai-agents",
+ "book": "ahastack",
+ "title": "The AHA stack for AI agents (حزمة AHA للوكلاء الذكيين)",
+ "head_left": "The AHA Stack (حزمة الويب الحديثة)",
+ "head_right": "Chapter 7 (الفصل 7)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/ahastack/ai-agents--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "ahastack-ai-agents-p01",
+   "kicker": "الواقع الجديد",
+   "kicker_en": "The new reality",
+   "title": "الشيفرة تُكتب بوكيل",
+   "title_en": "Written by agents",
+   "items": [
+    "معظم الشيفرة تُكتب في حلقة وكيل",
+    "والوكيل يعرف React",
+    "ويعرف htmx أقلّ"
+   ],
+   "narration": "تُكتب معظم الشيفرة اليوم في حلقة عمل وكيل ذكي، والوكلاء يعرفون React جيّدًا ويعرفون htmx أقلّ. وهذا يغيّر ما يُختار، لأنّ الأداة التي لا يعرفها الوكيل تحتاج شرحًا في كل مرّة.",
+   "duration": 19.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ahastack-ai-agents-p02",
+   "kicker": "العادة",
+   "kicker_en": "Habit",
+   "title": "يميل إلى JSON",
+   "title_en": "Pulled to JSON",
+   "items": [
+    "الوكيل يميل إلى واجهة JSON",
+    "بحكم العادة",
+    "لا بحكم الحاجة"
+   ],
+   "narration": "الوكلاء يميلون بحكم العادة إلى واجهة برمجية بصيغة JSON، لا بحكم الحاجة. ومن يعرف هذا يستطيع أن يوجّههم، بدل أن يجد نفسه يبني تطبيق صفحة واحدة لأنّ الوكيل اعتاد ذلك.",
+   "duration": 18.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ahastack-ai-agents-p03",
+   "kicker": "التوجيه",
+   "kicker_en": "Guiding",
+   "title": "ما يُقال للوكيل",
+   "title_en": "What to tell it",
+   "items": [
+    "اشرح الفكرة",
+    "وأعطه مثالًا",
+    "فيقلّ انحرافه"
+   ],
+   "narration": "التوجيه بسيط: اشرح الفكرة، وأعطِ مثالًا يعمل، فيقلّ انحراف الوكيل. وهذا ينفع مع البشر أيضًا، ولهذا لا يبدو الفصل غريبًا على من قرأ الكتاب.",
+   "duration": 15.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "ahastack-ai-agents-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "كيف وصلنا إلى هنا",
+   "title_en": "How we got here",
+   "byline": "",
+   "url": "/book/ahastack/how-we-got-here/index/",
+   "note": "The AHA Stack (Astro + htmx + Alpine.js) — Flavio Copes",
+   "narration": "في الفصل القادم نعود إلى البداية: كيف وصلنا إلى هنا.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

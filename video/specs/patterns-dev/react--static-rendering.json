@@ -1,0 +1,157 @@
+{
+  "id": "patterns-dev/react--static-rendering",
+  "book": "patterns-dev",
+  "title": "Static Rendering (العرض الساكن)",
+  "head_left": "Patterns.dev — Web Design Patterns (أنماط تصميم تطبيقات الويب)",
+  "head_right": "React patterns (أنماط React)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "content/patterns-dev/react--static-rendering.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "patterns-dev-static-rendering-p01",
+      "eyebrow": "أنماط العرض",
+      "eyebrow_en": "Rendering patterns",
+      "title": "العرض الساكن",
+      "title_en": "Static Rendering",
+      "title_px": 118,
+      "byline": "Lydia Hallie & Addy Osmani",
+      "lede": "ملف HTML لكل مسار وقت البناء، يقدمه CDN من ذاكرة قريبة. أبسط ملف أداء وأرخص تشغيل، وأكثر الاستراتيجيات تقييدًا.",
+      "stats": [
+        {
+          "value": "SSG",
+          "label": "الاسم الآخر"
+        },
+        {
+          "value": "CDN",
+          "label": "مكان التقديم"
+        },
+        {
+          "value": "build",
+          "label": "وقت التوليد"
+        }
+      ],
+      "reveal_at": 2.2,
+      "narration": "نأخذ الآن أبسط استراتيجيات العرض: ملف HTML لكل مسار يُولَّد وقت البناء. يقابل كل عنوان ملف على القرص، ويمكن لشبكة التقديم أن تخدمه من ذاكرة مؤقتة قريبة من المستخدم."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-static-rendering-p02",
+      "kicker": "المكسب",
+      "kicker_en": "The win",
+      "title": "ملف أداء وتكلفة",
+      "title_en": "A performance profile and a bill",
+      "title_px": 86,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "أسرع تقديم ممكن",
+        "تكلفة تشغيل ثابتة",
+        "الموقع يبقى في الخدمة لو تعطل الأصل"
+      ],
+      "reveal_at": 2.6,
+      "narration": "هذه الاستراتيجية ذات ملف الأداء الأبسط وتكلفة التشغيل الأدنى: فاتورة شبكة تقديم بدل فاتورة دالة تعمل لكل طلب. وتكسب مرونة إضافية، فالموقع المعروض مسبقًا يبقى في الخدمة حتى لو تعطل الأصل أو قاعدة البيانات."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-static-rendering-p03",
+      "kicker": "القيد",
+      "kicker_en": "The constraint",
+      "title": "كل زائر يرى الشيء نفسه",
+      "title_en": "Every visitor sees the same thing",
+      "title_px": 86,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "لا تخصيص في HTML نفسه",
+        "المحتوى الخاص يؤجَّل إلى العميل",
+        "أو يُترك لنمط آخر"
+      ],
+      "reveal_at": 2.6,
+      "narration": "لكنه أيضًا الأكثر تقييدًا: كل زائر يرى HTML نفسه. فإن كان مستخدمان سيريان محتوى مختلفًا، فلا بد من تأجيل الجزء الخاص إلى مكوّن في جانب العميل، أو من اختيار نمط عرض آخر. القيد جزء من الاستراتيجية لا عيب فيها."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-static-rendering-p04",
+      "kicker": "أين يتقدم",
+      "kicker_en": "Where it wins",
+      "title": "محتوى يُحدَّث بجدول نشر",
+      "title_en": "Content updated on a publish schedule",
+      "title_px": 84,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "تسويق وتوثيق ومدونات",
+        "سجلات تغييرات وصفحات قانونية",
+        "HTML صالح لكل زائر"
+      ],
+      "reveal_at": 2.6,
+      "narration": "يتقدم العرض الساكن حين يُحدَّث المحتوى وفق جدول نشر لا وفق وتيرة الطلبات: صفحات التسويق والتوثيق ومنشورات المدونات وسجلات التغييرات والصفحات القانونية. وكذلك حين يكون HTML نفسه صحيحًا لكل زائر أو ممكنًا بجعله كذلك."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-static-rendering-p05",
+      "kicker": "حدوده",
+      "kicker_en": "Its limits",
+      "title": "ما يتغير مع كل طلب",
+      "title_en": "What changes per request",
+      "title_px": 84,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "نتائج بحث ولوحات معلومات",
+        "كل ما يتطلب مصادقة",
+        "أوقات بناء تطول"
+      ],
+      "reveal_at": 2.6,
+      "narration": "هذا النمط لا يناسب ما يتغير مع كل طلب مثل نتائج البحث ولوحات المعلومات وكل ما يتطلب مصادقة، ولا المواقع التي تكبر أوقات بنائها بما يبطئ دورة النشر. الحل الوسط هو عرض جزئي مسبق: هيكل ساكن وفتحات ديناميكية تبث عند الطلب."
+    },
+    {
+      "template": "takeaway",
+      "id": "patterns-dev-static-rendering-p06",
+      "eyebrow": "خلاصة الدرس",
+      "eyebrow_en": "What stays with you",
+      "title": "أرخص وأسرع حين ينفع",
+      "title_en": "Cheapest when it fits",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "ملف لكل مسار وقت البناء",
+        "لا تخصيص في HTML نفسه",
+        "الجزئي المسبق حل وسط"
+      ],
+      "reveal_at": 2.2,
+      "narration": "الخلاصة أن العرض الساكن أرخص وأسرع ما يمكن حين يكون المحتوى نفسه للجميع. حدّه التخصيص وأوقات البناء، وحين يقترب منهما انتقل إلى العرض الجزئي المسبق أو إلى الخادم."
+    },
+    {
+      "id": "patterns-dev-react--static-rendering-closing",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "البث مع العرض في جانب الخادم",
+      "title_en": "Streaming Server-Side Rendering",
+      "title_px": 104,
+      "byline": "البث مع العرض في جانب الخادم",
+      "url": "/book/patterns-dev/react/streaming-ssr/",
+      "note": "Patterns.dev — Lydia Hallie & Addy Osmani (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+      "reveal_at": "auto",
+      "narration": "يبقى سؤال الانتظار: هل ينتظر الخادم كل بيانات الصفحة قبل أن يرسل حرفًا؟ الدرس التالي عن البث مع العرض في جانب الخادم."
+    }
+  ]
+}

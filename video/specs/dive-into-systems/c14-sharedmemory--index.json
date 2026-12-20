@@ -1,0 +1,95 @@
+{
+  "id": "dive-into-systems/c14-sharedmemory--index",
+  "book": "dive-into-systems",
+  "title": "14. Leveraging Shared Memory in the Multicore Era (14. استغلال الذاكرة المشتركة في عصر تعدد الأنوية)",
+  "head_left": "Dive into Systems (الغوص في الأنظمة)",
+  "head_right": "Chapter 14 (الفصل الرابع عشر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "dis-c14-sharedmemory-p01",
+      "kicker": "التحوّل",
+      "kicker_en": "The shift",
+      "title": "من نواة إلى نوى",
+      "title_en": "From one core to many",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "المناقشة السابقة كانت لمعالج واحد",
+        "لكن معالجات اليوم",
+        "تملك نوى متعددة"
+      ],
+      "narration": "حتى الآن ركّزت مناقشة المعمارية على عالم أحادي المعالج، لكن معالجات اليوم تملك نوى متعددة، أي وحدات حساب.",
+      "duration": 12.1
+    },
+    {
+      "template": "section",
+      "id": "dis-c14-sharedmemory-p02",
+      "kicker": "الفرصة",
+      "kicker_en": "The opportunity",
+      "title": "الاستغلال",
+      "title_en": "Exploiting the cores",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "معماريات متعددة النوى",
+        "وكيف تُستغل",
+        "لتسريع تنفيذ البرامج"
+      ],
+      "narration": "الفصل يناقش المعماريات متعددة النوى وكيفية استغلالها لتسريع تنفيذ البرامج بدل أن تبقى النوى عاطلة.",
+      "duration": 10.2
+    },
+    {
+      "template": "section",
+      "id": "dis-c14-sharedmemory-p03",
+      "kicker": "الذاكرة",
+      "kicker_en": "The memory",
+      "title": "مشتركة بين النوى",
+      "title_en": "Shared between cores",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الذاكرة مشتركة بين النوى",
+        "فالتزامن يصير مسألة",
+        "والبرمجة تتغيّر"
+      ],
+      "narration": "الذاكرة مشتركة بين النوى، فالتزامن يصير مسألة مركزية، والبرمجة متعددة الخيوط تتغيّر تبعًا لذلك.",
+      "duration": 9.5
+    },
+    {
+      "template": "closing",
+      "id": "dis-c14-sharedmemory-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "نظرة إلى الأمام: أنظمة التوازي الأخرى ونماذج البرمجة المتوازية",
+      "title_en": "Looking Ahead: Other Parallel Systems",
+      "title_px": 88,
+      "byline": "الفصل الخامس عشر · نظرة إلى الأمام: أنظمة التوازي الأخرى ونماذج البرمجة المتوازية",
+      "url": "/book/dive-into-systems/c15-parallel/index",
+      "note": "Dive into Systems — Suzanne J. Matthews, Tia Newhall and Kevin C. Webb (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+      "narration": "بهذا ينتهي هذا الفصل. الفصل التالي عن نظرة إلى الأمام: أنظمة التوازي الأخرى ونماذج البرمجة المتوازية.",
+      "duration": 10.8
+    }
+  ],
+  "provenance": {
+    "page": "content/dive-into-systems/c14-sharedmemory--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text."
+  },
+  "version": 1
+}

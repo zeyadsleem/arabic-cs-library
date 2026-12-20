@@ -1,0 +1,89 @@
+{
+ "id": "ahastack/faq-why-astro",
+ "book": "ahastack",
+ "title": "Why Astro? (لماذا Astro؟)",
+ "head_left": "The AHA Stack (حزمة الويب الحديثة)",
+ "head_right": "Chapter 17 (الفصل 17)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/ahastack/faq-why-astro--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "ahastack-faq-why-astro-p01",
+   "kicker": "السؤال",
+   "kicker_en": "The question",
+   "title": "لماذا Astro",
+   "title_en": "Why Astro",
+   "items": [
+    "أي إطار خلفي يعمل",
+    "لكن لا بدّ من اقتراح",
+    "والاختيار شخصي"
+   ],
+   "narration": "السؤال: لماذا Astro؟ والجواب يبدأ بأنّ أي إطار خلفي يعمل، لكن لا بدّ من اقتراح واحد، والاختيار شخصي لا مبدئي.",
+   "duration": 14,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ahastack-faq-why-astro-p02",
+   "kicker": "الأسباب",
+   "kicker_en": "The reasons",
+   "title": "ما يقدّمه",
+   "title_en": "What it gives",
+   "items": [
+    "بناء صفحات بلا شيفرة عميل",
+    "ودعم مكوّنات",
+    "وتجربة تطوير مريحة"
+   ],
+   "narration": "أسبابه أنّ Astro يبني صفحات بلا شيفرة في العميل افتراضيًّا، ويدعم مكوّنات، ويعطي تجربة تطوير مريحة. وكل سبب منها يخدم الفكرة نفسها: أقلّ شيفرة في المتصفّح.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ahastack-faq-why-astro-p03",
+   "kicker": "البديل",
+   "kicker_en": "The alternative",
+   "title": "ما لو اخترت غيره",
+   "title_en": "If not",
+   "items": [
+    "الأفكار لا تتغيّر",
+    "والأداة تتبدّل",
+    "فالمبدأ أهمّ"
+   ],
+   "narration": "لو اختير إطار آخر لتغيّرت التفاصيل ولم تتغيّر الأفكار: HTML من الخادم، وتفاعل بخصائص. ولهذا كان المبدأ أهمّ من الأداة، وهذا ما يُقال في الفصل.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "ahastack-faq-why-astro-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "وماذا عن تطبيقات الجوال؟",
+   "title_en": "What about mobile apps?",
+   "byline": "",
+   "url": "/book/ahastack/faq-mobile/index/",
+   "note": "The AHA Stack (Astro + htmx + Alpine.js) — Flavio Copes",
+   "narration": "في الفصل القادم سؤال عن تطبيقات الجوال.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

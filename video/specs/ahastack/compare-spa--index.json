@@ -1,0 +1,89 @@
+{
+ "id": "ahastack/compare-spa",
+ "book": "ahastack",
+ "title": "Comparison with a \"JS SPA\" app (مقارنة مع تطبيق SPA)",
+ "head_left": "The AHA Stack (حزمة الويب الحديثة)",
+ "head_right": "Chapter 20 (الفصل 20)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/ahastack/compare-spa--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "ahastack-compare-spa-p01",
+   "kicker": "المقارنة",
+   "kicker_en": "The comparison",
+   "title": "مع تطبيق صفحة واحدة",
+   "title_en": "Versus an SPA",
+   "items": [
+    "مقاربة React المعتادة",
+    "وحالة في العميل",
+    "ومقارنة مباشرة"
+   ],
+   "narration": "المقارنة مع المقاربة المعتادة لتطبيق الصفحة الواحدة، كتطبيق مبنيّ بـ React: حالة في العميل، وواجهة تُبنى هناك، وطلبات إلى واجهة JSON.",
+   "duration": 14,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ahastack-compare-spa-p02",
+   "kicker": "ما يُكسب",
+   "kicker_en": "What is gained",
+   "title": "تفكير أهدأ",
+   "title_en": "Calmer",
+   "items": [
+    "أمور أقلّ تشغل البال",
+    "فتُفكّر في المهمّ",
+    "كيف يجد الناس تطبيقك"
+   ],
+   "narration": "ما يُكسب أنّ أمورًا أقلّ تشغل البال، فتستطيع أن تفكّر في المهمّ: كيف يجد الناس تطبيقك، وكيف يعمل على شبكة بطيئة. وهذا ما يُقال في المقارنة بلا مبالغة.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ahastack-compare-spa-p03",
+   "kicker": "ما يُخسر",
+   "kicker_en": "What is lost",
+   "title": "تفاعل يحتاج شبكة",
+   "title_en": "Needs network",
+   "items": [
+    "كل تغيير يمرّ بالخادم",
+    "فالتفاعل الفوري أصعب",
+    "والاختيار بحسب التطبيق"
+   ],
+   "narration": "ما يُخسر أنّ كل تغيير يمرّ بالخادم، فالتفاعل الفوري أصعب. والاختيار بحسب التطبيق، لا بحسب تفضيل عام، وهذا ما يجعل المقارنة مفيدة.",
+   "duration": 14,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "ahastack-compare-spa-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مقارنة مع تطبيق Web 1.0",
+   "title_en": "Comparison with a \"Web 1.0\" app",
+   "byline": "",
+   "url": "/book/ahastack/compare-web-1/index/",
+   "note": "The AHA Stack (Astro + htmx + Alpine.js) — Flavio Copes",
+   "narration": "في الفصل القادم مقارنة مع تطبيق ويب تقليدي.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

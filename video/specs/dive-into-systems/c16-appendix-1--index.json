@@ -1,0 +1,95 @@
+{
+  "id": "dive-into-systems/c16-appendix-1--index",
+  "book": "dive-into-systems",
+  "title": "16. Appendix 1: Chapter 1 for Java Programmers (16. الملحق 1: الفصل 1 لمبرمجي Java)",
+  "head_left": "Dive into Systems (الغوص في الأنظمة)",
+  "head_right": "Chapter 16 (الفصل السادس عشر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "dis-c16-appendix-1-p01",
+      "kicker": "التعريف",
+      "kicker_en": "The definition",
+      "title": "نسخة لمبرمجي لغة أخرى",
+      "title_en": "A version for another language",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "نسخة من الفصل الأول",
+        "مكتوبة لمبرمجي لغة أخرى",
+        "بأمثلة من لغتهم"
+      ],
+      "narration": "هذا الملحق نسخة من الفصل الأول مكتوبة لمبرمجي لغة أخرى، ومحتواه شبه مطابق للفصل الأول.",
+      "duration": 10.2
+    },
+    {
+      "template": "section",
+      "id": "dis-c16-appendix-1-p02",
+      "kicker": "الفرق",
+      "kicker_en": "The difference",
+      "title": "أمثلة المقارنة",
+      "title_en": "The comparison examples",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "يستخدم أمثلة من لغتهم",
+        "بدل الأمثلة الأصلية",
+        "لأغراض المقارنة"
+      ],
+      "narration": "الفرق أنه يستخدم أمثلة بلغة القارئ لأغراض المقارنة بدل الأمثلة المستخدمة في الفصل الأول.",
+      "duration": 9.5
+    },
+    {
+      "template": "section",
+      "id": "dis-c16-appendix-1-p03",
+      "kicker": "الفائدة",
+      "kicker_en": "The benefit",
+      "title": "مدخل لمن يعرف لغة أخرى",
+      "title_en": "An entry for other programmers",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "يبقى مدخلًا مفيدًا",
+        "لأي شخص لديه",
+        "خبرة برمجية أساسية"
+      ],
+      "narration": "يبقى الملحق مفيدًا كمقدمة للغة C لأي شخص لديه خبرة برمجية أساسية بأي لغة، ولو لم تكن اللغة التي كُتب لها الملحق.",
+      "duration": 14.6
+    },
+    {
+      "template": "closing",
+      "id": "dis-c16-appendix-1-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الملحق 2: استخدام Unix",
+      "title_en": "Appendix 2: Using Unix",
+      "title_px": 88,
+      "byline": "الفصل السابع عشر · الملحق 2: استخدام Unix",
+      "url": "/book/dive-into-systems/c17-appendix-2/index",
+      "note": "Dive into Systems — Suzanne J. Matthews, Tia Newhall and Kevin C. Webb (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+      "narration": "بهذا ينتهي هذا الفصل. الفصل التالي عن الملحق 2: استخدام Unix.",
+      "duration": 7.6
+    }
+  ],
+  "provenance": {
+    "page": "content/dive-into-systems/c16-appendix-1--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text."
+  },
+  "version": 1
+}

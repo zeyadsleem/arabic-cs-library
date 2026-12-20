@@ -1,0 +1,116 @@
+{
+ "id": "ostep/security-distributed",
+ "book": "ostep",
+ "title": "Chapter 57 Distributed System Security (الفصل 57: أمن الأنظمة الموزّعة)",
+ "head_left": "Operating Systems: Three Easy Pieces (أنظمة التشغيل: ثلاث قطع سهلة)",
+ "head_right": "Chapter 57 (الفصل 57)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "ostep-57-p01",
+   "title": "أمن الأنظمة الموزّعة",
+   "title_en": "Distributed System Security",
+   "items": [
+    "النظام يتحكّم بآلته وحدها",
+    "والشبكة غير موثوقة",
+    "والخصم يصل مثلنا"
+   ],
+   "narration": "لا يتحكّم نظام التشغيل إلا بموارد الآلة التي يعمل عليها. فحين تتعاون آلات عدّة عبر شبكة، تصير الثقة مسألة أخرى: الآلات الأخرى قد لا تطبّق سياستك، والشبكة لا يتحكّم بها أحد، والخصم يملك من الوصول إليها مثلما تملك.",
+   "duration": 23.26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ostep-57-p02",
+   "kicker": "المصادقة",
+   "title": "دور المصادقة",
+   "title_en": "The role of authentication",
+   "items": [
+    "كلمة مرور أو مفتاح",
+    "والاختيار بحسب العدد",
+    "والسرّ المشترك أساس"
+   ],
+   "narration": "قبل أن نثق بشرك بعيد، لا بدّ أن نعرف من هو. والمصادقة تقوم على أحد عنصرين: سرّ يعرفه الطرفان، أو مفتاح عام يثبت الهوية. وكلمات المرور تنفع حين يكون عدد الأطراف هائلًا، والمفاتيح العامة تنفع حين تكون الأطراف قليلة ومعروفة.",
+   "duration": 24.33,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ostep-57-p03",
+   "kicker": "المفتاح العام",
+   "title": "المصادقة بالمفتاح العام",
+   "title_en": "Public key authentication",
+   "items": [
+    "المفتاح العام ليس سرًّا",
+    "والشهادة تثبت صاحبه",
+    "وجهة التصديق توقّع"
+   ],
+   "narration": "المفتاح العام لا يلزم أن يكون سرًّا، لكن يجب التأكّد من أنّه يخصّ شريكنا فعلًا. فتُنشأ حزمة بتّات تحتوي المفتاح، وتوقّعها جهة تصديق معروفة، فتصير شهادة. وهكذا تُصادق المتصفّحات مواقع الويب اليوم.",
+   "duration": 20.04,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ostep-57-p04",
+   "kicker": "البيضة والدجاجة",
+   "title": "من أين يبدأ الثقة",
+   "title_en": "The chicken and egg",
+   "items": [
+    "المفتاح الأول يأتي مع البرنامج",
+    "أو مع الجهاز",
+    "فالثقة تبدأ محليًّا"
+   ],
+   "narration": "يبقى سؤال: من أين نحصل على المفتاح العام الأول لجهة التصديق؟ الجواب الأكثر شيوعًا أنّه يأتي مع البرنامج أو مع الجهاز. فالثقة تبدأ من موضع محلي نثق به، ثم تنتقل عبر التوقيعات إلى بقية العالم.",
+   "duration": 21.65,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ostep-57-p05",
+   "kicker": "القناة",
+   "title": "القناة الآمنة",
+   "title_en": "The secure channel",
+   "items": [
+    "TLS يحمي الاتصال",
+    "HTTPS تطبيقها على الويب",
+    "SSH جلسة إلى حاسوب بعيد"
+   ],
+   "narration": "بعد المصادقة يلزم حماية ما يجري في الاتصال نفسه، فتصير الرسائل مشفّرة ومحمية من التزوير وإعادة التشغيل. وطبقة المقابس الآمنة هي الأداء الأشهر، ومنها HTTPS للويب وSSH لجلسة إلى حاسوب بعيد.",
+   "duration": 19.51,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "ostep-57-p06",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "حوار: مراقبات الآلات الافتراضية",
+   "title_en": "Dialogue: Virtual Machine Monitors",
+   "byline": "حوار: مراقبات الآلات الافتراضية",
+   "url": "/book/ostep/dialogue-vmm/index/",
+   "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
+   "narration": "ثم ننتقل إلى حوار مراقبات الآلات الافتراضية.",
+   "duration": 6.64,
+   "reveal_at": "auto"
+  }
+ ],
+ "provenance": {
+  "page": "content/ostep/security-distributed--index.md",
+  "page_commit": "97b2d56272de2d1f80ed37b62c3268f5dbe83002",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

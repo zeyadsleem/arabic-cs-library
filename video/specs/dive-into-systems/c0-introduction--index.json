@@ -1,0 +1,95 @@
+{
+  "id": "dive-into-systems/c0-introduction--index",
+  "book": "dive-into-systems",
+  "title": "0. Introduction (0. مقدّمة)",
+  "head_left": "Dive into Systems (الغوص في الأنظمة)",
+  "head_right": "Chapter 0 (الفصل صفر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "dis-c0-introduction-p01",
+      "kicker": "الوعد",
+      "kicker_en": "The promise",
+      "title": "ما ستفهمه",
+      "title_en": "What you will understand",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "كيف يُنفَّذ برنامجك",
+        "على الحاسوب",
+        "من الأعلى إلى الأسفل"
+      ],
+      "narration": "الكتاب رحلة عبر أنظمة الحاسوب: كيف يُنفَّذ برنامجك المكتوب بلغة عالية المستوى على الحاسوب، وكيف تصل تعليماته إلى الدوائر.",
+      "duration": 12.7
+    },
+    {
+      "template": "section",
+      "id": "dis-c0-introduction-p02",
+      "kicker": "الطريق",
+      "kicker_en": "The road",
+      "title": "أربع محطات",
+      "title_en": "Four stops",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "من لغة C إلى الثنائي",
+        "ثم المعمارية والتجميع",
+        "ثم الذاكرة ونظام التشغيل"
+      ],
+      "narration": "ستتعلّم كيف تُترجم تعليمات البرنامج إلى ثنائي، وكيف تنفّذ الدوائر ذلك الترميز، وكيف يدير نظام التشغيل البرامج التي تعمل فوقه.",
+      "duration": 13.3
+    },
+    {
+      "template": "section",
+      "id": "dis-c0-introduction-p03",
+      "kicker": "لماذا",
+      "kicker_en": "Why",
+      "title": "الفهم يغيّر الشيفرة",
+      "title_en": "Understanding changes the code",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "فهم النظام",
+        "يجعلك تكتب شيفرة",
+        "تستفيد من قدرته"
+      ],
+      "narration": "فهم ما هو نظام الحاسوب وكيف يشغّل برامجك يساعدك على تصميم شيفرة تعمل بكفاءة وتستفيد استفادة مثلى من قدرة النظام الأساسي.",
+      "duration": 14.0
+    },
+    {
+      "template": "closing",
+      "id": "dis-c0-introduction-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "بلغة C، بلغة C، بلغة C الجميلة",
+      "title_en": "By the C, the Beautiful C",
+      "title_px": 88,
+      "byline": "الفصل الأول · بلغة C، بلغة C، بلغة C الجميلة",
+      "url": "/book/dive-into-systems/c1-intro/index",
+      "note": "Dive into Systems — Suzanne J. Matthews, Tia Newhall and Kevin C. Webb (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+      "narration": "بهذا ينتهي هذا الفصل. الفصل التالي عن بلغة C، بلغة C، بلغة C الجميلة.",
+      "duration": 9.5
+    }
+  ],
+  "provenance": {
+    "page": "content/dive-into-systems/c0-introduction--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text."
+  },
+  "version": 1
+}

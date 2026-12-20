@@ -1,0 +1,116 @@
+{
+ "id": "ostep/threads-monitors",
+ "book": "ostep",
+ "title": "Monitors (Deprecated) (المراقبات، مهجورة)",
+ "head_left": "Operating Systems: Three Easy Pieces (أنظمة التشغيل: ثلاث قطع سهلة)",
+ "head_right": "Monitors (Deprecated) (المراقبات، مهجورة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "ostep-D-p01",
+   "title": "المراقبات، مهجورة",
+   "title_en": "Monitors (Deprecated)",
+   "items": [
+    "صنف يحمي نفسه",
+    "وخيط واحد في الداخل",
+    "ومتغيّرات شرط للانتظار"
+   ],
+   "narration": "في زمن صعود البرمجة المتزامنة كانت البرمجة كائنية التوجّه تكسب أرضًا، فبدأ الناس يفكّرون في دمج المزامنة داخل بيئة البرمجة. من تلك المقاربات برز المراقب: صنف يحمي نفسه، فلا يكون نشطًا داخله إلا خيط واحد في المرة الواحدة.",
+   "duration": 23.26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ostep-D-p02",
+   "kicker": "الآلية",
+   "title": "قفل ضمني",
+   "title_en": "Implicit locking",
+   "items": [
+    "المراقب صنف عادي",
+    "والدخول يحصل على قفل",
+    "والخروج يطلقه"
+   ],
+   "narration": "المراقب لا يفعل الكثير تلقائيًّا: هو في الأساس قفل يُحصل عليه عند دخول الروتين ويُطلق عند الخروج. فإذا كان خيط داخل المراقب، انتظر غيره على الباب. وهذا وحده يمنع التداخل، لكنّه لا يحلّ الانتظار على شرط.",
+   "duration": 22.19,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ostep-D-p03",
+   "kicker": "الشرط",
+   "title": "متغيّرات الشرط",
+   "title_en": "Condition variables",
+   "items": [
+    "wait يوقف الخيط",
+    "signal يوقظ واحدًا",
+    "والمنتج والمستهلك مثالها"
+   ],
+   "narration": "لحلّ المنتج والمستهلك يحتاج المراقب إلى متغيّر شرط: نداء wait يوقف الخيط حتى يتحقّق الشرط، ونداء signal يوقظ خيطًا منتظرًا. فينتظر المنتج حين يمتلئ المخزن، وينتظر المستهلك حين يفرغ، بلا دوران على القيمة.",
+   "duration": 20.58,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ostep-D-p04",
+   "kicker": "الدلالات",
+   "title": "دلالات هور وميسا",
+   "title_en": "Hoare and Mesa",
+   "items": [
+    "هور يسلّم القفل للموقَظ",
+    "وميسا يعيده إلى الطابور",
+    "فيلزم while لا if"
+   ],
+   "narration": "غيّر لامبسون وريدل في Mesa معنى signal تغييرًا دقيقًا: صار الموقَظ يُنقل إلى طابور الجاهزين، وقد يسبقه غيره. ولهذا يجب أن يكون الانتظار داخل حلقة while لا داخل if، لأنّ الشرط قد لا يبقى صحيحًا عند العودة.",
+   "duration": 22.72,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ostep-D-p05",
+   "kicker": "الاستعمال",
+   "title": "استخدامات أخرى",
+   "title_en": "Other uses",
+   "items": [
+    "تنفيذ السيمافورات",
+    "وحلول لغات مثل Java",
+    "ومراقب مكتوب بـ C"
+   ],
+   "narration": "يمكن بناء سيمافور من مراقب، فتظهر الأداة نفسها بثوب آخر. وظهرت المراقبات في لغات مثل Java بصورة صنف مقفل ومتغيّرة شرطية واحدة، وفي C تبقى محاكاة يدوية بقفل ومتغيّر شرط.",
+   "duration": 18.97,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "ostep-D-p06",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "حوار: المعامل",
+   "title_en": "Dialogue: Labs",
+   "byline": "حوار: المعامل",
+   "url": "/book/ostep/dialogue-labs/index/",
+   "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
+   "narration": "ثم ننتقل إلى حوار المعامل.",
+   "duration": 5.57,
+   "reveal_at": "auto"
+  }
+ ],
+ "provenance": {
+  "page": "content/ostep/threads-monitors--index.md",
+  "page_commit": "97b2d56272de2d1f80ed37b62c3268f5dbe83002",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

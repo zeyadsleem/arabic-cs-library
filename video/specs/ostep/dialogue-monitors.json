@@ -1,0 +1,101 @@
+{
+ "id": "ostep/dialogue-monitors",
+ "book": "ostep",
+ "title": "Dialogue: Monitors (حوار: المراقبات)",
+ "head_left": "Operating Systems: Three Easy Pieces (أنظمة التشغيل: ثلاث قطع سهلة)",
+ "head_right": "Dialogue: Monitors (حوار: المراقبات)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "ostep-C-p01",
+   "title": "حوار: المراقبات",
+   "title_en": "Dialogue: Monitors",
+   "items": [
+    "حوار عن المراقبات",
+    "بدائية تزامن قديمة",
+    "والقفل داخل الكائن"
+   ],
+   "narration": "يعود الطالب إلى الأستاذ بسؤال عن المراقبات، فيبدأ الحوار من اسم قديم الطراز يعرفه من الشاشة لا من البرمجة. والمراقب هنا شيء آخر: بدائية تزامن قديمة صُمّمت لتدمج القفل داخل الكائن نفسه، بدل أن يكتبه المبرمج حول كلّ روتين.",
+   "duration": 23.79,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ostep-C-p02",
+   "kicker": "ما المراقب",
+   "title": "ما المراقب",
+   "title_en": "What a monitor is",
+   "items": [
+    "بدائية تزامن قديمة",
+    "تدمج القفل والكائن",
+    "فلا يُكتب القفل يدويًّا"
+   ],
+   "narration": "المراقب بدائية تزامن قديمة، صُمّمت لتدمج المزامنة داخل بنية اللغة نفسها. فبدل أن يكتب المبرمج قفلًا حول كلّ روتين، يحصل عليه الروتين ضمنًا حين يدخل الكائن، ويُطلقه حين يخرج. الحماية تصير جزءًا من الشكل لا إضافة عليه.",
+   "duration": 22.72,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ostep-C-p03",
+   "kicker": "الموضع",
+   "title": "لماذا ليس في قسم التزامن",
+   "title_en": "Why it sits apart",
+   "items": [
+    "الكتاب عن C وخيوط POSIX",
+    "وفيها لا مراقبات",
+    "فجاءت في ملحق"
+   ],
+   "narration": "سأل الطالب: لماذا لا تُضمَّن المراقبات في قسم التزامن؟ الجواب أنّ معظم الكتاب عن برمجة C ومكتبات خيوط POSIX، وهما لا تعرفان المراقبات. فبقي الموضوع في ملحق، لأنّه مفيد لفهم التاريخ ولأنّه يظهر في لغات أخرى.",
+   "duration": 22.19,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ostep-C-p04",
+   "kicker": "الخلاصة",
+   "title": "الفكرة التي تبقى",
+   "title_en": "The idea that stays",
+   "items": [
+    "القفل التلقائي وحده لا يكفي",
+    "فيلزم متغيّر شرط",
+    "وبينهما تنتظر الخيوط"
+   ],
+   "narration": "الفكرة التي تبقى من الحوار أنّ القفل التلقائي وحده لا يكفي: من ينتظر شريكًا يحتاج متغيّر شرط، يوقفه حتى تتحقّق الحالة ثم يوقظه. والمراقب يجمع الاثنين: القفل يحمي، ومتغيّر الشرط ينسّق الانتظار.",
+   "duration": 20.04,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "ostep-C-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المراقبات، مهجورة",
+   "title_en": "Monitors (Deprecated)",
+   "byline": "المراقبات، مهجورة",
+   "url": "/book/ostep/threads-monitors/index/",
+   "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
+   "narration": "ثم ننتقل إلى فصل المراقبات نفسه.",
+   "duration": 6.11,
+   "reveal_at": "auto"
+  }
+ ],
+ "provenance": {
+  "page": "content/ostep/dialogue-monitors--index.md",
+  "page_commit": "97b2d56272de2d1f80ed37b62c3268f5dbe83002",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

@@ -1,0 +1,89 @@
+{
+ "id": "ahastack/example-contacts",
+ "book": "ahastack",
+ "title": "The example from the Hypermedia Systems book (مثال من كتاب Hypermedia Systems)",
+ "head_left": "The AHA Stack (حزمة الويب الحديثة)",
+ "head_right": "Chapter 13 (الفصل 13)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/ahastack/example-contacts--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "ahastack-example-contacts-p01",
+   "kicker": "المرجع",
+   "kicker_en": "The reference",
+   "title": "كتاب لازم",
+   "title_en": "A necessary book",
+   "items": [
+    "كتاب في الوسائط الفائقة",
+    "يُبنى فيه تطبيق جهات اتصال",
+    "بـ Flask مع htmx"
+   ],
+   "narration": "كتاب Hypermedia Systems هو ما يجب أن يُقرأ عند البدء بـ htmx، وفيه يُبنى تطبيق جهات اتصال بسيط. والمثال هنا يتبعه بلغة أخرى، ولهذا يصلح للمقارنة.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ahastack-example-contacts-p02",
+   "kicker": "المستودع",
+   "kicker_en": "The repo",
+   "title": "إعادة بناء المثال",
+   "title_en": "Rebuilt",
+   "items": [
+    "المثال نفسه",
+    "بأدوات الحزمة",
+    "فيُقارن الاثنان"
+   ],
+   "narration": "أُنشئ مستودع يتبع الكتاب نفسه لكن بأدوات الحزمة. والمقارنة بين البناءين هي المكسب، لأنّ القارئ يرى الأثر نفسه بأدوات مختلفة لا وصفًا لأحدهما.",
+   "duration": 14.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ahastack-example-contacts-p03",
+   "kicker": "لماذا يهمّ",
+   "kicker_en": "Why it matters",
+   "title": "مثال كامل لا مقتطف",
+   "title_en": "Complete",
+   "items": [
+    "تطبيق يعمل",
+    "لا أجزاء متفرّقة",
+    "فالفهم أعمق"
+   ],
+   "narration": "المثال كامل لا مقتطف: تطبيق يعمل، فيه إضافة وتعديل وحذف. وبهذا يرى القارئ ما لا تُظهره الأمثلة الصغيرة، وهو ما يظهر عند اكتمال التطبيق.",
+   "duration": 15.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "ahastack-example-contacts-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "لماذا؟",
+   "title_en": "Why?",
+   "byline": "",
+   "url": "/book/ahastack/faq-why/index/",
+   "note": "The AHA Stack (Astro + htmx + Alpine.js) — Flavio Copes",
+   "narration": "في الفصل القادم نبدأ الأسئلة: لماذا هذه الحزمة.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

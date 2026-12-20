@@ -1,5 +1,5 @@
 ---
-title: "App - Hono"
+title: "App - Hono (كائن التطبيق)"
 book: hono
 chapter: api
 slug: hono

@@ -1,0 +1,105 @@
+{
+ "id": "ahastack/example-first",
+ "book": "ahastack",
+ "title": "A little example (مثال أوّل)",
+ "head_left": "The AHA Stack (حزمة الويب الحديثة)",
+ "head_right": "Chapter 11 (الفصل 11)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/ahastack/example-first--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "ahastack-example-first-p01",
+   "kicker": "المثال",
+   "kicker_en": "The example",
+   "title": "زرّان وعدّاد",
+   "title_en": "Two buttons",
+   "items": [
+    "زيادة ونقصان",
+    "والصفحة تعرض العدد",
+    "بلا Alpine بعد"
+   ],
+   "narration": "المثال الأوّل بسيط: صفحة فيها زرّان لزيادة عدّاد ونقصانه، وتعرض العدد. ولا يستعمل Alpine بعد، لأنّ الغرض أن يُرى ما يفعله Astro وhtmx وحدهما.",
+   "duration": 15.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ahastack-example-first-p02",
+   "kicker": "البناء",
+   "kicker_en": "Building",
+   "title": "صفحة تُبنى مرّة",
+   "title_en": "Built once",
+   "items": [
+    "Astro يبني الصفحة",
+    "ويضع الخصائص",
+    "فلا شيفرة في العميل"
+   ],
+   "narration": "Astro يبني الصفحة ويضع خصائص htmx فيها، فلا تُكتب شيفرة في العميل. وبهذا يظهر ما تعنيه الحزمة عمليًّا: تفاعل بخصائص لا ببرنامج يعمل في المتصفّح.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ahastack-example-first-p03",
+   "kicker": "الطلب",
+   "kicker_en": "The request",
+   "title": "زرّ يرسل",
+   "title_en": "A button sends",
+   "items": [
+    "ضغطة تبدأ طلبًا",
+    "والخادم يردّ جزءًا",
+    "والجزء يُوضع مكانه"
+   ],
+   "narration": "ضغطة الزرّ تبدأ طلبًا إلى الخادم، فيردّ بجزء من الصفحة يُوضع في مكانه. وبهذا تتغيّر الصفحة بلا إعادة تحميل، وهذا كل ما يحتاجه عدّاد.",
+   "duration": 15.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ahastack-example-first-p04",
+   "kicker": "الدرس",
+   "kicker_en": "The lesson",
+   "title": "تفاعل بلا حالة",
+   "title_en": "No state",
+   "items": [
+    "الحالة في الخادم",
+    "والصفحة مرآة",
+    "فلا تطابق مزدوج"
+   ],
+   "narration": "الدرس أنّ الحالة في الخادم والصفحة مرآة لها، فلا يوجد تطابق مزدوج يمكن أن يختلف. وهذا هو مصدر البساطة كلّها، وليس قلّة الأدوات وحدها.",
+   "duration": 15.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "ahastack-example-first-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "إضافة Alpine",
+   "title_en": "Adding Alpine",
+   "byline": "",
+   "url": "/book/ahastack/example-alpine/index/",
+   "note": "The AHA Stack (Astro + htmx + Alpine.js) — Flavio Copes",
+   "narration": "في الفصل القادم نضيف Alpine: زرّ إعادة تعيين مع تأكيد.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+  "id": "dive-into-systems/c12-codeopt--index",
+  "book": "dive-into-systems",
+  "title": "12. Code Optimization (12. تحسين الشيفرة)",
+  "head_left": "Dive into Systems (الغوص في الأنظمة)",
+  "head_right": "Chapter 12 (الفصل الثاني عشر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "dis-c12-codeopt-p01",
+      "kicker": "التعريف",
+      "kicker_en": "The definition",
+      "title": "تحسين بلا تغيير الوظيفة",
+      "title_en": "Better without changing behaviour",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "تقليل الحجم أو التعقيد",
+        "أو استخدام الذاكرة",
+        "أو زمن التشغيل"
+      ],
+      "narration": "تحسين الشيفرة عملية تحسين برنامج بتقليل حجم شيفرته أو تعقيدها أو استخدامه للذاكرة أو زمن تشغيله، من دون تغيير وظيفته الجوهرية.",
+      "duration": 14.0
+    },
+    {
+      "template": "section",
+      "id": "dis-c12-codeopt-p02",
+      "kicker": "المكان",
+      "kicker_en": "The place",
+      "title": "خطوة في التصريف",
+      "title_en": "A compiler step",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "أنظمة التصريف تضمّ محسّنًا",
+        "كخطوة وسيطة",
+        "في عملية التصريف"
+      ],
+      "narration": "تتضمن أنظمة التصريف الكثيرة محسّن شيفرة كخطوة وسيطة، والمصرّف المحسّن يطبّق تحويلات تحسّن الشيفرة كجزء من التصريف.",
+      "duration": 11.4
+    },
+    {
+      "template": "section",
+      "id": "dis-c12-codeopt-p03",
+      "kicker": "الواقع",
+      "kicker_en": "The practice",
+      "title": "أعلام التحسين",
+      "title_en": "Optimisation flags",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "جميع المصرّفات الحديثة تقريبًا",
+        "محسّنة",
+        "ولها أعلام تحسين متعددة"
+      ],
+      "narration": "جميع المصرّفات الحديثة تقريبًا محسّنة، ومصرّف لغة C الشائع ينفّذ تنوعًا واسعًا من أعلام التحسين التي تختار بينها.",
+      "duration": 12.1
+    },
+    {
+      "template": "closing",
+      "id": "dis-c12-codeopt-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "نظام التشغيل",
+      "title_en": "The Operating System",
+      "title_px": 88,
+      "byline": "الفصل الثالث عشر · نظام التشغيل",
+      "url": "/book/dive-into-systems/c13-os/index",
+      "note": "Dive into Systems — Suzanne J. Matthews, Tia Newhall and Kevin C. Webb (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+      "narration": "بهذا ينتهي هذا الفصل. الفصل التالي عن نظام التشغيل.",
+      "duration": 6.3
+    }
+  ],
+  "provenance": {
+    "page": "content/dive-into-systems/c12-codeopt--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text."
+  },
+  "version": 1
+}

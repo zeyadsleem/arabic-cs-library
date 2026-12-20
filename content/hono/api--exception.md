@@ -1,5 +1,5 @@
 ---
-title: "`HTTPException`"
+title: "HTTPException (استثناء HTTP)"
 book: hono
 chapter: api
 slug: exception

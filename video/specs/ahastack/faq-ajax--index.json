@@ -1,0 +1,89 @@
+{
+ "id": "ahastack/faq-ajax",
+ "book": "ahastack",
+ "title": "Is this just AJAX? (أليس هذا مجرد AJAX؟)",
+ "head_left": "The AHA Stack (حزمة الويب الحديثة)",
+ "head_right": "Chapter 19 (الفصل 19)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/ahastack/faq-ajax--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "ahastack-faq-ajax-p01",
+   "kicker": "السؤال",
+   "kicker_en": "The question",
+   "title": "أليس مجرد AJAX",
+   "title_en": "Just AJAX",
+   "items": [
+    "قول يُقال كثيرًا",
+    "ويُنهي النقاش",
+    "بلا تجربة"
+   ],
+   "narration": "السؤال يأتي بصيغة نقد: أليس هذا مجرد AJAX؟ وهو قول يُقال كثيرًا ويُنهي النقاش بلا تجربة، ولهذا يعالجه الفصل بجدّية.",
+   "duration": 14,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ahastack-faq-ajax-p02",
+   "kicker": "الجواب",
+   "kicker_en": "The answer",
+   "title": "ما يقوله AJAX وما لا",
+   "title_en": "What it means",
+   "items": [
+    "إن كان المقصود التواصل بلا إعادة تحميل",
+    "فهو كذلك",
+    "لكن الأدوات تختلف"
+   ],
+   "narration": "الجواب أنّ المقصود بـ AJAX إن كان التواصل مع الخادم بلا إعادة تحميل، فهو كذلك بالفعل. لكنّ الأدوات والطريقة تختلف، وهذا هو الفرق الذي يستحقّ النظر.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ahastack-faq-ajax-p03",
+   "kicker": "الطلب",
+   "kicker_en": "The ask",
+   "title": "جرّبه أولًا",
+   "title_en": "Try it",
+   "items": [
+    "لا تحكم من الاسم",
+    "بل من التجربة",
+    "فالحكم بعدها"
+   ],
+   "narration": "الطلب أن يُجرَّب أولًا لا أن يُحكم من الاسم: التسمية لا تقول شيئًا عن الكلفة ولا عن القراءة. وهذا الطلب نفسه يتكرّر في الأسئلة كلها.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "ahastack-faq-ajax-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مقارنة مع تطبيق SPA",
+   "title_en": "Comparison with a \"JS SPA\" app",
+   "byline": "",
+   "url": "/book/ahastack/compare-spa/index/",
+   "note": "The AHA Stack (Astro + htmx + Alpine.js) — Flavio Copes",
+   "narration": "في الفصل القادم مقارنة مع تطبيق صفحة واحدة.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

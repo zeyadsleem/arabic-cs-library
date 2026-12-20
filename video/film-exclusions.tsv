@@ -1,0 +1,35 @@
+# Pages nobody will film, named by the person who knows the book.
+#
+# The census counts a page without a spec as a film still to be written. That is wrong for a
+# page that will never be a film - a contents index, an appendix of example scripts, a title
+# page, a stub - and the only person who can say so is the book's author. This file is where
+# they say it, so the count is read from a record instead of re-derived from page names.
+#
+# A guessed exclusion list is how a real missing film gets marked never-filmed, so nothing
+# here is inferred: every row was named by an author tonight, and the report is in the row.
+#
+# Two row shapes:
+#
+#   page named     book, page path, class, reason, who named it. This is the shape the step
+#                  check can use: a closing card that hands to this page is handing to a page
+#                  that will never carry a film, so the card is stale rather than the film
+#                  missing.
+#   count only     book, no page, class, reason carrying the count, who named it. The author
+#                  named how many and what kind but has not listed them. A row of this shape
+#                  cannot be used by the step check and must be replaced by page rows; it is
+#                  kept because the count is real and losing it would be worse than carrying it.
+#
+# book	page	class	reason	named_by
+ocaml-manual	content/ocaml-manual/ch33--index.md	chapter stub	chapter 33 is a stub the author does not want filmed	ocaml-manual author
+ocaml-manual	content/ocaml-manual/ch34--index.md	chapter stub	chapter 34 is a stub the author does not want filmed	ocaml-manual author
+ocaml-manual	content/ocaml-manual/ch35--index.md	chapter stub	chapter 35 is a stub the author does not want filmed	ocaml-manual author
+ocaml-manual	content/ocaml-manual/ch36--index.md	migration notice	chapter 36 is a migration notice, not a lesson	ocaml-manual author
+ocaml-manual	content/ocaml-manual/ch37--index.md	migration notice	chapter 37 is a migration notice, not a lesson	ocaml-manual author
+learn-ocaml	content/learn-ocaml/frontmatter--index.md	title page	a title page, not a lesson	learn-ocaml author
+learn-ocaml	content/learn-ocaml/references--index.md	bibliography	a bibliography, not a lesson	learn-ocaml author
+use-the-index-luke		count only	50 pages, named by class: 39 appendixes of example scripts, 9 contents indexes, 1 appendix menu, 1 glossary stub; pages not yet listed	use-the-index-luke author
+introtcs		count only	3 pages: chapter outlines and a fragment; pages not yet listed	introtcs author
+crafting-interpreters		count only	1 page: the errata page; page not yet listed	crafting-interpreters author
+discrete-math		count only	6 pages; classes not yet listed	discrete-math author
+patterns-dev		count only	1 page; class not yet listed	patterns-dev author
+mathematics-for-cs		count only	8 pages; classes not yet listed	mathematics-for-cs author

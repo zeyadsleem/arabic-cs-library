@@ -1,5 +1,5 @@
 ---
-title: "Astro"
+title: "Astro (إطار عمل الواجهات)"
 lang: ar
 source: https://ahastack.dev/aha/2-astro/
 ---

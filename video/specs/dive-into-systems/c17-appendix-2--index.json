@@ -1,0 +1,95 @@
+{
+  "id": "dive-into-systems/c17-appendix-2--index",
+  "book": "dive-into-systems",
+  "title": "17. Appendix 2: Using Unix (17. الملحق 2: استخدام Unix)",
+  "head_left": "Dive into Systems (الغوص في الأنظمة)",
+  "head_right": "Chapter 17 (الفصل السابع عشر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "dis-c17-appendix-2-p01",
+      "kicker": "الموضوع",
+      "kicker_en": "The topic",
+      "title": "سطر الأوامر",
+      "title_en": "The command line",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "نظرة عامة على استخدامه",
+        "وبعض الأوامر والأدوات",
+        "المفيدة في نظام يونكس"
+      ],
+      "narration": "هذا الملحق نظرة عامة على استخدام سطر الأوامر في نظام يونكس وبعض الأوامر والأدوات المفيدة فيه.",
+      "duration": 10.8
+    },
+    {
+      "template": "section",
+      "id": "dis-c17-appendix-2-p02",
+      "kicker": "التركيز",
+      "kicker_en": "The focus",
+      "title": "لينكس كنموذج",
+      "title_en": "Linux as the example",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "التركيز على لينكس",
+        "الذي يمثّل واجهة سطر الأوامر",
+        "لمجموعة أوسع من الأنظمة"
+      ],
+      "narration": "التركيز على لينكس الذي يمثّل واجهة سطر الأوامر لمجموعة أوسع من أنظمة يونكس، فما يُعرض هنا متماثل تقريبًا عبر التنفيذات المختلفة.",
+      "duration": 14.0
+    },
+    {
+      "template": "section",
+      "id": "dis-c17-appendix-2-p03",
+      "kicker": "المستوى",
+      "kicker_en": "The level",
+      "title": "مقدمة لا مرجع",
+      "title_en": "An introduction, not a reference",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "مقدمة لهذه الموضوعات",
+        "مع إحالة إلى تغطية أعمق",
+        "في مواضع أخرى"
+      ],
+      "narration": "تهدف التغطية إلى تقديم مقدمة لهذه الموضوعات مع إحالة القارئ إلى تغطية أكثر تقدمًا وعمقًا في مواضع أخرى.",
+      "duration": 12.1
+    },
+    {
+      "template": "closing",
+      "id": "dis-c17-appendix-2-p04",
+      "eyebrow": "الخاتمة",
+      "eyebrow_en": "The end",
+      "title": "أتممت الكتاب",
+      "title_en": "You finished the book",
+      "title_px": 100,
+      "byline": "الغوص في الأنظمة",
+      "url": "/book/dive-into-systems/",
+      "note": "Dive into Systems — Suzanne J. Matthews, Tia Newhall and Kevin C. Webb (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+      "narration": "بهذا ينتهي الكتاب: من لغة C إلى الثنائي والمعمارية، ثم التجميع والذاكرة والأداء، ثم نظام التشغيل والتوازي.",
+      "duration": 11.4
+    }
+  ],
+  "provenance": {
+    "page": "content/dive-into-systems/c17-appendix-2--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text."
+  },
+  "version": 1
+}

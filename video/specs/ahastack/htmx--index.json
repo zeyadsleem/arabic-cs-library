@@ -1,0 +1,89 @@
+{
+ "id": "ahastack/htmx",
+ "book": "ahastack",
+ "title": "htmx",
+ "head_left": "The AHA Stack (حزمة الويب الحديثة)",
+ "head_right": "Chapter 3 (الفصل 3)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/ahastack/htmx--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "ahastack-htmx-p01",
+   "kicker": "ما هي",
+   "kicker_en": "What it is",
+   "title": "امتداد لـ HTML",
+   "title_en": "An extension",
+   "items": [
+    "أي عنصر يبدأ طلبًا",
+    "وأي حدث يُطلقه",
+    "وكل الطرق متاحة"
+   ],
+   "narration": "htmx تصف نفسها بأنّها امتداد لـ HTML: أي عنصر يمكن أن يبدأ طلب HTTP، لا النماذج والروابط وحدها. وبهذا يصير التفاعل مكتوبًا في الصفحة نفسها لا في ملف آخر.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ahastack-htmx-p02",
+   "kicker": "الأفكار",
+   "kicker_en": "The ideas",
+   "title": "ما تسمح به",
+   "title_en": "What it allows",
+   "items": [
+    "أي حدث يُطلق طلبًا",
+    "وكل الطرق تصريحيًّا",
+    "والردّ يُوضع في مكانه"
+   ],
+   "narration": "الأفكار التي تقدّمها: أي حدث يُطلق طلبًا، وكل طرق HTTP تُستعمل تصريحيًّا، والردّ يُوضع في مكان محدّد في الصفحة. وبهذا يُكتب التفاعل بخصائص لا بشيفرة.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ahastack-htmx-p03",
+   "kicker": "لماذا يهمّ",
+   "kicker_en": "Why it matters",
+   "title": "قليل من JavaScript",
+   "title_en": "Little JavaScript",
+   "items": [
+    "لا حالة في العميل",
+    "ولا إطار كبير",
+    "فالتعقيد يقلّ"
+   ],
+   "narration": "قيمتها أنّها تُقلّل JavaScript: لا حالة في العميل ولا إطار كبير يعيش في المتصفّح. والتعقيد الذي يُحذف هو أهمّ مكسب، لأنّه تعقيد لا يراه المستخدم ولا يدفع ثمنه إلّا من يصون الشيفرة.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "ahastack-htmx-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "",
+   "title_en": "Alpine.js",
+   "byline": "",
+   "url": "/book/ahastack/alpine/index/",
+   "note": "The AHA Stack (Astro + htmx + Alpine.js) — Flavio Copes",
+   "narration": "في الفصل القادم نضيف الحرف الثالث: Alpine، والتفاعل الصغير في جهة العميل.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

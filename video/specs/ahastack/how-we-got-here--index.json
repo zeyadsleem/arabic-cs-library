@@ -1,0 +1,89 @@
+{
+ "id": "ahastack/how-we-got-here",
+ "book": "ahastack",
+ "title": "How we got here (كيف وصلنا إلى هنا)",
+ "head_left": "The AHA Stack (حزمة الويب الحديثة)",
+ "head_right": "Chapter 8 (الفصل 8)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/ahastack/how-we-got-here--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "ahastack-how-we-got-here-p01",
+   "kicker": "التاريخ",
+   "kicker_en": "The history",
+   "title": "HTML من الخادم",
+   "title_en": "Server HTML",
+   "items": [
+    "سنوات من HTML معروض على الخادم",
+    "ومنصّة الويب كما قُصدت",
+    "ثم تغيّر الاتجاه"
+   ],
+   "narration": "ل سنوات كُنّا نبني تطبيقات الويب بـ HTML معروض على الخادم، مستعملين منصّة الويب كما قُصدت: روابط ونماذج وصفحات. ثم تغيّر الاتجاه، وهذا الفصل يشرح كيف.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ahastack-how-we-got-here-p02",
+   "kicker": "التحوّل",
+   "kicker_en": "The turn",
+   "title": "كل شيء في المتصفّح",
+   "title_en": "All in the client",
+   "items": [
+    "التفاعل انتقل إلى العميل",
+    "والحالة صارت هناك",
+    "فتضاعف التعقيد"
+   ],
+   "narration": "التحوّل أنّ التفاعل انتقل إلى العميل، والحالة صارت هناك، فتضاعف التعقيد: طبقتان، وواجهتان، وحالتان يجب أن تتطابقا. وهذا ما تريد الحزمة أن تعيده إلى مكانه.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ahastack-how-we-got-here-p03",
+   "kicker": "العودة",
+   "kicker_en": "The return",
+   "title": "ليس رجوعًا إلى الوراء",
+   "title_en": "Not backwards",
+   "items": [
+    "HTML من الخادم ثانية",
+    "بأدوات اليوم",
+    "لا بأدوات الأمس"
+   ],
+   "narration": "العودة ليست رجوعًا إلى الوراء: HTML من الخادم ثانية، لكن بأدوات اليوم لا بأدوات الأمس. وهذا فرق جوهري، لأنّ من يظنّها رجعية لا يرى ما أُضيف من راحة وتجربة تطوير.",
+   "duration": 18.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "ahastack-how-we-got-here-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "",
+   "title_en": "HTML أولاً",
+   "byline": "",
+   "url": "/book/ahastack/html-first/index/",
+   "note": "The AHA Stack (Astro + htmx + Alpine.js) — Flavio Copes",
+   "narration": "في الفصل القادم نقرأ المبدأ الأول: HTML أولًا.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

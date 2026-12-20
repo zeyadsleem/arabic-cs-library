@@ -1,0 +1,89 @@
+{
+ "id": "ahastack/simplicity",
+ "book": "ahastack",
+ "title": "Simplicity (البساطة)",
+ "head_left": "The AHA Stack (حزمة الويب الحديثة)",
+ "head_right": "Chapter 10 (الفصل 10)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/ahastack/simplicity--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "ahastack-simplicity-p01",
+   "kicker": "الموقف",
+   "kicker_en": "The stance",
+   "title": "البساطة اختيار",
+   "title_en": "A choice",
+   "items": [
+    "التعقيد يؤلم",
+    "ومعظم التطبيقات لا تحتاجه",
+    "فالبساطة ممكنة"
+   ],
+   "narration": "الموقف صريح: البساطة محبوبة والتعقيد يؤلم، وبناء تطبيقات الويب لا يحتاج إلى تعقيد في معظم الحالات. وهذه ليست سذاجة بل اختيار واعٍ بأنّ الحالة الشائعة تستحقّ أداة أبسط.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ahastack-simplicity-p02",
+   "kicker": "الاستثناء",
+   "kicker_en": "The exception",
+   "title": "حين يكون التعقيد مقصودًا",
+   "title_en": "On purpose",
+   "items": [
+    "بعض التطبيقات معقّدة بطبيعتها",
+    "فلا تُبسَّط",
+    "والبساطة ليست قاعدة"
+   ],
+   "narration": "الاستثناء أنّ بعض التطبيقات معقّدة بطبيعتها فلا تُبسَّط. والبساطة ليست قاعدة تُفرض على كل شيء، بل قرار يُتّخذ بحسب ما تبنيه.",
+   "duration": 14,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ahastack-simplicity-p03",
+   "kicker": "الثمن",
+   "kicker_en": "The price",
+   "title": "ما تدفعه البساطة",
+   "title_en": "What it costs",
+   "items": [
+    "تفاعل يحتاج شبكة",
+    "وأدوات أقلّ شيوعًا",
+    "فالثمن معلن"
+   ],
+   "narration": "الثمن أنّ التفاعل يحتاج شبكة، وأنّ الأدوات أقلّ شيوعًا في سوق العمل. والثمن معلن، وهذا ما يجعل الاختيار عقلانيًّا لا عاطفيًّا.",
+   "duration": 14,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "ahastack-simplicity-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مثال أوّل",
+   "title_en": "A little example",
+   "byline": "",
+   "url": "/book/ahastack/example-first/index/",
+   "note": "The AHA Stack (Astro + htmx + Alpine.js) — Flavio Copes",
+   "narration": "في الفصل القادم نبدأ المثال الأول: عدّاد بسيط بـ Astro وhtmx.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

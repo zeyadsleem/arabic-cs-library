@@ -1,0 +1,95 @@
+{
+  "id": "dive-into-systems/c9-arm64--index",
+  "book": "dive-into-systems",
+  "title": "9. ARMv8 Assembly (تجميع ARM)",
+  "head_left": "Dive into Systems (الغوص في الأنظمة)",
+  "head_right": "Chapter 9 (الفصل التاسع)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "dis-c9-arm64-p01",
+      "kicker": "المعمارية",
+      "kicker_en": "The architecture",
+      "title": "الإصدار الثامن",
+      "title_en": "The eighth version",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "مجموعة تعليمات للأجهزة المحمولة",
+        "من الإصدار الثامن",
+        "وهي الأحدث على لينكس"
+      ],
+      "narration": "الفصل يغطي معمارية مجموعة التعليمات في الملف الشخصي للتطبيقات من الإصدار الثامن، وهي أحدث مجموعة تعليمات مستخدمة على حواسيب لينكس العاملة بمعمارية من هذه العائلة.",
+      "duration": 16.5
+    },
+    {
+      "template": "section",
+      "id": "dis-c9-arm64-p02",
+      "kicker": "الجهاز",
+      "kicker_en": "The machine",
+      "title": "ما تحتاجه للتجربة",
+      "title_en": "What you need to run it",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "معالج من هذا الإصدار",
+        "ونظام تشغيل",
+        "بستة وستين بتًا"
+      ],
+      "narration": "لتشغيل الأمثلة تحتاج إلى جهاز بمعالج من هذا الإصدار مثبَّت عليه نظام تشغيل بستة وستين بتًا.",
+      "duration": 10.8
+    },
+    {
+      "template": "section",
+      "id": "dis-c9-arm64-p03",
+      "kicker": "المقارنة",
+      "kicker_en": "The comparison",
+      "title": "ثلاث عائلات",
+      "title_en": "Three families",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "ثلاث معماريات في الكتاب",
+        "لكل منها سجلاتها وتعليماتها",
+        "وتقرأ الشيفرة نفسها بثلاث صور"
+      ],
+      "narration": "بهذا يكتمل الجزء الخاص بالتجميع بثلاث عائلات: نسختان من عائلة إنتل ونسخة من عائلة ARM، ولكل منها سجلاتها وتعليماتها.",
+      "duration": 12.7
+    },
+    {
+      "template": "closing",
+      "id": "dis-c9-arm64-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "خلاصات أساسية في لغة التجميع",
+      "title_en": "Key Assembly Takeaways",
+      "title_px": 88,
+      "byline": "الفصل العاشر · خلاصات أساسية في لغة التجميع",
+      "url": "/book/dive-into-systems/c10-asm-takeaways/index",
+      "note": "Dive into Systems — Suzanne J. Matthews, Tia Newhall and Kevin C. Webb (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+      "narration": "بهذا ينتهي هذا الفصل. الفصل التالي عن خلاصات أساسية في لغة التجميع.",
+      "duration": 8.2
+    }
+  ],
+  "provenance": {
+    "page": "content/dive-into-systems/c9-arm64--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text."
+  },
+  "version": 1
+}

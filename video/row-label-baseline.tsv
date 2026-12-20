@@ -25,6 +25,7 @@
 /book/backend-first-principles/configuration/index/	held: a published closing card prints this name	إدارة الإعدادات بمستوى الإنتاج	ما هي الإعدادات وما ليست هي
 /book/backend-first-principles/databases/index/	held: a published closing card prints this name	قواعد البيانات	لماذا تحتاج الخلفية إلى قاعدة بيانات
 /book/backend-first-principles/databases/transactions-and-queries/	page title carries a subtitle the label drops	بيانات تجريبية واستعلامات تُكتب ببارامترات	بيانات تجريبية واستعلامات تُكتب ببارامترات، مع الترقيم والتصفية
+/book/backend-first-principles/devops/index/	held: a published closing card prints this name	ديف أوبس لمهندسي الخلفية	من الكود إلى نظام يعمل
 /book/backend-first-principles/error-handling/index/	held: a published closing card prints this name	معالجة الأخطاء وبناء أنظمة تصمد للفشل	أنواع الأخطاء التي تقابل الخلفية
 /book/backend-first-principles/graceful-shutdown/index/	held: a published closing card prints this name	الإيقاف اللطيف للخادم	ما يحدث فعلًا حين تُوقف خادمك
 /book/backend-first-principles/http/index/	held: a published closing card prints this name	فهم HTTP	ما HTTP، وكيف تطوّر، وكيف تبدو رسائله
@@ -32,6 +33,7 @@
 /book/backend-first-principles/object-storage-part-2/index/	held: a published closing card prints this name	تخزين الكائنات: ما تحتاج معرفته، الجزء الثاني	الرفع متعدد الأجزاء: لماذا لا يكفي PUT واحد
 /book/backend-first-principles/object-storage/index/	held: a published closing card prints this name	تخزين الكائنات: ما تحتاج معرفته، الجزء الأول	لماذا لا يكفي قرص الخادم
 /book/backend-first-principles/observability/index/	held: a published closing card prints this name	السجلات والمراقبة وقابلية فهم النظام	السجلات والمقاييس والتتبّعات تجيب أسئلة مختلفة
+/book/backend-first-principles/openapi/index/	held: a published closing card prints this name	عقد يفتح للجميع: توصيف الواجهة	OpenAPI: عقدٌ يمنح النداء البعيد توقيعًا
 /book/backend-first-principles/real-time/index/	held: a published closing card prints this name	الخلفية في الزمن الحقيقي	التحديث في الوقت الحقيقي: لماذا لا يكفي السؤال المتكرّر
 /book/backend-first-principles/rest-design/index/	held: a published closing card prints this name	تصميم REST	تصميم الواجهة: لماذا يبدأ كل شيء من هنا
 /book/backend-first-principles/scaling-part-2/index/	held: a published closing card prints this name	توسيع الخلفية وهندسة الأداء: الجزء الثاني	لا شيء يعيش في نسخة واحدة
@@ -51,6 +53,7 @@
 /book/database-foundations/model-logisch/index/	held: a published closing card prints this name	النموذج المنطقي للبيانات	نموذج البيانات المنطقي
 /book/database-foundations/sql-eenopveel/index/	one is a shorter form of the other	العلاقات واحد إلى متعدد	علاقات واحد إلى متعدد
 /book/database-foundations/sql-kookclub/index/	held: a published closing card prints this name	تمارين نادي الطبخ	تمارين SQL على قاعدة بيانات نادٍ للطبخ
+/book/devops-roadmap/foundations/introduction/	held: a published closing card prints this name	مقدّمة إلى خارطة طريق DevOps	مقدّمة
 /book/devops-roadmap/growth/devsecops/	page title carries a subtitle the label drops	DevSecOps	DevSecOps - متقدّم
 /book/devops-roadmap/growth/platform/	page title carries a subtitle the label drops	هندسة المنصّات	هندسة المنصّات - متقدّم
 /book/devops-roadmap/interview/common-questions/	page title carries a subtitle the label drops	أسئلة المقابلات الشائعة	أسئلة المقابلات الشائعة في DevOps
@@ -64,6 +67,7 @@
 /book/go-tour/flowcontrol/index/	held: a published closing card prints this name	تعليمات التحكم في التدفق	حلقة for
 /book/go-tour/methods/index/	held: a published closing card prints this name	الطرق والواجهات	الطرق
 /book/go-tour/moretypes/index/	held: a published closing card prints this name	مزيد من الأنواع	المؤشرات
+/book/hono/concepts/index/	held: a published closing card prints this name	الفلسفة: لماذا وُجد هونو	الفلسفة
 /book/hono/middleware-builtin/method-override/	one is a shorter form of the other	وسيط تجاوز الطريقة (Method Override)	Method Override Middleware (وسيط تجاوز الطريقة (Method Override))
 /book/hpbn/primer-on-latency-and-bandwidth/index/	one is a shorter form of the other	زمن الانتقال وعرض النطاق	مقدمة في زمن الانتقال وعرض النطاق
 /book/introtcs/lec_01_introduction/index/	page title carries a subtitle the label drops	مقدمة	مقدمة { #chapintro }
@@ -251,7 +255,7 @@
 # Four rows left as they are, by decision: rewriting them would put a Latin-only label on a
 # page in an Arabic book, or print a 99-character sentence under a player. Each needs a
 # person to choose a name.
-/book/aosabook/v1-asterisk/index/	left as it is: the page title does not fit a label	أستريسك	Asterisk
-/book/hono/api/hono/	left as it is: the page title does not fit a label	كائن التطبيق App	App - Hono
+/book/hono/api/hono/	left as it is: the page title does not fit a label	كائن التطبيق App	App - Hono (كائن التطبيق)
 /book/mathematics-for-cs/ch06-state-machines/sec-termination-with-well-ordered-sets/	left as it is: the page title does not fit a label	الجزء الثاني · الانتهاء بالمجموعات المرتّبة جيّدًا (اختياري)	6.3.3 Termination with Well ordered Sets (Optional)
 /book/use-the-index-luke/sql-anatomy-the-tree/index/	left as it is: the page title does not fit a label	شجرة البحث (B-Tree) تجعل الفهرس سريعًا	The Search Tree (B-Tree) Makes the Index Fast
+/book/hono/api/index/	held: a published closing card prints this name	API	API (واجهة برمجة التطبيقات)

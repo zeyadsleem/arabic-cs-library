@@ -1,0 +1,89 @@
+{
+ "id": "ahastack/faq-mobile",
+ "book": "ahastack",
+ "title": "What about mobile apps? (وماذا عن تطبيقات الجوال؟)",
+ "head_left": "The AHA Stack (حزمة الويب الحديثة)",
+ "head_right": "Chapter 18 (الفصل 18)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/ahastack/faq-mobile--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "ahastack-faq-mobile-p01",
+   "kicker": "السؤال",
+   "kicker_en": "The question",
+   "title": "وماذا عن الجوال",
+   "title_en": "Mobile",
+   "items": [
+    "تجارب الويب هي الأصل",
+    "وتطبيق الجوال يستهلك JSON",
+    "فالاثنان لا يتعارضان"
+   ],
+   "narration": "السؤال عن تطبيقات الجوال: الحزمة مثالية لتجارب الويب، وإن كان لديك تطبيق جوال فمن المرجّح أن يستهلك واجهة JSON لا HTML. فالاثنان لا يتعارضان.",
+   "duration": 15.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ahastack-faq-mobile-p02",
+   "kicker": "التوزيع",
+   "kicker_en": "Distribution",
+   "title": "واجهة واحدة وشكلان",
+   "title_en": "One API, two shapes",
+   "items": [
+    "واجهة JSON للتطبيقات",
+    "HTML للصفحات",
+    "فكل عميل يأخذ شكله"
+   ],
+   "narration": "التوزيع أن تُبنى واجهة JSON للتطبيقات، وHTML للصفحات. وكل عميل يأخذ الشكل الذي يفهمه، فلا يُفرض شكل واحد على كل شيء.",
+   "duration": 14,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ahastack-faq-mobile-p03",
+   "kicker": "الحدّ",
+   "kicker_en": "The limit",
+   "title": "حيث لا تصلح",
+   "title_en": "Where it does not",
+   "items": [
+    "تفاعل كثيف بلا شبكة",
+    "أو عمل بلا اتصال",
+    "فليس مكانها"
+   ],
+   "narration": "الحدّ أنّ الحزمة لا تصلح لتفاعل كثيف بلا شبكة أو لعمل بلا اتصال. وقول ذلك صراحةً هو ما يجعل التوصية موثوقة في غير هذه الحالات.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "ahastack-faq-mobile-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أليس هذا مجرد AJAX؟",
+   "title_en": "Is this just AJAX?",
+   "byline": "",
+   "url": "/book/ahastack/faq-ajax/index/",
+   "note": "The AHA Stack (Astro + htmx + Alpine.js) — Flavio Copes",
+   "narration": "في الفصل القادم سؤال: أليس هذا مجرد AJAX.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

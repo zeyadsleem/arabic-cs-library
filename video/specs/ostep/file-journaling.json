@@ -1,0 +1,131 @@
+{
+ "id": "ostep/file-journaling",
+ "book": "ostep",
+ "title": "Chapter 42 Crash Consistency: FSCK and Journaling (الفصل 42: الاتساق بعد الانهيار: FSCK والسجلّات)",
+ "head_left": "Operating Systems: Three Easy Pieces (أنظمة التشغيل: ثلاث قطع سهلة)",
+ "head_right": "Chapter 42 (الفصل 42)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "ostep-42-p01",
+   "title": "الاتساق بعد الانهيار: FSCK والسجلّات",
+   "title_en": "Crash Consistency: FSCK and Journaling",
+   "items": [
+    "تحديث بنى دائمة",
+    "وانهيار في أيّ لحظة",
+    "وصورة قد تتناقض"
+   ],
+   "narration": "يدير نظام الملفّات بنى بيانات دائمة على القرص، وأكبر تحدّيه أن يحدّثها مع احتمال انقطاع الطاقة أو الانهيار في أيّ لحظة. فإذا توقّف التحديث في وسطه، بقيت البنى على القرص في حالة لا تصف شيئًا صحيحًا. هذا الفصل عن الطرق التي واجهت بها النظم هذه المسألة.",
+   "duration": 27.55,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ostep-42-p02",
+   "kicker": "المثال",
+   "title": "ثلاث كتابات",
+   "title_en": "Three writes",
+   "items": [
+    "العقدة الفهرسة",
+    "وخريطة البتّات",
+    "وكتلة البيانات"
+   ],
+   "narration": "لإلحاق كتلة بملفّ يلزم تحديث ثلاث بنى: العقدة الفهرسة لتشير إلى الكتلة الجديدة، وخريطة البتّات لتبيّن أنّها مخصَّصة، وكتلة البيانات نفسها. أي أنّ عملية واحدة بسيطة تصير ثلاث كتابات منفصلة إلى القرص.",
+   "duration": 20.04,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ostep-42-p03",
+   "kicker": "الانهيار",
+   "title": "سيناريوهات الانهيار",
+   "title_en": "Crash scenarios",
+   "items": [
+    "كتابة واحدة فقط تنجح",
+    "فتبقى عقدة بلا بيانات",
+    "أو مساحة بلا مالك"
+   ],
+   "narration": "تخيّل أن كتابة واحدة فقط تنجح: البيانات وحدها فلا عقدة تشير إليها، أو العقدة وحدها فتشير إلى كتلة لم تُكتب، أو خريطة البتّات وحدها فتبقى كتلة مخصَّصة ولا أحد يستعملها. وثمة حالات أخرى تنجح فيها كتابتان وتفشل الثالثة.",
+   "duration": 23.26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ostep-42-p04",
+   "kicker": "الحل الأول",
+   "title": "مدقّق نظام الملفّات",
+   "title_en": "The file system checker",
+   "items": [
+    "يفحص كل البنى عند الإقلاع",
+    "ويصلح ما تناقض",
+    "لكنّه بطيء"
+   ],
+   "narration": "الحل الأوّل مدقّق يعمل عند الإقلاع: يفحص البنى كلّها، ويحاول إصلاح ما تناقض، فيربط الكتلة اليتيمة أو يحرّرها. يعمل هذا، لكنّه يمسح القرص كلّه، فتصير مدّة الإقلاع تتبع حجم نظام الملفّات لا حجم الخطأ.",
+   "duration": 21.11,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ostep-42-p05",
+   "kicker": "الحل الثاني",
+   "title": "السجلّات",
+   "title_en": "Journaling",
+   "items": [
+    "اكتب النية أولًا",
+    "ثم علّم الالتزام",
+    "ثم نفّذ بهدوء"
+   ],
+   "narration": "الحل الثاني هو السجل، أو التسجيل المسبق للكتابة: تُكتب الكتل المزمعة في منطقة سجلّ مع علامة بداية، ثم تُكتب علامة التزام، وبعدها تُنقل إلى مواضعها. فإن انهار النظام قبل الالتزام تُهمل المعاملة كلّها، وإن انهار بعده أُكملت من السجلّ.",
+   "duration": 23.79,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ostep-42-p06",
+   "kicker": "الحل الثالث",
+   "title": "مقاربات أخرى",
+   "title_en": "Other approaches",
+   "items": [
+    "تحديثات مرتّبة بحذر",
+    "أو نسخ عند الكتابة",
+    "أو مؤشّرات خلفية"
+   ],
+   "narration": "ثمة مقاربات أخرى: ترتيب التحديثات بحيث لا تتناقض البنى في أيّ لحظة، أو الكتابة على نسخة جديدة ثم تبديل المؤشّر، أو إبقاء مؤشّرات خلفية تكشف ما تغيّر. وكلّها تحاول أن تجعل كلّ حالة وسطية مقبولة.",
+   "duration": 21.65,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "ostep-42-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "نظم الملفات ذات البنية السجلية",
+   "title_en": "Chapter 43 Log-structured File Systems",
+   "byline": "الفصل الثالث والأربعون · نظم الملفات ذات البنية السجلية",
+   "url": "/book/ostep/file-lfs/index/",
+   "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
+   "narration": "ثم ننتقل إلى نظم الملفات ذات البنية السجلية.",
+   "duration": 7.18,
+   "reveal_at": "auto"
+  }
+ ],
+ "provenance": {
+  "page": "content/ostep/file-journaling--index.md",
+  "page_commit": "97b2d56272de2d1f80ed37b62c3268f5dbe83002",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

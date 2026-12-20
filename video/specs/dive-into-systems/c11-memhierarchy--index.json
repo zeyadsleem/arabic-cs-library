@@ -1,0 +1,95 @@
+{
+  "id": "dive-into-systems/c11-memhierarchy--index",
+  "book": "dive-into-systems",
+  "title": "11. Storage and the Memory Hierarchy (11. التخزين وهرم الذاكرة)",
+  "head_left": "Dive into Systems (الغوص في الأنظمة)",
+  "head_right": "Chapter 11 (الفصل الحادي عشر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "dis-c11-memhierarchy-p01",
+      "kicker": "العامل",
+      "kicker_en": "The factor",
+      "title": "ذاكرة لا خوارزمية",
+      "title_en": "Memory, not the algorithm",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "تصميم الخوارزمية أهم",
+        "لكن ثمّة عاملًا يُغفل",
+        "هو الذاكرة"
+      ],
+      "narration": "مع أن تصميم الخوارزميات الفعالة هو غالبًا أكثر جوانب كتابة برامج عالية الأداء أهمية، فثمة عامل آخر كثيرًا ما يُغفل وله أثر كبير: الذاكرة.",
+      "duration": 15.9
+    },
+    {
+      "template": "section",
+      "id": "dis-c11-memhierarchy-p02",
+      "kicker": "المفارقة",
+      "kicker_en": "The paradox",
+      "title": "خطوات متساوية وأداء مختلف",
+      "title_en": "Same steps, different speed",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "خوارزميتان بالعدد نفسه من الخطوات",
+        "وعلى المدخلات نفسها",
+        "تختلفان كثيرًا في الواقع"
+      ],
+      "narration": "قد يكون مفاجئًا أن خوارزميتين لهما الأداء التقاربي نفسه وتعملان على المدخلات نفسها تختلفان اختلافًا كبيرًا في الواقع العملي.",
+      "duration": 12.7
+    },
+    {
+      "template": "section",
+      "id": "dis-c11-memhierarchy-p03",
+      "kicker": "السبب",
+      "kicker_en": "The cause",
+      "title": "تنظيم العتاد",
+      "title_en": "How the hardware is organised",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الفرق ينشأ من الوصول إلى الذاكرة",
+        "خصوصًا من موضع البيانات",
+        "في هرم الذاكرة"
+      ],
+      "narration": "هذه الاختلافات تنشأ عمومًا من وصول الخوارزميتين إلى الذاكرة، خصوصًا من موضع البيانات في هرم التخزين.",
+      "duration": 10.8
+    },
+    {
+      "template": "closing",
+      "id": "dis-c11-memhierarchy-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تحسين الشيفرة",
+      "title_en": "Code Optimization",
+      "title_px": 88,
+      "byline": "الفصل الثاني عشر · تحسين الشيفرة",
+      "url": "/book/dive-into-systems/c12-codeopt/index",
+      "note": "Dive into Systems — Suzanne J. Matthews, Tia Newhall and Kevin C. Webb (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+      "narration": "بهذا ينتهي هذا الفصل. الفصل التالي عن تحسين الشيفرة.",
+      "duration": 6.3
+    }
+  ],
+  "provenance": {
+    "page": "content/dive-into-systems/c11-memhierarchy--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text."
+  },
+  "version": 1
+}

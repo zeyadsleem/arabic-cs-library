@@ -1,0 +1,157 @@
+{
+  "id": "patterns-dev/react--server-side-rendering",
+  "book": "patterns-dev",
+  "title": "Server-side Rendering (العرض في جانب الخادم)",
+  "head_left": "Patterns.dev — Web Design Patterns (أنماط تصميم تطبيقات الويب)",
+  "head_right": "React patterns (أنماط React)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "content/patterns-dev/react--server-side-rendering.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "patterns-dev-server-side-rendering-p01",
+      "eyebrow": "أنماط العرض",
+      "eyebrow_en": "Rendering patterns",
+      "title": "العرض في جانب الخادم",
+      "title_en": "Server-side Rendering",
+      "title_px": 118,
+      "byline": "Lydia Hallie & Addy Osmani",
+      "lede": "شجرة المكوّنات تتحول إلى HTML على الخادم، فيرسم المتصفح شيئًا ذا معنى قبل تحليل شيفرة التطبيق. مقابل ذلك كلفة على الخادم وعلى الترطيب.",
+      "stats": [
+        {
+          "value": "HTML",
+          "label": "في الاستجابة الأولى"
+        },
+        {
+          "value": "TTFB",
+          "label": "أبطأ من الثابت"
+        },
+        {
+          "value": "hydration",
+          "label": "الجزء المكلف"
+        }
+      ],
+      "reveal_at": 2.2,
+      "narration": "بعد أن رأينا العرض في جانب العميل، نأخذ نظيره: العرض في جانب الخادم. الخادم يحوّل شجرة المكوّنات إلى HTML ويرسله في الاستجابة الأولى، فيرى المستخدم شيئًا ذا معنى قبل أن تصل شيفرة JavaScript."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-server-side-rendering-p02",
+      "kicker": "ما يكسبه",
+      "kicker_en": "What it buys",
+      "title": "أول رسم ومحتوى يُفهرس",
+      "title_en": "First paint and indexable content",
+      "title_px": 82,
+      "item_px": 28,
+      "item_pad": 12,
+      "items": [
+        "أكبر محتوى مرئي أفضل في التحميل البارد",
+        "زواحف البحث ترى ترميزًا كاملًا",
+        "تخصيص أصلي من الطلب"
+      ],
+      "reveal_at": 2.6,
+      "narration": "يكسبك النمط أكبر محتوى مرئي أفضل في التحميل البارد، لأن المحتوى الرئيسي موجود في HTML الأولي. وتزحف محركات البحث على ترميز معروض بالكامل دون تنفيذ شيفرة. ويصبح التخصيص أصليًا لأن ترويسات الطلب والكعكات وبيانات الجلسة متاحة وقت العرض."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-server-side-rendering-p03",
+      "kicker": "ما يكلّفه",
+      "kicker_en": "What it costs",
+      "title": "أبطأ من الثابت وأغلى",
+      "title_en": "Slower and pricier than static",
+      "title_px": 86,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "زمن أول بايت أطول",
+        "كل طلب ينفّذ عملية عرض",
+        "الترطيب يبقى لازمًا"
+      ],
+      "reveal_at": 2.6,
+      "narration": "المقابل أن زمن أول بايت أبطأ من الثابت لأن العمل يحدث لكل طلب، وكلفة الخادم أعلى لأن كل طلب ينفّذ عملية عرض. والترطيب يبقى كلفة حقيقية، فجانب العميل ما زال يحتاج شيفرة JavaScript ليصبح ما وصل تفاعليًا."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-server-side-rendering-p04",
+      "kicker": "متى يناسب",
+      "kicker_en": "When it fits",
+      "title": "محتوى يعتمد على الطلب",
+      "title_en": "Content that depends on the request",
+      "title_px": 84,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "مستخدم مسجّل أو كعكة",
+        "مجموعة في اختبار A/B",
+        "ترويسة تحديد موقع"
+      ],
+      "reveal_at": 2.6,
+      "narration": "هو الخيار الافتراضي حين تعتمد محتويات الصفحة على الطلب: المستخدم المسجّل الدخول، أو كعكة، أو مجموعة في اختبار، أو ترويسة تحديد موقع جغرافي، مع حاجة إلى أول رسم سريع. أما حين يكون المحتوى نفسه للجميع فالبناء الساكن أرخص وأسرع."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-server-side-rendering-p05",
+      "kicker": "الحديث",
+      "kicker_en": "The modern shape",
+      "title": "خط عرض على الحافة",
+      "title_en": "A pipeline, and the edge",
+      "title_px": 86,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "واجهة تبث الاستجابة",
+        "ترطيب بعد وصول الهيكل",
+        "عرض على الحافة أقرب للمستخدم"
+      ],
+      "reveal_at": 2.6,
+      "narration": "خط العرض الحديث يستخدم واجهة تبث الاستجابة على شكل أجزاء، ثم يُرطَّب الهيكل في العميل بعد وصوله. ويمكن تشغيل العرض على الحافة، أي أقرب إلى المستخدم، فتقل رحلة الشبكة. وهذا ما يجعل النمط عمليًا اليوم أكثر من الأمس."
+    },
+    {
+      "template": "takeaway",
+      "id": "patterns-dev-server-side-rendering-p06",
+      "eyebrow": "خلاصة الدرس",
+      "eyebrow_en": "What stays with you",
+      "title": "اعرض حيث ينفع",
+      "title_en": "Render where it pays",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "HTML أولي يعني رسمًا أسرع",
+        "الكلفة لكل طلب حقيقية",
+        "الثابت أرخص حين ينفع"
+      ],
+      "reveal_at": 2.2,
+      "narration": "الخلاصة أن العرض في جانب الخادم يشتري أول رسم ومحتوى قابلًا للفهرسة بكلفة لكل طلب وترطيب لازم. اختره للمحتوى الذي يعتمد على الطلب، واختر الثابت حين يكون HTML نفسه صحيحًا لكل زائر."
+    },
+    {
+      "id": "patterns-dev-react--server-side-rendering-closing",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "العرض الساكن",
+      "title_en": "Static Rendering",
+      "title_px": 104,
+      "byline": "العرض الساكن",
+      "url": "/book/patterns-dev/react/static-rendering/",
+      "note": "Patterns.dev — Lydia Hallie & Addy Osmani (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+      "reveal_at": "auto",
+      "narration": "يبقى سؤال أين يكون HTML نفسه صحيحًا لكل زائر، وحينها لا حاجة لعرض في كل طلب. الدرس التالي عن العرض الساكن."
+    }
+  ]
+}

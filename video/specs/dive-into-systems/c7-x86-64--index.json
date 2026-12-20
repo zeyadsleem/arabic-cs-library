@@ -1,0 +1,95 @@
+{
+  "id": "dive-into-systems/c7-x86-64--index",
+  "book": "dive-into-systems",
+  "title": "7. 64-bit x86 Assembly (تجميع x86 ذو 64 بت (x86-64))",
+  "head_left": "Dive into Systems (الغوص في الأنظمة)",
+  "head_right": "Chapter 7 (الفصل السابع)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "dis-c7-x86-64-p01",
+      "kicker": "المعمارية",
+      "kicker_en": "The architecture",
+      "title": "مجموعة تعليمات",
+      "title_en": "An instruction set",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "بنية مجموعة تعليمات",
+        "للمعالج ذي أربع وستين بت",
+        "وتعريفها وترميزاتها"
+      ],
+      "narration": "الفصل يغطي بنية مجموعة تعليمات المعالج ذي أربع وستين بت، وتذكّر أن هذه البنية تحدّد التعليمات والترميزات الثنائية للبرنامج على مستوى الآلة.",
+      "duration": 14.6
+    },
+    {
+      "template": "section",
+      "id": "dis-c7-x86-64-p02",
+      "kicker": "الجهاز",
+      "kicker_en": "The machine",
+      "title": "ما تحتاجه للتجربة",
+      "title_en": "What you need to run it",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "معالج من هذه العائلة",
+        "بأربع وستين بت",
+        "لتشغيل الأمثلة"
+      ],
+      "narration": "لتشغيل أمثلة الفصل تحتاج إلى جهاز مزوّد بمعالج من هذه العائلة ذي أربع وستين بت، فهو منتشر في كل الحواسيب الحديثة.",
+      "duration": 14.0
+    },
+    {
+      "template": "section",
+      "id": "dis-c7-x86-64-p03",
+      "kicker": "العلاقة",
+      "kicker_en": "The relation",
+      "title": "امتداد للمعمارية القديمة",
+      "title_en": "An extension of the older one",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الاسم القديم يُطلق على الأقدم",
+        "والامتداد ذو أربع وستين بت",
+        "هو المنتشر اليوم"
+      ],
+      "narration": "غالبًا ما يُستخدم اسم العائلة مرادفًا للمعمارية ذات اثنين وثلاثين بت، ويُشار إلى امتدادها ذي أربع وستين بت باسم آخر هو المنتشر في الحواسيب الحديثة.",
+      "duration": 16.5
+    },
+    {
+      "template": "closing",
+      "id": "dis-c7-x86-64-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تجميع x86 ذو 32 بت (IA32)",
+      "title_en": "32-bit x86 Assembly",
+      "title_px": 88,
+      "byline": "الفصل الثامن · تجميع x86 ذو 32 بت (IA32)",
+      "url": "/book/dive-into-systems/c8-ia32/index",
+      "note": "Dive into Systems — Suzanne J. Matthews, Tia Newhall and Kevin C. Webb (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+      "narration": "بهذا ينتهي هذا الفصل. الفصل التالي عن تجميع x86 ذو 32 بت (IA32).",
+      "duration": 8.9
+    }
+  ],
+  "provenance": {
+    "page": "content/dive-into-systems/c7-x86-64--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text."
+  },
+  "version": 1
+}

@@ -4,7 +4,13 @@
 
 A row's label is the caption under a player. The page owns the words, so a label that
 says something the page does not print is a defect, or an exception with a reason in
-video/row-label-baseline.tsv. Two shapes are exceptions rather than defects: a label that
+video/row-label-baseline.tsv.
+
+A label has two consumers, not one: the row under its own player, and the byline of the
+closing card on the page before it, which prints the destination's name. A label held
+because one of those is already published must be held for both, so a rewrite has to be
+checked against the cards' bylines as well as against the page - five labels rewritten
+against the page alone moved five published bylines on 20 Dec. Two shapes are exceptions rather than defects: a label that
 is a shorter form of the page title, and a label that drops the page's subtitle. A short
 caption under a player is a label doing its job.
 
@@ -93,10 +99,13 @@ def page_titles(repo):
     return titles
 
 
-def shape_of(label, arabic):
+def shape_of(label, arabic, full=None):
     tail = label.split('·', 1)[1].strip() if '·' in label else label.strip()
     a, b = norm(tail), norm(arabic)
-    if a == b:
+    # The page's words are its whole printed title: "English (Arabic)" is one title, so a
+    # label that carries all of it agrees with the page even though it carries more than
+    # the Arabic half.
+    if a == b or (full and a == norm(full)):
         return 'same', tail
     if '·' not in label:
         return 'label is a section marker, not a title', tail
@@ -147,7 +156,7 @@ def main(argv=None):
         title = titles.get((parts[1], parts[2], parts[3]))
         if not title:
             continue
-        shape, tail = shape_of(vmap[key].get('label') or '', arabic_of(title))
+        shape, tail = shape_of(vmap[key].get('label') or '', arabic_of(title), title)
         counts[shape] += 1
         if shape == 'same':
             continue
@@ -165,7 +174,7 @@ def main(argv=None):
         title = titles.get((parts[1], parts[2], parts[3])) if len(parts) >= 4 else None
         if not title:
             continue
-        shape, _ = shape_of(vmap[k].get('label') or '', arabic_of(title))
+        shape, _ = shape_of(vmap[k].get('label') or '', arabic_of(title), title)
         if shape == 'same':
             stale.append(k)
 

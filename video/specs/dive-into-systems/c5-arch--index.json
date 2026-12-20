@@ -1,0 +1,95 @@
+{
+  "id": "dive-into-systems/c5-arch--index",
+  "book": "dive-into-systems",
+  "title": "5. What von Neumann Knew: Computer Architecture (ما عرفه فون نيومان: معمارية الحاسوب)",
+  "head_left": "Dive into Systems (الغوص في الأنظمة)",
+  "head_right": "Chapter 5 (الفصل الخامس)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "dis-c5-arch-p01",
+      "kicker": "المعنى",
+      "kicker_en": "The meaning",
+      "title": "عتاد أم معالج",
+      "title_en": "Hardware or processor",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "قد تعني عتاد الحاسوب كله",
+        "لكنها كثيرًا ما تعني",
+        "تصميم المعالج"
+      ],
+      "narration": "مصطلح معمارية الحاسوب قد يشير إلى كامل مستوى العتاد، لكنه كثيرًا ما يُستخدم للإشارة إلى تصميم وتنفيذ المعالج الرقمي، وهو تركيز الفصل.",
+      "duration": 14.6
+    },
+    {
+      "template": "section",
+      "id": "dis-c5-arch-p02",
+      "kicker": "الدور",
+      "kicker_en": "The role",
+      "title": "ما تفعله الوحدة المركزية",
+      "title_en": "What the CPU does",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "تنفّذ تعليمات البرنامج",
+        "على بياناته",
+        "من الذاكرة"
+      ],
+      "narration": "وحدة المعالجة المركزية هي جزء الحاسوب الذي ينفّذ تعليمات البرنامج على بياناته، والتعليمات والبيانات تُخزَّن في ذاكرة الوصول العشوائي.",
+      "duration": 12.7
+    },
+    {
+      "template": "section",
+      "id": "dis-c5-arch-p03",
+      "kicker": "التراث",
+      "kicker_en": "The legacy",
+      "title": "ما عرفه فون نيومان",
+      "title_en": "What von Neumann knew",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "تعليمات وبيانات في ذاكرة واحدة",
+        "ودورة تنفيذ متكرّرة",
+        "وأثر ذلك على الأداء"
+      ],
+      "narration": "الفصل يعرض طراز فون نيومان: تعليمات وبيانات في ذاكرة واحدة، ودورة تنفيذ متكرّرة، وأثر ذلك على أداء البرامج.",
+      "duration": 12.1
+    },
+    {
+      "template": "closing",
+      "id": "dis-c5-arch-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تحت السطح: الغوص في لغة التجميع",
+      "title_en": "Under the C: Dive into Assembly",
+      "title_px": 88,
+      "byline": "الفصل السادس · تحت السطح: الغوص في لغة التجميع",
+      "url": "/book/dive-into-systems/c6-asm-intro/index",
+      "note": "Dive into Systems — Suzanne J. Matthews, Tia Newhall and Kevin C. Webb (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+      "narration": "بهذا ينتهي هذا الفصل. الفصل التالي عن تحت السطح: الغوص في لغة التجميع.",
+      "duration": 8.9
+    }
+  ],
+  "provenance": {
+    "page": "content/dive-into-systems/c5-arch--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text."
+  },
+  "version": 1
+}

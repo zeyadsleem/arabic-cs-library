@@ -1,0 +1,89 @@
+{
+ "id": "ahastack/conclusion",
+ "book": "ahastack",
+ "title": "Conclusion (الخلاصة)",
+ "head_left": "The AHA Stack (حزمة الويب الحديثة)",
+ "head_right": "Chapter 5 (الفصل 5)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/ahastack/conclusion--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "ahastack-conclusion-p01",
+   "kicker": "الخلاصة",
+   "kicker_en": "Summary",
+   "title": "ثلاث أدوات وعمل واحد",
+   "title_en": "Three tools",
+   "items": [
+    "htmx للتواصل والاستجابة",
+    "Alpine للتفاعل في الجهة",
+    "Astro للبناء"
+   ],
+   "narration": "إلى جانب خادم الويب لدينا ثلاث أدوات: htmx لتسهيل التواصل بين العميل والخادم والاستجابة بعد وصول الردّ، وAlpine لإضافة التفاعلية في جهة العميل، وAstro للبناء. وكل واحدة تعمل في مكانها.",
+   "duration": 18.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ahastack-conclusion-p02",
+   "kicker": "التوزيع",
+   "kicker_en": "Distribution",
+   "title": "من يفعل ماذا",
+   "title_en": "Who does what",
+   "items": [
+    "الخادم يبني",
+    "htmx ينقل الردّ",
+    "Alpine يزيّن ما يحتاج"
+   ],
+   "narration": "التوزيع بسيط: الخادم يبني الصفحة، وhtmx ينقلها ويضعها في مكانها، وAlpine يزيّن ما يحتاج تفاعلًا فوريًّا. ومن حفظ هذا التوزيع عرف أين يضع كل مشكلة.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ahastack-conclusion-p03",
+   "kicker": "ما يُكسب",
+   "kicker_en": "What is gained",
+   "title": "تعقيد أقلّ",
+   "title_en": "Less complexity",
+   "items": [
+    "حالة أقلّ في العميل",
+    "وأدوات أقلّ",
+    "فالصيانة أرخص"
+   ],
+   "narration": "ما يُكسب هو تعقيد أقلّ: حالة أقلّ في العميل، وأدوات أقلّ، وصيانة أرخص. والخسارة أنّ كل تفاعل يحتاج شبكة، وهذا مقبول في معظم التطبيقات لا في كلها.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "ahastack-conclusion-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "ما تغيّر منذ 2024",
+   "title_en": "What's changed since 2024",
+   "byline": "",
+   "url": "/book/ahastack/whats-changed/index/",
+   "note": "The AHA Stack (Astro + htmx + Alpine.js) — Flavio Copes",
+   "narration": "في الفصل القادم نقرأ ما تغيّر منذ 2024 في هذه الأدوات.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

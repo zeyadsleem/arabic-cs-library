@@ -1,0 +1,157 @@
+{
+  "id": "patterns-dev/react--render-props-pattern",
+  "book": "patterns-dev",
+  "title": "Render Props Pattern (نمط خصائص العرض)",
+  "head_left": "Patterns.dev — Web Design Patterns (أنماط تصميم تطبيقات الويب)",
+  "head_right": "React patterns (أنماط React)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "content/patterns-dev/react--render-props-pattern.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "patterns-dev-render-props-pattern-p01",
+      "eyebrow": "أنماط التركيب",
+      "eyebrow_en": "Composition patterns",
+      "title": "نمط خصائص العرض",
+      "title_en": "Render Props Pattern",
+      "title_px": 118,
+      "byline": "Lydia Hallie & Addy Osmani",
+      "lede": "مكوّن يحمل المنطق ويقبل دالة تعرض النتيجة. المنطق يُكتب مرة، وشكل الواجهة يقرره كل مستهلك بنفسه.",
+      "stats": [
+        {
+          "value": "render",
+          "label": "خاصية دالة"
+        },
+        {
+          "value": "geolocation",
+          "label": "مثال الصفحة"
+        },
+        {
+          "value": "children",
+          "label": "صيغة بديلة"
+        }
+      ],
+      "reveal_at": 2.2,
+      "narration": "نأخذ الآن نمطًا يعيد توزيع الأدوار بين المكوّن ومستهلكه. خصائص العرض: المكوّن الذي يغلّف السلوك لا يقرر كيف تُعرض النتيجة، بل يقبل دالة ويستدعيها بالبيانات المتاحة لديه."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-render-props-pattern-p02",
+      "kicker": "المشهد",
+      "kicker_en": "The scenario",
+      "title": "منطق واحد ومستهلكون كثيرون",
+      "title_en": "One logic, many consumers",
+      "title_px": 82,
+      "item_px": 28,
+      "item_pad": 12,
+      "items": [
+        "طلب إذن الموقع من المتصفح",
+        "الاشتراك في تحديثات الموضع",
+        "التعامل مع الأخطاء والتنظيف"
+      ],
+      "reveal_at": 2.6,
+      "narration": "تخيّل مزوّدًا للموقع الجغرافي في تطبيق خرائط: يطلب الإذن من المتصفح، ويشترك في تحديثات الموضع، ويتعامل مع الأخطاء حين يكون المستخدم غير متصل، وينظّف المراقب عند فك التركيب. السؤال: كيف تنشر هذا المنطق مرة واحدة وتترك لكل مستهلك أن يقرر ما يُعرض؟"
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-render-props-pattern-p03",
+      "kicker": "الشكل",
+      "kicker_en": "The shape",
+      "title": "خاصية من نوع دالة",
+      "title_en": "A prop that is a function",
+      "title_px": 88,
+      "item_px": 32,
+      "item_pad": 16,
+      "items": [
+        "المكوّن يستدعي الدالة بالبيانات",
+        "ويعرض ما تعيده",
+        "المستهلك يقرر الواجهة"
+      ],
+      "reveal_at": 2.6,
+      "narration": "خصائص العرض إحدى الإجابات: المكوّن يقبل دالة كخاصية، ويستدعيها بالبيانات المتوفرة لديه، ويعرض ما تعيده الدالة. هو يعرف كيف يجلب الحالة، ولا يعرف شيئًا عن شكل الواجهة التي تعرضها."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-render-props-pattern-p04",
+      "kicker": "الاستخدام",
+      "kicker_en": "In use",
+      "title": "قرار الواجهة عند المستهلك",
+      "title_en": "The consumer decides the UI",
+      "title_px": 86,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "كل صفحة تعرض شكلها",
+        "المنطق لا يتكرر",
+        "الأبناء في صورة دالة صيغة أخرى"
+      ],
+      "reveal_at": 2.6,
+      "narration": "المستهلك يضع المكوّن في موضعه ويقرر شكل الواجهة في تلك الصفحة وحدها. وثمة صيغة أخرى هي الأبناء في صورة دالة، حيث تُمرَّر الدالة بين وسمي المكوّن بدل خاصية صريحة. والنتيجة واحدة: منطق مشترك وواجهات مختلفة."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-render-props-pattern-p05",
+      "kicker": "الحدود",
+      "kicker_en": "The limits",
+      "title": "الخطاف أولًا اليوم",
+      "title_en": "Hooks first today",
+      "title_px": 86,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "خطاف مخصص يغني في الغالب",
+        "النمط باقٍ في مكتبات قديمة",
+        "استخدمه حين تحتاج دالة عرض"
+      ],
+      "reveal_at": 2.6,
+      "narration": "متى لا تستخدمه؟ حين يكفي خطاف مخصص، وهو الحال في معظم الشيفرة الحديثة. يبقى النمط مفيدًا حين تحتاج المكوّن نفسه أن يعرض واجهات مختلفة بحسب المستهلك، أو حين تعمل مع مكتبة قديمة تعتمد عليه. تحديثه إلى صيغة الخطافات ممكن خطوة بخطوة."
+    },
+    {
+      "template": "takeaway",
+      "id": "patterns-dev-render-props-pattern-p06",
+      "eyebrow": "خلاصة الدرس",
+      "eyebrow_en": "What stays with you",
+      "title": "المنطق هنا والعرض هناك",
+      "title_en": "Logic here, view there",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "الدالة تفصل المنطق عن الشكل",
+        "كل مستهلك يرسم واجهته",
+        "الخطافات تغطي معظم الحالات اليوم"
+      ],
+      "reveal_at": 2.2,
+      "narration": "الخلاصة أن خصائص العرض تفصل من يحمل المنطق عمّن يرسم الواجهة عبر دالة. تكسب مرونة حقيقية حين تختلف الواجهات، وتكسب تعقيدًا حين لا تختلف. في الشيفرة الجديدة ابدأ بالخطاف، وارجع إلى النمط حين تحتاجه فعلًا."
+    },
+    {
+      "id": "patterns-dev-react--render-props-pattern-closing",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "العرض في جانب الخادم",
+      "title_en": "Server-side Rendering",
+      "title_px": 104,
+      "byline": "العرض في جانب الخادم",
+      "url": "/book/patterns-dev/react/server-side-rendering/",
+      "note": "Patterns.dev — Lydia Hallie & Addy Osmani (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+      "reveal_at": "auto",
+      "narration": "نعود إلى أنماط العرض، وهذه المرة إلى الخادم. الدرس التالي عن العرض في جانب الخادم: HTML يُبنى قبل أن يصل إلى المتصفح."
+    }
+  ]
+}

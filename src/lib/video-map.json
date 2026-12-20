@@ -11,7 +11,7 @@
       "added": "2026-12-12"
     },
     "/book/ahastack/astro/index/": {
-      "label": "الفيديو الأول · Astro",
+      "label": "الفيديو الأول · Astro (إطار عمل الواجهات)",
       "src": "https://archive.org/download/arabic-cs-library-videos/ahastack-astro--index-v2.mp4",
       "poster": "/media/ahastack/astro--index-poster.jpg",
       "captions": "/media/ahastack/astro--index.ar.vtt",
@@ -32,7 +32,7 @@
       "added": "2026-12-12"
     },
     "/book/aosabook/v1-asterisk/index/": {
-      "label": "الفيديو الأول · أستريسك",
+      "label": "الفيديو الأول · Asterisk (المقسم الهاتفي المفتوح)",
       "src": "https://archive.org/download/arabic-cs-library-videos/aosabook--v1-asterisk--index-v2.mp4",
       "poster": "/media/aosabook/v1-asterisk--index-poster.jpg",
       "captions": "/media/aosabook/v1-asterisk--index.ar.vtt",
@@ -202,7 +202,7 @@
       "added": "2026-12-14"
     },
     "/book/backend-first-principles/devops/index/": {
-      "label": "الفيديو الحادي والثلاثون · من الكود إلى نظام يعمل",
+      "label": "الفيديو الحادي والثلاثون · ديف أوبس لمهندسي الخلفية",
       "src": "https://archive.org/download/arabic-cs-library-videos/backend-first-principles--devops--index-v2.mp4",
       "poster": "/media/backend-first-principles/devops--index-poster.jpg",
       "captions": "/media/backend-first-principles/devops--index.ar.vtt",
@@ -355,7 +355,7 @@
       "added": "2026-12-13"
     },
     "/book/backend-first-principles/openapi/index/": {
-      "label": "الفيديو التاسع والعشرون · OpenAPI: عقدٌ يمنح النداء البعيد توقيعًا",
+      "label": "الفيديو التاسع والعشرون · عقد يفتح للجميع: توصيف الواجهة",
       "src": "https://archive.org/download/arabic-cs-library-videos/backend-first-principles--openapi--index-v2.mp4",
       "poster": "/media/backend-first-principles/openapi--index-poster.jpg",
       "captions": "/media/backend-first-principles/openapi--index.ar.vtt",
@@ -660,7 +660,7 @@
       "added": "2026-12-12"
     },
     "/book/better-auth/concepts/index/": {
-      "label": "الفيديو الثاني · API",
+      "label": "الفيديو الثاني · API (واجهة برمجة التطبيقات)",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/better-auth--concepts--index-v2.mp4",
       "poster": "/media/better-auth/concepts--index-poster.jpg",
       "captions": "/media/better-auth/concepts--index.ar.vtt",
@@ -986,7 +986,7 @@
       "appended": "2026-12-14"
     },
     "/book/devops-roadmap/foundations/introduction/": {
-      "label": "الفيديو الأول · مقدّمة",
+      "label": "الفيديو الأول · مقدّمة إلى خارطة طريق DevOps",
       "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--foundations--introduction-lufs1.mp4",
       "poster": "/media/devops-roadmap/foundations--introduction-poster.jpg",
       "captions": "/media/devops-roadmap/foundations--introduction.ar.vtt",
@@ -2166,7 +2166,7 @@
       "added": "2026-12-12"
     },
     "/book/hono/api/exception/": {
-      "label": "الفيديو الثامن والعشرون · HTTPException",
+      "label": "الفيديو الثامن والعشرون · HTTPException (استثناء HTTP)",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--api--exception.mp4",
       "poster": "/media/hono/api--exception-poster.jpg",
       "captions": "/media/hono/api--exception.ar.vtt",
@@ -2206,7 +2206,7 @@
       "added": "2026-12-14"
     },
     "/book/hono/concepts/index/": {
-      "label": "الفيديو الثاني · الفلسفة",
+      "label": "الفيديو الثاني · الفلسفة: لماذا وُجد هونو",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--concepts--index-v4.mp4",
       "poster": "/media/hono/concepts--index-poster.jpg",
       "captions": "/media/hono/concepts--index.ar.vtt",
@@ -2236,7 +2236,7 @@
       "added": "2026-12-14"
     },
     "/book/hono/getting-started/ali-function-compute/": {
-      "label": "الفيديو الخامس والثلاثون · Alibaba Cloud Function Compute",
+      "label": "الفيديو الخامس والثلاثون · Alibaba Cloud Function Compute (الدوال السحابية على علي بابا كلاود)",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--getting-started--ali-function-compute-v2.mp4",
       "poster": "/media/hono/getting-started--ali-function-compute-poster.jpg",
       "captions": "/media/hono/getting-started--ali-function-compute.ar.vtt",
@@ -2257,7 +2257,7 @@
       "repointed": "2026-12-16"
     },
     "/book/hono/getting-started/cloudbase/": {
-      "label": "الفيديو الثامن عشر · Tencent CloudBase",
+      "label": "الفيديو الثامن عشر · Tencent CloudBase (الاستضافة السحابية من تينسنت)",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--getting-started--cloudbase-v2.mp4",
       "poster": "/media/hono/getting-started--cloudbase-poster.jpg",
       "captions": "/media/hono/getting-started--cloudbase.ar.vtt",
@@ -2273,11 +2273,11 @@
       "duration": "1:29",
       "poster": "/media/hono/getting-started--index-poster.jpg",
       "captions": "/media/hono/getting-started--index.ar.vtt",
-      "label": "Hono",
+      "label": "Hono (إطار عمل الويب)",
       "added": "2026-12-14"
     },
     "/book/hono/getting-started/netlify/": {
-      "label": "الفيديو التاسع عشر · Netlify",
+      "label": "الفيديو التاسع عشر · Netlify (منصّة نشر الواجهات)",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--getting-started--netlify.mp4",
       "poster": "/media/hono/getting-started--netlify-poster.jpg",
       "captions": "/media/hono/getting-started--netlify.ar.vtt",
@@ -2287,7 +2287,7 @@
       "added": "2026-12-14"
     },
     "/book/hono/getting-started/vercel/": {
-      "label": "الفيديو الحادي والعشرون · Vercel",
+      "label": "الفيديو الحادي والعشرون · Vercel (منصّة نشر الواجهات)",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--getting-started--vercel-v2.mp4",
       "poster": "/media/hono/getting-started--vercel-poster.jpg",
       "captions": "/media/hono/getting-started--vercel.ar.vtt",

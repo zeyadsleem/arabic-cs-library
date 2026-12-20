@@ -1,0 +1,89 @@
+{
+ "id": "ahastack/compare-web-1",
+ "book": "ahastack",
+ "title": "Comparison with a \"Web 1.0\" app (مقارنة مع تطبيق Web 1.0)",
+ "head_left": "The AHA Stack (حزمة الويب الحديثة)",
+ "head_right": "Chapter 21 (الفصل 21)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/ahastack/compare-web-1--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "ahastack-compare-web-1-p01",
+   "kicker": "المقارنة",
+   "kicker_en": "The comparison",
+   "title": "مع الويب التقليدي",
+   "title_en": "Versus classic",
+   "items": [
+    "HTML من الخادم",
+    "بلا شيفرة في العميل",
+    "كـ Django أو Rails"
+   ],
+   "narration": "المقارنة الثانية مع المقاربة التقليدية: HTML معروض على الخادم، بلا شيفرة في العميل، كتطبيق مبنيّ بـ Django أو Rails.",
+   "duration": 14,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ahastack-compare-web-1-p02",
+   "kicker": "ما يُضاف",
+   "kicker_en": "What is added",
+   "title": "تفاعل بلا إطار",
+   "title_en": "Without a framework",
+   "items": [
+    "تفاعل موضعي",
+    "بخصائص في الصفحة",
+    "فلا شيفرة كثيرة"
+   ],
+   "narration": "ما تُضيفه الحزمة أنّ التفاعل يصير موضعيًّا بخصائص في الصفحة، فلا شيفرة كثيرة. وبهذا تقترب من الويب التقليدي في البساطة وتزيد عليه في التفاعل.",
+   "duration": 15.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ahastack-compare-web-1-p03",
+   "kicker": "الفرق",
+   "kicker_en": "The difference",
+   "title": "التحسين التدريجي",
+   "title_en": "Progressive",
+   "items": [
+    "الصفحة تعمل بلا سكربت",
+    "والتفاعل يُضاف فوقها",
+    "فلا انكسار"
+   ],
+   "narration": "الفرق أنّ الصفحة تعمل بلا سكربت، والتفاعل يُضاف فوقها. وبهذا لا تنكسر الصفحة إن تعطّل شيء، وهذا ما يسمّى التحسين التدريجي، وهو مبدأ لا ميزة.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "ahastack-compare-web-1-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "هل هو مثل Hotwire أو Livewire؟",
+   "title_en": "Is this like Hotwire or Livewire?",
+   "byline": "",
+   "url": "/book/ahastack/similar-things/index/",
+   "note": "The AHA Stack (Astro + htmx + Alpine.js) — Flavio Copes",
+   "narration": "في الفصل القادم سؤال أخير: هل هذا مثل أدوات أخرى معروفة.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

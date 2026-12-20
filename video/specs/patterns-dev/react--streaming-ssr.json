@@ -1,0 +1,157 @@
+{
+  "id": "patterns-dev/react--streaming-ssr",
+  "book": "patterns-dev",
+  "title": "Streaming Server-Side Rendering (البث مع العرض في جانب الخادم)",
+  "head_left": "Patterns.dev — Web Design Patterns (أنماط تصميم تطبيقات الويب)",
+  "head_right": "React patterns (أنماط React)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "content/patterns-dev/react--streaming-ssr.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "patterns-dev-streaming-ssr-p01",
+      "eyebrow": "أنماط العرض",
+      "eyebrow_en": "Rendering patterns",
+      "title": "البث مع العرض في جانب الخادم",
+      "title_en": "Streaming Server-Side Rendering",
+      "title_px": 118,
+      "byline": "Lydia Hallie & Addy Osmani",
+      "lede": "الخادم يرسل الهيكل فورًا، ويبث الأجزاء التي تنتظر بيانات عند جهوزيتها. المتصفح يبدأ التحليل قبل أن تكتمل الصفحة.",
+      "stats": [
+        {
+          "value": "shell",
+          "label": "ما يُرسل أولًا"
+        },
+        {
+          "value": "TTFB",
+          "label": "ينخفض"
+        },
+        {
+          "value": "stream",
+          "label": "بدل حجز الاستجابة"
+        }
+      ],
+      "reveal_at": 2.2,
+      "narration": "للعرض في جانب الخادم الكلاسيكي مشكلة حجز للاستجابة: ينفّذ الخادم العرض كاملًا بكل عمليات الجلب غير المتزامنة قبل أن يكتب حرفًا واحدًا. البث يعالج ذلك بالسماح لـ React بإرسال HTML فور توفره."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-streaming-ssr-p02",
+      "kicker": "كيف يعمل",
+      "kicker_en": "How it works",
+      "title": "هيكل أولًا ثم أجزاء",
+      "title_en": "A shell, then the parts",
+      "title_px": 84,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "الهيكل والتنقل والتخطيط فورًا",
+        "الأجزاء المنتظرة تُبث لاحقًا",
+        "المتصفح يبدأ التحليل مبكرًا"
+      ],
+      "reveal_at": 2.6,
+      "narration": "يُرسل الهيكل، أي الترويسة والتنقل وواجهة التخطيط وكل ما لا يعتمد على بيانات غير متزامنة، فورًا. أما الأجزاء التي تنتظر بياناتها فتُبث عند جهوزيتها. يبدأ المتصفح التحليل فور وصول البايتات، فينخفض زمن أول بايت وينخفض أكبر محتوى مرئي عادةً."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-streaming-ssr-p03",
+      "kicker": "الواجهتان",
+      "kicker_en": "The two APIs",
+      "title": "واحدة لـ Node وأخرى للحافة",
+      "title_en": "One for Node, one for the edge",
+      "title_px": 82,
+      "item_px": 28,
+      "item_pad": 12,
+      "items": [
+        "واجهة تدفق قابلة للتوجيه في Node",
+        "واجهة تدفق ويب لبيئات الحافة",
+        "القديمة أُزيلت في React 19"
+      ],
+      "reveal_at": 2.6,
+      "narration": "أعادت React 18 تصميم واجهات الخادم حول البث، فثمة واجهتان بحسب بيئة التشغيل: واحدة لـ Node تعيد تدفقًا قابلًا للتوجيه، وأخرى لبيئات الويب والحافة تعيد وعدًا بتدفق ويب يصلح جسمًا للاستجابة. الواجهة الأقدم أُزيلت في React 19، ولم تكن تدعم ضمانات البث."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-streaming-ssr-p04",
+      "kicker": "اللحظة",
+      "kicker_en": "The moment",
+      "title": "الهيكل جاهز أم الكل",
+      "title_en": "Shell ready, or all ready",
+      "title_px": 84,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "لحظة جهوزية الهيكل للإرسال المبكر",
+        "لحظة اكتمال الكل للزحف",
+        "اختر بحسب ما يهمك"
+      ],
+      "reveal_at": 2.6,
+      "narration": "الواجهة تعطيك لحظتين: لحظة جهوزية الهيكل، وهي الأنسب للإرسال المبكر إلى المتصفح، ولحظة اكتمال كل شيء، وهي الأنسب للزحف وللحالات التي تريد فيها استجابة كاملة. القرار هنا قرار منتج لا تقنية فقط."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-streaming-ssr-p05",
+      "kicker": "الكلفة",
+      "kicker_en": "The cost",
+      "title": "حدود الأخطاء ليست اختيارية",
+      "title_en": "Error boundaries are not optional",
+      "title_px": 84,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "البث يفتح الباب لأخطاء لاحقة",
+        "حدود الأخطاء تحمي الأجزاء",
+        "الترطيب يمشي مع البث"
+      ],
+      "reveal_at": 2.6,
+      "narration": "البث ليس مجانًا. حين يبدأ الإرسال قبل اكتمال الصفحة، يصبح الخطأ في جزء لاحق مشكلة في استجابة بدأت بالفعل، ولذلك تصبح حدود الأخطاء ضرورية لا اختيارية. والترطيب يمشي مع البث: يرطّب كل جزء حين يصل."
+    },
+    {
+      "template": "takeaway",
+      "id": "patterns-dev-streaming-ssr-p06",
+      "eyebrow": "خلاصة الدرس",
+      "eyebrow_en": "What stays with you",
+      "title": "أرسل ما جاهز",
+      "title_en": "Send what is ready",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "لا تحجز الاستجابة حتى يكتمل كل شيء",
+        "الهيكل أولًا والأجزاء بعده",
+        "حدود الأخطاء شرط"
+      ],
+      "reveal_at": 2.2,
+      "narration": "الخلاصة أن البث يقلب ترتيب الانتظار: لا ينتظر الخادم كل البيانات، بل يرسل ما جهز ويبث الباقي. تكسب زمنًا يرى فيه المستخدم شيئًا بدل شاشة فارغة، مقابل حاجة أكبر إلى حدود الأخطاء وإلى ترطيب مرتب."
+    },
+    {
+      "id": "patterns-dev-react--streaming-ssr-closing",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مقدمة",
+      "title_en": "Introduction",
+      "title_px": 104,
+      "byline": "مقدمة",
+      "url": "/book/patterns-dev/vue/index/",
+      "note": "Patterns.dev — Lydia Hallie & Addy Osmani (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+      "reveal_at": "auto",
+      "narration": "بهذا ينتهي فصل React. الفصل الأخير في الكتاب عن Vue: كيف تُكتب الأنماط نفسها في إطار آخر، وما الذي يبقى منها وما يتغير."
+    }
+  ]
+}

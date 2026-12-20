@@ -1,0 +1,89 @@
+{
+ "id": "ahastack/overview",
+ "book": "ahastack",
+ "title": "The stack overview (نظرة عامة على الحزمة)",
+ "head_left": "The AHA Stack (حزمة الويب الحديثة)",
+ "head_right": "Chapter 1 (الفصل 1)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/ahastack/overview--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "ahastack-overview-p01",
+   "kicker": "لمن هذا",
+   "kicker_en": "Who for",
+   "title": "لمن يعرف React",
+   "title_en": "For React hands",
+   "items": [
+    "مطوّرو واجهة يعرفون React",
+    "ويريدون تجربة تطوير مماثلة",
+    "بأدوات أقلّ"
+   ],
+   "narration": "الكتاب لمن يعرف React ويريد تجربة تطوير مماثلة بأدوات أقلّ. وهذا تحديد مقصود، لأنّ الحزمة لا تُفهَم إلّا لمن جرب تعقيد الأدوات التي تريد أن تستغني عنها.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ahastack-overview-p02",
+   "kicker": "الحزمة",
+   "kicker_en": "The stack",
+   "title": "ثلاثة حروف",
+   "title_en": "Three letters",
+   "items": [
+    "Astro للبناء",
+    "htmx للتواصل",
+    "Alpine للتفاعل الصغير"
+   ],
+   "narration": "الحزمة ثلاثة: Astro يبني الصفحة، وhtmx ييسّر التواصل بين العميل والخادم، وAlpine يضيف التفاعلية الصغيرة في جهة العميل. وكل واحد يحلّ مشكلة، ولا يغني أحدهم عن الآخر.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ahastack-overview-p03",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "HTML يمرّ على الشبكة",
+   "title_en": "HTML over the wire",
+   "items": [
+    "الخادم يرسل HTML",
+    "والعميل يعرضه",
+    "بلا حالة في المتصفّح"
+   ],
+   "narration": "الفكرة الجامعة أنّ HTML هو ما يمرّ على الشبكة: الخادم يرسل صفحة أو جزءًا منها، والعميل يعرضه. وبهذا لا تُحفظ حالة في المتصفّح، وهذا ما يقلّل التعقيد كلّه.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "ahastack-overview-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "",
+   "title_en": "Astro",
+   "byline": "",
+   "url": "/book/ahastack/astro/index/",
+   "note": "The AHA Stack (Astro + htmx + Alpine.js) — Flavio Copes",
+   "narration": "في الفصل القادم نبدأ بالأداة الأولى: Astro، وكيف يبني الصفحات.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

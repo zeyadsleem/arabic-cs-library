@@ -1,0 +1,95 @@
+{
+  "id": "dive-into-systems/c3-debug--index",
+  "book": "dive-into-systems",
+  "title": "3. C Debugging Tools (أدوات تصحيح C)",
+  "head_left": "Dive into Systems (الغوص في الأنظمة)",
+  "head_right": "Chapter 3 (الفصل الثالث)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "dis-c3-debug-p01",
+      "kicker": "الأداتان",
+      "kicker_en": "The tools",
+      "title": "فاحص ومحلّل",
+      "title_en": "A debugger and an analyser",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "فاحص لفحص الحالة",
+        "وقت التشغيل",
+        "ومجموعة أدوات للتحليل"
+      ],
+      "narration": "نقدّم أداتين: فاحص مفيد لفحص حالة البرنامج وقت التشغيل، ومجموعة أدوات شائعة لتحليل أداء الشيفرة.",
+      "duration": 10.2
+    },
+    {
+      "template": "section",
+      "id": "dis-c3-debug-p02",
+      "kicker": "الذاكرة",
+      "kicker_en": "Memory",
+      "title": "ما يكشفه المحلّل",
+      "title_en": "What the analyser finds",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "استخدام ذاكرة غير صالح",
+        "وذاكرة غير مهيّأة",
+        "وتسريبات الذاكرة"
+      ],
+      "narration": "أداة تحليل الوصول إلى الذاكرة تكشف استخدام ذاكرة غير صالح، واستخدام ذاكرة غير مهيّأة، وتسريبات الذاكرة.",
+      "duration": 10.8
+    },
+    {
+      "template": "section",
+      "id": "dis-c3-debug-p03",
+      "kicker": "الجلسات",
+      "kicker_en": "Sessions",
+      "title": "مثالان عمليان",
+      "title_en": "Two worked sessions",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "جلستان مثاليتان",
+        "تعرضان الأوامر الشائعة",
+        "لإيجاد الأخطاء"
+      ],
+      "narration": "قسم الفاحص يتضمن جلستين مثاليتين تعرضان الأوامر الشائعة لإيجاد الأخطاء، ثم يناقش بعض ميزاته التي تسرّع العمل.",
+      "duration": 11.4
+    },
+    {
+      "template": "closing",
+      "id": "dis-c3-debug-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الثنائي وتمثيل البيانات",
+      "title_en": "Binary and Data Representation",
+      "title_px": 88,
+      "byline": "الفصل الرابع · الثنائي وتمثيل البيانات",
+      "url": "/book/dive-into-systems/c4-binary/index",
+      "note": "Dive into Systems — Suzanne J. Matthews, Tia Newhall and Kevin C. Webb (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+      "narration": "بهذا ينتهي هذا الفصل. الفصل التالي عن الثنائي وتمثيل البيانات.",
+      "duration": 7.0
+    }
+  ],
+  "provenance": {
+    "page": "content/dive-into-systems/c3-debug--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text."
+  },
+  "version": 1
+}

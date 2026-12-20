@@ -1,0 +1,89 @@
+{
+ "id": "ahastack/alpine",
+ "book": "ahastack",
+ "title": "Alpine.js",
+ "head_left": "The AHA Stack (حزمة الويب الحديثة)",
+ "head_right": "Chapter 4 (الفصل 4)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/ahastack/alpine--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "ahastack-alpine-p01",
+   "kicker": "ما هي",
+   "kicker_en": "What it is",
+   "title": "رشّات تفاعلية",
+   "title_en": "Sprinkles",
+   "items": [
+    "مكتبة صغيرة",
+    "تُضاف إلى HTML",
+    "فتزيده حياة"
+   ],
+   "narration": "Alpine مكتبة صغيرة تضيف رشّات تفاعلية إلى HTML، وهذا ما أُنشئت JavaScript من أجله في المقام الأول: مزيد من الحياة في صفحة، لا إطار كامل يعمل داخلها.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ahastack-alpine-p02",
+   "kicker": "الاستعمال",
+   "kicker_en": "Use",
+   "title": "خصائص في الصفحة",
+   "title_en": "Attributes",
+   "items": [
+    "حالة صغيرة",
+    "وتعبير في الخصيصة",
+    "فلا ملف منفصل"
+   ],
+   "narration": "الاستعمال بخصائص في الصفحة: حالة صغيرة، وتعبير يُكتب في الخصيصة، فلا ملف JavaScript منفصل. وبهذا يبقى التفاعل قريبًا من العنصر الذي يعنيه.",
+   "duration": 14,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ahastack-alpine-p03",
+   "kicker": "الحدّ",
+   "kicker_en": "The limit",
+   "title": "حيث تتوقّف",
+   "title_en": "Where it stops",
+   "items": [
+    "تفاعل موضعي",
+    "لا تطبيق كامل",
+    "فالتعقيد ينتقل للخادم"
+   ],
+   "narration": "حدّها أنّها للتفاعل الموضعي لا لبناء تطبيق كامل في العميل. وما يزيد عن ذلك ينتقل إلى الخادم، وهذا هو الاختيار الذي تفرضه الحزمة كلّها.",
+   "duration": 15.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "ahastack-alpine-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الخلاصة",
+   "title_en": "Conclusion",
+   "byline": "",
+   "url": "/book/ahastack/conclusion/index/",
+   "note": "The AHA Stack (Astro + htmx + Alpine.js) — Flavio Copes",
+   "narration": "في الفصل القادم نلخّص: ماذا يفعل كل حرف من الثلاثة.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

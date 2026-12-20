@@ -1,5 +1,5 @@
 ---
-title: "Tencent CloudBase"
+title: "Tencent CloudBase (الاستضافة السحابية من تينسنت)"
 book: hono
 chapter: getting-started
 slug: cloudbase

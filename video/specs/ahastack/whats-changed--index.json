@@ -1,0 +1,89 @@
+{
+ "id": "ahastack/whats-changed",
+ "book": "ahastack",
+ "title": "What's changed since 2024 (ما تغيّر منذ 2024)",
+ "head_left": "The AHA Stack (حزمة الويب الحديثة)",
+ "head_right": "Chapter 6 (الفصل 6)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/ahastack/whats-changed--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "ahastack-whats-changed-p01",
+   "kicker": "ما تغيّر",
+   "kicker_en": "What changed",
+   "title": "الأدوات تحرّكت والأفكار لا",
+   "title_en": "Tools moved",
+   "items": [
+    "الموقع كُتب في 2023",
+    "والأدوات تطوّرت",
+    "والأفكار بقيت"
+   ],
+   "narration": "كُتب معظم الموقع في نهاية 2023، ثم تطوّرت الأدوات. والأفكار لم تتغيّر، ولهذا يبدأ الفصل بما تغيّر في الأدوات وما يعنيه لمن يبدأ اليوم.",
+   "duration": 15.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ahastack-whats-changed-p02",
+   "kicker": "htmx",
+   "kicker_en": "htmx",
+   "title": "إصدار جديد وحذف دعم",
+   "title_en": "A new major",
+   "items": [
+    "إصدار ثانٍ في 2024",
+    "وإسقاط دعم قديم",
+    "فتغيّرت التفاصيل"
+   ],
+   "narration": "صدر إصدار ثانٍ من htmx في 2024 وأسقط دعمًا قديمًا. والتفاصيل التي كانت صحيحة في 2023 قد لا تعمل اليوم، ولهذا يُقرأ الفصل قبل نسخ مثال قديم.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ahastack-whats-changed-p03",
+   "kicker": "المعنى",
+   "kicker_en": "The meaning",
+   "title": "ما يعنيه لك",
+   "title_en": "What it means",
+   "items": [
+    "الأساس ثابت",
+    "والتفاصيل تتحرّك",
+    "فارجع إلى التوثيق"
+   ],
+   "narration": "المعنى أنّ الأساس ثابت والتفاصيل تتحرّك: من فهم لماذا تعمل الحزمة لا يتضرّر بتغيّر إصدار. ومن حفظ خصائص بلا فهم يجد كل مثال قديم لا يعمل.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "ahastack-whats-changed-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "حزمة AHA للوكلاء الذكيين",
+   "title_en": "The AHA stack for AI agents",
+   "byline": "",
+   "url": "/book/ahastack/ai-agents/index/",
+   "note": "The AHA Stack (Astro + htmx + Alpine.js) — Flavio Copes",
+   "narration": "في الفصل القادم نقرأ الحزمة في زمن الوكلاء: كيف تُكتب الشيفرة اليوم.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

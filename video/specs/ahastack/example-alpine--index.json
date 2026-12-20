@@ -1,0 +1,89 @@
+{
+ "id": "ahastack/example-alpine",
+ "book": "ahastack",
+ "title": "Adding Alpine (إضافة Alpine)",
+ "head_left": "The AHA Stack (حزمة الويب الحديثة)",
+ "head_right": "Chapter 12 (الفصل 12)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/ahastack/example-alpine--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "ahastack-example-alpine-p01",
+   "kicker": "الإضافة",
+   "kicker_en": "The addition",
+   "title": "حرف A في الحزمة",
+   "title_en": "The A",
+   "items": [
+    "زرّ إعادة تعيين",
+    "وتأكيد قبل التنفيذ",
+    "فيدخل Alpine"
+   ],
+   "narration": "المثال الثاني يضيف الحرف الثالث: زرّ إعادة تعيين للعدّاد، مع تأكيد من المستخدم قبل التنفيذ. والتأكيد تفاعل موضعي لا يحتاج خادمًا، ولهذا مكانه Alpine.",
+   "duration": 15.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ahastack-example-alpine-p02",
+   "kicker": "السبب",
+   "kicker_en": "Why",
+   "title": "إجراء متلف يحتاج تأكيدًا",
+   "title_en": "Destructive needs a check",
+   "items": [
+    "إعادة التعيين تُفقد الحالة",
+    "فالتأكيد واجب",
+    "وقبل الطلب لا بعده"
+   ],
+   "narration": "إعادة التعيين إجراء متلف يُفقد الحالة، فالتأكيد واجب وقبل الطلب لا بعده. وبهذا لا يُرسل طلب لا يُراد إرساله، وهذا فرق بين واجهة مهذّبة وأخرى تُتعب مستعملها.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ahastack-example-alpine-p03",
+   "kicker": "التوزيع",
+   "kicker_en": "Distribution",
+   "title": "من يعمل أين",
+   "title_en": "Who works where",
+   "items": [
+    "Alpine في العميل",
+    "htmx يرسل الطلب",
+    "وكل واحد في مكانه"
+   ],
+   "narration": "التوزيع هنا واضح: Alpine يعمل في العميل للتأكيد، وhtmx يرسل الطلب عند الموافقة. وكل واحد في مكانه، وهذا هو الفرق بين استعمال الأداة في موضعها واستعمالها في كل موضع.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "ahastack-example-alpine-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مثال من كتاب Hypermedia Systems",
+   "title_en": "The example from the Hypermedia Systems book",
+   "byline": "",
+   "url": "/book/ahastack/example-contacts/index/",
+   "note": "The AHA Stack (Astro + htmx + Alpine.js) — Flavio Copes",
+   "narration": "في الفصل القادم نقرأ مثالًا كاملًا: تطبيق جهات اتصال من كتاب آخر.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

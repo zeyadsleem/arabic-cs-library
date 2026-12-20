@@ -1,0 +1,89 @@
+{
+ "id": "ahastack/html-first",
+ "book": "ahastack",
+ "title": "HTML أولاً",
+ "head_left": "The AHA Stack (حزمة الويب الحديثة)",
+ "head_right": "Chapter 9 (الفصل 9)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/ahastack/html-first--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "ahastack-html-first-p01",
+   "kicker": "المبدأ",
+   "kicker_en": "The principle",
+   "title": "صفحة كاملة أولًا",
+   "title_en": "A full page",
+   "items": [
+    "الردّ الأول صفحة HTML",
+    "بكل ما يلزم",
+    "لا هيكل فارغ"
+   ],
+   "narration": "مبدأ HTML أولًا أنّ الردّ على الطلب الأوّلي صفحة HTML كاملة، فيها كل ما يلزم لعرضها. وبهذا يرى المستخدم شيئًا قبل أن يعمل أي سكربت، وهذا ما يسمّى عرضًا من الخادم.",
+   "duration": 19.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ahastack-html-first-p02",
+   "kicker": "المولَّد",
+   "kicker_en": "Generated",
+   "title": "مخزَّن أو محسوب",
+   "title_en": "Cached or computed",
+   "items": [
+    "صفحة جاهزة في الذاكرة",
+    "أو تُبنى لحظة الطلب",
+    "والنتيجة واحدة"
+   ],
+   "narration": "الصفحة قد تكون مولَّدة مسبقًا ومخزّنة، أو تُبنى لحظة الطلب، والنتيجة للمستخدم واحدة. والاختيار بينهما قرار أداء لا قرار مبدأ، ولهذا لا يغيّر شيئًا في الفكرة.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ahastack-html-first-p03",
+   "kicker": "لماذا",
+   "kicker_en": "Why",
+   "title": "لأنّ المتصفّح يفهمها",
+   "title_en": "The browser knows it",
+   "items": [
+    "HTML لغة العرض",
+    "ولا يحتاج بناء",
+    "فتُقلّ الكلفة"
+   ],
+   "narration": "السبب أنّ HTML لغة العرض التي يفهمها المتصفّح بلا بناء ولا تحويل. وكل ما يُبنى في العميل يدفع ثمنًا في الوقت وفي التعقيد، وما لا يُبنى لا يُدفع ثمنه.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "ahastack-html-first-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "البساطة",
+   "title_en": "Simplicity",
+   "byline": "",
+   "url": "/book/ahastack/simplicity/index/",
+   "note": "The AHA Stack (Astro + htmx + Alpine.js) — Flavio Copes",
+   "narration": "في الفصل القادم نقرأ المبدأ الثاني: البساطة.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

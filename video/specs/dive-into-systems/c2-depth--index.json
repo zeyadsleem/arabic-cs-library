@@ -1,0 +1,95 @@
+{
+  "id": "dive-into-systems/c2-depth--index",
+  "book": "dive-into-systems",
+  "title": "2. A Deeper Dive Into C (غوص أعمق في البرمجة بلغة C)",
+  "head_left": "Dive into Systems (الغوص في الأنظمة)",
+  "head_right": "Chapter 2 (الفصل الثاني)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "dis-c2-depth-p01",
+      "kicker": "العودة",
+      "kicker_en": "The return",
+      "title": "موضوعات أعمق",
+      "title_en": "Deeper on the same topics",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "نعود إلى المصفوفات والنصوص",
+        "وإلى الكائنات",
+        "بمزيد من التفصيل"
+      ],
+      "narration": "بعد أساسيات الفصل السابق نغوص أعمق: نعود إلى كثير من موضوعاته كالمصفوفات والنصوص والكائنات ونناقشها بمزيد من التفصيل.",
+      "duration": 12.1
+    },
+    {
+      "template": "section",
+      "id": "dis-c2-depth-p02",
+      "kicker": "الجديد",
+      "kicker_en": "What is new",
+      "title": "مؤشّرات وذاكرة ديناميكية",
+      "title_en": "Pointers and dynamic memory",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "متغيّرات المؤشّرات",
+        "والتخصيص الديناميكي للذاكرة",
+        "فتتكيّف البرامج مع الحجم"
+      ],
+      "narration": "نقدّم متغيّرات المؤشّرات والتخصيص الديناميكي للذاكرة، فالمؤشّرات توفّر مستوى من الإحالة غير المباشرة إلى حالة البرنامج.",
+      "duration": 10.8
+    },
+    {
+      "template": "section",
+      "id": "dis-c2-depth-p03",
+      "kicker": "الأثر",
+      "kicker_en": "The effect",
+      "title": "برامج تتكيّف",
+      "title_en": "Programs that adapt",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "التخصيص الديناميكي",
+        "يتيح للبرنامج",
+        "التكيّف مع تغيّر الحجم"
+      ],
+      "narration": "التخصيص الديناميكي يتيح للبرنامج التكيّف مع تغيّرات الحجم والاحتياجات وقت التشغيل بدل أن يُثبَّت كل شيء قبل البدء.",
+      "duration": 12.1
+    },
+    {
+      "template": "closing",
+      "id": "dis-c2-depth-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "أدوات تصحيح C",
+      "title_en": "C Debugging Tools",
+      "title_px": 88,
+      "byline": "الفصل الثالث · أدوات تصحيح C",
+      "url": "/book/dive-into-systems/c3-debug/index",
+      "note": "Dive into Systems — Suzanne J. Matthews, Tia Newhall and Kevin C. Webb (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+      "narration": "بهذا ينتهي هذا الفصل. الفصل التالي عن أدوات تصحيح C.",
+      "duration": 7.0
+    }
+  ],
+  "provenance": {
+    "page": "content/dive-into-systems/c2-depth--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text."
+  },
+  "version": 1
+}

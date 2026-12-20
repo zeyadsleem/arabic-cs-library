@@ -1,0 +1,95 @@
+{
+  "id": "dive-into-systems/c1-intro--index",
+  "book": "dive-into-systems",
+  "title": "1. By the C, the Beautiful C (بلغة C، بلغة C، بلغة C الجميلة)",
+  "head_left": "Dive into Systems (الغوص في الأنظمة)",
+  "head_right": "Chapter 1 (الفصل الأول)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "dis-c1-intro-p01",
+      "kicker": "الجمهور",
+      "kicker_en": "The audience",
+      "title": "لغير المبتدئين بالبرمجة",
+      "title_en": "For programmers of other languages",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "نظرة عامة على لغة C",
+        "لمن يعرف لغة أخرى",
+        "وأمثلة للمقارنة"
+      ],
+      "narration": "هذا الفصل نظرة عامة على البرمجة بلغة C، مكتوب لمن لديه خبرة في لغة أخرى، وبعض الأمثلة فيه للمقارنة مع لغة أخرى يعرفها القارئ.",
+      "duration": 15.9
+    },
+    {
+      "template": "section",
+      "id": "dis-c1-intro-p02",
+      "kicker": "اللغة",
+      "kicker_en": "The language",
+      "title": "عالية المستوى وأمرية",
+      "title_en": "High level and imperative",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "لغة عالية المستوى",
+        "وأمرية",
+        "لها مترجم إلى لغة الآلة"
+      ],
+      "narration": "C لغة عالية المستوى مثل اللغات التي قد تعرفها، وهي أمرية: تصف خطوات التنفيذ، ويترجمها المصرّف إلى لغة الآلة.",
+      "duration": 12.7
+    },
+    {
+      "template": "section",
+      "id": "dis-c1-intro-p03",
+      "kicker": "الوعد",
+      "kicker_en": "The promise",
+      "title": "من السهل إلى الصعب",
+      "title_en": "From easy to deep",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "تبدأ بالمتغيّرات والتحكّم",
+        "ثم الدوال والمصفوفات",
+        "وتنتهي عند المؤشّرات"
+      ],
+      "narration": "الفصل يبني اللغة من أساسها: المتغيّرات والتحكّم، ثم الدوال والمصفوفات والنصوص، ثم ما يميّز C فعلًا من تفاصيل قريبة من العتاد.",
+      "duration": 14.0
+    },
+    {
+      "template": "closing",
+      "id": "dis-c1-intro-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "غوص أعمق في البرمجة بلغة C",
+      "title_en": "A Deeper Dive Into C",
+      "title_px": 88,
+      "byline": "الفصل الثاني · غوص أعمق في البرمجة بلغة C",
+      "url": "/book/dive-into-systems/c2-depth/index",
+      "note": "Dive into Systems — Suzanne J. Matthews, Tia Newhall and Kevin C. Webb (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+      "narration": "بهذا ينتهي هذا الفصل. الفصل التالي عن غوص أعمق في البرمجة بلغة C.",
+      "duration": 8.9
+    }
+  ],
+  "provenance": {
+    "page": "content/dive-into-systems/c1-intro--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text."
+  },
+  "version": 1
+}

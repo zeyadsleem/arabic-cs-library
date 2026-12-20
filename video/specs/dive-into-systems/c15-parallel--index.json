@@ -1,0 +1,95 @@
+{
+  "id": "dive-into-systems/c15-parallel--index",
+  "book": "dive-into-systems",
+  "title": "15. Looking Ahead: Other Parallel Systems (15. نظرة إلى الأمام: أنظمة التوازي الأخرى ونماذج البرمجة المتوازية)",
+  "head_left": "Dive into Systems (الغوص في الأنظمة)",
+  "head_right": "Chapter 15 (الفصل الخامس عشر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "dis-c15-parallel-p01",
+      "kicker": "البداية",
+      "kicker_en": "Starting point",
+      "title": "بعد الذاكرة المشتركة",
+      "title_en": "After shared memory",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "ناقشنا التوازي بذاكرة مشتركة",
+        "وبالبرمجة متعددة الخيوط",
+        "ثم نتوسّع"
+      ],
+      "narration": "ناقشنا في الفصل السابق التوازي بذاكرة مشتركة والبرمجة متعددة الخيوط، ونقدّم هنا نماذج ولغات برمجة متوازية أخرى.",
+      "duration": 11.4
+    },
+    {
+      "template": "section",
+      "id": "dis-c15-parallel-p02",
+      "kicker": "المسرّعات",
+      "kicker_en": "Accelerators",
+      "title": "وحدات معالجة الرسوميات",
+      "title_en": "GPUs",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "التوازي بمسرّعات العتاد",
+        "والحوسبة عامة الغرض عليها",
+        "باستخدام مكتبة متخصصة"
+      ],
+      "narration": "نقدّم التوازي من أجل مسرّعات العتاد مع التركيز على وحدات معالجة الرسوميات، والحوسبة عامة الغرض على هذه الوحدات، باستخدام مكتبة متخصصة كمثال.",
+      "duration": 14.6
+    },
+    {
+      "template": "section",
+      "id": "dis-c15-parallel-p03",
+      "kicker": "الأنظمة",
+      "kicker_en": "Systems",
+      "title": "توزيع ورسائل وسحابة",
+      "title_en": "Distributed and cloud",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "ذاكرة موزّعة وتمرير رسائل",
+        "وحوسبة سحابية",
+        "بنماذج معروفة"
+      ],
+      "narration": "ثم أنظمة الذاكرة الموزّعة وتمرير الرسائل بمكتبة معروفة، والحوسبة السحابية بنماذج مثل خريطة-اختزال وأدوات معالجة موزّعة.",
+      "duration": 10.8
+    },
+    {
+      "template": "closing",
+      "id": "dis-c15-parallel-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الملحق 1: الفصل 1 لمبرمجي Java",
+      "title_en": "Appendix 1: Chapter 1 for Java Programmers",
+      "title_px": 88,
+      "byline": "الفصل السادس عشر · الملحق 1: الفصل 1 لمبرمجي Java",
+      "url": "/book/dive-into-systems/c16-appendix-1/index",
+      "note": "Dive into Systems — Suzanne J. Matthews, Tia Newhall and Kevin C. Webb (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+      "narration": "بهذا ينتهي هذا الفصل. الفصل التالي عن الملحق 1: الفصل 1 لمبرمجي Java.",
+      "duration": 8.9
+    }
+  ],
+  "provenance": {
+    "page": "content/dive-into-systems/c15-parallel--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text."
+  },
+  "version": 1
+}

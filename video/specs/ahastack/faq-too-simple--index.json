@@ -1,0 +1,89 @@
+{
+ "id": "ahastack/faq-too-simple",
+ "book": "ahastack",
+ "title": "Isn't this too simple? (أليس هذا بسيطًا أكثر من اللازم؟)",
+ "head_left": "The AHA Stack (حزمة الويب الحديثة)",
+ "head_right": "Chapter 16 (الفصل 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/ahastack/faq-too-simple--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "ahastack-faq-too-simple-p01",
+   "kicker": "السؤال",
+   "kicker_en": "The question",
+   "title": "أليس بسيطًا أكثر من اللازم",
+   "title_en": "Too simple",
+   "items": [
+    "يبدو بسيطًا",
+    "والبساطة تُريب",
+    "فالسؤال مشروع"
+   ],
+   "narration": "السؤال أنّ الحزمة تبدو بسيطة أكثر من اللازم، والبساطة تُريب من اعتاد التعقيد. والسؤال مشروع، لأنّ أداة بسيطة على مسألة معقّدة تفشل.",
+   "duration": 14,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ahastack-faq-too-simple-p02",
+   "kicker": "الجواب",
+   "kicker_en": "The answer",
+   "title": "البساطة ليست نقصًا",
+   "title_en": "Not a lack",
+   "items": [
+    "ما يبدو بسيطًا قد يكون كافيًا",
+    "وما يبدو كاملًا قد يكون زائدًا",
+    "فالمقارنة بالمطلوب"
+   ],
+   "narration": "الجواب أنّ البساطة ليست نقصًا: ما يبدو بسيطًا قد يكون كافيًا، وما يبدو كاملًا قد يكون زائدًا. والمقارنة تكون بالمطلوب لا بعدد الميزات.",
+   "duration": 14.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ahastack-faq-too-simple-p03",
+   "kicker": "التجربة",
+   "kicker_en": "Experience",
+   "title": "ما يظهر بعد شهر",
+   "title_en": "After a month",
+   "items": [
+    "الميزات الزائدة تظهر متأخّرة",
+    "وغيابها يظهر فورًا",
+    "فالحكم يحتاج وقتًا"
+   ],
+   "narration": "الميزات الزائدة تظهر متأخّرة في الصيانة، وغياب ما تحتاجه يظهر فورًا. ولهذا يحتاج الحكم وقتًا، ومن حكم في يوم واحد حكم على الإحساس لا على التجربة.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "ahastack-faq-too-simple-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "لماذا Astro؟",
+   "title_en": "Why Astro?",
+   "byline": "",
+   "url": "/book/ahastack/faq-why-astro/index/",
+   "note": "The AHA Stack (Astro + htmx + Alpine.js) — Flavio Copes",
+   "narration": "في الفصل القادم سؤال عن Astro: لماذا هذه الأداة بالذات.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

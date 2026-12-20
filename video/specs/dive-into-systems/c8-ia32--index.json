@@ -1,0 +1,95 @@
+{
+  "id": "dive-into-systems/c8-ia32--index",
+  "book": "dive-into-systems",
+  "title": "8. 32-bit x86 Assembly (تجميع x86 ذو 32 بت (IA32))",
+  "head_left": "Dive into Systems (الغوص في الأنظمة)",
+  "head_right": "Chapter 8 (الفصل الثامن)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "dis-c8-ia32-p01",
+      "kicker": "المعمارية",
+      "kicker_en": "The architecture",
+      "title": "اثنان وثلاثون بت",
+      "title_en": "Thirty-two bits",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "بنية مجموعة تعليمات",
+        "للمعالج ذي اثنين وثلاثين بت",
+        "وتعريفها وترميزاتها"
+      ],
+      "narration": "الفصل يغطي بنية مجموعة تعليمات المعالج ذي اثنين وثلاثين بت، وهي تحدّد التعليمات والترميزات الثنائية للبرنامج على مستوى الآلة.",
+      "duration": 12.7
+    },
+    {
+      "template": "section",
+      "id": "dis-c8-ia32-p02",
+      "kicker": "الجهاز",
+      "kicker_en": "The machine",
+      "title": "معالج أو مترجم",
+      "title_en": "A processor or a compiler",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "معالج من هذه العائلة",
+        "أو مترجم يُنشئ ملفات",
+        "ذات اثنين وثلاثين بت"
+      ],
+      "narration": "لتشغيل الأمثلة تحتاج إلى جهاز مزوّد بمعالج من هذه العائلة أو مترجم قادر على إنشاء ملفات تنفيذية ذات اثنين وثلاثين بت.",
+      "duration": 14.0
+    },
+    {
+      "template": "section",
+      "id": "dis-c8-ia32-p03",
+      "kicker": "العلاقة",
+      "kicker_en": "The relation",
+      "title": "نسختان منتشرتان",
+      "title_en": "Two widespread versions",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الأقدم وامتدادها",
+        "منتشرتان في الحواسيب",
+        "ويُكتب لكل منهما"
+      ],
+      "narration": "هذه المعمارية وصورتها ذات أربع وستين بت منتشرتان في كل الحواسيب الحديثة، ولهذا تُدرس النسختان معًا.",
+      "duration": 10.8
+    },
+    {
+      "template": "closing",
+      "id": "dis-c8-ia32-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تجميع ARM",
+      "title_en": "ARMv8 Assembly",
+      "title_px": 88,
+      "byline": "الفصل التاسع · تجميع ARM",
+      "url": "/book/dive-into-systems/c9-arm64/index",
+      "note": "Dive into Systems — Suzanne J. Matthews, Tia Newhall and Kevin C. Webb (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+      "narration": "بهذا ينتهي هذا الفصل. الفصل التالي عن تجميع ARM.",
+      "duration": 6.3
+    }
+  ],
+  "provenance": {
+    "page": "content/dive-into-systems/c8-ia32--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text."
+  },
+  "version": 1
+}

@@ -1,0 +1,95 @@
+{
+  "id": "dive-into-systems/c4-binary--index",
+  "book": "dive-into-systems",
+  "title": "4. Binary and Data Representation (الثنائي وتمثيل البيانات)",
+  "head_left": "Dive into Systems (الغوص في الأنظمة)",
+  "head_right": "Chapter 4 (الفصل الرابع)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "dis-c4-binary-p01",
+      "kicker": "السياق",
+      "kicker_en": "The context",
+      "title": "تاريخ التخزين",
+      "title_en": "The history of storage",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "من الألواح الحجرية",
+        "إلى الكلمات المكتوبة",
+        "وإلى الحوسبة الرقمية"
+      ],
+      "narration": "من الألواح الحجرية ورسومات الكهوف إلى الكلمات المكتوبة وأخاديد الفونوغراف، سعى البشر دائمًا إلى تسجيل المعلومات وتخزينها.",
+      "duration": 11.4
+    },
+    {
+      "template": "section",
+      "id": "dis-c4-binary-p02",
+      "kicker": "التحوّل",
+      "kicker_en": "The shift",
+      "title": "الحوسبة الرقمية",
+      "title_en": "Digital computing",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "أحدث اختراقات التخزين",
+        "تمثّل المعلومات رقميًا",
+        "وتستخلص المعنى منها"
+      ],
+      "narration": "الفصل يوصّف كيف تمثّل الحوسبة الرقمية المعلومات، وكيف يُستخلص المعنى من البيانات الرقمية.",
+      "duration": 8.9
+    },
+    {
+      "template": "section",
+      "id": "dis-c4-binary-p03",
+      "kicker": "الوسائط",
+      "kicker_en": "The media",
+      "title": "وسائط متعددة",
+      "title_en": "Many media",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "أقراص مغناطيسية وبصرية",
+        "وذاكرة فلاش وأشرطة",
+        "ودوائر كهربائية"
+      ],
+      "narration": "الحواسيب الحديثة تستخدم وسائط متنوعة لتخزين المعلومات: أقراص مغناطيسية وبصرية، وذاكرة فلاش، وأشرطة، ودوائر كهربائية بسيطة.",
+      "duration": 10.8
+    },
+    {
+      "template": "closing",
+      "id": "dis-c4-binary-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "ما عرفه فون نيومان: معمارية الحاسوب",
+      "title_en": "What von Neumann Knew: Computer Architecture",
+      "title_px": 88,
+      "byline": "الفصل الخامس · ما عرفه فون نيومان: معمارية الحاسوب",
+      "url": "/book/dive-into-systems/c5-arch/index",
+      "note": "Dive into Systems — Suzanne J. Matthews, Tia Newhall and Kevin C. Webb (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+      "narration": "بهذا ينتهي هذا الفصل. الفصل التالي عن ما عرفه فون نيومان: معمارية الحاسوب.",
+      "duration": 8.9
+    }
+  ],
+  "provenance": {
+    "page": "content/dive-into-systems/c4-binary--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text."
+  },
+  "version": 1
+}

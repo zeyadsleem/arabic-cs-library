@@ -1,0 +1,95 @@
+{
+  "id": "dive-into-systems/c10-asm-takeaways--index",
+  "book": "dive-into-systems",
+  "title": "10. Key Assembly Takeaways (10. خلاصات أساسية في لغة التجميع)",
+  "head_left": "Dive into Systems (الغوص في الأنظمة)",
+  "head_right": "Chapter 10 (الفصل العاشر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "dis-c10-asm-takeaways-p01",
+      "kicker": "الحصاد",
+      "kicker_en": "The harvest",
+      "title": "ما غطّاه الجزء",
+      "title_en": "What the part covered",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "أساسيات لغة التجميع",
+        "عبر ثلاث معماريات",
+        "من الأقدم إلى الأحدث"
+      ],
+      "narration": "غطّى هذا الجزء أساسيات لغة التجميع عبر معماريات عدة: نسختا عائلة إنتل ثم عائلة ARM.",
+      "duration": 10.2
+    },
+    {
+      "template": "section",
+      "id": "dis-c10-asm-takeaways-p02",
+      "kicker": "الفائدة",
+      "kicker_en": "The benefit",
+      "title": "قدرة على الإدراك",
+      "title_en": "Seeing what your code does",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "معظم الناس يبرمجون بلغة عالية",
+        "لكن فهم التجميع",
+        "يزيد إدراك ما تفعله برامجك"
+      ],
+      "narration": "مع أن معظم الناس اليوم يبرمجون بلغة عالية المستوى، فإن فهم التجميع يزيد قدرة المبرمج على إدراك ما تفعله برامجه والمصرّفات بشكل أفضل.",
+      "duration": 15.2
+    },
+    {
+      "template": "section",
+      "id": "dis-c10-asm-takeaways-p03",
+      "kicker": "الضرورة",
+      "kicker_en": "The necessity",
+      "title": "حيث لا مفرّ منها",
+      "title_en": "Where it is required",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "تصميم الأنظمة المدمجة",
+        "والبيئات محدودة الموارد",
+        "وتحليل الثغرات"
+      ],
+      "narration": "معرفة التجميع ضرورية أيضًا لكل من يصمّم البرمجيات للأنظمة المدمجة والبيئات محدودة الموارد، ولمن يعمل في تحليل الثغرات.",
+      "duration": 12.1
+    },
+    {
+      "template": "closing",
+      "id": "dis-c10-asm-takeaways-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "التخزين وهرم الذاكرة",
+      "title_en": "Storage and the Memory Hierarchy",
+      "title_px": 88,
+      "byline": "الفصل الحادي عشر · التخزين وهرم الذاكرة",
+      "url": "/book/dive-into-systems/c11-memhierarchy/index",
+      "note": "Dive into Systems — Suzanne J. Matthews, Tia Newhall and Kevin C. Webb (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+      "narration": "بهذا ينتهي هذا الفصل. الفصل التالي عن التخزين وهرم الذاكرة.",
+      "duration": 7.0
+    }
+  ],
+  "provenance": {
+    "page": "content/dive-into-systems/c10-asm-takeaways--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text."
+  },
+  "version": 1
+}

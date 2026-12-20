@@ -1,5 +1,5 @@
 ---
-title: "Asterisk"
+title: "Asterisk (المقسم الهاتفي المفتوح)"
 lang: ar
 source: https://aosabook.org/en/v1/asterisk.html
 ---

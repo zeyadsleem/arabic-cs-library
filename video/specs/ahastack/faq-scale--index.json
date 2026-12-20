@@ -1,0 +1,89 @@
+{
+ "id": "ahastack/faq-scale",
+ "book": "ahastack",
+ "title": "Does it scale? (هل يتوسّع؟)",
+ "head_left": "The AHA Stack (حزمة الويب الحديثة)",
+ "head_right": "Chapter 15 (الفصل 15)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/ahastack/faq-scale--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "ahastack-faq-scale-p01",
+   "kicker": "السؤال",
+   "kicker_en": "The question",
+   "title": "هل يتوسّع",
+   "title_en": "Does it scale",
+   "items": [
+    "سؤال يتكرّر",
+    "وغالبًا بلا تحديد",
+    "فما المقصود"
+   ],
+   "narration": "سؤال التوسّع يتكرّر، وغالبًا بلا تحديد: أي توسّع؟ توسّع تعقيد التطبيق، أم توسّع قاعدة المستخدمين؟ والسؤال بلا تحديد لا جواب له.",
+   "duration": 14,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ahastack-faq-scale-p02",
+   "kicker": "الجواب",
+   "kicker_en": "The answer",
+   "title": "سؤالان مختلفان",
+   "title_en": "Two questions",
+   "items": [
+    "توسّع الحمل مسألة خوادم",
+    "وتوسّع التعقيد مسألة تنظيم",
+    "والحزمة تعالج الثاني"
+   ],
+   "narration": "الجواب أنّ السؤالين مختلفان: توسّع الحمل مسألة خوادم ونسخ، وتوسّع التعقيد مسألة تنظيم شيفرة. والحزمة تعالج الثاني، والأول يُعالج بالطريقة نفسها في أي حزمة.",
+   "duration": 15.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ahastack-faq-scale-p03",
+   "kicker": "الصراحة",
+   "kicker_en": "Candour",
+   "title": "لا أعرف كل شيء",
+   "title_en": "Not knowing",
+   "items": [
+    "هل تبني بهذا فيسبوك",
+    "الجواب: لا أعرف",
+    "والصراحة جزء من الجواب"
+   ],
+   "narration": "يُسأل: هل تبني بهذا تطبيقًا بحجم فيسبوك؟ والجواب الصادق: لا أعرف، وربما. والصراحة هنا جزء من الجواب، لأنّ من يعطي يقينًا في سؤال مفتوح يبيع وهمًا.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "ahastack-faq-scale-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أليس هذا بسيطًا أكثر من اللازم؟",
+   "title_en": "Isn't this too simple?",
+   "byline": "",
+   "url": "/book/ahastack/faq-too-simple/index/",
+   "note": "The AHA Stack (Astro + htmx + Alpine.js) — Flavio Copes",
+   "narration": "في الفصل القادم سؤال عن البساطة: أليس هذا بسيطًا أكثر من اللازم.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

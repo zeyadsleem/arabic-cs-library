@@ -1,5 +1,5 @@
 ---
-title: "Alibaba Cloud Function Compute"
+title: "Alibaba Cloud Function Compute (الدوال السحابية على علي بابا كلاود)"
 book: hono
 chapter: getting-started
 slug: ali-function-compute

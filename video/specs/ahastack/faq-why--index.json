@@ -1,0 +1,89 @@
+{
+ "id": "ahastack/faq-why",
+ "book": "ahastack",
+ "title": "Why? (لماذا؟)",
+ "head_left": "The AHA Stack (حزمة الويب الحديثة)",
+ "head_right": "Chapter 14 (الفصل 14)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/ahastack/faq-why--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "ahastack-faq-why-p01",
+   "kicker": "السؤال",
+   "kicker_en": "The question",
+   "title": "لماذا بنى الموقع",
+   "title_en": "Why build it",
+   "items": [
+    "توقّف عن كل شيء",
+    "ليبني موقعًا",
+    "لأنّ الأدوات تعمل"
+   ],
+   "narration": "السؤال الأول: لماذا؟ الجواب أنّ الكاتب توقّف عن كل ما كان يشغله ليبني هذا الموقع، لأنّ هذه المجموعة من التقنيات تبيّن له أنّها تعمل بشكل ممتاز، وأراد أن يقول ذلك.",
+   "duration": 18.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ahastack-faq-why-p02",
+   "kicker": "الدافع",
+   "kicker_en": "The motive",
+   "title": "لأنّنا نبني عالمنا",
+   "title_en": "We build our world",
+   "items": [
+    "الأدوات تصنع ما يُبنى",
+    "وما يُبنى يصنع الحياة",
+    "فالاختيار ليس تقنيًّا فقط"
+   ],
+   "narration": "الدافع أوسع من التقنية: الأدوات تصنع ما يُبنى، وما يُبنى يصنع الحياة اليومية. ولهذا كان الاختيار يستحقّ موقعًا كاملًا لا تغريدة، وهذا ما يفسّر حجم الجهد.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ahastack-faq-why-p03",
+   "kicker": "الجواب",
+   "kicker_en": "The answer",
+   "title": "جرّب قبل أن تحكم",
+   "title_en": "Try first",
+   "items": [
+    "لا يُطلب إيمان",
+    "بل تجربة صغيرة",
+    "والحكم بعدها"
+   ],
+   "narration": "الجواب العملي أن يُجرَّب لا أن يُؤمن: مثال صغير يكفي للحكم. ومن حكم قبل التجربة كرّر رأيًا سمعه، لا نتيجة جرّبها.",
+   "duration": 14,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "ahastack-faq-why-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "هل يتوسّع؟",
+   "title_en": "Does it scale?",
+   "byline": "",
+   "url": "/book/ahastack/faq-scale/index/",
+   "note": "The AHA Stack (Astro + htmx + Alpine.js) — Flavio Copes",
+   "narration": "في الفصل القادم سؤال عن التوسّع: هل يتوسّع هذا.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

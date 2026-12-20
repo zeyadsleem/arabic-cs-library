@@ -1,0 +1,95 @@
+{
+  "id": "dive-into-systems/c13-os--index",
+  "book": "dive-into-systems",
+  "title": "13. The Operating System (13. نظام التشغيل)",
+  "head_left": "Dive into Systems (الغوص في الأنظمة)",
+  "head_right": "Chapter 13 (الفصل الثالث عشر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "dis-c13-os-p01",
+      "kicker": "الموقع",
+      "kicker_en": "The position",
+      "title": "بين العتاد والبرامج",
+      "title_en": "Between hardware and programs",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "طبقة برمجيات نظامية",
+        "بين العتاد",
+        "وبرامج التطبيقات"
+      ],
+      "narration": "نظام التشغيل طبقة برمجيات نظامية خاصة تقع بين عتاد الحاسوب وبرامج التطبيقات العاملة عليه.",
+      "duration": 9.5
+    },
+    {
+      "template": "section",
+      "id": "dis-c13-os-p02",
+      "kicker": "البقاء",
+      "kicker_en": "Persistence",
+      "title": "من التشغيل إلى الإطفاء",
+      "title_en": "From boot to shutdown",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "مقيم على الحاسوب",
+        "من لحظة التشغيل",
+        "إلى لحظة الإطفاء"
+      ],
+      "narration": "برمجيات نظام التشغيل تبقى مقيمة على الحاسوب من لحظة التشغيل إلى لحظة الإطفاء، فهي الأرضية التي تعمل فوقها بقية البرامج.",
+      "duration": 13.3
+    },
+    {
+      "template": "section",
+      "id": "dis-c13-os-p03",
+      "kicker": "الغرض",
+      "kicker_en": "The purpose",
+      "title": "إدارة وتجريد",
+      "title_en": "Manage and abstract",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "إدارة مكوّنات العتاد",
+        "لتشغيل الأحمال بكفاءة",
+        "وتجريدات تجعل الحاسوب أسهل"
+      ],
+      "narration": "غرضه الأساسي إدارة مكوّنات العتاد الكامنة لتشغيل أحمال البرامج بكفاءة، وتنفيذ تجريدات تجعل الحاسوب أسهل استخدامًا.",
+      "duration": 10.8
+    },
+    {
+      "template": "closing",
+      "id": "dis-c13-os-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "استغلال الذاكرة المشتركة في عصر تعدد الأنوية",
+      "title_en": "Leveraging Shared Memory in the Multicore Era",
+      "title_px": 88,
+      "byline": "الفصل الرابع عشر · استغلال الذاكرة المشتركة في عصر تعدد الأنوية",
+      "url": "/book/dive-into-systems/c14-sharedmemory/index",
+      "note": "Dive into Systems — Suzanne J. Matthews, Tia Newhall and Kevin C. Webb (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+      "narration": "بهذا ينتهي هذا الفصل. الفصل التالي عن استغلال الذاكرة المشتركة في عصر تعدد الأنوية.",
+      "duration": 9.5
+    }
+  ],
+  "provenance": {
+    "page": "content/dive-into-systems/c13-os--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text."
+  },
+  "version": 1
+}
