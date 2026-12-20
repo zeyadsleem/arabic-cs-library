@@ -1,0 +1,100 @@
+{
+ "id": "hono/middleware-builtin--language",
+ "book": "hono",
+ "title": "Language Middleware (البرمجية الوسيطة Language)",
+ "head_left": "Hono Documentation (التوثيق الكامل)",
+ "head_right": "Language Middleware (البرمجية الوسيطة Language)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "provenance": {
+  "page": "content/hono/middleware-builtin--language.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "hono-lng-p01",
+   "title": "البرمجية الوسيطة Language",
+   "title_en": "Language Middleware",
+   "items": [
+    "كشف لغة المستخدم",
+    "من عدّة مصادر",
+    "وعبر متغيّر في السياق"
+   ],
+   "narration": "كشف اللغة يحدّد المفضّلة تلقائيًّا من مصادر الطلب، ويجعلها متاحة في السياق. فتستعملها في الترجمة والتنسيق، بلا سؤال المستخدم عن لغته في كلّ زيارة.",
+   "duration": 13.28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-lng-p02",
+   "kicker": "الترتيب",
+   "title": "الترتيب",
+   "title_en": "Order",
+   "items": [
+    "معامل الاستعلام أوّلًا",
+    "ثم ملفّ تعريف الارتباط",
+    "ثم ترويسة اللغة"
+   ],
+   "narration": "الترتيب الافتراضي: معامل الاستعلام، ثم ملفّ تعريف الارتباط، ثم ترويسة اللغة المقبولة. ويمكن تغيير الترتيب، كأن تعطي مسار العنوان أولوية على بقية المصادر.",
+   "duration": 12.86,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-lng-p03",
+   "kicker": "السلوك",
+   "title": "التخزين والاحتياطي",
+   "title_en": "Caching and fallback",
+   "items": [
+    "الكشف يُخزَّن في كوكي",
+    "لمدّة سنة افتراضيًّا",
+    "والاحتياطي لغة مدعومة"
+   ],
+   "narration": "يُخزَّن ما كُشف في ملفّ تعريف ارتباط لمدّة سنة افتراضيًّا، فلا يُكشف من جديد في كلّ طلب. وإذا لم ينجح الكشف استُعملت اللغة الاحتياطية، ويجب أن تكون من اللغات المدعومة في الإعداد.",
+   "duration": 16.64,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-lng-p04",
+   "kicker": "المطابقة",
+   "title": "المطابقة التدريجية",
+   "title_en": "Progressive matching",
+   "items": [
+    "اقتطاع العلامات الفرعية",
+    "حتى يجد تطابقًا",
+    "وإلّا فالاحتياطي"
+   ],
+   "narration": "إذا جاء رمز لغة مركّبًا ولم يكن في اللغات المدعومة، تقتطع الوسيطة العلامات الفرعية واحدة بعد أخرى حتى تجد تطابقًا. فإن لم تجد شيئًا رجعت إلى اللغة الاحتياطية المعلنة.",
+   "duration": 15.38,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hono-lng-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "وسيط Method Not Allowed",
+   "title_en": "Method Not Allowed Middleware",
+   "byline": "الفيديو الخامس عشر · وسيط Method Not Allowed",
+   "url": "/book/hono/middleware-builtin/method-not-allowed/",
+   "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+   "narration": "ثم ننتقل إلى وسيط الطرق غير المسموحة.",
+   "duration": 6.14,
+   "reveal_at": "auto"
+  }
+ ]
+}

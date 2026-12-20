@@ -1,0 +1,100 @@
+{
+ "id": "hono/middleware-builtin--csrf",
+ "book": "hono",
+ "title": "CSRF Protection (حماية CSRF)",
+ "head_left": "Hono Documentation (التوثيق الكامل)",
+ "head_right": "CSRF Protection (حماية CSRF)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "provenance": {
+  "page": "content/hono/middleware-builtin--csrf.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "hono-csrf-p01",
+   "title": "حماية CSRF",
+   "title_en": "CSRF Protection",
+   "items": [
+    "حماية من هجمات CSRF",
+    "بفحص المصدر",
+    "وفحص موقع الطلب"
+   ],
+   "narration": "حماية CSRF تفحص كلّ طلب مشتبه به قبل أن يصل إلى المعالج. تعتمد على ترويستَي المصدر وموقع الطلب، ويكفي أن ينجح أحد الفحصين، فيقلّ الاعتماد على رمز مخزَّن في الصفحة.",
+   "duration": 15.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-csrf-p02",
+   "kicker": "النطاق",
+   "title": "ما يُفحص",
+   "title_en": "What is checked",
+   "items": [
+    "طرق غير آمنة فقط",
+    "وأنواع محتوى النماذج",
+    "وما عدا ذلك يمرّ"
+   ],
+   "narration": "تفحص الوسيطة الطلبات التي تستعمل طرقًا غير آمنة، أي ما ليس قراءة ولا خيارات. وتقتصر على أنواع المحتوى التي ترسلها نماذج HTML. وما عدا ذلك يمرّ بلا فحص، لأنّه لا يحمل خطر النموذج.",
+   "duration": 17.06,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-csrf-p03",
+   "kicker": "الخيارات",
+   "title": "الأصل والموقع",
+   "title_en": "Origin and site",
+   "items": [
+    "origin للأصول المسموحة",
+    "secFetchSite لقيم الموقع",
+    "ودالة لتحقّق مرن"
+   ],
+   "narration": "تحدّد الأصول المسموحة بنصّ أو مصفوفة أو دالة. وكذلك قيم موقع الطلب. والدالة تستقبل الأصل والسياق، فتحقّق بحسب المسار أو الترويسات أو أيّ خاصّية في الطلب.",
+   "duration": 14.12,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-csrf-p04",
+   "kicker": "حدود",
+   "title": "بيئات لا تصلح",
+   "title_en": "Where it fails",
+   "items": [
+    "متصفّحات قديمة بلا مصدر",
+    "ووسطاء يحذفون الترويسة",
+    "فتستعمل رموزًا بديلة"
+   ],
+   "narration": "المتصفّحات القديمة قد لا ترسل ترويسة المصدر، والوسطاء العكسيّة قد تحذفها. في هذه البيئات لا تعمل الوسيطة كما ينبغي، والأفضل استعمال طريقة رموز CSRF التقليدية بدل الاعتماد على الترويسات.",
+   "duration": 15.38,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hono-csrf-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "برمجية وسيطة ETag",
+   "title_en": "ETag Middleware",
+   "byline": "الفيديو السابع عشر · برمجية وسيطة ETag",
+   "url": "/book/hono/middleware-builtin/etag/",
+   "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+   "narration": "ثم ننتقل إلى وسيط ETag.",
+   "duration": 5.3,
+   "reveal_at": "auto"
+  }
+ ]
+}

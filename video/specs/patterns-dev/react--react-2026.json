@@ -1,0 +1,157 @@
+{
+  "id": "patterns-dev/react--react-2026",
+  "book": "patterns-dev",
+  "title": "React in 2026: choosing a stack (React في 2026: اختيار الحزمة)",
+  "head_left": "Patterns.dev — Web Design Patterns (أنماط تصميم تطبيقات الويب)",
+  "head_right": "React patterns (أنماط React)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "content/patterns-dev/react--react-2026.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "patterns-dev-react-2026-p01",
+      "eyebrow": "أنماط التركيب",
+      "eyebrow_en": "Composition patterns",
+      "title": "React في 2026: اختيار الحزمة",
+      "title_en": "React in 2026: choosing a stack",
+      "title_px": 118,
+      "byline": "Lydia Hallie & Addy Osmani",
+      "lede": "منظومة غنية لكنها معقدة: أطر عمل وأدوات بناء وموجّهات ومكتبات حالة. الخيار الصحيح يبدأ من حاجة مشروعك لا من الشهرة.",
+      "stats": [
+        {
+          "value": "Next.js",
+          "label": "إطار موصى به"
+        },
+        {
+          "value": "Vite",
+          "label": "أداة بناء حديثة"
+        },
+        {
+          "value": "Vite و Turbopack",
+          "label": "أسرع في التطوير"
+        }
+      ],
+      "reveal_at": 2.2,
+      "narration": "قطع React طريقًا طويلًا منذ بداياته مكتبة مكوّنات بسيطة. وبحلول أواخر عام ألفين وخمسة وعشرين صارت منظومته غنية لكنها معقدة، ويواجه المطوّر خيارات كثيرة. هذا الدرس دليل لاختيار الحزمة."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-react-2026-p02",
+      "kicker": "التوصية",
+      "kicker_en": "The recommendation",
+      "title": "إطار جاهز أو أداة بناء",
+      "title_en": "A framework or a build tool",
+      "title_px": 84,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "ابدأ بإطار مثل Next.js أو Remix",
+        "أو أداة بناء مثل Vite",
+        "لا تجمع أدواتك من الصفر"
+      ],
+      "reveal_at": 2.6,
+      "narration": "بدلًا من تجميع أدواتك من الصفر، التوصية إما استخدام إطار عمل React مثل Next.js أو Remix، أو البدء بأداة بناء حديثة مثل Vite أو Parcel إن كانت لديك متطلبات خاصة. الإرشاد الرسمي يميل إلى عدم إعادة اختراع العجلة عند بدء مشروع."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-react-2026-p03",
+      "kicker": "الاستثناءات",
+      "kicker_en": "The exceptions",
+      "title": "متى تكفي البساطة",
+      "title_en": "When simplicity wins",
+      "title_px": 86,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "عنصر واجهة صغير",
+        "إضافة React إلى موقع قائم",
+        "التعلم بالبناء من الصفر"
+      ],
+      "reveal_at": 2.6,
+      "narration": "لكن ليس كل مشروع يحتاج إطارًا ثقيلًا. يقرّ فريق React بحالات تميل إلى البساطة: عنصر واجهة صغير، أو إضافة React إلى موقع قائم، أو التعلم بالبناء من الصفر. في هذه الحالات تكون الأداة الأخف هي الخيار الأفضل."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-react-2026-p04",
+      "kicker": "الأدوات",
+      "kicker_en": "The tooling",
+      "title": "خوادم تطوير أسرع",
+      "title_en": "Faster dev servers",
+      "title_px": 86,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "Vite و Turbopack وحازمات أحدث",
+        "تجربة مطوّر أفضل بكثير",
+        "البناء أسرع أيضًا"
+      ],
+      "reveal_at": 2.6,
+      "narration": "سلسلة أدوات البناء هي ما يحوّل شيفرة React إلى شيء يعمل في المتصفح. وفي السنوات الأخيرة تحسنت تجربة المطوّر كثيرًا بفضل خوادم التطوير والحازمات الأسرع مثل Vite و Turbopack، وصار أثر ذلك واضحًا في زمن الانتظار اليومي."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-react-2026-p05",
+      "kicker": "التوجيه والحالة",
+      "kicker_en": "Routing and state",
+      "title": "قرارات لا تُتخذ بالشهرة",
+      "title_en": "Decisions not made by popularity",
+      "title_px": 84,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "اختيار مكتبة التوجيه",
+        "حالة محلية أو مكتبة متخصصة",
+        "مكتبات جلب البيانات"
+      ],
+      "reveal_at": 2.6,
+      "narration": "يبقى قرار التوجيه بين React Router و TanStack Router وموجّهات أطر العمل، وقرار الحالة بين مكتبة متخصصة أو حالة تعيش في الخادم، وقرار جلب البيانات بين مكتبة وأخرى. الاختيار هنا يتبع حاجة المشروع وفريقه، لا شهرة المكتبة وحدها."
+    },
+    {
+      "template": "takeaway",
+      "id": "patterns-dev-react-2026-p06",
+      "eyebrow": "خلاصة الدرس",
+      "eyebrow_en": "What stays with you",
+      "title": "اختر بحسب حاجتك",
+      "title_en": "Choose by need",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "الإطار الجاهز هو البداية المعتادة",
+        "الأداة الأخف لحالات البساطة",
+        "قرارات المكتبات تتبع الفريق"
+      ],
+      "reveal_at": 2.2,
+      "narration": "الخلاصة أن المنظومة غنية، والغنى نفسه هو التعقيد. ابدأ بإطار جاهز إن كان مشروعك تطبيقًا كاملًا، واختر أداة بناء خفيفة إن كانت حاجتك صغيرة، واتخذ قرارات المكتبات بحسب فريقك لا بحسب الترند."
+    },
+    {
+      "id": "patterns-dev-react--react-2026-closing",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مكوّنات React الخادمية",
+      "title_en": "React Server Components",
+      "title_px": 104,
+      "byline": "مكوّنات React الخادمية",
+      "url": "/book/patterns-dev/react/react-server-components/",
+      "note": "Patterns.dev — Lydia Hallie & Addy Osmani (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+      "reveal_at": "auto",
+      "narration": "من اختيار الحزمة إلى نموذج جديد للعرض. الدرس التالي عن مكوّنات React الخادمية، التي تغيّر مكان تشغيل مكوّناتك."
+    }
+  ]
+}

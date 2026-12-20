@@ -1,0 +1,100 @@
+{
+ "id": "hono/middleware-builtin--secure-headers",
+ "book": "hono",
+ "title": "Secure Headers Middleware (وسيط الترويسات الآمنة)",
+ "head_left": "Hono Documentation (التوثيق الكامل)",
+ "head_right": "Secure Headers Middleware (وسيط الترويسات الآمنة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "provenance": {
+  "page": "content/hono/middleware-builtin--secure-headers.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "hono-sec-p01",
+   "title": "وسيط الترويسات الآمنة",
+   "title_en": "Secure Headers Middleware",
+   "items": [
+    "ترويسات أمان جاهزة",
+    "مستوحاة من Helmet",
+    "وتُفعَّل أو تُطفأ"
+   ],
+   "narration": "تبسّط هذه الوسيطة إعداد ترويسات الأمان، وهي مستوحاة جزئيًّا من قدرات Helmet. يُفعّل ترويسات مفيدة افتراضيًّا، ويتيح تعطيل ما لا تحتاجه أو تجاوز قيمه.",
+   "duration": 13.28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-sec-p02",
+   "kicker": "الاستخدام",
+   "title": "الاستخدام",
+   "title_en": "Usage",
+   "items": [
+    "secureHeaders افتراضيًّا",
+    "false للكتم",
+    "ونصّ لتجاوز القيمة"
+   ],
+   "narration": "تستدعي secureHeaders بلا وسائط فتحصل على الإعداد المثالي. ولكتم ترويسة غير ضرورية اضبطها على false. ولتجاوز قيمة افتراضية مرّر نصًّا مكان القيمة، فتُرسل كما كتبتها.",
+   "duration": 13.7,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-sec-p03",
+   "kicker": "الترويسات",
+   "title": "الترويسات المدعومة",
+   "title_en": "Supported headers",
+   "items": [
+    "سياسة المحتوى",
+    "وأنواع موثوقة",
+    "وإطار ومحتوى مختلط"
+   ],
+   "narration": "تشمل الخيارات سياسة أمان المحتوى ونسختها للإبلاغ فقط، والأنواع الموثوقة، ومنع التأطير، ومنع تخمين نوع المحتوى، وسياسة المحتوى المختلط، وغيرها. ولكلّ خيار ترويسة يقابلها وقيمة افتراضية.",
+   "duration": 14.12,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-sec-p04",
+   "kicker": "الإطار",
+   "title": "التحكّم الدقيق",
+   "title_en": "Fine control",
+   "items": [
+    "قيمة نصّية أو كائن",
+    "وإلغاء ترويسة",
+    "وإبقاء الافتراضي"
+   ],
+   "narration": "كلّ خيار يقبل نصًّا أو كائنًا يصف القيمة، وبعضها يقبل false للإلغاء. وبذلك تضبط كلّ ترويسة على حدة، وتترك الباقي على قيمه الافتراضية، فلا تكتب سياسة كاملة بيدك.",
+   "duration": 14.96,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hono-sec-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "برمجية وسيطة للمهلة",
+   "title_en": "Timeout Middleware",
+   "byline": "الفيديو الثالث والثلاثون · برمجية وسيطة للمهلة",
+   "url": "/book/hono/middleware-builtin/timeout/",
+   "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+   "narration": "ثم ننتقل إلى وسيط المهلة.",
+   "duration": 5.3,
+   "reveal_at": "auto"
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "id": "hono/middleware-builtin--jwt",
+ "book": "hono",
+ "title": "JWT Auth Middleware (البرمجية الوسيطة JWT Auth)",
+ "head_left": "Hono Documentation (التوثيق الكامل)",
+ "head_right": "JWT Auth Middleware (البرمجية الوسيطة JWT Auth)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "provenance": {
+  "page": "content/hono/middleware-builtin--jwt.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "hono-jwtm-p01",
+   "title": "البرمجية الوسيطة JWT Auth",
+   "title_en": "JWT Auth Middleware",
+   "items": [
+    "مصادقة برمز JWT",
+    "من الترويسة أو الكوكي",
+    "والسرّ والخوارزمية"
+   ],
+   "narration": "مصادقة JWT تتحقّق من رمز في الترويسة، وتضع حمولته في السياق. فإن ضبطت خيار الكوكي قرأ الرمز منها بدل الترويسة. ويحتاج إلى سرّ وخوارزمية، ويدعم خوارزميات كثيرة.",
+   "duration": 14.54,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-jwtm-p02",
+   "kicker": "الاستخدام",
+   "title": "الاستخدام",
+   "title_en": "Usage",
+   "items": [
+    "jwt مع secret",
+    "alg مطلوب",
+    "الحمولة من c.get"
+   ],
+   "narration": "تستدعي jwt بالسرّ والخوارزمية، وتطبّقه على المسارات المحميّة. ثم تقرأ الحمولة من السياق في المعالج. والسرّ يمكن أن يأتي من متغيّر بيئة، وهو أفضل من كتابته في الشيفرة.",
+   "duration": 14.96,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-jwtm-p03",
+   "kicker": "الخيارات",
+   "title": "الخيارات",
+   "title_en": "Options",
+   "items": [
+    "cookie للقراءة منها",
+    "headerName للترويسة",
+    "realm لترويسة التحدّي"
+   ],
+   "narration": "من الخيارات قراءة الرمز من كوكي باسم محدّد، أو من ترويسة باسم غير الافتراضي، وضبط نطاق الحماية في ترويسة التحدّي. وكلّها تُضبط عند الاستدعاء، فلا تحتاج إلى وسيط إضافي.",
+   "duration": 15.38,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-jwtm-p04",
+   "kicker": "الخوارزميات",
+   "title": "الخوارزميات",
+   "title_en": "Algorithms",
+   "items": [
+    "HS و RS و PS",
+    "ES و EdDSA",
+    "والاختيار بحسب المفتاح"
+   ],
+   "narration": "الخوارزميات المتاحة تشمل العائلة المتماثلة والعائلة غير المتماثلة، ومعها منحنيات التوقيع الرقمي. والاختيار يتبع نوع المفتاح الذي تملكه، والخوارزمية يجب أن توافق المفتاح وإلّا فشل التحقّق.",
+   "duration": 14.12,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hono-jwtm-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "برمجية وسيطة للتسجيل",
+   "title_en": "Logger Middleware",
+   "byline": "الفيديو الثلاثون · برمجية وسيطة للتسجيل",
+   "url": "/book/hono/middleware-builtin/logger/",
+   "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+   "narration": "ثم ننتقل إلى وسيط السجلات.",
+   "duration": 5.3,
+   "reveal_at": "auto"
+  }
+ ]
+}

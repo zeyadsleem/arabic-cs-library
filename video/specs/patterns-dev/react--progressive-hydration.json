@@ -1,0 +1,157 @@
+{
+  "id": "patterns-dev/react--progressive-hydration",
+  "book": "patterns-dev",
+  "title": "Progressive Hydration (الترطيب التدريجي)",
+  "head_left": "Patterns.dev — Web Design Patterns (أنماط تصميم تطبيقات الويب)",
+  "head_right": "React patterns (أنماط React)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "content/patterns-dev/react--progressive-hydration.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "patterns-dev-progressive-hydration-p01",
+      "eyebrow": "أنماط العرض",
+      "eyebrow_en": "Rendering patterns",
+      "title": "الترطيب التدريجي",
+      "title_en": "Progressive Hydration",
+      "title_px": 118,
+      "byline": "Lydia Hallie & Addy Osmani",
+      "lede": "الصفحة تُرسم قبل أي شيفرة، لكنها لا تتفاعل إلا بعد الترطيب. الترطيب التدريجي يقسّمه أجزاء، كل جزء حين يهم فعلًا.",
+      "stats": [
+        {
+          "value": "INP",
+          "label": "مقياس التفاعل"
+        },
+        {
+          "value": "hydration",
+          "label": "ما يجعل الصفحة حيّة"
+        },
+        {
+          "value": "selective",
+          "label": "خط الأساس في React 18"
+        }
+      ],
+      "reveal_at": 2.2,
+      "narration": "الصفحة المعروضة في الخادم تُرسم بسرعة، لكنها لا تصبح تفاعلية إلا بعد أن ينزّل React حزمته ويمر على DOM كاملًا ويربط مستمعي الأحداث. هذا التأخير هو موضوع الدرس."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-progressive-hydration-p02",
+      "kicker": "الكلفة",
+      "kicker_en": "The cost",
+      "title": "صفحة تبدو كاملة وهي معطلة",
+      "title_en": "A page that looks done but is not",
+      "title_px": 86,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "نصف ثانية من النقرات المفقودة",
+        "المستخدم يظنها معطلة",
+        "INP يقيس الأثر"
+      ],
+      "reveal_at": 2.6,
+      "narration": "النتيجة وضع فشل مألوف: تبدو الصفحة كاملة على الشاشة لنصف ثانية أو أكثر، فتفقد النقرات وتبدو معطلة. والمقياس الذي يستخدمه Google لهذا هو التفاعل حتى الرسم التالي، الذي حل محل أول تأخير إدخال في مقاييس الويب الأساسية."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-progressive-hydration-p03",
+      "kicker": "أرقام",
+      "kicker_en": "Numbers",
+      "title": "ماذا يعني الترطيب دفعة واحدة",
+      "title_en": "What all-at-once costs",
+      "title_px": 80,
+      "item_px": 28,
+      "item_pad": 12,
+      "items": [
+        "تحليل مئتي كيلوبايت يستهلك مئات المللي ثانية",
+        "ترطيب ألف وخمس مئة عقدة يضيف أكثر",
+        "الخيط الرئيسي محجوب طوال الوقت"
+      ],
+      "reveal_at": 2.6,
+      "narration": "على هاتف أندرويد متوسط من عام ألفين وتسعة عشر، يستغرق تحليل مئتي كيلوبايت من JavaScript المضغوط نحو ثلاث مئة إلى خمس مئة مللي ثانية، ويضيف ترطيب صفحة متوسطة التعقيد نحو مئة وخمسين إلى ثلاث مئة أخرى. والخيط الرئيسي محجوب طوال الوقت، فالنقرات والتمرير ينتظران في طابور."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-progressive-hydration-p04",
+      "kicker": "شكل التقنية",
+      "kicker_en": "The shape",
+      "title": "خمسة شروط",
+      "title_en": "Five requirements",
+      "title_px": 80,
+      "item_px": 28,
+      "item_pad": 12,
+      "items": [
+        "HTML كامل لكل مكوّن",
+        "مقطع شيفرة لكل مكوّن",
+        "ترطيب لكل مقطع عند الحاجة"
+      ],
+      "reveal_at": 2.6,
+      "narration": "نظام ترطيب تدريجي شامل يحتاج خمسة أمور: أن يعرض الخادم HTML الكامل لكل مكوّن فلا ينقص المحتوى، وأن تكون شيفرة كل مكوّن في مقطع خاص، وأن يعمل الترطيب لكل مقطع بترتيب أو بمحفّز استخدام، وأن تبقى المناطق المرطّبة تفاعلية بينما غيرها قيد الترطيب، وأن تظهر حالة تحميل غير مزعجة عند الحاجة."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-progressive-hydration-p05",
+      "kicker": "الأنماط",
+      "kicker_en": "The modes",
+      "title": "انتقائي وظهور وتفاعل",
+      "title_en": "Selective, visibility, interaction",
+      "title_px": 82,
+      "item_px": 28,
+      "item_pad": 12,
+      "items": [
+        "الترطيب الانتقائي خط الأساس",
+        "الترطيب عند دخول مجال الرؤية",
+        "الترطيب عند المرور أو النقر"
+      ],
+      "reveal_at": 2.6,
+      "narration": "يقدم React 18 الترطيب الانتقائي خط أساس مدمجًا، فيبدأ بما يحتاجه المستخدم أولًا ويؤجل البقية. وفوقه يمكن الترطيب عند دخول المكوّن مجال الرؤية، أو عند تفاعل مثل المرور والنقر، فتصبح الدردشة في التذييل لا تكلّف ميزانية التفاعل قبل أن يلمسها أحد."
+    },
+    {
+      "template": "takeaway",
+      "id": "patterns-dev-progressive-hydration-p06",
+      "eyebrow": "خلاصة الدرس",
+      "eyebrow_en": "What stays with you",
+      "title": "رطّب ما يهم أولًا",
+      "title_en": "Hydrate what matters first",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "الترطيب كلفة حقيقية على الخيط الرئيسي",
+        "قسّمه بحسب الظهور والتفاعل",
+        "قِس التفاعل لا الرسم وحده"
+      ],
+      "reveal_at": 2.2,
+      "narration": "الخلاصة أن الترطيب ليس خطوة واحدة، بل كلفة يمكن تقسيمها. ابدأ بما يراه المستخدم ويتفاعل معه أولًا، وأجّل ما لا يلمسه، وقِس التفاعل حتى الرسم التالي لا مجرد ظهور الصفحة."
+    },
+    {
+      "id": "patterns-dev-react--progressive-hydration-closing",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "أنماط حزمة React",
+      "title_en": "React Stack Patterns",
+      "title_px": 104,
+      "byline": "أنماط حزمة React",
+      "url": "/book/patterns-dev/react/react-2026/",
+      "note": "Patterns.dev — Lydia Hallie & Addy Osmani (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+      "reveal_at": "auto",
+      "narration": "من تقنية واحدة إلى صورة المنظومة كلها. الدرس التالي نظرة على خيارات React وأدواتها في السنوات الأخيرة."
+    }
+  ]
+}

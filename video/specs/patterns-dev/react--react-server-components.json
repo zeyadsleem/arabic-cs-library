@@ -1,0 +1,157 @@
+{
+  "id": "patterns-dev/react--react-server-components",
+  "book": "patterns-dev",
+  "title": "React Server Components (مكوّنات React الخادمية)",
+  "head_left": "Patterns.dev — Web Design Patterns (أنماط تصميم تطبيقات الويب)",
+  "head_right": "React patterns (أنماط React)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "content/patterns-dev/react--react-server-components.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "patterns-dev-react-server-components-p01",
+      "eyebrow": "أنماط العرض",
+      "eyebrow_en": "Rendering patterns",
+      "title": "مكوّنات React الخادمية",
+      "title_en": "React Server Components",
+      "title_px": 118,
+      "byline": "Lydia Hallie & Addy Osmani",
+      "lede": "مكوّنات تعمل على الخادم وحده، ولا تصل شيفرتها إلى المتصفح أبدًا. النموذج الذي يعيد تقسيم المكوّنات بحسب مكان تشغيلها.",
+      "stats": [
+        {
+          "value": "RSC",
+          "label": "الاسم المختصر"
+        },
+        {
+          "value": "'use client'",
+          "label": "توجيه العميل"
+        },
+        {
+          "value": "server",
+          "label": "الوضع الافتراضي"
+        }
+      ],
+      "reveal_at": 2.2,
+      "narration": "نأخذ الآن أكبر تغيّر في نموذج React الحديث: مكوّنات الخادم. هي مكوّنات تعمل حصريًا على الخادم، ولا ترسل شيفرتها إلى المتصفح، وتنتج ناتجًا تعرضه شجرة العميل وتدمجه مع مكوّنات العميل العادية."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-react-server-components-p02",
+      "kicker": "التغيّر الذهني",
+      "kicker_en": "The mental shift",
+      "title": "المكوّن يُقسَّم بمكان تشغيله",
+      "title_en": "Components split by where they run",
+      "title_px": 84,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "الخادم هو الوضع الافتراضي",
+        "توجيه واحد يعلّم مكوّنات العميل",
+        "نظام البناء يفصل الشيفرة"
+      ],
+      "reveal_at": 2.6,
+      "narration": "التغيّر في النموذج الذهني كبير. في تطبيق React كلاسيكي يعمل كل مكوّن في المتصفح. ومع مكوّنات الخادم تُقسَّم المكوّنات وفق موضع تشغيلها: خادم، وهو الوضع الافتراضي، أو عميل، ويُفعّل ذلك بتوجيه use client في أعلى الملف."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-react-server-components-p03",
+      "kicker": "ليست SSR",
+      "kicker_en": "Not the same as SSR",
+      "title": "مشكلتان مختلفتان",
+      "title_en": "Two different problems",
+      "title_px": 82,
+      "item_px": 28,
+      "item_pad": 12,
+      "items": [
+        "SSR يعرض الشجرة كاملة لكل طلب",
+        "RSC يرسل شيفرة العميل فقط",
+        "تكلفة الترطيب تنخفض"
+      ],
+      "reveal_at": 2.6,
+      "narration": "يسهل الخلط بينهما لأن كليهما يشغّل React على الخادم، لكنهما يحلان مشكلتين مختلفتين. العرض من الخادم يشغّل الشجرة كاملة لكل طلب ويرسل HTML وشيفرة الشجرة كاملة، أما مكوّنات الخادم فترسل شيفرة مكوّنات العميل فقط، فتنخفض تكلفة الترطيب إلى تلك المكوّنات."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-react-server-components-p04",
+      "kicker": "التركيب",
+      "kicker_en": "Composition",
+      "title": "الأب خادمي والابن عميل",
+      "title_en": "Server parent, client child",
+      "title_px": 82,
+      "item_px": 28,
+      "item_pad": 12,
+      "items": [
+        "الخادم يجلب البيانات بـ await",
+        "العميل يحمل التفاعل والخطافات",
+        "الحدود واضحة في الشجرة"
+      ],
+      "reveal_at": 2.6,
+      "narration": "مكوّن الخادم يجلب بياناته مباشرة بـ await، ويعيد عناصر تمرر إلى مكوّنات العميل. ومكوّنات العميل هي React التي تعرفها: تستخدم الخطافات ومعالجات الأحداث وواجهات المتصفح. الحدود بينهما واضحة في الشجرة، وهذا الوضوح هو ما يجعل النموذج قابلًا للتعلم."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-react-server-components-p05",
+      "kicker": "الانتشار",
+      "kicker_en": "The spread",
+      "title": "من Next.js إلى غيره",
+      "title_en": "From Next.js outward",
+      "title_px": 84,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "موجه التطبيقات في Next.js أول من تبناه",
+        "ثم أطر أخرى",
+        "الاتجاه العام في React"
+      ],
+      "reveal_at": 2.6,
+      "narration": "هذا النموذج وصل أولًا إلى موجه التطبيقات في Next.js أواخر عام ألفين واثنين وعشرين، ثم أُضيف إلى أطر أخرى، ويُعتمد الآن في عدد منها. وهو الاتجاه الذي تسير نحوه React نفسها، ولذلك يستحق الفهم حتى لو لم تستخدمه اليوم."
+    },
+    {
+      "template": "takeaway",
+      "id": "patterns-dev-react-server-components-p06",
+      "eyebrow": "خلاصة الدرس",
+      "eyebrow_en": "What stays with you",
+      "title": "شيفرة لا تصل",
+      "title_en": "Code that never ships",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "بعض المكوّنات تعمل على الخادم فقط",
+        "توجيه واحد يحدد الحد",
+        "الترطيب يقتصر على العميل"
+      ],
+      "reveal_at": 2.2,
+      "narration": "الخلاصة أن مكوّنات الخادم تعيد ترتيب الشجرة بحسب مكان التشغيل: ما لا يحتاج تفاعلًا يبقى على الخادم ولا تصل شيفرته إلى المتصفح، وما يحتاج تفاعلًا يُعلَّم مكوّن عميل. الحزمة تصغر، والترطيب يقتصر على ما يلزم."
+    },
+    {
+      "id": "patterns-dev-react--react-server-components-closing",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "نمط خصائص العرض",
+      "title_en": "Render Props Pattern",
+      "title_px": 104,
+      "byline": "نمط خصائص العرض",
+      "url": "/book/patterns-dev/react/render-props-pattern/",
+      "note": "Patterns.dev — Lydia Hallie & Addy Osmani (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+      "reveal_at": "auto",
+      "narration": "من نموذج العرض إلى نمط تركيبة قديم ما زال حاضرًا. الدرس التالي عن نمط خصائص العرض."
+    }
+  ]
+}

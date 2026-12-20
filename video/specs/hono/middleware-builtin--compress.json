@@ -1,0 +1,100 @@
+{
+ "id": "hono/middleware-builtin--compress",
+ "book": "hono",
+ "title": "Compress Middleware (البرمجية الوسيطة Compress)",
+ "head_left": "Hono Documentation (التوثيق الكامل)",
+ "head_right": "Compress Middleware (البرمجية الوسيطة Compress)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "provenance": {
+  "page": "content/hono/middleware-builtin--compress.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "hono-cmp-p01",
+   "title": "البرمجية الوسيطة Compress",
+   "title_en": "Compress Middleware",
+   "items": [
+    "ضغط جسم الاستجابة",
+    "وفق ترويسة القبول",
+    "ولا حاجة له على Workers"
+   ],
+   "narration": "هذه الوسيطة تضغط جسم الاستجابة وفق ترويسة القبول في الطلب. وعلى Cloudflare Workers و Deno Deploy يتمّ الضغط تلقائيًّا، فلا حاجة إلى الوسيطة هناك، وتكفي في بيئات أخرى.",
+   "duration": 14.96,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-cmp-p02",
+   "kicker": "الاستخدام",
+   "title": "الاستخدام",
+   "title_en": "Usage",
+   "items": [
+    "import من hono/compress",
+    "ثم الوسيط على المسار",
+    "والاستجابة تُضغط"
+   ],
+   "narration": "تستورد الوسيط من hono/compress وتطبّقه على المسار أو على التطبيق كلّه. فتُضغط الاستجابة حين يقبل العميل ذلك، ويقلّ حجم ما يُنقل على الشبكة بلا تغيير في المعالج.",
+   "duration": 14.54,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-cmp-p03",
+   "kicker": "الخيارات",
+   "title": "الخيارات",
+   "title_en": "Options",
+   "items": [
+    "gzip أو deflate",
+    "وحدّ أدنى بالبايت",
+    "contentTypeFilter للنوع"
+   ],
+   "narration": "تحدّد الخيارات خطّة الضغط: gzip أو deflate، والأصل أنّ الاثنين مسموحان وgzip أولى. وحدّ أدنى بالبايت، وأصله ألف وأربعة وعشرون، فلا تُضغط الاستجابات الصغيرة. ومرشّح لنوع المحتوى.",
+   "duration": 14.54,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-cmp-p04",
+   "kicker": "الأنواع",
+   "title": "مرشّح الأنواع",
+   "title_en": "Content type filter",
+   "items": [
+    "تعبير نمطي للنوع",
+    "أو دالة تقرّر",
+    "والقائمة المدمجة قابلة للتوسيع"
+   ],
+   "narration": "يمكن تمرير تعبير نمطي لضغط الأنواع المطابقة فقط، أو دالة بمنطق خاصّ. والقائمة المدمجة للأنواع القابلة للضغط مُصدَّرة، فتوسّعها إن احتجت نوعًا خارجها.",
+   "duration": 12.86,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hono-cmp-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "وسيط تخزين السياق",
+   "title_en": "Context Storage Middleware",
+   "byline": "الفيديو السادس عشر · وسيط تخزين السياق",
+   "url": "/book/hono/middleware-builtin/context-storage/",
+   "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+   "narration": "ثم ننتقل إلى وسيط CORS.",
+   "duration": 5.3,
+   "reveal_at": "auto"
+  }
+ ]
+}

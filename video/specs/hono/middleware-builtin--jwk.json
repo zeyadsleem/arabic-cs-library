@@ -1,0 +1,100 @@
+{
+ "id": "hono/middleware-builtin--jwk",
+ "book": "hono",
+ "title": "JWK Auth Middleware (البرمجية الوسيطة JWK Auth)",
+ "head_left": "Hono Documentation (التوثيق الكامل)",
+ "head_right": "JWK Auth Middleware (البرمجية الوسيطة JWK Auth)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "provenance": {
+  "page": "content/hono/middleware-builtin--jwk.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "hono-jwk-p01",
+   "title": "البرمجية الوسيطة JWK Auth",
+   "title_en": "JWK Auth Middleware",
+   "items": [
+    "مصادقة بمفاتيح JWK",
+    "وفحص الترويسة",
+    "وترويسة التخويل"
+   ],
+   "narration": "مصادقة JWK تتحقّق من الرموز بمفاتيح منشورة، فتصلح لرموز جهة خارجية بلا مشاركة سرّ. ويقرأ الترويسة أو مصدرًا مهيَّأً آخر، ثم يطابق المفتاح بمعرّفه في المجموعة.",
+   "duration": 14.12,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-jwk-p02",
+   "kicker": "الفحص",
+   "title": "ما يتحقّق منه",
+   "title_en": "What it validates",
+   "items": [
+    "صيغة الترويسة",
+    "kid لمطابقة المفتاح",
+    "ورفض الخوارزميات المتماثلة"
+   ],
+   "narration": "لكلّ رمز: يُحلّل شكل الترويسة، ويطلب المعرّف kid ويجد المفتاح المطابق. ويرفض الخوارزميات المتماثلة، ويطلب أن تكون الخوارزمية ضمن قائمة مسموحة، ويطابقها مع المفتاح إن حدّد خوارزمية.",
+   "duration": 14.54,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-jwk-p03",
+   "kicker": "المطالبات",
+   "title": "المطالبات الزمنية",
+   "title_en": "Time claims",
+   "items": [
+    "nbf و exp و iat",
+    "iss و aud اختياريًّا",
+    "وفحوص إضافية بعده"
+   ],
+   "narration": "يتحقّق افتراضيًّا من المطالبات الزمنية: بدء الصلاحية وانتهاؤها ووقت الإصدار. ويمكن التحقّق من المُصدِر والجمهور عند توفيرهما. وما زاد على ذلك من قواعد يوضع في وسيط بعد هذا الوسيط.",
+   "duration": 15.38,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-jwk-p04",
+   "kicker": "الاستخدام",
+   "title": "الاستخدام",
+   "title_en": "Usage",
+   "items": [
+    "jwk مع jwksUri",
+    "الحمولة من c.get",
+    "verifyWithJwks وحدها"
+   ],
+   "narration": "تستدعي jwk بعنوان مجموعة المفاتيح، ثم تقرأ الحمولة من السياق بعد التحقّق. والدالة verifyWithJwks متاحة وحدها، فتتحقّق من رمز خارج الوسيط حين تحتاج إلى ذلك في موضع آخر.",
+   "duration": 14.96,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hono-jwk-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "البرمجية الوسيطة JWT Auth",
+   "title_en": "JWT Auth Middleware",
+   "byline": "الصفحة التالية · البرمجية الوسيطة JWT Auth",
+   "url": "/book/hono/middleware-builtin/jwt/",
+   "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+   "narration": "ثم ننتقل إلى مصادقة JWT.",
+   "duration": 5.3,
+   "reveal_at": "auto"
+  }
+ ]
+}

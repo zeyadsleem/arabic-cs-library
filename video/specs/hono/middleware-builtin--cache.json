@@ -1,0 +1,100 @@
+{
+ "id": "hono/middleware-builtin--cache",
+ "book": "hono",
+ "title": "Cache Middleware (برمجية وسيطة للتخزين المؤقت)",
+ "head_left": "Hono Documentation (التوثيق الكامل)",
+ "head_right": "Cache Middleware (برمجية وسيطة للتخزين المؤقت)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "provenance": {
+  "page": "content/hono/middleware-builtin--cache.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "hono-cache-p01",
+   "title": "برمجية وسيطة للتخزين المؤقت",
+   "title_en": "Cache Middleware",
+   "items": [
+    "تخزين مؤقت للاستجابات",
+    "عبر واجهة Cache",
+    "على Workers و Deno"
+   ],
+   "narration": "التخزين المؤقت في Hono يستعمل واجهة Cache في المنصّة. يخزّن الاستجابة ويُرجعها في الطلب التالي، فيقلّ العمل المتكرّر. وهو مدعوم اليوم على Cloudflare Workers بنطاقات مخصّصة، وعلى Deno و Deno Deploy.",
+   "duration": 16.22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-cache-p02",
+   "kicker": "الاستخدام",
+   "title": "الاستخدام",
+   "title_en": "Usage",
+   "items": [
+    "cache مع cacheName",
+    "ثم الوسيط على المسار",
+    "والاستجابة تُخزَّن"
+   ],
+   "narration": "تستورد الوسيط وتستدعيه باسم ذاكرة مؤقتة، ثم تطبّقه على المسار. فتُخزَّن الاستجابة تحت ذلك الاسم، وتُعاد من الذاكرة في الطلب التالي بدل تنفيذ المعالج من جديد.",
+   "duration": 14.12,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-cache-p03",
+   "kicker": "الطلبات",
+   "title": "طلبات الاستعلام",
+   "title_en": "Query requests",
+   "items": [
+    "تُخزَّن طلبات الاستعلام أيضًا",
+    "والمفتاح فيه ملخّص الجسم",
+    "وحدّ للجسم أربعة وستون كيلوبايت"
+   ],
+   "narration": "يخزّن الوسيط استجابات طلبات الاستعلام أيضًا، والمفتاح يتضمّن ملخّص محتوى الجسم كما تطلب المواصفة. والجسم الأكبر من الحدّ، أربعة وستّين كيلوبايت افتراضيًّا، يتجاوز التخزين المؤقت.",
+   "duration": 13.7,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-cache-p04",
+   "kicker": "الخيارات",
+   "title": "الخيارات",
+   "title_en": "Options",
+   "items": [
+    "cacheName مطلوب",
+    "cacheControl لترويسة التحكّم",
+    "maxQueryBodySize للحدّ"
+   ],
+   "narration": "اسم الذاكرة مطلوب، وهو نصّ أو دالة تُرجع نصًّا أو وعدًا. ومن الخيارات ضبط ترويسة التحكّم في التخزين، وحدّ حجم جسم طلب الاستعلام. وبهذه الخيارات تتحكّم في ما يُخزَّن ومتى يُعاد.",
+   "duration": 16.22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hono-cache-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "دمج البرمجيات الوسيطة",
+   "title_en": "Combine Middleware",
+   "byline": "الفيديو السادس والثلاثون · دمج البرمجيات الوسيطة",
+   "url": "/book/hono/middleware-builtin/combine/",
+   "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+   "narration": "ثم ننتقل إلى وسيط الضغط.",
+   "duration": 5.3,
+   "reveal_at": "auto"
+  }
+ ]
+}

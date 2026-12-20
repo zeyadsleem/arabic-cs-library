@@ -1,0 +1,157 @@
+{
+  "id": "patterns-dev/react--presentational-container-pattern",
+  "book": "patterns-dev",
+  "title": "Container/Presentational Pattern (نمط الحاوية/العرض التقديمي)",
+  "head_left": "Patterns.dev — Web Design Patterns (أنماط تصميم تطبيقات الويب)",
+  "head_right": "React patterns (أنماط React)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "content/patterns-dev/react--presentational-container-pattern.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "patterns-dev-presentational-container-pattern-p01",
+      "eyebrow": "أنماط التركيب",
+      "eyebrow_en": "Composition patterns",
+      "title": "نمط الحاوية/العرض التقديمي",
+      "title_en": "Container/Presentational Pattern",
+      "title_px": 118,
+      "byline": "Lydia Hallie & Addy Osmani",
+      "lede": "مكوّن يعرف كيف يعرض، ومكوّن يعرف من أين تأتي البيانات. فصل المسؤوليات في أبسط صوره.",
+      "stats": [
+        {
+          "value": "how",
+          "label": "سؤال المكوّن العرضي"
+        },
+        {
+          "value": "what",
+          "label": "سؤال الحاوية"
+        },
+        {
+          "value": "props",
+          "label": "قناة البيانات"
+        }
+      ],
+      "reveal_at": 2.2,
+      "narration": "نعود إلى تنظيم الشيفرة داخل React. نمط الحاوية والعرض التقديمي طريقة لفرض فصل المسؤوليات: نفصل العرض عن منطق التطبيق، فيصبح لكل جزء سؤال واحد يجيب عنه."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-presentational-container-pattern-p02",
+      "kicker": "المثال",
+      "kicker_en": "The example",
+      "title": "ست صور كلاب",
+      "title_en": "Six dog photos",
+      "title_px": 88,
+      "item_px": 32,
+      "item_pad": 16,
+      "items": [
+        "جلب الصور من واجهة برمجية",
+        "عرض الصور على الشاشة",
+        "عمليتان مختلفتان"
+      ],
+      "reveal_at": 2.6,
+      "narration": "لنفترض أننا نريد تطبيقًا يجلب ست صور لكلاب ويعرضها. العمليتان تبدوان واحدة لكنهما مختلفتان: جلب الصور منطق تطبيق، وعرضها واجهة. الخلط بينهما في مكوّن واحد يجعل اختبار كل منهما أصعب."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-presentational-container-pattern-p03",
+      "kicker": "العرضي",
+      "kicker_en": "Presentational",
+      "title": "كيف تُعرض البيانات",
+      "title_en": "How the data is shown",
+      "title_px": 88,
+      "item_px": 32,
+      "item_pad": 16,
+      "items": [
+        "يستقبل بياناته عبر الخصائص",
+        "يعرضها كما هي دون تعديل",
+        "الأنماط جزء من عمله"
+      ],
+      "reveal_at": 2.6,
+      "narration": "المكوّن العرضي يستقبل بياناته عبر الخصائص، ووظيفته أن يعرض ما تلقاه بالطريقة المطلوبة، بما في ذلك الأنماط، من دون تعديل تلك البيانات. في مثالنا هو المكوّن الذي يمر على قائمة الصور ويعرضها."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-presentational-container-pattern-p04",
+      "kicker": "الحاوية",
+      "kicker_en": "Container",
+      "title": "ما البيانات المعروضة",
+      "title_en": "What the data is",
+      "title_px": 88,
+      "item_px": 32,
+      "item_pad": 16,
+      "items": [
+        "يجلب البيانات ويتابع حالتها",
+        "يمرّرها إلى العرضي",
+        "لا يهتم بشكل العرض"
+      ],
+      "reveal_at": 2.6,
+      "narration": "مكوّن الحاوية يهتم بما يُعرض: يجلب الصور من الواجهة البرمجية ويتابع حالة الجلب، ثم يمرّر الناتج إلى المكوّن العرضي. وهو لا يهتم بشكل الصورة ولا بأنماطها، وهذا الفصل هو الفائدة كلها."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-presentational-container-pattern-p05",
+      "kicker": "الخطافات",
+      "kicker_en": "Hooks",
+      "title": "الفصل بلا مكوّن ثانٍ",
+      "title_en": "Separation without a second component",
+      "title_px": 86,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "خطاف يجلب البيانات",
+        "المكوّن يعرض ما يعيده الخطاف",
+        "أقل تعقيدًا من طبقتين"
+      ],
+      "reveal_at": 2.6,
+      "narration": "بعد الخطافات صار الفصل ممكنًا داخل مكوّن واحد: خطاف مخصص يجلب البيانات ويعيد حالتها، والمكوّن يعرض ما يعيده. تكسب الفصل نفسه بأقل تعقيد، ولهذا يقل استخدام النمط بصورته الكلاسيكية في الشيفرة الحديثة."
+    },
+    {
+      "template": "takeaway",
+      "id": "patterns-dev-presentational-container-pattern-p06",
+      "eyebrow": "خلاصة الدرس",
+      "eyebrow_en": "What stays with you",
+      "title": "سؤالان لا سؤال",
+      "title_en": "Two questions, not one",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "افصل كيف يُعرض عمّا يُعرض",
+        "الخصائص هي الحد بينهما",
+        "خطاف قد يكفي اليوم"
+      ],
+      "reveal_at": 2.2,
+      "narration": "الخلاصة أن النمط يفصل سؤالين: كيف تعرض، وما تعرض. الحد بينهما هو الخصائص، والفائدة اختبار كل جزء وحده. في الشيفرة الحديثة قد يكفيك خطاف مخصص، لكن السؤالين يبقيان مفتاح التنظيم."
+    },
+    {
+      "id": "patterns-dev-react--presentational-container-pattern-closing",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الترطيب التدريجي",
+      "title_en": "Progressive Hydration",
+      "title_px": 104,
+      "byline": "الترطيب التدريجي",
+      "url": "/book/patterns-dev/react/progressive-hydration/",
+      "note": "Patterns.dev — Lydia Hallie & Addy Osmani (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+      "reveal_at": "auto",
+      "narration": "من تنظيم المكوّنات إلى متى تصبح تفاعلية. الدرس التالي عن الترطيب التدريجي، ولماذا لا يجب أن ينتظر كل جزء الصفحة كلها."
+    }
+  ]
+}

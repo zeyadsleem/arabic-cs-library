@@ -1,0 +1,100 @@
+{
+ "id": "hono/middleware-builtin--request-id",
+ "book": "hono",
+ "title": "Request ID Middleware (البرمجية الوسيطة Request ID)",
+ "head_left": "Hono Documentation (التوثيق الكامل)",
+ "head_right": "Request ID Middleware (البرمجية الوسيطة Request ID)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "provenance": {
+  "page": "content/hono/middleware-builtin--request-id.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "hono-rid-p01",
+   "title": "البرمجية الوسيطة Request ID",
+   "title_en": "Request ID Middleware",
+   "items": [
+    "معرّف فريد لكلّ طلب",
+    "يُقرأ في المعالجات",
+    "ويُعاد في الترويسة"
+   ],
+   "narration": "تولّد هذه الوسيطة معرّفًا فريدًا لكلّ طلب، وتضعه في المتغيّرات وفي ترويسة الاستجابة. فتتبّع الطلب في السجلات، وتربط بين رسائل عدّة تخصّ الطلب نفسه.",
+   "duration": 13.28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-rid-p02",
+   "kicker": "الاستخدام",
+   "title": "الاستخدام",
+   "title_en": "Usage",
+   "items": [
+    "requestId في السياق",
+    "RequestIdVariables للنوع",
+    "في أنواع التطبيق"
+   ],
+   "narration": "تطبّق الوسيط، ثم تقرأ المعرّف من المتغيّر requestId داخل المعالجات والوسائط التالية. وإن أردت نوعًا صريحًا استوردت RequestIdVariables ومرّرتها في الأنواع العامة للتطبيق.",
+   "duration": 12.86,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-rid-p03",
+   "kicker": "التعيين",
+   "title": "تعيين المعرّف",
+   "title_en": "Setting the ID",
+   "items": [
+    "الترويسة تسبق التوليد",
+    "الاسم الافتراضي X-Request-Id",
+    "ونصّ فارغ يعطّله"
+   ],
+   "narration": "إذا حمل الطلب ترويسة معرّف، استعملت الوسيطة قيمتها بدل التوليد، والاسم الافتراضي هو X-Request-Id. وإن أردت تعطيل ذلك، فاضبط اسم الترويسة على نصّ فارغ.",
+   "duration": 13.28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-rid-p04",
+   "kicker": "الخيارات",
+   "title": "الخيارات والمنصّات",
+   "title_en": "Options and platforms",
+   "items": [
+    "limitLength للطول",
+    "generator للتوليد",
+    "randomUUID في Node.js"
+   ],
+   "narration": "تحدّد الخيارات أقصى طول للمعرّف، ودالة توليده. وعلى Node.js يُستعمل randomUUID من وحدة التشفير، وهي متاحة من الإصدار عشرين، فقد تحتاج إلى بديل في الإصدارات الأقدم.",
+   "duration": 14.12,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hono-rid-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "وسيط الترويسات الآمنة",
+   "title_en": "Secure Headers Middleware",
+   "byline": "الصفحة التالية · وسيط الترويسات الآمنة",
+   "url": "/book/hono/middleware-builtin/secure-headers/",
+   "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+   "narration": "ثم ننتقل إلى الترويسات الآمنة.",
+   "duration": 5.3,
+   "reveal_at": "auto"
+  }
+ ]
+}

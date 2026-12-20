@@ -1,0 +1,100 @@
+{
+ "id": "hono/middleware-builtin--cors",
+ "book": "hono",
+ "title": "CORS Middleware (برمجية وسيطة CORS)",
+ "head_left": "Hono Documentation (التوثيق الكامل)",
+ "head_right": "CORS Middleware (برمجية وسيطة CORS)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "provenance": {
+  "page": "content/hono/middleware-builtin--cors.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "hono-cors-p01",
+   "title": "برمجية وسيطة CORS",
+   "title_en": "CORS Middleware",
+   "items": [
+    "للواجهات البعيدة",
+    "ترويسات الوصول",
+    "وأصل وطرق وترويسات"
+   ],
+   "narration": "حين تُنادى واجهتك من تطبيق واجهة أمامية على أصل آخر، يلزم CORS. ووسيط CORS في Hono يضبط ترويسات الوصول، ويجيب عن طلبات الفحص المسبق، فتعمل الواجهة بلا عوائق من المتصفّح.",
+   "duration": 15.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-cors-p02",
+   "kicker": "الاستخدام",
+   "title": "الاستخدام",
+   "title_en": "Usage",
+   "items": [
+    "cors من hono/cors",
+    "ثم الوسيط على المسار",
+    "وأصول متعدّدة أو دالة"
+   ],
+   "narration": "تستورد cors من hono/cors وتطبّقه. ويمكن تمرير أصل واحد أو قائمة أصول، أو دالة تختار الأصل بحسب الطلب. والأصل الافتراضي هو النجمة، وهو الأوسع والأقلّ تحفّظًا.",
+   "duration": 14.12,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-cors-p03",
+   "kicker": "الطرق",
+   "title": "الطرق والترويسات",
+   "title_en": "Methods and headers",
+   "items": [
+    "allowMethods للطرق",
+    "allowHeaders للترويسات",
+    "maxAge لمدة السماح"
+   ],
+   "narration": "تحدّد الطرق المسموحة بقائمة أو دالة تحسبها من الأصل. وتحدّد الترويسات المسموحة، ومدة السماح بالثواني. وكلّها تتحوّل إلى ترويسات في الاستجابة يفهمها المتصفّح.",
+   "duration": 12.86,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-cors-p04",
+   "kicker": "الاعتماد",
+   "title": "ترويسات الاعتماد",
+   "title_en": "Credentials",
+   "items": [
+    "credentials للملفّات",
+    "ولا تُجمع مع النجمة",
+    "فتحدّد الأصل صراحةً"
+   ],
+   "narration": "إذا أردت إرسال ملفّات تعريف الارتباط مع الطلب، فتحتاج إلى تفعيل خيار الاعتماد. وهذا لا يجتمع مع أصل النجمة، فيجب أن تحدّد الأصل صراحةً، وإلّا رفض المتصفّح الاستجابة.",
+   "duration": 14.96,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hono-cors-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "حماية CSRF",
+   "title_en": "CSRF Protection",
+   "byline": "الصفحة التالية · حماية CSRF",
+   "url": "/book/hono/middleware-builtin/csrf/",
+   "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+   "narration": "ثم ننتقل إلى حماية CSRF.",
+   "duration": 5.3,
+   "reveal_at": "auto"
+  }
+ ]
+}

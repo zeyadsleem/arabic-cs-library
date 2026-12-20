@@ -1,0 +1,115 @@
+{
+ "id": "hono/middleware-builtin--jsx-renderer",
+ "book": "hono",
+ "title": "JSX Renderer Middleware (البرمجية الوسيطة JSX Renderer)",
+ "head_left": "Hono Documentation (التوثيق الكامل)",
+ "head_right": "JSX Renderer Middleware (البرمجية الوسيطة JSX Renderer)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "provenance": {
+  "page": "content/hono/middleware-builtin--jsx-renderer.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "hono-jsxr-p01",
+   "title": "البرمجية الوسيطة JSX Renderer",
+   "title_en": "JSX Renderer Middleware",
+   "items": [
+    "تخطيط لعرض JSX",
+    "عبر c.render",
+    "وبلا ضبط يدوي للمصيِّر"
+   ],
+   "narration": "يتيح عارض JSX إعداد التخطيط عند عرض JSX بالدالة c.render، بلا حاجة إلى ضبط مصيِّر في كلّ معالج. وهو الطريق الذي يمرّ به التصيير في التطبيقات التي تبني صفحات كاملة.",
+   "duration": 15.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-jsxr-p02",
+   "kicker": "الاستخدام",
+   "title": "الاستخدام",
+   "title_en": "Usage",
+   "items": [
+    "jsxRenderer من hono/jsx",
+    "ثم الوسيط",
+    "c.render في المعالج"
+   ],
+   "narration": "تستورد jsxRenderer من hono/jsx وتطبّقه، فتصير الدالة c.render متاحة في المعالجات. وتُرجع الصفحة بالتخطيط المحدّد، والوسيط يضيف الترويسات ونوع المستند نيابةً عنك.",
+   "duration": 12.44,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-jsxr-p03",
+   "kicker": "الخيارات",
+   "title": "نوع المستند والبثّ",
+   "title_en": "DocType and stream",
+   "items": [
+    "docType للتحكّم",
+    "stream للبثّ",
+    "وترويسات قابلة للتخصيص"
+   ],
+   "narration": "يتحكّم خيار نوع المستند في إضافة السطر الأوّل أو إلغائه، أو في قيمته. وخيار البثّ يحوّل العرض إلى استجابة متدفّقة، إمّا صحيحًا أو سجلًّا يخصّص الترويسات. والافتراضي عرض عادي بلا بثّ.",
+   "duration": 16.22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-jsxr-p04",
+   "kicker": "دوال",
+   "title": "خيارات الدوال",
+   "title_en": "Function-based options",
+   "items": [
+    "دالة تستقبل السياق",
+    "فتضبط الخيارات ديناميًّا",
+    "كتعطيل البثّ في SSG"
+   ],
+   "narration": "يمكن تمرير دالة تستقبل السياق بدل كائن خيارات ثابت، فتضبط الخيارات بحسب الطلب. ومن أمثلة الصفحة تعطيل البثّ في توليد المواقع الثابتة حين يعمل التطبيق داخل سياق التوليد.",
+   "duration": 14.96,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-jsxr-p05",
+   "kicker": "التخطيط",
+   "title": "التخطيطات المتداخلة",
+   "title_en": "Nested layouts",
+   "items": [
+    "Layout للتعشيش",
+    "useRequestContext للسياق",
+    "فتُبنى الصفحة طبقات"
+   ],
+   "narration": "مكوّن التخطيط يتيح تعشيش التخطيطات، فيُرسم إطار داخل إطار. ومع الدالة useRequestContext تصل المكوّنات إلى السياق داخل التخطيط، فتبني الصفحة على طبقات بلا تمرير يدوي.",
+   "duration": 13.7,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hono-jsxr-p06",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "البرمجية الوسيطة JWK Auth",
+   "title_en": "JWK Auth Middleware",
+   "byline": "الصفحة التالية · البرمجية الوسيطة JWK Auth",
+   "url": "/book/hono/middleware-builtin/jwk/",
+   "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+   "narration": "ثم ننتقل إلى مصادقة JWK.",
+   "duration": 5.3,
+   "reveal_at": "auto"
+  }
+ ]
+}
