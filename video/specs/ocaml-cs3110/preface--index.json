@@ -1,121 +1,121 @@
 {
- "id": "ocaml-cs3110/preface",
- "book": "ocaml-cs3110",
- "title": "Preface (تصدير)",
- "head_left": "Programming in OCaml (البرمجة الوظيفية)",
- "head_right": "Preface (تصدير)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/ocaml-cs3110/preface--index.md",
-  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "ocaml-cs3110-preface-p01",
-   "kicker": "تصدير",
-   "kicker_en": "Preface",
-   "title": "لمن هذا الكتاب",
-   "title_en": "Who this book is for",
-   "items": [
-    "لمن يعرف لغة سائدة ويريد أن يبرمج أفضل",
-    "مقرّر الفصل الثالث في كورنيل",
-    "مقارنات متكرّرة مع Python و Java"
-   ],
-   "narration": "هذا الكتاب يُستخدم في جامعة كورنيل في مقرّر برمجة للفصل الثالث. درس معظم الطلبة فصلًا بلغة Python ثمّ فصلًا بلغة Java، فتُعقد مقارنات متكرّرة معهما. ولا يفترض الكتاب معرفة سابقة بالبرمجة الوظيفية، لكنّه يفترض خبرة بلغة أمرية سائدة وإلمامًا بالرياضيات المتقطّعة.",
-   "duration": 25.6,
-   "reveal_at": "auto"
+  "id": "ocaml-cs3110/preface",
+  "book": "ocaml-cs3110",
+  "title": "Preface (تصدير)",
+  "head_left": "Programming in OCaml (البرمجة الوظيفية)",
+  "head_right": "Preface (تصدير)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
   },
-  {
-   "template": "section",
-   "id": "ocaml-cs3110-preface-p02",
-   "kicker": "الفيديوهات",
-   "kicker_en": "The videos",
-   "title": "مئتا فيديو",
-   "title_en": "Two hundred videos",
-   "items": [
-    "مضمّنة في أرجاء الكتاب",
-    "صُوّرت أثناء الجائحة",
-    "الفيديو يقدّم والكتاب يتوسّع"
-   ],
-   "narration": "ستجد أكثر من مئتي مقطع فيديو مضمّنة في الكتاب. تقدّم الفيديوهات عادةً مقدمة للمادة، ثمّ يتوسّع الكتاب في شرحها. وأُنتجت أثناء الجائحة حين اضطرّ المقرّر إلى أن يصير غير متزامن، ولم ينتجها فريق محترف بل شخص واحد كان يتعلّم أثناء العمل.",
-   "duration": 25.6,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "ocaml-cs3110-preface-p03",
-   "kicker": "الشيفرة",
-   "kicker_en": "The code",
-   "title": "جرّب في الصفحة",
-   "title_en": "Run it in the page",
-   "items": [
-    "شيفرة وناتجها مطبوعان",
-    "شيفرة تُشغَّل في المتصفّح",
-    "والعمل الحقيقي في محرّر وطرفية"
-   ],
-   "narration": "تحتوي صفحات كثيرة شيفرة OCaml مضمّنة، ويظهر ناتجها في الكتاب. ويمكنك تعديل الشيفرة وإعادة تشغيلها بنفسك للتجربة، إمّا في خدمة سحابية أو بخلايا تُحرَّر في الصفحة نفسها. لكنّ هذا للتفاعل مع الكتاب فقط: العمل الحقيقي يكون في محرّر وطرفية.",
-   "duration": 24.4,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/ocaml-cs3110/preface--index.md",
+    "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "ocaml-cs3110-preface-p04",
-   "kicker": "التمارين",
-   "kicker_en": "The exercises",
-   "title": "من نجمة إلى أربع",
-   "title_en": "One star to four",
-   "items": [
-    "في نهاية كل فصل إلا الأول",
-    "النجمة: دقيقة أو دقيقتان",
-    "وأربع نجوم: تحدٍّ يستغرق وقتًا"
-   ],
-   "narration": "في نهاية كل فصل إلا الأول قسم من التمارين موسوم بتقييم للصعوبة: نجمة لتمرين يستغرق دقيقة أو دقيقتين، ونجمتان لتمرين مباشر، وثلاث لأربع لتمرين يتطلّب وقتًا. ويرجو المؤلّف ألّا تنشر حلولك في مكان عام يجدها فيه محرّك بحث.",
-   "duration": 23.8,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "section",
-   "id": "ocaml-cs3110-preface-p05",
-   "kicker": "التثبيت",
-   "kicker_en": "Installing",
-   "title": "برج لا يقبل الاقتراب",
-   "title_en": "A tower with no shortcuts",
-   "items": [
-    "لمتابعة الأمثلة لا تحتاج تثبيتًا",
-    "وللعمل: OPAM وتبديل ومحرّر",
-    "والخطأ في الأساس يُسقط البناء كلّه"
-   ],
-   "narration": "إذا كانت حاجتك متابعة أمثلة الكتاب فلست مضطرًّا إلى تثبيت شيء. أمّا للعمل فتحتاج بيئة Unix، ومدير حزم OCaml، وتبديلًا فيه المصرّف، ومحرّرًا بدعم اللغة. ويحذّر الكتاب أنّ الاقتراب لا يكفي: نحن نثبّت برجًا يبني كل مستوى فيه على ما قبله، فإن لم يكن الأساس متينًا سقط البناء كلّه.",
-   "duration": 30.6,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "ocaml-cs3110-preface-p06",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "برمجة أفضل عبر OCaml",
-   "title_en": "Better Programming Through OCaml",
-   "byline": "برمجة أفضل عبر OCaml",
-   "url": "/book/ocaml-cs3110/intro/index/",
-   "note": "Cornell CS 3110 (CC BY-NC-ND 4.0)",
-   "narration": "في الصفحة التالية نبدأ من السؤال: لماذا OCaml، وما الذي تكسبه من برمجة أفضل؟",
-   "reveal_at": "auto",
-   "duration": 14
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "ocaml-cs3110-preface-p01",
+      "kicker": "تصدير",
+      "kicker_en": "Preface",
+      "title": "لمن هذا الكتاب",
+      "title_en": "Who this book is for",
+      "items": [
+        "لمن يعرف لغة سائدة ويريد أن يبرمج أفضل",
+        "مقرّر الفصل الثالث في كورنيل",
+        "مقارنات متكرّرة مع Python و Java"
+      ],
+      "narration": "هذا الكتاب يُستخدم في جامعة كورنيل في مقرّر برمجة للفصل الثالث. درس معظم الطلبة فصلًا بلغة Python ثمّ فصلًا بلغة Java، فتُعقد مقارنات متكرّرة معهما. ولا يفترض الكتاب معرفة سابقة بالبرمجة الوظيفية، لكنّه يفترض خبرة بلغة أمرية سائدة وإلمامًا بالرياضيات المتقطّعة.",
+      "duration": 25.6,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "ocaml-cs3110-preface-p02",
+      "kicker": "الفيديوهات",
+      "kicker_en": "The videos",
+      "title": "مئتا فيديو",
+      "title_en": "Two hundred videos",
+      "items": [
+        "مضمّنة في أرجاء الكتاب",
+        "صُوّرت أثناء الجائحة",
+        "الفيديو يقدّم والكتاب يتوسّع"
+      ],
+      "narration": "ستجد أكثر من مئتي مقطع فيديو مضمّنة في الكتاب. تقدّم الفيديوهات عادةً مقدمة للمادة، ثمّ يتوسّع الكتاب في شرحها. وأُنتجت أثناء الجائحة حين اضطرّ المقرّر إلى أن يصير غير متزامن، ولم ينتجها فريق محترف بل شخص واحد كان يتعلّم أثناء العمل.",
+      "duration": 25.6,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "ocaml-cs3110-preface-p03",
+      "kicker": "الشيفرة",
+      "kicker_en": "The code",
+      "title": "جرّب في الصفحة",
+      "title_en": "Run it in the page",
+      "items": [
+        "شيفرة وناتجها مطبوعان",
+        "شيفرة تُشغَّل في المتصفّح",
+        "والعمل الحقيقي في محرّر وطرفية"
+      ],
+      "narration": "تحتوي صفحات كثيرة شيفرة OCaml مضمّنة، ويظهر ناتجها في الكتاب. ويمكنك تعديل الشيفرة وإعادة تشغيلها بنفسك للتجربة، إمّا في خدمة سحابية أو بخلايا تُحرَّر في الصفحة نفسها. لكنّ هذا للتفاعل مع الكتاب فقط: العمل الحقيقي يكون في محرّر وطرفية.",
+      "duration": 24.4,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "ocaml-cs3110-preface-p04",
+      "kicker": "التمارين",
+      "kicker_en": "The exercises",
+      "title": "من نجمة إلى أربع",
+      "title_en": "One star to four",
+      "items": [
+        "في نهاية كل فصل إلا الأول",
+        "النجمة: دقيقة أو دقيقتان",
+        "وأربع نجوم: تحدٍّ يستغرق وقتًا"
+      ],
+      "narration": "في نهاية كل فصل إلا الأول قسم من التمارين موسوم بتقييم للصعوبة: نجمة لتمرين يستغرق دقيقة أو دقيقتين، ونجمتان لتمرين مباشر، وثلاث لأربع لتمرين يتطلّب وقتًا. ويرجو المؤلّف ألّا تنشر حلولك في مكان عام يجدها فيه محرّك بحث.",
+      "duration": 23.8,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "ocaml-cs3110-preface-p05",
+      "kicker": "التثبيت",
+      "kicker_en": "Installing",
+      "title": "برج لا يقبل الاقتراب",
+      "title_en": "A tower with no shortcuts",
+      "items": [
+        "لمتابعة الأمثلة لا تحتاج تثبيتًا",
+        "وللعمل: OPAM وتبديل ومحرّر",
+        "والخطأ في الأساس يُسقط البناء كلّه"
+      ],
+      "narration": "إذا كانت حاجتك متابعة أمثلة الكتاب فلست مضطرًّا إلى تثبيت شيء. أمّا للعمل فتحتاج بيئة Unix، ومدير حزم OCaml، وتبديلًا فيه المصرّف، ومحرّرًا بدعم اللغة. ويحذّر الكتاب أنّ الاقتراب لا يكفي: نحن نثبّت برجًا يبني كل مستوى فيه على ما قبله، فإن لم يكن الأساس متينًا سقط البناء كلّه.",
+      "duration": 30.6,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "ocaml-cs3110-preface-p06",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "برمجة أفضل عبر OCaml",
+      "title_en": "Better Programming Through OCaml",
+      "byline": "برمجة أفضل عبر OCaml",
+      "url": "/book/ocaml-cs3110/intro/index/",
+      "note": "Cornell CS 3110 (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية · (CC BY-NC-ND 4.0)",
+      "narration": "في الصفحة التالية نبدأ من السؤال: لماذا OCaml، وما الذي تكسبه من برمجة أفضل؟",
+      "reveal_at": "auto",
+      "duration": 14
+    }
+  ]
 }
