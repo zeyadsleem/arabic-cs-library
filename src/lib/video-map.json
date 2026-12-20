@@ -1624,6 +1624,56 @@
       "sha256": "9e1ca45df8e2fa8e0b6f6543647647454cab045b67135fb7c7d344359435eeb3",
       "added": "2026-12-20"
     },
+    "/book/hello-algo/chapter_dynamic_programming/index/": {
+      "label": "الفصل الرابع عشر · البرمجة الديناميكية",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_dynamic_programming--index.mp4",
+      "poster": "/media/hello-algo/chapter_dynamic_programming--index-poster.jpg",
+      "captions": "/media/hello-algo/chapter_dynamic_programming--index.ar.vtt",
+      "duration": "1:59",
+      "bytes": 2728565,
+      "sha256": "c7af659e1bdca3fd0f7c1c1943030f5d9095797e3464b4421be6fb725523e8bf",
+      "added": "2026-12-20"
+    },
+    "/book/hello-algo/chapter_dynamic_programming/intro_to_dynamic_programming/": {
+      "label": "الفصل الرابع عشر · مقدمة في البرمجة الديناميكية",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_dynamic_programming--intro_to_dynamic_programming.mp4",
+      "poster": "/media/hello-algo/chapter_dynamic_programming--intro_to_dynamic_programming-poster.jpg",
+      "captions": "/media/hello-algo/chapter_dynamic_programming--intro_to_dynamic_programming.ar.vtt",
+      "duration": "2:54",
+      "bytes": 3772918,
+      "sha256": "a5f0137f9e1f994dd2963605d7a1b041f5f9eaad4a25b297eed0ce331e7efd6f",
+      "added": "2026-12-20"
+    },
+    "/book/hello-algo/chapter_dynamic_programming/dp_problem_features/": {
+      "label": "الفصل الرابع عشر · خصائص مسائل البرمجة الديناميكية",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_dynamic_programming--dp_problem_features.mp4",
+      "poster": "/media/hello-algo/chapter_dynamic_programming--dp_problem_features-poster.jpg",
+      "captions": "/media/hello-algo/chapter_dynamic_programming--dp_problem_features.ar.vtt",
+      "duration": "3:03",
+      "bytes": 4151354,
+      "sha256": "af1e7c0d27678c3f7f486fee9784b1f3c85c5a03fb116ef620c57c4589538eaa",
+      "added": "2026-12-20"
+    },
+    "/book/hello-algo/chapter_dynamic_programming/dp_solution_pipeline/": {
+      "label": "الفصل الرابع عشر · منهج حل مسائل البرمجة الديناميكية",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_dynamic_programming--dp_solution_pipeline.mp4",
+      "poster": "/media/hello-algo/chapter_dynamic_programming--dp_solution_pipeline-poster.jpg",
+      "captions": "/media/hello-algo/chapter_dynamic_programming--dp_solution_pipeline.ar.vtt",
+      "duration": "3:20",
+      "bytes": 4231416,
+      "sha256": "85332ef6d5625e6530868d392e3c9d7aff5c3d63533417a9b875ace13c40ea86",
+      "added": "2026-12-20"
+    },
+    "/book/hello-algo/chapter_dynamic_programming/knapsack_problem/": {
+      "label": "الفصل الرابع عشر · مشكلة الحقيبة 0-1",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_dynamic_programming--knapsack_problem.mp4",
+      "poster": "/media/hello-algo/chapter_dynamic_programming--knapsack_problem-poster.jpg",
+      "captions": "/media/hello-algo/chapter_dynamic_programming--knapsack_problem.ar.vtt",
+      "duration": "2:43",
+      "bytes": 3608436,
+      "sha256": "d98059eac3a175a44ebecf7f3f8ef778a0927b58e31347ada23aa00b9932c495",
+      "added": "2026-12-20"
+    },
     "/book/hello-algo/chapter_graph/graph_operations/": {
       "label": "الفصل التاسع · العمليات الأساسية على الرسوم البيانية",
       "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_graph--graph_operations.mp4",
