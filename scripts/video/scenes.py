@@ -445,6 +445,15 @@ def note_blocks(text: str):
     return credit, licence, uri
 
 
+# Every licence identifier is an atom, not just the URI. A card carries the same identifier
+# twice - "CC BY-NC-ND 4.0 for the text / MIT for the code" near the start and "(CC BY-NC-ND
+# 4.0)" at the end - and on Crafting Interpreters ch26 the second one broke: line one ended
+# "(CC BY-NC-ND" and line two was "4.0)". The URI was the one we saw break first, not the
+# only thing of its class.
+LICENCE_RE = re.compile(r"(?:CC\s+BY(?:[\s-](?:NC|SA|ND))*\s+\d\.\d"
+                        r"|creativecommons\.org/\S+|https?://\S+)")
+
+
 def _words(text):
     """Nowrap word units, with a separator kept interior to the unit around it.
 
@@ -454,6 +463,9 @@ def _words(text):
     break - and the URI is not in this flow at all, it is an atom in its own block.
     """
     text = text or ""
+    # A licence name's spaces are no-break spaces, so the name is one token and travels as
+    # one unit; the URI is the same idea and comes out of the same rule.
+    text = LICENCE_RE.sub(lambda m: m.group(0).replace(" ", "\u00a0"), text)
     for phrase in NOTE_GLUE:
         text = text.replace(phrase, phrase.replace(" ", "\u00a0"))
     tokens = text.split("\u00a0\u00a0\u00a0")
@@ -468,8 +480,16 @@ def _words(text):
             continue
         units.append(tok)
         i += 1
-    return " ".join('<span style="white-space:nowrap">%s</span>' % esc_isolated(u)
-                    for u in units if u)
+    out = []
+    for unit in units:
+        if not unit:
+            continue
+        if LICENCE_RE.search(unit.replace("\u00a0", " ")):
+            out.append('<span data-note-atom="licence" style="white-space:nowrap">%s</span>'
+                       % esc_isolated(unit))
+        else:
+            out.append('<span style="white-space:nowrap">%s</span>' % esc_isolated(unit))
+    return " ".join(out)
 
 
 def note_segments(text: str) -> str:
@@ -487,7 +507,8 @@ def note_segments(text: str) -> str:
                    % _words(credit))
     if licence or uri:
         glue = _words(licence) if licence else ""
-        atom = ('<span style="white-space:nowrap;direction:ltr;unicode-bidi:isolate">%s</span>'
+        atom = ('<span data-note-atom="licence" '
+                'style="white-space:nowrap;direction:ltr;unicode-bidi:isolate">%s</span>'
                 % esc_isolated(uri)) if uri else ""
         out.append('<div style="width:1500px;margin-inline-start:auto;text-align:right;'
                    'margin-top:6px">%s%s</div>' % (glue + (" " if glue and atom else ""), atom))

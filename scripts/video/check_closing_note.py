@@ -98,55 +98,44 @@ def note_uri(note):
     return found
 
 
-URI_PROBE = """<script>
+ATOM_PROBE = """<script>
 (function(){
-  var uri = %s;
-  var ISO = /[\u2066\u2067\u2068\u2069]/g;
-  var out = {"atom": false, "nowrap": false, "fits": false, "w": 0, "box": 0};
-  var all = document.querySelectorAll("*");
-  for (var i = 0; i < all.length; i++) {
-    var el = all[i];
-    if (el.children.length !== 0) { continue; }
-    var text = (el.textContent || "").replace(ISO, "").trim();
-    if (text !== uri) { continue; }
-    out.atom = true;
-    out.nowrap = getComputedStyle(el).whiteSpace === "nowrap";
+  var out = [];
+  var els = document.querySelectorAll("[data-note-atom]");
+  for (var i = 0; i < els.length; i++) {
+    var el = els[i];
     var w = el.getBoundingClientRect().width;
     var box = el.parentElement ? el.parentElement.clientWidth : 0;
-    out.w = Math.round(w);
-    out.box = box;
-    out.fits = box > 0 && w <= box + 0.5;
-    break;
+    out.push({text: (el.textContent || "").trim().slice(0, 60),
+              nowrap: getComputedStyle(el).whiteSpace === "nowrap",
+              fits: box > 0 && w <= box + 0.5,
+              w: Math.round(w), box: box});
   }
-  document.documentElement.setAttribute("data-uriprobe", JSON.stringify(out));
+  document.documentElement.setAttribute("data-atoms", JSON.stringify(out));
 })();
 </script>"""
 
 
-def uri_atom(html_path, uri):
-    """Whether the URI is drawn as one nowrap atom that fits its own box.
+def note_atoms(html_path):
+    """Every licence identifier the note marks, with whether it can break.
 
-    Two conditions make a split impossible, and both are read at render time: the element
-    that holds the URI computes to white-space: nowrap, and its laid-out width is no wider
-    than its containing block. A nowrap run narrower than its box has nowhere to break.
-
-    This replaces three detectors that all failed on the v4 frame that draws the URI in two
-    pieces: a split leaves no reliable trace in the pixels - no hyphen at the edge, one line
-    box, and a reference width in a coordinate space the check does not control - so the
-    check asserts the precondition instead of looking for the symptom.
+    The URI was the first identifier we saw break, not the only one of its class: on
+    Crafting Interpreters ch26 line one ended "(CC BY-NC-ND" and line two was "4.0)", with
+    the URI whole and no separator at an edge - all five earlier tests passed a wrong card.
+    So the rule is every licence identifier, and the test is the same shape as the URI's:
+    the element computes to nowrap and is no wider than its containing block. A nowrap run
+    narrower than its box has nowhere to break.
     """
-    if not uri:
-        return None
     html = open(html_path, encoding="utf-8").read()
-    page = html.replace("</body>", URI_PROBE % json.dumps(uri) + "</body>")
-    tmp = html_path + ".uriprobe.html"
+    page = html.replace("</body>", ATOM_PROBE + "</body>")
+    tmp = html_path + ".atomprobe.html"
     open(tmp, "w", encoding="utf-8").write(page)
     res = render._chrome(["--dump-dom", "--virtual-time-budget=4000",
                           "--window-size=%d,%d" % render.STAGE, "file://" + tmp])
-    match = re.search(r'data-uriprobe="([^"]*)"', res.stdout)
+    match = re.search(r'data-atoms="([^"]*)"', res.stdout)
     if not match:
         return None
-    raw = match.group(1).replace("&quot;", '"').replace("&amp;", "&")
+    raw = match.group(1).replace("&quot;", '"').replace("&amp;", "&").replace("&#39;", "'")
     try:
         return json.loads(raw)
     except ValueError:
@@ -255,22 +244,24 @@ def main(argv=None):
             uri = note_uri(note or "")
         except (OSError, ValueError):
             uri = None
-        if uri:
-            html = os.path.join(work, "card-A.html")
-            probe = uri_atom(html, uri) if os.path.exists(html) else None
-            detail["uri"] = probe
-            if probe is None:
-                ok, why = False, "the licence URI could not be measured on the rendered card"
-            elif not probe.get("atom"):
-                ok, why = False, ("the licence URI is not its own atom - no element holds it "
-                                  "alone - so a break inside it cannot be ruled out")
-            elif not probe.get("nowrap"):
-                ok, why = False, ("the licence URI does not compute to nowrap, so the browser "
-                                  "may break it: a reader who copies it gets a 404")
-            elif not probe.get("fits"):
-                ok, why = False, ("the licence URI is %dpx wide in a %dpx box, so it has to "
-                                  "break: a reader who copies it gets a 404"
-                                  % (probe.get("w", 0), probe.get("box", 0)))
+        html = os.path.join(work, "card-A.html")
+        if os.path.exists(html):
+            atoms = note_atoms(html)
+            detail["atoms"] = atoms
+            if atoms is None:
+                ok, why = False, "the note's licence identifiers could not be measured"
+            else:
+                for atom in atoms:
+                    if not atom.get("nowrap"):
+                        ok, why = False, ("licence identifier %r does not compute to nowrap, "
+                                          "so it may break" % atom.get("text"))
+                        break
+                    if not atom.get("fits"):
+                        ok, why = False, ("licence identifier %r is %dpx wide in a %dpx box, "
+                                          "so it has to break" % (atom.get("text"),
+                                                                  atom.get("w", 0),
+                                                                  atom.get("box", 0)))
+                        break
         if not ok:
             bad.append({"spec": path, "why": why, **detail})
     for b in bad:
