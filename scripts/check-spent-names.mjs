@@ -27,6 +27,12 @@
  *
  * No network and no item listing: this runs when the archive is unreachable.
  *
+ * Known limitation, recorded 20 Dec 2026: the check keys on the object's NAME, so it
+ * cannot tell a row pointing at the superseded bytes from a row pointing at a newer
+ * file uploaded later under the same name. It should assert the bytes. Until it does,
+ * a reused name is recorded as withdrawn with the reuse written into its reason, which
+ * frees the name and leaves the bytes claim standing.
+ *
  * Usage: node scripts/check-spent-names.mjs [--json]
  */
 import { readFileSync } from 'node:fs';
