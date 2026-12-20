@@ -1152,6 +1152,19 @@ def main(argv=None):
 
     pending = [g for g in GATE_NAMES if g not in gates]
     failures = {k: v for k, v in gates.items() if v}
+    # A build whose gates failed does not deliver. --allow-fail relaxes the exit code
+    # and nothing else, so until now a failing build dropped its mp4 into the delivered
+    # directory, reported status: fail, and the next build refused to start because the
+    # guard found a delivered file disagreeing with the spec - the guard was right and
+    # the file was in the wrong place. The film is staged beside it under a name the
+    # guard does not look for, because a builder needs the file to see what went wrong:
+    # the wide code line, the clipped card, the wrong head (main, 20 Dec 2026).
+    if failures and os.path.exists(video_path):
+        staged = video_path[:-4] + ".failed.mp4"
+        os.replace(video_path, staged)
+        print(f"gate failure: the film is staged at {os.path.basename(staged)}, "
+              f"not delivered; the report is {os.path.basename(report_path)}", flush=True)
+        video_path = staged
     report = dict(previous)
     report.update({
         "spec": args.spec,
