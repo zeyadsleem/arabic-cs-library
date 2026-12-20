@@ -1,0 +1,108 @@
+{
+ "id": "kinney/full-stack-typescript--type-safe-asynchronous-route-handlers-with-express",
+ "book": "kinney",
+ "title": "Type Safe Asynchronous Route Handlers (معالجات المسارات غير المتزامنة الآمنة الأنواع)",
+ "head_left": "Full Stack TypeScript (TypeScript للويب الكامل)",
+ "head_right": "Type Safe Asynchronous Route Handlers",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/full-stack-typescript--type-safe-asynchronous-route-handlers-with-express.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-type-safe-asynchronous-route-handlers-with-express-p01",
+   "kicker": "المشكلة",
+   "kicker_en": "The problem",
+   "title": "الوعد المرفوض",
+   "title_en": "A rejected promise",
+   "narration": "Express لا يتعامل مع الوعود أصلًا: إن رفض معالج غير متزامن وعده، فلا يصل الخطأ إلى وسيط الأخطاء، ويبقى الطلب معلّقًا بلا استجابة. وهذا خطأ صامت لا يظهر في السجلّ، ولهذا يلزم غلاف يحوّل الرفض إلى نداء للدالة التالية.",
+   "reveal_at": "auto",
+   "duration": 19.5,
+   "items": [
+    "Express لا يعرف الوعود",
+    "فالرفض لا يصل إلى معالج الأخطاء",
+    "والطلب يتعلّق"
+   ]
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-type-safe-asynchronous-route-handlers-with-express-p02",
+   "kicker": "الغلاف",
+   "kicker_en": "The wrapper",
+   "title": "التقط ومرّر",
+   "title_en": "Catch and pass",
+   "narration": "الغلاف دالة تأخذ معالجًا غير متزامن وتعيد معالجًا عاديًّا: تنفّذ الأول وتلتقط وعده، فإن رُفض تمرّر الخطأ إلى الدالة التالية. فيصل الخطأ إلى وسيط الأخطاء كما لو كان متزامنًا، ويُصاغ هناك مرة واحدة.",
+   "reveal_at": "auto",
+   "duration": 16.5,
+   "items": [
+    "غلاف يأخذ المعالج",
+    "وينتظر وعده",
+    "ويمرّر أي رفض إلى التالي"
+   ]
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-type-safe-asynchronous-route-handlers-with-express-p03",
+   "kicker": "الأنواع",
+   "kicker_en": "The types",
+   "title": "النوع يمرّ",
+   "title_en": "The type carries through",
+   "narration": "الغلاف عامّ في أنواع الطلب والاستجابة، فيصل النوع إلى المعالج الداخلي بلا تحويل يدوي. فتحصل على أمان النوع وأمان الأخطاء معًا: المترجم يعرف شكل الطلب، ومعالج الأخطاء يعرف كل رفض. وهذا ما يجعل الغلاف يستحق سطرًا في المشروع.",
+   "reveal_at": "auto",
+   "duration": 19.0,
+   "items": [
+    "الغلاف عامّ في أنواع الطلب",
+    "فيصل النوع إلى المعالج",
+    "بلا تحويل يدوي"
+   ]
+  },
+  {
+   "template": "takeaway",
+   "id": "kinney-full-stack-typescript-type-safe-asynchronous-route-handlers-with-express-p04",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "غلّف كل معالج",
+   "title_en": "Wrap every handler",
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "الرفض لا يصل وحده",
+    "وغلاف يمرّره إلى التالي",
+    "والأنواع تعبر"
+   ],
+   "narration": "الخلاصة: Express لا يمرّر رفض الوعود إلى معالج الأخطاء، فالطلب يتعلّق والخطأ يضيع. والغلاف الآمن الأنواع يلتقط الرفض ويمرّره إلى الدالة التالية، ويحفظ أنواع الطلب والاستجابة. فيصير كل معالج غير متزامن محميًّا.",
+   "reveal_at": "auto",
+   "duration": 16.0
+  },
+  {
+   "template": "closing",
+   "id": "kinney-full-stack-typescript-type-safe-asynchronous-route-handlers-with-express-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تحديد أنواع الترويسات وملفات تعريف الارتباط",
+   "title_en": "Typing Headers and Cookies",
+   "title_px": 78,
+   "byline": "القسم التالي · تحديد أنواع الترويسات وملفات تعريف الارتباط",
+   "url": "/book/kinney/full-stack-typescript/typing-headers-and-cookies-in-express/",
+   "note": "Full Stack TypeScript — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي تحديد أنواع الترويسات وملفات تعريف الارتباط.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ]
+}

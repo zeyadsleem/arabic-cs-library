@@ -1,0 +1,108 @@
+{
+ "id": "kinney/full-stack-typescript--prisma-trpc",
+ "book": "kinney",
+ "title": "Generate tRPC with Prisma (توليد tRPC من Prisma)",
+ "head_left": "Full Stack TypeScript (TypeScript للويب الكامل)",
+ "head_right": "Generate tRPC with Prisma",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/full-stack-typescript--prisma-trpc.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-prisma-trpc-p01",
+   "kicker": "المولّد",
+   "kicker_en": "The generator",
+   "title": "موجّه من المخطط",
+   "title_en": "A router from the schema",
+   "narration": "بعد توليد المخططات يأتي توليد الموجّه. مولّد آخر يُضاف إلى إعداد Prisma ينتج موجّه tRPC من النماذج، فتصير لكل نموذج إجراءات قراءة وكتابة بلا كتابة يدوية. والمكسب وقت، والخطر أن يتضخّم الموجّه بما لا تحتاجه.",
+   "reveal_at": "auto",
+   "duration": 17.5,
+   "items": [
+    "مولّد آخر في الإعداد",
+    "وينتج موجّه tRPC",
+    "من نماذج Prisma"
+   ]
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-prisma-trpc-p02",
+   "kicker": "الخيارات",
+   "kicker_en": "The options",
+   "title": "ماذا يُولَّد",
+   "title_en": "What comes out",
+   "narration": "للمولّد خيارات تحدّد ما يُنتج: هل يولّد مخططات Zod معه، وهل يولّد وسيطًا، وأين مسار السياق وخيارات tRPC. فالاختيار ليس تفصيلًا: توليد الوسيط مثلًا يضيف طبقة قد تكون عندك بالفعل. فاقرأ الخيارات قبل أن تُشغّل المولّد.",
+   "reveal_at": "auto",
+   "duration": 18.0,
+   "items": [
+    "مع المخططات أو بدونها",
+    "ومع وسيط أو بدونه",
+    "ومسارات السياق تُحدَّد"
+   ]
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-prisma-trpc-p03",
+   "kicker": "الحدّ",
+   "kicker_en": "The limit",
+   "title": "ما لا يعرفه المولّد",
+   "title_en": "What the generator cannot know",
+   "narration": "المولّد يعرف شكل البيانات لا سياستها: من يقرأ ومن يكتب وما يُسجَّل. فهذه تُكتب في الوسيط والسياق، لا تُولَّد. ومن سلّم المولّد قراراته حصل على واجهة تعمل ولا تحمي. فالتوليد يوفّر الكتابة لا التفكير.",
+   "reveal_at": "auto",
+   "duration": 17.0,
+   "items": [
+    "الشكل يولَّد",
+    "والسياسة تُكتب",
+    "فلا تسلّم المولّد قراراتك"
+   ]
+  },
+  {
+   "template": "takeaway",
+   "id": "kinney-full-stack-typescript-prisma-trpc-p04",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "ولّد الموجّه",
+   "title_en": "Generate the router",
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "من نماذج Prisma",
+    "بخيارات صريحة",
+    "والسياسة تُكتب بعد"
+   ],
+   "narration": "الخلاصة: مولّد prisma-tRPC ينتج موجّه tRPC من نماذج Prisma، فيوفّر كتابة الإجراءات المتكرّرة. وخياراته تحدّد ما يُولَّد، والسياسة تبقى مكتوبة بيدك في الوسيط والسياق. فالمولّد يبدأ العمل ولا ينهيه.",
+   "reveal_at": "auto",
+   "duration": 14.5
+  },
+  {
+   "template": "closing",
+   "id": "kinney-full-stack-typescript-prisma-trpc-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "بناء واجهة برمجية مع Express Zod API",
+   "title_en": "Express Zod API",
+   "title_px": 78,
+   "byline": "القسم التالي · بناء واجهة برمجية مع Express Zod API",
+   "url": "/book/kinney/full-stack-typescript/express-zod-api/",
+   "note": "Full Stack TypeScript — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي بناء واجهة برمجية مع Express Zod API.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ]
+}

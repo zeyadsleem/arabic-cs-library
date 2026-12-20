@@ -1,0 +1,108 @@
+{
+ "id": "kinney/testing--unhappy-path",
+ "book": "kinney",
+ "title": "The Unhappy Path (المسار غير السعيد)",
+ "head_left": "Introduction to Testing (مدخل إلى الاختبارات)",
+ "head_right": "The Unhappy Path",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/testing--unhappy-path.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-testing-unhappy-path-p01",
+   "kicker": "التعريف",
+   "kicker_en": "The definition",
+   "title": "حين تسوء الأمور",
+   "title_en": "When things go wrong",
+   "narration": "المسار السعيد هو السيناريو الذي يعمل فيه كل شيء كما هو متوقّع: المدخلات صالحة والظروف مثالية. والمسار غير السعيد يختبر ما يحدث حين تسوء الأمور: مدخلات غير صالحة أو عمليات فاشلة أو ظروف غير متوقّعة. فالأول يثبت أن الميزة تعمل، والثاني يثبت أنها لا تنهار.",
+   "reveal_at": "auto",
+   "duration": 22.5,
+   "items": [
+    "المسار السعيد كل شيء يعمل",
+    "والمسار غير السعيد حين تسوء",
+    "فاختباراته تفحص الفشل"
+   ]
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-unhappy-path-p02",
+   "kicker": "لماذا",
+   "kicker_en": "Why",
+   "title": "أربعة أسباب",
+   "title_en": "Four reasons",
+   "narration": "أربعة أسباب: المتانة، لأن اختبار الظروف غير الطبيعية يكشف ما ينكسر في العالم الحقيقي. ومعالجة الأخطاء، بالتحقق من أن الشيفرة ترمي الأخطاء وتلتقطها صحيحًا. والأمان، لأن الحالات الحدّية قد تكشف ثغرات. وتجربة المستخدم، لأن الرسالة عند الفشل جزء من المنتج.",
+   "reveal_at": "auto",
+   "duration": 20.0,
+   "items": [
+    "المتانة",
+    "ومعالجة الأخطاء",
+    "والأمان وتجربة المستخدم"
+   ]
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-unhappy-path-p03",
+   "kicker": "الأدوات",
+   "kicker_en": "The tools",
+   "title": "ما يقدّمه الإطار",
+   "title_en": "What the framework offers",
+   "narration": "يوفّر إطار الاختبارات أدوات متنوّعة لهذه السيناريوهات: محاكاة الاعتماديات لترجع أخطاء، ودوال مساعدة للتحقق من الرمي والرفض، وإعدادات للمهلات وإعادة المحاولة. فالمهم أن تعرف أن الفشل قابل للتمثيل في الاختبار لا أن تنتظره في الإنتاج.",
+   "reveal_at": "auto",
+   "duration": 17.5,
+   "items": [
+    "محاكاة الفشل",
+    "ودوال مساعدة للحالات",
+    "ومحاولات إعادة"
+   ]
+  },
+  {
+   "template": "takeaway",
+   "id": "kinney-testing-unhappy-path-p04",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "اختبر الفشل",
+   "title_en": "Test the failure",
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "المسار السعيد نصف الصورة",
+    "والفشل يُختبر صريحًا",
+    "بمحاكاة ومساعدات"
+   ],
+   "narration": "الخلاصة: اختبار المسار غير السعيد يفحص ما يحدث حين تسوء الأمور، وهو نصف الصورة الذي يُنسى. وأسبابه المتانة والأمان وتجربة المستخدم. والإطار يعطي أدوات لتمثيل الفشل صريحًا في الاختبار.",
+   "reveal_at": "auto",
+   "duration": 14.5
+  },
+  {
+   "template": "closing",
+   "id": "kinney-testing-unhappy-path-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "اختبار الحالات الحدّية",
+   "title_en": "Testing Edge Cases",
+   "title_px": 78,
+   "byline": "القسم التالي · اختبار الحالات الحدّية",
+   "url": "/book/kinney/testing/error-handling-and-edge-case-testing/",
+   "note": "Introduction to Testing — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي اختبار الحالات الحدّية.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ]
+}

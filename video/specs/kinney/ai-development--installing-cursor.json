@@ -1,0 +1,108 @@
+{
+ "id": "kinney/ai-development--installing-cursor",
+ "book": "kinney",
+ "title": "Installation and Configuration (التثبيت والإعداد)",
+ "head_left": "Developing with AI Tools (التطوير بأدوات الذكاء الاصطناعي)",
+ "head_right": "Installation and Configuration",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development--installing-cursor.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-ai-development-installing-cursor-p01",
+   "kicker": "المحرّر",
+   "kicker_en": "The editor",
+   "title": "وكيل مدمج",
+   "title_en": "An agent built in",
+   "narration": "أسهل شرح لـ Cursor أنه محرّر شيفرة له وكيل مدمج في سير العمل. والتحديث المهمّ أن المحرّر لم يعد المنتج كله: ففيه وكلاء سحابيون وأتمتات ووكلاء فرعيون ومهارات. فالشيء الجديد الذي تتعلّمه هو سير عمل الوكيل لا المحرّر.",
+   "reveal_at": "auto",
+   "duration": 19.0,
+   "items": [
+    "محرّر شيفرة بوكيل مدمج",
+    "والمنتج أكبر من المحرّر",
+    "فسير العمل هو الجديد"
+   ]
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-installing-cursor-p02",
+   "kicker": "البداية",
+   "kicker_en": "Getting started",
+   "title": "سطح المكتب أولًا",
+   "title_en": "Desktop first",
+   "narration": "ابدأ بتطبيق سطح المكتب، لأن حلقة التغذية الراجعة اليومية أقوى هناك. وأثناء التهيئة يستورد الإضافات والإعدادات والاختصارات والسمات من محرّرك السابق. وهذه الهجرة مفيدة: المحرّر مألوف، فتبدأ من حيث كنت ولا تتعلّم محرّرًا جديدًا.",
+   "reveal_at": "auto",
+   "duration": 17.0,
+   "items": [
+    "نزّل التطبيق",
+    "واستورد إعدادات محرّرك السابق",
+    "فلا تتعلّم محرّرًا جديدًا"
+   ]
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-installing-cursor-p03",
+   "kicker": "قبل المستودع",
+   "kicker_en": "Before a real repo",
+   "title": "أربعة قرارات",
+   "title_en": "Four decisions",
+   "narration": "قبل أن تسلّم مستودعًا حقيقيًّا اضبط أربعة: وضع الخصوصية إن كانت الشيفرة مملوكة، والنماذج المسموح بها، والقواعد الشخصية التي تلازمك في كل مستودع مقابل قواعد المستودع في ملفّه، وخوادم الأدوات الموثوقة. والقاعدة أن الشخصي في إعداداتك وسلوك المستودع في المستودع.",
+   "reveal_at": "auto",
+   "duration": 20.0,
+   "items": [
+    "وضع الخصوصية للشيفرة المملوكة",
+    "والقواعد الشخصية مقابل قواعد المستودع",
+    "وخوادم الأدوات صريحة"
+   ]
+  },
+  {
+   "template": "takeaway",
+   "id": "kinney-ai-development-installing-cursor-p04",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "إعداد قبل العمل",
+   "title_en": "Configure before you work",
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "المحرّر بوكيل لا محرّر فقط",
+    "وسطح المكتب أولًا",
+    "والقرارات قبل المستودع"
+   ],
+   "narration": "الخلاصة: Cursor محرّر بوكيل مدمج، والبداية بتطبيق سطح المكتب مع استيراد إعداداتك السابقة. وقبل مستودع حقيقي تُضبط الخصوصية والنماذج والقواعد وخوادم الأدوات. فالإعداد الصحيح قبل العمل يوفّر أخطاء لا تُصلح بعدها.",
+   "reveal_at": "auto",
+   "duration": 15.5
+  },
+  {
+   "template": "closing",
+   "id": "kinney-ai-development-installing-cursor-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التفاعل مع Cursor",
+   "title_en": "Interacting with Cursor",
+   "title_px": 78,
+   "byline": "القسم التالي · التفاعل مع Cursor",
+   "url": "/book/kinney/ai-development/interacting-with-cursor/",
+   "note": "Developing with AI Tools — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي التفاعل مع Cursor.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ]
+}

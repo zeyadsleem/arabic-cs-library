@@ -1,0 +1,108 @@
+{
+ "id": "kinney/storybook--controls",
+ "book": "kinney",
+ "title": "Adding Controls to a Story (إضافة أدوات تحكم إلى قصة)",
+ "head_left": "Building Design Systems in Storybook (بناء أنظمة التصميم في Storybook)",
+ "head_right": "Adding Controls to a Story",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/storybook--controls.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-storybook-controls-p01",
+   "kicker": "المشكلة",
+   "kicker_en": "The problem",
+   "title": "قصص لا تنتهي",
+   "title_en": "A story per case",
+   "narration": "أضفنا أنماطًا للزر في حالته المعطّلة، لكن لا طريقة جيدة لتفعيلها في القصص. ويمكن إضافة قصة لكل متغيّر في حالته المعطّلة، لكن هذا يخرج عن السيطرة سريعًا. فالحلّ أداة تحكم نضبطها من اللوحة بدل تكثير القصص.",
+   "reveal_at": "auto",
+   "duration": 18.0,
+   "items": [
+    "حالة معطّلة تحتاج تجربة",
+    "وقصة لكل حالة تخرج عن السيطرة",
+    "فالحلّ أداة تحكم"
+   ]
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-controls-p02",
+   "kicker": "التعريف",
+   "kicker_en": "Defining it",
+   "title": "نوع الأداة",
+   "title_en": "The control type",
+   "narration": "تُعرَّف الأداة في بيانات القصة: للحالة المعطّلة أداة من نوع منطقي ووصف يظهر في اللوحة. وبهذا صار للقصة متغيّر يمكن تجربته بلا كتابة قصة جديدة. والقيمة أن التصميم يجرّب الحالات كلها من مكان واحد.",
+   "reveal_at": "auto",
+   "duration": 17.0,
+   "items": [
+    "أداة منطقية للحالة",
+    "ووصف يظهر في اللوحة",
+    "في بيانات القصة"
+   ]
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-controls-p03",
+   "kicker": "القيمة الافتراضية",
+   "kicker_en": "The default",
+   "title": "اضبطها مرة",
+   "title_en": "Set it once",
+   "narration": "يمكن أيضًا ضبط القيمة في كل قصة، فتظهر الأداة مضبوطة مسبقًا وتوفّر نقرة عند التجربة. وهذا قرار صغير لكنه يتراكم: قصة تُفتح على الحالة التي تريد فحصها أنفع من قصة تُفتح على الافتراضي دائمًا. والاختيار لك.",
+   "reveal_at": "auto",
+   "duration": 18.0,
+   "items": [
+    "القيمة تُضبط في كل قصة",
+    "فتظهر الأداة مضبوطة",
+    "وتوفّر نقرة"
+   ]
+  },
+  {
+   "template": "takeaway",
+   "id": "kinney-storybook-controls-p04",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "تحكّم لا تكرار",
+   "title_en": "Control, do not repeat",
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "أداة تحكم تغني عن قصص كثيرة",
+    "ونوعها ووصفها في البيانات",
+    "والقيمة الافتراضية توفّر نقرة"
+   ],
+   "narration": "الخلاصة: أدوات التحكم تُعرَّف في بيانات القصة بنوع ووصف، فتُجرَّب الحالات من اللوحة بدل تكثير القصص. ويمكن ضبط القيمة الافتراضية في كل قصة. فالتجربة صارت أرخص، والقصة بقيت واحدة.",
+   "reveal_at": "auto",
+   "duration": 14.5
+  },
+  {
+   "template": "closing",
+   "id": "kinney-storybook-controls-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "إضافة أحجام الأزرار",
+   "title_en": "Adding Button Sizes",
+   "title_px": 78,
+   "byline": "القسم التالي · إضافة أحجام الأزرار",
+   "url": "/book/kinney/storybook/adding-button-sizes-exercise/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي إضافة أحجام الأزرار.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ]
+}

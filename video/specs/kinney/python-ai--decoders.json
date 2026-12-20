@@ -1,0 +1,108 @@
+{
+ "id": "kinney/python-ai--decoders",
+ "book": "kinney",
+ "title": "Decoders and Text Generation (المفكّكات وتوليد النص)",
+ "head_left": "AI Fundamentals with Python (أساسيات الذكاء الاصطناعي بلغة Python)",
+ "head_right": "Decoders and Text Generation",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/python-ai--decoders.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-python-ai-decoders-p01",
+   "kicker": "انحداري",
+   "kicker_en": "Autoregressive",
+   "title": "رمز بعد رمز",
+   "title_en": "Token after token",
+   "narration": "المعماريات المعتمدة على المفكّك فقط تولّد النص انحداريًّا: تتنبّأ بالرمز التالي من السياق السابق، ثم تضيفه إلى السياق وتكرّر. فالنص كله يُبنى رمزًا رمزًا، وفهم ذلك يفسّر كل خيار في التوليد: الطول والتكرار والتوقّف.",
+   "reveal_at": "auto",
+   "duration": 17.0,
+   "items": [
+    "النموذج يتنبّأ بالرمز التالي",
+    "ثم يضيفه إلى السياق",
+    "ويكرّر"
+   ]
+  },
+  {
+   "template": "section",
+   "id": "kinney-python-ai-decoders-p02",
+   "kicker": "النافذة",
+   "kicker_en": "The window",
+   "title": "انتباه سببي",
+   "title_en": "Causal attention",
+   "narration": "قناع الانتباه السببي يجعل النموذج كقارئ رواية بوليسية: يرى كل ما مضى ولا يقلب الصفحة. فعند توليد الرمز التالي تُخفى كل الكلمات المستقبلية، ولا ينتبه النموذج إلا إلى ما أنتجه بالفعل. وهذا هو الفرق بين المفكّك والمشفّر.",
+   "reveal_at": "auto",
+   "duration": 18.5,
+   "items": [
+    "قناع يخفي الكلمات القادمة",
+    "فلا يرى النموذج إلا ما أنتجه",
+    "كقارئ رواية لا يقلب الصفحة"
+   ]
+  },
+  {
+   "template": "section",
+   "id": "kinney-python-ai-decoders-p03",
+   "kicker": "الاختيار",
+   "kicker_en": "The choice",
+   "title": "حتمية أو إبداع",
+   "title_en": "Deterministic or creative",
+   "narration": "طريقة فك الترميز تُختار بحسب الهدف: الجشع والحزمة يعطيان نتيجة حتمية، والاختيار الاحتمالي مع الحرارة يعطي تنوّعًا وإبداعًا. وتُضاف عقوبات التكرار وشروط توقّف صريحة، ويُفضّل حدّ الرموز الجديدة مع المطالبات الطويلة. فالخيار خيار غرض لا خيار ذوق.",
+   "reveal_at": "auto",
+   "duration": 18.5,
+   "items": [
+    "الجشع والحزمة للحتمية",
+    "والاحتمال مع الحرارة للإبداع",
+    "وعقوبات التكرار"
+   ]
+  },
+  {
+   "template": "takeaway",
+   "id": "kinney-python-ai-decoders-p04",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "توليد خطوة خطوة",
+   "title_en": "Generation, step by step",
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "انحداري بالرمز التالي",
+    "وانتباه سببي لا يرى المستقبل",
+    "وطريقة فك تحكم النتيجة"
+   ],
+   "narration": "الخلاصة: المفكّكات تولّد النص انحداريًّا رمزًا بعد رمز، والانتباه السببي يخفي المستقبل، وطريقة فك الترميز تحدّد بين الحتمية والإبداع. وعقوبات التكرار وشروط التوقّف جزء من العمل. فالتوليد عملية مضبوطة لا صندوق أسود.",
+   "reveal_at": "auto",
+   "duration": 16.0
+  },
+  {
+   "template": "closing",
+   "id": "kinney-python-ai-decoders-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "قوائم تحقّق سريعة — خطوط المعالجة والانتباه والتوليد",
+   "title_en": "Quick Checklists — Pipelines, Attention, Generation",
+   "title_px": 78,
+   "byline": "القسم التالي · قوائم تحقّق سريعة — خطوط المعالجة والانتباه والتوليد",
+   "url": "/book/kinney/python-ai/attention-and-pipeline-checklist/",
+   "note": "AI Fundamentals with Python — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي قوائم تحقّق سريعة.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ]
+}

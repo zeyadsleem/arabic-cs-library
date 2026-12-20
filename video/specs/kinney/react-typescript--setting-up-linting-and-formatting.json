@@ -1,0 +1,108 @@
+{
+ "id": "kinney/react-typescript--setting-up-linting-and-formatting",
+ "book": "kinney",
+ "title": "Setting Up Linting and Formatting (ضبط الفحص الساكن والتنسيق)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Setting Up Linting and Formatting",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--setting-up-linting-and-formatting.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-setting-up-linting-and-formatting-p01",
+   "kicker": "الحزم",
+   "kicker_en": "The packages",
+   "title": "فحص وتنسيق",
+   "title_en": "Lint and format",
+   "narration": "لا يكتمل إعداد TypeScript بلا فحص ساكن. نثبّت المحلّل وإضافته لـ TypeScript، وإضافتي React والخطّافات، وأداة التنسيق مع إعداد يعطّل قواعد الفحص المتعارضة معه. فالأداتان تعملان معًا بلا تعارض، وكل واحدة تعرف حدودها.",
+   "reveal_at": "auto",
+   "duration": 16.5,
+   "items": [
+    "محلّل TypeScript وإضافته",
+    "وإضافتا React والخطّافات",
+    "وتنسيق مع تعطيل المتعارض"
+   ]
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-setting-up-linting-and-formatting-p02",
+   "kicker": "الملف",
+   "kicker_en": "The config",
+   "title": "وراثة صريحة",
+   "title_en": "Explicit inheritance",
+   "narration": "ملف الإعداد يورث القواعد الموصى بها من الفحص العام ومن TypeScript ومن React والخطّافات، ثم يضع التنسيق آخرًا ليعطّل المتعارض. وفيه قواعد عملية: تعطيل استيراد React لأنه لم يعد لازمًا، والسماح بالمتغيّرات غير المستعملة إذا بدأت بشرطة، وتحذير من any بدل منعه.",
+   "reveal_at": "auto",
+   "duration": 21.0,
+   "items": [
+    "قواعد موصى بها من كل جهة",
+    "وقاعدة تعطّل استيراد React",
+    "وتحذير من any"
+   ]
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-setting-up-linting-and-formatting-p03",
+   "kicker": "لماذا",
+   "kicker_en": "Why",
+   "title": "الخطأ قبل التشغيل",
+   "title_en": "Errors before running",
+   "narration": "قيمة الفحص أنه يمسك أخطاء لا يراها المترجم: خطّاف بتبعية ناقصة، أو متغيّر غير مستعمل، أو any متسرّب. والتنسيق ينهي الجدل عن الشكل في المراجعة. فتصير المراجعة عن المسائل لا عن المسافات، وهذا مكسب لا يُقاس.",
+   "reveal_at": "auto",
+   "duration": 18.0,
+   "items": [
+    "الفحص يمسك أخطاء المترجم لا يراها",
+    "والتنسيق ينهي الجدل",
+    "فالمراجعة عن المسائل"
+   ]
+  },
+  {
+   "template": "takeaway",
+   "id": "kinney-react-typescript-setting-up-linting-and-formatting-p04",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "فحص وتنسيق",
+   "title_en": "Lint and format",
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "حزم صريحة وإعداد موروث",
+    "وقواعد عملية لا مثالية",
+    "والتنسيق آخرًا"
+   ],
+   "narration": "الخلاصة: إعداد الفحص الساكن يثبّت المحلّل وإضافاته وأداة التنسيق، ويورث القواعد الموصى بها مع التنسيق آخرًا لتعطيل المتعارض. وفيه قواعد عملية مثل تحذير any وتعطيل استيراد React. والقيمة أن الأخطاء تظهر قبل التشغيل والمراجعة تصفو.",
+   "reveal_at": "auto",
+   "duration": 17.5
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript-setting-up-linting-and-formatting-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "قواعد ESLint",
+   "title_en": "ESLint Rules",
+   "title_px": 78,
+   "byline": "القسم التالي · قواعد ESLint",
+   "url": "/book/kinney/react-typescript/typescript-react-eslint-rules/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي قواعد ESLint.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ]
+}

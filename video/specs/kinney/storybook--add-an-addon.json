@@ -1,0 +1,108 @@
+{
+ "id": "kinney/storybook--add-an-addon",
+ "book": "kinney",
+ "title": "Add an Addon to Storybook (إضافة ملحق إلى Storybook)",
+ "head_left": "Building Design Systems in Storybook (بناء أنظمة التصميم في Storybook)",
+ "head_right": "Add an Addon to Storybook",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/storybook--add-an-addon.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-storybook-add-an-addon-p01",
+   "kicker": "التثبيت",
+   "kicker_en": "Installing",
+   "title": "حزمة أولًا",
+   "title_en": "The package first",
+   "narration": "لإضافة ملحق يدويًّا خطوتان: تثبيت حزمته، ثم إضافته إلى مصفوفة الملحقات في الإعداد الرئيسي. ولا يعمل الملحق بغير الاثنين: التثبيت وحده لا يعرّفه على Storybook، والإضافة وحدها تفشل لأن الحزمة غير موجودة.",
+   "reveal_at": "auto",
+   "duration": 16.0,
+   "items": [
+    "ثبّت حزمة الملحق",
+    "ثم أضفها إلى الإعداد",
+    "ولا يعمل بغير الاثنين"
+   ]
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-add-an-addon-p02",
+   "kicker": "الترتيب",
+   "kicker_en": "The order",
+   "title": "في القائمة",
+   "title_en": "In the list",
+   "narration": "موضع الملحق في المصفوفة قد يهمّ، لأن بعض الملحقات يغيّر سلوك ما يأتي بعده كالسمات أو الترتيب. فأضفه في الموضع المناسب لا في آخر القائمة دائمًا. والقاعدة أن تقرأ وثيقة الملحق قبل أن تختار موضعه.",
+   "reveal_at": "auto",
+   "duration": 17.5,
+   "items": [
+    "الترتيب قد يهمّ",
+    "فبعض الملحقات يغيّر ما بعده",
+    "وأضفه في موضعه"
+   ]
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-add-an-addon-p03",
+   "kicker": "البديل",
+   "kicker_en": "The alternative",
+   "title": "أمر يضيف",
+   "title_en": "The command that adds",
+   "narration": "كثير من الملحقات يُضاف بأمر واحد يثبّت الحزمة ويعدّل الإعداد معًا، وهو الأسهل والأقلّ خطأ. والإضافة اليدوية تبقى لما لا أمر له. فالقاعدة أن تجرّب الأمر أولًا، فإن لم يوجد فاليدوي خطوتان معروضتان.",
+   "reveal_at": "auto",
+   "duration": 16.5,
+   "items": [
+    "أمر الإضافة يفعل الخطوتين",
+    "ويعدّل الإعداد",
+    "فاستعمله إن وُجد"
+   ]
+  },
+  {
+   "template": "takeaway",
+   "id": "kinney-storybook-add-an-addon-p04",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "حزمة وسطر",
+   "title_en": "A package and a line",
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "ثبّت الحزمة",
+    "وأضفها في الإعداد",
+    "والموضع قد يهمّ"
+   ],
+   "narration": "الخلاصة: إضافة ملحق يدويًّا تثبيت حزمة وإضافة سطر في مصفوفة الإعداد، والاثنان لازمان. وموضعه في القائمة قد يغيّر السلوك. والأمر الجاهز يفعل الخطوتين، فاستعمله حيث وُجد.",
+   "reveal_at": "auto",
+   "duration": 13.0
+  },
+  {
+   "template": "closing",
+   "id": "kinney-storybook-add-an-addon-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الحل: إضافة متغيّرات أحجام الأزرار وأدوات التحكم",
+   "title_en": "Solution: Adding Button Size Variants and Controls",
+   "title_px": 78,
+   "byline": "القسم التالي · الحل: إضافة متغيّرات أحجام الأزرار وأدوات التحكم",
+   "url": "/book/kinney/storybook/adding-button-sizes-solution/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي حلّ إضافة متغيّرات أحجام الأزرار وأدوات التحكم.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ]
+}

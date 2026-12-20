@@ -1,0 +1,108 @@
+{
+ "id": "kinney/full-stack-typescript--validating-your-api-openapi",
+ "book": "kinney",
+ "title": "Validating Your API with OpenAPI (التحقق من واجهتك باستخدام OpenAPI)",
+ "head_left": "Full Stack TypeScript (TypeScript للويب الكامل)",
+ "head_right": "Validating Your API with OpenAPI",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/full-stack-typescript--validating-your-api-openapi.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-validating-your-api-openapi-p01",
+   "kicker": "الوسيط",
+   "kicker_en": "The middleware",
+   "title": "فحص الطلب والاستجابة",
+   "title_en": "Check both ways",
+   "narration": "لبناء واجهة ملتزمة بمواصفة OpenAPI لا تكتب الفحص بنفسك: ثمّة وسيط جاهز يأخذ ملف المواصفة ويتحقّق من الطلبات. وهذه طريقة مباشرة لفرض الالتزام، لأن المواصفة تصير شرطًا يُفحص عند كل طلب لا وثيقة تُقرأ ثم تُنسى.",
+   "reveal_at": "auto",
+   "duration": 18.0,
+   "items": [
+    "حزمة جاهزة للتحقق",
+    "وتمسك المواصفة من ملف",
+    "وتفحص الطلب والاستجابة"
+   ]
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-validating-your-api-openapi-p02",
+   "kicker": "الاتجاهان",
+   "kicker_en": "Both directions",
+   "title": "الطلب والاستجابة",
+   "title_en": "Request and response",
+   "narration": "الوسيط يستطيع فحص الطلبات وحدها، لكن نصف الفائدة. فتشغيل فحص الاستجابات يكشف الحقول الناقصة والزائدة، وهو ما لا يراه المترجم لأن الاستجابة تُبنى في وقت التشغيل. والاثنان معًا يجعلان المواصفة عقدًا في الاتجاهين.",
+   "reveal_at": "auto",
+   "duration": 16.5,
+   "items": [
+    "فحص الطلبات وحده نصف العمل",
+    "وفحص الاستجابات يكشف الزيادة والنقص",
+    "فالاثنان معًا"
+   ]
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-validating-your-api-openapi-p03",
+   "kicker": "الثمن",
+   "kicker_en": "The price",
+   "title": "بطء في التطوير",
+   "title_en": "Slower in development",
+   "narration": "الفحص يكلّف وقتًا في كل طلب، فيُشغَّل حيث يفيد: في التطوير والاختبار، أو في الإنتاج على عيّنة. والقرار قرار توازن لا مبدأ. والمهمّ أن يكون الفحص موجودًا في مكان ما، لأن عقدًا لا يُفحص هو عقد سيُخالف.",
+   "reveal_at": "auto",
+   "duration": 18.5,
+   "items": [
+    "الفحص يكلّف وقتًا",
+    "فيُشغَّل حيث يفيد",
+    "ويُخفَّف في الإنتاج"
+   ]
+  },
+  {
+   "template": "takeaway",
+   "id": "kinney-full-stack-typescript-validating-your-api-openapi-p04",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "المواصفة عقد",
+   "title_en": "The spec is a contract",
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "وسيط يفحص من ملف المواصفة",
+    "وفي الاتجاهين",
+    "والثمن يُوزَّن"
+   ],
+   "narration": "الخلاصة: وسيط OpenAPI يفرض الالتزام بالمواصفة عند كل طلب، ويفيد في الاتجاهين: الطلب والاستجابة. وثمنه وقت، فيُشغَّل حيث يفيد. والقيمة أن المواصفة تصير شرطًا يُفحص لا وثيقة تُقرأ.",
+   "reveal_at": "auto",
+   "duration": 14.0
+  },
+  {
+   "template": "closing",
+   "id": "kinney-full-stack-typescript-validating-your-api-openapi-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "ما هو tRPC؟",
+   "title_en": "What is tRPC",
+   "title_px": 78,
+   "byline": "القسم التالي · ما هو tRPC؟",
+   "url": "/book/kinney/full-stack-typescript/what-is-trpc/",
+   "note": "Full Stack TypeScript — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ما هو tRPC؟",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ]
+}

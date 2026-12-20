@@ -1,0 +1,108 @@
+{
+ "id": "kinney/visual-studio-code--favorite-vs-code-extensions",
+ "book": "kinney",
+ "title": "A Tour of Extensions (جولة في الإضافات)",
+ "head_left": "Visual Studio Code (Visual Studio Code)",
+ "head_right": "A Tour of Extensions",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/visual-studio-code--favorite-vs-code-extensions.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-favorite-vs-code-extensions-p01",
+   "kicker": "القائمة",
+   "kicker_en": "The list",
+   "title": "مرتّبة أبجديًا",
+   "title_en": "Sorted alphabetically",
+   "narration": "هذه قائمة إضافات أحبّها أو وجدتها في البحث عن الأفضل. ورتّبتها أبجديًا حتى لا تبدو محاباة لأحد. والقائمة رأي لا مرجع: منها ما يصلح لكل مشروع، ومنها ما يصلح لنوع عمل بعينه، والقارئ يختار.",
+   "reveal_at": "auto",
+   "duration": 17.0,
+   "items": [
+    "قائمة إضافات مختارة",
+    "مرتّبة أبجديًا",
+    "فلا محاباة"
+   ]
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-favorite-vs-code-extensions-p02",
+   "kicker": "ثلاث عائلات",
+   "kicker_en": "Three families",
+   "title": "وسوم وتعليقات وأدوات",
+   "title_en": "Tags, comments, tools",
+   "narration": "الإضافات في القائمة ثلاث عائلات: ما يحرّر الوسوم والتعليقات أسرع، وما يضيف معلومات إلى المحرّر كمدقّق إملاء ومعلومات ألوان وعدسة أخطاء، وما يربط المحرّر بأدوات أخرى كطلبات الدمج وعدسة Git وتكلفة الاستيراد. ولكل عائلة أثر مختلف في العمل اليومي.",
+   "reveal_at": "auto",
+   "duration": 19.5,
+   "items": [
+    "إعادة تسمية الوسم المطابق",
+    "وتعليقات أوضح",
+    "وأدوات Git ومدقّقات"
+   ]
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-favorite-vs-code-extensions-p03",
+   "kicker": "الاختيار",
+   "kicker_en": "Choosing",
+   "title": "قليل ومقصود",
+   "title_en": "Few and deliberate",
+   "narration": "كل إضافة تكلّف وقت بدء وذاكرة، وقد تتعارض مع غيرها أو تغيّر سلوكًا لم تتوقّعه. فالقاعدة أن تُضاف قليلًا وبقصد: أضف ما يسدّ حاجة متكرّرة، واحذف ما لم تستعمله شهرًا. فالمحرّر السريع أنفع من المحرّر المزدحم.",
+   "reveal_at": "auto",
+   "duration": 18.0,
+   "items": [
+    "كل إضافة تكلّف وقت تشغيل",
+    "وتعارضات تظهر لاحقًا",
+    "فاختر قليلًا"
+   ]
+  },
+  {
+   "template": "takeaway",
+   "id": "kinney-visual-studio-code-favorite-vs-code-extensions-p04",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "إضافات بقصد",
+   "title_en": "Extensions on purpose",
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "قائمة رأي لا مرجع",
+    "وثلاث عائلات بأثر مختلف",
+    "والقليل المقصود أفضل"
+   ],
+   "narration": "الخلاصة: قائمة الإضافات رأي مرتّب أبجديًا، وفيها ثلاث عائلات: تحرير ووسوم، ومعلومات في المحرّر، وربط بأدوات. وكل إضافة ثمنها وقت وتعارض محتمل، فالقاعدة قليل ومقصود. والمحرّر أداة لا معرض.",
+   "reveal_at": "auto",
+   "duration": 14.5
+  },
+  {
+   "template": "closing",
+   "id": "kinney-visual-studio-code-favorite-vs-code-extensions-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تحرير الإعدادات (بصريًا)",
+   "title_en": "Editing Settings (Visually)",
+   "title_px": 78,
+   "byline": "القسم التالي · تحرير الإعدادات (بصريًا)",
+   "url": "/book/kinney/visual-studio-code/editing-settings-through-the-vs-code-ui/",
+   "note": "Visual Studio Code — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي تحرير الإعدادات بصريًا.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ]
+}

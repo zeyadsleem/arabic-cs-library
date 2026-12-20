@@ -1,0 +1,108 @@
+{
+ "id": "kinney/full-stack-typescript--trpc-on-the-server",
+ "book": "kinney",
+ "title": "tRPC on the Server (استخدام tRPC على الخادم)",
+ "head_left": "Full Stack TypeScript (TypeScript للويب الكامل)",
+ "head_right": "tRPC on the Server",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/full-stack-typescript--trpc-on-the-server.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-trpc-on-the-server-p01",
+   "kicker": "التثبيت",
+   "kicker_en": "Install",
+   "title": "الحزم",
+   "title_en": "The packages",
+   "narration": "نبدأ بتثبيت الحزم: Express للخادم، وحزمة tRPC للخادم، وزود للتحقق من المدخلات، وقاعدة بيانات للمثال. وكل حزمة لها دور واضح في السلسلة: الخادم ينقل، وtRPC يربط الإجراءات بالأنواع، وزود يفحص المدخل، وقاعدة البيانات تحفظ.",
+   "reveal_at": "auto",
+   "duration": 17.0,
+   "items": [
+    "حزمة tRPC للخادم",
+    "وزود للتحقق",
+    "وقاعدة بيانات للمثال"
+   ]
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-trpc-on-the-server-p02",
+   "kicker": "القاعدة",
+   "kicker_en": "The base",
+   "title": "تهيئة واحدة",
+   "title_en": "One initialisation",
+   "narration": "ملف واحد يهيّئ tRPC: ينشئ النسخة بسياق يمرّر الأدوات إلى الإجراءات، ويصدر الموجّه والإجراء العام. وبعده تُكتب الإجراءات كدوالّ تأخذ مدخلًا وسياقًا. فالتهيئة مرة واحدة، والاستعمال في كل ملف بلا تكرار.",
+   "reveal_at": "auto",
+   "duration": 15.5,
+   "items": [
+    "ملف يهيّئ tRPC",
+    "ويصدر الموجّه والإجراء",
+    "والسياق يمرّر الأدوات"
+   ]
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-trpc-on-the-server-p03",
+   "kicker": "الإجراءات",
+   "kicker_en": "The procedures",
+   "title": "استعلام وتعديل",
+   "title_en": "Queries and mutations",
+   "narration": "كل إجراء يعرّف مدخله بمخطط Zod، ويحدّد نوعه: استعلام يقرأ، أو تعديل يكتب. والموجّه يجمع الإجراءات في مجموعة واحدة تُركّب على الخادم. فالمدخل مفحوص، والنوع معروف، والعميل يرى الشكل نفسه.",
+   "reveal_at": "auto",
+   "duration": 15.0,
+   "items": [
+    "كل إجراء له مدخل بمخططه",
+    "واستعلام أو تعديل",
+    "والموجّه يجمعها"
+   ]
+  },
+  {
+   "template": "takeaway",
+   "id": "kinney-full-stack-typescript-trpc-on-the-server-p04",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "تهيئة ثم إجراءات",
+   "title_en": "Initialise, then procedures",
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "سياق يمرّر الأدوات",
+    "وإجراء بمدخل مخطط",
+    "وموجّه يجمع"
+   ],
+   "narration": "الخلاصة: خادم tRPC يبدأ بملف تهيئة ينشئ النسخة بالسياق ويصدر الموجّه والإجراء، ثم تُكتب الإجراءات بمدخلات مخطّطة وبأنواع صريحة، ويجمعها الموجّه. فكل مدخل مفحوص وكل نوع معروف للعميل قبل أن يُكتب سطر عميل واحد.",
+   "reveal_at": "auto",
+   "duration": 17.0
+  },
+  {
+   "template": "closing",
+   "id": "kinney-full-stack-typescript-trpc-on-the-server-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "استخدام tRPC على العميل",
+   "title_en": "tRPC on the Client",
+   "title_px": 78,
+   "byline": "القسم التالي · استخدام tRPC على العميل",
+   "url": "/book/kinney/full-stack-typescript/trpc-on-the-client/",
+   "note": "Full Stack TypeScript — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي استخدام tRPC على العميل.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ]
+}

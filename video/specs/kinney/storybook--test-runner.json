@@ -1,0 +1,108 @@
+{
+ "id": "kinney/storybook--test-runner",
+ "book": "kinney",
+ "title": "Setting Up a Test Runner (إعداد مشغّل اختبارات)",
+ "head_left": "Building Design Systems in Storybook (بناء أنظمة التصميم في Storybook)",
+ "head_right": "Setting Up a Test Runner",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/storybook--test-runner.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-storybook-test-runner-p01",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "شغّل كل الدوال",
+   "title_en": "Run every play function",
+   "narration": "Storybook يتيح أخذ دوال التشغيل التي تكتبها للقصص وتشغيلها كلها بالترتيب للتأكد من أنها تفعل ما تتوقّعه. فما كان تجربة يدوية صار اختبارًا يُعاد. والقيمة أن القصة تصير حالة اختبار حقيقية لا صورة تُعرض.",
+   "reveal_at": "auto",
+   "duration": 17.0,
+   "items": [
+    "دوال التشغيل تُكتب لكل قصة",
+    "والمشغّل يشغّلها كلها",
+    "بالترتيب"
+   ]
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-test-runner-p02",
+   "kicker": "الاعتماديات",
+   "kicker_en": "Dependencies",
+   "title": "المتصفّح مطلوب",
+   "title_en": "A browser is required",
+   "narration": "يبدأ الأمر بتثبيت حزمة المشغّل، ثم تثبيت متصفّحات محرّك التشغيل الذي يستعمله. ويجب أن يكون Storybook قيد التشغيل لتشغيل الاختبارات، لأن المشغّل يزور القصص في متصفّح. وهذه شروط ثلاثة تُنسى واحدة منها فيفشل التشغيل بلا سبب واضح.",
+   "reveal_at": "auto",
+   "duration": 18.5,
+   "items": [
+    "تثبيت المشغّل",
+    "وتثبيت متصفّحات محرّك التشغيل",
+    "Storybook يعمل"
+   ]
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-test-runner-p03",
+   "kicker": "التشغيل",
+   "kicker_en": "Running",
+   "title": "أمر وسكربت",
+   "title_en": "A command and a script",
+   "narration": "بعد أن يعمل Storybook تشغّل الأمر مباشرة، والأفضل إضافة سكربت في ملف الحزمة ليُستدعى بأمر واحد ويُربط بالتكامل المستمر. فالتوثيق الرسمي يعطي أمثلة لربطه بخط التكامل، وهو ما يحوّل الاختبار من عادة إلى بوابة.",
+   "reveal_at": "auto",
+   "duration": 17.0,
+   "items": [
+    "أمر مباشر للتشغيل",
+    "وسكربت في الحزمة",
+    "ليعمل في التكامل"
+   ]
+  },
+  {
+   "template": "takeaway",
+   "id": "kinney-storybook-test-runner-p04",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "قصص تُختبر",
+   "title_en": "Stories that run",
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "دوال التشغيل تصير اختبارات",
+    "والمتصفّح شرط",
+    "والسكربت يربطها بالتكامل"
+   ],
+   "narration": "الخلاصة: مشغّل الاختبارات يشغّل دوال التشغيل في كل القصص بالترتيب، فتصير القصص اختبارات حقيقية. ويشترط تثبيت المتصفّحات وتشغيل Storybook. وربطه بسكربت وخط تكامل يحوّله من عادة إلى بوابة.",
+   "reveal_at": "auto",
+   "duration": 14.0
+  },
+  {
+   "template": "closing",
+   "id": "kinney-storybook-test-runner-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الاختبارات البصرية",
+   "title_en": "Visual Tests",
+   "title_px": 78,
+   "byline": "القسم التالي · الاختبارات البصرية",
+   "url": "/book/kinney/storybook/visual-tests/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي الاختبارات البصرية.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ]
+}

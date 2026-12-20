@@ -1,0 +1,108 @@
+{
+ "id": "kinney/python-ai--hugging-face-pipeline-tasks",
+ "book": "kinney",
+ "title": "Hugging Face Pipelines (خطوط أنابيب Hugging Face)",
+ "head_left": "AI Fundamentals with Python (أساسيات الذكاء الاصطناعي بلغة Python)",
+ "head_right": "Hugging Face Pipelines",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/python-ai--hugging-face-pipeline-tasks.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-python-ai-hugging-face-pipeline-tasks-p01",
+   "kicker": "التجريد",
+   "kicker_en": "The abstraction",
+   "title": "أبسط طريق",
+   "title_en": "The simplest path",
+   "narration": "دالة الخطّ في مكتبة المحوّلات تجريد عالٍ يوفّر أبسط طريق لاستعمال نموذج مدرَّب مسبقًا. تتولّى المعالجة المسبقة واللاحقة، فتأخذ نصًّا خامًا وتعيد إجابة مفهومة. فمن لا يعرف تفاصيل النموذج يستطيع استعماله.",
+   "reveal_at": "auto",
+   "duration": 15.5,
+   "items": [
+    "دالة واحدة عالية المستوى",
+    "تتولّى المعالجة قبل النموذج وبعده",
+    "فتأخذ خامًا وتعيد مفهومًا"
+   ]
+  },
+  {
+   "template": "section",
+   "id": "kinney-python-ai-hugging-face-pipeline-tasks-p02",
+   "kicker": "المهام",
+   "kicker_en": "The tasks",
+   "title": "اسم مهمّة",
+   "title_en": "A task name",
+   "narration": "الخطّ يُختار باسم مهمّة: تحليل المشاعر لتصنيف نصّ إيجابيًّا أو سلبيًّا، وتوليد النص بإكماله بما يرجّحه النموذج، والتلخيص بتقصير نصّ مع حفظ معناه، والترجمة بتحويل لغة، والتصنيف بلا أمثلة بتسميات مرشّحة. فالمهمّة تحدّد النموذج والمعالجة معًا.",
+   "reveal_at": "auto",
+   "duration": 18.0,
+   "items": [
+    "تحليل المشاعر",
+    "وتوليد النص والتلخيص",
+    "والتصنيف بلا أمثلة والترجمة"
+   ]
+  },
+  {
+   "template": "section",
+   "id": "kinney-python-ai-hugging-face-pipeline-tasks-p03",
+   "kicker": "الضبط",
+   "kicker_en": "The knobs",
+   "title": "معاملات قليلة",
+   "title_en": "A few parameters",
+   "narration": "لكل مهمّة معاملات تضبط المخرج: طول المخرجات وعدد المتتاليات في التوليد، وحدّ أعلى وأدنى في التلخيص. وهذه المعاملات هي الفرق بين نتيجة صالحة وأخرى لا. فابدأ بالافتراضي ثم اضبط واحدًا واحدًا وأنت ترى الأثر.",
+   "reveal_at": "auto",
+   "duration": 17.0,
+   "items": [
+    "طول المخرجات",
+    "وعدد المتتاليات",
+    "وحدود التلخيص"
+   ]
+  },
+  {
+   "template": "takeaway",
+   "id": "kinney-python-ai-hugging-face-pipeline-tasks-p04",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "مهمّة وخطّ",
+   "title_en": "A task and a pipeline",
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "الخطّ يخفّض التفاصيل",
+    "والمهمّة تحدّد النموذج",
+    "والمعاملات تضبط المخرج"
+   ],
+   "narration": "الخلاصة: دالة الخطّ تعطي أبسط استعمال لنموذج مدرَّب: تختار مهمّة فتعطيك المعالجة والنموذج معًا، وتضبط المخرج بمعاملات قليلة. وهي المدخل العملي إلى بقية الدورة، قبل أن تنزل إلى الترميز والانتباه.",
+   "reveal_at": "auto",
+   "duration": 15.0
+  },
+  {
+   "template": "closing",
+   "id": "kinney-python-ai-hugging-face-pipeline-tasks-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أساسيات خطوط الأنابيب",
+   "title_en": "Pipeline Basics (Hugging Face)",
+   "title_px": 78,
+   "byline": "القسم التالي · أساسيات خطوط الأنابيب",
+   "url": "/book/kinney/python-ai/pipeline-basics/",
+   "note": "AI Fundamentals with Python — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي أساسيات خطوط الأنابيب.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ]
+}

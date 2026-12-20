@@ -1,0 +1,108 @@
+{
+ "id": "kinney/testing--vitest-reporters",
+ "book": "kinney",
+ "title": "Reporters in Vitest (المُبلِّغون في Vitest)",
+ "head_left": "Introduction to Testing (مدخل إلى الاختبارات)",
+ "head_right": "Reporters in Vitest",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/testing--vitest-reporters.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-testing-vitest-reporters-p01",
+   "kicker": "ما هم",
+   "kicker_en": "What they are",
+   "title": "ما تراه في الطرفية",
+   "title_en": "What you see in the terminal",
+   "narration": "المبلّغون هم ما تراه في طرفيتك عند تشغيل الاختبارات. الافتراضي صيغة بسيطة: قائمة بكل مجموعات الاختبارات مع ما نجح منها وما فشل. وقد تحتاج صيغة مختلفة لتستوعبها أداة أخرى أو لتقرأها في خط التكامل. فالخيار موجود وإن لم يُستعمل.",
+   "reveal_at": "auto",
+   "duration": 19.5,
+   "items": [
+    "المبلّغ هو شكل المخرجات",
+    "افتراضيًا قائمة بسيطة",
+    "لكن ثمّة خيارات"
+   ]
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-vitest-reporters-p02",
+   "kicker": "الافتراضي",
+   "kicker_en": "The default",
+   "title": "قائمة واضحة",
+   "title_en": "A plain list",
+   "narration": "الافتراضي يعطي إحساس غرفة الأخبار: كل مجموعة اختبارات وما فيها، وعلامة نجاح أو فشل، وتفاصيل الفرق عند الفشل. وهو كافٍ للعمل اليومي على جهازك. فابدأ به ولا تغيّره حتى تحتاج شيئًا لا يعطيه.",
+   "reveal_at": "auto",
+   "duration": 16.5,
+   "items": [
+    "مجموعة ثم اختبار",
+    "ونجاح أو فشل",
+    "وتفاصيل عند الفشل"
+   ]
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-vitest-reporters-p03",
+   "kicker": "الخيارات",
+   "kicker_en": "The options",
+   "title": "صيغ أخرى",
+   "title_en": "Other formats",
+   "narration": "ثمّة صيغ أخرى: واحدة تفصيلية تسرد كل اختبار، وواحدة موجزة، وصيغة مقروءة آليًّا لتستهلكها أدوات أخرى، وصيغة تقرير ملف. والخيار الأخير هو ما يربط الاختبارات بلوحة أو بخط تكامل. فاختر الصيغة بحسب من يقرأ النتيجة: إنسان أو أداة.",
+   "reveal_at": "auto",
+   "duration": 19.0,
+   "items": [
+    "صيغة تفصيلية",
+    "وصيغة آلة للقراءة",
+    "وصيغة ملف تقرير"
+   ]
+  },
+  {
+   "template": "takeaway",
+   "id": "kinney-testing-vitest-reporters-p04",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "اختر صيغة القارئ",
+   "title_en": "Match the format to the reader",
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "الافتراضي كافٍ للعمل اليومي",
+    "وصيغة الآلة للتكامل",
+    "ولا تغيّر بلا سبب"
+   ],
+   "narration": "الخلاصة: المبلّغون يحدّدون شكل مخرجات الاختبارات، والافتراضي كافٍ للعمل اليومي. وتُختار الصيغ الأخرى حين يقرأ النتيجة إنسان يريد تفصيلًا أو أداة تحتاج صيغة. فالقاعدة أن تختار الصيغة بحسب القارئ لا بحسب الذوق.",
+   "reveal_at": "auto",
+   "duration": 16.0
+  },
+  {
+   "template": "closing",
+   "id": "kinney-testing-vitest-reporters-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "لماذا لا تحتاج إلى تغطية شيفرة كاملة 100%",
+   "title_en": "Why You Don't Need 100% Code Coverage",
+   "title_px": 78,
+   "byline": "القسم التالي · لماذا لا تحتاج إلى تغطية شيفرة كاملة 100%",
+   "url": "/book/kinney/testing/you-dont-need-perfect-code-coverage/",
+   "note": "Introduction to Testing — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي لماذا لا تحتاج إلى تغطية شيفرة كاملة 100%.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ]
+}

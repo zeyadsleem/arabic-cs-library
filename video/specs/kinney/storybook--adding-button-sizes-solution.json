@@ -1,0 +1,108 @@
+{
+ "id": "kinney/storybook--adding-button-sizes-solution",
+ "book": "kinney",
+ "title": "Solution: Adding Button Size Variants and Controls (الحل: إضافة متغيّرات أحجام الأزرار وأدوات التحكم)",
+ "head_left": "Building Design Systems in Storybook (بناء أنظمة التصميم في Storybook)",
+ "head_right": "Solution: Adding Button Size Variants and Controls",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/storybook--adding-button-sizes-solution.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-storybook-adding-button-sizes-solution-p01",
+   "kicker": "المكوّن",
+   "kicker_en": "The component",
+   "title": "وسيط الحجم",
+   "title_en": "A size prop",
+   "narration": "يبدأ الحلّ بتحديث المكوّن نفسه: يُضاف وسيط حجم بثلاث قيم صغيرة ومتوسّطة وكبيرة، وقيمة افتراضية متوسّطة. والوسيط يُدمج مع الأنماط بجانب المتغيّر، فتصير الأصناف تركيبًا من الاثنين. فالمكوّن يعرف الحجم، والأنماط تعرف شكله.",
+   "reveal_at": "auto",
+   "duration": 16.5,
+   "items": [
+    "أضف وسيط الحجم",
+    "بثلاث قيم",
+    "وافتراضيًا متوسط"
+   ]
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-adding-button-sizes-solution-p02",
+   "kicker": "القصص",
+   "kicker_en": "The stories",
+   "title": "قصة لكل حجم",
+   "title_en": "A story per size",
+   "narration": "ثم تُضاف قصة لكل حجم، كل واحدة تضبط وسيط الحجم وقيمة العنوان. فتصير الأحجام الثلاثة مرئية في اللوحة بلا أداة تحكم. والقصص هنا توثيق للحالات المعتمدة، وأدوات التحكم للتجربة الحرّة بينها.",
+   "reveal_at": "auto",
+   "duration": 15.5,
+   "items": [
+    "قصة صغيرة",
+    "ومتوسّطة",
+    "وكبيرة"
+   ]
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-adding-button-sizes-solution-p03",
+   "kicker": "الربط",
+   "kicker_en": "The link",
+   "title": "إلى الوسائط الافتراضية",
+   "title_en": "On to default args",
+   "narration": "الحلّ يفتح الموضوع التالي: الوسائط الافتراضية. فبدل تكرار القيم في كل قصة، تُضبط مرة في بيانات المجموعة وتُورَّث. وهذا هو المنطق نفسه الذي رأيناه في المعاملات: قيمة في الأعلى تُورَّث ويُستثنى منها ما يحتاج تغييرًا.",
+   "reveal_at": "auto",
+   "duration": 17.5,
+   "items": [
+    "الحلّ يفتح موضوعًا تاليًا",
+    "كيف تُضبط القيم الافتراضية",
+    "فتُكتب مرة واحدة"
+   ]
+  },
+  {
+   "template": "takeaway",
+   "id": "kinney-storybook-adding-button-sizes-solution-p04",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "مكوّن وقصص",
+   "title_en": "A component and its stories",
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "وسيط حجم بثلاث قيم",
+    "وقصة لكل حجم",
+    "والقيم الافتراضية تأتي بعدها"
+   ],
+   "narration": "الخلاصة: الحلّ يضيف وسيط الحجم إلى المكوّن ويضبط قيمة افتراضية، ثم يضيف قصة لكل حجم. وبذلك تظهر الحالات المعتمدة بلا أداة تحكم. والخطوة التالية هي الوسائط الافتراضية لتُكتب القيم مرة واحدة.",
+   "reveal_at": "auto",
+   "duration": 15.5
+  },
+  {
+   "template": "closing",
+   "id": "kinney-storybook-adding-button-sizes-solution-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تنفيذ مكوّن Callout",
+   "title_en": "Implementing a Calllout Component",
+   "title_px": 78,
+   "byline": "القسم التالي · تنفيذ مكوّن Callout",
+   "url": "/book/kinney/storybook/callout-component-solution/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي تنفيذ مكوّن Callout.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ]
+}

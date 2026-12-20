@@ -1,0 +1,108 @@
+{
+ "id": "kinney/storybook--parameters",
+ "book": "kinney",
+ "title": "Parameters (المعاملات)",
+ "head_left": "Building Design Systems in Storybook (بناء أنظمة التصميم في Storybook)",
+ "head_right": "Parameters",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/storybook--parameters.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-storybook-parameters-p01",
+   "kicker": "ما هي",
+   "kicker_en": "What they are",
+   "title": "بيانات ثابتة",
+   "title_en": "Static metadata",
+   "narration": "المعاملات مجموعة بيانات وصفية ثابتة مسمّاة عن قصة، تُستعمل للتحكم في سلوك المكوّنات أو مظهرها داخل Storybook. وهي ثابتة لا تتغيّر بالتجربة، بخلاف الوسائط التي يجرّبها المستخدم. فالمعاملات إعداد، والوسائط تجربة.",
+   "reveal_at": "auto",
+   "duration": 15.5,
+   "items": [
+    "بيانات وصفية ثابتة",
+    "لكل قصة أو للمجموع",
+    "تضبط السلوك والمظهر"
+   ]
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-parameters-p02",
+   "kicker": "المستويات",
+   "kicker_en": "The levels",
+   "title": "ثلاثة أماكن",
+   "title_en": "Three places",
+   "narration": "تُعرَّف المعاملات في ثلاثة مستويات: ملف المعاينة فتكون متاحة لكل القصص، أو في بيانات مجموعة القصص، أو مقصوصة على قصة بعينها. وعند التعارض تُدمج الكائنات فترث القصة ما فوقها وتستطيع تجاوزه. فالتوريث هنا صريح ومقروء.",
+   "reveal_at": "auto",
+   "duration": 17.5,
+   "items": [
+    "ملف المعاينة للجميع",
+    "وبيانات المجموعة",
+    "وللقصة وحدها"
+   ]
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-parameters-p03",
+   "kicker": "من يقرأها",
+   "kicker_en": "Who reads them",
+   "title": "المزيّنات والملحقات",
+   "title_en": "Decorators and addons",
+   "narration": "القيمة العملية أن المزيّنات تصل إلى المعاملات، والملحقات تتحكم بها. فتصير إضافة وظيفة مخصّصة للقصص ممكنة بلا لمس شيفرة المكوّن: تضع معاملًا في الإعداد ويقرأه ملحق أو مزيّن. وهذا هو باب التخصيص في Storybook.",
+   "reveal_at": "auto",
+   "duration": 17.0,
+   "items": [
+    "المزيّنات تصل إليها",
+    "والملحقات تتحكم بها",
+    "فتُضاف وظائف بلا شيفرة"
+   ]
+  },
+  {
+   "template": "takeaway",
+   "id": "kinney-storybook-parameters-p04",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "إعداد لا تجربة",
+   "title_en": "Configuration, not experimentation",
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "معاملات ثابتة",
+    "وثلاثة مستويات توريث",
+    "ويقرأها المزيّن والملحق"
+   ],
+   "narration": "الخلاصة: المعاملات بيانات وصفية ثابتة عن القصة أو المجموعة، تُعرَّف في ثلاثة مستويات وتُورَّث وتُتجاوَز. ويقرأها المزيّنات والملحقات، فتصير التخصيصات ممكنة بلا تعديل المكوّن. وهي إعداد لا تجربة.",
+   "reveal_at": "auto",
+   "duration": 14.0
+  },
+  {
+   "template": "closing",
+   "id": "kinney-storybook-parameters-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الحل: التحقق من منطقة نص معطّلة",
+   "title_en": "Solution: Checking a Disabled Text Area",
+   "title_px": 78,
+   "byline": "القسم التالي · الحل: التحقق من منطقة نص معطّلة",
+   "url": "/book/kinney/storybook/text-area-disabled-play-function-solution/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي حلّ التحقق من منطقة نص معطّلة.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ]
+}

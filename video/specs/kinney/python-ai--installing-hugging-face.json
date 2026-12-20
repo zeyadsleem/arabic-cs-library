@@ -1,0 +1,108 @@
+{
+ "id": "kinney/python-ai--installing-hugging-face",
+ "book": "kinney",
+ "title": "Installing Hugging Face (تثبيت Hugging Face)",
+ "head_left": "AI Fundamentals with Python (أساسيات الذكاء الاصطناعي بلغة Python)",
+ "head_right": "Installing Hugging Face",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/python-ai--installing-hugging-face.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-python-ai-installing-hugging-face-p01",
+   "kicker": "الحزمة",
+   "kicker_en": "The package",
+   "title": "أمر واحد",
+   "title_en": "One command",
+   "narration": "أغلب الظنّ أنك لن تحتاج إلى هذا، لكن إن احتجت فالأساس حزمة الواجهة البرمجية لـ Hugging Face. تُثبَّت بمدير حزم Python بأمر واحد، وإضافة علم التحديث تضمن أنك على أحدث إصدار. وهي أول ما يُثبَّت قبل أي أمر آخر.",
+   "reveal_at": "auto",
+   "duration": 19.5,
+   "items": [
+    "حزمة الواجهة هي الأساس",
+    "وتُثبَّت بمدير الحزم",
+    "وعلم التحديث يضمن الأحدث"
+   ]
+  },
+  {
+   "template": "section",
+   "id": "kinney-python-ai-installing-hugging-face-p02",
+   "kicker": "الدخول",
+   "kicker_en": "Logging in",
+   "title": "رمز الوصول",
+   "title_en": "The access token",
+   "narration": "بعد التثبيت تحتاج إلى رمز وصول من إعدادات حسابك، ثم تشغّل أمر الدخول وتلصق الرمز. وبهذا تعرف الطرفية من أنت، وتستطيع تنزيل النماذج المحجوزة أو رفع ما تريد. والرمز سرّ لا يُحفظ في المستودع.",
+   "reveal_at": "auto",
+   "duration": 17.0,
+   "items": [
+    "رمز من إعدادات الحساب",
+    "ثم أمر دخول",
+    "ولصق الرمز"
+   ]
+  },
+  {
+   "template": "section",
+   "id": "kinney-python-ai-installing-hugging-face-p03",
+   "kicker": "متى يلزم",
+   "kicker_en": "When you need it",
+   "title": "لا دائمًا",
+   "title_en": "Not always",
+   "narration": "التثبيت ليس خطوة دائمة في كل مشروع: كثير من النماذج تعمل بلا حساب ولا رمز. والحساب يلزم للنماذج المحجوزة ولرفع الملفات. فاعرف سبب التثبيت قبل أن تثبّت، ولهذا بدأ الدرس بأنك على الأرجح لن تحتاجه.",
+   "reveal_at": "auto",
+   "duration": 17.5,
+   "items": [
+    "كثير من النماذج تعمل بلا حساب",
+    "والحساب يلزم للنماذج المحجوزة",
+    "وللرفع"
+   ]
+  },
+  {
+   "template": "takeaway",
+   "id": "kinney-python-ai-installing-hugging-face-p04",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "ثبّت ثم ادخل",
+   "title_en": "Install, then log in",
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "حزمة الواجهة تُثبَّت بأمر",
+    "والرمز للدخول",
+    "وليس كل عمل يحتاجهما"
+   ],
+   "narration": "الخلاصة: تثبيت Hugging Face حزمة واحدة بأمر واحد، ثم دخول برمز وصول عند الحاجة إلى النماذج المحجوزة أو الرفع. وكثير من الأعمال لا يحتاج إليه. فالخطوة صغيرة، وحدّها معلوم.",
+   "reveal_at": "auto",
+   "duration": 14.5
+  },
+  {
+   "template": "closing",
+   "id": "kinney-python-ai-installing-hugging-face-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "ما هو Hugging Face؟",
+   "title_en": "What is Hugging Face",
+   "title_px": 78,
+   "byline": "القسم التالي · ما هو Hugging Face؟",
+   "url": "/book/kinney/python-ai/what-is-hugging-face/",
+   "note": "AI Fundamentals with Python — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ما هو Hugging Face؟",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ]
+}

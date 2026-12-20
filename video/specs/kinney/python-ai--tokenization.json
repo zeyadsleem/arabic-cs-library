@@ -1,0 +1,108 @@
+{
+ "id": "kinney/python-ai--tokenization",
+ "book": "kinney",
+ "title": "Tokenization — From Text to Tensors (الترميز — من النص إلى الموتّرات)",
+ "head_left": "AI Fundamentals with Python (أساسيات الذكاء الاصطناعي بلغة Python)",
+ "head_right": "Tokenization — From Text to Tensors",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/python-ai--tokenization.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-python-ai-tokenization-p01",
+   "kicker": "الجسر",
+   "kicker_en": "The bridge",
+   "title": "أرقام لا حروف",
+   "title_en": "Numbers, not letters",
+   "narration": "الشبكات العصبية لا تفهم إلا الأرقام، والترميز هو الجسر بين النص البشري والنموذج. يقطّع النص وحدات، ويربط كل وحدة بمعرّف من المفردات، ويضيف رموزًا خاصة تعطي تعليمات، وينشئ أقنعة انتباه للدفعات. فهذه أربع خطوات في خطوة واحدة.",
+   "reveal_at": "auto",
+   "duration": 18.5,
+   "items": [
+    "الشبكات تفهم أرقامًا",
+    "والترميز يحوّل النص أرقامًا",
+    "بأربع خطوات"
+   ]
+  },
+  {
+   "template": "section",
+   "id": "kinney-python-ai-tokenization-p02",
+   "kicker": "الكلمات الفرعية",
+   "kicker_en": "Subwords",
+   "title": "تغطية وحجم",
+   "title_en": "Coverage and size",
+   "narration": "التقطيع إلى كلمات فرعية يوازن بين أمرين: تغطية كل نص وحجم المفردات. فالكلمة النادرة تُقطّع إلى أجزاء معروفة، ولا تصير كلمة غريبة أبدًا. والمفردات لا تنمو بلا حدّ. ولهذا صار هذا التقطيع هو المعتاد في النماذج الحديثة.",
+   "reveal_at": "auto",
+   "duration": 18.5,
+   "items": [
+    "تقطيع إلى كلمات فرعية",
+    "يوازن بين التغطية وحجم المفردات",
+    "فلا كلمة غريبة أبدًا"
+   ]
+  },
+  {
+   "template": "section",
+   "id": "kinney-python-ai-tokenization-p03",
+   "kicker": "الأقنعة والبتر",
+   "kicker_en": "Masks and truncation",
+   "title": "ما يخفى وما يُقطع",
+   "title_en": "What is hidden and cut",
+   "narration": "يجب أن تطابق الرموز الخاصة وأقنعة الانتباه ومعرّفات النوع توقّعات النموذج، وإلا قرأ النموذج ما لا تقصده. والحشو يُخفى بقناع، والبتر يقصّ النص الطويل، والنوافذ المنزلقة مع الخطوة تحفظ السياق عبر المقاطع. والتفاصيل هنا تفرق بين نتيجة ونتيجة.",
+   "reveal_at": "auto",
+   "duration": 19.0,
+   "items": [
+    "قناع الانتباه يخفي الحشو",
+    "والبتر يقصّ الطويل",
+    "والنوافذ المنزلقة تحفظ السياق"
+   ]
+  },
+  {
+   "template": "takeaway",
+   "id": "kinney-python-ai-tokenization-p04",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "رمّز بعناية",
+   "title_en": "Tokenise with care",
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "الكلمات الفرعية توازن التغطية والحجم",
+    "والأقنعة تخفي الحشو",
+    "والبتر والنوافذ للطويل"
+   ],
+   "narration": "الخلاصة: الترميز يحوّل النص إلى معرّفات، والكلمات الفرعية توازن التغطية وحجم المفردات، وأقنعة الانتباه تخفي الحشو، والبتر والنوافذ المنزلقة تعالج الطويل. واستعمل المُرمِّز السريع ورمّز على دفعات للسرعة.",
+   "reveal_at": "auto",
+   "duration": 14.0
+  },
+  {
+   "template": "closing",
+   "id": "kinney-python-ai-tokenization-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "آلية الانتباه",
+   "title_en": "The Attention Mechanism",
+   "title_px": 78,
+   "byline": "القسم التالي · آلية الانتباه",
+   "url": "/book/kinney/python-ai/attention-mechanism/",
+   "note": "AI Fundamentals with Python — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي آلية الانتباه.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "id": "kinney/full-stack-typescript--validating-query-and-path-parameters",
+ "book": "kinney",
+ "title": "Validating Query and Path Parameters (التحقق من معاملات الاستعلام والمسار)",
+ "head_left": "Full Stack TypeScript (TypeScript للويب الكامل)",
+ "head_right": "Validating Query and Path Parameters",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/full-stack-typescript--validating-query-and-path-parameters.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-validating-query-and-path-parameters-p01",
+   "kicker": "وسيطان",
+   "kicker_en": "Two middlewares",
+   "title": "تحقّق قبل المعالج",
+   "title_en": "Check before the handler",
+   "narration": "بدل تكرار التحقّق في كل معالج، نكتب وسيطًا يفعل ذلك. وسيط المسار يحلّل معاملاته بمخطط، ووسيط الاستعلام يفعل مثله. وإن فشل التحليل انتقل الخطأ إلى المعالج المخصّص، وإن نجح نادى الوسيط التالي. فالتحقّق صار خطوة في السلسلة لا سطرًا في كل دالة.",
+   "reveal_at": "auto",
+   "duration": 21.0,
+   "items": [
+    "وسيط للتحقق من المسار",
+    "وآخر للاستعلام",
+    "وكلاهما يمرّر الخطأ"
+   ]
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-validating-query-and-path-parameters-p02",
+   "kicker": "نوع الوسيط",
+   "kicker_en": "The middleware type",
+   "title": "النوع يحمل الناتج",
+   "title_en": "The type carries the result",
+   "narration": "قيمة الوسيط أنه مصوغ بأنواع تحمل الناتج: الطلب بعد الوسيط معروف الأنواع، فيصل النوع إلى المعالج بلا تحويل يدوي. وهذا هو الجسر بين التحقّق وقت التشغيل والتنميط وقت التصريف: المخطط يفحص، والنوع يخبر المترجم بما فُحص.",
+   "reveal_at": "auto",
+   "duration": 18.0,
+   "items": [
+    "نوع الوسيط يعيد الطلب مع النوع",
+    "فيصل النوع إلى المعالج",
+    "بلا تحويل يدوي"
+   ]
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-validating-query-and-path-parameters-p03",
+   "kicker": "وسيط واحد",
+   "kicker_en": "One middleware",
+   "title": "ثلاثة أجزاء",
+   "title_en": "Three parts of a request",
+   "narration": "بعد الوسيطين يمكن جمع الأمر في وسيط واحد يقبل مخططات ثلاثة: للجسم وللمعاملات وللاستعلام، ويحقّق كل جزء إن وُجد مخططه. فيصير في كل مسار سطر واحد يصف ما يجب أن يكون عليه الطلب، وهذا وصف مقروء لا شيفرة متفرّقة.",
+   "reveal_at": "auto",
+   "duration": 19.5,
+   "items": [
+    "جسم ومعاملات واستعلام",
+    "في وسيط واحد",
+    "وكل جزء بمخططه إن وُجد"
+   ]
+  },
+  {
+   "template": "takeaway",
+   "id": "kinney-full-stack-typescript-validating-query-and-path-parameters-p04",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "تحقّق في السلسلة",
+   "title_en": "Validate in the chain",
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "وسيط يحقّق ويحمل النوع",
+    "وثلاثة أجزاء في وسيط واحد",
+    "والخطأ يعود لمعالج واحد"
+   ],
+   "narration": "الخلاصة: التحقّق من المعاملات يُكتب وسيطًا لا تكرارًا، ونوعه يحمل الناتج إلى المعالج. ويمكن جمع المسار والاستعلام والجسم في وسيط واحد بمخططات ثلاثة. فالسلسلة تفحص مرة واحدة، والخطأ يعود إلى موضع واحد.",
+   "reveal_at": "auto",
+   "duration": 16.0
+  },
+  {
+   "template": "closing",
+   "id": "kinney-full-stack-typescript-validating-query-and-path-parameters-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التحقق من المخطط باستخدام وسيط",
+   "title_en": "Validating Schema with Middleware",
+   "title_px": 78,
+   "byline": "القسم التالي · التحقق من المخطط باستخدام وسيط",
+   "url": "/book/kinney/full-stack-typescript/validating-schema-with-middleware/",
+   "note": "Full Stack TypeScript — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي التحقق من المخطط باستخدام وسيط.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "id": "kinney/storybook--arg-types",
+ "book": "kinney",
+ "title": "Improving argTypes with Metadata (تحسين argTypes بالبيانات الوصفية)",
+ "head_left": "Building Design Systems in Storybook (بناء أنظمة التصميم في Storybook)",
+ "head_right": "Improving argTypes with Metadata",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/storybook--arg-types.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-storybook-arg-types-p01",
+   "kicker": "الاستنتاج",
+   "kicker_en": "Inference",
+   "title": "ما يعرفه وما لا يعرفه",
+   "title_en": "What it can and cannot tell",
+   "narration": "يستنتج Storybook قدر ما يستطيع من أنواع المكوّن، لكن كل بيانات تضيفها تحسّن جدول أدوات التحكم. فالاستنتاج بداية لا نهاية: يكتب الأسماء والأنواع الظاهرة، ويبقى الوصف والنوع الأفضل للتحكم مما تكتبه أنت.",
+   "reveal_at": "auto",
+   "duration": 16.0,
+   "items": [
+    "يستنتج Storybook كثيرًا",
+    "وكل بيانات إضافية تحسّن الجدول",
+    "فتُكتب صريحة"
+   ]
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-arg-types-p02",
+   "kicker": "الجدول",
+   "kicker_en": "The table",
+   "title": "اسم ووصف ونوع",
+   "title_en": "Name, description, type",
+   "narration": "لكل وسيط في الجدول ثلاثة: اسم معروض يقرأه من يجرّب، ووصف يشرح ما يفعله، ونوع أداة تحكم يحدّد كيف تُضبط. والثلاثة تُكتب في بيانات القصة. وبها يصير الجدول وثيقة عملية لمن يستعمل المكوّن، لا قائمة أسماء تقنية.",
+   "reveal_at": "auto",
+   "duration": 18.5,
+   "items": [
+    "لكل وسيط اسم معروض",
+    "ووصف يشرحه",
+    "ونوع أداة تحكم"
+   ]
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-arg-types-p03",
+   "kicker": "الإخفاء",
+   "kicker_en": "Hiding",
+   "title": "ما لا يفيد",
+   "title_en": "What is not useful",
+   "narration": "ليس كل وسيط يستحق أداة: أداة لعنوان الزر لا تفيد لأن العنوان معروف. فتُخفى أداة العنوان ويصفو الجدول لما يستحق التجربة. والقاعدة أن الجدول مساحة انتباه، فكل ما يُعرض فيه يزاحم ما سواه.",
+   "reveal_at": "auto",
+   "duration": 16.5,
+   "items": [
+    "أداة لعنوان الزر لا تفيد",
+    "فتُخفى",
+    "والجدول يصفو"
+   ]
+  },
+  {
+   "template": "takeaway",
+   "id": "kinney-storybook-arg-types-p04",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "اكتب البيانات",
+   "title_en": "Write the metadata",
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "الاستنتاج لا يكفي",
+    "والاسم والوصف والنوع تُكتب",
+    "وما لا يفيد يُخفى"
+   ],
+   "narration": "الخلاصة: تحسين argTypes يبدأ بكتابة الاسم المعروض والوصف ونوع أداة التحكم لكل وسيط، وإخفاء ما لا يستحق أداة. فالجدول يصير وثيقة عملية ومساحة انتباه في الوقت نفسه. والاستنتاج وحده لا يبلغ ذلك.",
+   "reveal_at": "auto",
+   "duration": 16.0
+  },
+  {
+   "template": "closing",
+   "id": "kinney-storybook-arg-types-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "لوحة الألوان",
+   "title_en": "Color Palette",
+   "title_px": 78,
+   "byline": "القسم التالي · لوحة الألوان",
+   "url": "/book/kinney/storybook/color-palette/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي لوحة الألوان.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ]
+}

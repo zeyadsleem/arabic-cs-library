@@ -1,0 +1,108 @@
+{
+ "id": "kinney/testing--authentication-example",
+ "book": "kinney",
+ "title": "Testing Authentication with Vitest (اختبار المصادقة باستخدام Vitest)",
+ "head_left": "Introduction to Testing (مدخل إلى الاختبارات)",
+ "head_right": "Testing Authentication with Vitest",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/testing--authentication-example.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-testing-authentication-example-p01",
+   "kicker": "المشروع",
+   "kicker_en": "The project",
+   "title": "نظام مصادقة بالتطوير الموجّه",
+   "title_en": "Auth built test-first",
+   "narration": "المثال يبني نظام مصادقة كاملًا بالتطوير الموجّه بالاختبارات مع Express وVitest: تسجيل مستخدم وتسجيل دخول وتسجيل خروج. فالاختبار يُكتب قبل الشيفرة، ثم تُكتب أقلّ شيفرة تجعله ينجح. وهذا الترتيب هو الدرس، والنظام مجرّد مثال عليه.",
+   "reveal_at": "auto",
+   "duration": 17.5,
+   "items": [
+    "تسجيل ومصادقة وخروج",
+    "تُبنى بالاختبارات أولًا",
+    "على خادم Express"
+   ]
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-authentication-example-p02",
+   "kicker": "الطبقات",
+   "kicker_en": "The layers",
+   "title": "ثلاثة أنواع",
+   "title_en": "Three kinds of test",
+   "narration": "الاختبارات تتوزّع على ثلاث طبقات: وحدات للنماذج ودوال التشفير، وتكامل لنقاط نهاية المصادقة، وأمان للتعامل مع رموز المصادقة. وكل طبقة تفحص ما لا تفحصه الأخرى. فالخلط بينها يجعل الاختبار هشًّا أو سطحيًّا.",
+   "reveal_at": "auto",
+   "duration": 16.0,
+   "items": [
+    "اختبارات وحدات للنماذج والتشفير",
+    "واختبارات تكامل لنقاط النهاية",
+    "واختبارات أمان للرموز"
+   ]
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-authentication-example-p03",
+   "kicker": "الدرس",
+   "kicker_en": "The lesson",
+   "title": "ما ينطبق على أي نظام",
+   "title_en": "What transfers",
+   "narration": "المثال طويل في تفاصيله، والوقت قصير. فالمهمّ أن تخرج بترتيب الخطوات: اختبار فاشل ثم شيفرة تجعله ينجح ثم إعادة ترتيب. فهذا الترتيب هو الذي ينطبق على أي نظام مصادقة أو غيره، لا الشيفرة بعينها.",
+   "reveal_at": "auto",
+   "duration": 17.0,
+   "items": [
+    "الدورة قصيرة والتفاصيل كثيرة",
+    "والمهمّ ترتيب الخطوات",
+    "لا حفظ الشيفرة"
+   ]
+  },
+  {
+   "template": "takeaway",
+   "id": "kinney-testing-authentication-example-p04",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "مثال على المنهج",
+   "title_en": "An example of the method",
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "ثلاث طبقات للاختبار",
+    "وكتابة تسبق الشيفرة",
+    "والمنهج هو الدرس"
+   ],
+   "narration": "الخلاصة: المثال يبني نظام مصادقة بالتطوير الموجّه بالاختبارات على ثلاث طبقات: وحدات وتكامل وأمان. وقيمته في المنهج لا في الشيفرة. فاختبار فاشل ثم شيفرة تجعله ينجح هو ما ينقل إلى مشروعك.",
+   "reveal_at": "auto",
+   "duration": 15.5
+  },
+  {
+   "template": "closing",
+   "id": "kinney-testing-authentication-example-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المحاكاة التلقائية في Vitest",
+   "title_en": "Auto-Mocking in Vitest",
+   "title_px": 78,
+   "byline": "القسم التالي · المحاكاة التلقائية في Vitest",
+   "url": "/book/kinney/testing/auto-mocking/",
+   "note": "Introduction to Testing — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي المحاكاة التلقائية في Vitest.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ]
+}

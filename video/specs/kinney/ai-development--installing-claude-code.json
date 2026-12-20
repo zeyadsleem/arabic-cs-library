@@ -1,0 +1,108 @@
+{
+ "id": "kinney/ai-development--installing-claude-code",
+ "book": "kinney",
+ "title": "Installation and Configuration (التثبيت والتهيئة)",
+ "head_left": "Developing with AI Tools (التطوير بأدوات الذكاء الاصطناعي)",
+ "head_right": "Installation and Configuration",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development--installing-claude-code.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-ai-development-installing-claude-code-p01",
+   "kicker": "الأداة",
+   "kicker_en": "The tool",
+   "title": "في الطرفية",
+   "title_en": "In the terminal",
+   "narration": "Claude Code أداة تطوير وكيلية تعمل في الطرفية وبيئات التطوير وأسطح المكتب والويب وسياقات الأتمتة. فهي ليست إضافة محرّر بل وكيل يعمل حيث تعمل أنت. وقوّتها أنها ترى المستودع وتنفّذ أوامر، ولهذا كان تثبيتها وإعدادها هو الدرس الأول.",
+   "reveal_at": "auto",
+   "duration": 19.0,
+   "items": [
+    "أداة تطوير وكيلية",
+    "تعمل في الطرفية والمحرّرات",
+    "وفي الويب والأتمتة"
+   ]
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-installing-claude-code-p02",
+   "kicker": "المثبّت",
+   "kicker_en": "The installer",
+   "title": "المسار الأصلي",
+   "title_en": "The native path",
+   "narration": "مسار التثبيت الحالي هو المثبّت الأصلي، وهو سطر واحد على كل نظام. وميزته أنه يدعم التحديثات التلقائية وقنوات الإصدار، ولهذا يُفضَّل على مديري الحزم. ومديرو الحزم بدائل مدعومة، لكنهم يتولّون التحديث بأنفسهم، وهذه مقايضة تُعرف قبل الاختيار.",
+   "reveal_at": "auto",
+   "duration": 18.5,
+   "items": [
+    "المثبّت الأصلي هو المسار الحالي",
+    "والتحديث التلقائي ميزته",
+    "ومديرو الحزم بديل"
+   ]
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-installing-claude-code-p03",
+   "kicker": "التحقّق",
+   "kicker_en": "Verify",
+   "title": "إصدار وطبيب",
+   "title_en": "Version and doctor",
+   "narration": "بعد التثبيت تحقّق بأمرين: أمر يطبع الإصدار، وأمر يفحص مشكلات البيئة والمصادقة الشائعة. والثاني يُشغَّل قبل تشخيص أي فشل خاص بمستودع، لأنه يكشف المشكلة العامة أولًا. فالتشخيص يبدأ من الأعمق لا من الأقرب.",
+   "reveal_at": "auto",
+   "duration": 16.5,
+   "items": [
+    "اطبع الإصدار",
+    "وشغّل فحص البيئة",
+    "قبل تشخيص أي فشل"
+   ]
+  },
+  {
+   "template": "takeaway",
+   "id": "kinney-ai-development-installing-claude-code-p04",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "ثبّت وتحقّق",
+   "title_en": "Install and verify",
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "المثبّت الأصلي مع تحديث تلقائي",
+    "ومديرو الحزم بديل بمقايضة",
+    "وفحص البيئة قبل التشخيص"
+   ],
+   "narration": "الخلاصة: Claude Code تُثبَّت بالمثبّت الأصلي الذي يدعم التحديث التلقائي، ومديرو الحزم بدائل بمقايضة في التحديث. وبعد التثبيت يُتحقَّق بالإصدار وفحص البيئة. والبيئة تُختار بحسب المشروع لا بحسب سهولة التثبيت.",
+   "reveal_at": "auto",
+   "duration": 15.0
+  },
+  {
+   "template": "closing",
+   "id": "kinney-ai-development-installing-claude-code-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "إدارة الجلسات",
+   "title_en": "Session Management",
+   "title_px": 78,
+   "byline": "القسم التالي · إدارة الجلسات",
+   "url": "/book/kinney/ai-development/claude-code-session-management/",
+   "note": "Developing with AI Tools — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي إدارة الجلسات.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ]
+}

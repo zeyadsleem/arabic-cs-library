@@ -1,0 +1,108 @@
+{
+ "id": "kinney/storybook--mdx",
+ "book": "kinney",
+ "title": "Using Storybook with MDX (استخدام Storybook مع MDX)",
+ "head_left": "Building Design Systems in Storybook (بناء أنظمة التصميم في Storybook)",
+ "head_right": "Using Storybook with MDX",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/storybook--mdx.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-storybook-mdx-p01",
+   "kicker": "ما هو",
+   "kicker_en": "What it is",
+   "title": "ماركداون مع JSX",
+   "title_en": "Markdown with JSX",
+   "narration": "MDX أساسًا ماركداون مع JSX، وStorybook يتيح توثيق المكوّنات به. فالمرونة كبيرة: تعرض المكوّنات والقصص وأدوات التحكم والتوثيق في صفحة واحدة. وهذا يجعله مناسبًا لصفحات التوثيق التي تشرح قرارًا لا لسرد قصص فقط.",
+   "reveal_at": "auto",
+   "duration": 16.5,
+   "items": [
+    "MDX ماركداون مع JSX",
+    "يُستعمل لتوثيق المكوّنات",
+    "بمرونة كبيرة"
+   ]
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-mdx-p02",
+   "kicker": "القيد",
+   "kicker_en": "The constraint",
+   "title": "React فقط",
+   "title_en": "React only",
+   "narration": "قيد مهمّ: ملفات MDX تستخدم React، حتى لو كانت مكوّناتك وقصصك بإطار عمل آخر يدعمه Storybook. فالقيد في طبقة التوثيق لا في المكوّنات. ومن لم يعرفه ظنّ أن الإطار غير مدعوم، والحقيقة أن ملف التوثيق هو الذي يفرض React.",
+   "reveal_at": "auto",
+   "duration": 19.5,
+   "items": [
+    "ملفات MDX تستخدم React",
+    "حتى لو كان إطارك غيره",
+    "فهذا قيد يجب معرفته"
+   ]
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-mdx-p03",
+   "kicker": "الالتقاط",
+   "kicker_en": "Discovery",
+   "title": "أين يبحث",
+   "title_en": "Where it looks",
+   "narration": "افتراضيًا يلتقط Storybook أي ملف MDX في مشروعك، ويمكن تضييق البحث بتحديد المسارات في إعداد القصص. والتحديد المفيد حين يكون في المشروع ملفات MDX ليست توثيقًا لمكوّنات. فالقاعدة أن يكون النمط صريحًا بما يكفي ليعرف القارئ ما يدخل.",
+   "reveal_at": "auto",
+   "duration": 19.0,
+   "items": [
+    "يلتقط ملفات MDX افتراضيًا",
+    "ويمكن تحديد المسارات",
+    "في إعداد القصص"
+   ]
+  },
+  {
+   "template": "takeaway",
+   "id": "kinney-storybook-mdx-p04",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "توثيق بمرونة",
+   "title_en": "Documentation with flexibility",
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "MDX ماركداون مع JSX",
+    "ويشترط React",
+    "والمسارات تُحدَّد"
+   ],
+   "narration": "الخلاصة: MDX في Storybook يوثّق المكوّنات بمرونة كبيرة، لأنه يمزج الماركداون بمكوّنات JSX. ويشترط React في ملفات التوثيق، ويُضبط نمط الملفات في الإعداد. فالتوثيق صار صفحة حيّة لا تعليقًا بجانب الشيفرة.",
+   "reveal_at": "auto",
+   "duration": 15.5
+  },
+  {
+   "template": "closing",
+   "id": "kinney-storybook-mdx-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تحسين argTypes بالبيانات الوصفية",
+   "title_en": "Improving argTypes with Metadata",
+   "title_px": 78,
+   "byline": "القسم التالي · تحسين argTypes بالبيانات الوصفية",
+   "url": "/book/kinney/storybook/arg-types/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي تحسين argTypes بالبيانات الوصفية.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ]
+}

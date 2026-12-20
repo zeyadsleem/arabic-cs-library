@@ -1,0 +1,108 @@
+{
+ "id": "kinney/full-stack-typescript--zod-schemas-from-prisma",
+ "book": "kinney",
+ "title": "Generate Zod Schemas from Prisma (توليد مخططات Zod من Prisma)",
+ "head_left": "Full Stack TypeScript (TypeScript للويب الكامل)",
+ "head_right": "Generate Zod Schemas from Prisma",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/full-stack-typescript--zod-schemas-from-prisma.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-zod-schemas-from-prisma-p01",
+   "kicker": "المولّد",
+   "kicker_en": "The generator",
+   "title": "سطران في الإعداد",
+   "title_en": "Two lines of config",
+   "narration": "بعد إعداد Prisma يأتي التوليد. أداة تولّد مخططات Zod من مخطط Prisma تُضاف إلى الإعداد بمولّد له اسم، ثم أمر واحد يولّد الملفات. فلا تكتب المخطط بيدك مرة ثانية، ولا يختلف عن مخطط قاعدة البيانات.",
+   "reveal_at": "auto",
+   "duration": 17.5,
+   "items": [
+    "أداة تولّد المخططات من المخطط",
+    "وتُضاف إلى إعداد Prisma",
+    "ثم أمر توليد واحد"
+   ]
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-zod-schemas-from-prisma-p02",
+   "kicker": "لماذا يهمّ",
+   "kicker_en": "Why it matters",
+   "title": "مصدر واحد",
+   "title_en": "One source",
+   "narration": "قيمة ذلك أن مصدر الحقيقة واحد. لو كتبت مخططات Zod بيدك لانحرف أحدها عن قاعدة البيانات عند أول تغيير، ولظهر الخطأ في وقت التشغيل. والتوليد يجعل التغيير يسري إلى الطبقتين معًا، ويحوّل الانحراف إلى خطأ تصريف.",
+   "reveal_at": "auto",
+   "duration": 18.0,
+   "items": [
+    "مخطط قاعدة البيانات مصدر الحقيقة",
+    "والمخططات تُشتقّ منه",
+    "فلا تناقض بين الطبقتين"
+   ]
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-zod-schemas-from-prisma-p03",
+   "kicker": "الحدّ",
+   "kicker_en": "The limit",
+   "title": "ما يولَّد وما يُكتب",
+   "title_en": "Generated and written",
+   "narration": "المولّد يعطي الأشكال لا القواعد الخاصة. فقيد مثل طول الاسم أو صيغة بريد يُضاف بعد التوليد أو في طبقة وسيطة، لأن قاعدة العمل ليست في مخطط قاعدة البيانات. فالتوليد بداية لا نهاية، ومن ظنّه نهاية أعاد كتابة القواعد في كل مكان.",
+   "reveal_at": "auto",
+   "duration": 20.5,
+   "items": [
+    "الأشكال تُولَّد",
+    "والقواعد الخاصة تُضاف حولها",
+    "فالتوليد بداية لا نهاية"
+   ]
+  },
+  {
+   "template": "takeaway",
+   "id": "kinney-full-stack-typescript-zod-schemas-from-prisma-p04",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "ولّد لا تكرّر",
+   "title_en": "Generate, do not duplicate",
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "المولّد يشتقّ من مخطط Prisma",
+    "فالمصدر واحد",
+    "والقواعد الخاصة تُضاف بعده"
+   ],
+   "narration": "الخلاصة: توليد مخططات Zod من Prisma يتم بمولّد في الإعداد وأمر واحد، فيبقى مصدر الحقيقة واحدًا ولا ينحرف المخطط عن قاعدة البيانات. والأشكال تُولَّد، وقواعد العمل تُضاف بعد التوليد. فالتكرار اليدوي هو ما يُتجنَّب.",
+   "reveal_at": "auto",
+   "duration": 17.0
+  },
+  {
+   "template": "closing",
+   "id": "kinney-full-stack-typescript-zod-schemas-from-prisma-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "توليد tRPC من Prisma",
+   "title_en": "Generate tRPC with Prisma",
+   "title_px": 78,
+   "byline": "القسم التالي · توليد tRPC من Prisma",
+   "url": "/book/kinney/full-stack-typescript/prisma-trpc/",
+   "note": "Full Stack TypeScript — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي توليد tRPC من Prisma.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ]
+}

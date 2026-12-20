@@ -1,0 +1,108 @@
+{
+ "id": "kinney/storybook--figma-in-storybook",
+ "book": "kinney",
+ "title": "Figma in Storybook (Figma في Storybook)",
+ "head_left": "Building Design Systems in Storybook (بناء أنظمة التصميم في Storybook)",
+ "head_right": "Figma in Storybook",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/storybook--figma-in-storybook.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-storybook-figma-in-storybook-p01",
+   "kicker": "لماذا",
+   "kicker_en": "Why",
+   "title": "التصميم بجانب التنفيذ",
+   "title_en": "Design beside the build",
+   "narration": "من المفيد أن ترى ما تنفّذه في المكان الذي تراجعه فيه. فإذا كنت تستخدم Figma، يربط الملحق القصة بتصميمها فتظهر الصورة بجانب المكوّن. فالمقارنة تصير مباشرة بلا تبديل نافذة، وهذا يقلّل الفرق بين ما صُمّم وما بُني.",
+   "reveal_at": "auto",
+   "duration": 18.5,
+   "items": [
+    "مراجعة التنفيذ تحتاج التصميم",
+    "والملحق يضع الاثنين معًا",
+    "فتقارن بلا تبديل"
+   ]
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-figma-in-storybook-p02",
+   "kicker": "الإعداد",
+   "kicker_en": "Setup",
+   "title": "ملحق ورابط",
+   "title_en": "An addon and a link",
+   "narration": "الإعداد خطوتان: تثبيت ملحق التصاميم بأمر واحد يضيفه إلى الإعداد، ثم نسخ رابط التصميم من زر المشاركة، ووضعه في معاملات القصة بنوعه ورابطه. وبعدها يظهر التصميم بجانب القصة عند التشغيل.",
+   "reveal_at": "auto",
+   "duration": 15.0,
+   "items": [
+    "تثبيت ملحق التصاميم",
+    "ونسخ رابط التصميم",
+    "ووضعه في معاملات القصة"
+   ]
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-figma-in-storybook-p03",
+   "kicker": "الحدّ",
+   "kicker_en": "The limit",
+   "title": "صورة لا فحص",
+   "title_en": "A view, not a check",
+   "narration": "الملحق يعرض التصميم ولا يفحصه: لا يكشف فرقًا تلقائيًّا ولا يفشل عند الاختلاف. فقيمته في المراجعة البشرية لا في البوابة. والفحص التلقائي للفرق البصري موضوع آخر يأتي لاحقًا في الدورة. فالخلط بينهما يوقع في طمأنينة كاذبة.",
+   "reveal_at": "auto",
+   "duration": 18.0,
+   "items": [
+    "الملحق يعرض لا يفحص",
+    "فلا يكشف الفرق تلقائيًّا",
+    "والاختبار البصري شيء آخر"
+   ]
+  },
+  {
+   "template": "takeaway",
+   "id": "kinney-storybook-figma-in-storybook-p04",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "التصميم بجانب القصة",
+   "title_en": "The design beside the story",
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "ملحق يربط القصة بالتصميم",
+    "ويعرض لا يفحص",
+    "والمراجعة تصير مباشرة"
+   ],
+   "narration": "الخلاصة: ملحق التصاميم يضع تصميم Figma بجانب القصة بمجرد تثبيته ووضع الرابط في المعاملات. وقيمته في المراجعة المباشرة، لا في الفحص التلقائي. فالقرار قرار عرض لا بوابة، والفحص البصري موضوع آخر.",
+   "reveal_at": "auto",
+   "duration": 15.5
+  },
+  {
+   "template": "closing",
+   "id": "kinney-storybook-figma-in-storybook-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "إضافة ملحق إلى Storybook",
+   "title_en": "Add an Addon to Storybook",
+   "title_px": 78,
+   "byline": "القسم التالي · إضافة ملحق إلى Storybook",
+   "url": "/book/kinney/storybook/add-an-addon/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي إضافة ملحق إلى Storybook.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ]
+}

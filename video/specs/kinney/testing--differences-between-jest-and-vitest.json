@@ -1,0 +1,108 @@
+{
+ "id": "kinney/testing--differences-between-jest-and-vitest",
+ "book": "kinney",
+ "title": "Differences Between Jest and Vitest (الفروق بين Jest وVitest)",
+ "head_left": "Introduction to Testing (مدخل إلى الاختبارات)",
+ "head_right": "Differences Between Jest and Vitest",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/testing--differences-between-jest-and-vitest.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-testing-differences-between-jest-and-vitest-p01",
+   "kicker": "الخلاصة أولًا",
+   "kicker_en": "The short answer",
+   "title": "الفرق ضئيل",
+   "title_en": "The difference is small",
+   "narration": "الخلاصة السريعة: الفرق بينهما ضئيل جدًا، والأرجح أنه لا يهمّ أيّهما تختار. فالاختيار هنا ليس قرارًا مصيريًّا، ومعظم ما تتعلّمه في أحدهما ينطبق على الآخر. فابدأ بالعمل بدل أن تنتظر الإجابة المثالية.",
+   "reveal_at": "auto",
+   "duration": 16.0,
+   "items": [
+    "الفرق بينهما ضئيل",
+    "والأرجح أنه لا يهمّ",
+    "فاختر ما يناسب مشروعك"
+   ]
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-differences-between-jest-and-vitest-p02",
+   "kicker": "القاعدة",
+   "kicker_en": "The rule of thumb",
+   "title": "حسب الأدوات",
+   "title_en": "Follow your tooling",
+   "narration": "القاعدة العملية: اختر الإطار الذي يحيط به مشروعك. فـJest مدمج في قوالب معروفة ويأتي جاهزًا في كثير من المشاريع. وVitest مبني للعمل مع Vite، وهو الافتراضي في بعض أطر العمل، ويمكن استعماله مع React أيضًا. فالأدوات المحيطة تحسم الاختيار أكثر من المزايا.",
+   "reveal_at": "auto",
+   "duration": 21.0,
+   "items": [
+    "Jest مدمج في قوالب معروفة",
+    "Vitest مبني على Vite",
+    "فاختر ما يحيطك"
+   ]
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-differences-between-jest-and-vitest-p03",
+   "kicker": "الترحيل",
+   "kicker_en": "Migration",
+   "title": "الانتقال سهل",
+   "title_en": "Switching is easy",
+   "narration": "لأن الواجهة متشابهة، الانتقال من أحدهما إلى الآخر ليس هجرة كبيرة: معظم الاستدعاءات تعمل كما هي، والفروق تُذكر عند الحاجة. وهذا سبب إضافي لعدم إطالة التفكير: قرار قابل للتراجع. فالمخاطرة في الاختيار أقلّ ممّا يبدو.",
+   "reveal_at": "auto",
+   "duration": 17.5,
+   "items": [
+    "واجهة متشابهة",
+    "وفروق تُذكر عند الحاجة",
+    "فالانتقال ليس هجرة"
+   ]
+  },
+  {
+   "template": "takeaway",
+   "id": "kinney-testing-differences-between-jest-and-vitest-p04",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "لا يهمّ كثيرًا",
+   "title_en": "It hardly matters",
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "الفرق ضئيل",
+    "والأدوات تحسم الاختيار",
+    "والانتقال سهل"
+   ],
+   "narration": "الخلاصة: الفرق بين Jest وVitest ضئيل، والأدوات المحيطة بمشروعك هي التي تحسم الاختيار. والانتقال بينهما سهل لأن الواجهة متشابهة. فلا تُطل التفكير في قرار قابل للتراجع.",
+   "reveal_at": "auto",
+   "duration": 13.0
+  },
+  {
+   "template": "closing",
+   "id": "kinney-testing-differences-between-jest-and-vitest-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "ترشيح الاختبارات",
+   "title_en": "Filtering Tests",
+   "title_px": 78,
+   "byline": "القسم التالي · ترشيح الاختبارات",
+   "url": "/book/kinney/testing/filtering-tests/",
+   "note": "Introduction to Testing — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ترشيح الاختبارات.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ]
+}

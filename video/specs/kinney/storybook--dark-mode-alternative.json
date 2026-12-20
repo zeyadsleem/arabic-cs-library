@@ -1,0 +1,108 @@
+{
+ "id": "kinney/storybook--dark-mode-alternative",
+ "book": "kinney",
+ "title": "An Alternative Approach to Dark Mode (أسلوب بديل للوضع الداكن)",
+ "head_left": "Building Design Systems in Storybook (بناء أنظمة التصميم في Storybook)",
+ "head_right": "An Alternative Approach to Dark Mode",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/storybook--dark-mode-alternative.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-storybook-dark-mode-alternative-p01",
+   "kicker": "الفرق",
+   "kicker_en": "The difference",
+   "title": "لا ألوان في الشيفرة",
+   "title_en": "No colours in the code",
+   "narration": "الأسلوب هنا مختلف قليلًا: لا نشير إلى الألوان إطلاقًا في الشيفرة، بل إلى ألوان دلالية للعناصر تشير إلى متغيّرات CSS. فالمكوّن يطلب لون خلفية لا لونًا بعينه، والتبديل يقع في المتغيّرات لا في الشيفرة.",
+   "reveal_at": "auto",
+   "duration": 17.0,
+   "items": [
+    "لا نشير إلى الألوان",
+    "بل إلى ألوان دلالية",
+    "تشير إلى متغيّرات"
+   ]
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-dark-mode-alternative-p02",
+   "kicker": "المكسب",
+   "kicker_en": "The gain",
+   "title": "تبديل في مكان",
+   "title_en": "Switch in one place",
+   "narration": "المكسب أن الوضع الداكن يصير تبديل قيم المتغيّرات في مكان واحد، فلا تُلمس المكوّنات ولا تُضاف شروط لون في كل ملف. وسمة جديدة كلها تصير مجموعة قيم أخرى للمتغيّرات نفسها. فالتصميم يقاس بطبقة دلالية لا بأسماء ألوان.",
+   "reveal_at": "auto",
+   "duration": 18.5,
+   "items": [
+    "الوضع الداكن يبدّل المتغيّرات",
+    "فلا تُلمس المكوّنات",
+    "والسمة كلها تتبدّل"
+   ]
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-dark-mode-alternative-p03",
+   "kicker": "الثمن",
+   "kicker_en": "The price",
+   "title": "طبقة إضافية",
+   "title_en": "One more layer",
+   "narration": "الثمن طبقة تسمية: لزم اختيار أسماء دلالية متّفق عليها، وأن يتعلّمها الفريق، وأن تُوثَّق. فإن ساءت التسمية صار الأسلوب أسوأ من الألوان المباشرة. فالمكسب حقيقي، لكنه مشروط بانضباط التسمية.",
+   "reveal_at": "auto",
+   "duration": 14.5,
+   "items": [
+    "لزم تسمية دلالية",
+    "واتفاق على أسماء المتغيّرات",
+    "والفريق يتعلّمها"
+   ]
+  },
+  {
+   "template": "takeaway",
+   "id": "kinney-storybook-dark-mode-alternative-p04",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "دلالة لا لون",
+   "title_en": "Semantics, not colour",
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "الألوان الدلالية تشير إلى متغيّرات",
+    "والتبديل في مكان واحد",
+    "وثمنه اتفاق على الأسماء"
+   ],
+   "narration": "الخلاصة: الأسلوب البديل يستعمل ألوانًا دلالية تشير إلى متغيّرات CSS، فيصير تبديل السمة تغيير قيم في مكان واحد. والمكسب أن المكوّنات لا تُلمس، والثمن اتفاق على تسمية دلالية. فالقرار قرار تسمية قبل أن يكون قرار لون.",
+   "reveal_at": "auto",
+   "duration": 18.0
+  },
+  {
+   "template": "closing",
+   "id": "kinney-storybook-dark-mode-alternative-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تنفيذ مكوّن Callout",
+   "title_en": "Implementing a Callout Component",
+   "title_px": 78,
+   "byline": "القسم التالي · تنفيذ مكوّن Callout",
+   "url": "/book/kinney/storybook/callout-component-exercise/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي تنفيذ مكوّن Callout.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ]
+}

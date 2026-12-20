@@ -1,0 +1,108 @@
+{
+ "id": "kinney/storybook--class-variance-authority",
+ "book": "kinney",
+ "title": "Class Variance Authority (إنشاء المتغيّرات باستخدام Class Variance Authority)",
+ "head_left": "Building Design Systems in Storybook (بناء أنظمة التصميم في Storybook)",
+ "head_right": "Class Variance Authority",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/storybook--class-variance-authority.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-storybook-class-variance-authority-p01",
+   "kicker": "الأداة",
+   "kicker_en": "The tool",
+   "title": "متغيّرات بأصناف",
+   "title_en": "Variants from classes",
+   "narration": "Class Variance Authority أداة مستقلة عن إطار العمل تُنشئ بها متغيّرات لمكوّن بأصناف مختلفة. وهي بسيطة إلى حدّ أنك تستطيع كتابتها بنفسك، لكن لا حاجة. وقيمتها أنها تجمع تعريف الأنماط في مكان واحد بدل شروط متفرّقة في الشيفرة.",
+   "reveal_at": "auto",
+   "duration": 19.0,
+   "items": [
+    "أداة مستقلة عن الإطار",
+    "تُنشئ متغيّرات بأصناف",
+    "ولا تحتاج إلى إطار معيّن"
+   ]
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-class-variance-authority-p02",
+   "kicker": "ما تعطيه",
+   "kicker_en": "What it gives",
+   "title": "أربعة أشياء",
+   "title_en": "Four things",
+   "narration": "تعطيك أربعة: تعريف مجموعة أنماط أساسية للمكوّن، وأنماط خاصة بكل متغيّر، وقيمًا افتراضية حين لا يُحدَّد متغيّر، ومتغيّرات مركّبة تجمع أكثر من بُعد. والأخيرة هي التي تنقذك من جدول شروط ضخم، لأن التركيب يُكتب مرة واحدة.",
+   "reveal_at": "auto",
+   "duration": 18.0,
+   "items": [
+    "أنماط أساسية",
+    "وأنماط لكل متغيّر",
+    "وقيم افتراضية ومتغيّرات مركّبة"
+   ]
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-class-variance-authority-p03",
+   "kicker": "مع Tailwind",
+   "kicker_en": "With Tailwind",
+   "title": "يعملان معًا",
+   "title_en": "They work together",
+   "narration": "تعمل الأداة مع Tailwind عملًا ممتازًا، لكنها لا تحتاجه: يمكن استعمال أصناف مساعدة أو أصناف وحدات CSS كما في المثال السابق. ومع Tailwind وإضافة المحرّر ثمّة تعديل صغير في إعدادات المشروع ليعمل الإكمال التلقائي. فالأداة مرنة في الطبقة التي تختارها.",
+   "reveal_at": "auto",
+   "duration": 20.0,
+   "items": [
+    "تعمل مع Tailwind وغيره",
+    "وحتى بأصناف وحدات CSS",
+    "وإعداد الإضافة للتحرير"
+   ]
+  },
+  {
+   "template": "takeaway",
+   "id": "kinney-storybook-class-variance-authority-p04",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "متغيّرات في مكان",
+   "title_en": "Variants in one place",
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "أنماط أساسية ومتغيّرات",
+    "وقيم افتراضية ومركّبات",
+    "وتعمل مع أي أصناف"
+   ],
+   "narration": "الخلاصة: الأداة تجمع أنماط المكوّن في تعريف واحد: أساس و متغيّرات وقيم افتراضية ومركّبات. وتعمل مع Tailwind أو أي أصناف أخرى. فبدل شروط متفرّقة في الشيفرة، صار للمكوّن تعريف واحد يُقرأ ويُعدَّل.",
+   "reveal_at": "auto",
+   "duration": 16.0
+  },
+  {
+   "template": "closing",
+   "id": "kinney-storybook-class-variance-authority-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "إضافة متغيّر الحجم باستخدام CVA",
+   "title_en": "Adding a Size Variant with CVA",
+   "title_px": 78,
+   "byline": "القسم التالي · إضافة متغيّر الحجم باستخدام CVA",
+   "url": "/book/kinney/storybook/adding-a-size-variant/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي إضافة متغيّر الحجم باستخدام CVA.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "id": "kinney/storybook--setting-up",
+ "book": "kinney",
+ "title": "Setting Up Storybook (إعداد Storybook)",
+ "head_left": "Building Design Systems in Storybook (بناء أنظمة التصميم في Storybook)",
+ "head_right": "Setting Up Storybook",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/storybook--setting-up.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-storybook-setting-up-p01",
+   "kicker": "الأمر",
+   "kicker_en": "The command",
+   "title": "أمر واحد",
+   "title_en": "One command",
+   "narration": "Storybook يتولّى معظم إعداده بنفسه. داخل مشروع قائم تشغّل أمر التهيئة، فيلقي نظرة على مشروعك ويحاول معرفة إطار العمل وأدوات البناء التي تستخدمها، ثم يثبّت الاعتماديات المناسبة. فالخطوة الأولى أمر واحد لا دليل إعداد.",
+   "reveal_at": "auto",
+   "duration": 17.0,
+   "items": [
+    "أمر التهيئة",
+    "يقرأ مشروعك",
+    "ويثبّت ما يلزم"
+   ]
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-setting-up-p02",
+   "kicker": "الاعتماديات",
+   "kicker_en": "The dependencies",
+   "title": "ما يُثبَّت",
+   "title_en": "What gets installed",
+   "narration": "ما يثبّته: حزم الأساسات والتفاعل والروابط والكتل، وحزمة إطار العمل مع أداة البناء الخاصة به، وحزمة الاختبار. وإضافة فحص الشيفرة تُثبَّت فقط إن كنت تستخدم الفحص أصلًا، وحزمة التعريف تُثبَّت مع أطر معيّنة وستزيلها لاحقًا على الأرجح.",
+   "reveal_at": "auto",
+   "duration": 18.5,
+   "items": [
+    "حزم الأساس والتفاعل والروابط",
+    "وحزمة React مع أداة البناء",
+    "وحزمة الاختبار"
+   ]
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-setting-up-p03",
+   "kicker": "المجلد",
+   "kicker_en": "The folder",
+   "title": "ملفان",
+   "title_en": "Two files",
+   "narration": "ينشئ أيضًا مجلد إعداد في جذر مشروعك فيه ملف رئيسي وملف معاينة. الأول يحدّد القصص والملحقات وإطار العمل، والثاني يضبط ما يظهر حول كل قصة. وهما المكان الذي تُضاف فيه الملحقات وتُضبط الخيارات العامة، فاعرفهما من البداية.",
+   "reveal_at": "auto",
+   "duration": 18.5,
+   "items": [
+    "مجلد إعداد في الجذر",
+    "وفيه ملف رئيسي وملف معاينة",
+    "وهما مكان كل ضبط"
+   ]
+  },
+  {
+   "template": "takeaway",
+   "id": "kinney-storybook-setting-up-p04",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "تهيئة تلقائية",
+   "title_en": "Automatic setup",
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "أمر واحد يقرأ المشروع",
+    "ويثبّت ما يلزم",
+    "ومجلد إعداد للضبط"
+   ],
+   "narration": "الخلاصة: إعداد Storybook أمر واحد يقرأ مشروعك ويكتشف إطار العمل وأدوات البناء ويثبّت الاعتماديات المناسبة. وينشئ مجلد إعداد فيه الملف الرئيسي وملف المعاينة، وهما موضع كل ضبط لاحق. فالإعداد ليس عملًا يدويًّا طويلًا.",
+   "reveal_at": "auto",
+   "duration": 16.5
+  },
+  {
+   "template": "closing",
+   "id": "kinney-storybook-setting-up-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "بيئات Storybook المعزولة",
+   "title_en": "Storybook Sandboxes",
+   "title_px": 78,
+   "byline": "القسم التالي · بيئات Storybook المعزولة",
+   "url": "/book/kinney/storybook/sandboxes/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي بيئات Storybook المعزولة.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ]
+}

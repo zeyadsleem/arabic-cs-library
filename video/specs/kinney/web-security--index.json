@@ -1,0 +1,108 @@
+{
+ "id": "kinney/web-security--index",
+ "book": "kinney",
+ "title": "Web Security (أمن الويب)",
+ "head_left": "Web Security (أمن الويب)",
+ "head_right": "Web Security",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/web-security--index.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-web-security-index-p01",
+   "kicker": "المحتوى",
+   "kicker_en": "The content",
+   "title": "مادة تكميلية",
+   "title_en": "Supplementary material",
+   "narration": "هذه الصفحة محتوى تكميلي لورشة أمن الويب مع Frontend Masters. فهي ليست دورة كاملة بذاتها بل مادة مساندة لورشة صُمِّمت لمطوّري واجهات الويب ومهندسي JavaScript. فاقرأها على هذا الأساس: مدخل ومراجع، لا منهج متكامل.",
+   "reveal_at": "auto",
+   "duration": 17.0,
+   "items": [
+    "محتوى تكميلي لورشة",
+    "لمطوّري الواجهات",
+    "ومهندسي JavaScript"
+   ]
+  },
+  {
+   "template": "section",
+   "id": "kinney-web-security-index-p02",
+   "kicker": "ما تغطّيه",
+   "kicker_en": "What it covers",
+   "title": "من الأساس إلى المتقدّم",
+   "title_en": "From basics to advanced",
+   "narration": "الورشة تغطّي موضوعات من المبادئ الأساسية إلى التقنيات الأمنية المتقدّمة، ويتعرّف المشاركون على الثغرات الشائعة واستراتيجيات الوقاية وأفضل الممارسات لتأمين تطبيقات الويب. وفيها تمارين عملية لتطبيق المفاهيم في سيناريوهات واقعية. فالجانب العملي جزء من المنهج لا إضافة.",
+   "reveal_at": "auto",
+   "duration": 18.5,
+   "items": [
+    "مبادئ أساسية",
+    "وتقنيات متقدّمة",
+    "وثغرات شائعة ووقاية"
+   ]
+  },
+  {
+   "template": "section",
+   "id": "kinney-web-security-index-p03",
+   "kicker": "المصادر",
+   "kicker_en": "The sources",
+   "title": "مستودع وشرائح وأداة",
+   "title_en": "A repo, slides and a tool",
+   "narration": "المصادر المذكورة: مستودع الشيفرة على GitHub، والشرائح على منصّة العرض. وكل ما تحتاجه تقريبًا مُضمَّن في المستودع، لكن ثمّة أداة نفق تُستعمل لفترة وجيزة في أحد الأمثلة إن أردت تجربتها. فالمستودع هو نقطة البداية العملية.",
+   "reveal_at": "auto",
+   "duration": 17.5,
+   "items": [
+    "مستودع الشيفرة",
+    "والشرائح",
+    "وأداة نفق للعرض"
+   ]
+  },
+  {
+   "template": "takeaway",
+   "id": "kinney-web-security-index-p04",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "مدخل ومراجع",
+   "title_en": "An entry point and references",
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "مادة تكميلية لورشة",
+    "وتغطية من الأساس إلى المتقدّم",
+    "والمستودع نقطة البداية"
+   ],
+   "narration": "الخلاصة: هذه الصفحة مدخل تكميلي إلى أمن الويب: تغطية من المبادئ إلى التقنيات المتقدّمة، ومصادر عملية في المستودع والشرائح. فقيمتها في توجيهك إلى المادة الكاملة، لا في أن تحلّ محلّها.",
+   "reveal_at": "auto",
+   "duration": 15.0
+  },
+  {
+   "template": "closing",
+   "id": "kinney-web-security-index-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "دورات ستيف كيني التطبيقية",
+   "title_en": "Steve Kinney's Courses",
+   "title_px": 78,
+   "byline": "القسم التالي · دورات ستيف كيني التطبيقية",
+   "url": "/book/kinney/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "تكتمل بذلك دورة أمن الويب، ونعود إلى دورات ستيف كيني التطبيقية.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ]
+}

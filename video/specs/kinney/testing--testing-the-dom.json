@@ -1,0 +1,108 @@
+{
+ "id": "kinney/testing--testing-the-dom",
+ "book": "kinney",
+ "title": "The Setup (التهيئة)",
+ "head_left": "Introduction to Testing (مدخل إلى الاختبارات)",
+ "head_right": "The Setup",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/testing--testing-the-dom.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-testing-testing-the-dom-p01",
+   "kicker": "النقص",
+   "kicker_en": "The gap",
+   "title": "بيئة بلا صفحة",
+   "title_en": "An environment without a page",
+   "narration": "Node يشغّل JavaScript تمامًا كما يفعل المتصفّح، لكنه يفتقد ما تجده في متصفّحك: الـ DOM. فاختبار مكوّن يرسم عنصرًا يحتاج بيئة تحاكي الصفحة. وبلا ذلك تفشل الاختبارات لسبب لا علاقة له بالشيفرة التي تختبرها.",
+   "reveal_at": "auto",
+   "duration": 17.0,
+   "items": [
+    "Node يشغّل JavaScript",
+    "لكنه بلا DOM",
+    "فالمكوّن لا يُرسم"
+   ]
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-testing-the-dom-p02",
+   "kicker": "الحل",
+   "kicker_en": "The fix",
+   "title": "بيئة في الإعداد",
+   "title_en": "An environment in the config",
+   "narration": "الحلّ ضبط مكتبة DOM كبيئة لاختباراتك في إعداد الإطار. ويمكن اختيار مكتبة أخفّ وأسرع بدلًا منها. ويمكن أيضًا ضبط البيئة لكل ملف على حدة بتعليق في أعلى الملف، وهذا مفيد حين تحتاج ملفات قليلة بيئة مختلفة عن البقية.",
+   "reveal_at": "auto",
+   "duration": 19.0,
+   "items": [
+    "مكتبة تحاكي الصفحة",
+    "تُضبط كبيئة للاختبارات",
+    "أو لكل ملف"
+   ]
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-testing-the-dom-p03",
+   "kicker": "المفاضلة",
+   "kicker_en": "The trade-off",
+   "title": "دقة أو سرعة",
+   "title_en": "Accuracy or speed",
+   "narration": "المفاضلة واضحة: المكتبة الأولى تهدف إلى دقة تحاكي المتصفّح، فمنطقها أدقّ لكنها أبطأ وأثقل في الذاكرة. والثانية تهدف إلى الأداء والسرعة، فتفوتها تفاصيل معايير كاملة. فاختر الدقة حين يعتمد اختبارك على سلوك متصفّح دقيق، والسرعة حين لا يعتمد.",
+   "reveal_at": "auto",
+   "duration": 19.0,
+   "items": [
+    "الأولى تحاكي المتصفّح بدقة",
+    "والثانية أسرع وأخفّ",
+    "فاختر بحسب حاجتك"
+   ]
+  },
+  {
+   "template": "takeaway",
+   "id": "kinney-testing-testing-the-dom-p04",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "بيئة تحاكي الصفحة",
+   "title_en": "An environment that imitates the page",
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "Node بلا DOM لا يرسم",
+    "فالبيئة تُضبط",
+    "والدقة تقابلها السرعة"
+   ],
+   "narration": "الخلاصة: اختبار المكوّنات يحتاج بيئة DOM، وتُضبط في الإعداد أو لكل ملف. والاختيار بين مكتبة دقيقة بطيئة وأخرى سريعة أخفّ. فالتعيين قرار هندسي بحسب ما يفحصه الاختبار، لا تفضيلًا عامًّا.",
+   "reveal_at": "auto",
+   "duration": 15.0
+  },
+  {
+   "template": "closing",
+   "id": "kinney-testing-testing-the-dom-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مثال أساسي",
+   "title_en": "A Basic Example",
+   "title_px": 78,
+   "byline": "القسم التالي · مثال أساسي",
+   "url": "/book/kinney/testing/testing-the-dom-example/",
+   "note": "Introduction to Testing — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي مثال أساسي.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ]
+}
