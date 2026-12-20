@@ -1,0 +1,103 @@
+{
+ "id": "kinney/self-testing-ai-agents--lab-harden-the-flaky-rate-book-test",
+ "book": "kinney",
+ "title": "Lab (مختبر: تحصين اختبار تقييم الكتاب المتذبذب)",
+ "head_left": "Self-Testing AI Agents (وكلاء ذكاء اصطناعي يختبرون أنفسهم)",
+ "head_right": "Lab",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/self-testing-ai-agents--lab-harden-the-flaky-rate-book-test.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-self-testing-ai-agents-lab-harden-the-flaky-rate-book-test-p01",
+   "kicker": "المهمة",
+   "kicker_en": "The task",
+   "title": "ملف اختبار من الصفر",
+   "title_en": "A spec file built by hand",
+   "items": [
+    "النسخة الانطلاقية لا تشحن الملف",
+    "فتبنيه بيدك",
+    "وتربط فيه كل نمط تعلمته"
+   ],
+   "narration": "النسخة الانطلاقية لا تشحن ملف اختبار التقييم، ومهمتك أن تبنيه بيدك من نسخة خشنة عمدًا. وتربط فيه المصادقة وبيانات الزرع والمحددات وأنماط الانتظار أثناء تقدّمك. والقيمة أن الأنماط تستقرّ في أصابعك لا في عينيك: كل واحد يُكتب مرة، ويُرى أثره في استقرار الاختبار.",
+   "reveal_at": "auto",
+   "duration": 21.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-self-testing-ai-agents-lab-harden-the-flaky-rate-book-test-p02",
+   "kicker": "البداية",
+   "kicker_en": "The start",
+   "title": "نسخة خشنة عمدًا",
+   "title_en": "A deliberately rough start",
+   "code": "test('user can rate a book', async ({ page }) => {\n  await page.goto('/login');\n  await page.fill('[name=email]', 'alice@example.com');\n  await page.click('button[type=submit]');\n  await page.waitForTimeout(1000);\n  // ...\n});",
+   "code_caption": "تسجيل دخول ومهل سحرية",
+   "narration": "البداية فيها ثلاثة عيوب مقصودة: تسجيل دخول عبر الواجهة في أعلى الاختبار، وثلاث مهل سحرية بأرقام مختلفة، ومحددات هشّة تعتمد على الأصناف. وكل عيب منها يُصلَح بنمط من الدروس السابقة. والقاعدة أن تصلحها واحدًا واحدًا وترى الأثر، لأن إصلاحها كلها مرة واحدة يخفي أي إصلاح نفع.",
+   "reveal_at": "auto",
+   "duration": 22.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-self-testing-ai-agents-lab-harden-the-flaky-rate-book-test-p03",
+   "kicker": "الإصلاح",
+   "kicker_en": "The fix",
+   "title": "نمط لكل عيب",
+   "title_en": "A pattern per flaw",
+   "items": [
+    "حالة مصادقة محفوظة بدل الدخول",
+    "وزرع بيانات معروف",
+    "ومحددات دلالية وانتظار على حدث"
+   ],
+   "narration": "الإصلاح ثلاثة نماذج: حالة مصادقة محفوظة تُستخدم بدل تسجيل الدخول في كل اختبار، وبيانات زرع معروفة تبدأ منها، ومحددات دلالية بدل الأصناف مع انتظار على حدث لا على مدة. وكل نمط يعالج عيبًا واحدًا. والقاعدة أن تُربط الأنماط بالعيوب صراحةً، لأن نمطًا يُطبَّق بلا سبب يُنسى. والربط هو ما يجعل الدرس يبقى.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-self-testing-ai-agents-lab-harden-the-flaky-rate-book-test-p04",
+   "kicker": "الاستقرار",
+   "kicker_en": "Stability",
+   "title": "اختبار لا يتذبذب",
+   "title_en": "A test that does not flake",
+   "items": [
+    "شغّله مرارًا وبنفس النتيجة",
+    "وبلا انتظار ثابت",
+    "فسرّ الاستقرار هو الأنماط"
+   ],
+   "narration": "الغاية أن يصير الاختبار مستقرًّا: يُشغَّل مرارًا فيعطي النتيجة نفسها، وبلا مهلة ثابتة واحدة. وسرّ الاستقرار هو الأنماط لا حظّ. والقاعدة أن يُقاس الاستقرار بالتكرار لا بالتشغيل الواحد، لأن اختبارًا ينجح مرة قد يفشل في الثانية. والاختبار المتذبذب أسوأ من غائب لأنه يعلّم الفريق تجاهل الفشل.",
+   "reveal_at": "auto",
+   "duration": 22.5
+  },
+  {
+   "template": "closing",
+   "id": "kinney-self-testing-ai-agents-lab-harden-the-flaky-rate-book-test-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الحل",
+   "title_en": "Solution",
+   "title_px": 88,
+   "byline": "مختبر: تحصين اختبار تقييم الكتاب المتذبذب · الحل",
+   "url": "/book/kinney/self-testing-ai-agents/harden-the-flaky-rate-book-test-solution/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي حل المخبر: الحل.",
+   "reveal_at": "auto",
+   "duration": 5.1
+  }
+ ]
+}

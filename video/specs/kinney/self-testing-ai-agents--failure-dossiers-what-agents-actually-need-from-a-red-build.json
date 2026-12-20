@@ -1,0 +1,103 @@
+{
+ "id": "kinney/self-testing-ai-agents--failure-dossiers-what-agents-actually-need-from-a-red-build",
+ "book": "kinney",
+ "title": "Failure Dossiers: What Agents Actually Need From a Red Build (ملفّات الفشل: ما يحتاجه الوكلاء فعلًا من بناء أحمر)",
+ "head_left": "Self-Testing AI Agents (وكلاء ذكاء اصطناعي يختبرون أنفسهم)",
+ "head_right": "Failure Dossiers: What Agents Actually Need From a Red Build",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/self-testing-ai-agents--failure-dossiers-what-agents-actually-need-from-a-red-build.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-self-testing-ai-agents-failure-dossiers-what-agents-actually-need-from-a-red-build-p01",
+   "kicker": "التحوّل",
+   "kicker_en": "The shift",
+   "title": "الفشل تعليمة لا حالة",
+   "title_en": "A failure is an instruction, not a state",
+   "items": [
+    "العلامة الحمراء ليست حالة",
+    "بل التعليمة التالية للوكيل",
+    "وكل ما حولها سياق لها"
+   ],
+   "narration": "هناك شيء يستحق الفهم مبكرًا: حين يرى الوكيل فشل اختبار، فإن مخرجات الاختبار موجّه. هذا هو تحوّل الإطار كله: العلامة الحمراء ليست حالة، بل التعليمة التالية التي سيتصرّف بناءً عليها، وكل ما يتعلّق بها سياق لتلك التعليمة. ومن يفهم ذلك يتوقّف عن كتابة رسائل فشل للبشر ويبدأ بكتابة تعليمات للتنفيذ.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-self-testing-ai-agents-failure-dossiers-what-agents-actually-need-from-a-red-build-p02",
+   "kicker": "المحتوى",
+   "kicker_en": "Contents",
+   "title": "سبعة عناصر تصنع ملفًا",
+   "title_en": "Seven parts that make a dossier",
+   "items": [
+    "اسم الاختبار ومساره",
+    "والتأكيد الذي فشل بطرفيه",
+    "ولقطة وصفحة وسجلات وشبكة وأمر إعادة"
+   ],
+   "narration": "ملف الفشل يحتوي سبعة عناصر: اسم الاختبار ومسار ملفه، والتأكيد الذي فشل بطرفيه معًا لا رسالة الفشل وحدها، ولقطة شاشة عند اللحظة، ولقطة بنية الصفحة، وسجلات المتصفح، وطلبات الشبكة، وأمر إعادة الإنتاج الحرفي. والقاعدة أن يكون كل عنصر حاضرًا: العنصر الغائب يجعل الوكيل يخمّن، والتخمين في الفشل يُنتج إصلاحًا خاطئًا.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-self-testing-ai-agents-failure-dossiers-what-agents-actually-need-from-a-red-build-p03",
+   "kicker": "التفعيل",
+   "kicker_en": "Enabling",
+   "title": "فعّل الالتقاط عند الفشل",
+   "title_en": "Capture on failure",
+   "code": "export default defineConfig({\n  use: {\n    trace: 'retain-on-failure',\n    screenshot: 'only-on-failure',\n    video: 'retain-on-failure',\n  },\n});",
+   "code_caption": "تتبّع ولقطة وفيديو عند الفشل",
+   "narration": "التفعيل يجعل الالتقاط مشروطًا بالفشل: التتبّع واللقطات والفيديو تُحفظ عند الفشل لا في كل تشغيل. فالملف موجود حين تحتاجه، والكلفة لا تُدفع في التشغيلات الناجحة. والقاعدة أن يبقى هذا الإعداد في التهيئة المشتركة، لأن من يضيفه يدويًا في اختبار واحد ينساه في الباقي. والنسيان هنا يعني فشلًا بلا دليل.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-self-testing-ai-agents-failure-dossiers-what-agents-actually-need-from-a-red-build-p04",
+   "kicker": "الأمر",
+   "kicker_en": "The command",
+   "title": "أمر يعيد المشكلة وحدها",
+   "title_en": "A command that reproduces it alone",
+   "items": [
+    "لا تقل إن الاختبار فشل",
+    "بل اكتب الأمر الذي يعزله",
+    "فيعيد الوكيل المشكلة بلا تخمين"
+   ],
+   "narration": "أمر إعادة الإنتاج هو ما يفصل الملف الجيد عن الحزمة المبعثرة: لا رسالة تقول إن الاختبار فشل، بل الأمر الحرفي الذي يعزل هذا الاختبار ويعيده. فتصير المشكلة قابلة للإعادة بأمر واحد، بلا قراءة تقرير طويل. والقاعدة أن يُكتب الأمر كما يُنفَّذ فعلًا، لأن أمرًا تقريبيًا يعطي فشلًا مختلفًا ويضيع الوقت في مطاردة الخطأ الخطأ.",
+   "reveal_at": "auto",
+   "duration": 26.0
+  },
+  {
+   "template": "closing",
+   "id": "kinney-self-testing-ai-agents-failure-dossiers-what-agents-actually-need-from-a-red-build-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مختبر: بناء ملفّ فشل لـShelf",
+   "title_en": "Lab",
+   "title_px": 88,
+   "byline": "القسم التالي · مختبر: بناء ملفّ فشل لـShelf",
+   "url": "/book/kinney/self-testing-ai-agents/lab-build-a-failure-dossier-for-shelf/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للانتقال إلى مختبر بناء ملف الفشل، انتقل إلى مختبر: بناء ملفّ فشل لـShelf.",
+   "reveal_at": "auto",
+   "duration": 8.2
+  }
+ ]
+}

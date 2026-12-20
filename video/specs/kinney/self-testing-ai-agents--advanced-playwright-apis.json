@@ -1,0 +1,100 @@
+{
+ "id": "kinney/self-testing-ai-agents--advanced-playwright-apis",
+ "book": "kinney",
+ "title": "Advanced Playwright APIs (واجهات Playwright المتقدمة)",
+ "head_left": "Self-Testing AI Agents (وكلاء ذكاء اصطناعي يختبرون أنفسهم)",
+ "head_right": "Advanced Playwright APIs",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/self-testing-ai-agents--advanced-playwright-apis.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-self-testing-ai-agents-advanced-playwright-apis-p01",
+   "kicker": "الاختيار",
+   "kicker_en": "The choice",
+   "title": "ما له صلة بمجموعة حقيقية",
+   "title_en": "What a real suite actually uses",
+   "items": [
+    "واجهات كثيرة مثيرة في التجريد",
+    "وقليل منها له صلة بمجموعة اختبارات",
+    "فهذا الملحق ليس قائمة كاملة"
+   ],
+   "narration": "المكتبة تضم واجهات كثيرة تبدو مثيرة في التجريد، لكن قليلًا منها له صلة بمجموعة اختبارات حقيقية. وهذا الملحق ليس تلك القائمة: هو قصير عمدًا، ويشير إلى المواضع التي تُشرح فيها البقية. والقيمة أن تعرف ما يستحق أن تتعلمه الآن، لا ما يمكن أن تتعلمه يومًا. والاختيار هو نصف توفير الوقت.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-self-testing-ai-agents-advanced-playwright-apis-p02",
+   "kicker": "السجلات",
+   "kicker_en": "Records",
+   "title": "دع الصفحة تحتفظ بسجلها",
+   "title_en": "Let the page keep its records",
+   "code": "const before = (await page.consoleMessages()).length;\nawait page.getByRole('button', { name: 'Publish' }).click();\nconst after = (await page.consoleMessages()).slice(before);\nexpect(after.map((m) => m.type())).not.toContain('error');",
+   "code_caption": "عدّ قبل الفعل وتقطيع بعده",
+   "narration": "الواجهة تعطيك رسائل الصفحة وأخطاءها، فيمكن أن يفشل الاختبار برسالة تقول إن الصفحة رمت استثناءً بعد النشر، بدل رسالة تقول إن العنوان لم يظهر. والطريقة أن تعدّ قبل الفعل الخطير ثم تقتطع بعده. والقيمة أن التشخيص يقترب من السبب: الفشل يقول ما جرى في الصفحة لا ما توقّعته أنت.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-self-testing-ai-agents-advanced-playwright-apis-p03",
+   "kicker": "الحدود",
+   "kicker_en": "Limits",
+   "title": "سجل محدود لا أرشيف",
+   "title_en": "A bounded buffer, not an archive",
+   "items": [
+    "تحتفظ الواجهة بآخر مئتي رسالة",
+    "فتصلح للتشريح لا للحفظ",
+    "فلا تبنِ عليها مراقبة دائمة"
+   ],
+   "narration": "الواجهة تحتفظ بآخر مئتي رسالة فقط، فهي مخصّصة لتشريح مركّز لما بعد حادثة، لا للاحتفاظ الدائم بالسجلات. ومن يبني عليها مراقبة يجد سجلًا مبتورًا عند الحاجة إليه. والقاعدة أن تعرف سقف الأداة قبل أن تعتمد عليها، وأن تستخدمها في اللحظة التي تحتاج فيها سياقًا قريبًا من الفشل.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-self-testing-ai-agents-advanced-playwright-apis-p04",
+   "kicker": "التسريب",
+   "kicker_en": "Leaks",
+   "title": "افحص التسريب لا تخمّنه",
+   "title_en": "Check the leak, do not guess",
+   "code": "await page.evaluate(() => {\n  globalThis.dialogWeakRef = new WeakRef(window.__testDialog);\n  window.__testDialog = undefined;\n});\n// force collection, then assert the weak reference is empty",
+   "code_caption": "مرجع ضعيف يثبت التحرير",
+   "narration": "بدل التلويح باليد في مراجعة الشيفرة، يمكن فحص التسريب: يُحفظ مرجع ضعيف إلى الكائن، ويُطلب جمع المهملات، ثم يُتحقّق من أن المرجع فرغ. فإن لم يفرغ فالكائن ما زال محتجزًا. والقيمة أنك تحوّل شكًّا إلى نتيجة. والقاعدة أن يُستخدم الفحص في الحالات المشكوك فيها فقط، لأنه أضيق من التنميط وأسرع منه.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "closing",
+   "id": "kinney-self-testing-ai-agents-advanced-playwright-apis-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "نقل حلقة Shelf إلى تقنية أخرى",
+   "title_en": "Porting the Shelf Loop to Another Stack",
+   "title_px": 88,
+   "byline": "القسم التالي · نقل حلقة Shelf إلى تقنية أخرى",
+   "url": "/book/kinney/self-testing-ai-agents/porting-the-shelf-loop-to-another-stack/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للانتقال إلى نقل الحلقة إلى تقنية أخرى، انتقل إلى نقل حلقة Shelf إلى تقنية أخرى.",
+   "reveal_at": "auto",
+   "duration": 9.0
+  }
+ ]
+}

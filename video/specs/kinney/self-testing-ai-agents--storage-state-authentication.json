@@ -1,0 +1,100 @@
+{
+ "id": "kinney/self-testing-ai-agents--storage-state-authentication",
+ "book": "kinney",
+ "title": "Storage State Authentication (المصادقة بحالة التخزين)",
+ "head_left": "Self-Testing AI Agents (وكلاء ذكاء اصطناعي يختبرون أنفسهم)",
+ "head_right": "Storage State Authentication",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/self-testing-ai-agents--storage-state-authentication.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-self-testing-ai-agents-storage-state-authentication-p01",
+   "kicker": "النمط",
+   "kicker_en": "The pattern",
+   "title": "تسجيل دخول في كل اختبار",
+   "title_en": "A login in every test",
+   "items": [
+    "كل اختبار يفتح صفحة الدخول ويملأ الحقول",
+    "ثم ينقر الإرسال وينتظر إعادة التوجيه",
+    "ومئة اختبار تعني مئة تكرار للشيء نفسه"
+   ],
+   "narration": "هذا نمط شائع في كل مجموعة يورثها المرء تقريبًا، وضرره أكبر مما يقدّره الفريق. فكل اختبار على حدة يسجّل الدخول عبر الواجهة: يفتح الصفحة ويملأ الحقول وينقر الإرسال وينتظر إعادة التوجيه. فإن كانت المجموعة مئة اختبار وكان الدخول يستغرق ثانية ونصفًا، فقد أُنفق مئة وخمسون ثانية في تكرار الشيء نفسه. وهذا وقت حقيقي في التكامل المستمر، وهو محليًا سبب ألا يشغّل أحد المجموعة كاملة.",
+   "reveal_at": "auto",
+   "duration": 30.3
+  },
+  {
+   "template": "section",
+   "id": "kinney-self-testing-ai-agents-storage-state-authentication-p02",
+   "kicker": "الخيار أ",
+   "kicker_en": "Option A",
+   "title": "تسجيل الدخول مرة واحدة",
+   "title_en": "Log in once",
+   "code": "setup('authenticate', async ({ page }) => {\n  await page.goto('/login');\n  await page.getByLabel('Email').fill('alice@example.com');\n  await page.getByLabel('Password').fill('password123');\n  await page.getByRole('button', { name: 'Sign in' }).click();\n  await expect(page).toHaveURL('/shelf');\n  await page.context().storageState({ path: authenticationFile });\n});",
+   "code_caption": "مشروع تهيئة يحفظ الحالة",
+   "narration": "الخيار الأول أن يكون الدخول اختبار تهيئة منفصلًا يعمل مرة واحدة، ثم يحفظ حالة المتصفح في ملف: ملفات تعريف الارتباط والتخزين المحلي وما شابه. وبعدها تبدأ بقية الاختبارات من حالة مسجّلة. والقاعدة أن يبقى الدخول الحقيقي في مسار واحد محفوظ، لأن تكراره في كل اختبار يكلّف وقتًا ويضاعف نقاط الفشل بلا فائدة تُذكر. والملف نفسه يُقرأ في كل تشغيل.",
+   "reveal_at": "auto",
+   "duration": 28.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-self-testing-ai-agents-storage-state-authentication-p03",
+   "kicker": "الخيار ب",
+   "kicker_en": "Option B",
+   "title": "ضرب نقطة النهاية مباشرة",
+   "title_en": "Hit the endpoint directly",
+   "code": "setup('authenticate', async ({ request }) => {\n  const response = await request.post('/login?/signInEmail', {\n    form: { email: 'alice@example.com', password: 'password123' },\n  });\n  expect(response.ok()).toBeTruthy();\n  await request.storageState({ path: authenticationFile });\n});",
+   "code_caption": "طلب مباشر بلا متصفح",
+   "narration": "الخيار الثاني أن يضرب طلب التهيئة نقطة نهاية المصادقة مباشرة بلا متصفح. فهو أسرع، لأنه لا يحمّل صفحة ولا ينفّذ شيفرة الواجهة. والقاعدة أن يُختار هذا حين تكون نقطة النهاية مستقرة ومعروفة الشكل، لأنك تشغّل خطوة أقل. أما الخيار الأول فيبقى أقرب إلى ما يفعله المستخدم، ويُفضّل حين تريد أن يكون الدخول نفسه مختبَرًا لا متجاوَزًا. والفرق بينهما كلفة وواقعية.",
+   "reveal_at": "auto",
+   "duration": 28.6
+  },
+  {
+   "template": "section",
+   "id": "kinney-self-testing-ai-agents-storage-state-authentication-p04",
+   "kicker": "الحدود",
+   "kicker_en": "The limits",
+   "title": "ما لا يُحفظ",
+   "title_en": "What is not saved",
+   "items": [
+    "التخزين الموسوم في الجلسة لا يُحفظ",
+    "ويحتاج وصفة تهيئة بدلًا منه",
+    "ومفتاح المسار للتصدير لا للكائن"
+   ],
+   "narration": "الكائن المحفوظ له حدود يجب معرفتها: التخزين المؤقت للجلسة لا يُحفظ، فإن كان تطبيقك يخزّن المصادقة فيه فأنت بحاجة إلى وصفة تهيئة تُنفَّذ قبل تحميل الصفحة. ومفتاح المسار ينتمي إلى التصدير إلى القرص لا إلى الكائن المضمَّن. والقاعدة أن تُقرأ هذه الحدود قبل أن تبحث عن عطل في مكان آخر، لأن الحالة التي لا تُحفظ تُنتج فشلًا يبدو غامضًا في أول اختبار فقط.",
+   "reveal_at": "auto",
+   "duration": 29.9
+  },
+  {
+   "template": "closing",
+   "id": "kinney-self-testing-ai-agents-storage-state-authentication-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التجهيزات: على مستوى العامل، وعلى مستوى الاختبار، والفخّ بينهما",
+   "title_en": "Fixtures: Worker-Scoped, Test-Scoped, and the Trap Between Them",
+   "title_px": 88,
+   "byline": "القسم التالي · التجهيزات: على مستوى العامل، وعلى مستوى الاختبار، والفخّ بينهما",
+   "url": "/book/kinney/self-testing-ai-agents/fixtures-worker-scoped-test-scoped/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي التجهيزات: التجهيزات: على مستوى العامل، وعلى مستوى الاختبار، والفخّ بينهما.",
+   "reveal_at": "auto",
+   "duration": 8.2
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "id": "kinney/self-testing-ai-agents--generate-and-heal-with-playwright-agents-solution",
+ "book": "kinney",
+ "title": "Solution (الحل)",
+ "head_left": "Self-Testing AI Agents (وكلاء ذكاء اصطناعي يختبرون أنفسهم)",
+ "head_right": "Solution",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/self-testing-ai-agents--generate-and-heal-with-playwright-agents-solution.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-self-testing-ai-agents-generate-and-heal-with-playwright-agents-solution-p01",
+   "kicker": "الطبيعة",
+   "kicker_en": "The nature",
+   "title": "تجربة لا ملف يُنسخ",
+   "title_en": "An experience, not a file to copy",
+   "items": [
+    "تشغيل ثلاثة وكلاء على تطبيق حقيقي",
+    "وقراءة مخرجاتهم",
+    "والحكم إن كانت تستحق الثقة"
+   ],
+   "narration": "هذا المختبر لا ينتج ملفًا واحدًا يُشحن، بل تجربة: تشغيل ثلاثة وكلاء على تطبيق حقيقي، وقراءة مخرجاتهم، وتقرير ما إذا كانت تستحق الثقة. والحل هنا ليس شيفرة تنسخها بل سرد لما كان ينبغي أن تراه، وما تحتويه المخرجات القوية، وأين يحتاج الوكلاء إلى حكمك. ونتائجك ستختلف في التفاصيل، والمهم أن تلبي معيار الجودة لا أن تطابق المثال.",
+   "reveal_at": "auto",
+   "duration": 27.3
+  },
+  {
+   "template": "section",
+   "id": "kinney-self-testing-ai-agents-generate-and-heal-with-playwright-agents-solution-p02",
+   "kicker": "المخرجات",
+   "kicker_en": "Outputs",
+   "title": "ثلاثة ملفات وخادم",
+   "title_en": "Three agents and a server",
+   "code": "// .claude/agents/ holds three files: planner, generator, healer\n// .mcp.json points at the Playwright MCP server",
+   "code_caption": "مخطِّط ومولِّد ومعالِج",
+   "narration": "أداة التهيئة تنتج ثلاثة ملفات، واحد لكل دور: مخطِّط ومولِّد ومعالِج، وفي كل ملف تعليمات الوكيل وتعريفات أدواته. ومعها ملف يربط خادم المتصفح كي يستطيع الوكلاء التشغيل واللقطات والتفاعل. والقيمة أن الأدوار منفصلة: من يخطط لا يكتب، ومن يكتب لا يصلح. والفصل هو ما يجعل كل مرحلة قابلة للفحص وحدها.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-self-testing-ai-agents-generate-and-heal-with-playwright-agents-solution-p03",
+   "kicker": "الزرع",
+   "kicker_en": "Seeding",
+   "title": "حالة بداية معروفة",
+   "title_en": "A known starting state",
+   "code": "test('seed', async ({ page }) => {\n  await resetShelfContent();\n  await page.goto('/shelf');\n  await expect(page.getByRole('heading', { name: /shelf/i })).toBeVisible();\n});",
+   "code_caption": "إعادة المحتوى قبل الاختبار",
+   "narration": "اختبار الزرع يعيد المحتوى إلى حالة معروفة قبل أي شيء، فيبدأ كل تشغيل من نفس النقطة. وبهذا لا يعتمد الاختبار على ما تركه غيره. والقاعدة أن يكون الزرع خطوة صريحة لا افتراضًا، لأن الاعتماد على الحالة المحيطة يجعل الفشل غير قابل للتكرار. وهذا الشرط نفسه مذكور في معايير الحكم لاحقًا.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-self-testing-ai-agents-generate-and-heal-with-playwright-agents-solution-p04",
+   "kicker": "الحكم",
+   "kicker_en": "Judgement",
+   "title": "ثلاث علامات في مخرجات المعالِج",
+   "title_en": "Three marks in the healer's output",
+   "items": [
+    "مهلة سحرية تعني مشكلة توقيت غير مفهومة",
+    "وتأكيد مُضعَّف يخفي مشكلة",
+    "ووسم إصلاح مؤجَّل يعني طلب حكم"
+   ],
+   "narration": "مخرجات المعالِج تحتاج قراءة ناقدة: مهلة سحرية تعني أنه يعوّض عن مشكلة توقيت لا يفهمها؛ وتأكيد أُضعف من نص محدّد إلى ظهور فقط يعني أنه أخفى مشكلة؛ ووسم إصلاح مؤجَّل يعني أنه لم يجد الحل ويطلب حكمك. وهذه العلامات الثلاث هي ما يفصل إصلاحًا حقيقيًا عن إخفاء. والقاعدة أن تُقرأ كل واحدة وتُصلح يدويًا لا أن تُقبل.",
+   "reveal_at": "auto",
+   "duration": 27.3
+  },
+  {
+   "template": "closing",
+   "id": "kinney-self-testing-ai-agents-generate-and-heal-with-playwright-agents-solution-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الانحدار البصري كحلقة تغذية راجعة",
+   "title_en": "Visual Regression as a Feedback Loop",
+   "title_px": 88,
+   "byline": "القسم التالي · الانحدار البصري كحلقة تغذية راجعة",
+   "url": "/book/kinney/self-testing-ai-agents/visual-regression-as-a-feedback-loop/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للانتقال إلى الانحدار البصري كحلقة، انتقل إلى الانحدار البصري كحلقة تغذية راجعة.",
+   "reveal_at": "auto",
+   "duration": 7.7
+  }
+ ]
+}

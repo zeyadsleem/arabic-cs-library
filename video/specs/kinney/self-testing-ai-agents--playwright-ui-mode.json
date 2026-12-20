@@ -1,0 +1,103 @@
+{
+ "id": "kinney/self-testing-ai-agents--playwright-ui-mode",
+ "book": "kinney",
+ "title": "Playwright UI Mode (وضع واجهة المستخدم في Playwright)",
+ "head_left": "Self-Testing AI Agents (وكلاء ذكاء اصطناعي يختبرون أنفسهم)",
+ "head_right": "Playwright UI Mode",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/self-testing-ai-agents--playwright-ui-mode.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-self-testing-ai-agents-playwright-ui-mode-p01",
+   "kicker": "المشهد",
+   "kicker_en": "The scene",
+   "title": "فشل برسالة عنصر غير موجود",
+   "title_en": "A failure about a missing element",
+   "items": [
+    "كتبت اختبارًا بمحدد مسؤول",
+    "ففشل برسالة عنصر غير موجود",
+    "فبدأت التخمين"
+   ],
+   "narration": "كتبت اختبارًا واستخدمت المحدّد الدلالي كما يفعل شخص مسؤول، ثم فشل برسالة أن العنصر غير موجود. فتبدأ النظر في الخطأ وإضافة سطور طباعة وإعادة التشغيل ومحاولة إعادة بناء الصفحة في ذهنك من جدار من الوسوم. والقيمة أن هذه الطريقة تُستهلك فيها ساعات، وأن هناك طريقة أفضل تُغني عن التخمين كله.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-self-testing-ai-agents-playwright-ui-mode-p02",
+   "kicker": "التشغيل",
+   "kicker_en": "Launching",
+   "title": "أمر يفتح واجهة",
+   "title_en": "A command that opens a view",
+   "code": "npx playwright test --ui\n\n# or a single spec\nnpx playwright test tests/smoke.spec.ts --ui",
+   "code_caption": "تشغيل مرئي لكل الاختبارات أو ملف",
+   "narration": "التشغيل بأمر واحد يفتح مشغّلًا مرئيًا، ويمكن حصره في ملف واحد. وبهذا تنتقل من قراءة مخرجات إلى مشاهدة. والقاعدة أن تبدأ بالملف الذي تفشل فيه وحده، لأن تشغيل الكل يشوّش التركيز. والواجهة تحفظ الترتيب الذي تراه، فتستطيع العودة إلى الخطوة نفسها بلا إعادة كل شيء من البداية.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-self-testing-ai-agents-playwright-ui-mode-p03",
+   "kicker": "المكسب",
+   "kicker_en": "The gain",
+   "title": "ترى الصفحة في كل خطوة",
+   "title_en": "See the page at every step",
+   "items": [
+    "الصفحة تُعرض عند كل خطوة",
+    "فترى ما رآه الاختبار",
+    "لا ما تظن أنه رآه"
+   ],
+   "narration": "المكسب أنك ترى الصفحة في كل خطوة من خطوات الاختبار: ما كان معروضًا وما كان مخفيًا وأين توقّف. فتعرف لماذا لم يجد المحدّد ما يبحث عنه. والقاعدة أن تُستخدم عند أول فشل غامض، لأن التخمين يستهلك وقتًا أكثر من مشاهدة واحدة. ومن يعتاد الطباعة بدلًا منها يبني عادة تُكلّفه كل أسبوع.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-self-testing-ai-agents-playwright-ui-mode-p04",
+   "kicker": "المقارنة",
+   "kicker_en": "The contrast",
+   "title": "طباعة ووسوم مقابل مشاهدة",
+   "title_en": "Prints and markup versus seeing",
+   "items": [
+    "سطور الطباعة تعيد بناء الصفحة في ذهنك",
+    "والمشاهدة تعرضها",
+    "فالفرق في اليقين لا في السرعة"
+   ],
+   "narration": "الفرق بين الطريقتين ليس في السرعة بل في اليقين: سطور الطباعة تجعلك تعيد بناء الصفحة في ذهنك، والمشاهدة تعرضها. وإعادة البناء الذهني تخطئ، خصوصًا مع واجهات تُبنى بالشيفرة وتتغيّر بين اللحظات. والقاعدة أن تنتقل إلى المشاهدة عند أول شكّ، لأن ما تراه لا يُخمَّن. والطباعة تبقى مفيدة للأرقام لا للحالة.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "closing",
+   "id": "kinney-self-testing-ai-agents-playwright-ui-mode-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مولّد الشيفرة في Playwright",
+   "title_en": "Playwright Codegen",
+   "title_px": 88,
+   "byline": "القسم التالي · مولّد الشيفرة في Playwright",
+   "url": "/book/kinney/self-testing-ai-agents/playwright-codegen/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي مولّد الشيفرة: مولّد الشيفرة في Playwright.",
+   "reveal_at": "auto",
+   "duration": 6.4
+  }
+ ]
+}

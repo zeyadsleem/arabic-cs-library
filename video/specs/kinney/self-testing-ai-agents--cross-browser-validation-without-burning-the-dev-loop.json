@@ -1,0 +1,103 @@
+{
+ "id": "kinney/self-testing-ai-agents--cross-browser-validation-without-burning-the-dev-loop",
+ "book": "kinney",
+ "title": "Cross-Browser Validation Without Burning the Dev Loop (التحقّق عبر المتصفّحات دون إحراق حلقة التطوير)",
+ "head_left": "Self-Testing AI Agents (وكلاء ذكاء اصطناعي يختبرون أنفسهم)",
+ "head_right": "Cross-Browser Validation Without Burning the Dev Loop",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/self-testing-ai-agents--cross-browser-validation-without-burning-the-dev-loop.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-self-testing-ai-agents-cross-browser-validation-without-burning-the-dev-loop-p01",
+   "kicker": "التناقض",
+   "kicker_en": "The tension",
+   "title": "يوافق عليه الجميع ويتجنّبه الجميع",
+   "title_en": "Agreed in principle, avoided in practice",
+   "items": [
+    "فكرة يوافق عليها الجميع",
+    "ويتجنّبها الجميع بهدوء",
+    "لأنها تجعل كل طلب دمج رهينة"
+   ],
+   "narration": "الاختبار عبر المتصفّحات من الأفكار التي يوافق عليها الجميع من حيث المبدأ ويتجنّبها الجميع بهدوء، لأنها تهدّد بتحويل كل طلب دمج إلى حالة رهينة. وهذا لا يحدث إلا إذا استخدمت النطاق الخاطئ. والعلاج ليس تجاهل المتصفّحات الأخرى، بل أن تقرّر أي الفحوص تنتمي إلى المتصفح اليومي، وأيّها إلى مجموعة دخان، وأيّها إلى تغطية ليلية.",
+   "reveal_at": "auto",
+   "duration": 26.0
+  },
+  {
+   "template": "section",
+   "id": "kinney-self-testing-ai-agents-cross-browser-validation-without-burning-the-dev-loop-p02",
+   "kicker": "الأسباب",
+   "kicker_en": "Why",
+   "title": "محرّكات تختلف في التفاصيل",
+   "title_en": "Engines differ in the details",
+   "items": [
+    "تركيز وتواريخ ونماذج",
+    "وتخطيط وتجاوز يتصرّفان بشكل مختلف",
+    "وميزة تعمل هنا وتغرب هناك"
+   ],
+   "narration": "المتصفحات الأخرى تهمّ لأسباب ملموسة: اختلاف في معالجة التركيز، وحقول تاريخ وعناصر نماذج تُصيَّر بشكل مختلف، وتخطيط أو تجاوز يتصرّف بشكل مختلف قليلًا، وميزة تعمل في محرّك وتصير غريبة في آخر. وهذه أعطال لا يراها المستخدم على متصفحك. والقاعدة أن تُختار الفحوص المتعددة بحسب هذه المخاطر لا بحسب التغطية الشاملة.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-self-testing-ai-agents-cross-browser-validation-without-burning-the-dev-loop-p03",
+   "kicker": "الحلقات",
+   "kicker_en": "The loops",
+   "title": "ثلاث حلقات بثلاث سرعات",
+   "title_en": "Three loops, three speeds",
+   "items": [
+    "حلقة محلية سريعة على متصفح واحد",
+    "ودخان صغير على متصفحين",
+    "وليلية أوسع على المصفوفة"
+   ],
+   "narration": "التقسيم ثلاث حلقات: حلقة محلية سريعة على المتصفح اليومي لطلبات الدمج، وحلقة دخان صغيرة على متصفحين لمسارات قليلة، وحلقة ليلية أوسع تشمل المصفوفة أو أكثر المسارات عرضة للفشل. والفكرة أن تختار لكل تغيير الحلقة التي تستحق وقته: السريعة للتحقق، والليلية للتغطية. ومن يجعل المصفوفة في كل تغيير يجعل الفريق ينتظر دائمًا.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-self-testing-ai-agents-cross-browser-validation-without-burning-the-dev-loop-p04",
+   "kicker": "المشاريع",
+   "kicker_en": "Projects",
+   "title": "تقسيم في التهيئة",
+   "title_en": "A split in the config",
+   "code": "projects: [\n  { name: 'setup', testMatch: /authentication\\.setup\\.ts/ },\n  { name: 'public', /* ... */ },\n  // ...\n]",
+   "code_caption": "مشاريع تحدّد ما يُشغَّل",
+   "narration": "المشاريع في التهيئة تجعل التقسيم عمليًا: كل مشروع يحدّد مجموعة اختبارات ومتصفحًا، ويمكن تشغيل مشروع بعينه. وبهذا لا يُطلب من المطوّر أن يتذكّر ما يشغّله، بل يختار اسمًا. والقاعدة أن يكون الاسم معبّرًا عن الغرض: المشروع السريع يُعرف من اسمه، والدخان كذلك. والتسمية الجيدة هنا توفّر وقتًا أكثر من أي إعداد.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "closing",
+   "id": "kinney-self-testing-ai-agents-cross-browser-validation-without-burning-the-dev-loop-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مختبر: إضافة تغطية عبر المتصفحات",
+   "title_en": "Lab",
+   "title_px": 88,
+   "byline": "القسم التالي · مختبر: إضافة تغطية عبر المتصفحات",
+   "url": "/book/kinney/self-testing-ai-agents/lab-add-cross-browser-coverage/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للانتقال إلى مختبر إضافة التغطية، انتقل إلى مختبر: إضافة تغطية عبر المتصفحات.",
+   "reveal_at": "auto",
+   "duration": 7.7
+  }
+ ]
+}

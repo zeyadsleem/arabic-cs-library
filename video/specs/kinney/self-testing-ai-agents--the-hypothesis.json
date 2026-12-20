@@ -1,0 +1,106 @@
+{
+ "id": "kinney/self-testing-ai-agents--the-hypothesis",
+ "book": "kinney",
+ "title": "The Hypothesis (الفرضية)",
+ "head_left": "Self-Testing AI Agents (وكلاء ذكاء اصطناعي يختبرون أنفسهم)",
+ "head_right": "Lecture 11 of 16 (المحاضرة 11 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/self-testing-ai-agents--the-hypothesis.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-self-testing-ai-agents--the-hypothesis-p01",
+   "kicker": "الرهان",
+   "kicker_en": "The bet",
+   "title": "سريع في التعديل",
+   "title_en": "Fast at changing code",
+   "items": [
+    "الوكيل يعدّل بسرعة",
+    "لكنه لا يعرف",
+    "هل التعديل جيد"
+   ],
+   "narration": "الرهان الذي يقوم عليه بقية اليوم أن الوكلاء سريعون في تعديل الشيفرة، لكنهم ليسوا بارعين في معرفة هل التعديل جيد. وهذه الفجوة هي المشكلة التي تُبنى من أجلها بقية الأدوات، لا سرعة الكتابة.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-self-testing-ai-agents--the-hypothesis-p02",
+   "kicker": "الدورة",
+   "kicker_en": "The cycle",
+   "title": "رقصة التناوب",
+   "title_en": "The back-and-forth dance",
+   "items": [
+    "يشحن شيئًا يبدو واثقًا",
+    "فتشغّله",
+    "فيكون خاطئًا"
+   ],
+   "narration": "من عمل مع وكيل يعرف الرقصة: يشحن شيئًا يبدو واثقًا، فتشغّله، فيكون خاطئًا. والمشكلة ليست في الخطأ بل في الثقة المصاحبة له، لأن من يقرأ المخرَج يظنّ أن العمل انتهى ويبدأ التصحيح من نقطة أبعد.",
+   "duration": 17.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-self-testing-ai-agents--the-hypothesis-p03",
+   "kicker": "الجواب",
+   "kicker_en": "The answer",
+   "title": "تحقّق آلي لا انطباع",
+   "title_en": "Automated proof, not a feeling",
+   "items": [
+    "فحص يعمل بلا انتباه",
+    "يعطي حكمًا",
+    "فيقلّ التناوب"
+   ],
+   "narration": "الجواب أن تجعل الحكم آليًا: فحص يعمل بلا انتباه ويعطي نتيجة واضحة، فيصير السؤال هل نجح الفحص لا هل يبدو صحيحًا. وبهذا يقلّ التناوب، لأن الوكيل يعرف أنه فشل قبل أن يعرف هو أو أنت.",
+   "duration": 17.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-self-testing-ai-agents--the-hypothesis-p04",
+   "kicker": "الأثر",
+   "kicker_en": "The effect",
+   "title": "ثقة مبنيّة على دليل",
+   "title_en": "Confidence built on evidence",
+   "items": [
+    "الوكيل يتحقّق بنفسه",
+    "وأنت تتحقّق من تحقّقه",
+    "فتقلّ المفاجآت"
+   ],
+   "narration": "الأثر أن الثقة تصير مبنيّة على دليل: الوكيل يتحقّق بنفسه، وأنت تتحقّق من أن تحقّقه يعمل. وهذا هو ما يميّز وكيلًا ينتج عملًا يُعتمد عليه عن وكيل ينتج نصًّا يبدو معقولًا، والفرق بينهما ليس في الذكاء.",
+   "duration": 18.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-self-testing-ai-agents--the-hypothesis-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "كتابة تعليمات جيدة",
+   "title_en": "Writing Good Instructions",
+   "title_px": 88,
+   "byline": "القسم التالي · كتابة تعليمات جيدة",
+   "url": "/book/kinney/self-testing-ai-agents/instructions-that-wire-the-agent-in/",
+   "note": "Self-Testing AI Agents — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى كتابة تعليمات جيدة.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}
