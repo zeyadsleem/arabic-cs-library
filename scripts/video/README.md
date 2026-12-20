@@ -667,6 +667,17 @@ exists to save someone an hour on: the page renders its header and footer and
 nothing between them. Lesson videos are not affected, because those come from
 `src/lib/video-map.json`, which is hand-maintained and needs no build step.
 
+The block also carries `bytes`, and it is not decoration.
+`scripts/video/check_archive_matches_map.py` asks a book video the same three questions
+it asks a map row - the item has the file, the bytes are the ones recorded, the duration
+still matches - and without `bytes` there is nothing to compare, so the entry is
+reported as unverified and fails the run instead of skipping the size check. The number
+is the archive's own size for the file the landing page was built for, read from the
+item's metadata: not the size of a local copy, not a rounded figure. A book video is
+still not a map row and must not become one (`known-issues.md`, "A book-level video is
+not a map row"), so this is the only place its bytes are recorded and the only check
+that can see them.
+
 `src/lib/VideoPlayer.svelte` was already there for the book-level video and is
 reused as is: RTL figure, poster, `<track>` captions in Arabic, a download
 fallback. The lesson page renders it under the `<h1>` when the map has an entry.

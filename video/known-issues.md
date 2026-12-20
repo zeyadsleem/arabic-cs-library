@@ -739,7 +739,11 @@ The SICP overview is wired through `content/library.json` (`book.video`), not th
 template to render a book-root row before discovering the card was already on the page. Both
 changes were reverted: a map row for a book root duplicates `book.video` and trips
 `check_rows_have_specs.py`, which resolves every row through the section manifest.
-Before wiring a clip to a book root, check `content/library.json` first.
+Before wiring a clip to a book root, check `content/library.json` first. The entry needs
+a `bytes` count, the archive's own size for that file: without it the archive check
+reports the book video as unverified and fails the run, because a size check with nothing
+to compare against is the defect it exists to catch. How to add one:
+`scripts/video/README.md`, "A book-level video takes two steps, not one".
 ## Two books can number their videos and mean opposite things
 
 A label's ordinal looks the same in both cases and is not. The question to ask is whether
