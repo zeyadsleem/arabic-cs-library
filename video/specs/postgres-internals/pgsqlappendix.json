@@ -1,0 +1,101 @@
+{
+ "id": "postgres-internals/pgsqlappendix--index",
+ "book": "postgres-internals",
+ "title": "Appendix: Derivation of Variance Calculation Formulas (الملحق: اشتقاق صيغ حساب التباين)",
+ "head_left": "PostgreSQL Internals (داخل قاعدة البيانات)",
+ "head_right": "Appendix: Derivation of Variance Calculation Formulas (الملحق: اشتقاق صيغ حساب التباين)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "provenance": {
+  "page": "content/postgres-internals/pgsqlappendix--index.md",
+  "page_commit": "97b2d56272de2d1f80ed37b62c3268f5dbe83002",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "postgres-internals-pgsqlappendix-p01",
+   "title": "الملحق: اشتقاق صيغ حساب التباين",
+   "title_en": "Appendix: Derivation of Variance Calculation Formulas",
+   "items": [
+    "طريقة يونغز وكرامر",
+    "وصيغ التباين المتوازي",
+    "وقراءة بـ io_uring"
+   ],
+   "narration": "ملحق الكتاب رياضيّ في معظمه: اشتقاق طريقة يونغز وكرامر لحساب التباين، وصيغ التباين أحادي المرور والمتوازي، ثم مثالان لقراءة عدّة صفحات بـ io_uring، أحدهما بأسلوب القراءة المتعددة والآخر بالقراءة المتجهة.",
+   "duration": 21.15,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "postgres-internals-pgsqlappendix-p02",
+   "kicker": "الملحق أ.1.1",
+   "title": "طريقة يونغز وكرامر",
+   "title_en": "Youngs and Cramer",
+   "items": [
+    "تحسين على طريقة وِلفورد",
+    "بحساب متّصل",
+    "وبثبات رقمي أفضل"
+   ],
+   "narration": "طريقة يونغز وكرامر تحسين على طريقة وِلفورد المتّصلة لحساب التباين. تحسب المجاميع والتصحيحات في مرور واحد على البيانات، فتقلّ الأخطاء الناتجة عن طرح أعداد كبيرة متقاربة، وتصلح للتدفّق.",
+   "duration": 19.82,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "postgres-internals-pgsqlappendix-p03",
+   "kicker": "الملحق أ.1.2",
+   "title": "التباين المتوازي",
+   "title_en": "Parallel variance",
+   "items": [
+    "نتائج جزئية من العمّال",
+    "ويجمعها القائد",
+    "بصيغة واحدة"
+   ],
+   "narration": "في المعالجة المتوازية يحسب كلّ عامل نتيجة جزئية، ثم يجمع القائد النتائج في صيغة واحدة تعطي التباين الكلّي. والاشتقاق في الملحق يبيّن لماذا تصحّ هذه الصيغة، وما يجب أن يُرسله كلّ عامل مع نتيجته.",
+   "duration": 23.81,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "postgres-internals-pgsqlappendix-p04",
+   "kicker": "الملحق أ.2",
+   "title": "القراءة المتعددة والمتجهة",
+   "title_en": "Multiple and vector reads",
+   "items": [
+    "برنامج صغير بـ io_uring",
+    "وأسلوب متجهي",
+    "لصفحات متعددة"
+   ],
+   "narration": "يعرض الملحق برنامجًا صغيرًا يقرأ صفحات بـ io_uring، ثم يعرض الأسلوب المتجهي الذي يقرأ عدّة صفحات بطلب واحد. والفرق بينهما في عدد الطلبات لا في النتيجة، وهو ما يفسّر أثرها على الأداء.",
+   "duration": 22.48,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "postgres-internals-pgsqlappendix-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أتممت الكتاب",
+   "title_en": "You finished the book",
+   "byline": "PostgreSQL Internals",
+   "url": "/book/postgres-internals/",
+   "note": "The Internals of PostgreSQL — Hironobu Suzuki (كل الحقوق محفوظة)",
+   "narration": "بهذا يكتمل الكتاب: من العنقود والصفحة إلى الاستعلام والنسخ المتماثل.",
+   "duration": 7.85,
+   "reveal_at": "auto"
+  }
+ ],
+ "version": 1
+}

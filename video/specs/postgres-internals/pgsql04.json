@@ -1,0 +1,131 @@
+{
+ "id": "postgres-internals/pgsql04--index",
+ "book": "postgres-internals",
+ "title": "Foreign Data Wrapper (مغلّف البيانات الخارجية)",
+ "head_left": "PostgreSQL Internals (داخل قاعدة البيانات)",
+ "head_right": "Chapter 4 · Foreign Data Wrapper (الفصل الرابع: مغلّف البيانات الخارجية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "provenance": {
+  "page": "content/postgres-internals/pgsql04--index.md",
+  "page_commit": "97b2d56272de2d1f80ed37b62c3268f5dbe83002",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "postgres-internals-pgsql04-p01",
+   "title": "مغلّف البيانات الخارجية",
+   "title_en": "Foreign Data Wrapper",
+   "items": [
+    "جدول بعيد كأنه محلي",
+    "postgres_fdw أشهرها",
+    "والكلفة تُقدَّر عن بُعد"
+   ],
+   "narration": "مغلّف البيانات الخارجية يجعل جدولًا في قاعدة أخرى يبدو كأنّه جدول محلي: تقرأ منه وتكتب فيه بـ SQL نفسه. ويشرح الفصل كيف يبني المخطِّط استعلامًا للخادم البعيد، وكيف تُقدَّر كلفته، وما يحدث حين يتعدّد الجدول.",
+   "duration": 24.48,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "postgres-internals-pgsql04-p02",
+   "kicker": "القسم 4.1 · الفصل الرابع",
+   "title": "المسار",
+   "title_en": "The path",
+   "items": [
+    "شجرة استعلام من الكتالوج",
+    "اتصال بالخادم البعيد",
+    "ثم فك تحليل وإرسال"
+   ],
+   "narration": "يبني المحلّل شجرة استعلام بالاستفادة من تعريفات الجداول الخارجية في كتالوج النظام. ثم ينشئ المخطِّط أو المنفّذ اتصالًا بالخادم البعيد بمكتبة تناسب نوعه، ثم يفكّ التحليل إلى نصّ يُرسل ويُنتظر جوابه.",
+   "duration": 21.82,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "postgres-internals-pgsql04-p03",
+   "kicker": "القسم 4.1.3 · الفصل الرابع",
+   "title": "تقدير الكلفة",
+   "title_en": "Cost estimation",
+   "items": [
+    "EXPLAIN بعيد اختياري",
+    "أو تقدير ثابت",
+    "بحسب الإضافة"
+   ],
+   "narration": "تحصل بعض الإضافات على إحصاءات من الجداول البعيدة، فتطلب خطة الخادم البعيد لتقدير كلفة أفضل. وغيرها يستعمل تقديرًا ثابتًا. والفرق بين الاثنين يظهر في جودة الخطة لا في صحّة النتيجة.",
+   "duration": 21.15,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "postgres-internals-pgsql04-p04",
+   "kicker": "القسم 4.1.4 · الفصل الرابع",
+   "title": "فك التحليل",
+   "title_en": "Deparsing",
+   "items": [
+    "نص SQL من مسارات المسح",
+    "يُرسل إلى الخادم البعيد",
+    "وتُسترد النتائج"
+   ],
+   "narration": "أثناء بناء الخطة يُنشئ المخطِّط عبارة SQL نصية من مسارات المسح المرتبطة بالجداول الخارجية، وهذه هي عملية فكّ التحليل. ثم يرسل المنفّذ العبارة إلى الخادم البعيد، ويستقبل النتائج صفًّا بعد صف.",
+   "duration": 21.82,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "postgres-internals-pgsql04-p05",
+   "kicker": "القسم 4.2 · الفصل الرابع",
+   "title": "الاستعلام المتعدّد",
+   "title_en": "Multi-table queries",
+   "items": [
+    "جدول بعد جدول",
+    "والربط على الخادم المحلي",
+    "وقد يُدفع الشرط بعيدًا"
+   ],
+   "narration": "في الاستعلام الذي يضمّ أكثر من جدول خارجي يجلب المغلّف عادةً كلّ جدول بعبارة أحادية، ثم يجري الربط على الخادم المحلي. ويمكن دفع بعض الشروط إلى البعيد لتقليل ما يُنقل، وهذا قرار المخطِّط.",
+   "duration": 23.14,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "postgres-internals-pgsql04-p06",
+   "kicker": "القسم 4.2.2 · الفصل الرابع",
+   "title": "الفرز والتجميع",
+   "title_en": "Sort and aggregate",
+   "items": [
+    "الصفوف تُنقل ثم تُفرز",
+    "أو يُفرز بعيدًا",
+    "والسلوك تغيّر بالإصدارات"
+   ],
+   "narration": "الفرز والتجميع على جداول خارجية مسألة نقل: إمّا أن تُجلب الصفوف كلّها ثم تُفرز محليًّا، وإمّا أن يُفرز البعيد قبل الإرسال. وقد تغيّر السلوك بين الإصدارات، فما يفعله إصدار قديم ليس ما يفعله الحديث.",
+   "duration": 23.81,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "postgres-internals-pgsql04-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التحكّم بالتزامن",
+   "title_en": "Concurrency Control",
+   "byline": "التحكّم بالتزامن",
+   "url": "/book/postgres-internals/pgsql05/index/",
+   "note": "The Internals of PostgreSQL — Hironobu Suzuki (كل الحقوق محفوظة)",
+   "narration": "ثم ننتقل إلى التحكّم بالتزامن.",
+   "duration": 4.53,
+   "reveal_at": "auto"
+  }
+ ],
+ "version": 1
+}

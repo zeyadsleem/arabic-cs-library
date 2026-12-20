@@ -1,0 +1,146 @@
+{
+ "id": "postgres-internals/pgsql03--index",
+ "book": "postgres-internals",
+ "title": "Query Processing (معالجة الاستعلامات)",
+ "head_left": "PostgreSQL Internals (داخل قاعدة البيانات)",
+ "head_right": "Chapter 3 · Query Processing (الفصل الثالث: معالجة الاستعلامات)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "provenance": {
+  "page": "content/postgres-internals/pgsql03--index.md",
+  "page_commit": "97b2d56272de2d1f80ed37b62c3268f5dbe83002",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "postgres-internals-pgsql03-p01",
+   "title": "معالجة الاستعلامات",
+   "title_en": "Query Processing",
+   "items": [
+    "من نص SQL إلى نتيجة",
+    "أربع مراحل قبل التنفيذ",
+    "وشجرة خطة في الوسط"
+   ],
+   "narration": "هذا أطول فصول الكتاب وأكثرها تفصيلًا: كيف يتحوّل نصّ SQL إلى نتيجة. يمرّ الاستعلام بمحلّل نحوي، ثم محلّل دلالي، ثم مُعيد كتابة، ثم مخطِّط يقدّر الكلفة ويختار مسارًا، ثم منفّذ ينفّذ الخطة.",
+   "duration": 22.48,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "postgres-internals-pgsql03-p02",
+   "kicker": "القسم 3.1 · الفصل الثالث",
+   "title": "المسار الكامل",
+   "title_en": "The pipeline",
+   "items": [
+    "محلّل نحوي يبني شجرة",
+    "ومحلّل دلالي يتحقّق",
+    "ثم إعادة كتابة وتخطيط"
+   ],
+   "narration": "يبدأ المحلّل النحوي من نصّ SQL فيبني شجرة تحليل. ثم يجري المحلّل الدلالي تحليلًا للشجرة فينتج شجرة استعلام. ثم يعيد المُعيد الكتابة تحويلها وفق القواعد، ويستقبل المخطِّط الشجرة فيبني خطة تنفيذ.",
+   "duration": 21.82,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "postgres-internals-pgsql03-p03",
+   "kicker": "القسم 3.2 · الفصل الثالث",
+   "title": "تقدير الكلفة",
+   "title_en": "Cost estimation",
+   "items": [
+    "مسح تسلسلي بكلفة",
+    "ومسح فهرس بكلفة",
+    "وفرز وتقدير عدد الصفوف"
+   ],
+   "narration": "لكلّ طريقة وصول كلفة تُقدَّر بدالة: المسح التسلسلي، ومسح الفهرس، والفرز. ويضاف إلى ذلك تقدير عدد الصفوف الناتجة، وهو أصعب ما في الباب، لأنّ الانتقائية تُقدَّر من إحصاءات لا من الحقيقة.",
+   "duration": 21.82,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "postgres-internals-pgsql03-p04",
+   "kicker": "القسم 3.3 · الفصل الثالث",
+   "title": "أقل مسار كلفة",
+   "title_en": "Cheapest path",
+   "items": [
+    "معالجة مسبقة للشجرة",
+    "تقدير كل المسارات",
+    "ثم إنشاء شجرة الخطة"
+   ],
+   "narration": "قبل البناء يجري المخطِّط معالجة مسبقة لشجرة الاستعلام، ثم يقدّر كلفة كلّ مسار وصول ممكن ويختار الأقلّ. وفي النهاية ينشئ شجرة خطة من المسار المختار، وهي ما يستقبله المنفّذ.",
+   "duration": 20.48,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "postgres-internals-pgsql03-p05",
+   "kicker": "القسم 3.4 · الفصل الثالث",
+   "title": "المنفِّذ",
+   "title_en": "The executor",
+   "items": [
+    "نموذج البركان",
+    "ودوال تجميعية",
+    "وفحص للقيود"
+   ],
+   "narration": "ينفّذ المنفّذ الخطة بنموذج البركان، المعروف أيضًا بنموذج المكرِّر: كلّ عقدة تطلب صفًّا من العقدة التي تحتها. ويتولّى الدوال التجميعية، ويتحقّق من القيود عند الإدراج والتحديث والحذف.",
+   "duration": 19.16,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "postgres-internals-pgsql03-p06",
+   "kicker": "القسم 3.6 · الفصل الثالث",
+   "title": "الربط",
+   "title_en": "Joins",
+   "items": [
+    "ترتيب الجداول",
+    "وطرق الربط",
+    "والانفجار التوافقي"
+   ],
+   "narration": "في الاستعلامات المتعدّدة الجداول ينظر المخطِّط في كلّ توليفات ترتيب الجداول وطرق الربط، وهذا ينفجر مع زيادة الجداول. فيحدّ البحث بالوقت أو بالخطوات، ويقبل حلًّا قريبًا من الأمثل لا أمثل بالضرورة.",
+   "duration": 21.82,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "postgres-internals-pgsql03-p07",
+   "kicker": "القسم 3.7 · الفصل الثالث",
+   "title": "التوازي",
+   "title_en": "Parallel query",
+   "items": [
+    "خطة موزّعة على عمّال",
+    "وربط متوازٍ",
+    "وتجميع على مرحلتين"
+   ],
+   "narration": "في الاستعلام المتوازي تُوزَّع الخطة على عمّال ينفّذون أجزاءها، ثم يجمع القائد نتائجهم. ويدعم الربط المتوازي طرقه الثلاث، ويدعم التجميع المرحلتين الجزئية والنهائية حين تكون الدالة قابلة للتجزئة.",
+   "duration": 19.82,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "postgres-internals-pgsql03-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مغلّف البيانات الخارجية",
+   "title_en": "Foreign Data Wrapper",
+   "byline": "مغلّف البيانات الخارجية",
+   "url": "/book/postgres-internals/pgsql04/index/",
+   "note": "The Internals of PostgreSQL — Hironobu Suzuki (كل الحقوق محفوظة)",
+   "narration": "ثم ننتقل إلى مغلّف البيانات الخارجية.",
+   "duration": 5.19,
+   "reveal_at": "auto"
+  }
+ ],
+ "version": 1
+}

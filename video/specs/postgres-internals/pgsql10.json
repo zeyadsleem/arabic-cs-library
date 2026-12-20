@@ -1,0 +1,116 @@
+{
+ "id": "postgres-internals/pgsql10--index",
+ "book": "postgres-internals",
+ "title": "Base Backup and Point-In-Time Recovery (النسخ الاحتياطي الأساسي والاستعادة الزمنية)",
+ "head_left": "PostgreSQL Internals (داخل قاعدة البيانات)",
+ "head_right": "Chapter 10 · Base Backup and Point-In-Time Recovery (الفصل العاشر: النسخ الاحتياطي الأساسي والاستعادة الزمنية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "provenance": {
+  "page": "content/postgres-internals/pgsql10--index.md",
+  "page_commit": "97b2d56272de2d1f80ed37b62c3268f5dbe83002",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "postgres-internals-pgsql10-p01",
+   "title": "النسخ الاحتياطي الأساسي والاستعادة الزمنية",
+   "title_en": "Base Backup and Point-In-Time Recovery",
+   "items": [
+    "نسخة أساسية بلا إيقاف",
+    "وأرشفة السجل",
+    "واستعادة إلى لحظة"
+   ],
+   "narration": "النسخة الاحتياطية التي تحتاج إيقاف الخادم لم تعد مقبولة في الأنظمة التي تعمل دائمًا. يشرح الفصل النسخة الأساسية بلا إيقاف، وأرشفة السجل، والاستعادة إلى لحظة محدّدة، والنسخ التزايدي الذي يقتصد في النقل.",
+   "duration": 22.48,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "postgres-internals-pgsql10-p02",
+   "kicker": "القسم 10.1 · الفصل العاشر",
+   "title": "النسخة الأساسية",
+   "title_en": "Base backup",
+   "items": [
+    "أمر للبداية",
+    "وأمر للنهاية",
+    "وأداة تتولّى الأمرين"
+   ],
+   "narration": "تبدأ النسخة بأمر يهيّئ العملية ويسجّل موضعها، وتنتهي بأمر يكملها ويعيد الخادم إلى عمله العادي. وهناك أداة واحدة تتولّى الأمرين معًا وتنسخ الملفّات، وهي الطريق الأسهل في العمل اليومي.",
+   "duration": 20.48,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "postgres-internals-pgsql10-p03",
+   "kicker": "القسم 10.3 · الفصل العاشر",
+   "title": "الخط الزمني",
+   "title_en": "Timelines",
+   "items": [
+    "معرّف لكل خط",
+    "وملف تاريخ",
+    "يفصل المسارات"
+   ],
+   "narration": "لكلّ خطّ زمني معرّف يبدأ من واحد ويزيد بعد كلّ استعادة. وعند اكتمال الاستعادة يُنشأ ملفّ تاريخ يوضّح كيف انتقل الخادم من خطّ إلى آخر، فلا يختلط مساران في الأرشيف نفسه.",
+   "duration": 21.82,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "postgres-internals-pgsql10-p04",
+   "kicker": "القسم 10.3.2 · الفصل العاشر",
+   "title": "الاستعادة الزمنية",
+   "title_en": "Point-in-time recovery",
+   "items": [
+    "أرشيف للقطع",
+    "وهدف زمني محدّد",
+    "ثم إعادة التنفيذ"
+   ],
+   "narration": "الاستعادة الزمنية تحتاج نسخة أساسية وأرشيفًا لقطع السجل. تُستعاد النسخة، ثم يُعاد تنفيذ السجل حتى اللحظة المطلوبة، فيتوقّف الخادم عندها. وبهذا يمكن تجاوز خطأ بشريّ إلى ما قبل وقوعه بلحظات.",
+   "duration": 21.15,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "postgres-internals-pgsql10-p05",
+   "kicker": "القسم 10.5 · الفصل العاشر",
+   "title": "النسخ التزايدي",
+   "title_en": "Incremental backup",
+   "items": [
+    "بيان النسخة السابقة",
+    "وكتل تغيّرت فقط",
+    "وملف بيان جديد"
+   ],
+   "narration": "النسخة التزايدية تعتمد على بيان النسخة السابقة: تُقارن الكتل فتُنقل التي تغيّرت فقط، ويُكتب بيان جديد. والملفّ نفسه يتكوّن من ترويسة وكتل معدّلة، وبه يُعرف ما يلزم لاستكمال النسخة.",
+   "duration": 20.48,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "postgres-internals-pgsql10-p06",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "النسخ المتماثل المتدفّق",
+   "title_en": "Streaming Replication",
+   "byline": "النسخ المتماثل المتدفّق",
+   "url": "/book/postgres-internals/pgsql11/index/",
+   "note": "The Internals of PostgreSQL — Hironobu Suzuki (كل الحقوق محفوظة)",
+   "narration": "ثم ننتقل إلى النسخ المتماثل المتدفّق.",
+   "duration": 5.19,
+   "reveal_at": "auto"
+  }
+ ],
+ "version": 1
+}

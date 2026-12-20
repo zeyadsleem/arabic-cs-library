@@ -1,0 +1,161 @@
+{
+ "id": "postgres-internals/pgsql09--index",
+ "book": "postgres-internals",
+ "title": "Write Ahead Logging (سجل ما قبل الكتابة (WAL))",
+ "head_left": "PostgreSQL Internals (داخل قاعدة البيانات)",
+ "head_right": "Chapter 9 · Write Ahead Logging (الفصل التاسع: سجل ما قبل الكتابة (WAL))",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "provenance": {
+  "page": "content/postgres-internals/pgsql09--index.md",
+  "page_commit": "97b2d56272de2d1f80ed37b62c3268f5dbe83002",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "postgres-internals-pgsql09-p01",
+   "title": "سجل ما قبل الكتابة (WAL)",
+   "title_en": "Write Ahead Logging",
+   "items": [
+    "سجل قبل الكتابة",
+    "واستعادة بعد الانهيار",
+    "وكتابة صفحة كاملة"
+   ],
+   "narration": "لو كُتبت الصفحات إلى القرص عند كلّ تغيير لصار الخادم بطيئًا، ولو بقيت في الذاكرة لضاعت بالانهيار. الحلّ سجل ما قبل الكتابة: يُكتب وصف التغيير أولًا، فتُستعاد الصفحات منه بعد أيّ انقطاع.",
+   "duration": 22.48,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "postgres-internals-pgsql09-p02",
+   "kicker": "القسم 9.1 · الفصل التاسع",
+   "title": "لماذا السجل",
+   "title_en": "Why WAL",
+   "items": [
+    "الصفحة تعيش في الذاكرة",
+    "والانهيار يفقدها",
+    "فالسجل يضمن الوصول"
+   ],
+   "narration": "كلّ نظم قواعد البيانات تُبقي الصفحات في مخزن مؤقت مشترك للسرعة. لكنّ الانهيار يفقد ما في الذاكرة. فيُكتب وصف التغيير في سجل قبل تعديل الصفحة، وبذلك يمكن إعادة بناء ما فُقد عند الإقلاع.",
+   "duration": 23.14,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "postgres-internals-pgsql09-p03",
+   "kicker": "القسم 9.1.3 · الفصل التاسع",
+   "title": "كتابة الصفحة الكاملة",
+   "title_en": "Full-page writes",
+   "items": [
+    "تلف الصفحة ممكن",
+    "فلا تُعاد السجلات عليها",
+    "فتُكتب كاملة أول مرة"
+   ],
+   "narration": "إذا انقطع النظام أثناء كتابة صفحة، فقد تصل إلى القرص نصف مكتوبة. ولا يمكن إعادة تنفيذ السجلات على صفحة تالفة. لذلك تُكتب الصفحة كاملة في السجل أوّل مرّة بعد كلّ نقطة تفتيش.",
+   "duration": 22.48,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "postgres-internals-pgsql09-p04",
+   "kicker": "القسم 9.4 · الفصل التاسع",
+   "title": "سجل XLOG",
+   "title_en": "XLOG record",
+   "items": [
+    "ترويسة عامة",
+    "وجزء بيانات",
+    "وتنسيق موحّد بعد 9.5"
+   ],
+   "narration": "لكلّ سجل في السجل ترويسة عامة تحدّد طوله ونوعه، وجزء بيانات يختلف بحسب العملية. وقبل الإصدار تسعة وخمسة كان كلّ مدير موارد يعرّف تنسيقه، ثم صار التنسيق موحّدًا.",
+   "duration": 19.82,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "postgres-internals-pgsql09-p05",
+   "kicker": "القسم 9.6 · الفصل التاسع",
+   "title": "كاتب السجل",
+   "title_en": "WAL writer",
+   "items": [
+    "يفحص المخزن دوريًّا",
+    "ويكتب غير المكتوب",
+    "ويمنع اندفاعات الكتابة"
+   ],
+   "narration": "كاتب السجل عملية خلفية تفحص مخزن السجل المؤقت دوريًّا، وتكتب كلّ ما لم يُكتب إلى قطع السجل. بهذا تتوزّع الكتابة على الوقت، ولا تتراكم حتى تصير اندفاعًا عند الالتزام.",
+   "duration": 20.48,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "postgres-internals-pgsql09-p06",
+   "kicker": "القسم 9.7 · الفصل التاسع",
+   "title": "نقطة التفتيش",
+   "title_en": "Checkpoint",
+   "items": [
+    "pg_control مرجع الاستعادة",
+    "وتنظيف للصفحات",
+    "ونقطة يبدأ منها الإصلاح"
+   ],
+   "narration": "لنقطة التفتيش جانبان: تنظيف الصفحات القذرة في الذاكرة، وتسجيل موضع في ملفّ التحكّم يبدأ منه الإصلاح. وهذا الملفّ ضروري، فإن تلف تعذّرت الاستعادة من نقطة معروفة.",
+   "duration": 18.49,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "postgres-internals-pgsql09-p07",
+   "kicker": "القسم 9.8 · الفصل التاسع",
+   "title": "الاستعادة",
+   "title_en": "Recovery",
+   "items": [
+    "تبدأ من آخر نقطة",
+    "وتقارن LSN",
+    "فتُعاد السجلات مرّة"
+   ],
+   "narration": "عند الإقلاع يقرأ الخادم ملفّ التحكّم فيعرف آخر نقطة، ثم يعيد تنفيذ السجلات بعدها. ولكلّ صفحة رقم تسلسلي في السجل، فإن كان السجل أقدم من الصفحة تُرك، فلا يُطبَّق التغيير مرّتين.",
+   "duration": 21.82,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "postgres-internals-pgsql09-p08",
+   "kicker": "القسم 9.9 · الفصل التاسع",
+   "title": "القطع",
+   "title_en": "Segments",
+   "items": [
+    "تُبدّل عند الامتلاء",
+    "وتُدار مسبقًا",
+    "وتُحفظ للاستعادة"
+   ],
+   "narration": "سجل ما قبل الكتابة مقسّم إلى قطع، ويُبدَّل القطاع عند امتلائه أو عند إلزام نقطة التفتيش. ويقدّر الخادم عدد القطع اللازمة للدورة التالية ويجهّزها، فلا يتوقّف العمل في انتظار مساحة.",
+   "duration": 21.15,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "postgres-internals-pgsql09-p09",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "النسخ الاحتياطي الأساسي والاستعادة الزمنية",
+   "title_en": "Base Backup and Point-In-Time Recovery",
+   "byline": "النسخ الاحتياطي الأساسي والاستعادة الزمنية",
+   "url": "/book/postgres-internals/pgsql10/index/",
+   "note": "The Internals of PostgreSQL — Hironobu Suzuki (كل الحقوق محفوظة)",
+   "narration": "ثم ننتقل إلى النسخ الاحتياطي الأساسي والاستعادة الزمنية.",
+   "duration": 6.52,
+   "reveal_at": "auto"
+  }
+ ],
+ "version": 1
+}

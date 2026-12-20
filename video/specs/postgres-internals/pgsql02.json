@@ -1,0 +1,147 @@
+{
+ "id": "postgres-internals/pgsql02--index",
+ "book": "postgres-internals",
+ "title": "Process and Memory Architecture (معمارية العمليات والذاكرة)",
+ "head_left": "PostgreSQL Internals (داخل قاعدة البيانات)",
+ "head_right": "Chapter 2 · Process and Memory Architecture (الفصل الثاني: معمارية العمليات والذاكرة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "provenance": {
+  "page": "content/postgres-internals/pgsql02--index.md",
+  "page_commit": "97b2d56272de2d1f80ed37b62c3268f5dbe83002",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "postgres-internals-pgsql02-p01",
+   "title": "معمارية العمليات والذاكرة",
+   "title_en": "Process and Memory Architecture",
+   "items": [
+    "عملية خادم واحدة",
+    "وعملية لكل اتصال",
+    "وذاكرة محلية ومشتركة"
+   ],
+   "narration": "يبدأ الفصل من صورة الخادم كاملًا: عملية خادم واحدة تنتظر الاتصالات، وعملية لكل اتصال، وحزمة عمليات في الخلفية تتولّى الكتابة والتنظيف. ثم يقسم الذاكرة إلى منطقة محلية لكل عملية، ومنطقة مشتركة بينها جميعًا.",
+   "duration": 23.14,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "postgres-internals-pgsql02-p02",
+   "kicker": "القسم 2.1.1 · الفصل الثاني",
+   "title": "عملية الخادم",
+   "title_en": "Postgres server process",
+   "items": [
+    "الأصل لكل العمليات",
+    "كانت تُسمّى postmaster",
+    "وتستمع للاتصالات"
+   ],
+   "narration": "عملية خادم Postgres هي أصل كلّ العمليات داخل الخادم، وكانت تُسمّى في الإصدارات الأقدم postmaster. تبدأ عند التشغيل، وتهيّئ الذاكرة المشتركة، وتستمع على المنفذ، وتنتظر اتصالًا جديدًا.",
+   "duration": 19.16,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "postgres-internals-pgsql02-p03",
+   "kicker": "القسم 2.1.2 · الفصل الثاني",
+   "title": "العمليات الخلفية",
+   "title_en": "Backend processes",
+   "items": [
+    "عملية لكل عميل متصل",
+    "تتولّى استعلاماته",
+    "وتُسمّى postgres"
+   ],
+   "narration": "لكلّ عميل متصل عملية خلفية تنشئها عملية الخادم، وتُسمّى أيضًا عملية postgres. تتولّى هذه العملية كلّ استعلامات عميلها وحدها: تُحلّل، وتخطّط، وتنفّذ، وتُرجع النتيجة، ثم تنتهي بانتهاء الاتصال.",
+   "duration": 19.82,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "postgres-internals-pgsql02-p04",
+   "kicker": "القسم 2.1.3 · الفصل الثاني",
+   "title": "العمليات في الخلفية",
+   "title_en": "Background processes",
+   "items": [
+    "كاتب يكتب الصفحات",
+    "وناقل للسجل",
+    "وجامع ونقطة تفتيش"
+   ],
+   "narration": "ثمة عمليات تعمل في الخلفية باستمرار: كاتب يكتب الصفحات القذرة إلى القرص، وناقل يكتب سجل ما قبل الكتابة، وجامع يزيل الصفوف الميتة، وعملية نقطة التفتيش، وغيرها من المهام الدورية.",
+   "duration": 20.48,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "postgres-internals-pgsql02-p05",
+   "kicker": "القسم 2.2.1 · الفصل الثاني",
+   "title": "الذاكرة المحلية",
+   "title_en": "Local memory area",
+   "items": [
+    "منطقة لكل عملية خلفية",
+    "وحجمها متغيّر",
+    "وتُستعمل في الفرز والربط"
+   ],
+   "narration": "تخصّص كلّ عملية خلفية منطقة ذاكرة محلية لمعالجة استعلاماتها، وتُقسَّم إلى مناطق فرعية ثابتة الحجم وأخرى متغيّرة. وفيها ما يُستعمل في الفرز والربط والعمليات الوسيطة، وحجمه يتبع الإعداد والطلب.",
+   "duration": 20.48,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "postgres-internals-pgsql02-p06",
+   "kicker": "القسم 2.2.2 · الفصل الثاني",
+   "title": "الذاكرة المشتركة",
+   "title_en": "Shared memory area",
+   "items": [
+    "تُخصَّص عند الإقلاع",
+    "وفيها المخزن المؤقت",
+    "ومعها WAL وسجل الالتزام"
+   ],
+   "narration": "تُخصَّص الذاكرة المشتركة عند بدء التشغيل، وتُقسَّم إلى مناطق ثابتة الحجم. وفيها مخزن الصفحات المؤقت الذي تقرأ منه كلّ العمليات وتكتب فيه، ومعها سجل ما قبل الكتابة، وسجل حالة المعاملات، وأقفال وأدوات تنسيق أخرى.",
+   "duration": 23.81,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "postgres-internals-pgsql02-p07",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "ما يبقى معك",
+   "title_en": "What stays with you",
+   "items": [
+    "عملية خادم وعمليات خلفية",
+    "وذاكرة محلية ومشتركة",
+    "والاتصال يفسّر التوزيع"
+   ],
+   "narration": "الصورة التي تبقى: عملية خادم واحدة تدير، وعملية خلفية لكلّ اتصال تعمل، وعمليات خلفية دورية تخدم الجميع. والذاكرة نصفان: محلية خاصة بكلّ استعلام، ومشتركة يقرأ منها الجميع ويكتبون فيها.",
+   "duration": 20.48,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "postgres-internals-pgsql02-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "معالجة الاستعلامات",
+   "title_en": "Query Processing",
+   "byline": "معالجة الاستعلامات",
+   "url": "/book/postgres-internals/pgsql03/index/",
+   "note": "The Internals of PostgreSQL — Hironobu Suzuki (كل الحقوق محفوظة)",
+   "narration": "ثم ننتقل إلى معالجة الاستعلامات من النص إلى النتيجة.",
+   "duration": 7.19,
+   "reveal_at": "auto"
+  }
+ ],
+ "version": 1
+}

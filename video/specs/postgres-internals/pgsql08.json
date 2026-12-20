@@ -1,0 +1,146 @@
+{
+ "id": "postgres-internals/pgsql08--index",
+ "book": "postgres-internals",
+ "title": "Buffer Manager (مدير المخزن المؤقت)",
+ "head_left": "PostgreSQL Internals (داخل قاعدة البيانات)",
+ "head_right": "Chapter 8 · Buffer Manager (الفصل الثامن: مدير المخزن المؤقت)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "provenance": {
+  "page": "content/postgres-internals/pgsql08--index.md",
+  "page_commit": "97b2d56272de2d1f80ed37b62c3268f5dbe83002",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "postgres-internals-pgsql08-p01",
+   "title": "مدير المخزن المؤقت",
+   "title_en": "Buffer Manager",
+   "items": [
+    "صفحات في الذاكرة",
+    "وواصفات ووسوم",
+    "واستبدال عند الامتلاء"
+   ],
+   "narration": "الصفحات لا تُقرأ من القرص في كلّ مرّة، بل تمرّ بمدير المخزن المؤقت الذي يحتفظ بحزمة منها في الذاكرة المشتركة. يشرح الفصل بنيته، وكيف يجد صفحة، وكيف يختار ما يُطرد عند الامتلاء.",
+   "duration": 22.48,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "postgres-internals-pgsql08-p02",
+   "kicker": "القسم 8.1 · الفصل الثامن",
+   "title": "البنية",
+   "title_en": "Structure",
+   "items": [
+    "جدول المخازن",
+    "وواصفاتها",
+    "ومجمّع الصفحات"
+   ],
+   "narration": "يتكوّن مدير المخزن المؤقت من جدول مخازن يربط الوسوم بالخانات، وواصفات تحمل بيانات كلّ صفحة الوصفية، ومجمّع هو مصفوفة الصفحات نفسها. والبحث يبدأ من الجدول لا من المصفوفة.",
+   "duration": 19.82,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "postgres-internals-pgsql08-p03",
+   "kicker": "القسم 8.1.2 · الفصل الثامن",
+   "title": "وسم المخزن",
+   "title_en": "Buffer tag",
+   "items": [
+    "يحدّد الملف والصفحة",
+    "ومفتاح بحث في الجدول",
+    "فتُوجد الصفحة بسرعة"
+   ],
+   "narration": "لكلّ صفحة من كلّ ملفّات البيانات وسم فريد يحدّد الملفّ ورقم الصفحة داخله. فحين تطلب عملية خلفية صفحة، يبحث المدير بالوسم في جدول المخازن، فإن وجدها أعادها من الذاكرة بلا قرص.",
+   "duration": 21.82,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "postgres-internals-pgsql08-p04",
+   "kicker": "القسم 8.1.4 · الفصل الثامن",
+   "title": "الاستبدال",
+   "title_en": "Replacement",
+   "items": [
+    "مسح دوري للخانات",
+    "وقيمة استخدام",
+    "فالأقل تُطرد"
+   ],
+   "narration": "عند امتلاء المجمّع يختار المدير صفحة ليُخرجها. والخوارزمية مسح دوري يقارب فيها عدّاد الاستخدام، فتكون الصفحة الأقلّ استعمالًا حديثًا هي الأولى بالطرد، بكلفة منخفضة لكلّ قرار.",
+   "duration": 18.49,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "postgres-internals-pgsql08-p05",
+   "kicker": "القسم 8.1.5 · الفصل الثامن",
+   "title": "إفراغ المعدَّل",
+   "title_en": "Flushing",
+   "items": [
+    "الصفحة المعدَّلة قذرة",
+    "والكاتب الخلفي يفرّغها",
+    "ونقطة التفتيش تُلزم"
+   ],
+   "narration": "الصفحة التي كُتب فيها تصير قذرة، ولا بدّ من إفراغها إلى القرص قبل أن تُطرد أو قبل الاستعادة. يتولّى ذلك الكاتب الخلفي تدريجيًّا، وتُلزمه نقطة التفتيش بحدّ زمني لا يتجاوزه.",
+   "duration": 21.15,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "postgres-internals-pgsql08-p06",
+   "kicker": "القسم 8.4.3 · الفصل الثامن",
+   "title": "المخزن الحلقي",
+   "title_en": "Ring buffer",
+   "items": [
+    "للجداول الكبيرة",
+    "وفيه صفحات قليلة",
+    "فتُطرد سريعًا"
+   ],
+   "narration": "عند قراءة جدول كبير أو الكتابة فيه يستعمل الخادم مخزنًا حلقيًّا صغيرًا بدل المجمّع كلّه، فلا تدفع صفحات الجدول الكبير كلّ ما في الذاكرة خارجه. وهذا يحمي أداء بقية الاستعلامات.",
+   "duration": 21.15,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "postgres-internals-pgsql08-p07",
+   "kicker": "القسم 8.5 · الفصل الثامن",
+   "title": "الإدخال غير المتزامن",
+   "title_en": "Async I/O",
+   "items": [
+    "io_uring أو عمّال",
+    "ومسح تسلسلي متقدّم",
+    "وقراءة تسبق الحاجة"
+   ],
+   "narration": "أضاف الخادم إدخالًا غير متزامن عبر واجهة حديثة أو عبر عمّال، فيطلب عدّة صفحات في وقت واحد بدل أن ينتظر كلّ واحدة. ويستفيد المسح التسلسلي من ذلك بقراءة تسبق الحاجة إلى الصفحة.",
+   "duration": 22.48,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "postgres-internals-pgsql08-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "سجل ما قبل الكتابة (WAL)",
+   "title_en": "Write Ahead Logging",
+   "byline": "سجل ما قبل الكتابة (WAL)",
+   "url": "/book/postgres-internals/pgsql09/index/",
+   "note": "The Internals of PostgreSQL — Hironobu Suzuki (كل الحقوق محفوظة)",
+   "narration": "ثم ننتقل إلى سجل ما قبل الكتابة.",
+   "duration": 5.86,
+   "reveal_at": "auto"
+  }
+ ],
+ "version": 1
+}

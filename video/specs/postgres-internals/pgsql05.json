@@ -1,0 +1,161 @@
+{
+ "id": "postgres-internals/pgsql05--index",
+ "book": "postgres-internals",
+ "title": "Concurrency Control (التحكّم بالتزامن)",
+ "head_left": "PostgreSQL Internals (داخل قاعدة البيانات)",
+ "head_right": "Chapter 5 · Concurrency Control (الفصل الخامس: التحكّم بالتزامن)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "provenance": {
+  "page": "content/postgres-internals/pgsql05--index.md",
+  "page_commit": "97b2d56272de2d1f80ed37b62c3268f5dbe83002",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "postgres-internals-pgsql05-p01",
+   "title": "التحكّم بالتزامن",
+   "title_en": "Concurrency Control",
+   "items": [
+    "معاملات متزامنة",
+    "ورؤية لكل معاملة",
+    "والتحكم متعدد الإصدارات"
+   ],
+   "narration": "كيف تتعامل معاملات متزامنة مع البيانات نفسها؟ يعتمد PostgreSQL على التحكّم متعدّد الإصدارات: لكلّ معاملة رؤية ثابتة، والحذف والتحديث لا يمحوان الصف بل يعلّمانه، والقرّاء لا ينتظرون الكتّاب.",
+   "duration": 19.82,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "postgres-internals-pgsql05-p02",
+   "kicker": "القسم 5.3 · الفصل الخامس",
+   "title": "الإدراج والحذف والتحديث",
+   "title_en": "Insert, delete, update",
+   "items": [
+    "إدراج مباشر في صفحة",
+    "وحذف منطقي بـ t_xmax",
+    "وتحديث ينسخ ويمحو"
+   ],
+   "narration": "الإدراج يضع صفًّا جديدًا في صفحة من الجدول. والحذف لا يمحو الصف بل يسجّل معرّف المعاملة في الحقل t_xmax، فيصير غير مرئي. والتحديث يحذف النسخة منطقيًّا ويُدرج نسخة جديدة مكانها.",
+   "duration": 21.15,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "postgres-internals-pgsql05-p03",
+   "kicker": "القسم 5.3.4 · الفصل الخامس",
+   "title": "خريطة المساحة الحرة",
+   "title_en": "Free space map",
+   "items": [
+    "تختار صفحة كافية",
+    "للكومة والفهرس",
+    "فتقلّ المسحات العابثة"
+   ],
+   "narration": "عند إدراج صفّ كومة أو صفّ فهرس يحتاج الخادم صفحة فيها مساحة كافية، فيستعمل خريطة المساحة الحرة ليعرف أيّ الصفحات تحتمل الصفّ. بهذا يتجنّب مسح صفحات كثيرة لا مكان فيها.",
+   "duration": 21.15,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "postgres-internals-pgsql05-p04",
+   "kicker": "القسم 5.4 · الفصل الخامس",
+   "title": "حالة المعاملة",
+   "title_en": "Transaction status",
+   "items": [
+    "أربع حالات",
+    "وسجل التزام في الذاكرة",
+    "ويُكتب عند التفتيش"
+   ],
+   "narration": "للمعاملة أربع حالات: قيد التنفيذ، وملتزمة، وملغاة، وملتزمة جزئيًّا. ويحفظ سجل الالتزام هذه الحالات في الذاكرة المشتركة، ويُكتب إلى ملفّات في مجلّد خاصّ عند الإيقاف أو عند نقطة التفتيش.",
+   "duration": 20.48,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "postgres-internals-pgsql05-p05",
+   "kicker": "القسم 5.6 · الفصل الخامس",
+   "title": "فحص الظهور",
+   "title_en": "Visibility",
+   "items": [
+    "t_xmin و t_xmax",
+    "وحالة المعاملة تحكم",
+    "فتُبنى قواعد الرؤية"
+   ],
+   "narration": "لكلّ صفّ معرّف المعاملة التي أدخلته في t_xmin، وتلك التي حذفته في t_xmax. ويُبنى فحص الظهور على حالة هذين المعرّفين: صفّ أدخلته معاملة ملغاة غير مرئي، وصفّ أدخلته ملتزمة مرئي، مع استثناءات مضبوطة.",
+   "duration": 23.14,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "postgres-internals-pgsql05-p06",
+   "kicker": "القسم 5.7 · الفصل الخامس",
+   "title": "بتّات التلميح",
+   "title_en": "Hint bits",
+   "items": [
+    "تُخزَّن الحالة في الصف",
+    "فتقلّ قراءات السجل",
+    "ولا يتغيّر المنطق"
+   ],
+   "narration": "يستعمل الخادم ثلاث دوال لمعرفة حالة المعاملة، وهي تقرأ سجل الالتزام. ولتقليل هذا القراءة تُخزَّن نتيجة الفحص في بتّات تلميح داخل الصف نفسه، فلا يُعاد السؤال إلّا عند الحاجة.",
+   "duration": 20.48,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "postgres-internals-pgsql05-p07",
+   "kicker": "القسم 5.9 · الفصل الخامس",
+   "title": "العزل التسلسلي",
+   "title_en": "Serializable",
+   "items": [
+    "انحراف الكتابة أبسط شذوذ",
+    "وأقفال للقراءة",
+    "وشذوذات كاذبة قليلة"
+   ],
+   "narration": "في مستوى العزل التسلسلي يكفي أن يوجد شذوذ تسلسلي في رسم الأسبقية لتفشل المعاملة، وأبسط صوره انحراف الكتابة. ويُنفّذ ذلك بأقفال قراءة وبنى بيانات تتبّع الاعتماد، وقد تظهر شذوذات كاذبة نادرة.",
+   "duration": 21.82,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "postgres-internals-pgsql05-p08",
+   "kicker": "القسم 5.10 · الفصل الخامس",
+   "title": "التفاف المعرّفات",
+   "title_en": "Wraparound",
+   "items": [
+    "المعرّف يدور بعد حد",
+    "فيختلّ الترتيب",
+    "فيلزم تجميد الصفوف"
+   ],
+   "narration": "معرّفات المعاملات أعداد محدودة، فإذا دارت وعادت إلى البداية اختلّ الترتيب وضاع معنى الأقدم والأحدث. لذلك يستعمل الخادم معرّفًا مجمَّدًا، وينفّذ عملية تجميد تمنع الالتفاف قبل وقوعه.",
+   "duration": 19.16,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "postgres-internals-pgsql05-p09",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "معالجة التفريغ (Vacuum)",
+   "title_en": "Vacuum Processing",
+   "byline": "معالجة التفريغ (Vacuum)",
+   "url": "/book/postgres-internals/pgsql06/index/",
+   "note": "The Internals of PostgreSQL — Hironobu Suzuki (كل الحقوق محفوظة)",
+   "narration": "ثم ننتقل إلى معالجة التفريغ.",
+   "duration": 4.53,
+   "reveal_at": "auto"
+  }
+ ],
+ "version": 1
+}

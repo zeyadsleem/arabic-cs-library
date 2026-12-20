@@ -1,0 +1,131 @@
+{
+ "id": "postgres-internals/pgsql06--index",
+ "book": "postgres-internals",
+ "title": "Vacuum Processing (معالجة التفريغ (Vacuum))",
+ "head_left": "PostgreSQL Internals (داخل قاعدة البيانات)",
+ "head_right": "Chapter 6 · Vacuum Processing (الفصل السادس: معالجة التفريغ (Vacuum))",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "provenance": {
+  "page": "content/postgres-internals/pgsql06--index.md",
+  "page_commit": "97b2d56272de2d1f80ed37b62c3268f5dbe83002",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "postgres-internals-pgsql06-p01",
+   "title": "معالجة التفريغ (Vacuum)",
+   "title_en": "Vacuum Processing",
+   "items": [
+    "إزالة الصفوف الميتة",
+    "وتجميد المعرّفات",
+    "وتحديث الإحصاءات"
+   ],
+   "narration": "الصفوف الميتة تتراكم مع كلّ حذف وتحديث، والمساحة لا تعود إلى النظام وحدها. هذا الفصل عن التفريغ: كيف يزيل الصفوف الميتة، ويجمّد المعرّفات قبل أن تلتفّ، ويحدّث الإحصاءات، ومتى يعمل تلقائيًّا.",
+   "duration": 21.82,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "postgres-internals-pgsql06-p02",
+   "kicker": "القسم 6.1 · الفصل السادس",
+   "title": "الكتل الثلاث",
+   "title_en": "Three blocks",
+   "items": [
+    "تجميد وتنظيف الفهرس",
+    "إزالة الميت وتحديث الخرائط",
+    "ثم الإحصاءات"
+   ],
+   "narration": "يجري التفريغ على ثلاث كتل: الأولى تجمّد الصفوف وتزيل صفوف الفهرس التي تشير إلى صفوف ميتة، والثانية تزيل الصفوف الميتة وتحدّث خريطتي المساحة الحرة والظهور صفحةً صفحة، والثالثة تنظّف وتحدّث الإحصاءات.",
+   "duration": 21.82,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "postgres-internals-pgsql06-p03",
+   "kicker": "القسم 6.2 · الفصل السادس",
+   "title": "خريطة الظهور",
+   "title_en": "Visibility map",
+   "items": [
+    "تُتبّع ظهور الصفحة",
+    "وهل كل صفوفها ميتة",
+    "فتُتخطّى بلا مسح"
+   ],
+   "narration": "خريطة الظهور تتبّع لكلّ صفحة أمرين: هل كلّ صفوفها مرئية، وهل كلّ صفوفها ميتة. فإذا كانت الصفحة ميتة كلّها تُتخطّى بلا مسح، وإذا كانت مرئية كلّها لا يحتاج التفريغ إلى فحص صفوفها.",
+   "duration": 22.48,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "postgres-internals-pgsql06-p04",
+   "kicker": "القسم 6.3 · الفصل السادس",
+   "title": "التجميد",
+   "title_en": "Freezing",
+   "items": [
+    "النمط الكسول يمسح بعضها",
+    "والمتلهّف يمسح الكل",
+    "وحدّ يقود القرار"
+   ],
+   "narration": "التجميد يمنع التفاف المعرّفات: يُحسب حدّ في بداية العملية، فتُجمَّد الصفوف التي وُلدت قبله. والنمط الكسول يمسح الصفحات التي تحتاج ذلك فقط، والمتلهّف يمسح كلّ الصفحات ليتعافى من تأخّر التجميد.",
+   "duration": 21.15,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "postgres-internals-pgsql06-p05",
+   "kicker": "القسم 6.5 · الفصل السادس",
+   "title": "التفريغ التلقائي",
+   "title_en": "Autovacuum",
+   "items": [
+    "شروط على الجدول",
+    "وحدود للإعداد",
+    "وانتفاخ يتراكم"
+   ],
+   "narration": "يعمل التفريغ التلقائي على جدول إذا تحقّق أحد شروطه المحسوبة من التغييرات. وإعداد حدوده مهمّ: فالتفريغ المتأخّر يترك انتفاخًا في الجدول والقرص، والمتكرّر كثيرًا يستهلك المعالج.",
+   "duration": 18.49,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "postgres-internals-pgsql06-p06",
+   "kicker": "القسم 6.6 · الفصل السادس",
+   "title": "استعادة المساحة",
+   "title_en": "Reclaiming space",
+   "items": [
+    "إعادة بناء بفقل حصري",
+    "أو نسخة متزامنة",
+    "والخيار بحسب التوقّف"
+   ],
+   "narration": "استعادة المساحة إلى نظام الملفّات تحتاج إعادة بناء الجدول: الطريقة البسيطة تفعل ذلك تحت قفل حصري، والخيار المتزامن يسمح بالقراءة والكتابة أثناء العمل. والاختيار بينهما مسألة مدّة توقّف محتملة.",
+   "duration": 20.48,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "postgres-internals-pgsql06-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الصفوف المكتفية بالكومة (HOT)",
+   "title_en": "Heap Only Tuple (HOT)",
+   "byline": "الصفوف المكتفية بالكومة (HOT)",
+   "url": "/book/postgres-internals/pgsql07/index/",
+   "note": "The Internals of PostgreSQL — Hironobu Suzuki (كل الحقوق محفوظة)",
+   "narration": "ثم ننتقل إلى الصفوف المكتفية بالكومة.",
+   "duration": 5.19,
+   "reveal_at": "auto"
+  }
+ ],
+ "version": 1
+}

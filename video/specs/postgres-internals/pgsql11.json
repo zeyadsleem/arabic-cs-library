@@ -1,0 +1,131 @@
+{
+ "id": "postgres-internals/pgsql11--index",
+ "book": "postgres-internals",
+ "title": "Streaming Replication (النسخ المتماثل المتدفّق)",
+ "head_left": "PostgreSQL Internals (داخل قاعدة البيانات)",
+ "head_right": "Chapter 11 · Streaming Replication (الفصل الحادي عشر: النسخ المتماثل المتدفّق)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "provenance": {
+  "page": "content/postgres-internals/pgsql11--index.md",
+  "page_commit": "97b2d56272de2d1f80ed37b62c3268f5dbe83002",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "postgres-internals-pgsql11-p01",
+   "title": "النسخ المتماثل المتدفّق",
+   "title_en": "Streaming Replication",
+   "items": [
+    "خادم احتياطي متّصل",
+    "ونقل للقطع",
+    "وقراءة من الاحتياطي"
+   ],
+   "narration": "بدل أن ننتظر الانهيار لنستعيد من أرشيف، نبقي خادمًا ثانيًا يتلقّى السجل لحظة بلحظة. هذا الفصل عن النسخ المتماثل المتدفّق: كيف يلحق الاحتياطي، وكيف يُدار التزامن، وما التعارضات التي تنشأ.",
+   "duration": 21.15,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "postgres-internals-pgsql11-p02",
+   "kicker": "القسم 11.1 · الفصل الحادي عشر",
+   "title": "اللحاق",
+   "title_en": "Catching up",
+   "items": [
+    "قطع قد تُدوَّر",
+    "فيتأخّر الاحتياطي",
+    "وفتحة النسخ تحلّ"
+   ],
+   "narration": "إذا توقّف الخادم الاحتياطي طويلًا فقد تُدار القطع التي يحتاجها على الأساسي، فيعجز عن اللحاق. وتُحلّ المشكلة بفتحة نسخ تُبقي القطع ما دام الاحتياطي يحتاجها، أو بزيادة ما يُحفظ منها.",
+   "duration": 21.15,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "postgres-internals-pgsql11-p03",
+   "kicker": "القسم 11.2 · الفصل الحادي عشر",
+   "title": "التزامن",
+   "title_en": "Synchronous standby",
+   "items": [
+    "متزامن أو غير متزامن",
+    "واكتشاف للأعطال",
+    "وتعليق عند الفشل"
+   ],
+   "narration": "الاحتياطي المتزامن يؤكّد استلامه قبل أن يُعلن الأساسي الالتزام، فلا يُفقد شيء عند الانهيار. ويُكتشف عطله بمهلة أو برسائل دورية، ويتصرّف الأساسي بحسب الإعداد: ينتظر أو يكمل باحتياطي غيره.",
+   "duration": 20.48,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "postgres-internals-pgsql11-p04",
+   "kicker": "القسم 11.2.4 · الفصل الحادي عشر",
+   "title": "التعارضات",
+   "title_en": "Conflicts",
+   "items": [
+    "قراءة على الاحتياطي",
+    "وتعارض مع الإلغاء",
+    "فتُحلّ بقواعد"
+   ],
+   "narration": "الاحتياطي يقرأ بنفسه، فقد يقرأ صفحة يريد السجل بعدها حذفها أو تنظيفها. فتظهر تعارضات بين القراءة والتغيير، وتُحلّ بقواعد تحدّد أيّهما يُوقف: تُلغى استعلامات الاحتياطي أو يتأخّر التنفيذ.",
+   "duration": 19.82,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "postgres-internals-pgsql11-p05",
+   "kicker": "القسم 11.3 · الفصل الحادي عشر",
+   "title": "عدّة احتياطيين",
+   "title_en": "Multiple standbys",
+   "items": [
+    "أولوية لكل خادم",
+    "والرد من المتزامن",
+    "والمرشّح بديل"
+   ],
+   "narration": "مع عدّة احتياطيين يصنّف الأساسي كلّ واحد بدوره وموثوقيته. ولا ينتظر إلّا ردّ المتزامن، ويستمرّ إن تعطّل غير المتزامن، ويتحوّل إلى مرشّح آخر إن تعطّل المتزامن، فيبقى النظام قابلًا للتقدّم.",
+   "duration": 21.15,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "postgres-internals-pgsql11-p06",
+   "kicker": "القسم 11.4 · الفصل الحادي عشر",
+   "title": "فتحات النسخ",
+   "title_en": "Replication slots",
+   "items": [
+    "تحفظ القطع",
+    "وتمنع الحذف",
+    "وتُدار في الذاكرة"
+   ],
+   "narration": "فتحة النسخ تسجّل ما وصل إليه الاحتياطي، فيمنع الأساسي حذف القطع التي لم تُستهلك بعد. وتُخزَّن في الذاكرة المشتركة وتُحدَّث باستمرار، لكنّ فتحة مهجورة تحبس السجل وتستهلك القرص.",
+   "duration": 19.82,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "postgres-internals-pgsql11-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "النسخ المتماثل المنطقي",
+   "title_en": "Logical Replication",
+   "byline": "النسخ المتماثل المنطقي",
+   "url": "/book/postgres-internals/pgsql12/index/",
+   "note": "The Internals of PostgreSQL — Hironobu Suzuki (كل الحقوق محفوظة)",
+   "narration": "ثم ننتقل إلى النسخ المتماثل المنطقي.",
+   "duration": 5.19,
+   "reveal_at": "auto"
+  }
+ ],
+ "version": 1
+}

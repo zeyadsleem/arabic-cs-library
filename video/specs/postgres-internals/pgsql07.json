@@ -1,0 +1,101 @@
+{
+ "id": "postgres-internals/pgsql07--index",
+ "book": "postgres-internals",
+ "title": "Heap Only Tuple (HOT) (الصفوف المكتفية بالكومة (HOT))",
+ "head_left": "PostgreSQL Internals (داخل قاعدة البيانات)",
+ "head_right": "Chapter 7 · Heap Only Tuple (HOT) (الفصل السابع: الصفوف المكتفية بالكومة (HOT))",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "provenance": {
+  "page": "content/postgres-internals/pgsql07--index.md",
+  "page_commit": "97b2d56272de2d1f80ed37b62c3268f5dbe83002",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "postgres-internals-pgsql07-p01",
+   "title": "الصفوف المكتفية بالكومة (HOT)",
+   "title_en": "Heap Only Tuple (HOT)",
+   "items": [
+    "تحديث بلا فهرس جديد",
+    "حين يبقى الصف في صفحته",
+    "وسلسلة من النسخ"
+   ],
+   "narration": "تحديث صفّ لا يغيّر عموده المفهرس، فلماذا نضيف صفًّا جديدًا إلى الفهرس؟ هذا الفصل عن HOT: تحسين يجعل التحديث يبقى في صفحة الجدول نفسها، فلا يكبر الفهرس بلا داعٍ، وتقلّ كلفة التنظيف.",
+   "duration": 22.48,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "postgres-internals-pgsql07-p02",
+   "kicker": "القسم 7.1.1 · الفصل السابع",
+   "title": "تحديث بلا HOT",
+   "title_en": "Update without HOT",
+   "items": [
+    "صف فهرس لكل نسخة",
+    "فيكبر الفهرس",
+    "والتنظيف أصعب"
+   ],
+   "narration": "في التحديث العادي تُدرج نسخة جديدة من الصفّ، ويُضاف لها صفّ في كلّ فهرس على الجدول. فإذا تكرّر التحديث على العمود غير المفهرس نفسه، كبرت الفهارس بلا فائدة، وصار التفريغ يمسحها كلّها.",
+   "duration": 22.48,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "postgres-internals-pgsql07-p03",
+   "kicker": "القسم 7.1.2 · الفصل السابع",
+   "title": "كيف تعمل",
+   "title_en": "How HOT works",
+   "items": [
+    "الصفحة نفسها شرط",
+    "فلا يُدرج صف فهرس",
+    "والسلسلة تُتَّبع"
+   ],
+   "narration": "إذا كان الصفّ الجديد في الصفحة نفسها التي فيها القديم، ولم يتغيّر أيّ عمود مفهرس، فلا يُدرج صفّ فهرس جديد. وتُربط النسخ في سلسلة داخل الصفحة، فيتّبعها القارئ حتى يجد النسخة الحيّة.",
+   "duration": 22.48,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "postgres-internals-pgsql07-p04",
+   "kicker": "القسم 7.1.3 · الفصل السابع",
+   "title": "متى لا تعمل",
+   "title_en": "When HOT fails",
+   "items": [
+    "تغيير عمود مفهرس",
+    "أو امتلاء الصفحة",
+    "فتعود الطريقة العادية"
+   ],
+   "narration": "لا تعمل HOT في حالتين: أن يتغيّر عمود عليه فهرس، فلا بدّ من صفّ فهرس جديد، أو ألّا تتّسع الصفحة للنسخة الجديدة، فتُنقل إلى صفحة أخرى. في الحالتين يعود التحديث إلى طريقه العادي.",
+   "duration": 23.14,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "postgres-internals-pgsql07-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مدير المخزن المؤقت",
+   "title_en": "Buffer Manager",
+   "byline": "مدير المخزن المؤقت",
+   "url": "/book/postgres-internals/pgsql08/index/",
+   "note": "The Internals of PostgreSQL — Hironobu Suzuki (كل الحقوق محفوظة)",
+   "narration": "ثم ننتقل إلى مدير المخزن المؤقت.",
+   "duration": 5.19,
+   "reveal_at": "auto"
+  }
+ ],
+ "version": 1
+}

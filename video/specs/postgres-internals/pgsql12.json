@@ -1,0 +1,161 @@
+{
+ "id": "postgres-internals/pgsql12--index",
+ "book": "postgres-internals",
+ "title": "Logical Replication (النسخ المتماثل المنطقي)",
+ "head_left": "PostgreSQL Internals (داخل قاعدة البيانات)",
+ "head_right": "Chapter 12 · Logical Replication (الفصل الثاني عشر: النسخ المتماثل المنطقي)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "provenance": {
+  "page": "content/postgres-internals/pgsql12--index.md",
+  "page_commit": "97b2d56272de2d1f80ed37b62c3268f5dbe83002",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "postgres-internals-pgsql12-p01",
+   "title": "النسخ المتماثل المنطقي",
+   "title_en": "Logical Replication",
+   "items": [
+    "تغييرات الصفوف",
+    "بتنسيق مفكوك",
+    "لا تخطيط التخزين"
+   ],
+   "narration": "النسخ المتماثل المتدفّق ينقل صفحات فيزيائية، والمنطقي ينقل تغييرات الصفوف بتنسيق مفهوم. يشرح الفصل عملياته، وهوية النسخة، والمنشور والاشتراك، وكيف يعيد بناء المعاملات ويرسلها.",
+   "duration": 17.16,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "postgres-internals-pgsql12-p02",
+   "kicker": "القسم 12.1 · الفصل الثاني عشر",
+   "title": "العمليات",
+   "title_en": "Processes",
+   "items": [
+    "ناشر ومشترك",
+    "وعامل تطبيق",
+    "وفتحة نسخ منطقية"
+   ],
+   "narration": "في النسخ المنطقي تتعاون عدّة عمليات: مرسل على الناشر يقرأ السجل ويفكّ ترميزه، وعامل تطبيق على المشترك ينفّذ ما وصل، وفتحة نسخ منطقية تحدّد ما أُرسل. والكلّ يعمل على تغييرات الصفوف لا على الصفحات.",
+   "duration": 23.81,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "postgres-internals-pgsql12-p03",
+   "kicker": "القسم 12.1.3 · الفصل الثاني عشر",
+   "title": "هوية النسخة",
+   "title_en": "Replica identity",
+   "items": [
+    "مفتاح يحدّد الصف",
+    "وعليه يعتمد التحديث",
+    "وإلّا فخطأ"
+   ],
+   "narration": "لأنّ النسخ يعمل على الصفوف، يحتاج المشترك أن يعرف أيّ صفّ يُعدّل أو يحذف. فتُضبط هوية النسخة، وهي مفتاح الجدول أو فهرسه، وتُسجَّل بياناتها في السجل. وإن غابت فالتحديث والحذف يفشلان.",
+   "duration": 21.82,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "postgres-internals-pgsql12-p04",
+   "kicker": "القسم 12.2 · الفصل الثاني عشر",
+   "title": "المنشور والاشتراك",
+   "title_en": "Publication and subscription",
+   "items": [
+    "أمر إنشاء المنشور",
+    "وأمر إنشاء الاشتراك",
+    "ثم يبدأ النسخ"
+   ],
+   "narration": "يُنشئ الناشر منشورًا يحدّد الجداول التي تُنسخ، ويُنشئ المشترك اشتراكًا يشير إلى ذلك المنشور. وبعد الإنشاء يبدأ تدفّق التغييرات، وتُدار الحالة في كتالوجات النظام لا في ملفّ إعداد.",
+   "duration": 19.82,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "postgres-internals-pgsql12-p05",
+   "kicker": "القسم 12.3 · الفصل الثاني عشر",
+   "title": "الترتيب",
+   "title_en": "Reorder buffer",
+   "items": [
+    "يبقي سياق الفكّ",
+    "ويحفظ ترتيب الالتزام",
+    "وينسكب إلى القرص"
+   ],
+   "narration": "التغييرات تصل من السجل بترتيبها، لكنّها تُرسل بعد الالتزام. فيحتفظ المخزن المؤقّت الخاصّ بالترتيب بسياق الفكّ وبحالة كلّ معاملة وتغييراتها، وإن كبرت تجاوز حدّ الذاكرة نُقلت إلى القرص.",
+   "duration": 19.82,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "postgres-internals-pgsql12-p06",
+   "kicker": "القسم 12.4 · الفصل الثاني عشر",
+   "title": "الفكّ والترشيح",
+   "title_en": "Decoding and filtering",
+   "items": [
+    "ترشيح متعدد المراحل",
+    "وفكّ من السجل",
+    "والهوية تحدّد البيانات"
+   ],
+   "narration": "قبل أن يُفكّ سجل ما، يمرّ على بوّابة ترشيح متعدّدة المراحل، فلا يُفكّ إلّا ما يخصّ المنشور. ثمّ يعتمد ما يُسجَّل في التغيير على هوية النسخة: الصفّ كاملًا أو مفتاحه فقط.",
+   "duration": 21.82,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "postgres-internals-pgsql12-p07",
+   "kicker": "القسم 12.6 · الفصل الثاني عشر",
+   "title": "البث",
+   "title_en": "Streaming",
+   "items": [
+    "مقاطع للمعاملات الكبيرة",
+    "أو انسكاب إلى القرص",
+    "وتطبيق متوازٍ"
+   ],
+   "narration": "المعاملة الكبيرة قد تتجاوز الذاكرة، فيُختار بين إرسالها على مقاطع قبل الالتزام وبين انسكابها إلى القرص. ويمكن للمشترك أن يطبّق معاملات عدّة بالتوازي، فيقلّ تأخّره عن الناشر.",
+   "duration": 19.16,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "postgres-internals-pgsql12-p08",
+   "kicker": "القسم 12.8 · الفصل الثاني عشر",
+   "title": "الاستعادة",
+   "title_en": "Restart and recovery",
+   "items": [
+    "التقدّم برقم السجل",
+    "وتسلسل إعادة التشغيل",
+    "واستعادة بعد الانهيار"
+   ],
+   "narration": "يُدار تقدّم النسخ برقم تسلسلي في السجل، فإذا توقّف أحد الطرفين عرف من أين يستأنف. ويصف الفصل تسلسل إعادة التشغيل بعد التوقّف، وتسلسل الاستعادة على المشترك بعد انهياره.",
+   "duration": 19.82,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "postgres-internals-pgsql12-p09",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الملحق: اشتقاق صيغ حساب التباين",
+   "title_en": "Appendix: Derivation of Variance Calculation Formulas",
+   "byline": "الملحق: اشتقاق صيغ حساب التباين",
+   "url": "/book/postgres-internals/pgsqlappendix/index/",
+   "note": "The Internals of PostgreSQL — Hironobu Suzuki (كل الحقوق محفوظة)",
+   "narration": "ثم ننتقل إلى الملحق: اشتقاق صيغ حساب التباين.",
+   "duration": 6.52,
+   "reveal_at": "auto"
+  }
+ ],
+ "version": 1
+}
