@@ -2094,13 +2094,12 @@ def isolate_latin_urls(text):
     return URL_RE.sub(lambda m: "\u2066" + m.group(0) + "\u2069", text)
 
 
-def card_note(book, note, licences):
-    """The closing card's licence line: the credit, then the table's marker.
+def _card_note_parts(book, note, licences):
+    """The credit and the marker the table says to append, read in one place.
 
-    A book whose row states no licence, or whose licence is unverified, prints the
-    credit alone. A book whose row carries a marker prints exactly that marker,
-    whatever the spec's own prose said: the spec is written from library.json,
-    whose field is descriptive.
+    Returns (credit, marker) where marker is None when the row grants no marker or
+    the credit already names the licence. The two forms below differ only in what
+    they do with this pair, so the table is read once and cannot drift between them.
     """
     credit = (note or "").strip()
     row = (licences or {}).get(book) or {}
@@ -2116,13 +2115,45 @@ def card_note(book, note, licences):
     # credit that names no licence at all. (main, 14 Dec 23:12)
     named = bool(licence_id) and licence_id.casefold() in credit.casefold()
     if granted and (marker in credit or named):
-        return isolate_latin_urls(_with_register_terms(credit, row))
+        return credit, None, row
     credit = _strip_licence_parens(credit)
     if not granted:
+        return credit, None, row
+    return credit, marker, row
+
+
+def card_note_plain(book, note, licences):
+    """The closing card's licence line as source text: the credit, then the marker.
+
+    This is the form that belongs in a spec, and it is the one an authoring script
+    calls when it writes a closing note. The isolates card_note adds are a property of
+    the frame, not of the line: a spec that carries them makes every later rebuild
+    either reprint them or nest another pair, which is what happened on 20 Dec when
+    the build wrote its in-memory spec back over the file and 51 closing notes kept
+    the pair.
+
+    A book whose row states no licence, or whose licence is unverified, prints the
+    credit alone. A book whose row carries a marker prints exactly that marker,
+    whatever the spec's own prose said: the spec is written from library.json,
+    whose field is descriptive.
+    """
+    credit, marker, row = _card_note_parts(book, note, licences)
+    text = _with_register_terms(credit, row)
+    return text if marker is None else f"{text} {marker}"
+
+
+def card_note(book, note, licences):
+    """The same line as the card renders it: the marker and any URL in an isolate.
+
+    A Latin run inside a right-to-left line moves under the bidi algorithm, so a
+    bracketed licence opens the line instead of closing the credit it belongs to, and
+    a URI renders with its slash at the wrong end. Wrapping it in U+2066 ... U+2069
+    keeps it left-to-right whatever surrounds it. That is a fact about the frame, so
+    it is applied here and never written into the file a spec is written from.
+    """
+    credit, marker, row = _card_note_parts(book, note, licences)
+    if marker is None:
         return isolate_latin_urls(_with_register_terms(credit, row))
-    # The marker is a Latin run inside a right-to-left line, so it takes the same
-    # left-to-right isolate as a URL; without it the bracket opens the line instead
-    # of closing the credit it belongs to.
     return isolate_latin_urls(_with_register_terms(f"{credit} \u2066{marker}\u2069", row))
 
 
