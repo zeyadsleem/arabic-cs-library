@@ -33,10 +33,17 @@ REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 SPECS = os.path.join(REPO, "video", "specs")
 MANIFEST = os.path.join(REPO, "src", "lib", "generated", "manifest.json")
 
-# Books the user has taken out of scope. A finding in one is still recorded, but it
-# is not counted against the library: algorithms-unplugged is out by the user's own
-# instruction and has been for days.
-OUT_OF_SCOPE_BOOKS = {"algorithms-unplugged"}
+# Books held out of the count for a licence reason, not a scope decision. A finding in
+# one is still recorded, but it is not counted against the library.
+#
+# algorithms-unplugged is here because its source states no licence:
+# video/licences.tsv records licence_id "none stated", source_states_no_licence "yes",
+# and the Springer page as evidence (https://link.springer.com/book/10.1007/978-3-642-15328-0).
+# This comment used to say the book was out "by the user's own instruction". On
+# 20 December that instruction was looked for and not found: no message in any channel
+# carries it and no memory file records it. The licence row is the ground that exists,
+# so the constant is named for it.
+NO_LICENCE_BOOKS = {"algorithms-unplugged"}
 REVIEWED = os.path.join(REPO, "video", "closing-forward-reviewed.tsv")
 
 
@@ -275,8 +282,8 @@ def main(argv=None):
                 rel, card.get("id", "?"),
                 "closes %s onto the earlier chapter %s (%s)" % (chapter, dc, dest)))
 
-    in_scope = [b for b in backward if b[0].split("/")[2] not in OUT_OF_SCOPE_BOOKS]
-    out_scope = [b for b in backward if b[0].split("/")[2] in OUT_OF_SCOPE_BOOKS]
+    in_scope = [b for b in backward if b[0].split("/")[2] not in NO_LICENCE_BOOKS]
+    out_scope = [b for b in backward if b[0].split("/")[2] in NO_LICENCE_BOOKS]
 
     if dead:
         print()
@@ -317,9 +324,9 @@ def main(argv=None):
     print()
     print("check_closing_forward: %d closing card(s) checked, %d pointing backward%s."
           % (checked, len(in_scope),
-             "" if not out_scope else ", %d out of scope and not counted" % len(out_scope)))
+             "" if not out_scope else ", %d held for its licence and not counted" % len(out_scope)))
     for rel, sid, why in out_scope:
-        print("    out of scope, recorded: %s %s: %s" % (rel, sid, why))
+        print("    held for its licence, recorded: %s %s: %s" % (rel, sid, why))
     if cross_book:
         print("outside the check: %d card(s) point into another book." % len(cross_book))
         for rel, sid, dest in cross_book:
