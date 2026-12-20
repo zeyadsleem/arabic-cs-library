@@ -2739,13 +2739,14 @@
     },
     "/book/kinney/openclaw/index/": {
       "label": "الفيديو السابع · مساعدك الذكي الشخصي",
-      "src": "https://archive.org/download/arabic-cs-library-videos/kinney--openclaw--index-v2.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--openclaw--index.mp4",
       "poster": "/media/kinney/openclaw--index-poster.jpg",
       "captions": "/media/kinney/openclaw--index.ar.vtt",
-      "duration": "2:01",
-      "bytes": 3333274,
-      "sha256": "f5e8522a9b185212bc93db9045fcca9ba0ae8fa8d32d5a93bf3690117871dea7",
-      "added": "2026-12-13"
+      "duration": "2:19",
+      "bytes": 3499106,
+      "sha256": "1c8c4f6816f9127121de28ff31f04a56874db47f44b3d142fde8abc68c173e5f",
+      "added": "2026-12-13",
+      "repointed": "2026-12-16"
     },
     "/book/kinney/python-ai/index/": {
       "label": "الفيديو الثامن · أساسيات الذكاء الاصطناعي بلغة Python",
@@ -6648,6 +6649,136 @@
       "bytes": 3443141,
       "sha256": "4536eb6faa76a0d6143094cc9c188265ce54df88eb23eadaaea0cecc6174e37b",
       "added": "2026-12-19"
+    },
+    "/book/kinney/openclaw/swarms/": {
+      "label": "الأسراب",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--openclaw--swarms.mp4",
+      "poster": "/media/kinney/openclaw--swarms-poster.jpg",
+      "captions": "/media/kinney/openclaw--swarms.ar.vtt",
+      "duration": "2:21",
+      "bytes": 3233792,
+      "sha256": "a2c9af7395b5049caf7454b5b305f818e5a1e1e1b3fb92912b30ec3ab72b23fd",
+      "added": "2026-12-20"
+    },
+    "/book/kinney/openclaw/acpx-runtime-plugin/": {
+      "label": "القسم التالي · إضافة ACPX لبيئة التشغيل",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--openclaw--acpx-runtime-plugin.mp4",
+      "poster": "/media/kinney/openclaw--acpx-runtime-plugin-poster.jpg",
+      "captions": "/media/kinney/openclaw--acpx-runtime-plugin.ar.vtt",
+      "duration": "2:19",
+      "bytes": 3150675,
+      "sha256": "eb4b9a6d1a1bd6145bfe87b9c825944f3d50f0d3d0d80b31d49e91a0f3161078",
+      "added": "2026-12-20"
+    },
+    "/book/kinney/openclaw/automation-ideas/": {
+      "label": "أفكار أتمتة يمكنك تجربتها",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--openclaw--automation-ideas.mp4",
+      "poster": "/media/kinney/openclaw--automation-ideas-poster.jpg",
+      "captions": "/media/kinney/openclaw--automation-ideas.ar.vtt",
+      "duration": "1:53",
+      "bytes": 2545549,
+      "sha256": "919efaacf9eb95c316aec394bb05c90d5f7fd4d9f34d4cd088128cb420ab4487",
+      "added": "2026-12-20"
+    },
+    "/book/kinney/openclaw/browser-setup-and-use/": {
+      "label": "القسم التالي · إعداد المتصفح واستخدامه",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--openclaw--browser-setup-and-use.mp4",
+      "poster": "/media/kinney/openclaw--browser-setup-and-use-poster.jpg",
+      "captions": "/media/kinney/openclaw--browser-setup-and-use.ar.vtt",
+      "duration": "2:21",
+      "bytes": 3293134,
+      "sha256": "02114140d51b87cac5daf83552f478d40d5dd7c1629c8f43eda10b7c277a6b2f",
+      "added": "2026-12-20"
+    },
+    "/book/kinney/openclaw/choosing-an-orchestration-tool/": {
+      "label": "القسم التالي · اختيار أداة التنسيق",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--openclaw--choosing-an-orchestration-tool.mp4",
+      "poster": "/media/kinney/openclaw--choosing-an-orchestration-tool-poster.jpg",
+      "captions": "/media/kinney/openclaw--choosing-an-orchestration-tool.ar.vtt",
+      "duration": "1:59",
+      "bytes": 2642498,
+      "sha256": "7cc3a12ed0712992816582df38d1bf208d4a0615909f9a2f760d744c60464ecd",
+      "added": "2026-12-20"
+    },
+    "/book/kinney/openclaw/configuring-your-openclaw/": {
+      "label": "تهيئة OpenClaw لديك",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--openclaw--configuring-your-openclaw.mp4",
+      "poster": "/media/kinney/openclaw--configuring-your-openclaw-poster.jpg",
+      "captions": "/media/kinney/openclaw--configuring-your-openclaw.ar.vtt",
+      "duration": "2:23",
+      "bytes": 3358183,
+      "sha256": "815b8eb8a4253773ff53f27a9e62cd7ef0e1be77e4e94d0475b381d4f31516c4",
+      "added": "2026-12-20"
+    },
+    "/book/kinney/openclaw/connecting-securely-with-tailscale/": {
+      "label": "القسم التالي · الاتصال بـ OpenClaw بأمان عبر Tailscale",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--openclaw--connecting-securely-with-tailscale.mp4",
+      "poster": "/media/kinney/openclaw--connecting-securely-with-tailscale-poster.jpg",
+      "captions": "/media/kinney/openclaw--connecting-securely-with-tailscale.ar.vtt",
+      "duration": "1:51",
+      "bytes": 2496864,
+      "sha256": "1a3d788559b3823bbc3ec6aae7f2acf59fb9442d315652acffc5382943cd773e",
+      "added": "2026-12-20"
+    },
+    "/book/kinney/openclaw/demonstrating-openclaw-memory/": {
+      "label": "عرض توضيحي لذاكرة OpenClaw",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--openclaw--demonstrating-openclaw-memory.mp4",
+      "poster": "/media/kinney/openclaw--demonstrating-openclaw-memory-poster.jpg",
+      "captions": "/media/kinney/openclaw--demonstrating-openclaw-memory.ar.vtt",
+      "duration": "2:19",
+      "bytes": 3463663,
+      "sha256": "3dd51e5da2357bdab0b2ab21eaa59d98ba8cb36d0625a772a1a9b1412734d8be",
+      "added": "2026-12-20"
+    },
+    "/book/kinney/openclaw/lobster-workflows/": {
+      "label": "سير عمل Lobster",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--openclaw--lobster-workflows.mp4",
+      "poster": "/media/kinney/openclaw--lobster-workflows-poster.jpg",
+      "captions": "/media/kinney/openclaw--lobster-workflows.ar.vtt",
+      "duration": "1:41",
+      "bytes": 2200247,
+      "sha256": "50cb3f2cf128bca4b1d992a3b74281f4d4952e2aecdc406deca5b3843149ea21",
+      "added": "2026-12-20"
+    },
+    "/book/kinney/openclaw/openclaw-browser-prompts/": {
+      "label": "القسم التالي · طلبات متصفح OpenClaw",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--openclaw--openclaw-browser-prompts.mp4",
+      "poster": "/media/kinney/openclaw--openclaw-browser-prompts-poster.jpg",
+      "captions": "/media/kinney/openclaw--openclaw-browser-prompts.ar.vtt",
+      "duration": "2:13",
+      "bytes": 3195116,
+      "sha256": "cc7bcfdcac1581908350b80304b0b1455a026f4a2d29df4c8c55390f2f7b192e",
+      "added": "2026-12-20"
+    },
+    "/book/kinney/openclaw/running-openclaw-on-railway-with-tailscale/": {
+      "label": "القسم التالي · تشغيل OpenClaw على Railway مع Tailscale",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--openclaw--running-openclaw-on-railway-with-tailscale.mp4",
+      "poster": "/media/kinney/openclaw--running-openclaw-on-railway-with-tailscale-poster.jpg",
+      "captions": "/media/kinney/openclaw--running-openclaw-on-railway-with-tailscale.ar.vtt",
+      "duration": "1:34",
+      "bytes": 2135457,
+      "sha256": "346f8f8b85ef18ce621cf4ea6e3ec27a4502ec1ab92754b42c33c9a24ebca699",
+      "added": "2026-12-20"
+    },
+    "/book/kinney/openclaw/security-and-approvals/": {
+      "label": "القسم التالي · الأمن والموافقات",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--openclaw--security-and-approvals.mp4",
+      "poster": "/media/kinney/openclaw--security-and-approvals-poster.jpg",
+      "captions": "/media/kinney/openclaw--security-and-approvals.ar.vtt",
+      "duration": "2:22",
+      "bytes": 3175038,
+      "sha256": "5508b021e35202df1056faeb465577012348937cc6a72f9153b8a9a57b9deba9",
+      "added": "2026-12-20"
+    },
+    "/book/kinney/openclaw/subagents-and-orchestration/": {
+      "label": "الوكلاء الفرعيون والتنسيق",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--openclaw--subagents-and-orchestration.mp4",
+      "poster": "/media/kinney/openclaw--subagents-and-orchestration-poster.jpg",
+      "captions": "/media/kinney/openclaw--subagents-and-orchestration.ar.vtt",
+      "duration": "1:33",
+      "bytes": 2040924,
+      "sha256": "7e8a1cade2254edc253d7ac26a48f623c7ea9a597f499294551ddbcb1cd1457d",
+      "added": "2026-12-20"
     }
   }
 }

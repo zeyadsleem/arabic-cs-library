@@ -100,6 +100,13 @@ def encode_segment(scene, workdir, total, offset, fps=FPS, size=SIZE, frames=Non
                 cached = fh.read().strip()
         except OSError:
             cached = ""
+            # The key says the inputs have not changed; it says nothing about
+            # whether this file finished encoding. A slice that died mid-encode
+            # left a short segment at the final path and the cache trusted it:
+            # pipeline-basics p03 came out 27.63s against a planned 29.32s, the
+            # mux assembled it without complaint, and only the media gate on the
+            # finished film refused it (163.40s of video against 165.09s of
+            # audio). Check the segment's own length before reusing it.
         if cached == key and _segment_is_sound(out, scene["duration"]):
             return out
     tmp = out + ".part.mp4"  # encode to a temp name so a killed run leaves no half file
