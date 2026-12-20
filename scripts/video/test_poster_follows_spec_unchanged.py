@@ -30,7 +30,12 @@ class SameBytes(unittest.TestCase):
                         with mock.patch.object(gate, "spec_count", return_value=1):
                             with mock.patch.object(gate, "margin_risks",
                                                    return_value=(0, 0, [])):
-                                return gate.main(["--base", "main"])
+                                # This test judges the rule, not the repository it runs in:
+                                # a pull_request checkout may hold neither a local main nor
+                                # origin/main, and the base lookup must not decide the verdict.
+                                with mock.patch.object(gate, "git",
+                                                       return_value=mock.MagicMock(returncode=0)):
+                                    return gate.main(["--base", "main"])
 
     def test_a_byte_identical_poster_that_is_the_right_frame_is_clean(self):
         self.assertEqual(self.run_gate("pass"), 0)

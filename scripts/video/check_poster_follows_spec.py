@@ -64,6 +64,23 @@ def default_base():
     return "origin/main"
 
 
+def resolve_base(name):
+    """The ref this branch can actually be compared against, or None.
+
+    A pull_request checkout carries the merge commit and may hold neither a local `main`
+    nor `origin/main`, so a gate that insists on the name it was given exits 2 in CI and
+    says nothing about the tree. The name is tried as given, then as origin/<name>, then
+    as the base branch GitHub reports for the pull request.
+    """
+    for candidate in (name, f"origin/{name}"):
+        if git("rev-parse", "--verify", candidate).returncode == 0:
+            return candidate
+    reported = os.environ.get("GITHUB_BASE_REF")
+    if reported and git("rev-parse", "--verify", f"origin/{reported}").returncode == 0:
+        return f"origin/{reported}"
+    return None
+
+
 def changed_paths(base):
     """The paths this branch changes against `base`, or the reason it cannot tell.
 
@@ -226,10 +243,12 @@ def main(argv=None):
     args = ap.parse_args(argv)
 
     args.base = args.base or default_base()
-    if git("rev-parse", "--verify", args.base).returncode != 0:
+    resolved = resolve_base(args.base)
+    if resolved is None:
         print(f"poster-follows-spec: no base {args.base} to compare against - "
               f"nothing judged, and this is not a pass", file=sys.stderr)
         return 0 if args.report else 2
+    args.base = resolved
 
     paths, diff_error = changed_paths(args.base)
     if diff_error:
