@@ -1,0 +1,185 @@
+{
+ "id": "500-lines/functionalDB",
+ "book": "500-lines",
+ "title": "Introduction (قاعدة بيانات مستوحاة من علم الآثار)",
+ "head_left": "Lines or Less (٥٠٠ سطر أو أقل)",
+ "head_right": "Introduction (قاعدة بيانات مستوحاة من علم الآثار)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/500-lines/functionalDB--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "500-lines-functionalDB-p01",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "قاعدة بيانات بأسلوب آخر",
+   "title_en": "Another style",
+   "items": [
+    "تصميم من علم الآثار",
+    "لا من قواعد البيانات التقليدية",
+    "فتظهر بدائل"
+   ],
+   "narration": "الفكرة أن تُصمَّم قاعدة بيانات بأسلوب مستوحى من علم الآثار، لا من قواعد البيانات التقليدية. والغرض ليس بناء أفضل قاعدة، بل إظهار أنّ التصميم المألوف اختيار لا حتمية.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-functionalDB-p02",
+   "kicker": "الأساس",
+   "kicker_en": "Foundation",
+   "title": "ما يُحفظ أولًا",
+   "title_en": "What is kept",
+   "items": [
+    "الكيانات",
+    "والتخزين",
+    "والفهرسة"
+   ],
+   "narration": "الأساس ثلاثة أشياء: الكيانات التي تُحفظ، والتخزين الذي يحملها، والفهرسة التي تجدها. وكل قاعدة بيانات، مهما كبرت، تُبنى على هذه الثلاثة بشكل ما.",
+   "duration": 14.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-functionalDB-p03",
+   "kicker": "الكيانات",
+   "kicker_en": "Entities",
+   "title": "ما يُسجَّل",
+   "title_en": "What is recorded",
+   "items": [
+    "كل شيء كيان",
+    "وله خصائص",
+    "والعلاقات بينها"
+   ],
+   "narration": "الكيانات هي ما يُسجَّل: كل شيء كيان له خصائص وعلاقات بغيره. وبهذا يبدأ التصميم من العالم لا من الجداول، وهذا فرق في الاتجاه يغيّر ما يسهل وما يصعب.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-functionalDB-p04",
+   "kicker": "التخزين",
+   "kicker_en": "Storage",
+   "title": "من الكيان إلى سجلّ",
+   "title_en": "Entity to record",
+   "items": [
+    "الكيان يُكتب سجلًّا",
+    "والسجلّ يُقرأ كيانًا",
+    "فالتحويل في مكان واحد"
+   ],
+   "narration": "التخزين يحوّل الكيان إلى سجلّ ويقرأ السجلّ كيانًا. والتحويل في مكان واحد، فإذا تغيّر شكل التخزين لم يتغيّر ما فوقه، وهذا ما يجعل التصميم قابلًا للتعديل.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-functionalDB-p05",
+   "kicker": "الفهرسة",
+   "kicker_en": "Indexing",
+   "title": "البحث بلا مسح",
+   "title_en": "Without scanning",
+   "items": [
+    "فهرس لكل خاصية تُبحث",
+    "والبحث يمرّ بالفهرس",
+    "فلا يُقرأ كل شيء"
+   ],
+   "narration": "الفهرسة تسمح بالبحث بلا مسح: فهرس لكل خاصية تُبحث بها، والبحث يمرّ بالفهرس. وبدونها تصير كل قراءة مسحًا كاملًا، وهذا ما يفرّق بين قاعدة بيانات وملفّ.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-functionalDB-p06",
+   "kicker": "القاعدة",
+   "kicker_en": "The database",
+   "title": "واجهة صغيرة",
+   "title_en": "A small interface",
+   "items": [
+    "إضافة وقراءة وتحديث",
+    "والبحث",
+    "وكل شيء فوقها"
+   ],
+   "narration": "قاعدة البيانات تعطي واجهة صغيرة: إضافة وقراءة وتحديث وبحث. وكل ما يُبنى فوقها يعتمد على هذه الأربع، وهذا ما يجعل النظام كاملًا رغم صغر الواجهة.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-functionalDB-p07",
+   "kicker": "الاستعلام",
+   "kicker_en": "Querying",
+   "title": "سؤال بصيغة واضحة",
+   "title_en": "A clear question",
+   "items": [
+    "شروط على الخصائص",
+    "والفهرس يخدمها",
+    "فالسؤال سريع"
+   ],
+   "narration": "الاستعلام شروط على الخصائص، والفهرس يخدمها. وبهذا يصير السؤال سريعًا بلا أن يعرف السائل كيف تُخزَّن البيانات، وهذا هو معنى الفصل بين الواجهة والتنفيذ.",
+   "duration": 15.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-functionalDB-p08",
+   "kicker": "المقارنة",
+   "kicker_en": "Comparison",
+   "title": "ما يخسره هذا التصميم",
+   "title_en": "What it gives up",
+   "items": [
+    "لا معاملات كاملة",
+    "ولا تزامن",
+    "فالمقارنة تُقال"
+   ],
+   "narration": "الفصل يقول ما يخسره هذا التصميم: لا معاملات كاملة ولا تزامن. والاعتراف بالخسارة جزء من الدرس، لأنّ من يعرض تصميمًا بلا ثمن يعلّم القارئ أن يثق بلا فحص.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-functionalDB-p09",
+   "kicker": "الدرس",
+   "kicker_en": "The lesson",
+   "title": "التصميم المألوف اختيار",
+   "title_en": "Familiar is a choice",
+   "items": [
+    "ما نعرفه ليس الوحيد",
+    "وكل تصميم يخدم غرضًا",
+    "والفهم يأتي بالمقارنة"
+   ],
+   "narration": "الدرس أنّ التصميم المألوف اختيار لا حتمية: ما نعرفه ليس الوحيد، وكل تصميم يخدم غرضًا. والفهم يأتي من المقارنة، لا من حفظ شكل واحد.",
+   "duration": 15.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "500-lines-functionalDB-p10",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "صناعة مرشِّحات الصور الخاصة بك",
+   "title_en": "A Brilliant Idea (That Wasn’t All That Brilliant)",
+   "byline": "",
+   "url": "/book/500-lines/image-filters/index/",
+   "note": "500 سطر أو أقل — Michael DiBernardo (CC BY 3.0) · الترجمة العربية · creativecommons.org/licenses/by/3.0",
+   "narration": "في الفصل القادم ننتقل إلى مرشّحات الصور: كيف تُعالج الصور في المتصفّح بخطوات بسيطة.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

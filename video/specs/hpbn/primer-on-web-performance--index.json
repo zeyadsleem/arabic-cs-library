@@ -1,0 +1,95 @@
+{
+  "id": "hpbn/primer-on-web-performance--index",
+  "book": "hpbn",
+  "title": "Primer on Web Performance (مقدمة في أداء الويب)",
+  "head_left": "High Performance Browser Networking (الأداء العالي لشبكات المتصفح)",
+  "head_right": "Chapter 10 (العاشر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hpbn-primer-on-web-performance-p01",
+      "kicker": "الصورة",
+      "kicker_en": "The picture",
+      "title": "طبقات متشابكة",
+      "title_en": "Layers tangled together",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "نظام معقّد",
+        "طبقات مستقلة ولكل قيودها",
+        "وتشابكها هو المشكلة"
+      ],
+      "narration": "في أي نظام معقّد يمثّل فكّ تشابك التفاعلات بين الطبقات جزءًا كبيرًا من تحسين الأداء، فلكل طبقة قيودها وحدودها.",
+      "duration": 12.7
+    },
+    {
+      "template": "section",
+      "id": "hpbn-primer-on-web-performance-p02",
+      "kicker": "الانتقال",
+      "kicker_en": "The shift",
+      "title": "من الجزء إلى الكل",
+      "title_en": "From part to whole",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "فحصنا مكوّنات الشبكة منفردة",
+        "ثم ننتقل إلى الصورة الكاملة",
+        "لأداء الويب"
+      ],
+      "narration": "بعد أن فحصنا مكوّنات الشبكة الفردية يمكننا توجيه الانتباه إلى الصورة الكاملة: تحسين التفاعل بين جميع الطبقات.",
+      "duration": 11.4
+    },
+    {
+      "template": "section",
+      "id": "hpbn-primer-on-web-performance-p03",
+      "kicker": "الطريقة",
+      "kicker_en": "The method",
+      "title": "معادلات متعاضدة",
+      "title_en": "Interdependent equations",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "كل طبقة تعتمد على الأخرى",
+        "والحل ممكن",
+        "إن عرفت أين تنفق الوقت"
+      ],
+      "narration": "تحسين التفاعل بين الطبقات يشبه حلّ مجموعة معادلات تعتمد كل واحدة على الأخرى، ومع ذلك تفضي إلى حلول ممكنة.",
+      "duration": 12.7
+    },
+    {
+      "template": "closing",
+      "id": "hpbn-primer-on-web-performance-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "HTTP/1.X: بروتوكول HTTP الأول",
+      "title_en": "HTTP/1.X: بروتوكول HTTP الأول",
+      "title_px": 88,
+      "byline": "الفصل الحادي عشر · HTTP/1.X: بروتوكول HTTP الأول",
+      "url": "/book/hpbn/http1x/index",
+      "note": "High Performance Browser Networking — Ilya Grigorik (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+      "narration": "بهذا ينتهي هذا الفصل. الفصل التالي عن HTTP/1.X: بروتوكول HTTP الأول.",
+      "duration": 7.6
+    }
+  ],
+  "provenance": {
+    "page": "content/hpbn/primer-on-web-performance--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text."
+  },
+  "version": 1
+}

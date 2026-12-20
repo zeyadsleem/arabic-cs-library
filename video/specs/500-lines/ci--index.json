@@ -1,0 +1,169 @@
+{
+ "id": "500-lines/ci",
+ "book": "500-lines",
+ "title": "What is a Continuous Integration System? (نظام تكامل مستمر)",
+ "head_left": "Lines or Less (٥٠٠ سطر أو أقل)",
+ "head_right": "What is a Continuous Integration System (نظام تكامل مستمر)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/500-lines/ci--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "500-lines-ci-p01",
+   "kicker": "ما هو",
+   "kicker_en": "What it is",
+   "title": "اختبار عند كل تغيير",
+   "title_en": "Test on every change",
+   "items": [
+    "مراقبة مستودع",
+    "وتشغيل اختبارات عند التغيير",
+    "وإبلاغ بالنتيجة"
+   ],
+   "narration": "نظام التكامل المستمر يراقب المستودع، ويشغّل الاختبارات عند كل تغيير، ويبلّغ بالنتيجة. وهذا كل ما يفعله، لكنّ تفاصيله هي ما يجعله يعمل على مشروع حقيقي.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-ci-p02",
+   "kicker": "القيود",
+   "kicker_en": "Limitations",
+   "title": "ما لا يفعله المشروع",
+   "title_en": "What it leaves out",
+   "items": [
+    "لا واجهة إدارة",
+    "ولا توزيع حقيقي",
+    "فالهدف الفهم لا الإنتاج"
+   ],
+   "narration": "المشروع يصرّح بقيوده: لا واجهة إدارة، ولا توزيع حقيقي، ولا تعافٍ من كل عطل. والهدف الفهم لا الإنتاج، ولهذا يُقرأ بلا خوف من أن يكون ناقصًا، بل لأنه ناقص بحدّ معروف.",
+   "duration": 19.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-ci-p03",
+   "kicker": "الملفات",
+   "kicker_en": "The files",
+   "title": "أربعة ملفات فقط",
+   "title_en": "Four files",
+   "items": [
+    "مراقب المستودع",
+    "وموزّع المهام",
+    "ومنفّذ الاختبارات"
+   ],
+   "narration": "المشروع أربعة ملفات فقط: مراقب المستودع، وموزّع المهام، ومنفّذ الاختبارات، وما يجمعها. وبهذا يُفهم النظام كاملًا في جلسة، وهذا هو مكسب القيد على الطول.",
+   "duration": 15.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-ci-p04",
+   "kicker": "المراقب",
+   "kicker_en": "The observer",
+   "title": "يسأل عن التغيير",
+   "title_en": "Asks for changes",
+   "items": [
+    "يفحص المستودع دوريًّا",
+    "ويقارن بالحالة السابقة",
+    "فيعرف الجديد"
+   ],
+   "narration": "مراقب المستودع يفحص المستودع دوريًّا ويقارن بالحالة السابقة، فيعرف ما الجديد. والفحص الدوري أبسط من الإشعار، وهذا اختيار يظهر ثمنه في الإطار التالي.",
+   "duration": 14.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-ci-p05",
+   "kicker": "الموزّع",
+   "kicker_en": "The dispatcher",
+   "title": "من ينفّذ ماذا",
+   "title_en": "Who runs what",
+   "items": [
+    "يستقبل الطلب",
+    "ويوزّعه على منفّذين",
+    "ويتابع النتائج"
+   ],
+   "narration": "الموزّع يستقبل طلب الفحص ويوزّعه على منفّذين ويتابع النتائج. وبهذا يفصل بين من يعرف أنّ هناك تغييرًا ومن ينفّذ الاختبار، وهذا الفصل هو ما يجعل إضافة منفّذ ثانٍ ممكنة.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-ci-p06",
+   "kicker": "المنفّذ",
+   "kicker_en": "The runner",
+   "title": "ينفّذ ويعيد نتيجة",
+   "title_en": "Runs and reports",
+   "items": [
+    "يستقبل أمرًا",
+    "ينفّذ في مجلد مؤقّت",
+    "ويعيد نجاحًا أو فشلًا"
+   ],
+   "narration": "المنفّذ يستقبل أمرًا، ينفّذ في مجلد مؤقّت، ويعيد نجاحًا أو فشلًا. والعزل في مجلد مؤقّت ليس تفصيلًا: بدونه تُلوّث الاختبارات بعضها وتصير النتائج غير قابلة للتكرار.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-ci-p07",
+   "kicker": "الاتصال",
+   "kicker_en": "Communication",
+   "title": "عبر ملفات وطلبات",
+   "title_en": "Files and requests",
+   "items": [
+    "أوامر تُكتب",
+    "ونتائج تُقرأ",
+    "فالأنظمة لا تعرف بعضها"
+   ],
+   "narration": "الاتصال بين الأجزاء عبر ملفات وطلبات HTTP بسيطة، فكل جزء يعرف أقلّ ما يحتاج. وهذا ما يجعل النظام يُقرأ جزءًا جزءًا، ولو كان الاتصال مباشرًا لصار كل جزء يعرف كل شيء.",
+   "duration": 19.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-ci-p08",
+   "kicker": "الدرس",
+   "kicker_en": "The lesson",
+   "title": "الفكرة واضحة والتفاصيل هي العمل",
+   "title_en": "Details are the work",
+   "items": [
+    "الفكرة سطر",
+    "والتفاصيل مئات الأسطر",
+    "والجودة فيها"
+   ],
+   "narration": "الدرس أنّ الفكرة سطر واحد، والتفاصيل مئات الأسطر، والجودة كلها في التفاصيل: متى يُعاد الفحص، وكيف تُنظَّف المجلدات، وكيف يُبلَّغ عن فشل. ومن يفهم الفكرة وحدها لا يستطيع أن يبني النظام.",
+   "duration": 19.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "500-lines-ci-p09",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التجميع بالتوافق",
+   "title_en": "Introduction",
+   "byline": "",
+   "url": "/book/500-lines/cluster/index/",
+   "note": "500 سطر أو أقل — Michael DiBernardo (CC BY 3.0) · الترجمة العربية · creativecommons.org/licenses/by/3.0",
+   "narration": "في الفصل القادم ننتقل إلى التجميع بالتوافق: كيف تتفق آلات موزّعة على قيمة واحدة.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

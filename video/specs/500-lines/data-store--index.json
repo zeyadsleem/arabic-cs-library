@@ -1,0 +1,153 @@
+{
+ "id": "500-lines/data-store",
+ "book": "500-lines",
+ "title": "Introduction (DBDB: قاعدة بيانات سرير الكلب)",
+ "head_left": "Lines or Less (٥٠٠ سطر أو أقل)",
+ "head_right": "Introduction (DBDB: قاعدة بيانات سرير الكلب)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/500-lines/data-store--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "500-lines-data-store-p01",
+   "kicker": "المشروع",
+   "kicker_en": "The project",
+   "title": "قاعدة بيانات صغيرة",
+   "title_en": "A small database",
+   "items": [
+    "تخزين على القرص",
+    "وفهرس في الذاكرة",
+    "بلا خدمة خارجية"
+   ],
+   "narration": "المشروع قاعدة بيانات صغيرة تُخزّن على القرص وتحفظ فهرسًا في الذاكرة، بلا خدمة خارجية. وهو أصغر ما يمكن أن يُسمّى قاعدة بيانات، ولهذا يصلح لتعليم ما يفعله الكبار.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-data-store-p02",
+   "kicker": "الذاكرة",
+   "kicker_en": "Memory",
+   "title": "ما يُحفظ وما يُحسب",
+   "title_en": "Kept and computed",
+   "items": [
+    "الفهرس في الذاكرة",
+    "والبيانات على القرص",
+    "فالبحث سريع والمساحة كبيرة"
+   ],
+   "narration": "التصميم يقوم على تقسيم: الفهرس في الذاكرة، والبيانات على القرص. فالبحث سريع لأنّ الفهرس قريب، والمساحة كبيرة لأنّ البيانات بعيدة، وهذا هو أصل كل قاعدة بيانات.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-data-store-p03",
+   "kicker": "الفشل",
+   "kicker_en": "Failure",
+   "title": "ما يحدث حين ينقطع",
+   "title_en": "When it breaks",
+   "items": [
+    "الكتابة قد تنقطع",
+    "والملف يبقى نصف مكتوب",
+    "فالتصميم يبدأ من هنا"
+   ],
+   "narration": "الجزء الأهمّ في الفصل أنّ التصميم يبدأ من الفشل: الكتابة قد تنقطع في منتصفها، والملف يبقى نصف مكتوب. وقاعدة بيانات لا تفكّر في هذا ليست قاعدة بيانات بل ملفّ.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-data-store-p04",
+   "kicker": "التوصيف",
+   "kicker_en": "Characterising",
+   "title": "أنواع الفشل",
+   "title_en": "Kinds of failure",
+   "items": [
+    "انقطاع كهرباء",
+    "أو خطأ برمجي",
+    "وكل نوع له علاج"
+   ],
+   "narration": "توصيف الفشل يفرّق بين أنواعه: انقطاع كهرباء، أو خطأ برمجي، أو قرص تالف. وكل نوع له علاج مختلف، ومن يعالجها كلها بحلّ واحد يعالج واحدة ويُهمل الباقي.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-data-store-p05",
+   "kicker": "المعمارية",
+   "kicker_en": "Architecture",
+   "title": "ملف وفهرس",
+   "title_en": "File and index",
+   "items": [
+    "ملف بيانات يُلحق فيه",
+    "وفهرس يربط المفتاح بالموضع",
+    "وكل كتابة تُسجَّل"
+   ],
+   "narration": "المعمارية ملفّ بيانات يُلحق فيه الجديد، وفهرس يربط كل مفتاح بموضعه، وكل كتابة تُسجَّل قبل أن تُطبَّق. وبهذا يمكن إعادة بناء الحالة بعد انقطاع، وهذا معنى المتانة.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-data-store-p06",
+   "kicker": "التصميم",
+   "kicker_en": "Design",
+   "title": "كيف يُكتشف",
+   "title_en": "How it is found",
+   "items": [
+    "من الاستعمال إلى التصميم",
+    "لا من التصميم إلى الاستعمال",
+    "فالقرار يُبرَّر"
+   ],
+   "narration": "الفصل يعرض اكتشاف التصميم: يبدأ من الاستعمال ثم يصل إلى القرار، لا العكس. وبهذا يُبرَّر كل اختيار بمسألة وقعت، لا بجمال في التصميم.",
+   "duration": 14.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-data-store-p07",
+   "kicker": "الدرس",
+   "kicker_en": "The lesson",
+   "title": "المتانة قرار لا ميزة",
+   "title_en": "Durability is a decision",
+   "items": [
+    "ما يُكتب قبل ما يُطبَّق",
+    "وما يُقرأ بعد الانقطاع",
+    "فالمتانة في التفاصيل"
+   ],
+   "narration": "الدرس أنّ المتانة قرار في التفاصيل لا ميزة تُضاف: ما يُكتب قبل ما يُطبَّق، وكيف يُقرأ الملف بعد الانقطاع. ومن يتركها لآخر المشروع لا يجد لها مكانًا.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "500-lines-data-store-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "إطار عمل ويب قائم على الأحداث",
+   "title_en": "The Basics of HTTP Servers",
+   "byline": "",
+   "url": "/book/500-lines/event-web-framework/index/",
+   "note": "500 سطر أو أقل — Michael DiBernardo (CC BY 3.0) · الترجمة العربية · creativecommons.org/licenses/by/3.0",
+   "narration": "في الفصل القادم ننتقل إلى إطار عمل ويب قائم على الأحداث: كيف تُدار اتصالات طويلة العمر.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

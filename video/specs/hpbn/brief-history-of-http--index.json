@@ -1,0 +1,95 @@
+{
+  "id": "hpbn/brief-history-of-http--index",
+  "book": "hpbn",
+  "title": "Brief History of HTTP (نبذة تاريخية عن HTTP)",
+  "head_left": "High Performance Browser Networking (الأداء العالي لشبكات المتصفح)",
+  "head_right": "Chapter 9 (التاسع)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hpbn-brief-history-of-http-p01",
+      "kicker": "البداية",
+      "kicker_en": "The start",
+      "title": "كلمة ومسار",
+      "title_en": "A word and a path",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "بدأ بسيطًا جدًا",
+        "كلمة مفتاحية ومسار مستند",
+        "ثم صار لغة الويب"
+      ],
+      "narration": "بدأ البروتوكول متواضعًا: كلمة مفتاحية ومسار مستند، ثم صار اللغة المشتركة بين العملاء والخوادم التي يقوم عليها الويب الحديث.",
+      "duration": 12.7
+    },
+    {
+      "template": "section",
+      "id": "hpbn-brief-history-of-http-p02",
+      "kicker": "الانتشار",
+      "kicker_en": "The spread",
+      "title": "ليس للمتصفحات وحدها",
+      "title_en": "Not only browsers",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "صار مفضّلًا لكل تطبيق",
+        "ولكل عتاد متصل",
+        "لا للمتصفحات فقط"
+      ],
+      "narration": "لم يبقَ للمتصفحات وحدها: صار البروتوكول المفضّل لكل تطبيق وكل عتاد متصل بالإنترنت تقريبًا.",
+      "duration": 9.5
+    },
+    {
+      "template": "section",
+      "id": "hpbn-brief-history-of-http-p03",
+      "kicker": "القيمة",
+      "kicker_en": "The value",
+      "title": "فهم الدوافع",
+      "title_en": "Why the history matters",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "كل تغيير تصميمي له سبب",
+        "والسبب يفسّر الأداء",
+        "فالتاريخ يفسّر الحاضر"
+      ],
+      "narration": "جولة تاريخية موجزة في تطور البروتوكول تكشف دوافع كل تغيير تصميمي، وهذا الفهم هو ما يفسّر قرارات الأداء اليوم.",
+      "duration": 12.7
+    },
+    {
+      "template": "closing",
+      "id": "hpbn-brief-history-of-http-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مقدمة في أداء الويب",
+      "title_en": "Primer on Web Performance",
+      "title_px": 88,
+      "byline": "الفصل العاشر · مقدمة في أداء الويب",
+      "url": "/book/hpbn/primer-on-web-performance/index",
+      "note": "High Performance Browser Networking — Ilya Grigorik (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+      "narration": "بهذا ينتهي هذا الفصل. الفصل التالي عن مقدمة في أداء الويب.",
+      "duration": 7.6
+    }
+  ],
+  "provenance": {
+    "page": "content/hpbn/brief-history-of-http--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text."
+  },
+  "version": 1
+}

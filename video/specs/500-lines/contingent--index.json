@@ -1,0 +1,169 @@
+{
+ "id": "500-lines/contingent",
+ "book": "500-lines",
+ "title": "Introduction (Contingent: نظام بناء ديناميكي بالكامل)",
+ "head_left": "Lines or Less (٥٠٠ سطر أو أقل)",
+ "head_right": "Introduction (Contingent: نظام بناء ديناميكي بالكامل)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/500-lines/contingent--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "500-lines-contingent-p01",
+   "kicker": "المشكلة",
+   "kicker_en": "The problem",
+   "title": "بناء مستندات مترابطة",
+   "title_en": "Interlinked documents",
+   "items": [
+    "ملفات تعتمد على غيرها",
+    "وتغيير واحد يؤثّر في كثير",
+    "وإعادة بناء الكل مكلفة"
+   ],
+   "narration": "المشكلة أنّ نظام مستندات فيه ملفات تعتمد على غيرها، وتغيير واحد يؤثّر في كثير منها. وإعادة بناء الكل بعد كل تغيير مكلفة، والمطلوب أن يُعاد بناء ما تأثّر وحده.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-contingent-p02",
+   "kicker": "المهام",
+   "kicker_en": "Tasks",
+   "title": "كل ملف مهمة",
+   "title_en": "A file is a task",
+   "items": [
+    "المهمة تُنتج ملفًا",
+    "وتحتاج ملفات أخرى",
+    "فيتكوّن رسم بياني"
+   ],
+   "narration": "كل ملف مهمة تُنتج ملفًا وتحتاج ملفات أخرى، فتصير المنظومة رسمًا بيانيًّا من التبعيات. وبهذا يصير السؤال عن البناء سؤالًا عن الرسم لا عن قائمة ملفات.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-contingent-p03",
+   "kicker": "الرسم",
+   "kicker_en": "The graph",
+   "title": "التبعية اتجاه",
+   "title_en": "Direction",
+   "items": [
+    "من المنتج إلى المستهلك",
+    "والدورة خطأ",
+    "والترتيب يُستنتج"
+   ],
+   "narration": "التبعية اتجاه من المنتج إلى المستهلك، والدورة في الرسم خطأ لا يُصلَح بالترتيب. والترتيب يُستنتج من الرسم، فلا يُكتب يدويًّا ولا يُنسى.",
+   "duration": 14,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-contingent-p04",
+   "kicker": "الأنماط",
+   "kicker_en": "Patterns",
+   "title": "تحتاج وتُنتج",
+   "title_en": "Needs and produces",
+   "items": [
+    "نمط لكل نوع مهمة",
+    "والنمط يعرف ما يحتاجه",
+    "وما يُنتجه"
+   ],
+   "narration": "الأنماط تعطي لكل نوع مهمة وصفًا لما يحتاجه وما يُنتجه. وبهذا تُضاف مهمة جديدة بلا تعديل المحرّك، وهذا ما يجعل النظام ديناميكيًّا لا مكتوبًا سلفًا.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-contingent-p05",
+   "kicker": "العواقب",
+   "kicker_en": "Consequences",
+   "title": "من يتأثّر بالتغيير",
+   "title_en": "Who is affected",
+   "items": [
+    "التغيير ينتشر في الرسم",
+    "وتتبع العواقب يحدّد ما يُبنى",
+    "فالعمل يتناسب مع التغيير"
+   ],
+   "narration": "ملاحقة العواقب هي جوهر النظام: التغيير ينتشر في الرسم، وتتبّع العواقب يحدّد ما يجب أن يُبنى. فالعمل يتناسب مع حجم التغيير لا مع حجم المشروع.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-contingent-p06",
+   "kicker": "الأصناف",
+   "kicker_en": "Classes",
+   "title": "استخدام صحيح",
+   "title_en": "Used well",
+   "items": [
+    "الأصناف تخدم الأنماط",
+    "لا العكس",
+    "والتجريد يقلّ التكرار"
+   ],
+   "narration": "الفصل يعرض استخدام الأصناف الصحيح: تخدم الأنماط ولا تحكمها. والتجريد يقلّل التكرار، لكنّه يُدفع ثمنه في القراءة، ولهذا يُقال هنا صراحةً أين ينفع وأين لا.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-contingent-p07",
+   "kicker": "التعليم",
+   "kicker_en": "Learning",
+   "title": "نظام يتعلّم",
+   "title_en": "A learning system",
+   "items": [
+    "الرسم يُبنى تدريجيًّا",
+    "والنظام يكتشف ما يحتاجه",
+    "فلا يُعلن مسبقًا"
+   ],
+   "narration": "الجزء الأصعب في النظام أنّه يتعلّم الاتصالات: الرسم يُبنى تدريجيًّا أثناء العمل، والنظام يكتشف ما تحتاجه المهام بدل أن يُعلن ذلك مسبقًا. وهذا ما يجعله «ديناميكيًّا بالكامل».",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-contingent-p08",
+   "kicker": "الدرس",
+   "kicker_en": "The lesson",
+   "title": "البناء سؤال تبعية",
+   "title_en": "A dependency question",
+   "items": [
+    "ما تغيّر",
+    "وما يعتمد عليه",
+    "وما يجب إعادة بنائه"
+   ],
+   "narration": "الدرس أنّ البناء سؤال تبعية: ما تغيّر، وما يعتمد عليه، وما يجب إعادة بنائه. ومن يجيب عن هذه الأسئلة الثلاثة بدقّة يبني مشروعًا كبيرًا في وقت قصير.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "500-lines-contingent-p09",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "زاحف ويب بكوروتينات asyncio",
+   "title_en": "Introduction",
+   "byline": "",
+   "url": "/book/500-lines/crawler/index/",
+   "note": "500 سطر أو أقل — Michael DiBernardo (CC BY 3.0) · الترجمة العربية · creativecommons.org/licenses/by/3.0",
+   "narration": "في الفصل القادم ننتقل إلى زاحف ويب بالكوروتينات: كيف يُكتب عمل غير متزامن بلا تعقيد.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

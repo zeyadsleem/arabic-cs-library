@@ -1,0 +1,169 @@
+{
+ "id": "500-lines/flow-shop",
+ "book": "500-lines",
+ "title": "A Flow Shop Scheduler (مجدول ورشة التدفق)",
+ "head_left": "Lines or Less (٥٠٠ سطر أو أقل)",
+ "head_right": "A Flow Shop Scheduler (مجدول ورشة التدفق)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/500-lines/flow-shop--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "500-lines-flow-shop-p01",
+   "kicker": "المسألة",
+   "kicker_en": "The problem",
+   "title": "ترتيب المهام على آلات",
+   "title_en": "Order on machines",
+   "items": [
+    "مهام تمرّ على آلات بالترتيب",
+    "والمطلوب أقلّ زمن إنجاز",
+    "والاحتمالات كثيرة"
+   ],
+   "narration": "المسألة أنّ مهام تمرّ على آلات بالترتيب نفسه، والمطلوب ترتيب يقلّل زمن الإنجاز الكلّي. والاحتمالات كثيرة إلى حدّ يستحيل معه تجريبها كلها، فالحلّ بالبحث لا بالحساب.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-flow-shop-p02",
+   "kicker": "الخلفية",
+   "kicker_en": "Background",
+   "title": "لماذا يهمّ الترتيب",
+   "title_en": "Why order matters",
+   "items": [
+    "الآلة تنتظر",
+    "والترتيب يقلّل الانتظار",
+    "فالفرق كبير في المصنع"
+   ],
+   "narration": "الترتيب يهمّ لأنّ الآلة تنتظر حين لا تجد ما تعمله، والانتظار يتراكم. والفرق بين ترتيبين قد يكون ساعات في مصنع حقيقي، ولهذا دُرس هذا النوع من المسائل عقودًا.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-flow-shop-p03",
+   "kicker": "البحث المحلي",
+   "kicker_en": "Local search",
+   "title": "حسّن ثم اقبل الأفضل",
+   "title_en": "Improve, accept better",
+   "items": [
+    "حلّ أوّلي",
+    "وتعديل صغير",
+    "والقبول إن تحسّن"
+   ],
+   "narration": "البحث المحلي يبدأ بحلّ أوّلي ثم يعدّله تعديلات صغيرة، ويقبل ما يحسّن الزمن. وبهذا يُبحث عن حلّ جيّد بلا تجريب كل الاحتمالات، وهذا هو الأسلوب الذي يجعل المسألة عملية.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-flow-shop-p04",
+   "kicker": "التفادي",
+   "kicker_en": "Avoiding traps",
+   "title": "الخروج من المحلّي",
+   "title_en": "Leaving a local best",
+   "items": [
+    "قد يقف البحث عند حلّ جيّد",
+    "ولا يرى الأفضل",
+    "فبعض التدهور مفيد"
+   ],
+   "narration": "الخطر أن يقف البحث عند حلّ جيّد ولا يرى ما هو أفضل، فتُقبل أحيانًا تعديلات تُسيء قليلًا للخروج من المحلّي. وهذا قرار في تصميم البحث، لا تفصيل في الشيفرة.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-flow-shop-p05",
+   "kicker": "الحلّال",
+   "kicker_en": "The solver",
+   "title": "من المسألة إلى الجدول",
+   "title_en": "Problem to schedule",
+   "items": [
+    "قراءة المسألة",
+    "بحث عن ترتيب",
+    "وإخراج جدول"
+   ],
+   "narration": "الحلّال العام يقرأ المسألة، ويبحث عن ترتيب، ويخرج جدولًا. وفصله عن تفاصيل المسألة هو ما يجعله صالحًا لحالات أخرى، وهذا ما يميّز البرنامج عن حلّ خاصّ.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-flow-shop-p06",
+   "kicker": "التحليل",
+   "kicker_en": "Parsing",
+   "title": "صيغة واضحة للمدخل",
+   "title_en": "A clear format",
+   "items": [
+    "ملف يصف المهام والآلات",
+    "وقراءة بلا التباس",
+    "فالتجربة تتكرّر"
+   ],
+   "narration": "تحليل المسائل يقوم على صيغة واضحة لملف يصف المهام والآلات. والوضوح هنا شرط للتجربة، لأنّ من لا يستطيع أن يكتب حالة لا يستطيع أن يقيس أثر تعديل.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-flow-shop-p07",
+   "kicker": "الإخراج",
+   "kicker_en": "Output",
+   "title": "ترتيب يُقرأ",
+   "title_en": "A readable schedule",
+   "items": [
+    "الترتيب النهائي",
+    "وزمن كل مهمة",
+    "فالنتيجة قابلة للفحص"
+   ],
+   "narration": "ترجمة الحلول تُخرج الترتيب النهائي وزمن كل مهمة، فيكون الناتج قابلًا للفحص لا مجرّد رقم. ومن يرى الجدول يفهم لماذا هذا الترتيب أفضل، وهذا مكسب تعليمي لا قلّ.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-flow-shop-p08",
+   "kicker": "الدرس",
+   "kicker_en": "The lesson",
+   "title": "البحث أسلوب لا خوارزمية",
+   "title_en": "Search as a method",
+   "items": [
+    "لا حلّ مضمون",
+    "بل تحسين متكرّر",
+    "والجودة تُقاس"
+   ],
+   "narration": "الدرس أنّ البحث أسلوب لا خوارزمية: لا يضمن الحلّ الأمثل، لكنّه يعطي حلًّا جيّدًا بسرعة معقولة. والجودة تُقاس بمقارنة نتائج، لا بالثقة في الطريقة.",
+   "duration": 15.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "500-lines-flow-shop-p09",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "قاعدة بيانات مستوحاة من علم الآثار",
+   "title_en": "Introduction",
+   "byline": "",
+   "url": "/book/500-lines/functionalDB/index/",
+   "note": "500 سطر أو أقل — Michael DiBernardo (CC BY 3.0) · الترجمة العربية · creativecommons.org/licenses/by/3.0",
+   "narration": "في الفصل القادم ننتقل إلى قاعدة بيانات مستوحاة من علم الآثار: كيف تُصمَّم بأسلوب مختلف.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+  "id": "hpbn/http1x--index",
+  "book": "hpbn",
+  "title": "HTTP/1.X: بروتوكول HTTP الأول",
+  "head_left": "High Performance Browser Networking (الأداء العالي لشبكات المتصفح)",
+  "head_right": "Chapter 11 (الحادي عشر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hpbn-http1x-p01",
+      "kicker": "التوصية",
+      "kicker_en": "The advice",
+      "title": "ترقية ثم انتهى",
+      "title_en": "Upgrade and done",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "مناقشة تحسين الإصدار الأول",
+        "بسيطة: رقِّ الجميع",
+        "إلى الإصدار الأول بواحد"
+      ],
+      "narration": "أما مناقشة تحسين الإصدار الأول من البروتوكول فهي بسيطة: ينبغي ترقية جميع عمليات النشر إلى الإصدار الأول بواحد، وانتهى الموضوع.",
+      "duration": 13.3
+    },
+    {
+      "template": "section",
+      "id": "hpbn-http1x-p02",
+      "kicker": "الهدف",
+      "kicker_en": "The goal",
+      "title": "الأداء هدف تصميمي",
+      "title_en": "Performance as a design goal",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "كان الأداء هدفًا معلنًا",
+        "لمجموعة العمل",
+        "فأدخلت تحسينات جوهرية"
+      ],
+      "narration": "كان تحسين الأداء أحد أبرز أهداف التصميم التي وضعتها مجموعة العمل، فأدخل المعيار عددًا كبيرًا من التحسينات الجوهرية.",
+      "duration": 12.1
+    },
+    {
+      "template": "section",
+      "id": "hpbn-http1x-p03",
+      "kicker": "الحدّ",
+      "kicker_en": "The limit",
+      "title": "قائمة غير كاملة",
+      "title_en": "A list that is not the whole story",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "القائمة هنا غير كاملة",
+        "وكل تحسين يستحق كتابًا",
+        "فالمرجع يكمل الصورة"
+      ],
+      "narration": "هذه القائمة غير كاملة، والمناقشة الكاملة لكل تحسين تستحق كتابًا مستقلًا، فالدروس هنا تختار ما يغيّر الأداء فعليًا.",
+      "duration": 12.1
+    },
+    {
+      "template": "closing",
+      "id": "hpbn-http1x-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "HTTP/2: بروتوكول HTTP الثاني",
+      "title_en": "HTTP/2: بروتوكول HTTP الثاني",
+      "title_px": 88,
+      "byline": "الفصل الثاني عشر · HTTP/2: بروتوكول HTTP الثاني",
+      "url": "/book/hpbn/http2/index",
+      "note": "High Performance Browser Networking — Ilya Grigorik (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+      "narration": "بهذا ينتهي هذا الفصل. الفصل التالي عن HTTP/2: بروتوكول HTTP الثاني.",
+      "duration": 7.6
+    }
+  ],
+  "provenance": {
+    "page": "content/hpbn/http1x--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text."
+  },
+  "version": 1
+}

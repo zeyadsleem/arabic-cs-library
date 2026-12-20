@@ -1,0 +1,169 @@
+{
+ "id": "500-lines/interpreter",
+ "book": "500-lines",
+ "title": "Introduction (مفسّر بايثون مكتوب بلغة بايثون)",
+ "head_left": "Lines or Less (٥٠٠ سطر أو أقل)",
+ "head_right": "Introduction (مفسّر بايثون مكتوب بلغة بايثون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/500-lines/interpreter--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "500-lines-interpreter-p01",
+   "kicker": "المشروع",
+   "kicker_en": "The project",
+   "title": "بايثون تُنفّذ بايثون",
+   "title_en": "Python runs Python",
+   "items": [
+    "مفسّر مكتوب باللغة نفسها",
+    "في خمسمئة سطر",
+    "فاللغة تصير مفهومة"
+   ],
+   "narration": "المشروع مفسّر بايثون مكتوب ببايثون في خمسمئة سطر. وبهذا تصير اللغة شيئًا يمكن أن يُبنى، لا سحرًا يعمل في الخلفية، وهذا هو الغرض التعليمي من الفصل.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-interpreter-p02",
+   "kicker": "البداية",
+   "kicker_en": "Starting",
+   "title": "مفسّر صغير جدًّا",
+   "title_en": "A tiny one",
+   "items": [
+    "يقرأ تعبيرًا",
+    "ويحسب نتيجته",
+    "ثم يتوسّع"
+   ],
+   "narration": "البداية مفسّر صغير جدًّا يقرأ تعبيرًا ويحسب نتيجته. والتوسّع يأتي بعده، لأنّ من يفهم مفسّرًا لتعبير يفهم مفسّرًا لكل لغة.",
+   "duration": 14,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-interpreter-p03",
+   "kicker": "الشيفرة البايتية",
+   "kicker_en": "Bytecode",
+   "title": "ما تُترجم إليه",
+   "title_en": "What it compiles to",
+   "items": [
+    "الشيفرة تُترجم إلى تعليمات",
+    "والمفسّر ينفّذها",
+    "فتُفصل المرحلتان"
+   ],
+   "narration": "بايثون الحقيقية تترجم الشيفرة إلى تعليمات، ثم ينفّذ المفسّر التعليمات. والفصل بين مرحلتين يجعل التنفيذ أبسط وأسرع، وهذا ما يبنيه الفصل تدريجيًّا.",
+   "duration": 14,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-interpreter-p04",
+   "kicker": "الحالة",
+   "kicker_en": "State",
+   "title": "ما يحفظه المفسّر",
+   "title_en": "What it keeps",
+   "items": [
+    "مكدّس القيم",
+    "وجداول الأسماء",
+    "وحدود الإطارات"
+   ],
+   "narration": "المفسّر يحفظ حالة: مكدّس القيم، وجداول الأسماء، وحدود الإطارات. وكل تعليمة تعمل على هذه الحالة، وبهذا يصير تنفيذ البرنامج سلسلة تغييرات يمكن تتبّعها.",
+   "duration": 14.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-interpreter-p05",
+   "kicker": "التحكّم",
+   "kicker_en": "Control",
+   "title": "الشروط والحلقات",
+   "title_en": "Conditionals",
+   "items": [
+    "قفز في التعليمات",
+    "بدل تركيب جديد",
+    "فالحلقة تكرار"
+   ],
+   "narration": "الشروط والحلقات تُنفَّذ بقفز في التعليمات لا بتركيب جديد: الحلقة تكرار، والشرط قفز مشروط. وبهذا تصير اللغة كلها تعليمات قليلة تعمل على حالة واحدة.",
+   "duration": 15.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-interpreter-p06",
+   "kicker": "الدوال",
+   "kicker_en": "Functions",
+   "title": "إطار لكل نداء",
+   "title_en": "A frame per call",
+   "items": [
+    "النداء يُنشئ إطارًا",
+    "ويحفظ موضع العودة",
+    "والعودة تُزيله"
+   ],
+   "narration": "الدوال تحتاج إطارًا لكل نداء: يُنشأ عند النداء، ويحفظ موضع العودة، ويُزال عند العودة. وبه يفهم القارئ لماذا تختلف كلفة النداء عن كلفة التكرار، وهذا ما يظهر لاحقًا في الأداء.",
+   "duration": 18.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-interpreter-p07",
+   "kicker": "التقريب",
+   "kicker_en": "Fidelity",
+   "title": "ما يشبه بايثون وما لا",
+   "title_en": "What differs",
+   "items": [
+    "المفسّر يقرّب",
+    "ولا يطابق كل تفصيل",
+    "والفرق معلن"
+   ],
+   "narration": "المفسّر يقرّب من بايثون ولا يطابق كل تفصيل، والفرق معلن في الفصل. والاعتراف بذلك ضروري، لأنّ من يظنّ أنّه يقرأ تنفيذ بايثون الحقيقي يبني على فهم غير دقيق.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-interpreter-p08",
+   "kicker": "الدرس",
+   "kicker_en": "The lesson",
+   "title": "اللغة بناء لا سحر",
+   "title_en": "Language is built",
+   "items": [
+    "كل لغة تعليمات",
+    "وحالة",
+    "وقواعد تنفيذ"
+   ],
+   "narration": "الدرس أنّ اللغة بناء لا سحر: تعليمات وحالة وقواعد تنفيذ. ومن فهم هذا يستطيع أن يقرأ أي لغة بلا خوف، وأن يبني لغة صغيرة إن احتاج.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "500-lines-interpreter-p09",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مصمّم ثلاثي الأبعاد",
+   "title_en": "Introduction",
+   "byline": "",
+   "url": "/book/500-lines/modeller/index/",
+   "note": "500 سطر أو أقل — Michael DiBernardo (CC BY 3.0) · الترجمة العربية · creativecommons.org/licenses/by/3.0",
+   "narration": "في الفصل القادم ننتقل إلى مصمّم ثلاثي الأبعاد: كيف تُبنى الأشياء من نقاط ومتجهات ومصفوفات.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

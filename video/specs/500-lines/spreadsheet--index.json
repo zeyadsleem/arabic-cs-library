@@ -1,0 +1,137 @@
+{
+ "id": "500-lines/spreadsheet",
+ "book": "500-lines",
+ "title": "Introduction (ورقة حساب على الويب)",
+ "head_left": "Lines or Less (٥٠٠ سطر أو أقل)",
+ "head_right": "Introduction (ورقة حساب على الويب)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/500-lines/spreadsheet--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "500-lines-spreadsheet-p01",
+   "kicker": "المشروع",
+   "kicker_en": "The project",
+   "title": "ورقة حساب في المتصفّح",
+   "title_en": "A spreadsheet",
+   "items": [
+    "خلايا تُكتب فيها صيغ",
+    "وتُحسب تلقائيًّا",
+    "بلا خدمة خلفية"
+   ],
+   "narration": "المشروع ورقة حساب تعمل في المتصفّح: خلايا تُكتب فيها صيغ، وتُحسب تلقائيًّا عند تغيّر ما تعتمد عليه. وكل ذلك بلا خدمة خلفية، وهذا ما يجعل الشيفرة كلها في صفحة واحدة.",
+   "duration": 18.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-spreadsheet-p02",
+   "kicker": "المفاهيم",
+   "kicker_en": "Concepts",
+   "title": "خلية وصيغة واعتماد",
+   "title_en": "Cell, formula, dependency",
+   "items": [
+    "الخلية لها اسم وقيمة",
+    "والصيغة تعتمد على خلايا",
+    "والاعتماد يتغيّر"
+   ],
+   "narration": "ثلاثة مفاهيم تحكم الورقة: الخلية لها اسم وقيمة، والصيغة تعتمد على خلايا أخرى، والاعتماد يتغيّر عند كل تعديل. ومن فهم الثلاثة فهم الورقة كلها.",
+   "duration": 15.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-spreadsheet-p03",
+   "kicker": "الحساب",
+   "kicker_en": "Evaluation",
+   "title": "من يعيد الحساب",
+   "title_en": "Who recomputes",
+   "items": [
+    "كل تغيير يبدأ حسابًا",
+    "وما يعتمد عليه يُعاد",
+    "وإلّا فالقيمة قديمة"
+   ],
+   "narration": "كل تغيير يبدأ حسابًا: تُحدَّث الخلية، ويُعاد حساب ما يعتمد عليها. وإن نُسي اعتماد واحد بقيت قيمة قديمة، وهذا أشهر خطأ في ورق الحساب لأنه صامت.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-spreadsheet-p04",
+   "kicker": "التحسين",
+   "kicker_en": "Enhancement",
+   "title": "تحسين تدريجي",
+   "title_en": "Progressive",
+   "items": [
+    "تعمل بلا سكربت",
+    "ثم تُضاف التفاعلية",
+    "فالصفحة لا تنكسر"
+   ],
+   "narration": "الورقة تعمل بلا JavaScript ثم تُضاف التفاعلية فوقها، وهذا ما يسمّى التحسين التدريجي. وبهذا لا تنكسر الصفحة إن تعطّل السكربت، ويعمل ما يمكن أن يعمل.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-spreadsheet-p05",
+   "kicker": "الشيفرة",
+   "kicker_en": "The code",
+   "title": "متحكّم واحد صغير",
+   "title_en": "One controller",
+   "items": [
+    "حدث على خلية",
+    "يستدعي الحساب",
+    "ويعيد الرسم"
+   ],
+   "narration": "الشيفرة متحكّم واحد صغير: حدث على خلية يستدعي الحساب ثم يعيد الرسم. والبساطة هنا مقصودة، لأنّ المعقّد في ورق الحساب هو الاعتمادات لا الواجهة.",
+   "duration": 15.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-spreadsheet-p06",
+   "kicker": "الدرس",
+   "kicker_en": "The lesson",
+   "title": "الاعتماد هو المشكلة",
+   "title_en": "Dependencies",
+   "items": [
+    "القيمة سهلة",
+    "والاعتماد صعب",
+    "فكل شيء آخر تفصيل"
+   ],
+   "narration": "الدرس أنّ حساب القيمة سهل، والصعب هو الاعتماد: من يعتمد على من، ومتى يُعاد الحساب. وكل ما عدا ذلك تفصيل في العرض لا في الفكرة.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "500-lines-spreadsheet-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التحليل الساكن",
+   "title_en": "Introduction",
+   "byline": "",
+   "url": "/book/500-lines/static-analysis/index/",
+   "note": "500 سطر أو أقل — Michael DiBernardo (CC BY 3.0) · الترجمة العربية · creativecommons.org/licenses/by/3.0",
+   "narration": "في الفصل القادم ننتقل إلى التحليل الساكن: كيف يقرأ برنامج برنامجًا آخر ليجد أخطاءه.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "id": "500-lines/same-origin-policy",
+ "book": "500-lines",
+ "title": "Introduction (سياسة الأصل نفسه)",
+ "head_left": "Lines or Less (٥٠٠ سطر أو أقل)",
+ "head_right": "Introduction (سياسة الأصل نفسه)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/500-lines/same-origin-policy--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "500-lines-same-origin-policy-p01",
+   "kicker": "المشروع",
+   "kicker_en": "The project",
+   "title": "قاعدة أمنية تُنمذج",
+   "title_en": "Modelling a rule",
+   "items": [
+    "سياسة الأصل نفسه",
+    "قاعدة في كل متصفّح",
+    "والنمذجة تكشفها"
+   ],
+   "narration": "المشروع ينمذج سياسة الأصل نفسه: القاعدة التي تمنع صفحة من قراءة بيانات أصل آخر. والنمذجة تكشف ما تقوله القاعدة فعلًا، وهذا ما لا يظهر من قراءة وصف قصير.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-same-origin-policy-p02",
+   "kicker": "الأداة",
+   "kicker_en": "The tool",
+   "title": "نمذجة بمنطق",
+   "title_en": "Logic modelling",
+   "items": [
+    "لغة تصف البنى",
+    "والبحث عن مثال مخالف",
+    "فالقاعدة تُختبر"
+   ],
+   "narration": "النمذجة بأداة منطقية: تُوصف البنية بقواعد، وتُبحث عن مثال يخالف ما نريد. فإن لم يوجد مثال صار للنموذج معنى، وإن وُجد كشف ثغرة في فهمنا لا في الأداة.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-same-origin-policy-p03",
+   "kicker": "التبسيط",
+   "kicker_en": "Simplifications",
+   "title": "ما يُترك خارج النموذج",
+   "title_en": "Left out",
+   "items": [
+    "لا سكربتات ولا نصوص",
+    "بل أصول وطلبات",
+    "فالتبسيط معلن"
+   ],
+   "narration": "النموذج يبسّط: لا سكربتات ولا نصوص، بل أصول وطلبات. والتبسيط معلن، لأنّ نموذجًا لا يعلن تبسيطه يُقرأ كأنّه الواقع.",
+   "duration": 14,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-same-origin-policy-p04",
+   "kicker": "الويب",
+   "kicker_en": "The web",
+   "title": "متصفّح وخادم",
+   "title_en": "Browser and server",
+   "items": [
+    "الأصل من البروتوكول والمضيف والمنفذ",
+    "والمتصفّح يقرّر",
+    "والخادم لا يعرف الأصل"
+   ],
+   "narration": "نموذج الويب أصل ومتصفّح وخادم: الأصل يُحدَّد بالبروتوكول والمضيف والمنفذ، والمتصفّح هو من يقرّر ما يُسمح. والخادم لا يعرف الأصل، ولهذا لا تحميه السياسة من طلبات مباشرة.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-same-origin-policy-p05",
+   "kicker": "القاعدة",
+   "kicker_en": "The rule",
+   "title": "ما تمنعه وما تسمحه",
+   "title_en": "Blocked and allowed",
+   "items": [
+    "القراءة تُمنع",
+    "والإرسال قد يُسمح",
+    "والفرق جوهري"
+   ],
+   "narration": "القاعدة تمنع القراءة عبر الأصول وتسمح أحيانًا بالإرسال. والفرق جوهري، لأنّ من يظنّ أنّ السياسة تمنع كل تعامل بين الأصول يفهمها خطأً، ويبني حماية على ما لا يحمي.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-same-origin-policy-p06",
+   "kicker": "النتيجة",
+   "kicker_en": "The result",
+   "title": "ما كشفه النموذج",
+   "title_en": "What it showed",
+   "items": [
+    "حالات لم تكن واضحة",
+    "وحدود التبسيط",
+    "فالفهم تحسّن"
+   ],
+   "narration": "النموذج كشف حالات لم تكن واضحة من الوصف، وحدود التبسيط نفسه. والفهم تحسّن بالكتابة لا بالقراءة، وهذا ما يبرّر المشروع كلّه.",
+   "duration": 14,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-same-origin-policy-p07",
+   "kicker": "الدرس",
+   "kicker_en": "The lesson",
+   "title": "الأمن يُنمذج لا يُوصف",
+   "title_en": "Model it",
+   "items": [
+    "وصف قصير يخفي حالات",
+    "ونموذج يكشفها",
+    "فالنمذجة أداة تفكير"
+   ],
+   "narration": "الدرس أنّ الأمن يُنمذج لا يُوصف: الوصف القصير يخفي حالات، والنموذج يكشفها. والنمذجة هنا أداة تفكير لا أداة إثبات فقط.",
+   "duration": 14,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "500-lines-same-origin-policy-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أخذ عيّنات بالارفض",
+   "title_en": "Introduction",
+   "byline": "",
+   "url": "/book/500-lines/sampler/index/",
+   "note": "500 سطر أو أقل — Michael DiBernardo (CC BY 3.0) · الترجمة العربية · creativecommons.org/licenses/by/3.0",
+   "narration": "في الفصل القادم ننتقل إلى أخذ العيّنات بالرفض: كيف تُختار عناصر باحتمالات محدّدة.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

@@ -1,0 +1,169 @@
+{
+ "id": "500-lines/event-web-framework",
+ "book": "500-lines",
+ "title": "The Basics of HTTP Servers (إطار عمل ويب قائم على الأحداث)",
+ "head_left": "Lines or Less (٥٠٠ سطر أو أقل)",
+ "head_right": "The Basics of HTTP Servers (إطار عمل ويب قائم على الأحداث)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/500-lines/event-web-framework--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "500-lines-event-web-framework-p01",
+   "kicker": "المشكلة",
+   "kicker_en": "The problem",
+   "title": "خادم يخدم ويترك",
+   "title_en": "Serve and let go",
+   "items": [
+    "طلب ثم ردّ ثم إغلاق",
+    "والاتصال الطويل يحتاج غير ذلك",
+    "فالبنية تتغيّر"
+   ],
+   "narration": "خادم HTTP التقليدي يخدم طلبًا ويعطي ردًّا ثم يُغلق الاتصال. والاتصال الطويل، الذي يحتاجه البثّ والتحديث الحيّ، يحتاج بنية أخرى، وهذا ما يفتحه الفصل.",
+   "duration": 15.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-event-web-framework-p02",
+   "kicker": "البدائل",
+   "kicker_en": "The options",
+   "title": "ثلاث طرق للبثّ",
+   "title_en": "Three ways",
+   "items": [
+    "استطلاع طويل",
+    "وأحداث من الخادم",
+    "ووصلة ثنائية الاتجاه"
+   ],
+   "narration": "ثلاث طرق للبثّ: استطلاع طويل يُبقي الطلب معلّقًا، وأحداث من الخادم تُرسل في اتجاه واحد، ووصلة ثنائية الاتجاه. وكل واحدة تحلّ مشكلة أخرى، والاختيار بحسب الحاجة.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-event-web-framework-p03",
+   "kicker": "الاستطلاع",
+   "kicker_en": "Long poll",
+   "title": "طلب ينتظر",
+   "title_en": "A request waits",
+   "items": [
+    "الطلب لا يُغلق",
+    "حتى يحدث شيء",
+    "ثم يُعاد"
+   ],
+   "narration": "الاستطلاع الطويل يُبقي الطلب مفتوحًا حتى يحدث شيء، ثم يعيد العميل الطلب. وهو أبسط الحلول وأقدمها، ويعمل حيث لا يدعم المتصفّح غيره.",
+   "duration": 14,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-event-web-framework-p04",
+   "kicker": "أحداث الخادم",
+   "kicker_en": "Server-sent events",
+   "title": "اتجاه واحد يكفي",
+   "title_en": "One way is enough",
+   "items": [
+    "الخادم يُرسل",
+    "والعميل يستقبل",
+    "والاتصال يبقى مفتوحًا"
+   ],
+   "narration": "أحداث الخادم تفتح قناة في اتجاه واحد: الخادم يُرسل والعميل يستقبل. ويكفي هذا في الإشعارات والتحديثات الحيّة، وهو أبسط من الوصلة الثنائية بكثير.",
+   "duration": 14.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-event-web-framework-p05",
+   "kicker": "الوصلة",
+   "kicker_en": "WebSockets",
+   "title": "اتجاهان",
+   "title_en": "Both ways",
+   "items": [
+    "ترقية الاتصال",
+    "ثم رسائل في الاتجاهين",
+    "فتُبنى التفاعلية الكاملة"
+   ],
+   "narration": "الوصلة الثنائية تبدأ بترقية اتصال HTTP ثم تصير قناة رسائل في الاتجاهين. وبه تُبنى التفاعلية الكاملة، وثمنها إدارة اتصالات كثيرة في وقت واحد.",
+   "duration": 14.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-event-web-framework-p06",
+   "kicker": "الاتصالات",
+   "kicker_en": "Long-lived",
+   "title": "ما يبقى مفتوحًا يكلّف",
+   "title_en": "Open costs",
+   "items": [
+    "كل اتصال يستهلك ذاكرة",
+    "والخادم يحمل آلافًا",
+    "فالتصميم يواجه ذلك"
+   ],
+   "narration": "الاتصال الطويل يكلّف: كل اتصال يستهلك ذاكرة ومقبسًا، والخادم قد يحمل آلافًا. ولهذا يواجه التصميم سؤالًا لم يكن في الخادم التقليدي: كيف تُدار الاتصالات المفتوحة بلا أن ينفد المورد.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-event-web-framework-p07",
+   "kicker": "القرارات",
+   "kicker_en": "Decisions",
+   "title": "ما اختاره المشروع",
+   "title_en": "What it chose",
+   "items": [
+    "حلقة أحداث واحدة",
+    "وواجهة بسيطة للمطوّر",
+    "وحدود معلنة"
+   ],
+   "narration": "القرارات المعمارية في المشروع: حلقة أحداث واحدة تدير الاتصالات، وواجهة بسيطة للمطوّر، وحدود معلنة لما لا يفعله الإطار. والحدود المعلنة جزء من التصميم لا نقص فيه.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-event-web-framework-p08",
+   "kicker": "الدرس",
+   "kicker_en": "The lesson",
+   "title": "الاتصال الطويل يغيّر البنية",
+   "title_en": "It changes the shape",
+   "items": [
+    "من طلب وردّ",
+    "إلى حالة تُحفظ",
+    "فكل طبقة تتغيّر"
+   ],
+   "narration": "الدرس أنّ الاتصال الطويل يغيّر بنية الخادم كلّها: من طلب وردّ إلى حالة تُحفظ لكل اتصال. وكل طبقة تتغيّر معه، ولهذا لم يكن كافيًا إضافة ميزة إلى خادم تقليدي.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "500-lines-event-web-framework-p09",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مجدول ورشة التدفق",
+   "title_en": "A Flow Shop Scheduler",
+   "byline": "",
+   "url": "/book/500-lines/flow-shop/index/",
+   "note": "500 سطر أو أقل — Michael DiBernardo (CC BY 3.0) · الترجمة العربية · creativecommons.org/licenses/by/3.0",
+   "narration": "في الفصل القادم ننتقل إلى مجدول ورشة التدفق: كيف تُرتَّب المهام على آلات لتقليل زمن الإنجاز.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

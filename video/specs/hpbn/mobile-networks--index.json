@@ -1,0 +1,95 @@
+{
+  "id": "hpbn/mobile-networks--index",
+  "book": "hpbn",
+  "title": "Mobile Networks (شبكات المحمول)",
+  "head_left": "High Performance Browser Networking (الأداء العالي لشبكات المتصفح)",
+  "head_right": "Chapter 7 (السابع)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hpbn-mobile-networks-p01",
+      "kicker": "الحجم",
+      "kicker_en": "The scale",
+      "title": "مليارات الاتصالات",
+      "title_en": "Billions of connections",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "أكثر من ستة مليارات اتصال",
+        "ومليار جهاز يُشحن في عام",
+        "ونموّ متسارع"
+      ],
+      "narration": "بحلول هذا الوقت صار في العالم ما يقارب ستة مليارات اتصال خلوي، وشُحن في عام واحد أكثر من مليار جهاز ذكي متصل.",
+      "duration": 14.6
+    },
+    {
+      "template": "section",
+      "id": "hpbn-mobile-networks-p02",
+      "kicker": "التوقّع",
+      "kicker_en": "The forecast",
+      "title": "عشرات المليارات",
+      "title_en": "Tens of billions",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "تقديرات تتجاوز عشرين مليار جهاز",
+        "بحلول عام محدد",
+        "وعدد السكان أقل بكثير"
+      ],
+      "narration": "التقديرات ترفع العدد إلى أكثر من عشرين مليار جهاز متصل، مع أن عدد سكان الأرض أقل من ذلك بكثير.",
+      "duration": 12.7
+    },
+    {
+      "template": "section",
+      "id": "hpbn-mobile-networks-p03",
+      "kicker": "الأثر",
+      "kicker_en": "The effect",
+      "title": "شبكة مختلفة القواعد",
+      "title_en": "A different network",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "لكل جيل قواعده",
+        "وحالة الجهاز تحكم الراديو",
+        "فتتغيّر الاستراتيجية"
+      ],
+      "narration": "شبكات المحمول ليست نسخة أضعف من السلك: لكل جيل قواعده، وحالة الجهاز تحكم الراديو، فتتغيّر استراتيجية الإرسال كلها.",
+      "duration": 12.1
+    },
+    {
+      "template": "closing",
+      "id": "hpbn-mobile-networks-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "التحسين لشبكات المحمول",
+      "title_en": "Optimizing for Mobile Networks",
+      "title_px": 88,
+      "byline": "الفصل الثامن · التحسين لشبكات المحمول",
+      "url": "/book/hpbn/optimizing-for-mobile-networks/index",
+      "note": "High Performance Browser Networking — Ilya Grigorik (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+      "narration": "بهذا ينتهي هذا الفصل. الفصل التالي عن التحسين لشبكات المحمول.",
+      "duration": 7.0
+    }
+  ],
+  "provenance": {
+    "page": "content/hpbn/mobile-networks--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text."
+  },
+  "version": 1
+}

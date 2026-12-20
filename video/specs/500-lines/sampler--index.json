@@ -1,0 +1,153 @@
+{
+ "id": "500-lines/sampler",
+ "book": "500-lines",
+ "title": "Introduction (أخذ عيّنات بالارفض)",
+ "head_left": "Lines or Less (٥٠٠ سطر أو أقل)",
+ "head_right": "Introduction (أخذ عيّنات بالارفض)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/500-lines/sampler--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "500-lines-sampler-p01",
+   "kicker": "المشكلة",
+   "kicker_en": "The problem",
+   "title": "اختيار باحتمالات",
+   "title_en": "Choose with odds",
+   "items": [
+    "عناصر لكل منها وزن",
+    "والمطلوب اختيار",
+    "باحتمال يساوي وزنها"
+   ],
+   "narration": "المشكلة أن نختار عنصرًا من مجموعة لكل عنصر وزن، والاختيار يحدث باحتمال يساوي وزنه. وهذا يظهر في الألعاب عند إسقاط غنائم، وفي الإحصاء عند أخذ عيّنات.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-sampler-p02",
+   "kicker": "الرفض",
+   "kicker_en": "Rejection",
+   "title": "اقترح ثم ارفض",
+   "title_en": "Propose, reject",
+   "items": [
+    "اقتراح بسيط",
+    "وقبول بشرط",
+    "فالتوزيع يصحّ"
+   ],
+   "narration": "أخذ العيّنات بالرفض يقترح عنصرًا بطريقة بسيطة ثم يقبله بشرط، والرفض يعيد المحاولة. وبهذا يصحّ التوزيع بلا حساب معقّد، وهذا هو جمال الطريقة.",
+   "duration": 14.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-sampler-p03",
+   "kicker": "الاحتمال",
+   "kicker_en": "Probability",
+   "title": "لماذا يعمل",
+   "title_en": "Why it works",
+   "items": [
+    "كل اقتراح له احتمال",
+    "والقبول يعدّل",
+    "فالناتج يطابق المطلوب"
+   ],
+   "narration": "الطريقة تعمل لأنّ احتمال كل اقتراح معروف، والقبول يعدّل هذا الاحتمال إلى ما نريد. والبرهان قصير، وهذا ما يجعلها تُفهم لا تُحفظ.",
+   "duration": 14,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-sampler-p04",
+   "kicker": "الغنائم",
+   "kicker_en": "Loot",
+   "title": "مثال من اللعبة",
+   "title_en": "Game example",
+   "items": [
+    "عناصر نادرة وشائعة",
+    "وكل منها وزن",
+    "فالاختيار يبدو عشوائيًّا"
+   ],
+   "narration": "مثال الغنائم: عناصر نادرة وشائعة، ولكل منها وزن، والاختيار يبدو عشوائيًّا للاعب. والطريقة تضمن أنّ الشيء النادر يظهر فعلًا بالقدر المطلوب، وهذا ما يفشل فيه الاختيار العشوائي البسيط.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-sampler-p05",
+   "kicker": "التوزيع",
+   "kicker_en": "Multinomial",
+   "title": "عدّة اختيارات",
+   "title_en": "Many draws",
+   "items": [
+    "اختيار واحد سهل",
+    "وعدّة اختيارات تحتاج توزيعًا",
+    "فالتعميم يأتي بعد"
+   ],
+   "narration": "اختيار واحد سهل، وعدّة اختيارات تحتاج توزيعًا يحفظ الاحتمالات بينها. والتعميم يأتي بعد الفهم، وهذا ترتيب مقصود في الفصل.",
+   "duration": 14,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-sampler-p06",
+   "kicker": "الصنف",
+   "kicker_en": "The class",
+   "title": "أداة تُستعمل",
+   "title_en": "A tool",
+   "items": [
+    "صنف يجمع الطريقة",
+    "وواجهة صغيرة",
+    "فتُستعمل في أي مشروع"
+   ],
+   "narration": "الصنف يجمع الطريقة بواجهة صغيرة تُستعمل في أي مشروع. والتحويل من مثال إلى أداة هو ما يجعل الفصل مفيدًا بعد قراءته، لا مثالًا يُنسى.",
+   "duration": 15.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-sampler-p07",
+   "kicker": "الدرس",
+   "kicker_en": "The lesson",
+   "title": "العشوائية تُضبط لا تُترك",
+   "title_en": "Random, controlled",
+   "items": [
+    "العشوائي البسيط لا يعطي التوزيع",
+    "والرفض يعطيه",
+    "فالفهم قبل الاستعمال"
+   ],
+   "narration": "الدرس أنّ العشوائية تُضبط لا تُترك: العشوائي البسيط لا يعطي التوزيع المطلوب، والرفض يعطيه. ومن يستعمل عشوائيًّا بلا فهم يظنّ أنّه أنصف، وهو ليس كذلك.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "500-lines-sampler-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "ورقة حساب على الويب",
+   "title_en": "Introduction",
+   "byline": "",
+   "url": "/book/500-lines/spreadsheet/index/",
+   "note": "500 سطر أو أقل — Michael DiBernardo (CC BY 3.0) · الترجمة العربية · creativecommons.org/licenses/by/3.0",
+   "narration": "في الفصل القادم ننتقل إلى ورقة حساب على الويب: كيف تُبنى شبكة خلايا بحساب مترابط.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+  "id": "hpbn/wifi--index",
+  "book": "hpbn",
+  "title": "WiFi (شبكات WiFi)",
+  "head_left": "High Performance Browser Networking (الأداء العالي لشبكات المتصفح)",
+  "head_right": "Chapter 6 (السادس)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hpbn-wifi-p01",
+      "kicker": "الانتشار",
+      "kicker_en": "The spread",
+      "title": "طيف غير مرخّص",
+      "title_en": "An unlicensed band",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "تعمل في طيف لا يحتاج ترخيصًا",
+        "وإنشاؤها يسير",
+        "وعدّتها رخيصة"
+      ],
+      "narration": "تعمل في طيف غير مرخّص، ونشرُها أمر يسير يستطيع أي شخص إتمامه، والعتاد المطلوب بسيط ورخيص، ولهذا انتشرت.",
+      "duration": 12.1
+    },
+    {
+      "template": "section",
+      "id": "hpbn-wifi-p02",
+      "kicker": "الاسم",
+      "kicker_en": "The name",
+      "title": "علامة تجارية",
+      "title_en": "A trademark",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الاسم علامة تحالف تجاري",
+        "يشترط التوافقية",
+        "ويختبر الأجهزة"
+      ],
+      "narration": "الاسم نفسه علامة تجارية تخص تحالفًا تجاريًا يوفّر معايير التوافقية واختباراتها، ويجب أن يُصادق الجهاز ليحمل الاسم.",
+      "duration": 11.4
+    },
+    {
+      "template": "section",
+      "id": "hpbn-wifi-p03",
+      "kicker": "الأداء",
+      "kicker_en": "Performance",
+      "title": "مشترك ومتغيّر",
+      "title_en": "Shared and variable",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الطيف مشترك",
+        "والتداخل يؤثر",
+        "فالأداء يتغيّر من لحظة لأخرى"
+      ],
+      "narration": "الأداء في هذه الشبكة مشترك ومتغيّر: الطيف واحد للجميع، والتداخل يؤثر، فما تقيسه الآن قد لا يصحّ بعد دقيقة.",
+      "duration": 12.7
+    },
+    {
+      "template": "closing",
+      "id": "hpbn-wifi-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "شبكات المحمول",
+      "title_en": "Mobile Networks",
+      "title_px": 88,
+      "byline": "الفصل السابع · شبكات المحمول",
+      "url": "/book/hpbn/mobile-networks/index",
+      "note": "High Performance Browser Networking — Ilya Grigorik (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+      "narration": "بهذا ينتهي هذا الفصل. الفصل التالي عن شبكات المحمول.",
+      "duration": 6.3
+    }
+  ],
+  "provenance": {
+    "page": "content/hpbn/wifi--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text."
+  },
+  "version": 1
+}

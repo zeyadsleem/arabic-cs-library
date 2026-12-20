@@ -1,0 +1,170 @@
+{
+ "id": "500-lines/crawler",
+ "book": "500-lines",
+ "title": "Introduction (زاحف ويب بكوروتينات asyncio)",
+ "head_left": "Lines or Less (٥٠٠ سطر أو أقل)",
+ "head_right": "Introduction (زاحف ويب بكوروتينات asyncio)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/500-lines/crawler--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "500-lines-crawler-p01",
+   "kicker": "المهمة",
+   "kicker_en": "The task",
+   "title": "زحف بلا انتظار",
+   "title_en": "Crawl without waiting",
+   "items": [
+    "طلب صفحات كثيرة",
+    "والانتظار يهدر الوقت",
+    "والمطلوب عمل متوازٍ"
+   ],
+   "narration": "المهمة أن يُزحف على صفحات كثيرة، والانتظار على الشبكة يهدر معظم الوقت. والمطلوب أن يعمل الزاحف على عدّة صفحات في وقت واحد بلا أن يصير الكود متشابكًا.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-crawler-p02",
+   "kicker": "النهج التقليدي",
+   "kicker_en": "The traditional way",
+   "title": "خيوط أو انتظار",
+   "title_en": "Threads or waiting",
+   "items": [
+    "طلب واحد في وقت",
+    "أو خيوط كثيرة",
+    "والاثنان لهما ثمن"
+   ],
+   "narration": "النهج التقليدي: طلب واحد في وقت فيكون بطيئًا، أو خيوط كثيرة فيصير التنسيق معقّدًا. والثمن في الحالتين يدفعه من يقرأ الكود لاحقًا، لا من كتبه أوّل مرّة.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-crawler-p03",
+   "kicker": "غير المتزامن",
+   "kicker_en": "Async",
+   "title": "انتظار بلا تعليق",
+   "title_en": "Waiting without blocking",
+   "items": [
+    "العمل ينتظر الشبكة",
+    "والمعالج يعمل غيره",
+    "فالانتظار لا يوقف الكل"
+   ],
+   "narration": "غير المتزامن يعني أنّ العمل ينتظر الشبكة بينما يعمل غيره: الانتظار لا يوقف البرنامج. وبهذا يُستغلّ الوقت المهدور بلا خيوط كثيرة ولا تنسيق معقّد.",
+   "duration": 15.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-crawler-p04",
+   "kicker": "الدوال الراجعة",
+   "kicker_en": "Callbacks",
+   "title": "الحلّ الأوّل وعيوبه",
+   "title_en": "First fix, first flaws",
+   "items": [
+    "كل عملية تأخذ دالّة",
+    "تُستدعى عند الانتهاء",
+    "فتتشابك الدوال"
+   ],
+   "narration": "الحلّ الأوّل هو الدوال الراجعة: كل عملية تأخذ دالّة تُستدعى عند انتهائها. وهو يعمل، ثم تتشابك الدوال داخل بعضها فيصير التتبّع صعبًا والخطأ في مكان لا تعرفه.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-crawler-p05",
+   "kicker": "الكوروتينات",
+   "kicker_en": "Coroutines",
+   "title": "كود يُقرأ كتتابع",
+   "title_en": "Reads sequentially",
+   "items": [
+    "الكود يُكتب بالترتيب",
+    "والتوقّف يحدث داخله",
+    "فالقراءة طبيعية"
+   ],
+   "narration": "الكوروتينات تحلّ ذلك: الكود يُكتب بالترتيب كأنّه متتابع، والتوقّف يحدث داخله بلا أن يُقسَّم إلى دوال. وبهذا يُقرأ العمل المتزامن كعمل عادي.",
+   "duration": 14,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-crawler-p06",
+   "kicker": "المولّدات",
+   "kicker_en": "Generators",
+   "title": "كيف تعمل بايثون",
+   "title_en": "How Python does it",
+   "items": [
+    "الدالّة تعطي قيمة وتتوقّف",
+    "وتُستأنف من حيث توقّفت",
+    "وعلى هذا بُنيت الكوروتينات"
+   ],
+   "narration": "مولّدات بايثون هي الأساس: الدالّة تعطي قيمة وتتوقّف، ثم تُستأنف من حيث توقّفت. وفهم هذا يجعل الكوروتينات واضحة لا سحرًا، وهذا سبب وجود القسم في الفصل.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-crawler-p07",
+   "kicker": "التنفيذ",
+   "kicker_en": "The run",
+   "title": "حلقة تدير الكل",
+   "title_en": "A loop runs it",
+   "items": [
+    "الحلقة تستأنف ما جاهز",
+    "وتوقف ما ينتظر",
+    "فلا خيط لكل طلب"
+   ],
+   "narration": "التنفيذ بحلقة واحدة تدير كل الكوروتينات: تستأنف ما صار جاهزًا وتوقف ما ينتظر. وبهذا لا يحتاج الزاحف خيطًا لكل طلب، ويعمل على آلاف الصفحات بذاكرة صغيرة.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-crawler-p08",
+   "kicker": "الدرس",
+   "kicker_en": "The lesson",
+   "title": "التزامن ليس خيوطًا",
+   "title_en": "Not threads",
+   "items": [
+    "الانتظار مشكلة تنظيم",
+    "لا مشكلة سرعة معالج",
+    "فالحلّ في الكتابة"
+   ],
+   "narration": "الدرس أنّ التزامن ليس بالضرورة خيوطًا: الانتظار مشكلة تنظيم لا مشكلة سرعة معالج، وحلّها في طريقة الكتابة. ومن يفهم هذا يكتب عملًا متزامنًا بلا تعقيد الخيوط.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "500-lines-crawler-p09",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "داغوبا: قاعدة بيانات رسومية في الذاكرة",
+   "title_en": "Prologue",
+   "byline": "",
+   "url": "/book/500-lines/dagoba/index/",
+   "note": "500 سطر أو أقل — Michael DiBernardo (CC BY 3.0) · الترجمة العربية · creativecommons.org/licenses/by/3.0",
+   "narration": "في الفصل القادم ننتقل إلى داغوبا: قاعدة بيانات رسومية في الذاكرة، ولغة استعلام صغيرة.",
+   "reveal_at": "auto",
+   "duration": 14,
+   "title_px": 68
+  }
+ ]
+}

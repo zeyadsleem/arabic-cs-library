@@ -1,0 +1,95 @@
+{
+  "id": "hpbn/server-sent-events-sse--index",
+  "book": "hpbn",
+  "title": "Server-Sent Events (SSE) (الأحداث المرسلة من الخادم)",
+  "head_left": "High Performance Browser Networking (الأداء العالي لشبكات المتصفح)",
+  "head_right": "Chapter 16 (السادس عشر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hpbn-server-sent-events-sse-p01",
+      "kicker": "الفكرة",
+      "kicker_en": "The idea",
+      "title": "بثّ في اتجاه واحد",
+      "title_en": "A one-way stream",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "بيانات أحداث نصية",
+        "من الخادم إلى العميل",
+        "كإشعارات وتحديثات فورية"
+      ],
+      "narration": "الأحداث المرسلة من الخادم تبثّ بيانات أحداث نصية من الخادم إلى العميل بكفاءة، كالإشعارات والتحديثات الفورية.",
+      "duration": 10.8
+    },
+    {
+      "template": "section",
+      "id": "hpbn-server-sent-events-sse-p02",
+      "kicker": "المكوّنان",
+      "kicker_en": "The two parts",
+      "title": "واجهة وتنسيق",
+      "title_en": "An API and a format",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "واجهة في المتصفح",
+        "تستقبل الدفع",
+        "وتنسيق لتدفّق الأحداث"
+      ],
+      "narration": "تقدّم مكوّنين: واجهة جديدة في المتصفّح تستقبل إشعارات الدفع وتحوّلها إلى أحداث، وتنسيقًا محددًا لتدفّق الأحداث.",
+      "duration": 10.8
+    },
+    {
+      "template": "section",
+      "id": "hpbn-server-sent-events-sse-p03",
+      "kicker": "القيمة",
+      "kicker_en": "The value",
+      "title": "الجمع بينهما",
+      "title_en": "The combination",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الجمع بين الواجهة والتنسيق",
+        "هو ما يجعلها أداة",
+        "لا غنى عنها"
+      ],
+      "narration": "الجمع بين الواجهة في المتصفّح والتنسيق المحدد جيدًا هو ما يجعل هذه التقنية أداة فعّالة ولا غنى عنها للتعامل مع البيانات الحيّة.",
+      "duration": 14.6
+    },
+    {
+      "template": "closing",
+      "id": "hpbn-server-sent-events-sse-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "WebSocket: اتصالات ثنائية الاتجاه",
+      "title_en": "WebSocket: اتصالات ثنائية الاتجاه",
+      "title_px": 88,
+      "byline": "الفصل السابع عشر · WebSocket: اتصالات ثنائية الاتجاه",
+      "url": "/book/hpbn/websocket/index",
+      "note": "High Performance Browser Networking — Ilya Grigorik (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+      "narration": "بهذا ينتهي هذا الفصل. الفصل التالي عن WebSocket: اتصالات ثنائية الاتجاه.",
+      "duration": 7.6
+    }
+  ],
+  "provenance": {
+    "page": "content/hpbn/server-sent-events-sse--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text."
+  },
+  "version": 1
+}

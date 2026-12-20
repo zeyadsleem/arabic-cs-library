@@ -1,0 +1,185 @@
+{
+ "id": "500-lines/dagoba",
+ "book": "500-lines",
+ "title": "Prologue (داغوبا: قاعدة بيانات رسومية في الذاكرة)",
+ "head_left": "Lines or Less (٥٠٠ سطر أو أقل)",
+ "head_right": "Prologue (داغوبا: قاعدة بيانات رسومية في الذاكرة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/500-lines/dagoba--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "500-lines-dagoba-p01",
+   "kicker": "المشروع",
+   "kicker_en": "The project",
+   "title": "رسم بياني في الذاكرة",
+   "title_en": "A graph in memory",
+   "items": [
+    "عُقد وحواف",
+    "وقاعدة بيانات صغيرة",
+    "بلغة استعلام خاصة"
+   ],
+   "narration": "داغوبا قاعدة بيانات رسومية في الذاكرة: عُقد وحواف، ولغة استعلام صغيرة تُكتب بها الأسئلة. والمشروع كامل في خمسمئة سطر، وهذا ما يجعله مثالًا على أنّ الفكرة تُفهم بالبناء.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-dagoba-p02",
+   "kicker": "البداية",
+   "kicker_en": "Take one",
+   "title": "أبسط تمثيل",
+   "title_en": "Simplest shape",
+   "items": [
+    "كل عقدة كائن",
+    "والحواف مؤشّرات",
+    "فالرسم يُقرأ مباشرة"
+   ],
+   "narration": "أبسط تمثيل أن تكون كل عقدة كائنًا والحواف مؤشّرات بينها. وهو واضح ويُقرأ مباشرة، ثم يظهر ثمنه في السؤال عن حافة بالعكس، وهذا ما يقود إلى التحسين.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-dagoba-p03",
+   "kicker": "التحسين",
+   "kicker_en": "Better graph",
+   "title": "حواف في الاتجاهين",
+   "title_en": "Both directions",
+   "items": [
+    "الحافة تُخزَّن مرّتين",
+    "فتُقرأ من الطرفين",
+    "بثمن ذاكرة"
+   ],
+   "narration": "التحسين أن تُخزَّن الحافة في الاتجاهين، فتُقرأ من الطرفين بلا مسح. والثمن ذاكرة أكبر، والمكسب استعلام أسرع، وهذا قرار يُتّخذ بحسب الاستعمال.",
+   "duration": 14,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-dagoba-p04",
+   "kicker": "الاستعلام",
+   "kicker_en": "The query",
+   "title": "من عقدة إلى نتيجة",
+   "title_en": "Node to result",
+   "items": [
+    "سلسلة خطوات",
+    "كل خطوة تصفّي أو تحوّل",
+    "فالاستعلام برنامج صغير"
+   ],
+   "narration": "الاستعلام سلسلة خطوات: كل خطوة تصفّي ما معها أو تحوّله. وبهذا يصير الاستعلام برنامجًا صغيرًا يُقرأ من اليسار إلى اليمين، لا جملة غامضة تُحفظ.",
+   "duration": 15.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-dagoba-p05",
+   "kicker": "الاستعجال",
+   "kicker_en": "Eagerness",
+   "title": "لماذا التأجيل أفضل",
+   "title_en": "Why defer",
+   "items": [
+    "كل خطوة تنتج قائمة",
+    "فالعمل يتضاعف",
+    "والتأجيل يدمجها"
+   ],
+   "narration": "المشكلة في التنفيذ المستعجل أنّ كل خطوة تنتج قائمة كاملة، فالعمل يتضاعف مع كل خطوة. والتأجيل يدمج الخطوات في مرور واحد، وهذا هو الفرق بين استعلام يُقرأ وآخر يُنفَّذ.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-dagoba-p06",
+   "kicker": "الأنابيب",
+   "kicker_en": "Pipetypes",
+   "title": "كل نوع وأنبوبته",
+   "title_en": "A pipe per type",
+   "items": [
+    "لكل نوع خطوة تنفيذ",
+    "والاستعلام يُركَّب منها",
+    "فتُضاف خطوات بلا تعديل"
+   ],
+   "narration": "أنواع الأنابيب تعطي لكل نوع خطوة تنفيذ خاصة، والاستعلام يُركَّب منها. وبهذا تُضاف خطوة جديدة بلا تعديل المحرّك، وهذا هو النمط نفسه الذي ظهر في نظام البناء.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-dagoba-p07",
+   "kicker": "الاستراتيجية",
+   "kicker_en": "Strategy",
+   "title": "النموذج الذهني يتبع التنفيذ",
+   "title_en": "Mental model",
+   "items": [
+    "كيف تُنفَّذ الخطوات",
+    "يحدّد كيف تفكّر",
+    "فالاختيار ليس تقنيًّا فقط"
+   ],
+   "narration": "الفصل يبيّن أنّ استراتيجية التنفيذ تحدّد النموذج الذهني: من يفكّر بالخطوات يفكّر بالبيانات تمرّ عبرها. والاختيار هنا ليس تقنيًّا فقط، بل يغيّر طريقة تفكير من يستعمل اللغة.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-dagoba-p08",
+   "kicker": "التوسيع",
+   "kicker_en": "Extending",
+   "title": "ما يُضاف بعد ذلك",
+   "title_en": "What comes next",
+   "items": [
+    "خطوات جديدة",
+    "وفهارس",
+    "وقواعد بيانات أكبر"
+   ],
+   "narration": "بعد الأنابيب يأتي التوسيع: خطوات جديدة، وفهارس تُسرّع البحث، وطريق إلى قاعدة بيانات أكبر. وكل إضافة تُبنى على النموذج نفسه، وهذا اختبار لصواب التصميم.",
+   "duration": 15.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-dagoba-p09",
+   "kicker": "الطول",
+   "kicker_en": "Length",
+   "title": "ما يبقى في خمسمئة سطر",
+   "title_en": "What fits",
+   "items": [
+    "المحرّك واللغة",
+    "لا كل ميزة",
+    "والقيد يحدّد ما يُشرح"
+   ],
+   "narration": "القيد على الطول هو ما يحدّد ما يُشرح: المحرّك واللغة، لا كل ميزة في قواعد البيانات. وبهذا يبقى الفصل مقروءًا، ويبقى القارئ يعرف ما لم يُبنَ.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "500-lines-dagoba-p10",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "DBDB: قاعدة بيانات سرير الكلب",
+   "title_en": "Introduction",
+   "byline": "",
+   "url": "/book/500-lines/data-store/index/",
+   "note": "500 سطر أو أقل — Michael DiBernardo (CC BY 3.0) · الترجمة العربية · creativecommons.org/licenses/by/3.0",
+   "narration": "في الفصل القادم ننتقل إلى قاعدة بيانات سرير الكلب: كيف يبدو تصميم التخزين حين يُفهم الفشل أولًا.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

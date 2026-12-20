@@ -291,13 +291,13 @@ def gate_text(spec):
                     f"renders them in paragraph order, so 'order by' reads "
                     f"'by order'. Put an Arabic word between them, or use one "
                     f"phrase.")
-    for field in ("head_left", "head_right"):
-        value = spec.get(field) or ""
-        if "?" in value:
-            problems.append(
-                f"{field} {value!r} contains '?', which reorders to the wrong "
-                f"side of a bilingual RTL head. Drop the question mark or "
-                f"rephrase as a statement.")
+    # A '?' in a running head used to be refused outright, because in the page's RTL
+    # paragraph a Latin sentence's own mark reordered to the wrong end of the line:
+    # "What if P equals NP?" rendered as "?What if P equals NP". The fix is in the
+    # renderer, not the text - each head field is now its own left-to-right isolate
+    # (theme.page) - so the mark stays with the sentence that asks the question and a
+    # title keeps the punctuation its source has (main, 20 Dec 2026).
+
     return problems
 
 

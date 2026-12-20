@@ -1,0 +1,169 @@
+{
+ "id": "500-lines/objmodel",
+ "book": "500-lines",
+ "title": "Introduction (نموذج كائنات بسيط)",
+ "head_left": "Lines or Less (٥٠٠ سطر أو أقل)",
+ "head_right": "Introduction (نموذج كائنات بسيط)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/500-lines/objmodel--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "500-lines-objmodel-p01",
+   "kicker": "المشروع",
+   "kicker_en": "The project",
+   "title": "نموذج كائنات صغير",
+   "title_en": "A small object model",
+   "items": [
+    "أصناف ودوال",
+    "واستدعاء بطريقتين",
+    "في مئة سطر"
+   ],
+   "narration": "المشروع نموذج كائنات صغير: أصناف ودوال واستدعاء، في مئة سطر. والغرض أن يُفهم ما تفعله اللغات الكائنية حين تنادي دالّة، لا أن يُبنى بديل لبايثون.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-objmodel-p02",
+   "kicker": "النموذج الأوّل",
+   "kicker_en": "First model",
+   "title": "الدوال في الأصناف",
+   "title_en": "Methods in classes",
+   "items": [
+    "الصنف قاموس",
+    "والدالّة قيمه",
+    "والنداء يبحث فيها"
+   ],
+   "narration": "النموذج الأوّل يجعل الصنف قاموسًا فيه الدوال، والنداء يبحث في القاموس ثم ينفّذ. وبهذا تصير الدالّة بيانات، وهذا أوّل ما يفتح الفهم.",
+   "duration": 14,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-objmodel-p03",
+   "kicker": "الفحص",
+   "kicker_en": "isinstance",
+   "title": "من ينتمي إلى صنف",
+   "title_en": "Who belongs",
+   "items": [
+    "الفحص يمرّ بالسلسلة",
+    "ولا يقارن بالصنف وحده",
+    "فالوراثة تُحسب"
+   ],
+   "narration": "فحص الانتماء إلى صنف يمرّ بسلسلة الأصناف لا يقارن بصنف واحد، فالوراثة تُحسب. وهذا ما يجعل الفحص صحيحًا مع التسلسل الهرمي، ويُظهر أنّ الوراثة ليست تفصيلًا شكليًّا.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-objmodel-p04",
+   "kicker": "النداء",
+   "kicker_en": "Calling",
+   "title": "ما يُمرَّر أولًا",
+   "title_en": "What comes first",
+   "items": [
+    "الكائن يُمرَّر إلى الدالّة",
+    "فتصير دالّة كائن",
+    "بلا سحر"
+   ],
+   "narration": "النداء يمرّر الكائن إلى الدالّة أوّلًا، فتصير دالّة كائن. وبهذا يزول سحر الكلمة التي تشير إلى الكائن، ويبقى ما يحدث فعلًا: قيمة تُمرَّر إلى دالّة.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-objmodel-p05",
+   "kicker": "النموذج الثاني",
+   "kicker_en": "Second model",
+   "title": "الخصائص بدل الدوال",
+   "title_en": "Attributes",
+   "items": [
+    "الكائن قاموس خصائص",
+    "والدالّة تُقرأ منه",
+    "فالنموذج يختلف"
+   ],
+   "narration": "النموذج الثاني يجعل الكائن قاموس خصائص والدالّة تُقرأ منه. والاختلاف بين النموذجين يبيّن أنّ للكائنية أشكالًا، وأنّ ما يبدو حقيقة في لغة هو قرار في أخرى.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-objmodel-p06",
+   "kicker": "البروتوكولات",
+   "kicker_en": "Meta-object",
+   "title": "تخصيص القراءة والكتابة",
+   "title_en": "Customising access",
+   "items": [
+    "دوال تُستدعى عند الوصول",
+    "فتُغيَّر القاعدة",
+    "فتُبنى ميزات كثيرة"
+   ],
+   "narration": "بروتوكولات الكائن الأعلى تسمح بتخصيص القراءة والكتابة: دوال تُستدعى عند الوصول إلى خاصية. وبهذه البروتوكولات تُبنى ميزات كثيرة في اللغات الديناميكية، من الخصائص المحسوبة إلى الحماية.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-objmodel-p07",
+   "kicker": "المقارنة",
+   "kicker_en": "Comparing",
+   "title": "أيّ نموذج أقرب",
+   "title_en": "Which is closer",
+   "items": [
+    "لكل لغة نموذجها",
+    "والسلوك يختلف",
+    "فالمقارنة تعلّم"
+   ],
+   "narration": "لكل لغة نموذجها، والسلوك يختلف بحسبه: ما يسهل في نموذج يصعب في آخر. والمقارنة هي ما يعلّم، لأنّ من يقرأ نموذجًا واحدًا يظنّ أنّه الوحيد.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-objmodel-p08",
+   "kicker": "الدرس",
+   "kicker_en": "The lesson",
+   "title": "الكائنية قرارات صغيرة",
+   "title_en": "Small decisions",
+   "items": [
+    "قاموس ونداء وفحص",
+    "وهذه كل الحكاية",
+    "وما فوقها تفاصيل"
+   ],
+   "narration": "الدرس أنّ الكائنية قرارات صغيرة: قاموس ونداء وفحص. وما فوقها تفاصيل تختلف بين اللغات، ومن فهم القرارات قرأ أيّ لغة بلا التباس.",
+   "duration": 14,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "500-lines-objmodel-p09",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التعرّف الضوئي على الحروف (OCR)",
+   "title_en": "Introduction",
+   "byline": "",
+   "url": "/book/500-lines/ocr/index/",
+   "note": "500 سطر أو أقل — Michael DiBernardo (CC BY 3.0) · الترجمة العربية · creativecommons.org/licenses/by/3.0",
+   "narration": "في الفصل القادم ننتقل إلى التعرّف الضوئي على الحروف: كيف تتعرّف شبكة عصبية بسيطة على أرقام مكتوبة.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

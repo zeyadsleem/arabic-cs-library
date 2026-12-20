@@ -1,0 +1,95 @@
+{
+  "id": "hpbn/transport-layer-security-tls--index",
+  "book": "hpbn",
+  "title": "Transport Layer Security (TLS) (أمان طبقة النقل)",
+  "head_left": "High Performance Browser Networking (الأداء العالي لشبكات المتصفح)",
+  "head_right": "Chapter 4 (الرابع)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hpbn-transport-layer-security-tls-p01",
+      "kicker": "النشأة",
+      "kicker_en": "The origin",
+      "title": "طبقة فوق النقل",
+      "title_en": "A layer above transport",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "بدأ لحماية معاملات التجارة",
+        "في متصفّح قديم",
+        "ثم صار معيارًا"
+      ],
+      "narration": "طُوّر البروتوكول أصلًا لحماية معاملات التجارة الإلكترونية، فنُفّذ في طبقة التطبيق فوق النقل مباشرة.",
+      "duration": 9.5
+    },
+    {
+      "template": "section",
+      "id": "hpbn-transport-layer-security-tls-p02",
+      "kicker": "الوعود",
+      "kicker_en": "The promises",
+      "title": "ثلاثة ضمانات",
+      "title_en": "Three guarantees",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "سرّية",
+        "وسلامة",
+        "وتصادق على الطرفين"
+      ],
+      "narration": "يوفّر ثلاث ضمانات: سرّية البيانات، وسلامتها من التغيير، وتصادقًا على طرفي الاتصال.",
+      "duration": 8.2
+    },
+    {
+      "template": "section",
+      "id": "hpbn-transport-layer-security-tls-p03",
+      "kicker": "الحدّ",
+      "kicker_en": "The limit",
+      "title": "ما يراه المراقب",
+      "title_en": "What an observer sees",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "طرفا الاتصال",
+        "ونوع التشفير",
+        "وحجم البيانات التقريبي"
+      ],
+      "narration": "عند استخدامه صحيحًا لا يستطيع المراقب من طرف ثالث سوى استنتاج طرفي الاتصال ونوع التشفير وحجم البيانات التقريبي.",
+      "duration": 12.1
+    },
+    {
+      "template": "closing",
+      "id": "hpbn-transport-layer-security-tls-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مقدمة في الشبكات اللاسلكية",
+      "title_en": "Introduction to Wireless Networks",
+      "title_px": 88,
+      "byline": "الفصل الخامس · مقدمة في الشبكات اللاسلكية",
+      "url": "/book/hpbn/introduction-to-wireless-networks/index",
+      "note": "High Performance Browser Networking — Ilya Grigorik (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+      "narration": "بهذا ينتهي هذا الفصل. الفصل التالي عن مقدمة في الشبكات اللاسلكية.",
+      "duration": 7.6
+    }
+  ],
+  "provenance": {
+    "page": "content/hpbn/transport-layer-security-tls--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text."
+  },
+  "version": 1
+}

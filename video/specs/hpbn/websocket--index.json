@@ -1,0 +1,95 @@
+{
+  "id": "hpbn/websocket--index",
+  "book": "hpbn",
+  "title": "WebSocket: اتصالات ثنائية الاتجاه",
+  "head_left": "High Performance Browser Networking (الأداء العالي لشبكات المتصفح)",
+  "head_right": "Chapter 17 (السابع عشر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hpbn-websocket-p01",
+      "kicker": "الفكرة",
+      "kicker_en": "The idea",
+      "title": "ثنائي الاتجاه",
+      "title_en": "Both directions",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "بثّ قائم على الرسائل",
+        "نصوص وبيانات ثنائية",
+        "بين العميل والخادم"
+      ],
+      "narration": "يتيح بثًّا ثنائي الاتجاه قائمًا على الرسائل للنصوص والبيانات الثنائية بين العميل والخادم.",
+      "duration": 8.9
+    },
+    {
+      "template": "section",
+      "id": "hpbn-websocket-p02",
+      "kicker": "المقارنة",
+      "kicker_en": "The comparison",
+      "title": "أقرب إلى مقبس خام",
+      "title_en": "Closest to a raw socket",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "أقرب واجهة إلى مقبس شبكة",
+        "لكنها أكثر من مقبس",
+        "فالمتصفح يخفي التعقيد"
+      ],
+      "narration": "هو أقرب واجهة برمجية إلى مقبس شبكة خام في المتصفّح، لكنه أكثر من مقبس: المتصفح يجري تجريدًا لكل التعقيدات خلف واجهة بسيطة.",
+      "duration": 14.6
+    },
+    {
+      "template": "section",
+      "id": "hpbn-websocket-p03",
+      "kicker": "الخدمات",
+      "kicker_en": "The services",
+      "title": "ما يُضاف فوق المقبس",
+      "title_en": "What is added on top",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "خدمات إضافية",
+        "ووسيلة نقل مرنة",
+        "لبناء بروتوكولات تطبيقية"
+      ],
+      "narration": "يقدّم خدمات إضافية تجعله من أكثر وسائل النقل تنوّعًا ومرونة، وواجهته المحدودة تتيح بناء بروتوكولات تطبيقية اعتباطية فوقه.",
+      "duration": 12.1
+    },
+    {
+      "template": "closing",
+      "id": "hpbn-websocket-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "WebRTC: الاتصال الفوري داخل المتصفح",
+      "title_en": "WebRTC: الاتصال الفوري داخل المتصفح",
+      "title_px": 88,
+      "byline": "الفصل الثامن عشر · WebRTC: الاتصال الفوري داخل المتصفح",
+      "url": "/book/hpbn/webrtc/index",
+      "note": "High Performance Browser Networking — Ilya Grigorik (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+      "narration": "بهذا ينتهي هذا الفصل. الفصل التالي عن WebRTC: الاتصال الفوري داخل المتصفح.",
+      "duration": 8.2
+    }
+  ],
+  "provenance": {
+    "page": "content/hpbn/websocket--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text."
+  },
+  "version": 1
+}

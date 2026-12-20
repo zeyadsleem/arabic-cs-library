@@ -1,0 +1,95 @@
+{
+  "id": "hpbn/primer-on-browser-networking--index",
+  "book": "hpbn",
+  "title": "Primer on Browser Networking (مقدمة في شبكات المتصفح)",
+  "head_left": "High Performance Browser Networking (الأداء العالي لشبكات المتصفح)",
+  "head_right": "Chapter 14 (الرابع عشر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hpbn-primer-on-browser-networking-p01",
+      "kicker": "المتصفح",
+      "kicker_en": "The browser",
+      "title": "نظام تشغيل كامل",
+      "title_en": "A whole operating system",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "مئات المكوّنات",
+        "إدارة عمليات وصناديق أمان",
+        "وذاكرة وآلات افتراضية"
+      ],
+      "narration": "المتصفح الحديث منصة مصمّمة لتقديم تطبيقات الويب بسرعة وكفاءة وأمان، وهو تحت الغطاء نظام تشغيل كامل بمئات المكوّنات.",
+      "duration": 12.1
+    },
+    {
+      "template": "section",
+      "id": "hpbn-primer-on-browser-networking-p02",
+      "kicker": "المكوّنات",
+      "kicker_en": "The parts",
+      "title": "ما يعمل خلف الواجهة",
+      "title_en": "What runs behind the page",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "صناديق أمان",
+        "وذاكرة مؤقّتة",
+        "وخطوط تجسيد الرسومات"
+      ],
+      "narration": "خلف الصفحة: إدارة عمليات، وصناديق أمان، وطبقات ذاكرة مؤقّتة للتحسين، وآلات افتراضية، وخطوط تجسيد رسومات، وتخزين ومستشعرات.",
+      "duration": 11.4
+    },
+    {
+      "template": "section",
+      "id": "hpbn-primer-on-browser-networking-p03",
+      "kicker": "النتيجة",
+      "kicker_en": "The result",
+      "title": "الأداء نتيجة كل ذلك",
+      "title_en": "Performance is the sum",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الأداء الكلي للمتصفح",
+        "ولكل تطبيق يعمل فيه",
+        "يحدّده عدد من المكوّنات"
+      ],
+      "narration": "الأداء العام للمتصفح وأي تطبيق يعمل فيه يحدّده عدد من المكوّنات: تحليل المستند والأنماط، وحساب التخطيط، وسرعة تنفيذ الشيفرة، وأكثر.",
+      "duration": 13.3
+    },
+    {
+      "template": "closing",
+      "id": "hpbn-primer-on-browser-networking-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "XMLHttpRequest: طلبات الشبكة داخل المتصفح",
+      "title_en": "XMLHttpRequest: طلبات الشبكة داخل المتصفح",
+      "title_px": 88,
+      "byline": "الفصل الخامس عشر · XMLHttpRequest: طلبات الشبكة داخل المتصفح",
+      "url": "/book/hpbn/xmlhttprequest/index",
+      "note": "High Performance Browser Networking — Ilya Grigorik (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+      "narration": "بهذا ينتهي هذا الفصل. الفصل التالي عن XMLHttpRequest: طلبات الشبكة داخل المتصفح.",
+      "duration": 8.2
+    }
+  ],
+  "provenance": {
+    "page": "content/hpbn/primer-on-browser-networking--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text."
+  },
+  "version": 1
+}

@@ -1,6 +1,6 @@
 {
-  "failing": 189,
-  "cards": 1523,
+  "failing": 182,
+  "cards": 1588,
   "unresolved": 0,
   "measured_at": "2026-12-20",
   "method": "Every closing scene with a byline and a url. A card passes when its byline carries the destination's own name: the map row's label where a row exists, the page's printed title where it does not. A card that carries the name without the row's chrome also passes, unless it prints a الفيديو <number> that is not the row's. A code span in the destination's name is unwrapped on both sides before the comparison, because a card cannot print a backtick; no other word is ignored. This number is the backlog and may only fall."

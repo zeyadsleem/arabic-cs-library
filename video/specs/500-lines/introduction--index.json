@@ -1,0 +1,105 @@
+{
+ "id": "500-lines/introduction",
+ "book": "500-lines",
+ "title": "Introduction (مقدّمة)",
+ "head_left": "Lines or Less (٥٠٠ سطر أو أقل)",
+ "head_right": "Introduction (مقدّمة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/500-lines/introduction--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "500-lines-introduction-p01",
+   "kicker": "الرسالة",
+   "kicker_en": "The message",
+   "title": "برامج صغيرة كاملة",
+   "title_en": "Small complete programs",
+   "items": [
+    "كل فصل برنامج كامل",
+    "لا مقتطف من برنامج أكبر",
+    "فيُقرأ من أوّله إلى آخره"
+   ],
+   "narration": "رسالة الكتاب أنّ كل فصل برنامج كامل لا مقتطف: يُقرأ من أوّله إلى آخره، ويُفهم كوحدة واحدة. وهذا نادر في كتب البرمجة، لأنّ معظمها يعرض أجزاءً لا تُشغَّل وحدها.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-introduction-p02",
+   "kicker": "القيد",
+   "kicker_en": "The constraint",
+   "title": "خمسمئة سطر أو أقلّ",
+   "title_en": "Five hundred lines",
+   "items": [
+    "حدّ صارم للطول",
+    "يفرض الاختيار",
+    "ويترك ما لا يلزم"
+   ],
+   "narration": "القيد خمسمئة سطر أو أقلّ، وهو حدّ صارم يفرض الاختيار: ما لا يلزم يُحذف، وما يبقى يُكتب بوضوح. والقيد نفسه هو ما يجعل البرامج مقروءة، لا موهبة المؤلف وحدها.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-introduction-p03",
+   "kicker": "المساهمون",
+   "kicker_en": "Contributors",
+   "title": "خبرات مختلفة",
+   "title_en": "Different hands",
+   "items": [
+    "فصول من مؤلفين مختلفين",
+    "بلغة واحدة هي بايثون",
+    "فيتنوّع الأسلوب ويبقى الموضوع"
+   ],
+   "narration": "الفصول من مؤلفين مختلفين، بلغة واحدة هي بايثون، فيتنوّع الأسلوب ويبقى الموضوع. والتنوّع مكسب: القارئ يرى كيف يحلّ مبرمج آخر المسألة نفسها التي حلّها غيره بطريقة أخرى.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-introduction-p04",
+   "kicker": "كيف يُقرأ",
+   "kicker_en": "How to read",
+   "title": "برنامج واحد في جلسة",
+   "title_en": "One program a sitting",
+   "items": [
+    "فصل واحد يكفي",
+    "والشيفرة تُقرأ مع الشرح",
+    "والفهم يأتي بالكتابة"
+   ],
+   "narration": "الكتاب يُقرأ برنامجًا واحدًا في جلسة: الشيفرة تُقرأ مع الشرح، والفهم يأتي حين تُعاد كتابة جزء منها. ومن يقرأ الفصول كلها في يوم يحفظ أسماءً ولا يتعلّم شيئًا.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "500-lines-introduction-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "بلوك كود: مجموعة أدوات برمجة بصرية",
+   "title_en": "Goals and Structure",
+   "byline": "",
+   "url": "/book/500-lines/blockcode/index/",
+   "note": "500 سطر أو أقل — Michael DiBernardo (CC BY 3.0) · الترجمة العربية · creativecommons.org/licenses/by/3.0",
+   "narration": "في الفصل القادم نبدأ بأوّل برنامج: نظام تكامل مستمر في خمسمئة سطر.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

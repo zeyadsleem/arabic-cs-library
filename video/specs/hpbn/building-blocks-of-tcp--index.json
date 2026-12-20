@@ -1,0 +1,95 @@
+{
+  "id": "hpbn/building-blocks-of-tcp--index",
+  "book": "hpbn",
+  "title": "Building Blocks of TCP (الوحدات الأساسية لـ TCP)",
+  "head_left": "High Performance Browser Networking (الأداء العالي لشبكات المتصفح)",
+  "head_right": "Chapter 2 (الثاني)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hpbn-building-blocks-of-tcp-p01",
+      "kicker": "الأساس",
+      "kicker_en": "The base",
+      "title": "طبقتان في قلب الإنترنت",
+      "title_en": "Two layers at the core",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "العنونة والتوجيه بين المضيفين",
+        "ثم شبكة موثوقة",
+        "فوق قناة غير موثوقة"
+      ],
+      "narration": "في قلب الإنترنت بروتوكولان: الأول يوفّر العنونة والتوجيه بين المضيفين، والثاني يبني فوقه شبكة موثوقة تعمل فوق قناة غير موثوقة.",
+      "duration": 13.3
+    },
+    {
+      "template": "section",
+      "id": "hpbn-building-blocks-of-tcp-p02",
+      "kicker": "التجريد",
+      "kicker_en": "The abstraction",
+      "title": "ثلاثة وعود",
+      "title_en": "Three promises",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "تسليم مرتّب",
+        "واستقبال مؤكَّد",
+        "وضغط للتدفّق"
+      ],
+      "narration": "الموثوقية هنا ثلاث وعود: تسليم مرتّب للبايتات، وتأكيد للاستقبال، وضغط لتدفّق البيانات حتى لا يُغرق المرسل المستقبل.",
+      "duration": 11.4
+    },
+    {
+      "template": "section",
+      "id": "hpbn-building-blocks-of-tcp-p03",
+      "kicker": "الثمن",
+      "kicker_en": "The cost",
+      "title": "ثلاث مصافحات",
+      "title_en": "Three handshakes",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "مصافحة قبل كل اتصال",
+        "وتحمية عند البداية",
+        "واسترجاع عند الفقد"
+      ],
+      "narration": "ثمن هذه الوعود يظهر في زمن الانتقال: مصافحة قبل كل اتصال، وتحمية بطيئة في البداية، وإعادة إرسال عند كل فقد.",
+      "duration": 13.3
+    },
+    {
+      "template": "closing",
+      "id": "hpbn-building-blocks-of-tcp-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الوحدات الأساسية لـ UDP",
+      "title_en": "Building Blocks of UDP",
+      "title_px": 88,
+      "byline": "الفصل الثالث · الوحدات الأساسية لـ UDP",
+      "url": "/book/hpbn/building-blocks-of-udp/index",
+      "note": "High Performance Browser Networking — Ilya Grigorik (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+      "narration": "بهذا ينتهي هذا الفصل. الفصل التالي عن الوحدات الأساسية لـ UDP.",
+      "duration": 7.6
+    }
+  ],
+  "provenance": {
+    "page": "content/hpbn/building-blocks-of-tcp--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text."
+  },
+  "version": 1
+}

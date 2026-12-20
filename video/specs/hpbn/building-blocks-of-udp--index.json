@@ -1,0 +1,95 @@
+{
+  "id": "hpbn/building-blocks-of-udp--index",
+  "book": "hpbn",
+  "title": "Building Blocks of UDP (الوحدات الأساسية لـ UDP)",
+  "head_left": "High Performance Browser Networking (الأداء العالي لشبكات المتصفح)",
+  "head_right": "Chapter 3 (الثالث)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hpbn-building-blocks-of-udp-p01",
+      "kicker": "الفكرة",
+      "kicker_en": "The idea",
+      "title": "ما لا تُضيفه",
+      "title_en": "What it does not add",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "لا مصافحة",
+        "ولا تأكيد",
+        "ولا ترتيب"
+      ],
+      "narration": "ميزة هذا البروتوكول ليست فيما يُضيفه بل فيما يحذفه: لا مصافحة، ولا تأكيد، ولا ترتيب، ولهذا يُسمّى البروتوكول الفارغ.",
+      "duration": 12.7
+    },
+    {
+      "template": "section",
+      "id": "hpbn-building-blocks-of-udp-p02",
+      "kicker": "الوحدة",
+      "kicker_en": "The unit",
+      "title": "مخطّط صغير",
+      "title_en": "A tiny header",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "رأس قصير جدًا",
+        "وحمل بأي شكل",
+        "ووصف يمكن تلخيصه على منديل"
+      ],
+      "narration": "الوحدة البياناتية مستقلة بذاتها، ورأسها قصير إلى حد يجعل وصفه كله يُلخَّص في سطرين.",
+      "duration": 9.5
+    },
+    {
+      "template": "section",
+      "id": "hpbn-building-blocks-of-udp-p03",
+      "kicker": "الاستخدام",
+      "kicker_en": "The use",
+      "title": "حين يكون التأخير أسوأ",
+      "title_en": "When waiting is worse",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "صوت وفيديو مباشر",
+        "وألعاب",
+        "واستعلامات سريعة تُعاد"
+      ],
+      "narration": "يُستعمل حين يكون الانتظار أسوأ من الفقد: الصوت والفيديو المباشر والألعاب والاستعلامات التي يُقبل تكرارها.",
+      "duration": 10.2
+    },
+    {
+      "template": "closing",
+      "id": "hpbn-building-blocks-of-udp-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "أمان طبقة النقل",
+      "title_en": "Transport Layer Security (TLS)",
+      "title_px": 88,
+      "byline": "الفصل الرابع · أمان طبقة النقل",
+      "url": "/book/hpbn/transport-layer-security-tls/index",
+      "note": "High Performance Browser Networking — Ilya Grigorik (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+      "narration": "بهذا ينتهي هذا الفصل. الفصل التالي عن أمان طبقة النقل.",
+      "duration": 7.0
+    }
+  ],
+  "provenance": {
+    "page": "content/hpbn/building-blocks-of-udp--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text."
+  },
+  "version": 1
+}

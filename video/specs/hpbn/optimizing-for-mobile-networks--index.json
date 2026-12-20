@@ -1,0 +1,95 @@
+{
+  "id": "hpbn/optimizing-for-mobile-networks--index",
+  "book": "hpbn",
+  "title": "Optimizing for Mobile Networks (التحسين لشبكات المحمول)",
+  "head_left": "High Performance Browser Networking (الأداء العالي لشبكات المتصفح)",
+  "head_right": "Chapter 8 (الثامن)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hpbn-optimizing-for-mobile-networks-p01",
+      "kicker": "المشترك",
+      "kicker_en": "What carries over",
+      "title": "ما ينفع هنا وهناك",
+      "title_en": "What still helps",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "تقليل زمن الانتقال",
+        "وتقريب الخوادم",
+        "وتحسين النشر والتشفير"
+      ],
+      "narration": "كل ما تعلّمناه من تقليل زمن الانتقال وتقريب الخوادم والبيانات وتحسين عمليات النشر والتشفير يصبح أهم في المحمول لا أقل.",
+      "duration": 13.3
+    },
+    {
+      "template": "section",
+      "id": "hpbn-optimizing-for-mobile-networks-p02",
+      "kicker": "الجديد",
+      "kicker_en": "What is new",
+      "title": "متطلبات فريدة",
+      "title_en": "Unique demands",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "طاقة",
+        "وراديو متقطّع",
+        "وحالة شبكة تتبدّل"
+      ],
+      "narration": "الشبكة المحمولة تفرض متطلبات فريدة: طاقة محدودة، وراديو ينام ويستيقظ، وحالة شبكة تتبدّل مع الحركة.",
+      "duration": 10.2
+    },
+    {
+      "template": "section",
+      "id": "hpbn-optimizing-for-mobile-networks-p03",
+      "kicker": "التصميم",
+      "kicker_en": "The design",
+      "title": "قرارات مختلفة",
+      "title_en": "Different decisions",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "قلّل الاستيقاظ",
+        "وادمج الطلبات",
+        "وتوقّع الانقطاع"
+      ],
+      "narration": "التصميم الجيد هنا يعني تقليل استيقاظ الراديو، ودمج الطلبات، وتوقّع الانقطاع بدل معاملته كخطأ نادر.",
+      "duration": 10.2
+    },
+    {
+      "template": "closing",
+      "id": "hpbn-optimizing-for-mobile-networks-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "نبذة تاريخية عن HTTP",
+      "title_en": "Brief History of HTTP",
+      "title_px": 88,
+      "byline": "الفصل التاسع · نبذة تاريخية عن HTTP",
+      "url": "/book/hpbn/brief-history-of-http/index",
+      "note": "High Performance Browser Networking — Ilya Grigorik (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+      "narration": "بهذا ينتهي هذا الفصل. الفصل التالي عن نبذة تاريخية عن HTTP.",
+      "duration": 7.6
+    }
+  ],
+  "provenance": {
+    "page": "content/hpbn/optimizing-for-mobile-networks--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text."
+  },
+  "version": 1
+}

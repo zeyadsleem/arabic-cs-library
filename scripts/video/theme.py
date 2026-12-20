@@ -108,7 +108,14 @@ def page(body, state, extra="", head_right=DEFAULT_HEAD_RIGHT,
     hide = ".late{visibility:hidden}" if state == "A" else ""
     _require_latin(head_left, "head_left")
     _require_latin(head_right, "head_right")
-    head = HEAD_TMPL.format(left=head_left, right=head_right)
+    # Each head field is Latin-first ("English (عربي)"), and in the page's RTL
+    # paragraph a Latin sentence's own punctuation reorders to the wrong end of the
+    # line: "What if P equals NP?" renders as "?What if P equals NP" (seen on the
+    # render probe, 20 Dec 2026). The isolate makes each field its own left-to-right
+    # run, so the mark stays with the sentence that asks the question, and the Arabic
+    # parenthetical inside it stays its own right-to-left run.
+    head = HEAD_TMPL.format(left='<bdi dir="ltr">%s</bdi>' % head_left,
+                            right='<bdi dir="ltr">%s</bdi>' % head_right)
     if fonts_href is None:
         import os
         # The self-hosted faces stay in video/ next to the specs they serve;

@@ -1,0 +1,95 @@
+{
+  "id": "hpbn/introduction-to-wireless-networks--index",
+  "book": "hpbn",
+  "title": "Introduction to Wireless Networks (مقدمة في الشبكات اللاسلكية)",
+  "head_left": "High Performance Browser Networking (الأداء العالي لشبكات المتصفح)",
+  "head_right": "Chapter 5 (الخامس)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hpbn-introduction-to-wireless-networks-p01",
+      "kicker": "التحوّل",
+      "kicker_en": "The shift",
+      "title": "اتصال في كل مكان",
+      "title_en": "Connectivity everywhere",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "نتوقع الشبكة أينما كنا",
+        "في الطريق والطابور",
+        "وفي الأنفاق والطائرات"
+      ],
+      "narration": "أحد أكبر تحولات العقد الماضي أن الاتصال صار متوقّعًا في كل مكان: في الطريق والطابور والمكتب والنفق والطائرة.",
+      "duration": 12.1
+    },
+    {
+      "template": "section",
+      "id": "hpbn-introduction-to-wireless-networks-p02",
+      "kicker": "القيود",
+      "kicker_en": "The constraints",
+      "title": "ثلاثة قيود",
+      "title_en": "Three constraints",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "طاقة محدودة",
+        "وطيف مشترك",
+        "وتبدّل مستمر"
+      ],
+      "narration": "الشبكة اللاسلكية تفرض قيودًا جديدة: طاقة محدودة في الجهاز، وطيف يشترك فيه الجميع، وجودة تتبدّل مع الحركة.",
+      "duration": 11.4
+    },
+    {
+      "template": "section",
+      "id": "hpbn-introduction-to-wireless-networks-p03",
+      "kicker": "الأثر",
+      "kicker_en": "The effect",
+      "title": "التصميم يتغيّر",
+      "title_en": "Design changes",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "ما يصلح في السلك",
+        "لا يصلح في الهواء",
+        "فتتغيّر قرارات التطبيق"
+      ],
+      "narration": "هذه القيود تغيّر قرارات التطبيق: ما يصلح على السلك لا يصلح في الهواء، فتُعاد هندسة الإرسال والانتظار.",
+      "duration": 11.4
+    },
+    {
+      "template": "closing",
+      "id": "hpbn-introduction-to-wireless-networks-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "شبكات WiFi",
+      "title_en": "WiFi",
+      "title_px": 88,
+      "byline": "الفصل السادس · شبكات WiFi",
+      "url": "/book/hpbn/wifi/index",
+      "note": "High Performance Browser Networking — Ilya Grigorik (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+      "narration": "بهذا ينتهي هذا الفصل. الفصل التالي عن شبكات WiFi.",
+      "duration": 6.3
+    }
+  ],
+  "provenance": {
+    "page": "content/hpbn/introduction-to-wireless-networks--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text."
+  },
+  "version": 1
+}

@@ -1,0 +1,95 @@
+{
+  "id": "hpbn/optimizing-application-delivery--index",
+  "book": "hpbn",
+  "title": "Optimizing Application Delivery (تحسين تسليم التطبيقات)",
+  "head_left": "High Performance Browser Networking (الأداء العالي لشبكات المتصفح)",
+  "head_right": "Chapter 13 (الثالث عشر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hpbn-optimizing-application-delivery-p01",
+      "kicker": "الحساب",
+      "kicker_en": "The sum",
+      "title": "الأداء مجموع",
+      "title_en": "Performance is a sum",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الأداء الكلي مجموع أجزائه",
+        "ولا جزء يعوّض آخر",
+        "فالحساب يبدأ من هنا"
+      ],
+      "narration": "الأداء الإجمالي لتطبيقاتنا مجموع أداء أجزائه منفردة، ولا جزء يعوّض آخر، فالحساب يبدأ من هنا.",
+      "duration": 10.2
+    },
+    {
+      "template": "section",
+      "id": "hpbn-optimizing-application-delivery-p02",
+      "kicker": "الميدان",
+      "kicker_en": "The field",
+      "title": "ما لا تملكه",
+      "title_en": "What you do not own",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "أحوال الشبكة",
+        "وعتاد العميل وإعداده",
+        "خارج يدك"
+      ],
+      "narration": "لا يمكنك التحكّم في أحوال الشبكة بين العميل والخادم ولا في عتاد العميل أو إعداد جهازه، فذلك خارج يدك.",
+      "duration": 12.7
+    },
+    {
+      "template": "section",
+      "id": "hpbn-optimizing-application-delivery-p03",
+      "kicker": "ما تملكه",
+      "kicker_en": "What you own",
+      "title": "الباقي كله",
+      "title_en": "Everything else",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "تحسينات النقل والتشفير على الخادم",
+        "وتحسينات التطبيق",
+        "واختيار الإصدار والممارسة"
+      ],
+      "narration": "ما تبقّى بيدك: تحسينات النقل والتشفير على الخادم، وعشرات تحسينات التطبيق لمراعاة الطبقات المادية، وإصدار البروتوكول، وممارسات التطبيق.",
+      "duration": 12.1
+    },
+    {
+      "template": "closing",
+      "id": "hpbn-optimizing-application-delivery-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مقدمة في شبكات المتصفح",
+      "title_en": "Primer on Browser Networking",
+      "title_px": 88,
+      "byline": "الفصل الرابع عشر · مقدمة في شبكات المتصفح",
+      "url": "/book/hpbn/primer-on-browser-networking/index",
+      "note": "High Performance Browser Networking — Ilya Grigorik (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+      "narration": "بهذا ينتهي هذا الفصل. الفصل التالي عن مقدمة في شبكات المتصفح.",
+      "duration": 7.6
+    }
+  ],
+  "provenance": {
+    "page": "content/hpbn/optimizing-application-delivery--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text."
+  },
+  "version": 1
+}

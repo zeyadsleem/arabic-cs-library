@@ -1,0 +1,169 @@
+{
+ "id": "500-lines/image-filters",
+ "book": "500-lines",
+ "title": "A Brilliant Idea (That Wasn’t All That Brilliant) (صناعة مرشِّحات الصور الخاصة بك)",
+ "head_left": "Lines or Less (٥٠٠ سطر أو أقل)",
+ "head_right": "A Brilliant Idea (That Wasn’t All That Brilliant) (صناعة مرشِّحات الصور الخاصة بك)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/500-lines/image-filters--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "500-lines-image-filters-p01",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "فكرة لم تكن عظيمة",
+   "title_en": "Not so brilliant",
+   "items": [
+    "تطبيق يعالج الصور",
+    "في المتصفّح",
+    "والبداية فكرة عادية"
+   ],
+   "narration": "الفصل يبدأ بفكرة يعترف المؤلف بأنّها لم تكن عظيمة: تطبيق يعالج الصور في المتصفّح. والاعتراف مقصود، لأنّ الدرس في كيف صار التطبيق مفيدًا لا في عظمة البداية.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-image-filters-p02",
+   "kicker": "الخلفية",
+   "kicker_en": "Background",
+   "title": "من الفيلم إلى البكسل",
+   "title_en": "Film to pixel",
+   "items": [
+    "الصورة كيمياء ثم أرقام",
+    "وكل بكسل ثلاثة ألوان",
+    "والمعالجة حساب"
+   ],
+   "narration": "الخلفية تنتقل من التصوير الكيميائي إلى الرقمي: الصورة صارت أرقامًا، وكل بكسل ثلاثة ألوان، والمعالجة حساب. وبهذا يصير تعديل الصورة عملية يمكن أن تُفهم سطرًا سطرًا.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-image-filters-p03",
+   "kicker": "الأساسيات",
+   "kicker_en": "Processing basics",
+   "title": "معالجة بلا مكتبة",
+   "title_en": "No library",
+   "items": [
+    "قراءة البكسل",
+    "وحساب جديد",
+    "وكتابته مكانه"
+   ],
+   "narration": "أساسيات المعالجة بسيطة: تُقرأ قيمة البكسل، ويُحسب غيرها، وتُكتب مكانه. وكل مرشّح في التطبيق ليس إلّا حسابًا مختلفًا في هذه الخطوة، وهذا ما يجعل الفصل واضحًا.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-image-filters-p04",
+   "kicker": "التطبيق",
+   "kicker_en": "The app",
+   "title": "من الصفحة إلى الصورة",
+   "title_en": "Page to picture",
+   "items": [
+    "ملف يُسحب",
+    "ويُعرض في الصفحة",
+    "ثم تُطبَّق المرشّحات"
+   ],
+   "narration": "التطبيق يسمح بسحب ملف صورة وعرضه في الصفحة ثم تطبيق المرشّحات. والبساطة هنا مقصودة، لأنّ كل تعقيد إضافي يبعد القارئ عن الحساب الذي يريد تعليمه.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-image-filters-p05",
+   "kicker": "المتصفّح",
+   "kicker_en": "In the browser",
+   "title": "ماذا يستطيع",
+   "title_en": "What it can do",
+   "items": [
+    "قراءة ملف محلّي",
+    "ورسم على لوحة",
+    "بلا خادم"
+   ],
+   "narration": "المتصفّح يستطيع قراءة ملف محلّي والرسم على لوحة بلا خادم. وبهذا يعمل التطبيق عند المستخدم وحده، وهذا اختيار يبسّط النشر ويُقلّل ما يجب أن يُشرح.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-image-filters-p06",
+   "kicker": "الأداء",
+   "kicker_en": "Performance",
+   "title": "ملايين البكسلات",
+   "title_en": "Millions of pixels",
+   "items": [
+    "كل بكسل حساب",
+    "والصورة ملايين",
+    "فالكلفة تُقاس"
+   ],
+   "narration": "صورة متوسّطة فيها ملايين البكسلات، وكل بكسل حساب. والكلفة تُقاس لا تُخمَّن، وهذا ما يظهر عند تجربة مرشّح ثقيل على صورة كبيرة.",
+   "duration": 14,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-image-filters-p07",
+   "kicker": "التنظيم",
+   "kicker_en": "Organisation",
+   "title": "مرشّح واحد لكل فكرة",
+   "title_en": "One per idea",
+   "items": [
+    "كل مرشّح دالّة",
+    "والواجهة تناديها",
+    "فتُضاف بلا تعديل"
+   ],
+   "narration": "التنظيم يجعل كل مرشّح دالّة، والواجهة تناديها. وبهذا يُضاف مرشّح جديد بلا تعديل في الباقي، وهذا النمط نفسه الذي يتكرّر في كل فصل من الكتاب.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-image-filters-p08",
+   "kicker": "الدرس",
+   "kicker_en": "The lesson",
+   "title": "الفكرة العادية تكفي",
+   "title_en": "Ordinary is enough",
+   "items": [
+    "لا حاجة إلى فكرة عظيمة",
+    "إلى تنفيذ واضح",
+    "والفهم هو المكسب"
+   ],
+   "narration": "الدرس أنّ الفكرة العادية تكفي إن كان التنفيذ واضحًا: لا حاجة إلى فكرة عظيمة ليُتعلَّم شيء. والمكسب هو الفهم، ولهذا يُروى المشروع بلا مبالغة في وصفه.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "500-lines-image-filters-p09",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مفسّر بايثون مكتوب بلغة بايثون",
+   "title_en": "Introduction",
+   "byline": "",
+   "url": "/book/500-lines/interpreter/index/",
+   "note": "500 سطر أو أقل — Michael DiBernardo (CC BY 3.0) · الترجمة العربية · creativecommons.org/licenses/by/3.0",
+   "narration": "في الفصل القادم ننتقل إلى مفسّر بايثون مكتوب ببايثون: كيف تُنفَّذ لغة بلغتها.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

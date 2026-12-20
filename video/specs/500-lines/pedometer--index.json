@@ -1,0 +1,169 @@
+{
+ "id": "500-lines/pedometer",
+ "book": "500-lines",
+ "title": "A Perfect World (عدّاد خطوات في العالم الحقيقي)",
+ "head_left": "Lines or Less (٥٠٠ سطر أو أقل)",
+ "head_right": "A Perfect World (عدّاد خطوات في العالم الحقيقي)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/500-lines/pedometer--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "500-lines-pedometer-p01",
+   "kicker": "العالم المثالي",
+   "kicker_en": "A perfect world",
+   "title": "قياس بسيط ثم واقع",
+   "title_en": "Simple, then real",
+   "items": [
+    "في المثال كل شيء نظيف",
+    "وفي الواقع لا",
+    "فالفصل يبدأ بالمثال"
+   ],
+   "narration": "يبدأ الفصل بعالم مثالي: إشارة نظيفة، وخطوة واضحة، وقياس بسيط. ثم يبيّن أنّ الواقع ليس كذلك، وهذا الانتقال هو الدرس لا المثال نفسه.",
+   "duration": 14.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-pedometer-p02",
+   "kicker": "المقياس",
+   "kicker_en": "The sensor",
+   "title": "تسارع في ثلاثة اتجاهات",
+   "title_en": "Three axes",
+   "items": [
+    "المقياس يعطي تسارعًا",
+    "في ثلاثة اتجاهات",
+    "مع ضجيج"
+   ],
+   "narration": "مقياس التسارع يعطي تسارعًا في ثلاثة اتجاهات مع ضجيج. ومن يعرف هذا يفهم لماذا لا يكفي أن يُبحث عن قمّة واحدة، ولماذا يحتاج العدّ إلى معالجة لا إلى شرط.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-pedometer-p03",
+   "kicker": "المشي",
+   "kicker_en": "A walk",
+   "title": "كيف تبدو الإشارة",
+   "title_en": "What it looks like",
+   "items": [
+    "دورات متكرّرة",
+    "لكل خطوة ذروة",
+    "والشكل يتغيّر بالشخص"
+   ],
+   "narration": "المشي يظهر في الإشارة كدورات متكرّرة لكل خطوة ذروة. والشكل يتغيّر بالشخص وبطريقة الحمل، ولهذا لا تصلح عتبة واحدة لكل مستخدم.",
+   "duration": 14,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-pedometer-p04",
+   "kicker": "العوائق",
+   "kicker_en": "Fundamental problems",
+   "title": "ما لا يُصلَح بالضبط",
+   "title_en": "Not by tuning",
+   "items": [
+    "الجهاز في جيب أو يد",
+    "والخطوات تختلف",
+    "فالدقّة محدودة"
+   ],
+   "narration": "بعض المشاكل لا تُصلَح بضبط العتبات: موضع الجهاز في جيب أو في يد يغيّر الإشارة، والخطوات تختلف بين الأشخاص. والدقّة تبقى محدودة، وهذا ما يقوله الفصل بصراحة.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-pedometer-p05",
+   "kicker": "الناس",
+   "kicker_en": "People",
+   "title": "كائنات معقّدة",
+   "title_en": "Complicated creatures",
+   "items": [
+    "سلوك غير منتظم",
+    "وحركات لا تُحسب",
+    "فالتوصيف أهمّ من الخوارزمية"
+   ],
+   "narration": "الناس كائنات معقّدة: يمشون بغير انتظام، ويحرّكون أجهزتهم بلا سبب، ويفعلون حركات تشبه الخطوة. ولهذا كان التوصيف أهمّ من الخوارزمية، لأنّ خوارزمية جيّدة على توصيف خاطئ لا تعمل.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-pedometer-p06",
+   "kicker": "الفصل",
+   "kicker_en": "Splitting",
+   "title": "من الإشارة إلى مكوّنات",
+   "title_en": "Signal to parts",
+   "items": [
+    "فصل التسارع",
+    "عن الجذب الأرضي",
+    "ثم تحليل الباقي"
+   ],
+   "narration": "العمل يبدأ بفصل التسارع عن الجذب الأرضي، ثم تحليل الباقي. والخطوة الأولى تبدو حسابية بسيطة، وهي في الحقيقة أهمّ خطوة، لأنّ ما بعدها يعتمد عليها.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-pedometer-p07",
+   "kicker": "الضبط",
+   "kicker_en": "Tuning",
+   "title": "تجربة لا اشتقاق",
+   "title_en": "Experiment",
+   "items": [
+    "العتبات تُجرَّب",
+    "على بيانات حقيقية",
+    "وتُقاس النتيجة"
+   ],
+   "narration": "ضبط العتبات تجربة لا اشتقاق: تُجرَّب القيم على بيانات حقيقية وتُقاس النتيجة. ومن يبحث عن صيغة تعطي العتبة الصحيحة يبحث عن شيء غير موجود.",
+   "duration": 15.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-pedometer-p08",
+   "kicker": "الدرس",
+   "kicker_en": "The lesson",
+   "title": "العالم الحقيقي يضيف شروطًا",
+   "title_en": "Reality adds terms",
+   "items": [
+    "كل شرط واقعي",
+    "يضيف حالة",
+    "فالتصميم يتغيّر"
+   ],
+   "narration": "الدرس أنّ العالم الحقيقي يضيف شروطًا لا تظهر في المثال: الضجيج، والموضع، والسلوك. وكل شرط يضيف حالة، فالتصميم يتغيّر مع الواقع لا مع الفكرة.",
+   "duration": 15.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "500-lines-pedometer-p09",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "سياسة الأصل نفسه",
+   "title_en": "Introduction",
+   "byline": "",
+   "url": "/book/500-lines/same-origin-policy/index/",
+   "note": "500 سطر أو أقل — Michael DiBernardo (CC BY 3.0) · الترجمة العربية · creativecommons.org/licenses/by/3.0",
+   "narration": "في الفصل القادم ننتقل إلى سياسة الأصل نفسه: كيف تُنمذج قاعدة أمنية في المتصفّح وتُفحص.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "id": "500-lines/cluster",
+ "book": "500-lines",
+ "title": "Introduction (التجميع بالتوافق)",
+ "head_left": "Lines or Less (٥٠٠ سطر أو أقل)",
+ "head_right": "Introduction (التجميع بالتوافق)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/500-lines/cluster--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "500-lines-cluster-p01",
+   "kicker": "المشكلة",
+   "kicker_en": "The problem",
+   "title": "آلات يجب أن تتفق",
+   "title_en": "Machines must agree",
+   "items": [
+    "عدّة آلات",
+    "وقرار واحد",
+    "والأعطال تحدث"
+   ],
+   "narration": "المشكلة أنّ عدّة آلات يجب أن تتفق على قرار واحد، والأعطال تحدث: رسالة تتأخّر، وآلة تسكت. والتجميع بالتوافق هو الطريقة التي تتفق بها الآلات رغم ذلك.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-cluster-p02",
+   "kicker": "المثال",
+   "kicker_en": "The example",
+   "title": "حالة يجب أن تتطابق",
+   "title_en": "State that must match",
+   "items": [
+    "كل آلة تحفظ نسخة",
+    "والنسخ تختلف",
+    "والمطلوب نسخة واحدة معتمدة"
+   ],
+   "narration": "المثال التحفيزي حالة موزّعة تحفظ كل آلة نسخة منها، والنسخ تختلف بعد عطل. والمطلوب أن تعود إلى نسخة واحدة متّفق عليها، لا أن يُختار رأي الأكثر.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-cluster-p03",
+   "kicker": "آلات الحالة",
+   "kicker_en": "State machines",
+   "title": "خطوات لا رجعة فيها",
+   "title_en": "Irreversible steps",
+   "items": [
+    "كل قرار خطوة",
+    "والخطوة تُسجَّل",
+    "فالتاريخ محفوظ"
+   ],
+   "narration": "النموذج آلة حالة موزّعة: كل قرار خطوة تُسجَّل، ولا رجعة في الخطوة بعد تسجيلها. وبهذا يصير السؤال عن ترتيب الخطوات لا عن قيمة نهائية، وهذا ما يجعل الاتفاق ممكنًا.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-cluster-p04",
+   "kicker": "باكسوس",
+   "kicker_en": "Paxos",
+   "title": "اتفاق على قيمة",
+   "title_en": "Agree on one value",
+   "items": [
+    "مقترح يقدّم قيمة",
+    "وأغلبية توافق",
+    "فالقيمة تصير معتمدة"
+   ],
+   "narration": "باكسوس يصف كيف يُتفق على قيمة واحدة: مقترح يقدّم قيمة، وأغلبية توافق عليها، فتصير معتمدة. والشرط أنّ الأغلبية تضمن أن لا يعتمد مقترحان قيمتين مختلفتين.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-cluster-p05",
+   "kicker": "البسيط",
+   "kicker_en": "Simple Paxos",
+   "title": "جولتان",
+   "title_en": "Two rounds",
+   "items": [
+    "جولة تحضير",
+    "وجولة اعتماد",
+    "فالتعارض يُحلّ"
+   ],
+   "narration": "باكسوس البسيط يعمل بجولتين: تحضير يضمن أن لا قيمة سابقة تُنسى، واعتماد يجعل القيمة نهائية. والجولتان معًا تحلّان التعارض قبل أن يقع، لا بعده.",
+   "duration": 15.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-cluster-p06",
+   "kicker": "التوسيع",
+   "kicker_en": "Scaling",
+   "title": "من قيمة إلى سلسلة",
+   "title_en": "One value to a log",
+   "items": [
+    "كل قرار قيمة",
+    "والقرارات تُرتَّب",
+    "فتصير سلسلة"
+   ],
+   "narration": "التوسيع من قيمة واحدة إلى سلسلة قرارات هو ما يجعل باكسوس مفيدًا: كل قرار قيمة، والقرارات تُرتَّب، فتصير سلسلة يمكن لكل آلة أن تعيد بناء الحالة منها.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-cluster-p07",
+   "kicker": "التصعيب",
+   "kicker_en": "Making it hard",
+   "title": "لماذا يبدو معقّدًا",
+   "title_en": "Why it looks hard",
+   "items": [
+    "الأعطال تُضاعف الحالات",
+    "والحالات تُضاعف الشروط",
+    "فالبساطة صعبة لا غائبة"
+   ],
+   "narration": "الفصل يعترف بأنّ باكسوس يبدو معقّدًا، والسبب أنّ الأعطال تُضاعف الحالات، والحالات تُضاعف الشروط. والبساطة موجودة في الفكرة لا في الشيفرة، وهذا فرق يُنسى كثيرًا.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-cluster-p08",
+   "kicker": "الدرس",
+   "kicker_en": "The lesson",
+   "title": "الاتفاق مكلف",
+   "title_en": "Agreement costs",
+   "items": [
+    "كل اتفاق جولتان",
+    "وكل عطل يعني انتظارًا",
+    "فلا يُطلب إلّا عند الحاجة"
+   ],
+   "narration": "الدرس أنّ الاتفاق مكلف: جولتان لكل قيمة، وانتظار عند كل عطل. ولهذا لا يُطلب الاتفاق إلّا حيث يلزم، وهذا سبب أنظمة كثيرة تختار تساهلًا في الاتساق مقابل سرعة.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "500-lines-cluster-p09",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "Contingent: نظام بناء ديناميكي بالكامل",
+   "title_en": "Introduction",
+   "byline": "",
+   "url": "/book/500-lines/contingent/index/",
+   "note": "500 سطر أو أقل — Michael DiBernardo (CC BY 3.0) · الترجمة العربية · creativecommons.org/licenses/by/3.0",
+   "narration": "في الفصل القادم ننتقل إلى نظام بناء ديناميكي: كيف يبني كونتينجنت نظام مستندات من شبكة مهام.",
+   "reveal_at": "auto",
+   "duration": 14,
+   "title_px": 68
+  }
+ ]
+}

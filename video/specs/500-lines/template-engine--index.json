@@ -1,0 +1,153 @@
+{
+ "id": "500-lines/template-engine",
+ "book": "500-lines",
+ "title": "Introduction (محرّك القوالب)",
+ "head_left": "Lines or Less (٥٠٠ سطر أو أقل)",
+ "head_right": "Introduction (محرّك القوالب)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/500-lines/template-engine--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "500-lines-template-engine-p01",
+   "kicker": "المشروع",
+   "kicker_en": "The project",
+   "title": "نصّ فيه علامات",
+   "title_en": "Text with markers",
+   "items": [
+    "قالب نصّي",
+    "وقيم تُوضع فيه",
+    "فينتج نصّ جديد"
+   ],
+   "narration": "محرّك القوالب يأخذ نصًّا فيه علامات، ويضع فيه قيمًا، فينتج نصًّا جديدًا. وهو ما تستعمله صفحات الويب ورسائل البريد، ولهذا يصلح أن يكون برنامجًا تعليميًّا كاملًا.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-template-engine-p02",
+   "kicker": "الصياغة",
+   "kicker_en": "Syntax",
+   "title": "قليل يكفي",
+   "title_en": "Little is enough",
+   "items": [
+    "علامة لقيمة",
+    "وعلامة لحلقة",
+    "وعلامة لشرط"
+   ],
+   "narration": "الصياغة المدعومة قليلة: علامة لوضع قيمة، وعلامة لحلقة، وعلامة لشرط. والقليل يكفي لبناء كل ما يُحتاج، وهذا ما يبيّن أنّ القوالب ليست لغة برمجة ثانية.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-template-engine-p03",
+   "kicker": "النهج",
+   "kicker_en": "Approaches",
+   "title": "تفسير أم ترجمة",
+   "title_en": "Interpret or compile",
+   "items": [
+    "قراءة وتنفيذ مباشر",
+    "أو تحويل إلى كود",
+    "فالثاني أسرع"
+   ],
+   "narration": "نهجان لبناء محرّك: يقرأ القالب وينفّذه مباشرة، أو يحوّله إلى كود ثم ينفّذه. والثاني أسرع بعد أوّل استعمال، لأنّ الترجمة تحدث مرّة والتنفيذ كثيرًا.",
+   "duration": 15.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-template-engine-p04",
+   "kicker": "الترجمة",
+   "kicker_en": "Compiling",
+   "title": "من نصّ إلى دالّة",
+   "title_en": "Text to function",
+   "items": [
+    "القالب يُحوَّل إلى كود",
+    "والكود يُنفَّذ",
+    "فتصير السرعة"
+   ],
+   "narration": "الترجمة تحوّل القالب إلى كود بايثون، ثم يُنفَّذ الكود. وبهذا تُدفع كلفة القراءة مرّة واحدة، ويصير كل استعمال لاحق بسرعة دالّة عادية.",
+   "duration": 14,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-template-engine-p05",
+   "kicker": "التحليل",
+   "kicker_en": "Parsing",
+   "title": "تقسيم النصّ",
+   "title_en": "Split the text",
+   "items": [
+    "النصّ يُقسَّم",
+    "وكل جزء له نوع",
+    "فالترجمة تصير ممكنة"
+   ],
+   "narration": "التحليل يقسّم النصّ إلى أجزاء، ولكل جزء نوع: نصّ ثابت أو قيمة أو حلقة. وبهذا تصير الترجمة ممكنة، لأنّ كل نوع له طريقة في التحويل.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-template-engine-p06",
+   "kicker": "المحرّك",
+   "kicker_en": "The engine",
+   "title": "صنف واحد",
+   "title_en": "One class",
+   "items": [
+    "يستقبل قالبًا",
+    "ويترجمه مرّة",
+    "ثم يعطي نصًّا"
+   ],
+   "narration": "المحرّك صنف واحد يستقبل قالبًا ويترجمه مرّة، ثم يعطي نصًّا عند كل استدعاء. والبساطة في الواجهة هي ما يجعله سهل الاستعمال، والفصل بين الترجمة والتنفيذ هو ما يجعله سريعًا.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-template-engine-p07",
+   "kicker": "الدرس",
+   "kicker_en": "The lesson",
+   "title": "الترجمة تفصل الكلفة",
+   "title_en": "Compiling separates cost",
+   "items": [
+    "قراءة مرّة",
+    "وتنفيذ كثير",
+    "فالكلفة تُدفع حيث تلزم"
+   ],
+   "narration": "الدرس أنّ الترجمة تفصل الكلفة عن الاستعمال: تُقرأ مرّة وتُنفَّذ كثيرًا. وهذا المبدأ نفسه يظهر في كل محرّك ومترجم، ومن فهمه فهم لماذا تُترجم اللغات.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "500-lines-template-engine-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "خادم ويب بسيط",
+   "title_en": "Introduction",
+   "byline": "",
+   "url": "/book/500-lines/web-server/index/",
+   "note": "500 سطر أو أقل — Michael DiBernardo (CC BY 3.0) · الترجمة العربية · creativecommons.org/licenses/by/3.0",
+   "narration": "في الفصل القادم نختم بخادم ويب بسيط: كيف يُخدم ملفّ ويُشغَّل برنامج من المتصفّح.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

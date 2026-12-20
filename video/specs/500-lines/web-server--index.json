@@ -1,0 +1,153 @@
+{
+ "id": "500-lines/web-server",
+ "book": "500-lines",
+ "title": "Introduction (خادم ويب بسيط)",
+ "head_left": "Lines or Less (٥٠٠ سطر أو أقل)",
+ "head_right": "Introduction (خادم ويب بسيط)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/500-lines/web-server--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "500-lines-web-server-p01",
+   "kicker": "المشروع",
+   "kicker_en": "The project",
+   "title": "خادم في مئة سطر",
+   "title_en": "A server in a hundred",
+   "items": [
+    "يخدم ملفًّا",
+    "ويشغّل برنامجًا",
+    "بلا إطار عمل"
+   ],
+   "narration": "المشروع خادم ويب بسيط يخدم ملفًّا ويشغّل برنامجًا، بلا إطار عمل. والغرض أن يُرى ما يحدث فعلًا عند طلب صفحة، لا أن يُبنى بديل عن خادم حقيقي.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-web-server-p02",
+   "kicker": "البداية",
+   "kicker_en": "Hello",
+   "title": "طلب وردّ",
+   "title_en": "Request, response",
+   "items": [
+    "العميل يطلب مسارًا",
+    "والخادم يردّ نصًّا",
+    "وكل شيء بعده تفصيل"
+   ],
+   "narration": "البداية طلب وردّ: العميل يطلب مسارًا، والخادم يردّ نصًّا. وكل ما يأتي بعده تفصيل في هذا الأساس، وهذا ما يجعله مفهومًا من أوّل سطر.",
+   "duration": 15.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-web-server-p03",
+   "kicker": "القيم",
+   "kicker_en": "Values",
+   "title": "من الصفحة إلى الخادم",
+   "title_en": "Page to server",
+   "items": [
+    "قيم تُرسل في الطلب",
+    "والخادم يقرأها",
+    "فالصفحة تصير حيّة"
+   ],
+   "narration": "بعد الردّ الثابت يأتي إرسال القيم: تُرسل في الطلب، ويقرأها الخادم، فتصير الصفحة حيّة. وهذه الخطوة هي ما يحوّل صفحة إلى تطبيق صغير.",
+   "duration": 14.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-web-server-p04",
+   "kicker": "الملفات",
+   "kicker_en": "Static files",
+   "title": "خدمة ما على القرص",
+   "title_en": "Serving the disk",
+   "items": [
+    "مسار يقابل ملفًّا",
+    "ونوع المحتوى يُعلن",
+    "والأمان يبدأ هنا"
+   ],
+   "narration": "خدمة الملفات الثابتة تعني أنّ مسارًا يقابل ملفًّا على القرص. وهنا يبدأ الأمان، لأنّ مسارًا غير محروس يمكن أن يقرأ ملفات لا يجب أن تُقرأ.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-web-server-p05",
+   "kicker": "الدلائل",
+   "kicker_en": "Directories",
+   "title": "سرد ما في المجلّد",
+   "title_en": "Listing",
+   "items": [
+    "مجلّد بلا ملفّ بداية",
+    "يُسرد محتواه",
+    "فالصفحة تُبنى"
+   ],
+   "narration": "سرد الدلائل يجعل مجلّدًا بلا ملفّ بداية يُعرض بمحتواه. وهو مريح في التطوير وخطر في الإنتاج، وهذا ما يقوله الفصل صراحةً.",
+   "duration": 14,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-web-server-p06",
+   "kicker": "CGI",
+   "kicker_en": "CGI",
+   "title": "تشغيل برنامج من طلب",
+   "title_en": "Running a program",
+   "items": [
+    "الطلب يُمرَّر لبرنامج",
+    "والباقي يُقرأ من مخرجه",
+    "فالصفحة تُحسب"
+   ],
+   "narration": "بروتوكول CGI يمرّر الطلب إلى برنامج ويقرأ الردّ من مخرجه. وبهذا تصير الصفحة محسوبة لا مخزّنة، وهذا هو أصل كل خادم تطبيقات قبل أن تُخترع الإطارات.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-web-server-p07",
+   "kicker": "الدرس",
+   "kicker_en": "The lesson",
+   "title": "الإطار يخفي هذا كلّه",
+   "title_en": "Frameworks hide it",
+   "items": [
+    "كل إطار يفعل هذا",
+    "ويضيف عليه",
+    "فمن يعرفه يفهم الإطار"
+   ],
+   "narration": "الدرس أنّ كل إطار ويب يفعل هذا ويضيف عليه: مسارات، ووسائط، وقوالب. ومن فهم الأساس يفهم الإطار، ومن لم يفهمه يظنّ أنّ الإطار يفعل سحرًا.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "500-lines-web-server-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أتممت الكتاب",
+   "title_en": "You finished the book",
+   "byline": "خادم ويب بسيط",
+   "url": "/book/500-lines/",
+   "note": "500 سطر أو أقل — Michael DiBernardo (CC BY 3.0) · الترجمة العربية · creativecommons.org/licenses/by/3.0",
+   "narration": "بهذا ينتهي الكتاب: اثنان وعشرون برنامجًا في خمسمئة سطر أو أقلّ، من التكامل المستمر إلى خادم ويب.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

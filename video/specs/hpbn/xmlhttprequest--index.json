@@ -1,0 +1,95 @@
+{
+  "id": "hpbn/xmlhttprequest--index",
+  "book": "hpbn",
+  "title": "XMLHttpRequest: طلبات الشبكة داخل المتصفح",
+  "head_left": "High Performance Browser Networking (الأداء العالي لشبكات المتصفح)",
+  "head_right": "Chapter 15 (الخامس عشر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hpbn-xmlhttprequest-p01",
+      "kicker": "النشأة",
+      "kicker_en": "The origin",
+      "title": "من متصفّح قديم",
+      "title_en": "From an old browser",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "ظهرت في متصفّح قديم",
+        "ثم صارت أساس AJAX",
+        "ولبنة في كل تطبيق"
+      ],
+      "narration": "ظهرت هذه الواجهة أولًا في متصفّح قديم، ثم صارت إحدى التقنيات التي تقوم عليها ثورة الويب غير المتزامن، ولبنة في كل تطبيق حديث.",
+      "duration": 15.2
+    },
+    {
+      "template": "section",
+      "id": "hpbn-xmlhttprequest-p02",
+      "kicker": "ما غيّرته",
+      "kicker_en": "What it changed",
+      "title": "البيانات بلا إعادة تحميل",
+      "title_en": "Data without a reload",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "جلب البيانات من الخادم",
+        "بلا فقدان حالة المستند",
+        "فبقيت الصفحة كما هي"
+      ],
+      "narration": "غيّرت كل شيء: أتاحت جلب البيانات من الخادم بشكل غير متزامن مع الحفاظ على حالة المستند في العميل.",
+      "duration": 12.1
+    },
+    {
+      "template": "section",
+      "id": "hpbn-xmlhttprequest-p03",
+      "kicker": "الحاجة",
+      "kicker_en": "The need",
+      "title": "تطبيق غني في المتصفّح",
+      "title_en": "A rich app in the browser",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "رغبة فريق تطبيق بريدي",
+        "في بناء تطبيق غني",
+        "دفعت هذه التقنية"
+      ],
+      "narration": "رغبة فريق تطبيق بريدي في بناء تطبيق غني شبيه بتطبيق سطح المكتب داخل المتصفّح هي ما دفع هذه التقنية إلى الوجود.",
+      "duration": 14.0
+    },
+    {
+      "template": "closing",
+      "id": "hpbn-xmlhttprequest-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الأحداث المرسلة من الخادم",
+      "title_en": "Server-Sent Events (SSE)",
+      "title_px": 88,
+      "byline": "الفصل السادس عشر · الأحداث المرسلة من الخادم",
+      "url": "/book/hpbn/server-sent-events-sse/index",
+      "note": "High Performance Browser Networking — Ilya Grigorik (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+      "narration": "بهذا ينتهي هذا الفصل. الفصل التالي عن الأحداث المرسلة من الخادم.",
+      "duration": 7.6
+    }
+  ],
+  "provenance": {
+    "page": "content/hpbn/xmlhttprequest--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text."
+  },
+  "version": 1
+}

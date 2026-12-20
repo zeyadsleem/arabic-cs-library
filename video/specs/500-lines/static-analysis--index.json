@@ -1,0 +1,153 @@
+{
+ "id": "500-lines/static-analysis",
+ "book": "500-lines",
+ "title": "Introduction (التحليل الساكن)",
+ "head_left": "Lines or Less (٥٠٠ سطر أو أقل)",
+ "head_right": "Introduction (التحليل الساكن)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/500-lines/static-analysis--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "500-lines-static-analysis-p01",
+   "kicker": "المشروع",
+   "kicker_en": "The project",
+   "title": "برنامج يقرأ برنامجًا",
+   "title_en": "Reading a program",
+   "items": [
+    "تحليل بلا تشغيل",
+    "يكشف أخطاء محتملة",
+    "قبل أن تُنفَّذ"
+   ],
+   "narration": "التحليل الساكن يقرأ البرنامج بلا تشغيله، ويكشف أخطاء محتملة قبل أن تُنفَّذ. وهذا هو الفرق بينه وبين الاختبار: لا يحتاج مدخلات، ولا يحتاج أن يقع الخطأ أصلًا.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-static-analysis-p02",
+   "kicker": "اللغة",
+   "kicker_en": "The language",
+   "title": "لغة صغيرة تُحلَّل",
+   "title_en": "A small language",
+   "items": [
+    "لغة مصمّمة للتحليل",
+    "بأنواع صريحة",
+    "فتصير القواعد واضحة"
+   ],
+   "narration": "المشروع يعمل على لغة صغيرة مصمّمة للتحليل بأنواع صريحة. وصغر اللغة مقصود: القواعد تُفهم كاملة، فتصير الأداة هي الموضوع لا اللغة.",
+   "duration": 14,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-static-analysis-p03",
+   "kicker": "الأنواع",
+   "kicker_en": "Types",
+   "title": "فحص المتغيّرات",
+   "title_en": "Checking variables",
+   "items": [
+    "كل متغيّر له نوع",
+    "والاستعمال يجب أن يطابق",
+    "وإلّا فالخطأ"
+   ],
+   "narration": "فحص الأنواع يتحقّق من أنّ كل استعمال للمتغيّر يطابق نوعه. وهو أشهر تحليل ساكن، وسببه أنّه يكشف خطأً يقع كثيرًا ويصعب تتبّعه عند التشغيل.",
+   "duration": 15.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-static-analysis-p04",
+   "kicker": "لماذا يهمّ",
+   "kicker_en": "Why it matters",
+   "title": "الخطأ قبل التشغيل",
+   "title_en": "Before running",
+   "items": [
+    "التشغيل يحتاج مدخلات",
+    "وقد لا يصل للخطأ",
+    "والتحليل يصل دائمًا"
+   ],
+   "narration": "التحليل يهمّ لأنّ التشغيل يحتاج مدخلات، وقد لا يصل إلى الحالة التي فيها الخطأ. والتحليل يمرّ على كل المسارات بلا مدخلات، وهذا ما لا يستطيعه اختبار مهما كثرت حالاته.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-static-analysis-p05",
+   "kicker": "المتغيّرات غير المستعملة",
+   "kicker_en": "Unused",
+   "title": "أخطاء لا تُسقط البرنامج",
+   "title_en": "Silent",
+   "items": [
+    "متغيّر لا يُقرأ",
+    "أو دالّة لا تُستدعى",
+    "فالخطأ صامت"
+   ],
+   "narration": "من التحليلات البسيطة البحث عن المتغيّرات غير المستعملة والدوال التي لا تُستدعى. وهي أخطاء لا تُسقط البرنامج، ولهذا تبقى سنوات، وهذا ما يجعل كشفها مكسبًا.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-static-analysis-p06",
+   "kicker": "الاستعمال",
+   "kicker_en": "Making it usable",
+   "title": "أداة تُستعمل",
+   "title_en": "A usable tool",
+   "items": [
+    "تشغيل من سطر الأوامر",
+    "وتقرير يُقرأ",
+    "فيدخل في البناء"
+   ],
+   "narration": "جعل التحليل قابلًا للاستعمال يعني تشغيله من سطر الأوامر وإخراج تقرير يُقرأ. وبهذا يدخل في البناء، والتحليل الذي لا يدخل البناء لا يُستعمل.",
+   "duration": 14.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-static-analysis-p07",
+   "kicker": "الدرس",
+   "kicker_en": "The lesson",
+   "title": "قواعد بسيطة وفائدة كبيرة",
+   "title_en": "Simple rules",
+   "items": [
+    "لا تحليل كامل",
+    "بل قواعد محدودة",
+    "تكشف أخطاء شائعة"
+   ],
+   "narration": "الدرس أنّ قواعد بسيطة تعطي فائدة كبيرة: لا حاجة إلى تحليل كامل، بل قواعد محدودة تكشف أخطاء شائعة. وهذا ما تفعله الأدوات الحقيقية، لا ما يوعد به الوصف النظري.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "500-lines-static-analysis-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "محرّك القوالب",
+   "title_en": "Introduction",
+   "byline": "",
+   "url": "/book/500-lines/template-engine/index/",
+   "note": "500 سطر أو أقل — Michael DiBernardo (CC BY 3.0) · الترجمة العربية · creativecommons.org/licenses/by/3.0",
+   "narration": "في الفصل القادم ننتقل إلى محرّك القوالب: كيف يُترجم نصّ فيه علامات إلى دالّة تعطي نصًّا.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

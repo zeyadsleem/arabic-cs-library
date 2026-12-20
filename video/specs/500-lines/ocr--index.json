@@ -1,0 +1,169 @@
+{
+ "id": "500-lines/ocr",
+ "book": "500-lines",
+ "title": "Introduction (التعرّف الضوئي على الحروف (OCR))",
+ "head_left": "Lines or Less (٥٠٠ سطر أو أقل)",
+ "head_right": "Introduction (التعرّف الضوئي على الحروف (OCR))",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/500-lines/ocr--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "500-lines-ocr-p01",
+   "kicker": "المشروع",
+   "kicker_en": "The project",
+   "title": "تعرّف على أرقام",
+   "title_en": "Reading digits",
+   "items": [
+    "صورة رقم مكتوب",
+    "والجواب أي رقم",
+    "بشبكة عصبية صغيرة"
+   ],
+   "narration": "المشروع يتعرّف على أرقام مكتوبة بخطّ اليد: تُعطى صورة، والجواب أي رقم فيها. والشبكة العصبية فيه صغيرة بما يكفي لتُقرأ كلّها، وهذا ما يجعله فصلًا تعليميًّا لا عرضًا.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-ocr-p02",
+   "kicker": "الذكاء الاصطناعي",
+   "kicker_en": "AI",
+   "title": "ما يعنيه هنا",
+   "title_en": "What it means here",
+   "items": [
+    "لا تعريف فلسفي",
+    "بل برنامج يتعلّم من أمثلة",
+    "فالتعلّم حساب"
+   ],
+   "narration": "الفصل لا يعطي تعريفًا فلسفيًّا للذكاء الاصطناعي، بل يعمل بمعناه العملي: برنامج يتعلّم من أمثلة بدل أن يُبرمج لكل حالة. وبهذا يصير التعلّم حسابًا لا لغزًا.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-ocr-p03",
+   "kicker": "الشبكة",
+   "kicker_en": "The network",
+   "title": "طبقات وأوزان",
+   "title_en": "Layers and weights",
+   "items": [
+    "مدخل ومخرج",
+    "وطبقة بينهما",
+    "وأوزان تُعدَّل"
+   ],
+   "narration": "الشبكة العصبية طبقات: مدخل ومخرج وطبقة بينهما، وأوزان تُعدَّل بالتدريب. وكل ما تفعله الشبكة حساب على هذه الأوزان، ولهذا يمكن أن تُقرأ في صفحة واحدة.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-ocr-p04",
+   "kicker": "التدريب",
+   "kicker_en": "Training",
+   "title": "من الخطأ إلى التعديل",
+   "title_en": "Error to change",
+   "items": [
+    "توقّع ثم مقارنة",
+    "ثم تعديل الأوزان",
+    "فتقلّ الأخطاء"
+   ],
+   "narration": "التدريب يعمل بدورة: تتوقّع الشبكة، وتُقارن بالجواب الصحيح، ثم تُعدَّل الأوزان قليلًا في اتجاه يقلّل الخطأ. وتكرار الدورة هو ما يجعل الشبكة تتحسّن بلا أن تُبرمج.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-ocr-p05",
+   "kicker": "القرارات",
+   "kicker_en": "Design decisions",
+   "title": "ما يُختار قبل الكتابة",
+   "title_en": "Chosen up front",
+   "items": [
+    "حجم الطبقة",
+    "ومعدّل التعلّم",
+    "وطريقة التمثيل"
+   ],
+   "narration": "قرارات التصميم تُتّخذ قبل الكتابة: حجم الطبقة، ومعدّل التعلّم، وكيف يُمثّل الرقم. وكل قرار منها يغيّر النتيجة، ولا قاعدة تحكمه غير التجربة.",
+   "duration": 14,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-ocr-p06",
+   "kicker": "الواجهة",
+   "kicker_en": "The interface",
+   "title": "من الصفحة إلى الشبكة",
+   "title_en": "Page to network",
+   "items": [
+    "رسم في المتصفّح",
+    "يُحوَّل إلى أرقام",
+    "ثم يُمرَّر للشبكة"
+   ],
+   "narration": "الواجهة تسمح بالرسم في المتصفّح، ثم يُحوَّل الرسم إلى أرقام تُمرَّر إلى الشبكة. والتحويل جزء من الفكرة لا ملحق بها، لأنّ الشبكة لا ترى إلّا أرقامًا.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-ocr-p07",
+   "kicker": "الحدود",
+   "kicker_en": "Limits",
+   "title": "ما لا تفعله",
+   "title_en": "What it cannot",
+   "items": [
+    "تتعرّف على ما دُرّبت عليه",
+    "وتخطئ في غيره",
+    "والحدّ معلن"
+   ],
+   "narration": "الشبكة تتعرّف على ما دُرّبت عليه وتخطئ في غيره، والحدّ معلن في الفصل. والاعتراف به يمنع القارئ من أن يتوقّع من نموذج صغير ما لا يعطيه.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-ocr-p08",
+   "kicker": "الدرس",
+   "kicker_en": "The lesson",
+   "title": "التعلّم من أمثلة",
+   "title_en": "From examples",
+   "items": [
+    "برمجة بالأمثلة",
+    "لا بالقواعد",
+    "والنتيجة تُقاس"
+   ],
+   "narration": "الدرس أنّ التعلّم برمجة بالأمثلة لا بالقواعد: تُعطى أمثلة فيُستخرج منها ما يصلح. والنتيجة تُقاس بنسبة صحيحة، لا بإحساس أنّها تعمل.",
+   "duration": 14,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "500-lines-ocr-p09",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "عدّاد خطوات في العالم الحقيقي",
+   "title_en": "A Perfect World",
+   "byline": "",
+   "url": "/book/500-lines/pedometer/index/",
+   "note": "500 سطر أو أقل — Michael DiBernardo (CC BY 3.0) · الترجمة العربية · creativecommons.org/licenses/by/3.0",
+   "narration": "في الفصل القادم ننتقل إلى عدّاد خطوات: كيف يُستخرج معنى من إشارة مقياس تسارع.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

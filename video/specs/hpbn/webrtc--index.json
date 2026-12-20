@@ -1,0 +1,95 @@
+{
+  "id": "hpbn/webrtc--index",
+  "book": "hpbn",
+  "title": "WebRTC: الاتصال الفوري داخل المتصفح",
+  "head_left": "High Performance Browser Networking (الأداء العالي لشبكات المتصفح)",
+  "head_right": "Chapter 18 (الثامن عشر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hpbn-webrtc-p01",
+      "kicker": "التعريف",
+      "kicker_en": "The definition",
+      "title": "معايير وبروتوكولات",
+      "title_en": "Standards and protocols",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "مجموعة معايير",
+        "وبروتوكولات",
+        "وواجهات JavaScript"
+      ],
+      "narration": "الاتصال الفوري عبر الويب مجموعة من المعايير والبروتوكولات وواجهات JavaScript البرمجية، يتيح تجميعها تبادل الصوت والفيديو والبيانات بين المتصفحات.",
+      "duration": 12.7
+    },
+    {
+      "template": "section",
+      "id": "hpbn-webrtc-p02",
+      "kicker": "المبدأ",
+      "kicker_en": "The principle",
+      "title": "من نظير إلى نظير",
+      "title_en": "Peer to peer",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "بلا إضافات طرف ثالث",
+        "وبلا برامج خاصة",
+        "فيتصل النظيران مباشرة"
+      ],
+      "narration": "بدلًا من الاعتماد على إضافات طرف ثالث أو برامج خاصة، يحوّل الاتصال الفوري إلى ميزة قياسية يستطيع أي تطبيق ويب الاستفادة منها.",
+      "duration": 14.6
+    },
+    {
+      "template": "section",
+      "id": "hpbn-webrtc-p03",
+      "kicker": "المتطلبات",
+      "kicker_en": "The requirements",
+      "title": "وظائف جديدة داخل المتصفح",
+      "title_en": "New browser machinery",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "معالجة الصوت والفيديو",
+        "وشبكة وتشفير",
+        "وإدارة جلسات"
+      ],
+      "narration": "تقديم تطبيقات فورية غنية يتطلّب قدرًا كبيرًا من الوظائف الجديدة داخل المتصفّح: معالجة الصوت والفيديو، والشبكة، والتشفير، وإدارة الجلسات.",
+      "duration": 12.7
+    },
+    {
+      "template": "closing",
+      "id": "hpbn-webrtc-p04",
+      "eyebrow": "الخاتمة",
+      "eyebrow_en": "The end",
+      "title": "أتممت الكتاب",
+      "title_en": "You finished the book",
+      "title_px": 100,
+      "byline": "الأداء العالي لشبكات المتصفح",
+      "url": "/book/hpbn/",
+      "note": "High Performance Browser Networking — Ilya Grigorik (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+      "narration": "بهذا ينتهي الكتاب: من زمن الانتقال وعرض النطاق إلى النقل والتشفير، ثم الشبكات اللاسلكية والمحمولة، ثم البروتوكولات ووسائل النقل في المتصفّح.",
+      "duration": 14.0
+    }
+  ],
+  "provenance": {
+    "page": "content/hpbn/webrtc--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text."
+  },
+  "version": 1
+}

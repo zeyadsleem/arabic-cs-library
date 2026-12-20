@@ -1,0 +1,95 @@
+{
+  "id": "hpbn/http2--index",
+  "book": "hpbn",
+  "title": "HTTP/2: بروتوكول HTTP الثاني",
+  "head_left": "High Performance Browser Networking (الأداء العالي لشبكات المتصفح)",
+  "head_right": "Chapter 12 (الثاني عشر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hpbn-http2-p01",
+      "kicker": "الوعد",
+      "kicker_en": "The promise",
+      "title": "أسرع وأبسط وأمتان",
+      "title_en": "Faster, simpler, sturdier",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "مزيج نادر",
+        "أسرع وأبسط",
+        "وأكثر متانة"
+      ],
+      "narration": "الإصدار الثاني يجعل التطبيقات أسرع وأبسط وأكثر متانة، وهو مزيج نادر، ويتيح إلغاء حلول التفافية كنا ننفّذها في التطبيق.",
+      "duration": 12.7
+    },
+    {
+      "template": "section",
+      "id": "hpbn-http2-p02",
+      "kicker": "النقل",
+      "kicker_en": "The shift",
+      "title": "الحل في طبقة النقل",
+      "title_en": "Solved in transport",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الحلول الالتفافية كانت في التطبيق",
+        "فتنتقل إلى طبقة النقل",
+        "فتُنظَّف الشيفرة"
+      ],
+      "narration": "المشكلات التي كنا نحلّها في التطبيق تُعالج الآن في طبقة النقل نفسها، فتنتقل المسؤولية إلى الموضع الصحيح.",
+      "duration": 11.4
+    },
+    {
+      "template": "section",
+      "id": "hpbn-http2-p03",
+      "kicker": "الأهداف",
+      "kicker_en": "The goals",
+      "title": "ثلاثة أهداف",
+      "title_en": "Three goals",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "تقليل زمن الاستجابة",
+        "وضغط الحقول",
+        "وأولوية الطلبات ودفع الخادم"
+      ],
+      "narration": "أهدافه الرئيسية ثلاثة: تقليل زمن الاستجابة بمضاعفة الطلبات والاستجابات، وتقليل الحمل الزائد بضغط الحقول، وإضافة أولوية الطلبات ودفع الخادم.",
+      "duration": 12.7
+    },
+    {
+      "template": "closing",
+      "id": "hpbn-http2-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تحسين تسليم التطبيقات",
+      "title_en": "Optimizing Application Delivery",
+      "title_px": 88,
+      "byline": "الفصل الثالث عشر · تحسين تسليم التطبيقات",
+      "url": "/book/hpbn/optimizing-application-delivery/index",
+      "note": "High Performance Browser Networking — Ilya Grigorik (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+      "narration": "بهذا ينتهي هذا الفصل. الفصل التالي عن تحسين تسليم التطبيقات.",
+      "duration": 7.0
+    }
+  ],
+  "provenance": {
+    "page": "content/hpbn/http2--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text."
+  },
+  "version": 1
+}

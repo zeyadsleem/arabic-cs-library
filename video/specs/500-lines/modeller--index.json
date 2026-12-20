@@ -1,0 +1,169 @@
+{
+ "id": "500-lines/modeller",
+ "book": "500-lines",
+ "title": "Introduction (مصمّم ثلاثي الأبعاد)",
+ "head_left": "Lines or Less (٥٠٠ سطر أو أقل)",
+ "head_right": "Introduction (مصمّم ثلاثي الأبعاد)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/500-lines/modeller--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "500-lines-modeller-p01",
+   "kicker": "المشروع",
+   "kicker_en": "The project",
+   "title": "مصمّم ثلاثي الأبعاد",
+   "title_en": "A 3D modeller",
+   "items": [
+    "أشياء في فضاء",
+    "ونقاط ومتجهات",
+    "وعرض يوجّه التصميم"
+   ],
+   "narration": "المشروع مصمّم ثلاثي الأبعاد: أشياء في فضاء، تُبنى من نقاط ومتجهات، وتُعرض على الشاشة. والعرض ليس زينة بل دليل، لأنّ ما لا يُرى لا يمكن أن يُصمَّم.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-modeller-p02",
+   "kicker": "العرض",
+   "kicker_en": "Rendering",
+   "title": "الدليل على الصواب",
+   "title_en": "Proof of correctness",
+   "items": [
+    "كل تغيير يظهر",
+    "والخطأ يُرى فورًا",
+    "فالاختبار بصريّ"
+   ],
+   "narration": "العرض دليل على الصواب: كل تغيير يظهر على الشاشة، والخطأ يُرى فورًا. وبهذا يكون الاختبار بصريًّا لا نظريًّا، وهذا ما يجعل التعلّم أسرع.",
+   "duration": 14.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-modeller-p03",
+   "kicker": "الإحداثيات",
+   "kicker_en": "Coordinates",
+   "title": "أين يوجد الشيء",
+   "title_en": "Where things are",
+   "items": [
+    "فضاء عالم وفضاء شاشة",
+    "وتحويل بينهما",
+    "وكل عرض يحتاجه"
+   ],
+   "narration": "الإحداثيات تحتاج فضاءين: فضاء عالم تُوصف فيه الأشياء، وفضاء شاشة تُرسم عليه. والتحويل بينهما يحدث في كل إطار، وهذا ما يجعل المصفوفات ضرورية لا اختيارية.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-modeller-p04",
+   "kicker": "النقاط والمتجهات",
+   "kicker_en": "Points and vectors",
+   "title": "موضع واتجاه",
+   "title_en": "Place and direction",
+   "items": [
+    "النقطة موضع",
+    "والمتجه اتجاه وطول",
+    "والاثنان يُكتبان بالشكل نفسه"
+   ],
+   "narration": "النقطة موضع، والمتجه اتجاه وطول، والاثنان يُكتبان بالشكل نفسه. والفرق بينهما في المعنى لا في التمثيل، وهذا ما يجعل كتابة العمليات دقيقة وصعبة في الوقت نفسه.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-modeller-p05",
+   "kicker": "المصفوفات",
+   "kicker_en": "Matrices",
+   "title": "تحويل في سطر",
+   "title_en": "A transform",
+   "items": [
+    "دوران وتحجيم ونقل",
+    "في عملية واحدة",
+    "فالعرض يصير ممكنًا"
+   ],
+   "narration": "المصفوفات تجمع الدوران والتحجيم والنقل في عملية واحدة. وبهذا يُحوَّل الجسم كلّه بسطر لا بحلقة على نقاطه، وهذا ما يجعل العرض ممكنًا في الزمن الحقيقي.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-modeller-p06",
+   "kicker": "الواجهة",
+   "kicker_en": "The interface",
+   "title": "أدوات لا تشغل الفكر",
+   "title_en": "Tools out of the way",
+   "items": [
+    "اختيار وتحريك",
+    "وقوائم واضحة",
+    "فالانتباه للمجسّم"
+   ],
+   "narration": "تبقى واجهة المصمّم خارج الطريق: اختيار وتحريك وقوائم واضحة. وكل ما يشغل الانتباه عن المجسّم يُحذف، وهذا قرار تصميم لا تفصيل في الشيفرة.",
+   "duration": 14.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-modeller-p07",
+   "kicker": "البنية",
+   "kicker_en": "Structure",
+   "title": "كائن لكل شيء",
+   "title_en": "An object each",
+   "items": [
+    "المشهد يحمل أجسامًا",
+    "وكل جسم نقاطه",
+    "والمحرّك يعرضها"
+   ],
+   "narration": "البنية كائن لكل شيء: المشهد يحمل أجسامًا، وكل جسم نقاطه، والمحرّك يعرضها. وبهذا يمكن أن يُضاف نوع جديد من الأجسام بلا تعديل في المحرّك.",
+   "duration": 15.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "500-lines-modeller-p08",
+   "kicker": "الدرس",
+   "kicker_en": "The lesson",
+   "title": "الرياضيات أداة يومية",
+   "title_en": "Maths daily",
+   "items": [
+    "لا خلفية نظرية عميقة",
+    "بل عمليات قليلة",
+    "تُستعمل كثيرًا"
+   ],
+   "narration": "الدرس أنّ الرياضيات هنا أداة يومية لا نظرية عميقة: عمليات قليلة على نقاط ومتجهات ومصفوفات، تُستعمل كثيرًا. ومن يتقنها يبني ما يشاء، ومن يخافها لا يبدأ.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "500-lines-modeller-p09",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "نموذج كائنات بسيط",
+   "title_en": "Introduction",
+   "byline": "",
+   "url": "/book/500-lines/objmodel/index/",
+   "note": "500 سطر أو أقل — Michael DiBernardo (CC BY 3.0) · الترجمة العربية · creativecommons.org/licenses/by/3.0",
+   "narration": "في الفصل القادم ننتقل إلى نموذج كائنات بسيط: كيف تعمل الأصناف والدوال في لغة ديناميكية.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}
