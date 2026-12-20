@@ -27,17 +27,6 @@
 # They fall as the specs are written; on 16 Dec four reconstructed specs took this list
 # from 56 to 52, and the rise that preceded them is the thing the rule above prevents.
 /book/better-auth/getting-started/index/
-/book/database-foundations/model-conceptueel-oefeningen/index/
-/book/database-foundations/model-conceptueel/index/
-/book/database-foundations/model-data/index/
-/book/database-foundations/sql-csv/index/
-/book/database-foundations/sql-eenopveel/index/
-/book/database-foundations/sql-groupby-having/index/
-/book/database-foundations/sql-innerjoin/index/
-/book/database-foundations/sql-limit/index/
-/book/database-foundations/sql-orderby/index/
-/book/database-foundations/sql-select/index/
-/book/database-foundations/sql-where/index/
 /book/kinney/full-stack-typescript/index/
 /book/mathematics-for-cs/ch02-well-ordering/sec-well-ordering-proofs/
 /book/mathematics-for-cs/ch16-generating-functions/sec-formal-power-series/
