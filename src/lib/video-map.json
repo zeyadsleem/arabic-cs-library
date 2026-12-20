@@ -11,7 +11,7 @@
       "added": "2026-12-12"
     },
     "/book/ahastack/astro/index/": {
-      "label": "الفيديو الأول · Astro (إطار عمل الواجهات)",
+      "label": "الفيديو الأول · Astro",
       "src": "https://archive.org/download/arabic-cs-library-videos/ahastack-astro--index-v2.mp4",
       "poster": "/media/ahastack/astro--index-poster.jpg",
       "captions": "/media/ahastack/astro--index.ar.vtt",
@@ -2166,7 +2166,7 @@
       "added": "2026-12-12"
     },
     "/book/hono/api/exception/": {
-      "label": "الفيديو الثامن والعشرون · HTTPException (استثناء HTTP)",
+      "label": "الفيديو الثامن والعشرون · HTTPException",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--api--exception.mp4",
       "poster": "/media/hono/api--exception-poster.jpg",
       "captions": "/media/hono/api--exception.ar.vtt",
@@ -2236,7 +2236,7 @@
       "added": "2026-12-14"
     },
     "/book/hono/getting-started/ali-function-compute/": {
-      "label": "الفيديو الخامس والثلاثون · Alibaba Cloud Function Compute (الدوال السحابية على علي بابا كلاود)",
+      "label": "الفيديو الخامس والثلاثون · Alibaba Cloud Function Compute",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--getting-started--ali-function-compute-v2.mp4",
       "poster": "/media/hono/getting-started--ali-function-compute-poster.jpg",
       "captions": "/media/hono/getting-started--ali-function-compute.ar.vtt",
@@ -2277,7 +2277,7 @@
       "added": "2026-12-14"
     },
     "/book/hono/getting-started/netlify/": {
-      "label": "الفيديو التاسع عشر · Netlify (منصّة نشر الواجهات)",
+      "label": "الفيديو التاسع عشر · Netlify",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--getting-started--netlify.mp4",
       "poster": "/media/hono/getting-started--netlify-poster.jpg",
       "captions": "/media/hono/getting-started--netlify.ar.vtt",
@@ -2287,7 +2287,7 @@
       "added": "2026-12-14"
     },
     "/book/hono/getting-started/vercel/": {
-      "label": "الفيديو الحادي والعشرون · Vercel (منصّة نشر الواجهات)",
+      "label": "الفيديو الحادي والعشرون · Vercel",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--getting-started--vercel-v2.mp4",
       "poster": "/media/hono/getting-started--vercel-poster.jpg",
       "captions": "/media/hono/getting-started--vercel.ar.vtt",
@@ -4832,7 +4832,7 @@
       "added": "2026-12-14"
     },
     "/book/ostep/dialogue-virtualization/index/": {
-      "label": "الفصل 3: حوار: الافتراضية",
+      "label": "الفصل الثالث · حوار: الافتراضية",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/ostep--dialogue-virtualization--index.mp4",
       "poster": "/media/ostep/ostep--dialogue-virtualization--index-poster.jpg",
       "captions": "/media/ostep/ostep--dialogue-virtualization--index.ar.vtt",
@@ -4972,7 +4972,7 @@
       "added": "2026-12-14"
     },
     "/book/ostep/file-lfs/index/": {
-      "label": "الفيديو الثالث والأربعون · نظم الملفات ذات البنية السجلية",
+      "label": "الفصل الثالث والأربعون · نظم الملفات ذات البنية السجلية",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/ostep--file-lfs--index-v2.mp4",
       "poster": "/media/ostep/file-lfs--index-poster.jpg",
       "captions": "/media/ostep/file-lfs--index.ar.vtt",
@@ -4992,7 +4992,7 @@
       "added": "2026-12-14"
     },
     "/book/ostep/file-ssd/index/": {
-      "label": "الفيديو الرابع والأربعون · أقراص الحالة الصلبة القائمة على الذاكرة الوميضية",
+      "label": "الفصل الرابع والأربعون · أقراص الحالة الصلبة القائمة على الذاكرة الوميضية",
       "src": "https://archive.org/download/arabic-cs-library-videos/ostep--file-ssd--index.mp4",
       "poster": "/media/ostep/file-ssd--index-poster.jpg",
       "captions": "/media/ostep/file-ssd--index.ar.vtt",
@@ -5082,7 +5082,7 @@
       "added": "2026-12-14"
     },
     "/book/ostep/security-distributed/index/": {
-      "label": "الفيديو السابع والخمسون · أمن الأنظمة الموزّعة",
+      "label": "الفصل السابع والخمسون · أمن الأنظمة الموزّعة",
       "src": "https://archive.org/download/arabic-cs-library-videos/ostep--security-distributed--index.mp4",
       "poster": "/media/ostep/security-distributed--index-poster.jpg",
       "duration": "2:52",
@@ -5252,7 +5252,7 @@
       "added": "2026-12-13"
     },
     "/book/ostep/vm-intro/index/": {
-      "label": "الفيديو الثالث عشر · التجريد: فضاءات العناوين",
+      "label": "الفصل الثالث عشر · التجريد: فضاءات العناوين",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/ostep--vm-intro--index-v2.mp4",
       "poster": "/media/ostep/vm-intro--index-poster.jpg",
       "captions": "/media/ostep/vm-intro--index.ar.vtt",
@@ -6942,7 +6942,7 @@
       "added": "2026-12-20"
     },
     "/book/kinney/openclaw/skills-and-clawhub/": {
-      "label": "الفيديو الرابع والأربعون · المهارات وClawHub",
+      "label": "الفيديو الرابع والأربعون · المهارات و ClawHub",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--openclaw--skills-and-clawhub.mp4",
       "poster": "/media/kinney/openclaw--skills-and-clawhub-poster.jpg",
       "captions": "/media/kinney/openclaw--skills-and-clawhub.ar.vtt",

@@ -247,13 +247,13 @@ def plan(spec_path, manifest, order, licences, deeds):
         numbered = bool(re.match(r"^(ch)?[0-9]", nxt_ch or "")) or bool(
             re.match(r"^[0-9]", manifest.get((book, nxt_ch, dest_slug)) or ""))
         if numbered:
-            byline = "الفصل التالي"
+            byline = "الفصل التالي · %s" % arabic
             if opens:
                 narration = "في الفصل التالي %s: %s." % (arabic, "، ".join(opens))
             else:
                 narration = "في الفصل التالي %s." % arabic
         else:
-            byline = "التالي"
+            byline = "التالي · %s" % arabic
             narration = "في الصفحة التالية %s." % arabic
         url = "/book/%s/%s/%s/" % (book, nxt_ch, dest_slug)
     else:
@@ -270,8 +270,7 @@ def plan(spec_path, manifest, order, licences, deeds):
             # read from the map, so the card and the row cannot name the page two ways.
             # A destination with no row yet falls back to the bare number, which is the
             # terse form that made six cards disagree with six rows on 19 Dec.
-            byline = row_label("/book/%s/%s/%s/" % (book, chapter, nxt)) or \
-                "القسم %s" % number.translate(DIGITS).replace(".", "٫")
+            byline = row_label("/book/%s/%s/%s/" % (book, chapter, nxt)) or arabic
             narration = "في الصفحة التالية %s." % arabic
         else:
             # A destination with no section number in its title - an index page, or a
@@ -309,7 +308,7 @@ def plan(spec_path, manifest, order, licences, deeds):
         "byline": byline,
         # The label already names the destination, so the card must not print the name
         # twice: the renderer drops the headline and gives the byline the headline size.
-        "byline_carries_name": bool(row_label(url)) and arabic and arabic in byline,
+        "byline_carries_name": bool(arabic) and arabic in byline,
         "url": url,
         "note": credit_line(licences[book], deeds)[0],
         "narration": narration,

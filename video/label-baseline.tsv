@@ -147,7 +147,6 @@ ostep/cpu-mechanisms--index#ostep-cpu-mechanisms-p11	/book/ostep/cpu-sched/index
 ostep/cpu-sched--index#ostep-cpu-sched-p11	/book/ostep/cpu-sched-mlfq/index/
 ostep/cpu-sched-lottery--index#ostep-cpu-sched-lottery-p11	/book/ostep/cpu-sched-multi/index/
 ostep/cpu-sched-mlfq--index#ostep-cpu-sched-mlfq-p11	/book/ostep/cpu-sched-lottery/index/
-ostep/cpu-sched-multi--index#ostep-cpu-sched-multi-p11	/book/ostep/vm-intro/index/
 ostep/dialogue-concurrency#ostep-25-p07	/book/ostep/threads-intro/index/
 ostep/dialogue-distribution#ostep-47-p07	/book/ostep/dist-intro/index/
 ostep/dialogue-persistence#ostep-35-p08	/book/ostep/file-devices/index/
@@ -194,7 +193,6 @@ pgexercises/joins--index#pgx-j-p11	/book/pgexercises/aggregates/index/
 pgexercises/recursive--index#pgx-r-p10	/book/pgexercises/date/index/
 pgexercises/updates--index#pgx-u-p10	/book/pgexercises/recursive/index/
 sicp/3-4-concurrency#sicp-3-4-p12	/book/sicp/c3-modularity-objects-and-state/3-5/
-use-the-index-luke/sql-where-clause-obfuscation-math#use-the-index-luke-sql-where-clause-obfuscation-math-p07	/book/use-the-index-luke/sql-testing-scalability/index/
 use-the-index-luke/sql-where-clause-searching-for-ranges#use-the-index-luke-sql-where-clause-searching-for-ranges-p07	/book/use-the-index-luke/sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates/index/
 sql-mystery/walkthrough#sql-mystery-walkthrough-p09	/book/sql-mystery/index/index/
 pgexercises/date--index#pgx-d-p10	/book/pgexercises/arrays/index/
@@ -226,5 +224,3 @@ kinney/ai-development--index#kinney-ai-development--index-p05	/book/kinney/ai-de
 # destination row carried before it moved to the page's own title. The film cannot move
 # without a re-cut, so each is a re-cut queue entry, not a decision that the old wording was
 # right.
-backend-first-principles/concurrency--race-conditions#backend-first-principles-concurrency-race-p08	/book/backend-first-principles/object-storage/index/
-backend-first-principles/openapi--contract-in-ci#backend-first-principles-openapi-ci-p10	/book/backend-first-principles/webhooks/index/

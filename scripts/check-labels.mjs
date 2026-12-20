@@ -128,6 +128,19 @@ function namesSame(a, b) {
 export function classifyCard(byline, label, pageHeading) {
   const text = String(byline || '').trim();
   if (text === label) return { kind: 'match' };
+  // A card that steps to the next section is a legitimate kind, not a defect: a
+  // chapter's last card points at the next chapter's opening and a section's last card
+  // at the next section. Its chrome is "القسم التالي", which CHROME below does not
+  // know, so it used to arrive as "neither" and be counted as a defect. The shape is
+  // read here, before chrome, and judged on the name it steps to: the destination's own
+  // label or the page's own heading. main, 20 Dec 2026.
+  const step = text.match(/^(?:القسم التالي|الفصل التالي|التالي)\s*·\s*(.+)$/);
+  if (step) {
+    const target = step[1].trim();
+    if (target === nameOf(label)) return { kind: 'match' };
+    if (pageHeading && namesSame(target, pageHeading)) return { kind: 'match' };
+    return { kind: 'neither', why: 'steps to the next section, but not to this page' };
+  }
   const name = nameOf(text);
   const chrome = text.match(CHROME);
   if (chrome) {
