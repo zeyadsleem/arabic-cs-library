@@ -1,5 +1,5 @@
 ---
-title: "OpenPGP وGPG"
+title: "OpenPGP و GPG"
 lang: ar
 source: https://www.crypto101.io/
 ---

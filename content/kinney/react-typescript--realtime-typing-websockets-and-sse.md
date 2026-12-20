@@ -1,5 +1,5 @@
 ---
-title: "Realtime Typing Websockets And Sse (التحويل في الزمن الحقيقي عبر WebSocket وSSE)"
+title: "Realtime Typing Websockets And Sse (التحويل في الزمن الحقيقي عبر WebSocket و SSE)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/realtime-typing-websockets-and-sse"
 ---

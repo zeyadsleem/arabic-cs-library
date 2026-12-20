@@ -1,5 +1,5 @@
 ---
-title: "13.5 Returning to K5 and K3,3 (العودة إلى K5 وK3,3)"
+title: "13.5 Returning to K5 and K3,3 (العودة إلى K5 و K3,3)"
 lang: ar
 source: https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
 ---

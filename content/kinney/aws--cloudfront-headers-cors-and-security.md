@@ -1,5 +1,5 @@
 ---
-title: "Headers, CORS, and Security Policies (الترويسات وCORS وسياسات الأمان)"
+title: "Headers, CORS, and Security Policies (الترويسات و CORS وسياسات الأمان)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/cloudfront-headers-cors-and-security"
 ---

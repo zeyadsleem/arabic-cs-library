@@ -259,7 +259,7 @@
   },
   {
     "id": "flowcontrol",
-    "title": "Flow control statements: for, if, else, switch and defer (تعليمات التحكم في التدفق: for وif وelse وswitch وتأجيل التنفيذ)",
+    "title": "Flow control statements: for, if, else, switch and defer (تعليمات التحكم في التدفق: for وif و else وswitch وتأجيل التنفيذ)",
     "description": "تعلّم كيف تتحكم في تدفق شيفرتك باستخدام الشروط والحلقات وتعليمات switch وتأجيل التنفيذ.",
     "pages": [
       {
@@ -335,8 +335,8 @@
         ]
       },
       {
-        "title": "If and else (if وelse)",
-        "translation": "\n  <h2 id=\"lesson-title\">If and else (if وelse)</h2>\n  \n  \n  <p>\n    الـ variables (المتغيرات) المُصرَّح عنها داخل الـ statement (التعليمة) القصيرة في <code>if</code> متاحة أيضًا داخل أيٍّ\n\n\n    من كتل <code>else</code>.\n  </p>\n  \n\n  \n  <p>\n    (يُرجع كلا استدعاءَي <code>pow</code> نتيجته قبل أن يبدأ استدعاء <code>fmt.Println</code>\n\n\n    في <code>main</code>.)\n  </p>\n  \n\n\t\n\t\t\n\t\n\n",
+        "title": "If and else (if و else)",
+        "translation": "\n  <h2 id=\"lesson-title\">If and else (if و else)</h2>\n  \n  \n  <p>\n    الـ variables (المتغيرات) المُصرَّح عنها داخل الـ statement (التعليمة) القصيرة في <code>if</code> متاحة أيضًا داخل أيٍّ\n\n\n    من كتل <code>else</code>.\n  </p>\n  \n\n  \n  <p>\n    (يُرجع كلا استدعاءَي <code>pow</code> نتيجته قبل أن يبدأ استدعاء <code>fmt.Println</code>\n\n\n    في <code>main</code>.)\n  </p>\n  \n\n\t\n\t\t\n\t\n\n",
         "originalTitle": "If and else",
         "original": "\n  <h2>If and else</h2>\n  \n  \n  <p>\n    Variables declared inside an <code>if</code> short statement are also available inside any\n\n\n    of the <code>else</code> blocks.\n  </p>\n  \n\n  \n  <p>\n    (Both calls to <code>pow</code> return their results before the call to <code>fmt.Println</code>\n\n\n    in <code>main</code> begins.)\n  </p>\n  \n\n\t\n\t\t\n\t\n\n",
         "files": [

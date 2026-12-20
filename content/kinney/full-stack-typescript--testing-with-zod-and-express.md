@@ -1,5 +1,5 @@
 ---
-title: "Testing with Zod and Express (الاختبار مع Zod وExpress)"
+title: "Testing with Zod and Express (الاختبار مع Zod و Express)"
 lang: ar
 source: "https://stevekinney.com/courses/full-stack-typescript/testing-with-zod-and-express"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "37 Recently removed or moved libraries (Graphics, Bigarray, Num, LablTk) (المكتبات المُزالة أو المنقولة حديثًا (Graphics وBigarray وNum وLablTk))"
+title: "37 Recently removed or moved libraries (Graphics, Bigarray, Num, LablTk) (المكتبات المُزالة أو المنقولة حديثًا (Graphics و Bigarray و Num و LablTk))"
 lang: ar
 source: https://ocaml.org/manual/5.5/
 ---

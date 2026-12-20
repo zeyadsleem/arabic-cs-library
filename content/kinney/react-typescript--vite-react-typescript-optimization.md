@@ -1,5 +1,5 @@
 ---
-title: "Vite + React TypeScript Optimization (تحسين Vite مع React وTypeScript)"
+title: "Vite + React TypeScript Optimization (تحسين Vite مع React و TypeScript)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/vite-react-typescript-optimization"
 ---

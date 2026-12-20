@@ -1,5 +1,5 @@
 ---
-title: "MCP in Claude Code and Cursor (MCP في Claude Code وCursor)"
+title: "MCP in Claude Code and Cursor (MCP في Claude Code و Cursor)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development/mcp-for-claude-code-and-cursor"
 ---

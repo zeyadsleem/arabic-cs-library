@@ -1,5 +1,5 @@
 ---
-title: "Edge, SSR, and Hydration Payload Types (الحوافّ، وSSR، وأنواع حمولات الترطيب)"
+title: "Edge, SSR, and Hydration Payload Types (الحوافّ، و SSR، وأنواع حمولات الترطيب)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/edge-ssr-hydration"
 ---

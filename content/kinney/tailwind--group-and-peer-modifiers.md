@@ -1,5 +1,5 @@
 ---
-title: "Group and Peer Modifiers (معدِّلات group وpeer)"
+title: "Group and Peer Modifiers (معدِّلات group و peer)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/group-and-peer-modifiers"
 ---

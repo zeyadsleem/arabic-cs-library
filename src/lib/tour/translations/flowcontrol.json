@@ -1,5 +1,5 @@
 {
-  "Title": "Flow control statements: for, if, else, switch and defer (تعليمات التحكم في التدفق: for وif وelse وswitch وتأجيل التنفيذ)",
+  "Title": "Flow control statements: for, if, else, switch and defer (تعليمات التحكم في التدفق: for وif و else وswitch وتأجيل التنفيذ)",
   "Description": "تعلّم كيف تتحكم في تدفق شيفرتك باستخدام الشروط والحلقات وتعليمات switch وتأجيل التنفيذ.",
   "Pages": [
     {
@@ -27,8 +27,8 @@
       "Content": "\n  <h2>If with a short statement (if مع تعليمة قصيرة)</h2>\n  \n  \n  <p>\n    مثل <code>for</code>، يمكن أن تبدأ الـ statement (التعليمة) <code>if</code> بـ statement قصيرة تُنفَّذ قبل الشرط.\n  </p>\n  \n\n  \n  <p>\n    لا تبقى الـ variables (المتغيرات) المُصرَّح عنها بواسطة هذه الـ statement ضمن النطاق إلا حتى نهاية <code>if</code>.\n  </p>\n  \n\n  \n  <p>\n    (جرّب استخدام <code>v</code> في الـ statement <code>return</code> الأخيرة.)\n  </p>\n  \n\n\t\n\t\t\n\t\n\n"
     },
     {
-      "Title": "If and else (if وelse)",
-      "Content": "\n  <h2>If and else (if وelse)</h2>\n  \n  \n  <p>\n    الـ variables (المتغيرات) المُصرَّح عنها داخل الـ statement (التعليمة) القصيرة في <code>if</code> متاحة أيضًا داخل أيٍّ\n\n\n    من كتل <code>else</code>.\n  </p>\n  \n\n  \n  <p>\n    (يُرجع كلا استدعاءَي <code>pow</code> نتيجته قبل أن يبدأ استدعاء <code>fmt.Println</code>\n\n\n    في <code>main</code>.)\n  </p>\n  \n\n\t\n\t\t\n\t\n\n"
+      "Title": "If and else (if و else)",
+      "Content": "\n  <h2>If and else (if و else)</h2>\n  \n  \n  <p>\n    الـ variables (المتغيرات) المُصرَّح عنها داخل الـ statement (التعليمة) القصيرة في <code>if</code> متاحة أيضًا داخل أيٍّ\n\n\n    من كتل <code>else</code>.\n  </p>\n  \n\n  \n  <p>\n    (يُرجع كلا استدعاءَي <code>pow</code> نتيجته قبل أن يبدأ استدعاء <code>fmt.Println</code>\n\n\n    في <code>main</code>.)\n  </p>\n  \n\n\t\n\t\t\n\t\n\n"
     },
     {
       "Title": "Exercise: Loops and Functions (تمرين: الحلقات والدوال)",

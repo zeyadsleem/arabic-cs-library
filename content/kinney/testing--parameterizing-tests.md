@@ -1,5 +1,5 @@
 ---
-title: "Generating Tests with test.each and describe.each (توليد الاختبارات باستخدام test.each وdescribe.each)"
+title: "Generating Tests with test.each and describe.each (توليد الاختبارات باستخدام test.each و describe.each)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/parameterizing-tests"
 ---

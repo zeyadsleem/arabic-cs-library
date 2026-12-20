@@ -1,5 +1,5 @@
 ---
-title: "SSL وTLS"
+title: "SSL و TLS"
 lang: ar
 source: https://www.crypto101.io/
 ---

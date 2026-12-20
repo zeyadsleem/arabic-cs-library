@@ -1,6 +1,6 @@
 ---
 slug: version-control
-title: "التحكم في الإصدارات وGit"
+title: "التحكم في الإصدارات و Git"
 titleEn: "Version Control (Git)"
 edition: "2026"
 date: 2026-01-16

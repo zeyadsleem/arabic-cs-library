@@ -92,7 +92,7 @@
         },
         {
           "slug": "mcp-for-claude-code-and-cursor",
-          "title": "MCP in Claude Code and Cursor (MCP في Claude Code وCursor)",
+          "title": "MCP in Claude Code and Cursor (MCP في Claude Code و Cursor)",
           "order": 17
         },
         {
@@ -541,7 +541,7 @@
         },
         {
           "slug": "cloudfront-headers-cors-and-security",
-          "title": "Headers, CORS, and Security Policies (الترويسات وCORS وسياسات الأمان)",
+          "title": "Headers, CORS, and Security Policies (الترويسات و CORS وسياسات الأمان)",
           "order": 22
         },
         {
@@ -686,7 +686,7 @@
         },
         {
           "slug": "api-gateway-lambda-exercise",
-          "title": "Exercise: Build an API with API Gateway and Lambda (تمرين: بناء API باستخدام API Gateway وLambda)",
+          "title": "Exercise: Build an API with API Gateway and Lambda (تمرين: بناء API باستخدام API Gateway و Lambda)",
           "order": 51
         },
         {
@@ -993,7 +993,7 @@
         },
         {
           "slug": "rspack-webpack-and-vite",
-          "title": "Rspack, webpack, and Vite (Rspack وwebpack وVite: مقارنة أدوات التجميع)",
+          "title": "Rspack, webpack, and Vite (Rspack و webpack و Vite: مقارنة أدوات التجميع)",
           "order": 11
         },
         {
@@ -1018,7 +1018,7 @@
         },
         {
           "slug": "streaming-and-suspense-exercise",
-          "title": "Exercise 3: Streaming & Suspense (تمرين 3: البث وSuspense)",
+          "title": "Exercise 3: Streaming & Suspense (تمرين 3: البث و Suspense)",
           "order": 16
         },
         {
@@ -1028,7 +1028,7 @@
         },
         {
           "slug": "turborepo-versus-nx",
-          "title": "Turborepo versus Nx, Bazel, Lerna, and Friends (Turborepo مقابل Nx وBazel وLerna وأمثالها)",
+          "title": "Turborepo versus Nx, Bazel, Lerna, and Friends (Turborepo مقابل Nx و Bazel و Lerna وأمثالها)",
           "order": 18
         },
         {
@@ -1482,7 +1482,7 @@
         },
         {
           "slug": "testing-with-zod-and-express",
-          "title": "Testing with Zod and Express (الاختبار مع Zod وExpress)",
+          "title": "Testing with Zod and Express (الاختبار مع Zod و Express)",
           "order": 24
         },
         {
@@ -1679,7 +1679,7 @@
         },
         {
           "slug": "gmail-and-google-calendar-integration",
-          "title": "Gmail and Google Calendar Integration (تكامل Gmail وGoogle Calendar)",
+          "title": "Gmail and Google Calendar Integration (تكامل Gmail و Google Calendar)",
           "order": 8
         },
         {
@@ -1699,7 +1699,7 @@
         },
         {
           "slug": "skills-and-clawhub",
-          "title": "Skills and ClawHub (المهارات وClawHub)",
+          "title": "Skills and ClawHub (المهارات و ClawHub)",
           "order": 12
         },
         {
@@ -1883,7 +1883,7 @@
         },
         {
           "slug": "usememo-usecallback-in-react-19",
-          "title": "useMemo and useCallback (استخدام useMemo وuseCallback)",
+          "title": "useMemo and useCallback (استخدام useMemo و useCallback)",
           "order": 10
         },
         {
@@ -1938,7 +1938,7 @@
         },
         {
           "slug": "usetransition-and-starttransition",
-          "title": "useTransition and startTransition (دليل useTransition وstartTransition)",
+          "title": "useTransition and startTransition (دليل useTransition و startTransition)",
           "order": 21
         },
         {
@@ -2058,7 +2058,7 @@
         },
         {
           "slug": "offscreen-canvas-webgl",
-          "title": "OffscreenCanvas & WebGL for React (OffscreenCanvas وWebGL في React)",
+          "title": "OffscreenCanvas & WebGL for React (OffscreenCanvas و WebGL في React)",
           "order": 45
         },
         {
@@ -2245,7 +2245,7 @@
         },
         {
           "slug": "jsx-types-reactnode-reactelement",
-          "title": "JSX Types: ReactNode, ReactElement (أنواع JSX: ReactNode وReactElement)",
+          "title": "JSX Types: ReactNode, ReactElement (أنواع JSX: ReactNode و ReactElement)",
           "order": 14
         },
         {
@@ -2405,7 +2405,7 @@
         },
         {
           "slug": "edge-ssr-hydration",
-          "title": "Edge, SSR, and Hydration Payload Types (الحوافّ، وSSR، وأنواع حمولات الترطيب)",
+          "title": "Edge, SSR, and Hydration Payload Types (الحوافّ، و SSR، وأنواع حمولات الترطيب)",
           "order": 50
         },
         {
@@ -2485,7 +2485,7 @@
         },
         {
           "slug": "forms-actions-and-useactionstate",
-          "title": "Typed Forms, Actions, and useActionState (النماذج المحدَّدة الأنواع، والإجراءات، وuseActionState)",
+          "title": "Typed Forms, Actions, and useActionState (النماذج المحدَّدة الأنواع، والإجراءات، و useActionState)",
           "order": 66
         },
         {
@@ -2530,7 +2530,7 @@
         },
         {
           "slug": "realtime-typing-websockets-and-sse",
-          "title": "Realtime Typing Websockets And Sse (التحويل في الزمن الحقيقي عبر WebSocket وSSE)",
+          "title": "Realtime Typing Websockets And Sse (التحويل في الزمن الحقيقي عبر WebSocket و SSE)",
           "order": 75
         },
         {
@@ -2620,7 +2620,7 @@
         },
         {
           "slug": "vite-react-typescript-optimization",
-          "title": "Vite + React TypeScript Optimization (تحسين Vite مع React وTypeScript)",
+          "title": "Vite + React TypeScript Optimization (تحسين Vite مع React و TypeScript)",
           "order": 93
         }
       ]
@@ -3411,12 +3411,12 @@
         },
         {
           "slug": "group-and-peer-modifiers",
-          "title": "Group and Peer Modifiers (معدِّلات group وpeer)",
+          "title": "Group and Peer Modifiers (معدِّلات group و peer)",
           "order": 21
         },
         {
           "slug": "before-and-after-pseudo-selectors",
-          "title": "Before & After Pseudo-Selectors (المحدِّدات الزائفة before وafter)",
+          "title": "Before & After Pseudo-Selectors (المحدِّدات الزائفة before و after)",
           "order": 22
         },
         {
@@ -3561,7 +3561,7 @@
         },
         {
           "slug": "grid-auto-fit-and-auto-fill-patterns",
-          "title": "Auto-Fit and Auto-Fill Patterns (أنماط auto-fit وauto-fill)",
+          "title": "Auto-Fit and Auto-Fill Patterns (أنماط auto-fit و auto-fill)",
           "order": 51
         },
         {
@@ -3988,7 +3988,7 @@
         },
         {
           "slug": "differences-between-jest-and-vitest",
-          "title": "Differences Between Jest and Vitest (الفروق بين Jest وVitest)",
+          "title": "Differences Between Jest and Vitest (الفروق بين Jest و Vitest)",
           "order": 51
         },
         {
@@ -4043,7 +4043,7 @@
         },
         {
           "slug": "parameterizing-tests",
-          "title": "Generating Tests with test.each and describe.each (توليد الاختبارات باستخدام test.each وdescribe.each)",
+          "title": "Generating Tests with test.each and describe.each (توليد الاختبارات باستخدام test.each و describe.each)",
           "order": 62
         },
         {
