@@ -72,7 +72,15 @@ def page_title(book, chapter, page):
             parts = qc.split_page_title(raw)
             if isinstance(parts, (list, tuple)):
                 arabic = [p for p in parts if p and any("\u0600" <= c <= "\u06ff" for c in p)]
-                return arabic[0] if arabic else (parts[-1] if parts else raw)
+                if arabic:
+                    return arabic[0]
+                # A page named only in Latin has no Arabic half, and returning nothing
+                # made the target empty: no card pointing at that page could ever pass.
+                # Fifteen of one author's twenty new aosabook cards were in that state,
+                # and six cards of the same shape were already in the tree. The Latin
+                # half is what the page prints and what a card prints.
+                latin = next((p for p in parts if p and p.strip()), "")
+                return latin or raw
             return parts
     return None
 

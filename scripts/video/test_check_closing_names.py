@@ -95,3 +95,27 @@ class CodeSpansInAName(unittest.TestCase):
         with open(os.path.join(here, "check_card_titles.py"), encoding="utf-8") as fh:
             source = fh.read()
         self.assertIn("qc.unspan(", source)
+
+
+class LatinOnlyPageTitles(unittest.TestCase):
+    """A page named only in Latin still has a name a card can print.
+
+    page_title() kept only the parenthetical Arabic half, so a Latin-only page gave an
+    empty target and no card pointing at it could ever pass. Fifteen of one author's
+    twenty new aosabook cards were in that state on 20 Dec, and six cards of the same
+    shape were already in the tree.
+    """
+
+    def test_a_latin_only_page_title_returns_the_latin_half(self):
+        self.assertEqual(c.page_title("aosabook", "v1-graphite", "index"), "Graphite")
+
+    def test_a_page_with_an_arabic_half_still_returns_that(self):
+        title = c.page_title("ostep", "threads-cv", "index")
+        self.assertTrue(title)
+        self.assertFalse(title.strip().startswith("Chapter"))
+
+    def test_a_card_naming_a_latin_only_page_passes(self):
+        self.assertTrue(c.judged("الفيديو الأول · Graphite", "Graphite"))
+
+    def test_a_card_naming_something_else_on_that_page_still_fails(self):
+        self.assertFalse(c.judged("الفيديو الأول · nginx", "Graphite"))
