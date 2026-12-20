@@ -125,6 +125,27 @@ def load_baseline(path):
     return known, errors
 
 
+
+PENDING = os.path.join(REPO, "video", "closing-step-pending.tsv")
+
+
+def load_pending(path=PENDING):
+    """Findings whose cause is a film that is queued and not built yet.
+
+    A row names the cause and never excuses the finding: the gate still fails it, and
+    the line it prints says why the destination is empty (main, 20 Dec 2026).
+    """
+    out = {}
+    if not os.path.exists(path):
+        return out
+    with open(path, encoding="utf-8") as fh:
+        rows = [l for l in fh if not l.startswith("#")]
+    import csv as _csv
+    for rec in _csv.DictReader(rows, delimiter="\t"):
+        if rec.get("spec"):
+            out[(rec["spec"], rec["card"])] = rec
+    return out
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--by-book", action="store_true")
@@ -221,8 +242,10 @@ def main():
         print("closing-step: %d judged card(s), %d known in %s, %d new, %d stale"
               % (len(judged), len(judged) - len(new), args.baseline, len(new), len(stale)))
         for (spec, card), row in sorted(new.items()):
-            print("  FAIL %s %s - %s to %s (%s)"
-                  % (spec, card, row[3], row[4], row[8]))
+            pend = load_pending().get((spec, card))
+            print("  FAIL %s %s - %s to %s (%s)%s"
+                  % (spec, card, row[3], row[4], row[8],
+                     "  [pending-target: %s - %s]" % (pend["target"], pend["reason"]) if pend else ""))
         for (spec, card), reason in sorted(stale.items()):
             # A stale row here is the good direction: a re-cut landed, or a film appeared and
             # the card now steps to it. Failing the build for that would punish the fix, so a
@@ -279,8 +302,10 @@ def main():
     # prints them, so the next reader does not have to run the other mode.
     if base_path and os.path.exists(base_path):
         for (spec, card), row in sorted(new_rows.items()):
-            print("  FAIL %s %s - %s to %s (%s)"
-                  % (spec, card, row[0], row[1], row[2]))
+            pend = load_pending().get((spec, card))
+            print("  FAIL %s %s - %s to %s (%s)%s"
+                  % (spec, card, row[0], row[1], row[2],
+                     "  [pending-target: %s - %s]" % (pend["target"], pend["reason"]) if pend else ""))
     for shape in sorted(shapes):
         print("  %-14s %d" % (shape, shapes[shape]))
     if args.by_book:
