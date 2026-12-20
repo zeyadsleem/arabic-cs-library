@@ -1,5 +1,5 @@
 ---
-title: "API (واجهة برمجة التطبيقات)"
+title: "API"
 book: hono
 chapter: api
 slug: index

@@ -1,5 +1,5 @@
 ---
-title: "Hono (إطار عمل الويب)"
+title: "Hono"
 book: hono
 chapter: getting-started
 slug: index

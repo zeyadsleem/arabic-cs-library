@@ -1,5 +1,5 @@
 spec	page	published	reconstructed	budgeted	required_credit	note_on_card
-ostep/cpu-intro.json	content/ostep/cpu-intro--index.md	yes		excepted	Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau	Operating Systems: Three Easy Pieces — Remzi & Andrea Arpaci-Dusseau (ملكية خاصة — متاح للقراءة والتحميل المجاني دون ترخيص إعادة استخدام)
+ostep/cpu-intro.json	content/ostep/cpu-intro--index.md	yes		no	Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau	Operating Systems: Three Easy Pieces — Remzi & Andrea Arpaci-Dusseau (ملكية خاصة — متاح للقراءة والتحميل المجاني دون ترخيص إعادة استخدام)
 use-the-index-luke/preface.json	content/use-the-index-luke/sql-preface--index.md	yes		yes	Use The Index, Luke — use-the-index-luke.com (كل الحقوق محفوظة — Markus Winand)	Use The Index, Luke — use-the-index-luke.com
 use-the-index-luke/sql-anatomy-slow-indexes.json	content/use-the-index-luke/sql-anatomy-slow-indexes--index.md	yes		yes	Use The Index, Luke — use-the-index-luke.com (كل الحقوق محفوظة — Markus Winand)	Use The Index, Luke — use-the-index-luke.com
 use-the-index-luke/sql-anatomy-the-leaf-nodes.json	content/use-the-index-luke/sql-anatomy-the-leaf-nodes--index.md	yes	closing-card only	yes	Use The Index, Luke — use-the-index-luke.com (كل الحقوق محفوظة — Markus Winand)	Use The Index, Luke — use-the-index-luke.com

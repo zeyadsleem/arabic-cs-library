@@ -1,5 +1,5 @@
 ---
-title: "Vercel (منصّة نشر الواجهات)"
+title: "Vercel"
 book: hono
 chapter: getting-started
 slug: vercel

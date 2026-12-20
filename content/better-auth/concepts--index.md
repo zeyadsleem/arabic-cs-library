@@ -1,5 +1,5 @@
 ---
-title: "API (واجهة برمجة التطبيقات)"
+title: "API"
 lang: ar
 chapter: concepts
 slug: index

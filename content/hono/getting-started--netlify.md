@@ -1,5 +1,5 @@
 ---
-title: "Netlify (منصّة نشر الواجهات)"
+title: "Netlify"
 book: hono
 chapter: getting-started
 slug: netlify
