@@ -1829,3 +1829,18 @@ The fix is one re-cut of that film, which will print the current card. Until the
 
 Found 20 Dec while reverting four bylines that had been edited to satisfy the closing-names gate;
 the other three reverted cleanly and now agree with their films.
+
+## The card_titles baseline stands at 100, and the one card that put it there (20 Dec)
+
+`check_card_titles` reads 100 differs against a baseline that was 99 until this commit. The card is
+`kinney/react-performance--offscreen-canvas-webgl#kinney-react-performance--offscreen-canvas-webgl-p05`,
+whose destination is `/book/kinney/react-performance/optimizing-server-side-rendering/`. The page
+prints `Optimizing Server-Side Rendering [تحسين التصيير على الخادم (SSR)]`; the card's title field
+carries `تحسين التصيير على الخادم (SSR)`, with the Latin name in `title_en`.
+
+That is a contiguous run of what the page prints, and the card is right. The difference is
+structural: the page prints Latin then Arabic, a closing card has one title field, and no card on
+that page can be identical to the page's whole title. A Latin headline only passes on a page that
+prints no Arabic at all, because the check returns early there. So the number rises to 100 in this
+commit with the page named, and it is the only rise this file has taken: every other change to it
+has been a fall after rows were fixed. (video, 20 Dec)

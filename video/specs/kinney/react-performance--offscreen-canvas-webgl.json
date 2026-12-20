@@ -1,0 +1,101 @@
+{
+  "id": "kinney/react-performance--offscreen-canvas-webgl",
+  "book": "kinney",
+  "title": "OffscreenCanvas & WebGL for React (OffscreenCanvas وWebGL في React)",
+  "head_left": "React Performance (أداء React)",
+  "head_right": "OffscreenCanvas & WebGL for React",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/react-performance--offscreen-canvas-webgl.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-react-performance--offscreen-canvas-webgl-p01",
+      "kicker": "الألم",
+      "kicker_en": "The pain",
+      "items": [
+        "مئة ألف نقطة بيانات",
+        "أو تحريك ثلاثي الأبعاد",
+        "فتتجمّد الواجهة كلها"
+      ],
+      "title": "رسوميات على الخيط الرئيسي",
+      "title_en": "Graphics on the main thread",
+      "narration": "يحتاج تطبيق React لديك إلى تصيير مخطط معقّد بنحو مئة ألف نقطة بيانات، أو تحريك تصوّر ثلاثي الأبعاد، أو معالجة بثوث فيديو في الوقت الحقيقي. فتنفّذه على الخيط الرئيسي، وإذا بواجهتك كلها تتجمّد فجأة، ويصير كل تفاعل بطيئًا متثاقلًا، ويعرض مراقب أداء المتصفّح شريطًا أحمر طويلًا يحجب كل شيء.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-react-performance--offscreen-canvas-webgl-p02",
+      "kicker": "الحلّ",
+      "kicker_en": "The fix",
+      "items": [
+        "العمل الثقيل ينتقل إلى عامل",
+        "والخيط الرئيسي يبقى حرًّا",
+        "والواجهة تبقى متجاوبة"
+      ],
+      "title": "ارسم خارج الشاشة",
+      "title_en": "Draw off-screen",
+      "narration": "المشكلة أن عمليات الرسم وتصيير الرسوميات مكلفة حسابيًّا، وحين تعمل على الخيط الرئيسي فإنها تحجب كل ما عداه. لكن هناك حل لا يعرفه معظم مطوّري React، وهو الرسم خارج الشاشة: فهو يتيح لك نقل كل عمل الرسوميات الثقيل إلى عامل ويب، فيبقى خيطك الرئيسي حرًّا وتبقى واجهتك متجاوبة.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-react-performance--offscreen-canvas-webgl-p03",
+      "kicker": "البنية",
+      "kicker_en": "The structure",
+      "items": [
+        "لوحة تُنقل إلى العامل",
+        "والعامل يرسم ويرسل",
+        "والواجهة تستقبل النتيجة"
+      ],
+      "title": "من يرسم ومن يعرض",
+      "title_en": "Who draws and who shows",
+      "narration": "اللوحة خارج الشاشة تتيح تصيير اللوحة داخل عمال الويب. فالبنية أن تُنشئ اللوحة وتنقلها إلى العامل، ثم يرسم العامل الإطار كاملًا هناك ويرسل النتيجة، والواجهة تعرض ما وصل بلا أن تحمل كلفة الرسم. وبهذا ينفصل ما هو حسابي عمّا هو تفاعلي.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-react-performance--offscreen-canvas-webgl-p04",
+      "kicker": "الشرط",
+      "kicker_en": "The condition",
+      "items": [
+        "تحقّق من دعم المتصفّح",
+        "وخطّط لبديل",
+        "فليس كل بيئة تدعمه"
+      ],
+      "title": "قبل أن تعتمد عليه",
+      "title_en": "Before you rely on it",
+      "narration": "قبل أن تعتمد على هذا النمط تحقّق من دعم المتصفّح في البيئات التي تهمّك، وخطّط لبديل يعمل على الخيط الرئيسي إن غاب الدعم. فالنقل إلى العامل يغيّر شكل الشيفرة ومسار البيانات، وإن لم يوجد بديل صار الغياب عطلًا لا تباطؤًا.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-react-performance--offscreen-canvas-webgl-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تحسين التصيير على الخادم (SSR)",
+      "title_en": "Optimizing Server-Side Rendering",
+      "title_px": 58,
+      "byline": "القسم التالي · تحسين التصيير على الخادم (SSR)",
+      "url": "/book/kinney/react-performance/optimizing-server-side-rendering/",
+      "note": "React Performance — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "من نقل العمل إلى عامل في المتصفّح، إلى نقله إلى الخادم: تحسين التصيير على الخادم.",
+      "reveal_at": "auto"
+    }
+  ]
+}
