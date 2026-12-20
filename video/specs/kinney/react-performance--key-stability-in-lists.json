@@ -1,0 +1,101 @@
+{
+  "id": "kinney/react-performance--key-stability-in-lists",
+  "book": "kinney",
+  "title": "Key Stability in Lists (استقرار المفاتيح في القوائم)",
+  "head_left": "React Performance (أداء React)",
+  "head_right": "Key Stability in Lists",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/react-performance--key-stability-in-lists.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-react-performance--key-stability-in-lists-p01",
+      "kicker": "التحذير",
+      "kicker_en": "The warning",
+      "items": [
+        "لكل طفل مفتاح فريد",
+        "وأسكته البعض بأرقام عشوائية",
+        "لكن المفتاح ليس إسكاتًا"
+      ],
+      "title": "المفتاح ليس وسيلة إسكات",
+      "title_en": "A key is not a silencer",
+      "narration": "لعلك رأيت هذا التحذير: لكل طفل في قائمة مفتاح فريد، وربما أضفت بعض المفاتيح بأرقام عشوائية لإسكاته، وقد مرّ بها جميعًا. لكن المفاتيح ليست مجرد وسيلة لإسكات التحذيرات، بل وسيلة للحفاظ على واجهتك مستقرة وسريعة وقابلة للتنبؤ عند تغيّر القوائم.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-react-performance--key-stability-in-lists-p02",
+      "kicker": "الكلفة",
+      "kicker_en": "The cost",
+      "items": [
+        "إعادات تركيب غامضة",
+        "وفقدان للتركيز",
+        "ورسوم متحركة معطوبة"
+      ],
+      "title": "ما تخسره بالمفاتيح الخاطئة",
+      "title_en": "What bad keys cost you",
+      "narration": "فإن أخطأت فيها فسترى إعادات تركيب غامضة للمكوّنات، وفقدانًا للتركيز، ورسومًا متحركة معطوبة، ومشكلات أداء تجعلك تشكّ في خياراتك. وهذه الأعراض لا تشبه أعراض الأداء عادةً، فيصعب ربطها بالمفتاح الذي كتبته في القائمة.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-react-performance--key-stability-in-lists-p03",
+      "kicker": "الدور",
+      "kicker_en": "The role",
+      "items": [
+        "تخبر React أي عنصر يقابل أيًّا",
+        "فتحدّث DOM بكفاءة",
+        "وتحفظ الحالة حيث ينبغي"
+      ],
+      "title": "ما تفعله المفاتيح فعلًا",
+      "title_en": "What keys actually do",
+      "narration": "تخبر المفاتيح React أي عناصر القائمة يقابل أيًّا منها عبر عمليات التصيير. وعندما تتغيّر قائمتك بإضافة عناصر أو حذفها أو إعادة ترتيبها، يستخدم React المفاتيح لتحديث DOM بكفاءة والحفاظ على حالة المكوّن حيث ينبغي الحفاظ عليها. فكّر في المفاتيح كطريقة React في القول إن هذا المكوّن يمثّل المهمة ذاتها كما قبل، فحدّث خصائصه فقط، بدلًا من أزِله وأنشئ مكوّنًا جديدًا تمامًا.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-react-performance--key-stability-in-lists-p04",
+      "kicker": "الفخّ",
+      "kicker_en": "The trap",
+      "items": [
+        "قائمة بريئة الظاهر",
+        "مفاتيحها مواضع لا هويات",
+        "والإضافة في البداية تكشفها"
+      ],
+      "title": "مفاتيح المواضع",
+      "title_en": "Index keys",
+      "narration": "لنبدأ بما لا يجب فعله: قائمة مهام بريئة الظاهر مفاتيحها هي مواضع العناصر. فماذا يحدث عند إضافة عنصر إلى بداية القائمة؟ لنتتبّع ذلك: قبل الإضافة كان لكل عنصر مفتاح هو رقمه في القائمة، وبعدها تنزاح الأرقام عن مواضعها، فيظنّ React أن المحتوى تبدّل بينما هو إزاحة، فيعيد التركيب بدل أن يحدّث.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-react-performance--key-stability-in-lists-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مزالق أداء Context API",
+      "title_en": "Context API Performance Pitfalls",
+      "title_px": 62,
+      "byline": "القسم التالي · مزالق أداء Context API",
+      "url": "/book/kinney/react-performance/context-api-performance-pitfalls/",
+      "note": "React Performance — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "من استقرار المفاتيح إلى استقرار القيم: مزالق أداء واجهة السياق.",
+      "reveal_at": "auto"
+    }
+  ]
+}

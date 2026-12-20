@@ -1,0 +1,101 @@
+{
+  "id": "kinney/react-performance--identity-stability-props",
+  "book": "kinney",
+  "title": "Prop Identity Stability (استقرار هوية الخصائص)",
+  "head_left": "React Performance (أداء React)",
+  "head_right": "Prop Identity Stability",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/react-performance--identity-stability-props.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-react-performance--identity-stability-props-p01",
+      "kicker": "المفهوم",
+      "kicker_en": "The concept",
+      "title": "الهوية لا المحتوى",
+      "title_en": "Identity, not content",
+      "items": [
+        "React يقارن القيم ليقرّر التصيير",
+        "والهوية تحدّد الشيء نفسه",
+        "لا محتواه فقط"
+      ],
+      "narration": "يقوم نموذج أداء React على مقارنة القيم لتحديد متى تحتاج المكوّنات إلى إعادة التصيير. وعندما تمرّر كائنات أو مصفوفات أو دوال كخصائص، فإن الهوية، لا محتواها فقط، هي ما يحدّد ما إذا كان React يعتبرها الشيء نفسه. فإن أخطأت في ذلك أطلقت إعادات تصيير غير ضرورية قد تنتشر عبر شجرة مكوّناتك، وإن أحسنت بقي تطبيقك سريع الاستجابة حتى مع نموّه.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-react-performance--identity-stability-props-p02",
+      "kicker": "الصعب",
+      "kicker_en": "The hard part",
+      "title": "لا تساوي المراجع",
+      "title_en": "Not reference equality",
+      "items": [
+        "فهم التساوي ليس المشكلة",
+        "بل متى يهمّ فعلًا",
+        "وكيف تصلحه بلا إفراط"
+      ],
+      "narration": "الجزء الصعب ليس فهم المفهوم، أي تساوي المراجع مقابل التساوي العميق، بل معرفة متى يهمّ فعلًا وكيف تصلحه دون إفراط في هندسة شيفرتك باستخدام أدوات الحفظ في كل مكان. فالإفراط نفسه يصير كلفة تُقرأ وتُصان، ويخفي المشكلة الحقيقية بدل أن يحلّها.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-react-performance--identity-stability-props-p03",
+      "kicker": "أين تهمّ",
+      "kicker_en": "Where it matters",
+      "title": "المكوّن المحفوظ والخاصية الكائنية",
+      "title_en": "A memoized component with object props",
+      "items": [
+        "الحفظ يقارن سطحًا",
+        "ومرجع جديد كل تصيير يفشله",
+        "وإن تطابق المحتوى"
+      ],
+      "narration": "ليست كل مرجع غير مستقر يسبّب مشكلات أداء، فReact سريع جدًا في إعادة تصيير المكوّنات التي لم تتغيّر فعلًا. لكن استقرار الهوية يصير حاسمًا في حالات قليلة محدّدة، أوضحها المكوّن المحفوظ ذو الخصائص الكائنية: فالحفظ يجري مقارنة سطحية للخصائص، وإذا مرّرت مرجع كائن جديدًا في كل تصيير، حتى بمحتوى مطابق، يفشل الحفظ.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-react-performance--identity-stability-props-p04",
+      "kicker": "وأين أيضًا",
+      "kicker_en": "And elsewhere",
+      "title": "اعتمادات التأثير وقيم السياق",
+      "title_en": "Effect dependencies and context values",
+      "items": [
+        "مرجع غير مستقر يشغّل التأثير دائمًا",
+        "وقيمة سياق جديدة تعيد التصيير",
+        "لكل مستهلكيها"
+      ],
+      "narration": "ثمّ حالات أخرى: المراجع غير المستقرة في مصفوفات الاعتمادات تجعل التأثيرات تعمل في كل تصيير حتى عندما لا تتغيّر البيانات الفعلية، وقيم السياق غير المستقرة تعيد تصيير كل من يستهلكها. وفي الحالتين العلامة واحدة: عمل يتكرّر بلا تغيّر في البيانات، وهو ما يخبرك أن المشكلة في الهوية لا في المحتوى.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-react-performance--identity-stability-props-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مزالق أداء Context API",
+      "title_en": "Context API Performance Pitfalls",
+      "title_px": 62,
+      "byline": "القسم التالي · مزالق أداء Context API",
+      "url": "/book/kinney/react-performance/context-api-performance-pitfalls/",
+      "note": "React Performance — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "قيمة السياق تقودنا إلى ما بعدها: مزالق أداء واجهة السياق.",
+      "reveal_at": "auto"
+    }
+  ]
+}

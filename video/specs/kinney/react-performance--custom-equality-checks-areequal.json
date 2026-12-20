@@ -1,0 +1,101 @@
+{
+  "id": "kinney/react-performance--custom-equality-checks-areequal",
+  "book": "kinney",
+  "title": "Custom Equality Checks with areEqual (فحوصات التساوي المخصّصة عبر areEqual)",
+  "head_left": "React Performance (أداء React)",
+  "head_right": "Custom Equality Checks with areEqual",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/react-performance--custom-equality-checks-areequal.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-react-performance--custom-equality-checks-areequal-p01",
+      "kicker": "الحدّ",
+      "kicker_en": "The limit",
+      "items": [
+        "أدوات الحفظ قوية",
+        "لكنها ليست أذكى من فحصها",
+        "فالافتراضي مقارنة سطحية"
+      ],
+      "title": "الحفظ لا يتجاوز فحصه",
+      "title_en": "Memoization cannot outsmart its check",
+      "narration": "ميزات حفظ النتائج في React أدوات أداء قوية، لكنها لا تكون أذكى من فحوصات التساوي الخاصة بها. فافتراضيًّا يستخدم React المقارنة السطحية، وهي تعمل على نحو ممتاز حتى تتوقّف عن ذلك. وعندما تحتاج إلى تحكّم أكبر في موعد إعادة تصيير مكوّناتك، تتيح لك دوال التساوي المخصّصة كتابة منطق خاص بمجال عملك يكون سريعًا وصحيحًا في آن واحد.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-react-performance--custom-equality-checks-areequal-p02",
+      "kicker": "القصور",
+      "kicker_en": "The shortfall",
+      "items": [
+        "تكفي للقيم الأولية",
+        "ولمراجع الكائنات البسيطة",
+        "وتتعقّد مع غيرها"
+      ],
+      "title": "أين يكفي التساوي الافتراضي",
+      "title_en": "Where default equality holds",
+      "narration": "تعمل المقارنة السطحية الافتراضية في React بشكل مثالي مع القيم الأولية ومراجع الكائنات البسيطة. لكن الأمور تتعقّد مع الكائنات المعقّدة والمصفوفات، أو عندما تحتاج إلى مقارنات خاصة بمنطق عملك. وهنا تتألّق دوال التساوي المخصّصة، فهي تتيح لك تحديد معنى التساوي بدقة لحالة استخدامك الخاصة.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-react-performance--custom-equality-checks-areequal-p03",
+      "kicker": "الكتابة",
+      "kicker_en": "Writing it",
+      "items": [
+        "دالة تساوي تُمرَّر للحفظ",
+        "تقرّر التساوي بمنطقك",
+        "لا بعمق المقارنة"
+      ],
+      "title": "توقيع الدالة",
+      "title_en": "The signature",
+      "narration": "عند استخدام الحفظ مع دالة تساوي مخصّصة فأنت تنفّذ نمط دالة التساوي: تستقبل الخصائص السابقة واللاحقة، وتقرّر بنفسك هل هما متساويان. والقرار هنا بمنطقك لا بعمق المقارنة، وهذا هو موضع القوة وموضع الخطر في الوقت نفسه.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-react-performance--custom-equality-checks-areequal-p04",
+      "kicker": "المقايضة",
+      "kicker_en": "The trade-off",
+      "items": [
+        "المقارنة العميقة فخّ أداء",
+        "والسطحية تفوّت تغييرًا",
+        "فالمنطق المخصّص بينهما"
+      ],
+      "title": "الفخّ الذي تتجنّبه",
+      "title_en": "The trap you avoid",
+      "narration": "سنستكشف المقايضات والأنماط الشائعة والتقنيات العملية لتنفيذ دوال التساوي التي تتجنّب فخ الأداء الناتج عن المقارنة العميقة مع الحفاظ على اتساق واجهتك. فالمقارنة العميقة تكلّف في كل تصيير، والمقارنة السطحية قد تفوّت تغييرًا مهمًّا، والمنطق المخصّص يقف بينهما حين تعرف ما يهمّ في حالتك.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-react-performance--custom-equality-checks-areequal-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مزالق أداء Context API",
+      "title_en": "Context API Performance Pitfalls",
+      "title_px": 62,
+      "byline": "القسم التالي · مزالق أداء Context API",
+      "url": "/book/kinney/react-performance/context-api-performance-pitfalls/",
+      "note": "React Performance — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "بعد فحوص التساوي المخصّصة، تأتي قيم السياق ومزالقها.",
+      "reveal_at": "auto"
+    }
+  ]
+}

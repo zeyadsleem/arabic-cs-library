@@ -1,0 +1,101 @@
+{
+  "id": "kinney/react-performance--avoiding-unnecessary-dependencies",
+  "book": "kinney",
+  "title": "Avoiding Unnecessary Dependencies (تجنّب الاعتمادات غير الضرورية)",
+  "head_left": "React Performance (أداء React)",
+  "head_right": "Avoiding Unnecessary Dependencies",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/react-performance--avoiding-unnecessary-dependencies.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-react-performance--avoiding-unnecessary-dependencies-p01",
+      "kicker": "الرهان",
+      "kicker_en": "The bet",
+      "items": [
+        "كل اعتماد رهان",
+        "قيمته مقابل حجم الحزمة",
+        "وعبء الصيانة والثغرات"
+      ],
+      "title": "كل اعتماد رهان",
+      "title_en": "Every dependency is a bet",
+      "narration": "كل اعتماد تضيفه إلى مشروع React هو رهان: رهان على أن القيمة التي يقدّمها تفوق تكلفته من حيث حجم الحزمة، وعبء الصيانة، وثغرات الأمان المحتملة. وكثيرًا ما نلجأ إلى مكتبات شائعة دون أن نفكّر فيما إذا كنا نحتاجها فعلًا أو إذا كان هناك بديل أخف.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-react-performance--avoiding-unnecessary-dependencies-p02",
+      "kicker": "التكلفة",
+      "kicker_en": "The cost",
+      "items": [
+        "حمولة أكبر وتحميل أبطأ",
+        "وزمن تحليل أطول",
+        "وتعارضات إصدارات"
+      ],
+      "title": "ما تدفعه فعلًا عند التثبيت",
+      "title_en": "What an install really costs",
+      "narration": "قبل أن نغوص في الحلول، لنتحدّث عمّا تدفعه فعلًا عند تثبيت شيء جديد، فليست المسألة كيلوبايتات فقط وإن كانت لها أهمية: كل مكتبة تزيد حمولة الشيفرة فتُبطئ تحميل الصفحة الأولى، وشيفرة أكثر تعني وقتًا أطول لمحرّك الشيفرة لتحليلها وترجمتها، والاعتمادات تتعطّل أو تُهمَل أو تُدخل ثغرات، وقد تتعارض بعضها مع بعض فتوقعك في جحيم الإصدارات.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-react-performance--avoiding-unnecessary-dependencies-p03",
+      "kicker": "المثال",
+      "kicker_en": "The example",
+      "items": [
+        "مكتبة أدوات لدالة واحدة",
+        "سبعون كيلوبايت",
+        "إن لم تُحسَّن إزالة الميت"
+      ],
+      "title": "ثمن باهظ مقابل الراحة",
+      "title_en": "A steep price for convenience",
+      "narration": "تأمّل هذا: إضافة مكتبة أدوات كبيرة من أجل دالة واحدة فقط قد تضيف سبعين كيلوبايت إلى حزمتك إذا لم تُحسَّن إزالة الشيفرة غير المستخدمة كما ينبغي. وهذا ثمن باهظ مقابل الراحة، والراحة هنا ليست مجانية بل تُدفع في كل تحميل أول لكل زائر.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-react-performance--avoiding-unnecessary-dependencies-p04",
+      "kicker": "العمل",
+      "kicker_en": "The work",
+      "items": [
+        "دقّق ما لديك",
+        "وحدّد التضخّم غير الضروري",
+        "واتخذ خيارًا مدروسًا"
+      ],
+      "title": "تدقيق ثم قرار",
+      "title_en": "Audit, then decide",
+      "narration": "لنستكشف كيفية تدقيق اعتماداتك، وتحديد التضخّم غير الضروري، واتخاذ خيارات مدروسة تُبقي تطبيقات React خفيفة وسريعة. والتدقيق ليس مراجعة سنوية بل قرار يُتخذ عند كل إضافة: هل أحتاج هذا كاملًا، أم أحتاج جزءًا منه يمكن كتابته في سطور؟",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-react-performance--avoiding-unnecessary-dependencies-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مزالق أداء Context API",
+      "title_en": "Context API Performance Pitfalls",
+      "title_px": 62,
+      "byline": "القسم التالي · مزالق أداء Context API",
+      "url": "/book/kinney/react-performance/context-api-performance-pitfalls/",
+      "note": "React Performance — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "بعد أن خفّت الحزمة، يأتي ما يُثقلها داخل التطبيق: مزالق أداء واجهة السياق.",
+      "reveal_at": "auto"
+    }
+  ]
+}
