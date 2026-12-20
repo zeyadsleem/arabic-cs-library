@@ -219,3 +219,4 @@ select-star-sql	video/specs/select-star-sql/innocence--index.json	/book/select-s
 select-star-sql	video/specs/select-star-sql/longtail--index.json	/book/select-star-sql/longtail/index/	eb2c81c2f1071657457cebbc0dd5cc0aa4e7e42a7e7faf25a125dcf68cd559f4	3:13
 select-star-sql	video/specs/select-star-sql/questions--index.json	/book/select-star-sql/questions/index/	860ca0d2ff9c45467bb3737de405dfdc1ccdac1194ed84cf5c6d8adb267139a3	3:23
 sql-mystery	video/specs/sql-mystery/walkthrough.json	/book/sql-mystery/walkthrough/index/	cfb52cd8a5731f7f696964e5a018248b9367adb2fa7f0e43321ebc7a18718dc1	2:36
+mooc	video/specs/mooc/part-4/1-vscode.json	/book/mooc/part-4/1-vscode/	aa603288e6ea80f0d77faeb89d42bcca05c87e76a3ace8fcfd842ec3ca02432f	2:39

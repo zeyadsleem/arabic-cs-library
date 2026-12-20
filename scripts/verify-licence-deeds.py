@@ -34,7 +34,7 @@ CC_DEED = {
     'CC BY-NC-SA 4.0': ('by-nc-sa/4.0', 'Attribution-NonCommercial-ShareAlike 4.0'),
     'CC BY-NC-SA 3.0': ('by-nc-sa/3.0', 'Attribution-NonCommercial-ShareAlike 3.0'),
     'CC BY-NC-ND 4.0': ('by-nc-nd/4.0', 'Attribution-NonCommercial-NoDerivatives 4.0'),
-    'CC BY-NC-ND 3.0': ('by-nc-nd/3.0', 'Attribution-NonCommercial-NoDerivatives 3.0'),
+    'CC BY-NC-ND 3.0': ('by-nc-nd/3.0', 'Attribution-NonCommercial-NoDerivs 3.0'),
 }
 
 
@@ -95,7 +95,22 @@ def check():
 
 
 def main():
-    if '--check' in sys.argv[1:]:
+    # Two halves, two modes. The read-only check is the default because a build runs this
+    # and a check must never write: a run of this script on 20 Dec rewrote the table the
+    # gate was reading, which is the one thing the offline half exists to prevent.
+    # Writing is opt-in with --fetch, and asking for both at once is refused out loud.
+    args = sys.argv[1:]
+    unknown = [a for a in args if a not in ('--check', '--fetch')]
+    if unknown:
+        print('refusing: unknown argument(s) %s; this script takes --check (read-only) or '
+              '--fetch (write video/licence-deeds.tsv)' % ' '.join(unknown))
+        return 2
+    want_check, want_fetch = '--check' in args, '--fetch' in args
+    if want_check and want_fetch:
+        print('refusing: --check is the read-only half and must never write; run --fetch on '
+              'its own to rewrite video/licence-deeds.tsv')
+        return 2
+    if not want_fetch:
         return check()
     old = previous()
     today = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
