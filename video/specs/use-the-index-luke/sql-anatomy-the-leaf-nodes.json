@@ -77,5 +77,11 @@
     "register": "فصحى تعليمية هادئة"
   },
   "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
-  "head_right": "The leaf nodes (العقد الورقية للفهرس)"
+  "head_right": "The leaf nodes (العقد الورقية للفهرس)",
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "version": 1
 }

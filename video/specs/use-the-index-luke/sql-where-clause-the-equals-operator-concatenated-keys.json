@@ -107,5 +107,11 @@
     "register": "فصحى تعليمية هادئة"
   },
   "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
-  "head_right": "Concatenated keys (المفاتيح المسلسلة)"
+  "head_right": "Concatenated keys (المفاتيح المسلسلة)",
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "version": 1
 }

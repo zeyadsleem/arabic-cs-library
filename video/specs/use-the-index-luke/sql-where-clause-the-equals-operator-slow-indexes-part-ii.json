@@ -127,5 +127,11 @@
     "register": "فصحى تعليمية هادئة"
   },
   "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
-  "head_right": "Slow indexes, part II (الفهارس البطيئة، الجزء الثاني)"
+  "head_right": "Slow indexes, part II (الفهارس البطيئة، الجزء الثاني)",
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "version": 1
 }

@@ -77,5 +77,11 @@
     "register": "فصحى تعليمية هادئة"
   },
   "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
-  "head_right": "The tree that makes the index fast (الشجرة التي تسرّع الفهرس)"
+  "head_right": "The tree that makes the index fast (الشجرة التي تسرّع الفهرس)",
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "version": 1
 }
