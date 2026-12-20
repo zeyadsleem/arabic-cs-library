@@ -264,3 +264,43 @@ class TailHold(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class BoundaryNotesMeasureToPauseEdges(unittest.TestCase):
+    """A cue is anchored when it ends at the edge of a silence, not near its midpoint.
+
+    Measured to the midpoint, a long pause reports every correctly placed cue: a pause of
+    median length leaves a good cue about half the pause from the midpoint. Measured to the
+    edges, a long pause reports nothing until the cue is actually far from the silence.
+    """
+
+    def test_a_cue_half_a_second_past_a_pause_edge_is_reported(self):
+        pauses = [(10.0, 10.4)]
+        cues = [(8.0, 10.9, "a"), (10.9, 12.0, "b")]
+        notes = [n for n in captions.boundary_notes(cues, pauses) if "cue 1" in n]
+        self.assertEqual(len(notes), 1)
+        self.assertIn("0.50s", notes[0])
+
+    def test_a_cue_ending_at_the_edge_of_a_long_pause_is_silent(self):
+        # 3.2s hold: the midpoint rule put this 1.6s away and reported it
+        pauses = [(10.0, 13.2)]
+        cues = [(8.0, 10.0, "a"), (13.2, 15.0, "b")]
+        self.assertEqual(captions.boundary_notes(cues, pauses), [])
+
+    def test_a_cue_ending_inside_a_long_pause_is_silent(self):
+        pauses = [(10.0, 13.2)]
+        cues = [(8.0, 11.6, "a"), (13.2, 15.0, "b")]
+        self.assertEqual(captions.boundary_notes(cues, pauses), [])
+
+    def test_a_long_pause_does_not_widen_the_tolerance(self):
+        # a tolerance that grows with the pause would swallow this: 0.5s past a 3.2s pause
+        pauses = [(10.0, 13.2)]
+        cues = [(8.0, 13.7, "a"), (13.7, 15.0, "b")]
+        notes = [n for n in captions.boundary_notes(cues, pauses) if "cue 1" in n]
+        self.assertEqual(len(notes), 1)
+        self.assertIn("0.50s", notes[0])
+
+    def test_the_gap_is_zero_inside_and_the_edge_distance_outside(self):
+        self.assertEqual(captions.pause_gap(11.0, 10.0, 13.2), 0.0)
+        self.assertAlmostEqual(captions.pause_gap(13.7, 10.0, 13.2), 0.5)
+        self.assertAlmostEqual(captions.pause_gap(9.4, 10.0, 13.2), 0.6)

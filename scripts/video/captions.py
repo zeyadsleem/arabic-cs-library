@@ -512,14 +512,33 @@ def boundary_notes(cues, pauses, tolerance: float = 0.35):
     """
     if not pauses:
         return []
-    mids = sorted((s + e) / 2 for s, e in pauses)
     notes = list(EXTENSION_NOTES)
     for i, (_, b, _) in enumerate(cues[:-1], start=1):
-        gap = min((abs(b - m) for m in mids), default=None)
+        gap = min((pause_gap(b, s, e) for s, e in pauses), default=None)
         if gap is not None and gap > tolerance:
             notes.append(f"cue {i} ends {gap:.2f}s away from any measured pause; "
                          f"the caption can run ahead of the voice there")
     return notes
+
+
+def pause_gap(t, start, end):
+    """How far a time sits from a pause, measured to its edges.
+
+    Zero inside the silence, and the distance to the nearer edge outside it. The midpoint was
+    the first measure here and it is an artefact of nearest-point thinking: a pause of median
+    length puts a correctly placed cue about half the pause from the midpoint, so any pause
+    longer than 0.70s tripped a 0.35s tolerance with the cue exactly where it should be. Three
+    notes on two films came out at 0.47, 0.46 and 0.55 - near-identical across films with
+    different speech, because the number was (pause length)/2 and never speech. Against edges,
+    the same three cues sit 0.19s past a pause end, 0.12s past a pause end, and 0.23s before
+    the next pause begins: all inside the tolerance, all anchored to a real pause.
+
+    The tolerance stays fixed. Scaling it with pause length would make a long pause stop
+    producing anything however wrongly the cue was placed, which is a check that cannot fail.
+    """
+    if start <= t <= end:
+        return 0.0
+    return min(abs(t - start), abs(t - end))
 
 
 def qc_cues(cues, duration: float, max_chars: int = MAX_CHARS, max_cps: float = MAX_CPS):
