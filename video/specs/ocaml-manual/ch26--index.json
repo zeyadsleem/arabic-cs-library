@@ -1,0 +1,105 @@
+{
+ "id": "ocaml-manual/ch26",
+ "book": "ocaml-manual",
+ "title": "26 Runtime tracing with runtime events (تتبّع زمن التشغيل بأحداث runtime)",
+ "head_left": "The OCaml Manual (دليل اللغة)",
+ "head_right": "Chapter 26 · Runtime tracing with runtime events (الفصل السادس والعشرون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/ocaml-manual/ch26--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch26-index-p01",
+   "kicker": "نظرة عامة",
+   "kicker_en": "Overview",
+   "title": "أحداث تُسجَّل أثناء العمل",
+   "title_en": "Events recorded",
+   "items": [
+    "أحداث وقت التشغيل",
+    "تُكتب في مخزن دائري",
+    "وتُقرأ بعد التشغيل"
+   ],
+   "narration": "التتبّع بأحداث وقت التشغيل يسجّل ما يحدث في البرنامج أثناء عمله: تخصيص، وجمع قمامة، ونطاقات، وأحداث مخصّصة. والأحداث تُكتب في مخزن دائري وتُقرأ بعد التشغيل، فتبقى الكلفة صغيرة.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch26-index-p02",
+   "kicker": "البنية",
+   "kicker_en": "Architecture",
+   "title": "من يكتب ومن يقرأ",
+   "title_en": "Writer and reader",
+   "items": [
+    "وقت التشغيل يكتب",
+    "وأداة تقرأ",
+    "والوسيط ملف أو ذاكرة"
+   ],
+   "narration": "البنية تفصل الكاتب عن القارئ: وقت التشغيل يكتب الأحداث، وأداة مستقلّة تقرأها من ملف أو من ذاكرة مشتركة. وبهذا لا يدفع البرنامج المراقَب ثمن التحليل، ولا يتوقّف إن لم يكن هناك قارئ.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch26-index-p03",
+   "kicker": "الاستعمال",
+   "kicker_en": "Usage",
+   "title": "تشغيل ثم قراءة",
+   "title_en": "Run, then read",
+   "items": [
+    "يُفعَّل التتبّع",
+    "يُشغَّل البرنامج",
+    "ثم تُقرأ الأحداث"
+   ],
+   "narration": "الاستعمال ثلاث خطوات: يُفعَّل التتبّع، ويُشغَّل البرنامج، ثم تُقرأ الأحداث. والنتيجة خطّ زمني يُقرأ منه ما لا يظهر في السجلّات: متى حدث الجمع، وكم استغرق، وأي نطاق فعل ذلك.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch26-index-p04",
+   "kicker": "أحداث مخصّصة",
+   "kicker_en": "Custom events",
+   "title": "ما يعرفه برنامجك",
+   "title_en": "What your program knows",
+   "items": [
+    "حدث يُعلن باسم",
+    "ويُسجَّل عند الحاجة",
+    "فيظهر مع أحداث النظام"
+   ],
+   "narration": "يمكن تسجيل أحداث مخصّصة باسم معلن، فتظهر في الخطّ الزمني مع أحداث النظام. وبهذا يستطيع البرنامج أن يقول ما يعرفه هو، لا ما يعرفه وقت التشغيل وحده.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "ocaml-manual-ch26-index-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تحويل البرنامج «ذَيلِي مع الباني»",
+   "title_en": "27 The “Tail Modulo Constructor” program transformation",
+   "byline": "الفصل التالي · تحويل البرنامج «ذَيلِي مع الباني»",
+   "url": "/book/ocaml-manual/ch27/index/",
+   "note": "دليل لغة OCaml — Xavier Leroy, Damien Doligez, Alain Frisch, Jacques Garrigue, Didier Rémy, KC Sivaramakrishnan and Jérôme Vouillon, INRIA (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0",
+   "narration": "في الفصل القادم ننتقل إلى تحويل برنامجي يجعل النداء العودي ذيليًّا رغم بناء قيمة حول النتيجة.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

@@ -1,0 +1,201 @@
+{
+ "id": "ocaml-manual/ch23",
+ "book": "ocaml-manual",
+ "title": "23 Interfacing C with OCaml (الربط البيني مع لغة C)",
+ "head_left": "The OCaml Manual (دليل اللغة)",
+ "head_right": "Chapter 23 · Interfacing C with OCaml (الفصل الثالث والعشرون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/ocaml-manual/ch23--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch23-index-p01",
+   "kicker": "ما يعنيه الربط",
+   "kicker_en": "What binding means",
+   "title": "لغتان في برنامج",
+   "title_en": "Two languages",
+   "items": [
+    "شيفرة C تُنادَى من OCaml",
+    "وشيفرة OCaml تُنادَى من C",
+    "والقيم تُترجم بينهما"
+   ],
+   "narration": "الربط البيني يعني أن تعمل لغتان في برنامج واحد: شيفرة C تُنادَى من OCaml، وشيفرة OCaml تُنادَى من C، والقيم تُترجم بين التمثيلين. وهو الباب الذي يُدخل مكتبات النظام كلّها إلى OCaml.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch23-index-p02",
+   "kicker": "الترجمة والربط",
+   "kicker_en": "Compiling and linking",
+   "title": "ما يُضاف إلى البناء",
+   "title_en": "What the build needs",
+   "items": [
+    "ملف C يُترجم مع الرأس",
+    "ويُربط بالمكتبة",
+    "وبالترتيب الصحيح"
+   ],
+   "narration": "الربط يحتاج تعديل البناء: ملف C يُترجم مع الرأس الخاص بـ OCaml، ثم يُربط بالمكتبة وبالترتيب الصحيح. والترتيب مهمّ، لأنّ الرابط لا يعيد النظر في ملف قرأه قبل أن يعرف أنّه يحتاجه.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch23-index-p03",
+   "kicker": "نوع القيمة",
+   "kicker_en": "The value type",
+   "title": "كل شيء قيمة واحدة",
+   "title_en": "Everything is one value",
+   "items": [
+    "التمثيل الداخلي موحّد",
+    "الأعداد والمؤشّرات والحقول",
+    "وتُقرأ بوسائل معروفة"
+   ],
+   "narration": "التمثيل الداخلي يمرّ عبر نوع قيمة واحد: الأعداد والمؤشّرات والحقول كلّها تُمرَّر بالشكل نفسه. ومن لا يعرف هذا التمثيل يكتب شيفرة C تعمل مع الأعداد وتنكسر مع غيرها.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch23-index-p04",
+   "kicker": "تمثيل الأنواع",
+   "kicker_en": "Type representation",
+   "title": "كيف يبدو كل نوع",
+   "title_en": "How each type looks",
+   "items": [
+    "الأعداد الصحيحة موسومة",
+    "السلاسل والمصفوفات بمخطّط",
+    "والسجلات والمتغيّرات بترتيب معلن"
+   ],
+   "narration": "لكل نوع تمثيله: الأعداد الصحيحة موسومة ببتّ منخفض، والسلاسل والمصفوفات تحمل مخطّطها قبل بياناتها، والسجلات والمتغيّرات بترتيب معلن. ومن يعرف التمثيل يقرأ الذاكرة بثقة لا بتجربة.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch23-index-p05",
+   "kicker": "عمليات على القيم",
+   "kicker_en": "Operations",
+   "title": "تخصيص وقراءة",
+   "title_en": "Allocate and read",
+   "items": [
+    "تخصيص في الكومة",
+    "قراءة حقول",
+    "وإنشاء قيم جديدة"
+   ],
+   "narration": "العمليات على القيم تحتاج دوالًّا لا تعمل على القيم وحدها بل تُخبر جامع القمامة بما تفعل. والتخصيص والقراءة والإنشاء كلّها تمرّ بها، وهذا هو ما يمنع أن تفسد الذاكرة.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch23-index-p06",
+   "kicker": "جامع القمامة",
+   "kicker_en": "The garbage collector",
+   "title": "التعايش معه",
+   "title_en": "Living with it",
+   "items": [
+    "مؤشّرات الجذور تُعلن",
+    "والقيم المحفوظة تُسجَّل",
+    "وإلّا جُمعت من تحتك"
+   ],
+   "narration": "التعايش مع جامع القمامة هو أخطر ما في هذا الباب: ما تحفظه في شيفرة C من مؤشّرات يجب أن يُعلن كجذر، وإلّا جمعه الجامع وأنت تستعمله. والخطأ هنا لا يظهر فورًا بل بعد آلاف التشغيلات.",
+   "duration": 21.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch23-index-p07",
+   "kicker": "مثال كامل",
+   "kicker_en": "A complete example",
+   "title": "من الطرفين",
+   "title_en": "Both directions",
+   "items": [
+    "دالّة C تُغلَّف لـ OCaml",
+    "ودالّة OCaml تُنادَى من C",
+    "والوسائط تُترجم"
+   ],
+   "narration": "المثال الكامل في الفصل يعرض الاتجاهين معًا: دالّة C تُغلَّف لتُستدعى من OCaml، ودالّة OCaml تُنادَى من C. وبه يُفهم أنّ الربط عمل متكرّر له قالب، لا حالة خاصّة لكل دالّة.",
+   "duration": 19.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch23-index-p08",
+   "kicker": "الاستدعاءات الراجعة",
+   "kicker_en": "Callbacks",
+   "title": "من C إلى OCaml",
+   "title_en": "Back into OCaml",
+   "items": [
+    "مؤشّر دالّة يُحفظ",
+    "ويُستدعى من C",
+    "بشروط معلنة"
+   ],
+   "narration": "الاستدعاءات الراجعة من C إلى OCaml تحتاج حفظ مؤشّر الدالّة ثم استدعاءه من داخل شيفرة C، بشروط معلنة عن الخيوط والنطاقات. وهي أكثر ما يُخطئ فيه من يربط مكتبة C تستدعي ردودًا.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch23-index-p09",
+   "kicker": "الكتل المخصّصة",
+   "kicker_en": "Custom blocks",
+   "title": "نوع لا يعرفه الجامع",
+   "title_en": "A type the GC does not know",
+   "items": [
+    "بنية C تُغلَّف",
+    "بتعريف حجمها ومسحها",
+    "فتُعامل كقيمة عادية"
+   ],
+   "narration": "الكتل المخصّصة تغلّف بنية C في قيمة يعرفها الجامع: تُعرَّف عمليات الحجم والمسح، فتُعامل كقيمة عادية بلا نسخ. وهي الطريقة الصحيحة لتمرير بنية معقّدة لا تُترجم إلى نوع OCaml مباشرة.",
+   "duration": 18.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch23-index-p10",
+   "kicker": "الخلاصة",
+   "kicker_en": "The summary",
+   "title": "قواعد قليلة تُتّبع",
+   "title_en": "Few rules",
+   "items": [
+    "أعلن ما تحفظه",
+    "واحترم التمثيل",
+    "ولا تلمس القيم من خارج القواعد"
+   ],
+   "narration": "خلاصة الباب قواعد قليلة: أعلن ما تحفظه من قيم، واحترم التمثيل، ولا تلمس قيمة إلّا بالوسائل المعلنة. ومن اتّبعها يعمل ربطه سنوات، ومن تجاوزها يقضي أسابيع في خطأ يظهر عشوائيًّا.",
+   "duration": 18.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "ocaml-manual-ch23-index-p11",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التحسين باستخدام Flambda",
+   "title_en": "24 Optimisation with Flambda",
+   "byline": "الفصل التالي · التحسين باستخدام Flambda",
+   "url": "/book/ocaml-manual/ch24/index/",
+   "note": "دليل لغة OCaml — Xavier Leroy, Damien Doligez, Alain Frisch, Jacques Garrigue, Didier Rémy, KC Sivaramakrishnan and Jérôme Vouillon, INRIA (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0",
+   "narration": "في الفصل القادم ننتقل إلى التحسين: ما يفعله مترجم Flambda بالشيفرة، وكيف يُضبط بلا مفاجآت.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

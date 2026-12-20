@@ -1,0 +1,137 @@
+{
+ "id": "ocaml-manual/ch20",
+ "book": "ocaml-manual",
+ "title": "20 The debugger (ocamldebug) (المنقّح (ocamldebug))",
+ "head_left": "The OCaml Manual (دليل اللغة)",
+ "head_right": "Chapter 20 · The debugger (ocamldebug) (الفصل العشرون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/ocaml-manual/ch20--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch20-index-p01",
+   "kicker": "لماذا منقّح",
+   "kicker_en": "Why a debugger",
+   "title": "حالة البرنامج في لحظة",
+   "title_en": "State at a moment",
+   "items": [
+    "تشغيل متوقّف عند نقطة",
+    "وفحص القيم",
+    "ثم متابعة خطوة خطوة"
+   ],
+   "narration": "المنقّح يعطي ما لا يعطيه الطبع: حالة البرنامج في لحظة معيّنة. توقف التنفيذ عند نقطة، وتفحص القيم، ثم تتابع خطوة خطوة، فترى كيف وصل البرنامج إلى ما وصل إليه.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch20-index-p02",
+   "kicker": "الترجمة للتنقيح",
+   "kicker_en": "Compiling for it",
+   "title": "معلومات لا تُحذف",
+   "title_en": "Kept information",
+   "items": [
+    "خيار يُبقي معلومات التنقيح",
+    "وبدونه لا أسماء ولا أسطر",
+    "فالمنقّح يرى أرقامًا"
+   ],
+   "narration": "المنقّح لا يعمل على ملف بُني بلا معلومات تنقيح: بدونه لا أسماء ولا أسطر، ويرى أرقامًا لا معنى لها. ولهذا يُبنى للتنقيح بخيار يُبقي هذه المعلومات، ويُبنى للنشر بلا حرج من حذفها.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch20-index-p03",
+   "kicker": "الأوامر",
+   "kicker_en": "Commands",
+   "title": "لغة صغيرة داخل المنقّح",
+   "title_en": "A small language",
+   "items": [
+    "أمر للتشغيل",
+    "وأمر لنقطة توقّف",
+    "وأمر لفحص قيمة"
+   ],
+   "narration": "المنقّح له لغة صغيرة: أمر للتشغيل، وأمر لإضافة نقطة توقّف، وأمر لفحص قيمة. ومع حفظ الجلسات تصير هذه الأوامر سكربتًا يعاد تشغيله، فلا تُعاد كتابة الخطوات في كل مرّة.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch20-index-p04",
+   "kicker": "نقاط التوقّف",
+   "kicker_en": "Breakpoints",
+   "title": "أين يتوقّف",
+   "title_en": "Where it stops",
+   "items": [
+    "عند سطر معيّن",
+    "أو عند حدث",
+    "أو عند شرط يتحقّق"
+   ],
+   "narration": "نقطة التوقّف تُضبط عند سطر معيّن، أو عند حدث، أو عند شرط لا يتحقّق إلّا نادرًا. والنوع الأخير هو ما يوفّر الوقت في برنامج يعمل آلاف المرّات قبل أن يظهر فيه الخطأ.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch20-index-p05",
+   "kicker": "المكدّس والقيم",
+   "kicker_en": "Stack and values",
+   "title": "من نادى من",
+   "title_en": "Who called whom",
+   "items": [
+    "مكدّس الاستدعاءات كاملًا",
+    "وقيم المتغيّرات في كل إطار",
+    "والتنقّل بينها"
+   ],
+   "narration": "مكدّس الاستدعاءات يُقرأ كاملًا: من نادى من، وما قيمة كل متغيّر في كل إطار. والتنقّل بين الإطارات هو ما يكشف الخطأ الحقيقي، لأنّ الخطأ غالبًا في الإطار الذي لم تنظر إليه.",
+   "duration": 19.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch20-index-p06",
+   "kicker": "التحكّم",
+   "kicker_en": "Control",
+   "title": "خطوة وخطوة",
+   "title_en": "Step by step",
+   "items": [
+    "خطوة داخل دالّة",
+    "أو فوقها",
+    "حتى نقطة تالية"
+   ],
+   "narration": "التحكّم في التنفيذ ثلاث خطوات: خطوة تدخل الدالّة، وخطوة تمرّ فوقها، وخطوة تذهب إلى النقطة التالية. واختيار الخطوة الصحيحة هو نصف العمل، لأنّ الدخول في كل دالّة يُغرق في تفاصيل لا تخصّ الخطأ.",
+   "duration": 20.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "ocaml-manual-ch20-index-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التنقيح الأصلي (gdb, lldb)",
+   "title_en": "21 Native debugging (gdb, lldb)",
+   "byline": "الفصل التالي · التنقيح الأصلي (gdb, lldb)",
+   "url": "/book/ocaml-manual/ch21/index/",
+   "note": "دليل لغة OCaml — Xavier Leroy, Damien Doligez, Alain Frisch, Jacques Garrigue, Didier Rémy, KC Sivaramakrishnan and Jérôme Vouillon, INRIA (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0",
+   "narration": "في الفصل القادم ننتقل إلى التنقيح الأصلي: كيف تُنقّح برنامجًا مبنيًّا إلى شيفرة الآلة بأدوات النظام.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

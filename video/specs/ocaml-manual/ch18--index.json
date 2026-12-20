@@ -1,0 +1,105 @@
+{
+ "id": "ocaml-manual/ch18",
+ "book": "ocaml-manual",
+ "title": "18 Dependency generator (ocamldep) (مولّد التبعيات (ocamldep))",
+ "head_left": "The OCaml Manual (دليل اللغة)",
+ "head_right": "Chapter 18 · Dependency generator (ocamldep) (الفصل الثامن عشر)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/ocaml-manual/ch18--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch18-index-p01",
+   "kicker": "ما يفعله",
+   "kicker_en": "What it does",
+   "title": "من الاستيراد إلى تبعية",
+   "title_en": "Imports into dependencies",
+   "items": [
+    "يقرأ الملفات",
+    "ويستخرج ما تعتمد عليه",
+    "فيعرف ترتيب البناء"
+   ],
+   "narration": "مولّد التبعيات يقرأ ملفات المشروع ويستخرج منها ما يعتمد عليه كل ملف، فيعرف البناء ترتيب الترجمة بلا أن تكتبه بيدك. وهو صغير الحجم وأثره كبير في مشروع من عشرات الملفات.",
+   "duration": 18.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch18-index-p02",
+   "kicker": "الخيارات",
+   "kicker_en": "Options",
+   "title": "قليل ومحدّد",
+   "title_en": "Few and clear",
+   "items": [
+    "صيغة المخرج",
+    "تجاهل مجلدات",
+    "والفصل بين التبعيات"
+   ],
+   "narration": "خياراته قليلة ومحدّدة: صيغة المخرج التي تناسب أداة البناء، وتجاهل مجلدات لا تُقرأ، والفصل بين أنواع التبعيات. والقليل هنا مكسب، لأنّ الأداة تُستدعى في كل بناء.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch18-index-p03",
+   "kicker": "ملف نموطي",
+   "kicker_en": "A typical Makefile",
+   "title": "الترتيب يُكتب مرّة",
+   "title_en": "Written once",
+   "items": [
+    "قاعدة عامّة لكل ملف",
+    "والتبعيات تُقرأ من المخرج",
+    "فلا تُحدَّث يدويًّا"
+   ],
+   "narration": "ملف البناء النموطي يجمع كل ذلك: قاعدة عامّة تُترجم كل ملف إلى نظيره، والتبعيات تُقرأ من مخرج مولّد التبعيات. وبهذا يُكتب الترتيب مرّة، ولا يُحدَّث يدويًّا عند إضافة ملف.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch18-index-p04",
+   "kicker": "الفائدة",
+   "kicker_en": "The payoff",
+   "title": "بناء يعرف نفسه",
+   "title_en": "A build that knows",
+   "items": [
+    "إضافة ملف لا تكسر البناء",
+    "وحذف ملف لا يترك أثرًا",
+    "والبناء يبقى صحيحًا"
+   ],
+   "narration": "الفائدة أنّ البناء يعرف نفسه: إضافة ملف لا تكسر الترتيب، وحذف ملف لا يترك تبعية معلّقة، والبناء يبقى صحيحًا بلا تدخّل. وهذا هو الفرق بين بناء يُدار وبناء يُصلَّح كل مرّة.",
+   "duration": 19.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "ocaml-manual-ch18-index-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مولّد التوثيق (ocamldoc)",
+   "title_en": "19 The documentation generator (ocamldoc)",
+   "byline": "الفصل التالي · مولّد التوثيق (ocamldoc)",
+   "url": "/book/ocaml-manual/ch19/index/",
+   "note": "دليل لغة OCaml — Xavier Leroy, Damien Doligez, Alain Frisch, Jacques Garrigue, Didier Rémy, KC Sivaramakrishnan and Jérôme Vouillon, INRIA (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0",
+   "narration": "في الفصل القادم ننتقل إلى مولّد التوثيق: كيف تُستخرج وثائق مكتبة من تعليقاتها في الشيفرة.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "id": "ocaml-manual/ch05",
+ "book": "ocaml-manual",
+ "title": "5 Polymorphic variants (المتغيّرات متعدّدة الأشكال)",
+ "head_left": "The OCaml Manual (دليل اللغة)",
+ "head_right": "Chapter 5 · Polymorphic variants (الفصل الخامس)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/ocaml-manual/ch05--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch05-index-p01",
+   "kicker": "ما المختلف",
+   "kicker_en": "What is different",
+   "title": "أنواع تُبنى في مكانها",
+   "title_en": "Types built in place",
+   "items": [
+    "النوع المعتاد يُعلن مرّة باسم",
+    "المتغيّر متعدّد الأشكال يُكتب في التعبير",
+    "لا حاجة إلى تعريف نوع جديد"
+   ],
+   "narration": "المتغيّر متعدّد الأشكال نوع يُكتب في التعبير نفسه بدل أن يُعلن باسم في مكان آخر. ولهذا يمكن أن تحمل قائمة قيمًا من أنواع مختلفة ما دامت كلها من الشكل نفسه، بلا تعريف نوع جديد لكل استعمال.",
+   "duration": 22.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch05-index-p02",
+   "kicker": "الاستعمال الأساسي",
+   "kicker_en": "Basic use",
+   "title": "وسم بعلامة الاقتباس الخلفية",
+   "title_en": "A backtick tag",
+   "items": [
+    "القيمة تبدأ بعلامة واسم",
+    "الوسم وحده هو النوع",
+    "المطابقة عليه كأي نوع"
+   ],
+   "narration": "الاستعمال الأساسي بسيط: القيمة تبدأ بعلامة اقتباس خلفية يتبعها اسم، والوسم وحده هو النوع. والمطابقة عليه تعمل كأي مطابقة على نوع، فيُكتب النمط بالوسم نفسه وتُستخرج القيمة منه.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch05-index-p03",
+   "kicker": "الاستعمال المتقدّم",
+   "kicker_en": "Advanced use",
+   "title": "أنواع تُجمع وتُستنتج",
+   "title_en": "Unions inferred",
+   "items": [
+    "دالة تقبل عدّة وسوم",
+    "النوع يُستنتج من الاستعمال",
+    "الإغلاق الصريح عند الحاجة"
+   ],
+   "narration": "في الاستعمال المتقدّم تُجمع عدّة وسوم في نوع واحد تُستنتجه الدالة من طريقة استعمالها، فتقبل الدالة قيمًا من وسوم مختلفة وتعالج كل واحد بحالته. وحين يريد المبرمج تحديد المجموعة بدقّة يغلق النوع صراحةً.",
+   "duration": 20.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch05-index-p04",
+   "kicker": "مواطن الضعف",
+   "kicker_en": "Weaknesses",
+   "title": "ما تدفعه مقابل المرونة",
+   "title_en": "The price",
+   "items": [
+    "رسائل خطأ أطول",
+    "أنواع تُكتب صراحةً أحيانًا",
+    "تكرار في الإعلان عند الحدود"
+   ],
+   "narration": "للمتغيّرات متعدّدة الأشكال ثمن: رسائل الخطأ تصير أطول لأنّ النوع يُعرض كاملًا، وبعض الحدود تحتاج إعلانًا صريحًا يكرّر الوسوم. ومواطن الضعف هذه مذكورة في الفصل صراحةً، والاختيار بينها وبين الأنواع المسمّاة قرار هندسي لا قاعدة.",
+   "duration": 21.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "ocaml-manual-ch05-index-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تعدّد الأشكال وحدوده",
+   "title_en": "6 Polymorphism and its limitations",
+   "byline": "الفصل التالي · تعدّد الأشكال وحدوده",
+   "url": "/book/ocaml-manual/ch06/index/",
+   "note": "دليل لغة OCaml — Xavier Leroy, Damien Doligez, Alain Frisch, Jacques Garrigue, Didier Rémy, KC Sivaramakrishnan and Jérôme Vouillon, INRIA (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0",
+   "narration": "في الفصل القادم ننتقل إلى حدود تعدّد الأشكال: الحالات التي يستنتج فيها المدقّق نوعًا أقل عمومية ممّا هو متوقّع، ولماذا.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

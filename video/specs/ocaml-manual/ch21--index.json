@@ -1,0 +1,105 @@
+{
+ "id": "ocaml-manual/ch21",
+ "book": "ocaml-manual",
+ "title": "21 Native debugging (gdb, lldb) (التنقيح الأصلي (gdb, lldb))",
+ "head_left": "The OCaml Manual (دليل اللغة)",
+ "head_right": "Chapter 21 · Native debugging (gdb, lldb) (الفصل الحادي والعشرون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/ocaml-manual/ch21--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch21-index-p01",
+   "kicker": "نظرة عامة",
+   "kicker_en": "Overview",
+   "title": "أدوات النظام على شيفرة OCaml",
+   "title_en": "System tools",
+   "items": [
+    "المنقّح الخاص يعمل على الشيفرة البايتية",
+    "الأصلي يحتاج أدوات النظام",
+    "والمعلومات نفسها"
+   ],
+   "narration": "التنقيح الأصلي يستعمل أدوات النظام على برنامج مبنيّ إلى شيفرة الآلة. والمنقّح الخاص يعمل على الشيفرة البايتية، أمّا الشيفرة الأصلية فتحتاج أداة مثل جي دي بي أو إل إل دي بي، والمعلومات التي تُقرأ هي نفسها.",
+   "duration": 22.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch21-index-p02",
+   "kicker": "الترجمة",
+   "kicker_en": "Compiling",
+   "title": "معلومات تنقيح للمترجم الأصلي",
+   "title_en": "Debug info",
+   "items": [
+    "خيار يُبقي الأسماء والأسطر",
+    "وخيار يمنع حذف ما لا يُستعمل",
+    "وإلّا ضاعت المتغيّرات"
+   ],
+   "narration": "الترجمة للتنقيح الأصلي تحتاج خيارًا يُبقي الأسماء والأسطر، وآخر يمنع حذف ما لا يُستعمل. وبدون الثاني تختفي متغيّرات من المنقّح لأنّ المحسّن حذفها، فيظنّ المبرمج أنّ خطأه في مكان آخر.",
+   "duration": 18.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch21-index-p03",
+   "kicker": "جي دي بي",
+   "kicker_en": "GDB",
+   "title": "أوامر يعرفها المبرمج",
+   "title_en": "Familiar commands",
+   "items": [
+    "نقطة توقّف على دالّة",
+    "فحص قيمة",
+    "والمكدّس كما هو"
+   ],
+   "narration": "مع جي دي بي تُستعمل الأوامر المعتادة: نقطة توقّف على دالّة أو سطر، وفحص قيمة، وقراءة المكدّس. وما يخصّ OCaml هو كيف تُسمّى القيم، لأنّ التمثيل الداخلي يختلف عن الشيفرة التي كتبتها.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch21-index-p04",
+   "kicker": "إل إل دي بي",
+   "kicker_en": "LLDB",
+   "title": "البديل على أنظمة أخرى",
+   "title_en": "The other debugger",
+   "items": [
+    "الأوامر نفسها بمعانٍ قريبة",
+    "والمعلومات نفسها",
+    "والاختيار بحسب النظام"
+   ],
+   "narration": "إل إل دي بي هو البديل على الأنظمة التي تعتمده، وأوامره قريبة المعنى من الأولى، والمعلومات التي يقرأها هي نفسها. والاختيار بينهما بحسب النظام لا بحسب القدرة.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "ocaml-manual-ch21-index-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "قياس الأداء (ocamlprof, perf)",
+   "title_en": "22 Profiling (ocamlprof, perf)",
+   "byline": "الفصل التالي · قياس الأداء (ocamlprof, perf)",
+   "url": "/book/ocaml-manual/ch22/index/",
+   "note": "دليل لغة OCaml — Xavier Leroy, Damien Doligez, Alain Frisch, Jacques Garrigue, Didier Rémy, KC Sivaramakrishnan and Jérôme Vouillon, INRIA (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0",
+   "narration": "في الفصل القادم ننتقل إلى قياس الأداء: كيف تعرف أين يذهب الزمن بدل أن تخمّن.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

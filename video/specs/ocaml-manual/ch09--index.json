@@ -1,0 +1,137 @@
+{
+ "id": "ocaml-manual/ch09",
+ "book": "ocaml-manual",
+ "title": "9 Parallel programming (البرمجة المتوازية)",
+ "head_left": "The OCaml Manual (دليل اللغة)",
+ "head_right": "Chapter 9 · Parallel programming (الفصل التاسع)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/ocaml-manual/ch09--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch09-index-p01",
+   "kicker": "ما يعطيه OCaml 5",
+   "kicker_en": "What OCaml 5 gives",
+   "title": "نطاقات لا خيوط",
+   "title_en": "Domains, not threads",
+   "items": [
+    "بدائيات منخفضة المستوى في المكتبة",
+    "ومكتبات أعلى مستوى موصى بها",
+    "الحساب الحقيقي في عدّة نطاقات"
+   ],
+   "narration": "ينظر هذا الفصل إلى إمكانيات البرمجة المتوازية في OCaml: المكتبة القياسية تعطي بدائيات منخفضة المستوى، والتوصية أن يستعمل المبرمج مكتبات أعلى مستوى. والوحدة الحقيقية للتوازي هنا النطاق، لا الخيط.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch09-index-p02",
+   "kicker": "النطاقات",
+   "kicker_en": "Domains",
+   "title": "كل نطاق يعمل وحده",
+   "title_en": "Each domain alone",
+   "items": [
+    "النطاق وحدة تنفيذ مستقلّة",
+    "الضمّ ينتظر انتهاءه",
+    "الحالة المشتركة بينها بحاجة إلى مزامنة"
+   ],
+   "narration": "النطاق وحدة تنفيذ مستقلّة تعمل بالتوازي مع غيره، وضمّه يعني انتظار انتهائه وجمع نتيجته. وما يُشترك بين نطاقين من حالة يحتاج مزامنة صريحة، وهذا هو مصدر كل صعوبة في هذا الفصل.",
+   "duration": 19.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch09-index-p03",
+   "kicker": "مكتبة domainslib",
+   "kicker_en": "domainslib",
+   "title": "توازي متشعّب",
+   "title_en": "Nested parallelism",
+   "items": [
+    "مهامّ متوازية داخل مهامّ",
+    "بنى تكرار متوازي",
+    "فيبوناتشي مثالًا"
+   ],
+   "narration": "مكتبة domainslib تعطي توازيًا متشعّبًا: مهامّ متوازية تُطلق مهامّ متوازية داخل نفسها، وبنى تكرار متوازي تُوزّع العمل. ومثال فيبوناتشي هو أبسط ما يُظهر الفكرة: نداءان متوازيان على نصفين مستقلّين.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch09-index-p04",
+   "kicker": "جمع القمامة",
+   "kicker_en": "Garbage collection",
+   "title": "جامع يعمل بالتوازي",
+   "title_en": "A parallel collector",
+   "items": [
+    "لكل نطاق مساحته",
+    "العمل الأكبر يُوزّع",
+    "الزمن يتوقّف عند حدود معروفة"
+   ],
+   "narration": "جمع القمامة في OCaml 5 يعمل بالتوازي: لكل نطاق مساحته الخاصّة، والعمل الأكبر يُوزّع بين النطاقات. وما يتوقّف من العالم يتوقّف عند حدود معروفة، فيبقى الزمن المتوقّف صغيرًا ومقروءًا.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch09-index-p05",
+   "kicker": "نموذج الذاكرة",
+   "kicker_en": "The memory model",
+   "title": "الأجزاء السهلة أولًا",
+   "title_en": "The easy bits",
+   "items": [
+    "القراءة والكتابة العادية",
+    "المزامنة الحاجبة",
+    "المتغيّرات الذرّية"
+   ],
+   "narration": "نموذج الذاكرة في هذا الفصل هو الأجزاء السهلة: القراءة والكتابة العادية، والمزامنة الحاجبة التي توقف نطاقًا حتى تتحقّق حالة، والمتغيّرات الذرّية التي تُقرأ وتُكتب بلا انقسام. والأجزاء الصعبة لها فصل كامل بعد هذا.",
+   "duration": 20.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch09-index-p06",
+   "kicker": "التفاعل مع الخارج",
+   "kicker_en": "Interop",
+   "title": "خيوط النظام وارتباطات C",
+   "title_en": "Systhreads and C",
+   "items": [
+    "النطاق ليس خيط نظام",
+    "الخيوط النظامية تعمل داخل نطاق",
+    "وارتباطات C تحتاج انتباهًا"
+   ],
+   "narration": "النطاق ليس خيط نظام، والخيوط النظامية تعمل داخل نطاق واحد. وارتباطات C تحتاج انتباهًا خاصًّا، لأنّ شيفرة C لا تعرف بالنطاقات ولا بنموذج الذاكرة، فيجب أن يُعلن ما يُشارك معها بدقّة.",
+   "duration": 19.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "ocaml-manual-ch09-index-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "نموذج الذاكرة: الأجزاء الصعبة",
+   "title_en": "10 Memory model: The hard bits",
+   "byline": "الفصل التالي · نموذج الذاكرة: الأجزاء الصعبة",
+   "url": "/book/ocaml-manual/ch10/index/",
+   "note": "دليل لغة OCaml — Xavier Leroy, Damien Doligez, Alain Frisch, Jacques Garrigue, Didier Rémy, KC Sivaramakrishnan and Jérôme Vouillon, INRIA (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0",
+   "narration": "في الفصل القادم ننتقل إلى نموذج الذاكرة نفسه: لماذا هو مرخي، وما الذي يضمنه للمبرمج الذي لا يترك تسابقات.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

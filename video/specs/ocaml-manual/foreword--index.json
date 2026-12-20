@@ -1,0 +1,89 @@
+{
+ "id": "ocaml-manual/foreword",
+ "book": "ocaml-manual",
+ "title": "Foreword (تصدير)",
+ "head_left": "The OCaml Manual (دليل اللغة)",
+ "head_right": "Foreword (تصدير)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/ocaml-manual/foreword--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "ocaml-manual-foreword-index-p01",
+   "kicker": "ما هذا الدليل",
+   "kicker_en": "What this manual is",
+   "title": "مرجع لا مقدّمة تعليمية",
+   "title_en": "A reference, not a tutorial",
+   "items": [
+    "يسرد تراكيب اللغة",
+    "يعطي صياغتها ودلالتها غير الرسمية",
+    "يفترض معرفة عملية سابقة باللغة"
+   ],
+   "narration": "هذا الدليل مرجعٌ للغة OCaml، يسرد تراكيب اللغة ويعطي صياغتها الدقيقة ودلالتها غير الرسمية. وليس مقدّمة تعليمية، بل يفترض وجود معرفة عملية جيدة باللغة، ولهذا يُقرأ للتحقّق لا للتعلّم من الصفر.",
+   "duration": 19.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ocaml-manual-foreword-index-p02",
+   "kicker": "الاصطلاحات",
+   "kicker_en": "Conventions",
+   "title": "كيف يُطبع الكود",
+   "title_en": "How code is printed",
+   "items": [
+    "الشيفرة بخطّ ثابت",
+    "الكلمات المفتاحية بحروفها",
+    "الأمثلة قصيرة ومكتفية بذاتها"
+   ],
+   "narration": "الاصطلاحات في الدليل تحكم كيف يُطبع الكود: الشيفرة بخطّ ثابت، والكلمات المفتاحية بحروفها، والأمثلة قصيرة ومكتفية بذاتها. ومعرفة الاصطلاح توفّر وقتًا في القراءة، لأنّك تعرف ما هو شيفرة وما هو شرح.",
+   "duration": 19.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ocaml-manual-foreword-index-p03",
+   "kicker": "الرخصة والتوفّر",
+   "kicker_en": "Licence and availability",
+   "title": "نصّ متاح وتوزيع مفتوح",
+   "title_en": "Open text",
+   "items": [
+    "رخصة المشاع الإبداعي بالإسناد والترخيص بالمثل",
+    "الترجمة العربية غير رسمية",
+    "حقوق العمل الأصلي محفوظة لأصحابه"
+   ],
+   "narration": "نصّ الدليل منشور برخصة تسمح بالتوزيع والاشتقاق مع الإسناد والترخيص بالمثل، وهذه الترجمة العربية غير رسمية وتُنسب إلى أصحاب العمل الأصلي. والرخصة هي ما يجعل تعريب المرجع كاملًا ممكنًا وقانونيًّا.",
+   "duration": 18.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "ocaml-manual-foreword-index-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "اللغة الأساسية",
+   "title_en": "1 The core language",
+   "byline": "الفصل التالي · اللغة الأساسية",
+   "url": "/book/ocaml-manual/ch01/index/",
+   "note": "دليل لغة OCaml — Xavier Leroy, Damien Doligez, Alain Frisch, Jacques Garrigue, Didier Rémy, KC Sivaramakrishnan and Jérôme Vouillon, INRIA (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0",
+   "narration": "في الفصل القادم نبدأ بلغة اللغة نفسها: نظام الوحدات، وهو أداة تنظيم البرامج الكبيرة في OCaml.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "id": "ocaml-manual/ch29",
+ "book": "ocaml-manual",
+ "title": "29 The core library (المكتبة الأساسية)",
+ "head_left": "The OCaml Manual (دليل اللغة)",
+ "head_right": "Chapter 29 · The core library (الفصل التاسع والعشرون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/ocaml-manual/ch29--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch29-index-p01",
+   "kicker": "ما هي",
+   "kicker_en": "What it is",
+   "title": "أنواع مدمجة ووحدة واحدة",
+   "title_en": "Built-ins and one module",
+   "items": [
+    "تصريحات أنواع واستثناءات مدمجة",
+    "ووحدة توفّر عمليات عليها",
+    "وتربط تلقائيًّا"
+   ],
+   "narration": "المكتبة الأساسية مؤلَّفة من تصريحات للأنواع والاستثناءات المدمجة، إضافةً إلى وحدة توفّر عمليات أساسية على هذه الأنواع. والوحدة تُربط تلقائيًّا بملفات الشيفرة، فلا تحتاج إلى إضافتها في سطر الأوامر.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch29-index-p02",
+   "kicker": "الفتح التلقائي",
+   "kicker_en": "Opened for you",
+   "title": "أسماء بلا تأهيل",
+   "title_en": "Unqualified names",
+   "items": [
+    "الوحدة تُفتح عند كل ترجمة",
+    "فتُستعمل أسماؤها بلا بادئة",
+    "وهذا سبب شيوعها"
+   ],
+   "narration": "الوحدة تُفتح تلقائيًّا عند بدء أي ترجمة أو عند إطلاق النظام التفاعلي، فتُستعمل أسماؤها بلا تأهيل. وهذا سبب شيوعها، وسبب أن لا أحد يكتب سطر فتحها: هو موجود دائمًا.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch29-index-p03",
+   "kicker": "ما فيها",
+   "kicker_en": "What is inside",
+   "title": "الأنواع التي لا تُستورد",
+   "title_en": "Types you never import",
+   "items": [
+    "أنواع أساسية معرّفة في اللغة",
+    "واستثناءات معرّفة مسبقًا",
+    "وعمليات عليها"
+   ],
+   "narration": "فيها الأنواع التي لا تُستورد لأنّها معرّفة في اللغة نفسها: الأعداد والسلاسل والقوائم والمصفوفات، والاستثناءات المعرّفة مسبقًا، والعمليات التي تعمل عليها. ومعرفتها تعني أن تعرف ما هو في اللغة وما هو في مكتبة.",
+   "duration": 20.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "ocaml-manual-ch29-index-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المكتبة القياسية",
+   "title_en": "30 The standard library",
+   "byline": "الفصل التالي · المكتبة القياسية",
+   "url": "/book/ocaml-manual/ch30/index/",
+   "note": "دليل لغة OCaml — Xavier Leroy, Damien Doligez, Alain Frisch, Jacques Garrigue, Didier Rémy, KC Sivaramakrishnan and Jérôme Vouillon, INRIA (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0",
+   "narration": "في الفصل القادم ننتقل إلى المكتبة القياسية: الوحدات التي تُربط تلقائيًّا لكن لا تُفتح تلقائيًّا.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

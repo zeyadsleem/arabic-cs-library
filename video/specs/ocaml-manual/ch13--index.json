@@ -1,0 +1,137 @@
+{
+ "id": "ocaml-manual/ch13",
+ "book": "ocaml-manual",
+ "title": "13 Batch compilation (ocamlc) (الترجمة الدفعية (ocamlc))",
+ "head_left": "The OCaml Manual (دليل اللغة)",
+ "head_right": "Chapter 13 · Batch compilation (ocamlc) (الفصل الثالث عشر)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/ocaml-manual/ch13--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch13-index-p01",
+   "kicker": "نظرة عامة",
+   "kicker_en": "Overview",
+   "title": "من ملفات إلى برنامج",
+   "title_en": "Files into a program",
+   "items": [
+    "ترجمة كل وحدة إلى ملف وسيط",
+    "ثم ربطها في برنامج",
+    "الترتيب يتبع التبعيات"
+   ],
+   "narration": "المترجم الدفعي يحوّل مشروعًا من ملفات إلى برنامج: تُترجم كل وحدة إلى ملف وسيط، ثم تُربط الملفات في برنامج واحد. والترتيب يتبع التبعيات لا ترتيب الأسماء في المجلّد.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch13-index-p02",
+   "kicker": "الخيارات",
+   "kicker_en": "Options",
+   "title": "ما يغيّر السلوك",
+   "title_en": "What changes behaviour",
+   "items": [
+    "مجلدات البحث عن الوحدات",
+    "مكتبات تُربط",
+    "ومستوى التحذيرات"
+   ],
+   "narration": "خيارات المترجم هي ما يغيّر سلوكه: مجلّدات البحث عن الوحدات، والمكتبات التي تُربط، ومستوى التحذيرات. والخيارات تُكتب في ملف بناء لا في سطر يعاد كتابته، وإلّا اختلف بناء جهاز عن آخر.",
+   "duration": 19.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch13-index-p03",
+   "kicker": "الوحدات والملفات",
+   "kicker_en": "Modules and files",
+   "title": "ملف يعني وحدة",
+   "title_en": "A file is a module",
+   "items": [
+    "اسم الملف هو اسم الوحدة",
+    "ملف التوقيع يعلن ما يُرى",
+    "ملف التنفيذ يحمل الباقي"
+   ],
+   "narration": "في الترجمة الدفعية كل ملف وحدة، واسم الملف هو اسم الوحدة. وملف التوقيع يعلن ما يُرى منها، وملف التنفيذ يحمل الباقي، ولهذا كانت الترجمة المنفصلة ممكنة: ما يعتمد عليه غير الملف هو توقيعه.",
+   "duration": 20.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch13-index-p04",
+   "kicker": "الأخطاء الشائعة",
+   "kicker_en": "Common errors",
+   "title": "ثلاثة أخطاء تتكرّر",
+   "title_en": "Three repeated errors",
+   "items": [
+    "وحدة غير موجودة في مجلد البحث",
+    "تبعية ناقصة في الربط",
+    "توقيع لا يطابق التنفيذ"
+   ],
+   "narration": "الأخطاء الشائعة ثلاثة: وحدة لا يجدها المترجم لأنّ مجلدها ليس في مسار البحث، أو تبعية ناقصة عند الربط، أو توقيع لا يطابق التنفيذ. وكلها تظهر في البناء لا في التشغيل، وهذا مكسب المترجم.",
+   "duration": 20.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch13-index-p05",
+   "kicker": "التحذيرات",
+   "kicker_en": "Warnings",
+   "title": "مرجع لا قائمة قصيرة",
+   "title_en": "A reference",
+   "items": [
+    "لكل تحذير رقمه",
+    "يمكن تعطيله أو ترقيته إلى خطأ",
+    "والمرجع يشرح كل واحد"
+   ],
+   "narration": "مرجع التحذيرات يبيّن أنّ لكل تحذير رقمًا، وأنّ التحذير يمكن تعطيله أو ترقيته إلى خطأ. والفرق بين مشروع يُبنى ومشروع يُبنى بثقة هو في العادة قائمة تحذيرات مقروءة لا خيارات إضافية.",
+   "duration": 19.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch13-index-p06",
+   "kicker": "من المترجم إلى المشروع",
+   "kicker_en": "From compiler to project",
+   "title": "البناء وصف مكتوب",
+   "title_en": "A written description",
+   "items": [
+    "الملفات والترتيب والتبعيات",
+    "في ملف واحد",
+    "يعمل على كل جهاز"
+   ],
+   "narration": "ما يخرج به القارئ من الفصل أنّ البناء وصف مكتوب: الملفات والترتيب والتبعيات والخيارات في ملف واحد يعمل على كل جهاز. ومن يترك البناء في ذاكرته يدفع ثمنه في كل نشر.",
+   "duration": 19.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "ocaml-manual-ch13-index-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "النظام التفاعلي أو REPL (ocaml)",
+   "title_en": "14 The toplevel system or REPL (ocaml)",
+   "byline": "الفصل التالي · النظام التفاعلي أو REPL (ocaml)",
+   "url": "/book/ocaml-manual/ch14/index/",
+   "note": "دليل لغة OCaml — Xavier Leroy, Damien Doligez, Alain Frisch, Jacques Garrigue, Didier Rémy, KC Sivaramakrishnan and Jérôme Vouillon, INRIA (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0",
+   "narration": "في الفصل القادم ننتقل إلى النظام التفاعلي: كيف تُجرَّب التعابير سطرًا سطرًا، وما التوجيهات التي يقبلها.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

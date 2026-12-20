@@ -1,0 +1,137 @@
+{
+ "id": "ocaml-manual/ch06",
+ "book": "ocaml-manual",
+ "title": "6 Polymorphism and its limitations (تعدّد الأشكال وحدوده)",
+ "head_left": "The OCaml Manual (دليل اللغة)",
+ "head_right": "Chapter 6 · Polymorphism and its limitations (الفصل السادس)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/ocaml-manual/ch06--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch06-index-p01",
+   "kicker": "المشكلة",
+   "kicker_en": "The problem",
+   "title": "نوع أقل عمومية ممّا يُتوقّع",
+   "title_en": "Less general than expected",
+   "items": [
+    "الحالات التي يتفاعل فيها الأثر الجانبي مع التنميط",
+    "أو تصعب فيها العودية متعدّدة الأشكال",
+    "أو يكون التعدّد عالي الرتبة"
+   ],
+   "narration": "يتناول هذا الفصل مسائل متقدّمة تتعلّق بحدود الدوال والأنواع متعدّدة الأشكال: حالات في OCaml قد يكون فيها النوع الذي يستنتجه المدقّق أقل عمومية ممّا هو متوقّع. وقد ينشأ ذلك من التفاعل بين الآثار الجانبية والتنميط، أو من صعوبات العودية متعدّدة الأشكال الضمنية وتعدّد الأشكال عالي الرتبة.",
+   "duration": 28.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch06-index-p02",
+   "kicker": "ضعف التعدّد",
+   "kicker_en": "Weak polymorphism",
+   "title": "نوع ضعيف ينتظر",
+   "title_en": "A type that waits",
+   "items": [
+    "النوع يحمل متغيّرًا لم يُحلّ بعد",
+    "يُحلّ عند أول استعمال",
+    "فيتقيّد بما استُعمل به أوّلًا"
+   ],
+   "narration": "النوع الضعيف نوع يحمل متغيّرًا لم يُحلّ بعد، ويُحلّ عند أول استعمال فيتقيّد به. ولهذا تنجح الدالة في الاستعمال الأول ثم ترفض الثاني بنوع آخر، وهذا ما يبدو غريبًا لمن لا يعرف أنّ النوع كان ينتظر.",
+   "duration": 22.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch06-index-p03",
+   "kicker": "قيد القيمة",
+   "kicker_en": "The value restriction",
+   "title": "لماذا يحدث هذا",
+   "title_en": "Why it happens",
+   "items": [
+    "التعميم يحدث عند القيم لا عند التعبيرات",
+    "الأثر الجانبي يمنع التعميم",
+    "الحلّ: اسم القيمة أولًا"
+   ],
+   "narration": "سبب هذا أنّ التعميم يحدث عند القيم لا عند كل تعبير: تعبير له أثر جانبي لا يُعمَّم نوعه، لأنّ تعميمه كان سيسمح باستعماله بنوعين مختلفين على محلّ واحد. والحلّ العملي أن تُسمّى القيمة أولًا ثم تُستعمل، فيقع التعميم عند الاسم.",
+   "duration": 25.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch06-index-p04",
+   "kicker": "القيد المخفَّف",
+   "kicker_en": "The relaxed restriction",
+   "title": "تخفيف حيث لا خطر",
+   "title_en": "Relaxed where safe",
+   "items": [
+    "أنواع لا تقبل التحوير تُعمَّم",
+    "التحوير هو الخطر لا الاسم",
+    "قاعدة أدقّ من منع عامّ"
+   ],
+   "narration": "القيد المخفَّف يسمح بالتعميم حين يكون النوع من صنف لا يقبل التحوير في مكانه، فالخطر هو التحوير لا مجرّد وجود أثر جانبي. وبهذا تصير القاعدة أدقّ من منع عامّ، وتعمل تعبيرات كثيرة بلا حاجة إلى اسم وسيط.",
+   "duration": 23.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch06-index-p05",
+   "kicker": "التغاير",
+   "kicker_en": "Variance",
+   "title": "أي اتجاه يمرّر النوع",
+   "title_en": "Which way the type flows",
+   "items": [
+    "التغاير يوصف على معاملات النوع",
+    "ويحدّد ما يُعمَّم بأمان",
+    "ويُستنتج أو يُعلن"
+   ],
+   "narration": "التغاير يصف على أي معاملات النوع يمكن أن يمرّ النوع الفرعي، ويحدّد ما يُعمَّم بأمان. وهو يُستنتج من تعريف النوع أو يُعلن صراحةً، وبه تعرف المكتبة أنّ نوعًا ما يقبل التعميم المخفَّف أصلًا.",
+   "duration": 20.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch06-index-p06",
+   "kicker": "العودية متعدّدة الأشكال",
+   "kicker_en": "Polymorphic recursion",
+   "title": "دالة تُنادى بنوع آخر",
+   "title_en": "Called at another type",
+   "items": [
+    "العودية العادية تستدعي بالنوع نفسه",
+    "هنا تستدعي بنوع مختلف في كل مستوى",
+    "وتحتاج تعليقًا صريحًا"
+   ],
+   "narration": "العودية متعدّدة الأشكال حالة تستدعي فيها الدالة نفسها بنوع مختلف في كل مستوى، كأن تعمل على شجرة من نوع وتستدعي نفسها على نوع آخر داخلها. والاستنتاج لا يستطيع تخمين ذلك، فتحتاج الدالة تعليقًا صريحًا يعلن نوعها في كل نداء.",
+   "duration": 24.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "ocaml-manual-ch06-index-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أنواع البيانات الجبرية المعمّمة",
+   "title_en": "7 Generalized algebraic datatypes",
+   "byline": "الفصل التالي · أنواع البيانات الجبرية المعمّمة",
+   "url": "/book/ocaml-manual/ch07/index/",
+   "note": "دليل لغة OCaml — Xavier Leroy, Damien Doligez, Alain Frisch, Jacques Garrigue, Didier Rémy, KC Sivaramakrishnan and Jérôme Vouillon, INRIA (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0",
+   "narration": "في الفصل القادم ننتقل إلى أنواع البيانات الجبرية المعمّمة: أنواع مجموع تتغيّر قيودها بحسب الباني، ويُدقّق بها المدقّق أدقّ تدقيق.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

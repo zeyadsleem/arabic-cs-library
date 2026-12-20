@@ -1,0 +1,122 @@
+{
+ "id": "ocaml-manual/ch16",
+ "book": "ocaml-manual",
+ "title": "16 Native-code compilation (ocamlopt) (الترجمة إلى الشيفرة الأصلية (ocamlopt))",
+ "head_left": "The OCaml Manual (دليل اللغة)",
+ "head_right": "Chapter 16 · Native-code compilation (ocamlopt) (الفصل السادس عشر)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/ocaml-manual/ch16--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch16-index-p01",
+   "kicker": "نظرة عامة",
+   "kicker_en": "Overview",
+   "title": "من الشيفرة إلى الآلة",
+   "title_en": "To machine code",
+   "items": [
+    "ترجمة إلى شيفرة الآلة مباشرة",
+    "ملف تنفيذي مستقلّ",
+    "وسرعة أعلى"
+   ],
+   "narration": "مترجم الشيفرة الأصلية يترجم البرنامج إلى شيفرة الآلة مباشرة، فيخرج ملف تنفيذي مستقلّ يعمل بلا مفسّر. والسرعة أعلى، والثمن أنّ الملف مرتبط بمعمارية الجهاز الذي بُني له.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch16-index-p02",
+   "kicker": "الخيارات",
+   "kicker_en": "Options",
+   "title": "ما يغيّر المخرج",
+   "title_en": "What changes the output",
+   "items": [
+    "مستوى التحسين",
+    "معلومات التنقيح",
+    "والمكتبات المربوطة"
+   ],
+   "narration": "خيارات المترجم الأصلي تغيّر المخرج: مستوى التحسين، ومعلومات التنقيح التي تُضاف أو تُحذف، والمكتبات التي تُربط. والتحسين يزيد زمن البناء ويقلّل زمن التشغيل، وهو مقايضة لا خيار مجّاني.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch16-index-p03",
+   "kicker": "الأخطاء الشائعة",
+   "kicker_en": "Common errors",
+   "title": "ما يختلف عن الشيفرة البايتية",
+   "title_en": "Different from bytecode",
+   "items": [
+    "وحدة مربوطة بالشيفرة البايتية فقط",
+    "ترتيب ربط مختلف",
+    "ومكتبة C مفقودة"
+   ],
+   "narration": "الأخطاء الشائعة هنا تختلف عن الشيفرة البايتية: وحدة لا توجد إلّا بصيغة الشيفرة البايتية، أو ترتيب ربط مختلف، أو مكتبة C مفقودة عند الربط. ورسالة الخطأ تقول أي واحد منها، لكنّها لا تقول إنّك بنيت بالصيغة الخطأ.",
+   "duration": 23.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch16-index-p04",
+   "kicker": "التشغيل",
+   "kicker_en": "Running it",
+   "title": "ملف يعمل وحده",
+   "title_en": "Standalone",
+   "items": [
+    "لا يحتاج مفسّرًا",
+    "ولا ملفات وسيطة",
+    "والتبعيات تُحلّ عند البناء"
+   ],
+   "narration": "الملف الناتج يعمل وحده: لا يحتاج مفسّرًا ولا ملفات وسيطة، والتبعيات كلّها حُلّت عند البناء. ولهذا يُنشر الملف وحده، وهذا مكسب كبير في النشر وفي الصور المصغّرة.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch16-index-p05",
+   "kicker": "التوافق",
+   "kicker_en": "Compatibility",
+   "title": "الاثنان معًا في مشروع",
+   "title_en": "Both in one project",
+   "items": [
+    "الشيفرة البايتية للتنقيح السريع",
+    "والأصلية للنشر",
+    "ونفس الشيفرة تُبنى بالاثنين"
+   ],
+   "narration": "المترجمان متوافقان: الشيفرة البايتية تُستعمل للتنقيح السريع لأنّ البناء أسرع، والأصلية للنشر لأنّ التشغيل أسرع. ونفس الشيفرة تُبنى بالاثنين، فيُختار لكل مرحلة ما يناسبها.",
+   "duration": 15.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "ocaml-manual-ch16-index-p06",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مولّدات المحلّلات والمحلّلات النحوية (ocamllex, ocamlyacc)",
+   "title_en": "17 Lexer and parser generators (ocamllex, ocamlyacc)",
+   "byline": "الفصل التالي · مولّدات المحلّلات والمحلّلات النحوية (ocamllex, ocamlyacc)",
+   "url": "/book/ocaml-manual/ch17/index/",
+   "note": "دليل لغة OCaml — Xavier Leroy, Damien Doligez, Alain Frisch, Jacques Garrigue, Didier Rémy, KC Sivaramakrishnan and Jérôme Vouillon, INRIA (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0",
+   "narration": "في الفصل القادم ننتقل إلى مولّدات المحلّلات: كيف يُكتب محلّل معجمي ومحلّل نحوي بأداتين من التوزيعة.",
+   "reveal_at": "auto",
+   "duration": 14,
+   "title_px": 60
+  }
+ ]
+}

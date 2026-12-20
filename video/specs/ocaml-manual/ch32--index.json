@@ -1,0 +1,89 @@
+{
+ "id": "ocaml-manual/ch32",
+ "book": "ocaml-manual",
+ "title": "32 The unix library: Unix system calls (مكتبة unix: نداءات نظام Unix)",
+ "head_left": "The OCaml Manual (دليل اللغة)",
+ "head_right": "Chapter 32 · The unix library: Unix system calls (الفصل الثاني والثلاثون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/ocaml-manual/ch32--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch32-index-p01",
+   "kicker": "ما تتيحه",
+   "kicker_en": "What it gives",
+   "title": "نداءات النظام من OCaml",
+   "title_en": "System calls",
+   "items": [
+    "كثير من نداءات نظام يونكس",
+    "ودوال المكتبة المتصلة به",
+    "بصيغتين موسومة وغير موسومة"
+   ],
+   "narration": "مكتبة نداءات النظام تتيح لبرامج OCaml استعمال كثير من نداءات نظام يونكس ودوال المكتبة المتصلة به. وتأتي بصيغتين: واحدة بوسائط عادية، وأخرى بوسائط موسومة، والاثنان من الوظيفة نفسها.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch32-index-p02",
+   "kicker": "التوفّر",
+   "kicker_en": "Availability",
+   "title": "ليست كل الدوال في كل نظام",
+   "title_en": "Not everywhere",
+   "items": [
+    "الصيغ تختلف بين الأنظمة",
+    "والدالّة الغائبة ترفع استثناءً",
+    "عند الاستدعاء لا عند البناء"
+   ],
+   "narration": "لا توفّر جميع صيغ يونكس كل الدوال، والدالّة الغائبة ترفع استثناءً عند استدعائها لا عند البناء. ولهذا يُفحص التوفّر في وقت التشغيل إن كان البرنامج يعمل على أكثر من نظام.",
+   "duration": 18.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch32-index-p03",
+   "kicker": "الربط",
+   "kicker_en": "Linking",
+   "title": "سطر واحد يُضاف",
+   "title_en": "One line",
+   "items": [
+    "خيار مسار المكتبة",
+    "واسم المكتبة في الربط",
+    "لكل من المترجمين"
+   ],
+   "narration": "استعمال المكتبة يحتاج سطر ربط واحدًا يُضاف: خيار مسار المكتبة ثم اسمها، لكل من المترجمين. ونسيانه يعطي خطأ وحدة غير موجودة، وهو أوّل ما يُسأل عنه من يبدأ بهذه المكتبة.",
+   "duration": 18.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "ocaml-manual-ch32-index-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أتممت الكتاب",
+   "title_en": "You finished the book",
+   "byline": "مكتبة unix: نداءات نظام Unix",
+   "url": "/book/ocaml-manual/",
+   "note": "دليل لغة OCaml — Xavier Leroy, Damien Doligez, Alain Frisch, Jacques Garrigue, Didier Rémy, KC Sivaramakrishnan and Jérôme Vouillon, INRIA (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0",
+   "narration": "في الفصل القادم ننتقل إلى المكتبات التي أُزيلت أو نُقلت: أين صارت، وكيف تُثبَّت اليوم.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

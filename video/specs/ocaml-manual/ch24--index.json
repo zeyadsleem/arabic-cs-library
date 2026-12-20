@@ -1,0 +1,154 @@
+{
+ "id": "ocaml-manual/ch24",
+ "book": "ocaml-manual",
+ "title": "24 Optimisation with Flambda (التحسين باستخدام Flambda)",
+ "head_left": "The OCaml Manual (دليل اللغة)",
+ "head_right": "Chapter 24 · Optimisation with Flambda (الفصل الرابع والعشرون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/ocaml-manual/ch24--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch24-index-p01",
+   "kicker": "نظرة عامة",
+   "kicker_en": "Overview",
+   "title": "مترجم وسيط يرى أكثر",
+   "title_en": "A middle end",
+   "items": [
+    "يعمل على تمثيل وسيط",
+    "فيرى الشيفرة كلها",
+    "ويحسّن عبر الوحدات"
+   ],
+   "narration": "Flambda مرحلة وسيطة في المترجم الأصلي تعمل على تمثيل وسيط، فترى الشيفرة كلّها لا سطرًا سطرًا. وبهذا تستطيع أن تحسّن عبر الوحدات، وهو ما لا يستطيعه مترجم يرى ملفًا واحدًا.",
+   "duration": 18.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch24-index-p02",
+   "kicker": "الخيارات",
+   "kicker_en": "Flags",
+   "title": "ما يُضبط من سطر الأوامر",
+   "title_en": "From the command line",
+   "items": [
+    "مستوى التحسين",
+    "عتبات التضمين",
+    "وتفعيل التحويلات"
+   ],
+   "narration": "خيارات سطر الأوامر تضبط ما يفعله Flambda: مستوى التحسين، وعتبات التضمين، وتفعيل التحويلات أو تعطيلها. وهي تُكتب في ملف البناء، لأنّ نتيجة تحسين مختلفة تجعل بناءين لا يتطابقان.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch24-index-p03",
+   "kicker": "التضمين",
+   "kicker_en": "Inlining",
+   "title": "دالّة تُوضع في مكانها",
+   "title_en": "A function in place",
+   "items": [
+    "الدالّة الصغيرة تُدمج",
+    "فتختفي كلفة النداء",
+    "ويكبر حجم الشيفرة"
+   ],
+   "narration": "التضمين يضع جسم الدالّة في موضع النداء بدل أن يناديها: تختفي كلفة النداء وتكبر الشيفرة. والقرار ليس دائمًا لصالح التضمين، ولهذا يُضبط بعتبات لا بحدس.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch24-index-p04",
+   "kicker": "التخصيص",
+   "kicker_en": "Specialisation",
+   "title": "نسخة لكل استعمال",
+   "title_en": "A copy per use",
+   "items": [
+    "الدالّة العامة تُخصَّص",
+    "لأنواع أو قيم معروفة",
+    "فتصير أسرع وأصغر"
+   ],
+   "narration": "التخصيص يُنتج نسخة من الدالّة لأجل استعمال معيّن، حين يعرف المترجم نوعًا أو قيمة ثابتة. وبه تصير الدالّة العامة أسرع في موضع معيّن بلا أن يفقد البرنامج عموميته.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch24-index-p05",
+   "kicker": "التحكّم اليدوي",
+   "kicker_en": "Manual control",
+   "title": "سمات تُلزم المترجم",
+   "title_en": "Attributes that insist",
+   "items": [
+    "سمة تمنع التضمين",
+    "وأخرى تفرضه",
+    "حين لا يكفي الحدس"
+   ],
+   "narration": "يمكن التحكّم يدويًّا بسمات تُلزم المترجم: سمة تمنع التضمين في موضع حاسم للحجم، وأخرى تفرضه في موضع حاسم للسرعة. وهي للمواضع التي قِيست وعُرفت، لا لكل دالّة في البرنامج.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch24-index-p06",
+   "kicker": "التبسيط والحركة",
+   "kicker_en": "Simplification",
+   "title": "ما يزول وما يُعاد ترتيبه",
+   "title_en": "Removed and moved",
+   "items": [
+    "حسابات لا تُستعمل تُحذف",
+    "وشيفرة تُنقل إلى مكان أرخص",
+    "وإلغاء تعليب للأرقام"
+   ],
+   "narration": "التبسيط يحذف ما لا يُستعمل وينقل ما يمكن نقله إلى مكان أرخص، وإلغاء التعليب يزيل الغلاف حول الأرقام حين يعرف المترجم أنّها أرقام. وكل هذه تحويلات لا تغيّر المعنى، ولهذا تُختبر بالنتائج لا بالقراءة.",
+   "duration": 21.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch24-index-p07",
+   "kicker": "الخلاصة",
+   "kicker_en": "The summary",
+   "title": "قِس قبل أن تُضبط",
+   "title_en": "Measure first",
+   "items": [
+    "التحسين له كلفة في البناء",
+    "وفي الحجم",
+    "والقياس يقرّر"
+   ],
+   "narration": "خلاصة الباب أنّ التحسين له كلفة في زمن البناء وفي حجم الشيفرة، وأنّ ضبطه بلا قياس يُنتج برنامجًا أصعب في القراءة وأبطأ في البناء بلا مكسب. والقياس في الفصل الثاني والعشرين هو ما يقرّر أي خيار يُستعمل.",
+   "duration": 23.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "ocaml-manual-ch24-index-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الاختبار العشوائي باستخدام afl-fuzz",
+   "title_en": "25 Fuzzing with afl-fuzz",
+   "byline": "الفصل التالي · الاختبار العشوائي باستخدام afl-fuzz",
+   "url": "/book/ocaml-manual/ch25/index/",
+   "note": "دليل لغة OCaml — Xavier Leroy, Damien Doligez, Alain Frisch, Jacques Garrigue, Didier Rémy, KC Sivaramakrishnan and Jérôme Vouillon, INRIA (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0",
+   "narration": "في الفصل القادم ننتقل إلى الاختبار العشوائي: كيف تبحث أداة عن مدخلات تُسقط برنامجك.",
+   "reveal_at": "auto",
+   "duration": 14,
+   "title_px": 68
+  }
+ ]
+}

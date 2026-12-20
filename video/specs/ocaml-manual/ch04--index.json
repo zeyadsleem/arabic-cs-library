@@ -1,0 +1,105 @@
+{
+ "id": "ocaml-manual/ch04",
+ "book": "ocaml-manual",
+ "title": "4 Labeled arguments (الوسائط المُعنونة)",
+ "head_left": "The OCaml Manual (دليل اللغة)",
+ "head_right": "Chapter 4 · Labeled arguments (الفصل الرابع)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/ocaml-manual/ch04--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch04-index-p01",
+   "kicker": "الوسم",
+   "kicker_en": "The label",
+   "title": "اسم قبل القيمة",
+   "title_en": "A name before the value",
+   "items": [
+    "الوسم يسبق الوسيط في التعريف",
+    "ويُستعمل في النداء بالاسم",
+    "الترتيب يصير حرًّا"
+   ],
+   "narration": "الوسم اسم يسبق الوسيط في تعريف الدالة وفي ندائها، فتصير القيم مربوطة بأسمائها لا بمواضعها. وبهذا يصير ترتيب الوسائط حرًّا، ويُقرأ النداء كجملة مفهومة لا كسلسلة قيم.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch04-index-p02",
+   "kicker": "الوسائط الاختيارية",
+   "kicker_en": "Optional arguments",
+   "title": "قيمة افتراضية",
+   "title_en": "A default",
+   "items": [
+    "الوسيط الاختياري له قيمة افتراضية",
+    "يُحذف من النداء فيأخذ قيمته",
+    "يُعلن قبل الوسيط الإلزامي"
+   ],
+   "narration": "الوسيط الاختياري له قيمة افتراضية تُستعمل إن لم يُذكر في النداء. ويُعلن عادةً قبل وسيط إلزامي، لأنّ المحلّل يعرف متى ينتهي الاختياري من موضع الوسيط الإلزامي بعده.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch04-index-p03",
+   "kicker": "الاستنتاج",
+   "kicker_en": "Inference",
+   "title": "الوسوم تدخل في النوع",
+   "title_en": "Labels are part of the type",
+   "items": [
+    "نوع الدالة يحمل أسماء وسومها",
+    "وسم مختلف نوع مختلف",
+    "الاستنتاج يرى الوسوم"
+   ],
+   "narration": "الوسوم تدخل في نوع الدالة، فدالتان بالمنطق نفسه ووسوم مختلفة نوعهما مختلف. وهذا ما يجعل مدقّق الأنواع يمنع نداءً بوسم خاطئ قبل التشغيل، لكنّه يفرض أيضًا أن تُختار الوسوم بعناية.",
+   "duration": 18.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch04-index-p04",
+   "kicker": "متى تضع الوسوم",
+   "kicker_en": "When to label",
+   "title": "للدوال التي تُقرأ",
+   "title_en": "For readable calls",
+   "items": [
+    "وسم حين تكون القيم متشابهة",
+    "وسم حين يتكرّر النداء",
+    "لا وسم حين تكون الدالة قصيرة وواضحة"
+   ],
+   "narration": "الاقتراحات في الفصل بسيطة: ضع وسمًا حين تكون القيم المتتالية متشابهة فيسهل قلبها، وحين يتكرّر نداء الدالة في البرنامج. ولا تضع وسمًا في دالة قصيرة واضحة، لأنّ الوسم حينها يزيد النداء طولًا بلا مكسب.",
+   "duration": 21.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "ocaml-manual-ch04-index-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المتغيّرات متعدّدة الأشكال",
+   "title_en": "5 Polymorphic variants",
+   "byline": "الفصل التالي · المتغيّرات متعدّدة الأشكال",
+   "url": "/book/ocaml-manual/ch05/index/",
+   "note": "دليل لغة OCaml — Xavier Leroy, Damien Doligez, Alain Frisch, Jacques Garrigue, Didier Rémy, KC Sivaramakrishnan and Jérôme Vouillon, INRIA (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0",
+   "narration": "في الفصل القادم ننتقل إلى المتغيّرات متعدّدة الأشكال: أنواع تُبنى من قيم مختلفة بلا تعريف نوع جديد.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "id": "ocaml-manual/ch31",
+ "book": "ocaml-manual",
+ "title": "31 The compiler front-end (واجهة المترجم الأمامية)",
+ "head_left": "The OCaml Manual (دليل اللغة)",
+ "head_right": "Chapter 31 · The compiler front-end (الفصل الحادي والثلاثون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/ocaml-manual/ch31--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch31-index-p01",
+   "kicker": "ما تصرّح به",
+   "kicker_en": "What it declares",
+   "title": "شجرة التركيب المجرّد",
+   "title_en": "The AST",
+   "items": [
+    "الشجرة التي يستعملها المترجم",
+    "وقارئ وطابع لها",
+    "وطباعة جميلة"
+   ],
+   "narration": "تصرّح واجهة المترجم الأمامية بشجرة التركيب المجرّد التي يستعملها المترجم، وتوفّر وسيلة لتحليل شيفرة OCaml وطباعتها طباعةً جميلة. وبهذا تُكتب أدوات تعمل على الشيفرة نفسها لا على نصّها.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch31-index-p02",
+   "kicker": "المعالجات السابقة",
+   "kicker_en": "Preprocessors",
+   "title": "خيار يفتح الباب",
+   "title_en": "A flag opens it",
+   "items": [
+    "معالج سابق للشجرة",
+    "يُستدعى بخيار",
+    "فيمدّ اللغة بلا تعديل المترجم"
+   ],
+   "narration": "المعالجات السابقة لشجرة التركيب تُستدعى بخيار عند البناء، فتمدّ اللغة بتركيب جديد بلا تعديل المترجم. وهذا هو الطريق الذي تُضاف به أشياء كثيرة إلى اللغة في المشاريع الكبيرة.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "ocaml-manual-ch31-index-p03",
+   "kicker": "حدّ مهمّ",
+   "kicker_en": "An important limit",
+   "title": "لا وعد بالتوافق",
+   "title_en": "No compatibility promise",
+   "items": [
+    "الواجهة تتبع تطوّر اللغة",
+    "فلا ضمان بين الإصدارات",
+    "وتُبنى مع مكتبة المترجم"
+   ],
+   "narration": "من المهمّ ملاحظة أنّ الواجهة المصدَّرة تتبع تطوّر اللغة وتنفيذها، فلا تقدّم أي ضمانات للتوافق مع الإصدارات السابقة. وهي جزء من مكتبة المترجم، وتُبنى البرامج التي تستعملها بطريقة معلنة في الفصل.",
+   "duration": 19.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "ocaml-manual-ch31-index-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مكتبة unix: نداءات نظام Unix",
+   "title_en": "32 The unix library: Unix system calls",
+   "byline": "الفصل التالي · مكتبة unix: نداءات نظام Unix",
+   "url": "/book/ocaml-manual/ch32/index/",
+   "note": "دليل لغة OCaml — Xavier Leroy, Damien Doligez, Alain Frisch, Jacques Garrigue, Didier Rémy, KC Sivaramakrishnan and Jérôme Vouillon, INRIA (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0",
+   "narration": "في الفصل القادم ننتقل إلى مكتبة نداءات النظام: كيف تُستدعى خدمات نظام التشغيل من OCaml.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}
