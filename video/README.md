@@ -126,7 +126,9 @@ Every spec handed to the run is judged, whatever the checkout depth. A finding l
 the baseline is printed and allowed; a finding that is not listed fails the run; a row
 whose finding is gone is reported STALE. The list is the backlog, so fixing a card means
 deleting its line in the same commit - the same rule the other baselines here follow
-(`closing-forward-baseline.tsv`, `label-baseline.tsv`, `closing-names-baseline.json`).
+(`closing-forward-baseline.tsv`, `label-baseline.tsv`, `closing-names-accepted.tsv`).
+The closing-name list is a row per card rather than a number, because a number measured
+against a population that then grew said nothing about which cards were new.
 
 Two gates still read a diff, because they need something the tree does not carry: the
 poster gates compare a branch against the tip that deployed, and judging a poster needs

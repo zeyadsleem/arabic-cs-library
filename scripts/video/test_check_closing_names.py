@@ -119,3 +119,94 @@ class LatinOnlyPageTitles(unittest.TestCase):
 
     def test_a_card_naming_something_else_on_that_page_still_fails(self):
         self.assertFalse(c.judged("الفيديو الأول · nginx", "Graphite"))
+
+
+class NormalisedNames(unittest.TestCase):
+    """Two spellings of one name are one name.
+
+    Fourteen cards were findings on 20 Dec 2026 whose names are the same name and differ
+    only in the hamza, a diacritic or the separator between two halves.
+    """
+
+    def test_a_dash_and_a_colon_between_the_halves_match(self):
+        self.assertTrue(c.judged("الوحدة الرابعة · التوسّع - بناء القشرة",
+                                 "الفيديو الخامس · التوسّع: بناء القشرة"))
+
+    def test_a_missing_hamza_matches(self):
+        self.assertTrue(c.judged("الفصل الثالث عشر · خوارزمية التتبّع الرجعي",
+                                 "الفصل الثالث عشر · خوارزمية التتبع الرجعي"))
+
+    def test_an_arabic_comma_matches(self):
+        self.assertTrue(c.judged("القسم التالي: سياق الطلب، ذاكرة تعيش بقدر الطلب",
+                                 "الفيديو العاشر · سياق الطلب: ذاكرة تعيش بقدر الطلب"))
+
+    def test_different_words_still_fail(self):
+        self.assertFalse(c.judged("الوحدة الرابعة · التوسّع - بناء القشرة",
+                                  "الفيديو الخامس · التحوّل: إتمام البنية"))
+
+
+class UnitNumbers(unittest.TestCase):
+    """A card that names the page by the book's own number names the page.
+
+    The row labels a page "الفصل الأول · الجزء الثاني" by counting parts within the
+    chapter; the card counts the book's own sections. Main's ruling of 20 Dec 2026: the
+    card is right, and 121 failing cards were this shape and none of them was a finding.
+    """
+
+    def test_an_arabic_indic_section_number_is_read_as_one_number(self):
+        self.assertEqual(c.number_claims("القسم ١٫١")[0], [("section", "1.1")])
+        self.assertEqual(c.number_claims("القسم ٥٫١٫٣")[0], [("section", "5.1.3")])
+
+    def test_an_ordinal_word_is_read(self):
+        self.assertEqual(c.number_claims("الفصل الثالث")[0], [("chapter", 3)])
+        self.assertEqual(c.number_claims("الفصل الثالث عشر")[0], [("chapter", 13)])
+        self.assertEqual(c.number_claims("الفصل السابع والعشرون")[0], [("chapter", 27)])
+
+    def test_a_volume_and_a_chapter_are_two_claims(self):
+        self.assertEqual(c.number_claims("المجلد الأول · الفصل الثاني")[0],
+                         [("volume", 1), ("chapter", 2)])
+
+    def test_a_byline_with_a_name_left_over_is_not_a_number_only_byline(self):
+        self.assertTrue(c.number_claims("الفصل الثالث · جداول الصفحات")[1])
+        self.assertFalse(c.number_claims("الفصل الثالث")[1])
+
+    def test_a_bare_number_is_a_section_claim(self):
+        self.assertEqual(c.number_claims("5.5")[0], [("section", "5.5")])
+
+    def test_the_page_prints_its_own_section_number(self):
+        numbers = c.destination_numbers("mathematics-for-cs", "ch01-what-is-a-proof", "sec-propositions")
+        self.assertIn("1.1", numbers["section"])
+
+    def test_the_page_prints_its_own_chapter_number(self):
+        numbers = c.destination_numbers("ostep", "threads-api", "index")
+        self.assertIn(27, numbers["chapter"])
+
+    def test_a_card_carrying_the_pages_number_passes(self):
+        numbers = c.destination_numbers("mathematics-for-cs", "ch01-what-is-a-proof", "sec-propositions")
+        self.assertTrue(c.judged("القسم ١٫١", "الفصل الأول · الجزء الثاني · المقولات", numbers))
+
+    def test_a_card_carrying_another_number_fails(self):
+        numbers = c.destination_numbers("mathematics-for-cs", "ch01-what-is-a-proof", "sec-propositions")
+        self.assertFalse(c.judged("القسم ١٫٤", "الفصل الأول · الجزء الثاني · المقولات", numbers))
+
+    def test_a_number_the_page_does_not_print_is_unverifiable_and_does_not_fail(self):
+        # xv6's chapters print no number, so "الفصل الثالث" cannot be checked against
+        # the page; it is reported and does not block.
+        numbers = c.destination_numbers("xv6", "mem", "index")
+        self.assertFalse(numbers["chapter"])
+        self.assertTrue(c.judged("الفصل الثالث", "جداول الصفحات", numbers))
+
+    def test_a_number_only_byline_with_nothing_to_compare_still_does_not_fail(self):
+        self.assertTrue(c.judged("الفصل الثالث", "جداول الصفحات", {"volume": set(), "chapter": set(), "section": set()}))
+
+
+class AcceptedList(unittest.TestCase):
+    """The accepted list is a set of cards, and the gate fails on a new card and on a
+    row whose card has stopped failing."""
+
+    def test_the_file_is_a_set_of_card_identities(self):
+        import os
+        self.assertTrue(os.path.exists(c.ACCEPTED))
+        accepted, header = c.read_accepted()
+        self.assertTrue(accepted)
+        self.assertTrue(any("population:" in line for line in header))

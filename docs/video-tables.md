@@ -25,8 +25,8 @@ that gate's own `--update-baseline` (or `--write-derived`). It is a measurement 
 person's hand on the commit that changes it: correct to update in the same commit as the
 fix, and the gate's own message says so.
 `scripts/video/video-reports-baseline.json` (check-video-reports.mjs
-`--update-baseline`), `video/closing-names-baseline.json` (check_closing_names.py
-`--update-baseline`), `video/byline-baseline.tsv`, `video/label-baseline.tsv`,
+`--update-baseline`), `video/closing-names-accepted.tsv` (check_closing_names.py
+`--update-accepted`, a row per card), `video/byline-baseline.tsv`, `video/label-baseline.tsv`,
 `video/closing-forward-baseline.tsv`, `video/spec-pages-baseline.tsv`,
 `video/bidi-isolate-baseline.tsv`, `video/closing-coverage.json`,
 `video/duration-coverage-baseline.json`.

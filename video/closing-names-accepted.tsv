@@ -1,0 +1,69 @@
+# Closing cards accepted by main's ruling of 20 Dec 2026: a card that names the
+# destination in its own words is not a defect. One row per card, and the gate
+# fails on any failing card that is not here and on any row whose card no longer
+# fails. The list may only fall. New cards print the destination's own name.
+# population: 2538 closing cards measured 2026-12-20; failing and accepted: 63
+# columns: spec#scene<TAB>card byline<TAB>destination name
+video/specs/backend-first-principles/auth.json#backend-first-principles-auth-p09	القسم التالي: الحالة في الخادم، وما تعنيه لكل طلب	الفيديو الثامن · ملفات الارتباط، والمصادقة ذات الحالة وبلا حالة، ومفاتيح الواجهة
+video/specs/backend-first-principles/caching.json#backend-first-principles-caching-p12	القسم التالي: DNS والـCDN والمتصفح ونظام التشغيل	أين تسكن الذاكرة المؤقتة: الشبكة والنظام والعتاد
+video/specs/backend-first-principles/concurrency.json#backend-first-principles-concurrency-p09	القسم التالي: الخيوط وما يفعله نظام التشغيل نيابةً عنك	الخيوط: ما تدفعه مقابل التزامن
+video/specs/backend-first-principles/configuration.json#backend-first-principles-configuration-p10	القسم التالي: أعلام الميزات وإعدادات كل منطقة	أعلام الميزات وقواعد العمل وإعدادات كل منطقة
+video/specs/backend-first-principles/databases--data-modeling.json#backend-first-principles-databases-data-modeling-p06	القسم التالي: الجداول والأنواع، اختيار الحقل الصحيح	الفيديو الثاني عشر · Postgres والأنواع التي تناسبها
+video/specs/backend-first-principles/databases.json#backend-first-principles-databases-p08	القسم التالي: كيف تُنمذج البيانات قبل أن تُكتب	الفيديو الثاني عشر · لماذا لا يكفي ملف نصّي
+video/specs/backend-first-principles/devops.json#backend-first-principles-devops-p10	القسم التالي: التكامل المستمر وما يُبنى عند كل دفع	خط الأنابيب داخل المستودع
+video/specs/backend-first-principles/graceful-shutdown.json#backend-first-principles-graceful-shutdown-p10	القسم التالي: الإشارات وكيف يطلب النظام التوقّف	الفيديو التاسع عشر · الإشارات: كيف يطلب النظام من العملية أن تتوقّف
+video/specs/backend-first-principles/http.json#backend-first-principles-http-p10	القسم التالي: الرؤوس والأفعال في HTTP	الرؤوس والطرق ومعنى انعدام الأثر
+video/specs/backend-first-principles/layers.json#backend-first-principles-layers-p10	القسم التالي: ما يُنفَّذ في كل حدّ، وما يحمله الطلب معه	الفيديو العاشر · البرمجيات الوسيطة: دوالّ بين المراحل
+video/specs/backend-first-principles/object-storage-part-2.json#backend-first-principles-object-storage-part-2-p09	القسم التالي: الرفع من المتصفّح إلى التخزين	رفع الملفات الكبيرة من المتصفّح
+video/specs/backend-first-principles/object-storage.json#backend-first-principles-object-storage-p10	القسم التالي: القرص والملف والكائن	ثلاثة أنواع من التخزين
+video/specs/backend-first-principles/observability.json#backend-first-principles-observability-p10	القسم التالي: لوحات المراقبة وما يستحقّ أن يوقظ أحدًا	لوحات المراقبة والتنبيهات وما يستحقّ أن يوقظ أحدًا
+video/specs/backend-first-principles/openapi.json#backend-first-principles-openapi-p11	القسم التالي: المسارات والعمليات في المخطّط	وصف المسارات والـ schemas والحقول المطلوبة
+video/specs/backend-first-principles/real-time.json#backend-first-principles-real-time-p08	القسم التالي: بثّ في اتجاه واحد	الفيديو السادس والعشرون · بثّ في اتجاه واحد: الأحداث المُرسَلة من الخادم
+video/specs/backend-first-principles/rest-design.json#backend-first-principles-rest-design-p08	القسم التالي: كيف تُسمّى الموارد وتُبنى مساراتها	الفيديو الحادي عشر · الموارد والمسارات والقدرة على التكرار
+video/specs/backend-first-principles/scaling-part-2.json#backend-first-principles-scaling-part-2-p10	القسم التالي: من يستلم الطلب التالي	موازن الحِمل: من يستلم الطلب التالي
+video/specs/backend-first-principles/scaling.json#backend-first-principles-scaling-p11	القسم التالي: القياس قبل التحسين	قِس قبل أن تُحسّن
+video/specs/backend-first-principles/search.json#backend-first-principles-search-p10	القسم التالي: بناء الفهرس وقياس الفرق	الفهرس المقلوب عمليًا: البناء والقياس
+video/specs/backend-first-principles/security.json#backend-first-principles-security-p10	القسم التالي: الحقن، حين يصير المدخل شيفرة	حين يصير المدخل شيفرة: الحقن
+video/specs/backend-first-principles/serialization.json#backend-first-principles-serialization-p09	القسم التالي: الصيغ الشائعة وما يصلح لكل منها	الفيديو السابع · الصيغ النصية والثنائية، وقواعد JSON
+video/specs/backend-first-principles/testing.json#backend-first-principles-testing-p09	القسم التالي: أين يقف الاختبار وأين يبدأ التكامل	الوحدة والتكامل والطرفان
+video/specs/backend-first-principles/twelve-factor--build-release-run.json#backend-first-principles-twelve-factor--concurrency-and-disposability	القسم التالي · processes بلا ذاكرة، وdisposability في أي لحظة	processes بلا ذاكرة، و disposability في أي لحظة
+video/specs/backend-first-principles/twelve-factor--codebase-and-dependencies.json#backend-first-principles-twelve-factor--config-and-backing-services	القسم التالي · config في البيئة، وbacking services تُعلَّق لا تُبنى	config في البيئة، و backing services تُعلَّق لا تُبنى
+video/specs/backend-first-principles/twelve-factor--concurrency-and-disposability.json#backend-first-principles-twelve-factor--logs-and-admin	القسم التالي · logs تيّار لا ملف، وadmin tasks تُنفَّذ مرّة	logs تيّار لا ملف، و admin tasks تُنفَّذ مرّة
+video/specs/backend-first-principles/twelve-factor.json#backend-first-principles-twelve-factor-p10	القسم التالي: قاعدة كود واحدة والاعتماديات	codebase واحدة، و dependencies مُعلنة ومعزولة
+video/specs/backend-first-principles/webhooks.json#backend-first-principles-webhooks-p10	القسم التالي: كيف تتحقّق أن الطلب من المزوّد	التسليم والرؤوس والتوقيع
+video/specs/devops-roadmap/foundations--module-01.json#devops-roadmap-foundations-module-01-p10	الأساسيات · الوحدة الثانية · خارطة طريق DevOps	الفيديو الثالث · الأساسيات: جوهر DevOps
+video/specs/devops-roadmap/foundations--module-02.json#devops-roadmap-foundations-module-02-p11	الأساسيات · الوحدة الثالثة · خارطة طريق DevOps	الفيديو الرابع · الانطلاق: إرساء القاعدة
+video/specs/devops-roadmap/general--learning-plan.json#devops-roadmap-general-learning-plan-p06	عام · مقدّمة خارطة الطريق	الفيديو الأول · مقدّمة إلى خارطة طريق DevOps
+video/specs/devops-roadmap/growth--dataops.json#devops-roadmap-growth-dataops-p06	النموّ المهني · عمليات التعلّم الآلي	MLOps - متقدّم
+video/specs/devops-roadmap/interview--best-practices.json#devops-roadmap-interview-best-practices-p10	التحضير للمقابلات · الأسئلة الشائعة	الفيديو السابع عشر · أسئلة المقابلات الشائعة
+video/specs/devops-roadmap/interview--common-questions.json#devops-roadmap-interview-common-questions-p08	التحضير للمقابلات · أسئلة سيناريوية	أسئلة المقابلات القائمة على السيناريو في DevOps
+video/specs/devops-roadmap/projects--hivebox.json#devops-roadmap-projects-hivebox-p08	المشروع التالي · قواعد الحاويات	الفيديو الحادي عشر · أفضل ممارسات حاويات Docker
+video/specs/devops-roadmap/projects--release-automation.json#devops-roadmap-projects-release-automation-p06	التحضير للمقابلات · أفضل الممارسات	الفيديو السادس عشر · أفضل ممارسات المقابلات
+video/specs/go-style/best-practices-1.json#go-style-bp1-p99	دليل أسلوب Go من Google	أفضل ممارسات أسلوب Go (2 من 2)
+video/specs/go-style/decisions-1.json#go-style-d1-p99	دليل أسلوب Go من Google	قرارات أسلوب Go (2 من 2)
+video/specs/go-style/decisions-2.json#go-style-d2-p99	دليل أسلوب Go من Google	أفضل ممارسات أسلوب Go (1 من 2)
+video/specs/go-tour/generics.json#go-tour-generics-p07	الوحدة السابعة · التزامن	الفيديو السابع · مسارات التنفيذ الخفيفة
+video/specs/go-tour/methods.json#go-tour-methods-p12	الوحدة السادسة · البرمجة العامة	الفيديو السادس · معاملات الأنواع
+video/specs/hono/helpers--streaming.json#hono-streaming-p04	الصفحة التالية · مساعد Testing	مساعد الاختبار
+video/specs/hono/middleware-builtin--body-limit.json#hono-bodylimit-p04	الصفحة التالية · Cache	برمجية وسيطة للتخزين المؤقت
+video/specs/hono/middleware-builtin--combine.json#hono-combine-p04	الصفحة التالية · الضغط	البرمجية الوسيطة Compress
+video/specs/hono/middleware-builtin--etag.json#hono-etag-p04	الصفحة التالية · تقييد العناوين	الفيديو العشرون · وسيط تقييد IP
+video/specs/hono/middleware-builtin--logger.json#hono-logger-p04	الصفحة التالية · اللغة	البرمجية الوسيطة Language
+video/specs/hono/middleware-builtin--method-override.json#hono-mo-p04	الصفحة التالية · Mount	الفيديو السابع والثلاثون · تركيب البرمجية الوسيطة
+video/specs/hono/middleware-builtin--trailing-slash.json#hono-ts-p04	الصفحة التالية · الوسائط الخارجية	الفيديو الرابع · برمجيات وسيطة من طرف ثالث
+video/specs/hono/middleware-builtin.json#hono-middleware-builtin-p09	الفيديو الرابع · الوسائط الخارجية	الفيديو الرابع · برمجيات وسيطة من طرف ثالث
+video/specs/kinney/full-stack-typescript--index.json#kinney-full-stack-typescript--index-p10	الفصل التالي في هذا الكتاب	الفيديو الثاني والثلاثون · OpenClaw: مساعدك الذكي الشخصي
+video/specs/kinney/openclaw--index.json#kinney-koc-p11	الفصل التالي في هذا الكتاب	الفيديو الثامن · أساسيات الذكاء الاصطناعي بلغة Python
+video/specs/kinney/react-typescript--useref-and-imperative-handles.json#kinney-react-typescript-useref-and-imperative-handles-p05	القسم التالي · forwardRef و memo و displayName	`forwardRef` و`memo` و`displayName`
+video/specs/kinney/tailwind--index.json#kinney-tw-p11	الفصل التالي · مقدمة إلى الاختبارات (Introduction to Testing)	الفيديو الرابع عشر · مدخل إلى الاختبارات
+video/specs/mit-6100l/lecture-01--notes.json#mit-6100l-l01n-p05	الصفحة التالية · المحاضرة 2: النصوص، والإدخال/الإخراج، والتفرّع	المحاضرة 2: شرائح السلاسل النصية والإدخال/الإخراج والتفريع كاملة
+video/specs/mit-6100l/lecture-02--notes.json#mit-6100l-l02n-p05	الصفحة التالية · المحاضرة 3: التكرار	المحاضرة 3: شرائح التكرار كاملة
+video/specs/mit-6100l/lecture-03--notes.json#mit-6100l-l03n-p05	الصفحة التالية · المحاضرة 4: التكرارات على النصوص، والتخمين والتحقّق، والأعداد الثنائية	المحاضرة 4: شرائح التكرار على السلاسل والتخمين والبحث وشروح الثنائية كاملة
+video/specs/mit-6100l/lecture-04--notes.json#mit-6100l-l04n-p05	الصفحة التالية · المحاضرة 5: الأعداد العشرية العائمة وطرق التقريب	المحاضرة 5: شرائح الأعداد العشرية وطرق التقريب كاملة
+video/specs/mit-6100l/lecture-12--notes.json#mit-6100l-l12n-p05	الصفحة التالية · المحاضرة 13: الاستثناءات (Exceptions) والتأكيدات	المحاضرة 13: الاستثناءات والتأكيدات
+video/specs/mit-6100l/lecture-16--notes.json#mit-6100l-l16n-p05	الصفحة التالية · المحاضرة 17: الأصناف في بايثون	المحاضرة 17: الأصناف في Python
+video/specs/mit-6100l/lecture-17--notes.json#mit-6100l-l17n-p05	الصفحة التالية · المحاضرة 18: المزيد من دوال الأصناف في بايثون	المحاضرة 18: المزيد من طرائق الأصناف في Python
+video/specs/mit-6100l/lecture-20--notes.json#mit-6100l-l20n-p05	الصفحة التالية · المحاضرة 21: قياس زمن البرامج وعدّ العمليات	شرائح المحاضرة 21: توقيت البرامج وعدّ العمليات
+video/specs/sicp/c0-frontmatter--tamhida-2nd.json#sicp-c0-frontmatter-p04	tamhida.1st	تمهيد للطبعة الأولى
+video/specs/sicp/c0-frontmatter--taqdimah.json#sicp-c0-frontmatter-p06	tamhida.2nd	تمهيد للطبعة الثانية
+video/specs/xv6/fs--index.json#xv6-fs-p11	الفصل الحادي عشر	التسجيل
