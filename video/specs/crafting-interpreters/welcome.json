@@ -1,0 +1,127 @@
+{
+ "id": "crafting-interpreters/welcome",
+ "book": "crafting-interpreters",
+ "title": "Welcome (ترحيب)",
+ "head_left": "Crafting Interpreters (صناعة المفسّرات)",
+ "head_right": "Chapter 2 · Welcome (الفصل الثاني: ترحيب)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 9.0
+ },
+ "provenance": {
+  "page": "content/crafting-interpreters/welcome--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "crafting-interpreters-welcome-p01",
+   "eyebrow": "Crafting Interpreters",
+   "eyebrow_en": "",
+   "title": "ترحيب",
+   "title_en": "Welcome",
+   "title_px": 112,
+   "byline": "الفصل الثاني · ترحيب · صناعة المفسّرات",
+   "lede": "بداية مغامرة: أرض واسعة، وجولة مرشدة في بعضها.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "إقليم واحد واسع"
+    },
+    {
+     "value": "2",
+     "label": "مرّتان نلتقي فيه Lox"
+    },
+    {
+     "value": "1",
+     "label": "خريطة قبل المشي"
+    }
+   ],
+   "narration": "هذه بداية مغامرة. فلغات البرمجة أرض واسعة للاستكشاف، قضى فيها علماء ومهندسون مسيرتهم كلّها ولم يبلغوا نهايتها. وإن كان هذا أوّل دخولك، فأهلًا بك: الكتاب يمنحك جولة مرشدة في بعض عوالمها.",
+   "duration": 20,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-welcome-p02",
+   "kicker": "الأرض",
+   "kicker_en": "The land",
+   "title": "أرض لا تنتهي",
+   "title_en": "A country without an end",
+   "title_px": 100,
+   "items": [
+    "متّسع للإبداع الذي تشاركه أو تحتفظ به",
+    "وخبراء قضوا العمر يقطعونها",
+    "فالجولة المرشدة تعطيك بداية لا نهاية"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "في هذه الأرض متّسع وافر لإبداعاتك، سواء شاركتها مع الآخرين أو احتفظت بها لنفسك. وقد قضى علماء حاسوب مهرة ومهندسون لامعون مسيرتهم كلّها يقطعونها دون أن يبلغوا نهايتها. فالجولة التي يقدّمها الكتاب بداية موثوقة، لا خلاصة للأرض.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-welcome-p03",
+   "kicker": "قبل المشي",
+   "kicker_en": "Before walking",
+   "title": "تعرّف على الإقليم أوّلًا",
+   "title_en": "Meet the territory first",
+   "title_px": 100,
+   "items": [
+    "فصول هذا القسم تعرّفك بالمفاهيم",
+    "وبكيفية تنظيمها في لغة",
+    "وباللغة التي سننفّذها"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "قبل أن نرتدي أحذية المشي، نتعرّف على الإقليم. تقدّمك فصول هذا القسم إلى المفاهيم الأساسية التي تستعملها لغات البرمجة، وإلى كيفية تنظيم تلك المفاهيم في بناء واحد، ثم تعرّفك على Lox، اللغة التي سننفّذها في بقية الكتاب.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "crafting-interpreters-welcome-p04",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "ما يبقى معك",
+   "title_en": "What stays with you",
+   "title_px": 100,
+   "items": [
+    "أرض واسعة، وجولة مرشدة",
+    "المفاهيم أولًا ثم اللغة",
+    "Lox تُبنى مرّتين"
+   ],
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "ما يبقى أن هذه المقدّمة تضع قدميك على الطريق: مفاهيم لغات البرمجة، ثم لغة صغيرة تُنفّذها بيديك مرّتين. ولا شيء مطلوب منك الآن إلّا أن تتعرّف على الإقليم قبل أن تمشي فيه.",
+   "duration": 20,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "crafting-interpreters-welcome-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "اللّغة Lox",
+   "title_en": "The Lox Language",
+   "title_px": 96,
+   "byline": "الفيديو الأول · اللغة",
+   "url": "/book/crafting-interpreters/the-lox-language/index",
+   "note": "Crafting Interpreters — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية · (CC BY-NC-ND 4.0)",
+   "narration": "أوّل ما نتعرّف عليه هو الإقليم كلّه: خريطة المراحل التي تمرّ بها لغة من النصّ إلى التنفيذ.",
+   "duration": 14,
+   "reveal_at": "auto"
+  }
+ ]
+}

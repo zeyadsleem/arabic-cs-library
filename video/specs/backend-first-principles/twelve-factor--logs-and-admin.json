@@ -1,0 +1,164 @@
+{
+ "id": "backend-first-principles/twelve-factor--logs-and-admin",
+ "book": "backend-first-principles",
+ "title": "Logs as a stream, admin as one-off (السجلّات تيّار، ومهامّ الإدارة تُنفَّذ مرّة)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter twenty-eight · Twelve-factor (الفصل الثامن والعشرون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/twelve-factor--logs-and-admin.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-twelve-factor-logs-p01",
+   "eyebrow": "الفصل الثامن والعشرون · الاثنا عشر عاملًا",
+   "eyebrow_en": "Chapter twenty-eight · Twelve-factor",
+   "title": "السجلّات ومهامّ الإدارة",
+   "title_en": "Logs and admin tasks",
+   "title_px": 84,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "الملف صيغة إخراج، والتيّار هو الحقيقة.",
+   "stats": [
+    {
+     "value": "3",
+     "label": "مجالات الرصد: سجلّات ومقاييس وتتبّع"
+    },
+    {
+     "value": "1",
+     "label": "مخرج قياسي تنتهي عنده المسؤولية"
+    },
+    {
+     "value": "1",
+     "label": "مهمة إدارة بنفس الشيفرة والتهيئة"
+    }
+   ],
+   "narration": "حين نقول السجلّات يذهب الذهن إلى ملف، لأن التاريخ عالجها هكذا. لكن الملف لم يكن السجلّ يومًا، بل صيغة من صيغ إخراجه. والسجلّ في حقيقته تيّار أحداث مرتّبة بالزمن، يتدفّق ما دام تطبيقك يعمل، بلا بداية ولا نهاية. وحين تراه تيّارًا فهمت العامل الحادي عشر: لا شأن لتطبيقك بتوجيهه ولا بتخزينه.",
+   "duration": 28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-twelve-factor-logs-p02",
+   "kicker": "التقسيم",
+   "kicker_en": "The split",
+   "title": "تكتب ثم تنتهي مسؤوليتك",
+   "title_en": "Write and stop",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "كل حادثة إلى المخرج القياسي",
+    "والمنصّة تلتقط التيّار وتقرّر مصيره",
+    "فلا يتغيّر كودك حين تنشر في بيئة أخرى"
+   ],
+   "narration": "يكتب تطبيقك كل حادثة إلى المخرج القياسي، بلا تخزين وسيط، ثم تنتهي مسؤوليته. والمنصّة تلتقط التيّار وتقرّر مصيره: ملفًّا، أو مصرفًا إلى خدمة، أو نظام تحليل. والسبب أن حاجات السجلّات صارت من شأن التهيئة لا الشيفرة، فلا يتغيّر كودك حين تنشر في بيئة أخرى. فما يتغيّر هو وجهة التيّار، لا الشيفرة التي تكتبه.",
+   "duration": 29,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-twelve-factor-logs-p03",
+   "kicker": "التركيب",
+   "kicker_en": "Composition",
+   "title": "تيّار واحد من كل النسخ",
+   "title_en": "One stream from all copies",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "على حاسوبك تراه في الطرفية",
+    "وفي حاوية يلتقطه المشغّل ويختمه",
+    "وفي الإنتاج تُدمج تيارات النسخ بترتيب الزمن"
+   ],
+   "narration": "الفائدة الثانية أن التيّار يُركَّب: على حاسوبك تراه في الطرفية، وفي حاوية يلتقطه المشغّل ويختمه باسم العملية، وفي الإنتاج تدمج المنصّة تيارات كل النسخ في تيّار واحد مرتّب بالزمن. فلا تسأل من أي نسخة جاء السطر، بل متى وقع الحدث. وهذا ما يجعل السؤال عن حادثة عبر عشر نسخ سؤالًا واحدًا لا عشرة.",
+   "duration": 29,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-twelve-factor-logs-p04",
+   "kicker": "الإضافة",
+   "kicker_en": "The addition",
+   "title": "ما جاء بعد الوثيقة",
+   "title_en": "What came later",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الوثيقة ذكرت السجلّات وحدها",
+    "لأن المقاييس والتتبّع لم تكن معتادة",
+    "فخذهما إضافة إلى العامل لا خروجًا عنه"
+   ],
+   "narration": "الوثيقة الأصلية ذكرت السجلّات وحدها، لأن المقاييس والتتبّع لم تكونا ممارسة معتادة سنة ألفين وأحد عشر. فمجال الرصد اليوم ثلاثة: سجلّات ومقاييس وتتبّع. والاثنان الأخيران إضافة إلى العامل لا خروج عنه، لأن المبدأ نفسه يسري عليهما: التطبيق يُخرج، والمنصّة تجمع وتخزّن وتقرّر ما يُحفظ وكم. وهذا ما يجعل العامل صالحًا بعد أن تغيّرت الأدوات كلها.",
+   "duration": 30,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-twelve-factor-logs-p05",
+   "kicker": "الإدارة",
+   "kicker_en": "Admin",
+   "title": "مرّة واحدة ثم تخرج",
+   "title_en": "Run once, then exit",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "ترحيل قاعدة البيانات وسكربت إصلاح",
+    "بنفس الشيفرة والنسخة والتهيئة",
+    "لا دخول إلى الخادم وتعديل بلا أثر"
+   ],
+   "narration": "العامل الثاني عشر: نفّذ مهامّ الإدارة والترحيل كعمليات تُنفَّذ مرّة ثم تخرج. الترحيل، وسكربت يصلح بيانات في الإنتاج، وحساب يُنشأ باليد: كلها عمليات تُشغّل بجانب تطبيقك ثم تنتهي. والشرط ألّا تكون استثناءً: الشيفرة نفسها، والنسخة نفسها، والتهيئة نفسها، والعزل نفسه. لأن الطريقة القديمة كانت الدخول إلى الخادم وتنفيذ استعلام مباشرة، بلا مراجعة ولا سجلّ، فيزداد البُعد بين الإنتاج والمستودع.",
+   "duration": 31,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-twelve-factor-logs-p06",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "أخرِج ثم اترك المنصّة",
+   "title_en": "Emit, then let the platform",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "السجلّ تيّار لا ملف",
+    "والتطبيق يكتب والمنصّة تجمع",
+    "ومهمّة الإدارة بنفس الشيفرة والتهيئة"
+   ],
+   "narration": "ما يبقى أن التطبيق يُخرج ولا يخزّن، وأن المنصّة تجمع وترتّب وتحفظ. وأن مهمّة الإدارة ليست بابًا خلفيًّا: تُشغَّل بنفس الشيفرة ونفس التهيئة، فتقع في سجلّ ومراجعة كأي تغيير آخر. ومن حفظ التيّار في ملف داخل الحاوية أعاد المشكلة التي جاء العامل ليحلّها.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-openapi--index",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "OpenAPI: عقدٌ يمنح النداء البعيد توقيعًا",
+   "title_en": "Two sides drifting apart",
+   "title_px": 56,
+   "byline": "الفيديو التاسع والعشرون · عقد يفتح للجميع: توصيف الواجهة",
+   "url": "/book/backend-first-principles/openapi/index/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+   "narration": "ينتهي الفصل هنا. في الفصل التالي يبدأ سؤال العقد: كيف يتّفق طرفان على شكل النداء قبل أن يتباعدا.",
+   "duration": 14,
+   "reveal_at": "auto"
+  }
+ ]
+}

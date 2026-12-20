@@ -1,0 +1,153 @@
+{
+ "id": "learn-ocaml/sorting",
+ "book": "learn-ocaml",
+ "title": "Sorting Algorithms (خوارزميات الترتيب)",
+ "head_left": "Learn Programming with OCaml (تعلّم البرمجة بلغة OCaml)",
+ "head_right": "Learn Programming with OCaml · 12 (الفصل الثاني عشر)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/learn-ocaml/sorting--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "learn-ocaml-sorting-index-p01",
+   "kicker": "لماذا الترتيب",
+   "kicker_en": "Why sorting",
+   "title": "بنية تُبنى عليها غيرها",
+   "title_en": "A foundation",
+   "items": [
+    "البحث يحتاج ترتيبًا",
+    "والدمج والاختيار كذلك",
+    "وله خوارزميات كثيرة"
+   ],
+   "narration": "الترتيب ليس غاية بل أساس: البحث الثنائي يحتاج ترتيبًا، والدمج والتجميع كذلك. ولهذا له خوارزميات كثيرة، ولكل واحدة سلوك مختلف في البيانات الحقيقية.",
+   "duration": 14.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "learn-ocaml-sorting-index-p02",
+   "kicker": "الإدراج",
+   "kicker_en": "Insertion",
+   "title": "يبني ما رتّبه",
+   "title_en": "Builds what it sorted",
+   "items": [
+    "يأخذ عنصرًا في مكانه",
+    "فيكون الجزء الأول مرتّبًا",
+    "وسريع في البيانات شبه المرتّبة"
+   ],
+   "narration": "الترتيب بالإدراج يأخذ كل عنصر ويضعه في مكانه داخل الجزء المرتّب. وكلفته تربيعية في أسوأ حال، لكنّه سريع جدًّا في البيانات شبه المرتّبة، ولهذا يُستعمل داخل خوارزميات أخرى.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "learn-ocaml-sorting-index-p03",
+   "kicker": "السريع",
+   "kicker_en": "Quicksort",
+   "title": "تقسيم ثم ترتيب",
+   "title_en": "Partition, then sort",
+   "items": [
+    "محور يقسم المصفوفة",
+    "والجزءان يُرتَّبان",
+    "والكلفة تعتمد على المحور"
+   ],
+   "narration": "الترتيب السريع يقسم المصفوفة حول محور إلى ما هو أصغر وما هو أكبر، ثم يرتّب الجزأين. وكلفته تعتمد على اختيار المحور: محور سيّئ يعطي كلفة تربيعية، ومحور جيّد يعطي كلفة لوغاريتمية في المعدّل.",
+   "duration": 20.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "learn-ocaml-sorting-index-p04",
+   "kicker": "الدمج",
+   "kicker_en": "Merge sort",
+   "title": "قسّم ثم ادمج",
+   "title_en": "Split and merge",
+   "items": [
+    "نصفان يُرتَّبان",
+    "ثم يُدمجان",
+    "والكلفة مضمونة"
+   ],
+   "narration": "الترتيب بالدمج يقسم المصفوفة نصفين، يرتّب كلًّا منهما، ثم يدمجهما في مرور واحد. والكلفة مضمونة في كل الحالات، وهذا ما يجعله الخيار حين لا يُقبل أسوأ حال.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "learn-ocaml-sorting-index-p05",
+   "kicker": "الكومة",
+   "kicker_en": "Heapsort",
+   "title": "أكبر عنصر في الجذر",
+   "title_en": "Max at the root",
+   "items": [
+    "كومة تُبنى من المصفوفة",
+    "ويُخرج الجذر مرّة بعد مرّة",
+    "والكلفة مضمونة بلا ذاكرة إضافية"
+   ],
+   "narration": "الترتيب بالكومة يبني كومة من المصفوفة، ثم يُخرج الجذر وهو الأكبر مرّة بعد مرّة. والكلفة مضمونة، ولا يحتاج ذاكرة إضافية، وهذا ما يميّزه عن الدمج.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "learn-ocaml-sorting-index-p06",
+   "kicker": "التعقيد الأمثل",
+   "kicker_en": "Optimal complexity",
+   "title": "حدّ لا يُتجاوز",
+   "title_en": "A bound",
+   "items": [
+    "المقارنة تحدّ الكلفة",
+    "والحدّ معروف بالبرهان",
+    "فلا خوارزمية مقارنة أفضل منه"
+   ],
+   "narration": "قسم التعقيد الأمثل يبرهن حدًّا لا تتجاوزه أي خوارزمية ترتيب تعتمد المقارنة. والبرهان مهمّ لأنّه يوقف البحث عن خوارزمية أفضل في هذا النوع، ويوجّه الجهد إلى نوع آخر كالترتيب بالعدّ.",
+   "duration": 18.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "learn-ocaml-sorting-index-p07",
+   "kicker": "التقييم التجريبي",
+   "kicker_en": "Experimental evaluation",
+   "title": "ما يقوله القياس",
+   "title_en": "What measurement says",
+   "items": [
+    "الكلفة النظرية لا تكفي",
+    "والبيانات الحقيقية تختلف",
+    "فالقياس جزء من القرار"
+   ],
+   "narration": "التقييم التجريبي في الفصل يبيّن أنّ الكلفة النظرية لا تكفي للاختيار: البيانات الحقيقية تختلف في الحجم والترتيب المسبق، وسلوك الذاكرة يغيّر النتيجة. ولهذا يُقاس الترتيب على بيانات تشبه بياناتك.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "learn-ocaml-sorting-index-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "خوارزميات الرسوم البيانية",
+   "title_en": "Graph Algorithms",
+   "byline": "الفصل التالي · خوارزميات الرسوم البيانية",
+   "url": "/book/learn-ocaml/graph-algorithms/index/",
+   "note": "تعلّم البرمجة بلغة OCaml — Sylvain Conchon and Jean-Christophe Filliâtre (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0",
+   "narration": "في الفصل القادم ننتقل إلى خوارزميات الرسوم البيانية: البحث بالعرض والعمق، وأقصر مسار، والشجرة الممتدة الدنيا.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

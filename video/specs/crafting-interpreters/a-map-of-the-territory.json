@@ -1,0 +1,165 @@
+{
+ "id": "crafting-interpreters/a-map-of-the-territory",
+ "book": "crafting-interpreters",
+ "title": "A Map of the Territory (خريطة الإقليم)",
+ "head_left": "Crafting Interpreters (صناعة المفسّرات)",
+ "head_right": "Chapter 1 · A Map of the Territory (الفصل الأول: خريطة الإقليم)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 9.0
+ },
+ "provenance": {
+  "page": "content/crafting-interpreters/a-map-of-the-territory--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "crafting-interpreters-a-map-of-the-territory-p01",
+   "eyebrow": "Crafting Interpreters",
+   "eyebrow_en": "",
+   "title": "خريطة الإقليم",
+   "title_en": "A Map of the Territory",
+   "title_px": 112,
+   "byline": "الفصل الأول · خريطة الإقليم · صناعة المفسّرات",
+   "lede": "قبل الطريق، خريطة: كلّ مرحلة قد تمرّ بها لغة من النصّ إلى التنفيذ.",
+   "stats": [
+    {
+     "value": "8",
+     "label": "مراحل في الطريق الطويل"
+    },
+    {
+     "value": "2",
+     "label": "عائلتان: مصرّف ومفسّر"
+    },
+    {
+     "value": "1",
+     "label": "خريطة تخدمك بعد الكتاب"
+    }
+   ],
+   "narration": "قبل أن نمشي الطريق، نرسم خريطته. فبناء لغة برمجة طريق طويل من مراحل، من المحارف في ملفّ نصّي إلى تعليمات يجريها المعالج. ولا تسلك كلّ لغة الطريق كلّه، لكن معرفة المراحل تجعلك تعرف أين أنت في أيّ لغة تفتح شيفرتها.",
+   "duration": 23,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-a-map-of-the-territory-p02",
+   "kicker": "الأجزاء",
+   "kicker_en": "The parts",
+   "title": "أجزاء اللغة",
+   "title_en": "The parts of a language",
+   "title_px": 100,
+   "items": [
+    "المحلّل المعجمي يحوّل المحارف إلى رموز",
+    "والمحلّل يبني شجرة من الرموز",
+    "ثم تحليل دلالي وشجرة وسطى وتحسين وتوليد شيفرة"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "الطريق الطويل يبدأ بالمحلّل المعجمي الذي يجمّع المحارف في رموز، ثم المحلّل الذي يبني منها شجرة، ثم تحليل يربط الأسماء ويستنتج الأنواع، ثم تمثيل وسطى، فتحسين، فتوليد شيفرة، وأخيرًا وقت تشغيل يخدم الشيفرة المولّدة. والآلات أسرع بمليون مرّة، لكن هذه المراحل لم تتغيّر عمليًّا.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-a-map-of-the-territory-p03",
+   "kicker": "اختصارات",
+   "kicker_en": "Shortcuts",
+   "title": "طرق أقصر",
+   "title_en": "Shorter routes",
+   "title_px": 100,
+   "items": [
+    "مصرّفات المرور الواحد تتجاوز الشجرة",
+    "ومفسّرات الشجرة تمشي الطريق ثم تُنفّذ مباشرة",
+    "والشيفرة تُترجم إلى لغة أخرى أحيانًا"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "قليل من اللّغات تسلك الطريق كلّه. فمصرّفات المرور الواحد تدمج التحليل بتوليد الشيفرة فتُنتج المخرجات داخل المحلّل، ومفسّرات الشجرة تمشي الطريق ثم تُنفّذ الشجرة مباشرة بلا توليد شيفرة، ولغات تُترجم إلى لغة أخرى ثم تُترك لها. والاختصار قرار تصميم لا نقص.",
+   "duration": 24,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-a-map-of-the-territory-p04",
+   "kicker": "العائلتان",
+   "kicker_en": "The two families",
+   "title": "مصرّف ومفسّر",
+   "title_en": "Compiler and interpreter",
+   "title_px": 100,
+   "items": [
+    "الفرق ليس إمّا/أو",
+    "فالفاكهة والخضراوات ليستا نقيضين",
+    "والمهمّ أين يقع التنفيذ"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "السؤال عن الفرق بين المصرّف والمفسّر يشبه السؤال عن الفرق بين الفاكهة والخضراوات: يبدو ثنائيًّا، وليس كذلك. فالمصرّف يترجم إلى تمثيل آخر قبل التنفيذ، والمفسّر ينفّذ مباشرة، وكثير من اللّغات تفعل الاثنين في مراحل مختلفة. والأهمّ أن تعرف أين يقع التنفيذ في التصميم الذي بين يديك.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-a-map-of-the-territory-p05",
+   "kicker": "الرحلة",
+   "kicker_en": "The journey",
+   "title": "لا تحفظ الخريطة",
+   "title_en": "Do not memorise it",
+   "title_px": 100,
+   "items": [
+    "الفصل لا يطلب فهم كلّ قطعة",
+    "بل معرفة أنها موجودة وأنها تتّسق",
+    "وستخدمك حين تفتح شيفرة لغة أخرى"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "لا يُتوقّع منك أن تفهم كلّ قطعة في هذه الخريطة الآن. المطلوب أن تعرف أنها موجودة، وأن تعرف تقريبًا كيف تتّسق ببعضها. وحين تفتح شيفرة لغة أخرى بعد سنة، ستعود إلى هذه الخريطة لتعرف أين أنت فيها.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "crafting-interpreters-a-map-of-the-territory-p06",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "ما يبقى معك",
+   "title_en": "What stays with you",
+   "title_px": 100,
+   "items": [
+    "المحارف تصير رموزًا، والرموز شجرة",
+    "والشجرة تصير تمثيلًا وسطى ثم شيفرة",
+    "وكلّ لغة تختار أيّ مرحلة تتخطّاها"
+   ],
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "ما يبقى خريطة من ثماني مراحل تعرف بها أين يقف أيّ مفسّر تقرأ شيفرته: المحارف، فالرموز، فالشجرة، فالتحليل، فالتمثيل الوسطى، فالتحسين، فتوليد الشيفرة، فالتنفيذ. والكتاب سيمشي بك في الطريق الطويل، فصلًا بعد فصل.",
+   "duration": 20,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "crafting-interpreters-a-map-of-the-territory-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "ترحيب",
+   "title_en": "Welcome",
+   "title_px": 96,
+   "byline": "الفصل الثاني · ترحيب",
+   "url": "/book/crafting-interpreters/welcome/index",
+   "note": "Crafting Interpreters — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية · (CC BY-NC-ND 4.0)",
+   "narration": "الآن نبدأ المشي: أوّلًا مرحبًا باللغة التي سنبنيها، ثم اللغة نفسها في فصل كامل.",
+   "duration": 12,
+   "reveal_at": "auto"
+  }
+ ]
+}

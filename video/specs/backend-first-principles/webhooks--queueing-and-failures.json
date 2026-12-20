@@ -1,0 +1,183 @@
+{
+ "id": "backend-first-principles/webhooks--queueing-and-failures",
+ "book": "backend-first-principles",
+ "title": "Answer fast, work later (أجب بسرعة، واعمل لاحقًا)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter thirty · Webhooks (الفصل الثلاثون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/webhooks--queueing-and-failures.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-webhooks-queue-p01",
+   "eyebrow": "الفصل الثلاثون · الـ webhooks",
+   "eyebrow_en": "Chapter thirty · Webhooks",
+   "title": "أجب بسرعة واعمل لاحقًا",
+   "title_en": "Answer fast, work later",
+   "title_px": 84,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "ثلاث إلى عشر ثوانٍ، وكل تأخير محاولة فاشلة.",
+   "stats": [
+    {
+     "value": "4",
+     "label": "خطوات المستلم الرفيع: اقرأ وتحقق وسجّل وأجب"
+    },
+    {
+     "value": "1",
+     "label": "جدول صادر في معاملة الحركة"
+    },
+    {
+     "value": "10",
+     "label": "إخفاقات قبل تعطيل العنوان"
+    }
+   ],
+   "narration": "عندك ثلاث إلى عشر ثوانٍ لتجيب، وكل تأخير يتحوّل محاولة فاشلة، وكل فاشل يعود إليك حملًا فوق حمل مستخدميك. وفي مواسم مثل تجديد الاشتراكات أول الشهر تصل الأحداث بالملايين. فاجعل المستلم رفيعًا: اقرأ الجسم بايتات، تحقّق من التوقيع، سجّل معرّف التسليم، أجب برمز في سلسلة المئتين، ثم توقّف.",
+   "duration": 27,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-webhooks-queue-p02",
+   "kicker": "المستلم",
+   "kicker_en": "The receiver",
+   "title": "لا تفعل شيئًا آخر",
+   "title_en": "Nothing else",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "العمل الحقيقي في عامل خلفي يقرأ من طابور",
+    "والمستلم لا ينتظر خدمة خارجية",
+    "فالميزانية تُصرف على التحقّق والكتابة فقط"
+   ],
+   "narration": "المستلم لا يفعل شيئًا آخر: لا ينادي خدمة خارجية، ولا يرسل بريدًا، ولا يحسب شيئًا ثقيلًا. والعمل الحقيقي يمضي في عامل خلفي يقرأ من طابور، وهو موضوع درس الطوابير في هذه السلسلة. وبهذا تُصرف ميزانية الثواني على التحقّق والكتابة فقط، وهي أعمال أنت تتحكّم في زمنها، لا على خدمة قد تتأخّر أو تسقط.",
+   "duration": 29,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-webhooks-queue-p03",
+   "kicker": "الطرف الآخر",
+   "kicker_en": "The other side",
+   "title": "وأنت مزوّد أيضًا",
+   "title_en": "You are a provider too",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "عميلك يعطيك عنوانه وتعطيه سرًّا",
+    "والنداء داخل المعالج يجعل تأخيره تأخيرك",
+    "وانقطاعه بعد الحفظ يضيّع الحدث"
+   ],
+   "narration": "في تطبيق المهام، حين تنتقل مهمّة إلى منجزة يريد العميل أن يعرف، فيعطيك عنوانه وتعطيه سرًّا كما فعل مزوّد آخر معك. والتنفيذ الساذج أن تنادي عنوانه داخل معالج الحركة، وفيه ثلاث مصائب: تأخيره يصير تأخيرك، وانقطاعه بعد الحفظ يضيّع الحدث، ونجاح النداء قبل فشل حفظك يجعل إخبارك له كذبًا.",
+   "duration": 27,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-webhooks-queue-p04",
+   "kicker": "الصادر",
+   "kicker_en": "The outbox",
+   "title": "جدول في قاعدتك نفسها",
+   "title_en": "A table in your database",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الحركة تحدّث وتُدخل صفّ الحدث في معاملة",
+    "فإمّا الحدثان أو لا شيء",
+    "ثم يقرأ عامل منفصل ويسلّم على مهله"
+   ],
+   "narration": "الحلّ جدول صادر في قاعدة بياناتك نفسها. الحركة تفتح معاملة، تحدّث المهمّة، وتُدخل في الجدول نفسه صفًّا فيه بيانات الحدث، ثم تُثبّت. فإمّا الحدثان أو لا شيء. ثم يقرأ عامل منفصل من الجدول ويسلّم على مهله. وهذا هو منطق سجلّ الكتابة المسبق في قواعد البيانات مطبَّقًا على الأحداث: اكتب نيّتك أوّلًا في مكان متين، ثم دع غيرك ينفّذ.",
+   "duration": 31,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-webhooks-queue-p05",
+   "kicker": "المسلّم",
+   "kicker_en": "The dispatcher",
+   "title": "يوقّع ويسجّل ويتراجع",
+   "title_en": "Sign, record, back off",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "يوقّع المعرّف والزمن والجسم",
+    "ويرسل بمهلة ويسجّل رمز الحالة وأول كيلوبايتين",
+    "ويعيد بتراجع أُسّي مع تشتيت"
+   ],
+   "narration": "المسلّم في كل تسليمة يوقّع المعرّف والزمن والجسم بمفتاح العميل، ثم يرسل بمهلة عشر ثوانٍ، وهي عُرف لا حكم، ثم يسجّل المحاولة: رمز الحالة، وأول كيلوبايتين من الردّ، والوقت. فإن لم ينجح حسب موعد المحاولة التالية بتراجع أُسّي مع تشتيت عشوائي صغير، كي لا تقع آلاف المحاولات في اللحظة نفسها، ويحترم رأس المهلة إن أرسله العميل.",
+   "duration": 30,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-webhooks-queue-p06",
+   "kicker": "الحدّ",
+   "kicker_en": "The limit",
+   "title": "تعطيل العنوان ليس خطة",
+   "title_en": "Disabling is not a plan",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "بعد عشرة إخفاقات يُعطَّل العنوان ويُرسل بريد",
+    "ولكل عميل طابوره فلا يوقف أحدهم غيره",
+    "وافحص العنوان قبل كل إرسال لا عند التسجيل"
+   ],
+   "narration": "بعد عشرة إخفاقات متتالية يُعطَّل العنوان ويُرسل بريد لصاحبه، والبريد ليس خطة تشغيل. ولكل عميل طابوره، فعميل معطّل لا يوقف تسليمات الآخرين. وقبل كل إرسال، لا عند التسجيل فقط، حلّ الاسم وافحصه: إن أشار إلى عنوان داخلي فارفض، فمن سجّل عنوانًا عامًّا ثم غيّر تحليله إلى عنوان خاص يريد أن يجعل خادمك ينادي شبكتك الداخلية.",
+   "duration": 30,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-webhooks-queue-p07",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "استلم رفيعًا وسلّم من جدول",
+   "title_en": "Thin receiver, table outbox",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الاستلام والتحقّق والتسجيل ثم الجواب",
+    "والحدث يُكتب في معاملة الحركة",
+    "والتسليم في عامل منفصل يتراجع ويتشتّت"
+   ],
+   "narration": "ما يبقى أن المستلم يجيب بسرعة ولا يعمل، وأن العمل يمضي في عامل خلفي. وأن الحدث الصادر يُكتب في معاملة الحركة في جدول صادر، فلا يُرسل ما لم يُحفظ ولا يُحفظ ما لم يُرسل. وأن التسليم إعادة محاولة منظّمة لها سجلّ ومهلة وتعطيل، لا نداء داخل معالج.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-webhooks--operating-webhooks",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الكمون وإعادة المحاولات والرصد",
+   "title_en": "Latency, retries and observability",
+   "title_px": 56,
+   "byline": "القسم التالي · الكمون وإعادة المحاولات والرصد",
+   "url": "/book/backend-first-principles/webhooks/operating-webhooks/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+   "narration": "القسم التالي: الـ webhook إشعار لا نسخة، وما تراقبه في التشغيل قبل أن يعطّل المزوّد عنوانك.",
+   "duration": 13,
+   "reveal_at": "auto"
+  }
+ ]
+}

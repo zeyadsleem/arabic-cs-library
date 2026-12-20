@@ -1,0 +1,165 @@
+{
+ "id": "crafting-interpreters/statements-and-state",
+ "book": "crafting-interpreters",
+ "title": "Statements and State (الجمل والحالة)",
+ "head_left": "Crafting Interpreters (صناعة المفسّرات)",
+ "head_right": "Chapter 9 · Statements and State (الفصل التاسع: الجمل والحالة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 9.0
+ },
+ "provenance": {
+  "page": "content/crafting-interpreters/statements-and-state--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "crafting-interpreters-statements-and-state-p01",
+   "eyebrow": "Crafting Interpreters",
+   "eyebrow_en": "",
+   "title": "الجمل والحالة",
+   "title_en": "Statements and State",
+   "title_px": 112,
+   "byline": "الفصل التاسع · الجمل والحالة · صناعة المفسّرات",
+   "lede": "التعبير يُنتج قيمة، والجملة تُنتج أثرًا.",
+   "stats": [
+    {
+     "value": "2",
+     "label": "جملتان بسيطتان"
+    },
+    {
+     "value": "1",
+     "label": "بيئة تربط الأسماء بالقيم"
+    },
+    {
+     "value": "1",
+     "label": "نطاق معجمي"
+    }
+   ],
+   "narration": "حتى الآن كانت Lox تعبيرات فقط. والآن نضيف الجمل، ثم الحالة: متغيّرات تُصرَّح وتُسند وتُقرأ داخل نطاقات. وهذا يفتح ثلاثة أسئلة: أين تُخزَّن الروابط، وكيف يُعاد الإسناد، وأيّ تصريح يراه الاسم في أيّ موضع.",
+   "duration": 21,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-statements-and-state-p02",
+   "kicker": "الجمل",
+   "kicker_en": "Statements",
+   "title": "جملة تعبير وجملة طباعة",
+   "title_en": "Expression and print",
+   "title_px": 100,
+   "items": [
+    "التعبير يُقيَّم لأجل أثره الجانبي",
+    "وكلّ استدعاء يتبعه فاصلة منقوطة هو جملة",
+    "print جملة مدمجة في اللغة"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "أبسط نوعَي جملة: جملة تعبيرية تضع تعبيرًا في موضع يُتوقَّع فيه جملة، ووجودها لتقييم تعبيرات ذات أثر جانبي، فكلّ استدعاء دالّة يتبعه فاصلة منقوطة هو جملة تعبيرية. والثانية جملة طباعة تطبع قيمة. والفارق بينهما أنّ التعبير يُنتج قيمة، والجملة تُنتج أثرًا في العالم.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-statements-and-state-p03",
+   "kicker": "العامّة",
+   "kicker_en": "Globals",
+   "title": "المتغيّرات العامّة",
+   "title_en": "Global variables",
+   "title_px": 100,
+   "items": [
+    "جملة تصريح تُدخل اسمًا جديدًا",
+    "وجملة إسناد تُغيّر قيمة قائمة",
+    "وهما مختلفتان في Lox"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "نبدأ بأبسط المتغيّرات: العامّة. ونحتاج بنيتين جديدتين: جملة تصريح تُدخل متغيّرًا جديدًا إلى الوجود بربط اسم بقيمة، وجملة إسناد تُغيّر قيمة متغيّر قائم. وفي Lox الصياغتان متمايزتان، فالتصريح يستعمل var والإسناد لا، وهذا يمنع أن يُنشئ خطأ مطبعي متغيّرًا جديدًا بصمت.",
+   "duration": 24,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-statements-and-state-p04",
+   "kicker": "البيئة",
+   "kicker_en": "Environment",
+   "title": "البيئة خريطة",
+   "title_en": "The environment",
+   "title_px": 100,
+   "items": [
+    "بنية تربط الأسماء بالقيم",
+    "اسمها من أيّام Lisp",
+    "وهي خريطة من الاسم إلى القيمة"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "الروابط التي تربط المتغيّرات بالقيم تحتاج مكانًا تُخزَّن فيه، وهذا المكان يُسمّى البيئة، واسمه قديم من أيّام Lisp. ويمكن أن تفكّر فيه كخريطة من الاسم إلى القيمة. وكلّ تصريح يضيف مدخلًا، وكلّ قراءة تبحث عن الاسم فيه، وكلّ إسناد يغيّر قيمة مدخل قائم.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-statements-and-state-p05",
+   "kicker": "النطاق",
+   "kicker_en": "Scope",
+   "title": "النطاق المعجمي",
+   "title_en": "Lexical scope",
+   "title_px": 100,
+   "items": [
+    "النطاق منطقة تُطابَق فيها الأسماء",
+    "والنصّ يقول أين يبدأ وأين ينتهي",
+    "فالكتلة تفتح نطاقًا وتُغلقه"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "النطاق منطقة يُطابَق فيها اسم بكيان معيّن، فيمكن للاسم نفسه أن يشير إلى أشياء مختلفة في سياقات مختلفة. والنطاق المعجمي نمط يُظهر فيه نصّ البرنامج نفسه أين يبدأ النطاق وأين ينتهي. فكتلة بين قوسين تفتح نطاقًا جديدًا لما تحويه، ثم تُغلقه فيعود ما قبله.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "crafting-interpreters-statements-and-state-p06",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "ما يبقى معك",
+   "title_en": "What stays with you",
+   "title_px": 100,
+   "items": [
+    "الجملة تُنتج أثرًا لا قيمة",
+    "والبيئة خريطة تربط الاسم بالقيمة",
+    "والنطاق يحدّد أيّ ربط يراه الاسم"
+   ],
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "ما يبقى أنّ إضافة الحالة تغيّر اللغة من حاسبة إلى برنامج: جمل تُنفَّذ، وبيئة تحمل الروابط، ونطاقات تحدّد ما يراه كلّ اسم. وهذه الثلاثة هي ما سيبقى معنا في كلّ فصل بعده، من الدوالّ إلى الأصناف.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "crafting-interpreters-statements-and-state-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الأصناف",
+   "title_en": "Classes",
+   "title_px": 96,
+   "byline": "الفصل العاشر · الأصناف",
+   "url": "/book/crafting-interpreters/classes/index",
+   "note": "Crafting Interpreters — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية · (CC BY-NC-ND 4.0)",
+   "narration": "ثم نضيف ما يبني عليه كلّ شيء بعدها: الأصناف، وكيف تُصرَّح وتُنتج نسخًا.",
+   "duration": 12,
+   "reveal_at": "auto"
+  }
+ ]
+}

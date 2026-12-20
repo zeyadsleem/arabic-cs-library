@@ -1,0 +1,183 @@
+{
+ "id": "backend-first-principles/webhooks--idempotency-and-replay",
+ "book": "backend-first-principles",
+ "title": "Delivery ids, duplicates and replay (معرّفات التسليم والتكرار وإعادة الإرسال)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter thirty · Webhooks (الفصل الثلاثون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/webhooks--idempotency-and-replay.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-webhooks-idem-p01",
+   "eyebrow": "الفصل الثلاثون · الـ webhooks",
+   "eyebrow_en": "Chapter thirty · Webhooks",
+   "title": "معرّفات التسليم والتكرار",
+   "title_en": "Delivery ids and duplicates",
+   "title_px": 84,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "الحدث سيصل مرة على الأقل، وقد يصل أكثر.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "معرّف تسليم ثابت لكل المحاولات"
+    },
+    {
+     "value": "1",
+     "label": "معاملة واحدة للفعل والتسجيل"
+    },
+    {
+     "value": "3",
+     "label": "علاجات لاختلال الترتيب"
+    }
+   ],
+   "narration": "نفّذت العمل، وكتبت ما يجب كتابته، وأجبت برمز نجاح، لكن الجواب ضاع في الشبكة: انقطع اتصال أو أُعيد تشغيل موازن الحمل. من جهة المزوّد تلك المحاولة فاشلة، فيعيد الإرسال بالبيانات نفسها، بعد ثوانٍ أو دقائق وبترتيب لا تعرفه. ولهذا تقول كل وثائق المزوّدين: مرة على الأقل، لا مرة واحدة بالضبط.",
+   "duration": 28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-webhooks-idem-p02",
+   "kicker": "المفتاح",
+   "kicker_en": "The key",
+   "title": "معرّف التسليم يوحّد المحاولات",
+   "title_en": "The id that ties retries",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "لكل حدث معرّف ثابت في كل المحاولات",
+    "في رأس عند مزوّد وحقل في الجسم عند آخر",
+    "وقيد فريد يمنع صفّين بالمعرّف نفسه"
+   ],
+   "narration": "لكل حدث معرّف تسليم ثابت في كل المحاولات: في رأس عند أحد المزوّدين، وحقل في الجسم عند آخر، وفي المواصفة القياسية رأس مخصّص. فأنشئ جدولًا يسجّل ما عالجته، ومعرّف التسليم فيه قيد فريد، فلا يكون صفّان بالمعرّف نفسه. وحين يصل المكرّر يفشل الإدخال، فتعرف أنك عالجته وتتجاهله.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-webhooks-idem-p03",
+   "kicker": "المعاملة",
+   "kicker_en": "The transaction",
+   "title": "الفعل والتسجيل معًا",
+   "title_en": "Both or neither",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "من يعمل ثم يسجّل فقد يعمل مرّتين",
+    "ومن يسجّل ثم يعمل فقد يظنّ نفسه منتهيًا",
+    "فالاثنان في معاملة واحدة أو لا شيء"
+   ],
+   "narration": "شرط لا يقلّ أهمية: أن يكون تسجيل المعرّف والأثر الجانبي في معاملة واحدة. من يعمل أوّلًا ثم يسجّل، فقد يعمل ثم ينهار قبل التسجيل فيعمل مرّتين. ومن يسجّل أوّلًا ثم يعمل، فقد يسجّل ثم يفشل العمل فيظنّ نفسه منتهيًا. الإثنان معًا أو لا شيء، وهذا هو نفس منطق أمان التكرار في الطوابير.",
+   "duration": 28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-webhooks-idem-p04",
+   "kicker": "الترتيب",
+   "kicker_en": "Ordering",
+   "title": "حذف يصل قبل إنشاء",
+   "title_en": "A delete before the create",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الترتيب ليس مضمونًا عبر الشبكة",
+    "فتصنع صفًّا لشيء محذوف",
+    "فخُذ الحدث إشارة لا بيانات"
+   ],
+   "narration": "حدثان لجسم واحد: إنشاء ثم حذف. تسليم الإنشاء فشل وأُعيد بعد خمس دقائق، ونجح الحذف في الثانية، فيصل الحذف أوّلًا ثم الإنشاء، فتصنع صفًّا لشيء محذوف. والعلاج الأقوى أن تأخذ الحدث إشارةً لا بيانات: تقرأ المعرّف منه ثم تجلب الحالة الحالية من واجهة المزوّد، فتصير الحقيقة هي الحالة الحاضرة لا ترتيب الرسائل.",
+   "duration": 28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-webhooks-idem-p05",
+   "kicker": "بدائل",
+   "kicker_en": "Alternatives",
+   "title": "نسخة أو ذاكرة مؤقّتة",
+   "title_en": "A version or a buffer",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "تحمل نسخة ولا تطبّق إلا الأحدث",
+    "أو تحتفظ بالأقدم حتى تكتمل الفجوة",
+    "وبعض المزوّدين يبيعون ترتيبًا صارمًا"
+   ],
+   "narration": "العلاجان الآخران: أن تحمل نسخة أو وقت تعديل ولا تطبّق إلا الأحدث مما عندك، فتصير الرسالة القديمة بلا أثر؛ أو أن تحتفظ بذاكرة مؤقّتة حتى تصل الأحداث الأقدم، وهو أقلّها قابلية للتنبؤ لأنك لا تعرف كم تنتظر. وبعض المزوّدين يبيعون ترتيبًا صارمًا مقابل ثمن، وهذا خيار شراء لا تصميم.",
+   "duration": 27,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-webhooks-idem-p06",
+   "kicker": "السياسات",
+   "kicker_en": "Policies",
+   "title": "كل مزوّد يعيد بطريقته",
+   "title_en": "Every retry differs",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "بعضهم يتراجع أُسّيًّا أيامًا ثم يعطّل",
+    "وبعضهم لا يعيد أصلًا فتضيع التسليمة",
+    "فاعرف سياسة مزوّدك"
+   ],
+   "narration": "سياسات إعادة المحاولة تختلف كلها: مزوّد يعيد بتراجع أُسّي حتى ثلاثة أيام ثم يعطّل العنوان ويرسل بريدًا، وآخر يعيد فورًا ثم بعد خمس ثوانٍ ثم خمس دقائق ثم ثلاثين ثم ساعتين، وثالث لا يعيد أصلًا: إن كان خادمك متوقّفًا فالتسليمة ضاعت، وعليك أن تضغط زرّ إعادة التسليم أو تكتب سكربتًا ينادي واجهته. وهذا يغيّر ما تحتاجه من مراقبة.",
+   "duration": 31,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-webhooks-idem-p07",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "مرّة واحدة بالضبط، أنت من يصنعها",
+   "title_en": "You make it exact",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "المزوّد يضمن الوصول على الأقل",
+    "والمعرّف والقيد الفريد يصنعان الوحدة",
+    "والفعل والتسجيل في معاملة واحدة"
+   ],
+   "narration": "ما يبقى أن ضمان المزوّد هو الوصول مرة على الأقل، وأن الوحدة تصنعها أنت: معرّف تسليم ثابت، وقيد فريد، وفعل مع تسجيل في معاملة واحدة. وأن الترتيب لا يُضمن عبر الشبكة، فأخذ الحدث إشارةً وجلب الحالة الحاضرة أأمن من الثقة بترتيب الوصول.",
+   "duration": 24,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-webhooks--queueing-and-failures",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أجب بسرعة، واعمل لاحقًا",
+   "title_en": "Answer fast, work later",
+   "title_px": 56,
+   "byline": "القسم التالي · أجب بسرعة، واعمل لاحقًا",
+   "url": "/book/backend-first-principles/webhooks/queueing-and-failures/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+   "narration": "القسم التالي: مستلم رفيع يجيب في أجزاء الثانية، وعمل حقيقي يمضي في عامل خلفي، وأنت مزوّد أيضًا.",
+   "duration": 14,
+   "reveal_at": "auto"
+  }
+ ]
+}

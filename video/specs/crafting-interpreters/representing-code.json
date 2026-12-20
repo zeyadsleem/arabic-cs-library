@@ -1,0 +1,169 @@
+{
+ "id": "crafting-interpreters/representing-code",
+ "book": "crafting-interpreters",
+ "title": "Representing Code (تمثيل الشيفرة)",
+ "head_left": "Crafting Interpreters (صناعة المفسّرات)",
+ "head_right": "Chapter 7 · Representing Code (الفصل السابع: تمثيل الشيفرة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 9.0
+ },
+ "provenance": {
+  "page": "content/crafting-interpreters/representing-code--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "crafting-interpreters-representing-code-p01",
+   "eyebrow": "Crafting Interpreters",
+   "eyebrow_en": "",
+   "title": "تمثيل الشيفرة",
+   "title_en": "Representing Code",
+   "title_px": 112,
+   "byline": "الفصل السابع · تمثيل الشيفرة · صناعة المفسّرات",
+   "lede": "التعبيرات تتداخل بأيّ عمق، فاللغة المنظَّمة لا تكفي.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "قاعدة خالية من السياق"
+    },
+    {
+     "value": "1",
+     "label": "شجرة صياغة مجرّدة"
+    },
+    {
+     "value": "1",
+     "label": "نمط الزائر"
+    },
+    {
+     "value": "1",
+     "label": "طابع شجرة"
+    }
+   ],
+   "narration": "في الفصل السابق عرّفنا القواعد المعجمية بلغة منظَّمة، وكان ذلك كافيًا للمحلّل المعجمي الذي يُصدر تسلسلًا مسطّحًا من الرموز. لكنّ التعبيرات تتداخل بأيّ عمق، واللغة المنظَّمة لا تحتمل ذلك. فنحتاج أداة أثقل: قاعدة خالية من السياق، ثم شجرة تُبنى منها.",
+   "duration": 23,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-representing-code-p02",
+   "kicker": "القاعدة",
+   "kicker_en": "The grammar",
+   "title": "قواعد خالية من السياق",
+   "title_en": "Context-free grammars",
+   "title_px": 100,
+   "items": [
+    "اللغة المنظَّمة تعجز عن التداخل",
+    "والقاعدة الخالية من السياق تُسمّي نفسها",
+    "فالتعبير يحتوي تعبيرًا يحتوي تعبيرًا"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "اللغة المنظَّمة تصف تسلسلًا مسطّحًا، ولا تستطيع أن تقول إنّ تعبيرًا قد يحتوي تعبيرًا آخر بأيّ عمق. والقاعدة الخالية من السياق تحلّ ذلك بالتعاود: قواعدها تُسمّي نفسها، فقاعدة التعبير تحتوي تعبيرًا. وهي أثقل أداة في صندوق اللغات، وتكفي لوصف صياغة Lox كلّها.",
+   "duration": 24,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-representing-code-p03",
+   "kicker": "الشجرة",
+   "kicker_en": "The tree",
+   "title": "شجرة الصياغة",
+   "title_en": "The syntax tree",
+   "title_px": 100,
+   "items": [
+    "القاعدة المتعاودة تُنتج شجرة لا قائمة",
+    "وكلّ عقدة نوع تعبير",
+    "والشجرة المجرّدة تُهمل ما لا يلزم"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "لأنّ القاعدة متعاودة، فإنّ بنية البيانات التي تمثّلها شجرة لا قائمة: كلّ عقدة نوع من التعبيرات، وأبناؤها تعبيرات أخرى. وتمثّل هذه الشجرة صياغة اللغة، فتسمّى شجرة الصياغة، وبوجه أدقّ شجرة الصياغة المجرّدة، لأنّها تحتفظ بالبنية وتُهمل تفاصيل كتابة لا يحتاجها المفسّر.",
+   "duration": 24,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-representing-code-p04",
+   "kicker": "الأشجار",
+   "kicker_en": "Working with trees",
+   "title": "كلّ نوع يتصرّف مختلفًا",
+   "title_en": "Every node differs",
+   "title_px": 100,
+   "items": [
+    "المفسّر يحتاج شيفرة لكلّ نوع عقدة",
+    "ولا تعداد يجمع الأنواع",
+    "فنمط الزائر يفصل العمليات عن الشجرة"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "المفسّر سيحتاج إلى شيفرة مختلفة لكلّ نوع تعبير، لأنّ كلّ نوع يتصرّف بشكل مختلف وقت التشغيل. ومع الرموز كان التبديل على نوع الرمز كافيًا، أمّا مع الأشجار فلا تعداد يجمع الأنواع. فالحلّ نمط الزائر: تُضاف إلى كلّ عقدة دالّة تقبل زائرًا، فينفّذ الزائر العملية على النوع الذي يعرفه.",
+   "duration": 27,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-representing-code-p05",
+   "kicker": "الطابع",
+   "kicker_en": "The printer",
+   "title": "طابع شجرة",
+   "title_en": "A tree printer",
+   "title_px": 100,
+   "items": [
+    "تحويل الشجرة إلى نصّ بلا التباس",
+    "يُريك البنية التي تتوقّعها",
+    "ويكشف خطأ المحلّل قبل أن تبحث عنه"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "حين ننقّح المحلّل، نحتاج أن نرى الشجرة التي أنتجها. والمنقّح يعرضها، لكنّ ذلك قد يكون عبئًا. فتُكتب شيفرة تُحوّل الشجرة إلى نصّ بلا التباس، وهذا عكس المحلّل تقريبًا، ويُسمّى الطباعة الجميلة. وهو أوّل أداة تُريك أنّ المحلّل بنى ما تتوقّعه، قبل أن تبني عليه مفسّرًا.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "crafting-interpreters-representing-code-p06",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "ما يبقى معك",
+   "title_en": "What stays with you",
+   "title_px": 100,
+   "items": [
+    "القاعدة الخالية من السياق تعاود نفسها",
+    "فالشجرة تحمل البنية",
+    "والزائر يفصل العمليات عن الأنواع"
+   ],
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "ما يبقى أنّ الطريق من الرموز إلى البنية يمرّ بقاعدة خالية من السياق، وأنّ ناتجها شجرة لا قائمة، وأنّ العمليات على الشجرة تُفصل عنها بنمط الزائر. وبهذا يصير لكلّ نوع تعبير صنف، ولكلّ عملية زائر يعرف كيف يزوره.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "crafting-interpreters-representing-code-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الحَلّ والربط",
+   "title_en": "Resolving and Binding",
+   "title_px": 96,
+   "byline": "الفصل الثامن · الحَلّ والربط",
+   "url": "/book/crafting-interpreters/resolving-and-binding/index",
+   "note": "Crafting Interpreters — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية · (CC BY-NC-ND 4.0)",
+   "narration": "ثم نعود إلى مشكلة قديمة: متى يُحلّ اسم المتغيّر، وكيف نمنع أن يشير إلى الخطأ.",
+   "duration": 13,
+   "reveal_at": "auto"
+  }
+ ]
+}

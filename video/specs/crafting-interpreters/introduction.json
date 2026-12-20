@@ -1,0 +1,165 @@
+{
+ "id": "crafting-interpreters/introduction",
+ "book": "crafting-interpreters",
+ "title": "Introduction (مقدمة)",
+ "head_left": "Crafting Interpreters (صناعة المفسّرات)",
+ "head_right": "Introduction (مقدمة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 9.0
+ },
+ "provenance": {
+  "page": "content/crafting-interpreters/introduction--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "crafting-interpreters-introduction-p01",
+   "eyebrow": "Crafting Interpreters",
+   "eyebrow_en": "",
+   "title": "مقدّمة",
+   "title_en": "Introduction",
+   "title_px": 112,
+   "byline": "مقدمة · صناعة المفسّرات",
+   "lede": "كتاب واحد، لغة واحدة، ومفسّران يُبنيان من الصفر.",
+   "stats": [
+    {
+     "value": "3",
+     "label": "أجزاء للكتاب"
+    },
+    {
+     "value": "2",
+     "label": "مفسّران كاملان"
+    },
+    {
+     "value": "1",
+     "label": "لغة تُنفَّذ مرّتين"
+    }
+   ],
+   "narration": "هذا الكتاب عن بناء المفسّرات، أي عن كيف تُقرأ لغة برمجة وتُنفَّذ. وهو مبنيّ على فكرة واحدة: أن تفهم اللّغات من الداخل ببناء لغة صغيرة مرّتين، مرّة بلغة عالية المستوى ومرّة بلغة قريبة من العتاد.",
+   "duration": 21,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-introduction-p02",
+   "kicker": "لماذا",
+   "kicker_en": "Why",
+   "title": "لماذا نتعلّم هذا كلّه",
+   "title_en": "Why learn this",
+   "title_px": 100,
+   "items": [
+    "المقدّمات في كتب المصرّفات تعتذر عن وجودها",
+    "وهذا الكتاب يفترض أنّك أتيت لتحبّ اللّغات",
+    "والمهارة تُبنى بالبناء لا بالقراءة"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "كلّ مقدّمة في كتاب عن المصرّفات تشعر بالحاجة إلى تبرير نفسها، وكتب علم الطيور لا تفعل. والكتاب يفترض أنّك هنا لأنّ اللّغات تستهويك، ثم يبدأ بالشرح. والمهارة التي يعدك بها ليست معرفة بالمصطلحات، بل قدرة على بناء لغة صغيرة تعمل فعلًا.",
+   "duration": 24,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-introduction-p03",
+   "kicker": "التنظيم",
+   "kicker_en": "Structure",
+   "title": "ثلاثة أجزاء",
+   "title_en": "Three parts",
+   "title_px": 100,
+   "items": [
+    "الجزء الأول: مصطلحات ولغة Lox",
+    "والثاني: مفسّر كامل بـJava",
+    "والثالث: مفسّر كامل بـC"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "الكتاب ثلاثة أجزاء: الأوّل يعيدك إلى الجادّة ويعلّمك مصطلحات قراصنة اللّغات ويعرّفك بلغة Lox، وكلّ من الجزأين الآخرين يبني مفسّرًا كاملًا لها. وداخل كلّ جزء، الفصل يأخذ ميزة واحدة ويعلّمك المفاهيم خلفها ثم يرافقك في تنفيذها سطرًا سطرًا.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-introduction-p04",
+   "kicker": "الأوّل",
+   "kicker_en": "The first",
+   "title": "jlox بلغة Java",
+   "title_en": "jlox in Java",
+   "title_px": 100,
+   "items": [
+    "التركيز على المفاهيم لا على الحيل",
+    "أبسط شيفرة وأنظفها",
+    "حتى تتّضح دلالة اللغة"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "المفسّر الأوّل يُكتب بـJava، والتركيز فيه على المفاهيم: أبسط شيفرة وأنظفها، لنُنجز دلالة اللغة على نحو صحيح. هذا يجعلك مرتاحًا مع التقنيات الأساسية، ويصقل فهمك لكيفية تصرّف اللغة تمامًا كما يُفترض أن تتصرّف.",
+   "duration": 20,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-introduction-p05",
+   "kicker": "الثاني",
+   "kicker_en": "The second",
+   "title": "clox بلغة C",
+   "title_en": "clox in C",
+   "title_px": 100,
+   "items": [
+    "C تُريك البايتات في الذاكرة",
+    "والشيفرة التي تجري عبر المعالج",
+    "وثمنها أن تكون مرتاحًا مع المؤشّرات"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "ثم نبدأ من جديد تمامًا بـC، لأنّها اللغة التي تُريك ما يحدث فعلًا: البايتات في الذاكرة والشيفرة التي تجري عبر المعالج. وهذا يشتري عمقًا، لكنّه يطلب منك أن تكون مرتاحًا مع المؤشّرات وإدارة الذاكرة قبل أن تبدأ.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "crafting-interpreters-introduction-p06",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "ما يبقى معك",
+   "title_en": "What stays with you",
+   "title_px": 100,
+   "items": [
+    "لغة واحدة تُنفَّذ مرّتين",
+    "الأولى للفهم، والثانية للعمق",
+    "وكلّ فصل: مفهوم ثم تنفيذ"
+   ],
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "ما يبقى أن الكتاب وعدٌ واحد: لغة صغيرة، ومفسّران كاملان، وكلّ فصل يمشي بك من المفهوم إلى الشيفرة التي تُنفّذه. والطريق طويل لكنّه مرسوم، ولم يبقَ عليك إلّا أن تبدأ من الخريطة.",
+   "duration": 20,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "crafting-interpreters-introduction-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "خريطة الإقليم",
+   "title_en": "A Map of the Territory",
+   "title_px": 96,
+   "byline": "الفصل الأول · خريطة الإقليم",
+   "url": "/book/crafting-interpreters/a-map-of-the-territory/index",
+   "note": "Crafting Interpreters — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية · (CC BY-NC-ND 4.0)",
+   "narration": "الخطوة التالية أن نرى الإقليم كلّه قبل أن نمشي فيه: خريطة كاملة لمراحل بناء اللغة.",
+   "duration": 13,
+   "reveal_at": "auto"
+  }
+ ]
+}

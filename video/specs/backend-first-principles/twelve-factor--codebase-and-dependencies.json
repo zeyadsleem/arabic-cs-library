@@ -1,0 +1,164 @@
+{
+ "id": "backend-first-principles/twelve-factor--codebase-and-dependencies",
+ "book": "backend-first-principles",
+ "title": "One codebase, declared dependencies (قاعدة كود واحدة، وتبعيات مُعلنة ومعزولة)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter twenty-eight · Twelve-factor (الفصل الثامن والعشرون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/twelve-factor--codebase-and-dependencies.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-twelve-factor-codebase-p01",
+   "eyebrow": "الفصل الثامن والعشرون · الاثنا عشر عاملًا",
+   "eyebrow_en": "Chapter twenty-eight · Twelve-factor",
+   "title": "codebase واحدة وتبعيات معلنة",
+   "title_en": "One codebase, declared deps",
+   "title_px": 84,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "الشيفرة واحدة، وما يختلف بين النشرات هو التهيئة.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "codebase ونشرات كثيرة"
+    },
+    {
+     "value": "2",
+     "label": "حدّان: نظام موزّع أو نسخ ولصق"
+    },
+    {
+     "value": "1",
+     "label": "ملف قفل يثبّت الإصدارات"
+    }
+   ],
+   "narration": "العامل الأول يقول: codebase واحدة متتبَّعة في إدارة النسخ، ونشرات كثيرة. والنشرة نسخة عاملة من تطبيقك: الإنتاج نشرة، والتجريب نشرة، ولكل طلب مفتوح نشرة معاينة. والشيفرة واحدة في كلها، وما يختلف ليس الشيفرة أبدًا بل التهيئة. فإن لم تستطع وصف بيئتك بأنها نسخة من قاعدة الكود نفسها، فالنمط منهار.",
+   "duration": 27,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-twelve-factor-codebase-p02",
+   "kicker": "الحدّان",
+   "kicker_en": "The two limits",
+   "title": "متى تخرج عن العامل",
+   "title_en": "When it breaks",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "عدّة codebase تعني نظامًا موزّعًا لا تطبيقًا",
+    "والنسخ واللصق خرق أيضًا",
+    "والمستودع الواحد ليس خرقًا"
+   ],
+   "narration": "إن كان نظامك عدة codebase فهو ليس تطبيقًا بل نظام موزّع من تطبيقات، وكل تطبيق يطبّق العوامل على نفسه. وإن انتسخت شيفرة بين تطبيقين بالنسخ واللصق فهذا خرق، لأن المشترك يُستخرج في مكتبة تُستهلك عبر مدير التبعيات. أما المستودع الواحد لعدّة تطبيقات فليس خرقًا: خمسة تطبيقات في مكان واحد تبقى خمسة.",
+   "duration": 28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-twelve-factor-codebase-p03",
+   "kicker": "الإعلان",
+   "kicker_en": "Declaration",
+   "title": "ملف يسرد كل ما تحتاجه",
+   "title_en": "A manifest lists it all",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "بدونه يخمّن الزميل الجديد الإصدارات",
+    "ومعه صارت التهيئة أمرًا واحدًا",
+    "وملف القفل يثبّت تبعيات تبعياتك"
+   ],
+   "narration": "العامل الثاني: أعلن التبعيات صراحة. الإعلان هو ملف في مستودعك يسرد بدقّة كل ما يحتاجه تطبيقك: ملف الوحدات في جو، وملف الحزم في نود، وملف المتطلّبات في بايثون. بغيره يقرأ الزميل الجديد كل سطر استيراد ويخمّن الإصدارات. ومعه صار الأمر واحدًا، ثم جاء ملف القفل ليثبّت الإصدارات بالضبط، هو وتبعيات تبعياتك، فيعمل المشروع بعد سنوات كما عمل يوم كُتب.",
+   "duration": 31,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-twelve-factor-codebase-p04",
+   "kicker": "العزل",
+   "kicker_en": "Isolation",
+   "title": "الإعلان وحده لا يكفي",
+   "title_en": "Declaring is not enough",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "إصدار منصّب لأداة أخرى يُقرأ أولًا",
+    "فتنفّذ غير ما طلبت",
+    "والحاوية جمّدت النظام كلّه"
+   ],
+   "narration": "الإعلان وحده لا يكفي: لو طلب ملفك إصدارًا، وكان على الجهاز إصدار أقدم منصّب لأداة أخرى، فسيجد سطر الاستيراد نسخة النظام أولًا ويشغّل غير ما طلبت. فجاء العزل: بيئة معزولة، أو ملف واحد لا يقرأ من مكتبات النظام. والحالة التي تشرح الفكرة خدمة تنادي أداة نظام: على ماك نُصّبت النسخة السابعة، وعلى لينكس السادسة بسلوك مختلف، فالشيفرة واحدة والعمل مختلف.",
+   "duration": 32,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-twelve-factor-codebase-p05",
+   "kicker": "الحاوية",
+   "kicker_en": "The container",
+   "title": "ما حلّه الـ container فعلًا",
+   "title_en": "What containers fixed",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "جمّدت المكتبات ونظام التشغيل واللغة",
+    "أقصى إعلان وأقصى عزل في صورة",
+    "ولهذا قيل إن دوكر حلّ العامل عمليًّا"
+   ],
+   "narration": "جاءت الحاوية فجمّدت أكثر من المكتبات: جمّدت نظام التشغيل وأدواته ولغة التشغيل نفسها. ولهذا يقول الناس إن دوكر حلّ هذا العامل عمليًّا: أقصى إعلان وأقصى عزل في صورة واحدة. والحاوية ليست العامل نفسه، بل الطريقة التي جعلت تحقيقه هو الوضع الافتراضي بدل أن يكون انضباطًا فرديًّا يعتمد على تذكّر كل عضو في الفريق.",
+   "duration": 29,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-twelve-factor-codebase-p06",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "أعلن واعزل",
+   "title_en": "Declare and isolate",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "نشرة كثيرة من شيفرة واحدة",
+    "وما يختلف بينها هو التهيئة",
+    "وتبعية معلنة معزولة تعمل حيث تُشغَّل"
+   ],
+   "narration": "ما يبقى أن الشيفرة واحدة والنشرات كثيرة، وأن ما يختلف بينها هو التهيئة لا الشيفرة. والتبعية تحتاج إعلانًا وملف قفل، ثم عزلًا يحميها من نسخة النظام. ومن أعلن ولم يعزل نُفّذ غير ما طلب، ومن عزل ولم يُعلن لم يعرف أحد ما يحتاجه المشروع.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-twelve-factor--config-and-backing-services",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "config في البيئة، و backing services تُعلَّق لا تُبنى",
+   "title_en": "Config in the environment, services attached",
+   "title_px": 56,
+   "byline": "القسم التالي · config في البيئة، وbacking services تُعلَّق لا تُبنى",
+   "url": "/book/backend-first-principles/twelve-factor/config-and-backing-services/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+   "narration": "القسم التالي: أين تسكن التهيئة، وكيف تكون الخدمة المساندة موردًا معلّقًا لا شيئًا تبنيه.",
+   "duration": 12,
+   "reveal_at": "auto"
+  }
+ ]
+}

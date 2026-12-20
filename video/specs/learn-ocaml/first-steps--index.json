@@ -1,0 +1,185 @@
+{
+ "id": "learn-ocaml/first-steps",
+ "book": "learn-ocaml",
+ "title": "First Steps with OCaml (الخطوات الأولى)",
+ "head_left": "Learn Programming with OCaml (تعلّم البرمجة بلغة OCaml)",
+ "head_right": "Learn Programming with OCaml · 2 (الفصل الثاني)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/learn-ocaml/first-steps--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "learn-ocaml-first-steps-index-p01",
+   "kicker": "كيف يتعلّم الفصل",
+   "kicker_en": "How it teaches",
+   "title": "أمثلة صغيرة كاملة",
+   "title_en": "Small complete programs",
+   "items": [
+    "كل قسم مسألة واحدة",
+    "تُحلّ بلغة OCaml",
+    "والحلّ يُقرأ كاملًا"
+   ],
+   "narration": "الفصل يتعلّم بأمثلة صغيرة كاملة: كل قسم مسألة واحدة تُحلّ بلغة OCaml، والحلّ يُقرأ كاملًا لا مقتطفًا. وبهذا يتعلّم القارئ اللغة والتفكير معًا، لا قواعد لغة مجرّدة.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "learn-ocaml-first-steps-index-p02",
+   "kicker": "السنوات الكبيسة",
+   "kicker_en": "Leap years",
+   "title": "أول مسألة وأصغرها",
+   "title_en": "The first and smallest",
+   "items": [
+    "قاعدة معروفة",
+    "تُترجم إلى شرط منطقي",
+    "والاختبار يكشف الحدود"
+   ],
+   "narration": "أول مسألة هي حساب السنوات الكبيسة: قاعدة معروفة تُترجم إلى شرط منطقي، والاختبار يكشف الحدود التي يخطئ فيها من كتب الشرط من الذاكرة. وهي مسألة صغيرة تُظهر كيف تُحوّل قاعدة إلى دالّة.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "learn-ocaml-first-steps-index-p03",
+   "kicker": "مونت كارلو",
+   "kicker_en": "Monte Carlo",
+   "title": "تقدير بتكرار عشوائي",
+   "title_en": "Estimate by sampling",
+   "items": [
+    "نقاط عشوائية في مربّع",
+    "ونسبة داخل الشكل",
+    "تعطي تقديرًا للمساحة"
+   ],
+   "narration": "ثم طريقة مونت كارلو: تُولَّد نقاط عشوائية في مربّع، وتُحسب نسبة ما يقع داخل الشكل، فتعطي تقديرًا للمساحة. وهي أول مثال على أنّ التكرار العشوائي يحلّ مسائل لا حلّ لها بصيغة مباشرة.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "learn-ocaml-first-steps-index-p04",
+   "kicker": "رسم قلب",
+   "kicker_en": "A cardioid",
+   "title": "رياضيات تُصبح صورة",
+   "title_en": "Maths becomes a picture",
+   "items": [
+    "معادلة وسيطية",
+    "تُرسم نقطة نقطة",
+    "فتظهر الصورة"
+   ],
+   "narration": "ثم رسم قلب: معادلة وسيطية تُرسم نقطة نقطة، فتظهر صورة كان القارئ يراها في الرياضيات نصًّا. وهنا يتعلّم أنّ الرسم جزء من البرمجة لا زينة بعدها.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "learn-ocaml-first-steps-index-p05",
+   "kicker": "ماندلبروت",
+   "kicker_en": "Mandelbrot",
+   "title": "تكرار على الأعداد المركّبة",
+   "title_en": "Iteration on complex numbers",
+   "items": [
+    "نقطة تنتمي أو لا تنتمي",
+    "بعدد مرّات التكرار",
+    "وحدّ يفصل بينهما"
+   ],
+   "narration": "مجموعة ماندلبروت تُبنى بتكرار على الأعداد المركّبة: كل نقطة تنتمي أو لا تنتمي بحسب عدد المرّات التي تصمد فيها قبل أن تفلت. والصورة نفسها هي خريطة لهذا العدد، فتصير الحسابات صورة تُقرأ.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "learn-ocaml-first-steps-index-p06",
+   "kicker": "غربال إراتوستينس",
+   "kicker_en": "Sieve of Eratosthenes",
+   "title": "أعداد أولية بمسح",
+   "title_en": "Primes by sieving",
+   "items": [
+    "قائمة تُبنى مرّة",
+    "ويُشطب مضاعف كل عدد",
+    "فالباقي أولي"
+   ],
+   "narration": "غربال إراستوستينس يجد الأعداد الأولية بمسح لا بقسمة: تُبنى قائمة، ويُشطب مضاعف كل عدد، فالباقي أوّلي. وهو أول مثال في الفصل على خوارزمية تعمل على بنية بيانات كاملة لا على عدد واحد.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "learn-ocaml-first-steps-index-p07",
+   "kicker": "رسم منحنى",
+   "kicker_en": "A curve",
+   "title": "الدالّة شكلها",
+   "title_en": "A function's shape",
+   "items": [
+    "نقاط تُحسب على مجال",
+    "وتُرسم متتابعة",
+    "فتظهر الدالّة منحنى"
+   ],
+   "narration": "رسم منحنى يعيد الفكرة إلى الدوال: تُحسب نقاط على مجال وتُرسم متتابعة، فتظهر الدالّة منحنى له شكل يُرى. وبه يفهم القارئ سلوك الدالّة قبل أن يقرأ تحليلها.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "learn-ocaml-first-steps-index-p08",
+   "kicker": "نسخ ملف",
+   "kicker_en": "Copying a file",
+   "title": "من الحساب إلى النظام",
+   "title_en": "From maths to the system",
+   "items": [
+    "قراءة وكتابة",
+    "ومعالجة الأخطاء",
+    "فيدخل القارئ عالم الملفات"
+   ],
+   "narration": "نسخ ملف ينقل القارئ من الحساب إلى النظام: قراءة وكتابة ومعالجة أخطاء. وبه يرى أنّ البرمجة الحقيقية تتعامل مع أشياء قد تفشل، وأنّ معالجة الفشل جزء من البرنامج لا ملحق به.",
+   "duration": 19.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "learn-ocaml-first-steps-index-p09",
+   "kicker": "الخيط",
+   "kicker_en": "The thread",
+   "title": "من مسألة إلى برنامج",
+   "title_en": "Problem to program",
+   "items": [
+    "كل مثال يبدأ بمسألة",
+    "وينتهي ببرنامج يعمل",
+    "وما بينهما هو التعلّم"
+   ],
+   "narration": "الخيط في الفصل أنّ كل مثال يبدأ بمسألة وينتهي ببرنامج يعمل، وما بينهما هو التعلّم: كيف تُقسَّم المسألة، وأي بنية تناسبها، وكيف تُختبر. واللغة تظهر في الطريق لا كموضوع مستقلّ.",
+   "duration": 18.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "learn-ocaml-first-steps-index-p10",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مفاهيم OCaml",
+   "title_en": "OCaml Concepts: A Closer Look",
+   "byline": "الفصل التالي · مفاهيم OCaml",
+   "url": "/book/learn-ocaml/ocaml-concepts/index/",
+   "note": "تعلّم البرمجة بلغة OCaml — Sylvain Conchon and Jean-Christophe Filliâtre (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0",
+   "narration": "في الفصل القادم ننظر عن قرب إلى مفاهيم OCaml: كيف يتحقّق المدقّق من الأنواع، وكيف يعمل البرنامج في وقت التشغيل.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

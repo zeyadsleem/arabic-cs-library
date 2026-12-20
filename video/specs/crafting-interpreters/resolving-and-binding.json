@@ -1,0 +1,184 @@
+{
+ "id": "crafting-interpreters/resolving-and-binding",
+ "book": "crafting-interpreters",
+ "title": "Resolving and Binding (الحَلّ والربط)",
+ "head_left": "Crafting Interpreters (صناعة المفسّرات)",
+ "head_right": "Chapter 8 · Resolving and Binding (الفصل الثامن: الحَلّ والربط)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 9.0
+ },
+ "provenance": {
+  "page": "content/crafting-interpreters/resolving-and-binding--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "crafting-interpreters-resolving-and-binding-p01",
+   "eyebrow": "Crafting Interpreters",
+   "eyebrow_en": "",
+   "title": "الحَلّ والربط",
+   "title_en": "Resolving and Binding",
+   "title_px": 112,
+   "byline": "الفصل الثامن · الحَلّ والربط · صناعة المفسّرات",
+   "lede": "الاسم يُحلّ مرّة واحدة، لا في كلّ تقييم.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "نطاق ساكن"
+    },
+    {
+     "value": "1",
+     "label": "مرور دلالي واحد"
+    },
+    {
+     "value": "1",
+     "label": "عدد النطاقات الفاصلة"
+    }
+   ],
+   "narration": "في Lox نطاق معجمي: يمكنك أن تعرف أيّ تصريح يشير إليه اسم بمجرّد قراءة نصّ البرنامج، وتشغيله لا يغيّر ذلك. لكنّ مفسّرنا كان يحلّ المتغيّر في كلّ مرّة يُقيَّم فيها، فمتغيّر في حلقة تعمل ألف مرّة يُحلّ ألف مرّة، وهذا أصل خلل مزعج سنصلحه بمرور دلالي واحد.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-resolving-and-binding-p02",
+   "kicker": "الساكن",
+   "kicker_en": "Static",
+   "title": "النطاق الساكن",
+   "title_en": "Static scope",
+   "title_px": 100,
+   "items": [
+    "النصّ نفسه يقول أيّ تصريح",
+    "والتشغيل لا يستطيع تغييره",
+    "فالقرار يمكن أن يُتّخذ قبل التنفيذ"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "النطاق الساكن يعني أنّ نصّ البرنامج نفسه يقول أيّ تصريح يشير إليه الاسم: في كتلة فيها متغيّر داخلي باسم متغيّر عام، نعرف من النصّ أيّهما يُطبع. وتشغيل البرنامج لا يؤثّر في ذلك ولا يستطيع. فالقرار إذن يمكن أن يُتّخذ قبل التنفيذ، لا أثناءه.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-resolving-and-binding-p03",
+   "kicker": "الدلالي",
+   "kicker_en": "Semantic",
+   "title": "مرور تحليل دلالي",
+   "title_en": "A semantic pass",
+   "title_px": 100,
+   "items": [
+    "الحلّ الديناميكي يعيد العمل نفسه",
+    "ويفتح بابًا لخلل الإشارة إلى الخطأ",
+    "فنحلّ مرّة واحدة قبل التشغيل"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "المفسّر كان يحلّ المتغيّر في كلّ تقييم، والعمل نفسه يتكرّر بلا فائدة، لأنّ النطاق الساكن يعني أنّ الإشارة ثابتة. والأسوأ أنّ الحلّ الديناميكي يفتح بابًا لخلل: إشارة تقع على تصريح لم يُنفَّذ بعد. فالحلّ مرور تحليل دلالي قبل التشغيل يحلّ كلّ اسم مرّة واحدة.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-resolving-and-binding-p04",
+   "kicker": "الحالّ",
+   "kicker_en": "The resolver",
+   "title": "صنف الحالّ",
+   "title_en": "The resolver class",
+   "title_px": 100,
+   "items": [
+    "يزور كلّ عقدة في الشجرة",
+    "ويفتح نطاقًا للكتلة والدالّة",
+    "ويربط كلّ اسم بتصريحه"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "الحالّ صنف يزور كلّ عقدة في شجرة الصياغة. فجملة الكتلة تفتح نطاقًا جديدًا لما تحويه، وتصريح الدالّة يفتح نطاقًا لجسمها ويربط معاملاته فيه، وتصريح المتغيّر يضيف اسمًا إلى النطاق الحالي. وكلّ اسم يُقابَل بأقرب تصريح له في سلسلة النطاقات.",
+   "duration": 23,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-resolving-and-binding-p05",
+   "kicker": "التنفيذ",
+   "kicker_en": "Execution",
+   "title": "عدد النطاقات يكفي",
+   "title_en": "The hop count",
+   "title_px": 100,
+   "items": [
+    "الحالّ يسلّم المفسّر عدد النطاقات",
+    "وهو نفسه عدد البيئات وقت التشغيل",
+    "فلا بحث بالاسم في كلّ مرّة"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "كلّما زار الحالّ متغيّرًا، يخبر المفسّر بعدد النطاقات الفاصلة بين النطاق الحالي والنطاق الذي عُرّف فيه المتغيّر. ووقت التشغيل يقابل ذلك عدد البيئات بين البيئة الحالية والبيئة التي تحمل القيمة. فيصير الوصول إلى المتغيّر خطوات معدودة، لا بحثًا بالاسم في كلّ تقييم.",
+   "duration": 24,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-resolving-and-binding-p06",
+   "kicker": "الأخطاء",
+   "kicker_en": "Errors",
+   "title": "أخطاء تُكتشف قبل التشغيل",
+   "title_en": "Caught earlier",
+   "title_px": 100,
+   "items": [
+    "تصريحان بالاسم نفسه في نطاق محلّي",
+    "خطأ على الأرجح لا يصحّ السكوت عنه",
+    "والمرور الدلالي فرصة للإبلاغ عنه"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "لمرور التحليل الدلالي فائدة أخرى: جعل اللغة أدقّ: تصريح متغيّرين بالاسم نفسه في نطاق محلّي خطأ على الأرجح، فمن يعرف أنّ الاسم موجود يُسند إليه بدل أن يصرّح به من جديد. والمرور يبلّغ عن ذلك قبل التشغيل، فيرى المستخدم الخطأ في برنامجه لا في سلوكه.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "crafting-interpreters-resolving-and-binding-p07",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "ما يبقى معك",
+   "title_en": "What stays with you",
+   "title_px": 100,
+   "items": [
+    "النطاق الساكن قرار يُتّخذ بالنصّ",
+    "فالحلّ مرّة واحدة قبل التنفيذ",
+    "والحالّ يسلّم عدد النطاقات لا اسمًا"
+   ],
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "ما يبقى أنّ الاسم في Lox يُحلّ مرّة واحدة، في مرور دلالي على الشجرة، وأنّ ناتج الحلّ رقم صغير يقول كم بيئة تعبر. وبهذا يختفي العمل المتكرّر، ويُغلق باب الإشارة إلى تصريح لم يُنفَّذ، وتُكتشف أخطاء النطاق قبل أن يجري البرنامج.",
+   "duration": 24,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "crafting-interpreters-resolving-and-binding-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الجمل والحالة",
+   "title_en": "Statements and State",
+   "title_px": 96,
+   "byline": "الفصل التاسع · الجمل والحالة",
+   "url": "/book/crafting-interpreters/statements-and-state/index",
+   "note": "Crafting Interpreters — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية · (CC BY-NC-ND 4.0)",
+   "narration": "ثم نضيف إلى اللغة ما يجعلها برنامجًا: الجمل والمتغيّرات والبيئات والنطاقات.",
+   "duration": 11,
+   "reveal_at": "auto"
+  }
+ ]
+}

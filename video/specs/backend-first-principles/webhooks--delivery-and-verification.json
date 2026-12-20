@@ -1,0 +1,183 @@
+{
+ "id": "backend-first-principles/webhooks--delivery-and-verification",
+ "book": "backend-first-principles",
+ "title": "Delivery, headers and signatures (التسليم والرؤوس والتوقيع)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter thirty · Webhooks (الفصل الثلاثون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/webhooks--delivery-and-verification.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-webhooks-delivery-p01",
+   "eyebrow": "الفصل الثلاثون · الـ webhooks",
+   "eyebrow_en": "Chapter thirty · Webhooks",
+   "title": "التسليم والرؤوس والتوقيع",
+   "title_en": "Delivery and signatures",
+   "title_px": 84,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "طلب من خادم لا تعرفه، ولا بدّ أن تعرف أنه هو.",
+   "stats": [
+    {
+     "value": "3",
+     "label": "رؤوس: نوع الحدث ومعرّف التسليم والتوقيع"
+    },
+    {
+     "value": "10",
+     "label": "ثوانٍ عند GitHub، وخمس عند Shopify"
+    },
+    {
+     "value": "5",
+     "label": "آليات تأمين من الأضعف إلى الأقوى"
+    }
+   ],
+   "narration": "ما يصل فعلًا طلب إرسال إلى عنوانك، ومعه رأس يقول إن الجسم بيانات منظّمة، ورأس يقول نوع الحدث، ورأس فيه معرّف تسليم فريد، ورأس فيه توقيع، ثم جسم فيه بيانات الحدث كاملة. والنجاح عند المزوّد ليس شعورًا بل رمز الحالة: كل ما في سلسلة المئتين نجاح، وما عداها فشل ثم إعادة محاولة.",
+   "duration": 28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-webhooks-delivery-p02",
+   "kicker": "التسجيل",
+   "kicker_en": "Registering",
+   "title": "عنوان وسرّ وقائمة أحداث",
+   "title_en": "An address, a secret, a list",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "لكل مزوّد عنوانه الخاص لا عنوان عامّ",
+    "لأن الرؤوس والتوقيع وسياسة الإعادة تختلف",
+    "وبعضهم يضيف مصافحة قبل أول حدث"
+   ],
+   "narration": "التسجيل في المزوّد يحتاج ثلاثة أشياء: عنوانًا، وسرًّا، وقائمة أنواع أحداث. والأفضل أن يكون لكل مزوّد عنوانه الخاص، مثل مسار باسمه، لا عنوان واحد عامّ، لأن رؤوس كل مزوّد وتوقيعه وسياسة إعادة محاولاته مختلفة. وبعض المزوّدين يضيفون مصافحة قبل أول حدث، والسبب أمني: بلا مصافحة يستطيع أحدهم تسجيل عنوان ضحيّة عند مزوّد كبير فيغرقها بآلاف الأحداث.",
+   "duration": 30,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-webhooks-delivery-p03",
+   "kicker": "الثغرة",
+   "kicker_en": "The hole",
+   "title": "ما لا يحلّه HTTPS",
+   "title_en": "What HTTPS does not fix",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "عنوانك عامّ ومن يعرف نمطه يرسل ما يشاء",
+    "والتشفير لا يقول من كتب",
+    "فتحتاج ما يثبت المصدر"
+   ],
+   "narration": "عنوانك عامّ، ومن يعرف نمطه يستطيع أن يرسل جسمًا يقول إن الدفعة نجحت، فتفتح خطة مدفوعة بلا دفع. والتشفير لا يعالج هذا: وظيفته ألّا يقرأ أحد البايتات أثناء الطريق، لا أن يقول من كتبها. ولذلك تحتاج آلية تثبت المصدر، وأضعفها رمز سرّي في العنوان نفسه، وهو يُطبع في كل سجلّ.",
+   "duration": 28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-webhooks-delivery-p04",
+   "kicker": "التوقيع",
+   "kicker_en": "The signature",
+   "title": "بصمة بمفتاح مشترك",
+   "title_en": "A keyed digest",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "المزوّد يحسب بصمة الجسم بمفتاحك",
+    "وأنت تحسبها على ما وصل وتقارن",
+    "وما يوقّعه يختلف بين مزوّد وآخر"
+   ],
+   "narration": "الآلية الشائعة توقيع بمفتاح مشترك: يحسب المزوّد بصمة للجسم بالمفتاح ويضعها في رأس، فتحسب أنت الشيء نفسه على ما وصل وتقارن. وحين تختلف البصمة فالطلب ليس من مزوّدك. وما يوقّعه المزوّد يختلف: بعضهم يوقّع الجسم وحده، وبعضهم يوقّع الزمن والمسار ثم الجسم، وبعضهم يوقّع العنوان كاملًا مع الحقول مرتّبة، فاقرأ توثيقه قبل أن تفترض.",
+   "duration": 29,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-webhooks-delivery-p05",
+   "kicker": "الترتيب",
+   "kicker_en": "The order",
+   "title": "تحقّق ثم فُكّ",
+   "title_en": "Verify, then parse",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "اقرأ الجسم بايتات كما وصل",
+    "ثم تحقّق من التوقيع",
+    "ثم فُكّه إلى كائن"
+   ],
+   "narration": "القاعدة التي تُنسى فتفسد كل شيء: اقرأ الجسم بايتات كما وصل، وتحقق منه، ثم فُكّه إلى كائن. فمن يفكّ ثم يعيد الترميز يغيّر مسافة أو ترتيبًا، فتختلف البصمة ويُرفض طلب سليم. ومن تحقّق بعد التفكيك صار يعتمد على مكتبة التفكيك في الأمان، وهي لم تُكتب لهذا.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-webhooks-delivery-p06",
+   "kicker": "الزمن",
+   "kicker_en": "Time",
+   "title": "التوقيع لا يثبت الزمن",
+   "title_en": "A signature is not a clock",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "من يلتقط محاولة صحيحة يعيدها بعد ساعة",
+    "فيدخل الزمن داخل ما يُوقَّع",
+    "ويُرفض ما تجاوز نافذة قصيرة"
+   ],
+   "narration": "التوقيع يثبت المصدر ولا يثبت الزمن: من يلتقط محاولة صحيحة يعيد إرسالها بعد ساعة، فيُقبل ما يجب رفضه. لذلك يدخل الزمن داخل ما يُوقَّع، ويرفض المستقبل ما تجاوز نافذة قصيرة، خمس دقائق عند أحد المزوّدين. ومعه تُقارن البصمتان بمقارنة ثابتة الزمن، لأن المقارنة العادية تتوقّف عند أول بايت مختلف، فقياس الزمن على طلبات كثيرة يكشف البصمة بايتًا بايتًا.",
+   "duration": 31,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-webhooks-delivery-p07",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "أثبت المصدر والزمن",
+   "title_en": "Prove source and time",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "التوقيع بمفتاح مشترك هو الشائع",
+    "والتفكيك بعد التحقّق لا قبله",
+    "والمقارنة ثابتة الزمن"
+   ],
+   "narration": "ما يبقى أن الـ webhook طلب من خادم لا تعرفه، فلا بدّ من دليل على المصدر ودليل على الزمن. والتوقيع بمفتاح مشترك يعطي الاثنين إذا دخل الزمن فيما يُوقَّع، وإذا قُرئ الجسم بايتات وتحُقّق قبل التفكيك، وقُورنت البصمتان بزمن ثابت.",
+   "duration": 23,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-webhooks--idempotency-and-replay",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "معرّفات التسليم والتكرار وإعادة الإرسال",
+   "title_en": "Delivery ids, duplicates and replay",
+   "title_px": 56,
+   "byline": "القسم التالي · معرّفات التسليم والتكرار وإعادة الإرسال",
+   "url": "/book/backend-first-principles/webhooks/idempotency-and-replay/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+   "narration": "القسم التالي: لماذا يصل الحدث أكثر من مرة، وكيف يجعل معرّف التسليم أثره يقع مرّة واحدة.",
+   "duration": 13,
+   "reveal_at": "auto"
+  }
+ ]
+}

@@ -1,0 +1,165 @@
+{
+ "id": "crafting-interpreters/classes-and-instances",
+ "book": "crafting-interpreters",
+ "title": "Classes and Instances (الأصناف والنسخ)",
+ "head_left": "Crafting Interpreters (صناعة المفسّرات)",
+ "head_right": "Chapter 11 · Classes and Instances (الفصل الحادي عشر: الأصناف والنسخ)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 9.0
+ },
+ "provenance": {
+  "page": "content/crafting-interpreters/classes-and-instances--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "crafting-interpreters-classes-and-instances-p01",
+   "eyebrow": "Crafting Interpreters",
+   "eyebrow_en": "",
+   "title": "الأصناف والنسخ",
+   "title_en": "Classes and Instances",
+   "title_px": 112,
+   "byline": "الفصل الحادي عشر · الأصناف والنسخ · صناعة المفسّرات",
+   "lede": "في clox: بنية للصنف، وبنية للنسخة، وجدول للخصائص.",
+   "stats": [
+    {
+     "value": "2",
+     "label": "بنيتان: صنف ونسخة"
+    },
+    {
+     "value": "1",
+     "label": "جدول خصائص لكلّ نسخة"
+    },
+    {
+     "value": "2",
+     "label": "تعبيرا get و set"
+    }
+   ],
+   "narration": "في لغة كائنية قائمة على الأصناف يبدأ كلّ شيء بالأصناف: هي التي تعرّف أنواع الكائنات، وهي المصانع التي تُنتج النسخ. وقد صرنا نعرف كيف نضيف نوع كائن جديد إلى الآلة الافتراضية، فسنمشي من الأسفل إلى الأعلى: التمثيل الزمني أوّلًا، ثم ربطه باللغة.",
+   "duration": 24,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-classes-and-instances-p02",
+   "kicker": "الصنف",
+   "kicker_en": "The class",
+   "title": "كائن الصنف",
+   "title_en": "The class object",
+   "title_px": 100,
+   "items": [
+    "بنية تحمل اسم الصنف",
+    "والاسم ليس لبرنامج المستخدم بل للأخطاء والطباعة",
+    "ومعها ما ستحتاجه الطرق لاحقًا"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "نبدأ ببنية للصنف بعد ترويسة الكائن العامّة، تحمل اسم الصنف. والاسم ليس ضروريًا تمامًا لبرنامج المستخدم، لكنّه يظهر في رسائل الأخطاء وفي الطباعة، فيستحقّ أن يُخزَّن. وستحتاج الطرق لاحقًا إلى جدول يعيش هنا، فمكانه محجوز من الآن.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-classes-and-instances-p03",
+   "kicker": "التصريح",
+   "kicker_en": "Declaration",
+   "title": "من المحلّل إلى الآلة",
+   "title_en": "From parser to VM",
+   "title_px": 100,
+   "items": [
+    "إعلان الصنف جملة تعرفها كلمة class",
+    "والاسم يُضاف إلى جدول الثوابت",
+    "ثم تُنشأ بنية الصنف وقت التشغيل"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "بعد التمثيل نضيف الدعم إلى اللغة. إعلان الصنف جملة يعرفها المحلّل من كلمة class السابقة لها، واسم الصنف يُؤخذ ويُضاف إلى جدول الثوابت كسلسلة، ثم يُصدر المحلّل تعليمة تُنشئ بنية الصنف وقت التشغيل وتضعها على المكدّس. فما يبقى هو ربط الاسم بالكائن في المتغيّر المناسب.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-classes-and-instances-p04",
+   "kicker": "النسخة",
+   "kicker_en": "The instance",
+   "title": "نسخ الأصناف",
+   "title_en": "Instances of classes",
+   "title_px": 100,
+   "items": [
+    "للصنف غرضان: إنشاء النسخ وحمل الطرق",
+    "ونبدأ بالأوّل",
+    "فالنسخة بنية تحمل جدول خصائصها"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "للصنف غرضان: أن يُنشئ نسخًا، وأن يحمل الطرق التي تعرّف سلوكها. ولن نصل إلى الطرق في هذا الفصل، فسنكتفي بالأوّل. وقبل أن تُنشئ الأصناف نسخًا تحتاج النسخة تمثيلًا: بنية تحمل مؤشّرًا إلى صنفها، وجدولًا لخصائصها. وهذا الجدول هو ما سيجعل كلّ نسخة تحمل حالتها وحدها.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-classes-and-instances-p05",
+   "kicker": "الوصول",
+   "kicker_en": "Access",
+   "title": "تعبيرا get و set",
+   "title_en": "Get and set",
+   "title_px": 100,
+   "items": [
+    "النقطة تفصل الكائن عن الاسم",
+    "set تكتب في جدول الخصائص",
+    "get تقرأ أو تُجهض البرنامج"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "التمثيل صار قادرًا على تخزين الحالة، فيبقى كشفه للمستخدم. والوصول إلى الحقول وتعديلها يجري بتعبيرَي get و set، وبصيغة النقطة الكلاسيكية: تعبير على اليسار يُقيَّم فينتج نسخة، ثم نقطة ثم اسم. و set تكتب في جدول الخصائص، و get تقرأ منه، فإن لم تجد الحقل أجهضت الآلة.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "crafting-interpreters-classes-and-instances-p06",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "ما يبقى معك",
+   "title_en": "What stays with you",
+   "title_px": 100,
+   "items": [
+    "الصنف بنية تحمل اسمه وجدول طرقه",
+    "والنسخة بنية تحمل صنفها وخصائصها",
+    "والنقطة تكتب في الجدول وتقرأ منه"
+   ],
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "ما يبقى أنّ الكائنية في clox تبدأ ببنيتين صغيرتين: صنف ونسخة، وبينهما مؤشّر، ولكلّ نسخة جدول خصائصها. وتعبيرا get و set هما الباب الوحيد إلى ذلك الجدول، وبغياب الحقل يموت البرنامج، وهذا قرار سنراه يُناقش في التحديات.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "crafting-interpreters-classes-and-instances-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الطرق والمُهيّئات",
+   "title_en": "Methods and Initializers",
+   "title_px": 96,
+   "byline": "الفصل الثاني عشر · الطرق والمُهيّئات",
+   "url": "/book/crafting-interpreters/methods-and-initializers/index",
+   "note": "Crafting Interpreters — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية · (CC BY-NC-ND 4.0)",
+   "narration": "ثم نضيف الطرق والمُهيّئات: كيف تُستدعى طريقة على نسخة، وكيف يبدأ الكائن حياته.",
+   "duration": 12,
+   "reveal_at": "auto"
+  }
+ ]
+}

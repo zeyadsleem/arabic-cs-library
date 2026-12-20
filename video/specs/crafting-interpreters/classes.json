@@ -1,0 +1,184 @@
+{
+ "id": "crafting-interpreters/classes",
+ "book": "crafting-interpreters",
+ "title": "Classes (الأصناف)",
+ "head_left": "Crafting Interpreters (صناعة المفسّرات)",
+ "head_right": "Chapter 10 · Classes (الفصل العاشر: الأصناف)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 9.0
+ },
+ "provenance": {
+  "page": "content/crafting-interpreters/classes--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "crafting-interpreters-classes-p01",
+   "eyebrow": "Crafting Interpreters",
+   "eyebrow_en": "",
+   "title": "الأصناف",
+   "title_en": "Classes",
+   "title_px": 112,
+   "byline": "الفصل العاشر · الأصناف · صناعة المفسّرات",
+   "lede": "ثلاثة مسارات إلى الكائنية، وLox تختار الأصناف.",
+   "stats": [
+    {
+     "value": "3",
+     "label": "مسارات: أصناف ونماذج وطرق متعدّدة"
+    },
+    {
+     "value": "1",
+     "label": "كلمة class في القواعد"
+    },
+    {
+     "value": "1",
+     "label": "this داخل الطريقة"
+    }
+   ],
+   "narration": "هناك ثلاثة مسارات عريضة إلى البرمجة الموجّهة للكائنات: الأصناف، والنماذج الأوّلية، والطرق المتعدّدة. ظهرت الأصناف أوّلًا وهي أكثرها شيوعًا، وLox تتبع الأسلوب الكلاسيكي: صنف يصرّح باسم، ونسخ تُنشأ منه، وطرق تعيش عليه، وthis داخل الطريقة.",
+   "duration": 21,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-classes-p02",
+   "kicker": "التصريح",
+   "kicker_en": "Declaration",
+   "title": "جملة class",
+   "title_en": "The class statement",
+   "title_px": 100,
+   "items": [
+    "الصياغة أوّلًا كما في كلّ فصل",
+    "اسم الصنف يعيش في قاعدة التصريح",
+    "وجسمه دوالّ بين قوسين"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "نبدأ بالصياغة كما في كلّ فصل: جملة class تُدخل اسمًا جديدًا، فهي تعيش في قاعدة التصريح من القواعد. وقاعدة الصنف تعتمد على قاعدة الدالّة التي عرّفناها سابقًا، فجسم الصنف دوالّ محاطة بقوسين. وهكذا لا تحتاج اللغة صياغة جديدة للطرق، بل إعادة استعمال لما هو موجود.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-classes-p03",
+   "kicker": "النسخ",
+   "kicker_en": "Instances",
+   "title": "إنشاء النسخ",
+   "title_en": "Creating instances",
+   "title_px": 100,
+   "items": [
+    "الصنف بلا نسخ عديم الفائدة",
+    "فلا طرق ساكنة تُستدعى عليه",
+    "والنسخة هي ما يحمل الحالة"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "الأصناف بلا نسخ لا تفعل شيئًا، ولا تملك Lox طرقًا ساكنة تُستدعى على الصنف نفسه. فالخطوة التالية إنشاء النسخ. واللغات تختلف في طريقة ذلك: بعضها تستدعي دالّة على كائن الصنف، وبعضها تستعمل كلمة new. والمهمّ أنّ النسخة هي ما سيحمل الحالة، وأنّ الصنف هو مصنعها.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-classes-p04",
+   "kicker": "الخصائص",
+   "kicker_en": "Properties",
+   "title": "الخصائص على النسخ",
+   "title_en": "Properties on instances",
+   "title_px": 100,
+   "items": [
+    "كلّ نسخة مجموعة مفتوحة من قيم مسمّاة",
+    "والطرق تصل إليها وتعدّلها",
+    "والشيفرة الخارجية تصل إليها أيضًا"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "نبدأ بالحالة قبل السلوك، لأنّ الاثنين يتشابكان. وفي Lox كلّ نسخة مجموعة مفتوحة من قيم مسمّاة، على طريقة JavaScript وPython: طرق الصنف تصل إلى الخصائص وتعدّلها، وشيفرة خارجية أيضًا تستطيع، وهذا قرار تصميم لا تفصيل.",
+   "duration": 21,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-classes-p05",
+   "kicker": "الطرق",
+   "kicker_en": "Methods",
+   "title": "الطرق و this",
+   "title_en": "Methods and this",
+   "title_px": 100,
+   "items": [
+    "الطريقة دالّة معلّقة على الصنف",
+    "والنقطة تجلبها والأقواس تستدعيها",
+    "this اسم النسخة التي استُدعيت عليها"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "النسخ بلا سلوك مجرّد خرائط، ولتبدو نسخًا من صنف تحتاج طرقًا. ولدينا بالفعل ما يلزم: النقطة تجلب، والأقواس تستدعي، فاستدعاء الطريقة ليس إلّا ربط الاثنين. وما ينقص هو اسم للنسخة التي استُدعيت عليها الطريقة، وهذا هو this، وعنه تصل الطريقة إلى خصائص نسختها.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-classes-p06",
+   "kicker": "البداية",
+   "kicker_en": "The start",
+   "title": "المُنشئات",
+   "title_en": "Constructors",
+   "title_px": 100,
+   "items": [
+    "الحالة والسلوك صارا معًا",
+    "لكنّ الكائن الجديد يبدأ كيف؟",
+    "فالمُنشئ يضمن حالة صالحة من أوّل لحظة"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "بالطرق والخصائص نحزم الحالة والسلوك معًا، فيبقى الكائن في تكوين صالح. لكنّ السؤال ينتقل إلى البداية: كيف نضمن أنّ كائنًا جديدًا يبدأ في حالة جيدة؟ لهذا نحتاج مُنشئات، وهي من أصعب أجزاء تصميم اللغة، لأنّ كلّ لغة تحلّها بطريقة تكشف تشقّقًا في مكان ما.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "crafting-interpreters-classes-p07",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "ما يبقى معك",
+   "title_en": "What stays with you",
+   "title_px": 100,
+   "items": [
+    "الصنف مصنع، والنسخة حاملة الحالة",
+    "والطرق تعيش على الصنف وتُستدعى على النسخة",
+    "this تصل إلى النسخة، والمُنشئ يضمن بدايتها"
+   ],
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "ما يبقى أربعة أجزاء: تصريح الصنف، وإنشاء النسخة، والخصائص التي تحمل الحالة، والطرق التي تحمل السلوك ومعها this. وبها تصير Lox لغة كائنية بالمعنى الكلاسيكي، ويبقى سؤال البداية الذي يجيبه المُنشئ.",
+   "duration": 20,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "crafting-interpreters-classes-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الأصناف والنسخ",
+   "title_en": "Classes and Instances",
+   "title_px": 96,
+   "byline": "الفصل الحادي عشر · الأصناف والنسخ",
+   "url": "/book/crafting-interpreters/classes-and-instances/index",
+   "note": "Crafting Interpreters — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية · (CC BY-NC-ND 4.0)",
+   "narration": "ثم نعود إلى C: كيف يُمثَّل الصنف والنسخة في clox، وكيف تُقرأ الخصائص وتُكتب.",
+   "duration": 12,
+   "reveal_at": "auto"
+  }
+ ]
+}

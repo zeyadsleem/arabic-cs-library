@@ -1,0 +1,89 @@
+{
+ "id": "learn-ocaml/preface",
+ "book": "learn-ocaml",
+ "title": "Preface (مقدمة)",
+ "head_left": "Learn Programming with OCaml (تعلّم البرمجة بلغة OCaml)",
+ "head_right": "Preface (مقدمة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/learn-ocaml/preface--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "learn-ocaml-preface-index-p01",
+   "kicker": "لماذا كتاب",
+   "kicker_en": "Why a book",
+   "title": "البرمجة تُتعلَّم بالخبرة",
+   "title_en": "Learned by experience",
+   "items": [
+    "معرفة بالخوارزميات والخيال والبصيرة",
+    "وإتقان لغة برمجة",
+    "والصعوبات تختبئ في التفاصيل"
+   ],
+   "narration": "تعلّم البرمجة أمر صعب، والبرمجة الجيدة تتطلّب معرفة بالخوارزميات والخيال والبصيرة وإتقان لغة برمجة. والأهمّ من ذلك كلّه الخبرة، لأنّ الصعوبات كثيرًا ما تختبئ في التفاصيل لا في الأفكار الكبيرة.",
+   "duration": 18.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "learn-ocaml-preface-index-p02",
+   "kicker": "الأسلوب",
+   "kicker_en": "Style",
+   "title": "خوارزمية واحدة وأشكال كثيرة",
+   "title_en": "One algorithm, many shapes",
+   "items": [
+    "الخوارزمية تُكتب بطرق متعددة",
+    "والأنيق الفعّال هو المطلوب",
+    "والأسلوب جزء من البرمجة"
+   ],
+   "narration": "من المهمّ تذكّر أنّ الأسلوب جوهري في البرمجة: خوارزمية واحدة يمكن كتابتها في لغة معيّنة بطرق متعدّدة، وما يجمع بين الأنيق والفعّال هو ما يجب أن يسعى إليه المبرمج فوق كل شيء.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "learn-ocaml-preface-index-p03",
+   "kicker": "لماذا OCaml",
+   "kicker_en": "Why OCaml",
+   "title": "لغة حقيقية لا شبه شيفرة",
+   "title_en": "A real language",
+   "items": [
+    "اختيار لغة ملموسة",
+    "بدل شبه الشيفرة",
+    "فيتعلّم القارئ ما يعمل فعلًا"
+   ],
+   "narration": "لهذا اختار المؤلفان لغة برمجة ملموسة هي OCaml بدل شبه الشيفرة. والسبب أنّ شبه الشيفرة تُخفي ما يقرّر النجاح: التمثيل، والتكلفة، والأنواع، وكلها لا تظهر إلّا في لغة حقيقية تُترجم وتعمل.",
+   "duration": 19.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "learn-ocaml-preface-index-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "بيئة العمل",
+   "title_en": "The Working Environment",
+   "byline": "الفصل التالي · بيئة العمل",
+   "url": "/book/learn-ocaml/working-environment/index/",
+   "note": "تعلّم البرمجة بلغة OCaml — Sylvain Conchon and Jean-Christophe Filliâtre (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0",
+   "narration": "في الفصل القادم نبدأ العمل: الخطوات الأولى في OCaml، من فكرة صغيرة إلى برنامج يعمل.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

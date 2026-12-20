@@ -1,0 +1,183 @@
+{
+ "id": "backend-first-principles/twelve-factor--config-and-backing-services",
+ "book": "backend-first-principles",
+ "title": "Config in the environment, services attached (التهيئة في البيئة، والخدمات المساندة معلّقة)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter twenty-eight · Twelve-factor (الفصل الثامن والعشرون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/twelve-factor--config-and-backing-services.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-twelve-factor-config-p01",
+   "eyebrow": "الفصل الثامن والعشرون · الاثنا عشر عاملًا",
+   "eyebrow_en": "Chapter twenty-eight · Twelve-factor",
+   "title": "التهيئة في البيئة",
+   "title_en": "Config in the environment",
+   "title_px": 84,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "هل تفتح مستودعك للعالم الآن دون أن تنكشف بيانات اعتماد؟",
+   "stats": [
+    {
+     "value": "1",
+     "label": "سؤال يفصل التهيئة عن الشيفرة"
+    },
+    {
+     "value": "38",
+     "label": "قيمة في حزمة تهيئة واحدة"
+    },
+    {
+     "value": "1",
+     "label": "مقبض واحد لكل مورد"
+    }
+   ],
+   "narration": "التهيئة كل ما يُرجَّح أن يختلف بين نشرة وأخرى: رابط قاعدة البيانات، ومفتاح مزوّد البريد، ونقطة تخزين الملفات، ورابط الكاش. في حاسوبك تتصل بقاعدة داخل حاوية، وفي الإنتاج بقاعدة مُدارة، والشيفرة نفسها. والسؤال الذي يحلّ الخلاف: هل تستطيع أن تفتح مستودعك للعالم الآن دون أن تنكشف بيانات اعتماد واحدة؟",
+   "duration": 27,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-twelve-factor-config-p02",
+   "kicker": "المتغيّرات",
+   "kicker_en": "The variables",
+   "title": "لماذا البيئة لا ملفات",
+   "title_en": "Why the environment",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "تتغيّر بين النشرات دون لمس ملف",
+    "ولا تُدفع إلى المستودع سهوًا",
+    "وهي من نظام التشغيل لا من إطار"
+   ],
+   "narration": "لماذا متغيّرات البيئة لا ملفات الإعداد؟ لأنها تتغيّر بين النشرات دون لمس ملف، ولأنها لا تُدفع إلى المستودع سهوًا، وهو السبيل الذي تتسرّب منه البيانات كل يوم، ولأنها جزء من نظام التشغيل لا من لغة أو إطار، فتصلح لبرنامج جو كما تصلح لسكربت صدفة. وقبلها كان لكل إطار ملفّه، وانتهى كثير منها مرفوعًا في المستودع.",
+   "duration": 30,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-twelve-factor-config-p03",
+   "kicker": "الفصل",
+   "kicker_en": "The split",
+   "title": "شيئان بمعدّلَي تغيّر",
+   "title_en": "Two rates of change",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "ثمانية وثلاثون قيمة في بُنية واحدة",
+    "تُقرأ من البيئة ببادئة واحدة",
+    "والشيفرة لم تتغيّر والقيم تغيّرت عشرات المرّات"
+   ],
+   "narration": "في تطبيق المهام الذي بُني في هذه السلسلة، حزمة التهيئة تُعلن كل شيء في بُنية واحدة: الخادم، وقاعدة البيانات، والمصادقة، والكاش، والبريد، والتخزين، والمراقبة. ثمانية وثلاثون قيمة تُقرأ من متغيّرات البيئة ببادئة واحدة. والشيفرة التي تقرأها لم تتغيّر تقريبًا بينما تغيّرت القيم عشرات المرّات. شيئان بمعدّلَي تغيّر مختلفين لا يسكنان في مكان واحد.",
+   "duration": 29,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-twelve-factor-config-p04",
+   "kicker": "التجميع",
+   "kicker_en": "Grouping",
+   "title": "ملف لكل بيئة يفسد",
+   "title_en": "A file per environment rots",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "يبدو مرتّبًا ثم يُضاف رابع وخامس",
+    "لأن أحدهم يحتاج نشرة تشبه التجريب",
+    "فالقيم مستقلة والنشرة تُركَّب"
+   ],
+   "narration": "ملف لكل بيئة: تطوير، واختبار، وتجريب، وإنتاج. يبدو مرتّبًا، ثم يحتاج أحدهم نشرة تشبه التجريب إلا في قاعدة البيانات، فتضيف ملفًا رابعًا ثم خامسًا. والقاعدة أن تكون كل قيمة مستقلة، وأن تُركَّب النشرة بضبط القيم لا باختيار اسم وضع. فالوضع المسمّى يُخفي داخل اسمه مجموعة قرارات لا يعرفها من يقرأ السطر.",
+   "duration": 28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-twelve-factor-config-p05",
+   "kicker": "الأسرار",
+   "kicker_en": "Secrets",
+   "title": "الاستثناء الصريح",
+   "title_en": "The exception",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "البيئة تُقرأ من العمليات الابنة والأدوات",
+    "فالسرّ فيها يتسرّب أسهل",
+    "وخدمة أسرار أو أسرار المنصّة أسلم"
+   ],
+   "narration": "متغيّرات البيئة مناسبة لاسم مضيف قاعدة بيانات، لكنها ليست المكان الأمثل لكلمة سرّها. فالأسرار تتسرّب: العمليات الابنة ترث البيئة، وأدوات تتبّع الأعطال تطبعها كاملة، وفي لينكس يستطيع من يملك الصلاحية قراءتها من مسار العملية. والطريق الأسلم خدمة أسرار يقرأ منها التطبيق عند الإقلاع ويحفظها في الذاكرة، ثم يدير تدويرها وتدقيقها.",
+   "duration": 28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-twelve-factor-config-p06",
+   "kicker": "المساندة",
+   "kicker_en": "Backing services",
+   "title": "موارد معلّقة بمقبض",
+   "title_en": "Resources behind a handle",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "قاعدة وكاش وطابور وبريد وتخزين",
+    "لا تفرّق بين ما تشغّله أنت وما يشغّله غيرك",
+    "والاختبار: بدّلها دون تغيير سطر"
+   ],
+   "narration": "الخدمة المساندة كل ما تستهلكه خدمتك عبر الشبكة: قاعدة البيانات، والكاش، والطابور، والبريد، والتخزين. والقاعدة ألّا تفرّق في شيفرتك بين خدمة تشغّلها أنت وخدمة يشغّلها غيرك، فكلها موارد معلّقة تُوصَل بمقبض: رابط واحد فيه المخطّط والمستخدم وكلمة السرّ والمضيف والمنفذ واسم القاعدة. والاختبار أن تبدّل محليًّا بخدمة مُدارة دون تغيير سطر.",
+   "duration": 28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-twelve-factor-config-p07",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "التهيئة خارج الشيفرة",
+   "title_en": "Config lives outside",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "ما يختلف بين النشرات لا يسكن في الشيفرة",
+    "والأسرار لا تسكن في البيئة وحدها",
+    "وكل مورد مساند يُوصَل بمقبض واحد"
+   ],
+   "narration": "ما يبقى أن التهيئة تُخرج من الشيفرة لأنها تتغيّر بمعدّل آخر، وأن البيئة مناسبة لها إلا في الأسرار فتحتاج خدمة تُديرها. وأن الخدمة المساندة مورد معلّق: تصلها بمقبض واحد، وتبدّله بين بيئة وأخرى دون أن تعرف شيفرتك أيّهما.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-twelve-factor--build-release-run",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "build، ثم release، ثم run: ثلاث مراحل لا تُخلط",
+   "title_en": "Build, release, run",
+   "title_px": 56,
+   "byline": "القسم التالي · build، ثم release، ثم run: ثلاث مراحل لا تُخلط",
+   "url": "/book/backend-first-principles/twelve-factor/build-release-run/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+   "narration": "القسم التالي: ثلاث مراحل بحدود صريحة، ولماذا يجعل فصلها الرجوع إلى إصدار سابق مسألة ثوانٍ.",
+   "duration": 13,
+   "reveal_at": "auto"
+  }
+ ]
+}

@@ -1,0 +1,146 @@
+{
+ "id": "crafting-interpreters/a-virtual-machine",
+ "book": "crafting-interpreters",
+ "title": "A Virtual Machine (آلة افتراضية)",
+ "head_left": "Crafting Interpreters (صناعة المفسّرات)",
+ "head_right": "Chapter 23 · A Virtual Machine (الفصل الثالث والعشرون: آلة افتراضية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 9.0
+ },
+ "provenance": {
+  "page": "content/crafting-interpreters/a-virtual-machine--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "crafting-interpreters-a-virtual-machine-p01",
+   "eyebrow": "Crafting Interpreters",
+   "eyebrow_en": "",
+   "title": "آلة افتراضية",
+   "title_en": "A Virtual Machine",
+   "title_px": 112,
+   "byline": "الفصل الثالث والعشرون · آلة افتراضية · صناعة المفسّرات",
+   "lede": "قطعة تُعطى للآلة، وحلقة تنفّذ تعليماتها.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "قطعة تحمل التعليمات"
+    },
+    {
+     "value": "1",
+     "label": "حلقة تنفيذ"
+    },
+    {
+     "value": "1",
+     "label": "مكدّس قيم"
+    }
+   ],
+   "narration": "الآلة الافتراضية جزء من البنية الداخلية للمفسّر: تعطيها قطعة من الشيفرة فتنفّذها. وكلّ ما تخزّنه الآن هو القطعة التي تنفّذها، لكنّها ستكتسب حالة كثيرة مع الفصول. وقلبها حلقة تقرأ تعليمة، وتنفّذها، ثم تنتقل إلى التالية.",
+   "duration": 21,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-a-virtual-machine-p02",
+   "kicker": "الآلة",
+   "kicker_en": "The machine",
+   "title": "آلة تنفيذ",
+   "title_en": "An execution machine",
+   "title_px": 100,
+   "items": [
+    "بنية تحمل حالة الآلة",
+    "وقطعة فيها التعليمات",
+    "وحلقة تقرأ وتنفّذ"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "نبدأ ببنية تجمع حالة الآلة، وفيها الآن القطعة التي تنفّذها. ثم حلقة التنفيذ: تقرأ البايت التالي من القطعة، وتُبدّل عليه لتنفّذ التعليمة التي يمثّلها، ثم تعود إلى القراءة. هذه الحلقة البسيطة هي ما سيقوم عليه كلّ ما يأتي: الدوالّ والأصناف والوراثة ستكون تعليمات إضافية فيها.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-a-virtual-machine-p03",
+   "kicker": "المكدّس",
+   "kicker_en": "The stack",
+   "title": "مكدّس القيم",
+   "title_en": "The value stack",
+   "title_px": 100,
+   "items": [
+    "القيم تُنقل بين التعليمات عبر مكدّس",
+    "فالطرح يعرف طرفيه بموضعهما",
+    "والطباعة تطبع ما في القمّة"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "التعليمات تحتاج وسيلة تنقل بها القيم بينها. فتعبير مثل طباعة ثلاثة ناقص اثنين يحتاج تعليمة للثابتين وتعليمة للطرح وتعليمة للطباعة. وكيف تعرف تعليمة الطرح أيّ قيمة تُطرح من أيّ؟ بالمكدّس: تُدفع القيم في الترتيب، فتجد التعليمة طرفيها في القمّة، وتضع النتيجة مكانهما.",
+   "duration": 24,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-a-virtual-machine-p04",
+   "kicker": "الحاسبة",
+   "kicker_en": "The calculator",
+   "title": "آلة حاسبة",
+   "title_en": "An arithmetic calculator",
+   "title_px": 100,
+   "items": [
+    "حلقة ومكدّس يعملان",
+    "ولا يظهر ذكاؤهما إلّا بالعمليات",
+    "فنبدأ بالنفي ثم الجمع والطرح"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "قلب الآلة في مكانه: حلقة توجّه التعليمات، ومكدّس ينمو ويتراجع مع القيم. والنصفان يعملان، لكن يصعب أن تشعر بذكائهما بتعليمتين أوّليتين. فنعلّم المفسّر العمليات الحسابية، بدءًا بالنفي الأحادي الذي يأخذ قيمة وينتج نقيضها، ثم الجمع والطرح والضرب والقسمة التي تأخذ قيمتين.",
+   "duration": 24,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "crafting-interpreters-a-virtual-machine-p05",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "ما يبقى معك",
+   "title_en": "What stays with you",
+   "title_px": 100,
+   "items": [
+    "الآلة بنية وحلقة",
+    "والمكدّس ينقل القيم بين التعليمات",
+    "وكلّ ميزة لاحقة تعليمة إضافية"
+   ],
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "ما يبقى أنّ الآلة الافتراضية حلقة تنفيذ صغيرة حول قطعة، ومكدّس قيم يربط بين التعليمات. وبهذين الجزأين تصير الشيفرة المصرّفة قابلة للتنفيذ، وكلّ ما سيُضاف بعدها ميزة تُكتب تعليمات لها.",
+   "duration": 19,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "crafting-interpreters-a-virtual-machine-p06",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "ترجمة التعبيرات",
+   "title_en": "Compiling Expressions",
+   "title_px": 96,
+   "byline": "الفصل الرابع والعشرون · ترجمة التعبيرات",
+   "url": "/book/crafting-interpreters/compiling-expressions/index",
+   "note": "Crafting Interpreters — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية · (CC BY-NC-ND 4.0)",
+   "narration": "ثم نكتب ما يملأ هذه الآلة: كيف تُترجم التعبيرات إلى شيفرة بايت بأسبقية صحيحة.",
+   "duration": 12,
+   "reveal_at": "auto"
+  }
+ ]
+}

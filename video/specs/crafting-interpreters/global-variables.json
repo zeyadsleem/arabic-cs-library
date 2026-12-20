@@ -1,0 +1,146 @@
+{
+ "id": "crafting-interpreters/global-variables",
+ "book": "crafting-interpreters",
+ "title": "Global Variables (المتغيّرات العامة)",
+ "head_left": "Crafting Interpreters (صناعة المفسّرات)",
+ "head_right": "Chapter 29 · Global Variables (الفصل التاسع والعشرون: المتغيّرات العامة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 9.0
+ },
+ "provenance": {
+  "page": "content/crafting-interpreters/global-variables--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "crafting-interpreters-global-variables-p01",
+   "eyebrow": "Crafting Interpreters",
+   "eyebrow_en": "",
+   "title": "المتغيّرات العامة",
+   "title_en": "Global Variables",
+   "title_px": 112,
+   "byline": "الفصل التاسع والعشرون · المتغيّرات العامة · صناعة المفسّرات",
+   "lede": "اسم في جدول، وتعليمة تقرأ وتعليمة تكتب.",
+   "stats": [
+    {
+     "value": "2",
+     "label": "فئتان: تصريحات وجمل"
+    },
+    {
+     "value": "3",
+     "label": "عمليات: تصريح وقراءة وإسناد"
+    },
+    {
+     "value": "1",
+     "label": "جدول واحد للأسماء"
+    }
+   ],
+   "narration": "المتغيّرات تنشأ بتصريحات، وهذا وقت مناسب لإضافة الجمل إلى المصرّف. وLox تقسم الجمل إلى تصريحات تربط اسمًا جديدًا بقيمة، وجمل أخرى كتدفّق التحكّم والطباعة. والتصريحات ممنوعة مباشرة داخل جمل تدفّق التحكّم، لأنّ ذلك يفتح أسئلة مربكة عن نطاق الاسم.",
+   "duration": 23,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-global-variables-p02",
+   "kicker": "التصريح",
+   "kicker_en": "Declaring",
+   "title": "التصريح والقراءة والإسناد",
+   "title_en": "Declare, read, assign",
+   "title_px": 100,
+   "items": [
+    "var تُدخل اسمًا جديدًا",
+    "والقراءة تجلب قيمته بالاسم",
+    "والإسناد يغيّرها"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "ثلاث عمليات يحتاجها المصرّف: تصريح متغيّر جديد بكلمة var، وقراءة قيمته باسمه، وإسناد قيمة جديدة إليه. ولكلّ منها موضع في القواعد وفي جدول التحليل. والتصريح يربط الاسم في جدول المتغيّرات العامّة، فلا يمكن أن يُقرأ قبل أن يُصرَّح به.",
+   "duration": 23,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-global-variables-p03",
+   "kicker": "الأسماء",
+   "kicker_en": "Names",
+   "title": "الاسم ثابت في الجدول",
+   "title_en": "The name is a constant",
+   "title_px": 100,
+   "items": [
+    "اسم المتغيّر يُخزَّن كسلسلة",
+    "في جدول ثوابت القطعة",
+    "والتعليمة تحمل رقمه"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "اسم المتغيّر العامّ يُضاف إلى جدول الثوابت كسلسلة، تمامًا كما تُضاف القيم الحرفية. فتعليمة قراءة متغيّر عامّ تحمل رقم خانة فيها اسمه، ووقت التشغيل يُبحث عن ذلك الاسم في جدول المتغيّرات. وهذا يفسّر لماذا الأسماء العامّة أبطأ من المحلّية: كلّ وصول بحث في جدول تجزئة.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-global-variables-p04",
+   "kicker": "الإسناد",
+   "kicker_en": "Assignment",
+   "title": "لماذا الإسناد مزعج",
+   "title_en": "Why assignment is awkward",
+   "title_px": 100,
+   "items": [
+    "التصريف بتمريرة واحدة",
+    "فلا شجرة تُعيد ترتيب الشيفرة",
+    "فالإسناد يحتاج حيلة في المكدّس"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "الإسناد مزعج في شيفرة البايت، والإسناد كان سهلًا نسبيًّا في jlox. السبب أنّ المصرّف أحادي التمريرة: يحلّل ويولّد على الفور، فلا شجرة يعود إليها ليُعيد ترتيب ما ولّده. فحين يرى إسنادًا لا يعرف بعد هل الهدف متغيّر عامّ أم محلّي، فيحتاج حيلة تُبقي القيمة على المكدّس حتى يتّضح الأمر.",
+   "duration": 27,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "crafting-interpreters-global-variables-p05",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "ما يبقى معك",
+   "title_en": "What stays with you",
+   "title_px": 100,
+   "items": [
+    "التصريح يربط اسمًا في جدول",
+    "والقراءة والإسناد تعليمات تحمل رقم الاسم",
+    "والتصريف بتمريرة واحدة يجعل الإسناد مزعجًا"
+   ],
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "ما يبقى أنّ المتغيّر العامّ اسم في جدول تجزئة، وأنّ كلّ وصول إليه بحث، وأنّ الإسناد يكشف ثمن التصريف بتمريرة واحدة. وهذا الثمن سيدفعنا لاحقًا إلى المتغيّرات المحلّية، حيث لا أسماء وقت التشغيل أصلًا.",
+   "duration": 21,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "crafting-interpreters-global-variables-p06",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "جداول التجزئة",
+   "title_en": "Hash Tables",
+   "title_px": 96,
+   "byline": "الفصل الثلاثون · جداول التجزئة",
+   "url": "/book/crafting-interpreters/hash-tables/index",
+   "note": "Crafting Interpreters — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية · (CC BY-NC-ND 4.0)",
+   "narration": "ثم نبني ما يحتاجه كلّ ذلك: جدول تجزئة حقيقي، ودوالّ تجزئة، وتدويل النصوص.",
+   "duration": 12,
+   "reveal_at": "auto"
+  }
+ ]
+}

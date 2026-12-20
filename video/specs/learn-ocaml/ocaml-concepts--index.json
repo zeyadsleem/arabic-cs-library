@@ -1,0 +1,137 @@
+{
+ "id": "learn-ocaml/ocaml-concepts",
+ "book": "learn-ocaml",
+ "title": "OCaml Concepts: A Closer Look (مفاهيم OCaml)",
+ "head_left": "Learn Programming with OCaml (تعلّم البرمجة بلغة OCaml)",
+ "head_right": "Learn Programming with OCaml · 3 (الفصل الثالث)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/learn-ocaml/ocaml-concepts--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "learn-ocaml-ocaml-concepts-index-p01",
+   "kicker": "ماذا يضيف",
+   "kicker_en": "What it adds",
+   "title": "ما وراء الصياغة",
+   "title_en": "Behind the syntax",
+   "items": [
+    "خوارزمية التحقّق من الأنواع",
+    "نموذج وقت التشغيل",
+    "وتحليل زمن التنفيذ"
+   ],
+   "narration": "هذا الفصل ينظر وراء الصياغة إلى ثلاثة أشياء: كيف يتحقّق المدقّق من الأنواع، وكيف يعمل البرنامج في وقت التشغيل، وكيف يُحلَّل زمن تنفيذه. وبدونها يعرف القارئ ما يُكتب لا لماذا يعمل.",
+   "duration": 19.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "learn-ocaml-ocaml-concepts-index-p02",
+   "kicker": "التحقّق من الأنواع",
+   "kicker_en": "Type checking",
+   "title": "استنتاج بلا إعلان",
+   "title_en": "Inferred",
+   "items": [
+    "النوع يُستنتج من الاستعمال",
+    "ويُوحَّد بين الأجزاء",
+    "والخطأ يظهر قبل التشغيل"
+   ],
+   "narration": "خوارزمية التحقّق من الأنواع تستنتج النوع من طريقة الاستعمال ثم توحّده بين أجزاء البرنامج. ولهذا لا يحتاج المبرمج إلى إعلان كل نوع، ولهذا أيضًا يظهر الخطأ قبل التشغيل لا بعده.",
+   "duration": 18.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "learn-ocaml-ocaml-concepts-index-p03",
+   "kicker": "نموذج التشغيل",
+   "kicker_en": "Runtime model",
+   "title": "ما يوجد في الذاكرة",
+   "title_en": "What is in memory",
+   "items": [
+    "قيم في الكومة",
+    "وإطارات على المكدّس",
+    "وجامع يحرّر ما لا يُستعمل"
+   ],
+   "narration": "نموذج وقت التشغيل يبيّن ما يوجد في الذاكرة: قيم في الكومة، وإطارات على المكدّس، وجامع يحرّر ما لا يُستعمل. ومعرفته تجعل سلوك البرنامج مفهومًا، وخصوصًا كلفة الإنشاء والنسخ.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "learn-ocaml-ocaml-concepts-index-p04",
+   "kicker": "زمن التنفيذ",
+   "kicker_en": "Execution time",
+   "title": "عدّ العمليات لا قياس الساعة",
+   "title_en": "Count, do not time",
+   "items": [
+    "تحليل بعدد العمليات",
+    "لا بزمن الساعة",
+    "فيصلح للمقارنة بين خوارزميتين"
+   ],
+   "narration": "تحليل زمن التنفيذ يقوم على عدّ العمليات لا على قياس الساعة: الزمن يتغيّر بالجهاز، وعدد العمليات لا. ولهذا يصلح التحليل للمقارنة بين خوارزميتين قبل أن تُكتب إحداهما.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "learn-ocaml-ocaml-concepts-index-p05",
+   "kicker": "لماذا هذه الثلاثة",
+   "kicker_en": "Why these three",
+   "title": "لأنّ الخوارزمية لغة",
+   "title_en": "An algorithm needs a language",
+   "items": [
+    "النوع يحدّد ما يمكن كتابته",
+    "النموذج يحدّد الكلفة",
+    "والتحليل يقارن"
+   ],
+   "narration": "الثلاثة معًا تبيّن أنّ الخوارزمية لا تُفهم بمعزل عن اللغة التي تُكتب بها: النوع يحدّد ما يمكن كتابته، ونموذج التشغيل يحدّد كلفته، والتحليل يقارن بين الحلول. وهذا ما يجعل بقية الكتاب ممكنًا.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "learn-ocaml-ocaml-concepts-index-p06",
+   "kicker": "التمارين",
+   "kicker_en": "Exercises",
+   "title": "ما يُطلب من القارئ",
+   "title_en": "What is asked",
+   "items": [
+    "تمارين في نهاية الفصل",
+    "على المفاهيم لا على الصياغة",
+    "وحلّها في الكتاب"
+   ],
+   "narration": "تمارين الفصل على المفاهيم لا على الصياغة: أن يتوقّع القارئ نوعًا، أو كلفة، أو نتيجة. وهذا النوع من التمارين هو ما يثبّت الفهم، لأنّه يطلب حكمًا لا حفظًا.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "learn-ocaml-ocaml-concepts-index-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المصفوفات",
+   "title_en": "Arrays",
+   "byline": "الفصل التالي · المصفوفات",
+   "url": "/book/learn-ocaml/arrays/index/",
+   "note": "تعلّم البرمجة بلغة OCaml — Sylvain Conchon and Jean-Christophe Filliâtre (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0",
+   "narration": "في الفصل القادم ننتقل إلى المصفوفات: من المصفوفة القابلة لتغيير الحجم إلى المتجهات البتية والحبال والمصفوفات الدائمة.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

@@ -1,0 +1,184 @@
+{
+ "id": "crafting-interpreters/strings",
+ "book": "crafting-interpreters",
+ "title": "Strings (النصوص)",
+ "head_left": "Crafting Interpreters (صناعة المفسّرات)",
+ "head_right": "Chapter 18 · Strings (الفصل الثامن عشر: النصوص)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 9.0
+ },
+ "provenance": {
+  "page": "content/crafting-interpreters/strings--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "crafting-interpreters-strings-p01",
+   "eyebrow": "Crafting Interpreters",
+   "eyebrow_en": "",
+   "title": "النصوص",
+   "title_en": "Strings",
+   "title_px": 112,
+   "byline": "الفصل الثامن عشر · النصوص · صناعة المفسّرات",
+   "lede": "قيم صغيرة في الكلمة، وكائنات كبيرة في الكومة.",
+   "stats": [
+    {
+     "value": "2",
+     "label": "تمثيلان: حمولة ومؤشّر"
+    },
+    {
+     "value": "1",
+     "label": "وراثة البنى"
+    },
+    {
+     "value": "2",
+     "label": "تخصيصان لكلّ نصّ"
+    }
+   ],
+   "narration": "استعمال الكومة للقيم الكبيرة والمكدّس للقيم الصغيرة يعطي تمثيلًا على مستويين: الأعداد تُخزَّن حمولتها داخل بنية القيمة نفسها، وأمّا الكائنات فيعيش بياناتها في الكومة وتحمل القيمة مؤشّرًا إليها. والنصوص أوّل ما يختبر هذا التمثيل، لأنّ حجمها متغيّر.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-strings-p02",
+   "kicker": "التمثيل",
+   "kicker_en": "Representation",
+   "title": "حمولة أو مؤشّر",
+   "title_en": "Payload or pointer",
+   "title_px": 100,
+   "items": [
+    "القيم الصغيرة تُخزَّن داخل القيمة",
+    "والكبيرة تعيش في الكومة",
+    "فالقيمة إمّا بيانات أو عنوان"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "كلّ قيمة يستطيع المستخدم تخزينها في متغيّر أو إرجاعها من تعبير ستكون من نوع واحد. والأنواع الصغيرة ثابتة الحجم تُخزَّن حمولتها مباشرة داخل بنية القيمة، فلا تخصيص ولا مؤشّر. وأمّا الكائن الأكبر فبياناته تعيش في الكومة، وحمولة القيمة مؤشّر إلى تلك الكتلة.",
+   "duration": 24,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-strings-p03",
+   "kicker": "البنى",
+   "kicker_en": "Structs",
+   "title": "وراثة البنى",
+   "title_en": "Struct inheritance",
+   "title_px": 100,
+   "items": [
+    "كلّ كائن في الكومة يشترك في ترويسة",
+    "ثم يضيف كلّ نوع حقوله",
+    "فالمؤشّر إلى الترويسة يعرف نوعه"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "كلّ قيمة مخصَّصة في الكومة هي كائن، لكنّ الكائنات ليست متساوية: النصّ يحتاج مصفوفة محارف، والنسخة تحتاج حقولها، والدالّة تحتاج شيفرتها. ولا يصلح اتحاد كما في القيمة لأنّ الأحجام متباينة. فتُبنى الأنواع بترويسة مشتركة في أوّلها، فتُقرأ الترويسة من أيّ مؤشّر وتعرف نوع الكائن وحجمه.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-strings-p04",
+   "kicker": "الإضافة",
+   "kicker_en": "Adding",
+   "title": "النصوص تدخل اللغة",
+   "title_en": "Strings enter the language",
+   "title_px": 100,
+   "items": [
+    "المحلّل المعجمي يُصدر رمز النصّ",
+    "والمحلّل يأخذ محارفه من الوحدة",
+    "ثم يُخصَّص الكائن"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "بعد التمثيل نضيف النصوص إلى اللغة نفسها، ونبدأ من المقدّمة: المحلّل المعجمي يُصدر رموزًا للنصوص الحرفية، فيأتي دور المحلّل. وحين يصطدم المحلّل برمز نصّ، يأخذ محارفه من الوحدة المعجمية مباشرة، ويخصّص كائنًا يحملها في الكومة، ثم يضعه في جدول الثوابت كأيّ ثابت آخر.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-strings-p05",
+   "kicker": "العمليات",
+   "kicker_en": "Operations",
+   "title": "الطباعة أوّلًا",
+   "title_en": "Printing first",
+   "title_px": 100,
+   "items": [
+    "الطباعة كانت تفترض نوعًا واحدًا",
+    "فتُفوَّض إلى دالّة حسب النوع",
+    "وكلّ نوع جديد يضيف حالة"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "أوّل ما يُصلَح أن شيفرة الطباعة القائمة لا تتعثّر على النوع الجديد. فإذا كانت القيمة كائنًا في الكومة، فُوّض الأمر إلى دالّة تعرف كيف تطبع كلّ نوع. وهي اليوم حالة واحدة، لكنّها ستكبر مع كلّ نوع كائن نضيفه، وهذا شكل صحيّ: النوع الجديد يفرض حالة جديدة، فلا يُنسى.",
+   "duration": 27,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-strings-p06",
+   "kicker": "التحرير",
+   "kicker_en": "Freeing",
+   "title": "من يحرّر الكائنات؟",
+   "title_en": "Who frees them",
+   "title_px": 100,
+   "items": [
+    "كلّ نصّ يخصّص كتلتين",
+    "وتعبير بسيط يخصّص ثلاثًا",
+    "فلا بدّ من جمع قمامة لاحقًا"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "تعبير يبدو بريئًا مثل جمع ثلاثة نصوص يجعل المصرّف يخصّص كائنًا لكلّ نصّ حرفي ويخزّنها في جدول الثوابت. وكلّ نصّ يكلّف تخصيصين: واحد للكائن وثانٍ لمصفوفة محارفه. فتتراكم الكائنات، ولا بدّ من جمع قمامة يعرف ما يُحرَّر، وهذا ما سيقودنا إليه فصل لاحق.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "crafting-interpreters-strings-p07",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "ما يبقى معك",
+   "title_en": "What stays with you",
+   "title_px": 100,
+   "items": [
+    "القيمة إمّا حمولة أو مؤشّر إلى الكومة",
+    "والأنواع تشترك في ترويسة تعرف نوعها",
+    "وكلّ نصّ يخصّص كتلتين فتحتاج تحريرًا"
+   ],
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "ما يبقى أنّ إضافة نوع واحد إلى clox تفتح ثلاثة أبواب: تمثيل الكائن، ووراثة البنى التي تُعطي كلّ كائن نوعه، ومسألة من يحرّر الذاكرة. والنصوص أوّل من مشى في هذه الأبواب، لأنّ حجمها متغيّر.",
+   "duration": 21,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "crafting-interpreters-strings-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الدوال",
+   "title_en": "Functions",
+   "title_px": 96,
+   "byline": "الفصل التاسع عشر · الدوال",
+   "url": "/book/crafting-interpreters/functions/index",
+   "note": "Crafting Interpreters — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية · (CC BY-NC-ND 4.0)",
+   "narration": "ثم نضيف ما يجعل الشيفرة تُنظَّم: الدوالّ، وكيف تُصرَّف وتُستدعى.",
+   "duration": 11,
+   "reveal_at": "auto"
+  }
+ ]
+}

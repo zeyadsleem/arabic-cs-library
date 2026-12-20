@@ -1,0 +1,127 @@
+{
+ "id": "crafting-interpreters/a-bytecode-virtual-machine",
+ "book": "crafting-interpreters",
+ "title": "A Bytecode Virtual Machine (آلة افتراضية لشيفرة البايت)",
+ "head_left": "Crafting Interpreters (صناعة المفسّرات)",
+ "head_right": "Chapter 25 · A Bytecode Virtual Machine (الفصل الخامس والعشرون: آلة افتراضية لشيفرة البايت)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 9.0
+ },
+ "provenance": {
+  "page": "content/crafting-interpreters/a-bytecode-virtual-machine--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "crafting-interpreters-a-bytecode-virtual-machine-p01",
+   "eyebrow": "Crafting Interpreters",
+   "eyebrow_en": "",
+   "title": "آلة افتراضية لشيفرة البايت",
+   "title_en": "A Bytecode Virtual Machine",
+   "title_px": 112,
+   "byline": "الفصل الخامس والعشرون · آلة افتراضية لشيفرة البايت · صناعة المفسّرات",
+   "lede": "jlox بطيء، ونحن نعتمد على JVM في أشياء لم نفهمها بعد.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "لغة مضيفة: C ومكتبتها القياسية"
+    },
+    {
+     "value": "1",
+     "label": "آلة افتراضية من الصفر"
+    },
+    {
+     "value": "2",
+     "label": "مفسّران: واحد لكلّ أسلوب"
+    }
+   ],
+   "narration": "علّمنا jlox كثيرًا من الأساسيات، لكنّ برامج Lox الحقيقية فيه بطيئة إلى حدّ موجع: المشي على شجرة التحليل مباشرة يصلح لبعض الاستخدامات، ولا يكفي للغة نصّية عامّة الغرض. والأسوأ أنّنا اعتمدنا على وقت تشغيل Java في أشياء لم نفحصها: typeof، وإدارة الذاكرة، وجامع القمامة.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-a-bytecode-virtual-machine-p02",
+   "kicker": "الاعتماد",
+   "kicker_en": "The crutch",
+   "title": "ما أخذناه على الثقة",
+   "title_en": "What we took on trust",
+   "title_px": 100,
+   "items": [
+    "إدارة الذاكرة كانت من JVM",
+    "وجامع القمامة كان من JVM",
+    "ولم نفحص كيف يعملان"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "حين كان تركيزنا على المفاهيم العالية كان مقبولًا أن نمرّ على هذه الأمور دون تعمّق. لكنّ جزءًا كبيرًا من فهم كيف تعمل اللغة هو فهم هذه الطبقات: كيف تُخصَّص الذاكرة، ومن يحرّرها، وكيف يعرف البرنامج نوع قيمة في وقت التشغيل. وهذه هي الطبقة التي سنبنيها بأيدينا الآن.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-a-bytecode-virtual-machine-p03",
+   "kicker": "الهبوط",
+   "kicker_en": "Descending",
+   "title": "من الصفر بـC",
+   "title_en": "From scratch in C",
+   "title_px": 100,
+   "items": [
+    "مكتبة C القياسية وحدها",
+    "بلا وقت تشغيل يخفّف عنّا",
+    "فنرى كلّ بايت ندفعه"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "حان وقت الهبوط إلى الطبقات الأدنى: نبني آلة افتراضية خاصة بنا من الصفر باستخدام مكتبة C القياسية فقط. فما كان يفعله وقت تشغيل Java مجانًا، سنفعله نحن صراحة: نخصّص الذاكرة، ونحرّرها، ونتّخذ قرارات التمثيل. وهذا يكلّف أكثر، ويعلّم أكثر.",
+   "duration": 23,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "crafting-interpreters-a-bytecode-virtual-machine-p04",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "ما يبقى معك",
+   "title_en": "What stays with you",
+   "title_px": 100,
+   "items": [
+    "jlox بطيء لأنّه يمشي على الشجرة",
+    "وكان يعتمد على JVM في إدارة الذاكرة",
+    "فنبني آلة افتراضية بـC من الصفر"
+   ],
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "ما يبقى أنّ هذا الجزء من الكتاب يغيّر المستوى لا الموضوع: اللغة نفسها، لكن بآلة افتراضية نكتبها بأنفسنا، بلا وقت تشغيل يخفي عنّا الذاكرة ولا الأنواع. وهذا ما سيجعل التنفيذ الثاني أسرع وأصدق.",
+   "duration": 20,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "crafting-interpreters-a-bytecode-virtual-machine-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "قطع الشيفرة بايت",
+   "title_en": "Chunks of Bytecode",
+   "title_px": 96,
+   "byline": "الفصل السادس والعشرون · قطع الشيفرة بايت",
+   "url": "/book/crafting-interpreters/chunks-of-bytecode/index",
+   "note": "Crafting Interpreters — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية · (CC BY-NC-ND 4.0)",
+   "narration": "الخطوة الأولى أن نعرف لماذا شيفرة البايت، وما البدائل التي رفضناها.",
+   "duration": 11,
+   "reveal_at": "auto"
+  }
+ ]
+}

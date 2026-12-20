@@ -1,0 +1,165 @@
+{
+ "id": "crafting-interpreters/superclasses",
+ "book": "crafting-interpreters",
+ "title": "Superclasses (الأصناف الآباء)",
+ "head_left": "Crafting Interpreters (صناعة المفسّرات)",
+ "head_right": "Chapter 14 · Superclasses (الفصل الرابع عشر: الأصناف الآباء)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 9.0
+ },
+ "provenance": {
+  "page": "content/crafting-interpreters/superclasses--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "crafting-interpreters-superclasses-p01",
+   "eyebrow": "Crafting Interpreters",
+   "eyebrow_en": "",
+   "title": "الأصناف الآباء",
+   "title_en": "Superclasses",
+   "title_px": 112,
+   "byline": "الفصل الرابع عشر · الأصناف الآباء · صناعة المفسّرات",
+   "lede": "في clox: نسخ الطرق، ثم تخزين الأب، ثم استدعاءات super.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "سلسلة آباء محفوظة"
+    },
+    {
+     "value": "1",
+     "label": "ربط ساكن لـ super"
+    },
+    {
+     "value": "2500",
+     "label": "سطر C تكفي للغة كاملة"
+    }
+   ],
+   "narration": "في clox تبدأ الوراثة بأبسط جزء: وراثة الطرق. وحين نضيفها نكتشف أنّنا لم نحتفظ بأيّ مرجع من الابن إلى أبيه، وهذا يكفي حتى نصل إلى استدعاءات super، لأنّ الابن قد يتجاوز طريقة أبيه فيحتاج إلى الوصول إلى جدول طرق الأب. فالمسألة مسألة تخزين قبل أن تكون مسألة تنفيذ.",
+   "duration": 27,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-superclasses-p02",
+   "kicker": "الوراثة",
+   "kicker_en": "Inheriting",
+   "title": "نسخ الطرق",
+   "title_en": "Copying methods",
+   "title_px": 100,
+   "items": [
+    "الصياغة: اسم الصنف ثم أصغر من ثم الأب",
+    "والابن ينسخ طرق أبيه عند التصريف",
+    "فيستدعيها دون بحث في سلسلة"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "صياغة الوراثة في Lox سطر واحد: اسم الصنف، ثم علامة أصغر من، ثم اسم الصنف الأب. وعند تصريف ذلك تُنسخ طرق الأب إلى جدول طرق الابن، فتصير الطريقة موجودة في الابن نفسه. وهذا يعني أنّ استدعاءها لا يحتاج صعودًا في سلسلة، فالثمن يُدفع مرّة عند التصريف لا عند كلّ استدعاء.",
+   "duration": 28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-superclasses-p03",
+   "kicker": "التخزين",
+   "kicker_en": "Storage",
+   "title": "لماذا نحتاج الأب بعد النسخ",
+   "title_en": "Why keep the parent",
+   "title_px": 100,
+   "items": [
+    "نسخ الطرق يجعل الابن مستقلًّا",
+    "فننسى الأب تمامًا",
+    "لكنّ super تحتاجه"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "بعد نسخ الطرق ننسى الصنف الأب تمامًا، ولا نبقي عليه مقبضًا، لأنّ الابن لا يحتاج إليه. لكنّ ذلك لا يكفي لدعم super: فإذا تجاوز الابن طريقة أبيه وأراد أن ينادي نسخة الأب، احتاج أن يصل إلى جدول طرق الأب. فنتعلّم هنا أنّ ما ننساه في التنفيذ يجب أن نعود فنحتفظ به حين تطلبه اللغة.",
+   "duration": 29,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-superclasses-p04",
+   "kicker": "super",
+   "kicker_en": "super",
+   "title": "استدعاءات super",
+   "title_en": "Super calls",
+   "title_px": 100,
+   "items": [
+    "super كلمة محجوزة جديدة",
+    "والربط بها ساكن لا ديناميكي",
+    "فتعرف أيّ جدول تبحث فيه"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "استدعاء super يبدأ كلمة super، وهي آخر مدخل يُضاف إلى جدول التحليل. وحين يراها المحلّل ينتقل إلى دالة تحليل جديدة. والفرق الجوهري أنّ ربط super ساكن: الربط يحدّد سلفًا أيّ صنف أب يُبحث في جدوله، لأنّ ذلك معروف من النصّ لا من قيمة وقت التشغيل، بخلاف استدعاء الطريقة العادي.",
+   "duration": 27,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-superclasses-p05",
+   "kicker": "الاكتمال",
+   "kicker_en": "Complete",
+   "title": "آلة افتراضية كاملة",
+   "title_en": "A complete VM",
+   "title_px": 100,
+   "items": [
+    "نحو ألفين وخمسمئة سطر من C",
+    "فيها اللغة كلّها",
+    "وقابلة للنقل إلى أي منصّة فيها مصرّف"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "انظر إلى ما بُني: نحو ألفين وخمسمئة سطر من C نظيف ومباشر، فيها تنفيذ كامل للغة Lox: جدول أسبقيات، وجمل تحكّم في المسار، ومتغيّرات ودوالّ وإغلاقات وأصناف وحقول وطرق ووراثة. والأكثر إبهارًا أنّ هذا التنفيذ قابل للنقل إلى أي منصّة فيها مصرّف C، وسريع بما يكفي للاستعمال الحقيقي.",
+   "duration": 27,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "crafting-interpreters-superclasses-p06",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "ما يبقى معك",
+   "title_en": "What stays with you",
+   "title_px": 100,
+   "items": [
+    "الابن ينسخ طرق أبيه عند التصريف",
+    "ويحتفظ بمقبض على الأب حين تحتاجه super",
+    "والربط ساكن لأنّ النصّ يقول أيّ أب"
+   ],
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "ما يبقى أنّ clox تشتري السرعة بثمن في التصريف: نسخ الطرق بدل البحث في سلسلة، وربط ساكن بدل قرار وقت التشغيل. وبهذه القرارات صار عندك تنفيذان كاملان للغة واحدة، أحدهما تعلّمك البنية والآخر علّمك الثمن.",
+   "duration": 21,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "crafting-interpreters-superclasses-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التحكّم في المسار",
+   "title_en": "Control Flow",
+   "title_px": 96,
+   "byline": "الفصل الخامس عشر · التحكّم في المسار",
+   "url": "/book/crafting-interpreters/control-flow/index",
+   "note": "Crafting Interpreters — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية · (CC BY-NC-ND 4.0)",
+   "narration": "ثم نعود إلى جذور اللغة: كيف يُنفَّذ التحكّم في المسار، من آلة تورنغ إلى حلقات for.",
+   "duration": 13,
+   "reveal_at": "auto"
+  }
+ ]
+}

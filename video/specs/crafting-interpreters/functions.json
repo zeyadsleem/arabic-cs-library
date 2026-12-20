@@ -1,0 +1,184 @@
+{
+ "id": "crafting-interpreters/functions",
+ "book": "crafting-interpreters",
+ "title": "Functions (الدوال)",
+ "head_left": "Crafting Interpreters (صناعة المفسّرات)",
+ "head_right": "Chapter 19 · Functions (الفصل التاسع عشر: الدوال)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 9.0
+ },
+ "provenance": {
+  "page": "content/crafting-interpreters/functions--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "crafting-interpreters-functions-p01",
+   "eyebrow": "Crafting Interpreters",
+   "eyebrow_en": "",
+   "title": "الدوال",
+   "title_en": "Functions",
+   "title_px": 112,
+   "byline": "الفصل التاسع عشر · الدوال · صناعة المفسّرات",
+   "lede": "اسم الدالة ليس جزءًا من الاستدعاء: أيّ تعبير يكفي.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "المُستدعى أيّ تعبير"
+    },
+    {
+     "value": "1",
+     "label": "دوال أصلية بلغة المضيف"
+    },
+    {
+     "value": "1",
+     "label": "كائن دالّة"
+    }
+   ],
+   "narration": "نعرف صياغة استدعاء الدوال بنمط C، لكنّ القواعد أدقّ مما نتصوّر: اسم الدالة ليس جزءًا من صياغة الاستدعاء، فالشيء الذي يُستدعى يمكن أن يكون أيّ تعبير يُقيَّم إلى دالّة. وهذا يفتح الباب إلى دوالّ من الدرجة الأولى، وإلى دوالّ أصلية يقدّمها المفسّر نفسه.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-functions-p02",
+   "kicker": "الاستدعاء",
+   "kicker_en": "The call",
+   "title": "المُستدعى تعبير",
+   "title_en": "The callee is an expression",
+   "title_px": 100,
+   "items": [
+    "التعبير على اليسار يُقيَّم إلى دالّة",
+    "ثم قائمة وسائط بين قوسين",
+    "فالاستدعاء عامل ثنائي تقريبًا"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "التعبير الذي يُستدعى يمكن أن يكون أيّ تعبير يُقيَّم إلى دالّة، ما دامت أسبقيته عالية بما يكفي، والأقواس تتكفّل بذلك. فالتعبير على اليسار يُقيَّم، ثم تُقيَّم الوسائط بين القوسين، ثم تُستدعى الدالّة بها. وهذا يعني أنّ الدوالّ قيم يمكن أن تُمرَّر وتُعاد، لا أسماء تُنادَى فقط.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-functions-p03",
+   "kicker": "الأصلية",
+   "kicker_en": "Native",
+   "title": "دوال أصلية",
+   "title_en": "Native functions",
+   "title_px": 100,
+   "items": [
+    "منفَّذة بلغة المضيف لا بلغة Lox",
+    "فهي الباب إلى العالم الخارجي",
+    "ومنها print نفسها"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "قبل أن نصل إلى دوالّ المستخدم، نقدّم ما يُغفل غالبًا: الدوال الأصلية. وهي دوالّ يعرضها المفسّر على شيفرة المستخدم لكنّها منفَّذة بلغة المضيف لا بلغة Lox. وهي الباب الذي تلمس به اللغة العالم الخارجي: الساعة، والملفات، والطباعة. فحتى print التي كتبناها منذ الفصل الأول دالّة أصلية.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-functions-p04",
+   "kicker": "الإعلان",
+   "kicker_en": "Declaration",
+   "title": "إعلان الدالّة سكر",
+   "title_en": "Declaration is sugar",
+   "title_px": 100,
+   "items": [
+    "إنشاء كائن دالّة",
+    "ثم ربط اسم به",
+    "والإعلان يدمج الخطوتين"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "إعلان دالّة مسمّاة ليس عملية واحدة، بل خطوتان: إنشاء كائن دالّة جديد، وربط متغيّر جديد به. والإعلان يدمج الخطوتين لأنّ الحالة الشائعة أن تريد ربط اسم بالدالّة. ولو كانت اللغة تملك صياغة لدوالّ بلا اسم، لكان الفصل بين الخطوتين هو الطبيعي، وهذا ما ستراه في فصل الإغلاق.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-functions-p05",
+   "kicker": "الإرجاع",
+   "kicker_en": "Return",
+   "title": "جملة return",
+   "title_en": "Return statements",
+   "title_px": 100,
+   "items": [
+    "الجسم قائمة جمل لا تعبير",
+    "فلا قيمة ضمنية للدالّة",
+    "ولذلك نحتاج صياغة إرجاع"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "نستطيع إدخال بيانات إلى الدالّة بتمرير معاملات، لكن ليس لدينا طريق لإخراج نتيجة. فلو كانت Lox لغة موجّهة نحو التعبيرات، لكان جسم الدالّة تعبيرًا وقيمته نتيجتها. لكنّ جسم الدالّة في Lox قائمة جمل لا تنتج قيمًا، فنحتاج صياغة مخصّصة تُصدر النتيجة، وهي جملة return.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-functions-p06",
+   "kicker": "الثقب",
+   "kicker_en": "The hole",
+   "title": "الدوالّ المحلّية",
+   "title_en": "Local functions",
+   "title_px": 100,
+   "items": [
+    "بيئة الاستدعاء أبوها دائمًا العامة",
+    "فالدالّة لا ترى محيطها",
+    "وهذا ما يسدّه الإغلاق"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "بيئة الاستدعاء تُنشأ لتربط المعاملات، وسؤالها المهمّ من أبوها؟ في الحالة الحالية أبوها دائمًا البيئة العامة، فإذا لم يكن الاسم معرّفًا داخل الدالّة بحثت عنه في العامّة لا في محيطها. وهذا ثقب حقيقي: دالّة معرّفة داخل دالّة لا ترى متغيّرات الخارج، وسدّه هو فصل الإغلاق.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "crafting-interpreters-functions-p07",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "ما يبقى معك",
+   "title_en": "What stays with you",
+   "title_px": 100,
+   "items": [
+    "الدالّة قيمة تُقيَّم لا اسم يُنادَى",
+    "والإعلان إنشاء وربط",
+    "والإرجاع صياغة لازمة لأنّ الجسم جمل"
+   ],
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "ما يبقى أنّ الدوالّ في Lox قيم من الدرجة الأولى: تُنشأ وتُربط وتُمرَّر وتُستدعى. وأنّ الدوال الأصلية هي ما يصل اللغة بالعالم، وأنّ ما ينقص بعد هذا الفصل ثقب واحد: الدالّة لا ترى محيطها.",
+   "duration": 21,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "crafting-interpreters-functions-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الاستدعاءات والدوال",
+   "title_en": "Calls and Functions",
+   "title_px": 96,
+   "byline": "الفصل العشرون · الاستدعاءات والدوال",
+   "url": "/book/crafting-interpreters/calls-and-functions/index",
+   "note": "Crafting Interpreters — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية · (CC BY-NC-ND 4.0)",
+   "narration": "ثم نعيد البناء في C: كائنات الدوال، وإطارات الاستدعاء، وكيف تُصرَّف الدالّة إلى قطعة.",
+   "duration": 12,
+   "reveal_at": "auto"
+  }
+ ]
+}

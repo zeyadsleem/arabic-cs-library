@@ -1,0 +1,184 @@
+{
+ "id": "crafting-interpreters/scanning",
+ "book": "crafting-interpreters",
+ "title": "Scanning (التحليل المعجمي)",
+ "head_left": "Crafting Interpreters (صناعة المفسّرات)",
+ "head_right": "Chapter 5 · Scanning (الفصل الخامس: التحليل المعجمي)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 9.0
+ },
+ "provenance": {
+  "page": "content/crafting-interpreters/scanning--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "crafting-interpreters-scanning-p01",
+   "eyebrow": "Crafting Interpreters",
+   "eyebrow_en": "",
+   "title": "التحليل المعجمي",
+   "title_en": "Scanning",
+   "title_px": 112,
+   "byline": "الفصل الخامس · التحليل المعجمي · صناعة المفسّرات",
+   "lede": "من محارف في ملفّ نصّي إلى رموز يفهمها المحلّل.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "حلقة واحدة تنتج الرموز"
+    },
+    {
+     "value": "2",
+     "label": "مفهومان: وحدة معجمية ورمز"
+    },
+    {
+     "value": "1",
+     "label": "أوّل مفسّر: jlox"
+    }
+   ],
+   "narration": "هذا أوّل فصل حقيقي في الكتاب: قبل أن نمسح شيفرة، نرسم شكل مفسّرنا jlox، ثم نبدأ بأوّل مرحلة في كلّ لغة: تحويل نصّ الشيفرة إلى رموز. فالمحلّل لا يرى حروفًا، بل رموزًا يقول كلّ منها ما هو وما موضعه.",
+   "duration": 23,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-scanning-p02",
+   "kicker": "الرموز",
+   "kicker_en": "Lexemes",
+   "title": "وحدات ورموز",
+   "title_en": "Lexemes and tokens",
+   "title_px": 100,
+   "items": [
+    "التسلسل var يعني شيئًا، و g-u-a لا يعني",
+    "الوحدة المعجمية أصغر تسلسل ذي معنى",
+    "والرمز يحمل نوعه وموضعه ونصّه"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "في سطر مثل var language = \"lox\"; تسلسل الحروف v-a-r يعني شيئًا، بينما ثلاثة حروف من وسط language لا تعني شيئًا بذاتها. فمهمّة المحلّل المعجمي أن يجمّع المحارف في أصغر تسلسلات لا تزال تعني شيئًا، وكلّ تسلسل منها وحدة معجمية. والرمز هو تلك الوحدة مع نوعها وموضعها في الملفّ.",
+   "duration": 27,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-scanning-p03",
+   "kicker": "الحلقة",
+   "kicker_en": "The loop",
+   "title": "حلقة تأكل المحارف",
+   "title_en": "A loop that eats characters",
+   "title_px": 100,
+   "items": [
+    "حدّد أيّ رمز ينتمي إليه المحرف",
+    "ثم استهلكه وكلّ ما يكمله",
+    "ثم أخرج رمزًا وابدأ من جديد"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "جوهر المحلّل حلقة: من أوّل محرف في الشيفرة، يحدّد أيّ رمز ينتمي إليه ذلك المحرف، ثم يستهلكه وكلّ محرف تالٍ يكون جزءًا من الرمز نفسه، ثم يُخرج رمزًا ويعود ليبدأ من المحرف التالي. ويستمرّ يأكل المحارف ويُخرج الرموز حتى يبلغ نهاية المدخل.",
+   "duration": 24,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-scanning-p04",
+   "kicker": "الصنف",
+   "kicker_en": "The class",
+   "title": "صنف المحلّل",
+   "title_en": "The scanner class",
+   "title_px": 100,
+   "items": [
+    "الشيفرة الخام نصّ بسيط",
+    "وقائمة تملأ بالرموز",
+    "ومؤشّران: البداية والحالي"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "المحلّل صنف صغير: يخزّن الشيفرة المصدرية كنصّ بسيط، ويحمل قائمة تملأ بالرموز، ومؤشّرين يشيران إلى بداية الرمز الحالي وموضع القراءة. والحلقة التي وصفناها تُكتب في هذا الصنف، وكلّ ما تحتاجه من مساعدين يعيش معه.",
+   "duration": 21,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-scanning-p05",
+   "kicker": "التعرّف",
+   "kicker_en": "Recognition",
+   "title": "رموز من محرف واحد",
+   "title_en": "Single-character tokens",
+   "title_px": 100,
+   "items": [
+    "نبدأ بالأسهل: رمز بطول محرف",
+    "واستهلاك المحرف التالي واختيار نوعه",
+    "ثم الرموز ذات المحرفين والتوابع"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "نبدأ بالأسهل: تخيّل أنّ كلّ رمز بطول محرف واحد، فكلّ ما عليك فعله هو استهلاك المحرف التالي واختيار نوع رمز له. وعدّة رموز في Lox هي فعلًا محرف واحد، فنبدأ بها، ثم نضيف الرموز ذات المحرفين مثل علامة التعادل والترتيب، ثم الرموز الأطول التي تحتاج شيفرة خاصة بها.",
+   "duration": 27,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-scanning-p06",
+   "kicker": "الكلمات",
+   "kicker_en": "Words",
+   "title": "المعرّفات والكلمات المحجوزة",
+   "title_en": "Identifiers and keywords",
+   "title_px": 100,
+   "items": [
+    "لا تطابق or كمحرفين ثم تنتهي",
+    "فمتغيّر اسمه orchid يبدأ بـ or",
+    "فامسح الكلمة كاملة ثم ابحث عنها"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "لا يمكن مطابقة كلمة محجوزة مثل or كما تطابق رمزًا من محرفين، لأنّ مستخدمًا يسمّي متغيّره orchid سيرى المحلّل أوّل حرفين ويُخرج رمز or. فالطريق الصحيح أن تمسك الكلمة كاملة ما دامت حروفًا، ثم تبحث عنها في جدول الكلمات المحجوزة، فإن لم تجدها فهي معرّف.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "crafting-interpreters-scanning-p07",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "ما يبقى معك",
+   "title_en": "What stays with you",
+   "title_px": 100,
+   "items": [
+    "المحلّل يحوّل المحارف إلى وحدات معجمية",
+    "ثم إلى رموز بنوعها وموضعها",
+    "وحلقة واحدة تفعل ذلك من أوّل الملفّ إلى آخره"
+   ],
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "ما يبقى أن هذه المرحلة الأولى تعطي المحلّل ما يحتاجه: قائمة رموز، كلّ رمز فيها يقول ما هو ومن أين جاء. وبها ينتهي تعامل المفسّر مع المحارف، ويبدأ تعامله مع معانٍ يمكن أن تُبنى في شجرة.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "crafting-interpreters-scanning-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التحليل المعجمي عند الطلب",
+   "title_en": "Scanning on Demand",
+   "title_px": 96,
+   "byline": "الفصل السادس · التحليل المعجمي عند الطلب",
+   "url": "/book/crafting-interpreters/scanning-on-demand/index",
+   "note": "Crafting Interpreters — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية · (CC BY-NC-ND 4.0)",
+   "narration": "ثم ننتقل إلى النسخة الثانية: المحلّل المعجمي نفسه، لكن هذه المرّة على الطلب وفي C.",
+   "duration": 13,
+   "reveal_at": "auto"
+  }
+ ]
+}

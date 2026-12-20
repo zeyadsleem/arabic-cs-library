@@ -1,0 +1,165 @@
+{
+ "id": "crafting-interpreters/jumping-back-and-forth",
+ "book": "crafting-interpreters",
+ "title": "Jumping Back and Forth (القفز ذهابًا وإيابًا)",
+ "head_left": "Crafting Interpreters (صناعة المفسّرات)",
+ "head_right": "Chapter 28 · Jumping Back and Forth (الفصل الثامن والعشرون: القفز ذهابًا وإيابًا)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 9.0
+ },
+ "provenance": {
+  "page": "content/crafting-interpreters/jumping-back-and-forth--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "crafting-interpreters-jumping-back-and-forth-p01",
+   "eyebrow": "Crafting Interpreters",
+   "eyebrow_en": "",
+   "title": "القفز ذهابًا وإيابًا",
+   "title_en": "Jumping Back and Forth",
+   "title_px": 112,
+   "byline": "الفصل الثامن والعشرون · القفز ذهابًا وإيابًا · صناعة المفسّرات",
+   "lede": "التفرّع قفز إلى الأمام، والتكرار قفز إلى الخلف.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "تعليمة قفز ورقعة"
+    },
+    {
+     "value": "2",
+     "label": "عاملان قصيران"
+    },
+    {
+     "value": "3",
+     "label": "بنود في حلقة for"
+    }
+   ],
+   "narration": "كلّ ميزة جديدة تبدأ في الواجهة الأمامية وتعمل طريقها عبر المسار. وعبارة if تصريح، فتُربط بالمحلّل أوّلًا، ثم تُصدر لها تعليمات قفز. والقفز في شيفرة البايت يحتاج شيئًا لم نحتج إليه قبلًا: أن نعرف موضعًا لم يُكتب بعد، فنترك رقعة ونعود إليها.",
+   "duration": 24,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-jumping-back-and-forth-p02",
+   "kicker": "if",
+   "kicker_en": "if",
+   "title": "عبارة if",
+   "title_en": "The if statement",
+   "title_px": 100,
+   "items": [
+    "يُصرَّف الشرط ثم قفزة شرطية",
+    "والقفزة تتخطّى الجسم إن كان خاطئًا",
+    "والبند else قفزة ثانية بعد الجسم"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "عبارة if تُصرَّف بتعبير الشرط، ثم تعليمة قفز شرطية تتخطّى الجسم إن كان الشرط خاطئًا، ثم الجسم. وإن كان هناك بند else أُصدرت بعد الجسم قفزة تتخطّاه. والملاحظة اللطيفة أنّ القوسين بعد الكلمة المفتاحية لا يفعلان شيئًا مفيدًا، لكنّهما يريحان عين القارئ الذي اعتاد C.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-jumping-back-and-forth-p03",
+   "kicker": "المنطق",
+   "kicker_en": "Logic",
+   "title": "and و or",
+   "title_en": "and and or",
+   "title_px": 100,
+   "items": [
+    "ليسا كسائر العوامل الثنائية",
+    "فقد لا يُقيَّم الأيمن",
+    "فهما تنويعة على if"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "العاملان المنطقيان ليسا زوجًا آخر مثل الجمع والطرح، لأنّهما يُقيَّمان تقييمًا قصيرًا وقد لا يقيّمان طرفهما الأيمن أصلًا. فهما في الحقيقة تنويعة صغيرة على عبارة if ببند else: قفز بحسب قيمة، ثم قفز آخر. ولهذا يُصرَّفان بقفزات لا بتعليمة حسابية.",
+   "duration": 23,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-jumping-back-and-forth-p04",
+   "kicker": "while",
+   "kicker_en": "while",
+   "title": "حلقة while",
+   "title_en": "The while loop",
+   "title_px": 100,
+   "items": [
+    "القفزة هنا إلى الخلف",
+    "إلى موضع الشرط",
+    "فتُعاد الشيفرة ما دام صحيحًا"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "التكرار يقفز إلى الخلف كي تُنفَّذ الشيفرة أكثر من مرّة. وفي while يُصرَّف الشرط أوّلًا، ثم قفزة تتخطّى الجسم إن كان خاطئًا، ثم الجسم، ثم قفزة إلى الخلف إلى موضع الشرط. وهكذا تُعاد الدورة ما دام الشرط صحيحًا، بلا تعليمة جديدة: قفزتان فقط.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-jumping-back-and-forth-p05",
+   "kicker": "for",
+   "kicker_en": "for",
+   "title": "حلقة for",
+   "title_en": "The for loop",
+   "title_px": 100,
+   "items": [
+    "ثلاثة بنود كلّها اختيارية",
+    "تهيئة وشرط وزيادة",
+    "تُصرَّف إلى قفزات while"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "حلقة for تملك ثلاثة بنود كلّها اختيارية: تهيئة تُنفَّذ مرّة في البداية، وشرط يوقف الحلقة، وزيادة تُنفَّذ في نهاية كلّ دورة. وهي تُصرَّف إلى القفزات نفسها التي عرفناها في while، فتُصبح تهيئة ثم حلقة بشرط وجسم وزيادة. فالقوّة كلّها في الصياغة لا في تعليمات جديدة.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "crafting-interpreters-jumping-back-and-forth-p06",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "ما يبقى معك",
+   "title_en": "What stays with you",
+   "title_px": 100,
+   "items": [
+    "التفرّع يقفز إلى الأمام، والتكرار إلى الخلف",
+    "and و or قفزات بحسب القيمة",
+    "for تُصرَّف إلى while"
+   ],
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "ما يبقى أنّ التحكّم في المسار في شيفرة البايت قفزات ورقعات: نترك موضعًا فارغًا ونعود إليه بعد أن نعرف عنوانه. وأنّ ما يبدو صياغة غنيّة في اللغة يُصرَّف إلى قفزتين أو ثلاث، وأنّ goto التي نُهينا عنها في اللغات العالية هي ما يجري تحت القناع.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "crafting-interpreters-jumping-back-and-forth-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المتغيّرات العامة",
+   "title_en": "Global Variables",
+   "title_px": 96,
+   "byline": "الفصل التاسع والعشرون · المتغيّرات العامة",
+   "url": "/book/crafting-interpreters/global-variables/index",
+   "note": "Crafting Interpreters — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية · (CC BY-NC-ND 4.0)",
+   "narration": "ثم نضيف الحالة إلى اللغة: المتغيّرات العامة، وكيف تُقرأ وتُسند في شيفرة البايت.",
+   "duration": 12,
+   "reveal_at": "auto"
+  }
+ ]
+}

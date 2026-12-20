@@ -1,0 +1,165 @@
+{
+ "id": "crafting-interpreters/optimization",
+ "book": "crafting-interpreters",
+ "title": "Optimization (التحسين)",
+ "head_left": "Crafting Interpreters (صناعة المفسّرات)",
+ "head_right": "Chapter 31 · Optimization (الفصل الحادي والثلاثون: التحسين)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 9.0
+ },
+ "provenance": {
+  "page": "content/crafting-interpreters/optimization--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "crafting-interpreters-optimization-p01",
+   "eyebrow": "Crafting Interpreters",
+   "eyebrow_en": "",
+   "title": "التحسين",
+   "title_en": "Optimization",
+   "title_px": 112,
+   "byline": "الفصل الحادي والثلاثون · التحسين · صناعة المفسّرات",
+   "lede": "قِس أوّلًا، ثمّ غيّر ما يقوله المقياس.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "مُنَمِّط يقود القرار"
+    },
+    {
+     "value": "2",
+     "label": "تحسينان في الآلة"
+    },
+    {
+     "value": "1",
+     "label": "حيث تقف الرحلة"
+    }
+   ],
+   "narration": "التحسين يعني أخذ تطبيق عامل وجعله يستعمل موارد أقلّ للشيء نفسه: وقتًا أو ذاكرة أو زمن بدء أو نطاقًا. ولكلّ مورد ثمن، حتى لو كان الثمن وقتًا بشريًّا، فالعمل كثيرًا ما يُثمر. والقاعدة الأولى أن يُقاس قبل أن يُغيَّر، وإلّا صار التحسين تخمينًا مكلفًا.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-optimization-p02",
+   "kicker": "القياس",
+   "kicker_en": "Measuring",
+   "title": "مقياس قبل التغيير",
+   "title_en": "Measure first",
+   "title_px": 100,
+   "items": [
+    "شغّل مقاييس أداء على برامج حقيقية",
+    "وأشعل مُنمِّطًا",
+    "فقال أين المشكلة"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "أوّل ما يُفعل أن تُشغَّل مقاييس أداء على برامج Lox حقيقية، ويُشعل مُنمِّط ليرى أين يذهب الوقت. وفي لغة مُنمَّطة ديناميكيًّا تظهر النتيجة سريعًا: نسبة كبيرة من الشيفرة وصول إلى حقول وطرق، وكلّ وصول يمرّ بجدول تجزئة. فالمُنَمِّط يقول أين المشكلة، ولا يعطيك الحلّ.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-optimization-p03",
+   "kicker": "السبر",
+   "kicker_en": "Probing",
+   "title": "سبر أسرع",
+   "title_en": "Faster probing",
+   "title_px": 100,
+   "items": [
+    "الوصول إلى الحقل يمرّ بجدول",
+    "وكلّ سبر يقارن نصوصًا",
+    "فالتخزين الذكي يوفّر مقارنات"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "أوّل تحسين صغير: السبر في جدول التجزئة. فحين يُخزَّن في كلّ مدخل رمز تجزئته، صار من الممكن أن نستبعد الخانات بلا مقارنة نصوص، لأنّ الرمز وحده يكفي لمعرفة أنّ المفتاح ليس هنا. فتقلّ المقارنات، ويقلّ الوقت، والشيفرة تكاد لا تتغيّر: تخزين حقل إضافي وحده.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-optimization-p04",
+   "kicker": "الصندوق",
+   "kicker_en": "NaN boxing",
+   "title": "صندوق NaN",
+   "title_en": "NaN boxing",
+   "title_px": 100,
+   "items": [
+    "كلّ قيمة كانت بنية من كلمتين",
+    "والكائنات تحتاج مؤشّرًا وحقولًا",
+    "فنحشر النوع في بتات العدد"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "التحسين الثاني مختلف: كلّ قيمة كانت بنية من كلمتين، واحدة للنوع وواحدة للحمولة. وصندوق NaN يستغلّ أنّ الأعداد ذات الفاصلة العائمة لها تمثيلات كثيرة غير مستعملة، فيحشر فيها النوع والمؤشّر، فتصير القيمة كلمة واحدة. وهو تحسين دقيق، لا يدلّ عليه مُنمِّط، وثمنه شيفرة أقلّ وضوحًا.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-optimization-p05",
+   "kicker": "النهاية",
+   "kicker_en": "The end",
+   "title": "حيث تقف الرحلة",
+   "title_en": "Where it ends",
+   "title_px": 100,
+   "items": [
+    "اللغة والمفسّران اكتملا",
+    "ويمكن العبث بهما إلى الأبد",
+    "لكنّ هنا مكان طبيعي للتوقّف"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "نقف هنا مع Lox ومفسّريها. ويمكن أن نستمرّ في العبث إلى الأبد: ميزات جديدة وتحسينات ذكيّة. لكنّ الكتاب وصل إلى مكان طبيعي لإتمام العمل، والسؤال الذي يستحقّ الوقوف عنده ليس ماذا نضيف، بل إلى أين تذهب أنت من هنا، وأيّ خطوة تالية في رحلتك مع اللغات.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "crafting-interpreters-optimization-p06",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "ما يبقى معك",
+   "title_en": "What stays with you",
+   "title_px": 100,
+   "items": [
+    "التحسين قرار يقوده القياس",
+    "والسبر الأسرع جاء من المقياس",
+    "وصندوق NaN جاء من فهم التمثيل"
+   ],
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "ما يبقى أنّ التحسين نوعان: ما يدلّك عليه مُنمِّط، وما يأتي من فهم عميق للتمثيل. وأنّ الأوّل أرخص وأأمن، وأنّ الثاني قد يشتري أكثر ويُفقد الوضوح. وأنّ معرفة متى تتوقّف جزء من العمل لا هروب منه.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "crafting-interpreters-optimization-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "جمع النفايات",
+   "title_en": "Garbage Collection",
+   "title_px": 96,
+   "byline": "الفصل الثاني والثلاثون · جمع النفايات",
+   "url": "/book/crafting-interpreters/garbage-collection/index",
+   "note": "Crafting Interpreters — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية · (CC BY-NC-ND 4.0)",
+   "narration": "ثم نعود إلى ما تركناه معلّقًا: من يحرّر الذاكرة التي نخصّصها، وكيف يعرف ما لم يعد مستعملًا.",
+   "duration": 14,
+   "reveal_at": "auto"
+  }
+ ]
+}

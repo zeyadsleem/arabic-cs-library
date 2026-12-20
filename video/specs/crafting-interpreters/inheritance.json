@@ -1,0 +1,184 @@
+{
+ "id": "crafting-interpreters/inheritance",
+ "book": "crafting-interpreters",
+ "title": "Inheritance (الوراثة)",
+ "head_left": "Crafting Interpreters (صناعة المفسّرات)",
+ "head_right": "Chapter 13 · Inheritance (الفصل الثالث عشر: الوراثة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 9.0
+ },
+ "provenance": {
+  "page": "content/crafting-interpreters/inheritance--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "crafting-interpreters-inheritance-p01",
+   "eyebrow": "Crafting Interpreters",
+   "eyebrow_en": "",
+   "title": "الوراثة",
+   "title_en": "Inheritance",
+   "title_px": 112,
+   "byline": "الفصل الثالث عشر · الوراثة · صناعة المفسّرات",
+   "lede": "صنف يرث من صنف: ما صحّ في الأب يصحّ في الابن.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "صنف أب واحد"
+    },
+    {
+     "value": "1",
+     "label": "تجاوز الطرق"
+    },
+    {
+     "value": "1",
+     "label": "jlox يكتمل هنا"
+    }
+   ],
+   "narration": "الوراثة تعني أنّ كلّ ما هو صحيح في الصنف الأب ينبغي أن يكون صحيحًا، إلى حدٍّ ما، في الصنف الفرعي. وفي لغة مُنمَّطة ساكنًا يحمل ذلك دلالات كثيرة، أمّا في Lox فالأمر أبسط: الصنف الفرعي يرث طرق أبيه، ويستطيع أن يتجاوزها، ويستطيع أن ينادي نسخة الأب.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-inheritance-p02",
+   "kicker": "المصطلح",
+   "kicker_en": "The words",
+   "title": "أصناف أب وأبناء",
+   "title_en": "Super and sub",
+   "title_px": 100,
+   "items": [
+    "المصطلحان من نوع السجلّ لا من العائلة",
+    "subclass يرث من صنف آخر",
+    "superclass هو المورِّث"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "قد تتوقّع أن تختار اللغة استعارة عائلية متّسقة: صنف أم وصنف ابن. لكنّ المصطلحين جاءا من مكان آخر: subclass صيغت للإشارة إلى نوع سجلّ يُدقّق نوعًا آخر، ثم استعارتها لغة لصنف يرث من صنف. ومنها جاء superclass للمورِّث، فالمصطلح تقنيّ لا عائليّ.",
+   "duration": 24,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-inheritance-p03",
+   "kicker": "الطرق",
+   "kicker_en": "Methods",
+   "title": "وراثة الطرق",
+   "title_en": "Inheriting methods",
+   "title_px": 100,
+   "items": [
+    "الابن يرى طرق أبيه",
+    "والبحث يبدأ من الصنف الحالي",
+    "ثم يصعد في سلسلة الآباء"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "أبسط ما ترثه الابن طرق أبيه: نسخة من الصنف الفرعي تستطيع أن تستدعي طريقة عرّفها الأب. والبحث عن الطريقة يبدأ من الصنف الحالي، فإن لم يجد الاسم فيه صعد إلى أبيه ثم إلى أبيه، حتى يجد الطريقة أو تنتهي السلسلة. وهكذا ترث النسخة سلوكًا لم يُكتب في صنفها.",
+   "duration": 27,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-inheritance-p04",
+   "kicker": "التجاوز",
+   "kicker_en": "Override",
+   "title": "التجاوز والأسبقية",
+   "title_en": "Override",
+   "title_px": 100,
+   "items": [
+    "طريقة الابن تسبق طريقة الأب",
+    "فتستبدل السلوك بالكامل",
+    "وهذا ليس ما يريده الابن دائمًا"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "إن وُجدت طريقة بالاسم نفسه في الابن وفي الأب، فطريقة الابن لها الأسبقية وتتجاوز طريقة الأب، كمتغيّر داخلي يحجب نظيره الخارجي. وهذا ممتاز إن أراد الابن أن يستبدل سلوك أبيه بالكامل. لكنّ الابن غالبًا يريد أن يدقّق السلوك لا أن يمحوه، فيحتاج إلى مناداة نسخة الأب.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-inheritance-p05",
+   "kicker": "النداء",
+   "kicker_en": "Calling up",
+   "title": "استدعاء طريقة الأب",
+   "title_en": "Calling super",
+   "title_px": 100,
+   "items": [
+    "الابن يحتاج مناداة نسخة الأب",
+    "فكلمة super تبدأ البحث من الأب",
+    "لا من الصنف الحالي"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "حين يريد الابن أن يدقّق سلوك أبيه، ينادي نسخة الأب من الطريقة. وكلمة super تفعل ذلك: تبدأ البحث من الصنف الأب لا من الصنف الحالي، فتُنفَّذ طريقة الأب على النسخة نفسها. وبهذا يجمع الابن سلوك أبيه مع إضافته، بدل أن يكرّر ما في الأب حرفيًا.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-inheritance-p06",
+   "kicker": "الختام",
+   "kicker_en": "The end",
+   "title": "jlox يكتمل",
+   "title_en": "jlox is complete",
+   "title_px": 100,
+   "items": [
+    "آخر قطعة معالجة أخطاء",
+    "والمفسّر الأول جاهز",
+    "وألف سطر تعلّمت منها المراحل كلّها"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "بهذه القطعة الأخيرة من معالجة الأخطاء يكتمل تنفيذ Lox بـJava. وهذا إنجاز حقيقي: في اثني عشر فصلًا وألف سطر أو نحوها، بنينا الرموز والتحليل المعجمي وشجرة الصياغة والتحليل النزولي والتقييم والنطاق والدوالّ والأصناف والوراثة. صار عندك مفسّر كامل يعمل.",
+   "duration": 23,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "crafting-interpreters-inheritance-p07",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "ما يبقى معك",
+   "title_en": "What stays with you",
+   "title_px": 100,
+   "items": [
+    "الابن يرث طرق أبيه بالبحث في السلسلة",
+    "ويستطيع أن يتجاوزها",
+    "super تنادي نسخة الأب على النسخة نفسها"
+   ],
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "ما يبقى أنّ الوراثة في jlox سلسلة بحث: يبدأ الابن ثم يصعد، وأنّ التجاوز استبدال كامل، وأنّ super هي ما يجعل التدقيق ممكنًا. وبها اكتمل المفسّر الأول، وبقيت الرحلة الثانية التي تبني اللغة نفسها من جديد على العتاد.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "crafting-interpreters-inheritance-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الأصناف الآباء",
+   "title_en": "Superclasses",
+   "title_px": 96,
+   "byline": "الفصل الرابع عشر · الأصناف الآباء",
+   "url": "/book/crafting-interpreters/superclasses/index",
+   "note": "Crafting Interpreters — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية · (CC BY-NC-ND 4.0)",
+   "narration": "ثم نعيد البناء من الأسفل: الصنف الأب في clox، وكيف تُخزَّن الآباء وتُنفَّذ استدعاءات super.",
+   "duration": 13,
+   "reveal_at": "auto"
+  }
+ ]
+}

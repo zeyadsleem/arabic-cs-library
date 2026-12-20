@@ -1,0 +1,165 @@
+{
+ "id": "crafting-interpreters/closures",
+ "book": "crafting-interpreters",
+ "title": "Closures (الإغلاقات)",
+ "head_left": "Crafting Interpreters (صناعة المفسّرات)",
+ "head_right": "Chapter 21 · Closures (الفصل الحادي والعشرون: الإغلاقات)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 9.0
+ },
+ "provenance": {
+  "page": "content/crafting-interpreters/closures--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "crafting-interpreters-closures-p01",
+   "eyebrow": "Crafting Interpreters",
+   "eyebrow_en": "",
+   "title": "الإغلاقات",
+   "title_en": "Closures",
+   "title_px": 112,
+   "byline": "الفصل الحادي والعشرون · الإغلاقات · صناعة المفسّرات",
+   "lede": "دالّة تمسك متغيّرًا يعيش أطول من الدالّة التي أعلنته.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "كائن إغلاق حول الدالّة"
+    },
+    {
+     "value": "1",
+     "label": "قيم عليا تُشار إليها"
+    },
+    {
+     "value": "1",
+     "label": "إغلاق يبقى بعد عودة أبيه"
+    }
+   ],
+   "narration": "آلتنا تمثّل الدوالّ بكائنات تُنشأ وقت التصريف، ووقت التشغيل لا تفعل إلّا تحميل الكائن من جدول الثوابت وربطه باسم. فلا عملية تُنشئ دالّة وقت التشغيل. وهذا يعمل حتى نحتاج إلى إغلاق: دالّة تُنشأ داخل دالّة وتأخذ معها متغيّرات محيطها، فتصير الدالّة نفسها تحتاج إنشاءً وقت التشغيل.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-closures-p02",
+   "kicker": "الكائن",
+   "kicker_en": "The object",
+   "title": "كائن الإغلاق",
+   "title_en": "The closure object",
+   "title_px": 100,
+   "items": [
+    "الدالّة تصير ثابتًا وقت التصريف",
+    "والإغلاق كائن يغلّفها وقت التشغيل",
+    "ومعه ما تحتاجه من محيطها"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "كلّ إغلاق يغلّف كائن دالّة ويضيف إليه ما يحتاجه من متغيّرات محيطه. فالدالّة تبقى ثابتًا يُنشأ مرّة عند التصريف، والإغلاق هو ما يُنشأ وقت التشغيل عند كلّ مرور على التعبير. وهذا الفصل بين الاثنين هو ما يجعل للدوالّ المحلّية معنى: نفس الشيفرة، ومحيطات مختلفة.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-closures-p03",
+   "kicker": "العليا",
+   "kicker_en": "Upvalues",
+   "title": "القيم العليا",
+   "title_en": "Upvalues",
+   "title_px": 100,
+   "items": [
+    "تعليمات المتغيّرات محدودة بنافذة الدالّة",
+    "والمتغيّر المُغلق خارجها",
+    "فتحتاج تعليمات جديدة تشير إليه"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "تعليمات قراءة المتغيّرات المحلّية وكتابتها محدودة بنافذة مكدّس دالّة واحدة، ومتغيّرات الدالّة المحيطة خارج تلك النافذة. فإزاحة نسبية إلى خانة مكدّس قد تصل إليها، لكنّها تفشل حين يعيش المتغيّر أطول من الدالّة التي أعلنته. فالحلّ كائن يحمل المتغيّر ويُشارك بين الدالّة ومحيطها.",
+   "duration": 24,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-closures-p04",
+   "kicker": "الكائنات",
+   "kicker_en": "Objects",
+   "title": "كائن القيمة العليا",
+   "title_en": "The upvalue object",
+   "title_px": 100,
+   "items": [
+    "كلّ إغلاق يعرف قيمه العليا",
+    "وكلّ قيمة عليا كائن",
+    "فيتّسع لتعيش بعد المكدّس"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "كلّ تعليمة إنشاء إغلاق يتبعها وصف للقيم العليا التي يملكها ذلك الإغلاق. ولكي تعيش تلك القيم بعد أن تختفي خانة المكدّس، تُمثَّل بكائنات: كائن لكلّ قيمة عليا، يحمل موضعها ما دامت على المكدّس، ثم يحمل قيمتها بعد أن تُغلق. وهذا يبني على نظام الكائنات القائم بدل أن يضيف نظامًا جديدًا.",
+   "duration": 28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-closures-p05",
+   "kicker": "الإغلاق",
+   "kicker_en": "Closing",
+   "title": "الإغلاق يمسك بالمتغيّر",
+   "title_en": "Holding on",
+   "title_px": 100,
+   "items": [
+    "الدالّة الداخلية تعود إلى الخارج",
+    "وخانة المكدّس لم تعد تحمل المتغيّر",
+    "فتُغلق القيمة العليا عند الخروج"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "جوهر الإغلاق أنّه يمسك بالمتغيّر ما دام يحتاجه، حتى بعد أن تعود الدالّة التي أعلنته. فتخيّل دالّة داخلية تُعاد إلى الخارج ثم تُستدعى: لو قرأت من خانة المكدّس التي كانت تحمل المتغيّر، لقرأت ما لا معنى له. فالقيمة العليا تُغلق عند خروج النطاق: تُنقل قيمتها إلى الكائن، فتعيش ما دام الإغلاق حيًّا.",
+   "duration": 28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "crafting-interpreters-closures-p06",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "ما يبقى معك",
+   "title_en": "What stays with you",
+   "title_px": 100,
+   "items": [
+    "الدالّة ثابت وقت التصريف",
+    "والإغلاق كائن يُنشأ وقت التشغيل",
+    "والقيم العليا تُنقل إلى الكومة عند الخروج"
+   ],
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "ما يبقى أنّ الإغلاق ليس ميزة صياغية بل مشكلة عمر: متغيّر يجب أن يعيش أطول من الدالّة التي أعلنته. وحلّها كائن يحمل القيمة، ونقلها من المكدّس إلى الكومة عند خروج النطاق. وبهذا تصير الدالّة المحلّية قيمة كاملة.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "crafting-interpreters-closures-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المتغيّرات المحلّية",
+   "title_en": "Local Variables",
+   "title_px": 96,
+   "byline": "الفصل الثاني والعشرون · المتغيّرات المحلّية",
+   "url": "/book/crafting-interpreters/local-variables/index",
+   "note": "Crafting Interpreters — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية · (CC BY-NC-ND 4.0)",
+   "narration": "ثم نعود إلى المكدّس من أوّله: كيف تُخزَّن المتغيّرات المحلّية، وكيف تُفتح الكتل وتُغلق.",
+   "duration": 12,
+   "reveal_at": "auto"
+  }
+ ]
+}

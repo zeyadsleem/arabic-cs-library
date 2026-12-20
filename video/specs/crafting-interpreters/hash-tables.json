@@ -1,0 +1,184 @@
+{
+ "id": "crafting-interpreters/hash-tables",
+ "book": "crafting-interpreters",
+ "title": "Hash Tables (جداول التجزئة)",
+ "head_left": "Crafting Interpreters (صناعة المفسّرات)",
+ "head_right": "Chapter 30 · Hash Tables (الفصل الثلاثون: جداول التجزئة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 9.0
+ },
+ "provenance": {
+  "page": "content/crafting-interpreters/hash-tables--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "crafting-interpreters-hash-tables-p01",
+   "eyebrow": "Crafting Interpreters",
+   "eyebrow_en": "",
+   "title": "جداول التجزئة",
+   "title_en": "Hash Tables",
+   "title_px": 112,
+   "byline": "الفصل الثلاثون · جداول التجزئة · صناعة المفسّرات",
+   "lede": "اسم في مصفوفة دلاء، ودالة تجزئة، وطريقة للتصادم.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "عامل حشو"
+    },
+    {
+     "value": "1",
+     "label": "معالجة تصادمات"
+    },
+    {
+     "value": "1",
+     "label": "تدويل النصوص"
+    }
+   ],
+   "narration": "جدول التجزئة الكامل أجزاء متحرّكة كثيرة، وسنقدّمها واحدًا واحدًا بحلّ مسألتين بسيطتين. فنتخيّل لغة أسماء متغيّراتها حرف صغير واحد، ثم نسأل كيف نمثّل مجموعة من الأسماء وقيمها بكفاءة. ومن هذا التخيّل يُبنى جدول يربط أيّ مجموعة أسماء بقيمها.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-hash-tables-p02",
+   "kicker": "الدلاء",
+   "kicker_en": "Buckets",
+   "title": "مصفوفة من الدلاء",
+   "title_en": "An array of buckets",
+   "title_px": 100,
+   "items": [
+    "الاسم يُحوَّل إلى رقم",
+    "والرقم يختار خانة في المصفوفة",
+    "والخانة تحمل المدخل"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "الفكرة أن يُحوَّل الاسم إلى رقم، والرقم يختار خانة في مصفوفة، وتلك الخانة تحمل المدخل. فإن كان الاسم حرفًا واحدًا صار الرقم موضعه في الأبجدية، فالوصول مباشر بلا بحث. وبقي أن نتخلّص من القيد: أن يكون الاسم حرفًا واحدًا فقط.",
+   "duration": 23,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-hash-tables-p03",
+   "kicker": "التصادم",
+   "kicker_en": "Collisions",
+   "title": "التصادمات",
+   "title_en": "Collisions",
+   "title_px": 100,
+   "items": [
+    "اسمين قد يقعان في خانة واحدة",
+    "والاحتمال يزيد بسرعة مع المدخلات",
+    "فتُحلّ بالسبر أو بالتسلسل"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "حتى مع عامل حشو منخفض تحدث التصادمات، ورمز مفارقة عيد الميلاد يقول إنّ احتمالها يزيد بسرعة مع عدد المدخلات. وتكبير المصفوفة لتفاديها معركة خاسرة: تخزين مئة عنصر باحتمال تصادم واحد بالمئة يحتاج مئات الآلاف من الخانات. فتُحلّ التصادمات لا تُتفادى، بالسبر أو بالسلسلة.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-hash-tables-p04",
+   "kicker": "الدالة",
+   "kicker_en": "The function",
+   "title": "دوالّ التجزئة",
+   "title_en": "Hash functions",
+   "title_px": 100,
+   "items": [
+    "تأخذ سلسلة بأيّ طول",
+    "وتُخرج رقمًا ثابت الحجم",
+    "يتوقّف على كلّ بتات المدخل"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "للتخلّص من قيد الطول نحتاج دالّة تجزئة: تأخذ كتلة بيانات بأيّ حجم وتُنتج رقمًا ثابت الحجم، تتوقّف قيمته على كلّ بتات المدخل. وصفاتها أن تكون سريعة وأن توزّع المدخلات بانتظام، وأن يتغيّر ناتجها كثيرًا مع تغيّر بسيط في المدخل، وإلّا تجمّعت الأسماء المتشابهة في خانة واحدة.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-hash-tables-p05",
+   "kicker": "الجدول",
+   "kicker_en": "The table",
+   "title": "بناء الجدول",
+   "title_en": "Building the table",
+   "title_px": 100,
+   "items": [
+    "مصفوفة مدخلات وسعة وعدد",
+    "ونسبة العدّ إلى السعة عامل الحشو",
+    "وهي ما يقرّر متى نوسّع"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "الجدول مصفوفة من المدخلات، ومعها سعة المصفوفة وعدد الأزواج المخزّنة. ونسبة العدد إلى السعة هي عامل الحشو، وهي المقياس الذي يقرّر متى نوسّع المصفوفة. فكلّما اقترب العدد من السعة زادت التصادمات، وعند حدّ معيّن نضاعف السعة ونعيد توزيع المدخلات.",
+   "duration": 23,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-hash-tables-p06",
+   "kicker": "التدويل",
+   "kicker_en": "Interning",
+   "title": "تدويل النصوص",
+   "title_en": "String interning",
+   "title_px": 100,
+   "items": [
+    "مقارنة السلاسل بالمؤشّر تفشل",
+    "فسلسلتان متساويتان قد تكونان كائنين",
+    "والتدويل يجعل المتساوي واحدًا"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "الجدول لا يعمل تمامًا قبل التدويل، لأنّ البحث يقارن المفاتيح بالمساواة، والسلسلتان المتساويتان في المحتوى قد تكونان كائنين مختلفين في الذاكرة. فمقارنة المؤشّرات تفشل. والتدويل يحلّ ذلك بأن يُحفظ لكلّ نصّ كائن واحد فقط، فتصير المقارنة مقارنة مؤشّر، ويصير المتساوي واحدًا.",
+   "duration": 24,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "crafting-interpreters-hash-tables-p07",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "ما يبقى معك",
+   "title_en": "What stays with you",
+   "title_px": 100,
+   "items": [
+    "الاسم يُجزّأ إلى رقم يختار خانة",
+    "والتصادم يُحلّ لا يُتفادى",
+    "والتدويل يجعل النصّ المتساوي كائنًا واحدًا"
+   ],
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "ما يبقى أنّ جدول التجزئة مصفوفة دلاء ودالّة تجزئة وسياسة تصادم، وأنّ عامل الحشو هو ما يقود التوسيع. وأنّ تدويل النصوص ليس تحسينًا بل شرطًا لصحّة البحث حين تكون المفاتيح نصوصًا.",
+   "duration": 20,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "crafting-interpreters-hash-tables-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التحسين",
+   "title_en": "Optimization",
+   "title_px": 96,
+   "byline": "الفصل الحادي والثلاثون · التحسين",
+   "url": "/book/crafting-interpreters/optimization/index",
+   "note": "Crafting Interpreters — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية · (CC BY-NC-ND 4.0)",
+   "narration": "ثم نقيس ونحسّن: كيف يُقاس الأداء قبل أن يُحسَّن، وأيّ تحسينين غيّرا الآلة.",
+   "duration": 12,
+   "reveal_at": "auto"
+  }
+ ]
+}

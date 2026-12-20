@@ -1,0 +1,146 @@
+{
+ "id": "crafting-interpreters/local-variables",
+ "book": "crafting-interpreters",
+ "title": "Local Variables (المتغيّرات المحلّية)",
+ "head_left": "Crafting Interpreters (صناعة المفسّرات)",
+ "head_right": "Chapter 22 · Local Variables (الفصل الثاني والعشرون: المتغيّرات المحلّية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 9.0
+ },
+ "provenance": {
+  "page": "content/crafting-interpreters/local-variables--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "crafting-interpreters-local-variables-p01",
+   "eyebrow": "Crafting Interpreters",
+   "eyebrow_en": "",
+   "title": "المتغيّرات المحلّية",
+   "title_en": "Local Variables",
+   "title_px": 112,
+   "byline": "الفصل الثاني والعشرون · المتغيّرات المحلّية · صناعة المفسّرات",
+   "lede": "المكدّس يحمل المتغيّرات، والكتلة تفتح نطاقًا.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "مكدّس خاصّ في clox"
+    },
+    {
+     "value": "1",
+     "label": "كتلة تفتح نطاقًا وتُغلقه"
+    },
+    {
+     "value": "1",
+     "label": "خانة لكلّ متغيّر محلّي"
+    }
+   ],
+   "narration": "لغات مثل C وJava تدير متغيّراتها المحلّية على المكدّس، مستعينة بآليات الشريحة ونظام التشغيل. وذلك أدنى من مستوانا، لكن داخل clox عندنا مكدّس خاصّ نستعمله للمؤقّتات. فلماذا لا نستعمله للمتغيّرات المحلّية أيضًا؟ فيصير لكلّ متغيّر محلّي خانة معروفة في المكدّس.",
+   "duration": 23,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-local-variables-p02",
+   "kicker": "التمثيل",
+   "kicker_en": "Representation",
+   "title": "المتغيّرات على المكدّس",
+   "title_en": "Locals on the stack",
+   "title_px": 100,
+   "items": [
+    "الخانة تُحسب عند التصريف",
+    "فالوصول إزاحة لا بحث بالاسم",
+    "والمكدّس ينمو وينقص مع النطاق"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "المتغيّر المحلّي يعيش في خانة على المكدّس، والمصرّف يحسب خانات المتغيّرات المحلّية وهو يصرّف، فيعرف لكلّ اسم إزاحته. فوقت التشغيل لا بحث بالاسم ولا جدول: تعليمة تقرأ خانة بإزاحة معروفة. والمكدّس ينمو عند دخول نطاق وينقص عند خروجه، فتصير النطاقات ترتيبًا على المكدّس.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-local-variables-p03",
+   "kicker": "الكتل",
+   "kicker_en": "Blocks",
+   "title": "جملة الكتلة",
+   "title_en": "Block statements",
+   "title_px": 100,
+   "items": [
+    "الكتلة قوسان وجمل",
+    "وتفتح نطاقًا جديدًا",
+    "فما يُصرَّح داخلها لا يُرى خارجها"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "قبل أن تكون لنا متغيّرات محلّية نحتاج نطاقات محلّية، وهي تأتي من شيئين: أجسام الدوالّ والكتل. والآن نكتفي بالكتل: قوسان يحيطان بقائمة تصريحات وجمل. والكتلة تفتح نطاقًا جديدًا عند دخولها وتُغلقه عند خروجها، فما يُصرَّح داخلها يختفي بعد القوس الأخير.",
+   "duration": 23,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-local-variables-p04",
+   "kicker": "التصريح",
+   "kicker_en": "Declaring",
+   "title": "تصريح واستعمال",
+   "title_en": "Declaring and using",
+   "title_px": 100,
+   "items": [
+    "المصرّف يعرف التصريح أصلًا",
+    "والجديد أن يربطه بالنطاق",
+    "ثم يقرأ ويكتب بالإزاحة"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "مصرّفنا يدعم بالفعل تصريح المتغيّرات وقراءتها وإسنادها، لكنّه يفترض أنّها كلّها عامّة. فالجديد ليس تحليلًا جديدًا بل ربط دلالة النطاق بالشيفرة القائمة: عند التصريح تُحسب خانة، وعند القراءة أو الإسناد يُبحث عن الاسم في النطاقات المحلّية أوّلًا، فإن لم يوجد ففي العامّة. فيُعاد استعمال الشيفرة القائمة بأقلّ تغيير.",
+   "duration": 27,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "crafting-interpreters-local-variables-p05",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "ما يبقى معك",
+   "title_en": "What stays with you",
+   "title_px": 100,
+   "items": [
+    "المتغيّر المحلّي خانة على المكدّس",
+    "والمصرّف يحسب الإزاحة",
+    "والكتلة تفتح نطاقًا وتُغلقه"
+   ],
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "ما يبقى أنّ المحلّية في clox قرار في المصرّف: هو من يعرف أنّ هذا الاسم في خانة كذا، ووقت التشغيل لا يعرف الأسماء أصلًا. وهذا يجعل المتغيّرات رخيصة وسريعة، ويفتح الطريق إلى الدوالّ التي تحتاج إطارات استدعاء.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "crafting-interpreters-local-variables-p06",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "آلة افتراضية",
+   "title_en": "A Virtual Machine",
+   "title_px": 96,
+   "byline": "الفصل الثالث والعشرون · آلة افتراضية",
+   "url": "/book/crafting-interpreters/a-virtual-machine/index",
+   "note": "Crafting Interpreters — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية · (CC BY-NC-ND 4.0)",
+   "narration": "ثم نبني ما يحمل الشيفرة نفسها: آلة افتراضية تنفّذ تعليمات، ومكدّس قيم بينها.",
+   "duration": 12,
+   "reveal_at": "auto"
+  }
+ ]
+}

@@ -1,0 +1,165 @@
+{
+ "id": "crafting-interpreters/evaluating-expressions",
+ "book": "crafting-interpreters",
+ "title": "Evaluating Expressions (تقييم التعبيرات)",
+ "head_left": "Crafting Interpreters (صناعة المفسّرات)",
+ "head_right": "Chapter 17 · Evaluating Expressions (الفصل السابع عشر: تقييم التعبيرات)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 9.0
+ },
+ "provenance": {
+  "page": "content/crafting-interpreters/evaluating-expressions--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "crafting-interpreters-evaluating-expressions-p01",
+   "eyebrow": "Crafting Interpreters",
+   "eyebrow_en": "",
+   "title": "تقييم التعبيرات",
+   "title_en": "Evaluating Expressions",
+   "title_px": 112,
+   "byline": "الفصل السابع عشر · تقييم التعبيرات · صناعة المفسّرات",
+   "lede": "بين لغة ديناميكية ومفسّر مكتوب بلغة ساكنة جسر.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "نوع واحد يمثّل كلّ قيمة"
+    },
+    {
+     "value": "1",
+     "label": "زيارة لكلّ عقدة"
+    },
+    {
+     "value": "1",
+     "label": "خطأ وقت تشغيل يُبلَّغ"
+    }
+   ],
+   "narration": "في Lox تُنشأ القيم بالحرفيات وتُحسب بالتعبيرات وتُخزَّن في المتغيّرات، ويراها المستخدم كائنات Lox، لكنّها منفَّذة بلغة المفسّر. وهذا الجسر بين تنميط Lox الديناميكي وأنواع Java الساكنة هو أوّل ما يُحلّ: نوع واحد يستطيع أن يحمل أيّ قيمة.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-evaluating-expressions-p02",
+   "kicker": "القيم",
+   "kicker_en": "Values",
+   "title": "نوع واحد يحمل كلّ شيء",
+   "title_en": "One type, any value",
+   "title_px": 100,
+   "items": [
+    "متغيّر Lox قد يحمل أيّ نوع",
+    "وقد يغيّر نوعه بين لحظتين",
+    "فنمثّله بنوع Java الأعمّ"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "متغيّر في Lox قد يحمل قيمة من أيّ نوع، بل قد يحمل أنواعًا مختلفة في نقاط مختلفة من الزمن. فما نوع Java الذي يمثّل ذلك؟ الجواب أن نختار النوع الأعمّ، كائنًا يحمل كلّ شيء، ونترك لأنفسنا أدوات تحويل عند الحاجة. وهذا الجسر هو ما يجعل لغة ساكنة تُنفّذ لغة ديناميكية.",
+   "duration": 28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-evaluating-expressions-p03",
+   "kicker": "التقييم",
+   "kicker_en": "Evaluating",
+   "title": "كلّ عقدة تفسّر نفسها",
+   "title_en": "Each node interprets itself",
+   "title_px": 100,
+   "items": [
+    "شيفرة لكلّ نوع تعبير",
+    "تستقبلها عقدة الشجرة كزائر",
+    "فالمنطق في المفسّر لا في العقدة"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "لكلّ نوع تعبير منطق تقييم خاصّ، فيُكتب في زيارة على العقدة. ويبدو أنيقًا أن تضع في كلّ عقدة دالّة تقول لها فسّري نفسك، لكنّ ذلك يدفع كلّ أنواع المنطق إلى أصناف الشجرة، فتفسد إن أضفت عمليات كثيرة. فالأفضل أن يبقى المنطق في المفسّر، والعقدة تستقبل زائرًا فقط.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-evaluating-expressions-p04",
+   "kicker": "الأخطاء",
+   "kicker_en": "Runtime errors",
+   "title": "أخطاء وقت التشغيل",
+   "title_en": "Runtime errors",
+   "title_px": 100,
+   "items": [
+    "التحويل قد يفشل",
+    "والشيفرة الخاطئة مسؤوليتنا",
+    "فلغة صالحة للاستعمال تُبلّغ وتتابع"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "كلّ موضع يُحوَّل فيه كائن إلى عدد أو نصّ قد يفشل، لأنّ الشيفرة قد تكون خاطئة. ويمكن للغة أن تتجاهل ذلك، كما تفعل C حين تحوّل مؤشّرًا إلى نوع لا يطابق بياناته. لكنّ لغة صالحة للاستعمال مسؤولة عن أن تُبلّغ المستخدم بما جرى، وأن توقفه عند الخطأ بدل أن تمضي في نتيجة بلا معنى.",
+   "duration": 29,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-evaluating-expressions-p05",
+   "kicker": "الواجهة",
+   "kicker_en": "The interface",
+   "title": "واجهة صغيرة",
+   "title_en": "A small interface",
+   "title_px": 100,
+   "items": [
+    "دالة واحدة تقبل شجرة وتُعيد قيمة",
+    "ثم تُحوّل القيمة إلى نصّ للعرض",
+    "والباقي تحت السطح"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "الواجهة العلنية للمفسّر دالّة واحدة: تأخذ شجرة تعبير وتُقيّمها، فإن نجحت أعادت قيمة النتيجة. ثم تُحوّل تلك القيمة إلى نصّ يُعرض على المستخدم. وتحويل القيمة إلى نصّ يقع على الحدّ بين رؤية المستخدم ورؤية البرنامج، فمنه يعرف المستخدم أنّ العدد طُبع عددًا لا كائنًا داخليًّا.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "crafting-interpreters-evaluating-expressions-p06",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "ما يبقى معك",
+   "title_en": "What stays with you",
+   "title_px": 100,
+   "items": [
+    "نوع واحد يمثّل كلّ قيمة Lox",
+    "والزيارة تفصل المنطق عن العقدة",
+    "والأخطاء تُبلَّغ لا تُتجاهل"
+   ],
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "ما يبقى أنّ تنفيذ لغة ديناميكية بلغة ساكنة يبدأ بقرار تمثيل: كائن يحمل كلّ شيء، وتحويلات عند الحدود. وأنّ التقييم زيارات على الشجرة، وأنّ الأخطاء جزء من اللغة لا حادث يُتجاهل.",
+   "duration": 20,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "crafting-interpreters-evaluating-expressions-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "النصوص",
+   "title_en": "Strings",
+   "title_px": 96,
+   "byline": "الفصل الثامن عشر · النصوص",
+   "url": "/book/crafting-interpreters/strings/index",
+   "note": "Crafting Interpreters — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية · (CC BY-NC-ND 4.0)",
+   "narration": "ثم ننتقل إلى clox: كيف تُنفَّذ النصوص ككائنات في الكومة، وكيف تُحرَّر.",
+   "duration": 12,
+   "reveal_at": "auto"
+  }
+ ]
+}

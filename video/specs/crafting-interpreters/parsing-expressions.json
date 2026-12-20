@@ -1,0 +1,165 @@
+{
+ "id": "crafting-interpreters/parsing-expressions",
+ "book": "crafting-interpreters",
+ "title": "Parsing Expressions (تحليل التعبيرات)",
+ "head_left": "Crafting Interpreters (صناعة المفسّرات)",
+ "head_right": "Chapter 16 · Parsing Expressions (الفصل السادس عشر: تحليل التعبيرات)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 9.0
+ },
+ "provenance": {
+  "page": "content/crafting-interpreters/parsing-expressions--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "crafting-interpreters-parsing-expressions-p01",
+   "eyebrow": "Crafting Interpreters",
+   "eyebrow_en": "",
+   "title": "تحليل التعبيرات",
+   "title_en": "Parsing Expressions",
+   "title_px": 112,
+   "byline": "الفصل السادس عشر · تحليل التعبيرات · صناعة المفسّرات",
+   "lede": "من تسلسل رموز إلى شجرة، بقواعد لا تلتبس.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "لعبة عكسية على القواعد"
+    },
+    {
+     "value": "1",
+     "label": "نزول تعاودي"
+    },
+    {
+     "value": "1",
+     "label": "أخطاء تُبلَّغ وتُستأنف"
+    }
+   ],
+   "narration": "في الفصل السابق لعبنا القواعد لنولّد نصوصًا، والمحلّل يلعب اللعبة في الاتجاه المعاكس: يعطى سلسلة رموز فيسندها إلى أطراف القواعد ليعرف أيّ القواعد كان يمكن أن تولّدها. وكلمة يمكن هذه هي موضع الغموض، فقاعدة ملتبسة يمكن أن تولّد النصّ نفسه بطريقين.",
+   "duration": 24,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-parsing-expressions-p02",
+   "kicker": "الغموض",
+   "kicker_en": "Ambiguity",
+   "title": "قواعد تلتبس",
+   "title_en": "Ambiguous grammars",
+   "title_px": 100,
+   "items": [
+    "الغموض يعني أكثر من شجرة للنصّ",
+    "والأسبقية تحلّ الالتباس",
+    "فالقاعدة تُكتب لتقولها صراحة"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "قاعدة ملتبسة تولّد النصّ نفسه بطرق مختلفة، فينتج أكثر من شجرة، ولكلّ شجرة معنى مختلف. وLox تحلّ ذلك بالأسبقية والارتباطية: الضرب قبل الجمع، والجمع من اليسار. والقاعدة التي نكتبها تجعل هذا الترتيب صريحًا في بنية القواعد، فلا يبقى للمحلّل خيار.",
+   "duration": 23,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-parsing-expressions-p03",
+   "kicker": "النزول",
+   "kicker_en": "Recursive descent",
+   "title": "التحليل النازل التعاودي",
+   "title_en": "Recursive descent",
+   "title_px": 100,
+   "items": [
+    "دالة لكلّ قاعدة في القواعد",
+    "تنادي دوالّ القواعد الأبسط",
+    "فالتعاود يتبع شكل القاعدة"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "تقنيات التحليل كثيرة وأسماؤها تركيبات من حروف، وللمفسّر الأول تكفي واحدة: التحليل النازل التعاودي. فلكلّ قاعدة دالة، والدالّة تنادي دوالّ القواعد الأبسط منها. والتعاود في الشيفرة يتبع التعاود في القاعدة، فيصير المحلّل صورةً من القواعد تقريبًا، وهذا ما يجعله سهل القراءة والتصحيح.",
+   "duration": 24,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-parsing-expressions-p04",
+   "kicker": "الأخطاء",
+   "kicker_en": "Errors",
+   "title": "للمحلّل وظيفتان",
+   "title_en": "Two jobs",
+   "title_px": 100,
+   "items": [
+    "أن يبني شجرة لمدخل صالح",
+    "وأن يكتشف الخطأ ويخبر به",
+    "فالمحرّرات تحلّل شيفرة ناقصة دائمًا"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "للمحلّل وظيفتان لا واحدة: أن يبني شجرة لمدخل صالح، وأن يكتشف الخطأ ويخبر المستخدم به. والثانية ليست ثانوية: المحرّرات الحديثة تعيد تحليل الشيفرة باستمرار، وغالبًا بينما يكتبها المستخدم، فتجد شيفرة ناقصة أو خاطئة نصف خطأ طوال الوقت. ولغة لا تُخبر عن الخطأ بوضوح لغة متعبة.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-parsing-expressions-p05",
+   "kicker": "الاستئناف",
+   "kicker_en": "Recovery",
+   "title": "أبلغ ثم تابع",
+   "title_en": "Report and continue",
+   "title_px": 100,
+   "items": [
+    "التوقّف عند أوّل خطأ يخفي البقية",
+    "فنُبلغ ونستأنف التحليل",
+    "ونحرص ألّا تدور الحلقة بلا نهاية"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "التوقّف عند أوّل خطأ يخفي على المستخدم بقيّة الأخطاء، فيُصلح واحدًا ثم يجد آخر. فالمحلّل يُبلغ ثم يستأنف: يتخلّى عن بعض الرموز حتى يجد موضعًا يمكن أن يبدأ منه من جديد. والحرص الأهمّ أن يتقدّم دائمًا، فإن لم يتقدّم فقد يدور في حلقة بلا نهاية.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "crafting-interpreters-parsing-expressions-p06",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "ما يبقى معك",
+   "title_en": "What stays with you",
+   "title_px": 100,
+   "items": [
+    "القاعدة الملتبسة تعطي أكثر من شجرة",
+    "فالأسبقية تُكتب في القواعد",
+    "والمحلّل النازل التعاودي صورة من القواعد"
+   ],
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "ما يبقى أنّ التحليل قرارات: أسبقية تُكتب صراحة، ودالّة لكلّ قاعدة، وأخطاء تُبلَّغ وتُستأنف بلا دوران. والمحلّل الذي يقرأ كصورته من القواعد أسهل ما تُصحّح فيه خطأ، لأنّ الخطأ يكون في القاعدة أو في مقابلها لا في مكان مجهول.",
+   "duration": 23,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "crafting-interpreters-parsing-expressions-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تقييم التعبيرات",
+   "title_en": "Evaluating Expressions",
+   "title_px": 96,
+   "byline": "الفصل السابع عشر · تقييم التعبيرات",
+   "url": "/book/crafting-interpreters/evaluating-expressions/index",
+   "note": "Crafting Interpreters — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية · (CC BY-NC-ND 4.0)",
+   "narration": "ثم ننفّذ ما بنيناه: كيف تُقيَّم شجرة التعبيرات، وكيف تُعامَل القيم وقت التشغيل.",
+   "duration": 12,
+   "reveal_at": "auto"
+  }
+ ]
+}

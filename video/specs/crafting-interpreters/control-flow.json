@@ -1,0 +1,184 @@
+{
+ "id": "crafting-interpreters/control-flow",
+ "book": "crafting-interpreters",
+ "title": "Control Flow (التحكّم في المسار)",
+ "head_left": "Crafting Interpreters (صناعة المفسّرات)",
+ "head_right": "Chapter 15 · Control Flow (الفصل الخامس عشر: التحكّم في المسار)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 9.0
+ },
+ "provenance": {
+  "page": "content/crafting-interpreters/control-flow--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "crafting-interpreters-control-flow-p01",
+   "eyebrow": "Crafting Interpreters",
+   "eyebrow_en": "",
+   "title": "التحكّم في المسار",
+   "title_en": "Control Flow",
+   "title_px": 112,
+   "byline": "الفصل الخامس عشر · التحكّم في المسار · صناعة المفسّرات",
+   "lede": "قفز إلى الأمام، وقفز إلى الخلف، وهذا كلّ شيء.",
+   "stats": [
+    {
+     "value": "2",
+     "label": "نوعان: تفرّع وتكرار"
+    },
+    {
+     "value": "2",
+     "label": "عاملان قصيران: and و or"
+    },
+    {
+     "value": "2",
+     "label": "حلقتان: while و for"
+    }
+   ],
+   "narration": "التحكّم في المسار نوعان: تفرّع لا ينفّذ جزءًا من الشيفرة، وهو قفز إلى الأمام فوق منطقة، وتكرار ينفّذ قطعة أكثر من مرّة، وهو قفز إلى الخلف حتى يتغيّر شيء. وقبل ذلك كانت الرياضيات قد أثبتت أنّ بهذين القفزين وحدهما تستطيع أن تحسب كلّ ما يُحسب.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-control-flow-p02",
+   "kicker": "الأساس",
+   "kicker_en": "The basis",
+   "title": "آلات تورنغ",
+   "title_en": "Turing machines",
+   "title_px": 100,
+   "items": [
+    "أزمة في أساس الرياضيات",
+    "فأعيد بناؤه من بديهيات",
+    "وظهرت آلة بسيطة تحسب كلّ شيء"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "في أوّل القرن الماضي تعثّر الرياضيون في تناقضات دفعتهم إلى إعادة بناء الرياضيات من بديهيات. ومن هذا العمل ظهرت آلة بسيطة جدًا: شريط وخلايا ورأس يقرأ ويكتب ويتحرّك. وأثبتوا أنّ هذه الآلة تستطيع أن تحسب كلّ ما يمكن حسابه، فصار التكرار والشرط كافيين لبناء لغة كاملة.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-control-flow-p03",
+   "kicker": "الشرط",
+   "kicker_en": "Branching",
+   "title": "التنفيذ الشرطي",
+   "title_en": "Conditional execution",
+   "title_px": 100,
+   "items": [
+    "التفرّع يقفز فوق شيفرة",
+    "والحلقة تقفز إلى الخلف",
+    "وكلاهما قرار في مسار التنفيذ"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "التفرّع يُستعمل لعدم تنفيذ جزء من الشيفرة، ويمكن أن تفكّر فيه أمرًا بأنك تقفز إلى الأمام فوق منطقة. والحلقة تنفّذ قطعة أكثر من مرّة، فهي قفز إلى الخلف حتى يتغيّر شيء. والاثنان قرار في المسار لا في القيم، ولهذا يُنفَّذان بتعليمات قفز لا بتعبيرات.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-control-flow-p04",
+   "kicker": "المنطق",
+   "kicker_en": "Logical",
+   "title": "and و or قصيران",
+   "title_en": "Short-circuit",
+   "title_px": 100,
+   "items": [
+    "العاملان المنطقيان ليسا كسائر العوامل",
+    "فإن عُرفت النتيجة لا يُقيَّم الثاني",
+    "فالآثار الجانبية تتوقّف عند الحاجة"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "العاملان المنطقيان and و or ليسا كالعوامل الثنائية الأخرى، لأنّهما يُقيَّمان تقييمًا قصيرًا: إن عُرفت نتيجة التعبير من المعامَل الأيسر، لم يُقيَّم الأيمن أصلًا. فتعبير مثل خطأ ونداء دالّة لا ينادي الدالّة. وهذا يعني أنّ الآثار الجانبية تتوقّف عند الحاجة، وأنّ هذين العاملين بانيا تحكّم في المسار لا حسابًا.",
+   "duration": 27,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-control-flow-p05",
+   "kicker": "while",
+   "kicker_en": "while",
+   "title": "حلقة while",
+   "title_en": "The while loop",
+   "title_px": 100,
+   "items": [
+    "كلمة while ثم شرط بين قوسين",
+    "ثم جملة هي الجسم",
+    "وتُترجم إلى قفزة شرطية إلى الخلف"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "حلقة while أبسط الحلقتين: كلمة while، ثم تعبير شرط بين قوسين، ثم جملة هي الجسم. وقواعدها كما في C. ووقت التنفيذ تُترجم إلى قفزة شرطية إلى الخلف: يُقيَّم الشرط، فإن صحّ نُفّذ الجسم وعاد التنفيذ إلى الشرط، وإن لم يصحّ مضى إلى ما بعد الحلقة.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-control-flow-p06",
+   "kicker": "for",
+   "kicker_en": "for",
+   "title": "حلقة for",
+   "title_en": "The for loop",
+   "title_px": 100,
+   "items": [
+    "التهيئة والشرط والزيادة في سطر",
+    "وهي سكر نحوي فوق while",
+    "لكنّها تُقرأ أسرع"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "آخر باني تحكّم في المسار حلقة for بنمط C: تهيئة، ثم شرط، ثم خطوة زيادة، ثم جسم. وهي ليست قوّة جديدة في اللغة، بل سكر نحوي فوق while: كلّ ما تكتبه بها يمكن أن يُكتب بحلقة while وكتلة. لكنّها تجمع ثلاثة أجزاء في سطر واحد، فتقرأها العين أسرع.",
+   "duration": 27,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "crafting-interpreters-control-flow-p07",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "ما يبقى معك",
+   "title_en": "What stays with you",
+   "title_px": 100,
+   "items": [
+    "التفرّع قفز إلى الأمام، والتكرار قفز إلى الخلف",
+    "and و or يقفزان بحسب القيمة",
+    "for سكر فوق while"
+   ],
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "ما يبقى أنّ كلّ تحكّم في المسار قفز: إلى الأمام لتخطّي شيفرة، وإلى الخلف لتكرارها، وبحسب قيمة في العاملين المنطقيين. وأنّ ما يبدو صياغة غنيّة هو في الغالب سكر نحوي فوق هذين القفزين.",
+   "duration": 20,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "crafting-interpreters-control-flow-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تحليل التعبيرات",
+   "title_en": "Parsing Expressions",
+   "title_px": 96,
+   "byline": "الفصل السادس عشر · تحليل التعبيرات",
+   "url": "/book/crafting-interpreters/parsing-expressions/index",
+   "note": "Crafting Interpreters — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية · (CC BY-NC-ND 4.0)",
+   "narration": "ثم ننتقل إلى المحلّل: كيف تُقرأ التعبيرات التي تتداخل، وكيف تُحلّ الأسبقية بين عواملها.",
+   "duration": 12,
+   "reveal_at": "auto"
+  }
+ ]
+}

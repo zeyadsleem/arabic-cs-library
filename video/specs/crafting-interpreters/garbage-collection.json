@@ -1,0 +1,184 @@
+{
+ "id": "crafting-interpreters/garbage-collection",
+ "book": "crafting-interpreters",
+ "title": "Garbage Collection (جمع النفايات)",
+ "head_left": "Crafting Interpreters (صناعة المفسّرات)",
+ "head_right": "Chapter 32 · Garbage Collection (الفصل الثاني والثلاثون: جمع النفايات)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 9.0
+ },
+ "provenance": {
+  "page": "content/crafting-interpreters/garbage-collection--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "crafting-interpreters-garbage-collection-p01",
+   "eyebrow": "Crafting Interpreters",
+   "eyebrow_en": "",
+   "title": "جمع القمامة",
+   "title_en": "Garbage Collection",
+   "title_px": 112,
+   "byline": "الفصل الثاني والثلاثون · جمع النفايات · صناعة المفسّرات",
+   "lede": "كيف تعرف الآلة أيّ ذاكرة لن تُقرأ بعد الآن؟",
+   "stats": [
+    {
+     "value": "1",
+     "label": "تقدير محافظ"
+    },
+    {
+     "value": "2",
+     "label": "مرحلتان: تحديد وتسوية"
+    },
+    {
+     "value": "1",
+     "label": "متى يُجمع"
+    }
+   ],
+   "narration": "سؤال مفاجئ الصعوبة: كيف تُخبر الآلة أيّ ذاكرة غير مطلوبة؟ الذاكرة لا تُطلب إلّا إذا قُرئت في المستقبل، والتنفيذ لا يستطيع السفر إلى المستقبل. فبدلًا من ذلك تتّخذ اللغة تقديرًا محافظًا: تعتبر قطعة الذاكرة مستعملة إذا كان هناك أيّ احتمال أن يُقرأ منها، وتحرّر ما لا يمكن الوصول إليه.",
+   "duration": 27,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-garbage-collection-p02",
+   "kicker": "الوصول",
+   "kicker_en": "Reachability",
+   "title": "إمكانية الوصول",
+   "title_en": "Reachability",
+   "title_px": 100,
+   "items": [
+    "ما لا يمكن الوصول إليه لا يُقرأ",
+    "فالجذور هي المكدّس والمتغيّرات",
+    "وكلّ ما يصل إليه المرء منها حيّ"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "القرار المحافظ يبدأ من الجذور: المتغيّرات المحلّية والقيم المؤقّتة الجالسة في مكدّس الآلة نفسها، ثم كلّ كائن يصل إليه المرء من جذر عبر سلسلة إشارات. فما لا يمكن الوصول إليه من أيّ جذر لا يستطيع البرنامج أن يقرأه، فهو نفاية بلا حاجة إلى معرفة المستقبل.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-garbage-collection-p03",
+   "kicker": "المرحلتان",
+   "kicker_en": "Two phases",
+   "title": "تحديد ثم تسوية",
+   "title_en": "Mark then sweep",
+   "title_px": 100,
+   "items": [
+    "التحديد يمشي على الجذور والإشارات",
+    "ويسوّد ما يصل إليه",
+    "والتسوية تُحرّر ما بقي أبيض"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "أوّل لغة مُدارة كانت Lisp، وقد اختار صاحبها جمع القمامة على الإدارة اليدوية وعدّ المراجع: حين ينفد البرنامج من الذاكرة يعود ويجد تخزينًا غير مستعمل يستعيده. والطريقة الكلاسيكية مرحلتان: تحديد يمشي من الجذور على الإشارات ويسوّد كلّ ما يصل إليه، ثم تسوية تمرّ على الكومة وتحرّر ما بقي أبيض.",
+   "duration": 27,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-garbage-collection-p04",
+   "kicker": "التتبّع",
+   "kicker_en": "Tracing",
+   "title": "تتبّع الإشارات",
+   "title_en": "Tracing references",
+   "title_px": 100,
+   "items": [
+    "الكائنات موزّعة كنجوم",
+    "والإشارات بينها وصلات",
+    "فالتحديد يعبر ذلك الرسم"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "الكائنات موزّعة عبر الكومة كنجوم في سماء حالكة، والإشارة من كائن إلى آخر وصلة، وتلك الأبراج هي الرسم الذي تعبره مرحلة التحديد. فبعد تحديد الجذور، يعبر الجامع إشارات كلّ كائن موسوم: جدول ثوابت الدالّة، وقيم الإغلاق العليا، وحقول النسخ. وكلّ ما يصل إليه يُوسم ويُضاف إلى قائمة العبور.",
+   "duration": 27,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-garbage-collection-p05",
+   "kicker": "المتى",
+   "kicker_en": "When",
+   "title": "متى نجمع",
+   "title_en": "When to collect",
+   "title_px": 100,
+   "items": [
+    "الجمع عند كلّ تخصيص مكلف",
+    "وتركه طويلًا يكدّس النفايات",
+    "فالقرار مقايضة بين إنتاجية وكمون"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "لدينا جامع يعمل، لكن متى يُستدعى؟ جمعه عند كلّ تخصيص يستهلك الوقت في عمل متكرّر، وتركه طويلًا يكدّس النفايات حتى تصير الكومة ثقيلة. والأدبيات لا تعطي جوابًا حاسمًا، فالقرار مقايضة بين الإنتاجية والكمون، ويُبنى على حجم الكومة ونسبة النموّ.",
+   "duration": 23,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-garbage-collection-p06",
+   "kicker": "الأخطاء",
+   "kicker_en": "Bugs",
+   "title": "أخطاء جمع القمامة",
+   "title_en": "GC bugs",
+   "title_px": 100,
+   "items": [
+    "أقبح ما في البقايا اللافقارية",
+    "كائن يُحرَّر وهو حيّ",
+    "أو جذر لا يُرى فيُحرَّر"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "لو كان هذا كتابًا دراسيًّا نموذجيًّا لانتهينا، لكنّ الواقع المؤلم أنّ أخطاء جمع القمامة من أقبح ما يوجد: كائن ما زال حيًّا يُحرَّر فيفسد البرنامج، أو جذر لا يراه الجامع فيُحرَّر ما يصل إليه. ولهذا يحتاج الجامع إلى عَلَم اختبار إجهاد يستدعيه في كلّ لحظة، وإلى تدقيق لكلّ جذر.",
+   "duration": 27,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "crafting-interpreters-garbage-collection-p07",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "ما يبقى معك",
+   "title_en": "What stays with you",
+   "title_px": 100,
+   "items": [
+    "ما لا يُوصل إليه لا يُقرأ فهو نفاية",
+    "والتحديد يوسم والتسوية تحرّر",
+    "ومتى تجمع مقايضة لا جواب حاسم"
+   ],
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "ما يبقى أنّ جمع القمامة قرار محافظ: يحرّر ما يتأكّد أنّه لا يُقرأ، ولا يعرف المستقبل. وأنّ المرحلتين بسيطتان في الفكرة، وأنّ متى تُستدعى مسألة قياس، وأنّ أخطاءه من النوع الذي يجب أن يُختبر بالاستدعاء في كلّ لحظة لا أن يُفترض.",
+   "duration": 24,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "crafting-interpreters-garbage-collection-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الملحق الأول",
+   "title_en": "Appendix I: Lox Grammar",
+   "title_px": 96,
+   "byline": "الملحق الأول",
+   "url": "/book/crafting-interpreters/appendix-i/index",
+   "note": "Crafting Interpreters — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية · (CC BY-NC-ND 4.0)",
+   "narration": "ثم نغلق اللغة بقواعدها: ملحق كامل بصياغة Lox وقواعدها المعجمية.",
+   "duration": 11,
+   "reveal_at": "auto"
+  }
+ ]
+}

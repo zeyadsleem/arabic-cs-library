@@ -1,0 +1,165 @@
+{
+ "id": "crafting-interpreters/compiling-expressions",
+ "book": "crafting-interpreters",
+ "title": "Compiling Expressions (ترجمة التعبيرات)",
+ "head_left": "Crafting Interpreters (صناعة المفسّرات)",
+ "head_right": "Chapter 24 · Compiling Expressions (الفصل الرابع والعشرون: ترجمة التعبيرات)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 9.0
+ },
+ "provenance": {
+  "page": "content/crafting-interpreters/compiling-expressions--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "crafting-interpreters-compiling-expressions-p01",
+   "eyebrow": "Crafting Interpreters",
+   "eyebrow_en": "",
+   "title": "تصريف التعبيرات",
+   "title_en": "Compiling Expressions",
+   "title_px": 112,
+   "byline": "الفصل الرابع والعشرون · ترجمة التعبيرات · صناعة المفسّرات",
+   "lede": "مصرّف بتمريرة واحدة: يقرأ رمزًا ويُصدر تعليمة.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "تمريرة واحدة"
+    },
+    {
+     "value": "1",
+     "label": "جدول أسبقيات"
+    },
+    {
+     "value": "1",
+     "label": "بايت بعد بايت"
+    }
+   ],
+   "narration": "للمصرّف عملان: أن يفهم شيفرة المستخدم، وأن يُخرج تعليمات تُنتج الدلالة نفسها. وكثير من اللغات تفصل العملين في تمريرتين: محلّل يبني شجرة، ثم مولّد يمشي عليها. أمّا clox فتصرّف في تمريرة واحدة، تُصدر التعليمات بينما تقرأ الرموز، بلا شجرة تُبنى في الوسط.",
+   "duration": 24,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-compiling-expressions-p02",
+   "kicker": "التمريرة",
+   "kicker_en": "One pass",
+   "title": "تمريرة واحدة",
+   "title_en": "A single pass",
+   "title_px": 100,
+   "items": [
+    "لا شجرة في الوسط",
+    "فالتعليمات تُصدر أثناء القراءة",
+    "والذاكرة والوقت يُوفَّران"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "الفصل بين التحليل والتوليد يشتري وضوحًا: الشجرة تجعل كلّ شيء مرئيًّا. لكنّه يكلّف ذاكرة ووقتًا. والتصريف بتمريرة واحدة يُصدر التعليمات بينما يقرأ الرموز، فلا شجرة تُبنى ولا تُخزَّن. وهو ممكن هنا لأنّ صياغة التعبيرات لا تحتاج أن ترى ما بعد الرمز الحالي إلّا رمزًا واحدًا.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-compiling-expressions-p03",
+   "kicker": "الرموز",
+   "kicker_en": "Tokens",
+   "title": "قراءة الرموز",
+   "title_en": "Reading tokens",
+   "title_px": 100,
+   "items": [
+    "دالّة تتقدّم في التدفّق",
+    "وتحفظ السابق والحالي",
+    "فتُطابق ثم تستهلك"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "نصف المصرّف الأمامي دالّة تتقدّم خطوة في تدفّق الرموز: تطلب الرمز التالي من المحلّل المعجمي وتحفظه، وقبل ذلك تحفظ الرمز الحالي في موضع السابق. وحفظ السابق هو ما يسمح بقراءة اللمحة بعد المطابقة، وهي ما تحتاجه القواعد لتقرّر أيّ إنتاج تسلك.",
+   "duration": 24,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-compiling-expressions-p04",
+   "kicker": "الإصدار",
+   "kicker_en": "Emitting",
+   "title": "إصدار بايت",
+   "title_en": "Emitting a byte",
+   "title_px": 100,
+   "items": [
+    "دالّة تلحق بايتًا بالقطعة",
+    "وقد يكون تعليمة أو معاملًا",
+    "ومعها رقم السطر للأخطاء"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "الخطوة التالية بعد الفهم أن تُترجم إلى تعليمات، وتبدأ بأصغر خطوة: إلحاق بايت واحد بالقطعة. وقد يكون البايت تعليمة أو معاملًا لتعليمة. ومع كلّ بايت تُرسل معلومات سطر الرمز السابق، حتى تُربط أخطاء وقت التشغيل بالسطر الذي جاءت منه. ومن دالّة بهذه البساطة ستمرّ كلّ التعليمات.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-compiling-expressions-p05",
+   "kicker": "الأسبقية",
+   "kicker_en": "Precedence",
+   "title": "جدول الأسبقيات",
+   "title_en": "The precedence table",
+   "title_px": 100,
+   "items": [
+    "لكلّ عامل مستوى",
+    "والمصرّف يصعد وينزل فيه",
+    "فالضرب يُصدر قبل الجمع"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "لكي تُصدر التعبيرات تعليماتها بالترتيب الصحيح، يحتاج المصرّف جدول أسبقيات: لكلّ عامل مستوى، ولكلّ مستوى دالّة تحلّل تعبيراته. فينزل المصرّف إلى أدنى مستوى ثم يصعد، فيصير الضرب داخل الجمع، ويُصدر تعليمة الجمع بعد أن يكون الطرفان قد حُسبا. وهذا هو ما يعطي التعبير معناه لا شكله.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "crafting-interpreters-compiling-expressions-p06",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "ما يبقى معك",
+   "title_en": "What stays with you",
+   "title_px": 100,
+   "items": [
+    "تمريرة واحدة تُصدر بينما تقرأ",
+    "والتقدّم يحفظ السابق والحالي",
+    "وجدول الأسبقيات يرتّب التعليمات"
+   ],
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "ما يبقى أنّ المصرّف هنا لا يبني شيئًا في الوسط: يقرأ رمزًا، ويُصدر بايتًا، ويستعين بجدول أسبقيات ليقرّر أيّ تعليمة الآن. وأنّ كلّ ما تعلّمته عن التحليل في jlox يعود هنا بلا شجرة، لأنّ اللغة نفسها تسمح بذلك.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "crafting-interpreters-compiling-expressions-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "آلة افتراضية لشيفرة البايت",
+   "title_en": "A Bytecode Virtual Machine",
+   "title_px": 96,
+   "byline": "الفصل الخامس والعشرون · آلة افتراضية لشيفرة البايت",
+   "url": "/book/crafting-interpreters/a-bytecode-virtual-machine/index",
+   "note": "Crafting Interpreters — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية · (CC BY-NC-ND 4.0)",
+   "narration": "ثم نكمل الآلة: كتل البايت-كود، وكيف تُخزَّن التعليمات وتُقرأ.",
+   "duration": 10,
+   "reveal_at": "auto"
+  }
+ ]
+}

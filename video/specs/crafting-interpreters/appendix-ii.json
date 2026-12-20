@@ -1,0 +1,127 @@
+{
+ "id": "crafting-interpreters/appendix-ii",
+ "book": "crafting-interpreters",
+ "title": "Appendix II: Generated Syntax Tree Classes (الملحق الثاني)",
+ "head_left": "Crafting Interpreters (صناعة المفسّرات)",
+ "head_right": "Appendix II: Generated Syntax Tree Classes (الملحق الثاني)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 9.0
+ },
+ "provenance": {
+  "page": "content/crafting-interpreters/appendix-ii--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "crafting-interpreters-appendix-ii-p01",
+   "eyebrow": "Crafting Interpreters",
+   "eyebrow_en": "",
+   "title": "الملحق الثاني",
+   "title_en": "Appendix II: Generated Syntax Tree Classes",
+   "title_px": 112,
+   "byline": "الملحق الثاني · صناعة المفسّرات",
+   "lede": "أصناف الشجرة كاملة، كما يولّدها الكتاب.",
+   "stats": [
+    {
+     "value": "2",
+     "label": "عائلتان: تعبيرات وجمل"
+    },
+    {
+     "value": "1",
+     "label": "واجهة زائر واحدة"
+    },
+    {
+     "value": "1",
+     "label": "مرجع لا كود يدوي"
+    }
+   ],
+   "narration": "هذا ملحق مرجعي آخر: أصناف شجرة التحليل المجرّد التي يستعملها jlox، كما يعرضها الكتاب. وهي عائلتان مستقلّتان: التعبيرات والجمل، ولكلّ عائلة صنف رئيسي يعرّف واجهة الزائر وأصنافًا فرعية لكلّ نوع.",
+   "duration": 19,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-appendix-ii-p02",
+   "kicker": "التعبيرات",
+   "kicker_en": "Expressions",
+   "title": "أصناف التعبيرات",
+   "title_en": "Expression classes",
+   "title_px": 100,
+   "items": [
+    "صنف رئيسي يعرّف واجهة الزائر",
+    "وأصناف متداخلة لكلّ نوع",
+    "كالإسناد والثنائي والنداء"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "التعبيرات أوّل عُقد الشجرة، وقد قُدّمت في فصل تمثيل الشيفرة. ويعرّف الصنف الرئيسي واجهة الزائر التي تُستخدم للتوجيه نحو أنواع التعبيرات المحدّدة، ويحتوي الأصناف الفرعية كأصناف متداخلة: الإسناد، والثنائي، والنداء، والتجميع، والحرفي، والمنطقي، والوحيد، والمتغيّر، وهذا. ولماذا متداخلة؟ ليقرأ القارئ كلّ أنواع التعبير في موضع واحد.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-appendix-ii-p03",
+   "kicker": "الجمل",
+   "kicker_en": "Statements",
+   "title": "أصناف الجمل",
+   "title_en": "Statement classes",
+   "title_px": 100,
+   "items": [
+    "تسلسل ثانٍ مستقلّ عن التعبيرات",
+    "الكتلة والصنف والدالّة",
+    "وكلّها تُزار بالواجهة نفسها"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "الجمل تسلسل ثانٍ من عُقد الشجرة مستقلّ عن التعبيرات، وقد أُضيف أوّلها في فصل الجمل والحالة. وفيه الكتلة التي تعرّف نطاقًا، والصنف والدالّة والمتغيّر، وجمل التحكّم والطباعة والإرجاع. ولأنّ العائلتين تُزاران بالواجهة نفسها، يبقى المفسّر قادرًا على المرور على الشجرة كلّها بزيارة واحدة.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "crafting-interpreters-appendix-ii-p04",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "ما يبقى معك",
+   "title_en": "What stays with you",
+   "title_px": 100,
+   "items": [
+    "التعبيرات عائلة والجمل عائلة",
+    "وكلّ نوع صنف فرعي متداخل",
+    "والزائر واحد يعرف الجميع"
+   ],
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "ما يبقى أنّ الشجرة بنية صغيرة الحجم كثيرة الأنواع، وأنّ هذا الملحق هو خريطتها: صنف رئيسي لكلّ عائلة، وصنف فرعي لكلّ نوع، وواجهة زائر تربطها بالمفسّر. ومنه تعرف أيّ عقدة تحتاج زيارة جديدة إن أضفت نوعًا.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "crafting-interpreters-appendix-ii-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أتممت الكتاب",
+   "title_en": "You finished the book",
+   "title_px": 96,
+   "byline": "صناعة المفسّرات",
+   "url": "/book/crafting-interpreters/",
+   "note": "Crafting Interpreters — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية · (CC BY-NC-ND 4.0)",
+   "narration": "هنا ينتهي الكتاب: لغتان من التنفيذ، ومرجعان، وطريق تعلّم واحد.",
+   "duration": 11,
+   "reveal_at": "auto"
+  }
+ ]
+}

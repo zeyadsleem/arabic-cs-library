@@ -1,0 +1,184 @@
+{
+ "id": "crafting-interpreters/methods-and-initializers",
+ "book": "crafting-interpreters",
+ "title": "Methods and Initializers (الطرق والمُهيّئات)",
+ "head_left": "Crafting Interpreters (صناعة المفسّرات)",
+ "head_right": "Chapter 12 · Methods and Initializers (الفصل الثاني عشر: الطرق والمُهيّئات)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 9.0
+ },
+ "provenance": {
+  "page": "content/crafting-interpreters/methods-and-initializers--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "crafting-interpreters-methods-and-initializers-p01",
+   "eyebrow": "Crafting Interpreters",
+   "eyebrow_en": "",
+   "title": "الطرق والمُهيّئات",
+   "title_en": "Methods and Initializers",
+   "title_px": 112,
+   "byline": "الفصل الثاني عشر · الطرق والمُهيّئات · صناعة المفسّرات",
+   "lede": "طريقة تُربط بنسختها، ومُهيّئ يبدأ الكائن.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "جدول طرق لكلّ صنف"
+    },
+    {
+     "value": "1",
+     "label": "دالّة مربوطة"
+    },
+    {
+     "value": "1",
+     "label": "this داخل الجسم"
+    }
+   ],
+   "narration": "لا يمكن تحسين استدعاء الطرق قبل أن توجد طرق تُستدعى، ولا استدعاء طرق قبل أن توجد طرق تُعلَن. فنبدأ بالإعلانات: جدول طرق في كلّ صنف، ثم نصل إلى الطريقة عبر النقطة، ثم نربطها بنسختها لتصل إلى this، ثم نضمن أنّ الكائن يبدأ في حالة صالحة.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-methods-and-initializers-p02",
+   "kicker": "الإعلان",
+   "kicker_en": "Declaring",
+   "title": "تمثيل الطرق",
+   "title_en": "Representing methods",
+   "title_px": 100,
+   "items": [
+    "جدول تجزئة في كلّ صنف",
+    "مفاتيحه أسماء الطرق",
+    "وقيمه أجسامها"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "نبدأ من نموذج الكائن هذه المرّة لا من المصرّف. فتمثيل الطرق في clox يشبه ما كان في jlox: كلّ صنف يخزّن جدول تجزئة للطرق، مفاتيحه أسماء الطرق، وكلّ قيمة فيه جسم الطريقة. وعند التصريف، تُخزَّن كلّ طريقة في ذلك الجدول باسمها، فلا يحتاج استدعاء الطريقة بحثًا في الشجرة.",
+   "duration": 27,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-methods-and-initializers-p03",
+   "kicker": "المرجع",
+   "kicker_en": "Reference",
+   "title": "الطريقة كائن مستقلّ",
+   "title_en": "A method is a value",
+   "title_px": 100,
+   "items": [
+    "الوصول والاستدعاء خطوتان منفصلتان",
+    "فالمستخدم يستطيع فصلهما",
+    "فتُعاد دالّة مربوطة بالنسخة"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "في معظم الشيفرة يُنفَّذ الوصول إلى الطريقة ثم استدعاؤها فورًا، لكنّ اللغتين تفصلان الخطوتين، والمستخدم يستطيع أن يأخذ الطريقة في متغيّر ثم يستدعيها بعد ذلك. فإذا أخذها، يجب أن تُعاد دالّة تحمل نسختها معها، وإلّا ضاع المستقبِل الذي ستُستدعى عليه.",
+   "duration": 23,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-methods-and-initializers-p04",
+   "kicker": "النسخة",
+   "kicker_en": "This",
+   "title": "this",
+   "title_en": "this",
+   "title_px": 100,
+   "items": [
+    "الجسم يحتاج اسمًا للمستقبِل",
+    "this رمز مميّز يعرفه المحلّل",
+    "فيسكن في نطاق محلّي حول الجسم"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "السبب في احتفاظ الطريقة المربوطة بنسختها أن يتيسّر الوصول إليها داخل جسم الطريقة. وLox تكشف المستقبِل عبر تعبير this، والمحلّل المعجمي يعرف this كرمز خاصّ أصلًا، فيبقى توصيله في جدول التحليل. ثم يُعرَّف هذا الاسم في نطاق محلّي حول جسم الطريقة، فيصل إليه كلّ تعبير داخلها.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-methods-and-initializers-p05",
+   "kicker": "البداية",
+   "kicker_en": "Initializers",
+   "title": "مُهيّئات النسخ",
+   "title_en": "Instance initializers",
+   "title_px": 100,
+   "items": [
+    "الطرق تضمن الحالة بعد الإنشاء",
+    "لكنّ لحظة الإنشاء أوّلًا",
+    "فمُهيّئ يجرى عند إنشاء النسخة"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "ربط الحالة بالسلوك يضمن بقاء الكائن في حالة صالحة، لأنّ الطريق الوحيد إلى حالته يمرّ بطرقه. لكنّ ذلك يفترض أنّ الكائن في حالة سليمة من البداية. فماذا عن لحظة الإنشاء؟ لذلك يُجرى مُهيّئ تلقائيًا عند إنشاء النسخة، فيضع الحقول الأولى قبل أن يراها أحد.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-methods-and-initializers-p06",
+   "kicker": "السرعة",
+   "kicker_en": "Speed",
+   "title": "استدعاءات محسَّنة",
+   "title_en": "Optimized invocations",
+   "title_px": 100,
+   "items": [
+    "الآلة تنفّذ الدلالة صحيحة",
+    "لكنّ استدعاء الطرق بطيء",
+    "فنضيف تعليمة تقوم بالخطوتين معًا"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "الآلة الافتراضية تنفّذ دلالة استدعاء الطريقة صحيحة، وكان يمكن أن نتوقّف هنا. لكنّ سبب بناء clox من الصفر أن يكون أسرع من jlox، واستدعاء الطرق فيه ما زال بطيئًا. والدلالة تفصل الوصول عن الاستدعاء، فيُضاف مسار سريع يفعلهما معًا حين يكون النمط هو المعتاد.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "crafting-interpreters-methods-and-initializers-p07",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "ما يبقى معك",
+   "title_en": "What stays with you",
+   "title_px": 100,
+   "items": [
+    "الطرق تُخزَّن في جدول على الصنف",
+    "وتُربط بنسختها عند الوصول إليها",
+    "this يصل إلى تلك النسخة، والمُهيّئ يبدأ الحالة"
+   ],
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "ما يبقى أنّ الطريقة جسم يعيش على الصنف، وأنّ الوصول إليها يُنتج دالّة مربوطة بنسخة، وأنّ this هو اسم تلك النسخة داخل الجسم. وأنّ المُهيّئ يضمن أنّ الكائن يبدأ صالحًا، وأنّ التحسين يأتي بعد الصحة لا قبلها.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "crafting-interpreters-methods-and-initializers-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الوراثة",
+   "title_en": "Inheritance",
+   "title_px": 96,
+   "byline": "الفصل الثالث عشر · الوراثة",
+   "url": "/book/crafting-interpreters/inheritance/index",
+   "note": "Crafting Interpreters — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية · (CC BY-NC-ND 4.0)",
+   "narration": "ثم نضيف ما يبني على الطرق: الوراثة، وكيف ترث صنفًا عن صنف آخر.",
+   "duration": 12,
+   "reveal_at": "auto"
+  }
+ ]
+}

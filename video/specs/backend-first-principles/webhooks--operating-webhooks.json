@@ -1,0 +1,183 @@
+{
+ "id": "backend-first-principles/webhooks--operating-webhooks",
+ "book": "backend-first-principles",
+ "title": "Latency, retries and observability (الكمون وإعادة المحاولات والرصد)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter thirty · Webhooks (الفصل الثلاثون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/webhooks--operating-webhooks.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-webhooks-operating-p01",
+   "eyebrow": "الفصل الثلاثون · الـ webhooks",
+   "eyebrow_en": "Chapter thirty · Webhooks",
+   "title": "الكمون والرصد",
+   "title_en": "Latency and observability",
+   "title_px": 84,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "إشعار لا نسخة، وميزانية لا نقطة.",
+   "stats": [
+    {
+     "value": "3",
+     "label": "أرقام: نسبة النجاح وعمر أقدم محاولة والمستنفَد"
+    },
+    {
+     "value": "1",
+     "label": "سجلّ الأحداث هو المصدر المرتّب"
+    },
+    {
+     "value": "10",
+     "label": "ثوانٍ ميزانية لا نقطة قياس"
+    }
+   ],
+   "narration": "الاستعمال الصحيح أن يكون الحدث إشعارًا: حين يقع كذا أرسل رسالة إلى قناة، أو ابدأ خط بناء، أو افتح خطة. والاستعمال الخاطئ أن يكون آلية مزامنة تحفظ نسخة من بيانات المزوّد في قاعدتك. فحينها تتحمّل المهلات والتكرار واختلال الترتيب، ويصير ما تحفظه نسخة قد تكون خاطئة.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-webhooks-operating-p02",
+   "kicker": "المزامنة",
+   "kicker_en": "Syncing",
+   "title": "النسخة المحلية تصير قديمة",
+   "title_en": "The copy goes stale",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "مزوّد يحفظ المستخدمين والأدوار",
+    "وتريد نسخة لتجنّب نداء في كل فحص",
+    "فتتحمّل كل عيوب النقل"
+   ],
+   "narration": "المثال: مزوّد مصادقة يحفظ المستخدمين والأدوار والصلاحيات، وتريد نسخة محلية لتجنّب نداء بعيد في كل فحص. فتسجّل أحداث الإنشاء والتحديث والحذف وتبني نسختك منها. وحينها تتحمّل كل ما مرّ: المهلات، والتكرار، واختلال الترتيب، فيصير ما تحفظه نسخة قد تكون خاطئة، وأنت تبني قرارات صلاحية عليها.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-webhooks-operating-p03",
+   "kicker": "المصدر",
+   "kicker_en": "The source",
+   "title": "سجلّ الأحداث مرتّب ومضمون",
+   "title_en": "The log is ordered",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "يُكتب داخل بنية المزوّد لا عبر الشبكة",
+    "فالترتيب مشكلة شبكة لا مشكلة مصدر",
+    "والعامل يحفظ آخر معرّف عالجه"
+   ],
+   "narration": "كل مزوّد من هذا النوع يعرض سجلًّا للأحداث عبر واجهة أو لوحة، وهو مرتّب ومضمون لأنه يُكتب داخل بنيته هو لا عبر الشبكة. فالترتيب مشكلة شبكة لا مشكلة مصدر. وعليه استراتيجيتان: عامل خلفي يجلب كل خمس دقائق كل ما جدّ ويحفظ آخر معرّف عالجه فلا يبدأ من الصفر، أو يبقى الـ webhook إشارة فقط.",
+   "duration": 29,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-webhooks-operating-p04",
+   "kicker": "الإشارة",
+   "kicker_en": "The signal",
+   "title": "الإشعار يقول: انظر الآن",
+   "title_en": "The nudge, not the data",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "يصلك حدث يقول إن السجلّ نما",
+    "فتنادي الواجهة من آخر معرّف عالجته",
+    "فتطبّق الحالة الحقيقية بعد ثوانٍ"
+   ],
+   "narration": "الأرقى أن يبقى الـ webhook إشارة فقط: يصلك حدث فيقول لك إن سجلّ الأحداث نما، فتنادي الواجهة من آخر معرّف عالجته إلى الآن، فتطبّق الحالة الحقيقية بعد ثوانٍ. هنا استعملت الإشعار لما هو صالح له، والقراءة المرتّبة لما تحتاج إليه. والنتيجة نسخة تُصحّح نفسها بنفسها لا نسخة تعتمد على وصول كل رسالة.",
+   "duration": 28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-webhooks-operating-p05",
+   "kicker": "الرصد",
+   "kicker_en": "Watching",
+   "title": "ثلاثة أرقام على الأقل",
+   "title_en": "Three numbers at least",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "نسبة التسليمات الناجحة لكل مزوّد",
+    "وعمر أقدم محاولة لم تنجح",
+    "وعدد الأحداث المستنفَدة"
+   ],
+   "narration": "الـ webhooks نظام توزيع، فما لا تراه لا تعرفه. راقب ثلاثة أشياء على الأقل: نسبة التسليمات الناجحة لكل مزوّد، وعمر أقدم محاولة لم تنجح، وعدد الأحداث التي بلغت حدّ الاستنفاد. وأنذر قبل أن يقترب عدد الإخفاقات المتتالية من حدّ تعطيل العنوان، لأن المزوّد سيعطّل عنوانك ويرسل بريدًا، والبريد ليس خطة تشغيل.",
+   "duration": 28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-webhooks-operating-p06",
+   "kicker": "الأثر",
+   "kicker_en": "The trace",
+   "title": "احفظ رمز الحالة وأول كيلوبايتين",
+   "title_en": "Status and two kilobytes",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "لكل محاولة رمز وردّ ووقت",
+    "فبهذه السطور تعرف أثناء الحادث",
+    "هل الخطأ عندك أم عند العميل"
+   ],
+   "narration": "احفظ لكل محاولة رمز الحالة وأول كيلوبايتين من الردّ ووقتها، كما يفعل المسلّم. فبهذه السطور تعرف أثناء الحادث هل الخطأ عندك أم عند العميل، بلا أن تطلب منه سجلّاته. والكمون ميزانية لا نقطة: عندك عشر ثوانٍ أو ثلاث، والوقت يُستهلك في التحقّق والكتابة والطابور، فكل ما لا يلزم للميزانية يخرج إلى العامل، وكل ما يخرج يجب أن يكون آمن التكرار.",
+   "duration": 32,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-webhooks-operating-p07",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "إشعار وإشارة وميزانية",
+   "title_en": "A notice, a nudge, a budget",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "لا تبنِ نسخة من بيانات المزوّد",
+    "بل خُذ الإشعار إشارة واقرأ السجلّ المرتّب",
+    "وراقب النجاح والعمر والاستنفاد"
+   ],
+   "narration": "ما يبقى أن الـ webhook إشعار لا نسخة: يُنبّهك فتقرأ من المصدر المرتّب. وأن التشغيل يُقاس بثلاثة أرقام وسجلّ لكل محاولة، وأن الكمون ميزانية تُوزَّع على خطوات معدودة لا نقطة تُقاس بعد الفوات.",
+   "duration": 20,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-devops--index",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "من الكود إلى نظام يعمل",
+   "title_en": "From code to a running system",
+   "title_px": 56,
+   "byline": "الفيديو الحادي والثلاثون · ديف أوبس لمهندسي الخلفية",
+   "url": "/book/backend-first-principles/devops/index/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+   "narration": "ينتهي الفصل هنا. في الفصل التالي يبدأ سؤال التشغيل: كيف ينتقل الكود من مستودع إلى نظام يعمل ويبقى يعمل.",
+   "duration": 14,
+   "reveal_at": "auto"
+  }
+ ]
+}

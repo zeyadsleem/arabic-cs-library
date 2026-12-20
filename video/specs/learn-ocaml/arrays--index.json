@@ -1,0 +1,153 @@
+{
+ "id": "learn-ocaml/arrays",
+ "book": "learn-ocaml",
+ "title": "Arrays (المصفوفات)",
+ "head_left": "Learn Programming with OCaml (تعلّم البرمجة بلغة OCaml)",
+ "head_right": "Learn Programming with OCaml · 4 (الفصل الرابع)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/learn-ocaml/arrays--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "learn-ocaml-arrays-index-p01",
+   "kicker": "المصفوفة",
+   "kicker_en": "The array",
+   "title": "ذاكرة متجاورة",
+   "title_en": "Contiguous memory",
+   "items": [
+    "وصول بالزمن الثابت",
+    "وإضافة مكلفة",
+    "فالحجم ثابت"
+   ],
+   "narration": "المصفوفة ذاكرة متجاورة: الوصول إلى أي عنصر بالزمن الثابت، لكنّ الحجم ثابت والإضافة في الوسط مكلفة. وكل بنية في هذا الفصل محاولة للتخلّص من أحد هذين القيدين بلا خسارة الآخر.",
+   "duration": 18.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "learn-ocaml-arrays-index-p02",
+   "kicker": "قابلة للحجم",
+   "kicker_en": "Resizable",
+   "title": "مضاعفة عند الامتلاء",
+   "title_en": "Double when full",
+   "items": [
+    "سعة أكبر من الطول",
+    "وعند الامتلاء تُنسخ مضاعفة",
+    "فيكون الإدخال ثابتًا في المعدّل"
+   ],
+   "narration": "المصفوفة القابلة لتغيير الحجم تحفظ سعة أكبر من الطول، وعند الامتلاء تُنسخ إلى مصفوفة مضاعفة. والنسخ مكلف في تلك اللحظة، لكنّه نادر، فيصير الإدخال ثابتًا في المعدّل وهذا هو المكسب.",
+   "duration": 18.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "learn-ocaml-arrays-index-p03",
+   "kicker": "متجهات بتية",
+   "kicker_en": "Bit vectors",
+   "title": "بتّ لكل قيمة",
+   "title_en": "A bit per value",
+   "items": [
+    "مجموعة من الأعداد الصحيحة",
+    "تُخزَّن بتًّا واحدًا لكل عنصر",
+    "فتوفّر الذاكرة ثماني مرّات"
+   ],
+   "narration": "المتجهات البتية تمثّل مجموعة من الأعداد الصحيحة ببتّ واحد لكل عنصر بدل كلمة كاملة. والذاكرة تصغر ثماني مرّات، والعمليات على المجموعات تصير عمليات على كلمات، فتسرع معها.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "learn-ocaml-arrays-index-p04",
+   "kicker": "الحبال",
+   "kicker_en": "Ropes",
+   "title": "شجرة من قطع نصّية",
+   "title_en": "A tree of pieces",
+   "items": [
+    "النصّ يُقطَّع إلى أجزاء",
+    "وتُربط في شجرة",
+    "فالإضافة والقطع رخيصان"
+   ],
+   "narration": "الحبل شجرة من قطع نصّية: النصّ يُقطَّع إلى أجزاء تُربط في شجرة، فتكون الإضافة والقطع رخيصين لأنّهما يعيدان الربط لا النسخ. والثمن أنّ قراءة حرف تحتاج نزولًا في الشجرة.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "learn-ocaml-arrays-index-p05",
+   "kicker": "مصفوفات دائمة",
+   "kicker_en": "Persistent arrays",
+   "title": "نسخة بلا نسخ",
+   "title_en": "A copy without copying",
+   "items": [
+    "النسخة تشترك في معظم البيانات",
+    "وتغيّر ما مسّه التعديل",
+    "فالتاريخ محفوظ"
+   ],
+   "narration": "المصفوفات الدائمة تعطي نسخة عند كل تعديل بلا نسخ البيانات كلها: النسخة تشترك في معظم ما كان، وتغيّر ما مسّه التعديل وحده. وبهذا يُحفظ تاريخ القيم، وهو ما تحتاجه البرمجة الوظيفية.",
+   "duration": 19.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "learn-ocaml-arrays-index-p06",
+   "kicker": "المقايضة",
+   "kicker_en": "The trade",
+   "title": "لا بنية بلا ثمن",
+   "title_en": "No free structure",
+   "items": [
+    "الزمن مقابل الذاكرة",
+    "والثبات مقابل البساطة",
+    "والاختيار بحسب الاستعمال"
+   ],
+   "narration": "كل بنية في الفصل تشتري ميزة بثمن: الزمن مقابل الذاكرة، أو الثبات مقابل البساطة. والاختيار بينها بحسب الاستعمال لا بحسب تفضيل، وهذا هو الدرس الذي يتكرّر في الكتاب كلّه.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "learn-ocaml-arrays-index-p07",
+   "kicker": "التمارين",
+   "kicker_en": "Exercises",
+   "title": "بناء البنية بنفسك",
+   "title_en": "Build it yourself",
+   "items": [
+    "تمارين تُكمل التنفيذ",
+    "وتضيف عمليات",
+    "وتقيس الكلفة"
+   ],
+   "narration": "تمارين الفصل تُكمل التنفيذ وتضيف عمليات وتقيس الكلفة. والقياس هنا جزء من التمرين لا زيادة عليه، لأنّ الفرق بين بنيتين لا يُعرف إلّا بعدد لا بانطباع.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "learn-ocaml-arrays-index-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المجموعات والقواميس",
+   "title_en": "Sets and Dictionaries",
+   "byline": "الفصل التالي · المجموعات والقواميس",
+   "url": "/book/learn-ocaml/sets-and-dictionaries/index/",
+   "note": "تعلّم البرمجة بلغة OCaml — Sylvain Conchon and Jean-Christophe Filliâtre (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0",
+   "narration": "في الفصل القادم ننتقل إلى المجموعات والقواميس: أشجار البحث، وأشجار AVL، وجداول التجزئة، وأشجار البادئة وباتريشيا.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

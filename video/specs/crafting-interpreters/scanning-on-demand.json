@@ -1,0 +1,165 @@
+{
+ "id": "crafting-interpreters/scanning-on-demand",
+ "book": "crafting-interpreters",
+ "title": "Scanning on Demand (التحليل المعجمي عند الطلب)",
+ "head_left": "Crafting Interpreters (صناعة المفسّرات)",
+ "head_right": "Chapter 6 · Scanning on Demand (الفصل السادس: التحليل المعجمي عند الطلب)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 9.0
+ },
+ "provenance": {
+  "page": "content/crafting-interpreters/scanning-on-demand--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "crafting-interpreters-scanning-on-demand-p01",
+   "eyebrow": "Crafting Interpreters",
+   "eyebrow_en": "",
+   "title": "الفحص عند الطلب",
+   "title_en": "Scanning on Demand",
+   "title_px": 112,
+   "byline": "الفصل السادس · التحليل المعجمي عند الطلب · صناعة المفسّرات",
+   "lede": "clox لا يمسح البرنامج كلّه: يطلب رمزًا حين يحتاجه.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "رمز أو رمزان في اليد"
+    },
+    {
+     "value": "1",
+     "label": "قواعد معجمية للغة"
+    },
+    {
+     "value": "1",
+     "label": "جدول كلمات مفتاحية"
+    }
+   ],
+   "narration": "في jlox كان المحلّل يمسح البرنامج كلّه ويعيد قائمة رموز. وفي clox لا نفعل ذلك: المصرّف يحتاج رمزًا أو رمزين في أيّ لحظة، فلماذا نخزّن القائمة كلّها؟ فنبني محلّلًا يُنتج رمزًا عند الطلب، بلا تخصيص مصفوفة كبيرة ولا إدارة ذاكرة لها.",
+   "duration": 24,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-scanning-on-demand-p02",
+   "kicker": "التشغيل",
+   "kicker_en": "Startup",
+   "title": "مفسّر يعمل فعلًا",
+   "title_en": "An interpreter that runs",
+   "title_px": 100,
+   "items": [
+    "بلا وسائط: REPL",
+    "وبوسيط واحد: نصّ برمجي",
+    "فصار clox برنامجًا يُستعمل"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "قبل أن نمسح، نشغّل clox كمفسّر حقيقي: نزيل معظم شيفرة البداية ونستبدلها بمنطق الوسائط. فإن مرّرتَ بلا وسائط تهبط في حلقة قراءة وتنفيذ وطباعة، وإن مرّرتَ مسارًا واحدًا فُهم على أنّه نصّ برمجي يُشغَّل. فصار عندنا برنامج يُستعمل، لا قطع شيفرة مكتوبة بخطّ اليد.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-scanning-on-demand-p03",
+   "kicker": "الطلب",
+   "kicker_en": "On demand",
+   "title": "رمز في كلّ مرّة",
+   "title_en": "A token at a time",
+   "title_px": 100,
+   "items": [
+    "المصفوفة القابلة للنمو تحتاج إدارة ذاكرة",
+    "والقواعد لا تحتاج إلّا رمزًا أو رمزين",
+    "فالطلب يوفّر الشيفرة والذاكرة معًا"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "أن نخزّن كلّ الرموز يعني مصفوفة قابلة للنمو، وإدارة تخصيصها وتحريرها، وشيفرة كثيرة وتسريبات ذاكرة كثيرة. لكنّ قواعد اللغة لا تحتاج في أيّ لحظة إلّا رمزًا أو رمزين. فبدل أن نبني قائمة، نجعل المحلّل ينتج الرمز التالي حين يُطلب منه، ونحتفظ بالرمز الحالي والذي قبله.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-scanning-on-demand-p04",
+   "kicker": "القواعد",
+   "kicker_en": "Grammar",
+   "title": "قواعد معجمية",
+   "title_en": "A lexical grammar",
+   "title_px": 100,
+   "items": [
+    "رموز محرف واحد بسيطة",
+    "ورموز محرفين تحتاج نظرة إلى التالي",
+    "والأطول يحتاج شيفرة خاصة"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "نبدأ بالرموز التي محرف واحد: نقرأ المحرف التالي ثم نبدّل عليه لنعرف أيّ رمز هو. ثم تأتي رموز من محرفين مثل علامة عدم التعادل، ولكلّ منها رمز مقابل من محرف واحد، فحين نرى محرف التعجّب ننظر إلى التالي قبل أن نقرّر. وهكذا تتدرّج القواعد من الأبسط إلى ما يحتاج شيفرة خاصة.",
+   "duration": 28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-scanning-on-demand-p05",
+   "kicker": "الكلمات",
+   "kicker_en": "Keywords",
+   "title": "المعرّفات والكلمات المفتاحية",
+   "title_en": "Identifiers and keywords",
+   "title_px": 100,
+   "items": [
+    "الأسماء تبدأ بحرف أو شرطة سفلية",
+    "ونمسك الكلمة كاملة",
+    "ثم نسأل جدول الكلمات المفتاحية"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "الدفعة الأخيرة هي المعرّفات: الأسماء تبدأ بحرف أو شرطة سفلية، ونمسك بها ما دامت حروفًا أو أرقامًا. ثم نسأل جدول كلمات مفتاحية: إن وجدنا الكلمة فيه فهي كلمة محجوزة، وإلّا فهي معرّف. والطريقة هنا مختلفة عن jlox لأنّ clox لا يبني نصًّا لكلّ كلمة ثم يقارنه، بل يبحث في جدول مباشرة.",
+   "duration": 28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "crafting-interpreters-scanning-on-demand-p06",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "ما يبقى معك",
+   "title_en": "What stays with you",
+   "title_px": 100,
+   "items": [
+    "المحلّل ينتج رمزًا عند الطلب",
+    "فيوفّر مصفوفة الرموز وإدارتها",
+    "ويحتفظ بالرمز الحالي والذي قبله فقط"
+   ],
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "ما يبقى أن الطلب يغيّر شكل المحلّل لا وظيفته: ما زال يحوّل المحارف إلى رموز، لكنّه يفعل ذلك رمزًا واحدًا في كلّ مرّة، فلا قائمة ولا تخصيص كبير. وهذا الفرق بين المفسّرين هو ما ستراه يتكرّر في الكتاب كلّه: الفكرة نفسها، وثمنها بحسب اللغة التي تُكتب بها.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "crafting-interpreters-scanning-on-demand-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تمثيل الشيفرة",
+   "title_en": "Representing Code",
+   "title_px": 96,
+   "byline": "الفصل السابع · تمثيل الشيفرة",
+   "url": "/book/crafting-interpreters/representing-code/index",
+   "note": "Crafting Interpreters — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية · (CC BY-NC-ND 4.0)",
+   "narration": "ثم ننتقل من الرموز إلى الشجرة: كيف تُمثَّل التعبيرات في الذاكرة، وكيف تُولَّد أصنافها.",
+   "duration": 12,
+   "reveal_at": "auto"
+  }
+ ]
+}

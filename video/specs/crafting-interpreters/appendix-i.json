@@ -1,0 +1,127 @@
+{
+ "id": "crafting-interpreters/appendix-i",
+ "book": "crafting-interpreters",
+ "title": "Appendix I: Lox Grammar (الملحق الأول)",
+ "head_left": "Crafting Interpreters (صناعة المفسّرات)",
+ "head_right": "Appendix I: Lox Grammar (الملحق الأول)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 9.0
+ },
+ "provenance": {
+  "page": "content/crafting-interpreters/appendix-i--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "crafting-interpreters-appendix-i-p01",
+   "eyebrow": "Crafting Interpreters",
+   "eyebrow_en": "",
+   "title": "الملحق الأول",
+   "title_en": "Appendix I: Lox Grammar",
+   "title_px": 112,
+   "byline": "الملحق الأول · صناعة المفسّرات",
+   "lede": "قواعد اللغة كاملة في صفحة واحدة.",
+   "stats": [
+    {
+     "value": "2",
+     "label": "قواعد: صياغة ومعجمية"
+    },
+    {
+     "value": "1",
+     "label": "مرجع لا يُقرأ من أوّله"
+    },
+    {
+     "value": "1",
+     "label": "القاعدة الأولى: برنامج"
+    }
+   ],
+   "narration": "هذا ملحق مرجعي لا فصل يُقرأ من أوّله إلى آخره: قواعد Lox كاملة، مجموعة في مكان واحد. والقواعد نوعان: قواعد الصياغة التي يحلّل بها المحلّل تسلسل الرموز إلى شجرة، والقواعد المعجمية التي يجمع بها الماسح المحارف في رموز.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-appendix-i-p02",
+   "kicker": "الصياغة",
+   "kicker_en": "Syntax",
+   "title": "قواعد الصياغة",
+   "title_en": "Syntax grammar",
+   "title_px": 100,
+   "items": [
+    "تبدأ من قاعدة البرنامج",
+    "وهي سلسلة تصريحات",
+    "ثم تتفرّع إلى كلّ بنية في اللغة"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "قواعد الصياغة تبدأ من القاعدة الأولى التي تطابق برنامج Lox كاملًا: سلسلة من التصريحات ثم نهاية المدخل. والبرنامج في بيئة تفاعلية مدخل واحد. ومن قاعدة التصريح تتفرّع بقية اللغة: الصنف والدالّة والمتغيّر والجمل، وكلّها في مكان واحد يمكن أن تعود إليه.",
+   "duration": 24,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-appendix-i-p03",
+   "kicker": "المعجمية",
+   "kicker_en": "Lexical",
+   "title": "القواعد المعجمية",
+   "title_en": "Lexical grammar",
+   "title_px": 100,
+   "items": [
+    "تجمع المحارف في رموز",
+    "وهي منظَّمة لا خالية من السياق",
+    "فلا قاعدة تعاود نفسها"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "القواعد المعجمية يستعملها الماسح لتجميع المحارف في رموز. وحيث تكون الصياغة خالية من السياق، فإنّ القواعد المعجمية منظَّمة، أي لا تضمّ قاعدة تعاود نفسها. وهذا هو الفرق الذي دفعنا في فصل تمثيل الشيفرة إلى القاعدة الخالية من السياق: التعبيرات تتداخل، والرموز لا تتداخل.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "crafting-interpreters-appendix-i-p04",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "ما يبقى معك",
+   "title_en": "What stays with you",
+   "title_px": 100,
+   "items": [
+    "الصياغة تبدأ من قاعدة البرنامج",
+    "والمعجمية منظَّمة لا متعاودة",
+    "وكلاهما مرجع يعود إليه القارئ"
+   ],
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "ما يبقى أنّ هذه الصفحة مرجع: حين تنسى كيف تُكتب قاعدة، أو تحتاج أن تعرف أيّ إنتاج يقبل صياغة، تعود إليها. وهي أيضًا صورة مضغوطة للغة كلّها في صفحة، وهذا وحده يستحقّ أن تُحفظ.",
+   "duration": 21,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "crafting-interpreters-appendix-i-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الملحق الثاني",
+   "title_en": "Appendix II: Generated Syntax Tree Classes",
+   "title_px": 96,
+   "byline": "الملحق الثاني",
+   "url": "/book/crafting-interpreters/appendix-ii/index",
+   "note": "Crafting Interpreters — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية · (CC BY-NC-ND 4.0)",
+   "narration": "ثم الملحق الثاني: أصناف شجرة التحليل المولّدة، كما يعرضها الكتاب.",
+   "duration": 11,
+   "reveal_at": "auto"
+  }
+ ]
+}

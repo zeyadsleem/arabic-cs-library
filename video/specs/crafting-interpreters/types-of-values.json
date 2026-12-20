@@ -1,0 +1,165 @@
+{
+ "id": "crafting-interpreters/types-of-values",
+ "book": "crafting-interpreters",
+ "title": "Types of Values (أنواع القيم)",
+ "head_left": "Crafting Interpreters (صناعة المفسّرات)",
+ "head_right": "Chapter 4 · Types of Values (الفصل الرابع: أنواع القيم)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 9.0
+ },
+ "provenance": {
+  "page": "content/crafting-interpreters/types-of-values--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "crafting-interpreters-types-of-values-p01",
+   "eyebrow": "Crafting Interpreters",
+   "eyebrow_en": "",
+   "title": "أنواع القيم",
+   "title_en": "Types of Values",
+   "title_px": 112,
+   "byline": "الفصل الرابع · أنواع القيم · صناعة المفسّرات",
+   "lede": "كيف يحمل البايت الواحد نوعًا وقيمة في الوقت نفسه؟",
+   "stats": [
+    {
+     "value": "2",
+     "label": "سؤالان: النوع والقيمة"
+    },
+    {
+     "value": "1",
+     "label": "اتّحادية موسومة"
+    },
+    {
+     "value": "3",
+     "label": "حرفيات جديدة: true و false و nil"
+    }
+   ],
+   "narration": "في C لا تعطيك اللغة شيئًا مجانًا: الكون مصفوفة بايتات غير متمايزة، ونحن من يقرّر ما تعنيه. فقبل أن نضيف أنواعًا جديدة إلى clox، نحتاج تمثيلًا للقيمة يحمل نوعها معها، ثم نمرّ على كلّ حدّ تُنقل فيه القيم ونصلحه.",
+   "duration": 23,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-types-of-values-p02",
+   "kicker": "التمثيل",
+   "kicker_en": "Representation",
+   "title": "اتّحادية موسومة",
+   "title_en": "A tagged union",
+   "title_px": 100,
+   "items": [
+    "سؤالان: كيف نمثّل النوع، وكيف نخزّن القيمة",
+    "وسم صغير يقول أيّ عضو في الاتّحاد هو",
+    "فتُقرأ القيمة ونوعها من الشيء نفسه"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "لاختيار تمثيل للقيمة نجيب عن سؤالين: كيف نمثّل نوع القيمة، وكيف نخزّن قيمتها. والجواب في C اتّحادية موسومة: بنية فيها وسم صغير يقول أيّ عضو من الاتّحاد صالح، وعضو يحمل القيمة. فيقرأ المفسّر النوع والقيمة من الشيء نفسه، ويستطيع أن يرفض ضرب عدد في قيمة منطقية.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-types-of-values-p03",
+   "kicker": "الحدّ",
+   "kicker_en": "The boundary",
+   "title": "قيم Lox وقيم C",
+   "title_en": "Lox values, C values",
+   "title_px": 100,
+   "items": [
+    "القيمة تحتوي عددًا مزدوجًا ولا تكافئه",
+    "فكلّ عبور للحدّ يحتاج تحويلًا صريحًا",
+    "والشيفرة القديمة كلّها معطوبة حتى تُصلَح"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "التمثيل الجديد يحتوي عددًا مزدوجًا لكنّه لا يكافئه، فبينهما خطوة تحويل إلزامية. وكلّ شيفرة clox القديمة تفترض أنّ القيمة اسم بديل للعدد، فهي معطوبة الآن. وهذا هو الثمن الحقيقي لأيّ تغيير في تمثيل القيمة: تمرّ على كلّ حدّ تُنقل فيه البيانات وتُدرج التحويل.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-types-of-values-p04",
+   "kicker": "الأرقام",
+   "kicker_en": "Numbers",
+   "title": "أرقام مُنمَّطة ديناميكيًّا",
+   "title_en": "Dynamically typed numbers",
+   "title_px": 100,
+   "items": [
+    "الثوابت تُلفّ في قيمة عند التصريف",
+    "والعمليات تفكّها وتفحص النوعين",
+    "فالخطأ يُكتشف وقت التشغيل لا قبله"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "أوّل ما يُصلَح الثوابت: بعد أن يتحوّل الرمز النصّي إلى عدد مزدوج، يُلفّ في قيمة قبل تخزينه في جدول الثوابت. ثم تُصلَح العمليات: تفكّ القيمتين، وتفحص أنّهما عددان، ثم تحسب وتلفّ النتيجة. فصار النوع يُفحص وقت التشغيل، وهذا هو معنى التنميط الديناميكي في هذا المفسّر.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-types-of-values-p05",
+   "kicker": "الجديد",
+   "kicker_en": "The new",
+   "title": "نوعان جديدان",
+   "title_en": "Two new types",
+   "title_px": 100,
+   "items": [
+    "true و false و nil حرفيات",
+    "ولكلٍّ تعليمة تصريف خاصة",
+    "والفحص القديم يصير ذا معنى"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "بعد أن عادت الشيفرة إلى العمل، نضيف أنواعًا جديدة. نبدأ بدعم المصرّف للحرفيات الثلاث: صحيح، وخطأ، ولا شيء. ولكلّ منها تعليمة تصريف صغيرة تضع القيمة على المكدّس. وبهذا تصير فحوص الأنواع التي كانت بلا فائدة ذات معنى، لأنّ برنامج المستخدم صار يستطيع إنشاء قيم من أنواع مختلفة.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "crafting-interpreters-types-of-values-p06",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "ما يبقى معك",
+   "title_en": "What stays with you",
+   "title_px": 100,
+   "items": [
+    "القيمة تحمل نوعها معها",
+    "والوسم هو ما يجعل الفحص ممكنًا",
+    "وكلّ حدّ جديد يحتاج تحويلًا صريحًا"
+   ],
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "ما يبقى أنّ تمثيل القيمة هو قرار مركزي: اتّحادية موسومة تعطي clox نوعًا وقيمة في كلمة واحدة، وثمنها أن كلّ عبور للحدّ يُكتب صراحة. وبهذا التمثيل يستطيع المفسّر أن يرفض ما لا يصحّ، ويستطيع المستخدم أن ينشئ أنواعًا جديدة.",
+   "duration": 23,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "crafting-interpreters-types-of-values-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التحليل المعجمي",
+   "title_en": "Scanning",
+   "title_px": 96,
+   "byline": "فيديو الفصل · الفحص (التحليل المعجمي)",
+   "url": "/book/crafting-interpreters/scanning/index",
+   "note": "Crafting Interpreters — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية · (CC BY-NC-ND 4.0)",
+   "narration": "بعد أن صار للقيم أنواع، نعود إلى البداية: كيف يتحوّل نصّ الشيفرة إلى رموز، محرفًا محرفًا.",
+   "duration": 13,
+   "reveal_at": "auto"
+  }
+ ]
+}

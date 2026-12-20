@@ -1,0 +1,127 @@
+{
+ "id": "crafting-interpreters/a-tree-walk-interpreter",
+ "book": "crafting-interpreters",
+ "title": "A Tree-Walk Interpreter (مفسّر تجوّل الشجرة)",
+ "head_left": "Crafting Interpreters (صناعة المفسّرات)",
+ "head_right": "Chapter 27 · A Tree-Walk Interpreter (الفصل السابع والعشرون: مفسّر تجوّل الشجرة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 9.0
+ },
+ "provenance": {
+  "page": "content/crafting-interpreters/a-tree-walk-interpreter--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "crafting-interpreters-a-tree-walk-interpreter-p01",
+   "eyebrow": "Crafting Interpreters",
+   "eyebrow_en": "",
+   "title": "مفسّر تجوّل الشجرة",
+   "title_en": "A Tree-Walk Interpreter",
+   "title_px": 112,
+   "byline": "الفصل السابع والعشرون · مفسّر تجوّل الشجرة · صناعة المفسّرات",
+   "lede": "ألفا سطر من Java تبني لغة كاملة، مرّة واحدة.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "مفسّر أوّل من اثنين"
+    },
+    {
+     "value": "2000",
+     "label": "سطر Java أو نحوها"
+    },
+    {
+     "value": "1",
+     "label": "آلة حاسبة تصير لغة"
+    }
+   ],
+   "narration": "بهذا الجزء نبدأ jlox، أوّل المفسّرين. ولغات البرمجة موضوع هائل فيه مفاهيم ومصطلحات كثيرة يجب أن تُحشر في الذهن دفعة واحدة، ومعها حيل معمارية وأنماط تصميم لا تشيع في أنواع التطبيقات الأخرى. ومع ذلك سنُبقي الشيفرة بسيطة قدر الإمكان.",
+   "duration": 23,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-a-tree-walk-interpreter-p02",
+   "kicker": "الوعد",
+   "kicker_en": "The promise",
+   "title": "ألفا سطر تكفي",
+   "title_en": "Two thousand lines",
+   "title_px": 100,
+   "items": [
+    "شيفرة Java نظيفة وقليلة",
+    "تنفّذ كلّ ميزة حدّدناها للغة",
+    "بلا نظريّة ثقيلة"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "الوعد أنّ أقلّ من ألفَي سطر من Java نظيفة تبني مفسّرًا كاملًا للغة Lox ينفّذ كلّ ميزة من ميزاتها كما حدّدناها. وهذا الوعد هو سبب اختيار اللغة المضيفة: Java تعطي أدوات جاهزة، فلا نضطر إلى بناء كلّ شيء من العتاد في هذه الجولة الأولى.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-a-tree-walk-interpreter-p03",
+   "kicker": "الترتيب",
+   "kicker_en": "The order",
+   "title": "من الأمام إلى الخلف",
+   "title_en": "Front to back",
+   "title_px": 100,
+   "items": [
+    "الفصول الأولى تمرّ على المراحل",
+    "ثم تُضاف الميزات واحدة واحدة",
+    "فتنمو الحاسبة إلى لغة"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "الفصول الأولى تمرّ على مراحل المفسّر من الأمام إلى الخلف: تحويل المحارف إلى رموز، ثم بناء الشجرة، ثم تقييم الشيفرة. وبعد ذلك تُضاف ميزات اللغة واحدة تلو الأخرى، فتنمو الآلة الحاسبة البسيطة إلى لغة برمجة نصّية مكتملة. وهذا الترتيب هو ما يجعل كلّ فصل قابلًا للتشغيل في نهايته.",
+   "duration": 27,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "crafting-interpreters-a-tree-walk-interpreter-p04",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "ما يبقى معك",
+   "title_en": "What stays with you",
+   "title_px": 100,
+   "items": [
+    "مفسّر واحد يبنى من الأمام إلى الخلف",
+    "بألفَي سطر من Java",
+    "ثم تُضاف الميزات واحدة واحدة"
+   ],
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "ما يبقى أنّ هذا الجزء رحلة بناء لا رحلة نظرية: كلّ فصل يضيف شيئًا يعمل، وكلّ ما تعلّمه سابقًا يصبح شيفرة تُشغَّل. والهدف أن تخرج بلغة كاملة، لا بفهم مجرّد لمراحلها.",
+   "duration": 20,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "crafting-interpreters-a-tree-walk-interpreter-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "القفز ذهابًا وإيابًا",
+   "title_en": "Jumping Back and Forth",
+   "title_px": 96,
+   "byline": "الفصل الثامن والعشرون · القفز ذهابًا وإيابًا",
+   "url": "/book/crafting-interpreters/jumping-back-and-forth/index",
+   "note": "Crafting Interpreters — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية · (CC BY-NC-ND 4.0)",
+   "narration": "أوّل ما نبنيه هو أبسط مرحلة: كيف تتحوّل محارف الشيفرة إلى رموز.",
+   "duration": 12,
+   "reveal_at": "auto"
+  }
+ ]
+}

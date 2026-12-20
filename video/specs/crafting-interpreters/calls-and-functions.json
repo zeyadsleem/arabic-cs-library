@@ -1,0 +1,184 @@
+{
+ "id": "crafting-interpreters/calls-and-functions",
+ "book": "crafting-interpreters",
+ "title": "Calls and Functions (الاستدعاءات والدوال)",
+ "head_left": "Crafting Interpreters (صناعة المفسّرات)",
+ "head_right": "Chapter 20 · Calls and Functions (الفصل العشرون: الاستدعاءات والدوال)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 9.0
+ },
+ "provenance": {
+  "page": "content/crafting-interpreters/calls-and-functions--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "crafting-interpreters-calls-and-functions-p01",
+   "eyebrow": "Crafting Interpreters",
+   "eyebrow_en": "",
+   "title": "الاستدعاءات والدوال",
+   "title_en": "Calls and Functions",
+   "title_px": 112,
+   "byline": "الفصل العشرون · الاستدعاءات والدوال · صناعة المفسّرات",
+   "lede": "مكدّس واحد للقيم، ومكدّس استدعاءات فوقه.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "كائن دالّة لكلّ دالّة"
+    },
+    {
+     "value": "1",
+     "label": "إطار استدعاء لكلّ نداء"
+    },
+    {
+     "value": "1",
+     "label": "قطعة لكلّ جسم"
+    }
+   ],
+   "narration": "أكثر تغيير بنيوي في clox يدور حول المكدّس. فلدينا مكدّس للمتغيّرات والقيم المؤقّتة، لكن ليس لدينا مفهوم مكدّس الاستدعاءات. وقبل أن نتحرّك نحتاج تمثيلًا للدوالّ نفسها: من منظور الآلة الافتراضية، ما هي الدالّة؟",
+   "duration": 20,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-calls-and-functions-p02",
+   "kicker": "الكائن",
+   "kicker_en": "The object",
+   "title": "كائن الدالّة",
+   "title_en": "The function object",
+   "title_px": 100,
+   "items": [
+    "اسم اختياري وعدد معاملات",
+    "وقطعة تحمل شيفرتها",
+    "فالدالّة بيانات كأيّ كائن"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "الدالّة في الآلة الافتراضية كائن: له اسم اختياري، وعدد معاملات معلوم مسبقًا، وقطعة تحمل شيفرة جسمه. فالشيفرة نفسها صارت بيانات، وهذا هو الفرق الجوهري عن المفسّر الأول الذي كان يمشي على شجرة أصناف Java. وهنا تصير الدالّة قيمة يمكن تخزينها في متغيّر.",
+   "duration": 24,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-calls-and-functions-p03",
+   "kicker": "التصريف",
+   "kicker_en": "Compiling",
+   "title": "قطعة لكلّ جسم",
+   "title_en": "A chunk per body",
+   "title_px": 100,
+   "items": [
+    "المصرّف كان يفترض قطعة واحدة",
+    "فعليه أن يُصدر شيفرة كلّ جسم في قطعته",
+    "ثم يعود إلى ما كان فيه"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "كان المصرّف يفترض أنّه يصرّف دائمًا إلى قطعة واحدة، ومع وجود شيفرة كلّ دالّة في قطعة منفصلة يصبح ذلك أعقد. فعند إعلان دالّة يُصدر المصرّف شيفرة جسمها في قطعتها، ثم عند نهايتها يعود إلى القطعة التي كان يعمل فيها. والمستوى الأعلى للبرنامج أيضًا شيفرة أمرية تحتاج قطعتها.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-calls-and-functions-p04",
+   "kicker": "الإطارات",
+   "kicker_en": "Frames",
+   "title": "إطار استدعاء",
+   "title_en": "The call frame",
+   "title_px": 100,
+   "items": [
+    "المتغيّرات المحلّية تخصّ دالّتها",
+    "فلكلّ نداء نافذته على المكدّس",
+    "والإطار يسجّل أين وصل التنفيذ"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "المتغيّرات المحلّية لكلّ دالّة تخصّها، فكيف تُعزل عن متغيّرات دالّة أخرى تعمل في الوقت نفسه؟ الحلّ إطار استدعاء: لكلّ نداء إطار يسجّل الدالّة التي يعمل عليها، وموضع بداية نافذتها على المكدّس، ومؤشّرًا إلى التعليمة التالية. فتصير كلّ دالّة ترى نافذتها وحدها.",
+   "duration": 24,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-calls-and-functions-p05",
+   "kicker": "النداء",
+   "kicker_en": "The call",
+   "title": "الاستدعاء عامل",
+   "title_en": "The call is an operator",
+   "title_px": 100,
+   "items": [
+    "تعبير على اليسار ثم قوس",
+    "والوسائط بينهما",
+    "فيُربط ذلك بجدول التحليل"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "لا نفكّر عادةً في تعبير الاستدعاء كعامل، لكنّه كذلك: تعبير عالي الأسبقية على اليسار هو الشيء المُستدعى، ثم قوس في الوسط، ثم وسائط مفصولة بفواصل، ثم قوس يُغلق. هذا المنظور النحوي يشرح كيف تُربط الصياغة بجدول التحليل، فالقوس الأيسر يُعامل كعامل بأسبقية عالية.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "crafting-interpreters-calls-and-functions-p06",
+   "kicker": "العالم",
+   "kicker_en": "The world",
+   "title": "دوال أصلية",
+   "title_en": "Native functions",
+   "title_px": 100,
+   "items": [
+    "بلا دوال أصلية لا تفعل اللغة شيئًا",
+    "فالطباعة وحدها ما تراه",
+    "والدوال الأصلية تلمس العالم"
+   ],
+   "item_px": 36,
+   "item_pad": 24,
+   "narration": "الآلة صارت قادرة على الدوالّ والاستدعاءات والمعاملات والإرجاعات، لكنّ برنامج Lox لا يستطيع أن يفعل شيئًا في العالم: الشيء المرئي الوحيد الطباعة، مهما تعقّد البرنامج. فتصل تطبيقات اللغات إلى العالم المادي عبر دوال أصلية تعرّضها للمستخدم، ومنها تبدأ القدرة على قراءة وكتابة أشياء حقيقية.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "crafting-interpreters-calls-and-functions-p07",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "ما يبقى معك",
+   "title_en": "What stays with you",
+   "title_px": 100,
+   "items": [
+    "الدالّة كائن يحمل قطعته",
+    "وكلّ نداء إطار على المكدّس",
+    "والدوال الأصلية تفتح الباب إلى العالم"
+   ],
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "ما يبقى أنّ الدالّة في clox كائن وليست شجرة تُعبر، وأنّ المكدّس صار يحمل إطارات الاستدعاء لا القيم وحدها. وبهذين التغييرين تصير الدوالّ ممكنة، وبالدوال الأصلية تصير اللغة قادرة على أن تفعل شيئًا خارج نفسها.",
+   "duration": 21,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "crafting-interpreters-calls-and-functions-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الإغلاقات",
+   "title_en": "Closures",
+   "title_px": 96,
+   "byline": "الفصل الحادي والعشرون · الإغلاقات",
+   "url": "/book/crafting-interpreters/closures/index",
+   "note": "Crafting Interpreters — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية · (CC BY-NC-ND 4.0)",
+   "narration": "ثم نعود إلى الثقب الذي تركناه: كيف ترى الدالّة متغيّرات محيطها بعد أن تعود؟",
+   "duration": 12,
+   "reveal_at": "auto"
+  }
+ ]
+}

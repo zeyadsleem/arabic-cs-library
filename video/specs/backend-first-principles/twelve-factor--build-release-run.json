@@ -1,0 +1,164 @@
+{
+ "id": "backend-first-principles/twelve-factor--build-release-run",
+ "book": "backend-first-principles",
+ "title": "Build, release, run (build، ثم release، ثم run: ثلاث مراحل لا تُخلط)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter twenty-eight · Twelve-factor (الفصل الثامن والعشرون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/twelve-factor--build-release-run.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-twelve-factor-build-p01",
+   "eyebrow": "الفصل الثامن والعشرون · الاثنا عشر عاملًا",
+   "eyebrow_en": "Chapter twenty-eight · Twelve-factor",
+   "title": "البناء والإطلاق والتشغيل",
+   "title_en": "Build, release, run",
+   "title_px": 84,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "ثلاث مراحل لا تُخلط، ومن خلطها دفع الثمن ليلًا.",
+   "stats": [
+    {
+     "value": "3",
+     "label": "مراحل: build وrelease وrun"
+    },
+    {
+     "value": "1",
+     "label": "إصدار = حزمة + تهيئة"
+    },
+    {
+     "value": "1",
+     "label": "سجلّ لا يُعدَّل"
+    }
+   ],
+   "narration": "البناء يأخذ الشيفرة عند نسخة محدّدة، ويجلب التبعيات من الملف، ثم يُصرّف أو يجمع، فيخرج بحزمة واحدة: ملف تنفيذي في لغة مجمّعة، أو التطبيق مع مكتباته في لغة مفسّرة. وفي عالم الحاويات هذه الحزمة هي الصورة. وشرطها أن تحمل الشيفرة وتبعياتها فقط، لا التهيئة.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-twelve-factor-build-p02",
+   "kicker": "الإطلاق",
+   "kicker_en": "Release",
+   "title": "حزمة بعينها مع تهيئة بعينها",
+   "title_en": "A build plus a config",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الحزمة نفسها مع تهيئة الإنتاج",
+    "ومع تهيئة التجريب",
+    "والتشغيل يُقلع عملية من الإصدار"
+   ],
+   "narration": "الإطلاق يأخذ الحزمة ويضيف إليها تهيئة النشرة المعنيّة، فينتج ما نسمّيه إصدارًا: حزمة بعينها مع تهيئة بعينه، جاهزة للعمل. الحزمة نفسها مع تهيئة الإنتاج تصير إصدار الإنتاج، ومع تهيئة التجريب تصير إصدار التجريب. والتشغيل يُقلع عملية من ذلك الإصدار. وهذا كل ما تفعله خطوط النشر: بناء، ثم إطلاق، ثم تشغيل.",
+   "duration": 28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-twelve-factor-build-p03",
+   "kicker": "الرجوع",
+   "kicker_en": "Rollback",
+   "title": "ثوانٍ لا ليلة كاملة",
+   "title_en": "Seconds, not a night",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الحزم غير قابلة للتغيير",
+    "والسجلّ تراكمي بمعرّف لكل إصدار",
+    "فتعيد تشغيل إصدار سابق كما كان"
+   ],
+   "narration": "لأن الإصدار حزمة زائد تهيئة، فالحزم غير قابلة للتغيير، والسجلّ تراكمي: لا يُعدّل الإصدار بعد إنشائه، ولكل إصدار معرّف. فتخيّل أنك أطلقت إصدارًا ثم ظهرت أخطاء. لا تُصلح في الإنتاج تحت الضغط، بل تعيد تشغيل الإصدار السابق، فتعود في ثوانٍ، ثم تنظر في الحزمة السيّئة على مهلك. وهذا ممكن لأن الإصدار القديم يعني اليوم ما عناه أمس.",
+   "duration": 30,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-twelve-factor-build-p04",
+   "kicker": "الاتجاه",
+   "kicker_en": "Direction",
+   "title": "لا طريق من الإنتاج إلى الشيفرة",
+   "title_en": "No way back to the code",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الشيفرة تدخل في البناء وحده",
+    "فلا تحرير على الخادم",
+    "ولم يبقَ ترقيع ساخن وإعادة تحميل"
+   ],
+   "narration": "إن كانت الشيفرة لا تدخل إلا في مرحلة البناء، فلا يستطيع أحد تحريرها على خادم الإنتاج، لأنه لا يوجد طريق من الآلة العاملة رجوعًا إلى البناء. وفي عالم الخوادم اليدوية كان الدخول عن بعد والترقيع الساخن وإعادة التحميل أمرًا معتادًا، وهو ما جعل الإنتاج والمستودع حالتين مختلفتين في النهاية. وهذا الاتجاه الأحادي هو ما يحفظ التطابق.",
+   "duration": 30,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-twelve-factor-build-p05",
+   "kicker": "المراجعة",
+   "kicker_en": "The review",
+   "title": "ما أضافته المراجعة الحديثة",
+   "title_en": "What the review added",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "جعلت عدم التغيير صريحًا وملزمًا",
+    "فكل إصدار لقطة فريدة",
+    "ووسوم الصور وطرح كوبرنيتس تسير على هذا"
+   ],
+   "narration": "لم تُضف المراجعة الحديثة إلا شيئًا واحدًا: جعلت عدم التغيير صريحًا وملزمًا بعد أن كان مفهومًا ضمنًا. فصار كل إصدار لقطة فريدة لا تتغيّر. وكل ما نعرفه اليوم من وسوم صور الحاويات، ومن طرح كوبرنيتس، ومن إصدارات هيروكو نفسها، يسير على هذا النمط. والقاعدة القديمة صارت شرطًا يفحصه نظام النشر لا انضباطًا يعتمد على الذاكرة.",
+   "duration": 30,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-twelve-factor-build-p06",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "افصل الثلاث",
+   "title_en": "Keep the three apart",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "البناء حزمة، والإطلاق حزمة وتهيئة",
+    "والتشغيل عملية من الإصدار",
+    "والسجلّ لا يُعدَّل فيصير الرجوع ثوانٍ"
+   ],
+   "narration": "ما يبقى أن فصل المراحل الثلاث يشتري شيئين: رجوعًا فوريًّا لأن الإصدار القديم ما زال يعني ما عناه، ومنعًا لأي تحرير على الآلة العاملة لأن الشيفرة تدخل من باب واحد. ومن خلط المراحل وجد نفسه يصلح في الإنتاج تحت الضغط، ولا يجد إصدارًا سليمًا يعود إليه.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-twelve-factor--concurrency-and-disposability",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "processes بلا ذاكرة، و disposability في أي لحظة",
+   "title_en": "Processes, scaling and crash-only",
+   "title_px": 56,
+   "byline": "القسم التالي · processes بلا ذاكرة، وdisposability في أي لحظة",
+   "url": "/book/backend-first-principles/twelve-factor/concurrency-and-disposability/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+   "narration": "القسم التالي: لماذا لا تتذكّر العملية شيئًا، وكيف يُصمَّم التطبيق ليُقتل في أي لحظة بلا ضرر.",
+   "duration": 13,
+   "reveal_at": "auto"
+  }
+ ]
+}
