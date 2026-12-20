@@ -6398,6 +6398,46 @@
       "bytes": 2963286,
       "sha256": "751e07ade2fa1c7589acc832000eb7e6922f103c953460cfa897c7981a60de87",
       "added": "2026-12-20"
+    },
+    "/book/hello-algo/chapter_divide_and_conquer/index/": {
+      "label": "الفصل الثاني عشر · التقسيم والتغلب",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_divide_and_conquer--index.mp4",
+      "poster": "/media/hello-algo/chapter_divide_and_conquer--index-poster.jpg",
+      "captions": "/media/hello-algo/chapter_divide_and_conquer--index.ar.vtt",
+      "duration": "2:22",
+      "bytes": 3059076,
+      "sha256": "14bc8f2c06bd344394142007774a9a34d3ab52a833ffe84af57554adc1a3dade",
+      "added": "2026-12-20"
+    },
+    "/book/hello-algo/chapter_divide_and_conquer/binary_search_recur/": {
+      "label": "الفصل الثاني عشر · استراتيجية البحث بالتقسيم والتغلب",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_divide_and_conquer--binary_search_recur.mp4",
+      "poster": "/media/hello-algo/chapter_divide_and_conquer--binary_search_recur-poster.jpg",
+      "captions": "/media/hello-algo/chapter_divide_and_conquer--binary_search_recur.ar.vtt",
+      "duration": "2:18",
+      "bytes": 3037186,
+      "sha256": "042de27925dbe12ad93190a00e6776201173c6bc7944c5c132ccbbff303e23ca",
+      "added": "2026-12-20"
+    },
+    "/book/hello-algo/chapter_divide_and_conquer/build_binary_tree_problem/": {
+      "label": "الفصل الثاني عشر · مسألة بناء شجرة ثنائية",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_divide_and_conquer--build_binary_tree_problem.mp4",
+      "poster": "/media/hello-algo/chapter_divide_and_conquer--build_binary_tree_problem-poster.jpg",
+      "captions": "/media/hello-algo/chapter_divide_and_conquer--build_binary_tree_problem.ar.vtt",
+      "duration": "2:14",
+      "bytes": 2930184,
+      "sha256": "e9cb513c96818988fc78f0f81095a437923e65b9941301dbae7a3ff9a0f8fec2",
+      "added": "2026-12-20"
+    },
+    "/book/hello-algo/chapter_divide_and_conquer/hanota_problem/": {
+      "label": "الفصل الثاني عشر · مسألة أبراج هانوي",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_divide_and_conquer--hanota_problem.mp4",
+      "poster": "/media/hello-algo/chapter_divide_and_conquer--hanota_problem-poster.jpg",
+      "captions": "/media/hello-algo/chapter_divide_and_conquer--hanota_problem.ar.vtt",
+      "duration": "2:31",
+      "bytes": 3291302,
+      "sha256": "c60f4ca539df1e9679b4b7433858ae3fd4ea364bac5f0f865217611295cda9ce",
+      "added": "2026-12-20"
     }
   }
 }
