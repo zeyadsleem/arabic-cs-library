@@ -70,7 +70,7 @@
     },
     {
       "template": "closing",
-      "id": "kinney/visual-studio-code--working-with-dev-containers-p04",
+      "id": "kinney-visual-studio-code--working-with-dev-containers-p04",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "حاويات التطوير وملفات Dockerfile",

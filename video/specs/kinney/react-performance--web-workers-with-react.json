@@ -85,7 +85,7 @@
     },
     {
       "template": "closing",
-      "id": "kinney/react-performance--web-workers-with-react-p05",
+      "id": "kinney-react-performance--web-workers-with-react-p05",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "دمج WebAssembly في React",
