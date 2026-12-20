@@ -53,6 +53,27 @@ class IsolateBecomesMarkedBdi(unittest.TestCase):
         self.assertNotIn("<bdi", html)
 
 
+class SchemeInsideAnIsolatePair(unittest.TestCase):
+    """A URI written with its scheme inside a note's own isolate pair keeps the scheme.
+
+    No spec in the tree is shaped this way, which is why it would have bitten: the atom's
+    pattern matched from the host name, so "https://" was left behind in the credit and the
+    card drew a URL that was not the URL - and nothing objected, because nothing was shaped
+    like it. The atom is the copyable thing, so it carries the whole URL, and it carries no
+    isolate of the note's inside it.
+    """
+
+    def test_the_atom_carries_the_scheme(self):
+        note = "الرخصة \u2066https://creativecommons.org/licenses/by-nc-sa/4.0/\u2069 الترجمة"
+        html = scenes.closing({"title": "خاتمة", "title_en": "Closing", "byline": "b",
+                               "url": "u", "note": note})
+        start = html.index('data-note-atom="licence"')
+        atom = html[start:html.index("</span>", start)]
+        self.assertIn("https://creativecommons.org/licenses/by-nc-sa/4.0/", atom)
+        for isolate in ("\u2066", "\u2067", "\u2068", "\u2069"):
+            self.assertNotIn(isolate, atom)
+
+
 class TemplatesCarryIt(unittest.TestCase):
     def test_the_closing_note_marks_its_deed_uri(self):
         # The deed URI is drawn as its own atom since licence-atoms-0001: a nowrap span with

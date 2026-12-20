@@ -402,7 +402,11 @@ NOTE_GLUE = (
 )
 
 
-NOTE_URI = re.compile(r"[A-Za-z0-9][A-Za-z0-9.-]*\.[A-Za-z]{2,}(?:/[^\s\u00b7]*)?")
+# A URI is the whole URL, scheme included. Without the scheme in the pattern the atom took
+# "creativecommons.org/..." and left "https://" behind in the credit, so a note written with
+# a scheme - a shape no spec in the tree uses, which is exactly why it would have bitten -
+# drew a URL that was not the URL. The atom is the copyable thing, so it carries the scheme.
+NOTE_URI = re.compile(r"(?:https?://)?[A-Za-z0-9][A-Za-z0-9.-]*\.[A-Za-z]{2,}(?:/[^\s\u00b7]*)?")
 
 
 def note_blocks(text: str):
@@ -424,7 +428,9 @@ def note_blocks(text: str):
     for match in NOTE_URI.finditer(text):
         pass
     if match:
-        uri = match.group(0)
+        # The atom carries the URL and nothing else: a note may wrap its URI in a pair of
+        # its own, and a stray isolate inside the atom would print inside the copyable text.
+        uri = match.group(0).strip("\u2066\u2067\u2068\u2069")
         text = (text[:match.start()] + " " + text[match.end():]).strip()
     parts = [p.strip(" \u00b7") for p in text.split("\u00b7")]
     parts = [p for p in parts if p]

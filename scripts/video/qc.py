@@ -2094,6 +2094,21 @@ def isolate_latin_urls(text):
     return URL_RE.sub(lambda m: "\u2066" + m.group(0) + "\u2069", text)
 
 
+ARABIC_PUNCT = "\u061b\u060c\u061f"
+
+
+def tight_arabic_punct(text):
+    """Arabic punctuation attaches to the word before it and is followed by one space.
+
+    "Sriniously ؛ الترجمة" is the string that was wrong, not the renderer: ؛ belongs to the
+    word it follows, with the space after it. Composed here so the separator is written the
+    way it prints and the renderer's whitespace normalisation has nothing to do, which lets
+    the credit test compare strings exactly instead of comparing letters (main, 20 Dec 2026).
+    """
+    out = re.sub(r"\s+([" + ARABIC_PUNCT + r"])", r"\1", str(text or ""))
+    return re.sub(r"([" + ARABIC_PUNCT + r"])(?=\S)", r"\1 ", out)
+
+
 def _card_note_parts(book, note, licences):
     """The credit and the marker the table says to append, read in one place.
 
@@ -2101,7 +2116,7 @@ def _card_note_parts(book, note, licences):
     the credit already names the licence. The two forms below differ only in what
     they do with this pair, so the table is read once and cannot drift between them.
     """
-    credit = (note or "").strip()
+    credit = tight_arabic_punct((note or "").strip())
     row = (licences or {}).get(book) or {}
     marker = (row.get("marker_required") or "").strip()
     licence_id = (row.get("licence_id") or "").strip()
