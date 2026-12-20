@@ -1674,6 +1674,36 @@
       "sha256": "d98059eac3a175a44ebecf7f3f8ef778a0927b58e31347ada23aa00b9932c495",
       "added": "2026-12-20"
     },
+    "/book/hello-algo/chapter_dynamic_programming/unbounded_knapsack_problem/": {
+      "label": "الفصل الرابع عشر · مشكلة الحقيبة غير المحدودة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_dynamic_programming--unbounded_knapsack_problem.mp4",
+      "poster": "/media/hello-algo/chapter_dynamic_programming--unbounded_knapsack_problem-poster.jpg",
+      "captions": "/media/hello-algo/chapter_dynamic_programming--unbounded_knapsack_problem.ar.vtt",
+      "duration": "2:44",
+      "bytes": 3578638,
+      "sha256": "377698ad9600c5c10f2509979eccc5e3b5dbbd436cd7ea5420ffd6d87d9b3e7b",
+      "added": "2026-12-20"
+    },
+    "/book/hello-algo/chapter_dynamic_programming/edit_distance_problem/": {
+      "label": "الفصل الرابع عشر · مشكلة مسافة التحرير",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_dynamic_programming--edit_distance_problem.mp4",
+      "poster": "/media/hello-algo/chapter_dynamic_programming--edit_distance_problem-poster.jpg",
+      "captions": "/media/hello-algo/chapter_dynamic_programming--edit_distance_problem.ar.vtt",
+      "duration": "2:43",
+      "bytes": 3608050,
+      "sha256": "ffe1434739d72f1fde4774a97243c1efc6491a0a424514077440051c029d95f7",
+      "added": "2026-12-20"
+    },
+    "/book/hello-algo/chapter_dynamic_programming/summary/": {
+      "label": "الفصل الرابع عشر · ملخص",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_dynamic_programming--summary.mp4",
+      "poster": "/media/hello-algo/chapter_dynamic_programming--summary-poster.jpg",
+      "captions": "/media/hello-algo/chapter_dynamic_programming--summary.ar.vtt",
+      "duration": "2:35",
+      "bytes": 3376402,
+      "sha256": "12df25da2795c746856a0b9f87e9432d1e6feac0b5ed489a03a595b664faf417",
+      "added": "2026-12-20"
+    },
     "/book/hello-algo/chapter_graph/graph_operations/": {
       "label": "الفصل التاسع · العمليات الأساسية على الرسوم البيانية",
       "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_graph--graph_operations.mp4",
