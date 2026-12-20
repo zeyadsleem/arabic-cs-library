@@ -2558,6 +2558,42 @@ def gate_painted(cards):
     return problems, notes
 
 
+# The fields that carry a card's copy. Everything else on a scene is timing,
+# identity or a number the renderer derives, and none of it is what a viewer reads.
+CARD_COPY_SKIP = {"id", "template", "narration", "reveal_at", "duration", "url",
+                  "poster", "voice", "fps", "size", "title_px", "item_px", "item_pad"}
+
+
+def scene_copy(spec):
+    """Each scene's card copy beside the narration that reads it. No judgement.
+
+    Every gate in this file compares a film with itself, so a card that names no
+    left child while the voice names it passes all of them: each half is
+    internally consistent. A term-by-term comparison was measured against the
+    whole tree before it was built and notes 18 to 21 percent of scenes in every
+    formulation, because a card is a headline and a narration is a sentence and
+    their words differ by design - a list nobody would read.
+
+    So this does not judge. It puts the two texts where a person reads them once
+    per film, which is how the one defect of this class was found: somebody read
+    three bullets against the sentence under them.
+    """
+    out = []
+    for scene in spec.get("scenes") or []:
+        parts = []
+        for key, value in scene.items():
+            if key in CARD_COPY_SKIP:
+                continue
+            if isinstance(value, str):
+                parts.append(value)
+            elif isinstance(value, (list, tuple)):
+                parts.extend(str(v) for v in value if isinstance(v, str))
+        out.append({"id": scene.get("id"),
+                    "card": " ".join(p.strip() for p in parts if p.strip()),
+                    "narration": (scene.get("narration") or "").strip()})
+    return out
+
+
 def gate_provenance(spec):
     """A spec must say which page it belongs to.
 

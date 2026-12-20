@@ -1084,6 +1084,7 @@ def main(argv=None):
         "poster": {"scene": poster_index, "at": poster_at,
                    "reveal_at": float(poster_scene.get("reveal_at") or 0)},
         "clearance_notes": clearance_notes,
+        "scene_copy": qc.scene_copy(spec),
         "caption_notes": caption_notes,
         "bytes": os.path.getsize(video_path),
         "size_warning": qc.size_warning(video_path),
@@ -1146,6 +1147,9 @@ def main(argv=None):
         print("  size:", report["size_warning"])
     for note in report["head_notes"]:
         print("  head:", note)
+    if report.get("scene_copy"):
+        print(f"  copy: {len(report['scene_copy'])} scenes carry card copy beside their "
+              f"narration in qc.json - read them against each other")
     if report["font_notes"]:
         print(f"  fonts: {len(report['font_notes'])} reported not loaded "
               f"(not a failure; look at the frames)")
