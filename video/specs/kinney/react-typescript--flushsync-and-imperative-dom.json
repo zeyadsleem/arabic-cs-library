@@ -1,0 +1,106 @@
+{
+ "id": "kinney/react-typescript--flushsync-and-imperative-dom",
+ "book": "kinney",
+ "title": "flushSync and Imperative DOM with Types (flushSync والـ DOM الأمْرِيّ مع الأنواع)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Lecture 10 of 16 (المحاضرة 10 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--flushsync-and-imperative-dom.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-flushsync-and-imperative-dom-p01",
+   "kicker": "مخرج من الإعلاني",
+   "kicker_en": "Leaving the declarative",
+   "title": "حين تحتاج DOM نفسه",
+   "title_en": "When you need the DOM itself",
+   "items": [
+    "قياس عنصر أو تركيز حقل",
+    "أو ضبط توقيت حركة",
+    "فيُخرجك flushSync من التجميع"
+   ],
+   "narration": "نموذج React الإعلاني رائع إلى أن تحتاج التناغم مع DOM نفسه: قياس عنصر، أو تركيز حقل، أو ضبط توقيت حركة بدقّة. وهنا يأتي التحديث التزامني الذي يُفرّغ ما جمّعته React فورًا، ومساعدات التعامل الأمْرِيّ التي تمسك عنصر DOM مباشرة عبر مرجع.",
+   "duration": 25.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-flushsync-and-imperative-dom-p02",
+   "kicker": "لماذا يُجمَّع",
+   "kicker_en": "Why updates batch",
+   "title": "تجميع يوفّر التصيير",
+   "title_en": "Batching saves renders",
+   "items": [
+    "تحديثات متعددة تُجمَع معًا",
+    "فتُصيَّر مرة واحدة",
+    "والخروج عن ذلك استثناء"
+   ],
+   "narration": "تجمع React تحديثات حالة متعددة معًا لتفادي إعادة التصيير غير اللازمة، وهذا يحسّن الأداء لكنه يعني أن ما تراه في DOM قد لا يكون محدَّثًا في اللحظة نفسها. والتفريغ التزامني يلغي هذا التجميع لحظيًّا، فتصير الحالة في الشاشة قبل أن تُكمل الدالة.",
+   "duration": 26.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-flushsync-and-imperative-dom-p03",
+   "kicker": "المرجع",
+   "kicker_en": "The ref",
+   "title": "نوع العنصر من الوسم",
+   "title_en": "The element's type",
+   "items": [
+    "مرجع يحدّد نوع العنصر",
+    "فتصل إلى خصائصه بأمان",
+    "ولا تحتاج تحويلًا يدويًّا"
+   ],
+   "narration": "أما التعامل الأمْرِيّ فيقوم على المرجع: مرجع بنوع العنصر الذي تشير إليه، فتصير خصائصه وأساليبه معروفة للمصرِّف بلا تحويل يدوي. والمرجع إلى عنصر غير موجود في أول تصيير حالة يجب التعامل معها صراحةً، وإلا نالت شيفرتك قيمة غائبة.",
+   "duration": 23.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-flushsync-and-imperative-dom-p04",
+   "kicker": "الاقتصاد",
+   "kicker_en": "Economy",
+   "title": "استخدمه بقصد",
+   "title_en": "Use it on purpose",
+   "items": [
+    "مخرج لا أسلوب عمل",
+    "والاستخدام المتكرّر يُفسد الفائدة",
+    "ومعظم الحالات تُحلّ بالحالة"
+   ],
+   "narration": "وكلاهما مخرج من النموذج الإعلاني لا أسلوب عمل: استخدامه المتكرّر يُلغي فائدة التجميع ويعيدك إلى تحديثات متزامنة تفقدها React مجانًا. فالأصل أن تُحلّ الحالة بالحالة، ويُحفظ المخرج للحالات التي تحتاج قياسًا أو تركيزًا أو توقيتًا لا يمكن وصفه بالتصيير.",
+   "duration": 24.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript-flushsync-and-imperative-dom-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المستودعات الموحّدة وأنواع واجهة المستخدم المشتركة",
+   "title_en": "Install all dependencies",
+   "title_px": 72,
+   "byline": "القسم التالي · المستودعات الموحّدة وأنواع واجهة المستخدم المشتركة",
+   "url": "/book/kinney/react-typescript/monorepos-and-shared-ui-types/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى المستودعات الموحّدة وأنواع واجهة المستخدم المشتركة.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

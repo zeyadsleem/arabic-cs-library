@@ -1,0 +1,106 @@
+{
+ "id": "kinney/react-typescript--typescript-without-trying",
+ "book": "kinney",
+ "title": "Using TypeScript Without Even Trying (استخدام TypeScript دون أن تبذل جهدًا)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Lecture 10 of 16 (المحاضرة 10 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--typescript-without-trying.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-typescript-without-trying-p01",
+   "kicker": "القوة الخفية",
+   "kicker_en": "The hidden strength",
+   "title": "ما لا تكتبه",
+   "title_en": "What you do not write",
+   "items": [
+    "أقوى ما فيه ما لا تكتبه",
+    "فالاستنتاج يمنحك الفحص",
+    "دون تعليق نوع واحد"
+   ],
+   "narration": "أعظم قوة في TypeScript ليست الأنواع الصريحة التي تكتبها، بل الأنواع التي لا تضطر إلى كتابتها. فالمحرّك الحديث بارع في استنتاج ما قصدته، وكثيرًا ما تحصل على سلامة أنواع محكمة وإكمال تلقائي دون أي جهد إضافي.",
+   "duration": 22.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-typescript-without-trying-p02",
+   "kicker": "كيف يعمل",
+   "kicker_en": "How it works",
+   "title": "يقرأ بنية شيفرتك",
+   "title_en": "It reads your code",
+   "items": [
+    "يحلّل بنية الشيفرة",
+    "وتوقيعات دوالك وقيم إرجاعها",
+    "فيبني صورة كاملة"
+   ],
+   "narration": "السرّ أن TypeScript يحلّل بنية شيفرتك وتوقيعات دوالك وقيم إرجاعها ليبني صورة كاملة عن أنواعك. ولذلك تجد أنك تحصل على فوائد منه أكثر مما تدرك: نوع خاصية مستنتج من قيمة ابتدائية، ونوع معامل من موضع استدعائه.",
+   "duration": 22.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-typescript-without-trying-p03",
+   "kicker": "الخصائص",
+   "kicker_en": "Props",
+   "title": "نوع من الاستخدام",
+   "title_en": "Typed by use",
+   "items": [
+    "خصائص المكوّن تُستنتج من الاستخدام",
+    "أو تُكتب صراحةً عند الحدّ",
+    "والحدّ هو ما يراه غيرك"
+   ],
+   "narration": "خصائص المكوّن مثال واضح: يمكن استنتاجها من طريقة استخدام المكوّن أو من قيمة ابتدائية، وتُكتب صراحةً عند الحدّ الذي يراه غيرك. فالقاعدة أن تُترك الأنواع تعمل داخل الدالة، وأن تُكتب عند الواجهة التي يستعملها فريقك.",
+   "duration": 21.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-typescript-without-trying-p04",
+   "kicker": "الحدّ",
+   "kicker_en": "The limit",
+   "title": "حين لا يكفي الاستنتاج",
+   "title_en": "When it is not enough",
+   "items": [
+    "القيم الفارغة تحتاج نوعًا",
+    "والحدود العامة كذلك",
+    "وما يُستنتج خطأً يُكتب صراحةً"
+   ],
+   "narration": "حدّ ذلك أن الاستنتاج لا يكفي في مواضع معروفة: المصفوفة الفارغة، والكائن الفارغ، وحدود الواجهات العامة، وكل ما يستنتج نوعًا أوسع مما تريد. فتُكتب هذه صراحةً، وتبقى بقية الشيفرة بلا تعليقات نوع، وهذا هو الاستخدام الذي لا يُلاحظ.",
+   "duration": 23.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript-typescript-without-trying-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "استخدام useLayoutEffect وتحديد أنواع التأثيرات",
+   "title_en": "Use Layout Effect And Effect Typing",
+   "title_px": 72,
+   "byline": "القسم التالي · استخدام useLayoutEffect وتحديد أنواع التأثيرات",
+   "url": "/book/kinney/react-typescript/use-layout-effect-and-effect-typing/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى useLayoutEffect وتحديد أنواع التأثيرات.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

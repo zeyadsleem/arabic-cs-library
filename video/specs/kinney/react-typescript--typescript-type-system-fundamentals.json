@@ -1,0 +1,106 @@
+{
+ "id": "kinney/react-typescript--typescript-type-system-fundamentals",
+ "book": "kinney",
+ "title": "TypeScript Type System Fundamentals (أساسيات نظام أنواع TypeScript)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Lecture 10 of 16 (المحاضرة 10 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--typescript-type-system-fundamentals.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-typescript-type-system-fundamentals-p01",
+   "kicker": "الشكل لا الاسم",
+   "kicker_en": "Shape, not name",
+   "title": "تصنيف بنيوي",
+   "title_en": "Structural typing",
+   "items": [
+    "التوافق بالبنية لا بالاسم",
+    "فما يشبه البطّة بطّة",
+    "وهذا يغيّر كل شيء"
+   ],
+   "narration": "قبل إتقان React مع TypeScript تحتاج فهم كيف يفكّر TypeScript في الأنواع: لا كـ Java أو C# حيث الأنواع أصناف ووراثة، بل تصنيف بنيوي. إن مشى كالبطّة وصوّت كالبطّة فهو بطّة: التوافق يُحدَّد بشكل النوع لا باسمه ولا بمكان تعريفه.",
+   "duration": 25.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-typescript-type-system-fundamentals-p02",
+   "kicker": "النتيجة",
+   "kicker_en": "The consequence",
+   "title": "واجهة صغيرة تكفي",
+   "title_en": "A small interface is enough",
+   "items": [
+    "لا تحتاج إلى وراثة صريحة",
+    "فأي كائن يحمل الشكل يقبل",
+    "والتسمية للقراءة لا للفحص"
+   ],
+   "narration": "نتيجة ذلك أنك لا تحتاج إلى وراثة صريحة كي يقبل نوعٌ كائنًا: يكفي أن يحمل الكائن الشكل المطلوب. والأسماء تبقى للقراءة والتوثيق لا للفحص، ولهذا يقبل المصرِّف كائنًا من مكتبة أخرى لم تسمع بنوعك ما دام شكله مطابقًا.",
+   "duration": 23.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-typescript-type-system-fundamentals-p03",
+   "kicker": "المزالق",
+   "kicker_en": "The traps",
+   "title": "شكل زائد وشكل ناقص",
+   "title_en": "Extra and missing",
+   "items": [
+    "كائن بشكل زائد يمرّ",
+    "وكائن ناقص خاصية يُرفض",
+    "والمزلق في الأول"
+   ],
+   "narration": "في هذا التصنيف مزلقان: الكائن الناقص خاصية يُرفض فورًا وهو واضح، والكائن الذي يحمل شكلًا زائدًا يمرّ ما دام يحمل المطلوب. والمزلق في الثاني، لأن خطأً إملائيًّا في خاصية زائدة لا يُكتشف، وقد تظنّ أنك مرّرت شيئًا ولم تمرّره.",
+   "duration": 24.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-typescript-type-system-fundamentals-p04",
+   "kicker": "الأساس",
+   "kicker_en": "The base",
+   "title": "ما يُبنى عليه الباقي",
+   "title_en": "What the rest rests on",
+   "items": [
+    "فهم الأنواع يوضّح كل نمط",
+    "ويجعل رسائل الخطأ مفهومة",
+    "فتكتب أنواعًا تساعد لا تعيق"
+   ],
+   "narration": "حين تستقرّ هذه المفاهيم يصير كل نمط في React أوضح: تفهم لماذا يُقبل مكوّن ويُرفض آخر، ولماذا تشير رسالة الخطأ إلى خاصية لم تسمّها، وتكتب أنواعًا تساعدك بدل أن تعيقك. والأساس البنيوي هو ما يُبنى عليه كل ما بعده.",
+   "duration": 24.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript-typescript-type-system-fundamentals-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "استخدام TypeScript دون أن تبذل جهدًا",
+   "title_en": "Using TypeScript Without Even Trying",
+   "title_px": 72,
+   "byline": "القسم التالي · استخدام TypeScript دون أن تبذل جهدًا",
+   "url": "/book/kinney/react-typescript/typescript-without-trying/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى استخدام TypeScript دون أن تبذل جهدًا.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

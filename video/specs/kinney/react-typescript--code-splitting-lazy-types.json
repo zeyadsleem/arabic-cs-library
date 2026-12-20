@@ -1,0 +1,106 @@
+{
+ "id": "kinney/react-typescript--code-splitting-lazy-types",
+ "book": "kinney",
+ "title": "Code-Splitting and Lazy Types (تقسيم الشيفرة والأنواع الكسولة)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Lecture 10 of 16 (المحاضرة 10 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--code-splitting-lazy-types.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-code-splitting-lazy-types-p01",
+   "kicker": "حمولة أصغر",
+   "kicker_en": "A smaller bundle",
+   "title": "مقاطع تُحمَّل عند الحاجة",
+   "title_en": "Chunks on demand",
+   "items": [
+    "الحزمة الواحدة تكبر بلا حدّ",
+    "فتُقسَّم مقاطع تُجلب عند الحاجة",
+    "فيصل المستخدم إلى ما يحتاجه أولًا"
+   ],
+   "narration": "تقسيم الشيفرة يبدو مخيفًا وهو أبسط مما يظنّ كثيرون: أنت تخبر الحُزّام أن ينشئ مقاطع منفصلة تُحمَّل عند الحاجة بدل حشر كل شيء في حزمة واحدة ضخمة. والفائدة أن المستخدم يجلب ما يحتاجه في الصفحة التي يفتحها، لا شيفرة صفحات لن يزورها.",
+   "duration": 26.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-code-splitting-lazy-types-p02",
+   "kicker": "التحميل الكسول",
+   "kicker_en": "Lazy loading",
+   "title": "مكوّن يُجلب عند الطلب",
+   "title_en": "A component fetched on demand",
+   "items": [
+    "دالة تُعيد وعدًا بمكوّن",
+    "وتُعرض داخل حدّ انتظار",
+    "فلا تظهر شاشة بيضاء"
+   ],
+   "narration": "في React يُحمَّل المكوّن كسولًا بدالّة تُعيد وعدًا بتحميله، ويُعرض داخل حدّ انتظار يعرض بديلًا أثناء الجلب. ومن دون هذا الحدّ يرى المستخدم شاشة بيضاء في اللحظة التي ينتظر فيها المقطع، فيظنّ أن الصفحة تعطّلت.",
+   "duration": 21.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-code-splitting-lazy-types-p03",
+   "kicker": "الأنواع",
+   "kicker_en": "The types",
+   "title": "الفحص لا يسقط",
+   "title_en": "Checking survives",
+   "items": [
+    "المكوّن الكسول يُفحص كالعادي",
+    "وخصائصه تُتحقّق",
+    "والإكمال التلقائي يبقى"
+   ],
+   "narration": "المهم أن التقسيم لا يُسقط أمان الأنواع: المكوّن المحمّل كسولًا يحصل على الفحص نفسه الذي يحصل عليه العادي، وتُتحقّق خصائصه كما هو متوقّع، ويبقى الإكمال التلقائي في المحرّر. وهذا يتحقّق حين يُنمَّط وعد التحميل، لأن الوعد غير المنمَّط يفتح الباب لنوع مفقود.",
+   "duration": 26.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-code-splitting-lazy-types-p04",
+   "kicker": "الحدّ",
+   "kicker_en": "The limit",
+   "title": "لا تقسّم كل شيء",
+   "title_en": "Do not split everything",
+   "items": [
+    "كل مقطع طلب شبكة",
+    "والكثير منها يُبطئ البداية",
+    "فالتقسيم بحسب الطريق لا بحسب الملف"
+   ],
+   "narration": "حدّ هذا التحسين أن كل مقطع طلب شبكة إضافي، فإذا قُسّمت الشيفرة إلى مقاطع صغيرة كثيرة صار الوقت الأول أسوأ لا أفضل. والتقسيم المعقول يكون على حدود المسارات أو الشاشات الثقيلة التي لا يحتاجها كل زائر، ويُقاس أثره لا يُفترض.",
+   "duration": 25.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript-code-splitting-lazy-types-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "flushSync والـ DOM الأمْرِيّ مع الأنواع",
+   "title_en": "flushSync and Imperative DOM with Types",
+   "title_px": 72,
+   "byline": "القسم التالي · flushSync والـ DOM الأمْرِيّ مع الأنواع",
+   "url": "/book/kinney/react-typescript/flushsync-and-imperative-dom/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى flushSync والتعامل الأمْرِيّ مع DOM.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

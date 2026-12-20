@@ -1,0 +1,106 @@
+{
+ "id": "kinney/react-typescript--resource-preloading-apis-types",
+ "book": "kinney",
+ "title": "Resource Preloading APIs with TypeScript (التحميل المسبق للمصادر بأنواع API)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Lecture 10 of 16 (المحاضرة 10 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--resource-preloading-apis-types.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-resource-preloading-apis-types-p01",
+   "kicker": "الوقت الصحيح",
+   "kicker_en": "The right moment",
+   "title": "أرشد المتصفّح",
+   "title_en": "Advise the browser",
+   "items": [
+    "التحميل المسبق إرشاد لا أمر",
+    "فابدأ جلب ما ستحتاجه قريبًا",
+    "وأجّل ما لا يلزم"
+   ],
+   "narration": "أداء الويب ليس خوادم سريعة وحزمًا محسّنة فقط، بل تحميل المصادر الصحيحة في الوقت الصحيح. والتحميل المسبق في جوهره إرشادات للمتصفّح: ابدأ جلب هذا الخط الآن، أو هذه الوحدة ستُستخدم في الصفحة التالية، فجهّزها في لحظة فراغ.",
+   "duration": 23.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-resource-preloading-apis-types-p02",
+   "kicker": "ثلاث واجهات",
+   "kicker_en": "Three APIs",
+   "title": "تحميل وتهيئة وجلب مسبق",
+   "title_en": "Preload, preinit, prefetch",
+   "items": [
+    "واجهة تحمّل مصدرًا حرجًا",
+    "وواجهة تهيّئ سكربتًا أو نمطًا",
+    "وواجهة تجلب ما سيُستخدم لاحقًا"
+   ],
+   "narration": "تقدّم React ثلاث واجهات متكاملة: واحدة تحمّل مصدرًا حرجًا تحتاجه الصفحة الحالية، وواحدة تهيّئ سكربتًا أو ورقة أنماط فتنفّذه أو تطبّقه، وواحدة تجلب ما سيُستخدم في تنقّل لاحق بأولوية منخفضة. والتنسيق بينها هو ما يمنع الطلب المكرّر.",
+   "duration": 23.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-resource-preloading-apis-types-p03",
+   "kicker": "الخطأ الشائع",
+   "kicker_en": "The common bug",
+   "title": "طلب مكرّر وأولوية خاطئة",
+   "title_en": "Twice loaded, wrong priority",
+   "items": [
+    "الورقة نفسها تُجلب مرتين",
+    "أو سكربت بأولوية لا تناسبه",
+    "لأن الإرشاد كُتب بلا نوع"
+   ],
+   "narration": "من دون تهيئة سليمة تجد نفسك تحمّل ورقة الأنماط مرتين، أو تُحمّل مسبقًا سكربتًا بأولوية لا تناسب موضعه، فيزاحم المصادر الحرجة على النطاق. والسبب أن الإرشاد كُتب بلا نوع: نصّ حرّ لا يفحصه المصرِّف ولا يمنع تكراره.",
+   "duration": 23.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-resource-preloading-apis-types-p04",
+   "kicker": "المساعد",
+   "kicker_en": "The helper",
+   "title": "غلّف الإرشاد بنوع",
+   "title_en": "Wrap the advice in a type",
+   "items": [
+    "دالّة واحدة لكل نوع مصدر",
+    "تعرف الامتداد والأولوية",
+    "وتمنع الإرشاد المكرّر"
+   ],
+   "narration": "الحلّ مساعدات مكتوبة النوع: دالّة لكل نوع من المصادر تعرف الامتداد الذي تقبله والأولوية التي تضعها، فتمرّر المسار مرة واحدة ولا يُكرَّر الإرشاد. وبهذا يصير التحميل المسبق موثوقًا: يُكتب مرة في مكان واحد ويُستدعى من المكوّنات بلا تفاصيل متكرّرة.",
+   "duration": 24.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript-resource-preloading-apis-types-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أساسيات نظام أنواع TypeScript",
+   "title_en": "TypeScript Type System Fundamentals",
+   "title_px": 80,
+   "byline": "القسم التالي · أساسيات نظام أنواع TypeScript",
+   "url": "/book/kinney/react-typescript/typescript-type-system-fundamentals/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى أساسيات نظام أنواع TypeScript.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

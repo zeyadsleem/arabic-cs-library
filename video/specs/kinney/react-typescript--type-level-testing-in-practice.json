@@ -1,0 +1,106 @@
+{
+ "id": "kinney/react-typescript--type-level-testing-in-practice",
+ "book": "kinney",
+ "title": "Type-Level Testing in Practice (اختبار الأنواع في الممارسة)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Lecture 10 of 16 (المحاضرة 10 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--type-level-testing-in-practice.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-type-level-testing-in-practice-p01",
+   "kicker": "انحدار صامت",
+   "kicker_en": "Silent regression",
+   "title": "الأنواع تتدهور بلا صوت",
+   "title_en": "Types regress quietly",
+   "items": [
+    "تغيير في نوع عام لا يُشعرك بشيء",
+    "والاختبارات العادية تمرّ",
+    "فتُكتب اختبارات للأنواع نفسها"
+   ],
+   "narration": "يمكن للأنواع أن تتدهور بصمت: تعدّل نوعًا عامًّا أو تحميلًا زائدًا فيمرّ كل اختبار عادي، لأن السلوك لم يتغيّر. واختبارات مستوى الأنواع تكشف هذا عند إعادة تشكيل الأنواع العامة والتحميلات والواجهات العامة، فتصير الأنواع نفسها شيئًا يُختبر.",
+   "duration": 23.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-type-level-testing-in-practice-p02",
+   "kicker": "الأداة",
+   "kicker_en": "The tool",
+   "title": "توقّع نوع",
+   "title_en": "Expect a type",
+   "items": [
+    "أداة تقارن نوعًا متوقّعًا",
+    "وتفشل حين يختلف",
+    "وتعمل داخل الاختبارات نفسها"
+   ],
+   "narration": "الأداة تقارن نوعًا متوقّعًا بنوع ما يعيده تعبيرك: تكتب ما تتوقّع أن يكون عليه، فإن اختلف فشل الاختبار. وهي تعمل داخل مجموعة الاختبارات نفسها، فلا تحتاج مسارًا منفصلًا، ويمكن ربطها بالتكامل المستمر كما تربط اختبارات الوحدة.",
+   "duration": 22.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-type-level-testing-in-practice-p03",
+   "kicker": "المكوّنات متعدّدة الأشكال",
+   "kicker_en": "Polymorphic components",
+   "title": "نوع الخصائص يتغيّر",
+   "title_en": "Props change with the element",
+   "items": [
+    "مكوّن يغيّر عنصره",
+    "فتتغيّر خصائصه معه",
+    "والاختبار يثبّت ذلك"
+   ],
+   "narration": "أكثر ما يستفيد من هذا الاختبار المكوّنات متعدّدة الأشكال: مكوّن يغيّر العنصر الذي يصيّره فتتغيّر خصائصه المقبولة معه. فتُثبَّت هذه العلاقة باختبار نوع، فلا يمرّ تغيير داخلي يوسّع الخصائص أو يضيّقها دون أن يلاحظه أحد.",
+   "duration": 21.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-type-level-testing-in-practice-p04",
+   "kicker": "الحماية",
+   "kicker_en": "Protection",
+   "title": "ثبّت واجهتك العامة",
+   "title_en": "Pin the public API",
+   "items": [
+    "صدّر الأنواع صراحةً",
+    "ولقطات للأنواع العامة",
+    "والتغطية ميزانية لا شعار"
+   ],
+   "narration": "لمن ينشر مكتبة، تُصدَّر الأنواع صراحةً وتُثبَّت بلقطات، وتصير تغطية الأنواع ميزانية: منع النوع المفتوح، وفرض فحص الفهارس، وربط إصدار المكتبة باجتياز تحقّقات الأنواع. وبهذا يعرف المستخدم أن الترقية لن تكسر واجهته دون إعلان.",
+   "duration": 21.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript-type-level-testing-in-practice-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الأصول وإقرارات الوحدات",
+   "title_en": "Assets and Module Declarations",
+   "title_px": 88,
+   "byline": "القسم التالي · الأصول وإقرارات الوحدات",
+   "url": "/book/kinney/react-typescript/assets-and-module-declarations/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى الأصول وإقرارات الوحدات.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

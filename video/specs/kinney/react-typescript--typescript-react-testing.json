@@ -1,0 +1,106 @@
+{
+ "id": "kinney/react-typescript--typescript-react-testing",
+ "book": "kinney",
+ "title": "TypeScript React Testing (اختبار React مع TypeScript)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Lecture 10 of 16 (المحاضرة 10 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--typescript-react-testing.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-typescript-react-testing-p01",
+   "kicker": "طبقة ثقة",
+   "kicker_en": "A layer of trust",
+   "title": "اختبار يفحص النوع أيضًا",
+   "title_en": "Types checked by tests",
+   "items": [
+    "الاختبار يفحص السلوك",
+    "والأنواع تُفحص داخل الاختبار نفسه",
+    "فيسقط ما لا يُصرَّف وما لا يعمل"
+   ],
+   "narration": "اختبار مكوّنات React مع TypeScript يضيف طبقة ثقة: لا يتحقّق من السلوك فحسب، بل يضمن أن الأنواع سليمة داخل الاختبار نفسه. فالاختبار المكتوب بأنواع صحيحة لا يُصرَّف إن استُخدم المكوّن على غير واجهته، ويسقط إن لم يعمل كما توحي أنواعه.",
+   "duration": 25.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-typescript-react-testing-p02",
+   "kicker": "الإعداد",
+   "kicker_en": "Setup",
+   "title": "تعريفات وتهيئة",
+   "title_en": "Types and config",
+   "items": [
+    "تعريفات أنواع لأدوات الاختبار",
+    "وتهيئة تُشغّل TypeScript في الاختبارات",
+    "ومطابقات مخصّصة تُنمَّط"
+   ],
+   "narration": "يبدأ الإعداد بتعريفات أنواع لأدوات الاختبار حتى تعرف دوال التوقّع والمطابقات، وتهيئة تُشغّل TypeScript داخل ملفات الاختبار بلا خطوة بناء منفصلة. ومن أراد مطابقات مخصّصة كتب لها نوعًا، فتصير جزءًا من الفحص لا استثناءً منه.",
+   "duration": 21.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-typescript-react-testing-p03",
+   "kicker": "الأنماط",
+   "kicker_en": "Patterns",
+   "title": "خصائص وخُطّافات ومحاكاة",
+   "title_en": "Props, hooks, mocks",
+   "items": [
+    "اختبار الخصائص كما تُمرَّر",
+    "وخُطّاف مخصّص يُختبر وحده",
+    "ومحاكاة وحدة بنوعها"
+   ],
+   "narration": "أكثر الأنماط تكرارًا ثلاثة: اختبار مكوّن بخصائص يمرّرها الاختبار فيتحقق من التصيير، واختبار خطّاف مخصّص وحده ليعرف ما يعيده ومتى يتغيّر، ومحاكاة وحدة أو مكوّن بنوعه الصحيح بدل استبداله بكائن بلا شكل. والمحاكاة بلا نوع هي أسرع طريق إلى اختبار يمرّ على شيفرة مكسورة.",
+   "duration": 27.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-typescript-react-testing-p04",
+   "kicker": "اللاتزامن",
+   "kicker_en": "Async",
+   "title": "انتظر النتيجة لا الوقت",
+   "title_en": "Await the result",
+   "items": [
+    "مكوّنات تجلب بيانات تحتاج انتظارًا",
+    "لا تأخيرًا ثابتًا",
+    "والنوع يوضّح شكل ما يصل"
+   ],
+   "narration": "اختبار المكوّنات التي تجلب بيانات يحتاج انتظارًا لظهور النتيجة لا تأخيرًا ثابتًا، لأن التأخير الثابت ينجح على جهازك ويفشل في التكامل المستمر. والنوع هنا يوضّح شكل ما يصل، فيكتب الاختبار بيانات وهمية مطابقة لما يتوقّعه المكوّن بدل شكل مخترع.",
+   "duration": 24.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript-typescript-react-testing-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "اختبار الأنواع في الممارسة",
+   "title_en": "Type-Level Testing in Practice",
+   "title_px": 88,
+   "byline": "القسم التالي · اختبار الأنواع في الممارسة",
+   "url": "/book/kinney/react-typescript/type-level-testing-in-practice/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى اختبار الأنواع في الممارسة.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

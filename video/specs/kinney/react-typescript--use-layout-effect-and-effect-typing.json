@@ -1,0 +1,106 @@
+{
+ "id": "kinney/react-typescript--use-layout-effect-and-effect-typing",
+ "book": "kinney",
+ "title": "Use Layout Effect And Effect Typing (استخدام useLayoutEffect وتحديد أنواع التأثيرات)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Lecture 10 of 16 (المحاضرة 10 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--use-layout-effect-and-effect-typing.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-use-layout-effect-and-effect-typing-p01",
+   "kicker": "الفرق الجوهري",
+   "kicker_en": "The core difference",
+   "title": "قبل الرسم وبعده",
+   "title_en": "Before and after paint",
+   "items": [
+    "أحدهما يعمل بعد تحديث DOM",
+    "والآخر تزامنيًّا قبل الرسم",
+    "والاختيار يغيّر ما يراه المستخدم"
+   ],
+   "narration": "يبدو الخطّافان متطابقين على السطح، وفروق التوقيت بينهما قد تصنع الواجهة أو تهدمها: أحدهما يعمل بعد تحديث DOM، والآخر يعمل تزامنيًّا قبل أن يرسم المتصفّح. واختيار الخطأ يعني تخطيطًا وامضًا أو حركة متقطّعة يراها المستخدم قبل أن تُصحَّح.",
+   "duration": 23.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-use-layout-effect-and-effect-typing-p02",
+   "kicker": "الاختيار",
+   "kicker_en": "The choice",
+   "title": "اقرأ القياس قبل الرسم",
+   "title_en": "Measure before paint",
+   "items": [
+    "قياس أو تمرير موضع يحتاج الأول",
+    "وجلب أو اشتراك يحتاج الثاني",
+    "والتزامن يكلّف"
+   ],
+   "narration": "القاعدة العملية: إن كان التأثير يقرأ قياسًا أو يضبط موضعًا يجب أن يراه المستخدم صحيحًا من أول رسم، فهو من النوع التزامني. وإن كان يجلب بيانات أو يشترك في حدث فلا حاجة إلى التزامن، لأن حجبه للرسم مكلف بلا مقابل مرئي.",
+   "duration": 25.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-use-layout-effect-and-effect-typing-p03",
+   "kicker": "الأنواع",
+   "kicker_en": "The types",
+   "title": "مرجع بنوعه",
+   "title_en": "A ref with its type",
+   "items": [
+    "مرجع العنصر يُنمَّط صراحةً",
+    "فلا قيمة غائبة في أول تصيير",
+    "وقائمة الاعتماديات تُفحص"
+   ],
+   "narration": "مع TypeScript يُنمَّط مرجع العنصر صراحةً، فتعرف أن قيمته قد تكون غائبة في أول تصيير وتتعامل معها بدل أن تفترض وجودها. وقائمة الاعتماديات تُفحص أيضًا: كل ما تقرأه في التأثير ولم يُذكر فيها يُنبّهك عليه الفحص، وهو أشهر مصدر للحلقات والإغلاقات القديمة.",
+   "duration": 26.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-use-layout-effect-and-effect-typing-p04",
+   "kicker": "المزالق",
+   "kicker_en": "The traps",
+   "title": "تحذير الخادم والتزامن",
+   "title_en": "Server warning, sync cost",
+   "items": [
+    "الخطّاف التزامني لا يعمل على الخادم",
+    "فتُقيَّد استخداماته",
+    "والاستثناء لا يصير قاعدة"
+   ],
+   "narration": "مزلقان يجب أن يُقالا: الخطّاف التزامني لا يعمل أثناء التصيير على الخادم فيُنبَّه عليه، ولذلك يُقيَّد استخدامه أو يُغلَّف بحيث لا يُستدعى هناك. والثاني أن التزامن يكلّف دائمًا، فإذا صار الخطّاف التزامني هو المستخدم في كل مكان فأنت تدفع ثمنًا بلا فائدة.",
+   "duration": 26.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript-use-layout-effect-and-effect-typing-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "useOptimistic والتحديثات المتفائلة ذات الأنواع",
+   "title_en": "useOptimistic and Typed Optimistic Updates",
+   "title_px": 72,
+   "byline": "القسم التالي · useOptimistic والتحديثات المتفائلة ذات الأنواع",
+   "url": "/book/kinney/react-typescript/useoptimistic-typed-optimism/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى التفاؤل المحدَّد الأنواع.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

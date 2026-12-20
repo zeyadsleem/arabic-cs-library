@@ -1,0 +1,106 @@
+{
+ "id": "kinney/react-typescript--assets-and-module-declarations",
+ "book": "kinney",
+ "title": "Assets and Module Declarations (الأصول وإقرارات الوحدات)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Lecture 10 of 16 (المحاضرة 10 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--assets-and-module-declarations.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-assets-and-module-declarations-p01",
+   "kicker": "ما لا يعرفه المصرِّف",
+   "kicker_en": "What it cannot read",
+   "title": "صور وأنماط وخطوط",
+   "title_en": "Images, styles, fonts",
+   "items": [
+    "تستورد ما ليس JavaScript",
+    "والمصرِّف لا يعرف امتداده",
+    "فيشتكي عند كل استيراد"
+   ],
+   "narration": "حين تبني تطبيق React فأنت لا تكتب JavaScript وTypeScript فقط: تستورد أنماطًا وصورًا وملفات رسم وخطوطًا. وTypeScript لا يعرف افتراضيًّا ماذا يفعل بملف ليس JavaScript ولا TypeScript، فيشتكي عند كل استيراد من هذه الامتدادات حتى تُعرَّف له.",
+   "duration": 23.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-assets-and-module-declarations-p02",
+   "kicker": "الإقرار",
+   "kicker_en": "The declaration",
+   "title": "عرّف الامتداد",
+   "title_en": "Declare the extension",
+   "items": [
+    "ملف إقرارات بصيغة d.ts",
+    "يقول ما نوع هذا الاستيراد",
+    "فتختفي الشكوى ويأتي الإكمال"
+   ],
+   "narration": "الحلّ ملفات إقرارات: ملف بصيغة تعريفية يقول للمصرِّف ما نوع الملفات ذات الامتداد الفلاني، فيعرف أن استيراد ورقة أنماط يعطي كائنًا وأن استيراد صورة يعطي مسارًا نصيًّا. وبهذا تختفي أخطاء «لا أجد هذه الوحدة» ويأتي الإكمال التلقائي الصحيح.",
+   "duration": 23.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-assets-and-module-declarations-p03",
+   "kicker": "أين تعيش",
+   "kicker_en": "Where they live",
+   "title": "مجلد أنواع أو ملف قائم",
+   "title_en": "A types folder",
+   "items": [
+    "في أي موضع يراه المصرِّف",
+    "والأسلوب المتّبع مجلد أنواع",
+    "أو داخل تعريفاتك الموجودة"
+   ],
+   "narration": "تعيش إقرارات الوحدات في ملفات تعريفية في أي موضع يراه المصرِّف، والأسلوب المتّبع أن تُجمع في مجلد أنواع داخل الشيفرة أو تُضاف إلى ملفات التعريف الموجودة. والمهم أن تكون ضمن ما يقرأه المصرِّف، وإلا فالإقرار موجود ولا أثر له.",
+   "duration": 24.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-assets-and-module-declarations-p04",
+   "kicker": "الدقة",
+   "kicker_en": "Precision",
+   "title": "عام أو مخصّص",
+   "title_en": "Generic or precise",
+   "items": [
+    "إقرار عام لكل امتداد",
+    "أو إقرار يحدّد الشكل",
+    "فالأخصّ يعطي فحصًا أدقّ"
+   ],
+   "narration": "يمكن أن يكون الإقرار عامًّا فيقبل كل امتداد ويعطي نوعًا واسعًا، أو مخصّصًا فيحدّد شكل ما يعيده. والعام أسرع كتابةً والأخصّ أدقّ فحصًا، لأن النوع الواسع يمرّ ولا يمنع خطأً. والاختيار بحسب ما إذا كنت تحتاج إلى فحص الاستيراد نفسه.",
+   "duration": 25.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript-assets-and-module-declarations-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تقسيم الشيفرة والأنواع الكسولة",
+   "title_en": "Code-Splitting and Lazy Types",
+   "title_px": 80,
+   "byline": "القسم التالي · تقسيم الشيفرة والأنواع الكسولة",
+   "url": "/book/kinney/react-typescript/code-splitting-lazy-types/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى تقسيم الشيفرة والأنواع الكسولة.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

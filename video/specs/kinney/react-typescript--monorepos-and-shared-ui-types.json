@@ -1,0 +1,106 @@
+{
+ "id": "kinney/react-typescript--monorepos-and-shared-ui-types",
+ "book": "kinney",
+ "title": "Install all dependencies (المستودعات الموحّدة وأنواع واجهة المستخدم المشتركة)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Lecture 10 of 16 (المحاضرة 10 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--monorepos-and-shared-ui-types.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-monorepos-and-shared-ui-types-p01",
+   "kicker": "نسخ متكرّر",
+   "kicker_en": "Copied twice",
+   "title": "الزرّ نفسه في مشروعين",
+   "title_en": "One button, two copies",
+   "items": [
+    "مكوّن يُنسخ بين التطبيقات",
+    "وأنواع تُكرَّر معه",
+    "فيختلفان بعد شهر"
+   ],
+   "narration": "بناء التطبيقات معزولة يصلح حتى تحتاج إلى مشاركة مكوّن أو أنواع بين مشاريع عدّة، فتنتبه إلى أنك تنسخ الزرّ نفسه وتكرّر واجهات TypeScript في كل مشروع. والمشكلة أن النسختين تختلفان بعد شهر، فيصير إصلاح واحد إصلاحين.",
+   "duration": 22.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-monorepos-and-shared-ui-types-p02",
+   "kicker": "الحلّ",
+   "kicker_en": "The fix",
+   "title": "مستودع واحد وحزم",
+   "title_en": "One repo, many packages",
+   "items": [
+    "مستودع واحد يحوي حزمًا",
+    "تستورد بعضها من بعض",
+    "ويُبنى كل منها ويُنشر وحده"
+   ],
+   "narration": "المستودع الموحّد يحلّ ذلك: مستودع واحد يحوي حزمًا عدّة يستطيع بعضها الاستيراد من بعض مع الإبقاء على أمان الأنواع، وأدوات تُعين على بناء كل حزمة واختبارها ونشرها باستقلال. فيبقى المكوّن في موضع واحد، وتستهلكه التطبيقات من مصدر واحد.",
+   "duration": 23.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-monorepos-and-shared-ui-types-p03",
+   "kicker": "المكتبة المشتركة",
+   "kicker_en": "The shared library",
+   "title": "مكوّنات وأنواع معًا",
+   "title_en": "Components and their types",
+   "items": [
+    "حزمة واجهة مستخدم واحدة",
+    "تقدّم المكوّن وتعريف نوعه",
+    "فتستهلكها التطبيقات معًا"
+   ],
+   "narration": "أهمّ ما يُشترك في هذا النمط مكتبة واجهة المستخدم: حزمة تقدّم المكوّن وتعريف نوعه معًا، فتستهلكها التطبيقات فتحصل على التصيير وعلى فحص الخصائص في الوقت نفسه. ومن دون ذلك تُستورد المكوّنات بلا أنواع، ويعود التكرار من الباب الخلفي.",
+   "duration": 23.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-monorepos-and-shared-ui-types-p04",
+   "kicker": "الحدّ",
+   "kicker_en": "The cost",
+   "title": "أدوات قبل أن تربح",
+   "title_en": "Tooling before payoff",
+   "items": [
+    "بناء كل حزمة على حدة",
+    "وربط الاستيراد بينها",
+    "وإلا صار المستودع عبئًا"
+   ],
+   "narration": "للمستودع الموحّد كلفة: تحتاج أدوات تبني كل حزمة على حدة وتربط الاستيراد بينها وتحلّ ترتيب البناء، وإلا صار كل تعديل في حزمة يقتضي بناء كل شيء. فالقرار ليس «مستودع واحد أفضل» بل هل عندك ما يكفي من الشيفرة المشتركة ليستحقّ هذا الربط.",
+   "duration": 26.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript-monorepos-and-shared-ui-types-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "قراءة المهام بواسطة TypeScript",
+   "title_en": "Reading Todos - GET Requests and Type Safety",
+   "title_px": 80,
+   "byline": "القسم التالي · قراءة المهام بواسطة TypeScript",
+   "url": "/book/kinney/react-typescript/reading-todos-get-typescript/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى قراءة المهام بطلبات GET.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

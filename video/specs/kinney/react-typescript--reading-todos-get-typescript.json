@@ -1,0 +1,106 @@
+{
+ "id": "kinney/react-typescript--reading-todos-get-typescript",
+ "book": "kinney",
+ "title": "Reading Todos - GET Requests and Type Safety (قراءة المهام بواسطة TypeScript)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Lecture 10 of 16 (المحاضرة 10 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--reading-todos-get-typescript.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-reading-todos-get-typescript-p01",
+   "kicker": "ليس طلبًا فحسب",
+   "kicker_en": "More than a request",
+   "title": "قراءة تحتاج أكثر",
+   "title_en": "Reading needs more",
+   "items": [
+    "طلب GET يبدو بسيطًا",
+    "لكن التطبيق يحتاج ترقيمًا وتصفية",
+    "وترتيبًا وتخزينًا مؤقتًا"
+   ],
+   "narration": "جلب المهام قد يبدو بسيطًا: طلب قراءة واحد. لكن التطبيقات الإنتاجية تحتاج ترقيم صفحات وتصفية وبحثًا وترتيبًا وذاكرة مؤقتة، وكل ميزة منها تضيف معاملات إلى الطلب. وTypeScript يجعل هذه المعاملات مكتوبة من طرف الواجهة حتى المكوّن الذي يعرض النتيجة.",
+   "duration": 24.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-reading-todos-get-typescript-p02",
+   "kicker": "الترقيم",
+   "kicker_en": "Pagination",
+   "title": "صفحة وحجم",
+   "title_en": "Page and size",
+   "items": [
+    "رقم الصفحة وحجمها معاملان",
+    "والاستجابة تحمل عدّادًا كليًّا",
+    "فتعرف هل بقي المزيد"
+   ],
+   "narration": "الترقيم يضيف معاملين: رقم الصفحة وحجمها، وتضيف الاستجابة عدّادًا كليًّا إلى جانب العناصر. ومن دون العدّاد لا تعرف الواجهة هل بقي المزيد، فإمّا تُخفي زرّ «المزيد» أو تعرضه دائمًا فيصطدم المستخدم بصفحة فارغة.",
+   "duration": 20.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-reading-todos-get-typescript-p03",
+   "kicker": "التصفية",
+   "kicker_en": "Filtering",
+   "title": "معاملات اختيارية",
+   "title_en": "Optional parameters",
+   "items": [
+    "البحث والحالة والترتيب",
+    "وكلها اختيارية في الطلب",
+    "فالنوع يفرض شكلها"
+   ],
+   "narration": "التصفية تضيف معاملات اختيارية للبحث والحالة والترتيب، وكلها قد تُترك. والنوع هنا يفرض شكلها: أي القيم يقبلها كل معامل، وأيّها يمكن أن يُترك، وكيف تُبنى في الرابط. وبهذا لا يمرّ معامل مكتوب خطأً إلى الخادم ثم يعود بنتيجة غير متوقّعة.",
+   "duration": 25.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-reading-todos-get-typescript-p04",
+   "kicker": "التمرير اللانهائي",
+   "kicker_en": "Infinite scroll",
+   "title": "احفظ ما وصل",
+   "title_en": "Keep what arrived",
+   "items": [
+    "الصفحة التالية تُضاف لا تُستبدل",
+    "والحالة تجمع الصفحات",
+    "والتخزين المؤقت يمنع التكرار"
+   ],
+   "narration": "التمرير اللانهائي نمط شائع لهذه القراءة: تُجلب الصفحة التالية وتُضاف إلى ما وصل بدل أن تحلّ محلّه، فتجمع الحالة صفحات متعدّدة. ومعها تخزين مؤقت يمنع إعادة جلب ما جُلب، وإلا تضاعفت الطلبات كلما عاد المستخدم إلى أعلى القائمة.",
+   "duration": 23.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript-reading-todos-get-typescript-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التحميل المسبق للمصادر بأنواع API",
+   "title_en": "Resource Preloading APIs with TypeScript",
+   "title_px": 80,
+   "byline": "القسم التالي · التحميل المسبق للمصادر بأنواع API",
+   "url": "/book/kinney/react-typescript/resource-preloading-apis-types/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى واجهات التحميل المسبق للمصادر.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}
