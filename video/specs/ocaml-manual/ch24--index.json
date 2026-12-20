@@ -144,7 +144,7 @@
    "title_en": "25 Fuzzing with afl-fuzz",
    "byline": "الفصل التالي · الاختبار العشوائي باستخدام afl-fuzz",
    "url": "/book/ocaml-manual/ch25/index/",
-   "note": "دليل لغة OCaml — Xavier Leroy, Damien Doligez, Alain Frisch, Jacques Garrigue, Didier Rémy, KC Sivaramakrishnan and Jérôme Vouillon, INRIA (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0",
+   "note": "دليل لغة OCaml — Xavier Leroy, Damien Doligez, Alain Frisch, Jacques Garrigue, Didier Rémy, KC Sivaramakrishnan and Jérôme Vouillon, INRIA (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-SA 4.0",
    "narration": "في الفصل القادم ننتقل إلى الاختبار العشوائي: كيف تبحث أداة عن مدخلات تُسقط برنامجك.",
    "reveal_at": "auto",
    "duration": 14,

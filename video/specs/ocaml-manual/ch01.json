@@ -235,7 +235,7 @@
    "title": "نظام الوحدات",
    "byline": "Chapter 2: The module system (الفصل 2: نظام الوحدات)",
    "url": "https://ocaml.org/manual/5.5/",
-   "note": "دليل لغة OCaml — Xavier Leroy, Damien Doligez, Alain Frisch, Jacques Garrigue, Didier Rémy, KC Sivaramakrishnan and Jérôme Vouillon, INRIA (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0",
+   "note": "دليل لغة OCaml — Xavier Leroy, Damien Doligez, Alain Frisch, Jacques Garrigue, Didier Rémy, KC Sivaramakrishnan and Jérôme Vouillon, INRIA (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-SA 4.0",
    "duration": 20.0,
    "reveal_at": "auto",
    "narration": "هذا الفصل يفتح الكتاب كله. في الفصل الثاني ننتقل إلى نظام الوحدات، وهو ما يبني به OCaml البرامج الكبيرة من أجزاء صغيرة. والدليل كامل على موقع ocaml.org."

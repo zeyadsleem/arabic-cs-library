@@ -96,7 +96,7 @@
    "title_en": "Arithmetic",
    "byline": "الفصل التالي · الحسابيات",
    "url": "/book/learn-ocaml/arithmetic/index/",
-   "note": "تعلّم البرمجة بلغة OCaml — Sylvain Conchon and Jean-Christophe Filliâtre (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0",
+   "note": "تعلّم البرمجة بلغة OCaml — Sylvain Conchon and Jean-Christophe Filliâtre (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-SA 4.0",
    "narration": "في الفصل القادم ننتقل إلى الحسابيات: الخوارزمية الإقليدية، والرفع إلى الأس بالتربيع، والحساب النمطي، وحساب المصفوفات.",
    "reveal_at": "auto",
    "duration": 14

@@ -80,7 +80,7 @@
    "title_en": "31 The compiler front-end",
    "byline": "الفصل التالي · واجهة المترجم الأمامية",
    "url": "/book/ocaml-manual/ch31/index/",
-   "note": "دليل لغة OCaml — Xavier Leroy, Damien Doligez, Alain Frisch, Jacques Garrigue, Didier Rémy, KC Sivaramakrishnan and Jérôme Vouillon, INRIA (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0",
+   "note": "دليل لغة OCaml — Xavier Leroy, Damien Doligez, Alain Frisch, Jacques Garrigue, Didier Rémy, KC Sivaramakrishnan and Jérôme Vouillon, INRIA (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-SA 4.0",
    "narration": "في الفصل القادم ننتقل إلى واجهة المترجم الأمامية: كيف تُقرأ شيفرة OCaml وتُعالج قبل الترجمة.",
    "reveal_at": "auto",
    "duration": 14

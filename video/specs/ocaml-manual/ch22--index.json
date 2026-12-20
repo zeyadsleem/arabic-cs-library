@@ -96,7 +96,7 @@
    "title_en": "23 Interfacing C with OCaml",
    "byline": "الفصل التالي · الربط البيني مع لغة C",
    "url": "/book/ocaml-manual/ch23/index/",
-   "note": "دليل لغة OCaml — Xavier Leroy, Damien Doligez, Alain Frisch, Jacques Garrigue, Didier Rémy, KC Sivaramakrishnan and Jérôme Vouillon, INRIA (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0",
+   "note": "دليل لغة OCaml — Xavier Leroy, Damien Doligez, Alain Frisch, Jacques Garrigue, Didier Rémy, KC Sivaramakrishnan and Jérôme Vouillon, INRIA (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-SA 4.0",
    "narration": "في الفصل القادم ننتقل إلى الربط البيني مع لغة C: كيف تُمرَّر القيم بين اللغتين، وكيف يُتعايش مع جامع القمامة.",
    "reveal_at": "auto",
    "duration": 14

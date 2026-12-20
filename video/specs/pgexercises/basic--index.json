@@ -24,7 +24,7 @@
       "title_px": 84,
       "byline": "الفصل الثاني · عمليات الربط والاستعلامات الفرعية",
       "url": "/book/pgexercises/joins/index/",
-      "note": "تمارين PostgreSQL التفاعلية — Alisdair Owens (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0",
+      "note": "تمارين PostgreSQL التفاعلية — Alisdair Owens (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
       "reveal_at": "auto",
       "narration": "في الفصل التالي ننتقل إلى عمليات الربط والاستعلامات الفرعية: كيف نجمع جداول عدة في نتيجة واحدة، ونضع استعلامًا داخل استعلام. تابع معنا."
     }

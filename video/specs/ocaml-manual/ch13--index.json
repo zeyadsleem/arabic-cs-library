@@ -128,7 +128,7 @@
    "title_en": "14 The toplevel system or REPL (ocaml)",
    "byline": "الفصل التالي · النظام التفاعلي أو REPL (ocaml)",
    "url": "/book/ocaml-manual/ch14/index/",
-   "note": "دليل لغة OCaml — Xavier Leroy, Damien Doligez, Alain Frisch, Jacques Garrigue, Didier Rémy, KC Sivaramakrishnan and Jérôme Vouillon, INRIA (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0",
+   "note": "دليل لغة OCaml — Xavier Leroy, Damien Doligez, Alain Frisch, Jacques Garrigue, Didier Rémy, KC Sivaramakrishnan and Jérôme Vouillon, INRIA (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-SA 4.0",
    "narration": "في الفصل القادم ننتقل إلى النظام التفاعلي: كيف تُجرَّب التعابير سطرًا سطرًا، وما التوجيهات التي يقبلها.",
    "reveal_at": "auto",
    "duration": 14

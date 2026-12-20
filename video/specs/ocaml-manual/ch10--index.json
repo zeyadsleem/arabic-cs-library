@@ -128,7 +128,7 @@
    "title_en": "11 The OCaml language",
    "byline": "الفصل التالي · لغة OCaml",
    "url": "/book/ocaml-manual/ch11/index/",
-   "note": "دليل لغة OCaml — Xavier Leroy, Damien Doligez, Alain Frisch, Jacques Garrigue, Didier Rémy, KC Sivaramakrishnan and Jérôme Vouillon, INRIA (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0",
+   "note": "دليل لغة OCaml — Xavier Leroy, Damien Doligez, Alain Frisch, Jacques Garrigue, Didier Rémy, KC Sivaramakrishnan and Jérôme Vouillon, INRIA (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-SA 4.0",
    "narration": "في الفصل القادم نبدأ مرجع اللغة نفسه: من الاصطلاحات المعجمية إلى القيم والأنواع والتعابير.",
    "reveal_at": "auto",
    "duration": 14

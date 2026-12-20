@@ -128,7 +128,7 @@
    "title_en": "Disjoint Sets",
    "byline": "الفصل التالي · المجموعات المنفصلة",
    "url": "/book/learn-ocaml/disjoint-sets/index/",
-   "note": "تعلّم البرمجة بلغة OCaml — Sylvain Conchon and Jean-Christophe Filliâtre (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0",
+   "note": "تعلّم البرمجة بلغة OCaml — Sylvain Conchon and Jean-Christophe Filliâtre (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-SA 4.0",
    "narration": "في الفصل القادم ننتقل إلى المجموعات المنفصلة: بنية صغيرة تحلّ مشكلة الاتصال في الرسوم بكلفة تكاد تكون ثابتة.",
    "reveal_at": "auto",
    "duration": 14

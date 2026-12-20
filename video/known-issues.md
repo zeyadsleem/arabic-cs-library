@@ -1893,3 +1893,4 @@ that page can be identical to the page's whole title. A Latin headline only pass
 prints no Arabic at all, because the check returns early there. So the number rises to 100 in this
 commit with the page named, and it is the only rise this file has taken: every other change to it
 has been a fall after rows were fixed. (video, 20 Dec)
+- `gen_closing_cards.credit_line()` wraps the licence URI in bidi isolates (U+2066/U+2069) when it composes a note, and no spec may carry an isolate: the isolates belong to render time (`qc.card_note` adds them). The 405 ShareAlike cards rewritten on 20 Dec took the sentence from that function and left the isolates out. Regenerating a spec with the generator as it stands would write them back in, so the function needs fixing before the next regeneration - found 20 Dec, not fixed.

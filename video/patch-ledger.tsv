@@ -481,3 +481,4 @@ f492845c0fb2932d5c05feb60d8475cceb6c651420d568df671b81f79e135089	diff --git a/vi
 a9906e586e589c4b3620409e40ff7fdc08f4485eaaee9770c41325457f99f505	video(sicp): the ten pages SICP was missing, from frontmatter	2026-12-20
 c86eaea4afaf81425aa8bce1095e800955e052f62da2fea2a2e21f1986ec07af	video(xv6): the thirteen pages the book had no film for	2026-12-20
 b68c1d4a12e5947d4c145280eae41bda604542b628d7dca1cc8a740f497c6f28	diff --git a/video/specs/patterns-dev/client-side-rendering.json b/video/specs/patterns-dev/client-side-rendering.json	2026-12-20
+6f52c8de270a0bf972d802c24cc515e4081141c59f40be99916cbf9705077313	video(licences): 405 ShareAlike cards state the licence, and	2026-12-20

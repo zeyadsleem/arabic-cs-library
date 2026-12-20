@@ -144,7 +144,7 @@
    "title_en": "Graph Algorithms",
    "byline": "الفصل التالي · خوارزميات الرسوم البيانية",
    "url": "/book/learn-ocaml/graph-algorithms/index/",
-   "note": "تعلّم البرمجة بلغة OCaml — Sylvain Conchon and Jean-Christophe Filliâtre (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0",
+   "note": "تعلّم البرمجة بلغة OCaml — Sylvain Conchon and Jean-Christophe Filliâtre (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-SA 4.0",
    "narration": "في الفصل القادم ننتقل إلى خوارزميات الرسوم البيانية: البحث بالعرض والعمق، وأقصر مسار، والشجرة الممتدة الدنيا.",
    "reveal_at": "auto",
    "duration": 14

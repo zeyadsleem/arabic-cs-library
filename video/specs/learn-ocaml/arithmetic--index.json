@@ -128,7 +128,7 @@
    "title_en": "Dynamic Programming and Memoization",
    "byline": "الفصل التالي · البرمجة الديناميكية",
    "url": "/book/learn-ocaml/dynamic-programming/index/",
-   "note": "تعلّم البرمجة بلغة OCaml — Sylvain Conchon and Jean-Christophe Filliâtre (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0",
+   "note": "تعلّم البرمجة بلغة OCaml — Sylvain Conchon and Jean-Christophe Filliâtre (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-SA 4.0",
    "narration": "في الفصل القادم ننتقل إلى البرمجة الديناميكية والحفظ: كيف نتجنّب إعادة حساب ما حُسب.",
    "reveal_at": "auto",
    "duration": 14

@@ -128,7 +128,7 @@
    "title_en": "Sorting Algorithms",
    "byline": "الفصل التالي · خوارزميات الترتيب",
    "url": "/book/learn-ocaml/sorting/index/",
-   "note": "تعلّم البرمجة بلغة OCaml — Sylvain Conchon and Jean-Christophe Filliâtre (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0",
+   "note": "تعلّم البرمجة بلغة OCaml — Sylvain Conchon and Jean-Christophe Filliâtre (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-SA 4.0",
    "narration": "في الفصل القادم ننتقل إلى خوارزميات الترتيب: أربع خوارزميات، وتعقيد أمثل، وتقييم تجريبي.",
    "reveal_at": "auto",
    "duration": 14

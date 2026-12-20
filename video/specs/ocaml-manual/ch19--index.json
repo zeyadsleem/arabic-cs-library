@@ -128,7 +128,7 @@
    "title_en": "20 The debugger (ocamldebug)",
    "byline": "الفصل التالي · المنقّح (ocamldebug)",
    "url": "/book/ocaml-manual/ch20/index/",
-   "note": "دليل لغة OCaml — Xavier Leroy, Damien Doligez, Alain Frisch, Jacques Garrigue, Didier Rémy, KC Sivaramakrishnan and Jérôme Vouillon, INRIA (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0",
+   "note": "دليل لغة OCaml — Xavier Leroy, Damien Doligez, Alain Frisch, Jacques Garrigue, Didier Rémy, KC Sivaramakrishnan and Jérôme Vouillon, INRIA (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-SA 4.0",
    "narration": "في الفصل القادم ننتقل إلى المنقّح: كيف تُترجم من أجل التنقيح، وكيف تُفحص الحالة عند نقطة توقّف.",
    "reveal_at": "auto",
    "duration": 14

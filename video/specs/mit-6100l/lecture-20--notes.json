@@ -103,7 +103,7 @@
       "title_px": 66,
       "byline": "الصفحة التالية · المحاضرة 21: قياس زمن البرامج وعدّ العمليات",
       "url": "/book/mit-6100l/lecture-21/notes/",
-      "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+      "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
       "id": "mit-6100l-l20n-p05",
       "reveal_at": "auto",
       "narration": "في المحاضرة القادمة ننتقل من الشيفرة إلى سرعتها: كيف نقيس زمن برنامج، وكيف نعدّ عملياته.",

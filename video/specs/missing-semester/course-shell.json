@@ -135,7 +135,7 @@
    "title_px": 96,
    "byline": "الدرس الثاني · بيئة سطر الأوامر",
    "url": "/book/missing-semester/command-line-environment/index",
-   "note": "The Missing Semester — MIT (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+   "note": "The Missing Semester — MIT (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
    "reveal_at": "auto",
    "narration": "المحاضرة التالية تبني على هذه: كيف تتعامل برامج سطر الأوامر مع الوسائط والتدفقات ومتغيّرات البيئة وأكواد الإرجاع والإشارات، وكيف تتصل بجهاز بعيد، وكيف تجعل من مُعالج الأوامر بيتًا تعمل فيه. اقرأ صفحة الدرس، وجرّب الأوامر على جهازك قبل أن تكمل.",
    "duration": 29.567

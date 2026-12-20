@@ -199,7 +199,7 @@
    "title": "الخطوات الأولى",
    "byline": "Chapter 2: First Steps with OCaml (الفصل 2: الخطوات الأولى)",
    "url": "https://ocaml.org/",
-   "note": "تعلّم البرمجة بلغة OCaml — Sylvain Conchon and Jean-Christophe Filliâtre (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0",
+   "note": "تعلّم البرمجة بلغة OCaml — Sylvain Conchon and Jean-Christophe Filliâtre (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-SA 4.0",
    "id": "learn-ocaml-working-environment-p09",
    "reveal_at": "auto",
    "narration": "في الفصل القادم نبدأ الخطوات الأولى: التعابير، والقيم، والأنواع، وأولى الدوال. والكتاب متاح مجانًا على موقع OCaml."
