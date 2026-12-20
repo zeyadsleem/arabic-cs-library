@@ -2840,13 +2840,14 @@
     },
     "/book/kinney/react-performance/index/": {
       "label": "الفيديو التاسع · أداء React",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--react-performance--index-v3.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--react-performance--index-v4.mp4",
       "poster": "/media/kinney/react-performance--index-poster.jpg",
       "captions": "/media/kinney/react-performance--index.ar.vtt",
-      "duration": "1:51",
-      "bytes": 3113495,
-      "sha256": "f1304851bea8c75a3c4d128c36e8e9fc26cf7523b09f5b5fd60d1e4f95ac742f",
-      "added": "2026-12-13"
+      "duration": "2:38",
+      "bytes": 3811914,
+      "sha256": "487eda99342452752f79b6237dde6257d65ecfbecfd399293f333735adb596b0",
+      "added": "2026-12-13",
+      "repointed": "2026-12-16"
     },
     "/book/kinney/react-typescript/index/": {
       "label": "الفيديو العاشر · React مع TypeScript",
@@ -6885,7 +6886,7 @@
       "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--openclaw--installation.mp4",
       "poster": "/media/kinney/openclaw--installation-poster.jpg",
       "captions": "/media/kinney/openclaw--installation.ar.vtt",
-      "duration": "1:24",
+      "duration": "1:23",
       "bytes": 1832787,
       "sha256": "a077329b2b7d1b84f43b891861a0a76b0a1018219540b386ebd4ef653153579c",
       "added": "2026-12-20"
@@ -6925,7 +6926,7 @@
       "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--openclaw--llm-task.mp4",
       "poster": "/media/kinney/openclaw--llm-task-poster.jpg",
       "captions": "/media/kinney/openclaw--llm-task.ar.vtt",
-      "duration": "2:15",
+      "duration": "2:14",
       "bytes": 3024629,
       "sha256": "faf4dbd1b2e074c296a7a08a92775ce59c991c8b6cac8f640df67df562b57145",
       "added": "2026-12-20"
@@ -6965,10 +6966,80 @@
       "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--openclaw--syncing-cookies-to-a-remote-gateway.mp4",
       "poster": "/media/kinney/openclaw--syncing-cookies-to-a-remote-gateway-poster.jpg",
       "captions": "/media/kinney/openclaw--syncing-cookies-to-a-remote-gateway.ar.vtt",
-      "duration": "1:50",
+      "duration": "1:49",
       "bytes": 2483722,
       "sha256": "95549a7735f598a05e78cb24f5b0b40abcdee06636af2353b01e8676063ca11d",
       "added": "2026-12-20"
+    },
+    "/book/kinney/figma/aligning-objects/": {
+      "label": "الفيديو الرابع والعشرون بعد المئة · محاذاة الكائنات",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--figma--aligning-objects.mp4",
+      "poster": "/media/kinney/figma--aligning-objects-poster.jpg",
+      "captions": "/media/kinney/figma--aligning-objects.ar.vtt",
+      "duration": "2:09",
+      "bytes": 3035504,
+      "sha256": "628f6fc6a899c833ea297e51c6e2dbc622b548cae16dab1647f0b63568c632b3",
+      "added": "2026-12-16"
+    },
+    "/book/kinney/figma/constraints/": {
+      "label": "الفيديو السابع والعشرون بعد المئة · القيود",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--figma--constraints.mp4",
+      "poster": "/media/kinney/figma--constraints-poster.jpg",
+      "captions": "/media/kinney/figma--constraints.ar.vtt",
+      "duration": "2:04",
+      "bytes": 2727306,
+      "sha256": "62c11e45f737c73684e1e1546fcc319f3d48d1dd459dc9da101a0fd720e3b795",
+      "added": "2026-12-16"
+    },
+    "/book/kinney/figma/auto-layout/": {
+      "label": "الفيديو التاسع والعشرون بعد المئة · التخطيط التلقائي",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--figma--auto-layout.mp4",
+      "poster": "/media/kinney/figma--auto-layout-poster.jpg",
+      "captions": "/media/kinney/figma--auto-layout.ar.vtt",
+      "duration": "1:59",
+      "bytes": 2746604,
+      "sha256": "85b50da1bd57b2af87ad0be2f0fad3eb78ca970ac069bd3327793a71ca09f770",
+      "added": "2026-12-16"
+    },
+    "/book/kinney/figma/components/": {
+      "label": "الفيديو الخامس والثلاثون بعد المئة · المكوّنات",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--figma--components.mp4",
+      "poster": "/media/kinney/figma--components-poster.jpg",
+      "captions": "/media/kinney/figma--components.ar.vtt",
+      "duration": "2:12",
+      "bytes": 2898277,
+      "sha256": "e858ddf655ba442f22a1ae789f5d3004a436cbe0f2f35382fe2eac4d0f3ccedd",
+      "added": "2026-12-16"
+    },
+    "/book/kinney/figma/component-properties/": {
+      "label": "الفيديو السادس والثلاثون بعد المئة · خصائص المكوّن",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--figma--component-properties.mp4",
+      "poster": "/media/kinney/figma--component-properties-poster.jpg",
+      "captions": "/media/kinney/figma--component-properties.ar.vtt",
+      "duration": "2:19",
+      "bytes": 3164407,
+      "sha256": "75e45d076d7cc2b42e67ad3bc070102c5da945c7308feeb2035f0d25188a1866",
+      "added": "2026-12-16"
+    },
+    "/book/kinney/figma/adding-a-dark-theme-to-the-button/": {
+      "label": "الفيديو السابع والأربعون بعد المئة · إضافة الوضع الداكن",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--figma--adding-a-dark-theme-to-the-button.mp4",
+      "poster": "/media/kinney/figma--adding-a-dark-theme-to-the-button-poster.jpg",
+      "captions": "/media/kinney/figma--adding-a-dark-theme-to-the-button.ar.vtt",
+      "duration": "1:48",
+      "bytes": 2485500,
+      "sha256": "03fd2a473653eab033cc28a74189502ae7e2d489fad407d093486acdaee87b6d",
+      "added": "2026-12-16"
+    },
+    "/book/kinney/figma/building-a-checkbox-component/": {
+      "label": "الفيديو الثامن والأربعون بعد المئة · بناء مكوّن مربّع اختيار",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--figma--building-a-checkbox-component.mp4",
+      "poster": "/media/kinney/figma--building-a-checkbox-component-poster.jpg",
+      "captions": "/media/kinney/figma--building-a-checkbox-component.ar.vtt",
+      "duration": "1:50",
+      "bytes": 2390254,
+      "sha256": "a9b786d81ccf01e0e12a9c8c6e8184d59f90314089ffc0649fb38be740722851",
+      "added": "2026-12-16"
     }
   }
 }
