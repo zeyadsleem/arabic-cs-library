@@ -1,0 +1,100 @@
+{
+ "id": "hono/getting-started--supabase-functions",
+ "book": "hono",
+ "title": "Supabase Edge Functions",
+ "head_left": "Hono Documentation (التوثيق الكامل)",
+ "head_right": "Supabase Edge Functions",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "provenance": {
+  "page": "content/hono/getting-started--supabase-functions.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "hono-sb-p01",
+   "title": "Supabase Edge Functions",
+   "title_en": "Supabase Edge Functions",
+   "items": [
+    "بديل مفتوح المصدر لـ Firebase",
+    "دوالّ حافة بـ Deno",
+    "موزّعة قريبًا من المستخدمين"
+   ],
+   "narration": "Supabase بديل مفتوح المصدر لـ Firebase، يقدّم قاعدة بيانات ومصادقة وتخزينًا، ودوالّ حافة موزّعة عالميًّا. ودوالّ الحافة تُكتب بـ Deno، فيعمل Hono عليها كما يعمل على Deno نفسه.",
+   "duration": 14.96,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-sb-p02",
+   "kicker": "الإعداد",
+   "title": "الإعداد",
+   "title_en": "Setup",
+   "items": [
+    "تثبيت أداة Supabase",
+    "ثم تهيئة المشروع",
+    "وإنشاء دالة hello-world"
+   ],
+   "narration": "تبدأ بتثبيت أداة Supabase، ثم تهيّئ مشروعًا في مجلّد محلي، ثم تنشئ دالة حافة باسم hello-world. ينشئ الأمر بنية المجلّد والملفّ التي ستكتب فيها التطبيق.",
+   "duration": 13.7,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-sb-p03",
+   "kicker": "البداية",
+   "title": "مرحبًا بالعالم",
+   "title_en": "Hello World",
+   "items": [
+    "تعديل index.ts داخل الدالة",
+    "تطبيق Hono كالمعتاد",
+    "ثم تشغيل محلي"
+   ],
+   "narration": "تعدّل الملفّ index.ts داخل مجلّد الدالة، فتنشئ تطبيق Hono وتعرّف مسارًا يردّ نصًّا. والكتابة هي الكتابة نفسها على Deno، لأنّ دوالّ الحافة تعمل على Deno في الأساس.",
+   "duration": 14.54,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-sb-p04",
+   "kicker": "التشغيل",
+   "title": "التشغيل المحلي",
+   "title_en": "Run locally",
+   "items": [
+    "أمر التشغيل مع العلم",
+    "وتجاوز التحقّق من JWT",
+    "أثناء التطوير فقط"
+   ],
+   "narration": "تشغّل الدالة محليًّا بأمر الأداة، ومع العلم الذي يتجاوز التحقّق من JWT تستطيع نداءها بلا رمز أثناء التطوير. وهذا التجاوز للتطوير وحده، فلا تُبقيه في الإنتاج.",
+   "duration": 14.12,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hono-sb-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "Alibaba Cloud Function Compute",
+   "title_en": "Alibaba Cloud Function Compute",
+   "byline": "الفيديو الخامس والثلاثون · Alibaba Cloud Function Compute",
+   "url": "/book/hono/getting-started/ali-function-compute/",
+   "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+   "narration": "ثم ننتقل إلى WebAssembly مع WASI.",
+   "duration": 5.72,
+   "reveal_at": "auto"
+  }
+ ]
+}

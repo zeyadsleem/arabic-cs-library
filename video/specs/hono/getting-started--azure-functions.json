@@ -1,0 +1,100 @@
+{
+ "id": "hono/getting-started--azure-functions",
+ "book": "hono",
+ "title": "Azure Functions",
+ "head_left": "Hono Documentation (التوثيق الكامل)",
+ "head_right": "Azure Functions",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "provenance": {
+  "page": "content/hono/getting-started--azure-functions.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "hono-az-p01",
+   "title": "Azure Functions",
+   "title_en": "Azure Functions",
+   "items": [
+    "منصة بدون خادم من Azure",
+    "بمحوّل من طرف ثالث",
+    "V4 على Node.js 18 أو أحدث"
+   ],
+   "narration": "Azure Functions منصة بدون خادم من Microsoft Azure، تشغّل كودك استجابةً للأحداث وتدير الموارد نيابةً عنك. لم يُصمَّم Hono لها في البداية، لكن مع محوّل من طرف ثالث يعمل عليها مع الإصدار الرابع.",
+   "duration": 17.06,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-az-p02",
+   "kicker": "التثبيت",
+   "title": "تثبيت الأدوات",
+   "title_en": "Install the CLI",
+   "items": [
+    "أدوات Azure الأساسية",
+    "عبر Homebrew على macOS",
+    "أو مدير حزم آخر"
+   ],
+   "narration": "قبل المشروع تحتاج أدوات Azure Functions الأساسية، وتُثبَّت على macOS عبر Homebrew، ولأنظمة التشغيل الأخرى عبر مدير الحزم المناسب أو الحزمة الرسمية. بها تُنشأ الدوال وتُشغَّل محليًّا.",
+   "duration": 14.54,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-az-p03",
+   "kicker": "الإعداد",
+   "title": "الإعداد",
+   "title_en": "Setup",
+   "items": [
+    "مشروع بموديل V4",
+    "host.json ببادئة فارغة",
+    "وإلّا فكلّ مسار يبدأ بـ /api"
+   ],
+   "narration": "تنشئ مشروع TypeScript بموديل V4، ثم تعدّل host.json لتفرّغ بادئة المسار الافتراضية. وإن تركت البادئة كما هي، وجب أن تبدأ كلّ مسارات Hono بـ api، وإلّا لم يطابق الطلب أيّ مسار.",
+   "duration": 16.22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-az-p04",
+   "kicker": "البداية",
+   "title": "مرحبًا بالعالم",
+   "title_en": "Hello World",
+   "items": [
+    "src/app.ts للتطبيق",
+    "httpTrigger.ts للدالة",
+    "handle من المحوّل"
+   ],
+   "narration": "تكتب التطبيق في src/app.ts كما في أيّ مشروع Hono، ثم تنشئ src/functions/httpTrigger.ts وتصدّر فيه معالجًا من محوّل Azure. ثم تشغّل الخادم محليًّا وتزور المسار، وبعده تنشر إلى Azure.",
+   "duration": 14.96,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hono-az-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "Google Cloud Run",
+   "title_en": "Google Cloud Run",
+   "byline": "الصفحة التالية · Google Cloud Run",
+   "url": "/book/hono/getting-started/google-cloud-run/",
+   "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+   "narration": "ثم ننتقل إلى Google Cloud Run.",
+   "duration": 5.72,
+   "reveal_at": "auto"
+  }
+ ]
+}

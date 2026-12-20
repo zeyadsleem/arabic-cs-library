@@ -1,0 +1,115 @@
+{
+ "id": "hono/getting-started--cloudflare-workers",
+ "book": "hono",
+ "title": "Cloudflare Workers (بيئة تشغيل JavaScript على الحافة)",
+ "head_left": "Hono Documentation (التوثيق الكامل)",
+ "head_right": "Cloudflare Workers (بيئة تشغيل JavaScript على الحافة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "provenance": {
+  "page": "content/hono/getting-started--cloudflare-workers.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "hono-cfw-p01",
+   "title": "بيئة تشغيل JavaScript على الحافة",
+   "title_en": "Cloudflare Workers",
+   "items": [
+    "بيئة تشغيل على الحافة",
+    "Wrangler للأوامر",
+    "TypeScript بلا إعداد"
+   ],
+   "narration": "Cloudflare Workers بيئة تشغيل جافاسكربت على الحافة، داخل شبكة Cloudflare. تطوّر محليًّا وتنشر بأوامر قليلة عبر Wrangler، وهو يتضمّن مترجمًا فيكتب الكود بالتايب سكربت بلا إعداد إضافي.",
+   "duration": 14.54,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-cfw-p02",
+   "kicker": "الإعداد",
+   "title": "الإعداد",
+   "title_en": "Setup",
+   "items": [
+    "create-hono بقالب workers",
+    "ثم تثبيت التبعيات",
+    "src/index.ts"
+   ],
+   "narration": "تبدأ المشروع بأمر create-hono وتختار قالب workers، ثم تثبّت التبعيات وتنتقل إلى المجلّد. وبذلك يصير لديك تطبيق صغير جاهز في src/index.ts، وهيكل مشروع واضح.",
+   "duration": 13.28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-cfw-p03",
+   "kicker": "التشغيل",
+   "title": "التشغيل",
+   "title_en": "Run",
+   "items": [
+    "خادم التطوير المحلي",
+    "ثم localhost:8787",
+    "وتغيير المنفذ من إعداد Wrangler"
+   ],
+   "narration": "تشغّل خادم التطوير محليًّا، ثم تفتح المنفذ ثمانية آلاف وسبعمئة وسبعة وثمانين. ولتغيير المنفذ تعدّل إعداد Wrangler في ملفّ toml أو json أو jsonc، أو تمرّر الخيار في سطر الأوامر.",
+   "duration": 15.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-cfw-p04",
+   "kicker": "النشر",
+   "title": "النشر",
+   "title_en": "Deploy",
+   "items": [
+    "النشر بأمر wrangler",
+    "أو سكربت deploy",
+    "وضبط مدير الحزم"
+   ],
+   "narration": "إن كان لديك حساب Cloudflare فتنشر بأمر واحد. وقد تحتاج إلى تغيير متغيّر مدير الحزم في package.json ليوافق المدير الذي تستعمله، وإلّا نفّذ السكربت أمرًا غير موجود.",
+   "duration": 14.54,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-cfw-p05",
+   "kicker": "أحداث",
+   "title": "معالجات أخرى",
+   "title_en": "Other handlers",
+   "items": [
+    "app تصدير افتراضي",
+    "fetch هي المدخل",
+    "ويمكن الجمع مع معالجات أخرى"
+   ],
+   "narration": "تصدير التطبيق الافتراضي يعطي معالج fetch، وهو ما ينادي Workers عند كلّ طلب. ويمكن جمع Hono مع معالجات أحداث أخرى في الملفّ نفسه، فتخدم الطلبات وبقية الأحداث معًا.",
+   "duration": 14.96,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hono-cfw-p06",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "Cloudflare Workers + Vite",
+   "title_en": "Cloudflare Workers + Vite",
+   "byline": "الصفحة التالية · Cloudflare Workers + Vite",
+   "url": "/book/hono/getting-started/cloudflare-workers-vite/",
+   "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+   "narration": "ثم ننتقل إلى Workers مع Vite.",
+   "duration": 5.72,
+   "reveal_at": "auto"
+  }
+ ]
+}

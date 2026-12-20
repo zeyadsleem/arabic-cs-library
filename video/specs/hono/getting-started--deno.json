@@ -1,0 +1,100 @@
+{
+ "id": "hono/getting-started--deno",
+ "book": "hono",
+ "title": "Deno",
+ "head_left": "Hono Documentation (التوثيق الكامل)",
+ "head_right": "Deno",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "provenance": {
+  "page": "content/hono/getting-started--deno.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "hono-den-p01",
+   "title": "Deno",
+   "title_en": "Deno",
+   "items": [
+    "بيئة تشغيل على V8",
+    "TypeScript مباشرة",
+    "النشر إلى منصّة Deno"
+   ],
+   "narration": "Deno بيئة تشغيل جافاسكربت مبنية على V8، وليست Node.js. يعمل Hono عليها، ويكتب الكود بالتايب سكربت ويشغّل بأمر deno، ثم ينشر إلى Deno Deploy إن أردت.",
+   "duration": 14.12,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-den-p02",
+   "kicker": "الإعداد",
+   "title": "الإعداد",
+   "title_en": "Setup",
+   "items": [
+    "البدء بأمر deno",
+    "بلا تثبيت صريح لـ Hono",
+    "main.ts للتطبيق"
+   ],
+   "narration": "تبدأ المشروع بأمر deno init، ثم تنتقل إلى المجلّد. ولست بحاجة إلى تثبيت Hono صراحةً، لأنّ Deno يجلب الاعتماديات من العنوان مباشرة، والتطبيق يُكتب في main.ts.",
+   "duration": 14.12,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-den-p03",
+   "kicker": "التشغيل",
+   "title": "التشغيل",
+   "title_en": "Run",
+   "items": [
+    "أمر deno مع أذونات الشبكة",
+    "ثم localhost:8000",
+    "والمنفذ من Deno.serve"
+   ],
+   "narration": "تشغّل التطبيق بأمر deno مع أذونات الشبكة، لأنّ Deno يطلبها صراحةً. ثم تفتح المنفذ ثمانية آلاف. ولتغيير المنفذ تعدّل وسائط Deno.serve في main.ts.",
+   "duration": 12.86,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-den-p04",
+   "kicker": "ثابتة",
+   "title": "الملفات الثابتة",
+   "title_en": "Static files",
+   "items": [
+    "serveStatic من @hono/deno",
+    "rewriteRequestPath للتحويل",
+    "mimes و onFound و onNotFound"
+   ],
+   "narration": "لخدمة الملفّات الثابتة تستعمل serveStatic من حزمة Deno. وتعيد كتابة المسار بخيار rewriteRequestPath، وتضيف أنواع MIME بخيار mimes، وتحدّد ما يحدث عند العثور على الملفّ وعند غيابه.",
+   "duration": 14.54,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hono-den-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "Bun",
+   "title_en": "`Bun`",
+   "byline": "الصفحة التالية · Bun",
+   "url": "/book/hono/getting-started/bun/",
+   "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+   "narration": "ثم ننتقل إلى Bun.",
+   "duration": 4.88,
+   "reveal_at": "auto"
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "id": "hono/getting-started--cloudflare-pages",
+ "book": "hono",
+ "title": "Cloudflare Pages",
+ "head_left": "Hono Documentation (التوثيق الكامل)",
+ "head_right": "Cloudflare Pages",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "provenance": {
+  "page": "content/hono/getting-started--cloudflare-pages.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "hono-cfp-p01",
+   "title": "Cloudflare Pages",
+   "title_en": "Cloudflare Pages",
+   "items": [
+    "منصة طرفية متكاملة",
+    "ملفات ثابتة وديناميكية",
+    "Workers توصية للمشاريع الجديدة"
+   ],
+   "narration": "Cloudflare Pages منصة طرفية لتطبيقات الويب متكاملة الحزمة، تخدم الملفّات الثابتة والمحتوى الديناميكي معًا. وتوصي Cloudflare اليوم بمشاريع Workers الجديدة، لكن Pages مدعومة بالكامل في Hono.",
+   "duration": 14.12,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-cfp-p02",
+   "kicker": "الإعداد",
+   "title": "الإعداد",
+   "title_en": "Setup",
+   "items": [
+    "create-hono بقالب pages",
+    "src/index.tsx",
+    "ثم تثبيت التبعيات"
+   ],
+   "narration": "تبدأ بقالب Pages من create-hono، ثم تثبّت التبعيات وتنتقل إلى المجلّد. ويأتي معك هيكل مجلّد أساسي وملفّ src/index.tsx فيه تطبيق صغير جاهز للتعديل.",
+   "duration": 12.86,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-cfp-p03",
+   "kicker": "التشغيل",
+   "title": "التشغيل",
+   "title_en": "Run",
+   "items": [
+    "خادم التطوير عبر Vite",
+    "ثم localhost:5173",
+    "وتجربة سريعة"
+   ],
+   "narration": "خادم التطوير مبني على Vite، فيبدأ سريعًا ويحدّث الصفحة عند كلّ تعديل. تفتح المنفذ خمسة آلاف ومئة وثلاثة وسبعين وتجرّب المسارات قبل النشر.",
+   "duration": 12.86,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-cfp-p04",
+   "kicker": "النشر",
+   "title": "النشر",
+   "title_en": "Deploy",
+   "items": [
+    "wrangler للنشر",
+    "وضبط مدير الحزم",
+    "أو لوحة التحكم مع GitHub"
+   ],
+   "narration": "تنشر بالأمر إن كان لديك حساب Cloudflare، مع ضبط مدير الحزم في package.json. أو تربط مستودع GitHub بلوحة التحكم، فينشر عند كلّ دفع تلقائيًّا.",
+   "duration": 13.28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-cfp-p05",
+   "kicker": "اللوحة",
+   "title": "من لوحة التحكم",
+   "title_en": "From the dashboard",
+   "items": [
+    "اربط المستودع",
+    "وحدّد أمر البناء",
+    "ثم النشر التلقائي"
+   ],
+   "narration": "في اللوحة تختار إنشاء تطبيق ثم الاتصال بـ Git، وتأذن لحسابك وتحدّد المستودع. وبعد ضبط أمر البناء ومجلّد الإخراج، ينشر كلّ دفع جديد نفسه.",
+   "duration": 13.28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hono-cfp-p06",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "Deno",
+   "title_en": "Deno",
+   "byline": "الصفحة التالية · Deno",
+   "url": "/book/hono/getting-started/deno/",
+   "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+   "narration": "ثم ننتقل إلى Deno.",
+   "duration": 4.88,
+   "reveal_at": "auto"
+  }
+ ]
+}

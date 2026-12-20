@@ -1,0 +1,100 @@
+{
+ "id": "hono/getting-started--lambda-edge",
+ "book": "hono",
+ "title": "Lambda@Edge",
+ "head_left": "Hono Documentation (التوثيق الكامل)",
+ "head_right": "Lambda@Edge",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "provenance": {
+  "page": "content/hono/getting-started--lambda-edge.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "hono-le-p01",
+   "title": "Lambda@Edge",
+   "title_en": "Lambda@Edge",
+   "items": [
+    "حافة CloudFront",
+    "تخصيص الطلبات والاستجابات",
+    "Node.js 18 أو أحدث"
+   ],
+   "narration": "Lambda@Edge منصة بدون خادم من Amazon Web Services أيضًا، لكنّها تشغّل دوال Lambda في مواقع الحافة لشبكة CloudFront، فتخصّص سلوك الطلبات والاستجابات قبل أن تصل إلى المستخدم.",
+   "duration": 14.54,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-le-p02",
+   "kicker": "الإعداد",
+   "title": "الإعداد",
+   "title_en": "Setup",
+   "items": [
+    "الإنشاء بأمر cdk",
+    "تثبيت @hono/lambda-edge",
+    "ومجلّد lambda"
+   ],
+   "narration": "الإعداد يشبه Lambda العادية: مشروع CDK بالتايب سكربت، ثم تثبيت hono ومحوّل lambda-edge، ثم مجلّد lambda. وCDK يصف توزيع CloudFront والدور والبوابة في مشروع واحد.",
+   "duration": 13.7,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-le-p03",
+   "kicker": "البداية",
+   "title": "مرحبًا بالعالم",
+   "title_en": "Hello World",
+   "items": [
+    "handle من @hono/lambda-edge",
+    "مسار واحد يردّ نصًّا",
+    "والملفّ index_edge.ts"
+   ],
+   "narration": "تعدّل الملفّ index_edge.ts: تنشئ Hono، وتعرّف مسارًا يردّ نصًّا، وتصدّر handle(app). والفرق عن Lambda العادية في المحوّل المستورد، لأنّ الحدث هنا حدث حافة لا حدث بوابة.",
+   "duration": 14.12,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-le-p04",
+   "kicker": "النشر",
+   "title": "النشر",
+   "title_en": "Deploy",
+   "items": [
+    "حزمة CDK تصف التوزيع",
+    "والدور والبوابة",
+    "ثم أمر النشر"
+   ],
+   "narration": "تعدّل حزمة CDK لتصف توزيع CloudFront والدور والموارد، ثم تشغّل أمر النشر. وفي أوّل نشر تُنشأ الموارد في حسابك، وقد يستغرق التوزيع دقائق حتى ينتشر إلى مواقع الحافة.",
+   "duration": 14.96,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hono-le-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "Azure Functions",
+   "title_en": "Azure Functions",
+   "byline": "الصفحة التالية · Azure Functions",
+   "url": "/book/hono/getting-started/azure-functions/",
+   "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+   "narration": "ثم ننتقل إلى Azure Functions.",
+   "duration": 5.3,
+   "reveal_at": "auto"
+  }
+ ]
+}

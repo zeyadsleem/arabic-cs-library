@@ -1,0 +1,115 @@
+{
+ "id": "hono/getting-started--aws-lambda",
+ "book": "hono",
+ "title": "AWS Lambda",
+ "head_left": "Hono Documentation (التوثيق الكامل)",
+ "head_right": "AWS Lambda",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "provenance": {
+  "page": "content/hono/getting-started--aws-lambda.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "hono-lam-p01",
+   "title": "AWS Lambda",
+   "title_en": "AWS Lambda",
+   "items": [
+    "منصة بدون خادم من AWS",
+    "Node.js 18 أو أحدث",
+    "CDK أداة الإعداد"
+   ],
+   "narration": "AWS Lambda منصة بدون خادم من Amazon Web Services، تشغّل كودك استجابةً للأحداث وتدير موارد الحوسبة نيابةً عنك. ويعمل Hono عليها مع Node.js ثمانية عشر فأحدث، والطريق ثلاثة أقسام: إعداد بمشروع CDK، ثم تطبيق صغير، ثم نشر.",
+   "duration": 18.74,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-lam-p02",
+   "kicker": "الإعداد",
+   "title": "الإعداد",
+   "title_en": "Setup",
+   "items": [
+    "الإنشاء بأمر cdk",
+    "تثبيت hono والمحوّل",
+    "ومجلّد lambda للدوال"
+   ],
+   "narration": "تبدأ بمشروع CDK: تنشئ التطبيق بأمر cdk init، ثم تثبّت hono ومحوّل AWS Lambda، ثم تنشئ مجلّد lambda. وCDK يعين على إعداد الدور وواجهة البوابة والموارد الأخرى معًا في وصف واحد.",
+   "duration": 16.22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-lam-p03",
+   "kicker": "البداية",
+   "title": "مرحبًا بالعالم",
+   "title_en": "Hello World",
+   "items": [
+    "app.get يردّ نصًّا",
+    "handle(app) معالج التصدير",
+    "والملفّ lambda/index.ts"
+   ],
+   "narration": "تكتب التطبيق في lambda/index.ts: تنشئ Hono، وتعرّف مسارًا يردّ نصًّا، وتصدّر handle(app) كمعالج. ثم تنشر بالأمر، فتصير الدالة خلف البوابة وتستقبل الطلبات.",
+   "duration": 12.44,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-lam-p04",
+   "kicker": "ثنائي",
+   "title": "البيانات الثنائية",
+   "title_en": "Binary data",
+   "items": [
+    "base64 في Lambda",
+    "Hono يرمّز تلقائيًّا",
+    "حين يكون نوع المحتوى ثنائيًّا"
+   ],
+   "narration": "يدعم Hono البيانات الثنائية كاستجابة، لكن Lambda تحتاج ترميز base64 لإرجاعها. وبمجرّد أن يكون نوع المحتوى ثنائيًّا، يرمّز Hono البيانات تلقائيًّا، فلا تكتب الترميز بنفسك.",
+   "duration": 13.7,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-lam-p05",
+   "kicker": "السياق",
+   "title": "الحدث والسياق",
+   "title_en": "Event and context",
+   "items": [
+    "LambdaEvent و LambdaContext",
+    "تُقرأ من c.env",
+    "requestContext من الحدث"
+   ],
+   "narration": "تصل إلى حدث Lambda وسياقه بربط أنواع LambdaEvent وLambdaContext، ثم بالقراءة من c.env. وسياق الطلب يُقرأ من c.env.event.requestContext، وما قبل الإصدار ثلاثة وعشرة يستعمل نوعًا آخر صار مهمَلًا.",
+   "duration": 14.96,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hono-lam-p06",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "Lambda@Edge",
+   "title_en": "Lambda@Edge",
+   "byline": "الصفحة التالية · Lambda@Edge",
+   "url": "/book/hono/getting-started/lambda-edge/",
+   "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+   "narration": "ثم ننتقل إلى Lambda@Edge.",
+   "duration": 4.88,
+   "reveal_at": "auto"
+  }
+ ]
+}

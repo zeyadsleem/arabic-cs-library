@@ -1,0 +1,115 @@
+{
+ "id": "hono/getting-started--service-worker",
+ "book": "hono",
+ "title": "Service Worker",
+ "head_left": "Hono Documentation (التوثيق الكامل)",
+ "head_right": "Service Worker",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "provenance": {
+  "page": "content/hono/getting-started--service-worker.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "hono-sw-p01",
+   "title": "Service Worker",
+   "title_en": "Service Worker",
+   "items": [
+    "سكربت في خلفية المتصفّح",
+    "تخزين مؤقت وإشعارات",
+    "ومثال بـ Vite"
+   ],
+   "narration": "Service Worker سكربت يعمل في خلفية المتصفّح لمهام مثل التخزين المؤقت والإشعارات. وتعرض الصفحة مثالًا لإنشاء مشروع بـ Vite، وفيه يعترض تطبيق Hono الطلبات داخل العامل.",
+   "duration": 14.12,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-sw-p02",
+   "kicker": "الإعداد",
+   "title": "الإعداد",
+   "title_en": "Setup",
+   "items": [
+    "package.json و tsconfig.json",
+    "ثم تثبيت الوحدات",
+    "index.html للصفحة"
+   ],
+   "narration": "تنشئ مجلّد المشروع ثم الملفّات اللازمة: package.json وtsconfig.json وصفحة index.html. وبعدها تثبّت الوحدات المطلوبة، فيصير المشروع جاهزًا لبناء العامل وتشغيله.",
+   "duration": 11.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-sw-p03",
+   "kicker": "البداية",
+   "title": "مرحبًا بالعالم",
+   "title_en": "Hello World",
+   "items": [
+    "main.ts يسجّل العامل",
+    "sw.ts فيه تطبيق Hono",
+    "handle على حدث fetch"
+   ],
+   "narration": "main.ts سكربت صغير يسجّل العامل، وفي sw.ts تنشئ تطبيق Hono وتعيد handle(app) إلى حدث fetch. بهذا يعترض التطبيق الوصول إلى مسار العامل ويردّ عليه.",
+   "duration": 13.28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-sw-p04",
+   "kicker": "الاختصار",
+   "title": "دالة fire",
+   "title_en": "fire()",
+   "items": [
+    "fire() تختصر التسجيل",
+    "وتستدعي addEventListener",
+    "فتصير الشيفرة أقصر"
+   ],
+   "narration": "دالة fire تستدعي addEventListener على حدث fetch نيابةً عنك، فتصير الشيفرة أقصر وأوضح. وهي من المحوّل نفسه، فلا تحتاج إلى كتابة الربط يدويًّا في كلّ عامل.",
+   "duration": 14.12,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-sw-p05",
+   "kicker": "التشغيل",
+   "title": "التشغيل",
+   "title_en": "Run",
+   "items": [
+    "vite على المنفذ 5173",
+    "ثم تسجيل العامل",
+    "ثم زيارة /sw"
+   ],
+   "narration": "تشغّل خادم التطوير، ويعمل افتراضيًّا على المنفذ خمسة آلاف ومئة وثلاثة وسبعين. تفتح الصفحة ليُسجَّل العامل، ثم تزور مسار العامل فترى ردّ تطبيق Hono.",
+   "duration": 13.28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hono-sw-p06",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "Node.js",
+   "title_en": "Node.js",
+   "byline": "الصفحة التالية · Node.js",
+   "url": "/book/hono/getting-started/nodejs/",
+   "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+   "narration": "ثم ننتقل إلى Node.js.",
+   "duration": 4.88,
+   "reveal_at": "auto"
+  }
+ ]
+}

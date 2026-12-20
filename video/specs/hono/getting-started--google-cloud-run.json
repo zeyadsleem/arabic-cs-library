@@ -1,0 +1,115 @@
+{
+ "id": "hono/getting-started--google-cloud-run",
+ "book": "hono",
+ "title": "Google Cloud Run",
+ "head_left": "Hono Documentation (التوثيق الكامل)",
+ "head_right": "Google Cloud Run",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "provenance": {
+  "page": "content/hono/getting-started--google-cloud-run.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "hono-gcr-p01",
+   "title": "Google Cloud Run",
+   "title_en": "Google Cloud Run",
+   "items": [
+    "منصة بدون خادم من Google",
+    "حاويات أو بناء تلقائي",
+    "وأيّ وقت تشغيل بـ Dockerfile"
+   ],
+   "narration": "Google Cloud Run منصة بدون خادم من Google Cloud، تشغّل كودك استجابةً للأحداث وتدير موارد الحوسبة نيابةً عنك. وتستعمل الحاويات، فإن قدّمت Dockerfile عمل بأيّ وقت تشغيل تريد، وإلّا استعملت حزمة البناء التلقائية.",
+   "duration": 17.06,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-gcr-p02",
+   "kicker": "الأدوات",
+   "title": "الأدوات والمصادقة",
+   "title_en": "CLI and auth",
+   "items": [
+    "أداة gcloud",
+    "ثم المصادقة",
+    "وحساب فوترة جاهز"
+   ],
+   "narration": "العمل مع منصّة Google يسهل بأداة gcloud، وتُثبَّت على macOS عبر Homebrew أو بالطريقة المناسبة لنظامك. ثم تصادق بها، ويُفترض أن يكون لديك حساب فوترة جاهز قبل الإنشاء.",
+   "duration": 14.96,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-gcr-p03",
+   "kicker": "المشروع",
+   "title": "إعداد المشروع",
+   "title_en": "Project setup",
+   "items": [
+    "إنشاء مشروع جديد",
+    "وتفعيل واجهات API",
+    "وصلاحيات حساب الخدمة"
+   ],
+   "narration": "تنشئ مشروعًا وتقبل المعرّف المقترح، وتضبط متغيّرات للاسم والرقم لتسهيل الأوامر التالية. ثم تربط حساب الفوترة، وتفعّل واجهات API المطلوبة، وتوسّع صلاحيات حساب الخدمة ليصل إلى البناء.",
+   "duration": 14.54,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-gcr-p04",
+   "kicker": "البداية",
+   "title": "مرحبًا بالعالم",
+   "title_en": "Hello World",
+   "items": [
+    "قالب nodejs من create-hono",
+    "والمنفذ 8080",
+    "ثم localhost:8080"
+   ],
+   "narration": "تبدأ المشروع بقالب nodejs، وتثبّت التبعيات، وتضبط المنفذ على ثمانية آلاف وثمانمئة. ثم تشغّل الخادم محليًّا وتفتح المنفذ نفسه في المتصفّح، فترى الردّ قبل أيّ نشر.",
+   "duration": 14.12,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-gcr-p05",
+   "kicker": "النشر",
+   "title": "النشر",
+   "title_en": "Deploy",
+   "items": [
+    "أمر نشر واحد",
+    "أو صورة حاوية",
+    "والمنفذ يُعلن للخدمة"
+   ],
+   "narration": "تنشر التطبيق بأمر واحد، فتبني الخدمة صورة وتشغّلها، أو تدفع صورة جاهزة من مستودعك. والمنفذ الذي يسمعه التطبيق يجب أن يوافق ما تعلنه الخدمة، وإلّا لم يصل إليها شيء.",
+   "duration": 15.38,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hono-gcr-p06",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "Supabase Edge Functions",
+   "title_en": "Supabase Edge Functions",
+   "byline": "الصفحة التالية · Supabase Edge Functions",
+   "url": "/book/hono/getting-started/supabase-functions/",
+   "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+   "narration": "ثم ننتقل إلى Supabase Functions.",
+   "duration": 5.3,
+   "reveal_at": "auto"
+  }
+ ]
+}

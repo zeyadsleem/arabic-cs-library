@@ -1,0 +1,115 @@
+{
+ "id": "hono/getting-started--nodejs",
+ "book": "hono",
+ "title": "Node.js",
+ "head_left": "Hono Documentation (التوثيق الكامل)",
+ "head_right": "Node.js",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "provenance": {
+  "page": "content/hono/getting-started--nodejs.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "hono-nd-p01",
+   "title": "Node.js",
+   "title_en": "Node.js",
+   "items": [
+    "بيئة تشغيل JavaScript",
+    "بمحوّل @hono/node-server",
+    "و18.14.1 أو أحدث"
+   ],
+   "narration": "Node.js بيئة تشغيل جافاسكربت مفتوحة المصدر ومتعدّدة المنصّات. لم يُصمَّم Hono لها في البداية، لكن مع محوّل Node يعمل عليها من الإصدار ثمانية عشر، ويخدم التطبيق بـ serve.",
+   "duration": 14.96,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-nd-p02",
+   "kicker": "الإعداد",
+   "title": "الإعداد",
+   "title_en": "Setup",
+   "items": [
+    "create-hono بقالب nodejs",
+    "serve من @hono/node-server",
+    "ثم localhost:3000"
+   ],
+   "narration": "تبدأ بقالب nodejs ثم تثبّت التبعيات. والتطبيق في src/index.ts يستورد serve من حزمة node-server ويشغّل التطبيق، ثم تفتح المنفذ ثلاثة آلاف في المتصفّح.",
+   "duration": 12.86,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-nd-p03",
+   "kicker": "الإصدارات",
+   "title": "الإصدارات",
+   "title_en": "Versions",
+   "items": [
+    "18.14.1 أو أحدث في الثامن عشر",
+    "19.7.0 أو أحدث في التاسع عشر",
+    "20.0.0 أو أحدث في العشرين"
+   ],
+   "narration": "الإصدارات المطلوبة محدّدة: ثمانية عشر نقطة أربعة عشر نقطة واحد فأحدث، وتسعة عشر نقطة سبعة فأحدث، وعشرون نقطة صفر فأحدث. والأسهل أن تستعمل أحدث إصدار من كلّ سلسلة رئيسية.",
+   "duration": 15.38,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-nd-p04",
+   "kicker": "الإيقاف",
+   "title": "الإيقاف الأنيق",
+   "title_en": "Graceful shutdown",
+   "items": [
+    "serve يلفّ node:http",
+    "ويعيد مثيل الخادم",
+    "فتُغلقه بأناقة"
+   ],
+   "narration": "على Node.js يلفّ serve وحدة node:http ويعيد مثيل الخادم، فيعود إليك إغلاقه. أمّا Bun وDeno فلهما معالجات fetch أصلية ويديران الخادم بأنفسهما، ولهذا لا تجد في دليلهما هذا التفصيل.",
+   "duration": 15.38,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-nd-p05",
+   "kicker": "WebSocket",
+   "title": "WebSocket",
+   "title_en": "WebSocket",
+   "items": [
+    "ws و @types/ws",
+    "WebSocketServer بخيار noServer",
+    "ثم خيار websocket في serve"
+   ],
+   "narration": "دعم WebSocket مدمج في حزمة node-server: تثبّت ws، وأنواعه إن كتبت التايب سكربت، ثم تنشئ WebSocketServer بخيار noServer وتمرّره إلى serve بخيار websocket. وحزمة node-ws القديمة صارت مهمَلة.",
+   "duration": 14.96,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hono-nd-p06",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الفلسفة",
+   "title_en": "Philosophy",
+   "byline": "الفيديو الثاني · الفلسفة: لماذا وُجد هونو",
+   "url": "/book/hono/concepts/index/",
+   "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+   "narration": "ثم ننتقل إلى مفاهيم Hono.",
+   "duration": 5.3,
+   "reveal_at": "auto"
+  }
+ ]
+}

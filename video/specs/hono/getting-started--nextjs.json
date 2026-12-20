@@ -1,0 +1,100 @@
+{
+ "id": "hono/getting-started--nextjs",
+ "book": "hono",
+ "title": "Next.js",
+ "head_left": "Hono Documentation (التوثيق الكامل)",
+ "head_right": "Next.js",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "provenance": {
+  "page": "content/hono/getting-started--nextjs.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "hono-nx-p01",
+   "title": "Next.js",
+   "title_en": "Next.js",
+   "items": [
+    "إطار React",
+    "على Node.js",
+    "ونشر على Vercel"
+   ],
+   "narration": "Next.js إطار React يمنحك اللبنات لبناء تطبيقات ويب سريعة. يعمل Hono عليه في بيئة Node.js، ويصير النشر على Vercel سهلًا بدوالّ Vercel، فتجمع الواجهة والواجهة الخلفية في مشروع واحد.",
+   "duration": 15.38,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-nx-p02",
+   "kicker": "الإعداد",
+   "title": "الإعداد",
+   "title_en": "Setup",
+   "items": [
+    "create-hono بقالب nextjs",
+    "app/api/[[...route]]/route.ts",
+    "ثم localhost:3000"
+   ],
+   "narration": "تبدأ بقالب nextjs ثم تثبّت التبعيات. ومع App Router تعدّل الملفّ app/api/[[...route]]/route.ts، فتُمرَّر كلّ الطرق تحت api إلى تطبيق Hono، وتفتح المنفذ ثلاثة آلاف للتجربة.",
+   "duration": 13.7,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-nx-p03",
+   "kicker": "المسارات",
+   "title": "المسارات",
+   "title_en": "Routes",
+   "items": [
+    "كلّ الطرق تُمرَّر إلى Hono",
+    "و/api/hello يعيد JSON",
+    "ويمكن بناء واجهة كاملة"
+   ],
+   "narration": "المسار الشامل يمرّر كلّ ما تحت api إلى Hono، فيتولّى هو التوجيه. وبهذا يعيد /api/hello بيانات JSON، ويمكن بناء تطبيق كامل المكدس: واجهة React على Next.js وواجهة خلفية على Hono.",
+   "duration": 15.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-nx-p04",
+   "kicker": "الصفحات",
+   "title": "الموجّه القديم",
+   "title_en": "Pages Router",
+   "items": [
+    "يحتاج محوّل Node.js",
+    "getRequestListener من @hono/node-server",
+    "وتعطيل أدوات Vercel المساعدة"
+   ],
+   "narration": "مع Pages Router تثبّت محوّل Node.js أوّلًا، ثم تستعمل getRequestListener في pages/api/[[...route]].ts. ومن المهم تعطيل أدوات Vercel المساعدة لمحوّل Node عبر متغيّر بيئة، وإلّا تعارضت مع المعالج.",
+   "duration": 14.54,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hono-nx-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "Netlify",
+   "title_en": "Netlify",
+   "byline": "الفيديو التاسع عشر · Netlify",
+   "url": "/book/hono/getting-started/netlify/",
+   "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+   "narration": "ثم ننتقل إلى Netlify.",
+   "duration": 4.88,
+   "reveal_at": "auto"
+  }
+ ]
+}

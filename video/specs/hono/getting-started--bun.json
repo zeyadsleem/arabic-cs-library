@@ -1,0 +1,100 @@
+{
+ "id": "hono/getting-started--bun",
+ "book": "hono",
+ "title": "Bun",
+ "head_left": "Hono Documentation (التوثيق الكامل)",
+ "head_right": "Bun",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "provenance": {
+  "page": "content/hono/getting-started--bun.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "hono-bun-p01",
+   "title": "Bun",
+   "title_en": "Bun",
+   "items": [
+    "وقت تشغيل مستقلّ",
+    "مترجم مدمج",
+    "يقرأ TypeScript مباشرة"
+   ],
+   "narration": "Bun وقت تشغيل جافاسكربت آخر، ليس Node.js ولا Deno. يتضمّن مترجمًا، فيكتب الكود بالتايب سكربت أو بجافاسكربت عادية. ويعمل Hono عليه، والمشروع يبدأ بأمر واحد.",
+   "duration": 13.7,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-bun-p02",
+   "kicker": "الإعداد",
+   "title": "الإعداد",
+   "title_en": "Setup",
+   "items": [
+    "البدء بأمر bun",
+    "أو مشروع قائم",
+    "ثم سكربت dev"
+   ],
+   "narration": "لمشروع جديد تبدأ بأمر bun create وتختار قالب bun. ولمشروع قائم تثبّت hono في الجذر وتضيف سكربت dev إلى package.json، فيعمل التطوير بالأمر نفسه في الحالتين.",
+   "duration": 14.12,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-bun-p03",
+   "kicker": "البداية",
+   "title": "مرحبًا بالعالم",
+   "title_en": "Hello World",
+   "items": [
+    "src/index.ts",
+    "التشغيل بأمر bun",
+    "ثم localhost:3000"
+   ],
+   "narration": "التطبيق في src/index.ts، وهو شبه مطابق لما تكتبه على المنصّات الأخرى. تشغّله بأمر bun run dev، ثم تفتح المنفذ ثلاثة آلاف في المتصفّح فترى الردّ.",
+   "duration": 13.7,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-bun-p04",
+   "kicker": "المنفذ",
+   "title": "المنفذ والملفات",
+   "title_en": "Port and files",
+   "items": [
+    "تصدير كائن فيه port",
+    "serveStatic من hono/bun",
+    "لخدمة الملفّات الثابتة"
+   ],
+   "narration": "يمكن تحديد المنفذ بتصدير كائن فيه port من نقطة الدخول. ولخدمة الملفّات الثابتة تستعمل serveStatic من حزمة bun، فيخدم الملفّات من مجلّد تحدّده.",
+   "duration": 12.86,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hono-bun-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "Fastly Compute",
+   "title_en": "`Fastly Compute`",
+   "byline": "الصفحة التالية · Fastly Compute",
+   "url": "/book/hono/getting-started/fastly/",
+   "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+   "narration": "ثم ننتقل إلى Fastly Compute.",
+   "duration": 5.3,
+   "reveal_at": "auto"
+  }
+ ]
+}

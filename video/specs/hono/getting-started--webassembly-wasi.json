@@ -1,0 +1,100 @@
+{
+ "id": "hono/getting-started--webassembly-wasi",
+ "book": "hono",
+ "title": "WebAssembly (w/ WASI) (مع WASI)",
+ "head_left": "Hono Documentation (التوثيق الكامل)",
+ "head_right": "WebAssembly (w/ WASI) (مع WASI)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "provenance": {
+  "page": "content/hono/getting-started--webassembly-wasi.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "hono-wasm-p01",
+   "title": "مع WASI",
+   "title_en": "WebAssembly (w/ WASI)",
+   "items": [
+    "بيئة معزولة ومحمولة",
+    "WASI تفتح الملفّات والمآخذ",
+    "Hono يعمل عليها مباشرة"
+   ],
+   "narration": "WebAssembly بيئة تشغيل آمنة ومعزولة ومحمولة، تعمل داخل المتصفّح وخارجه. وواجهة النظام WASI تفتح لها الملفّات والمآخذ، فيعمل Hono مع النظم البيئية المفعّلة بها مباشرة.",
+   "duration": 13.7,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-wasm-p02",
+   "kicker": "الأساس",
+   "title": "كيف تعمل",
+   "title_en": "How it works",
+   "items": [
+    "اللغات تُترجم إلى wasm",
+    "وبيئات التشغيل تنفّذه",
+    "WASI توفّر المنصّة"
+   ],
+   "narration": "اللغات تُترجم إلى ملفّات wasm، وبيئات التشغيل مثل wasmtime أو jco تنفّذ هذه الملفّات. وWebAssembly وحده لا يصل إلى نظام الملفّات ولا إلى المقابس، فتتدخّل WASI لتعرّف المنصّة داخل عبء العمل.",
+   "duration": 16.22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-wasm-p03",
+   "kicker": "الأدوات",
+   "title": "أدوات البدء",
+   "title_en": "Tooling",
+   "items": [
+    "StarlingMonkey لبناء المكوّنات",
+    "componentize-js للتحويل",
+    "jco للبناء والتوليد"
+   ],
+   "narration": "يسهّل النظام البيئي البدء: StarlingMonkey فرع من SpiderMonkey يُترجم إلى WebAssembly، وcomponentize-js يحوّل وحدات جافاسكربت إلى مكوّنات، وjco يبني المكوّنات ويولّد الأنواع ويشغّل ما بني.",
+   "duration": 13.7,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-wasm-p04",
+   "kicker": "مع Hono",
+   "title": "مع Hono",
+   "title_en": "With Hono",
+   "items": [
+    "تطبيق Hono كما هو",
+    "يُبنى مكوّنًا",
+    "ويُشغَّل بـ wasi:http"
+   ],
+   "narration": "لا تتغيّر الكتابة: تطبيق Hono كما هو، لكنّه يُبنى مكوّنًا WebAssembly ويعمل فوق واجهة wasi:http. وبفضل تركيز Hono على معايير الويب، يعمل على هذه البيئات بلا طبقة توافق خاصة.",
+   "duration": 15.38,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hono-wasm-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "Service Worker",
+   "title_en": "`Service Worker`",
+   "byline": "الصفحة التالية · Service Worker",
+   "url": "/book/hono/getting-started/service-worker/",
+   "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+   "narration": "ثم ننتقل إلى Cloudflare Workers.",
+   "duration": 5.3,
+   "reveal_at": "auto"
+  }
+ ]
+}

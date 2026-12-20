@@ -1,0 +1,100 @@
+{
+ "id": "hono/getting-started--cloudflare-workers-vite",
+ "book": "hono",
+ "title": "Cloudflare Workers + Vite",
+ "head_left": "Hono Documentation (التوثيق الكامل)",
+ "head_right": "Cloudflare Workers + Vite",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "provenance": {
+  "page": "content/hono/getting-started--cloudflare-workers-vite.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "hono-cfv-p01",
+   "title": "Cloudflare Workers + Vite",
+   "title_en": "Cloudflare Workers + Vite",
+   "items": [
+    "تطبيق كامل المكدس",
+    "Vite مع إضافة Cloudflare",
+    "SSR بمصيِّر JSX"
+   ],
+   "narration": "يمكن بناء تطبيق كامل المكدس على Cloudflare Workers مع Vite بإضافة Cloudflare. فتحصل على خادم تطوير سريع، وتصيير من جانب الخادم بمصيِّر JSX في Hono، ونصوص من جانب العميل يدمجها Vite.",
+   "duration": 16.22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-cfv-p02",
+   "kicker": "الإعداد",
+   "title": "الإعداد",
+   "title_en": "Setup",
+   "items": [
+    "قالب cloudflare-workers+vite",
+    "vite.config.ts",
+    "يجمع الإضافة ومكوّنات SSR"
+   ],
+   "narration": "تبدأ بقالب workers مع Vite، ثم تثبّت التبعيات. وملفّ إعداد Vite يجمع إضافة Cloudflare مع حزمة مكوّنات التصيير، فيربط عميل Vite بأصوله ويعمل التصيير على الخادم.",
+   "duration": 14.12,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-cfv-p03",
+   "kicker": "البداية",
+   "title": "مرحبًا بالعالم",
+   "title_en": "Hello World",
+   "items": [
+    "src/index.tsx",
+    "renderer في src/renderer.tsx",
+    "ثم localhost:5173"
+   ],
+   "narration": "تعدّل src/index.tsx ليعيد صفحة، ويكون المصيِّر معرّفًا في src/renderer.tsx بوسيط JSX renderer مع حزمة مكوّنات التصيير. ثم تشغّل التطوير وتفتح المنفذ خمسة آلاف ومئة وثلاثة وسبعين.",
+   "duration": 14.12,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-cfv-p04",
+   "kicker": "النشر",
+   "title": "النشر والارتباطات",
+   "title_en": "Deploy and bindings",
+   "items": [
+    "سكربت deploy يبني ثم ينشر",
+    "والارتباطات من الإعداد",
+    "KV و D1 وغيرها"
+   ],
+   "narration": "سكربت النشر يبني بـ Vite ثم ينشر بـ Wrangler. والارتباطات، كالمتغيّرات وKV وD1، تُعرَّف في الإعداد وتُقرأ من c.env، فتعمل في التطوير والنشر بالطريقة نفسها.",
+   "duration": 13.7,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hono-cfv-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "Cloudflare Pages",
+   "title_en": "Cloudflare Pages",
+   "byline": "الصفحة التالية · Cloudflare Pages",
+   "url": "/book/hono/getting-started/cloudflare-pages/",
+   "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+   "narration": "ثم ننتقل إلى Cloudflare Pages.",
+   "duration": 5.3,
+   "reveal_at": "auto"
+  }
+ ]
+}

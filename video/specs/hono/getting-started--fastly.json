@@ -1,0 +1,115 @@
+{
+ "id": "hono/getting-started--fastly",
+ "book": "hono",
+ "title": "Fastly Compute",
+ "head_left": "Hono Documentation (التوثيق الكامل)",
+ "head_right": "Fastly Compute",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "provenance": {
+  "page": "content/hono/getting-started--fastly.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "hono-fsy-p01",
+   "title": "Fastly Compute",
+   "title_en": "Fastly Compute",
+   "items": [
+    "حوسبة حافة عالمية",
+    "أداة Fastly مع القالب",
+    "src/index.ts"
+   ],
+   "narration": "Fastly Compute نظام حوسبة حافة يشغّل كودك على شبكة Fastly العالمية. يعمل Hono عليه، وتطوّر محليًّا وتنشر بأوامر قليلة عبر أداة Fastly التي تُثبَّت مع القالب نفسه.",
+   "duration": 14.54,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-fsy-p02",
+   "kicker": "الإعداد",
+   "title": "الإعداد",
+   "title_en": "Setup",
+   "items": [
+    "create-hono بقالب fastly",
+    "ثم تثبيت التبعيات",
+    "والأداة تُثبَّت مع القالب"
+   ],
+   "narration": "تبدأ بقالب fastly من create-hono، ثم تثبّت التبعيات. وأداة Fastly تُثبَّت محليًّا كجزء من القالب، فلا تحتاج إلى تثبيتها بنفسك قبل المشروع.",
+   "duration": 12.44,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-fsy-p03",
+   "kicker": "البداية",
+   "title": "مرحبًا بالعالم",
+   "title_en": "Hello World",
+   "items": [
+    "fire أو buildFire",
+    "Hono من hono لا hono/quick",
+    "لأنّ fire يهيّئ الموجّه"
+   ],
+   "narration": "تعدّل src/index.ts. وإذا استعملت fire أو buildFire في المستوى الأعلى من التطبيق، فاستورد Hono من hono لا من hono/quick، لأنّ fire يهيّئ الموجّه قبل أن يعمل التطبيق.",
+   "duration": 14.54,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-fsy-p04",
+   "kicker": "التشغيل",
+   "title": "التشغيل والنشر",
+   "title_en": "Run and deploy",
+   "items": [
+    "localhost:7676 للتطوير",
+    "ثم أمر النشر",
+    "وإنشاء خدمة في أوّل مرّة"
+   ],
+   "narration": "تشغّل التطوير محليًّا وتفتح المنفذ سبعة آلاف وستمئة وستة وسبعين. ثم تنشر إلى حسابك، وفي أوّل نشر يُطلب منك إنشاء خدمة جديدة، وإن لم يكن لك حساب فتنشئه أوّلًا.",
+   "duration": 15.38,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-fsy-p05",
+   "kicker": "الارتباطات",
+   "title": "الارتباطات",
+   "title_en": "Bindings",
+   "items": [
+    "KV و Config ومخازن الأسرار",
+    "Backends وقوائم التحكّم",
+    "وتدفّقات السجلات"
+   ],
+   "narration": "في Fastly تربط موارد المنصّة: مخازن القيم والإعدادات والأسرار، والخوادم الخلفية، وقوائم التحكّم في الوصول، وتدفّقات السجلات المسماة. وتصل هذه الموارد إلى التطبيق بالطريقة التي يصفها القالب.",
+   "duration": 14.54,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hono-fsy-p06",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "Vercel",
+   "title_en": "Vercel",
+   "byline": "الفيديو الحادي والعشرون · Vercel",
+   "url": "/book/hono/getting-started/vercel/",
+   "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+   "narration": "ثم ننتقل إلى Vercel.",
+   "duration": 4.88,
+   "reveal_at": "auto"
+  }
+ ]
+}
