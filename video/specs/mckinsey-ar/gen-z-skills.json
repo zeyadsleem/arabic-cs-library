@@ -1,0 +1,153 @@
+{
+  "id": "mckinsey-ar/gen-z-skills",
+  "book": "mckinsey-ar",
+  "title": "Mind the Gap: Gen Z's Three Must-Have Skills in the Age of AI (سدّ الفجوة: المهارات الثلاث التي لا غنى عنها لجيل Z في عصر الذكاء الاصطناعي)",
+  "head_left": "McKinsey: Work in the Age of AI (مقالات ماكنزي: العمل في عصر الذكاء الاصطناعي)",
+  "head_right": "Newsletter · April 2023 (نشرة · أبريل 2023)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.6
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "نشرة ماكنزي للأجيال الجديدة · أبريل 2023",
+      "eyebrow_en": "McKinsey Gen Z Newsletter · April 2023",
+      "title": "سدّ الفجوة",
+      "title_en": "Mind the Gap: Gen Z's Three Must-Have Skills in the Age of AI",
+      "title_px": 92,
+      "byline": "المهارات الثلاث التي لا غنى عنها لجيل Z في عصر الذكاء الاصطناعي",
+      "lede": "الذكاء الاصطناعي التوليدي يقلب المهام الأولى، وثلاث مهارات ناعمة تبقى عليك قابلًا للتوظيف.",
+      "stats": [
+        {
+          "value": "3",
+          "label": "مهارات لا غنى عنها"
+        },
+        {
+          "value": "2023",
+          "label": "عدد أبريل"
+        },
+        {
+          "value": "1",
+          "label": "شيء كبير لم يُتناول قبلًا"
+        }
+      ],
+      "narration": "هذا عدد أبريل من نشرة ماكنزي للأجيال الجديدة. قبل عام نشرنا دليل حديثي التخرّج إلى عالم العمل، وبقي منه شيء واحد كبير لم نتناوله حينها: الذكاء الاصطناعي التوليدي، وما يعنيه للمهارات التي يبدأ بها المرء مساره.",
+      "reveal_at": "auto",
+      "id": "gen-z-skills-p01",
+      "duration": 22
+    },
+    {
+      "template": "section",
+      "kicker": "المقدمة",
+      "kicker_en": "Introduction",
+      "title": "شيء واحد كبير",
+      "title_en": "One Big Thing",
+      "title_px": 84,
+      "item_px": 32,
+      "item_pad": 14,
+      "items": [
+        "الذكاء الاصطناعي التوليدي غيّر المهام الأولى",
+        "والقلق من فقدان الوظائف قائم",
+        "وثلاث مهارات ناعمة تبقى مطلوبة"
+      ],
+      "narration": "القلق مفهوم: الذكاء الاصطناعي التوليدي يقلب المهام الأولى التي يبدأ بها حديثو التخرّج. لكنّ ما يبقى عليك قابلًا للتوظيف ليس الأداة التي تعرفها، بل الصفات التي تجعلك زميلًا وقائدًا ذا قيمة: التفكير النقدي، والفضول الفكري، والمرونة.",
+      "reveal_at": "auto",
+      "id": "gen-z-skills-p02",
+      "duration": 22
+    },
+    {
+      "template": "section",
+      "kicker": "المهارة الأولى",
+      "kicker_en": "First skill",
+      "title": "التفكير النقدي",
+      "title_en": "Critical Thinking",
+      "title_px": 84,
+      "item_px": 32,
+      "item_pad": 14,
+      "items": [
+        "فحص الافتراضات لا قبولها",
+        "وطرح السؤال الصحيح قبل الجواب",
+        "والأداة تُحسن الجواب لا السؤال"
+      ],
+      "narration": "المهارة الأولى التفكير النقدي: تفكير هادف ومعقول وتأملي حين تواجه قضايا معقدة ومواقف متعارضة. ويشمل فحص الافتراضات والتمييز بين ما تعرفه وما تفترضه. وأحيانًا يكون طرح الأسئلة الصحيحة أهم من الأجوبة، لأنّ الأداة تُحسن الجواب لا السؤال.",
+      "reveal_at": "auto",
+      "id": "gen-z-skills-p03",
+      "duration": 23
+    },
+    {
+      "template": "section",
+      "kicker": "المهارة الثانية",
+      "kicker_en": "Second skill",
+      "title": "الفضول الفكري",
+      "title_en": "Intellectual Curiosity",
+      "title_px": 84,
+      "item_px": 32,
+      "item_pad": 14,
+      "items": [
+        "السؤال الذي لم تكن تعرف أنك تستطيع طرحه",
+        "والتعلّم الذاتي متاح أكثر من قبل",
+        "والمبادرة تسبق الدورة المدفوعة"
+      ],
+      "narration": "المهارة الثانية الفضول الفكري. في المكتب كان رفع اليد سهلًا، وفي العمل عن بُعد صار أصعب قليلًا وليس مستحيلًا. والنقطة أن تبحث عن أجوبة لأسئلة لم تكن تعرف أنك تستطيع طرحها، وأن تعلّم نفسك ما تحتاجه، فالمبادرة تسبق الدورة التي يدفع صاحب العمل ثمنها.",
+      "reveal_at": "auto",
+      "id": "gen-z-skills-p04",
+      "duration": 27
+    },
+    {
+      "template": "section",
+      "kicker": "المهارة الثالثة",
+      "kicker_en": "Third skill",
+      "title": "المرونة",
+      "title_en": "Flexibility",
+      "title_px": 84,
+      "item_px": 32,
+      "item_pad": 14,
+      "items": [
+        "لن تتخرّج بشهادة وتُوظَّف بها وحدها",
+        "وعقلية الصمود هي المفتاح",
+        "والأسئلة لا تنتهي مهما ذكي كانت الأداة"
+      ],
+      "narration": "المهارة الثالثة المرونة: تنمية عقلية الصمود. لن يتخرّج أحد بشهادة في مجال واحد ويُوظَّف فيه فورًا ثم يبقى فيه، فالمجال نفسه يتحرك. وما زال أمامك عدد لا نهائي من الأسئلة لتطرحها، مهما ظننت أن الأداة تملك الأجوبة.",
+      "reveal_at": "auto",
+      "id": "gen-z-skills-p05",
+      "duration": 23
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "الخلاصة",
+      "eyebrow_en": "In summary",
+      "title": "ما يبقى من العدد",
+      "title_en": "What Stays With You",
+      "title_px": 88,
+      "item_px": 32,
+      "item_pad": 14,
+      "items": [
+        "المهارة الناعمة لا تُلغى بالأداة",
+        "والسؤال الصحيح يسبق الجواب",
+        "والتعلّم الذاتي عادة لا حدث"
+      ],
+      "narration": "الخلاصة: الأداة تغيّر المهام، ولا تلغي المهارات التي تجعلك زميلًا وقائدًا. والتفكير النقدي والفضول والمرونة ثلاثتها تُتعلَّم بالممارسة، لا بالشهادة. والسؤال الصحيح يسبق الجواب دائمًا.",
+      "reveal_at": "auto",
+      "id": "gen-z-skills-p06",
+      "duration": 15
+    }
+  ],
+  "provenance": {
+    "page": "content/mckinsey-ar/gen-z-skills--index.md",
+    "page_commit": "97b2d56272de2d1f80ed37b62c3268f5dbe83002",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent",
+    "durations_source": "plan, not a measurement: no film exists for this page, so each duration is the narration's word count at 1.632 words a second, the rate measured on this book's own film(s)",
+    "note": "The book has two pages and this is the second, so the spec ends on its takeaway rather than handing to a page the reader has already passed. mckinsey-ar's own film (agents-robots-us) gives the rate: 289 words over 177.1 s."
+  },
+  "version": 1
+}

@@ -9,3 +9,4 @@ video/specs/learn-ocaml/working-environment-index.json	points at ocaml.org, the 
 video/specs/ocaml-manual/ch01.json	points at the upstream manual, the source this book documents, which is a legitimate ending
 video/specs/effective-go/formatting.json	points at go.dev/doc/effective_go, the upstream document; the URL is absolute now and the ending is legitimate
 video/specs/go-style/index.json	points at the upstream style guide; the URL is absolute now and the ending is legitimate
+video/specs/missing-semester/security.json	a bare book root, /book/missing-semester/, which is where a course-end card sends the reader and which they can navigate on from; low priority

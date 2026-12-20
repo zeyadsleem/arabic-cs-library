@@ -2628,6 +2628,23 @@
     "text": "وحاوية أم آلة افتراضية؟ الآلة الافتراضية"
    }
   ],
+  "/book/missing-semester/security/index/": [
+   {
+    "scene": "missing-semester-security-p05",
+    "rule": "narration_waw",
+    "text": "وأين تُستخدم؟ في تخزين موجّه بالمحتوى، ف"
+   },
+   {
+    "scene": "missing-semester-security-p08",
+    "rule": "narration_waw",
+    "text": "وغير المتماثل مفتاحان: عام تشاركه، وخاص "
+   },
+   {
+    "scene": "missing-semester-security-p09",
+    "rule": "narration_waw",
+    "text": "وعندما تولّد مفاتيحك، يُصنع زوج من إنترو"
+   }
+  ],
   "/book/mit-6100l/lecture-01/index/": [
    {
     "scene": "mit-6100l-l01-p07",
@@ -3291,6 +3308,18 @@
     "scene": "mooc-part-9-1-p07",
     "rule": "narration_waw",
     "text": "وقد تأخذ الطريقة كائنًا آخر وسيطًا، فتكو"
+   }
+  ],
+  "/book/nand2tetris-1/project01/index/": [
+   {
+    "scene": "n2t1-p01-p04",
+    "rule": "narration_waw",
+    "text": "والحكم هنا ليس رأيك، بل المحاكي. تُحمّل "
+   },
+   {
+    "scene": "n2t1-p01-p05",
+    "rule": "narration_waw",
+    "text": "وهنا تسهيل يغيّر ترتيب عملك: المحاكي يحم"
    }
   ],
   "/book/nand2tetris-2/project07/index/": [
@@ -4825,9 +4854,10 @@
   "learn-ocaml": 1,
   "mathematics-for-cs": 59,
   "mckinsey-ar": 1,
-  "missing-semester": 7,
+  "missing-semester": 10,
   "mit-6100l": 64,
-  "mooc": 58,
+  "mooc": 55,
+  "nand2tetris-1": 2,
   "nand2tetris-2": 1,
   "network-security": 1,
   "ocaml-cs3110": 2,
@@ -4845,7 +4875,7 @@
   "xv6": 6
  },
  "counts_by_rule": {
-  "narration_waw": 778,
+  "narration_waw": 780,
   "digit_colon": 16,
   "item_waw_latin": 48
  }

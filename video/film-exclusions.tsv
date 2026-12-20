@@ -79,7 +79,6 @@ use-the-index-luke	content/use-the-index-luke/sql-explain-plan-sqlite--index.md	
 use-the-index-luke	content/use-the-index-luke/sql-glossary--index.md	contents index	sql-glossary--index: a landing page whose body is its section links, no teaching text	spec author (use-the-index-luke)
 use-the-index-luke	content/use-the-index-luke/sql-glossary-covering-index--index.md	glossary stub	sql-glossary-covering-index--index: a glossary entry stub, a definition pointer with no lesson	spec author (use-the-index-luke)
 use-the-index-luke	content/use-the-index-luke/sql-myth-directory--index.md	contents index	sql-myth-directory--index: a landing page whose body is its section links, no teaching text	spec author (use-the-index-luke)
-introtcs		count only	3 pages: chapter outlines and a fragment; pages not yet listed	introtcs author
 crafting-interpreters		count only	1 page: the errata page; page not yet listed	crafting-interpreters author
 discrete-math		count only	6 pages; classes not yet listed	discrete-math author
 patterns-dev		count only	1 page; class not yet listed	patterns-dev author
@@ -131,3 +130,27 @@ mit-6100l	content/mit-6100l/course--index.md	syllabus	the course syllabus, not a
 mit-6100l	content/mit-6100l/course--readings.md	readings list	a list of prescribed readings, not a lesson	main, 20 Dec 2026
 mit-6100l	content/mit-6100l/instructor-insights--index.md	instructor interview	an interview with the instructor, not a lesson	main, 20 Dec 2026
 mit-6100l	content/mit-6100l/defects.md	maintenance file	a list of terminology fixes for a content pass, not a lesson	main, 20 Dec 2026
+introtcs	content/introtcs/lec_14a_space_complexity--index.md	chapter stub	the body is a plan of what the chapter would cover - space-bounded algorithms, the classes L and PSPACE, the space hierarchy theorem, PSPACE = NPSPACE, fixed space - followed by an empty exercises heading and an empty bibliographical notes heading	main, 20 Dec 2026
+introtcs	content/introtcs/lec_20_alg_society--index.md	chapter stub	the body is a plan of what the chapter would cover - incentives, privacy, fairness, perhaps cryptocurrencies - followed by an empty exercises heading and an empty bibliographical notes heading	main, 20 Dec 2026
+introtcs	content/introtcs/lec_24_proofs--index.md	chapter stub	the body is a Goldwasser epigraph, one sentence about Euclid's Elements and a four-topic plan - interactive proofs, zero-knowledge proofs, propositions as types, Coq - followed by an empty exercises heading and an empty bibliographical notes heading; the closest of the book's three stubs to a real chapter, and the row records the scope so a future chapter can start from it	main, 20 Dec 2026
+introtcs	content/introtcs/defects.md	defects file	a table of errata in this translation, file and line and the corrected string; a work record, not a page for a reader	main, 20 Dec 2026
+crafting-interpreters	content/crafting-interpreters/defects.md	defects file	a table of errata in this translation, file and line and the corrected word; a work record, not a page for a reader	main, 20 Dec 2026
+sicp	content/sicp/defects.md	defects file	a table of errata in this translation, file and line and the corrected word; a work record, not a page for a reader	main, 20 Dec 2026
+ostep	content/ostep/defects.md	defects file	a table of errata in this translation, file and line and the corrected word; a work record, not a page for a reader	main, 20 Dec 2026
+discrete-math	content/discrete-math/defects.md	defects file	a table of errata in this translation, file and line and the corrected word; a work record, not a page for a reader	main, 20 Dec 2026
+postgres-internals	content/postgres-internals/defects.md	defects file	a table of errata in this translation, file and line and the corrected word; a work record, not a page for a reader	main, 20 Dec 2026
+crypto-101	content/crypto-101/glossary--index.md	glossary	a lookup table of terms whose data the book already ships as glossary.json; a film of a table read aloud is padding	main, 20 Dec 2026
+xv6	content/xv6/references--index.md	bibliography	the book's reference list: one citation per entry, with its year, venue and link, and no argument of its own	main, 20 Dec 2026
+ahastack	content/ahastack/other-resources--index.md	link list	a list of complete examples elsewhere, one line of description and a link each; no author voice in it and nothing it teaches is on the page	main, 20 Dec 2026
+mit-6100l	content/mit-6100l/recitations--index.md	course administration	the first recitation's own slides: an agenda, the problem-set and checkoff rules and the late-day policy, then a recap of Lecture 1's Python basics, which the lecture page already teaches and already has a film	main, 20 Dec 2026
+mooc	content/mooc/auxiliary--all-exercises.md	index of exercises	an index of where the teaching is: one link per exercise, each pointing at the part page that holds it, and nothing on the page teaches	main, 20 Dec 2026
+mooc	content/mooc/auxiliary--exam.md	course administration	the exam for one date (4.6.), its sign-up and its rules; course logistics, not a lesson	main, 20 Dec 2026
+mooc	content/mooc/auxiliary--exam_adv.md	course administration	the advanced-course exam of 15.08., its sign-up and its rules; course logistics, not a lesson	main, 20 Dec 2026
+mooc	content/mooc/auxiliary--exam_intro.md	course administration	the introduction-course exam of 05.09., its sign-up and its rules; course logistics, not a lesson	main, 20 Dec 2026
+mooc	content/mooc/auxiliary--grading-and-exams.md	course administration	grading thresholds and the exam calendar; course logistics, not a lesson	main, 20 Dec 2026
+mooc	content/mooc/auxiliary--support-and-assistance.md	course administration	guidance session hours, the room they are held in and the Discord channel; course logistics, not a lesson	main, 20 Dec 2026
+mooc	content/mooc/auxiliary--frontmatter-guide.md	authoring reference	a field-by-field list of the frontmatter keys this library's own pages use, written for whoever writes the material rather than for whoever reads it	main, 20 Dec 2026
+mooc	content/mooc/auxiliary--index.md	contents index	ECTS and part numbers and the section's own page list: the section's front page, not a chapter overview	main, 20 Dec 2026
+mooc	content/mooc/auxiliary--faq.md	course administration	every answer on it is administrative - enrolling, study credits, the TMC tool, reporting a mistake in the material - and none of them teaches programming	main, 20 Dec 2026
+mooc	content/mooc/auxiliary--vocabulary.md	glossary	a lookup table of terms whose data the book already ships as glossary.json; a film of a table read aloud is padding, and the page is not administration either	main, 20 Dec 2026
+network-security	content/network-security/defects.md	defects file	a table of errata in this translation, file and line and the corrected word; a work record, not a page for a reader	main, 20 Dec 2026
