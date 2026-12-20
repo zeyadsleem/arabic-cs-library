@@ -51,5 +51,31 @@ class PaintedBand(unittest.TestCase):
         self.assertGreaterEqual(qc.PAINT_TIGHT + qc.PAINT_FLOOR, qc.PAINT_TIGHT)
 
 
+class GateCacheKey(unittest.TestCase):
+    """A cached verdict is about the gate as well as about the film."""
+
+    def test_the_key_changes_when_the_gate_code_changes(self):
+        import os, tempfile
+        with tempfile.TemporaryDirectory() as a, tempfile.TemporaryDirectory() as b:
+            for name in build.GATE_MODULES:
+                for d, body in ((a, "pass\n"), (b, "fail\n")):
+                    with open(os.path.join(d, name), "w", encoding="utf-8") as fh:
+                        fh.write(body)
+            self.assertNotEqual(build.gate_code_key(a), build.gate_code_key(b))
+
+    def test_the_key_is_stable_for_the_same_code(self):
+        import os, tempfile
+        with tempfile.TemporaryDirectory() as d:
+            for name in build.GATE_MODULES:
+                with open(os.path.join(d, name), "w", encoding="utf-8") as fh:
+                    fh.write("x\n")
+            self.assertEqual(build.gate_code_key(d), build.gate_code_key(d))
+
+    def test_a_missing_module_is_part_of_the_key_rather_than_an_error(self):
+        import os, tempfile
+        with tempfile.TemporaryDirectory() as d:
+            self.assertEqual(len(build.gate_code_key(d)), 64)
+
+
 if __name__ == "__main__":
     unittest.main()

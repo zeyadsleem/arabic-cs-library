@@ -190,6 +190,34 @@ def render_key():
     return h.hexdigest()
 
 
+# The files whose contents decide a verdict. A cached verdict is a claim about the
+# gate as well as about the film, so the code that reaches the verdict is part of
+# the key: build.py composes the gates and passes them the numbers, qc.py holds
+# them, and theme.py declares the stage and the card zone they judge against.
+GATE_MODULES = ("qc.py", "theme.py", "build.py")
+
+
+def gate_code_key(here=None):
+    """A fingerprint of the code that reaches the gate verdicts.
+
+    A cache keyed on the film, the poster and the captions says nothing about the
+    gate that judged them, so after a gate change the build finds a verdict about
+    those exact inputs and reuses it. That is how a fixed silence cap went on
+    failing the film it had just been fixed for, and it would have made every gate
+    fix tonight inert on the next build.
+    """
+    here = here or os.path.dirname(os.path.abspath(__file__))
+    h = hashlib.sha256()
+    for name in GATE_MODULES:
+        h.update(name.encode("utf-8"))
+        try:
+            with open(os.path.join(here, name), "rb") as fh:
+                h.update(hashlib.sha256(fh.read()).digest())
+        except OSError:
+            h.update(b"missing")
+    return h.hexdigest()
+
+
 def gate_inputs(video_path, poster_path, vtt_path, spec_id):
     """What a cached gate verdict is a verdict about.
 
@@ -201,6 +229,7 @@ def gate_inputs(video_path, poster_path, vtt_path, spec_id):
     h = hashlib.sha256()
     h.update(str(spec_id).encode("utf-8"))
     h.update(render_key().encode("utf-8"))
+    h.update(gate_code_key().encode("utf-8"))
     for path in (video_path, poster_path, vtt_path):
         h.update(b"\0")
         try:
