@@ -3,7 +3,7 @@
  "book": "ocaml-manual",
  "title": "18 Dependency generator (ocamldep) (مولّد التبعيات (ocamldep))",
  "head_left": "The OCaml Manual (دليل اللغة)",
- "head_right": "Chapter 18 · Dependency generator (ocamldep) (الفصل الثامن عشر)",
+ "head_right": "Chapter 18 · Dependency generator (ocamldep) (الفصل الثامن عشر: مولّد التبعيات (ocamldep))",
  "voice": {
   "name": "Achird",
   "register": "فصحى تعليمية هادئة"
@@ -36,7 +36,7 @@
     "فيعرف ترتيب البناء"
    ],
    "narration": "مولّد التبعيات يقرأ ملفات المشروع ويستخرج منها ما يعتمد عليه كل ملف، فيعرف البناء ترتيب الترجمة بلا أن تكتبه بيدك. وهو صغير الحجم وأثره كبير في مشروع من عشرات الملفات.",
-   "duration": 18.8,
+   "duration": 19.912,
    "reveal_at": "auto"
   },
   {
@@ -52,7 +52,7 @@
     "والفصل بين التبعيات"
    ],
    "narration": "خياراته قليلة ومحدّدة: صيغة المخرج التي تناسب أداة البناء، وتجاهل مجلدات لا تُقرأ، والفصل بين أنواع التبعيات. والقليل هنا مكسب، لأنّ الأداة تُستدعى في كل بناء.",
-   "duration": 16.2,
+   "duration": 18.429,
    "reveal_at": "auto"
   },
   {
@@ -68,7 +68,7 @@
     "فلا تُحدَّث يدويًّا"
    ],
    "narration": "ملف البناء النموطي يجمع كل ذلك: قاعدة عامّة تُترجم كل ملف إلى نظيره، والتبعيات تُقرأ من مخرج مولّد التبعيات. وبهذا يُكتب الترتيب مرّة، ولا يُحدَّث يدويًّا عند إضافة ملف.",
-   "duration": 18.1,
+   "duration": 19.648,
    "reveal_at": "auto"
   },
   {
@@ -84,7 +84,7 @@
     "والبناء يبقى صحيحًا"
    ],
    "narration": "الفائدة أنّ البناء يعرف نفسه: إضافة ملف لا تكسر الترتيب، وحذف ملف لا يترك تبعية معلّقة، والبناء يبقى صحيحًا بلا تدخّل. وهذا هو الفرق بين بناء يُدار وبناء يُصلَّح كل مرّة.",
-   "duration": 19.4,
+   "duration": 19.334,
    "reveal_at": "auto"
   },
   {
@@ -99,7 +99,7 @@
    "note": "دليل لغة OCaml — Xavier Leroy, Damien Doligez, Alain Frisch, Jacques Garrigue, Didier Rémy, KC Sivaramakrishnan and Jérôme Vouillon, INRIA (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-SA 4.0",
    "narration": "في الفصل القادم ننتقل إلى مولّد التوثيق: كيف تُستخرج وثائق مكتبة من تعليقاتها في الشيفرة.",
    "reveal_at": "auto",
-   "duration": 14
+   "duration": 12.729
   }
  ]
 }
