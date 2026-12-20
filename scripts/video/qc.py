@@ -1396,6 +1396,20 @@ def _has_arabic(text):
     return any("\u0600" <= ch <= "\u06ff" for ch in text or "")
 
 
+CODE_SPAN = re.compile(r"`([^`]*)`")
+
+
+def unspan(text):
+    """A string with its markdown code spans unwrapped: `flushSync` reads flushSync.
+
+    A destination's name is written in markdown, so a Latin identifier in it is a
+    code span, and a card cannot print a backtick. Every gate that compares a card to
+    a page's name compares them through this, so the difference a card is not allowed
+    to show stops failing it, and no other character is ignored.
+    """
+    return CODE_SPAN.sub(lambda m: m.group(1), text or "")
+
+
 def split_page_title(title):
     """(Latin, Arabic) from a page title written "<Latin> (<Arabic>)".
 

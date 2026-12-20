@@ -81,16 +81,8 @@ CODE_SPAN = re.compile(r"`([^`]*)`")
 
 
 def plain(text):
-    """A name with its code spans unwrapped: `flushSync` reads flushSync.
-
-    A destination's name is written in markdown, so a Latin identifier in it is a
-    code span, and a card cannot print a backtick. Comparing the two literally
-    fails a card for a difference the card is not allowed to show, which is what
-    put kinney's flushSync card and use-the-index-luke's ASC card on the baseline
-    on 20 Dec. The backticks come off both sides and nothing else does, so a name
-    that differs in words still fails.
-    """
-    return CODE_SPAN.sub(lambda m: m.group(1), text or "")
+    """A name with its code spans unwrapped; the rule itself lives in qc.unspan."""
+    return qc.unspan(text)
 
 
 def carries(text, target):

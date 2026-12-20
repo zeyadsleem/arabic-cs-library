@@ -79,10 +79,10 @@ def main():
             if not os.path.exists(sec):
                 missing.append((spec.get("id"), scene.get("id"), url, "no section file"))
                 continue
-            page_title = json.load(open(sec, encoding="utf-8")).get("title") or ""
+            page_title = qc.unspan(json.load(open(sec, encoding="utf-8")).get("title") or "")
             page_latin, page_arabic = split_title(page_title)
-            card_ar = plain(scene.get("title"))
-            card_en = plain(scene.get("title_en"))
+            card_ar = plain(qc.unspan(scene.get("title")))
+            card_en = plain(qc.unspan(scene.get("title_en")))
             bad = []
             if card_ar and page_arabic and card_ar != plain(page_arabic):
                 if card_ar not in plain(page_arabic) and plain(page_arabic) not in card_ar:

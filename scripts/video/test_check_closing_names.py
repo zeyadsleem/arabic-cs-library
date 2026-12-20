@@ -65,3 +65,33 @@ class CodeSpansInTheDestinationName(unittest.TestCase):
 
     def test_plain_leaves_every_other_character_alone(self):
         self.assertEqual(c.plain("الفيديو ٢ · `a b` و`c`"), "الفيديو ٢ · a b وc")
+
+
+class CodeSpansInAName(unittest.TestCase):
+    """A card cannot print a backtick, so a code span never decides a name.
+
+    On 20 Dec this same defect had to be fixed twice: closing-names compared a card
+    to a destination whose Latin identifier was a markdown code span, and card-titles
+    still did the same thing an hour later. The rule now lives in qc.unspan, and both
+    checkers compare through it, so a difference the card is not allowed to show stops
+    failing it and a difference in words still fails.
+    """
+
+    def test_unspan_unwraps_a_code_span_and_leaves_the_rest_alone(self):
+        from scripts.video import qc
+        self.assertEqual(qc.unspan("`flushSync` والـ DOM"), "flushSync والـ DOM")
+        self.assertEqual(qc.unspan("فهرسة `ASC` و`DESC`"), "فهرسة ASC وDESC")
+        self.assertEqual(qc.unspan("plain"), "plain")
+
+    def test_a_name_that_differs_only_by_its_code_spans_passes(self):
+        self.assertTrue(c.judged("الصفحة التالية · مساعد Factory", "مساعد `Factory`"))
+
+    def test_a_name_that_differs_in_words_still_fails(self):
+        self.assertFalse(c.judged("الصفحة التالية · مساعد Factory", "مساعد `Router`"))
+
+    def test_the_card_titles_check_compares_through_the_same_function(self):
+        import os
+        here = os.path.dirname(os.path.abspath(__file__))
+        with open(os.path.join(here, "check_card_titles.py"), encoding="utf-8") as fh:
+            source = fh.read()
+        self.assertIn("qc.unspan(", source)
