@@ -1,0 +1,105 @@
+{
+ "id": "use-the-index-luke/sql-explain-plan-db2-filter-predicates",
+ "book": "use-the-index-luke",
+ "title": "Distinguishing Access and Filter-Predicates (التمييز بين مُسندات الوصول والترشيح)",
+ "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+ "head_right": "Distinguishing Access and Filter-Predicates (التمييز بين مُسندات الوصول والترشيح)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/use-the-index-luke/sql-explain-plan-db2-filter-predicates--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "use-the-index-luke-sql-explain-plan-db2-filter-predicates-p01",
+   "kicker": "خطط التنفيذ · الترشيح",
+   "kicker_en": "Execution plans · filtering",
+   "title": "شرط في الفهرس وشرط بعده",
+   "title_en": "A predicate inside the index and one after",
+   "items": [
+    "بعض الشروط تُقاس أثناء اجتياز الفهرس",
+    "وبعضها لا يُقاس إلا بعد جلب الصف",
+    "وذلك الفرق يفسّر بطء الخطط"
+   ],
+   "narration": "ليس كل شرط في الجملة متساويًا عند التنفيذ: فبعض الشروط يُقاس أثناء اجتياز الفهرس فيُقلَّص ما يُقرأ، وبعضها لا يمكن قياسه إلا بعد جلب الصف من الجدول. والتمييز بين النوعين هو ما يفسّر خططًا تبدو مستخدمة للفهرس وهي بطيئة.",
+   "duration": 24.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "use-the-index-luke-sql-explain-plan-db2-filter-predicates-p02",
+   "kicker": "مُسندات الوصول",
+   "kicker_en": "Access predicates",
+   "title": "ما يحدّد موضع البداية",
+   "title_en": "What sets the start",
+   "items": [
+    "مُسندات الوصول تحدّد من أين يبدأ الاجتياز",
+    "فتُقلَّص كتل الفهرس المقروءة",
+    "وهي التي تجعل الفهرس مفيدًا"
+   ],
+   "narration": "مُسندات الوصول هي الشروط التي تحدّد موضع البداية في الفهرس، فتقلّص عدد كتل الفهرس التي تُقرأ. وهي التي تجعل الفهرس مفيدًا أصلًا: فبها يبدأ الاجتياز من موضع محدد بدل أن يمرّ على الفهرس كله.",
+   "duration": 21.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "use-the-index-luke-sql-explain-plan-db2-filter-predicates-p03",
+   "kicker": "مُسندات الترشيح",
+   "kicker_en": "Filter predicates",
+   "title": "ما يُفحص بعد الجلب",
+   "title_en": "What is checked after the fetch",
+   "items": [
+    "مُسندات الترشيح تُقاس على الصف المجلوب",
+    "فلا تقلّل القراءة، بل تُسقط صفوفًا بعدها",
+    "وقد تجعل الخطة أغلى من مسح كامل"
+   ],
+   "narration": "مُسندات الترشيح هي الشروط التي تُقاس على الصف بعد جلبه، فلا تقلّل ما قُرئ من الفهرس ولا من الجدول، بل تُسقط صفوفًا بعد أن كلّفتك قراءتها. فإذا كان الشرط الذي يقلّص النتيجة كثيرًا من هذا النوع، صارت الخطة التي تستخدم الفهرس أغلى من مسح كامل، لأنها تجلب صفوفًا كثيرة لتسقطها بعد ذلك.",
+   "duration": 32.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "use-the-index-luke-sql-explain-plan-db2-filter-predicates-p04",
+   "kicker": "الدرس",
+   "kicker_en": "The lesson",
+   "title": "اقرأ الخطة لا وجود الفهرس",
+   "title_en": "Read the plan, not the index name",
+   "items": [
+    "وجود اسم الفهرس في الخطة لا يعني السرعة",
+    "فانظر أي شرط قيس أثناء الاجتياز",
+    "وأي شرط تأخّر إلى ما بعد الجلب"
+   ],
+   "narration": "الدرس العملي أن وجود اسم الفهرس في الخطة لا يعني أنها سريعة: فانظر أي شرط قيس أثناء الاجتياز، وأي شرط تأخّر إلى ما بعد جلب الصف. وإن كان أكثر ما يقلّص النتيجة من النوع الثاني، فقد يكون المسح الكامل أرخص، أو قد يلزم فهرس آخر يضع ذلك الشرط في موضع القياس.",
+   "duration": 31.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "use-the-index-luke-sql-explain-plan-db2-filter-predicates-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الحصول على خطة تنفيذ",
+   "title_en": "Getting an Execution Plan",
+   "byline": "الحصول على خطة تنفيذ",
+   "url": "/book/use-the-index-luke/sql-explain-plan-mysql-getting-an-execution-plan/index/",
+   "note": "Use The Index, Luke — use-the-index-luke.com (كل الحقوق محفوظة — Markus Winand) · هذه ترجمة عربية غير رسمية",
+   "narration": "بهذا نغلق درس مُسندات الوصول والترشيح. وفي الصفحة التالية ننتقل إلى استخراج خطة تنفيذ من قاعدة MySQL، ثم إلى بقية الأنظمة.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

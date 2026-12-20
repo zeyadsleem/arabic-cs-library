@@ -1,0 +1,105 @@
+{
+ "id": "use-the-index-luke/sql-dml-update",
+ "book": "use-the-index-luke",
+ "title": "Update (التحديث)",
+ "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+ "head_right": "Update (التحديث)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/use-the-index-luke/sql-dml-update--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "use-the-index-luke-sql-dml-update-p01",
+   "kicker": "تعديل البيانات",
+   "kicker_en": "Modifying data",
+   "title": "التحديث حذف وإدراج",
+   "title_en": "Update is delete plus insert",
+   "items": [
+    "المدخل المتغيّر ينتقل إلى موضع جديد",
+    "لأن ترتيب الفهرس لا يُخترَق",
+    "فزمنه كزمن الحذف والإدراج مجتمعين"
+   ],
+   "narration": "على جملة التحديث أن تنقل مدخلات الفهرس المتغيّرة إلى مواضع جديدة للحفاظ على ترتيب الفهرس، فتحذف المدخل القديم وتضيف المدخل الجديد في موضعه. ولهذا فزمن استجابتها هو في الأساس نفس زمن عبارتَي الحذف والإدراج المقابلتين مجتمعتين.",
+   "duration": 22.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "use-the-index-luke-sql-dml-update-p02",
+   "kicker": "التحديث · الأعمدة",
+   "kicker_en": "Update · the columns",
+   "title": "الفهارس التي تحتوي الأعمدة المحدَّثة",
+   "title_en": "Only the affected indexes",
+   "items": [
+    "التحديث لا يمسّ كل الأعمدة عادةً",
+    "فلا يؤثر إلا في فهارس الأعمدة المحدَّثة",
+    "ولهذا يتفاوت زمنه تفاوتًا كبيرًا"
+   ],
+   "narration": "يعتمد أداء التحديث، شأنه شأن الإدراج والحذف، على عدد الفهارس على الجدول. والفرق الوحيد أن جمل التحديث لا تؤثر بالضرورة في جميع الأعمدة، لأنها كثيرًا ما تعدّل أعمدة قليلة مختارة فقط. وبناءً على ذلك لا تؤثر في جميع فهارس الجدول، بل في تلك التي تحتوي على الأعمدة المحدَّثة فقط.",
+   "duration": 30.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "use-the-index-luke-sql-dml-update-p03",
+   "kicker": "التحديث · القياس",
+   "kicker_en": "Update · the measurement",
+   "title": "عمود واحد مقابل كل الأعمدة",
+   "title_en": "One column against all of them",
+   "items": [
+    "تحديث كل الأعمدة يتبع نمط الإدراج",
+    "وتحديث عمود واحد يترك معظم الفهارس سليمة",
+    "فلا يرتفع زمنه بالقدر نفسه"
+   ],
+   "narration": "عندما تضبط الجملة جميع الأعمدة تؤثر في كل الفهارس، فيزداد زمن الاستجابة مع كل فهرس إضافي كما رأينا في الإدراج. أما الجملة التي تحدّث عمودًا واحدًا فلا تمسّ إلا فهرسًا واحدًا، وتترك معظم الفهارس دون تغيير، ولذلك لا يرتفع زمنها بالقدر نفسه.",
+   "duration": 26.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "use-the-index-luke-sql-dml-update-p04",
+   "kicker": "التحديث · الممارسة",
+   "kicker_en": "Update · in practice",
+   "title": "حدّث ما تغيّر فقط",
+   "title_en": "Write only what changed",
+   "items": [
+    "اكتب التحديث على الأعمدة المتغيّرة",
+    "فأدوات الربط الكائني قد تضبط كل الأعمدة",
+    "وسجّل الاستعلامات لتتحقّق مما يُولَّد"
+   ],
+   "narration": "لتحسين أداء التحديث عليك أن تحرص على تحديث الأعمدة التي تغيّرت فقط، وهذا بيّن إذا كتبت الجملة يدويًا. أما أدوات الربط الكائني فقد تولّد جملًا تضبط جميع الأعمدة في كل مرة، وبعضها يفعل ذلك عند تعطيل وضع التحديث الديناميكي. ومن الممارسات الجيدة تمكين تسجيل الاستعلامات في بيئة التطوير للتحقق من الجمل المولَّدة فعلًا.",
+   "duration": 33.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "use-the-index-luke-sql-dml-update-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الحصول على خطة تنفيذ",
+   "title_en": "Getting an Execution Plan",
+   "byline": "الحصول على خطة تنفيذ",
+   "url": "/book/use-the-index-luke/sql-explain-plan-db2-getting-an-execution-plan/index/",
+   "note": "Use The Index, Luke — use-the-index-luke.com (كل الحقوق محفوظة — Markus Winand) · هذه ترجمة عربية غير رسمية",
+   "narration": "بهذا نغلق درس التحديث. وفي الصفحة التالية ننتقل إلى خطط التنفيذ، ونبدأ بقاعدة بيانات واحدة نتعلّم عليها كيف نستخرج الخطة ونقرأها.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

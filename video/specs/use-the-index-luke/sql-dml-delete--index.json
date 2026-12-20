@@ -1,0 +1,121 @@
+{
+ "id": "use-the-index-luke/sql-dml-delete",
+ "book": "use-the-index-luke",
+ "title": "Delete (الحذف)",
+ "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+ "head_right": "Delete (الحذف)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/use-the-index-luke/sql-dml-delete--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "use-the-index-luke-sql-dml-delete-p01",
+   "kicker": "تعديل البيانات",
+   "kicker_en": "Modifying data",
+   "title": "الحذف يملك بند شرط",
+   "title_en": "Delete has a where clause",
+   "items": [
+    "فيمكنه استخدام كل أساليب بند الشرط",
+    "وهو كاستعلام يتبعه حذف الصفوف المحددة",
+    "فالعثور سريع إن كان هناك فهرس"
+   ],
+   "narration": "بخلاف الإدراج، تملك جملة الحذف بند شرط يمكنه استخدام كل الأساليب التي عرفناها في بند الشرط، فتستفيد مباشرة من الفهارس. بل إن الحذف يعمل كاستعلام يتبعه خطوة إضافية لحذف الصفوف المحددة.",
+   "duration": 19.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "use-the-index-luke-sql-dml-delete-p02",
+   "kicker": "الحذف · الكلفة",
+   "kicker_en": "Delete · the cost",
+   "title": "الحذف كالإدراج في كلفته",
+   "title_en": "Delete costs like insert",
+   "items": [
+    "إزالة المراجع من الفهارس",
+    "والحفاظ على توازن أشجارها",
+    "فالمخطط يشبه مخطط الإدراج"
+   ],
+   "narration": "الحذف الفعلي لصف عملية شبيهة بإدراج صف جديد، ولا سيما إزالة المراجع من الفهارس والأنشطة اللازمة للحفاظ على توازن أشجارها. ولذلك فمخطط الأداء يشبه جدًا مخطط الإدراج: الكلفة تزداد مع كل فهرس إضافي.",
+   "duration": 20.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "use-the-index-luke-sql-dml-delete-p03",
+   "kicker": "الحذف · بلا فهرس",
+   "kicker_en": "Delete · without an index",
+   "title": "متى يُقبل الحذف بلا فهرس",
+   "title_en": "When deleting without an index pays",
+   "items": [
+    "بلا فهرس تُقرأ الطاولة كاملة للعثور على الصفوف",
+    "فيصير الحذف سريعًا والعثور بطيئًا",
+    "وهو مقبول إن حُذف جزء كبير من الجدول"
+   ],
+   "narration": "من الناحية النظرية نتوقع أفضل أداء حذف لجدول بلا أي فهارس، كما هو الحال مع الإدراج. غير أنه إن لم يوجد أي فهرس وجب على قاعدة البيانات قراءة الجدول بالكامل للعثور على الصفوف المراد حذفها، فيصير الحذف سريعًا لكن العثور بطيئًا جدًا. ومع ذلك قد يكون من المعقول تنفيذ حذف بلا فهرس، كما قد يكون من المعقول استعلام بلا فهرس إن كان يُرجع جزءًا كبيرًا من الجدول.",
+   "duration": 41.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "use-the-index-luke-sql-dml-delete-p04",
+   "kicker": "الحذف · الآثار الجانبية",
+   "kicker_en": "Delete · side effects",
+   "title": "حذف كل الصفوف",
+   "title_en": "Deleting everything",
+   "items": [
+    "حذف بلا شرط لا يستطيع استخدام فهرس",
+    "وله جملة خاصة تحذف الدفعة كلها",
+    "لكنها تُودِع ضمنيًا ولا تُشغّل مُشغِّلات"
+   ],
+   "narration": "جملة الحذف بلا بند شرط مثال واضح لا تستطيع فيه قاعدة البيانات استخدام فهرس، لكن لها جملة خاصة بها: حذف الجدول دفعة واحدة. وهي سريعة جدًا، لكن لها تأثيران جانبيان مهمّان: أنها تنفّذ إيداعًا ضمنيًا، وأنها لا تنفّذ أي مُشغِّلات، باستثناء قاعدتَي بيانات معروفتين.",
+   "duration": 27.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "use-the-index-luke-sql-dml-delete-p05",
+   "kicker": "الحذف · الإصدارات",
+   "kicker_en": "Delete · versions",
+   "title": "لماذا لا تتأثر بعض القواعد",
+   "title_en": "Why some databases do not care",
+   "items": [
+    "التحكّم بالتزامن متعدد الإصدارات يغيّر الحساب",
+    "فبعض القواعد تعلّم الصف محذوفًا فقط",
+    "والحذف الفيزيائي يؤجَّل إلى عملية الصيانة"
+   ],
+   "narration": "التحكّم بالتزامن متعدد الإصدارات آلية تتيح وصولًا متزامنًا غير حاجب ورؤية متسقة للمعاملات، لكن تطبيقاته تختلف من قاعدة إلى أخرى، وقد تكون لها آثار كبيرة على الأداء. فبعض القواعد تحتفظ بمعلومات الإصدار على مستوى الجدول فقط، وحذف صف يقتصر على تعليمه محذوفًا في كتلة الجدول، ولذلك لا يعتمد أداء الحذف فيها على عدد الفهارس، ولا يُنفَّذ الحذف الفيزيائي وصيانة الفهرس إلا أثناء عملية تنظيف دورية.",
+   "duration": 40.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "use-the-index-luke-sql-dml-delete-p06",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التحديث",
+   "title_en": "Update",
+   "byline": "التحديث",
+   "url": "/book/use-the-index-luke/sql-dml-update/index/",
+   "note": "Use The Index, Luke — use-the-index-luke.com (كل الحقوق محفوظة — Markus Winand) · هذه ترجمة عربية غير رسمية",
+   "narration": "بهذا نغلق درس الحذف. وفي الصفحة التالية ننتقل إلى التحديث: حذف وإدراج في عملية واحدة، لكن على الأعمدة المفهرسة فقط.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

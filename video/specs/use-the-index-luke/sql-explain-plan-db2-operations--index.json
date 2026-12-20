@@ -1,0 +1,106 @@
+{
+ "id": "use-the-index-luke/sql-explain-plan-db2-operations",
+ "book": "use-the-index-luke",
+ "title": "Db2 (LUW) Execution Plan Operations (عمليات خطة التنفيذ في Db2 (LUW))",
+ "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+ "head_right": "Db2 (LUW) Execution Plan Operations (عمليات خطة التنفيذ في Db2 (LUW))",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/use-the-index-luke/sql-explain-plan-db2-operations--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "use-the-index-luke-sql-explain-plan-db2-operations-p01",
+   "kicker": "خطط التنفيذ · العمليات",
+   "kicker_en": "Execution plans · operations",
+   "title": "مرجع قصير",
+   "title_en": "A short reference",
+   "items": [
+    "أكثر العمليات شيوعًا في الخطط",
+    "والقائمة الكاملة في الوثائق",
+    "وثلاث منها تشرح معظم ما تراه"
+   ],
+   "narration": "هذا مرجع قصير لأكثر عمليات خطة التنفيذ شيوعًا في هذه القاعدة، والقائمة الكاملة في الوثائق. وثلاث عمليات تشرح معظم ما تراه في الخطط: اجتياز الفهرس، وجلب الصف، والمسح الكامل للجدول.",
+   "duration": 18.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "use-the-index-luke-sql-explain-plan-db2-operations-p02",
+   "kicker": "العمليات · اجتياز الفهرس",
+   "kicker_en": "Operations · index scan",
+   "title": "اجتياز الشجرة",
+   "title_en": "Walking the tree",
+   "items": [
+    "يجتاز شجرة الفهرس ويتبع العقد الورقية",
+    "فيعثر على جميع المدخلات المطابقة",
+    "وغياب حدّي البداية والتوقف يعني مسحًا كاملًا"
+   ],
+   "narration": "عملية اجتياز الفهرس تنفّذ اجتياز شجرة الفهرس وتتبع سلسلة العقد الورقية للعثور على جميع المدخلات المطابقة. ومُسندات ترشيح الفهرس كثيرًا ما تسبّب مشكلات أداء لهذه العملية، ويشرح القسم التالي كيفية تحديدها. ويشير غياب حدّي البداية والتوقف إلى مسح فهرس كامل، وهو ما يظهر بين قوسين في العرض.",
+   "duration": 29.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "use-the-index-luke-sql-explain-plan-db2-operations-p03",
+   "kicker": "العمليات · جلب الصف",
+   "kicker_en": "Operations · fetch",
+   "title": "الجلب بالمعرّف",
+   "title_en": "Fetching by row id",
+   "items": [
+    "تسترجع الصف بمعرّفه من بحث الفهرس",
+    "فالفهرس أعطى الموضع لا البيانات",
+    "وهي الخطوة التي تكشف كلفة الفهرس الثانوي"
+   ],
+   "narration": "عملية الجلب تسترجع صفًا من الجدول باستخدام المعرّف الذي أعاده بحث الفهرس السابق. فهذه العملية هي التي تبيّن أن الفهرس لا يحمل البيانات كلها، بل يدلّ على موضعها، وهي التي تجعل كلفة الفهرس الثانوي تُرى في الخطة.",
+   "duration": 23.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "use-the-index-luke-sql-explain-plan-db2-operations-p04",
+   "kicker": "العمليات · المسح الكامل",
+   "kicker_en": "Operations · full scan",
+   "title": "المسح الكامل للجدول",
+   "title_en": "The full table scan",
+   "items": [
+    "تقرأ الجدول كله كما هو على القرص",
+    "والقراءة متعددة الكتل تحسّن سرعتها",
+    "لكنها تبقى من أغلى العمليات"
+   ],
+   "narration": "المسح الكامل للجدول يقرأ الجدول بأكمله، جميع الصفوف والأعمدة، كما هو مخزّن على القرص. ومع أن القراءة متعددة الكتل تحسّن سرعة المسح تحسنًا كبيرًا، فهو يبقى من أغلى العمليات: فإلى جانب معدلات الإدخال والإخراج العالية، عليه أن يفحص جميع صفوف الجدول، فقد يستهلك قدرًا كبيرًا من وقت المعالج أيضًا.",
+   "duration": 30.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "use-the-index-luke-sql-explain-plan-db2-operations-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التمييز بين مُسندات الوصول والترشيح",
+   "title_en": "Distinguishing Access and Filter-Predicates",
+   "byline": "التمييز بين مُسندات الوصول والترشيح",
+   "url": "/book/use-the-index-luke/sql-explain-plan-db2-filter-predicates/index/",
+   "note": "Use The Index, Luke — use-the-index-luke.com (كل الحقوق محفوظة — Markus Winand) · هذه ترجمة عربية غير رسمية",
+   "narration": "بهذا نغلق درس العمليات. وفي الصفحة التالية ننتقل إلى التمييز الذي يفسّر بطء كثير من الخطط: مُسندات الوصول مقابل مُسندات الترشيح.",
+   "reveal_at": "auto",
+   "duration": 14,
+   "title_px": 68
+  }
+ ]
+}

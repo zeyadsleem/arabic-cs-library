@@ -1,0 +1,105 @@
+{
+ "id": "use-the-index-luke/sql-explain-plan-db2-getting-an-execution-plan",
+ "book": "use-the-index-luke",
+ "title": "Getting an Execution Plan (الحصول على خطة تنفيذ)",
+ "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+ "head_right": "Getting an Execution Plan (الحصول على خطة تنفيذ)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/use-the-index-luke/sql-explain-plan-db2-getting-an-execution-plan--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "use-the-index-luke-sql-explain-plan-db2-getting-an-execution-plan-p01",
+   "kicker": "خطط التنفيذ · Db2",
+   "kicker_en": "Execution plans · Db2",
+   "title": "ثلاث خطوات",
+   "title_en": "Three steps",
+   "items": [
+    "إعداد جداول الشرح مرة واحدة",
+    "ثم شرح الجملة فتخزَّن خطتها",
+    "ثم عرض الخطة المخزَّنة"
+   ],
+   "narration": "الحصول على خطة تنفيذ من هذه القاعدة إجراء من ثلاث خطوات، أولها إعداد يُنفَّذ مرة واحدة. فالخطوة الأولى تُنشئ جداول الشرح المطلوبة، والثانية تشرح الجملة فتخزّن تفاصيل خطتها، والثالثة تعرض ما خُزِّن.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "use-the-index-luke-sql-explain-plan-db2-getting-an-execution-plan-p02",
+   "kicker": "الخطوة الأولى",
+   "kicker_en": "Step one",
+   "title": "جداول الشرح",
+   "title_en": "The explain tables",
+   "items": [
+    "استدعاء إجراء تثبيت واحد",
+    "فيثبّت الجداول في مخطط أدوات النظام",
+    "ولا يلزم تكراره بعد ذلك"
+   ],
+   "narration": "الطريقة الموصى بها لإنشاء جداول الشرح استدعاء إجراء تثبيت واحد يثبّت الجداول المطلوبة في مخطط أدوات النظام، ولا يلزم تكراره بعد ذلك. وهناك إجراءات تثبيت بديلة وتخصيصات تُشرح في الوثائق.",
+   "duration": 18.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "use-the-index-luke-sql-explain-plan-db2-getting-an-execution-plan-p03",
+   "kicker": "الخطوة الثانية",
+   "kicker_en": "Step two",
+   "title": "اشرح الجملة",
+   "title_en": "Explain the statement",
+   "items": [
+    "سبق الجملة بأمر الشرح",
+    "فتُخزَّن الخطة في الجداول",
+    "ولا تُعرض بعد"
+   ],
+   "narration": "الخطوة الثانية أن تسبق أي جملة بأمر الشرح، فتخزّن قاعدة البيانات تفاصيل خطتها في جداول الشرح. وهذه الخطوة لا تُظهر الخطة بعد، وإنما تخزّنها فقط.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "use-the-index-luke-sql-explain-plan-db2-getting-an-execution-plan-p04",
+   "kicker": "الخطوة الثالثة",
+   "kicker_en": "Step three",
+   "title": "اعرض الخطة",
+   "title_en": "Display the plan",
+   "items": [
+    "أدوات الشرح الرسمية تعرض صيغة صعبة القراءة",
+    "فيُكتب استعلام خاص يعرض ما يهمّ",
+    "ونطاقه آخر جملة شُرحت لا الجلسة الحالية"
+   ],
+   "narration": "الخطوة الثالثة أن تعرض ما خُزِّن. وتقدّم الشركة أدوات لعرض بيانات جداول الشرح، غير أن صيغة الخرج ليست بالجدوى الممكنة، فيُكتب استعلام خاص يعرض المعلومات التي تهمّ عادةً، وهذا ما توصي به الوثائق نفسها. والنتيجة تُظهر العملية وتقدير الصفوف والكلفة، ويُنبَّه إلى أن نطاق العرض هو آخر جملة شُرحت للمستخدم الحالي، لا الجلسة الحالية وحدها.",
+   "duration": 34.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "use-the-index-luke-sql-explain-plan-db2-getting-an-execution-plan-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "عمليات خطة التنفيذ في Db2 (LUW)",
+   "title_en": "Db2 (LUW) Execution Plan Operations",
+   "byline": "عمليات خطة التنفيذ في Db2 (LUW)",
+   "url": "/book/use-the-index-luke/sql-explain-plan-db2-operations/index/",
+   "note": "Use The Index, Luke — use-the-index-luke.com (كل الحقوق محفوظة — Markus Winand) · هذه ترجمة عربية غير رسمية",
+   "narration": "بهذا نغلق درس استخراج الخطة. وفي الصفحة التالية ننتقل إلى قراءة العمليات التي تظهر في الخطة، وما تعنيه كل واحدة منها.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

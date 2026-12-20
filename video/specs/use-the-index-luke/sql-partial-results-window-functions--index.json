@@ -1,0 +1,89 @@
+{
+ "id": "use-the-index-luke/sql-partial-results-window-functions",
+ "book": "use-the-index-luke",
+ "title": "Using Window Functions for Efficient Pagination (استخدام دوال النوافذ لترقيم فعّال)",
+ "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+ "head_right": "Using Window Functions for Efficient Pagination (استخدام دوال النوافذ لترقيم فعّال)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/use-the-index-luke/sql-partial-results-window-functions--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "use-the-index-luke-sql-partial-results-window-functions-p01",
+   "kicker": "النتائج الجزئية · دوال النوافذ",
+   "kicker_en": "Partial results · window functions",
+   "title": "ترقيم بلا إزاحة",
+   "title_en": "Numbering without offset",
+   "items": [
+    "دوال النوافذ تعطي كل صف رقمه",
+    "فيُختار نطاق الصفحة بالرقم",
+    "وهي مرنة ومتوافقة مع المعيار"
+   ],
+   "narration": "تقدّم دوال النوافذ طريقة أخرى لتنفيذ الترقيم في SQL، وهي طريقة مرنة ومتوافقة مع المعيار قبل كل شيء. فدالة الترقيم تعطي كل صف رقمه وفق الترتيب المحدد، ثم يقصر الاستعلام الخارجي النتيجة على نطاق الصفحة المطلوبة.",
+   "duration": 22.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "use-the-index-luke-sql-partial-results-window-functions-p02",
+   "kicker": "الشرط الخفي",
+   "kicker_en": "The hidden condition",
+   "title": "هل يتوقف المسح",
+   "title_en": "Does the scan stop",
+   "items": [
+    "الترقيم يحتاج أن يُعرف رقم كل صف",
+    "فبعض الأنظمة لا توقف المسح بعد كفايتها",
+    "فتصير الكفاءة منخفضة جدًا"
+   ],
+   "narration": "لكن ثمّة شرطًا خفيًا: الترقيم يحتاج إلى معرفة رقم كل صف حتى نطاق الصفحة، فإن لم يستطع النظام أن يتوقف عن المسح بعد جلب صفوف كافية، جلب النتيجة كلها ليعرض عشرين صفًا. ولهذا لا تستطيع كل الأنظمة استخدام هذه الطريقة في استعلام متدفّق، وبعضها ينفّذ هذه الاستعلامات بكفاءة شديدة الانخفاض.",
+   "duration": 31.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "use-the-index-luke-sql-partial-results-window-functions-p03",
+   "kicker": "القاعدة",
+   "kicker_en": "The rule",
+   "title": "الأداة تُقاس بالخطة",
+   "title_en": "Measure the tool by the plan",
+   "items": [
+    "لا توجد طريقة أفضل دائمًا",
+    "فالخطة تقول هل توقّف المسح أم لا",
+    "وبها تختار بين الإزاحة والبحث والنوافذ"
+   ],
+   "narration": "القاعدة أن الطريقة الأفضل ليست واحدة لكل نظام: فالخطة هي التي تقول هل توقّف المسح عند كفايته أم لا. وبها تختار بين الإزاحة والبحث بالمفتاح ودوال النوافذ: فما كان فعّالًا في نظام قد يكون الأغلى في آخر، والقياس هو الحكم لا اسم الأداة.",
+   "duration": 26.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "use-the-index-luke-sql-partial-results-window-functions-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الإدراج",
+   "title_en": "Insert",
+   "byline": "الإدراج",
+   "url": "/book/use-the-index-luke/sql-dml-insert/index/",
+   "note": "Use The Index, Luke — use-the-index-luke.com (كل الحقوق محفوظة — Markus Winand) · هذه ترجمة عربية غير رسمية",
+   "narration": "بهذا نغلق درس دوال النوافذ. وفي الصفحة التالية ننتقل إلى تعديل البيانات: كيف تتأثر عمليات الإدراج والحذف والتحديث بالفهارس.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

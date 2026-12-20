@@ -1,0 +1,105 @@
+{
+ "id": "use-the-index-luke/sql-partial-results-fetch-next-page",
+ "book": "use-the-index-luke",
+ "title": "Paging Through Results (التنقّل عبر الصفحات في النتائج)",
+ "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+ "head_right": "Paging Through Results (التنقّل عبر الصفحات في النتائج)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/use-the-index-luke/sql-partial-results-fetch-next-page--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "use-the-index-luke-sql-partial-results-fetch-next-page-p01",
+   "kicker": "النتائج الجزئية",
+   "kicker_en": "Partial results",
+   "title": "تخطّي ما سبق",
+   "title_en": "Skipping what came before",
+   "items": [
+    "بعد الصفحة الأولى تريد التالية",
+    "والتحدّي أن تتخطّى صفوف ما قبلها",
+    "وله طريقتان مختلفتان"
+   ],
+   "narration": "بعد تنفيذ استعلام يجلب الصفحة الأولى بكفاءة، ستحتاج غالبًا إلى استعلام آخر يجلب الصفحات التالية. والتحدّي الناتج أن عليك تخطّي صفوف الصفحات السابقة، وله طريقتان: طريقة الإزاحة، وطريقة البحث بالمفتاح.",
+   "duration": 18.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "use-the-index-luke-sql-partial-results-fetch-next-page-p02",
+   "kicker": "طريقة الإزاحة",
+   "kicker_en": "The offset method",
+   "title": "رقّم من البداية ثم استبعد",
+   "title_en": "Number from the start, then exclude",
+   "items": [
+    "ترقّم الصفوف من البداية",
+    "وتستبعد ما قبل الصفحة المطلوبة",
+    "فالكلفة تنمو مع كل صفحة"
+   ],
+   "narration": "طريقة الإزاحة ترقّم الصفوف من البداية، ثم تستخدم مرشّحًا على رقم الصف لاستبعاد الصفوف السابقة للصفحة المطلوبة. وميزتها أنها سهلة التعامل جدًا، وبخاصة مع قواعد البيانات التي تملك كلمة مفتاحية مخصصة لها، وقد أُدرجت هذه الكلمة في المعيار. لكن كلفتها تنمو مع كل صفحة، لأن القاعدة تقرأ ما استبعدته قبل أن تستبعده.",
+   "duration": 32.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "use-the-index-luke-sql-partial-results-fetch-next-page-p03",
+   "kicker": "الأنظمة المختلفة",
+   "kicker_en": "Different systems",
+   "title": "الصيغ تختلف",
+   "title_en": "The syntax varies",
+   "items": [
+    "بعض الأنظمة تدعم الإزاحة في الإصدارات الحديثة",
+    "وبعضها يحتاج عمودًا زائفًا يُرقّم النتائج",
+    "وبعضها يرفض الإزاحة بلا كلمة الصفوف"
+   ],
+   "narration": "الصيغة تختلف من نظام إلى آخر: فبعضها يدعم كلمة الإزاحة في الإصدارات الحديثة فقط، وبعضها يحتاج عمودًا زائفًا يُرقّم صفوف النتيجة، ولا يمكن تطبيق مرشّح أكبر من أو يساوي عليه، فيجب أولًا تجسيد أرقام الصفوف بإعادة تسمية العمود باسم مستعار. وبعضها يعرّف الامتداد المعياري لكنه لا يقبل إلا الإزاحة دون كلمة الصفوف، فتبقى صيغة الحدّ والإزاحة تعمل.",
+   "duration": 35.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "use-the-index-luke-sql-partial-results-fetch-next-page-p04",
+   "kicker": "طريقة البحث",
+   "kicker_en": "The seek method",
+   "title": "ابحث عن آخر صف",
+   "title_en": "Seek to the last row",
+   "items": [
+    "تجد مدخل الصفحة السابقة الأخير",
+    "ثم تبدأ من عنده",
+    "فلا تُقرأ الصفحات السابقة أصلًا"
+   ],
+   "narration": "الطريقة الثانية تبحث عن المدخل الأخير من الصفحة السابقة وتبدأ الاجتياز من عنده، فلا تقرأ الصفحات السابقة أصلًا. ولهذا تبقى كلفتها ثابتة تقريبًا مهما تقدّمت في الصفحات، بخلاف طريقة الإزاحة التي تدفع كلفة كل صفحة سبقتها.",
+   "duration": 22.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "use-the-index-luke-sql-partial-results-fetch-next-page-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "استخدام دوال النوافذ لترقيم فعّال",
+   "title_en": "Using Window Functions for Efficient Pagination",
+   "byline": "استخدام دوال النوافذ لترقيم فعّال",
+   "url": "/book/use-the-index-luke/sql-partial-results-window-functions/index/",
+   "note": "Use The Index, Luke — use-the-index-luke.com (كل الحقوق محفوظة — Markus Winand) · هذه ترجمة عربية غير رسمية",
+   "narration": "بهذا نغلق درس التنقّل عبر الصفحات. وفي الصفحة التالية ننتقل إلى طريقة أخرى للترقيم: دوال النوافذ، ومتى تكون فعّالة فعلًا.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}
