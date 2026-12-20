@@ -1915,7 +1915,7 @@ All 129 were re-written through `spec_write.write_spec` with `scenes.<n>.note` a
 field, and none was refused. The render is unchanged in every case: card_note is idempotent on its
 own plain output, so the string a card prints today is the string it printed before the fix.
 
-Expected numbers now: 1,206 differ by the pair alone, 50 match exactly, 0 in any other shape. Re-run
+Expected numbers now: 1,285 differ by the pair alone, 0 match exactly, 0 in any other shape. Re-run
 it with:
 
     python3 - <<'PY'
