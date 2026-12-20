@@ -1619,10 +1619,10 @@
       "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_divide_and_conquer--summary.mp4",
       "poster": "/media/hello-algo/chapter_divide_and_conquer--summary-poster.jpg",
       "captions": "/media/hello-algo/chapter_divide_and_conquer--summary.ar.vtt",
-      "duration": "2:02",
-      "bytes": 2668994,
-      "sha256": "9a5812ca72354caabe6bc68ecb6ce21c45b8b424e2f299b038129955ce6a3859",
-      "added": "2026-12-19"
+      "duration": "2:11",
+      "bytes": 2851038,
+      "sha256": "9e1ca45df8e2fa8e0b6f6543647647454cab045b67135fb7c7d344359435eeb3",
+      "added": "2026-12-20"
     },
     "/book/hello-algo/chapter_graph/graph_operations/": {
       "label": "الفصل التاسع · العمليات الأساسية على الرسوم البيانية",
