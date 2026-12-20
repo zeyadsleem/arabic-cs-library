@@ -40,6 +40,24 @@ def detect_silences(audio: str, noise: str = "-32dB", min_dur: float = 0.22):
     return out
 
 
+def split_sentences_flagged(text: str, max_chars: int = 112):
+    """(part, ends_sentence) for each part split_sentences would return.
+
+    A long sentence cut at a comma gives two parts and only the second one ends
+    the sentence, which is what tells the splitter whether its boundary sits on a
+    beat the voice makes or on a comma it may not.
+    """
+    out = []
+    for sentence in SENTENCE_END.split(text.strip()):
+        sentence = sentence.strip()
+        if not sentence:
+            continue
+        parts = _split_long(sentence, max_chars)
+        for i, part in enumerate(parts):
+            out.append((part, i == len(parts) - 1))
+    return out
+
+
 def split_sentences(text: str, max_chars: int = 112):
     """Sentences, with long ones split again at a comma or a colon.
 
@@ -108,12 +126,151 @@ MAX_CHARS = 130         # the gate's own ceiling: the longest cue it will accept
 CUE_TARGET_CHARS = 90
 
 
+SENTENCE_ENDS = (".", "!", "?", "؟")
+
+
+def ends_sentence(text: str) -> bool:
+    return text.strip().endswith(SENTENCE_ENDS)
+
+
+def on_pause(t: float, pauses, tolerance: float = 0.35) -> bool:
+    """True when `t` sits in a measured silence, or on a pause's midpoint."""
+    for s, e in pauses:
+        if s - tolerance <= t <= e + tolerance:
+            return True
+        if abs(t - (s + e) / 2) <= tolerance:
+            return True
+    return False
+
+
+EXTENSION_NOTES = []
+
+
+def extend_to_pause(cues, pauses, cap: float = 1.5, ceiling_cps: float = 23.5,
+                    tolerance: float = 0.35):
+    """Move a boundary onto the pause when a sentence ends where the voice runs on.
+
+    The mirror of merge_mid_sentence. A cue can end on a proper sentence boundary
+    and still change before the voice gets there, because the reading did not
+    drop into silence at that full stop: on react-performance--avoiding-over-
+    memoization cue 5 ended 3.41s and cue 7 2.46s before the nearest measured
+    pause, so the next line was on screen while the previous one was still being
+    spoken. Reading ahead is the bad direction; a cue that lingers is the
+    harmless one.
+
+    So the boundary moves to the next measured pause, bounded twice: by `cap`
+    seconds, and by the following cue's own reading rate, because pulling a
+    boundary forward is only allowed to make the cue before it longer, never to
+    make the cue after it unreadable. Whatever the bounds refuse is reported by
+    boundary_notes, which is why a note that survives this is a real one.
+    """
+    if not cues or not pauses:
+        return cues
+    out = list(cues)
+    for i in range(len(out) - 1):
+        a, b, text = out[i]
+        na, nb, ntext = out[i + 1]
+        if not ends_sentence(text) or on_pause(b, pauses, tolerance):
+            continue
+        later = [s for s, e in pauses if s > b - 0.05]
+        if not later:
+            continue
+        target = later[0]
+        capped = target - b > cap
+        limit = nb - len(ntext) / ceiling_cps
+        new_end = min(b + cap if capped else target, limit)
+        if new_end - b < 0.05:
+            EXTENSION_NOTES.append(
+                "cue %d ends on a sentence where the voice does not pause, and the "
+                "boundary could not move to the next one without taking the following "
+                "cue under %.0f characters a second" % (i + 1, ceiling_cps))
+            continue
+        if capped:
+            EXTENSION_NOTES.append(
+                "cue %d ends on a sentence where the voice does not pause; the boundary "
+                "moved to the pause but was capped at %.1fs" % (i + 1, cap))
+        out[i] = (a, new_end, text)
+        out[i + 1] = (new_end, nb, ntext)
+    return out
+
+
+def clamp_tail(cues, pauses, pad: float = 0.30, floor: float = 0.20):
+    """No cue may run into the silence that ends the film.
+
+    The last scene ends with the closing card's hold: three seconds of silence
+    with no speech after it. A merged cue that ran to its sentence's end had
+    nothing left to stop it there, so it took the whole hold. The
+    animation-performance film's cue 18 ran 146.70-159.29s while the voice
+    stopped at 155.94s, and the caption sat on screen for 3.35s of silence; the
+    index film's last cue did the same for 3.22s. A cue is therefore clamped to
+    the end of voiced energy plus a short tail, and the cue before it is clamped
+    against that, so no cue is left overlapping or emptied.
+    """
+    if not cues or not pauses:
+        return cues
+    start, end = pauses[-1]
+    if end + 0.05 < cues[-1][1]:
+        return cues          # the audio does not end in silence: nothing to clamp against
+    limit = start + pad
+    out = list(cues)
+    for i in range(len(out) - 1, -1, -1):
+        a, b, text = out[i]
+        if b <= limit:
+            break
+        if a + floor >= limit:
+            break
+        out[i] = (a, min(b, limit), text)
+        limit = a
+    return out
+
+
+def merge_mid_sentence(cues, pauses, ceiling: int = MAX_CHARS,
+                       tolerance: float = 0.35):
+    """Extend a cue that would end mid-sentence to the end of its sentence.
+
+    A boundary inside a sentence is an estimate, not a beat. When a long
+    sentence is cut at a comma and the voice does not drop into silence there,
+    the splitter leaves the boundary at its proportional estimate, the cue
+    disappears while its words are still being spoken, and the next cue reads
+    ahead of the voice. boundary_notes reported 13% of the cues across the five
+    use-the-index-luke films that way, up to 2.14s, every one of them a cue that
+    ended inside a sentence.
+
+    So where a cue does not end its sentence and its boundary is not a measured
+    pause, the cue takes the next one and the boundary moves to the sentence's
+    own end, which is where the voice actually pauses. A merge is refused when
+    it would take the cue past `ceiling` or below the gate's speed floor, and a
+    sentence too long for one cue keeps its comma split: the split is then the
+    honest estimate rather than a worse one.
+    """
+    if not cues or not pauses:
+        return cues
+    out = []
+    i = 0
+    while i < len(cues):
+        start, end, text = cues[i]
+        while i + 1 < len(cues):
+            nxt = cues[i + 1]
+            if ends_sentence(text) or on_pause(end, pauses, tolerance):
+                break
+            merged = text + " " + nxt[2]
+            if len(merged) > ceiling or (nxt[1] - start) < len(merged) / MAX_CPS:
+                break
+            i += 1
+            text, end = merged, nxt[1]
+        out.append((start, end, text))
+        i += 1
+    return out
+
+
 def build_cues(paragraph_cues, pauses, min_cue: float = 1.1,
                min_share: float = 0.6):
     """paragraph_cues: [(start, end, text)] -> sentence-level cues."""
     out = []
     for start, end, text in paragraph_cues:
-        sentences = split_sentences(text)
+        flagged = split_sentences_flagged(text)
+        sentences = [p for p, _ in flagged]
+        ends = [e for _, e in flagged]
         if len(sentences) == 1:
             out.append((start, end, sentences[0]))
             continue
@@ -158,6 +315,15 @@ def build_cues(paragraph_cues, pauses, min_cue: float = 1.1,
                 snapped = _nearest_pause(target, pauses, lo, max(lo, hi),
                                          max(lo, hi) - lo)
                 wide = snapped is not None
+            if snapped is None and not ends[index]:
+                # A sentence too long for one cue is cut at a comma, and the voice
+                # may not pause there. The comma keeps the sense; the timing can
+                # still land on a beat, so a pause within a second of the comma is
+                # taken. Beyond that the clause runs without breathing and no
+                # splitter can place a beat the voice did not make.
+                snapped = _nearest_pause(target, pauses, lo, max(lo, hi), 1.0)
+                if snapped is not None:
+                    wide = True
             boundary = snapped if snapped is not None else target
             # Inside the sentence's own share, and inside the window that share
             # allows. A boundary that is legal but late still starves the cue
@@ -189,7 +355,9 @@ def build_cues(paragraph_cues, pauses, min_cue: float = 1.1,
     wrapped = []
     for a, b, text in out:
         wrapped.extend(_wrap_over_long(a, b, text, min_cue=min_cue))
-    return wrapped
+    EXTENSION_NOTES.clear()
+    extended = extend_to_pause(merge_mid_sentence(wrapped, pauses), pauses)
+    return clamp_tail(extended, pauses)
 
 
 def _wrap_words(text: str, max_chars: int = CUE_TARGET_CHARS):
@@ -331,11 +499,19 @@ def boundary_notes(cues, pauses, tolerance: float = 0.35):
     any pause is where to look when a cue reads ahead of the voice; the cause is
     usually a narration run-on rather than the splitter, which snaps to a pause
     whenever one is legal.
+
+    Known blind spot, and it is why a quiet caption_notes list is not a clean
+    bill: a cue that runs into a long silence in the middle of a film is not
+    reported here. boundary_notes only asks how far a cue's end sits from the
+    nearest pause, and a hold has no pause after it to be far from. No spec holds
+    a card mid-film today; if one ever does, it needs its own check rather than a
+    wider clamp, because a clamp wide enough to reach it would also swallow the
+    boundaries that are meant to be estimates.
     """
     if not pauses:
         return []
     mids = sorted((s + e) / 2 for s, e in pauses)
-    notes = []
+    notes = list(EXTENSION_NOTES)
     for i, (_, b, _) in enumerate(cues[:-1], start=1):
         gap = min((abs(b - m) for m in mids), default=None)
         if gap is not None and gap > tolerance:
