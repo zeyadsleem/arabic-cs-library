@@ -1,0 +1,133 @@
+{
+  "id": "cryptopals/set-6",
+  "book": "cryptopals",
+  "title": "Crypto Challenge Set 6 (المجموعة 6)",
+  "head_left": "The Cryptopals Crypto Challenges (تحديات كريبتوبالز)",
+  "head_right": "Set by set · Set 6 (مجموعة بعد مجموعة · المجموعة السادسة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 7.0
+  },
+  "provenance": {
+    "page": "content/cryptopals/set-6--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "cryptopals-set-6-p01",
+      "eyebrow": "تحديات كريبتوبالز",
+      "eyebrow_en": "The Cryptopals Crypto Challenges",
+      "title": "المجموعة السادسة",
+      "title_en": "Crypto Challenge Set 6",
+      "title_px": 108,
+      "byline": "المجموعة السادسة · آخر المجموعات الأصلية",
+      "lede": "RSA وDSA: حين يكون الخلل في المعطى لا في الخوارزمية.",
+      "stats": "list",
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "هذه آخر مجموعة من تحديات التشفير الأصلية في الكتاب. وفيها يعود RSA وDSA، لكن الهجمات كلها على التفاصيل: حشو ناقص، وأسّ صغير، وقيمة عشوائية أُعيد استخدامها، ومعطى لم يُتحقق منه."
+    },
+    {
+      "template": "section",
+      "id": "cryptopals-set-6-p02",
+      "kicker": "المجموعة السادسة · RSA",
+      "kicker_en": "Set 6 · RSA",
+      "title": "الحشو والأسّ",
+      "title_en": "Padding and the exponent",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "استعادة بلا حشو",
+        "Bleichenbacher بأسّ 3",
+        "وأوراكل التكافؤ"
+      ],
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "في RSA لا يكفي أن تكون الخوارزمية صحيحة: النص يحتاج حشوًا، وإلا أمكن استعادة الرسائل بلا مفتاح، أو كشفها بأوراكل يكشف التكافؤ وحده. والأسّ الصغير يجعل الهجوم أرخص، ولهذا لا يُختار اعتباطًا."
+    },
+    {
+      "template": "section",
+      "id": "cryptopals-set-6-p03",
+      "kicker": "المجموعة السادسة · DSA",
+      "kicker_en": "Set 6 · DSA",
+      "title": "القيمة العشوائية",
+      "title_en": "The nonce",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "nonce مكشوفة",
+        "ومكرّرة تكسر المفتاح",
+        "ومعطى يُتلاعب به"
+      ],
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "في DSA يكفي أن تُستعاد القيمة العشوائية مرة واحدة، أو أن تتكرّر مرتين، ليُستخرج المفتاح السري كله من توقيعين. والسبب أن التوقيع معادلة، ومن عرف أحد مجاهيلها عرف الباقي."
+    },
+    {
+      "template": "section",
+      "id": "cryptopals-set-6-p04",
+      "kicker": "المجموعة السادسة · الدرس",
+      "kicker_en": "Set 6 · The lesson",
+      "title": "التفاصيل هي النظام",
+      "title_en": "The details are the system",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "الحشو جزء من الخوارزمية",
+        "والعشوائية مرة واحدة",
+        "والتحقق قبل الاستخدام"
+      ],
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "الدرس الذي تتكرر فيه كل مجموعة أن التفاصيل ليست ملحقات: الحشو جزء من الخوارزمية، والقيمة العشوائية تُستخدم مرة واحدة، والمعطى يُتحقق منه قبل أن يُستعمل. ومن اعتبر هذه تفاصيل صغيرة، بنى نظامًا يُكسر بلا كسر خوارزميته."
+    },
+    {
+      "template": "takeaway",
+      "id": "cryptopals-set-6-p05",
+      "eyebrow": "خلاصة المجموعة",
+      "eyebrow_en": "In summary",
+      "title": "ما بقي معك",
+      "title_en": "What stays with you",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "لا تستخدم بدائية كما هي",
+        "واحترم كل شرط",
+        "واهجم نظامك قبل غيرك"
+      ],
+      "reveal_at": "auto",
+      "duration": 21,
+      "narration": "ما يبقى أن البروتوكولات المبنية على أعداد كبيرة لا تُكسر بحسابها بل باستخدامها. ومن قرأ تحديات هذه المجموعة بوعي، صار ينظر إلى كل معطى يدخل نظامه كأنه رسالة من مهاجم."
+    },
+    {
+      "template": "closing",
+      "id": "cryptopals-set-6-closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المجموعة 7",
+      "title_en": "Crypto Challenge Set 7",
+      "title_px": 104,
+      "byline": "المجموعة 7",
+      "url": "/book/cryptopals/set-7/index/",
+      "note": "The Cryptopals Crypto Challenges — Cryptopals (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا نغلق المجموعات الأصلية. وفي الصفحة التالية مجموعتان وُلّدتا بعدها، وفيهما تزوير الرسائل وهجمات التجزئة والتصادمات.",
+      "reveal_at": "auto",
+      "duration": 16
+    }
+  ]
+}

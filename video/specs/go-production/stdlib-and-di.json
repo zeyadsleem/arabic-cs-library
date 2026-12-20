@@ -1,0 +1,162 @@
+{
+ "id": "go-production/stdlib-and-di",
+ "book": "go-production",
+ "title": "Leveraging standard library (المكتبة القياسية وحقن الاعتماديات)",
+ "head_left": "Production grade Go from scratch (من الصفر إلى الإنتاج)",
+ "head_right": "Episode 29 · Leveraging standard library (الحلقة التاسعة والعشرون: المكتبة القياسية وحقن الاعتماديات)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 8.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "Production grade Go from scratch",
+   "eyebrow_en": "",
+   "title": "المكتبة القياسية وحقن الاعتماديات",
+   "title_en": "Leveraging standard library",
+   "title_px": 112,
+   "byline": "الحلقة التاسعة والعشرون · سبع وثلاثون حلقة",
+   "lede": "الحلقة التاسعة والعشرون: نصيحة صحيحة وثمنها، والترتيب الذي ينجح لمن يتعلّم بعد عمل كامل.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "نصيحة شائعة"
+    },
+    {
+     "value": "4",
+     "label": "طبقات متكرّرة تكتبها بنفسك"
+    },
+    {
+     "value": "1",
+     "label": "أداة لحقن الاعتماديات"
+    }
+   ],
+   "id": "go-production-stdlib-and-di-p01",
+   "reveal_at": "auto",
+   "narration": "الحلقة التاسعة والعشرون تبدأ من النصيحة الشائعة في مجتمعات Go: لا حاجة إلى أي حزمة، المكتبة القياسية تكفي. والنصيحة صحيحة في جزء منها، لكن الصحيح ليس مجانيًا، لأن المكتبة القياسية تفرض عليك كتابة البنية المتكرّرة بنفسك.",
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "section",
+   "kicker": "النصيحة",
+   "kicker_en": "The advice",
+   "title": "صحيحة وليست مجانية",
+   "title_en": "True, but not free",
+   "title_px": 96,
+   "items": [
+    "المكتبة صارت غنية بما يكفي",
+    "الوسائط والتحويل والربط عليك",
+    "التحقق من الحقول عليك أيضًا"
+   ],
+   "id": "go-production-stdlib-and-di-p02",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "النصيحة صحيحة في جزء منها: المكتبة القياسية صارت غنية بما يكفي لبناء باك-إند كامل بلا حزم خارجية. لكن الصحيح ليس مجانيًا، لأن المكتبة تفرض عليك كتابة البنية المتكرّرة بنفسك: الوسائط، وتحويل التنسيق ذهابًا وإيابًا، وربط الطلب ببنية، والتحقق من الحقول. وهذه مئات التفاصيل التي تبدو صغيرة حتى تجتمع."
+  },
+  {
+   "template": "section",
+   "kicker": "مثال",
+   "kicker_en": "An example",
+   "title": "مستودع بلا إطار",
+   "title_en": "A repository without a framework",
+   "title_px": 96,
+   "items": [
+    "وسائط مكتوبة يدويًا",
+    "حزمة تحقق فيها دالة لكل حالة",
+    "ربط بالانعكاس"
+   ],
+   "id": "go-production-stdlib-and-di-p03",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "هناك مستودعات مفتوحة بُنيت بالكامل على المكتبة القياسية: فيها وسائط الأمان والتتبّع مكتوبة يدويًا، وحزمة تحقق فيها دالة لكل حالة، وحزمة تحويل تحوّل الطلب إلى بنية باستخدام الانعكاس. هذا ممكن وجودته عالية، لكن اقرأ ما يتطلّبه: معرفة الترويسات وكيف تُعالج، وفهم الانعكاس والأداء."
+  },
+  {
+   "template": "section",
+   "kicker": "السياق",
+   "kicker_en": "The context",
+   "title": "من أنت الآن",
+   "title_en": "Who you are now",
+   "title_px": 104,
+   "items": [
+    "تتعلّم بعد عمل كامل",
+    "لا أسابيع لكتابة كل طبقة",
+    "ما كان جاهزًا في بيئتك السابقة"
+   ],
+   "id": "go-production-stdlib-and-di-p04",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "إن كنت تعمل في بيئة أخرى وتتعلّم Go في وقت فراغك بعد عمل كامل، فأنت لا تملك الأسابيع التي تحتاجها لكتابة كل طبقة من الصفر. وفي بيئتك السابقة كان الإطار يتولّى هذا كله وأنت تكتب منطق العمل فقط. فالانتقال إلى كتابة كل شيء يدويًا صدمة لا تمرين تربوي."
+  },
+  {
+   "template": "section",
+   "kicker": "الترتيب",
+   "kicker_en": "The order",
+   "title": "ابنِ ثم انزل",
+   "title_en": "Build first, then go deeper",
+   "title_px": 104,
+   "items": [
+    "ابدأ بإطار يرتاح لقواعده",
+    "ثم افهم مشكلات خدمتك الحقيقية",
+    "ثم قرّر ما تريد إزالته"
+   ],
+   "id": "go-production-stdlib-and-di-p05",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "النصيحة العملية: ابنِ شيئًا ذا قيمة أولًا ثم انزل إلى التجريدات. تحتاج خادمًا؟ استخدم إطارًا واختر ما ترتاح لقواعده. تحتاج تحققًا؟ استخدم حزمة جاهزة بدل كتابة مئات الدوال. ثم بعد أن تعمل خدمتك وتفهم مشكلاتها الحقيقية، قرّر ما إذا كنت تريد إزالة الإطار وكتابة البديل."
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "Takeaway",
+   "title": "حقن الاعتماديات",
+   "title_en": "Dependency injection",
+   "title_px": 96,
+   "items": [
+    "البناء في المدخل والتمرير",
+    "أداة تولّد البناء من وسوم",
+    "معرفة لا تفيدك خارج الأداة"
+   ],
+   "id": "go-production-stdlib-and-di-p06",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "حقن الاعتماديات نمط شائع في مستودعات Go: بناء الاعتماديات في نقطة الدخول وتمريرها إلى من يحتاجها. وبعض المشاريع تستخدم أداة تولّد البناء من وسوم، وهذا يقلّل الشيفرة المكتوبة يدويًا لكنه يضيف لغة جديدة: ما معنى المزوّد، وما ترتيب الوسائط، وكيف يُربط نوع بواجهته. وهذه المعرفة لا تفيدك خارج الأداة."
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "معالجة الأخطاء وبنية المشروع",
+   "title_en": "Error handling in Go",
+   "title_px": 80,
+   "byline": "الحلقة الثلاثون من السلسلة",
+   "url": "/book/go-production/go/errors-and-structure",
+   "note": "Production grade Go from scratch — Sriniously (YouTube playlist) (المصدر لا يذكر ترخيصًا)",
+   "id": "go-production-stdlib-and-di-p07",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18,
+   "narration": "فإن أردت أن تعرف كيف تُعالج الأخطاء وتُنظَّم بنية المشروع، فالحلقة التالية تبدأ من هناك."
+  }
+ ],
+ "provenance": {
+  "page": "content/go-production/go--stdlib-and-di.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

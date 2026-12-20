@@ -1,0 +1,148 @@
+{
+  "id": "algorithms-unplugged/ch39_knapsack",
+  "book": "algorithms-unplugged",
+  "title": "The Knapsack Problem (مسألة حقيبة الظهر)",
+  "head_left": "Algorithms Unplugged (الخوارزميات بدون حاسوب)",
+  "head_right": "Chapter thirty-nine (الفصل التاسع والثلاثون)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 9.0
+  },
+  "provenance": {
+    "page": "content/algorithms-unplugged/ch39_knapsack--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "algorithms-unplugged-ch39-p01",
+      "eyebrow": "الفصل التاسع والثلاثون · التحسين",
+      "eyebrow_en": "Chapter thirty-nine · Optimization",
+      "title": "مسألة حقيبة الظهر",
+      "title_en": "The Knapsack Problem",
+      "title_px": 116,
+      "byline": "Rene Beier · Berthold Vöcking",
+      "lede": "ستمئة وخمسة وأربعون كيلوغرامًا من المعدّات، وأي التجارب تختار؟",
+      "stats": "list",
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "صاروخ سيحمل معدّات علمية إلى محطة الفضاء، ووزنه محدود، وكل تجربة لها وزن وربح. الفصل يعرض مسألة حقيبة الظهر: كيف نختار ما يعطي أكبر ربح تحت حدّ الوزن، ويبيّن لماذا يفشل الاختيار الجشع هنا."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch39-p02",
+      "kicker": "المسألة",
+      "kicker_en": "The problem",
+      "title": "وزن وربح",
+      "title_en": "Weight and value",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "لكل تجربة وزن معيّن ومبلغ تدفعه المؤسسة، والصاروخ يحمل حتى حدّ معيّن. والمطلوب اختيار مجموعة تعظّم مجموع المبالغ بشرط ألا يتجاوز مجموع الأوزان الحدّ. وهي أبسط صورة لمسائل الاختيار تحت قيد، وهو شكل يتكرر في كل قرار شراء."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch39-p03",
+      "kicker": "الجشع",
+      "kicker_en": "Greedy",
+      "title": "الأفضل نسبة أولًا",
+      "title_en": "Best ratio first",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الاختيار الجشع يأخذ أولًا ما له أفضل ربح لكل كيلوغرام، ثم ما يليه، حتى يمتلئ الوزن. وهو يعمل تمامًا لو كان يمكن أخذ جزء من التجربة، لكنه يفشل حين يكون الاختيار كاملًا أو لا شيء، لأن آخر اختيار قد يشغل مكانًا كان سيعطي أكثر."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch39-p04",
+      "kicker": "الجدول",
+      "kicker_en": "The table",
+      "title": "قرار لكل وزن",
+      "title_en": "A decision for every weight",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الحل الصحيح يبني جدولًا: لكل وزن ممكن، أفضل ربح يمكن بلوغه بأول عدد من التجارب. وكل خانة تعتمد على خانتين: أخذ التجربة أو تركها. وبهذا تُحلّ المسألة في زمن يتناسب مع عدد التجارب والوزن معًا."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch39-p05",
+      "kicker": "الحد",
+      "kicker_en": "The limit",
+      "title": "الحدّ الذي يفصل السهل من الصعب",
+      "title_en": "The line between easy and hard",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "المسألة تُحلّ بهذا الجدول حين يكون الحدّ صغيرًا، لكنها تصير صعبة حين تكون الأوزان كبيرة والأرقام دقيقة، إذ يصير الجدول هائلًا. وهنا يظهر الحدّ بين ما يُحلّ بدقة وما يُحلّ بالتقريب، وهذا هو الحدّ الذي يهمّ عمليًّا."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch39-p06",
+      "kicker": "التقريب",
+      "kicker_en": "Approximation",
+      "title": "قريب بما يكفي",
+      "title_en": "Close enough",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "عمليًّا يكفي أن نقترب: نضغط الأوزان إلى وحدات أكبر، فنحصل على حلّ قريب من الأمثل بضمان نسبة، وبتكلفة يمكن تحمّلها. وفي القرارات الحقيقية، ربح قريب من الأفضل بسرعة خير من أفضل تام بعد زمن لا ينتهي."
+    },
+    {
+      "template": "takeaway",
+      "id": "algorithms-unplugged-ch39-p07",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "What stays",
+      "title_en": "What stays",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": "list",
+      "note": "بقية الفصل: البرمجة الديناميكية، والنسخة الكسرية، والتقريب.",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "حقيبة الظهر تفصل بين مسألتين متشابهتين: ما يمكن أخذه بالكسر يُحلّ بالجشع، وما يُؤخذ كاملًا يحتاج قرارًا لكل وزن. والفرق بينهما سطر واحد، والنتيجة مختلفة تمامًا."
+    },
+    {
+      "template": "closing",
+      "id": "algorithms-unplugged-ch39-p08",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مسألة البائع المتجول",
+      "title_en": "The Travelling Salesman Problem",
+      "title_px": 96,
+      "byline": "القسم التالي · مسألة البائع المتجول",
+      "url": "/book/algorithms-unplugged/ch40_travelling_salesman/index/",
+      "note": "Algorithms Unplugged — Berthold Vöcking, Helmut Alt, Martin Dietzfelbinger, Rüdiger Reischuk, Christian Scheideler, Heribert Vollmer, Dorothea Wagner (editors)",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "من الحقيبة إلى الجولة: الفصل التالي يعرض أشهر مسائل التحسين، حيث يريد بائع أن يزور كل مدينة مرة واحدة ويعود بأقصر طريق، ولا أحد يعرف طريقة سريعة تحلّها دائمًا."
+    }
+  ]
+}

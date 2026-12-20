@@ -1,0 +1,133 @@
+{
+  "id": "algorithms-unplugged/backmatter",
+  "book": "algorithms-unplugged",
+  "title": "Author Details (تفاصيل المؤلفين)",
+  "head_left": "Algorithms Unplugged (الخوارزميات بدون حاسوب)",
+  "head_right": "Back matter (تفاصيل المؤلفين)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 9.0
+  },
+  "provenance": {
+    "page": "content/algorithms-unplugged/backmatter--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "algorithms-unplugged-back-p01",
+      "eyebrow": "تفاصيل المؤلفين · نهاية الكتاب",
+      "eyebrow_en": "Back matter · The end of the book",
+      "title": "تفاصيل المؤلفين",
+      "title_en": "Author Details",
+      "title_px": 116,
+      "byline": "Berthold Vöcking · Helmut Alt · Martin Dietzfelbinger · Rüdiger Reischuk · Christian Scheideler · Heribert Vollmer · Dorothea Wagner",
+      "lede": "من كتب كل فصل، وأين يعمل: خريطة بشرية للكتاب.",
+      "stats": "list",
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "بعد إحدى وأربعين مقالة، تعرّف هذه الصفحة بمحرّري الكتاب ومؤلفي فصوله، ومن كتب كل فصل وأين يعمل. وهي خريطة بشرية للكتاب، تُظهر أن كل فصل جاء من عالم أو أستاذ في جامعة مختلفة."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-back-p02",
+      "kicker": "المحرّرون",
+      "kicker_en": "The editors",
+      "title": "سبعة محرّرين",
+      "title_en": "Seven editors",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "حرّر الكتاب سبعة من أساتذة علوم الحاسوب في جامعات ألمانية، جمعهم مشروع واحد: نقل أفكار الخوارزميات إلى قارئ غير متخصص. وهم من كتبوا التصدير ونظرات الأجزاء، وراجعوا المقالات مع مؤلفيها، فصار الكتاب عملًا جماعيًّا."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-back-p03",
+      "kicker": "المؤلفون",
+      "kicker_en": "The authors",
+      "title": "مؤلف لكل فصل",
+      "title_en": "One author per chapter",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "لكل فصل مؤلف أو مؤلفان، من جامعات ألمانيا وسويسرا وبريطانيا وكندا والولايات المتحدة. ولهذا تختلف النبرة من فصل إلى آخر، ويبقى الخيط واحدًا: فكرة خوارزمية تُشرح بلغة مألوفة بلا شيفرة، ويبقى الخيط واحدًا."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-back-p04",
+      "kicker": "الخريطة",
+      "kicker_en": "The map",
+      "title": "من كتب ماذا",
+      "title_en": "Who wrote what",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "كل مدخل يذكر اسم المؤلف ومعهده والفصول التي كتبها. وبهذا يمكن للقارئ الذي أعجبه فصل أن يجد غيره للمؤلف نفسه، أو أن يعرف من أين جاءت الفكرة التي قرأها، وهذا فهرس للبشر لا للفصول."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-back-p05",
+      "kicker": "الكتاب",
+      "kicker_en": "The book",
+      "title": "من مدرسة إلى كتاب",
+      "title_en": "From a school project to a book",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "نشأ الكتاب من مبادرة جامعات ناطقة بالألمانية لنقل سحر الخوارزميات إلى طلاب المدارس الثانوية، ثم صدر بالإنجليزية سنة ألفين وأحد عشر عن Springer. وهذه الترجمة العربية غير رسمية، بإذن الناشر، ولهذا يصل إلى قارئ عربي."
+    },
+    {
+      "template": "takeaway",
+      "id": "algorithms-unplugged-back-p06",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "ما يبقى",
+      "title_en": "What stays",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": "list",
+      "note": "نهاية الكتاب: إحدى وأربعون مقالة، وأربعة أجزاء، وسبعة محرّرين.",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "خريطة المؤلفين تذكّر بأن الكتاب ليس صوتًا واحدًا بل أصواتًا كثيرة، وأن الفكرة الواحدة يمكن أن تُشرح من زوايا مختلفة، وأن هذا التنوّع نفسه درس من دروس الكتاب."
+    },
+    {
+      "template": "closing",
+      "id": "algorithms-unplugged-back-p07",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الخوارزميات بدون حاسوب",
+      "title_en": "Algorithms Unplugged",
+      "title_px": 96,
+      "byline": "القسم التالي · الخوارزميات بدون حاسوب",
+      "url": "/book/algorithms-unplugged/",
+      "note": "Algorithms Unplugged — Berthold Vöcking, Helmut Alt, Martin Dietzfelbinger, Rüdiger Reischuk, Christian Scheideler, Heribert Vollmer, Dorothea Wagner (editors)",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "بهذا تنتهي المقالات. ومن أراد أن يبدأ من جديد، فالمقدّمة تعرض خريطة الكتاب كله، والفصول قائمة بذاتها، يمكن قراءتها بأي ترتيب شاء القارئ."
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "id": "algorithms-unplugged/ch22_broadcasting",
+  "book": "algorithms-unplugged",
+  "title": "Broadcasting – How Can I Quickly Disseminate Information? (البث — كيف أنشر المعلومة بسرعة؟)",
+  "head_left": "Algorithms Unplugged (الخوارزميات بدون حاسوب)",
+  "head_right": "Chapter twenty-two (الفصل الثاني والعشرون)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 9.0
+  },
+  "provenance": {
+    "page": "content/algorithms-unplugged/ch22_broadcasting--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "algorithms-unplugged-ch22-p01",
+      "eyebrow": "الفصل الثاني والعشرون · التخطيط والتنسيق",
+      "eyebrow_en": "Chapter twenty-two · Planning and coordination",
+      "title": "البث",
+      "title_en": "Broadcasting",
+      "title_px": 116,
+      "byline": "Christian Scheideler",
+      "lede": "مئة وواحد وعشرون زميلًا، وهاتف واحد: كيف تصل الرسالة بأقل مكالمات وأسرع وقت؟",
+      "stats": "list",
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "ستيفي عليها أن تنظم حفل صفّها، ولا تعرف عناوين زملائها، لكن معها قائمة بأرقامهم جميعًا. الاتصال بمئة وعشرين واحدًا يستغرق وقتًا لا تملكه، فتبحث عن خطة أفضل، وهذا هو البث، وهي مسألة تُقاس بالجولات لا بالثواني."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch22-p02",
+      "kicker": "البداية",
+      "kicker_en": "The start",
+      "title": "قائمة عند كل واحد",
+      "title_en": "Everyone has the list",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "المعلومة عند ستيفي وحدها، وكل زميل يملك القائمة نفسها. وهذه نقطة البداية التي تجعل الخطط ممكنة: كل من يصله الخبر يستطيع أن ينقله إلى غيره، لأن الأرقام ليست سرًّا عند أحد، فلا تحتاج الخطة إلا إلى تنظيم."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch22-p03",
+      "kicker": "الخطة الأولى",
+      "kicker_en": "The first plan",
+      "title": "سلسلة واحدة",
+      "title_en": "One chain",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "أبسط خطة أن تتصل ستيفي بواحد، ويتصل هو بالثاني، والثاني بالثالث، حتى نهاية القائمة. تعمل، ولا تحتاج إلا مئة وعشرين مكالمة، لكنها تسير بالتوالي، فآخر واحد يعرف الخبر بعد ساعات طويلة، ولا يعرف أحد قبلها متى يصله الخبر."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch22-p04",
+      "kicker": "الخطة الثانية",
+      "kicker_en": "The second plan",
+      "title": "شجرة مكالمات",
+      "title_en": "A calling tree",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الخطة الأفضل أن يقسّم كل من يعرف الخبر من يتصل بهم: واحد يتصل بواحد، فيصير العدد اثنين، ثم أربعة، ثم ثمانية. وبعد سبع جولات فقط يعرف الخبر مئة وثمانية وعشرين شخصًا، بدل مئة وعشرين جولة."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch22-p05",
+      "kicker": "الكلفة",
+      "kicker_en": "The cost",
+      "title": "زمن وجهد",
+      "title_en": "Time and effort",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الفرق بين الخطتين ليس في عدد المكالمات الكلي، بل في الزمن: الشجرة تحتاج جولات قليلة لأن العمل يجري في وقت واحد، والسلسلة تحتاج عددًا من الجولات يساوي عدد الأشخاص. وهذا هو معنى البث السريع."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch22-p06",
+      "kicker": "في الشبكة",
+      "kicker_en": "In the network",
+      "title": "الخادم والزملاء",
+      "title_en": "Servers and peers",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "في الشبكات الحقيقية تظهر المسألة نفسها: خادم يريد أن يوصل تحديثًا إلى ملايين الأجهزة، أو جهاز في شبكة نظير بنظير يريد أن ينشر ملفًّا. والخطة الجيدة تخفّف الحمل عن المصدر وتوصل المعلومة أسرع."
+    },
+    {
+      "template": "takeaway",
+      "id": "algorithms-unplugged-ch22-p07",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "ما يبقى",
+      "title_en": "What stays",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": "list",
+      "note": "بقية الفصل: الاستراتيجيات الثلاث، والزمن الأمثل، وقراءات إضافية.",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "البث ليس مسألة اتصال واحد بواحد، بل مسألة تنظيم: من يتصل بمن، وفي أي جولة. وتغيير الخطة وحدها يغيّر الزمن من ساعات إلى دقائق، بلا جهاز إضافي."
+    },
+    {
+      "template": "closing",
+      "id": "algorithms-unplugged-ch22-p08",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تحويل الأعداد إلى كلمات إنجليزية",
+      "title_en": "Converting Numbers into English Words",
+      "title_px": 96,
+      "byline": "القسم التالي · تحويل الأعداد إلى كلمات إنجليزية",
+      "url": "/book/algorithms-unplugged/ch23_numbers_into_words/index/",
+      "note": "Algorithms Unplugged — Berthold Vöcking, Helmut Alt, Martin Dietzfelbinger, Rüdiger Reischuk, Christian Scheideler, Heribert Vollmer, Dorothea Wagner (editors)",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "من نشر الخبر إلى نطق الأرقام: الفصل التالي يأخذ مسألة تبدو لغوية بحتة، تحويل عدد إلى كلمات إنجليزية، ويبيّن أنها مسألة تجزئة وتعاود كأي مسألة حسابية."
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+ "id": "go-production/concurrency",
+ "book": "go-production",
+ "title": "concurrency (التزامن)",
+ "head_left": "Production grade Go from scratch (من الصفر إلى الإنتاج)",
+ "head_right": "Episode 17 · concurrency (الحلقة السابعة عشرة: التزامن)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 8.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "Production grade Go from scratch",
+   "eyebrow_en": "",
+   "title": "التزامن",
+   "title_en": "concurrency",
+   "title_px": 112,
+   "byline": "الحلقة السابعة عشرة · سبع وثلاثون حلقة",
+   "lede": "الحلقة السابعة عشرة: مهمة خفيفة تُشغَّل بكلمة، وقناة تُزامن الطرفين، وأخطاء لا تختفي.",
+   "stats": [
+    {
+     "value": "2",
+     "label": "إلى أربع كيلوبايت للمهمة"
+    },
+    {
+     "value": "1",
+     "label": "قناة تُزامن طرفيها"
+    },
+    {
+     "value": "0",
+     "label": "وعد بترتيب التنفيذ"
+    }
+   ],
+   "id": "go-production-concurrency-p01",
+   "reveal_at": "auto",
+   "narration": "الحلقة السابعة عشرة تشرح التزامن في Go: مهمة خفيفة تُشغَّل بكلمة واحدة قبل نداء الدالة، وقنوات تحمل القيم بين المهام، وفلسفة تقول لا تتواصل بمشاركة الذاكرة بل شارك الذاكرة بالتواصل. ثم تنتهي بتحذير: الأخطاء لا تختفي.",
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "section",
+   "kicker": "المهمة",
+   "kicker_en": "The goroutine",
+   "title": "أخفّ من خيط",
+   "title_en": "Lighter than a thread",
+   "title_px": 104,
+   "items": [
+    "كل برنامج يبدأ بمهمة واحدة",
+    "الكلمة قبل النداء تُشغّل مهمة جديدة",
+    "حجمها كيلوبايتات لا ميغابايتات"
+   ],
+   "id": "go-production-concurrency-p02",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "كل برنامج Go يبدأ بمهمة واحدة، والكلمة قبل أي نداء دالة تُشغّل تلك الدالة في مهمة جديدة تعمل بالتوازي مع غيرها. وهي ليست خيط نظام تشغيل، بل كائن يديره مجدول اللغة داخل العملية، وحجمه الابتدائي كيلوبايتات قليلة، وهذا الفرق هو ما يسمح بآلاف المهام في خدمة واحدة."
+  },
+  {
+   "template": "section",
+   "kicker": "الترتيب",
+   "kicker_en": "Order",
+   "title": "لا وعد بالترتيب",
+   "title_en": "No promise of order",
+   "title_px": 96,
+   "items": [
+    "الناتج مختلط بلا ترتيب ثابت",
+    "التزامن قرار برمجي لا وعد",
+    "عودة البرنامج تُنهي كل المهام"
+   ],
+   "id": "go-production-concurrency-p03",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "الناتج يخلط الكلمتين بلا ترتيب ثابت، وهذا ليس عيبًا بل تعريف التزامن: تنفيذ مهام متعددة بكفاءة دون وعد بترتيب. أما التوازي فميزة عتاد، تنفيذ فعلي في اللحظة نفسها على أنوية مختلفة. وقاعدة قاتلة ينساها المبتدئ أنّ عودة البرنامج تُنهي كل المهام الأخرى، سواء أنجزت عملها أو لا."
+  },
+  {
+   "template": "section",
+   "kicker": "القنوات",
+   "kicker_en": "Channels",
+   "title": "تمرير لا مشاركة",
+   "title_en": "Pass, do not share",
+   "title_px": 96,
+   "items": [
+    "القناة نوع يحمل قيمًا بين المهام",
+    "الإرسال والاستقبال يتزامنان",
+    "السعة تضبط الضغط لا الترتيب"
+   ],
+   "id": "go-production-concurrency-p04",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "القناة نوع يحمل قيمًا بين المهام، والإرسال والاستقبال فيها يتزامنان: قناة بلا سعة تُوقف المُرسل حتى يصل مستلم، وتُوقف المستلم حتى يصل مُرسل. هذا التزامن هو ما يجعل القناة أداة تنسيق لا مجرد صندوق، والسعة أداة ضبط للضغط لا تحسينًا للسرعة."
+  },
+  {
+   "template": "section",
+   "kicker": "الإغلاق",
+   "kicker_en": "Closing",
+   "title": "من يُغلق",
+   "title_en": "Who closes",
+   "title_px": 104,
+   "items": [
+    "الإغلاق إشارة انتهاء الإرسال",
+    "المُرسل هو من يُغلق",
+    "المرور يستقبل حتى الإغلاق"
+   ],
+   "id": "go-production-concurrency-p05",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "إغلاق القناة إشارة إلى أن الإرسال انتهى، لا إلى أن الاستقبال انتهى. والمرور على قناة يستقبل القيم واحدة واحدة حتى تُغلق. ومن يرسل على قناة مغلقة يُسبب توقّفًا، والقاعدة أنّ المُرسل هو من يُغلق لا المستلم، لأن المستلم لا يعرف متى ينتهي غيره."
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "Takeaway",
+   "title": "أخطاء لا تختفي",
+   "title_en": "The bugs do not vanish",
+   "title_px": 96,
+   "items": [
+    "الجمود يبقى ممكنًا",
+    "قناتان تنتظر كل منهما الأخرى",
+    "أهم مهارة رسم من ينتظر من"
+   ],
+   "id": "go-production-concurrency-p06",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "القنوات تقلّل الأخطاء الكلاسيكية لأنها تُجبرك على تصميم التواصل، لكنها لا تُزيلها: الجمود يبقى ممكنًا، قناتان تنتظر كل منهما الأخرى، أو مهمة تُرسل على قناة لا يقرأ منها أحد. ولهذا فإنّ أهم مهارة هنا ليست حفظ الصياغة، بل رسم من ينتظر من قبل كتابة السطر الأول."
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المواصفة: المدخل والتصريحات",
+   "title_en": "Introduction and syntax",
+   "title_px": 80,
+   "byline": "الحلقة الثامنة عشرة من السلسلة",
+   "url": "/book/go-production/go/spec-introduction",
+   "note": "Production grade Go from scratch — Sriniously (YouTube playlist) (المصدر لا يذكر ترخيصًا)",
+   "id": "go-production-concurrency-p07",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18,
+   "narration": "فإن أردت أن تقرأ وثيقة اللغة نفسها، فالحلقة التالية تبدأ من مدخل المواصفة وتصريحاتها."
+  }
+ ],
+ "provenance": {
+  "page": "content/go-production/go--concurrency.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

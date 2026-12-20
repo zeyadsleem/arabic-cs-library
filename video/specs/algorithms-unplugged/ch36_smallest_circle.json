@@ -1,0 +1,148 @@
+{
+  "id": "algorithms-unplugged/ch36_smallest_circle",
+  "book": "algorithms-unplugged",
+  "title": "The Smallest Enclosing Circle – A Contribution to Democracy from Switzerland? (أصغر دائرة محيطة — مساهمة من سويسرا في الديمقراطية؟)",
+  "head_left": "Algorithms Unplugged (الخوارزميات بدون حاسوب)",
+  "head_right": "Chapter thirty-six (الفصل السادس والثلاثون)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 9.0
+  },
+  "provenance": {
+    "page": "content/algorithms-unplugged/ch36_smallest_circle--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "algorithms-unplugged-ch36-p01",
+      "eyebrow": "الفصل السادس والثلاثون · التحسين",
+      "eyebrow_en": "Chapter thirty-six · Optimization",
+      "title": "أصغر دائرة محيطة",
+      "title_en": "The Smallest Enclosing Circle",
+      "title_px": 116,
+      "byline": "Emo Welzl",
+      "lede": "أين نبني محطة الإطفاء بحيث تكون أبعد مسافة إلى أي منزل أقصر ما يمكن؟",
+      "stats": "list",
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "خدمة الإطفاء تريد محطة جديدة، والموقع الأمثل هو الذي تقلّ فيه أبعد مسافة إلى المنازل. الفصل يعرض أصغر دائرة تحيط بمجموعة نقاط، ويبيّن كيف تُوجد بترتيب عشوائي للنقاط، لا بتجربة كل الاحتمالات."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch36-p02",
+      "kicker": "المسألة",
+      "kicker_en": "The problem",
+      "title": "مركز يقلّل أبعد مسافة",
+      "title_en": "A centre that minimises the farthest distance",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "المدخل مجموعة نقاط على المستوي، والمطلوب نقطة يكون أبعد منزل عنها أقرب ما يمكن. وهذه النقطة هي مركز أصغر دائرة تحيط بكل النقاط، ونصف قطرها هو المسافة الكبرى التي نريد تصغيرها، ولها اسم في الهندسة الحسابية."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch36-p03",
+      "kicker": "البنية",
+      "kicker_en": "The structure",
+      "title": "نقطتان أو ثلاث تحدّد الدائرة",
+      "title_en": "Two or three points define the circle",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الدائرة المطلوبة تحدّدها نقطتان أو ثلاث من المجموعة، لا كلها: قطر بين أبعد نقطتين، أو دائرة تمرّ بثلاث نقاط على الحدّ. وهذا يختصر المسألة: لا نبحث عن أي دائرة، بل عن تلك النقاط القليلة الحاكمة."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch36-p04",
+      "kicker": "الخوارزمية",
+      "kicker_en": "The algorithm",
+      "title": "رتّب عشوائيًّا وأضف نقطة",
+      "title_en": "Shuffle, then add one point",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الخوارزمية ترتّب النقاط ترتيبًا عشوائيًّا، ثم تضيف نقطة بعد نقطة: إن كانت داخل الدائرة الحالية لم يتغيّر شيء، وإن كانت خارجها صارت على الحدّ، وأُعيد الحساب مع النقاط السابقة. والكلفة المتوقّعة خطية."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch36-p05",
+      "kicker": "لماذا العشوائية",
+      "kicker_en": "Why random",
+      "title": "الترتيب يحمي من الأسوأ",
+      "title_en": "The order protects against the worst",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الترتيب العشوائي هو ما يجعل الكلفة المتوقّعة صغيرة: لا ترتيب سيئ معدّ зара зара لإبطاء الخوارزمية. وهذا مثال واضح على أن العشوائية أداة تحليل لا مجرد حظّ، وأن الخوارزمية الاحتمالية قد تكون أفضل من الحتمية."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch36-p06",
+      "kicker": "الاستخدام",
+      "kicker_en": "In use",
+      "title": "موقع ومحيط",
+      "title_en": "A location and a boundary",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "للمسألة تطبيقات مباشرة: موقع محطة أو مستودع، وأصغر إطار يحيط بجسم في الصورة، وحدود انتشار في خرائط. وفي كل حالة نبحث عن أصغر شكل يحيط بكل شيء، لا عن متوسط المواضع، لا عن مركز متوسط بسيط."
+    },
+    {
+      "template": "takeaway",
+      "id": "algorithms-unplugged-ch36-p07",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "What stays",
+      "title_en": "What stays",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": "list",
+      "note": "بقية الفصل: الخوارزمية كاملة، وتحليل الكلفة، وقصة سويسرا.",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "أصغر دائرة تُوجد بالنقاط الحدّية لا بكل النقاط، وبترتيب عشوائي لا بترتيب ثابت. وهذا هو نمط الحلول الهندسية العشوائية: بنية قليلة، وترتيب محايد، وكلفة متوقّعة."
+    },
+    {
+      "template": "closing",
+      "id": "algorithms-unplugged-ch36-p08",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الخوارزميات الفورية — ما قيمة معرفة المستقبل؟",
+      "title_en": "Online Algorithms – What Is It Worth to Know the Future?",
+      "title_px": 96,
+      "byline": "القسم التالي · الخوارزميات الفورية — ما قيمة معرفة المستقبل؟",
+      "url": "/book/algorithms-unplugged/ch37_online_algorithms/index/",
+      "note": "Algorithms Unplugged — Berthold Vöcking, Helmut Alt, Martin Dietzfelbinger, Rüdiger Reischuk, Christian Scheideler, Heribert Vollmer, Dorothea Wagner (editors)",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "من موقع واحد إلى قرارات متتابعة: الفصل التالي يسأل ما قيمة أن تعرف المستقبل، ويقارن خوارزمية تعرف كل شيء بأخرى تقرّر وهي لا تعرف ما سيأتي."
+    }
+  ]
+}

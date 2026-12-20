@@ -1,0 +1,148 @@
+{
+  "id": "algorithms-unplugged/ch11_long_integer_multiplication",
+  "book": "algorithms-unplugged",
+  "title": "Multiplication of Long Integers – Faster than Long Multiplication (ضرب الأعداد الصحيحة الطويلة — أسرع من الضرب الطويل)",
+  "head_left": "Algorithms Unplugged (الخوارزميات بدون حاسوب)",
+  "head_right": "Chapter eleven (الفصل الحادي عشر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 9.0
+  },
+  "provenance": {
+    "page": "content/algorithms-unplugged/ch11_long_integer_multiplication--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "algorithms-unplugged-ch11-p01",
+      "eyebrow": "الفصل الحادي عشر · الحساب والتشفير",
+      "eyebrow_en": "Chapter eleven · Computing and cryptography",
+      "title": "ضرب الأعداد الطويلة",
+      "title_en": "Multiplying Long Integers",
+      "title_px": 116,
+      "byline": "Arno Eigenwillig · Kurt Mehlhorn",
+      "lede": "ضرب المدرسة الابتدائية ليس أسرع ما يمكن: نصف العمليات يكفي.",
+      "stats": "list",
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "ضرب عددين طويلين كما في المدرسة: صفوف تُجمع، وعمليات تُعدّ بالخانات. الفصل يسأل: كم عملية يكلّف هذا الضرب، وهل يمكن أن نضرب أسرع من المدرسة الابتدائية نفسها؟ وهو السؤال الذي يفتح الباب لكل ما بعده."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch11-p02",
+      "kicker": "القياس",
+      "kicker_en": "The measure",
+      "title": "عدد العمليات لا الثواني",
+      "title_en": "Operations, not seconds",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "علماء الحاسوب لا يقيسون الجهد بالثواني، لأنها تعتمد على العتاد واللغة، بل بعدد العمليات الأساسية: ضرب رقمين وجمعهما. وهكذا يصير السؤال عن عدد العمليات دقيقًا، ويصلح للمقارنة بين خوارزميتين، ويعتمد عليها الحكم نفسه."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch11-p03",
+      "kicker": "الضرب الطويل",
+      "kicker_en": "Long multiplication",
+      "title": "مربّع عدد الخانات",
+      "title_en": "The square of the digits",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الضرب الطويل يكلّف مربّع عدد الخانات تقريبًا: n في n عملية. وهذا مقبول لأعداد صغيرة، لكنه يصير ثقيلًا حين تكون الخانات مئات، كما في تشفير الإنترنت وفي الحساب الهندسي الموثوق، وفي كل مرة تُضاعف الخانات يتضاعف الجهد أربع مرات."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch11-p04",
+      "kicker": "حيلة كاراتسوبا",
+      "kicker_en": "Karatsuba's trick",
+      "title": "ثلاثة نواتج بدل أربعة",
+      "title_en": "Three products instead of four",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "فكرة كاراتسوبا: اقسم العددين إلى نصفين، واحسب ثلاثة نواتج مساعدة فقط بدل أربعة، ثم استخرج حاصل الضرب منها بجمع وطرح. الحيلة تُطبَّق تعاوديًّا على الأنصاف، فتنزل التكلفة إلى أس أقل من اثنين."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch11-p05",
+      "kicker": "الفارق",
+      "kicker_en": "The gap",
+      "title": "كلما كبر العدد اتّسع الفرق",
+      "title_en": "The larger the number, the wider the gap",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "بهذا يصير الضرب أسرع من ضرب المدرسة كلما كبر العدد، والفارق يتّسع مع كل مضاعفة للخانات. وهذه أول خوارزمية تبيّن أن عملية مألوفة إلى هذا الحد يمكن تحسينها جذريًّا، ولا يكلف ذلك إلا جمعًا وطرحًا."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch11-p06",
+      "kicker": "أين تُستخدم",
+      "kicker_en": "Where it is used",
+      "title": "داخل مكتبات الأعداد الكبيرة",
+      "title_en": "Inside big-number libraries",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الطريقة تُعمَّم على أي طول بقسمة متكررة، وتُستخدم اليوم داخل مكتبات الأعداد الكبيرة، حيث تُبنى عليها عمليات التشفير التي تحتاج أعدادًا من مئات الخانات، وفيها يكون كل ضرب محسوبًا، ولا يظهر الفرق إلا في الأعداد الكبيرة."
+    },
+    {
+      "template": "takeaway",
+      "id": "algorithms-unplugged-ch11-p07",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "الدرس",
+      "title_en": "The lesson",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": "list",
+      "note": "بقية الفصل: الحالات الصغيرة، والصيغة العامة، وقراءات إضافية.",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "الدرس ليس في الضرب وحده: عندما تقيس العمل بعدد العمليات، تصير الخوارزمية المألوفة واحدة من خيارات كثيرة، وبعضها أسرع منها بمراتب حين يكبر المدخل."
+    },
+    {
+      "template": "closing",
+      "id": "algorithms-unplugged-ch11-p08",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الخوارزمية الإقليدية",
+      "title_en": "The Euclidean Algorithm",
+      "title_px": 96,
+      "byline": "القسم التالي · الخوارزمية الإقليدية",
+      "url": "/book/algorithms-unplugged/ch12_euclidean_algorithm/index/",
+      "note": "Algorithms Unplugged — Berthold Vöcking, Helmut Alt, Martin Dietzfelbinger, Rüdiger Reischuk, Christian Scheideler, Heribert Vollmer, Dorothea Wagner (editors)",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "من الضرب إلى القاسم المشترك الأكبر: الفصل التالي يعرض خوارزمية عرفها إقليدس قبل ألفين وثلاثمائة سنة، وما زالت اليوم في قلب التشفير بالمفتاح العام."
+    }
+  ]
+}

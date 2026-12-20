@@ -3,7 +3,10 @@
   "book": "better-auth",
   "head_left": "Better Auth — مصادقة شاملة لـ TypeScript",
   "head_right": "Getting started (فصلاً فصلاً · مقدمات)",
-  "voice": "ar-EG",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
   "fps": 30,
   "size": [
     1920,

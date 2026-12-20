@@ -1,0 +1,148 @@
+{
+  "id": "algorithms-unplugged/ch10_pagerank",
+  "book": "algorithms-unplugged",
+  "title": "PageRank – What Is Really Relevant in the World-Wide Web? (PageRank — ما الأكثر صلة فعلًا في الشبكة العنكبوتية العالمية؟)",
+  "head_left": "Algorithms Unplugged (الخوارزميات بدون حاسوب)",
+  "head_right": "Chapter ten (الفصل العاشر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 9.0
+  },
+  "provenance": {
+    "page": "content/algorithms-unplugged/ch10_pagerank--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "algorithms-unplugged-ch10-p01",
+      "eyebrow": "الفصل العاشر · البحث والترتيب",
+      "eyebrow_en": "Chapter ten · Searching and sorting",
+      "title": "PageRank",
+      "title_en": "PageRank",
+      "title_px": 116,
+      "byline": "Ulrik Brandes · Gabi Dorfmüller",
+      "lede": "ملايين النتائج لأي كلمة، ولا أحد يقرأ إلا الأولى: كيف تُرتَّب الصفحات؟",
+      "stats": "list",
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "مليارات الصفحات، وملايين النتائج لأي كلمة، ولا أحد يقرأ إلا الأولى. الفصل يشرح كيف رتّبت Google النتائج بفكرة واحدة: الصفحة المهمة هي التي يشير إليها المهمون، لا الأكثر ذكرًا للكلمة، بل التي يشير إليها غيرها."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch10-p02",
+      "kicker": "المسألة",
+      "kicker_en": "The problem",
+      "title": "الشبكة أكبر من أن تُقرأ",
+      "title_en": "A web too large to read",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الشبكة أكبر من أن يتصفّحها أحد، فمحرك البحث يغربل ويعرض الأقرب إلى الصلة أولًا. ومن بين أكثر من مليون نتيجة ألمانية لكلمة Algorithmus، يتقدّم موقع المشروع الأصلي لهذا الكتاب على كل شيء إلا مقالة ويكيبيديا."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch10-p03",
+      "kicker": "المثال",
+      "kicker_en": "The example",
+      "title": "جسور كونيغسبرغ",
+      "title_en": "The bridges of Königsberg",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "للشرح نعود إلى جسور كونيغسبرغ: لو وُجدت جولة أويلرية، لتوقّف السياح عند كل موضع بعدد مرات يساوي نصف الجسور المؤدية إليه. فمواضع التقاء الجسور هي الأكثر ازدحامًا، وفيها يبيع الباعة تذكاراتهم، وإلا ما توقّف أحد عندها."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch10-p04",
+      "kicker": "الحساب",
+      "kicker_en": "The arithmetic",
+      "title": "زيارات الموضع معادلة",
+      "title_en": "A visit count is an equation",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "لو تجوّل السياح عشوائيًّا، لكان عدد الزيارات في كل موضع حلًّا لنظام معادلات: زيارات الموضع تساوي مجموع حصص المواضع المتصلة به. والحل يخرج بالنسب نفسها التي كانت ستعطيها الجولة المنهجية، ولا حاجة إلى تجربة."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch10-p05",
+      "kicker": "على الشبكة",
+      "kicker_en": "On the web",
+      "title": "روابط ذات اتجاه واحد",
+      "title_en": "One-way links",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "لكن روابط الشبكة طرق ذات اتجاه واحد، لا جسورًا تُعبر في الاتجاهين. فتبقى المعادلات صحيحة، لكن الحل يتغيّر، وتضيع المطابقة بين عدد الزيارات وعدد الروابط الداخلة والخارجة، فتصير النتائج أقل بديهية، وتحتاج إلى قفزة تُخرج المتصفّح من الطريق المسدود."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch10-p06",
+      "kicker": "الحل",
+      "kicker_en": "The fix",
+      "title": "قفزة عفوية كل خمس مرات",
+      "title_en": "A spontaneous jump one time in five",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الشبكة الحقيقية فيها نهايات مسدودة، وصفحات لا يمكن بلوغها، فتُحرّف الحل. والحل العملي قفزة عفوية: في كل مرة خامسة يختار المتصفّح صفحة أخرى بلا رابط، فيصير كل شيء قابلًا للبلوغ، فتصير كل صفحة وجهة ممكنة."
+    },
+    {
+      "template": "takeaway",
+      "id": "algorithms-unplugged-ch10-p07",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "ما يبقى",
+      "title_en": "What stays",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": "list",
+      "note": "بقية الفصل: نظام المعادلات كاملًا، وتجربة صفّية، وشبكة إحالات هذا الكتاب.",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "PageRank ليس عدًّا للروابط، بل حلًّا لنظام معادلات على كل الشبكة مرة واحدة. ولهذا يتغيّر ترتيب صفحة حين يتغيّر ترتيب من يشير إليها، لا حين يزداد عددهم فقط."
+    },
+    {
+      "template": "closing",
+      "id": "algorithms-unplugged-ch10-p08",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الجزء الثاني: الحساب والتشفير",
+      "title_en": "Part II: Arithmetic and Encryption",
+      "title_px": 96,
+      "byline": "القسم التالي · الجزء الثاني: الحساب والتشفير",
+      "url": "/book/algorithms-unplugged/part2/index/",
+      "note": "Algorithms Unplugged — Berthold Vöcking, Helmut Alt, Martin Dietzfelbinger, Rüdiger Reischuk, Christian Scheideler, Heribert Vollmer, Dorothea Wagner (editors)",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "بهذا ينتهي الجزء الأول. الجزء الثاني ينتقل من البحث والترتيب إلى الحساب والتشفير، ويبدأ بخوارزمية ضرب أسرع من ضرب المدرسة الابتدائية."
+    }
+  ]
+}

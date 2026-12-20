@@ -61,7 +61,42 @@ def ids_in_use():
     return {i for i in ids if i}
 
 
+def check():
+    """The offline half: every licence id a book cites has a deed row, pointing at its own deed.
+
+    The fetch above needs the network and a person deciding to run it. A build has neither,
+    so the chain could not ask anything of this table at all, and the table is the evidence
+    the licence gate's deed URIs rest on. This reads the two tables and answers the question
+    a build can ask on every run: is there a row for every id the register cites, and does
+    the row point at the deed that id names. It never touches the network.
+    """
+    have = previous()
+    cited = ids_in_use()
+    missing, wrong = [], []
+    for licence_id in sorted(cited):
+        row = have.get(licence_id)
+        if not row:
+            missing.append(licence_id)
+            continue
+        deed = CC_DEED.get(licence_id)
+        if deed:
+            want = 'creativecommons.org/licenses/%s' % deed[0]
+            got = (row.get('uri') or '').strip()
+            if got != want:
+                wrong.append((licence_id, got, want))
+    for licence_id, got, want in wrong:
+        print('  WRONG URI %-18s %s (the id names %s)' % (licence_id, got, want))
+    for licence_id in missing:
+        print('  NO DEED ROW %-18s cited by video/licences.tsv, no row in video/licence-deeds.tsv'
+              % licence_id)
+    print('licence deeds: %d id(s) cited, %d with a row, %d missing, %d pointing elsewhere'
+          % (len(cited), len(cited) - len(missing), len(missing), len(wrong)))
+    return 1 if (missing or wrong) else 0
+
+
 def main():
+    if '--check' in sys.argv[1:]:
+        return check()
     old = previous()
     today = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
     wanted = sorted(ids_in_use() | set(old) | set(CC_DEED))

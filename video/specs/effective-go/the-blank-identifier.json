@@ -1,0 +1,174 @@
+{
+ "id": "effective-go/the-blank-identifier",
+ "book": "effective-go",
+ "title": "The blank identifier (المُعرِّف الفارغ)",
+ "head_left": "Effective Go (دليل الكتابة الفعّالة)",
+ "head_right": "One lesson per section (درس لكل قسم)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 5.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "الفصل الثاني عشر · المُعرِّف الفارغ",
+   "eyebrow_en": "Chapter 12 · The blank identifier",
+   "title": "المُعرِّف الفارغ",
+   "title_en": "The blank identifier",
+   "title_px": 118,
+   "byline": "Effective Go · The Go Authors",
+   "lede": "قيمة للكتابة فقط، ثلاثة استعمالات يوفّرها في الشيفرة اليومية.",
+   "stats": [
+    {
+     "value": "3",
+     "label": "استعمالات"
+    },
+    {
+     "value": "0",
+     "label": "متغيّرات وهمية"
+    }
+   ],
+   "id": "effective-go-the-blank-identifier-p01",
+   "reveal_at": "auto",
+   "narration": "المعرّف الفارغ ذُكر مرّات في الأقسام السابقة، في حلقات المرور وفي القوائم. وهو أشبه بالكتابة إلى ملف يُهمل كل شيء في نظام يونكس: يمثّل قيمة للكتابة فقط، تُستعمل كعنصر نائب في مكان نحتاج فيه متغيّرًا بينما القيمة الفعلية لا تهمّ."
+  },
+  {
+   "template": "section",
+   "kicker": "ما هو",
+   "kicker_en": "What it is",
+   "title": "قيمة للكتابة فقط",
+   "title_en": "A value only for writing",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "يُسند إليه أي نوع",
+    "القيمة تُهمل بلا ضرر",
+    "نائب حين لا تهمّ القيمة"
+   ],
+   "id": "effective-go-the-blank-identifier-p02",
+   "reveal_at": "auto",
+   "narration": "يمكن إسناد المعرّف الفارغ أو تصريحه بأي قيمة من أي نوع، فتُهمَل القيمة بلا ضرر ولا تحذير. فهو يمثّل قيمة للكتابة فقط، تُستعمل كعنصر نائب في مكان نحتاج فيه متغيّرًا بينما القيمة الفعلية لا تهمّ، وله استعمالات تتجاوز ما رأيناه في الحلقات."
+  },
+  {
+   "template": "section",
+   "kicker": "الإسناد",
+   "kicker_en": "Multiple assignment",
+   "title": "تجاهل ما لا تحتاجه",
+   "title_en": "Ignore what you do not need",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "قيمة وخطأ في نداء واحد",
+    "المعرّف الفارغ يأخذ غير المهم",
+    "فلا متغيّر وهمي يُنشأ"
+   ],
+   "id": "effective-go-the-blank-identifier-p03",
+   "reveal_at": "auto",
+   "narration": "الاستعمال في حلقة المرور حالة خاصة من موقف عام: الإسناد المتعدّد. فإذا أرجع النداء قيمة وخطأً وكان الخطأ وحده هو المهم، وضع المعرّف الفارغ في الطرف الأيسر يتفادى إنشاء متغيّر وهمي، ويوضح لمن يقرأ أن هذه القيمة ستُهمل عن قصد."
+  },
+  {
+   "template": "section",
+   "kicker": "الخطأ",
+   "kicker_en": "The error",
+   "title": "لا تتجاهل الخطأ",
+   "title_en": "Do not ignore the error",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "تجاهل الخطأ ممارسة سيّئة",
+    "البرنامج ينهار بعدها",
+    "الأخطاء تُقدَّم لسبب"
+   ],
+   "id": "effective-go-the-blank-identifier-p04",
+   "reveal_at": "auto",
+   "narration": "ستجد شيفرة تتخلّص من قيمة الخطأ بغرض تجاهله، وهذه ممارسة سيّئة حقًّا: قراءة ملف قد تفشل، ثم تُستعمل النتيجة على أنها صالحة فينهار البرنامج في موضع لا علاقة له بالسبب. والأخطاء تُقدَّم لسبب، فتُفحص دائمًا حتى لو بدا الفحص زائدًا."
+  },
+  {
+   "template": "section",
+   "kicker": "الاستيراد",
+   "kicker_en": "Imports",
+   "title": "استيراد لأجل الأثر",
+   "title_en": "Import for the side effect",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "الحزمة تُنفّذ تهيئتها",
+    "الاسم الفارغ يمنع جلب أسماء",
+    "تسجيل سائق قاعدة بيانات"
+   ],
+   "id": "effective-go-the-blank-identifier-p05",
+   "reveal_at": "auto",
+   "narration": "للاستيراد استعمال آخر بالاسم الفارغ: حزمة تُستورد لأثرها الجانبي فقط، كتسجيل أو تهيئة سائق قاعدة بيانات. هذا السطر لا يجلب أسماء إلى ملفك، لكنه ينفّذ تهيئة الحزمة، وهو ما تحتاجه لتسجيل السائق قبل أول اتصال بقاعدة البيانات."
+  },
+  {
+   "template": "section",
+   "kicker": "الفحص",
+   "kicker_en": "Compile-time check",
+   "title": "سطر يفحص واجهة",
+   "title_en": "A line that checks an interface",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "تصريح فارغ يربط النوع بالواجهة",
+    "الخطأ يظهر عند البناء",
+    "ويكفي سطر واحد"
+   ],
+   "id": "effective-go-the-blank-identifier-p06",
+   "reveal_at": "auto",
+   "narration": "للتأكد من أن نوعًا يُحقّق واجهة تُكتب جملة تصريح فارغة تُسند قيمة إلى الواجهة دون أن تُخزَّن. فإن توقّف النوع عن تحقيقها صارت الجملة خطأ ترجمة، لا خطأ يظهر في أول استخدام. وهذه الجملة تظهر في كل مشروع ناضج تقريبًا لأنها أرخص اختبار."
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "Takeaway",
+   "title": "ثلاثة استعمالات",
+   "title_en": "Three uses",
+   "title_px": 96,
+   "items": [
+    "تجاهل قيمة في إسناد",
+    "استيراد لأجل الأثر",
+    "وفحص واجهة عند الترجمة"
+   ],
+   "id": "effective-go-the-blank-identifier-p07",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "الخلاصة أنّ المعرّف الفارغ أداة صغيرة بثلاثة استعمالات: يتجاهل قيمة لا تحتاجها في إسناد متعدّد، ويستورد حزمة لأجل أثرها الجانبي، ويفحص عند الترجمة أن نوعًا يُحقّق واجهة. وما عدا ذلك يبقى تجاهل الخطأ ممارسة سيّئة لا يُصلحها المعرّف الفارغ."
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "من الإهمال إلى الدمج",
+   "title_en": "From omission to embedding",
+   "title_px": 88,
+   "byline": "Effective Go · The Go Authors",
+   "url": "https://go.dev/doc/effective_go",
+   "note": "Go الفعّالة — The Go Authors (CC BY 4.0) · الترجمة العربية · creativecommons.org/licenses/by/4.0",
+   "id": "effective-go-the-blank-identifier-p08",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18,
+   "narration": "فإن أردت أن ترى كيف تُضمّن الأنواع في بعضها، فالقسم التالي عن الدمج."
+  }
+ ],
+ "provenance": {
+  "page": "content/effective-go/the-blank-identifier--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

@@ -1,0 +1,174 @@
+{
+ "id": "effective-go/initialization",
+ "book": "effective-go",
+ "title": "Initialization (التهيئة)",
+ "head_left": "Effective Go (دليل الكتابة الفعّالة)",
+ "head_right": "One lesson per section (درس لكل قسم)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 5.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "الفصل التاسع · التهيئة",
+   "eyebrow_en": "Chapter 9 · Initialization",
+   "title": "التهيئة",
+   "title_en": "Initialization",
+   "title_px": 118,
+   "byline": "Effective Go · The Go Authors",
+   "lede": "ثوابت تُحسب وقت التصريف، وترتيب تهيئة يُعالجه المترجم لا أنت.",
+   "stats": [
+    {
+     "value": "4",
+     "label": "أنواع للثوابت"
+    },
+    {
+     "value": "2",
+     "label": "خطوتان لترتيب التهيئة"
+    }
+   ],
+   "id": "effective-go-initialization-p01",
+   "reveal_at": "auto",
+   "narration": "قسم التهيئة يقول إن التهيئة في هذه اللغة أقوى مما تبدو: يمكن بناء البنى المعقّدة أثناء التهيئة، وتُعالَج مسائل الترتيب بين العناصر المهيّأة، حتى في حزم مختلفة، على نحو صحيح. وهذا الترتيب هو ما يوفّر على الكاتب كثيرًا من التفكير."
+  },
+  {
+   "template": "section",
+   "kicker": "الثوابت",
+   "kicker_en": "Constants",
+   "title": "تُحسب وقت التصريف",
+   "title_en": "Computed at compile time",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "أعداد ومحارف ونصوص ومنطقي",
+    "التعبير يجب أن يُحسب وقت التصريف",
+    "فلا نداء دوال في تعريفها"
+   ],
+   "id": "effective-go-initialization-p02",
+   "reveal_at": "auto",
+   "narration": "الثوابت تُنشأ وقت التصريف حتى لو عُرِّفت كمتغيّرات محلية في دوال، ولا يمكن أن تكون إلا أعدادًا أو محارف أو نصوصًا أو قيمًا منطقية. ونتيجة هذا القيد أنّ التعبيرات التي تعرّفها يجب أن يستطيع المصرِّف حسابها، فالإزاحة تعبير ثابت أما نداء دالة رياضية فليس كذلك."
+  },
+  {
+   "template": "section",
+   "kicker": "المُعدِّد",
+   "kicker_en": "iota",
+   "title": "تسلسل بلا كتابة",
+   "title_en": "A sequence without typing",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "قيمته رقم السطر في الكتلة",
+    "السطر الأول يكفي",
+    "والتعبيرات تتكرّر ضمنًا"
+   ],
+   "id": "effective-go-initialization-p03",
+   "reveal_at": "auto",
+   "narration": "التعدادات تُبنى بمُعدِّد قيمته رقم السطر داخل الكتلة، يبدأ من صفر ويزيد واحدًا. وكتابته في السطر الأول تكفي، والأسطر التالية تكرّر التعبير نفسه ضمنًا، وبهذه الطريقة تُبنى مجموعات معقّدة من القيم بلا كتابة متكرّرة، وهي الطريقة الاصطلاحية للتعداد في اللغة."
+  },
+  {
+   "template": "section",
+   "kicker": "الأحجام",
+   "kicker_en": "Sizes",
+   "title": "نوع عددي وتعداد واحد",
+   "title_en": "One numeric type, one enumeration",
+   "title_px": 88,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "نوع عشري مخصّص للحجم",
+    "الإزاحة تبني كل قيمة",
+    "والقيمة الأولى تُهمل"
+   ],
+   "id": "effective-go-initialization-p04",
+   "reveal_at": "auto",
+   "narration": "المثال الشهير في هذا القسم نوع عشري يمثّل أحجام البيانات، وتعداد يبني كل قيمة بإزاحة: كل خطوة عشرة بتات. والقيمة الأولى تُهمل لأنها صفر ولا معنى لها كحجم، فتُسند إلى المعرّف الفارغ، ثم تأتي الوحدات بالترتيب حتى أكبر وحدة تُذكر في القسم."
+  },
+  {
+   "template": "section",
+   "kicker": "الطباعة",
+   "kicker_en": "Printing",
+   "title": "نوع يطبع نفسه",
+   "title_en": "A type that prints itself",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "طريقة تُعيد نصًّا",
+    "المكتبة تستدعيها تلقائيًا",
+    "والوحدة تُختار داخل الطريقة"
+   ],
+   "id": "effective-go-initialization-p05",
+   "reveal_at": "auto",
+   "narration": "ربط طريقة تُعيد نصًّا بأي نوع يعرّفه المستخدم يجعل من الممكن أن تُنسَّق القيم تلقائيًا للطباعة، لأن مكتبة الطباعة تفحص إن كان النوع يملك تلك الطريقة فتستدعيها. والتقنية مفيدة للأنواع العددية البسيطة لا للبنى وحدها، والطريقة نفسها تختار الوحدة المناسبة للحجم."
+  },
+  {
+   "template": "section",
+   "kicker": "الترتيب",
+   "kicker_en": "Order",
+   "title": "الاعتماديات تُرتَّب",
+   "title_en": "Dependencies are ordered",
+   "title_px": 88,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "المتغيّرات تُقيَّم أولًا",
+    "ثم دوال التهيئة",
+    "والترتيب عبر الحزم صحيح"
+   ],
+   "id": "effective-go-initialization-p06",
+   "reveal_at": "auto",
+   "narration": "المتغيّرات على مستوى الحزمة تُقيَّم أولًا، ثم تُنفَّذ دوال التهيئة، والترتيب عبر الحزم يتبع الاعتماديات فيُهيّأ المستورد قبل المستورد منه. وهذا ما يفسّر خطأً شائعًا عند من يظن أن دالة التهيئة تعمل قبل المتغيّرات العامة فيقرأ فيها متغيّرًا لم يُقيَّم بعد."
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "Takeaway",
+   "title": "أقوى من التهيئة التقليدية",
+   "title_en": "Stronger than the usual initialisation",
+   "title_px": 80,
+   "items": [
+    "بنى معقّدة تُبنى في مكانها",
+    "الترتيب لا يُكتب يدويًا",
+    "والثابت يُحسب لا يُنسخ"
+   ],
+   "id": "effective-go-initialization-p07",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "الخلاصة أنّ التهيئة هنا تُغني عن كود إقلاع طويل: بنى معقّدة تُبنى في مكان تعريفها، والترتيب بين الحزم يُعالجه المترجم لا الكاتب، والثابت يُحسب وقت التصريف لا يُنسخ في مواضع الاستخدام. وكل ذلك يُقلّل ما يمكن أن يخطئ فيه من يقرأ الشيفرة."
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "من التهيئة إلى الطرق",
+   "title_en": "From initialisation to methods",
+   "title_px": 88,
+   "byline": "Effective Go · The Go Authors",
+   "url": "https://go.dev/doc/effective_go",
+   "note": "Go الفعّالة — The Go Authors (CC BY 4.0) · الترجمة العربية · creativecommons.org/licenses/by/4.0",
+   "id": "effective-go-initialization-p08",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18,
+   "narration": "فإن أردت أن ترى كيف تُربط الدوال بالأنواع، فالقسم التالي عن الطرق."
+  }
+ ],
+ "provenance": {
+  "page": "content/effective-go/initialization--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

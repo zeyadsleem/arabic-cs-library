@@ -1,0 +1,133 @@
+{
+  "id": "cryptopals/set-8",
+  "book": "cryptopals",
+  "title": "Crypto Challenge Set 8 (المجموعة 8)",
+  "head_left": "The Cryptopals Crypto Challenges (تحديات كريبتوبالز)",
+  "head_right": "Set by set · Set 8 (مجموعة بعد مجموعة · المجموعة الثامنة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 7.0
+  },
+  "provenance": {
+    "page": "content/cryptopals/set-8--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "cryptopals-set-8-p01",
+      "eyebrow": "تحديات كريبتوبالز",
+      "eyebrow_en": "The Cryptopals Crypto Challenges",
+      "title": "المجموعة الثامنة",
+      "title_en": "Crypto Challenge Set 8",
+      "title_px": 108,
+      "byline": "المجموعة الثامنة · المنحنيات والزمر",
+      "lede": "آخر المجموعات: منحنيات إهليلجية، وزمر جزئية، وتوقيعات تُكسر بمعطى منحاز.",
+      "stats": "list",
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "هذه ثانية المجموعتين اللتين وُلّدتا بعد المجموعات الست الأصلية، وهي آخر ما في الكتاب. وفيها يعود تبادل المفاتيح على زمر جزئية، ثم المنحنيات الإهليلجية، ثم هجمات على ECDSA تُستعاد فيها المفاتيح من توقيعات بمعطيات منحازة."
+    },
+    {
+      "template": "section",
+      "id": "cryptopals-set-8-p02",
+      "kicker": "المجموعة الثامنة · الزمر",
+      "kicker_en": "Set 8 · Groups",
+      "title": "حصر الزمرة",
+      "title_en": "Subgroup confinement",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "زمرة جزئية صغيرة",
+        "والمفتاح يُحصر",
+        "Pollard يصطاد"
+      ],
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "تعود المجموعة إلى تبادل المفاتيح، لكن على زمرة جزئية صغيرة تُحصر فيها القيم، فتصير مسألة استخراج المفتاح أصغر بكثير. ومعها طريقة Pollard للقفز، التي تحلّ مسألة اللوغاريتم في زمن أقصر حين تكون الزمرة صغيرة."
+    },
+    {
+      "template": "section",
+      "id": "cryptopals-set-8-p03",
+      "kicker": "المجموعة الثامنة · المنحنيات",
+      "kicker_en": "Set 8 · Curves",
+      "title": "منحنيات غير صالحة",
+      "title_en": "Invalid curves",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "ECDH على منحنى",
+        "ونقطة خارج المنحنى",
+        "وسلالم أحادية"
+      ],
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "ثم تنتقل إلى تبادل المفاتيح على المنحنيات الإهليلجية، وهجمات المنحنيات غير الصالحة: نقطة تُرسل من خارج المنحنى المقصود فتُخرج الحساب إلى منحنى آخر أضعف. ومعها السلالم أحادية الإحداثي، التي تُحسب بها النقاط بأمان أكبر."
+    },
+    {
+      "template": "section",
+      "id": "cryptopals-set-8-p04",
+      "kicker": "المجموعة الثامنة · التوقيع",
+      "kicker_en": "Set 8 · Signatures",
+      "title": "ECDSA بمعطى منحاز",
+      "title_en": "ECDSA with biased nonces",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "توقيع مكرر",
+        "ومفتاح يُختار",
+        "وانحياز يكفي"
+      ],
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "تُختم المجموعة بهجمات على ECDSA: اختيار مفتاح يعطي توقيعًا مكررًا، ثم استعادة المفتاح من توقيعات كانت قيمها العشوائية منحازة قليلًا. لا حاجة إلى قيمة مكشوفة، بل إلى انحياز صغير يتكرر."
+    },
+    {
+      "template": "takeaway",
+      "id": "cryptopals-set-8-p05",
+      "eyebrow": "خلاصة المجموعة",
+      "eyebrow_en": "In summary",
+      "title": "ما بقي معك",
+      "title_en": "What stays with you",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "الزمرة جزء من الأمان",
+        "تحقّق من النقطة",
+        "والانحياز يكسر"
+      ],
+      "reveal_at": "auto",
+      "duration": 21,
+      "narration": "ما يبقى أن أمان المنحنيات لا يقوم بالمعادلة وحدها، بل باختيار الزمرة والتحقق من كل نقطة تصل، وبعشوائية لا تنحاز. ومن أهمل واحدًا من هذه الثلاثة، كُسر توقيعه بلا أن يلمس أحد مفتاحه."
+    },
+    {
+      "template": "closing",
+      "id": "cryptopals-set-8-closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تحديات كريبتوبالز",
+      "title_en": "The Cryptopals Crypto Challenges",
+      "title_px": 104,
+      "byline": "تحديات كريبتوبالز",
+      "url": "/book/cryptopals/",
+      "note": "The Cryptopals Crypto Challenges — Cryptopals (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا تنتهي مجموعات الكتاب الثماني. ومن أراد أن يبدأ من جديد فالمجموعة التأهيلية تعرض القاعدة كلها في ثمانية تمارين، ومن أتمّها صار يقرأ التشفير بعين من يهجم عليه.",
+      "reveal_at": "auto",
+      "duration": 16
+    }
+  ]
+}

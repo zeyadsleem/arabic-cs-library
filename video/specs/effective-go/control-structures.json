@@ -1,0 +1,174 @@
+{
+ "id": "effective-go/control-structures",
+ "book": "effective-go",
+ "title": "Control structures (بنى التحكم)",
+ "head_left": "Effective Go (دليل الكتابة الفعّالة)",
+ "head_right": "One lesson per section (درس لكل قسم)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 5.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "الفصل السادس · بنى التحكم",
+   "eyebrow_en": "Chapter 6 · Control structures",
+   "title": "بنى التحكم",
+   "title_en": "Control structures",
+   "title_px": 118,
+   "byline": "Effective Go · The Go Authors",
+   "lede": "حلقة واحدة وأقواس إلزامية، وفرع آخر يُحذف حين ينتهي الجسم بخروج.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "حلقة واحدة"
+    },
+    {
+     "value": "0",
+     "label": "أقواس حول الشرط"
+    }
+   ],
+   "id": "effective-go-control-structures-p01",
+   "reveal_at": "auto",
+   "narration": "بنى التحكم في اللغة قريبة من لغات قديمة في الشكل ومختلفة عنها في التفاصيل: لا حلقة تفعل ثم تفحص، وحلقة واحدة بصيغ متعددة، والشرط والمفتاح يقبلان جملة تهيئة، والأجسام محاطة بأقواس معقوفة دائمًا."
+  },
+  {
+   "template": "section",
+   "kicker": "ما تغيّر",
+   "kicker_en": "What changed",
+   "title": "حلقة واحدة بصيغ",
+   "title_en": "One loop, several shapes",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "لا حلقة تفعل ثم تفحص",
+    "الحلقة الواحدة تُعمّم الصيغ",
+    "الأجسام محاطة بأقواس دائمًا"
+   ],
+   "id": "effective-go-control-structures-p02",
+   "reveal_at": "auto",
+   "narration": "لا وجود لحلقة تفعل ثم تفحص ولا لحلقة شرطية منفصلة، وإنما حلقة واحدة تُعمّم الصيغ كلها بتغيير أجزائها. والمفتاح أكثر مرونة، والشرط والمفتاح يقبلان جملة تهيئة اختيارية، والقطع والتجاوز يقبلان اسمًا يحدّد ما يُنهى أو يُتابع، والصياغة تختلف: لا أقواس حول الشرط، وأقواس معقوفة حول الجسم دائمًا."
+  },
+  {
+   "template": "section",
+   "kicker": "الشرط",
+   "kicker_en": "The if",
+   "title": "بلا أقواس",
+   "title_en": "No parentheses",
+   "title_px": 104,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "الأقواس المعقوفة إلزامية",
+    "فالشرط البسيط يُكتب في أسطر",
+    "جملة تهيئة قبل الشرط"
+   ],
+   "id": "effective-go-control-structures-p03",
+   "reveal_at": "auto",
+   "narration": "الشرط البسيط يُكتب بلا أقواس حوله، والأقواس المعقوفة إلزامية ولو كانت الجملة واحدة، وهذا يشجّع على كتابة الشروط البسيطة في عدّة أسطر، وهو أسلوب جيد حين يحتوي الجسم على خروج أو انتقال. ويمكن أن يبدأ الشرط بجملة تهيئة لمتغيّر محلي يبقى في نطاق الفرعين."
+  },
+  {
+   "template": "section",
+   "kicker": "الحذف",
+   "kicker_en": "Deletion",
+   "title": "فرع لا يحتاج فرعًا",
+   "title_en": "An else you do not need",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "جسم ينتهي بخروج لا يحتاج فرعًا آخر",
+    "الشرط يُعاد كتابته بلا تعشيش",
+    "والشيفرة تبقى في عمود واحد"
+   ],
+   "id": "effective-go-control-structures-p04",
+   "reveal_at": "auto",
+   "narration": "في مكتبات اللغة تجد أن الشرط الذي لا ينساب إلى الجملة التالية، أي أن جسمه ينتهي بخروج أو انتقال أو إرجاع، يُحذف منه الفرع الآخر غير الضروري. والنتيجة أن المسار الطبيعي يمضي في عمود واحد بلا تعشيش، وأن القارئ يرى الحالات الاستثنائية أولًا ثم يقرأ ما يحدث عادة."
+  },
+  {
+   "template": "section",
+   "kicker": "المفتاح",
+   "kicker_en": "The switch",
+   "title": "بلا انتقال تلقائي",
+   "title_en": "No fallthrough by default",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "لا انتقال تلقائي إلى الحالة التالية",
+    "حالات متعددة مفصولة بفواصل",
+    "بلا تعبير يصبح سلسلة شروط"
+   ],
+   "id": "effective-go-control-structures-p05",
+   "reveal_at": "auto",
+   "narration": "المفتاح لا ينفّذ الحالة التالية تلقائيًا، فلا حاجة إلى كلمة قطع في نهاية كل حالة. ويمكن جمع عدة قيم في حالة واحدة بفصلها بفواصل، ويمكن حذف التعبير كليًا ليصبح المفتاح سلسلة شروط تُقيَّم من أعلى إلى أسفل، وهي أنظف من سلسلة شروط متشابهة."
+  },
+  {
+   "template": "section",
+   "kicker": "التسميات",
+   "kicker_en": "Labels",
+   "title": "اسم يحدّد الهدف",
+   "title_en": "A name for the target",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "القطع والتجاوز يقبلان اسمًا",
+    "الاسم يحدّد ما يُنهى",
+    "نادر لكنه أوضح حين يُحتاج"
+   ],
+   "id": "effective-go-control-structures-p06",
+   "reveal_at": "auto",
+   "narration": "القطع والتجاوز يقبلان اسمًا اختياريًا يحدّد ما يُنهى أو ما يُتابع، وهذا مفيد حين تكون داخل حلقتين وتريد الخروج من الخارجية. وهو نادر في الشيفرة اليومية، لكنه أوضح من راية منطقية تُفحص في كل دورة، لأن الاسم يقول مباشرة إلى أين تريد أن تصل."
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "Takeaway",
+   "title": "الشكل نفسه",
+   "title_en": "The shape itself",
+   "title_px": 104,
+   "items": [
+    "لا أقواس حول الشرط",
+    "أقواس معقوفة حول الجسم",
+    "الاستثناء أولًا ثم المسار العادي"
+   ],
+   "id": "effective-go-control-structures-p07",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "الخلاصة أنّ الشكل في هذه اللغة يحمل جزءًا من المعنى: لا أقواس حول الشرط وأقواس معقوفة حول الجسم، والحالات الاستثنائية تُعالج أولًا ثم يمضي المسار الطبيعي بلا تعشيش. ومن يكتب على هذا الشكل يجد أن شيفرته تُقرأ كما تُقرأ شيفرة المكتبة القياسية."
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "من البنية إلى الدالة",
+   "title_en": "From structure to functions",
+   "title_px": 88,
+   "byline": "Effective Go · The Go Authors",
+   "url": "https://go.dev/doc/effective_go",
+   "note": "Go الفعّالة — The Go Authors (CC BY 4.0) · الترجمة العربية · creativecommons.org/licenses/by/4.0",
+   "id": "effective-go-control-structures-p08",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18,
+   "narration": "فإن أردت أن ترى كيف تُعيد الدالة أكثر من قيمة، فالقسم التالي عن الدوال."
+  }
+ ],
+ "provenance": {
+  "page": "content/effective-go/control-structures--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

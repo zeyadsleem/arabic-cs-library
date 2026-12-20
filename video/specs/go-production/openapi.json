@@ -1,0 +1,162 @@
+{
+ "id": "go-production/openapi",
+ "book": "go-production",
+ "title": "OpenAPI and Docs Generation (OpenAPI وتوليد التوثيق)",
+ "head_left": "Production grade Go from scratch (من الصفر إلى الإنتاج)",
+ "head_right": "Episode 27 · OpenAPI and Docs Generation (الحلقة السابعة والعشرون: OpenAPI وتوليد التوثيق)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 8.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "Production grade Go from scratch",
+   "eyebrow_en": "",
+   "title": "OpenAPI وتوليد التوثيق",
+   "title_en": "OpenAPI and Docs Generation",
+   "title_px": 112,
+   "byline": "الحلقة السابعة والعشرون · سبع وثلاثون حلقة",
+   "lede": "الحلقة السابعة والعشرون: عقبة التوثيق في Go، ومخطط واحد في مستودع واحد.",
+   "stats": [
+    {
+     "value": "3",
+     "label": "حزم في المستودع الأحادي"
+    },
+    {
+     "value": "1",
+     "label": "مصدر للمخطط"
+    },
+    {
+     "value": "2",
+     "label": "موضعان للبنية"
+    }
+   ],
+   "id": "go-production-openapi-p01",
+   "reveal_at": "auto",
+   "narration": "الحلقة السابعة والعشرون تبدأ من عقبة ذهنية لا من قاعدة لغوية: توثيق الواجهة. في بيئات أخرى يبدأ ملف الوصف من الشيفرة نفسها، أما معظم مشاريع Go فتعتمد على تعليقات فوق كل معالج، وهذا يعمل لكنه هشّ، وينفصل عن الشيفرة بسهولة.",
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "section",
+   "kicker": "العقبة",
+   "kicker_en": "The obstacle",
+   "title": "التوثيق منفصل",
+   "title_en": "Docs that drift",
+   "title_px": 96,
+   "items": [
+    "ملف يصف المسارات والمدخلات",
+    "يُستخدم للتوليد والتحقق",
+    "التعليق ينفصل عند أول تغيير"
+   ],
+   "id": "go-production-openapi-p02",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "كل مهندس باك-إند يعمل بملف يصف المسارات والمدخلات والمخرجات، يُستخدم لتوليد التوثيق وتوليد مكتبة العميل والتحقق من الطلبات. ومعظم مشاريع Go تكتب هذا الوصف في تعليقات فوق كل معالج. وهذا يعمل، لكنه هشّ: التعليق ينفصل عن الشيفرة بسهولة ويُنسى عند تغيير الحقل ويضيع في تعارض الدمج."
+  },
+  {
+   "template": "section",
+   "kicker": "الحل",
+   "kicker_en": "The fix",
+   "title": "مصدر واحد",
+   "title_en": "One source",
+   "title_px": 104,
+   "items": [
+    "حزم متعدّدة في مستودع واحد",
+    "عقود لكل مسار في مكان واحد",
+    "سكربت يُخرج ملف الوصف"
+   ],
+   "id": "go-production-openapi-p03",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "الطريقة التي وصل إليها صاحب السلسلة تعتمد على مستودع واحد: شيفرة الخادم وفيه البنى التي تقابل الجداول، وحزمة مخططات باللغة الأخرى تصف الشكل نفسه، وحزمة عقود لكل مسار ملخّصه ومدخلاته ومخرجاته. ثم سكربت توليد يقرأ العقود ويتحقّق من الحالات الحدّية ويُخرج ملف الوصف ويضع نسخة منه في الخادم."
+  },
+  {
+   "template": "section",
+   "kicker": "الثمن",
+   "kicker_en": "The price",
+   "title": "تكتب البنية مرتين",
+   "title_en": "The model written twice",
+   "title_px": 96,
+   "items": [
+    "البنية في لغتين",
+    "المقابل مصدر لا ينفصل",
+    "التوثيق يطابق ما تفعله الشيفرة"
+   ],
+   "id": "go-production-openapi-p04",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "الثمن معلن: تكتب البنية مرتين، مرة في لغة الخادم ومرة في المخطط. والمقابل أن المخطط صار مصدرًا واحدًا يُستخدم في التحقق على الخادم وفي توليد مكتبة العميل وفي التوثيق. وصاحب السلسلة يعتبر الثمن مقبولًا لأنه يمنع الانفصال بين ما يقوله التوثيق وما تفعله الشيفرة، وهذا الانفصال هو المشكلة الحقيقية."
+  },
+  {
+   "template": "section",
+   "kicker": "التقديم",
+   "kicker_en": "Serving",
+   "title": "صفحة تقرأ الملف",
+   "title_en": "A page that reads the file",
+   "title_px": 96,
+   "items": [
+    "مسار يقرأ قالبًا صغيرًا",
+    "الملف يُحمّل في الصفحة",
+    "واجهة عرض جاهزة من مصدر خارجي"
+   ],
+   "id": "go-production-openapi-p05",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "على جهة الخادم يبقى العمل بسيطًا: مسار يقرأ قالبًا صغيرًا ويحمّل ملف الوصف ويعرضه بواجهة عرض جاهزة. والفكرة أنّ الخادم لا يولّد التوثيق وقت الطلب، بل يقدّم ملفًا مولّدًا مسبقًا، فالتكلفة صفر في وقت التشغيل، والتحديث يحدث عند البناء لا عند كل طلب."
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "Takeaway",
+   "title": "لماذا هذا الدرس",
+   "title_en": "Why this lesson exists",
+   "title_px": 96,
+   "items": [
+    "العقبات الذهنية تُبطئ لا القواعد",
+    "التوثيق عقبة أولى شائعة",
+    "حلّها يوفّر أسابيع"
+   ],
+   "id": "go-production-openapi-p06",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "الدرس ليس في قواعد اللغة بل في العقبات الذهنية التي تُبطئ من يبدأ، وهذه أولها. من ينتقل من بيئة يبدأ فيها التوثيق من الشيفرة يجد نفسه في Go يكتب تعليقات تُنسى، فيظنّ أن اللغة لا تناسب ما يبنيه. والحلّ ليس في اللغة بل في ترتيب المصدر، وهذا ما يوفّر أسابيع."
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الواجهات والتزامن: متى تحتاجهما فعلًا",
+   "title_en": "When You Need Interfaces and Concurrency",
+   "title_px": 80,
+   "byline": "الحلقة الثامنة والعشرون من السلسلة",
+   "url": "/book/go-production/go/interfaces-and-concurrency",
+   "note": "Production grade Go from scratch — Sriniously (YouTube playlist) (المصدر لا يذكر ترخيصًا)",
+   "id": "go-production-openapi-p07",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18,
+   "narration": "فإن أردت أن تعرف متى تحتاج الواجهات والتزامن فعلًا في تطبيقك، فالحلقة التالية تبدأ من هناك."
+  }
+ ],
+ "provenance": {
+  "page": "content/go-production/go--openapi.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

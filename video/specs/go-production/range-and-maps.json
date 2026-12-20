@@ -1,0 +1,162 @@
+{
+ "id": "go-production/range-and-maps",
+ "book": "go-production",
+ "title": "Ranges, Slices and Maps (المرور على القطاعات والقوائم)",
+ "head_left": "Production grade Go from scratch (من الصفر إلى الإنتاج)",
+ "head_right": "Episode 13 · Ranges, Slices and Maps (الحلقة الثالثة عشرة: المرور على القطاعات والقوائم)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 8.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "Production grade Go from scratch",
+   "eyebrow_en": "",
+   "title": "المرور على القطاعات والقوائم",
+   "title_en": "Ranges, Slices and Maps",
+   "title_px": 112,
+   "byline": "الحلقة الثالثة عشرة · سبع وثلاثون حلقة",
+   "lede": "الحلقة الثالثة عشرة: المرور على قطاع يعطي نسخة، والقائمة جدول مفتاح وقيمة، وترتيبها غير مضمون.",
+   "stats": [
+    {
+     "value": "2",
+     "label": "قيمتان في كل دورة"
+    },
+    {
+     "value": "1",
+     "label": "حالة تُسبب توقّفًا"
+    },
+    {
+     "value": "0",
+     "label": "ترتيب مضمون للقائمة"
+    }
+   ],
+   "id": "go-production-range-and-maps-p01",
+   "reveal_at": "auto",
+   "narration": "الحلقة الثالثة عشرة تبدأ بالمرور على القطاع، وفيه تفصيل صغير يفسّر كثيرًا من الأخطاء: كل دورة تُعيد نسخة من القيمة لا العنصر نفسه. ثم تنتقل إلى القوائم، وإلى الفرق بينها وبين البنى في التخزين والبحث.",
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "section",
+   "kicker": "المرور",
+   "kicker_en": "Ranging",
+   "title": "الفهرس ونسخة القيمة",
+   "title_en": "The index and a copy",
+   "title_px": 88,
+   "items": [
+    "قيمتان في كل دورة: فهرس وقيمة",
+    "تعديل القيمة لا يغيّر القطاع",
+    "التعديل يكون بالمؤشر على العنصر"
+   ],
+   "id": "go-production-range-and-maps-p02",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "في كل دورة يُعيد المرور قيمتين: الفهرس، ونسخة من القيمة. والنسخة كلمة مهمة، لأن تعديلها داخل الحلقة لا يغيّر القطاع، فمن يريد تعديل العنصر يكتبه صريحًا بالفهرس. وإن لم تحتج الفهرس فاستخدم الشرطة السفلية، وإن احتجته وحده فاكتبه وحده."
+  },
+  {
+   "template": "section",
+   "kicker": "القوائم",
+   "kicker_en": "Maps",
+   "title": "مفتاح وقيمة",
+   "title_en": "A key and a value",
+   "title_px": 104,
+   "items": [
+    "المفتاح يجب أن يكون قابلًا للمقارنة",
+    "القيمة أي شيء",
+    "الحرفي يُنشئ ويملأ في سطر"
+   ],
+   "id": "go-production-range-and-maps-p03",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "القائمة جدول تجزئة: مفتاح وقيمة. المفتاح يجب أن يكون نوعًا يدعم المقارنة، والقيمة أي شيء. والصيغة الحرفية تُنشئ القائمة وتملأها في سطر واحد، وهي أوضح من التصريح ثم الكتابة حين تكون القيم معروفة في موضع التعريف."
+  },
+  {
+   "template": "section",
+   "kicker": "الخطأ الشائع",
+   "kicker_en": "The common mistake",
+   "title": "الكتابة في قائمة فارغة",
+   "title_en": "Writing into an empty map",
+   "title_px": 88,
+   "items": [
+    "التصريح وحده يعطي قيمة غياب",
+    "الكتابة فيها تُوقف البرنامج",
+    "القراءة منها تعمل وتُعيد الصفر"
+   ],
+   "id": "go-production-range-and-maps-p04",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "الخطأ الذي يقع فيه الجميع مرة واحدة: تصريح قائمة ثم الكتابة فيها. القيمة الصفرية للقائمة تعني الغياب، والكتابة فيها تُوقف البرنامج عند التشغيل، أما القراءة منها فتعمل وتُعيد القيمة الصفرية. والقاعدة أنّ الإنشاء إمّا بالبناء المسبق وإمّا بقائمة حرفية."
+  },
+  {
+   "template": "section",
+   "kicker": "السؤال",
+   "kicker_en": "The question",
+   "title": "هل المفتاح موجود",
+   "title_en": "Is the key there",
+   "title_px": 96,
+   "items": [
+    "الحذف يجعل القراءة تُعيد الصفر",
+    "الصفر قد يكون قيمة حقيقية",
+    "صيغة القيمتين تفصل الحالتين"
+   ],
+   "id": "go-production-range-and-maps-p05",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "بعد الحذف تُعيد قراءة المفتاح القيمة الصفرية، لكن الصفر قد يكون قيمة حقيقية مخزّنة فعلًا. للتفريق بين غير الموجود والموجود بقيمة صفرية تُستخدم صيغة القيمتين: القيمة ومعها قيمة منطقية تقول إن كان المفتاح موجودًا، وهي صيغة مستخدمة في القنوات وتأكيد النوع وفحص الأخطاء."
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "Takeaway",
+   "title": "بنية أم قائمة",
+   "title_en": "Struct or map",
+   "title_px": 96,
+   "items": [
+    "البنية للتخزين، والقائمة للبحث",
+    "حقول البنية لها موقع ثابت",
+    "مفاتيح القائمة قد تكون غير معروفة"
+   ],
+   "id": "go-production-range-and-maps-p06",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "الفرق بين البنية والقائمة ليس ذوقًا: لا يمكن المرور على حقول بنية لأن نوعها ثابت، وحقل البنية له موقع ذاكرة ثابت فيمكن أخذ مؤشر إليه، أما قيمة القائمة فلا موقع ثابت لها لأن الجدول يعيد ترتيب دله الداخلي. والقاعدة أنّ البنية للتخزين والقائمة للبحث."
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الدوال المجهولة والإغلاقات والطرائق",
+   "title_en": "Anonymous Functions, Closures and Methods",
+   "title_px": 80,
+   "byline": "الحلقة الرابعة عشرة من السلسلة",
+   "url": "/book/go-production/go/closures-and-methods",
+   "note": "Production grade Go from scratch — Sriniously (YouTube playlist) (المصدر لا يذكر ترخيصًا)",
+   "id": "go-production-range-and-maps-p07",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18,
+   "narration": "فإن أردت أن تعرف كيف تُكتب الدوال داخل الدوال، وكيف تُربط الطرائق بالبنى، فالحلقة التالية تبدأ من هناك."
+  }
+ ],
+ "provenance": {
+  "page": "content/go-production/go--range-and-maps.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

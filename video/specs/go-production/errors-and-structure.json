@@ -1,0 +1,162 @@
+{
+ "id": "go-production/errors-and-structure",
+ "book": "go-production",
+ "title": "Error handling in Go (معالجة الأخطاء وبنية المشروع)",
+ "head_left": "Production grade Go from scratch (من الصفر إلى الإنتاج)",
+ "head_right": "Episode 30 · Error handling in Go (الحلقة الثلاثون: معالجة الأخطاء وبنية المشروع)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 8.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "Production grade Go from scratch",
+   "eyebrow_en": "",
+   "title": "معالجة الأخطاء وبنية المشروع",
+   "title_en": "Error handling in Go",
+   "title_px": 112,
+   "byline": "الحلقة الثلاثون · سبع وثلاثون حلقة",
+   "lede": "الحلقة الثلاثون: ثمن الإسهاب المعلن، وسؤال البنية الذي بلا جواب واحد.",
+   "stats": [
+    {
+     "value": "3",
+     "label": "قواعد لتمرير الخطأ"
+    },
+    {
+     "value": "2",
+     "label": "أسبوعان ضاعا في البحث"
+    },
+    {
+     "value": "1",
+     "label": "بنية صغيرة تكفي"
+    }
+   ],
+   "id": "go-production-errors-and-structure-p01",
+   "reveal_at": "auto",
+   "narration": "الحلقة الثلاثون تبدأ من أكثر ما يُنتقد في اللغة: إسهاب معالجة الأخطاء. في لغات أخرى يُرمى الخطأ ويُلتقط أعلى، أما هنا فتُكتب هذه الجملة ألف مرة، والانتقاد عادل لأن النمط مطوّل. لكن الثمن معلن، والمقابل أن كل موضع يمكن أن يفشل مكتوب أمامك.",
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "section",
+   "kicker": "الثمن",
+   "kicker_en": "The price",
+   "title": "كل فشل مكتوب",
+   "title_en": "Every failure is written",
+   "title_px": 104,
+   "items": [
+    "النمط مطوّل والانتقاد عادل",
+    "كل موضع فشل مكتوب أمامك",
+    "لا خطأ يتصاعد بصمت"
+   ],
+   "id": "go-production-errors-and-structure-p02",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "الانتقاد عادل: النمط مطوّل ويتكرّر في كل دالة. لكن المقابل أنّ كل موضع يمكن أن يفشل فيه الخطأ مكتوب أمامك، ولا يوجد خطأ يتصاعد بصمت ثم يظهر في مكان لا علاقة له بسببه. واللغة لن تسمح بتجاهل الخطأ، فأنت مضطر إلى قرار في كل موضع، وهذا هو الفرق الحقيقي."
+  },
+  {
+   "template": "section",
+   "kicker": "التمرير",
+   "kicker_en": "Wrapping",
+   "title": "أضف سياقًا",
+   "title_en": "Add context",
+   "title_px": 104,
+   "items": [
+    "أضف سياقًا حين تُمرّر الخطأ",
+    "لا تُسجّل وتُعيد في الوقت نفسه",
+    "المتوقّع قيمة، والبرمجي توقّف"
+   ],
+   "id": "go-production-errors-and-structure-p03",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "ثلاث قواعد تُستخرج من النمط مباشرة: أضف سياقًا حين تُمرّر الخطأ ولا تُعده عاريًا، ولا تُسجّل الخطأ وتُعيده في الوقت نفسه لأن ذلك يُنتج سجلًّا مكرّرًا في كل طبقة، والأخطاء المتوقّعة تُعاد كقيمة أما البرمجية فقط فتُرفع وتُوقف التنفيذ."
+  },
+  {
+   "template": "section",
+   "kicker": "البنية",
+   "kicker_en": "The layout",
+   "title": "سؤال بلا جواب واحد",
+   "title_en": "A question without one answer",
+   "title_px": 96,
+   "items": [
+    "سؤال بلا جواب واحد",
+    "البحث يُنتج قوائم متعارضة",
+    "بنية صغيرة: مدخل ومجلد داخلي وحزم"
+   ],
+   "id": "go-production-errors-and-structure-p04",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "العقبة الثانية كلّفت صاحب السلسلة أسبوعين من البحث قبل أن يبدأ: سؤال أفضل بنية لمشروع Go بلا جواب واحد، والبحث فيه يُنتج قوائم متعارضة. والبداية العملية بنية صغيرة: مجلد للمدخل، ومجلد لما هو داخلي، ومجلد لما يُصدَّر، وكل مجلد يحمل مسؤولية واحدة واضحة."
+  },
+  {
+   "template": "section",
+   "kicker": "الحدود",
+   "kicker_en": "The boundaries",
+   "title": "ما يُستورد وما لا",
+   "title_en": "What may be imported",
+   "title_px": 96,
+   "items": [
+    "ما هو داخلي لا يُستورد من خارج",
+    "ما هو عام يُصدَّر",
+    "المجلدات تتبع المسؤولية لا النوع"
+   ],
+   "id": "go-production-errors-and-structure-p05",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "قيمة البنية في حدودها لا في شكلها: المجلد الداخلي لا يُستورد من خارج المستودع، والمجلد العام هو ما تسمح لغيرك باستخدامه، والتقسيم يتبع المسؤولية لا النوع، فلا مجلد للمعالجات وآخر للخدمات وآخر للمستودعات في كل ميزة، بل ميزة واحدة تجمع طبقاتها."
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "Takeaway",
+   "title": "اختر أحدهما",
+   "title_en": "Pick one",
+   "title_px": 104,
+   "items": [
+    "سجّل أو أعد، لا الاثنين",
+    "كل طبقة تعرف ما تفعله",
+    "الخطأ العاري يفقد سياقه"
+   ],
+   "id": "go-production-errors-and-structure-p06",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "الخلاصة أنّ القرار في كل موضع هو: تُسجّل الخطأ أو تُعيده، لا الاثنين. والتسجيل في كل طبقة يُنتج سجلًّا مكرّرًا يخفي السبب الحقيقي، والخطأ العاري يفقد سياقه فيصبح من الصعب معرفة أي عملية فشلت وأي معرّف كان مطلوبًا."
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "ORM أم SQL مباشر",
+   "title_en": "ORMs vs raw SQL",
+   "title_px": 96,
+   "byline": "الحلقة الحادية والثلاثون من السلسلة",
+   "url": "/book/go-production/go/orms-vs-sql",
+   "note": "Production grade Go from scratch — Sriniously (YouTube playlist) (المصدر لا يذكر ترخيصًا)",
+   "id": "go-production-errors-and-structure-p07",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18,
+   "narration": "فإن أردت أن تعرف الحجّة في مسألة ORM في Go، فالحلقة التالية تعرضها من الطرفين."
+  }
+ ],
+ "provenance": {
+  "page": "content/go-production/go--errors-and-structure.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

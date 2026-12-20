@@ -1,0 +1,163 @@
+{
+  "id": "algorithms-unplugged/ch16_public_key_cryptography",
+  "book": "algorithms-unplugged",
+  "title": "Public-Key Cryptography (التشفير بالمفتاح العام)",
+  "head_left": "Algorithms Unplugged (الخوارزميات بدون حاسوب)",
+  "head_right": "Chapter sixteen (الفصل السادس عشر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 9.0
+  },
+  "provenance": {
+    "page": "content/algorithms-unplugged/ch16_public_key_cryptography--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "algorithms-unplugged-ch16-p01",
+      "eyebrow": "الفصل السادس عشر · الحساب والتشفير",
+      "eyebrow_en": "Chapter sixteen · Computing and cryptography",
+      "title": "التشفير بالمفتاح العام",
+      "title_en": "Public-Key Cryptography",
+      "title_px": 116,
+      "byline": "Dirk Bongartz · Walter Unger",
+      "lede": "مفتاح يُعلن للجميع، ومفتاح يبقى سرًّا: كيف يشفّر الناس لك ولا يفكّ أحد غيرك؟",
+      "stats": "list",
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "قيصر أزاح كل حرف ثلاثة مواضع، وكان ذلك سرًّا حتى يعرفه أحد. الفصل يعرض نظامًا يبدو مستحيلًا: مفتاح تشفير يُعلن على الملأ، ولا يستطيع أحد أن يستخرج منه مفتاح فكّ التشفير، وهذا ما نبنيه هنا."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch16-p02",
+      "kicker": "المتماثل",
+      "kicker_en": "The symmetric case",
+      "title": "من شفّر يستطيع أن يفكّ",
+      "title_en": "Whoever encrypts can decrypt",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "في الأنظمة المتماثلة مفتاح واحد للطرفين: من عرف المفتاح شفّر وفكّ، ومن عرف كيف يشفّر عرف كيف يفكّ. ويبقى العيب الأكبر: كيف نتبادل المفتاح إن كان الطرفان بعيدين، والرسائل تُعترَض في الطريق؟"
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch16-p03",
+      "kicker": "المفتاح العام",
+      "kicker_en": "The public key",
+      "title": "مفتاحان لا مفتاح واحد",
+      "title_en": "Two keys, not one",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الفكرة أن يكون للشخص مفتاحان: واحد يُعلن، ويشفّر به أي أحد رسالة إليه، وآخر يبقى عنده وحده ويفكّ التشفير. وإعلان مفتاح التشفير لا يكشف مفتاح الفكّ، وهذا ما يبدو بلا معنى في البداية."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch16-p04",
+      "kicker": "الجبر المقيَّد",
+      "kicker_en": "Limited algebra",
+      "title": "حساب على ساعة",
+      "title_en": "Arithmetic on a clock",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الأداة هي الحساب المعياري: نعدّ كما نعدّ الساعات، فبعد الثانية عشرة تعود إلى الواحد. وفيه نضرب ونرفع إلى قوى ثم نأخذ الباقي، وهي عمليات سهلة في اتجاه، ويصعب عكسها حين تكبر الأعداد."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch16-p05",
+      "kicker": "بناء المفاتيح",
+      "kicker_en": "Building the keys",
+      "title": "عدد معلن وسرّان",
+      "title_en": "One public number, two secrets",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "يُبنى الزوج باختيار عددين أوليين كبيرين، ثم يُعلن حاصل ضربهما ومعه أسّ للتشفير. ومفتاح الفكّ يعتمد على العددين الأوليين أنفسهما، وهما لا يُعلنان، فلا يستطيع أحد حساب الأسّ الآخر، فيبقى السرّ في العددين لا في المعلن."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch16-p06",
+      "kicker": "الاستعمال",
+      "kicker_en": "In use",
+      "title": "ارفع إلى قوة وخذ الباقي",
+      "title_en": "Raise to a power, take the remainder",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "للتشفير يُرفع النصّ إلى أسّ التشفير ويُؤخذ الباقي، وللفكّ يُرفع الناتج إلى الأسّ السري ويُؤخذ الباقي، فيعود النصّ الأصلي. العمليتان متعاكستان، لكن إحداهما تحتاج سرًّا لا يعرفه أحد غيرك، ولهذا يُعلن الأسّ الأول بلا خوف."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch16-p07",
+      "kicker": "المتنصّت",
+      "kicker_en": "The eavesdropper",
+      "title": "يعرف كل شيء إلا السرّ",
+      "title_en": "Knows everything but the secret",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "المتنصّت يرى العدد المعلن والأسّ المعلن والرسالة المشفّرة، وكل ما يحتاجه هو تحليل العدد إلى عاملين أوليين. وهذا ممكن في المبدأ، لكنه في الأعداد الكبيرة يحتاج زمنًا يتجاوز عمر الكون، وهذا هو الفرق بين الصعب والمستحيل."
+    },
+    {
+      "template": "takeaway",
+      "id": "algorithms-unplugged-ch16-p08",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "ما يبقى",
+      "title_en": "What stays",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": "list",
+      "note": "بقية الفصل: الحساب المعياري خطوة خطوة، وبناء المفاتيح، والمتنصّت.",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "التشفير بالمفتاح العام يقلب المسألة: الأمان لا يقوم على إخفاء الطريقة، بل على صعوبة حسابية يعرفها الجميع ولا يستطيع أحد تجاوزها اليوم."
+    },
+    {
+      "template": "closing",
+      "id": "algorithms-unplugged-ch16-p09",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "كيف نتشارك سرًّا",
+      "title_en": "How to Share a Secret",
+      "title_px": 96,
+      "byline": "القسم التالي · كيف نتشارك سرًّا",
+      "url": "/book/algorithms-unplugged/ch17_share_a_secret/index/",
+      "note": "Algorithms Unplugged — Berthold Vöcking, Helmut Alt, Martin Dietzfelbinger, Rüdiger Reischuk, Christian Scheideler, Heribert Vollmer, Dorothea Wagner (editors)",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "من المفتاح إلى السرّ المشترك: الفصل التالي يقسّم سرًّا واحدًا بين عدة أشخاص، بحيث لا يستطيع أحدهم وحده أن يستعيده، ولا يضيع السرّ بغياب أحدهم."
+    }
+  ]
+}

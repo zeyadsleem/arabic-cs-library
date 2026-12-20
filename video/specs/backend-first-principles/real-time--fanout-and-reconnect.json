@@ -1,0 +1,150 @@
+{
+  "id": "backend-first-principles/real-time--fanout-and-reconnect",
+  "book": "backend-first-principles",
+  "title": "Pub/sub fan-out, reconnection and shared state (التوزيع وإعادة الاتصال)",
+  "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+  "head_right": "Chapter twenty-six · Real time (الفصل السادس والعشرون)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "content/backend-first-principles/real-time--fanout-and-reconnect.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "backend-first-principles-rt-fanout-p01",
+      "eyebrow": "الفصل السادس والعشرون · الزمن الحقيقي",
+      "eyebrow_en": "Chapter twenty-six · Real time",
+      "title": "نشر واشتراك وفجوة",
+      "title_en": "Publish, subscribe, and the gap",
+      "title_px": 88,
+      "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+      "lede": "الحدث يُنشر ويُنسى، ومن كان غائبًا لم يعرف أنه فقد شيئًا.",
+      "stats": "list",
+      "narration": "حين يكون عندك عشرات النسخ وآلاف القنوات، لا يمكن أن يعرف كل خادم ما يحدث عند الآخر. فتُفصل المسؤولية: من ينتج الحدث ينشره في وسيط، ومن يهمّه الحدث يشترك فيه، والوسيط يوزّعه على المشتركين. والفكرة أن النشر لا ينتظر أحدًا.",
+      "duration": 27,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "backend-first-principles-rt-fanout-p02",
+      "kicker": "المكسب",
+      "kicker_en": "The gain",
+      "title": "لا انتظار ولا معرفة متبادلة",
+      "title_en": "No waiting, no mutual knowledge",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": "list",
+      "narration": "المكسب أن النشر لا ينتظر أحدًا: يُرسل الحدث ويُنسى، ولا تحتاج النسخ أن تعرف بعضها. وهذا ما يجعل النظام يتوسّع، وهو أيضًا ما يجعل الفقدان ممكنًا، لأن من لم يكن مشتركًا في اللحظة لم يصله شيء.",
+      "duration": 25,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "backend-first-principles-rt-fanout-p03",
+      "kicker": "الفجوة",
+      "kicker_en": "The gap",
+      "title": "حاوية تسقط ثم تعود",
+      "title_en": "A container falls and returns",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": "list",
+      "narration": "في الفيديو مخطط صريح: نسخة تعمل، ثم تسقط الحاوية، فلا يوجد مشترك يستقبل ما يُنشر في تلك الفترة، ثم تعود نسخة بديلة وتبدأ الخدمة من جديد. وما نُشر في الفجوة لم يذهب إلى أحد، والأسوأ أن من كان متصلًا لم يعرف أنه فقد شيئًا.",
+      "duration": 25,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "backend-first-principles-rt-fanout-p04",
+      "kicker": "العلاج",
+      "kicker_en": "The fix",
+      "title": "تسلسل وموضع محفوظ",
+      "title_en": "A sequence and a stored position",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": "list",
+      "narration": "العلاج ليس في الوسيط بل في تصميم الرسائل: لكل حدث موضع في تسلسل، ويحفظ العميل آخر موضع رآه، وعند إعادة الاتصال يطلبه، فيُعاد إليه ما فاته من مخزن أو من سجل. وبهذا تصير الفجوة معروفة وقابلة للتغطية لا صامتة.",
+      "duration": 25,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "backend-first-principles-rt-fanout-p05",
+      "kicker": "إعادة الاتصال",
+      "kicker_en": "Reconnection",
+      "title": "انتظار متزايد وسقف",
+      "title_en": "Backoff with a ceiling",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": "list",
+      "narration": "إلى جانب التسلسل سياسة إعادة اتصال: انتظار متزايد بين المحاولات، وسقف للانتظار، وتوقّف عند خطأ دائم كصلاحية منتهية. من غاب عنه هذا حوّل انقطاعًا عند الخادم إلى عاصفة طلبات منه، فزاد الحمل في أسوأ لحظة.",
+      "duration": 25,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "backend-first-principles-rt-fanout-p06",
+      "kicker": "الحدّ",
+      "kicker_en": "The limit",
+      "title": "أساس لا خدمة جاهزة",
+      "title_en": "A foundation, not a service",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": "list",
+      "narration": "آخر ما يقوله الفيديو بصراحة: ما بُني في هذه الجلسة أساس يُفهم، لا خدمة جاهزة للإنتاج. الخدمة الحقيقية تحتاج تخزينًا للتسلسل، ومراقبة لعدد القنوات، وخطة لسقوط نسخة، واختبارًا لسلوك العميل عند الانقطاع.",
+      "duration": 25,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "takeaway",
+      "id": "backend-first-principles-rt-fanout-p07",
+      "eyebrow": "الخلاصة",
+      "eyebrow_en": "The takeaway",
+      "title": "التوزيع والفجوة",
+      "title_en": "Fan-out and the gap",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "انشر ولا تنتظر أحدًا",
+        "واحفظ موضع كل عميل",
+        "وأعد الاتصال بانتظار متزايد"
+      ],
+      "narration": "ما يبقى أن التوزيع يشتري التوسّع بثمن: الفقدان ممكن، ومن لم يحفظ موضعه لم يعرف أنه فقد. ومن صمّم التسلسل وسياسة إعادة الاتصال سلفًا، جعل الفجوة حادثة معروفة لا صمتًا في السجلات.",
+      "duration": 21,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "backend-first-principles-rt-fanout-p08",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "غاية الاختبار: منع الارتداد",
+      "title_en": "The point of a test: catching regressions",
+      "title_px": 56,
+      "byline": "الفيديو السابع والعشرون · غاية الاختبار: منع الارتداد",
+      "url": "/book/backend-first-principles/testing/index/",
+      "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+      "narration": "ينتهي فصل الزمن الحقيقي هنا. الفصل التالي ينتقل إلى الاختبار، ويبدأ من غايته الحقيقية: منع ما كان يعمل من أن يتوقف عن العمل.",
+      "duration": 17,
+      "reveal_at": "auto"
+    }
+  ]
+}

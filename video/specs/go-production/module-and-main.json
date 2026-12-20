@@ -1,0 +1,162 @@
+{
+ "id": "go-production/module-and-main",
+ "book": "go-production",
+ "title": "go.mod and main.go (ملف go.mod وملف main.go)",
+ "head_left": "Production grade Go from scratch (من الصفر إلى الإنتاج)",
+ "head_right": "Episode 6 · go.mod and main.go (الحلقة السادسة: ملف go.mod وملف main.go)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 8.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "Production grade Go from scratch",
+   "eyebrow_en": "",
+   "title": "ملف go.mod وملف main.go",
+   "title_en": "go.mod and main.go",
+   "title_px": 112,
+   "byline": "الحلقة السادسة · سبع وثلاثون حلقة",
+   "lede": "الحلقة السادسة: أول تشغيل، ثم الملفان اللذان يحيطان بكل مشروع Go.",
+   "stats": [
+    {
+     "value": "3",
+     "label": "أشياء في ملف الوحدة"
+    },
+    {
+     "value": "2",
+     "label": "فئتان للمشاريع"
+    },
+    {
+     "value": "3",
+     "label": "أجزاء في ملف الدخول"
+    }
+   ],
+   "id": "go-production-module-and-main-p01",
+   "reveal_at": "auto",
+   "narration": "الحلقة السادسة تبدأ بأصغر برنامج ممكن: ملف واحد يطبع تحية ويُشغَّل بأمر واحد. ثم تُفتح ما يحيط بهذا الملف: ملف الوحدة الذي يحمل اسم المشروع واعتمادياته، وملف الدخول الذي فيه الدالة التي يبدأ منها التنفيذ.",
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "section",
+   "kicker": "أول تشغيل",
+   "kicker_en": "First run",
+   "title": "سطر واحد",
+   "title_en": "One line",
+   "title_px": 104,
+   "items": [
+    "ملف فيه استدعاء للطباعة",
+    "يُشغَّل بأمر التشغيل المباشر",
+    "النتيجة قبل الشرح"
+   ],
+   "id": "go-production-module-and-main-p02",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "الدرس يبدأ بأصغر برنامج ممكن: ملف واحد فيه استدعاء للطباعة، ويُشغَّل بالأمر go run main.go. وقبل أن يُشرح أي شيء يُشغَّل البرنامج ليرى المشاهد النتيجة بعينه، ثم يُفتح ما يحيط به من ملفات، فيصبح للشرح موضع في الذهن."
+  },
+  {
+   "template": "section",
+   "kicker": "الوحدة",
+   "kicker_en": "The module",
+   "title": "ثلاثة أشياء في الملف",
+   "title_en": "Three things in go.mod",
+   "title_px": 88,
+   "items": [
+    "اسم الوحدة، وبالعُرف مسار الاستضافة",
+    "أقلّ إصدار لغة تحتاجه الشيفرة",
+    "الاعتماديات بأرقام إصداراتها"
+   ],
+   "id": "go-production-module-and-main-p03",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "ملف go.mod يحمل ثلاثة أشياء: اسم الوحدة، وبالعُرف يُسبق بمكان استضافة الشيفرة، وإصدار Go الأدنى الذي تحتاجه الشيفرة لا المثبَّت على جهازك، وقائمة الاعتماديات بأرقام إصداراتها الدقيقة. ويُولَّد الملف بالأمر go mod init، ولا يُحرَّر يدويًا في العادة."
+  },
+  {
+   "template": "section",
+   "kicker": "الفئتان",
+   "kicker_en": "Two kinds",
+   "title": "تنفيذي أم مكتبة",
+   "title_en": "Executable or library",
+   "title_px": 96,
+   "items": [
+    "تنفيذي: ما تشغّله أنت، كخادم",
+    "حزمة: ما يستورده غيرك",
+    "من يبني الباك-إند في الفئة الأولى"
+   ],
+   "id": "go-production-module-and-main-p04",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "كل مشروع Go يقع في واحدة من فئتين: برنامج تنفيذي تشغّله أنت مثل خادم باك-إند، أو حزمة يستوردها غيرك مثل حزم المكتبة القياسية. والقاعدة العملية أنّك تستورد الحزم وتشغّل البرامج، ومن يبني الباك-إند يعمل في الفئة الأولى دائمًا تقريبًا."
+  },
+  {
+   "template": "section",
+   "kicker": "التشريح",
+   "kicker_en": "The anatomy",
+   "title": "أجزاء ملف الدخول",
+   "title_en": "Parts of main.go",
+   "title_px": 96,
+   "items": [
+    "تصريح الحزمة، ولا استثناء",
+    "استيراد ما تحتاجه من الحزم",
+    "دالة البداية نقطة الدخول"
+   ],
+   "id": "go-production-module-and-main-p05",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "أما ملف الدخول فيبدأ بثلاثة أجزاء: تصريح الحزمة، وكل ملف ينتهي بـ go يبدأ به، والاسم main ليس اختياريًا في البرامج التنفيذية لأنه هو ما يُنتج ملفًا قابلًا للتشغيل. ثم الاستيراد، والحزم القياسية لا تُثبَّت، ثم دالة البداية التي يستدعيها نظام التشغيل."
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "Takeaway",
+   "title": "لماذا هذه البنية",
+   "title_en": "Why this layout",
+   "title_px": 96,
+   "items": [
+    "الوحدة تحمل الاسم والاعتماديات",
+    "الحزمة تجمع الشيفرة المترابطة",
+    "الطبقات تمنع الملف الواحد الذي لا يُقرأ"
+   ],
+   "id": "go-production-module-and-main-p06",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "الفصل بين الوحدة والحزمة والملف ليس شكليًا: الوحدة تحمل اسم المشروع واعتمادياته، والحزمة تجمع الشيفرة المترابطة، والملف يحمل جزءًا من حزمة. وحين يكبر المشروع تكون هذه الطبقات هي ما يمنع أن يصبح كل شيء ملفًا واحدًا لا يُقرأ ولا يُنقَّح."
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "البناء والحزم والدوال",
+   "title_en": "Build, Packages and Functions",
+   "title_px": 88,
+   "byline": "الحلقة السابعة من السلسلة",
+   "url": "/book/go-production/go/build-packages-functions",
+   "note": "Production grade Go from scratch — Sriniously (YouTube playlist) (المصدر لا يذكر ترخيصًا)",
+   "id": "go-production-module-and-main-p07",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18,
+   "narration": "فإن أردت أن تبني وتشغّل وتنظّم الشيفرة في حزم ودوال، فالحلقة التالية هي الخطوة التالية مباشرة."
+  }
+ ],
+ "provenance": {
+  "page": "content/go-production/go--module-and-main.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

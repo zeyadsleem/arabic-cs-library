@@ -1,0 +1,174 @@
+{
+ "id": "effective-go/interfaces-and-types",
+ "book": "effective-go",
+ "title": "Interfaces and other types (الواجهات وأنواع أخرى)",
+ "head_left": "Effective Go (دليل الكتابة الفعّالة)",
+ "head_right": "One lesson per section (درس لكل قسم)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 5.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "الفصل الحادي عشر · الواجهات وأنواع أخرى",
+   "eyebrow_en": "Chapter 11 · Interfaces and other types",
+   "title": "الواجهات وأنواع أخرى",
+   "title_en": "Interfaces and other types",
+   "title_px": 118,
+   "byline": "Effective Go · The Go Authors",
+   "lede": "الواجهة تصف سلوكًا لا حالة، واسمها مشتق من الفعل الذي تطلبه.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "عقد لكل سلوك"
+    },
+    {
+     "value": "0",
+     "label": "حقول في الواجهة"
+    }
+   ],
+   "id": "effective-go-interfaces-and-types-p01",
+   "reveal_at": "auto",
+   "narration": "قسم الواجهات يبدأ من تعريف عملي: الواجهة وسيلة لتحديد سلوك كائن، فإن كان هناك ما يستطيع عمل هذا فيمكن استعماله هنا. وقد رأينا أمثلة بسيطة، مثل طابعة مخصّصة بطريقة تُعيد نصًّا، ومكتبة تُخرج إلى أي شيء لديه طريقة كتابة."
+  },
+  {
+   "template": "section",
+   "kicker": "العقد",
+   "kicker_en": "The contract",
+   "title": "ما يستطيع أن يفعل",
+   "title_en": "What it can do",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "الواجهة تصف سلوكًا لا حالة",
+    "لا حقول ولا بيانات",
+    "ومن يملك الطريقة يُقبل"
+   ],
+   "id": "effective-go-interfaces-and-types-p02",
+   "reveal_at": "auto",
+   "narration": "الواجهة تصف سلوكًا لا حالة: مجموعة توقيعات طرائق، بلا حقول ولا بيانات. فمن يملك الطريقة بالتوقيع المطلوب يُحقّقها، ويصبح مقبولًا في كل موضع يطلب ذلك العقد، دون أن يعرف الموضع من هو ولا كيف ينفّذ ما وعد به."
+  },
+  {
+   "template": "section",
+   "kicker": "الاسم",
+   "kicker_en": "The name",
+   "title": "اسم من الفعل",
+   "title_en": "Named after the verb",
+   "title_px": 104,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "واجهة من دالة أو دالتين",
+    "الاسم مشتق من الدالة",
+    "والعرف يلحق لاحقة الفاعل"
+   ],
+   "id": "effective-go-interfaces-and-types-p03",
+   "reveal_at": "auto",
+   "narration": "الواجهات ذات الدالة أو الدالتين هي الشائعة في شيفرة اللغة، وتُسمّى عادةً باسم مشتقّ من الدالة التي تطلبها، بلاحقة تدلّ على الفاعل. وهذا العرف ليس تجميلًا: الاسم يقول ما يفعله النوع، فيُقرأ الموضع الذي يستقبل الواجهة بلا حاجة إلى فتح تعريفها."
+  },
+  {
+   "template": "section",
+   "kicker": "التعدد",
+   "kicker_en": "Several at once",
+   "title": "نوع واحد وواجهات كثيرة",
+   "title_en": "One type, many interfaces",
+   "title_px": 88,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "الترتيب والطباعة معًا",
+    "كل واجهة عقد مستقل",
+    "ولا تعارض بين العقود"
+   ],
+   "id": "effective-go-interfaces-and-types-p04",
+   "reveal_at": "auto",
+   "narration": "يمكن لنوع واحد أن ينفّذ عدة واجهات في الوقت نفسه: مجموعة يمكن ترتيبها بدوال الترتيب القياسية، ويمكن أن تكون لها دالة تنسيق مخصّصة أيضًا. وكل واجهة عقد مستقل، فلا يمنع تحقيق إحداها تحقيق الأخرى، ولا يزيد في تعريف النوع شيء غير الطرائق المطلوبة."
+  },
+  {
+   "template": "section",
+   "kicker": "التحويل",
+   "kicker_en": "Conversion",
+   "title": "من الواجهة إلى النوع",
+   "title_en": "From interface to type",
+   "title_px": 88,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "تأكيد النوع يستخرج الأصل",
+    "صيغة القيمتين لا تُوقف البرنامج",
+    "ومفاتيح النوع تفرّع على النوع"
+   ],
+   "id": "effective-go-interfaces-and-types-p05",
+   "reveal_at": "auto",
+   "narration": "حين تحمل قيمة في واجهة، تفقد المعلومة النوعية، فتحتاج إلى استخراجها. وصيغة القيمتين لا تُوقف البرنامج عند الفشل بل تُعيد قيمة منطقية، أما صيغة القيمة الواحدة فتُوقفه إن لم يكن النوع مطابقًا. ومفاتيح النوع تفرّع على النوع الديناميكي في حالات متعددة."
+  },
+  {
+   "template": "section",
+   "kicker": "الجنيسات",
+   "kicker_en": "Generics",
+   "title": "الواجهة أم معامل النوع",
+   "title_en": "Interface or type parameter",
+   "title_px": 88,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "الواجهة تفصل السلوك",
+    "معامل النوع يوحّد التنفيذ",
+    "وكلٌّ لا يصلح للآخر"
+   ],
+   "id": "effective-go-interfaces-and-types-p06",
+   "reveal_at": "auto",
+   "narration": "الواجهة تفصل السلوك وتسمح لكل نوع أن ينفّذه بطريقته، ومعامل النوع يوحّد التنفيذ حين يكون الجسم واحدًا والنوع مختلفًا. والخلط بينهما يُنتج إما واجهات تُجبر على تكرار شيفرة متطابقة، أو أجناسًا لا لزوم لها في مواضع يختلف فيها المنطق بين الأنواع."
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "Takeaway",
+   "title": "واجهة صغيرة",
+   "title_en": "Keep it small",
+   "title_px": 104,
+   "items": [
+    "دالة أو دالتان تكفي",
+    "تُعرَّف عند المستهلك",
+    "والصغيرة أسهل في التنفيذ"
+   ],
+   "id": "effective-go-interfaces-and-types-p07",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "الخلاصة أنّ الواجهة الصغيرة أقوى من الكبيرة: دالة أو دالتان تُعرَّف عند المستهلك لا عند المزوّد، فيصير من السهل على أي نوع أن يُحقّقها، وعلى الاختبار أن يستبدل تنفيذًا وهميًا. والواجهة الكبيرة تُجبر كل نوع على تنفيذ ما لا يحتاجه."
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "من الواجهات إلى المعرّف الفارغ",
+   "title_en": "From interfaces to the blank identifier",
+   "title_px": 80,
+   "byline": "Effective Go · The Go Authors",
+   "url": "https://go.dev/doc/effective_go",
+   "note": "Go الفعّالة — The Go Authors (CC BY 4.0) · الترجمة العربية · creativecommons.org/licenses/by/4.0",
+   "id": "effective-go-interfaces-and-types-p08",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18,
+   "narration": "فإن أردت أن ترى كيف تُهمل قيمة عن قصد بلا متغيّر وهمي، فالقسم التالي عن المعرّف الفارغ."
+  }
+ ],
+ "provenance": {
+  "page": "content/effective-go/interfaces-and-types--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

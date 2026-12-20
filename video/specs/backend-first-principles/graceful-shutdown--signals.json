@@ -1,0 +1,135 @@
+{
+  "id": "backend-first-principles/graceful-shutdown--signals",
+  "book": "backend-first-principles",
+  "title": "Signals: how the system asks a process to stop (الإشارات: كيف يطلب النظام من العملية أن تتوقّف)",
+  "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+  "head_right": "Chapter nineteen · Graceful shutdown (الفصل التاسع عشر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "content/backend-first-principles/graceful-shutdown--signals.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "backend-first-principles-gs-signals-p01",
+      "eyebrow": "الفصل التاسع عشر · التوقّف",
+      "eyebrow_en": "Chapter nineteen · Graceful shutdown",
+      "title": "حوار بلا كلمات",
+      "title_en": "A conversation without words",
+      "title_px": 88,
+      "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+      "lede": "النظام لا يكلّم تطبيقك بكلمات، بل بإشارات قصيرة متّفق عليها.",
+      "stats": "list",
+      "narration": "النظام والتطبيق لا يتحادثان بالكلام، بل بإشارات: رسائل قصيرة متّفق عليها في أنظمة يونكس، وهي التي تعمل عليها معظم الخوادم. والتطبيق يسجّل معالجات تنتظر هذه الإشارات وتتصرّف حين تصل، وكأنه يقول لنظام التشغيل: إن أردت إيقافي فأرسل هذه الرسالة بعينها.",
+      "duration": 27,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "backend-first-principles-gs-signals-p02",
+      "kicker": "الإنهاء",
+      "kicker_en": "Termination",
+      "title": "طلب مؤدّب لا أمر",
+      "title_en": "A polite request",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": "list",
+      "narration": "الإشارة الأولى تعني أنهِ عملك، وهي طلب مؤدّب لا أمر عنيف: كمن يربت على كتفك ويقول من فضلك أنهِ ما في يدك واذهب. ولأنها مؤدّبة تمنح تطبيقك نافذة زمنية يكمل فيها ما يعمل عليه، عشرات الطلبات أو مئاتها، ثم يخرج.",
+      "duration": 25,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "backend-first-principles-gs-signals-p03",
+      "kicker": "من يرسلها",
+      "kicker_en": "Who sends it",
+      "title": "أنظمة النشر",
+      "title_en": "Deployment systems",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": "list",
+      "narration": "هذه هي الإشارة التي تستخدمها أنظمة النشر ومديرو العمليات ومنصات التنسيق مثل كوبرنيتيس وسيستمد، لأنها الطريقة الصحيحة لإخراج تطبيق من الخدمة دون خسارة. ومن لا يعالجها يترك نظامه يقطع الطلبات التي كانت في الطريق.",
+      "duration": 25,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "backend-first-principles-gs-signals-p04",
+      "kicker": "المقاطعة",
+      "kicker_en": "Interrupt",
+      "title": "زر المطوّر",
+      "title_en": "The developer's button",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": "list",
+      "narration": "الإشارة الثانية هي المقاطعة، ومصدرها الأشهر ضغطك على مفتاح الإيقاف في الطرفية. هي إشارة يبدأها إنسان لا برنامج، ولهذا تراها في التطوير أكثر مما تراها في الإنتاج. والمهم أن تعالجها كما تعالج الأولى: النية واحدة في الحالتين، وهي إيقاف نظيف.",
+      "duration": 25,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "backend-first-principles-gs-signals-p05",
+      "kicker": "القتل",
+      "kicker_en": "Kill",
+      "title": "لا معالجة ولا مهلة",
+      "title_en": "No handling, no grace",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": "list",
+      "narration": "الإشارة الثالثة هي القتل، وهي مختلفة في جوهرها: لا يمكن التقاطها ولا تجاهلها، لن تُستدعى معالجتك، ولن تحصل على مهلة، وستتوقف العملية في اللحظة نفسها. وهي كنزع القابس من الحائط بدل الضغط على زر الإطفاء، ولهذا يوجد التوقّف اللطيف: من لا يحترم الإشارات المؤدّبة ينتهي به الأمر إلى القتل.",
+      "duration": 25,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "takeaway",
+      "id": "backend-first-principles-gs-signals-p06",
+      "eyebrow": "الخلاصة",
+      "eyebrow_en": "The takeaway",
+      "title": "ثلاث إشارات",
+      "title_en": "Three signals",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "الإنهاء: طلب مؤدّب بمهلة",
+        "المقاطعة: من يد المطوّر",
+        "القتل: بلا مهلة ولا تنظيف"
+      ],
+      "narration": "ما يبقى أن الفرق بين الإشارات ليس في النية بل في المساحة الممنوحة: واحدة تترك لك وقتًا لتُنهي، وواحدة يأتي بها إنسان، وواحدة لا تسألك أصلًا. والتوقّف اللطيف كله مبني على أن تعالج الأولى قبل أن تصلك الثالثة.",
+      "duration": 21,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "backend-first-principles-gs-signals-p07",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "أوقف الاستقبال أولًا ثم صرّف ما في الطريق",
+      "title_en": "Stop accepting, then drain what is in flight",
+      "title_px": 56,
+      "byline": "الفيديو التاسع عشر · أوقف الاستقبال أولًا ثم صرّف ما في الطريق",
+      "url": "/book/backend-first-principles/graceful-shutdown/draining/",
+      "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+      "narration": "معرفة الإشارة نصف الطريق. النصف الآخر ما تفعله بعدها: أن تتوقف عن قبول طلبات جديدة، ثم تُكمل ما في يدك. الدرس التالي يفصّل هذا الترتيب.",
+      "duration": 17,
+      "reveal_at": "auto"
+    }
+  ]
+}

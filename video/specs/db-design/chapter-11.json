@@ -1,0 +1,212 @@
+{
+ "id": "db-design/chapter-11",
+ "book": "db-design",
+ "title": "Functional Dependencies (الاعتماديات الوظيفية)",
+ "head_left": "Database Design (تصميم قواعد البيانات)",
+ "head_right": "Chapter 11 · Functional Dependencies (الفصل الحادي عشر: الاعتماديات الوظيفية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 8.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "الفصل الحادي عشر",
+   "eyebrow_en": "Chapter 11",
+   "title": "الاعتماديات الوظيفية",
+   "title_en": "Functional Dependencies",
+   "title_px": 104,
+   "byline": "Database Design · Adrienne Watt & Nelson Eng",
+   "lede": "محدِّد وتابع، وثلاث بديهيات تُستنتج بها بقية الاعتماديات.",
+   "stats": [
+    {
+     "value": "3",
+     "label": "بديهيات أساسية"
+    },
+    {
+     "value": "2",
+     "label": "قاعدتان مشتقتان"
+    }
+   ],
+   "id": "db-design-chapter-11-p01",
+   "reveal_at": "auto",
+   "narration": "الفصل الحادي عشر يعطي أداة تحليل لا وصفًا: الاعتمادية الوظيفية علاقة بين سمتين، وبديهيات الاستدلال تسمح بأن تُستنتج كل الاعتماديات المخفيّة في جدول من عدد قليل منها. وبهذا تصير إعادة التصميم عملية مُبرهنة لا ذوقًا.",
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "section",
+   "kicker": "التعريف",
+   "kicker_en": "Definition",
+   "title": "محدِّد وتابع",
+   "title_en": "Determinant and dependent",
+   "title_px": 104,
+   "items": [
+    "الجانب الأيسر هو المحدِّد",
+    "والجانب الأيمن هو التابع",
+    "والعلاقة بين السمات لا القيم"
+   ],
+   "id": "db-design-chapter-11-p02",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "الاعتمادية الدالية تُكتب بسهم بين مجموعتين من السمات: الجانب الأيسر محدِّد والجانب الأيمن تابع. ومعناها أنّ قيمة الطرف الأيسر تحدّد قيمة الطرف الأيمن وحده، فلا يمكن أن يحمل صفّان القيمة نفسها في المحدِّد ويختلفا في التابع. وهي علاقة بين السمات في كل الحالات، لا بين صفّين بعينهما."
+  },
+  {
+   "template": "section",
+   "kicker": "المفتاح",
+   "kicker_en": "The key",
+   "title": "المفتاح يحدّد كل شيء",
+   "title_en": "The key determines all",
+   "title_px": 88,
+   "items": [
+    "المفتاح الأساسي محدِّد لكل سمة",
+    "والسمات غير المفتاحية تابعة له",
+    "ومن هنا يُقرأ التصميم"
+   ],
+   "id": "db-design-chapter-11-p03",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "أشهر اعتمادية في أي جدول أن المفتاح الأساسي يحدّد كل سمة غير مفتاحية فيه. وقراءة الجدول بهذه الصيغة تكشف ما هو زائد: سمة يحدّدها شيء غير المفتاح تُخزَّن في مكان لا يخصّها، وهذا هو المدخل إلى إعادة التصميم بلا تخمين."
+  },
+  {
+   "template": "section",
+   "kicker": "الانعكاس",
+   "kicker_en": "Reflexivity",
+   "title": "بديهية الانعكاس",
+   "title_en": "The axiom of reflexivity",
+   "title_px": 96,
+   "items": [
+    "المجموعة تحدّد جزأها",
+    "بلا معلومة جديدة",
+    "وأول البديهيات وأبسطها"
+   ],
+   "id": "db-design-chapter-11-p04",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "بديهية الانعكاس تقول إنّ مجموعة السمات تحدّد أي جزء منها، وهي بديهية واضحة لا تعطي معلومة جديدة عن البيانات. وقيمتها أنها تُكمل نظام الاستدلال: تُستخدم في البراهين لتحويل الطرفين إلى مجموعات قابلة للمقارنة، ولها شكلها الخاص في قواعد الاستنتاج."
+  },
+  {
+   "template": "section",
+   "kicker": "التوسعة",
+   "kicker_en": "Augmentation",
+   "title": "بديهية التوسعة",
+   "title_en": "The axiom of augmentation",
+   "title_px": 96,
+   "items": [
+    "إضافة السمة نفسها للطرفين",
+    "تحفظ الاعتمادية",
+    "ولا تُنشئ اعتمادية جديدة"
+   ],
+   "id": "db-design-chapter-11-p05",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "بديهية التوسعة تقول إنه إذا كانت سمة تحدّد أخرى، فإضافة السمة نفسها إلى الطرفين تحفظ الاعتمادية. وهي أداة عملية في البراهين، لكنها لا تخلق معلومة: ما تضيفه إلى الطرفين يبقى على الجانبين معًا، فلا يُقرأ منها أن الاعتمادية صارت أقوى."
+  },
+  {
+   "template": "section",
+   "kicker": "التعدّي",
+   "kicker_en": "Transitivity",
+   "title": "بديهية التعدّي",
+   "title_en": "The axiom of transitivity",
+   "title_px": 96,
+   "items": [
+    "أ يحدّد ب، وب يحدّد ج",
+    "فأ يحدّد ج",
+    "وأكثر البديهيات استعمالًا"
+   ],
+   "id": "db-design-chapter-11-p06",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "بديهية التعدّي هي الأكثر استعمالًا: إذا كان أ يحدّد ب، وب يحدّد ج، فأ يحدّد ج. وهي أيضًا مصدر التكرار الخفي، لأن سمة تحدّد سمة أخرى غير المفتاح تعني أن الجدول يحمل اعتمادية عابرة، وتلك الاعتمادية العابرة هي ما يُفكَّك عند إعادة التصميم."
+  },
+  {
+   "template": "section",
+   "kicker": "الاتحاد والتفكيك",
+   "kicker_en": "Union and decomposition",
+   "title": "ضمّ وفكّ",
+   "title_en": "Join and split",
+   "title_px": 104,
+   "items": [
+    "اتحاد الاعتماديات على المحدِّد نفسه",
+    "وتفكيك التابع إلى أجزائه",
+    "والاثنان يبسّطان التحليل"
+   ],
+   "id": "db-design-chapter-11-p07",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "قاعدتان مشتقتان تُبسّطان التحليل: الاتحاد يجمع الاعتماديات التي لها المحدِّد نفسه في اعتمادية واحدة بطرف أيمن أكبر، والتفكيك يفصل الطرف الأيمن إلى سمات منفردة. والاثنان لا يغيّران المعنى، لكنهما يجعلان مجموعة الاعتماديات أسهل في القراءة والمقارنة."
+  },
+  {
+   "template": "section",
+   "kicker": "المخطط",
+   "kicker_en": "The diagram",
+   "title": "مخطط الاعتماديات",
+   "title_en": "The dependency diagram",
+   "title_px": 96,
+   "items": [
+    "الاعتماديات تُرسم سهامًا",
+    "فترى التكرار قبل الكتابة",
+    "والتفكيك يُقرأ من الرسم"
+   ],
+   "id": "db-design-chapter-11-p08",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "مخطط الاعتماديات يرسم السمات عقدًا والسهام اعتماديات، فترى بعينك أي سمة تعتمد على أيّها، وأين توجد اعتمادية عابرة. وفائدته أنه يُظهر التكرار قبل أن يُكتب جدول واحد، فتصبح إعادة التصميم قرارًا مرئيًا لا اكتشافًا متأخرًا عند أول تعارض في البيانات."
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "Takeaway",
+   "title": "بديهيات تُغني",
+   "title_en": "Axioms that carry the work",
+   "title_px": 96,
+   "items": [
+    "ثلاث بديهيات أساسية",
+    "وقاعدتان مشتقتان",
+    "ومنها تُستنتج كل اعتمادية"
+   ],
+   "id": "db-design-chapter-11-p09",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "الخلاصة أنّ عددًا صغيرًا من البديهيات يكفي: الانعكاس والتوسعة والتعدّي، ومعهما الاتحاد والتفكيك. ومنها تُستنتج كل الاعتماديات التي يحملها الجدول، فيصير السؤال عن التصميم سؤالًا عن الاستنتاج لا عن الإحساس، وهذا هو ما يجعل التحليل قابلًا للمراجعة."
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التطبيع",
+   "title_en": "Normalization",
+   "title_px": 104,
+   "byline": "التطبيع",
+   "url": "/book/db-design/chapter-12/index/",
+   "note": "Database Design — 2nd Edition — Adrienne Watt & Nelson Eng (CC BY 4.0) · ⁦creativecommons.org/licenses/by/4.0⁩",
+   "id": "db-design-chapter-11-closing",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18,
+   "narration": "فإن أردت أن ترى كيف تُستعمل هذه الاعتماديات لترتيب الجداول في صيغ التطبيع، فالفصل التالي عن التطبيع."
+  }
+ ],
+ "provenance": {
+  "page": "content/db-design/chapter-11--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

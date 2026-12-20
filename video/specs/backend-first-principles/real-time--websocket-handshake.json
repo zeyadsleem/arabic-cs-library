@@ -1,0 +1,135 @@
+{
+  "id": "backend-first-principles/real-time--websocket-handshake",
+  "book": "backend-first-principles",
+  "title": "WebSocket: an HTTP upgrade (قناة ذات اتجاهين: مصافحة الويب سوكيت)",
+  "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+  "head_right": "Chapter twenty-six · Real time (الفصل السادس والعشرون)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "content/backend-first-principles/real-time--websocket-handshake.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "backend-first-principles-rt-ws-p01",
+      "eyebrow": "الفصل السادس والعشرون · الزمن الحقيقي",
+      "eyebrow_en": "Chapter twenty-six · Real time",
+      "title": "قناة تبدأ كطلب عادي",
+      "title_en": "A channel that starts as a request",
+      "title_px": 88,
+      "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+      "lede": "نفس المنفذ ونفس المصادقة، ثم قناة لا تُغلق بعد كل رسالة.",
+      "stats": "list",
+      "narration": "القناة ذات الاتجاهين لا تبدأ بشيء غريب: يرسل العميل طلبًا عاديًّا فيه ترقيات تطلب تحويل الاتصال، فإن قبل الخادم تحوّل الاتصال نفسه من طلب وجواب إلى قناة مفتوحة. ولهذا تعمل على المنفذ نفسه والوسائط نفسها والمصادقة التي بنيتها للنقل العادي.",
+      "duration": 27,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "backend-first-principles-rt-ws-p02",
+      "kicker": "المصافحة",
+      "kicker_en": "The handshake",
+      "title": "ترقية لا اختراع",
+      "title_en": "An upgrade, not an invention",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": "list",
+      "narration": "الطلب يحمل رأس ترقية يطلب تحويل الاتصال، والخادم يجيب برمز تحويل إن قبله. وما بعد ذلك ليس طلبًا ولا استجابة، بل اتصال قائم يُرسل فيه الطرفان متى شاءا، بلا رؤوس تُعاد في كل رسالة.",
+      "duration": 25,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "backend-first-principles-rt-ws-p03",
+      "kicker": "الإطارات",
+      "kicker_en": "Frames",
+      "title": "رسائل صغيرة بحمل زائد ضئيل",
+      "title_en": "Small messages, tiny overhead",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": "list",
+      "narration": "بعد التحويل لا تُرسل رؤوس ولا رسائل نصّية كاملة، بل إطارات صغيرة تحمل اتجاهها ونوعها وطولها. والإطار يمكن أن يحمل نصًّا أو بايتات، ويمكن أن يكون إشارة تحكّم لا بيانات. ولهذا يكون الحمل الزائد لكل رسالة صغيرًا جدًّا مقارنة بطلب جديد.",
+      "duration": 25,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "backend-first-principles-rt-ws-p04",
+      "kicker": "الاتجاهان",
+      "kicker_en": "Both directions",
+      "title": "محادثة لا استجابة",
+      "title_en": "A conversation, not a response",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": "list",
+      "narration": "في القناة المفتوحة يستطيع الطرفان أن يرسلا دون أن ينتظر أحدهما الآخر، وهذا هو الفرق الحقيقي عن البثّ أحادي الاتجاه: الخادم لا يجيب طلبًا، بل يشارك في محادثة. ولهذا تصلح للتفاعل اللحظي، حيث يتحرّك مؤشر أو يُكتب حرف.",
+      "duration": 25,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "backend-first-principles-rt-ws-p05",
+      "kicker": "الثمن",
+      "kicker_en": "The price",
+      "title": "حالة لكل قناة",
+      "title_en": "State per connection",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": "list",
+      "narration": "الثمن أن كل قناة مفتوحة تحمل حالة: من المتصل، وأي غرفة، وماذا أُرسل إليه. وهذه الحالة تعيش على نسخة واحدة من خدمتك، فتصير القناة نفسها التزامًا على الخادم، ويصير عددها هو ما يحكم على تصميمك كله.",
+      "duration": 25,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "takeaway",
+      "id": "backend-first-principles-rt-ws-p06",
+      "eyebrow": "الخلاصة",
+      "eyebrow_en": "The takeaway",
+      "title": "قناة مفتوحة",
+      "title_en": "An open channel",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "المصافحة طلب عادي",
+        "بعدها إطارات لا رؤوس",
+        "والاتجاهان في وقت واحد"
+      ],
+      "narration": "ما يبقى أن القناة المفتوحة أرخص في الحمل الزائد وأغلى في الالتزام: كل رسالة تكلفتها صغيرة، وكل قناة مفتوحة تُثقل الخادم بحالتها. ومن عرف هذا اختار بينها وبين البثّ بحسب ما يحتاجه فعلًا.",
+      "duration": 21,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "backend-first-principles-rt-ws-p07",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "حدود الاتصالات المفتوحة",
+      "title_en": "Frames, ping/pong and the limits of one machine",
+      "title_px": 56,
+      "byline": "الفيديو السادس والعشرون · حدود الاتصالات المفتوحة",
+      "url": "/book/backend-first-principles/real-time/connection-limits/",
+      "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+      "narration": "يبقى سؤال العدد: كم قناة تستطيع آلة واحدة أن تحمل؟ الدرس التالي يحسب الكلفة الثابتة لكل اتصال، ويبيّن أين تنتهي حدود الآلة الواحدة.",
+      "duration": 17,
+      "reveal_at": "auto"
+    }
+  ]
+}

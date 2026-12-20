@@ -1,0 +1,135 @@
+{
+  "id": "backend-first-principles/object-storage-part-2--browser-uploads",
+  "book": "backend-first-principles",
+  "title": "Uploading straight from the browser (رفع الملفات الكبيرة من المتصفّح)",
+  "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+  "head_right": "Chapter twenty-five · Object storage, part two (الفصل الخامس والعشرون)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "content/backend-first-principles/object-storage-part-2--browser-uploads.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "backend-first-principles-osp2-browser-p01",
+      "eyebrow": "الفصل الخامس والعشرون · تخزين الكائنات، الجزء الثاني",
+      "eyebrow_en": "Chapter twenty-five · Object storage, part two",
+      "title": "الملف يمرّ من المتصفّح لا من خادمك",
+      "title_en": "The file goes from the browser, not your server",
+      "title_px": 88,
+      "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+      "lede": "خمسة أجزاء تُرفع معًا، وخادمك لا يرى بايتًا واحدًا.",
+      "stats": "list",
+      "narration": "الملف الكبير لا يُرفع ككتلة واحدة، بل يُقسّم إلى أجزاء تُرفع بالتوازي. وفي الفيديو مثال عملي: خمسة أجزاء في وقت واحد، ويستطيع المتصفّح أن يستأنف الجزء الذي انقطع بدل أن يعيد الملف من أوله. وخادمك في هذا كله لا يرى بايتًا واحدًا.",
+      "duration": 27,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "backend-first-principles-osp2-browser-p02",
+      "kicker": "المكسب",
+      "kicker_en": "The gain",
+      "title": "زمن أقل وإعادة محاولة أصغر",
+      "title_en": "Less time, smaller retries",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": "list",
+      "narration": "الرفع المتوازي يقلّل الزمن كثيرًا، لأن الشبكة تستطيع أن تحمل عدة أجزاء في الوقت نفسه، ولأن إعادة المحاولة تصير على جزء واحد لا على الملف كله. ولهذا يختلف سلوك الملف الكبير عن الصورة الصغيرة، ويستحق مسارًا آخر في التصميم.",
+      "duration": 25,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "backend-first-principles-osp2-browser-p03",
+      "kicker": "الدور",
+      "kicker_en": "The role",
+      "title": "ماذا يفعل خادمك بعد الرفع",
+      "title_en": "What your server does after the upload",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": "list",
+      "narration": "المتصفّح يرفع الأجزاء مباشرة إلى الحاوية، وخادمك لا يرى بايتات، لكنه يفعل ثلاثة أشياء بعد أن ينتهي المتصفّح: يُعلن اكتمال الرفع المتعدّد، ثم يتحقّق من الكائن، ثم يقلب الصفّ في قاعدة البيانات. وبهذا يبقى الخادم حكمًا لا ناقلًا.",
+      "duration": 25,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "backend-first-principles-osp2-browser-p04",
+      "kicker": "التحقّق",
+      "kicker_en": "Verification",
+      "title": "لا تثق بما يقوله المتصفّح",
+      "title_en": "Do not trust what the browser says",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": "list",
+      "narration": "الخطوة الوسطى هي المهمة: التحقّق من الكائن بطلب رؤوس يعيد الحجم ونوع المحتوى، لأن ما يقوله المتصفّح ليس دليلًا. فإن اختلف الحجم عمّا سمحت به رفضت الصفّ ولم تعرضه، وبهذا لا يصل إلى المستخدم ملف بحجم غير متوقّع.",
+      "duration": 25,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "backend-first-principles-osp2-browser-p05",
+      "kicker": "الحالة",
+      "kicker_en": "The state",
+      "title": "الصفّ هو الحقيقة",
+      "title_en": "The row is the truth",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": "list",
+      "narration": "الصفّ يحمل معرّف الرفع والمفتاح والحالة، وهذه الحالة هي التي تجعل النظام صادقًا مع نفسه: ما لم يُقلب الصفّ فالكائن موجود لكنه غير معتمد، ولا يعرضه أي مسار للمستخدم. وللحالة فائدة عند التنظيف أيضًا: الصفوف المعلّقة القديمة تعني أجزاءً متروكة، فيمكن حذفها بدل أن تتراكم وتُحسب عليك في الفاتورة.",
+      "duration": 25,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "takeaway",
+      "id": "backend-first-principles-osp2-browser-p06",
+      "eyebrow": "الخلاصة",
+      "eyebrow_en": "The takeaway",
+      "title": "الرفع من المتصفّح",
+      "title_en": "Uploading from the browser",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "أجزاء متوازية تُستأنف",
+        "خادمك يعلن ويتحقّق ويقلب",
+        "والصفّ يحمل الحقيقة"
+      ],
+      "narration": "ما يبقى أن الرفع المباشر ينقل عبء البيانات إلى التخزين، ويترك لخادمك الحكم: إعلان الاكتمال، والتحقّق من الحجم والنوع، وقلب الحالة. ومن تخطّى خطوة التحقّق قبل ما يقوله العميل، قبل ملفات لا يعرف حجمها.",
+      "duration": 21,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "backend-first-principles-osp2-browser-p07",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "التنزيل: من يوقّع ومن يخدم",
+      "title_en": "Downloads, CDN and signed URLs",
+      "title_px": 56,
+      "byline": "القسم التالي · التنزيل: من يوقّع ومن يخدم",
+      "url": "/book/backend-first-principles/object-storage-part-2/downloads-and-cdn/",
+      "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+      "narration": "يبقى الاتجاه الآخر: كيف يخرج الملف إلى المستخدم، ومن يوقّع الرابط، ومن يخدمه. الدرس التالي يعرض التنزيل وشبكات التوصيل والروابط الموقّعة.",
+      "duration": 17,
+      "reveal_at": "auto"
+    }
+  ]
+}

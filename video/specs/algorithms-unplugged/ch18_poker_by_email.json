@@ -1,0 +1,148 @@
+{
+  "id": "algorithms-unplugged/ch18_poker_by_email",
+  "book": "algorithms-unplugged",
+  "title": "Playing Poker by Email (لعب البوكر بالبريد الإلكتروني)",
+  "head_left": "Algorithms Unplugged (الخوارزميات بدون حاسوب)",
+  "head_right": "Chapter eighteen (الفصل الثامن عشر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 9.0
+  },
+  "provenance": {
+    "page": "content/algorithms-unplugged/ch18_poker_by_email--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "algorithms-unplugged-ch18-p01",
+      "eyebrow": "الفصل الثامن عشر · الحساب والتشفير",
+      "eyebrow_en": "Chapter eighteen · Computing and cryptography",
+      "title": "لعب البوكر بالبريد الإلكتروني",
+      "title_en": "Playing Poker by Email",
+      "title_px": 116,
+      "byline": "Detlef Sieling",
+      "lede": "أوراق تُخلط بين لاعبين لا يلتقيان، ولا موزّع يثقان به.",
+      "stats": "list",
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "البوكر على الإنترنت عادةً يمرّ بموزّع تثق به. الفصل يبيّن كيف يلعب لاعبون متباعدون بلا موزّع، فيخلطون ويوزّعون بأنفسهم، ويكشفون الغش، وكل ذلك عبر البريد وحده، وكل لاعب يمسك أوراقه وحده ويثبت عدالته."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch18-p02",
+      "kicker": "المشكلة",
+      "kicker_en": "The problem",
+      "title": "من يخلط ولا يرى",
+      "title_en": "The one who shuffles must not see",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "من يخلط الأوراق ويوزّعها يجب ألا يعرف ما يوزّع، وألا يوزّع ورقة مرتين، وأن يستطيع الجميع كشف غشّه. وهذه شروط متناقضة ظاهريًّا: كيف يوزّع من لا يعرف ما في يده؟ وهذا ما يُحلّ بالمظاريف."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch18-p03",
+      "kicker": "المظاريف",
+      "kicker_en": "The envelopes",
+      "title": "ورقة في مظروف موقّع",
+      "title_en": "A card in a signed envelope",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الحل بالبريد العادي: يضع بوب كل ورقة في مظروف ويوقّع عليه، ثم يخلط المظاريف ويرسلها. أليس لا تميّز محتواها، فتختار خمسة لنفسها وخمسة لبوب اختيارًا عشوائيًّا حقًّا، ولا تعرف أليس ما اختارت إلا في النهاية."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch18-p04",
+      "kicker": "الغش",
+      "kicker_en": "Cheating",
+      "title": "التوقيع يكشف العبث",
+      "title_en": "The signature exposes tampering",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "لو فتحت أليس مظاريف أخرى لتحصل على أوراق أكثر، لم يكن بوسع أحد منعها، لكنها تحتفظ بباقي المظاريف الموقّعة، فإن أعادت ورقة أو بدّلت مظروفًا ظهر التوقيع. وهكذا يصير الغش قابلًا للكشف لا مستحيلًا."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch18-p05",
+      "kicker": "عبر البريد",
+      "kicker_en": "Over email",
+      "title": "مظروف إلكتروني",
+      "title_en": "An electronic envelope",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "عبر البريد الإلكتروني يصير المظروف دالة أحادية الاتجاه: تُخفي الورقة وتُلزم صاحبها بها، ولا يستطيع أحد فتحها. والمفتاح يبقى عند من كتبها، ولا يُكشف إلا عند نهاية اللعبة، ولا يعود بالإمكان تغيير ما خفي."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch18-p06",
+      "kicker": "الكشف",
+      "kicker_en": "The showdown",
+      "title": "أعلن المفاتيح وتحقّق",
+      "title_en": "Reveal the keys and check",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "عند كشف الأوراق يُعلن كل لاعب مفاتيح مظاريفه، فيتحقق الآخرون من أن كل مظروف يحمل الورقة التي ادّعاها، وأن الأوراق لم تتكرر. فما بُني على الالتزام يصير قابلًا للفحص في النهاية، فإن غشّ أحدهم ظهر ذلك."
+    },
+    {
+      "template": "takeaway",
+      "id": "algorithms-unplugged-ch18-p07",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "ما يبقى",
+      "title_en": "What stays",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": "list",
+      "note": "بقية الفصل: المزايدة والاستبدال، والمظاريف الإلكترونية بالتفصيل، والتحقق من الغش.",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "الدرس أوسع من البوكر: يمكن أن تتعامل مع خصم لا تثق به إذا جعلت كل خطوة ملزِمة وقابلة للفحص لاحقًا، بلا حاجة إلى حكم بينكما."
+    },
+    {
+      "template": "closing",
+      "id": "algorithms-unplugged-ch18-p08",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "البصمات",
+      "title_en": "Fingerprinting",
+      "title_px": 96,
+      "byline": "القسم التالي · البصمات",
+      "url": "/book/algorithms-unplugged/ch19_fingerprinting/index/",
+      "note": "Algorithms Unplugged — Berthold Vöcking, Helmut Alt, Martin Dietzfelbinger, Rüdiger Reischuk, Christian Scheideler, Heribert Vollmer, Dorothea Wagner (editors)",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "من الأوراق إلى النصوص: الفصل التالي يسأل كيف يتحقق شخصان من تطابق نصّين طويلين عبر الهاتف، بأقل كلمات ممكنة، ومن غير أن يقرأ أحدهما الآخر."
+    }
+  ]
+}

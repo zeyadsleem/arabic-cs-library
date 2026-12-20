@@ -1,0 +1,148 @@
+{
+  "id": "algorithms-unplugged/ch21_codes",
+  "book": "algorithms-unplugged",
+  "title": "Codes – Protecting Data Against Errors and Loss (الشيفرات — حماية البيانات من الأخطاء والفقد)",
+  "head_left": "Algorithms Unplugged (الخوارزميات بدون حاسوب)",
+  "head_right": "Chapter twenty-one (الفصل الحادي والعشرون)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 9.0
+  },
+  "provenance": {
+    "page": "content/algorithms-unplugged/ch21_codes--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "algorithms-unplugged-ch21-p01",
+      "eyebrow": "الفصل الحادي والعشرون · الحساب والتشفير",
+      "eyebrow_en": "Chapter twenty-one · Computing and cryptography",
+      "title": "الشيفرات",
+      "title_en": "Codes",
+      "title_px": 116,
+      "byline": "Michael Mitzenmacher",
+      "lede": "رقم هاتف بخطّ مشوّش، ورقم واحد لا تُقرأ: كيف نحمي البيانات من الخطأ؟",
+      "stats": "list",
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "رقم هاتف مكتوب بخطّ مشوّش، ورقم واحد صار علامة استفهام. الفصل يعرض الشيفرات: طرق تضيف بتات إلى البيانات ليكتشف القارئ الخطأ ويصلحه، أو يستعيد ما فُقد، بلا إعادة إرسال، ولا يُعيد المرسل إرسال شيء."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch21-p02",
+      "kicker": "المسألة",
+      "kicker_en": "The problem",
+      "title": "خطأ وفقد",
+      "title_en": "Errors and erasures",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الخطأ أن يُقرأ الرقم خطأً، والفقد أن يضيع الرقم كليًّا. والاثنان يحدثان في كل قناة: قرص مخدوش، وشبكة تُسقط حزمًا، وهواء يحمل إشارة ضعيفة. والسؤال كيف نتحقق ونصلح بلا مرسل يُعيد الإرسال."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch21-p03",
+      "kicker": "أبسط حل",
+      "kicker_en": "The simplest fix",
+      "title": "أعِد كل شيء مرتين",
+      "title_en": "Repeat everything twice",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "أبسط طريقة أن يُكرَّر كل شيء مرتين أو ثلاثًا، فإذا اختلفت النسخ عُرف الخطأ. وهي تعمل، لكنها تكلّف ضعف البيانات أو ثلاثة أضعافها، وهذا ثمن كبير حين تكون البيانات ضخمة والقناة سريعة."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch21-p04",
+      "kicker": "بتّ التحقق",
+      "kicker_en": "The check bit",
+      "title": "رقم زائد يكشف الخطأ",
+      "title_en": "An extra digit that exposes the error",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الحل الأذكى بتّ إضافي يُحسب من البتات الأخرى: مجموعهن معًا يخضع لقاعدة، فإن تغيّر بتّ واحد خرج المجموع عن القاعدة، فكُشف الخطأ. وهذا ما يفعله رقم التحقق في أرقام الحسابات ورقم الهوية."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch21-p05",
+      "kicker": "الإصلاح",
+      "kicker_en": "Correction",
+      "title": "ليس الكشف فقط",
+      "title_en": "Not only detection",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الكشف خطوة أولى، والإصلاح خطوة أبعد: بتات كثيرة محسوبة بذكاء تسمح بتحديد موضع الخطأ وتصحيحه بلا سؤال. وفي حالة الفقد، حيث يُعرف موضع الضياع ولا تُعرف قيمته، يكفي أقل من ذلك، وهذا ما يسمّى تصحيح الخطأ."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch21-p06",
+      "kicker": "الشبكة",
+      "kicker_en": "The network",
+      "title": "الشيفرة تزيد السعة",
+      "title_en": "Codes that raise capacity",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الأحدث في هذا المجال أن الشيفرات لا تحمي فقط، بل تزيد سعة الشبكة: بإعادة تشفير ما يصل عند العقد الوسطى، بدل تمريره كما هو، تُوفَّر حزم ويصل ما يطلبه المستقبل أسرع، وهذا ما يُسمّى ترميز الشبكات."
+    },
+    {
+      "template": "takeaway",
+      "id": "algorithms-unplugged-ch21-p07",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "ما يبقى",
+      "title_en": "What stays",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": "list",
+      "note": "بقية الفصل: شيفرات التكرار، وبتّ التحقق، وترميز الشبكات.",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "الشيفرة ليست تكرارًا أعمى، بل إضافة محسوبة: كل بتّ زائد يحمل معلومة عن البتات الأخرى، ولهذا يستطيع القارئ أن يعرف ما لم يصله صحيحًا."
+    },
+    {
+      "template": "closing",
+      "id": "algorithms-unplugged-ch21-p08",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الجزء الثالث: التخطيط والتنسيق والمحاكاة",
+      "title_en": "Part III: Planning, Coordination and Simulation",
+      "title_px": 96,
+      "byline": "القسم التالي · الجزء الثالث: التخطيط والتنسيق والمحاكاة",
+      "url": "/book/algorithms-unplugged/part3/index/",
+      "note": "Algorithms Unplugged — Berthold Vöcking, Helmut Alt, Martin Dietzfelbinger, Rüdiger Reischuk, Christian Scheideler, Heribert Vollmer, Dorothea Wagner (editors)",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "بهذا ينتهي الجزء الثاني. الجزء الثالث ينتقل إلى التخطيط والتنسيق: ألعاب استراتيجية، وبثّ، وانتخابات، وأعداد عشوائية، وجدولة دوريات، ومحاكاة فيزيائية."
+    }
+  ]
+}

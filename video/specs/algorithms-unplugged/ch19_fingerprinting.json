@@ -1,0 +1,148 @@
+{
+  "id": "algorithms-unplugged/ch19_fingerprinting",
+  "book": "algorithms-unplugged",
+  "title": "Fingerprinting (البصمات)",
+  "head_left": "Algorithms Unplugged (الخوارزميات بدون حاسوب)",
+  "head_right": "Chapter nineteen (الفصل التاسع عشر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 9.0
+  },
+  "provenance": {
+    "page": "content/algorithms-unplugged/ch19_fingerprinting--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "algorithms-unplugged-ch19-p01",
+      "eyebrow": "الفصل التاسع عشر · الحساب والتشفير",
+      "eyebrow_en": "Chapter nineteen · Computing and cryptography",
+      "title": "البصمات",
+      "title_en": "Fingerprinting",
+      "title_px": 116,
+      "byline": "Martin Dietzfelbinger",
+      "lede": "نصّان من خمسين مليون محرف، وهاتف واحد: هل هما متطابقان؟",
+      "stats": "list",
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "أليس في أستراليا وبوب في بريطانيا، وكلاهما اشترى الموسوعة نفسها، ويريدان أن يعرفا هل النصّان متطابقان محرفًا بمحرف. قراءة النصّ كله عبر الهاتف تكلّف شهرين، والفصل يعرض طريقًا أقصر بكثير، ويُقارَن عددان صغيران لا نصّان."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch19-p02",
+      "kicker": "المسألة",
+      "kicker_en": "The problem",
+      "title": "مقارنة بلا قراءة",
+      "title_en": "Comparing without reading",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الموسوعة اثنا عشر مجلدًا، نحو ثمانية عشر ألف صفحة، أي خمسون مليون محرف. ولو قرأتها أليس بسرعة صفحة كل خمس دقائق، لبقي الهاتف مشغولًا أكثر من ستين يومًا، وهذا ما لا يحتمله أحد."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch19-p03",
+      "kicker": "الفكرة",
+      "kicker_en": "The idea",
+      "title": "بصمة بدل النصّ",
+      "title_en": "A fingerprint instead of the text",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الفكرة أن يلخّص كل طرف نصّه في عدد صغير، ثم يقارن الطرفان العددين لا النصوص. وإن اختلف النصّان فالعددان يختلفان غالبًا، وإن اتفقا فالاحتمال كبير أن النصّين متطابقان، أو أن الخطأ لم يُرصد."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch19-p04",
+      "kicker": "الحساب",
+      "kicker_en": "The arithmetic",
+      "title": "أوزان عشوائية وحساب معياري",
+      "title_en": "Random weights and modular arithmetic",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "تُبنى البصمة بضرب كل محرف في وزن عشوائي ثم جمع النواتج وأخذ الباقي بقسمة على عدد أولي كبير. الأوزان تُختار عشوائيًّا، فإذا اختلف النصّان كان اتفاق البصمتين احتمالًا ضئيلًا لا قاعدة، ويُحسب في خطوة واحدة لكل محرف."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch19-p05",
+      "kicker": "البروتوكول",
+      "kicker_en": "The protocol",
+      "title": "من يختار ومن يتحقق",
+      "title_en": "Who chooses and who checks",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "أليس تختار العدد الأولي والأوزان، وتحسب بصمتها وترسلها مع اختيارها، ثم يحسب بوب بصمته على النصّ نفسه ويقارن. وإذا أرادت أليس أن تمنع الغش أرسلت البصمة أولًا، فيكون الالتزام سابقًا على المقارنة."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch19-p06",
+      "kicker": "الخطأ",
+      "kicker_en": "The error",
+      "title": "احتمال صغير لا صفر",
+      "title_en": "A small chance, not zero",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الطريقة لا تعطي يقينًا مطلقًا بل احتمالًا: قد تتفق البصمتان ونصّان مختلفان، لكن الاحتمال يُصغَّر حتى يصير أصغر من أي عطل حقيقي في الهاتف أو في القرص. وهذا هو الأمان العملي في كل التشفير الحديث."
+    },
+    {
+      "template": "takeaway",
+      "id": "algorithms-unplugged-ch19-p07",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "ما يبقى",
+      "title_en": "What stays",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": "list",
+      "note": "بقية الفصل: الحساب المعياري، والبصمات بأعداد عشوائية، وملاحظات على المبرهنة.",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "البصمة تحلّ مسألة أكبر من مقارنة نصّين: كل ما تحتاجه هو تمثيل يلخّص الكبير في صغير، ويحفظ الفروق باحتمال كبير، ويُحسب بسرعة."
+    },
+    {
+      "template": "closing",
+      "id": "algorithms-unplugged-ch19-p08",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "التجزئة",
+      "title_en": "Hashing",
+      "title_px": 96,
+      "byline": "القسم التالي · التجزئة",
+      "url": "/book/algorithms-unplugged/ch20_hashing/index/",
+      "note": "Algorithms Unplugged — Berthold Vöcking, Helmut Alt, Martin Dietzfelbinger, Rüdiger Reischuk, Christian Scheideler, Heribert Vollmer, Dorothea Wagner (editors)",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "من البصمة إلى التجزئة: الفصل التالي يأخذ الفكرة نفسها إلى القواميس والجداول، حيث تلخّص دالة صغيرة مفتاحًا طويلًا لتعرف أين تخزّنه، وتعود إليه في خطوة."
+    }
+  ]
+}

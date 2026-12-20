@@ -1,0 +1,162 @@
+{
+ "id": "go-production/slices-and-append",
+ "book": "go-production",
+ "title": "slices (القطاعات ودالة append)",
+ "head_left": "Production grade Go from scratch (من الصفر إلى الإنتاج)",
+ "head_right": "Episode 12 · slices (الحلقة الثانية عشرة: القطاعات ودالة append)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 8.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "Production grade Go from scratch",
+   "eyebrow_en": "",
+   "title": "القطاعات ودالة append",
+   "title_en": "slices",
+   "title_px": 112,
+   "byline": "الحلقة الثانية عشرة · سبع وثلاثون حلقة",
+   "lede": "الحلقة الثانية عشرة: القطاع يشير ولا يملك، والطول غير السعة، والإضافة تُعيد قطاعًا.",
+   "stats": [
+    {
+     "value": "2",
+     "label": "رقمان: الطول والسعة"
+    },
+    {
+     "value": "1",
+     "label": "قاعدة للإضافة"
+    },
+    {
+     "value": "0",
+     "label": "عناصر يملكها القطاع"
+    }
+   ],
+   "id": "go-production-slices-and-append-p01",
+   "reveal_at": "auto",
+   "narration": "الحلقة الثانية عشرة تشرح القطاع: ليس مصفوفة، بل وصف لمقطع من مصفوفة خلفية، له طول وسعة ومؤشر إلى أول عنصر فيه. ومن هذا الوصف الواحد تأتي أكثر الأخطاء شيوعًا في Go، وتأتي أيضًا أكثر الاستخدامات اليومية.",
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "section",
+   "kicker": "الوصف",
+   "kicker_en": "The descriptor",
+   "title": "يشير ولا يملك",
+   "title_en": "It points, it does not own",
+   "title_px": 96,
+   "items": [
+    "طول وسعة وبداية في المصفوفة",
+    "تعديل عنصر يظهر في كل الأطراف",
+    "لا أحد من الأطراف يملك نسخة"
+   ],
+   "id": "go-production-slices-and-append-p02",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "القطاع وصف لمقطع من مصفوفة خلفية: الطول عدد العناصر التي تراها، والسعة عدد العناصر من موضع البداية حتى نهاية المصفوفة الخلفية. وتعديل عنصر من قطاع يظهر في المصفوفة وفي كل قطاع آخر يشير إليها، فمن هنا يأتي سؤال لماذا تغيّر متغيّري، وجوابه قطاعان يتشاركان مصفوفة واحدة."
+  },
+  {
+   "template": "section",
+   "kicker": "الصياغة",
+   "kicker_en": "The syntax",
+   "title": "قوسان بلا رقم",
+   "title_en": "Brackets without a number",
+   "title_px": 96,
+   "items": [
+    "رقم بين القوسين يعني مصفوفة",
+    "بلا رقم يعني قطاعًا",
+    "الحدّ الأعلى مستبعد دائمًا"
+   ],
+   "id": "go-production-slices-and-append-p03",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "غياب الرقم بين القوسين هو ما يفرّق القطاع عن المصفوفة: الرقم يعني مصفوفة حجمها في نوعها، وغيابه يعني قطاعًا. والتقطيع يعمل على المصفوفات وعلى القطاعات معًا، والحدّ الأعلى مستبعد دائمًا، ويمكن حذف أحد الطرفين ليكون مفهومًا ضمنًا."
+  },
+  {
+   "template": "section",
+   "kicker": "الرقمان",
+   "kicker_en": "The two numbers",
+   "title": "الطول ليس السعة",
+   "title_en": "Length is not capacity",
+   "title_px": 96,
+   "items": [
+    "الطول ما تقرأه الآن",
+    "السعة ما تتمدد إليه بلا تخصيص",
+    "قطاع فارغ ليس بلا ذاكرة"
+   ],
+   "id": "go-production-slices-and-append-p04",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "الفهم الحقيقي للقطاع يقوم على التفريق بين الطول والسعة: الطول ما تستطيع قراءته الآن، والسعة ما تستطيع أن تتمدد إليه دون إعادة تخصيص. وقطاع طوله صفر قد تكون سعته كاملة، وهذا فرق مهم، لأن قطاعًا فارغًا ليس بالضرورة قطاعًا بلا ذاكرة."
+  },
+  {
+   "template": "section",
+   "kicker": "الإضافة",
+   "kicker_en": "Append",
+   "title": "خذ ما يُعاد",
+   "title_en": "Take what comes back",
+   "title_px": 104,
+   "items": [
+    "تكفي السعة: كتابة في المصفوفة نفسها",
+    "لا تكفي: تخصيص جديد ونسخ",
+    "قطاعان يشتركان ثم تكتب الإضافة"
+   ],
+   "id": "go-production-slices-and-append-p05",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "الإضافة تُعيد قطاعًا، ولهذا تُسند نتيجتها دائمًا: إن كانت السعة تكفي كُتبت العناصر في المصفوفة الخلفية وأُعيد قطاع أطول، وإن لم تكفِ خُصّصت مصفوفة أكبر ونُسخت العناصر. ومن هنا تأتي أخطاء قطاعين يشتركان في مصفوفة، ثم تكتب الإضافة على أحدهما فوق بيانات الآخر."
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "Takeaway",
+   "title": "احجز السعة مسبقًا",
+   "title_en": "Reserve the capacity up front",
+   "title_px": 96,
+   "items": [
+    "إنشاء بطول صفر وسعة معروفة",
+    "كل الإضافات داخل السعة نفسها",
+    "تخصيص واحد بدل تخصيصات متكرّرة"
+   ],
+   "id": "go-production-slices-and-append-p06",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "حين تعرف الحجم التقريبي، أنشئ القطاع بطول صفر وسعة تساوي العدد المتوقّع، فتبقى كل الإضافات التالية داخل السعة نفسها ويحدث تخصيص واحد. وهذا هو النمط الذي تراه في المشاريع الحقيقية: قطاع يُنشأ بسعة معروفة، ثم يُملأ، ثم يُعاد كاستجابة."
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المرور على القطاعات والقوائم",
+   "title_en": "Ranges, Slices and Maps",
+   "title_px": 80,
+   "byline": "الحلقة الثالثة عشرة من السلسلة",
+   "url": "/book/go-production/go/range-and-maps",
+   "note": "Production grade Go from scratch — Sriniously (YouTube playlist) (المصدر لا يذكر ترخيصًا)",
+   "id": "go-production-slices-and-append-p07",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18,
+   "narration": "فإن أردت أن تعرف كيف تمرّ على قطاع، وكيف تعمل القوائم في Go، فالحلقة التالية تبدأ من هناك."
+  }
+ ],
+ "provenance": {
+  "page": "content/go-production/go--slices-and-append.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

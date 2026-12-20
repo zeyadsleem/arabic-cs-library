@@ -1,0 +1,212 @@
+{
+ "id": "db-design/chapter-9",
+ "book": "db-design",
+ "title": "Integrity Rules and Constraints (قواعد السلامة والقيود)",
+ "head_left": "Database Design (تصميم قواعد البيانات)",
+ "head_right": "Chapter 9 · Integrity Rules and Constraints (الفصل التاسع: قواعد السلامة والقيود)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 8.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "الفصل التاسع",
+   "eyebrow_en": "Chapter 9",
+   "title": "قواعد السلامة والقيود",
+   "title_en": "Integrity Rules and Constraints",
+   "title_px": 104,
+   "byline": "Database Design · Adrienne Watt & Nelson Eng",
+   "lede": "ثلاث سلامات تحفظ معنى البيانات، وقواعد أعمال تُترجم إلى قيود.",
+   "stats": [
+    {
+     "value": "3",
+     "label": "أنواع للسلامة"
+    },
+    {
+     "value": "2",
+     "label": "حدّان لكل علاقة"
+    }
+   ],
+   "id": "db-design-chapter-9-p01",
+   "reveal_at": "auto",
+   "narration": "الفصل التاسع ينتقل من وصف العالم إلى حمايته: القيود خاصية مهمة في النموذج العلائقي، وهي القواعد التي تُجبر نظام إدارة قواعد البيانات على التحقق من أن البيانات تستوفي الدلالات. فبلا قيود تبقى الجداول صحيحة الشكل وخاطئة المعنى.",
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "section",
+   "kicker": "القيود",
+   "kicker_en": "Constraints",
+   "title": "قواعد تُفحص",
+   "title_en": "Rules the system checks",
+   "title_px": 104,
+   "items": [
+    "تُحدّد دلالات البيانات",
+    "والنظام يتحقّق منها عند الكتابة",
+    "ولا تُترك للتطبيق وحده"
+   ],
+   "id": "db-design-chapter-9-p02",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "القيود هي القواعد التي تُلزم نظام إدارة قواعد البيانات بالتحقق من أن البيانات تحقّق الدلالات. وقيمتها أنها تضع المعنى في مكان واحد يراه كل من يكتب في القاعدة، لا في برامج التطبيقات التي قد تنسى أحدها أو تختلف نسخها. وهي ما يجعل البيانات مفهومة بعد أن تُنسى الشيفرة التي كتبتها."
+  },
+  {
+   "template": "section",
+   "kicker": "النطاق",
+   "kicker_en": "Domain",
+   "title": "قيم مسموحة",
+   "title_en": "Allowed values",
+   "title_px": 104,
+   "items": [
+    "نوع العمود وطوله",
+    "وقيود منطقية على القيم",
+    "والقيمة الفارغة سؤال مستقل"
+   ],
+   "id": "db-design-chapter-9-p03",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "سلامة النطاق تعني أن كل قيمة في العمود تنتمي إلى النطاق المسموح: النوع والطول، وقيود منطقية كأن يكون العمر موجبًا أو التاريخ في الماضي. أما قبول القيمة الفارغة فسؤال مستقل عن النطاق، يُجاب عنه بقيد عدم الفراغ في تعريف العمود."
+  },
+  {
+   "template": "section",
+   "kicker": "الكيان",
+   "kicker_en": "Entity integrity",
+   "title": "لا مفتاح بلا قيمة",
+   "title_en": "No key without a value",
+   "title_px": 96,
+   "items": [
+    "لكل جدول مفتاح أساسي",
+    "ولا يكون فارغًا ولا جزء منه",
+    "فلا صفّ بلا هوية"
+   ],
+   "id": "db-design-chapter-9-p04",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "سلامة الكيان تقتضي أن يكون لكل جدول مفتاح أساسي، وأن يكون هذا المفتاح، أو أي جزء منه، غير فارغ. والسبب مباشر: الصفّ الذي لا هوية له لا يمكن الإشارة إليه من جدول آخر، ولا تحديثه، ولا حذفه على وجه التحديد، فيصير سجلًا لا يُدار."
+  },
+  {
+   "template": "section",
+   "kicker": "المرجعية",
+   "kicker_en": "Referential integrity",
+   "title": "الإحالة إلى موجود",
+   "title_en": "Point at something that exists",
+   "title_px": 96,
+   "items": [
+    "المفتاح الأجنبي يشير إلى مفتاح أساسي",
+    "ولا يشير إلى صفّ غير موجود",
+    "أو يقبل الفراغ إن سُمح"
+   ],
+   "id": "db-design-chapter-9-p05",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "سلامة المرجعية تحكم المفتاح الأجنبي: قيمته يجب أن تطابق مفتاحًا أساسيًا موجودًا في الجدول المشار إليه، أو أن تكون فارغة إن سمح التعريف بذلك. فبلا هذا القيد يصير الطلب يشير إلى عميل غير موجود، ويُكتشف الخطأ بعد شهور عند إعداد تقرير."
+  },
+  {
+   "template": "section",
+   "kicker": "الأعمال",
+   "kicker_en": "Business rules",
+   "title": "ما يقوله المستخدم",
+   "title_en": "What the users say",
+   "title_px": 96,
+   "items": [
+    "تُستقى عند جمع المتطلبات",
+    "وتُترجم إلى قيود",
+    "وتحدّد الحدّية بين الكيانات"
+   ],
+   "id": "db-design-chapter-9-p06",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "قواعد الأعمال تُستقى من المستخدمين عند جمع المتطلبات، وهي التي تحدّد الحدّية: الحدّ الأدنى والأقصى لعدد تكرارات كيان مرتبط بتكرار واحد من كيان آخر. ومهمة المصمّم أن يترجم هذه القواعد إلى قيود في القاعدة، لا أن يتركها ملاحظات في وثيقة تُنسى."
+  },
+  {
+   "template": "section",
+   "kicker": "التعددية",
+   "kicker_en": "Cardinality",
+   "title": "الأقل والأكثر",
+   "title_en": "The least and the most",
+   "title_px": 96,
+   "items": [
+    "واحد إلى واحد",
+    "وواحد إلى متعدد",
+    "ومتعدد إلى متعدد"
+   ],
+   "id": "db-design-chapter-9-p07",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "الترابط بين جدولين يُقرأ من ثلاثة أشكال: واحد إلى واحد، وواحد إلى متعدد، ومتعدد إلى متعدد. والأخير لا يُنفَّذ بمفتاح أجنبي واحد، بل يُنشأ له جدول ترابطي بمفتاحين أجنبيين على الأقل، وهذا الجدول هو ما يجعل العلاقة قابلة للتخزين بلا تكرار."
+  },
+  {
+   "template": "section",
+   "kicker": "التنفيذ",
+   "kicker_en": "Enforcement",
+   "title": "أين تُفرض",
+   "title_en": "Where it is enforced",
+   "title_px": 104,
+   "items": [
+    "في تعريف الجدول",
+    "أو بقيود تُضاف بعده",
+    "والنظام يرفض المخالفة"
+   ],
+   "id": "db-design-chapter-9-p08",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "القيود تُفرض في تعريف الجدول أو تُضاف إليه بعده بأوامر تغيير، والنظام يرفض أي كتابة تخالفها ويُبلغ الخطأ. وهذا هو الفرق بين قاعدة بيانات ونصوص في ملفات: القاعدة ترفض الحالة الخاطئة عند وقوعها، والتطبيق يكتشفها لاحقًا إن تذكّر أحد أن يفحصها."
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "Takeaway",
+   "title": "ثلاث سلامات",
+   "title_en": "Three integrities",
+   "title_px": 104,
+   "items": [
+    "النطاق يقيّد القيمة",
+    "والكيان يحفظ الهوية",
+    "والمرجعية تحفظ الروابط"
+   ],
+   "id": "db-design-chapter-9-p09",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "الخلاصة أنّ ثلاث سلامات تحفظ معنى البيانات: النطاق يقيّد القيمة المسموحة، وسلامة الكيان تحفظ هوية كل صفّ، وسلامة المرجعية تحفظ الروابط بين الجداول. ومن فهمها فهم لماذا ترفض القاعدة كتابة معيّنة، ولماذا يكون رفضها خبرًا جيدًا لا عائقًا."
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التصميم العلائقي والتكرار",
+   "title_en": "Relational Design and Redundancy",
+   "title_px": 80,
+   "byline": "التصميم العلائقي والتكرار",
+   "url": "/book/db-design/chapter-10/index/",
+   "note": "Database Design — 2nd Edition — Adrienne Watt & Nelson Eng (CC BY 4.0) · ⁦creativecommons.org/licenses/by/4.0⁩",
+   "id": "db-design-chapter-9-closing",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18,
+   "narration": "فإن أردت أن ترى كيف يُعاد ترتيب الجداول لتقليل التكرار، فالفصل التالي عن التصميم العلائقي."
+  }
+ ],
+ "provenance": {
+  "page": "content/db-design/chapter-9--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

@@ -1,0 +1,135 @@
+{
+  "id": "backend-first-principles/caching--invalidation-and-tradeoffs",
+  "book": "backend-first-principles",
+  "title": "Invalidation, staleness and the tradeoffs (الإبطال والتقادم: مقايضات التخزين المؤقت)",
+  "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+  "head_right": "Chapter thirteen · Caching (الفصل الثالث عشر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "content/backend-first-principles/caching--invalidation-and-tradeoffs.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "backend-first-principles-caching-invalidation-p01",
+      "eyebrow": "الفصل الثالث عشر · التخزين المؤقت",
+      "eyebrow_en": "Chapter thirteen · Caching",
+      "title": "متى تصير البيانات القديمة مقبولة؟",
+      "title_en": "When is stale data acceptable?",
+      "title_px": 88,
+      "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+      "lede": "التخزين المؤقت يشتري السرعة بثمن: احتمال أن تقرأ شيئًا تغيّر.",
+      "stats": "list",
+      "narration": "كل تخزين مؤقت يقايض شيئًا بشيء: يشتري السرعة باحتمال أن تقرأ بيانات تغيّرت ولم يصل الخبر بعد. والسؤال العملي ليس هل نقبل التقادم، بل كم منه نقبل، وكيف نُبطل ما يجب إبطاله في وقته.",
+      "duration": 27,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "backend-first-principles-caching-invalidation-p02",
+      "kicker": "الحدّ",
+      "kicker_en": "The limit",
+      "title": "لماذا لا كل شيء في الذاكرة",
+      "title_en": "Why not everything in memory",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": "list",
+      "narration": "الذاكرة الرئيسية سريعة لكنها محدودة السعة وتفقد محتواها عند انقطاع الطاقة، فتقايض السعة والدوام بالسرعة. ولهذا لا تحلّ محلّ القرص: فالقرص أبطأ لكنه أكبر ويحفظ البيانات. والأدوات التي تحفظ في الذاكرة تبني دوامها على القرص، ثم تخدم من الذاكرة.",
+      "duration": 25,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "backend-first-principles-caching-invalidation-p03",
+      "kicker": "استراتيجيتان",
+      "kicker_en": "Two strategies",
+      "title": "قراءة كسولة أم كتابة متزامنة",
+      "title_en": "Lazy reads or synchronous writes",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": "list",
+      "narration": "الاستراتيجية الأولى القراءة الكسولة: لا تُحضّر شيئًا مقدمًا، وحين يطلب عميل موردًا يُفحص المخزن، فإن غاب جُلب من المصدر وحُفظ ثم أُعيد. والثانية الكتابة المتزامنة: كل تغيير يُكتب في المصدر وفي المخزن داخل الطلب نفسه، فتدفع الثمن مرتين ولا تُخدّم بيانات قديمة.",
+      "duration": 25,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "backend-first-principles-caching-invalidation-p04",
+      "kicker": "الإخلاء",
+      "kicker_en": "Eviction",
+      "title": "من يخرج حين تمتلئ الذاكرة",
+      "title_en": "Who leaves when memory fills",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": "list",
+      "narration": "المخزن جزء لا كل، وله سقف، وعند بلوغه لا بدّ من إخراج شيء ليدخل الجديد. والسياسات معروفة: بلا إخلاء فيرفض المخزن الإضافة، أو الأقل استخدامًا حديثًا، أو الأقل استخدامًا تكرارًا، أو الأقرب إلى انتهاء صلاحيته. والفرق بين الوسطيين دقيق: الأولى تسأل متى رآه أحد آخر مرة، والثانية كم مرة رآه الناس.",
+      "duration": 25,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "backend-first-principles-caching-invalidation-p05",
+      "kicker": "الصلاحية",
+      "kicker_en": "Expiry",
+      "title": "قرار تجاري لا تقني",
+      "title_en": "A business decision",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": "list",
+      "narration": "مدة الصلاحية تحدّد مقدار ما تقبل به من قِدَم البيانات: مدة قصيرة تعني بيانات أحدث وحملًا أكبر على المصدر، ومدة طويلة تعني حملًا أقل وخطر تقديم شيء تغيّر. والاختيار يعتمد على سرعة تغيّر البيانات في واقعك، لا على رقم يُنسخ من درس أو من مشروع آخر.",
+      "duration": 25,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "takeaway",
+      "id": "backend-first-principles-caching-invalidation-p06",
+      "eyebrow": "الخلاصة",
+      "eyebrow_en": "The takeaway",
+      "title": "التقادم مقايضة",
+      "title_en": "Staleness is a trade",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "حدّد ما تقبل به من قِدَم",
+        "اختر سياسة إخلاء صريحة",
+        "واجعل الصلاحية قرارًا تجاريًّا"
+      ],
+      "narration": "ما يبقى أن الإبطال ليس تفصيلًا تقنيًّا يُؤجَّل، بل قرار تصميم: من يعرف أي البيانات تتغيّر بسرعة، وأيها يمكن أن يتأخر، يختار سياسة إخلاء ومدة صلاحية بوعي. ومن لا يعرف يترك الأرقام الافتراضية تقرر عنه.",
+      "duration": 21,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "backend-first-principles-caching-invalidation-p07",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مخزن المفتاح والقيمة وحدّ الطلبات",
+      "title_en": "A key-value store and rate limiting",
+      "title_px": 56,
+      "byline": "القسم التالي · مخزن المفتاح والقيمة وحدّ الطلبات",
+      "url": "/book/backend-first-principles/caching/key-value-and-rate-limiting/",
+      "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+      "narration": "يبقى تطبيق عملي واحد: مخزن المفتاح والقيمة الذي نستخدمه في كل مكان، وحدّ الطلبات الذي يُبنى عليه. الدرس التالي يطبّق ما تعلّمناه على حالتين حقيقيتين.",
+      "duration": 17,
+      "reveal_at": "auto"
+    }
+  ]
+}

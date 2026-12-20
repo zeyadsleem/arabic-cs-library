@@ -1,0 +1,162 @@
+{
+ "id": "go-production/effective-control-flow",
+ "book": "go-production",
+ "title": "Effective Control Flow in Go (بنى التحكّم في Go الفعّالة)",
+ "head_left": "Production grade Go from scratch (من الصفر إلى الإنتاج)",
+ "head_right": "Episode 24 · Effective Control Flow in Go (الحلقة الرابعة والعشرون: بنى التحكّم في Go الفعّالة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 8.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "Production grade Go from scratch",
+   "eyebrow_en": "",
+   "title": "بنى التحكّم في Go الفعّالة",
+   "title_en": "Effective Control Flow in Go",
+   "title_px": 112,
+   "byline": "الحلقة الرابعة والعشرون · سبع وثلاثون حلقة",
+   "lede": "الحلقة الرابعة والعشرون: الأخطاء أولًا ثم المسار السعيد، وقوس لا يبدأ سطرًا.",
+   "stats": [
+    {
+     "value": "0",
+     "label": "فواصل منقوطة تكتبها"
+    },
+    {
+     "value": "1",
+     "label": "عُرف للأخطاء"
+    },
+    {
+     "value": "0",
+     "label": "انتقال تلقائي بين الحالات"
+    }
+   ],
+   "id": "go-production-effective-control-flow-p01",
+   "reveal_at": "auto",
+   "narration": "الحلقة الرابعة والعشرون تنتقل من الأسماء إلى الشكل: أين يوضع القوس، وكيف يُكتب الشرط، وأين تُعالج الأخطاء. وفيها أهم عُرف في اللغة كلها: الخطأ يُعالج ويُعاد في أعلى الدالة، ثم يمضي التنفيذ في الحالة الطبيعية بلا تعشيش.",
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "section",
+   "kicker": "الترقيم",
+   "kicker_en": "Punctuation",
+   "title": "قوس لا يبدأ سطرًا",
+   "title_en": "A brace that never starts a line",
+   "title_px": 96,
+   "items": [
+    "لا فاصلة منقوطة تكتبها",
+    "المترجم يُدخلها في نهاية السطر",
+    "القوس في سطر جديد يُفسد التركيب"
+   ],
+   "id": "go-production-effective-control-flow-p02",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "لا تكتب فواصل منقوطة، لأن المترجم يُدخلها تلقائيًا عند نهاية السطر حسب قواعد المواصفة. والقاعدة العملية الوحيدة التي تنتج عن ذلك أنّ القوس لا يُوضع في سطر جديد، لأن المترجم يُدخل فاصلة قبله فيرى جملة منتهية ثم قوسًا لا معنى له. والأسماء تُكتب بحروف مختلطة بلا شرطة سفلية."
+  },
+  {
+   "template": "section",
+   "kicker": "الشرط",
+   "kicker_en": "The condition",
+   "title": "بلا أقواس حول الشرط",
+   "title_en": "No parentheses around the condition",
+   "title_px": 88,
+   "items": [
+    "الأقواس المعقوفة إلزامية",
+    "ولو كانت الجملة واحدة",
+    "الشكل يبقى مقروءًا حين يُضاف سطر"
+   ],
+   "id": "go-production-effective-control-flow-p03",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "لا أقواس حول الشرط، والأقواس المعقوفة إلزامية ولو كانت الجملة واحدة. والسبب معلن في الوثيقة: الشكل الذي يجبر على الأقواس يبقى مقروءًا حين يُضاف سطر ثانٍ لاحقًا، بخلاف السطر الواحد الذي يُضاف إليه سطر فيفسد الشكل. ويمكن أن يبدأ الشرط بعبارة تنفيذ يبقى متغيّرها في الكتلة وما بعدها."
+  },
+  {
+   "template": "section",
+   "kicker": "الأخطاء",
+   "kicker_en": "Errors",
+   "title": "أولًا ثم المسار السعيد",
+   "title_en": "First, then the happy path",
+   "title_px": 88,
+   "items": [
+    "الخطأ يُعالج ويُعاد في الأعلى",
+    "المسار السعيد بلا تعشيش",
+    "الجسم يبقى في عمود واحد"
+   ],
+   "id": "go-production-effective-control-flow-p04",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "هذا أهم عُرف في القسم كله: الشكل المعتاد ليس إن نجح فافعل وإلا فافعل، بل تُعالج الأخطاء في الأعلى وتُعاد، ثم يمضي التنفيذ في الحالة الطبيعية بلا تعشيش. والنتيجة أن الجسم الرئيسي للدالة يبقى في العمود الأيسر من الشاشة لا في عمق خمسة مستويات من الشروط."
+  },
+  {
+   "template": "section",
+   "kicker": "الإسناد",
+   "kicker_en": "Assignment",
+   "title": "إعادة التصريح",
+   "title_en": "Redeclaration",
+   "title_px": 96,
+   "items": [
+    "اسم موجود يُسند لا يُصرَّح",
+    "يكفي أن يكون أحد الأسماء جديدًا",
+    "خطأ واحد يُعاد استخدامه"
+   ],
+   "id": "go-production-effective-control-flow-p05",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "في سطر لاحق، الصيغة المختصرة لا تُنشئ متغيّر الخطأ من جديد لأنه موجود في النطاق نفسه، بل تُنشئ الاسم الجديد وتُسند إلى القديم القيمة الجديدة. وهذه القاعدة مقصودة، وتسمح بإعادة استخدام متغيّر خطأ واحد في دالة طويلة بدل تسمية أخطاء متعدّدة، بشرط أن يكون أحد الأسماء على يسارها جديدًا."
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "Takeaway",
+   "title": "المفتاح",
+   "title_en": "The switch",
+   "title_px": 104,
+   "items": [
+    "لا انتقال تلقائي إلى الحالة التالية",
+    "قيم متعددة في حالة واحدة",
+    "حذف التعبير يجعلها سلسلة شروط"
+   ],
+   "id": "go-production-effective-control-flow-p06",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "المفتاح لا ينفّذ الحالة التالية تلقائيًا، فلا حاجة إلى كلمة قطع. ولتجميع عدة قيم في حالة واحدة تُفصل بفواصل، وحذف التعبير يجعلها سلسلة شروط مقروءة. وتبقى الحلقة بصورة واحدة وثلاث صيغ، والمرور يعمل على القطاعات والقوائم والقنوات والنصوص."
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الدوال والتخصيص",
+   "title_en": "Functions and return values",
+   "title_px": 96,
+   "byline": "الحلقة الخامسة والعشرون من السلسلة",
+   "url": "/book/go-production/go/effective-functions",
+   "note": "Production grade Go from scratch — Sriniously (YouTube playlist) (المصدر لا يذكر ترخيصًا)",
+   "id": "go-production-effective-control-flow-p07",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18,
+   "narration": "فإن أردت أن تعرف كيف تُكتب الدوال وقيم الإرجاع والتخصيص، فالحلقة التالية تبدأ من هناك."
+  }
+ ],
+ "provenance": {
+  "page": "content/go-production/go--effective-control-flow.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

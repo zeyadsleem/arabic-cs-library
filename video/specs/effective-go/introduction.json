@@ -1,0 +1,174 @@
+{
+ "id": "effective-go/introduction",
+ "book": "effective-go",
+ "title": "Introduction (مقدمة)",
+ "head_left": "Effective Go (دليل الكتابة الفعّالة)",
+ "head_right": "One lesson per section (درس لكل قسم)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 5.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "الفصل الأول · مقدمة",
+   "eyebrow_en": "Chapter 1 · Introduction",
+   "title": "مقدمة",
+   "title_en": "Introduction",
+   "title_px": 118,
+   "byline": "Effective Go · The Go Authors",
+   "lede": "لماذا لا تُترجم Java إلى Go، وما الذي يحتاج القارئ معرفته قبل هذه الوثيقة.",
+   "stats": [
+    {
+     "value": "16",
+     "label": "قسمًا في الدليل"
+    },
+    {
+     "value": "1",
+     "label": "قاعدة: فكّر بأسلوب اللغة"
+    }
+   ],
+   "id": "effective-go-introduction-p01",
+   "reveal_at": "auto",
+   "narration": "نبدأ من مقدمة دليل الكتابة الفعّالة: الوثيقة التي كتبها فريق اللغة ليقول كيف تُكتب Go على طريقتها. والمقدمة تضع الشرط الأول قبل أي نصيحة: من يكتب Go بأسلوب لغة أخرى سيحصل على شيفرة تعمل، لكنها ليست Go، ولا يقرأها مبرمجو Go بسهولة."
+  },
+  {
+   "template": "section",
+   "kicker": "لماذا وُجدت",
+   "kicker_en": "Why it exists",
+   "title": "بساطة وموثوقية",
+   "title_en": "Simple, reliable, efficient",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "بساطة وموثوقية وكفاءة",
+    "صُمّمت للبرمجيات الواسعة",
+    "قرارات لا قائمة مزايا"
+   ],
+   "id": "effective-go-introduction-p02",
+   "reveal_at": "auto",
+   "narration": "اللغة تركّز على البساطة والموثوقية والكفاءة، وصُمّمت تحديدًا لتجعل بناء البرمجيات على نطاق واسع أمرًا سهلًا. وهذا التوصيف ليس شعارًا: كل قرار في اللغة، من قِلّة الكلمات المحجوزة إلى منسّق واحد، يخدم هذه الأهداف الثلاثة، ومن يفهمها يفهم لماذا تبدو اللغة أصغر من غيرها."
+  },
+  {
+   "template": "section",
+   "kicker": "الترجمة",
+   "kicker_en": "Translation",
+   "title": "Java تُكتب بلغة Java",
+   "title_en": "Java is written in Java",
+   "title_px": 88,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "الترجمة الحرفية تُنتج نتيجة غير مُرضية",
+    "الطابع يختلف عن اللغات القريبة",
+    "الخصائص غير المألوفة هي الفرق"
+   ],
+   "id": "effective-go-introduction-p03",
+   "reveal_at": "auto",
+   "narration": "رغم أنها تستعير أفكارًا من لغات موجودة، فلبرامج Go الفعّالة طابع مختلف عن برامج لغاتها القريبة. والترجمة الحرفية المباشرة لبرنامج من لغة أخرى تعطي نتيجة غير مُرضية في الأغلب، لأن برامج Java تُكتب بلغة Java لا بلغة Go. والتفكير في المشكلة من منظور اللغة قد يُنتج برنامجًا ناجحًا لكنه مختلف تمامًا."
+  },
+  {
+   "template": "section",
+   "kicker": "الأعراف",
+   "kicker_en": "Conventions",
+   "title": "ما يعرفه كل قارئ",
+   "title_en": "What every reader knows",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "التسمية والتنسيق وبناء البرنامج",
+    "ما تكتبه يُقرأ بسهولة",
+    "الأعراف ليست ذوقًا شخصيًا"
+   ],
+   "id": "effective-go-introduction-p04",
+   "reveal_at": "auto",
+   "narration": "لكتابة Go جيدًا من المهم فهم خصائصها وأعرافها، ومن المهم أيضًا معرفة الأعراف المتعارف عليها: التسمية والتنسيق وبناء البرنامج وما شابه، حتى يكون ما تكتبه سهل الفهم على بقية مبرمجي Go. وهذه الأعراف ليست ذوقًا شخصيًا يُختار، بل شرط في أن تُقرأ شيفرتك."
+  },
+  {
+   "template": "section",
+   "kicker": "مكانها",
+   "kicker_en": "Its place",
+   "title": "وثيقة مكمّلة",
+   "title_en": "A companion document",
+   "title_px": 104,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "مكمّلة للمواصفة",
+    "تأتي بعد الجولة ودليل الشيفرة",
+    "نصائح لا قواعد لغوية"
+   ],
+   "id": "effective-go-introduction-p05",
+   "reveal_at": "auto",
+   "narration": "الوثيقة تقدّم نصائح لكتابة شيفرة واضحة، وهي مكمّلة لمواصفة اللغة وللجولة التعريفية ولدليل كتابة الشيفرة، وكلها أمور ينبغي أن تُقرأ أولًا. فالمواصفة تقول ما هي اللغة، وهذه الوثيقة تقول كيف تُكتب على طريقتها، وهذا فرق يستحق أن يُحفظ قبل القراءة."
+  },
+  {
+   "template": "section",
+   "kicker": "الأمثلة",
+   "kicker_en": "Examples",
+   "title": "المكتبة نفسها مثال",
+   "title_en": "The library is the example",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "مصادر المكتبة أمثلة حيّة",
+    "أمثلة قابلة للتشغيل",
+    "التوثيق والشيفرة يجيبان"
+   ],
+   "id": "effective-go-introduction-p06",
+   "reveal_at": "auto",
+   "narration": "مصادر حزم اللغة مُعدّة لتكون أمثلة على كيفية استخدام اللغة لا مكتبة أساسية فحسب، وكثير من الحزم تحتوي أمثلة تنفيذية يمكن تشغيلها مباشرة. فإذا كان لديك سؤال عن كيفية معالجة مسألة ما، فالتوثيق والشيفرة والأمثلة تستطيع أن تقدّم الإجابة والسياق، وهذه عادة تُغني عن كثير من البحث."
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "Takeaway",
+   "title": "قبل أن تكمل",
+   "title_en": "Before you go on",
+   "title_px": 104,
+   "items": [
+    "اقرأ المواصفة والجولة أولًا",
+    "ثم عُد إلى هذه الوثيقة",
+    "ثم اقرأ الشيفرة الحقيقية"
+   ],
+   "id": "effective-go-introduction-p07",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "الخلاصة أنّ ترتيب القراءة نفسه جزء من التعلّم: المواصفة والجولة أولًا، ثم هذه الوثيقة، ثم الشيفرة الحقيقية. ومن يبدأ بالوثيقة قبل أن يعرف اللغة يقرأ نصائح بلا سياق، ومن يقرأها بعد الجولة يجد كل نصيحة تصف شيئًا رآه للتوّ."
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "من الكلام إلى الشكل",
+   "title_en": "From prose to form",
+   "title_px": 88,
+   "byline": "Effective Go · The Go Authors",
+   "url": "https://go.dev/doc/effective_go",
+   "note": "Go الفعّالة — The Go Authors (CC BY 4.0) · الترجمة العربية · creativecommons.org/licenses/by/4.0",
+   "id": "effective-go-introduction-p08",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18,
+   "narration": "فإن أردت أن ترى أول أثر للغة على ما تكتبه، فالقسم التالي عن التنسيق، وفيه قرار اتُّخذ مرة واحدة وأراح الجميع."
+  }
+ ],
+ "provenance": {
+  "page": "content/effective-go/introduction--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

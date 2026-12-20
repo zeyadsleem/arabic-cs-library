@@ -1,0 +1,162 @@
+{
+ "id": "go-production/boilerplate-overview",
+ "book": "go-production",
+ "title": "Boilerplate Project: Goal and Packages (مشروع القالب: الخطة والحزم)",
+ "head_left": "Production grade Go from scratch (من الصفر إلى الإنتاج)",
+ "head_right": "Episode 32 · Boilerplate Project: Goal and Packages (الحلقة الثانية والثلاثون: مشروع القالب: الخطة والحزم)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 8.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "Production grade Go from scratch",
+   "eyebrow_en": "",
+   "title": "مشروع القالب: الخطة والحزم",
+   "title_en": "Boilerplate Project: Goal and Packages",
+   "title_px": 112,
+   "byline": "الحلقة الثانية والثلاثون · سبع وثلاثون حلقة",
+   "lede": "الحلقة الثانية والثلاثون: قالب بمستوى إنتاجي، والمنطق وراء كل حزمة اختيرت.",
+   "stats": [
+    {
+     "value": "9",
+     "label": "وحدات في القالب"
+    },
+    {
+     "value": "8",
+     "label": "حزم اختيرت"
+    },
+    {
+     "value": "0",
+     "label": "كلمة تسويقية"
+    }
+   ],
+   "id": "go-production-boilerplate-overview-p01",
+   "reveal_at": "auto",
+   "narration": "الحلقة الثانية والثلاثون تفتح السلسلة التطبيقية: بناء قالب لباك-إند بمستوى إنتاجي ثم نشره، ليكون نقطة البداية في كل مشروع قادم بدل إعادة إعداد المشروع من الصفر. ومستوى إنتاجي هنا لا تعني كلمة تسويقية، بل وحدات أي خادم جدي.",
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "section",
+   "kicker": "ما هو",
+   "kicker_en": "What it is",
+   "title": "نقطة بداية",
+   "title_en": "A starting point",
+   "title_px": 104,
+   "items": [
+    "قالب لا مشروع نهائي",
+    "يُنشر ليكون نقطة انطلاق",
+    "يغطّي المشروع الصغير والكبير"
+   ],
+   "id": "go-production-boilerplate-overview-p02",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "القالب نقطة بداية لا مشروعًا نهائيًا: يُبنى بمستوى إنتاجي ثم يُنشر ليكون نقطة الانطلاق في كل مشروع قادم. والهدف أن يغطّي المشروع الصغير والمتوسط والكبير، لأن الوحدات التي يحتاجها أي خادم جدي هي نفسها في الأحجام الثلاثة، وإنما يتغيّر حجم كل وحدة."
+  },
+  {
+   "template": "section",
+   "kicker": "الوحدات",
+   "kicker_en": "The modules",
+   "title": "ما يحتاجه أي خادم",
+   "title_en": "What any server needs",
+   "title_px": 96,
+   "items": [
+    "توجيه وتحويل ومصادقة وتخويل",
+    "وسائط وسياق ومعالجات وخدمات",
+    "تسجيل ورصد وتتبّع وإغلاق لطيف"
+   ],
+   "id": "go-production-boilerplate-overview-p03",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "الوحدات المعلنة: طبقة التوجيه، وتحويل البيانات ذهابًا وإيابًا، والمصادقة والتخويل، والتحقق والتحويل، والوسائط، وسياق الطلب، والمعالجات، والخدمات، والمستودعات، والتسجيل، والرصد والتتبّع، والإغلاق اللطيف. وهذه القائمة هي ما يفصل مثالًا تعليميًا عن خدمة تعمل في الإنتاج."
+  },
+  {
+   "template": "section",
+   "kicker": "الاختيارات",
+   "kicker_en": "The choices",
+   "title": "إطار خفيف ومشغّل سريع",
+   "title_en": "A light framework, a fast driver",
+   "title_px": 88,
+   "items": [
+    "إطار خفيف لا يخفي الطبقات",
+    "قاعدة بيانات بمشغّل سريع",
+    "تسجيل بتكامل جاهز مع الأدوات"
+   ],
+   "id": "go-production-boilerplate-overview-p04",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "الاختيارات بُنيت على قاعدة واحدة: هل الحاجة شيء تلمسه كل يوم أم شيء تكتبه مرة؟ فالتعامل مع البيانات يُكتب صريحًا لأنها معظم العمل، والإعدادات والتحقق والتحويل تُفوَّض إلى مكتبات ناضجة لأنها تُضبط مرة وتُنسى. ولهذا اختير إطار خفيف لا يخفي إلا طبقة التوجيه، ومشغّل قاعدة بيانات سريع، وتسجيل بتكامل جاهز."
+  },
+  {
+   "template": "section",
+   "kicker": "الاختبار",
+   "kicker_en": "Testing",
+   "title": "قاعدة حقيقية في حاوية",
+   "title_en": "A real database in a container",
+   "title_px": 88,
+   "items": [
+    "الوهم ليس طريقنا في البيانات",
+    "قاعدة حقيقية داخل حاوية",
+    "بدء وإغلاق وتعبئة بيانات أولية"
+   ],
+   "id": "go-production-boilerplate-overview-p05",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "قرار الاختبار مهم: الوهم ليس طريقنا في قواعد البيانات، لأن قاعدة البيانات قلب الوظيفة في تطبيق باك-إند، واختبار استعلامات حقيقية على قاعدة حقيقية داخل حاوية يعطي ثقة لا يعطيها وهم. والأداة تشغّل الحاوية وتُعطي دوالًا للبدء والإغلاق وتعبئة بيانات أولية."
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "Takeaway",
+   "title": "معيار الاختيار",
+   "title_en": "The test for a dependency",
+   "title_px": 96,
+   "items": [
+    "ما تلمسه كل يوم يُكتب صريحًا",
+    "ما تضبطه مرة يُفوَّض",
+    "لا اعتراض على من يختار غيره"
+   ],
+   "id": "go-production-boilerplate-overview-p06",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "معيار الاختيار واضح: ما تلمسه كل يوم يُكتب صريحًا ويُفهم كاملًا، وما تضبطه مرة وتنساه يُفوَّض إلى مكتبة ناضجة. ولا اعتراض على من يختار غير ذلك، فالقرارات هنا هندسية لا دينية، والمهم أن يعرف من يقرأ الشيفرة لماذا اختير كل شيء."
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "إعداد المستودع وبنية المجلدات",
+   "title_en": "Project Setup and Folder Structure",
+   "title_px": 80,
+   "byline": "الحلقة الثالثة والثلاثون من السلسلة",
+   "url": "/book/go-production/go/project-setup",
+   "note": "Production grade Go from scratch — Sriniously (YouTube playlist) (المصدر لا يذكر ترخيصًا)",
+   "id": "go-production-boilerplate-overview-p07",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18,
+   "narration": "فإن أردت أن تبدأ من مجلد فارغ، فالحلقة التالية تبني المستودع طبقة طبقة."
+  }
+ ],
+ "provenance": {
+  "page": "content/go-production/go--boilerplate-overview.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

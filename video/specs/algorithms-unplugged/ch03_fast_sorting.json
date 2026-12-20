@@ -1,0 +1,163 @@
+{
+  "id": "algorithms-unplugged/ch03_fast_sorting",
+  "book": "algorithms-unplugged",
+  "title": "Fast Sorting Algorithms (خوارزميات الترتيب السريعة)",
+  "head_left": "Algorithms Unplugged (الخوارزميات بدون حاسوب)",
+  "head_right": "Chapter three (الفصل الثالث)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 9.0
+  },
+  "provenance": {
+    "page": "content/algorithms-unplugged/ch03_fast_sorting--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "algorithms-unplugged-ch03-p01",
+      "eyebrow": "الفصل الثالث · البحث والترتيب",
+      "eyebrow_en": "Chapter three · Searching and sorting",
+      "title": "خوارزميات الترتيب السريعة",
+      "title_en": "Fast Sorting Algorithms",
+      "title_px": 116,
+      "byline": "Helmut Alt",
+      "lede": "دليل هاتف غير مرتّب لا يُقرأ، وملايين الكائنات تُرتَّب كل يوم: نحتاج ترتيبًا أسرع.",
+      "stats": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "دليل هاتف غير مرتّب لا يُقرأ، وملايين الكائنات في التطبيقات العملية تُرتَّب كل يوم. الفصل يعرض خوارزميتين تبدوان غريبتين في البداية، لأنهما لا تشبهان ما يفعله الإنسان بيده، لكنهما أسرع بكثير من الترتيب بالإدراج حين يكبر العدد."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch03-p02",
+      "kicker": "لماذا",
+      "kicker_en": "Why",
+      "title": "الزمن يختلف كثيرًا",
+      "title_en": "Run times differ widely",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "زمن التشغيل قد يختلف اختلافًا كبيرًا من خوارزمية إلى أخرى على البيانات نفسها، ولهذا يُهمّ اختيار الخوارزمية قبل كتابتها. والخوارزميتان هنا لا تحتاجان حاسوبًا: رزمة بطاقات مكتوب عليها أعداد تكفي لتتبّع خطواتهما، ومساعدَين يجلسان معك."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch03-p03",
+      "kicker": "الخوارزمية الأولى",
+      "kicker_en": "The first algorithm",
+      "title": "قسّم ثم ادمج",
+      "title_en": "Split, then merge",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الخوارزمية الأولى: إن كانت الرزمة بطاقة واحدة فأعِدها، وإلا فاقسمها نصفين، وأعطِ كل نصف لمساعد ليترتيبه بالطريقة نفسها، ثم ادمج الرزمتين بمبدأ السحّاب. هذا هو الترتيب بالدمج، وهو فرق تسد كامل، ويحتاج مساعدَين لا أكثر."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch03-p04",
+      "kicker": "الخوارزمية الثانية",
+      "kicker_en": "The second algorithm",
+      "title": "اختر محورًا وقسّم حوله",
+      "title_en": "Pick a pivot and split around it",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "خُذ البطاقة الأولى محورًا، ومرّ على الباقي فقسّمه إلى ما لا يزيد على المحور وما يزيد عليه، ثم رتّب كل جزء تعاوديًّا، وضع الأصغر ثم المحور ثم الأكبر. هذا هو الترتيب السريع."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch03-p05",
+      "kicker": "التعاود",
+      "kicker_en": "Recursion",
+      "title": "الإجراء يستدعي نفسه",
+      "title_en": "The procedure calls itself",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "في الخوارزميتين يستدعي الإجراء نفسه على مسألة أصغر، وهذا هو التعاود. يتوقف التعاود عند المتتالية ذات الطول واحد، حيث لا يبقى شيء يُرتَّب، ويُسمّى سير العمل كله شجرة التعاود، ولها عمق لوغاريتمي."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch03-p06",
+      "kicker": "المبدأ",
+      "kicker_en": "The principle",
+      "title": "فرق تسد",
+      "title_en": "Divide and conquer",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "هذه الطريقة في حلّ مسألة كبيرة بتفكيكها إلى مسائل أصغر ثم دمج حلولها تُسمّى فرق تسد، وهي لا تصلح للترتيب وحده، بل لكثير من المسائل الأخرى المختلفة تمامًا، كالبحث عن أقرب نقطتين في مجموعة."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch03-p07",
+      "kicker": "الأصل",
+      "kicker_en": "Origins",
+      "title": "فون نيومان وهور",
+      "title_en": "von Neumann and Hoare",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الترتيب بالدمج عرفه جون فون نيومان في زمن لم يكن علم الحاسوب فيه تخصصًا قائمًا بذاته، وطُبّق في أجهزة ترتيب ميكانيكية. والترتيب السريع طوّره سنة ألف وتسعمائة واثنين وستين عالم الحاسوب البريطاني هور (Hoare)."
+    },
+    {
+      "template": "takeaway",
+      "id": "algorithms-unplugged-ch03-p08",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "ما يبقى",
+      "title_en": "What stays",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": "list",
+      "note": "بقية الفصل: مقارنة تجريبية بين الخوارزميات، وقراءات إضافية.",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "خوارزميتان تقسمان المسألة نصفين، وتصلان إلى الزمن نفسه بطرق مختلفة: الترتيب بالدمج يدمج رزمتين مرتّبتين، والترتيب السريع يقسم حول محور."
+    },
+    {
+      "template": "closing",
+      "id": "algorithms-unplugged-ch03-p09",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الترتيب المتوازي — الحاجة إلى السرعة",
+      "title_en": "Parallel Sorting — The Need for Speed",
+      "title_px": 96,
+      "byline": "القسم التالي · الترتيب المتوازي — الحاجة إلى السرعة",
+      "url": "/book/algorithms-unplugged/ch04_parallel_sorting/index/",
+      "note": "Algorithms Unplugged — Berthold Vöcking, Helmut Alt, Martin Dietzfelbinger, Rüdiger Reischuk, Christian Scheideler, Heribert Vollmer, Dorothea Wagner (editors)",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "يبقى سؤال عملي: ماذا لو كان عندنا أكثر من مساعد واحد يعمل في الوقت نفسه؟ الفصل التالي يأخذ الترتيب إلى المعالجات المتوازية."
+    }
+  ]
+}

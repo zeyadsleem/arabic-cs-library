@@ -1,0 +1,148 @@
+{
+  "id": "algorithms-unplugged/ch29_high_speed_circles",
+  "book": "algorithms-unplugged",
+  "title": "High-Speed Circles (دوائر عالية السرعة)",
+  "head_left": "Algorithms Unplugged (الخوارزميات بدون حاسوب)",
+  "head_right": "Chapter twenty-nine (الفصل التاسع والعشرون)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 9.0
+  },
+  "provenance": {
+    "page": "content/algorithms-unplugged/ch29_high_speed_circles--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "algorithms-unplugged-ch29-p01",
+      "eyebrow": "الفصل التاسع والعشرون · التخطيط والتنسيق",
+      "eyebrow_en": "Chapter twenty-nine · Planning and coordination",
+      "title": "دوائر عالية السرعة",
+      "title_en": "High-Speed Circles",
+      "title_px": 116,
+      "byline": "Dominik Sibbing · Leif Kobbelt",
+      "lede": "ثلاثون إطارًا في الثانية، وملايين البكسلات: كيف نرسم دائرة بلا حساب ثقيل؟",
+      "stats": "list",
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "الصورة على الشاشة آلاف البكسلات، والألعاب والفيديو تحتاج ثلاثين إطارًا في الثانية. ورسم دائرة بالحساب المباشر في كل نقطة يكلّف أكثر من ذلك، فالفصل يعرض خوارزمية ترسم الدائرة بجمع وطرح فقط، وهذا هو مقياس الجودة الحقيقي هنا."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch29-p02",
+      "kicker": "السياق",
+      "kicker_en": "The setting",
+      "title": "بكسلات وإطارات",
+      "title_en": "Pixels and frames",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "توليد صورة يعني تحديد لون كل بكسل، والشاشة تحتوي ملايين البكسلات، ويعاد رسمها ثلاثين مرة في الثانية. ولهذا لا يكفي أن تكون الخوارزمية صحيحة، بل يجب أن تكون رخيصة بما يكفي لتعمل في هذا الوقت كله."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch29-p03",
+      "kicker": "المباشر",
+      "kicker_en": "The direct way",
+      "title": "لماذا لا نحسب الجذر؟",
+      "title_en": "Why not take the root",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الطريقة المباشرة تحسب لكل عمود ارتفاع القوس بجذر تربيعي، والجذر التربيعي من العمليات المكلفة، ويتكرر ملايين المرات في الثانية. والفرق بين عملية وعملية يصير هنا فرقًا بين لعبة تعمل وأخرى تتلعثم، وكل عملية زائدة تُحسب في الميزانية."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch29-p04",
+      "kicker": "الحيلة",
+      "kicker_en": "The trick",
+      "title": "قرار صغير في كل خطوة",
+      "title_en": "A small decision at each step",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الحيلة أن نبدأ من نقطة على الدائرة، ثم نتقدّم خطوة أفقية ونقرّر: هل ننزل خطوة رأسية أم لا؟ والقرار يُتخذ بخطأ صغير محسوب بالجمع والطرح، لا بجذر ولا بضرب، فتصير كل خطوة عملية رخيصة."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch29-p05",
+      "kicker": "التماثل",
+      "kicker_en": "Symmetry",
+      "title": "احسب ثمنًا وارسم ثمانية",
+      "title_en": "Compute one eighth, draw eight",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الدائرة متماثلة في ثمانية اتجاهات، فما يُحسب في ثمن واحد يُرسم في ثمانية مواضع بلا حساب جديد. وبهذا تنزل الكلفة إلى ثُمنها، ويبقى الشكل نفسه مطابقًا، لأن التماثل خاصية هندسية لا تقدير."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch29-p06",
+      "kicker": "الأثر",
+      "kicker_en": "The impact",
+      "title": "نقطة واحدة تحدّد الإطار",
+      "title_en": "One pixel decides the frame",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الدرس أوسع من الدوائر: في الرسوميات كل شيء يُقاس بعدد العمليات في الثانية، ولهذا تُستبدل الصيغ الدقيقة بصيغ تكرارية رخيصة تعطي النتيجة نفسها. والخطأ الصغير في البكسل لا يُرى، أما التوقف فيُرى."
+    },
+    {
+      "template": "takeaway",
+      "id": "algorithms-unplugged-ch29-p07",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "ما يبقى",
+      "title_en": "What stays",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": "list",
+      "note": "بقية الفصل: خوارزمية الدائرة، وتحليل الخطأ، والتماثل.",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "السرعة هنا ليست تحسينًا لاحقًا، بل شرط في تصميم الخوارزمية من أول سطر: لا جذور ولا ضرب، بل قرار بخطأ محسوب، وتماثل يُختصر به العمل."
+    },
+    {
+      "template": "closing",
+      "id": "algorithms-unplugged-ch29-p08",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "طريقة Gauß–Seidel التكرارية لحل المسائل الفيزيائية",
+      "title_en": "Gauß–Seidel Iterative Method for the Computation of Physical Problems",
+      "title_px": 96,
+      "byline": "القسم التالي · طريقة Gauß–Seidel التكرارية لحل المسائل الفيزيائية",
+      "url": "/book/algorithms-unplugged/ch30_gauss_seidel/index/",
+      "note": "Algorithms Unplugged — Berthold Vöcking, Helmut Alt, Martin Dietzfelbinger, Rüdiger Reischuk, Christian Scheideler, Heribert Vollmer, Dorothea Wagner (editors)",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "من الرسم إلى المحاكاة: الفصل التالي يحسب توزّع الحرارة في صفيحة بتكرار بسيط، حيث تصير كل نقطة متوسط جيرانها، حتى يستقرّ الحل."
+    }
+  ]
+}

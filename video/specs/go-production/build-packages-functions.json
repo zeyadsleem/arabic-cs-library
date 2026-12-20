@@ -1,0 +1,162 @@
+{
+ "id": "go-production/build-packages-functions",
+ "book": "go-production",
+ "title": "Build, Packages and Functions (البناء والحزم والدوال)",
+ "head_left": "Production grade Go from scratch (من الصفر إلى الإنتاج)",
+ "head_right": "Episode 7 · Build, Packages and Functions (الحلقة السابعة: البناء والحزم والدوال)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 8.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "Production grade Go from scratch",
+   "eyebrow_en": "",
+   "title": "البناء والحزم والدوال",
+   "title_en": "Build, Packages and Functions",
+   "title_px": 112,
+   "byline": "الحلقة السابعة · سبع وثلاثون حلقة",
+   "lede": "الحلقة السابعة: البناء والتشغيل، وحدود ما يُرى من الحزمة، وبنية الدالة.",
+   "stats": [
+    {
+     "value": "2",
+     "label": "أمران: بناء وتشغيل"
+    },
+    {
+     "value": "1",
+     "label": "قاعدة للرؤية"
+    },
+    {
+     "value": "2",
+     "label": "قيمة إرجاع أو أكثر"
+    }
+   ],
+   "id": "go-production-build-packages-functions-p01",
+   "reveal_at": "auto",
+   "narration": "الحلقة السابعة تبدأ بمثال يطبع تحية فيها حرف صيني، والسبب مقصود: Go تدعم الترميز العالمي أصلًا. ثم تنتقل إلى أمرَي البناء والتشغيل، وإلى حدود ما يُرى من الحزمة، وإلى بنية الدالة وقيم الإرجاع.",
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "section",
+   "kicker": "الترميز",
+   "kicker_en": "Encoding",
+   "title": "لماذا التحية بالصينية",
+   "title_en": "Why the greeting is in Chinese",
+   "title_px": 88,
+   "items": [
+    "ترميز قديم يحمل مئة وسبعة وعشرين حرفًا",
+    "الترميز العالمي يغطّي مئات اللغات",
+    "طباعة العربية بلا إعداد"
+   ],
+   "id": "go-production-build-packages-functions-p02",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "المثال الأول يطبع تحية فيها حرف صيني، والسبب أنّ Go تدعم UTF-8. اللغات القديمة عملت بترميز ASCII، وهو مئة وسبعة وعشرون حرفًا فقط، ثم جاء Unicode وتغطيته لآلاف الحروف. أن يطبع برنامجك نصًّا عربيًا دون إعداد ليس تفصيلًا صغيرًا، بل أثر قرار في تصميم اللغة."
+  },
+  {
+   "template": "section",
+   "kicker": "البناء",
+   "kicker_en": "Building",
+   "title": "بناء أم تشغيل",
+   "title_en": "build or run",
+   "title_px": 96,
+   "items": [
+    "أمر التشغيل يبني ثم يشغّل",
+    "أمر البناء يُخرج ملفًا تنفيذيًا",
+    "البناء لنظام آخر بمعاملَين"
+   ],
+   "id": "go-production-build-packages-functions-p03",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "أمر التشغيل يبني ثم يشغّل مباشرة، وأمر البناء يُخرج ملفًا تنفيذيًا تقف إلى جانبه وتشغّله. الأول يحفظ نتيجة البناء فيعيدها في المرة التالية ما دامت الملفات لم تتغيّر، فيُستخدم أثناء التطوير، والثاني يُستخدم حين توزّع أو تنشر، ويمكن البناء لنظام آخر بتحديد نظام الهدف ومعماريته."
+  },
+  {
+   "template": "section",
+   "kicker": "الحزم",
+   "kicker_en": "Packages",
+   "title": "ما يُرى من الحزمة",
+   "title_en": "What the package shows",
+   "title_px": 96,
+   "items": [
+    "اسم الحزمة قصير وبحروف صغيرة",
+    "حرف كبير: مرئي من الخارج",
+    "حرف صغير: يبقى داخل الحزمة"
+   ],
+   "id": "go-production-build-packages-functions-p04",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "اسم الحزمة يُكتب بحروف صغيرة ويطابق عادةً اسم المجلد، لأنه يُكتب في كل سطر تستخدم فيه شيئًا منها. وللحزم حدّ ثابت: ما يبدأ بحرف كبير يُرى من الخارج، وما يبدأ بحرف صغير يبقى داخلها، وهي قاعدة واحدة في اللغة كلها لا كلمات مفتاحية لكل حالة."
+  },
+  {
+   "template": "section",
+   "kicker": "الدوال",
+   "kicker_en": "Functions",
+   "title": "بنية الدالة والإرجاع",
+   "title_en": "The function and its returns",
+   "title_px": 88,
+   "items": [
+    "الكلمة ثم الاسم ثم المعاملات ثم نوع الإرجاع",
+    "الإرجاع إلزامي، والأنواع تُفحص عند البناء",
+    "قيم إرجاع متعدّدة تصنع معالجة الأخطاء"
+   ],
+   "id": "go-production-build-packages-functions-p05",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "بنية الدالة ثابتة: الكلمة المحجوزة، ثم الاسم، ثم المعاملات بأسمائها وأنواعها، ثم نوع الإرجاع وهو إلزامي، ثم الجسم. ولأن Go ثابتة الأنواع يظهر الخطأ عند البناء لا عند التشغيل، وأهم ما يميّز الدوال أنها تعيد أكثر من قيمة، وهذه هي الآلية التي تُبنى عليها معالجة الأخطاء في اللغة."
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "Takeaway",
+   "title": "الصراحة أولًا",
+   "title_en": "Explicitness first",
+   "title_px": 96,
+   "items": [
+    "ملف واحد يكفي للنشر",
+    "حدّ الرؤية في اسم واحد",
+    "الإرجاع المكتوب أوضح من المجرّد"
+   ],
+   "id": "go-production-build-packages-functions-p06",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "الخلاصة أنّ الصراحة هي الخيط الذي يربط الحلقة: ملف تنفيذي واحد يكفي للنشر، وحدّ الرؤية محسوم بحرف واحد في أول الاسم، والإرجاع المكتوب صريحًا أوضح من عودة مجرّدة في دالة طويلة، ولو كانت الصيغة الثانية أقصر."
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المتغيّرات",
+   "title_en": "variables",
+   "title_px": 104,
+   "byline": "الحلقة الثامنة من السلسلة",
+   "url": "/book/go-production/go/variables",
+   "note": "Production grade Go from scratch — Sriniously (YouTube playlist) (المصدر لا يذكر ترخيصًا)",
+   "id": "go-production-build-packages-functions-p07",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18,
+   "narration": "فإن أردت أن تعرف كيف تُعلن المتغيّرات في Go وأي صيغ الإعلان تُستخدم، فالحلقة التالية تبدأ من هناك."
+  }
+ ],
+ "provenance": {
+  "page": "content/go-production/go--build-packages-functions.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

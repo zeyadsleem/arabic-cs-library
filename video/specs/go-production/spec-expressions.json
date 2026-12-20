@@ -1,0 +1,162 @@
+{
+ "id": "go-production/spec-expressions",
+ "book": "go-production",
+ "title": "Selectors and Statements (التعبيرات والجمل)",
+ "head_left": "Production grade Go from scratch (من الصفر إلى الإنتاج)",
+ "head_right": "Episode 22 · Selectors and Statements (الحلقة الثانية والعشرون: التعبيرات والجمل)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 8.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "Production grade Go from scratch",
+   "eyebrow_en": "",
+   "title": "التعبيرات والجمل",
+   "title_en": "Selectors and Statements",
+   "title_px": 112,
+   "byline": "الحلقة الثانية والعشرون · سبع وثلاثون حلقة",
+   "lede": "الحلقة الثانية والعشرون: من القيم الحرفية إلى المحدِّد والتقطيع، ثم تفاصيل تمنع أخطاء صامتة.",
+   "stats": [
+    {
+     "value": "3",
+     "label": "تفاصيل تمنع أخطاء صامتة"
+    },
+    {
+     "value": "1",
+     "label": "معامل يرفض أن يكون تعبيرًا"
+    },
+    {
+     "value": "0",
+     "label": "تحويل يحدث تلقائيًا"
+    }
+   ],
+   "id": "go-production-spec-expressions-p01",
+   "reveal_at": "auto",
+   "narration": "الحلقة الثانية والعشرون تقرأ كيف تُبنى التعبيرات بعد الأنواع والتصريحات: من القيم الحرفية إلى المحدِّد الذي يصل إلى الحقول والطرائق، إلى الفهرسة والتقطيع، إلى المعاملات والتحويلات، ثم إلى ثلاث قواعد صغيرة تمنع أخطاء لا يظهر منها شيء حتى الإنتاج.",
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "section",
+   "kicker": "المحدِّد",
+   "kicker_en": "The selector",
+   "title": "النقطة والترقّي",
+   "title_en": "The dot and promotion",
+   "title_px": 96,
+   "items": [
+    "النقطة تصل إلى الحقل والطريقة",
+    "التضمين يُرقّي الحقول",
+    "المسار الكامل يبقى متاحًا"
+   ],
+   "id": "go-production-spec-expressions-p02",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "النقطة أداة الوصول إلى الحقل والطريقة والاسم في حزمة أخرى. ومع التضمين تُرقّى الحقول والطرائق من النوع المُضمَّن إلى النوع الحاوي، فتصل إليها مباشرةً وكأنها حقوله، ويبقى المسار الكامل متاحًا لمن يريد الوضوح. وهذا الترقّي هو بديل Go عن الوراثة."
+  },
+  {
+   "template": "section",
+   "kicker": "الفهرسة",
+   "kicker_en": "Indexing",
+   "title": "داخل المدى",
+   "title_en": "Inside the range",
+   "title_px": 104,
+   "items": [
+    "الفهرس الثابت يُفحص عند الترجمة",
+    "المحسوب وقت التشغيل يُوقف البرنامج",
+    "التقطيع يشير إلى المصفوفة نفسها"
+   ],
+   "id": "go-production-spec-expressions-p03",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "الفهرس الثابت يجب أن يكون داخل المدى وإلا رفضه المترجم، أما الفهرس المحسوب وقت التشغيل فإن خرج عن المدى أوقف البرنامج. والتقطيع يأخذ حدًّا أدنى وحدًّا أعلى والحدّ الأعلى مستبعد دائمًا، والقطاع الناتج يشير إلى المصفوفة نفسها فتعديله يعدّلها."
+  },
+  {
+   "template": "section",
+   "kicker": "النداء",
+   "kicker_en": "Invocation",
+   "title": "وسائط متغيّرة",
+   "title_en": "Variadic arguments",
+   "title_px": 96,
+   "items": [
+    "الوسائط المتغيّرة تجمع ما يُمرَّر في قطاع",
+    "بلا وسائط يكون الطول صفرًا",
+    "تأكيد النوع له صيغتان"
+   ],
+   "id": "go-production-spec-expressions-p04",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "النداء المباشر يمرّر الوسائط بالترتيب، والوسائط المتغيّرة تجمع كل ما يُمرَّر بعد المعامل الأول في قطاع واحد، وحين لا يُمرَّر شيء يكون طوله صفرًا. وتأكيد النوع له صيغتان: واحدة تُعيد القيمة وتُوقف البرنامج عند الفشل، وأخرى تُعيد القيمة ومعها قيمة منطقية فلا تُوقفه."
+  },
+  {
+   "template": "section",
+   "kicker": "التحويلات",
+   "kicker_en": "Conversions",
+   "title": "لا تحويل خفي",
+   "title_en": "No hidden conversion",
+   "title_px": 104,
+   "items": [
+    "النوع الأساسي الواحد لا يكفي",
+    "التحويل يجعل النية مكتوبة",
+    "يفقد بيانات في بعض الحالات"
+   ],
+   "id": "go-production-spec-expressions-p05",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "لا تحويل خفي بين الأنواع ولو كان النوع الأساسي واحدًا. هذه الصراحة مقصودة، لأن التحويل يجعل النية مكتوبة ويمنع خلط الوحدات الذي يُنتج أخطاء صامتة. وفي المقابل قد يفقد التحويل بيانات: تحويل عشري إلى صحيح يحذف الكسر ولا يقرّبه، وتحويل عدد كبير إلى نوع أصغر يقتطع البتات الزائدة."
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "Takeaway",
+   "title": "تفاصيل تمنع أخطاء صامتة",
+   "title_en": "Details that prevent silent errors",
+   "title_px": 88,
+   "items": [
+    "الزيادة جملة لا تعبير",
+    "عند الشك ضع الأقواس",
+    "القوس الواضح أفضل من قاعدة محفوظة خطأً"
+   ],
+   "id": "go-production-spec-expressions-p06",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "ثلاث قواعد صغيرة تُوفّر وقتًا كبيرًا. الأولى أنّ الزيادة والنقصان جملتان لا تعبيران، فلا يمكن استخدامهما داخل تعبير آخر. والثانية أنّ أسبقية المعاملات تُقرأ من جدول المواصفة، ومن مفاجآتها أنّ معاملات البت قد تسبق المقارنة، فعند الشك ضع الأقواس. والثالثة أنّ التحويل بين الأعداد قد يفقد بيانات، والمترجم لا يمنعك."
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "فلسفة Go وتنسيقها وأسماؤها",
+   "title_en": "Introduction to effective go",
+   "title_px": 80,
+   "byline": "الحلقة الثالثة والعشرون من السلسلة",
+   "url": "/book/go-production/go/effective-philosophy",
+   "note": "Production grade Go from scratch — Sriniously (YouTube playlist) (المصدر لا يذكر ترخيصًا)",
+   "id": "go-production-spec-expressions-p07",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18,
+   "narration": "فإن أردت أن تعرف كيف تُكتب Go على الطريقة الاصطلاحية، فالحلقة التالية تفتح وثيقة الأسلوب الفعّال."
+  }
+ ],
+ "provenance": {
+  "page": "content/go-production/go--spec-expressions.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

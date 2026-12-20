@@ -1,0 +1,162 @@
+{
+ "id": "go-production/spec-types-and-channels",
+ "book": "go-production",
+ "title": "Type Identity and Channels (تطابق الأنواع والقنوات)",
+ "head_left": "Production grade Go from scratch (من الصفر إلى الإنتاج)",
+ "head_right": "Episode 20 · Type Identity and Channels (الحلقة العشرون: تطابق الأنواع والقنوات)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 8.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "Production grade Go from scratch",
+   "eyebrow_en": "",
+   "title": "تطابق الأنواع والقنوات",
+   "title_en": "Type Identity and Channels",
+   "title_px": 112,
+   "byline": "الحلقة العشرون · سبع وثلاثون حلقة",
+   "lede": "الحلقة العشرون: متى يكون نوعان متماثلين، ومتى تُسند قيمة، وما تعنيه سعة القناة.",
+   "stats": [
+    {
+     "value": "2",
+     "label": "اتجاهان للقناة"
+    },
+    {
+     "value": "1",
+     "label": "قاعدة للتطابق"
+    },
+    {
+     "value": "0",
+     "label": "تهيئة تلقائية للقناة"
+    }
+   ],
+   "id": "go-production-spec-types-and-channels-p01",
+   "reveal_at": "auto",
+   "narration": "الحلقة العشرون تنتقل إلى سؤال عملي: متى يكون نوعان متماثلين، ومتى تُسند قيمة من نوع إلى متغيّر من نوع آخر. وقبل ذلك تقرأ القوائم والقنوات في المواصفة، لأن سلوكهما هو ما يوضّح قواعد التطابق والإسناد أكثر من أي مثال مجرّد.",
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "section",
+   "kicker": "القوائم",
+   "kicker_en": "Maps",
+   "title": "مفتاح قابل للمقارنة",
+   "title_en": "A comparable key",
+   "title_px": 88,
+   "items": [
+    "المفتاح يجب أن يدعم المقارنة",
+    "السعة الابتدائية ليست حدًّا أقصى",
+    "التصريح وحده يجعلها غير قابلة للكتابة"
+   ],
+   "id": "go-production-spec-types-and-channels-p02",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "القائمة نوع تجزئة، ومفتاحها يجب أن يكون نوعه قابلًا للمقارنة، وإن كان واجهة وجب أن يكون نوعها الديناميكي قابلًا للمقارنة. والسعة الابتدائية ليست حدًّا أقصى لأن القائمة تكبر دائمًا، لكنها توفّر عمليات إعادة تنظيم حين تعرف الحجم التقريبي. والقائمة المُصرَّحة بلا إنشاء لا تُكتب فيها."
+  },
+  {
+   "template": "section",
+   "kicker": "القنوات",
+   "kicker_en": "Channels",
+   "title": "الاتجاه في النوع",
+   "title_en": "Direction in the type",
+   "title_px": 96,
+   "items": [
+    "قناة ثنائية وأخرى أحادية",
+    "التوقيع يقول ما تفعله الدالة",
+    "قناة غير مُنشأة تحجب إلى الأبد"
+   ],
+   "id": "go-production-spec-types-and-channels-p03",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "اتجاه القناة جزء من نوعها: ثنائية، أو للإرسال فقط، أو للاستقبال فقط. والقناة ثنائية الاتجاه تُمرَّر إلى دالة تُعلن معاملها للإرسال فقط فتصبح داخلها للإرسال، وهذا تقييد مقصود لأن التوقيع يقول ما تفعله الدالة بالقناة. وقناة غير مُنشأة لا تكون جاهزة أبدًا، فالإرسال والاستقبال عليها يحجبان إلى الأبد."
+  },
+  {
+   "template": "section",
+   "kicker": "التطابق",
+   "kicker_en": "Identity",
+   "title": "قواعد لكل شكل",
+   "title_en": "Rules for each shape",
+   "title_px": 96,
+   "items": [
+    "النوع المسمّى نوع جديد تمامًا",
+    "المصفوفتان تتطابقان بالطول والعنصر",
+    "البنيتان بالأسماء والأنواع والترتيب"
+   ],
+   "id": "go-production-spec-types-and-channels-p04",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "متى يكون نوعان متماثلين؟ القاعدة الأولى أنّ النوع المسمّى نوع جديد تمامًا لا يساوي نوعه الأساسي ولا أي نوع آخر. ثم لكل شكل قاعدته: المصفوفتان تتطابقان إذا تطابق نوع العنصر والطول، والقطاعان إذا تطابق نوع العنصر، والبنيتان إذا تطابقت أسماء الحقول وأنواعها ووسومها وبترتيبها."
+  },
+  {
+   "template": "section",
+   "kicker": "الإسناد",
+   "kicker_en": "Assignability",
+   "title": "متى تُسند",
+   "title_en": "When it is allowed",
+   "title_px": 104,
+   "items": [
+    "التطابق يسمح بالإسناد",
+    "واجهة يُحقّقها النوع تُقبل",
+    "قناة ثنائية تُسند إلى أحادية"
+   ],
+   "id": "go-production-spec-types-and-channels-p05",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "قيمة من نوع تُسند إلى متغيّر من نوع آخر في حالات قليلة تنصّ عليها المواصفة: التطابق، أو أن يكون النوع الثاني واجهة يُحقّقها الأول، أو أن تكون القناة ثنائية الاتجاه وتُسند إلى قناة أحادية. وما عدا ذلك يحتاج تحويلًا صريحًا، والمترجم يرفض ما ليس في القائمة."
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "Takeaway",
+   "title": "أطقم الطرائق",
+   "title_en": "Method sets",
+   "title_px": 104,
+   "items": [
+    "طقم القيمة طرائقها وحدها",
+    "طقم المؤشر يضم طرائق الاثنين",
+    "من هنا جاء فرق الواجهة"
+   ],
+   "id": "go-production-spec-types-and-channels-p06",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "طقم طرائق النوع هو كل الطرائق المعرَّفة بمستقبِل ذلك النوع، وطقم طرائق المؤشر إليه يشمل طرائق النوع وطرائق المؤشر معًا. وهذا هو السبب الهندسي لما رأيناه في درس الواجهات: المؤشر يُحقّق واجهة فيها طريقة بمستقبِل مؤشر، والقيمة لا تُحقّقها، والفرق يحدّد أي القيم تصلح لمتغيّر واجهة."
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "النطاق والمعرّفات والتصريحات",
+   "title_en": "Declarations and scope",
+   "title_px": 80,
+   "byline": "الحلقة الحادية والعشرون من السلسلة",
+   "url": "/book/go-production/go/spec-scope",
+   "note": "Production grade Go from scratch — Sriniously (YouTube playlist) (المصدر لا يذكر ترخيصًا)",
+   "id": "go-production-spec-types-and-channels-p07",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18,
+   "narration": "فإن أردت أن تعرف كيف تُبنى الكتل والنطاقات، فالحلقة التالية تشرح التصريحات والنطاق."
+  }
+ ],
+ "provenance": {
+  "page": "content/go-production/go--spec-types-and-channels.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

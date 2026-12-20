@@ -1,0 +1,161 @@
+{
+  "id": "go-style/guide",
+  "book": "go-style",
+  "title": "Go Style Guide (دليل أسلوب Go)",
+  "head_left": "Go Style Guide (دليل الأسلوب)",
+  "head_right": "Guide (الدليل)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 5.2
+  },
+  "provenance": {
+    "page": "content/go-style/guide--index.md",
+    "narration_source": "Achird reading of the narration text in this spec"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "go-style-guide-p01",
+      "eyebrow": "الدرس الثاني",
+      "eyebrow_en": "The second lesson",
+      "title": "دليل أسلوب Go",
+      "title_en": "The Go Style Guide",
+      "title_px": 88,
+      "byline": "Google · دليل الأسلوب الرسمي",
+      "lede": "المبادئ التي يُقاس عليها كل قرار في الدليل، قبل أن تُحفظ القواعد.",
+      "stats": [
+        {
+          "value": "2",
+          "label": "مبدأ"
+        },
+        {
+          "value": "3",
+          "label": "إرشادات أساسية"
+        }
+      ],
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "هذه صفحة المبادئ: لا تسرد كل قاعدة، بل تضع الإطار الذي تُقرأ به بقية الصفحات. من فهم المبادئ استطاع أن يحكم في حالة لم يجد لها نصًّا، ومن حفظ القواعد بلا مبادئ احتاج أن يسأل عن كل حالة جديدة."
+    },
+    {
+      "template": "section",
+      "id": "go-style-guide-p02",
+      "kicker": "الدليل · المبادئ",
+      "kicker_en": "Guide · Principles",
+      "title": "الوضوح أولًا",
+      "title_en": "Clarity first",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "اقرأ لا تكتب",
+        "البساطة قبل الاختزال",
+        "والصيانة على المدى الطويل"
+      ],
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "أول المبادئ أن الشيفرة تُقرأ أكثر مما تُكتب، وأن الوضوح هو ما يجعل القارئ يفهم النية بلا سؤال. والبساطة ليست اختصارًا: قد تكون الشيفرة الأطول أوضح، ولهذا يُقاس القرار بما يفعله للقارئ لا بعدد أسطره."
+    },
+    {
+      "template": "section",
+      "id": "go-style-guide-p03",
+      "kicker": "الدليل · المبادئ",
+      "kicker_en": "Guide · Principles",
+      "title": "الاتساق مع المحيط",
+      "title_en": "Consistency with the codebase",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "اتسق مع الملف",
+        "ثم مع الحزمة",
+        "ثم مع المشروع"
+      ],
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "المبدأ الثاني أن الاتساق قيمة في نفسه: الشيفرة التي تشبه ما حولها أسهل في المراجعة والصيانة، حتى لو كان الأسلوب الآخر صحيحًا. ولهذا يُقرأ السياق أولًا، ويُقدَّم أسلوب الملف والحزمة على تفضيل شخصي."
+    },
+    {
+      "template": "section",
+      "id": "go-style-guide-p04",
+      "kicker": "الدليل · الإرشادات",
+      "kicker_en": "Guide · Core guidelines",
+      "title": "ما يعنيه الدليل",
+      "title_en": "What the guide means",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "دليل لا قانون",
+        "ومراجعة بشرية",
+        "وتحسين مستمر"
+      ],
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "الإرشادات الأساسية تبيّن أن الدليل ليس قانونًا يُعاقب على مخالفته، بل مرجع تقرأه قبل أن تكتب وتسأل عنه في المراجعة. والمخالفة الواعية المبرَّرة أفضل من الالتزام الأعمى بقاعدة لا تناسب الحالة."
+    },
+    {
+      "template": "section",
+      "id": "go-style-guide-p05",
+      "kicker": "الدليل · الحدود",
+      "kicker_en": "Guide · The limits",
+      "title": "ما لا يجيب عنه",
+      "title_en": "What it does not answer",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "ليس بديلًا عن الاختبار",
+        "ولا عن القياس",
+        "ولا عن الحكم"
+      ],
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "الدليل لا يقرّر أي خوارزمية تختار، ولا أي بنية تناسب مشروعك، ولا متى تكفي الشيفرة. هذه أحكام تُبنى على القياس والاختبار، والدليل يضبط الشكل لا القرار، ومن انتظر منه قرارًا هندسيًّا لم يجده."
+    },
+    {
+      "template": "takeaway",
+      "id": "go-style-guide-p06",
+      "eyebrow": "الدرس الثاني",
+      "eyebrow_en": "The second lesson",
+      "title": "ما بقي معك",
+      "title_en": "What stays with you",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الوضوح للقارئ",
+        "الاتساق مع المحيط",
+        "والدليل مرجع لا قانون"
+      ],
+      "reveal_at": "auto",
+      "duration": 21,
+      "narration": "ما يبقى من صفحة المبادئ ثلاثة: اكتب لقارئ لا لنفسك، واتسق مع ما حولك قبل أن تُفضّل أسلوبك، واقرأ الدليل مرجعًا لا قانونًا. ومن حمل الثلاثة استطاع أن يقرأ بقية الدليل بفهم لا بحفظ."
+    },
+    {
+      "template": "closing",
+      "id": "go-style-guide-p99",
+      "eyebrow": "الدرس الثاني",
+      "eyebrow_en": "The second lesson",
+      "title": "قرارات أسلوب Go (1 من 2)",
+      "title_en": "Go Style Decisions (1 of 2)",
+      "title_px": 104,
+      "byline": "دليل أسلوب Go من Google",
+      "url": "/book/go-style/decisions-1/index/",
+      "note": "دليل أسلوب Go من Google — Google (CC BY 3.0) · الترجمة العربية · ⁦creativecommons.org/licenses/by/3.0⁩",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "بعد المبادئ تأتي القرارات: ما اختاره فريق Go فعلًا حين تعارضت الخيارات. الدرس التالي يبدأ بالتسمية والتعليقات والاستيرادات والأخطاء."
+    }
+  ]
+}

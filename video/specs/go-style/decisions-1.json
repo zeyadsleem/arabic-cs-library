@@ -1,0 +1,161 @@
+{
+  "id": "go-style/decisions-1",
+  "book": "go-style",
+  "title": "Go Style Decisions (1 of 2) [قرارات أسلوب Go (1 من 2)]",
+  "head_left": "Go Style Guide (دليل الأسلوب)",
+  "head_right": "Decisions · part one (القرارات · الجزء الأول)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 5.2
+  },
+  "provenance": {
+    "page": "content/go-style/decisions-1--index.md",
+    "narration_source": "Achird reading of the narration text in this spec"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "go-style-d1-p01",
+      "eyebrow": "الدرس الثالث",
+      "eyebrow_en": "The third lesson",
+      "title": "قرارات أسلوب Go",
+      "title_en": "Go Style Decisions",
+      "title_px": 88,
+      "byline": "Google · دليل الأسلوب الرسمي",
+      "lede": "ما قرّره فريق Go حين تعارضت خيارات متساوية في الصحة.",
+      "stats": [
+        {
+          "value": "5",
+          "label": "أقسام"
+        },
+        {
+          "value": "1 من 2",
+          "label": "الجزء"
+        }
+      ],
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "الدليل لا يكتفي بالمبادئ، بل يقرّر: من بين أسلوبين صحيحين يختار واحدًا ويشرح لماذا. وهذه الصفحة أول جزء من القرارات، وفيها التسمية والتعليقات والاستيرادات والأخطاء، وكلها قرارات تراها في كل ملف تكتبه."
+    },
+    {
+      "template": "section",
+      "id": "go-style-d1-p02",
+      "kicker": "القرارات · التسمية",
+      "kicker_en": "Decisions · Naming",
+      "title": "الأسماء تُختصر بحسب المسافة",
+      "title_en": "Names shorten with distance",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "اسم طويل لما بعُد",
+        "وقصير لما قرب",
+        "ولا تكرار للمعنى"
+      ],
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "قاعدة التسمية أن الاسم يُختصر بقدر ما يقرب استعماله: ما يُستعمل مرة واحدة في ملف يوصف كاملًا، وما يُستعمل في كل سطر يكفيه حرف. والهدف أن يفهم القارئ الاسم من موضعه، لا أن يبحث عن تعريفه."
+    },
+    {
+      "template": "section",
+      "id": "go-style-d1-p03",
+      "kicker": "القرارات · التعليقات",
+      "kicker_en": "Decisions · Commentary",
+      "title": "التعليق يشرح لماذا",
+      "title_en": "Comments explain why",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "لماذا لا ماذا",
+        "ووثّق العقد",
+        "وابدأ باسم المُعلَن"
+      ],
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "التعليق الجيد يشرح لماذا فُعل الشيء، لا ماذا يفعل السطر، لأن الشيفرة تقول ماذا بنفسها. ويبدأ تعليق التصريح باسمه، ويصف العقد: ما يضمنه، وما لا يضمنه، وما يفترضه في المدخلات."
+    },
+    {
+      "template": "section",
+      "id": "go-style-d1-p04",
+      "kicker": "القرارات · الاستيراد",
+      "kicker_en": "Decisions · Imports",
+      "title": "مجموعات مرتّبة",
+      "title_en": "Ordered groups",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "المكتبة القياسية أولًا",
+        "ثم الخارجية",
+        "وبينها سطر فارغ"
+      ],
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "الاستيرادات تُرتَّب في مجموعات: المكتبة القياسية، ثم الحزم الخارجية، ويُفصل بينهما بسطر فارغ. والترتيب ليس ذوقًا: يجعل التبعية الخارجية ظاهرة من أول نظرة، فيرى المراجع ما أُضيف إلى المشروع."
+    },
+    {
+      "template": "section",
+      "id": "go-style-d1-p05",
+      "kicker": "القرارات · الأخطاء",
+      "kicker_en": "Decisions · Errors",
+      "title": "الخطأ قيمة تُعاد",
+      "title_en": "Errors are returned values",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "لا تُخفِ الخطأ",
+        "ولا تُسجّله مرتين",
+        "وأضف السياق"
+      ],
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "الخطأ في Go قيمة تُعاد وتُفحص، لا استثناء يُلتقط. ولهذا لا يُهمل خطأ ولا يُسجَّل في مكانين، لأن التسجيل المكرر يجعل السجل صاخبًا. والخطأ يُغلَّف بالسياق عند العودة، حتى يعرف من يقرأ السجل أين حدث."
+    },
+    {
+      "template": "takeaway",
+      "id": "go-style-d1-p06",
+      "eyebrow": "الدرس الثالث",
+      "eyebrow_en": "The third lesson",
+      "title": "ما بقي معك",
+      "title_en": "What stays with you",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الاسم بقدر المسافة",
+        "والتعليق للسبب",
+        "والخطأ سياق يُعاد"
+      ],
+      "reveal_at": "auto",
+      "duration": 21,
+      "narration": "ما يبقى أن هذه القرارات ليست ذوقًا بل نتيجة: اسم يُختصر بقدر بعده، وتعليق يقول السبب، وخطأ يحمل سياقه. ومن طبّقها صار ملفه مفهومًا لمن يقرأه أول مرة، وهذا هو المقياس الحقيقي."
+    },
+    {
+      "template": "closing",
+      "id": "go-style-d1-p99",
+      "eyebrow": "الدرس الثالث",
+      "eyebrow_en": "The third lesson",
+      "title": "قرارات أسلوب Go (2 من 2)",
+      "title_en": "Go Style Decisions (2 of 2)",
+      "title_px": 104,
+      "byline": "دليل أسلوب Go من Google",
+      "url": "/book/go-style/decisions-2/index/",
+      "note": "دليل أسلوب Go من Google — Google (CC BY 3.0) · الترجمة العربية · ⁦creativecommons.org/licenses/by/3.0⁩",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "يبقى الجزء الثاني من القرارات: اللغة والمكتبات الشائعة وفشل الاختبارات وبنيتها، ثم قضايا تركها الدليل بلا قرار صريح."
+    }
+  ]
+}

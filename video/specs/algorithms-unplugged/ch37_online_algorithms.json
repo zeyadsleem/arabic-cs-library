@@ -1,0 +1,148 @@
+{
+  "id": "algorithms-unplugged/ch37_online_algorithms",
+  "book": "algorithms-unplugged",
+  "title": "Online Algorithms – What Is It Worth to Know the Future? (الخوارزميات الفورية — ما قيمة معرفة المستقبل؟)",
+  "head_left": "Algorithms Unplugged (الخوارزميات بدون حاسوب)",
+  "head_right": "Chapter thirty-seven (الفصل السابع والثلاثون)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 9.0
+  },
+  "provenance": {
+    "page": "content/algorithms-unplugged/ch37_online_algorithms--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "algorithms-unplugged-ch37-p01",
+      "eyebrow": "الفصل السابع والثلاثون · التحسين",
+      "eyebrow_en": "Chapter thirty-seven · Optimization",
+      "title": "الخوارزميات الفورية",
+      "title_en": "Online Algorithms – What Is It Worth to Know the Future?",
+      "title_px": 116,
+      "byline": "Susanne Albers · Swen Schmelzer",
+      "lede": "تستأجر الزلاجات أم تشتريها، وأنت لا تعرف كم يومًا ستتزلّج؟",
+      "stats": "list",
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "قرار تُتخذه قبل أن تعرف ما سيأتي: تستأجر الزلاجات كل يوم، أم تشتريها مرة واحدة؟ الفصل يعرض الخوارزميات الفورية، التي تقرّر بلا معرفة بالمستقبل، ويقارنها بخوارزمية تعرف كل شيء مسبقًا، وهذا ما يسمّى قرارًا فوريًّا."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch37-p02",
+      "kicker": "المسألة",
+      "kicker_en": "The problem",
+      "title": "قرار بلا معرفة",
+      "title_en": "A decision without knowledge",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "في مسألة الزلاجات، الاستئجار يكلّف قليلًا كل يوم، والشراء يكلّف كثيرًا مرة واحدة. وإن عرفت أنك ستتزلّج ثلاثين يومًا اشتريت، وإن عرفت أنها يومان استأجرت. لكنك لا تعرف، وهذا هو جوهر المسألة."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch37-p03",
+      "kicker": "المعيار",
+      "kicker_en": "The measure",
+      "title": "قارن بمن يعرف الغيب",
+      "title_en": "Compare with the one who knows",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "نقيس الخوارزمية بنسبة كلفتها إلى كلفة أفضل خيار ممكن لو عرفنا المستقبل. وهذه النسبة تُسمّى الكلفة التنافسية، وهي التي تحكم على خوارزمية فورية: كم تدفع زيادة لأنك قرّرت بلا معرفة؟ ولا تُقاس بمتوسط الحالات."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch37-p04",
+      "kicker": "الاستراتيجية",
+      "kicker_en": "The strategy",
+      "title": "استأجر ثم اشترِ",
+      "title_en": "Rent, then buy",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الاستراتيجية الأفضل أن تستأجر حتى يصير مجموع ما دفعته مساويًا لثمن الشراء، ثم تشتري. وبهذا لا تدفع أكثر من ضعف ما يدفعه من يعرف المستقبل، أيا كان عدد الأيام، وهذه نسبة لا يمكن تحسينها كثيرًا."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch37-p05",
+      "kicker": "التنافسية",
+      "kicker_en": "Competitiveness",
+      "title": "الأسوأ حالة هي الحكم",
+      "title_en": "The worst case decides",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الحكم على الخوارزمية يكون في أسوأ حالة، لا في المتوسط: نبحث عن الحالة التي تخسر فيها أكثر، ونجعل الخوارزمية تحسن فيها. ولهذا تُصمَّم الاستراتيجيات لتحدّ الأسوأ، لا لتكون مثالية في الأغلب، لا في الحالة المتوسطة."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch37-p06",
+      "kicker": "أين تظهر",
+      "kicker_en": "Where it appears",
+      "title": "قرارات لا تُؤجَّل",
+      "title_en": "Decisions that cannot wait",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "المسألة في كل نظام يقرّر قبل أن يعرف: تخصيص ذاكرة، وتوجيه حزم في الشبكة، وتوظيف خادم، وإدارة مخزون. وفي كل حالة تُتخذ قرارات متتابعة بلا معرفة كاملة، ويُقاس نجاحها بما تكلّفه في الأسوأ."
+    },
+    {
+      "template": "takeaway",
+      "id": "algorithms-unplugged-ch37-p07",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "What stays",
+      "title_en": "What stays",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": "list",
+      "note": "بقية الفصل: مسألة الزلاجات، والكلفة التنافسية، وأمثلة أخرى.",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "معرفة المستقبل لها ثمن يُقاس: الخوارزمية الفورية الجيدة لا تعرف الغيب، لكنها تضمن ألا تدفع أكثر من ضعف من يعرفه. وهذا الضمان هو كل ما نملكه حين لا نملك الغيب."
+    },
+    {
+      "template": "closing",
+      "id": "algorithms-unplugged-ch37-p08",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "التعبئة في الصناديق أو «كيف أُدخل أشيائي إلى الصناديق؟»",
+      "title_en": "Bin Packing or “How Do I Get My Stuff into the Boxes?”",
+      "title_px": 96,
+      "byline": "القسم التالي · التعبئة في الصناديق أو «كيف أُدخل أشيائي إلى الصناديق؟»",
+      "url": "/book/algorithms-unplugged/ch38_bin_packing/index/",
+      "note": "Algorithms Unplugged — Berthold Vöcking, Helmut Alt, Martin Dietzfelbinger, Rüdiger Reischuk, Christian Scheideler, Heribert Vollmer, Dorothea Wagner (editors)",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "من قرار بلا معرفة إلى تعبئة صناديق: الفصل التالي يسأل كيف نضع أشياء كثيرة في أقل عدد من الصناديق، وكم تقترب الطرق السريعة من الحل الأمثل."
+    }
+  ]
+}

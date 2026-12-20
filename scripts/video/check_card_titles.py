@@ -56,7 +56,7 @@ def main():
     ap.add_argument("--sections", default=os.path.join(REPO, "src", "lib", "generated", "sections"))
     args = ap.parse_args()
 
-    agree, differ, missing, book_root = [], [], [], []
+    agree, differ, missing, book_root, offsite = [], [], [], [], []
     cards = 0
     # The book's own page, for the cards that close a book rather than hand the reader
     # on: /book/<book>/ and /book/<book>/index both serve it, and its title is the
@@ -91,7 +91,14 @@ def main():
                     book_root.append((spec.get("id"), scene.get("id"), url, book.get("title")))
                     continue
             if len(parts) < 4 or parts[0] != "book":
-                missing.append((spec.get("id"), scene.get("id"), url, "url not a page path"))
+                # A card that points at the source document rather than at a page of
+                # this library has nothing on disk to read, and that is not the same
+                # finding as a card whose page is missing. Counting them together said
+                # "19 unreadable" when nothing was unreadable (main, 20 Dec 2026).
+                if url.startswith(("http://", "https://")):
+                    offsite.append((spec.get("id"), scene.get("id"), url))
+                else:
+                    missing.append((spec.get("id"), scene.get("id"), url, "url not a page path"))
                 continue
             _, book, chapter, slug = parts[:4]
             sec = os.path.join(args.sections, "%s__%s--%s.json" % (book, chapter, slug))
@@ -127,6 +134,12 @@ def main():
         for sid, card, url, title in book_root[:6]:
             print("  %s %s -> %s (%s)" % (sid, card, url, title))
         print()
+    if offsite:
+        print("closing cards that point off-site, at the source document rather than at a "
+              "page of this library, so there is no page title to compare:")
+        for sid, card, url in offsite:
+            print("  %s %s -> %s" % (sid, card, url))
+        print()
     if missing:
         print("closing cards whose destination could not be read:")
         for sid, card, url, why in missing:
@@ -150,9 +163,9 @@ def main():
     if len(multi) > 10:
         print("  ... and %d more" % (len(multi) - 10))
     print()
-    print("check_card_titles: %d closing cards with a destination: %d agree, %d differ, %d unreadable;"
-          " %d title(s) with more than one parenthetical."
-          % (cards, len(agree), len(differ), len(missing), len(multi)))
+    print("check_card_titles: %d closing cards with a destination: %d agree, %d differ, "
+          "%d off-site (no page to read), %d unreadable; %d title(s) with more than one parenthetical."
+          % (cards, len(agree), len(differ), len(offsite), len(missing), len(multi)))
     return 0
 
 

@@ -1,0 +1,148 @@
+{
+  "id": "algorithms-unplugged/ch33_minimum_spanning_trees",
+  "book": "algorithms-unplugged",
+  "title": "Minimum Spanning Trees (Sometimes Greed Pays Off . . .) (أشجار الامتداد الدنيا (أحيانًا يثمر الجشع . . .))",
+  "head_left": "Algorithms Unplugged (الخوارزميات بدون حاسوب)",
+  "head_right": "Chapter thirty-three (الفصل الثالث والثلاثون)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 9.0
+  },
+  "provenance": {
+    "page": "content/algorithms-unplugged/ch33_minimum_spanning_trees--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "algorithms-unplugged-ch33-p01",
+      "eyebrow": "الفصل الثالث والثلاثون · التحسين",
+      "eyebrow_en": "Chapter thirty-three · Optimization",
+      "title": "أشجار الامتداد الدنيا",
+      "title_en": "Minimum Spanning Trees",
+      "title_px": 116,
+      "byline": "Katharina Skutella · Martin Skutella",
+      "lede": "أرخص شبكة تربط كل المدن: هل يكفي أن تختار أرخص خط في كل مرة؟",
+      "stats": "list",
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "شبكة كهرباء أو خطوط هاتف يجب أن تربط كل المدن بأقل تكلفة، بلا دائرة زائدة. الفصل يعرض أشجار الامتداد الدنيا، ويبيّن أن اختيار أرخص خط في كل خطوة يعطي الحل الأمثل، لا مجرد حلّ مقبول."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch33-p02",
+      "kicker": "المسألة",
+      "kicker_en": "The problem",
+      "title": "ربط بلا دوائر",
+      "title_en": "Connect without cycles",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "المطلوب شبكة تربط كل المدن، ولا تحتوي دائرة، لأن أي دائرة تعني خطًّا زائدًا يمكن حذفه بلا فصل الشبكة. ولهذا تكون الشبكة شجرة، وعدد خطوطها يقلّ عن عدد المدن بواحد بالضبط، أيا كان شكلها."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch33-p03",
+      "kicker": "الجشع",
+      "kicker_en": "The greedy choice",
+      "title": "أرخص خط لا يصنع دائرة",
+      "title_en": "The cheapest line that makes no cycle",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "الخوارزمية الجشعة ترتّب الخطوط من الأرخص، وتأخذ كل خط لا يصنع دائرة مع ما أُخذ قبله، وتترك ما يصنعها. وبعد أن يُفحص كل خط تكون النتيجة شجرة تمتدّ على كل المدن، بلا اختيار عشوائي ولا رجوع."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch33-p04",
+      "kicker": "لماذا يصحّ",
+      "kicker_en": "Why it is correct",
+      "title": "القطع والخاصية",
+      "title_en": "The cut property",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "يصحّ هذا بخاصية القطع: خُذ أي تقسيم للمدن إلى مجموعتين، فأرخص خط يعبر بينهما لا بدّ أن يكون في الشجرة المثلى. ولهذا لا يخطئ الجشع حين يختاره، لأن كل خط يتركه يمكن استبداله بخط أرخص أو مساوٍ."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch33-p05",
+      "kicker": "الاستثناء",
+      "kicker_en": "The exception",
+      "title": "الجشع لا يصحّ دائمًا",
+      "title_en": "Greed is not always right",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "هذه نتيجة تستحق التوقف: الجشع يفشل في مسائل كثيرة، ومنها مسألة البائع المتجول التي ستأتي بعد فصول. لكنه ينجح هنا لبنية خاصة، وهي أن الشجرة تُبنى بتراكم آمن، لا بقرار لا رجعة فيه على مسار كامل."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch33-p06",
+      "kicker": "الاستخدام",
+      "kicker_en": "In use",
+      "title": "شبكات وحوسبة",
+      "title_en": "Networks and computing",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "للشجرة تطبيقات واسعة: شبكات الكهرباء والهاتف والطرق، وتجميع البيانات في عناقيد، وبناء شبكة اتصال داخل مبنى. وكلها مسائل تُحلّ بالخوارزمية نفسها، لأن الشكل واحد والكلفة تُقاس بالأطوال، وكلها تُحلّ بالخوارزمية نفسها لأن الشكل واحد."
+    },
+    {
+      "template": "takeaway",
+      "id": "algorithms-unplugged-ch33-p07",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "ما يبقى",
+      "title_en": "What stays",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": "list",
+      "note": "بقية الفصل: خوارزميتا بريم وكروسكال، وخاصية القطع، وقراءات إضافية.",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "الطمع يثمر حين يكون القرار المحلي آمنًا، أي حين لا يمكن أن يُفسد اختيارًا سابقًا. وهذه هي الحالة هنا، وليست حالة كل مسألة تحسين، والفرق بينهما هو موضوع الفصل."
+    },
+    {
+      "template": "closing",
+      "id": "algorithms-unplugged-ch33-p08",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "التدفقات العظمى — نحو الملعب في ساعة الذروة",
+      "title_en": "Maximum Flows – Towards the Stadium During Rush Hour",
+      "title_px": 96,
+      "byline": "القسم التالي · التدفقات العظمى — نحو الملعب في ساعة الذروة",
+      "url": "/book/algorithms-unplugged/ch34_maximum_flows/index/",
+      "note": "Algorithms Unplugged — Berthold Vöcking, Helmut Alt, Martin Dietzfelbinger, Rüdiger Reischuk, Christian Scheideler, Heribert Vollmer, Dorothea Wagner (editors)",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "من ربط الشبكة إلى إمرار أكبر قدر فيها: الفصل التالي يسأل كم مشجّعًا يمكن أن يصل إلى الملعب في ساعة الذروة، وكيف تُحسب الطاقة القصوى لكل طريق."
+    }
+  ]
+}

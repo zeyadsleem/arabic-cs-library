@@ -1,0 +1,162 @@
+{
+ "id": "go-production/effective-methods-concurrency",
+ "book": "go-production",
+ "title": "Initialization, Methods and Concurrency (التهيئة والطرائق والتزامن)",
+ "head_left": "Production grade Go from scratch (من الصفر إلى الإنتاج)",
+ "head_right": "Episode 26 · Initialization, Methods and Concurrency (الحلقة السادسة والعشرون: التهيئة والطرائق والتزامن)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 8.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "Production grade Go from scratch",
+   "eyebrow_en": "",
+   "title": "التهيئة والطرائق والتزامن",
+   "title_en": "Initialization, Methods and Concurrency",
+   "title_px": 112,
+   "byline": "الحلقة السادسة والعشرون · سبع وثلاثون حلقة",
+   "lede": "الحلقة السادسة والعشرون: ترتيب التهيئة، والمعرّف الفارغ، وفحص الواجهة قبل التشغيل.",
+   "stats": [
+    {
+     "value": "3",
+     "label": "خطوات لترتيب التهيئة"
+    },
+    {
+     "value": "1",
+     "label": "معرّف يُهمل القيمة"
+    },
+    {
+     "value": "0",
+     "label": "متغيّر غير مستخدم يُقبل"
+    }
+   ],
+   "id": "go-production-effective-methods-concurrency-p01",
+   "reveal_at": "auto",
+   "narration": "الحلقة السادسة والعشرون تكمل وثيقة الأسلوب بثلاثة أجزاء عملية: ترتيب التهيئة قبل أن يعمل أي شيء، والمعرّف الفارغ الذي يسمح بتجاهل قيمة صريحةً، وجملة تصريح فارغة تفحص الواجهة وقت الترجمة لا وقت أول استخدام.",
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "section",
+   "kicker": "الترتيب",
+   "kicker_en": "The order",
+   "title": "قبل أن يعمل شيء",
+   "title_en": "Before anything runs",
+   "title_px": 96,
+   "items": [
+    "الحزم المستوردة تُهيّأ أولًا",
+    "ثم متغيّرات مستوى الحزمة",
+    "ثم دوال التهيئة"
+   ],
+   "id": "go-production-effective-methods-concurrency-p02",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "قبل أن يعمل أي شيء يحدث ترتيب محدّد: تُهيَّأ الحزم المستوردة أولًا بحسب تسلسل اعتمادياتها، ثم تُقيَّم متغيّرات مستوى الحزمة، ثم تُنفَّذ دوال التهيئة. وكل ملف يمكن أن يملك دالة تهيئة خاصة به تُستدعى قبل أي شيء فيه. وهذا الترتيب يفسّر خطأً شائعًا: من يظن أن دالة التهيئة تعمل قبل المتغيّرات العامة فيقرأ فيها متغيّرًا لم يُقيَّم بعد."
+  },
+  {
+   "template": "section",
+   "kicker": "الفارغ",
+   "kicker_en": "The blank",
+   "title": "قيمة تُهمَل صريحًا",
+   "title_en": "A value ignored on purpose",
+   "title_px": 96,
+   "items": [
+    "المترجم يرفض متغيّرًا لا يُستخدم",
+    "المعرّف الفارغ يُهمل القيمة",
+    "والاستيراد به ينفّذ التهيئة فقط"
+   ],
+   "id": "go-production-effective-methods-concurrency-p03",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "المترجم يرفض متغيّرًا مُصرَّحًا لا يُستخدم، وحين تريد تجاهل قيمة صريحةً تستخدم المعرّف الفارغ. وله استخدام ثانٍ في الاستيراد: حزمة تُستورد لأثرها الجانبي فقط، كتسجيل أو تهيئة سائق قاعدة بيانات، تُستورد بالاسم الفارغ. هذا السطر لا يجلب أسماء إلى ملفك، لكنه ينفّذ تهيئة الحزمة، وهو ما تحتاجه لتسجيل السائق."
+  },
+  {
+   "template": "section",
+   "kicker": "الفحص",
+   "kicker_en": "The check",
+   "title": "واجهة تُفحص عند الترجمة",
+   "title_en": "An interface checked at compile time",
+   "title_px": 88,
+   "items": [
+    "جملة تصريح فارغة",
+    "تفشل عند الترجمة لا عند الاستخدام",
+    "تظهر في كل مشروع ناضج"
+   ],
+   "id": "go-production-effective-methods-concurrency-p04",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "للتأكد من أن نوعًا يُحقّق واجهة، تُكتب جملة تصريح فارغة تُسند قيمة إلى واجهة دون أن تُخزَّن. فإن توقّف النوع عن تحقيق الواجهة صارت هذه الجملة خطأ ترجمة، لا خطأ يظهر في أول استخدام في الإنتاج. وهذه الجملة تظهر في كل مشروع Go ناضج تقريبًا، لأنها أرخص اختبار يمكن كتابته."
+  },
+  {
+   "template": "section",
+   "kicker": "الأثر",
+   "kicker_en": "The effect",
+   "title": "أين تُستخدم التهيئة",
+   "title_en": "Where initialisation is used",
+   "title_px": 88,
+   "items": [
+    "تسجيل نوع في مصنع",
+    "ضبط إعدادات من البيئة",
+    "التحقق من شرط لا يُفحص في تعريف"
+   ],
+   "id": "go-production-effective-methods-concurrency-p05",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "تُستخدم دالة التهيئة عادةً لتسجيل نوع في مصنع، أو لضبط إعدادات من البيئة، أو للتحقق من شرط لا يمكن التحقّق منه في تعريف متغيّر. وهي ليست مكانًا لمنطق العمل: من يضع فيها منطقًا يجعل ترتيب التنفيذ غامضًا على من يقرأ الحزمة، لأنها تعمل قبل أي نداء صريح ولا يراها القارئ في مسار التنفيذ."
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "Takeaway",
+   "title": "ترتيب صريح",
+   "title_en": "An explicit order",
+   "title_px": 104,
+   "items": [
+    "المتغيّرات أولًا ثم التهيئة",
+    "الاستيراد الجانبي صريح بالاسم الفارغ",
+    "فحص الواجهة سطر واحد"
+   ],
+   "id": "go-production-effective-methods-concurrency-p06",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "الخلاصة أنّ كل ما في هذه الحلقة يجعل الترتيب صريحًا: المتغيّرات تُقيَّم قبل دوال التهيئة، والاستيراد لأجل الأثر الجانبي يُعلن نفسه بالاسم الفارغ، وفحص الواجهة سطر واحد يمنع خطأً يظهر متأخرًا. وهذه كلها عادات صغيرة تُكلّف دقائق وتُوفّر ساعات في التتبّع."
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "OpenAPI وتوليد التوثيق",
+   "title_en": "OpenAPI and Docs Generation",
+   "title_px": 88,
+   "byline": "الحلقة السابعة والعشرون من السلسلة",
+   "url": "/book/go-production/go/openapi",
+   "note": "Production grade Go from scratch — Sriniously (YouTube playlist) (المصدر لا يذكر ترخيصًا)",
+   "id": "go-production-effective-methods-concurrency-p07",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18,
+   "narration": "فإن أردت أن تعرف كيف يُولَّد توثيق الواجهة من مصدر واحد، فالحلقة التالية تبدأ من هذه العقبة."
+  }
+ ],
+ "provenance": {
+  "page": "content/go-production/go--effective-methods-concurrency.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

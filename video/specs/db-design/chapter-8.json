@@ -1,0 +1,212 @@
+{
+ "id": "db-design/chapter-8",
+ "book": "db-design",
+ "title": "Entity Relationship Model (نموذج الكيانات والعلاقات)",
+ "head_left": "Database Design (تصميم قواعد البيانات)",
+ "head_right": "Chapter 8 · Entity Relationship Model (الفصل الثامن: نموذج الكيانات والعلاقات)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 8.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "الفصل الثامن",
+   "eyebrow_en": "Chapter 8",
+   "title": "نموذج الكيانات والعلاقات",
+   "title_en": "Entity Relationship Model",
+   "title_px": 104,
+   "byline": "Database Design · Adrienne Watt & Nelson Eng",
+   "lede": "الكيان والسمة والعلاقة، وكيف يُقرأ المخطط قبل أن تُكتب أول شيفرة.",
+   "stats": [
+    {
+     "value": "3",
+     "label": "أنواع للكيانات"
+    },
+    {
+     "value": "4",
+     "label": "أنواع للسمات"
+    }
+   ],
+   "id": "db-design-chapter-8-p01",
+   "reveal_at": "auto",
+   "narration": "الفصل الثامن يعرّف نموذج الكيانات والعلاقات: النموذج الذي يصف عالم العمل قبل أن يُترجم إلى جداول. وفيه تُسمّى الأشياء كيانات، وتوصف بسمات، ويُقال كيف ترتبط ببعضها، فيصبح المخطط لغة يفهمها صاحب العمل والمبرمج معًا.",
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "section",
+   "kicker": "الكيان",
+   "kicker_en": "The entity",
+   "title": "شيء له وجود مستقل",
+   "title_en": "A thing with its own existence",
+   "title_px": 96,
+   "items": [
+    "مادي كطالب أو سيارة",
+    "أو مفاهيمي كمقرر أو وظيفة",
+    "ويُميّز عن غيره من الكائنات"
+   ],
+   "id": "db-design-chapter-8-p02",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "الكيان شيء أو كائن في العالم الحقيقي له وجود مستقل يمكن تمييزه عن الكائنات الأخرى. وقد يكون ماديًا كطالب أو محاضر أو سيارة، وقد يكون مفاهيميًا كمقرر أو وظيفة أو منصب. ونوع الكيان يعرّف مجموعة كيانات متشابهة، ومجموعة الكيانات هي كيانات من نوع واحد في لحظة معيّنة."
+  },
+  {
+   "template": "section",
+   "kicker": "القوة",
+   "kicker_en": "Strength",
+   "title": "قوي وضعيف",
+   "title_en": "Strong and weak",
+   "title_px": 104,
+   "items": [
+    "القوي يوجد بمعزل عن غيره",
+    "والضعيف لا يوجد دون كيان آخر",
+    "ومفتاحه مشتق من مفتاح الأصل"
+   ],
+   "id": "db-design-chapter-8-p03",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "يُصنَّف الكيان بحسب قوّته: الضعيف جدوله معتمد الوجود، فلا يمكن أن يوجد دون علاقة بكيان آخر، ومفتاحه الأساسي مشتق من مفتاح الكيان الأصل. ومثال الكتاب جدول الزوج أو الزوجة في قاعدة الشركة: من دون سجل موظف مقابل لا يوجد سجل الزوج أصلًا."
+  },
+  {
+   "template": "section",
+   "kicker": "الأنواع",
+   "kicker_en": "Kinds",
+   "title": "مستقل ومعتمد ووصفي",
+   "title_en": "Independent, dependent, characteristic",
+   "title_px": 96,
+   "items": [
+    "المستقل عمود فقري للقاعدة",
+    "المعتمد يربط نواتين معًا",
+    "والوصفي يقدّم معلومات عن غيره"
+   ],
+   "id": "db-design-chapter-8-p04",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "ثلاثة أنواع تستحق أن تُعرف. المستقل هو العمود الفقري، ومفتاحه الأساسي ليس مفتاحًا أجنبيًا، ولا يعتمد في وجوده على غيره. والمعتمد يربط نواتين، ويُستعمل لتحويل علاقة متعدد إلى متعدد إلى جدول ترابطي. والوصفي يقدّم معلومات أكثر عن جدول آخر، ويمثّل سمات متعددة القيم عادةً."
+  },
+  {
+   "template": "section",
+   "kicker": "السمات",
+   "kicker_en": "Attributes",
+   "title": "ما يوصف به الكيان",
+   "title_en": "What describes the entity",
+   "title_px": 96,
+   "items": [
+    "لكل سمة اسم ونطاق قيم",
+    "والنطاق لا يظهر في المخطط",
+    "وتُرسم قطعًا ناقصة حول الكيان"
+   ],
+   "id": "db-design-chapter-8-p05",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "يوصف كل كيان بمجموعة سمات، ولكل سمة اسم ونطاق من القيم المشروعة، غير أن معلومات النطاق لا تظهر في المخطط. وفي مخطط الكيانات والعلاقات يُمثَّل الكيان بمستطيل يحمل اسمه، وتُمثَّل كل سمة بقطع ناقص متصل به، فتُقرأ البنية من الشكل قبل أن تُقرأ من النص."
+  },
+  {
+   "template": "section",
+   "kicker": "أنواع السمات",
+   "kicker_en": "Attribute types",
+   "title": "بسيطة ومركّبة ومتعددة",
+   "title_en": "Simple, composite, multivalued",
+   "title_px": 88,
+   "items": [
+    "البسيطة من نطاق ذرّي",
+    "والمركّبة هرمية كالعنوان",
+    "والمتعددة تحمل أكثر من قيمة"
+   ],
+   "id": "db-design-chapter-8-p06",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "السمة البسيطة مأخوذة من نطاق قيم ذرّية، وتُسمّى أحادية القيمة لأنها تحمل قيمة واحدة. والمركّبة تتألف من تسلسل هرمي، فالعنوان يتكوّن من رقم وشارع وحي. والمتعددة القيم تكون لدى الكيان مجموعة قيم، مثل الدرجات العلمية للموظف. والفرق بينها يحدّد كيف تُترجم لاحقًا إلى أعمدة."
+  },
+  {
+   "template": "section",
+   "kicker": "العلاقات",
+   "kicker_en": "Relationships",
+   "title": "ما بين الكيانات",
+   "title_en": "Between the entities",
+   "title_px": 96,
+   "items": [
+    "الكيان لا يُفهم وحده",
+    "والعلاقة تُسمّى وتُوصف",
+    "والتعددية تحدّد أطرافها"
+   ],
+   "id": "db-design-chapter-8-p07",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "الكيانات لا تُفهم منفردة، فالعلاقة تربط بينها وتُسمّى باسم يدلّ على معناها. ولكل علاقة تعددية تحدّد كم كيانًا يمكن أن يرتبط بكم: واحد إلى واحد، أو واحد إلى متعدد، أو متعدد إلى متعدد. والتعددية هي ما يُترجم لاحقًا إلى مفاتيح أجنبية وجداول ترابطية."
+  },
+  {
+   "template": "section",
+   "kicker": "المفاتيح",
+   "kicker_en": "Keys",
+   "title": "المرشّح والبديل",
+   "title_en": "Candidate and alternate",
+   "title_px": 96,
+   "items": [
+    "المرشّح وحداني وحدّه الأدنى",
+    "والبديل ما لم يُختر أساسيًا",
+    "والأجنبي يحيل إلى جدول آخر"
+   ],
+   "id": "db-design-chapter-8-p08",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "المفتاح المرشّح مفتاح بسيط أو مركّب يتّسم بالوحدانية، فلا يحمل صفّان القيمة نفسها، وبالحدّ الأدنى، فكل عمود فيه ضروري. ومن المفاتيح المرشّحة يُختار الأساسي، وما بقي فهو مفتاح بديل. أما المفتاح الأجنبي فهو سمة في جدول تحيل إلى المفتاح الأساسي في جدول آخر."
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "Takeaway",
+   "title": "المخطط لغة",
+   "title_en": "The diagram is a language",
+   "title_px": 104,
+   "items": [
+    "المستطيل كيان والقطع الناقص سمة",
+    "والتعددية تُقرأ من الطرفين",
+    "والمخطط يُقرأ قبل الشيفرة"
+   ],
+   "id": "db-design-chapter-8-p09",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "الخلاصة أنّ المخطط لغة قبل أن يكون رسمًا: المستطيل كيان، والقطع الناقص سمة، والخط بينهما علاقة لها تعددية تُقرأ من الطرفين. ومن يقرأ المخطط جيدًا يجد أن بناء الجداول بعده عمل ميكانيكي، ومن يقفز إليه مباشرة يكتشف نقص المتطلبات بعد أن يكتب نصف القاعدة."
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "قواعد السلامة والقيود",
+   "title_en": "Integrity Rules and Constraints",
+   "title_px": 88,
+   "byline": "قواعد السلامة والقيود",
+   "url": "/book/db-design/chapter-9/index/",
+   "note": "Database Design — 2nd Edition — Adrienne Watt & Nelson Eng (CC BY 4.0) · ⁦creativecommons.org/licenses/by/4.0⁩",
+   "id": "db-design-chapter-8-closing",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18,
+   "narration": "فإن أردت أن ترى كيف تُفرض معاني المخطط على البيانات نفسها، فالفصل التالي عن قواعد السلامة والقيود."
+  }
+ ],
+ "provenance": {
+  "page": "content/db-design/chapter-8--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

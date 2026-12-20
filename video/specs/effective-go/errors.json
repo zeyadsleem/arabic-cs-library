@@ -1,0 +1,174 @@
+{
+ "id": "effective-go/errors",
+ "book": "effective-go",
+ "title": "Errors (الأخطاء)",
+ "head_left": "Effective Go (دليل الكتابة الفعّالة)",
+ "head_right": "One lesson per section (درس لكل قسم)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 5.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "الفصل الخامس عشر · الأخطاء",
+   "eyebrow_en": "Chapter 15 · Errors",
+   "title": "الأخطاء",
+   "title_en": "Errors",
+   "title_px": 118,
+   "byline": "Effective Go · The Go Authors",
+   "lede": "واجهة من توقيع واحد، ونوع أغنى يحمل السياق، وفحص لا يفترض النوع.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "توقيع للخطأ"
+    },
+    {
+     "value": "0",
+     "label": "استثناءات في اللغة"
+    }
+   ],
+   "id": "effective-go-errors-p01",
+   "reveal_at": "auto",
+   "narration": "قسم الأخطاء يبدأ من عُرف المكتبات: أن تُرجع إشارة خطأ إلى المنادي. والإرجاع متعدّد القيم يجعل من السهل أن يُرجع وصف تفصيلي للخطأ إلى جانب القيمة، ومن الأسلوب الجيد أن تُستعمل هذه الميزة لتوفير معلومات دقيقة عن سبب الفشل."
+  },
+  {
+   "template": "section",
+   "kicker": "الإشارة",
+   "kicker_en": "The signal",
+   "title": "خطأ مع القيمة",
+   "title_en": "An error with the value",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "الدالة تُعيد قيمة وخطأً",
+    "الخطأ يصف ما حدث",
+    "والقيمة تبقى صالحة للفحص"
+   ],
+   "id": "effective-go-errors-p02",
+   "reveal_at": "auto",
+   "narration": "دالة فتح ملف لا تُرجع مؤشرًا خاليًا عند الفشل فحسب، بل تُرجع أيضًا قيمة خطأ تصف ما الذي حدث. والمنادي يستطيع أن يفحص الخطأ أولًا ثم يقرّر المسار، وأن يقرأ القيمة إن نجح النداء، فلا يحتاج إلى تخمين ما جرى من قيمة إرجاع واحدة."
+  },
+  {
+   "template": "section",
+   "kicker": "الواجهة",
+   "kicker_en": "The interface",
+   "title": "توقيع واحد",
+   "title_en": "One signature",
+   "title_px": 104,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "واجهة مدمجة بسيطة",
+    "أي نوع يملك الطريقة خطأ",
+    "والمكتبة حرّة في التنفيذ"
+   ],
+   "id": "effective-go-errors-p03",
+   "reveal_at": "auto",
+   "narration": "الأخطاء بالعرف من نوع الواجهة المدمجة التي تحمل توقيعًا واحدًا: طريقة تُعيد نصًّا. ومن يكتب مكتبة حرّ في أن يُنفّذ هذه الواجهة بنموذج أغنى في باطنها، فيصبح من الممكن ألّا ترى الخطأ فحسب بل أن تقدّم بعض السياق عنه، بلا أن يتغيّر شيء في توقيع الدالة."
+  },
+  {
+   "template": "section",
+   "kicker": "التفصيل",
+   "kicker_en": "The detail",
+   "title": "نموذج أغنى",
+   "title_en": "A richer model",
+   "title_px": 104,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "نوع خطأ يحمل العملية والمسار",
+    "والرسالة تُبنى من الحقول",
+    "فتُقرأ في السجل مباشرة"
+   ],
+   "id": "effective-go-errors-p04",
+   "reveal_at": "auto",
+   "narration": "نوع الخطأ في المكتبة القياسية يحمل ثلاثة أشياء: اسم العملية، والمسار المرتبط بها، والخطأ الأصلي من نظام التشغيل. وطريقته تُركّب الرسالة من هذه الحقول، فتقرأ في السجل مباشرةً ما جرى وأين جرى، بلا حاجة إلى تخمين من نصّ عام."
+  },
+  {
+   "template": "section",
+   "kicker": "الفحص",
+   "kicker_en": "Checking",
+   "title": "لا تفترض النوع",
+   "title_en": "Do not assume the type",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "افحص الغياب أولًا",
+    "ثم استخرج النوع إن احتجت",
+    "فلا انهيار على نوع غير متوقّع"
+   ],
+   "id": "effective-go-errors-p05",
+   "reveal_at": "auto",
+   "narration": "الفحص يبدأ من سؤال واحد: هل الخطأ موجود؟ فالقيمة الصفرية للواجهة تعني النجاح. ومن احتاج التفصيل استخرج النوع بعد ذلك، بالصيغة الآمنة التي لا تُوقف البرنامج إن جاء نوع آخر. ومن يفترض النوع قبل الفحص يُنهي برنامجه على خطأ لم يتوقّعه."
+  },
+  {
+   "template": "section",
+   "kicker": "العرف",
+   "kicker_en": "The convention",
+   "title": "أضف سياقًا",
+   "title_en": "Add context",
+   "title_px": 104,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "لا تُعد الخطأ عاريًا",
+    "ولا تُسجّل وتُعيد معًا",
+    "والطبقة تُقرّر مرة واحدة"
+   ],
+   "id": "effective-go-errors-p06",
+   "reveal_at": "auto",
+   "narration": "العُرف أن يُغلَّف الخطأ بسياق حين يُمرَّر، فيُعرف أي عملية فشلت وأي معرّف كان مطلوبًا، وأن تُقرّر كل طبقة موقفها مرة واحدة: إما أن تُسجّل الخطأ أو تُعيده، لا الاثنين. والتسجيل في كل طبقة يُنتج سجلًّا مكرّرًا يخفي السبب الأول."
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "Takeaway",
+   "title": "الخطأ قيمة",
+   "title_en": "An error is a value",
+   "title_px": 104,
+   "items": [
+    "تُعاد وتُفحص",
+    "تُغلَّف بسياق",
+    "ولا تُهمل أبدًا"
+   ],
+   "id": "effective-go-errors-p07",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "الخلاصة أنّ الخطأ قيمة تُعاد وتُفحص، وتُغلَّف بسياق عند العبور بين الطبقات، ولا تُهمل أبدًا ولو بدا الطريق سليمًا. وهذا هو ما يجعل الشيفرة قابلة للتشخيص بعد شهور: كل موضع يمكن أن يفشل فيه الخطأ مكتوب، وكل فشل يحمل ما يكفي لفهمه."
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "من الأخطاء إلى خادم كامل",
+   "title_en": "From errors to a whole server",
+   "title_px": 88,
+   "byline": "Effective Go · The Go Authors",
+   "url": "https://go.dev/doc/effective_go",
+   "note": "Go الفعّالة — The Go Authors (CC BY 4.0) · الترجمة العربية · creativecommons.org/licenses/by/4.0",
+   "id": "effective-go-errors-p08",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18,
+   "narration": "فإن أردت أن ترى هذه الأفكار في برنامج واحد كامل، فالقسم الأخير يبني خادم ويب."
+  }
+ ],
+ "provenance": {
+  "page": "content/effective-go/errors--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

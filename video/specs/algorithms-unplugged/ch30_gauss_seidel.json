@@ -1,0 +1,148 @@
+{
+  "id": "algorithms-unplugged/ch30_gauss_seidel",
+  "book": "algorithms-unplugged",
+  "title": "Gauß–Seidel Iterative Method for the Computation of Physical Problems (طريقة Gauß–Seidel التكرارية لحل المسائل الفيزيائية)",
+  "head_left": "Algorithms Unplugged (الخوارزميات بدون حاسوب)",
+  "head_right": "Chapter thirty (الفصل الثلاثون)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 9.0
+  },
+  "provenance": {
+    "page": "content/algorithms-unplugged/ch30_gauss_seidel--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "algorithms-unplugged-ch30-p01",
+      "eyebrow": "الفصل الثلاثون · التخطيط والتنسيق",
+      "eyebrow_en": "Chapter thirty · Planning and coordination",
+      "title": "طريقة Gauß–Seidel",
+      "title_en": "The Gauß–Seidel Method",
+      "title_px": 116,
+      "byline": "Christoph Freundl · Ulrich Rüde",
+      "lede": "صفيحة معدنية ساخنة من طرف: كيف نعرف حرارتها في كل نقطة بلا معادلات؟",
+      "stats": "list",
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "محاكاة الطقس وتصادم الثقوب السوداء واختبار السيارات كلها تعتمد على الحساب لا على التجربة. الفصل يعرض طريقة تكرارية بسيطة تحلّ مسألة توزّع الحرارة في صفيحة، بجعل كل نقطة متوسط جيرانها، حتى يستقرّ الحل."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch30-p02",
+      "kicker": "المسألة",
+      "kicker_en": "The problem",
+      "title": "حرارة تتوزّع",
+      "title_en": "Heat spreading",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "صفيحة معدنية سخّنا طرفًا منها، والحرارة تنتشر حتى تستقرّ. والمطلوب قيمة الحرارة في كل نقطة، وهي حلّ لمعادلة تفاضلية لا تُحلّ باليد في شكل معقّد. فالحاسوب يقترب من الحل بدل أن يحسبه بصيغة."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch30-p03",
+      "kicker": "الفكرة",
+      "kicker_en": "The idea",
+      "title": "كل نقطة متوسط جيرانها",
+      "title_en": "Every point is the average of its neighbours",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "في الحالة المستقرة تكون حرارة كل نقطة داخلية مساوية لمتوسط حرارة جيرانها الأربعة. وهذه القاعدة وحدها تكفي: لا معادلة ولا اشتقاق، بل علاقة محلية بسيطة تربط كل نقطة بمن حولها، ومنها يُبنى الحل كله."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch30-p04",
+      "kicker": "التكرار",
+      "kicker_en": "Iteration",
+      "title": "حدّث نقطة بعد نقطة",
+      "title_en": "Update one point at a time",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "نبدأ بتخمين أي قيم، ثم نمرّ على النقاط ونحدّث كل واحدة بمتوسط جيرانها، مستخدمين القيم المحدّثة فورًا في النقاط السابقة. ونكرّر المرور حتى تتغيّر القيم بأقل من حدّ صغير، فنقول إن الحل استقرّ."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch30-p05",
+      "kicker": "التقارب",
+      "kicker_en": "Convergence",
+      "title": "لماذا تقترب",
+      "title_en": "Why it converges",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "كل مرور يقلّل الخطأ، لأن كل نقطة تُسحب نحو متوسط جيرانها، والخطأ يتوزّع ويتلاشى بدل أن يتراكم. والشرط أن تكون القيم على الحدود معروفة، وإلا لم يكن للصفيحة حلّ واحد تستقرّ إليه."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-ch30-p06",
+      "kicker": "الكلفة",
+      "kicker_en": "The cost",
+      "title": "ملايين النقاط ومرورات كثيرة",
+      "title_en": "Millions of points, many sweeps",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "المسائل الحقيقية فيها ملايين النقاط، والمرورات كثيرة، فتصير الكلفة مسألة توزيع على معالجات متعددة. ولهذا تُقسَّم الصفيحة إلى قطع، ويحسب كل معالج قطعته، ويتبادلون الحدود بينهم في كل مرور، فتصير المسألة مسألة تنظيم لا حساب فقط."
+    },
+    {
+      "template": "takeaway",
+      "id": "algorithms-unplugged-ch30-p07",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "ما يبقى",
+      "title_en": "What stays",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": "list",
+      "note": "بقية الفصل: التمرين التمهيدي، والاستقرار، والتنفيذ المتوازي.",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "الطريقة التكرارية تقايض الدقة الكاملة بالاقتراب المتكرر: لا تحلّ المعادلة، بل تصل إلى حلّها بخطوات صغيرة رخيصة. وهذا هو أسلوب المحاكاة كلها."
+    },
+    {
+      "template": "closing",
+      "id": "algorithms-unplugged-ch30-p08",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "البرمجة الديناميكية — المسافة التطورية",
+      "title_en": "Dynamic Programming – Evolutionary Distance",
+      "title_px": 96,
+      "byline": "القسم التالي · البرمجة الديناميكية — المسافة التطورية",
+      "url": "/book/algorithms-unplugged/ch31_dynamic_programming/index/",
+      "note": "Algorithms Unplugged — Berthold Vöcking, Helmut Alt, Martin Dietzfelbinger, Rüdiger Reischuk, Christian Scheideler, Heribert Vollmer, Dorothea Wagner (editors)",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "من الحرارة إلى الأحياء: الفصل التالي يقيس المسافة بين سلسلتين من الحروف أو الجينات، ويحلّها بجدول يُبنى من حالات أصغر، لا بتجربة كل الاحتمالات."
+    }
+  ]
+}

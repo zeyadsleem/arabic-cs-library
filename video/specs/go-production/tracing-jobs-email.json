@@ -1,0 +1,162 @@
+{
+ "id": "go-production/tracing-jobs-email",
+ "book": "go-production",
+ "title": "Tracing, Database Connection and Migrations (التتبّع والاتصال بقاعدة البيانات والترحيلات)",
+ "head_left": "Production grade Go from scratch (من الصفر إلى الإنتاج)",
+ "head_right": "Episode 35 · Tracing, Database Connection and Migrations (الحلقة الخامسة والثلاثون: التتبّع والاتصال بقاعدة البيانات والترحيلات)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 8.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "Production grade Go from scratch",
+   "eyebrow_en": "",
+   "title": "التتبّع والاتصال بقاعدة البيانات والترحيلات",
+   "title_en": "Tracing, Database Connection and Migrations",
+   "title_px": 112,
+   "byline": "الحلقة الخامسة والثلاثون · سبع وثلاثون حلقة",
+   "lede": "الحلقة الخامسة والثلاثون: خطّافات على الاستعلام، وسياق يحمل معرّف التتبّع، وترحيلات بالترتيب.",
+   "stats": [
+    {
+     "value": "2",
+     "label": "خطّافان لكل استعلام"
+    },
+    {
+     "value": "1",
+     "label": "سياق يحمل المعرّفات"
+    },
+    {
+     "value": "0",
+     "label": "تمرير يدوي للتتبّع"
+    }
+   ],
+   "id": "go-production-tracing-jobs-email-p01",
+   "reveal_at": "auto",
+   "narration": "الحلقة الخامسة والثلاثون تشرح التتبّع في مشغّل قاعدة البيانات: خطّافان يُستدعيان عند بداية كل استعلام ونهايته، ومتتبّع للتطوير وآخر للإنتاج يُغلَّفان في واحد. والفكرة أنّ معرّف التتبّع يُحمَل في السياق فينتقل مع الطلب بلا تمرير يدوي.",
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "section",
+   "kicker": "الخطّافات",
+   "kicker_en": "The hooks",
+   "title": "بداية ونهاية",
+   "title_en": "Start and end",
+   "title_px": 104,
+   "items": [
+    "خطّاف عند بداية كل استعلام",
+    "وآخر عند نهايته",
+    "غلاف واحد يجمع متتبّعين"
+   ],
+   "id": "go-production-tracing-jobs-email-p02",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "المشغّل يسمح بتسجيل متتبّعات تُستدعى عند بداية كل استعلام ونهايته. ولأننا نريد متتبّعًا للتطوير وآخر للإنتاج، نغلّفهما في واحد يستدعي كلًّا منهما بالترتيب. والغلاف نفسه صغير، لكنه يجعل من السهل إضافة متتبّع ثالث لاحقًا بلا تعديل أي موضع آخر في المشروع."
+  },
+  {
+   "template": "section",
+   "kicker": "السياق",
+   "kicker_en": "The context",
+   "title": "المعرّفات تسافر",
+   "title_en": "The identifiers travel",
+   "title_px": 96,
+   "items": [
+    "البداية تُعيد سياقًا",
+    "المعرّفات تُحمل في السياق",
+    "تنتقل بلا تمرير يدوي"
+   ],
+   "id": "go-production-tracing-jobs-email-p03",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "بيت القصيد أنّ خطّاف البداية يُعيد سياقًا: البيانات التي يضيفها المتتبّع، مثل معرّف التتبّع ومعرّف النطاق، تُحمَل في السياق وتنتقل مع الطلب عبر المعالج والخدمة والمستودع بلا تمرير يدوي لكل دالة. وهذا ما يجعل الخط الزمني لطلب واحد مرئيًا كاملًا في منصة الرصد."
+  },
+  {
+   "template": "section",
+   "kicker": "الاتصال",
+   "kicker_en": "The connection",
+   "title": "قبل الخادم",
+   "title_en": "Before the server",
+   "title_px": 104,
+   "items": [
+    "الاتصال يُفتح عند الإقلاع",
+    "مهلة محدودة للفحص",
+    "فشله يمنع الإقلاع"
+   ],
+   "id": "go-production-tracing-jobs-email-p04",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "الاتصال يُفتح عند الإقلاع قبل أن يبدأ الخادم بالاستماع، ويُفحص بمهلة محدودة، فإن فشل لم يُقلع التطبيق. والسبب أنّ خدمة تُقلع ثم تفشل في أول طلب تُنتج بلبلة في النشر، إذ يبدو كل شيء سليمًا حتى يأتي أول مستخدم، والخطأ الحقيقي يكون قد وقع قبل دقائق."
+  },
+  {
+   "template": "section",
+   "kicker": "الترحيلات",
+   "kicker_en": "Migrations",
+   "title": "ملفات مرقّمة",
+   "title_en": "Numbered files",
+   "title_px": 104,
+   "items": [
+    "ملفات مرقّمة بالترتيب",
+    "تُطبَّق عند الإقلاع",
+    "أداة واحدة تتولّى التطبيق"
+   ],
+   "id": "go-production-tracing-jobs-email-p05",
+   "reveal_at": "auto",
+   "item_px": 40,
+   "item_pad": 26,
+   "narration": "الترحيلات ملفات مرقّمة بالترتيب، تُطبَّق عند الإقلاع، وأداة واحدة تتولّى معرفة ما طُبِّق وما لم يُطبَّق. والقيمة أنّ مخطط قاعدة البيانات يُنشأ مع الشيفرة نفسها، فلا يبقى على من ينشر أن يتذكّر خطوة يدوية، ولا يحدث أن تعمل الشيفرة على قاعدة لا تحتوي الأعمدة التي تنتظرها."
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "Takeaway",
+   "title": "خط زمني كامل",
+   "title_en": "A full timeline",
+   "title_px": 104,
+   "items": [
+    "طلب واحد مرئي كاملًا",
+    "من المعالج إلى الاستعلام",
+    "بلا تمرير يدوي"
+   ],
+   "id": "go-production-tracing-jobs-email-p06",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "الخلاصة أنّ التتبّع يربط الطبقات بلا أن تكتب شيئًا في كل طبقة: المعرّف يُوضع مرة في السياق ثم يُقرأ من أي موضع فيه. والنتيجة أن سؤال أي طلب كان بطيئًا، وأين أمضى وقته، صار له جواب من الخط الزمني لا من التخمين."
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "بنية الخادم والوسائط والمسارات",
+   "title_en": "Server architecture",
+   "title_px": 80,
+   "byline": "الحلقة السادسة والثلاثون من السلسلة",
+   "url": "/book/go-production/go/server-handlers",
+   "note": "Production grade Go from scratch — Sriniously (YouTube playlist) (المصدر لا يذكر ترخيصًا)",
+   "id": "go-production-tracing-jobs-email-p07",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18,
+   "narration": "فإن أردت أن تعرف كيف تُجمَع الخدمات في بنية واحدة وتُسجَّل المسارات، فالحلقة التالية تبدأ من هناك."
+  }
+ ],
+ "provenance": {
+  "page": "content/go-production/go--tracing-jobs-email.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

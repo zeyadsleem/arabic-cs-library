@@ -1,0 +1,135 @@
+{
+  "id": "backend-first-principles/real-time--connection-limits",
+  "book": "backend-first-principles",
+  "title": "Frames, ping/pong and the limits of one machine (حدود الاتصالات المفتوحة)",
+  "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+  "head_right": "Chapter twenty-six · Real time (الفصل السادس والعشرون)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "content/backend-first-principles/real-time--connection-limits.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "backend-first-principles-rt-limits-p01",
+      "eyebrow": "الفصل السادس والعشرون · الزمن الحقيقي",
+      "eyebrow_en": "Chapter twenty-six · Real time",
+      "title": "كل قناة ملف مفتوح",
+      "title_en": "Every connection is an open file",
+      "title_px": 88,
+      "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+      "lede": "تسعة آلاف بايت لكل اتصال، اضربها في مليون وستعرف أين تقف.",
+      "stats": "list",
+      "narration": "في نظام التشغيل كل اتصال مفتوح مقبس، وكل مقبس ملف له واصف وحالة ومخزن مؤقت. فحين تقول إن خادمك يخدم عشرة آلاف اتصال مفتوح، فأنت تقول إن لديه عشرة آلاف ملف مفتوح، ولكل منها ذاكرة. وهذه الحقيقة البسيطة تشرح كل الحدود التي تظهر لاحقًا.",
+      "duration": 27,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "backend-first-principles-rt-limits-p02",
+      "kicker": "الحساب",
+      "kicker_en": "The arithmetic",
+      "title": "الكلفة الثابتة قبل البيانات",
+      "title_en": "Fixed cost before payload",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": "list",
+      "narration": "في الفيديو رقم واحد لا يحتاج إلى تجربة: تسعة آلاف وسبعمئة واثنان وخمسون بايتًا لكل اتصال. اضربه في مليون اتصال تحصل على قرابة تسعة جيجابايت وثلاثة أرباع، قبل أن تُخزّن أي بيانات حقيقية. فالتحدّي ليس في البروتوكول بل في الكلفة الثابتة.",
+      "duration": 25,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "backend-first-principles-rt-limits-p03",
+      "kicker": "الحالة",
+      "kicker_en": "The state",
+      "title": "ما تحمله كل قناة",
+      "title_en": "What each channel carries",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": "list",
+      "narration": "إلى جانب الذاكرة، تحمل كل قناة حالة: من هو المستخدم، وأي غرفة، وآخر معرّف رآه. وهذه الحالة هي التي تجعل التوزيع مشكلة، لأن القناة تعيش على نسخة واحدة من خدمتك، فإن ذهب طلب لاحق إلى نسخة أخرى لم تجد الحالة.",
+      "duration": 25,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "backend-first-principles-rt-limits-p04",
+      "kicker": "اللصق",
+      "kicker_en": "Sticking",
+      "title": "جلسة ملتصقة بخادم",
+      "title_en": "A session stuck to one server",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": "list",
+      "narration": "الحلّ الشائع أن يُلصق العميل بالنسخة نفسها مدة جلسته، فيصل كل شيء إلى النسخة التي تحمل حالته. وهذا يعمل، لكنه يقاوم التوسيع: النسخة التي تحمل أثقل الجلسات لا تُخفَّف بإضافة نسخة، لأن الجلسات لا تنتقل معها.",
+      "duration": 25,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "backend-first-principles-rt-limits-p05",
+      "kicker": "القرارات",
+      "kicker_en": "The decisions",
+      "title": "كم وكيف وماذا لو سقطت",
+      "title_en": "How many, how, and what if it falls",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": "list",
+      "narration": "من هنا تبدأ القرارات الحقيقية: كم قناة تريد أن تحملها في نسخة واحدة، وكيف توزّعها، وماذا تفعل حين تسقط نسخة ومعها عشرات الآلاف من القنوات، وأين تُخزَّن الحالة حتى لا تكون رهينة نسخة واحدة. ومن لم يجب عن هذه الأسئلة قبل الكتابة، أجاب عنها الحادث الأول.",
+      "duration": 25,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "takeaway",
+      "id": "backend-first-principles-rt-limits-p06",
+      "eyebrow": "الخلاصة",
+      "eyebrow_en": "The takeaway",
+      "title": "حدود الآلة",
+      "title_en": "The limits of one machine",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "كل اتصال ملف وذاكرة",
+        "الكلفة تُحسب قبل البيانات",
+        "والحالة تُقيّد النسخة"
+      ],
+      "narration": "ما يبقى أن حدود القنوات ليست في البروتوكول بل في الكلفة الثابتة لكل اتصال، وفي الحالة التي تُلصق كل قناة بنسخة واحدة. ومن حسب الكلفة قبل أن يكتب، عرف سلفًا كم آلة يحتاج ومتى يحتاج التوزيع.",
+      "duration": 21,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "backend-first-principles-rt-limits-p07",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "التوزيع وإعادة الاتصال",
+      "title_en": "Pub/sub fan-out, reconnection and shared state",
+      "title_px": 56,
+      "byline": "الفيديو السادس والعشرون · التوزيع وإعادة الاتصال",
+      "url": "/book/backend-first-principles/real-time/fanout-and-reconnect/",
+      "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+      "narration": "يبقى كيف تتوزّع الأحداث بين نسخ كثيرة، وماذا يحدث حين تسقط نسخة. الدرس التالي يعرض النشر والاشتراك، والفجوة التي تظهر عند السقوط، وكيف تُعالَج.",
+      "duration": 17,
+      "reveal_at": "auto"
+    }
+  ]
+}

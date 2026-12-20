@@ -1,0 +1,133 @@
+{
+  "id": "algorithms-unplugged/part4",
+  "book": "algorithms-unplugged",
+  "title": "Part IV: Optimization (الجزء الرابع: التحسين)",
+  "head_left": "Algorithms Unplugged (الخوارزميات بدون حاسوب)",
+  "head_right": "Part four (الجزء الرابع)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 9.0
+  },
+  "provenance": {
+    "page": "content/algorithms-unplugged/part4--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "algorithms-unplugged-part4-p01",
+      "eyebrow": "الجزء الرابع · التحسين",
+      "eyebrow_en": "Part four · Optimization",
+      "title": "التحسين",
+      "title_en": "Optimization",
+      "title_px": 116,
+      "byline": "Heribert Vollmer · Dorothea Wagner",
+      "lede": "أفضل طريق، وأرخص شبكة، وأكبر تدفّق: كيف نختار الأفضل حين تكثر الخيارات؟",
+      "stats": "list",
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "الجزء الرابع عن مسائل التحسين: نبحث عن أفضل حلّ ممكن، لا عن أي حلّ. وفيه أقصر المسارات، وأشجار الامتداد، والتدفقات، والمطابقة، وأصغر دائرة، والخوارزميات الفورية، والتعبئة، والحقيبة، والبائع المتجول، والتلدين، وكل فصل منها يعرض واحدة."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-part4-p02",
+      "kicker": "المسائل",
+      "kicker_en": "The problems",
+      "title": "أفضل لا أيّ",
+      "title_en": "Best, not any",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "في كل فصل من هذا الجزء تُطرح مسألة لها خيارات كثيرة، والمطلوب الأفضل بينها بحسب كلفة أو ربح. والفرق بين مسائل التحسين ومسائل الحساب أن الجواب ليس رقمًا واحدًا بل قرارًا بين بدائل."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-part4-p03",
+      "kicker": "السهل والصعب",
+      "kicker_en": "Easy and hard",
+      "title": "بعضها يُحلّ بسرعة",
+      "title_en": "Some are solved fast",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "بعض هذه المسائل يُحلّ بدقة وبسرعة: أقصر المسارات، والشجرة الدنيا، والتدفّق الأقصى. وبعضها لا تُعرف له طريقة سريعة تحلّه دائمًا: البائع المتجول، والتعبئة المثلى، والحقيبة بأوزان كبيرة. والفرق بينهما هو أحد أعمق أسئلة علم الحاسوب."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-part4-p04",
+      "kicker": "الضمان",
+      "kicker_en": "The guarantee",
+      "title": "حلّ قريب مع ضمان",
+      "title_en": "A near answer with a guarantee",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "حين لا يوجد حلّ دقيق سريع، لا نتوقف: نبني حلًّا قريبًا بضمان مكتوب، أو نقبل احتمال ألا نجد الأفضل مقابل سرعة. والضمان هو ما يفرّق بين طريقة يمكن الاعتماد عليها وطريقة تعمل أحيانًا."
+    },
+    {
+      "template": "section",
+      "id": "algorithms-unplugged-part4-p05",
+      "kicker": "الخيط",
+      "kicker_en": "The thread",
+      "title": "البنية تحدّد الطريقة",
+      "title_en": "Structure decides the method",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": "list",
+      "reveal_at": "auto",
+      "duration": 20,
+      "narration": "ما يجمع الفصول أن بنية المسألة تحدّد طريقتها: الشبكة التي تُبنى بتراكم آمن تُحلّ بالجشع، والشبكة التي تحتاج إصلاحًا تُحلّ بالتحسين، والمسألة التي تتكرّر فيها مسائل أصغر تُحلّ بالجدول، لا اختيار الخوارزمية وحدها."
+    },
+    {
+      "template": "takeaway",
+      "id": "algorithms-unplugged-part4-p06",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "ما يبقى",
+      "title_en": "What stays",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": "list",
+      "note": "بقية الجزء: عشرة فصول من أقصر المسارات إلى التلدين المحاكى.",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "التحسين ليس خوارزمية واحدة بل عائلة: لكل بنية طريقة، ولكل مسألة صعبة مقاربة. ومن يعرف أي بنية أمامه يعرف أي طريقة تنفعه، وأيها ستخونه."
+    },
+    {
+      "template": "closing",
+      "id": "algorithms-unplugged-part4-p07",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "أقصر المسارات",
+      "title_en": "Shortest Paths",
+      "title_px": 96,
+      "byline": "القسم التالي · أقصر المسارات",
+      "url": "/book/algorithms-unplugged/ch32_shortest_paths/index/",
+      "note": "Algorithms Unplugged — Berthold Vöcking, Helmut Alt, Martin Dietzfelbinger, Rüdiger Reischuk, Christian Scheideler, Heribert Vollmer, Dorothea Wagner (editors)",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "نبدأ بأقصر المسارات: خريطة مدينة، ودراجة، وسؤال عن أسرع طريق من البيت إلى الجامعة، يجيبه خوارزمية تنمو من نقطة البداية دائرة بعد دائرة."
+    }
+  ]
+}

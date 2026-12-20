@@ -1,0 +1,180 @@
+{
+  "id": "go-style/best-practices-1",
+  "book": "go-style",
+  "title": "Go Style Best Practices (1 of 2) [أفضل ممارسات أسلوب Go (1 من 2)]",
+  "head_left": "Go Style Guide (دليل الأسلوب)",
+  "head_right": "Best practices · part one (أفضل الممارسات · الجزء الأول)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 5.2
+  },
+  "provenance": {
+    "page": "content/go-style/best-practices-1--index.md",
+    "narration_source": "Achird reading of the narration text in this spec"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "go-style-bp1-p01",
+      "eyebrow": "الدرس الخامس",
+      "eyebrow_en": "The fifth lesson",
+      "title": "أفضل الممارسات",
+      "title_en": "Best practices",
+      "title_px": 88,
+      "byline": "Google · دليل الأسلوب الرسمي",
+      "lede": "ما يُنصح به في الملف الذي تكتبه اليوم: أسماء وحزم واستيراد وأخطاء وتوثيق.",
+      "stats": [
+        {
+          "value": "7",
+          "label": "أقسام"
+        },
+        {
+          "value": "1 من 2",
+          "label": "الجزء"
+        }
+      ],
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "الممارسات تختلف عن القرارات في النبرة: قرار يُتَّبع، وممارسة تُنصح بها بحسب الحال. وهذه الصفحة تجمع أكثر ما يظهر في مراجعات Go: التسمية، وحجم الحزمة، والاستيراد، ومعالجة الأخطاء، والتوثيق، وتصريح المتغيرات."
+    },
+    {
+      "template": "section",
+      "id": "go-style-bp1-p02",
+      "kicker": "الممارسات · التسمية",
+      "kicker_en": "Best practices · Naming",
+      "title": "اسم يقول ما هو",
+      "title_en": "A name that says what it is",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "لا تُكرّر النوع",
+        "ووحّد المصطلح",
+        "وتجنّب الاختصار الغامض"
+      ],
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "في التسمية يُنصح بألا يعيد الاسم نوعه، لأن النوع مكتوب في التصريح، وبأن يستعمل المشروع مصطلحًا واحدًا للشيء الواحد. والاختصار الغامض يكلّف كل قارئ جديد، ولهذا يُكتب الاسم كاملًا إلا إذا كان الاختصار معروفًا في السياق."
+    },
+    {
+      "template": "section",
+      "id": "go-style-bp1-p03",
+      "kicker": "الممارسات · الحزم",
+      "kicker_en": "Best practices · Packages",
+      "title": "حزمة صغيرة مركزة",
+      "title_en": "A small, focused package",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "اسم قصير",
+        "وغرض واحد",
+        "وبلا تبعية دائرية"
+      ],
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "الحزمة الجيدة صغيرة ولها غرض واحد يوصف في جملة، واسمها قصير يُقرأ مع ما فيه. وكبر الحزمة ليس عيبًا في ذاته، لكنه يجعل التبعيات تتشابك، ويصعب أن تعرف من يعتمد على من، وهذا هو ما يُنصح بتجنّبه."
+    },
+    {
+      "template": "section",
+      "id": "go-style-bp1-p04",
+      "kicker": "الممارسات · الأخطاء",
+      "kicker_en": "Best practices · Errors",
+      "title": "أضف ما تحتاجه فقط",
+      "title_en": "Add only what is needed",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "غلّف بالسياق",
+        "ولا تُسجّل وتُعيد",
+        "وفكّ الغلاف عند الحاجة"
+      ],
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "في معالجة الأخطاء يُنصح بتغليف الخطأ بالسياق عند العودة، وعدم تسجيله ثم إعادته، لأن من يعالجه في الأعلى هو من يسجّل. وفكّ الغلاف يكون عند الحاجة إلى نوع الخطأ، لا في كل مكان، حتى تبقى الشيفرة قصيرة."
+    },
+    {
+      "template": "section",
+      "id": "go-style-bp1-p05",
+      "kicker": "الممارسات · التوثيق",
+      "kicker_en": "Best practices · Documentation",
+      "title": "وثّق ما لا تقوله الشيفرة",
+      "title_en": "Document what the code does not say",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "العقد والافتراضات",
+        "وحدود الاستعمال",
+        "وأمثلة عند اللزوم"
+      ],
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "التوثيق يصف ما لا تقوله الشيفرة: العقد والافتراضات وحدود الاستعمال، وما يحدث عند الخطأ. والجملة الأولى تبدأ باسم المُعلَن، حتى يقرأها من يستعرض الحزمة بلا أن يفتح الملف، ويكفيه سطر واحد ليقرّر."
+    },
+    {
+      "template": "section",
+      "id": "go-style-bp1-p06",
+      "kicker": "الممارسات · التصريح",
+      "kicker_en": "Best practices · Declarations",
+      "title": "أقرب موضع للاستعمال",
+      "title_en": "Closest to use",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "صرّح قريبًا",
+        "ولا تُجمّع في الأعلى",
+        "واستخدم ما تحتاجه"
+      ],
+      "reveal_at": "auto",
+      "duration": 22,
+      "narration": "في تصريح المتغيرات يُنصح بالتصريح قرب موضع الاستعمال، لا في أعلى الدالة، لأن القارئ يرى المتغير حين يحتاجه لا حين يبدأ. والتصريح الجماعي في الأعلى كان عادة من لغات أخرى، وقد صار في Go أقلّ وضوحًا."
+    },
+    {
+      "template": "takeaway",
+      "id": "go-style-bp1-p07",
+      "eyebrow": "الدرس الخامس",
+      "eyebrow_en": "The fifth lesson",
+      "title": "ما بقي معك",
+      "title_en": "What stays with you",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "أسماء بلا تكرار",
+        "وحزم صغيرة",
+        "وأخطاء بالسياق"
+      ],
+      "reveal_at": "auto",
+      "duration": 21,
+      "narration": "ما يبقى أن هذه الممارسات كلها تخدم قراءة واحدة: قارئ يفتح الملف أول مرة. اسم واضح، وحزمة صغيرة، وخطأ يحمل سياقه، وتوثيق يقول ما لا تقوله الشيفرة، وتصريح قريب من موضعه."
+    },
+    {
+      "template": "closing",
+      "id": "go-style-bp1-p99",
+      "eyebrow": "الدرس الخامس",
+      "eyebrow_en": "The fifth lesson",
+      "title": "أفضل ممارسات أسلوب Go (2 من 2)",
+      "title_en": "Go Style Best Practices (2 of 2)",
+      "title_px": 104,
+      "byline": "دليل أسلوب Go من Google",
+      "url": "/book/go-style/best-practices-2/index/",
+      "note": "دليل أسلوب Go من Google — Google (CC BY 3.0) · الترجمة العربية · ⁦creativecommons.org/licenses/by/3.0⁩",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "يبقى الجزء الثاني من الممارسات: قوائم وسائط الدوال، وواجهات سطر الأوامر، والاختبارات، ودمج السلاسل، والحالة العامة، والواجهات."
+    }
+  ]
+}

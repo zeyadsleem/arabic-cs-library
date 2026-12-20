@@ -1,0 +1,135 @@
+{
+  "id": "backend-first-principles/concurrency--green-threads",
+  "book": "backend-first-principles",
+  "title": "Green threads and the Go runtime scheduler (الخيوط الخضراء: مخطِّط اللغة)",
+  "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+  "head_right": "Chapter twenty-three · Concurrency (الفصل الثالث والعشرون)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "content/backend-first-principles/concurrency--green-threads.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "backend-first-principles-concurrency-green-threads-p01",
+      "eyebrow": "الفصل الثالث والعشرون · التزامن",
+      "eyebrow_en": "Chapter twenty-three · Concurrency",
+      "title": "طبقة بين الشيفرة والنظام",
+      "title_en": "A layer between code and the OS",
+      "title_px": 88,
+      "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+      "lede": "آلاف المهام بخيوط قليلة: المخطِّط يوزّعها بنفسه.",
+      "stats": "list",
+      "narration": "بين الخيط الذي يعرفه نظام التشغيل وبين المهمة التي تكتبها، يمكن أن تضع اللغة طبقتها: مهام خفيفة يخطّطها وقت التشغيل، ثم يوزّعها على عدد قليل من خيوط نظام التشغيل. هذا ما تفعله جو بمهامها: تبدأ الألف مهمة بخيط نظام التشغيل نفسه.",
+      "duration": 27,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "backend-first-principles-concurrency-green-threads-p02",
+      "kicker": "التوزيع",
+      "kicker_en": "Distribution",
+      "title": "ثلاثة أجزاء",
+      "title_en": "Three parts",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": "list",
+      "narration": "يتكوّن المخطِّط من ثلاثة أجزاء: خيوط نظام التشغيل، ومهام اللغة، وطوابير جاهزة. وحين تحجب مهمة على القراءة، يأخذ المخطِّط مهمة أخرى من الطابور ويضعها على الخيط نفسه، بلا تدخّل من نظام التشغيل ولا استدعاء له.",
+      "duration": 25,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "backend-first-principles-concurrency-green-threads-p03",
+      "kicker": "الكلفة",
+      "kicker_en": "The cost",
+      "title": "تبديل مؤشرات لا مكدّس",
+      "title_en": "Switching pointers, not stacks",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": "list",
+      "narration": "المكسب أن كلفة الانتقال بين مهمتين صارت تبديل مؤشرات في الذاكرة، لا حفظ مكدّس كامل. ولهذا يمكن لمخطِّط اللغة أن يبدّل آلاف المرات في الثانية بلا أثر يُذكر، بينما يكلّف تبديل خيوط نظام التشغيل أكثر بكثير.",
+      "duration": 25,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "backend-first-principles-concurrency-green-threads-p04",
+      "kicker": "المكدّس",
+      "kicker_en": "The stack",
+      "title": "ينمو ولا يُحجز مقدمًا",
+      "title_en": "It grows, it is not reserved",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": "list",
+      "narration": "فرق ثالث مهم: مكدّس الخيط عند نظام التشغيل محجوز بحجمه من البداية، أما مكدّس المهمة الخفيفة فيبدأ صغيرًا وينمو عند الحاجة. فتحصل على آلاف المهام في الذاكرة التي كانت تكفي عشرات الخيوط، وهذا هو الفرق العملي بين النموذجين.",
+      "duration": 25,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "backend-first-principles-concurrency-green-threads-p05",
+      "kicker": "الثمن",
+      "kicker_en": "The price",
+      "title": "طبقة إضافية لها قواعدها",
+      "title_en": "One more layer with rules",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": "list",
+      "narration": "الثمن أن بينك وبين النظام طبقة جديدة: للمخطِّط قواعده، وليس كل نداء نظام يعرف كيف يتعاون معه. ولهذا تُستعمل مكتبات مصمّمة لهذا النموذج، ويُمنع ما يحجب خيط نظام التشغيل كله، وإلا ضاع ما كسبناه من خفة التبديل.",
+      "duration": 25,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "takeaway",
+      "id": "backend-first-principles-concurrency-green-threads-p06",
+      "eyebrow": "الخلاصة",
+      "eyebrow_en": "The takeaway",
+      "title": "خيوط بلا ثمن",
+      "title_en": "Threads without the price",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "اللغة تخطّط، والنظام ينفّذ",
+        "التبديل رخيص جدًّا",
+        "والمكدّس ينمو مع الحاجة"
+      ],
+      "narration": "ما يبقى أن الخيوط الخضراء تعطيك تزامنًا واسعًا بكلفة صغيرة، مقابل طبقة إضافية يجب أن تحترم قواعدها. ومن فهم أن المهمة ليست خيطًا، عرف لماذا يستطيع خادم واحد أن يحمل آلاف الاتصالات في وقت واحد.",
+      "duration": 21,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "backend-first-principles-concurrency-green-threads-p07",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "لماذا لا يكفي قرص الخادم",
+      "title_en": "Why a local disk cannot hold your uploads",
+      "title_px": 56,
+      "byline": "الفيديو الرابع والعشرون · تخزين الكائنات: ما تحتاج معرفته، الجزء الأول",
+      "url": "/book/backend-first-principles/object-storage/index/",
+      "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+      "narration": "ينتهي فصل التزامن هنا. الفصل التالي ينتقل من المعالج إلى القرص: لماذا لا يستطيع قرص الخادم أن يحفظ ملفات المستخدمين، وما البديل الذي يحلّ محلّه.",
+      "duration": 17,
+      "reveal_at": "auto"
+    }
+  ]
+}

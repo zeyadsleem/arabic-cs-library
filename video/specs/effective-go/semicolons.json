@@ -1,0 +1,174 @@
+{
+ "id": "effective-go/semicolons",
+ "book": "effective-go",
+ "title": "Semicolons (الفواصل المنقوطة)",
+ "head_left": "Effective Go (دليل الكتابة الفعّالة)",
+ "head_right": "One lesson per section (درس لكل قسم)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 5.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "الفصل الخامس · الفواصل المنقوطة",
+   "eyebrow_en": "Chapter 5 · Semicolons",
+   "title": "الفواصل المنقوطة",
+   "title_en": "Semicolons",
+   "title_px": 118,
+   "byline": "Effective Go · The Go Authors",
+   "lede": "قاعدة واحدة يُدرج بها المحلل الفواصل نيابةً عنك، ونتيجة واحدة تُغيّر شكل الشيفرة.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "قاعدة إدراج"
+    },
+    {
+     "value": "0",
+     "label": "فواصل تكتبها في العادة"
+    }
+   ],
+   "id": "effective-go-semicolons-p01",
+   "reveal_at": "auto",
+   "narration": "هذا القسم من أقصر أقسام الوثيقة، لكنه يفسّر قاعدة يقع فيها كل من ينتقل من لغة أخرى: القواعد الرسمية للغة تستخدم الفواصل المنقوطة لإنهاء الجمل، لكنها لا تظهر في المصدر، لأن المحلل يُدرجها تلقائيًا أثناء المسح."
+  },
+  {
+   "template": "section",
+   "kicker": "القاعدة",
+   "kicker_en": "The rule",
+   "title": "المحلل يُدرج",
+   "title_en": "The lexer inserts",
+   "title_px": 104,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "الفواصل في القواعد لا في المصدر",
+    "المحلل يُدرجها أثناء المسح",
+    "فنصّ الإدخال يخلو منها"
+   ],
+   "id": "effective-go-semicolons-p02",
+   "reveal_at": "auto",
+   "narration": "مثل لغات قديمة، تستخدم قواعد اللغة الفواصل المنقوطة لإنهاء الجمل، لكنها بخلافها لا تظهر في المصدر. بدلًا من ذلك يستعمل المحلل قاعدة بسيطة لإدراج الفواصل تلقائيًا أثناء المسح، فيخلو نصّ الإدخال منها في معظمه، وهذا هو سبب اختفائها من الشيفرة التي تراها."
+  },
+  {
+   "template": "section",
+   "kicker": "الرموز",
+   "kicker_en": "The tokens",
+   "title": "ما يُنهي جملة",
+   "title_en": "What ends a statement",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "معرّف أو قيمة أساسية",
+    "رموز الخروج والزيادة",
+    "قوس الإغلاق لا يحتاج فاصلة"
+   ],
+   "id": "effective-go-semicolons-p03",
+   "reveal_at": "auto",
+   "narration": "القاعدة أنّ المحلل يُدرج فاصلة دائمًا إذا كان آخر رمز قبل سطر جديد معرّفًا أو قيمة أساسية كعدد أو ثابت نصي، أو أحد رموز الخروج والانتقال والزيادة أو قوس إغلاق. ويمكن اختصارها: إذا جاء سطر جديد بعد رمز قادر على إنهاء جملة، أُدرجت فاصلة منقوطة بعده."
+  },
+  {
+   "template": "section",
+   "kicker": "القوس",
+   "kicker_en": "The brace",
+   "title": "لا تبدأ سطرًا بقوس",
+   "title_en": "Do not start a line with a brace",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "القوس الافتتاحي في سطر الجملة",
+    "المحلل يُدرج فاصلة قبله",
+    "والأثر غير مقصود ويُربك"
+   ],
+   "id": "effective-go-semicolons-p04",
+   "reveal_at": "auto",
+   "narration": "من نتائج هذه القاعدة أنّك لا تستطيع وضع قوس الافتتاح لبنية تحكم في السطر التالي، لأن فعل ذلك يُدرِج فاصلة قبل القوس فينتج عن ذلك أثر غير مقصود. وهذا أشهر خطأ يقع فيه من ينتقل من لغة يضع فيها القوس في سطر مستقل، والعلاج عادة واحدة: اكتب القوس في آخر سطر الجملة."
+  },
+  {
+   "template": "section",
+   "kicker": "المواضع",
+   "kicker_en": "Where they stay",
+   "title": "بنود الحلقة",
+   "title_en": "Loop clauses",
+   "title_px": 104,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "بين تهيئة الحلقة وشرطها",
+    "لفصل جمل في سطر واحد",
+    "وإلا فلا تُكتب"
+   ],
+   "id": "effective-go-semicolons-p05",
+   "reveal_at": "auto",
+   "narration": "البرامج المتّبعة للأعراف لا توجد فيها الفواصل إلا في مواضع مثل بنود حلقة العدّ، حيث تفصل بين التهيئة والشرط والمتابعة، أو لفصل جمل متعددة في السطر الواحد إن كتبت شيفرة على هذا النحو. وما عدا ذلك لا تُكتب، لأن منسّق الشيفرة يُزيلها أصلًا."
+  },
+  {
+   "template": "section",
+   "kicker": "الأثر",
+   "kicker_en": "The effect",
+   "title": "قاعدة تُحفظ مرة",
+   "title_en": "One rule to remember",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "قاعدة واحدة تفسّر أخطاء كثيرة",
+    "المترجم يُبلغ عن الأثر لا السبب",
+    "ومن يعرفها يصلح في ثانية"
+   ],
+   "id": "effective-go-semicolons-p06",
+   "reveal_at": "auto",
+   "narration": "القيمة العملية أنّ قاعدة واحدة تفسّر أخطاء تبدو غامضة: رسالة المترجم تُبلغ عن الأثر الذي وقع بعد الإدراج لا عن السبب، فيرى القارئ جملة سليمة في نظره وخطأً لا يفهمه. ومن يعرف القاعدة يصلح الخطأ في ثانية، ومن لا يعرفها يعيد ترتيب الشيفرة بلا سبب واضح."
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "Takeaway",
+   "title": "قاعدة واحدة",
+   "title_en": "One rule",
+   "title_px": 104,
+   "items": [
+    "سطر جديد بعد رمز يُنهي جملة",
+    "فاصلة تُدرج هناك",
+    "والقوس يبقى في سطر الجملة"
+   ],
+   "id": "effective-go-semicolons-p07",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "الخلاصة أنّ كل ما في هذا القسم يعود إلى قاعدة واحدة: سطر جديد بعد رمز قادر على إنهاء جملة يعني فاصلة مُدرجة، وهذا وحده يفسّر اختفاء الفواصل من الشيفرة واختفاء القوس الافتتاحي من أول السطر. وحفظها يُغني عن حفظ قائمة الرموز كلها."
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "من الترقيم إلى البنية",
+   "title_en": "From punctuation to structure",
+   "title_px": 88,
+   "byline": "Effective Go · The Go Authors",
+   "url": "https://go.dev/doc/effective_go",
+   "note": "Go الفعّالة — The Go Authors (CC BY 4.0) · الترجمة العربية · creativecommons.org/licenses/by/4.0",
+   "id": "effective-go-semicolons-p08",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18,
+   "narration": "فإن أردت أن ترى كيف تُبنى الشروط والحلقات في اللغة، فالقسم التالي عن بنى التحكم."
+  }
+ ],
+ "provenance": {
+  "page": "content/effective-go/semicolons--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}
