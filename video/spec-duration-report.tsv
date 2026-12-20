@@ -107,7 +107,6 @@ mathematics-for-cs/ch05-induction-3.json	content/mathematics-for-cs/ch05-inducti
 ostep/vm-dialogue.json	content/ostep/vm-dialogue--index.md	153.00	8	8	130.00	-23.00	2.00
 sicp/4-3-amb-and-search.json	content/sicp/c4-metalinguistic-abstraction--4-3.md	249.00	11	11	226.45	-22.55	2.75
 ostep/threads-api.json	content/ostep/threads-api--index.md	130.00	7	7	108.30	-21.70	1.75
-hello-algo/chapter_preface--index.json	content/hello-algo/chapter_preface--index.md	80.00	5	5	101.60	+21.60	1.25
 backend-first-principles/rest-design--naming-and-docs.json	content/backend-first-principles/rest-design--naming-and-docs.md	58.00	5	5	79.00	+21.00	1.25
 mathematics-for-cs/3-5-sat-problem.json	content/mathematics-for-cs/ch03-logical-formulas--sec-sat-problem.md	79.00	5	5	100.00	+21.00	1.25
 mathematics-for-cs/3-0-overview.json	content/mathematics-for-cs/ch03-logical-formulas--index.md	56.00	4	4	76.00	+20.00	1.00
@@ -138,7 +137,6 @@ ostep/file-devices.json	content/ostep/file-devices--index.md	147.00	8	8	131.00	-
 ostep/security-intro.json	content/ostep/security-intro--index.md	182.00	10	10	198.00	+16.00	2.50
 backend-first-principles/databases--indexes-and-performance.json	content/backend-first-principles/databases--indexes-and-performance.md	62.00	5	5	77.00	+15.00	1.25
 ostep/dist-dialogue.json	content/ostep/dist-dialogue--index.md	114.00	7	7	129.00	+15.00	1.75
-hello-algo/chapter_preface--summary.json	content/hello-algo/chapter_preface--summary.md	89.00	5	5	103.40	+14.40	1.25
 backend-first-principles/validation--kinds.json	content/backend-first-principles/validation--kinds.md	63.00	5	5	77.00	+14.00	1.25
 mathematics-for-cs/1-2-predicates.json	content/mathematics-for-cs/ch01-what-is-a-proof--sec-predicates.md	72.00	5	5	86.00	+14.00	1.25
 mathematics-for-cs/4-0-overview.json	content/mathematics-for-cs/ch04-math-data-types--index.md	65.00	4	4	78.00	+13.00	1.00
@@ -148,7 +146,6 @@ sicp/1-3-higher-order.json	content/sicp/c1-building-abstractions-with-procedures
 backend-first-principles/databases--schema-and-constraints.json	content/backend-first-principles/databases--schema-and-constraints.md	66.00	5	5	77.00	+11.00	1.25
 backend-first-principles/rest-design--resources-and-paths.json	content/backend-first-principles/rest-design--resources-and-paths.md	64.00	5	5	75.00	+11.00	1.25
 sicp/3-4-concurrency.json	content/sicp/c3-modularity-objects-and-state--3-4.md	276.00	12	12	265.33	-10.67	3.00
-hello-algo/chapter_tree--binary_tree_traversal.json	content/hello-algo/chapter_tree--binary_tree_traversal.md	126.00	5	5	136.47	+10.47	1.25
 mathematics-for-cs/2-2-wop-template.json	content/mathematics-for-cs/ch02-well-ordering--sec-template-for-wop-proofs.md	92.00	5	5	102.00	+10.00	1.25
 mathematics-for-cs/4-5-finite-cardinality.json	content/mathematics-for-cs/ch04-math-data-types--sec-finite-cardinality.md	84.00	5	5	94.00	+10.00	1.25
 mathematics-for-cs/7-6-search-trees.json	content/mathematics-for-cs/ch07-recursive-data-types--sec-search-trees.md	88.00	5	5	98.00	+10.00	1.25
@@ -317,8 +314,6 @@ mathematics-for-cs/7-6-7-avl-insertions.json	content/mathematics-for-cs/ch07-rec
 hono/guides--faq.json	content/hono/guides--faq.md	25.00	3	3	22.24	-2.76	1.00
 kinney/visual-studio-code--built-in-problem-matchers.json	content/kinney/visual-studio-code--built-in-problem-matchers.md	80.00	8	8	77.39	-2.61	2.00
 devops-roadmap/projects--deployment-automation.json	content/devops-roadmap/projects--deployment-automation.md	61.00	6	6	58.56	-2.44	1.50
-hello-algo/chapter_divide_and_conquer--divide_and_conquer.json	content/hello-algo/chapter_divide_and_conquer--divide_and_conquer.md	169.00	5	5	166.79	-2.21	1.25
-hello-algo/chapter_hashing--summary.json	content/hello-algo/chapter_hashing--summary.md	153.00	5	5	150.87	-2.13	1.25
 mathematics-for-cs/5-2-3-products-of-primes.json	content/mathematics-for-cs/ch05-induction--sec-products-of-primes.md	94.00	5	5	96.00	+2.00	1.25
 mathematics-for-cs/5-2-4-making-change.json	content/mathematics-for-cs/ch05-induction--sec-making-change.md	94.00	5	5	96.00	+2.00	1.25
 mathematics-for-cs/6-4-2-marriage-day.json	content/mathematics-for-cs/ch06-state-machines--sec-there-is-a-marriage-day.md	94.00	5	5	92.00	-2.00	1.25
