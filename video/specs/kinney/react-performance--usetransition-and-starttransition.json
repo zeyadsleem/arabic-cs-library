@@ -26,6 +26,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--usetransition-and-starttransition-p01",
+      "duration": 34.48,
       "kicker": "الفكرة",
       "kicker_en": "The idea",
       "items": [
@@ -41,6 +42,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--usetransition-and-starttransition-p02",
+      "duration": 30.34,
       "kicker": "المشكلة",
       "kicker_en": "The problem",
       "items": [
@@ -56,6 +58,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--usetransition-and-starttransition-p03",
+      "duration": 28.28,
       "kicker": "الحلّ",
       "kicker_en": "The fix",
       "items": [
@@ -71,6 +74,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--usetransition-and-starttransition-p04",
+      "duration": 33.1,
       "kicker": "الاختيار",
       "kicker_en": "Choosing",
       "items": [
@@ -86,6 +90,7 @@
     {
       "template": "closing",
       "id": "kinney-react-performance--usetransition-and-starttransition-p05",
+      "duration": 5.52,
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "أداء useActionState",

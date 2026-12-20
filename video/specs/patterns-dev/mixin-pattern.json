@@ -26,6 +26,7 @@
     {
       "template": "title",
       "id": "patterns-dev-mixin-pattern-p01",
+      "duration": 24.14,
       "eyebrow": "أنماط التصميم · الفصل الأول",
       "eyebrow_en": "Design patterns · Part one",
       "title": "نمط المزيج",
@@ -53,6 +54,7 @@
     {
       "template": "section",
       "id": "patterns-dev-mixin-pattern-p02",
+      "duration": 29.66,
       "kicker": "الفجوة",
       "kicker_en": "The gap",
       "title": "وراثة واحدة لا تكفي",
@@ -71,6 +73,7 @@
     {
       "template": "section",
       "id": "patterns-dev-mixin-pattern-p03",
+      "duration": 26.21,
       "kicker": "الحضور",
       "kicker_en": "Where it shows",
       "title": "من TypeScript إلى Vue",
@@ -89,6 +92,7 @@
     {
       "template": "section",
       "id": "patterns-dev-mixin-pattern-p04",
+      "duration": 31.72,
       "kicker": "الحدّ",
       "kicker_en": "The limit",
       "title": "نادرًا ما يكون الخيار الأول",
@@ -107,6 +111,7 @@
     {
       "template": "takeaway",
       "id": "patterns-dev-mixin-pattern-p05",
+      "duration": 31.03,
       "eyebrow": "خلاصة الدرس",
       "eyebrow_en": "What stays with you",
       "title": "سلوك مشترك، وحذر في الدمج",
@@ -125,6 +130,7 @@
     {
       "template": "closing",
       "id": "patterns-dev-mixin-pattern-p06",
+      "duration": 7.59,
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "نمط الوحدة",

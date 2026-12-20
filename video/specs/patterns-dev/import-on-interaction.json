@@ -26,6 +26,7 @@
     {
       "template": "title",
       "id": "patterns-dev-import-on-interaction-p01",
+      "duration": 23.45,
       "eyebrow": "أنماط الأداء · الفصل الأول",
       "eyebrow_en": "Performance patterns · Part one",
       "title": "الاستيراد عند التفاعل",
@@ -53,6 +54,7 @@
     {
       "template": "section",
       "id": "patterns-dev-import-on-interaction-p02",
+      "duration": 33.79,
       "kicker": "المشكلة",
       "kicker_en": "The problem",
       "title": "تحميل عاجل لما لا يلزم",
@@ -71,6 +73,7 @@
     {
       "template": "section",
       "id": "patterns-dev-import-on-interaction-p03",
+      "duration": 33.79,
       "kicker": "الكلفة",
       "kicker_en": "The cost",
       "title": "حجب يؤخّر ما هو أهمّ",
@@ -89,6 +92,7 @@
     {
       "template": "section",
       "id": "patterns-dev-import-on-interaction-p04",
+      "duration": 27.59,
       "kicker": "الحل",
       "kicker_en": "The fix",
       "title": "لحظة أنسب للتحميل",
@@ -107,6 +111,7 @@
     {
       "template": "takeaway",
       "id": "patterns-dev-import-on-interaction-p05",
+      "duration": 24.14,
       "eyebrow": "خلاصة الدرس",
       "eyebrow_en": "What stays with you",
       "title": "أجّل إلى أول تفاعل",
@@ -125,6 +130,7 @@
     {
       "template": "closing",
       "id": "patterns-dev-import-on-interaction-p06",
+      "duration": 8.28,
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "الاستيراد عند الظهور",

@@ -26,6 +26,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--post-merge-and-post-deploy-validation-p01",
+      "duration": 48.97,
       "kicker": "الفرق",
       "kicker_en": "The difference",
       "title": "أخضر ليس سليمًا",
@@ -41,6 +42,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--post-merge-and-post-deploy-validation-p02",
+      "duration": 33.79,
       "kicker": "الموضع",
       "kicker_en": "Where it sits",
       "title": "أول بوابة بعد الدمج",
@@ -56,6 +58,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--post-merge-and-post-deploy-validation-p03",
+      "duration": 40,
       "kicker": "الشكل",
       "kicker_en": "The shape",
       "title": "بيئات ونشر ثم فحص",
@@ -71,6 +74,7 @@
     {
       "template": "closing",
       "id": "kinney-self-testing-ai-agents--post-merge-and-post-deploy-validation-p04",
+      "duration": 6.9,
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "مختبر",

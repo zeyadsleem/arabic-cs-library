@@ -26,6 +26,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--lab-triage-three-traces-p01",
+      "duration": 30.34,
       "kicker": "التحصيل",
       "kicker_en": "Cashing in",
       "title": "لوحات وسلال معًا",
@@ -41,6 +42,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--lab-triage-three-traces-p02",
+      "duration": 44.14,
       "kicker": "العقبة",
       "kicker_en": "The obstacle",
       "title": "مواصفات معطاة ومخفيّة",
@@ -56,6 +58,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--lab-triage-three-traces-p03",
+      "duration": 38.62,
       "kicker": "العمل",
       "kicker_en": "The work",
       "title": "ولّد التتبّعات ثم اقرأها",
@@ -71,6 +74,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--lab-triage-three-traces-p04",
+      "duration": 42.07,
       "kicker": "الأمان",
       "kicker_en": "The safety net",
       "title": "افشل بصوت عالٍ",
@@ -86,6 +90,7 @@
     {
       "template": "closing",
       "id": "kinney-self-testing-ai-agents--lab-triage-three-traces-p05",
+      "duration": 4.83,
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "الحل",

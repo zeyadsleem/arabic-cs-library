@@ -25,6 +25,7 @@
     {
       "template": "title",
       "id": "use-the-index-luke-sql-join-nested-loops-p01",
+      "duration": 16.55,
       "eyebrow": "الخوارزمية الأساسية",
       "eyebrow_en": "The basic algorithm",
       "title": "الحلقات المتداخلة",
@@ -48,6 +49,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-join-nested-loops-p02",
+      "duration": 17.24,
       "kicker": "كيف تعمل",
       "kicker_en": "How it works",
       "title": "جولة لكل صف",
@@ -66,6 +68,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-join-nested-loops-p03",
+      "duration": 14.48,
       "kicker": "شبكة فوق القرص",
       "kicker_en": "Network on top of disk",
       "title": "زمن يتراكم",
@@ -84,6 +87,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-join-nested-loops-p04",
+      "duration": 16.55,
       "kicker": "لماذا تشيع",
       "kicker_en": "Why it is common",
       "title": "تحدث دون قصد",
@@ -102,6 +106,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-join-nested-loops-p05",
+      "duration": 13.1,
       "kicker": "المشكلة",
       "kicker_en": "The problem",
       "title": "واحد زائد عشرين",
@@ -120,6 +125,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-join-nested-loops-p06",
+      "duration": 14.48,
       "kicker": "الحل الأول",
       "kicker_en": "The first fix",
       "title": "اطلب الربط صراحة",
@@ -138,6 +144,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-join-nested-loops-p07",
+      "duration": 17.24,
       "kicker": "الجلب الحريص",
       "kicker_en": "Eager fetching",
       "title": "ضارّ إن لم تحتجه",
@@ -156,6 +163,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-join-nested-loops-p08",
+      "duration": 14.48,
       "kicker": "الحل الأمثل",
       "kicker_en": "The better fix",
       "title": "تحكّم وقت التشغيل",
@@ -174,6 +182,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-join-nested-loops-p09",
+      "duration": 17.93,
       "kicker": "تكرار الصفوف",
       "kicker_en": "Duplicated rows",
       "title": "ثلاثون مرة",
@@ -192,6 +201,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-join-nested-loops-p10",
+      "duration": 15.86,
       "kicker": "بند خفي",
       "kicker_en": "A silent clause",
       "title": "ترتيب لم تطلبه",
@@ -210,6 +220,7 @@
     {
       "template": "takeaway",
       "id": "use-the-index-luke-sql-join-nested-loops-p11",
+      "duration": 15.86,
       "eyebrow": "الدرس الباقي",
       "eyebrow_en": "The lesson that stays",
       "title": "افتح السجل",

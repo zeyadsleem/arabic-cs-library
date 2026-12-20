@@ -25,6 +25,7 @@
     {
       "template": "title",
       "id": "patterns-dev-server-side-rendering-p01",
+      "duration": 22.76,
       "eyebrow": "أنماط العرض",
       "eyebrow_en": "Rendering patterns",
       "title": "العرض في جانب الخادم",
@@ -52,6 +53,7 @@
     {
       "template": "section",
       "id": "patterns-dev-server-side-rendering-p02",
+      "duration": 26.21,
       "kicker": "ما يكسبه",
       "kicker_en": "What it buys",
       "title": "أول رسم ومحتوى يُفهرس",
@@ -70,6 +72,7 @@
     {
       "template": "section",
       "id": "patterns-dev-server-side-rendering-p03",
+      "duration": 25.52,
       "kicker": "ما يكلّفه",
       "kicker_en": "What it costs",
       "title": "أبطأ من الثابت وأغلى",
@@ -88,6 +91,7 @@
     {
       "template": "section",
       "id": "patterns-dev-server-side-rendering-p04",
+      "duration": 26.9,
       "kicker": "متى يناسب",
       "kicker_en": "When it fits",
       "title": "محتوى يعتمد على الطلب",
@@ -106,6 +110,7 @@
     {
       "template": "section",
       "id": "patterns-dev-server-side-rendering-p05",
+      "duration": 26.21,
       "kicker": "الحديث",
       "kicker_en": "The modern shape",
       "title": "خط عرض على الحافة",
@@ -124,6 +129,7 @@
     {
       "template": "takeaway",
       "id": "patterns-dev-server-side-rendering-p06",
+      "duration": 22.07,
       "eyebrow": "خلاصة الدرس",
       "eyebrow_en": "What stays with you",
       "title": "اعرض حيث ينفع",
@@ -141,6 +147,7 @@
     },
     {
       "id": "patterns-dev-react--server-side-rendering-closing",
+      "duration": 14.48,
       "template": "closing",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",

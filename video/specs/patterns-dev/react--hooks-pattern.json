@@ -25,6 +25,7 @@
     {
       "template": "title",
       "id": "patterns-dev-hooks-pattern-p01",
+      "duration": 17.93,
       "eyebrow": "أنماط التركيب",
       "eyebrow_en": "Composition patterns",
       "title": "نمط الخطافات",
@@ -52,6 +53,7 @@
     {
       "template": "section",
       "id": "patterns-dev-hooks-pattern-p02",
+      "duration": 24.14,
       "kicker": "ما الخطاف",
       "kicker_en": "What a hook is",
       "title": "دالة بلا غلاف",
@@ -70,6 +72,7 @@
     {
       "template": "section",
       "id": "patterns-dev-hooks-pattern-p03",
+      "duration": 32.41,
       "kicker": "القاعدتان",
       "kicker_en": "The two rules",
       "title": "المستوى الأعلى ودوال React",
@@ -88,6 +91,7 @@
     {
       "template": "section",
       "id": "patterns-dev-hooks-pattern-p04",
+      "duration": 32.41,
       "kicker": "الآثار",
       "kicker_en": "Effects",
       "title": "أكثر ما يُساء استخدامه",
@@ -106,6 +110,7 @@
     {
       "template": "section",
       "id": "patterns-dev-hooks-pattern-p05",
+      "duration": 27.59,
       "kicker": "React 19",
       "kicker_en": "React 19",
       "title": "خطافات للعمل غير المتزامن",
@@ -124,6 +129,7 @@
     {
       "template": "takeaway",
       "id": "patterns-dev-hooks-pattern-p06",
+      "duration": 22.07,
       "eyebrow": "خلاصة الدرس",
       "eyebrow_en": "What stays with you",
       "title": "دوال لا أغلفة",
@@ -141,6 +147,7 @@
     },
     {
       "id": "patterns-dev-react--hooks-pattern-closing",
+      "duration": 14.48,
       "template": "closing",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",

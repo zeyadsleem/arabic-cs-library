@@ -25,6 +25,7 @@
     {
       "template": "title",
       "id": "patterns-dev-render-props-pattern-p01",
+      "duration": 18.62,
       "eyebrow": "أنماط التركيب",
       "eyebrow_en": "Composition patterns",
       "title": "نمط خصائص العرض",
@@ -52,6 +53,7 @@
     {
       "template": "section",
       "id": "patterns-dev-render-props-pattern-p02",
+      "duration": 28.97,
       "kicker": "المشهد",
       "kicker_en": "The scenario",
       "title": "منطق واحد ومستهلكون كثيرون",
@@ -70,6 +72,7 @@
     {
       "template": "section",
       "id": "patterns-dev-render-props-pattern-p03",
+      "duration": 20,
       "kicker": "الشكل",
       "kicker_en": "The shape",
       "title": "خاصية من نوع دالة",
@@ -88,6 +91,7 @@
     {
       "template": "section",
       "id": "patterns-dev-render-props-pattern-p04",
+      "duration": 24.14,
       "kicker": "الاستخدام",
       "kicker_en": "In use",
       "title": "قرار الواجهة عند المستهلك",
@@ -106,6 +110,7 @@
     {
       "template": "section",
       "id": "patterns-dev-render-props-pattern-p05",
+      "duration": 28.28,
       "kicker": "الحدود",
       "kicker_en": "The limits",
       "title": "الخطاف أولًا اليوم",
@@ -124,6 +129,7 @@
     {
       "template": "takeaway",
       "id": "patterns-dev-render-props-pattern-p06",
+      "duration": 24.14,
       "eyebrow": "خلاصة الدرس",
       "eyebrow_en": "What stays with you",
       "title": "المنطق هنا والعرض هناك",
@@ -141,6 +147,7 @@
     },
     {
       "id": "patterns-dev-react--render-props-pattern-closing",
+      "duration": 15.17,
       "template": "closing",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",

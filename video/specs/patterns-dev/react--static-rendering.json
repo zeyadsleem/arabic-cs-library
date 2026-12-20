@@ -25,6 +25,7 @@
     {
       "template": "title",
       "id": "patterns-dev-static-rendering-p01",
+      "duration": 20,
       "eyebrow": "أنماط العرض",
       "eyebrow_en": "Rendering patterns",
       "title": "العرض الساكن",
@@ -52,6 +53,7 @@
     {
       "template": "section",
       "id": "patterns-dev-static-rendering-p02",
+      "duration": 23.45,
       "kicker": "المكسب",
       "kicker_en": "The win",
       "title": "ملف أداء وتكلفة",
@@ -70,6 +72,7 @@
     {
       "template": "section",
       "id": "patterns-dev-static-rendering-p03",
+      "duration": 26.9,
       "kicker": "القيد",
       "kicker_en": "The constraint",
       "title": "كل زائر يرى الشيء نفسه",
@@ -88,6 +91,7 @@
     {
       "template": "section",
       "id": "patterns-dev-static-rendering-p04",
+      "duration": 23.45,
       "kicker": "أين يتقدم",
       "kicker_en": "Where it wins",
       "title": "محتوى يُحدَّث بجدول نشر",
@@ -106,6 +110,7 @@
     {
       "template": "section",
       "id": "patterns-dev-static-rendering-p05",
+      "duration": 28.28,
       "kicker": "حدوده",
       "kicker_en": "Its limits",
       "title": "ما يتغير مع كل طلب",
@@ -124,6 +129,7 @@
     {
       "template": "takeaway",
       "id": "patterns-dev-static-rendering-p06",
+      "duration": 19.31,
       "eyebrow": "خلاصة الدرس",
       "eyebrow_en": "What stays with you",
       "title": "أرخص وأسرع حين ينفع",
@@ -141,6 +147,7 @@
     },
     {
       "id": "patterns-dev-react--static-rendering-closing",
+      "duration": 15.17,
       "template": "closing",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",

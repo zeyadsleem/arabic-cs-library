@@ -25,6 +25,7 @@
     {
       "template": "title",
       "id": "use-the-index-luke-sql-testing-scalability-system-load-p01",
+      "duration": 17.24,
       "eyebrow": "المعامل الثاني",
       "eyebrow_en": "The second factor",
       "title": "أثر حِمل النظام",
@@ -48,6 +49,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-testing-scalability-system-load-p02",
+      "duration": 19.31,
       "kicker": "اختيار المُحسِّن",
       "kicker_en": "What the optimizer picks",
       "title": "الأكفأ لا الأمثل",
@@ -66,6 +68,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-testing-scalability-system-load-p03",
+      "duration": 18.62,
       "kicker": "مُسندات مخفية",
       "kicker_en": "Hidden predicate info",
       "title": "الخطة لا تكفي وحدها",
@@ -84,6 +87,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-testing-scalability-system-load-p04",
+      "duration": 17.93,
       "kicker": "الاختبار",
       "kicker_en": "The test",
       "title": "الحجم ثابت والوصول يتغيّر",
@@ -102,6 +106,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-testing-scalability-system-load-p05",
+      "duration": 18.62,
       "kicker": "الفهرس البطيء",
       "kicker_en": "The slow index",
       "title": "ثلاثون ضعفًا",
@@ -120,6 +125,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-testing-scalability-system-load-p06",
+      "duration": 17.24,
       "kicker": "الفهرس السريع",
       "kicker_en": "The fast index",
       "title": "أقل من ثانيتين",
@@ -138,6 +144,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-testing-scalability-system-load-p07",
+      "duration": 15.86,
       "kicker": "بيئة التطوير",
       "kicker_en": "The dev environment",
       "title": "لا حِمل خلفي عندك",
@@ -156,6 +163,7 @@
     {
       "template": "takeaway",
       "id": "use-the-index-luke-sql-testing-scalability-system-load-p08",
+      "duration": 15.17,
       "eyebrow": "الدرس الباقي",
       "eyebrow_en": "The lesson that stays",
       "title": "افحص الخطة بعناية",

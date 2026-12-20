@@ -26,6 +26,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--making-it-hard-to-cheat-the-guardrails-p01",
+      "duration": 26.9,
       "kicker": "المقياس",
       "kicker_en": "The test",
       "title": "قضيب أم اقتراح",
@@ -41,6 +42,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--making-it-hard-to-cheat-the-guardrails-p02",
+      "duration": 35.17,
       "kicker": "الخطّافات",
       "kicker_en": "The hooks",
       "title": "طبقة واحدة لا تكفي",
@@ -56,6 +58,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--making-it-hard-to-cheat-the-guardrails-p03",
+      "duration": 30.34,
       "kicker": "السؤال",
       "kicker_en": "The real question",
       "title": "كم طبقة يجب أن تتفق",
@@ -71,6 +74,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--making-it-hard-to-cheat-the-guardrails-p04",
+      "duration": 55.86,
       "kicker": "التحايلات",
       "kicker_en": "The workarounds",
       "title": "سمّها كلها",
@@ -86,6 +90,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--making-it-hard-to-cheat-the-guardrails-p05",
+      "duration": 23.45,
       "kicker": "البداية",
       "kicker_en": "Where to start",
       "title": "قاعدة صريحة في التعليمات",
@@ -101,6 +106,7 @@
     {
       "template": "closing",
       "id": "kinney-self-testing-ai-agents--making-it-hard-to-cheat-the-guardrails-p06",
+      "duration": 7.59,
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "مختبر",

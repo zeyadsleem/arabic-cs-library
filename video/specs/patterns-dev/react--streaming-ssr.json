@@ -25,6 +25,7 @@
     {
       "template": "title",
       "id": "patterns-dev-streaming-ssr-p01",
+      "duration": 22.07,
       "eyebrow": "أنماط العرض",
       "eyebrow_en": "Rendering patterns",
       "title": "البث مع العرض في جانب الخادم",
@@ -52,6 +53,7 @@
     {
       "template": "section",
       "id": "patterns-dev-streaming-ssr-p02",
+      "duration": 26.9,
       "kicker": "كيف يعمل",
       "kicker_en": "How it works",
       "title": "هيكل أولًا ثم أجزاء",
@@ -70,6 +72,7 @@
     {
       "template": "section",
       "id": "patterns-dev-streaming-ssr-p03",
+      "duration": 28.97,
       "kicker": "الواجهتان",
       "kicker_en": "The two APIs",
       "title": "واحدة لـ Node وأخرى للحافة",
@@ -88,6 +91,7 @@
     {
       "template": "section",
       "id": "patterns-dev-streaming-ssr-p04",
+      "duration": 22.07,
       "kicker": "اللحظة",
       "kicker_en": "The moment",
       "title": "الهيكل جاهز أم الكل",
@@ -106,6 +110,7 @@
     {
       "template": "section",
       "id": "patterns-dev-streaming-ssr-p05",
+      "duration": 24.14,
       "kicker": "الكلفة",
       "kicker_en": "The cost",
       "title": "حدود الأخطاء ليست اختيارية",
@@ -124,6 +129,7 @@
     {
       "template": "takeaway",
       "id": "patterns-dev-streaming-ssr-p06",
+      "duration": 24.14,
       "eyebrow": "خلاصة الدرس",
       "eyebrow_en": "What stays with you",
       "title": "أرسل ما جاهز",
@@ -141,6 +147,7 @@
     },
     {
       "id": "patterns-dev-react--streaming-ssr-closing",
+      "duration": 15.86,
       "template": "closing",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",

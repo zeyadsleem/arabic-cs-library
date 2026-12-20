@@ -25,6 +25,7 @@
     {
       "template": "title",
       "id": "patterns-dev-nextjs-p01",
+      "duration": 19.31,
       "eyebrow": "أنماط العرض",
       "eyebrow_en": "Rendering patterns",
       "title": "نظرة عامة على Next.js",
@@ -52,6 +53,7 @@
     {
       "template": "section",
       "id": "patterns-dev-nextjs-p02",
+      "duration": 31.03,
       "kicker": "التوجيه",
       "kicker_en": "Routing",
       "title": "مجلد app يصف المسارات",
@@ -71,6 +73,7 @@
     {
       "template": "section",
       "id": "patterns-dev-nextjs-p03",
+      "duration": 24.83,
       "kicker": "العرض",
       "kicker_en": "Rendering",
       "title": "هجين بحسب الصفحة",
@@ -89,6 +92,7 @@
     {
       "template": "section",
       "id": "patterns-dev-nextjs-p04",
+      "duration": 24.14,
       "kicker": "البيانات",
       "kicker_en": "Data",
       "title": "جلب في الخادم أولًا",
@@ -107,6 +111,7 @@
     {
       "template": "section",
       "id": "patterns-dev-nextjs-p05",
+      "duration": 22.07,
       "kicker": "الأداء",
       "kicker_en": "Performance",
       "title": "صور وخطوط وسكربتات",
@@ -125,6 +130,7 @@
     {
       "template": "takeaway",
       "id": "patterns-dev-nextjs-p06",
+      "duration": 21.38,
       "eyebrow": "خلاصة الدرس",
       "eyebrow_en": "What stays with you",
       "title": "إطار يجمع الأنماط",
@@ -142,6 +148,7 @@
     },
     {
       "id": "patterns-dev-react--nextjs-closing",
+      "duration": 12.41,
       "template": "closing",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",

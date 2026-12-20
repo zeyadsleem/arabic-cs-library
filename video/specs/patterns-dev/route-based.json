@@ -25,6 +25,7 @@
     {
       "template": "title",
       "id": "patterns-dev-route-based-p01",
+      "duration": 19.31,
       "eyebrow": "أنماط الأداء · الفصل الأول",
       "eyebrow_en": "Performance patterns · Part one",
       "title": "التقسيم حسب المسار",
@@ -52,6 +53,7 @@
     {
       "template": "section",
       "id": "patterns-dev-route-based-p02",
+      "duration": 21.38,
       "kicker": "الفكرة",
       "kicker_en": "The idea",
       "title": "المسار يقرر ما يُطلب",
@@ -70,6 +72,7 @@
     {
       "template": "section",
       "id": "patterns-dev-route-based-p03",
+      "duration": 24.83,
       "kicker": "الأدوات",
       "kicker_en": "The tools",
       "title": "lazy و Suspense مع الراوتر",
@@ -88,6 +91,7 @@
     {
       "template": "section",
       "id": "patterns-dev-route-based-p04",
+      "duration": 20,
       "kicker": "اسم الحزمة",
       "kicker_en": "The chunk name",
       "title": "تعليق يسمّي الحزمة",
@@ -106,6 +110,7 @@
     {
       "template": "section",
       "id": "patterns-dev-route-based-p05",
+      "duration": 21.38,
       "kicker": "لماذا ينجح هنا",
       "kicker_en": "Why it works here",
       "title": "الانتظار مقبول في التنقّل",
@@ -124,6 +129,7 @@
     {
       "template": "takeaway",
       "id": "patterns-dev-route-based-p06",
+      "duration": 20,
       "eyebrow": "خلاصة الدرس",
       "eyebrow_en": "What stays with you",
       "title": "اقسم على المسارات",
@@ -141,6 +147,7 @@
     },
     {
       "id": "patterns-dev-vanilla--route-based-closing",
+      "duration": 18.62,
       "template": "closing",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",

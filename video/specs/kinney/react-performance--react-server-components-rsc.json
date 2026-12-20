@@ -26,6 +26,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--react-server-components-rsc-p01",
+      "duration": 40,
       "kicker": "التحوّل",
       "kicker_en": "The shift",
       "items": [
@@ -41,6 +42,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--react-server-components-rsc-p02",
+      "duration": 29.66,
       "kicker": "لماذا",
       "kicker_en": "Why",
       "items": [
@@ -56,6 +58,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--react-server-components-rsc-p03",
+      "duration": 39.31,
       "kicker": "التعريف",
       "kicker_en": "The definition",
       "items": [
@@ -71,6 +74,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--react-server-components-rsc-p04",
+      "duration": 31.03,
       "kicker": "الفرق",
       "kicker_en": "The difference",
       "items": [
@@ -86,6 +90,7 @@
     {
       "template": "closing",
       "id": "kinney-react-performance--react-server-components-rsc-p05",
+      "duration": 9.66,
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "أداء البيانات الزمنية الحقيقية في React",

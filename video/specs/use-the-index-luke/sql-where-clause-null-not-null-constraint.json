@@ -25,6 +25,7 @@
     {
       "template": "title",
       "id": "use-the-index-luke-sql-where-clause-null-not-null-constraint-p01",
+      "duration": 26.21,
       "eyebrow": "ما تعرفه القاعدة",
       "eyebrow_en": "What the database knows",
       "title": "قيود NOT NULL",
@@ -48,6 +49,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-where-clause-null-not-null-constraint-p02",
+      "duration": 22.76,
       "kicker": "الشرط",
       "kicker_en": "The requirement",
       "title": "الإثبات لا الاحتمال",
@@ -66,6 +68,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-where-clause-null-not-null-constraint-p03",
+      "duration": 24.14,
       "kicker": "المثال",
       "kicker_en": "The index that needs it",
       "title": "فهرس يعتمد على القيد",
@@ -85,6 +88,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-where-clause-null-not-null-constraint-p04",
+      "duration": 17.24,
       "kicker": "الأثر",
       "kicker_en": "Where it bites",
       "title": "حتى العدّ يتأثر",
@@ -103,6 +107,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-where-clause-null-not-null-constraint-p05",
+      "duration": 21.38,
       "kicker": "الاستثناء",
       "kicker_en": "User-defined functions",
       "title": "الدالة تفقد الإثبات",
@@ -121,6 +126,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-where-clause-null-not-null-constraint-p06",
+      "duration": 24.14,
       "kicker": "الحل الأول",
       "kicker_en": "Say it in the query",
       "title": "شرط صحيح دائمًا",
@@ -140,6 +146,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-where-clause-null-not-null-constraint-p07",
+      "duration": 19.31,
       "kicker": "الحل الثاني",
       "kicker_en": "A computed column",
       "title": "قيد على مستوى الجدول",
@@ -158,6 +165,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-where-clause-null-not-null-constraint-p08",
+      "duration": 22.76,
       "kicker": "استثناء آخر",
       "kicker_en": "Built-in functions keep it",
       "title": "الدوال الداخلية تحفظ القيد",
@@ -176,6 +184,7 @@
     {
       "template": "takeaway",
       "id": "use-the-index-luke-sql-where-clause-null-not-null-constraint-p09",
+      "duration": 18.62,
       "eyebrow": "الدرس الباقي",
       "eyebrow_en": "The lesson that stays",
       "title": "القيد هو الإثبات",

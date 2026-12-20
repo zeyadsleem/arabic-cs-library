@@ -26,6 +26,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--resource-preloading-apis-p01",
+      "duration": 27.59,
       "kicker": "الألم",
       "kicker_en": "The pain",
       "items": [
@@ -41,6 +42,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--resource-preloading-apis-p02",
+      "duration": 35.17,
       "kicker": "الحلّ",
       "kicker_en": "The fix",
       "items": [
@@ -56,6 +58,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--resource-preloading-apis-p03",
+      "duration": 29.66,
       "kicker": "العائلة",
       "kicker_en": "The family",
       "items": [
@@ -71,6 +74,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--resource-preloading-apis-p04",
+      "duration": 32.41,
       "kicker": "الحدّ",
       "kicker_en": "The limit",
       "items": [
@@ -86,6 +90,7 @@
     {
       "template": "closing",
       "id": "kinney-react-performance--resource-preloading-apis-p05",
+      "duration": 6.9,
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "الترطيب الانتقائي في تطبيقات React الحديثة",

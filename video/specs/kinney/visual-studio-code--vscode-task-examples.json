@@ -26,6 +26,7 @@
     {
       "template": "section",
       "id": "kinney-visual-studio-code--vscode-task-examples-p01",
+      "duration": 23.45,
       "kicker": "الأساس",
       "kicker_en": "The base",
       "items": [
@@ -41,6 +42,7 @@
     {
       "template": "section",
       "id": "kinney-visual-studio-code--vscode-task-examples-p02",
+      "duration": 26.9,
       "kicker": "المجموعة",
       "kicker_en": "The group",
       "items": [
@@ -56,6 +58,7 @@
     {
       "template": "section",
       "id": "kinney-visual-studio-code--vscode-task-examples-p03",
+      "duration": 28.28,
       "kicker": "الخلفية",
       "kicker_en": "Background",
       "items": [
@@ -71,6 +74,7 @@
     {
       "template": "section",
       "id": "kinney-visual-studio-code--vscode-task-examples-p04",
+      "duration": 24.83,
       "kicker": "التوسيع",
       "kicker_en": "Extending",
       "items": [
@@ -86,6 +90,7 @@
     {
       "template": "closing",
       "id": "kinney-visual-studio-code--vscode-task-examples-p05",
+      "duration": 8.28,
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "المهام المركّبة",

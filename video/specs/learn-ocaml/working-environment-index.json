@@ -48,6 +48,7 @@
     }
    ],
    "id": "learn-ocaml-working-environment-p01",
+   "duration": 20.69,
    "reveal_at": "auto",
    "narration": "نبدأ الفصل الأول من كتاب تعلّم البرمجة بلغة OCaml. قبل أن نكتب سطرًا واحدًا، نبني بيئة العمل: نثبّت الأدوات، ونعرف ما يفعله كل واحد منها، ثم نترجم أول برنامج ونشغّله.",
    "eyebrow": "الفصل الأول · بيئة العمل",
@@ -69,6 +70,7 @@
     "مدير الحزم opam يثبّت المكتبات"
    ],
    "id": "learn-ocaml-working-environment-p02",
+   "duration": 21.38,
    "reveal_at": "auto",
    "narration": "بعد التثبيت تجد أربع أدوات. المفسّر ocaml ينفّذ التعابير مباشرة. والمصرِّف ocamlc ينتج كودًا محمولًا يعمل على أي بنية. والمصرِّف ocamlopt ينتج كودًا أصليًا أسرع. ومدير الحزم opam يثبّت المكتبات ويحدّثها."
   },
@@ -89,6 +91,7 @@
    "code": "let () = print_string \"Hello world!\\n\"",
    "code_caption": "hello.ml",
    "id": "learn-ocaml-working-environment-p03",
+   "duration": 19.31,
    "reveal_at": "auto",
    "narration": "أول برنامج في الكتاب سطر واحد. هذا بحدّ ذاته برنامج كامل: الدالة print_string تكتب نصًا على الشاشة، والأقواس الفارغة تعني أن البرنامج لا ينتظر وسائط، ثم يبدأ التنفيذ."
   },
@@ -109,6 +112,7 @@
    "code": "> ocamlc hello.ml\n> ./a.out\nHello world!\n> ocamlc -o hello hello.ml",
    "code_caption": "من الطرفية",
    "id": "learn-ocaml-working-environment-p04",
+   "duration": 24.14,
    "reveal_at": "auto",
    "narration": "إذا حفظت البرنامج في ملف hello.ml، فترجمه من الطرفية بالأمر ocamlc hello.ml. ينتج المصرِّف ملفًا تنفيذيًا اسمه الافتراضي a.out، وتنفّذه بنقطة وشرطة مائلة. ولتسمية الملف الناتج اسمًا آخر، أضف الخيار المخصّص لذلك قبل اسم الملف."
   },
@@ -129,6 +133,7 @@
    "code": "> ocaml\nOCaml version 4.14.0\n# 1 + 4 * 2;;\n- : int = 9",
    "code_caption": "تقييم تعبير في المفسّر",
    "id": "learn-ocaml-working-environment-p05",
+   "duration": 22.07,
    "reveal_at": "auto",
    "narration": "وللتجربة السريعة استخدم المفسّر: اكتب ocaml في الطرفية، فيظهر مؤشر ينتظر تعبيرًا. اكتب التعبير منهيًا بفاصلتين منقوطتين، فيعرض المفسّر النتيجة والنوع معًا: واحد زائد أربعة في اثنين يعطي تسعة، من نوع int."
   },
@@ -150,6 +155,7 @@
    "code": "> opam install dune",
    "code_caption": "تثبيت أداة الترجمة",
    "id": "learn-ocaml-working-environment-p06",
+   "duration": 26.21,
    "reveal_at": "auto",
    "narration": "للخروج من المفسّر اكتب أمر الخروج، أو اضغط المفتاحين ctrl و D معًا. وللعمل اليومي هيّئ محرّرك لتلوين النحو وإبراز الأخطاء. والأداة dune تؤتمت الترجمة، ويأتي بديلها make مع ملف تهيئة. وهناك بيئات عبر الإنترنت تغنيك عن التثبيت."
   },
@@ -170,6 +176,7 @@
    "code": "> opam install graphics",
    "code_caption": "مكتبة الفصل القادم",
    "id": "learn-ocaml-working-environment-p07",
+   "duration": 17.24,
    "reveal_at": "auto",
    "narration": "مكتبات OCaml يثبّتها مدير الحزم. في الفصل القادم سنستخدم مكتبة الرسوميات graphics، وتثبيتها أمر واحد: opam install graphics. والأمر نفسه يعمل مع أي مكتبة أخرى."
   },
@@ -188,6 +195,7 @@
     "مدير حزم يجلب المكتبات"
    ],
    "id": "learn-ocaml-working-environment-p08",
+   "duration": 19.31,
    "reveal_at": "auto",
    "narration": "ما يبقى من هذا الفصل ثلاثة أشياء: أربع أدوات تعرف وظيفة كل واحدة، ومصرِّف يترجم ومفسّر ينفّذ، ومدير حزم يجلب المكتبات. بهذه الأدوات تصبح جاهزًا لكتابة برامج حقيقية."
   },
@@ -201,6 +209,7 @@
    "url": "https://ocaml.org/",
    "note": "تعلّم البرمجة بلغة OCaml — Sylvain Conchon and Jean-Christophe Filliâtre (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-SA 4.0",
    "id": "learn-ocaml-working-environment-p09",
+   "duration": 11.72,
    "reveal_at": "auto",
    "narration": "في الفصل القادم نبدأ الخطوات الأولى: التعابير، والقيم، والأنواع، وأولى الدوال. والكتاب متاح مجانًا على موقع OCaml."
   }

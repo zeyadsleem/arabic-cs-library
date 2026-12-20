@@ -26,6 +26,7 @@
     {
       "template": "section",
       "id": "kinney-visual-studio-code--more-on-multi-root-namespaces-p01",
+      "duration": 27.59,
       "kicker": "الملف",
       "kicker_en": "The file",
       "items": [
@@ -41,6 +42,7 @@
     {
       "template": "section",
       "id": "kinney-visual-studio-code--more-on-multi-root-namespaces-p02",
+      "duration": 31.03,
       "kicker": "المشاركة",
       "kicker_en": "Sharing",
       "items": [
@@ -56,6 +58,7 @@
     {
       "template": "section",
       "id": "kinney-visual-studio-code--more-on-multi-root-namespaces-p03",
+      "duration": 31.03,
       "kicker": "الإدارة",
       "kicker_en": "Managing",
       "items": [
@@ -71,6 +74,7 @@
     {
       "template": "closing",
       "id": "kinney-visual-studio-code--more-on-multi-root-namespaces-p04",
+      "duration": 9.66,
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "استكشاف devcontainer.json",

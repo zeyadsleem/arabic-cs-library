@@ -26,6 +26,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--memory-leak-detection-p01",
+      "duration": 37.93,
       "kicker": "القاتل الصامت",
       "kicker_en": "The silent killer",
       "items": [
@@ -41,6 +42,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--memory-leak-detection-p02",
+      "duration": 33.1,
       "kicker": "الخبث",
       "kicker_en": "The insidious part",
       "items": [
@@ -56,6 +58,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--memory-leak-detection-p03",
+      "duration": 30.34,
       "kicker": "التعريف",
       "kicker_en": "The definition",
       "items": [
@@ -71,6 +74,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--memory-leak-detection-p04",
+      "duration": 26.21,
       "kicker": "المفتاح",
       "kicker_en": "The key",
       "items": [
@@ -86,6 +90,7 @@
     {
       "template": "closing",
       "id": "kinney-react-performance--memory-leak-detection-p05",
+      "duration": 7.59,
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "إدارة الذاكرة بعمق",

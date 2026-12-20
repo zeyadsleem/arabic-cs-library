@@ -26,6 +26,7 @@
     {
       "template": "section",
       "id": "kinney-visual-studio-code--vscode-dev-containers-p01",
+      "duration": 22.07,
       "kicker": "الفكرة",
       "kicker_en": "The idea",
       "items": [
@@ -41,6 +42,7 @@
     {
       "template": "section",
       "id": "kinney-visual-studio-code--vscode-dev-containers-p02",
+      "duration": 26.21,
       "kicker": "الأساس",
       "kicker_en": "The base",
       "items": [
@@ -56,6 +58,7 @@
     {
       "template": "section",
       "id": "kinney-visual-studio-code--vscode-dev-containers-p03",
+      "duration": 29.66,
       "kicker": "التركيب",
       "kicker_en": "The composition",
       "items": [
@@ -71,6 +74,7 @@
     {
       "template": "section",
       "id": "kinney-visual-studio-code--vscode-dev-containers-p04",
+      "duration": 28.28,
       "kicker": "التكامل",
       "kicker_en": "The integration",
       "items": [
@@ -86,6 +90,7 @@
     {
       "template": "closing",
       "id": "kinney-visual-studio-code--vscode-dev-containers-p05",
+      "duration": 7.59,
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "استكشاف devcontainer.json",

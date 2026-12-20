@@ -26,6 +26,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--add-performance-budgets-to-shelf-solution-p01",
+      "duration": 33.79,
       "kicker": "القيمة",
       "kicker_en": "The value",
       "title": "أرقام يفرضها سكربت",
@@ -41,6 +42,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--add-performance-budgets-to-shelf-solution-p02",
+      "duration": 38.62,
       "kicker": "المصدر",
       "kicker_en": "The source of truth",
       "title": "ملف ميزانيات واحد",
@@ -56,6 +58,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--add-performance-budgets-to-shelf-solution-p03",
+      "duration": 57.24,
       "kicker": "نصف البناء",
       "kicker_en": "The build half",
       "title": "من الإحصاءات إلى gzip",
@@ -71,6 +74,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--add-performance-budgets-to-shelf-solution-p04",
+      "duration": 35.86,
       "kicker": "رموز الخروج",
       "kicker_en": "Exit codes",
       "title": "تجاوز أم خطأ في السكربت",
@@ -86,6 +90,7 @@
     {
       "template": "closing",
       "id": "kinney-self-testing-ai-agents--add-performance-budgets-to-shelf-solution-p05",
+      "duration": 8.97,
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "ملفّات الفشل: ما يحتاجه الوكلاء فعلًا من بناء أحمر",

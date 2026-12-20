@@ -25,6 +25,7 @@
     {
       "template": "title",
       "id": "patterns-dev-react-2026-p01",
+      "duration": 20,
       "eyebrow": "أنماط التركيب",
       "eyebrow_en": "Composition patterns",
       "title": "React في 2026: اختيار الحزمة",
@@ -52,6 +53,7 @@
     {
       "template": "section",
       "id": "patterns-dev-react-2026-p02",
+      "duration": 28.28,
       "kicker": "التوصية",
       "kicker_en": "The recommendation",
       "title": "إطار جاهز أو أداة بناء",
@@ -70,6 +72,7 @@
     {
       "template": "section",
       "id": "patterns-dev-react-2026-p03",
+      "duration": 25.52,
       "kicker": "الاستثناءات",
       "kicker_en": "The exceptions",
       "title": "متى تكفي البساطة",
@@ -88,6 +91,7 @@
     {
       "template": "section",
       "id": "patterns-dev-react-2026-p04",
+      "duration": 25.52,
       "kicker": "الأدوات",
       "kicker_en": "The tooling",
       "title": "خوادم تطوير أسرع",
@@ -106,6 +110,7 @@
     {
       "template": "section",
       "id": "patterns-dev-react-2026-p05",
+      "duration": 26.21,
       "kicker": "التوجيه والحالة",
       "kicker_en": "Routing and state",
       "title": "قرارات لا تُتخذ بالشهرة",
@@ -124,6 +129,7 @@
     {
       "template": "takeaway",
       "id": "patterns-dev-react-2026-p06",
+      "duration": 22.07,
       "eyebrow": "خلاصة الدرس",
       "eyebrow_en": "What stays with you",
       "title": "اختر بحسب حاجتك",
@@ -141,6 +147,7 @@
     },
     {
       "id": "patterns-dev-react--react-2026-closing",
+      "duration": 12.41,
       "template": "closing",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",

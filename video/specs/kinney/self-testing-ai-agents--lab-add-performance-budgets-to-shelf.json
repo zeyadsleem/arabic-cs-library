@@ -26,6 +26,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--lab-add-performance-budgets-to-shelf-p01",
+      "duration": 26.9,
       "kicker": "المهمة",
       "kicker_en": "The task",
       "title": "فحصان فقط",
@@ -41,6 +42,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--lab-add-performance-budgets-to-shelf-p02",
+      "duration": 22.76,
       "kicker": "المسبق",
       "kicker_en": "Prerequisite",
       "title": "اقصد النسخة الصغيرة",
@@ -56,6 +58,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--lab-add-performance-budgets-to-shelf-p03",
+      "duration": 28.28,
       "kicker": "ما تضيفه",
       "kicker_en": "What you add",
       "title": "خمس قطع متعاونة",
@@ -71,6 +74,7 @@
     {
       "template": "closing",
       "id": "kinney-self-testing-ai-agents--lab-add-performance-budgets-to-shelf-p04",
+      "duration": 8.28,
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "ملفّات الفشل: ما يحتاجه الوكلاء فعلًا من بناء أحمر",

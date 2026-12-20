@@ -25,6 +25,7 @@
     {
       "template": "title",
       "id": "patterns-dev-tree-shaking-p01",
+      "duration": 16.55,
       "eyebrow": "أنماط الأداء",
       "eyebrow_en": "Performance patterns",
       "title": "إزالة الشيفرة الميتة",
@@ -52,6 +53,7 @@
     {
       "template": "section",
       "id": "patterns-dev-tree-shaking-p02",
+      "duration": 26.9,
       "kicker": "الفكرة",
       "kicker_en": "The idea",
       "title": "شجرة تُرجّ من نقطة الدخول",
@@ -70,6 +72,7 @@
     {
       "template": "section",
       "id": "patterns-dev-tree-shaking-p03",
+      "duration": 33.79,
       "kicker": "الأثر الجانبي",
       "kicker_en": "The side effect",
       "title": "ما لا يمكن إزالته",
@@ -88,6 +91,7 @@
     {
       "template": "section",
       "id": "patterns-dev-tree-shaking-p04",
+      "duration": 26.21,
       "kicker": "الشرط",
       "kicker_en": "The condition",
       "title": "وحدات ES2015 فقط",
@@ -106,6 +110,7 @@
     {
       "template": "section",
       "id": "patterns-dev-tree-shaking-p05",
+      "duration": 27.59,
       "kicker": "المزلق",
       "kicker_en": "The trap",
       "title": "وحدات تؤثر في النطاق العام",
@@ -124,6 +129,7 @@
     {
       "template": "takeaway",
       "id": "patterns-dev-tree-shaking-p06",
+      "duration": 20,
       "eyebrow": "خلاصة الدرس",
       "eyebrow_en": "What stays with you",
       "title": "اترك الميت خارج الحزمة",
@@ -141,6 +147,7 @@
     },
     {
       "id": "patterns-dev-vanilla--tree-shaking-closing",
+      "duration": 13.1,
       "template": "closing",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",

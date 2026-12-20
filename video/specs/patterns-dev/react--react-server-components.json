@@ -25,6 +25,7 @@
     {
       "template": "title",
       "id": "patterns-dev-react-server-components-p01",
+      "duration": 21.38,
       "eyebrow": "أنماط العرض",
       "eyebrow_en": "Rendering patterns",
       "title": "مكوّنات React الخادمية",
@@ -52,6 +53,7 @@
     {
       "template": "section",
       "id": "patterns-dev-react-server-components-p02",
+      "duration": 24.83,
       "kicker": "التغيّر الذهني",
       "kicker_en": "The mental shift",
       "title": "المكوّن يُقسَّم بمكان تشغيله",
@@ -70,6 +72,7 @@
     {
       "template": "section",
       "id": "patterns-dev-react-server-components-p03",
+      "duration": 27.59,
       "kicker": "ليست SSR",
       "kicker_en": "Not the same as SSR",
       "title": "مشكلتان مختلفتان",
@@ -88,6 +91,7 @@
     {
       "template": "section",
       "id": "patterns-dev-react-server-components-p04",
+      "duration": 26.21,
       "kicker": "التركيب",
       "kicker_en": "Composition",
       "title": "الأب خادمي والابن عميل",
@@ -106,6 +110,7 @@
     {
       "template": "section",
       "id": "patterns-dev-react-server-components-p05",
+      "duration": 26.9,
       "kicker": "الانتشار",
       "kicker_en": "The spread",
       "title": "من Next.js إلى غيره",
@@ -124,6 +129,7 @@
     {
       "template": "takeaway",
       "id": "patterns-dev-react-server-components-p06",
+      "duration": 24.14,
       "eyebrow": "خلاصة الدرس",
       "eyebrow_en": "What stays with you",
       "title": "شيفرة لا تصل",
@@ -141,6 +147,7 @@
     },
     {
       "id": "patterns-dev-react--react-server-components-closing",
+      "duration": 11.03,
       "template": "closing",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",

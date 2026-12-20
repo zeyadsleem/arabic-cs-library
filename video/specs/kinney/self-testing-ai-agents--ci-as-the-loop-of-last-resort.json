@@ -26,6 +26,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--ci-as-the-loop-of-last-resort-p01",
+      "duration": 44.14,
       "kicker": "التأطير",
       "kicker_en": "The framing",
       "title": "ليس المكان الذي تعمل فيه الاختبارات",
@@ -41,6 +42,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--ci-as-the-loop-of-last-resort-p02",
+      "duration": 51.03,
       "kicker": "حلقة الملاذ",
       "kicker_en": "Last resort",
       "title": "كل شيء سبقه يعمل قبله",
@@ -56,6 +58,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--ci-as-the-loop-of-last-resort-p03",
+      "duration": 40.69,
       "kicker": "التحوّل",
       "kicker_en": "The shift",
       "title": "النسخ الصارمة لا كل شيء",
@@ -71,6 +74,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--ci-as-the-loop-of-last-resort-p04",
+      "duration": 36.55,
       "kicker": "الحدّ",
       "kicker_en": "The edge",
       "title": "الأخضر ليس نهاية القصة",
@@ -86,6 +90,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--ci-as-the-loop-of-last-resort-p05",
+      "duration": 44.14,
       "kicker": "الملفات",
       "kicker_en": "The files",
       "title": "بوابة يومية وإيقاع بطيء",
@@ -101,6 +106,7 @@
     {
       "template": "closing",
       "id": "kinney-self-testing-ai-agents--ci-as-the-loop-of-last-resort-p06",
+      "duration": 8.97,
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "مختبر: اكتب سير عمل CI من الصفر",

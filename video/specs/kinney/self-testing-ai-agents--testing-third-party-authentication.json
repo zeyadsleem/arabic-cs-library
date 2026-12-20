@@ -26,6 +26,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--testing-third-party-authentication-p01",
+      "duration": 43.45,
       "kicker": "الحدّ",
       "kicker_en": "The boundary",
       "title": "أنت لا تملك شاشة المزوّد",
@@ -41,6 +42,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--testing-third-party-authentication-p02",
+      "duration": 48.97,
       "kicker": "الأسئلة",
       "kicker_en": "The questions",
       "title": "ثلاثة أسئلة منفصلة",
@@ -56,6 +58,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--testing-third-party-authentication-p03",
+      "duration": 39.31,
       "kicker": "النمط",
       "kicker_en": "The pattern",
       "title": "هيّئ جلستك لا جلسة المزوّد",
@@ -71,6 +74,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--testing-third-party-authentication-p04",
+      "duration": 35.86,
       "kicker": "الحماية",
       "kicker_en": "The guard",
       "title": "نقطة النهاية للاختبار وحدها",
@@ -86,6 +90,7 @@
     {
       "template": "closing",
       "id": "kinney-self-testing-ai-agents--testing-third-party-authentication-p05",
+      "duration": 12.41,
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "APIRequestContext: ما هو أبعد من حالة التخزين",

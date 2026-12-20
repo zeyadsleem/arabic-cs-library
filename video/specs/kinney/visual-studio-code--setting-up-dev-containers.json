@@ -26,6 +26,7 @@
     {
       "template": "section",
       "id": "kinney-visual-studio-code--setting-up-dev-containers-p01",
+      "duration": 25.52,
       "kicker": "المصدر",
       "kicker_en": "The source",
       "items": [
@@ -41,6 +42,7 @@
     {
       "template": "section",
       "id": "kinney-visual-studio-code--setting-up-dev-containers-p02",
+      "duration": 26.21,
       "kicker": "الطريق",
       "kicker_en": "The way",
       "items": [
@@ -56,6 +58,7 @@
     {
       "template": "section",
       "id": "kinney-visual-studio-code--setting-up-dev-containers-p03",
+      "duration": 24.14,
       "kicker": "التوثيق",
       "kicker_en": "The docs",
       "items": [
@@ -71,6 +74,7 @@
     {
       "template": "closing",
       "id": "kinney-visual-studio-code--setting-up-dev-containers-p04",
+      "duration": 8.28,
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "استكشاف devcontainer.json",

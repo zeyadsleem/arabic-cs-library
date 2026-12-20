@@ -26,6 +26,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--wire-the-static-layer-into-shelf-solution-p01",
+      "duration": 29.66,
       "kicker": "الحل",
       "kicker_en": "The solution",
       "title": "أطول مختبر وأطول حل",
@@ -41,6 +42,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--wire-the-static-layer-into-shelf-solution-p02",
+      "duration": 46.9,
       "kicker": "القواعد",
       "kicker_en": "The rules",
       "title": "كتلتان لا كتلة واحدة",
@@ -56,6 +58,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--wire-the-static-layer-into-shelf-solution-p03",
+      "duration": 35.17,
       "kicker": "التضييق",
       "kicker_en": "The narrowing",
       "title": "لماذا تُحصر قواعد الاختبارات",
@@ -71,6 +74,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--wire-the-static-layer-into-shelf-solution-p04",
+      "duration": 44.14,
       "kicker": "التكرار",
       "kicker_en": "The repetition",
       "title": "القاعدة المحصورة تستبدل الكل",
@@ -86,6 +90,7 @@
     {
       "template": "closing",
       "id": "kinney-self-testing-ai-agents--wire-the-static-layer-into-shelf-solution-p05",
+      "duration": 8.97,
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "مختبر: اكتب سير عمل CI من الصفر",

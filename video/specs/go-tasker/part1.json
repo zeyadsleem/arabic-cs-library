@@ -20,6 +20,7 @@
  "scenes": [
   {
    "id": "go-tasker-part1-index-p01",
+   "duration": 29.66,
    "template": "title",
    "eyebrow": "Production Ready Task Management Backend in Go",
    "eyebrow_en": "",
@@ -47,6 +48,7 @@
   },
   {
    "id": "go-tasker-part1-index-p02",
+   "duration": 27.59,
    "template": "section",
    "kicker": "ماذا نبني",
    "kicker_en": "What we build",
@@ -65,6 +67,7 @@
   },
   {
    "id": "go-tasker-part1-index-p03",
+   "duration": 35.17,
    "template": "section",
    "kicker": "اختيار مقصود",
    "kicker_en": "A deliberate choice",
@@ -83,6 +86,7 @@
   },
   {
    "id": "go-tasker-part1-index-p04",
+   "duration": 31.03,
    "template": "section",
    "kicker": "ما الذي يجعله مشروع إنتاج؟",
    "kicker_en": "What makes it production",
@@ -102,6 +106,7 @@
   },
   {
    "id": "go-tasker-part1-index-p05",
+   "duration": 26.21,
    "template": "section",
    "kicker": "خريطة الدورة",
    "kicker_en": "The map of the course",
@@ -121,6 +126,7 @@
   },
   {
    "id": "go-tasker-part1-index-p06",
+   "duration": 26.21,
    "template": "takeaway",
    "eyebrow": "الخيط الذي يربط الأجزاء",
    "eyebrow_en": "The thread through the parts",
@@ -140,6 +146,7 @@
   },
   {
    "id": "go-tasker-part1-index-p07",
+   "duration": 15.86,
    "template": "closing",
    "eyebrow": "التالي",
    "eyebrow_en": "Next",

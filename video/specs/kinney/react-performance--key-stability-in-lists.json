@@ -26,6 +26,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--key-stability-in-lists-p01",
+      "duration": 27.59,
       "kicker": "التحذير",
       "kicker_en": "The warning",
       "items": [
@@ -41,6 +42,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--key-stability-in-lists-p02",
+      "duration": 22.76,
       "kicker": "الكلفة",
       "kicker_en": "The cost",
       "items": [
@@ -56,6 +58,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--key-stability-in-lists-p03",
+      "duration": 42.07,
       "kicker": "الدور",
       "kicker_en": "The role",
       "items": [
@@ -71,6 +74,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--key-stability-in-lists-p04",
+      "duration": 35.17,
       "kicker": "الفخّ",
       "kicker_en": "The trap",
       "items": [
@@ -86,6 +90,7 @@
     {
       "template": "closing",
       "id": "kinney-react-performance--key-stability-in-lists-p05",
+      "duration": 6.9,
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "مزالق أداء Context API",

@@ -25,6 +25,7 @@
     {
       "template": "title",
       "id": "patterns-dev-compound-pattern-p01",
+      "duration": 16.55,
       "eyebrow": "أنماط التركيب",
       "eyebrow_en": "Composition patterns",
       "title": "النمط المركّب",
@@ -52,6 +53,7 @@
     {
       "template": "section",
       "id": "patterns-dev-compound-pattern-p02",
+      "duration": 25.52,
       "kicker": "المشكلة",
       "kicker_en": "The problem",
       "title": "عائلة تتشارك حالة",
@@ -70,6 +72,7 @@
     {
       "template": "section",
       "id": "patterns-dev-compound-pattern-p03",
+      "duration": 22.07,
       "kicker": "المثال",
       "kicker_en": "The example",
       "title": "ثلاثة أجزاء في قائمة صور",
@@ -88,6 +91,7 @@
     {
       "template": "section",
       "id": "patterns-dev-compound-p04",
+      "duration": 22.07,
       "kicker": "الحل",
       "kicker_en": "The solution",
       "title": "سياق يمرر الحالة",
@@ -106,6 +110,7 @@
     {
       "template": "section",
       "id": "patterns-dev-compound-p05",
+      "duration": 23.45,
       "kicker": "الربط",
       "kicker_en": "The binding",
       "title": "أجزاء كخصائص للمكوّن الأم",
@@ -124,6 +129,7 @@
     {
       "template": "takeaway",
       "id": "patterns-dev-compound-pattern-p06",
+      "duration": 19.31,
       "eyebrow": "خلاصة الدرس",
       "eyebrow_en": "What stays with you",
       "title": "عائلة واحدة",
@@ -141,6 +147,7 @@
     },
     {
       "id": "patterns-dev-react--compound-pattern-closing",
+      "duration": 11.03,
       "template": "closing",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",

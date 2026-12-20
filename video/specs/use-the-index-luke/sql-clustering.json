@@ -26,6 +26,7 @@
     {
       "template": "title",
       "id": "use-the-index-luke-sql-clustering-p01",
+      "duration": 12.41,
       "eyebrow": "كلمة واحدة، معانٍ كثيرة",
       "eyebrow_en": "One word, many things",
       "title": "تجميع البيانات",
@@ -49,6 +50,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-clustering-p02",
+      "duration": 14.48,
       "kicker": "الالتباس",
       "kicker_en": "The confusion",
       "title": "عنقود نجوم، وعنقود حواسيب",
@@ -67,6 +69,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-clustering-p03",
+      "duration": 13.1,
       "kicker": "التعريف",
       "kicker_en": "The definition",
       "title": "بيانات تُقرأ تتابعيًا",
@@ -85,6 +88,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-clustering-p04",
+      "duration": 13.1,
       "kicker": "في هذا الفصل",
       "kicker_en": "In this chapter",
       "title": "العنقود يعني البيانات",
@@ -103,6 +107,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-clustering-p05",
+      "duration": 18.62,
       "kicker": "أبسط عنقود",
       "kicker_en": "The simplest cluster",
       "title": "الصف نفسه",
@@ -121,6 +126,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-clustering-p06",
+      "duration": 15.17,
       "kicker": "اتجاه آخر",
       "kicker_en": "Another direction",
       "title": "مخازن الأعمدة",
@@ -139,6 +145,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-clustering-p07",
+      "duration": 13.79,
       "kicker": "القوة الثانية",
       "kicker_en": "The second power",
       "title": "الفهرس يعنقد البيانات",
@@ -157,6 +164,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-clustering-p08",
+      "duration": 13.1,
       "kicker": "القوة الأولى",
       "kicker_en": "The first power",
       "title": "اجتياز شجرة B",

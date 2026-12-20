@@ -26,6 +26,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--visual-regression-as-a-feedback-loop-p01",
+      "duration": 45.52,
       "kicker": "إعادة التأطير",
       "kicker_en": "The reframe",
       "title": "ليست بوابة CI بالدرجة الأولى",
@@ -41,6 +42,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--visual-regression-as-a-feedback-loop-p02",
+      "duration": 53.1,
       "kicker": "الخطآن",
       "kicker_en": "The two errors",
       "title": "سلوك ومظهر",
@@ -56,6 +58,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--visual-regression-as-a-feedback-loop-p03",
+      "duration": 53.79,
       "kicker": "الإشارة",
       "kicker_en": "The signal",
       "title": "فرق مقروء بالنسبة للوكيل",
@@ -71,6 +74,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--visual-regression-as-a-feedback-loop-p04",
+      "duration": 33.1,
       "kicker": "الأداة",
       "kicker_en": "The tool",
       "title": "تأكيد اللقطات المدمج",
@@ -86,6 +90,7 @@
     {
       "template": "closing",
       "id": "kinney-self-testing-ai-agents--visual-regression-as-a-feedback-loop-p05",
+      "duration": 7.59,
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "الحل",

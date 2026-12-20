@@ -26,6 +26,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--playwright-web-server-without-surprises-p01",
+      "duration": 43.45,
       "kicker": "العقد",
       "kicker_en": "The contract",
       "title": "مشغّل عمليات مع فحص جاهزية",
@@ -41,6 +42,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--playwright-web-server-without-surprises-p02",
+      "duration": 37.93,
       "kicker": "الأشكال",
       "kicker_en": "The shapes",
       "title": "عملية أو عمليتان أو هدف منشور",
@@ -56,6 +58,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--playwright-web-server-without-surprises-p03",
+      "duration": 38.62,
       "kicker": "المزالق",
       "kicker_en": "The traps",
       "title": "الجاهزية ليست جاهزية الصفحة",
@@ -71,6 +74,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--playwright-web-server-without-surprises-p04",
+      "duration": 43.45,
       "kicker": "الخيارات",
       "kicker_en": "The options",
       "title": "دليل وبيئة وإعادة استخدام",
@@ -86,6 +90,7 @@
     {
       "template": "closing",
       "id": "kinney-self-testing-ai-agents--playwright-web-server-without-surprises-p05",
+      "duration": 13.79,
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "المصادقة بحالة التخزين",

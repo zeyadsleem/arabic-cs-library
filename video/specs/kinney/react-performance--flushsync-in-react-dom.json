@@ -26,6 +26,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--flushsync-in-react-dom-p01",
+      "duration": 35.86,
       "kicker": "الاستثناء",
       "kicker_en": "The exception",
       "items": [
@@ -41,6 +42,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--flushsync-in-react-dom-p02",
+      "duration": 35.86,
       "kicker": "التشبيه",
       "kicker_en": "The analogy",
       "items": [
@@ -56,6 +58,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--flushsync-in-react-dom-p03",
+      "duration": 42.76,
       "kicker": "المعنى",
       "kicker_en": "The meaning",
       "items": [
@@ -71,6 +74,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--flushsync-in-react-dom-p04",
+      "duration": 35.86,
       "kicker": "الاستخدام",
       "kicker_en": "The use",
       "items": [
@@ -86,6 +90,7 @@
     {
       "template": "closing",
       "id": "kinney-react-performance--flushsync-in-react-dom-p05",
+      "duration": 8.28,
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "أنماط تسريع GPU",

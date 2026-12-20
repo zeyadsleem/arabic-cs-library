@@ -20,6 +20,7 @@
   "scenes": [
     {
       "id": "fullstack-open-ar-0b-p01",
+      "duration": 27.59,
       "template": "title",
       "eyebrow": "الجزء 0 · الفصل ب",
       "eyebrow_en": "Part 0 · Chapter b",
@@ -46,6 +47,7 @@
     },
     {
       "id": "fullstack-open-ar-0b-p02",
+      "duration": 31.72,
       "template": "section",
       "kicker": "الطلب والاستجابة",
       "kicker_en": "Request and response",
@@ -66,6 +68,7 @@
     },
     {
       "id": "fullstack-open-ar-0b-p03",
+      "duration": 31.72,
       "template": "section",
       "kicker": "تطبيقات الويب التقليدية",
       "kicker_en": "Traditional web apps",
@@ -86,6 +89,7 @@
     },
     {
       "id": "fullstack-open-ar-0b-p04",
+      "duration": 35.17,
       "template": "section",
       "kicker": "منطق التطبيق في المتصفح",
       "kicker_en": "App logic in the browser",
@@ -106,6 +110,7 @@
     },
     {
       "id": "fullstack-open-ar-0b-p05",
+      "duration": 38.62,
       "template": "section",
       "kicker": "شجرة الصفحة",
       "kicker_en": "The page as a tree",
@@ -126,6 +131,7 @@
     },
     {
       "id": "fullstack-open-ar-0b-p06",
+      "duration": 35.86,
       "template": "section",
       "kicker": "الأنماط",
       "kicker_en": "Styles",
@@ -146,6 +152,7 @@
     },
     {
       "id": "fullstack-open-ar-0b-p07",
+      "duration": 31.72,
       "template": "section",
       "kicker": "النماذج",
       "kicker_en": "Forms",
@@ -166,6 +173,7 @@
     },
     {
       "id": "fullstack-open-ar-0b-p08",
+      "duration": 32.41,
       "template": "section",
       "kicker": "تطبيق الصفحة الواحدة",
       "kicker_en": "Single page app",
@@ -186,6 +194,7 @@
     },
     {
       "id": "fullstack-open-ar-0b-p09",
+      "duration": 33.79,
       "template": "takeaway",
       "eyebrow": "من الطبقات إلى React",
       "eyebrow_en": "From layers to React",

@@ -26,6 +26,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--identity-stability-props-p01",
+      "duration": 41.38,
       "kicker": "المفهوم",
       "kicker_en": "The concept",
       "title": "الهوية لا المحتوى",
@@ -41,6 +42,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--identity-stability-props-p02",
+      "duration": 28.28,
       "kicker": "الصعب",
       "kicker_en": "The hard part",
       "title": "لا تساوي المراجع",
@@ -56,6 +58,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--identity-stability-props-p03",
+      "duration": 35.86,
       "kicker": "أين تهمّ",
       "kicker_en": "Where it matters",
       "title": "مكوّن محفوظ وخاصية كائنية",
@@ -71,6 +74,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--identity-stability-props-p04",
+      "duration": 34.48,
       "kicker": "وأين أيضًا",
       "kicker_en": "And elsewhere",
       "title": "اعتمادات التأثير وقيم السياق",
@@ -86,6 +90,7 @@
     {
       "template": "closing",
       "id": "kinney-react-performance--identity-stability-props-p05",
+      "duration": 6.9,
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "مزالق أداء Context API",

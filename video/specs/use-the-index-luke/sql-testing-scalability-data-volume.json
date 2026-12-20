@@ -26,6 +26,7 @@
     {
       "template": "title",
       "id": "use-the-index-luke-sql-testing-scalability-data-volume-p01",
+      "duration": 14.48,
       "eyebrow": "قابلية التوسّع بالقياس",
       "eyebrow_en": "Scalability, measured",
       "title": "أثر حجم البيانات",
@@ -49,6 +50,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-testing-scalability-data-volume-p02",
+      "duration": 13.1,
       "kicker": "الاستعلام",
       "kicker_en": "The query",
       "title": "عدّ الصفوف بشرطين",
@@ -67,6 +69,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-testing-scalability-data-volume-p03",
+      "duration": 15.86,
       "kicker": "عمود يتحكم بالحجم",
       "kicker_en": "The column that sets the size",
       "title": "قيمة section تحدّد النطاق",
@@ -85,6 +88,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-testing-scalability-data-volume-p04",
+      "duration": 15.86,
       "kicker": "نقطة واحدة",
       "kicker_en": "One data point",
       "title": "كلا الفهرسين سريع هنا",
@@ -103,6 +107,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-testing-scalability-data-volume-p05",
+      "duration": 15.86,
       "kicker": "عند مئة ضعف",
       "kicker_en": "At a hundred times",
       "title": "مرتان مقابل عشرين",
@@ -121,6 +126,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-testing-scalability-data-volume-p06",
+      "duration": 19.31,
       "kicker": "الاستعلام",
       "kicker_en": "The query",
       "title": "ما قسناه",
@@ -134,6 +140,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-testing-scalability-data-volume-p07",
+      "duration": 20,
       "kicker": "الفهران",
       "kicker_en": "The two indexes",
       "title": "الفرق في موضع العمود",
@@ -147,6 +154,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-testing-scalability-data-volume-p08",
+      "duration": 18.62,
       "kicker": "المُسندان",
       "kicker_en": "The two predicates",
       "title": "وصول مقابل ترشيح",
@@ -165,6 +173,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-testing-scalability-data-volume-p09",
+      "duration": 16.55,
       "kicker": "سبب النمو",
       "kicker_en": "Why it grows",
       "title": "يُقرأ القسم كله",
@@ -183,6 +192,7 @@
     {
       "template": "section",
       "id": "use-the-index-luke-sql-testing-scalability-data-volume-p10",
+      "duration": 15.17,
       "kicker": "تحذير",
       "kicker_en": "The warning",
       "title": "ترشيح ينفجر لاحقًا",
@@ -201,6 +211,7 @@
     {
       "template": "takeaway",
       "id": "use-the-index-luke-sql-testing-scalability-data-volume-p11",
+      "duration": 17.93,
       "eyebrow": "الدرس الباقي",
       "eyebrow_en": "The lesson that stays",
       "title": "قِس عند أحجام متزايدة",

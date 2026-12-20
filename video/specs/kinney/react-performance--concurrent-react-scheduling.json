@@ -26,6 +26,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--concurrent-react-scheduling-p01",
+      "duration": 36.55,
       "kicker": "التحوّل",
       "kicker_en": "The shift",
       "items": [
@@ -41,6 +42,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--concurrent-react-scheduling-p02",
+      "duration": 28.97,
       "kicker": "قبل",
       "kicker_en": "Before",
       "items": [
@@ -56,6 +58,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--concurrent-react-scheduling-p03",
+      "duration": 34.48,
       "kicker": "بعد",
       "kicker_en": "After",
       "items": [
@@ -71,6 +74,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--concurrent-react-scheduling-p04",
+      "duration": 29.66,
       "kicker": "الرؤية",
       "kicker_en": "The insight",
       "items": [
@@ -86,6 +90,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--concurrent-react-scheduling-p05",
+      "duration": 29.66,
       "kicker": "التطبيق",
       "kicker_en": "In practice",
       "items": [
@@ -101,6 +106,7 @@
     {
       "template": "closing",
       "id": "kinney-react-performance--concurrent-react-scheduling-p06",
+      "duration": 8.28,
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "أداء useActionState",

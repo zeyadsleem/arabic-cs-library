@@ -26,6 +26,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--bugbot-on-a-planted-bug-solution-p01",
+      "duration": 30.34,
       "kicker": "الحدّ",
       "kicker_en": "The boundary",
       "title": "نصف محلي ونصف خارجي",
@@ -41,6 +42,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--bugbot-on-a-planted-bug-solution-p02",
+      "duration": 28.97,
       "kicker": "السياق",
       "kicker_en": "Context",
       "title": "أخبر المراجع بما ينظر إليه",
@@ -56,6 +58,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--bugbot-on-a-planted-bug-solution-p03",
+      "duration": 43.45,
       "kicker": "الفئات",
       "kicker_en": "The categories",
       "title": "أنماط محدّدة لا نصائح عامة",
@@ -71,6 +74,7 @@
     {
       "template": "section",
       "id": "kinney-self-testing-ai-agents--bugbot-on-a-planted-bug-solution-p04",
+      "duration": 36.55,
       "kicker": "الدرس",
       "kicker_en": "The lesson",
       "title": "المراجع أداة لا حكم",
@@ -86,6 +90,7 @@
     {
       "template": "closing",
       "id": "kinney-self-testing-ai-agents--bugbot-on-a-planted-bug-solution-p05",
+      "duration": 7.59,
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "مختبر",

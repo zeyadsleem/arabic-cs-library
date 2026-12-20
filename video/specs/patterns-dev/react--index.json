@@ -25,6 +25,7 @@
     {
       "template": "title",
       "id": "patterns-dev-react-index-p01",
+      "duration": 17.93,
       "eyebrow": "الفصل الثاني · نظرة عامة",
       "eyebrow_en": "Part two · Overview",
       "title": "نظرة عامة على React.js",
@@ -52,6 +53,7 @@
     {
       "template": "section",
       "id": "patterns-dev-react-index-p02",
+      "duration": 33.79,
       "kicker": "المصطلحات",
       "kicker_en": "The vocabulary",
       "title": "ما سنسميه في هذا الفصل",
@@ -70,6 +72,7 @@
     {
       "template": "section",
       "id": "patterns-dev-react-index-p03",
+      "duration": 26.9,
       "kicker": "المكوّنات",
       "kicker_en": "Components",
       "title": "دوال تعيد عناصر",
@@ -88,6 +91,7 @@
     {
       "template": "section",
       "id": "patterns-dev-react-index-p04",
+      "duration": 23.45,
       "kicker": "الخصائص والحالة",
       "kicker_en": "Props and state",
       "title": "ما يأتي من الأب وما يعيش في المكوّن",
@@ -106,6 +110,7 @@
     {
       "template": "section",
       "id": "patterns-dev-react-index-p05",
+      "duration": 23.45,
       "kicker": "لماذا التركيب",
       "kicker_en": "Why composition",
       "title": "تصميم معياري",
@@ -124,6 +129,7 @@
     {
       "template": "takeaway",
       "id": "patterns-dev-react-index-p06",
+      "duration": 22.07,
       "eyebrow": "خلاصة الدرس",
       "eyebrow_en": "What stays with you",
       "title": "ثلاثة مفاهيم تكفي",
@@ -141,6 +147,7 @@
     },
     {
       "id": "patterns-dev-react--index-closing",
+      "duration": 13.79,
       "template": "closing",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",

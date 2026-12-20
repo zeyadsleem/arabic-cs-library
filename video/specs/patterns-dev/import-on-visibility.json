@@ -26,6 +26,7 @@
     {
       "template": "title",
       "id": "patterns-dev-import-on-visibility-p01",
+      "duration": 23.45,
       "eyebrow": "أنماط الأداء · الفصل الأول",
       "eyebrow_en": "Performance patterns · Part one",
       "title": "الاستيراد عند الظهور",
@@ -53,6 +54,7 @@
     {
       "template": "section",
       "id": "patterns-dev-import-on-visibility-p02",
+      "duration": 28.28,
       "kicker": "السابقة",
       "kicker_en": "The precedent",
       "title": "الصور سبقت المكوّنات",
@@ -71,6 +73,7 @@
     {
       "template": "section",
       "id": "patterns-dev-import-on-visibility-p03",
+      "duration": 28.28,
       "kicker": "القياس",
       "kicker_en": "The measurement",
       "title": "كيف نعرف أنه ظهر",
@@ -89,6 +92,7 @@
     {
       "template": "section",
       "id": "patterns-dev-import-on-visibility-p04",
+      "duration": 26.9,
       "kicker": "الفرق",
       "kicker_en": "The difference",
       "title": "ظهور لا نقرة",
@@ -107,6 +111,7 @@
     {
       "template": "takeaway",
       "id": "patterns-dev-import-on-visibility-p05",
+      "duration": 24.83,
       "eyebrow": "خلاصة الدرس",
       "eyebrow_en": "What stays with you",
       "title": "ما تحت الشاشة ينتظر",
@@ -125,6 +130,7 @@
     {
       "template": "closing",
       "id": "patterns-dev-import-on-visibility-p06",
+      "duration": 7.59,
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "تسلسل التحميل",
