@@ -101,10 +101,28 @@ def caption_of(row):
     label = (row.get("label") or "").strip()
     if not label:
         return None, "no caption in the row"
+    # A closing card's byline is phrased for the film that comes before the page:
+    # "القسم التالي · إضافة ACPX لبيئة التشغيل" tells a reader what comes next, not
+    # what this film is. Seven openclaw rows went in carrying that shape because the
+    # byline was copied straight from the card. A row label describes the page the
+    # row points at, so a transition is refused here rather than corrected later on
+    # a page a reader is looking at. The byline stays on the card, inside the film,
+    # where pointing forward is its job.
+    for transition in ("القسم التالي", "الفصل التالي", "التالي"):
+        if label.startswith(transition):
+            return None, "the label is a transition, not a title: %r" % label
     if "--" in label or label == row.get("chapter") or label == row.get("page_key", "").strip("/").split("/")[-1]:
         return None, "the caption is a key, not a sentence: %r" % label
     if not any("\u0600" <= c <= "\u06ff" for c in label):
         return None, "the caption has no Arabic letters: %r" % label
+    # A book that numbers its films numbers every one of them, so a bare title on such
+    # a book is the same fault as a byline: it names the film but not its place in the
+    # series. Whether a book numbers is read from the map itself - the share of its rows
+    # that open with an ordinal - rather than from a list kept here, because a hand-kept
+    # list is the fault one level up and it drifts the first time a book starts numbering.
+    if row.get("_book_numbers") and not label.startswith("الفيديو "):
+        return None, ("the book numbers its films and this label carries no ordinal: %r"
+                      % label)
     return label, None
 
 
@@ -164,7 +182,26 @@ def main(argv):
     added = 0
     stale = []
     checked = 0
+    # Which books number their films, read from the map rather than declared: a book
+    # whose rows overwhelmingly open with "الفيديو <ordinal>" numbers them, and a new
+    # row on such a book must carry one too. python-ai, figma and kinney number; most
+    # of the library does not, and the share is what tells them apart without a list.
+    numbered_books = set()
+    by_book = {}
+    for key, row in videos.items():
+        parts = key.strip("/").split("/")
+        if len(parts) < 2:
+            continue
+        book = parts[1]
+        by_book.setdefault(book, [0, 0])
+        by_book[book][0] += 1
+        if (row.get("label") or "").startswith("الفيديو "):
+            by_book[book][1] += 1
+    for book, (total, with_ordinal) in by_book.items():
+        if total >= 5 and with_ordinal / total >= 0.8:
+            numbered_books.add(book)
     for r in rows:
+        r["_book_numbers"] = r.get("book") in numbered_books
         if r["gated"] != "yes":
             print(f"skip (not gated): {r['file_name']}")
             continue

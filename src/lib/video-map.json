@@ -2738,7 +2738,7 @@
       "added": "2026-12-13"
     },
     "/book/kinney/openclaw/index/": {
-      "label": "الفيديو السابع · مساعدك الذكي الشخصي",
+      "label": "الفيديو الثاني والثلاثون · OpenClaw: مساعدك الذكي الشخصي",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--openclaw--index.mp4",
       "poster": "/media/kinney/openclaw--index-poster.jpg",
       "captions": "/media/kinney/openclaw--index.ar.vtt",
@@ -6651,7 +6651,7 @@
       "added": "2026-12-19"
     },
     "/book/kinney/openclaw/swarms/": {
-      "label": "الأسراب",
+      "label": "الفيديو الثالث والخمسون · الأسراب",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--openclaw--swarms.mp4",
       "poster": "/media/kinney/openclaw--swarms-poster.jpg",
       "captions": "/media/kinney/openclaw--swarms.ar.vtt",
@@ -6661,7 +6661,7 @@
       "added": "2026-12-20"
     },
     "/book/kinney/openclaw/acpx-runtime-plugin/": {
-      "label": "القسم التالي · إضافة ACPX لبيئة التشغيل",
+      "label": "الفيديو السادس والأربعون · إضافة ACPX لبيئة التشغيل",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--openclaw--acpx-runtime-plugin.mp4",
       "poster": "/media/kinney/openclaw--acpx-runtime-plugin-poster.jpg",
       "captions": "/media/kinney/openclaw--acpx-runtime-plugin.ar.vtt",
@@ -6671,7 +6671,7 @@
       "added": "2026-12-20"
     },
     "/book/kinney/openclaw/automation-ideas/": {
-      "label": "أفكار أتمتة يمكنك تجربتها",
+      "label": "الفيديو التاسع والثلاثون · أفكار أتمتة يمكنك تجربتها",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--openclaw--automation-ideas.mp4",
       "poster": "/media/kinney/openclaw--automation-ideas-poster.jpg",
       "captions": "/media/kinney/openclaw--automation-ideas.ar.vtt",
@@ -6681,7 +6681,7 @@
       "added": "2026-12-20"
     },
     "/book/kinney/openclaw/browser-setup-and-use/": {
-      "label": "القسم التالي · إعداد المتصفح واستخدامه",
+      "label": "الفيديو الثاني والأربعون · إعداد المتصفح واستخدامه",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--openclaw--browser-setup-and-use.mp4",
       "poster": "/media/kinney/openclaw--browser-setup-and-use-poster.jpg",
       "captions": "/media/kinney/openclaw--browser-setup-and-use.ar.vtt",
@@ -6691,7 +6691,7 @@
       "added": "2026-12-20"
     },
     "/book/kinney/openclaw/choosing-an-orchestration-tool/": {
-      "label": "القسم التالي · اختيار أداة التنسيق",
+      "label": "الفيديو الرابع والخمسون · اختيار أداة التنسيق",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--openclaw--choosing-an-orchestration-tool.mp4",
       "poster": "/media/kinney/openclaw--choosing-an-orchestration-tool-poster.jpg",
       "captions": "/media/kinney/openclaw--choosing-an-orchestration-tool.ar.vtt",
@@ -6701,7 +6701,7 @@
       "added": "2026-12-20"
     },
     "/book/kinney/openclaw/configuring-your-openclaw/": {
-      "label": "تهيئة OpenClaw لديك",
+      "label": "الفيديو الخامس والثلاثون · تهيئة OpenClaw لديك",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--openclaw--configuring-your-openclaw.mp4",
       "poster": "/media/kinney/openclaw--configuring-your-openclaw-poster.jpg",
       "captions": "/media/kinney/openclaw--configuring-your-openclaw.ar.vtt",
@@ -6711,7 +6711,7 @@
       "added": "2026-12-20"
     },
     "/book/kinney/openclaw/connecting-securely-with-tailscale/": {
-      "label": "القسم التالي · الاتصال بـ OpenClaw بأمان عبر Tailscale",
+      "label": "الفيديو السابع والأربعون · الاتصال بـ OpenClaw بأمان عبر Tailscale",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--openclaw--connecting-securely-with-tailscale.mp4",
       "poster": "/media/kinney/openclaw--connecting-securely-with-tailscale-poster.jpg",
       "captions": "/media/kinney/openclaw--connecting-securely-with-tailscale.ar.vtt",
@@ -6721,7 +6721,7 @@
       "added": "2026-12-20"
     },
     "/book/kinney/openclaw/demonstrating-openclaw-memory/": {
-      "label": "عرض توضيحي لذاكرة OpenClaw",
+      "label": "الفيديو الأول والأربعون · عرض توضيحي لذاكرة OpenClaw",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--openclaw--demonstrating-openclaw-memory.mp4",
       "poster": "/media/kinney/openclaw--demonstrating-openclaw-memory-poster.jpg",
       "captions": "/media/kinney/openclaw--demonstrating-openclaw-memory.ar.vtt",
@@ -6731,7 +6731,7 @@
       "added": "2026-12-20"
     },
     "/book/kinney/openclaw/lobster-workflows/": {
-      "label": "سير عمل Lobster",
+      "label": "الفيديو الأول والخمسون · سير عمل Lobster",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--openclaw--lobster-workflows.mp4",
       "poster": "/media/kinney/openclaw--lobster-workflows-poster.jpg",
       "captions": "/media/kinney/openclaw--lobster-workflows.ar.vtt",
@@ -6741,7 +6741,7 @@
       "added": "2026-12-20"
     },
     "/book/kinney/openclaw/openclaw-browser-prompts/": {
-      "label": "القسم التالي · طلبات متصفح OpenClaw",
+      "label": "الفيديو الثالث والأربعون · طلبات متصفح OpenClaw",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--openclaw--openclaw-browser-prompts.mp4",
       "poster": "/media/kinney/openclaw--openclaw-browser-prompts-poster.jpg",
       "captions": "/media/kinney/openclaw--openclaw-browser-prompts.ar.vtt",
@@ -6751,7 +6751,7 @@
       "added": "2026-12-20"
     },
     "/book/kinney/openclaw/running-openclaw-on-railway-with-tailscale/": {
-      "label": "القسم التالي · تشغيل OpenClaw على Railway مع Tailscale",
+      "label": "الفيديو الثامن والأربعون · تشغيل OpenClaw على Railway مع Tailscale",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--openclaw--running-openclaw-on-railway-with-tailscale.mp4",
       "poster": "/media/kinney/openclaw--running-openclaw-on-railway-with-tailscale-poster.jpg",
       "captions": "/media/kinney/openclaw--running-openclaw-on-railway-with-tailscale.ar.vtt",
@@ -6761,7 +6761,7 @@
       "added": "2026-12-20"
     },
     "/book/kinney/openclaw/security-and-approvals/": {
-      "label": "القسم التالي · الأمن والموافقات",
+      "label": "الفيديو السادس والثلاثون · الأمن والموافقات",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--openclaw--security-and-approvals.mp4",
       "poster": "/media/kinney/openclaw--security-and-approvals-poster.jpg",
       "captions": "/media/kinney/openclaw--security-and-approvals.ar.vtt",
@@ -6771,7 +6771,7 @@
       "added": "2026-12-20"
     },
     "/book/kinney/openclaw/subagents-and-orchestration/": {
-      "label": "الوكلاء الفرعيون والتنسيق",
+      "label": "الفيديو الخامس والأربعون · الوكلاء الفرعيون والتنسيق",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--openclaw--subagents-and-orchestration.mp4",
       "poster": "/media/kinney/openclaw--subagents-and-orchestration-poster.jpg",
       "captions": "/media/kinney/openclaw--subagents-and-orchestration.ar.vtt",
