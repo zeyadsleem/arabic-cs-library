@@ -56,8 +56,18 @@ def main():
     ap.add_argument("--sections", default=os.path.join(REPO, "src", "lib", "generated", "sections"))
     args = ap.parse_args()
 
-    agree, differ, missing = [], [], []
+    agree, differ, missing, book_root = [], [], [], []
     cards = 0
+    # The book's own page, for the cards that close a book rather than hand the reader
+    # on: /book/<book>/ and /book/<book>/index both serve it, and its title is the
+    # book's own name from the manifest.
+    books = {}
+    try:
+        manifest = json.load(open(os.path.join(REPO, "src", "lib", "generated", "manifest.json"),
+                                  encoding="utf-8"))
+        books = {b.get("id"): b for b in manifest.get("books") or []}
+    except (OSError, ValueError):
+        books = {}
     for path in sorted(glob.glob(os.path.join(args.specs, "*", "*.json"))):
         try:
             spec = json.load(open(path, encoding="utf-8"))
@@ -71,6 +81,15 @@ def main():
                 continue
             cards += 1
             parts = [p for p in url.split("/") if p]
+            # A book's own page is a destination a card can read. A card that closes a
+            # book points there on purpose and says "you finished the book", which is not
+            # a claim about the next page's name, so these are counted apart rather than
+            # judged against the book's title or filed as unreadable.
+            if parts[:1] == ["book"] and (len(parts) == 2 or (len(parts) == 3 and parts[2] == "index")):
+                book = books.get(parts[1])
+                if book:
+                    book_root.append((spec.get("id"), scene.get("id"), url, book.get("title")))
+                    continue
             if len(parts) < 4 or parts[0] != "book":
                 missing.append((spec.get("id"), scene.get("id"), url, "url not a page path"))
                 continue
@@ -101,6 +120,12 @@ def main():
             print("  %s %s -> %s" % (sid, card, url))
             for lang, printed, page in bad:
                 print("      %s: card=%r page=%r" % (lang, printed, page))
+        print()
+    if book_root:
+        print("closing cards that close their own book (the destination is the book's page): %d"
+              % len(book_root))
+        for sid, card, url, title in book_root[:6]:
+            print("  %s %s -> %s (%s)" % (sid, card, url, title))
         print()
     if missing:
         print("closing cards whose destination could not be read:")

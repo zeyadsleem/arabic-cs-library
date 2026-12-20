@@ -3,7 +3,7 @@
   "checks": {
     "card_titles": {
       "differ": 93,
-      "unreadable": 12,
+      "unreadable": 4,
       "multi_parenthetical": 81
     },
     "closing_forward": {

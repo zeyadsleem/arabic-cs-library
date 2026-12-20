@@ -163,7 +163,15 @@ def dangling_paths(node, repo, path=""):
 
 
 def mmss(seconds):
-    seconds = int(round(float(seconds)))
+    """The second the film ends in, never the nearest one.
+
+    A 154.9-second film ends during second 154, so the row reads 2:34 and not 2:35.
+    The map is already written this way - of the 415 rows whose archive length could
+    be read, floor reproduces 409 and round reproduces 226 - so rounding here made
+    the writer disagree with the tree it writes and check_archive_matches_map call
+    the bytes of rows it had just written wrong.
+    """
+    seconds = int(float(seconds))
     return f"{seconds // 60}:{seconds % 60:02d}"
 
 
