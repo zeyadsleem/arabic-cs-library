@@ -1,0 +1,185 @@
+{
+ "id": "introtcs/lec_00_1_math_background",
+ "book": "introtcs",
+ "title": "Mathematical Background (الخلفية الرياضية)",
+ "head_left": "Introduction to Theoretical Computer Science (مقدمة في علوم الحاسوب النظرية)",
+ "head_right": "Mathematical Background (الخلفية الرياضية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/introtcs/lec_00_1_math_background--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "introtcs-lec-00-1-math-background-p01",
+   "kicker": "دليل القارئ",
+   "kicker_en": "A reader's manual",
+   "title": "كيف يُقرأ هذا الكتاب",
+   "title_en": "How to read it",
+   "items": [
+    "الفصل خلفية لا مقدّمة",
+    "يُقرأ للرجوع عند الحاجة",
+    "ولا يُفترض حفظه كلّه"
+   ],
+   "narration": "هذا الفصل خلفية رياضية لا مقدّمة: يقدّم ما يحتاجه القارئ من تعريفات وبراهين وكائنات متقطّعة، ويُقرأ للرجوع عند الحاجة لا للحفظ. ومن يعرف الرياضيات يمرّ عليه سريعًا ثم يعود إليه عند أوّل غموض.",
+   "duration": 20.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-00-1-math-background-p02",
+   "kicker": "التعريفات",
+   "kicker_en": "Definitions",
+   "title": "الاتفاق قبل الحكم",
+   "title_en": "Agree first",
+   "items": [
+    "التعريف يحدّد الكلمات",
+    "ويُتّفق عليه قبل الاستعمال",
+    "فلا جدال في المعنى"
+   ],
+   "narration": "التعريف يحدّد معنى الكلمة قبل استعمالها: في الرياضيات لا يُحكم على شيء قبل الاتفاق على معناه. وهذا ما يجعل النقاش ممكنًا، لأنّ الخلاف في النتيجة لا في الكلمات.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-00-1-math-background-p03",
+   "kicker": "الادّعاءات",
+   "kicker_en": "Assertions",
+   "title": "مبرهنة وملمّة ومزعم",
+   "title_en": "Theorem, lemma, claim",
+   "items": [
+    "المبرهنة نتيجة كبيرة",
+    "والملمّة خطوة تُبنى عليها",
+    "والمزعم نتيجة صغيرة تُستعمل فورًا"
+   ],
+   "narration": "الادّعاءات ثلاثة بأسماء مختلفة: المبرهنة نتيجة كبيرة في قلب الموضوع، والملمّة خطوة تُبنى عليها المبرهنة، والمزعم نتيجة صغيرة تُستعمل في مكانها. والأسماء تدلّ على الدور لا على الصعوبة.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-00-1-math-background-p04",
+   "kicker": "البراهين",
+   "kicker_en": "Proofs",
+   "title": "ما يجعل الادّعاء مقبولًا",
+   "title_en": "What makes it hold",
+   "items": [
+    "برهان مباشر",
+    "وبرهان بالتناقض",
+    "وبرهان بالاستقراء"
+   ],
+   "narration": "البرهان هو ما يجعل الادّعاء مقبولًا: مباشر يبني النتيجة من الفروض، وبالتناقض يفترض نقيض المطلوب فيصل إلى محال، وبالاستقراء يثبت حالة ويبني عليها ما بعدها. وكل برهان في الكتاب يعود إلى أحد هذه الأشكال.",
+   "duration": 21.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-00-1-math-background-p05",
+   "kicker": "المجموعات",
+   "kicker_en": "Sets",
+   "title": "اللغة الأولى",
+   "title_en": "The first language",
+   "items": [
+    "مجموعة ورمز للانتماء",
+    "وعمليات الاتحاد والتقاطع",
+    "ومجموعات خاصّة كالأعداد"
+   ],
+   "narration": "المجموعات هي اللغة الأولى في الكتاب: عناصر تنتمي إليها، وعمليات كالاتحاد والتقاطع، ومجموعات خاصّة كالأعداد الطبيعية والصحيحة والحقيقية. وكل تعريف لاحق يُصاغ بها.",
+   "duration": 14.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-00-1-math-background-p06",
+   "kicker": "الدوال",
+   "kicker_en": "Functions",
+   "title": "من مجموعة إلى مجموعة",
+   "title_en": "Set to set",
+   "items": [
+    "لكل مدخل مخرج واحد",
+    "والمجال والمدى",
+    "وشروط كالتقابل والتغطية"
+   ],
+   "narration": "الدالة تربط كل عنصر من مجموعة بعنصر واحد في أخرى، ولها مجال ومدى. وأشكالها تُسمّى: متباينة إن لم يتكرّر مخرج، وشاملة إن غطّت المدى، ومتقابلة إن كانت الاثنين معًا.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-00-1-math-background-p07",
+   "kicker": "العدّ",
+   "kicker_en": "Counting",
+   "title": "قابل للعدّ وغير قابل",
+   "title_en": "Countable or not",
+   "items": [
+    "المجموعة القابلة للعدّ تُرتَّب في تسلسل",
+    "وغير القابلة لا تُرتَّب",
+    "والفرق يظهر في الأعداد الحقيقية"
+   ],
+   "narration": "المجموعة القابلة للعدّ هي التي يمكن ترتيب عناصرها في تسلسل لا ينتهي، وغير القابلة لا يمكن. والفرق يظهر عند الأعداد الحقيقية: بين كل عددين عدد آخر، فتصير غير قابلة للعدّ، وهذه أول مفارقة في الكتاب.",
+   "duration": 21.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-00-1-math-background-p08",
+   "kicker": "الاحتمال",
+   "kicker_en": "Probability",
+   "title": "أداة تُستعمل لاحقًا",
+   "title_en": "Used later",
+   "items": [
+    "حدث واحتمال",
+    "واستقلال واتحاد",
+    "وحدود تُستعمل في التقدير"
+   ],
+   "narration": "الاحتمال يُقدَّم هنا أداةً تُستعمل لاحقًا: حدث واحتماله، واستقلال حدثين، واتحاد حدثين، وحدود تُستعمل في التقدير. وكلها ستعود في فصول الحساب الاحتمالي والتشفير.",
+   "duration": 14.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-00-1-math-background-p09",
+   "kicker": "الرسالة",
+   "kicker_en": "The message",
+   "title": "الرياضيات لغة الكتاب",
+   "title_en": "The language",
+   "items": [
+    "ما لا يُعرَّف لا يُناقش",
+    "وما لا يُبرهن لا يُقبل",
+    "وما يُبرهن يُستعمل"
+   ],
+   "narration": "رسالة الفصل أنّ الرياضيات لغة الكتاب: ما لا يُعرَّف لا يُناقش، وما لا يُبرهن لا يُقبل، وما يُبرهن يُستعمل في الفصل التالي. ومن يقرأ هذا الفصل جيّدًا يقرأ الكتاب كلّه بلغة واحدة.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "introtcs-lec-00-1-math-background-p10",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مقدمة",
+   "title_en": "Introduction",
+   "byline": "مقدمة",
+   "url": "/book/introtcs/lec_01_introduction/index/",
+   "note": "Introduction to Theoretical Computer Science — Boaz Barak (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+   "narration": "في الفصل القادم ننتقل إلى الحوسبة والتمثيل: كيف نمثّل الأشياء بالأعداد والسلاسل، ولماذا يهمّ التمثيل قبل أن نبدأ.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

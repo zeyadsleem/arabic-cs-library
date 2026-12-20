@@ -1,0 +1,105 @@
+{
+ "id": "introtcs/lec_00_0_preface",
+ "book": "introtcs",
+ "title": "Preface (مقدمة الكتاب)",
+ "head_left": "Introduction to Theoretical Computer Science (مقدمة في علوم الحاسوب النظرية)",
+ "head_right": "Preface (مقدمة الكتاب)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/introtcs/lec_00_0_preface--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "introtcs-lec-00-0-preface-p01",
+   "kicker": "إلى الطالب",
+   "kicker_en": "To the student",
+   "title": "لماذا كتاب في النظرية",
+   "title_en": "Why theory",
+   "items": [
+    "الموضوع يُظنّ عديم الفائدة",
+    "وقد يثبت العكس",
+    "وهذا ما يراهن عليه الكتاب"
+   ],
+   "narration": "يبدأ الكتاب بلا وعود: لا نقدّم لأنفسنا أي وعود، لكننا نرجو أن يثبت السعي المتحرّر إلى المعرفة عديمة الفائدة أن له نتائج في المستقبل كما كان له في الماضي. وهو رهان قديم، وله سجلّ يشفع له.",
+   "duration": 22.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-00-0-preface-p02",
+   "kicker": "هل يستحقّ الجهد",
+   "kicker_en": "Is it worth it",
+   "title": "ما يتعلّمه الطالب فعلًا",
+   "title_en": "What is learned",
+   "items": [
+    "تفكير دقيق في المسائل",
+    "قراءة برهان لا حفظه",
+    "ومعرفة ما يمكن وما لا يمكن"
+   ],
+   "narration": "السؤال الذي يعالجه الكتاب صراحةً: هل يستحقّ هذا الجهد؟ والجواب ليس في الفائدة العملية المباشرة، بل في طريقة التفكير: قراءة برهان وفهمه، والحكم على مسألة بما يمكن وما لا يمكن، والصبر على دقّة لا تتجاوزها.",
+   "duration": 21.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-00-0-preface-p03",
+   "kicker": "إلى المحاضرين",
+   "kicker_en": "To instructors",
+   "title": "كيف يُدرَّس الكتاب",
+   "title_en": "How to teach it",
+   "items": [
+    "فصول متدرّجة الصعوبة",
+    "وتمارين تحمل الفكرة",
+    "وإمكان اختيار مسار أقصر"
+   ],
+   "narration": "إلى المحاضرين يشرح المؤلف ترتيب الفصول وتدرّجها، وأنّ بعضها يمكن تجاوزه بلا كسر المسار، وأنّ التمارين هي ما يحمل الفكرة لا الاستطرادات. وبهذا يصلح الكتاب لمقرّر كامل أو لجزء منه.",
+   "duration": 18.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-00-0-preface-p04",
+   "kicker": "الشكر",
+   "kicker_en": "Acknowledgements",
+   "title": "كتاب بُني في سنوات",
+   "title_en": "Years of building",
+   "items": [
+    "نسخ متعدّدة من الملاحظات",
+    "وقرّاء نقدوا وأصلحوا",
+    "وتمويل أتاح الإتاحة"
+   ],
+   "narration": "قسم الشكر يبيّن أنّ الكتاب بُني في سنوات: نسخ متعدّدة من الملاحظات، وقرّاء نقدوا وأصلحوا، وتمويل أتاح أن يكون متاحًا. وهذا يفسّر نضج التمارين ودقّة الأمثلة فيه.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "introtcs-lec-00-0-preface-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الخلفية الرياضية",
+   "title_en": "Mathematical Background",
+   "byline": "الخلفية الرياضية",
+   "url": "/book/introtcs/lec_00_1_math_background/index/",
+   "note": "Introduction to Theoretical Computer Science — Boaz Barak (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+   "narration": "في الفصل القادم نبدأ بالخلفية الرياضية: التعريفات والبراهين والكائنات المتقطّعة، وهي لغة الكتاب كلّه.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

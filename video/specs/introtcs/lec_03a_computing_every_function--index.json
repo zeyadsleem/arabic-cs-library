@@ -1,0 +1,185 @@
+{
+ "id": "introtcs/lec_03a_computing_every_function",
+ "book": "introtcs",
+ "title": "Syntactic sugar, and computing every function (السكر النحوي، وحساب كل دالة)",
+ "head_left": "Introduction to Theoretical Computer Science (مقدمة في علوم الحاسوب النظرية)",
+ "head_right": "Syntactic sugar, and computing every function (السكر النحوي، وحساب كل دالة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/introtcs/lec_03a_computing_every_function--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "introtcs-lec-03a-computing-every-function-p01",
+   "kicker": "السكر النحوي",
+   "kicker_en": "Syntactic sugar",
+   "title": "اختصار لا يغيّر القوة",
+   "title_en": "Shortcut, not power",
+   "items": [
+    "تركيب مريح للكتابة",
+    "يُترجم إلى الأساس",
+    "فلا يزيد ما يمكن حسابه"
+   ],
+   "narration": "السكر النحوي تركيب مريح للكتابة يُترجم إلى الأساس: ما يزيد سهولة القراءة لا ما يمكن حسابه. ومعرفة ذلك تمنع وهمًا شائعًا، أنّ لغة أغنى تحسب أكثر، والحقيقة أنّ القوة في النموذج لا في الكتابة.",
+   "duration": 21.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-03a-computing-every-function-p02",
+   "kicker": "الإجراءات",
+   "kicker_en": "Procedures",
+   "title": "اسم لدائرة",
+   "title_en": "A name for a circuit",
+   "items": [
+    "إجراء معرَّف مرّة",
+    "يُستدعى بأسمائه",
+    "ويُنسخ عند الاستدعاء"
+   ],
+   "narration": "الإجراء المعرَّف من المستخدم اسم لدائرة تُكتب مرّة وتُستدعى بالاسم. وفي نموذج بلا ذاكرة لا يوجد استدعاء حقيقي: الإجراء يُنسخ في مكانه، وهذا فرق مهمّ بين ما نكتبه وما يُنفَّذ.",
+   "duration": 18.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-03a-computing-every-function-p03",
+   "kicker": "الجمل الشرطية",
+   "kicker_en": "Conditionals",
+   "title": "اختيار بلا اختيار",
+   "title_en": "Choice without choice",
+   "items": [
+    "شرط يختار بين فرعين",
+    "يُترجم إلى بوابات",
+    "فيُحسب الفرعان معًا"
+   ],
+   "narration": "الجمل الشرطية تُترجم إلى بوابات: الشرط يُحسب، ويُختار بين النتيجتين ببوابة، فالفرعان يُحسبان معًا ويُختار أحدهما. ولهذا لا يوجد في هذا النموذج اختيار بالمعنى الذي في الآلة، بل اختيار بالحساب.",
+   "duration": 18.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-03a-computing-every-function-p04",
+   "kicker": "دالة البحث",
+   "kicker_en": "LOOKUP",
+   "title": "جدول يُقرأ ببوابات",
+   "title_en": "A table by gates",
+   "items": [
+    "لكل مدخل مخرج محفوظ",
+    "والقراءة اختيار بالبوابات",
+    "والحجم يتضاعف مع المداخل"
+   ],
+   "narration": "دالة البحث تحفظ لكل مدخل مخرجه، والقراءة منها اختيار بالبوابات. والحجم ينمو أُسّيًّا مع عدد المداخل، وهذا أوّل ظهور للتضخّم الأُسّي الذي يحكم الكتاب كلّه.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-03a-computing-every-function-p05",
+   "kicker": "كل دالة",
+   "kicker_en": "Every function",
+   "title": "لا دالة خارج البوابات",
+   "title_en": "Nothing outside",
+   "items": [
+    "أي دالة منتهية تُحسب",
+    "بجدول أو ببناء",
+    "فالنموذج شامل"
+   ],
+   "narration": "النتيجة المركزية أنّ كل دالة منتهية يمكن حسابها بهذا النموذج: بجدول مباشر، أو ببناء يستعمل بوابات. وبهذا يصير النموذج شاملًا للدوال المنتهية، ويبقى السؤال عن الحجم لا عن الإمكان.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-03a-computing-every-function-p06",
+   "kicker": "شمولية NAND",
+   "kicker_en": "Universality of NAND",
+   "title": "بوابة واحدة تكفي",
+   "title_en": "One gate",
+   "items": [
+    "بوابة واحدة تُبنى منها البقية",
+    "والبرهان في الفصل",
+    "فالبناء يبدأ من أصغر شيء"
+   ],
+   "narration": "برهان شمولية البوابة الواحدة يبيّن أنّ بوابة واحدة تكفي لبناء كل البوابات الأخرى. ولهذا يبدأ البناء من أصغر شيء ممكن، وهذا اختيار تصميمي في الكتاب لا مصادفة.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-03a-computing-every-function-p07",
+   "kicker": "التحسين",
+   "kicker_en": "Improving",
+   "title": "من أُسّي إلى أقلّ",
+   "title_en": "From exponential",
+   "items": [
+    "الجدول أُسّي",
+    "والبحث الثنائي يقلّله",
+    "فالحجم موضوع مستقلّ"
+   ],
+   "narration": "الجدول المباشر أُسّي، والتحسين في الفصل يقلّل الحجم بمعامل يبدو صغيرًا لكنّه مهمّ في القياس. والدرس أنّ الإمكان والحجم سؤالان مختلفان: الأول أُجيب، والثاني يُقاس.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-03a-computing-every-function-p08",
+   "kicker": "برهان بديل",
+   "kicker_en": "An alternative proof",
+   "title": "طريق ثانٍ للنتيجة",
+   "title_en": "A second route",
+   "items": [
+    "بناء آخر للنتيجة نفسها",
+    "أقرب إلى البرمجة",
+    "ويُفهم منه أكثر"
+   ],
+   "narration": "البرهان البديل يصل إلى النتيجة نفسها بطريق ثانٍ أقرب إلى البرمجة: يبني الدالة من أجزاء صغيرة بدل جدول كامل. والبرهان الثاني لا يُضيف نتيجة، لكنّه يُفهم منه لماذا تصحّ الأولى.",
+   "duration": 18.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-03a-computing-every-function-p09",
+   "kicker": "صنف الحجم",
+   "kicker_en": "The SIZE class",
+   "title": "عدّ البوابات",
+   "title_en": "Counting gates",
+   "items": [
+    "صنف بحجم محدود",
+    "فالدالة تُقاس بعدد البوابات",
+    "لا بزمن التنفيذ"
+   ],
+   "narration": "صنف الحجم يعرّف مجموعة الدوال التي تُحسب بعدد بوابات لا يتجاوز حدًّا. وبهذا يبدأ القياس: الدالّة تُقاس بعدد البوابات لا بزمن، وهذا أوّل تعريف لكمّية في الكتاب.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "introtcs-lec-03a-computing-every-function-p10",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الشيفرة بيانات والبيانات شيفرة",
+   "title_en": "Code as Data, Data as Code",
+   "byline": "الشيفرة بيانات والبيانات شيفرة",
+   "url": "/book/introtcs/lec_04_code_and_data/index/",
+   "note": "Introduction to Theoretical Computer Science — Boaz Barak (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+   "narration": "في الفصل القادم ننتقل إلى الشيفرة كبيانات: كيف يمثّل البرنامج نفسه سلسلة، ولماذا يفتح ذلك بابًا جديدًا.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

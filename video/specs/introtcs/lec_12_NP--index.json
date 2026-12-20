@@ -1,0 +1,170 @@
+{
+ "id": "introtcs/lec_12_NP",
+ "book": "introtcs",
+ "title": "Polynomial time reductions (الاختزال في زمن متعدد الحدود)",
+ "head_left": "Introduction to Theoretical Computer Science (مقدمة في علوم الحاسوب النظرية)",
+ "head_right": "Polynomial time reductions (الاختزال في زمن متعدد الحدود)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/introtcs/lec_12_NP--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "introtcs-lec-12-NP-p01",
+   "kicker": "تعريف المسألة",
+   "kicker_en": "Defining a problem",
+   "title": "مجموعة مداخل",
+   "title_en": "A set of inputs",
+   "items": [
+    "المسألة تُعرَّف بمجموعة",
+    "والقرار: هل ينتمي المدخل",
+    "فلا لبس في الصياغة"
+   ],
+   "narration": "المسألة تُعرَّف رسميًّا بأنّها مجموعة من المداخل، والقرار هو هل ينتمي مدخل معيّن إليها. وبهذه الصياغة تصير المسائل أشياء يمكن أن تُقارن، وهذا شرط أي تصنيف.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-12-NP-p02",
+   "kicker": "الاختزال",
+   "kicker_en": "Reduction",
+   "title": "ترجمة تحفظ الجواب",
+   "title_en": "A translation",
+   "items": [
+    "مدخل يُحوَّل إلى مدخل",
+    "والجواب نفسه",
+    "وبكلفة كثيرة الحدود"
+   ],
+   "narration": "الاختزال في زمن متعدّد الحدود ترجمة من مداخل مسألة إلى مداخل أخرى تحفظ الجواب: المدخل ينتمي هنا إن وفقط إن انتمى هناك. والكلفة يجب أن تكون كفوءة، وإلّا لم يصلح الاختزال حجّة.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-12-NP-p03",
+   "kicker": "لماذا يهمّ",
+   "kicker_en": "Why it matters",
+   "title": "الصعوبة تنتقل",
+   "title_en": "Hardness travels",
+   "items": [
+    "حلّ الثانية يحلّ الأولى",
+    "وعدم حلّ الأولى يمنع الثانية",
+    "فالترتيب ممكن"
+   ],
+   "narration": "قيمة الاختزال أنّه ينقل النتيجة في الاتجاهين: حلّ المسألة الثانية يحلّ الأولى، وعدم إمكان حلّ الأولى يمنع الثانية. وبهذا يمكن ترتيب المسائل بالصعوبة بلا حلّ أيٍّ منها.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-12-NP-p04",
+   "kicker": "أمثلة",
+   "kicker_en": "Examples",
+   "title": "مسائل تُختزل إلى بعضها",
+   "title_en": "Problems reducing",
+   "items": [
+    "معادلات تربيعية",
+    "ومجموع جزئي",
+    "ومجموعة مستقلّة"
+   ],
+   "narration": "الأمثلة تعرض مسائل من الحساب والمنطق والرسوم تُختزل إلى بعضها: معادلات تربيعية، ومجموع جزئي، ومجموعة مستقلّة. والتشابه في الصعوبة يظهر بالاختزال لا بالشكل.",
+   "duration": 14.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-12-NP-p05",
+   "kicker": "المجموعة المستقلّة",
+   "kicker_en": "Independent set",
+   "title": "مثال مركزي",
+   "title_en": "A central example",
+   "items": [
+    "مجموعة بلا حواف بينها",
+    "والسؤال عن حجمها",
+    "وهي مفتاح الاختزالات"
+   ],
+   "narration": "مسألة المجموعة المستقلّة تسأل عن أكبر مجموعة عُقد لا تصل بينها حافة. وهي مفتاح كثير من الاختزالات، لأنّ مسائل كثيرة تُترجم إليها ببناء بسيط.",
+   "duration": 15.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-12-NP-p06",
+   "kicker": "تشريح الاختزال",
+   "kicker_en": "Anatomy",
+   "title": "كيف يُكتب اختزال",
+   "title_en": "How to write one",
+   "items": [
+    "بناء المدخل الجديد",
+    "وإثبات الاتجاهين",
+    "والتأكّد من الكلفة"
+   ],
+   "narration": "تشريح الاختزال يبيّن خطواته: بناء المدخل الجديد من القديم، وإثبات أنّ الانتماء محفوظ في الاتجاهين، والتأكّد من أنّ البناء كفوء. وأي خطوة تُنسى تُسقط الحجّة كلّها.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-12-NP-p07",
+   "kicker": "المجموعة المسيطرة",
+   "kicker_en": "Dominating set",
+   "title": "مثال آخر",
+   "title_en": "Another",
+   "items": [
+    "مجموعة تلامس كل عقدة",
+    "والسؤال عن أصغرها",
+    "فينضمّ إلى العائلة"
+   ],
+   "narration": "المجموعة المسيطرة مثال آخر: مجموعة عُقد تجعل كل عقدة إمّا فيها أو مجاورة لها، والسؤال عن أصغرها. وهي تنضمّ إلى العائلة نفسها باختزال، لا بتشابه في الشكل.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-12-NP-p08",
+   "kicker": "الصفّ",
+   "kicker_en": "The class",
+   "title": "عائلة واحدة من المسائل",
+   "title_en": "One family",
+   "items": [
+    "مسائل يُتحقّق من حلّها بكفاءة",
+    "ولا يُعرف حلّها بكفاءة",
+    "وهذه هي NP"
+   ],
+   "narration": "بعد هذه الاختزالات تظهر عائلة واحدة: مسائل يمكن التحقّق من حلّها بكفاءة، ولا يُعرف حلّها بكفاءة. وهذه هي الصورة غير الرسمية للصفّ الذي سيُعرَّف في الفصل القادم بدقّة.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "introtcs-lec-12-NP-p09",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "صنف NP والاكتمال في NP ومبرهنة كوك-ليفن",
+   "title_en": "NP, NP completeness, and the Cook-Levin Theorem",
+   "byline": "صنف NP والاكتمال في NP ومبرهنة كوك-ليفن",
+   "url": "/book/introtcs/lec_13_Cook_Levin/index/",
+   "note": "Introduction to Theoretical Computer Science — Boaz Barak (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+   "narration": "في الفصل القادم ننتقل إلى NP واكتمالها: مبرهنة كوك-ليفين، والمسألة التي تحتوي كل المسائل.",
+   "reveal_at": "auto",
+   "duration": 14,
+   "title_px": 68
+  }
+ ]
+}

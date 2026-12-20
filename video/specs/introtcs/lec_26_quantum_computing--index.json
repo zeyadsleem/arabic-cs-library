@@ -1,0 +1,185 @@
+{
+ "id": "introtcs/lec_26_quantum_computing",
+ "book": "introtcs",
+ "title": "Quantum computing (الحساب الكمّي)",
+ "head_left": "Introduction to Theoretical Computer Science (مقدمة في علوم الحاسوب النظرية)",
+ "head_right": "Quantum computing (الحساب الكمّي)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/introtcs/lec_26_quantum_computing--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "introtcs-lec-26-quantum-computing-p01",
+   "kicker": "التجربة",
+   "kicker_en": "The experiment",
+   "title": "شقّان ونمط",
+   "title_en": "Two slits",
+   "items": [
+    "جسيم يمرّ من شقّين",
+    "فيظهر نمط تداخل",
+    "والنتيجة تُحيّر"
+   ],
+   "narration": "يبدأ الفصل بتجربة الشقّين: جسيم يمرّ من شقّين فيظهر على الشاشة نمط تداخل لا يُفسَّر بمسارات كلاسيكية. والتجربة قديمة، لكنّها الطريق الأقصر إلى ما يختلف فيه الحساب الكمّي.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-26-quantum-computing-p02",
+   "kicker": "السعات",
+   "kicker_en": "Amplitudes",
+   "title": "أعداد لا احتمالات",
+   "title_en": "Not probabilities",
+   "items": [
+    "لكل حالة سعة",
+    "والسعات تُجمع",
+    "والاحتمال مربّعها"
+   ],
+   "narration": "في الحساب الكمّي لكل حالة سعة، والسعات تُجمع قبل أن تُحوَّل إلى احتمال بمربّعها. وهذا الجمع هو مصدر التداخل، وهو ما لا يوجد في الحساب الاحتمالي الذي جُمعت فيه الاحتمالات لا السعات.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-26-quantum-computing-p03",
+   "kicker": "متباينة بل",
+   "kicker_en": "Bell",
+   "title": "حدّ لا يُتجاوز كلاسيكيًّا",
+   "title_en": "A classical bound",
+   "items": [
+    "قياس على طرفين",
+    "والكلاسيكي لا يتجاوزه",
+    "والكمّي يتجاوزه"
+   ],
+   "narration": "متباينة بل تعطي حدًّا لا تتجاوزه أي نظرية كلاسيكية، والتجربة تتجاوزه. وبهذا لا يكون الفرق في التفسير بل في النتيجة المقيسة، وهذا ما يجعل الحساب الكمّي مسألة فيزيائية لا فلسفية.",
+   "duration": 18.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-26-quantum-computing-p04",
+   "kicker": "الغرابة",
+   "kicker_en": "Weirdness",
+   "title": "ما لا يُنقل",
+   "title_en": "What does not transfer",
+   "items": [
+    "حالتان مترابطتان",
+    "ولا تُنقل المعلومة أسرع من الضوء",
+    "فلا خرق للسببية"
+   ],
+   "narration": "غرابة الكمّ تثير أوهامًا: حالتان مترابطتان، لكن لا تُنقل بهما معلومة أسرع من الضوء. ومعرفة هذا تمنع الخطأ الشائع أنّ الترابط يُرسل رسائل، وهو خطأ يُبطل فهم الحساب الكمّي من أساسه.",
+   "duration": 19.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-26-quantum-computing-p05",
+   "kicker": "الأنظمة",
+   "kicker_en": "Systems",
+   "title": "من حالة إلى حالة",
+   "title_en": "State to state",
+   "items": [
+    "نظام بُعده ينمو",
+    "وتحويلات عليه",
+    "والقياس يعطي نتيجة"
+   ],
+   "narration": "النظام الكمّي حالة في فضاء بُعده ينمو أسّيًّا مع عدد البتّات، وتحويلات تعمل عليها، وقياس يعطي نتيجة واحدة. وهذا النموّ الأُسّي هو ما يجعل المحاكاة الكلاسيكية مكلفة.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-26-quantum-computing-p06",
+   "kicker": "الخوارزميات",
+   "kicker_en": "Algorithms",
+   "title": "أين يُتوقّع المكسب",
+   "title_en": "Where the gain",
+   "items": [
+    "تحليل الأعداد",
+    "والبحث في فضاءات كبيرة",
+    "ومحاكاة الأنظمة الكمّية"
+   ],
+   "narration": "المكسب المتوقّع يظهر في مسائل معيّنة: تحليل الأعداد، والبحث في فضاءات كبيرة، ومحاكاة الأنظمة الكمّية نفسها. ولا يُتوقّع مكسب عامّ في كل مسألة، وهذا التحديد هو ما يجعل المجال علمًا لا وعدًا.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-26-quantum-computing-p07",
+   "kicker": "الحدود",
+   "kicker_en": "Limits",
+   "title": "ما لا يفعله",
+   "title_en": "What it does not",
+   "items": [
+    "لا يتجاوز القابلية للحساب",
+    "ولا يُسرّع كل شيء",
+    "ويحتاج تصحيح أخطاء"
+   ],
+   "narration": "الحساب الكمّي لا يتجاوز القابلية للحساب ولا يُسرّع كل شيء، ويحتاج تصحيح أخطاء مكلفًا. وذكر الحدود في الفصل ليس تواضعًا، بل شرطًا لفهم ما يُبنى فعلًا.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-26-quantum-computing-p08",
+   "kicker": "النمذجة",
+   "kicker_en": "Modeling",
+   "title": "نموذج كأي نموذج",
+   "title_en": "A model",
+   "items": [
+    "يُعرَّف كغيره",
+    "ويُقاس زمنه",
+    "ويُقارن بغيره"
+   ],
+   "narration": "الحساب الكمّي يُنمذج كأي نموذج آخر: يُعرَّف بدقّة، ويُقاس زمنه، ويُقارن بغيره. وبهذا يدخل في الإطار نفسه الذي بُني في الكتاب، لا كاستثناء خارج النظرية.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-26-quantum-computing-p09",
+   "kicker": "الخلاصة",
+   "kicker_en": "Recap",
+   "title": "نموذج آخر لا نهاية أخرى",
+   "title_en": "Another model",
+   "items": [
+    "القابلية لم تتغيّر",
+    "والكلفة تغيّرت في مسائل",
+    "والسؤال مفتوح"
+   ],
+   "narration": "خلاصة الفصل أنّ الحساب الكمّي نموذج آخر لا نهاية أخرى: القابلية للحساب لم تتغيّر، والكلفة تغيّرت في مسائل معيّنة، وكثير منها مفتوح. وهذا هو موقف الكتاب من كل نموذج جديد: يُقاس ولا يُبجَّل.",
+   "duration": 20.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "introtcs-lec-26-quantum-computing-p10",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أتممت الكتاب",
+   "title_en": "You finished the book",
+   "byline": "الحساب الكمّي",
+   "url": "/book/introtcs/",
+   "note": "Introduction to Theoretical Computer Science — Boaz Barak (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+   "narration": "بهذا ينتهي الكتاب: من تمثيل الأعداد إلى الحساب الكمّي، وكل فصل فيه يبني على الذي قبله بلغة واحدة.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

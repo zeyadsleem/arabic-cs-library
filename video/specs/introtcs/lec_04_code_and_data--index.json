@@ -1,0 +1,186 @@
+{
+ "id": "introtcs/lec_04_code_and_data",
+ "book": "introtcs",
+ "title": "Code as Data, Data as Code (الشيفرة بيانات والبيانات شيفرة)",
+ "head_left": "Introduction to Theoretical Computer Science (مقدمة في علوم الحاسوب النظرية)",
+ "head_right": "Code as Data, Data as Code (الشيفرة بيانات والبيانات شيفرة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/introtcs/lec_04_code_and_data--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "introtcs-lec-04-code-and-data-p01",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "البرنامج سلسلة",
+   "title_en": "A program is a string",
+   "items": [
+    "البرنامج نفسه بيانات",
+    "فيُقرأ ويُخزَّن ويُمرَّر",
+    "فتُبنى عليه فصول لاحقة"
+   ],
+   "narration": "الفكرة التي يفتحها هذا الفصل أنّ البرنامج نفسه يمكن تمثيله كسلسلة: فيُقرأ ويُخزَّن ويُمرَّر كأي بيانات. وبهذا يزول الحدّ بين ما يحسب وما يُحسب عليه، وهذا ما يجعل الشمولية ممكنة لاحقًا.",
+   "duration": 19.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-04-code-and-data-p02",
+   "kicker": "تمثيل البرامج",
+   "kicker_en": "Programs as strings",
+   "title": "كل شيء يُرمَّز",
+   "title_en": "Everything encodes",
+   "items": [
+    "البوابات تُرقَّم",
+    "والأسلاك تُرقَّم",
+    "فتصير الدائرة سلسلة"
+   ],
+   "narration": "تمثيل البرامج كسلاسل يبدأ بترقيم: البوابات تُرقَّم، والأسلاك تُرقَّم، فتصير الدائرة كلها سلسلة من أرقام. ولا يبقى في البرنامج شيء لا يمكن كتابته كبيانات.",
+   "duration": 15.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-04-code-and-data-p03",
+   "kicker": "القوالب",
+   "kicker_en": "Tuples",
+   "title": "تجميع قبل التسلسل",
+   "title_en": "Group then flatten",
+   "items": [
+    "القوالب تجمع قيمًا",
+    "وتُرمَّز إلى سلسلة",
+    "فالتمثيل تدريجي"
+   ],
+   "narration": "تمثيل القوالب خطوة وسطى: تُجمع القيم في قالب ثم يُرمَّز القالب إلى سلسلة. والتدرّج هنا مقصود، لأنّ القالب أسهل في القراءة والسلسلة أسهل في التخزين، والحساب يحتاج الاثنين.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-04-code-and-data-p04",
+   "kicker": "مبرهنة التدرّج",
+   "kicker_en": "Size hierarchy",
+   "title": "حجم لا يكفي لكل شيء",
+   "title_en": "Not every size",
+   "items": [
+    "لبعض الدوال حجم كبير",
+    "وليس لكل حدّ دالة",
+    "فالحجم يتدرّج"
+   ],
+   "narration": "مبرهنة تدرّج الحجم تبيّن أنّ الدوال لا تتوزّع بالتساوي على الأحجام: لكل حدّ هناك دالة تحتاج أكثر منه. وبهذا لا يمكن أن يكون حدّ واحد كافيًا لكل الدوال، وهذا أوّل حدّ سلبي في الكتاب.",
+   "duration": 21.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-04-code-and-data-p05",
+   "kicker": "المفسّر",
+   "kicker_en": "The interpreter",
+   "title": "برنامج يقرأ برنامجًا",
+   "title_en": "A program reading a program",
+   "items": [
+    "مفسّر يقرأ التمثيل",
+    "وينفّذه",
+    "ويُكتب في اللغة نفسها"
+   ],
+   "narration": "المفسّر برنامج يقرأ تمثيل برنامج آخر وينفّذه. والمهمّ أنّه يُكتب في اللغة نفسها، فيصير البرنامج قادرًا على تشغيل نفسه، وهذه الخطوة هي قلب الفصل.",
+   "duration": 15.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-04-code-and-data-p06",
+   "kicker": "البرامج الكونية",
+   "kicker_en": "Universal programs",
+   "title": "واحد يشغّل الكل",
+   "title_en": "One runs all",
+   "items": [
+    "برنامج واحد",
+    "يأخذ أي برنامج آخر",
+    "وينفّذه"
+   ],
+   "narration": "البرنامج الكوني برنامج واحد يأخذ أي برنامج آخر ومدخلاته وينفّذه. ووجوده يعني أنّ الآلة لا تحتاج دائرة لكل مهمّة، بل دائرة واحدة تُقرأ لها المهمّة كبيانات.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-04-code-and-data-p07",
+   "kicker": "الكفاءة",
+   "kicker_en": "Efficiency",
+   "title": "الثمن معامل",
+   "title_en": "A factor",
+   "items": [
+    "المفسّر يكلّف أكثر",
+    "بمعامل لا بترتيب",
+    "فالشمولية رخيصة نسبيًّا"
+   ],
+   "narration": "المفسّر الكوني يكلّف أكثر من البرنامج الأصلي، لكن بمعامل لا بتغيّر في الترتيب. وهذا الفرق بين كلفة مقبولة وكلفة تُسقط الفكرة، وهو ما يجعل الشمولية عملية لا نظرية.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-04-code-and-data-p08",
+   "kicker": "التجريد",
+   "kicker_en": "Abstraction",
+   "title": "الشيفرة الزائفة تكفي",
+   "title_en": "Pseudocode is enough",
+   "items": [
+    "المفسّر يُكتب بلغة أعلى",
+    "وتُترجم لاحقًا",
+    "فلا تُكتب البوابات يدويًّا"
+   ],
+   "narration": "الفصل يعرض المفسّر بشيفرة زائفة وببيثون ثم باللغة الأساسية، ويبيّن أنّ الكتابة بلغة أعلى تكفي ما دام هناك بناء يُترجمها. وهذا هو التجريد الذي يجعل الكتاب مقروءًا بلا أن يفقد دقّته.",
+   "duration": 19.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-04-code-and-data-p09",
+   "kicker": "الخلاصة",
+   "kicker_en": "Recap",
+   "title": "نهاية الحساب المنتهي",
+   "title_en": "End of finite",
+   "items": [
+    "دوال منتهية تُحسب",
+    "ويمكن أن يمثّل البرنامج نفسه",
+    "والخطوة التالية: ما لا ينتهي"
+   ],
+   "narration": "خلاصة الجزء الأول أنّ الحساب المنتهي مفهوم تمامًا: كل دالّة منتهية تُحسب، والبرنامج يمكن أن يمثّل نفسه. وما بقي هو ما لا ينتهي: المداخل غير المحدودة والحلقات، وهذا موضوع الفصل القادم.",
+   "duration": 19.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "introtcs-lec-04-code-and-data-p10",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "دوال ذات مداخل لا نهائية، وآلات ذاتية، وتعبيرات نمطية",
+   "title_en": "Functions with Infinite domains, Automata, and Regular expressions",
+   "byline": "دوال ذات مداخل لا نهائية، وآلات ذاتية، وتعبيرات نمطية",
+   "url": "/book/introtcs/lec_05_infinite/index/",
+   "note": "Introduction to Theoretical Computer Science — Boaz Barak (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+   "narration": "في الفصل القادم ننتقل إلى المداخل غير المحدودة: دوال بطول متغيّر، والآلات الذاتية، والتعبيرات النمطية.",
+   "reveal_at": "auto",
+   "duration": 14,
+   "title_px": 60
+  }
+ ]
+}

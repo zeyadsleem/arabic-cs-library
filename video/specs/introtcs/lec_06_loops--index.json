@@ -1,0 +1,185 @@
+{
+ "id": "introtcs/lec_06_loops",
+ "book": "introtcs",
+ "title": "Loops and infinity (الحلقات وما لا نهاية)",
+ "head_left": "Introduction to Theoretical Computer Science (مقدمة في علوم الحاسوب النظرية)",
+ "head_right": "Loops and infinity (الحلقات وما لا نهاية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/introtcs/lec_06_loops--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "introtcs-lec-06-loops-p01",
+   "kicker": "لماذا الحلقة",
+   "kicker_en": "Why loops",
+   "title": "عمل يتكرّر بلا حدّ",
+   "title_en": "Repeated without bound",
+   "items": [
+    "الحلقة تسمح بتكرار",
+    "بعدد غير معروف سلفًا",
+    "فيتجاوز النموذج المنتهي"
+   ],
+   "narration": "الحلقة هي ما يسمح بتكرار العمل عددًا غير معروف سلفًا، وبه يتجاوز النموذج الحساب المنتهي. وكل ما يأتي في هذا الفصل وما بعده يعتمد على هذه الإضافة الواحدة.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-06-loops-p02",
+   "kicker": "آلة تورينج",
+   "kicker_en": "Turing machines",
+   "title": "شريط ورأس",
+   "title_en": "Tape and head",
+   "items": [
+    "شريط لا نهائي",
+    "ورأس يقرأ ويكتب",
+    "وحالة تحكم الخطوة"
+   ],
+   "narration": "آلة تورينج شريط لا نهائي ورأس يقرأ منه ويكتب عليه، وحالة تحكم تحدّد ما يُفعل في كل خطوة. وهي بسيطة إلى حدّ يبدو معه غريبًا أن تكون نموذجًا لكل حساب، وهذا ما سيُبرهن عليه.",
+   "duration": 21.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-06-loops-p03",
+   "kicker": "التعريف الرسمي",
+   "kicker_en": "Formal definition",
+   "title": "خطوة بعد خطوة",
+   "title_en": "Step by step",
+   "items": [
+    "الحالة والرمز يحدّدان الخطوة",
+    "فالسلوك محدّد تمامًا",
+    "ولا مكان للتخمين"
+   ],
+   "narration": "التعريف الرسمي يحدّد الخطوة بدقّة: الحالة والرمز تحت الرأس يحدّدان ما يُكتب وأين يتحرّك الرأس وما الحالة التالية. وبهذا لا يبقى في سلوك الآلة مكان للتخمين.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-06-loops-p04",
+   "kicker": "الدوال القابلة للحساب",
+   "kicker_en": "Computable",
+   "title": "ما تحسبه آلة",
+   "title_en": "What a machine computes",
+   "items": [
+    "الآلة تتوقّف بمخرج",
+    "فالدالّة قابلة للحساب",
+    "وإلّا فلا"
+   ],
+   "narration": "الدالّة قابلة للحساب إن كانت هناك آلة تتوقّف على كل مدخل وتعطي المخرج الصحيح. والتوقّف جزء من التعريف لا زيادة عليه، وهذا ما سيفتح باب المسائل غير القابلة للحساب.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-06-loops-p05",
+   "kicker": "الحلقات اللانهائية",
+   "kicker_en": "Infinite loops",
+   "title": "دوال جزئية",
+   "title_en": "Partial functions",
+   "items": [
+    "آلة قد لا تتوقّف",
+    "فالدالّة جزئية",
+    "والتعريف يقبل ذلك"
+   ],
+   "narration": "الآلة قد لا تتوقّف على بعض المداخل، فتكون الدالّة جزئية لا كلّية. والتعريف يقبل ذلك، وهذا اختيار واقعي: البرامج الحقيقية لا تتوقّف دائمًا، والنظرية التي تفترض التوقّف تفترض ما ليس صحيحًا.",
+   "duration": 19.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-06-loops-p06",
+   "kicker": "آلة كلغة",
+   "kicker_en": "Machine as language",
+   "title": "برمجة بدائية",
+   "title_en": "Primitive programming",
+   "items": [
+    "الشريط ذاكرة",
+    "والحالة تحكّم",
+    "فالآلة لغة برمجة"
+   ],
+   "narration": "يمكن قراءة آلة تورينج كلغة برمجة بدائية: الشريط ذاكرة، والحالة تحكّم، والخطوات تعليمات. وهذه القراءة تجعل البرهان على الآلات أقرب إلى البرهان على البرامج، وهذا ما يستعمله الكتاب.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-06-loops-p07",
+   "kicker": "لغة NAND-TM",
+   "kicker_en": "NAND-TM",
+   "title": "لغة بسيطة بما يكفي",
+   "title_en": "Simple enough",
+   "items": [
+    "مصفوفات لا نهائية",
+    "وحلقة ومؤشّر",
+    "فتساوي الآلة"
+   ],
+   "narration": "لغة NAND-TM نموذج أقرب إلى البرمجة: مصفوفات لا نهائية، وحلقة، ومؤشّر موضع. وهي بسيطة بما يكفي للبرهان، وقريبة بما يكفي من البرمجة، وستُبرهن مساواتها لآلة تورينج.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-06-loops-p08",
+   "kicker": "المواصفة والتنفيذ",
+   "kicker_en": "Spec and implementation",
+   "title": "ما تعنيه المساواة",
+   "title_en": "What equivalence means",
+   "items": [
+    "نموذجان يحسبان الدوال نفسها",
+    "بكلفة قد تختلف",
+    "فالمساواة في القوة لا في الزمن"
+   ],
+   "narration": "مساواة النماذج تعني أنّهما يحسبان الدوالّ نفسها، لا أنّهما بنفس السرعة. والكلفة تختلف، ولهذا يُفصل السؤال عن القوة عن السؤال عن الزمن، وهذا الفصل سيبني عليه الجزء الثالث.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-06-loops-p09",
+   "kicker": "السكر النحوي",
+   "kicker_en": "Syntactic sugar",
+   "title": "كتابة أسهل وقوة واحدة",
+   "title_en": "Easier, same power",
+   "items": [
+    "إضافة تركيب مريح",
+    "يُترجم إلى الأساس",
+    "فلا تُغيّر ما يُحسب"
+   ],
+   "narration": "السكر النحوي في NAND-TM يُضيف تركيبًا مريحًا يُترجم إلى الأساس، فلا يغيّر ما يُحسب. ومعرفة ذلك تسمح بالكتابة بلغة قريبة من البرمجة مع الحفاظ على دقّة النموذج.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "introtcs-lec-06-loops-p10",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "نماذج حوسبة مكافئة",
+   "title_en": "Equivalent models of computation",
+   "byline": "نماذج حوسبة مكافئة",
+   "url": "/book/introtcs/lec_07_other_models/index/",
+   "note": "Introduction to Theoretical Computer Science — Boaz Barak (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+   "narration": "في الفصل القادم ننتقل إلى نماذج مكافئة: آلات الذاكرة العشوائية، والمصفوفات ثنائية البعد، وتكافؤ تورينج.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

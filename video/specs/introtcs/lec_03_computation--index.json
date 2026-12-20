@@ -1,0 +1,185 @@
+{
+ "id": "introtcs/lec_03_computation",
+ "book": "introtcs",
+ "title": "Defining Computation (تعريف الحوسبة)",
+ "head_left": "Introduction to Theoretical Computer Science (مقدمة في علوم الحاسوب النظرية)",
+ "head_right": "Defining Computation (تعريف الحوسبة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/introtcs/lec_03_computation--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "introtcs-lec-03-computation-p01",
+   "kicker": "السؤال",
+   "kicker_en": "The question",
+   "title": "ما الذي يجعل عملية حسابًا",
+   "title_en": "What counts as computing",
+   "items": [
+    "نحتاج نموذجًا دقيقًا",
+    "لا وصفًا بالكلمات",
+    "حتى يمكن البرهنة عليه"
+   ],
+   "narration": "قبل أن نسأل ما يمكن حسابه يجب أن نعرف ما الحساب: نحتاج نموذجًا دقيقًا لا وصفًا بالكلمات، لأنّ ما لا يُعرَّف بدقّة لا يمكن البرهنة عليه. وهذا الفصل يعطي أوّل نموذج من هذا النوع.",
+   "duration": 21.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-03-computation-p02",
+   "kicker": "البوابات",
+   "kicker_en": "Gates",
+   "title": "و، أو، وليس",
+   "title_en": "AND, OR, NOT",
+   "items": [
+    "بوابات تعمل على بتّات",
+    "وكلّها تُبنى من واحدة",
+    "فالمنطق يكفي للحساب"
+   ],
+   "narration": "الحساب يبدأ من بوابات منطقية تعمل على بتّات: و، أو، وليس. وكلّها يمكن أن تُبنى من بوابة واحدة، وهذا يعني أنّ المنطق وحده يكفي لبناء كل ما يليه في هذا الكتاب.",
+   "duration": 19.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-03-computation-p03",
+   "kicker": "خواص البوابات",
+   "kicker_en": "Properties",
+   "title": "قواعد تُقرأ كجبر",
+   "title_en": "Read as algebra",
+   "items": [
+    "توزيع وإدماج",
+    "ونفي مزدوج",
+    "فيمكن تبسيط الدوائر"
+   ],
+   "narration": "للبوابات خواص تُقرأ كجبر: توزيع، وإدماج، ونفي مزدوج. وبهذه القواعد يمكن تبسيط دائرة بلا تغيير وظيفتها، وهذا أوّل شكل من التحسين في الكتاب.",
+   "duration": 14.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-03-computation-p04",
+   "kicker": "الدوائر المنطقية",
+   "kicker_en": "Boolean circuits",
+   "title": "رسم بياني من بوابات",
+   "title_en": "A graph of gates",
+   "items": [
+    "مداخل ومخارج",
+    "وأسلاك لا تعود إلى الوراء",
+    "فالحساب بلا ذاكرة"
+   ],
+   "narration": "الدائرة المنطقية رسم بياني من بوابات وأسلاك: مداخل تُقرأ، ومخارج تُكتب، والأسلاك لا تعود إلى الوراء. ولهذا تحسب الدائرة دالّة بلا ذاكرة، وهذا قيدها الأول.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-03-computation-p05",
+   "kicker": "تعريف رسمي",
+   "kicker_en": "A formal definition",
+   "title": "دائرة بلا لبس",
+   "title_en": "No ambiguity",
+   "items": [
+    "عدد المداخل والمخارج",
+    "وقائمة البوابات بترتيب",
+    "فلا شيء يُترك للفهم"
+   ],
+   "narration": "التعريف الرسمي للدائرة يحدّد عدد المداخل والمخارج، وقائمة البوابات بترتيبها وأسلاكها. وبهذا يصير النموذج شيئًا يمكن أن تُكتب عنه براهين، لا صورة في الذهن.",
+   "duration": 15.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-03-computation-p06",
+   "kicker": "البرامج المستقيمة",
+   "kicker_en": "Straight-line programs",
+   "title": "سطر بعد سطر",
+   "title_en": "Line by line",
+   "items": [
+    "كل سطر عملية على متغيّر",
+    "بلا حلقة ولا شرط",
+    "فيساوي الدائرة"
+   ],
+   "narration": "البرامج المستقيمة شكل آخر للنموذج نفسه: كل سطر عملية على متغيّر جديد، بلا حلقة ولا شرط. وهي تساوي الدوائر في القوة، لأنّ كلًّا منهما يصف حسابًا منتهيًا بلا ذاكرة.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-03-computation-p07",
+   "kicker": "من العتاد",
+   "kicker_en": "From hardware",
+   "title": "ترانزستورات تصير بوابات",
+   "title_en": "Transistors to gates",
+   "items": [
+    "الترانزستور مفتاح",
+    "ومنه تُبنى البوابة",
+    "ومنهما تُبنى الدائرة"
+   ],
+   "narration": "الفصل ينزل إلى العتاد: الترانزستور مفتاح، ومنه تُبنى البوابة المنطقية، ومن البوابات تُبنى الدائرة. وبهذا يلتقي النموذج الرياضي بما في الجهاز، وهذا ما يجعل النموذج صادقًا لا مجرّدًا.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-03-computation-p08",
+   "kicker": "نماذج أخرى",
+   "kicker_en": "Other models",
+   "title": "الحياة لعبة حساب",
+   "title_en": "Life as computing",
+   "items": [
+    "أوتوماتا خلوية",
+    "وقواعد محلية",
+    "فتنتج سلوكًا معقّدًا"
+   ],
+   "narration": "الفصل يعرض نماذج أخرى: أوتوماتا خلوية، ولعبة الحياة بقواعدها المحلّية التي تنتج سلوكًا معقّدًا، وحسابًا بيولوجيًّا. والقصد أنّ الحساب ليس خاصًّا بالسيليكون، بل هو نمط يمكن أن يظهر في أي نظام بقواعد.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-03-computation-p09",
+   "kicker": "الخلاصة",
+   "kicker_en": "The summary",
+   "title": "نموذج أوّل للحساب",
+   "title_en": "A first model",
+   "items": [
+    "دوائر بلا ذاكرة",
+    "تحسب دوالّ منتهية",
+    "والخطوة التالية: الذاكرة"
+   ],
+   "narration": "خلاصة الفصل أنّ لدينا أوّل نموذج للحساب: دوائر وبرامج مستقيمة تحسب دوالّ منتهية بلا ذاكرة. والقيد واضح، والخطوة التالية في الكتاب هي التخلّص منه بإدخال الحلقات وما لا نهاية.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "introtcs-lec-03-computation-p10",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "السكر النحوي، وحساب كل دالة",
+   "title_en": "Syntactic sugar, and computing every function",
+   "byline": "السكر النحوي، وحساب كل دالة",
+   "url": "/book/introtcs/lec_03a_computing_every_function/index/",
+   "note": "Introduction to Theoretical Computer Science — Boaz Barak (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+   "narration": "في الفصل القادم ننتقل إلى السكر النحوي وحساب كل دالة: كيف تُبنى أي دالة من بوابات، وبأي حجم.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

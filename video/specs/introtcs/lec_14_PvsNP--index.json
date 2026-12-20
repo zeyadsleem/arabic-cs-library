@@ -1,0 +1,201 @@
+{
+ "id": "introtcs/lec_14_PvsNP",
+ "book": "introtcs",
+ "title": "What if P equals NP? (ماذا لو كان P=NP؟)",
+ "head_left": "Introduction to Theoretical Computer Science (مقدمة في علوم الحاسوب النظرية)",
+ "head_right": "What if P equals NP (ماذا لو كان P=NP)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/introtcs/lec_14_PvsNP--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "introtcs-lec-14-PvsNP-p01",
+   "kicker": "السؤال",
+   "kicker_en": "The question",
+   "title": "لو صار التحقّق سهلًا",
+   "title_en": "If checking is easy",
+   "items": [
+    "التحقّق من حلّ سهل",
+    "وإيجاد الحلّ يبدو صعبًا",
+    "P=NP تعني أنهما سيان"
+   ],
+   "narration": "السؤال الذي يفتح الفصل: ماذا لو كان إيجاد الحلّ سهلًا كالتحقّق منه؟ التحقّق من حلّ أمر سريع في مسائل كثيرة، أمّا إيجاده فيبدو صعبًا، ومساواة الصفّين تعني أنّ هذه الصعوبة وهم لا طبيعة.",
+   "duration": 20.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-14-PvsNP-p02",
+   "kicker": "من البحث إلى الحسم",
+   "kicker_en": "Search to decision",
+   "title": "حلّ نعم/لا يعطي الحلّ",
+   "title_en": "Yes/no gives the answer",
+   "items": [
+    "افترض خوارزمية تجيب نعم أو لا",
+    "واسأل عن كل جزء من الحلّ",
+    "فتُبنى الإجابة كاملة"
+   ],
+   "narration": "الاختزال من البحث إلى الحسم يبيّن أنّ خوارزمية تجيب نعم أو لا تكفي: تسأل عن كل جزء من الحلّ واحدًا واحدًا، وتضيف ما تجيب به نعم، فتبني الإجابة كاملة. وبهذا يصير البحث والحسم وجهين لمسألة واحدة.",
+   "duration": 22.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-14-PvsNP-p03",
+   "kicker": "التحسين",
+   "kicker_en": "Optimisation",
+   "title": "أفضل حلّ بالبحث الثنائي",
+   "title_en": "Best by bisection",
+   "items": [
+    "الحلّ الأمثل رقم",
+    "والسؤال: هل يوجد أفضل منه",
+    "فيُقترب بالتنصيف"
+   ],
+   "narration": "التحسين يعود إلى الحسم بالبحث الثنائي: إن عرفنا أن نقرّر هل يوجد حلّ أفضل من قيمة معيّنة، نستطيع أن نقترب من الأمثل بالتنصيف. وبهذا تُحلّ مسائل التحسين بخوارزمية قرار واحدة.",
+   "duration": 18.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-14-PvsNP-p04",
+   "kicker": "التعلّم الخاضع",
+   "kicker_en": "Supervised learning",
+   "title": "مثال قريب من الواقع",
+   "title_en": "A real example",
+   "items": [
+    "بيانات وتصنيفات",
+    "والمطلوب نموذج يطابقها",
+    "وهو بحث في فضاء النماذج"
+   ],
+   "narration": "مثال التعلّم الخاضع للإشراف يبيّن أنّ المسألة نفسها: لدينا بيانات وتصنيفات، والمطلوب نموذج يطابقها. وهذا بحث في فضاء النماذج، فإن كان الحسم سهلًا صار التعلّم سهلًا، وهذا ما يجعل السؤال عمليًّا لا نظريًّا.",
+   "duration": 20.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-14-PvsNP-p05",
+   "kicker": "كسر التشفير",
+   "kicker_en": "Breaking crypto",
+   "title": "مفتاح يُستنتج",
+   "title_en": "A key recovered",
+   "items": [
+    "مفتاح مخفي",
+    "والمطلوب إيجاده من النصّ",
+    "وهو بحث كذلك"
+   ],
+   "narration": "مثال كسر الأنظمة المشفّرة هو الوجه الآخر: المفتاح مخفي، والمطلوب إيجاده من النصّ المشفّر. وهذا بحث كذلك، ولهذا كانت مساواة الصفّين تعني أنّ التشفير الحالي لا أمان له، وهذا سبب اهتمام الناس بالسؤال.",
+   "duration": 20.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-14-PvsNP-p06",
+   "kicker": "البراهين",
+   "kicker_en": "Proofs",
+   "title": "إيجاد برهان بحث",
+   "title_en": "Finding a proof",
+   "items": [
+    "البرهان نصّ محدود",
+    "والتحقّق منه آلي",
+    "فإيجاده مسألة بحث"
+   ],
+   "narration": "إيجاد برهان رياضي مسألة بحث أيضًا: البرهان نصّ محدود الطول، والتحقّق من صحّته عمل آلي. فإن كان الحسم سهلًا صار إيجاد البراهين سهلًا، وهذه نتيجة تبيّن أنّ السؤال ليس عن الحواسيب وحدها.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-14-PvsNP-p07",
+   "kicker": "ما يعنيه",
+   "kicker_en": "What it implies",
+   "title": "عالم مختلف لو صحّ",
+   "title_en": "A different world",
+   "items": [
+    "التحسين يصير سهلًا",
+    "والتعلّم والتشفير يتغيّران",
+    "والفكرة تُفقد قيمتها كصعوبة"
+   ],
+   "narration": "ما يعنيه كلّ هذا أنّ العالم يتغيّر لو صحّت المساواة: التحسين يصير سهلًا، والتعلّم يتغيّر، والتشفير يفقد أساسه. ولهذا كانت المسألة أشهر مسألة مفتوحة، لا لأنّها أنيقة بل لأنّها تحمل أثرًا.",
+   "duration": 19.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-14-PvsNP-p08",
+   "kicker": "الحجّة",
+   "kicker_en": "The argument",
+   "title": "لماذا يُظنّ أنها لا تصحّ",
+   "title_en": "Why not",
+   "items": [
+    "لو صحّت لتغيّر ما نعرفه",
+    "وما لا يحدث عادةً لا يُفترض",
+    "وهذا اعتقاد لا برهان"
+   ],
+   "narration": "الحجّة الشائعة أنّ المساواة لو صحّت لتغيّر ما نعرفه تغيّرًا لم يحدث، وما لا يحدث عادةً لا يُفترض حدوثه. لكنّ هذه حجّة اعتقاد لا برهان، والكتاب يقول ذلك صراحةً: لا أحد يعرف.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-14-PvsNP-p09",
+   "kicker": "إزالة الكمّيات",
+   "kicker_en": "Quantifier elimination",
+   "title": "حالة متقدّمة",
+   "title_en": "An advanced case",
+   "items": [
+    "صيغ بكمّيات متعدّدة",
+    "وإزالتها تحوّل السؤال",
+    "إلى مسألة قرار"
+   ],
+   "narration": "قسم إزالة الكمّيات حالة متقدّمة: صيغ فيها كمّيات متعدّدة، وإزالتها تحوّل السؤال إلى مسألة قرار بلا كمّيات. وهي مثال على أنّ الشكل المنطقي للمسألة قد يغيّر صعوبتها بلا أن يغيّر معناها.",
+   "duration": 19.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-14-PvsNP-p10",
+   "kicker": "الخلاصة",
+   "kicker_en": "The summary",
+   "title": "سؤال واحد بأشكال كثيرة",
+   "title_en": "One question",
+   "items": [
+    "البحث والحسم والتحسين",
+    "والتعلّم والتشفير والبرهان",
+    "كلها تعود إلى السؤال نفسه"
+   ],
+   "narration": "خلاصة الفصل أنّ مسائل تبدو مختلفة تمامًا تعود إلى سؤال واحد: هل الحسم والبحث بالقوة نفسها؟ والكتاب لا يجيب، بل يبيّن أنّ الجواب سيغيّر فهمنا للحساب لا لمسألة واحدة.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "introtcs-lec-14-PvsNP-p11",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "نظرية الاحتمالات 101",
+   "title_en": "Probability theory 101",
+   "byline": "نظرية الاحتمالات 101",
+   "url": "/book/introtcs/lec_15_probability/index/",
+   "note": "Introduction to Theoretical Computer Science — Boaz Barak (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+   "narration": "في الفصل القادم ننتقل إلى نظرية الاحتمالات: الأداة التي تُبنى بها فصول الحساب الاحتمالي والتشفير.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

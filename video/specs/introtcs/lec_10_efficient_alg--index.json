@@ -1,0 +1,169 @@
+{
+ "id": "introtcs/lec_10_efficient_alg",
+ "book": "introtcs",
+ "title": "Efficient computation (الحساب الكفؤ: مقدمة غير رسمية)",
+ "head_left": "Introduction to Theoretical Computer Science (مقدمة في علوم الحاسوب النظرية)",
+ "head_right": "Efficient computation (الحساب الكفؤ: مقدمة غير رسمية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/introtcs/lec_10_efficient_alg--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "introtcs-lec-10-efficient-alg-p01",
+   "kicker": "سؤال جديد",
+   "kicker_en": "A new question",
+   "title": "ليس هل يُحسب بل بأي كلفة",
+   "title_en": "Not whether, but how fast",
+   "items": [
+    "القابلية للحساب أُجيبت",
+    "والسؤال الآن الزمن",
+    "فبعض المحسوب غير عملي"
+   ],
+   "narration": "بعد أن أُجيب سؤال القابلية للحساب يأتي سؤال آخر: بأي كلفة؟ فبعض ما يُحسب نظريًّا لا يُحسب عمليًّا، والفرق بين النظري والعملي هو موضوع هذا الجزء من الكتاب.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-10-efficient-alg-p02",
+   "kicker": "مسائل الرسوم",
+   "kicker_en": "Graph problems",
+   "title": "أمثلة متقاربة ومختلفة",
+   "title_en": "Close but different",
+   "items": [
+    "أقصر مسار وأطول مسار",
+    "أصغر قطع وأكبر قطع",
+    "الأول سهل والثاني صعب"
+   ],
+   "narration": "مسائل الرسوم تعطي أمثلة متقاربة في الشكل مختلفة في الصعوبة: أقصر مسار وأطول مسار، وأصغر قطع وأكبر قطع. الأوّل من كل زوج يُحلّ بكفاءة، والثاني لا يُعرف له حلّ سريع، والفرق ليس في الشكل بل في البنية.",
+   "duration": 23.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-10-efficient-alg-p03",
+   "kicker": "أقصر مسار",
+   "kicker_en": "Shortest path",
+   "title": "حلّ يُبنى خطوة",
+   "title_en": "Built in steps",
+   "items": [
+    "اختيار الأقرب",
+    "وتوسيع ما عُرف",
+    "فالكلفة معقولة"
+   ],
+   "narration": "أقصر مسار يُحلّ ببناء الحلّ خطوة: تُختار العقدة الأقرب المعروفة، ويُوسَّع ما عُرف منها. والكلفة معقولة، وهذا ما يجعل المسألة من المسائل العملية.",
+   "duration": 14.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-10-efficient-alg-p04",
+   "kicker": "أطول مسار",
+   "kicker_en": "Longest path",
+   "title": "لا حلّ سريع معروف",
+   "title_en": "No fast known",
+   "items": [
+    "يشبه الأوّل في الشكل",
+    "ويختلف في الطبيعة",
+    "فلا يُعرف له حلّ سريع"
+   ],
+   "narration": "أطول مسار يشبه أقصر مسار في الشكل، لكن لا يُعرف له حلّ سريع. والاختلاف ليس في الصياغة بل في أنّ أطول مسار يلمس كل الاحتمالات، فيصير الاختيار تركيبيًّا لا تدريجيًّا.",
+   "duration": 18.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-10-efficient-alg-p05",
+   "kicker": "القطع",
+   "kicker_en": "Cuts",
+   "title": "الأصغر والأكبر",
+   "title_en": "Min and max",
+   "items": [
+    "أصغر قطع يُحسب بكفاءة",
+    "وأكبر قطع لا",
+    "والزوج نفسه يتكرّر"
+   ],
+   "narration": "أصغر قطع يُحسب بكفاءة، وأكبر قطع لا. والزوج نفسه يتكرّر في مسائل كثيرة، وهذا يبيّن أنّ الصعوبة ليست صفة عامّة للمسألة بل خاصية في بنيتها الدقيقة.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-10-efficient-alg-p06",
+   "kicker": "التقعّر",
+   "kicker_en": "Convexity",
+   "title": "لماذا السهل سهل",
+   "title_en": "Why easy is easy",
+   "items": [
+    "البنية تمنع الاختيارات السيّئة",
+    "فالحلّ المحلّي هو الأمثل",
+    "وهذا ما يفقده الصعب"
+   ],
+   "narration": "ملاحظة التقعّر تشرح لماذا السهل سهل: بنية المسألة تمنع الاختيارات السيّئة، فيصير الحلّ المحلّي هو الأمثل. والمسائل الصعبة هي التي تفقد هذه الخاصية، فيصير كل اختيار محتملًا أن يفسد ما بعده.",
+   "duration": 19.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-10-efficient-alg-p07",
+   "kicker": "خارج الرسوم",
+   "kicker_en": "Beyond graphs",
+   "title": "مسائل أخرى بالفرق نفسه",
+   "title_en": "The same split",
+   "items": [
+    "حلّ معادلات خطية سهل",
+    "وبعض المسائل المنطقية صعبة",
+    "ومسألة الإرضاء المنطقي مثالها"
+   ],
+   "narration": "خارج الرسوم يتكرّر الفرق نفسه: حلّ المعادلات الخطية سهل، وبعض المسائل المنطقية صعبة، ومسألة الإرضاء المنطقي مثالها الأشهر. وبهذا تنتقل المسألة من رسم بياني إلى منطق بلا أن يتغيّر جوهر السؤال.",
+   "duration": 19.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-10-efficient-alg-p08",
+   "kicker": "ما يبقى",
+   "kicker_en": "What remains",
+   "title": "تصنيف قبل نظرية",
+   "title_en": "Classify first",
+   "items": [
+    "مسائل سهلة وأخرى صعبة",
+    "ولا حدّ فاصل بعد",
+    "فالتصنيف هو المهمّة"
+   ],
+   "narration": "ما يبقى أنّ المسائل تنقسم إلى سهلة وصعبة، ولا حدّ نظري فاصل بينهما بعد. والمهمّة التي يبدأها هذا الفصل هي التصنيف: أن نعرف أي مسألة في أي جانب، وهذا ما يُبنى عليه بقيّة الجزء.",
+   "duration": 21.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "introtcs-lec-10-efficient-alg-p09",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "نمذجة زمن التنفيذ",
+   "title_en": "Modeling running time",
+   "byline": "نمذجة زمن التنفيذ",
+   "url": "/book/introtcs/lec_11_running_time/index/",
+   "note": "Introduction to Theoretical Computer Science — Boaz Barak (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+   "narration": "في الفصل القادم ننتقل إلى نمذجة زمن التنفيذ: كيف يُعرَّف الزمن رسميًّا، وما معنى زمن متعدّد الحدود.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

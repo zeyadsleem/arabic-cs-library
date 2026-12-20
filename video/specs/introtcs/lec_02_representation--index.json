@@ -1,0 +1,201 @@
+{
+ "id": "introtcs/lec_02_representation",
+ "book": "introtcs",
+ "title": "Computation and Representation (الحوسبة والتمثيل)",
+ "head_left": "Introduction to Theoretical Computer Science (مقدمة في علوم الحاسوب النظرية)",
+ "head_right": "Computation and Representation (الحوسبة والتمثيل)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/introtcs/lec_02_representation--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "introtcs-lec-02-representation-p01",
+   "kicker": "تعريف التمثيل",
+   "kicker_en": "Defining representations",
+   "title": "كل شيء سلسلة",
+   "title_en": "Everything is a string",
+   "items": [
+    "الكائن يُرمَّز بسلسلة",
+    "والفكّ يعيده",
+    "والتمثيل قرار لا حقيقة"
+   ],
+   "narration": "التمثيل هو ترميز كائنٍ ما بسلسلة من الرموز، ثم فكّه عند الحاجة. وهذا قرار يتّخذه المصمّم لا حقيقة في الكائن، ولهذا يهمّ أيّ تمثيل يُختار: بعض التمثيلات تجعل العملية سهلة وأخرى تجعلها مستحيلة.",
+   "duration": 20.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-02-representation-p02",
+   "kicker": "الأعداد الطبيعية",
+   "kicker_en": "Natural numbers",
+   "title": "من التعداد إلى الأساس",
+   "title_en": "Counting to bases",
+   "items": [
+    "التعداد المتكرّر أبسط تمثيل",
+    "والأساس يضغط الطول",
+    "والعمليات تُعاد تعريفها"
+   ],
+   "narration": "أبسط تمثيل للأعداد الطبيعية هو التعداد: عدد من الرموز بعدد القيمة. والأساس يضغط الطول بأن يجعل الموضع يحمل قيمة، فتصير الأعداد الكبيرة قصيرة، وتُعاد عندها تعريف العمليات على الأرقام لا على الرموز.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-02-representation-p03",
+   "kicker": "معنى التمثيل",
+   "kicker_en": "Meaning",
+   "title": "التمثيل ليس الشيء",
+   "title_en": "Not the thing",
+   "items": [
+    "السلسلة لا تحمل معناها",
+    "والمعنى اتفاق على فكّها",
+    "وتمثيلان قد يمثّلان الشيء نفسه"
+   ],
+   "narration": "التمثيل ليس الشيء: السلسلة لا تحمل معناها، والمعنى اتفاق على طريقة فكّها. ولهذا يمكن أن يمثّل تمثيلان مختلفان الشيء نفسه، وأن يمثّل الشيء نفسه تمثيلان يُقرآن بطريقتين، وهذا مصدر أخطاء حقيقية.",
+   "duration": 19.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-02-representation-p04",
+   "kicker": "خارج الأعداد",
+   "kicker_en": "Beyond numbers",
+   "title": "الأزواج والقوائم",
+   "title_en": "Pairs and lists",
+   "items": [
+    "زوج من سلسلتين",
+    "يُرمَّز في سلسلة واحدة",
+    "فتُبنى الكائنات كلها"
+   ],
+   "narration": "خارج الأعداد الطبيعية نحتاج تمثيل الأزواج والقوائم: زوج من سلسلتين يُرمَّز في سلسلة واحدة، وبه تُبنى القوائم والأشجار والكائنات كلها. وهذه الخطوة هي ما يجعل الحوسبة ممكنة على أي شيء لا على الأعداد وحدها.",
+   "duration": 21.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-02-representation-p05",
+   "kicker": "الأعداد الصحيحة",
+   "kicker_en": "Integers",
+   "title": "إشارة وسالب",
+   "title_en": "Signs",
+   "items": [
+    "إشارة منفصلة",
+    "أو مكمّل ثانٍ",
+    "والاختيار يغيّر العمليات"
+   ],
+   "narration": "تمثيل الأعداد الصحيحة يحتاج قرارًا في الإشارة: إشارة منفصلة، أو مكمّل ثانٍ يجعل الطرح جمعًا. والاختيار ليس تفصيلًا، لأنّه يغيّر شكل العمليات وسرعتها وحدود القيم.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-02-representation-p06",
+   "kicker": "النسبية",
+   "kicker_en": "Rationals",
+   "title": "زوج من الأعداد",
+   "title_en": "A pair",
+   "items": [
+    "البسط والمقام",
+    "والاختصار جزء من التمثيل",
+    "والمساواة تحتاج قرارًا"
+   ],
+   "narration": "الأعداد النسبية تُرمَّز بزوج من الأعداد: بسط ومقام. ويظهر عندها سؤال جديد: هل الزوجان المتكافئان متمثّلان تمثيلًا واحدًا أم اثنين؟ والاختصار جزء من التمثيل، والمساواة تحتاج قرارًا صريحًا.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-02-representation-p07",
+   "kicker": "الحقيقية",
+   "kicker_en": "Reals",
+   "title": "سلاسل لا تنتهي",
+   "title_en": "Endless strings",
+   "items": [
+    "تمثيل عشري لا ينتهي",
+    "والتقريب ضرورة",
+    "ولا تمثيل كامل في الحاسوب"
+   ],
+   "narration": "الأعداد الحقيقية تُرمَّز بسلاسل لا تنتهي، وهذا يضع حدًّا: لا يمكن تخزين سلسلة لا تنتهي، فالتقريب ضرورة لا اختيار. وكل حساب حقيقي في الحاسوب حساب على تقريب، وهذا ما يجب أن يعرفه من يكتب برنامجًا عدديًّا.",
+   "duration": 22.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-02-representation-p08",
+   "kicker": "العدّ",
+   "kicker_en": "Countability",
+   "title": "السلاسل معدودة والأعداد لا",
+   "title_en": "Strings yes, reals no",
+   "items": [
+    "مجموعة السلاسل قابلة للعدّ",
+    "ومجموعة الدوال غير قابلة",
+    "فبعض الدوال لا برنامج لها"
+   ],
+   "narration": "لأنّ السلاسل قابلة للعدّ والأعداد الحقيقية غير قابلة، تصير هناك دوال من الأعداد إلى الأعداد لا يمكن تمثيلها بسلسلة. وهذه النتيجة الصغيرة في الفصل هي بذرة ما سيصير لاحقًا حدًّا على ما يمكن للحاسوب أن يحسبه.",
+   "duration": 22.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-02-representation-p09",
+   "kicker": "الدوال المنطقية",
+   "kicker_en": "Boolean functions",
+   "title": "نتيجة تُبنى عليها",
+   "title_en": "A corollary",
+   "items": [
+    "دوال من بتّات إلى بتّ",
+    "وأكثرها لا يُحسب ببرنامج صغير",
+    "والبعض يُحسب"
+   ],
+   "narration": "نتيجة الفصل أنّ الدوال المنطقية غير قابلة للعدّ، فمعظم الدوال من بتّات إلى بتّ لا يمكن أن يُحسب ببرنامج صغير. ومع ذلك تُحسب دوال كثيرة، وهذا الفرق بين الممكن والغالب هو موضوع الكتاب كلّه.",
+   "duration": 21.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-02-representation-p10",
+   "kicker": "لماذا يبدأ الكتاب هنا",
+   "kicker_en": "Why start here",
+   "title": "قبل أن نحسب يجب أن نمثّل",
+   "title_en": "Represent first",
+   "items": [
+    "الحساب على تمثيل",
+    "والتمثيل يحدّد الممكن",
+    "وما لا يُرمَّز لا يُحسب"
+   ],
+   "narration": "الكتاب يبدأ هنا لأنّ الحساب يقع على تمثيل: ما لا يُرمَّز بسلسلة لا يمكن أن يُحسب. والتمثيل يحدّد ما هو ممكن قبل أن تُكتب أول خوارزمية، وهذا هو الدرس الذي يحمله الفصل إلى بقيّة الكتاب.",
+   "duration": 21.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "introtcs-lec-02-representation-p11",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تعريف الحوسبة",
+   "title_en": "Defining Computation",
+   "byline": "تعريف الحوسبة",
+   "url": "/book/introtcs/lec_03_computation/index/",
+   "note": "Introduction to Theoretical Computer Science — Boaz Barak (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+   "narration": "في الفصل القادم ننتقل إلى تعريف الحوسبة نفسها: ما الذي يجعل عمليةً ما حسابًا، وأي نموذج يصفها بدقّة.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

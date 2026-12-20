@@ -1,0 +1,137 @@
+{
+ "id": "introtcs/lec_08a_restricted_models",
+ "book": "introtcs",
+ "title": "Restricted computational models (نماذج الحوسبة المقيَّدة)",
+ "head_left": "Introduction to Theoretical Computer Science (مقدمة في علوم الحاسوب النظرية)",
+ "head_right": "Restricted computational models (نماذج الحوسبة المقيَّدة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/introtcs/lec_08a_restricted_models--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "introtcs-lec-08a-restricted-models-p01",
+   "kicker": "لماذا التقييد",
+   "kicker_en": "Why restrict",
+   "title": "نموذج أضعف لأغراض",
+   "title_en": "Weaker on purpose",
+   "items": [
+    "النموذج الكامل صعب التحليل",
+    "والتقييد يجعله قابلًا للفهم",
+    "ويصف لغات حقيقية"
+   ],
+   "narration": "التقييد هنا مقصود: النموذج الكامل صعب التحليل، وتقييده يجعله قابلًا للفهم ويصف لغات حقيقية. وهذا هو المنطق نفسه الذي جعل الآلة الذاتية المحدودة مفيدة قبل ذلك.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-08a-restricted-models-p02",
+   "kicker": "اكتمال تورينج",
+   "kicker_en": "Turing completeness",
+   "title": "حين يصير الكمال خللًا",
+   "title_en": "When power is a bug",
+   "items": [
+    "لغة تكفي لكل حساب",
+    "فلا يمكن تقرير كل شيء عنها",
+    "ولهذا تُقيَّد اللغات"
+   ],
+   "narration": "اكتمال تورينج يعني أنّ اللغة تكفي لكل حساب، وهذا يبدو مكسبًا حتى تريد أن تُحلّل برامجها آليًّا: فبما أنّها كاملة لا يمكن تقرير كل شيء عنها. ولهذا تُقيَّد لغات التهيئة والأسئلة لتبقى قابلة للتحليل.",
+   "duration": 21.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-08a-restricted-models-p03",
+   "kicker": "قواعد خالية من السياق",
+   "kicker_en": "Context-free grammars",
+   "title": "قواعد تُولّد لغة",
+   "title_en": "Rules generate",
+   "items": [
+    "رموز وقواعد إنتاج",
+    "تُشتق منها السلاسل",
+    "فتوصف لغات البرمجة"
+   ],
+   "narration": "القواعد الخالية من السياق تصف اللغة بقواعد إنتاج: من رمز تُشتق سلاسل. وبهذه القواعد تُوصف لغات البرمجة نفسها، لأنّ تركيب اللغة يُكتب بقواعد لا بآلة.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-08a-restricted-models-p04",
+   "kicker": "قوّتها",
+   "kicker_en": "Their power",
+   "title": "أقوى من الآلة وأضعف من الكمال",
+   "title_en": "Between",
+   "items": [
+    "تتجاوز الذاكرة المحدودة",
+    "ولا تبلغ الكمال",
+    "فتُحلّل بسهولة"
+   ],
+   "narration": "قوة هذه القواعد بين الاثنين: تتجاوز الآلة ذات الذاكرة المحدودة، ولا تبلغ اكتمال تورينج. ولهذا تُحلَّل بسهولة، وهذا سبب استعمالها في لغات البرمجة وأدوات التحليل.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-08a-restricted-models-p05",
+   "kicker": "أمثلة",
+   "kicker_en": "Examples",
+   "title": "لغات تُقرأ بقواعد",
+   "title_en": "Languages by rules",
+   "items": [
+    "الأقواس المتوازنة",
+    "وتعبيرات حسابية",
+    "ولغات كاملة"
+   ],
+   "narration": "الأمثلة تبدأ بالأقواس المتوازنة ثم التعبيرات الحسابية ثم لغات كاملة. والانتقال من مثال صغير إلى لغة كاملة يُظهر أنّ القواعد أداة عملية لا نموذجًا للتدريس.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-08a-restricted-models-p06",
+   "kicker": "الحدّ",
+   "kicker_en": "The limit",
+   "title": "ما لا تُعبّر عنه",
+   "title_en": "What they miss",
+   "items": [
+    "تطابق الاسم مع تعريفه",
+    "ونوع المتغيّر",
+    "فبعض القيود خارج القواعد"
+   ],
+   "narration": "القواعد لا تُعبّر عن كل شيء: تطابق الاسم مع تعريفه، وصحّة النوع، وقيود أخرى تحتاج تحليلًا بعد التحليل النحوي. وبهذا يُفهم لماذا يتكوّن المترجم من مراحل لا من قاعدة واحدة.",
+   "duration": 18.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "introtcs-lec-08a-restricted-models-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "هل كل مبرهنة قابلة للإثبات؟",
+   "title_en": "Is every theorem provable?",
+   "byline": "هل كل مبرهنة قابلة للإثبات؟",
+   "url": "/book/introtcs/lec_09_godel/index/",
+   "note": "Introduction to Theoretical Computer Science — Boaz Barak (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+   "narration": "في الفصل القادم ننتقل إلى سؤال البرهان: هل كل مبرهنة قابلة للإثبات، وما يقوله غودل بلغة الحساب.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

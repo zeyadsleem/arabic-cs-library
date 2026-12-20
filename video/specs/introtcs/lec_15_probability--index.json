@@ -1,0 +1,201 @@
+{
+ "id": "introtcs/lec_15_probability",
+ "book": "introtcs",
+ "title": "Probability theory 101 (نظرية الاحتمالات 101)",
+ "head_left": "Introduction to Theoretical Computer Science (مقدمة في علوم الحاسوب النظرية)",
+ "head_right": "Probability theory 101 (نظرية الاحتمالات 101)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/introtcs/lec_15_probability--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "introtcs-lec-15-probability-p01",
+   "kicker": "العملة",
+   "kicker_en": "Coins",
+   "title": "العشوائية أداة",
+   "title_en": "Randomness as a tool",
+   "items": [
+    "عملة تُرمى",
+    "وحدث له احتمال",
+    "فالاحتمال لغة"
+   ],
+   "narration": "يبدأ الفصل بالعملة: رمي عملة يعطي حدثًا له احتمال، والاحتمال يصير لغة تُصاغ بها الخوارزميات العشوائية. وكل ما بعده في هذا الجزء يُبنى على هذه اللغة.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-15-probability-p02",
+   "kicker": "المتغيّرات",
+   "kicker_en": "Random variables",
+   "title": "قيمة تعتمد على الصدفة",
+   "title_en": "A value by chance",
+   "items": [
+    "متغيّر يأخذ قيمًا",
+    "لكل قيمة احتمال",
+    "والتوزيع يصفه"
+   ],
+   "narration": "المتغيّر العشوائي قيمة تعتمد على نتيجة عشوائية، ولكل قيمة احتمال، والتوزيع يصف المجموعة كلها. وبهذا يمكن أن يُقال عن برنامج عشوائي إنّه يعطي نتيجة معيّنة باحتمال معروف.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-15-probability-p03",
+   "kicker": "السلاسل",
+   "kicker_en": "Strings",
+   "title": "توزيع على مداخل",
+   "title_en": "A distribution of inputs",
+   "items": [
+    "مدخل عشوائي",
+    "لكل سلسلة وزن",
+    "والمجموع واحد"
+   ],
+   "narration": "التوزيعات على السلاسل تعطي لكل مدخل وزنًا، والمجموع واحد. وبهذا يمكن أن يُقال إنّ مدخلًا عشوائيًّا من توزيع معيّن يجعل البرنامج ينجح باحتمال معيّن، وهذا ما يُبرهن عليه.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-15-probability-p04",
+   "kicker": "الاستقلال",
+   "kicker_en": "Independence",
+   "title": "حدثان لا يؤثّر أحدهما",
+   "title_en": "No influence",
+   "items": [
+    "الاحتمال المشترك حاصل الضرب",
+    "فلا معلومة تنتقل",
+    "وهذا شرط في البراهين"
+   ],
+   "narration": "الاستقلال يعني أنّ احتمال الحدثين معًا حاصل ضرب احتمالهما، فلا معلومة تنتقل بينهما. وهو شرط يتكرّر في البراهين، لأنّ كثيرًا من الحجج تتوقّف عليه صراحةً.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-15-probability-p05",
+   "kicker": "التركيز",
+   "kicker_en": "Concentration",
+   "title": "القيم تتجمّع حول المتوسّط",
+   "title_en": "Around the mean",
+   "items": [
+    "التجارب المستقلّة تتجمّع",
+    "وحدود تُقدّر البعد",
+    "فتُستعمل في التقدير"
+   ],
+   "narration": "التركيز يعني أنّ مجموع تجارب مستقلّة يتجمّع حول متوسّطه، وحدود الذيل تُقدّر احتمال أن يبتعد. وبهذه الحدود تُبرهن الخوارزميات العشوائية أنّ خطأها نادر بلا تجربة.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-15-probability-p06",
+   "kicker": "تشيبسيف",
+   "kicker_en": "Chebyshev",
+   "title": "حدّ لا يحتاج توزيعًا",
+   "title_en": "No distribution needed",
+   "items": [
+    "التباين يكفي",
+    "فالحدّ عامّ",
+    "ولهذا يُستعمل كثيرًا"
+   ],
+   "narration": "عدم مساواة تشيبسيف تعطي حدًّا لا يحتاج معرفة التوزيع، بل التباين وحده. وعموميّتها سبب استعمالها الكثير، لأنّها تعمل على أي توزيع بلا افتراض إضافي.",
+   "duration": 15.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-15-probability-p07",
+   "kicker": "حدود أخرى",
+   "kicker_en": "Other bounds",
+   "title": "حدود أقوى بافتراضات",
+   "title_en": "Stronger with assumptions",
+   "items": [
+    "حدود أسّية عند الاستقلال",
+    "وأضعف عند غيابه",
+    "والاختيار بحسب ما تعرفه"
+   ],
+   "narration": "هناك حدود أقوى مثل الحدود الأسّية، لكنّها تحتاج افتراضات أقوى عن الاستقلال. والاختيار بينها بحسب ما تعرفه عن المتغيّرات، وهذا نوع من القرار يتكرّر في الفصل التالي.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-15-probability-p08",
+   "kicker": "الاحتمال الشرطي",
+   "kicker_en": "Conditional",
+   "title": "معلومة تغيّر التقدير",
+   "title_en": "Information changes it",
+   "items": [
+    "احتمال بشرط حدث",
+    "وقاعدة تُحسب بها",
+    "وأساس في التشفير"
+   ],
+   "narration": "الاحتمال الشرطي هو احتمال حدث بشرط وقوع آخر، وله قاعدة تُحسب بها. وهو أساس تعريف الأمان في التشفير، لأنّ السؤال هناك عمّا يعرفه الخصم بعد أن يرى النصّ المشفّر.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-15-probability-p09",
+   "kicker": "التوقّع",
+   "kicker_en": "Expectation",
+   "title": "متوسّط يُحسب خطًّا",
+   "title_en": "Linear",
+   "items": [
+    "متوسّط المتغيّر",
+    "وخطّية التوقّع",
+    "فتُبسّط الحسابات"
+   ],
+   "narration": "التوقّع هو متوسّط المتغيّر، وخطّيته تجعل حساب متوسّط مجموع مساويًا لمجموع المتوسّطات بلا استقلال. وهذه الخطّية أداة تُبسّط حسابات تبدو مستحيلة.",
+   "duration": 14,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-15-probability-p10",
+   "kicker": "لماذا في هذا الكتاب",
+   "kicker_en": "Why here",
+   "title": "لأنّ الحساب يستعملها",
+   "title_en": "Computing uses it",
+   "items": [
+    "خوارزميات عشوائية",
+    "وتشفير",
+    "وتقدير أخطاء"
+   ],
+   "narration": "الاحتمال في هذا الكتاب ليس رياضيات زائدة: الخوارزميات العشوائية والتشفير وتقدير الأخطاء كلها تحتاجه. ومن يقرأ الفصل بلا استعماله يجد الفصول التالية لغة بلا معجم.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "introtcs-lec-15-probability-p11",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الحساب الاحتمالي",
+   "title_en": "Probabilistic computation",
+   "byline": "الحساب الاحتمالي",
+   "url": "/book/introtcs/lec_16_randomized_alg/index/",
+   "note": "Introduction to Theoretical Computer Science — Boaz Barak (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+   "narration": "في الفصل القادم ننتقل إلى الحساب الاحتمالي: كيف تُستعمل العشوائية في خوارزميات تعطي نتائج جيّدة باحتمال عالٍ.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

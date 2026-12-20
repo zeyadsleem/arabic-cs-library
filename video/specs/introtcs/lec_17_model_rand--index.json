@@ -1,0 +1,137 @@
+{
+ "id": "introtcs/lec_17_model_rand",
+ "book": "introtcs",
+ "title": "Modeling randomized computation (نمذجة الحساب الاحتمالي)",
+ "head_left": "Introduction to Theoretical Computer Science (مقدمة في علوم الحاسوب النظرية)",
+ "head_right": "Modeling randomized computation (نمذجة الحساب الاحتمالي)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/introtcs/lec_17_model_rand--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "introtcs-lec-17-model-rand-p01",
+   "kicker": "النمذجة",
+   "kicker_en": "Modeling",
+   "title": "آلة ترمي عملة",
+   "title_en": "A machine with coins",
+   "items": [
+    "النموذج يُضيف عملة",
+    "والنتيجة تُقاس باحتمالها",
+    "فالنجاح رقم لا وعد"
+   ],
+   "narration": "نمذجة الحساب الاحتمالي تُضيف إلى النموذج عملة تُرمى في كل خطوة، والنتيجة تُقاس باحتمالها. وبهذا يصير النجاح رقمًا يُعلن، لا وعدًا يُدّعى.",
+   "duration": 14,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-17-model-rand-p02",
+   "kicker": "القوة",
+   "kicker_en": "Power",
+   "title": "ماذا تكسب العشوائية",
+   "title_en": "What it buys",
+   "items": [
+    "خوارزميات أبسط",
+    "وكلفة أقلّ أحيانًا",
+    "ولا تُحلّ بها مسائل مستحيلة"
+   ],
+   "narration": "قوة العشوائية في التبسيط وتقليل الكلفة، لا في تجاوز الحدود: لا تُحلّ بها مسألة غير قابلة للحساب، ولا يُبرهن بها ما لا يُبرهن. وهذا التمييز يمنع المبالغة الشائعة في وصفها.",
+   "duration": 18.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-17-model-rand-p03",
+   "kicker": "إزالة العشوائية",
+   "kicker_en": "Derandomisation",
+   "title": "هل يمكن الاستغناء عنها",
+   "title_en": "Can we drop it",
+   "items": [
+    "السؤال: هل الحتمي يكفي",
+    "ولا جواب عامّ",
+    "فالسؤال مفتوح"
+   ],
+   "narration": "السؤال الذي يفتحه الفصل: هل يمكن الاستغناء عن العشوائية بلا خسارة تُذكر؟ ولا جواب عامّ معروف، فالسؤال مفتوح، وهذا ما يجعله في قلب النظرية لا في هامشها.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-17-model-rand-p04",
+   "kicker": "المولّدات",
+   "kicker_en": "Pseudorandom",
+   "title": "عشوائي يشبه العشوائي",
+   "title_en": "Looks random",
+   "items": [
+    "دالّة حتمية",
+    "تعطي سلاسل لا تُميَّز عن العشوائية",
+    "بجهد محدود"
+   ],
+   "narration": "المولّد شبه العشوائي دالّة حتمية تعطي سلاسل لا يمكن تمييزها عن العشوائية بجهد محدود. وهو الجواب العملي عن السؤال: تُستبدل العشوائية الحقيقية بعشوائية تكفي.",
+   "duration": 15.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-17-model-rand-p05",
+   "kicker": "من الوجود إلى البناء",
+   "kicker_en": "Existence to construction",
+   "title": "أن تعرف أنّها موجودة لا يكفي",
+   "title_en": "Knowing is not building",
+   "items": [
+    "برهان الوجود لا يعطي دالّة",
+    "والبناء يحتاج عملًا",
+    "والفرق عمليّ"
+   ],
+   "narration": "برهان الوجود يقول إنّ مولّدًا جيّدًا موجود، ولا يعطي دالّة تستطيع أن تستعملها. والانتقال من الوجود إلى الإنشاء عمل مستقلّ، وهذا فرق يتكرّر في الرياضيات التطبيقية كلّها.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-17-model-rand-p06",
+   "kicker": "الفائدة",
+   "kicker_en": "Usefulness",
+   "title": "ما يُبنى عليها",
+   "title_en": "What is built",
+   "items": [
+    "خوارزميات حتمية من عشوائية",
+    "وتشفير",
+    "وتقدير أخطاء"
+   ],
+   "narration": "فائدة المولّدات أنّها تحوّل خوارزمية عشوائية إلى حتمية بمفاتيح قصيرة، وتُبنى عليها أنظمة التشفير. وبهذا يعود السؤال النظري أداةً في كل ما سبق.",
+   "duration": 14.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "introtcs-lec-17-model-rand-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التشفير",
+   "title_en": "Cryptography",
+   "byline": "التشفير",
+   "url": "/book/introtcs/lec_19_cryptography/index/",
+   "note": "Introduction to Theoretical Computer Science — Boaz Barak (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+   "narration": "في الفصل القادم ننتقل إلى الحساب الكمّي: نموذج مختلف، وما يفعله بمسائل نظنّها صعبة.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

@@ -1,0 +1,169 @@
+{
+ "id": "introtcs/lec_11_running_time",
+ "book": "introtcs",
+ "title": "Modeling running time (نمذجة زمن التنفيذ)",
+ "head_left": "Introduction to Theoretical Computer Science (مقدمة في علوم الحاسوب النظرية)",
+ "head_right": "Modeling running time (نمذجة زمن التنفيذ)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/introtcs/lec_11_running_time--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "introtcs-lec-11-running-time-p01",
+   "kicker": "لماذا نمذجة",
+   "kicker_en": "Why model it",
+   "title": "زمن يُقاس على نموذج",
+   "title_en": "Time on a model",
+   "items": [
+    "الزمن الحقيقي يتغيّر بالجهاز",
+    "فنقيس الخطوات",
+    "على نموذج محدّد"
+   ],
+   "narration": "لقياس الزمن نحتاج نموذجًا: الزمن الحقيقي يتغيّر بالجهاز واللغة، فتُقاس الخطوات على نموذج محدّد. وبهذا يصير للزمن تعريف رياضي يمكن البرهنة عليه.",
+   "duration": 14,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-11-running-time-p02",
+   "kicker": "التعريف",
+   "kicker_en": "The definition",
+   "title": "عدد الخطوات",
+   "title_en": "Number of steps",
+   "items": [
+    "الدالّة زمنها دالّة في الطول",
+    "وأقصى عدد خطوات",
+    "على كل مدخل بالطول"
+   ],
+   "narration": "التعريف الرسمي لزمن التنفيذ: لكل طول مدخل، أقصى عدد خطوات تحتاجه الآلة على أي مدخل بذلك الطول. وبهذا يُقاس الزمن بالطول لا بالمدخل المعيّن، وهذا ما يجعل المقارنة ممكنة.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-11-running-time-p03",
+   "kicker": "متعدّد الحدود",
+   "kicker_en": "Polynomial",
+   "title": "الحدّ الذي يفصل",
+   "title_en": "The dividing line",
+   "items": [
+    "نموّ بحدود كثيرة الحدود",
+    "يُعدّ كفؤًا",
+    "وما فوقه لا"
+   ],
+   "narration": "الزمن متعدّد الحدود نموّ يبقى داخل حدود كثيرة الحدود، ويُعدّ كفوءًا في هذا الكتاب. والحدّ اختيار لا قانون طبيعي، لكنّه يثبت عبر النماذج والآلات، وهذا ما يجعله صالحًا للاستعمال.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-11-running-time-p04",
+   "kicker": "الأسّي",
+   "kicker_en": "Exponential",
+   "title": "ما لا يكبر معه شيء",
+   "title_en": "Nothing scales",
+   "items": [
+    "النموّ الأُسّي يتجاوز كل حجم",
+    "فلا يصلح عمليًّا",
+    "مهما تحسّن العتاد"
+   ],
+   "narration": "النموّ الأُسّي يتجاوز أي حجم مهما تحسّن العتاد: مضاعفة السرعة تُضيف خطوة واحدة إلى المدى. ولهذا كان الفرق بين الزمنين فرقًا في النوع لا في الدرجة.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-11-running-time-p05",
+   "kicker": "الآلة الشاملة",
+   "kicker_en": "Universal machine",
+   "title": "زمن المفسّر",
+   "title_en": "Interpreter time",
+   "items": [
+    "المفسّر يكلّف أكثر",
+    "بمعامل كثيرة الحدود",
+    "فالحدّ محفوظ"
+   ],
+   "narration": "الآلة الشاملة الموقوتة تبيّن أنّ المفسّر يكلّف أكثر من البرنامج الأصلي، لكن بمعامل كثيرة الحدود. ولهذا لا يتغيّر الحدّ بين الكفء وغير الكفء عند الانتقال بين النماذج.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-11-running-time-p06",
+   "kicker": "التدرّج الزمني",
+   "kicker_en": "Time hierarchy",
+   "title": "زمن أكثر يعني مسائل أكثر",
+   "title_en": "More time, more problems",
+   "items": [
+    "لكل حدّ مسائل خارجه",
+    "فالأقسام تتدرّج",
+    "ولا قسم يحتوي ما بعده"
+   ],
+   "narration": "نظرية التدرّج الزمني تقول إنّ زيادة الزمن تُضيف مسائل: لكل حدّ مسائل لا تُحلّ فيه. وبهذا لا ينهار التصنيف، ولا يكون قسم واحد كافيًا لكل شيء.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-11-running-time-p07",
+   "kicker": "غير المنتظم",
+   "kicker_en": "Non-uniform",
+   "title": "دائرة لكل طول",
+   "title_en": "A circuit per length",
+   "items": [
+    "النموذج يختلف بالطول",
+    "فلا آلة واحدة",
+    "والقوة تزيد"
+   ],
+   "narration": "الحساب غير المنتظم يسمح بدائرة مختلفة لكل طول مدخل، فلا توجد آلة واحدة. وبهذا تزيد القوة، لأنّ لكل طول تصميمه، وهذا ما يجعل المقارنة بين النموذجين موضوعًا دقيقًا.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-11-running-time-p08",
+   "kicker": "الغافلة",
+   "kicker_en": "Oblivious",
+   "title": "حركة لا تعتمد على المدخل",
+   "title_en": "Input-blind motion",
+   "items": [
+    "الموضع يتحدّد سلفًا",
+    "لا بالمدخل",
+    "فتُترجم إلى دائرة"
+   ],
+   "narration": "البرامج الغافلة هي التي لا يعتمد موضع قراءتها على المدخل، فتتحرّك بترتيب محدّد سلفًا. وبهذا تُترجم إلى دوائر، وهذا الجسر بين النموذج الزمني والنموذج المنتهي هو أداة البرهان في الفصل.",
+   "duration": 18.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "introtcs-lec-11-running-time-p09",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الاختزال في زمن متعدد الحدود",
+   "title_en": "Polynomial time reductions",
+   "byline": "الاختزال في زمن متعدد الحدود",
+   "url": "/book/introtcs/lec_12_NP/index/",
+   "note": "Introduction to Theoretical Computer Science — Boaz Barak (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+   "narration": "في الفصل القادم ننتقل إلى الاختزال في زمن متعدّد الحدود: كيف تنتقل الصعوبة بين المسائل.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

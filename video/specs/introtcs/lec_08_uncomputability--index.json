@@ -1,0 +1,185 @@
+{
+ "id": "introtcs/lec_08_uncomputability",
+ "book": "introtcs",
+ "title": "Universality and uncomputability (الشمولية وغياب قابلية الحساب)",
+ "head_left": "Introduction to Theoretical Computer Science (مقدمة في علوم الحاسوب النظرية)",
+ "head_right": "Universality and uncomputability (الشمولية وغياب قابلية الحساب)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/introtcs/lec_08_uncomputability--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "introtcs-lec-08-uncomputability-p01",
+   "kicker": "الشمولية",
+   "kicker_en": "Universality",
+   "title": "برنامج يقرأ برنامجًا",
+   "title_en": "A program reads a program",
+   "items": [
+    "مقيّم يقرأ التمثيل",
+    "وينفّذه",
+    "فآلة واحدة تشغّل الكل"
+   ],
+   "narration": "الشمولية تعني وجود برنامج واحد يقرأ تمثيل أي برنامج وينفّذه. وبهذا لا تحتاج الآلة إلى دائرة لكل مهمّة، بل دائرة واحدة تُعطى لها المهمّة كبيانات، وهذا ما بُني في الفصل السابق ويُستعمل هنا.",
+   "duration": 20.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-08-uncomputability-p02",
+   "kicker": "آثارها",
+   "kicker_en": "Implications",
+   "title": "ما تفتحه الشمولية",
+   "title_en": "What it opens",
+   "items": [
+    "برامج تُعالج برامج",
+    "ومفسّرات ومترجمات",
+    "وأدوات تحلّل الشيفرة"
+   ],
+   "narration": "آثار الشمولية عملية: برامج تعالج برامج، ومفسّرات ومترجمات، وأدوات تحلّل الشيفرة وتكشف أخطاءها. وكل ذلك ممكن لأنّ البرنامج صار بيانات، وهذا ما يفتح الباب للسؤال التالي.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-08-uncomputability-p03",
+   "kicker": "السؤال",
+   "kicker_en": "The question",
+   "title": "هل كل دالة قابلة للحساب",
+   "title_en": "Is everything computable",
+   "items": [
+    "الدوال أكثر من البرامج",
+    "والبرامج قابلة للعدّ",
+    "فلا بدّ من دوال لا تُحسب"
+   ],
+   "narration": "السؤال الذي يفتح الفصل: هل كل دالّة قابلة للحساب؟ الجواب لا، وحجّة العدّ بسيطة: البرامج قابلة للعدّ والدوالّ أكثر منها، فلا بدّ أن تبقى دوالّ بلا برنامج. والحجّة صحيحة لكنّها لا تعطي مثالًا، ولهذا يأتي مثال صريح.",
+   "duration": 23.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-08-uncomputability-p04",
+   "kicker": "مشكلة التوقّف",
+   "kicker_en": "Halting",
+   "title": "المثال الذي لا يُحسب",
+   "title_en": "The example",
+   "items": [
+    "هل تتوقّف آلة على مدخل",
+    "سؤال واضح",
+    "ولا برنامج يجيب عنه دائمًا"
+   ],
+   "narration": "مشكلة التوقّف هي السؤال: هل تتوقّف آلة معيّنة على مدخل معيّن؟ سؤال واضح ومحدّد، ومع ذلك لا يوجد برنامج يجيب عنه على كل الحالات، وهذا هو المثال الصريح على ما لا يُحسب.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-08-uncomputability-p05",
+   "kicker": "البرهان",
+   "kicker_en": "The proof",
+   "title": "الحجّة القطرية",
+   "title_en": "Diagonal",
+   "items": [
+    "افترض برنامجًا يجيب",
+    "وابنِ منه برنامجًا يناقضه",
+    "فالافتراض يستحيل"
+   ],
+   "narration": "البرهان بالحجّة القطرية: افترض برنامجًا يجيب عن التوقّف على كل الحالات، ثم ابنِ منه برنامجًا يسأل عنه ثم يفعل عكسه. فيتناقض البرنامج مع نفسه، والافتراض يستحيل، وهذا نمط يتكرّر في الكتاب.",
+   "duration": 19.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-08-uncomputability-p06",
+   "kicker": "الاختزال",
+   "kicker_en": "Reductions",
+   "title": "من مسألة إلى أخرى",
+   "title_en": "Problem to problem",
+   "items": [
+    "إن حُلّت واحدة حُلّت الأخرى",
+    "فالصعوبة تنتقل",
+    "والبرهان يصير نقلًا"
+   ],
+   "narration": "الاختزال يجعل مسألة تُترجم إلى أخرى: إن كان هناك حلّ للثانية فالأولى تُحلّ. فإذا عُرف أنّ الأولى لا تُحلّ، انتقل ذلك إلى الثانية، وبهذا تُبرهن مسائل كثيرة بلا برهان جديد.",
+   "duration": 18.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-08-uncomputability-p07",
+   "kicker": "مثال",
+   "kicker_en": "An example",
+   "title": "التوقّف على الصفر",
+   "title_en": "Halting on zero",
+   "items": [
+    "مسألة جديدة",
+    "تُختزل إليها الأولى",
+    "فلا تُحسب كذلك"
+   ],
+   "narration": "مثال التوقّف على الصفر مسألة تبدو مختلفة، وتُختزل إليها مشكلة التوقّف بتحويل بسيط. وبه تُعرف النتيجة بلا برهان قطرّي جديد، وهذا هو اقتصاد الاختزال.",
+   "duration": 15.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-08-uncomputability-p08",
+   "kicker": "نظرية رايس",
+   "kicker_en": "Rice's theorem",
+   "title": "كل خاصية غير تافهة",
+   "title_en": "Every non-trivial property",
+   "items": [
+    "لا يمكن أن يُقرَّر",
+    "من البرنامج وحده",
+    "أي خاصية غير تافهة لسلوكه"
+   ],
+   "narration": "نظرية رايس تعمّم النتيجة: أي خاصية غير تافهة لسلوك البرنامج لا يمكن أن تُقرَّر من شيفرته وحدها. وبهذا لا تبقى مسألة واحدة، بل عائلة كاملة، وهذا ما يجعل الحدّ عامًّا لا خاصًّا.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-08-uncomputability-p09",
+   "kicker": "ما يعنيه",
+   "kicker_en": "What it means",
+   "title": "أدوات تحلّل ما تستطيع",
+   "title_en": "Tools that stop short",
+   "items": [
+    "لا أداة تُقرّر كل شيء",
+    "فتُقرّر ما يمكن",
+    "وتصمت عمّا لا يمكن"
+   ],
+   "narration": "ما يعنيه كلّ هذا عمليًّا أنّ أدوات تحليل البرامج لا تستطيع أن تُقرّر كل شيء، فتُقرّر ما يمكن وتصمت عمّا لا يمكن. ومن يعرف الحدّ يبني أداة صادقة، ومن لا يعرفه يبني أداة تكذب بثقة.",
+   "duration": 21.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "introtcs-lec-08-uncomputability-p10",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "نماذج الحوسبة المقيَّدة",
+   "title_en": "Restricted computational models",
+   "byline": "نماذج الحوسبة المقيَّدة",
+   "url": "/book/introtcs/lec_08a_restricted_models/index/",
+   "note": "Introduction to Theoretical Computer Science — Boaz Barak (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+   "narration": "في الفصل القادم ننتقل إلى النماذج المقيَّدة: ما يحدث حين يُقيَّد النموذج، واكتمال تورينج بوصفه خللًا.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

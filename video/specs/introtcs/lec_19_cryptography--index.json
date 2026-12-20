@@ -1,0 +1,201 @@
+{
+ "id": "introtcs/lec_19_cryptography",
+ "book": "introtcs",
+ "title": "Cryptography (التشفير)",
+ "head_left": "Introduction to Theoretical Computer Science (مقدمة في علوم الحاسوب النظرية)",
+ "head_right": "Cryptography (التشفير)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/introtcs/lec_19_cryptography--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "introtcs-lec-19-cryptography-p01",
+   "kicker": "البداية",
+   "kicker_en": "The start",
+   "title": "شيفرة لا تُحلّ",
+   "title_en": "A code unbroken",
+   "items": [
+    "السؤال: هل يمكن إخفاء رسالة",
+    "عمّن يراها كلّها",
+    "وهذا ما يفعله التشفير"
+   ],
+   "narration": "يبدأ الفصل بسؤال واحد: هل يمكن أن تُخفي رسالة عمّن يرى كل ما يُرسَل؟ التشفير يفعل ذلك بتحويل النصّ إلى ما لا معنى له لمن لا يملك المفتاح، والسؤال النظري هو ما معنى أن يكون آمنًا.",
+   "duration": 22.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-19-cryptography-p02",
+   "kicker": "النظم الكلاسيكية",
+   "kicker_en": "Classical systems",
+   "title": "إزاحة وحروف",
+   "title_en": "Shifts",
+   "items": [
+    "تحويل بسيط للحروف",
+    "ومفتاح صغير",
+    "ويُكسر بالإحصاء"
+   ],
+   "narration": "النظم الكلاسيكية تحوّل الحروف بإزاحة أو جدول، ومفتاحها صغير. وهي تُكسر بلا معرفة المفتاح: إحصاء تكرار الحروف يكشف بنية اللغة، وهذا ما يجعلها مثالًا على نظام يبدو آمنًا وليس آمنًا.",
+   "duration": 18.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-19-cryptography-p03",
+   "kicker": "تعريف التشفير",
+   "kicker_en": "Defining encryption",
+   "title": "ثلاث دوال",
+   "title_en": "Three functions",
+   "items": [
+    "توليد مفتاح",
+    "وتشفير",
+    "وفكّ"
+   ],
+   "narration": "تعريف التشفير في الفصل ثلاث دوال: توليد مفتاح، وتشفير يأخذ مفتاحًا ورسالة ويعطي نصًّا، وفكّ يعيد الرسالة. وبهذا التعريف يصير الأمان خاصية تُدرس لا شعورًا يُدّعى.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-19-cryptography-p04",
+   "kicker": "تعريف الأمان",
+   "kicker_en": "Defining security",
+   "title": "لعبة بين خصمين",
+   "title_en": "A game",
+   "items": [
+    "الخصم يرى النصّ المشفّر",
+    "ويختار رسالتين",
+    "ويعجز عن التمييز"
+   ],
+   "narration": "أمان التشفير يُعرَّف بلعبة: الخصم يرى النصّ المشفّر ويختار رسالتين، فإن عجز عن التمييز بين تشفير أيّهما فالنظام آمن. وبهذه الصياغة يصير الأمان claimًا يمكن إثباته أو نقضه.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-19-cryptography-p05",
+   "kicker": "السرّية التامّة",
+   "kicker_en": "Perfect secrecy",
+   "title": "لا معلومة تُسرَّب",
+   "title_en": "No information",
+   "items": [
+    "النصّ المشفّر مستقلّ عن الرسالة",
+    "فلا يفضّل الخصم رسالة",
+    "والشرط: مفتاح بحجم الرسالة"
+   ],
+   "narration": "السرّية التامّة تعني أنّ النصّ المشفّر لا يحمل أي معلومة عن الرسالة: احتماله واحد أيًّا كانت. وهذا ممكن، لكن بشرط: مفتاح بحجم الرسالة على الأقلّ يُستعمل مرّة واحدة، وهذا هو الثمن.",
+   "duration": 19.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-19-cryptography-p06",
+   "kicker": "ساحة المعركة",
+   "kicker_en": "The battlefield",
+   "title": "مثال يوضّح الثمن",
+   "title_en": "The price",
+   "items": [
+    "مفتاح يُتلف بعد الاستعمال",
+    "فلا يُستعمل مرّتين",
+    "واستعماله مرّتين يهدم الأمان"
+   ],
+   "narration": "مثال ساحة المعركة يوضّح الثمن: المفتاح يُتلف بعد استعماله، ولا يُستعمل مرّتين. واستعماله مرّتين يهدم الأمان كلّه، لأنّ جمع النصّين يكشف علاقة بين الرسالتين، وهذا مثال صغير على خطأ يقع في الواقع.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-19-cryptography-p07",
+   "kicker": "بناء التشفير",
+   "kicker_en": "Constructing it",
+   "title": "مفتاح عشوائي كامل",
+   "title_en": "A full random key",
+   "items": [
+    "المفتاح عشوائي بحجم الرسالة",
+    "والجمع يجعل النصّ عشوائيًّا",
+    "والفكّ بالطرح"
+   ],
+   "narration": "بناء تشفير سرّي تمامًا بسيط: مفتاح عشوائي بحجم الرسالة، والنصّ المشفّر جمعهما، فتصير النتيجة عشوائية تمامًا لمن لا يملك المفتاح. والفكّ بالعملية المعاكسة، ولا شيء غير ذلك.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-19-cryptography-p08",
+   "kicker": "ضرورة الطول",
+   "kicker_en": "Long keys",
+   "title": "لا مفرّ من الثمن",
+   "title_en": "No way around",
+   "items": [
+    "مفتاح أقصر يسرّب معلومة",
+    "والبرهان في الفصل",
+    "فالسرّية التامّة مكلفة"
+   ],
+   "narration": "ضرورة المفاتيح الطويلة نتيجة مُبرهنة: مفتاح أقصر من الرسالة يسرّب معلومة، مهما كان التشفير ذكيًّا. ولهذا لا مفرّ من الثمن في السرّية التامّة، وهذا ما يدفع إلى تعريف أمان أضعف وأرخص.",
+   "duration": 19.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-19-cryptography-p09",
+   "kicker": "السرّية الحسابية",
+   "kicker_en": "Computational secrecy",
+   "title": "أمان مقابل جهد",
+   "title_en": "Security against effort",
+   "items": [
+    "الخصم محدود الحساب",
+    "فالأمان ضدّ من لا يستطيع",
+    "لا ضدّ من يملك وقتًا لا نهائيًّا"
+   ],
+   "narration": "السرّية الحسابية تُعرَّف ضدّ خصم محدود الحساب: النظام آمن إن لم يستطع التمييز بجهد معقول، لا إن كان التمييز مستحيلًا. وبهذا التعريف يصير التشفير ممكنًا بمفاتيح قصيرة، مقابل افتراض عن صعوبة مسألة.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-19-cryptography-p10",
+   "kicker": "المفتاح العام",
+   "kicker_en": "Public key",
+   "title": "مفتاحان لكل طرف",
+   "title_en": "Two keys",
+   "items": [
+    "مفتاح للتشفير يُنشر",
+    "ومفتاح للفكّ يُحفظ",
+    "فلا حاجة إلى لقاء سابق"
+   ],
+   "narration": "التشفير بالمفتاح العام يقلب الفكرة: مفتاح للتشفير يُنشر للجميع، ومفتاح للفكّ يُحفظ عند صاحبه. وبهذا يمكن أن يرسل أحدهم إلى من لم يلتقه قطّ، والمشكلة التي كانت مستحيلة صارت مسألة حساب.",
+   "duration": 19.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "introtcs-lec-19-cryptography-p11",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الحساب الكمّي",
+   "title_en": "Quantum computing",
+   "byline": "الحساب الكمّي",
+   "url": "/book/introtcs/lec_26_quantum_computing/index/",
+   "note": "Introduction to Theoretical Computer Science — Boaz Barak (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+   "narration": "في الفصل القادم ننتقل إلى الحساب الكمّي: نموذج مختلف للحساب، وما يفعله بمسائل كنّا نظنّها صعبة.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

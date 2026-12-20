@@ -1,0 +1,185 @@
+{
+ "id": "introtcs/lec_07_other_models",
+ "book": "introtcs",
+ "title": "Equivalent models of computation (نماذج حوسبة مكافئة)",
+ "head_left": "Introduction to Theoretical Computer Science (مقدمة في علوم الحاسوب النظرية)",
+ "head_right": "Equivalent models of computation (نماذج حوسبة مكافئة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/introtcs/lec_07_other_models--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "introtcs-lec-07-other-models-p01",
+   "kicker": "نماذج كثيرة",
+   "kicker_en": "Many models",
+   "title": "سؤال واحد وأشكال كثيرة",
+   "title_en": "One question",
+   "items": [
+    "آلات وأوتوماتا ولغات",
+    "كلها تقيس الشيء نفسه",
+    "فالتكافؤ هو النتيجة"
+   ],
+   "narration": "هذا الفصل يعرض نماذج حوسبة كثيرة، ويبيّن أنّها كلها تقيس الشيء نفسه: ما يمكن حسابه. والتكافؤ بينها هو النتيجة، وهو ما يجعل النظرية لا تعتمد على اختيار نموذج بعينه.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-07-other-models-p02",
+   "kicker": "آلة الذاكرة العشوائية",
+   "kicker_en": "RAM machines",
+   "title": "وصول مباشر",
+   "title_en": "Direct access",
+   "items": [
+    "ذاكرة معنونة",
+    "ووصول إلى أي موضع",
+    "فأقرب إلى الحاسوب الحقيقي"
+   ],
+   "narration": "آلة الذاكرة العشوائية تصل إلى أي موضع في ذاكرتها مباشرة بلا تحريك رأس، فهي أقرب إلى الحاسوب الحقيقي من آلة الشريط. والتكافؤ بينهما يعني أنّ الفرق في الشكل لا في القوة.",
+   "duration": 19.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-07-other-models-p03",
+   "kicker": "الوصول المفهرس",
+   "kicker_en": "Indexed access",
+   "title": "موضع يُحسب",
+   "title_en": "A computed address",
+   "items": [
+    "الموضع نفسه قيمة",
+    "فيُحسب من متغيّر",
+    "وهذا ما تحتاجه البرمجة"
+   ],
+   "narration": "الوصول المفهرس يعني أنّ الموضع في الذاكرة نفسه قيمة تُحسب من متغيّر. وبهذا تُكتب المصفوفات والحلقات على عناصرها، وهذا ما يجعل النموذج قادرًا على التعبير عمّا تكتبه فعلًا.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-07-other-models-p04",
+   "kicker": "المصفوفات",
+   "kicker_en": "Two dimensions",
+   "title": "بعد ثانٍ بلا نموذج جديد",
+   "title_en": "A second dimension",
+   "items": [
+    "المصفوفة ثنائية البعد",
+    "تُرمَّز في بعد واحد",
+    "بلا قوة إضافية"
+   ],
+   "narration": "المصفوفات ثنائية البعد يمكن ترميزها في بعد واحد بحساب بسيط، فتُضاف إلى النموذج بلا قوة إضافية. وهذا مثال على أنّ الراحة في الكتابة لا تُشترى بقوة جديدة إن كان الترميز ممكنًا.",
+   "duration": 19.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-07-other-models-p05",
+   "kicker": "تكافؤ تورينج",
+   "kicker_en": "Turing equivalence",
+   "title": "كل النماذج المعقولة سواء",
+   "title_en": "All reasonable models",
+   "items": [
+    "آلة الشريط وآلة الذاكرة",
+    "والبرامج والآلات الخلوية",
+    "تحسب الدوال نفسها"
+   ],
+   "narration": "تكافؤ تورينج هو النتيجة الكبرى: كل النماذج المعقولة تحسب الدوالّ نفسها. ولهذا يستطيع الكتاب أن ينتقل بينها بحرّية، وأن يقول إنّ ما يُبرهن على واحد منها يصحّ على الباقي.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-07-other-models-p06",
+   "kicker": "أفضل الحلين",
+   "kicker_en": "Best of both",
+   "title": "برهان هنا وتنفيذ هناك",
+   "title_en": "Prove here, run there",
+   "items": [
+    "نموذج للبرهان",
+    "ونموذج للتنفيذ",
+    "والتكافؤ يجيز الانتقال"
+   ],
+   "narration": "من التكافؤ يُستنتج أسلوب عملي: يُبرهن على النموذج الأبسط ويُنفَّذ على النموذج الأقرب إلى الحاسوب. وبهذا لا يُدفع ثمن التعقيد في البرهان ولا ثمن البساطة في التنفيذ.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-07-other-models-p07",
+   "kicker": "التجريدات",
+   "kicker_en": "Abstractions",
+   "title": "لماذا لا يهمّ التفصيل",
+   "title_en": "Why details do not matter",
+   "items": [
+    "التفصيل يُترجم",
+    "بكلفة معامل",
+    "فلا يغيّر النتيجة"
+   ],
+   "narration": "التجريدات تعمل لأنّ التفصيل يُترجم بكلفة معامل لا بتغيّر في النتيجة. وهذا ما يجعل الكتاب يكتب بالشيفرة الزائفة ويبقى دقيقًا، لأنّ ما يهمّ محفوظ في الترجمة.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-07-other-models-p08",
+   "kicker": "الأوتوماتا الخلوية",
+   "kicker_en": "Cellular automata",
+   "title": "حساب بقواعد محلية",
+   "title_en": "Local rules",
+   "items": [
+    "خلايا متجاورة",
+    "وقاعدة واحدة للجميع",
+    "فتنتج حسابًا كاملًا"
+   ],
+   "narration": "الأوتوماتا الخلوية تحسب بقواعد محلية: كل خلية ترى جيرانها وتتغيّر بقاعدة واحدة للجميع. وبرهان تكافؤها يعني أنّ الحساب ليس خاصًّا ببنية معيّنة، بل بخاصية في القواعد.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-07-other-models-p09",
+   "kicker": "الدوال على الدوال",
+   "kicker_en": "Functions on functions",
+   "title": "مستوى أعلى",
+   "title_en": "A higher level",
+   "items": [
+    "الدالّة تُمرَّر كقيمة",
+    "وتُعاد كقيمة",
+    "وهذا ما يفتح الشمولية"
+   ],
+   "narration": "تطبيق الدوال على الدوال يعني أن تُمرَّر دالّة كقيمة وتُعاد كقيمة. وهذا ما يفتح باب الشمولية والبرامج الكونية، لأنّه يسمح للبرنامج أن يتعامل مع البرامج كما يتعامل مع البيانات.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "introtcs-lec-07-other-models-p10",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الشمولية وغياب قابلية الحساب",
+   "title_en": "Universality and uncomputability",
+   "byline": "الشمولية وغياب قابلية الحساب",
+   "url": "/book/introtcs/lec_08_uncomputability/index/",
+   "note": "Introduction to Theoretical Computer Science — Boaz Barak (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+   "narration": "في الفصل القادم ننتقل إلى الشمولية وغياب القابلية للحساب: ما لا يمكن لآلة أن تحسبه أبدًا.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

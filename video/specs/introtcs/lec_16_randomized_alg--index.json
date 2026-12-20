@@ -1,0 +1,153 @@
+{
+ "id": "introtcs/lec_16_randomized_alg",
+ "book": "introtcs",
+ "title": "Probabilistic computation (الحساب الاحتمالي)",
+ "head_left": "Introduction to Theoretical Computer Science (مقدمة في علوم الحاسوب النظرية)",
+ "head_right": "Probabilistic computation (الحساب الاحتمالي)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/introtcs/lec_16_randomized_alg--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "introtcs-lec-16-randomized-alg-p01",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "خوارزمية ترمي عملة",
+   "title_en": "A coin-tossing algorithm",
+   "items": [
+    "قرارات عشوائية",
+    "ونتيجة صحيحة باحتمال",
+    "لا دائمًا"
+   ],
+   "narration": "الخوارزمية العشوائية تتّخذ قرارات بلا معرفة مسبقة، ونتيجتها صحيحة باحتمال لا دائمًا. وهذا تنازل يبدو خطيرًا حتى يُرى أنّ الاحتمال يمكن أن يكون قريبًا من الواحد.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-16-randomized-alg-p02",
+   "kicker": "القطع الأقصى",
+   "kicker_en": "Max cut",
+   "title": "تقدير بسيط",
+   "title_en": "A simple estimate",
+   "items": [
+    "كل عقدة تُوضع عشوائيًّا",
+    "والتوقّع يُحسب",
+    "فالنتيجة جيّدة في المعدّل"
+   ],
+   "narration": "مثال القطع الأقصى: تُوضع كل عقدة في جانب عشوائيًّا، فيُحسب التوقّع فيظهر أنّ النتيجة جيّدة في المعدّل. والحساب قصير، والنتيجة تُقنع، وهذا أوّل مثال على قوّة العشوائية.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-16-randomized-alg-p03",
+   "kicker": "تكبير النجاح",
+   "kicker_en": "Amplification",
+   "title": "تكرار ثم أغلبية",
+   "title_en": "Repeat, then vote",
+   "items": [
+    "الخوارزمية تُكرَّر",
+    "والأغلبية تُختار",
+    "فيصغر احتمال الخطأ أسّيًّا"
+   ],
+   "narration": "تكبير النجاح يعمل بالتكرار: تُشغَّل الخوارزمية مرّات، وتُختار الأغلبية، فيصغر احتمال الخطأ أسّيًّا في عدد المرّات. وبه يتحوّل احتمال ضعيف إلى احتمال لا يُذكر.",
+   "duration": 15.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-16-randomized-alg-p04",
+   "kicker": "من الجهتين",
+   "kicker_en": "Two-sided",
+   "title": "خطأ في الحالتين",
+   "title_en": "Either way",
+   "items": [
+    "قد تخطئ في نعم وقد تخطئ في لا",
+    "والتكبير يحتاج حذرًا",
+    "لأنّ الأخطاء لا تتوزّع بالتساوي"
+   ],
+   "narration": "التكبير من الجهتين يحتاج حذرًا أكبر، لأنّ الخوارزمية قد تخطئ في الحالتين ولا تتوزّع الأخطاء بالتساوي. ولهذا تُصمَّم الخوارزمية أوّلًا لتخطئ في جهة واحدة، ثم يُكبَّر النجاح.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-16-randomized-alg-p05",
+   "kicker": "المعنى",
+   "kicker_en": "What it means",
+   "title": "الاحتمال جزء من التعريف",
+   "title_en": "Part of the definition",
+   "items": [
+    "الخوارزمية لا تُوصف بدقّة بلا احتمالها",
+    "ولا بلا عدد خطواتها",
+    "والاثنان يُعلنان"
+   ],
+   "narration": "معنى هذا أنّ الخوارزمية العشوائية لا تُوصف بدقّة بلا احتمال خطئها وبلا عدد خطواتها، والاثنان يُعلنان. ومن يعطي خوارزمية عشوائية بلا هذين الرقمين لم يعطِ شيئًا يُستعمل.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-16-randomized-alg-p06",
+   "kicker": "الإرضاء المنطقي",
+   "kicker_en": "SAT",
+   "title": "حلّ بالتعميم العشوائي",
+   "title_en": "By sampling",
+   "items": [
+    "إسناد عشوائي",
+    "وتحسين تدريجي",
+    "فيعمل في حالات كثيرة"
+   ],
+   "narration": "حلّ مسألة الإرضاء المنطقي بالتعميم العشوائي يبدأ بإسناد عشوائي ثم يُحسّنه تدريجيًّا. وهو لا يعمل دائمًا، لكنّه يعمل في حالات كثيرة، وهذا مثال على خوارزمية عملية لا تُبرهن صحّتها على كل مدخل.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-16-randomized-alg-p07",
+   "kicker": "المطابقة",
+   "kicker_en": "Matching",
+   "title": "مثال آخر",
+   "title_en": "Another",
+   "items": [
+    "مطابقة في رسم ثنائي",
+    "وخوارزمية عشوائية",
+    "تنافس الحتمية"
+   ],
+   "narration": "المطابقة الثنائية مثال آخر: خوارزمية عشوائية تنافس الحتمية في الكلفة. وبه يظهر أنّ العشوائية ليست حيلة للمسائل المستحيلة، بل أداة تُستعمل حتى حيث يوجد حلّ حتمي.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "introtcs-lec-16-randomized-alg-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "نمذجة الحساب الاحتمالي",
+   "title_en": "Modeling randomized computation",
+   "byline": "نمذجة الحساب الاحتمالي",
+   "url": "/book/introtcs/lec_17_model_rand/index/",
+   "note": "Introduction to Theoretical Computer Science — Boaz Barak (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+   "narration": "في الفصل القادم ننتقل إلى نمذجة الحساب الاحتمالي: كيف يُعرَّف الصفّ، وما معنى إزالة العشوائية.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

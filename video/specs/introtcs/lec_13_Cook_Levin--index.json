@@ -1,0 +1,201 @@
+{
+ "id": "introtcs/lec_13_Cook_Levin",
+ "book": "introtcs",
+ "title": "NP, NP completeness, and the Cook-Levin Theorem (صنف NP والاكتمال في NP ومبرهنة كوك-ليفن)",
+ "head_left": "Introduction to Theoretical Computer Science (مقدمة في علوم الحاسوب النظرية)",
+ "head_right": "NP, NP completeness, and the Cook-Levin Theorem (صنف NP والاكتمال في NP ومبرهنة كوك-ليفن)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/introtcs/lec_13_Cook_Levin--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "introtcs-lec-13-Cook-Levin-p01",
+   "kicker": "الصفّ",
+   "kicker_en": "The class",
+   "title": "تحقّق سريع من حلّ",
+   "title_en": "Fast checking",
+   "items": [
+    "المسألة في الصفّ إن كان الحلّ يُتحقّق بكفاءة",
+    "لا إن كان يُوجد بكفاءة",
+    "فالتعريف عن التحقّق"
+   ],
+   "narration": "الصفّ الذي يبدأ به الفصل يُعرَّف بالتحقّق لا بالإيجاد: المسألة فيه إن كان يمكن التحقّق من حلّ مقترح بكفاءة. ولا يُشترط أن يكون إيجاد الحلّ كفوءًا، وهذا هو الفرق الذي يبني عليه الكتاب.",
+   "duration": 20.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-13-Cook-Levin-p02",
+   "kicker": "أمثلة",
+   "kicker_en": "Examples",
+   "title": "ما يدخل الصفّ",
+   "title_en": "What belongs",
+   "items": [
+    "مجموع جزئي ومجموعة مستقلّة",
+    "وإرضاء منطقي",
+    "وكل ما يُتحقّق منه بسرعة"
+   ],
+   "narration": "أمثلة الصفّ كثيرة: مجموع جزئي، ومجموعة مستقلّة، وإرضاء منطقي. وكلها تشترك في أنّ الحلّ المقترح يُفحص بسرعة، ولهذا صارت عائلة لا قائمة مسائل متفرّقة.",
+   "duration": 15.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-13-Cook-Levin-p03",
+   "kicker": "حقائق أساسية",
+   "kicker_en": "Basic facts",
+   "title": "ما يعرفه الجميع",
+   "title_en": "What is known",
+   "items": [
+    "كل مسألة تُحلّ بكفاءة في الصفّ",
+    "والعكس سؤال مفتوح",
+    "وهذا هو السؤال الكبير"
+   ],
+   "narration": "من الحقائق أنّ كل مسألة تُحلّ بكفاءة تنتمي إلى الصفّ، لأنّ من يحلّ يستطيع أن يتحقّق. والعكس هو السؤال المفتوح: هل كل ما يُتحقّق منه بسرعة يُحلّ بسرعة؟",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-13-Cook-Levin-p04",
+   "kicker": "المعنى",
+   "kicker_en": "What it means",
+   "title": "صعوبة الإيجاد لا التحقّق",
+   "title_en": "Finding, not checking",
+   "items": [
+    "التحقّق عمل آلي بسيط",
+    "والإيجاد بحث في فضاء كبير",
+    "والفرق يبدو طبيعيًّا"
+   ],
+   "narration": "معنى الصفّ أنّ الصعوبة في الإيجاد لا في التحقّق: التحقّق عمل آلي بسيط، والإيجاد بحث في فضاء كبير. والفرق يبدو طبيعيًّا، لكنّ الرياضيات لم تُبرهن أنّه حقيقي، وهذا ما يجعل السؤال مفتوحًا.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-13-Cook-Levin-p05",
+   "kicker": "كوك-ليفين",
+   "kicker_en": "Cook-Levin",
+   "title": "مسألة تحتوي كل المسائل",
+   "title_en": "One contains all",
+   "items": [
+    "مسألة واحدة",
+    "كل مسألة في الصفّ تُختزل إليها",
+    "فإن حُلّت حُلّ الكل"
+   ],
+   "narration": "مبرهنة كوك-ليفين تعطي مسألة واحدة تُختزل إليها كل مسائل الصفّ. ومعناها العملي أنّ حلًّا سريعًا لهذه المسألة يعطي حلًّا سريعًا لكل ما في الصفّ، ولهذا صارت المسألة محور الاهتمام.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-13-Cook-Levin-p06",
+   "kicker": "مخطّط البرهان",
+   "kicker_en": "Proof outline",
+   "title": "كيف يُبرهن",
+   "title_en": "How it is proved",
+   "items": [
+    "مدخل يُترجم إلى صيغة",
+    "والصيغة قابلة للإرضاء",
+    "إن وفقط إن كان هناك حلّ"
+   ],
+   "narration": "مخطّط البرهان: يُترجم مدخل أي مسألة إلى صيغة منطقية بحيث تكون الصيغة قابلة للإرضاء إن وفقط إن كان للمدخل حلّ. والترجمة تُبنى من وصف الآلة المتحقّقة، وهذا هو جوهر الحجّة.",
+   "duration": 18.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-13-Cook-Levin-p07",
+   "kicker": "مسألة وسيطة",
+   "kicker_en": "An intermediate",
+   "title": "خطوة وسطى تسهّل",
+   "title_en": "A step between",
+   "items": [
+    "صيغة مقيّدة الشكل",
+    "تُختزل بعدها إلى الشكل المعتاد",
+    "فتُبنى الحجّة على طبقتين"
+   ],
+   "narration": "البرهان يمرّ بمسألة وسيطة مقيّدة الشكل، ثم يُختزل منها إلى الشكل المعتاد. والبناء على طبقتين يجعل الحجّة قابلة للقراءة، لأنّ كل طبقة تُبرهن وحدها.",
+   "duration": 15.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-13-Cook-Levin-p08",
+   "kicker": "الاختزال الثاني",
+   "kicker_en": "The second step",
+   "title": "من المقيّد إلى المعتاد",
+   "title_en": "Restricted to usual",
+   "items": [
+    "كل صيغة مقيّدة تُترجم",
+    "إلى صيغة بالشكل المعتاد",
+    "بلا تغيير في الجواب"
+   ],
+   "narration": "الخطوة الثانية تُترجم كل صيغة مقيّدة إلى صيغة بالشكل المعتاد بلا تغيير في الجواب. وبهذا تصل النتيجة إلى مسألة معروفة، ويصير الحدّ الذي بدأ نظريًّا مسألة يمكن أن تُكتب لها خوارزمية.",
+   "duration": 19.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-13-Cook-Levin-p09",
+   "kicker": "لماذا تهمّ",
+   "kicker_en": "Why it matters",
+   "title": "مسألة واحدة تكفي",
+   "title_en": "One is enough",
+   "items": [
+    "بدل إثبات لكل مسألة",
+    "إثبات واحد يُنقل",
+    "فالتراكم ممكن"
+   ],
+   "narration": "قيمة المبرهنة أنّها تُغني عن إثبات الصعوبة لكل مسألة: إثبات واحد لمسألة واحدة يُنقل إلى كل ما يُختزل إليها. وبهذا صار في هذا الباب تراكم لا تراكم حجج متفرّقة.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-13-Cook-Levin-p10",
+   "kicker": "الخلاصة",
+   "kicker_en": "Wrapping up",
+   "title": "خريطة الصعوبة",
+   "title_en": "A map",
+   "items": [
+    "الصفّ معرَّف",
+    "ومسألة كاملة فيه",
+    "والسؤال الكبير مفتوح"
+   ],
+   "narration": "خلاصة الفصل أنّ لدينا خريطة: صفّ معرَّف بدقّة، ومسألة كاملة فيه تُختزل إليها البقية، وسؤال كبير مفتوح. وهذه الخريطة هي ما يستعمله كل من يعمل في هذا الباب بعد ذلك.",
+   "duration": 18.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "introtcs-lec-13-Cook-Levin-p11",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "ماذا لو كان P=NP؟",
+   "title_en": "What if P equals NP?",
+   "byline": "ماذا لو كان P=NP؟",
+   "url": "/book/introtcs/lec_14_PvsNP/index/",
+   "note": "Introduction to Theoretical Computer Science — Boaz Barak (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+   "narration": "في الفصل القادم ننتقل إلى ما لو كانت المساواة صحيحة: البحث والحسم والتحسين والتعلّم والتشفير.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

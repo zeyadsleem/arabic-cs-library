@@ -1,0 +1,185 @@
+{
+ "id": "introtcs/lec_05_infinite",
+ "book": "introtcs",
+ "title": "Functions with Infinite domains, Automata, and Regular expressions (دوال ذات مداخل لا نهائية، وآلات ذاتية، وتعبيرات نمطية)",
+ "head_left": "Introduction to Theoretical Computer Science (مقدمة في علوم الحاسوب النظرية)",
+ "head_right": "Functions with Infinite domains, Automata, and Regular expressions (دوال ذات مداخل لا نهائية، وآلات ذاتية، وتعبيرات نمطية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/introtcs/lec_05_infinite--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "introtcs-lec-05-infinite-p01",
+   "kicker": "المدخل المتغيّر",
+   "kicker_en": "Unbounded input",
+   "title": "ما لا يسعه جدول",
+   "title_en": "Beyond a table",
+   "items": [
+    "الطول غير محدود",
+    "فلا يمكن جدول لكل حالة",
+    "والحلّ: برنامج لا جدول"
+   ],
+   "narration": "الدائرة تحسب على مدخل بطول ثابت، فإذا كان الطول غير محدود لم يبقَ جدول لكل حالة. والحلّ أن ننتقل من وصف النتيجة إلى وصف طريقة العمل: برنامج لا جدول.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-05-infinite-p02",
+   "kicker": "دوال بطول حرّ",
+   "kicker_en": "Varying lengths",
+   "title": "مداخل ومخارج مختلفة",
+   "title_en": "Different shapes",
+   "items": [
+    "المدخل سلسلة بأي طول",
+    "والمخرج كذلك",
+    "فالدالّة على سلاسل"
+   ],
+   "narration": "الدوال هنا تأخذ سلاسل بأي طول وتعطي سلاسل بأي طول، فلا يمكن أن تُوصف بجدول منته. ولهذا تُوصف بالخوارزمية التي تحسبها، وهذا هو التحوّل الذي يبدأ به الجزء الثاني من الكتاب.",
+   "duration": 19.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-05-infinite-p03",
+   "kicker": "اللغات الشكلية",
+   "kicker_en": "Formal languages",
+   "title": "مجموعة من السلاسل",
+   "title_en": "A set of strings",
+   "items": [
+    "اللغة مجموعة سلاسل",
+    "والسؤال: هل تنتمي سلسلة إليها",
+    "فالمسألة قرار"
+   ],
+   "narration": "اللغة الشكلية مجموعة من السلاسل، والسؤال هل تنتمي سلسلة معيّنة إليها. وبهذه الصياغة تتحوّل مسائل كثيرة إلى مسألة قرار واحدة، وهذا ما يجعل النظرية قابلة للتراكم.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-05-infinite-p04",
+   "kicker": "تقييد الدوال",
+   "kicker_en": "Restrictions",
+   "title": "من الدالّة إلى اللغة",
+   "title_en": "Function to language",
+   "items": [
+    "كل دالّة تعطي لغة",
+    "بترميز المدخل والمخرج",
+    "فالاثنان وجهان"
+   ],
+   "narration": "كل دالّة تعطي لغة إن رمّزنا الزوج المكوّن من المدخل والمخرج كسلسلة، وكل لغة تعطي دالّة قرار. وبهذا يصير الحديث عن الدوال واللغات حديثًا واحدًا، والكتاب يستعمل الصياغتين بحسب الملاءمة.",
+   "duration": 18.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-05-infinite-p05",
+   "kicker": "الآلة الذاتية",
+   "kicker_en": "Automata",
+   "title": "ذاكرة لا تُذكر",
+   "title_en": "Finite memory",
+   "items": [
+    "حالة داخلية محدودة",
+    "وقراءة حرفًا حرفًا",
+    "فلا ذاكرة تذكر الطول"
+   ],
+   "narration": "الآلة الذاتية المحدودة تقرأ السلسلة حرفًا حرفًا، ولها حالة داخلية من عدد محدود، ولا تستطيع أن تذكر طول ما قرأت. وبهذا القيد البسيط تصير الآلة نموذجًا للحساب الذي لا يحتاج ذاكرة.",
+   "duration": 19.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-05-infinite-p06",
+   "kicker": "أمثلة",
+   "kicker_en": "Examples",
+   "title": "ما تستطيع وما لا",
+   "title_en": "What it can do",
+   "items": [
+    "تعدّ حتى حدّ ثابت",
+    "ولا تقارن طولين",
+    "فالقيد يظهر في الأمثلة"
+   ],
+   "narration": "الآلة تستطيع أن تعدّ حتى حدّ ثابت، ولا تستطيع أن تقارن طولين أو تتذكّر ما كتبته. والقيد يظهر في الأمثلة الصغيرة قبل البرهان، وهذا هو الأسلوب الذي يتبعه الكتاب.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-05-infinite-p07",
+   "kicker": "التعبيرات النمطية",
+   "kicker_en": "Regular expressions",
+   "title": "وصف بدل آلة",
+   "title_en": "Describe, do not draw",
+   "items": [
+    "تركيب من اتحاد وتسلسل وتكرار",
+    "يصف اللغة نفسها",
+    "فالوصف والآلة متكافئان"
+   ],
+   "narration": "التعبيرات النمطية تصف اللغة بتركيب من اتحاد وتسلسل وتكرار، بدل رسم آلة. والاثنان متكافئان: لكل تعبير آلة، ولكل آلة تعبير، وهذا التكافؤ هو ما يجعل الوصفين أداة واحدة.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-05-infinite-p08",
+   "kicker": "الإغلاق",
+   "kicker_en": "Closure",
+   "title": "عمليات تُبقي اللغة",
+   "title_en": "Operations that stay",
+   "items": [
+    "الاتحاد والتقاطع والنفي",
+    "تُبقي اللغة منتظمة",
+    "فتُبنى لغات من لغات"
+   ],
+   "narration": "خواص الإغلاق تقول إنّ الاتحاد والتقاطع والنفي والتكرار تُبقي اللغة منتظمة. وبهذا تُبنى لغات كبيرة من لغات صغيرة، ويُبرهن على خواصّها بلا رسم آلة جديدة في كل مرّة.",
+   "duration": 17.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-05-infinite-p09",
+   "kicker": "الحدّ",
+   "kicker_en": "The limit",
+   "title": "حيث تتوقّف",
+   "title_en": "Where it stops",
+   "items": [
+    "لغات لا تُقرأ بذاكرة محدودة",
+    "كالسلاسل المتوازنة",
+    "فالخطوة التالية ذاكرة"
+   ],
+   "narration": "الآلة المحدودة تتوقّف عند لغات تحتاج ذاكرة لا حدّ لها، كالسلاسل المتوازنة أو مقارنة طولين. وهنا يظهر أنّ النموذج الذي بُني في هذا الفصل ليس كل الحساب، والخطوة التالية هي الذاكرة.",
+   "duration": 19.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "introtcs-lec-05-infinite-p10",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الحلقات وما لا نهاية",
+   "title_en": "Loops and infinity",
+   "byline": "الحلقات وما لا نهاية",
+   "url": "/book/introtcs/lec_06_loops/index/",
+   "note": "Introduction to Theoretical Computer Science — Boaz Barak (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+   "narration": "في الفصل القادم ننتقل إلى الحلقات وما لا نهاية: آلات تورينج، والدوال القابلة للحساب، والحلقات التي لا تنتهي.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

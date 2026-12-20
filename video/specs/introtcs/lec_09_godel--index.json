@@ -1,0 +1,169 @@
+{
+ "id": "introtcs/lec_09_godel",
+ "book": "introtcs",
+ "title": "Is every theorem provable? (هل كل مبرهنة قابلة للإثبات؟)",
+ "head_left": "Introduction to Theoretical Computer Science (مقدمة في علوم الحاسوب النظرية)",
+ "head_right": "Is every theorem provable (هل كل مبرهنة قابلة للإثبات)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/introtcs/lec_09_godel--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "introtcs-lec-09-godel-p01",
+   "kicker": "السؤال",
+   "kicker_en": "The question",
+   "title": "هل كل صحيح يُبرهن",
+   "title_en": "Is every truth provable",
+   "items": [
+    "مبرهنة صحيحة بلا برهان",
+    "احتمال قائم",
+    "والجواب سيغيّر الرياضيات"
+   ],
+   "narration": "السؤال صارخ: هل كل عبارة صحيحة قابلة للإثبات؟ إن كان الجواب لا، ففي الرياضيات حقائق لا يمكن الوصول إليها ببرهان، وهذا يغيّر معنى العمل الرياضي كلّه.",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-09-godel-p02",
+   "kicker": "أنظمة البرهنة",
+   "kicker_en": "Proof systems",
+   "title": "تعريف يجعل السؤال دقيقًا",
+   "title_en": "A precise question",
+   "items": [
+    "مجموعة قواعد",
+    "وتحقّق آلي من البرهان",
+    "فالسؤال يصير عن نظام"
+   ],
+   "narration": "قبل الجواب يُعرَّف نظام البرهنة: مجموعة قواعد، وتحقّق آلي من أنّ نصًّا ما برهان. وبهذا يصير السؤال دقيقًا: هل يوجد نظام يكفي لإثبات كل عبارة صحيحة؟",
+   "duration": 16.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-09-godel-p03",
+   "kicker": "العبارات العددية",
+   "kicker_en": "Integer statements",
+   "title": "لغة تُعبّر عن كثير",
+   "title_en": "An expressive language",
+   "items": [
+    "عبارات فيها كمّيات",
+    "على الأعداد الصحيحة",
+    "فتُصاغ بها مسائل كثيرة"
+   ],
+   "narration": "العبارات العددية المكمَّمة لغة فيها كمّيات على الأعداد الصحيحة، وتُصاغ بها مسائل كثيرة من الرياضيات ومن الحساب. واختيار هذه اللغة مقصود، لأنّها قوية بما يكفي وأبسط من كل الرياضيات.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-09-godel-p04",
+   "kicker": "ديوفانطية",
+   "kicker_en": "Diophantine",
+   "title": "معادلات بأعداد صحيحة",
+   "title_en": "Integer equations",
+   "items": [
+    "هل للمعادلة حلّ صحيح",
+    "سؤال قديم",
+    "ومبرهنة تربطه بالحساب"
+   ],
+   "narration": "المعادلات الديوفانطية تسأل هل للمعادلة حلّ بأعداد صحيحة. والسؤال قديم في الرياضيات، والمبرهنة التي تربطه بالحساب تجعل منه سؤالًا عن الحساب لا عن الأعداد وحدها.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-09-godel-p05",
+   "kicker": "مبرهنة MRDP",
+   "kicker_en": "MRDP",
+   "title": "كل عبارة معادلة",
+   "title_en": "Every statement an equation",
+   "items": [
+    "كل عبارة مكمَّمة",
+    "تُكافئ معادلة ديوفانطية",
+    "فاللغتان سواء"
+   ],
+   "narration": "مبرهنة MRDP تقول إنّ كل عبارة مكمَّمة تكافئ معادلة ديوفانطية. وبهذا تصير اللغتان واحدة، وتنتقل كل نتيجة عن إحداهما إلى الأخرى بلا ترجمة.",
+   "duration": 14.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-09-godel-p06",
+   "kicker": "الصعوبة",
+   "kicker_en": "Hardness",
+   "title": "ما ينتج عن ذلك",
+   "title_en": "What follows",
+   "items": [
+    "قرار العبارات غير ممكن",
+    "فالبرهان الآلي محدود",
+    "ونظرية غودل تُقرأ حسابيًّا"
+   ],
+   "narration": "من التكافؤ ينتج أنّ قرار العبارات العددية غير ممكن، فتصير البرهنة الآلية محدودة. وبهذا تُقرأ نظرية غودل بلغة الحساب لا بلغة المنطق وحده، وهذا ما يجعلها في كتاب عن الحوسبة.",
+   "duration": 18.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-09-godel-p07",
+   "kicker": "الحدّ",
+   "kicker_en": "The limit",
+   "title": "ما لا يبلغه أي نظام",
+   "title_en": "Beyond any system",
+   "items": [
+    "لكل نظام عبارات لا يقرّرها",
+    "والنظام لا يُثبت اكتماله",
+    "فالحدّ بنيوي"
+   ],
+   "narration": "الحدّ بنيوي لا تقني: لكل نظام برهنة عبارات لا يقرّرها، ولا يستطيع النظام أن يُثبت اكتماله بنفسه. ولهذا لا يُصلَح الحدّ بنظام أقوى، بل ينتقل مع القوة.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "introtcs-lec-09-godel-p08",
+   "kicker": "المعنى العملي",
+   "kicker_en": "Practically",
+   "title": "ما يعنيه لمن يبرمج",
+   "title_en": "For programmers",
+   "items": [
+    "لا مُبرهن آلي لكل شيء",
+    "فتُبنى أدوات تُثبت ما يمكن",
+    "ويعرف مستعملها الحدّ"
+   ],
+   "narration": "المعنى العملي أنّ مُبرهنًا آليًّا لكل شيء غير موجود، فتُبنى أدوات تُثبت ما يمكن وتصمت عمّا لا يمكن. ومن يعرف الحدّ يثق بالأداة في مداها، ومن لا يعرفه يثق بها في كل شيء.",
+   "duration": 20.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "introtcs-lec-09-godel-p09",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الحساب الكفؤ: مقدمة غير رسمية",
+   "title_en": "Efficient computation",
+   "byline": "الحساب الكفؤ: مقدمة غير رسمية",
+   "url": "/book/introtcs/lec_10_efficient_alg/index/",
+   "note": "Introduction to Theoretical Computer Science — Boaz Barak (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+   "narration": "في الفصل القادم ننتقل إلى الحساب الكفؤ: ما يجعل مسألة عمليّة، وأين تبدأ الصعوبة.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}
