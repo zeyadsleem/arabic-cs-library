@@ -1,0 +1,157 @@
+{
+  "id": "patterns-dev/vanilla--static-import",
+  "book": "patterns-dev",
+  "title": "Static Import (الاستيراد الساكن)",
+  "head_left": "Patterns.dev — Web Design Patterns (أنماط تصميم تطبيقات الويب)",
+  "head_right": "Web performance (الأداء في الويب)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "content/patterns-dev/vanilla--static-import.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "patterns-dev-static-import-p01",
+      "eyebrow": "أنماط الأداء",
+      "eyebrow_en": "Performance patterns",
+      "title": "الاستيراد الساكن",
+      "title_en": "Static Import",
+      "title_px": 118,
+      "byline": "Lydia Hallie & Addy Osmani",
+      "lede": "كل وحدة تستوردها بصيغة import الافتراضية تدخل حزمة التحميل الأولية. السطر الذي تكتبه في الأعلى يقرر ما يحمّله المستخدم قبل أن يرى شيئًا.",
+      "stats": [
+        {
+          "value": "import",
+          "label": "الصيغة الافتراضية"
+        },
+        {
+          "value": "bundle",
+          "label": "حيث تنتهي الوحدة"
+        },
+        {
+          "value": "1.5 MiB",
+          "label": "حزمة مثال الدردشة"
+        }
+      ],
+      "reveal_at": 2.2,
+      "narration": "نبدأ بأبسط سطر في الشيفرة وأثره في الحزمة: الاستيراد الساكن. الكلمة import تتيح لنا استيراد ما صدّرته وحدة أخرى، وبشكل افتراضي تُضاف كل وحدة نستوردها بهذه الصيغة إلى حزمة التحميل الأولية."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-static-import-p02",
+      "kicker": "مثال",
+      "kicker_en": "The example",
+      "title": "تطبيق دردشة صغير",
+      "title_en": "A small chat app",
+      "title_px": 90,
+      "item_px": 32,
+      "item_pad": 16,
+      "items": [
+        "Chat يستورد UserProfile و ChatList و ChatInput",
+        "ChatInput يستورد EmojiPicker",
+        "كل الاستيرادات من النوع الساكن"
+      ],
+      "reveal_at": 2.6,
+      "narration": "لنأخذ مثالًا من الصفحة: تطبيق دردشة فيه مكوّن Chat يستورد ثلاثة مكونات ساكنة، هي UserProfile و ChatList و ChatInput. وداخل ChatInput استيراد ساكن آخر لمكوّن EmojiPicker، كي يظهر منتقي الإيموجي حين يبدّل المستخدم حالة زر الإيموجي."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-static-import-p03",
+      "kicker": "النتيجة في البناء",
+      "kicker_en": "The build result",
+      "title": "حزمة واحدة كبيرة",
+      "title_en": "One large bundle",
+      "title_px": 88,
+      "item_px": 32,
+      "item_pad": 16,
+      "items": [
+        "الوحدات تُنفَّذ عند وصول المحرك إليها",
+        "Webpack يجمعها في main.bundle.js",
+        "الحجم في المثال 1.5 MiB"
+      ],
+      "reveal_at": 2.6,
+      "narration": "تُنفَّذ الوحدات فور وصول المحرك إلى السطر الذي استوردناها فيه، ويمكنك أن ترى ترتيب التحميل في وحدة التحكم. وبعد البناء يعرض Webpack النتيجة: ملف واحد اسمه main.bundle.js بحجم يقارب واحدًا وخمسة من عشرة ميغابايت في هذا المثال. والحجم الكبير يؤثر في زمن التحميل بحسب جهاز المستخدم واتصاله."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-static-import-p04",
+      "kicker": "الثمن",
+      "kicker_en": "The price",
+      "title": "الرسم ينتظر كل الوحدات",
+      "title_en": "Paint waits for every module",
+      "title_px": 88,
+      "item_px": 32,
+      "item_pad": 16,
+      "items": [
+        "App لا يعرض قبل تحميل الوحدات وتحليلها",
+        "بعض الوحدات تنتظر تفاعلًا",
+        "أو تنتظر موضعًا أدنى في الصفحة"
+      ],
+      "reveal_at": 2.6,
+      "narration": "قبل أن يعرض مكوّن App محتواه على الشاشة، عليه أن يحمّل كل الوحدات ويحللها. وهذا هو الثمن الحقيقي. لكننا لا نضطر دائمًا إلى استيراد كل شيء دفعة واحدة: بعض الوحدات لا تُعرض إلا بعد تفاعل، مثل EmojiPicker هنا، وبعضها يظهر في موضع أدنى في الصفحة."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-static-import-p05",
+      "kicker": "المخرج",
+      "kicker_en": "The way out",
+      "title": "استيراد عند الحاجة",
+      "title_en": "Import when needed",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "الاستيراد الديناميكي يؤجّل الوحدة",
+        "التحميل الكسول يتبع التفاعل",
+        "الحزمة الأولية تبقى أصغر"
+      ],
+      "reveal_at": 2.6,
+      "narration": "المخرج أن نستورد ديناميكيًا بعد أن يكون App قد عرض محتواه وأصبح المستخدم قادرًا على التفاعل. بهذا تبقى الحزمة الأولية أصغر، ويصل ما لا يحتاجه المستخدم فورًا في وقته."
+    },
+    {
+      "template": "takeaway",
+      "id": "patterns-dev-static-import-p06",
+      "eyebrow": "خلاصة الدرس",
+      "eyebrow_en": "What stays with you",
+      "title": "كل import قرار حجم",
+      "title_en": "Every import is a size decision",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "الصيغة الساكنة تدخل الحزمة الأولية",
+        "الاستيراد الديناميكي يؤجّل",
+        "اسأل: هل يحتاجها المستخدم الآن؟"
+      ],
+      "reveal_at": 2.2,
+      "narration": "الخلاصة أن كل سطر import قرار يتعلق بحجم ما يحمّله المستخدم أولًا. الصيغة الساكنة مناسبة لما تحتاجه الصفحة فورًا، والاستيراد الديناميكي لما ينتظر تفاعلًا أو موضعًا أدنى أو مسارًا آخر."
+    },
+    {
+      "id": "patterns-dev-vanilla--static-import-closing",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تحسين تحميل الأطراف الثالثة",
+      "title_en": "Optimize loading third-parties",
+      "title_px": 104,
+      "byline": "تحسين تحميل الأطراف الثالثة",
+      "url": "/book/patterns-dev/vanilla/third-party/",
+      "note": "Patterns.dev — Lydia Hallie & Addy Osmani (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+      "reveal_at": "auto",
+      "narration": "بعد شيفرتنا يأتي ما ليس تحت سيطرتنا: الموارد التي تأتي من نطاقات أخرى. الدرس التالي عن تحسين تحميل الأطراف الثالثة."
+    }
+  ]
+}

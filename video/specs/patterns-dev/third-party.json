@@ -1,0 +1,157 @@
+{
+  "id": "patterns-dev/vanilla--third-party",
+  "book": "patterns-dev",
+  "title": "Optimize loading third-parties (تحسين تحميل الأطراف الثالثة)",
+  "head_left": "Patterns.dev — Web Design Patterns (أنماط تصميم تطبيقات الويب)",
+  "head_right": "Web performance (الأداء في الويب)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "content/patterns-dev/vanilla--third-party.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "patterns-dev-third-party-p01",
+      "eyebrow": "أنماط الأداء",
+      "eyebrow_en": "Performance patterns",
+      "title": "تحسين تحميل الأطراف الثالثة",
+      "title_en": "Optimize loading third-parties",
+      "title_px": 118,
+      "byline": "Lydia Hallie & Addy Osmani",
+      "lede": "أكثر من أربعة وتسعين بالمئة من صفحات الويب تستخدم موارد من نطاقات أخرى. لا تملك شيفرتها، لكنك تملك متى تُحمَّل وكيف.",
+      "stats": [
+        {
+          "value": "94%",
+          "label": "من الصفحات تستخدم طرفًا ثالثًا"
+        },
+        {
+          "value": "async / defer",
+          "label": "تحميل لا يحجب"
+        },
+        {
+          "value": "preconnect",
+          "label": "اتصال مبكر"
+        }
+      ],
+      "reveal_at": 2.2,
+      "narration": "كل موقع حديث تقريبًا يعتمد على موارد من نطاقات أخرى: خرائط، وفيديو، وتحليلات، وإعلانات. هذه الموارد ليست تحت سيطرتك، لكن طريقة تحميلها تحت سيطرتك، وهذا موضوع الدرس."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-third-party-p02",
+      "kicker": "التعريف",
+      "kicker_en": "The definition",
+      "title": "ما يُعدّ طرفًا ثالثًا",
+      "title_en": "What counts as third party",
+      "title_px": 86,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "أي مورد على نطاق آخر يستهلكه موقعك",
+        "تضمينات الخرائط والفيديو والمحادثة",
+        "الإعلانات والتحليلات ومديرو الوسوم"
+      ],
+      "reveal_at": 2.6,
+      "narration": "أي مورد يقع على نطاق آخر ويستهلكه موقعك فهو مورد طرف ثالث. من الأمثلة المعتادة تضمينات الخرائط والفيديو ووسائل التواصل وخدمات المحادثة، والإعلانات، ومكونات التحليلات ومديرو الوسوم، وسكربتات اختبارات A/B، ومكتبات الأدوات المساعدة، وخدمات كشف الروبوتات مثل reCAPTCHA."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-third-party-p03",
+      "kicker": "لماذا يبطئ",
+      "kicker_en": "Why it slows you down",
+      "title": "أربعة أسباب",
+      "title_en": "Four causes",
+      "title_px": 86,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "رحلات ذهاب وإياب إلى نطاق آخر",
+        "JavaScript كثير أو وسائط غير محسّنة",
+        "سلوك غير متوقع وحجب للعرض"
+      ],
+      "reveal_at": 2.6,
+      "narration": "لكن هذه الموارد قد تبطئ الموقع. تسبب رحلات ذهاب وإياب إضافية إلى نطاق الطرف الثالث لكل مورد، وتستهلك كثيرًا من JavaScript أو وسائط ضخمة غير محسّنة، ولا يستطيع مالك الموقع التأثير في تنفيذها فقد يكون سلوكها غير متوقع، وقد تحجب عرض موارد حرجة أخرى وتؤثر في مؤشرات Web Vitals الأساسية."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-third-party-p04",
+      "kicker": "القياس أولًا",
+      "kicker_en": "Measure first",
+      "title": "اعرف أي سكربت يضرّك",
+      "title_en": "Find the script that hurts",
+      "title_px": 86,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "تدقيق Lighthouse لكود الطرف الثالث",
+        "مخطط Waterfall في WebPageTest",
+        "Bundlephobia لتكلفة الحزم"
+      ],
+      "reveal_at": 2.6,
+      "narration": "قبل التحسين، قِس. تساعد عمليات تدقيق Lighthouse في تحديد السكربتات البطيئة التي تحجب الخيط الرئيسي أو تستغرق وقتًا طويلًا في التنفيذ أو تحمّل شبكة كبيرة. ويستخدم مخطط شلال WebPageTest لمعرفة السكربتات التي تحجب غيرها، وتساعد مواقع مثل Bundlephobia في تقدير تكلفة إضافة حزمة إلى حزمك."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-third-party-p05",
+      "kicker": "التحسين",
+      "kicker_en": "The optimization",
+      "title": "استبدل أو رتّب التحميل",
+      "title_en": "Replace, or sequence the load",
+      "title_px": 84,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "استبدال أو إزالة ما لا يستحق ثمنه",
+        "async و defer لمنع الحجب",
+        "dns-prefetch و preconnect للمصادر الحرجة"
+      ],
+      "reveal_at": 2.6,
+      "narration": "بما أن كود الطرف الثالث ليس تحت سيطرتك، يبقى لك خياران: الاستبدال أو الإزالة إن لم تكن قيمته تستحق ثمنه في الأداء، وتحسين تسلسل التحميل. ومن أفضل الممارسات استخدام async أو defer لمنع السكربتات غير الحرجة من حجب بقية المحتوى، و dns-prefetch و preconnect لبدء الاتصال بمصادر الطرف الثالث مبكرًا."
+    },
+    {
+      "template": "takeaway",
+      "id": "patterns-dev-third-party-p06",
+      "eyebrow": "خلاصة الدرس",
+      "eyebrow_en": "What stays with you",
+      "title": "قِس، ثم أجّل",
+      "title_en": "Measure, then defer",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "الطرف الثالث ضرورة لها ثمن أداء",
+        "ابدأ بالقياس لا بالتخمين",
+        "أجّل غير الحرج وابدأ الاتصال مبكرًا"
+      ],
+      "reveal_at": 2.2,
+      "narration": "الخلاصة أن موارد الأطراف الثالثة غالبًا ضرورة، لكن ثمنها في الأداء يُدار. ابدأ بالقياس، وأزل ما لا يستحق، وأجّل ما ليس حرجًا عبر async أو defer، وابدأ اتصالك بالمصادر المهمة مبكرًا عبر تلميحات الموارد."
+    },
+    {
+      "id": "patterns-dev-vanilla--third-party-closing",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "إزالة الشيفرة الميتة",
+      "title_en": "Tree Shaking",
+      "title_px": 104,
+      "byline": "إزالة الشيفرة الميتة",
+      "url": "/book/patterns-dev/vanilla/tree-shaking/",
+      "note": "Patterns.dev — Lydia Hallie & Addy Osmani (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+      "reveal_at": "auto",
+      "narration": "يبقى سؤال عن شيفرة تحملها ولا تُستخدم. الدرس التالي عن إزالة الشيفرة الميتة، أو Tree Shaking."
+    }
+  ]
+}

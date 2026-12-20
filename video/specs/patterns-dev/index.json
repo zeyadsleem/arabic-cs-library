@@ -1,0 +1,157 @@
+{
+  "id": "patterns-dev/vanilla--index",
+  "book": "patterns-dev",
+  "title": "Introduction (مقدمة)",
+  "head_left": "Patterns.dev — Web Design Patterns (أنماط تصميم تطبيقات الويب)",
+  "head_right": "Web performance (الأداء في الويب)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "content/patterns-dev/vanilla--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "patterns-dev-index-p01",
+      "eyebrow": "الفصل الأول · مقدمة",
+      "eyebrow_en": "Part one · Introduction",
+      "title": "مقدمة",
+      "title_en": "Introduction",
+      "title_px": 118,
+      "byline": "Lydia Hallie & Addy Osmani",
+      "lede": "أنماط التصميم حلول نموذجية لمشكلات متكررة. هذا الكتاب يعيد قراءتها في ويب تغيّر كثيرًا في عامين.",
+      "stats": [
+        {
+          "value": "design patterns",
+          "label": "ما تقدمه"
+        },
+        {
+          "value": "React",
+          "label": "أكثر إطار يُنزَّل"
+        },
+        {
+          "value": "Hooks",
+          "label": "ما حلّ محل أنماط"
+        }
+      ],
+      "reveal_at": 2.2,
+      "narration": "نفتح الكتاب بمقدمة المؤلفين: ما الذي يعنيه نمط تصميم، ولماذا أعيدت قراءة الأنماط القديمة في ويب تغيّر نظامه بسرعة في العامين الماضيين."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-index-p02",
+      "kicker": "التعريف",
+      "kicker_en": "The definition",
+      "title": "حلول نموذجية لا أجزاء جاهزة",
+      "title_en": "Model solutions, not ready parts",
+      "title_px": 88,
+      "item_px": 32,
+      "item_pad": 16,
+      "items": [
+        "مفاهيم للمشكلات المتكررة",
+        "لا تقدّم أجزاء شيفرة محددة",
+        "تعالج الموضوعات المتكررة بطريقة محسّنة"
+      ],
+      "reveal_at": 2.6,
+      "narration": "أنماط التصميم جزء أساسي من تطوير البرمجيات، لأنها تقدم حلولًا نموذجية للمشكلات المتكررة في التصميم. وهي لا تقدّم أجزاء محددة من الشيفرة، بل مفاهيم يمكن استخدامها للتعامل مع الموضوعات المتكررة بطريقة محسّنة."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-index-p03",
+      "kicker": "ما تغيّر",
+      "kicker_en": "What changed",
+      "title": "أنماط فقدت قيمتها وأخرى تطورت",
+      "title_en": "Some faded, others evolved",
+      "title_px": 86,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "نظام تطوير الويب تغيّر بسرعة",
+        "بعض الأنماط القديمة فقدت قيمتها",
+        "أنماط أخرى تطورت لأحدث التقنيات"
+      ],
+      "reveal_at": 2.6,
+      "narration": "على مدى العامين الماضيين تغيّر نظام تطوير الويب بسرعة كبيرة. بعض أنماط التصميم المعروفة فقدت قدرًا من قيمتها السابقة، وأنماط أخرى تطورت لتحل مشكلات حديثة بأحدث التقنيات. ولهذا لا يكفي أن نكرر الأنماط كما كانت."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-index-p04",
+      "kicker": "React",
+      "kicker_en": "React",
+      "title": "أكثر إطار يُنزَّل من NPM",
+      "title_en": "The most downloaded framework",
+      "title_px": 90,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "انتشار واسع في خمس سنوات",
+        "أنماط جديدة أنشئت حوله",
+        "Hooks قد تحل محل أنماط تقليدية"
+      ],
+      "reveal_at": 2.6,
+      "narration": "حظيت React، مكتبة JavaScript الخاصة بفيسبوك، بانتشار هائل، وهي حاليًا أكثر إطار عمل يُنزَّل من NPM مقارنةً بمنافسيها. ولهذا عُدّلت أنماط التصميم وحُسّنت، وأُنشئت أنماط جديدة. وأدخل الإصدار الأحدث ميزة Hooks التي تؤدي دورًا مهمًا في تصميم تطبيقك، وقد تحل محل كثير من الأنماط التقليدية."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-index-p05",
+      "kicker": "ما يغطيه الكتاب",
+      "kicker_en": "What the book covers",
+      "title": "ثلاث طبقات من الأنماط",
+      "title_en": "Three layers of patterns",
+      "title_px": 86,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "أنماط عامة بـ ES2015+",
+        "أنماط React وتعديلها بـ Hooks",
+        "تحسينات للويب الحديث"
+      ],
+      "reveal_at": 2.6,
+      "narration": "يغطي الكتاب تنفيذ أنماط التصميم الشائعة وفوائدها ومزالقها باستخدام ES2015 وما بعده، وأنماط React وتعديلها المحتمل وتنفيذها بـ Hooks، وكثيرًا من الأنماط والتحسينات التي تساعد في تطبيق ويب حديث. هذه الطبقات الثلاث هي خريطة ما يأتي."
+    },
+    {
+      "template": "takeaway",
+      "id": "patterns-dev-index-p06",
+      "eyebrow": "خلاصة الدرس",
+      "eyebrow_en": "What stays with you",
+      "title": "خريطة الكتاب",
+      "title_en": "The map of the book",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "النمط مفهوم لا شيفرة جاهزة",
+        "الويب تغيّر فتغيّرت الأنماط",
+        "React و Hooks يعيدان ترتيب الأنماط"
+      ],
+      "reveal_at": 2.2,
+      "narration": "الخلاصة أن الأنماط مفاهيم لحل مشكلات متكررة، لا وصفات جاهزة. اقرأ كل نمط بسؤالين: أي مشكلة يحل، وماذا تغيّر في الويب حتى صار يحتاج مراجعة. هذا ما سنفعله في الدروس التالية."
+    },
+    {
+      "id": "patterns-dev-vanilla--index-closing",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تقسيم الحزمة",
+      "title_en": "Bundle Splitting",
+      "title_px": 104,
+      "byline": "تقسيم الحزمة",
+      "url": "/book/patterns-dev/vanilla/bundle-splitting/",
+      "note": "Patterns.dev — Lydia Hallie & Addy Osmani (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+      "reveal_at": "auto",
+      "narration": "نبدأ الفصل الأول بأول سؤال عملي: كيف نصل إلى المستخدم بأقل شيفرة ممكنة في أول زيارة؟ الدرس الأول عن تقسيم الحزمة."
+    }
+  ]
+}

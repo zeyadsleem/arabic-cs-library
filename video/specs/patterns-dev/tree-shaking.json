@@ -1,0 +1,157 @@
+{
+  "id": "patterns-dev/vanilla--tree-shaking",
+  "book": "patterns-dev",
+  "title": "Tree Shaking (إزالة الشيفرة الميتة)",
+  "head_left": "Patterns.dev — Web Design Patterns (أنماط تصميم تطبيقات الويب)",
+  "head_right": "Web performance (الأداء في الويب)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "content/patterns-dev/vanilla--tree-shaking.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "patterns-dev-tree-shaking-p01",
+      "eyebrow": "أنماط الأداء",
+      "eyebrow_en": "Performance patterns",
+      "title": "إزالة الشيفرة الميتة",
+      "title_en": "Tree Shaking",
+      "title_px": 118,
+      "byline": "Lydia Hallie & Addy Osmani",
+      "lede": "شيفرة تدخل حزمتك ولا تُستخدم في أي مكان. إزالتها قبل البناء تقلّل الحجم وتمنع تحميل بيانات لا حاجة لها.",
+      "stats": [
+        {
+          "value": "dead code",
+          "label": "ما لا يُستخدم"
+        },
+        {
+          "value": "import / export",
+          "label": "شرط الإزالة"
+        },
+        {
+          "value": "side effects",
+          "label": "ما يوقفها"
+        }
+      ],
+      "reveal_at": 2.2,
+      "narration": "بعد أن عرفنا كيف تدخل الوحدات إلى الحزمة، نسأل: ماذا عن الشيفرة التي تدخل ولا تُستخدم؟ إزالة الشيفرة الميتة هي الجواب، وهذا الدرس عنها."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-tree-shaking-p02",
+      "kicker": "الفكرة",
+      "kicker_en": "The idea",
+      "title": "شجرة تُرجّ من نقطة الدخول",
+      "title_en": "A tree shaken from the entry point",
+      "title_px": 90,
+      "item_px": 32,
+      "item_pad": 16,
+      "items": [
+        "الحزمة رسم بياني من الأجزاء",
+        "الاجتياز يبدأ من نقطة الدخول",
+        "ما لم يُجتز يبقى خارج الحزمة"
+      ],
+      "reveal_at": 2.6,
+      "narration": "تخيّل تطبيقك وتبعياته شجرة، كل عقدة فيها تبعية تمنحك وظائف. عمليًا تُعامل ملفات الإدخال كرسم بياني، وكل عقدة فيه عبارة في المستوى الأعلى. والإزالة اجتياز يبدأ من نقطة الدخول ويعلّم المسارات التي مرّ بها لتضمينها، ويترك الباقي خارج الحزمة."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-tree-shaking-p03",
+      "kicker": "الأثر الجانبي",
+      "kicker_en": "The side effect",
+      "title": "ما لا يمكن إزالته",
+      "title_en": "What cannot be removed",
+      "title_px": 86,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "عبارة بلا أثر جانبي مثل إسناد نص ثابت",
+        "عبارة باستدعاء دالة لها أثر جانبي",
+        "الاستدعاء لا يُزال دون تغيير المعنى"
+      ],
+      "reveal_at": 2.6,
+      "narration": "لكل جزء حكم: هل له أثر جانبي أم لا؟ العبارة التي تسند نصًا ثابتًا إلى متغير لا أثر لها، ويمكن إزالتها إن لم يحتج أحد إلى المتغير. أما العبارة التي تسند نتيجة استدعاء دالة فلها أثر جانبي، لأن إزالة الاستدعاء تغيّر معنى الشيفرة حتى لو لم يقرأ أحد الناتج."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-tree-shaking-p04",
+      "kicker": "الشرط",
+      "kicker_en": "The condition",
+      "title": "وحدات ES2015 فقط",
+      "title_en": "ES2015 modules only",
+      "title_px": 88,
+      "item_px": 32,
+      "item_pad": 16,
+      "items": [
+        "تعمل مع import و export",
+        "طريقة الاستيراد تحدّد الإمكان",
+        "nap غير المستخدمة لا تدخل الحزمة"
+      ],
+      "reveal_at": 2.6,
+      "narration": "الإزالة لا تعمل إلا مع الوحدات المعرّفة بصيغة ES2015، أي import و export، وطريقة استيرادك تحدّد إن كانت ممكنة. في مثال الصفحة تعرّف وحدة أدوات دالتين، read و nap، ويستورد ملف الدخول read وحدها، فتبقى nap خارج الحزمة."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-tree-shaking-p05",
+      "kicker": "المزلق",
+      "kicker_en": "The trap",
+      "title": "وحدات تؤثر في النطاق العام",
+      "title_en": "Modules that touch the global scope",
+      "title_px": 84,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "استيراد الوحدة ينفّذها فورًا",
+        "polyfills وأوراق الأنماط العالمية",
+        "وجود الصادرات يمنع الإزالة"
+      ],
+      "reveal_at": 2.6,
+      "narration": "هناك مزلق يستحق الانتباه: استيراد وحدة ES6 ينفّذها فورًا، وقد تؤثر في النطاق العام أثناء التنفيذ مثل polyfills أو أوراق الأنماط العالمية. وإذا كانت الوحدة قد صدّرت قيمًا، فإن هذا السلوك يمنع إزالتها. توثيق Webpack يشرح الحالة وكيف تتجنب كسرها."
+    },
+    {
+      "template": "takeaway",
+      "id": "patterns-dev-tree-shaking-p06",
+      "eyebrow": "خلاصة الدرس",
+      "eyebrow_en": "What stays with you",
+      "title": "اترك الميت خارج الحزمة",
+      "title_en": "Leave the dead code out",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "الإزالة تقلّل التنزيل والتحليل",
+        "استخدم وحدات ES وحدّد الآثار الجانبية",
+        "أداة التجميع تفعلها تلقائيًا غالبًا"
+      ],
+      "reveal_at": 2.2,
+      "narration": "الخلاصة أن إزالة الشيفرة الميتة تقلّل حجم الحزمة وزمن تنزيلها وتحليلها. استخدم وحدات ES2015، وصرّح بالآثار الجانبية بدقة، ودع أداة التجميع ترجّ الشجرة قبل أن تصل الشيفرة إلى المتصفح."
+    },
+    {
+      "id": "patterns-dev-vanilla--tree-shaking-closing",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تحريك انتقال العرض",
+      "title_en": "Animating View Transitions",
+      "title_px": 104,
+      "byline": "تحريك انتقال العرض",
+      "url": "/book/patterns-dev/vanilla/view-transitions/",
+      "note": "Patterns.dev — Lydia Hallie & Addy Osmani (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+      "reveal_at": "auto",
+      "narration": "من حجم الحزمة إلى ما يراه المستخدم على الشاشة. الدرس التالي عن تحريك انتقال العرض بين حالتين من DOM."
+    }
+  ]
+}

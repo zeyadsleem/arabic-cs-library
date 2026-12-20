@@ -1,0 +1,157 @@
+{
+  "id": "patterns-dev/vanilla--singleton-pattern",
+  "book": "patterns-dev",
+  "title": "Singleton Pattern (نمط المفرد)",
+  "head_left": "Patterns.dev — Web Design Patterns (أنماط تصميم تطبيقات الويب)",
+  "head_right": "Design patterns (أنماط التصميم)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "content/patterns-dev/vanilla--singleton-pattern.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "patterns-dev-singleton-pattern-p01",
+      "eyebrow": "أنماط التصميم",
+      "eyebrow_en": "Design patterns",
+      "title": "نمط المفرد",
+      "title_en": "Singleton Pattern",
+      "title_px": 118,
+      "byline": "Lydia Hallie & Addy Osmani",
+      "lede": "كائن واحد فقط طوال عمر التطبيق، يحصل كل مستدعٍ عليه على النسخة نفسها. النمط بسيط، والسؤال الأصعب هو متى تحتاجه أصلًا.",
+      "stats": [
+        {
+          "value": "instance",
+          "label": "نسخة واحدة"
+        },
+        {
+          "value": "module scope",
+          "label": "البديل الحديث"
+        },
+        {
+          "value": "request",
+          "label": "حدّ ما لا يصلح له"
+        }
+      ],
+      "reveal_at": 2.2,
+      "narration": "ننتقل الآن من الأداء إلى أنماط التصميم، ونبدأ بنمط المفرد. تعريفة قصير: كائن موجود مرة واحدة فقط طوال عمر التطبيق، يحصل كل مستدعٍ عليه على الحالة نفسها والطرق نفسها والهوية نفسها."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-singleton-pattern-p02",
+      "kicker": "متى يظهر",
+      "kicker_en": "When it shows up",
+      "title": "مورد مشترك فعلًا",
+      "title_en": "A genuinely shared resource",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "مجموعة اتصالات بقاعدة بيانات",
+        "عميل أعلام ميزات أو WebSocket",
+        "عميل تحليلات يجمع الأحداث"
+      ],
+      "reveal_at": 2.6,
+      "narration": "يظهر النمط متى كان هناك مورد مشترك فعلًا: مجموعة اتصالات بقاعدة بيانات، أو عميل أعلام ميزات يستعلم عن خدمة بعيدة، أو WebSocket يوزع الرسائل على مشتركين كثيرين، أو عميل تحليلات يجمع الأحداث قبل إرسالها. مجموعتا اتصالات تضاعفان الاتصالات، وعميلان للتحليلات يتنافسان عند الإرسال."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-singleton-pattern-p03",
+      "kicker": "التنفيذ الكلاسيكي",
+      "kicker_en": "The classic build",
+      "title": "حقل ساكن خاص و getInstance",
+      "title_en": "A private static slot and getInstance",
+      "title_px": 90,
+      "item_px": 32,
+      "item_pad": 16,
+      "items": [
+        "static #instance لا يُستبدل من الخارج",
+        "getInstance يعيد النسخة أو ينشئها",
+        "new يعيد النسخة الموجودة نفسها"
+      ],
+      "reveal_at": 2.6,
+      "narration": "التنفيذ الكلاسيكي المحدَّث يستخدم حقلًا ساكنًا خاصًا اسمه instance، فلا تستطيع شيفرة خارجية استبداله. ودالة getInstance تعيد النسخة الموجودة أو تنشئها بخطوة كسولة واحدة. والأهم أن الدالة المنشئة نفسها تعيد النسخة الموجودة إن استدعاها أحد بـ new مرة ثانية، فتبقى الهوية واحدة."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-singleton-pattern-p04",
+      "kicker": "البديل الحديث",
+      "kicker_en": "The modern alternative",
+      "title": "قيمة في نطاق الوحدة",
+      "title_en": "A value in module scope",
+      "title_px": 88,
+      "item_px": 32,
+      "item_pad": 16,
+      "items": [
+        "ESM يقيّم الوحدة مرة واحدة لكل نطاق",
+        "كل import يرى الخريطة نفسها",
+        "لا getInstance ولا خطر من new"
+      ],
+      "reveal_at": 2.6,
+      "narration": "قبل أن تستخدم النمط، اسأل: هل أحتاج نمط مفرد، أم أحتاج قيمة تعيش في نطاق الوحدة؟ مواصفة ESM تقيّم الوحدة مرة واحدة بالضبط، وكل ما يُعلن في مستواها الأعلى نسخة مفردة بحكم التعريف. لا دالة منشئة تدافع عنها، ولا getInstance تتذكره، ولا خطر من استدعاء new عن طريق الخطأ."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-singleton-pattern-p05",
+      "kicker": "متى لا تستخدمه",
+      "kicker_en": "When not to use it",
+      "title": "أربع حالات ترفضه",
+      "title_en": "Four cases that refuse it",
+      "title_px": 86,
+      "item_px": 32,
+      "item_pad": 16,
+      "items": [
+        "حالة لكل طلب أو لكل مستخدم",
+        "اختبارات تحتاج تبديل التنفيذ",
+        "حاوية لكل حالة التطبيق"
+      ],
+      "reveal_at": 2.6,
+      "narration": "لكل نمط حدوده. لا تستخدم المفرد إن كنت تحتاج حالة لكل طلب أو لكل مستخدم، فالحالة تتسرب بين الطلبات في العرض من الخادم وفي بيئات بلا خادم. ولا تستخدمه إن كانت اختباراتك تحتاج تبديل التنفيذ، لأن getInstance المدفون في الشيفرة يمنع ذلك. ولا تجعله حاوية لكل حالة التطبيق: تلك حزمة عالمية قابلة للتغيير بخطوات إضافية."
+    },
+    {
+      "template": "takeaway",
+      "id": "patterns-dev-singleton-pattern-p06",
+      "eyebrow": "خلاصة الدرس",
+      "eyebrow_en": "What stays with you",
+      "title": "ابدأ بنطاق الوحدة",
+      "title_en": "Start with module scope",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "المفرد ضمان لهوية واحدة",
+        "نطاق الوحدة يكفي في الأغلب",
+        "احقن التبعية لتسهيل الاختبار"
+      ],
+      "reveal_at": 2.2,
+      "narration": "خلاصة النمط: هو ضمان أن النسخة واحدة، وهذا الضمان له ثمن في الاختبار والاقتران. في معظم الحالات الحديثة تكفيك قيمة في نطاق الوحدة، وحين تحتاج التحكم فحقن التبعية أو سياق مكوّنات أنظف من مفرد مصنوع يدويًا."
+    },
+    {
+      "id": "patterns-dev-vanilla--singleton-pattern-closing",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الاستيراد الساكن",
+      "title_en": "Static Import",
+      "title_px": 104,
+      "byline": "الاستيراد الساكن",
+      "url": "/book/patterns-dev/vanilla/static-import/",
+      "note": "Patterns.dev — Lydia Hallie & Addy Osmani (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+      "reveal_at": "auto",
+      "narration": "من الأنماط نعود إلى الشيفرة نفسها، ونسأل: ماذا يحدث حين نكتب import في أعلى الملف؟ الجواب في الدرس التالي، الاستيراد الساكن."
+    }
+  ]
+}

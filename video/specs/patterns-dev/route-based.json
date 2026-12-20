@@ -1,0 +1,157 @@
+{
+  "id": "patterns-dev/vanilla--route-based",
+  "book": "patterns-dev",
+  "title": "Route Based Splitting (التقسيم حسب المسار)",
+  "head_left": "Patterns.dev — Web Design Patterns (أنماط تصميم تطبيقات الويب)",
+  "head_right": "Web performance (الأداء في الويب)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "content/patterns-dev/vanilla--route-based.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "patterns-dev-route-based-p01",
+      "eyebrow": "أنماط الأداء · الفصل الأول",
+      "eyebrow_en": "Performance patterns · Part one",
+      "title": "التقسيم حسب المسار",
+      "title_en": "Route Based Splitting",
+      "title_px": 118,
+      "byline": "Lydia Hallie & Addy Osmani",
+      "lede": "لكل مسار في تطبيقك شيفرة لا يحتاجها غيره. التقسيم حسب المسار يطلب حزمة المسار الذي يزوره المستخدم فقط، ويترك الباقي على الرف.",
+      "stats": [
+        {
+          "value": "route",
+          "label": "وحدة التقسيم"
+        },
+        {
+          "value": "lazy()",
+          "label": "تحميل المكوّن عند الحاجة"
+        },
+        {
+          "value": "Suspense",
+          "label": "بديل أثناء الانتظار"
+        }
+      ],
+      "reveal_at": 2.2,
+      "narration": "بعد أن قسّمنا الحزمة، يبقى سؤال عملي: على أي أساس نقسم؟ أبسط جواب وأكثره شيوعًا هو المسار. في هذا الدرس نأخذ الصفحة كما كتبها المؤلفان: التقسيم حسب المسار."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-route-based-p02",
+      "kicker": "الفكرة",
+      "kicker_en": "The idea",
+      "title": "المسار يقرر ما يُطلب",
+      "title_en": "The route decides the request",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "الراوتر يعرف المسار الحالي",
+        "لكل مسار حزمته الخاصة",
+        "بقية الحزم تبقى بعيدة عن الشبكة"
+      ],
+      "reveal_at": 2.6,
+      "narration": "الفكرة أن الموارد التي لا تلزم إلا لمسارات محددة يمكن أن تُطلب عند زيارة تلك المسارات وحدها. المستخدم الذي يفتح الصفحة الرئيسية لا ينبغي أن يحمّل شيفرة صفحة الإعدادات، والعكس صحيح."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-route-based-p03",
+      "kicker": "الأدوات",
+      "kicker_en": "The tools",
+      "title": "lazy و Suspense مع الراوتر",
+      "title_en": "lazy, Suspense and the router",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "React.lazy يغلّف الاستيراد الديناميكي",
+        "Suspense يعرض بديلًا أثناء الانتظار",
+        "react-router يختار المكوّن حسب المسار"
+      ],
+      "reveal_at": 2.6,
+      "narration": "عمليًا نجمع بين React Suspense أو loadable-components ومكتبات مثل react-router. نغلّف كل مكوّن بـ lazy حول استيراد ديناميكي، ونضع Suspense حول المسارات ليعرض بديلًا ريثما يصل المكوّن، ثم يختار الراوتر أي مكوّن يُعرض بحسب المسار الحالي."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-route-based-p04",
+      "kicker": "اسم الحزمة",
+      "kicker_en": "The chunk name",
+      "title": "تعليق يسمّي الحزمة",
+      "title_en": "A comment names the chunk",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "webpackChunkName يعطي الحزمة اسمًا",
+        "الأسماء تسهّل قراءة تقرير البناء",
+        "الحزمة تُطلب عند أول زيارة للمسار"
+      ],
+      "reveal_at": 2.6,
+      "narration": "تعليق webpackChunkName داخل الاستيراد يعطي الحزمة اسمًا مقروءًا مثل home أو overview أو settings، فيصبح تقرير البناء مفهومًا. الحزمة نفسها لا تُطلب إلا عند أول زيارة للمسار الذي يحتاجها."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-route-based-p05",
+      "kicker": "لماذا ينجح هنا",
+      "kicker_en": "Why it works here",
+      "title": "الانتظار مقبول في التنقّل",
+      "title_en": "Waiting is expected in navigation",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "إعادة التوجيه تحمل زمن تحميل معتادًا",
+        "المستخدم يتوقع لحظة انتقال",
+        "أفضل موضع للتحميل الكسول"
+      ],
+      "reveal_at": 2.6,
+      "narration": "لماذا هذا المكان بالذات؟ لأن معظم الناس اعتادوا على زمن تحميل قصير أثناء إعادة التوجيه بين الصفحات. لحظة الانتقال توقع المستخدم أن ينتظر فيها، فتصبح الموضع الأمثل لتحميل المكوّن بشكل كسول."
+    },
+    {
+      "template": "takeaway",
+      "id": "patterns-dev-route-based-p06",
+      "eyebrow": "خلاصة الدرس",
+      "eyebrow_en": "What stays with you",
+      "title": "اقسم على المسارات",
+      "title_en": "Split along the routes",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "المسار وحدة تقسيم طبيعية",
+        "Suspense يعطي بديلًا أثناء الوصول",
+        "التنقّل يحمل الانتظار بدلًا من أول رسم"
+      ],
+      "reveal_at": 2.2,
+      "narration": "الخلاصة: المسار وحدة تقسيم طبيعية في تطبيق ويب، لأن التنقّل مكان يتوقع فيه المستخدم الانتظار. اجعل لكل مسار حزمته، وأحط المسارات بـ Suspense، ودع أول رسم للصفحة يبقى خفيفًا."
+    },
+    {
+      "id": "patterns-dev-vanilla--route-based-closing",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "نمط المفرد",
+      "title_en": "Singleton Pattern",
+      "title_px": 104,
+      "byline": "نمط المفرد",
+      "url": "/book/patterns-dev/vanilla/singleton-pattern/",
+      "note": "Patterns.dev — Lydia Hallie & Addy Osmani (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+      "reveal_at": "auto",
+      "narration": "ينتهي هنا حديث الأداء وننتقل إلى أنماط التصميم. أولها نمط المفرد: كائن واحد يعيش طوال عمر التطبيق، وسؤال متى تحتاجه فعلًا ومتى تكفيك قيمة في نطاق الوحدة."
+    }
+  ]
+}

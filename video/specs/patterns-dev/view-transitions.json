@@ -1,0 +1,157 @@
+{
+  "id": "patterns-dev/vanilla--view-transitions",
+  "book": "patterns-dev",
+  "title": "Animating View Transitions (تحريك انتقال العرض)",
+  "head_left": "Patterns.dev — Web Design Patterns (أنماط تصميم تطبيقات الويب)",
+  "head_right": "Web performance (الأداء في الويب)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "content/patterns-dev/vanilla--view-transitions.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "patterns-dev-view-transitions-p01",
+      "eyebrow": "أنماط الأداء",
+      "eyebrow_en": "Performance patterns",
+      "title": "تحريك انتقال العرض",
+      "title_en": "Animating View Transitions",
+      "title_px": 118,
+      "byline": "Lydia Hallie & Addy Osmani",
+      "lede": "تغيير في DOM من حالة إلى أخرى، والمتصفح ينتقل بينهما بحركة بدل القفزة. واجهة واحدة، وتحكّم دقيق عبر CSS.",
+      "stats": [
+        {
+          "value": "Chrome 111+",
+          "label": "لتطبيقات الصفحة الواحدة"
+        },
+        {
+          "value": "startViewTransition",
+          "label": "الواجهة الأساسية"
+        },
+        {
+          "value": "::view-transition",
+          "label": "اللقطتان القديمة والجديدة"
+        }
+      ],
+      "reveal_at": 2.2,
+      "narration": "ننتقل الآن من الأداء إلى الإحساس: كيف ينتقل المستخدم بين حالتين بصريتين. واجهة انتقال العرض تقدم طريقة بسيطة لتحريك أي تغيير بصري في DOM، وهذا الدرس يشرحها."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-view-transitions-p02",
+      "kicker": "ما تحرّكه",
+      "kicker_en": "What it animates",
+      "title": "من إظهار عنصر إلى صفحة كاملة",
+      "title_en": "From one element to a whole page",
+      "title_px": 88,
+      "item_px": 32,
+      "item_pad": 16,
+      "items": [
+        "إظهار محتوى أو إخفاؤه",
+        "الانتقال من صفحة إلى أخرى",
+        "تطبيقات الصفحة الواحدة أولًا"
+      ],
+      "reveal_at": 2.6,
+      "narration": "تنتقل الواجهة بأي تغيير بصري في DOM من حالته الحالية إلى الحالة التالية. قد يكون التغيير صغيرًا مثل إظهار محتوى أو إخفائه، وقد يكون أوسع مثل الانتقال من صفحة إلى أخرى. النسخة الأولى منها متاحة لتطبيقات الصفحة الواحدة في Chrome 111 وما بعده."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-view-transitions-p03",
+      "kicker": "كيف تعمل",
+      "kicker_en": "How it works",
+      "title": "لقطة قبل، ولقطة بعد",
+      "title_en": "A snapshot before, a snapshot after",
+      "title_px": 86,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "startViewTransition يأخذ callback",
+        "اللقطة تُؤخذ قبل استدعاء callback",
+        "callback يحدّث DOM إلى الحالة الجديدة"
+      ],
+      "reveal_at": 2.6,
+      "narration": "تتمركز الواجهة حول document.startViewTransition، وهي تأخذ دالة تنشئ DOM عادةً لتحديثه إلى الحالة الجديدة. المتصفح يأخذ لقطة من DOM الحالي قبل استدعاء الدالة، ثم ينفّذها، ثم ينتقل بين اللقطة الأولى والإصدار الجديد. في مثال إظهار عنصر وإخفائه لا تفعل الدالة أكثر من تبديل السمة open."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-view-transitions-p04",
+      "kicker": "التحكم في CSS",
+      "kicker_en": "Control from CSS",
+      "title": "عناصر زائفة وأسماء",
+      "title_en": "Pseudo-elements and names",
+      "title_px": 84,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "::view-transition-old(root) و new(root)",
+        "animation-duration يطيل الحركة",
+        "view-transition-name لمنطقة محددة"
+      ],
+      "reveal_at": 2.6,
+      "narration": "تُعرض النسختان القديمة والجديدة كعناصر زائفة، فيمكن استهدافهما في CSS عبر ::view-transition-old(root) و ::view-transition-new(root). وإطالة مدة الحركة سطر واحد. ولمناطق محددة تمنح العنصر اسمًا عبر view-transition-name مع خاصية containment بقيمة layout، فتتحكم في كيفية انتقاله وحجمه وموضعه."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-view-transitions-p05",
+      "kicker": "مجموعات الانتقال",
+      "kicker_en": "Transition groups",
+      "title": "اسم واحد في الصفحتين",
+      "title_en": "One name across both pages",
+      "title_px": 84,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "كل منطقة باسمها الخاص",
+        "الاسم نفسه في الصفحتين يوضح التدفق",
+        "only-child لتخصيص اتجاه الدخول"
+      ],
+      "reveal_at": 2.6,
+      "narration": "كل اسم يولّد مجموعة انتقال تغطي جزءًا من الصفحة بدل المستند كله. وحين تحمل الصورة في صفحة الشبكة الاسم نفسه الذي تحمله في صفحة التفاصيل، يوضح الانتقال حجمها وموضعها تلقائيًا. وقد يوجد في اتجاه واحد العنصر الجديد وحده، فتستهدف الحالة بالصنف الزائف only-child وتخصص الحركة."
+    },
+    {
+      "template": "takeaway",
+      "id": "patterns-dev-view-transitions-p06",
+      "eyebrow": "خلاصة الدرس",
+      "eyebrow_en": "What stays with you",
+      "title": "حرّك المعنى",
+      "title_en": "Animate the meaning",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "الحركة توضّح ما تغيّر",
+        "الأسماء تربط العنصر بين الصفحتين",
+        "الواجهة تتراجع إلى قفزة عند غياب الدعم"
+      ],
+      "reveal_at": 2.2,
+      "narration": "الخلاصة أن انتقال العرض يحوّل تغييرًا في DOM إلى حركة مفهومة: لقطة قبل، ولقطة بعد، واسم يربط العنصر بين الحالتين. حين تغيب الواجهة يبقى التغيير قافزًا لكنه يعمل، فالتدرّج هنا في الإحساس لا في الوظيفة."
+    },
+    {
+      "id": "patterns-dev-vanilla--view-transitions-closing",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "افتراضية القوائم",
+      "title_en": "List Virtualization",
+      "title_px": 104,
+      "byline": "افتراضية القوائم",
+      "url": "/book/patterns-dev/vanilla/virtual-lists/",
+      "note": "Patterns.dev — Lydia Hallie & Addy Osmani (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+      "reveal_at": "auto",
+      "narration": "من حركة عنصر واحد إلى قائمة من آلاف العناصر. الدرس التالي عن افتراضية القوائم، وكيف نعرض ما يراه المستخدم وحده."
+    }
+  ]
+}

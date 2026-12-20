@@ -1,0 +1,157 @@
+{
+  "id": "patterns-dev/vanilla--virtual-lists",
+  "book": "patterns-dev",
+  "title": "List Virtualization (افتراضية القوائم)",
+  "head_left": "Patterns.dev — Web Design Patterns (أنماط تصميم تطبيقات الويب)",
+  "head_right": "Web performance (الأداء في الويب)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "content/patterns-dev/vanilla--virtual-lists.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "patterns-dev-virtual-lists-p01",
+      "eyebrow": "أنماط الأداء",
+      "eyebrow_en": "Performance patterns",
+      "title": "افتراضية القوائم",
+      "title_en": "List Virtualization",
+      "title_px": 118,
+      "byline": "Lydia Hallie & Addy Osmani",
+      "lede": "قائمة فيها آلاف الصفوف، ولا يُعرض منها إلا ما يقع في نافذة العرض. النافذة تتحرك مع التمرير، والباقي لا يُبنى.",
+      "stats": [
+        {
+          "value": "windowing",
+          "label": "الاسم الآخر للنمط"
+        },
+        {
+          "value": "react-window",
+          "label": "بديل أصغر"
+        },
+        {
+          "value": "20–30KB",
+          "label": "توفير بعد الضغط"
+        }
+      ],
+      "reveal_at": 2.2,
+      "narration": "نأخذ الآن قائمة طويلة جدًا. عرض كل صفوفها مرة واحدة يبطئ أول عرض ويُثقل التمرير. افتراضية القوائم، أو النوافذ، هي الحل الشائع، وهذا الدرس عنها."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-virtual-lists-p02",
+      "kicker": "الفكرة",
+      "kicker_en": "The idea",
+      "title": "نافذة تتحرك",
+      "title_en": "A window that moves",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "عرض الصفوف المرئية فقط",
+        "النافذة تتحرك مع التمرير",
+        "الجزء المعروض صغير جدًا"
+      ],
+      "reveal_at": 2.6,
+      "narration": "الفكرة أن نعرض الصفوف المرئية فقط من قائمة ديناميكية بدلًا من القائمة كاملة. الصفوف المعروضة جزء صغير من المجموع، ومع تمرير المستخدم تتحرك النافذة المرئية إلى موضع جديد. هذا يخفّف أداء العرض دون أن يشعر المستخدم بفرق في المحتوى."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-virtual-lists-p03",
+      "kicker": "البناء",
+      "kicker_en": "The build",
+      "title": "حاوية تمرير وعناصر مطلقة",
+      "title_en": "A scroll container and absolute rows",
+      "title_px": 88,
+      "item_px": 32,
+      "item_pad": 16,
+      "items": [
+        "عنصر صغير بموضع نسبي هو النافذة",
+        "حاوية كبيرة للتمرير",
+        "الصفوف بموضع مطلق مع top و height"
+      ],
+      "reveal_at": 2.6,
+      "narration": "عمليًا تُبنى النافذة من عنصر DOM صغير بموضع نسبي يمثل الجزء المرئي، ومن حاوية أكبر للتمرير، ومن صفوف توضع بموضع مطلق مع ضبط top و left و width و height. بهذا يحسب المتصفح مساحة القائمة كاملة بينما لا يُبنى إلا ما يظهر."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-virtual-lists-p04",
+      "kicker": "الأثر",
+      "kicker_en": "The effect",
+      "title": "أول عرض أسرع وتمرير أخف",
+      "title_en": "Faster first paint, lighter scrolling",
+      "title_px": 88,
+      "item_px": 32,
+      "item_pad": 16,
+      "items": [
+        "ينفع الأجهزة المتوسطة والضعيفة",
+        "جلب المزيد مع التمرير",
+        "تفريغ الصفوف السابقة"
+      ],
+      "reveal_at": 2.6,
+      "narration": "بدلًا من عرض آلاف العناصر دفعة واحدة، وهو ما يبطئ العرض الأولي أو يؤثر في التمرير، تركّز الافتراضية على ما يراه المستخدم. تبقى القوائم سريعة على الأجهزة متوسطة الأداء ومنخفضة المواصفات، ويمكنك جلب المزيد مع التمرير مع تفريغ الصفوف السابقة."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-virtual-lists-p05",
+      "kicker": "المكتبات",
+      "kicker_en": "The libraries",
+      "title": "react-virtualized و react-window",
+      "title_en": "react-virtualized and react-window",
+      "title_px": 86,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "react-window إعادة كتابة أصغر وأسرع",
+        "قابلة لإزالة الشيفرة الميتة",
+        "List للصفوف و Grid للشبكات"
+      ],
+      "reveal_at": 2.6,
+      "narration": "في React تشتهر react-virtualized بهذا، وتعرض العناصر المرئية فقط داخل قائمة قابلة للتمرير. وreact-window إعادة كتابة من المؤلف نفسه، أصغر وأسرع وأكثر قابلية لإزالة الشيفرة الميتة، بوفر يقارب عشرين إلى ثلاثين كيلوبايت بعد الضغط. مكوناتها قائمة وشبكة، والقائمة تستخدم الشبكة داخليًا."
+    },
+    {
+      "template": "takeaway",
+      "id": "patterns-dev-virtual-lists-p06",
+      "eyebrow": "خلاصة الدرس",
+      "eyebrow_en": "What stays with you",
+      "title": "اعرض النافذة",
+      "title_en": "Render the window",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "لا تبنِ ما لا يراه المستخدم",
+        "النافذة تتحرك مع التمرير",
+        "اختر مكتبة صغيرة قابلة للتقسيم"
+      ],
+      "reveal_at": 2.2,
+      "narration": "الخلاصة أن القائمة الطويلة لا تحتاج بناء كل صفوفها. اعرض نافذة صغيرة تتحرك مع التمرير، واختر مكتبة خفيفة قابلة لإزالة الشيفرة الميتة، وستبقى القائمة سريعة على الأجهزة الضعيفة كما على القوية."
+    },
+    {
+      "id": "patterns-dev-vanilla--virtual-lists-closing",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "نظرة عامة على React.js",
+      "title_en": "Overview of React.js",
+      "title_px": 104,
+      "byline": "نظرة عامة على React.js",
+      "url": "/book/patterns-dev/react/index/",
+      "note": "Patterns.dev — Lydia Hallie & Addy Osmani (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+      "reveal_at": "auto",
+      "narration": "بهذا نغلق فصل الأنماط العامة. الفصل التالي كله عن React: كيف تغيّرت الأنماط حين صار للواجهة مكوّنات وحالة."
+    }
+  ]
+}
