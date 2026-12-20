@@ -1,0 +1,157 @@
+{
+  "id": "patterns-dev/react--compound-pattern",
+  "book": "patterns-dev",
+  "title": "Compound Pattern (النمط المركّب)",
+  "head_left": "Patterns.dev — Web Design Patterns (أنماط تصميم تطبيقات الويب)",
+  "head_right": "React patterns (أنماط React)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "content/patterns-dev/react--compound-pattern.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "patterns-dev-compound-pattern-p01",
+      "eyebrow": "أنماط التركيب",
+      "eyebrow_en": "Composition patterns",
+      "title": "النمط المركّب",
+      "title_en": "Compound Pattern",
+      "title_px": 118,
+      "byline": "Lydia Hallie & Addy Osmani",
+      "lede": "مكوّنات تنتمي إلى بعضها وتتشارك الحالة، فتُستخدم معًا كعائلة واحدة. القائمة المنسدلة وخياراتها مثالها الأشهر.",
+      "stats": [
+        {
+          "value": "Context API",
+          "label": "قناة الحالة المشتركة"
+        },
+        {
+          "value": "FlyOut",
+          "label": "المكوّن الأم"
+        },
+        {
+          "value": "children",
+          "label": "ما يُمرَّر إليه"
+        }
+      ],
+      "reveal_at": 2.2,
+      "narration": "ننتقل الآن إلى أنماط تركيب المكوّنات. أولها النمط المركّب: مكوّنات تخصّ بعضها بعضًا، تعتمد على حالة مشتركة وتتشارك المنطق، مثل مكوّن القائمة المنسدلة وعناصرها."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-compound-pattern-p02",
+      "kicker": "المشكلة",
+      "kicker_en": "The problem",
+      "title": "عائلة تتشارك حالة",
+      "title_en": "A family sharing state",
+      "title_px": 88,
+      "item_px": 32,
+      "item_pad": 16,
+      "items": [
+        "قوائم منسدلة وعناصر قوائم",
+        "حالة مشتركة بين الأجزاء",
+        "المنطق مشترك أيضًا"
+      ],
+      "reveal_at": 2.6,
+      "narration": "في تطبيقنا غالبًا مكوّنات تنتمي إلى بعضها: تعتمد على بعضها عبر حالة مشتركة وتتشارك المنطق. ترى ذلك في مكوّنات القوائم المنسدلة وعناصر القوائم. والمشكلة أن تمرير الحالة يدويًا من الأب إلى كل طفل يجعل الواجهة مثقلة بالخصائص."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-compound-pattern-p03",
+      "kicker": "المثال",
+      "kicker_en": "The example",
+      "title": "ثلاثة أجزاء في قائمة صور",
+      "title_en": "Three parts of a photo menu",
+      "title_px": 88,
+      "item_px": 32,
+      "item_pad": 16,
+      "items": [
+        "غلاف يحتوي زر التبديل",
+        "زر يبدّل حالة القائمة",
+        "قائمة تحمل العناصر"
+      ],
+      "reveal_at": 2.6,
+      "narration": "مثال الصفحة قائمة صور سنجاب مع زر يتيح تحرير الصورة أو حذفها. المكوّن الذي يعرض القائمة يتكوّن من ثلاثة أجزاء: غلاف يحتوي زر التبديل والقائمة، وزر يبدّل حالة القائمة، وقائمة تحمل عناصرها."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-compound-p04",
+      "kicker": "الحل",
+      "kicker_en": "The solution",
+      "title": "سياق يمرر الحالة",
+      "title_en": "A context passes the state",
+      "title_px": 88,
+      "item_px": 32,
+      "item_pad": 16,
+      "items": [
+        "createContext يحمل قيمة التبديل",
+        "المزوّد يلفّ الأبناء",
+        "useContext يقرأ الحالة في الزر"
+      ],
+      "reveal_at": 2.6,
+      "narration": "هنا تكون واجهة السياق في React مثالية. المكوّن الأم يحتفظ بالحالة ويعيد مزوّدًا يحمل قيمتي الفتح والتبديل إلى كل الأبناء. والزر يقرأ القيمتين من السياق مباشرة، فلا يحتاج إلى وسيط يمررها إليه."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-compound-p05",
+      "kicker": "الربط",
+      "kicker_en": "The binding",
+      "title": "أجزاء كخصائص للمكوّن الأم",
+      "title_en": "Parts as properties of the parent",
+      "title_px": 86,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "عرض الطفل داخل الأب يكفي",
+        "أو إرفاقه كخاصية",
+        "الواجهة تقرأ كعائلة واحدة"
+      ],
+      "reveal_at": 2.6,
+      "narration": "لكي يصل الزر إلى المزوّد، يجب عرضه ابنًا للمكوّن الأم. ويمكن الاكتفاء بذلك، لكن الأجمل أن تُرفق الأجزاء كخصائص على المكوّن الأم، فيكتب المستخدم الغلاف وزرّه وقائمته كعائلة واحدة واضحة، ويبقى السياق تفصيلًا داخليًا."
+    },
+    {
+      "template": "takeaway",
+      "id": "patterns-dev-compound-pattern-p06",
+      "eyebrow": "خلاصة الدرس",
+      "eyebrow_en": "What stays with you",
+      "title": "عائلة واحدة",
+      "title_en": "One family of parts",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "الحالة المشتركة تعيش في الأم",
+        "السياق يغني عن تمرير الخصائص",
+        "الأجزاء تُرفق كخصائص"
+      ],
+      "reveal_at": 2.2,
+      "narration": "الخلاصة أن النمط المركّب يجمع مكوّنات تنتمي إلى بعضها حول حالة واحدة في الأم، يوزعها السياق على الأجزاء. تكسب واجهة تُقرأ كعائلة، وتخفي تعقيد تمرير الخصائص بين أجزائها."
+    },
+    {
+      "id": "patterns-dev-react--compound-pattern-closing",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "نمط المكوّن من رتبة عليا",
+      "title_en": "HOC Pattern",
+      "title_px": 104,
+      "byline": "نمط المكوّن من رتبة عليا",
+      "url": "/book/patterns-dev/react/hoc-pattern/",
+      "note": "Patterns.dev — Lydia Hallie & Addy Osmani (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+      "reveal_at": "auto",
+      "narration": "من تركيب المكوّنات داخليًا إلى تغليفها من الخارج. الدرس التالي عن نمط المكوّن من رتبة عليا."
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "id": "patterns-dev/react--index",
+  "book": "patterns-dev",
+  "title": "Overview of React.js (نظرة عامة على React.js)",
+  "head_left": "Patterns.dev — Web Design Patterns (أنماط تصميم تطبيقات الويب)",
+  "head_right": "React patterns (أنماط React)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "content/patterns-dev/react--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "patterns-dev-react-index-p01",
+      "eyebrow": "الفصل الثاني · نظرة عامة",
+      "eyebrow_en": "Part two · Overview",
+      "title": "نظرة عامة على React.js",
+      "title_en": "Overview of React.js",
+      "title_px": 118,
+      "byline": "Lydia Hallie & Addy Osmani",
+      "lede": "مكتبة لبناء الواجهات من مكوّنات، ومفاهيمها الثلاثة: المكوّنات والخصائص والحالة. منها تبدأ كل أنماط هذا الفصل.",
+      "stats": [
+        {
+          "value": "React",
+          "label": "مكتبة من فيسبوك"
+        },
+        {
+          "value": "JSX",
+          "label": "قالب داخل JavaScript"
+        },
+        {
+          "value": "components",
+          "label": "لبنات البناء"
+        }
+      ],
+      "reveal_at": 2.2,
+      "narration": "نفتح الفصل الثاني بنظرة عامة على React. الطلب على طرق مباشرة لتركيب واجهات المستخدم بـ JavaScript تضاعف عبر السنين، وReact إحدى أشهر الإجابات على هذا الطلب."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-react-index-p02",
+      "kicker": "المصطلحات",
+      "kicker_en": "The vocabulary",
+      "title": "ما سنسميه في هذا الفصل",
+      "title_en": "What we will call things",
+      "title_px": 86,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "ReactDOM للعرض على الخادم والعميل",
+        "JSX امتداد بناء جملة",
+        "الخطافات بديل عن الأصناف"
+      ],
+      "reveal_at": 2.6,
+      "narration": "قبل الدخول، نضبط المصطلحات. React أو React.js مكتبة أنشأتها فيسبوك عام ألفين وثلاثة عشر. وReactDOM حزمة العرض في المتصفح وعلى الخادم. وJSX امتداد لبناء جملة JavaScript. والخطافات طريقة لاستخدام الحالة وميزات React من دون كتابة أصناف. وNext.js إطار عمل في React يضم العرض من الخادم وتقسيم الشيفرة وتحسين الأداء."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-react-index-p03",
+      "kicker": "المكوّنات",
+      "kicker_en": "Components",
+      "title": "دوال تعيد عناصر",
+      "title_en": "Functions that return elements",
+      "title_px": 88,
+      "item_px": 32,
+      "item_pad": 16,
+      "items": [
+        "كل ما على الشاشة جزء من مكوّن",
+        "تطبيق React مكوّنات داخل مكوّنات",
+        "دالة تقبل خصائص وتعيد عنصرًا"
+      ],
+      "reveal_at": 2.6,
+      "narration": "المكوّنات هي لبنات البناء. كل ما على الشاشة في تطبيق React جزء من مكوّن، والتطبيق كله مكوّنات داخل مكوّنات. والمكوّن الدالي دالة JavaScript تقبل كائن خصائص وتعيد عنصر React يصف ما يُعرض. وهناك أيضًا المكوّنات الصنفية المعرّفة بصنف ES6."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-react-index-p04",
+      "kicker": "الخصائص والحالة",
+      "kicker_en": "Props and state",
+      "title": "ما يأتي من الأب وما يعيش في المكوّن",
+      "title_en": "What comes in, what lives inside",
+      "title_px": 84,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "الخصائص تُمرَّر من الأعلى",
+        "الحالة داخل المكوّن نفسه",
+        "التغيير يعيد العرض"
+      ],
+      "reveal_at": 2.6,
+      "narration": "الخصائص تُمرَّر إلى المكوّن من أبيه، وهي للقراءة. أما الحالة فتعيش داخل المكوّن وتتغير مع الزمن، وكل تغيير فيها يعيد عرض ما يعتمد عليها. هذان المفهومان مع المكوّنات يشكّلون المفاهيم الأساسية الثلاثة في React."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-react-index-p05",
+      "kicker": "لماذا التركيب",
+      "kicker_en": "Why composition",
+      "title": "تصميم معياري",
+      "title_en": "Modular by design",
+      "title_px": 88,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "React يطابق نظام التصميم",
+        "تصميم المكوّن قبل الصفحة",
+        "إعادة استخدام الأجزاء"
+      ],
+      "reveal_at": 2.6,
+      "narration": "React يركّز على التركيب، يستطيع مطابقة عناصر نظام التصميم لديك بدقة. وتصميم الواجهة يصبح تفكيرًا معياريًا: تصمّم المكوّنات الفردية قبل تجميع صفحة، فتفهم نطاق كل مكوّن وغرضه قبل أن تلتقي به في سياق أوسع."
+    },
+    {
+      "template": "takeaway",
+      "id": "patterns-dev-react-index-p06",
+      "eyebrow": "خلاصة الدرس",
+      "eyebrow_en": "What stays with you",
+      "title": "ثلاثة مفاهيم تكفي",
+      "title_en": "Three concepts carry it",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "مكوّنات وخصائص وحالة",
+        "كل نمط في الفصل مبني عليها",
+        "التركيب قبل الصفحة الكاملة"
+      ],
+      "reveal_at": 2.2,
+      "narration": "الخلاصة أن React يقوم على ثلاثة مفاهيم: مكوّنات وخصائص وحالة، وكل نمط في هذا الفصل مبني عليها. اقرأ كل نمط وأنت تسأل: أي مشكلة في التركيب أو مشاركة الحالة يحل هذا النمط؟"
+    },
+    {
+      "id": "patterns-dev-react--index-closing",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "العرض في جانب العميل",
+      "title_en": "Client-side Rendering",
+      "title_px": 104,
+      "byline": "العرض في جانب العميل",
+      "url": "/book/patterns-dev/react/client-side-rendering/",
+      "note": "Patterns.dev — Lydia Hallie & Addy Osmani (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+      "reveal_at": "auto",
+      "narration": "نبدأ بأنماط العرض نفسها. الأول هو العرض في جانب العميل: مستند شبه فارغ، وشيفرة JavaScript تبني كل شيء في المتصفح."
+    }
+  ]
+}

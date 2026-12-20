@@ -1,0 +1,157 @@
+{
+  "id": "patterns-dev/react--client-side-rendering",
+  "book": "patterns-dev",
+  "title": "Client-side Rendering (العرض في جانب العميل)",
+  "head_left": "Patterns.dev — Web Design Patterns (أنماط تصميم تطبيقات الويب)",
+  "head_right": "React patterns (أنماط React)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "content/patterns-dev/react--client-side-rendering.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "patterns-dev-client-side-rendering-p01",
+      "eyebrow": "أنماط العرض",
+      "eyebrow_en": "Rendering patterns",
+      "title": "العرض في جانب العميل",
+      "title_en": "Client-side Rendering",
+      "title_px": 118,
+      "byline": "Lydia Hallie & Addy Osmani",
+      "lede": "الخادم يرسل مستندًا شبه فارغ، والمتصفح يبني كل شيء: DOM والبيانات والتوجيه وكل بكسل. النموذج الذي أنتج تطبيقات الصفحة الواحدة.",
+      "stats": [
+        {
+          "value": "HTML",
+          "label": "شبه فارغ في البداية"
+        },
+        {
+          "value": "createRoot",
+          "label": "نقطة التركيب"
+        },
+        {
+          "value": "TTFB",
+          "label": "سريع، و FCP متأخر"
+        }
+      ],
+      "reveal_at": 2.2,
+      "narration": "بعد أن عرفنا مكوّنات React، نسأل من أين تُعرض هذه المكوّنات. أول نمط هو العرض في جانب العميل، وهو النموذج الذي جعل تطبيقات الصفحة الواحدة ممكنة."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-client-side-rendering-p02",
+      "kicker": "ما يحدث",
+      "kicker_en": "What happens",
+      "title": "الخادم يسلّم هيكلًا والمتصفح يبني",
+      "title_en": "A shell, then the browser builds",
+      "title_px": 86,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "مستند HTML شبه فارغ",
+        "برنامج صغير ينزّل الشيفرة وينفّذها",
+        "الشيفرة تبني DOM وتجلب البيانات"
+      ],
+      "reveal_at": 2.6,
+      "narration": "يرسل الخادم مستند HTML شبه فارغ. ثم ينزّل برنامج بوتستراب صغير شيفرة JavaScript ويفرّها وينفّذها، وهي تبني DOM وتجلب البيانات وتربط التوجيه وترسم كل بكسل يراه المستخدم. دور الخادم الوحيد أن يسلّم الهيكل والشيفرة."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-client-side-rendering-p03",
+      "kicker": "ما أتاحه",
+      "kicker_en": "What it enabled",
+      "title": "تطبيق يشبه البرنامج المثبّت",
+      "title_en": "An app that feels installed",
+      "title_px": 86,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "انتقالات فورية بين المسارات",
+        "تحديثات متفائلة",
+        "لا تحميل للصفحة من جديد"
+      ],
+      "reveal_at": 2.6,
+      "narration": "هذا النموذج هو ما دفع ظهور تطبيقات الصفحة الواحدة. جعل تطبيقات الويب تبدو كبرمجيات مثبّتة: انتقالات فورية بين المسارات، وتحديثات متفائلة تُظهر النتيجة قبل تأكيد الخادم، وتفاعل غني دون أن تُحمَّل الصفحة من جديد أبدًا."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-client-side-rendering-p04",
+      "kicker": "أين يناسب",
+      "kicker_en": "Where it fits",
+      "title": "لوحات محمية وأدوات داخلية",
+      "title_en": "Authed dashboards and internal tools",
+      "title_px": 84,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "صفحة خلف مصادقة",
+        "جلسة طويلة توزّع كلفة الحزمة",
+        "تفاعل كثيف وذا حالة"
+      ],
+      "reveal_at": 2.6,
+      "narration": "لا يزال هذا النمط مفيدًا اليوم، لكن موقعه ضاق. يناسب الصفحات خلف نظام مصادقة لا تحتاج فهرسة، والتطبيقات التي يفتحها المستخدم مرة ويبقى فيها فتوزّع الجلسة الطويلة كلفة الحزمة، والأدوات كثيفة التفاعل وذا الحالة مثل جداول البيانات ولوحات التصميم."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-client-side-rendering-p05",
+      "kicker": "أين لا يناسب",
+      "kicker_en": "Where it doesn't",
+      "title": "محتوى يُفهرس ويُشارك",
+      "title_en": "Content that is indexed and shared",
+      "title_px": 82,
+      "item_px": 28,
+      "item_pad": 12,
+      "items": [
+        "صفحات تحتاج فهرسة ومعاينات روابط",
+        "زائر جديد يغادر بسرعة",
+        "LCP و TTFB مقاييس أعمال"
+      ],
+      "reveal_at": 2.6,
+      "narration": "هذا النمط لا يناسب الصفحات التي يجب أن تفهرسها محركات البحث أو تُشارك عبر معاينات الروابط، ولا الصفحات التي يصلها زائر جديد ويغادر بسرعة مثل صفحات التسويق والمدونات والأخبار، ولا الحالات التي يكون فيها زمن أكبر محتوى مرئي وزمن أول بايت مقاييس أعمال حرجة."
+    },
+    {
+      "template": "takeaway",
+      "id": "patterns-dev-client-side-rendering-p06",
+      "eyebrow": "خلاصة الدرس",
+      "eyebrow_en": "What stays with you",
+      "title": "ابدأ من المحتوى",
+      "title_en": "Start from the content",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "العرض في جانب العميل يزيح العمل إلى المتصفح",
+        "المحتوى العام يريد نموذجًا هجينًا",
+        "الجلسات الطويلة تتحمّل الكلفة"
+      ],
+      "reveal_at": 2.2,
+      "narration": "الخلاصة أن هذا النمط ينقل العمل من الخادم إلى العميل، وهذا يزيح منحنى الأداء: زمن أول بايت سريع، وأول رسم متأخر. اختره للأدوات واللوحات المحمية، واختر النموذج الهجين حين يكون المحتوى هو ما يهم."
+    },
+    {
+      "id": "patterns-dev-react--client-side-rendering-closing",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "النمط المركّب",
+      "title_en": "Compound Pattern",
+      "title_px": 104,
+      "byline": "النمط المركّب",
+      "url": "/book/patterns-dev/react/compound-pattern/",
+      "note": "Patterns.dev — Lydia Hallie & Addy Osmani (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+      "reveal_at": "auto",
+      "narration": "من أنماط العرض إلى أنماط تركيب المكوّنات. الدرس التالي عن النمط المركّب: مكوّنات تتشارك الحالة وتُعرض معًا."
+    }
+  ]
+}

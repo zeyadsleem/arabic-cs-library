@@ -1,0 +1,157 @@
+{
+  "id": "patterns-dev/react--hoc-pattern",
+  "book": "patterns-dev",
+  "title": "HOC Pattern (نمط المكوّن من رتبة عليا)",
+  "head_left": "Patterns.dev — Web Design Patterns (أنماط تصميم تطبيقات الويب)",
+  "head_right": "React patterns (أنماط React)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "content/patterns-dev/react--hoc-pattern.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "patterns-dev-hoc-pattern-p01",
+      "eyebrow": "أنماط التركيب",
+      "eyebrow_en": "Composition patterns",
+      "title": "نمط المكوّن من رتبة عليا",
+      "title_en": "HOC Pattern",
+      "title_px": 118,
+      "byline": "Lydia Hallie & Addy Osmani",
+      "lede": "دالة تقبل مكوّنًا وتعيد مكوّنًا جديدًا يلفّه بسلوك إضافي. أقدم حلول React للمشكلات العابرة للطبقات.",
+      "stats": [
+        {
+          "value": "HOC",
+          "label": "دالة لا مكوّن"
+        },
+        {
+          "value": "wrapped",
+          "label": "المكوّن الملفوف"
+        },
+        {
+          "value": "displayName",
+          "label": "اسم يظهر في أدوات التطوير"
+        }
+      ],
+      "reveal_at": 2.2,
+      "narration": "نأخذ الآن نمطًا أقدم في React: المكوّن من رتبة عليا. الفكرة أن سلوكًا واحدًا يحتاجه كثير من الشاشات، ولا نريد رشّه في كل واحدة منها."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-hoc-pattern-p02",
+      "kicker": "المشهد",
+      "kicker_en": "The scenario",
+      "title": "سلوك مطلوب في كل شاشة",
+      "title_en": "One behavior across many screens",
+      "title_px": 86,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "إطلاق حدث تحليلي عند التركيب",
+        "فقط بعد موافقة المستخدم",
+        "التكرار سهل النسيان"
+      ],
+      "reveal_at": 2.6,
+      "narration": "تخيّل قاعدة شيفرة واسعة تحتاج كل شاشة فيها إلى إطلاق حدث تحليلي عند التركيب، لكن فقط عندما يكون المستخدم قد وافق على التتبع. رشّ هذا المنطق في كل مكوّن صفحة سيكون مكررًا وسهل النسيان وكارثة حين تتغير قواعد التتبع."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-hoc-pattern-p03",
+      "kicker": "التعريف",
+      "kicker_en": "The definition",
+      "title": "دالة تأخذ مكوّنًا وتعيد مكوّنًا",
+      "title_en": "A function from component to component",
+      "title_px": 86,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "مدخلها مكوّن ومخرجها مكوّن",
+        "تضيف سلوكًا دون تعديل الأصل",
+        "المكوّن الملفوف لا يعرف شيئًا"
+      ],
+      "reveal_at": 2.6,
+      "narration": "المكوّن من رتبة عليا مجرد دالة: يقبل مكوّنًا ويعيد مكوّنًا جديدًا يلفّ الأصل بسلوك إضافي. والمكوّن الملفوف لا يحتاج أن يعرف شيئًا عن هذا السلوك. هذا الفصل هو جوهر الأمر: الصفحة تعرض، والغلاف يتولى التتبع بهدوء."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-hoc-pattern-p04",
+      "kicker": "البناء",
+      "kicker_en": "The build",
+      "title": "withAnalytics في عشر أسطر",
+      "title_en": "withAnalytics in a few lines",
+      "title_px": 84,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "يطلق الحدث عند أول تركيب",
+        "يقبل اسم الحدث كوسيط",
+        "يمرّر كل خاصية كما هي"
+      ],
+      "reveal_at": 2.6,
+      "narration": "لنبنِ الغلاف التحليلي. يطلق حدث مشاهدة عند أول تركيب للمكوّن الملفوف، ويقبل اسم الحدث كوسيط حتى يُستخدم الغلاف نفسه لأي شاشة، ويمرّر كل خاصية إلى المكوّن دون تغيير. ثم نضبط اسم العرض في أدوات التطوير ليكون واضحًا."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-hoc-pattern-p05",
+      "kicker": "التحذير",
+      "kicker_en": "The caveat",
+      "title": "الخطاف أولًا في الشيفرة الجديدة",
+      "title_en": "Hooks first in new code",
+      "title_px": 82,
+      "item_px": 28,
+      "item_pad": 12,
+      "items": [
+        "خطاف مخصص أسبق في الشيفرة الجديدة",
+        "النمط باقٍ في الشيفرة القديمة",
+        "withAuth و connect أمثلة حية"
+      ],
+      "reveal_at": 2.6,
+      "narration": "تحذير الصفحة يستحق التكرار: في قاعدة شيفرة جديدة تمامًا ستستخدم عادةً خطافًا مخصصًا قبل المكوّن من رتبة عليا. لكن النمط حاضر في شيفرة الإنتاج طويلة العمر مثل withAuth و withTranslation و connect من React Redux، ولذلك يستحق الفهم حتى لو لم تكتبه بنفسك."
+    },
+    {
+      "template": "takeaway",
+      "id": "patterns-dev-hoc-pattern-p06",
+      "eyebrow": "خلاصة الدرس",
+      "eyebrow_en": "What stays with you",
+      "title": "غلاف يفصل الهموم",
+      "title_en": "A wrapper that separates concerns",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "الغلاف يضيف سلوكًا دون لمس الأصل",
+        "الخصائص تمرّ كما هي",
+        "افهمه ولو كتبت الخطافات"
+      ],
+      "reveal_at": 2.2,
+      "narration": "الخلاصة أن المكوّن من رتبة عليا يفصل همًّا عابرًا للطبقات عن مكوّن يعرض فقط. الغلاف يضيف السلوك، والأصل يبقى كما هو، والخصائص تمرّ دون تغيير. وفي الشيفرة الجديدة ابدأ بالخطافات، وافهم هذا النمط لما ستلقاه في الشيفرة القديمة."
+    },
+    {
+      "id": "patterns-dev-react--hoc-pattern-closing",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "نمط الخطافات",
+      "title_en": "Hooks Pattern",
+      "title_px": 104,
+      "byline": "نمط الخطافات",
+      "url": "/book/patterns-dev/react/hooks-pattern/",
+      "note": "Patterns.dev — Lydia Hallie & Addy Osmani (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+      "reveal_at": "auto",
+      "narration": "بعد الأصناف والأغلفة، جاءت الخطافات لتغيّر صورة الأنماط في React. الدرس التالي عنها."
+    }
+  ]
+}
