@@ -3,7 +3,7 @@
  "book": "kinney",
  "title": "Speculation Rules & bfcache Optimization (قواعد التخمين وتحسين ذاكرة bfcache)",
  "head_left": "React Performance (أداء React)",
- "head_right": "Lecture 9 of 16 (المحاضرة 9 من 16)",
+ "head_right": "Speculation Rules & bfcache Optimization",
  "voice": {
   "name": "Achird",
   "register": "فصحى تعليمية هادئة"
