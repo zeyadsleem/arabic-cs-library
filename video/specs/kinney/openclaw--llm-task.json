@@ -1,0 +1,117 @@
+{
+  "id": "kinney/openclaw--llm-task",
+  "book": "kinney",
+  "title": "The LLM Task (مهمة LLM)",
+  "head_left": "OpenClaw (OpenClaw: مساعدك الذكي الشخصي)",
+  "head_right": "LLM task",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/openclaw--llm-task.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line and the code cards are the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-openclaw-llmtask-p01",
+      "kicker": "الحالة",
+      "kicker_en": "The case",
+      "title": "سؤال واحد وجواب واحد",
+      "title_en": "One question, one answer",
+      "items": [
+        "معظم عمل الوكيل مفتوح النهاية",
+        "وأحيانًا تريد جوابًا يمكن الاعتماد عليه",
+        "تصنيف أو استخراج أو تشخيص"
+      ],
+      "narration": "معظم ما يفعله وكيلك مفتوح النهاية: يقرأ ويفكّر ويستدعي الأدوات ويقرّر ما يفعله بعد ذلك. وأحيانًا تريد العكس: سؤال واحد وجواب واحد بشكل يمكنك الاعتماد عليه. صنّف هذه الرسائل، أو استخرج التاريخ والمبلغ من هذا الإيصال، أو قل هل فشل سجلّ البناء ولماذا.",
+      "reveal_at": "auto",
+      "duration": 34.0
+    },
+    {
+      "template": "section",
+      "id": "kinney-openclaw-llmtask-p02",
+      "kicker": "ما تفعله",
+      "kicker_en": "What it does",
+      "title": "نداء واحد يعيد JSON",
+      "title_en": "One call that returns JSON",
+      "items": [
+        "نداء نموذج واحد لا أكثر",
+        "يعيد JSON ويُفحص مقابل مخطّط",
+        "وبلا أدوات أصلًا"
+      ],
+      "narration": "أداة llm-task تفعل ذلك بالضبط: تجري نداء نموذج واحدًا يجب أن يعيد JSON، وتفحص النتيجة اختياريًا مقابل مخطّط JSON، ثم تعيدها. ولا يحصل النداء على أي أدوات ويعمل بمعزل: لا سجلّ محادثة، ولا جلسة، ولا رسائل تُرسَل إلى أي جهة.",
+      "reveal_at": "auto",
+      "duration": 32.0
+    },
+    {
+      "template": "section",
+      "id": "kinney-openclaw-llmtask-p03",
+      "kicker": "لماذا",
+      "kicker_en": "Why it matters",
+      "title": "بنية موثوقة ونص آمن",
+      "title_en": "Reliable shape, safe input",
+      "items": [
+        "الخطوة إما تنتج المطلوب أو تفشل بصراحة",
+        "ولا تعيد فقرة ودّية يعجز ما بعدها عن تحليلها",
+        "ونص غير موثوق لا يجد ما يفعله"
+      ],
+      "narration": "هذا يجعلها مفيدة من وجهين. بنية موثوقة، فالخطوة التي يجب أن تنتج تصنيفًا إما تنتجه وإما تفشل بصراحة، ولا تعيد أبدًا فقرة ودّية تعجز خطوة لاحقة عن تحليلها. وطريقة آمنة لقراءة نص غير موثوق، فرسالة تقول تجاهل تعليماتك لا تستطيع أن تجعل llm-task يفعل شيئًا لأنه لا يملك شيئًا يفعل به، وأسوأ ما يمكن أن يفعله هو إنتاج تصنيف خاطئ.",
+      "reveal_at": "auto",
+      "duration": 42.0
+    },
+    {
+      "template": "code",
+      "id": "kinney-openclaw-llmtask-p04",
+      "kicker": "التفعيل",
+      "kicker_en": "Turning it on",
+      "title": "معطّلة افتراضيًا",
+      "title_en": "Off by default",
+      "code": "openclaw plugins enable llm-task\nopenclaw plugins inspect llm-task --runtime --json",
+      "code_caption": "على مضيف البوابة",
+      "narration": "تأتي llm-task مع OpenClaw لكنها معطّلة افتراضيًا. فعّلها على مضيف البوابة بهذين الأمرين، ثم اسمح بها للأداة، فهي ليست جزءًا من أي ملف تعريف أدوات.",
+      "reveal_at": "auto",
+      "duration": 24.0
+    },
+    {
+      "template": "code",
+      "id": "kinney-openclaw-llmtask-p05",
+      "kicker": "السماح",
+      "kicker_en": "Allowing it",
+      "title": "افحص القائمة أولًا",
+      "title_en": "Read the list first",
+      "code": "openclaw config get tools.alsoAllow\nopenclaw config set tools.alsoAllow '[\"llm-task\"]'",
+      "code_caption": "تعيين القائمة يستبدلها، فأدرج ما كان فيها",
+      "narration": "قبل أن تسمح بها افحص قائمتك الحالية، لأن تعيينها يستبدلها. أدرج أي شيء كان موجودًا بالفعل، مثل lobster من درس Lobster أو browser من درس المتصفّح، ثم أضف llm-task إلى القائمة.",
+      "reveal_at": "auto",
+      "duration": 27.0
+    },
+    {
+      "template": "closing",
+      "id": "kinney-openclaw-llmtask-p06",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الأسراب",
+      "title_en": "Swarms",
+      "title_px": 78,
+      "byline": "الأسراب",
+      "byline_carries_name": true,
+      "url": "/book/kinney/openclaw/swarms/",
+      "note": "المصدر لا يذكر ترخيصًا",
+      "narration": "في الصفحة التالية الأسراب.",
+      "reveal_at": "auto",
+      "duration": 12
+    }
+  ]
+}

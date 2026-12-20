@@ -1,0 +1,104 @@
+{
+  "id": "kinney/openclaw--gmail-and-google-calendar-integration",
+  "book": "kinney",
+  "title": "Gmail and Google Calendar Integration (تكامل Gmail وGoogle Calendar)",
+  "head_left": "OpenClaw (OpenClaw: مساعدك الذكي الشخصي)",
+  "head_right": "Gmail and Calendar",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/openclaw--gmail-and-google-calendar-integration.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line and the code cards are the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-openclaw-gmail-p01",
+      "kicker": "قدرتان",
+      "kicker_en": "Two capabilities",
+      "title": "عند الطلب أو بالأحداث",
+      "title_en": "On demand, or event-driven",
+      "items": [
+        "وصول عند الطلب: تطلب الفحص فيفحص",
+        "ووصول مدفوع بالأحداث: يخطرك Gmail",
+        "والثاني يحتاج خطاف ويب على Pub/Sub"
+      ],
+      "narration": "هناك قدرتان منفصلتان. الوصول عند الطلب، وهو أن تطلب من OpenClaw أن يفحص صندوق بريدك أو تقويمك. والوصول المدفوع بالأحداث، وهو أن يُخطر Gmail تطبيق OpenClaw تلقائيًا عند وصول رسائل جديدة. وهذا الثاني يتطلب إعداد خطاف ويب إضافي على Pub/Sub.",
+      "reveal_at": "auto",
+      "duration": 33.0
+    },
+    {
+      "template": "section",
+      "id": "kinney-openclaw-gmail-p02",
+      "kicker": "من أين تبدأ",
+      "kicker_en": "Where to start",
+      "title": "ابدأ بالأسهل",
+      "title_en": "Start with the easier one",
+      "items": [
+        "الوصول عند الطلب أسهل بكثير",
+        "ولا يكشف نقطة نهاية",
+        "فابدأ به ثم أضف الأحداث"
+      ],
+      "narration": "ابدأ بالوصول عند الطلب. فهو أسهل بكثير، ولا يتطلب كشف نقطة نهاية لخطاف ويب على الإنترنت. وحين يعمل ذلك وتطمئن إليه، تأتي القدرة الثانية بعده.",
+      "reveal_at": "auto",
+      "duration": 22.0
+    },
+    {
+      "template": "section",
+      "id": "kinney-openclaw-gmail-p03",
+      "kicker": "أين تُشغَّل",
+      "kicker_en": "Where it runs",
+      "title": "حيث تعمل البوابة",
+      "title_en": "Where the gateway runs",
+      "items": [
+        "الأوامر مكانها جهاز البوابة",
+        "وبصفتك مستخدم النظام الذي يشغّلها",
+        "وإن كانت بعيدة فاتصل بها أولًا"
+      ],
+      "narration": "انتبه إلى مكان الأوامر في هذا الدرس. يستخدم الوكيل gog عبر تشغيله على الجهاز الذي يستضيف البوابة، ويستخدم بيانات الاعتماد المخزّنة لمستخدم نظام التشغيل الذي يشغّل البوابة. فكل أمر هنا مكانه ذلك الجهاز وبصفتك ذلك المستخدم. وإن كانت البوابة على جهاز بعيد فاتصل به أولًا ثم نفّذ الأوامر هناك.",
+      "reveal_at": "auto",
+      "duration": 36.0
+    },
+    {
+      "template": "code",
+      "id": "kinney-openclaw-gmail-p04",
+      "kicker": "التثبيت",
+      "kicker_en": "Installing",
+      "title": "أداة gog",
+      "title_en": "The gog tool",
+      "code": "brew install openclaw/tap/gogcli\ngo install github.com/openclaw/gogcli/cmd/gog@latest",
+      "code_caption": "الأول لـ Homebrew، والثاني إن كان لديك Go",
+      "narration": "على الجهاز الذي تشغّل عليه البوابة ثبّت الأداة. مع Homebrew يكفي الأمر الأول. وإن كنت لا تستخدم Homebrew هناك لكن لديك تثبيت Go متوافق، فالأمر الثاني يثبّتها من المصدر.",
+      "reveal_at": "auto",
+      "duration": 27.0
+    },
+    {
+      "template": "closing",
+      "id": "kinney-openclaw-gmail-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "عرض توضيحي لذاكرة OpenClaw",
+      "title_en": "Demonstrating OpenClaw's Memory",
+      "title_px": 78,
+      "byline": "عرض توضيحي لذاكرة OpenClaw",
+      "byline_carries_name": true,
+      "url": "/book/kinney/openclaw/demonstrating-openclaw-memory/",
+      "note": "المصدر لا يذكر ترخيصًا",
+      "narration": "في الصفحة التالية عرض توضيحي لذاكرة OpenClaw.",
+      "reveal_at": "auto",
+      "duration": 12
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "id": "kinney/openclaw--syncing-cookies-to-a-remote-gateway",
+  "book": "kinney",
+  "title": "Syncing Cookies to a Remote Gateway (مزامنة الكوكيز إلى بوابة بعيدة)",
+  "head_left": "OpenClaw (OpenClaw: مساعدك الذكي الشخصي)",
+  "head_right": "Cookie sync",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/openclaw--syncing-cookies-to-a-remote-gateway.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-openclaw-cookies-p01",
+      "kicker": "المشكلة",
+      "kicker_en": "The problem",
+      "title": "متصفح بعيد فارغ",
+      "title_en": "An empty remote browser",
+      "items": [
+        "البوابة على جهاز آخر تعني متصفحًا على ذلك الجهاز",
+        "وذاك Chrome جديد بلا تسجيل دخول",
+        "فأول صفحة خلف حساب تصطدم بجدار"
+      ],
+      "narration": "حين يعمل Gateway لديك على جهاز آخر، يعمل متصفحه على ذلك الجهاز أيضًا. وذلك المتصفح نسخة Chrome جديدة بلا أي تسجيل دخول، فبمجرد أن يحتاج وكيلك إلى شيء خلف تسجيل الدخول، كإشعارات GitHub أو لوحة تحكم أو أداة داخلية، يصطدم بجدار.",
+      "reveal_at": "auto",
+      "duration": 33.0
+    },
+    {
+      "template": "section",
+      "id": "kinney-openclaw-cookies-p02",
+      "kicker": "الحل",
+      "kicker_en": "The fix",
+      "title": "نسخ الكوكيز",
+      "title_en": "Copying the cookies",
+      "items": [
+        "تنسخ كوكيز المواقع التي تختارها",
+        "من Chrome على جهاز Mac",
+        "إلى ملف تعريف على البوابة البعيدة"
+      ],
+      "narration": "لذلك بضع طرق، وهذا الدرس يتناول واحدة منها: مزامنة الكوكيز. وهي تنسخ كوكيز تسجيل الدخول للمواقع التي تختارها من Chrome على جهاز Mac لديك إلى ملف تعريف متصفح على البوابة البعيدة، وتبقيها محدّثة.",
+      "reveal_at": "auto",
+      "duration": 26.0
+    },
+    {
+      "template": "section",
+      "id": "kinney-openclaw-cookies-p03",
+      "kicker": "الثمن",
+      "kicker_en": "The cost",
+      "title": "جلساتك في يد وكيلك",
+      "title_en": "Your sessions in your agent's hands",
+      "items": [
+        "ملف تعريف بكوكيزك يتصرف بوصفه أنت",
+        "ويستطيع وكيل استخدامه دون إشراف",
+        "فزامن أقل عدد ممكن من المواقع"
+      ],
+      "narration": "قبل أن تشغّل شيئًا هنا، اعرف الثمن. ملف تعريف يحتوي كوكيزك يستطيع أن يتصرف بوصفه أنت على تلك المواقع، ويستطيع وكيل استخدامه دون إشراف، بلا أحد أمام المكتب يوافق على أي شيء. فاقرأ قسم الأمان، وزامن أقل عدد ممكن من المواقع.",
+      "reveal_at": "auto",
+      "duration": 32.0
+    },
+    {
+      "template": "section",
+      "id": "kinney-openclaw-cookies-p04",
+      "kicker": "الملفات",
+      "kicker_en": "The profiles",
+      "title": "ثلاثة ملفات مدمجة",
+      "title_en": "Three built-in profiles",
+      "items": [
+        "openclaw معزول وبلا تسجيل دخول",
+        "user يتصل بنسخة Chrome المسجّلة لديك",
+        "chrome يشغّل متصفحك عبر إضافة"
+      ],
+      "narration": "يشغّل OpenClaw متصفحًا عبر ملف تعريف مسمّى، وهناك ثلاثة ملفات تعريف مدمجة، وأيّها تستخدم هو ما يحدد كوكيز مَن تكون بحوزة الوكيل. openclaw هو الافتراضي، معزول وبلا أي تسجيل دخول. وuser يتصل بنسخة Chrome الحقيقية لديك المسجّلة دخولها، ويحتاج إلى شخص أمام الحاسوب ليوافق عليه. وchrome يشغّل متصفحًا مفتوحًا لديك بالفعل عبر إضافة Chrome.",
+      "reveal_at": "auto",
+      "duration": 42.0
+    },
+    {
+      "template": "closing",
+      "id": "kinney-openclaw-cookies-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "سير عمل Lobster",
+      "title_en": "Lobster Workflows",
+      "title_px": 78,
+      "byline": "سير عمل Lobster",
+      "byline_carries_name": true,
+      "url": "/book/kinney/openclaw/lobster-workflows/",
+      "note": "المصدر لا يذكر ترخيصًا",
+      "narration": "في الصفحة التالية سير عمل Lobster.",
+      "reveal_at": "auto",
+      "duration": 12
+    }
+  ]
+}

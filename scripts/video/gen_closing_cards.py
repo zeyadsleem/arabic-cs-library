@@ -274,11 +274,18 @@ def plan(spec_path, manifest, order, licences, deeds):
                 "القسم %s" % number.translate(DIGITS).replace(".", "٫")
             narration = "في الصفحة التالية %s." % arabic
         else:
-            # an index page inside the chapter: it opens the sections that follow it
-            # Naming the sections an index opens reads as nonsense when a section
-            # name is itself a prepositional phrase ("مع WASI"), so the sentence names
-            # the destination and lets the page carry its own contents.
-            byline = "الفهرس"
+            # A destination with no section number in its title - an index page, or a
+            # section of a book whose pages are not numbered. The byline is the
+            # destination's row label when that row exists, because the card and the
+            # row must not name the page two ways; when it does not exist yet, the
+            # card names the page's own Arabic title. It never falls back to
+            # "الفهرس": on 20 Dec that placeholder was what the generator produced for
+            # the nine openclaw pages, and a card that says "the index" while pointing
+            # at a lesson is worse than one that names the lesson directly. The pilot's
+            # fourteen shipped cards read "القسم التالي · <title>", so this is the shape
+            # already on the site rather than a second one.
+            byline = row_label("/book/%s/%s/%s/" % (book, chapter, nxt)) or \
+                "القسم التالي · %s" % arabic
             narration = "في الصفحة التالية %s." % arabic
         url = "/book/%s/%s/%s/" % (book, chapter, nxt)
 
@@ -311,7 +318,16 @@ def plan(spec_path, manifest, order, licences, deeds):
     }
     if not (licences[book].get("required_credit") or "").strip():
         return None, ["licence row has no required_credit"]
-    if not credit_line(licences[book], deeds)[1]:
+    # A book whose source states no licence has no deed to fetch, so there is no
+    # URI to require and the note is the absence itself: "المصدر لا يذكر ترخيصًا",
+    # which is what fourteen kinney closing cards already print, typed by hand
+    # before this check existed. Requiring a deed URI for those books refused every
+    # one of them, which is why the nine openclaw pages could not be given a card.
+    # The absence is not a licence claim: licences.tsv carries the evidence_url and
+    # the reading that produced it, and this branch only stops asking for a URI that
+    # cannot exist.
+    no_licence = (licences[book].get("source_states_no_licence") or "").strip().lower() == "yes"
+    if not credit_line(licences[book], deeds)[1] and not no_licence:
         return None, ["no verified deed URI for %r in video/licence-deeds.tsv"
                       % (licences[book].get("licence_id") or "")]
     return scene, None

@@ -1,0 +1,105 @@
+{
+  "id": "kinney/openclaw--choosing-a-dm-policy",
+  "book": "kinney",
+  "title": "Choosing a DM Policy (اختيار سياسة الرسائل المباشرة)",
+  "head_left": "OpenClaw (OpenClaw: مساعدك الذكي الشخصي)",
+  "head_right": "DM policy",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/openclaw--choosing-a-dm-policy.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line and the code cards are the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-openclaw-dmpolicy-p01",
+      "kicker": "الباب",
+      "kicker_en": "The door",
+      "title": "قناة تعني بابًا",
+      "title_en": "A channel is a door",
+      "items": [
+        "روبوتات Telegram عامة بالاسم",
+        "وتطبيقات Slack يراسلها من في مساحة العمل",
+        "ورقم هاتف يتلقى من أي شخص"
+      ],
+      "narration": "عندما تضيف قناة فأنت تمنح وكيلك بابًا أماميًا يمكن لأي شخص على تلك المنصة أن يطرقه. روبوتات Telegram عامة بالاسم، وتطبيقات Slack يمكن لمن في مساحة العمل مراسلتها، ورقم هاتف يمكنه تلقي رسالة من أي شخص. ولهذا تملك كل قناة سياسة رسائل مباشرة.",
+      "reveal_at": "auto",
+      "duration": 33.0
+    },
+    {
+      "template": "section",
+      "id": "kinney-openclaw-dmpolicy-p02",
+      "kicker": "القيم الأربع",
+      "kicker_en": "The four policies",
+      "title": "أربع سياسات لا واحدة",
+      "title_en": "Four policies",
+      "items": [
+        "pairing يمنح رمز إقران توافق عليه",
+        "allowlist يتجاهل من ليس في القائمة",
+        "open يفتح الباب للجميع",
+        "disabled يغلق القناة"
+      ],
+      "narration": "السياسة تُضبط بـ dmPolicy وتقبل إحدى أربع قيم، وهي تقدم لا قائمة من متساوين. pairing هي الافتراضية، فتحصل على رمز إقران توافق عليه. وallowlist تتجاهل بصمت من ليس في قائمة مسموحة. وopen تتيح لأي شخص أن يتحدث إلى وكيلك، وتلك لا تُستعمل تقريبًا أبدًا. وdisabled تتجاهل كل الرسائل، وتصلح لقناة لا تستخدمها.",
+      "reveal_at": "auto",
+      "duration": 40.0
+    },
+    {
+      "template": "code",
+      "id": "kinney-openclaw-dmpolicy-p03",
+      "kicker": "الموافقة",
+      "kicker_en": "Approving",
+      "title": "أمر واحد يقبل المرسل",
+      "title_en": "One command admits a sender",
+      "code": "openclaw pairing approve telegram <code>",
+      "code_caption": "على الجهاز الذي يستضيف البوابة",
+      "narration": "حين يرسل شخص لم توافق عليه رسالة، لا يصل إلى الوكيل، بل يرد OpenClaw برسالة قصيرة فيها معرّفه ورمز إقران والأمر الذي تشغله للموافقة عليه. شغّل هذا الأمر على الجهاز الذي يستضيف البوابة، وبمجرد الموافقة تصل رسائل المرسل.",
+      "reveal_at": "auto",
+      "duration": 31.0
+    },
+    {
+      "template": "section",
+      "id": "kinney-openclaw-dmpolicy-p04",
+      "kicker": "حدّها",
+      "kicker_en": "Its limit",
+      "title": "الدخول لا الأفعال",
+      "title_en": "Who gets in, not what they can do",
+      "items": [
+        "السياسة تقرّر وصول الرسائل فقط",
+        "وما يُسمح به يُضبط في سياسة الأدوات",
+        "فأنت تحتاج الاثنين"
+      ],
+      "narration": "للسياسة حدّ ينبغي أن تعرفه. هي تقرر فقط ما إذا كانت رسائل المرسل تصل إلى وكيلك، وأما ما يُسمح لتلك المحادثة بفعله بعد ذلك فيُتحكم به بشكل منفصل عبر سياسة الأدوات والموافقات. أنت بحاجة إلى كليهما، وواحدة منهما لا تكفي وحدها.",
+      "reveal_at": "auto",
+      "duration": 30.0
+    },
+    {
+      "template": "closing",
+      "id": "kinney-openclaw-dmpolicy-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "أفكار أتمتة يمكنك تجربتها",
+      "title_en": "Automation Ideas to Try",
+      "title_px": 78,
+      "byline": "أفكار أتمتة يمكنك تجربتها",
+      "byline_carries_name": true,
+      "url": "/book/kinney/openclaw/automation-ideas/",
+      "note": "المصدر لا يذكر ترخيصًا",
+      "narration": "في الصفحة التالية أفكار أتمتة يمكنك تجربتها.",
+      "reveal_at": "auto",
+      "duration": 12
+    }
+  ]
+}

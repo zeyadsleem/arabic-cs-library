@@ -1,0 +1,107 @@
+{
+  "id": "kinney/openclaw--connecting-a-remote-node",
+  "book": "kinney",
+  "title": "Connecting a Remote Node (الاتصال بـ OpenClaw البعيد بوصفه عقدة)",
+  "head_left": "OpenClaw (OpenClaw: مساعدك الذكي الشخصي)",
+  "head_right": "Remote node",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/openclaw--connecting-a-remote-node.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line and the code card are the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-openclaw-remotenode-p01",
+      "kicker": "التقسيم",
+      "kicker_en": "The split",
+      "title": "بوابة على خادم وعقدة على مكتبك",
+      "title_en": "A gateway on a server, a node on your desk",
+      "items": [
+        "البوابة تبقى على خادم يعمل دائمًا",
+        "وجهاز Mac يصير عقدة",
+        "والعقدة تقدّم قدرات تحدث على الجهاز"
+      ],
+      "narration": "حتى الآن كان كل شيء يعمل على جهاز واحد. والخطوة التالية الشائعة هي وضع البوابة على خادم يعمل دائمًا، وإبقاء جهاز Mac لديك عقدة: جهاز يتصل بالبوابة ويقدّم لها قدرات يجب أن تحدث على جهاز Mac، مثل تشغيل أمر أو قيادة متصفح أو التقاط لقطة شاشة.",
+      "reveal_at": "auto",
+      "duration": 33.0
+    },
+    {
+      "template": "section",
+      "id": "kinney-openclaw-remotenode-p02",
+      "kicker": "الدوران",
+      "kicker_en": "The two roles",
+      "title": "منسّق ومقدّم قدرات",
+      "title_en": "Coordinator and provider",
+      "items": [
+        "البوابة تستقبل الرسائل وتشغّل الوكيل",
+        "وتملك الجلسات وبيانات الاعتماد",
+        "والعقدة تقدّم القدرات لا غير"
+      ],
+      "narration": "البوابة هي المنسّق: تستقبل رسائل القنوات، وتشغّل الوكيل، وتتحدث إلى مزوّد النموذج لديك، وتملك الجلسات وبيانات الاعتماد والحالة. والعقدة هي مقدّم القدرات، وليست بوابة ثانية ولا مساعدًا مستقلًا.",
+      "reveal_at": "auto",
+      "duration": 27.0
+    },
+    {
+      "template": "section",
+      "id": "kinney-openclaw-remotenode-p03",
+      "kicker": "الاتجاه",
+      "kicker_en": "The direction",
+      "title": "اتصال صادر واحد",
+      "title_en": "One outbound connection",
+      "items": [
+        "جهاز Mac يفتح اتصال WebSocket صادرًا",
+        "والاتصال الواحد يحمل الحركة في الاتجاهين",
+        "فلا حاجة لكشف خادم أوامر على الإنترنت"
+      ],
+      "narration": "يفتح جهاز Mac اتصال WebSocket صادرًا إلى البوابة، وهذا الاتصال الواحد يحمل الحركة في الاتجاهين معًا. وهذا يعني أن حاسوبك المحمول لا يحتاج أبدًا إلى كشف خادم أوامر على الإنترنت.",
+      "reveal_at": "auto",
+      "duration": 24.0
+    },
+    {
+      "template": "section",
+      "id": "kinney-openclaw-remotenode-p04",
+      "kicker": "الثمن",
+      "kicker_en": "The cost",
+      "title": "الاقتران يوسّع الوصول",
+      "title_en": "Pairing widens access",
+      "items": [
+        "بعد الموافقة تستطيع البوابة أن تطلب من العقدة",
+        "كل ما سمحت به لها",
+        "فأبقِ مجموعة القدرات صغيرة"
+      ],
+      "narration": "الاقتران يوسّع نطاق وصول البوابة إلى جهاز Mac. فبعد الموافقة على عقدة تستطيع بوابة مخترقة أن تطلب منها فعل كل ما سمحت به. ووضع البوابة على خادم يحسّن التوفّر، لكنه لا يحمي جهاز Mac، فأبقِ مجموعة القدرات الموافَق عليها صغيرة.",
+      "reveal_at": "auto",
+      "duration": 33.0
+    },
+    {
+      "template": "closing",
+      "id": "kinney-openclaw-remotenode-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مزامنة كوكيز متصفحك مع Gateway بعيد",
+      "title_en": "Syncing Your Browser Cookies to a Remote Gateway",
+      "title_px": 78,
+      "byline": "القسم التالي · مزامنة كوكيز متصفحك مع Gateway بعيد",
+      "byline_carries_name": false,
+      "url": "/book/kinney/openclaw/syncing-cookies-to-a-remote-gateway/",
+      "note": "المصدر لا يذكر ترخيصًا",
+      "narration": "في الصفحة التالية مزامنة كوكيز متصفحك مع Gateway بعيد.",
+      "reveal_at": "auto",
+      "duration": 12
+    }
+  ]
+}

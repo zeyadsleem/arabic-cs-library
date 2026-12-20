@@ -1,0 +1,104 @@
+{
+  "id": "kinney/openclaw--openclaw-setup",
+  "book": "kinney",
+  "title": "Configuring Your OpenClaw (تهيئة OpenClaw لديك)",
+  "head_left": "OpenClaw (OpenClaw: مساعدك الذكي الشخصي)",
+  "head_right": "Setup",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/openclaw--openclaw-setup.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line and the code card are the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-openclaw-setup-p01",
+      "kicker": "أول قرار",
+      "kicker_en": "The first decision",
+      "title": "اختيار النماذج",
+      "title_en": "Choosing the models",
+      "items": [
+        "النموذج الأساسي",
+        "والنموذج المساعد",
+        "ونموذج القرار والاحتياط"
+      ],
+      "narration": "بعد التثبيت تحتاج بعض أعمال التهيئة قبل أن تبدأ نسختك العمل. وأول ما تعيّنه هو النماذج التي ستستخدمها. وهذا قرار شخصي بطبيعة الحال، لكن في الإعدادات افتراضيات معقولة تصلح للبداية.",
+      "reveal_at": "auto",
+      "duration": 27.0
+    },
+    {
+      "template": "section",
+      "id": "kinney-openclaw-setup-p02",
+      "kicker": "ما تعيّنه",
+      "kicker_en": "What you set",
+      "title": "أكثر من نموذج واحد",
+      "title_en": "More than one model",
+      "items": [
+        "نموذج أساسي للعمل اليومي",
+        "ونموذج للتفكير",
+        "ووضع سريع حين تريد الجواب عاجلًا"
+      ],
+      "narration": "شاشة إعدادات النماذج لا تعيّن نموذجًا واحدًا، بل نموذجًا أساسيًا، ونموذجًا مساعدًا، ونموذج قرار، ونموذج احتياط، إلى جانب التفكير والوضع السريع. ولكل واحد منها موضعه، فتستطيع أن تُغلي نموذجًا قويًا للتفكير وتُبقي نموذجًا سريعًا لما دون ذلك.",
+      "reveal_at": "auto",
+      "duration": 31.0
+    },
+    {
+      "template": "section",
+      "id": "kinney-openclaw-setup-p03",
+      "kicker": "الأمان",
+      "kicker_en": "Security",
+      "title": "صلاحية كاملة افتراضيًا",
+      "title_en": "Full permission by default",
+      "items": [
+        "OpenClaw ينفّذ الأوامر بلا سؤال",
+        "فكّر في قائمة سماح",
+        "واطلب الإذن خارجها"
+      ],
+      "narration": "هذا الضبط اختياري، لكنه يستحق التفكير. يملك OpenClaw افتراضيًا صلاحية كاملة لتنفيذ الأوامر، وقد ترغب في أن يطلب منك الإذن قبل تشغيل أي أمر غير موجود في قائمة السماح.",
+      "reveal_at": "auto",
+      "duration": 26.0
+    },
+    {
+      "template": "code",
+      "id": "kinney-openclaw-setup-p04",
+      "kicker": "الأمر",
+      "kicker_en": "The command",
+      "title": "ضبط حذر",
+      "title_en": "A cautious preset",
+      "code": "openclaw exec-policy preset cautious",
+      "code_caption": "شغّله على الجهاز الذي تعمل عليه البوابة",
+      "narration": "هذا الأمر يضبط سياسة التنفيذ على الحذر. شغّله على الجهاز الذي تعمل عليه البوابة، لا على جهازك أنت إن كانت البوابة في مكان آخر. ودرس الأمن والموافقات يشرح ما الذي يغيّره هذا الضبط وكيف تصلك طلبات الموافقة.",
+      "reveal_at": "auto",
+      "duration": 30.0
+    },
+    {
+      "template": "closing",
+      "id": "kinney-openclaw-setup-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تهيئة OpenClaw لديك",
+      "title_en": "Configuring Your OpenClaw",
+      "title_px": 78,
+      "byline": "تهيئة OpenClaw لديك",
+      "byline_carries_name": true,
+      "url": "/book/kinney/openclaw/configuring-your-openclaw/",
+      "note": "المصدر لا يذكر ترخيصًا",
+      "narration": "في الصفحة التالية تهيئة OpenClaw لديك.",
+      "reveal_at": "auto",
+      "duration": 12
+    }
+  ]
+}

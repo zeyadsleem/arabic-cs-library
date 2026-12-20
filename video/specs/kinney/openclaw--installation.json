@@ -1,0 +1,104 @@
+{
+  "id": "kinney/openclaw--installation",
+  "book": "kinney",
+  "title": "Installing OpenClaw (تثبيت OpenClaw)",
+  "head_left": "OpenClaw (OpenClaw: مساعدك الذكي الشخصي)",
+  "head_right": "Installing",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/openclaw--installation.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line and the code card are the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-openclaw-installation-p01",
+      "kicker": "البداية",
+      "kicker_en": "Getting started",
+      "title": "طريقتان للتثبيت",
+      "title_en": "Two ways to install",
+      "items": [
+        "تنزيل التطبيق من موقع OpenClaw",
+        "أو أمر واحد في سطر الأوامر",
+        "وكلاهما يثبّت البوابة على جهازك"
+      ],
+      "narration": "لتثبيت OpenClaw طريقان. تنزّله من موقع OpenClaw في صورة تطبيق سطح مكتب لماك أو ويندوز أو لينكس، أو تشغّل أمرًا واحدًا في سطر الأوامر. وكلا الطريقين يوصلك إلى الشيء نفسه: بوابة تعمل على جهازك.",
+      "reveal_at": "auto",
+      "duration": 30.0
+    },
+    {
+      "template": "code",
+      "id": "kinney-openclaw-installation-p02",
+      "kicker": "الأمر",
+      "kicker_en": "The command",
+      "title": "سطر أوامر واحد",
+      "title_en": "One command",
+      "code": "curl -fsSL https://openclaw.ai/install.sh | bash",
+      "code_caption": "التثبيت من سطر الأوامر",
+      "narration": "هذا الأمر ينزّل سكربت التثبيت ويشغّله، فيثبّت البوابة وواجهة سطر الأوامر معًا. وهو الطريق الأسرع إن كنت مرتاحًا للطرفية، وأما التطبيق فهو الطريق الأوضح إن كنت تفضّل النقر.",
+      "reveal_at": "auto",
+      "duration": 27.0
+    },
+    {
+      "template": "section",
+      "id": "kinney-openclaw-installation-p03",
+      "kicker": "الإعداد",
+      "kicker_en": "Setup",
+      "title": "أين يعمل المساعد",
+      "title_en": "Where the assistant runs",
+      "items": [
+        "على هذا الجهاز",
+        "أو متصلًا ببوابة بعيدة",
+        "ولغرضنا: محليًا هنا"
+      ],
+      "narration": "في تطبيق سطح المكتب تسألك شاشة الإعداد أين ينبغي أن يعمل المساعد: على هذا الجهاز، أو متصلًا ببوابة OpenClaw بعيدة. ولغرض هذه الدورة نثبّته محليًا على هذا الجهاز.",
+      "reveal_at": "auto",
+      "duration": 27.0
+    },
+    {
+      "template": "section",
+      "id": "kinney-openclaw-installation-p04",
+      "kicker": "ما يُثبَّت",
+      "kicker_en": "What gets installed",
+      "title": "أكثر من تطبيق",
+      "title_en": "More than an app",
+      "items": [
+        "واجهة سطر الأوامر",
+        "ووكيل يعمل في الخلفية",
+        "يبقى بعد إغلاق التطبيق"
+      ],
+      "narration": "اتركه يمضي، فالتثبيت يستغرق بعض الوقت. وهو لا يثبّت التطبيق وحده، بل يثبّت واجهة سطر الأوامر والوكيل العامل في الخلفية أيضًا، فيبقى OpenClaw مستمرًّا في العمل بعد إغلاقك التطبيق ما دام حاسوبك يعمل.",
+      "reveal_at": "auto",
+      "duration": 30.0
+    },
+    {
+      "template": "closing",
+      "id": "kinney-openclaw-installation-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تهيئة OpenClaw",
+      "title_en": "Setting Up OpenClaw",
+      "title_px": 78,
+      "byline": "القسم التالي · تهيئة OpenClaw",
+      "byline_carries_name": false,
+      "url": "/book/kinney/openclaw/openclaw-setup/",
+      "note": "المصدر لا يذكر ترخيصًا",
+      "narration": "في الصفحة التالية تهيئة OpenClaw.",
+      "reveal_at": "auto",
+      "duration": 12
+    }
+  ]
+}

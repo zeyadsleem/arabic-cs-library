@@ -1,0 +1,120 @@
+{
+  "id": "kinney/openclaw--adding-telegram-as-a-channel",
+  "book": "kinney",
+  "title": "Adding Telegram as a Channel (إضافة Telegram بوصفها قناة)",
+  "head_left": "OpenClaw (OpenClaw: مساعدك الذكي الشخصي)",
+  "head_right": "Telegram",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/openclaw--adding-telegram-as-a-channel.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line and the code card are the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-openclaw-telegram-p01",
+      "kicker": "الروبوت",
+      "kicker_en": "The bot",
+      "title": "من BotFather",
+      "title_en": "From BotFather",
+      "items": [
+        "ابحث عن BotFather على Telegram",
+        "ثم استعمل الأمر newbot",
+        "فتحصل على اسم مستخدم ورمز"
+      ],
+      "narration": "لإضافة Telegram بوصفه قناة، تبدأ من الروبوت نفسه. اذهب إلى BotFather على Telegram، واستعمل الأمر newbot. سيُطلب منك أن تمنح روبوتك اسمًا، ثم اسم مستخدم، وحين يكتمل ذلك كله تحصل على رمز تستخدمه بعد قليل.",
+      "reveal_at": "auto",
+      "duration": 31.0
+    },
+    {
+      "template": "section",
+      "id": "kinney-openclaw-telegram-p02",
+      "kicker": "تحذير",
+      "kicker_en": "A warning",
+      "title": "الرمز سرّ",
+      "title_en": "The token is a secret",
+      "items": [
+        "من يملك الرمز يتحكّم بروبوتك",
+        "فلا تلصقه في محادثة عامة",
+        "ولا تودعه في مستودع"
+      ],
+      "narration": "قبل أن تمضي، تحذير يستحق الوقوف عنده. كل من يملك ذلك الرمز يستطيع التحكّم في روبوتك. أبقِه سرًّا، ولا تلصقه في محادثات عامة، ولا تودعه في مستودع شيفرة.",
+      "reveal_at": "auto",
+      "duration": 24.0
+    },
+    {
+      "template": "code",
+      "id": "kinney-openclaw-telegram-p03",
+      "kicker": "الإضافة",
+      "kicker_en": "Adding it",
+      "title": "قناة داخل OpenClaw",
+      "title_en": "A channel inside OpenClaw",
+      "code": "openclaw channels add --channel telegram --token <YOUR_BOT_TOKEN>",
+      "code_caption": "الرمز مكانه هنا، لا في محادثة",
+      "narration": "بهذا الرمز تُعدّ Telegram داخل OpenClaw بوصفه قناة. الأمر يضيف القناة ويأخذ الرمز من مكانه في الأمر، ولهذا لا يصلح أن تكتبه في محادثة أو أن تحفظه في ملف يُشارَك مع غيرك.",
+      "reveal_at": "auto",
+      "duration": 26.0
+    },
+    {
+      "template": "section",
+      "id": "kinney-openclaw-telegram-p04",
+      "kicker": "الإقران",
+      "kicker_en": "Pairing",
+      "title": "الخطوة التي تُنسى",
+      "title_en": "The step people forget",
+      "items": [
+        "راسل روبوتك أول مرة",
+        "فيردّ بأن الوصول غير مُهيّأ",
+        "نفّذ أمر الموافقة على جهاز البوابة"
+      ],
+      "narration": "بمجرد أن تراسل روبوتك لأول مرة ستلاحظ أنه ما زال بحاجة إلى إقران: يردّ بأن الوصول غير مُهيّأ ويعطيك رمز إقران وأمر موافقة. نفّذ أمر الموافقة الوارد في الرسالة على الجهاز الذي يضيف OpenClaw، وحين تنجز ذلك تكون جاهزًا للانطلاق.",
+      "reveal_at": "auto",
+      "duration": 33.0
+    },
+    {
+      "template": "section",
+      "id": "kinney-openclaw-telegram-p05",
+      "kicker": "التأكيد",
+      "kicker_en": "Confirming",
+      "title": "قناة تعمل",
+      "title_en": "A channel that is running",
+      "items": [
+        "واجهة التحكم ثم الإعدادات",
+        "ثم القنوات",
+        "فترى Telegram قيد التشغيل"
+      ],
+      "narration": "تستطيع تأكيد الاتصال من واجهة التحكم: افتح الإعدادات ثم اختر القنوات، فيظهر Telegram تحت القنوات المتصلة بحالة قيد التشغيل. وإن كان بإمكان أشخاص آخرين التواصل مع الوكيل، فاضبط نطاق الرسائل المباشرة ليصير لكل محادثة نظيرها.",
+      "reveal_at": "auto",
+      "duration": 30.0
+    },
+    {
+      "template": "closing",
+      "id": "kinney-openclaw-telegram-p06",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "اختيار سياسة الرسائل المباشرة",
+      "title_en": "Choosing a DM Policy",
+      "title_px": 78,
+      "byline": "القسم التالي · اختيار سياسة الرسائل المباشرة",
+      "byline_carries_name": false,
+      "url": "/book/kinney/openclaw/choosing-a-dm-policy/",
+      "note": "المصدر لا يذكر ترخيصًا",
+      "narration": "في الصفحة التالية اختيار سياسة الرسائل المباشرة.",
+      "reveal_at": "auto",
+      "duration": 12
+    }
+  ]
+}
