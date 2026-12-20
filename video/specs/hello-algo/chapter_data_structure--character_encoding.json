@@ -1,106 +1,106 @@
 {
- "id": "hello-algo/chapter_data_structure--character_encoding",
- "book": "hello-algo",
- "title": "Character Encoding * (ترميز المحارف *)",
- "head_left": "Hello Algo (مرحباً بالخوارزميات)",
- "head_right": "Data Structures (بنى البيانات)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/hello-algo/chapter_data_structure--character_encoding.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "hello-algo-data-structure--character-encoding-p01",
-   "kicker": "مجموعة المحارف",
-   "kicker_en": "A character set",
-   "title": "من المحرف إلى الرقم",
-   "title_en": "From letter to number",
-   "items": [
-    "جدول تقابل بين المحارف والأعداد",
-    "ASCII سبعة بتات ومئة وثمانية وعشرون محرفًا",
-    "ثم EASCII بثمانية بتات"
-   ],
-   "narration": "المحارف تُخزَّن في الحواسيب بصيغة ثنائية كغيرها، ولتمثيلها نحتاج إلى مجموعة محارف تعرّف تقابلًا واحدًا لواحد بين كل محرف والأعداد الثنائية. وأقدمها شيفرة ASCII، وتستخدم سبعة بتات لتمثيل مئة وثمانية وعشرين محرفًا، لكنها تمثّل الإنجليزية فقط. ثم جاءت EASCII بثمانية بتات ومئتين وستة وخمسين محرفًا، ثم مجموعات إقليمية تتّفق في مئة وثمانية وعشرين محرفًا وتختلف في الباقي.",
-   "duration": 42.13,
-   "reveal_at": "auto"
+  "id": "hello-algo/chapter_data_structure--character_encoding",
+  "book": "hello-algo",
+  "title": "Character Encoding * (ترميز المحارف *)",
+  "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+  "head_right": "Data Structures (بنى البيانات)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-data-structure--character-encoding-p02",
-   "kicker": "ثم الصينية",
-   "kicker_en": "Then Chinese",
-   "title": "ثمانية عشر ألف محرف",
-   "title_en": "Thousands of characters",
-   "items": [
-    "GB2312 ضمّ ستة آلاف محرف",
-    "GBK ضمّ واحدًا وعشرين ألفًا",
-    "ثم جاءت Unicode بكل اللغات"
-   ],
-   "narration": "لكن EASCII لم تكفِ لكثير من اللغات، ففي الصينية وحدها آلاف المحارف المستعملة يوميًّا. أصدرت الصين GB2312 وفيه ستة آلاف وسبعمئة وثلاثة وستون محرفًا، ثم جاء GBK وفيه واحد وعشرون ألفًا وثمانمئة وستة وثمانون. وتعدّدت المعايير فظهرت النصوص المشوّهة، فجاءت Unicode لتضمّ محارف العالم كله، وتخصّص لكل محرف نقطة شيفرة فريدة، وبلغت مئة وتسعة وأربعين ألف محرف حتى عام ألفين واثنين وعشرين.",
-   "duration": 42.28,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "hello-algo-data-structure--character-encoding-p03",
-   "kicker": "ترميز UTF-8",
-   "kicker_en": "UTF-8",
-   "title": "طول متغيّر",
-   "title_en": "Variable length",
-   "items": [
-    "من بايت إلى أربعة",
-    "ومتوافق مع ASCII",
-    "وعدد البتات البادئة يقول الطول"
-   ],
-   "narration": "لكن Unicode لا تحدّد كيف تُخزَّن نقاط الشيفرة في الحاسوب، ولو خُزّنت كلها بأطوال متساوية لصارت النصوص الإنجليزية ضعف حجمها. فجاء ترميز UTF-8 متغيّر الطول من بايت إلى أربعة، محارف ASCII فيه بايت واحد، والحروف اللاتينية واليونانية بايتان، والصينية الشائعة ثلاثة. وهو متوافق رجعيًّا مع ASCII، ويستطيع النظام أن يعرف طول المحرف بعدّ البتات البادئة المضبوطة على واحد، وتعمل البتتان العشريتان في بداية البايتات التالية كرمز تحقّق.",
-   "duration": 42.08,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/hello-algo/chapter_data_structure--character_encoding.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-data-structure--character-encoding-p04",
-   "kicker": "في لغات البرمجة",
-   "kicker_en": "Inside the languages",
-   "title": "ما تخزّنه اللغة وما تنقله",
-   "title_en": "Storage against transport",
-   "items": [
-    "Java و JavaScript و C# تستخدم UTF-16",
-    "لأن الطول الثابت يسهّل الوصول والعدّ",
-    "والملفات والشبكة تستخدم UTF-8"
-   ],
-   "narration": "أما داخل لغات البرمجة فالقصة مختلفة. تستخدم Java وJavaScript وC# ترميز UTF-16 لأن الطول الثابت يسهّل الوصول العشوائي وعدّ المحارف في زمن ثابت، أما UTF-8 فيتطلب اجتيازًا من بداية السلسلة. ثم تجاوزت Unicode ستة عشر بتًّا فاحتاجت هذه اللغات أزواجًا بديلة، وهي حلّ وسط ضيّق. وتستخدم Go وRust ترميز UTF-8 داخليًّا، وأما الملفات والنقل عبر الشبكات فتُرمَّز بـ UTF-8 لأفضل توافق وكفاءة في المساحة.",
-   "duration": 43.68,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "hello-algo-data-structure--character-encoding-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "ملخص",
-   "title_en": "Summary",
-   "title_px": 88,
-   "byline": "الفصل الثالث · ملخص",
-   "url": "/book/hello-algo/chapter_data_structure/summary/",
-   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
-   "narration": "في الصفحة التالية ملخص الفصل الثالث.",
-   "reveal_at": "auto",
-   "duration": 5.22
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hello-algo-data-structure--character-encoding-p01",
+      "kicker": "مجموعة المحارف",
+      "kicker_en": "A character set",
+      "title": "من المحرف إلى الرقم",
+      "title_en": "From letter to number",
+      "items": [
+        "جدول تقابل بين المحارف والأعداد",
+        "ASCII سبعة بتات ومئة وثمانية وعشرون محرفًا",
+        "ثم EASCII بثمانية بتات"
+      ],
+      "narration": "المحارف تُخزَّن في الحواسيب بصيغة ثنائية كغيرها، ولتمثيلها نحتاج إلى مجموعة محارف تعرّف تقابلًا واحدًا لواحد بين كل محرف والأعداد الثنائية. وأقدمها شيفرة ASCII، وتستخدم سبعة بتات لتمثيل مئة وثمانية وعشرين محرفًا، لكنها تمثّل الإنجليزية فقط. ثم جاءت EASCII بثمانية بتات ومئتين وستة وخمسين محرفًا، ثم مجموعات إقليمية تتّفق في مئة وثمانية وعشرين محرفًا وتختلف في الباقي.",
+      "duration": 42.13,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-data-structure--character-encoding-p02",
+      "kicker": "ثم الصينية",
+      "kicker_en": "Then Chinese",
+      "title": "ثمانية عشر ألف محرف",
+      "title_en": "Thousands of characters",
+      "items": [
+        "GB2312 ضمّ ستة آلاف محرف",
+        "GBK ضمّ واحدًا وعشرين ألفًا",
+        "ثم جاءت Unicode بكل اللغات"
+      ],
+      "narration": "لكن EASCII لم تكفِ لكثير من اللغات، ففي الصينية وحدها آلاف المحارف المستعملة يوميًّا. أصدرت الصين GB2312 وفيه ستة آلاف وسبعمئة وثلاثة وستون محرفًا، ثم جاء GBK وفيه واحد وعشرون ألفًا وثمانمئة وستة وثمانون. وتعدّدت المعايير فظهرت النصوص المشوّهة، فجاءت Unicode لتضمّ محارف العالم كله، وتخصّص لكل محرف نقطة شيفرة فريدة، وبلغت مئة وتسعة وأربعين ألف محرف حتى عام ألفين واثنين وعشرين.",
+      "duration": 42.28,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-data-structure--character-encoding-p03",
+      "kicker": "ترميز UTF-8",
+      "kicker_en": "UTF-8",
+      "title": "طول متغيّر",
+      "title_en": "Variable length",
+      "items": [
+        "من بايت إلى أربعة",
+        "ومتوافق مع ASCII",
+        "وعدد البتات البادئة يقول الطول"
+      ],
+      "narration": "لكن Unicode لا تحدّد كيف تُخزَّن نقاط الشيفرة في الحاسوب، ولو خُزّنت كلها بأطوال متساوية لصارت النصوص الإنجليزية ضعف حجمها. فجاء ترميز UTF-8 متغيّر الطول من بايت إلى أربعة، محارف ASCII فيه بايت واحد، والحروف اللاتينية واليونانية بايتان، والصينية الشائعة ثلاثة. وهو متوافق رجعيًّا مع ASCII، ويستطيع النظام أن يعرف طول المحرف بعدّ البتات البادئة المضبوطة على واحد، وتعمل البتتان العشريتان في بداية البايتات التالية كرمز تحقّق.",
+      "duration": 42.08,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-data-structure--character-encoding-p04",
+      "kicker": "في لغات البرمجة",
+      "kicker_en": "Inside the languages",
+      "title": "ما تخزّنه اللغة وما تنقله",
+      "title_en": "Storage against transport",
+      "items": [
+        "Java و JavaScript و C# تستخدم UTF-16",
+        "لأن الطول الثابت يسهّل الوصول والعدّ",
+        "والملفات والشبكة تستخدم UTF-8"
+      ],
+      "narration": "أما داخل لغات البرمجة فالقصة مختلفة. تستخدم Java وJavaScript وC# ترميز UTF-16 لأن الطول الثابت يسهّل الوصول العشوائي وعدّ المحارف في زمن ثابت، أما UTF-8 فيتطلب اجتيازًا من بداية السلسلة. ثم تجاوزت Unicode ستة عشر بتًّا فاحتاجت هذه اللغات أزواجًا بديلة، وهي حلّ وسط ضيّق. وتستخدم Go وRust ترميز UTF-8 داخليًّا، وأما الملفات والنقل عبر الشبكات فتُرمَّز بـ UTF-8 لأفضل توافق وكفاءة في المساحة.",
+      "duration": 43.68,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "hello-algo-data-structure--character-encoding-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "ملخص",
+      "title_en": "Summary",
+      "title_px": 88,
+      "byline": "الفصل الثالث · ملخص",
+      "url": "/book/hello-algo/chapter_data_structure/summary/",
+      "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+      "narration": "في الصفحة التالية ملخص الفصل الثالث.",
+      "reveal_at": "auto",
+      "duration": 5.22
+    }
+  ]
 }

@@ -1,106 +1,106 @@
 {
- "id": "hello-algo/chapter_divide_and_conquer--build_binary_tree_problem",
- "book": "hello-algo",
- "title": "Building a Binary Tree Problem (مسألة بناء شجرة ثنائية)",
- "head_left": "Hello Algo (مرحباً بالخوارزميات)",
- "head_right": "Divide and Conquer (التقسيم والتغلب)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 4.702
- },
- "provenance": {
-  "page": "content/hello-algo/chapter_divide_and_conquer--build_binary_tree_problem.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "hello-algo-divide-and-conquer--build-binary-tree-problem-p01",
-   "kicker": "المسألة",
-   "kicker_en": "The problem",
-   "title": "اجتيازان وشجرة واحدة",
-   "title_en": "Two traversals, one tree",
-   "items": [
-    "بمعطى الاجتياز المسبق والوسطي",
-    "ابنِ الشجرة وأعد جذرها",
-    "بشرط ألا تتكرر القيم"
-   ],
-   "narration": "بمعطى الاجتياز المسبق والاجتياز الوسطي لشجرة ثنائية، المطلوب بناء الشجرة وإرجاع عقدة جذرها، بافتراض ألّا تتكرر قيم العقد. والمسألة نموذجية من مسائل التقسيم والتغلب، لأن كلًّا من الاجتيازين يحمل ما يكفي لتحديد الجذر وتقسيم ما بقى.",
-   "duration": 23.57,
-   "reveal_at": "auto"
+  "id": "hello-algo/chapter_divide_and_conquer--build_binary_tree_problem",
+  "book": "hello-algo",
+  "title": "Building a Binary Tree Problem (مسألة بناء شجرة ثنائية)",
+  "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+  "head_right": "Divide and Conquer (التقسيم والتغلب)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-divide-and-conquer--build-binary-tree-problem-p02",
-   "kicker": "لماذا تصلح",
-   "kicker_en": "Why it fits",
-   "title": "جذر وشجرتان",
-   "title_en": "A root and two subtrees",
-   "items": [
-    "الجذر وبناء الشجرتين",
-    "والشجرتان مستقلتان",
-    "والربط بالجذر هو الدمج"
-   ],
-   "narration": "تفكيك المسألة بسيط في وصفه: بناء الجذر، وبناء الشجرة الفرعية اليسرى، وبناء الشجرة الفرعية اليمنى، ولكل شجرة فرعية نعيد الطريقة نفسها حتى نبلغ شجرة فرعية فارغة. والشجرتان مستقلتان لا تداخل بينهما، فعند بناء اليسرى لا ننظر إلا إلى الأجزاء المقابلة لها في الاجتيازين. وحلّ المسألتين يُدمج بربطهما بعقدة الجذر، فيكتمل حلّ المسألة الأصلية.",
-   "duration": 34.6,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 4.702
   },
-  {
-   "template": "section",
-   "id": "hello-algo-divide-and-conquer--build-binary-tree-problem-p03",
-   "kicker": "كيف نقسم",
-   "kicker_en": "How to split",
-   "title": "الجذر أولًا",
-   "title_en": "The root comes first",
-   "items": [
-    "أول عنصر في الاجتياز المسبق هو الجذر",
-    "وابحث عنه في الاجتياز الوسطي",
-    "فما قبله يسار وما بعده يمين"
-   ],
-   "narration": "أما كيف نقسم فبالاجتيازين: الاجتياز المسبق ترتيبه الجذر ثم الشجرة اليسرى ثم اليمنى، والاجتياز الوسطي ترتيبه اليسرى ثم الجذر ثم اليمنى. فالعنصر الأول في الاجتياز المسبق هو قيمة عقدة الجذر، ثم نبحث عن هذه القيمة في الاجتياز الوسطي، فيقسمها موضعها إلى شجرة يسرى وشجرة يمنى. ومن عدد عقد اليسرى نعرف كيف نقسم الاجتياز المسبق أيضًا.",
-   "duration": 34.68,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/hello-algo/chapter_divide_and_conquer--build_binary_tree_problem.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-divide-and-conquer--build-binary-tree-problem-p04",
-   "kicker": "المتغيرات",
-   "kicker_en": "The variables",
-   "title": "ثلاثة فهارس وجدول",
-   "title_en": "Three indices and a table",
-   "items": [
-    "فهرس الجذر في المسبق",
-    "وفهرسه في الوسطي ومدى الشجرة",
-    "وجدول تجزئة يسرّع البحث"
-   ],
-   "narration": "لتمثيل المجالات نستخدم ثلاثة متغيرات: فهرس عقدة جذر الشجرة الحالية في الاجتياز المسبق، وفهرسها في الوسطي، ومدى فهارس الشجرة الحالية في الوسطي. ومن هذه المتغيرات نستنتج فهرس الجذر في المسبق ومدى الشجرتين. ولتحسين الاستعلام عن موضع الجذر في الوسطي نستخدم جدول تجزئة يربط كل عنصر بفهرسه، فلا نبحث بحثًا خطيًّا في كل مرة.",
-   "duration": 31.96,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "hello-algo-divide-and-conquer--build-binary-tree-problem-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "مسألة أبراج هانوي",
-   "title_en": "Hanota Problem",
-   "title_px": 88,
-   "byline": "الفصل الثاني عشر · مسألة أبراج هانوي",
-   "url": "/book/hello-algo/chapter_divide_and_conquer/hanota_problem/",
-   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
-   "narration": "في الصفحة التالية مسألة أبراج هانوي، وفيها تفكيك مختلف الشكل.",
-   "reveal_at": "auto",
-   "duration": 9.1
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hello-algo-divide-and-conquer--build-binary-tree-problem-p01",
+      "kicker": "المسألة",
+      "kicker_en": "The problem",
+      "title": "اجتيازان وشجرة واحدة",
+      "title_en": "Two traversals, one tree",
+      "items": [
+        "بمعطى الاجتياز المسبق والوسطي",
+        "ابنِ الشجرة وأعد جذرها",
+        "بشرط ألا تتكرر القيم"
+      ],
+      "narration": "بمعطى الاجتياز المسبق والاجتياز الوسطي لشجرة ثنائية، المطلوب بناء الشجرة وإرجاع عقدة جذرها، بافتراض ألّا تتكرر قيم العقد. والمسألة نموذجية من مسائل التقسيم والتغلب، لأن كلًّا من الاجتيازين يحمل ما يكفي لتحديد الجذر وتقسيم ما بقى.",
+      "duration": 23.57,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-divide-and-conquer--build-binary-tree-problem-p02",
+      "kicker": "لماذا تصلح",
+      "kicker_en": "Why it fits",
+      "title": "جذر وشجرتان",
+      "title_en": "A root and two subtrees",
+      "items": [
+        "الجذر وبناء الشجرتين",
+        "والشجرتان مستقلتان",
+        "والربط بالجذر هو الدمج"
+      ],
+      "narration": "تفكيك المسألة بسيط في وصفه: بناء الجذر، وبناء الشجرة الفرعية اليسرى، وبناء الشجرة الفرعية اليمنى، ولكل شجرة فرعية نعيد الطريقة نفسها حتى نبلغ شجرة فرعية فارغة. والشجرتان مستقلتان لا تداخل بينهما، فعند بناء اليسرى لا ننظر إلا إلى الأجزاء المقابلة لها في الاجتيازين. وحلّ المسألتين يُدمج بربطهما بعقدة الجذر، فيكتمل حلّ المسألة الأصلية.",
+      "duration": 34.6,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-divide-and-conquer--build-binary-tree-problem-p03",
+      "kicker": "كيف نقسم",
+      "kicker_en": "How to split",
+      "title": "الجذر أولًا",
+      "title_en": "The root comes first",
+      "items": [
+        "أول عنصر في الاجتياز المسبق هو الجذر",
+        "وابحث عنه في الاجتياز الوسطي",
+        "فما قبله يسار وما بعده يمين"
+      ],
+      "narration": "أما كيف نقسم فبالاجتيازين: الاجتياز المسبق ترتيبه الجذر ثم الشجرة اليسرى ثم اليمنى، والاجتياز الوسطي ترتيبه اليسرى ثم الجذر ثم اليمنى. فالعنصر الأول في الاجتياز المسبق هو قيمة عقدة الجذر، ثم نبحث عن هذه القيمة في الاجتياز الوسطي، فيقسمها موضعها إلى شجرة يسرى وشجرة يمنى. ومن عدد عقد اليسرى نعرف كيف نقسم الاجتياز المسبق أيضًا.",
+      "duration": 34.68,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-divide-and-conquer--build-binary-tree-problem-p04",
+      "kicker": "المتغيرات",
+      "kicker_en": "The variables",
+      "title": "ثلاثة فهارس وجدول",
+      "title_en": "Three indices and a table",
+      "items": [
+        "فهرس الجذر في المسبق",
+        "وفهرسه في الوسطي ومدى الشجرة",
+        "وجدول تجزئة يسرّع البحث"
+      ],
+      "narration": "لتمثيل المجالات نستخدم ثلاثة متغيرات: فهرس عقدة جذر الشجرة الحالية في الاجتياز المسبق، وفهرسها في الوسطي، ومدى فهارس الشجرة الحالية في الوسطي. ومن هذه المتغيرات نستنتج فهرس الجذر في المسبق ومدى الشجرتين. ولتحسين الاستعلام عن موضع الجذر في الوسطي نستخدم جدول تجزئة يربط كل عنصر بفهرسه، فلا نبحث بحثًا خطيًّا في كل مرة.",
+      "duration": 31.96,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "hello-algo-divide-and-conquer--build-binary-tree-problem-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مسألة أبراج هانوي",
+      "title_en": "Hanota Problem",
+      "title_px": 88,
+      "byline": "الفصل الثاني عشر · مسألة أبراج هانوي",
+      "url": "/book/hello-algo/chapter_divide_and_conquer/hanota_problem/",
+      "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+      "narration": "في الصفحة التالية مسألة أبراج هانوي، وفيها تفكيك مختلف الشكل.",
+      "reveal_at": "auto",
+      "duration": 9.1
+    }
+  ]
 }

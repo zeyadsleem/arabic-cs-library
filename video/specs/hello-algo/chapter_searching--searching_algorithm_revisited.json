@@ -1,106 +1,106 @@
 {
- "id": "hello-algo/chapter_searching--searching_algorithm_revisited",
- "book": "hello-algo",
- "title": "Searching Algorithms Revisited (إعادة النظر في خوارزميات البحث)",
- "head_left": "Hello Algo (مرحباً بالخوارزميات)",
- "head_right": "Searching (البحث)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/hello-algo/chapter_searching--searching_algorithm_revisited.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "hello-algo-searching--searching-algorithm-revisited-p01",
-   "kicker": "فئتان",
-   "kicker_en": "Two families",
-   "title": "اجتياز أم استغلال",
-   "title_en": "Traverse or exploit",
-   "items": [
-    "تحديد الموقع باجتياز البنية",
-    "أو باستغلال تنظيمها ومعلومات عنها",
-    "وهذا هو الفاصل بين الفئتين"
-   ],
-   "narration": "تُستخدم خوارزميات البحث للبحث عن عنصر أو مجموعة عناصر تستوفي شرطًا في بنية بيانات. وتنقسم بحسب أسلوب تنفيذها إلى فئتين: تحديد موقع العناصر بالاجتياز عبر بنية البيانات، أو تحقيق بحث فعّال بالاستفادة من طريقة تنظيم البيانات أو معلومات مسبقة عنها. والفاصل بينهما: هل تعرف شيئًا عن البيانات قبل أن تبدأ؟",
-   "duration": 27.81,
-   "reveal_at": "auto"
+  "id": "hello-algo/chapter_searching--searching_algorithm_revisited",
+  "book": "hello-algo",
+  "title": "Searching Algorithms Revisited (إعادة النظر في خوارزميات البحث)",
+  "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+  "head_right": "Searching (البحث)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-searching--searching-algorithm-revisited-p02",
-   "kicker": "القوة الغاشمة",
-   "kicker_en": "Brute force",
-   "title": "بلا معالجة مسبقة",
-   "title_en": "No preprocessing",
-   "items": [
-    "البحث الخطي للبنى الخطية",
-    "والعرض والعمق للرسوم والأشجار",
-    "بسيطة وعامة وزمنها خطي"
-   ],
-   "narration": "البحث بالقوة الغاشمة يحدّد موقع العناصر باجتياز كل عنصر من عناصر البنية. والبحث الخطي ينطبق على البنى الخطية كالمصفوفات والقوائم، ويبدأ من أحد طرفيها ويمرّ على العناصر واحدًا واحدًا حتى يجده أو يبلغ الطرف الآخر. والبحث بالعرض والبحث بالعمق استراتيجيتان لاجتياز الرسوم والأشجار. وميزتها أنها بسيطة وعامة، لا تطلب معالجة مسبقة ولا بنى إضافية، لكن تعقيدها خطي، فأداؤها ضعيف مع الكميات الكبيرة.",
-   "duration": 40.96,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "hello-algo-searching--searching-algorithm-revisited-p03",
-   "kicker": "التكيّفي",
-   "kicker_en": "Adaptive",
-   "title": "بمعالجة مسبقة",
-   "title_en": "With preprocessing",
-   "items": [
-    "الثنائي يستغل الترتيب",
-    "والتجزئة تبني جدولًا",
-    "وبحث الشجرة يقارن ويستبعد"
-   ],
-   "narration": "البحث التكيّفي يستفيد من خصائص البيانات نفسها، كالترتيب، ليحسّن عملية البحث. فالبحث الثنائي يستخدم ترتيب البيانات ولا ينطبق إلا على المصفوفات، والبحث القائم على التجزئة يخزّن البيانات في جدول تجزئة بأزواج مفتاح وقيمة، وبحث الشجرة يعمل على بنى شجرية محددة فيستبعد العقد بسرعة عبر مقارنة القيم. وميزة هذه الخوارزميات كفاءتها العالية، إذ يبلغ التعقيد لوغاريتميًّا أو حتى ثابتًا، لكنها تطلب غالبًا معالجة مسبقة وبنى إضافية وصيانة لها.",
-   "duration": 43.44,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/hello-algo/chapter_searching--searching_algorithm_revisited.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-searching--searching-algorithm-revisited-p04",
-   "kicker": "الاختيار",
-   "kicker_en": "Choosing",
-   "title": "حسب الحال",
-   "title_en": "By the case",
-   "items": [
-    "الخطي للصغير والمتغيّر",
-    "والثنائي للكبير المرتّب",
-    "والتجزئة للاستعلام السريع بلا نطاق"
-   ],
-   "narration": "الاختيار يعتمد على حجم البيانات ومتطلبات الأداء وتكرار الاستعلام والتحديث. فالبحث الخطي عمومي ولا يطلب معالجة مسبقة، فإن احتجت استعلامًا واحدًا فقد تستغرق المعالجة المسبقة أطول من البحث نفسه، وهو مناسب للبيانات الصغيرة ولما يُحدَّث بكثرة. والثنائي مناسب للمجموعات الكبيرة المرتّبة، لكنه غير مناسب لما يكثر فيه الإدراج والحذف. والتجزئة مناسبة للأداء العالي بلا حاجة إلى ترتيب أو بحث في نطاق، والبحث بالشجرة مناسب للبيانات الديناميكية الكبيرة التي يُحفظ ترتيبها.",
-   "duration": 44.0,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "hello-algo-searching--searching-algorithm-revisited-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "ملخص",
-   "title_en": "Summary",
-   "title_px": 88,
-   "byline": "الفصل العاشر · ملخص",
-   "url": "/book/hello-algo/chapter_searching/summary/",
-   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
-   "narration": "في الصفحة التالية ملخص الفصل العاشر.",
-   "reveal_at": "auto",
-   "duration": 5.62
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hello-algo-searching--searching-algorithm-revisited-p01",
+      "kicker": "فئتان",
+      "kicker_en": "Two families",
+      "title": "اجتياز أم استغلال",
+      "title_en": "Traverse or exploit",
+      "items": [
+        "تحديد الموقع باجتياز البنية",
+        "أو باستغلال تنظيمها ومعلومات عنها",
+        "وهذا هو الفاصل بين الفئتين"
+      ],
+      "narration": "تُستخدم خوارزميات البحث للبحث عن عنصر أو مجموعة عناصر تستوفي شرطًا في بنية بيانات. وتنقسم بحسب أسلوب تنفيذها إلى فئتين: تحديد موقع العناصر بالاجتياز عبر بنية البيانات، أو تحقيق بحث فعّال بالاستفادة من طريقة تنظيم البيانات أو معلومات مسبقة عنها. والفاصل بينهما: هل تعرف شيئًا عن البيانات قبل أن تبدأ؟",
+      "duration": 27.81,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-searching--searching-algorithm-revisited-p02",
+      "kicker": "القوة الغاشمة",
+      "kicker_en": "Brute force",
+      "title": "بلا معالجة مسبقة",
+      "title_en": "No preprocessing",
+      "items": [
+        "البحث الخطي للبنى الخطية",
+        "والعرض والعمق للرسوم والأشجار",
+        "بسيطة وعامة وزمنها خطي"
+      ],
+      "narration": "البحث بالقوة الغاشمة يحدّد موقع العناصر باجتياز كل عنصر من عناصر البنية. والبحث الخطي ينطبق على البنى الخطية كالمصفوفات والقوائم، ويبدأ من أحد طرفيها ويمرّ على العناصر واحدًا واحدًا حتى يجده أو يبلغ الطرف الآخر. والبحث بالعرض والبحث بالعمق استراتيجيتان لاجتياز الرسوم والأشجار. وميزتها أنها بسيطة وعامة، لا تطلب معالجة مسبقة ولا بنى إضافية، لكن تعقيدها خطي، فأداؤها ضعيف مع الكميات الكبيرة.",
+      "duration": 40.96,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-searching--searching-algorithm-revisited-p03",
+      "kicker": "التكيّفي",
+      "kicker_en": "Adaptive",
+      "title": "بمعالجة مسبقة",
+      "title_en": "With preprocessing",
+      "items": [
+        "الثنائي يستغل الترتيب",
+        "والتجزئة تبني جدولًا",
+        "وبحث الشجرة يقارن ويستبعد"
+      ],
+      "narration": "البحث التكيّفي يستفيد من خصائص البيانات نفسها، كالترتيب، ليحسّن عملية البحث. فالبحث الثنائي يستخدم ترتيب البيانات ولا ينطبق إلا على المصفوفات، والبحث القائم على التجزئة يخزّن البيانات في جدول تجزئة بأزواج مفتاح وقيمة، وبحث الشجرة يعمل على بنى شجرية محددة فيستبعد العقد بسرعة عبر مقارنة القيم. وميزة هذه الخوارزميات كفاءتها العالية، إذ يبلغ التعقيد لوغاريتميًّا أو حتى ثابتًا، لكنها تطلب غالبًا معالجة مسبقة وبنى إضافية وصيانة لها.",
+      "duration": 43.44,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-searching--searching-algorithm-revisited-p04",
+      "kicker": "الاختيار",
+      "kicker_en": "Choosing",
+      "title": "حسب الحال",
+      "title_en": "By the case",
+      "items": [
+        "الخطي للصغير والمتغيّر",
+        "والثنائي للكبير المرتّب",
+        "والتجزئة للاستعلام السريع بلا نطاق"
+      ],
+      "narration": "الاختيار يعتمد على حجم البيانات ومتطلبات الأداء وتكرار الاستعلام والتحديث. فالبحث الخطي عمومي ولا يطلب معالجة مسبقة، فإن احتجت استعلامًا واحدًا فقد تستغرق المعالجة المسبقة أطول من البحث نفسه، وهو مناسب للبيانات الصغيرة ولما يُحدَّث بكثرة. والثنائي مناسب للمجموعات الكبيرة المرتّبة، لكنه غير مناسب لما يكثر فيه الإدراج والحذف. والتجزئة مناسبة للأداء العالي بلا حاجة إلى ترتيب أو بحث في نطاق، والبحث بالشجرة مناسب للبيانات الديناميكية الكبيرة التي يُحفظ ترتيبها.",
+      "duration": 44.0,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "hello-algo-searching--searching-algorithm-revisited-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "ملخص",
+      "title_en": "Summary",
+      "title_px": 88,
+      "byline": "الفصل العاشر · ملخص",
+      "url": "/book/hello-algo/chapter_searching/summary/",
+      "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+      "narration": "في الصفحة التالية ملخص الفصل العاشر.",
+      "reveal_at": "auto",
+      "duration": 5.62
+    }
+  ]
 }

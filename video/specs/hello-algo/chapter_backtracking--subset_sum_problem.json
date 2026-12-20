@@ -1,106 +1,106 @@
 {
- "id": "hello-algo/chapter_backtracking--subset_sum_problem",
- "book": "hello-algo",
- "title": "Subset-Sum Problem (مسألة مجموع المجموعات الجزئية)",
- "head_left": "Hello Algo (مرحباً بالخوارزميات)",
- "head_right": "Backtracking (التتبّع الرجعي)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/hello-algo/chapter_backtracking--subset_sum_problem.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "hello-algo-backtracking--subset-sum-problem-p01",
-   "kicker": "المسألة",
-   "kicker_en": "The problem",
-   "title": "مجموع يساوي هدفًا",
-   "title_en": "A sum that hits the target",
-   "items": [
-    "أعداد صحيحة موجبة وقيمة مستهدفة",
-    "وكل عنصر يمكن اختياره مرارًا",
-    "والترتيب لا يهمّ"
-   ],
-   "narration": "بمعطى مصفوفة أعداد صحيحة موجبة وقيمة مستهدفة، المطلوب إيجاد جميع التوليفات التي يساوي مجموع عناصرها القيمة المستهدفة، بشرط أن كل عنصر يمكن اختياره مرارًا بلا حدّ، وأن التوليفات لا تميّز ترتيب العناصر: فمجموعة ومجموعتها المعكوسة واحدة.",
-   "duration": 25.97,
-   "reveal_at": "auto"
+  "id": "hello-algo/chapter_backtracking--subset_sum_problem",
+  "book": "hello-algo",
+  "title": "Subset-Sum Problem (مسألة مجموع المجموعات الجزئية)",
+  "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+  "head_right": "Backtracking (التتبّع الرجعي)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-backtracking--subset-sum-problem-p02",
-   "kicker": "بلا منتخب",
-   "kicker_en": "Without a selected array",
-   "title": "لكن الترتيب يتسلل",
-   "title_en": "Order sneaks in",
-   "items": [
-    "لا حاجة إلى منتخب لأن التكرار مسموح",
-    "لكن البحث يميّز ترتيب الاختيارات",
-    "فتظهر المجموعة نفسها مرتين"
-   ],
-   "narration": "على غرار مسألة التباديل ننظر إلى توليد المجموعات كنتيجة سلسلة اختيارات، ونحدّث المجموع الجاري، فإذا ساوى الهدف سجّلنا المجموعة. وبخلاف التباديل يمكن اختيار العناصر أي عدد من المرات، فلا حاجة إلى مصفوفة منتخب. لكن البحث يميّز ترتيب الاختيارات، والمجموعات لا تميّزه، فينتج عن اختيار أربعة ثم خمسة واختيار خمسة ثم أربعة فرعان مختلفان يقابلان المجموعة نفسها، فتظهر النتيجة مكرّرة.",
-   "duration": 40.52,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "hello-algo-backtracking--subset-sum-problem-p03",
-   "kicker": "التشذيب بالبداية",
-   "kicker_en": "Pruning by start index",
-   "title": "اختر من الموضع فصاعدًا",
-   "title_en": "Choose from here onward",
-   "items": [
-    "رتّب المصفوفة أولًا",
-    "وابدأ كل جولة من موضع الاختيار",
-    "فلا تعود إلى ما سبق"
-   ],
-   "narration": "إزالة التكرار من النتائج بعد توليدها فكرة مباشرة لكنها غير فعّالة، لأنها تولّد مجموعات مكرّرة كثيرة ثم تقارن مصفوفات، والمقارنة نفسها مكلفة. والأنفع أن نُزيل التكرار بالتشذيب أثناء البحث: نُهيّئ متغيّرًا يشير إلى نقطة بداية الاجتياز، وبعد اتخاذ الاختيار تبدأ الجولة التالية من فهرسه، فتصير متتالية الاختيار غير متناقصة ولا تتكرّر المجموعة. ونرتّب المصفوفة قبل البحث، فإذا تجاوز المجموع الهدف أوقفنا الحلقة فورًا لأن العناصر اللاحقة أكبر.",
-   "duration": 42.64,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/hello-algo/chapter_backtracking--subset_sum_problem.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-backtracking--subset-sum-problem-p04",
-   "kicker": "الطرح",
-   "kicker_en": "Subtracting",
-   "title": "ماذا بقي من الهدف",
-   "title_en": "What is left of the target",
-   "items": [
-    "اطرح بدل أن تجمع",
-    "وسجّل الحل عندما يبلغ الهدف صفرًا",
-    "وتخطّ المتساوي المجاور إن كان"
-   ],
-   "narration": "من التحسينات أن نحذف متغيّر المجموع ونستخدم الطرح من الهدف لتتبّع ما بقي منه، ونسجّل الحل عندما يبلغ الهدف صفرًا. وإذا كانت المصفوفة تحتوي عناصر متساوية، فإنها تولّد مجموعات مكرّرة، فنستفيد من كون المصفوفة مرتّبة ونتحقق من تساوي العنصر بجاره، فنشذّب المتساوي المجاور ونضمن ألّا يُختار من المتساويات إلا واحد في كل جولة.",
-   "duration": 35.08,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "hello-algo-backtracking--subset-sum-problem-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "مسألة الملكات n",
-   "title_en": "N-Queens Problem",
-   "title_px": 88,
-   "byline": "الفصل الثالث عشر · مسألة الملكات n",
-   "url": "/book/hello-algo/chapter_backtracking/n_queens_problem/",
-   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
-   "narration": "في الصفحة التالية مسألة الملكات، وأشهر قيودها.",
-   "reveal_at": "auto",
-   "duration": 6.98
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hello-algo-backtracking--subset-sum-problem-p01",
+      "kicker": "المسألة",
+      "kicker_en": "The problem",
+      "title": "مجموع يساوي هدفًا",
+      "title_en": "A sum that hits the target",
+      "items": [
+        "أعداد صحيحة موجبة وقيمة مستهدفة",
+        "وكل عنصر يمكن اختياره مرارًا",
+        "والترتيب لا يهمّ"
+      ],
+      "narration": "بمعطى مصفوفة أعداد صحيحة موجبة وقيمة مستهدفة، المطلوب إيجاد جميع التوليفات التي يساوي مجموع عناصرها القيمة المستهدفة، بشرط أن كل عنصر يمكن اختياره مرارًا بلا حدّ، وأن التوليفات لا تميّز ترتيب العناصر: فمجموعة ومجموعتها المعكوسة واحدة.",
+      "duration": 25.97,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-backtracking--subset-sum-problem-p02",
+      "kicker": "بلا منتخب",
+      "kicker_en": "Without a selected array",
+      "title": "لكن الترتيب يتسلل",
+      "title_en": "Order sneaks in",
+      "items": [
+        "لا حاجة إلى منتخب لأن التكرار مسموح",
+        "لكن البحث يميّز ترتيب الاختيارات",
+        "فتظهر المجموعة نفسها مرتين"
+      ],
+      "narration": "على غرار مسألة التباديل ننظر إلى توليد المجموعات كنتيجة سلسلة اختيارات، ونحدّث المجموع الجاري، فإذا ساوى الهدف سجّلنا المجموعة. وبخلاف التباديل يمكن اختيار العناصر أي عدد من المرات، فلا حاجة إلى مصفوفة منتخب. لكن البحث يميّز ترتيب الاختيارات، والمجموعات لا تميّزه، فينتج عن اختيار أربعة ثم خمسة واختيار خمسة ثم أربعة فرعان مختلفان يقابلان المجموعة نفسها، فتظهر النتيجة مكرّرة.",
+      "duration": 40.52,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-backtracking--subset-sum-problem-p03",
+      "kicker": "التشذيب بالبداية",
+      "kicker_en": "Pruning by start index",
+      "title": "اختر من الموضع فصاعدًا",
+      "title_en": "Choose from here onward",
+      "items": [
+        "رتّب المصفوفة أولًا",
+        "وابدأ كل جولة من موضع الاختيار",
+        "فلا تعود إلى ما سبق"
+      ],
+      "narration": "إزالة التكرار من النتائج بعد توليدها فكرة مباشرة لكنها غير فعّالة، لأنها تولّد مجموعات مكرّرة كثيرة ثم تقارن مصفوفات، والمقارنة نفسها مكلفة. والأنفع أن نُزيل التكرار بالتشذيب أثناء البحث: نُهيّئ متغيّرًا يشير إلى نقطة بداية الاجتياز، وبعد اتخاذ الاختيار تبدأ الجولة التالية من فهرسه، فتصير متتالية الاختيار غير متناقصة ولا تتكرّر المجموعة. ونرتّب المصفوفة قبل البحث، فإذا تجاوز المجموع الهدف أوقفنا الحلقة فورًا لأن العناصر اللاحقة أكبر.",
+      "duration": 42.64,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-backtracking--subset-sum-problem-p04",
+      "kicker": "الطرح",
+      "kicker_en": "Subtracting",
+      "title": "ماذا بقي من الهدف",
+      "title_en": "What is left of the target",
+      "items": [
+        "اطرح بدل أن تجمع",
+        "وسجّل الحل عندما يبلغ الهدف صفرًا",
+        "وتخطّ المتساوي المجاور إن كان"
+      ],
+      "narration": "من التحسينات أن نحذف متغيّر المجموع ونستخدم الطرح من الهدف لتتبّع ما بقي منه، ونسجّل الحل عندما يبلغ الهدف صفرًا. وإذا كانت المصفوفة تحتوي عناصر متساوية، فإنها تولّد مجموعات مكرّرة، فنستفيد من كون المصفوفة مرتّبة ونتحقق من تساوي العنصر بجاره، فنشذّب المتساوي المجاور ونضمن ألّا يُختار من المتساويات إلا واحد في كل جولة.",
+      "duration": 35.08,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "hello-algo-backtracking--subset-sum-problem-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مسألة الملكات n",
+      "title_en": "N-Queens Problem",
+      "title_px": 88,
+      "byline": "الفصل الثالث عشر · مسألة الملكات n",
+      "url": "/book/hello-algo/chapter_backtracking/n_queens_problem/",
+      "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+      "narration": "في الصفحة التالية مسألة الملكات، وأشهر قيودها.",
+      "reveal_at": "auto",
+      "duration": 6.98
+    }
+  ]
 }

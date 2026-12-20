@@ -1,106 +1,106 @@
 {
- "id": "hello-algo/chapter_hashing--summary",
- "book": "hello-algo",
- "title": "Summary (ملخص)",
- "head_left": "Hello Algo (مرحباً بالخوارزميات)",
- "head_right": "Hashing (التجزئة)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/hello-algo/chapter_hashing--summary.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "hello-algo-hashing--summary-p01",
-   "kicker": "الكفاءة",
-   "kicker_en": "The efficiency",
-   "title": "ثابت في أربع عمليات",
-   "title_en": "Constant in four operations",
-   "items": [
-    "الاستعلام والإضافة والحذف والاجتياز",
-    "والدالة تُسند المفتاح إلى فهرس",
-    "والتصادم يقع حين يتّفق مفتاحان"
-   ],
-   "narration": "خلاصة الفصل: بمعطى مفتاح إدخال يستطيع جدول التجزئة استرجاع القيمة المقابلة في زمن ثابت، وهي كفاءة عالية جدًّا. وتشمل عملياته الاستعلام وإضافة أزواج المفتاح والقيمة وحذفها واجتياز الجدول. وتُسند دالة التجزئة المفتاح إلى فهرس في المصفوفة، وقد ينتهي مفتاحان مختلفان إلى الفهرس نفسه، وهذه الظاهرة هي تصادم التجزئة.",
-   "duration": 37.2,
-   "reveal_at": "auto"
+  "id": "hello-algo/chapter_hashing--summary",
+  "book": "hello-algo",
+  "title": "Summary (ملخص)",
+  "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+  "head_right": "Hashing (التجزئة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-hashing--summary-p02",
-   "kicker": "عامل الحِمل",
-   "kicker_en": "Load factor",
-   "title": "السعة والتوسيع",
-   "title_en": "Capacity and expansion",
-   "items": [
-    "سعة أكبر تعني تصادمًا أقل",
-    "والتوسيع يخفّف التصادم ويكلّف كثيرًا",
-    "وعامل الحِمل شرط التوسيع"
-   ],
-   "narration": "كلما كبرت سعة جدول التجزئة انخفض احتمال التصادم، فالتوسيع يخفّف التصادم، لكنه يكلّف كثيرًا كتوسيع المصفوفة، لأنه ينقل العناصر ويعيد حساب القيم. ويعبّر عامل الحِمل، وهو عدد العناصر مقسومًا على عدد الدلاء، عن شدة التصادم، ويُستخدم عادةً شرطًا لتفعيل التوسيع.",
-   "duration": 27.9,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "hello-algo-hashing--summary-p03",
-   "kicker": "الطريقتان",
-   "kicker_en": "The two treatments",
-   "title": "سلسلة وفحص",
-   "title_en": "Chaining and probing",
-   "items": [
-    "السلسلة تخزّن المتصادم في قائمة",
-    "والعنونة تفحص بدل أن تضيف",
-    "ولكل لغة تطبيقها"
-   ],
-   "narration": "تعالج السلسلة المنفصلة التصادم بتخزين جميع العناصر المتصادمة في القائمة نفسها، والقوائم الطويلة تخفّض كفاءة الاستعلام فتُحوّل إلى أشجار حمراء سوداء. وتعالج العنونة المفتوحة التصادم بالفحص المتعدد: الفحص الخطي بخطوة ثابتة لكنه عرضة للتكتّل ولا يحذف مباشرةً، والتجزئة المتعددة تستخدم دوال متعددة فتقلّل التكتّل وتزيد التكلفة الحسابية. ولكل لغة تطبيقها، فـ HashMap في Java يستخدم السلسلة، وdict في Python يستخدم العنونة المفتوحة.",
-   "duration": 42.6,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/hello-algo/chapter_hashing--summary.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-hashing--summary-p04",
-   "kicker": "الخوارزمية",
-   "kicker_en": "The algorithm",
-   "title": "ثلاث خصائص ومقياس أولي",
-   "title_en": "Three properties and a prime",
-   "items": [
-    "حتمية وكفاءة وتوزيع منتظم",
-    "وفي التشفير مقاومة تصادم وانهيار جليدي",
-    "والمقياس الأولي الكبير يقلّل الدورية"
-   ],
-   "narration": "نريد من خوارزمية التجزئة أن تتمتع بالحتمية والكفاءة العالية والتوزيع المنتظم، وفي التشفير أيضًا بمقاومة التصادم وتأثير الانهيار الجليدي. وتستخدم عادةً أعدادًا أولية كبيرة كمقياس لتعظيم انتظام التوزيع وتقليل التصادم. ومن الخوارزميات الشائعة MD5 وSHA-1 وSHA-2 وSHA-3، ويُستخدم SHA-2 في التطبيقات والبروتوكولات الآمنة.",
-   "duration": 36.6,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "hello-algo-hashing--summary-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "الشجرة",
-   "title_en": "Tree",
-   "title_px": 88,
-   "byline": "الفصل السابع · الشجرة",
-   "url": "/book/hello-algo/chapter_tree/index/",
-   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
-   "narration": "في الصفحة التالية نبدأ الفصل السابع: الشجرة.",
-   "reveal_at": "auto",
-   "duration": 8.5
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hello-algo-hashing--summary-p01",
+      "kicker": "الكفاءة",
+      "kicker_en": "The efficiency",
+      "title": "ثابت في أربع عمليات",
+      "title_en": "Constant in four operations",
+      "items": [
+        "الاستعلام والإضافة والحذف والاجتياز",
+        "والدالة تُسند المفتاح إلى فهرس",
+        "والتصادم يقع حين يتّفق مفتاحان"
+      ],
+      "narration": "خلاصة الفصل: بمعطى مفتاح إدخال يستطيع جدول التجزئة استرجاع القيمة المقابلة في زمن ثابت، وهي كفاءة عالية جدًّا. وتشمل عملياته الاستعلام وإضافة أزواج المفتاح والقيمة وحذفها واجتياز الجدول. وتُسند دالة التجزئة المفتاح إلى فهرس في المصفوفة، وقد ينتهي مفتاحان مختلفان إلى الفهرس نفسه، وهذه الظاهرة هي تصادم التجزئة.",
+      "duration": 37.2,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-hashing--summary-p02",
+      "kicker": "عامل الحِمل",
+      "kicker_en": "Load factor",
+      "title": "السعة والتوسيع",
+      "title_en": "Capacity and expansion",
+      "items": [
+        "سعة أكبر تعني تصادمًا أقل",
+        "والتوسيع يخفّف التصادم ويكلّف كثيرًا",
+        "وعامل الحِمل شرط التوسيع"
+      ],
+      "narration": "كلما كبرت سعة جدول التجزئة انخفض احتمال التصادم، فالتوسيع يخفّف التصادم، لكنه يكلّف كثيرًا كتوسيع المصفوفة، لأنه ينقل العناصر ويعيد حساب القيم. ويعبّر عامل الحِمل، وهو عدد العناصر مقسومًا على عدد الدلاء، عن شدة التصادم، ويُستخدم عادةً شرطًا لتفعيل التوسيع.",
+      "duration": 27.9,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-hashing--summary-p03",
+      "kicker": "الطريقتان",
+      "kicker_en": "The two treatments",
+      "title": "سلسلة وفحص",
+      "title_en": "Chaining and probing",
+      "items": [
+        "السلسلة تخزّن المتصادم في قائمة",
+        "والعنونة تفحص بدل أن تضيف",
+        "ولكل لغة تطبيقها"
+      ],
+      "narration": "تعالج السلسلة المنفصلة التصادم بتخزين جميع العناصر المتصادمة في القائمة نفسها، والقوائم الطويلة تخفّض كفاءة الاستعلام فتُحوّل إلى أشجار حمراء سوداء. وتعالج العنونة المفتوحة التصادم بالفحص المتعدد: الفحص الخطي بخطوة ثابتة لكنه عرضة للتكتّل ولا يحذف مباشرةً، والتجزئة المتعددة تستخدم دوال متعددة فتقلّل التكتّل وتزيد التكلفة الحسابية. ولكل لغة تطبيقها، فـ HashMap في Java يستخدم السلسلة، وdict في Python يستخدم العنونة المفتوحة.",
+      "duration": 42.6,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-hashing--summary-p04",
+      "kicker": "الخوارزمية",
+      "kicker_en": "The algorithm",
+      "title": "ثلاث خصائص ومقياس أولي",
+      "title_en": "Three properties and a prime",
+      "items": [
+        "حتمية وكفاءة وتوزيع منتظم",
+        "وفي التشفير مقاومة تصادم وانهيار جليدي",
+        "والمقياس الأولي الكبير يقلّل الدورية"
+      ],
+      "narration": "نريد من خوارزمية التجزئة أن تتمتع بالحتمية والكفاءة العالية والتوزيع المنتظم، وفي التشفير أيضًا بمقاومة التصادم وتأثير الانهيار الجليدي. وتستخدم عادةً أعدادًا أولية كبيرة كمقياس لتعظيم انتظام التوزيع وتقليل التصادم. ومن الخوارزميات الشائعة MD5 وSHA-1 وSHA-2 وSHA-3، ويُستخدم SHA-2 في التطبيقات والبروتوكولات الآمنة.",
+      "duration": 36.6,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "hello-algo-hashing--summary-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الشجرة",
+      "title_en": "Tree",
+      "title_px": 88,
+      "byline": "الفصل السابع · الشجرة",
+      "url": "/book/hello-algo/chapter_tree/index/",
+      "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+      "narration": "في الصفحة التالية نبدأ الفصل السابع: الشجرة.",
+      "reveal_at": "auto",
+      "duration": 8.5
+    }
+  ]
 }

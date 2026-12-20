@@ -1,106 +1,106 @@
 {
- "id": "hello-algo/chapter_sorting--radix_sort",
- "book": "hello-algo",
- "title": "Radix Sort (الترتيب الجذري)",
- "head_left": "Hello Algo (مرحباً بالخوارزميات)",
- "head_right": "Sorting (الترتيب)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/hello-algo/chapter_sorting--radix_sort.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "hello-algo-sorting--radix-sort-p01",
-   "kicker": "المشكلة",
-   "kicker_en": "The problem",
-   "title": "نطاق أكبر من العدد",
-   "title_en": "A range larger than the count",
-   "items": [
-    "ترتيب العدّ يطلب نطاقًا صغيرًا",
-    "فأرقام طلاب بثماني خانات نطاقها هائل",
-    "وذاكرة العدّ لا تحتمله"
-   ],
-   "narration": "ترتيب العدّ مناسب عندما يكون عدد العناصر كبيرًا ونطاق القيم صغيرًا. فلو أردنا ترتيب مليون رقم طالب، وكل رقم يتكوّن من ثماني خانات، لكان نطاق القيم مئة مليون، وهو كبير جدًّا، فيطلب ترتيب العدّ ذاكرة ضخمة. والترتيب الجذري يتجنّب هذه المشكلة بفكرة بسيطة: لا نرتّب العدد كله مرة واحدة، بل خانة واحدة في كل مرة.",
-   "duration": 32.85,
-   "reveal_at": "auto"
+  "id": "hello-algo/chapter_sorting--radix_sort",
+  "book": "hello-algo",
+  "title": "Radix Sort (الترتيب الجذري)",
+  "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+  "head_right": "Sorting (الترتيب)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-sorting--radix-sort-p02",
-   "kicker": "خانة خانة",
-   "kicker_en": "Digit by digit",
-   "title": "عدّ على خانة",
-   "title_en": "Counting one digit",
-   "items": [
-    "رتّب الخانة الأولى",
-    "ثم التي تليها",
-    "حتى تُرتَّب الخانات كلها"
-   ],
-   "narration": "الترتيب الجذري يقوم على الفكرة الجوهرية نفسها التي يقوم عليها ترتيب العدّ، فهو أيضًا يرتّب عبر عدّ مرات الظهور. لكنه يستغل علاقة الخانات بعضها ببعض، فيرتّب خانة واحدة في كل مرة: نبدأ من أقل خانة، فنجري ترتيب العدّ على تلك الخانة وحدها، فتكون البيانات مرتّبة وفقها، ثم ننتقل إلى الخانة التالية، حتى تُرتَّب الخانات كلها.",
-   "duration": 29.75,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "hello-algo-sorting--radix-sort-p03",
-   "kicker": "الترتيب",
-   "kicker_en": "The order",
-   "title": "من الأقل أهمية",
-   "title_en": "Least significant first",
-   "items": [
-    "الجولة اللاحقة تتجاوز السابقة",
-    "والخانة العليا أولى بالاعتبار",
-    "فابدأ بالدنيا"
-   ],
-   "narration": "لماذا نبدأ من أقل خانة؟ لأن الجولة اللاحقة تتجاوز نتيجة الجولة السابقة: فلو أسفرت الجولة الأولى عن ترتيب معيّن ثم أسفرت الثانية عن غيره، فإن نتيجة الثانية هي التي تسود. وبما أن الخانات العليا ذات أولوية أعلى من الدنيا، فلا بدّ من ترتيب الدنيا أولًا ثم العليا، وإلا محت الجولة الأخيرة عمل ما قبلها.",
-   "duration": 29.35,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/hello-algo/chapter_sorting--radix_sort.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-sorting--radix-sort-p04",
-   "kicker": "الخصائص",
-   "kicker_en": "The properties",
-   "title": "خطي بشرط الخانات",
-   "title_en": "Linear, given digits",
-   "items": [
-    "زمنه يتناسب مع العدد وعدد الخانات",
-    "ومساحته خطية",
-    "ولا يصلح للأعداد العائمة"
-   ],
-   "narration": "زمن الترتيب الجذري يتناسب مع عدد العناصر مضروبًا في عدد الخانات، ويكون قريبًا من الخطي عمليًّا لأن عدد الخانات صغير عادةً. وتعقيده المكاني خطي، فهو ليس في المكان. وهو مستقر إذا كان ترتيب العدّ مستقرًّا، ولا يضمن نتائج صحيحة إن لم يكن كذلك. ولا يصلح إلا عندما يمكن تمثيل البيانات بعدد ثابت من الخانات، فالأعداد العشرية العائمة لا تناسبه لأن عدد خاناتها قد يكون كبيرًا جدًّا فيصير الزمن أسوأ من التربيعي.",
-   "duration": 38.85,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "hello-algo-sorting--radix-sort-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "ملخص",
-   "title_en": "Summary",
-   "title_px": 88,
-   "byline": "الفصل الحادي عشر · ملخص",
-   "url": "/book/hello-algo/chapter_sorting/summary/",
-   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
-   "narration": "في الصفحة التالية ملخص الفصل الحادي عشر.",
-   "reveal_at": "auto",
-   "duration": 6.07
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hello-algo-sorting--radix-sort-p01",
+      "kicker": "المشكلة",
+      "kicker_en": "The problem",
+      "title": "نطاق أكبر من العدد",
+      "title_en": "A range larger than the count",
+      "items": [
+        "ترتيب العدّ يطلب نطاقًا صغيرًا",
+        "فأرقام طلاب بثماني خانات نطاقها هائل",
+        "وذاكرة العدّ لا تحتمله"
+      ],
+      "narration": "ترتيب العدّ مناسب عندما يكون عدد العناصر كبيرًا ونطاق القيم صغيرًا. فلو أردنا ترتيب مليون رقم طالب، وكل رقم يتكوّن من ثماني خانات، لكان نطاق القيم مئة مليون، وهو كبير جدًّا، فيطلب ترتيب العدّ ذاكرة ضخمة. والترتيب الجذري يتجنّب هذه المشكلة بفكرة بسيطة: لا نرتّب العدد كله مرة واحدة، بل خانة واحدة في كل مرة.",
+      "duration": 32.85,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-sorting--radix-sort-p02",
+      "kicker": "خانة خانة",
+      "kicker_en": "Digit by digit",
+      "title": "عدّ على خانة",
+      "title_en": "Counting one digit",
+      "items": [
+        "رتّب الخانة الأولى",
+        "ثم التي تليها",
+        "حتى تُرتَّب الخانات كلها"
+      ],
+      "narration": "الترتيب الجذري يقوم على الفكرة الجوهرية نفسها التي يقوم عليها ترتيب العدّ، فهو أيضًا يرتّب عبر عدّ مرات الظهور. لكنه يستغل علاقة الخانات بعضها ببعض، فيرتّب خانة واحدة في كل مرة: نبدأ من أقل خانة، فنجري ترتيب العدّ على تلك الخانة وحدها، فتكون البيانات مرتّبة وفقها، ثم ننتقل إلى الخانة التالية، حتى تُرتَّب الخانات كلها.",
+      "duration": 29.75,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-sorting--radix-sort-p03",
+      "kicker": "الترتيب",
+      "kicker_en": "The order",
+      "title": "من الأقل أهمية",
+      "title_en": "Least significant first",
+      "items": [
+        "الجولة اللاحقة تتجاوز السابقة",
+        "والخانة العليا أولى بالاعتبار",
+        "فابدأ بالدنيا"
+      ],
+      "narration": "لماذا نبدأ من أقل خانة؟ لأن الجولة اللاحقة تتجاوز نتيجة الجولة السابقة: فلو أسفرت الجولة الأولى عن ترتيب معيّن ثم أسفرت الثانية عن غيره، فإن نتيجة الثانية هي التي تسود. وبما أن الخانات العليا ذات أولوية أعلى من الدنيا، فلا بدّ من ترتيب الدنيا أولًا ثم العليا، وإلا محت الجولة الأخيرة عمل ما قبلها.",
+      "duration": 29.35,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-sorting--radix-sort-p04",
+      "kicker": "الخصائص",
+      "kicker_en": "The properties",
+      "title": "خطي بشرط الخانات",
+      "title_en": "Linear, given digits",
+      "items": [
+        "زمنه يتناسب مع العدد وعدد الخانات",
+        "ومساحته خطية",
+        "ولا يصلح للأعداد العائمة"
+      ],
+      "narration": "زمن الترتيب الجذري يتناسب مع عدد العناصر مضروبًا في عدد الخانات، ويكون قريبًا من الخطي عمليًّا لأن عدد الخانات صغير عادةً. وتعقيده المكاني خطي، فهو ليس في المكان. وهو مستقر إذا كان ترتيب العدّ مستقرًّا، ولا يضمن نتائج صحيحة إن لم يكن كذلك. ولا يصلح إلا عندما يمكن تمثيل البيانات بعدد ثابت من الخانات، فالأعداد العشرية العائمة لا تناسبه لأن عدد خاناتها قد يكون كبيرًا جدًّا فيصير الزمن أسوأ من التربيعي.",
+      "duration": 38.85,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "hello-algo-sorting--radix-sort-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "ملخص",
+      "title_en": "Summary",
+      "title_px": 88,
+      "byline": "الفصل الحادي عشر · ملخص",
+      "url": "/book/hello-algo/chapter_sorting/summary/",
+      "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+      "narration": "في الصفحة التالية ملخص الفصل الحادي عشر.",
+      "reveal_at": "auto",
+      "duration": 6.07
+    }
+  ]
 }

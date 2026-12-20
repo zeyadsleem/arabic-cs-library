@@ -1,106 +1,106 @@
 {
- "id": "hello-algo/chapter_graph--index",
- "book": "hello-algo",
- "title": "Graph (الرسم البياني)",
- "head_left": "Hello Algo (مرحباً بالخوارزميات)",
- "head_right": "Graph (الرسم البياني)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/hello-algo/chapter_graph--index.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "hello-algo-graph--index-p01",
-   "kicker": "الرؤوس والأضلاع",
-   "kicker_en": "Vertices and edges",
-   "title": "أعمّ من الشجرة",
-   "title_en": "More general than a tree",
-   "items": [
-    "رؤوس وأضلاع تربطها",
-    "أعمّ من القائمة والشجرة",
-    "لأن العلاقة فيه كثيرة الاتجاهات"
-   ],
-   "narration": "الرسم البياني بنية غير خطية تتكوّن من رؤوس وأضلاع، ويمكن تمثيله مجموعةً من الرؤوس ومجموعةً من الأضلاع. وهو أعمّ من القائمة المترابطة التي تصوّر علاقة خطية، ومن الشجرة التي تصوّر علاقة تقسيم وتغلب، لأنه يصوّر علاقات شبكية كثيرة الاتجاهات، ولهذا فهو أكثرها حرية وأكثرها تعقيدًا.",
-   "duration": 30.09,
-   "reveal_at": "auto"
+  "id": "hello-algo/chapter_graph--index",
+  "book": "hello-algo",
+  "title": "Graph (الرسم البياني)",
+  "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+  "head_right": "Graph (الرسم البياني)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-graph--index-p02",
-   "kicker": "الأنواع",
-   "kicker_en": "The kinds",
-   "title": "موجّه وغير موجّه",
-   "title_en": "Directed and undirected",
-   "items": [
-    "الضلع قد يكون له اتجاه",
-    "وقد تكون الرؤوس كلها متصلة",
-    "وقد يحمل الضلع وزنًا"
-   ],
-   "narration": "تنقسم الرسوم البيانية إلى موجّهة وغير موجّهة بحسب ما إذا كانت الأضلاع لها اتجاه، فغير الموجّهة تمثّل ارتباطًا ثنائي الاتجاه كعلاقات الصداقة، والموجّهة تمثّل علاقة أحادية كالمتابعة. وتنقسم إلى متصلة وغير متصلة بحسب إمكان الوصول من أي رأس إلى أي رأس آخر. ويمكن إضافة وزن إلى الأضلاع للحصول على رسم موزون، كما في قياس مستوى الألفة بين لاعبين بحسب مدة لعبهما معًا.",
-   "duration": 39.12,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "hello-algo-graph--index-p03",
-   "kicker": "التمثيل",
-   "kicker_en": "Representation",
-   "title": "مصفوفة أو قائمة",
-   "title_en": "A matrix or a list",
-   "items": [
-    "مصفوفة التجاور جدول مربّع",
-    "وقائمة التجاور قوائم للجيران",
-    "ولكل منهما ثمن"
-   ],
-   "narration": "تختلف تنفيذات العمليات على الرسم بحسب تمثيله: مصفوفة التجاور، وهي جدول مربّع يمثّل كل صف فيه رأسًا وتمثّل عناصره الأضلاع، أو قائمة التجاور، وهي عدد من القوائم المترابطة تخزّن لكل رأس جيرانه. ولكل تمثيل ثمنه في المساحة والزمن، فالاختيار بينهما مقايضة لا تفضيل.",
-   "duration": 28.52,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/hello-algo/chapter_graph--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-graph--index-p04",
-   "kicker": "الاجتياز",
-   "kicker_en": "Traversal",
-   "title": "الشجرة حالة خاصة",
-   "title_en": "A tree is a special case",
-   "items": [
-    "الشجرة رسم بعلاقات مقيّدة",
-    "فاجتيازها حالة خاصة من اجتيازه",
-    "ويُجتاز بعرض أو بعمق"
-   ],
-   "narration": "يعرض الفصل اجتياز الرسم البياني، ويبيّن أن الشجرة حالة خاصة من الرسم، وأن اجتياز الشجرة حالة خاصة من اجتيازه: فما يفعله الاجتياز بالمستويات في شجرة هو اجتياز بالعرض في رسم، وما يفعله الاجتياز المسبق أو الوسطي أو اللاحق هو اجتياز بالعمق بترتيب مختلف. والفرق أن الرسم قد يحتوي دورات، فتلزم حماية من إعادة زيارة الرأس.",
-   "duration": 31.56,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "hello-algo-graph--index-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "الرسم البياني",
-   "title_en": "Graph",
-   "title_px": 88,
-   "byline": "الفصل التاسع · الرسم البياني",
-   "url": "/book/hello-algo/chapter_graph/graph/",
-   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
-   "narration": "في الصفحة التالية نبدأ بمصطلحات الرسم وأنواعه.",
-   "reveal_at": "auto",
-   "duration": 6.46
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hello-algo-graph--index-p01",
+      "kicker": "الرؤوس والأضلاع",
+      "kicker_en": "Vertices and edges",
+      "title": "أعمّ من الشجرة",
+      "title_en": "More general than a tree",
+      "items": [
+        "رؤوس وأضلاع تربطها",
+        "أعمّ من القائمة والشجرة",
+        "لأن العلاقة فيه كثيرة الاتجاهات"
+      ],
+      "narration": "الرسم البياني بنية غير خطية تتكوّن من رؤوس وأضلاع، ويمكن تمثيله مجموعةً من الرؤوس ومجموعةً من الأضلاع. وهو أعمّ من القائمة المترابطة التي تصوّر علاقة خطية، ومن الشجرة التي تصوّر علاقة تقسيم وتغلب، لأنه يصوّر علاقات شبكية كثيرة الاتجاهات، ولهذا فهو أكثرها حرية وأكثرها تعقيدًا.",
+      "duration": 30.09,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-graph--index-p02",
+      "kicker": "الأنواع",
+      "kicker_en": "The kinds",
+      "title": "موجّه وغير موجّه",
+      "title_en": "Directed and undirected",
+      "items": [
+        "الضلع قد يكون له اتجاه",
+        "وقد تكون الرؤوس كلها متصلة",
+        "وقد يحمل الضلع وزنًا"
+      ],
+      "narration": "تنقسم الرسوم البيانية إلى موجّهة وغير موجّهة بحسب ما إذا كانت الأضلاع لها اتجاه، فغير الموجّهة تمثّل ارتباطًا ثنائي الاتجاه كعلاقات الصداقة، والموجّهة تمثّل علاقة أحادية كالمتابعة. وتنقسم إلى متصلة وغير متصلة بحسب إمكان الوصول من أي رأس إلى أي رأس آخر. ويمكن إضافة وزن إلى الأضلاع للحصول على رسم موزون، كما في قياس مستوى الألفة بين لاعبين بحسب مدة لعبهما معًا.",
+      "duration": 39.12,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-graph--index-p03",
+      "kicker": "التمثيل",
+      "kicker_en": "Representation",
+      "title": "مصفوفة أو قائمة",
+      "title_en": "A matrix or a list",
+      "items": [
+        "مصفوفة التجاور جدول مربّع",
+        "وقائمة التجاور قوائم للجيران",
+        "ولكل منهما ثمن"
+      ],
+      "narration": "تختلف تنفيذات العمليات على الرسم بحسب تمثيله: مصفوفة التجاور، وهي جدول مربّع يمثّل كل صف فيه رأسًا وتمثّل عناصره الأضلاع، أو قائمة التجاور، وهي عدد من القوائم المترابطة تخزّن لكل رأس جيرانه. ولكل تمثيل ثمنه في المساحة والزمن، فالاختيار بينهما مقايضة لا تفضيل.",
+      "duration": 28.52,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-graph--index-p04",
+      "kicker": "الاجتياز",
+      "kicker_en": "Traversal",
+      "title": "الشجرة حالة خاصة",
+      "title_en": "A tree is a special case",
+      "items": [
+        "الشجرة رسم بعلاقات مقيّدة",
+        "فاجتيازها حالة خاصة من اجتيازه",
+        "ويُجتاز بعرض أو بعمق"
+      ],
+      "narration": "يعرض الفصل اجتياز الرسم البياني، ويبيّن أن الشجرة حالة خاصة من الرسم، وأن اجتياز الشجرة حالة خاصة من اجتيازه: فما يفعله الاجتياز بالمستويات في شجرة هو اجتياز بالعرض في رسم، وما يفعله الاجتياز المسبق أو الوسطي أو اللاحق هو اجتياز بالعمق بترتيب مختلف. والفرق أن الرسم قد يحتوي دورات، فتلزم حماية من إعادة زيارة الرأس.",
+      "duration": 31.56,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "hello-algo-graph--index-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الرسم البياني",
+      "title_en": "Graph",
+      "title_px": 88,
+      "byline": "الفصل التاسع · الرسم البياني",
+      "url": "/book/hello-algo/chapter_graph/graph/",
+      "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+      "narration": "في الصفحة التالية نبدأ بمصطلحات الرسم وأنواعه.",
+      "reveal_at": "auto",
+      "duration": 6.46
+    }
+  ]
 }

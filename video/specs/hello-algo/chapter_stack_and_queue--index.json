@@ -1,106 +1,106 @@
 {
- "id": "hello-algo/chapter_stack_and_queue--index",
- "book": "hello-algo",
- "title": "Stacks and Queues (المكدسات والطوابير)",
- "head_left": "Hello Algo (مرحباً بالخوارزميات)",
- "head_right": "Stacks and Queues (المكدسات والطوابير)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/hello-algo/chapter_stack_and_queue--index.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "hello-algo-stack-and-queue--index-p01",
-   "kicker": "ترتيب الدخول والخروج",
-   "kicker_en": "Order of entry and exit",
-   "title": "قاعدتان",
-   "title_en": "Two rules",
-   "items": [
-    "المكدس آخر ما يدخل يخرج أولًا",
-    "والطابور أول ما يدخل يخرج أولًا",
-    "وكلتاهما بنية خطية"
-   ],
-   "narration": "المكدس والطابور بنيتان خطيتان تحدّد كل منهما ترتيب إضافة العناصر وإزالتها. فالمكدس يتبع مبدأ آخر ما يدخل يخرج أولًا، والطابور يتبع مبدأ أول ما يدخل يخرج أولًا، كصفّ من الناس يدخل الجديد في المؤخّرة ويخرج من المقدّمة واحدًا بعد آخر. وهذان المبدآن هما كل ما يميّزهما عن سائر البنى الخطية.",
-   "duration": 33.01,
-   "reveal_at": "auto"
+  "id": "hello-algo/chapter_stack_and_queue--index",
+  "book": "hello-algo",
+  "title": "Stacks and Queues (المكدسات والطوابير)",
+  "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+  "head_right": "Stacks and Queues (المكدسات والطوابير)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-stack-and-queue--index-p02",
-   "kicker": "المكدس",
-   "kicker_en": "The stack",
-   "title": "كومة أطباق",
-   "title_en": "A pile of plates",
-   "items": [
-    "لا تحرّك إلا طبقًا واحدًا في المرة",
-    "فالطبق السفلي يحتاج رفع ما فوقه",
-    "وهذا هو مبدأ المكدس"
-   ],
-   "narration": "يمكن تشبيه المكدس بكومة من الأطباق على طاولة: إن اشترطت أن تحرّك طبقًا واحدًا في كل مرة، فالحصول على الطبق السفلي يطلب إزالة ما فوقه واحدًا بعد آخر. ولو استبدلت الأطباق بأنواع مختلفة من العناصر حصلت على بنية المكدس: أعلى العناصر قمة وأدناها قاع، وإضافة عنصر إلى القمة دفع، وإزالة العنصر العلوي سحب.",
-   "duration": 31.68,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "hello-algo-stack-and-queue--index-p03",
-   "kicker": "الطابور",
-   "kicker_en": "The queue",
-   "title": "صفّ يتحرّك",
-   "title_en": "A moving line",
-   "items": [
-    "الجديد يلتحق بالمؤخرة",
-    "والمغادرة من المقدمة",
-    "ولا يُقفز أحد في الصف"
-   ],
-   "narration": "أما الطابور فيحاكي اصطفاف الناس: يلتحق القادمون الجدد باستمرار بمؤخرة الطابور، ويغادر من في المقدمة واحدًا بعد آخر. ومقدمة الطابور مقدمة ومؤخرته مؤخرة، وإضافة عنصر إلى المؤخرة إدخال، وإزالة العنصر الأمامي إخراج. وبهذا يختلف ترتيب الخروج عن ترتيب الدخول اختلافًا كاملًا عن المكدس.",
-   "duration": 30.6,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/hello-algo/chapter_stack_and_queue--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-stack-and-queue--index-p04",
-   "kicker": "ما بعد الاثنين",
-   "kicker_en": "Beyond the two",
-   "title": "التنفيذ ثم الطرفان",
-   "title_en": "Implementation, then both ends",
-   "items": [
-    "يُبنى كلاهما بمصفوفة أو بقائمة",
-    "ولكل تنفيذ أثر في الكفاءة",
-    "ثم يضاف الطابور المزدوج"
-   ],
-   "narration": "يمكن تنفيذ المكدس بمصفوفة أو بقائمة مترابطة، ولكل تنفيذ أثر في كفاءة الوقت والمساحة. ثم يضيف الفصل الطابور المزدوج، وهو طابور يسمح بالإضافة والإزالة من المقدمة والمؤخرة معًا، فيمنح مرونة أكبر من الطابور العادي، ويجمع في سلوكه منطق المكدس والطابور.",
-   "duration": 27.88,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "hello-algo-stack-and-queue--index-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "المكدس",
-   "title_en": "Stack",
-   "title_px": 88,
-   "byline": "الفصل الخامس · المكدس",
-   "url": "/book/hello-algo/chapter_stack_and_queue/stack/",
-   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
-   "narration": "في الصفحة التالية نبدأ بالمكدس.",
-   "reveal_at": "auto",
-   "duration": 5.02
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hello-algo-stack-and-queue--index-p01",
+      "kicker": "ترتيب الدخول والخروج",
+      "kicker_en": "Order of entry and exit",
+      "title": "قاعدتان",
+      "title_en": "Two rules",
+      "items": [
+        "المكدس آخر ما يدخل يخرج أولًا",
+        "والطابور أول ما يدخل يخرج أولًا",
+        "وكلتاهما بنية خطية"
+      ],
+      "narration": "المكدس والطابور بنيتان خطيتان تحدّد كل منهما ترتيب إضافة العناصر وإزالتها. فالمكدس يتبع مبدأ آخر ما يدخل يخرج أولًا، والطابور يتبع مبدأ أول ما يدخل يخرج أولًا، كصفّ من الناس يدخل الجديد في المؤخّرة ويخرج من المقدّمة واحدًا بعد آخر. وهذان المبدآن هما كل ما يميّزهما عن سائر البنى الخطية.",
+      "duration": 33.01,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-stack-and-queue--index-p02",
+      "kicker": "المكدس",
+      "kicker_en": "The stack",
+      "title": "كومة أطباق",
+      "title_en": "A pile of plates",
+      "items": [
+        "لا تحرّك إلا طبقًا واحدًا في المرة",
+        "فالطبق السفلي يحتاج رفع ما فوقه",
+        "وهذا هو مبدأ المكدس"
+      ],
+      "narration": "يمكن تشبيه المكدس بكومة من الأطباق على طاولة: إن اشترطت أن تحرّك طبقًا واحدًا في كل مرة، فالحصول على الطبق السفلي يطلب إزالة ما فوقه واحدًا بعد آخر. ولو استبدلت الأطباق بأنواع مختلفة من العناصر حصلت على بنية المكدس: أعلى العناصر قمة وأدناها قاع، وإضافة عنصر إلى القمة دفع، وإزالة العنصر العلوي سحب.",
+      "duration": 31.68,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-stack-and-queue--index-p03",
+      "kicker": "الطابور",
+      "kicker_en": "The queue",
+      "title": "صفّ يتحرّك",
+      "title_en": "A moving line",
+      "items": [
+        "الجديد يلتحق بالمؤخرة",
+        "والمغادرة من المقدمة",
+        "ولا يُقفز أحد في الصف"
+      ],
+      "narration": "أما الطابور فيحاكي اصطفاف الناس: يلتحق القادمون الجدد باستمرار بمؤخرة الطابور، ويغادر من في المقدمة واحدًا بعد آخر. ومقدمة الطابور مقدمة ومؤخرته مؤخرة، وإضافة عنصر إلى المؤخرة إدخال، وإزالة العنصر الأمامي إخراج. وبهذا يختلف ترتيب الخروج عن ترتيب الدخول اختلافًا كاملًا عن المكدس.",
+      "duration": 30.6,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-stack-and-queue--index-p04",
+      "kicker": "ما بعد الاثنين",
+      "kicker_en": "Beyond the two",
+      "title": "التنفيذ ثم الطرفان",
+      "title_en": "Implementation, then both ends",
+      "items": [
+        "يُبنى كلاهما بمصفوفة أو بقائمة",
+        "ولكل تنفيذ أثر في الكفاءة",
+        "ثم يضاف الطابور المزدوج"
+      ],
+      "narration": "يمكن تنفيذ المكدس بمصفوفة أو بقائمة مترابطة، ولكل تنفيذ أثر في كفاءة الوقت والمساحة. ثم يضيف الفصل الطابور المزدوج، وهو طابور يسمح بالإضافة والإزالة من المقدمة والمؤخرة معًا، فيمنح مرونة أكبر من الطابور العادي، ويجمع في سلوكه منطق المكدس والطابور.",
+      "duration": 27.88,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "hello-algo-stack-and-queue--index-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المكدس",
+      "title_en": "Stack",
+      "title_px": 88,
+      "byline": "الفصل الخامس · المكدس",
+      "url": "/book/hello-algo/chapter_stack_and_queue/stack/",
+      "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+      "narration": "في الصفحة التالية نبدأ بالمكدس.",
+      "reveal_at": "auto",
+      "duration": 5.02
+    }
+  ]
 }

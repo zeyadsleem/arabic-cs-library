@@ -1,106 +1,106 @@
 {
- "id": "hello-algo/chapter_graph--graph_traversal",
- "book": "hello-algo",
- "title": "Graph Traversal (اجتياز الرسم البياني)",
- "head_left": "Hello Algo (مرحباً بالخوارزميات)",
- "head_right": "Graph (الرسم البياني)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/hello-algo/chapter_graph--graph_traversal.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "hello-algo-graph--graph-traversal-p01",
-   "kicker": "لماذا يحتاج حماية",
-   "kicker_en": "Why it needs guarding",
-   "title": "الشجرة حالة خاصة",
-   "title_en": "A tree is a special case",
-   "items": [
-    "الشجرة ترسم علاقات واحد إلى متعدد",
-    "والرسم يرسم متعدد إلى متعدد",
-    "فاجتياز الشجرة حالة من اجتيازه"
-   ],
-   "narration": "تمثّل الأشجار علاقات واحد إلى متعدد، أما الرسوم البيانية فلها حرية أعلى وتمثّل علاقات متعدد إلى متعدد، ولهذا يمكن النظر إلى الشجرة على أنها حالة خاصة من الرسم، واجتيازها حالة خاصة من اجتيازه. والاجتياز في الحالتين يطلب خوارزمية بحث، وينقسم إلى نوعين: بالعرض أولًا وبالعمق أولًا.",
-   "duration": 29.57,
-   "reveal_at": "auto"
+  "id": "hello-algo/chapter_graph--graph_traversal",
+  "book": "hello-algo",
+  "title": "Graph Traversal (اجتياز الرسم البياني)",
+  "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+  "head_right": "Graph (الرسم البياني)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-graph--graph-traversal-p02",
-   "kicker": "بالعرض",
-   "kicker_en": "Breadth first",
-   "title": "من القريب إلى البعيد",
-   "title_en": "Nearest first",
-   "items": [
-    "ابدأ برأس ثم كل جيرانه",
-    "ثم جيران الجيران",
-    "وطابور ينفّذ الترتيب"
-   ],
-   "narration": "البحث بالعرض أولًا يتقدّم من القريب إلى البعيد: يبدأ من رأس معيّن فيزور دائمًا أقرب الرؤوس إليه، ويتوسّع نحو الخارج طبقة بعد طبقة. ويُنفَّذ عادةً بطابور، لأن الطابور يخرج أول ما دخل، وذلك يوافق الترتيب القائم على القرب. نضيف رأس البداية إلى الطابور، ثم في كل تكرار نخرج رأس المقدمة ونسجّله، ونضيف جيرانه غير المزارين إلى المؤخرة.",
-   "duration": 36.08,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "hello-algo-graph--graph-traversal-p03",
-   "kicker": "بالعمق",
-   "kicker_en": "Depth first",
-   "title": "إلى أقصى عمق",
-   "title_en": "As deep as possible",
-   "items": [
-    "امضِ حتى الطريق المسدود",
-    "ثم ارجع وامضِ في غيره",
-    "والتعاود ينفّذه"
-   ],
-   "narration": "البحث بالعمق أولًا يعطي الأولوية للمضي إلى أبعد حدّ ممكن، ثم يتراجع عند انعدام المسار، ثم يواصل المضي قبل أن يعود مجددًا، حتى تُجتاز كل الرؤوس. ويُنفَّذ عادةً بالتعاود، كما في اجتياز الشجرة بالعمق، والفرق الوحيد أن الرسم قد يحتوي دورات فيلزم تسجيل الرؤوس المزارة.",
-   "duration": 27.28,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/hello-algo/chapter_graph--graph_traversal.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-graph--graph-traversal-p04",
-   "kicker": "مجموعة المزارة",
-   "kicker_en": "The visited set",
-   "title": "لا تُزر مرتين",
-   "title_en": "Never visit twice",
-   "items": [
-    "الدورات تُعيدك إلى رأس زرته",
-    "فتُسجَّل الرؤوس في مجموعة تجزئة",
-    "وإلا دار البحث بلا نهاية"
-   ],
-   "narration": "في كل من الطريقتين نستخدم مجموعة تجزئة تسجّل الرؤوس المزارة، فنمنع إعادة زيارتها. ومجموعة التجزئة جدول تجزئة يخزّن المفاتيح دون قيم، ويدعم الإدراج والبحث فيها بزمن ثابت، وبفضل تفرّد مفاتيحها تُستخدم لإزالة التكرار. وهذا التسجيل هو ما يفرّق اجتياز الرسم عن اجتياز الشجرة: فالشجرة لا دورات فيها، أما الرسم فدوراته قد تعيدك إلى رأس زرته، فتدور بلا نهاية. والزمن في الطريقتين خطي في مجموع الرؤوس والأضلاع، والمساحة خطية في عدد الرؤوس.",
-   "duration": 45.32,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "hello-algo-graph--graph-traversal-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "ملخص",
-   "title_en": "Summary",
-   "title_px": 88,
-   "byline": "الفصل التاسع · ملخص",
-   "url": "/book/hello-algo/chapter_graph/summary/",
-   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
-   "narration": "في الصفحة التالية ملخص الفصل التاسع.",
-   "reveal_at": "auto",
-   "duration": 5.06
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hello-algo-graph--graph-traversal-p01",
+      "kicker": "لماذا يحتاج حماية",
+      "kicker_en": "Why it needs guarding",
+      "title": "الشجرة حالة خاصة",
+      "title_en": "A tree is a special case",
+      "items": [
+        "الشجرة ترسم علاقات واحد إلى متعدد",
+        "والرسم يرسم متعدد إلى متعدد",
+        "فاجتياز الشجرة حالة من اجتيازه"
+      ],
+      "narration": "تمثّل الأشجار علاقات واحد إلى متعدد، أما الرسوم البيانية فلها حرية أعلى وتمثّل علاقات متعدد إلى متعدد، ولهذا يمكن النظر إلى الشجرة على أنها حالة خاصة من الرسم، واجتيازها حالة خاصة من اجتيازه. والاجتياز في الحالتين يطلب خوارزمية بحث، وينقسم إلى نوعين: بالعرض أولًا وبالعمق أولًا.",
+      "duration": 29.57,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-graph--graph-traversal-p02",
+      "kicker": "بالعرض",
+      "kicker_en": "Breadth first",
+      "title": "من القريب إلى البعيد",
+      "title_en": "Nearest first",
+      "items": [
+        "ابدأ برأس ثم كل جيرانه",
+        "ثم جيران الجيران",
+        "وطابور ينفّذ الترتيب"
+      ],
+      "narration": "البحث بالعرض أولًا يتقدّم من القريب إلى البعيد: يبدأ من رأس معيّن فيزور دائمًا أقرب الرؤوس إليه، ويتوسّع نحو الخارج طبقة بعد طبقة. ويُنفَّذ عادةً بطابور، لأن الطابور يخرج أول ما دخل، وذلك يوافق الترتيب القائم على القرب. نضيف رأس البداية إلى الطابور، ثم في كل تكرار نخرج رأس المقدمة ونسجّله، ونضيف جيرانه غير المزارين إلى المؤخرة.",
+      "duration": 36.08,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-graph--graph-traversal-p03",
+      "kicker": "بالعمق",
+      "kicker_en": "Depth first",
+      "title": "إلى أقصى عمق",
+      "title_en": "As deep as possible",
+      "items": [
+        "امضِ حتى الطريق المسدود",
+        "ثم ارجع وامضِ في غيره",
+        "والتعاود ينفّذه"
+      ],
+      "narration": "البحث بالعمق أولًا يعطي الأولوية للمضي إلى أبعد حدّ ممكن، ثم يتراجع عند انعدام المسار، ثم يواصل المضي قبل أن يعود مجددًا، حتى تُجتاز كل الرؤوس. ويُنفَّذ عادةً بالتعاود، كما في اجتياز الشجرة بالعمق، والفرق الوحيد أن الرسم قد يحتوي دورات فيلزم تسجيل الرؤوس المزارة.",
+      "duration": 27.28,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-graph--graph-traversal-p04",
+      "kicker": "مجموعة المزارة",
+      "kicker_en": "The visited set",
+      "title": "لا تُزر مرتين",
+      "title_en": "Never visit twice",
+      "items": [
+        "الدورات تُعيدك إلى رأس زرته",
+        "فتُسجَّل الرؤوس في مجموعة تجزئة",
+        "وإلا دار البحث بلا نهاية"
+      ],
+      "narration": "في كل من الطريقتين نستخدم مجموعة تجزئة تسجّل الرؤوس المزارة، فنمنع إعادة زيارتها. ومجموعة التجزئة جدول تجزئة يخزّن المفاتيح دون قيم، ويدعم الإدراج والبحث فيها بزمن ثابت، وبفضل تفرّد مفاتيحها تُستخدم لإزالة التكرار. وهذا التسجيل هو ما يفرّق اجتياز الرسم عن اجتياز الشجرة: فالشجرة لا دورات فيها، أما الرسم فدوراته قد تعيدك إلى رأس زرته، فتدور بلا نهاية. والزمن في الطريقتين خطي في مجموع الرؤوس والأضلاع، والمساحة خطية في عدد الرؤوس.",
+      "duration": 45.32,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "hello-algo-graph--graph-traversal-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "ملخص",
+      "title_en": "Summary",
+      "title_px": 88,
+      "byline": "الفصل التاسع · ملخص",
+      "url": "/book/hello-algo/chapter_graph/summary/",
+      "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+      "narration": "في الصفحة التالية ملخص الفصل التاسع.",
+      "reveal_at": "auto",
+      "duration": 5.06
+    }
+  ]
 }

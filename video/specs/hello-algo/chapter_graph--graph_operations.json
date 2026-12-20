@@ -1,106 +1,106 @@
 {
- "id": "hello-algo/chapter_graph--graph_operations",
- "book": "hello-algo",
- "title": "Basic Operations on Graphs (العمليات الأساسية على الرسوم البيانية)",
- "head_left": "Hello Algo (مرحباً بالخوارزميات)",
- "head_right": "Graph (الرسم البياني)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/hello-algo/chapter_graph--graph_operations.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "hello-algo-graph--graph-operations-p01",
-   "kicker": "نوعان من العمليات",
-   "kicker_en": "Two kinds of operations",
-   "title": "أضلاع ورؤوس",
-   "title_en": "Edges and vertices",
-   "items": [
-    "عمليات على الأضلاع",
-    "وعمليات على الرؤوس",
-    "وتختلف بحسب التمثيل"
-   ],
-   "narration": "تنقسم العمليات الأساسية على الرسوم البيانية إلى عمليات على الأضلاع وعمليات على الرؤوس، وتختلف تطبيقاتها بحسب ما إذا كان الرسم ممثّلًا بمصفوفة تجاور أو بقائمة تجاور. وهذا التمييز هو مفتاح القسم: العملية الواحدة قد تكون ثابتة الزمن في تمثيل وخطية في الآخر.",
-   "duration": 26.81,
-   "reveal_at": "auto"
+  "id": "hello-algo/chapter_graph--graph_operations",
+  "book": "hello-algo",
+  "title": "Basic Operations on Graphs (العمليات الأساسية على الرسوم البيانية)",
+  "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+  "head_right": "Graph (الرسم البياني)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-graph--graph-operations-p02",
-   "kicker": "في المصفوفة",
-   "kicker_en": "In the matrix",
-   "title": "ثابت هنا وتربيعي هناك",
-   "title_en": "Constant here, quadratic there",
-   "items": [
-    "إضافة ضلع أو حذفه في زمن ثابت",
-    "وإضافة رأس تطلب صفًّا وعمودًا",
-    "وحذف الرأس الأول هو الأسوأ"
-   ],
-   "narration": "في مصفوفة التجاور تُضاف الأضلاع وتُحذف بتعديل الخانة مباشرة بزمن ثابت، ولأن الرسم غير موجّه يُحدَّث الاتجاهان معًا. أما إضافة رأس فتطلب إضافة صف وعمود وتعبئتهما بالأصفار، بزمن خطي في عدد الرؤوس. وحذف رأس يطلب حذف صف وعمود، وأسوأ حالاته حذف الأولين، إذ يلزم نقل معظم عناصر المصفوفة، فيصير الزمن تربيعيًّا.",
-   "duration": 34.64,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "hello-algo-graph--graph-operations-p03",
-   "kicker": "في القائمة",
-   "kicker_en": "In the list",
-   "title": "ثمن الحذف",
-   "title_en": "The price of removal",
-   "items": [
-    "إضافة رأس في زمن ثابت",
-    "وحذفه يطلب اجتياز القوائم كلها",
-    "ولذلك تُخزَّن الرؤوس كائنات مستقلة"
-   ],
-   "narration": "في قائمة التجاور تُضاف قائمة مترابطة للرأس الجديد فيكون هو عقدتها الرأسية، بزمن ثابت. أما حذف رأس فيطلب اجتياز قائمة التجاور كاملة وحذف كل ضلع يذكره، بزمن يتناسب مع عدد الرؤوس والأضلاع. ولهذا تُخزَّن الرؤوس كائنات مستقلة لا فهارس، لأن حذف رأس بالفهرس يفرض تعديل فهارس كل الرؤوس التي بعده، وهو شديد الانخفاض في الكفاءة.",
-   "duration": 34.36,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/hello-algo/chapter_graph--graph_operations.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-graph--graph-operations-p04",
-   "kicker": "الدرس",
-   "kicker_en": "The lesson",
-   "title": "البنية تقرّر الثمن",
-   "title_en": "Structure sets the price",
-   "items": [
-    "العملية نفسها بثمنين مختلفين",
-    "فاختر التمثيل بحسب أكثر ما تفعله",
-    "لا بحسب أول ما تفكر فيه"
-   ],
-   "narration": "الدرس أن ثمن العملية الواحدة يتغيّر بتغيّر التمثيل: إضافة ضلع ثابتة في المصفوفة ومتوسطة في القائمة، وإضافة رأس ثابتة في القائمة وخطية في المصفوفة. فاختيار التمثيل يتبع العمليات التي ستكثر في برنامجك، لا الشكل الذي يبدو أسهل في البداية.",
-   "duration": 23.88,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "hello-algo-graph--graph-operations-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "اجتياز الرسم البياني",
-   "title_en": "Graph Traversal",
-   "title_px": 88,
-   "byline": "الفصل التاسع · اجتياز الرسم البياني",
-   "url": "/book/hello-algo/chapter_graph/graph_traversal/",
-   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
-   "narration": "في الصفحة التالية كيف نزور كل رؤوس الرسم.",
-   "reveal_at": "auto",
-   "duration": 5.46
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hello-algo-graph--graph-operations-p01",
+      "kicker": "نوعان من العمليات",
+      "kicker_en": "Two kinds of operations",
+      "title": "أضلاع ورؤوس",
+      "title_en": "Edges and vertices",
+      "items": [
+        "عمليات على الأضلاع",
+        "وعمليات على الرؤوس",
+        "وتختلف بحسب التمثيل"
+      ],
+      "narration": "تنقسم العمليات الأساسية على الرسوم البيانية إلى عمليات على الأضلاع وعمليات على الرؤوس، وتختلف تطبيقاتها بحسب ما إذا كان الرسم ممثّلًا بمصفوفة تجاور أو بقائمة تجاور. وهذا التمييز هو مفتاح القسم: العملية الواحدة قد تكون ثابتة الزمن في تمثيل وخطية في الآخر.",
+      "duration": 26.81,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-graph--graph-operations-p02",
+      "kicker": "في المصفوفة",
+      "kicker_en": "In the matrix",
+      "title": "ثابت هنا وتربيعي هناك",
+      "title_en": "Constant here, quadratic there",
+      "items": [
+        "إضافة ضلع أو حذفه في زمن ثابت",
+        "وإضافة رأس تطلب صفًّا وعمودًا",
+        "وحذف الرأس الأول هو الأسوأ"
+      ],
+      "narration": "في مصفوفة التجاور تُضاف الأضلاع وتُحذف بتعديل الخانة مباشرة بزمن ثابت، ولأن الرسم غير موجّه يُحدَّث الاتجاهان معًا. أما إضافة رأس فتطلب إضافة صف وعمود وتعبئتهما بالأصفار، بزمن خطي في عدد الرؤوس. وحذف رأس يطلب حذف صف وعمود، وأسوأ حالاته حذف الأولين، إذ يلزم نقل معظم عناصر المصفوفة، فيصير الزمن تربيعيًّا.",
+      "duration": 34.64,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-graph--graph-operations-p03",
+      "kicker": "في القائمة",
+      "kicker_en": "In the list",
+      "title": "ثمن الحذف",
+      "title_en": "The price of removal",
+      "items": [
+        "إضافة رأس في زمن ثابت",
+        "وحذفه يطلب اجتياز القوائم كلها",
+        "ولذلك تُخزَّن الرؤوس كائنات مستقلة"
+      ],
+      "narration": "في قائمة التجاور تُضاف قائمة مترابطة للرأس الجديد فيكون هو عقدتها الرأسية، بزمن ثابت. أما حذف رأس فيطلب اجتياز قائمة التجاور كاملة وحذف كل ضلع يذكره، بزمن يتناسب مع عدد الرؤوس والأضلاع. ولهذا تُخزَّن الرؤوس كائنات مستقلة لا فهارس، لأن حذف رأس بالفهرس يفرض تعديل فهارس كل الرؤوس التي بعده، وهو شديد الانخفاض في الكفاءة.",
+      "duration": 34.36,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-graph--graph-operations-p04",
+      "kicker": "الدرس",
+      "kicker_en": "The lesson",
+      "title": "البنية تقرّر الثمن",
+      "title_en": "Structure sets the price",
+      "items": [
+        "العملية نفسها بثمنين مختلفين",
+        "فاختر التمثيل بحسب أكثر ما تفعله",
+        "لا بحسب أول ما تفكر فيه"
+      ],
+      "narration": "الدرس أن ثمن العملية الواحدة يتغيّر بتغيّر التمثيل: إضافة ضلع ثابتة في المصفوفة ومتوسطة في القائمة، وإضافة رأس ثابتة في القائمة وخطية في المصفوفة. فاختيار التمثيل يتبع العمليات التي ستكثر في برنامجك، لا الشكل الذي يبدو أسهل في البداية.",
+      "duration": 23.88,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "hello-algo-graph--graph-operations-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "اجتياز الرسم البياني",
+      "title_en": "Graph Traversal",
+      "title_px": 88,
+      "byline": "الفصل التاسع · اجتياز الرسم البياني",
+      "url": "/book/hello-algo/chapter_graph/graph_traversal/",
+      "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+      "narration": "في الصفحة التالية كيف نزور كل رؤوس الرسم.",
+      "reveal_at": "auto",
+      "duration": 5.46
+    }
+  ]
 }

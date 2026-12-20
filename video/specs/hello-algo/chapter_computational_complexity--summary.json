@@ -1,106 +1,106 @@
 {
- "id": "hello-algo/chapter_computational_complexity--summary",
- "book": "hello-algo",
- "title": "Summary (ملخص)",
- "head_left": "Hello Algo (مرحباً بالخوارزميات)",
- "head_right": "Complexity Analysis (تحليل التعقيد)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/hello-algo/chapter_computational_complexity--summary.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "hello-algo-computational-complexity--summary-p01",
-   "kicker": "المراجعة",
-   "kicker_en": "The review",
-   "title": "ما بقي من الفصل",
-   "title_en": "What stays from the chapter",
-   "items": [
-    "معياران: الوقت والمساحة",
-    "والتحليل يتجاوز الاختبار",
-    "والرتب من الثابت إلى العاملي"
-   ],
-   "narration": "خلاصة الفصل في أسطر. كفاءة الوقت وكفاءة المساحة هما المعياران الأساسيان، والاختبار الفعلي يصعب معه عزل أثر بيئة التشغيل ويهدر موارد كثيرة، أما تحليل التعقيد فنتيجته تصدق على كل المنصات وتكشف السلوك عند الأحجام المختلفة. والتعقيد الزمني يصف نمو عدد العمليات، ويُشتق في خطوتين: إحصاء العمليات ثم تحديد الحد الأعلى التقاربي.",
-   "duration": 32.816,
-   "reveal_at": "auto"
+  "id": "hello-algo/chapter_computational_complexity--summary",
+  "book": "hello-algo",
+  "title": "Summary (ملخص)",
+  "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+  "head_right": "Complexity Analysis (تحليل التعقيد)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-computational-complexity--summary-p02",
-   "kicker": "الحالات الثلاث",
-   "kicker_en": "The three cases",
-   "title": "الأسوأ والأفضل والمتوسط",
-   "title_en": "Worst, best and average",
-   "items": [
-    "الأسوأ هو ما نستعمله عمليًا",
-    "والأفضل نادر",
-    "والمتوسط يحتاج تحليل التوزيع"
-   ],
-   "narration": "تعقيد بعض الخوارزميات يعتمد على توزيع الإدخال، فينقسم إلى أسوأ وأفضل ومتوسط. والأفضل يُستعمل نادرًا لأن تحقيقه يحتاج شروطًا صارمة، والمتوسط يحتاج تحليل توزيع الإدخال والتوقع الرياضي الناتج عنه، وهو الأقرب إلى الأداء في التطبيق العملي، ومع ذلك يبقى الأسوأ هو المعيار المعتاد.",
-   "duration": 27.126,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "hello-algo-computational-complexity--summary-p03",
-   "kicker": "المساحة",
-   "kicker_en": "Space",
-   "title": "ما يُدرج في الحساب",
-   "title_en": "What counts as space",
-   "items": [
-    "مساحة الإدخال لا تُدرج",
-    "وإطارات المكدس تهمّ في التعاود",
-    "ونهتم بالأسوأ"
-   ],
-   "narration": "في التعقيد المكاني: مساحة الإدخال لا تُدرج عادةً، والمساحة المؤقتة تنقسم إلى بيانات مؤقتة ومساحة إطار المكدس ومساحة التعليمات، وإطارات المكدس تؤثر في التعقيد المكاني في الدوال التعاودية وحدها. ونهتم بالحالة الأسوأ، لأن الذاكرة متطلب صارم.",
-   "duration": 24.152,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/hello-algo/chapter_computational_complexity--summary.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-computational-complexity--summary-p04",
-   "kicker": "سؤال وجواب",
-   "kicker_en": "Question and answer",
-   "title": "تعاود الذيل ومساحته",
-   "title_en": "Tail recursion and its space",
-   "items": [
-    "نظريًا يمكن أن تصير ثابتة",
-    "وعمليًا لا في معظم اللغات",
-    "لأن التحسين غير مدعوم افتراضيًا"
-   ],
-   "narration": "من أسئلة الفصل: هل التعقيد المكاني للتعاود الذيل ثابت؟ نظريًّا يمكن تحسين الدوال ذات التعاود الذيل حتى تصير مساحتها ثابتة، لكن معظم لغات البرمجة لا تدعم هذا التحسين تلقائيًّا، فتبقى المساحة خطية عمليًّا.",
-   "duration": 21.415,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "hello-algo-computational-complexity--summary-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "بنى البيانات",
-   "title_en": "Data Structures",
-   "title_px": 88,
-   "byline": "الفصل الثالث · بنى البيانات",
-   "url": "/book/hello-algo/chapter_data_structure/index/",
-   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
-   "narration": "في الصفحة التالية نبدأ الفصل الثالث: بنى البيانات.",
-   "reveal_at": "auto",
-   "duration": 6.361
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hello-algo-computational-complexity--summary-p01",
+      "kicker": "المراجعة",
+      "kicker_en": "The review",
+      "title": "ما بقي من الفصل",
+      "title_en": "What stays from the chapter",
+      "items": [
+        "معياران: الوقت والمساحة",
+        "والتحليل يتجاوز الاختبار",
+        "والرتب من الثابت إلى العاملي"
+      ],
+      "narration": "خلاصة الفصل في أسطر. كفاءة الوقت وكفاءة المساحة هما المعياران الأساسيان، والاختبار الفعلي يصعب معه عزل أثر بيئة التشغيل ويهدر موارد كثيرة، أما تحليل التعقيد فنتيجته تصدق على كل المنصات وتكشف السلوك عند الأحجام المختلفة. والتعقيد الزمني يصف نمو عدد العمليات، ويُشتق في خطوتين: إحصاء العمليات ثم تحديد الحد الأعلى التقاربي.",
+      "duration": 32.816,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-computational-complexity--summary-p02",
+      "kicker": "الحالات الثلاث",
+      "kicker_en": "The three cases",
+      "title": "الأسوأ والأفضل والمتوسط",
+      "title_en": "Worst, best and average",
+      "items": [
+        "الأسوأ هو ما نستعمله عمليًا",
+        "والأفضل نادر",
+        "والمتوسط يحتاج تحليل التوزيع"
+      ],
+      "narration": "تعقيد بعض الخوارزميات يعتمد على توزيع الإدخال، فينقسم إلى أسوأ وأفضل ومتوسط. والأفضل يُستعمل نادرًا لأن تحقيقه يحتاج شروطًا صارمة، والمتوسط يحتاج تحليل توزيع الإدخال والتوقع الرياضي الناتج عنه، وهو الأقرب إلى الأداء في التطبيق العملي، ومع ذلك يبقى الأسوأ هو المعيار المعتاد.",
+      "duration": 27.126,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-computational-complexity--summary-p03",
+      "kicker": "المساحة",
+      "kicker_en": "Space",
+      "title": "ما يُدرج في الحساب",
+      "title_en": "What counts as space",
+      "items": [
+        "مساحة الإدخال لا تُدرج",
+        "وإطارات المكدس تهمّ في التعاود",
+        "ونهتم بالأسوأ"
+      ],
+      "narration": "في التعقيد المكاني: مساحة الإدخال لا تُدرج عادةً، والمساحة المؤقتة تنقسم إلى بيانات مؤقتة ومساحة إطار المكدس ومساحة التعليمات، وإطارات المكدس تؤثر في التعقيد المكاني في الدوال التعاودية وحدها. ونهتم بالحالة الأسوأ، لأن الذاكرة متطلب صارم.",
+      "duration": 24.152,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-computational-complexity--summary-p04",
+      "kicker": "سؤال وجواب",
+      "kicker_en": "Question and answer",
+      "title": "تعاود الذيل ومساحته",
+      "title_en": "Tail recursion and its space",
+      "items": [
+        "نظريًا يمكن أن تصير ثابتة",
+        "وعمليًا لا في معظم اللغات",
+        "لأن التحسين غير مدعوم افتراضيًا"
+      ],
+      "narration": "من أسئلة الفصل: هل التعقيد المكاني للتعاود الذيل ثابت؟ نظريًّا يمكن تحسين الدوال ذات التعاود الذيل حتى تصير مساحتها ثابتة، لكن معظم لغات البرمجة لا تدعم هذا التحسين تلقائيًّا، فتبقى المساحة خطية عمليًّا.",
+      "duration": 21.415,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "hello-algo-computational-complexity--summary-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "بنى البيانات",
+      "title_en": "Data Structures",
+      "title_px": 88,
+      "byline": "الفصل الثالث · بنى البيانات",
+      "url": "/book/hello-algo/chapter_data_structure/index/",
+      "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+      "narration": "في الصفحة التالية نبدأ الفصل الثالث: بنى البيانات.",
+      "reveal_at": "auto",
+      "duration": 6.361
+    }
+  ]
 }

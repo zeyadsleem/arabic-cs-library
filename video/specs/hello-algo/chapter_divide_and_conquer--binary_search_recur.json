@@ -1,106 +1,106 @@
 {
- "id": "hello-algo/chapter_divide_and_conquer--binary_search_recur",
- "book": "hello-algo",
- "title": "Divide and Conquer Search Strategy (استراتيجية البحث بالتقسيم والتغلب)",
- "head_left": "Hello Algo (مرحباً بالخوارزميات)",
- "head_right": "Divide and Conquer (التقسيم والتغلب)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/hello-algo/chapter_divide_and_conquer--binary_search_recur.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "hello-algo-divide-and-conquer--binary-search-recur-p01",
-   "kicker": "فئتان",
-   "kicker_en": "Two families",
-   "title": "من يبلغ اللوغاريتم",
-   "title_en": "Who reaches the logarithm",
-   "items": [
-    "البحث بالقوة الغاشمة خطي",
-    "والتكيّفي يبلغ لوغاريتميًّا أو ثابتًا",
-    "وخوارزميات اللوغاريتم تقوم على التقسيم والتغلب"
-   ],
-   "narration": "خوارزميات البحث تنقسم إلى فئتين: البحث بالقوة الغاشمة المنفّذ باجتياز بنية البيانات وتعقيده خطي، والبحث التكيّفي الذي يستفيد من تنظيم البيانات أو من معلومات مسبقة فيبلغ تعقيده لوغاريتميًّا أو حتى ثابتًا. وخوارزميات البحث اللوغاريتمية تُنفَّذ عادةً استنادًا إلى التقسيم والتغلب، كالبحث الثنائي والأشجار.",
-   "duration": 32.21,
-   "reveal_at": "auto"
+  "id": "hello-algo/chapter_divide_and_conquer--binary_search_recur",
+  "book": "hello-algo",
+  "title": "Divide and Conquer Search Strategy (استراتيجية البحث بالتقسيم والتغلب)",
+  "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+  "head_right": "Divide and Conquer (التقسيم والتغلب)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-divide-and-conquer--binary-search-recur-p02",
-   "kicker": "نصف مقابل واحد",
-   "kicker_en": "Half against one",
-   "title": "كم يستبعد كل منهما",
-   "title_en": "How much each one rules out",
-   "items": [
-    "القوة الغاشمة تستبعد خيارًا واحدًا",
-    "والتقسيم يستبعد نصف الخيارات",
-    "وهنا مكسب الكفاءة"
-   ],
-   "narration": "المكسب واضح في المقارنة: البحث بالقوة الغاشمة لا يستطيع استبعاد إلا خيار واحد في كل جولة، بينما البحث بالتقسيم والتغلب يستبعد نصف الخيارات في كل جولة. فالأول يفحص العناصر واحدًا واحدًا، والثاني يرمي نصف ما بقي في كل مرة، ولهذا ينزل زمنه إلى اللوغاريتم.",
-   "duration": 29.12,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "hello-algo-divide-and-conquer--binary-search-recur-p03",
-   "kicker": "المعايير",
-   "kicker_en": "The criteria",
-   "title": "بلا حاجة إلى دمج",
-   "title_en": "No merging needed",
-   "items": [
-    "المسألة قابلة للتفكيك",
-    "وجولة تعالج مسألة فرعية واحدة",
-    "ولا حاجة لدمج الحلول"
-   ],
-   "narration": "في البحث الثنائي تستوفي المسألة المعايير: فهي قابلة للتفكيك، إذ يفكّك البحث تعاوديًّا المسألة الأصلية إلى مسائل فرعية بالبحث في نصف المصفوفة، وذلك بمقارنة العنصر الأوسط بالهدف؛ والمسائل الفرعية مستقلة، فلا تُعالج في كل جولة إلا مسألة واحدة؛ ولا حاجة إلى دمج حلول المسائل الفرعية، لأن الهدف إذا وُجد فقد حُلّت المسألة، وهذه خصوصية البحث لا نقص فيه.",
-   "duration": 36.88,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/hello-algo/chapter_divide_and_conquer--binary_search_recur.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-divide-and-conquer--binary-search-recur-p04",
-   "kicker": "بالتعاود",
-   "kicker_en": "By recursion",
-   "title": "من المجال كله",
-   "title_en": "From the whole range",
-   "items": [
-    "ابدأ بالمسألة على المجال كله",
-    "واحسب المنتصف فاستبعد نصفًا",
-    "وتعاود على النصف الباقي"
-   ],
-   "narration": "يمكن تنفيذ البحث الثنائي بالتكرار كما رأينا، وبالتقسيم والتغلب بالتعاود. نرمز للمسألة الفرعية المقابلة لمجال البحث برمز، ونبدأ من المسألة الأصلية على المجال كله: نحسب نقطة المنتصف ونستبعد نصف المجال، ثم نحلّ تعاوديًّا المسألة الفرعية التي نزلت إلى النصف، ونكرّر حتى نجد الهدف أو يصبح المجال فارغًا.",
-   "duration": 29.68,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "hello-algo-divide-and-conquer--binary-search-recur-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "مسألة بناء شجرة ثنائية",
-   "title_en": "Building a Binary Tree Problem",
-   "title_px": 88,
-   "byline": "الفصل الثاني عشر · مسألة بناء شجرة ثنائية",
-   "url": "/book/hello-algo/chapter_divide_and_conquer/build_binary_tree_problem/",
-   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
-   "narration": "في الصفحة التالية تطبيق على بنية شجرية: بناء شجرة من اجتيازين.",
-   "reveal_at": "auto",
-   "duration": 9.74
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hello-algo-divide-and-conquer--binary-search-recur-p01",
+      "kicker": "فئتان",
+      "kicker_en": "Two families",
+      "title": "من يبلغ اللوغاريتم",
+      "title_en": "Who reaches the logarithm",
+      "items": [
+        "البحث بالقوة الغاشمة خطي",
+        "والتكيّفي يبلغ لوغاريتميًّا أو ثابتًا",
+        "وخوارزميات اللوغاريتم تقوم على التقسيم والتغلب"
+      ],
+      "narration": "خوارزميات البحث تنقسم إلى فئتين: البحث بالقوة الغاشمة المنفّذ باجتياز بنية البيانات وتعقيده خطي، والبحث التكيّفي الذي يستفيد من تنظيم البيانات أو من معلومات مسبقة فيبلغ تعقيده لوغاريتميًّا أو حتى ثابتًا. وخوارزميات البحث اللوغاريتمية تُنفَّذ عادةً استنادًا إلى التقسيم والتغلب، كالبحث الثنائي والأشجار.",
+      "duration": 32.21,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-divide-and-conquer--binary-search-recur-p02",
+      "kicker": "نصف مقابل واحد",
+      "kicker_en": "Half against one",
+      "title": "كم يستبعد كل منهما",
+      "title_en": "How much each one rules out",
+      "items": [
+        "القوة الغاشمة تستبعد خيارًا واحدًا",
+        "والتقسيم يستبعد نصف الخيارات",
+        "وهنا مكسب الكفاءة"
+      ],
+      "narration": "المكسب واضح في المقارنة: البحث بالقوة الغاشمة لا يستطيع استبعاد إلا خيار واحد في كل جولة، بينما البحث بالتقسيم والتغلب يستبعد نصف الخيارات في كل جولة. فالأول يفحص العناصر واحدًا واحدًا، والثاني يرمي نصف ما بقي في كل مرة، ولهذا ينزل زمنه إلى اللوغاريتم.",
+      "duration": 29.12,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-divide-and-conquer--binary-search-recur-p03",
+      "kicker": "المعايير",
+      "kicker_en": "The criteria",
+      "title": "بلا حاجة إلى دمج",
+      "title_en": "No merging needed",
+      "items": [
+        "المسألة قابلة للتفكيك",
+        "وجولة تعالج مسألة فرعية واحدة",
+        "ولا حاجة لدمج الحلول"
+      ],
+      "narration": "في البحث الثنائي تستوفي المسألة المعايير: فهي قابلة للتفكيك، إذ يفكّك البحث تعاوديًّا المسألة الأصلية إلى مسائل فرعية بالبحث في نصف المصفوفة، وذلك بمقارنة العنصر الأوسط بالهدف؛ والمسائل الفرعية مستقلة، فلا تُعالج في كل جولة إلا مسألة واحدة؛ ولا حاجة إلى دمج حلول المسائل الفرعية، لأن الهدف إذا وُجد فقد حُلّت المسألة، وهذه خصوصية البحث لا نقص فيه.",
+      "duration": 36.88,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-divide-and-conquer--binary-search-recur-p04",
+      "kicker": "بالتعاود",
+      "kicker_en": "By recursion",
+      "title": "من المجال كله",
+      "title_en": "From the whole range",
+      "items": [
+        "ابدأ بالمسألة على المجال كله",
+        "واحسب المنتصف فاستبعد نصفًا",
+        "وتعاود على النصف الباقي"
+      ],
+      "narration": "يمكن تنفيذ البحث الثنائي بالتكرار كما رأينا، وبالتقسيم والتغلب بالتعاود. نرمز للمسألة الفرعية المقابلة لمجال البحث برمز، ونبدأ من المسألة الأصلية على المجال كله: نحسب نقطة المنتصف ونستبعد نصف المجال، ثم نحلّ تعاوديًّا المسألة الفرعية التي نزلت إلى النصف، ونكرّر حتى نجد الهدف أو يصبح المجال فارغًا.",
+      "duration": 29.68,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "hello-algo-divide-and-conquer--binary-search-recur-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مسألة بناء شجرة ثنائية",
+      "title_en": "Building a Binary Tree Problem",
+      "title_px": 88,
+      "byline": "الفصل الثاني عشر · مسألة بناء شجرة ثنائية",
+      "url": "/book/hello-algo/chapter_divide_and_conquer/build_binary_tree_problem/",
+      "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+      "narration": "في الصفحة التالية تطبيق على بنية شجرية: بناء شجرة من اجتيازين.",
+      "reveal_at": "auto",
+      "duration": 9.74
+    }
+  ]
 }

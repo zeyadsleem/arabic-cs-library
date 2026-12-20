@@ -1,106 +1,106 @@
 {
- "id": "hello-algo/chapter_searching--binary_search_edge",
- "book": "hello-algo",
- "title": "Binary Search Boundaries (حدود البحث الثنائي)",
- "head_left": "Hello Algo (مرحباً بالخوارزميات)",
- "head_right": "Searching (البحث)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/hello-algo/chapter_searching--binary_search_edge.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "hello-algo-searching--binary-search-edge-p01",
-   "kicker": "الحد الأيسر",
-   "kicker_en": "The left edge",
-   "title": "أول ظهور",
-   "title_en": "The first occurrence",
-   "items": [
-    "أعد فهرس أول ظهور من اليسار",
-    "وإن لم تكن القيمة موجودة فأعد سالب واحد",
-    "والفهرس لا يكفي وحده"
-   ],
-   "narration": "بمعطى مصفوفة مرتّبة قد تحتوي عناصر مكرّرة، المطلوب إرجاع فهرس أول ظهور للقيمة من جهة اليسار، وإن لم تكن المصفوفة تحتويها فأعد سالب واحد. ولاحظ أن إرجاع فهرس أي تكرار لا يكفي، لأن السؤال عن الأول لا عن واحد منها.",
-   "duration": 22.93,
-   "reveal_at": "auto"
+  "id": "hello-algo/chapter_searching--binary_search_edge",
+  "book": "hello-algo",
+  "title": "Binary Search Boundaries (حدود البحث الثنائي)",
+  "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+  "head_right": "Searching (البحث)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-searching--binary-search-edge-p02",
-   "kicker": "نقطة الإدراج",
-   "kicker_en": "The insertion point",
-   "title": "المسألة نفسها",
-   "title_en": "The same question",
-   "items": [
-    "إيجاد الحد الأيسر هو إيجاد نقطة الإدراج",
-    "فبعد البحث يشير المؤشر إلى الهدف الأيسر",
-    "فنُعيد استخدام الشيفرة"
-   ],
-   "narration": "تذكّر طريقة إيجاد نقطة الإدراج: بعد انتهاء البحث يشير المؤشر الأيسر إلى الهدف الأقرب إلى أقصى اليسار. فإيجاد الحد الأيسر هو في جوهره إيجاد نقطة الإدراج، ويمكن تنفيذه باستدعاء دالة نقطة الإدراج نفسها بدل كتابة بحث جديد.",
-   "duration": 20.04,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "hello-algo-searching--binary-search-edge-p03",
-   "kicker": "حالتان",
-   "kicker_en": "Two cases",
-   "title": "متى نعيد سالب واحد",
-   "title_en": "When to answer minus one",
-   "items": [
-    "الفهرس خرج عن حدود المصفوفة",
-    "أو العنصر عنده ليس الهدف",
-    "وكلتاهما تعني الغياب"
-   ],
-   "narration": "لكن المصفوفة قد لا تحتوي الهدف، وذلك يؤدي إلى حالتين: أن يخرج فهرس نقطة الإدراج عن حدود المصفوفة، أو أن يكون العنصر عند ذلك الفهرس لا يساوي الهدف. وعند حدوث أي من الحالتين يكفي إعادة سالب واحد، لأن نقطة الإدراج موجودة دائمًا أما القيمة فقد لا تكون موجودة.",
-   "duration": 26.2,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/hello-algo/chapter_searching--binary_search_edge.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-searching--binary-search-edge-p04",
-   "kicker": "الحد الأيمن",
-   "kicker_en": "The right edge",
-   "title": "المرآة",
-   "title_en": "The mirror",
-   "items": [
-    "آخر ظهور من جهة اليمين",
-    "بتغيير ما يحدث عند التساوي",
-    "فيتحرك المؤشر الأيسر بدل الأيمن"
-   ],
-   "narration": "أما إيجاد آخر ظهور من جهة اليمين فطريقته الأكثر مباشرة تعديل الشيفرة: عند التساوي نقلّص المجال بالمؤشر الأيسر بدل الأيمن، فيقترب من العناصر الأكبر، وينتهي البحث وقد وقف عند آخر تكرار. وهكذا يصير للبحث الثنائي ثلاثة استعمالات بشيفرة واحدة تقريبًا: البحث عن قيمة، وإيجاد أول موضع لها، وإيجاد آخر موضع لها.",
-   "duration": 30.08,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "hello-algo-searching--binary-search-edge-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "استراتيجية التحسين بالتجزئة",
-   "title_en": "Hash Optimization Strategy",
-   "title_px": 88,
-   "byline": "الفصل العاشر · استراتيجية التحسين بالتجزئة",
-   "url": "/book/hello-algo/chapter_searching/replace_linear_by_hashing/",
-   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
-   "narration": "في الصفحة التالية استراتيجية تُخفّض كلفة البحث: التجزئة.",
-   "reveal_at": "auto",
-   "duration": 8.14
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hello-algo-searching--binary-search-edge-p01",
+      "kicker": "الحد الأيسر",
+      "kicker_en": "The left edge",
+      "title": "أول ظهور",
+      "title_en": "The first occurrence",
+      "items": [
+        "أعد فهرس أول ظهور من اليسار",
+        "وإن لم تكن القيمة موجودة فأعد سالب واحد",
+        "والفهرس لا يكفي وحده"
+      ],
+      "narration": "بمعطى مصفوفة مرتّبة قد تحتوي عناصر مكرّرة، المطلوب إرجاع فهرس أول ظهور للقيمة من جهة اليسار، وإن لم تكن المصفوفة تحتويها فأعد سالب واحد. ولاحظ أن إرجاع فهرس أي تكرار لا يكفي، لأن السؤال عن الأول لا عن واحد منها.",
+      "duration": 22.93,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-searching--binary-search-edge-p02",
+      "kicker": "نقطة الإدراج",
+      "kicker_en": "The insertion point",
+      "title": "المسألة نفسها",
+      "title_en": "The same question",
+      "items": [
+        "إيجاد الحد الأيسر هو إيجاد نقطة الإدراج",
+        "فبعد البحث يشير المؤشر إلى الهدف الأيسر",
+        "فنُعيد استخدام الشيفرة"
+      ],
+      "narration": "تذكّر طريقة إيجاد نقطة الإدراج: بعد انتهاء البحث يشير المؤشر الأيسر إلى الهدف الأقرب إلى أقصى اليسار. فإيجاد الحد الأيسر هو في جوهره إيجاد نقطة الإدراج، ويمكن تنفيذه باستدعاء دالة نقطة الإدراج نفسها بدل كتابة بحث جديد.",
+      "duration": 20.04,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-searching--binary-search-edge-p03",
+      "kicker": "حالتان",
+      "kicker_en": "Two cases",
+      "title": "متى نعيد سالب واحد",
+      "title_en": "When to answer minus one",
+      "items": [
+        "الفهرس خرج عن حدود المصفوفة",
+        "أو العنصر عنده ليس الهدف",
+        "وكلتاهما تعني الغياب"
+      ],
+      "narration": "لكن المصفوفة قد لا تحتوي الهدف، وذلك يؤدي إلى حالتين: أن يخرج فهرس نقطة الإدراج عن حدود المصفوفة، أو أن يكون العنصر عند ذلك الفهرس لا يساوي الهدف. وعند حدوث أي من الحالتين يكفي إعادة سالب واحد، لأن نقطة الإدراج موجودة دائمًا أما القيمة فقد لا تكون موجودة.",
+      "duration": 26.2,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-searching--binary-search-edge-p04",
+      "kicker": "الحد الأيمن",
+      "kicker_en": "The right edge",
+      "title": "المرآة",
+      "title_en": "The mirror",
+      "items": [
+        "آخر ظهور من جهة اليمين",
+        "بتغيير ما يحدث عند التساوي",
+        "فيتحرك المؤشر الأيسر بدل الأيمن"
+      ],
+      "narration": "أما إيجاد آخر ظهور من جهة اليمين فطريقته الأكثر مباشرة تعديل الشيفرة: عند التساوي نقلّص المجال بالمؤشر الأيسر بدل الأيمن، فيقترب من العناصر الأكبر، وينتهي البحث وقد وقف عند آخر تكرار. وهكذا يصير للبحث الثنائي ثلاثة استعمالات بشيفرة واحدة تقريبًا: البحث عن قيمة، وإيجاد أول موضع لها، وإيجاد آخر موضع لها.",
+      "duration": 30.08,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "hello-algo-searching--binary-search-edge-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "استراتيجية التحسين بالتجزئة",
+      "title_en": "Hash Optimization Strategy",
+      "title_px": 88,
+      "byline": "الفصل العاشر · استراتيجية التحسين بالتجزئة",
+      "url": "/book/hello-algo/chapter_searching/replace_linear_by_hashing/",
+      "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+      "narration": "في الصفحة التالية استراتيجية تُخفّض كلفة البحث: التجزئة.",
+      "reveal_at": "auto",
+      "duration": 8.14
+    }
+  ]
 }

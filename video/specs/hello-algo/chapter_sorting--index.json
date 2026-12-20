@@ -1,106 +1,106 @@
 {
- "id": "hello-algo/chapter_sorting--index",
- "book": "hello-algo",
- "title": "Sorting (الترتيب)",
- "head_left": "Hello Algo (مرحباً بالخوارزميات)",
- "head_right": "Sorting (الترتيب)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/hello-algo/chapter_sorting--index.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "hello-algo-sorting--index-p01",
-   "kicker": "لماذا يهمّ",
-   "kicker_en": "Why it matters",
-   "title": "الترتيب يخدم ما بعده",
-   "title_en": "Sorting serves what follows",
-   "items": [
-    "ترتيب مجموعة بيانات بترتيب محدّد",
-    "فالبيانات المرتّبة تُبحث وتُعالج أسرع",
-    "ولهذا يُستعمل كثيرًا في البرامج"
-   ],
-   "narration": "خوارزمية الترتيب ترتّب مجموعة بيانات بترتيب محدّد، وترتيب البيانات يخدم ما بعده: فالبيانات المرتّبة تُبحث وتُحلَّل وتُعالَج بكفاءة أعلى. ولهذا يُعدّ الترتيب من أكثر ما يُستعمل في البرامج، ومن أكثر ما يُسأل عنه في المقابلات.",
-   "duration": 21.937,
-   "reveal_at": "auto"
+  "id": "hello-algo/chapter_sorting--index",
+  "book": "hello-algo",
+  "title": "Sorting (الترتيب)",
+  "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+  "head_right": "Sorting (الترتيب)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-sorting--index-p02",
-   "kicker": "المقارنة",
-   "kicker_en": "By comparison",
-   "title": "حدّ لا يُتجاوز",
-   "title_en": "A bound you cannot cross",
-   "items": [
-    "اختيار و فقاعات و إدراج",
-    "ثم سريع و دمج و كومة",
-    "وكلها تقارن، فحدّها الأدنى لوغاريتمي خطي"
-   ],
-   "narration": "يبدأ الفصل بخوارزميات الترتيب القائمة على المقارنة: ترتيب الاختيار وترتيب الفقاعات وترتيب الإدراج، ثم الترتيب السريع وترتيب الدمج وترتيب الكومة. وكلها تقارن ترتيب العناصر، ولهذا فإن حدّها الأدنى في أسوأ الحالات لوغاريتمي خطي، ولا تستطيع أي منها أن تنزل تحته.",
-   "duration": 27.653,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "hello-algo-sorting--index-p03",
-   "kicker": "ما بعد المقارنة",
-   "kicker_en": "Beyond comparison",
-   "title": "خطي بشرط",
-   "title_en": "Linear, with a condition",
-   "items": [
-    "دلاء وعدّ وجذري",
-    "لا تقارن العناصر",
-    "ولكل منها شرط في شكل البيانات"
-   ],
-   "narration": "ثم ينتقل الفصل إلى خوارزميات لا تقارن العناصر، ويمكن أن يكون تعقيدها الزمني خطيًّا: ترتيب الدلاء وترتيب العدّ وترتيب الجذري. لكن لكل منها شرط في شكل البيانات يجعلها مناسبة، فما يصلح للأعداد الصحيحة في نطاق ضيّق لا يصلح للنصوص ولا للأعداد العائمة.",
-   "duration": 25.359,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/hello-algo/chapter_sorting--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-sorting--index-p04",
-   "kicker": "كيف تختار",
-   "kicker_en": "How to choose",
-   "title": "لا خوارزمية مثالية",
-   "title_en": "No perfect algorithm",
-   "items": [
-    "سريعة وفي المكان ومستقرة وتكيّفية",
-    "لم تُكتشف خوارزمية تجمعها كلها",
-    "فالاختيار بحسب البيانات والمسألة"
-   ],
-   "narration": "الفصل يقيس كل خوارزمية بأبعاد: كفاءة التنفيذ، والترتيب في المكان، والاستقرار، والقدرة على التكيّف، والعمومية. والمراد خوارزمية سريعة وفي المكان ومستقرة وتكيّفية وعامة التطبيق، لكن لم تُكتشف خوارزمية تجمع كل هذه الخصائص، فاختيار الخوارزمية يتبع خصائص البيانات ومتطلبات المسألة.",
-   "duration": 28.636,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "hello-algo-sorting--index-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "خوارزمية الترتيب",
-   "title_en": "Sorting Algorithm",
-   "title_px": 88,
-   "byline": "الفصل الحادي عشر · خوارزمية الترتيب",
-   "url": "/book/hello-algo/chapter_sorting/sorting_algorithm/",
-   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
-   "narration": "في الصفحة التالية نبدأ بأبعاد تقييم خوارزميات الترتيب.",
-   "reveal_at": "auto",
-   "duration": 6.285
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hello-algo-sorting--index-p01",
+      "kicker": "لماذا يهمّ",
+      "kicker_en": "Why it matters",
+      "title": "الترتيب يخدم ما بعده",
+      "title_en": "Sorting serves what follows",
+      "items": [
+        "ترتيب مجموعة بيانات بترتيب محدّد",
+        "فالبيانات المرتّبة تُبحث وتُعالج أسرع",
+        "ولهذا يُستعمل كثيرًا في البرامج"
+      ],
+      "narration": "خوارزمية الترتيب ترتّب مجموعة بيانات بترتيب محدّد، وترتيب البيانات يخدم ما بعده: فالبيانات المرتّبة تُبحث وتُحلَّل وتُعالَج بكفاءة أعلى. ولهذا يُعدّ الترتيب من أكثر ما يُستعمل في البرامج، ومن أكثر ما يُسأل عنه في المقابلات.",
+      "duration": 21.937,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-sorting--index-p02",
+      "kicker": "المقارنة",
+      "kicker_en": "By comparison",
+      "title": "حدّ لا يُتجاوز",
+      "title_en": "A bound you cannot cross",
+      "items": [
+        "اختيار و فقاعات و إدراج",
+        "ثم سريع و دمج و كومة",
+        "وكلها تقارن، فحدّها الأدنى لوغاريتمي خطي"
+      ],
+      "narration": "يبدأ الفصل بخوارزميات الترتيب القائمة على المقارنة: ترتيب الاختيار وترتيب الفقاعات وترتيب الإدراج، ثم الترتيب السريع وترتيب الدمج وترتيب الكومة. وكلها تقارن ترتيب العناصر، ولهذا فإن حدّها الأدنى في أسوأ الحالات لوغاريتمي خطي، ولا تستطيع أي منها أن تنزل تحته.",
+      "duration": 27.653,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-sorting--index-p03",
+      "kicker": "ما بعد المقارنة",
+      "kicker_en": "Beyond comparison",
+      "title": "خطي بشرط",
+      "title_en": "Linear, with a condition",
+      "items": [
+        "دلاء وعدّ وجذري",
+        "لا تقارن العناصر",
+        "ولكل منها شرط في شكل البيانات"
+      ],
+      "narration": "ثم ينتقل الفصل إلى خوارزميات لا تقارن العناصر، ويمكن أن يكون تعقيدها الزمني خطيًّا: ترتيب الدلاء وترتيب العدّ وترتيب الجذري. لكن لكل منها شرط في شكل البيانات يجعلها مناسبة، فما يصلح للأعداد الصحيحة في نطاق ضيّق لا يصلح للنصوص ولا للأعداد العائمة.",
+      "duration": 25.359,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-sorting--index-p04",
+      "kicker": "كيف تختار",
+      "kicker_en": "How to choose",
+      "title": "لا خوارزمية مثالية",
+      "title_en": "No perfect algorithm",
+      "items": [
+        "سريعة وفي المكان ومستقرة وتكيّفية",
+        "لم تُكتشف خوارزمية تجمعها كلها",
+        "فالاختيار بحسب البيانات والمسألة"
+      ],
+      "narration": "الفصل يقيس كل خوارزمية بأبعاد: كفاءة التنفيذ، والترتيب في المكان، والاستقرار، والقدرة على التكيّف، والعمومية. والمراد خوارزمية سريعة وفي المكان ومستقرة وتكيّفية وعامة التطبيق، لكن لم تُكتشف خوارزمية تجمع كل هذه الخصائص، فاختيار الخوارزمية يتبع خصائص البيانات ومتطلبات المسألة.",
+      "duration": 28.636,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "hello-algo-sorting--index-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "خوارزمية الترتيب",
+      "title_en": "Sorting Algorithm",
+      "title_px": 88,
+      "byline": "الفصل الحادي عشر · خوارزمية الترتيب",
+      "url": "/book/hello-algo/chapter_sorting/sorting_algorithm/",
+      "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+      "narration": "في الصفحة التالية نبدأ بأبعاد تقييم خوارزميات الترتيب.",
+      "reveal_at": "auto",
+      "duration": 6.285
+    }
+  ]
 }

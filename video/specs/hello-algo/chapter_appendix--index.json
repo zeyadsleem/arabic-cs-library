@@ -1,106 +1,106 @@
 {
- "id": "hello-algo/chapter_appendix--index",
- "book": "hello-algo",
- "title": "Appendix (الملحق)",
- "head_left": "Hello Algo (مرحباً بالخوارزميات)",
- "head_right": "Appendix (الملحق)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/hello-algo/chapter_appendix--index.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "hello-algo-appendix--index-p01",
-   "kicker": "خارج المتن",
-   "kicker_en": "Outside the chapters",
-   "title": "مواد مرجعية",
-   "title_en": "Reference material",
-   "items": [
-    "ما لا يدخل في متن الفصول",
-    "ويحتاجه القارئ أثناء العمل",
-    "مجموعًا في مكان واحد"
-   ],
-   "narration": "يجمع هذا الملحق ما يحتاجه القارئ خارج متن الفصول: كيف يهيّئ بيئة البرمجة التي تعمل عليها أمثلة الكتاب، وكيف يساهم في تصحيح الكتاب وإصلاح ما فيه من أخطاء، وقائمة المصطلحات المهمّة التي وردت فيه. فهي مواد لا تُقرأ بالتتابع، بل يُرجع إليها عند الحاجة.",
-   "duration": 27.5,
-   "reveal_at": "auto"
+  "id": "hello-algo/chapter_appendix--index",
+  "book": "hello-algo",
+  "title": "Appendix (الملحق)",
+  "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+  "head_right": "Appendix (الملحق)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-appendix--index-p02",
-   "kicker": "بيئة البرمجة",
-   "kicker_en": "The programming environment",
-   "title": "شغّل الأمثلة",
-   "title_en": "Run the examples",
-   "items": [
-    "إعداد بيئة تشغيل أمثلة الكتاب",
-    "لغة وأدوات ومحرّر",
-    "فالقراءة وحدها لا تكفي"
-   ],
-   "narration": "أول ما يجمعه الملحق إعداد بيئة تشغيل أمثلة الكتاب: المحرّر الذي تكتب فيه، وبيئة اللغة التي تُشغّل بها، والإضافات التي تُنقّح بها الشيفرة. وهي خطوة عملية لا تُغني عنها القراءة، لأن أمثلة الكتاب تُفهم بتشغيلها.",
-   "duration": 21.9,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "hello-algo-appendix--index-p03",
-   "kicker": "المساهمة",
-   "kicker_en": "Contributing",
-   "title": "أبلغ وأصلح",
-   "title_en": "Report and fix",
-   "items": [
-    "كيف يُبلَّغ عن خطأ أو نقص",
-    "وكيف يُصحَّح في المستودع",
-    "فالكتاب مفتوح للتصحيح"
-   ],
-   "narration": "ثانيها المساهمة: كيف تُبلَّغ الأخطاء والنقص في الكتاب وكيف تُصحَّح، من أيقونة التعديل في الصفحة إلى طلب السحب في المستودع. فالكتاب مفتوح، وتصحيحه لا ينتظر طبعة جديدة.",
-   "duration": 16.9,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/hello-algo/chapter_appendix--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-appendix--index-p04",
-   "kicker": "المصطلحات",
-   "kicker_en": "Glossary",
-   "title": "جدول المصطلحات",
-   "title_en": "A table of terms",
-   "items": [
-    "المصطلحات المهمّة في الكتاب",
-    "بالعربية والإنجليزية",
-    "مرجع سريع عند الالتباس"
-   ],
-   "narration": "ثالثها جدول المصطلحات المهمّة في الكتاب، بالعربية والإنجليزية معًا، ليكون مرجعًا سريعًا حين يلتبس مصطلح أو يتكرّر بصيغتين. وبهذه المواد الثلاث يُغلق الملحق ما يحتاجه القارئ بعد أن يُتمّ الفصول.",
-   "duration": 18.8,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "hello-algo-appendix--index-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "تثبيت بيئة البرمجة",
-   "title_en": "Programming Environment Installation",
-   "title_px": 88,
-   "byline": "الفصل السادس عشر · تثبيت بيئة البرمجة",
-   "url": "/book/hello-algo/chapter_appendix/installation/",
-   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
-   "narration": "في الصفحة التالية: كيف تُثبَّت بيئة البرمجة.",
-   "reveal_at": "auto",
-   "duration": 14
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hello-algo-appendix--index-p01",
+      "kicker": "خارج المتن",
+      "kicker_en": "Outside the chapters",
+      "title": "مواد مرجعية",
+      "title_en": "Reference material",
+      "items": [
+        "ما لا يدخل في متن الفصول",
+        "ويحتاجه القارئ أثناء العمل",
+        "مجموعًا في مكان واحد"
+      ],
+      "narration": "يجمع هذا الملحق ما يحتاجه القارئ خارج متن الفصول: كيف يهيّئ بيئة البرمجة التي تعمل عليها أمثلة الكتاب، وكيف يساهم في تصحيح الكتاب وإصلاح ما فيه من أخطاء، وقائمة المصطلحات المهمّة التي وردت فيه. فهي مواد لا تُقرأ بالتتابع، بل يُرجع إليها عند الحاجة.",
+      "duration": 27.5,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-appendix--index-p02",
+      "kicker": "بيئة البرمجة",
+      "kicker_en": "The programming environment",
+      "title": "شغّل الأمثلة",
+      "title_en": "Run the examples",
+      "items": [
+        "إعداد بيئة تشغيل أمثلة الكتاب",
+        "لغة وأدوات ومحرّر",
+        "فالقراءة وحدها لا تكفي"
+      ],
+      "narration": "أول ما يجمعه الملحق إعداد بيئة تشغيل أمثلة الكتاب: المحرّر الذي تكتب فيه، وبيئة اللغة التي تُشغّل بها، والإضافات التي تُنقّح بها الشيفرة. وهي خطوة عملية لا تُغني عنها القراءة، لأن أمثلة الكتاب تُفهم بتشغيلها.",
+      "duration": 21.9,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-appendix--index-p03",
+      "kicker": "المساهمة",
+      "kicker_en": "Contributing",
+      "title": "أبلغ وأصلح",
+      "title_en": "Report and fix",
+      "items": [
+        "كيف يُبلَّغ عن خطأ أو نقص",
+        "وكيف يُصحَّح في المستودع",
+        "فالكتاب مفتوح للتصحيح"
+      ],
+      "narration": "ثانيها المساهمة: كيف تُبلَّغ الأخطاء والنقص في الكتاب وكيف تُصحَّح، من أيقونة التعديل في الصفحة إلى طلب السحب في المستودع. فالكتاب مفتوح، وتصحيحه لا ينتظر طبعة جديدة.",
+      "duration": 16.9,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-appendix--index-p04",
+      "kicker": "المصطلحات",
+      "kicker_en": "Glossary",
+      "title": "جدول المصطلحات",
+      "title_en": "A table of terms",
+      "items": [
+        "المصطلحات المهمّة في الكتاب",
+        "بالعربية والإنجليزية",
+        "مرجع سريع عند الالتباس"
+      ],
+      "narration": "ثالثها جدول المصطلحات المهمّة في الكتاب، بالعربية والإنجليزية معًا، ليكون مرجعًا سريعًا حين يلتبس مصطلح أو يتكرّر بصيغتين. وبهذه المواد الثلاث يُغلق الملحق ما يحتاجه القارئ بعد أن يُتمّ الفصول.",
+      "duration": 18.8,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "hello-algo-appendix--index-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تثبيت بيئة البرمجة",
+      "title_en": "Programming Environment Installation",
+      "title_px": 88,
+      "byline": "الفصل السادس عشر · تثبيت بيئة البرمجة",
+      "url": "/book/hello-algo/chapter_appendix/installation/",
+      "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+      "narration": "في الصفحة التالية: كيف تُثبَّت بيئة البرمجة.",
+      "reveal_at": "auto",
+      "duration": 14
+    }
+  ]
 }

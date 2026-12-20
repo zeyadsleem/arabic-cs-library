@@ -1,106 +1,106 @@
 {
- "id": "hello-algo/chapter_tree--index",
- "book": "hello-algo",
- "title": "Tree (الشجرة)",
- "head_left": "Hello Algo (مرحباً بالخوارزميات)",
- "head_right": "Tree (الشجرة)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/hello-algo/chapter_tree--index.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "hello-algo-tree--index-p01",
-   "kicker": "الواحد يصير اثنين",
-   "kicker_en": "One becomes two",
-   "title": "علاقة هرمية",
-   "title_en": "A hierarchical relation",
-   "items": [
-    "بنية غير خطية بين أصل وذرية",
-    "وكل فرع ينشق إلى اثنين",
-    "ووحدة البناء عقدة بمرجعين"
-   ],
-   "narration": "الشجرة الثنائية بنية غير خطية تصوّر علاقة هرمية بين أصل وذرّية، وتجسّد نمط التقسيم والتغلب الذي ينشقّ فيه كل فرع إلى اثنين. ووحدة بنائها عقدة تحمل قيمة ومرجعين، إلى الابن الأيسر وإلى الابن الأيمن، كما في القائمة المترابطة.",
-   "duration": 25.85,
-   "reveal_at": "auto"
+  "id": "hello-algo/chapter_tree--index",
+  "book": "hello-algo",
+  "title": "Tree (الشجرة)",
+  "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+  "head_right": "Tree (الشجرة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-tree--index-p02",
-   "kicker": "من التخزين إلى البحث",
-   "kicker_en": "From storage to search",
-   "title": "تمثيلان واجتياز",
-   "title_en": "Two representations and a traversal",
-   "items": [
-    "تمثيل بالقوائم المترابطة",
-    "وتمثيل بالمصفوفة",
-    "واجتياز يحتاج خوارزميات"
-   ],
-   "narration": "يعرض الفصل الشجرة الثنائية بتمثيلها بالقوائم المترابطة، ثم بتمثيلها بالمصفوفة، ويشرح اجتياز الشجرة: كيف تُزار العقد واحدة واحدة عبر المراجع، ولماذا يحتاج الاجتياز هنا إلى خوارزميات بحث لأن الشجرة بنية غير خطية، بخلاف القائمة التي تُجتاز بالمشي على مراجعها.",
-   "duration": 27.16,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "hello-algo-tree--index-p03",
-   "kicker": "البحث الثنائي",
-   "kicker_en": "Binary search",
-   "title": "ترتيب يخدم البحث",
-   "title_en": "Order that serves search",
-   "items": [
-    "شجرة البحث الثنائية تحدّد ترتيب القيم",
-    "فيصير البحث أسرع",
-    "وكل مقارنة تستبعد نصفًا"
-   ],
-   "narration": "ثم ينتقل إلى شجرة البحث الثنائية التي تحدّد ترتيب القيم في الشجرة، فيصبح البحث فيها أسرع: كل مقارنة مع عقدة تستبعد نصف الحالات المتبقية، تمامًا كما يفعل البحث الثنائي في مصفوفة مرتّبة.",
-   "duration": 20.4,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/hello-algo/chapter_tree--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-tree--index-p04",
-   "kicker": "التدهور",
-   "kicker_en": "Degeneration",
-   "title": "حين تصير الشجرة قائمة",
-   "title_en": "When the tree becomes a list",
-   "items": [
-    "الإدراج والحذف المتكرران يميلان الشجرة",
-    "فتتدهور كل العمليات إلى زمن خطي",
-    "وشجرة AVL تعالج ذلك"
-   ],
-   "narration": "يختم الفصل بشجرة AVL، وهي فصل اختياري يعالج ما يذكره الفصل في شجرة البحث الثنائية: أن الإدراج والحذف المتكرّرين قد يمدّان الشجرة حتى تصير قائمة مترابطة، فيتدهور زمن كل العمليات من لوغاريتمي إلى خطي. فالتوازن ليس تحسينًا ثانويًّا، بل هو ما يحفظ الوعد الذي قطعته الشجرة.",
-   "duration": 28.2,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "hello-algo-tree--index-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "الشجرة الثنائية",
-   "title_en": "Binary Tree",
-   "title_px": 88,
-   "byline": "الفصل السابع · الشجرة الثنائية",
-   "url": "/book/hello-algo/chapter_tree/binary_tree/",
-   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
-   "narration": "في الصفحة التالية نبدأ بالشجرة الثنائية نفسها.",
-   "reveal_at": "auto",
-   "duration": 7.02
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hello-algo-tree--index-p01",
+      "kicker": "الواحد يصير اثنين",
+      "kicker_en": "One becomes two",
+      "title": "علاقة هرمية",
+      "title_en": "A hierarchical relation",
+      "items": [
+        "بنية غير خطية بين أصل وذرية",
+        "وكل فرع ينشق إلى اثنين",
+        "ووحدة البناء عقدة بمرجعين"
+      ],
+      "narration": "الشجرة الثنائية بنية غير خطية تصوّر علاقة هرمية بين أصل وذرّية، وتجسّد نمط التقسيم والتغلب الذي ينشقّ فيه كل فرع إلى اثنين. ووحدة بنائها عقدة تحمل قيمة ومرجعين، إلى الابن الأيسر وإلى الابن الأيمن، كما في القائمة المترابطة.",
+      "duration": 25.85,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-tree--index-p02",
+      "kicker": "من التخزين إلى البحث",
+      "kicker_en": "From storage to search",
+      "title": "تمثيلان واجتياز",
+      "title_en": "Two representations and a traversal",
+      "items": [
+        "تمثيل بالقوائم المترابطة",
+        "وتمثيل بالمصفوفة",
+        "واجتياز يحتاج خوارزميات"
+      ],
+      "narration": "يعرض الفصل الشجرة الثنائية بتمثيلها بالقوائم المترابطة، ثم بتمثيلها بالمصفوفة، ويشرح اجتياز الشجرة: كيف تُزار العقد واحدة واحدة عبر المراجع، ولماذا يحتاج الاجتياز هنا إلى خوارزميات بحث لأن الشجرة بنية غير خطية، بخلاف القائمة التي تُجتاز بالمشي على مراجعها.",
+      "duration": 27.16,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-tree--index-p03",
+      "kicker": "البحث الثنائي",
+      "kicker_en": "Binary search",
+      "title": "ترتيب يخدم البحث",
+      "title_en": "Order that serves search",
+      "items": [
+        "شجرة البحث الثنائية تحدّد ترتيب القيم",
+        "فيصير البحث أسرع",
+        "وكل مقارنة تستبعد نصفًا"
+      ],
+      "narration": "ثم ينتقل إلى شجرة البحث الثنائية التي تحدّد ترتيب القيم في الشجرة، فيصبح البحث فيها أسرع: كل مقارنة مع عقدة تستبعد نصف الحالات المتبقية، تمامًا كما يفعل البحث الثنائي في مصفوفة مرتّبة.",
+      "duration": 20.4,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-tree--index-p04",
+      "kicker": "التدهور",
+      "kicker_en": "Degeneration",
+      "title": "حين تصير الشجرة قائمة",
+      "title_en": "When the tree becomes a list",
+      "items": [
+        "الإدراج والحذف المتكرران يميلان الشجرة",
+        "فتتدهور كل العمليات إلى زمن خطي",
+        "وشجرة AVL تعالج ذلك"
+      ],
+      "narration": "يختم الفصل بشجرة AVL، وهي فصل اختياري يعالج ما يذكره الفصل في شجرة البحث الثنائية: أن الإدراج والحذف المتكرّرين قد يمدّان الشجرة حتى تصير قائمة مترابطة، فيتدهور زمن كل العمليات من لوغاريتمي إلى خطي. فالتوازن ليس تحسينًا ثانويًّا، بل هو ما يحفظ الوعد الذي قطعته الشجرة.",
+      "duration": 28.2,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "hello-algo-tree--index-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الشجرة الثنائية",
+      "title_en": "Binary Tree",
+      "title_px": 88,
+      "byline": "الفصل السابع · الشجرة الثنائية",
+      "url": "/book/hello-algo/chapter_tree/binary_tree/",
+      "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+      "narration": "في الصفحة التالية نبدأ بالشجرة الثنائية نفسها.",
+      "reveal_at": "auto",
+      "duration": 7.02
+    }
+  ]
 }

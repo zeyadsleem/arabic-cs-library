@@ -1,106 +1,106 @@
 {
- "id": "hello-algo/chapter_preface--summary",
- "book": "hello-algo",
- "title": "Summary (الملخص)",
- "head_left": "Hello Algo (مرحباً بالخوارزميات)",
- "head_right": "Preface (المقدمة)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/hello-algo/chapter_preface--summary.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "hello-algo-preface--summary-p01",
-   "kicker": "لمن الكتاب",
-   "kicker_en": "Who it serves",
-   "title": "مراجعة وصندوق أدوات",
-   "title_en": "A review and a toolbox",
-   "items": [
-    "الجمهور الرئيسي المبتدئون في الخوارزميات",
-    "ولصاحب الخلفية مراجعة منهجية",
-    "والشيفرة المصدرية صندوق أدوات للحل"
-   ],
-   "narration": "الجمهور الرئيسي لهذا الكتاب هو المبتدئون في الخوارزميات. وإذا كانت لديك خلفية معيّنة، فيمكن أن يساعدك الكتاب على مراجعة المعرفة الخوارزمية مراجعة منهجية، كما يمكن استخدام الشيفرة المصدرية فيه كصندوق أدوات لحلّ المسائل.",
-   "duration": 19.3,
-   "reveal_at": "auto"
+  "id": "hello-algo/chapter_preface--summary",
+  "book": "hello-algo",
+  "title": "Summary (الملخص)",
+  "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+  "head_right": "Preface (المقدمة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-preface--summary-p02",
-   "kicker": "ثلاثة أجزاء",
-   "kicker_en": "Three parts",
-   "title": "تعقيد وبنى وخوارزميات",
-   "title_en": "Complexity, structures, algorithms",
-   "items": [
-    "تحليل التعقيد",
-    "وبنى البيانات",
-    "والخوارزميات تغطّي معظم المجال"
-   ],
-   "narration": "يتضمّن محتوى الكتاب أساسًا ثلاثة أجزاء: تحليل التعقيد، وبنى البيانات، والخوارزميات، ويغطّي معظم الموضوعات في هذا المجال. ولمن يبدأ الآن، تُعدّ قراءة كتاب تمهيدي في مرحلة التعلّم الأولى أمرًا بالغ الأهمية، إذ تساعد على تجنّب كثير من الطرق الالتفافية.",
-   "duration": 21.1,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "hello-algo-preface--summary-p03",
-   "kicker": "الرسوم والتطبيق",
-   "kicker_en": "Figures and practice",
-   "title": "انظر ثم اكتب",
-   "title_en": "Look, then write",
-   "items": [
-    "الرسوم المتحركة تشرح المفاهيم الأساسية",
-    "وينبغي أن توليها مزيدًا من الاهتمام",
-    "والتطبيق العملي أفضل طريق للتعلّم"
-   ],
-   "narration": "تُستخدم الرسوم التوضيحية المتحركة في الكتاب عادةً لعرض المفاهيم الأساسية والموضوعات الصعبة، وينبغي للقارئ أن يولي هذه الموضوعات مزيدًا من الاهتمام. والتطبيق العملي أفضل طريقة لتعلّم البرمجة، ويُوصى بشدّة بتشغيل الشيفرة المصدرية وكتابة الشيفرة بنفسك، لا بقراءتها وحدها.",
-   "duration": 21.7,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/hello-algo/chapter_preface--summary.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-preface--summary-p04",
-   "kicker": "خاتمة الفصل",
-   "kicker_en": "Closing the chapter",
-   "title": "شارك ما تجد",
-   "title_en": "Share what you find",
-   "items": [
-    "لكل فصل قسم تعليقات في النسخة الإلكترونية",
-    "والأسئلة والأفكار مرحّب بها في أي وقت",
-    "وبهذا يُغلق فصل المقدمة"
-   ],
-   "narration": "تتضمّن النسخة الإلكترونية من الكتاب قسم تعليقات لكل فصل، ونرحّب بأن تشارك أسئلتك وأفكارك في أي وقت. وبهذا يُغلق فصل المقدمة، ويبدأ المتن بأول فصل يشرح ما هي الخوارزمية وما تدرسه بنى البيانات.",
-   "duration": 18.2,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "hello-algo-preface--summary-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "لقاء مع الخوارزميات",
-   "title_en": "Encounter with Algorithms",
-   "title_px": 88,
-   "byline": "الفصل الأول · لقاء مع الخوارزميات",
-   "url": "/book/hello-algo/chapter_introduction/index/",
-   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
-   "narration": "في الصفحة التالية يبدأ المتن: لقاء مع الخوارزميات.",
-   "reveal_at": "auto",
-   "duration": 8.7
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hello-algo-preface--summary-p01",
+      "kicker": "لمن الكتاب",
+      "kicker_en": "Who it serves",
+      "title": "مراجعة وصندوق أدوات",
+      "title_en": "A review and a toolbox",
+      "items": [
+        "الجمهور الرئيسي المبتدئون في الخوارزميات",
+        "ولصاحب الخلفية مراجعة منهجية",
+        "والشيفرة المصدرية صندوق أدوات للحل"
+      ],
+      "narration": "الجمهور الرئيسي لهذا الكتاب هو المبتدئون في الخوارزميات. وإذا كانت لديك خلفية معيّنة، فيمكن أن يساعدك الكتاب على مراجعة المعرفة الخوارزمية مراجعة منهجية، كما يمكن استخدام الشيفرة المصدرية فيه كصندوق أدوات لحلّ المسائل.",
+      "duration": 19.3,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-preface--summary-p02",
+      "kicker": "ثلاثة أجزاء",
+      "kicker_en": "Three parts",
+      "title": "تعقيد وبنى وخوارزميات",
+      "title_en": "Complexity, structures, algorithms",
+      "items": [
+        "تحليل التعقيد",
+        "وبنى البيانات",
+        "والخوارزميات تغطّي معظم المجال"
+      ],
+      "narration": "يتضمّن محتوى الكتاب أساسًا ثلاثة أجزاء: تحليل التعقيد، وبنى البيانات، والخوارزميات، ويغطّي معظم الموضوعات في هذا المجال. ولمن يبدأ الآن، تُعدّ قراءة كتاب تمهيدي في مرحلة التعلّم الأولى أمرًا بالغ الأهمية، إذ تساعد على تجنّب كثير من الطرق الالتفافية.",
+      "duration": 21.1,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-preface--summary-p03",
+      "kicker": "الرسوم والتطبيق",
+      "kicker_en": "Figures and practice",
+      "title": "انظر ثم اكتب",
+      "title_en": "Look, then write",
+      "items": [
+        "الرسوم المتحركة تشرح المفاهيم الأساسية",
+        "وينبغي أن توليها مزيدًا من الاهتمام",
+        "والتطبيق العملي أفضل طريق للتعلّم"
+      ],
+      "narration": "تُستخدم الرسوم التوضيحية المتحركة في الكتاب عادةً لعرض المفاهيم الأساسية والموضوعات الصعبة، وينبغي للقارئ أن يولي هذه الموضوعات مزيدًا من الاهتمام. والتطبيق العملي أفضل طريقة لتعلّم البرمجة، ويُوصى بشدّة بتشغيل الشيفرة المصدرية وكتابة الشيفرة بنفسك، لا بقراءتها وحدها.",
+      "duration": 21.7,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-preface--summary-p04",
+      "kicker": "خاتمة الفصل",
+      "kicker_en": "Closing the chapter",
+      "title": "شارك ما تجد",
+      "title_en": "Share what you find",
+      "items": [
+        "لكل فصل قسم تعليقات في النسخة الإلكترونية",
+        "والأسئلة والأفكار مرحّب بها في أي وقت",
+        "وبهذا يُغلق فصل المقدمة"
+      ],
+      "narration": "تتضمّن النسخة الإلكترونية من الكتاب قسم تعليقات لكل فصل، ونرحّب بأن تشارك أسئلتك وأفكارك في أي وقت. وبهذا يُغلق فصل المقدمة، ويبدأ المتن بأول فصل يشرح ما هي الخوارزمية وما تدرسه بنى البيانات.",
+      "duration": 18.2,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "hello-algo-preface--summary-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "لقاء مع الخوارزميات",
+      "title_en": "Encounter with Algorithms",
+      "title_px": 88,
+      "byline": "الفصل الأول · لقاء مع الخوارزميات",
+      "url": "/book/hello-algo/chapter_introduction/index/",
+      "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+      "narration": "في الصفحة التالية يبدأ المتن: لقاء مع الخوارزميات.",
+      "reveal_at": "auto",
+      "duration": 8.7
+    }
+  ]
 }

@@ -1,106 +1,106 @@
 {
- "id": "hello-algo/chapter_sorting--insertion_sort",
- "book": "hello-algo",
- "title": "Insertion Sort (ترتيب الإدراج)",
- "head_left": "Hello Algo (مرحباً بالخوارزميات)",
- "head_right": "Sorting (الترتيب)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/hello-algo/chapter_sorting--insertion_sort.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "hello-algo-sorting--insertion-sort-p01",
-   "kicker": "الفكرة",
-   "kicker_en": "The idea",
-   "title": "كما ترتّب بطاقاتك",
-   "title_en": "Like sorting cards in hand",
-   "items": [
-    "خذ عنصرًا من غير المرتّب",
-    "وقارنه بما على يساره",
-    "وأدرجه في موضعه"
-   ],
-   "narration": "ترتيب الإدراج يعمل عملًا شبيهًا جدًّا بترتيب مجموعة من البطاقات يدويًّا: نختار عنصرًا من الجزء غير المرتّب، ونقارنه واحدًا واحدًا بالعناصر في الجزء المرتّب الواقع على يساره، ثم نُدرجه في موضعه الصحيح. وإدراجه يطلب إزاحة ما بين الموضع والعنصر موضعًا واحدًا إلى اليمين ثم إسناد العنصر.",
-   "duration": 28.8,
-   "reveal_at": "auto"
+  "id": "hello-algo/chapter_sorting--insertion_sort",
+  "book": "hello-algo",
+  "title": "Insertion Sort (ترتيب الإدراج)",
+  "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+  "head_right": "Sorting (الترتيب)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-sorting--insertion-sort-p02",
-   "kicker": "السير",
-   "kicker_en": "The flow",
-   "title": "الجزء المرتّب يكبر",
-   "title_en": "The sorted part grows",
-   "items": [
-    "العنصر الأول مرتّب وحده",
-    "ثم الثاني والثالث",
-    "وفي الجولة الأخيرة تُرتَّب كلها"
-   ],
-   "narration": "في البداية يكون العنصر الأول مرتّبًا بالفعل، لأنه وحده. ثم نأخذ العنصر الثاني ونُدرجه في موضعه، فيصبح الأولان مرتّبين، ثم الثالث فتصبح الثلاثة الأولى مرتّبة، وهكذا. وفي الجولة الأخيرة نأخذ العنصر الأخير ونُدرجه في موضعه، فتصبح جميع العناصر مرتّبة.",
-   "duration": 24.4,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "hello-algo-sorting--insertion-sort-p03",
-   "kicker": "الخصائص",
-   "kicker_en": "The properties",
-   "title": "تكيّفي ومستقر",
-   "title_en": "Adaptive and stable",
-   "items": [
-    "أسوأ حالة تربيعية",
-    "وإذا كانت البيانات مرتّبة انتهى كل إدراج مبكرًا",
-    "ومستقر لأن المتساوي يوضع يمين نظيره"
-   ],
-   "narration": "خصائصه: في أسوأ حالة تطلب عمليات الإدراج تكرارات متناقصة مجموعها نصف حاصل ضرب العدد في نفسه، فالتعقيد تربيعي. لكنه تكيّفي: إذا كانت البيانات مرتّبة تنتهي كل عملية إدراج مبكرًا، ويبلغ التعقيد في أفضل حالة زمنًا خطيًّا. وتعقيده المكاني ثابت فهو في المكان، وهو مستقر لأننا نضع العنصر على يمين العناصر المساوية له.",
-   "duration": 32.5,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/hello-algo/chapter_sorting--insertion_sort.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-sorting--insertion-sort-p04",
-   "kicker": "لماذا يُستعمل",
-   "kicker_en": "Why it is used",
-   "title": "الثابت يهيمن",
-   "title_en": "The constant takes over",
-   "items": [
-    "أسرع من الترتيب السريع في المجموعات الصغيرة",
-    "لأن عدد عملياته الأولية أقل",
-    "ولهذا تستخدمه دوال الترتيب المدمجة"
-   ],
-   "narration": "رغم أن تعقيده تربيعي وتعقيد الترتيب السريع لوغاريتمي خطي، فهو عادةً أسرع على مجموعات البيانات الصغيرة، لأن الترتيب السريع يعتمد التقسيم والتغلب ويتضمّن عمليات أولية أكثر، وعندما تكون البيانات صغيرة تتقارب القيمتان فلا يهيمن التعقيد المقارب بل عدد العمليات في كل جولة. ولهذا تستخدم دوال الترتيب المدمجة في كثير من اللغات الترتيب السريع للبيانات الكبيرة والإدراج للقصيرة، وهو يُستعمل أكثر من الفقاعات والاختيار لأن تكلفة خطوته أقلّ ولأنه تكيّفي ومستقر.",
-   "duration": 43.8,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "hello-algo-sorting--insertion-sort-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "الترتيب السريع",
-   "title_en": "Quick Sort",
-   "title_px": 88,
-   "byline": "الفصل الحادي عشر · الترتيب السريع",
-   "url": "/book/hello-algo/chapter_sorting/quick_sort/",
-   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
-   "narration": "في الصفحة التالية أسرع الخوارزميات القائمة على المقارنة: الترتيب السريع.",
-   "reveal_at": "auto",
-   "duration": 8.96
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hello-algo-sorting--insertion-sort-p01",
+      "kicker": "الفكرة",
+      "kicker_en": "The idea",
+      "title": "كما ترتّب بطاقاتك",
+      "title_en": "Like sorting cards in hand",
+      "items": [
+        "خذ عنصرًا من غير المرتّب",
+        "وقارنه بما على يساره",
+        "وأدرجه في موضعه"
+      ],
+      "narration": "ترتيب الإدراج يعمل عملًا شبيهًا جدًّا بترتيب مجموعة من البطاقات يدويًّا: نختار عنصرًا من الجزء غير المرتّب، ونقارنه واحدًا واحدًا بالعناصر في الجزء المرتّب الواقع على يساره، ثم نُدرجه في موضعه الصحيح. وإدراجه يطلب إزاحة ما بين الموضع والعنصر موضعًا واحدًا إلى اليمين ثم إسناد العنصر.",
+      "duration": 28.8,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-sorting--insertion-sort-p02",
+      "kicker": "السير",
+      "kicker_en": "The flow",
+      "title": "الجزء المرتّب يكبر",
+      "title_en": "The sorted part grows",
+      "items": [
+        "العنصر الأول مرتّب وحده",
+        "ثم الثاني والثالث",
+        "وفي الجولة الأخيرة تُرتَّب كلها"
+      ],
+      "narration": "في البداية يكون العنصر الأول مرتّبًا بالفعل، لأنه وحده. ثم نأخذ العنصر الثاني ونُدرجه في موضعه، فيصبح الأولان مرتّبين، ثم الثالث فتصبح الثلاثة الأولى مرتّبة، وهكذا. وفي الجولة الأخيرة نأخذ العنصر الأخير ونُدرجه في موضعه، فتصبح جميع العناصر مرتّبة.",
+      "duration": 24.4,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-sorting--insertion-sort-p03",
+      "kicker": "الخصائص",
+      "kicker_en": "The properties",
+      "title": "تكيّفي ومستقر",
+      "title_en": "Adaptive and stable",
+      "items": [
+        "أسوأ حالة تربيعية",
+        "وإذا كانت البيانات مرتّبة انتهى كل إدراج مبكرًا",
+        "ومستقر لأن المتساوي يوضع يمين نظيره"
+      ],
+      "narration": "خصائصه: في أسوأ حالة تطلب عمليات الإدراج تكرارات متناقصة مجموعها نصف حاصل ضرب العدد في نفسه، فالتعقيد تربيعي. لكنه تكيّفي: إذا كانت البيانات مرتّبة تنتهي كل عملية إدراج مبكرًا، ويبلغ التعقيد في أفضل حالة زمنًا خطيًّا. وتعقيده المكاني ثابت فهو في المكان، وهو مستقر لأننا نضع العنصر على يمين العناصر المساوية له.",
+      "duration": 32.5,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-sorting--insertion-sort-p04",
+      "kicker": "لماذا يُستعمل",
+      "kicker_en": "Why it is used",
+      "title": "الثابت يهيمن",
+      "title_en": "The constant takes over",
+      "items": [
+        "أسرع من الترتيب السريع في المجموعات الصغيرة",
+        "لأن عدد عملياته الأولية أقل",
+        "ولهذا تستخدمه دوال الترتيب المدمجة"
+      ],
+      "narration": "رغم أن تعقيده تربيعي وتعقيد الترتيب السريع لوغاريتمي خطي، فهو عادةً أسرع على مجموعات البيانات الصغيرة، لأن الترتيب السريع يعتمد التقسيم والتغلب ويتضمّن عمليات أولية أكثر، وعندما تكون البيانات صغيرة تتقارب القيمتان فلا يهيمن التعقيد المقارب بل عدد العمليات في كل جولة. ولهذا تستخدم دوال الترتيب المدمجة في كثير من اللغات الترتيب السريع للبيانات الكبيرة والإدراج للقصيرة، وهو يُستعمل أكثر من الفقاعات والاختيار لأن تكلفة خطوته أقلّ ولأنه تكيّفي ومستقر.",
+      "duration": 43.8,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "hello-algo-sorting--insertion-sort-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الترتيب السريع",
+      "title_en": "Quick Sort",
+      "title_px": 88,
+      "byline": "الفصل الحادي عشر · الترتيب السريع",
+      "url": "/book/hello-algo/chapter_sorting/quick_sort/",
+      "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+      "narration": "في الصفحة التالية أسرع الخوارزميات القائمة على المقارنة: الترتيب السريع.",
+      "reveal_at": "auto",
+      "duration": 8.96
+    }
+  ]
 }

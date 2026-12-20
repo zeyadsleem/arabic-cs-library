@@ -1,106 +1,106 @@
 {
- "id": "hello-algo/chapter_array_and_linkedlist--index",
- "book": "hello-algo",
- "title": "Arrays and Linked Lists (المصفوفات والقوائم المترابطة)",
- "head_left": "Hello Algo (مرحباً بالخوارزميات)",
- "head_right": "Arrays and Linked Lists (المصفوفات والقوائم المترابطة)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/hello-algo/chapter_array_and_linkedlist--index.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "hello-algo-array-and-linkedlist--index-p01",
-   "kicker": "طريقتان",
-   "kicker_en": "Two ways",
-   "title": "متجاور ومتناثر",
-   "title_en": "Contiguous and scattered",
-   "items": [
-    "المصفوفة تخزين متجاور",
-    "والقائمة المترابطة تخزين متفرّق",
-    "ولكل منهما قوة يعوّضها ضعف"
-   ],
-   "narration": "المصفوفة والقائمة المترابطة بنيتان أساسيتان تمثّلان طريقتين مختلفتين لتخزين البيانات في ذاكرة الحاسوب: تخزينًا متجاورًا وتخزينًا متفرّقًا. ولكل منهما قوّة يعوّضها ضعف في موضع آخر، ولهذا تُدرسان معًا في فصل واحد.",
-   "duration": 25.81,
-   "reveal_at": "auto"
+  "id": "hello-algo/chapter_array_and_linkedlist--index",
+  "book": "hello-algo",
+  "title": "Arrays and Linked Lists (المصفوفات والقوائم المترابطة)",
+  "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+  "head_right": "Arrays and Linked Lists (المصفوفات والقوائم المترابطة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-array-and-linkedlist--index-p02",
-   "kicker": "المقايضة",
-   "kicker_en": "The trade-off",
-   "title": "ما تكسبه وما تدفعه",
-   "title_en": "What each one costs",
-   "items": [
-    "المصفوفة وصول عشوائي وذاكرة أقل",
-    "لكن الإدراج والحذف مكلفان",
-    "والقائمة مرنة الطول والوصول فيها مكلف"
-   ],
-   "narration": "تتيح المصفوفة الوصول العشوائي إلى عناصرها وتستهلك ذاكرة أقل، لكن إدراج عنصر أو حذفه مكلف، وطولها لا يتغيّر بعد التهيئة. أما القائمة المترابطة فتحقّق الإدراج والحذف بكفاءة بتعديل المراجع، وتضبط طولها بمرونة، لكن الوصول إلى عقدها مكلف واستهلاك الذاكرة فيها أعلى.",
-   "duration": 27.44,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "hello-algo-array-and-linkedlist--index-p03",
-   "kicker": "القائمة",
-   "kicker_en": "The list",
-   "title": "مصفوفة بطول مرن",
-   "title_en": "An array with a flexible length",
-   "items": [
-    "مجموعة مرتّبة من العناصر",
-    "تدعم الإدراج والحذف والبحث والتعديل",
-    "وتُنفَّذ عادةً بمصفوفة ديناميكية"
-   ],
-   "narration": "ثم يأتي الفصل بالقائمة، وهي مجموعة مرتّبة من العناصر تدعم الإدراج والحذف والبحث والتعديل، وتُنفَّذ عادةً بمصفوفة ديناميكية، فتجمع مزايا المصفوفة مع طول مرن. وبهذا يصير في يدك ما يوفّره لك معظم لغات البرمجة في أنواع قوائمها القياسية.",
-   "duration": 23.12,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/hello-algo/chapter_array_and_linkedlist--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-array-and-linkedlist--index-p04",
-   "kicker": "الذاكرة المؤقتة",
-   "kicker_en": "The cache",
-   "title": "لماذا تسبق المصفوفة",
-   "title_en": "Why the array wins",
-   "items": [
-    "موضع البيانات في الذاكرة يهمّ",
-    "والمصفوفة أعلى نسبة إصابة في الكاش",
-    "فتكون عمليًا أسرع في كثير من الحالات"
-   ],
-   "narration": "ينتهي الفصل بذاكرة الوصول العشوائي والذاكرة المؤقتة، إذ يهمّ موضع البيانات في الذاكرة أكثر مما يبدو. فالمصفوفة أعلى نسبة إصابة في الذاكرة المؤقتة، ولهذا تكون عمليًّا أسرع من القائمة المترابطة في كثير من الحالات، وإن كانت القائمة أسرع في الإدراج والحذف.",
-   "duration": 23.92,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "hello-algo-array-and-linkedlist--index-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "المصفوفة",
-   "title_en": "Array",
-   "title_px": 88,
-   "byline": "الفصل الرابع · المصفوفة",
-   "url": "/book/hello-algo/chapter_array_and_linkedlist/array/",
-   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
-   "narration": "في الصفحة التالية نبدأ بالمصفوفة.",
-   "reveal_at": "auto",
-   "duration": 4.66
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hello-algo-array-and-linkedlist--index-p01",
+      "kicker": "طريقتان",
+      "kicker_en": "Two ways",
+      "title": "متجاور ومتناثر",
+      "title_en": "Contiguous and scattered",
+      "items": [
+        "المصفوفة تخزين متجاور",
+        "والقائمة المترابطة تخزين متفرّق",
+        "ولكل منهما قوة يعوّضها ضعف"
+      ],
+      "narration": "المصفوفة والقائمة المترابطة بنيتان أساسيتان تمثّلان طريقتين مختلفتين لتخزين البيانات في ذاكرة الحاسوب: تخزينًا متجاورًا وتخزينًا متفرّقًا. ولكل منهما قوّة يعوّضها ضعف في موضع آخر، ولهذا تُدرسان معًا في فصل واحد.",
+      "duration": 25.81,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-array-and-linkedlist--index-p02",
+      "kicker": "المقايضة",
+      "kicker_en": "The trade-off",
+      "title": "ما تكسبه وما تدفعه",
+      "title_en": "What each one costs",
+      "items": [
+        "المصفوفة وصول عشوائي وذاكرة أقل",
+        "لكن الإدراج والحذف مكلفان",
+        "والقائمة مرنة الطول والوصول فيها مكلف"
+      ],
+      "narration": "تتيح المصفوفة الوصول العشوائي إلى عناصرها وتستهلك ذاكرة أقل، لكن إدراج عنصر أو حذفه مكلف، وطولها لا يتغيّر بعد التهيئة. أما القائمة المترابطة فتحقّق الإدراج والحذف بكفاءة بتعديل المراجع، وتضبط طولها بمرونة، لكن الوصول إلى عقدها مكلف واستهلاك الذاكرة فيها أعلى.",
+      "duration": 27.44,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-array-and-linkedlist--index-p03",
+      "kicker": "القائمة",
+      "kicker_en": "The list",
+      "title": "مصفوفة بطول مرن",
+      "title_en": "An array with a flexible length",
+      "items": [
+        "مجموعة مرتّبة من العناصر",
+        "تدعم الإدراج والحذف والبحث والتعديل",
+        "وتُنفَّذ عادةً بمصفوفة ديناميكية"
+      ],
+      "narration": "ثم يأتي الفصل بالقائمة، وهي مجموعة مرتّبة من العناصر تدعم الإدراج والحذف والبحث والتعديل، وتُنفَّذ عادةً بمصفوفة ديناميكية، فتجمع مزايا المصفوفة مع طول مرن. وبهذا يصير في يدك ما يوفّره لك معظم لغات البرمجة في أنواع قوائمها القياسية.",
+      "duration": 23.12,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-array-and-linkedlist--index-p04",
+      "kicker": "الذاكرة المؤقتة",
+      "kicker_en": "The cache",
+      "title": "لماذا تسبق المصفوفة",
+      "title_en": "Why the array wins",
+      "items": [
+        "موضع البيانات في الذاكرة يهمّ",
+        "والمصفوفة أعلى نسبة إصابة في الكاش",
+        "فتكون عمليًا أسرع في كثير من الحالات"
+      ],
+      "narration": "ينتهي الفصل بذاكرة الوصول العشوائي والذاكرة المؤقتة، إذ يهمّ موضع البيانات في الذاكرة أكثر مما يبدو. فالمصفوفة أعلى نسبة إصابة في الذاكرة المؤقتة، ولهذا تكون عمليًّا أسرع من القائمة المترابطة في كثير من الحالات، وإن كانت القائمة أسرع في الإدراج والحذف.",
+      "duration": 23.92,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "hello-algo-array-and-linkedlist--index-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المصفوفة",
+      "title_en": "Array",
+      "title_px": 88,
+      "byline": "الفصل الرابع · المصفوفة",
+      "url": "/book/hello-algo/chapter_array_and_linkedlist/array/",
+      "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+      "narration": "في الصفحة التالية نبدأ بالمصفوفة.",
+      "reveal_at": "auto",
+      "duration": 4.66
+    }
+  ]
 }

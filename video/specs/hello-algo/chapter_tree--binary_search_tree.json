@@ -1,106 +1,106 @@
 {
- "id": "hello-algo/chapter_tree--binary_search_tree",
- "book": "hello-algo",
- "title": "Binary Search Tree (شجرة البحث الثنائية)",
- "head_left": "Hello Algo (مرحباً بالخوارزميات)",
- "head_right": "Tree (الشجرة)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/hello-algo/chapter_tree--binary_search_tree.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "hello-algo-tree--binary-search-tree-p01",
-   "kicker": "الشرط",
-   "kicker_en": "The condition",
-   "title": "يسار أصغر ويمين أكبر",
-   "title_en": "Left smaller, right larger",
-   "items": [
-    "كل ما في اليسار أصغر من الجذر",
-    "وكل ما في اليمين أكبر",
-    "والشرط يتكرر في كل شجرة فرعية"
-   ],
-   "narration": "شجرة البحث الثنائية تستوفي شرطين: بالنسبة إلى العقدة الجذرية، تكون قيمة كل عقدة في الشجرة الفرعية اليسرى أصغر من قيمة الجذر، وقيمة كل عقدة في اليمنى أكبر منها؛ والشجرتان الفرعيتان اليسرى واليمنى شجرتا بحث ثنائيتان أيضًا، أي إن الشرط يتكرر في كل عقدة. وبهذا الترتيب تصير الشجرة خريطة قرار: كل مقارنة تقول لك إلى أي جهة تنزل.",
-   "duration": 35.6,
-   "reveal_at": "auto"
+  "id": "hello-algo/chapter_tree--binary_search_tree",
+  "book": "hello-algo",
+  "title": "Binary Search Tree (شجرة البحث الثنائية)",
+  "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+  "head_right": "Tree (الشجرة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-tree--binary-search-tree-p02",
-   "kicker": "البحث",
-   "kicker_en": "Search",
-   "title": "نصف الحالات في كل جولة",
-   "title_en": "Half the cases a round",
-   "items": [
-    "ابدأ من الجذر وقارن",
-    "فإن كان الهدف أصغر انزل يسارًا",
-    "وإن كان أكبر انزل يمينًا"
-   ],
-   "narration": "للبحث عن قيمة نبدأ من العقدة الجذرية ونقارن: إن كانت قيمة العقدة الحالية أصغر من الهدف فالهدف في شجرتها اليمنى فننزل يمينًا، وإن كانت أكبر فالهدف في اليسرى فننزل يسارًا، وإن تساوتا فقد وجدناه. وهذا هو مبدأ البحث الثنائي نفسه: كل جولة تستبعد نصف الحالات المتبقية، وعدد الجولات لا يزيد على ارتفاع الشجرة، فإذا كانت متوازنة استغرق البحث زمنًا لوغاريتميًّا.",
-   "duration": 37.5,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "hello-algo-tree--binary-search-tree-p03",
-   "kicker": "الإدراج",
-   "kicker_en": "Insert",
-   "title": "انزل حتى الفراغ",
-   "title_en": "Descend to the gap",
-   "items": [
-    "ابحث عن الموضع كما في البحث",
-    "ثم ضع العقدة عند الفراغ",
-    "ولا تُسمح القيم المكررة"
-   ],
-   "narration": "الإدراج يحفظ الخاصية: نبحث عن الموضع كما في البحث، نازلين بحسب علاقة الحجم بين العقدة الحالية والقيمة الجديدة، حتى نتجاوز عقدة ورقية ونصل إلى فراغ، ثم نضع العقدة هناك. ولا تسمح شجرة البحث الثنائية بعقد مكررة، وإلا لما عادت تستوفي تعريفها، فإن كانت القيمة موجودة تُخطّى. وللإدراج نحتاج إلى حفظ العقدة السابقة لنعرف من صار أبًا للعقدة الجديدة.",
-   "duration": 36.2,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/hello-algo/chapter_tree--binary_search_tree.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-tree--binary-search-tree-p04",
-   "kicker": "الحذف",
-   "kicker_en": "Remove",
-   "title": "ثلاث حالات",
-   "title_en": "Three cases",
-   "items": [
-    "بلا أبناء: احذف مباشرة",
-    "وابن واحد: استبدلها به",
-    "وابنان: استبدلها بخَلَفها الوسطي"
-   ],
-   "narration": "الحذف يطلب الحفاظ على الخاصية، ويُنظر فيه إلى عدد الأبناء. فإن كانت العقدة ورقة حُذفت مباشرة، وإن كان لها ابن واحد استُبدلت به، وإن كان لها ابنان فلا تُحذف مباشرةً بل تُستبدل بعقدة أخرى تحفظ الترتيب، وهي إما أصغر عقدة في الشجرة الفرعية اليمنى وإما أكبر عقدة في اليسرى، أي خَلَفها في الاجتياز الوسطي. والعملية كلها لوغاريتمية حين تكون الشجرة متوازنة.",
-   "duration": 38.1,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "hello-algo-tree--binary-search-tree-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "شجرة AVL",
-   "title_en": "AVL Tree",
-   "title_px": 88,
-   "byline": "الفصل السابع · شجرة AVL",
-   "url": "/book/hello-algo/chapter_tree/avl_tree/",
-   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
-   "narration": "في الصفحة التالية كيف نمنع الشجرة من التدهور: شجرة AVL.",
-   "reveal_at": "auto",
-   "duration": 8.96
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hello-algo-tree--binary-search-tree-p01",
+      "kicker": "الشرط",
+      "kicker_en": "The condition",
+      "title": "يسار أصغر ويمين أكبر",
+      "title_en": "Left smaller, right larger",
+      "items": [
+        "كل ما في اليسار أصغر من الجذر",
+        "وكل ما في اليمين أكبر",
+        "والشرط يتكرر في كل شجرة فرعية"
+      ],
+      "narration": "شجرة البحث الثنائية تستوفي شرطين: بالنسبة إلى العقدة الجذرية، تكون قيمة كل عقدة في الشجرة الفرعية اليسرى أصغر من قيمة الجذر، وقيمة كل عقدة في اليمنى أكبر منها؛ والشجرتان الفرعيتان اليسرى واليمنى شجرتا بحث ثنائيتان أيضًا، أي إن الشرط يتكرر في كل عقدة. وبهذا الترتيب تصير الشجرة خريطة قرار: كل مقارنة تقول لك إلى أي جهة تنزل.",
+      "duration": 35.6,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-tree--binary-search-tree-p02",
+      "kicker": "البحث",
+      "kicker_en": "Search",
+      "title": "نصف الحالات في كل جولة",
+      "title_en": "Half the cases a round",
+      "items": [
+        "ابدأ من الجذر وقارن",
+        "فإن كان الهدف أصغر انزل يسارًا",
+        "وإن كان أكبر انزل يمينًا"
+      ],
+      "narration": "للبحث عن قيمة نبدأ من العقدة الجذرية ونقارن: إن كانت قيمة العقدة الحالية أصغر من الهدف فالهدف في شجرتها اليمنى فننزل يمينًا، وإن كانت أكبر فالهدف في اليسرى فننزل يسارًا، وإن تساوتا فقد وجدناه. وهذا هو مبدأ البحث الثنائي نفسه: كل جولة تستبعد نصف الحالات المتبقية، وعدد الجولات لا يزيد على ارتفاع الشجرة، فإذا كانت متوازنة استغرق البحث زمنًا لوغاريتميًّا.",
+      "duration": 37.5,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-tree--binary-search-tree-p03",
+      "kicker": "الإدراج",
+      "kicker_en": "Insert",
+      "title": "انزل حتى الفراغ",
+      "title_en": "Descend to the gap",
+      "items": [
+        "ابحث عن الموضع كما في البحث",
+        "ثم ضع العقدة عند الفراغ",
+        "ولا تُسمح القيم المكررة"
+      ],
+      "narration": "الإدراج يحفظ الخاصية: نبحث عن الموضع كما في البحث، نازلين بحسب علاقة الحجم بين العقدة الحالية والقيمة الجديدة، حتى نتجاوز عقدة ورقية ونصل إلى فراغ، ثم نضع العقدة هناك. ولا تسمح شجرة البحث الثنائية بعقد مكررة، وإلا لما عادت تستوفي تعريفها، فإن كانت القيمة موجودة تُخطّى. وللإدراج نحتاج إلى حفظ العقدة السابقة لنعرف من صار أبًا للعقدة الجديدة.",
+      "duration": 36.2,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-tree--binary-search-tree-p04",
+      "kicker": "الحذف",
+      "kicker_en": "Remove",
+      "title": "ثلاث حالات",
+      "title_en": "Three cases",
+      "items": [
+        "بلا أبناء: احذف مباشرة",
+        "وابن واحد: استبدلها به",
+        "وابنان: استبدلها بخَلَفها الوسطي"
+      ],
+      "narration": "الحذف يطلب الحفاظ على الخاصية، ويُنظر فيه إلى عدد الأبناء. فإن كانت العقدة ورقة حُذفت مباشرة، وإن كان لها ابن واحد استُبدلت به، وإن كان لها ابنان فلا تُحذف مباشرةً بل تُستبدل بعقدة أخرى تحفظ الترتيب، وهي إما أصغر عقدة في الشجرة الفرعية اليمنى وإما أكبر عقدة في اليسرى، أي خَلَفها في الاجتياز الوسطي. والعملية كلها لوغاريتمية حين تكون الشجرة متوازنة.",
+      "duration": 38.1,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "hello-algo-tree--binary-search-tree-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "شجرة AVL",
+      "title_en": "AVL Tree",
+      "title_px": 88,
+      "byline": "الفصل السابع · شجرة AVL",
+      "url": "/book/hello-algo/chapter_tree/avl_tree/",
+      "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+      "narration": "في الصفحة التالية كيف نمنع الشجرة من التدهور: شجرة AVL.",
+      "reveal_at": "auto",
+      "duration": 8.96
+    }
+  ]
 }

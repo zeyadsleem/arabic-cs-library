@@ -1,106 +1,106 @@
 {
- "id": "hello-algo/chapter_dynamic_programming--unbounded_knapsack_problem",
- "book": "hello-algo",
- "title": "Unbounded Knapsack Problem (مشكلة الحقيبة غير المحدودة)",
- "head_left": "Hello Algo (مرحباً بالخوارزميات)",
- "head_right": "Dynamic Programming (البرمجة الديناميكية)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 2.87
- },
- "provenance": {
-  "page": "content/hello-algo/chapter_dynamic_programming--unbounded_knapsack_problem.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "hello-algo-dynamic-programming--unbounded-knapsack-problem-p01",
-   "kicker": "بلا حدّ للعدد",
-   "kicker_en": "No limit on count",
-   "title": "خُذ ما شئت",
-   "title_en": "Take as many as you like",
-   "items": [
-    "الوزن والقيمة والسعة كما هي",
-    "لكن كل عنصر يُختار مرارًا",
-    "فهذا الفرق الوحيد"
-   ],
-   "narration": "الصورة الثانية من مشكلة الحقيبة: بمعطى عدد من العناصر، لكل منها وزن وقيمة، وحقيبة بسعة محدودة، ويمكن اختيار كل عنصر عدة مرات، فما أقصى قيمة تحت حدّ السعة؟ وهي تشبه الصورة الأولى إلى حدّ كبير، ولا تختلف عنها إلا في عدم وجود حدّ لعدد مرات اختيار العنصر.",
-   "duration": 29.21,
-   "reveal_at": "auto"
+  "id": "hello-algo/chapter_dynamic_programming--unbounded_knapsack_problem",
+  "book": "hello-algo",
+  "title": "Unbounded Knapsack Problem (مشكلة الحقيبة غير المحدودة)",
+  "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+  "head_right": "Dynamic Programming (البرمجة الديناميكية)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-dynamic-programming--unbounded-knapsack-problem-p02",
-   "kicker": "العنصر نفسه يبقى",
-   "kicker_en": "The same item stays",
-   "title": "انتقال داخل الصف",
-   "title_en": "A move inside the row",
-   "items": [
-    "بعد أخذ العنصر لا تنتهي نسخته",
-    "فيبقى متاحًا في الاختيار التالي",
-    "فتنتقل الحالة إلى العنصر نفسه بسعة أقلّ"
-   ],
-   "narration": "في الصورة الأولى توجد نسخة واحدة من كل نوع، فبعد وضع العنصر لا يمكن الاختيار إلا من العناصر قبله. أما هنا فكمية كل نوع غير محدودة، فبعد وضع العنصر يمكننا الاختيار من العناصر نفسها مرة أخرى. ولهذا تنقسم الحالة إلى حالتين: عدم وضع العنصر ينتقل كما هو إلى العنصر السابق بالسعة نفسها، ووضعه ينتقل إلى العنصر نفسه بالسعة الناقصة، لا إلى العنصر السابق. وهذا التغيير الوحيد في معادلة الانتقال يكفي لتحويل المسألة.",
-   "duration": 43.44,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 2.87
   },
-  {
-   "template": "section",
-   "id": "hello-algo-dynamic-programming--unbounded-knapsack-problem-p03",
-   "kicker": "الاجتياز الأمامي",
-   "kicker_en": "Forward traversal",
-   "title": "عكس الصورة الأولى",
-   "title_en": "The opposite direction",
-   "items": [
-    "الحالة تأتي من اليسار ومن فوق",
-    "فالاجتياز الأمامي هو الصحيح",
-    "وهو معاكس لاجتياز الحقيبة الأولى"
-   ],
-   "narration": "بما أن الحالة الحالية تنتقل من الحالات التي على اليسار ومن الحالات التي فوق، فإن تحسين المساحة يقتضي اجتياز كل صفّ في الجدول بالترتيب الأمامي، لأن القيمة المحدَّثة على اليسار في الصف نفسه هي ما تحتاجه الخلية التالية. وهذا الترتيب معاكس تمامًا لما في الصورة الأولى، وهو الفرق الذي يظهر عند تقليل الجدول إلى صفّ واحد.",
-   "duration": 31.72,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/hello-algo/chapter_dynamic_programming--unbounded_knapsack_problem.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-dynamic-programming--unbounded-knapsack-problem-p04",
-   "kicker": "تغيير العملات",
-   "kicker_en": "Coin change",
-   "title": "عملات ومبلغ",
-   "title_en": "Coins and an amount",
-   "items": [
-    "العملة تقابل العنصر وفئتها تقابل وزنه",
-    "والمطلوب أقلّ عدد من العملات",
-    "والحلّ غير الممكن يُعلَّم بقيمة زائدة"
-   ],
-   "narration": "من صور هذه المسألة مشكلة تغيير العملات: بمعطى أنواع من العملات، لكل نوع فئة، ومبلغ مستهدف، ويمكن اختيار كل نوع عدة مرات، فما أقلّ عدد من العملات اللازم لتكوين المبلغ؟ ويمكن النظر إليها كحالة خاصة من الحقيبة غير المحدودة: العملة تقابل العنصر، وفئتها تقابل وزنه، والمبلغ يقابل السعة. لكن الهدفين متعاكسان: تعظيم القيمة هناك وتقليل العدد هنا، والثاني يطلب تكوين المبلغ بدقّة لا بما لا يتجاوزه. فتُستبدل دالة الأكبر بالأصغر، ويُضاف واحد عند اختيار عملة، ويُعلَّم الحلّ غير الممكن بقيمة أكبر من المبلغ.",
-   "duration": 52.52,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "hello-algo-dynamic-programming--unbounded-knapsack-problem-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "مشكلة مسافة التحرير",
-   "title_en": "Edit Distance Problem",
-   "title_px": 88,
-   "byline": "الفصل الرابع عشر · مشكلة مسافة التحرير",
-   "url": "/book/hello-algo/chapter_dynamic_programming/edit_distance_problem/",
-   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
-   "narration": "في الصفحة التالية: كم تعديلًا يفصل نصًّا عن نصّ.",
-   "reveal_at": "auto",
-   "duration": 7.1
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hello-algo-dynamic-programming--unbounded-knapsack-problem-p01",
+      "kicker": "بلا حدّ للعدد",
+      "kicker_en": "No limit on count",
+      "title": "خُذ ما شئت",
+      "title_en": "Take as many as you like",
+      "items": [
+        "الوزن والقيمة والسعة كما هي",
+        "لكن كل عنصر يُختار مرارًا",
+        "فهذا الفرق الوحيد"
+      ],
+      "narration": "الصورة الثانية من مشكلة الحقيبة: بمعطى عدد من العناصر، لكل منها وزن وقيمة، وحقيبة بسعة محدودة، ويمكن اختيار كل عنصر عدة مرات، فما أقصى قيمة تحت حدّ السعة؟ وهي تشبه الصورة الأولى إلى حدّ كبير، ولا تختلف عنها إلا في عدم وجود حدّ لعدد مرات اختيار العنصر.",
+      "duration": 29.21,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-dynamic-programming--unbounded-knapsack-problem-p02",
+      "kicker": "العنصر نفسه يبقى",
+      "kicker_en": "The same item stays",
+      "title": "انتقال داخل الصف",
+      "title_en": "A move inside the row",
+      "items": [
+        "بعد أخذ العنصر لا تنتهي نسخته",
+        "فيبقى متاحًا في الاختيار التالي",
+        "فتنتقل الحالة إلى العنصر نفسه بسعة أقلّ"
+      ],
+      "narration": "في الصورة الأولى توجد نسخة واحدة من كل نوع، فبعد وضع العنصر لا يمكن الاختيار إلا من العناصر قبله. أما هنا فكمية كل نوع غير محدودة، فبعد وضع العنصر يمكننا الاختيار من العناصر نفسها مرة أخرى. ولهذا تنقسم الحالة إلى حالتين: عدم وضع العنصر ينتقل كما هو إلى العنصر السابق بالسعة نفسها، ووضعه ينتقل إلى العنصر نفسه بالسعة الناقصة، لا إلى العنصر السابق. وهذا التغيير الوحيد في معادلة الانتقال يكفي لتحويل المسألة.",
+      "duration": 43.44,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-dynamic-programming--unbounded-knapsack-problem-p03",
+      "kicker": "الاجتياز الأمامي",
+      "kicker_en": "Forward traversal",
+      "title": "عكس الصورة الأولى",
+      "title_en": "The opposite direction",
+      "items": [
+        "الحالة تأتي من اليسار ومن فوق",
+        "فالاجتياز الأمامي هو الصحيح",
+        "وهو معاكس لاجتياز الحقيبة الأولى"
+      ],
+      "narration": "بما أن الحالة الحالية تنتقل من الحالات التي على اليسار ومن الحالات التي فوق، فإن تحسين المساحة يقتضي اجتياز كل صفّ في الجدول بالترتيب الأمامي، لأن القيمة المحدَّثة على اليسار في الصف نفسه هي ما تحتاجه الخلية التالية. وهذا الترتيب معاكس تمامًا لما في الصورة الأولى، وهو الفرق الذي يظهر عند تقليل الجدول إلى صفّ واحد.",
+      "duration": 31.72,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-dynamic-programming--unbounded-knapsack-problem-p04",
+      "kicker": "تغيير العملات",
+      "kicker_en": "Coin change",
+      "title": "عملات ومبلغ",
+      "title_en": "Coins and an amount",
+      "items": [
+        "العملة تقابل العنصر وفئتها تقابل وزنه",
+        "والمطلوب أقلّ عدد من العملات",
+        "والحلّ غير الممكن يُعلَّم بقيمة زائدة"
+      ],
+      "narration": "من صور هذه المسألة مشكلة تغيير العملات: بمعطى أنواع من العملات، لكل نوع فئة، ومبلغ مستهدف، ويمكن اختيار كل نوع عدة مرات، فما أقلّ عدد من العملات اللازم لتكوين المبلغ؟ ويمكن النظر إليها كحالة خاصة من الحقيبة غير المحدودة: العملة تقابل العنصر، وفئتها تقابل وزنه، والمبلغ يقابل السعة. لكن الهدفين متعاكسان: تعظيم القيمة هناك وتقليل العدد هنا، والثاني يطلب تكوين المبلغ بدقّة لا بما لا يتجاوزه. فتُستبدل دالة الأكبر بالأصغر، ويُضاف واحد عند اختيار عملة، ويُعلَّم الحلّ غير الممكن بقيمة أكبر من المبلغ.",
+      "duration": 52.52,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "hello-algo-dynamic-programming--unbounded-knapsack-problem-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مشكلة مسافة التحرير",
+      "title_en": "Edit Distance Problem",
+      "title_px": 88,
+      "byline": "الفصل الرابع عشر · مشكلة مسافة التحرير",
+      "url": "/book/hello-algo/chapter_dynamic_programming/edit_distance_problem/",
+      "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+      "narration": "في الصفحة التالية: كم تعديلًا يفصل نصًّا عن نصّ.",
+      "reveal_at": "auto",
+      "duration": 7.1
+    }
+  ]
 }

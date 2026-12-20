@@ -1,106 +1,106 @@
 {
- "id": "hello-algo/chapter_sorting--heap_sort",
- "book": "hello-algo",
- "title": "Heap Sort (الترتيب بالكومة)",
- "head_left": "Hello Algo (مرحباً بالخوارزميات)",
- "head_right": "Sorting (الترتيب)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/hello-algo/chapter_sorting--heap_sort.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "hello-algo-sorting--heap-sort-p01",
-   "kicker": "الفكرة",
-   "kicker_en": "The idea",
-   "title": "ابنِ كومة ثم استخرج",
-   "title_en": "Build, then extract",
-   "items": [
-    "ابنِ كومة من المصفوفة",
-    "ثم استخرج القمة مرارًا",
-    "فتخرج العناصر مرتّبة"
-   ],
-   "narration": "الترتيب بالكومة خوارزمية فعّالة قائمة على بنية الكومة، ويمكن تنفيذه بعمليتي بناء الكومة وإزالة العناصر: نُدخل المصفوفة ونبني كومة صغرى فيكون أصغر عنصر في القمة، ثم نُجري عمليات الإزالة باستمرار ونسجّل العناصر المُزالة بالترتيب فنحصل على تسلسل مرتّب تصاعديًّا. لكن هذه الطريقة تطلب مصفوفة إضافية لحفظ المستخرَج، وهو إهدار كبير للمساحة.",
-   "duration": 34.75,
-   "reveal_at": "auto"
+  "id": "hello-algo/chapter_sorting--heap_sort",
+  "book": "hello-algo",
+  "title": "Heap Sort (الترتيب بالكومة)",
+  "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+  "head_right": "Sorting (الترتيب)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-sorting--heap-sort-p02",
-   "kicker": "بلا مصفوفة إضافية",
-   "kicker_en": "Without a spare array",
-   "title": "بدّل ثم قلّص",
-   "title_en": "Swap, then shrink",
-   "items": [
-    "ابنِ كومة عظمى في المصفوفة نفسها",
-    "بادل القمة بالقاع وقلّص الكومة",
-    "ثم أصلح من الأعلى إلى الأسفل"
-   ],
-   "narration": "لذلك يُستعمل تنفيذ أنيق: نبني كومة عظمى في المصفوفة نفسها، فيكون أكبر عنصر في القمة، ثم نبادل عنصر القمة بعنصر القاع، فنقلّل طول الكومة بمقدار واحد ونزيد عدد العناصر المرتّبة بمقدار واحد، ثم من عنصر القمة نُجري إعادة بناء الكومة من الأعلى إلى الأسفل فتستعيد خصائصها. ونكرّر ذلك حتى تكتمل الجولات، فتصير العناصر المرتّبة في نهاية المصفوفة، والكومة تتقلّص من الخلف.",
-   "duration": 36.86,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "hello-algo-sorting--heap-sort-p03",
-   "kicker": "التعقيد",
-   "kicker_en": "The cost",
-   "title": "خطي في البناء لوغاريتمي في الاستخراج",
-   "title_en": "Linear build, logarithmic pulls",
-   "items": [
-    "بناء الكومة خطي",
-    "وكل استخراج لوغاريتمي",
-    "فالمجموع لوغاريتمي خطي"
-   ],
-   "narration": "يستغرق بناء الكومة زمنًا خطيًّا، كما رأينا في فصل الكومة، ويستغرق استخراج أكبر عنصر زمنًا لوغاريتميًّا، ويتكرّر ذلك بعدد العناصر ناقص واحد، فالتعقيد الزمني لوغاريتمي خطي. وتعقيده المكاني ثابت لأنه يستهلك بضع متغيّرات فقط، وتُنفَّذ المبادلة وإعادة بناء الكومة على المصفوفة الأصلية، فهو في المكان.",
-   "duration": 28.1,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/hello-algo/chapter_sorting--heap_sort.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-sorting--heap-sort-p04",
-   "kicker": "الخصائص",
-   "kicker_en": "The properties",
-   "title": "غير مستقر وغير متكيّف",
-   "title_en": "Neither stable nor adaptive",
-   "items": [
-    "المبادلة قد تنقل المتساوي",
-    "فالترتيب غير مستقر",
-    "ووصوله غير المتجاور يفقده الكاش"
-   ],
-   "narration": "أما استقراره: عند مبادلة عنصر القمة بعنصر القاع قد تتغيّر المواضع النسبية للعناصر المتساوية، فهو غير مستقر، وهو غير تكيّفي. وتعقيده المتوسط مماثل للترتيب السريع والدمج، لكن الترتيب السريع يتقدّم عليه عمليًّا لأن الترتيب بالكومة يطلب وصولًا غير متجاور إلى العناصر فلا ينال ميزة ذاكرة التخزين المؤقت، ولا يعمل على جزء متجاور كما يفعل التقسيم.",
-   "duration": 31.31,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "hello-algo-sorting--heap-sort-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "ترتيب الدلاء",
-   "title_en": "Bucket Sort",
-   "title_px": 88,
-   "byline": "الفصل الحادي عشر · ترتيب الدلاء",
-   "url": "/book/hello-algo/chapter_sorting/bucket_sort/",
-   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
-   "narration": "في الصفحة التالية نخرج من المقارنة: ترتيب الدلاء.",
-   "reveal_at": "auto",
-   "duration": 7.05
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hello-algo-sorting--heap-sort-p01",
+      "kicker": "الفكرة",
+      "kicker_en": "The idea",
+      "title": "ابنِ كومة ثم استخرج",
+      "title_en": "Build, then extract",
+      "items": [
+        "ابنِ كومة من المصفوفة",
+        "ثم استخرج القمة مرارًا",
+        "فتخرج العناصر مرتّبة"
+      ],
+      "narration": "الترتيب بالكومة خوارزمية فعّالة قائمة على بنية الكومة، ويمكن تنفيذه بعمليتي بناء الكومة وإزالة العناصر: نُدخل المصفوفة ونبني كومة صغرى فيكون أصغر عنصر في القمة، ثم نُجري عمليات الإزالة باستمرار ونسجّل العناصر المُزالة بالترتيب فنحصل على تسلسل مرتّب تصاعديًّا. لكن هذه الطريقة تطلب مصفوفة إضافية لحفظ المستخرَج، وهو إهدار كبير للمساحة.",
+      "duration": 34.75,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-sorting--heap-sort-p02",
+      "kicker": "بلا مصفوفة إضافية",
+      "kicker_en": "Without a spare array",
+      "title": "بدّل ثم قلّص",
+      "title_en": "Swap, then shrink",
+      "items": [
+        "ابنِ كومة عظمى في المصفوفة نفسها",
+        "بادل القمة بالقاع وقلّص الكومة",
+        "ثم أصلح من الأعلى إلى الأسفل"
+      ],
+      "narration": "لذلك يُستعمل تنفيذ أنيق: نبني كومة عظمى في المصفوفة نفسها، فيكون أكبر عنصر في القمة، ثم نبادل عنصر القمة بعنصر القاع، فنقلّل طول الكومة بمقدار واحد ونزيد عدد العناصر المرتّبة بمقدار واحد، ثم من عنصر القمة نُجري إعادة بناء الكومة من الأعلى إلى الأسفل فتستعيد خصائصها. ونكرّر ذلك حتى تكتمل الجولات، فتصير العناصر المرتّبة في نهاية المصفوفة، والكومة تتقلّص من الخلف.",
+      "duration": 36.86,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-sorting--heap-sort-p03",
+      "kicker": "التعقيد",
+      "kicker_en": "The cost",
+      "title": "خطي في البناء لوغاريتمي في الاستخراج",
+      "title_en": "Linear build, logarithmic pulls",
+      "items": [
+        "بناء الكومة خطي",
+        "وكل استخراج لوغاريتمي",
+        "فالمجموع لوغاريتمي خطي"
+      ],
+      "narration": "يستغرق بناء الكومة زمنًا خطيًّا، كما رأينا في فصل الكومة، ويستغرق استخراج أكبر عنصر زمنًا لوغاريتميًّا، ويتكرّر ذلك بعدد العناصر ناقص واحد، فالتعقيد الزمني لوغاريتمي خطي. وتعقيده المكاني ثابت لأنه يستهلك بضع متغيّرات فقط، وتُنفَّذ المبادلة وإعادة بناء الكومة على المصفوفة الأصلية، فهو في المكان.",
+      "duration": 28.1,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-sorting--heap-sort-p04",
+      "kicker": "الخصائص",
+      "kicker_en": "The properties",
+      "title": "غير مستقر وغير متكيّف",
+      "title_en": "Neither stable nor adaptive",
+      "items": [
+        "المبادلة قد تنقل المتساوي",
+        "فالترتيب غير مستقر",
+        "ووصوله غير المتجاور يفقده الكاش"
+      ],
+      "narration": "أما استقراره: عند مبادلة عنصر القمة بعنصر القاع قد تتغيّر المواضع النسبية للعناصر المتساوية، فهو غير مستقر، وهو غير تكيّفي. وتعقيده المتوسط مماثل للترتيب السريع والدمج، لكن الترتيب السريع يتقدّم عليه عمليًّا لأن الترتيب بالكومة يطلب وصولًا غير متجاور إلى العناصر فلا ينال ميزة ذاكرة التخزين المؤقت، ولا يعمل على جزء متجاور كما يفعل التقسيم.",
+      "duration": 31.31,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "hello-algo-sorting--heap-sort-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "ترتيب الدلاء",
+      "title_en": "Bucket Sort",
+      "title_px": 88,
+      "byline": "الفصل الحادي عشر · ترتيب الدلاء",
+      "url": "/book/hello-algo/chapter_sorting/bucket_sort/",
+      "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+      "narration": "في الصفحة التالية نخرج من المقارنة: ترتيب الدلاء.",
+      "reveal_at": "auto",
+      "duration": 7.05
+    }
+  ]
 }

@@ -1,106 +1,106 @@
 {
- "id": "hello-algo/chapter_divide_and_conquer--divide_and_conquer",
- "book": "hello-algo",
- "title": "Divide and Conquer Algorithms (خوارزميات التقسيم والتغلب)",
- "head_left": "Hello Algo (مرحباً بالخوارزميات)",
- "head_right": "Divide and Conquer (التقسيم والتغلب)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/hello-algo/chapter_divide_and_conquer--divide_and_conquer.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "hello-algo-divide-and-conquer--divide-and-conquer-p01",
-   "kicker": "الخطوتان",
-   "kicker_en": "The two steps",
-   "title": "قسّم ثم تغلّب",
-   "title_en": "Split, then overcome",
-   "items": [
-    "قسّم المسألة تعاوديًّا",
-    "حتى أصغر مسألة فرعية",
-    "ثم ادمج الحلول صعودًا"
-   ],
-   "narration": "التقسيم والتغلب استراتيجية مهمة وشائعة، وتُنفَّذ عادةً بالتعاود، وتتألف من خطوتين: التقسيم، وفيه نقسم المسألة الأصلية تعاوديًّا إلى مسألتين فرعيتين أو أكثر حتى نبلغ أصغر مسألة فرعية؛ والتغلب، وفيه ننطلق من أصغر المسائل ذات الحلول المعلومة فندمج حلول المسائل الفرعية من الأسفل إلى الأعلى حتى نبني حلّ المسألة الأصلية. وترتيب الدمج تطبيق نموذجي: نقسم المصفوفة حتى تصير عنصرًا واحدًا، ثم ندمج المرتّبات صعودًا.",
-   "duration": 43.3,
-   "reveal_at": "auto"
+  "id": "hello-algo/chapter_divide_and_conquer--divide_and_conquer",
+  "book": "hello-algo",
+  "title": "Divide and Conquer Algorithms (خوارزميات التقسيم والتغلب)",
+  "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+  "head_right": "Divide and Conquer (التقسيم والتغلب)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-divide-and-conquer--divide-and-conquer-p02",
-   "kicker": "المعايير",
-   "kicker_en": "The criteria",
-   "title": "قابلة ومستقلة وقابلة للدمج",
-   "title_en": "Divisible, independent, mergeable",
-   "items": [
-    "المسألة قابلة للتفكيك",
-    "والمسائل الفرعية مستقلة",
-    "وحلولها قابلة للدمج"
-   ],
-   "narration": "نعرف أن المسألة من مسائل التقسيم والتغلب بثلاثة معايير: أن تكون قابلة للتفكيك إلى مسائل أصغر مشابهة تُفكَّك بالطريقة نفسها، وأن تكون المسائل الفرعية مستقلة لا تداخل بينها فتُحلّ كل واحدة على حدة، وأن تُدمج حلولها للحصول على حلّ الأصلية. وترتيب الدمج يستوفي الثلاثة: نقسم المصفوفة، ونرتّب كل نصف مستقلًّا، ثم ندمج النصفين المرتّبين.",
-   "duration": 33.7,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "hello-algo-divide-and-conquer--divide-and-conquer-p03",
-   "kicker": "لماذا أسرع",
-   "kicker_en": "Why it is faster",
-   "title": "الحد الثابت يصغر",
-   "title_en": "The constant shrinks",
-   "items": [
-    "قسّم المصفوفة نصفين وارتّب كلًّا على حدة",
-    "فينزل عدد العمليات",
-    "وعندما يكبر الإدخال يتضح الفرق"
-   ],
-   "narration": "لا يقتصر التقسيم والتغلب على حلّ المسائل، بل كثيرًا ما يحسّن الكفاءة. ولفهم ذلك نأخذ ترتيب الفقاعات: معالجة مصفوفة طولها عدد تطلب زمنًا تربيعيًّا. فلو قسمناها نصفين، كان التقسيم والدمج خطيين، وترتيب كل نصف يطلب ربع الزمن التربيعي، فصار المجموع نصف المربع زائد ضعف الطول. وهذا أصغر من المربع كلما كان الطول أكبر من أربعة، فالحد الثابت صغر وإن بقي التعقيد تربيعيًّا. ولو واصلنا التقسيم حتى عنصر واحد لحصلنا على ترتيب الدمج بزمن لوغاريتمي خطي.",
-   "duration": 46.6,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/hello-algo/chapter_divide_and_conquer--divide_and_conquer.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-divide-and-conquer--divide-and-conquer-p04",
-   "kicker": "التوازي والتطبيقات",
-   "kicker_en": "Parallelism and uses",
-   "title": "حلّ في وقت واحد",
-   "title_en": "Solved at once",
-   "items": [
-    "المسائل الفرعية مستقلة",
-    "فيُحلّ عدة منها في وقت واحد",
-    "وأشهر التطبيقات: الضرب الكبير والمصفوفات"
-   ],
-   "narration": "لأن المسائل الفرعية مستقلة يمكن حلّها على التوازي، فالتقسيم والتغلب لا يقلّل التعقيد فحسب بل يقبل تحسينًا متوازيًا من نظام التشغيل، وهو فعّال خاصة في البيئات متعددة الأنوية، حيث تُعالج عدة مسائل فرعية في الوقت نفسه. ومن تطبيقاته إيجاد أقرب زوج من النقاط، وضرب الأعداد الصحيحة الكبيرة بخوارزمية كاراتسوبا، وضرب المصفوفات بخوارزمية شتراسن، وحلّ أزواج الانعكاس بمساعدة ترتيب الدمج.",
-   "duration": 36.3,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "hello-algo-divide-and-conquer--divide-and-conquer-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "استراتيجية البحث بالتقسيم والتغلب",
-   "title_en": "Divide and Conquer Search Strategy",
-   "title_px": 88,
-   "byline": "الفصل الثاني عشر · استراتيجية البحث بالتقسيم والتغلب",
-   "url": "/book/hello-algo/chapter_divide_and_conquer/binary_search_recur/",
-   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
-   "narration": "في الصفحة التالية البحث بوصفه تطبيقًا للاستراتيجية.",
-   "reveal_at": "auto",
-   "duration": 8.8
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hello-algo-divide-and-conquer--divide-and-conquer-p01",
+      "kicker": "الخطوتان",
+      "kicker_en": "The two steps",
+      "title": "قسّم ثم تغلّب",
+      "title_en": "Split, then overcome",
+      "items": [
+        "قسّم المسألة تعاوديًّا",
+        "حتى أصغر مسألة فرعية",
+        "ثم ادمج الحلول صعودًا"
+      ],
+      "narration": "التقسيم والتغلب استراتيجية مهمة وشائعة، وتُنفَّذ عادةً بالتعاود، وتتألف من خطوتين: التقسيم، وفيه نقسم المسألة الأصلية تعاوديًّا إلى مسألتين فرعيتين أو أكثر حتى نبلغ أصغر مسألة فرعية؛ والتغلب، وفيه ننطلق من أصغر المسائل ذات الحلول المعلومة فندمج حلول المسائل الفرعية من الأسفل إلى الأعلى حتى نبني حلّ المسألة الأصلية. وترتيب الدمج تطبيق نموذجي: نقسم المصفوفة حتى تصير عنصرًا واحدًا، ثم ندمج المرتّبات صعودًا.",
+      "duration": 43.3,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-divide-and-conquer--divide-and-conquer-p02",
+      "kicker": "المعايير",
+      "kicker_en": "The criteria",
+      "title": "قابلة ومستقلة وقابلة للدمج",
+      "title_en": "Divisible, independent, mergeable",
+      "items": [
+        "المسألة قابلة للتفكيك",
+        "والمسائل الفرعية مستقلة",
+        "وحلولها قابلة للدمج"
+      ],
+      "narration": "نعرف أن المسألة من مسائل التقسيم والتغلب بثلاثة معايير: أن تكون قابلة للتفكيك إلى مسائل أصغر مشابهة تُفكَّك بالطريقة نفسها، وأن تكون المسائل الفرعية مستقلة لا تداخل بينها فتُحلّ كل واحدة على حدة، وأن تُدمج حلولها للحصول على حلّ الأصلية. وترتيب الدمج يستوفي الثلاثة: نقسم المصفوفة، ونرتّب كل نصف مستقلًّا، ثم ندمج النصفين المرتّبين.",
+      "duration": 33.7,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-divide-and-conquer--divide-and-conquer-p03",
+      "kicker": "لماذا أسرع",
+      "kicker_en": "Why it is faster",
+      "title": "الحد الثابت يصغر",
+      "title_en": "The constant shrinks",
+      "items": [
+        "قسّم المصفوفة نصفين وارتّب كلًّا على حدة",
+        "فينزل عدد العمليات",
+        "وعندما يكبر الإدخال يتضح الفرق"
+      ],
+      "narration": "لا يقتصر التقسيم والتغلب على حلّ المسائل، بل كثيرًا ما يحسّن الكفاءة. ولفهم ذلك نأخذ ترتيب الفقاعات: معالجة مصفوفة طولها عدد تطلب زمنًا تربيعيًّا. فلو قسمناها نصفين، كان التقسيم والدمج خطيين، وترتيب كل نصف يطلب ربع الزمن التربيعي، فصار المجموع نصف المربع زائد ضعف الطول. وهذا أصغر من المربع كلما كان الطول أكبر من أربعة، فالحد الثابت صغر وإن بقي التعقيد تربيعيًّا. ولو واصلنا التقسيم حتى عنصر واحد لحصلنا على ترتيب الدمج بزمن لوغاريتمي خطي.",
+      "duration": 46.6,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-divide-and-conquer--divide-and-conquer-p04",
+      "kicker": "التوازي والتطبيقات",
+      "kicker_en": "Parallelism and uses",
+      "title": "حلّ في وقت واحد",
+      "title_en": "Solved at once",
+      "items": [
+        "المسائل الفرعية مستقلة",
+        "فيُحلّ عدة منها في وقت واحد",
+        "وأشهر التطبيقات: الضرب الكبير والمصفوفات"
+      ],
+      "narration": "لأن المسائل الفرعية مستقلة يمكن حلّها على التوازي، فالتقسيم والتغلب لا يقلّل التعقيد فحسب بل يقبل تحسينًا متوازيًا من نظام التشغيل، وهو فعّال خاصة في البيئات متعددة الأنوية، حيث تُعالج عدة مسائل فرعية في الوقت نفسه. ومن تطبيقاته إيجاد أقرب زوج من النقاط، وضرب الأعداد الصحيحة الكبيرة بخوارزمية كاراتسوبا، وضرب المصفوفات بخوارزمية شتراسن، وحلّ أزواج الانعكاس بمساعدة ترتيب الدمج.",
+      "duration": 36.3,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "hello-algo-divide-and-conquer--divide-and-conquer-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "استراتيجية البحث بالتقسيم والتغلب",
+      "title_en": "Divide and Conquer Search Strategy",
+      "title_px": 88,
+      "byline": "الفصل الثاني عشر · استراتيجية البحث بالتقسيم والتغلب",
+      "url": "/book/hello-algo/chapter_divide_and_conquer/binary_search_recur/",
+      "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+      "narration": "في الصفحة التالية البحث بوصفه تطبيقًا للاستراتيجية.",
+      "reveal_at": "auto",
+      "duration": 8.8
+    }
+  ]
 }

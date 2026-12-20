@@ -1,106 +1,106 @@
 {
- "id": "hello-algo/chapter_sorting--bubble_sort",
- "book": "hello-algo",
- "title": "Bubble Sort (ترتيب الفقاعات)",
- "head_left": "Hello Algo (مرحباً بالخوارزميات)",
- "head_right": "Sorting (الترتيب)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/hello-algo/chapter_sorting--bubble_sort.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "hello-algo-sorting--bubble-sort-p01",
-   "kicker": "الفكرة",
-   "kicker_en": "The idea",
-   "title": "الأكبر يصعد",
-   "title_en": "The largest rises",
-   "items": [
-    "قارن كل زوج متجاور",
-    "وبدّلهما إن كان الأيسر أكبر",
-    "فيصل الأكبر إلى الطرف"
-   ],
-   "narration": "ترتيب الفقاعات يرتّب المصفوفة بمقارنة العناصر المتجاورة وتبديلها باستمرار، وتشبه العملية فقاعات تصعد من الأسفل إلى الأعلى. فإذا بدأنا من الطرف الأيسر واجتزنا نحو اليمين، وقارنّا كل زوج من العناصر المتجاورة، وبدّلنا إذا كان الأيسر أكبر من الأيمن، فبعد اكتمال الاجتياز يكون أكبر عنصر قد انتقل إلى الطرف الأيمن.",
-   "duration": 30.6,
-   "reveal_at": "auto"
+  "id": "hello-algo/chapter_sorting--bubble_sort",
+  "book": "hello-algo",
+  "title": "Bubble Sort (ترتيب الفقاعات)",
+  "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+  "head_right": "Sorting (الترتيب)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-sorting--bubble-sort-p02",
-   "kicker": "السير",
-   "kicker_en": "The flow",
-   "title": "جولات تتناقص",
-   "title_en": "Shrinking passes",
-   "items": [
-    "الجولة الأولى تضع الأكبر",
-    "والثانية تضع الثاني",
-    "وبعد الجولات يبقى الأصغر وحده"
-   ],
-   "narration": "نُجري الجولة الأولى على العناصر كلها فيُبدَّل أكبر عنصر إلى موضعه الصحيح، ثم الجولة الثانية على العناصر المتبقية فيُبدَّل ثاني أكبر عنصر إلى موضعه، وهكذا. وبعد جولات بعدد العناصر ناقص واحد تكون أكبر العناصر قد استقرّت في مواضعها، ويبقى عنصر واحد لا بدّ أن يكون الأصغر، فلا يحتاج إلى ترتيب.",
-   "duration": 31.2,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "hello-algo-sorting--bubble-sort-p03",
-   "kicker": "العلم",
-   "kicker_en": "The flag",
-   "title": "إن لم يحدث تبديل",
-   "title_en": "If nothing swapped",
-   "items": [
-    "جولة بلا تبديل تعني أنها مرتّبة",
-    "فأضف علامة تكشف ذلك",
-    "فيصير الأفضل خطيًا"
-   ],
-   "narration": "يمكن تحسين الكفاءة بملاحظة بسيطة: إذا لم يحدث أي تبديل خلال جولة كاملة فالمصفوفة مرتّبة أصلًا، ويمكن للخوارزمية أن تعود فورًا. فيُضاف علم يُرفع عند كل تبديل، فإن انتهت الجولة ولم يُرفع خرجت الخوارزمية. وبهذا يبقى التعقيد في أسوأ الحالات ومتوسطها تربيعيًّا، لكنه يصير خطيًّا حين تكون المصفوفة مرتّبة بالفعل.",
-   "duration": 31.2,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/hello-algo/chapter_sorting--bubble_sort.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-sorting--bubble-sort-p04",
-   "kicker": "الخصائص",
-   "kicker_en": "The properties",
-   "title": "مستقر لكنه مكلف",
-   "title_en": "Stable but costly",
-   "items": [
-    "تعقيد تربيعي ومساحة ثابتة",
-    "ومستقر لأن المتساويين لا يُبدَّلان",
-    "وكل تبديل يكلّف ثلاث عمليات"
-   ],
-   "narration": "خصائصه: تعقيده الزمني تربيعي، وتعقيده المكاني ثابت فهو في المكان، وهو مستقر لأن العناصر المتساوية لا تُبدَّل أثناء التفقيع. لكن كل تبديل فيه يطلب متغيرًا مؤقتًا وثلاث عمليات أولية، بينما ترتيب الإدراج يعمل بالإسناد ويطلب عملية واحدة، ولهذا تكون تكلفته الحسابية أعلى ويُستعمل أقلّ منه كثيرًا.",
-   "duration": 28.8,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "hello-algo-sorting--bubble-sort-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "ترتيب الإدراج",
-   "title_en": "Insertion Sort",
-   "title_px": 88,
-   "byline": "الفصل الحادي عشر · ترتيب الإدراج",
-   "url": "/book/hello-algo/chapter_sorting/insertion_sort/",
-   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
-   "narration": "في الصفحة التالية ترتيب الإدراج، وهو الأكثر استعمالًا بين البسيطة.",
-   "reveal_at": "auto",
-   "duration": 8.96
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hello-algo-sorting--bubble-sort-p01",
+      "kicker": "الفكرة",
+      "kicker_en": "The idea",
+      "title": "الأكبر يصعد",
+      "title_en": "The largest rises",
+      "items": [
+        "قارن كل زوج متجاور",
+        "وبدّلهما إن كان الأيسر أكبر",
+        "فيصل الأكبر إلى الطرف"
+      ],
+      "narration": "ترتيب الفقاعات يرتّب المصفوفة بمقارنة العناصر المتجاورة وتبديلها باستمرار، وتشبه العملية فقاعات تصعد من الأسفل إلى الأعلى. فإذا بدأنا من الطرف الأيسر واجتزنا نحو اليمين، وقارنّا كل زوج من العناصر المتجاورة، وبدّلنا إذا كان الأيسر أكبر من الأيمن، فبعد اكتمال الاجتياز يكون أكبر عنصر قد انتقل إلى الطرف الأيمن.",
+      "duration": 30.6,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-sorting--bubble-sort-p02",
+      "kicker": "السير",
+      "kicker_en": "The flow",
+      "title": "جولات تتناقص",
+      "title_en": "Shrinking passes",
+      "items": [
+        "الجولة الأولى تضع الأكبر",
+        "والثانية تضع الثاني",
+        "وبعد الجولات يبقى الأصغر وحده"
+      ],
+      "narration": "نُجري الجولة الأولى على العناصر كلها فيُبدَّل أكبر عنصر إلى موضعه الصحيح، ثم الجولة الثانية على العناصر المتبقية فيُبدَّل ثاني أكبر عنصر إلى موضعه، وهكذا. وبعد جولات بعدد العناصر ناقص واحد تكون أكبر العناصر قد استقرّت في مواضعها، ويبقى عنصر واحد لا بدّ أن يكون الأصغر، فلا يحتاج إلى ترتيب.",
+      "duration": 31.2,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-sorting--bubble-sort-p03",
+      "kicker": "العلم",
+      "kicker_en": "The flag",
+      "title": "إن لم يحدث تبديل",
+      "title_en": "If nothing swapped",
+      "items": [
+        "جولة بلا تبديل تعني أنها مرتّبة",
+        "فأضف علامة تكشف ذلك",
+        "فيصير الأفضل خطيًا"
+      ],
+      "narration": "يمكن تحسين الكفاءة بملاحظة بسيطة: إذا لم يحدث أي تبديل خلال جولة كاملة فالمصفوفة مرتّبة أصلًا، ويمكن للخوارزمية أن تعود فورًا. فيُضاف علم يُرفع عند كل تبديل، فإن انتهت الجولة ولم يُرفع خرجت الخوارزمية. وبهذا يبقى التعقيد في أسوأ الحالات ومتوسطها تربيعيًّا، لكنه يصير خطيًّا حين تكون المصفوفة مرتّبة بالفعل.",
+      "duration": 31.2,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-sorting--bubble-sort-p04",
+      "kicker": "الخصائص",
+      "kicker_en": "The properties",
+      "title": "مستقر لكنه مكلف",
+      "title_en": "Stable but costly",
+      "items": [
+        "تعقيد تربيعي ومساحة ثابتة",
+        "ومستقر لأن المتساويين لا يُبدَّلان",
+        "وكل تبديل يكلّف ثلاث عمليات"
+      ],
+      "narration": "خصائصه: تعقيده الزمني تربيعي، وتعقيده المكاني ثابت فهو في المكان، وهو مستقر لأن العناصر المتساوية لا تُبدَّل أثناء التفقيع. لكن كل تبديل فيه يطلب متغيرًا مؤقتًا وثلاث عمليات أولية، بينما ترتيب الإدراج يعمل بالإسناد ويطلب عملية واحدة، ولهذا تكون تكلفته الحسابية أعلى ويُستعمل أقلّ منه كثيرًا.",
+      "duration": 28.8,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "hello-algo-sorting--bubble-sort-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "ترتيب الإدراج",
+      "title_en": "Insertion Sort",
+      "title_px": 88,
+      "byline": "الفصل الحادي عشر · ترتيب الإدراج",
+      "url": "/book/hello-algo/chapter_sorting/insertion_sort/",
+      "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+      "narration": "في الصفحة التالية ترتيب الإدراج، وهو الأكثر استعمالًا بين البسيطة.",
+      "reveal_at": "auto",
+      "duration": 8.96
+    }
+  ]
 }

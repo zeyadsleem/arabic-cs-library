@@ -1,106 +1,106 @@
 {
- "id": "hello-algo/chapter_array_and_linkedlist--array",
- "book": "hello-algo",
- "title": "Array (المصفوفة)",
- "head_left": "Hello Algo (مرحباً بالخوارزميات)",
- "head_right": "Arrays and Linked Lists (المصفوفات والقوائم المترابطة)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/hello-algo/chapter_array_and_linkedlist--array.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "hello-algo-array-and-linkedlist--array-p01",
-   "kicker": "العنوان",
-   "kicker_en": "The address",
-   "title": "الفهرس إزاحة",
-   "title_en": "An index is an offset",
-   "items": [
-    "عناصر من النوع نفسه في مساحة متجاورة",
-    "والعنوان يُحسب من العنوان الأساسي والإزاحة",
-    "فالفهرس صفر لأن إزاحته صفر"
-   ],
-   "narration": "المصفوفة بنية خطية تخزّن عناصر من النوع نفسه في مساحة ذاكرة متجاورة، وموضع العنصر فيها يسمى فهرسه. ولأن العناصر متجاورة، يُحسب عنوان أي عنصر من عنوان المصفوفة ومن حجم العنصر وفهرسه، فيُوصل إليه مباشرة. ولهذا فهرس أول عنصر صفر: الفهرس في جوهره إزاحة عن العنوان، وإزاحة العنصر الأول صفر. والوصول إلى أي عنصر بزمن ثابت يسمى وصولًا عشوائيًّا.",
-   "duration": 35.77,
-   "reveal_at": "auto"
+  "id": "hello-algo/chapter_array_and_linkedlist--array",
+  "book": "hello-algo",
+  "title": "Array (المصفوفة)",
+  "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+  "head_right": "Arrays and Linked Lists (المصفوفات والقوائم المترابطة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-array-and-linkedlist--array-p02",
-   "kicker": "الإدراج والحذف",
-   "kicker_en": "Insert and delete",
-   "title": "إزاحة الجيران",
-   "title_en": "Shifting the neighbours",
-   "items": [
-    "الإدراج يزيح ما بعده يمينًا",
-    "والحذف يزيح ما بعده يسارًا",
-    "والتعقيد خطي في طول المصفوفة"
-   ],
-   "narration": "لا توجد مساحة فاصلة بين عناصر المصفوفة، فإذا أردت إدراج عنصر في منتصفها وجب إزاحة كل العناصر اللاحقة موضعًا واحدًا إلى اليمين ثم إسناد القيمة. ولحذف عنصر عند فهرس ما تُزاح كل العناصر بعده موضعًا واحدًا إلى الأمام. ومتوسط التعقيد الزمني للعمليتين خطي في طول المصفوفة. وبما أن الطول ثابت، فإن إدراج عنصر يدفع العنصر الأخير خارج المصفوفة.",
-   "duration": 34.04,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "hello-algo-array-and-linkedlist--array-p03",
-   "kicker": "المزايا",
-   "kicker_en": "The strengths",
-   "title": "مساحة ووصول وكاش",
-   "title_en": "Space, access, cache",
-   "items": [
-    "كفاءة مكانية عالية بلا عبء إضافي",
-    "ووصول عشوائي في زمن ثابت",
-    "ومحلية في ذاكرة التخزين المؤقت"
-   ],
-   "narration": "للتخزين المتجاور مزايا: كفاءة مكانية عالية، لأن المصفوفة تخصّص كتلًا متجاورة للبيانات دون عبء بنيوي إضافي كالمراجع؛ ودعم الوصول العشوائي في زمن ثابت؛ ومحلية في ذاكرة التخزين المؤقت، إذ لا يحمّل الحاسوب العنصر المطلوب وحده بل ما حوله أيضًا، فيسرع الوصول إلى العناصر التالية.",
-   "duration": 26.72,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/hello-algo/chapter_array_and_linkedlist--array.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-array-and-linkedlist--array-p04",
-   "kicker": "الحدود",
-   "kicker_en": "The limits",
-   "title": "ثمن التجاوز",
-   "title_en": "The price of adjacency",
-   "items": [
-    "إدراج وحذف بكفاءة منخفضة",
-    "وطول ثابت يطلب نسخًا عند التوسيع",
-    "وقد تُهدر المساحة الزائدة"
-   ],
-   "narration": "تخزين البيانات في مساحة متجاورة سلاح ذو حدّين: كفاءة منخفضة في الإدراج والحذف حين تكثر العناصر، وطول غير قابل للتغيير بعد التهيئة فتطلب التوسعة نسخ جميع البيانات إلى مصفوفة جديدة، واحتمال هدر للمساحة إن تجاوز الحجم المخصّص الحاجة الفعلية. ولهذا تُستعمل المصفوفات حيث يغلب الوصول والترتيب والبحث، وحيث تُبنى عليها بنى أخرى كمصفوفة التجاور.",
-   "duration": 34.8,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "hello-algo-array-and-linkedlist--array-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "القائمة المترابطة",
-   "title_en": "Linked List",
-   "title_px": 88,
-   "byline": "الفصل الرابع · القائمة المترابطة",
-   "url": "/book/hello-algo/chapter_array_and_linkedlist/linked_list/",
-   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
-   "narration": "في الصفحة التالية البنية التي تعالج هذه الحدود: القائمة المترابطة.",
-   "reveal_at": "auto",
-   "duration": 8.5
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hello-algo-array-and-linkedlist--array-p01",
+      "kicker": "العنوان",
+      "kicker_en": "The address",
+      "title": "الفهرس إزاحة",
+      "title_en": "An index is an offset",
+      "items": [
+        "عناصر من النوع نفسه في مساحة متجاورة",
+        "والعنوان يُحسب من العنوان الأساسي والإزاحة",
+        "فالفهرس صفر لأن إزاحته صفر"
+      ],
+      "narration": "المصفوفة بنية خطية تخزّن عناصر من النوع نفسه في مساحة ذاكرة متجاورة، وموضع العنصر فيها يسمى فهرسه. ولأن العناصر متجاورة، يُحسب عنوان أي عنصر من عنوان المصفوفة ومن حجم العنصر وفهرسه، فيُوصل إليه مباشرة. ولهذا فهرس أول عنصر صفر: الفهرس في جوهره إزاحة عن العنوان، وإزاحة العنصر الأول صفر. والوصول إلى أي عنصر بزمن ثابت يسمى وصولًا عشوائيًّا.",
+      "duration": 35.77,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-array-and-linkedlist--array-p02",
+      "kicker": "الإدراج والحذف",
+      "kicker_en": "Insert and delete",
+      "title": "إزاحة الجيران",
+      "title_en": "Shifting the neighbours",
+      "items": [
+        "الإدراج يزيح ما بعده يمينًا",
+        "والحذف يزيح ما بعده يسارًا",
+        "والتعقيد خطي في طول المصفوفة"
+      ],
+      "narration": "لا توجد مساحة فاصلة بين عناصر المصفوفة، فإذا أردت إدراج عنصر في منتصفها وجب إزاحة كل العناصر اللاحقة موضعًا واحدًا إلى اليمين ثم إسناد القيمة. ولحذف عنصر عند فهرس ما تُزاح كل العناصر بعده موضعًا واحدًا إلى الأمام. ومتوسط التعقيد الزمني للعمليتين خطي في طول المصفوفة. وبما أن الطول ثابت، فإن إدراج عنصر يدفع العنصر الأخير خارج المصفوفة.",
+      "duration": 34.04,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-array-and-linkedlist--array-p03",
+      "kicker": "المزايا",
+      "kicker_en": "The strengths",
+      "title": "مساحة ووصول وكاش",
+      "title_en": "Space, access, cache",
+      "items": [
+        "كفاءة مكانية عالية بلا عبء إضافي",
+        "ووصول عشوائي في زمن ثابت",
+        "ومحلية في ذاكرة التخزين المؤقت"
+      ],
+      "narration": "للتخزين المتجاور مزايا: كفاءة مكانية عالية، لأن المصفوفة تخصّص كتلًا متجاورة للبيانات دون عبء بنيوي إضافي كالمراجع؛ ودعم الوصول العشوائي في زمن ثابت؛ ومحلية في ذاكرة التخزين المؤقت، إذ لا يحمّل الحاسوب العنصر المطلوب وحده بل ما حوله أيضًا، فيسرع الوصول إلى العناصر التالية.",
+      "duration": 26.72,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-array-and-linkedlist--array-p04",
+      "kicker": "الحدود",
+      "kicker_en": "The limits",
+      "title": "ثمن التجاوز",
+      "title_en": "The price of adjacency",
+      "items": [
+        "إدراج وحذف بكفاءة منخفضة",
+        "وطول ثابت يطلب نسخًا عند التوسيع",
+        "وقد تُهدر المساحة الزائدة"
+      ],
+      "narration": "تخزين البيانات في مساحة متجاورة سلاح ذو حدّين: كفاءة منخفضة في الإدراج والحذف حين تكثر العناصر، وطول غير قابل للتغيير بعد التهيئة فتطلب التوسعة نسخ جميع البيانات إلى مصفوفة جديدة، واحتمال هدر للمساحة إن تجاوز الحجم المخصّص الحاجة الفعلية. ولهذا تُستعمل المصفوفات حيث يغلب الوصول والترتيب والبحث، وحيث تُبنى عليها بنى أخرى كمصفوفة التجاور.",
+      "duration": 34.8,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "hello-algo-array-and-linkedlist--array-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "القائمة المترابطة",
+      "title_en": "Linked List",
+      "title_px": 88,
+      "byline": "الفصل الرابع · القائمة المترابطة",
+      "url": "/book/hello-algo/chapter_array_and_linkedlist/linked_list/",
+      "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+      "narration": "في الصفحة التالية البنية التي تعالج هذه الحدود: القائمة المترابطة.",
+      "reveal_at": "auto",
+      "duration": 8.5
+    }
+  ]
 }

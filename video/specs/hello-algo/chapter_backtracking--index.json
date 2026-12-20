@@ -1,106 +1,106 @@
 {
- "id": "hello-algo/chapter_backtracking--index",
- "book": "hello-algo",
- "title": "Backtracking (التتبّع الرجعي)",
- "head_left": "Hello Algo (مرحباً بالخوارزميات)",
- "head_right": "Backtracking (التتبّع الرجعي)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 4.45
- },
- "provenance": {
-  "page": "content/hello-algo/chapter_backtracking--index.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "hello-algo-backtracking--index-p01",
-   "kicker": "جرّب ثم ارجع",
-   "kicker_en": "Try, then take back",
-   "title": "بحث شامل",
-   "title_en": "An exhaustive search",
-   "items": [
-    "جوهرها بحث شامل بالعمق أولًا",
-    "تسجّل كل حل يحقّق الشروط",
-    "وسيرها محاولة ورجوع"
-   ],
-   "narration": "خوارزمية التتبّع الرجعي في جوهرها بحث شامل: تجتاز فضاء الحلول بالبحث بالعمق أولًا، وتسجّل كل حلّ يحقّق الشروط، وتنتهي إما بإيجاد كل الحلول وإما باستيفاء الاجتياز. وسيرها يتكوّن من جزءين: المحاولة، والرجوع عن المحاولة، وهما عمليتان متعاكستان في الاتجاه.",
-   "duration": 28.33,
-   "reveal_at": "auto"
+  "id": "hello-algo/chapter_backtracking--index",
+  "book": "hello-algo",
+  "title": "Backtracking (التتبّع الرجعي)",
+  "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+  "head_right": "Backtracking (التتبّع الرجعي)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-backtracking--index-p02",
-   "kicker": "من شجرة إلى مسألة",
-   "kicker_en": "From a tree to a problem",
-   "title": "نبدأ بمثال صغير",
-   "title_en": "We start with a small example",
-   "items": [
-    "مسألة تُبنى بالاجتياز المسبق لشجرة",
-    "لنرى الخوارزمية خطوة بخطوة",
-    "ثم كيف تُقطع الفروع"
-   ],
-   "narration": "الفصل يبدأ من مسألة تُبنى بالاجتياز المسبق لشجرة، ليرى القارئ كيف تعمل الخوارزمية خطوة بخطوة: نزور عقدة، فإن حقّقت الشرط سجّلناها، ثم ننزل إلى ابنيها، ثم نرجع ونمحو أثر الزيارة. وهذه الحركة الصغيرة هي الخوارزمية كلها، وما يأتي بعدها تفصيل لها.",
-   "duration": 28.08,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 4.45
   },
-  {
-   "template": "section",
-   "id": "hello-algo-backtracking--index-p03",
-   "kicker": "التشذيب",
-   "kicker_en": "Pruning",
-   "title": "اقطع الفرع قبل تمامه",
-   "title_en": "Cut the branch early",
-   "items": [
-    "بعض الفروع لا تُنتج حلًّا",
-    "فنقطعها قبل أن تُجتاز",
-    "فنوفّر على الخوارزمية عملًا بلا نتيجة"
-   ],
-   "narration": "ثم يعرض الحالات التي يُقطع فيها الفرع قبل تمامه، وهو ما يسمى التشذيب: فحين نعلم أن هذا الفرع لا يحقّق القيود، نقطعه قبل أن نجتازه، فنوفّر على الخوارزمية كثيرًا من المحاولات بلا معنى ونحسّن كفاءة البحث. والتشذيب هو ما يفرّق بين تتبّع رجعي عملي وتعداد أعمى.",
-   "duration": 30.04,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/hello-algo/chapter_backtracking--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-backtracking--index-p04",
-   "kicker": "ثلاث مسائل",
-   "kicker_en": "Three problems",
-   "title": "تباديل ومجموع وملكات",
-   "title_en": "Permutations, sums, queens",
-   "items": [
-    "كل ترتيبات عناصر مجموعة",
-    "ومجموعات فرعية بمجموع معيّن",
-    "وملكات على رقعة بلا تهديد"
-   ],
-   "narration": "يطبّق الفصل الخوارزمية على ثلاث مسائل كلاسيكية: مسألة التباديل، أي إيجاد كل ترتيبات عناصر مجموعة؛ ومسألة مجموع المجموعات الجزئية، أي اختيار عناصر يساوي مجموعها قيمة مستهدفة؛ ومسألة الملكات، أي وضع عدد من الملكات على رقعة مربّعة بحيث لا تهدّد ملكة أخرى في الصف نفسه أو العمود نفسه أو القطر نفسه.",
-   "duration": 33.28,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "hello-algo-backtracking--index-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "خوارزمية التتبّع الرجعي",
-   "title_en": "Backtracking Algorithm",
-   "title_px": 88,
-   "byline": "الفصل الثالث عشر · خوارزمية التتبّع الرجعي",
-   "url": "/book/hello-algo/chapter_backtracking/backtracking_algorithm/",
-   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
-   "narration": "في الصفحة التالية نبدأ بالخوارزمية نفسها: المحاولة والرجوع.",
-   "reveal_at": "auto",
-   "duration": 8.46
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hello-algo-backtracking--index-p01",
+      "kicker": "جرّب ثم ارجع",
+      "kicker_en": "Try, then take back",
+      "title": "بحث شامل",
+      "title_en": "An exhaustive search",
+      "items": [
+        "جوهرها بحث شامل بالعمق أولًا",
+        "تسجّل كل حل يحقّق الشروط",
+        "وسيرها محاولة ورجوع"
+      ],
+      "narration": "خوارزمية التتبّع الرجعي في جوهرها بحث شامل: تجتاز فضاء الحلول بالبحث بالعمق أولًا، وتسجّل كل حلّ يحقّق الشروط، وتنتهي إما بإيجاد كل الحلول وإما باستيفاء الاجتياز. وسيرها يتكوّن من جزءين: المحاولة، والرجوع عن المحاولة، وهما عمليتان متعاكستان في الاتجاه.",
+      "duration": 28.33,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-backtracking--index-p02",
+      "kicker": "من شجرة إلى مسألة",
+      "kicker_en": "From a tree to a problem",
+      "title": "نبدأ بمثال صغير",
+      "title_en": "We start with a small example",
+      "items": [
+        "مسألة تُبنى بالاجتياز المسبق لشجرة",
+        "لنرى الخوارزمية خطوة بخطوة",
+        "ثم كيف تُقطع الفروع"
+      ],
+      "narration": "الفصل يبدأ من مسألة تُبنى بالاجتياز المسبق لشجرة، ليرى القارئ كيف تعمل الخوارزمية خطوة بخطوة: نزور عقدة، فإن حقّقت الشرط سجّلناها، ثم ننزل إلى ابنيها، ثم نرجع ونمحو أثر الزيارة. وهذه الحركة الصغيرة هي الخوارزمية كلها، وما يأتي بعدها تفصيل لها.",
+      "duration": 28.08,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-backtracking--index-p03",
+      "kicker": "التشذيب",
+      "kicker_en": "Pruning",
+      "title": "اقطع الفرع قبل تمامه",
+      "title_en": "Cut the branch early",
+      "items": [
+        "بعض الفروع لا تُنتج حلًّا",
+        "فنقطعها قبل أن تُجتاز",
+        "فنوفّر على الخوارزمية عملًا بلا نتيجة"
+      ],
+      "narration": "ثم يعرض الحالات التي يُقطع فيها الفرع قبل تمامه، وهو ما يسمى التشذيب: فحين نعلم أن هذا الفرع لا يحقّق القيود، نقطعه قبل أن نجتازه، فنوفّر على الخوارزمية كثيرًا من المحاولات بلا معنى ونحسّن كفاءة البحث. والتشذيب هو ما يفرّق بين تتبّع رجعي عملي وتعداد أعمى.",
+      "duration": 30.04,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-backtracking--index-p04",
+      "kicker": "ثلاث مسائل",
+      "kicker_en": "Three problems",
+      "title": "تباديل ومجموع وملكات",
+      "title_en": "Permutations, sums, queens",
+      "items": [
+        "كل ترتيبات عناصر مجموعة",
+        "ومجموعات فرعية بمجموع معيّن",
+        "وملكات على رقعة بلا تهديد"
+      ],
+      "narration": "يطبّق الفصل الخوارزمية على ثلاث مسائل كلاسيكية: مسألة التباديل، أي إيجاد كل ترتيبات عناصر مجموعة؛ ومسألة مجموع المجموعات الجزئية، أي اختيار عناصر يساوي مجموعها قيمة مستهدفة؛ ومسألة الملكات، أي وضع عدد من الملكات على رقعة مربّعة بحيث لا تهدّد ملكة أخرى في الصف نفسه أو العمود نفسه أو القطر نفسه.",
+      "duration": 33.28,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "hello-algo-backtracking--index-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "خوارزمية التتبّع الرجعي",
+      "title_en": "Backtracking Algorithm",
+      "title_px": 88,
+      "byline": "الفصل الثالث عشر · خوارزمية التتبّع الرجعي",
+      "url": "/book/hello-algo/chapter_backtracking/backtracking_algorithm/",
+      "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+      "narration": "في الصفحة التالية نبدأ بالخوارزمية نفسها: المحاولة والرجوع.",
+      "reveal_at": "auto",
+      "duration": 8.46
+    }
+  ]
 }

@@ -1,106 +1,106 @@
 {
- "id": "hello-algo/chapter_tree--summary",
- "book": "hello-algo",
- "title": "Summary (ملخص)",
- "head_left": "Hello Algo (مرحباً بالخوارزميات)",
- "head_right": "Tree (الشجرة)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/hello-algo/chapter_tree--summary.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "hello-algo-tree--summary-p01",
-   "kicker": "المصطلحات والأنواع",
-   "kicker_en": "Terms and types",
-   "title": "مثالية ومتدهورة",
-   "title_en": "Ideal and degenerate",
-   "items": [
-    "جذر وورقة ومستوى ودرجة وارتفاع",
-    "وتامة وكاملة وممتلئة ومتوازنة",
-    "والتامة المثالية والقائمة الأسوأ"
-   ],
-   "narration": "خلاصة الفصل: الشجرة الثنائية بنية غير خطية تجسّد منطق التقسيم والتغلب، وفي كل عقدة قيمة ومؤشران إلى الابن الأيسر والأيمن. ومصطلحاتها العقدة الجذر والعقدة الورقة والمستوى والدرجة والضلع والارتفاع والعمق، وعملياتها شبيهة بعمليات القوائم المترابطة. وأنواعها الشائعة التامة والكاملة والممتلئة والمتوازنة، والتامة هي الشكل المثالي، والقائمة المترابطة أسوأ حالة متدهورة.",
-   "duration": 31.2,
-   "reveal_at": "auto"
+  "id": "hello-algo/chapter_tree--summary",
+  "book": "hello-algo",
+  "title": "Summary (ملخص)",
+  "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+  "head_right": "Tree (الشجرة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-tree--summary-p02",
-   "kicker": "التمثيل المصفوفي",
-   "kicker_en": "The array representation",
-   "title": "فهرس يحلّ محلّ مؤشر",
-   "title_en": "An index for a pointer",
-   "items": [
-    "العقد بترتيب الاجتياز بالمستويات",
-    "وابن الفهرس آي عند ضعفه زائد واحد",
-    "والفراغات تُكتب صريحة"
-   ],
-   "narration": "يمكن تمثيل الشجرة بمصفوفة: تُرتَّب قيم العقد والخانات الفارغة وفق تسلسل الاجتياز بالمستويات، وتُنفَّذ المؤشرات بصيغة التعيين بين فهرس الأب وفهرسي ابنيه. ولا بدّ من كتابة الفراغات صريحةً ليكون التمثيل فريدًا، إلا في الشجرة الكاملة فإن فراغاتها كلها في النهاية فيمكن إغفالها.",
-   "duration": 26.2,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "hello-algo-tree--summary-p03",
-   "kicker": "الاجتياز",
-   "kicker_en": "Traversal",
-   "title": "عرض و عمق",
-   "title_en": "Breadth and depth",
-   "items": [
-    "بالمستويات عرض أولًا بطابور",
-    "ومسبق ووسطي ولاحق بالعمق أولًا",
-    "وبالتعاود"
-   ],
-   "narration": "الاجتياز بالمستويات بحث بالعرض أولًا يتقدّم مستوى بعد مستوى، ويُنفَّذ عادةً بطابور. والاجتيازات المسبق والوسطي واللاحق تنتمي إلى البحث بالعمق أولًا، الذي يمضي إلى أبعد عمق ثم يتراجع، ويُستخدم فيه التعاود. والزمن في الطريقتين خطي، والمساحة خطية في أسوأ الحالات.",
-   "duration": 25.0,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/hello-algo/chapter_tree--summary.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-tree--summary-p04",
-   "kicker": "البحث والتوازن",
-   "kicker_en": "Search and balance",
-   "title": "لوغاريتمي ما دام متوازنًا",
-   "title_en": "Logarithmic while balanced",
-   "items": [
-    "شجرة البحث ترتّب القيم",
-    "فتصير عملياتها لوغاريتمية",
-    "AVL تحفظ التوازن بالدوران"
-   ],
-   "narration": "شجرة البحث الثنائية بنية فعّالة للبحث، إذ يكون تعقيد البحث والإدراج والحذف فيها لوغاريتميًّا، وعندما تتدهور إلى قائمة مترابطة تتدهور جميع تعقيداتها إلى خطي. وشجرة AVL، أي شجرة البحث الثنائية المتوازنة، تضمن بقاء الشجرة متوازنة بعد الإدراج والحذف المتواصلين عبر عمليات الدوران، وتُجري هذه الدورانات من الأسفل إلى الأعلى بعد كل تغيير.",
-   "duration": 32.5,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "hello-algo-tree--summary-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "الكومة",
-   "title_en": "Heap",
-   "title_px": 88,
-   "byline": "الفصل الثامن · الكومة",
-   "url": "/book/hello-algo/chapter_heap/index/",
-   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
-   "narration": "في الصفحة التالية نبدأ الفصل الثامن: الكومة.",
-   "reveal_at": "auto",
-   "duration": 6.27
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hello-algo-tree--summary-p01",
+      "kicker": "المصطلحات والأنواع",
+      "kicker_en": "Terms and types",
+      "title": "مثالية ومتدهورة",
+      "title_en": "Ideal and degenerate",
+      "items": [
+        "جذر وورقة ومستوى ودرجة وارتفاع",
+        "وتامة وكاملة وممتلئة ومتوازنة",
+        "والتامة المثالية والقائمة الأسوأ"
+      ],
+      "narration": "خلاصة الفصل: الشجرة الثنائية بنية غير خطية تجسّد منطق التقسيم والتغلب، وفي كل عقدة قيمة ومؤشران إلى الابن الأيسر والأيمن. ومصطلحاتها العقدة الجذر والعقدة الورقة والمستوى والدرجة والضلع والارتفاع والعمق، وعملياتها شبيهة بعمليات القوائم المترابطة. وأنواعها الشائعة التامة والكاملة والممتلئة والمتوازنة، والتامة هي الشكل المثالي، والقائمة المترابطة أسوأ حالة متدهورة.",
+      "duration": 31.2,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-tree--summary-p02",
+      "kicker": "التمثيل المصفوفي",
+      "kicker_en": "The array representation",
+      "title": "فهرس يحلّ محلّ مؤشر",
+      "title_en": "An index for a pointer",
+      "items": [
+        "العقد بترتيب الاجتياز بالمستويات",
+        "وابن الفهرس آي عند ضعفه زائد واحد",
+        "والفراغات تُكتب صريحة"
+      ],
+      "narration": "يمكن تمثيل الشجرة بمصفوفة: تُرتَّب قيم العقد والخانات الفارغة وفق تسلسل الاجتياز بالمستويات، وتُنفَّذ المؤشرات بصيغة التعيين بين فهرس الأب وفهرسي ابنيه. ولا بدّ من كتابة الفراغات صريحةً ليكون التمثيل فريدًا، إلا في الشجرة الكاملة فإن فراغاتها كلها في النهاية فيمكن إغفالها.",
+      "duration": 26.2,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-tree--summary-p03",
+      "kicker": "الاجتياز",
+      "kicker_en": "Traversal",
+      "title": "عرض و عمق",
+      "title_en": "Breadth and depth",
+      "items": [
+        "بالمستويات عرض أولًا بطابور",
+        "ومسبق ووسطي ولاحق بالعمق أولًا",
+        "وبالتعاود"
+      ],
+      "narration": "الاجتياز بالمستويات بحث بالعرض أولًا يتقدّم مستوى بعد مستوى، ويُنفَّذ عادةً بطابور. والاجتيازات المسبق والوسطي واللاحق تنتمي إلى البحث بالعمق أولًا، الذي يمضي إلى أبعد عمق ثم يتراجع، ويُستخدم فيه التعاود. والزمن في الطريقتين خطي، والمساحة خطية في أسوأ الحالات.",
+      "duration": 25.0,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-tree--summary-p04",
+      "kicker": "البحث والتوازن",
+      "kicker_en": "Search and balance",
+      "title": "لوغاريتمي ما دام متوازنًا",
+      "title_en": "Logarithmic while balanced",
+      "items": [
+        "شجرة البحث ترتّب القيم",
+        "فتصير عملياتها لوغاريتمية",
+        "AVL تحفظ التوازن بالدوران"
+      ],
+      "narration": "شجرة البحث الثنائية بنية فعّالة للبحث، إذ يكون تعقيد البحث والإدراج والحذف فيها لوغاريتميًّا، وعندما تتدهور إلى قائمة مترابطة تتدهور جميع تعقيداتها إلى خطي. وشجرة AVL، أي شجرة البحث الثنائية المتوازنة، تضمن بقاء الشجرة متوازنة بعد الإدراج والحذف المتواصلين عبر عمليات الدوران، وتُجري هذه الدورانات من الأسفل إلى الأعلى بعد كل تغيير.",
+      "duration": 32.5,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "hello-algo-tree--summary-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الكومة",
+      "title_en": "Heap",
+      "title_px": 88,
+      "byline": "الفصل الثامن · الكومة",
+      "url": "/book/hello-algo/chapter_heap/index/",
+      "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+      "narration": "في الصفحة التالية نبدأ الفصل الثامن: الكومة.",
+      "reveal_at": "auto",
+      "duration": 6.27
+    }
+  ]
 }

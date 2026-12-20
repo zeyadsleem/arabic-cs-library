@@ -1,106 +1,106 @@
 {
- "id": "hello-algo/chapter_dynamic_programming--intro_to_dynamic_programming",
- "book": "hello-algo",
- "title": "Introduction to Dynamic Programming (مقدمة في البرمجة الديناميكية)",
- "head_left": "Hello Algo (مرحباً بالخوارزميات)",
- "head_right": "Dynamic Programming (البرمجة الديناميكية)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/hello-algo/chapter_dynamic_programming--intro_to_dynamic_programming.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "hello-algo-dynamic-programming--intro-to-dynamic-programming-p01",
-   "kicker": "درج يمكن صعوده",
-   "kicker_en": "A staircase",
-   "title": "كم طريقة للصعود",
-   "title_en": "How many ways up",
-   "items": [
-    "درج بعدد من الدرجات",
-    "تصعد درجة أو درجتين في كل مرة",
-    "فكم طريقة مختلفة للقمة"
-   ],
-   "narration": "نبدأ بمثال كلاسيكي: درج يتكوّن من عدد من الدرجات، ويمكنك صعود درجة واحدة أو درجتين في كل مرة، فكم طريقة مختلفة توجد للوصول إلى القمة؟ الهدف هو عدد الطرق لا الطرق نفسها، ويمكن التفكير في التتبّع الرجعي لسرد جميع الاحتمالات: نختار في كل جولة درجة أو درجتين، ونزيد العدّاد كلما بلغنا القمة، ونشذّب عند تجاوزها.",
-   "duration": 34.69,
-   "reveal_at": "auto"
+  "id": "hello-algo/chapter_dynamic_programming--intro_to_dynamic_programming",
+  "book": "hello-algo",
+  "title": "Introduction to Dynamic Programming (مقدمة في البرمجة الديناميكية)",
+  "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+  "head_right": "Dynamic Programming (البرمجة الديناميكية)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-dynamic-programming--intro-to-dynamic-programming-p02",
-   "kicker": "الطرق تتكرّر",
-   "kicker_en": "Ways repeat",
-   "title": "حلّان متداخلان",
-   "title_en": "Two overlapping answers",
-   "items": [
-    "الدرجة تُبلغ من سابقتها أو من التي قبلها",
-    "فعدد طرقها مجموع عددي طريقتيهما",
-    "لكن الشجرة التعاودية تتضخّم"
-   ],
-   "narration": "لأننا لا نصعد إلا درجة أو درجتين، فلا يمكن الوصول إلى درجة إلا من الدرجة التي قبلها أو التي قبلها بدرجتين، فيساوي عدد طرقها مجموع عددي طريقتيهما. وهذا يعني أن حلّ المسألة الأصلية يُبنى من حلول المسائل الفرعية. لكن الحل التعاودي المباشر يعيد حساب المسألة الفرعية نفسها مرارًا في فروع كثيرة، فينمو زمنه نموًّا أسّيًّا مع عدد الدرجات، وأكثر العمل يضيع في هذه التكرارات.",
-   "duration": 40.84,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "hello-algo-dynamic-programming--intro-to-dynamic-programming-p03",
-   "kicker": "الحفظ",
-   "kicker_en": "Memoization",
-   "title": "احسبها مرة واحدة",
-   "title_en": "Compute it once",
-   "items": [
-    "مصفوفة تسجّل حلّ كل مسألة فرعية",
-    "فإن عادت استُرجع حلّها جاهزًا",
-    "فينزل الزمن إلى حدّ خطّي"
-   ],
-   "narration": "العلاج أن نحسب كل مسألة فرعية مرة واحدة فقط. فنعرّف مصفوفة تسجّل حلّ كل مسألة فرعية: عند حسابها للمرة الأولى نسجّلها، وعندما نحتاجها مرة أخرى نسترجع نتيجتها مباشرة بدل إعادة الحساب. وبهذا لا تحتاج المسائل الفرعية المتداخلة إلى الحساب إلا مرة واحدة، فينزل الزمن من الأسّي إلى حدّ يتناسب مع عدد الدرجات، وهي قفزة هائلة.",
-   "duration": 39.24,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/hello-algo/chapter_dynamic_programming--intro_to_dynamic_programming.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-dynamic-programming--intro-to-dynamic-programming-p04",
-   "kicker": "من الأسفل إلى الأعلى",
-   "kicker_en": "Bottom-up",
-   "title": "املأ الجدول",
-   "title_en": "Fill the table",
-   "items": [
-    "الحفظ يبدأ من الأعلى",
-    "والبرمجة الديناميكية تبدأ من الأصغر",
-    "ومتغيّران يتدحرجان يوفّران المساحة"
-   ],
-   "narration": "الحفظ أسلوب من الأعلى إلى الأسفل: نبدأ من المسألة الأصلية ونفكّك حتى أصغر المسائل، ثم نجمع الحلول في الرجوع. أما البرمجة الديناميكية فأسلوب من الأسفل إلى الأعلى: تبدأ من حلول أصغر المسائل، وتبني بها حلول ما هو أكبر حتى المسألة الأصلية، ولا تحتاج تعاودًا بل حلقات فقط. فنُهيّئ جدولًا يخزّن الحلول، ونحدّد الحالات الابتدائية، ونطبّق معادلة انتقال الحالة. وبما أن كل حالة لا تحتاج إلا حالتين سابقتين، يمكن الاستغناء عن الجدول بمتغيّرين يتدحرجان، فتنزل المساحة إلى حدّ ثابت.",
-   "duration": 51.0,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "hello-algo-dynamic-programming--intro-to-dynamic-programming-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "خصائص مسائل البرمجة الديناميكية",
-   "title_en": "Characteristics of Dynamic Programming Problems",
-   "title_px": 88,
-   "byline": "الفصل الرابع عشر · خصائص مسائل البرمجة الديناميكية",
-   "url": "/book/hello-algo/chapter_dynamic_programming/dp_problem_features/",
-   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
-   "narration": "في الصفحة التالية: ما الذي يجعل مسألةً مسألة برمجة ديناميكية.",
-   "reveal_at": "auto",
-   "duration": 8.54
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hello-algo-dynamic-programming--intro-to-dynamic-programming-p01",
+      "kicker": "درج يمكن صعوده",
+      "kicker_en": "A staircase",
+      "title": "كم طريقة للصعود",
+      "title_en": "How many ways up",
+      "items": [
+        "درج بعدد من الدرجات",
+        "تصعد درجة أو درجتين في كل مرة",
+        "فكم طريقة مختلفة للقمة"
+      ],
+      "narration": "نبدأ بمثال كلاسيكي: درج يتكوّن من عدد من الدرجات، ويمكنك صعود درجة واحدة أو درجتين في كل مرة، فكم طريقة مختلفة توجد للوصول إلى القمة؟ الهدف هو عدد الطرق لا الطرق نفسها، ويمكن التفكير في التتبّع الرجعي لسرد جميع الاحتمالات: نختار في كل جولة درجة أو درجتين، ونزيد العدّاد كلما بلغنا القمة، ونشذّب عند تجاوزها.",
+      "duration": 34.69,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-dynamic-programming--intro-to-dynamic-programming-p02",
+      "kicker": "الطرق تتكرّر",
+      "kicker_en": "Ways repeat",
+      "title": "حلّان متداخلان",
+      "title_en": "Two overlapping answers",
+      "items": [
+        "الدرجة تُبلغ من سابقتها أو من التي قبلها",
+        "فعدد طرقها مجموع عددي طريقتيهما",
+        "لكن الشجرة التعاودية تتضخّم"
+      ],
+      "narration": "لأننا لا نصعد إلا درجة أو درجتين، فلا يمكن الوصول إلى درجة إلا من الدرجة التي قبلها أو التي قبلها بدرجتين، فيساوي عدد طرقها مجموع عددي طريقتيهما. وهذا يعني أن حلّ المسألة الأصلية يُبنى من حلول المسائل الفرعية. لكن الحل التعاودي المباشر يعيد حساب المسألة الفرعية نفسها مرارًا في فروع كثيرة، فينمو زمنه نموًّا أسّيًّا مع عدد الدرجات، وأكثر العمل يضيع في هذه التكرارات.",
+      "duration": 40.84,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-dynamic-programming--intro-to-dynamic-programming-p03",
+      "kicker": "الحفظ",
+      "kicker_en": "Memoization",
+      "title": "احسبها مرة واحدة",
+      "title_en": "Compute it once",
+      "items": [
+        "مصفوفة تسجّل حلّ كل مسألة فرعية",
+        "فإن عادت استُرجع حلّها جاهزًا",
+        "فينزل الزمن إلى حدّ خطّي"
+      ],
+      "narration": "العلاج أن نحسب كل مسألة فرعية مرة واحدة فقط. فنعرّف مصفوفة تسجّل حلّ كل مسألة فرعية: عند حسابها للمرة الأولى نسجّلها، وعندما نحتاجها مرة أخرى نسترجع نتيجتها مباشرة بدل إعادة الحساب. وبهذا لا تحتاج المسائل الفرعية المتداخلة إلى الحساب إلا مرة واحدة، فينزل الزمن من الأسّي إلى حدّ يتناسب مع عدد الدرجات، وهي قفزة هائلة.",
+      "duration": 39.24,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-dynamic-programming--intro-to-dynamic-programming-p04",
+      "kicker": "من الأسفل إلى الأعلى",
+      "kicker_en": "Bottom-up",
+      "title": "املأ الجدول",
+      "title_en": "Fill the table",
+      "items": [
+        "الحفظ يبدأ من الأعلى",
+        "والبرمجة الديناميكية تبدأ من الأصغر",
+        "ومتغيّران يتدحرجان يوفّران المساحة"
+      ],
+      "narration": "الحفظ أسلوب من الأعلى إلى الأسفل: نبدأ من المسألة الأصلية ونفكّك حتى أصغر المسائل، ثم نجمع الحلول في الرجوع. أما البرمجة الديناميكية فأسلوب من الأسفل إلى الأعلى: تبدأ من حلول أصغر المسائل، وتبني بها حلول ما هو أكبر حتى المسألة الأصلية، ولا تحتاج تعاودًا بل حلقات فقط. فنُهيّئ جدولًا يخزّن الحلول، ونحدّد الحالات الابتدائية، ونطبّق معادلة انتقال الحالة. وبما أن كل حالة لا تحتاج إلا حالتين سابقتين، يمكن الاستغناء عن الجدول بمتغيّرين يتدحرجان، فتنزل المساحة إلى حدّ ثابت.",
+      "duration": 51.0,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "hello-algo-dynamic-programming--intro-to-dynamic-programming-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "خصائص مسائل البرمجة الديناميكية",
+      "title_en": "Characteristics of Dynamic Programming Problems",
+      "title_px": 88,
+      "byline": "الفصل الرابع عشر · خصائص مسائل البرمجة الديناميكية",
+      "url": "/book/hello-algo/chapter_dynamic_programming/dp_problem_features/",
+      "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+      "narration": "في الصفحة التالية: ما الذي يجعل مسألةً مسألة برمجة ديناميكية.",
+      "reveal_at": "auto",
+      "duration": 8.54
+    }
+  ]
 }

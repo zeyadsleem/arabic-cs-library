@@ -1,106 +1,106 @@
 {
- "id": "hello-algo/chapter_tree--array_representation_of_tree",
- "book": "hello-algo",
- "title": "Array Representation of Binary Trees (التمثيل المصفوفي للأشجار الثنائية)",
- "head_left": "Hello Algo (مرحباً بالخوارزميات)",
- "head_right": "Tree (الشجرة)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/hello-algo/chapter_tree--array_representation_of_tree.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "hello-algo-tree--array-representation-of-tree-p01",
-   "kicker": "صيغة التعيين",
-   "kicker_en": "The index formula",
-   "title": "مؤشرات في الحساب",
-   "title_en": "Pointers in arithmetic",
-   "items": [
-    "تُخزَّن العقد بترتيب الاجتياز بالمستويات",
-    "وابن الفهرس الأيسر عند ضعفه زائد واحد",
-    "وابنه الأيمن عند ضعفه زائد اثنين"
-   ],
-   "narration": "في تمثيل القوائم المترابطة، وحدة تخزين الشجرة عقدة تربطها مؤشرات. فهل يمكن تمثيلها بمصفوفة؟ نعم: تُخزَّن العقد بترتيب الاجتياز بالمستويات، ولكل عقدة فهرس فريد، ويُستنتج من خصائص هذا الاجتياز تعيين بين فهرس الأب وفهرسي الابنين: إذا كان فهرس عقدة ما فمؤشر ابنها الأيسر ضعف الفهرس زائد واحد، وابنها الأيمن ضعف الفهرس زائد اثنين. وتؤدي هذه الصيغة دور المراجع في القوائم المترابطة.",
-   "duration": 38.1,
-   "reveal_at": "auto"
+  "id": "hello-algo/chapter_tree--array_representation_of_tree",
+  "book": "hello-algo",
+  "title": "Array Representation of Binary Trees (التمثيل المصفوفي للأشجار الثنائية)",
+  "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+  "head_right": "Tree (الشجرة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-tree--array-representation-of-tree-p02",
-   "kicker": "المشكلة",
-   "kicker_en": "The problem",
-   "title": "فراغات لا تُرى",
-   "title_en": "Invisible gaps",
-   "items": [
-    "الشجرة التامة حالة خاصة",
-    "وغيرها فيه فراغات كثيرة",
-    "والتسلسل وحده لا يكشفها"
-   ],
-   "narration": "لكن الشجرة التامة حالة خاصة، ففي المستويات الوسطى من الشجرة العادية فراغات كثيرة. ولأن تسلسل الاجتياز بالمستويات لا يتضمّن هذه الفراغات، لا يمكن استنتاج عددها وتوزيعها من التسلسل وحده، أي إن بنى أشجار متعددة يمكن أن تقابل التسلسل نفسه. فتفشل الطريقة كما هي.",
-   "duration": 26.9,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "hello-algo-tree--array-representation-of-tree-p03",
-   "kicker": "الحل",
-   "kicker_en": "The fix",
-   "title": "اكتب الفراغ صريحًا",
-   "title_en": "Write the gaps down",
-   "items": [
-    "تُكتب الفراغات في التسلسل",
-    "فيصير التمثيل فريدًا",
-    "ولا لبس بين شجرتين"
-   ],
-   "narration": "الحلّ أن تُكتب الفراغات صريحةً في تسلسل الاجتياز بالمستويات. وبمجرد فعل ذلك يستطيع التسلسل تمثيل شجرة ثنائية تمثيلًا فريدًا، فلا تلتبس شجرتان في تسلسل واحد، ويمكن للبرنامج أن يعيد بناء الشجرة من المصفوفة اعتمادًا على صيغة الفهارس.",
-   "duration": 23.1,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/hello-algo/chapter_tree--array_representation_of_tree.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-tree--array-representation-of-tree-p04",
-   "kicker": "الكاملة",
-   "kicker_en": "The complete tree",
-   "title": "الفراغات في النهاية",
-   "title_en": "Gaps at the end",
-   "items": [
-    "في الكاملة لا يظهر فراغ إلا في الأسفل يمينًا",
-    "فكل الفراغات في نهاية التسلسل",
-    "فيمكن إغفال تخزينها"
-   ],
-   "narration": "الأشجار الكاملة ملائمة جدًّا للتمثيل المصفوفي: لا يظهر فيها فراغ إلا في المستوى السفلي وفي الجهة اليمنى، أي إن كل الفراغات تقع في نهاية تسلسل الاجتياز بالمستويات، فيمكن إغفال تخزينها كلها. ولهذا يُبنى الكومة على مصفوفة، لأن الكومة شجرة ثنائية كاملة بطبيعتها.",
-   "duration": 26.2,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "hello-algo-tree--array-representation-of-tree-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "شجرة البحث الثنائية",
-   "title_en": "Binary Search Tree",
-   "title_px": 88,
-   "byline": "الفصل السابع · شجرة البحث الثنائية",
-   "url": "/book/hello-algo/chapter_tree/binary_search_tree/",
-   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
-   "narration": "في الصفحة التالية ترتيب يخدم البحث: شجرة البحث الثنائية.",
-   "reveal_at": "auto",
-   "duration": 8.06
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hello-algo-tree--array-representation-of-tree-p01",
+      "kicker": "صيغة التعيين",
+      "kicker_en": "The index formula",
+      "title": "مؤشرات في الحساب",
+      "title_en": "Pointers in arithmetic",
+      "items": [
+        "تُخزَّن العقد بترتيب الاجتياز بالمستويات",
+        "وابن الفهرس الأيسر عند ضعفه زائد واحد",
+        "وابنه الأيمن عند ضعفه زائد اثنين"
+      ],
+      "narration": "في تمثيل القوائم المترابطة، وحدة تخزين الشجرة عقدة تربطها مؤشرات. فهل يمكن تمثيلها بمصفوفة؟ نعم: تُخزَّن العقد بترتيب الاجتياز بالمستويات، ولكل عقدة فهرس فريد، ويُستنتج من خصائص هذا الاجتياز تعيين بين فهرس الأب وفهرسي الابنين: إذا كان فهرس عقدة ما فمؤشر ابنها الأيسر ضعف الفهرس زائد واحد، وابنها الأيمن ضعف الفهرس زائد اثنين. وتؤدي هذه الصيغة دور المراجع في القوائم المترابطة.",
+      "duration": 38.1,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-tree--array-representation-of-tree-p02",
+      "kicker": "المشكلة",
+      "kicker_en": "The problem",
+      "title": "فراغات لا تُرى",
+      "title_en": "Invisible gaps",
+      "items": [
+        "الشجرة التامة حالة خاصة",
+        "وغيرها فيه فراغات كثيرة",
+        "والتسلسل وحده لا يكشفها"
+      ],
+      "narration": "لكن الشجرة التامة حالة خاصة، ففي المستويات الوسطى من الشجرة العادية فراغات كثيرة. ولأن تسلسل الاجتياز بالمستويات لا يتضمّن هذه الفراغات، لا يمكن استنتاج عددها وتوزيعها من التسلسل وحده، أي إن بنى أشجار متعددة يمكن أن تقابل التسلسل نفسه. فتفشل الطريقة كما هي.",
+      "duration": 26.9,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-tree--array-representation-of-tree-p03",
+      "kicker": "الحل",
+      "kicker_en": "The fix",
+      "title": "اكتب الفراغ صريحًا",
+      "title_en": "Write the gaps down",
+      "items": [
+        "تُكتب الفراغات في التسلسل",
+        "فيصير التمثيل فريدًا",
+        "ولا لبس بين شجرتين"
+      ],
+      "narration": "الحلّ أن تُكتب الفراغات صريحةً في تسلسل الاجتياز بالمستويات. وبمجرد فعل ذلك يستطيع التسلسل تمثيل شجرة ثنائية تمثيلًا فريدًا، فلا تلتبس شجرتان في تسلسل واحد، ويمكن للبرنامج أن يعيد بناء الشجرة من المصفوفة اعتمادًا على صيغة الفهارس.",
+      "duration": 23.1,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-tree--array-representation-of-tree-p04",
+      "kicker": "الكاملة",
+      "kicker_en": "The complete tree",
+      "title": "الفراغات في النهاية",
+      "title_en": "Gaps at the end",
+      "items": [
+        "في الكاملة لا يظهر فراغ إلا في الأسفل يمينًا",
+        "فكل الفراغات في نهاية التسلسل",
+        "فيمكن إغفال تخزينها"
+      ],
+      "narration": "الأشجار الكاملة ملائمة جدًّا للتمثيل المصفوفي: لا يظهر فيها فراغ إلا في المستوى السفلي وفي الجهة اليمنى، أي إن كل الفراغات تقع في نهاية تسلسل الاجتياز بالمستويات، فيمكن إغفال تخزينها كلها. ولهذا يُبنى الكومة على مصفوفة، لأن الكومة شجرة ثنائية كاملة بطبيعتها.",
+      "duration": 26.2,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "hello-algo-tree--array-representation-of-tree-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "شجرة البحث الثنائية",
+      "title_en": "Binary Search Tree",
+      "title_px": 88,
+      "byline": "الفصل السابع · شجرة البحث الثنائية",
+      "url": "/book/hello-algo/chapter_tree/binary_search_tree/",
+      "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+      "narration": "في الصفحة التالية ترتيب يخدم البحث: شجرة البحث الثنائية.",
+      "reveal_at": "auto",
+      "duration": 8.06
+    }
+  ]
 }

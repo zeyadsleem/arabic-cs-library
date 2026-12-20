@@ -1,106 +1,106 @@
 {
- "id": "hello-algo/chapter_computational_complexity--time_complexity",
- "book": "hello-algo",
- "title": "Time Complexity (التعقيد الزمني)",
- "head_left": "Hello Algo (مرحباً بالخوارزميات)",
- "head_right": "Complexity Analysis (تحليل التعقيد)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/hello-algo/chapter_computational_complexity--time_complexity.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "hello-algo-computational-complexity--time-complexity-p01",
-   "kicker": "الحساب المباشر",
-   "kicker_en": "Counting time directly",
-   "title": "لماذا لا نحسب الزمن بدقة",
-   "title_en": "Why not count the seconds",
-   "items": [
-    "تقدير يحتاج منصة تشغيل محددة",
-    "وزمن كل عملية حسابية",
-    "والمهم كيف ينمو الزمن لا كم يستغرق الآن"
-   ],
-   "narration": "لو أردنا تقدير زمن التشغيل تقديرًا دقيقًا، لاحتجنا إلى تحديد منصة التشغيل بعتادها ولغتها وبيئتها، ثم إلى معرفة زمن كل عملية: الجمع نانوثانية واحدة، والضرب عشر، والطباعة خمس، ثم إلى إحصاء كل عملية في الشيفرة وجمع أزمنتها. ولهذا المثال الصغير زمن يساوي ستة أضعاف الحجم زائد اثني عشر نانوثانية. لكن هذا الحساب غير عملي ولا واقعي، ولهذا لا يحصي تحليل التعقيد الزمن، بل اتجاه نموه: خوارزمية تطبع مليون مرة زمنها لا يتغير بزيادة الإدخال فتعقيدها ثابت، وأخرى تطبع بعدد العناصر ينمو زمنها خطيًّا، والمهم كيف يتغير الزمن حين يكبر الإدخال.",
-   "duration": 55.09,
-   "reveal_at": "auto"
+  "id": "hello-algo/chapter_computational_complexity--time_complexity",
+  "book": "hello-algo",
+  "title": "Time Complexity (التعقيد الزمني)",
+  "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+  "head_right": "Complexity Analysis (تحليل التعقيد)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-computational-complexity--time-complexity-p02",
-   "kicker": "ترميز O الكبير",
-   "kicker_en": "Big-O notation",
-   "title": "احتفظ بالحد الأعلى",
-   "title_en": "Keep the leading term",
-   "items": [
-    "أحصِ العمليات ثم تجاهل الثوابت",
-    "واحذف المعاملات",
-    "واضرب في الحلقات المتداخلة"
-   ],
-   "narration": "نحصي عدد العمليات بدل الزمن، فيصير تتبّع كل عملية إحصاءً لعددها. ثم نتجاهل الثوابت لأنها لا تعتمد على حجم الإدخال، ونحذف المعاملات لأن معاملًا قبل الحد لا يزحزح الرتبة، ونضرب في الحلقات المتداخلة. ويبقى الحد الأعلى رتبةً لأن دوره هو المهيمن حين يكبر الإدخال. والرمز الذي نكتب به النتيجة هو ترميز O الكبير، وهو الحد الأعلى التقاربي لدالة عدد العمليات.",
-   "duration": 37.2,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "hello-algo-computational-complexity--time-complexity-p03",
-   "kicker": "الأنواع الشائعة",
-   "kicker_en": "The common orders",
-   "title": "من الثابت إلى العاملي",
-   "title_en": "From constant to factorial",
-   "items": [
-    "ثابت، ثم لوغاريتمي، ثم خطي",
-    "ثم لوغاريتمي خطي، ثم تربيعي",
-    "ثم أسي، ثم عاملي"
-   ],
-   "narration": "الرتب الشائعة ترتّب من الأدنى إلى الأعلى: ثابتة لا تتغير مع حجم الإدخال، ثم لوغاريتمية تنصف الإدخال في كل جولة، ثم خطية تنمو بعدد العناصر، ثم لوغاريتمية خطية وهي رتبة خوارزميات الترتيب السائدة، ثم تربيعية تظهر في الحلقات المتداخلة، ثم أسية تنقسم فيها المسألة قسمين في كل مستوى، ثم عاملية تقابل مسألة التباديل. والأسية والعاملية تنموان بسرعة تجعل المسائل الكبيرة تطلب البرمجة الديناميكية أو الخوارزميات الجشعة.",
-   "duration": 42.72,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/hello-algo/chapter_computational_complexity--time_complexity.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-computational-complexity--time-complexity-p04",
-   "kicker": "ثلاث حالات",
-   "kicker_en": "Three cases",
-   "title": "الأسوأ والأفضل والمتوسط",
-   "title_en": "Worst, best and average",
-   "items": [
-    "الأسوأ حد أعلى يعطي قيمة أمان",
-    "والأفضل نادر ومضلّل",
-    "والمتوسط هو الأقرب للواقع"
-   ],
-   "narration": "كفاءة الخوارزمية ليست ثابتة، بل تتعلق بتوزيع الإدخال. فالبحث عن عنصر في مصفوفة قد يجده في أولها، فيكون الأفضل ثابتًا، أو في آخرها، فيكون الأسوأ خطيًّا. والأفضل نادر ومضلّل بعض الشيء، أما الأسوأ فهو الأكثر عملية لأنه يعطي قيمة أمان. والمتوسط يعكس الأداء في ظل إدخال عشوائي وهو الأقرب إلى التطبيق، لكن حسابه قد يكون عسيرًا، فنبقي على الأسوأ معيارًا.",
-   "duration": 36.01,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "hello-algo-computational-complexity--time-complexity-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "التعقيد المكاني",
-   "title_en": "Space Complexity",
-   "title_px": 88,
-   "byline": "الفصل الثاني · التعقيد المكاني",
-   "url": "/book/hello-algo/chapter_computational_complexity/space_complexity/",
-   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
-   "narration": "في الصفحة التالية ننتقل من الزمن إلى المساحة: التعقيد المكاني.",
-   "reveal_at": "auto",
-   "duration": 8.21
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hello-algo-computational-complexity--time-complexity-p01",
+      "kicker": "الحساب المباشر",
+      "kicker_en": "Counting time directly",
+      "title": "لماذا لا نحسب الزمن بدقة",
+      "title_en": "Why not count the seconds",
+      "items": [
+        "تقدير يحتاج منصة تشغيل محددة",
+        "وزمن كل عملية حسابية",
+        "والمهم كيف ينمو الزمن لا كم يستغرق الآن"
+      ],
+      "narration": "لو أردنا تقدير زمن التشغيل تقديرًا دقيقًا، لاحتجنا إلى تحديد منصة التشغيل بعتادها ولغتها وبيئتها، ثم إلى معرفة زمن كل عملية: الجمع نانوثانية واحدة، والضرب عشر، والطباعة خمس، ثم إلى إحصاء كل عملية في الشيفرة وجمع أزمنتها. ولهذا المثال الصغير زمن يساوي ستة أضعاف الحجم زائد اثني عشر نانوثانية. لكن هذا الحساب غير عملي ولا واقعي، ولهذا لا يحصي تحليل التعقيد الزمن، بل اتجاه نموه: خوارزمية تطبع مليون مرة زمنها لا يتغير بزيادة الإدخال فتعقيدها ثابت، وأخرى تطبع بعدد العناصر ينمو زمنها خطيًّا، والمهم كيف يتغير الزمن حين يكبر الإدخال.",
+      "duration": 55.09,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-computational-complexity--time-complexity-p02",
+      "kicker": "ترميز O الكبير",
+      "kicker_en": "Big-O notation",
+      "title": "احتفظ بالحد الأعلى",
+      "title_en": "Keep the leading term",
+      "items": [
+        "أحصِ العمليات ثم تجاهل الثوابت",
+        "واحذف المعاملات",
+        "واضرب في الحلقات المتداخلة"
+      ],
+      "narration": "نحصي عدد العمليات بدل الزمن، فيصير تتبّع كل عملية إحصاءً لعددها. ثم نتجاهل الثوابت لأنها لا تعتمد على حجم الإدخال، ونحذف المعاملات لأن معاملًا قبل الحد لا يزحزح الرتبة، ونضرب في الحلقات المتداخلة. ويبقى الحد الأعلى رتبةً لأن دوره هو المهيمن حين يكبر الإدخال. والرمز الذي نكتب به النتيجة هو ترميز O الكبير، وهو الحد الأعلى التقاربي لدالة عدد العمليات.",
+      "duration": 37.2,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-computational-complexity--time-complexity-p03",
+      "kicker": "الأنواع الشائعة",
+      "kicker_en": "The common orders",
+      "title": "من الثابت إلى العاملي",
+      "title_en": "From constant to factorial",
+      "items": [
+        "ثابت، ثم لوغاريتمي، ثم خطي",
+        "ثم لوغاريتمي خطي، ثم تربيعي",
+        "ثم أسي، ثم عاملي"
+      ],
+      "narration": "الرتب الشائعة ترتّب من الأدنى إلى الأعلى: ثابتة لا تتغير مع حجم الإدخال، ثم لوغاريتمية تنصف الإدخال في كل جولة، ثم خطية تنمو بعدد العناصر، ثم لوغاريتمية خطية وهي رتبة خوارزميات الترتيب السائدة، ثم تربيعية تظهر في الحلقات المتداخلة، ثم أسية تنقسم فيها المسألة قسمين في كل مستوى، ثم عاملية تقابل مسألة التباديل. والأسية والعاملية تنموان بسرعة تجعل المسائل الكبيرة تطلب البرمجة الديناميكية أو الخوارزميات الجشعة.",
+      "duration": 42.72,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-computational-complexity--time-complexity-p04",
+      "kicker": "ثلاث حالات",
+      "kicker_en": "Three cases",
+      "title": "الأسوأ والأفضل والمتوسط",
+      "title_en": "Worst, best and average",
+      "items": [
+        "الأسوأ حد أعلى يعطي قيمة أمان",
+        "والأفضل نادر ومضلّل",
+        "والمتوسط هو الأقرب للواقع"
+      ],
+      "narration": "كفاءة الخوارزمية ليست ثابتة، بل تتعلق بتوزيع الإدخال. فالبحث عن عنصر في مصفوفة قد يجده في أولها، فيكون الأفضل ثابتًا، أو في آخرها، فيكون الأسوأ خطيًّا. والأفضل نادر ومضلّل بعض الشيء، أما الأسوأ فهو الأكثر عملية لأنه يعطي قيمة أمان. والمتوسط يعكس الأداء في ظل إدخال عشوائي وهو الأقرب إلى التطبيق، لكن حسابه قد يكون عسيرًا، فنبقي على الأسوأ معيارًا.",
+      "duration": 36.01,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "hello-algo-computational-complexity--time-complexity-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "التعقيد المكاني",
+      "title_en": "Space Complexity",
+      "title_px": 88,
+      "byline": "الفصل الثاني · التعقيد المكاني",
+      "url": "/book/hello-algo/chapter_computational_complexity/space_complexity/",
+      "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+      "narration": "في الصفحة التالية ننتقل من الزمن إلى المساحة: التعقيد المكاني.",
+      "reveal_at": "auto",
+      "duration": 8.21
+    }
+  ]
 }

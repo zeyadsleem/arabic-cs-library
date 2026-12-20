@@ -1,106 +1,106 @@
 {
- "id": "hello-algo/chapter_data_structure--index",
- "book": "hello-algo",
- "title": "Data Structures (بنى البيانات)",
- "head_left": "Hello Algo (مرحباً بالخوارزميات)",
- "head_right": "Data Structures (بنى البيانات)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/hello-algo/chapter_data_structure--index.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "hello-algo-data-structure--index-p01",
-   "kicker": "ما بنية البيانات",
-   "kicker_en": "What it is",
-   "title": "تنظيم قبل الخوارزمية",
-   "title_en": "Organization before algorithm",
-   "items": [
-    "طريقة لتنظيم البيانات وتخزينها",
-    "وعليها تنهض الخوارزميات",
-    "والفصل يمهّد لها قبل صفحاتها"
-   ],
-   "narration": "بنية البيانات طريقة لتنظيم البيانات وتخزينها، وعليها تنهض الخوارزميات. وهذا الفصل يمهّد لها قبل أن تُخصَّص لكل بنية صفحاتها: يبدأ بالتصنيف، ثم بأنواع البيانات الأساسية، وينتهي بترميز الأعداد والمحارف.",
-   "duration": 21.69,
-   "reveal_at": "auto"
+  "id": "hello-algo/chapter_data_structure--index",
+  "book": "hello-algo",
+  "title": "Data Structures (بنى البيانات)",
+  "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+  "head_right": "Data Structures (بنى البيانات)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-data-structure--index-p02",
-   "kicker": "بُعدا التصنيف",
-   "kicker_en": "Two dimensions",
-   "title": "منطقية وفيزيائية",
-   "title_en": "Logical and physical",
-   "items": [
-    "المنطقية تصف العلاقات بين العناصر",
-    "والفيزيائية تصف طريقة التخزين",
-    "وكل بنية تُنفَّذ بالمصفوفات أو القوائم"
-   ],
-   "narration": "تُصنَّف بنى البيانات الشائعة، من المصفوفات والقوائم المترابطة إلى المكدسات والطوابير وجداول التجزئة والأشجار والكومة والرسوم البيانية، من بُعدين: البنية المنطقية والبنية الفيزيائية. فالمنطقية تصف العلاقات بين عناصر البيانات، وهي خطية أو شجرية أو شبكية، والفيزيائية تصف طريقة التخزين في ذاكرة الحاسوب، وهي تخزين في مساحة متجاورة أو في مساحة متفرّقة.",
-   "duration": 38.12,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "hello-algo-data-structure--index-p03",
-   "kicker": "البنية المنطقية",
-   "kicker_en": "Logical structure",
-   "title": "ثلاثة أشكال للعلاقة",
-   "title_en": "Three shapes of relation",
-   "items": [
-    "المصفوفات والقوائم علاقة خطية",
-    "والأشجار علاقة أب وسليل",
-    "والرسوم البيانية علاقة شبكية"
-   ],
-   "narration": "البنية المنطقية هي العلاقات بين عناصر البيانات. ففي المصفوفات والقوائم المترابطة تُرتَّب البيانات بترتيب معيّن يعبّر عن علاقات خطية، وفي الأشجار تُرتَّب هرميًّا من الأعلى إلى الأسفل بما يعكس علاقة بين الأب والسليل، أما الرسوم البيانية فتتكوّن من عقد وأضلاع تعكس علاقات شبكية معقّدة. وهذه العلاقات هي ما يحدّد أي الخوارزميات تلائم البنية.",
-   "duration": 35.16,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/hello-algo/chapter_data_structure--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-data-structure--index-p04",
-   "kicker": "البنية الفيزيائية",
-   "kicker_en": "Physical structure",
-   "title": "متجاورة أم متناثرة",
-   "title_en": "Contiguous or dispersed",
-   "items": [
-    "مصفوفات في مساحة متجاورة",
-    "وقوائم مترابطة في مساحة متناثرة",
-    "وكل بنية مزيج منهما"
-   ],
-   "narration": "البنية الفيزيائية هي طريقة تخزين البيانات في الذاكرة، وتنقسم إلى تخزين في مساحة متجاورة، وهو حال المصفوفات، وتخزين في مساحة متناثرة، وهو حال القوائم المترابطة. وعلى المستوى المنخفض تحدّد هذه البنية كيف تُقرأ البيانات وتُحدَّث وتُدرَج وتُحذف. وكل بنى البيانات تُنفَّذ بالمصفوفات أو بالقوائم المترابطة أو بمزيج منهما، كالمكدسات والطوابير وجداول التجزئة.",
-   "duration": 38.12,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "hello-algo-data-structure--index-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "تصنيف بنى البيانات",
-   "title_en": "Classification of Data Structures",
-   "title_px": 88,
-   "byline": "الفصل الثالث · تصنيف بنى البيانات",
-   "url": "/book/hello-algo/chapter_data_structure/classification_of_data_structure/",
-   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
-   "narration": "في الصفحة التالية نصنّف بنى البيانات بالتفصيل.",
-   "reveal_at": "auto",
-   "duration": 6.1
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hello-algo-data-structure--index-p01",
+      "kicker": "ما بنية البيانات",
+      "kicker_en": "What it is",
+      "title": "تنظيم قبل الخوارزمية",
+      "title_en": "Organization before algorithm",
+      "items": [
+        "طريقة لتنظيم البيانات وتخزينها",
+        "وعليها تنهض الخوارزميات",
+        "والفصل يمهّد لها قبل صفحاتها"
+      ],
+      "narration": "بنية البيانات طريقة لتنظيم البيانات وتخزينها، وعليها تنهض الخوارزميات. وهذا الفصل يمهّد لها قبل أن تُخصَّص لكل بنية صفحاتها: يبدأ بالتصنيف، ثم بأنواع البيانات الأساسية، وينتهي بترميز الأعداد والمحارف.",
+      "duration": 21.69,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-data-structure--index-p02",
+      "kicker": "بُعدا التصنيف",
+      "kicker_en": "Two dimensions",
+      "title": "منطقية وفيزيائية",
+      "title_en": "Logical and physical",
+      "items": [
+        "المنطقية تصف العلاقات بين العناصر",
+        "والفيزيائية تصف طريقة التخزين",
+        "وكل بنية تُنفَّذ بالمصفوفات أو القوائم"
+      ],
+      "narration": "تُصنَّف بنى البيانات الشائعة، من المصفوفات والقوائم المترابطة إلى المكدسات والطوابير وجداول التجزئة والأشجار والكومة والرسوم البيانية، من بُعدين: البنية المنطقية والبنية الفيزيائية. فالمنطقية تصف العلاقات بين عناصر البيانات، وهي خطية أو شجرية أو شبكية، والفيزيائية تصف طريقة التخزين في ذاكرة الحاسوب، وهي تخزين في مساحة متجاورة أو في مساحة متفرّقة.",
+      "duration": 38.12,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-data-structure--index-p03",
+      "kicker": "البنية المنطقية",
+      "kicker_en": "Logical structure",
+      "title": "ثلاثة أشكال للعلاقة",
+      "title_en": "Three shapes of relation",
+      "items": [
+        "المصفوفات والقوائم علاقة خطية",
+        "والأشجار علاقة أب وسليل",
+        "والرسوم البيانية علاقة شبكية"
+      ],
+      "narration": "البنية المنطقية هي العلاقات بين عناصر البيانات. ففي المصفوفات والقوائم المترابطة تُرتَّب البيانات بترتيب معيّن يعبّر عن علاقات خطية، وفي الأشجار تُرتَّب هرميًّا من الأعلى إلى الأسفل بما يعكس علاقة بين الأب والسليل، أما الرسوم البيانية فتتكوّن من عقد وأضلاع تعكس علاقات شبكية معقّدة. وهذه العلاقات هي ما يحدّد أي الخوارزميات تلائم البنية.",
+      "duration": 35.16,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-data-structure--index-p04",
+      "kicker": "البنية الفيزيائية",
+      "kicker_en": "Physical structure",
+      "title": "متجاورة أم متناثرة",
+      "title_en": "Contiguous or dispersed",
+      "items": [
+        "مصفوفات في مساحة متجاورة",
+        "وقوائم مترابطة في مساحة متناثرة",
+        "وكل بنية مزيج منهما"
+      ],
+      "narration": "البنية الفيزيائية هي طريقة تخزين البيانات في الذاكرة، وتنقسم إلى تخزين في مساحة متجاورة، وهو حال المصفوفات، وتخزين في مساحة متناثرة، وهو حال القوائم المترابطة. وعلى المستوى المنخفض تحدّد هذه البنية كيف تُقرأ البيانات وتُحدَّث وتُدرَج وتُحذف. وكل بنى البيانات تُنفَّذ بالمصفوفات أو بالقوائم المترابطة أو بمزيج منهما، كالمكدسات والطوابير وجداول التجزئة.",
+      "duration": 38.12,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "hello-algo-data-structure--index-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تصنيف بنى البيانات",
+      "title_en": "Classification of Data Structures",
+      "title_px": 88,
+      "byline": "الفصل الثالث · تصنيف بنى البيانات",
+      "url": "/book/hello-algo/chapter_data_structure/classification_of_data_structure/",
+      "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+      "narration": "في الصفحة التالية نصنّف بنى البيانات بالتفصيل.",
+      "reveal_at": "auto",
+      "duration": 6.1
+    }
+  ]
 }

@@ -1,106 +1,106 @@
 {
- "id": "hello-algo/chapter_stack_and_queue--stack",
- "book": "hello-algo",
- "title": "Stack (المكدس)",
- "head_left": "Hello Algo (مرحباً بالخوارزميات)",
- "head_right": "Stacks and Queues (المكدسات والطوابير)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/hello-algo/chapter_stack_and_queue--stack.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "hello-algo-stack-and-queue--stack-p01",
-   "kicker": "المبدأ",
-   "kicker_en": "The rule",
-   "title": "قمة وقاع",
-   "title_en": "Top and bottom",
-   "items": [
-    "آخر ما يدخل يخرج أولًا",
-    "والإضافة إلى القمة دفع",
-    "والإزالة من القمة سحب"
-   ],
-   "narration": "المكدس بنية خطية تتبع مبدأ آخر ما يدخل يخرج أولًا. وأعلى عناصره قمة وأدناها قاع، وإضافة عنصر إلى القمة تسمى دفعًا، وإزالة العنصر العلوي تسمى سحبًا. وهذا القيد هو ما يجعله مفيدًا: لا تستطيع الوصول إلى ما في القاع إلا بعد رفع ما فوقه.",
-   "duration": 31.21,
-   "reveal_at": "auto"
+  "id": "hello-algo/chapter_stack_and_queue--stack",
+  "book": "hello-algo",
+  "title": "Stack (المكدس)",
+  "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+  "head_right": "Stacks and Queues (المكدسات والطوابير)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-stack-and-queue--stack-p02",
-   "kicker": "بنية مقيّدة",
-   "kicker_en": "A restricted structure",
-   "title": "مصفوفة بحجب",
-   "title_en": "An array with a lid",
-   "items": [
-    "المصفوفة والقائمة تسمحان بكل موضع",
-    "والمكدس يسمح بالقمة وحدها",
-    "فهو مصفوفة أو قائمة مقيّدة"
-   ],
-   "narration": "لأن المصفوفة والقائمة تسمحان بالإضافة والإزالة في أي موضع، يمكن النظر إلى المكدس على أنه مصفوفة أو قائمة مترابطة مقيّدة: نحجب بعض عملياتها حتى يتوافق منطقها الخارجي مع خصائص المكدس. وفي التنفيذ بالقائمة نعتبر العقدة الرأسية قمة المكدس، فالدفع إدراج عند الرأس، والسحب إزالة العقدة الرأسية، وكلاهما بتعقيد ثابت.",
-   "duration": 30.8,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "hello-algo-stack-and-queue--stack-p03",
-   "kicker": "التنفيذ بالمصفوفة",
-   "kicker_en": "The array implementation",
-   "title": "نهاية المصفوفة قمة",
-   "title_en": "The end is the top",
-   "items": [
-    "الدفع والسحب عند النهاية",
-    "وكلاهما في زمن ثابت",
-    "والمصفوفة الديناميكية تكفي للتوسيع"
-   ],
-   "narration": "في التنفيذ بالمصفوفة نعتبر نهاية المصفوفة قمة المكدس، فتقابل عمليتا الدفع والسحب إضافة عنصر عند النهاية وحذفه منها، وكلتاهما بتعقيد زمني ثابت. ولأن العناصر المدفوعة قد تزداد باستمرار، تُستعمل مصفوفة ديناميكية تُغني عن معالجة التوسيع بأنفسنا.",
-   "duration": 25.2,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/hello-algo/chapter_stack_and_queue--stack.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-stack-and-queue--stack-p04",
-   "kicker": "الكفاءة",
-   "kicker_en": "The efficiency",
-   "title": "متوسط أعلى وأداء أثبت",
-   "title_en": "Better average, steadier list",
-   "items": [
-    "المصفوفة أسرع لكنها تتوسّع أحيانًا",
-    "والقائمة أثبت أداءً وأثقل عقدةً",
-    "والمساحة لا تُحسم بسهولة"
-   ],
-   "narration": "في التنفيذ بالمصفوفة تقع عمليتا الدفع والسحب في ذاكرة متجاورة، فمحلية الكاش جيدة والكفاءة أعلى، لكن إن تجاوز الدفع السعة فُعّلت التوسعة وصار تعقيد ذلك الدفع خطيًّا، وهي حالة نادرة فيبقى المتوسط أعلى. وفي التنفيذ بالقائمة لا مشكلة توسعة، لكن كل دفع يهيّئ عقدة ويعدّل مؤشرات، فالأداء أكثر استقرارًا وأقلّ كفاءة في اللحظة. وفي المساحة قد تهدر المصفوفة بسعتها الزائدة، وتشغل عقد القائمة مؤشرات إضافية، فلا جزم لأيّهما أكفأ دون تحليل الحالة.",
-   "duration": 47.16,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "hello-algo-stack-and-queue--stack-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "الطابور",
-   "title_en": "Queue",
-   "title_px": 88,
-   "byline": "الفصل الخامس · الطابور",
-   "url": "/book/hello-algo/chapter_stack_and_queue/queue/",
-   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
-   "narration": "في الصفحة التالية الطابور، وهو المبدأ المعاكس.",
-   "reveal_at": "auto",
-   "duration": 6.98
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hello-algo-stack-and-queue--stack-p01",
+      "kicker": "المبدأ",
+      "kicker_en": "The rule",
+      "title": "قمة وقاع",
+      "title_en": "Top and bottom",
+      "items": [
+        "آخر ما يدخل يخرج أولًا",
+        "والإضافة إلى القمة دفع",
+        "والإزالة من القمة سحب"
+      ],
+      "narration": "المكدس بنية خطية تتبع مبدأ آخر ما يدخل يخرج أولًا. وأعلى عناصره قمة وأدناها قاع، وإضافة عنصر إلى القمة تسمى دفعًا، وإزالة العنصر العلوي تسمى سحبًا. وهذا القيد هو ما يجعله مفيدًا: لا تستطيع الوصول إلى ما في القاع إلا بعد رفع ما فوقه.",
+      "duration": 31.21,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-stack-and-queue--stack-p02",
+      "kicker": "بنية مقيّدة",
+      "kicker_en": "A restricted structure",
+      "title": "مصفوفة بحجب",
+      "title_en": "An array with a lid",
+      "items": [
+        "المصفوفة والقائمة تسمحان بكل موضع",
+        "والمكدس يسمح بالقمة وحدها",
+        "فهو مصفوفة أو قائمة مقيّدة"
+      ],
+      "narration": "لأن المصفوفة والقائمة تسمحان بالإضافة والإزالة في أي موضع، يمكن النظر إلى المكدس على أنه مصفوفة أو قائمة مترابطة مقيّدة: نحجب بعض عملياتها حتى يتوافق منطقها الخارجي مع خصائص المكدس. وفي التنفيذ بالقائمة نعتبر العقدة الرأسية قمة المكدس، فالدفع إدراج عند الرأس، والسحب إزالة العقدة الرأسية، وكلاهما بتعقيد ثابت.",
+      "duration": 30.8,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-stack-and-queue--stack-p03",
+      "kicker": "التنفيذ بالمصفوفة",
+      "kicker_en": "The array implementation",
+      "title": "نهاية المصفوفة قمة",
+      "title_en": "The end is the top",
+      "items": [
+        "الدفع والسحب عند النهاية",
+        "وكلاهما في زمن ثابت",
+        "والمصفوفة الديناميكية تكفي للتوسيع"
+      ],
+      "narration": "في التنفيذ بالمصفوفة نعتبر نهاية المصفوفة قمة المكدس، فتقابل عمليتا الدفع والسحب إضافة عنصر عند النهاية وحذفه منها، وكلتاهما بتعقيد زمني ثابت. ولأن العناصر المدفوعة قد تزداد باستمرار، تُستعمل مصفوفة ديناميكية تُغني عن معالجة التوسيع بأنفسنا.",
+      "duration": 25.2,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-stack-and-queue--stack-p04",
+      "kicker": "الكفاءة",
+      "kicker_en": "The efficiency",
+      "title": "متوسط أعلى وأداء أثبت",
+      "title_en": "Better average, steadier list",
+      "items": [
+        "المصفوفة أسرع لكنها تتوسّع أحيانًا",
+        "والقائمة أثبت أداءً وأثقل عقدةً",
+        "والمساحة لا تُحسم بسهولة"
+      ],
+      "narration": "في التنفيذ بالمصفوفة تقع عمليتا الدفع والسحب في ذاكرة متجاورة، فمحلية الكاش جيدة والكفاءة أعلى، لكن إن تجاوز الدفع السعة فُعّلت التوسعة وصار تعقيد ذلك الدفع خطيًّا، وهي حالة نادرة فيبقى المتوسط أعلى. وفي التنفيذ بالقائمة لا مشكلة توسعة، لكن كل دفع يهيّئ عقدة ويعدّل مؤشرات، فالأداء أكثر استقرارًا وأقلّ كفاءة في اللحظة. وفي المساحة قد تهدر المصفوفة بسعتها الزائدة، وتشغل عقد القائمة مؤشرات إضافية، فلا جزم لأيّهما أكفأ دون تحليل الحالة.",
+      "duration": 47.16,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "hello-algo-stack-and-queue--stack-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الطابور",
+      "title_en": "Queue",
+      "title_px": 88,
+      "byline": "الفصل الخامس · الطابور",
+      "url": "/book/hello-algo/chapter_stack_and_queue/queue/",
+      "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+      "narration": "في الصفحة التالية الطابور، وهو المبدأ المعاكس.",
+      "reveal_at": "auto",
+      "duration": 6.98
+    }
+  ]
 }

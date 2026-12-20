@@ -1,106 +1,106 @@
 {
- "id": "hello-algo/chapter_searching--binary_search",
- "book": "hello-algo",
- "title": "Binary Search (البحث الثنائي)",
- "head_left": "Hello Algo (مرحباً بالخوارزميات)",
- "head_right": "Searching (البحث)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/hello-algo/chapter_searching--binary_search.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "hello-algo-searching--binary-search-p01",
-   "kicker": "الفكرة",
-   "kicker_en": "The idea",
-   "title": "ترتيب يسمح بالاستبعاد",
-   "title_en": "Order allows exclusion",
-   "items": [
-    "خوارزمية قائمة على التقسيم والتغلب",
-    "تستفيد من ترتيب البيانات",
-    "فترمي نصف المجال في كل جولة"
-   ],
-   "narration": "البحث الثنائي خوارزمية فعّالة قائمة على استراتيجية التقسيم والتغلب. وهو يستفيد من ترتيب البيانات ليقلّص مجال البحث إلى النصف في كل جولة، حتى يعثر على العنصر المستهدف أو يصبح المجال فارغًا. فإذا لم نجده في مجال فارغ، فقد استبعدنا كل شيء وثبتنا غيابه.",
-   "duration": 23.97,
-   "reveal_at": "auto"
+  "id": "hello-algo/chapter_searching--binary_search",
+  "book": "hello-algo",
+  "title": "Binary Search (البحث الثنائي)",
+  "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+  "head_right": "Searching (البحث)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-searching--binary-search-p02",
-   "kicker": "الخطوات",
-   "kicker_en": "The steps",
-   "title": "مؤشران ومنتصف",
-   "title_en": "Two pointers and a middle",
-   "items": [
-    "المؤشران إلى أول المصفوفة وآخرها",
-    "والمنتصف يُحسب منهما",
-    "وثلاث حالات بعد المقارنة"
-   ],
-   "narration": "نُهيّئ مؤشرين، أحدهما إلى أول عنصر والآخر إلى آخره، فيمثّلان مجال البحث، والأقواس المربعة تعني مجالًا مغلقًا يشمل طرفيه. ثم في كل جولة نحسب فهرس المنتصف ونقارن قيمته بالهدف: فإن كانت أصغر فالهدف في النصف الأيمن فنحرّك المؤشر الأيسر إلى ما بعد المنتصف، وإن كانت أكبر فالهدف في النصف الأيسر فنحرّك الأيمن إلى ما قبله، وإن تساوتا فقد وجدناه. وإذا أصبح المجال فارغًا فالهدف غير موجود.",
-   "duration": 40.52,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "hello-algo-searching--binary-search-p03",
-   "kicker": "تمثيل المجال",
-   "kicker_en": "Representing the interval",
-   "title": "مغلق أم نصف مفتوح",
-   "title_en": "Closed or half-open",
-   "items": [
-    "مجال مغلق يشمل الطرفين",
-    "ومجال مغلق يسارًا مفتوح يمينًا",
-    "والمغلق أقل خطأً"
-   ],
-   "narration": "للمجال تمثيلان: مغلق يشمل الطرفين، ومغلق من اليسار مفتوح من اليمين يشمل الأيسر دون الأيمن. ويختلف التمثيلان في تهيئة المؤشرين وشرط الحلقة وطريقة تقليص المجال. لكن الحدين في التمثيل المغلق مغلقان كلاهما، فتصير عمليتا التقليص متماثلتين، وهذا يجعل الأخطاء أقل احتمالًا، ولهذا يُوصى عمومًا بالمجال المغلق.",
-   "duration": 32.0,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/hello-algo/chapter_searching--binary_search.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-searching--binary-search-p04",
-   "kicker": "المزايا والحدود",
-   "kicker_en": "Strengths and limits",
-   "title": "لوغاريتم لا خطّي",
-   "title_en": "Logarithm, not linear",
-   "items": [
-    "مليون عنصر تُبحث في عشرين خطوة",
-    "ولا يطلب مساحة إضافية",
-    "لكنه يطلب ترتيبًا ومصفوفة"
-   ],
-   "narration": "للنظر في المزايا: مع حجم بيانات كبير يحمل التعقيد اللوغاريتمي ميزة واضحة، فمليون عنصر تطلب في البحث الخطي مليون تكرار، وفي الثنائي عشرين تكرارًا فقط، ولا يطلب مساحة إضافية بخلاف البحث بالتجزئة. أما حدوده: لا ينطبق إلا على البيانات المرتّبة، فإن كانت غير مرتّبة فالترتيب لأجله يعكس النتيجة، لأن الترتيب لوغاريتمي خطي وهو أعلى من البحث الخطي والثنائي معًا؛ ولا ينطبق إلا على المصفوفة، لأن الوصول القافز غير فعّال في القائمة المترابطة؛ ومع الأحجام الصغيرة يكون البحث الخطي أسرع، لأن كل جولة فيه مقارنة واحدة، أما الثنائي فيطلب جمعًا وقسمة ومقارنات.",
-   "duration": 53.6,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "hello-algo-searching--binary-search-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "نقطة الإدراج في البحث الثنائي",
-   "title_en": "Binary Search Insertion Point",
-   "title_px": 88,
-   "byline": "الفصل العاشر · نقطة الإدراج في البحث الثنائي",
-   "url": "/book/hello-algo/chapter_searching/binary_search_insertion/",
-   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
-   "narration": "في الصفحة التالية صورة أخرى للمسألة: نقطة الإدراج.",
-   "reveal_at": "auto",
-   "duration": 6.98
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hello-algo-searching--binary-search-p01",
+      "kicker": "الفكرة",
+      "kicker_en": "The idea",
+      "title": "ترتيب يسمح بالاستبعاد",
+      "title_en": "Order allows exclusion",
+      "items": [
+        "خوارزمية قائمة على التقسيم والتغلب",
+        "تستفيد من ترتيب البيانات",
+        "فترمي نصف المجال في كل جولة"
+      ],
+      "narration": "البحث الثنائي خوارزمية فعّالة قائمة على استراتيجية التقسيم والتغلب. وهو يستفيد من ترتيب البيانات ليقلّص مجال البحث إلى النصف في كل جولة، حتى يعثر على العنصر المستهدف أو يصبح المجال فارغًا. فإذا لم نجده في مجال فارغ، فقد استبعدنا كل شيء وثبتنا غيابه.",
+      "duration": 23.97,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-searching--binary-search-p02",
+      "kicker": "الخطوات",
+      "kicker_en": "The steps",
+      "title": "مؤشران ومنتصف",
+      "title_en": "Two pointers and a middle",
+      "items": [
+        "المؤشران إلى أول المصفوفة وآخرها",
+        "والمنتصف يُحسب منهما",
+        "وثلاث حالات بعد المقارنة"
+      ],
+      "narration": "نُهيّئ مؤشرين، أحدهما إلى أول عنصر والآخر إلى آخره، فيمثّلان مجال البحث، والأقواس المربعة تعني مجالًا مغلقًا يشمل طرفيه. ثم في كل جولة نحسب فهرس المنتصف ونقارن قيمته بالهدف: فإن كانت أصغر فالهدف في النصف الأيمن فنحرّك المؤشر الأيسر إلى ما بعد المنتصف، وإن كانت أكبر فالهدف في النصف الأيسر فنحرّك الأيمن إلى ما قبله، وإن تساوتا فقد وجدناه. وإذا أصبح المجال فارغًا فالهدف غير موجود.",
+      "duration": 40.52,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-searching--binary-search-p03",
+      "kicker": "تمثيل المجال",
+      "kicker_en": "Representing the interval",
+      "title": "مغلق أم نصف مفتوح",
+      "title_en": "Closed or half-open",
+      "items": [
+        "مجال مغلق يشمل الطرفين",
+        "ومجال مغلق يسارًا مفتوح يمينًا",
+        "والمغلق أقل خطأً"
+      ],
+      "narration": "للمجال تمثيلان: مغلق يشمل الطرفين، ومغلق من اليسار مفتوح من اليمين يشمل الأيسر دون الأيمن. ويختلف التمثيلان في تهيئة المؤشرين وشرط الحلقة وطريقة تقليص المجال. لكن الحدين في التمثيل المغلق مغلقان كلاهما، فتصير عمليتا التقليص متماثلتين، وهذا يجعل الأخطاء أقل احتمالًا، ولهذا يُوصى عمومًا بالمجال المغلق.",
+      "duration": 32.0,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-searching--binary-search-p04",
+      "kicker": "المزايا والحدود",
+      "kicker_en": "Strengths and limits",
+      "title": "لوغاريتم لا خطّي",
+      "title_en": "Logarithm, not linear",
+      "items": [
+        "مليون عنصر تُبحث في عشرين خطوة",
+        "ولا يطلب مساحة إضافية",
+        "لكنه يطلب ترتيبًا ومصفوفة"
+      ],
+      "narration": "للنظر في المزايا: مع حجم بيانات كبير يحمل التعقيد اللوغاريتمي ميزة واضحة، فمليون عنصر تطلب في البحث الخطي مليون تكرار، وفي الثنائي عشرين تكرارًا فقط، ولا يطلب مساحة إضافية بخلاف البحث بالتجزئة. أما حدوده: لا ينطبق إلا على البيانات المرتّبة، فإن كانت غير مرتّبة فالترتيب لأجله يعكس النتيجة، لأن الترتيب لوغاريتمي خطي وهو أعلى من البحث الخطي والثنائي معًا؛ ولا ينطبق إلا على المصفوفة، لأن الوصول القافز غير فعّال في القائمة المترابطة؛ ومع الأحجام الصغيرة يكون البحث الخطي أسرع، لأن كل جولة فيه مقارنة واحدة، أما الثنائي فيطلب جمعًا وقسمة ومقارنات.",
+      "duration": 53.6,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "hello-algo-searching--binary-search-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "نقطة الإدراج في البحث الثنائي",
+      "title_en": "Binary Search Insertion Point",
+      "title_px": 88,
+      "byline": "الفصل العاشر · نقطة الإدراج في البحث الثنائي",
+      "url": "/book/hello-algo/chapter_searching/binary_search_insertion/",
+      "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+      "narration": "في الصفحة التالية صورة أخرى للمسألة: نقطة الإدراج.",
+      "reveal_at": "auto",
+      "duration": 6.98
+    }
+  ]
 }

@@ -1,106 +1,106 @@
 {
- "id": "hello-algo/chapter_graph--summary",
- "book": "hello-algo",
- "title": "Summary (ملخص)",
- "head_left": "Hello Algo (مرحباً بالخوارزميات)",
- "head_right": "Graph (الرسم البياني)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/hello-algo/chapter_graph--summary.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "hello-algo-graph--summary-p01",
-   "kicker": "البنية",
-   "kicker_en": "The structure",
-   "title": "أعمّ العلاقات",
-   "title_en": "The most general relation",
-   "items": [
-    "رؤوس وأضلاع",
-    "موجّهة أو غير موجّهة",
-    "ومتصلة أو غير متصلة أو موزونة"
-   ],
-   "narration": "خلاصة الفصل: تتكوّن الرسوم البيانية من رؤوس وأضلاع، ويمكن تمثيلها بمجموعة رؤوس ومجموعة أضلاع. وبالمقارنة بالعلاقات الخطية في القوائم والعلاقات التقسيمية في الأشجار، تمتاز العلاقات الشبكية بمرونة أكبر ومن ثم فهي أكثر تعقيدًا. وفي الموجّهة تكون للأضلاع اتجاهات، وفي المتصلة يمكن الوصول إلى أي رأس من أي رأس آخر، وفي الموزونة يحمل كل ضلع وزنًا.",
-   "duration": 34.4,
-   "reveal_at": "auto"
+  "id": "hello-algo/chapter_graph--summary",
+  "book": "hello-algo",
+  "title": "Summary (ملخص)",
+  "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+  "head_right": "Graph (الرسم البياني)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-graph--summary-p02",
-   "kicker": "التمثيلان",
-   "kicker_en": "The two representations",
-   "title": "مساحة وزمن",
-   "title_en": "Space and time",
-   "items": [
-    "المصفوفة سريعة وثقيلة المساحة",
-    "والقائمة خفيفة وبحثها أبطأ",
-    "والقوائم الطويلة تُحسَّن بشجرة أو جدول"
-   ],
-   "narration": "مصفوفة التجاور تستخدم مصفوفة يمثّل كل صف فيها رأسًا وتمثّل عناصرها الأضلاع، وهي عالية الكفاءة في الإضافة والحذف والبحث والتعديل لكنها تستهلك مساحة كبيرة. وقائمة التجاور تستخدم عدة قوائم مترابطة، فتستهلك مساحة أقل لكن البحث فيها أقل كفاءة لأنه يطلب اجتيازًا. وإذا طالت القوائم حُوّلت إلى أشجار حمراء سوداء أو جداول تجزئة فتحسّن البحث. فالمصفوفة مقايضة مساحة بالزمن، والقائمة مقايضة زمن بالمساحة.",
-   "duration": 38.8,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "hello-algo-graph--summary-p03",
-   "kicker": "الاجتياز",
-   "kicker_en": "Traversal",
-   "title": "عرض و عمق",
-   "title_en": "Breadth and depth",
-   "items": [
-    "العرض من القريب إلى البعيد بطابور",
-    "والعمق إلى أقصى مدى بالتعاود",
-    "والشجرة حالة خاصة من الرسم"
-   ],
-   "narration": "الأشجار حالة خاصة من الرسوم البيانية، واجتياز الأشجار حالة خاصة من اجتيازها. والبحث بالعرض يفيد من القريب إلى البعيد ويتوسّع طبقةً طبقة، ويُنفَّذ عادةً بطابور. والبحث بالعمق يسلك مسارًا إلى أقصى عمق ممكن ويعود عند تعذّر المضي أبعد، ويُنفَّذ عادةً بالتعاود. وفي الحالتين تُسجَّل الرؤوس المزارة في مجموعة تجزئة.",
-   "duration": 30.6,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/hello-algo/chapter_graph--summary.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-graph--summary-p04",
-   "kicker": "سؤال وجواب",
-   "kicker_en": "Question and answer",
-   "title": "المسار والانقطاع",
-   "title_en": "Path and disconnection",
-   "items": [
-    "المسار متتالية أضلاع لا رؤوس",
-    "وقد تربط رأسين عدة أضلاع",
-    "وغير المتصل يطلب نقاط انطلاق عدة"
-   ],
-   "narration": "من أسئلة الفصل: هل المسار متتالية رؤوس أم متتالية أضلاع؟ المسار متتالية أضلاع تربط متتالية رؤوس، والسبب أن رأسين قد تربطهما عدة أضلاع، فيقابل كل ضلع مسارًا. وفي رسم غير متصل يتعذّر الوصول إلى رأس واحد على الأقل من رأس معيّن، ولاجتيازه كله تحتاج إلى عدة نقاط انطلاق تغطّي جميع المكوّنات المتصلة.",
-   "duration": 32.5,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "hello-algo-graph--summary-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "البحث",
-   "title_en": "Searching",
-   "title_px": 88,
-   "byline": "الفصل العاشر · البحث",
-   "url": "/book/hello-algo/chapter_searching/index/",
-   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
-   "narration": "في الصفحة التالية نبدأ الفصل العاشر: البحث.",
-   "reveal_at": "auto",
-   "duration": 6.27
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hello-algo-graph--summary-p01",
+      "kicker": "البنية",
+      "kicker_en": "The structure",
+      "title": "أعمّ العلاقات",
+      "title_en": "The most general relation",
+      "items": [
+        "رؤوس وأضلاع",
+        "موجّهة أو غير موجّهة",
+        "ومتصلة أو غير متصلة أو موزونة"
+      ],
+      "narration": "خلاصة الفصل: تتكوّن الرسوم البيانية من رؤوس وأضلاع، ويمكن تمثيلها بمجموعة رؤوس ومجموعة أضلاع. وبالمقارنة بالعلاقات الخطية في القوائم والعلاقات التقسيمية في الأشجار، تمتاز العلاقات الشبكية بمرونة أكبر ومن ثم فهي أكثر تعقيدًا. وفي الموجّهة تكون للأضلاع اتجاهات، وفي المتصلة يمكن الوصول إلى أي رأس من أي رأس آخر، وفي الموزونة يحمل كل ضلع وزنًا.",
+      "duration": 34.4,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-graph--summary-p02",
+      "kicker": "التمثيلان",
+      "kicker_en": "The two representations",
+      "title": "مساحة وزمن",
+      "title_en": "Space and time",
+      "items": [
+        "المصفوفة سريعة وثقيلة المساحة",
+        "والقائمة خفيفة وبحثها أبطأ",
+        "والقوائم الطويلة تُحسَّن بشجرة أو جدول"
+      ],
+      "narration": "مصفوفة التجاور تستخدم مصفوفة يمثّل كل صف فيها رأسًا وتمثّل عناصرها الأضلاع، وهي عالية الكفاءة في الإضافة والحذف والبحث والتعديل لكنها تستهلك مساحة كبيرة. وقائمة التجاور تستخدم عدة قوائم مترابطة، فتستهلك مساحة أقل لكن البحث فيها أقل كفاءة لأنه يطلب اجتيازًا. وإذا طالت القوائم حُوّلت إلى أشجار حمراء سوداء أو جداول تجزئة فتحسّن البحث. فالمصفوفة مقايضة مساحة بالزمن، والقائمة مقايضة زمن بالمساحة.",
+      "duration": 38.8,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-graph--summary-p03",
+      "kicker": "الاجتياز",
+      "kicker_en": "Traversal",
+      "title": "عرض و عمق",
+      "title_en": "Breadth and depth",
+      "items": [
+        "العرض من القريب إلى البعيد بطابور",
+        "والعمق إلى أقصى مدى بالتعاود",
+        "والشجرة حالة خاصة من الرسم"
+      ],
+      "narration": "الأشجار حالة خاصة من الرسوم البيانية، واجتياز الأشجار حالة خاصة من اجتيازها. والبحث بالعرض يفيد من القريب إلى البعيد ويتوسّع طبقةً طبقة، ويُنفَّذ عادةً بطابور. والبحث بالعمق يسلك مسارًا إلى أقصى عمق ممكن ويعود عند تعذّر المضي أبعد، ويُنفَّذ عادةً بالتعاود. وفي الحالتين تُسجَّل الرؤوس المزارة في مجموعة تجزئة.",
+      "duration": 30.6,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-graph--summary-p04",
+      "kicker": "سؤال وجواب",
+      "kicker_en": "Question and answer",
+      "title": "المسار والانقطاع",
+      "title_en": "Path and disconnection",
+      "items": [
+        "المسار متتالية أضلاع لا رؤوس",
+        "وقد تربط رأسين عدة أضلاع",
+        "وغير المتصل يطلب نقاط انطلاق عدة"
+      ],
+      "narration": "من أسئلة الفصل: هل المسار متتالية رؤوس أم متتالية أضلاع؟ المسار متتالية أضلاع تربط متتالية رؤوس، والسبب أن رأسين قد تربطهما عدة أضلاع، فيقابل كل ضلع مسارًا. وفي رسم غير متصل يتعذّر الوصول إلى رأس واحد على الأقل من رأس معيّن، ولاجتيازه كله تحتاج إلى عدة نقاط انطلاق تغطّي جميع المكوّنات المتصلة.",
+      "duration": 32.5,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "hello-algo-graph--summary-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "البحث",
+      "title_en": "Searching",
+      "title_px": 88,
+      "byline": "الفصل العاشر · البحث",
+      "url": "/book/hello-algo/chapter_searching/index/",
+      "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+      "narration": "في الصفحة التالية نبدأ الفصل العاشر: البحث.",
+      "reveal_at": "auto",
+      "duration": 6.27
+    }
+  ]
 }

@@ -1,106 +1,106 @@
 {
- "id": "hello-algo/chapter_sorting--sorting_algorithm",
- "book": "hello-algo",
- "title": "Sorting Algorithm (خوارزمية الترتيب)",
- "head_left": "Hello Algo (مرحباً بالخوارزميات)",
- "head_right": "Sorting (الترتيب)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/hello-algo/chapter_sorting--sorting_algorithm.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "hello-algo-sorting--sorting-algorithm-p01",
-   "kicker": "التعريف",
-   "kicker_en": "The definition",
-   "title": "أيّ ترتيب تريد",
-   "title_en": "Whichever order you choose",
-   "items": [
-    "ترتيب وفق قاعدة محدّدة",
-    "أعداد أو محارف أو سلاسل",
-    "والقاعدة قد تكون عددية أو مخصّصة"
-   ],
-   "narration": "خوارزمية الترتيب ترتّب مجموعة من البيانات وفق ترتيب محدّد، ولها تطبيقات واسعة لأن البيانات المرتّبة تُبحث وتُحلَّل وتُعالَج بكفاءة أعلى. والبيانات قد تكون أعدادًا صحيحة أو عشرية أو محارف أو سلاسل نصية، ويمكن تحديد قاعدة الترتيب حسب الحاجة: عددي أو ترتيب المحارف أو قاعدة مخصّصة.",
-   "duration": 28.1,
-   "reveal_at": "auto"
+  "id": "hello-algo/chapter_sorting--sorting_algorithm",
+  "book": "hello-algo",
+  "title": "Sorting Algorithm (خوارزمية الترتيب)",
+  "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+  "head_right": "Sorting (الترتيب)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-sorting--sorting-algorithm-p02",
-   "kicker": "الكفاءة",
-   "kicker_en": "Efficiency",
-   "title": "زمن أقل وعمليات أقل",
-   "title_en": "Less time, fewer operations",
-   "items": [
-    "تعقيد زمني منخفض",
-    "وعدد أقل من العمليات",
-    "ويكبر الفرق مع البيانات الكبيرة"
-   ],
-   "narration": "أول أبعاد التقييم كفاءة التنفيذ: نريد تعقيدًا زمنيًّا منخفضًا قدر الإمكان، مع عدد إجمالي أقل من العمليات، أي معامل ثابت أصغر. وبالنسبة إلى أحجام البيانات الكبيرة تكتسب كفاءة التنفيذ أهمية خاصة، لأن الفرق بين تعقيد وتعقيد يظهر حين يكبر الإدخال.",
-   "duration": 25.0,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "hello-algo-sorting--sorting-algorithm-p03",
-   "kicker": "المكان والاستقرار",
-   "kicker_en": "Place and stability",
-   "title": "بلا مصفوفة مساعدة",
-   "title_en": "Without a spare array",
-   "items": [
-    "الترتيب في المكان يعمل على المصفوفة نفسها",
-    "والمستقر يحفظ ترتيب المتساويات",
-    "والاستقرار شرط للترتيب متعدد المستويات"
-   ],
-   "narration": "البعد الثاني الترتيب في المكان: أن يُنجز الترتيب بالعمل مباشرة على المصفوفة الأصلية دون مصفوفات مساعدة، فيوفّر الذاكرة وتقلّ عمليات نقل البيانات. والبعد الثالث الاستقرار: أن يبقى الترتيب النسبي للعناصر المتساوية كما كان. والاستقرار شرط ضروري للترتيب متعدد المستويات، كجدول طلاب نرتّبه بالاسم ثم بالعمر: فإن لم يكن الترتيب مستقرًّا ضاع ترتيب الأسماء.",
-   "duration": 33.1,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/hello-algo/chapter_sorting--sorting_algorithm.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-sorting--sorting-algorithm-p04",
-   "kicker": "التكيّف والعمومية",
-   "kicker_en": "Adaptivity and reach",
-   "title": "ثلاثة أبعاد أخرى",
-   "title_en": "Three more dimensions",
-   "items": [
-    "التكيّفي يستفيد من ترتيب قائم",
-    "وغير المقارن أسرع لكنه أقل عمومية",
-    "فلا خوارزمية تجمع كل الخصائص"
-   ],
-   "narration": "البعد الرابع القدرة على التكيّف: أن تستفيد الخوارزمية من ترتيب قائم في البيانات فتقوم بعمل أقل. والخامس هل الترتيب قائم على المقارنة أو لا: المقارن يحدّد الترتيب بمقارنة العناصر وحدّه الأدنى لوغاريتمي خطي، وغير المقارن قد يبلغ زمنًا خطيًّا لكن عموميته محدودة. فالمطلوب خوارزمية سريعة وفي المكان ومستقرة وتكيّفية وعامة، ولم تُكتشف بعد خوارزمية تجمعها.",
-   "duration": 34.4,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "hello-algo-sorting--sorting-algorithm-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "ترتيب الاختيار",
-   "title_en": "Selection Sort",
-   "title_px": 88,
-   "byline": "الفصل الحادي عشر · ترتيب الاختيار",
-   "url": "/book/hello-algo/chapter_sorting/selection_sort/",
-   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
-   "narration": "في الصفحة التالية أبسط الخوارزميات: ترتيب الاختيار.",
-   "reveal_at": "auto",
-   "duration": 6.27
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hello-algo-sorting--sorting-algorithm-p01",
+      "kicker": "التعريف",
+      "kicker_en": "The definition",
+      "title": "أيّ ترتيب تريد",
+      "title_en": "Whichever order you choose",
+      "items": [
+        "ترتيب وفق قاعدة محدّدة",
+        "أعداد أو محارف أو سلاسل",
+        "والقاعدة قد تكون عددية أو مخصّصة"
+      ],
+      "narration": "خوارزمية الترتيب ترتّب مجموعة من البيانات وفق ترتيب محدّد، ولها تطبيقات واسعة لأن البيانات المرتّبة تُبحث وتُحلَّل وتُعالَج بكفاءة أعلى. والبيانات قد تكون أعدادًا صحيحة أو عشرية أو محارف أو سلاسل نصية، ويمكن تحديد قاعدة الترتيب حسب الحاجة: عددي أو ترتيب المحارف أو قاعدة مخصّصة.",
+      "duration": 28.1,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-sorting--sorting-algorithm-p02",
+      "kicker": "الكفاءة",
+      "kicker_en": "Efficiency",
+      "title": "زمن أقل وعمليات أقل",
+      "title_en": "Less time, fewer operations",
+      "items": [
+        "تعقيد زمني منخفض",
+        "وعدد أقل من العمليات",
+        "ويكبر الفرق مع البيانات الكبيرة"
+      ],
+      "narration": "أول أبعاد التقييم كفاءة التنفيذ: نريد تعقيدًا زمنيًّا منخفضًا قدر الإمكان، مع عدد إجمالي أقل من العمليات، أي معامل ثابت أصغر. وبالنسبة إلى أحجام البيانات الكبيرة تكتسب كفاءة التنفيذ أهمية خاصة، لأن الفرق بين تعقيد وتعقيد يظهر حين يكبر الإدخال.",
+      "duration": 25.0,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-sorting--sorting-algorithm-p03",
+      "kicker": "المكان والاستقرار",
+      "kicker_en": "Place and stability",
+      "title": "بلا مصفوفة مساعدة",
+      "title_en": "Without a spare array",
+      "items": [
+        "الترتيب في المكان يعمل على المصفوفة نفسها",
+        "والمستقر يحفظ ترتيب المتساويات",
+        "والاستقرار شرط للترتيب متعدد المستويات"
+      ],
+      "narration": "البعد الثاني الترتيب في المكان: أن يُنجز الترتيب بالعمل مباشرة على المصفوفة الأصلية دون مصفوفات مساعدة، فيوفّر الذاكرة وتقلّ عمليات نقل البيانات. والبعد الثالث الاستقرار: أن يبقى الترتيب النسبي للعناصر المتساوية كما كان. والاستقرار شرط ضروري للترتيب متعدد المستويات، كجدول طلاب نرتّبه بالاسم ثم بالعمر: فإن لم يكن الترتيب مستقرًّا ضاع ترتيب الأسماء.",
+      "duration": 33.1,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-sorting--sorting-algorithm-p04",
+      "kicker": "التكيّف والعمومية",
+      "kicker_en": "Adaptivity and reach",
+      "title": "ثلاثة أبعاد أخرى",
+      "title_en": "Three more dimensions",
+      "items": [
+        "التكيّفي يستفيد من ترتيب قائم",
+        "وغير المقارن أسرع لكنه أقل عمومية",
+        "فلا خوارزمية تجمع كل الخصائص"
+      ],
+      "narration": "البعد الرابع القدرة على التكيّف: أن تستفيد الخوارزمية من ترتيب قائم في البيانات فتقوم بعمل أقل. والخامس هل الترتيب قائم على المقارنة أو لا: المقارن يحدّد الترتيب بمقارنة العناصر وحدّه الأدنى لوغاريتمي خطي، وغير المقارن قد يبلغ زمنًا خطيًّا لكن عموميته محدودة. فالمطلوب خوارزمية سريعة وفي المكان ومستقرة وتكيّفية وعامة، ولم تُكتشف بعد خوارزمية تجمعها.",
+      "duration": 34.4,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "hello-algo-sorting--sorting-algorithm-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "ترتيب الاختيار",
+      "title_en": "Selection Sort",
+      "title_px": 88,
+      "byline": "الفصل الحادي عشر · ترتيب الاختيار",
+      "url": "/book/hello-algo/chapter_sorting/selection_sort/",
+      "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+      "narration": "في الصفحة التالية أبسط الخوارزميات: ترتيب الاختيار.",
+      "reveal_at": "auto",
+      "duration": 6.27
+    }
+  ]
 }

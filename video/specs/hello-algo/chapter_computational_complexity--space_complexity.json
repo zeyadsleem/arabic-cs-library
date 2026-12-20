@@ -1,106 +1,106 @@
 {
- "id": "hello-algo/chapter_computational_complexity--space_complexity",
- "book": "hello-algo",
- "title": "Space Complexity (التعقيد المكاني)",
- "head_left": "Hello Algo (مرحباً بالخوارزميات)",
- "head_right": "Complexity Analysis (تحليل التعقيد)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/hello-algo/chapter_computational_complexity--space_complexity.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "hello-algo-computational-complexity--space-complexity-p01",
-   "kicker": "ما الذي يُحسب",
-   "kicker_en": "What is counted",
-   "title": "ثلاث مساحات",
-   "title_en": "Three kinds of space",
-   "items": [
-    "مساحة الإدخال لا تُدرج عادة",
-    "والمؤقتة والإخراج هما الحساب",
-    "ومساحة التعليمات تُتجاهل"
-   ],
-   "narration": "التعقيد المكاني يقيس اتجاه نمو الذاكرة التي تشغلها الخوارزمية مع تزايد البيانات، وهو كالتعقيد الزمني لكن بدل الزمن مساحة. وتشمل الذاكرة المستعملة مساحة الإدخال، والمساحة المؤقتة، ومساحة الإخراج. ولا تُدرج مساحة الإدخال عادةً في الحساب، ويُحسب المؤقت مع الإخراج، أما مساحة التعليمات فيُتجاهل إحصاؤها.",
-   "duration": 26.85,
-   "reveal_at": "auto"
+  "id": "hello-algo/chapter_computational_complexity--space_complexity",
+  "book": "hello-algo",
+  "title": "Space Complexity (التعقيد المكاني)",
+  "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+  "head_right": "Complexity Analysis (تحليل التعقيد)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-computational-complexity--space-complexity-p02",
-   "kicker": "طريقة الحساب",
-   "kicker_en": "How it is computed",
-   "title": "أسوأ حالة فقط",
-   "title_en": "The worst case only",
-   "items": [
-    "نقيس المساحة لا عدد العمليات",
-    "ونهتم بالأسوأ لأن الذاكرة متطلب صارم",
-    "ومصفوفة ثابتة الحجم تبقى ثابتة"
-   ],
-   "narration": "طريقة الحساب تشبه حساب التعقيد الزمني، لكن ما نقيسه هو المساحة. وهنا نهتم بالحالة الأسوأ فقط، لأن الذاكرة متطلب صارم: لا بدّ أن نحجز ما يكفي لكل بيانات الإدخال. ولهذا لا يصير التعقيد خطيًّا بمجرد أن ترى مصفوفة، فمصفوفة بحجم ثابت لا يعتمد على حجم الإدخال تبقى ثابتة وإن كانت كبيرة.",
-   "duration": 29.7,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "hello-algo-computational-complexity--space-complexity-p03",
-   "kicker": "إطارات المكدس",
-   "kicker_en": "Stack frames",
-   "title": "حلقة أم تعاود",
-   "title_en": "A loop or a recursion",
-   "items": [
-    "الحلقة تحرّر الإطار بعد كل نداء",
-    "والتعاود يحتفظ بكل الإطارات",
-    "فتختلف المساحة وإن تساوى الزمن"
-   ],
-   "narration": "في الدوال التعاودية يلزم إحصاء مساحة إطار المكدس. فدالتان قد يكون تعقيدهما الزمني واحدًا ومع ذلك تختلف مساحتهما: حلقة تستدعي دالة بعدد عناصر الإدخال تحرّر إطار كل نداء عند عودته فتبقى مساحتها ثابتة، أما دالة تعاودية فتبقي نسخًا غير عائدة بعدد يساوي العمق فتشغل مساحة خطية.",
-   "duration": 28.93,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/hello-algo/chapter_computational_complexity--space_complexity.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-computational-complexity--space-complexity-p04",
-   "kicker": "المقايضة",
-   "kicker_en": "The trade",
-   "title": "الزمن مقابل المساحة",
-   "title_en": "Time against space",
-   "items": [
-    "نادرًا ما يبلغ الاثنان الحد الأمثل",
-    "وغالبًا يُضحّى بالمساحة لأجل الزمن",
-    "وفي الأنظمة المدمجة يُعكس الأمر"
-   ],
-   "narration": "من الناحية المثالية نريد التعقيدين معًا في المستوى الأمثل، لكن ذلك صعب عمليًّا. فتقليل الزمن يأتي عادةً على حساب زيادة المساحة، والعكس. والتضحية بالمساحة مقابل السرعة هي الاستراتيجية الأشيع، لأن الزمن أثمن في معظم الحالات، كما في فهارس قواعد البيانات التي تشغل مساحة كبيرة لتجيب في زمن لوغاريتمي أو ثابت. أما في الأنظمة المدمجة فالذاكرة ثمينة، فيُختار البحث التسلسلي على حساب سرعة أبطأ.",
-   "duration": 38.04,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "hello-algo-computational-complexity--space-complexity-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "ملخص",
-   "title_en": "Summary",
-   "title_px": 88,
-   "byline": "الفصل الثاني · ملخص",
-   "url": "/book/hello-algo/chapter_computational_complexity/summary/",
-   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
-   "narration": "في الصفحة التالية ملخص الفصل الثاني.",
-   "reveal_at": "auto",
-   "duration": 4.95
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hello-algo-computational-complexity--space-complexity-p01",
+      "kicker": "ما الذي يُحسب",
+      "kicker_en": "What is counted",
+      "title": "ثلاث مساحات",
+      "title_en": "Three kinds of space",
+      "items": [
+        "مساحة الإدخال لا تُدرج عادة",
+        "والمؤقتة والإخراج هما الحساب",
+        "ومساحة التعليمات تُتجاهل"
+      ],
+      "narration": "التعقيد المكاني يقيس اتجاه نمو الذاكرة التي تشغلها الخوارزمية مع تزايد البيانات، وهو كالتعقيد الزمني لكن بدل الزمن مساحة. وتشمل الذاكرة المستعملة مساحة الإدخال، والمساحة المؤقتة، ومساحة الإخراج. ولا تُدرج مساحة الإدخال عادةً في الحساب، ويُحسب المؤقت مع الإخراج، أما مساحة التعليمات فيُتجاهل إحصاؤها.",
+      "duration": 26.85,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-computational-complexity--space-complexity-p02",
+      "kicker": "طريقة الحساب",
+      "kicker_en": "How it is computed",
+      "title": "أسوأ حالة فقط",
+      "title_en": "The worst case only",
+      "items": [
+        "نقيس المساحة لا عدد العمليات",
+        "ونهتم بالأسوأ لأن الذاكرة متطلب صارم",
+        "ومصفوفة ثابتة الحجم تبقى ثابتة"
+      ],
+      "narration": "طريقة الحساب تشبه حساب التعقيد الزمني، لكن ما نقيسه هو المساحة. وهنا نهتم بالحالة الأسوأ فقط، لأن الذاكرة متطلب صارم: لا بدّ أن نحجز ما يكفي لكل بيانات الإدخال. ولهذا لا يصير التعقيد خطيًّا بمجرد أن ترى مصفوفة، فمصفوفة بحجم ثابت لا يعتمد على حجم الإدخال تبقى ثابتة وإن كانت كبيرة.",
+      "duration": 29.7,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-computational-complexity--space-complexity-p03",
+      "kicker": "إطارات المكدس",
+      "kicker_en": "Stack frames",
+      "title": "حلقة أم تعاود",
+      "title_en": "A loop or a recursion",
+      "items": [
+        "الحلقة تحرّر الإطار بعد كل نداء",
+        "والتعاود يحتفظ بكل الإطارات",
+        "فتختلف المساحة وإن تساوى الزمن"
+      ],
+      "narration": "في الدوال التعاودية يلزم إحصاء مساحة إطار المكدس. فدالتان قد يكون تعقيدهما الزمني واحدًا ومع ذلك تختلف مساحتهما: حلقة تستدعي دالة بعدد عناصر الإدخال تحرّر إطار كل نداء عند عودته فتبقى مساحتها ثابتة، أما دالة تعاودية فتبقي نسخًا غير عائدة بعدد يساوي العمق فتشغل مساحة خطية.",
+      "duration": 28.93,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-computational-complexity--space-complexity-p04",
+      "kicker": "المقايضة",
+      "kicker_en": "The trade",
+      "title": "الزمن مقابل المساحة",
+      "title_en": "Time against space",
+      "items": [
+        "نادرًا ما يبلغ الاثنان الحد الأمثل",
+        "وغالبًا يُضحّى بالمساحة لأجل الزمن",
+        "وفي الأنظمة المدمجة يُعكس الأمر"
+      ],
+      "narration": "من الناحية المثالية نريد التعقيدين معًا في المستوى الأمثل، لكن ذلك صعب عمليًّا. فتقليل الزمن يأتي عادةً على حساب زيادة المساحة، والعكس. والتضحية بالمساحة مقابل السرعة هي الاستراتيجية الأشيع، لأن الزمن أثمن في معظم الحالات، كما في فهارس قواعد البيانات التي تشغل مساحة كبيرة لتجيب في زمن لوغاريتمي أو ثابت. أما في الأنظمة المدمجة فالذاكرة ثمينة، فيُختار البحث التسلسلي على حساب سرعة أبطأ.",
+      "duration": 38.04,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "hello-algo-computational-complexity--space-complexity-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "ملخص",
+      "title_en": "Summary",
+      "title_px": 88,
+      "byline": "الفصل الثاني · ملخص",
+      "url": "/book/hello-algo/chapter_computational_complexity/summary/",
+      "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+      "narration": "في الصفحة التالية ملخص الفصل الثاني.",
+      "reveal_at": "auto",
+      "duration": 4.95
+    }
+  ]
 }

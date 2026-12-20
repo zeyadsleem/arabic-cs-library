@@ -1,106 +1,106 @@
 {
- "id": "hello-algo/chapter_sorting--merge_sort",
- "book": "hello-algo",
- "title": "Merge Sort (ترتيب الدمج)",
- "head_left": "Hello Algo (مرحباً بالخوارزميات)",
- "head_right": "Sorting (الترتيب)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/hello-algo/chapter_sorting--merge_sort.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "hello-algo-sorting--merge-sort-p01",
-   "kicker": "مرحلتان",
-   "kicker_en": "Two phases",
-   "title": "قسّم ثم ادمج",
-   "title_en": "Split, then merge",
-   "items": [
-    "قسّم عند المنتصف تعاوديًّا",
-    "حتى تصير المصفوفة عنصرًا واحدًا",
-    "ثم ادمج المرتّبة في مرتّبة أطول"
-   ],
-   "narration": "ترتيب الدمج قائم على استراتيجية تقسيم وتغلب، ويتألف من مرحلتين. مرحلة التقسيم: نقسم المصفوفة تعاوديًّا عند نقطة المنتصف، فيختزل ذلك مسألة ترتيب مصفوفة طويلة إلى مسألة ترتيب مصفوفات أقصر. ومرحلة الدمج: عندما يصير طول المصفوفة الفرعية واحدًا نتوقف عن التقسيم ونبدأ الدمج، بدمج المصفوفتين الفرعيتين المرتّبتين في مصفوفة مرتّبة أطول، من الأسفل إلى الأعلى، حتى تكتمل العملية.",
-   "duration": 38.828,
-   "reveal_at": "auto"
+  "id": "hello-algo/chapter_sorting--merge_sort",
+  "book": "hello-algo",
+  "title": "Merge Sort (ترتيب الدمج)",
+  "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+  "head_right": "Sorting (الترتيب)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-sorting--merge-sort-p02",
-   "kicker": "شجرة التعاود",
-   "kicker_en": "The recursion tree",
-   "title": "كما في الاجتياز اللاحق",
-   "title_en": "Like postorder",
-   "items": [
-    "يسار ثم يمين ثم دمج",
-    "وهو ترتيب الاجتياز اللاحق",
-    "فالشجرة تصف العمل كله"
-   ],
-   "narration": "يتوافق الترتيب التعاودي لترتيب الدمج مع الاجتياز اللاحق لشجرة ثنائية: نجتاز الشجرة الفرعية اليسرى تعاوديًّا أولًا، ثم اليمنى، ثم نعالج الجذر. وفي ترتيب الدمج نعالج المصفوفة الفرعية اليسرى تعاوديًّا، ثم اليمنى، ثم نُجري الدمج. ولهذا تُرى العملية كلها كشجرة تعاود يصف كل مستوى فيها جولة دمج واحدة.",
-   "duration": 31.659,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "hello-algo-sorting--merge-sort-p03",
-   "kicker": "التعقيد",
-   "kicker_en": "The cost",
-   "title": "ثابت الزمن لا المكان",
-   "title_en": "Steady time, costly space",
-   "items": [
-    "لوغاريتمي خطي في كل الحالات",
-    "ومصفوفة مساعدة خطية",
-    "ومستقر"
-   ],
-   "narration": "مرحلة التقسيم تنتج شجرة تعاود ارتفاعها لوغاريتمي، وعدد العمليات في كل مستوى خطي، فالتعقيد الزمني لوغاريتمي خطي في جميع الحالات، لا في المتوسط فقط. أما المساحة فتطلب مصفوفة مساعدة بطول المصفوفة، إضافةً إلى إطارات المكدس، فهو ليس في المكان. وهو مستقر، لأن الدمج يحافظ على الترتيب النسبي للعناصر المتساوية.",
-   "duration": 31.784,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/hello-algo/chapter_sorting--merge_sort.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-sorting--merge-sort-p04",
-   "kicker": "مع القوائم",
-   "kicker_en": "With linked lists",
-   "title": "هنا يتفوق",
-   "title_en": "Where it wins",
-   "items": [
-    "التقسيم يمكن أن يكون تكرارًا",
-    "والدمج لا يحتاج قائمة إضافية",
-    "فتنزل المساحة إلى ثابت"
-   ],
-   "narration": "لترتيب الدمج ميزة كبيرة مع القوائم المترابطة: مرحلة التقسيم يمكن تنفيذها بالتكرار بدل التعاود، فتُلغى مساحة إطارات المكدس، ومرحلة الدمج لا تطلب قائمة إضافية لأن إدراج العقد وحذفها في القائمة لا يحتاج إلا إلى تحديث المؤشرات، فتصير المساحة الإضافية ثابتة. ولهذا يكون ترتيب الدمج الخيار الطبيعي لترتيب قائمة مترابطة.",
-   "duration": 30.026,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "hello-algo-sorting--merge-sort-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "الترتيب بالكومة",
-   "title_en": "Heap Sort",
-   "title_px": 88,
-   "byline": "الفصل الحادي عشر · الترتيب بالكومة",
-   "url": "/book/hello-algo/chapter_sorting/heap_sort/",
-   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
-   "narration": "في الصفحة التالية ترتيب الكومة.",
-   "reveal_at": "auto",
-   "duration": 4.533
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hello-algo-sorting--merge-sort-p01",
+      "kicker": "مرحلتان",
+      "kicker_en": "Two phases",
+      "title": "قسّم ثم ادمج",
+      "title_en": "Split, then merge",
+      "items": [
+        "قسّم عند المنتصف تعاوديًّا",
+        "حتى تصير المصفوفة عنصرًا واحدًا",
+        "ثم ادمج المرتّبة في مرتّبة أطول"
+      ],
+      "narration": "ترتيب الدمج قائم على استراتيجية تقسيم وتغلب، ويتألف من مرحلتين. مرحلة التقسيم: نقسم المصفوفة تعاوديًّا عند نقطة المنتصف، فيختزل ذلك مسألة ترتيب مصفوفة طويلة إلى مسألة ترتيب مصفوفات أقصر. ومرحلة الدمج: عندما يصير طول المصفوفة الفرعية واحدًا نتوقف عن التقسيم ونبدأ الدمج، بدمج المصفوفتين الفرعيتين المرتّبتين في مصفوفة مرتّبة أطول، من الأسفل إلى الأعلى، حتى تكتمل العملية.",
+      "duration": 38.828,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-sorting--merge-sort-p02",
+      "kicker": "شجرة التعاود",
+      "kicker_en": "The recursion tree",
+      "title": "كما في الاجتياز اللاحق",
+      "title_en": "Like postorder",
+      "items": [
+        "يسار ثم يمين ثم دمج",
+        "وهو ترتيب الاجتياز اللاحق",
+        "فالشجرة تصف العمل كله"
+      ],
+      "narration": "يتوافق الترتيب التعاودي لترتيب الدمج مع الاجتياز اللاحق لشجرة ثنائية: نجتاز الشجرة الفرعية اليسرى تعاوديًّا أولًا، ثم اليمنى، ثم نعالج الجذر. وفي ترتيب الدمج نعالج المصفوفة الفرعية اليسرى تعاوديًّا، ثم اليمنى، ثم نُجري الدمج. ولهذا تُرى العملية كلها كشجرة تعاود يصف كل مستوى فيها جولة دمج واحدة.",
+      "duration": 31.659,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-sorting--merge-sort-p03",
+      "kicker": "التعقيد",
+      "kicker_en": "The cost",
+      "title": "ثابت الزمن لا المكان",
+      "title_en": "Steady time, costly space",
+      "items": [
+        "لوغاريتمي خطي في كل الحالات",
+        "ومصفوفة مساعدة خطية",
+        "ومستقر"
+      ],
+      "narration": "مرحلة التقسيم تنتج شجرة تعاود ارتفاعها لوغاريتمي، وعدد العمليات في كل مستوى خطي، فالتعقيد الزمني لوغاريتمي خطي في جميع الحالات، لا في المتوسط فقط. أما المساحة فتطلب مصفوفة مساعدة بطول المصفوفة، إضافةً إلى إطارات المكدس، فهو ليس في المكان. وهو مستقر، لأن الدمج يحافظ على الترتيب النسبي للعناصر المتساوية.",
+      "duration": 31.784,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-sorting--merge-sort-p04",
+      "kicker": "مع القوائم",
+      "kicker_en": "With linked lists",
+      "title": "هنا يتفوق",
+      "title_en": "Where it wins",
+      "items": [
+        "التقسيم يمكن أن يكون تكرارًا",
+        "والدمج لا يحتاج قائمة إضافية",
+        "فتنزل المساحة إلى ثابت"
+      ],
+      "narration": "لترتيب الدمج ميزة كبيرة مع القوائم المترابطة: مرحلة التقسيم يمكن تنفيذها بالتكرار بدل التعاود، فتُلغى مساحة إطارات المكدس، ومرحلة الدمج لا تطلب قائمة إضافية لأن إدراج العقد وحذفها في القائمة لا يحتاج إلا إلى تحديث المؤشرات، فتصير المساحة الإضافية ثابتة. ولهذا يكون ترتيب الدمج الخيار الطبيعي لترتيب قائمة مترابطة.",
+      "duration": 30.026,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "hello-algo-sorting--merge-sort-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الترتيب بالكومة",
+      "title_en": "Heap Sort",
+      "title_px": 88,
+      "byline": "الفصل الحادي عشر · الترتيب بالكومة",
+      "url": "/book/hello-algo/chapter_sorting/heap_sort/",
+      "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+      "narration": "في الصفحة التالية ترتيب الكومة.",
+      "reveal_at": "auto",
+      "duration": 4.533
+    }
+  ]
 }

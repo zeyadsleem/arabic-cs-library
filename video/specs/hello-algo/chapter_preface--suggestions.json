@@ -1,106 +1,106 @@
 {
- "id": "hello-algo/chapter_preface--suggestions",
- "book": "hello-algo",
- "title": "How to Use This Book (كيف تستخدم هذا الكتاب)",
- "head_left": "Hello Algo (مرحباً بالخوارزميات)",
- "head_right": "Preface (المقدمة)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/hello-algo/chapter_preface--suggestions.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "hello-algo-preface--suggestions-p01",
-   "kicker": "اصطلاحات الصفحة",
-   "kicker_en": "Reading conventions",
-   "title": "قبل أن تقرأ",
-   "title_en": "Before you read",
-   "items": [
-    "النجمة تعني قسمًا اختياريًا وأصعب",
-    "المصطلحات التقنية بالخط العريض",
-    "وعند اختلاف اللغات تتبع اصطلاحات Python"
-   ],
-   "narration": "قبل أن تبدأ، اصطلاحات قليلة تختصر عليك الطريق. الأقسام التي تحمل نجمة بعد عنوانها اختيارية وأصعب قليلًا، ويمكنك تخطّيها في القراءة الأولى إن كان وقتك ضيّقًا. والمصطلحات التقنية تظهر بالخط العريض، وتستحق أن تتوقف عندها لأنها ستلازمك في كل ما تقرأ بعد ذلك. وحين تختلف المصطلحات بين لغات البرمجة، يتبع الكتاب اصطلاحات Python، فيستعمل مثلًا العدم بالصيغة التي تعرفها في هذه اللغة.",
-   "duration": 34.17,
-   "reveal_at": "auto"
+  "id": "hello-algo/chapter_preface--suggestions",
+  "book": "hello-algo",
+  "title": "How to Use This Book (كيف تستخدم هذا الكتاب)",
+  "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+  "head_right": "Preface (المقدمة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-preface--suggestions-p02",
-   "kicker": "الرسم أصلًا",
-   "kicker_en": "The figure comes first",
-   "title": "الرسم أولًا والنص تكميل",
-   "title_en": "The figure comes first",
-   "items": [
-    "المفاهيم الأساسية تُعرض برسوم متحركة",
-    "النص يشرح ويكمل لا يستبدل",
-    "واقرأ الاثنين معًا"
-   ],
-   "narration": "في هذا الكتاب تُعرض المفاهيم الأساسية والموضوعات الصعبة أساسًا برسوم توضيحية متحركة، ويؤدي النص دور الشرح والتكميل. فمقارنةً بالنص المجرّد، تحمل الرسوم والفيديوهات كثافة معلومات أعلى وبنية أوضح. فإذا صادفت رسمًا متحركًا فاعتبره الأصل واعتبر النص تكميلًا له، واستعمل الاثنين معًا بدل أن تكتفي بأحدهما.",
-   "duration": 31.56,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "hello-algo-preface--suggestions-p03",
-   "kicker": "الشيفرة",
-   "kicker_en": "The code",
-   "title": "اكتب الشيفرة بيدك",
-   "title_en": "Write the code yourself",
-   "items": [
-    "الشيفرة في المستودع مع حالات اختبار",
-    "وتُشغَّل بنقرة واحدة",
-    "والتطبيق العملي هو حيث يحدث التعلّم"
-   ],
-   "narration": "شيفرة الكتاب في مستودع مفتوح، وتأتي مع حالات اختبار ويمكن تشغيلها بنقرة واحدة. وإن سمح وقتك فاكتب الشيفرة بنفسك بدل أن تكتفي بقراءتها، وإن كان وقتك محدودًا فاقرأها كلها وشغّلها على الأقل. والخطوات ثلاث: ثبّت بيئة البرمجة، ثم استنسخ المستودع أو نزّله، ثم شغّل ملف الشيفرة المقابل. فالتطبيق العملي هو حيث يحدث التعلّم الحقيقي.",
-   "duration": 35.92,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/hello-algo/chapter_preface--suggestions.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-preface--suggestions-p04",
-   "kicker": "خارطة الطريق",
-   "kicker_en": "The roadmap",
-   "title": "ثلاث مراحل",
-   "title_en": "Three stages",
-   "items": [
-    "الأولى: بنى البيانات ومبادئ الخوارزميات",
-    "الثانية: التدرب على المسائل وتكرار المراجعة",
-    "الثالثة: بناء نظام معرفي"
-   ],
-   "narration": "تعلّم بنى البيانات والخوارزميات يمرّ بثلاث مراحل. الأولى مقدمة في الخوارزميات: تعرف فيها خصائص بنى البيانات ومبادئ الخوارزميات وكفاءتها. والثانية التدرب على المسائل، ويُستحسن أن تبدأ بالمسائل الشائعة وتحلّ مئة منها على الأقل، وأن تعيد المراجعة على جولات لأن النسيان أمر طبيعي. والثالثة بناء نظام معرفي بالمقالات والكتب وأساليب التدرب المتقدمة. وهذا الكتاب يغطّي المرحلة الأولى، ليكفيك مؤونة المرحلتين الأخريين.",
-   "duration": 45.2,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "hello-algo-preface--suggestions-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "لقاء مع الخوارزميات",
-   "title_en": "Encounter with Algorithms",
-   "title_px": 88,
-   "byline": "الفصل الأول · لقاء مع الخوارزميات",
-   "url": "/book/hello-algo/chapter_introduction/index/",
-   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
-   "narration": "في الصفحة التالية نفتح الفصل الأول: لقاء مع الخوارزميات.",
-   "reveal_at": "auto",
-   "duration": 8.5
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hello-algo-preface--suggestions-p01",
+      "kicker": "اصطلاحات الصفحة",
+      "kicker_en": "Reading conventions",
+      "title": "قبل أن تقرأ",
+      "title_en": "Before you read",
+      "items": [
+        "النجمة تعني قسمًا اختياريًا وأصعب",
+        "المصطلحات التقنية بالخط العريض",
+        "وعند اختلاف اللغات تتبع اصطلاحات Python"
+      ],
+      "narration": "قبل أن تبدأ، اصطلاحات قليلة تختصر عليك الطريق. الأقسام التي تحمل نجمة بعد عنوانها اختيارية وأصعب قليلًا، ويمكنك تخطّيها في القراءة الأولى إن كان وقتك ضيّقًا. والمصطلحات التقنية تظهر بالخط العريض، وتستحق أن تتوقف عندها لأنها ستلازمك في كل ما تقرأ بعد ذلك. وحين تختلف المصطلحات بين لغات البرمجة، يتبع الكتاب اصطلاحات Python، فيستعمل مثلًا العدم بالصيغة التي تعرفها في هذه اللغة.",
+      "duration": 34.17,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-preface--suggestions-p02",
+      "kicker": "الرسم أصلًا",
+      "kicker_en": "The figure comes first",
+      "title": "الرسم أولًا والنص تكميل",
+      "title_en": "The figure comes first",
+      "items": [
+        "المفاهيم الأساسية تُعرض برسوم متحركة",
+        "النص يشرح ويكمل لا يستبدل",
+        "واقرأ الاثنين معًا"
+      ],
+      "narration": "في هذا الكتاب تُعرض المفاهيم الأساسية والموضوعات الصعبة أساسًا برسوم توضيحية متحركة، ويؤدي النص دور الشرح والتكميل. فمقارنةً بالنص المجرّد، تحمل الرسوم والفيديوهات كثافة معلومات أعلى وبنية أوضح. فإذا صادفت رسمًا متحركًا فاعتبره الأصل واعتبر النص تكميلًا له، واستعمل الاثنين معًا بدل أن تكتفي بأحدهما.",
+      "duration": 31.56,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-preface--suggestions-p03",
+      "kicker": "الشيفرة",
+      "kicker_en": "The code",
+      "title": "اكتب الشيفرة بيدك",
+      "title_en": "Write the code yourself",
+      "items": [
+        "الشيفرة في المستودع مع حالات اختبار",
+        "وتُشغَّل بنقرة واحدة",
+        "والتطبيق العملي هو حيث يحدث التعلّم"
+      ],
+      "narration": "شيفرة الكتاب في مستودع مفتوح، وتأتي مع حالات اختبار ويمكن تشغيلها بنقرة واحدة. وإن سمح وقتك فاكتب الشيفرة بنفسك بدل أن تكتفي بقراءتها، وإن كان وقتك محدودًا فاقرأها كلها وشغّلها على الأقل. والخطوات ثلاث: ثبّت بيئة البرمجة، ثم استنسخ المستودع أو نزّله، ثم شغّل ملف الشيفرة المقابل. فالتطبيق العملي هو حيث يحدث التعلّم الحقيقي.",
+      "duration": 35.92,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-preface--suggestions-p04",
+      "kicker": "خارطة الطريق",
+      "kicker_en": "The roadmap",
+      "title": "ثلاث مراحل",
+      "title_en": "Three stages",
+      "items": [
+        "الأولى: بنى البيانات ومبادئ الخوارزميات",
+        "الثانية: التدرب على المسائل وتكرار المراجعة",
+        "الثالثة: بناء نظام معرفي"
+      ],
+      "narration": "تعلّم بنى البيانات والخوارزميات يمرّ بثلاث مراحل. الأولى مقدمة في الخوارزميات: تعرف فيها خصائص بنى البيانات ومبادئ الخوارزميات وكفاءتها. والثانية التدرب على المسائل، ويُستحسن أن تبدأ بالمسائل الشائعة وتحلّ مئة منها على الأقل، وأن تعيد المراجعة على جولات لأن النسيان أمر طبيعي. والثالثة بناء نظام معرفي بالمقالات والكتب وأساليب التدرب المتقدمة. وهذا الكتاب يغطّي المرحلة الأولى، ليكفيك مؤونة المرحلتين الأخريين.",
+      "duration": 45.2,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "hello-algo-preface--suggestions-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "لقاء مع الخوارزميات",
+      "title_en": "Encounter with Algorithms",
+      "title_px": 88,
+      "byline": "الفصل الأول · لقاء مع الخوارزميات",
+      "url": "/book/hello-algo/chapter_introduction/index/",
+      "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+      "narration": "في الصفحة التالية نفتح الفصل الأول: لقاء مع الخوارزميات.",
+      "reveal_at": "auto",
+      "duration": 8.5
+    }
+  ]
 }

@@ -1,106 +1,106 @@
 {
- "id": "hello-algo/chapter_hashing--index",
- "book": "hello-algo",
- "title": "Hashing (التجزئة)",
- "head_left": "Hello Algo (مرحباً بالخوارزميات)",
- "head_right": "Hashing (التجزئة)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/hello-algo/chapter_hashing--index.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "hello-algo-hashing--index-p01",
-   "kicker": "البحث بالمفتاح",
-   "kicker_en": "Lookup by key",
-   "title": "أمين مكتبة يعرف أرقامه",
-   "title_en": "A librarian who knows the numbers",
-   "items": [
-    "تعيين من مفتاح إلى قيمة",
-    "واسترجاع القيمة في زمن ثابت",
-    "كأمين مكتبة يحسب رقم الكتاب"
-   ],
-   "narration": "جدول التجزئة يخزّن تعيينات من مفتاح إلى قيمة، ويتيح استرجاع القيمة المقابلة لمفتاح في زمن ثابت. وهو أشبه بأمين مكتبة بارع يعرف كيف يحسب رقم كل كتاب، فيحدّد موقعه بسرعة بدل أن يمشي على الرفوف كلها.",
-   "duration": 23.09,
-   "reveal_at": "auto"
+  "id": "hello-algo/chapter_hashing--index",
+  "book": "hello-algo",
+  "title": "Hashing (التجزئة)",
+  "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+  "head_right": "Hashing (التجزئة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-hashing--index-p02",
-   "kicker": "دالة التجزئة",
-   "kicker_en": "The hash function",
-   "title": "من المفتاح إلى الفهرس",
-   "title_en": "From key to index",
-   "items": [
-    "تتولّى تحويل المفتاح إلى فهرس",
-    "فتخبرك أين يُخزَّن الزوج",
-    "من دون أي بحث"
-   ],
-   "narration": "تتولّى دالة التجزئة تحويل المفتاح إلى فهرس في المصفوفة، فإذا أعطيتها مفتاحًا أخبرتك بمكان تخزين زوج المفتاح والقيمة. وبهذا يصير البحث قراءةً في موضع محسوب، لا اجتيازًا لسلسلة من العناصر.",
-   "duration": 18.4,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "hello-algo-hashing--index-p03",
-   "kicker": "التصادم",
-   "kicker_en": "Collision",
-   "title": "حتمي نظريًا",
-   "title_en": "Inevitable in theory",
-   "items": [
-    "فضاء المدخلات أوسع من المخرجات",
-    "فمفتاحان قد يقعان على فهرس واحد",
-    "وهذا هو تصادم التجزئة"
-   ],
-   "narration": "لكن فضاء المدخلات أوسع في معظم الحالات من فضاء المخرجات، فالتصادم نظريًّا لا مفرّ منه: مفتاحان مختلفان قد يقعان على الفهرس نفسه. وهذا التصادم قد يفسد نتيجة الاستعلام، فيجب أن يعمل الجدول عملًا صحيحًا في ظله لا أن يتوقّف عليه.",
-   "duration": 24.6,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/hello-algo/chapter_hashing--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-hashing--index-p04",
-   "kicker": "ما يعالجه الفصل",
-   "kicker_en": "What the chapter treats",
-   "title": "إصلاح لا تقليل",
-   "title_en": "Coping, not reducing",
-   "items": [
-    "السلسلة المنفصلة والعنونة المفتوحة",
-    "تضمنان العمل عند وقوع التصادم",
-    "ولا تقلّلان تكراره"
-   ],
-   "narration": "يعالج الفصل تصادم التجزئة بطريقتين: العنونة المفتوحة والسلسلة المنفصلة. وهاتان الطريقتان تضمنان أن يعمل الجدول عند وقوع التصادم، لكنهما لا تقلّلان تكراره، فتكرار التصادم تحدّده دالة التجزئة، وهي التي تعمل على تقليله، وهذا موضوع القسم الأخير من الفصل.",
-   "duration": 28.32,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "hello-algo-hashing--index-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "جدول التجزئة",
-   "title_en": "Hash Table",
-   "title_px": 88,
-   "byline": "الفصل السادس · جدول التجزئة",
-   "url": "/book/hello-algo/chapter_hashing/hash_map/",
-   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
-   "narration": "في الصفحة التالية نبدأ بجدول التجزئة نفسه.",
-   "reveal_at": "auto",
-   "duration": 5.86
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hello-algo-hashing--index-p01",
+      "kicker": "البحث بالمفتاح",
+      "kicker_en": "Lookup by key",
+      "title": "أمين مكتبة يعرف أرقامه",
+      "title_en": "A librarian who knows the numbers",
+      "items": [
+        "تعيين من مفتاح إلى قيمة",
+        "واسترجاع القيمة في زمن ثابت",
+        "كأمين مكتبة يحسب رقم الكتاب"
+      ],
+      "narration": "جدول التجزئة يخزّن تعيينات من مفتاح إلى قيمة، ويتيح استرجاع القيمة المقابلة لمفتاح في زمن ثابت. وهو أشبه بأمين مكتبة بارع يعرف كيف يحسب رقم كل كتاب، فيحدّد موقعه بسرعة بدل أن يمشي على الرفوف كلها.",
+      "duration": 23.09,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-hashing--index-p02",
+      "kicker": "دالة التجزئة",
+      "kicker_en": "The hash function",
+      "title": "من المفتاح إلى الفهرس",
+      "title_en": "From key to index",
+      "items": [
+        "تتولّى تحويل المفتاح إلى فهرس",
+        "فتخبرك أين يُخزَّن الزوج",
+        "من دون أي بحث"
+      ],
+      "narration": "تتولّى دالة التجزئة تحويل المفتاح إلى فهرس في المصفوفة، فإذا أعطيتها مفتاحًا أخبرتك بمكان تخزين زوج المفتاح والقيمة. وبهذا يصير البحث قراءةً في موضع محسوب، لا اجتيازًا لسلسلة من العناصر.",
+      "duration": 18.4,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-hashing--index-p03",
+      "kicker": "التصادم",
+      "kicker_en": "Collision",
+      "title": "حتمي نظريًا",
+      "title_en": "Inevitable in theory",
+      "items": [
+        "فضاء المدخلات أوسع من المخرجات",
+        "فمفتاحان قد يقعان على فهرس واحد",
+        "وهذا هو تصادم التجزئة"
+      ],
+      "narration": "لكن فضاء المدخلات أوسع في معظم الحالات من فضاء المخرجات، فالتصادم نظريًّا لا مفرّ منه: مفتاحان مختلفان قد يقعان على الفهرس نفسه. وهذا التصادم قد يفسد نتيجة الاستعلام، فيجب أن يعمل الجدول عملًا صحيحًا في ظله لا أن يتوقّف عليه.",
+      "duration": 24.6,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-hashing--index-p04",
+      "kicker": "ما يعالجه الفصل",
+      "kicker_en": "What the chapter treats",
+      "title": "إصلاح لا تقليل",
+      "title_en": "Coping, not reducing",
+      "items": [
+        "السلسلة المنفصلة والعنونة المفتوحة",
+        "تضمنان العمل عند وقوع التصادم",
+        "ولا تقلّلان تكراره"
+      ],
+      "narration": "يعالج الفصل تصادم التجزئة بطريقتين: العنونة المفتوحة والسلسلة المنفصلة. وهاتان الطريقتان تضمنان أن يعمل الجدول عند وقوع التصادم، لكنهما لا تقلّلان تكراره، فتكرار التصادم تحدّده دالة التجزئة، وهي التي تعمل على تقليله، وهذا موضوع القسم الأخير من الفصل.",
+      "duration": 28.32,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "hello-algo-hashing--index-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "جدول التجزئة",
+      "title_en": "Hash Table",
+      "title_px": 88,
+      "byline": "الفصل السادس · جدول التجزئة",
+      "url": "/book/hello-algo/chapter_hashing/hash_map/",
+      "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+      "narration": "في الصفحة التالية نبدأ بجدول التجزئة نفسه.",
+      "reveal_at": "auto",
+      "duration": 5.86
+    }
+  ]
 }

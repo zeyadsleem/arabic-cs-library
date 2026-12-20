@@ -1,106 +1,106 @@
 {
- "id": "hello-algo/chapter_appendix--installation",
- "book": "hello-algo",
- "title": "Programming Environment Installation (تثبيت بيئة البرمجة)",
- "head_left": "Hello Algo (مرحباً بالخوارزميات)",
- "head_right": "Appendix (الملحق)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/hello-algo/chapter_appendix--installation.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "hello-algo-appendix--installation-p01",
-   "kicker": "المحرّر",
-   "kicker_en": "The editor",
-   "title": "بيئة تطوير واحدة",
-   "title_en": "One development environment",
-   "items": [
-    "محرّر مفتوح المصدر وخفيف",
-    "يُنزَّل بحسب نظام التشغيل",
-    "ويكفي لمعظم اللغات"
-   ],
-   "narration": "يوصي الكتاب باستخدام محرّر مفتوح المصدر وخفيف الوزن كبيئة تطوير متكاملة محلية: يُزار موقعه الرسمي، وتُنزَّل النسخة المناسبة لنظام التشغيل، ثم تُثبَّت. والمحرّر نفسه لا يعرف لغة بعينها، وإنما تُضاف إليه القدرة على كل لغة بإضافة تُثبَّت فيه.",
-   "duration": 23.8,
-   "reveal_at": "auto"
+  "id": "hello-algo/chapter_appendix--installation",
+  "book": "hello-algo",
+  "title": "Programming Environment Installation (تثبيت بيئة البرمجة)",
+  "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+  "head_right": "Appendix (الملحق)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-appendix--installation-p02",
-   "kicker": "الإضافات",
-   "kicker_en": "Extensions",
-   "title": "قوة المحرّر من إضافته",
-   "title_en": "Power comes from extensions",
-   "items": [
-    "منظومة إضافات قوية",
-    "تدعم تشغيل معظم اللغات وتنقيحها",
-    "فبعد تثبيت إضافة لغة تصير جاهزة"
-   ],
-   "narration": "يمتلك هذا المحرّر منظومة قوية من الإضافات تدعم تشغيل معظم لغات البرمجة وتنقيحها. فمثلًا بعد تثبيت إضافة بايثون يمكنك تنقيح شيفرة بايثون خطوةً بخطوة داخل المحرّر نفسه. وعلى هذا النمط تُثبَّت لكل لغة إضافتها، وتُضاف إليها أدوات التنسيق اختياريًّا.",
-   "duration": 24.4,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "hello-algo-appendix--installation-p03",
-   "kicker": "بيئات اللغات",
-   "kicker_en": "Language environments",
-   "title": "من بايثون إلى رست",
-   "title_en": "From Python to Rust",
-   "items": [
-    "بايثون وسي وسي بلس بلس وجافا",
-    "وسي شارب وغو وسويفت",
-    "وجافاسكريبت وتايب سكريبت ودارت ورست"
-   ],
-   "narration": "ثم يمرّ الفصل على بيئات اللغات واحدة واحدة: بايثون عبر توزيعة تحتوي بايثون بحديثة، وسي وسي بلس بلس حيث تحتاج ويندوز إلى مترجم يُثبَّت بينما يأتي ماك بمترجمه، وجافا عبر حزمة تطوير مفتوحة، وسي شارب عبر منصّة النواة، ثم غو وسويفت وجافاسكريبت وتايب سكريبت ودارت ورست. ولكل لغة الخطوات نفسها تقريبًا: تُنزَّل البيئة وتُثبَّت، ثم تُضاف إضافتها في المحرّر.",
-   "duration": 36.9,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/hello-algo/chapter_appendix--installation.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-appendix--installation-p04",
-   "kicker": "خطوات متكرّرة",
-   "kicker_en": "Repeated steps",
-   "title": "ثلاث خطوات لكل لغة",
-   "title_en": "Three steps per language",
-   "items": [
-    "ثبّت بيئة اللغة",
-    "وثبّت إضافتها في المحرّر",
-    "وأضف منسّق الشيفرة إن أردت"
-   ],
-   "narration": "خلاصة الفصل أن الطريق واحد لكل لغة: تثبيت بيئة اللغة على النظام، ثم تثبيت إضافتها في المحرّر، ثم تثبيت منسّق الشيفرة إن أراد القارئ تنسيقًا آليًّا. وبعد هذه الخطوات تصير أمثلة الكتاب قابلة للتشغيل والتنقيح على جهازه، وهو الشرط الأول للاستفادة منها.",
-   "duration": 26.2,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "hello-algo-appendix--installation-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "المساهمة معاً",
-   "title_en": "Contributing Together",
-   "title_px": 88,
-   "byline": "الفصل السادس عشر · المساهمة معاً",
-   "url": "/book/hello-algo/chapter_appendix/contribution/",
-   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
-   "narration": "في الصفحة التالية: كيف تساهم في تصحيح الكتاب.",
-   "reveal_at": "auto",
-   "duration": 14
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hello-algo-appendix--installation-p01",
+      "kicker": "المحرّر",
+      "kicker_en": "The editor",
+      "title": "بيئة تطوير واحدة",
+      "title_en": "One development environment",
+      "items": [
+        "محرّر مفتوح المصدر وخفيف",
+        "يُنزَّل بحسب نظام التشغيل",
+        "ويكفي لمعظم اللغات"
+      ],
+      "narration": "يوصي الكتاب باستخدام محرّر مفتوح المصدر وخفيف الوزن كبيئة تطوير متكاملة محلية: يُزار موقعه الرسمي، وتُنزَّل النسخة المناسبة لنظام التشغيل، ثم تُثبَّت. والمحرّر نفسه لا يعرف لغة بعينها، وإنما تُضاف إليه القدرة على كل لغة بإضافة تُثبَّت فيه.",
+      "duration": 23.8,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-appendix--installation-p02",
+      "kicker": "الإضافات",
+      "kicker_en": "Extensions",
+      "title": "قوة المحرّر من إضافته",
+      "title_en": "Power comes from extensions",
+      "items": [
+        "منظومة إضافات قوية",
+        "تدعم تشغيل معظم اللغات وتنقيحها",
+        "فبعد تثبيت إضافة لغة تصير جاهزة"
+      ],
+      "narration": "يمتلك هذا المحرّر منظومة قوية من الإضافات تدعم تشغيل معظم لغات البرمجة وتنقيحها. فمثلًا بعد تثبيت إضافة بايثون يمكنك تنقيح شيفرة بايثون خطوةً بخطوة داخل المحرّر نفسه. وعلى هذا النمط تُثبَّت لكل لغة إضافتها، وتُضاف إليها أدوات التنسيق اختياريًّا.",
+      "duration": 24.4,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-appendix--installation-p03",
+      "kicker": "بيئات اللغات",
+      "kicker_en": "Language environments",
+      "title": "من بايثون إلى رست",
+      "title_en": "From Python to Rust",
+      "items": [
+        "بايثون وسي وسي بلس بلس وجافا",
+        "وسي شارب وغو وسويفت",
+        "وجافاسكريبت وتايب سكريبت ودارت ورست"
+      ],
+      "narration": "ثم يمرّ الفصل على بيئات اللغات واحدة واحدة: بايثون عبر توزيعة تحتوي بايثون بحديثة، وسي وسي بلس بلس حيث تحتاج ويندوز إلى مترجم يُثبَّت بينما يأتي ماك بمترجمه، وجافا عبر حزمة تطوير مفتوحة، وسي شارب عبر منصّة النواة، ثم غو وسويفت وجافاسكريبت وتايب سكريبت ودارت ورست. ولكل لغة الخطوات نفسها تقريبًا: تُنزَّل البيئة وتُثبَّت، ثم تُضاف إضافتها في المحرّر.",
+      "duration": 36.9,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-appendix--installation-p04",
+      "kicker": "خطوات متكرّرة",
+      "kicker_en": "Repeated steps",
+      "title": "ثلاث خطوات لكل لغة",
+      "title_en": "Three steps per language",
+      "items": [
+        "ثبّت بيئة اللغة",
+        "وثبّت إضافتها في المحرّر",
+        "وأضف منسّق الشيفرة إن أردت"
+      ],
+      "narration": "خلاصة الفصل أن الطريق واحد لكل لغة: تثبيت بيئة اللغة على النظام، ثم تثبيت إضافتها في المحرّر، ثم تثبيت منسّق الشيفرة إن أراد القارئ تنسيقًا آليًّا. وبعد هذه الخطوات تصير أمثلة الكتاب قابلة للتشغيل والتنقيح على جهازه، وهو الشرط الأول للاستفادة منها.",
+      "duration": 26.2,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "hello-algo-appendix--installation-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المساهمة معاً",
+      "title_en": "Contributing Together",
+      "title_px": 88,
+      "byline": "الفصل السادس عشر · المساهمة معاً",
+      "url": "/book/hello-algo/chapter_appendix/contribution/",
+      "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+      "narration": "في الصفحة التالية: كيف تساهم في تصحيح الكتاب.",
+      "reveal_at": "auto",
+      "duration": 14
+    }
+  ]
 }
