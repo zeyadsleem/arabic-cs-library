@@ -1,0 +1,105 @@
+{
+ "id": "sicp/c0-frontmatter--tamhida-1st",
+ "book": "sicp",
+ "title": "Preface to the First Edition (تمهيد للطبعة الأولى)",
+ "head_left": "Structure and Interpretation of Computer Programs (بنية وتفسير برامج الحاسوب)",
+ "head_right": "Section tamhida.1st (القسم tamhida.1st)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/sicp/c0-frontmatter--tamhida-1st.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "sicp-c0-frontmatter-p01",
+   "kicker": "من المقدّمة",
+   "kicker_en": "From the preface",
+   "title": "الحاسوب كالكمان",
+   "title_en": "The computer is like a violin",
+   "items": [
+    "مبتدئ يجرّب الغراموفون ثمّ الكمان",
+    "فيقول: صوت الكمان فظيع",
+    "هذه حجّة سمعها المؤلّفان كثيرًا"
+   ],
+   "narration": "يفتتح مينسكي التمهيد بحجّة: مبتدئ يجرّب الغراموفون أوّلًا ثمّ الكمان، فيقول إنّ صوت هذا الأخير فظيع. هذه الحجّة نفسها سمعها المؤلّفان من زملائهم في الإنسانيات ومن معظم علماء الحاسوب.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "sicp-c0-frontmatter-p02",
+   "kicker": "الفكرة الأولى",
+   "kicker_en": "The first idea",
+   "title": "البرنامج يُكتب ليُقرأ",
+   "title_en": "Programs are written to be read",
+   "items": [
+    "اللغة ليست وسيلة تشغيل فقط",
+    "وسط رسميّ للتعبير عن أفكار المنهجية",
+    "تُكتب البرامج ليقرأها الناس"
+   ],
+   "narration": "الهمّ الأول في تصميم المقرّر: لغة الحاسوب ليست مجرّد وسيلة لجعل الحاسوب يؤدّي عمليات، بل وسط رسمي جديد للتعبير عن أفكار المنهجية. وبناءً عليه تُكتب البرامج ليقرأها الناس، ولا تنفّذها الآلات إلا عرضًا.",
+   "duration": 20.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "sicp-c0-frontmatter-p03",
+   "kicker": "الفكرة الثانية",
+   "kicker_en": "The second idea",
+   "title": "التحكّم في التعقيد",
+   "title_en": "Controlling complexity",
+   "items": [
+    "ليست النحو ولا الخوارزميات الذكية",
+    "بل تقنيات تُروّض التعقيد الفكري",
+    "تجريدات وواجهات ولغات جديدة"
+   ],
+   "narration": "الهمّ الثاني: المادّة الجوهرية ليست نحو لغة بعينها، ولا الخوارزميات الذكية، ولا حتى التحليل الرياضي، بل التقنيات التي تُستخدم للتحكّم في التعقيد الفكري لأنظمة البرمجيات الكبيرة: تجريدات تُخفي التفاصيل، وواجهات اصطلاحية، ولغات جديدة لوصف التصميم.",
+   "duration": 21.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "sicp-c0-frontmatter-p04",
+   "kicker": "المعرفة الإجرائية",
+   "kicker_en": "Procedural epistemology",
+   "title": "كيف، لا ما هو",
+   "title_en": "How, not what is",
+   "items": [
+    "علوم الحاسوب ليست علمًا",
+    "الثورة في طريقة التفكير والتعبير",
+    "الرياضيات تسأل: ما هو؟ والاحتساب: كيف؟"
+   ],
+   "narration": "ثمّ الاقتناع الذي يقوم عليه المنهج كلّه: علوم الحاسوب ليست علمًا، وأهمّيتها لا علاقة لها بالحواسيب. الثورة ثورة في طريقة تفكيرنا وفي طريقة التعبير عمّا نفكّر فيه. الرياضيات تُقدّم إطارًا لمفاهيم «ما هو»، والاحتساب يُقدّم إطارًا لمفاهيم «كيف».",
+   "duration": 23.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "sicp-c0-frontmatter-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الفصل 1: بناء التجريدات بالإجراءات",
+   "title_en": "Chapter 1",
+   "byline": "الفصل 1",
+   "url": "/book/sicp/c1-building-abstractions-with-procedures/index/",
+   "note": "Structure and Interpretation of Computer Programs — Abelson & Sussman (CC BY-SA 4.0) · creativecommons.org/licenses/by-sa/4.0",
+   "narration": "في الفصل الأول نبدأ من عناصر البرمجة.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

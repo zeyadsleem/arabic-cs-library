@@ -1,0 +1,73 @@
+{
+ "id": "sicp/c0-frontmatter",
+ "book": "sicp",
+ "title": "Dedication (مقدّمة الكتاب)",
+ "head_left": "Structure and Interpretation of Computer Programs (بنية وتفسير برامج الحاسوب)",
+ "head_right": "Dedication (مقدّمة الكتاب)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/sicp/c0-frontmatter--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "sicp-c0-frontmatter-p01",
+   "kicker": "الإهداء",
+   "kicker_en": "The dedication",
+   "title": "إلى الروح التي تسكن الحاسوب",
+   "title_en": "To the spirit in the computer",
+   "items": [
+    "صفحة إهداء، لا درس",
+    "الكتاب مُهدى إلى روحٍ لا إلى شخص",
+    "والباقي اقتباسٌ طويل من بيرليس"
+   ],
+   "narration": "قبل أيّ شيفرة، صفحة إهداء. الكتاب مُهدى، احترامًا وإعجابًا، إلى الروح التي تسكن الحاسوب. والباقي كلّه اقتباسٌ طويل من آلان بيرليس، وفيه فكرتان تستحقّان التوقّف.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "sicp-c0-frontmatter-p02",
+   "kicker": "من الاقتباس",
+   "kicker_en": "From the quote",
+   "title": "لا تتحوّلوا إلى مبشّرين",
+   "title_en": "Do not become missionaries",
+   "items": [
+    "أبقوا روح المتعة في الحوسبة",
+    "لا تشعروا كأنّكم باعة أناجيل",
+    "الذكاء: أن ترى الآلة أكثر ممّا ظننت"
+   ],
+   "narration": "يقول بيرليس: أبقوا روح المتعة في الحوسبة، ولا تشعروا كأنّكم باعة أناجيل، فقد سئم العالم من أمثالهم. وما في أيديكم هو الذكاء: القدرة على أن ترى الآلة أكثر ممّا ظننتها حين قُدِّمت إليك، وعلى أن تجعلها أكثر.",
+   "duration": 23.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "sicp-c0-frontmatter-p03",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تقدمة",
+   "title_en": "Foreword",
+   "byline": "تقدمة",
+   "url": "/book/sicp/c0-frontmatter/taqdimah/",
+   "note": "Structure and Interpretation of Computer Programs — Abelson & Sussman (CC BY-SA 4.0) · creativecommons.org/licenses/by-sa/4.0",
+   "narration": "في الصفحة التالية تقدمة الكتاب.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

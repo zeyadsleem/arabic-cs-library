@@ -1,0 +1,89 @@
+{
+ "id": "xv6/foreword",
+ "book": "xv6",
+ "title": "Foreword and acknowledgments (تمهيد وشكر وتقدير)",
+ "head_left": "xv6: A Simple, Unix-like Teaching Operating System (نظام يونكس تعليمي)",
+ "head_right": "Foreword and acknowledgments (تمهيد وشكر وتقدير)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/xv6/foreword--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "xv6-foreword-p01",
+   "kicker": "تمهيد",
+   "kicker_en": "Foreword",
+   "title": "نواة صغيرة تُدرَّس",
+   "title_en": "A small kernel to study",
+   "items": [
+    "نصّ لمقرّر في نظم التشغيل",
+    "يشرح المفاهيم عبر نواة نموذجية",
+    "اسمها xv6"
+   ],
+   "narration": "هذا نصّ أُعدّ لمقرّر في نظم التشغيل، وهو يشرح المفاهيم الرئيسة لنظم التشغيل بدراسة نواة نموذجية صغيرة تُسمّى xv6. الفكرة أنّ المفاهيم تُفهم من نظام كامل يعمل، لا من فصول نظرية منفصلة عن الشيفرة.",
+   "duration": 21.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "xv6-foreword-p02",
+   "kicker": "النسب",
+   "kicker_en": "The lineage",
+   "title": "على غرار الإصدار السادس",
+   "title_en": "Modeled on Unix v6",
+   "items": [
+    "بنية يونكس الإصدار السادس وأسلوبه",
+    "منفّذ بلغة C القياسية",
+    "على RISC-V متعدّدة الأنوية"
+   ],
+   "narration": "صُمّم xv6 على غرار الإصدار السادس من يونكس، الذي أنشأه ريتشي وطومسون، ويقتفي بنيته وأسلوبه اقترابًا. لكنّه منفّذ بلغة ANSI C من أجل معمارية RISC-V متعدّدة الأنوية، أي أنّه نظام حديث بلغة حديثة وروح قديمة.",
+   "duration": 21.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "xv6-foreword-p03",
+   "kicker": "طريقة القراءة",
+   "kicker_en": "How to read it",
+   "title": "اقرأه بجانب الشيفرة",
+   "title_en": "Read it beside the source",
+   "items": [
+    "النصّ والشيفرة معًا",
+    "منهج مستلهم من تعليق جون ليونز",
+    "وروابط فائقة إلى الشيفرة"
+   ],
+   "narration": "ينبغي قراءة هذا النصّ إلى جانب الشيفرة المصدرية لـxv6، وهو منهج استُلهم من تعليق جون ليونز على الإصدار السادس من يونكس: الشيفرة نفسها هي المتن، والنصّ يشرحها. ويحوي النصّ روابط فائقة إلى الشيفرة على مستودعها، وقد استُخدم في مقرّري نظم التشغيل في MIT.",
+   "duration": 26.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "xv6-foreword-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "واجهات نظام التشغيل",
+   "title_en": "Operating system interfaces",
+   "byline": "الفصل الأول",
+   "url": "/book/xv6/unix/index/",
+   "note": "xv6 — نظام يونكس تعليمي — Russ Cox, Frans Kaashoek and Robert Morris (MIT) · الترجمة العربية · opensource.org/licenses/MIT",
+   "narration": "في الفصل الأول نبدأ من الواجهة التي يراها البرنامج: نداءات النظام.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

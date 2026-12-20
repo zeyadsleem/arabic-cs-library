@@ -1,0 +1,209 @@
+{
+ "id": "sicp/c2-building-abstractions-with-data",
+ "book": "sicp",
+ "title": "Chapter 2 (بناء التجريدات بالبيانات)",
+ "head_left": "Structure and Interpretation of Computer Programs (بنية وتفسير برامج الحاسوب)",
+ "head_right": "Chapter 2 (الفصل 2)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/sicp/c2-building-abstractions-with-data--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "sicp-c2-building-abstractions-with-data-p01",
+   "kicker": "افتتاح الفصل",
+   "kicker_en": "Chapter opening",
+   "title": "من الإجراءات إلى البيانات",
+   "title_en": "From procedures to data",
+   "items": [
+    "الفصل الأول كلّه إجراءات على أعداد",
+    "الأعداد وحدها لا تكفي",
+    "الخطوة التالية: بيانات مركّبة"
+   ],
+   "narration": "الفصل الأول كان كلّه عن الإجراءات: كيف نُركّبها، وكيف نُجرّدها، وكيف نصنّف أنماط العمليات. وكل إجراء فيه يعمل على بيانات عددية بسيطة. لكن البيانات البسيطة لا تكفي لبرامج تُنمذج ظواهر لها أجزاء كثيرة، فنتوجّه إلى الوسيلة الأخرى التي توفّرها اللغة: بناء البيانات المركّبة.",
+   "duration": 26.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "sicp-c2-building-abstractions-with-data-p02",
+   "kicker": "لماذا",
+   "kicker_en": "Why",
+   "title": "لنرفع مستوى التصميم",
+   "title_en": "To raise the level of design",
+   "items": [
+    "السبب نفسه الذي يجعلنا نريد إجراءات مركّبة",
+    "مستوى مفاهيميّ أعلى للبيانات",
+    "وحدانية أكبر وقوّة تعبيريّة"
+   ],
+   "narration": "لماذا نريد البيانات المركّبة؟ للسبب نفسه الذي جعلنا نريد الإجراءات المركّبة: لنرفع المستوى المفاهيمي الذي نصمّم عنده، ولنزيد وحدانية تصميماتنا، ولنعزّز القوّة التعبيرية للغة. فكما تُتيح لنا الإجراءات التعامل مع العمليات فوق مستوى الأوليّات، تُتيح لنا البيانات المركّبة التعامل مع البيانات فوق مستوى الأوليّات.",
+   "duration": 27.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "sicp-c2-building-abstractions-with-data-p03",
+   "kicker": "اللصق",
+   "kicker_en": "The glue",
+   "title": "الزوج هو اللصق الوحيد",
+   "title_en": "The pair is the only glue",
+   "items": [
+    "بيانات مركّبة تحتاج لصقًا",
+    "cons و car و cdr",
+    "ولا حاجة لأيّ لصق آخر"
+   ],
+   "narration": "مفتاح بناء البيانات المركّبة أنّ اللغة يجب أن توفّر نوعًا من اللصق، يمكن به جمع كائنات البيانات لتكوين كائنات أكثر تعقيدًا. وفي Scheme اللصق الأوّلي واحد: الزوج، يُبنى بـ cons ويُفتح بـ car و cdr. وسنرى في القسم التالي أنّ هذا اللصق وحده يكفي لبناء كل البنى الأخرى.",
+   "duration": 30.0,
+   "reveal_at": "auto",
+   "code": "(define x (cons 1 2))\n(car x)   ; 1\n(cdr x)   ; 2\n\n(define z (cons x (cons 3 4)))\n(car (car z))   ; 1",
+   "code_caption": "زوج داخل زوج: اللصق يتكرّر على نفسه"
+  },
+  {
+   "template": "section",
+   "id": "sicp-c2-building-abstractions-with-data-p04",
+   "kicker": "تجريد البيانات",
+   "kicker_en": "Data abstraction",
+   "title": "الاستخدام منفصل عن البناء",
+   "title_en": "Use apart from construction",
+   "items": [
+    "البرامج لا تفترض إلا ما يلزم",
+    "بانيّات ومحدِّدات هي الواجهة",
+    "والتمثيل الملموس خلفها"
+   ],
+   "narration": "الفكرة الأساسية في تجريد البيانات أن تُكتب البرامج التي تستخدم البيانات المركّبة بحيث لا تفترض عنها شيئًا غير ضروريّ، وأن يُعرَّف تمثيل ملموس مستقلًّا عن تلك البرامج. والواجهة بين الجزأين مجموعة إجراءات: بانيّات تبني، ومحدِّدات تفكّ.",
+   "duration": 22.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "sicp-c2-building-abstractions-with-data-p05",
+   "kicker": "مثال الأعداد الكسريّة",
+   "kicker_en": "The rational-number example",
+   "title": "لنفترض ما نحتاج ثمّ نبنيه",
+   "title_en": "Assume, then build",
+   "items": [
+    "make-rat تبني العدد من بسط ومقام",
+    "numer و denom تفكّانه",
+    "ونكتب الجمع قبل أن نعرف التمثيل"
+   ],
+   "narration": "لنمثّل الأعداد الكسريّة. نفترض أوّلًا ثلاث إجراءات: make-rat تبني عددًا من بسط ومقام، وnumer وdenom تستخرجان البسط والمقام. هذه استراتيجية قويّة تسمّى التفكير الأمنيوي: نفترض ما نحتاجه، ونكتب الجمع والضرب قبل أن نعرف كيف يُمثَّل العدد أصلًا.",
+   "duration": 23.1,
+   "reveal_at": "auto",
+   "code": "(define (add-rat x y)\n  (make-rat (+ (* (numer x) (denom y))\n               (* (numer y) (denom x)))\n            (* (denom x) (denom y))))",
+   "code_caption": "الجمع مكتوب بالمحدِّدات فقط، لا بالزوج"
+  },
+  {
+   "template": "section",
+   "id": "sicp-c2-building-abstractions-with-data-p06",
+   "kicker": "أوّل تشغيل",
+   "kicker_en": "First run",
+   "title": "التمثيل يظهر من الخلل",
+   "title_en": "The representation leaks",
+   "items": [
+    "نصف زائد ثلث يساوي خمسة أسداس",
+    "وثلث زائد ثلث يعطي ستة أتساع",
+    "العدد نفسه، والشكل مختلف"
+   ],
+   "narration": "نشغّل البرنامج فيعمل: نصف زائد ثلث يساوي خمسة أسداس. ثمّ ثلث زائد ثلث يعطي ستة أتساع. النتيجة صحيحة في القيمة، لكن الشكل يفضح أنّ التمثيل لم يُختزل إلى أبسط صورة، وأنّ الاختزال ليس من عمل الجمع بل من عمل البانيّ.",
+   "duration": 25.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "sicp-c2-building-abstractions-with-data-p07",
+   "kicker": "إصلاح في مكان واحد",
+   "kicker_en": "One place to fix",
+   "title": "تغيير البانيّ وحده",
+   "title_en": "Change the constructor alone",
+   "items": [
+    "gcd داخل make-rat",
+    "ولا يُمسّ add-rat ولا mul-rat",
+    "هذا هو الربح كلّه"
+   ],
+   "narration": "الإصلاح كلّه في البانيّ: نحسب القاسم المشترك الأكبر قبل بناء الزوج ونقسم عليه. ولم يُعدَّل أيّ إجراء آخر، لا الجمع ولا الضرب ولا القسمة. عدد كسريّ اختُزل عند البناء، وبقيّة الحزمة لم تشعر بشيء.",
+   "duration": 21.2,
+   "reveal_at": "auto",
+   "code": "(define (make-rat n d)\n  (let ((g (gcd n d)))\n    (cons (/ n g) (/ d g))))",
+   "code_caption": "البانيّ الجديد: الاختزال عند البناء"
+  },
+  {
+   "template": "section",
+   "id": "sicp-c2-building-abstractions-with-data-p08",
+   "kicker": "حواجز التجريد",
+   "kicker_en": "Abstraction barriers",
+   "title": "كل مستوى واجهة",
+   "title_en": "Every level an interface",
+   "items": [
+    "أعلى: add-rat و div-rat",
+    "وسط: make-rat و numer و denom",
+    "أسفل: cons و car و cdr"
+   ],
+   "narration": "لنرسم النظام طبقات. الأعلى برامج تستخدم الأعداد الكسريّة من حيث الجمع والقسمة والمساواة. والوسط تمثيلها بالبسط والمقام. والأسفل الأزواج. والخطوط بينها حواجز تجريد: كل مستوى يتكلّم مع الذي تحته بالإجراءات فقط، ولا يعرف كيف نُفّذت.",
+   "duration": 21.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "sicp-c2-building-abstractions-with-data-p09",
+   "kicker": "قرار مؤجَّل",
+   "kicker_en": "A decision deferred",
+   "title": "الاختزال عند البناء أم عند التحديد",
+   "title_en": "Reduce at construction or at selection",
+   "items": [
+    "الحاجز يسمح بتأخير القرار",
+    "والبرامج فوقه لا تتغيّر",
+    "نختار بحسب كثافة الاستخدام"
+   ],
+   "narration": "هناك تمثيل بديل: أن نؤجّل الاختزال إلى وقت التحديد، فيحسب numer القاسم المشترك في كل استدعاء. والحاجز هو ما يجعل هذا القرار قابلًا للتأخير: نختار بحسب كثافة استخدامنا للبسط والمقام، ولا يتغيّر شيء فوق الحاجز.",
+   "duration": 21.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "sicp-c2-building-abstractions-with-data-p10",
+   "kicker": "ما البيانات؟",
+   "kicker_en": "What is data",
+   "title": "البيانات شرطٌ لا جوهر",
+   "title_en": "Data is a condition",
+   "items": [
+    "ليست كل ثلاثيّة إجراءات بيانات",
+    "الشرط: البسط على المقام يساوي الأصل",
+    "ويمكن تمثيل الزوج بإجراء"
+   ],
+   "narration": "ثمّ السؤال الأعمق: ما المقصود بالبيانات؟ ليست كل ثلاثية من الإجراءات تمثيلًا صالحًا. الشرط أنّ قسمة البسط على المقام تُعيد ما بنيناه. وبهذا الشرط وحده يمكن تمثيل الزوج نفسه بإجراء يستقبل صفرًا أو واحدًا، وهذا أصل تمرير الرسائل.",
+   "duration": 23.8,
+   "reveal_at": "auto",
+   "code": "(define (cons x y)\n  (lambda (m) (if (= m 0) x y)))\n(define (car z) (z 0))\n(define (cdr z) (z 1))",
+   "code_caption": "زوج بلا بنية بيانات: إجراء يستقبل اختيارًا"
+  },
+  {
+   "template": "closing",
+   "id": "sicp-c2-building-abstractions-with-data-p11",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "البيانات الهرميّة وخاصّيّة الإغلاق",
+   "title_en": "2.2 Hierarchical Data and the Closure Property",
+   "byline": "2.2",
+   "url": "/book/sicp/c2-building-abstractions-with-data/2-2/",
+   "note": "Structure and Interpretation of Computer Programs — Abelson & Sussman (CC BY-SA 4.0) · creativecommons.org/licenses/by-sa/4.0",
+   "narration": "في القسم التالي بيانات أكثر تعقيدًا: البيانات الهرميّة وخاصّيّة الإغلاق.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

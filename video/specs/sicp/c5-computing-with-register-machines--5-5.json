@@ -1,0 +1,203 @@
+{
+ "id": "sicp/c5-computing-with-register-machines--5-5",
+ "book": "sicp",
+ "title": "5.5 Compilation (التصريف)",
+ "head_left": "Structure and Interpretation of Computer Programs (بنية وتفسير برامج الحاسوب)",
+ "head_right": "Section 5.5 (القسم 5.5)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/sicp/c5-computing-with-register-machines--5-5.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "sicp-c5-computing-with-register-machines-p01",
+   "kicker": "آلة بلا مفسّر",
+   "kicker_en": "A machine without an interpreter",
+   "title": "نشغّل Scheme بلا تفسير",
+   "title_en": "Run Scheme without interpreting",
+   "items": [
+    "متحكّم المقيّم يفسّر البرامج",
+    "ومساراته عامّة تكفي أيّ احتساب",
+    "فهل نحتاج المفسّر دائمًا؟"
+   ],
+   "narration": "المُقيّم ذو التحكّم الصريح آلة مسجّلات متحكّمها يفسّر برامج Scheme. ومسارات بياناته عامّة: تكفي لأداء أيّ احتساب نرغبه، بشرط متحكّم مناسب. وسؤال هذا القسم: كيف نشغّل برامج Scheme على آلة متحكّمها ليس مفسّر Scheme؟",
+   "duration": 21.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "sicp-c5-computing-with-register-machines-p02",
+   "kicker": "التفسير",
+   "kicker_en": "Interpretation",
+   "title": "اجتياز الشجرة",
+   "title_en": "Walking the tree",
+   "items": [
+    "البرنامج المصدر بنية بيانات",
+    "المفسّر يجتازها ويحلّلها",
+    "ويحاكي سلوكها بنداء الأوليّات"
+   ],
+   "narration": "الاستراتيجية الأولى هي التفسير. المفسّر المكتوب باللغة الأصليّة للآلة يهيّئها لتنفيذ برامج بلغة أخرى، والبرنامج المصدر يمثَّل بنية بيانات، والمفسّر يجتاز هذه البنية محلّلًا، ويحاكي السلوك المقصود بنداء الإجراءات الأوّلية المناسبة من مكتبته.",
+   "duration": 20.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "sicp-c5-computing-with-register-machines-p03",
+   "kicker": "التصريف",
+   "kicker_en": "Compilation",
+   "title": "ترجمة إلى لغة الآلة",
+   "title_en": "Translate to the machine's language",
+   "items": [
+    "المصرِّف يترجم لا يحاكي",
+    "برنامج مصدري يصير برنامجًا هدفًا",
+    "مكافئًا وبلغة الآلة الأصليّة"
+   ],
+   "narration": "الاستراتيجية الثانية هي التصريف. المصرِّف يترجم برنامجًا مصدريًّا إلى برنامج مكافئ هو البرنامج الهدف، مكتوب بلغة الآلة الأصليّة. ومصرّفنا في هذا القسم يترجم Scheme إلى تعليمات تنفّذها مسارات بيانات آلة المُقيّم ذاتها.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "sicp-c5-computing-with-register-machines-p04",
+   "kicker": "المقايضة",
+   "kicker_en": "The trade",
+   "title": "سرعة مقابل مرونة",
+   "title_en": "Speed against flexibility",
+   "items": [
+    "المصرَّف أسرع في التنفيذ",
+    "والمفسَّر يبقى متاحًا للفحص والتعديل",
+    "فالبيئات الحديثة تخلط الاثنين"
+   ],
+   "narration": "التصريف أسرع في التنفيذ، لأنّ التحليل يقع مرّة واحدة لا في كلّ تقييم. والتفسير أقوى في التطوير التفاعليّ، لأنّ البرنامج المصدر متاح في زمن التشغيل للفحص والتعديل، ويمكن إضافة برامج جديدة أثناء التصحيح. ولذلك تخلط بيئات التطوير الحديثة الاستراتيجيتين.",
+   "duration": 24.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "sicp-c5-computing-with-register-machines-p05",
+   "kicker": "الأعراف",
+   "kicker_en": "Conventions",
+   "title": "الشيفرة المصرَّفة تلتقي بالمفسَّرة",
+   "title_en": "Compiled meets interpreted",
+   "items": [
+    "env للبيئة، argl للمعطيات",
+    "proc للإجراء، val للجواب",
+    "continue لموضع العودة"
+   ],
+   "narration": "لكي يستطيع الجزء المصرَّف أن ينداء الجزء المفسَّر، نصمّم المصرِّف على أعراف المفسّر نفسها: البيئة في env، وقوائم المعطيات في argl، والإجراء في proc، والجواب في val، وموضع العودة في continue. فالشيفرة المصرَّفة تؤدّي في الجوهر عمليات المسجّل ذاتها.",
+   "duration": 24.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "sicp-c5-computing-with-register-machines-p06",
+   "kicker": "الحيلة",
+   "kicker_en": "The trick",
+   "title": "اجتز ولا تنفّذ",
+   "title_en": "Walk, do not execute",
+   "items": [
+    "المصرِّف يجتاز التعبير كالمفسّر",
+    "لكنّه لا ينفّذ التعليمة",
+    "بل يراكمها في تسلسل"
+   ],
+   "narration": "من هذا الوصف تخرج استراتيجية المصرِّف الأوّليّ: نجتاز التعبير بالطريقة التي يجتازه المفسّر، وحين نصادف تعليمة مسجّل كان المفسّر سيؤدّيها، لا نؤدّيها بل نراكمها في تسلسل. والتسلسل المتراكم هو شيفرة الهدف.",
+   "duration": 19.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "sicp-c5-computing-with-register-machines-p07",
+   "kicker": "مثال صغير",
+   "kicker_en": "A small example",
+   "title": "(f 84 96) مرّتين",
+   "title_en": "(f 84 96), twice",
+   "items": [
+    "المفسّر يصنّف في كلّ تقييم",
+    "ويتحقّق من نهاية المعاملات",
+    "والمصرِّف يحلّل مرّة واحدة"
+   ],
+   "narration": "خذ التركيب (f 84 96). المفسّر، في كلّ مرّة يقيّمه، يكتشف أنّه تطبيق إجراء، ويتحقّق من أنّ له معاملين، ثمّ يبني القائمة ويطبّق. أمّا المصرِّف فيحلّل التعبير مرّة واحدة، حين يُنتج التعليمات، فتأتي شيفرة الهدف بتعليمات التقييم والتطبيق مباشرة.",
+   "duration": 24.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "sicp-c5-computing-with-register-machines-p08",
+   "kicker": "المكدّس",
+   "kicker_en": "The stack",
+   "title": "ما لا يحتاجه المصرَّف",
+   "title_en": "What the compiler can skip",
+   "items": [
+    "المفسّر يستعدّ لأيّ طارئ فيحفظ",
+    "والمصرِّف يعرف بنية التعبير",
+    "فيسقط الحفظ غير الضروريّ"
+   ],
+   "narration": "المفسّر يجب أن يكون مستعدًّا لأيّ طارئ، فيحفظ قبل تقييم أيّ تعبير جزئي كلّ المسجّلات التي ستلزم لاحقًا. والمصرِّف يعرف التعبير الذي يعالجه بالضبط، فيستثمر بنيته ويسقط عمليات المكدّس غير الضروريّة. وفي مثالنا العامل رمز، فبحثه لا يغيّر مسجّلًا، فلا حاجة إلى حفظ واستعادة.",
+   "duration": 27.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "sicp-c5-computing-with-register-machines-p09",
+   "kicker": "بنية المصرِّف",
+   "kicker_en": "The compiler's structure",
+   "title": "هدف وربط",
+   "title_en": "Target and linkage",
+   "items": [
+    "compile يحلّل نوع التعبير",
+    "target: المسجّل الذي يُوضع فيه الجواب",
+    "linkage: next أو return أو ملصق"
+   ],
+   "narration": "compile هو الإجراء الأعلى في المصرِّف، يقابل eval في الفصل الرابع. يأخذ التعبير وهدفًا هو المسجّل الذي تُوضع فيه القيمة، وواصف ربط يحدّد ما تفعله الشيفرة بعد انتهائها: أن تتابع إلى التعليمة التالية، أو تعود من الإجراء، أو تقفز إلى ملصق مسمّى. ولكلّ نوع تعبير مولّد شيفرة متخصّص.",
+   "duration": 30.0,
+   "reveal_at": "auto",
+   "code": "(define (compile exp target linkage)\n  (cond ((self-evaluating? exp) ...)\n        ((variable? exp) (compile-variable exp target linkage))\n        ((if? exp) (compile-if exp target linkage))\n        ((application? exp) (compile-application exp target linkage))\n        ...))",
+   "code_caption": "تحليل حالات يوزّع على مولّدات الشيفرة"
+  },
+  {
+   "template": "section",
+   "id": "sicp-c5-computing-with-register-machines-p10",
+   "kicker": "العنوان المعجمي",
+   "kicker_en": "Lexical addressing",
+   "title": "أعرف أين يسكن المتغيّر",
+   "title_en": "Knowing where the variable lives",
+   "items": [
+    "المصرِّف يعرف الإطار مسبقًا",
+    "فيصل إليه مباشرة",
+    "بدلًا من بحث في البيئة"
+   ],
+   "narration": "هناك تحسين آخر: المصرِّف بعد التحليل يعرف في كثير من الحالات في أيّ إطار يقع متغيّر بعينه، فيصل إليه مباشرة بدلًا من البحث عنه بالاسم في البيئة. هذا هو العنوان المعجمي، وهو تحسين لا يقدر عليه المفسّر لأنّه لا يرى البرنامج كلّه مرّة واحدة.",
+   "duration": 27.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "sicp-c5-computing-with-register-machines-p11",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أتممت الكتاب",
+   "title_en": "You finished the book",
+   "byline": "التصريف",
+   "url": "/book/sicp/",
+   "note": "Structure and Interpretation of Computer Programs — Abelson & Sussman (CC BY-SA 4.0) · creativecommons.org/licenses/by-sa/4.0",
+   "narration": "أتممتَ الكتاب. من الاستبدال إلى المُقيّم إلى الآلة إلى المصرِّف: خمسة فصول تصنع آلة تفهم لغتك.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

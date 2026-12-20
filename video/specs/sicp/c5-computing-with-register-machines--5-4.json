@@ -1,0 +1,189 @@
+{
+ "id": "sicp/c5-computing-with-register-machines--5-4",
+ "book": "sicp",
+ "title": "5.4 The Explicit-Control Evaluator (المقيّم ذو التحكّم الصريح)",
+ "head_left": "Structure and Interpretation of Computer Programs (بنية وتفسير برامج الحاسوب)",
+ "head_right": "Section 5.4 (القسم 5.4)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/sicp/c5-computing-with-register-machines--5-4.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "sicp-c5-computing-with-register-machines-p01",
+   "kicker": "من المُقيّم إلى آلة",
+   "kicker_en": "From evaluator to machine",
+   "title": "نفس الخوارزمية بمسجّلات",
+   "title_en": "The same algorithm in registers",
+   "items": [
+    "المُقيّم التعاكسيّ وصف eval و apply",
+    "هنا نصف الآليات نفسها",
+    "بمسجّلات ومكدّس"
+   ],
+   "narration": "حوّلنا في أوّل الفصل برامج Scheme بسيطة إلى آلات مسجّلات. والآن نحوّل برنامجًا أعقد: المُقيّم التعاكسيّ نفسه. فالمُقيّم ذو التحكّم الصريح يصف آليات نداء الإجراءات وتمرير المعطيات من حيث عمليات على المسجّلات والمكدّس، ويمكن أن يُنفَّذ بمحاكينا أو يُبنى عتادًا.",
+   "duration": 25.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "sicp-c5-computing-with-register-machines-p02",
+   "kicker": "العتاد",
+   "kicker_en": "The hardware",
+   "title": "رقاقة تُقيّم Scheme",
+   "title_en": "A chip that evaluates Scheme",
+   "items": [
+    "مصمّمو الرقاقة بدأوا من مسار البيانات والمتحكّم",
+    "ثمّ أتمتوا التخطيط",
+    "فالمقيّم آلة كأيّ آلة"
+   ],
+   "narration": "لم يبقَ هذا وصفًا نظريًّا: صُمّمت رقاقة سيليكون تعمل مُقيّمًا لـScheme، بدأ مصمّموها من مواصفات مسار البيانات والمتحكّم لآلة مسجّلات تشبه ما نصفه هنا، ثمّ استخدموا برامج أتمتة التصميم لبناء تخطيط الدارة. فالمُقيّم، في النهاية، آلة.",
+   "duration": 22.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "sicp-c5-computing-with-register-machines-p03",
+   "kicker": "المسجّلات",
+   "kicker_en": "The registers",
+   "title": "سبعة مسجّلات ومكدّس",
+   "title_en": "Seven registers and a stack",
+   "items": [
+    "exp التعبير، env البيئة",
+    "val القيمة، continue العودة",
+    "proc و argl و unev للتطبيقات"
+   ],
+   "narration": "آلتنا مكدّس وسبعة مسجّلات. exp يحمل التعبير المطلوب تقييمه، وenv البيئة التي يُقيَّم فيها، وval القيمة الناتجة عند النهاية، وcontinue موضع العودة. أمّا proc وargl وunev فتُستخدم في تقييم التركيبات: الإجراء، وقائمة المعطيات المجموعة، وقائمة ما بقي منها.",
+   "duration": 23.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "sicp-c5-computing-with-register-machines-p04",
+   "kicker": "continue",
+   "kicker_en": "continue",
+   "title": "التعاوب بلا نداء",
+   "title_en": "Recursion without calling",
+   "items": [
+    "المُقيّم يستدعي نفسه",
+    "فأين يعود بعد التقييم الجزئيّ؟",
+    "الجواب في continue"
+   ],
+   "narration": "المُقيّم يحتاج أن يستدعي نفسه: تقييم تعبير يتطلّب تقييم تعابيره الجزئية. وآلة المسجّلات لا تعرف النداء التعاودي كما تعرفه اللغات العالية، فتحتفظ بموضع العودة في المسجّل continue، وتعود إليه بـgoto. هذا هو التعاوب مصنوعًا بيدنا.",
+   "duration": 21.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "sicp-c5-computing-with-register-machines-p05",
+   "kicker": "eval-dispatch",
+   "kicker_en": "eval-dispatch",
+   "title": "سلسلة اختبارات",
+   "title_en": "A chain of tests",
+   "items": [
+    "كل نوع تعبير واختباره",
+    "branch يقفز إلى معالجته",
+    "وإلا: نوع مجهول"
+   ],
+   "narration": "قلب المُقيّم سلسلة تعليمات تبدأ عند eval-dispatch، وهي تقابل الإجراء eval في الفصل الرابع. لكلّ نوع من التعبيرات اختبار: هل هو ذاتيّ التقييم؟ متغيّر؟ مقتبس؟ إحلال؟ تعريف؟ شرط؟ لامدا؟ فإذا نجح اختبار قفز branch إلى المعالجة الخاصة به، وإلا فهو نوع مجهول.",
+   "duration": 26.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "sicp-c5-computing-with-register-machines-p06",
+   "kicker": "البسيطة",
+   "kicker_en": "The simple ones",
+   "title": "ضع القيمة وارجع",
+   "title_en": "Set val, then return",
+   "items": [
+    "الأعداد والمتغيّرات والاقتباسات",
+    "ولامدا كذلك",
+    "ضع في val واذهب إلى continue"
+   ],
+   "narration": "التعابير البسيطة لا تعابير جزئية لها. فالعدد يعيد نفسه في val، والمتغيّر يُبحث عن قيمته في env، والمقتبس يُعاد كما هو، ولامدا يصير إجراءً بحزم وسائطه وجسمه وبيئته. وفي كلّ حالة: ضع القيمة في val ثمّ اذهب إلى الموضع المحفوظ في continue.",
+   "duration": 26.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "sicp-c5-computing-with-register-machines-p07",
+   "kicker": "التطبيق",
+   "kicker_en": "Application",
+   "title": "العامل أوّلًا",
+   "title_en": "The operator first",
+   "items": [
+    "قيّم العامل ليصير إجراءً",
+    "واحفظ البيئة والمعاملات",
+    "ثمّ عُد إلى ev-appl-did-operator"
+   ],
+   "narration": "تطبيق الإجراء تركيبة فيها عامل ومعاملات. نبدأ بالعامل: نضعه في exp ونذهب إلى eval-dispatch، لكنّنا نحفظ env قبل ذلك لأنّنا سنحتاجها لتقييم المعاملات، ونحفظ قائمة المعاملات في unev، ونُعدّ continue للعودة إلى ev-appl-did-operator.",
+   "duration": 20.6,
+   "reveal_at": "auto",
+   "code": "ev-application\n  (save continue)\n  (save env)\n  (assign unev (op operands) (reg exp))\n  (save unev)\n  (assign exp (op operator) (reg exp))\n  (assign continue (label ev-appl-did-operator))\n  (goto (label eval-dispatch))",
+   "code_caption": "ثلاث عمليات حفظ قبل القفز"
+  },
+  {
+   "template": "section",
+   "id": "sicp-c5-computing-with-register-machines-p08",
+   "kicker": "المكدّس",
+   "kicker_en": "The stack",
+   "title": "ما يجب أن يبقى",
+   "title_en": "What must survive",
+   "items": [
+    "save قبل النداء، restore بعده",
+    "كل قيمة ستلزم لاحقًا تُحفظ",
+    "والمكدّس هو الذاكرة التي تجعل التعاوب ممكنًا"
+   ],
+   "narration": "انظر إلى التعليمات: قبل كلّ قفزة إلى eval-dispatch نحدّد ما يجب أن يبقى. كل قيمة ستلزم بعد العودة تُحفظ على المكدّس، وتُستعاد بعدها. هذا الانضباط هو ما يجعل التعاوب ممكنًا بلا نداء، وهو أيضًا مصدر ما نسمّيه فيض المكدّس.",
+   "duration": 24.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "sicp-c5-computing-with-register-machines-p09",
+   "kicker": "حلقة المعطيات",
+   "kicker_en": "The argument loop",
+   "title": "اجمع المعطيات في argl",
+   "title_en": "Collect into argl",
+   "items": [
+    "argl تبدأ قائمة فارغة",
+    "كل دورة تقيّم معاملًا وتضمّه",
+    "ثمّ apply-dispatch"
+   ],
+   "narration": "بعد تقييم العامل نستعيد قائمة المعاملات والبيئة، ونهيّئ argl قائمةً فارغة، ونضع الإجراء في proc. فإن لم تكن هناك معاملات انتقلنا مباشرة إلى apply-dispatch. وإلا حفظنا proc وبدأنا حلقة: كلّ دورة تقيّم معاملًا وتضمّ نتيجته إلى argl، حتى ينتهي الجميع.",
+   "duration": 25.0,
+   "reveal_at": "auto",
+   "code": "ev-appl-operand-loop\n  (save argl)\n  (assign exp (op first-operand) (reg unev))\n  (test (op last-operand?) (reg unev))\n  (branch (label ev-appl-last-arg))\n  (save env)\n  (save unev)\n  (assign continue (label ev-appl-accumulate-arg))\n  (goto (label eval-dispatch))",
+   "code_caption": "حلقة على المعاملات، والحفظ قبل كلّ قفزة"
+  },
+  {
+   "template": "closing",
+   "id": "sicp-c5-computing-with-register-machines-p10",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التصريف",
+   "title_en": "5.5 Compilation",
+   "byline": "5.5",
+   "url": "/book/sicp/c5-computing-with-register-machines/5-5/",
+   "note": "Structure and Interpretation of Computer Programs — Abelson & Sussman (CC BY-SA 4.0) · creativecommons.org/licenses/by-sa/4.0",
+   "narration": "في القسم التالي نترجم بدلًا من أن نفسّر: مصرِّف.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

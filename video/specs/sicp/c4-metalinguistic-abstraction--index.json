@@ -1,0 +1,202 @@
+{
+ "id": "sicp/c4-metalinguistic-abstraction",
+ "book": "sicp",
+ "title": "Chapter 4 (التجريد فوق اللغوي)",
+ "head_left": "Structure and Interpretation of Computer Programs (بنية وتفسير برامج الحاسوب)",
+ "head_right": "Chapter 4 (الفصل 4)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/sicp/c4-metalinguistic-abstraction--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "sicp-c4-metalinguistic-abstraction-p01",
+   "kicker": "افتتاح الفصل",
+   "kicker_en": "Chapter opening",
+   "title": "اللغة الثابتة لا تكفي",
+   "title_en": "A fixed language runs out",
+   "items": [
+    "المبرمج الخبير يضبط التعقيد بالتقنيات نفسها",
+    "يجمّع ويجرّد ويحفظ الوحدانية",
+    "لكنّ المسائل تزداد تعقيدًا"
+   ],
+   "narration": "رأينا في تصميم البرامج أنّ المبرمج الخبير يضبط التعقيد بالتقنيات التي يستخدمها مصمّمو النظم كلّها: يجمّع الأوليّات، ويجرّد المركّبات، ويحفظ الوحدانية بنظرة واسعة إلى بنية النظام. لكنّنا كلما واجهنا مسائل أعقد، وجدنا أنّ لغة واحدة ثابتة لا تكفي.",
+   "duration": 23.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "sicp-c4-metalinguistic-abstraction-p02",
+   "kicker": "جموح اللغات",
+   "kicker_en": "The profusion of languages",
+   "title": "لكل مستوى لغته",
+   "title_en": "Each level its own language",
+   "items": [
+    "اللغة الآلية تتكلّم بالبتّات والتعليمات",
+    "واللغة العالية تخفي ذلك",
+    "وتعطينا تركيبًا وتجريدًا أوسع"
+   ],
+   "narration": "البرمجة مكسوّة بجموح من اللغات. فاللغة الآلية تعنى بتمثيل البيانات والتحكّم من حيث البتّات والتعليمات الأوّلية، ومبرمجها يستخدم العتاد المعطى بكفاءة. واللغات العالية تُخفي تلك الهموم، وتقدّم وسائل تركيب وتجريد تصلح لتنظيم أوسع.",
+   "duration": 20.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "sicp-c4-metalinguistic-abstraction-p03",
+   "kicker": "التجريد فوق اللغوي",
+   "kicker_en": "Metalinguistic abstraction",
+   "title": "نبني لغة لا نستعملها فقط",
+   "title_en": "Build the language, not just use it",
+   "items": [
+    "إرساء لغات جديدة استراتيجية لضبط التعقيد",
+    "أوّليّات وتركيب وتجريد للمسألة",
+    "وفي البرمجة نستطيع تنفيذها أيضًا"
+   ],
+   "narration": "إرساء لغات جديدة استراتيجية قوية لضبط التعقيد: نعزّز قدرتنا على مسألة معقّدة بتبنّي لغة تصفها، ومن ثمّ التفكير فيها، بأوّليات ووسائل تركيب وتجريد تصلح لها. وفي البرمجة نستطيع أن نصوغ اللغة الجديدة وأن ننفّذها ببناء مُقيّم.",
+   "duration": 22.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "sicp-c4-metalinguistic-abstraction-p04",
+   "kicker": "المُقيّم",
+   "kicker_en": "The evaluator",
+   "title": "المعنى برنامج آخر",
+   "title_en": "Meaning is another program",
+   "items": [
+    "المُقيّم يأخذ تعبيرًا فيؤدّي ما يلزم لتقييمه",
+    "وهو برنامج كأيّ برنامج",
+    "فنصير مصمّمي لغات"
+   ],
+   "narration": "المُقيّم إجراء يؤدّي، حين يُطبَّق على تعبير، الأفعال المطلوبة لتقييم ذلك التعبير. وأهمّ فكرة في البرمجة أنّ المُقيّم، الذي يحدّد معنى التعابير في لغة، هو بمثابة برنامج آخر. وإدراك ذلك يغيّر صورتنا عن أنفسنا: نصير مصمّمي لغات لا مستخدمين لها فقط.",
+   "duration": 25.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "sicp-c4-metalinguistic-abstraction-p05",
+   "kicker": "كل برنامج لغة",
+   "kicker_en": "Every program a language",
+   "title": "نظام كثيرات الحدود لغة",
+   "title_en": "A polynomial system is a language",
+   "items": [
+    "نظام كثيرات الحدود في 2.5.3",
+    "محاكي المنطق وناشر القيود",
+    "وعلوم الحاسوب: بناء اللغات الوصفية"
+   ],
+   "narration": "بل يمكن اعتبار أيّ برنامج تقريبًا مُقيّمًا للغة ما. فنظام كثيرات الحدود يجسّد قواعد الحساب على كثيرات الحدود، ومحاكي المنطق الرقمي وناشر القيود لغتان مشروعتان لكل منهما أوّلياتها. ومن هذا المنظور تصبح علوم الحاسوب انضباط بناء اللغات الوصفية الملائمة.",
+   "duration": 24.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "sicp-c4-metalinguistic-abstraction-p06",
+   "kicker": "المُقيّم التعاكسيّ",
+   "kicker_en": "The metacircular evaluator",
+   "title": "مُقيّم مكتوب باللغة نفسها",
+   "title_en": "Written in the language it evaluates",
+   "items": [
+    "Lisp تصلح لهذا لتمثيلها التعابير",
+    "نصف Scheme ننفّذها بـScheme",
+    "والدوران ظاهريّ لا حقيقيّ"
+   ],
+   "narration": "سنكتب مُقيّم Lisp بلغة Lisp نفسها. قد يبدو الأمر دورانيًّا: نقيّم برامج Lisp بمُقيّم منفَّذ بـLisp. لكنّ التقييم عمليّة، وLisp أداتنا لوصف العمليات، فوصف التقييم بها أمر ملائم. ويُقال عن مُقيّم مكتوب باللغة التي يقيّمها إنّه تعاكسيّ.",
+   "duration": 23.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "sicp-c4-metalinguistic-abstraction-p07",
+   "kicker": "عصران",
+   "kicker_en": "Two clauses",
+   "title": "قيّم ثمّ طبّق",
+   "title_en": "Eval, then apply",
+   "items": [
+    "لتقييم تركيبة: قيّم الأجزاء ثمّ طبّق",
+    "ولتطبيق إجراء: قيّم الجسم في بيئة جديدة",
+    "والإطار يربط الوسائط بالمعطيات"
+   ],
+   "narration": "المُقيّم التعاكسيّ صياغة بـScheme لنموذج البيئة، وله عصران. لتقييم تركيبة، قيّم التعابير الجزئية ثمّ طبّق قيمة العامل على قيم المعاملات. ولتطبيق إجراء مركّب، قيّم جسمه في بيئة جديدة يمتدّ فيها إطار تربط فيه الوسائط الشكلية بالمعطيات.",
+   "duration": 22.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "sicp-c4-metalinguistic-abstraction-p08",
+   "kicker": "الدورة",
+   "kicker_en": "The cycle",
+   "title": "تنزل حتى الأوليّات",
+   "title_en": "Down to the primitives",
+   "items": [
+    "تعبيرات في بيئات تُختزل إلى تطبيقات",
+    "تطبيقات تُختزل إلى تعبيرات جديدة",
+    "حتى رموز تُبحث وإجراءات أوّلية تُطبَّق"
+   ],
+   "narration": "بهذين العصرين تُختزل التعابير المطلوب تقييمها في بيئات إلى إجراءات تُطبَّق على معطيات، وتُختزل تلك إلى تعبيرات جديدة تُقيَّم في بيئات جديدة، وهكذا حتى ننزل إلى رموز تُبحث قيمها في البيئة، وإلى إجراءات أوّلية تُطبَّق مباشرة. هذه دورة eval و apply.",
+   "duration": 25.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "sicp-c4-metalinguistic-abstraction-p09",
+   "kicker": "الصياغة المجرّدة",
+   "kicker_en": "Abstract syntax",
+   "title": "المُقيّم لا يعرف التمثيل",
+   "title_en": "The evaluator knows no representation",
+   "items": [
+    "assignment? بدلًا من فحص القائمة",
+    "ومحدِّدات مجرّدة لأجزاء التعبير",
+    "فتغيير الصياغة يصير سهلًا"
+   ],
+   "narration": "التنفيذ يعتمد على تجريد البيانات ليبقى المُقيّم مستقلًّا عن تمثيل اللغة. فبدلًا من الالتزام بأنّ الإحلال قائمة تبدأ بالرمز set!، نستخدم محمولًا مجرّدًا assignment? ومحدِّدين مجرّدين لأجزائه. وبهذا يصير تغيير صياغة اللغة أمرًا سهلًا.",
+   "duration": 21.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "sicp-c4-metalinguistic-abstraction-p10",
+   "kicker": "الربح",
+   "kicker_en": "The payoff",
+   "title": "قواعد تقييم بديلة",
+   "title_en": "Alternative evaluation rules",
+   "items": [
+    "المُقيّم برنامج، فيقبل التعديل",
+    "ترتيب اعتياديّ في 4.2",
+    "ولا حتمية في 4.3 ومنطق في 4.4"
+   ],
+   "narration": "الميزة الكبرى أنّ المُقيّم صار برنامجًا في متناول أيدينا، فنستطيع تنفيذ قواعد تقييم بديلة بتعديله. فسنغيّره في القسم التالي ليوفّر التقييم بالترتيب الاعتيادي، ثمّ نجعله غير حتميّ في القسم الذي بعده، ثمّ ننفّذ بلغة البرمجة المنطقية التي تعبّر عن المعرفة بالعلاقات.",
+   "duration": 25.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "sicp-c4-metalinguistic-abstraction-p11",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تنويعات على Scheme — التقييم المتأخّر",
+   "title_en": "4.2 Variations on a Scheme — Lazy Evaluation",
+   "byline": "4.2",
+   "url": "/book/sicp/c4-metalinguistic-abstraction/4-2/",
+   "note": "Structure and Interpretation of Computer Programs — Abelson & Sussman (CC BY-SA 4.0) · creativecommons.org/licenses/by-sa/4.0",
+   "narration": "في القسم التالي نغيّر قاعدة التقييم: التقييم الكسول.",
+   "reveal_at": "auto",
+   "duration": 14,
+   "title_px": 68
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "id": "sicp/c0-frontmatter--taqdimah",
+ "book": "sicp",
+ "title": "Foreword (تقدمة)",
+ "head_left": "Structure and Interpretation of Computer Programs (بنية وتفسير برامج الحاسوب)",
+ "head_right": "Foreword (تقدمة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/sicp/c0-frontmatter--taqdimah.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "sicp-c0-frontmatter-p01",
+   "kicker": "تقدمة الكتاب",
+   "kicker_en": "The foreword",
+   "title": "الجميع يُبرمجون",
+   "title_en": "Everyone programs",
+   "items": [
+    "المعلّمون والجنرالات والآباء يُبرمجون",
+    "الجيوش والطلبة مُبرمَجة",
+    "لتُقدّر البرمجة فعلًا، اقرأ برامج واكتبها"
+   ],
+   "narration": "يفتتح بيرليس التقدمة بملاحظة واسعة: المعلّمون والجنرالات وأخصائيو التغذية وعلماء النفس والآباء يُبرمجون، والجيوش والطلبة مُبرمَجة. ولكي تُقدّر البرمجة كنشاط فكري قائم بذاته، لا بدّ أن تقرأ برامج حاسوبية وتكتبها، وكثيرًا منها.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "sicp-c0-frontmatter-p02",
+   "kicker": "البؤر الثلاث",
+   "kicker_en": "The three foci",
+   "title": "كل برنامج نموذج",
+   "title_en": "Every program is a model",
+   "items": [
+    "العقل البشريّ",
+    "مجموعات برامج الحاسوب",
+    "والحاسوب نفسه"
+   ],
+   "narration": "الموضوع يورّطنا في ثلاث بؤر: العقل البشري، ومجموعات برامج الحاسوب، والحاسوب نفسه. وكل برنامج حاسوبي نموذج يُفقَس في العقل لعمليات حقيقية أو ذهنية، ولا يرضينا رضاءً دائمًا، فنغيّره كلما تعمّق تصوّرنا للنموذج.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "sicp-c0-frontmatter-p03",
+   "kicker": "الشرط القاسي",
+   "kicker_en": "The hard condition",
+   "title": "خادم لا يرحم",
+   "title_en": "An unforgiving servant",
+   "items": [
+    "البرنامج يجب أن يكون صحيحًا",
+    "نقتنع بالصحّة عبر الحجّة",
+    "والبرامج الكبيرة نادرًا ما تُبرهَن"
+   ],
+   "narration": "مهما بلغ الحاسوب من قوّة فهو مُشرِّف قاس: يجب أن تكون برامجه صحيحة، وأن يكون ما نريد قوله معبَّرًا عنه بدقة في كل تفصيل. ونقتنع بصحّة البرامج عبر الحجّة، لكن البرامج الكبيرة نادرًا ما ترافقها براهين كاملة، فنتعلّم بنيات قياسية موثوقة وندمجها.",
+   "duration": 26.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "sicp-c0-frontmatter-p04",
+   "kicker": "Lisp و Pascal",
+   "kicker_en": "Lisp and Pascal",
+   "title": "الهرم والكائن الحيّ",
+   "title_en": "The pyramid and the organism",
+   "items": [
+    "Pascal لبناء الأهرامات",
+    "Lisp لبناء الكائنات الحيّة",
+    "مئة دالّة على بنية واحدة أفضل"
+   ],
+   "narration": "ثمّ مقارنة صارت مثلًا: Pascal لبناء الأهرامات، بنيات ثابتة مهيبة تشيّدها جيوش تدفع كتلًا ثقيلة. وLisp لبناء الكائنات الحيّة، بنيات ديناميكية تشيّدها فرق صغيرة. والمبادئ التنظيمية واحدة، إلا أنّ المرونة الموكولة للمبرمج الفرداني في Lisp أكبر بمرتبة.",
+   "duration": 23.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "sicp-c0-frontmatter-p05",
+   "kicker": "الثمن",
+   "kicker_en": "The price",
+   "title": "بساطة النحو عبء وحرّية",
+   "title_en": "Simplicity is both burden and freedom",
+   "items": [
+    "لا تحليل نحويّ يعوق النموّ",
+    "ولا شيء يُكتب دون دوالّ تقديرية",
+    "اخترع ولائم، وجُن وأعِد الاختراع"
+   ],
+   "narration": "بساطة نحو Lisp ودلالاتها هي التي تُعفي المبرمج من معالجات اللغة، وهي نفسها التي تضع العبء عليه. فلا يُكتب برنامج Lisp يتجاوز بضعة أسطر دون أن يتشبّع بدوالّ من تصميمك. اخترع ولائم، وجُن وأعِد الاختراع.",
+   "duration": 21.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "sicp-c0-frontmatter-p06",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تمهيد للطبعة الثانية",
+   "title_en": "Preface to the Second Edition",
+   "byline": "tamhida.2nd",
+   "url": "/book/sicp/c0-frontmatter/tamhida-2nd/",
+   "note": "Structure and Interpretation of Computer Programs — Abelson & Sussman (CC BY-SA 4.0) · creativecommons.org/licenses/by-sa/4.0",
+   "narration": "في الصفحة التالية تمهيد الطبعة الثانية.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

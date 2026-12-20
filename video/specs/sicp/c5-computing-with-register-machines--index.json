@@ -1,0 +1,204 @@
+{
+ "id": "sicp/c5-computing-with-register-machines",
+ "book": "sicp",
+ "title": "Chapter 5 (الاحتساب بآلات المسجّلات)",
+ "head_left": "Structure and Interpretation of Computer Programs (بنية وتفسير برامج الحاسوب)",
+ "head_right": "Chapter 5 (الفصل 5)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/sicp/c5-computing-with-register-machines--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "sicp-c5-computing-with-register-machines-p01",
+   "kicker": "افتتاح الفصل",
+   "kicker_en": "Chapter opening",
+   "title": "لماذا ننزل درجة",
+   "title_en": "Why go a level down",
+   "items": [
+    "ثلاثة نماذج للتقييم حتى الآن",
+    "المُقيّم يرث بنية تحكّم Lisp",
+    "فلا يفسّر عودة القيمة ولا التعاوب"
+   ],
+   "narration": "شرحنا معاني الإجراءات بسلسلة من نماذج التقييم: الاستبدال، ثمّ البيئة، ثمّ المُقيّم التعاكسي. لكنّ المُقيّم يترك أسئلة بلا جواب: كيف ينجح تقييم تعبير جزئي في إعادة قيمة إلى التعبير الذي يستخدمها؟ ولماذا تُنتج بعض الإجراءات التعاودية عمليات تكرارية وأخرى عمليات تعاودية؟",
+   "duration": 25.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "sicp-c5-computing-with-register-machines-p02",
+   "kicker": "المستوى الأوّلي",
+   "kicker_en": "The primitive level",
+   "title": "آلة المسجّلات",
+   "title_en": "The register machine",
+   "items": [
+    "مجموعة ثابتة من المسجّلات",
+    "تعليمات تُنفَّذ تتابعيًّا",
+    "تعليمة نموذجية تحوّل بين مسجّلين"
+   ],
+   "narration": "هذه الأسئلة تبقى بلا جواب لأنّ المُقيّم نفسه برنامج Lisp، فيرث بنية التحكّم في Lisp الكامن. ولكي نفسّر التحكّم، ننزل إلى مستوى أكثر أوّلية: آلة مسجّلات، لها مجموعة ثابتة من المسجّلات، تنفّذ تتابعيًّا تعليمات تتلاعب بمحتوياتها.",
+   "duration": 22.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "sicp-c5-computing-with-register-machines-p03",
+   "kicker": "منظور المهندس",
+   "kicker_en": "The engineer's view",
+   "title": "آلة لكل إجراء",
+   "title_en": "A machine for each procedure",
+   "items": [
+    "لا نبدأ من لغة آلة جاهزة",
+    "نصمّم آلة خاصة لإجراء بعينه",
+    "ونطوّر آليات التعاوب"
+   ],
+   "narration": "أوصافنا ستشبه برامج اللغة الآلية، لكنّنا لا نركّز على حاسوب بعينه. سنأخذ إجراءات Lisp ونصمّم لكل منها آلة مسجّلات خاصة، فنقترب من المهمّة بمنظور مهندس عتاد لا بمنظور مبرمج بلغة آلية، ونطوّر آليات تنفّذ بنيات برمجية كالتعاوب.",
+   "duration": 23.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "sicp-c5-computing-with-register-machines-p04",
+   "kicker": "مثال إقليدس",
+   "kicker_en": "Euclid's algorithm",
+   "title": "ثلاثة مسجّلات",
+   "title_en": "Three registers",
+   "items": [
+    "a و b يحملان العددين",
+    "t مؤقّت",
+    "قيمة واحدة جديدة في كل خطوة"
+   ],
+   "narration": "لنصمّم آلة لخوارزمية إقليدس. العددان في مسجّلين اسمهما a و b، ونحتاج اختبار هل b صفر، وحساب باقي قسمة a على b. ولأنّ مسجّلًا واحدًا فقط يمكن أن تُحال إليه قيمة جديدة في كل خطوة، نستخدم مسجّلًا ثالثًا مؤقّتًا اسمه t.",
+   "duration": 25.6,
+   "reveal_at": "auto",
+   "code": "while b != 0:\n    t = a mod b\n    a = b\n    b = t\n# gcd in a",
+   "code_caption": "التبديل يحتاج يدًا ثالثة"
+  },
+  {
+   "template": "section",
+   "id": "sicp-c5-computing-with-register-machines-p05",
+   "kicker": "مسارات البيانات",
+   "kicker_en": "Data paths",
+   "title": "زرّ وسهم وصندوق",
+   "title_en": "Buttons, arrows, boxes",
+   "items": [
+    "المسجّل مستطيل",
+    "والزرّ سهم عليه علامة X",
+    "والعمليّة شبه منحرف، والاختبار دائرة"
+   ],
+   "narration": "نرسم الآلة: المسجّلات مستطيلات، وكل طريق لإحلال قيمة في مسجّل سهم عليه علامة X يعمل كزرّ، ومصدر القيمة مسجّل آخر أو ناتج عمليّة أو ثابت. والعمليّة شبه منحرف فيه اسمها، والاختبار دائرة. وإذا نظرت إلى الأسهم أسلاكًا وإلى الأزرار مفاتيح، صار المخطّط مخطّط أسلاك لآلة يمكن بناؤها.",
+   "duration": 29.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "sicp-c5-computing-with-register-machines-p06",
+   "kicker": "المتحكّم",
+   "kicker_en": "The controller",
+   "title": "متاهة وكرة رخام",
+   "title_en": "A maze and a marble",
+   "items": [
+    "الصناديق أزرار تُضغط بالترتيب",
+    "والمعيّن قرار",
+    "وكرة تتدحرج من start إلى done"
+   ],
+   "narration": "لكي تحتسب المسارات فعلًا، يجب ضغط الأزرار بالتسلسل الصحيح، وهذا عمل المتحكّم. تخيّل المخطّط متاهة تتدحرج فيها كرة رخام: حين تصل إلى صندوق تضغط زرّه، وحين تصل إلى معيّن تختار المسار بحسب نتيجة الاختبار. تبدأ من start، وحين تبلغ done يكون القاسم في a.",
+   "duration": 27.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "sicp-c5-computing-with-register-machines-p07",
+   "kicker": "حدود المخطّط",
+   "kicker_en": "Where diagrams fail",
+   "title": "لغة لا مخطّط",
+   "title_en": "A language, not a diagram",
+   "items": [
+    "المخطّطات تكفي للآلات الصغيرة",
+    "وتعجز عن مفسّر Lisp",
+    "فنصف الآلة نصًّا"
+   ],
+   "narration": "المخطّطات تكفي لآلة كآلة إقليدس، لكنّها عسيرة التناول لآلة كبيرة كمفسّر Lisp. فنبني لغة تعرض في صيغة نصّية كل ما تعطيه المخطّطات: مسجّلات وأزرارها ومصادر بياناتها، وعمليات ومداخلها، ومتحكّم على هيئة تعليمات وملصقات.",
+   "duration": 20.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "sicp-c5-computing-with-register-machines-p08",
+   "kicker": "تعليمات المتحكّم",
+   "kicker_en": "Controller instructions",
+   "title": "أربع تعليمات",
+   "title_en": "Four instructions",
+   "items": [
+    "اسم زرّ يُضغط",
+    "test يختبر",
+    "branch يتفرّع شرطيًّا",
+    "goto يقفز"
+   ],
+   "narration": "التعليمة إحدى أربع: اسم زرّ مسار بيانات يُضغط، أو test يؤدّي اختبارًا، أو branch يتفرّع بحسب نتيجة الاختبار السابق، أو goto يقفز إلى ملصق. والآلة تبدأ من أوّل التسلسل وتتوقّف عند نهايته، ما لم يغيّر تفرّع مجرى التحكّم.",
+   "duration": 23.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "sicp-c5-computing-with-register-machines-p09",
+   "kicker": "العمليات الثقيلة",
+   "kicker_en": "The heavy operations",
+   "title": "car و cdr و cons",
+   "title_en": "car, cdr, cons",
+   "items": [
+    "جمع عددين بعتاد بسيط",
+    "والذاكرة تحتاج آليّة معقّدة",
+    "فنتناولها في القسم الثالث"
+   ],
+   "narration": "معظم عمليات آلات المسجّلات بسيطة: جمع عددين من مسجّلين وإحالة الناتج إلى ثالث. لكنّ التعامل مع بنية القوائم يستدعي عمليات الذاكرة: car و cdr و cons، وهي تتطلّب آليّة بالغة التعقيد لتخصيص التخزين، وسندرسها في القسم الثالث من الفصل.",
+   "duration": 24.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "sicp-c5-computing-with-register-machines-p10",
+   "kicker": "خريطة الفصل",
+   "kicker_en": "The plan",
+   "title": "من المحاكي إلى المصرِّف",
+   "title_en": "From simulator to compiler",
+   "items": [
+    "5.2 محاكٍ بـLisp",
+    "5.4 مقيّم ذو تحكّم صريح",
+    "5.5 مصرِّف يترجم إلى تعليمات"
+   ],
+   "narration": "هذه خريطة الفصل. بعد أن نراكم خبرة في صياغة الإجراءات آلاتِ مسجّلات، ننفّذ في القسم الثاني محاكيًا بـLisp يشغّل أوصافنا. ثمّ نصمّم في الرابع آلة تُنجز خوارزمية المُقيّم التعاكسيّ نفسها، وننهي بمصرِّف بسيط يترجم برامج Scheme إلى تعليمات تنفّذها الآلة مباشرة.",
+   "duration": 25.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "sicp-c5-computing-with-register-machines-p11",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "محاكي آلة مسجّلات",
+   "title_en": "5.2 A Register-Machine Simulator",
+   "byline": "5.2",
+   "url": "/book/sicp/c5-computing-with-register-machines/5-2/",
+   "note": "Structure and Interpretation of Computer Programs — Abelson & Sussman (CC BY-SA 4.0) · creativecommons.org/licenses/by-sa/4.0",
+   "narration": "في القسم التالي نبني محاكيًا يشغّل هذه الأوصاف.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

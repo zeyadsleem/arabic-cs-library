@@ -1,0 +1,89 @@
+{
+ "id": "sicp/c0-frontmatter--tamhida-2nd",
+ "book": "sicp",
+ "title": "Preface to the Second Edition (تمهيد للطبعة الثانية)",
+ "head_left": "Structure and Interpretation of Computer Programs (بنية وتفسير برامج الحاسوب)",
+ "head_right": "Section tamhida.2nd (القسم tamhida.2nd)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/sicp/c0-frontmatter--tamhida-2nd.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "sicp-c0-frontmatter-p01",
+   "kicker": "تمهيد الطبعة الثانية",
+   "kicker_en": "Preface, second edition",
+   "title": "اثنا عشر عامًا بين الطبعتين",
+   "title_en": "Twelve years between editions",
+   "items": [
+    "المادّة أساس المقرّر التمهيدي في MIT منذ 1980",
+    "الطلبة صاروا بُناة",
+    "وأُدمجت أفكار الكتاب في نصوص أخرى"
+   ],
+   "narration": "منذ عام 1980 وهذه المادّة أساس المقرّر التمهيدي في علوم الحاسوب في MIT. ومضى اثنا عشر عامًا بين الطبعة الأولى والثانية، رأى المؤلّفان فيها طلبتهما يأخذون أفكار الكتاب ويجعلونها نواة أنظمة ولغات جديدة.",
+   "duration": 20.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "sicp-c0-frontmatter-p02",
+   "kicker": "ما تغيّر",
+   "kicker_en": "What changed",
+   "title": "إعادة بناء لا تصحيح",
+   "title_en": "A rebuild, not a correction",
+   "items": [
+    "مئات الإيضاحات من التدريس",
+    "نظم البرمجة أُعيد تصميمها",
+    "وكل الأمثلة أُعيدت كتابتها"
+   ],
+   "narration": "هذه الطبعة ليست تصحيحًا بل إعادة بناء: مئات الإيضاحات المستنبطة من التدريس، ونظم البرمجة الرئيسة أُعيد تصميمها، وكل أمثلة البرامج أُعيدت كتابتها لتجري على أي تنفيذ للغة Scheme يوافق المعيار.",
+   "duration": 18.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "sicp-c0-frontmatter-p03",
+   "kicker": "الموضوع الجديد",
+   "kicker_en": "The new subject",
+   "title": "الزمن هو الموضوع",
+   "title_en": "Time is the subject",
+   "items": [
+    "الكائنات ذات الحالة",
+    "التزامن وعدم الحتمية",
+    "التقييم الكسول والبرمجة الوظيفية"
+   ],
+   "narration": "الموضوع الجديد الأهم هو الدور المركزي للزمن في نماذج الاحتساب: الكائنات ذات الحالة، والبرمجة المتزامنة، والبرمجة الوظيفية، والتقييم الكسول، والبرمجة غير الحتمية. ولذلك أُضيفت أقسام عن التزامن وعن عدم الحتمية.",
+   "duration": 18.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "sicp-c0-frontmatter-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تمهيد للطبعة الأولى",
+   "title_en": "Preface to the First Edition",
+   "byline": "tamhida.1st",
+   "url": "/book/sicp/c0-frontmatter/tamhida-1st/",
+   "note": "Structure and Interpretation of Computer Programs — Abelson & Sussman (CC BY-SA 4.0) · creativecommons.org/licenses/by-sa/4.0",
+   "narration": "في الصفحة التالية تمهيد الطبعة الأولى.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

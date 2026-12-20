@@ -1,0 +1,73 @@
+{
+ "id": "xv6/sum",
+ "book": "xv6",
+ "title": "Summary (الخلاصة)",
+ "head_left": "xv6: A Simple, Unix-like Teaching Operating System (نظام يونكس تعليمي)",
+ "head_right": "Chapter 13 (الفصل الثالث عشر)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/xv6/sum--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "xv6-sum-p01",
+   "kicker": "الفصل الثالث عشر",
+   "kicker_en": "Chapter 13",
+   "title": "نظام واحد، سطرًا بسطر",
+   "title_en": "One system, line by line",
+   "items": [
+    "الأفكار الرئيسة في نظم التشغيل",
+    "من نظام واحد كامل",
+    "لا من أمثلة مقتطعة"
+   ],
+   "narration": "عرض هذا النصّ الأفكار الرئيسة في نظم التشغيل بدراسة نظام واحد كامل هو xv6، سطرًا بسطر. وهذا هو الخيار المنهجي في الكتاب: لا أمثلة مقتطعة لكل فكرة، بل نظام يعمل ويمكن قراءته كله.",
+   "duration": 20.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "xv6-sum-p02",
+   "kicker": "نوعان من الأسطر",
+   "kicker_en": "Two kinds of lines",
+   "title": "الجوهر والتفصيل",
+   "title_en": "Essence and one way",
+   "items": [
+    "سطر يُجسّد الفكرة: تبديل السياق، حدود المستخدم، الأقفال",
+    "وسطر يوضّح تنفيذًا كان يمكن غيره",
+    "كلاهما يُقرأ، والفرق يُعرف"
+   ],
+   "narration": "بعض أسطر الشيفرة تُجسّد جوهر الأفكار الرئيسة: تبديل السياق، وحدود المستخدم والنواة، والأقفال. وكل سطر منها مهمّ. وبعضها الآخر يوضّح كيفية تنفيذ فكرة معيّنة، وكان يمكن أداؤها على نحو مختلف: خوارزمية جدولة أفضل، أو بنيات بيانات أفضل على القرص، أو تسجيل أفضل. والفرق بين النوعين هو ما يجعل القراءة تعليمًا.",
+   "duration": 31.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "xv6-sum-p03",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أتممت الكتاب",
+   "title_en": "You finished the book",
+   "byline": "الخلاصة",
+   "url": "/book/xv6/",
+   "note": "xv6 — نظام يونكس تعليمي — Russ Cox, Frans Kaashoek and Robert Morris (MIT) · الترجمة العربية · opensource.org/licenses/MIT",
+   "narration": "أتممتَ الكتاب. الأفكار التي رأيتها في واجهة يونكس تمتدّ إلى تصميم أنظمة التشغيل الأخرى.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

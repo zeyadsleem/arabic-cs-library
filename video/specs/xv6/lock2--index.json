@@ -1,0 +1,121 @@
+{
+ "id": "xv6/lock2",
+ "book": "xv6",
+ "title": "Concurrency revisited (التزامن من جديد)",
+ "head_left": "xv6: A Simple, Unix-like Teaching Operating System (نظام يونكس تعليمي)",
+ "head_right": "Chapter 12 (الفصل الثاني عشر)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/xv6/lock2--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "xv6-lock2-p01",
+   "kicker": "الفصل الثاني عشر",
+   "kicker_en": "Chapter 12",
+   "title": "ثلاثة مطالب متعارضة",
+   "title_en": "Three demands at once",
+   "items": [
+    "أداء متوازٍ متين",
+    "صحّة رغم التزامن",
+    "وشيفرة مفهومة"
+   ],
+   "narration": "الجمع في وقت واحد بين أداء متواز متين، وصحّة رغم التزامن، وشيفرة مفهومة، تحدٍّ كبير في تصميم النواة. والاستخدام المباشر للأقفال أفضل طريق إلى الصحّة، لكنّه ليس ممكنًا دائمًا. فهذا الفصل يعرض مواضع تُضطرّ فيها xv6 إلى أقفال معقّدة، ومواضع تستعمل تقنيات شبيهة بالقفل دون قفل.",
+   "duration": 28.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "xv6-lock2-p02",
+   "kicker": "نمط القفل",
+   "kicker_en": "Locking pattern",
+   "title": "قفل للمجموعة وقفل للعنصر",
+   "title_en": "One for the set, one each",
+   "items": [
+    "مخزن الكتل يحفظ نسخة واحدة لكل كتلة",
+    "الكتلة غير المخزّنة لا قفل لها",
+    "فقفل bcache يحمي المجموعة"
+   ],
+   "narration": "مخزن كتل نظام الملفات يحفظ نسخًا من كتل قرصية، ويجب ألّا تكون لكتلة واحدة أكثر من نسخة، وإلا تعارضت التعديلات. ولكل كتلة مخزّنة قفلها الخاص. لكن ماذا لو لم تكن الكتلة مخزّنة بعد؟ لا شيء يُقفل. فيقرن xv6 قفلًا إضافيًّا بمجموعة الكتل: قفل واحد للمجموعة، وقفل واحد لكل عنصر.",
+   "duration": 30.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "xv6-lock2-p03",
+   "kicker": "من يحرّر",
+   "kicker_en": "Who releases",
+   "title": "القفل للتتابع لا للدالّة",
+   "title_en": "For the sequence, not the function",
+   "items": [
+    "يُحاز في بداية تتابع يجب أن يبدو ذرّيًّا",
+    "ويُحرَّر عند نهايته",
+    "ولو كان في دالّة أو خيط أو معالج آخر"
+   ],
+   "narration": "عادةً ما تحرّر الدالّة نفسها ما حازته، لكنّ الأدقّ أنّ القفل يُحاز في بداية تتابع يجب أن يبدو ذرّيًّا، ويُحرَّر عند انتهائه. فإن بدأ التتابع في دالّة وانتهى في أخرى، أو في خيط آخر، أو على معالج آخر، فكذلك الحيازة والتحرير. فوظيفة القفل إجبار الآخرين على الانتظار، لا تثبيت البيانات لفاعل بعينه.",
+   "duration": 32.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "xv6-lock2-p04",
+   "kicker": "التحرير",
+   "kicker_en": "Freeing",
+   "title": "تحرير كائن مقفول",
+   "title_en": "Freeing a locked object",
+   "items": [
+    "حيازة القفل لا تكفي",
+    "خيط منتظر في acquire",
+    "فعدّ الإشارات يؤجّل التحرير"
+   ],
+   "narration": "تحرير كائن يحميه قفل مدمج فيه عمل دقيق: حيازة القفل لا تضمن أنّ التحرير سيكون صحيحًا، لأنّ خيطًا آخر قد يكون منتظرًا في acquire لاستخدام الكائن، فيُفسد تحرير الكائن قفله. والحلّ تتبّع عدد الإشارات إلى الكائن، فلا يُحرَّر إلا عند اختفاء الإشارة الأخيرة.",
+   "duration": 26.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "xv6-lock2-p05",
+   "kicker": "حتى الكتابة الواحدة",
+   "kicker_en": "Even a single write",
+   "title": "التسابق سلوك غير محدّد",
+   "title_en": "A race is undefined behaviour",
+   "items": [
+    "قراءة وكتابة لمتغيّر واحد",
+    "مواصفة C: سلوك غير محدّد",
+    "والمصرّف قد يحفظ القيمة في مسجّل"
+   ],
+   "narration": "قد يظنّ المرء أنّ كتابة بسيطة إلى متغيّر مشترك لا تحتاج قفلًا، وهي تحتاج. فلو كتب خيط في اللحظة التي يقرأ فيها آخر، فهو تسابق، ومواصفة C تقول إنّ التسابق سلوك غير محدّد. والأخطر أنّ المصرّف قد يخزّن القيمة في مسجّل فلا يرى الخيط الكتابة أبدًا.",
+   "duration": 28.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "xv6-lock2-p06",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الخلاصة",
+   "title_en": "Summary",
+   "byline": "الفصل الثالث عشر",
+   "url": "/book/xv6/sum/index/",
+   "note": "xv6 — نظام يونكس تعليمي — Russ Cox, Frans Kaashoek and Robert Morris (MIT) · الترجمة العربية · opensource.org/licenses/MIT",
+   "narration": "في الفصل الأخير الخلاصة: ماذا تعلّمنا من نظام كامل؟",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}
