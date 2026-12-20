@@ -42,6 +42,7 @@ SUFFIXES = (".py", ".mjs", ".js", ".sh")
 CHAINS = (("in_content", "content"), ("in_build", "build"), ("in_deploy", "deploy"))
 PATH_RE = re.compile(r"(?:^|[\s'\"=(])(scripts/[\w./-]+\.(?:py|mjs|js|sh))")
 NPM_RUN_RE = re.compile(r"(?:npm|pnpm)\s+run\s+(?:--silent\s+)?([\w:.-]+)")
+MODULE_RE = re.compile(r"-m\s+(scripts(?:\.[\w-]+)+)")
 GATE_NAME_RE = re.compile(r"^(check|audit|verify|gate|guard|premerge|prepush)([-_.]|$)")
 GATE_WORDS = ("gate", "check", "fail", "refuse", "exits non-zero", "must not")
 
@@ -111,6 +112,8 @@ def chain_paths(root, npm):
         body = npm[name]
         stack.extend(m.group(1) for m in NPM_RUN_RE.finditer(body))
         paths.update(m.group(1) for m in PATH_RE.finditer(body))
+        # python3 -m scripts.video.check_posters reaches the file without naming a path
+        paths.update(m.group(1).replace(".", "/") + ".py" for m in MODULE_RE.finditer(body))
     return paths
 
 

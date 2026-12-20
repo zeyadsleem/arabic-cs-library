@@ -152,7 +152,7 @@
       "title_px": 104,
       "byline": "دليل أسلوب Go من Google",
       "url": "/book/go-style/decisions-2/index/",
-      "note": "دليل أسلوب Go من Google — Google (CC BY 3.0) · الترجمة العربية · ⁦creativecommons.org/licenses/by/3.0⁩",
+      "note": "دليل أسلوب Go من Google — Google (CC BY 3.0) · الترجمة العربية · creativecommons.org/licenses/by/3.0",
       "reveal_at": "auto",
       "duration": 17,
       "narration": "يبقى الجزء الثاني من القرارات: اللغة والمكتبات الشائعة وفشل الاختبارات وبنيتها، ثم قضايا تركها الدليل بلا قرار صريح."

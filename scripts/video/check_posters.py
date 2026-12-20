@@ -231,9 +231,26 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--specs", default=os.path.join(REPO, "video/specs"))
     ap.add_argument("--only", default="", help="one map key")
+    ap.add_argument("--changed", nargs="?", const="HEAD^", default="",
+                    help="only the posters whose file changed against this git ref (default HEAD^); "
+                         "a full run renders every poster and takes minutes")
     ap.add_argument("--retake", action="store_true")
     ap.add_argument("--json", action="store_true")
     args = ap.parse_args()
+
+    changed = None
+    if args.changed:
+        out = subprocess.run(["git", "-C", REPO, "diff", "--name-only", args.changed, "--", "static"],
+                             capture_output=True, text=True)
+        if out.returncode != 0:
+            print("check_posters: cannot read the diff against %r: %s"
+                  % (args.changed, out.stderr.strip()), flush=True)
+            return 2
+        changed = {os.path.join(REPO, p.strip()) for p in out.stdout.splitlines() if p.strip()}
+        if not changed:
+            print("check_posters: no poster changed against %r - nothing to render" % args.changed,
+                  flush=True)
+            return 0
 
     work = tempfile.mkdtemp(prefix="posters-")
     rows, bad = [], 0
@@ -241,6 +258,8 @@ def main():
         if args.only and key != args.only:
             continue
         poster = poster_file(entry)
+        if changed is not None and poster not in changed:
+            continue
         if not poster or not os.path.exists(poster):
             rows.append({"key": key, "verdict": "poster missing"})
             continue
