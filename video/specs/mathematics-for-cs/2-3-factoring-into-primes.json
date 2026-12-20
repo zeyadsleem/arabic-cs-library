@@ -25,7 +25,7 @@
       "title_px": 104,
       "item_px": 38,
       "item_pad": 24,
-      "duration": 22,
+      "duration": 17.09,
       "items": [
         "كل عدد أكبر من ١ حاصل ضرب أعداد أوّلية",
         "هذه مبرهنة أخذناها مسلَّمة",
@@ -41,7 +41,7 @@
       "kicker_en": "The proof",
       "title": "أصغر عدد لا يُحلَّل",
       "title_en": "The smallest unfactorable number",
-      "duration": 26,
+      "duration": 17.34,
       "items": [
         "C: الأعداد الأكبر من ١ التي لا تُحلَّل",
         "خذ أصغرها n",
@@ -61,7 +61,7 @@
       "kicker_en": "A note",
       "title": "الوجود لا الوحدانية",
       "title_en": "Existence, not uniqueness",
-      "duration": 20,
+      "duration": 14.58,
       "items": [
         "المبرهنة تثبت الوجود فقط",
         "الوحدانية دعوى أخرى",
@@ -81,7 +81,7 @@
       "eyebrow_en": "What stays with you",
       "title": "المبدأ يحوّل البديهي إلى برهان",
       "title_en": "Intuition becomes proof",
-      "duration": 16,
+      "duration": 13.82,
       "items": [
         "«جرّب القسمة حتى تنتهي» تفترض ما نريد إثباته",
         "المبدأ لا يفترض النهاية",
@@ -107,12 +107,13 @@
       "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
       "narration": "في الصفحة التالية المجموعات المرتّبة جيّدًا.",
       "reveal_at": "auto",
-      "duration": 12
+      "duration": 5.54
     }
   ],
   "provenance": {
     "page": "content/mathematics-for-cs/ch02-well-ordering--sec-factoring-into-primes.md",
-    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent",
+    "durations": "measured from the film's own cuts, read at 4 fps; the film runs 68.37 s and the scene durations sum to it"
   },
   "version": 1
 }

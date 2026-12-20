@@ -25,7 +25,7 @@
       "title_px": 96,
       "item_px": 34,
       "item_pad": 20,
-      "duration": 22,
+      "duration": 17.81,
       "items": [
         "كل مجموعة جزئية غير خالية لها أصغر عنصر",
         "أقوى من: للمجموعة أصغر عنصر",
@@ -41,7 +41,7 @@
       "kicker_en": "Why it matters",
       "title": "إثبات أن حسابًا ينتهي",
       "title_en": "Proving a computation ends",
-      "duration": 22,
+      "duration": 14.3,
       "items": [
         "أسنِد قيمة لكل خطوة",
         "اجعل القيم تتناقص",
@@ -60,7 +60,7 @@
       "kicker_en": "A counterexample",
       "title": "لها أصغر وليست مرتّبة",
       "title_en": "Smallest element, not well ordered",
-      "duration": 22,
+      "duration": 17.81,
       "items": [
         "الأعداد الجذرية غير السالبة",
         "لها أصغر عنصر: الصفر",
@@ -80,7 +80,7 @@
       "eyebrow_en": "What stays with you",
       "title": "خاصية لا حدس",
       "title_en": "A property, not intuition",
-      "duration": 18,
+      "duration": 14.05,
       "items": [
         "الترتيب الجيّد يتحدث عن كل المجموعات الجزئية",
         "ولهذا لا يُستبدل بحدسنا عن «الأعداد الصغيرة»",
@@ -104,14 +104,15 @@
       "byline": "الفصل الثالث · الجزء الأول · الصيغ المنطقية",
       "url": "/book/mathematics-for-cs/ch03-logical-formulas/index/",
       "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
-      "duration": 10,
+      "duration": 6.03,
       "reveal_at": "auto",
       "narration": "ننتقل الآن إلى الصيغ المنطقية."
     }
   ],
   "provenance": {
     "page": "content/mathematics-for-cs/ch02-well-ordering--sec-well-ordered-sets.md",
-    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent",
+    "durations": "measured from the film's own cuts, read at 4 fps; the film runs 70.0 s and the scene durations sum to it"
   },
   "version": 1
 }

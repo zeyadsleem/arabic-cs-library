@@ -39,7 +39,7 @@
           "label": "فصلًا في الكتاب"
         }
       ],
-      "duration": 17.8,
+      "duration": 18.08,
       "narration": "كل مجموعة غير خالية من الأعداد الصحيحة غير السالبة لها أصغر عنصر. هذه العبارة هي مبدأ الترتيب الجيد، وتُختصر إلى WOP، وتبدو بديهية إلى حد يخفي قوتها.",
       "id": "mcs-2-0-overview-p01",
       "reveal_at": "auto",
@@ -51,7 +51,7 @@
       "kicker_en": "Every word matters",
       "title": "لماذا كل شرط؟",
       "title_en": "Why the conditions",
-      "duration": 15.96,
+      "duration": 15.82,
       "items": [
         "المجموعة غير الخالية: الخالية لا أصغر لها",
         "أعداد صحيحة غير سالبة: السالبة لا أصغر لها",
@@ -70,7 +70,7 @@
       "kicker_en": "Why it matters",
       "title": "قاعدة برهان",
       "title_en": "A proof rule",
-      "duration": 17.48,
+      "duration": 17.58,
       "items": [
         "أهم قواعد البرهان في الرياضيات المتقطّعة",
         "يُثبت أن عمليات حاسوبية تنتهي",
@@ -97,12 +97,13 @@
       "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
       "narration": "في الصفحة التالية براهين مبدأ الترتيب الجيّد.",
       "reveal_at": "auto",
-      "duration": 12
+      "duration": 13.32
     }
   ],
   "provenance": {
     "page": "content/mathematics-for-cs/ch02-well-ordering--index.md",
-    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent",
+    "durations": "measured from the film's own cuts, read at 4 fps; the film runs 64.8 s and the scene durations sum to it"
   },
   "version": 1
 }

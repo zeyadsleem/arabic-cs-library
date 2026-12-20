@@ -25,7 +25,7 @@
       "title_px": 104,
       "item_px": 36,
       "item_pad": 20,
-      "duration": 22,
+      "duration": 19.1,
       "items": [
         "عرّف C: مجموعة المضادّات",
         "افترض أنها غير خالية",
@@ -43,7 +43,7 @@
       "kicker_en": "Where the work is",
       "title": "خطوتان حاسمتان",
       "title_en": "Two steps that matter",
-      "duration": 22,
+      "duration": 20.11,
       "items": [
         "التعريف الخاطئ لـ C يخفي التناقض",
         "والخطوة الرابعة تحمل معظم العمل",
@@ -62,7 +62,7 @@
       "kicker_en": "An example",
       "title": "مجموع الأعداد",
       "title_en": "Summing the integers",
-      "duration": 26,
+      "duration": 22.62,
       "items": [
         "مبرهنة ٢.٢.١: مجموع ١ إلى n يساوي n(n+1)/2",
         "الحالة n = 0: مجموع صفر من الأعداد يساوي ٠",
@@ -85,7 +85,7 @@
       "eyebrow_en": "What stays with you",
       "title": "أصغر حالة فاشلة تعطيك أكثر",
       "title_en": "The smallest failure tells you more",
-      "duration": 20,
+      "duration": 25.64,
       "items": [
         "حوّل السؤال إلى: هل توجد أصغر حالة تفشل؟",
         "كل ما هو أصغر منها ناجح",
@@ -111,12 +111,13 @@
       "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
       "narration": "في الصفحة التالية التحليل إلى عوامل أوّلية.",
       "reveal_at": "auto",
-      "duration": 12
+      "duration": 5.53
     }
   ],
   "provenance": {
     "page": "content/mathematics-for-cs/ch02-well-ordering--sec-template-for-wop-proofs.md",
-    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent",
+    "durations": "measured from the film's own cuts, read at 4 fps; the film runs 93.0 s and the scene durations sum to it"
   },
   "version": 1
 }
