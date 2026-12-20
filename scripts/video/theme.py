@@ -1,9 +1,9 @@
 # -*- coding: utf-8 -*-
 """Shared look: design tokens, running head, page shell."""
 
+import html as _html
 import json
 import os
-import re
 import re
 
 # scripts/video/theme.py -> the repository root, two levels up.
@@ -89,6 +89,47 @@ PAPER_RGB = tuple(int(PAPER_HEX[i:i + 2], 16) for i in (0, 2, 4))
 PAPER = "0x" + PAPER_HEX          # the form ffmpeg's color= takes
 
 
+# The fallback when the two halves cannot fit side by side even at the floor: the
+# book name takes a second line inside its own column and the band grows by one
+# line, pushing the rule and the card zone down with it. The chapter head is
+# untouched. Every number here is the head's own: 40px is one line at the floor's
+# line-height, and the four offsets move the rule, the zone, the section body and
+# the rail by the same amount so nothing the card draws moves relative to the head.
+HEAD_WRAP_CSS = """
+.head{align-items:flex-start}
+.head .l{white-space:normal;flex:1 1 auto;min-width:0;line-height:1.45}
+.head .gloss{white-space:nowrap}
+.head .gloss-atom{white-space:nowrap}
+.hrule{top:%(rule)dpx}.zone{top:%(zone)dpx}.cbody{top:%(body)dpx}.rail{top:%(rail)dpx}
+"""
+
+
+def _paren_atoms(text):
+    """Every parenthetical pair in the book name, in order."""
+    return re.findall(r"\([^()]*\)", text or "")
+
+
+def _wrap_breaks(left, atoms=False):
+    """Every parenthetical pair is one unbreakable atom; breaks fall between atoms.
+
+    A book name is Latin text with Arabic parentheticals. The first cut treated only
+    the trailing pair as the gloss, so a name carrying two pairs split the first one
+    across a line - the same defect the rule exists to prevent, one pair further in.
+    Every pair is an atom now, and the only break points are the ones between atoms.
+    """
+    parts = re.findall(r"\([^()]*\)|[^()]+", left or "")
+    out = []
+    for part in parts:
+        text = part.strip()
+        if not text:
+            continue
+        if text.startswith("(") and text.endswith(")"):
+            out.append('<span class="gloss-atom">%s</span>' % _html.escape(text, quote=False))
+        else:
+            out.append(_html.escape(text, quote=False))
+    return "<wbr>".join(out)
+
+
 HEAD_TMPL = """<div class="head"><div class="l">{left}</div><div>{right}</div></div>
 <div class="hrule"></div>"""
 
@@ -111,16 +152,49 @@ def _require_latin(value, field):
 
 _FIT_CACHE = {}
 
+# The fit page carries the same faces the card carries. Without the stylesheet the
+# measurement runs in Chrome's fallback face, and a fallback face is narrower than
+# IBM Plex Sans Arabic: on go-tasker part2 the same pair read 837+658 in the fallback
+# and 971+787 in the delivered face, 134px apart on the left half alone, so the fit
+# chose 23px for a row that could not hold it and the card clipped its own head.
 HEAD_FIT_HTML = """<!doctype html><html dir="rtl" lang="ar"><head><meta charset="utf-8">
-<style>%s</style></head><body><div class="stage"><div class="head">
+<link rel="stylesheet" href="file://%s"><style>%s</style></head><body><div class="stage"><div class="head">
 <div class="l"><bdi dir="ltr">%s</bdi></div><div><bdi dir="ltr">%s</bdi></div></div></div>
-<script>(function(){
+<script>(async function(){
+  // fonts.ready resolves as soon as no faces are pending, and a stylesheet that has
+  // not been parsed yet has registered none: waiting on the link first, then asking
+  // for the two faces at the head's size, is what makes the measurement a measurement
+  // of the delivered face rather than of whichever font arrived first.
+  var link = document.querySelector('link[rel=stylesheet]');
+  if (link && !link.sheet) {
+    await new Promise(function(r){ link.addEventListener('load', r); link.addEventListener('error', r); });
+  }
+  try { await document.fonts.load('500 23px "IBM Plex Sans Arabic"'); } catch (e) {}
+  try { await document.fonts.load('500 23px "IBM Plex Mono"'); } catch (e) {}
+  try { await document.fonts.ready; } catch (e) {}
   var head = document.querySelector(".head");
-  var left = head.children[0].getBoundingClientRect().width;
-  var right = head.children[1].getBoundingClientRect().width;
+  // scrollWidth, not getBoundingClientRect: the left half is a flex item with
+  // min-width:0, so the layout clamps its box to whatever space is left and the
+  // bounding rect reports the clamp. The content it cannot fit is exactly what
+  // scrollWidth measures, and on go-tasker part2 that was 971 in a 903 box while
+  // the rect said 903 - a fit that "passed" on a card that clipped.
+  var left = head.children[0].scrollWidth;
+  var right = head.children[1].scrollWidth;
+  var g = head.querySelector(".gloss");
+  var glossW = g ? g.scrollWidth : 0;
+  var colW = head.children[0].clientWidth;
+  var lh = parseFloat(getComputedStyle(head.children[0]).lineHeight) || 0;
+  var lines = lh > 0 ? Math.round(head.children[0].scrollHeight / lh) : 1;
   document.documentElement.setAttribute("data-fit", JSON.stringify(
-    {left: Math.round(left), right: Math.round(right), box: head.clientWidth}));
+    {left: Math.round(left), right: Math.round(right), box: head.clientWidth,
+     lines: lines, lh: Math.round(lh), gloss: Math.round(glossW),
+     col: Math.round(colW)}));
 })();</script></body></html>"""
+
+
+def _fonts_href():
+    """The stylesheet the card links, so the fit page measures the same faces."""
+    return os.environ.get("VIDEO_FONTS_CSS") or os.path.join(REPO_ROOT, "video", "fonts.css")
 
 
 def fit_head(left, right, start=23, floor=17, gutter=38):
@@ -141,12 +215,13 @@ def fit_head(left, right, start=23, floor=17, gutter=38):
     import render  # lazy: render imports this module
     import tempfile
     px = start
+    last = None
     while px >= floor:
         css = CSS.replace("font-size:23px", "font-size:%dpx" % px).replace("gap:38px", "gap:%dpx" % gutter)
         work = tempfile.mkdtemp(prefix="headfit-")
         path = os.path.join(work, "fit.html")
         with open(path, "w", encoding="utf-8") as fh:
-            fh.write(HEAD_FIT_HTML % (css, left, right))
+            fh.write(HEAD_FIT_HTML % (_fonts_href(), css, left, right))
         res = render._chrome(["--dump-dom", "--virtual-time-budget=1500",
                               "--window-size=%d,%d" % (1920, 1080), "file://" + path])
         match = re.search(r'data-fit="([^"]*)"', res.stdout)
@@ -155,13 +230,18 @@ def fit_head(left, right, start=23, floor=17, gutter=38):
             try:
                 fit = json.loads(raw)
                 if fit["left"] + fit["right"] + gutter <= fit["box"]:
-                    _FIT_CACHE[key] = px
-                    return px
+                    _FIT_CACHE[key] = (px, True, 1, 0, 0, 0)
+                    return (px, True, 1, 0, 0, 0)
+                last = fit
             except ValueError:
                 pass
         px -= 1
-    _FIT_CACHE[key] = floor
-    return floor
+    lines = int((last or {}).get("lines") or 1)
+    lh = int((last or {}).get("lh") or 0)
+    gloss = int((last or {}).get("gloss") or 0)
+    col = int((last or {}).get("col") or 0)
+    _FIT_CACHE[key] = (floor, False, max(lines, 2), lh, gloss, col)
+    return (floor, False, max(lines, 2), lh, gloss, col)
 
 
 def page(body, state, extra="", head_right=DEFAULT_HEAD_RIGHT,
@@ -188,8 +268,28 @@ def page(body, state, extra="", head_right=DEFAULT_HEAD_RIGHT,
     head_left = re.sub(r"(\u00ab[^\u2069]*)\u00bb", "\\1\u00bb\u2069", head_left)
     head_right = re.sub(r"\u00ab([^\u00bb]*)", "\u2068\u00ab\\1", head_right)
     head_right = re.sub(r"(\u00ab[^\u2069]*)\u00bb", "\\1\u00bb\u2069", head_right)
-    head_px = fit_head(head_left, head_right)
+    head_px, head_fits, head_lines, head_lh, gloss_w, col_w = fit_head(head_left, head_right)
     extra = ".head{font-size:%dpx}" % head_px + (extra or "")
+    if not head_fits:
+        grow = (head_lines - 1) * (head_lh or round(head_px * 1.45))
+        extra += HEAD_WRAP_CSS % {"rule": 106 + grow, "zone": 176 + grow,
+                                  "body": 196 + grow, "rail": 186 + grow}
+        if gloss_w and col_w and gloss_w > col_w:
+            pairs = _paren_atoms(head_left)
+            if len(pairs) <= 1:
+                raise SystemExit(
+                    "head: the book name's gloss measures %dpx and its column is %dpx "
+                    "at %dpx type, and it is a single parenthetical that cannot be "
+                    "broken. The chapter head leaves no room for it; shorten the head "
+                    "or the gloss rather than squeezing either."
+                    % (gloss_w, col_w, head_px))
+            extra += ".head .gloss{white-space:normal}"
+            head_left = _wrap_breaks(head_left, atoms=True)
+        # The floor is where the type stops being readable. Below it the book name
+        # wraps inside its own column and the band grows to hold the second line;
+        # the chapter head keeps its set size, because it identifies the film and the
+        # book name is context. No two head elements are ever drawn over each other.
+        extra += HEAD_WRAP_CSS
     head = HEAD_TMPL.format(left='<bdi dir="ltr">%s</bdi>' % head_left,
                             right='<bdi dir="ltr">%s</bdi>' % head_right)
     if fonts_href is None:
