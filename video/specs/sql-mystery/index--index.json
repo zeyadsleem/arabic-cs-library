@@ -1,146 +1,146 @@
 {
- "id": "sql-mystery/index--index",
- "book": "sql-mystery",
- "title": "New to SQL? (لغز جريمة SQL)",
- "head_left": "SQL Murder Mystery (لغز جريمة SQL)",
- "head_right": "New to SQL (جديد على SQL)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0
- },
- "provenance": {
-  "page": "content/sql-mystery/index--index.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "title",
-   "id": "sql-m-p01",
-   "eyebrow": "من الكتاب",
-   "eyebrow_en": "From the book",
-   "title": "لغز جريمة SQL",
-   "title_px": 88,
-   "title_en": "The SQL Murder Mystery",
-   "byline": "الفصل الأول · لغز جريمة SQL",
-   "lede": "جريمة قتل في مدينة SQL، وتقرير مسرح جريمة فُقد، وقاعدة بيانات تحمل الجواب: درس SQL متنكّر في هيئة لغز.",
-   "stats": [
+  "id": "sql-mystery/index--index",
+  "book": "sql-mystery",
+  "title": "New to SQL? (لغز جريمة SQL)",
+  "head_left": "SQL Murder Mystery (لغز جريمة SQL)",
+  "head_right": "New to SQL (جديد على SQL)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "content/sql-mystery/index--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
     {
-     "value": "1",
-     "label": "جريمة تنتظر الحل"
+      "template": "title",
+      "id": "sql-m-p01",
+      "eyebrow": "من الكتاب",
+      "eyebrow_en": "From the book",
+      "title": "لغز جريمة SQL",
+      "title_px": 88,
+      "title_en": "The SQL Murder Mystery",
+      "byline": "الفصل الأول · لغز جريمة SQL",
+      "lede": "جريمة قتل في مدينة SQL، وتقرير مسرح جريمة فُقد، وقاعدة بيانات تحمل الجواب: درس SQL متنكّر في هيئة لغز.",
+      "stats": [
+        {
+          "value": "1",
+          "label": "جريمة تنتظر الحل"
+        },
+        {
+          "value": "2018",
+          "label": "سنة الواقعة"
+        },
+        {
+          "value": "SQLite",
+          "label": "قاعدة البيانات"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "وقعت جريمة قتل في مدينة SQL. صُمّم لغز جريمة SQL ليكون في الوقت نفسه درسًا ذاتيًا لتعلّم مفاهيم SQL وأوامرها، ولعبة ممتعة لمستخدمي SQL المخضرمين لحل جريمة مثيرة.",
+      "duration": 20.29
     },
     {
-     "value": "2018",
-     "label": "سنة الواقعة"
+      "template": "section",
+      "id": "sql-m-p02",
+      "kicker": "البداية",
+      "kicker_en": "Where it starts",
+      "title": "جريمة في مدينة SQL",
+      "title_en": "A crime in SQL City",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "قتل وقع في ١٥ يناير ٢٠١٨",
+        "في مدينة SQL",
+        "وتقرير مسرح الجريمة مفقود"
+      ],
+      "reveal_at": "auto",
+      "narration": "وقعت جريمة، والمحقق يحتاج إلى مساعدتك. أعطاك المحقق تقرير مسرح الجريمة، لكنك فقدته بطريقة ما. وتتذكر بضبابية أن الجريمة كانت جريمة قتل وقعت في وقت ما في الخامس عشر من يناير عام ألفين وثمانية عشر، وأنها حدثت في مدينة SQL. ابدأ باسترجاع تقرير مسرح الجريمة المقابل من قاعدة بيانات قسم الشرطة.",
+      "duration": 28.36
     },
     {
-     "value": "SQLite",
-     "label": "قاعدة البيانات"
+      "template": "section",
+      "id": "sql-m-p03",
+      "kicker": "جديد على SQL؟",
+      "kicker_en": "New to SQL?",
+      "title": "ابدأ بالشرح التفصيلي",
+      "title_en": "Start with the walkthrough",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "التمرين مقصود للتدرب لا للتعليم الكامل",
+        "لم تستخدم SQL قط؟ ابدأ بالشرح التفصيلي",
+        "وتريد درسًا كاملًا؟ جرّب SelectStarSQL"
+      ],
+      "reveal_at": "auto",
+      "narration": "هذا التمرين مقصود به التدرب على مهارات SQL أكثر من كونه درسًا تعليميًا كاملًا. وإن لم تستخدم SQL قط، فجرّب الشرح التفصيلي أولًا. وإن كنت تريد فعلًا أن تتعلم الكثير عن SQL، فقد تفضّل درسًا تعليميًا كاملًا مثل Select Star SQL.",
+      "duration": 21.72
+    },
+    {
+      "template": "section",
+      "id": "sql-m-p04",
+      "kicker": "للمخضرمين",
+      "kicker_en": "For the experienced",
+      "title": "استنتج البنية ثم استعلم",
+      "title_en": "Read the schema, then query",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "اعرف أسماء الجداول من قاعدة البيانات نفسها",
+        "ثم اعرف بنية كل جدول",
+        "وكل نظام له طريقته: هنا SQLite"
+      ],
+      "reveal_at": "auto",
+      "narration": "كثيرًا ما يستطيع مستخدمو SQL المخضرمون استخدام استعلامات قاعدة البيانات لاستنتاج بنية قاعدة البيانات، لكن كل نظام قاعدة بيانات له طرق مختلفة في إدارة هذه المعلومات، وقد بُني لغز جريمة SQL باستخدام SQLite. وإلى جانب معرفة أسماء الجداول تحتاج إلى معرفة بنية كل جدول، والطريقة التي يعمل بها ذلك تعتمد أيضًا على تقنية قاعدة البيانات التي تستخدمها.",
+      "duration": 32.32
+    },
+    {
+      "template": "takeaway",
+      "id": "sql-m-p05",
+      "eyebrow": "خلاصة",
+      "eyebrow_en": "What this leaves you with",
+      "title": "تقرير، ثم بنية، ثم استعلام",
+      "title_en": "Report, then schema, then query",
+      "title_px": 80,
+      "item_px": 33,
+      "item_pad": 14,
+      "items": [
+        "استرجع التقرير من قاعدة البيانات",
+        "واستنتج البنية من الجداول",
+        "والباقي متروك لك"
+      ],
+      "note": "اللغز لا يعلّمك أمرًا جديدًا بقدر ما يعلّمك أن تسأل البيانات عن نفسها.",
+      "reveal_at": "auto",
+      "narration": "خلاصة الكتاب: ابدأ بتقرير مسرح الجريمة تسترجعه من قاعدة البيانات، ثم استنتج بنية الجداول من القاعدة نفسها، والباقي متروك لك.",
+      "duration": 13.84
+    },
+    {
+      "template": "closing",
+      "id": "sql-m-p06",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "لغز جريمة SQL: شرح تفصيلي",
+      "title_en": "Walkthrough for SQL Beginners",
+      "title_px": 88,
+      "byline": "الفيديو الأول · شرح تفصيلي للمبتدئين",
+      "url": "/book/sql-mystery/walkthrough/index/",
+      "note": "لغز جريمة SQL — Northwestern University Knight Lab (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-SA 4.0",
+      "reveal_at": "auto",
+      "narration": "في الصفحة التالية شرح تفصيلي للمبتدئين.",
+      "duration": 6.66
     }
-   ],
-   "reveal_at": "auto",
-   "narration": "وقعت جريمة قتل في مدينة SQL. صُمّم لغز جريمة SQL ليكون في الوقت نفسه درسًا ذاتيًا لتعلّم مفاهيم SQL وأوامرها، ولعبة ممتعة لمستخدمي SQL المخضرمين لحل جريمة مثيرة.",
-   "duration": 20.29
-  },
-  {
-   "template": "section",
-   "id": "sql-m-p02",
-   "kicker": "البداية",
-   "kicker_en": "Where it starts",
-   "title": "جريمة في مدينة SQL",
-   "title_en": "A crime in SQL City",
-   "title_px": 92,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "قتل وقع في ١٥ يناير ٢٠١٨",
-    "في مدينة SQL",
-    "وتقرير مسرح الجريمة مفقود"
-   ],
-   "reveal_at": "auto",
-   "narration": "وقعت جريمة، والمحقق يحتاج إلى مساعدتك. أعطاك المحقق تقرير مسرح الجريمة، لكنك فقدته بطريقة ما. وتتذكر بضبابية أن الجريمة كانت جريمة قتل وقعت في وقت ما في الخامس عشر من يناير عام ألفين وثمانية عشر، وأنها حدثت في مدينة SQL. ابدأ باسترجاع تقرير مسرح الجريمة المقابل من قاعدة بيانات قسم الشرطة.",
-   "duration": 28.36
-  },
-  {
-   "template": "section",
-   "id": "sql-m-p03",
-   "kicker": "جديد على SQL؟",
-   "kicker_en": "New to SQL?",
-   "title": "ابدأ بالشرح التفصيلي",
-   "title_en": "Start with the walkthrough",
-   "title_px": 92,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "التمرين مقصود للتدرب لا للتعليم الكامل",
-    "لم تستخدم SQL قط؟ ابدأ بالشرح التفصيلي",
-    "وتريد درسًا كاملًا؟ جرّب SelectStarSQL"
-   ],
-   "reveal_at": "auto",
-   "narration": "هذا التمرين مقصود به التدرب على مهارات SQL أكثر من كونه درسًا تعليميًا كاملًا. وإن لم تستخدم SQL قط، فجرّب الشرح التفصيلي أولًا. وإن كنت تريد فعلًا أن تتعلم الكثير عن SQL، فقد تفضّل درسًا تعليميًا كاملًا مثل Select Star SQL.",
-   "duration": 21.72
-  },
-  {
-   "template": "section",
-   "id": "sql-m-p04",
-   "kicker": "للمخضرمين",
-   "kicker_en": "For the experienced",
-   "title": "استنتج البنية ثم استعلم",
-   "title_en": "Read the schema, then query",
-   "title_px": 92,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "اعرف أسماء الجداول من قاعدة البيانات نفسها",
-    "ثم اعرف بنية كل جدول",
-    "وكل نظام له طريقته: هنا SQLite"
-   ],
-   "reveal_at": "auto",
-   "narration": "كثيرًا ما يستطيع مستخدمو SQL المخضرمون استخدام استعلامات قاعدة البيانات لاستنتاج بنية قاعدة البيانات، لكن كل نظام قاعدة بيانات له طرق مختلفة في إدارة هذه المعلومات، وقد بُني لغز جريمة SQL باستخدام SQLite. وإلى جانب معرفة أسماء الجداول تحتاج إلى معرفة بنية كل جدول، والطريقة التي يعمل بها ذلك تعتمد أيضًا على تقنية قاعدة البيانات التي تستخدمها.",
-   "duration": 32.32
-  },
-  {
-   "template": "takeaway",
-   "id": "sql-m-p05",
-   "eyebrow": "خلاصة",
-   "eyebrow_en": "What this leaves you with",
-   "title": "تقرير، ثم بنية، ثم استعلام",
-   "title_en": "Report, then schema, then query",
-   "title_px": 80,
-   "item_px": 33,
-   "item_pad": 14,
-   "items": [
-    "استرجع التقرير من قاعدة البيانات",
-    "واستنتج البنية من الجداول",
-    "والباقي متروك لك"
-   ],
-   "note": "اللغز لا يعلّمك أمرًا جديدًا بقدر ما يعلّمك أن تسأل البيانات عن نفسها.",
-   "reveal_at": "auto",
-   "narration": "خلاصة الكتاب: ابدأ بتقرير مسرح الجريمة تسترجعه من قاعدة البيانات، ثم استنتج بنية الجداول من القاعدة نفسها، والباقي متروك لك.",
-   "duration": 13.84
-  },
-  {
-   "template": "closing",
-   "id": "sql-m-p06",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "شرح تفصيلي للمبتدئين",
-   "title_en": "Walkthrough for SQL Beginners",
-   "title_px": 88,
-   "byline": "الفيديو الأول · شرح تفصيلي للمبتدئين",
-   "url": "/book/sql-mystery/walkthrough/index/",
-   "note": "لغز جريمة SQL — Northwestern University Knight Lab (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-SA 4.0",
-   "reveal_at": "auto",
-   "narration": "في الصفحة التالية شرح تفصيلي للمبتدئين.",
-   "duration": 6.66
-  }
- ]
+  ]
 }

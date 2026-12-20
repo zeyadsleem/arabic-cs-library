@@ -1,245 +1,245 @@
 {
- "id": "missing-semester/potpourri--index",
- "book": "missing-semester",
- "chapter": null,
- "head_left": "The Missing Semester (الفصل المفقود)",
- "head_right": "Lecture 11 · Potpourri (المحاضرة الحادية عشرة · خليط من المواضيع)",
- "poster": {
-  "scene": 0,
-  "at": 5.6
- },
- "provenance": {
-  "page": "content/missing-semester/potpourri--index.md",
-  "page_commit": "fdc2c81adc7ee8efe0d47fed43981536118d5d2b",
-  "narration_source": "Transcribed from the delivered caption track static/media/missing-semester/potpourri--index.ar.vtt",
-  "reconstructed_from": "static/media/missing-semester/potpourri--index.mp4",
-  "reconstruction": "Reconstructed on 2026-12-15 from the delivered clip, which was published with no spec in the tree: boundaries measured from the clip's own paper dips (0 / 19.767 / 45.3 / 67.9 / 91.9 / 115.5 / 140.367 / 167.3 / 188.5 / 210.0 / 231.2 s, each landing on a keyframe), card strings read off rendered frames of each scene, narration transcribed from the delivered caption track, durations measured from the delivered file (sum 244.07 s = the file's duration, 7322 frames at 30 fps).",
-  "licence_line": "The closing note in this spec carries the credit only, as ruled; the الترجمة العربية marker and the licence URL are appended at render time from the manifest."
- },
- "next": null,
- "scenes": [
-  {
-   "id": "missing-semester-potpourri-p01",
-   "template": "title",
-   "eyebrow": "المحاضرة الحادية عشرة",
-   "eyebrow_en": "Lecture 11",
-   "title": "خليط من المواضيع",
-   "title_en": "Potpourri",
-   "byline": "عشرة مواضيع · أدوات صغيرة",
-   "lede": "أدوات وحيل تخدمك كل يوم: لوحة المفاتيح والخدمات الخلفية وأنظمة الملفات والنسخ الاحتياطي، ثم الشبكة والنوافذ والنص.",
-   "stats": [
+  "id": "missing-semester/potpourri--index",
+  "book": "missing-semester",
+  "chapter": null,
+  "head_left": "The Missing Semester (الفصل المفقود)",
+  "head_right": "Lecture 11 · Potpourri (المحاضرة الحادية عشرة · خليط من المواضيع)",
+  "poster": {
+    "scene": 0,
+    "at": 5.6
+  },
+  "provenance": {
+    "page": "content/missing-semester/potpourri--index.md",
+    "page_commit": "fdc2c81adc7ee8efe0d47fed43981536118d5d2b",
+    "narration_source": "Transcribed from the delivered caption track static/media/missing-semester/potpourri--index.ar.vtt",
+    "reconstructed_from": "static/media/missing-semester/potpourri--index.mp4",
+    "reconstruction": "Reconstructed on 2026-12-15 from the delivered clip, which was published with no spec in the tree: boundaries measured from the clip's own paper dips (0 / 19.767 / 45.3 / 67.9 / 91.9 / 115.5 / 140.367 / 167.3 / 188.5 / 210.0 / 231.2 s, each landing on a keyframe), card strings read off rendered frames of each scene, narration transcribed from the delivered caption track, durations measured from the delivered file (sum 244.07 s = the file's duration, 7322 frames at 30 fps).",
+    "licence_line": "The closing note in this spec carries the credit only, as ruled; the الترجمة العربية marker and the licence URL are appended at render time from the manifest."
+  },
+  "next": null,
+  "scenes": [
     {
-     "value": "systemd",
-     "label": "خدمات خلفية"
+      "id": "missing-semester-potpourri-p01",
+      "template": "title",
+      "eyebrow": "المحاضرة الحادية عشرة",
+      "eyebrow_en": "Lecture 11",
+      "title": "خليط من المواضيع",
+      "title_en": "Potpourri",
+      "byline": "عشرة مواضيع · أدوات صغيرة",
+      "lede": "أدوات وحيل تخدمك كل يوم: لوحة المفاتيح والخدمات الخلفية وأنظمة الملفات والنسخ الاحتياطي، ثم الشبكة والنوافذ والنص.",
+      "stats": [
+        {
+          "value": "systemd",
+          "label": "خدمات خلفية"
+        },
+        {
+          "value": "FUSE",
+          "label": "أنظمة ملفات"
+        },
+        {
+          "value": "API",
+          "label": "من الإنترنت"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "نبدأ المحاضرة الحادية عشرة: خليط من المواضيع. أدوات وحيل صغيرة تخدمك كل يوم. لا نتقنها كلها، بل نعرف أنها موجودة، ونعود إليها عند الحاجة.",
+      "duration": 19.767
     },
     {
-     "value": "FUSE",
-     "label": "أنظمة ملفات"
+      "id": "missing-semester-potpourri-p02",
+      "template": "section",
+      "kicker": "القسم الأول · لوحة المفاتيح",
+      "kicker_en": "Section 1 · Keyboard",
+      "title": "مفتاح يعترض آخر",
+      "title_en": "One key for another",
+      "title_px": 84,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "أبسط تخصيص: برنامج يعترض ضغطة ويستبدلها بأخرى",
+        "مفتاح الحروف الكبيرة إلى تحكم أو هروب، فموضعه مناسب واستخدامه نادر",
+        "وربط تركيبة بأمر: طرفية جديدة أو نص جاهز",
+        "وبعض الأدوات تخصّص الجهاز نفسه، فتتبعك أينما ذهبت"
+      ],
+      "reveal_at": "auto",
+      "narration": "لوحة المفاتيح وسيلتك الأولى، وتستحق التخصيص. أبسط تغيير إعادة ربط مفتاح بآخر. وموضع مفتاح الحروف الكبيرة مناسب جدًا، واستخدامه نادر. ويمكنك ربط تركيبة بأمر ينفّذ مهمة. وبعض الأدوات تخصّص الجهاز نفسه، فتتبعك أينما ذهبت.",
+      "duration": 25.533
     },
     {
-     "value": "API",
-     "label": "من الإنترنت"
+      "id": "missing-semester-potpourri-p03",
+      "template": "section",
+      "kicker": "القسم الثاني · الخدمات الخلفية",
+      "kicker_en": "Section 2 · Daemons",
+      "title": "تعمل بلا مستخدم",
+      "title_en": "Running without you",
+      "title_px": 84,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "برامج تعمل في الخلفية بلا مستخدم يطلقها",
+        "نظام systemd يشغّلها ويضبطها ويستعلم عن حالتها",
+        "وأمر systemctl يبدأ ويوقف ويعيد التشغيل",
+        "وللمهام المجدولة خدمة cron جاهزة في نظامك"
+      ],
+      "reveal_at": "auto",
+      "narration": "الخدمات الخلفية تعمل دائمًا في الخلفية. ونظام systemd أشهر من يديرها. تستعلم عن حالتها، وتضبط إعداداتها في ملف واحد. وأمر systemctl يبدأ ويوقف ويعيد التشغيل. وللمهام المجدولة خدمة cron جاهزة.",
+      "duration": 22.6
+    },
+    {
+      "id": "missing-semester-potpourri-p04",
+      "template": "section",
+      "kicker": "القسم الثالث · أنظمة الملفات",
+      "kicker_en": "Section 3 · FUSE",
+      "title": "نظام ملفات في مساحة المستخدم",
+      "title_en": "A filesystem in user space",
+      "title_px": 84,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "أنظمة الملفات تُنفَّذ تقليديًا داخل النواة",
+        "FUSE يسمح لبرنامج مستخدم بتنفيذها بدلًا منها",
+        "فيمكن تمرير كل عملية عبر الشبكة إلى خادم بعيد",
+        "ومنها قراءة تخزين سحابي أو نسخ مشفرة كنص صريح"
+      ],
+      "reveal_at": "auto",
+      "narration": "أنظمة الملفات تُنفَّذ عادة داخل النواة. وFUSE يسمح لبرنامج مستخدم بأن ينفذها. فتصبح كل عملية قابلة للتمرير عبر الشبكة. وبهذا تُقرأ ملفات بعيدة كأنها عندك، وتخزين سحابي، ونسخ مشفرة تظهر نصًا صريحًا.",
+      "duration": 24.0
+    },
+    {
+      "id": "missing-semester-potpourri-p05",
+      "template": "section",
+      "kicker": "القسم الرابع · النسخ الاحتياطي",
+      "kicker_en": "Section 4 · Backups",
+      "title": "ما لم تنسخه قد يضيع",
+      "title_en": "What you did not copy",
+      "title_px": 84,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "نسخة على القرص نفسه ليست نسخة احتياطية",
+        "ولا المزامنة ولا المرايا تحمي من الحذف أو الفدية",
+        "ابحث عن الإصدارات وإزالة التكرار والأمان",
+        "واختبر الاستعادة بانتظام، فالثقة العمياء خطأ"
+      ],
+      "reveal_at": "auto",
+      "narration": "أي بيانات لم تنسخها قد تختفي في أي لحظة. ونسخة على القرص نفسه ليست نسخة، فالقرص هو نقطة الفشل. والمزامنة تنشر الحذف والإفساد. فابحث عن الإصدارات وإزالة التكرار والأمان. واختبر استعادتك بانتظام.",
+      "duration": 23.6
+    },
+    {
+      "id": "missing-semester-potpourri-p06",
+      "template": "section",
+      "kicker": "القسم الخامس · واجهات البرمجة",
+      "kicker_en": "Section 5 · APIs",
+      "title": "بيانات الإنترنت برمجيًا",
+      "title_en": "The internet as data",
+      "title_px": 84,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "عناوين منظمة، بمسارات ومعاملات استعلام",
+        "طلب واحد من سطر الأوامر، ورد تقرأه أداة أخرى",
+        "وبعض الواجهات تحتاج رمزًا سريًا يمثل حسابك",
+        "فمن حصل على الرمز فعل كل ما يسمح به"
+      ],
+      "reveal_at": "auto",
+      "narration": "معظم الخدمات تعرض واجهة برمجية. عناوين منظمة، بمسارات ومعاملات استعلام. تطلبها من سطر الأوامر، فيأتيك رد منسق تقرأه أداة أخرى. وبعضها يحتاج رمزًا سريًا يمثل حسابك، فمن حصل عليه فعل كل ما يسمح به.",
+      "duration": 24.867
+    },
+    {
+      "id": "missing-semester-potpourri-p07",
+      "template": "section",
+      "kicker": "القسم السادس · علامات شائعة",
+      "kicker_en": "Section 6 · Common flags",
+      "title": "ما تشترك فيه الأدوات",
+      "title_en": "What tools share",
+      "title_px": 84,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "علّمة المساعدة تعرض الاستخدام الموجز",
+        "والتشغيل التجريبي يطبع ما سيفعله دون تنفيذ",
+        "والتكرار يزيد التفصيل، والصمت لا يطبع إلا الخطأ",
+        "وشرطتان تنهيان العلامات، فتمرّر ما بعدها كما هو"
+      ],
+      "reveal_at": "auto",
+      "narration": "الأدوات تختلف، لكنها تشترك في علامات. علّمة المساعدة تعرض الاستخدام. والتشغيل التجريبي يطبع ما سيفعله دون أن يفعله. والتكرار يزيد التفصيل، والصمت لا يطبع إلا الخطأ. وشرطتان تنهيان العلامات، فتمرر ما بعدهما كما هو.",
+      "duration": 26.933
+    },
+    {
+      "id": "missing-semester-potpourri-p08",
+      "template": "section",
+      "kicker": "القسم السابع · النوافذ",
+      "kicker_en": "Section 7 · Window managers",
+      "title": "بلاطات لا تراكب",
+      "title_en": "Tiles, not piles",
+      "title_px": 84,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "العائم هو المعتاد: نوافذ تتراكب وتُسحب وتُحجَّم",
+        "والمبلِّط لا يترك نافذتين تتراكبان أبدًا",
+        "فالشاشة مقسومة كبلاطات، كل نافذة في مكانها",
+        "وتنتقل بينها بلوحة المفاتيح دون فأرة"
+      ],
+      "reveal_at": "auto",
+      "narration": "مدير النوافذ العائم هو المعتاد: نوافذ تتراكب وتُسحب. والبديل المبلِّط لا يترك تراكبًا. فالشاشة مقسومة كبلاطات، وكل نافذة جديدة تضغط ما قبلها. وتنتقل بينها بلوحة المفاتيح وحدها.",
+      "duration": 21.2
+    },
+    {
+      "id": "missing-semester-potpourri-p09",
+      "template": "section",
+      "kicker": "القسم الثامن · الشبكة الخاصة",
+      "kicker_en": "Section 8 · VPNs",
+      "title": "ماذا تعطيك فعلًا",
+      "title_en": "What it really gives you",
+      "title_px": 84,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "في أفضل حالاتها تغيّر مزود الخدمة كما يراك الإنترنت",
+        "فما كان يراه مزودك يراه مزود الشبكة بدلًا منه",
+        "والكثير من حركتك مشفّر أصلًا، فلا مكسب كبير",
+        "ومزود سيئ أسوأ من عدم استخدام واحد"
+      ],
+      "reveal_at": "auto",
+      "narration": "الشبكة الخاصة ليست سحرًا. في أفضل حالاتها تغيّر مزود الخدمة كما يراك الإنترنت. فتنقل ثقتك من مزودك إلى مزود الشبكة. والكثير من حركتك مشفر أصلًا، فلا مكسب كبير. ومزود سيئ أسوأ من لا شيء.",
+      "duration": 21.5
+    },
+    {
+      "id": "missing-semester-potpourri-p10",
+      "template": "takeaway",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "خمس قواعد تبقى",
+      "title_en": "Five rules that stay",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 18,
+      "items": [
+        "خصّص لوحة مفاتيحك، فهي وسيلتك الأولى",
+        "افهم الخدمات الخلفية والمهام المجدولة",
+        "النسخة التي لم تُختبر استعادتها ليست نسخة",
+        "علّمات الأوامر الشائعة تنجيك في كل أداة",
+        "واعرف ما تمنحك إياه الشبكة الخاصة وما لا تمنحه"
+      ],
+      "note": "بقية المحاضرة: لغة الترميز، وأتمتة سطح المكتب، وأقراص الإقلاع، والحاويات، والدفاتر.",
+      "reveal_at": "auto",
+      "narration": "خمس قواعد تبقى. خصّص لوحة مفاتيحك. وافهم الخدمات الخلفية والمهام المجدولة. والنسخة التي لم تُختبر استعادتها ليست نسخة. وعلامات الأوامر تنجيك في كل أداة. واعرف ما تمنحك إياه الشبكة الخاصة.",
+      "duration": 21.2
+    },
+    {
+      "id": "missing-semester-potpourri-p11",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "أسئلة وأجوبة",
+      "title_px": 96,
+      "byline": "المحاضرة الثانية عشرة · أسئلة وأجوبة",
+      "url": "/book/missing-semester/qa/index/",
+      "note": "The Missing Semester — MIT (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
+      "reveal_at": "auto",
+      "narration": "بهذا تنتهي المحاضرة الحادية عشرة. في التالية أسئلة وأجوبة. أسئلة من المقرر، وإجابات عنها.",
+      "duration": 12.8667
     }
-   ],
-   "reveal_at": "auto",
-   "narration": "نبدأ المحاضرة الحادية عشرة: خليط من المواضيع. أدوات وحيل صغيرة تخدمك كل يوم. لا نتقنها كلها، بل نعرف أنها موجودة، ونعود إليها عند الحاجة.",
-   "duration": 19.767
-  },
-  {
-   "id": "missing-semester-potpourri-p02",
-   "template": "section",
-   "kicker": "القسم الأول · لوحة المفاتيح",
-   "kicker_en": "Section 1 · Keyboard",
-   "title": "مفتاح يعترض آخر",
-   "title_en": "One key for another",
-   "title_px": 84,
-   "item_px": 33,
-   "item_pad": 18,
-   "items": [
-    "أبسط تخصيص: برنامج يعترض ضغطة ويستبدلها بأخرى",
-    "مفتاح الحروف الكبيرة إلى تحكم أو هروب، فموضعه مناسب واستخدامه نادر",
-    "وربط تركيبة بأمر: طرفية جديدة أو نص جاهز",
-    "وبعض الأدوات تخصّص الجهاز نفسه، فتتبعك أينما ذهبت"
-   ],
-   "reveal_at": "auto",
-   "narration": "لوحة المفاتيح وسيلتك الأولى، وتستحق التخصيص. أبسط تغيير إعادة ربط مفتاح بآخر. وموضع مفتاح الحروف الكبيرة مناسب جدًا، واستخدامه نادر. ويمكنك ربط تركيبة بأمر ينفّذ مهمة. وبعض الأدوات تخصّص الجهاز نفسه، فتتبعك أينما ذهبت.",
-   "duration": 25.533
-  },
-  {
-   "id": "missing-semester-potpourri-p03",
-   "template": "section",
-   "kicker": "القسم الثاني · الخدمات الخلفية",
-   "kicker_en": "Section 2 · Daemons",
-   "title": "تعمل بلا مستخدم",
-   "title_en": "Running without you",
-   "title_px": 84,
-   "item_px": 33,
-   "item_pad": 18,
-   "items": [
-    "برامج تعمل في الخلفية بلا مستخدم يطلقها",
-    "نظام systemd يشغّلها ويضبطها ويستعلم عن حالتها",
-    "وأمر systemctl يبدأ ويوقف ويعيد التشغيل",
-    "وللمهام المجدولة خدمة cron جاهزة في نظامك"
-   ],
-   "reveal_at": "auto",
-   "narration": "الخدمات الخلفية تعمل دائمًا في الخلفية. ونظام systemd أشهر من يديرها. تستعلم عن حالتها، وتضبط إعداداتها في ملف واحد. وأمر systemctl يبدأ ويوقف ويعيد التشغيل. وللمهام المجدولة خدمة cron جاهزة.",
-   "duration": 22.6
-  },
-  {
-   "id": "missing-semester-potpourri-p04",
-   "template": "section",
-   "kicker": "القسم الثالث · أنظمة الملفات",
-   "kicker_en": "Section 3 · FUSE",
-   "title": "نظام ملفات في مساحة المستخدم",
-   "title_en": "A filesystem in user space",
-   "title_px": 84,
-   "item_px": 33,
-   "item_pad": 18,
-   "items": [
-    "أنظمة الملفات تُنفَّذ تقليديًا داخل النواة",
-    "FUSE يسمح لبرنامج مستخدم بتنفيذها بدلًا منها",
-    "فيمكن تمرير كل عملية عبر الشبكة إلى خادم بعيد",
-    "ومنها قراءة تخزين سحابي أو نسخ مشفرة كنص صريح"
-   ],
-   "reveal_at": "auto",
-   "narration": "أنظمة الملفات تُنفَّذ عادة داخل النواة. وFUSE يسمح لبرنامج مستخدم بأن ينفذها. فتصبح كل عملية قابلة للتمرير عبر الشبكة. وبهذا تُقرأ ملفات بعيدة كأنها عندك، وتخزين سحابي، ونسخ مشفرة تظهر نصًا صريحًا.",
-   "duration": 24.0
-  },
-  {
-   "id": "missing-semester-potpourri-p05",
-   "template": "section",
-   "kicker": "القسم الرابع · النسخ الاحتياطي",
-   "kicker_en": "Section 4 · Backups",
-   "title": "ما لم تنسخه قد يضيع",
-   "title_en": "What you did not copy",
-   "title_px": 84,
-   "item_px": 33,
-   "item_pad": 18,
-   "items": [
-    "نسخة على القرص نفسه ليست نسخة احتياطية",
-    "ولا المزامنة ولا المرايا تحمي من الحذف أو الفدية",
-    "ابحث عن الإصدارات وإزالة التكرار والأمان",
-    "واختبر الاستعادة بانتظام، فالثقة العمياء خطأ"
-   ],
-   "reveal_at": "auto",
-   "narration": "أي بيانات لم تنسخها قد تختفي في أي لحظة. ونسخة على القرص نفسه ليست نسخة، فالقرص هو نقطة الفشل. والمزامنة تنشر الحذف والإفساد. فابحث عن الإصدارات وإزالة التكرار والأمان. واختبر استعادتك بانتظام.",
-   "duration": 23.6
-  },
-  {
-   "id": "missing-semester-potpourri-p06",
-   "template": "section",
-   "kicker": "القسم الخامس · واجهات البرمجة",
-   "kicker_en": "Section 5 · APIs",
-   "title": "بيانات الإنترنت برمجيًا",
-   "title_en": "The internet as data",
-   "title_px": 84,
-   "item_px": 33,
-   "item_pad": 18,
-   "items": [
-    "عناوين منظمة، بمسارات ومعاملات استعلام",
-    "طلب واحد من سطر الأوامر، ورد تقرأه أداة أخرى",
-    "وبعض الواجهات تحتاج رمزًا سريًا يمثل حسابك",
-    "فمن حصل على الرمز فعل كل ما يسمح به"
-   ],
-   "reveal_at": "auto",
-   "narration": "معظم الخدمات تعرض واجهة برمجية. عناوين منظمة، بمسارات ومعاملات استعلام. تطلبها من سطر الأوامر، فيأتيك رد منسق تقرأه أداة أخرى. وبعضها يحتاج رمزًا سريًا يمثل حسابك، فمن حصل عليه فعل كل ما يسمح به.",
-   "duration": 24.867
-  },
-  {
-   "id": "missing-semester-potpourri-p07",
-   "template": "section",
-   "kicker": "القسم السادس · علامات شائعة",
-   "kicker_en": "Section 6 · Common flags",
-   "title": "ما تشترك فيه الأدوات",
-   "title_en": "What tools share",
-   "title_px": 84,
-   "item_px": 33,
-   "item_pad": 18,
-   "items": [
-    "علّمة المساعدة تعرض الاستخدام الموجز",
-    "والتشغيل التجريبي يطبع ما سيفعله دون تنفيذ",
-    "والتكرار يزيد التفصيل، والصمت لا يطبع إلا الخطأ",
-    "وشرطتان تنهيان العلامات، فتمرّر ما بعدها كما هو"
-   ],
-   "reveal_at": "auto",
-   "narration": "الأدوات تختلف، لكنها تشترك في علامات. علّمة المساعدة تعرض الاستخدام. والتشغيل التجريبي يطبع ما سيفعله دون أن يفعله. والتكرار يزيد التفصيل، والصمت لا يطبع إلا الخطأ. وشرطتان تنهيان العلامات، فتمرر ما بعدهما كما هو.",
-   "duration": 26.933
-  },
-  {
-   "id": "missing-semester-potpourri-p08",
-   "template": "section",
-   "kicker": "القسم السابع · النوافذ",
-   "kicker_en": "Section 7 · Window managers",
-   "title": "بلاطات لا تراكب",
-   "title_en": "Tiles, not piles",
-   "title_px": 84,
-   "item_px": 33,
-   "item_pad": 18,
-   "items": [
-    "العائم هو المعتاد: نوافذ تتراكب وتُسحب وتُحجَّم",
-    "والمبلِّط لا يترك نافذتين تتراكبان أبدًا",
-    "فالشاشة مقسومة كبلاطات، كل نافذة في مكانها",
-    "وتنتقل بينها بلوحة المفاتيح دون فأرة"
-   ],
-   "reveal_at": "auto",
-   "narration": "مدير النوافذ العائم هو المعتاد: نوافذ تتراكب وتُسحب. والبديل المبلِّط لا يترك تراكبًا. فالشاشة مقسومة كبلاطات، وكل نافذة جديدة تضغط ما قبلها. وتنتقل بينها بلوحة المفاتيح وحدها.",
-   "duration": 21.2
-  },
-  {
-   "id": "missing-semester-potpourri-p09",
-   "template": "section",
-   "kicker": "القسم الثامن · الشبكة الخاصة",
-   "kicker_en": "Section 8 · VPNs",
-   "title": "ماذا تعطيك فعلًا",
-   "title_en": "What it really gives you",
-   "title_px": 84,
-   "item_px": 33,
-   "item_pad": 18,
-   "items": [
-    "في أفضل حالاتها تغيّر مزود الخدمة كما يراك الإنترنت",
-    "فما كان يراه مزودك يراه مزود الشبكة بدلًا منه",
-    "والكثير من حركتك مشفّر أصلًا، فلا مكسب كبير",
-    "ومزود سيئ أسوأ من عدم استخدام واحد"
-   ],
-   "reveal_at": "auto",
-   "narration": "الشبكة الخاصة ليست سحرًا. في أفضل حالاتها تغيّر مزود الخدمة كما يراك الإنترنت. فتنقل ثقتك من مزودك إلى مزود الشبكة. والكثير من حركتك مشفر أصلًا، فلا مكسب كبير. ومزود سيئ أسوأ من لا شيء.",
-   "duration": 21.5
-  },
-  {
-   "id": "missing-semester-potpourri-p10",
-   "template": "takeaway",
-   "eyebrow": "ما يبقى",
-   "eyebrow_en": "What stays",
-   "title": "خمس قواعد تبقى",
-   "title_en": "Five rules that stay",
-   "title_px": 96,
-   "item_px": 36,
-   "item_pad": 18,
-   "items": [
-    "خصّص لوحة مفاتيحك، فهي وسيلتك الأولى",
-    "افهم الخدمات الخلفية والمهام المجدولة",
-    "النسخة التي لم تُختبر استعادتها ليست نسخة",
-    "علّمات الأوامر الشائعة تنجيك في كل أداة",
-    "واعرف ما تمنحك إياه الشبكة الخاصة وما لا تمنحه"
-   ],
-   "note": "بقية المحاضرة: لغة الترميز، وأتمتة سطح المكتب، وأقراص الإقلاع، والحاويات، والدفاتر.",
-   "reveal_at": "auto",
-   "narration": "خمس قواعد تبقى. خصّص لوحة مفاتيحك. وافهم الخدمات الخلفية والمهام المجدولة. والنسخة التي لم تُختبر استعادتها ليست نسخة. وعلامات الأوامر تنجيك في كل أداة. واعرف ما تمنحك إياه الشبكة الخاصة.",
-   "duration": 21.2
-  },
-  {
-   "id": "missing-semester-potpourri-p11",
-   "template": "closing",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "من الخليط إلى الأسئلة",
-   "title_px": 96,
-   "byline": "المحاضرة الثانية عشرة · أسئلة وأجوبة",
-   "url": "/book/missing-semester/qa/index/",
-   "note": "The Missing Semester — MIT (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "reveal_at": "auto",
-   "narration": "بهذا تنتهي المحاضرة الحادية عشرة. في التالية أسئلة وأجوبة. أسئلة من المقرر، وإجابات عنها.",
-   "duration": 12.8667
-  }
- ]
+  ]
 }

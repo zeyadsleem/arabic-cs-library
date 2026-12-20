@@ -133,3 +133,25 @@ poster gates compare a branch against the tip that deployed, and judging a poste
 its film. They cannot run whole-tree in a push. What they must do is say which base they
 judged against in the same line as the verdict, so a green carries its own scope and
 nobody has to reconstruct it from the log above.
+
+## A whole-library gate is one process per book
+
+`check_spec.py` walks what you hand it in series, so a single run over
+`video/specs` takes long enough to be killed by a harness timeout, and the
+obvious conclusion - "the checker is too slow to run over the library" - is
+wrong. The cost is per process, not per spec: one run over the whole tree is one
+process reading two thousand four hundred specs, while one process per book
+directory, twelve of them in parallel, finishes the library in about thirty
+seconds.
+
+```
+ls -d video/specs/*/ | xargs -P 12 -I{} python3 scripts/video/check_spec.py \
+  {} --licences --closings --bylines --no-heads
+```
+
+Split by book, not by file: a book is the unit a finding belongs to, so a
+per-book line can be read on its own and a failure names the book that owns it.
+`--no-heads` is what makes the pass cheap, and it is the one gate left out -
+the running-head render needs a browser and a card render, so heads stay a
+per-batch check on the specs you are about to build rather than a library-wide
+one.

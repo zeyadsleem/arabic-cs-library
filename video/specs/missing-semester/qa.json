@@ -1,245 +1,245 @@
 {
- "id": "missing-semester/qa--index",
- "book": "missing-semester",
- "chapter": null,
- "head_left": "The Missing Semester (الفصل المفقود)",
- "head_right": "Lecture 12 · Q&A (المحاضرة الثانية عشرة · أسئلة وأجوبة)",
- "poster": {
-  "scene": 0,
-  "at": 5.6
- },
- "provenance": {
-  "page": "content/missing-semester/qa--index.md",
-  "page_commit": "fdc2c81adc7ee8efe0d47fed43981536118d5d2b",
-  "narration_source": "Transcribed from the delivered caption track static/media/missing-semester/qa--index.ar.vtt",
-  "reconstructed_from": "static/media/missing-semester/qa--index.mp4",
-  "reconstruction": "Reconstructed on 2026-12-15 from the delivered clip, which was published with no spec in the tree: boundaries measured from the clip's own paper dips (0 / 14.167 / 38.767 / 57.133 / 79.367 / 99.767 / 117.533 / 137.667 / 157.167 / 176.567 / 197.333 s, each landing on a keyframe), card strings read off rendered frames of each scene, narration transcribed from the delivered caption track, durations taken from frames (6268 at 30 fps; the closing scene is 348 frames = 11.6 s).",
-  "licence_line": "The closing note in this spec carries the credit only, as ruled; the الترجمة العربية marker and the licence URL are appended at render time from the manifest."
- },
- "next": null,
- "scenes": [
-  {
-   "id": "missing-semester-qa-p01",
-   "template": "title",
-   "eyebrow": "المحاضرة الثانية عشرة",
-   "eyebrow_en": "Lecture 12",
-   "title": "أسئلة وأجوبة",
-   "title_en": "Q&A",
-   "byline": "ستة عشر سؤالًا · أجوبة قصيرة",
-   "lede": "أسئلة قدّمها الطلاب في نهاية المقرر، وأجوبة عنها: من أنظمة التشغيل إلى المتصفحات، ومن الحاويات إلى الحماية.",
-   "stats": [
+  "id": "missing-semester/qa--index",
+  "book": "missing-semester",
+  "chapter": null,
+  "head_left": "The Missing Semester (الفصل المفقود)",
+  "head_right": "Lecture 12 · Q&A (المحاضرة الثانية عشرة · أسئلة وأجوبة)",
+  "poster": {
+    "scene": 0,
+    "at": 5.6
+  },
+  "provenance": {
+    "page": "content/missing-semester/qa--index.md",
+    "page_commit": "fdc2c81adc7ee8efe0d47fed43981536118d5d2b",
+    "narration_source": "Transcribed from the delivered caption track static/media/missing-semester/qa--index.ar.vtt",
+    "reconstructed_from": "static/media/missing-semester/qa--index.mp4",
+    "reconstruction": "Reconstructed on 2026-12-15 from the delivered clip, which was published with no spec in the tree: boundaries measured from the clip's own paper dips (0 / 14.167 / 38.767 / 57.133 / 79.367 / 99.767 / 117.533 / 137.667 / 157.167 / 176.567 / 197.333 s, each landing on a keyframe), card strings read off rendered frames of each scene, narration transcribed from the delivered caption track, durations taken from frames (6268 at 30 fps; the closing scene is 348 frames = 11.6 s).",
+    "licence_line": "The closing note in this spec carries the credit only, as ruled; the الترجمة العربية marker and the licence URL are appended at render time from the manifest."
+  },
+  "next": null,
+  "scenes": [
     {
-     "value": "6.828",
-     "label": "صف أنظمة تشغيل"
+      "id": "missing-semester-qa-p01",
+      "template": "title",
+      "eyebrow": "المحاضرة الثانية عشرة",
+      "eyebrow_en": "Lecture 12",
+      "title": "أسئلة وأجوبة",
+      "title_en": "Q&A",
+      "byline": "ستة عشر سؤالًا · أجوبة قصيرة",
+      "lede": "أسئلة قدّمها الطلاب في نهاية المقرر، وأجوبة عنها: من أنظمة التشغيل إلى المتصفحات، ومن الحاويات إلى الحماية.",
+      "stats": [
+        {
+          "value": "6.828",
+          "label": "صف أنظمة تشغيل"
+        },
+        {
+          "value": "U2F",
+          "label": "مفتاح مادي"
+        },
+        {
+          "value": "Docker",
+          "label": "حاويات"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "نصل إلى المحاضرة الأخيرة: أسئلة وأجوبة. أسئلة قدّمها الطلاب، وأجبنا عنها واحدًا واحدًا. نختار منها ما يخدمك في عملك اليومي.",
+      "duration": 14.167
     },
     {
-     "value": "U2F",
-     "label": "مفتاح مادي"
+      "id": "missing-semester-qa-p02",
+      "template": "section",
+      "kicker": "السؤال الأول · أنظمة التشغيل",
+      "kicker_en": "Section 1 · Operating systems",
+      "title": "متى تحتاجها فعلًا",
+      "title_en": "When you actually need it",
+      "title_px": 84,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "معظم هذه المواضيع منخفضة المستوى جدًا",
+        "وتصبح مهمة حين تكتب نواة أو تعدّلها",
+        "وخارج ذلك يكفيك فهم العمليات والإشارات",
+        "ومن الموارد صف متخصص، وكتاب تانينباوم"
+      ],
+      "reveal_at": "auto",
+      "narration": "أول سؤال: هل تحتاج إلى تعلّم أنظمة التشغيل بعمق؟ معظم هذه المواضيع منخفضة المستوى. وتصبح مهمة حين تكتب نواة أو تعدّلها. وخارج ذلك يكفيك فهم العمليات والإشارات. ومن الموارد صف متخصص في هندسة أنظمة التشغيل، وكتاب تانينباوم.",
+      "duration": 24.6
     },
     {
-     "value": "Docker",
-     "label": "حاويات"
+      "id": "missing-semester-qa-p03",
+      "template": "section",
+      "kicker": "السؤال الثاني · الأولويات",
+      "kicker_en": "Section 2 · Priorities",
+      "title": "ما نتعلّمه أولًا",
+      "title_en": "What to learn first",
+      "title_px": 84,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "استخدم لوحة المفاتيح أكثر، والماوس أقل",
+        "وأتقن محرر النصوص، فمعظم وقتك فيه",
+        "وأتمت المهام المتكررة في سير عملك",
+        "وتعلّم إدارة الإصدارات والعمل الجماعي"
+      ],
+      "reveal_at": "auto",
+      "narration": "وسُئلنا: بأي الأدوات نبدأ؟ استخدم لوحة المفاتيح أكثر، والماوس أقل. وأتقن محرر النصوص، فمعظم وقتك فيه. وأتمت المهام المتكررة في سير عملك. وتعلّم إدارة الإصدارات والعمل الجماعي.",
+      "duration": 18.366
+    },
+    {
+      "id": "missing-semester-qa-p04",
+      "template": "section",
+      "kicker": "السؤال الثالث · اللغة",
+      "kicker_en": "Section 3 · Which language",
+      "title": "بايثون أم سكربت الصدفة",
+      "title_en": "Python or shell",
+      "title_px": 84,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "سكربت الصدفة يكفي لأوامر قليلة تُنفّذها مرة",
+        "لكنه يخيب في المدخلات الغريبة والمسافات",
+        "ولا مكتبات فيه، ولا إعادة استخدام",
+        "فللأكبر اختر لغة سكربتات ناضجة"
+      ],
+      "reveal_at": "auto",
+      "narration": "ومتى أستخدم بايثون بدل سكربت الصدفة؟ سكربت الصدفة يكفي لأوامر قليلة تُنفّذها مرة. لكنه يخيب في المدخلات الغريبة والمسافات. ولا مكتبات فيه، ولا إعادة استخدام. فللأكبر اختر لغة ناضجة. وإن وجدت مكتبة جاهزة فاستخدم لغتها.",
+      "duration": 22.234
+    },
+    {
+      "id": "missing-semester-qa-p05",
+      "template": "section",
+      "kicker": "السؤال الرابع · أين تسكن البرامج",
+      "kicker_en": "Section 4 · Where programs live",
+      "title": "البرامج وأدلّتها",
+      "title_en": "Programs and their dirs",
+      "title_px": 84,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "كل برنامج في دليل داخل مسار البحث في بيئتك",
+        "وأمر which يدلك على مكانه",
+        "ولكل نوع دليل عُرفي: أوامر وإعدادات وسجلات",
+        "ومعيار التسلسل الهرمي يحصر القائمة كلها"
+      ],
+      "reveal_at": "auto",
+      "narration": "وأين تسكن البرامج؟ كل برنامج في دليل داخل مسار البحث في بيئتك. وأمر which يدلك على مكانه. ولكل نوع دليل عُرفي: للأوامر، وللإعدادات، وللسجلات. ومعيار التسلسل الهرمي يحصر القائمة كلها.",
+      "duration": 20.4
+    },
+    {
+      "id": "missing-semester-qa-p06",
+      "template": "section",
+      "kicker": "السؤال الخامس · الحزم",
+      "kicker_en": "Section 5 · Packages",
+      "title": "مدير النظام أم مدير اللغة",
+      "title_en": "System or language manager",
+      "title_px": 84,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "الحزم الشائعة متاحة في مديرَي الحزم",
+        "والأحدث أو الأندر قد يغيب عن مدير النظام",
+        "وإصدارات المكتبات تتعارض على مستوى النظام",
+        "فاختر واحدًا، واعزل بيئتك عند الحاجة"
+      ],
+      "reveal_at": "auto",
+      "narration": "ومدير النظام أم مدير اللغة؟ الحزم الشائعة متاحة في كليهما. والأحدث أو الأندر قد يغيب عن مدير النظام. وإصدارات المكتبات تتعارض على مستوى النظام. فاختر واحدًا، واعزل بيئتك عند الحاجة.",
+      "duration": 17.766
+    },
+    {
+      "id": "missing-semester-qa-p07",
+      "template": "section",
+      "kicker": "السؤال السادس · القياس",
+      "kicker_en": "Section 6 · Profiling",
+      "title": "أدوات القياس",
+      "title_en": "Profiling tools",
+      "title_px": 84,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "أسهلها أن تطبع الوقت بين أجزاء كودك",
+        "والمتقدمة تتبع كل استدعاء وتنسب الوقت لكل سطر",
+        "ورسوم اللهب تُظهر أين يذهب الوقت",
+        "وللانتظار في النظام تتبّع النواة برامجك"
+      ],
+      "reveal_at": "auto",
+      "narration": "وأدوات القياس؟ أسهلها أن تطبع الوقت بين أجزاء كودك. والمتقدمة تتبع كل استدعاء، وتنسب الوقت لكل سطر، لكنها تبطئ البرنامج. ورسوم اللهب تُظهر أين يذهب الوقت. وللانتظار في النظام تتبّع النواة برامجك.",
+      "duration": 20.134
+    },
+    {
+      "id": "missing-semester-qa-p08",
+      "template": "section",
+      "kicker": "السؤال السابع · المتصفح",
+      "kicker_en": "Section 7 · Browser",
+      "title": "إضافات تستحق",
+      "title_en": "Plugins worth having",
+      "title_px": 84,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "حاجب واسع يوقف الإعلانات والاتصالات الخارجية",
+        "وأوراق أنماط تخصّص شكل المواقع",
+        "وتكامل مدير كلمات المرور يتحقق من النطاق",
+        "وحاويات تفصل الهويات بعضها عن بعض"
+      ],
+      "reveal_at": "auto",
+      "narration": "وإضافات المتصفح؟ حاجب واسع يوقف الإعلانات والاتصالات الخارجية. وأوراق أنماط تخصّص شكل المواقع. وتكامل مدير كلمات المرور يتحقق من النطاق قبل الإدخال. وحاويات تفصل الهويات بعضها عن بعض.",
+      "duration": 19.5
+    },
+    {
+      "id": "missing-semester-qa-p09",
+      "template": "section",
+      "kicker": "السؤال الثامن · الحاويات",
+      "kicker_en": "Section 8 · Containers",
+      "title": "حاوية أم آلة افتراضية",
+      "title_en": "Container or VM",
+      "title_px": 84,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "الآلة الافتراضية تشغّل نظامًا كاملًا بنواته",
+        "والحاوية تشارك نواة المضيف، فحملها أقل",
+        "لكن عزلها أضعف، ولا تعمل إلا بنواة مطابقة",
+        "وهي للنشر، فلا تخزين بين عمليات الإقلاع"
+      ],
+      "reveal_at": "auto",
+      "narration": "وحاوية أم آلة افتراضية؟ الآلة الافتراضية تشغّل نظامًا كاملًا بنواته. والحاوية تشارك نواة المضيف، فحملها أقل. لكن عزل الحاوية أضعف. وهي أداة نشر، فلا تخزين بين عمليات الإقلاع.",
+      "duration": 19.4
+    },
+    {
+      "id": "missing-semester-qa-p10",
+      "template": "takeaway",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "قواعد من الأسئلة",
+      "title_en": "Rules from the answers",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 18,
+      "items": [
+        "ابدأ بلوحة المفاتيح والمحرر وأتمتة ما يتكرر",
+        "سكربت قصير للصدفة، ولغة ناضجة للبرامج",
+        "مدير حزم واحد، وبيئة معزولة عند الحاجة",
+        "وقس قبل أن تُحسّن، لا بعد أن تُخمّن",
+        "واحمِ حساباتك بمفتاح مادي"
+      ],
+      "note": "أسئلة أخرى في المحاضرة: المحرر، وتعلّم الآلة، والتحقق بخطوتين، وتوزيعات لينكس.",
+      "reveal_at": "auto",
+      "narration": "خمس قواعد تبقى. ابدأ بلوحة المفاتيح والمحرر وأتمتة ما يتكرر. سكربت قصير للصدفة، ولغة ناضجة للبرامج. مدير حزم واحد، وبيئة معزولة عند الحاجة. وقس قبل أن تُحسّن. واحمِ حساباتك بمفتاح مادي.",
+      "duration": 20.766
+    },
+    {
+      "id": "missing-semester-qa-p11",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الأمان والتشفير",
+      "title_px": 96,
+      "byline": "المحاضرة الثالثة عشرة · الأمان والتشفير",
+      "url": "/book/missing-semester/security/index/",
+      "note": "The Missing Semester — MIT (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
+      "reveal_at": "auto",
+      "narration": "بهذا تنتهي الأسئلة. في المحاضرة الأخيرة نتحدث عن الأمان والتشفير: ما يهددك، وكيف تحمي نفسك.",
+      "duration": 11.6
     }
-   ],
-   "reveal_at": "auto",
-   "narration": "نصل إلى المحاضرة الأخيرة: أسئلة وأجوبة. أسئلة قدّمها الطلاب، وأجبنا عنها واحدًا واحدًا. نختار منها ما يخدمك في عملك اليومي.",
-   "duration": 14.167
-  },
-  {
-   "id": "missing-semester-qa-p02",
-   "template": "section",
-   "kicker": "السؤال الأول · أنظمة التشغيل",
-   "kicker_en": "Section 1 · Operating systems",
-   "title": "متى تحتاجها فعلًا",
-   "title_en": "When you actually need it",
-   "title_px": 84,
-   "item_px": 33,
-   "item_pad": 18,
-   "items": [
-    "معظم هذه المواضيع منخفضة المستوى جدًا",
-    "وتصبح مهمة حين تكتب نواة أو تعدّلها",
-    "وخارج ذلك يكفيك فهم العمليات والإشارات",
-    "ومن الموارد صف متخصص، وكتاب تانينباوم"
-   ],
-   "reveal_at": "auto",
-   "narration": "أول سؤال: هل تحتاج إلى تعلّم أنظمة التشغيل بعمق؟ معظم هذه المواضيع منخفضة المستوى. وتصبح مهمة حين تكتب نواة أو تعدّلها. وخارج ذلك يكفيك فهم العمليات والإشارات. ومن الموارد صف متخصص في هندسة أنظمة التشغيل، وكتاب تانينباوم.",
-   "duration": 24.6
-  },
-  {
-   "id": "missing-semester-qa-p03",
-   "template": "section",
-   "kicker": "السؤال الثاني · الأولويات",
-   "kicker_en": "Section 2 · Priorities",
-   "title": "ما نتعلّمه أولًا",
-   "title_en": "What to learn first",
-   "title_px": 84,
-   "item_px": 33,
-   "item_pad": 18,
-   "items": [
-    "استخدم لوحة المفاتيح أكثر، والماوس أقل",
-    "وأتقن محرر النصوص، فمعظم وقتك فيه",
-    "وأتمت المهام المتكررة في سير عملك",
-    "وتعلّم إدارة الإصدارات والعمل الجماعي"
-   ],
-   "reveal_at": "auto",
-   "narration": "وسُئلنا: بأي الأدوات نبدأ؟ استخدم لوحة المفاتيح أكثر، والماوس أقل. وأتقن محرر النصوص، فمعظم وقتك فيه. وأتمت المهام المتكررة في سير عملك. وتعلّم إدارة الإصدارات والعمل الجماعي.",
-   "duration": 18.366
-  },
-  {
-   "id": "missing-semester-qa-p04",
-   "template": "section",
-   "kicker": "السؤال الثالث · اللغة",
-   "kicker_en": "Section 3 · Which language",
-   "title": "بايثون أم سكربت الصدفة",
-   "title_en": "Python or shell",
-   "title_px": 84,
-   "item_px": 33,
-   "item_pad": 18,
-   "items": [
-    "سكربت الصدفة يكفي لأوامر قليلة تُنفّذها مرة",
-    "لكنه يخيب في المدخلات الغريبة والمسافات",
-    "ولا مكتبات فيه، ولا إعادة استخدام",
-    "فللأكبر اختر لغة سكربتات ناضجة"
-   ],
-   "reveal_at": "auto",
-   "narration": "ومتى أستخدم بايثون بدل سكربت الصدفة؟ سكربت الصدفة يكفي لأوامر قليلة تُنفّذها مرة. لكنه يخيب في المدخلات الغريبة والمسافات. ولا مكتبات فيه، ولا إعادة استخدام. فللأكبر اختر لغة ناضجة. وإن وجدت مكتبة جاهزة فاستخدم لغتها.",
-   "duration": 22.234
-  },
-  {
-   "id": "missing-semester-qa-p05",
-   "template": "section",
-   "kicker": "السؤال الرابع · أين تسكن البرامج",
-   "kicker_en": "Section 4 · Where programs live",
-   "title": "البرامج وأدلّتها",
-   "title_en": "Programs and their dirs",
-   "title_px": 84,
-   "item_px": 33,
-   "item_pad": 18,
-   "items": [
-    "كل برنامج في دليل داخل مسار البحث في بيئتك",
-    "وأمر which يدلك على مكانه",
-    "ولكل نوع دليل عُرفي: أوامر وإعدادات وسجلات",
-    "ومعيار التسلسل الهرمي يحصر القائمة كلها"
-   ],
-   "reveal_at": "auto",
-   "narration": "وأين تسكن البرامج؟ كل برنامج في دليل داخل مسار البحث في بيئتك. وأمر which يدلك على مكانه. ولكل نوع دليل عُرفي: للأوامر، وللإعدادات، وللسجلات. ومعيار التسلسل الهرمي يحصر القائمة كلها.",
-   "duration": 20.4
-  },
-  {
-   "id": "missing-semester-qa-p06",
-   "template": "section",
-   "kicker": "السؤال الخامس · الحزم",
-   "kicker_en": "Section 5 · Packages",
-   "title": "مدير النظام أم مدير اللغة",
-   "title_en": "System or language manager",
-   "title_px": 84,
-   "item_px": 33,
-   "item_pad": 18,
-   "items": [
-    "الحزم الشائعة متاحة في مديرَي الحزم",
-    "والأحدث أو الأندر قد يغيب عن مدير النظام",
-    "وإصدارات المكتبات تتعارض على مستوى النظام",
-    "فاختر واحدًا، واعزل بيئتك عند الحاجة"
-   ],
-   "reveal_at": "auto",
-   "narration": "ومدير النظام أم مدير اللغة؟ الحزم الشائعة متاحة في كليهما. والأحدث أو الأندر قد يغيب عن مدير النظام. وإصدارات المكتبات تتعارض على مستوى النظام. فاختر واحدًا، واعزل بيئتك عند الحاجة.",
-   "duration": 17.766
-  },
-  {
-   "id": "missing-semester-qa-p07",
-   "template": "section",
-   "kicker": "السؤال السادس · القياس",
-   "kicker_en": "Section 6 · Profiling",
-   "title": "أدوات القياس",
-   "title_en": "Profiling tools",
-   "title_px": 84,
-   "item_px": 33,
-   "item_pad": 18,
-   "items": [
-    "أسهلها أن تطبع الوقت بين أجزاء كودك",
-    "والمتقدمة تتبع كل استدعاء وتنسب الوقت لكل سطر",
-    "ورسوم اللهب تُظهر أين يذهب الوقت",
-    "وللانتظار في النظام تتبّع النواة برامجك"
-   ],
-   "reveal_at": "auto",
-   "narration": "وأدوات القياس؟ أسهلها أن تطبع الوقت بين أجزاء كودك. والمتقدمة تتبع كل استدعاء، وتنسب الوقت لكل سطر، لكنها تبطئ البرنامج. ورسوم اللهب تُظهر أين يذهب الوقت. وللانتظار في النظام تتبّع النواة برامجك.",
-   "duration": 20.134
-  },
-  {
-   "id": "missing-semester-qa-p08",
-   "template": "section",
-   "kicker": "السؤال السابع · المتصفح",
-   "kicker_en": "Section 7 · Browser",
-   "title": "إضافات تستحق",
-   "title_en": "Plugins worth having",
-   "title_px": 84,
-   "item_px": 33,
-   "item_pad": 18,
-   "items": [
-    "حاجب واسع يوقف الإعلانات والاتصالات الخارجية",
-    "وأوراق أنماط تخصّص شكل المواقع",
-    "وتكامل مدير كلمات المرور يتحقق من النطاق",
-    "وحاويات تفصل الهويات بعضها عن بعض"
-   ],
-   "reveal_at": "auto",
-   "narration": "وإضافات المتصفح؟ حاجب واسع يوقف الإعلانات والاتصالات الخارجية. وأوراق أنماط تخصّص شكل المواقع. وتكامل مدير كلمات المرور يتحقق من النطاق قبل الإدخال. وحاويات تفصل الهويات بعضها عن بعض.",
-   "duration": 19.5
-  },
-  {
-   "id": "missing-semester-qa-p09",
-   "template": "section",
-   "kicker": "السؤال الثامن · الحاويات",
-   "kicker_en": "Section 8 · Containers",
-   "title": "حاوية أم آلة افتراضية",
-   "title_en": "Container or VM",
-   "title_px": 84,
-   "item_px": 33,
-   "item_pad": 18,
-   "items": [
-    "الآلة الافتراضية تشغّل نظامًا كاملًا بنواته",
-    "والحاوية تشارك نواة المضيف، فحملها أقل",
-    "لكن عزلها أضعف، ولا تعمل إلا بنواة مطابقة",
-    "وهي للنشر، فلا تخزين بين عمليات الإقلاع"
-   ],
-   "reveal_at": "auto",
-   "narration": "وحاوية أم آلة افتراضية؟ الآلة الافتراضية تشغّل نظامًا كاملًا بنواته. والحاوية تشارك نواة المضيف، فحملها أقل. لكن عزل الحاوية أضعف. وهي أداة نشر، فلا تخزين بين عمليات الإقلاع.",
-   "duration": 19.4
-  },
-  {
-   "id": "missing-semester-qa-p10",
-   "template": "takeaway",
-   "eyebrow": "ما يبقى",
-   "eyebrow_en": "What stays",
-   "title": "قواعد من الأسئلة",
-   "title_en": "Rules from the answers",
-   "title_px": 96,
-   "item_px": 36,
-   "item_pad": 18,
-   "items": [
-    "ابدأ بلوحة المفاتيح والمحرر وأتمتة ما يتكرر",
-    "سكربت قصير للصدفة، ولغة ناضجة للبرامج",
-    "مدير حزم واحد، وبيئة معزولة عند الحاجة",
-    "وقس قبل أن تُحسّن، لا بعد أن تُخمّن",
-    "واحمِ حساباتك بمفتاح مادي"
-   ],
-   "note": "أسئلة أخرى في المحاضرة: المحرر، وتعلّم الآلة، والتحقق بخطوتين، وتوزيعات لينكس.",
-   "reveal_at": "auto",
-   "narration": "خمس قواعد تبقى. ابدأ بلوحة المفاتيح والمحرر وأتمتة ما يتكرر. سكربت قصير للصدفة، ولغة ناضجة للبرامج. مدير حزم واحد، وبيئة معزولة عند الحاجة. وقس قبل أن تُحسّن. واحمِ حساباتك بمفتاح مادي.",
-   "duration": 20.766
-  },
-  {
-   "id": "missing-semester-qa-p11",
-   "template": "closing",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "من الأسئلة إلى الأمان",
-   "title_px": 96,
-   "byline": "المحاضرة الثالثة عشرة · الأمان والتشفير",
-   "url": "/book/missing-semester/security/index/",
-   "note": "The Missing Semester — MIT (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "reveal_at": "auto",
-   "narration": "بهذا تنتهي الأسئلة. في المحاضرة الأخيرة نتحدث عن الأمان والتشفير: ما يهددك، وكيف تحمي نفسك.",
-   "duration": 11.6
-  }
- ]
+  ]
 }
