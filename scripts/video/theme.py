@@ -30,7 +30,7 @@ h1{font-family:"IBM Plex Sans Arabic";font-weight:600;line-height:1.28}
 .mono{font-family:"IBM Plex Mono";direction:ltr}
 .jade{color:#14524a}.rubric{color:#a6201e}.brass{color:#8a6a1f}
 .stat .v{font-family:"IBM Plex Mono";color:#14524a;line-height:1.05;direction:ltr;text-align:right}
-.stat .k{font-size:22px;color:#5f646d;margin-top:4px}
+.stat .k{font-size:28px;color:#4c525c;margin-top:4px}
 .row{display:flex}
 .row .stat{flex:1;padding-right:36px;border-right:1px solid #d8cbb4}
 .row .stat:first-child{border-right:none;padding-right:0}

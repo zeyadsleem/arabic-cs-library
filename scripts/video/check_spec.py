@@ -1067,11 +1067,27 @@ def main(argv=None):
         globals()["_VIDEO_ROWS"] = {}
     lead_notes = []
     duration_leads = []
-    no_durations = [p for p, spec, _ in loaded
-                    if not any((scene.get("duration") or 0) > 0 for scene in (spec.get("scenes") or []))]
-    declaring = len(loaded) - len(no_durations)
-    print(f"duration coverage: {len(no_durations)} of {len(loaded)} readable specs declare no durations "
-          f"and cannot be checked ({declaring} declare a duration)")
+    # A spec used to count as covered when any one scene declared a duration, and twelve
+    # specs passed on a single duration sitting on the closing card. Coverage now means
+    # every scene: a partially timed spec is as unmeasurable as an untimed one, and the
+    # three counts say which job each spec needs.
+    def _dated(scene):
+        return (scene.get("duration") or 0) > 0
+
+    fully, partial, none = [], [], []
+    for path, spec, _found in loaded:
+        scenes = spec.get("scenes") or []
+        dated = sum(1 for scene in scenes if _dated(scene))
+        if not scenes or dated == 0:
+            none.append(path)
+        elif dated < len(scenes):
+            partial.append(path)
+        else:
+            fully.append(path)
+    no_durations = partial + none
+    print(f"duration coverage: {len(fully)} of {len(loaded)} readable specs declare a duration "
+          f"on every scene ({len(partial)} on some scenes only, {len(none)} on none); the "
+          f"backlog is the {len(no_durations)} that are not fully timed")
     if args.duration_baseline:
         try:
             ok, message = duration_baseline_status(len(no_durations))
