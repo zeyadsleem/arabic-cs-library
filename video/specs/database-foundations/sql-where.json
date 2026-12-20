@@ -3,7 +3,7 @@
  "book": "database-foundations",
  "title": "The WHERE clause in detail (بند WHERE بالتفصيل)",
  "head_left": "Database Foundations (أسس قواعد البيانات)",
- "head_right": "Chapter 9 · The WHERE clause in detail (الفصل التاسع: بند WHERE بالتفصيل)",
+ "head_right": "Chapter 9 · WHERE in detail (الفصل التاسع: بند WHERE بالتفصيل)",
  "voice": {
   "name": "Achird",
   "register": "فصحى تعليمية هادئة"
@@ -19,137 +19,229 @@
  },
  "provenance": {
   "page": "content/database-foundations/sql-where--index.md",
-  "narration_source": "Written from that page's own Arabic text; every card line is the page's own."
+  "read_from": "the served film, read frame by frame at 4 fps: card boundaries from the frame-to-frame difference, every card's text read off its own frame, every scene's narration the caption cues that start inside that cut",
+  "rebuild_guard": "Reconstruction of a film that is already served: scenes and durations are the film's, not the page's.",
+  "coverage": "the film carries the page's argument, not its exercise sets: exercises are done, not watched, so the exercise sections stay on the page and are not filmed (model-conceptueel-oefeningen is filmed because its page is the exercises)"
  },
  "version": 1,
  "scenes": [
   {
    "template": "title",
-   "id": "dbf-sql-where-p01",
-   "eyebrow": "Database Foundations",
-   "eyebrow_en": "",
+   "eyebrow": "الفصل التاسع",
+   "eyebrow_en": "Chapter nine",
    "title": "بند WHERE بالتفصيل",
-   "title_en": "The WHERE clause in detail",
-   "title_px": 92,
+   "title_en": "WHERE in detail",
+   "title_px": 96,
    "byline": "الفصل التاسع",
-   "lede": "كيف تُصفّي الصفوف: المقارنات، والشروط المركّبة، والقيم الفارغة، وما الذي يجعل الشرط صحيحًا.",
+   "lede": "هنا نختار الصفوف. كل ما بنيناه في الفصل السابق كان أعمدة؛ واليوم نتعلّم أي الصفوف تبقى وأيها يختفي قبل أن يُعرض.",
    "stats": [
     {
-     "value": "1",
-     "label": "بند"
-    },
-    {
-     "value": "3",
-     "label": "أنواع شروط"
+     "value": "2",
+     "label": "مرحلتان قبل العرض: الشرط ثم الاختيار"
     },
     {
      "value": "1",
-     "label": "فخّ القيم الفارغة"
+     "label": "بند واحد للتصفية"
     }
    ],
+   "narration": "في الفصل السابق بنينا أعمدة، واليوم نختار الصفوف: أي صف يبقى في الناتج، وأي صف يختفي قبل أن يُعرض.",
    "reveal_at": "auto",
-   "duration": 23.5,
-   "narration": "بند SELECT يختار الأعمدة، أما WHERE فيختار الصفوف. فالفصل يعرض كيف يُكتب الشرط: مقارنة بقيمة، أو مجموعة شروط مركّبة بالربط والنفي، وكيف تتعامل مع القيم الفارغة."
+   "duration": 14.5,
+   "id": "dbf-sql-where-p01"
   },
   {
    "template": "section",
-   "id": "dbf-sql-where-p02",
+   "kicker": "الترتيب",
+   "kicker_en": "The order",
+   "title": "متى يعمل البند؟",
+   "title_en": "When the clause runs",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "المصدر أولًا: يُحمّل الجدول كله",
+    "ثم الشرط: تبقى الصفوف التي تحققه فقط",
+    "والبقية تختفي من الذاكرة",
+    "ثم بند الاختيار فيرى ما بقي وحده"
+   ],
+   "narration": "الخادم ينفّذ بند المصدر أولًا، فيُحمَّل الجدول كله في ذاكرة العمل. ثم ينفّذ الشرط، فتبقى الصفوف التي تحققه فقط، وتختفي البقية. وبعد ذلك يأتي بند الاختيار، فيرى ما بقي وحده.",
+   "reveal_at": "auto",
+   "duration": 19.5,
+   "id": "dbf-sql-where-p02"
+  },
+  {
+   "template": "section",
    "kicker": "المقارنة",
    "kicker_en": "Comparison",
-   "title": "مقارنة بقيمة",
-   "title_en": "Comparing",
-   "title_px": 92,
+   "title": "المعاملات القياسية",
+   "title_en": "The standard operators",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
    "items": [
-    "تساوٍ وعدم تساوٍ",
-    "وأكبر وأصغر",
-    "ونصوص بين علامتين"
+    "يساوي، ولا يساوي، وأكبر وأصغر",
+    "وأكبر من أو يساوي، وأصغر من أو يساوي",
+    "تقارن أعدادًا وسلاسل وتواريخ",
+    "والتاريخ الأبعد في الماضي أصغر"
    ],
+   "narration": "توفّر SQL معاملات المقارنة القياسية: يساوي، ولا يساوي، وأكبر، وأصغر، وأكبر من أو يساوي، وأصغر من أو يساوي. وتقارن بها أعدادًا وسلاسل وتواريخ. والتاريخ الأبعد في الماضي أصغر من التاريخ اللاحق، كما تتوقع.",
    "reveal_at": "auto",
-   "duration": 32.5,
-   "narration": "أبسط شرط مقارنة بين عمود وقيمة: تساوٍ أو عدم تساوٍ، أو أكبر وأصغر. والنصوص تُكتب بين علامتي تنصيص مفردتين. فما يظهر في النتيجة هو الصفوف التي يحقّق شرطها القيمة المنطقية صحيح. وما عداها لا يظهر ولو كان قريبًا."
+   "duration": 21.0,
+   "id": "dbf-sql-where-p03"
   },
   {
    "template": "section",
-   "id": "dbf-sql-where-p03",
-   "kicker": "المركّب",
+   "kicker": "السلاسل",
+   "kicker_en": "Strings",
+   "title": "مقارنة النصوص",
+   "title_en": "Comparing text",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "المقارنة تجري حرفًا حرفًا من اليسار",
+    "والكلمة الأقصر أصغر إن تساوت حروفها",
+    "وفي PostgreSQL تسبق الحروف الصغيرة الكبيرة",
+    "والنتيجة قد تختلف في نظام آخر"
+   ],
+   "narration": "ومقارنة السلاسل أعقد قليلًا: تجري حرفًا حرفًا من اليسار إلى اليمين، والكلمة الأقصر أصغر إن تساوت حروفها. وفي PostgreSQL تسبق الحروف الصغيرة الكبيرة، وقد يكون العكس في نظام آخر. فالنتيجة خاصة بكل قاعدة بيانات.",
+   "reveal_at": "auto",
+   "duration": 22.5,
+   "id": "dbf-sql-where-p04"
+  },
+  {
+   "template": "section",
+   "kicker": "القيمة الغائبة",
+   "kicker_en": "Testing for NULL",
+   "title": "الاختبار على الفراغ",
+   "title_en": "Testing for NULL",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "القيمة الفارغة تعني: غير معروفة",
+    "ولا تختبر بعلامة يساوي أبدًا",
+    "بل بالصيغة الخاصة بالفراغ",
+    "ونفيها بصيغة النفي نفسها"
+   ],
+   "narration": "القيمة الفارغة في عمود ما تعني أن القيمة غير معروفة. وهي لا تُختبر بعلامة يساوي أبدًا، بل بالصيغة الخاصة بالفراغ، ونفيها بصيغة النفي نفسها. فالمقرر الذي لا نعرف بعد متى سيتوقف نبحث عنه بهذه الصيغة.",
+   "reveal_at": "auto",
+   "duration": 20.75,
+   "id": "dbf-sql-where-p05"
+  },
+  {
+   "template": "section",
+   "kicker": "الأنماط",
+   "kicker_en": "Patterns",
+   "title": "البحث عن جزء من نص",
+   "title_en": "Searching inside a string",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "علامة النسبة تعني أي عدد من المحارف",
+    "والشرطة السفلية محرف واحد بالضبط",
+    "ومع الحروف الصغيرة يجد كل اسم فيه web"
+   ],
+   "code": "SELECT code, name, semester\nFROM course\nWHERE lower(name) LIKE '%web%';",
+   "narration": "أحيانًا تريد جزءًا من السلسلة لا السلسلة كلها. محرف النسبة المئوية يعني صفرًا أو أكثر من المحارف، والشرطة السفلية تعني محرفًا واحدًا بالضبط. ومع التحويل إلى حروف صغيرة، يجد هذا الاستعلام كل اسم فيه كلمة ويب أينما كانت.",
+   "reveal_at": "auto",
+   "duration": 23.0,
+   "id": "dbf-sql-where-p06"
+  },
+  {
+   "template": "section",
+   "kicker": "الربط",
    "kicker_en": "Combining",
-   "title": "شروط مركّبة",
-   "title_en": "Compound conditions",
-   "title_px": 92,
+   "title": "AND و OR و NOT",
+   "title_en": "AND, OR and NOT",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
    "items": [
-    "الربط بـ AND",
-    "أو بـ OR",
-    "والنفي بـ NOT"
+    "الربط بـ AND: يلزم تحقق الشرطين",
+    "والربط بـ OR: يكفي واحد منهما",
+    "والنفي يعكس الشرط كله",
+    "والأقواس تحمي نيتك عند الخلط"
    ],
+   "narration": "وتربط الشروط بأداتي الربط: الأولى تريد تحقق الشرطين معًا، والثانية يكفيها واحد منهما، والنفي يعكس الشرط. وعند الخلط بينهما، ضع الأقواس لتحمي نيتك، لأن الأولوية قد لا تكون ما تظن.",
    "reveal_at": "auto",
-   "duration": 32.5,
-   "narration": "تُركَّب الشروط بـ AND و OR، ويُنفى الشرط بـ NOT. و AND يشترط تحقّق الطرفين معًا، و OR يكفي فيه أحدهما. وترتيب الربط وأقواسه يغيّران النتيجة. فمن كتب شرطًا طويلًا بلا أقواس قرأ نتيجة لا يقصدها."
+   "duration": 19.75,
+   "id": "dbf-sql-where-p07"
   },
   {
    "template": "section",
-   "id": "dbf-sql-where-p04",
-   "kicker": "النطاق",
-   "kicker_en": "Ranges",
-   "title": "نطاق وقائمة",
-   "title_en": "Ranges and lists",
-   "title_px": 92,
+   "kicker": "صيغة أقصر",
+   "kicker_en": "A shorter form",
+   "title": "BETWEEN",
+   "title_en": "BETWEEN",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
    "items": [
-    "بين قيمتين",
-    "أو ضمن قائمة",
-    "أو مطابقة نمط"
+    "مدى بين حدّين، والحدّان داخلان",
+    "وأقصر من شرطين متصلين",
+    "وأقرب إلى اللغة العادية",
+    "والتدوينان مقبولان"
    ],
+   "narration": "والمدى بين حدّين له تدوين أقصر: بين كذا وكذا. والحدّان داخلان في المدى، فالمقرر ذو الثلاث نقاط يظهر في مدى من ثلاث إلى ثمان. وهو أقصر من شرطين متصلين، وأقرب إلى اللغة العادية، والتدوينان مقبولان.",
    "reveal_at": "auto",
-   "duration": 31.5,
-   "narration": "للنطاقات والقوائم صيغ مختصرة: بين قيمتين، أو ضمن قائمة قيم، أو مطابقة نمط نصّي. وهذه الصيغ تُقرأ أسرع من سلسلة شروط مكرّرة. فالاختيار بينها مسألة وضوح قبل أن يكون مسألة أداء. والنتيجة نفسها في الحالتين."
+   "duration": 21.25,
+   "id": "dbf-sql-where-p08"
   },
   {
    "template": "section",
-   "id": "dbf-sql-where-p05",
-   "kicker": "الفارغة",
-   "kicker_en": "NULL",
-   "title": "القيم الفارغة",
-   "title_en": "NULL",
-   "title_px": 92,
+   "kicker": "اختصار آخر",
+   "kicker_en": "Another shortcut",
+   "title": "IN",
+   "title_en": "IN",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
    "items": [
-    "الفارغة ليست صفرًا",
-    "ولا نصًّا خاليًا",
-    "ومقارنتها تحتاج صيغة خاصة"
+    "قائمة قيم بدل سلسلة شروط",
+    "وأقصر بكثير من تكرار الشرط",
+    "تكتب القيم بين قوسين",
+    "وتُقرأ كسؤال واحد واضح"
    ],
+   "narration": "ولو أردت منسّقًا من بين أربعة أسماء، فكتابة الشرط أربع مرات متعبة. والكلمة المفتاحية التي تعني ضمن تعطيك قائمة قيم بين قوسين، فتصير الجملة سؤالًا واحدًا واضحًا.",
    "reveal_at": "auto",
-   "duration": 32.5,
-   "narration": "القيمة الفارغة ليست صفرًا ولا نصًّا خاليًا، بل غياب قيمة. ولذلك لا تنجح معها المقارنة العادية، وتحتاج صيغة خاصة بها. فهذا أحد أكثر الأخطاء شيوعًا: شرط يستثني الفارغة بلا أن يقصد. فالنتيجة تبدو صحيحة وتنقصها صفوف."
+   "duration": 17.25,
+   "id": "dbf-sql-where-p09"
   },
   {
-   "template": "section",
-   "id": "dbf-sql-where-p06",
-   "kicker": "الترتيب",
-   "kicker_en": "Order",
-   "title": "ترتيب الكتابة",
-   "title_en": "Writing order",
-   "title_px": 92,
+   "template": "takeaway",
+   "eyebrow": "ما تحمله معك",
+   "eyebrow_en": "What you keep",
+   "title": "الشرط يعمل على الصفوف قبل أن تُعرض",
+   "title_en": "The filter comes first",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 17,
    "items": [
-    "الشرط بعد الجدول",
-    "وقبل الترتيب",
-    "والمعنى واحد"
+    "والمقارنة على السلاسل ليست بديهية",
+    "والفراغ لا يُختبر بعلامة يساوي",
+    "والنمط والمدى والقائمة اختصارات تُقرأ أسرع"
    ],
+   "narration": "والمقارنة على السلاسل ليست بديهية، والفراغ لا يُختبر بعلامة يساوي. والنمط والمدى والقائمة اختصارات تجعل الاستعلام أقصر وأسهل قراءة.",
    "reveal_at": "auto",
-   "duration": 30.5,
-   "narration": "يُكتب البند بعد اسم الجدول، ويأتي قبل الترتيب والتحديد. والترتيب في الكتابة لا يغيّر المعنى لكنه يجعله مقروءًا. فمن كتب البنود في مواضعها تبع قاعدة تُقرأ مرة واحدة. ومن خالفها احتاج إلى قراءة ثانية."
+   "duration": 20.0,
+   "id": "dbf-sql-where-p10"
   },
   {
    "template": "closing",
-   "id": "dbf-sql-where-p07",
    "eyebrow": "التالي",
    "eyebrow_en": "Next",
    "title": "بنتا GROUP BY و HAVING بالتفصيل",
    "title_en": "The GROUP BY and HAVING clauses in detail",
    "title_px": 84,
-   "byline": "الفصل التالي · بنتا GROUP BY وHAVING بالتفصيل",
-   "url": "/book/database-foundations/sql-groupby-having/index",
+   "byline": "الفصل العاشر · بنتا GROUP BY و HAVING بالتفصيل",
+   "url": "/book/database-foundations/sql-groupby-having/index/",
    "note": "Database Foundations — Steven Engels, Jan Van Hee and Bram Van Impe (المصدر لا يذكر ترخيصًا)",
+   "narration": "وفي الفصل العاشر نجمّع الصفوف في مجموعات، ونحسب لكل مجموعة، ونفلتر المجموعات نفسها لا الصفوف.",
    "reveal_at": "auto",
-   "duration": 28.0,
-   "narration": "في الفصل التالي ننتقل من تصفية الصفوف إلى تجميعها."
+   "duration": 11.75,
+   "id": "dbf-sql-where-p11"
   }
  ]
 }

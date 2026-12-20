@@ -803,6 +803,58 @@
     "text": "ويبقى سؤال مؤجّل: إن كان هذا كل ما تفعله"
    }
   ],
+  "/book/better-auth/concepts/index/": [
+   {
+    "scene": "better-auth-concepts-index-p01",
+    "rule": "narration_waw",
+    "text": "وكيف تُمرَّر القيم وتُقرأ الاستجابة وتُع"
+   },
+   {
+    "scene": "better-auth-concepts-index-p03",
+    "rule": "narration_waw",
+    "text": "وللاستدعاء على الخادم تستورد مثيل auth و"
+   },
+   {
+    "scene": "better-auth-concepts-index-p04",
+    "rule": "item_waw_latin",
+    "text": "و headers للترويسات"
+   },
+   {
+    "scene": "better-auth-concepts-index-p04",
+    "rule": "item_waw_latin",
+    "text": "و query لمعاملات الاستعلام"
+   },
+   {
+    "scene": "better-auth-concepts-index-p04",
+    "rule": "narration_waw",
+    "text": "وتمرّر القيم كائنًا واحدًا: body للمتن، "
+   },
+   {
+    "scene": "better-auth-concepts-index-p05",
+    "rule": "narration_waw",
+    "text": "وقد تحتاج الترويسات نفسها، مثل ملفات تعر"
+   },
+   {
+    "scene": "better-auth-concepts-index-p06",
+    "rule": "narration_waw",
+    "text": "وإن أردت الاستجابة كاملة بدل القيمة المس"
+   },
+   {
+    "scene": "better-auth-concepts-index-p07",
+    "rule": "narration_waw",
+    "text": "وعند الفشل تُطرح نقطة النهاية خطأً، ومثي"
+   },
+   {
+    "scene": "better-auth-concepts-index-p08",
+    "rule": "narration_waw",
+    "text": "وبقية الفصل اثنا عشر قسمًا: سطر الأوامر،"
+   },
+   {
+    "scene": "better-auth-concepts-index-p09",
+    "rule": "narration_waw",
+    "text": "وفي الصفحة التالية ننتقل إلى CLI: أداة س"
+   }
+  ],
   "/book/crafting-interpreters/the-lox-language/index/": [
    {
     "scene": "crafting-interpreters-the-lox-language-p04",
@@ -847,6 +899,62 @@
     "scene": "cryptopals-set-1-p03",
     "rule": "narration_waw",
     "text": "وأول ما تحمله منها قاعدة واحدة: اعمل دائ"
+   }
+  ],
+  "/book/database-foundations/model-conceptueel-oefeningen/index/": [
+   {
+    "scene": "dbf-model-conceptueel-oefeningen-p06",
+    "rule": "narration_waw",
+    "text": "وأنواع الخواص تظهر هنا بوضوح: رقم العضوي"
+   },
+   {
+    "scene": "dbf-model-conceptueel-oefeningen-p08",
+    "rule": "narration_waw",
+    "text": "وفي تمرين إدارة الطلاب تتغيّر التعددية م"
+   },
+   {
+    "scene": "dbf-model-conceptueel-oefeningen-p09",
+    "rule": "narration_waw",
+    "text": "وبقيت المكتبة وجمعية ألعاب الطاولة، ولكل"
+   },
+   {
+    "scene": "dbf-model-conceptueel-oefeningen-p10",
+    "rule": "narration_waw",
+    "text": "واختبر إجابتك بأربعة أسئلة: هل كل نوع كي"
+   },
+   {
+    "scene": "dbf-model-conceptueel-oefeningen-p11",
+    "rule": "narration_waw",
+    "text": "وفي الفصل السابع ننتقل من الرسم إلى البي"
+   }
+  ],
+  "/book/database-foundations/model-conceptueel/index/": [
+   {
+    "scene": "dbf-model-conceptueel-p09",
+    "rule": "narration_waw",
+    "text": "وُسّع المخطط لحالات أعقد. النوع الفرعي ي"
+   },
+   {
+    "scene": "dbf-model-conceptueel-p10",
+    "rule": "narration_waw",
+    "text": "واسأل عن كل اسم: هل نحفظ عنه معلومات، وه"
+   },
+   {
+    "scene": "dbf-model-conceptueel-p11",
+    "rule": "narration_waw",
+    "text": "وفي الفصل السادس نطبّق هذا كله: نادي الش"
+   }
+  ],
+  "/book/database-foundations/model-data/index/": [
+   {
+    "scene": "dbf-model-data-p05",
+    "rule": "narration_waw",
+    "text": "وهنا يقع دورك. المهندس لا يكتب برنامجًا "
+   },
+   {
+    "scene": "dbf-model-data-p06",
+    "rule": "narration_waw",
+    "text": "والبرمجيات إنما تُبنى لهذا: أتمتة عملية "
    }
   ],
   "/book/database-foundations/model-drawio/index/": [
@@ -897,6 +1005,84 @@
     "text": "والوصلة الثالثة عبر المنفذ 60203 تستعمل "
    }
   ],
+  "/book/database-foundations/sql-csv/index/": [
+   {
+    "scene": "dbf-sql-csv-p11",
+    "rule": "narration_waw",
+    "text": "وفي الفصل الثامن نأخذ بند SELECT بالتفصي"
+   }
+  ],
+  "/book/database-foundations/sql-eenopveel/index/": [
+   {
+    "scene": "dbf-sql-eenopveel-p05",
+    "rule": "narration_waw",
+    "text": "والخاصية التي كانت رمز المنسّق في جدول ا"
+   },
+   {
+    "scene": "dbf-sql-eenopveel-p08",
+    "rule": "narration_waw",
+    "text": "والترتيب مهم: أنشئ جدول المحاضرين واملأه"
+   },
+   {
+    "scene": "dbf-sql-eenopveel-p09",
+    "rule": "narration_waw",
+    "text": "والقيد يقول بالنص إن عمود المنسّق يشير إ"
+   },
+   {
+    "scene": "dbf-sql-eenopveel-p11",
+    "rule": "narration_waw",
+    "text": "وفي الفصل الرابع عشر نجمع الجدولين في اس"
+   }
+  ],
+  "/book/database-foundations/sql-groupby-having/index/": [
+   {
+    "scene": "dbf-sql-groupby-having-p03",
+    "rule": "narration_waw",
+    "text": "وإن جمّعت حسب المنسّق ثم طلبت رمز المقرر"
+   },
+   {
+    "scene": "dbf-sql-groupby-having-p05",
+    "rule": "narration_waw",
+    "text": "ودالة المجموع تجمع قيم عمود داخل الصندوق"
+   },
+   {
+    "scene": "dbf-sql-groupby-having-p06",
+    "rule": "narration_waw",
+    "text": "وثلاث دوال أخرى تعمل على قيم الصندوق: ال"
+   },
+   {
+    "scene": "dbf-sql-groupby-having-p07",
+    "rule": "narration_waw",
+    "text": "ولا يلزمك التجميع حسب عمود كما هو. فمن ت"
+   },
+   {
+    "scene": "dbf-sql-groupby-having-p08",
+    "rule": "narration_waw",
+    "text": "ويمكن التجميع حسب عمودين معًا: الفصل الد"
+   },
+   {
+    "scene": "dbf-sql-groupby-having-p09",
+    "rule": "narration_waw",
+    "text": "وهنا يخطئ الطلاب كثيرًا في الخلط بين الب"
+   },
+   {
+    "scene": "dbf-sql-groupby-having-p11",
+    "rule": "narration_waw",
+    "text": "وفي الفصل الحادي عشر نأخذ بند ORDER BY ب"
+   }
+  ],
+  "/book/database-foundations/sql-innerjoin/index/": [
+   {
+    "scene": "dbf-sql-innerjoin-p09",
+    "rule": "narration_waw",
+    "text": "وقد تحتاج صفوف الجدول نفسه مقترنة ببعضها"
+   },
+   {
+    "scene": "dbf-sql-innerjoin-p11",
+    "rule": "narration_waw",
+    "text": "وفي الفصل الخامس عشر نصل الجداول مرة أخر"
+   }
+  ],
   "/book/database-foundations/sql-intro/index/": [
    {
     "scene": "dbf-3-1-p08",
@@ -907,6 +1093,65 @@
     "scene": "dbf-3-1-p09",
     "rule": "narration_waw",
     "text": "وبعد الإدخال تريد أن ترى البيانات. النجم"
+   }
+  ],
+  "/book/database-foundations/sql-limit/index/": [
+   {
+    "scene": "dbf-sql-limit-p05",
+    "rule": "narration_waw",
+    "text": "وإن أردت الصفين الثالث والرابع لا الأولي"
+   },
+   {
+    "scene": "dbf-sql-limit-p07",
+    "rule": "narration_waw",
+    "text": "وهذه الصيغة ليست في معيار SQL نفسه. الحا"
+   },
+   {
+    "scene": "dbf-sql-limit-p08",
+    "rule": "narration_waw",
+    "text": "ولم يلحق المعيار إلا عام ألفين وثمانية ب"
+   },
+   {
+    "scene": "dbf-sql-limit-p09",
+    "rule": "narration_waw",
+    "text": "ولهذه الصيغة حل أنيق لمشكلة التعادل: أن "
+   },
+   {
+    "scene": "dbf-sql-limit-p11",
+    "rule": "narration_waw",
+    "text": "وفي الفصل الثالث عشر ننتقل من جدول واحد "
+   }
+  ],
+  "/book/database-foundations/sql-orderby/index/": [
+   {
+    "scene": "dbf-sql-orderby-p04",
+    "rule": "narration_waw",
+    "text": "وداخل الصفوف التي لها القيمة نفسها، مثل "
+   },
+   {
+    "scene": "dbf-sql-orderby-p05",
+    "rule": "narration_waw",
+    "text": "ويمكنك كتابة رقم العمود بدل اسمه، وهو أق"
+   },
+   {
+    "scene": "dbf-sql-orderby-p07",
+    "rule": "narration_waw",
+    "text": "ويمكنك الترتيب بتعبير لا بعمود. فبنية ال"
+   },
+   {
+    "scene": "dbf-sql-orderby-p08",
+    "rule": "narration_waw",
+    "text": "ومثال ثانٍ: الحرف الأخير من رمز المقرر ق"
+   },
+   {
+    "scene": "dbf-sql-orderby-p09",
+    "rule": "narration_waw",
+    "text": "وماذا عن القيم الفارغة في عمود مرتَّب؟ ا"
+   },
+   {
+    "scene": "dbf-sql-orderby-p11",
+    "rule": "narration_waw",
+    "text": "وفي الفصل الثاني عشر نأخذ بند LIMIT: كيف"
    }
   ],
   "/book/database-foundations/sql-outerjoin/index/": [
@@ -936,6 +1181,48 @@
     "text": "وفي الفصل السادس عشر نطبّق ما تعلّمناه ع"
    }
   ],
+  "/book/database-foundations/sql-select/index/": [
+   {
+    "scene": "dbf-sql-select-p03",
+    "rule": "narration_waw",
+    "text": "وأحيانًا تريد ترويسة أخرى للعمود. كلمة A"
+   },
+   {
+    "scene": "dbf-sql-select-p04",
+    "rule": "narration_waw",
+    "text": "والحساب يفتح بابًا: كل نقطة دراسة تقابل "
+   },
+   {
+    "scene": "dbf-sql-select-p05",
+    "rule": "narration_waw",
+    "text": "ويمكن دمج أعمدة نصية في عمود واحد بالأنب"
+   },
+   {
+    "scene": "dbf-sql-select-p06",
+    "rule": "narration_waw",
+    "text": "وبنية CASE تصنع عمودًا بشرط: صغير لمن له"
+   },
+   {
+    "scene": "dbf-sql-select-p07",
+    "rule": "narration_waw",
+    "text": "والناتج قد يعيد القيمة نفسها مرات كثيرة،"
+   },
+   {
+    "scene": "dbf-sql-select-p08",
+    "rule": "narration_waw",
+    "text": "والتاريخ نوع بيانات كامل، لا نص. وفيه دا"
+   },
+   {
+    "scene": "dbf-sql-select-p09",
+    "rule": "narration_waw",
+    "text": "وأحيانًا يحوّل الخادم النوع بصمت، وأحيان"
+   },
+   {
+    "scene": "dbf-sql-select-p11",
+    "rule": "narration_waw",
+    "text": "وفي الفصل التاسع نأخذ بند WHERE بالتفصيل"
+   }
+  ],
   "/book/database-foundations/sql-subquery/index/": [
    {
     "scene": "dbf-22-1-p07",
@@ -963,6 +1250,38 @@
     "scene": "dbf-16-1-p11",
     "rule": "narration_waw",
     "text": "وفي الفصل السابع عشر ننتقل من التمارين إ"
+   }
+  ],
+  "/book/database-foundations/sql-where/index/": [
+   {
+    "scene": "dbf-sql-where-p04",
+    "rule": "narration_waw",
+    "text": "ومقارنة السلاسل أعقد قليلًا: تجري حرفًا "
+   },
+   {
+    "scene": "dbf-sql-where-p07",
+    "rule": "narration_waw",
+    "text": "وتربط الشروط بأداتي الربط: الأولى تريد ت"
+   },
+   {
+    "scene": "dbf-sql-where-p08",
+    "rule": "narration_waw",
+    "text": "والمدى بين حدّين له تدوين أقصر: بين كذا "
+   },
+   {
+    "scene": "dbf-sql-where-p09",
+    "rule": "narration_waw",
+    "text": "ولو أردت منسّقًا من بين أربعة أسماء، فكت"
+   },
+   {
+    "scene": "dbf-sql-where-p10",
+    "rule": "narration_waw",
+    "text": "والمقارنة على السلاسل ليست بديهية، والفر"
+   },
+   {
+    "scene": "dbf-sql-where-p11",
+    "rule": "narration_waw",
+    "text": "وفي الفصل العاشر نجمّع الصفوف في مجموعات"
    }
   ],
   "/book/db-design/chapter-1/index/": [
@@ -4830,10 +5149,11 @@
   "algorithms-unplugged": 4,
   "aosabook": 3,
   "backend-first-principles": 125,
+  "better-auth": 10,
   "crafting-interpreters": 4,
   "crypto-101": 3,
   "cryptopals": 1,
-  "database-foundations": 20,
+  "database-foundations": 69,
   "db-design": 4,
   "db-performance-at-scale": 4,
   "devops-roadmap": 10,
@@ -4875,8 +5195,8 @@
   "xv6": 6
  },
  "counts_by_rule": {
-  "narration_waw": 780,
+  "narration_waw": 837,
   "digit_colon": 16,
-  "item_waw_latin": 48
+  "item_waw_latin": 50
  }
 }

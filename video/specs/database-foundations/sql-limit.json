@@ -3,7 +3,7 @@
  "book": "database-foundations",
  "title": "The LIMIT clause (بند LIMIT)",
  "head_left": "Database Foundations (أسس قواعد البيانات)",
- "head_right": "Chapter 12 · The LIMIT clause (الفصل الثاني عشر: بند LIMIT)",
+ "head_right": "Chapter 12 · LIMIT (الفصل الثاني عشر: بند LIMIT)",
  "voice": {
   "name": "Achird",
   "register": "فصحى تعليمية هادئة"
@@ -19,120 +19,225 @@
  },
  "provenance": {
   "page": "content/database-foundations/sql-limit--index.md",
-  "narration_source": "Written from that page's own Arabic text; every card line is the page's own."
+  "read_from": "the served film, read frame by frame at 4 fps: card boundaries from the frame-to-frame difference, every card's text read off its own frame, every scene's narration the caption cues that start inside that cut",
+  "rebuild_guard": "Reconstruction of a film that is already served: scenes and durations are the film's, not the page's.",
+  "coverage": "the film carries the page's argument, not its exercise sets: exercises are done, not watched, so the exercise sections stay on the page and are not filmed (model-conceptueel-oefeningen is filmed because its page is the exercises)"
  },
  "version": 1,
  "scenes": [
   {
    "template": "title",
-   "id": "dbf-sql-limit-p01",
-   "eyebrow": "Database Foundations",
-   "eyebrow_en": "",
+   "eyebrow": "الفصل الثاني عشر",
+   "eyebrow_en": "Chapter twelve",
    "title": "بند LIMIT",
    "title_en": "The LIMIT clause",
-   "title_px": 92,
+   "title_px": 96,
    "byline": "الفصل الثاني عشر",
-   "lede": "كم صفًّا تعرض: بند LIMIT وحده، ثم مع الترتيب، ثم الصفحات المتتابعة عبر OFFSET.",
+   "lede": "أن تطلب صفوفًا قليلة من قائمة طويلة، وأن تتخطى أولها. باب صغير، لكنه يفتح صيغتين: البند والإزاحة، أو الجلب.",
    "stats": [
     {
-     "value": "1",
-     "label": "بند"
+     "value": "9",
+     "label": "صفوف في مثال هذا الفصل"
     },
     {
-     "value": "2",
-     "label": "شكلان"
-    },
-    {
-     "value": "1",
-     "label": "شرط للثبات"
+     "value": "2008",
+     "label": "السنة التي لحق فيها المعيار"
     }
    ],
+   "narration": "هذا البند يعطيك أول عدد تريده من النتائج، ولا معنى له بلا ترتيب.",
    "reveal_at": "auto",
-   "duration": 17.5,
-   "narration": "بند LIMIT يحدّ عدد الصفوف التي تعرضها النتيجة. فالفصل يعرض صورته البسيطة، ثم صورته المفيدة مع الترتيب، ثم الصفحات المتتابعة التي تُبنى عليه."
+   "duration": 11.5,
+   "id": "dbf-sql-limit-p01"
   },
   {
    "template": "section",
-   "id": "dbf-sql-limit-p02",
-   "kicker": "العدد",
-   "kicker_en": "The count",
-   "title": "حدّ للعدد",
-   "title_en": "A cap on rows",
-   "title_px": 92,
+   "kicker": "لماذا",
+   "kicker_en": "Why",
+   "title": "الصفوف الأولى وحدها",
+   "title_en": "Only the first rows",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
    "items": [
-    "رقم واحد بعد البند",
-    "فلا تُعرض أكثر منه",
-    "ولا يقلّ إن قلّت الصفوف"
+    "غالبًا تريد النتائج الأولى وحدها",
+    "ثلاثة أو خمسة أو عشرة",
+    "لا القائمة كلها"
    ],
+   "narration": "غالبًا تريد أن ترى النتائج الأولى فقط: ثلاثة أو خمسة أو عشرة. لا القائمة كلها، بل ما يهمّك منها في الأعلى، وهذا ما يفعله هذا البند.",
    "reveal_at": "auto",
-   "duration": 27.5,
-   "narration": "بند LIMIT يأخذ رقمًا واحدًا: أقصى عدد من الصفوف يُعرض. فإن كانت الصفوف أقلّ ظهرت كلها، وإن كانت أكثر ظهر العدد المطلوب فقط. فهو سقف لا طلب. ومن قرأه طلبًا ظنّ أن النتيجة ستنقص إن لم تكفِ. والسقف لا ينقص شيئًا."
+   "duration": 13.75,
+   "id": "dbf-sql-limit-p02"
   },
   {
    "template": "section",
-   "id": "dbf-sql-limit-p03",
-   "kicker": "الترتيب",
-   "kicker_en": "With ORDER BY",
-   "title": "لا معنى له وحده",
-   "title_en": "Meaningless alone",
-   "title_px": 92,
+   "kicker": "شرطه",
+   "kicker_en": "Its condition",
+   "title": "لا يفيد بلا ترتيب",
+   "title_en": "Pointless without an order",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
    "items": [
-    "بلا ترتيب الصفوف عشوائية",
-    "فالمعروض منها عشوائي",
-    "ومع الترتيب تصير الأوائل"
+    "الخادم لا يعرف أي صفوف تأتي أولًا",
+    "فالعدد وحده لا يعني شيئًا",
+    "والبند يفيد فقط بعد ترتيب",
+    "وإلا فأنت تأخذ صفوفًا عشوائية"
    ],
+   "narration": "البند وحده لا يكفي، لأن الخادم لا يعرف أي الصفوف ستأتي أولًا. فمن المنطقي ألا يفيد إلا مع ترتيب يسبقه.",
    "reveal_at": "auto",
-   "duration": 27.5,
-   "narration": "بلا بند ترتيب لا يضمن النظام أي صف يأتي أولًا، فيصير ما يعرضه LIMIT عشوائيًا. ومع الترتيب يصير السؤال واضحًا: أول عشرين صفًّا بحسب معيار. فالبندان يعملان معًا لا منفردين. فمن استخدم أحدهما وحده حصل على نتيجة لا تُبنى عليها."
+   "duration": 11.25,
+   "id": "dbf-sql-limit-p03"
   },
   {
    "template": "section",
-   "id": "dbf-sql-limit-p04",
-   "kicker": "الصفحات",
-   "kicker_en": "Paging",
-   "title": "صفحات متتابعة",
-   "title_en": "Paging",
-   "title_px": 92,
+   "kicker": "المثال",
+   "kicker_en": "The example",
+   "title": "أعلى مقررين",
+   "title_en": "The top two courses",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
    "items": [
-    "حدّ ثم إزاحة",
-    "فتُعرض الشريحة التالية",
-    "والترتيب شرط الثبات"
+    "رتّب تنازليًا ثم خذ اثنين"
    ],
+   "code": "SELECT code, name, credits\nFROM course\nORDER BY credits DESC\nLIMIT 2;",
+   "narration": "نرتّب المقررات تنازليًا بعدد النقاط، ثم نطلب اثنين فقط في آخر البند. فيظهر أعلى مقررين، وكل ما بعدهما لا يُعرض أصلًا، مع أن الاختيار طلب ثلاثة أعمدة.",
    "reveal_at": "auto",
-   "duration": 27.5,
-   "narration": "يمكن تقسيم النتيجة إلى صفحات: حدّ لعدد الصفوف وإزاحة لتخطّي ما عُرض. فالصفحة التالية هي الشريحة التي بعدها. وهذا ما تفعله واجهات القوائم الطويلة. وثبات النتيجة بين الصفحات يحتاج ترتيبًا صريحًا. فبدونه قد يظهر صف مرتين ويغيب آخر."
+   "duration": 14.75,
+   "id": "dbf-sql-limit-p04"
   },
   {
    "template": "section",
-   "id": "dbf-sql-limit-p05",
-   "kicker": "الحدود",
-   "kicker_en": "Limits",
-   "title": "حدود البند",
-   "title_en": "What it cannot do",
-   "title_px": 92,
+   "kicker": "التخطي",
+   "kicker_en": "Skipping",
+   "title": "الإزاحة",
+   "title_en": "Offset",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
    "items": [
-    "لا يصفّي بالمعنى",
-    "ولا يغيّر الحساب",
-    "وإنما يقصّ العرض"
+    "أحيانًا تريد الصفين الثالث والرابع",
+    "فحدّد عددًا تتخطاه قبل أن تعدّ",
+    "والعدد يُكتب بعد البند",
+    "والباقي يُعرض كما هو"
    ],
+   "narration": "وإن أردت الصفين الثالث والرابع لا الأولين، فحدّد عددًا تتخطاه قبل أن تبدأ العدّ. هذه هي وظيفة الإزاحة، والعدد يُكتب بعد البند مباشرة.",
    "reveal_at": "auto",
-   "duration": 27.5,
-   "narration": "البند لا يصفّي الصفوف بالمعنى الذي يصفّي به الشرط، ولا يغيّر حساب الدوالّ التجميعية. فهو يقصّ ما يُعرض بعد أن يُحسب. فمن أراد عددًا محدودًا من مجموعات محسوبة وضع البند في آخر الاستعلام. فالموضع هو ما يحدّد ما يُقصّ."
+   "duration": 15.25,
+   "id": "dbf-sql-limit-p05"
+  },
+  {
+   "template": "section",
+   "kicker": "التعادل شأنك",
+   "kicker_en": "The server knows no ties",
+   "title": "التعادل شأنك",
+   "title_en": "The ties are yours",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "في الجدول مقررات أخرى بالنقاط نفسها",
+    "والنظام عرض اثنين فقط",
+    "كما طُلب منه تمامًا",
+    "فالتعادل شأنك أنت لا شأنه"
+   ],
+   "narration": "لاحظ أن في الجدول مقررات أخرى لها النقاط نفسها، والنظام عرض اثنين فقط كما طُلب. فالتعادل شأنك أنت، لا شأن الخادم.",
+   "reveal_at": "auto",
+   "duration": 11.0,
+   "id": "dbf-sql-limit-p06"
+  },
+  {
+   "template": "section",
+   "kicker": "خارج المعيار",
+   "kicker_en": "Outside the standard",
+   "title": "كل نظام اخترع صيغته",
+   "title_en": "Each engine invented its own",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "الحاجة إلى تحديد العدد قديمة",
+    "والمعيار لم يكن له حل",
+    "فاخترع كل نظام صيغته",
+    "ومنها الصيغة الشائعة في بوستجريس ومايسكوال"
+   ],
+   "narration": "وهذه الصيغة ليست في معيار SQL نفسه. الحاجة إلى تحديد العدد قديمة، ولم يكن للمعيار حل، فاخترع كل نظام صيغته، ومنها ما نراه في بوستجريس ومايسكوال.",
+   "reveal_at": "auto",
+   "duration": 15.5,
+   "id": "dbf-sql-limit-p07"
+  },
+  {
+   "template": "section",
+   "kicker": "المعيار",
+   "kicker_en": "The standard",
+   "title": "الجلب في المعيار",
+   "title_en": "Fetching in the standard",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "لحق المعيار عام ألفين وثمانية",
+    "بصيغة الجلب: أول عدد من الصفوف",
+    "بعد الإزاحة إن أردت",
+    "والنتيجة مطابقة للصيغة الأولى"
+   ],
+   "narration": "ولم يلحق المعيار إلا عام ألفين وثمانية بصيغة الجلب. تقول: بعد الإزاحة، اجلب أول عدد من الصفوف فقط، والنتيجة مطابقة تمامًا للصيغة الأولى.",
+   "reveal_at": "auto",
+   "duration": 15.25,
+   "id": "dbf-sql-limit-p08"
+  },
+  {
+   "template": "section",
+   "kicker": "حل التعادل",
+   "kicker_en": "Solving the ties",
+   "title": "مع المتعادلين",
+   "title_en": "With the ties",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "اجلب معهم كل من يساويهم"
+   ],
+   "code": "SELECT code, name, credits\nFROM course\nORDER BY credits DESC\nOFFSET 2\nFETCH FIRST 2 ROWS WITH TIES;",
+   "narration": "ولهذه الصيغة حل أنيق لمشكلة التعادل: أن تجلب معهم كل من يساويهم في القيمة. فتظهر المقررات ذات النقاط نفسها كلها، لا اثنان فقط، وهذا ما لا تفعله الصيغة الأولى.",
+   "reveal_at": "auto",
+   "duration": 17.25,
+   "id": "dbf-sql-limit-p09"
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "ما تحمله معك",
+   "eyebrow_en": "What you keep",
+   "title": "رتّب، حدّد، تخطَّ",
+   "title_en": "Order, limit, offset",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 17,
+   "items": [
+    "العدد وحده لا معنى له بلا ترتيب",
+    "والإزاحة تخطو فوق ما لا تريده",
+    "والتعادل قرار تتخذه أنت",
+    "وللمعيار صيغته الخاصة"
+   ],
+   "narration": "خلاصة الفصل: رتّب أولًا، ثم حدّد العدد، ثم تخطَّ ما لا تريده. وإن كان التعادل يهمّك، فاطلبه صريحًا، ولا تفترض أن النظام سيقرّره عنك.",
+   "reveal_at": "auto",
+   "duration": 15.75,
+   "id": "dbf-sql-limit-p10"
   },
   {
    "template": "closing",
-   "id": "dbf-sql-limit-p06",
    "eyebrow": "التالي",
    "eyebrow_en": "Next",
    "title": "علاقات واحد إلى متعدد",
    "title_en": "One-to-many relationships",
    "title_px": 84,
-   "byline": "الفصل التالي · العلاقات واحد إلى متعدد",
-   "url": "/book/database-foundations/sql-eenopveel/index",
+   "byline": "الفصل الثالث عشر · العلاقات واحد إلى متعدد",
+   "url": "/book/database-foundations/sql-eenopveel/index/",
    "note": "Database Foundations — Steven Engels, Jan Van Hee and Bram Van Impe (المصدر لا يذكر ترخيصًا)",
+   "narration": "وفي الفصل الثالث عشر ننتقل من جدول واحد إلى جدولين بينهما علاقة واحد إلى متعدد.",
    "reveal_at": "auto",
-   "duration": 23.5,
-   "narration": "في الفصل التالي نعود إلى النمذجة: العلاقات واحد إلى متعدد."
+   "duration": 10.5,
+   "id": "dbf-sql-limit-p11"
   }
  ]
 }

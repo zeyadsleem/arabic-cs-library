@@ -1,9 +1,9 @@
 {
  "id": "database-foundations/model-conceptueel-oefeningen",
  "book": "database-foundations",
- "title": "Conceptual data model: exercises (النموذج المفاهيمي: التمارين)",
+ "title": "Conceptual model exercises (تمارين النموذج المفاهيمي)",
  "head_left": "Database Foundations (أسس قواعد البيانات)",
- "head_right": "Chapter 6 · Conceptual data model: exercises (الفصل السادس: النموذج المفاهيمي: التمارين)",
+ "head_right": "Chapter 6 · Conceptual model exercises (الفصل السادس: تمارين النموذج المفاهيمي)",
  "voice": {
   "name": "Achird",
   "register": "فصحى تعليمية هادئة"
@@ -19,103 +19,230 @@
  },
  "provenance": {
   "page": "content/database-foundations/model-conceptueel-oefeningen--index.md",
-  "narration_source": "Written from that page's own Arabic text; every card line is the page's own."
+  "read_from": "the served film, read frame by frame at 4 fps: card boundaries from the frame-to-frame difference, every card's text read off its own frame, every scene's narration the caption cues that start inside that cut",
+  "rebuild_guard": "Reconstruction of a film that is already served: scenes and durations are the film's, not the page's.",
+  "coverage": "the film carries the page's argument, not its exercise sets: exercises are done, not watched, so the exercise sections stay on the page and are not filmed (model-conceptueel-oefeningen is filmed because its page is the exercises)"
  },
  "version": 1,
  "scenes": [
   {
    "template": "title",
-   "id": "dbf-model-conceptueel-oefeningen-p01",
-   "eyebrow": "Database Foundations",
-   "eyebrow_en": "",
-   "title": "النموذج المفاهيمي: التمارين",
-   "title_en": "Conceptual data model: exercises",
-   "title_px": 92,
+   "eyebrow": "الفصل السادس",
+   "eyebrow_en": "Chapter six",
+   "title": "تمارين النموذج المفاهيمي",
+   "title_en": "Conceptual model exercises",
+   "title_px": 96,
    "byline": "الفصل السادس",
-   "lede": "تمارين متدرّجة على نمذجة نادٍ للشباب: أنواع الكيانات، ثم الخواص، ثم العلاقات، ثم أنواع الخواص.",
+   "lede": "لا تدوين جديد هنا، بل تدريب. نقرأ نصوصًا حقيقية، ونستخرج منها الكيانات والخواص والعلاقات، ونرسم المخطط بأيدينا.",
    "stats": [
     {
      "value": "6",
-     "label": "تمارين"
+     "label": "تمارين في هذا الفصل"
     },
     {
      "value": "1",
-     "label": "قصة واحدة"
-    },
-    {
-     "value": "1",
-     "label": "حل لكل تمرين"
+     "label": "قصة: نادي الشباب"
     }
    ],
+   "narration": "هنا لا نتعلّم تدوينًا جديدًا، بل نتمرّن على ما تعلّمناه: نقرأ نص مسألة، ونستخرج منه الكيانات والخواص والعلاقات، ونرسم.",
    "reveal_at": "auto",
-   "duration": 37.0,
-   "narration": "التمارين تتيح التدريب على إنشاء النماذج المفاهيمية، ولكل تمرين نموذج حل. وقد يكون لك حل مختلف وصحيح بالقدر نفسه. والقصة واحدة تتكرّر: نادٍ للشباب يريد قاعدة بيانات لإدارة عضويته وتخطيط أنشطته."
+   "duration": 14.0,
+   "id": "dbf-model-conceptueel-oefeningen-p01"
   },
   {
    "template": "section",
-   "id": "dbf-model-conceptueel-oefeningen-p02",
-   "kicker": "القصة",
-   "kicker_en": "The story",
-   "title": "نادٍ للشباب",
-   "title_en": "The club",
-   "title_px": 92,
+   "kicker": "الطريقة",
+   "kicker_en": "The method",
+   "title": "كيف تقرأ المسألة",
+   "title_en": "How to read the problem",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
    "items": [
-    "عضوية فريدة لكل عضو",
-    "واسم وعنوان وبريد",
-    "وتسجيل للأنشطة"
+    "ضع خطًّا تحت كل اسم في النص",
+    "فالأسماء هي مرشّحات أنواع الكيانات",
+    "واسأل: هل نحفظ عنه معلومات؟",
+    "واسأل: هل يمكن أن يوجد منه أكثر من واحد؟"
    ],
+   "narration": "الطريقة واحدة في كل تمرين. اقرأ النص، وضع خطًّا تحت كل اسم. الأسماء هي مرشّحات أنواع الكيانات. ثم اسأل عن كل اسم: هل نحفظ عنه معلومات؟ وهل يمكن أن يوجد منه أكثر من واحد؟",
    "reveal_at": "auto",
-   "duration": 43.0,
-   "narration": "القصة: نادٍ للشباب يريد قاعدة بيانات لدعم إدارة عضويته وتخطيط أنشطته. وعند التسجيل الأولي يُمنح كل عضو رقم عضوية فريد، وتُسجَّل معلومات مثل الاسم والعنوان والبريد والجنس. فالنص هو المادة الخام لكل التمارين الستة. ومن قرأه مرّة فهم كل ما بعده."
+   "duration": 19.0,
+   "id": "dbf-model-conceptueel-oefeningen-p02"
   },
   {
    "template": "section",
-   "id": "dbf-model-conceptueel-oefeningen-p03",
-   "kicker": "التدرّج",
-   "kicker_en": "The progression",
-   "title": "خطوة في كل تمرين",
-   "title_en": "One step each",
-   "title_px": 92,
+   "kicker": "التمرين الأول",
+   "kicker_en": "Exercise one",
+   "title": "نادي الشباب: الكيانات",
+   "title_en": "Youth club: entity types",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
    "items": [
-    "التمرين الأول للكيانات",
-    "ثم الخواص",
-    "ثم العلاقات ثم أنواع الخواص"
+    "العضو، والتسجيل، والفئة العمرية",
+    "والمجموعة، والنشاط، ونوع النشاط",
+    "والتسجيل ليس العضو: العضو يعود كل عام",
+    "والتسجيل يخصّ سنة واحدة ورسومها"
    ],
+   "narration": "في قصة نادي الشباب تعطي هذه الأسئلة ستة مرشّحات: العضو، والتسجيل، والفئة العمرية، والمجموعة، والنشاط، ونوع النشاط. ولاحظ أن التسجيل ليس العضو: العضو يعود كل عام، والتسجيل يخصّ سنة واحدة ورسومها.",
    "reveal_at": "auto",
-   "duration": 42.0,
-   "narration": "التمارين تتدرّج: الأول عن أنواع الكيانات، والثاني عن الخواص، والثالث عن العلاقات، والرابع عن أنواع الخواص، ثم تمرينان على حالات أخرى. فكل تمرين يبني على ما قبله بالقصة نفسها. فالتدرّج هو الدرس، لا الحلول وحدها."
+   "duration": 20.25,
+   "id": "dbf-model-conceptueel-oefeningen-p03"
   },
   {
    "template": "section",
-   "id": "dbf-model-conceptueel-oefeningen-p04",
-   "kicker": "الحلول",
-   "kicker_en": "The solutions",
-   "title": "أكثر من حل صحيح",
-   "title_en": "More than one answer",
-   "title_px": 92,
+   "kicker": "التمرين الثاني",
+   "kicker_en": "Exercise two",
+   "title": "نادي الشباب: الخواص",
+   "title_en": "Youth club: attributes",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
    "items": [
-    "لكل تمرين نموذج حل",
-    "وليس حلًّا وحيدًا",
-    "فالمعيار سلامة الترجمة"
+    "رقم عضوية فريد، ثم الاسم والعنوان والبريد",
+    "والجنس وتاريخ الميلاد",
+    "ونوع كيان بخاصية واحدة قد يكون خاصية لغيره",
+    "واسأل: هل تنقص أنواع كيانات لهيكلة البيانات؟"
    ],
+   "narration": "ثم الخواص. ماذا نحفظ عن العضو؟ رقم عضوية فريد، والاسم، والعنوان، والبريد، والجنس، وتاريخ الميلاد. ومن تاريخ الميلاد تُحسب الفئة العمرية عند بداية العام. ونوع كيان بخاصية واحدة قد يكون خاصية لنوع كيان آخر.",
    "reveal_at": "auto",
-   "duration": 43.0,
-   "narration": "لكل تمرين نموذج حل، لكنه ليس الحل الوحيد: قد يكون لديك حل مختلف وصحيح بالقدر نفسه. فالمعيار ليس مطابقة النموذج بل سلامة الترجمة من النص إلى المخطط. فمن قارن حله بالحل واختلف لم يخطئ بالضرورة. وهذا ما يجعل التمارين تدريبًا لا امتحانًا."
+   "duration": 22.0,
+   "id": "dbf-model-conceptueel-oefeningen-p04"
+  },
+  {
+   "template": "section",
+   "kicker": "التمرين الثالث",
+   "kicker_en": "Exercise three",
+   "title": "نادي الشباب: العلاقات",
+   "title_en": "Youth club: relationships",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "العضو في مجموعة، والمجموعة في فئة عمرية",
+    "ولكل مجموعة قائد واحد وقد يكون لها مساعدون",
+    "والنشاط يُجدول في تاريخ ومكان",
+    "والنشاط نفسه قد يُجدول لعدة مجموعات"
+   ],
+   "narration": "ثم العلاقات وتعددياتها. العضو في مجموعة، والمجموعة تتبع فئة عمرية، ولكل مجموعة قائد واحد وقد يكون لها قادة مساعدون. والنشاط يُجدول في تاريخ ومكان، ويمكن جدولة النشاط نفسه لعدة مجموعات.",
+   "reveal_at": "auto",
+   "duration": 23.5,
+   "id": "dbf-model-conceptueel-oefeningen-p05"
+  },
+  {
+   "template": "section",
+   "kicker": "التمرين الرابع",
+   "kicker_en": "Exercise four",
+   "title": "أنواع الخواص",
+   "title_en": "Types of attributes",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "رقم العضوية خاصية مفتاحية",
+    "والعمر مشتق من تاريخ الميلاد",
+    "ودور القيادة خاصية على العلاقة",
+    "وهل تدوين خواصك يطابق نوعيها؟"
+   ],
+   "narration": "وأنواع الخواص تظهر هنا بوضوح: رقم العضوية مفتاحية، والعمر مشتق من تاريخ الميلاد، ودور القيادة خاصية على العلاقة لا على العضو. والسؤال الأخير: هل تدوين خواصك يطابق نوعها؟",
+   "reveal_at": "auto",
+   "duration": 18.5,
+   "id": "dbf-model-conceptueel-oefeningen-p06"
+  },
+  {
+   "template": "section",
+   "kicker": "التمرين الخامس",
+   "kicker_en": "Exercise five",
+   "title": "تأجير السيارات: خطوات تتراكم",
+   "title_en": "Car rental: steps that add up",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "الخطوة الأولى: عميل وسيارة وتأجير",
+    "الثانية: حجز بموعد استلام وإعادة",
+    "الثالثة: سجل ما أجّره العميل في الماضي",
+    "وكل خطوة تضيف متطلبًا، فيتغيّر النموذج"
+   ],
+   "narration": "ثم تمرين شركة تأجير السيارات، وهو ثلاث خطوات تتراكم. في الأولى عميل وسيارة وتأجير. وفي الثانية يُضاف الحجز بموعد استلام وإعادة. وفي الثالثة يُطلب سجل الماضي، فيتغيّر النموذج.",
+   "reveal_at": "auto",
+   "duration": 19.25,
+   "id": "dbf-model-conceptueel-oefeningen-p07"
+  },
+  {
+   "template": "section",
+   "kicker": "التمرين السادس",
+   "kicker_en": "Exercise six",
+   "title": "إدارة الطلاب: التعددية تتغيّر",
+   "title_en": "Student admin: cardinality moves",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "مقرر يدرّسه محاضر واحد، ثم محاضر أو أكثر",
+    "ثم منسّق واحد على الأكثر، إلى جانب من يدرّسه",
+    "علاقتان مختلفتان بين النوعين نفسهما",
+    "والنص هو ما يحدّد التعددية: لا العادة"
+   ],
+   "narration": "وفي تمرين إدارة الطلاب تتغيّر التعددية مع كل خطوة: مقرر يدرّسه محاضر واحد، ثم محاضر واحد أو أكثر، ثم منسّق واحد على الأكثر إلى جانب من يدرّسه. لاحظ العلاقتين المختلفتين بين النوعين نفسهما. النص هو ما يحدّد التعددية، لا العادة.",
+   "reveal_at": "auto",
+   "duration": 23.0,
+   "id": "dbf-model-conceptueel-oefeningen-p08"
+  },
+  {
+   "template": "section",
+   "kicker": "التمرينان الأخيران",
+   "kicker_en": "The last two",
+   "title": "المكتبة وجمعية الألعاب",
+   "title_en": "Library and game club",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "ثلاث خطوات للمكتبة",
+    "وتمرين أخير لجمعية ألعاب الطاولة",
+    "جرّبهما قبل أن تنظر إلى الحل",
+    "وقد يختلف حلك عن الحل ويكون كلاهما صحيحًا"
+   ],
+   "narration": "وبقيت المكتبة وجمعية ألعاب الطاولة، ولكل منهما خطوات متتابعة. جرّبها بنفسك قبل أن تنظر إلى الحل، فالحل قد يختلف عن حلك ويكون كلاهما صحيحًا.",
+   "reveal_at": "auto",
+   "duration": 14.0,
+   "id": "dbf-model-conceptueel-oefeningen-p09"
+  },
+  {
+   "template": "section",
+   "kicker": "اختبر إجابتك",
+   "kicker_en": "Check your answer",
+   "title": "أربعة أسئلة قبل أن تنتهي",
+   "title_en": "Four questions",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "هل كل نوع كيان متصل بغيره؟",
+    "وهل كل خاصية تخدم غرضًا في تطبيقنا؟",
+    "وهل كل علاقة تحمل معلومة لا نستطيع اشتقاقها؟",
+    "وهل تعددياتك تصف الواقع الذي في النص؟"
+   ],
+   "narration": "واختبر إجابتك بأربعة أسئلة: هل كل نوع كيان متصل بغيره؟ وهل كل خاصية تخدم غرضًا في تطبيقنا؟ وهل كل علاقة تحمل معلومة لا نستطيع اشتقاقها؟ وهل تعددياتك تصف الواقع الذي في النص؟",
+   "reveal_at": "auto",
+   "duration": 18.75,
+   "id": "dbf-model-conceptueel-oefeningen-p10"
   },
   {
    "template": "closing",
-   "id": "dbf-model-conceptueel-oefeningen-p05",
    "eyebrow": "التالي",
    "eyebrow_en": "Next",
    "title": "جلب المعلومات من ملف بيانات عبر SQL",
    "title_en": "Fetching information from a data file via SQL",
    "title_px": 84,
-   "byline": "الفصل التالي · جلب المعلومات من ملف بيانات عبر SQL",
-   "url": "/book/database-foundations/sql-csv/index",
+   "byline": "الفصل السابع · جلب المعلومات من ملف بيانات عبر SQL",
+   "url": "/book/database-foundations/sql-csv/index/",
    "note": "Database Foundations — Steven Engels, Jan Van Hee and Bram Van Impe (المصدر لا يذكر ترخيصًا)",
+   "narration": "وفي الفصل السابع ننتقل من الرسم إلى البيانات: نستخرج المعلومات من ملف بيانات باستخدام SQL.",
    "reveal_at": "auto",
-   "duration": 38.0,
-   "narration": "في الفصل التالي ننتقل من النمذجة إلى العمل: جلب المعلومات من ملف بيانات موجود باستخدام SQL."
+   "duration": 10.75,
+   "id": "dbf-model-conceptueel-oefeningen-p11"
   }
  ]
 }

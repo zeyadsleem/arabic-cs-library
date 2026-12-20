@@ -14,6 +14,8 @@ from __future__ import annotations
 
 import re
 
+import re
+
 import html as _html
 
 DEFAULT_CHAPTERS = [
@@ -385,6 +387,113 @@ def _byline_px(title_px):
     return min(56, max(34, int(title_px * 0.72)))
 
 
+# The fixed Arabic glue in a closing note. The note is not prose: it is a credit line and a
+# licence URI dropped into a template whose Arabic sentences are the same every time, so the
+# phrases are known and can be kept whole. Breaking inside them reads as a page that ran out
+# of room - "هذه" ending a line and "الترجمة مرخّصة بـ" opening the next - and a word-boundary
+# rule cannot see it, because a word boundary is exactly where the break fell.
+NOTE_GLUE = (
+    "هذه الترجمة مرخّصة بـ",
+    "الترجمة العربية",
+    "المصدر لا يذكر ترخيصًا",
+)
+
+
+NOTE_URI = re.compile(r"[A-Za-z0-9][A-Za-z0-9.-]*\.[A-Za-z]{2,}(?:/[^\s\u00b7]*)?")
+
+
+def note_blocks(text: str):
+    """(credit, licence) for a closing note: two blocks, and the URI is an atom.
+
+    A note is a credit and a licence, and the separator between them was a typed token
+    competing with the renderer for the same space - which is where every note defect came
+    from: a line opening on it, a line ending on it, and a junction merge that swallowed a
+    URI and drew it across two lines. A drawn divider cannot land at a line edge because it
+    is not in the text, so the separator goes and the layout carries the structure.
+
+    The licence block is the glue phrase and then the URI, and the URI is its own nowrap
+    atom: a reader who copies it gets a 404 if it is broken, which makes its integrity a
+    correctness rule rather than a tidy one, and it outranks everything else on this card.
+    """
+    text = (text or "").strip()
+    uri = None
+    match = None
+    for match in NOTE_URI.finditer(text):
+        pass
+    if match:
+        uri = match.group(0)
+        text = (text[:match.start()] + " " + text[match.end():]).strip()
+    parts = [p.strip(" \u00b7") for p in text.split("\u00b7")]
+    parts = [p for p in parts if p]
+    # A doubled separator is what is left when the URI is lifted out of the middle of the
+    # note: "\u00b7 \u00b7" collapses, and a separator at either end of the credit would strand
+    # at a line edge, which is the fault the whole layout exists to remove.
+    # No separator token is left anywhere in the flowing text, which is main's ruling of
+    # 20 Dec 2026: every separator defect came from a typed token competing with the
+    # renderer for the same space. The gap between credit segments is drawn as a wider
+    # space, and the structure is carried by the layout, not by a glyph.
+    # The licence block is the translation-and-terms sentence plus the URI, so it is a
+    # block with its own line box rather than a stray atom under whatever the credit
+    # happened to leave. Everything else is the credit.
+    def _is_licence(part):
+        return "\u0627\u0644\u062a\u0631\u062c\u0645\u0629 \u0627\u0644\u0639\u0631\u0628\u064a\u0629" in part or "\u0647\u0630\u0647 \u0627\u0644\u062a\u0631\u062c\u0645\u0629" in part
+
+    licence_parts = [p for p in parts if _is_licence(p)]
+    credit_parts = [p for p in parts if not _is_licence(p)]
+    credit = "\u00a0\u00a0\u00a0".join(credit_parts).strip(" \u00b7")
+    licence = "\u00a0\u00a0\u00a0".join(licence_parts).strip(" \u00b7")
+    return credit, licence, uri
+
+
+def _words(text):
+    """Nowrap word units, with a separator kept interior to the unit around it.
+
+    One span per word so no break falls inside a word or a glue phrase, and the three
+    tokens "word \u00b7 word" merged into one unit so a break can fall on neither side of a
+    separator. What is left is breaks at spaces in the prose, which is where a credit may
+    break - and the URI is not in this flow at all, it is an atom in its own block.
+    """
+    text = text or ""
+    for phrase in NOTE_GLUE:
+        text = text.replace(phrase, phrase.replace(" ", "\u00a0"))
+    tokens = text.split("\u00a0\u00a0\u00a0")
+    units, i = [], 0
+    while i < len(tokens):
+        tok = tokens[i]
+        if tok == "\u00b7":
+            nxt = tokens[i + 1] if i + 1 < len(tokens) else ""
+            prev = units.pop() if units else ""
+            units.append(" ".join(x for x in (prev, "\u00b7", nxt) if x))
+            i += 2
+            continue
+        units.append(tok)
+        i += 1
+    return " ".join('<span style="white-space:nowrap">%s</span>' % esc_isolated(u)
+                    for u in units if u)
+
+
+def note_segments(text: str) -> str:
+    """The note as two blocks: the credit, a drawn divider, then the licence.
+
+    No separator token is left in the text. The divider is a 1px rule at the card's own
+    width, so it cannot end a line or begin one, and the URI sits last in its block inside
+    its own nowrap atom - if that block ever wraps, the URI is alone on the second line and
+    the block's width governs the wrap rather than the card's.
+    """
+    credit, licence, uri = note_blocks(text)
+    out = []
+    if credit:
+        out.append('<div style="width:1500px;margin-inline-start:auto;text-align:right">%s</div>'
+                   % _words(credit))
+    if licence or uri:
+        glue = _words(licence) if licence else ""
+        atom = ('<span style="white-space:nowrap;direction:ltr;unicode-bidi:isolate">%s</span>'
+                % esc_isolated(uri)) if uri else ""
+        out.append('<div style="width:1500px;margin-inline-start:auto;text-align:right;'
+                   'margin-top:6px">%s%s</div>' % (glue + (" " if glue and atom else ""), atom))
+    return "".join(out)
+
+
 def closing(scene: dict) -> str:
     """Last card: where the reader goes next, and the attribution.
 
@@ -437,7 +546,7 @@ def closing(scene: dict) -> str:
   <div style="height:1px;background:#b9a98d;margin:52px 0 28px;width:1450px"></div>
   <div dir="auto" style="font-size:{_byline_px(title_px) if carries else 34}px;font-weight:500;line-height:1.25">{esc(scene.get("byline", ""))}</div>
   <div class="mono" style="font-size:26px;color:#14524a;margin-top:{26 if carries else 12}px;text-align:right">{esc(scene.get("url", ""))}</div>
-  <div dir="auto" style="font-size:{scene.get("note_px", 20)}px;color:#5f646d;margin-top:34px;text-align:right;width:1500px;margin-inline-start:auto;line-height:1.5">{esc_isolated(scene.get("note", ""))}</div>
+  <div dir="auto" style="font-size:{scene.get("note_px", 20)}px;color:#5f646d;margin-top:34px;text-align:right;width:1500px;margin-inline-start:auto;line-height:1.5">{note_segments(scene.get("note", ""))}</div>
 </div>"""
 
 

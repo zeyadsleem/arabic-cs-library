@@ -1,9 +1,9 @@
 {
  "id": "database-foundations/sql-eenopveel",
  "book": "database-foundations",
- "title": "One-to-many relationships (علاقات واحد إلى متعدد)",
+ "title": "One to many (علاقات واحد إلى متعدد)",
  "head_left": "Database Foundations (أسس قواعد البيانات)",
- "head_right": "Chapter 13 · One-to-many relationships (الفصل الثالث عشر: علاقات واحد إلى متعدد)",
+ "head_right": "Chapter 13 · One to many (الفصل الثالث عشر: علاقة واحد إلى متعدد)",
  "voice": {
   "name": "Achird",
   "register": "فصحى تعليمية هادئة"
@@ -19,120 +19,230 @@
  },
  "provenance": {
   "page": "content/database-foundations/sql-eenopveel--index.md",
-  "narration_source": "Written from that page's own Arabic text; every card line is the page's own."
+  "read_from": "the served film, read frame by frame at 4 fps: card boundaries from the frame-to-frame difference, every card's text read off its own frame, every scene's narration the caption cues that start inside that cut",
+  "rebuild_guard": "Reconstruction of a film that is already served: scenes and durations are the film's, not the page's.",
+  "coverage": "the film carries the page's argument, not its exercise sets: exercises are done, not watched, so the exercise sections stay on the page and are not filmed (model-conceptueel-oefeningen is filmed because its page is the exercises)"
  },
  "version": 1,
  "scenes": [
   {
    "template": "title",
-   "id": "dbf-sql-eenopveel-p01",
-   "eyebrow": "Database Foundations",
-   "eyebrow_en": "",
-   "title": "علاقات واحد إلى متعدد",
-   "title_en": "One-to-many relationships",
-   "title_px": 92,
+   "eyebrow": "الفصل الثالث عشر",
+   "eyebrow_en": "Chapter thirteen",
+   "title": "علاقة واحد إلى متعدد",
+   "title_en": "One to many",
+   "title_px": 96,
    "byline": "الفصل الثالث عشر",
-   "lede": "كيف تُخزَّن علاقة واحد إلى متعدد في جدولين، وأين يوضع المفتاح الأجنبي، وكيف يُربط الجدولان.",
+   "lede": "حتى الآن كان كل جدول وحده. اليوم نصل جدولين ونترك النظام نفسه يحمي العلاقة بينهما.",
    "stats": [
     {
      "value": "2",
-     "label": "جدولان"
+     "label": "جدولان مترابطان"
     },
     {
      "value": "1",
      "label": "مفتاح أجنبي"
-    },
-    {
-     "value": "1",
-     "label": "ربط"
     }
    ],
+   "narration": "حتى الآن كان كل جدول وحده، واليوم نصل جدولين ونترك النظام يحمي العلاقة بينهما.",
    "reveal_at": "auto",
-   "duration": 21.5,
-   "narration": "العلاقات واحد إلى متعدد هي الأكثر شيوعًا في قواعد البيانات. فالفصل يعرض كيف تُخزَّن: جدولان، ومفتاح أجنبي في أحدهما، ثم ربط بينهما. والسؤال العملي هو أين يوضع المفتاح ولماذا."
+   "duration": 13.5,
+   "id": "dbf-sql-eenopveel-p01"
   },
   {
    "template": "section",
-   "id": "dbf-sql-eenopveel-p02",
-   "kicker": "الجدولان",
-   "kicker_en": "Two tables",
+   "kicker": "الفكرة الساذجة",
+   "kicker_en": "The naive idea",
    "title": "جدولان منفصلان",
    "title_en": "Two separate tables",
-   "title_px": 92,
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
    "items": [
-    "كل نوع كيان جدول",
-    "ولا تُدمج الأنواع",
-    "فالتكرار يُفسد البيانات"
+    "لكل مقرر منسّق واحد، والمنسّق محاضر",
+    "فنضيف جدول المحاضرين إلى جانب المقررات",
+    "ويبقى كل جدول منهما منفصلًا",
+    "وهذه البنية مصدر مشكلات"
    ],
+   "narration": "لكل مقرر منسّق واحد، والمنسّق محاضر له معلومات كثيرة. فالمحاولة الساذجة أن نضيف جدول المحاضرين إلى جانب المقررات، ويبقى كل جدول منهما منفصلًا.",
    "reveal_at": "auto",
-   "duration": 26.5,
-   "narration": "كل نوع كيان يصير جدولًا مستقلًا. فمن دمج نوعين في جدول واحد كرّر معلومات أحدهما في كل صف. وهذا التكرار هو ما تُنشئه قواعد التطبيع لتمنعه. فالجدولان المنفصلان ليسا تعقيدًا زائدًا بل هما ما يجعل التعديل في موضع واحد."
+   "duration": 14.0,
+   "id": "dbf-sql-eenopveel-p02"
   },
   {
    "template": "section",
-   "id": "dbf-sql-eenopveel-p03",
-   "kicker": "الموضع",
-   "kicker_en": "Where",
-   "title": "موضع المفتاح",
-   "title_en": "Where the key goes",
-   "title_px": 92,
+   "kicker": "الخطآن",
+   "kicker_en": "The two errors",
+   "title": "ما قد يفسد",
+   "title_en": "What can go wrong",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
    "items": [
-    "المفتاح في جانب الكثرة",
-    "لا في جانب الواحد",
-    "فالواحد لا يحمل قائمة"
+    "صف مقرر بمنسّق غير موجود في جدول المحاضرين",
+    "أو حذف محاضر ما زال منسّقًا لمقرر",
+    "وكلتاهما تُدخل خطأ في قاعدة البيانات",
+    "وأنت تريد أن يحميك النظام من ذلك"
    ],
+   "narration": "فيتسلل خطآن: مقرر بمنسّق غير موجود في جدول المحاضرين، أو حذف محاضر ما زال منسّقًا لمقرر. وكلتاهما تُدخل خطأ في قاعدة البيانات، وأنت تريد أن يحميك النظام من ذلك.",
    "reveal_at": "auto",
-   "duration": 26.5,
-   "narration": "في علاقة واحد إلى متعدد يوضع المفتاح الأجنبي في جدول الجانب الكثير. فصفّ واحد في جانب الواحد تقابله صفوف كثيرة، ولا يمكن لخلية واحدة أن تحمل قائمة. فوضع المفتاح في الجانب الكثير هو ما يعبّر عن العلاقة بلا تكرار. والوضع المعاكس يحتاج حيلة."
+   "duration": 17.75,
+   "id": "dbf-sql-eenopveel-p03"
   },
   {
    "template": "section",
-   "id": "dbf-sql-eenopveel-p04",
-   "kicker": "الربط",
-   "kicker_en": "Joining",
-   "title": "الربط بينهما",
-   "title_en": "Joining them",
-   "title_px": 92,
+   "kicker": "الإصلاح",
+   "kicker_en": "The fix",
+   "title": "جدولان مترابطان",
+   "title_en": "Two linked tables",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
    "items": [
-    "شرط تساوٍ بين المفتاحين",
-    "فتُجمع المعلومات",
-    "من الجدولين معًا"
+    "بين الجدولين علاقة ظاهرة",
+    "ولكل مقرر منسّق واحد بالضبط",
+    "وليس كل محاضر منسّقًا لمقرر",
+    "وقد يكون المحاضر منسّقًا لعدة مقررات"
    ],
+   "narration": "فالجدولان لا يمكن أن يوجدا منفصلين، لأن بينهما علاقة. ولكل مقرر منسّق واحد بالضبط، وليس كل محاضر منسّقًا، لكن المحاضر قد يكون منسّقًا لعدة مقررات.",
    "reveal_at": "auto",
-   "duration": 26.5,
-   "narration": "يُربط الجدولان بشرط تساوٍ بين المفتاح الأساسي في أحدهما والمفتاح الأجنبي في الآخر. فتظهر المعلومات من الجدولين في نتيجة واحدة. وهذا الشرط هو جوهر الربط. فمن نسيه حصل على ضرب ديكارتي: كل صف مع كل صف. والنتيجة أضخم وأبعد عن المعنى."
+   "duration": 15.25,
+   "id": "dbf-sql-eenopveel-p04"
   },
   {
    "template": "section",
-   "id": "dbf-sql-eenopveel-p05",
-   "kicker": "النزاهة",
-   "kicker_en": "Integrity",
-   "title": "سلامة العلاقة",
-   "title_en": "Integrity",
-   "title_px": 92,
+   "kicker": "تغيّر في النموذج",
+   "kicker_en": "A change in the model",
+   "title": "الخاصية تصبح علاقة",
+   "title_en": "An attribute becomes a relationship",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
    "items": [
-    "المفتاح الأجنبي يشير إلى موجود",
-    "ولا يُحذف ما يُشار إليه",
-    "والقيود تحمي ذلك"
+    "كان رمز المنسّق خاصية في جدول المقرر",
+    "فأصبح علاقة بنوع كيان جديد",
+    "لأننا نريد معلومات أكثر عن المحاضر",
+    "لا مجرد رقم نتبعه"
    ],
+   "narration": "والخاصية التي كانت رمز المنسّق في جدول المقرر أُسقطت، وأصبحت علاقة بنوع كيان جديد. لأننا نريد أكثر من تتبّع رقم، نريد معلومات عن المحاضر نفسه.",
    "reveal_at": "auto",
-   "duration": 26.5,
-   "narration": "المفتاح الأجنبي يجب أن يشير إلى صف موجود فعلًا، ولا يجوز حذف صف يُشار إليه من غيره. وهذه القيود تحمي سلامة العلاقة تلقائيًا. فمن تركها للبرنامج وحده حمّله مسؤولية يمكن أن تُنسى. والقاعدة البيانات تحفظها دائمًا."
+   "duration": 13.75,
+   "id": "dbf-sql-eenopveel-p05"
+  },
+  {
+   "template": "section",
+   "kicker": "الترجمة",
+   "kicker_en": "The translation",
+   "title": "إلى النموذج العلائقي",
+   "title_en": "Into the relational model",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "كل نوع كيان يصبح جدولًا",
+    "وكل خاصية تصبح عمودًا",
+    "ولكل جدول مفتاح أساسي فريد",
+    "والعلاقة تصبح عمودًا يشير إلى جدول آخر"
+   ],
+   "narration": "كل نوع كيان يصبح جدولًا، وكل خاصية عمودًا فيه. ولكل جدول مفتاح أساسي قيمته فريدة، والعلاقة تصبح عمودًا يشير إلى جدول آخر.",
+   "reveal_at": "auto",
+   "duration": 12.5,
+   "id": "dbf-sql-eenopveel-p06"
+  },
+  {
+   "template": "section",
+   "kicker": "المفتاحان",
+   "kicker_en": "Two keys",
+   "title": "الأساسي والأجنبي",
+   "title_en": "Primary and foreign",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "المفتاح الأساسي فريد داخل جدوله",
+    "والعمود المنقول إلى الجدول الآخر مفتاح أجنبي",
+    "وكل قيمة فيه يجب أن توجد هناك",
+    "ونوعه هو نوع المفتاح الأساسي نفسه بالضبط"
+   ],
+   "narration": "فالمفتاح الأساسي فريد داخل جدوله، والعمود المنقول منه إلى الجدول الآخر مفتاح أجنبي. وكل قيمة في هذا العمود يجب أن توجد هناك مفتاحًا أساسيًا، ونوعه هو نوع المفتاح الأساسي نفسه.",
+   "reveal_at": "auto",
+   "duration": 16.0,
+   "id": "dbf-sql-eenopveel-p07"
+  },
+  {
+   "template": "section",
+   "kicker": "الترتيب",
+   "kicker_en": "The order",
+   "title": "أنشئ واملأ بهذا الترتيب",
+   "title_en": "Create and fill in this order",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "أنشئ جدول المحاضرين أولًا",
+    "واملأه قبل جدول المقررات",
+    "فلا يمكن إضافة منسّق غير موجود",
+    "ثم اربط العمودين بقيد"
+   ],
+   "narration": "والترتيب مهم: أنشئ جدول المحاضرين واملأه أولًا، ثم جدول المقررات، فلا يمكن إضافة منسّق غير موجود أصلًا. ثم اربط العمودين بقيد يعلن هذه العلاقة.",
+   "reveal_at": "auto",
+   "duration": 13.25,
+   "id": "dbf-sql-eenopveel-p08"
+  },
+  {
+   "template": "section",
+   "kicker": "القيد",
+   "kicker_en": "The constraint",
+   "title": "اسم يفهمه القارئ",
+   "title_en": "A name a reader understands",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "القيد يقول: هذا العمود يشير إلى ذاك المفتاح",
+    "فيمنع النظام أي قيمة لا توجد هناك",
+    "وأعط كل قيد اسمًا معقولًا",
+    "فاسم الخطأ يظهر في الرسالة نفسها"
+   ],
+   "narration": "والقيد يقول بالنص إن عمود المنسّق يشير إلى المفتاح الأساسي في جدول المحاضرين. وأعط كل قيد اسمًا معقولًا، فاسم القيد هو ما يظهر في رسالة الخطأ.",
+   "reveal_at": "auto",
+   "duration": 13.75,
+   "id": "dbf-sql-eenopveel-p09"
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "ما تحمله معك",
+   "eyebrow_en": "What you keep",
+   "title": "دع الخادم يحرس الرابط",
+   "title_en": "Let the server guard the link",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 17,
+   "items": [
+    "جدولان بلا علاقة يعنيان أخطاء تنتظر",
+    "والخاصية تصبح علاقة حين نحتاج تفاصيل",
+    "والمفتاح الأجنبي هو العلاقة في الجدول",
+    "والتكرار في المفتاح الأساسي يرفضه النظام"
+   ],
+   "narration": "جدولان بلا علاقة يعنيان أخطاء تنتظر. والخاصية تصبح علاقة حين نحتاج تفاصيل، والتكرار في المفتاح الأساسي يرفضه النظام.",
+   "reveal_at": "auto",
+   "duration": 11.75,
+   "id": "dbf-sql-eenopveel-p10"
   },
   {
    "template": "closing",
-   "id": "dbf-sql-eenopveel-p06",
    "eyebrow": "التالي",
    "eyebrow_en": "Next",
    "title": "ربط الجداول بواسطة INNER JOIN",
    "title_en": "Combining tables with INNER JOIN",
    "title_px": 84,
-   "byline": "الفصل التالي · ربط الجداول بواسطة INNER JOIN",
-   "url": "/book/database-foundations/sql-innerjoin/index",
+   "byline": "الفصل الرابع عشر · ربط الجداول بواسطة INNER JOIN",
+   "url": "/book/database-foundations/sql-innerjoin/index/",
    "note": "Database Foundations — Steven Engels, Jan Van Hee and Bram Van Impe (المصدر لا يذكر ترخيصًا)",
+   "narration": "وفي الفصل الرابع عشر نجمع الجدولين في استعلام واحد، ونقرأ من الجدولين معًا بند الوصل الداخلي.",
    "reveal_at": "auto",
-   "duration": 23.5,
-   "narration": "في الفصل التالي نطبّق الربط عمليًا باستخدام INNER JOIN."
+   "duration": 9.75,
+   "id": "dbf-sql-eenopveel-p11"
   }
  ]
 }

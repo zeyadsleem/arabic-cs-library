@@ -1,9 +1,9 @@
 {
  "id": "database-foundations/model-conceptueel",
  "book": "database-foundations",
- "title": "Conceptual data model (النموذج المفاهيمي)",
+ "title": "Conceptual data model (نموذج البيانات المفاهيمي)",
  "head_left": "Database Foundations (أسس قواعد البيانات)",
- "head_right": "Chapter 5 · Conceptual data model (الفصل الخامس: النموذج المفاهيمي)",
+ "head_right": "Chapter 5 · Conceptual data model (الفصل الخامس: نموذج البيانات المفاهيمي)",
  "voice": {
   "name": "Achird",
   "register": "فصحى تعليمية هادئة"
@@ -19,154 +19,228 @@
  },
  "provenance": {
   "page": "content/database-foundations/model-conceptueel--index.md",
-  "narration_source": "Written from that page's own Arabic text; every card line is the page's own."
+  "read_from": "the served film, read frame by frame at 4 fps: card boundaries from the frame-to-frame difference, every card's text read off its own frame, every scene's narration the caption cues that start inside that cut",
+  "rebuild_guard": "Reconstruction of a film that is already served: scenes and durations are the film's, not the page's.",
+  "coverage": "the film carries the page's argument, not its exercise sets: exercises are done, not watched, so the exercise sections stay on the page and are not filmed (model-conceptueel-oefeningen is filmed because its page is the exercises)"
  },
  "version": 1,
  "scenes": [
   {
    "template": "title",
-   "id": "dbf-model-conceptueel-p01",
-   "eyebrow": "Database Foundations",
-   "eyebrow_en": "",
-   "title": "النموذج المفاهيمي",
+   "eyebrow": "الفصل الخامس",
+   "eyebrow_en": "Chapter five",
+   "title": "نموذج البيانات المفاهيمي",
    "title_en": "Conceptual data model",
-   "title_px": 92,
+   "title_px": 96,
    "byline": "الفصل الخامس",
-   "lede": "مكوّنات النموذج المفاهيمي: الكيانات والعلاقات والخواص، وكيف تُترجم مسألة مكتوبة إلى مخطط كيانات وعلاقات.",
+   "lede": "قبل أن تكتب جدولًا واحدًا، ترسم ما تريد أن تعرفه عن العالم. هذا الفصل يعطيك التدوين الذي ترسم به، وطريقة قراءة نص المسألة وتحويله إلى مخطط.",
    "stats": [
     {
+     "value": "1976",
+     "label": "السنة التي ظهر فيها التدوين"
+    },
+    {
      "value": "3",
-     "label": "مكوّنات"
-    },
-    {
-     "value": "1",
-     "label": "مخطط ERD"
-    },
-    {
-     "value": "24",
-     "label": "فصلًا في الكتاب"
+     "label": "مكوّنات: كيان وخاصية وعلاقة"
     }
    ],
+   "narration": "قبل أن نكتب جدولًا واحدًا، نرسم ما نريد أن نعرفه عن العالم، ونتعلّم التدوين الذي نرسم به.",
    "reveal_at": "auto",
-   "duration": 23.0,
-   "narration": "في هذا الفصل نستكشف مكوّنات النموذج المفاهيمي والعملية التي يُصمَّم بها. فما المكوّنات الأساسية للمخطط المفاهيمي، وما دور الكيانات والعلاقات والخواص فيها؟ ثم ما الخطوات التي تُترجم نص مسألة إلى مخطط؟"
+   "duration": 12.75,
+   "id": "dbf-model-conceptueel-p01"
   },
   {
    "template": "section",
-   "id": "dbf-model-conceptueel-p02",
-   "kicker": "المكوّنات",
-   "kicker_en": "The parts",
-   "title": "ثلاثة مكوّنات",
-   "title_en": "Three parts",
-   "title_px": 92,
+   "kicker": "السؤال الأول",
+   "kicker_en": "The first question",
+   "title": "ما الذي يجيب عنه النموذج؟",
+   "title_en": "What the model answers",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
    "items": [
-    "الكيانات",
-    "والعلاقات",
-    "والخواص"
+    "يجيب عن سؤال: ما المعلومات ذات الصلة بتطبيقنا؟",
+    "تمثيل يقرأه جمهور واسع، لا المهندس وحده",
+    "والتدوين: مخطط الكيانات والعلاقات",
+    "طوّره بيتر تشن عام 1976 ثم وُسّع بعده"
    ],
+   "narration": "النموذج المفاهيمي يجيب عن سؤال واحد: ما المعلومات ذات الصلة بتطبيقنا؟ وهو تمثيل يقرأه جمهور واسع، لا المهندس وحده. نرسمه بمخطط الكيانات والعلاقات، وقد طوّره بيتر تشن عام ألف وتسعمئة وستة وسبعين.",
    "reveal_at": "auto",
-   "duration": 27.0,
-   "narration": "المكوّنات الأساسية ثلاثة: الكيانات والعلاقات والخواص. فالكيان شيء في المجال، والعلاقة رابطة بين كيانين، والخاصية معلومة عن الكيان أو العلاقة. وكل نموذج مفاهيمي إنما يبنى من هذه الثلاثة. فمن أتقن تمييزها قرأ أي مسألة بلا التباس."
+   "duration": 20.0,
+   "id": "dbf-model-conceptueel-p02"
   },
   {
    "template": "section",
-   "id": "dbf-model-conceptueel-p03",
-   "kicker": "الكيان",
-   "kicker_en": "Entities",
-   "title": "الكيان ونوعه",
-   "title_en": "Entity types",
-   "title_px": 92,
+   "kicker": "المكوّن الأول",
+   "kicker_en": "The first component",
+   "title": "الكيان ونوع الكيان",
+   "title_en": "Entity and entity type",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
    "items": [
-    "الكيان فرد معيّن",
-    "ونوع الكيان تصنيف",
-    "والقوي والضعيف"
+    "الكيان شيء موجود في العالم الحقيقي",
+    "ونوع الكيان مجموعة من الكيانات المتشابهة",
+    "اسمه في المفرد وبحرف كبير: Customer",
+    "والكيان الضعيف لا يوجد إلا بملكية غيره"
    ],
+   "narration": "الكيان شيء موجود في العالم الحقيقي: شخص أو مدينة أو سيارة. ونوع الكيان مجموعة كيانات متشابهة، نسمّيه في المفرد وبحرف كبير، مثل عميل أو سيارة. والكيان الضعيف لا يوجد إلا بملكية غيره.",
    "reveal_at": "auto",
-   "duration": 27.0,
-   "narration": "نميّز بين الكيان ونوع الكيان: فالكيان فرد معيّن، ونوع الكيان تصنيف له. وأنواع الكيانات نوعان: قوية أو عادية، وضعيفة تعتمد في تعريفها على نوع آخر. فالتمييز هنا ليس دقة أكاديمية بل هو ما يحدّد كيف تصير الكيانات جداول لاحقًا."
+   "duration": 20.75,
+   "id": "dbf-model-conceptueel-p03"
   },
   {
    "template": "section",
-   "id": "dbf-model-conceptueel-p04",
-   "kicker": "الخواص",
-   "kicker_en": "Attributes",
-   "title": "أنواع الخواص",
-   "title_en": "Kinds of attributes",
-   "title_px": 92,
+   "kicker": "المكوّن الثاني",
+   "kicker_en": "The second component",
+   "title": "الخاصية",
+   "title_en": "The attribute",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
    "items": [
-    "مفتاحية ومشتقة",
-    "ومركّبة وأحادية القيمة",
-    "ومتعددة القيم وخاصية علاقة"
+    "الخاصية صفة واحدة نحفظها لكل كيان",
+    "وتُرسم بيضاويًا موصولًا بنوع الكيان",
+    "ومجال الخاصية لا يُرسم في المخطط",
+    "مفتاحية، ومشتقة، ومركبة، ومتعددة القيم"
    ],
+   "narration": "نوع الكيان وحده صندوق فارغ. الخواص هي ما نحفظه عن كل كيان: الاسم وتاريخ الميلاد ومحل الإقامة. وتُرسم بيضاوية موصولة بالمستطيل. ومجال الخاصية لا يُرسم، والخاصية لا تُشارك بين نوعَي كيان.",
    "reveal_at": "auto",
-   "duration": 27.0,
-   "narration": "للخواص أنواع: الخاصية المفتاحية التي تميّز الكيان، والمشتقة التي تُحسب من غيرها، والمركّبة التي تتكوّن من أجزاء، وأحادية القيمة ومتعددة القيم، وخاصية العلاقة التي تنتمي إلى الرابطة. فكل نوع يُترجم إلى عمود أو جدول مختلف. فالاختيار الخاطئ يظهر لاحقًا في الجداول."
+   "duration": 22.25,
+   "id": "dbf-model-conceptueel-p04"
   },
   {
    "template": "section",
-   "id": "dbf-model-conceptueel-p05",
-   "kicker": "العلاقات",
-   "kicker_en": "Relationships",
+   "kicker": "المكوّن الثالث",
+   "kicker_en": "The third component",
+   "title": "العلاقة",
+   "title_en": "The relationship",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "العلاقة تربط نوعَي كيان وتعطي الرابط اسمًا",
+    "وتُرسم معيّنًا",
+    "ونوع كيان معزول يعني علاقة مفقودة"
+   ],
+   "narration": "المعلومات تنشأ حين نصل البيانات بعضها ببعض. العلاقة تربط نوعَي كيان وتعطي الرابط اسمًا، مثل يشتري بين العميل والمنتج، وتُرسم معيّنًا. ونوع الكيان المعزول يدل على علاقة مفقودة.",
+   "reveal_at": "auto",
+   "duration": 19.25,
+   "id": "dbf-model-conceptueel-p05"
+  },
+  {
+   "template": "section",
+   "kicker": "ما تحذفه",
+   "kicker_en": "What to leave out",
+   "title": "التكرار",
+   "title_en": "Redundancy",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "التكرار: معلومة يمكن اشتقاقها من غيرها",
+    "فعلاقة تربط العميل بالكراج زائدة",
+    "لكن علاقة الزيارة ليست زائدة، فقد لا تنتهي بشراء"
+   ],
+   "narration": "الغرض أبسط تمثيل ممكن. والتكرار أن نضيف معلومة يمكن اشتقاقها من غيرها. فإذا عرفنا من اشترى ماذا ومن باعها، فلا حاجة لعلاقة تربط العميل بالكراج. لكن الزيارة ليست زائدة، فقد لا تنتهي بشراء.",
+   "reveal_at": "auto",
+   "duration": 20.5,
+   "id": "dbf-model-conceptueel-p06"
+  },
+  {
+   "template": "section",
+   "kicker": "كم نوعًا تربط؟",
+   "kicker_en": "How many it joins",
    "title": "درجة العلاقة",
-   "title_en": "Degree",
-   "title_px": 92,
+   "title_en": "The degree of a relationship",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
    "items": [
-    "درجة العلاقة: واحد لواحد",
-    "وواحد لكثير",
-    "وكثير لكثير"
+    "الدرجة عدد أنواع الكيانات التي تربطها العلاقة",
+    "أحادية: نوع كيان يشير إلى نفسه",
+    "وثنائية: الحالة الغالبة",
+    "وثلاثية تُستبدل أحيانًا بنوع كيان"
    ],
+   "narration": "درجة العلاقة عدد أنواع الكيانات التي تربطها. أحادية مثل متزوج من، وثنائية مثل طيار رحلة، وثلاثية مثل يصف بين مريض وطبيب ودواء. ويمكن استبدال الثلاثية بنوع كيان وصفة بثلاث علاقات ثنائية.",
    "reveal_at": "auto",
-   "duration": 27.0,
-   "narration": "العلاقات تُوصف بدرجة العلاقة: واحد لواحد، وواحد لكثير، وكثير لكثير. والدرجة هي ما يحدّد أين يوضع المفتاح الأجنبي حين تُترجم إلى جداول. فمن رسم العلاقة بدرجة خاطئة احتاج جدولًا زائدًا أو فقد معلومة. فالتصميم هنا يوفّر عملًا لاحقًا."
+   "duration": 23.25,
+   "id": "dbf-model-conceptueel-p07"
   },
   {
    "template": "section",
-   "id": "dbf-model-conceptueel-p06",
-   "kicker": "البداية",
-   "kicker_en": "Getting started",
-   "title": "كيف تبدأ",
-   "title_en": "How to start",
-   "title_px": 92,
+   "kicker": "أدقّ جزء",
+   "kicker_en": "The sharpest part",
+   "title": "التعددية",
+   "title_en": "Cardinality",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
    "items": [
-    "اقرأ نص المسألة",
-    "واستخرج أنواع الكيانات أولًا",
-    "ثم الخواص ثم العلاقات"
+    "زوج على طرف كل نوع كيان: حد أدنى وحد أعلى",
+    "الحد الأدنى صفر اختياري، وواحد إلزامي",
+    "والحد الأعلى واحد أو أكثر",
+    "والخطأ هنا يفسد النموذج المنطقي بعده"
    ],
+   "narration": "التعددية تحدّد كم كيانًا يمكن أن يرتبط. تُكتب زوجًا: حد أدنى وحد أعلى. فصفر اختياري، وواحد إلزامي. والحد الأعلى واحد أو أكثر. والخطأ هنا يفسد النموذج المنطقي بعده.",
    "reveal_at": "auto",
-   "duration": 27.0,
-   "narration": "الطريقة التي يُنصح بها للبدء: اقرأ نص المسألة، ثم استخرج أنواع الكيانات أولًا، ثم الخواص، ثم العلاقات. فترتيب الأسئلة يقلّل الالتباس: حين تعرف الكيانات صار للخواص موضع تنتمي إليه. فمن بدأ بالخواص ضاع في قائمة بلا بنية."
+   "duration": 20.5,
+   "id": "dbf-model-conceptueel-p08"
   },
   {
    "template": "section",
-   "id": "dbf-model-conceptueel-p07",
-   "kicker": "التدوين",
-   "kicker_en": "Notation",
-   "title": "التدوين",
-   "title_en": "ERD notation",
-   "title_px": 92,
+   "kicker": "النموذج الموسّع",
+   "kicker_en": "The extended model",
+   "title": "الأنواع الفرعية والفائقة",
+   "title_en": "Subtypes and supertypes",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
    "items": [
-    "مخطط الكيانات والعلاقات",
-    "له رموز متّفق عليها",
-    "فالرسم يُقرأ من غير شرح"
+    "النوع الفرعي يرث خواص النوع الفائق وعلاقاته",
+    "ودائرة فيها O للمتداخلة أو D للمنفصلة",
+    "وخط مزدوج للوراثة الكلية، ومفرد للاختيارية",
+    "والتعميم والتخصيص وجهان لعملية واحدة"
    ],
+   "narration": "وُسّع المخطط لحالات أعقد. النوع الفرعي يرث خواص نوع فائق وعلاقاته ويزيد عليها، مثل الموظف المؤقت والدائم. وتُرسم دائرة فيها O للمتداخلة أو D للمنفصلة، وخط مزدوج للوراثة الكلية.",
    "reveal_at": "auto",
-   "duration": 27.0,
-   "narration": "مخطط الكيانات والعلاقات له تدوين متّفق عليه: رموز للكيانات والخواص والعلاقات. فالمخطط يُقرأ من غير شرح إضافي. وهذا هو معنى أن يكون التدوين لغة: من عرف الرموز قرأ مخطط غيره. فاتّباع التدوين جزء من التصميم لا زينة عليه."
+   "duration": 19.5,
+   "id": "dbf-model-conceptueel-p09"
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "ما تحمله معك",
+   "eyebrow_en": "What you keep",
+   "title": "طريقك إلى المخطط",
+   "title_en": "The way to a diagram",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 17,
+   "items": [
+    "ابحث عن الأسماء في النص: هذه مرشّحات أنواع الكيانات",
+    "واسأل عن كل اسم: هل نحتفظ عنه بمعلومات؟",
+    "واربط الأنواع بعلاقات مسمّاة، وحدّد التعددية",
+    "واحذف كل ما يمكن اشتقاقه من غيره"
+   ],
+   "narration": "واسأل عن كل اسم: هل نحفظ عنه معلومات، وهل يوجد منه أكثر من واحد؟ ثم اربط بعلاقات مسمّاة، وحدّد التعددية، واحذف ما يمكن اشتقاقه.",
+   "reveal_at": "auto",
+   "duration": 19.5,
+   "id": "dbf-model-conceptueel-p10"
   },
   {
    "template": "closing",
-   "id": "dbf-model-conceptueel-p08",
    "eyebrow": "التالي",
    "eyebrow_en": "Next",
    "title": "نموذج البيانات المفاهيمي: تمارين",
    "title_en": "Conceptual data model: exercises",
    "title_px": 84,
-   "byline": "الفصل التالي · نموذج البيانات المفاهيمي: تمارين",
-   "url": "/book/database-foundations/model-conceptueel-oefeningen/index",
+   "byline": "الفصل السادس · نموذج البيانات المفاهيمي: تمارين",
+   "url": "/book/database-foundations/model-conceptueel-oefeningen/index/",
    "note": "Database Foundations — Steven Engels, Jan Van Hee and Bram Van Impe (المصدر لا يذكر ترخيصًا)",
+   "narration": "وفي الفصل السادس نطبّق هذا كله: نادي الشباب، وشركة تأجير السيارات، والمكتبة.",
    "reveal_at": "auto",
-   "duration": 23.0,
-   "narration": "في الفصل التالي نطبّق ما تعلّمناه على تمارين متدرّجة في نمذجة نادٍ للشباب."
+   "duration": 10.25,
+   "id": "dbf-model-conceptueel-p11"
   }
  ]
 }

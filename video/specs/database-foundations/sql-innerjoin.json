@@ -1,9 +1,9 @@
 {
  "id": "database-foundations/sql-innerjoin",
  "book": "database-foundations",
- "title": "Combining tables with INNER JOIN (ربط الجداول بواسطة INNER JOIN)",
+ "title": "Joining tables (ربط الجداول بواسطة INNER JOIN)",
  "head_left": "Database Foundations (أسس قواعد البيانات)",
- "head_right": "Chapter 14 · Combining tables with INNER JOIN (الفصل الرابع عشر: ربط الجداول بواسطة INNER JOIN)",
+ "head_right": "Chapter 14 · Joining tables (الفصل الرابع عشر: الوصل الداخلي)",
  "voice": {
   "name": "Achird",
   "register": "فصحى تعليمية هادئة"
@@ -19,116 +19,228 @@
  },
  "provenance": {
   "page": "content/database-foundations/sql-innerjoin--index.md",
-  "narration_source": "Written from that page's own Arabic text; every card line is the page's own."
+  "read_from": "the served film, read frame by frame at 4 fps: card boundaries from the frame-to-frame difference, every card's text read off its own frame, every scene's narration the caption cues that start inside that cut",
+  "rebuild_guard": "Reconstruction of a film that is already served: scenes and durations are the film's, not the page's.",
+  "coverage": "the film carries the page's argument, not its exercise sets: exercises are done, not watched, so the exercise sections stay on the page and are not filmed (model-conceptueel-oefeningen is filmed because its page is the exercises)"
  },
  "version": 1,
  "scenes": [
   {
    "template": "title",
-   "id": "dbf-sql-innerjoin-p01",
-   "eyebrow": "Database Foundations",
-   "eyebrow_en": "",
+   "eyebrow": "الفصل الرابع عشر",
+   "eyebrow_en": "Chapter fourteen",
    "title": "ربط الجداول بواسطة INNER JOIN",
-   "title_en": "Combining tables with INNER JOIN",
-   "title_px": 92,
+   "title_en": "Joining tables",
+   "title_px": 96,
    "byline": "الفصل الرابع عشر",
-   "lede": "الربط الصريح والضمني، وما يعنيه INNER، وكيف يتعامل مع الصفوف التي لا تقابل شيئًا.",
+   "lede": "الجدولان المترابطان في الفصل السابق لم يُقرآ معًا بعد. اليوم نقرأ من الاثنين في استعلام واحد، ونعرف أي الصفوف تُقبل وأيها تُحذف.",
    "stats": [
     {
-     "value": "2",
-     "label": "صيغتان"
+     "value": "18",
+     "label": "صفًّا في جدول المحاضرين"
     },
     {
-     "value": "1",
-     "label": "شرط الربط"
-    },
-    {
-     "value": "1",
-     "label": "صفوف لا تظهر"
+     "value": "21",
+     "label": "صفًّا في جدول المقررات"
     }
    ],
+   "narration": "الجدولان المترابطان لم يُقرآ معًا بعد، واليوم نقرأ من الاثنين في استعلام واحد.",
    "reveal_at": "auto",
-   "duration": 20.0,
-   "narration": "ربط الجداول بواسطة INNER JOIN هو الصيغة الصريحة لما رأيناه ضمنيًا في شرط التساوي. فالفصل يعرض الصيغتين، ومعنى كلمة INNER، ومصير الصفوف التي لا تقابل صفًّا في الجدول الآخر."
+   "duration": 10.75,
+   "id": "dbf-sql-innerjoin-p01"
   },
   {
    "template": "section",
-   "id": "dbf-sql-innerjoin-p02",
-   "kicker": "الضمني",
-   "kicker_en": "Implicit",
-   "title": "الربط الضمني",
-   "title_en": "The implicit form",
-   "title_px": 92,
+   "kicker": "بريد المنسّقين",
+   "kicker_en": "The coordinators' email",
+   "title": "المعلومة موزّعة",
+   "title_en": "The information is split",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
    "items": [
-    "جدولان في FROM",
-    "وشرط تساوٍ في WHERE",
-    "والنتيجة واحدة"
+    "نريد عنوان بريد كل منسّق مقرر",
+    "والرمز في جدول المقررات",
+    "والبريد في جدول المحاضرين",
+    "فالمعلومة موزّعة على الجدولين"
    ],
+   "narration": "المطلوب قائمة بعناوين بريد منسّقي المقررات. والرمز في جدول المقررات، والبريد في جدول المحاضرين، فالمعلومة موزّعة على الجدولين.",
    "reveal_at": "auto",
-   "duration": 25.0,
-   "narration": "الصيغة الضمنية تكتب الجدولين في بند FROM ثم تضع شرط التساوي في WHERE. والنتيجة هي نفسها التي يعطيها الربط الصريح. فالفرق في الشكل لا في المعنى. لكن الصيغة الصريحة تفصل شرط الربط عن شروط التصفية. وهذا الفصل يجعل الاستعلام يُقرأ بنيته."
+   "duration": 11.5,
+   "id": "dbf-sql-innerjoin-p02"
   },
   {
    "template": "section",
-   "id": "dbf-sql-innerjoin-p03",
-   "kicker": "الصريح",
-   "kicker_en": "Explicit",
-   "title": "الربط الصريح",
-   "title_en": "The explicit form",
-   "title_px": 92,
+   "kicker": "البداية الخام",
+   "kicker_en": "The raw start",
+   "title": "الضرب الديكارتي",
+   "title_en": "The cartesian product",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
    "items": [
-    "JOIN ثم شرط ON",
-    "والشرط ملاصق للربط",
-    "فالبنية ظاهرة"
+    "جدولان في المصدر مفصولان بفاصلة",
+    "فيقترن كل صف من الأول بكل صف من الثاني",
+    "ثمانية عشر في واحد وعشرين",
+    "ثلاث مئة وثمانية وسبعون صفًّا"
    ],
+   "narration": "إن ذكرت جدولين في المصدر مفصولين بفاصلة، اقترن كل صف من الأول بكل صف من الثاني. ثمانية عشر في واحد وعشرين، أي ثلاث مئة وثمانية وسبعين صفًّا.",
    "reveal_at": "auto",
-   "duration": 25.0,
-   "narration": "الصيغة الصريحة تكتب JOIN بين الجدولين ثم شرط ON. فالشرط ملاصق لعملية الربط التي يخصّها، وشروط التصفية تبقى في WHERE. وهذا الترتيب يجعل القارئ يعرف أي شرط يفعل ماذا. فالوضوح هنا ليس ذوقًا بل هو ما يمنع خطأ التصفية."
+   "duration": 14.25,
+   "id": "dbf-sql-innerjoin-p03"
   },
   {
    "template": "section",
-   "id": "dbf-sql-innerjoin-p04",
-   "kicker": "المعنى",
-   "kicker_en": "Inner",
-   "title": "معنى INNER",
-   "title_en": "What inner means",
-   "title_px": 92,
+   "kicker": "لماذا لا يكفي",
+   "kicker_en": "Why it is not enough",
+   "title": "صفوف بلا معنى",
+   "title_en": "Rows without meaning",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
    "items": [
-    "الصفوف المتقابلة فقط",
-    "وما لا يقابل لا يظهر",
-    "فيُفقد صف كامل"
+    "أكثر الصفوف تقرن منسّقًا بمقرر ليس له",
+    "والناتج طويل إلى حدّ الإزعاج",
+    "ولا معنى لأكثره",
+    "فنحتاج شرطًا يبقي الصالح وحده"
    ],
+   "narration": "لكن أكثر هذه الصفوف تقرن منسّقًا بمقرر ليس له، ولا معنى لأكثره. فنحتاج شرطًا يبقي الصفوف الصالحة وحدها.",
    "reveal_at": "auto",
-   "duration": 25.0,
-   "narration": "كلمة INNER تعني أن النتيجة تحتفظ بالصفوف المتقابلة فقط: صف من كل جدول يشتركان في قيمة المفتاح. والصف الذي لا يقابل شيئًا لا يظهر أصلًا. فمن ربط جدولين وأحصى النتيجة وجدها أقلّ من صفوف أحدهما. وهذا ليس خطأً بل معنى الربط الداخلي."
+   "duration": 10.25,
+   "id": "dbf-sql-innerjoin-p04"
   },
   {
    "template": "section",
-   "id": "dbf-sql-innerjoin-p05",
-   "kicker": "الخطر",
-   "kicker_en": "Risk",
-   "title": "الخطر الخفي",
-   "title_en": "The hidden loss",
-   "title_px": 92,
-   "items": "الصفوف التي لا تقابل",
+   "kicker": "الشرط",
+   "kicker_en": "The condition",
+   "title": "شرط الدمج",
+   "title_en": "The join condition",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "من الضرب الديكارتي إلى صفوف ذات معنى"
+   ],
+   "code": "SELECT code, email\nFROM lecturer, course\nWHERE coordinator = lecturer_id;",
+   "narration": "نضيف شرطًا يقارن منسّق المقرر برمز المحاضر في جدول المحاضرين. فيبقى من ثلاث مئة وثمانية وسبعين صفًا واحد وعشرون فقط، لأن لكل مقرر منسّقًا واحدًا بالضبط.",
    "reveal_at": "auto",
-   "duration": 25.0,
-   "narration": "الصفوف التي لا تقابل شيئًا تختفي بلا رسالة ولا تحذير. فقد يُفقد صف مهم من النتيجة ولا يظهر ذلك في العدد إلّا لمن قارنه بعدد الجدول. فمن احتاج الاحتفاظ بكل صفوف أحد الجانبين احتاج ربطًا خارجيًا. والسؤال الذي يُطرح قبل الربط: أي جانب يجب أن يبقى كاملًا؟"
+   "duration": 15.5,
+   "id": "dbf-sql-innerjoin-p05"
+  },
+  {
+   "template": "section",
+   "kicker": "اختصار",
+   "kicker_en": "A shortcut",
+   "title": "اسم مستعار للجدول",
+   "title_en": "An alias for the table",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "كتابة اسم الجدول قبل كل عمود متعبة",
+    "فاستبدله بحرف أو حرفين",
+    "في القائمة وفي الشرط معًا",
+    "والاستعلام أقصر وأسهل قراءة"
+   ],
+   "narration": "كتابة اسم الجدول قبل كل عمود متعبة. فاستبدله باسم مستعار قصير، حرف أو حرفين، في القائمة وفي الشرط معًا، فيصير الاستعلام أقصر وأسهل قراءة.",
+   "reveal_at": "auto",
+   "duration": 13.75,
+   "id": "dbf-sql-innerjoin-p06"
+  },
+  {
+   "template": "section",
+   "kicker": "الصيغة الأفضل",
+   "kicker_en": "The better form",
+   "title": "الدمج الصريح",
+   "title_en": "The explicit join",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "شرط الدمج ينقل إلى بند المصدر",
+    "بكلمة الوصل الصريحة ومعها شرطها",
+    "فيبقى بند الشرط للتصفية وحدها",
+    "وأقل احتمالًا أن تنسى شرط الدمج"
+   ],
+   "narration": "فيبقى بند الشرط للتصفية وحدها، ويقل احتمال أن تنسى شرط الدمج أو تخطئ فيه.",
+   "reveal_at": "auto",
+   "duration": 12.5,
+   "id": "dbf-sql-innerjoin-p07"
+  },
+  {
+   "template": "section",
+   "kicker": "تفاصيل",
+   "kicker_en": "Details",
+   "title": "كلمة اختيارية وترتيب حر",
+   "title_en": "An optional word, a free order",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "كلمة الوصل الداخلي يمكن حذفها",
+    "لكن الأفضل كتابتها دائمًا",
+    "وترتيب الجدولين لا يهم",
+    "وهناك أيضًا الوصل الخارجي"
+   ],
+   "narration": "وكلمة الوصل الداخلي يمكن حذفها، لكن الأفضل كتابتها دائمًا للوضوح. وترتيب الجدولين في الاستعلام لا يهم، وهناك أيضًا وصل خارجي سنراه في الفصل التالي.",
+   "reveal_at": "auto",
+   "duration": 13.5,
+   "id": "dbf-sql-innerjoin-p08"
+  },
+  {
+   "template": "section",
+   "kicker": "حالة خاصة",
+   "kicker_en": "A special case",
+   "title": "جدول يوصل بنفسه",
+   "title_en": "A table joined to itself",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "قد تحتاج صفوف الجدول نفسه مقترنة",
+    "فتذكر الجدول مرتين باسمين مختلفين",
+    "والاسم المستعار هنا ضروري لا اختياري",
+    "وإلا اختلط العمودان على القارئ"
+   ],
+   "narration": "وقد تحتاج صفوف الجدول نفسه مقترنة ببعضها، فتذكره مرتين باسمين مختلفين. والاسم المستعار هنا ضروري لا اختياري، وإلا اختلط العمودان على القارئ وعلى الخادم.",
+   "reveal_at": "auto",
+   "duration": 14.5,
+   "id": "dbf-sql-innerjoin-p09"
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "ما تحمله معك",
+   "eyebrow_en": "What you keep",
+   "title": "كل زوج، ثم الأزواج الصحيحة",
+   "title_en": "Every pair, then the real pairs",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 17,
+   "items": [
+    "الجدولان معًا يعنيان كل الأزواج",
+    "والشرط يبقي الزوج الصحيح وحده",
+    "والدمج الصريح يوضح أين يعيش الشرط",
+    "والأسماء المستعارة تجعل القراءة ممكنة"
+   ],
+   "narration": "خلاصة الفصل: الجدولان معًا يعنيان كل الأزواج، والشرط يبقي الزوج الصحيح وحده. والدمج الصريح يوضح أين يعيش شرط الدمج، والأسماء المستعارة تجعل القراءة ممكنة.",
+   "reveal_at": "auto",
+   "duration": 14.75,
+   "id": "dbf-sql-innerjoin-p10"
   },
   {
    "template": "closing",
-   "id": "dbf-sql-innerjoin-p06",
    "eyebrow": "التالي",
    "eyebrow_en": "Next",
    "title": "ربط الجداول بواسطة OUTER JOIN",
    "title_en": "Combining tables with OUTER JOIN",
    "title_px": 84,
-   "byline": "الفصل التالي · ربط الجداول بواسطة OUTER JOIN",
-   "url": "/book/database-foundations/sql-outerjoin/index",
+   "byline": "الفصل الخامس عشر · ربط الجداول بواسطة OUTER JOIN",
+   "url": "/book/database-foundations/sql-outerjoin/index/",
    "note": "Database Foundations — Steven Engels, Jan Van Hee and Bram Van Impe (المصدر لا يذكر ترخيصًا)",
+   "narration": "وفي الفصل الخامس عشر نصل الجداول مرة أخرى، لكننا نحتفظ بالصفوف التي لا تجد لها قرينًا في الجدول الآخر.",
    "reveal_at": "auto",
-   "duration": 22.0,
-   "narration": "في الفصل التالي نكمل الصورة: الربط الخارجي OUTER JOIN."
+   "duration": 11.5,
+   "id": "dbf-sql-innerjoin-p11"
   }
  ]
 }
