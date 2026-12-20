@@ -103,3 +103,31 @@ The checker cannot tell you whether the narration is any good. Three things it
 cannot see, and a reviewer will: a scene that repeats the card's items word for
 word, a scene whose narration describes a different page, and a closing card
 that points somewhere true but not useful.
+
+## The running head
+
+The head says where you are in the book and what you are watching. `head_right`
+is the section's own line, not a bare counter:
+
+    "Lesson 22 · Loading Data in Parallel: Single Blog Post Page (الدرس الثاني والعشرون: التحميل المتوازي: صفحة التدوينة المفردة)"
+
+A chapter cover keeps the book's own counter convention instead. When a page's
+own Arabic title nests a Latin gloss that the English side already says - the
+Arabic of "Installation (التثبيت (Installation))" - print the Arabic without its
+inner parenthetical: "الدرس الثاني: التثبيت". A Latin term that is part of the
+name rather than a gloss stays, as in "التحقّق من معاملات البحث بـZod".
+
+mathematics-for-cs is a recorded exception: all of its films carry the
+chapter-only head, "Chapter 10 · Directed Graphs (الفصل العاشر: الرسوم البيانية
+الموجّهة)", because the 133 films cut before the rule and the 78 cut under it
+would otherwise read as two different books. Re-heading that book is one pass
+across all 211, films and specs together.
+
+## mathematics-for-cs: the 12.0-second closing default
+
+Every spec in that book once declared 12.0 s for its closing scene. That was a
+template default, not a measurement, and it contradicts "Shape" above: a closing
+card's duration is derived from its own narration. The measured values are
+written back into the specs now and they run 5.5 to 9.4 s, so the constant is
+gone from the tree. Do not reintroduce it on a new page of that book, and read a
+12.0 s closing scene anywhere in it as an unauthored estimate.
