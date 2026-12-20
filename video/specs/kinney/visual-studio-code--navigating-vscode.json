@@ -1,0 +1,101 @@
+{
+  "id": "kinney/visual-studio-code--navigating-vscode",
+  "book": "kinney",
+  "title": "Navigation (التنقل في Visual Studio Code)",
+  "head_left": "Visual Studio Code (محرّر Visual Studio Code)",
+  "head_right": "Navigation",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/visual-studio-code--navigating-vscode.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-visual-studio-code--navigating-vscode-p01",
+      "kicker": "المشكلة",
+      "kicker_en": "The problem",
+      "items": [
+        "قاعدة شيفرة كبيرة",
+        "تبدو كاستكشاف متاهة",
+        "والأدوات تختصر الطريق"
+      ],
+      "title": "الإلمام السريع بقاعدة كبيرة",
+      "title_en": "Getting oriented fast",
+      "narration": "قد يبدو التنقل في قواعد شيفرة كبيرة كاستكشاف متاهة، ومن أفضل المهارات التي يمكنك تعلّمها كيفية الدخول إلى قاعدة شيفرة كبيرة والإلمام بها سريعًا. ويوفّر المحرّر مجموعة من الأدوات التي تساعدك على التنقل بسرعة بين الملفات والرموز، فتتعقّب التعريفات والمراجع وغيرها سريعًا.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-visual-studio-code--navigating-vscode-p02",
+      "kicker": "استطراد",
+      "kicker_en": "An aside",
+      "items": [
+        "مفاتيح الوظائف مزدحمة",
+        "ويمكنك قلب الدور",
+        "فيتغيّر ما يفعله المفتاح وحده"
+      ],
+      "title": "حيلة لمستخدمي macOS",
+      "title_en": "A macOS trick",
+      "narration": "استطراد مفيد: يستخدم المحرّر مفاتيح الوظائف كثيرًا، والمشكلة أن نظام macOS يفعل ذلك أيضًا. ويمكنك الضغط باستمرار على مفتاح الوظيفة، أو تبديل الإعداد بحيث تصبح مفاتيح الوظائف قياسية ولا تتغيّر إضاءة الشاشة إلا عند ضغطك على مفتاح الوظيفة. وهذا من أول الأشياء التي يفعلها كثيرون عند إعداد جهاز جديد.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-visual-studio-code--navigating-vscode-p03",
+      "kicker": "الأداة",
+      "kicker_en": "The tool",
+      "items": [
+        "انتقال إلى التعريف بضغطة",
+        "وإلى الإعلان والتنفيذ",
+        "وإلى تعريف النوع"
+      ],
+      "title": "أربعة انتقالات لا واحد",
+      "title_en": "Four jumps, not one",
+      "narration": "الضغط على مفتاح الوظيفة للانتقال إلى تعريف رمز حيلة معروفة، لكن الأمر لا يتوقّف عند هذا: ففي كثير من اللغات، وخصوصًا TypeScript وغيرها، يمكنك أيضًا الانتقال إلى إعلان الرمز أو تنفيذه أو تعريف نوعه. وانقر بزر الفأرة الأيمن على اسم دالة أو صنف أو متغيّر لترى هذه الأوامر، فتعرف بسرعة من أين يأتي جزء من الشيفرة أو كيف بُني دون تنقيب يدوي في الملفات.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-visual-studio-code--navigating-vscode-p04",
+      "kicker": "التفصيل",
+      "kicker_en": "The nuance",
+      "items": [
+        "الفرق بين التعريف والإعلان دقيق",
+        "فإن لم يُظهر أحدهما ما تريد",
+        "جرّب الآخر"
+      ],
+      "title": "جرّب الخيار الآخر",
+      "title_en": "Try the other one",
+      "narration": "في كثير من المشاريع قد يكون الفرق بين التعريف والإعلان دقيقًا، فإن لم يُظهر أحد الخيارين ما تحتاج إليه فجرّب الآخر، فقد تكتشف واجهة مخفية أو صنفًا مجرّدًا خلف الكواليس. وهذه النصيحة الصغيرة توفّر دقائق في كل مرة يخيب فيها الخيار الأول.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-visual-studio-code--navigating-vscode-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "التحكم في المصدر",
+      "title_en": "Source Control",
+      "title_px": 62,
+      "byline": "القسم التالي · التحكم في المصدر",
+      "url": "/book/kinney/visual-studio-code/vscode-source-control/",
+      "note": "Visual Studio Code — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "بعد أن صرت تتنقّل في الشيفرة بسرعة، يأتي ما يتابع تغييراتها: التحكم في المصدر.",
+      "reveal_at": "auto"
+    }
+  ]
+}

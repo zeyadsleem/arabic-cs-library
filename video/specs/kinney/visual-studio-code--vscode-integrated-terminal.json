@@ -1,0 +1,101 @@
+{
+  "id": "kinney/visual-studio-code--vscode-integrated-terminal",
+  "book": "kinney",
+  "title": "The Integrated Terminal (الطرفية المدمجة)",
+  "head_left": "Visual Studio Code (محرّر Visual Studio Code)",
+  "head_right": "The Integrated Terminal",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/visual-studio-code--vscode-integrated-terminal.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-visual-studio-code--vscode-integrated-terminal-p01",
+      "kicker": "البداية",
+      "kicker_en": "Starting",
+      "items": [
+        "واضحة ومباشرة",
+        "وتُفتح بضغطة واحدة",
+        "لكن فيها ما يُرتقى به"
+      ],
+      "title": "طرفية داخل المحرّر",
+      "title_en": "A terminal inside the editor",
+      "narration": "الطرفية المدمجة واضحة ومباشرة إلى حد كبير، لكن دعنا ننظر في بعض الطرق التي يمكننا بها الارتقاء بها إلى المستوى التالي. والطريقة السريعة أن الضغط على الاختصار المخصّص يفتح الطرفية المدمجة بلا أن تترك المحرّر.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-visual-studio-code--vscode-integrated-terminal-p02",
+      "kicker": "التعدد",
+      "kicker_en": "Many terminals",
+      "items": [
+        "واحدة للخادم المحلي",
+        "وأخرى للفحص أو الاختبار",
+        "ولا حاجة لإيقاف عملية"
+      ],
+      "title": "أكثر من طرفية في وقت واحد",
+      "title_en": "More than one at a time",
+      "narration": "غالبًا ما يكون تشغيل طرفيات متعددة في الوقت نفسه أمرًا حاسمًا في التطوير الحديث: فقد تحتاج طرفية واحدة لتشغيل خادم محلي وأخرى للفحص الساكن أو الاختبار. وفتح طرفية جديدة بسيط كالنقر على زر الزائد في الزاوية العلوية من لوحة الطرفية، وتعمل كل طرفية جديدة في نسخة خاصة بها تظهر في قائمة منسدلة تتيح لك التبديل بينها.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-visual-studio-code--vscode-integrated-terminal-p03",
+      "kicker": "الإدارة",
+      "kicker_en": "Managing",
+      "items": [
+        "إغلاق بسلة المهملات أو قائمة السياق",
+        "وإعادة تسمية بالنقر المزدوج",
+        "وتبديل من القائمة"
+      ],
+      "title": "إغلاق وتسمية وتبديل",
+      "title_en": "Close, rename, switch",
+      "narration": "إغلاق طرفية لم تعد تحتاجها يتم بالنقر على أيقونة سلة المهملات أو باستخدام قائمة السياق بالنقر بزر الفأرة الأيمن على تبويب الطرفية. أما التبديل بين الطرفيات فهو مسألة اختيار الجلسة المطلوبة من القائمة المنسدلة، ويمكنك إعادة تسميتها للوضوح بالنقر المزدوج على عنوان التبويب.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-visual-studio-code--vscode-integrated-terminal-p04",
+      "kicker": "المكسب",
+      "kicker_en": "The gain",
+      "items": [
+        "بيئات متعددة في متناول اليد",
+        "بلا إيقاف عملية",
+        "وذاكرة لا تحمل أين كنت"
+      ],
+      "title": "لماذا يهمّ التعدد",
+      "title_en": "Why the multiplicity matters",
+      "narration": "هذا الوصول السريع إلى بيئات متعددة يضمن ألّا تضطر إلى إيقاف عملية لتشغيل أخرى. فالعمل الذي يتطلّب خادمًا واختبارًا وفحصًا في الوقت نفسه يصير ممكنًا في نافذة واحدة، وتصير التسمية هي التي تخبرك أي طرفية تفعل ماذا بعد أن تكثر.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-visual-studio-code--vscode-integrated-terminal-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "التحكم في المصدر",
+      "title_en": "Source Control",
+      "title_px": 62,
+      "byline": "القسم التالي · التحكم في المصدر",
+      "url": "/book/kinney/visual-studio-code/vscode-source-control/",
+      "note": "Visual Studio Code — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "بعد أن صارت الطرفية جزءًا من النافذة، يأتي ما يُشحن منها: التحكم في المصدر.",
+      "reveal_at": "auto"
+    }
+  ]
+}

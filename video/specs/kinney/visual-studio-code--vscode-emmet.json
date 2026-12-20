@@ -1,0 +1,101 @@
+{
+  "id": "kinney/visual-studio-code--vscode-emmet",
+  "book": "kinney",
+  "title": "Emmet (اختصارات Emmet)",
+  "head_left": "Visual Studio Code (محرّر Visual Studio Code)",
+  "head_right": "Emmet",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/visual-studio-code--vscode-emmet.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-visual-studio-code--vscode-emmet-p01",
+      "kicker": "ما هو",
+      "kicker_en": "What it is",
+      "items": [
+        "نظام اختصارات للوسوم والأنماط",
+        "مدمج في المحرّر",
+        "ويسرّع العمل في الواجهات"
+      ],
+      "title": "مقطع قصير يصير بنية كاملة",
+      "title_en": "A short string becomes structure",
+      "narration": "إيميت نظام اختصارات قوي لصفحات الويب والأنماط، مدمج مباشرة في المحرّر. وهو يسرّع سير عملك في الواجهات الأمامية سرعة كبيرة، إذ يتيح لك كتابة اختصارات موجزة تتوسّع إلى وسوم كاملة أو قواعد تنسيق كاملة.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-visual-studio-code--vscode-emmet-p02",
+      "kicker": "التوسيع",
+      "kicker_en": "Expansion",
+      "items": [
+        "مقطع واحد ثم مفتاح",
+        "قائمة داخل قائمة داخل ثلاثة عناصر",
+        "بلا كتابة وسوم"
+      ],
+      "title": "التوسيع بمفتاح واحد",
+      "title_en": "Expand with one key",
+      "narration": "يحوّل إيميت مقاطع نصية قصيرة إلى بنى كاملة: فمثلًا إذا كتبت مقطعًا يصف قائمة داخل قائمة داخل ثلاثة عناصر وضغطت مفتاح الإتمام، حصلت على البنية كاملة بلا كتابة وسم واحد. وهذه هي الفكرة كلها: تصف الشكل بكلمات قصيرة والمحرّر يكتب الوسوم.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-visual-studio-code--vscode-emmet-p03",
+      "kicker": "الأنماط",
+      "kicker_en": "The patterns",
+      "items": [
+        "علامة الزائد للأشقاء",
+        "وعلامة الأكبر للتداخل",
+        "والنجمة للتكرار"
+      ],
+      "title": "ثلاث علامات تحمل المعنى",
+      "title_en": "Three symbols carry the meaning",
+      "narration": "وراء الاختصار ثلاث علامات: علامة الزائد تجعل العناصر أشقّاء في المستوى نفسه، وعلامة الأكبر تجعل ما بعدها داخلًا فيما قبلها، والنجمة تكرّر العنصر بعدد محدّد. فإذا عرفت الثلاث قرأت أي اختصار ورأيت شكله النهائي قبل أن تكتبه.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-visual-studio-code--vscode-emmet-p04",
+      "kicker": "السمات",
+      "kicker_en": "Attributes",
+      "items": [
+        "صنف على عنصر",
+        "وسمة في الأقواس",
+        "وابنان مختلفان"
+      ],
+      "title": "سمات داخل الاختصار",
+      "title_en": "Attributes inside the abbreviation",
+      "narration": "الاختصار يحمل السمات أيضًا: فمقطع يصف حاوية فيها صورة بصنف وشعار بسمة مصدر وفقرة، ينتج عنصرًا له ابنان: صورة وفقرة. وبهذا تصف البنية والسمات في سطر واحد، وهو ما يجعل الاختصار مفيدًا في كتابة واجهات حقيقية لا في الأمثلة الصغيرة فقط.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney/visual-studio-code--vscode-emmet-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تمارين",
+      "title_en": "Exercises",
+      "title_px": 66,
+      "byline": "القسم التالي · تمارين",
+      "url": "/book/kinney/visual-studio-code/vscode-emmet-exercises/",
+      "note": "Visual Studio Code — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "بعد أن عرفت العلامات والسمات، يأتي دور التمرين: تمارين إيميت.",
+      "reveal_at": "auto"
+    }
+  ]
+}

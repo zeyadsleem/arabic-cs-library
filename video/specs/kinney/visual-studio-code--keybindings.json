@@ -1,0 +1,101 @@
+{
+  "id": "kinney/visual-studio-code--keybindings",
+  "book": "kinney",
+  "title": "Keybindings (اختصارات لوحة المفاتيح)",
+  "head_left": "Visual Studio Code (محرّر Visual Studio Code)",
+  "head_right": "Keybindings",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/visual-studio-code--keybindings.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-visual-studio-code--keybindings-p01",
+      "kicker": "الفكرة",
+      "kicker_en": "The idea",
+      "items": [
+        "أمر بضغطة واحدة",
+        "وتراه من لوحة الأوامر",
+        "مع كل ارتباطاته"
+      ],
+      "title": "اختصار لكل أمر",
+      "title_en": "A shortcut for every command",
+      "narration": "اختصارات لوحة المفاتيح هي الاختصارات التي تمكّنك من استدعاء الأوامر بضغطة مفتاح واحدة. ويمكنك عرضها وتخصيصها مباشرة من لوحة الأوامر بالبحث عن فتح اختصارات لوحة المفاتيح، وتعرض هذه الواجهة كل أمر متاح وأي ارتباطات افتراضية أو مخصّصة.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-visual-studio-code--keybindings-p02",
+      "kicker": "العادة",
+      "kicker_en": "The habit",
+      "items": [
+        "أمر مدفون في اللوحة",
+        "خصّص له ضغطة",
+        "فلا تنقّب عنه مرة أخرى"
+      ],
+      "title": "لا تنقّب مرتين",
+      "title_en": "Do not dig twice",
+      "narration": "إذا وجدت أمرًا أساسيًّا مدفونًا في لوحة الأوامر فخصّص له اختصارًا ملائمًا، وبذلك تتجنّب التنقيب عنه في المرة القادمة وتذهب مباشرة إلى ما تريد. فالاختصار ليس زينة بل قرار تتخذه مرة وتكسبه في كل يوم بعدها.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-visual-studio-code--keybindings-p03",
+      "kicker": "الملف",
+      "kicker_en": "The file",
+      "items": [
+        "قائمة قواعد لا قائمة أزرار",
+        "مفتاح وأمر وشرط",
+        "والشرط هو الذكاء"
+      ],
+      "title": "وراء المحرّر ملف قواعد",
+      "title_en": "Behind the editor, a file of rules",
+      "narration": "وراء محرّر الاختصارات تقع البراعة الحقيقية: اختصارات مخصّصة في ملف يُفتح من لوحة الأوامر، ويوفّر تحكمًا دقيقًا في كيفية عمل الاختصارات ووقت تفعيلها. فالملف في جوهره قائمة من القواعد، وتحتوي كل قاعدة على مفتاح وأمر وشرط اختياري، والشرط هو ما يمنحك التحكم.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-visual-studio-code--keybindings-p04",
+      "kicker": "المثال",
+      "kicker_en": "The example",
+      "items": [
+        "ربط واحد لتبديل التعليقات",
+        "يعمل في ملفات JavaScript فقط",
+        "ولا يعمل في غيرها"
+      ],
+      "title": "شرط يحدّد اللغة",
+      "title_en": "A condition that names the language",
+      "narration": "مثال عملي: ارتباط واحد يبدّل تعليقات الأسطر، لكن في ملفات JavaScript فقط، لأن الشرط يفحص لغة المحرّر. ولو جرّبت هذا الارتباط في ملف TypeScript لما عمل، وهذا هو الفرق بين اختصار عام يُربكك واختصار يخصّ سياقه.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-visual-studio-code--keybindings-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "التحكم في المصدر",
+      "title_en": "Source Control",
+      "title_px": 62,
+      "byline": "القسم التالي · التحكم في المصدر",
+      "url": "/book/kinney/visual-studio-code/vscode-source-control/",
+      "note": "Visual Studio Code — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "بعد أن صارت الأوامر قريبة، يأتي ما يُدار منها يوميًّا: التحكم في المصدر.",
+      "reveal_at": "auto"
+    }
+  ]
+}
