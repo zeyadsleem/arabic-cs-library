@@ -1,0 +1,100 @@
+{
+ "id": "hono/concepts--benchmarks",
+ "book": "hono",
+ "title": "Benchmarks (معايير الأداء)",
+ "head_left": "Hono Documentation (التوثيق الكامل)",
+ "head_right": "Benchmarks (معايير الأداء)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "provenance": {
+  "page": "content/hono/concepts--benchmarks.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "hono-bench-p01",
+   "title": "معايير الأداء",
+   "title_en": "Benchmarks",
+   "items": [
+    "مقارنة مع موجّهات JavaScript",
+    "قياس على منصّة العمال السحابية",
+    "وقياس على Deno و Bun"
+   ],
+   "narration": "أرقام مقاسة، لا انطباعات.",
+   "duration": 4.88,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-bench-p02",
+   "kicker": "الموجّهات",
+   "title": "الموجّهات",
+   "title_en": "Routers",
+   "items": [
+    "توجيه واحد يُسجَّل على كلّ موجّه",
+    "ثم يُقاس الطلب نفسه على الجميع",
+    "فالمقارنة على العمل ذاته"
+   ],
+   "narration": "قِيست سرعات مجموعة من موجّهات JavaScript، بعضها مشهور ومستعمل داخل أطر كبيرة. والطريقة أن يُسجَّل التوجيه نفسه على كلّ موجّه، ثم يُقاس الطلب نفسه على الجميع، فتصير المقارنة على العمل ذاته لا على أمثلة مختلفة.",
+   "duration": 17.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-bench-p03",
+   "kicker": "العمال",
+   "title": "عمال Cloudflare",
+   "title_en": "Cloudflare Workers",
+   "items": [
+    "Hono الأسرع بين موجّهات العمال",
+    "والجهاز والسكربت مذكوران",
+    "فتستطيع أن تعيد القياس"
+   ],
+   "narration": "على Cloudflare Workers يظهر Hono الأسرع بين الموجّهات المقارنة، والفرق ليس هامشيًّا. والصفحة تذكر الجهاز والسكربت المستعملين، فليس الرقم دعوى بلا سياق: تستطيع أن تعيد القياس على جهازك بالشيفرة نفسها.",
+   "duration": 15.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-bench-p04",
+   "kicker": "البيئات",
+   "title": "Deno و Bun",
+   "title_en": "Deno and Bun",
+   "items": [
+    "على Deno قِيس مقابل أطر أخرى",
+    "وعلى Bun تُحال إلى قياس خارجي",
+    "فالصفحة تجمع ما قيس وما يُقاس"
+   ],
+   "narration": "على Deno قِيس Hono مقابل أطر أخرى بالأمر نفسه، وعلى Bun تُحال الصفحة إلى قياس خارجي يجري في مستودع آخر. والمهمّ في الصفحة أنّها تجمع ما قِيس فعلًا وتشير إلى ما يُقاس خارجها، بدل أن تخلط الاثنين.",
+   "duration": 18.74,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hono-bench-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "معايير الويب",
+   "title_en": "Web Standards",
+   "byline": "الفيديو الرابع عشر · معايير الويب",
+   "url": "/book/hono/concepts/web-standard/",
+   "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+   "narration": "ثم ننتقل إلى الموجّهات نفسها: خمسة، ولكلّ منها حال تستعملها.",
+   "duration": 7.4,
+   "reveal_at": "auto"
+  }
+ ]
+}

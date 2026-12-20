@@ -1,0 +1,115 @@
+{
+ "id": "hono/concepts--routers",
+ "book": "hono",
+ "title": "Routers (الموجّهات)",
+ "head_left": "Hono Documentation (التوثيق الكامل)",
+ "head_right": "Routers (الموجّهات)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "provenance": {
+  "page": "content/hono/concepts--routers.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "hono-routers-p01",
+   "title": "الموجّهات",
+   "title_en": "Routers",
+   "items": [
+    "RegExpRouter الأسرع",
+    "TrieRouter يدعم كلّ الأنماط",
+    "SmartRouter يختار بينها"
+   ],
+   "narration": "خمسة موجّهات، ولكلّ واحدٍ حالته.",
+   "duration": 5.3,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-routers-p02",
+   "kicker": "RegExp",
+   "title": "RegExpRouter",
+   "title_en": "RegExpRouter",
+   "items": [
+    "ليس مطابقًا شبيهًا بـ Express",
+    "فلا حلقات خطية على كلّ مسار",
+    "بل تعبير واحد يُبنى قبل الإرسال"
+   ],
+   "narration": "RegExpRouter أسرع موجّه في عالم JavaScript، واسمه يضلّل قليلًا: ليس تنفيذًا شبيهًا بـ Express يستعمل مطابقة نمطية لكلّ مسار، فتتدهور السرعة مع كثرة المسارات. بل يبني تعبيرًا نمطيًّا كبيرًا مرّة قبل الإرسال، فتكون المطابقة خطوة واحدة.",
+   "duration": 18.32,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-routers-p03",
+   "kicker": "Trie",
+   "title": "TrieRouter",
+   "title_en": "TrieRouter",
+   "items": [
+    "شجرة Trie على أجزاء المسار",
+    "أبطأ من RegExp لكن أسرع من Express",
+    "ويدعم كلّ الأنماط"
+   ],
+   "narration": "TrieRouter يستعمل شجرة على أجزاء المسار، فلا حلقات خطية أيضًا. وهو ليس بسرعة RegExpRouter، لكنّه أسرع بكثير من موجّه Express، ويدعم كلّ الأنماط بلا استثناء. فحين تحتاج نمطًا لا يقبله الأسرع، هذا هو البديل الطبيعي.",
+   "duration": 17.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-routers-p04",
+   "kicker": "الاختيار",
+   "title": "SmartRouter",
+   "title_en": "SmartRouter",
+   "items": [
+    "يجمع عدّة موجّهات",
+    "ويستنتج الأفضل من المسارات المسجّلة",
+    "وهو الافتراضي في النواة"
+   ],
+   "narration": "SmartRouter يُستعمل حين تكون عندك عدّة موجّهات: يستنتج من المسارات المسجّلة أيّها يصلح، فيوجّه الطلب إليه. والنواة تستعمله افتراضيًّا مع RegExpRouter و TrieRouter، فلا يختار المطوّر بينهما بنفسه في الحالة العادية.",
+   "duration": 16.22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-routers-p05",
+   "kicker": "الحالات",
+   "title": "Linear و Pattern",
+   "title_en": "Linear and Pattern",
+   "items": [
+    "LinearRouter مُحسَّن للتهيئة مرّة",
+    "فالتسجيل أسرع والاستعمال مرّة",
+    "PatternRouter أصغرها"
+   ],
+   "narration": "ثم هناك حالات خاصّة: LinearRouter مُحسَّن للبيئات التي تُهيَّأ مع كلّ طلب، فتسجيل المسار فيه أسرع لأنّه يضيف المسار بلا تجميع سلاسل. و PatternRouter أصغر الموجّهات، يُستعمل حين يكون الحجم هو القيد لا السرعة.",
+   "duration": 17.48,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hono-routers-p06",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "معايير الأداء",
+   "title_en": "Benchmarks",
+   "byline": "الصفحة التالية · معايير الأداء",
+   "url": "/book/hono/concepts/benchmarks/",
+   "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+   "narration": "ثم ننتقل إلى ما يُبنى فوق هذه النواة: حزمة RPC والتحقّق بمكتبة Zod.",
+   "duration": 8.66,
+   "reveal_at": "auto"
+  }
+ ]
+}

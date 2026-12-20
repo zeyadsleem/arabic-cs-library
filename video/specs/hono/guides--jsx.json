@@ -1,0 +1,100 @@
+{
+ "id": "hono/guides--jsx",
+ "book": "hono",
+ "title": "`JSX` ()",
+ "head_left": "Hono Documentation (التوثيق الكامل)",
+ "head_right": "`JSX`",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "provenance": {
+  "page": "content/hono/guides--jsx.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "hono-jsx-p01",
+   "title": "JSX",
+   "title_en": "JSX",
+   "items": [
+    "jsxImportSource إلى hono/jsx",
+    "امتداد الملفّ .tsx",
+    "رفع البيانات الوصفية إلى الرأس"
+   ],
+   "narration": "صياغة وسم داخل TypeScript، بخيارين في الإعداد.",
+   "duration": 6.14,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-jsx-p02",
+   "kicker": "الإعداد",
+   "title": "الإعداد",
+   "title_en": "Settings",
+   "items": [
+    "عدّل خيارات المترجم",
+    "أو استعمل توجيهات في أعلى الملف",
+    "وفي Deno الملفّ مختلف"
+   ],
+   "narration": "لاستعمال JSX يُعدّ المترجم: يُضاف خيار مصدر استيراد JSX يشير إلى hono/jsx. والبديل توجيهان في أعلى الملف يقولان الشيء نفسه، وهذا يفيد في ملفّ واحد دون تغيير إعداد المشروع. وفي Deno يُعدّل ملفّ الإعداد الخاصّ به بدل ملفّ TypeScript.",
+   "duration": 19.58,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-jsx-p03",
+   "kicker": "الاستعمال",
+   "title": "الاستعمال",
+   "title_en": "Usage",
+   "items": [
+    "امتداد الملفّ يجب أن يصير tsx",
+    "وإلّا لم يعمل التطبيق أصلًا",
+    "وأوامر التشغيل تُعدَّل معه"
+   ],
+   "narration": "بعد الإعداد يأتي شرط لا يُنسى: امتداد الملفّ الرئيسي يجب أن يصير tsx، وإلّا لم يعمل التطبيق. وأوامر التشغيل تُعدَّل لتعكس الامتداد الجديد، لأنّ كلّ بيئة تشغيل تقرأ الامتداد لتعرف كيف تُصرّف الملفّ.",
+   "duration": 17.06,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-jsx-p04",
+   "kicker": "الوسوم",
+   "title": "البيانات الوصفية",
+   "title_en": "Metadata",
+   "items": [
+    "عنوان وربط ووسوم وصفية داخل المكوّن",
+    "تُرفع تلقائيًّا إلى الرأس",
+    "فلا تُكتب في موضع بعيد"
+   ],
+   "narration": "يمكن كتابة وسوم المستند، كالعنوان والربط والوسوم الوصفية، داخل المكوّنات مباشرة. فتُرفع تلقائيًّا إلى قسم الرأس من المستند. وهذا يفيد حين يكون المكوّن الذي يعرف البيانات الوصفية بعيدًا عن موضع الرأس في الشجرة.",
+   "duration": 17.06,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hono-jsx-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مكوّنات العميل",
+   "title_en": "Client Components",
+   "byline": "الصفحة التالية · مكوّنات العميل",
+   "url": "/book/hono/guides/jsx-dom/",
+   "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+   "narration": "ثم ننتقل إلى مكوّنات العميل: نفس الصياغة، لكن تعمل في المتصفّح.",
+   "duration": 7.82,
+   "reveal_at": "auto"
+  }
+ ]
+}

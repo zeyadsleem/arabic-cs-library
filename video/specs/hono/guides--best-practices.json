@@ -1,0 +1,115 @@
+{
+ "id": "hono/guides--best-practices",
+ "book": "hono",
+ "title": "Best Practices (أفضل الممارسات)",
+ "head_left": "Hono Documentation (التوثيق الكامل)",
+ "head_right": "Best Practices (أفضل الممارسات)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "provenance": {
+  "page": "content/hono/guides--best-practices.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "hono-best-p01",
+   "title": "أفضل الممارسات",
+   "title_en": "Best Practices",
+   "items": [
+    "تجنّب وحدات التحكم",
+    "factory.createHandlers عند الحاجة",
+    "app.route لتقسيم التطبيق"
+   ],
+   "narration": "لا وحدات تحكم، وملفات صغيرة، وطلبات HEAD صحيحة.",
+   "duration": 6.56,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-best-p02",
+   "kicker": "التحكم",
+   "title": "وحدات التحكم",
+   "title_en": "Controllers",
+   "items": [
+    "وحدة تحكم شبيهة بأطر أخرى تكسر الأنواع",
+    "فلا يُستنتج معامل المسار",
+    "فاكتب المعالج في موضعه"
+   ],
+   "narration": "النصيحة الأولى ألّا تُنشئ وحدات تحكم شبيهة بأطر أخرى. والمشكلة في الأنواع: حين يُفصل المعالج في دالّة مستقلّة، لا يُستنتج معامل المسار من المسار، فتفقد الشيفرة ميزة أساسية. فالأفضل أن يُكتب المعالج في موضعه، إلّا إذا احتجت الفصل لغرض آخر.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-best-p03",
+   "kicker": "المصنع",
+   "title": "المصنع",
+   "title_en": "factory.createHandlers",
+   "items": [
+    "إن أردت الفصل فاستعمل المصنع",
+    "فيعمل استنتاج الأنواع صحيحًا",
+    "ومعه وسائط مشتركة للتطبيق"
+   ],
+   "narration": "إن كنت تريد الفصل فعلًا، فاستعمل createHandlers من hono/factory: يعيد دوالّ معالجة يعرف المترجم أنواعها، فيعمل الاستنتاج صحيحًا. ومعه يمكن أن تُبنى وسائط مشتركة تُمرَّر إلى كلّ المعالجات، فتحصل على التنظيم بلا فقدان الأنواع.",
+   "duration": 17.48,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-best-p04",
+   "kicker": "التقسيم",
+   "title": "تطبيق أكبر",
+   "title_en": "A larger app",
+   "items": [
+    "انقل المسارات إلى ملفات",
+    "ثم اربطها بـ app.route",
+    "فالتطبيق الكبير يبقى مقروءًا"
+   ],
+   "narration": "لتطبيق أكبر تُنقل المسارات إلى ملفات: ملفّ للمؤلفين وملفّ للكتب، كلّ منهما تطبيق صغير يعيد نفسه. ثم تُربط هذه التطبيقات بتطبيق رئيسي عبر app.route، فيصير التطبيق الكبير مجموع أجزاء صغيرة، بلا وحدات تحكم ولا فقدان أنواع.",
+   "duration": 18.32,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-best-p05",
+   "kicker": "HEAD",
+   "title": "طلبات HEAD",
+   "title_en": "HEAD requests",
+   "items": [
+    "HEAD يجب أن يعيد ترويسات GET",
+    "بلا جسم",
+    "والوسائط المدمجة تعرف ذلك"
+   ],
+   "narration": "لمعالجة طلبات HEAD قواعد: الطلب يجب أن يعيد الترويسات نفسها التي يعيدها GET للمسار نفسه، لكن بلا جسم. والوسائط المدمجة تعرف ذلك وتتصرّف بحسبه، فمن كتب مسار GET صحيحًا لم يحتج إلى كتابة HEAD يدويًّا.",
+   "duration": 17.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hono-best-p06",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "متفرقات",
+   "title_en": "Miscellaneous",
+   "byline": "الفيديو الثالث عشر · متفرقات",
+   "url": "/book/hono/guides/others/",
+   "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+   "narration": "ثم ننتقل إلى إنشاء المشروع: كيف يعمل create-hono وما يقبله من وسائط.",
+   "duration": 8.24,
+   "reveal_at": "auto"
+  }
+ ]
+}

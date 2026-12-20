@@ -1,0 +1,100 @@
+{
+ "id": "hono/agents--cli",
+ "book": "hono",
+ "title": "Hono CLI ()",
+ "head_left": "Hono Documentation (التوثيق الكامل)",
+ "head_right": "Hono CLI",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "provenance": {
+  "page": "content/hono/agents--cli.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "hono-cli-p01",
+   "title": "Hono CLI",
+   "title_en": "Hono CLI",
+   "items": [
+    "حزمة @hono/cli تُثبَّت في المشروع",
+    "الأوامر تطبع JSON إلى المخرجات",
+    "النجاح والفشل برمز خروج واضح"
+   ],
+   "narration": "سطر أوامر يطبع JSON، ليجده وكيل البرمجة ويقرأه.",
+   "duration": 6.56,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-cli-p02",
+   "kicker": "التثبيت",
+   "title": "التثبيت",
+   "title_en": "Installation",
+   "items": [
+    "أمر التثبيت يُضيف الحزمة كاعتماد تطوير",
+    "أو تثبيت عام بأمر -g",
+    "فيراه وكيل البرمجة في package.json"
+   ],
+   "narration": "التثبيت داخل المشروع هو الطريق الأول: يُضاف كاعتماد تطوير، فيجده وكيل البرمجة في ملف الحزم ويعرف أنّه متاح. والتثبيت العام خيار آخر لمن يريد الأمر في كلّ مشروع.",
+   "duration": 14.96,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-cli-p03",
+   "kicker": "المخرجات",
+   "title": "عقد المخرجات",
+   "title_en": "Output",
+   "items": [
+    "النجاح ok صحيح مع رمز خروج صفر",
+    "والفشل ok خاطئ مع رمز ومقترحات ومراجع",
+    "snapshot يطبع أسطر JSONL"
+   ],
+   "narration": "كلّ أمر يطبع JSON إلى المخرجات القياسية. النجاح كائن فيه ok صحيح وبيانات، ورمز الخروج صفر. والفشل كائن فيه ok خاطئ وخطأ يحمل رمزًا ورسالة ومقترحات بما يجب تجربته لاحقًا ومراجع للتوثيق، ورمز الخروج واحد. وأمر اللقطة يطبع بدلًا من ذلك أسطر JSONL دفعة واحدة.",
+   "duration": 22.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-cli-p04",
+   "kicker": "الأوامر",
+   "title": "الأوامر",
+   "title_en": "Commands",
+   "items": [
+    "routes يعرض مسارات التطبيق",
+    "request يرسل طلبًا إلى التطبيق",
+    "وغيرهما من الأوامر في الجدول"
+   ],
+   "narration": "الجدول يسرد الأوامر: أمر يعرض مسارات تطبيق Hono، وأمر يرسل طلبًا إلى مسار، وأوامر أخرى للفحص واللقطة. والفكرة أنّ الوكيل يستطيع أن يسأل الأداة بدل أن يخمّن، فيقرأ المسارات كما هي في التطبيق لا كما يظنّها.",
+   "duration": 18.32,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hono-cli-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أتممت الكتاب",
+   "title_en": "You finished the book",
+   "byline": "Hono",
+   "url": "/book/hono/",
+   "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+   "narration": "هنا ينتهي الكتاب: توثيق Hono كاملًا، من أوّل تطبيق إلى أدوات الوكلاء.",
+   "duration": 8.24,
+   "reveal_at": "auto"
+  }
+ ]
+}

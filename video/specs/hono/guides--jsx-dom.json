@@ -1,0 +1,100 @@
+{
+ "id": "hono/guides--jsx-dom",
+ "book": "hono",
+ "title": "Client Components (مكوّنات العميل)",
+ "head_left": "Hono Documentation (التوثيق الكامل)",
+ "head_right": "Client Components (مكوّنات العميل)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "provenance": {
+  "page": "content/hono/guides--jsx-dom.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "hono-jsxdom-p01",
+   "title": "مكوّنات العميل",
+   "title_en": "Client Components",
+   "items": [
+    "useState من hono/jsx",
+    "render داخل عنصر",
+    "خطافات متوافقة مع React"
+   ],
+   "narration": "نفس JSX، لكن مع حالة وخطافات في المتصفّح.",
+   "duration": 6.56,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-jsxdom-p02",
+   "kicker": "العدّاد",
+   "title": "مثال العدّاد",
+   "title_en": "Counter",
+   "items": [
+    "حالة وزرّ يزيدها",
+    "والشيفرة كما في React",
+    "فتنتقل المعرفة نفسها"
+   ],
+   "narration": "المثال الأوّل عدّاد: حالة تبدأ من صفر، وزرّ يزيدها. والشيفرة تبدو كما في React لأنّ الخطافات تحمل الأسماء نفسها، فتنتقل المعرفة التي عندك بلا تعلّم جديد. والفرق أنّ الاستيراد من hono/jsx لا من مكتبة أخرى.",
+   "duration": 17.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-jsxdom-p03",
+   "kicker": "الإدراج",
+   "title": "الإدراج",
+   "title_en": "render",
+   "items": [
+    "render تأخذ مكوّنًا وعنصرًا",
+    "فتُدرج المكوّن داخل العنصر",
+    "وتتولّى التحديث عند تغيّر الحالة"
+   ],
+   "narration": "render تأخذ مكوّنًا وعنصرًا من الصفحة، فتُدرج المكوّن داخل ذلك العنصر. وهي تتولّى التحديث عند تغيّر الحالة، فلا تكتب أنت شيفرة إعادة الرسم. وهذا هو الحدّ الأدنى لتعمل مكوّنات JSX في المتصفّح بلا مكتبة كبيرة.",
+   "duration": 17.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-jsxdom-p04",
+   "kicker": "الخطافات",
+   "title": "الخطافات",
+   "title_en": "Hooks",
+   "items": [
+    "خطافات متوافقة أو متوافقة جزئيًّا",
+    "الحالة والتأثير والمراجع",
+    "والوثائق المرجعية هي وثائق React"
+   ],
+   "narration": "الحزمة تحتوي خطافات متوافقة أو متوافقة جزئيًّا مع React: الحالة، والتأثير، والمراجع، والاستدعاء المحفوظ، وغيرها. ولأنّ الأسماء هي نفسها، فالمرجع لمعرفتها هو وثائق React نفسها. والفرق في التفاصيل يُقرأ من التوثيق حين تحتاج خطافًا بعينه.",
+   "duration": 17.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hono-jsxdom-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الاختبار",
+   "title_en": "Testing",
+   "byline": "الصفحة التالية · الاختبار",
+   "url": "/book/hono/guides/testing/",
+   "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+   "narration": "ثم ننتقل إلى الوسيط: تعريفه، وترتيب تنفيذه، وكيف تكتب واحدًا بنفسك.",
+   "duration": 7.82,
+   "reveal_at": "auto"
+  }
+ ]
+}

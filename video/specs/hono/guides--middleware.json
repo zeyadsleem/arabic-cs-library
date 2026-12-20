@@ -1,0 +1,115 @@
+{
+ "id": "hono/guides--middleware",
+ "book": "hono",
+ "title": "Middleware (الوسيط)",
+ "head_left": "Hono Documentation (التوثيق الكامل)",
+ "head_right": "Middleware (الوسيط)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "provenance": {
+  "page": "content/hono/guides--middleware.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "hono-mid-p01",
+   "title": "الوسيط",
+   "title_en": "Middleware",
+   "items": [
+    "المعالج يعيد استجابة",
+    "الوسيط ينادي next",
+    "الترتيب هو ترتيب التسجيل"
+   ],
+   "narration": "دالّة بين الطلب والاستجابة، تُنفَّذ بالترتيب.",
+   "duration": 5.72,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-mid-p02",
+   "kicker": "التعريف",
+   "title": "التعريف",
+   "title_en": "Definition",
+   "items": [
+    "المعالج يعيد Response ويُستدعى وحده",
+    "والوسيط ينادي next أو يعيد استجابة مبكّرة",
+    "والتسجيل بـ app.use أو بطريقة"
+   ],
+   "narration": "الفرق بين المعالج والوسيط في العقد: المعالج يجب أن يعيد استجابة، ويُستدعى وحده. والوسيط ينادي next ولا يعيد شيئًا ليمرّ الطلب إلى التالي، أو يعيد استجابة فيخرج مبكّرًا. ويُسجَّل الوسيط بأمر use أو مع طريقة بعينها.",
+   "duration": 18.32,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-mid-p03",
+   "kicker": "الترتيب",
+   "title": "الترتيب",
+   "title_en": "Execution order",
+   "items": [
+    "ما قبل next يجري بالترتيب المسجَّل",
+    "وما بعد next يجري بالعكس",
+    "كطبقات حول الطلب"
+   ],
+   "narration": "الترتيب هو ترتيب التسجيل: ما قبل next في الوسيط المسجَّل أوّلًا يجري أوّلًا، وما بعد next يجري أخيرًا. فتصير الوسائط طبقات حول الطلب: تدخل بالترتيب وتخرج بالعكس. وهذا ما يفسّر لماذا يعمل وسيط القياس حول كلّ ما بعده.",
+   "duration": 19.16,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-mid-p04",
+   "kicker": "المدمج",
+   "title": "المدمج",
+   "title_en": "Built-in",
+   "items": [
+    "وسائط جاهزة تُستورد من مساراتها",
+    "وتُسجَّل بأمر واحد",
+    "فلا تُكتب من الصفر"
+   ],
+   "narration": "Hono يوفّر وسائط مدمجة تُستورد من مسارات مستقلّة: واحدة تضيف ترويسة الإطار، وأخرى تسجّل الطلبات، وثالثة للمصادقة الأساسية. وكلّها تُسجَّل بأمر واحد قبل المسارات التي تحتاجها، فتحصل على السلوك بلا كتابة شيفرة.",
+   "duration": 16.64,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-mid-p05",
+   "kicker": "الخاص",
+   "title": "الخاص",
+   "title_en": "Custom",
+   "items": [
+    "اكتب وسيطك داخل use",
+    "اقرأ الطلب وعدّل الاستجابة",
+    "ثم نادِ next"
+   ],
+   "narration": "يمكن كتابة وسيط خاصّ داخل use مباشرة: يقرأ الطلب، ويضيف ترويسة أو يسجّل سطرًا، ثم ينادي next ليمضي الطلب. وبهذه الصورة الصغيرة تُكتب الوسائط الخاصّة كلها، من التسجيل إلى القياس إلى التحقّق.",
+   "duration": 16.64,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hono-mid-p06",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المساعدات",
+   "title_en": "Helpers",
+   "byline": "المساعدات",
+   "url": "/book/hono/guides/helpers/",
+   "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+   "narration": "ثم ننتقل إلى RPC: كيف يشارك الخادم أنواعه مع العميل.",
+   "duration": 7.4,
+   "reveal_at": "auto"
+  }
+ ]
+}

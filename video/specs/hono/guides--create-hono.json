@@ -1,0 +1,100 @@
+{
+ "id": "hono/guides--create-hono",
+ "book": "hono",
+ "title": "`Create-hono` ()",
+ "head_left": "Hono Documentation (التوثيق الكامل)",
+ "head_right": "`Create-hono`",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "provenance": {
+  "page": "content/hono/guides--create-hono.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "hono-create-p01",
+   "title": "Create-hono",
+   "title_en": "Create-hono",
+   "items": [
+    "الوسائط بعد -- فقط",
+    "قوالب ومديرو حزم",
+    "أمثلة تفاعلية وغير تفاعلية"
+   ],
+   "narration": "قالب جاهز، ووسائط تُمرَّر بعد شرطتين.",
+   "duration": 5.72,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-create-p02",
+   "kicker": "الوسائط",
+   "title": "تمرير الوسائط",
+   "title_en": "Passing arguments",
+   "items": [
+    "أمر الإنشاء يمرّر ما بعد الشرطتين",
+    "إلى سكربت التهيئة",
+    "فما قبلها يخصّ npm نفسه"
+   ],
+   "narration": "حين تستعمل أمر الإنشاء مع npm أو npx، تُوضع وسائط المُهيِّئ بعد شرطتين. كلّ ما بعد الشرطتين يُمرَّر إلى السكربت، وما قبلها يخصّ مدير الحزم نفسه. ومن دون الشرطتين يقرأ مدير الحزم الوسيطة على أنّها له، فيتجاهلها المُهيِّئ.",
+   "duration": 19.16,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-create-p03",
+   "kicker": "الشائع",
+   "title": "الوسائط الشائعة",
+   "title_en": "Common arguments",
+   "items": [
+    "قالب البداية خيار أول",
+    "ومدير الحزم خيار آخر",
+    "وتخطّي الأسئلة لمن يعرف ما يريد"
+   ],
+   "narration": "الوسائط الشائعة قليلة: قالب البداية الذي تختاره، ومدير الحزم، وخيارات تخطّي الأسئلة التفاعلية. ومن يعرف ما يريد يمرّرها كلها في سطر واحد، فيُنشأ المشروع بلا سؤال. ومن لا يعرف يترك الأمر يسأله.",
+   "duration": 16.64,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-create-p04",
+   "kicker": "التدفقات",
+   "title": "أمثلة",
+   "title_en": "Example flows",
+   "items": [
+    "أمر بلا وسائط يسأل عن القالب والخيارات",
+    "وأمر بوسائط لا يسأل شيئًا",
+    "فالتدفّقان لنفس الأداة"
+   ],
+   "narration": "الصفحة تعرض تدفّقين: أمر بلا وسائط يسأل عن القالب والخيارات خطوة خطوة، وأمر بوسائط يختار القالب ومدير الحزم بلا سؤال. والتدفّقان لنفس الأداة، فالفرق في ما تمرّره لا في الأداة.",
+   "duration": 15.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hono-create-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أمثلة",
+   "title_en": "Examples",
+   "byline": "الفيديو العاشر · أمثلة",
+   "url": "/book/hono/guides/examples/",
+   "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+   "narration": "ثم ننتقل إلى JSX: كيف يُعدّ، وكيف يُستعمل داخل Hono.",
+   "duration": 7.4,
+   "reveal_at": "auto"
+  }
+ ]
+}

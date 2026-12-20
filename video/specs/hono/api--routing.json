@@ -1,0 +1,100 @@
+{
+ "id": "hono/api--routing",
+ "book": "hono",
+ "title": "Routing (التوجيه)",
+ "head_left": "Hono Documentation (التوثيق الكامل)",
+ "head_right": "Routing (التوجيه)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "provenance": {
+  "page": "content/hono/api--routing.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "hono-rout-p01",
+   "title": "التوجيه",
+   "title_en": "Routing",
+   "items": [
+    "طريقة ثم مسار ثم معالج",
+    "معاملات إلزامية واختيارية",
+    "تعبيرات نمطية ومسارات متسلسلة"
+   ],
+   "narration": "مسار وطريقة، ومعاملات وأنماط.",
+   "duration": 4.88,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-rout-p02",
+   "kicker": "الأساس",
+   "title": "الأساس",
+   "title_en": "Basic",
+   "items": [
+    "لكلّ طريقة دالتها: get و post و put",
+    "ونجمة تُطابق ما بعد المسار",
+    "والمعالج يستقبل السياق"
+   ],
+   "narration": "البداية بسيطة: لكلّ طريقة HTTP دالّتها، فتسجّل مسارًا ومعالجًا. والنجمة تُطابق ما بعد المسار، فتشمل كلّ ما يبدأ به. والمعالج يستقبل السياق، ومنه يقرأ الطلب ويكتب الاستجابة.",
+   "duration": 14.54,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-rout-p03",
+   "kicker": "المعاملات",
+   "title": "المعاملات",
+   "title_en": "Parameters",
+   "items": [
+    "نقطتان تُعلنان معاملًا في المسار",
+    "وعلامة استفهام تجعله اختياريًّا",
+    "فتُطابق الصفحة بلا نوعها أيضًا"
+   ],
+   "narration": "المعامل يُعلَن بنقطتين ثم اسم، ويُقرأ من السياق. وإضافة علامة استفهام تجعله اختياريًّا، فيُطابق المسار مرّة بنوع ومرّة بلا نوع. وبهذا يغطّي مسار واحد حالتين كانتا تحتاجان مسارين.",
+   "duration": 14.96,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-rout-p04",
+   "kicker": "الأنماط",
+   "title": "الأنماط",
+   "title_en": "Regexp",
+   "items": [
+    "بين قوسين يمكن تقييد المعامل",
+    "فالمعامل يطابق تعبيرًا نمطيًّا",
+    "والشرطات المائلة تُضمَّن بنمط"
+   ],
+   "narration": "يمكن تقييد المعامل بتعبير نمطي بين قوسين، فيطابق أرقامًا فقط أو حروفًا فقط. وبنمط يشمل الشرطة المائلة يمكن أن يمرّ اسم ملفّ كامل داخل معامل واحد. وهذا يوسّع التوجيه بلا مسارات إضافية.",
+   "duration": 16.64,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hono-rout-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "السياق",
+   "title_en": "Context",
+   "byline": "الصفحة التالية · السياق",
+   "url": "/book/hono/api/context/",
+   "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+   "narration": "ثم ننتقل إلى قياس الأداء: كيف يُقاس الموجّه، وما الأرقام التي نُشرت.",
+   "duration": 8.24,
+   "reveal_at": "auto"
+  }
+ ]
+}

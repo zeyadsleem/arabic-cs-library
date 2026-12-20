@@ -1,0 +1,100 @@
+{
+ "id": "hono/api--context",
+ "book": "hono",
+ "title": "Context (السياق)",
+ "head_left": "Hono Documentation (التوثيق الكامل)",
+ "head_right": "Context (السياق)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "provenance": {
+  "page": "content/hono/api--context.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "hono-ctx-p01",
+   "title": "السياق",
+   "title_en": "Context",
+   "items": [
+    "c.req للطلب",
+    "c.status و c.header للاستجابة",
+    "c.text و c.json و c.body للإرجاع"
+   ],
+   "narration": "الكائن الذي يحمل الطلب والاستجابة معًا.",
+   "duration": 5.72,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-ctx-p02",
+   "kicker": "الطلب",
+   "title": "الطلب",
+   "title_en": "req",
+   "items": [
+    "req نسخة من HonoRequest",
+    "منها تُقرأ الترويسات والمعاملات",
+    "وتفاصيلها في صفحة HonoRequest"
+   ],
+   "narration": "أوّل ما يحمله السياق هو الطلب: req نسخة من HonoRequest، ومنها تُقرأ الترويسات والاستعلام ومعاملات المسار. وتفاصيلها كلها في صفحة HonoRequest المستقلّة، لأنّها كثيرة بما يستحقّ صفحة.",
+   "duration": 14.54,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-ctx-p03",
+   "kicker": "الاستجابة",
+   "title": "الاستجابة",
+   "title_en": "status and header",
+   "items": [
+    "c.status تضبط رمز الحالة",
+    "والافتراضي 200 فلا حاجة لكتابته",
+    "c.header تضيف ترويسة"
+   ],
+   "narration": "ثم يأتي دور الاستجابة. c.status تضبط رمز الحالة، وقيمته الافتراضية مئتان، فلا حاجة إلى كتابته إلّا حين يختلف. و c.header تضيف ترويسة إلى الاستجابة، كترويسة مخصّصة تحمل رسالة أو معلومة للعميل.",
+   "duration": 16.22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-ctx-p04",
+   "kicker": "الإرجاع",
+   "title": "الإرجاع",
+   "title_en": "body, text, json",
+   "items": [
+    "c.body يُرجع جسمًا خامًا",
+    "c.text نصًّا و c.json كائنًا",
+    "والنصّ والوسم لهما دالتاهما"
+   ],
+   "narration": "للإرجاع عدّة دوالّ: c.body يُرجع جسمًا خامًا، و c.text يُرجع نصًّا بنوع محتوى نصّي، و c.json يُرجع كائنًا بنوع JSON. والقاعدة أنّ النصّ والوسم لهما دالتاهما الخاصّتان، فلا تُكتب الترويسة يدويًّا إلّا عند الحاجة.",
+   "duration": 17.48,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hono-ctx-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "HonoRequest",
+   "title_en": "`HonoRequest`",
+   "byline": "الصفحة التالية · HonoRequest",
+   "url": "/book/hono/api/request/",
+   "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+   "narration": "ثم ننتقل إلى الطلب نفسه: كيف تُقرأ معاملاته واستعلامه وجسمه.",
+   "duration": 7.4,
+   "reveal_at": "auto"
+  }
+ ]
+}

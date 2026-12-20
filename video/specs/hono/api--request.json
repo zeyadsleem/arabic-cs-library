@@ -1,0 +1,100 @@
+{
+ "id": "hono/api--request",
+ "book": "hono",
+ "title": "`HonoRequest` ()",
+ "head_left": "Hono Documentation (التوثيق الكامل)",
+ "head_right": "`HonoRequest`",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "provenance": {
+  "page": "content/hono/api--request.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "hono-req-p01",
+   "title": "HonoRequest",
+   "title_en": "HonoRequest",
+   "items": [
+    "param لمعاملات المسار",
+    "query و queries للاستعلام",
+    "header و parseBody للترويسات والجسم"
+   ],
+   "narration": "كلّ ما يُقرأ من الطلب في كائن واحد.",
+   "duration": 6.56,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-req-p02",
+   "kicker": "المسار",
+   "title": "معاملات المسار",
+   "title_en": "param",
+   "items": [
+    "param تعيد قيمة معامل واحد",
+    "أو كلّ المعاملات دفعة واحدة",
+    "والأنواع تُستنتج من المسار"
+   ],
+   "narration": "param تُقرأ بها معاملات المسار: باسم المعامل الواحد، أو بلا اسم فتعيد كلّ المعاملات دفعة واحدة. والنوع يُستنتج من شكل المسار، فتكون القيمة نصًّا معروفًا في الشيفرة لا مجهولًا.",
+   "duration": 15.38,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-req-p03",
+   "kicker": "الاستعلام",
+   "title": "الاستعلام",
+   "title_en": "query and queries",
+   "items": [
+    "query تقرأ وسيطًا أو كلّ الوسائط",
+    "queries تقرأ قيمًا متعددة للوسيط نفسه",
+    "كوسم يتكرّر في العنوان"
+   ],
+   "narration": "query تُقرأ بها وسائط سلسلة الاستعلام، واحدًا أو كلّها. وحين يتكرّر الوسيط نفسه في العنوان، مثل وسم مرّتين، تُستعمل queries فتعيد مصفوفة قيم. والفرق بين الاثنين هو الفرق بين قيمة واحدة وقائمة قيم في العنوان نفسه.",
+   "duration": 18.32,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-req-p04",
+   "kicker": "الجسم",
+   "title": "الترويسات والجسم",
+   "title_en": "header and body",
+   "items": [
+    "header تقرأ ترويسة أو كلّ الترويسات",
+    "parseBody تفكّ النماذج والبيانات",
+    "فلا تكتب التفكيك بنفسك"
+   ],
+   "narration": "header تقرأ ترويسة واحدة، أو كلّ الترويسات إن نُوديت بلا وسائط. و parseBody تفكّ جسم الطلب حين يكون نموذجًا أو بيانات مرمّزة، فتعيد الحقول كائنًا. وبهذا لا تحتاج أن تكتب تفكيك الجسم بنفسك في كلّ مسار.",
+   "duration": 18.32,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hono-req-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "HTTPException",
+   "title_en": "`HTTPException`",
+   "byline": "الفيديو الثامن والعشرون · HTTPException",
+   "url": "/book/hono/api/exception/",
+   "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+   "narration": "ثم ننتقل إلى التوجيه: كيف تُعلَن المسارات وما تقبله من أنماط.",
+   "duration": 7.82,
+   "reveal_at": "auto"
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "id": "hono/concepts--stacks",
+ "book": "hono",
+ "title": "Hono Stacks ()",
+ "head_left": "Hono Documentation (التوثيق الكامل)",
+ "head_right": "Hono Stacks",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "provenance": {
+  "page": "content/hono/concepts--stacks.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "hono-stacks-p01",
+   "title": "Hono Stacks",
+   "title_en": "Hono Stacks",
+   "items": [
+    "Zod للتحقّق",
+    "hc عميل آمن الأنواع",
+    "وتصدير النوع هو الرابط"
+   ],
+   "narration": "نقطة نهاية، وتحقيق، وعميل يعرف الأنواع.",
+   "duration": 5.72,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-stacks-p02",
+   "kicker": "الفكرة",
+   "title": "الفكرة",
+   "title_en": "RPC",
+   "items": [
+    "شارك مواصفة الواجهة بتغيير بسيط",
+    "والعميل يقرأ المواصفة",
+    "فيصل إلى النهاية بأمان الأنواع"
+   ],
+   "narration": "ميزة RPC تتيح مشاركة مواصفة الواجهة مع تغيير بسيط في الشيفرة. والعميل الناتج عن hc يقرأ المواصفة، فيصل إلى نقطة النهاية بأمان الأنواع: يعرف اسم المسار وشكل الطلب والردّ، ويخطئ المترجم إن أخطأت أنت. والحزمة التي تجعل ذلك ممكنة تجمع الخادم والمدقّق والعميل.",
+   "duration": 21.26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-stacks-p03",
+   "kicker": "النهاية",
+   "title": "كتابة النهاية",
+   "title_en": "Writing the API",
+   "items": [
+    "اكتب مسارًا يعيد JSON",
+    "ثم أضف تحقّقًا على الاستعلام",
+    "بوسيط Zod على الوسائط"
+   ],
+   "narration": "أوّلًا تُكتب نقطة النهاية: مسار يستقبل طلبًا ويعيد JSON. ثم يُضاف التحقّق على معاملات الاستعلام بوسيط Zod، فيُعلن شكل الحقل المطلوب، ويُقرأ بعد التحقّق من موضع مخصّص لا من الاستعلام الخام. فصار الشكل معروفًا للشيفرة وللمترجم معًا.",
+   "duration": 18.74,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-stacks-p04",
+   "kicker": "المشاركة",
+   "title": "مشاركة الأنواع",
+   "title_en": "Sharing the types",
+   "items": [
+    "صدّر نوع النهاية أو التطبيق",
+    "والطرق يجب أن تكون متسلسلة",
+    "والنوع يُستنتج من متغيّر معلن"
+   ],
+   "narration": "لكي يستنتج العميل المسارات يجب أن تُصدَّر مواصفة نقطة النهاية: تصدير نوعها أو نوع التطبيق. وشرطان: أن تكون الطرق متسلسلة، وأن يُستنتج النوع من متغيّر معلن. وهذا الشرط الثاني يفسّر لماذا يفشل الاستنتاج أحيانًا حين يُكتب التطبيق في تعبير واحد.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-stacks-p05",
+   "kicker": "العميل",
+   "title": "العميل",
+   "title_en": "The client",
+   "items": [
+    "أنشئ العميل بتمرير نوع التطبيق",
+    "ثم نادِ المسار كدالّة",
+    "فتحصل على الردّ بنوعه"
+   ],
+   "narration": "ثم يأتي العميل: يُنشأ كائن بتمرير نوع التطبيق إليه، فتصير المسارات دوالّ تُنادى بالوسائط. والردّ يأتي بنوعه، فتعرف شكل البيانات قبل التشغيل، ويظهر الخطأ في موضعه لا في وقت التنفيذ.",
+   "duration": 15.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hono-stacks-p06",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "البرمجية الوسيطة Basic Auth",
+   "title_en": "Basic Auth Middleware",
+   "byline": "الفيديو الثالث · البرمجية الوسيطة: Basic Auth",
+   "url": "/book/hono/middleware-builtin/index/",
+   "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+   "narration": "ثم ننتقل إلى الممارسات: كيف تُنظَّم التطبيقات الكبيرة في Hono.",
+   "duration": 7.4,
+   "reveal_at": "auto"
+  }
+ ]
+}
