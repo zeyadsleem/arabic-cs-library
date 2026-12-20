@@ -13,7 +13,11 @@ which books agree, which disagree, and which carry none.
                               says the referenced chapter comes earlier
 
 A book with no numbering and no cross-references is unverifiable, and it is named
-rather than counted as fine. Report only: exit 0 whatever it finds.
+rather than counted as fine. The two conditions are not the same risk: 47 unverifiable
+books are the expected state and will never clear, so blocking on them would make the
+gate permanently red and therefore ignored. A disagreeing book is one whose own text
+contradicts its own order, which should never happen, so that is the failure (main,
+20 Dec 2026).
 """
 from __future__ import annotations
 
@@ -111,6 +115,10 @@ def main():
         print("  DISAGREE     %-28s %s %s" % (book, ev[0] if ev else "", ev[1] if ev else ""))
     for book, _ in unverifiable:
         print("  unverifiable %s" % book)
+    if disagree:
+        print("check_manifest_order: %d book(s) whose own text contradicts their structure "
+              "order - a reading-order defect, not a missing number" % len(disagree))
+        return 1
     return 0
 
 

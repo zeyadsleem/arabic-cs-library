@@ -11,7 +11,7 @@
 #           chain at all. test_* and *.test.* are excluded on both sides: a test that imports
 #           a gate is testing it, not running it. The three npm chains are read; the workflow
 #           file is not, so a "no" means no npm chain reaches it.
-# generated: 2026-12-20 from main 96f90d42ded5 (this line is not compared by --check)
+# generated: 2026-12-20 from main 65449f35714f (this line is not compared by --check)
 script	in_content	in_build	in_deploy	npm_scripts	says
 scripts/audit-content.mjs	no	no	yes	audit:content,check:heavy	(no header comment)
 scripts/check-anchors.mjs	yes	no	no	check:anchors,check:library:blocking	Report in-page anchors that address nothing, per course.
@@ -76,7 +76,7 @@ scripts/video/check_closing_step.py	yes	no	no	check:library:blocking	Report clos
 scripts/video/check_film_exclusions.py	yes	no	no	check:library:blocking	The exclusions file has to be a record, not a note.
 scripts/video/check_licence_exceptions.py	yes	no	no	check:library:blocking	An exception that is no longer needed is a defect, not a record.
 scripts/video/check_licence_per_video.py	yes	no	no	check:library:blocking	Fail on the video, not on the total: every served video's own closing card.
-scripts/video/check_manifest_order.py	yes	no	no	content:reporting:all	Does each book's structure order match the order its own pages imply?
+scripts/video/check_manifest_order.py	yes	no	no	check:library:blocking	Does each book's structure order match the order its own pages imply?
 scripts/video/check_media_present.py	yes	no	no	check:library:blocking	Every static path the video map names must be a file this repo ships.
 scripts/video/check_no_bidi_isolates.py	yes	no	no	check:library:blocking	No spec may carry a bidi isolate character.
 scripts/video/check_note_source_form.py	yes	no	no	check:library:blocking	A closing note is source, not a copy of the frame.
