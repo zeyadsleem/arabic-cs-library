@@ -133,7 +133,7 @@ $$
 
 #### Footnotes (الحواشي)
 
-....2.1 إنَّ $ {}-1$ الواردة في هذه الصيغة تأخذ في الحسبان الحالة الخاصة التي تحدث عندما يكون $ \ensuremath{\mathtt{n}}=0$ و $ \ensuremath{\mathtt{a.length}} = 1$ . [opendatastructures.org](http://opendatastructures.org/)
+**2.1** إنَّ $ {}-1$ الواردة في هذه الصيغة تأخذ في الحسبان الحالة الخاصة التي تحدث عندما يكون $ \ensuremath{\mathtt{n}}=0$ و $ \ensuremath{\mathtt{a.length}} = 1$ . [opendatastructures.org](http://opendatastructures.org/)
 
 ## 2.2 ‏FastArrayStack: ‏ArrayStack مُحسَّن
 
@@ -186,7 +186,7 @@ $$
 \displaystyle 15 \bmod 12 = 3 \enspace .
 $$
 
-بشكل أعمَّ، لعدد صحيح $ a$ و عدد صحيح موجب $ m$ ، يكون $ a \bmod m$ هو العدد الصحيح الوحدي $ r\in\{0,\ldots,m-1\}$ الذي يحقِّق $ a = r + km$ لأجل عدد صحيح ما $ k$ . وبعبارة أقل رسمية، فإن القيمة $ r$ هي الباقي الذي نحصل عليه عند قسمة $ a$ على $ m$ . وفي كثير من لغات البرمجة، ومنها Java، يُمثَّل معامل $ \bmod$ بالرمز $ \mathtt{\text{\ttfamily\%}}$ symbol.2.2. ويكون الحساب ثنائي الباقي مفيدًا لمحاكاة مصفوفة لا نهائية، لأنَّ $ \ensuremath{\mathtt{i}}\bmod \ensuremath{\mathtt{a.length}}$ يعطي دائمًا قيمة في المجال $ 0,\ldots,\ensuremath{\mathtt{a.length-1}}$ . وباستخدام الحساب ثنائي الباقي يمكننا تخزين عناصر الطابور في مواضع المصفوفة
+بشكل أعمَّ، لعدد صحيح $ a$ و عدد صحيح موجب $ m$ ، يكون $ a \bmod m$ هو العدد الصحيح الوحدي $ r\in\{0,\ldots,m-1\}$ الذي يحقِّق $ a = r + km$ لأجل عدد صحيح ما $ k$ . وبعبارة أقل رسمية، فإن القيمة $ r$ هي الباقي الذي نحصل عليه عند قسمة $ a$ على $ m$ . وفي كثير من لغات البرمجة، ومنها Java، يُمثَّل معامل $ \bmod$ بالرمز $ \mathtt{\text{\ttfamily\%}}$ symbol. ويكون الحساب ثنائي الباقي مفيدًا لمحاكاة مصفوفة لا نهائية، لأنَّ $ \ensuremath{\mathtt{i}}\bmod \ensuremath{\mathtt{a.length}}$ يعطي دائمًا قيمة في المجال $ 0,\ldots,\ensuremath{\mathtt{a.length-1}}$ . وباستخدام الحساب ثنائي الباقي يمكننا تخزين عناصر الطابور في مواضع المصفوفة
 
 ![ ](/images/open-data-structures/2_3_ArrayQueue_Array_Based_-img652.png.webp)
 
@@ -248,7 +248,7 @@ $$
 
 #### Footnotes (الحواشي)
 
-... symbol.2.2 يُشار إلى هذا أحيانًا بـ«عامل الباقي الغبي» (brain-dead mod operator)، لأنَّه لا ينفِّذ معامل الباقي الرياضي تنفيذًا صحيحًا عندما يكون المعامل الأول سالبًا. [opendatastructures.org](http://opendatastructures.org/)
+**2.2** يُشار إلى هذا أحيانًا بـ«عامل الباقي الغبي» (brain-dead mod operator)، لأنَّه لا ينفِّذ معامل الباقي الرياضي تنفيذًا صحيحًا عندما يكون المعامل الأول سالبًا. [opendatastructures.org](http://opendatastructures.org/)
 
 ## 2.4 ‏ArrayDeque: عمليات deque سريعة باستخدام مصفوفة
 
@@ -668,7 +668,7 @@ $$
 
 #### Footnotes (الحواشي)
 
-... words)2.3 راجع القسم 1.4 لمناقشة كيفية قياس الذاكرة. [opendatastructures.org](http://opendatastructures.org/)
+**2.3** راجع القسم 1.4 لمناقشة كيفية قياس الذاكرة. [opendatastructures.org](http://opendatastructures.org/)
 
 ## 2.7 Discussion and Exercises (مناقشة وتمارين)
 

@@ -14,7 +14,7 @@ source: https://opendatastructures.org/ods-java/9_Red_Black_Trees.html
 
 #### Footnotes (الحواشي)
 
-....9.1 لاحظ أن قوائم التخطي وأشجار ترياب تمتلك هذه الخاصية بالمعنى المتوقَّع (expected). انظر التمرينين 4.6 و7.5.
+**9.1** لاحظ أن قوائم التخطي وأشجار ترياب تمتلك هذه الخاصية بالمعنى المتوقَّع (expected). انظر التمرينين 4.6 و7.5.
 
 [opendatastructures.org](http://opendatastructures.org/)
 
@@ -289,7 +289,7 @@ $$
 
 ولا يشمل ما سبق هذه المكافأة الإضافية: **النظرية 9.2** *إذا بدأنا من RedBlackTree فارغ، فإن أي تتابع من $ m$ عملية $ \mathtt{add(x)}$ و$ \mathtt{remove(x)}$ ينتج عن ذلك زمن إجمالي قدره $ O(m)$ مُنفقًا في مجمل استدعاءات $ \mathtt{addFixup(u)}$ و$ \mathtt{removeFixup(u)}$ . *
 
-ونكتفي هنا بمباشرة البرهان على النظرية 9.2. فبمقارنة $ \mathtt{addFixup(u)}$ و$ \mathtt{removeFixup(u)}$ بخوارزميتَي إضافة ورقة أو إزالتها في شجرة <span dir="ltr">2-4</span>، يمكننا أن نطمئن إلى أن هذه الخاصية موروثة من شجرة <span dir="ltr">2-4</span>. وتحديدًا، إذا استطعنا أن نبيّن أن الزمن الإجمالي المُنفق في الانقسام والدمج والاستعارة في شجرة <span dir="ltr">2-4</span> هو $ O(m)$ ، فإن ذلك يستلزم النظرية 9.2. ويعتمد برهان هذه النظرية لأشجار <span dir="ltr">2-4</span> على طريقة الجهد (potential method) في التحليل المُستهلك (amortized analysis).9.2 نعرّف جهد العقدة الداخلية $ \mathtt{u}$ في شجرة <span dir="ltr">2-4</span> بأنه
+ونكتفي هنا بمباشرة البرهان على النظرية 9.2. فبمقارنة $ \mathtt{addFixup(u)}$ و$ \mathtt{removeFixup(u)}$ بخوارزميتَي إضافة ورقة أو إزالتها في شجرة <span dir="ltr">2-4</span>، يمكننا أن نطمئن إلى أن هذه الخاصية موروثة من شجرة <span dir="ltr">2-4</span>. وتحديدًا، إذا استطعنا أن نبيّن أن الزمن الإجمالي المُنفق في الانقسام والدمج والاستعارة في شجرة <span dir="ltr">2-4</span> هو $ O(m)$ ، فإن ذلك يستلزم النظرية 9.2. ويعتمد برهان هذه النظرية لأشجار <span dir="ltr">2-4</span> على طريقة الجهد (potential method) في التحليل المُستهلك (amortized analysis) نعرّف جهد العقدة الداخلية $ \mathtt{u}$ في شجرة <span dir="ltr">2-4</span> بأنه
 
 ![ ](/images/open-data-structures/9_3_Summary-img3761.png.webp)
 
@@ -297,7 +297,7 @@ $$
 
 #### Footnotes (الحواشي)
 
-... التحليل.9.2 انظر برهاني المبرهنة 2.2 والمبرهنة 3.1 لتطبيقات أخرى لطريقة الجهد. [opendatastructures.org](http://opendatastructures.org/)
+**9.2** انظر برهاني المبرهنة 2.2 والمبرهنة 3.1 لتطبيقات أخرى لطريقة الجهد. [opendatastructures.org](http://opendatastructures.org/)
 
 ## 9.4 Discussion and Exercises (مناقشة والتمارين)
 

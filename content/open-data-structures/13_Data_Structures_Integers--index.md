@@ -222,7 +222,7 @@ $$
 
 في النقاش السابق، أجّلنا البحت في أحجام الـTreap في هذه البنية إلى وقتٍ لاحق. وقبل أن نختم هذا الفصل، نبرهن النتيجة التي نحتاجها. **الملاحظة 13.1** *ليكن $ \mathtt{x}$ عددًا صحيحًا مخزَّنًا في YFastTrie، وليكن $ \ensuremath{\mathtt{n}}_\ensuremath{\mathtt{x}}$ يدلّ على عدد العناصر في الـTreap، $ \mathtt{t}$ ، التي تحوي $ \mathtt{x}$ . عندئذٍ $ \mathrm{E}[\ensuremath{\mathtt{n}}_\ensuremath{\mathtt{x}}] \le 2\ensuremath{\mathtt{w}}-1$ .*
 
-*إثبات*. راجع الشكل 13.10. ولنفرض أنّ ![المعادلة الأصلية: ترتيب العناصر المخزنة في بنية واي فاست تراي، الصيغة 1](/images/open-data-structures/math-aa7dab8b971ea473c3d0.webp) تصف العناصر المخزَّنة في YFastTrie. ويحتوي الـTreap $ \mathtt{t}$ على بعض العناصر الأكبر من $ \mathtt{x}$ أو المساوية لها. وهذه هي $ \ensuremath{\mathtt{x}}_i,\ensuremath{\mathtt{x}}_{i+1},\ldots,\ensuremath{\mathtt{x}}_{i+j-1}$ ، حيث $ \ensuremath{\mathtt{x}}_{i+j-1}$ هو العنصر الوحيد من هذه العناصر الذي جاءت رمية العملة بميل في الدالة $ \mathtt{add(x)}$ فيه وجوهًا. بمعنى آخر، $ \mathrm{E}[j]$ يساوي العدد المتوقَّع لرمي العملة بميل اللازم للحصول على أول وجوه.13.2 وكلّ رمية العملة مستقلّة وتأتي وجوهًا باحتمال $ 1/\ensuremath{\mathtt{w}}$ ، ولذلك فإنّ $ \mathrm{E}[j]\le\ensuremath{\mathtt{w}}$ . (راجع الملاحظة 4.2 لتحليل هذا في الحالة $ \ensuremath{\mathtt{w}}=2$ .)
+*إثبات*. راجع الشكل 13.10. ولنفرض أنّ ![المعادلة الأصلية: ترتيب العناصر المخزنة في بنية واي فاست تراي، الصيغة 1](/images/open-data-structures/math-aa7dab8b971ea473c3d0.webp) تصف العناصر المخزَّنة في YFastTrie. ويحتوي الـTreap $ \mathtt{t}$ على بعض العناصر الأكبر من $ \mathtt{x}$ أو المساوية لها. وهذه هي $ \ensuremath{\mathtt{x}}_i,\ensuremath{\mathtt{x}}_{i+1},\ldots,\ensuremath{\mathtt{x}}_{i+j-1}$ ، حيث $ \ensuremath{\mathtt{x}}_{i+j-1}$ هو العنصر الوحيد من هذه العناصر الذي جاءت رمية العملة بميل في الدالة $ \mathtt{add(x)}$ فيه وجوهًا. بمعنى آخر، $ \mathrm{E}[j]$ يساوي العدد المتوقَّع لرمي العملة بميل اللازم للحصول على أول وجوه. وكلّ رمية العملة مستقلّة وتأتي وجوهًا باحتمال $ 1/\ensuremath{\mathtt{w}}$ ، ولذلك فإنّ $ \mathrm{E}[j]\le\ensuremath{\mathtt{w}}$ . (راجع الملاحظة 4.2 لتحليل هذا في الحالة $ \ensuremath{\mathtt{w}}=2$ .)
 
 وبالمثل، فإنّ عناصر $ \mathtt{t}$ الأصغر من $ \mathtt{x}$ هي $ \ensuremath{\mathtt{x}}_{i-1},\ldots,\ensuremath{\mathtt{x}}_{i-k}$ حيث تأتي كلّ رميات العملة الـ $ k$ هذه ظهرًا، وتأتي رمية العملة الخاصة بـ $ \ensuremath{\mathtt{x}}_{i-k-1}$ وجوهًا. لذلك فإنّ $ \mathrm{E}[k]\le\ensuremath{\mathtt{w}}-1$ ، لأنّها تجربة رمي العملة عينها التي نظرنا إليها في الفقرة السابقة، غير أنّ الرمية الأخيرة لا تُحتسب فيها. وباختصار،
 
@@ -240,7 +240,7 @@ $$
 
 #### Footnotes (حواشٍ)
 
-... زمن.13.1 وهذا تطبيقٌ لمتراجحة جِنسن (Jensen's Inequality): إذا كان $ \mathrm{E}[r]=\ensuremath{\mathtt{w}}$ ، فإنّ $ \mathrm{E}[\log r] \le \log w$ . ... وجوهًا.13.2 وهذا التحليل يتجاهل أنّ $ j$ لا يتجاوز أبدًا $ \ensuremath{\mathtt{n}}-i+1$ . غير أنّ هذا يقلّل $ \mathrm{E}[j]$ فقط، ولذلك يبقى الحدّ الأعلى قائمًا. [opendatastructures.org](http://opendatastructures.org/)
+**13.1** وهذا تطبيقٌ لمتراجحة جِنسن (Jensen's Inequality): إذا كان $ \mathrm{E}[r]=\ensuremath{\mathtt{w}}$ ، فإنّ $ \mathrm{E}[\log r] \le \log w$ . ... وجوهًا. وهذا التحليل يتجاهل أنّ $ j$ لا يتجاوز أبدًا $ \ensuremath{\mathtt{n}}-i+1$ . غير أنّ هذا يقلّل $ \mathrm{E}[j]$ فقط، ولذلك يبقى الحدّ الأعلى قائمًا. [opendatastructures.org](http://opendatastructures.org/)
 
 ## 13.4 Discussion and Exercises (مناقشة وتمارين)
 

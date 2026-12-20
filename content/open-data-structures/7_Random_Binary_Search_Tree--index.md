@@ -88,11 +88,11 @@ $$
 
 #### Footnotes (الحواشي)
 
-....7.1 يمكن تفسير التعبيرَين $ \ensuremath{\mathtt{x}}+1$ و $ \ensuremath{\mathtt{n}}-\ensuremath{\mathtt{x}}$ على التوالي بأنهما عدد العناصر في الشجرة الأصغر من $ \mathtt{x}$ أو المساوية له، وعدد العناصر في الشجرة الأكبر من $ \mathtt{x}$ أو المساوية له. [opendatastructures.org](http://opendatastructures.org/)
+**7.1** يمكن تفسير التعبيرَين $ \ensuremath{\mathtt{x}}+1$ و $ \ensuremath{\mathtt{n}}-\ensuremath{\mathtt{x}}$ على التوالي بأنهما عدد العناصر في الشجرة الأصغر من $ \mathtt{x}$ أو المساوية له، وعدد العناصر في الشجرة الأكبر من $ \mathtt{x}$ أو المساوية له. [opendatastructures.org](http://opendatastructures.org/)
 
 ## 7.2 Treap: شجرة بحث ثنائية عشوائية
 
-المشكلة في الأشجار الثنائية للبحث العشوائية أنّها بطبيعتها غير ديناميكية (dynamic). فهي لا تدعم العمليتَين $ \mathtt{add(x)}$ و $ \mathtt{remove(x)}$ اللتين تلزمان لتنفيذ واجهة SSet. وفي هذا القسم نشرح بنية بيانات تُدعى Treap تستخدم الملمة 7.1 لتنفيذ واجهة SSet.7.2 إنّ عقدة في Treap تشبه عقدة في BinarySearchTree من حيث أنّها تحمل قيمة بيانات، $ \mathtt{x}$ ، كما أنّها تحتوي أيضًا على أولوية (priority) عددية فريدة، $ \mathtt{p}$ ، تُسنَد عشوائيًا:
+المشكلة في الأشجار الثنائية للبحث العشوائية أنّها بطبيعتها غير ديناميكية (dynamic). فهي لا تدعم العمليتَين $ \mathtt{add(x)}$ و $ \mathtt{remove(x)}$ اللتين تلزمان لتنفيذ واجهة SSet. وفي هذا القسم نشرح بنية بيانات تُدعى Treap تستخدم الملمة 7.1 لتنفيذ واجهة SSet إنّ عقدة في Treap تشبه عقدة في BinarySearchTree من حيث أنّها تحمل قيمة بيانات، $ \mathtt{x}$ ، كما أنّها تحتوي أيضًا على أولوية (priority) عددية فريدة، $ \mathtt{p}$ ، تُسنَد عشوائيًا:
 
 ```
     class Node<T> extends BinarySearchTree.BSTNode<Node<T>,T> {
@@ -258,7 +258,7 @@ $$
 
 #### Footnotes (الحواشي)
 
-... interface.7.2 جاء اسم Treap من أنّ بنية البيانات هذه شجرة بحث ثنائية (القسم 6.2) وكومة (الفصل 10) في آنٍ واحد. ... rank,7.3 رتبة (rank) عنصر $ \mathtt{x}$ في مجموعة عناصر $ S$ هي عدد العناصر في $ S$ الأصغر من $ \mathtt{x}$ . [opendatastructures.org](http://opendatastructures.org/)
+**7.2** جاء اسم Treap من أنّ بنية البيانات هذه شجرة بحث ثنائية (القسم 6.2) وكومة (الفصل 10) في آنٍ واحد. ... rank,7.3 رتبة (rank) عنصر $ \mathtt{x}$ في مجموعة عناصر $ S$ هي عدد العناصر في $ S$ الأصغر من $ \mathtt{x}$ . [opendatastructures.org](http://opendatastructures.org/)
 
 ## 7.3 Discussion and Exercises (النقاش والتمارين)
 

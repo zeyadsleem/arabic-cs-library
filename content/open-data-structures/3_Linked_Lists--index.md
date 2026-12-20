@@ -443,7 +443,7 @@ $$
 
 #### Footnotes (الحواشي)
 
-... words)3.1 راجع القسم 1.4 لمناقشة كيفية قياس الذاكرة. [opendatastructures.org](http://opendatastructures.org/)
+**3.1** راجع القسم 1.4 لمناقشة كيفية قياس الذاكرة. [opendatastructures.org](http://opendatastructures.org/)
 
 ## 3.4 Discussion and Exercises (مناقشة والتمارين)
 

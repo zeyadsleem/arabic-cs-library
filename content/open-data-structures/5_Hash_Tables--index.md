@@ -69,7 +69,7 @@ $$
 
 ![ ](/images/open-data-structures/5_1_ChainedHashTable_Hashin-img1977.png.webp)
 
-هنا $ \mathtt{z}$ عددٌ صحيح فردي يُختار عشوائيًا من $ \{1,\ldots,2^{\ensuremath{\mathtt{w}}}-1\}$. ويمكن تنفيذ دالة التجزئة هذه بكفاءة بالغة بمجرد ملاحظة أن عمليات الأعداد الصحيحة تُنفَّذ افتراضيًا بمقياس $ 2^{\ensuremath{\mathtt{w}}}$ حيث $ \ensuremath{\mathtt{w}}$ عدد البتّات في العدد الصحيح.5.1 (انظر الشكل 5.2.) وإضافةً إلى ذلك، فإن القسمة الصحيحة على $ 2^{\ensuremath{\mathtt{w}}-\ensuremath{\mathtt{d}}}$ تعادل إسقاط البتّات $ \ensuremath{\mathtt{w}}-\ensuremath{\mathtt{d}}$ الأخيرة في التمثيل الثنائي (وهذا يُنفَّذ بإزاحة البتّات إلى اليمين بمقدار $ \ensuremath{\mathtt{w}}-\ensuremath{\mathtt{d}}$ باستخدام المعامل $ \mathtt{\text{\ttfamily >>>}}$). وبهذه الطريقة تكون الشيفرة التي تنفّذ الصيغة أعلاه أبسط من الصيغة نفسها:
+هنا $ \mathtt{z}$ عددٌ صحيح فردي يُختار عشوائيًا من $ \{1,\ldots,2^{\ensuremath{\mathtt{w}}}-1\}$. ويمكن تنفيذ دالة التجزئة هذه بكفاءة بالغة بمجرد ملاحظة أن عمليات الأعداد الصحيحة تُنفَّذ افتراضيًا بمقياس $ 2^{\ensuremath{\mathtt{w}}}$ حيث $ \ensuremath{\mathtt{w}}$ عدد البتّات في العدد الصحيح (انظر الشكل 5.2.) وإضافةً إلى ذلك، فإن القسمة الصحيحة على $ 2^{\ensuremath{\mathtt{w}}-\ensuremath{\mathtt{d}}}$ تعادل إسقاط البتّات $ \ensuremath{\mathtt{w}}-\ensuremath{\mathtt{d}}$ الأخيرة في التمثيل الثنائي (وهذا يُنفَّذ بإزاحة البتّات إلى اليمين بمقدار $ \ensuremath{\mathtt{w}}-\ensuremath{\mathtt{d}}$ باستخدام المعامل $ \mathtt{\text{\ttfamily >>>}}$). وبهذه الطريقة تكون الشيفرة التي تنفّذ الصيغة أعلاه أبسط من الصيغة نفسها:
 
 ```
     int hash(Object x) {
@@ -165,7 +165,7 @@ $$
 
 #### Footnotes (حواشٍ)
 
-... عدد صحيح.5.1 ينطبق هذا على معظم لغات البرمجة ومنها C و C# و C++ و Java. ومن أبرز الاستثناءات Python و Ruby، إذ إن نتيجة عملية على عدد صحيح بطول ثابت قدره $ \mathtt{w}$ بت يفيض عن هذا الطول تُرقَّى إلى تمثيل بطول متغيّر. [opendatastructures.org](http://opendatastructures.org/)
+**5.1** ينطبق هذا على معظم لغات البرمجة ومنها C و C# و C++ و Java. ومن أبرز الاستثناءات Python و Ruby، إذ إن نتيجة عملية على عدد صحيح بطول ثابت قدره $ \mathtt{w}$ بت يفيض عن هذا الطول تُرقَّى إلى تمثيل بطول متغيّر. [opendatastructures.org](http://opendatastructures.org/)
 
 ## 5.2 LinearHashTable: الاستكشاف الخطي
 
@@ -259,7 +259,7 @@ $$
 
 ![ ](/images/open-data-structures/5_2_LinearHashTable_Linear_-img2253.png.webp)
 
-إذ إن كل اختيار لـ $ k$ عنصرًا يفرض أن تُجزَّأ هذه $ k$ عناصر إلى أحد مواضع $ k$، وأن تُجزَّأ العناصر الـ $ \ensuremath{\mathtt{q}}-k$ الباقية إلى بقية مواضع الجدول وعددها $ \ensuremath{\mathtt{t.length}}-k$.5.2
+إذ إن كل اختيار لـ $ k$ عنصرًا يفرض أن تُجزَّأ هذه $ k$ عناصر إلى أحد مواضع $ k$، وأن تُجزَّأ العناصر الـ $ \ensuremath{\mathtt{q}}-k$ الباقية إلى بقية مواضع الجدول وعددها $ \ensuremath{\mathtt{t.length}}-k$
 
 في الاشتقاق التالي سنحتال قليلًا ونستبدل $ r!$ بـ $ (r/e)^r$. فتقريب ستيرلنغ (Stirling's Approximation) (القسم 1.3.2) يبيّن أن هذا لا يبتعد عن الحقيقة إلا بعامل قدره $ O(\sqrt{r})$. وقد لجأنا إلى ذلك لمجرّد تبسيط الاشتقاق؛ إذ يطلب التمرين 5.4 من القارئ إعادة الحساب بمنتهى الدقة باستخدام تقريب ستيرلنغ كاملًا. وقيمة $ p_k$ تبلغ عظمىها عندما تكون $ \mathtt{t.length}$ أصغر ما يمكن، وبنية البيانات تحافظ على الشرط الثابت $ \ensuremath{\mathtt{t.length}} \ge 2\ensuremath{\mathtt{q}}$، إذن
 
@@ -288,7 +288,7 @@ $$
 |  | $\displaystyle = O\left(1 + \sum_{k=0}^{\infty} k^2\cdot O(c^k)\right)$ |  |
 |  | $\displaystyle = O(1) \enspace .$ |  |
 
-تأتي الخطوة الأخيرة في هذا الاشتقاق من أن $ \sum_{k=0}^{\infty} k^2\cdot O(c^k)$ متتالية متناقصة أُسّيًا.5.3لذلك نستنتج أن زمن التشغيل المتوقَّع لعملية $ \mathtt{find(x)}$ على قيمة $ \mathtt{x}$ غير الموجودة في LinearHashTable هو $ O(1)$.
+تأتي الخطوة الأخيرة في هذا الاشتقاق من أن $ \sum_{k=0}^{\infty} k^2\cdot O(c^k)$ متتالية متناقصة أُسّيًا. لذلك نستنتج أن زمن التشغيل المتوقَّع لعملية $ \mathtt{find(x)}$ على قيمة $ \mathtt{x}$ غير الموجودة في LinearHashTable هو $ O(1)$.
 
 إذا تجاهلنا تكلفة عملية $ \mathtt{resize()}$، فإن التحليل أعلاه يمكّننا من كل ما نحتاجه لتحليل تكلفة العمليات على LinearHashTable. أولًا، فإن تحليل $ \mathtt{find(x)}$ أعلاه ينطبق على عملية $ \mathtt{add(x)}$ عندما لا يكون $ \mathtt{x}$ موجودًا في الجدول. ولتحليل عملية $ \mathtt{find(x)}$ عندما يكون $ \mathtt{x}$ موجودًا في الجدول، يكفي أن نلاحظ أن ذلك هو نفسه تكلفة عملية $ \mathtt{add(x)}$ التي كانت قد أضافت $ \mathtt{x}$ إلى الجدول. وأخيرًا، تكلفة عملية $ \mathtt{remove(x)}$ هي نفسها تكلفة عملية $ \mathtt{find(x)}$. وباختصار، إذا تجاهلنا تكلفة استدعاءات $ \mathtt{resize()}$، فإن جميع العمليات على LinearHashTable تعمل بزمن متوقَّع قدره $ O(1)$. ويمكن احتساب تكلفة إعادة التحجيم (resize) باستخدام التحليل المُستهلَك (amortized analysis) نفسه الذي أُجري لبنية بيانات ArrayStack في القسم 2.1. 5.2.2 خلاصة تلخّص النظرية التالية أداء بنية بيانات LinearHashTable: **نظرية 5.2** *تنفّذ LinearHashTable واجهة USet. وتجاهلًا لتكلفة استدعاءات $ \mathtt{resize()}$، يدعم LinearHashTable العمليات $ \mathtt{add(x)}$ و $ \mathtt{remove(x)}$ و $ \mathtt{find(x)}$ في زمن متوقَّع قدره $ O(1)$ لكل عملية. * *وفضًا عن ذلك، فإن البدء من LinearHashTable فارغ وأي تسلسل عدده $ m$ من عمليات $ \mathtt{add(x)}$ و $ \mathtt{remove(x)}$ ينتج عنهما زمن كلي قدره $ O(m)$ مُنفَقًا خلال جميع استدعاءات $ \mathtt{resize()}$.*
 
@@ -319,7 +319,7 @@ $$
 
 #### Footnotes (حواشٍ)
 
-... المواضع.5.2 لاحظ أن $ p_k$ أكبر من احتمال أن مقطعًا طوله $ k$ يبدأ عند $ \mathtt{i}$، لأن تعريف $ p_k$ لا يتضمّن اشتراط $ \ensuremath{\mathtt{t}}[\ensuremath{\mathtt{i}}-1]=\ensuremath{\mathtt{t}}[\ensuremath{\mathtt{i}}+k]=\ensuremath{\mathtt{null}}$. ... المتتالية.5.3 ولغة كثير من كتب التفاضل والتكامل، تُجتاز هذه المتتالية اختبار النسبة: يوجد عدد صحيح موجب $ k_0$ بحيث إن كان $ k\ge k_0$ فإن $ \frac{(k+1)^2c^{k+1}}{k^2c^k} < 1$. [opendatastructures.org](http://opendatastructures.org/)
+**5.2** لاحظ أن $ p_k$ أكبر من احتمال أن مقطعًا طوله $ k$ يبدأ عند $ \mathtt{i}$، لأن تعريف $ p_k$ لا يتضمّن اشتراط $ \ensuremath{\mathtt{t}}[\ensuremath{\mathtt{i}}-1]=\ensuremath{\mathtt{t}}[\ensuremath{\mathtt{i}}+k]=\ensuremath{\mathtt{null}}$. ... المتتالية. ولغة كثير من كتب التفاضل والتكامل، تُجتاز هذه المتتالية اختبار النسبة: يوجد عدد صحيح موجب $ k_0$ بحيث إن كان $ k\ge k_0$ فإن $ \frac{(k+1)^2c^{k+1}}{k^2c^k} < 1$. [opendatastructures.org](http://opendatastructures.org/)
 
 ## 5.3 Hash Codes (رموز التجزئة)
 
