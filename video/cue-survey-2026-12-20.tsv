@@ -1,0 +1,15 @@
+# Cue defects found by a survey of 155 of the 903 published films - the ones with a local
+# copy in the film cache and a caption file in static/media - run on 20 Dec 2026 after the
+# gate learned to fail both directions. Scope and bias: this is 17% of the library, weighted
+# towards the books the gates and builds touched that day; the other 748 films need fetching
+# before they can be measured. Measured with the gate's silencedetect parameters (-40dB,
+# 0.10s) on a bounded tail window, not the whole file, so the census run must redo these.
+# LATE: the caption stops short of the voice - closing narration with no caption.
+# LONG: the caption runs past the voice into the closing hold - the pre-anchoring caption.
+# columns: class, film, book, overrun_s, served
+LATE	use-the-index-luke--sql-anatomy--index-v2.mp4	use-the-index-luke	-16.880	yes
+LATE	backend-first-principles--routing--index-v2.mp4	backend-first-principles	-16.050	yes
+LATE	backend-first-principles--roadmap--index-v2-lufs1.mp4	backend-first-principles	-13.720	yes
+LATE	kinney--ai-development--plan-implement-verify-v2-lufs1.mp4	kinney	-7.470	yes
+LONG	select-star-sql--beazley--index-v2.mp4	select-star-sql	+8.750	yes
+LONG	ostep--security-intro--index.mp4	ostep	+3.180	yes

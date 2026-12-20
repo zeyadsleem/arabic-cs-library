@@ -2962,8 +2962,17 @@ def _opens_with_ordinal(text):
     return bool(word) and word.group(1).lower() in _ORDINAL_WORDS
 
 
+ISOLATES = "\u2066\u2067\u2068\u2069"
+
+
 def note_element(scene):
-    """The rendered element that carries a closing note, as HTML, or ''."""
+    """The rendered element that carries a closing note, as HTML, or ''.
+
+    The note is found in the rendered card with the directional isolates taken out of both
+    sides, because scenes.closing wraps each bracketed clause in a pair (note-paren-isolate,
+    20 Dec 2026) and the literal spec string no longer appears in the HTML once it does. The
+    search is for the element that draws the note, not for the note's exact bytes.
+    """
     try:
         import scenes
         build = getattr(scenes, "closing", None)
@@ -2971,10 +2980,19 @@ def note_element(scene):
     except Exception:
         return ""
     note = (scene.get("note") or "").strip()
-    if not note or note not in html:
+    if not note or not html:
         return ""
-    start = html.rfind("<", 0, html.index(note))
-    return html[start:html.index(note)]
+    # Found by the style the closing template draws the note with, not by the note's own
+    # bytes: scenes.closing now wraps each bracketed clause in an isolate span, so the spec
+    # string no longer appears contiguously in the HTML and a text search finds nothing -
+    # which read as "the element carries no dir=auto" and flagged every note with a
+    # parenthetical. The style is what identifies the element; the text inside it is not.
+    at = html.rfind("color:#5f646d")
+    if at < 0:
+        return ""
+    start = html.rfind("<", 0, at)
+    end = html.find(">", at)
+    return html[start:end + 1] if start >= 0 and end > start else ""
 
 
 def note_isolates_direction(scene):
