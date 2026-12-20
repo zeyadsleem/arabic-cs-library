@@ -1,7 +1,7 @@
 {
   "videos": {
     "/book/500-lines/blockcode/index/": {
-      "label": "الفيديو الأول · بلوك كود: أدوات برمجة بصرية",
+      "label": "الفيديو الأول · بلوك كود: مجموعة أدوات برمجة بصرية",
       "src": "https://archive.org/download/arabic-cs-library-videos/500-lines--blockcode--index-v2.mp4",
       "poster": "/media/500-lines/blockcode--index-poster.jpg",
       "captions": "/media/500-lines/blockcode--index.ar.vtt",
@@ -202,7 +202,7 @@
       "added": "2026-12-14"
     },
     "/book/backend-first-principles/devops/index/": {
-      "label": "الفيديو الحادي والثلاثون · ديف أوبس لمهندسي الخلفية",
+      "label": "الفيديو الحادي والثلاثون · من الكود إلى نظام يعمل",
       "src": "https://archive.org/download/arabic-cs-library-videos/backend-first-principles--devops--index-v2.mp4",
       "poster": "/media/backend-first-principles/devops--index-poster.jpg",
       "captions": "/media/backend-first-principles/devops--index.ar.vtt",
@@ -355,7 +355,7 @@
       "added": "2026-12-13"
     },
     "/book/backend-first-principles/openapi/index/": {
-      "label": "الفيديو التاسع والعشرون · عقد يفتح للجميع: توصيف الواجهة",
+      "label": "الفيديو التاسع والعشرون · OpenAPI: عقدٌ يمنح النداء البعيد توقيعًا",
       "src": "https://archive.org/download/arabic-cs-library-videos/backend-first-principles--openapi--index-v2.mp4",
       "poster": "/media/backend-first-principles/openapi--index-poster.jpg",
       "captions": "/media/backend-first-principles/openapi--index.ar.vtt",
@@ -540,7 +540,7 @@
       "added": "2026-12-13"
     },
     "/book/backend-first-principles/security/index/": {
-      "label": "الفيديو العشرون · أمن الخلفية: ما تحتاج معرفته كله",
+      "label": "الفيديو العشرون · الأمن طريقة تفكير لا قائمة تحقّق",
       "src": "https://archive.org/download/arabic-cs-library-videos/backend-first-principles--security--index-v2.mp4",
       "poster": "/media/backend-first-principles/security--index-poster.jpg",
       "captions": "/media/backend-first-principles/security--index.ar.vtt",
@@ -580,7 +580,7 @@
       "added": "2026-12-13"
     },
     "/book/backend-first-principles/testing/index/": {
-      "label": "الفيديو السابع والعشرون · الاختبار لمهندسي الخلفية",
+      "label": "الفيديو السابع والعشرون · غاية الاختبار: منع الارتداد",
       "src": "https://archive.org/download/arabic-cs-library-videos/backend-first-principles--testing--index-v2.mp4",
       "poster": "/media/backend-first-principles/testing--index-poster.jpg",
       "captions": "/media/backend-first-principles/testing--index.ar.vtt",
@@ -670,7 +670,7 @@
       "added": "2026-12-14"
     },
     "/book/better-auth/getting-started/index/": {
-      "label": "الفيديو الأول · مقدمة إلى Better Auth",
+      "label": "الفيديو الأول · مقدمة",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/better-auth--getting-started--index-v6.mp4",
       "poster": "/media/better-auth/getting-started--index-poster.jpg",
       "captions": "/media/better-auth/getting-started--index.ar.vtt",
@@ -712,7 +712,7 @@
       "appended": "2026-12-14"
     },
     "/book/cryptopals/set-1/index/": {
-      "label": "الفيديو الأول · المجموعة التأهيلية: من الست عشري إلى كسر XOR",
+      "label": "الفيديو الأول · المجموعة 1",
       "src": "https://archive.org/download/arabic-cs-library-videos/cryptopals-set-1-v2.mp4",
       "poster": "/media/cryptopals/set-1--index-poster.jpg",
       "captions": "/media/cryptopals/set-1--index.ar.vtt",
@@ -723,7 +723,7 @@
       "appended": "2026-12-14"
     },
     "/book/database-foundations/model-conceptueel-oefeningen/index/": {
-      "label": "الفيديو السادس · تمارين النموذج المفاهيمي للبيانات",
+      "label": "الفيديو السادس · نموذج البيانات المفاهيمي: تمارين",
       "src": "https://archive.org/download/arabic-cs-library-videos/database-foundations--model-conceptueel-oefeningen--index-lufs1.mp4",
       "poster": "/media/database-foundations/model-conceptueel-oefeningen--index-poster.jpg",
       "captions": "/media/database-foundations/model-conceptueel-oefeningen--index.ar.vtt",
@@ -824,7 +824,7 @@
       "added": "2026-12-13"
     },
     "/book/database-foundations/sql-groupby-having/index/": {
-      "label": "الفيديو العاشر · بندا GROUP BY و HAVING",
+      "label": "الفيديو العاشر · بنتا GROUP BY وHAVING بالتفصيل",
       "src": "https://archive.org/download/arabic-cs-library-videos/database-foundations--sql-groupby-having--index.mp4",
       "poster": "/media/database-foundations/sql-groupby-having--index-poster.jpg",
       "captions": "/media/database-foundations/sql-groupby-having--index.ar.vtt",
@@ -834,7 +834,7 @@
       "added": "2026-12-13"
     },
     "/book/database-foundations/sql-innerjoin/index/": {
-      "label": "الفيديو الرابع عشر · وصل الجداول باستخدام INNER JOIN",
+      "label": "الفيديو الرابع عشر · ربط الجداول بواسطة INNER JOIN",
       "src": "https://archive.org/download/arabic-cs-library-videos/database-foundations--sql-innerjoin--index.mp4",
       "poster": "/media/database-foundations/sql-innerjoin--index-poster.jpg",
       "captions": "/media/database-foundations/sql-innerjoin--index.ar.vtt",
@@ -884,7 +884,7 @@
       "added": "2026-12-13"
     },
     "/book/database-foundations/sql-outerjoin/index/": {
-      "label": "الفيديو الخامس عشر · وصل الجداول باستخدام OUTER JOIN",
+      "label": "الفيديو الخامس عشر · ربط الجداول بواسطة OUTER JOIN",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/database-foundations--sql-outerjoin--index-v2.mp4",
       "poster": "/media/database-foundations/sql-outerjoin--index-poster.jpg",
       "captions": "/media/database-foundations/sql-outerjoin--index.ar.vtt",
@@ -975,7 +975,7 @@
       "added": "2026-12-16"
     },
     "/book/db-performance-at-scale/ch01/index/": {
-      "label": "الفيديو الأول · حكايتان عن الأداء",
+      "label": "الفيديو الأول · طعم ما أنت مقبل عليه: حكايتان",
       "src": "https://archive.org/download/arabic-cs-library-videos/db-performance-at-scale-ch01-v2.mp4",
       "poster": "/media/db-performance-at-scale/ch01--index-poster.jpg",
       "captions": "/media/db-performance-at-scale/ch01--index.ar.vtt",
@@ -986,7 +986,7 @@
       "appended": "2026-12-14"
     },
     "/book/devops-roadmap/foundations/introduction/": {
-      "label": "الفيديو الأول · مقدّمة إلى خارطة طريق DevOps",
+      "label": "الفيديو الأول · مقدّمة",
       "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--foundations--introduction-lufs1.mp4",
       "poster": "/media/devops-roadmap/foundations--introduction-poster.jpg",
       "captions": "/media/devops-roadmap/foundations--introduction.ar.vtt",
@@ -1119,7 +1119,7 @@
       "added": "2026-12-14"
     },
     "/book/devops-roadmap/growth/cloud/": {
-      "label": "الفيديو العشرون · هندسة السحابة و FinOps",
+      "label": "الفيديو العشرون · هندسة السحابة - متقدّم",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/devops-roadmap--growth--cloud-cc-v2.mp4",
       "poster": "/media/devops-roadmap/growth--cloud-poster.jpg",
       "captions": "/media/devops-roadmap/growth--cloud.ar.vtt",
@@ -1229,7 +1229,7 @@
       "added": "2026-12-14"
     },
     "/book/devops-roadmap/projects/deployment-automation/": {
-      "label": "الفيديو الثاني عشر · أتمتة النشر بـ GitOps",
+      "label": "الفيديو الثاني عشر · مشروع حالة استخدام: أتمتة النشر المستمر بـ GitOps",
       "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--projects--deployment-automation-v2.mp4",
       "poster": "/media/devops-roadmap/projects--deployment-automation-poster.jpg",
       "captions": "/media/devops-roadmap/projects--deployment-automation.ar.vtt",
@@ -1354,7 +1354,7 @@
       "repointed": "2026-12-16"
     },
     "/book/effective-go/formatting/index/": {
-      "label": "الفيديو الثاني · التنسيق: نترك الآلة تضبط الشكل",
+      "label": "الفيديو الثاني · التنسيق",
       "src": "https://archive.org/download/arabic-cs-library-videos/effective-go--formatting--index-v2.mp4",
       "poster": "/media/effective-go/formatting--index-poster.jpg",
       "captions": "/media/effective-go/formatting--index.ar.vtt",
@@ -1364,7 +1364,7 @@
       "added": "2026-12-12"
     },
     "/book/frontend-architecture/foundations/index/": {
-      "label": "الفيديو الأول · مقدمة الكورس",
+      "label": "الفيديو الأول · مقدمة",
       "src": "https://archive.org/download/arabic-cs-library-videos/frontend-architecture--foundations--index-v2.mp4",
       "poster": "/media/frontend-architecture/foundations--index-poster.jpg",
       "captions": "/media/frontend-architecture/foundations--index.ar.vtt",
@@ -1374,7 +1374,7 @@
       "sha256": "6beb437ca471960a92d6bf1a52253bd939df0786be966f85c02d8675f35870a6"
     },
     "/book/game-programming-patterns/command/index/": {
-      "label": "الفيديو الأول · الأمر: ضبط الإدخال",
+      "label": "الفيديو الأول · الأمر",
       "src": "https://archive.org/download/arabic-cs-library-videos/game-programming-patterns-command-v2.mp4",
       "poster": "/media/game-programming-patterns/command--index-poster.jpg",
       "captions": "/media/game-programming-patterns/command--index.ar.vtt",
@@ -2206,7 +2206,7 @@
       "added": "2026-12-14"
     },
     "/book/hono/concepts/index/": {
-      "label": "الفيديو الثاني · الفلسفة: لماذا وُجد هونو",
+      "label": "الفيديو الثاني · الفلسفة",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--concepts--index-v4.mp4",
       "poster": "/media/hono/concepts--index-poster.jpg",
       "captions": "/media/hono/concepts--index.ar.vtt",
@@ -2587,7 +2587,7 @@
       "added": "2026-12-18"
     },
     "/book/how-to-write-go-code/introduction/index/": {
-      "label": "مقدمة · كيف تكتب شيفرة Go",
+      "label": "مقدمة · مقدمة",
       "src": "https://archive.org/download/arabic-cs-library-videos/how-to-write-go-code--introduction--index.mp4",
       "poster": "/media/how-to-write-go-code/introduction--index-poster.jpg",
       "captions": "/media/how-to-write-go-code/introduction--index.ar.vtt",
@@ -2960,7 +2960,7 @@
       "added": "2026-12-13"
     },
     "/book/learn-ocaml/working-environment/index/": {
-      "label": "الفيديو الأول · بيئة العمل: الأدوات وأول برنامج",
+      "label": "الفيديو الأول · بيئة العمل",
       "src": "https://archive.org/download/arabic-cs-library-videos/learn-ocaml--working-environment--index-v2.mp4",
       "poster": "/media/learn-ocaml/working-environment--index-poster.jpg",
       "captions": "/media/learn-ocaml/working-environment--index.ar.vtt",
@@ -3810,7 +3810,7 @@
       "added": "2026-12-14"
     },
     "/book/mathematics-for-cs/ch13-planar-graphs/index/": {
-      "label": "الفصل الثالث عشر · الجزء الأول · الرسوم المستوية",
+      "label": "الفصل الثالث عشر · الرسوم البيانية المستوية",
       "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch13-planar-graphs--index-v2.mp4",
       "poster": "/media/mathematics-for-cs/ch13-planar-graphs--index-poster.jpg",
       "captions": "/media/mathematics-for-cs/ch13-planar-graphs--index.ar.vtt",
@@ -3965,7 +3965,7 @@
       "added": "2026-12-12"
     },
     "/book/missing-semester/course-shell/index/": {
-      "label": "الفيديو الأول · نظرة عامة على المقرر والصدفة",
+      "label": "الفيديو الأول · نظرة عامة على المقرر + مقدمة إلى الصدفة",
       "src": "https://archive.org/download/arabic-cs-library-videos/missing-semester--course-shell--index-v2.mp4",
       "poster": "/media/missing-semester/course-shell--index-poster.jpg",
       "captions": "/media/missing-semester/course-shell--index.ar.vtt",
@@ -4066,7 +4066,7 @@
       "added": "2026-12-12"
     },
     "/book/mit-6100l/lecture-02/index/": {
-      "label": "الفيديو الثاني · السلاسل والتفرّع",
+      "label": "الفيديو الثاني · المحاضرة 2: النصوص، والإدخال/الإخراج، والتفرّع",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/mit-6100l--lecture-02--index-v3.mp4",
       "poster": "/media/mit-6100l/lecture-02--index-poster.jpg",
       "captions": "/media/mit-6100l/lecture-02--index.ar.vtt",
@@ -4086,7 +4086,7 @@
       "added": "2026-12-12"
     },
     "/book/mit-6100l/lecture-04/index/": {
-      "label": "الفيديو الرابع · الحلقات والتخمين",
+      "label": "الفيديو الرابع · المحاضرة 4",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/mit-6100l--lecture-04--index-v3.mp4",
       "poster": "/media/mit-6100l/lecture-04--index-poster.jpg",
       "captions": "/media/mit-6100l/lecture-04--index.ar.vtt",
@@ -4096,7 +4096,7 @@
       "added": "2026-12-12"
     },
     "/book/mit-6100l/lecture-05/index/": {
-      "label": "الفيديو الخامس · الفاصلة العائمة",
+      "label": "الفيديو الخامس · المحاضرة 5: الأعداد العشرية العائمة وطرق التقريب",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/mit-6100l--lecture-05--index-v3.mp4",
       "poster": "/media/mit-6100l/lecture-05--index-poster.jpg",
       "captions": "/media/mit-6100l/lecture-05--index.ar.vtt",
@@ -4116,7 +4116,7 @@
       "added": "2026-12-12"
     },
     "/book/mit-6100l/lecture-07/index/": {
-      "label": "الفيديو السابع · التفكيك والدوال",
+      "label": "الفيديو السابع · المحاضرة 7: التفكيك والتجريد والدوال",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/mit-6100l--lecture-07--index-v3.mp4",
       "poster": "/media/mit-6100l/lecture-07--index-poster.jpg",
       "captions": "/media/mit-6100l/lecture-07--index.ar.vtt",
@@ -4136,7 +4136,7 @@
       "added": "2026-12-12"
     },
     "/book/mit-6100l/lecture-09/index/": {
-      "label": "الفيديو التاسع · دوال Lambda والصفوف والقوائم",
+      "label": "الفيديو التاسع · Lists (المحاضرة 9: دوال Lambda، والصفوف (Tuples)، والقوائم)",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/mit-6100l--lecture-09--index-v3.mp4",
       "poster": "/media/mit-6100l/lecture-09--index-poster.jpg",
       "captions": "/media/mit-6100l/lecture-09--index.ar.vtt",
@@ -4146,7 +4146,7 @@
       "added": "2026-12-12"
     },
     "/book/mit-6100l/lecture-10/index/": {
-      "label": "الفيديو العاشر · المحاضرة 10: القوائم وقابلية التغيير (Mutability)",
+      "label": "الفيديو العاشر · المحاضرة 10: القوائم وقابلية التغيير",
       "src": "https://archive.org/download/arabic-cs-library-videos/mit-6100l--lecture-10--index-v2.mp4",
       "poster": "/media/mit-6100l/lecture-10--index-poster.jpg",
       "captions": "/media/mit-6100l/lecture-10--index.ar.vtt",
@@ -4156,7 +4156,7 @@
       "added": "2026-12-13"
     },
     "/book/mit-6100l/lecture-11/index/": {
-      "label": "الفيديو الحادي عشر · المحاضرة 11: الأسماء المستعارة (Aliasing) والاستنساخ (Cloning)",
+      "label": "الفيديو الحادي عشر · Cloning (المحاضرة 11",
       "src": "https://archive.org/download/arabic-cs-library-videos/mit-6100l--lecture-11--index-v2.mp4",
       "poster": "/media/mit-6100l/lecture-11--index-poster.jpg",
       "captions": "/media/mit-6100l/lecture-11--index.ar.vtt",
@@ -4166,7 +4166,7 @@
       "added": "2026-12-13"
     },
     "/book/mit-6100l/lecture-12/index/": {
-      "label": "الفيديو الثاني عشر · المحاضرة 12: فهم القوائم، والدوال ككائنات، والاختبار، وتصحيح الأخطاء",
+      "label": "الفيديو الثاني عشر · المحاضرة 12",
       "src": "https://archive.org/download/arabic-cs-library-videos/mit-6100l--lecture-12--index-v2.mp4",
       "poster": "/media/mit-6100l/lecture-12--index-poster.jpg",
       "captions": "/media/mit-6100l/lecture-12--index.ar.vtt",
@@ -4176,7 +4176,7 @@
       "added": "2026-12-13"
     },
     "/book/mit-6100l/lecture-13/index/": {
-      "label": "الفيديو الثالث عشر · المحاضرة 13: الاستثناءات (Exceptions) والتأكيدات (Assertions)",
+      "label": "الفيديو الثالث عشر · Assertions (المحاضرة 13",
       "src": "https://archive.org/download/arabic-cs-library-videos/mit-6100l--lecture-13--index-v2.mp4",
       "poster": "/media/mit-6100l/lecture-13--index-poster.jpg",
       "captions": "/media/mit-6100l/lecture-13--index.ar.vtt",
@@ -4186,7 +4186,7 @@
       "added": "2026-12-13"
     },
     "/book/mit-6100l/lecture-14/index/": {
-      "label": "الفيديو الرابع عشر · المحاضرة 14: القواميس (Dictionaries)",
+      "label": "الفيديو الرابع عشر · المحاضرة 14: القواميس",
       "src": "https://archive.org/download/arabic-cs-library-videos/mit-6100l--lecture-14--index-v2.mp4",
       "poster": "/media/mit-6100l/lecture-14--index-poster.jpg",
       "captions": "/media/mit-6100l/lecture-14--index.ar.vtt",
@@ -4196,7 +4196,7 @@
       "added": "2026-12-13"
     },
     "/book/mit-6100l/lecture-15/index/": {
-      "label": "الفيديو الخامس عشر · المحاضرة 15: الاستدعاء الذاتي (Recursion)",
+      "label": "الفيديو الخامس عشر · المحاضرة 15: الاستدعاء الذاتي",
       "src": "https://archive.org/download/arabic-cs-library-videos/mit-6100l--lecture-15--index-v2.mp4",
       "poster": "/media/mit-6100l/lecture-15--index-poster.jpg",
       "captions": "/media/mit-6100l/lecture-15--index.ar.vtt",
@@ -4226,7 +4226,7 @@
       "added": "2026-12-13"
     },
     "/book/mit-6100l/lecture-18/index/": {
-      "label": "الفيديو الثامن عشر · المحاضرة 18: المزيد من طرائق الأصناف في بايثون",
+      "label": "الفيديو الثامن عشر · المحاضرة 18: المزيد من دوال الأصناف في بايثون",
       "src": "https://archive.org/download/arabic-cs-library-videos/mit-6100l--lecture-18--index-v2.mp4",
       "poster": "/media/mit-6100l/lecture-18--index-poster.jpg",
       "captions": "/media/mit-6100l/lecture-18--index.ar.vtt",
@@ -4236,7 +4236,7 @@
       "added": "2026-12-13"
     },
     "/book/mit-6100l/lecture-19/index/": {
-      "label": "الفيديو التاسع عشر · المحاضرة 19: الوراثة (Inheritance)",
+      "label": "الفيديو التاسع عشر · المحاضرة 19: الوراثة",
       "src": "https://archive.org/download/arabic-cs-library-videos/mit-6100l--lecture-19--index-v3.mp4",
       "poster": "/media/mit-6100l/lecture-19--index-poster.jpg",
       "captions": "/media/mit-6100l/lecture-19--index.ar.vtt",
@@ -4266,7 +4266,7 @@
       "added": "2026-12-17"
     },
     "/book/mit-6100l/lecture-22/index/": {
-      "label": "الفيديو الثاني والعشرون · المحاضرة 22: الصنف O الكبير (Big Oh) والصنف ثيتا (Theta)",
+      "label": "الفيديو الثاني والعشرون · المحاضرة 22: الصنف O الكبير والصنف ثيتا",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/mit-6100l--lecture-22--index-v4.mp4",
       "poster": "/media/mit-6100l/lecture-22--index-poster.jpg",
       "captions": "/media/mit-6100l/lecture-22--index.ar.vtt",
@@ -4276,7 +4276,7 @@
       "added": "2026-12-13"
     },
     "/book/mit-6100l/lecture-23/index/": {
-      "label": "الفيديو الثالث والعشرون · المحاضرة 23: أمثلة على أصناف التعقيد (Complexity Classes)",
+      "label": "الفيديو الثالث والعشرون · المحاضرة 23: أمثلة على أصناف التعقيد",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/mit-6100l--lecture-23--index-v4.mp4",
       "poster": "/media/mit-6100l/lecture-23--index-poster.jpg",
       "captions": "/media/mit-6100l/lecture-23--index.ar.vtt",
@@ -4486,7 +4486,7 @@
       "added": "2026-12-12"
     },
     "/book/nand2tetris-1/project01/index/": {
-      "label": "الفيديو الأول · المشروع الأول: المنطق البولياني",
+      "label": "الفيديو الأول · المشروع 1: المنطق البولياني",
       "src": "https://archive.org/download/arabic-cs-library-videos/nand2tetris-1--project01--index-v2-lufs1.mp4",
       "poster": "/media/nand2tetris-1/project01--index-poster.jpg",
       "captions": "/media/nand2tetris-1/project01--index.ar.vtt",
@@ -4546,7 +4546,7 @@
       "added": "2026-12-18"
     },
     "/book/nand2tetris-2/project07/index/": {
-      "label": "الفيديو الأول · المشروع 7: الحساب على المكدس",
+      "label": "الفيديو الأول · المشروع 7: الآلة الافتراضية I: الحساب على المكدس",
       "src": "https://archive.org/download/arabic-cs-library-videos/nand2tetris-2-project07-v2.mp4",
       "poster": "/media/nand2tetris-2/project07--index-poster.jpg",
       "captions": "/media/nand2tetris-2/project07--index.ar.vtt",
@@ -4629,7 +4629,7 @@
       "appended": "2026-12-14"
     },
     "/book/ocaml-cs3110/intro/index/": {
-      "label": "الفيديو الأول · مقدّمة: برمجة أفضل بلغة OCaml",
+      "label": "الفيديو الأول · برمجة أفضل عبر OCaml",
       "src": "https://archive.org/download/arabic-cs-library-videos/ocaml-cs3110-intro-v2-lufs1.mp4",
       "poster": "/media/ocaml-cs3110/intro--index-poster.jpg",
       "captions": "/media/ocaml-cs3110/intro--index.ar.vtt",
@@ -4650,7 +4650,7 @@
       "added": "2026-12-12"
     },
     "/book/open-data-structures/1_Introduction/index/": {
-      "label": "الفيديو الأول · مقدّمة: لماذا توجد بنى البيانات",
+      "label": "الفيديو الأول · 1. مقدّمة",
       "src": "https://archive.org/download/arabic-cs-library-videos/open-data-structures--1_Introduction--index-v2.mp4",
       "poster": "/media/open-data-structures/1_Introduction--index-poster.jpg",
       "captions": "/media/open-data-structures/1_Introduction--index.ar.vtt",
@@ -5228,7 +5228,7 @@
       "duration": "3:20",
       "poster": "/media/ostep/vm-complete--index-poster.jpg",
       "captions": "/media/ostep/vm-complete--index.ar.vtt",
-      "label": "الفيديو الثالث والعشرون · نظام كامل",
+      "label": "الفيديو الثالث والعشرون · الفصل 23: أنظمة ذاكرة افتراضية كاملة",
       "added": "2026-12-14"
     },
     "/book/ostep/vm-dialogue/index/": {
@@ -5636,7 +5636,7 @@
       "added": "2026-12-12"
     },
     "/book/tanstack-router/router/index/": {
-      "label": "الفيديو الأول · مقدمة الدورة",
+      "label": "الفيديو الأول · مقدمة",
       "src": "https://archive.org/download/arabic-cs-library-videos/tanstack-router--router--index-v2.mp4",
       "poster": "/media/tanstack-router/router--index-poster.jpg",
       "captions": "/media/tanstack-router/router--index.ar.vtt",
@@ -6202,7 +6202,7 @@
       "added": "2026-12-18"
     },
     "/book/mathematics-for-cs/ch09-number-theory/sec-one-solution-for-all-water-jug-problems/": {
-      "label": "القسم ٩٫٢٫٣ · حل واحد لكل ألغاز الجرار",
+      "label": "القسم ٩٫٢٫٣ · حلّ واحد لكل مسائل جرار الماء",
       "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch09-number-theory--sec-one-solution-for-all-water-jug-problems.mp4",
       "poster": "/media/mathematics-for-cs/ch09-number-theory--sec-one-solution-for-all-water-jug-problems-poster.jpg",
       "captions": "/media/mathematics-for-cs/ch09-number-theory--sec-one-solution-for-all-water-jug-problems.ar.vtt",
@@ -6282,7 +6282,7 @@
       "added": "2026-12-19"
     },
     "/book/mathematics-for-cs/ch08-infinite-sets/sec-diagonal-argument/": {
-      "label": "القسم ٨٫١٫٤ · الحجّة القُطرية ومسألة التوقّف",
+      "label": "القسم ٨٫١٫٤ · الحجّة القُطرية",
       "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch08-infinite-sets--sec-diagonal-argument.mp4",
       "poster": "/media/mathematics-for-cs/mathematics-for-cs--ch08-infinite-sets--sec-diagonal-argument-poster.jpg",
       "captions": "/media/mathematics-for-cs/mathematics-for-cs--ch08-infinite-sets--sec-diagonal-argument.ar.vtt",

@@ -1,0 +1,257 @@
+# Row labels that do not print their page's title, read and allowed as a queue.
+#
+# A row's label is the caption under a player. The page owns the words, so a label that
+# disagrees with the page's own printed title is either a defect or an exception that
+# needs a reason written down here. Two shapes are exceptions, not defects: a label that
+# is a shorter form of the page title, and a label that drops the page's subtitle. A short
+# caption under a player is a label doing its job; a sentence is not.
+#
+# A row here is printed, counted and allowed. A disagreement NOT here fails the run, and a
+# row here whose label now matches its page is stale and also fails, so this list is a
+# queue that empties rather than an allowlist that grows.
+#
+# Written 20 Dec from a sweep of all 693 rows: 166 exceptions of these two shapes, and 107
+# labels rewritten to the page's own words (the page title verbatim where it is short
+# enough to sit under a player, its opening clause where it is a sentence). Four rows were
+# left alone because the page title is too long to read as a name; they are reported by the
+# sweep, not hidden here.
+#
+# page_key	shape	label	page_printed_title
+/book/backend-first-principles/auth/index/	page title carries a subtitle the label drops	لماذا وُجدت المصادقة	لماذا وُجدت المصادقة: من الأختام إلى كلمات المرور
+/book/backend-first-principles/benefits/index/	held: a published closing card prints this name	ما تكسبه من المبادئ الأولى	ما الذي تكسبه من تعلّم الخلفية من المبادئ الأولى
+/book/backend-first-principles/caching/index/	one is a shorter form of the other	التخزين المؤقت	ما التخزين المؤقت ولماذا يقوم عليه الأداء
+/book/backend-first-principles/caching/invalidation-and-tradeoffs/	held: a published closing card prints this name	الصلاحية والتخلّص من القديم	الإبطال والتقادم: مقايضات التخزين المؤقت
+/book/backend-first-principles/concurrency/index/	held: a published closing card prints this name	التزامن والتوازي	التزامن ليس التوازي
+/book/backend-first-principles/configuration/index/	held: a published closing card prints this name	إدارة الإعدادات بمستوى الإنتاج	ما هي الإعدادات وما ليست هي
+/book/backend-first-principles/databases/index/	held: a published closing card prints this name	قواعد البيانات	لماذا تحتاج الخلفية إلى قاعدة بيانات
+/book/backend-first-principles/databases/transactions-and-queries/	page title carries a subtitle the label drops	بيانات تجريبية واستعلامات تُكتب ببارامترات	بيانات تجريبية واستعلامات تُكتب ببارامترات، مع الترقيم والتصفية
+/book/backend-first-principles/error-handling/index/	held: a published closing card prints this name	معالجة الأخطاء وبناء أنظمة تصمد للفشل	أنواع الأخطاء التي تقابل الخلفية
+/book/backend-first-principles/graceful-shutdown/index/	held: a published closing card prints this name	الإيقاف اللطيف للخادم	ما يحدث فعلًا حين تُوقف خادمك
+/book/backend-first-principles/http/index/	held: a published closing card prints this name	فهم HTTP	ما HTTP، وكيف تطوّر، وكيف تبدو رسائله
+/book/backend-first-principles/layers/index/	page title carries a subtitle the label drops	ما يحدث داخل الخادم	ما يحدث داخل الخادم: دورة حياة الطلب
+/book/backend-first-principles/object-storage-part-2/index/	held: a published closing card prints this name	تخزين الكائنات: ما تحتاج معرفته، الجزء الثاني	الرفع متعدد الأجزاء: لماذا لا يكفي PUT واحد
+/book/backend-first-principles/object-storage/index/	held: a published closing card prints this name	تخزين الكائنات: ما تحتاج معرفته، الجزء الأول	لماذا لا يكفي قرص الخادم
+/book/backend-first-principles/observability/index/	held: a published closing card prints this name	السجلات والمراقبة وقابلية فهم النظام	السجلات والمقاييس والتتبّعات تجيب أسئلة مختلفة
+/book/backend-first-principles/real-time/index/	held: a published closing card prints this name	الخلفية في الزمن الحقيقي	التحديث في الوقت الحقيقي: لماذا لا يكفي السؤال المتكرّر
+/book/backend-first-principles/rest-design/index/	held: a published closing card prints this name	تصميم REST	تصميم الواجهة: لماذا يبدأ كل شيء من هنا
+/book/backend-first-principles/scaling-part-2/index/	held: a published closing card prints this name	توسيع الخلفية وهندسة الأداء: الجزء الثاني	لا شيء يعيش في نسخة واحدة
+/book/backend-first-principles/scaling/index/	held: a published closing card prints this name	توسيع الخلفية وهندسة الأداء: الجزء الأول	الزمن والتدفّق والنسب المئوية
+/book/backend-first-principles/search/index/	held: a published closing card prints this name	البحث النصّي الكامل باستخدام Elasticsearch	لماذا لا تكون استعلامات قاعدة البيانات بحثًا
+/book/backend-first-principles/serialization/index/	page title carries a subtitle the label drops	التسلسل وإعادة التسلسل	التسلسل وإعادة التسلسل: كيف يفهم الطرفان البيانات
+/book/backend-first-principles/task-queues/index/	held: a published closing card prints this name	طوابير المهام والأعمال الخلفية	لماذا لا ينتظر الطلب عملًا لا يخصّه
+/book/backend-first-principles/twelve-factor/index/	held: a published closing card prints this name	منهجية التطبيقات ذات الاثني عشر عاملًا	twelve-factor app: عقدٌ وقّعته خدمتك الخلفية مسبقًا
+/book/backend-first-principles/validation/client-vs-server/	held: a published closing card prints this name	تحقق الواجهة لطيف، وتحقق الخادم أمان	تحقق الواجهة للناس، وتحقق الخادم لسلامة البيانات
+/book/backend-first-principles/validation/index/	held: a published closing card prints this name	أين يقع التحقق	أين تقع عملية التحقق في مسار الطلب
+/book/backend-first-principles/webhooks/index/	held: a published closing card prints this name	الويب هوكس: حين ينادي الخادم خادمك	Webhooks: حين ينادي الخادم خادمك
+/book/crafting-interpreters/scanning/index/	one is a shorter form of the other	الفحص (التحليل المعجمي)	التحليل المعجمي
+/book/crafting-interpreters/the-lox-language/index/	page title carries a subtitle the label drops	اللغة	اللّغة Lox
+/book/crypto-101/exclusive-or/index/	one is a shorter form of the other	الأو الحصري (XOR)	Exclusive or [الأو الحصري (XOR)]
+/book/database-foundations/model-conceptueel/index/	held: a published closing card prints this name	النموذج المفاهيمي للبيانات	نموذج البيانات المفاهيمي
+/book/database-foundations/model-fysiek/index/	held: a published closing card prints this name	النموذج المادي للبيانات	نموذج البيانات الفيزيائي
+/book/database-foundations/model-logisch/index/	held: a published closing card prints this name	النموذج المنطقي للبيانات	نموذج البيانات المنطقي
+/book/database-foundations/sql-eenopveel/index/	one is a shorter form of the other	العلاقات واحد إلى متعدد	علاقات واحد إلى متعدد
+/book/database-foundations/sql-kookclub/index/	held: a published closing card prints this name	تمارين نادي الطبخ	تمارين SQL على قاعدة بيانات نادٍ للطبخ
+/book/devops-roadmap/growth/devsecops/	page title carries a subtitle the label drops	DevSecOps	DevSecOps - متقدّم
+/book/devops-roadmap/growth/platform/	page title carries a subtitle the label drops	هندسة المنصّات	هندسة المنصّات - متقدّم
+/book/devops-roadmap/interview/common-questions/	page title carries a subtitle the label drops	أسئلة المقابلات الشائعة	أسئلة المقابلات الشائعة في DevOps
+/book/devops-roadmap/projects/container-best-practices/	one is a shorter form of the other	أفضل ممارسات حاويات Docker	مشروع حالة استخدام: تطبيق أفضل ممارسات حاويات Docker
+/book/devops-roadmap/projects/hivebox/	held: a published closing card prints this name	مشروع HiveBox من البداية إلى النهاية	مشروع من البداية إلى النهاية: HiveBox
+/book/devops-roadmap/projects/kubernetes-operator/	held: a published closing card prints this name	تطوير مشغّل Kubernetes	مشروع حالة استخدام: تطوير Kubernetes Operator
+/book/devops-roadmap/projects/multi-environment-setup/	one is a shorter form of the other	إعداد متعدّد البيئات	مشروع حالة استخدام: بناء إعداد متعدّد البيئات
+/book/devops-roadmap/projects/release-automation/	one is a shorter form of the other	أتمتة إصدار المخارج	مشروع حالة استخدام: أتمتة إصدار المخارج
+/book/dive-into-systems/c0-introduction/index/	one is a shorter form of the other	مقدّمة	0. مقدّمة
+/book/go-faq/faq/index/	held: a published closing card prints this name	الأسئلة الشائعة: من النشأة إلى الواجهات	الأسئلة الشائعة عن Go
+/book/go-tour/flowcontrol/index/	held: a published closing card prints this name	تعليمات التحكم في التدفق	حلقة for
+/book/go-tour/methods/index/	held: a published closing card prints this name	الطرق والواجهات	الطرق
+/book/go-tour/moretypes/index/	held: a published closing card prints this name	مزيد من الأنواع	المؤشرات
+/book/hono/middleware-builtin/method-override/	one is a shorter form of the other	وسيط تجاوز الطريقة (Method Override)	Method Override Middleware (وسيط تجاوز الطريقة (Method Override))
+/book/hpbn/primer-on-latency-and-bandwidth/index/	one is a shorter form of the other	زمن الانتقال وعرض النطاق	مقدمة في زمن الانتقال وعرض النطاق
+/book/introtcs/lec_01_introduction/index/	page title carries a subtitle the label drops	مقدمة	مقدمة { #chapintro }
+/book/kinney/ai-development/claude-code-compaction/	one is a shorter form of the other	الضغط	Compacting [الضغط (Compaction)]
+/book/kinney/ai-development/plan-implement-verify/	held: a published closing card prints this name	خطّط ثم نفّذ ثم تحقّق	نمط الطلب: خطّط → نفّذ → تحقّق
+/book/kinney/aws/index/	held: a published closing card prints this name	النشر على AWS طبقةً طبقة	نشر تطبيقات الويب على AWS
+/book/kinney/enterprise-ui/monoliths-microfrontends-and-monorepos/	page title carries a subtitle the label drops	الأنظمة الأحادية والواجهات المصغّرة	الأنظمة الأحادية والواجهات المصغّرة والمستودعات الأحادية والمقايضات الحقيقية
+/book/kinney/self-testing-ai-agents/index/	held: a published closing card prints this name	وكلاء ذكاء اصطناعي يختبرون أنفسهم	وكلاء الذكاء الاصطناعي الذين يختبرون أنفسهم
+/book/kinney/testing/index/	held: a published closing card prints this name	مدخل إلى الاختبارات	مقدمة إلى الاختبارات
+/book/kinney/visual-studio-code/index/	page title carries a subtitle the label drops	Visual Studio Code	Visual Studio Code: محرّر الشيفرة
+/book/mathematics-for-cs/ch01-what-is-a-proof/index/	one is a shorter form of the other	الجزء الأول · ما هو البرهان؟	ما هو البرهان؟
+/book/mathematics-for-cs/ch01-what-is-a-proof/sec-axiomatic-method/	one is a shorter form of the other	الجزء الرابع · المنهج المسلَّماتي	المنهج المسلَّماتي
+/book/mathematics-for-cs/ch01-what-is-a-proof/sec-good-proofs/	one is a shorter form of the other	الجزء العاشر · البرهان الجيّد في الممارسة	البرهان الجيّد في الممارسة
+/book/mathematics-for-cs/ch01-what-is-a-proof/sec-our-axioms/	one is a shorter form of the other	الجزء الخامس · مسلَّماتنا	مسلَّماتنا
+/book/mathematics-for-cs/ch01-what-is-a-proof/sec-predicates/	one is a shorter form of the other	الجزء الثالث · المحمولات	المحمولات
+/book/mathematics-for-cs/ch01-what-is-a-proof/sec-proof-by-cases/	one is a shorter form of the other	الجزء الثامن · البرهان بالحالات	البرهان بالحالات
+/book/mathematics-for-cs/ch01-what-is-a-proof/sec-proof-by-contradiction/	one is a shorter form of the other	الجزء التاسع · البرهان بالتناقض	البرهان بالتناقض
+/book/mathematics-for-cs/ch01-what-is-a-proof/sec-propositions/	one is a shorter form of the other	الجزء الثاني · المقولات	المقولات
+/book/mathematics-for-cs/ch01-what-is-a-proof/sec-proving-iff/	held: a published closing card prints this name	الجزء السابع · إذا وفقط إذا	إثبات «إذا وفقط إذا»
+/book/mathematics-for-cs/ch01-what-is-a-proof/sec-proving-implication/	one is a shorter form of the other	الجزء السادس · إثبات الاستلزام	إثبات الاستلزام
+/book/mathematics-for-cs/ch02-well-ordering/index/	one is a shorter form of the other	الجزء الأول · مبدأ الترتيب الجيّد	مبدأ الترتيب الجيّد
+/book/mathematics-for-cs/ch03-logical-formulas/index/	one is a shorter form of the other	الجزء الأول · الصيغ المنطقية	الصيغ المنطقية
+/book/mathematics-for-cs/ch04-math-data-types/index/	one is a shorter form of the other	الجزء الأول · أنواع البيانات الرياضية	أنواع البيانات الرياضية
+/book/mathematics-for-cs/ch05-induction/index/	one is a shorter form of the other	الجزء الأول · الاستقراء: الفكرة	الاستقراء
+/book/mathematics-for-cs/ch05-induction/sec-a-clean-writeup/	one is a shorter form of the other	الجزء الأول · كتابة نظيفة للبرهان	كتابة نظيفة للبرهان
+/book/mathematics-for-cs/ch05-induction/sec-a-familiar-example/	one is a shorter form of the other	الجزء الثالث · مثال مألوف	مثال مألوف
+/book/mathematics-for-cs/ch05-induction/sec-a-faulty-induction-proof/	one is a shorter form of the other	الجزء السابع · برهان استقرائي خاطئ	برهان استقرائي خاطئ
+/book/mathematics-for-cs/ch05-induction/sec-a-more-challenging-example/	one is a shorter form of the other	الجزء السادس · مثال أعقد	مثال أعقد
+/book/mathematics-for-cs/ch05-induction/sec-a-template-for-induction-proofs/	one is a shorter form of the other	الجزء الأول · قالب براهين الاستقراء	قالب براهين الاستقراء
+/book/mathematics-for-cs/ch05-induction/sec-fibonacci-numbers/	one is a shorter form of the other	الجزء التاسع · أعداد فيبوناتشي	أعداد فيبوناتشي
+/book/mathematics-for-cs/ch05-induction/sec-making-change/	one is a shorter form of the other	الجزء الثاني · صرف النقود	صرف النقود
+/book/mathematics-for-cs/ch05-induction/sec-ordinary-induction/	one is a shorter form of the other	الجزء الثاني · الاستقراء العادي	الاستقراء العادي
+/book/mathematics-for-cs/ch05-induction/sec-products-of-primes/	one is a shorter form of the other	الجزء العاشر · حواصل ضرب الأعداد الأوّلية	حواصل ضرب الأعداد الأوّلية
+/book/mathematics-for-cs/ch05-induction/sec-strong-induction/	one is a shorter form of the other	الجزء الثاني · الاستقراء القوي	الاستقراء القوي
+/book/mathematics-for-cs/ch05-induction/sec-strong-vs-induction-vs-well-ordering/	one is a shorter form of the other	الجزء الثالث عشر · الاستقراء القويّ مقابل الاستقراء مقابل الترتيب الجيّد	الاستقراء القويّ مقابل الاستقراء مقابل الترتيب الجيّد
+/book/mathematics-for-cs/ch05-induction/sec-the-stacking-game/	one is a shorter form of the other	الجزء الثاني · لعبة الأكوام	لعبة الأكوام
+/book/mathematics-for-cs/ch06-state-machines/index/	one is a shorter form of the other	الجزء الأول · آلات الحالة	آلات الحالة
+/book/mathematics-for-cs/ch06-state-machines/sec-a-southeast-jumping-robot/	held: a published closing card prints this name	الجزء الثاني · روبوت يقفز جنوبًا وشرقًا	6.3.4 A Southeast Jumping Robot (Optional) (روبوت يقفز جنوبًا وشرقًا (اختياري))
+/book/mathematics-for-cs/ch06-state-machines/sec-applications/	one is a shorter form of the other	الجزء الثالث · تطبيقات طقس التزاوج	تطبيقات طقس التزاوج
+/book/mathematics-for-cs/ch06-state-machines/sec-derived-variables/	one is a shorter form of the other	الجزء الثاني · المتغيّرات المشتقّة	المتغيّرات المشتقّة
+/book/mathematics-for-cs/ch06-state-machines/sec-especially-the-men/	one is a shorter form of the other	الجزء الثالث · … والرجال على وجه الخصوص	… والرجال على وجه الخصوص
+/book/mathematics-for-cs/ch06-state-machines/sec-partial-correctness-and-termination/	held: a published closing card prints this name	الجزء الثاني · الصحة والانتهاء	الصحة الجزئية والانتهاء
+/book/mathematics-for-cs/ch06-state-machines/sec-statement-of-the-invariant-principle/	one is a shorter form of the other	الجزء الأول · صياغة مبدأ الثبات	صياغة مبدأ الثبات
+/book/mathematics-for-cs/ch06-state-machines/sec-states-and-transitions/	one is a shorter form of the other	الجزء الأول · الحالات والانتقالات	الحالات والانتقالات
+/book/mathematics-for-cs/ch06-state-machines/sec-the-die-hard-example/	one is a shorter form of the other	الجزء الأول · مثال Die Hard	مثال Die Hard
+/book/mathematics-for-cs/ch06-state-machines/sec-the-invariant-principle/	one is a shorter form of the other	الجزء الأول · مبدأ الثبات	مبدأ الثبات
+/book/mathematics-for-cs/ch06-state-machines/sec-the-stable-marriage-problem/	held: a published closing card prints this name	الجزء الثالث · الزواج المستقرّ	مسألة الزواج المستقرّ
+/book/mathematics-for-cs/ch06-state-machines/sec-there-is-a-marriage-day/	one is a shorter form of the other	الجزء الثالث · يوم الزواج	يوم الزواج
+/book/mathematics-for-cs/ch07-recursive-data-types/index/	one is a shorter form of the other	الجزء الأول · أنواع البيانات العودية	أنواع البيانات العودية
+/book/mathematics-for-cs/ch07-recursive-data-types/sec-arithmetic-expressions/	one is a shorter form of the other	الجزء الثاني · التعبيرات الحسابية	التعبيرات الحسابية
+/book/mathematics-for-cs/ch07-recursive-data-types/sec-avl-trees/	one is a shorter form of the other	الجزء السادس · أشجار AVL	أشجار AVL
+/book/mathematics-for-cs/ch07-recursive-data-types/sec-binary-branching/	one is a shorter form of the other	الجزء الثالث · التفريع الثنائي	التفريع الثنائي
+/book/mathematics-for-cs/ch07-recursive-data-types/sec-binary-trees/	one is a shorter form of the other	الجزء الثالث · الأشجار الثنائية	الأشجار الثنائية
+/book/mathematics-for-cs/ch07-recursive-data-types/sec-evaluation-and-substitution/	one is a shorter form of the other	الجزء الثاني · التقييم والتعويض في التعبيرات الحسابية	التقييم والتعويض في التعبيرات الحسابية
+/book/mathematics-for-cs/ch07-recursive-data-types/sec-fundamental-theorem-for-win-lose-games/	one is a shorter form of the other	الجزء الخامس · المبرهنة الأساسية لألعاب الفوز والخسارة	المبرهنة الأساسية لألعاب الفوز والخسارة
+/book/mathematics-for-cs/ch07-recursive-data-types/sec-game-strategies/	one is a shorter form of the other	الجزء الثالث · استراتيجيات اللعب	استراتيجيات اللعب
+/book/mathematics-for-cs/ch07-recursive-data-types/sec-games-as-a-recursive-data-type/	held: a published closing card prints this name	الجزء العاشر · الألعاب كبيانات عودية	الألعاب كنوع بيانات عودي
+/book/mathematics-for-cs/ch07-recursive-data-types/sec-ill-formed-function-definitions/	one is a shorter form of the other	الجزء الثاني · تعريفات دوال غير سليمة الصياغة	تعريفات دوال غير سليمة الصياغة
+/book/mathematics-for-cs/ch07-recursive-data-types/sec-insertions-into-avl-trees/	one is a shorter form of the other	الجزء الرابع · الإدراج في أشجار AVL	الإدراج في أشجار AVL
+/book/mathematics-for-cs/ch07-recursive-data-types/sec-number-labels/	one is a shorter form of the other	الجزء الرابع · العلامات العددية	العلامات العددية
+/book/mathematics-for-cs/ch07-recursive-data-types/sec-properties-of-recursive-trees/	one is a shorter form of the other	الجزء السادس عشر · خصائص الأشجار العودية	خصائص الأشجار العودية
+/book/mathematics-for-cs/ch07-recursive-data-types/sec-recursive-definitions-and-structural-induction/	one is a shorter form of the other	الجزء الأول · التعريفات العودية والاستقراء البنيوي	التعريفات العودية والاستقراء البنيوي
+/book/mathematics-for-cs/ch07-recursive-data-types/sec-recursive-functions-on-nonnegative-integers/	one is a shorter form of the other	الجزء الثاني · الدوال العودية على الأعداد الصحيحة غير السالبة	الدوال العودية على الأعداد الصحيحة غير السالبة
+/book/mathematics-for-cs/ch07-recursive-data-types/sec-search-trees/	one is a shorter form of the other	الجزء الثالث · أشجار البحث	أشجار البحث
+/book/mathematics-for-cs/ch07-recursive-data-types/sec-some-standard-recursive-functions/	one is a shorter form of the other	الجزء الثاني · بعض الدوال العودية القياسية	بعض الدوال العودية القياسية
+/book/mathematics-for-cs/ch07-recursive-data-types/sec-strings-of-matched-brackets/	one is a shorter form of the other	الجزء الثاني · سلاسل الأقواس المتوافقة	سلاسل الأقواس المتوافقة
+/book/mathematics-for-cs/ch07-recursive-data-types/sec-structural-induction/	one is a shorter form of the other	الجزء الأول · الاستقراء البنيوي	الاستقراء البنيوي
+/book/mathematics-for-cs/ch08-infinite-sets/index/	one is a shorter form of the other	الجزء الأول · المجموعات غير المنتهية	المجموعات غير المنتهية
+/book/mathematics-for-cs/ch08-infinite-sets/sec-avoiding-russells-paradox/	one is a shorter form of the other	الجزء الثالث · تجنّب مفارقة راسل	تجنّب مفارقة راسل
+/book/mathematics-for-cs/ch08-infinite-sets/sec-countable-sets/	one is a shorter form of the other	الجزء الأول · المجموعات القابلة للعدّ	المجموعات القابلة للعدّ
+/book/mathematics-for-cs/ch08-infinite-sets/sec-does-all-this-really-work/	one is a shorter form of the other	الجزء الرابع · هل يعمل كل هذا حقًّا؟	هل يعمل كل هذا حقًّا؟
+/book/mathematics-for-cs/ch08-infinite-sets/sec-infinity-is-different/	one is a shorter form of the other	الجزء الأول · اللانهاية مختلفة	اللانهاية مختلفة
+/book/mathematics-for-cs/ch08-infinite-sets/sec-logic-of-sets/	one is a shorter form of the other	الجزء الثالث · منطق المجموعات	منطق المجموعات
+/book/mathematics-for-cs/ch08-infinite-sets/sec-more-countable-and-uncountable-sets/	one is a shorter form of the other	الجزء الأول · المزيد من المجموعات القابلة للعدّ وغير القابلة للعدّ	المزيد من المجموعات القابلة للعدّ وغير القابلة للعدّ
+/book/mathematics-for-cs/ch08-infinite-sets/sec-zfc-axioms/	one is a shorter form of the other	الجزء الثالث · مسلّمات ZFC للمجموعات	مسلّمات ZFC للمجموعات
+/book/mathematics-for-cs/ch09-number-theory/index/	one is a shorter form of the other	الجزء الأول · نظرية الأعداد	نظرية الأعداد
+/book/mathematics-for-cs/ch09-number-theory/sec-breaking-turings-code-version-1/	held: a published closing card prints this name	الجزء الثاني · كسر شفرة تورنغ (الإصدار ١٫٠)	9.5.2 Breaking Turing’s Code (Version 1.0) (كسر شفرة تورنغ (الإصدار ١٫٠))
+/book/mathematics-for-cs/ch09-number-theory/sec-breaking-turings-code-version-2/	one is a shorter form of the other	كسر شفرة تورنغ (الإصدار ٢٫٠)	9.9.4 Breaking Turing’s Code (Version 2.0) (كسر شفرة تورنغ (الإصدار ٢٫٠))
+/book/mathematics-for-cs/ch09-number-theory/sec-computing-eulers-function/	one is a shorter form of the other	الجزء الثالث · حساب دالة أويلر	حساب دالة أويلر
+/book/mathematics-for-cs/ch09-number-theory/sec-decrypting-version-2/	held: a published closing card prints this name	الجزء الثالث · فكّ التشفير (الإصدار ٢٫٠)	9.9.3 Decrypting (Version 2.0) (فكّ التشفير (الإصدار ٢٫٠))
+/book/mathematics-for-cs/ch09-number-theory/sec-euclids-algorithm/	one is a shorter form of the other	الجزء الثاني · خوارزمية إقليدس	خوارزمية إقليدس
+/book/mathematics-for-cs/ch09-number-theory/sec-modular-arithmetic/	one is a shorter form of the other	الجزء الثالث · الحساب النمطي	الحساب النمطي
+/book/mathematics-for-cs/ch09-number-theory/sec-proving-unique-factorization/	one is a shorter form of the other	الجزء الثاني · برهان وحدة التحليل	برهان وحدة التحليل
+/book/mathematics-for-cs/ch09-number-theory/sec-rsa-public-key-encryption/	one is a shorter form of the other	الجزء الرابع · التشفير بالمفتاح العام RSA	التشفير بالمفتاح العام RSA
+/book/mathematics-for-cs/ch09-number-theory/sec-the-ring-zn/	one is a shorter form of the other	الجزء الثالث · حلقة الأعداد الصحيحة النمطية	حلقة الأعداد الصحيحة النمطية
+/book/mathematics-for-cs/ch09-number-theory/sec-turings-code-version-1/	one is a shorter form of the other	شفرة تورنغ (الإصدار ١٫٠)	9.5.1 Turing’s Code (Version 1.0) (شفرة تورنغ (الإصدار ١٫٠))
+/book/mathematics-for-cs/ch09-number-theory/sec-turings-code-version-2/	one is a shorter form of the other	شفرة تورنغ (الإصدار ٢٫٠)	9.8 Turing’s Code (Version 2.0) (شفرة تورنغ (الإصدار ٢٫٠))
+/book/mathematics-for-cs/ch09-number-theory/sec-what-has-sat-got-to-do-with-it/	one is a shorter form of the other	الجزء الخامس · ما علاقة SAT بهذا؟	ما علاقة SAT بهذا؟
+/book/mathematics-for-cs/ch10-directed-graphs/index/	one is a shorter form of the other	الجزء الأول · الرسوم البيانية الموجّهة والعلاقات الجزئية	الرسوم البيانية الموجّهة والعلاقات الجزئية
+/book/mathematics-for-cs/ch10-directed-graphs/sec-equivalence-relations/	one is a shorter form of the other	الجزء الثالث · علاقات التكافؤ	علاقات التكافؤ
+/book/mathematics-for-cs/ch10-directed-graphs/sec-partial-orders/	one is a shorter form of the other	الجزء الثاني · الترتيبات الجزئية	الترتيبات الجزئية
+/book/mathematics-for-cs/ch11-communication-networks/index/	one is a shorter form of the other	الجزء الأول · شبكات الاتصال	شبكات الاتصال
+/book/mathematics-for-cs/ch12-simple-graphs/index/	one is a shorter form of the other	الجزء الأول · الرسوم البيانية البسيطة	الرسوم البيانية البسيطة
+/book/mathematics-for-cs/ch12-simple-graphs/sec-coloring/	one is a shorter form of the other	الجزء الثاني · التلوين	التلوين
+/book/mathematics-for-cs/ch12-simple-graphs/sec-forests-and-trees/	one is a shorter form of the other	الجزء الثالث · الغابات والأشجار	الغابات والأشجار
+/book/mathematics-for-cs/ch14-sums-asymptotics/index/	one is a shorter form of the other	الجزء الأول · المجاميع والتقاربات	المجاميع والتقاربات
+/book/mathematics-for-cs/ch15-cardinality-rules/index/	held: a published closing card prints this name	الجزء الأول · قواعد العدّ	قواعد العددية
+/book/mathematics-for-cs/ch15-cardinality-rules/sec-combinatorial-proofs/	one is a shorter form of the other	الجزء الثالث · البراهين التوافقية	البراهين التوافقية
+/book/mathematics-for-cs/ch15-cardinality-rules/sec-sequences-with-repetitions/	one is a shorter form of the other	الجزء الثاني · المتتاليات مع التكرار	المتتاليات مع التكرار
+/book/mathematics-for-cs/ch16-generating-functions/sec-formal-power-series/	one is a shorter form of the other	الجزء السادس · متسلسلات القوى الصورية	متسلسلات القوى الصورية
+/book/mathematics-for-cs/ch16-generating-functions/sec-partial-fractions/	one is a shorter form of the other	الجزء الرابع · الكسور الجزئية	الكسور الجزئية
+/book/mathematics-for-cs/ch20-deviation/sec-estimation-by-random-sampling/	one is a shorter form of the other	الجزء الخامس · التقدير بالمعاينة العشوائية	التقدير بالمعاينة العشوائية
+/book/mathematics-for-cs/ch21-random-walks/index/	one is a shorter form of the other	الجزء الأول · المشي العشوائي	المشي العشوائي
+/book/mathematics-for-cs/ch22-recurrences/index/	one is a shorter form of the other	الجزء الأول · التعاودات	التعاودات
+/book/mathematics-for-cs/ch22-recurrences/sec-linear-recurrences/	one is a shorter form of the other	الجزء الرابع · التعاودات الخطية	التعاودات الخطية
+/book/mckinsey-ar/agents-robots-us/index/	page title carries a subtitle the label drops	الوكلاء والروبوتات ونحن	الوكلاء والروبوتات ونحن: شراكات المهارات في عصر الذكاء الاصطناعي
+/book/missing-semester/debugging-profiling/index/	held: a published closing card prints this name	تصفّي الأخطاء والقياس	تصحيح الأخطاء وتوصيف الأداء
+/book/missing-semester/development-environment/index/	page title carries a subtitle the label drops	بيئة التطوير	بيئة التطوير والأدوات
+/book/missing-semester/version-control/index/	page title carries a subtitle the label drops	التحكم في الإصدارات	التحكم في الإصدارات وGit
+/book/mit-6100l/lecture-01/index/	one is a shorter form of the other	مقدمة	المحاضرة 1: مقدمة
+/book/mit-6100l/lecture-03/index/	one is a shorter form of the other	التكرار	المحاضرة 3: التكرار
+/book/mit-6100l/lecture-04/index/	page title carries a subtitle the label drops	المحاضرة 4	المحاضرة 4: التكرارات على النصوص، والتخمين والتحقّق، والأعداد الثنائية
+/book/mit-6100l/lecture-06/index/	one is a shorter form of the other	البحث بالتنصيف	المحاضرة 6: البحث بالتنصيف
+/book/mit-6100l/lecture-08/index/	one is a shorter form of the other	الدوال ككائنات	المحاضرة 8: الدوال ككائنات
+/book/mit-6100l/lecture-11/index/	page title carries a subtitle the label drops	Cloning (المحاضرة 11	Cloning (المحاضرة 11: الأسماء المستعارة (Aliasing) والاستنساخ)
+/book/mit-6100l/lecture-12/index/	page title carries a subtitle the label drops	المحاضرة 12	المحاضرة 12: قوائم الفهم، والدوال ككائنات، والاختبار، وتصحيح الأخطاء
+/book/mit-6100l/lecture-13/index/	page title carries a subtitle the label drops	Assertions (المحاضرة 13	Assertions (المحاضرة 13: الاستثناءات (Exceptions) والتأكيدات)
+/book/mooc/part-4/1-vscode/	held: a published closing card prints this name	المحرر والمفسّر	محرر Visual Studio Code ومفسر Python وأداة التصحيح المدمجة
+/book/ostep/cpu-api/index/	one is a shorter form of the other	استراحة: واجهة برمجة العمليات	الفصل 5: استراحة: واجهة برمجة العمليات
+/book/ostep/cpu-intro/index/	one is a shorter form of the other	التجريد: العملية	الفصل 4: التجريد: العملية
+/book/ostep/cpu-mechanisms/index/	one is a shorter form of the other	الآلية: التنفيذ المباشر المحدود	الفصل 6: الآلية: التنفيذ المباشر المحدود
+/book/ostep/cpu-sched-lottery/index/	one is a shorter form of the other	الجدولة: الحصة التناسبية	الفصل 9: الجدولة: الحصة التناسبية
+/book/ostep/cpu-sched-mlfq/index/	one is a shorter form of the other	قائمة الانتظار متعددة المستويات	الفصل 8: الجدولة: قائمة الانتظار متعددة المستويات
+/book/ostep/cpu-sched-multi/index/	one is a shorter form of the other	الجدولة على معالجات متعددة، متقدّم	الفصل 10: الجدولة على معالجات متعددة، متقدّم
+/book/ostep/cpu-sched/index/	one is a shorter form of the other	الجدولة: مقدمة	الفصل 7: الجدولة: مقدمة
+/book/ostep/dialogue-concurrency/index/	one is a shorter form of the other	حوار: التزامن	الفصل 25: حوار: التزامن
+/book/ostep/dialogue-distribution/index/	one is a shorter form of the other	حوار حول الأنظمة الموزّعة	الفصل 47: حوار حول الأنظمة الموزّعة
+/book/ostep/dialogue-persistence/index/	one is a shorter form of the other	حوار حول الاستمرارية	الفصل 35: حوار حول الاستمرارية
+/book/ostep/dialogue-security/index/	one is a shorter form of the other	حوار: الأمن	الفصل 52: حوار: الأمن
+/book/ostep/dist-afs/index/	held: a published closing card prints this name	نظام ملفات أندرو (AFS)	الفصل 50: نظام ملفات أندرو
+/book/ostep/dist-dialogue/index/	one is a shorter form of the other	حوار: الأنظمة الموزّعة، خلاصة	الفصل 51: حوار: الأنظمة الموزّعة، خلاصة
+/book/ostep/dist-intro/index/	one is a shorter form of the other	الأنظمة الموزّعة	الفصل 48: الأنظمة الموزّعة
+/book/ostep/dist-nfs/index/	held: a published closing card prints this name	نظام ملفات الشبكة (NFS)	الفصل 49: نظام ملفات الشبكة
+/book/ostep/file-devices/index/	one is a shorter form of the other	أجهزة الإدخال والإخراج	الفصل 36: أجهزة الإدخال والإخراج
+/book/ostep/file-dialogue/index/	one is a shorter form of the other	حوار ختامي حول الاستمرارية	الفصل 46: حوار ختامي حول الاستمرارية
+/book/ostep/file-disks/index/	one is a shorter form of the other	محرّكات الأقراص الصلبة	الفصل 37: محرّكات الأقراص الصلبة
+/book/ostep/file-ffs/index/	one is a shorter form of the other	المحلّية ونظام الملفات السريع	الفصل 41: المحلّية ونظام الملفات السريع
+/book/ostep/file-implementation/index/	one is a shorter form of the other	تنفيذ نظم الملفات	الفصل 40: تنفيذ نظم الملفات
+/book/ostep/file-integrity/index/	one is a shorter form of the other	سلامة البيانات وحمايتها	الفصل 45: سلامة البيانات وحمايتها
+/book/ostep/file-intro/index/	one is a shorter form of the other	استراحة: الملفات والأدلّة	الفصل 39: استراحة: الملفات والأدلّة
+/book/ostep/file-journaling/index/	one is a shorter form of the other	الاتساق بعد الانهيار: FSCK والسجلّات	الفصل 42: الاتساق بعد الانهيار: FSCK والسجلّات
+/book/ostep/file-lfs/index/	one is a shorter form of the other	نظم الملفات ذات البنية السجلية	الفصل 43: نظم الملفات ذات البنية السجلية
+/book/ostep/file-raid/index/	one is a shorter form of the other	المصفوفات المتكرّرة من الأقراص الرخيصة، RAID	الفصل 38: المصفوفات المتكرّرة من الأقراص الرخيصة، RAID
+/book/ostep/file-ssd/index/	one is a shorter form of the other	أقراص الحالة الصلبة القائمة على الذاكرة الوميضية	الفصل 44: أقراص الحالة الصلبة القائمة على الذاكرة الوميضية
+/book/ostep/security-access/index/	one is a shorter form of the other	التحكّم في الوصول	الفصل 55: التحكّم في الوصول
+/book/ostep/security-authentication/index/	one is a shorter form of the other	المصادقة	الفصل 54: المصادقة
+/book/ostep/security-crypto/index/	one is a shorter form of the other	التعمية	الفصل 56: التعمية
+/book/ostep/security-distributed/index/	one is a shorter form of the other	أمن الأنظمة الموزّعة	الفصل 57: أمن الأنظمة الموزّعة
+/book/ostep/security-intro/index/	one is a shorter form of the other	مقدمة في الأمن	الفصل 53: مقدمة في الأمن
+/book/ostep/threads-api/index/	one is a shorter form of the other	استراحة: واجهة برمجة الخيوط	الفصل 27: استراحة: واجهة برمجة الخيوط
+/book/ostep/threads-bugs/index/	one is a shorter form of the other	أخطاء التزامن	الفصل 32: أخطاء التزامن الشائعة
+/book/ostep/threads-cv/index/	held: a published closing card prints this name	الانتظار بشرط	الفصل 30: المتغيّرات الشرطية
+/book/ostep/threads-dialogue/index/	one is a shorter form of the other	حوار ختامي حول التزامن	الفصل 34: حوار ختامي حول التزامن
+/book/ostep/threads-events/index/	one is a shorter form of the other	التزامن القائم على الأحداث، متقدّم	الفصل 33: التزامن القائم على الأحداث، متقدّم
+/book/ostep/threads-intro/index/	one is a shorter form of the other	التزامن: مقدمة	الفصل 26: التزامن: مقدمة
+/book/ostep/threads-locks-usage/index/	held: a published closing card prints this name	استخدام الأقفال	الفصل 29: بنى بيانات متزامنة قائمة على الأقفال
+/book/ostep/threads-locks/index/	one is a shorter form of the other	الأقفال	الفصل 28: الأقفال
+/book/ostep/threads-sema/index/	one is a shorter form of the other	الإشارات	الفصل 31: الإشارات
+/book/ostep/vm-api/index/	one is a shorter form of the other	استراحة: واجهة برمجة الذاكرة	الفصل 14: استراحة: واجهة برمجة الذاكرة
+/book/ostep/vm-beyondphys-policy/index/	one is a shorter form of the other	تجاوز الذاكرة المادية: السياسات	الفصل 22: تجاوز الذاكرة المادية: السياسات
+/book/ostep/vm-beyondphys/index/	one is a shorter form of the other	تجاوز الذاكرة المادية	الفصل 21: تجاوز الذاكرة المادية: الآليات
+/book/ostep/vm-dialogue/index/	one is a shorter form of the other	حوار: الذاكرة الافتراضية	الفصل 24: حوار: الذاكرة الافتراضية، خلاصة
+/book/ostep/vm-freespace/index/	one is a shorter form of the other	إدارة المساحة الحرة	الفصل 17: إدارة المساحة الحرة
+/book/ostep/vm-intro/index/	one is a shorter form of the other	التجريد: فضاءات العناوين	الفصل 13: التجريد: فضاءات العناوين
+/book/ostep/vm-mechanism/index/	one is a shorter form of the other	الآلية: ترجمة العناوين	الفصل 15: الآلية: ترجمة العناوين
+/book/ostep/vm-paging/index/	one is a shorter form of the other	مقدمة في الترقيم الصفحي	الفصل 18: مقدمة في الترقيم الصفحي
+/book/ostep/vm-segmentation/index/	one is a shorter form of the other	التقطيع	الفصل 16: التقطيع
+/book/ostep/vm-smalltables/index/	one is a shorter form of the other	جداول أصغر	الفصل 20: الترقيم الصفحي: جداول أصغر
+/book/ostep/vm-tlbs/index/	one is a shorter form of the other	ترجمات أسرع عبر مخازن الترجمة المؤقتة	الفصل 19: الترقيم الصفحي: ترجمات أسرع عبر مخازن الترجمة المؤقتة
+/book/sicp/c1-building-abstractions-with-procedures/1-2/	held: a published closing card prints this name	القسم 1.2	الإجراءات والعمليات التي تولّدها
+/book/sicp/c1-building-abstractions-with-procedures/1-3/	held: a published closing card prints this name	القسم 1.3	صياغة التجريدات بإجراءات عليا الرتبة
+/book/sicp/c1-building-abstractions-with-procedures/index/	one is a shorter form of the other	بناء التجريدات بالإجراءات	الفصل 1: بناء التجريدات بالإجراءات
+/book/sicp/c2-building-abstractions-with-data/2-3/	held: a published closing card prints this name	القسم 2.3	البيانات الرمزيّة
+/book/sicp/c2-building-abstractions-with-data/2-4/	held: a published closing card prints this name	القسم 2.4	تمثيلات متعدّدة للبيانات المجرّدة
+/book/sicp/c2-building-abstractions-with-data/2-5/	held: a published closing card prints this name	القسم 2.5	أنظمة ذات عمليّات عامّة
+/book/sicp/c3-modularity-objects-and-state/3-3/	held: a published closing card prints this name	القسم 3.3	النمذجة بالبيانات القابلة للتغيير
+/book/sicp/c3-modularity-objects-and-state/3-4/	held: a published closing card prints this name	القسم 3.4	التزامن: الزمن أمرٌ جوهريّ
+/book/sicp/c4-metalinguistic-abstraction/4-3/	held: a published closing card prints this name	القسم 4.3	تنويعات على Scheme — الحوسبة غير الحتميّة
+/book/sicp/c4-metalinguistic-abstraction/4-4/	held: a published closing card prints this name	القسم 4.4	البرمجة المنطقيّة
+/book/sicp/c5-computing-with-register-machines/5-3/	held: a published closing card prints this name	القسم 5.3	تخصيص التخزين وجمع القمامة
+/book/sql-mystery/walkthrough/index/	held: a published closing card prints this name	شرح تفصيلي للمبتدئين	لغز جريمة SQL: شرح تفصيلي
+/book/use-the-index-luke/sql-where-clause-functions-case-insensitive-search/index/	page title carries a subtitle the label drops	البحث غير الحسّاس لحالة الأحرف	البحث غير الحساس لحالة الأحرف باستخدام `UPPER` أو `LOWER`
+/book/use-the-index-luke/sql-where-clause-null-partial-index/index/	page title carries a subtitle the label drops	محاكاة الفهارس الجزئية	محاكاة الفهارس الجزئية في قاعدة بيانات Oracle
+/book/use-the-index-luke/sql-where-clause/index/	held: a published closing card prints this name	بند الشرط	بند WHERE
+# Four rows left as they are, by decision: rewriting them would put a Latin-only label on a
+# page in an Arabic book, or print a 99-character sentence under a player. Each needs a
+# person to choose a name.
+/book/aosabook/v1-asterisk/index/	left as it is: the page title does not fit a label	أستريسك	Asterisk
+/book/hono/api/hono/	left as it is: the page title does not fit a label	كائن التطبيق App	App - Hono
+/book/mathematics-for-cs/ch06-state-machines/sec-termination-with-well-ordered-sets/	left as it is: the page title does not fit a label	الجزء الثاني · الانتهاء بالمجموعات المرتّبة جيّدًا (اختياري)	6.3.3 Termination with Well ordered Sets (Optional)
+/book/use-the-index-luke/sql-anatomy-the-tree/index/	left as it is: the page title does not fit a label	شجرة البحث (B-Tree) تجعل الفهرس سريعًا	The Search Tree (B-Tree) Makes the Index Fast
