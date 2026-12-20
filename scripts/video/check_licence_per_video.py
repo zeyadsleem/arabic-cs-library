@@ -144,7 +144,13 @@ def card_key(text):
     its rights group in parentheses. Judging the same content is the point; the
     separator is the renderer's, not the source's.
     """
-    return credit_key(text).replace(" \u00b7 ", " ")
+    # Arabic punctuation attaches to the word before it: the registry row for go-tasker
+    # carries "Sriniously ؛ الترجمة" and the composed credit writes "Sriniously؛ الترجمة"
+    # (qc.tight_arabic_punct, 20 Dec 2026). Judged on the same content, the spacing before
+    # the punctuation is the source's, not the card's.
+    key = credit_key(text).replace(" \u00b7 ", " ")
+    key = re.sub(r"\s+([\u061b\u060c\u061f])", r"\1", key)
+    return re.sub(r"([\u061b\u060c\u061f])(?=\S)", r"\1 ", key)
 
 
 def prints_credit(required, note):
