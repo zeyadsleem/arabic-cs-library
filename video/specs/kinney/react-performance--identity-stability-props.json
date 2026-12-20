@@ -58,7 +58,7 @@
       "id": "kinney-react-performance--identity-stability-props-p03",
       "kicker": "أين تهمّ",
       "kicker_en": "Where it matters",
-      "title": "المكوّن المحفوظ والخاصية الكائنية",
+      "title": "مكوّن محفوظ وخاصية كائنية",
       "title_en": "A memoized component with object props",
       "items": [
         "الحفظ يقارن سطحًا",
