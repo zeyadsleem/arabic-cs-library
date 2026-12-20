@@ -66,6 +66,23 @@ class CheckSpec(unittest.TestCase):
         self.assertEqual(code, 0)
         self.assertIn("0 with problems", out)
 
+    def test_an_unknown_template_fails_before_the_build_can_refuse_it(self):
+        # The code card is the section template with a code field. Writing
+        # template "code" passed every other check and failed at the build, after
+        # the clips were voiced: six scenes across five specs on 20 Dec.
+        code, out = self.run_on({"id": "d/s", "scenes": [
+            {"id": "s1", "template": "code", "code": "npm test"}]})
+        self.assertEqual(code, 1)
+        self.assertIn("s1", out)
+        self.assertIn("not one the renderer knows", out)
+
+    def test_every_template_the_renderer_knows_passes(self):
+        from scripts.video import scenes
+        code, out = self.run_on({"id": "d/s", "scenes": [
+            {"id": "s1", "template": name, "title": "x"} for name in sorted(scenes.TEMPLATES)]})
+        self.assertEqual(code, 0)
+        self.assertIn("0 with problems", out)
+
     def test_an_unreadable_spec_is_a_problem_not_a_crash(self):
         out = io.StringIO()
         with redirect_stdout(out):

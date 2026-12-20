@@ -15,7 +15,7 @@
   ],
   "poster": {
     "scene": 0,
-    "at": 1.6
+    "at": 2.458
   },
   "provenance": {
     "page": "content/kinney/openclaw--installation.md",
@@ -37,10 +37,10 @@
       ],
       "narration": "لتثبيت OpenClaw طريقان. تنزّله من موقع OpenClaw في صورة تطبيق سطح مكتب لماك أو ويندوز أو لينكس، أو تشغّل أمرًا واحدًا في سطر الأوامر. وكلا الطريقين يوصلك إلى الشيء نفسه: بوابة تعمل على جهازك.",
       "reveal_at": "auto",
-      "duration": 30.0
+      "duration": 21.45
     },
     {
-      "template": "code",
+      "template": "section",
       "id": "kinney-openclaw-installation-p02",
       "kicker": "الأمر",
       "kicker_en": "The command",
@@ -50,7 +50,7 @@
       "code_caption": "التثبيت من سطر الأوامر",
       "narration": "هذا الأمر ينزّل سكربت التثبيت ويشغّله، فيثبّت البوابة وواجهة سطر الأوامر معًا. وهو الطريق الأسرع إن كنت مرتاحًا للطرفية، وأما التطبيق فهو الطريق الأوضح إن كنت تفضّل النقر.",
       "reveal_at": "auto",
-      "duration": 27.0
+      "duration": 18.8
     },
     {
       "template": "section",
@@ -66,7 +66,7 @@
       ],
       "narration": "في تطبيق سطح المكتب تسألك شاشة الإعداد أين ينبغي أن يعمل المساعد: على هذا الجهاز، أو متصلًا ببوابة OpenClaw بعيدة. ولغرض هذه الدورة نثبّته محليًا على هذا الجهاز.",
       "reveal_at": "auto",
-      "duration": 27.0
+      "duration": 17.88
     },
     {
       "template": "section",
@@ -82,7 +82,7 @@
       ],
       "narration": "اتركه يمضي، فالتثبيت يستغرق بعض الوقت. وهو لا يثبّت التطبيق وحده، بل يثبّت واجهة سطر الأوامر والوكيل العامل في الخلفية أيضًا، فيبقى OpenClaw مستمرًّا في العمل بعد إغلاقك التطبيق ما دام حاسوبك يعمل.",
       "reveal_at": "auto",
-      "duration": 30.0
+      "duration": 18.32
     },
     {
       "template": "closing",
@@ -98,7 +98,7 @@
       "note": "المصدر لا يذكر ترخيصًا",
       "narration": "في الصفحة التالية تهيئة OpenClaw.",
       "reveal_at": "auto",
-      "duration": 12
+      "duration": 7.24
     }
   ]
 }

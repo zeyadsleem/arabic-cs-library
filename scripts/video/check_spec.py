@@ -42,6 +42,7 @@ import pagemap   # noqa: E402  (after the path insert: this file is imported as
                  # scripts.video.check_spec by check_spec_against_film, where the
                  # script's own directory is not on sys.path yet)
 import qc        # noqa: E402
+import scenes    # noqa: E402  (the renderer's own template list, read not copied)
 import render    # noqa: E402
 import theme     # noqa: E402
 
@@ -57,6 +58,30 @@ DURATION_BASELINE = os.path.join("video", "duration-coverage-baseline.json")
 SPEC_ROOT = os.path.join("video", "specs")
 _PAGE_MD = re.compile(r"^content(?:-src)?/([^/]+)/([^/]+)--([^/]+)\.md$")
 _PAGE_FLAT = re.compile(r"^content(?:-src)?/([^/]+)/([^/]+)\.md$")
+
+
+def check_templates(spec):
+    """Every scene's template must be one the renderer knows.
+
+    Read from scenes.TEMPLATES rather than from a list kept here: a hand-kept copy
+    of the renderer's list is the same fault one level up, and it drifts the first
+    time a template is added or renamed. On 20 Dec six scenes across five new
+    kinney specs carried template "code" - the code card is the section template
+    with a code field - and every other check passed them, including this one
+    before it existed. The build was what refused them, after the clips had been
+    voiced and the cards rendered, which is the most expensive place to find it.
+    """
+    known = set(scenes.TEMPLATES)
+    out = []
+    for scene in spec.get("scenes", []):
+        if scene.get("html"):
+            continue
+        name = scene.get("template", "section")
+        if name not in known:
+            out.append("%s: template %r is not one the renderer knows (%s). A code card "
+                       "is the section template with a code field."
+                       % (scene.get("id", "?"), name, ", ".join(sorted(known))))
+    return out
 
 
 def _row_for_page(page):
@@ -811,6 +836,7 @@ def main(argv=None):
                 published_bidi.setdefault(path, []).append(line)
             bidi = []
         found = (list(qc.gate_text(spec)) + bidi + bilingual_defects
+                 + check_templates(spec)
                  + qc.gate_closing_distinct(spec, titles, known_failures, path, PageLabels())
                  + check_links(spec, index))
         if args.closings:

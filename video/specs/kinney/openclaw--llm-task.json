@@ -72,7 +72,7 @@
       "duration": 42.0
     },
     {
-      "template": "code",
+      "template": "section",
       "id": "kinney-openclaw-llmtask-p04",
       "kicker": "التفعيل",
       "kicker_en": "Turning it on",
@@ -85,7 +85,7 @@
       "duration": 24.0
     },
     {
-      "template": "code",
+      "template": "section",
       "id": "kinney-openclaw-llmtask-p05",
       "kicker": "السماح",
       "kicker_en": "Allowing it",
