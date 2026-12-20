@@ -119,7 +119,6 @@ mathematics-for-cs/7-5-1-game-strategies.json	content/mathematics-for-cs/ch07-re
 mathematics-for-cs/ch14-sums-asymptotics--index.json	content/mathematics-for-cs/ch14-sums-asymptotics--index.md	159.00	11	11	141.00	-18.00	2.75
 ostep/dialogue-persistence.json	content/ostep/dialogue-persistence--index.md	149.00	8	8	131.00	-18.00	2.00
 ostep/threads-bugs.json	content/ostep/threads-bugs--index.md	150.00	8	8	132.00	-18.00	2.00
-hello-algo/chapter_greedy--max_product_cutting_problem.json	content/hello-algo/chapter_greedy--max_product_cutting_problem.md	145.00	5	5	162.47	+17.47	1.25
 backend-first-principles/rest-design--pagination-and-filtering.json	content/backend-first-principles/rest-design--pagination-and-filtering.md	58.00	5	5	75.00	+17.00	1.25
 backend-first-principles/serialization--formats.json	content/backend-first-principles/serialization--formats.md	62.00	5	5	79.00	+17.00	1.25
 mathematics-for-cs/4-2-sequences.json	content/mathematics-for-cs/ch04-math-data-types--sec-sequences.md	79.00	5	5	96.00	+17.00	1.25
@@ -127,7 +126,6 @@ ostep/file-raid.json	content/ostep/file-raid--index.md	149.00	8	8	132.00	-17.00	
 ostep/threads-dialogue.json	content/ostep/threads-dialogue--index.md	148.00	8	8	131.00	-17.00	2.00
 patterns-dev/bundle-splitting.json	content/patterns-dev/vanilla--bundle-splitting.md	201.00	8	8	218.00	+17.00	2.00
 missing-semester/command-line-environment.json	content/missing-semester/command-line-environment--index.md	182.00	11	11	198.50	+16.50	2.75
-hello-algo/chapter_sorting--radix_sort.json	content/hello-algo/chapter_sorting--radix_sort.md	137.00	5	5	153.27	+16.27	1.25
 backend-first-principles/routing.json	content/backend-first-principles/routing--index.md	183.00	9	9	166.99	-16.01	2.25
 ostep/file-devices.json	content/ostep/file-devices--index.md	147.00	8	8	131.00	-16.00	2.00
 ostep/security-intro.json	content/ostep/security-intro--index.md	182.00	10	10	198.00	+16.00	2.50
@@ -135,12 +133,10 @@ backend-first-principles/databases--indexes-and-performance.json	content/backend
 ostep/dist-dialogue.json	content/ostep/dist-dialogue--index.md	114.00	7	7	129.00	+15.00	1.75
 backend-first-principles/validation--kinds.json	content/backend-first-principles/validation--kinds.md	63.00	5	5	77.00	+14.00	1.25
 mathematics-for-cs/1-2-predicates.json	content/mathematics-for-cs/ch01-what-is-a-proof--sec-predicates.md	72.00	5	5	86.00	+14.00	1.25
-hello-algo/chapter_sorting--summary.json	content/hello-algo/chapter_sorting--summary.md	160.00	5	5	146.76	-13.24	1.25
 mathematics-for-cs/4-0-overview.json	content/mathematics-for-cs/ch04-math-data-types--index.md	65.00	4	4	78.00	+13.00	1.00
 mathematics-for-cs/3-4-algebra-of-propositions.json	content/mathematics-for-cs/ch03-logical-formulas--sec-algebra-of-propositions.md	84.00	5	5	96.00	+12.00	1.25
 mathematics-for-cs/7-6-6-number-labels.json	content/mathematics-for-cs/ch07-recursive-data-types--sec-number-labels.md	84.00	5	5	96.00	+12.00	1.25
 sicp/1-3-higher-order.json	content/sicp/c1-building-abstractions-with-procedures--1-3.md	239.00	11	11	227.32	-11.68	2.75
-hello-algo/chapter_computational_complexity--time_complexity.json	content/hello-algo/chapter_computational_complexity--time_complexity.md	179.00	5	5	190.31	+11.31	1.25
 backend-first-principles/databases--schema-and-constraints.json	content/backend-first-principles/databases--schema-and-constraints.md	66.00	5	5	77.00	+11.00	1.25
 backend-first-principles/rest-design--resources-and-paths.json	content/backend-first-principles/rest-design--resources-and-paths.md	64.00	5	5	75.00	+11.00	1.25
 sicp/3-4-concurrency.json	content/sicp/c3-modularity-objects-and-state--3-4.md	276.00	12	12	265.33	-10.67	3.00
@@ -148,7 +144,6 @@ mathematics-for-cs/2-2-wop-template.json	content/mathematics-for-cs/ch02-well-or
 mathematics-for-cs/4-5-finite-cardinality.json	content/mathematics-for-cs/ch04-math-data-types--sec-finite-cardinality.md	84.00	5	5	94.00	+10.00	1.25
 mathematics-for-cs/7-6-search-trees.json	content/mathematics-for-cs/ch07-recursive-data-types--sec-search-trees.md	88.00	5	5	98.00	+10.00	1.25
 mathematics-for-cs/9-5-1-turings-code-v1.json	content/mathematics-for-cs/ch09-number-theory--sec-turings-code-version-1.md	104.00	5	5	94.00	-10.00	1.25
-hello-algo/chapter_greedy--fractional_knapsack_problem.json	content/hello-algo/chapter_greedy--fractional_knapsack_problem.md	140.00	5	5	149.67	+9.67	1.25
 select-star-sql/beazley--index.json	content/select-star-sql/beazley--index.md	197.00	6	6	206.20	+9.20	1.50
 hello-algo/chapter_divide_and_conquer--summary.json	content/hello-algo/chapter_divide_and_conquer--summary.md	122.00	5	5	131.03	+9.03	1.25
 discrete-math/secintro-intro.json	content/discrete-math/ch_intro--secintro-intro.md	227.00	9	9	236.00	+9.00	2.25
@@ -187,8 +182,6 @@ sicp/4-2-lazy-evaluation.json	content/sicp/c4-metalinguistic-abstraction--4-2.md
 hono/middleware-builtin.json	content/hono/middleware-builtin--index.md	158.00	9	9	151.38	-6.62	2.25
 use-the-index-luke/sql-where-clause-functions-over-indexing.json	content/use-the-index-luke/sql-where-clause-functions-over-indexing--index.md	111.00	8	8	104.38	-6.62	2.00
 use-the-index-luke/sql-anatomy-slow-indexes.json	content/use-the-index-luke/sql-anatomy-slow-indexes--index.md	142.00	9	9	135.45	-6.55	2.25
-hello-algo/chapter_sorting--merge_sort.json	content/hello-algo/chapter_sorting--merge_sort.md	137.00	5	5	130.68	-6.32	1.25
-hello-algo/chapter_computational_complexity--space_complexity.json	content/hello-algo/chapter_computational_complexity--space_complexity.md	128.00	5	5	134.19	+6.19	1.25
 use-the-index-luke/sql-where-clause-searching-for-ranges-like-performance-tuning.json	content/use-the-index-luke/sql-where-clause-searching-for-ranges-like-performance-tuning--index.md	144.00	8	8	137.81	-6.19	2.00
 kinney/storybook--index.json	content/kinney/storybook--index.md	163.00	11	11	156.92	-6.08	2.75
 mathematics-for-cs/ch20-deviation--sec-estimation-by-random-sampling.json	content/mathematics-for-cs/ch20-deviation--sec-estimation-by-random-sampling.md	74.00	7	7	80.05	+6.05	1.75
@@ -217,7 +210,6 @@ use-the-index-luke/sql-join-sort-merge-join.json	content/use-the-index-luke/sql-
 use-the-index-luke/sql-where-clause-functions.json	content/use-the-index-luke/sql-where-clause-functions--index.md	120.00	8	8	114.62	-5.38	2.00
 hono/helpers.json	content/hono/helpers--index.md	136.00	9	9	130.63	-5.37	2.25
 kinney/enterprise-ui--monoliths-microfrontends-and-monorepos.json	content/kinney/enterprise-ui--monoliths-microfrontends-and-monorepos.md	183.00	11	11	177.63	-5.37	2.75
-hello-algo/chapter_sorting--index.json	content/hello-algo/chapter_sorting--index.md	110.00	5	5	104.67	-5.33	1.25
 use-the-index-luke/sql-where-clause-searching-for-ranges.json	content/use-the-index-luke/sql-where-clause-searching-for-ranges--index.md	118.00	7	7	112.67	-5.33	1.75
 ocaml-cs3110/intro.json	content/ocaml-cs3110/intro--index.md	230.00	11	11	224.68	-5.32	2.75
 postgres-internals/pgsql01.json	content/postgres-internals/pgsql01--index.md	215.00	10	10	209.69	-5.31	2.50
@@ -239,11 +231,9 @@ mathematics-for-cs/7-3-2-ill-formed-definitions.json	content/mathematics-for-cs/
 mathematics-for-cs/8-2-halting-problem.json	content/mathematics-for-cs/ch08-infinite-sets--sec-the-halting-problem.md	101.00	5	5	96.00	-5.00	1.25
 mathematics-for-cs/8-4-1-large-infinities-cs.json	content/mathematics-for-cs/ch08-infinite-sets--sec-large-infinities-in-computer-science.md	87.00	5	5	92.00	+5.00	1.25
 hono/agents.json	content/hono/agents--index.md	156.00	9	9	151.01	-4.99	2.25
-hello-algo/chapter_greedy--summary.json	content/hello-algo/chapter_greedy--summary.md	128.00	5	5	132.96	+4.96	1.25
 mit-6100l/lecture-05.json	content/mit-6100l/lecture-05--index.md	166.00	10	10	161.04	-4.96	2.50
 hono/getting-started.json	content/hono/getting-started--index.md	90.00	6	6	85.11	-4.89	1.50
 kinney/python-ai--index.json	content/kinney/python-ai--index.md	115.00	11	11	110.12	-4.88	2.75
-hello-algo/chapter_greedy--max_capacity_problem.json	content/hello-algo/chapter_greedy--max_capacity_problem.md	136.00	5	5	140.87	+4.87	1.25
 use-the-index-luke/sql-testing-scalability.json	content/use-the-index-luke/sql-testing-scalability--index.md	104.00	7	7	99.14	-4.86	1.75
 devops-roadmap/interview--best-practices.json	content/devops-roadmap/interview--best-practices.md	107.00	10	10	102.23	-4.77	2.50
 sicp/3-3-mutable-data.json	content/sicp/c3-modularity-objects-and-state--3-3.md	262.00	11	11	257.25	-4.75	2.75
@@ -269,7 +259,6 @@ hono/middleware-builtin--body-limit.json	content/hono/middleware-builtin--body-l
 devops-roadmap/getting-started--index.json	content/devops-roadmap/getting-started--index.md	93.00	9	9	88.90	-4.10	2.25
 sicp/c1-building-abstractions-with-procedures--index.json	content/sicp/c1-building-abstractions-with-procedures--index.md	313.00	11	11	317.10	+4.10	2.75
 devops-roadmap/projects--hivebox.json	content/devops-roadmap/projects--hivebox.md	96.00	8	8	91.91	-4.09	2.00
-hello-algo/chapter_sorting--bucket_sort.json	content/hello-algo/chapter_sorting--bucket_sort.md	148.00	5	5	143.91	-4.09	1.25
 mathematics-for-cs/ch15-cardinality-rules-3.json	content/mathematics-for-cs/ch15-cardinality-rules--sec-sequences-with-repetitions.md	128.00	8	8	123.94	-4.06	2.00
 hono/api--exception.json	content/hono/api--exception.md	27.00	4	4	22.97	-4.03	1.00
 hono/guides--helpers.json	content/hono/guides--helpers.md	36.00	4	4	31.97	-4.03	1.00
@@ -284,7 +273,6 @@ hono/middleware-builtin--etag.json	content/hono/middleware-builtin--etag.md	32.0
 devops-roadmap/growth--platform.json	content/devops-roadmap/growth--platform.md	74.00	6	6	70.06	-3.94	1.50
 hono/helpers--streaming.json	content/hono/helpers--streaming.md	39.00	4	4	35.08	-3.92	1.00
 devops-roadmap/interview--common-questions.json	content/devops-roadmap/interview--common-questions.md	89.00	8	8	85.09	-3.91	2.00
-hello-algo/chapter_sorting--counting_sort.json	content/hello-algo/chapter_sorting--counting_sort.md	133.00	5	5	129.09	-3.91	1.25
 hono/middleware-builtin--context-storage.json	content/hono/middleware-builtin--context-storage.md	29.00	4	4	25.13	-3.87	1.00
 hono/concepts--middleware.json	content/hono/concepts--middleware.md	39.00	4	4	35.15	-3.85	1.00
 hono/concepts--web-standard.json	content/hono/concepts--web-standard.md	32.00	4	4	28.15	-3.85	1.00
@@ -318,10 +306,8 @@ hono/middleware-builtin--timeout.json	content/hono/middleware-builtin--timeout.m
 mathematics-for-cs/7-6-1-binary-branching.json	content/mathematics-for-cs/ch07-recursive-data-types--sec-binary-branching.md	97.00	5	5	94.00	-3.00	1.25
 mathematics-for-cs/7-6-2-binary-trees.json	content/mathematics-for-cs/ch07-recursive-data-types--sec-binary-trees.md	93.00	5	5	96.00	+3.00	1.25
 mathematics-for-cs/7-6-7-avl-insertions.json	content/mathematics-for-cs/ch07-recursive-data-types--sec-insertions-into-avl-trees.md	93.00	5	5	96.00	+3.00	1.25
-hello-algo/chapter_computational_complexity--summary.json	content/hello-algo/chapter_computational_complexity--summary.md	112.00	5	5	109.07	-2.93	1.25
 hono/guides--faq.json	content/hono/guides--faq.md	25.00	3	3	22.24	-2.76	1.00
 kinney/visual-studio-code--built-in-problem-matchers.json	content/kinney/visual-studio-code--built-in-problem-matchers.md	80.00	8	8	77.39	-2.61	2.00
-hello-algo/chapter_sorting--selection_sort.json	content/hello-algo/chapter_sorting--selection_sort.md	132.00	5	5	134.58	+2.58	1.25
 devops-roadmap/projects--deployment-automation.json	content/devops-roadmap/projects--deployment-automation.md	61.00	6	6	58.56	-2.44	1.50
 mathematics-for-cs/5-2-3-products-of-primes.json	content/mathematics-for-cs/ch05-induction--sec-products-of-primes.md	94.00	5	5	96.00	+2.00	1.25
 mathematics-for-cs/5-2-4-making-change.json	content/mathematics-for-cs/ch05-induction--sec-making-change.md	94.00	5	5	96.00	+2.00	1.25
@@ -329,6 +315,4 @@ mathematics-for-cs/6-4-2-marriage-day.json	content/mathematics-for-cs/ch06-state
 mathematics-for-cs/7-4-1-evaluation-and-substitution.json	content/mathematics-for-cs/ch07-recursive-data-types--sec-evaluation-and-substitution.md	98.00	5	5	96.00	-2.00	1.25
 mathematics-for-cs/8-1-5-more-countable.json	content/mathematics-for-cs/ch08-infinite-sets--sec-more-countable-and-uncountable-sets.md	96.00	5	5	94.00	-2.00	1.25
 mathematics-for-cs/8-3-3-avoiding-russell.json	content/mathematics-for-cs/ch08-infinite-sets--sec-avoiding-russells-paradox.md	98.00	5	5	96.00	-2.00	1.25
-hello-algo/chapter_sorting--heap_sort.json	content/hello-algo/chapter_sorting--heap_sort.md	138.00	5	5	139.67	+1.67	1.25
 mathematics-for-cs/ch21-random-walks--index.json	content/mathematics-for-cs/ch21-random-walks--index.md	74.00	6	6	75.61	+1.61	1.50
-hello-algo/chapter_greedy--index.json	content/hello-algo/chapter_greedy--index.md	100.00	5	5	101.27	+1.27	1.25
