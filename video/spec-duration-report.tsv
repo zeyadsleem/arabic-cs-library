@@ -171,6 +171,7 @@ ostep/intro.json	content/ostep/intro--index.md	148.00	8	8	157.12	+9.12	2.00
 discrete-math/secintro-intro.json	content/discrete-math/ch_intro--secintro-intro.md	227.00	9	9	236.00	+9.00	2.25
 ostep/file-disks.json	content/ostep/file-disks--index.md	141.00	8	8	132.00	-9.00	2.00
 hono/getting-started--basic.json	content/hono/getting-started--basic.md	281.00	9	9	272.27	-8.73	2.25
+devops-roadmap/foundations--introduction.json	content/devops-roadmap/foundations--introduction.md	260.00	7	7	251.50	-8.50	1.75
 mathematics-for-cs/1-1-propositions.json	content/mathematics-for-cs/ch01-what-is-a-proof--sec-propositions.md	84.00	6	6	92.25	+8.25	1.50
 backend-first-principles/databases--data-modeling.json	content/backend-first-principles/databases--data-modeling.md	82.00	6	6	90.00	+8.00	1.50
 mathematics-for-cs/3-2-logic-in-programs.json	content/mathematics-for-cs/ch03-logical-formulas--sec-propositional-logic-in-programs.md	92.00	5	5	100.00	+8.00	1.25
