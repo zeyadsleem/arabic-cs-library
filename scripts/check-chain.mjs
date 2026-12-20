@@ -27,18 +27,32 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..')
 const args = process.argv.slice(2);
 let chain = 'npm run --silent content';
 let logPath = null;
+let status = 0;
 for (let i = 0; i < args.length; i += 1) {
   if (args[i] === '--chain') chain = args[++i];
   else if (args[i] === '--log') logPath = path.resolve(args[++i]);
+  // The exit code of the chain that wrote the log. A log carries the text of a run, not
+  // its verdict, so a captured log has to be told the status it belongs to - otherwise
+  // this summary would read a failed chain as a pass and say so with confidence.
+  else if (args[i] === '--status') status = Number(args[++i]);
   else {
     console.error(`unknown option ${args[i]}`);
     process.exit(2);
   }
 }
+if (Number.isNaN(status)) {
+  console.error('--status needs a number');
+  process.exit(2);
+}
 
 let out = '';
-let status = 0;
 if (logPath) {
+  if (!fs.existsSync(logPath)) {
+    // No log is not a green chain: the chain never ran, so nothing here is judged.
+    console.log('');
+    console.log('chain: NO LOG - nothing was captured at ' + logPath + ', so this says nothing about the tree');
+    process.exit(3);
+  }
   out = fs.readFileSync(logPath, 'utf8');
 } else {
   const run = spawnSync(chain, { cwd: root, shell: true, encoding: 'utf8', maxBuffer: 512 * 1024 * 1024 });
