@@ -88,7 +88,7 @@
    "title_px": 88,
    "byline": "القسم التالي · مراقبة الأداء في الإنتاج",
    "url": "/book/kinney/react-performance/production-performance-monitoring/",
-   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "note": "React Performance — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "للمراقبة في الإنتاج بعد أن تُفرض الميزانية، انتقل إلى مراقبة الأداء في الإنتاج.",
    "reveal_at": "auto",
    "duration": 8.2

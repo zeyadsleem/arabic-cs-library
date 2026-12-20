@@ -83,7 +83,11 @@ introtcs		count only	3 pages: chapter outlines and a fragment; pages not yet lis
 crafting-interpreters		count only	1 page: the errata page; page not yet listed	crafting-interpreters author
 discrete-math		count only	6 pages; classes not yet listed	discrete-math author
 patterns-dev		count only	1 page; class not yet listed	patterns-dev author
-mathematics-for-cs		count only	8 pages; classes not yet listed	mathematics-for-cs author
+mathematics-for-cs	content/mathematics-for-cs/ch10-directed-graphs--sec-references.md	bibliography	a references list, not a lesson	mathematics-for-cs author
+mathematics-for-cs	content/mathematics-for-cs/ch12-simple-graphs--sec-references.md	bibliography	a references list, not a lesson	mathematics-for-cs author
+mathematics-for-cs	content/mathematics-for-cs/ch15-cardinality-rules--sec-references.md	bibliography	a references list, not a lesson	mathematics-for-cs author
+mathematics-for-cs	content/mathematics-for-cs/ch16-generating-functions--sec-references.md	bibliography	a references list, not a lesson	mathematics-for-cs author
+mathematics-for-cs	content/mathematics-for-cs/ch17-events-probability--sec-references.md	bibliography	a references list, not a lesson	mathematics-for-cs author
 devops-roadmap	content/devops-roadmap/foundations--index.md	contents index	foundations--index: foundations part landing: its body is the list of what the part covers	spec author (devops-roadmap)
 devops-roadmap	content/devops-roadmap/general--index.md	contents index	general--index: general part landing: its body is the list of what the part covers	spec author (devops-roadmap)
 devops-roadmap	content/devops-roadmap/getting-started--detailed-index.md	contents index	getting-started--detailed-index: a detailed roadmap index made only of links to sections	spec author (devops-roadmap)
@@ -109,3 +113,4 @@ sicp	content/sicp/c6-backmatter--bayanta-nashr.md	colophon	publication credits, 
 sicp	content/sicp/c6-backmatter--index.md	bibliography	the references list, not a lesson	sicp author
 sicp	content/sicp/c6-backmatter--lista-ashkal.md	index of figures	bare figure numbers under chapter headings, 9 Arabic words, no argument	sicp author
 sicp	content/sicp/c6-backmatter--lista-tamrin.md	index of exercises	bare exercise numbers under chapter headings, 9 Arabic words, no argument	sicp author
+frontend-architecture	content/frontend-architecture/wrapping-up--index.md	bibliography	a resources list of books and articles, not a lesson	frontend-architecture author

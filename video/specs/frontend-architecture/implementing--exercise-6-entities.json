@@ -1,0 +1,99 @@
+{
+ "id": "frontend-architecture/implementing--exercise-6-entities",
+ "book": "frontend-architecture",
+ "title": "Exercise 6: Entities (التمرين 6: الكيانات)",
+ "head_left": "Frontend Architecture (معمارية الواجهات الأمامية)",
+ "head_right": "Implementing · Lesson 34 (التنفيذ · الدرس الرابع والثلاثون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/frontend-architecture/implementing--exercise-6-entities.md",
+  "narration_source": "Written from that page's own Arabic transcript; every card line is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "fea-implementing--exercise-6-entities-p01",
+   "kicker": "المطلوب",
+   "kicker_en": "The task",
+   "title": "ثلاث خطوات",
+   "title_en": "Three steps",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "دالة جلب لنقطة المراجعات",
+    "ودالة نموذج للتقييمات",
+    "وعرضها في الواجهة"
+   ],
+   "narration": "المطلوب ثلاث خطوات: أن تنشئ دالة الجلب لجلب البيانات من نقطة نهاية المراجعات، وأن تنشئ دالة نموذج تجلب البيانات من نقاط النهاية اللازمة وتعيد كيان التقييمات، وأن تستخدم دالة النموذج لعرض البيانات في الواجهة. فالتمرين يمشي على المسار كاملًا.",
+   "reveal_at": "auto",
+   "duration": 12.0
+  },
+  {
+   "template": "section",
+   "id": "fea-implementing--exercise-6-entities-p02",
+   "kicker": "الكيان",
+   "kicker_en": "The entity",
+   "title": "نوع التقييمات",
+   "title_en": "The type",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "نوع TypeScript للتقييمات",
+    "والتقييم وعدد المراجعات",
+    "وقائمة المراجعات"
+   ],
+   "narration": "الصفحة تعرض نوع كيان التقييمات بلغة TypeScript: التقييم وعدد التقييمات وقائمة المراجعات. فالنوع هو العقد الذي تلتزم به دالة النموذج. ومن كتب النوع أولًا عرف ما يجب أن تجمعه الدالة قبل أن يكتبها. وهذا ترتيب مقصود.",
+   "reveal_at": "auto",
+   "duration": 12.0
+  },
+  {
+   "template": "section",
+   "id": "fea-implementing--exercise-6-entities-p03",
+   "kicker": "الموضعان",
+   "kicker_en": "Two places",
+   "title": "أين تظهر",
+   "title_en": "Where it shows",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "ملخّص صغير في الأعلى",
+    "وتفصيل كامل في الأسفل",
+    "فبيانات واحدة لموضعين"
+   ],
+   "narration": "في وحدة المطعم يظهر كيان التقييمات في موضعين: في الأعلى حيث نرى ملخّصًا صغيرًا، وفي الأسفل حيث نرى المعلومات الأكمل عن كل التقييمات والمراجعات. فالبيانات واحدة والعرض مختلف. وهذا سبب إضافي لوجود نموذج يجمعها مرة واحدة بدل استدعاء الواجهة في كل موضع.",
+   "reveal_at": "auto",
+   "duration": 12.0
+  },
+  {
+   "template": "closing",
+   "id": "fea-implementing--exercise-6-entities-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التمرين 6: الحل",
+   "title_en": "Exercise 6: Solution",
+   "title_px": 88,
+   "byline": "الدرس التالي · التمرين 6: الحل",
+   "url": "/book/frontend-architecture/implementing/exercise-6-solution",
+   "note": "أساسيات معمارية الواجهات الأمامية — ماكسي فيريرا، المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+   "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن التمرين 6: الحل.",
+   "reveal_at": "auto",
+   "duration": 7
+  }
+ ]
+}

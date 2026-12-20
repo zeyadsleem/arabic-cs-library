@@ -1,0 +1,99 @@
+{
+ "id": "frontend-architecture/implementing--exercise-5-solution",
+ "book": "frontend-architecture",
+ "title": "Exercise 5: Solution (التمرين 5: الحل)",
+ "head_left": "Frontend Architecture (معمارية الواجهات الأمامية)",
+ "head_right": "Implementing · Lesson 32 (التنفيذ · الدرس الثاني والثلاثون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/frontend-architecture/implementing--exercise-5-solution.md",
+  "narration_source": "Written from that page's own Arabic transcript; every card line is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "fea-implementing--exercise-5-solution-p01",
+   "kicker": "الشكل",
+   "kicker_en": "The shape",
+   "title": "الشجرة نفسها",
+   "title_en": "The same tree",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "مشترك وشاشات وميزات",
+    "ثم مكونات المطعم",
+    "بأسماء واضحة"
+   ],
+   "narration": "الحل يعرض شجرة وحدة المطعم: مشترك وشاشات وميزات ومكونات، ثم تحت المكونات ترويسة المطعم ومعلوماته وشريط البحث وخيارات المطعم وفئات القائمة والعروض وملخّص التقييم. فالشكل هو نفسه الذي في المثال. والفرق في الأسماء والتفصيل.",
+   "reveal_at": "auto",
+   "duration": 12.0
+  },
+  {
+   "template": "section",
+   "id": "fea-implementing--exercise-5-solution-p02",
+   "kicker": "التسمية",
+   "kicker_en": "Naming",
+   "title": "اسم يشرح نفسه",
+   "title_en": "Self-describing",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "الاسم يقول ما يفعل",
+    "لا كيف ينفّذ",
+    "فتقرأ الشجرة بلا شرح"
+   ],
+   "narration": "الأسماء في الحل تصف ما يفعله المكوّن لا كيف ينفّذه: شريط بحث في القائمة، وملخّص تقييم، وعارض أصناف مميّزة. فالقاعدة أن يُقرأ المخطط بلا شرح إضافي. وهذا ما يجعل الشجرة وثيقة تصميم لا قائمة ملفات.",
+   "reveal_at": "auto",
+   "duration": 12.0
+  },
+  {
+   "template": "section",
+   "id": "fea-implementing--exercise-5-solution-p03",
+   "kicker": "الدرس",
+   "kicker_en": "The lesson",
+   "title": "ما يتعلّمه المتمرّن",
+   "title_en": "What it teaches",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "التقسيم مهارة لا قاعدة",
+    "والتسمية جزء منه",
+    "والمثال يثبّت الشكل"
+   ],
+   "narration": "الدرس أن التقسيم مهارة تُبنى بالمقارنة لا بقاعدة تُحفظ: ترى تقسيمًا آخر فتعرف أين أخطأت. والتسمية جزء من المهارة لا خطوة بعدها. فمن أتقن الاثنين استطاع أن ينقل التقسيم إلى أي وحدة أخرى في المشروع.",
+   "reveal_at": "auto",
+   "duration": 12.0
+  },
+  {
+   "template": "closing",
+   "id": "fea-implementing--exercise-5-solution-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تنفيذ الكيانات",
+   "title_en": "Implementing Entities",
+   "title_px": 88,
+   "byline": "الدرس التالي · تنفيذ الكيانات",
+   "url": "/book/frontend-architecture/implementing/implementing-entities",
+   "note": "أساسيات معمارية الواجهات الأمامية — ماكسي فيريرا، المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+   "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن تنفيذ الكيانات.",
+   "reveal_at": "auto",
+   "duration": 7
+  }
+ ]
+}

@@ -91,7 +91,7 @@
    "title_px": 88,
    "byline": "القسم التالي · Suspense لجلب البيانات",
    "url": "/book/kinney/react-performance/suspense-for-data-fetching/",
-   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "note": "React Performance — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "للتعمّق في جلب البيانات بهذا الأسلوب، انتقل إلى Suspense لجلب البيانات.",
    "reveal_at": "auto",
    "duration": 7.3

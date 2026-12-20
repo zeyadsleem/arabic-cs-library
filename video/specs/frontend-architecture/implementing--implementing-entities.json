@@ -1,0 +1,99 @@
+{
+ "id": "frontend-architecture/implementing--implementing-entities",
+ "book": "frontend-architecture",
+ "title": "Implementing Entities (تنفيذ الكيانات)",
+ "head_left": "Frontend Architecture (معمارية الواجهات الأمامية)",
+ "head_right": "Implementing · Lesson 33 (التنفيذ · الدرس الثالث والثلاثون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/frontend-architecture/implementing--implementing-entities.md",
+  "narration_source": "Written from that page's own Arabic transcript; every card line is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "fea-implementing--implementing-entities-p01",
+   "kicker": "ما الكيانات",
+   "kicker_en": "The entities",
+   "title": "وحدات المجال",
+   "title_en": "Domain units",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "المطاعم والعملاء وسلال الشراء",
+    "وأصناف القائمة",
+    "تظهر في النظام كله"
+   ],
+   "narration": "الكيانات هي الوحدات البنائية الرئيسية للمجال. وفي مجال تطبيقنا تشمل المطاعم والعملاء وسلال الشراء وأصناف القائمة. ولأنها جوهرية في المجال كله فهي تظهر في النظام كله، لا في واجهة المستخدم فقط، بل في قواعد البيانات ونقاط نهاية واجهة البرمجة. فتنفيذها قرار يمسّ كل الطبقات.",
+   "reveal_at": "auto",
+   "duration": 12.0
+  },
+  {
+   "template": "section",
+   "id": "fea-implementing--implementing-entities-p02",
+   "kicker": "الواجهة",
+   "kicker_en": "The API",
+   "title": "نقطة نهاية ودالة جلب",
+   "title_en": "Endpoint and fetch",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "نقطة نهاية تأخذ معرّفًا",
+    "وتعيد بيانات المطعم",
+    "ودالة جلب تعيد JSON"
+   ],
+   "narration": "لدينا مثال لواجهة البرمجة الأساسية: نقطة نهاية كنا نستخدمها لجلب معلومات عن مطعم معيّن، تأخذ معرّفًا وتعطينا مجموعة بيانات عن المطعم. ويمكننا استدعاؤها من تطبيقنا بدالة جلب بسيطة تمرّر المعرّف ثم تعيد JSON. فالشكل الأولي للتنفيذ مباشر.",
+   "reveal_at": "auto",
+   "duration": 12.0
+  },
+  {
+   "template": "section",
+   "id": "fea-implementing--implementing-entities-p03",
+   "kicker": "الانتقال",
+   "kicker_en": "The step",
+   "title": "من الجلب إلى النموذج",
+   "title_en": "To a model",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "الجلب المباشر مقبول",
+    "لكن الكيان يحتاج نموذجًا",
+    "يجمع من نقاط عدة"
+   ],
+   "narration": "من الشائع جدًّا أن نستخدم دوال الجلب هذه مباشرة في تطبيقنا وفي مكوناتنا، وهذا لا بأس به إطلاقًا. لكن الكيان الذي يجمع بيانات من أكثر من نقطة نهاية يحتاج نموذجًا يجمّعها ويعيدها في شكل واحد. فالنموذج هو ما يفصل المجال عن تفاصيل الواجهة.",
+   "reveal_at": "auto",
+   "duration": 12.0
+  },
+  {
+   "template": "closing",
+   "id": "fea-implementing--implementing-entities-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التمرين 6: الكيانات",
+   "title_en": "Exercise 6: Entities",
+   "title_px": 88,
+   "byline": "الدرس التالي · التمرين 6: الكيانات",
+   "url": "/book/frontend-architecture/implementing/exercise-6-entities",
+   "note": "أساسيات معمارية الواجهات الأمامية — ماكسي فيريرا، المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+   "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن التمرين 6: الكيانات.",
+   "reveal_at": "auto",
+   "duration": 7
+  }
+ ]
+}

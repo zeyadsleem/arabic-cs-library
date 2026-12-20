@@ -1,0 +1,155 @@
+{
+ "id": "database-foundations/sql-select",
+ "book": "database-foundations",
+ "title": "The SELECT clause in detail (بند SELECT بالتفصيل)",
+ "head_left": "Database Foundations (أسس قواعد البيانات)",
+ "head_right": "Chapter 8 · The SELECT clause in detail (الفصل الثامن: بند SELECT بالتفصيل)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/database-foundations/sql-select--index.md",
+  "narration_source": "Written from that page's own Arabic text; every card line is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "dbf-sql-select-p01",
+   "eyebrow": "Database Foundations",
+   "eyebrow_en": "",
+   "title": "بند SELECT بالتفصيل",
+   "title_en": "The SELECT clause in detail",
+   "title_px": 92,
+   "byline": "الفصل الثامن",
+   "lede": "ما يفعله بند SELECT: الأعمدة التي تُختار، والأسماء البديلة، والقيم المحسوبة، والفرق بين الأعمدة والصفوف.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "بند واحد"
+    },
+    {
+     "value": "4",
+     "label": "أوضاع"
+    },
+    {
+     "value": "1",
+     "label": "ترتيب مقروء"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 28.0,
+   "narration": "بند SELECT هو أول ما يُكتب في الاستعلام، وهو الذي يحدّد ما تعرضه النتيجة. فالفصل يعرض أوضاعه: اختيار أعمدة بعينها، أو كل الأعمدة، وإعطاء أسماء بديلة، وحساب قيم جديدة داخل النتيجة."
+  },
+  {
+   "template": "section",
+   "id": "dbf-sql-select-p02",
+   "kicker": "الاختيار",
+   "kicker_en": "Choosing",
+   "title": "أعمدة بعينها",
+   "title_en": "Named columns",
+   "title_px": 92,
+   "items": [
+    "اكتب أسماء الأعمدة",
+    "مفصولة بفواصل",
+    "بالترتيب الذي تريده"
+   ],
+   "reveal_at": "auto",
+   "duration": 31.0,
+   "narration": "أبسط صورة للبند أن تسمّي الأعمدة التي تريدها مفصولة بفواصل. وترتيب الأعمدة في النتيجة يتبع ترتيب كتابتها لا ترتيب الجدول. فالنتيجة تُبنى كما طلبتها. وهذا يعني أن الاستعلام يصف شكل النتيجة لا شكل الجدول."
+  },
+  {
+   "template": "section",
+   "id": "dbf-sql-select-p03",
+   "kicker": "الكل",
+   "kicker_en": "All columns",
+   "title": "كل الأعمدة",
+   "title_en": "All columns",
+   "title_px": 92,
+   "items": [
+    "النجمة تعني كل الأعمدة",
+    "مريحة في التجربة",
+    "ومكلفة في الإنتاج"
+   ],
+   "reveal_at": "auto",
+   "duration": 32.0,
+   "narration": "النجمة تعني كل الأعمدة، وهي مريحة في التجربة السريعة. لكنها في الاستعلام الدائم تُنقل بيانات لا تحتاجها وتُخفي تغيّر بنية الجدول. فمن كتبها في الإنتاج دفع ثمنًا في الأداء والوضوح. والبديل أن تسمّي ما تحتاجه."
+  },
+  {
+   "template": "section",
+   "id": "dbf-sql-select-p04",
+   "kicker": "الأسماء",
+   "kicker_en": "Aliases",
+   "title": "الأسماء البديلة",
+   "title_en": "Aliases",
+   "title_px": 92,
+   "items": [
+    "اسم مؤقت للعمود",
+    "في العنوان وفي الترتيب",
+    "ولا يغيّر الجدول"
+   ],
+   "reveal_at": "auto",
+   "duration": 32.5,
+   "narration": "يمكن إعطاء العمود اسمًا بديلًا يظهر في عنوان النتيجة، ويُستخدم بعد ذلك في الترتيب أو في الحساب. والاسم البديل مؤقت: لا يغيّر الجدول نفسه. فائدته أن يجعل النتيجة مقروءة لمن لا يعرف أسماء الأعمدة الأصلية. فهو قرار عرض لا قرار بنية."
+  },
+  {
+   "template": "section",
+   "id": "dbf-sql-select-p05",
+   "kicker": "الحساب",
+   "kicker_en": "Computed",
+   "title": "قيم محسوبة",
+   "title_en": "Computed values",
+   "title_px": 92,
+   "items": [
+    "حساب من أعمدة",
+    "ودمج نصوص",
+    "وقيم ثابتة"
+   ],
+   "reveal_at": "auto",
+   "duration": 32.5,
+   "narration": "داخل البند يمكن حساب قيم جديدة من الأعمدة: جمع أو ضرب، أو دمج نصّين، أو إضافة قيمة ثابتة. فالسطر في النتيجة قد لا يقابل عمودًا في الجدول أصلًا. وهذا يوسّع ما تعرضه الاستعلامات بلا تغيير في البيانات المخزّنة."
+  },
+  {
+   "template": "section",
+   "id": "dbf-sql-select-p06",
+   "kicker": "التمييز",
+   "kicker_en": "Distinct",
+   "title": "القيم المكرّرة",
+   "title_en": "Duplicates",
+   "title_px": 92,
+   "items": [
+    "القيم المكرّرة تظهر مرارًا",
+    "ويمكن حجب تكرارها",
+    "فتحصل على قائمة قيم"
+   ],
+   "reveal_at": "auto",
+   "duration": 32.5,
+   "narration": "حين تختار عمودًا واحدًا قد تظهر القيمة نفسها مرارًا لأنها تخصّ صفوفًا مختلفة. ويمكن حجب التكرار لتحصل على قائمة القيم المختلفة. فالفرق بين السؤالين واضح: ما القيم الموجودة، وما الصفوف التي تحملها. واختيار أحدهما يغيّر معنى النتيجة."
+  },
+  {
+   "template": "closing",
+   "id": "dbf-sql-select-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "بند WHERE بالتفصيل",
+   "title_en": "The WHERE clause in detail",
+   "title_px": 84,
+   "byline": "الفصل التالي · بند WHERE بالتفصيل",
+   "url": "/book/database-foundations/sql-where/index",
+   "note": "Database Foundations — Steven Engels, Jan Van Hee and Bram Van Impe (المصدر لا يذكر ترخيصًا)",
+   "reveal_at": "auto",
+   "duration": 29.5,
+   "narration": "في الفصل التالي نضيف شرطًا: بند WHERE الذي يختار الصفوف."
+  }
+ ]
+}

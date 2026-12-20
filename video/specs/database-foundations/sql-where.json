@@ -1,0 +1,155 @@
+{
+ "id": "database-foundations/sql-where",
+ "book": "database-foundations",
+ "title": "The WHERE clause in detail (بند WHERE بالتفصيل)",
+ "head_left": "Database Foundations (أسس قواعد البيانات)",
+ "head_right": "Chapter 9 · The WHERE clause in detail (الفصل التاسع: بند WHERE بالتفصيل)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/database-foundations/sql-where--index.md",
+  "narration_source": "Written from that page's own Arabic text; every card line is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "dbf-sql-where-p01",
+   "eyebrow": "Database Foundations",
+   "eyebrow_en": "",
+   "title": "بند WHERE بالتفصيل",
+   "title_en": "The WHERE clause in detail",
+   "title_px": 92,
+   "byline": "الفصل التاسع",
+   "lede": "كيف تُصفّي الصفوف: المقارنات، والشروط المركّبة، والقيم الفارغة، وما الذي يجعل الشرط صحيحًا.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "بند"
+    },
+    {
+     "value": "3",
+     "label": "أنواع شروط"
+    },
+    {
+     "value": "1",
+     "label": "فخّ القيم الفارغة"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 23.5,
+   "narration": "بند SELECT يختار الأعمدة، أما WHERE فيختار الصفوف. فالفصل يعرض كيف يُكتب الشرط: مقارنة بقيمة، أو مجموعة شروط مركّبة بالربط والنفي، وكيف تتعامل مع القيم الفارغة."
+  },
+  {
+   "template": "section",
+   "id": "dbf-sql-where-p02",
+   "kicker": "المقارنة",
+   "kicker_en": "Comparison",
+   "title": "مقارنة بقيمة",
+   "title_en": "Comparing",
+   "title_px": 92,
+   "items": [
+    "تساوٍ وعدم تساوٍ",
+    "وأكبر وأصغر",
+    "ونصوص بين علامتين"
+   ],
+   "reveal_at": "auto",
+   "duration": 32.5,
+   "narration": "أبسط شرط مقارنة بين عمود وقيمة: تساوٍ أو عدم تساوٍ، أو أكبر وأصغر. والنصوص تُكتب بين علامتي تنصيص مفردتين. فما يظهر في النتيجة هو الصفوف التي يحقّق شرطها القيمة المنطقية صحيح. وما عداها لا يظهر ولو كان قريبًا."
+  },
+  {
+   "template": "section",
+   "id": "dbf-sql-where-p03",
+   "kicker": "المركّب",
+   "kicker_en": "Combining",
+   "title": "شروط مركّبة",
+   "title_en": "Compound conditions",
+   "title_px": 92,
+   "items": [
+    "الربط بـ AND",
+    "أو بـ OR",
+    "والنفي بـ NOT"
+   ],
+   "reveal_at": "auto",
+   "duration": 32.5,
+   "narration": "تُركَّب الشروط بـ AND و OR، ويُنفى الشرط بـ NOT. و AND يشترط تحقّق الطرفين معًا، و OR يكفي فيه أحدهما. وترتيب الربط وأقواسه يغيّران النتيجة. فمن كتب شرطًا طويلًا بلا أقواس قرأ نتيجة لا يقصدها."
+  },
+  {
+   "template": "section",
+   "id": "dbf-sql-where-p04",
+   "kicker": "النطاق",
+   "kicker_en": "Ranges",
+   "title": "نطاق وقائمة",
+   "title_en": "Ranges and lists",
+   "title_px": 92,
+   "items": [
+    "بين قيمتين",
+    "أو ضمن قائمة",
+    "أو مطابقة نمط"
+   ],
+   "reveal_at": "auto",
+   "duration": 31.5,
+   "narration": "للنطاقات والقوائم صيغ مختصرة: بين قيمتين، أو ضمن قائمة قيم، أو مطابقة نمط نصّي. وهذه الصيغ تُقرأ أسرع من سلسلة شروط مكرّرة. فالاختيار بينها مسألة وضوح قبل أن يكون مسألة أداء. والنتيجة نفسها في الحالتين."
+  },
+  {
+   "template": "section",
+   "id": "dbf-sql-where-p05",
+   "kicker": "الفارغة",
+   "kicker_en": "NULL",
+   "title": "القيم الفارغة",
+   "title_en": "NULL",
+   "title_px": 92,
+   "items": [
+    "الفارغة ليست صفرًا",
+    "ولا نصًّا خاليًا",
+    "ومقارنتها تحتاج صيغة خاصة"
+   ],
+   "reveal_at": "auto",
+   "duration": 32.5,
+   "narration": "القيمة الفارغة ليست صفرًا ولا نصًّا خاليًا، بل غياب قيمة. ولذلك لا تنجح معها المقارنة العادية، وتحتاج صيغة خاصة بها. فهذا أحد أكثر الأخطاء شيوعًا: شرط يستثني الفارغة بلا أن يقصد. فالنتيجة تبدو صحيحة وتنقصها صفوف."
+  },
+  {
+   "template": "section",
+   "id": "dbf-sql-where-p06",
+   "kicker": "الترتيب",
+   "kicker_en": "Order",
+   "title": "ترتيب الكتابة",
+   "title_en": "Writing order",
+   "title_px": 92,
+   "items": [
+    "الشرط بعد الجدول",
+    "وقبل الترتيب",
+    "والمعنى واحد"
+   ],
+   "reveal_at": "auto",
+   "duration": 30.5,
+   "narration": "يُكتب البند بعد اسم الجدول، ويأتي قبل الترتيب والتحديد. والترتيب في الكتابة لا يغيّر المعنى لكنه يجعله مقروءًا. فمن كتب البنود في مواضعها تبع قاعدة تُقرأ مرة واحدة. ومن خالفها احتاج إلى قراءة ثانية."
+  },
+  {
+   "template": "closing",
+   "id": "dbf-sql-where-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "بنتا GROUP BY و HAVING بالتفصيل",
+   "title_en": "The GROUP BY and HAVING clauses in detail",
+   "title_px": 84,
+   "byline": "الفصل التالي · بنتا GROUP BY وHAVING بالتفصيل",
+   "url": "/book/database-foundations/sql-groupby-having/index",
+   "note": "Database Foundations — Steven Engels, Jan Van Hee and Bram Van Impe (المصدر لا يذكر ترخيصًا)",
+   "reveal_at": "auto",
+   "duration": 28.0,
+   "narration": "في الفصل التالي ننتقل من تصفية الصفوف إلى تجميعها."
+  }
+ ]
+}

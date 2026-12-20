@@ -1,0 +1,138 @@
+{
+ "id": "database-foundations/sql-csv",
+ "book": "database-foundations",
+ "title": "Fetching information from a data file via SQL (جلب المعلومات من ملف بيانات)",
+ "head_left": "Database Foundations (أسس قواعد البيانات)",
+ "head_right": "Chapter 7 · Fetching information from a data file via SQL (الفصل السابع: جلب المعلومات من ملف بيانات)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/database-foundations/sql-csv--index.md",
+  "narration_source": "Written from that page's own Arabic text; every card line is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "dbf-sql-csv-p01",
+   "eyebrow": "Database Foundations",
+   "eyebrow_en": "",
+   "title": "جلب المعلومات من ملف بيانات",
+   "title_en": "Fetching information from a data file via SQL",
+   "title_px": 92,
+   "byline": "الفصل السابع",
+   "lede": "من أين تأتي البيانات: مجموعات بيانات جاهزة، وملفات CSV، وتنظيفها قبل أن تصلح للاستعلام.",
+   "stats": [
+    {
+     "value": "3",
+     "label": "مراحل"
+    },
+    {
+     "value": "1",
+     "label": "ملف CSV"
+    },
+    {
+     "value": "1",
+     "label": "تنظيف"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 33.0,
+   "narration": "رأينا في الفصل السابق كيفية إضافة بياناتك الخاصة إلى جدول. لكن البيانات تُجمع أحيانًا على يد آخرين وتُوجد في مواقع الويب، وعندئذ نتحدث عن مجموعات البيانات. فالفصل يعرض كيف تأخذ مجموعة جاهزة وتصلحها للاستعلام."
+  },
+  {
+   "template": "section",
+   "id": "dbf-sql-csv-p02",
+   "kicker": "المصدر",
+   "kicker_en": "The source",
+   "title": "مجموعات بيانات",
+   "title_en": "Datasets",
+   "title_px": 92,
+   "items": [
+    "بيانات جُمعت على يد آخرين",
+    "ومنشورة على مواقع",
+    "ولها تراخيص مختلفة"
+   ],
+   "reveal_at": "auto",
+   "duration": 35.0,
+   "narration": "البيانات تُجمع أحيانًا على يد أشخاص آخرين ويمكن العثور عليها في مواقع الويب، وعندئذ نتحدث عن مجموعات البيانات. وكمثال نأخذ مجموعة بيانات عن استخدام الإنترنت حسب البلد، منشورة على منصة عامة. فقبل أن تستعلم عليك أن تعرف مصدر البيانات وترخيصها."
+  },
+  {
+   "template": "section",
+   "id": "dbf-sql-csv-p03",
+   "kicker": "الصيغة",
+   "kicker_en": "The format",
+   "title": "ملفات CSV",
+   "title_en": "CSV files",
+   "title_px": 92,
+   "items": [
+    "قيم مفصولة بفواصل",
+    "سطر لكل صف",
+    "وسطر أول للأعمدة"
+   ],
+   "reveal_at": "auto",
+   "duration": 35.0,
+   "narration": "الملفات ذات القيم المفصولة بفواصل هي أكثر صيغة شيوعًا لنقل البيانات: سطر لكل صف، وسطر أول لأسماء الأعمدة. فهي بسيطة ويمكن قراءتها بأي أداة، وهذا سبب انتشارها. لكن بساطتها تعني أن كل شيء يعتمد على اصطلاح لا على بنية صارمة."
+  },
+  {
+   "template": "section",
+   "id": "dbf-sql-csv-p04",
+   "kicker": "التنظيف",
+   "kicker_en": "Cleaning",
+   "title": "تنظيف البيانات",
+   "title_en": "Data cleaning",
+   "title_px": 92,
+   "items": [
+    "أعمدة غير ضرورية",
+    "وترميز محارف",
+    "ومعلومات ناقصة"
+   ],
+   "reveal_at": "auto",
+   "duration": 35.0,
+   "narration": "قبل الاستعلام تحتاج البيانات إلى تنظيف: حذف الأعمدة غير الضرورية، والانتباه إلى ترميز المحارف، ومعالجة المعلومات الناقصة. فكل واحدة من هذه المشكلات تُفسد نتيجة الاستعلام إن لم تُعالج. فالتنظيف ليس خطوة تجميلية بل شرط لصحّة ما بعده."
+  },
+  {
+   "template": "section",
+   "id": "dbf-sql-csv-p05",
+   "kicker": "الاستيراد",
+   "kicker_en": "Import",
+   "title": "إلى الجدول",
+   "title_en": "Into the table",
+   "title_px": 92,
+   "items": [
+    "أنشئ الجدول أولًا",
+    "ثم استورد الصفوف",
+    "ثم تحقّق من العدد"
+   ],
+   "reveal_at": "auto",
+   "duration": 34.0,
+   "narration": "بعد التنظيف يُنشأ الجدول بالأعمدة المناسبة ثم تُستورد الصفوف. ومن الحكمة أن تتحقق من عدد الصفوف بعد الاستيراد: فملف بسطر تالف يعطي صفًّا أقلّ بلا رسالة خطأ. فالتحقّق بعد الاستيراد عادة صغيرة توفّر شكًّا كبيرًا."
+  },
+  {
+   "template": "closing",
+   "id": "dbf-sql-csv-p06",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "بند SELECT بالتفصيل",
+   "title_en": "The SELECT clause in detail",
+   "title_px": 84,
+   "byline": "الفصل التالي · بند SELECT بالتفصيل",
+   "url": "/book/database-foundations/sql-select/index",
+   "note": "Database Foundations — Steven Engels, Jan Van Hee and Bram Van Impe (المصدر لا يذكر ترخيصًا)",
+   "reveal_at": "auto",
+   "duration": 31.0,
+   "narration": "في الفصل التالي نبدأ التعمّق في بنود الاستعلام، بدءًا من بند SELECT."
+  }
+ ]
+}

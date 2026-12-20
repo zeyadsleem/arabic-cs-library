@@ -1,0 +1,100 @@
+{
+ "id": "frontend-architecture/implementing--index",
+ "book": "frontend-architecture",
+ "title": "Module Introduction (مقدمة وحدة التنفيذ)",
+ "head_left": "Frontend Architecture (معمارية الواجهات الأمامية)",
+ "head_right": "Implementing · Lesson 27 (التنفيذ · الدرس السابع والعشرون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/frontend-architecture/implementing--index.md",
+  "narration_source": "Written from that page's own Arabic transcript; every card line is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "fea-implementing--index-p01",
+   "kicker": "الغرض",
+   "kicker_en": "The goal",
+   "title": "من التصميم إلى الشيفرة",
+   "title_en": "To code",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "نأخذ ما صمّمناه",
+    "ونترجمه إلى قاعدة شيفرة",
+    "بما يكفي لترى الأفكار"
+   ],
+   "narration": "هذه الوحدة تعرض شيفرة ما يكفي لترى كيف تترجم كل المفاهيم التي تحدثنا عنها في الفيديوهات الماضية إلى شيفرة. فليست درسًا في إطار عمل بل في نقل التصميم إلى قاعدة شيفرة. وهذا هو الفرق بين وثيقة تُقرأ ومعمارية تُنفَّذ.",
+   "reveal_at": "auto",
+   "duration": 12.0
+  },
+  {
+   "template": "section",
+   "id": "fea-implementing--index-p02",
+   "kicker": "الخطة",
+   "kicker_en": "The plan",
+   "title": "أربع خطوات",
+   "title_en": "Four steps",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "الوحدات أولًا",
+    "ثم تقسيمها إلى مكونات",
+    "ثم الكيانات",
+    "ثم الضوابط"
+   ],
+   "narration": "سنبدأ بأخذ الوحدات التي عرّفناها وننفّذها في قاعدة الشيفرة، ثم نبدأ بتقسيم تلك الوحدات إلى مكونات، ثم نرى كيف ننفّذ كيانات نظامنا في نماذج أو أنواع أو تراكيب شيفرة، وللختام نتحدث عن تنفيذ بعض القيود والضوابط لحماية المعمارية. فالترتيب يتبع ما صمّمناه لا ما يسهل كتابته.",
+   "reveal_at": "auto",
+   "duration": 12.0
+  },
+  {
+   "template": "section",
+   "id": "fea-implementing--index-p03",
+   "kicker": "التسلسل",
+   "kicker_en": "The hierarchy",
+   "title": "تسلسل هرمي بسيط",
+   "title_en": "A simple hierarchy",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "تسلسل بسيط للمكونات",
+    "يحفظ تنظيمها",
+    "في قاعدة الشيفرة"
+   ],
+   "narration": "سنرى تسلسلًا هرميًّا بسيطًا جدًّا للمكونات، غايته أن نحافظ على تنظيم تلك المكونات في قاعدة الشيفرة أيضًا. فالهرمية هنا أداة تنظيم لا نموذج تجريدي. وهذا ما يجعلها قابلة للتطبيق في مشروع صغير قبل الكبير.",
+   "reveal_at": "auto",
+   "duration": 12.0
+  },
+  {
+   "template": "closing",
+   "id": "fea-implementing--index-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "إعداد المشروع",
+   "title_en": "Project Setup",
+   "title_px": 88,
+   "byline": "الدرس التالي · إعداد المشروع",
+   "url": "/book/frontend-architecture/implementing/project-setup",
+   "note": "أساسيات معمارية الواجهات الأمامية — ماكسي فيريرا، المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+   "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن إعداد المشروع.",
+   "reveal_at": "auto",
+   "duration": 7
+  }
+ ]
+}

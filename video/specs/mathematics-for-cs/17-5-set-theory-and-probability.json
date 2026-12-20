@@ -99,13 +99,13 @@
    "id": "mcs-17-5-set-theory-and-probability-p05",
    "eyebrow": "التالي",
    "eyebrow_en": "Next",
-   "title": "المراجع",
-   "title_en": "References",
+   "title": "الاحتمال الشرطي",
+   "title_en": "Conditional Probability",
    "title_px": 78,
-   "byline": "القسم ١٧٫٦ · المراجع",
-   "url": "/book/mathematics-for-cs/ch17-events-probability/sec-references/",
+   "byline": "الفصل التالي · الاحتمال الشرطي",
+   "url": "/book/mathematics-for-cs/ch18-conditional-probability/index/",
    "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
-   "narration": "في الصفحة التالية المراجع.",
+   "narration": "في الفصل التالي ننتقل إلى الاحتمال الشرطي.",
    "reveal_at": "auto",
    "duration": 12
   }

@@ -1,0 +1,99 @@
+{
+ "id": "frontend-architecture/implementing--implementing-modules",
+ "book": "frontend-architecture",
+ "title": "Implementing Modules (تنفيذ الوحدات)",
+ "head_left": "Frontend Architecture (معمارية الواجهات الأمامية)",
+ "head_right": "Implementing · Lesson 29 (التنفيذ · الدرس التاسع والعشرون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/frontend-architecture/implementing--implementing-modules.md",
+  "narration_source": "Written from that page's own Arabic transcript; every card line is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "fea-implementing--implementing-modules-p01",
+   "kicker": "المرجع",
+   "kicker_en": "The reference",
+   "title": "ما نبنيه",
+   "title_en": "What we build",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "الوحدات هي وحدات البناء",
+    "عُرِّفت في وثيقة التصميم",
+    "كوحدة الرئيسية وتسجيل الدخول"
+   ],
+   "narration": "لنتحدث عن كيفية تنفيذ وحدات التطبيق المختلفة في قاعدة الشيفرة. وتذكيرًا، الوحدات هي الوحدات البنائية الرئيسية لتطبيقك، وقد عرّفناها حين وضعنا مسودة وثيقة تصميمنا وحددنا أن لدينا وحدة الرئيسية ووحدة تسجيل الدخول ووحدة التوصيل. فالشيفرة تتبع الوثيقة.",
+   "reveal_at": "auto",
+   "duration": 12.0
+  },
+  {
+   "template": "section",
+   "id": "fea-implementing--implementing-modules-p02",
+   "kicker": "الخلط",
+   "kicker_en": "The confusion",
+   "title": "مسارات ووحدات",
+   "title_en": "Routes and modules",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "كثير من الوحدات يقابل مسارًا",
+    "فتختلط المفاهيم",
+    "في Next.js مثلًا"
+   ],
+   "narration": "من الشائع جدًّا حين ننفّذ قاعدة الشيفرة أن نخلط بين المسارات والوحدات. فمثلًا في تطبيق Next.js لدينا نظام توجيه قائم على الملفات: كل ملف صفحة يعرّف مسارًا، وكل مجلد فيه صفحة يعرّف اسم مسار. فالتشابه يغري بدمج المفهومين، والنتيجة بنية تُقرأ بالمسار لا بالوحدة.",
+   "reveal_at": "auto",
+   "duration": 12.0
+  },
+  {
+   "template": "section",
+   "id": "fea-implementing--implementing-modules-p03",
+   "kicker": "الفصل",
+   "kicker_en": "The separation",
+   "title": "مجلد مستقل",
+   "title_en": "Separate folder",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "مجلد modules للوحدات",
+    "ومجلد app للمسارات",
+    "فترى الوحدات في لمحة"
+   ],
+   "narration": "لماذا لا نضع محتويات وحدتنا داخل مجلد مسارها؟ لأن المؤلف يفضّل فصل الأمور: لديه مجلد modules فيه وحداته الفعلية، فيراها كلها في لمحة واحدة، وهذا لا يتحقق لو كانت مبعثرة داخل مجلد app. فالفصل يجعل البنية تُقرأ من مكان واحد.",
+   "reveal_at": "auto",
+   "duration": 12.0
+  },
+  {
+   "template": "closing",
+   "id": "fea-implementing--implementing-modules-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التسلسل الهرمي للمكونات وتقسيمها",
+   "title_en": "Component Hierarchy & Breakdown",
+   "title_px": 88,
+   "byline": "الدرس التالي · التسلسل الهرمي للمكونات وتقسيمها",
+   "url": "/book/frontend-architecture/implementing/component-hierarchy-and-breakdown",
+   "note": "أساسيات معمارية الواجهات الأمامية — ماكسي فيريرا، المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+   "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن التسلسل الهرمي للمكونات وتقسيمها.",
+   "reveal_at": "auto",
+   "duration": 7
+  }
+ ]
+}

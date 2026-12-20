@@ -1,0 +1,138 @@
+{
+ "id": "database-foundations/sql-limit",
+ "book": "database-foundations",
+ "title": "The LIMIT clause (بند LIMIT)",
+ "head_left": "Database Foundations (أسس قواعد البيانات)",
+ "head_right": "Chapter 12 · The LIMIT clause (الفصل الثاني عشر: بند LIMIT)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/database-foundations/sql-limit--index.md",
+  "narration_source": "Written from that page's own Arabic text; every card line is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "dbf-sql-limit-p01",
+   "eyebrow": "Database Foundations",
+   "eyebrow_en": "",
+   "title": "بند LIMIT",
+   "title_en": "The LIMIT clause",
+   "title_px": 92,
+   "byline": "الفصل الثاني عشر",
+   "lede": "كم صفًّا تعرض: بند LIMIT وحده، ثم مع الترتيب، ثم الصفحات المتتابعة عبر OFFSET.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "بند"
+    },
+    {
+     "value": "2",
+     "label": "شكلان"
+    },
+    {
+     "value": "1",
+     "label": "شرط للثبات"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 17.5,
+   "narration": "بند LIMIT يحدّ عدد الصفوف التي تعرضها النتيجة. فالفصل يعرض صورته البسيطة، ثم صورته المفيدة مع الترتيب، ثم الصفحات المتتابعة التي تُبنى عليه."
+  },
+  {
+   "template": "section",
+   "id": "dbf-sql-limit-p02",
+   "kicker": "العدد",
+   "kicker_en": "The count",
+   "title": "حدّ للعدد",
+   "title_en": "A cap on rows",
+   "title_px": 92,
+   "items": [
+    "رقم واحد بعد البند",
+    "فلا تُعرض أكثر منه",
+    "ولا يقلّ إن قلّت الصفوف"
+   ],
+   "reveal_at": "auto",
+   "duration": 27.5,
+   "narration": "بند LIMIT يأخذ رقمًا واحدًا: أقصى عدد من الصفوف يُعرض. فإن كانت الصفوف أقلّ ظهرت كلها، وإن كانت أكثر ظهر العدد المطلوب فقط. فهو سقف لا طلب. ومن قرأه طلبًا ظنّ أن النتيجة ستنقص إن لم تكفِ. والسقف لا ينقص شيئًا."
+  },
+  {
+   "template": "section",
+   "id": "dbf-sql-limit-p03",
+   "kicker": "الترتيب",
+   "kicker_en": "With ORDER BY",
+   "title": "لا معنى له وحده",
+   "title_en": "Meaningless alone",
+   "title_px": 92,
+   "items": [
+    "بلا ترتيب الصفوف عشوائية",
+    "فالمعروض منها عشوائي",
+    "ومع الترتيب تصير الأوائل"
+   ],
+   "reveal_at": "auto",
+   "duration": 27.5,
+   "narration": "بلا بند ترتيب لا يضمن النظام أي صف يأتي أولًا، فيصير ما يعرضه LIMIT عشوائيًا. ومع الترتيب يصير السؤال واضحًا: أول عشرين صفًّا بحسب معيار. فالبندان يعملان معًا لا منفردين. فمن استخدم أحدهما وحده حصل على نتيجة لا تُبنى عليها."
+  },
+  {
+   "template": "section",
+   "id": "dbf-sql-limit-p04",
+   "kicker": "الصفحات",
+   "kicker_en": "Paging",
+   "title": "صفحات متتابعة",
+   "title_en": "Paging",
+   "title_px": 92,
+   "items": [
+    "حدّ ثم إزاحة",
+    "فتُعرض الشريحة التالية",
+    "والترتيب شرط الثبات"
+   ],
+   "reveal_at": "auto",
+   "duration": 27.5,
+   "narration": "يمكن تقسيم النتيجة إلى صفحات: حدّ لعدد الصفوف وإزاحة لتخطّي ما عُرض. فالصفحة التالية هي الشريحة التي بعدها. وهذا ما تفعله واجهات القوائم الطويلة. وثبات النتيجة بين الصفحات يحتاج ترتيبًا صريحًا. فبدونه قد يظهر صف مرتين ويغيب آخر."
+  },
+  {
+   "template": "section",
+   "id": "dbf-sql-limit-p05",
+   "kicker": "الحدود",
+   "kicker_en": "Limits",
+   "title": "حدود البند",
+   "title_en": "What it cannot do",
+   "title_px": 92,
+   "items": [
+    "لا يصفّي بالمعنى",
+    "ولا يغيّر الحساب",
+    "وإنما يقصّ العرض"
+   ],
+   "reveal_at": "auto",
+   "duration": 27.5,
+   "narration": "البند لا يصفّي الصفوف بالمعنى الذي يصفّي به الشرط، ولا يغيّر حساب الدوالّ التجميعية. فهو يقصّ ما يُعرض بعد أن يُحسب. فمن أراد عددًا محدودًا من مجموعات محسوبة وضع البند في آخر الاستعلام. فالموضع هو ما يحدّد ما يُقصّ."
+  },
+  {
+   "template": "closing",
+   "id": "dbf-sql-limit-p06",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "علاقات واحد إلى متعدد",
+   "title_en": "One-to-many relationships",
+   "title_px": 84,
+   "byline": "الفصل التالي · العلاقات واحد إلى متعدد",
+   "url": "/book/database-foundations/sql-eenopveel/index",
+   "note": "Database Foundations — Steven Engels, Jan Van Hee and Bram Van Impe (المصدر لا يذكر ترخيصًا)",
+   "reveal_at": "auto",
+   "duration": 23.5,
+   "narration": "في الفصل التالي نعود إلى النمذجة: العلاقات واحد إلى متعدد."
+  }
+ ]
+}

@@ -91,7 +91,7 @@
    "title_px": 88,
    "byline": "القسم التالي · دقّة تقسيم المكوّنات",
    "url": "/book/kinney/react-performance/component-granularity-splitting/",
-   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "note": "React Performance — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "للتفصيل في حدود المكوّنات نفسها، انتقل إلى دقّة تقسيم المكوّنات.",
    "reveal_at": "auto",
    "duration": 6.8

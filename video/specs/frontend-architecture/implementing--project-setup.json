@@ -1,0 +1,99 @@
+{
+ "id": "frontend-architecture/implementing--project-setup",
+ "book": "frontend-architecture",
+ "title": "Project Setup (إعداد المشروع)",
+ "head_left": "Frontend Architecture (معمارية الواجهات الأمامية)",
+ "head_right": "Implementing · Lesson 28 (التنفيذ · الدرس الثامن والعشرون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/frontend-architecture/implementing--project-setup.md",
+  "narration_source": "Written from that page's own Arabic transcript; every card line is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "fea-implementing--project-setup-p01",
+   "kicker": "المستودع",
+   "kicker_en": "The repo",
+   "title": "مستودع أحادي",
+   "title_en": "Monorepo",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "أداة Turbo لإدارة المستودعات",
+    "إعداد قياسي",
+    "ونظرة سريعة على البنية"
+   ],
+   "narration": "المشروع الذي سنعمل عليه إعداد قياسي إلى حد كبير لمستودع Turbo، وهي أداة قوية وبسيطة لإدارة المستودعات الأحادية. ويحبّها المؤلف خيارًا شبه افتراضي في معظم المشاريع إلا إن كانت بسيطة جدًّا. فالقرار هنا تنظيمي لا تقني محض.",
+   "reveal_at": "auto",
+   "duration": 12.0
+  },
+  {
+   "template": "section",
+   "id": "fea-implementing--project-setup-p02",
+   "kicker": "المتى",
+   "kicker_en": "When",
+   "title": "متى مستودع أحادي",
+   "title_en": "When a monorepo",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "لمشروع صغير لا حاجة",
+    "ولفريق أو حزم متعددة نعم",
+    "لأنه يبسّط الأمور طويلًا"
+   ],
+   "narration": "إن كان العمل مع فريق، أو إن كان المشروع سيكون فيه حزم متعددة وتطبيقات متعددة، فالبدء بمستودع أحادي يبسّط الأمور كثيرًا على المدى الطويل. أما المشروع الصغير الذي يُعبث به في نهاية الأسبوع فلا يحتاجه. فالمعيار هو عدد الأجزاء وعدد الأيدي.",
+   "reveal_at": "auto",
+   "duration": 12.0
+  },
+  {
+   "template": "section",
+   "id": "fea-implementing--project-setup-p03",
+   "kicker": "البنية",
+   "kicker_en": "Layout",
+   "title": "مجلدان",
+   "title_en": "Two folders",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "apps للتطبيقات",
+    "والحزم في مجلد packages",
+    "وواجهة برمجة وهمية للتدريب"
+   ],
+   "narration": "لدينا مجلد apps ومجلد packages. ويحتوي apps على ثلاثة تطبيقات: أحدها واجهة البرمجة الأساسية، وهي نسخة وهمية من التي رأيناها في مخطط الحاويات، سنستخدمها في بعض التمارين ولن نلمسها فعلًا. فالإعداد يوفّر ما يكفي للتدريب بلا خدمة حقيقية.",
+   "reveal_at": "auto",
+   "duration": 12.0
+  },
+  {
+   "template": "closing",
+   "id": "fea-implementing--project-setup-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تنفيذ الوحدات",
+   "title_en": "Implementing Modules",
+   "title_px": 88,
+   "byline": "الدرس التالي · تنفيذ الوحدات",
+   "url": "/book/frontend-architecture/implementing/implementing-modules",
+   "note": "أساسيات معمارية الواجهات الأمامية — ماكسي فيريرا، المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+   "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن تنفيذ الوحدات.",
+   "reveal_at": "auto",
+   "duration": 7
+  }
+ ]
+}

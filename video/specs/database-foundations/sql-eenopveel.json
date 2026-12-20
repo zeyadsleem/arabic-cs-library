@@ -1,0 +1,138 @@
+{
+ "id": "database-foundations/sql-eenopveel",
+ "book": "database-foundations",
+ "title": "One-to-many relationships (علاقات واحد إلى متعدد)",
+ "head_left": "Database Foundations (أسس قواعد البيانات)",
+ "head_right": "Chapter 13 · One-to-many relationships (الفصل الثالث عشر: علاقات واحد إلى متعدد)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/database-foundations/sql-eenopveel--index.md",
+  "narration_source": "Written from that page's own Arabic text; every card line is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "dbf-sql-eenopveel-p01",
+   "eyebrow": "Database Foundations",
+   "eyebrow_en": "",
+   "title": "علاقات واحد إلى متعدد",
+   "title_en": "One-to-many relationships",
+   "title_px": 92,
+   "byline": "الفصل الثالث عشر",
+   "lede": "كيف تُخزَّن علاقة واحد إلى متعدد في جدولين، وأين يوضع المفتاح الأجنبي، وكيف يُربط الجدولان.",
+   "stats": [
+    {
+     "value": "2",
+     "label": "جدولان"
+    },
+    {
+     "value": "1",
+     "label": "مفتاح أجنبي"
+    },
+    {
+     "value": "1",
+     "label": "ربط"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 21.5,
+   "narration": "العلاقات واحد إلى متعدد هي الأكثر شيوعًا في قواعد البيانات. فالفصل يعرض كيف تُخزَّن: جدولان، ومفتاح أجنبي في أحدهما، ثم ربط بينهما. والسؤال العملي هو أين يوضع المفتاح ولماذا."
+  },
+  {
+   "template": "section",
+   "id": "dbf-sql-eenopveel-p02",
+   "kicker": "الجدولان",
+   "kicker_en": "Two tables",
+   "title": "جدولان منفصلان",
+   "title_en": "Two separate tables",
+   "title_px": 92,
+   "items": [
+    "كل نوع كيان جدول",
+    "ولا تُدمج الأنواع",
+    "فالتكرار يُفسد البيانات"
+   ],
+   "reveal_at": "auto",
+   "duration": 26.5,
+   "narration": "كل نوع كيان يصير جدولًا مستقلًا. فمن دمج نوعين في جدول واحد كرّر معلومات أحدهما في كل صف. وهذا التكرار هو ما تُنشئه قواعد التطبيع لتمنعه. فالجدولان المنفصلان ليسا تعقيدًا زائدًا بل هما ما يجعل التعديل في موضع واحد."
+  },
+  {
+   "template": "section",
+   "id": "dbf-sql-eenopveel-p03",
+   "kicker": "الموضع",
+   "kicker_en": "Where",
+   "title": "موضع المفتاح",
+   "title_en": "Where the key goes",
+   "title_px": 92,
+   "items": [
+    "المفتاح في جانب الكثرة",
+    "لا في جانب الواحد",
+    "فالواحد لا يحمل قائمة"
+   ],
+   "reveal_at": "auto",
+   "duration": 26.5,
+   "narration": "في علاقة واحد إلى متعدد يوضع المفتاح الأجنبي في جدول الجانب الكثير. فصفّ واحد في جانب الواحد تقابله صفوف كثيرة، ولا يمكن لخلية واحدة أن تحمل قائمة. فوضع المفتاح في الجانب الكثير هو ما يعبّر عن العلاقة بلا تكرار. والوضع المعاكس يحتاج حيلة."
+  },
+  {
+   "template": "section",
+   "id": "dbf-sql-eenopveel-p04",
+   "kicker": "الربط",
+   "kicker_en": "Joining",
+   "title": "الربط بينهما",
+   "title_en": "Joining them",
+   "title_px": 92,
+   "items": [
+    "شرط تساوٍ بين المفتاحين",
+    "فتُجمع المعلومات",
+    "من الجدولين معًا"
+   ],
+   "reveal_at": "auto",
+   "duration": 26.5,
+   "narration": "يُربط الجدولان بشرط تساوٍ بين المفتاح الأساسي في أحدهما والمفتاح الأجنبي في الآخر. فتظهر المعلومات من الجدولين في نتيجة واحدة. وهذا الشرط هو جوهر الربط. فمن نسيه حصل على ضرب ديكارتي: كل صف مع كل صف. والنتيجة أضخم وأبعد عن المعنى."
+  },
+  {
+   "template": "section",
+   "id": "dbf-sql-eenopveel-p05",
+   "kicker": "النزاهة",
+   "kicker_en": "Integrity",
+   "title": "سلامة العلاقة",
+   "title_en": "Integrity",
+   "title_px": 92,
+   "items": [
+    "المفتاح الأجنبي يشير إلى موجود",
+    "ولا يُحذف ما يُشار إليه",
+    "والقيود تحمي ذلك"
+   ],
+   "reveal_at": "auto",
+   "duration": 26.5,
+   "narration": "المفتاح الأجنبي يجب أن يشير إلى صف موجود فعلًا، ولا يجوز حذف صف يُشار إليه من غيره. وهذه القيود تحمي سلامة العلاقة تلقائيًا. فمن تركها للبرنامج وحده حمّله مسؤولية يمكن أن تُنسى. والقاعدة البيانات تحفظها دائمًا."
+  },
+  {
+   "template": "closing",
+   "id": "dbf-sql-eenopveel-p06",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "ربط الجداول بواسطة INNER JOIN",
+   "title_en": "Combining tables with INNER JOIN",
+   "title_px": 84,
+   "byline": "الفصل التالي · ربط الجداول بواسطة INNER JOIN",
+   "url": "/book/database-foundations/sql-innerjoin/index",
+   "note": "Database Foundations — Steven Engels, Jan Van Hee and Bram Van Impe (المصدر لا يذكر ترخيصًا)",
+   "reveal_at": "auto",
+   "duration": 23.5,
+   "narration": "في الفصل التالي نطبّق الربط عمليًا باستخدام INNER JOIN."
+  }
+ ]
+}

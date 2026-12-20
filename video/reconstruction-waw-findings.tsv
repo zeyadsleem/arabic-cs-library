@@ -1,0 +1,93 @@
+# Scenes that open on a bare waw in films reconstructed from their own cut.
+#
+# The waw count was taken from specs, so a film with no spec could not be in it.
+# These films had no spec; each was reconstructed on 20 Dec, and the narration
+# was left exactly as the film speaks it, because a reconstruction records what
+# shipped. So these openings are re-cut findings, not spec defects, and this file
+# is the running total that the 276 cannot see. One row per scene.
+#
+# verdict is read from video/waw-openings.tsv, the table that decides whether the
+# leading waw is a conjunction or the word itself.
+#
+# film	page	scene	opening	verdict
+backend-first-principles/caching--invalidation-and-tradeoffs	content/backend-first-principles/caching--invalidation-and-tradeoffs.md	bfp-caching-invalidation-p04	والثانية:	conjunction
+backend-first-principles/caching--invalidation-and-tradeoffs	content/backend-first-principles/caching--invalidation-and-tradeoffs.md	bfp-caching-invalidation-p05	والذاكرة	conjunction
+backend-first-principles/caching--invalidation-and-tradeoffs	content/backend-first-principles/caching--invalidation-and-tradeoffs.md	bfp-caching-invalidation-p06	والخيارات	conjunction
+backend-first-principles/caching--invalidation-and-tradeoffs	content/backend-first-principles/caching--invalidation-and-tradeoffs.md	bfp-caching-invalidation-p07	والفرق	conjunction
+backend-first-principles/caching--invalidation-and-tradeoffs	content/backend-first-principles/caching--invalidation-and-tradeoffs.md	bfp-caching-invalidation-p08	وفي	conjunction
+backend-first-principles/caching--invalidation-and-tradeoffs	content/backend-first-principles/caching--invalidation-and-tradeoffs.md	bfp-caching-invalidation-p09	ومدة	conjunction
+backend-first-principles/caching--invalidation-and-tradeoffs	content/backend-first-principles/caching--invalidation-and-tradeoffs.md	bfp-caching-invalidation-p11	ويبقى	conjunction
+backend-first-principles/concurrency--event-loops	content/backend-first-principles/concurrency--event-loops.md	bfp-concurrency-event-loops-p04	وثمنها	conjunction
+backend-first-principles/concurrency--event-loops	content/backend-first-principles/concurrency--event-loops.md	bfp-concurrency-event-loops-p05	وفي	conjunction
+backend-first-principles/concurrency--green-threads	content/backend-first-principles/concurrency--green-threads.md	bfp-concurrency-green-threads-p05	وفي	conjunction
+backend-first-principles/graceful-shutdown--cleanup-and-timeouts	content/backend-first-principles/graceful-shutdown--cleanup-and-timeouts.md	bfp-graceful-cleanup-timeouts-p05	وبهذا	conjunction
+backend-first-principles/graceful-shutdown--draining	content/backend-first-principles/graceful-shutdown--draining.md	bfp-graceful-draining-p05	وفي	conjunction
+backend-first-principles/graceful-shutdown--signals	content/backend-first-principles/graceful-shutdown--signals.md	bfp-graceful-signals-p05	وفي	conjunction
+backend-first-principles/object-storage-part-2--browser-uploads	content/backend-first-principles/object-storage-part-2--browser-uploads.md	bfp-objstore2-browser-uploads-p05	وفي	conjunction
+backend-first-principles/real-time--connection-limits	content/backend-first-principles/real-time--connection-limits.md	bfp-real-time-connection-limits-p05	وفي	conjunction
+backend-first-principles/real-time--fanout-and-reconnect	content/backend-first-principles/real-time--fanout-and-reconnect.md	bfp-real-time-fanout-and-reconnect-p05	وبهذا	conjunction
+backend-first-principles/real-time--server-sent-events	content/backend-first-principles/real-time--server-sent-events.md	bfp-real-time-server-sent-events-p05	وفي	conjunction
+backend-first-principles/real-time--websocket-handshake	content/backend-first-principles/real-time--websocket-handshake.md	bfp-real-time-websocket-handshake-p05	وفي	conjunction
+backend-first-principles/roadmap--index	content/backend-first-principles/roadmap--index.md	bfp-roadmap-p03	والمشكلة	conjunction
+backend-first-principles/roadmap--index	content/backend-first-principles/roadmap--index.md	bfp-roadmap-p04	ولماذا	conjunction
+backend-first-principles/roadmap--index	content/backend-first-principles/roadmap--index.md	bfp-roadmap-p05	والخريطة	conjunction
+database-foundations/model-conceptueel--index	content/database-foundations/model-conceptueel--index.md	dbf-model-conceptueel-p09	وُسّع	conjunction
+database-foundations/model-conceptueel--index	content/database-foundations/model-conceptueel--index.md	dbf-model-conceptueel-p11	وفي	conjunction
+database-foundations/model-conceptueel-oefeningen--index	content/database-foundations/model-conceptueel-oefeningen--index.md	dbf-model-conceptueel-oefeningen-p06	وأنواع	conjunction
+database-foundations/model-conceptueel-oefeningen--index	content/database-foundations/model-conceptueel-oefeningen--index.md	dbf-model-conceptueel-oefeningen-p08	وفي	conjunction
+database-foundations/model-conceptueel-oefeningen--index	content/database-foundations/model-conceptueel-oefeningen--index.md	dbf-model-conceptueel-oefeningen-p09	وبقيت	conjunction
+database-foundations/model-conceptueel-oefeningen--index	content/database-foundations/model-conceptueel-oefeningen--index.md	dbf-model-conceptueel-oefeningen-p10	واختبر	conjunction
+database-foundations/model-conceptueel-oefeningen--index	content/database-foundations/model-conceptueel-oefeningen--index.md	dbf-model-conceptueel-oefeningen-p11	وفي	conjunction
+database-foundations/model-data--index	content/database-foundations/model-data--index.md	dbf-model-data-p05	وهنا	conjunction
+database-foundations/model-data--index	content/database-foundations/model-data--index.md	dbf-model-data-p06	والبرمجيات	conjunction
+database-foundations/sql-csv--index	content/database-foundations/sql-csv--index.md	dbf-sql-csv-p11	وفي	conjunction
+database-foundations/sql-eenopveel--index	content/database-foundations/sql-eenopveel--index.md	dbf-sql-eenopveel-p05	والخاصية	conjunction
+database-foundations/sql-eenopveel--index	content/database-foundations/sql-eenopveel--index.md	dbf-sql-eenopveel-p08	والترتيب	conjunction
+database-foundations/sql-eenopveel--index	content/database-foundations/sql-eenopveel--index.md	dbf-sql-eenopveel-p09	والقيد	conjunction
+database-foundations/sql-eenopveel--index	content/database-foundations/sql-eenopveel--index.md	dbf-sql-eenopveel-p11	وفي	conjunction
+database-foundations/sql-groupby-having--index	content/database-foundations/sql-groupby-having--index.md	dbf-sql-groupby-having-p03	وإن	conjunction
+database-foundations/sql-groupby-having--index	content/database-foundations/sql-groupby-having--index.md	dbf-sql-groupby-having-p05	ودالة	conjunction
+database-foundations/sql-groupby-having--index	content/database-foundations/sql-groupby-having--index.md	dbf-sql-groupby-having-p06	وثلاث	conjunction
+database-foundations/sql-groupby-having--index	content/database-foundations/sql-groupby-having--index.md	dbf-sql-groupby-having-p07	ولا	conjunction
+database-foundations/sql-groupby-having--index	content/database-foundations/sql-groupby-having--index.md	dbf-sql-groupby-having-p08	ويمكن	conjunction
+database-foundations/sql-groupby-having--index	content/database-foundations/sql-groupby-having--index.md	dbf-sql-groupby-having-p09	وهنا	conjunction
+database-foundations/sql-groupby-having--index	content/database-foundations/sql-groupby-having--index.md	dbf-sql-groupby-having-p11	وفي	conjunction
+database-foundations/sql-innerjoin--index	content/database-foundations/sql-innerjoin--index.md	dbf-sql-innerjoin-p07	والدمج	conjunction
+database-foundations/sql-innerjoin--index	content/database-foundations/sql-innerjoin--index.md	dbf-sql-innerjoin-p08	وكلمة	conjunction
+database-foundations/sql-innerjoin--index	content/database-foundations/sql-innerjoin--index.md	dbf-sql-innerjoin-p09	وقد	conjunction
+database-foundations/sql-innerjoin--index	content/database-foundations/sql-innerjoin--index.md	dbf-sql-innerjoin-p11	وفي	conjunction
+database-foundations/sql-limit--index	content/database-foundations/sql-limit--index.md	dbf-sql-limit-p05	وإن	conjunction
+database-foundations/sql-limit--index	content/database-foundations/sql-limit--index.md	dbf-sql-limit-p07	وهذه	conjunction
+database-foundations/sql-limit--index	content/database-foundations/sql-limit--index.md	dbf-sql-limit-p08	ولم	conjunction
+database-foundations/sql-limit--index	content/database-foundations/sql-limit--index.md	dbf-sql-limit-p09	ولهذه	conjunction
+database-foundations/sql-limit--index	content/database-foundations/sql-limit--index.md	dbf-sql-limit-p11	وفي	conjunction
+database-foundations/sql-orderby--index	content/database-foundations/sql-orderby--index.md	dbf-sql-orderby-p04	وداخل	conjunction
+database-foundations/sql-orderby--index	content/database-foundations/sql-orderby--index.md	dbf-sql-orderby-p05	ويمكنك	conjunction
+database-foundations/sql-orderby--index	content/database-foundations/sql-orderby--index.md	dbf-sql-orderby-p07	ويمكنك	conjunction
+database-foundations/sql-orderby--index	content/database-foundations/sql-orderby--index.md	dbf-sql-orderby-p08	ومثال	conjunction
+database-foundations/sql-orderby--index	content/database-foundations/sql-orderby--index.md	dbf-sql-orderby-p09	وماذا	conjunction
+database-foundations/sql-orderby--index	content/database-foundations/sql-orderby--index.md	dbf-sql-orderby-p11	وفي	conjunction
+database-foundations/sql-select--index	content/database-foundations/sql-select--index.md	dbf-sql-select-p03	وأحيانًا	conjunction
+database-foundations/sql-select--index	content/database-foundations/sql-select--index.md	dbf-sql-select-p04	ولا	conjunction
+database-foundations/sql-select--index	content/database-foundations/sql-select--index.md	dbf-sql-select-p05	ويمكن	conjunction
+database-foundations/sql-select--index	content/database-foundations/sql-select--index.md	dbf-sql-select-p06	وبنية	conjunction
+database-foundations/sql-select--index	content/database-foundations/sql-select--index.md	dbf-sql-select-p07	والناتج	conjunction
+database-foundations/sql-select--index	content/database-foundations/sql-select--index.md	dbf-sql-select-p08	والتاريخ	conjunction
+database-foundations/sql-select--index	content/database-foundations/sql-select--index.md	dbf-sql-select-p09	وأحيانًا	conjunction
+database-foundations/sql-select--index	content/database-foundations/sql-select--index.md	dbf-sql-select-p11	وفي	conjunction
+database-foundations/sql-where--index	content/database-foundations/sql-where--index.md	dbf-sql-where-p04	ومقارنة	conjunction
+database-foundations/sql-where--index	content/database-foundations/sql-where--index.md	dbf-sql-where-p07	وتربط	conjunction
+database-foundations/sql-where--index	content/database-foundations/sql-where--index.md	dbf-sql-where-p08	والمدى	conjunction
+database-foundations/sql-where--index	content/database-foundations/sql-where--index.md	dbf-sql-where-p09	ولو	conjunction
+database-foundations/sql-where--index	content/database-foundations/sql-where--index.md	dbf-sql-where-p11	وفي	conjunction
+effective-go/concurrency--index	content/effective-go/concurrency--index.md	effective-go-concurrency-p07	والقناة	conjunction
+effective-go/concurrency--index	content/effective-go/concurrency--index.md	effective-go-concurrency-p09	ويمكن	conjunction
+effective-go/concurrency--index	content/effective-go/concurrency--index.md	effective-go-concurrency-p10	ولهذا	conjunction
+effective-go/concurrency--index	content/effective-go/concurrency--index.md	effective-go-concurrency-p11	وهناك	conjunction
+effective-go/concurrency--index	content/effective-go/concurrency--index.md	effective-go-concurrency-p14	وعلى	conjunction
+effective-go/concurrency--index	content/effective-go/concurrency--index.md	effective-go-concurrency-p15	وتطبيق	conjunction
+effective-go/concurrency--index	content/effective-go/concurrency--index.md	effective-go-concurrency-p16	وبدلًا	conjunction
+effective-go/concurrency--index	content/effective-go/concurrency--index.md	effective-go-concurrency-p17	واحذر	conjunction
+effective-go/concurrency--index	content/effective-go/concurrency--index.md	effective-go-concurrency-p18	وحتى	conjunction
+effective-go/concurrency--index	content/effective-go/concurrency--index.md	effective-go-concurrency-p20	وفي	conjunction
+effective-go/control-structures--index	content/effective-go/control-structures--index.md	effective-go-control-structures-p05	وفي	conjunction

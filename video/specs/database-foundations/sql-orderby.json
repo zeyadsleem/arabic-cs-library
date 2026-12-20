@@ -1,0 +1,155 @@
+{
+ "id": "database-foundations/sql-orderby",
+ "book": "database-foundations",
+ "title": "The ORDER BY clause in detail (بند ORDER BY بالتفصيل)",
+ "head_left": "Database Foundations (أسس قواعد البيانات)",
+ "head_right": "Chapter 11 · The ORDER BY clause in detail (الفصل الحادي عشر: بند ORDER BY بالتفصيل)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/database-foundations/sql-orderby--index.md",
+  "narration_source": "Written from that page's own Arabic text; every card line is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "dbf-sql-orderby-p01",
+   "eyebrow": "Database Foundations",
+   "eyebrow_en": "",
+   "title": "بند ORDER BY بالتفصيل",
+   "title_en": "The ORDER BY clause in detail",
+   "title_px": 92,
+   "byline": "الفصل الحادي عشر",
+   "lede": "ترتيب النتيجة: تصاعدي وتنازلي، وترتيب بأكثر من عمود، وكيف يتعامل الترتيب مع النصوص والقيم الفارغة.",
+   "stats": [
+    {
+     "value": "2",
+     "label": "اتجاهان"
+    },
+    {
+     "value": "1",
+     "label": "أعمدة متعدّدة"
+    },
+    {
+     "value": "1",
+     "label": "فرق عن التخزين"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 24.0,
+   "narration": "بند ORDER BY يرتّب صفوف النتيجة. فبدونه لا يضمن الاستعلام ترتيبًا، حتى لو ظهر مرتّبًا بالمصادفة. فالفصل يعرض الاتجاهين، والترتيب بأكثر من عمود، وأثره على النصوص والقيم الفارغة."
+  },
+  {
+   "template": "section",
+   "id": "dbf-sql-orderby-p02",
+   "kicker": "الاتجاه",
+   "kicker_en": "Direction",
+   "title": "تصاعدي وتنازلي",
+   "title_en": "Ascending and descending",
+   "title_px": 92,
+   "items": [
+    "ASC من الأصغر إلى الأكبر",
+    "DESC من الأكبر إلى الأصغر",
+    "والافتراضي تصاعدي"
+   ],
+   "reveal_at": "auto",
+   "duration": 30.0,
+   "narration": "الترتيب يكون تصاعديًا أو تنازليًا. والتصاعدي هو الافتراضي حين لا تكتب شيئًا. فمن ترك الاتجاه حصل على تصاعدي بلا أن يطلبه. وهذا أحد الأسباب التي تجعل كتابة الاتجاه صراحة عادة جيدة: فالنتيجة تُقرأ كما قصدتها."
+  },
+  {
+   "template": "section",
+   "id": "dbf-sql-orderby-p03",
+   "kicker": "الأعمدة",
+   "kicker_en": "Multiple",
+   "title": "أكثر من عمود",
+   "title_en": "Multiple columns",
+   "title_px": 92,
+   "items": [
+    "العمود الأول أولًا",
+    "ثم الثاني عند التساوي",
+    "فالترتيب متعدّد المستويات"
+   ],
+   "reveal_at": "auto",
+   "duration": 30.0,
+   "narration": "يمكن الترتيب بأكثر من عمود: الأول هو الأساس، والثاني يفصل عند التساوي، وهكذا. فترتيب متعدّد المستويات يُقرأ كقاعدة متتابعة لا كقائمة. ومن أراد مجموعات مرتّبة داخليًا احتاج هذا الشكل. فالمستوى الثاني هو ما يعطي البنية."
+  },
+  {
+   "template": "section",
+   "id": "dbf-sql-orderby-p04",
+   "kicker": "النصوص",
+   "kicker_en": "Text",
+   "title": "ترتيب النصوص",
+   "title_en": "Sorting text",
+   "title_px": 92,
+   "items": [
+    "حسب ترتيب المحارف",
+    "ويتبع إعداد اللغة",
+    "وقد يخالف توقّعك"
+   ],
+   "reveal_at": "auto",
+   "duration": 31.0,
+   "narration": "ترتيب النصوص يتبع ترتيب المحارف في إعداد اللغة، وقد يخالف ما تتوقّعه من ترتيب أبجدي بشري. فالأرقام والنصوص المختلطة تُرتَّب بغير ما يبدو طبيعيًا. ومن احتاج ترتيبًا خاصًّا كتبه صراحة. فالاعتماد على الافتراضي هنا مخاطرة صغيرة متكرّرة."
+  },
+  {
+   "template": "section",
+   "id": "dbf-sql-orderby-p05",
+   "kicker": "الفارغة",
+   "kicker_en": "NULLs",
+   "title": "وموضع القيم الفارغة",
+   "title_en": "Where NULLs sort",
+   "title_px": 92,
+   "items": [
+    "الفارغة تُرتَّب مع القيم",
+    "في موضع يعتمد على النظام",
+    "فلا تعتمد على موضعها"
+   ],
+   "reveal_at": "auto",
+   "duration": 31.0,
+   "narration": "القيم الفارغة تُرتَّب مع بقية القيم في موضع يعتمد على النظام، لا على قاعدة موحّدة. فلا تعتمد على موضعها إن كان الموضع مهمًّا. وإذا احتجت موضعًا معيّنًا فاكتبه صراحة. فالسكوت عن هذا التفصيل يعطي نتيجة متغيّرة بين الأنظمة."
+  },
+  {
+   "template": "section",
+   "id": "dbf-sql-orderby-p06",
+   "kicker": "الضمان",
+   "kicker_en": "Guarantee",
+   "title": "الترتيب وعد",
+   "title_en": "Ordering is a promise",
+   "title_px": 92,
+   "items": [
+    "بلا بند ترتيب لا وعد",
+    "والترتيب جزء من النتيجة",
+    "فاكتبه حين يهمّ"
+   ],
+   "reveal_at": "auto",
+   "duration": 31.0,
+   "narration": "بلا بند ترتيب لا يضمن النظام شيئًا عن ترتيب الصفوف، ولو ظهرت مرتّبة اليوم. فالترتيب جزء من عقد النتيجة لا من عرضها. ومن اعتمد على ترتيب لم يطلبه بُني على مصادفة. فكتابة البند هي الفرق بين نتيجة تُعتمد ونتيجة تُلاحظ."
+  },
+  {
+   "template": "closing",
+   "id": "dbf-sql-orderby-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "بند LIMIT",
+   "title_en": "The LIMIT clause",
+   "title_px": 84,
+   "byline": "الفصل التالي · بند LIMIT",
+   "url": "/book/database-foundations/sql-limit/index",
+   "note": "Database Foundations — Steven Engels, Jan Van Hee and Bram Van Impe (المصدر لا يذكر ترخيصًا)",
+   "reveal_at": "auto",
+   "duration": 27.0,
+   "narration": "في الفصل التالي نحدّ عدد الصفوف: بند LIMIT."
+  }
+ ]
+}

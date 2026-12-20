@@ -1,0 +1,172 @@
+{
+ "id": "database-foundations/model-conceptueel",
+ "book": "database-foundations",
+ "title": "Conceptual data model (النموذج المفاهيمي)",
+ "head_left": "Database Foundations (أسس قواعد البيانات)",
+ "head_right": "Chapter 5 · Conceptual data model (الفصل الخامس: النموذج المفاهيمي)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/database-foundations/model-conceptueel--index.md",
+  "narration_source": "Written from that page's own Arabic text; every card line is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "dbf-model-conceptueel-p01",
+   "eyebrow": "Database Foundations",
+   "eyebrow_en": "",
+   "title": "النموذج المفاهيمي",
+   "title_en": "Conceptual data model",
+   "title_px": 92,
+   "byline": "الفصل الخامس",
+   "lede": "مكوّنات النموذج المفاهيمي: الكيانات والعلاقات والخواص، وكيف تُترجم مسألة مكتوبة إلى مخطط كيانات وعلاقات.",
+   "stats": [
+    {
+     "value": "3",
+     "label": "مكوّنات"
+    },
+    {
+     "value": "1",
+     "label": "مخطط ERD"
+    },
+    {
+     "value": "24",
+     "label": "فصلًا في الكتاب"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 23.0,
+   "narration": "في هذا الفصل نستكشف مكوّنات النموذج المفاهيمي والعملية التي يُصمَّم بها. فما المكوّنات الأساسية للمخطط المفاهيمي، وما دور الكيانات والعلاقات والخواص فيها؟ ثم ما الخطوات التي تُترجم نص مسألة إلى مخطط؟"
+  },
+  {
+   "template": "section",
+   "id": "dbf-model-conceptueel-p02",
+   "kicker": "المكوّنات",
+   "kicker_en": "The parts",
+   "title": "ثلاثة مكوّنات",
+   "title_en": "Three parts",
+   "title_px": 92,
+   "items": [
+    "الكيانات",
+    "والعلاقات",
+    "والخواص"
+   ],
+   "reveal_at": "auto",
+   "duration": 27.0,
+   "narration": "المكوّنات الأساسية ثلاثة: الكيانات والعلاقات والخواص. فالكيان شيء في المجال، والعلاقة رابطة بين كيانين، والخاصية معلومة عن الكيان أو العلاقة. وكل نموذج مفاهيمي إنما يبنى من هذه الثلاثة. فمن أتقن تمييزها قرأ أي مسألة بلا التباس."
+  },
+  {
+   "template": "section",
+   "id": "dbf-model-conceptueel-p03",
+   "kicker": "الكيان",
+   "kicker_en": "Entities",
+   "title": "الكيان ونوعه",
+   "title_en": "Entity types",
+   "title_px": 92,
+   "items": [
+    "الكيان فرد معيّن",
+    "ونوع الكيان تصنيف",
+    "والقوي والضعيف"
+   ],
+   "reveal_at": "auto",
+   "duration": 27.0,
+   "narration": "نميّز بين الكيان ونوع الكيان: فالكيان فرد معيّن، ونوع الكيان تصنيف له. وأنواع الكيانات نوعان: قوية أو عادية، وضعيفة تعتمد في تعريفها على نوع آخر. فالتمييز هنا ليس دقة أكاديمية بل هو ما يحدّد كيف تصير الكيانات جداول لاحقًا."
+  },
+  {
+   "template": "section",
+   "id": "dbf-model-conceptueel-p04",
+   "kicker": "الخواص",
+   "kicker_en": "Attributes",
+   "title": "أنواع الخواص",
+   "title_en": "Kinds of attributes",
+   "title_px": 92,
+   "items": [
+    "مفتاحية ومشتقة",
+    "ومركّبة وأحادية القيمة",
+    "ومتعددة القيم وخاصية علاقة"
+   ],
+   "reveal_at": "auto",
+   "duration": 27.0,
+   "narration": "للخواص أنواع: الخاصية المفتاحية التي تميّز الكيان، والمشتقة التي تُحسب من غيرها، والمركّبة التي تتكوّن من أجزاء، وأحادية القيمة ومتعددة القيم، وخاصية العلاقة التي تنتمي إلى الرابطة. فكل نوع يُترجم إلى عمود أو جدول مختلف. فالاختيار الخاطئ يظهر لاحقًا في الجداول."
+  },
+  {
+   "template": "section",
+   "id": "dbf-model-conceptueel-p05",
+   "kicker": "العلاقات",
+   "kicker_en": "Relationships",
+   "title": "درجة العلاقة",
+   "title_en": "Degree",
+   "title_px": 92,
+   "items": [
+    "درجة العلاقة: واحد لواحد",
+    "وواحد لكثير",
+    "وكثير لكثير"
+   ],
+   "reveal_at": "auto",
+   "duration": 27.0,
+   "narration": "العلاقات تُوصف بدرجة العلاقة: واحد لواحد، وواحد لكثير، وكثير لكثير. والدرجة هي ما يحدّد أين يوضع المفتاح الأجنبي حين تُترجم إلى جداول. فمن رسم العلاقة بدرجة خاطئة احتاج جدولًا زائدًا أو فقد معلومة. فالتصميم هنا يوفّر عملًا لاحقًا."
+  },
+  {
+   "template": "section",
+   "id": "dbf-model-conceptueel-p06",
+   "kicker": "البداية",
+   "kicker_en": "Getting started",
+   "title": "كيف تبدأ",
+   "title_en": "How to start",
+   "title_px": 92,
+   "items": [
+    "اقرأ نص المسألة",
+    "واستخرج أنواع الكيانات أولًا",
+    "ثم الخواص ثم العلاقات"
+   ],
+   "reveal_at": "auto",
+   "duration": 27.0,
+   "narration": "الطريقة التي يُنصح بها للبدء: اقرأ نص المسألة، ثم استخرج أنواع الكيانات أولًا، ثم الخواص، ثم العلاقات. فترتيب الأسئلة يقلّل الالتباس: حين تعرف الكيانات صار للخواص موضع تنتمي إليه. فمن بدأ بالخواص ضاع في قائمة بلا بنية."
+  },
+  {
+   "template": "section",
+   "id": "dbf-model-conceptueel-p07",
+   "kicker": "التدوين",
+   "kicker_en": "Notation",
+   "title": "التدوين",
+   "title_en": "ERD notation",
+   "title_px": 92,
+   "items": [
+    "مخطط الكيانات والعلاقات",
+    "له رموز متّفق عليها",
+    "فالرسم يُقرأ من غير شرح"
+   ],
+   "reveal_at": "auto",
+   "duration": 27.0,
+   "narration": "مخطط الكيانات والعلاقات له تدوين متّفق عليه: رموز للكيانات والخواص والعلاقات. فالمخطط يُقرأ من غير شرح إضافي. وهذا هو معنى أن يكون التدوين لغة: من عرف الرموز قرأ مخطط غيره. فاتّباع التدوين جزء من التصميم لا زينة عليه."
+  },
+  {
+   "template": "closing",
+   "id": "dbf-model-conceptueel-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "نموذج البيانات المفاهيمي: تمارين",
+   "title_en": "Conceptual data model: exercises",
+   "title_px": 84,
+   "byline": "الفصل التالي · نموذج البيانات المفاهيمي: تمارين",
+   "url": "/book/database-foundations/model-conceptueel-oefeningen/index",
+   "note": "Database Foundations — Steven Engels, Jan Van Hee and Bram Van Impe (المصدر لا يذكر ترخيصًا)",
+   "reveal_at": "auto",
+   "duration": 23.0,
+   "narration": "في الفصل التالي نطبّق ما تعلّمناه على تمارين متدرّجة في نمذجة نادٍ للشباب."
+  }
+ ]
+}

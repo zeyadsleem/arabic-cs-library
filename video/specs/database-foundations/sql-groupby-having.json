@@ -1,0 +1,138 @@
+{
+ "id": "database-foundations/sql-groupby-having",
+ "book": "database-foundations",
+ "title": "The GROUP BY and HAVING clauses in detail (بنتا GROUP BY و HAVING بالتفصيل)",
+ "head_left": "Database Foundations (أسس قواعد البيانات)",
+ "head_right": "Chapter 10 · The GROUP BY and HAVING clauses in detail (الفصل العاشر: بنتا GROUP BY و HAVING بالتفصيل)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/database-foundations/sql-groupby-having--index.md",
+  "narration_source": "Written from that page's own Arabic text; every card line is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "dbf-sql-groupby-having-p01",
+   "eyebrow": "Database Foundations",
+   "eyebrow_en": "",
+   "title": "بنتا GROUP BY و HAVING بالتفصيل",
+   "title_en": "The GROUP BY and HAVING clauses in detail",
+   "title_px": 92,
+   "byline": "الفصل العاشر",
+   "lede": "تجميع الصفوف في مجموعات، وحساب دالّة لكل مجموعة، ثم تصفية المجموعات نفسها ببند HAVING.",
+   "stats": [
+    {
+     "value": "2",
+     "label": "بندان"
+    },
+    {
+     "value": "1",
+     "label": "لكل مجموعة"
+    },
+    {
+     "value": "1",
+     "label": "ترتيب التنفيذ"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 36.5,
+   "narration": "حتى الآن كان كل صف وحدة مستقلة. لكن كثيرًا من الأسئلة يسأل عن مجموعات: كم عدد الطلاب في كل صف، وما متوسط العلامات لكل مادة. فالبندان GROUP BY و HAVING هما أداة هذا النوع من الأسئلة."
+  },
+  {
+   "template": "section",
+   "id": "dbf-sql-groupby-having-p02",
+   "kicker": "التجميع",
+   "kicker_en": "Grouping",
+   "title": "تجميع الصفوف",
+   "title_en": "Grouping rows",
+   "title_px": 92,
+   "items": [
+    "الصفوف ذات القيمة نفسها",
+    "تصير مجموعة واحدة",
+    "والنتيجة صف لكل مجموعة"
+   ],
+   "reveal_at": "auto",
+   "duration": 36.5,
+   "narration": "بند GROUP BY يجمع الصفوف التي تتشارك قيمة في عمود ما في مجموعة واحدة. ونتيجة الاستعلام تصير صفًّا واحدًا لكل مجموعة لا لكل صف. فعدد الصفوف في النتيجة هو عدد المجموعات. وهذا تحوّل في معنى السؤال لا في شكله فقط."
+  },
+  {
+   "template": "section",
+   "id": "dbf-sql-groupby-having-p03",
+   "kicker": "الدوال",
+   "kicker_en": "Aggregates",
+   "title": "دالّة لكل مجموعة",
+   "title_en": "Aggregate functions",
+   "title_px": 92,
+   "items": [
+    "العدّ والجمع",
+    "والمتوسط والأقصى",
+    "تُحسب داخل المجموعة"
+   ],
+   "reveal_at": "auto",
+   "duration": 35.5,
+   "narration": "مع التجميع تُستخدم دوالّ تجميعية: العدّ والجمع والمتوسط والأقصى والأدنى. وكل واحدة تُحسب داخل المجموعة لا على الجدول كله. فمن خلط بين الاثنين حصل على رقم صحيح لسؤال آخر. فالسياق هو ما يعطي الرقم معناه."
+  },
+  {
+   "template": "section",
+   "id": "dbf-sql-groupby-having-p04",
+   "kicker": "الشرط",
+   "kicker_en": "HAVING",
+   "title": "تصفية المجموعات",
+   "title_en": "Filtering groups",
+   "title_px": 92,
+   "items": [
+    "بند WHERE يصفّي الصفوف",
+    "بند HAVING يصفّي المجموعات",
+    "ولا يُستبدل أحدهما بالآخر"
+   ],
+   "reveal_at": "auto",
+   "duration": 34.5,
+   "narration": "بند HAVING يصفّي المجموعات بعد تكوينها، كما يصفّي WHERE الصفوف قبل التجميع. فالشرط على عدد أفراد المجموعة مكانه HAVING لا WHERE. وخلط الموضعين يعطي خطأً أو نتيجة بلا معنى. فالتسلسل هنا هو نصف الفهم."
+  },
+  {
+   "template": "section",
+   "id": "dbf-sql-groupby-having-p05",
+   "kicker": "التسلسل",
+   "kicker_en": "Execution order",
+   "title": "ترتيب التنفيذ",
+   "title_en": "Execution order",
+   "title_px": 92,
+   "items": [
+    "من الجدول",
+    "ثم الشرط ثم التجميع",
+    "ثم شرط المجموعات"
+   ],
+   "reveal_at": "auto",
+   "duration": 36.5,
+   "narration": "ترتيب التنفيذ يفسّر لماذا يعمل كل بند كما يعمل: يُقرأ الجدول، ثم يُصفّى بالشرط، ثم تُجمَّع الصفوف، ثم تُصفّى المجموعات، ثم تُرتَّب النتيجة. فحين تعرف هذا التسلسل لم تعد تحتاج إلى حفظ القواعد. صار كل بند في موضعه الطبيعي."
+  },
+  {
+   "template": "closing",
+   "id": "dbf-sql-groupby-having-p06",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "بند ORDER BY بالتفصيل",
+   "title_en": "The ORDER BY clause in detail",
+   "title_px": 84,
+   "byline": "الفصل التالي · بند ORDER BY بالتفصيل",
+   "url": "/book/database-foundations/sql-orderby/index",
+   "note": "Database Foundations — Steven Engels, Jan Van Hee and Bram Van Impe (المصدر لا يذكر ترخيصًا)",
+   "reveal_at": "auto",
+   "duration": 31.5,
+   "narration": "في الفصل التالي نرتّب النتيجة: بند ORDER BY."
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "id": "database-foundations/sql-innerjoin",
+ "book": "database-foundations",
+ "title": "Combining tables with INNER JOIN (ربط الجداول بواسطة INNER JOIN)",
+ "head_left": "Database Foundations (أسس قواعد البيانات)",
+ "head_right": "Chapter 14 · Combining tables with INNER JOIN (الفصل الرابع عشر: ربط الجداول بواسطة INNER JOIN)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/database-foundations/sql-innerjoin--index.md",
+  "narration_source": "Written from that page's own Arabic text; every card line is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "dbf-sql-innerjoin-p01",
+   "eyebrow": "Database Foundations",
+   "eyebrow_en": "",
+   "title": "ربط الجداول بواسطة INNER JOIN",
+   "title_en": "Combining tables with INNER JOIN",
+   "title_px": 92,
+   "byline": "الفصل الرابع عشر",
+   "lede": "الربط الصريح والضمني، وما يعنيه INNER، وكيف يتعامل مع الصفوف التي لا تقابل شيئًا.",
+   "stats": [
+    {
+     "value": "2",
+     "label": "صيغتان"
+    },
+    {
+     "value": "1",
+     "label": "شرط الربط"
+    },
+    {
+     "value": "1",
+     "label": "صفوف لا تظهر"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 20.0,
+   "narration": "ربط الجداول بواسطة INNER JOIN هو الصيغة الصريحة لما رأيناه ضمنيًا في شرط التساوي. فالفصل يعرض الصيغتين، ومعنى كلمة INNER، ومصير الصفوف التي لا تقابل صفًّا في الجدول الآخر."
+  },
+  {
+   "template": "section",
+   "id": "dbf-sql-innerjoin-p02",
+   "kicker": "الضمني",
+   "kicker_en": "Implicit",
+   "title": "الربط الضمني",
+   "title_en": "The implicit form",
+   "title_px": 92,
+   "items": [
+    "جدولان في FROM",
+    "وشرط تساوٍ في WHERE",
+    "والنتيجة واحدة"
+   ],
+   "reveal_at": "auto",
+   "duration": 25.0,
+   "narration": "الصيغة الضمنية تكتب الجدولين في بند FROM ثم تضع شرط التساوي في WHERE. والنتيجة هي نفسها التي يعطيها الربط الصريح. فالفرق في الشكل لا في المعنى. لكن الصيغة الصريحة تفصل شرط الربط عن شروط التصفية. وهذا الفصل يجعل الاستعلام يُقرأ بنيته."
+  },
+  {
+   "template": "section",
+   "id": "dbf-sql-innerjoin-p03",
+   "kicker": "الصريح",
+   "kicker_en": "Explicit",
+   "title": "الربط الصريح",
+   "title_en": "The explicit form",
+   "title_px": 92,
+   "items": [
+    "JOIN ثم شرط ON",
+    "والشرط ملاصق للربط",
+    "فالبنية ظاهرة"
+   ],
+   "reveal_at": "auto",
+   "duration": 25.0,
+   "narration": "الصيغة الصريحة تكتب JOIN بين الجدولين ثم شرط ON. فالشرط ملاصق لعملية الربط التي يخصّها، وشروط التصفية تبقى في WHERE. وهذا الترتيب يجعل القارئ يعرف أي شرط يفعل ماذا. فالوضوح هنا ليس ذوقًا بل هو ما يمنع خطأ التصفية."
+  },
+  {
+   "template": "section",
+   "id": "dbf-sql-innerjoin-p04",
+   "kicker": "المعنى",
+   "kicker_en": "Inner",
+   "title": "معنى INNER",
+   "title_en": "What inner means",
+   "title_px": 92,
+   "items": [
+    "الصفوف المتقابلة فقط",
+    "وما لا يقابل لا يظهر",
+    "فيُفقد صف كامل"
+   ],
+   "reveal_at": "auto",
+   "duration": 25.0,
+   "narration": "كلمة INNER تعني أن النتيجة تحتفظ بالصفوف المتقابلة فقط: صف من كل جدول يشتركان في قيمة المفتاح. والصف الذي لا يقابل شيئًا لا يظهر أصلًا. فمن ربط جدولين وأحصى النتيجة وجدها أقلّ من صفوف أحدهما. وهذا ليس خطأً بل معنى الربط الداخلي."
+  },
+  {
+   "template": "section",
+   "id": "dbf-sql-innerjoin-p05",
+   "kicker": "الخطر",
+   "kicker_en": "Risk",
+   "title": "الخطر الخفي",
+   "title_en": "The hidden loss",
+   "title_px": 92,
+   "items": "الصفوف التي لا تقابل",
+   "reveal_at": "auto",
+   "duration": 25.0,
+   "narration": "الصفوف التي لا تقابل شيئًا تختفي بلا رسالة ولا تحذير. فقد يُفقد صف مهم من النتيجة ولا يظهر ذلك في العدد إلّا لمن قارنه بعدد الجدول. فمن احتاج الاحتفاظ بكل صفوف أحد الجانبين احتاج ربطًا خارجيًا. والسؤال الذي يُطرح قبل الربط: أي جانب يجب أن يبقى كاملًا؟"
+  },
+  {
+   "template": "closing",
+   "id": "dbf-sql-innerjoin-p06",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "ربط الجداول بواسطة OUTER JOIN",
+   "title_en": "Combining tables with OUTER JOIN",
+   "title_px": 84,
+   "byline": "الفصل التالي · ربط الجداول بواسطة OUTER JOIN",
+   "url": "/book/database-foundations/sql-outerjoin/index",
+   "note": "Database Foundations — Steven Engels, Jan Van Hee and Bram Van Impe (المصدر لا يذكر ترخيصًا)",
+   "reveal_at": "auto",
+   "duration": 22.0,
+   "narration": "في الفصل التالي نكمل الصورة: الربط الخارجي OUTER JOIN."
+  }
+ ]
+}

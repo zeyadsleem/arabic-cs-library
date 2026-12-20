@@ -1,0 +1,99 @@
+{
+ "id": "frontend-architecture/implementing--exercise-5-component-breakdown",
+ "book": "frontend-architecture",
+ "title": "Exercise 5: Component Breakdown (التمرين 5: تقسيم المكونات)",
+ "head_left": "Frontend Architecture (معمارية الواجهات الأمامية)",
+ "head_right": "Implementing · Lesson 31 (التنفيذ · الدرس الحادي والثلاثون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/frontend-architecture/implementing--exercise-5-component-breakdown.md",
+  "narration_source": "Written from that page's own Arabic transcript; every card line is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "fea-implementing--exercise-5-component-breakdown-p01",
+   "kicker": "المطلوب",
+   "kicker_en": "The task",
+   "title": "قسّم وحدة المطعم",
+   "title_en": "Split the module",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "من مواصفات Figma",
+    "بالتسلسل الهرمي السابق",
+    "وأعطِ كل مكوّن اسمًا"
+   ],
+   "narration": "المطلوب أن تقسّم وحدة المطعم من مواصفات Figma إلى مكونات باستخدام التسلسل الهرمي الذي رأيناه في الفيديو السابق. ولا تقلق بشأن المكونات المشتركة والشاشات، بل ركّز على الميزات والمكونات، وعلى إعطاء كل مكوّن اسمًا جيدًا. فالتسمية نصف التقسيم.",
+   "reveal_at": "auto",
+   "duration": 12.0
+  },
+  {
+   "template": "section",
+   "id": "fea-implementing--exercise-5-component-breakdown-p02",
+   "kicker": "التنفيذ",
+   "kicker_en": "The implementation",
+   "title": "نفّذ في الشيفرة",
+   "title_en": "In code",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "نفّذ الوحدة وفق تقسيمك",
+    "بمحتوى مؤقت يكفي",
+    "واستعن بمثال وحدة أخرى"
+   ],
+   "narration": "ثم نفّذ الوحدة في قاعدة الشيفرة وفق تقسيمك للمكونات. ولا تقلق بشأن التنفيذ الفعلي، فيمكنك استخدام محتوى مؤقت في مكوناتك. وألقِ نظرة على وحدة التوصيل في قاعدة الشيفرة كمثال. فالتمرين عن البنية لا عن الوظيفة.",
+   "reveal_at": "auto",
+   "duration": 12.0
+  },
+  {
+   "template": "section",
+   "id": "fea-implementing--exercise-5-component-breakdown-p03",
+   "kicker": "المثال",
+   "kicker_en": "The example",
+   "title": "تقسيم جاهز",
+   "title_en": "A sample split",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "مشترك وشاشات",
+    "وميزات ومكونات",
+    "وتفصيل تحت كل منها"
+   ],
+   "narration": "الصفحة تعرض تقسيمًا كمثال على وحدة أخرى: مشترك وشاشات وميزات ومكونات، ثم تفصيل تحت كل منها مثل الترويسة ومعلومات المطعم وشريط البحث. فالمثال يعطيك شكل الشجرة قبل أن ترسم شجرتك. والقيمة في المستويات لا في الأسماء.",
+   "reveal_at": "auto",
+   "duration": 12.0
+  },
+  {
+   "template": "closing",
+   "id": "fea-implementing--exercise-5-component-breakdown-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التمرين 5: الحل",
+   "title_en": "Exercise 5: Solution",
+   "title_px": 88,
+   "byline": "الدرس التالي · التمرين 5: الحل",
+   "url": "/book/frontend-architecture/implementing/exercise-5-solution",
+   "note": "أساسيات معمارية الواجهات الأمامية — ماكسي فيريرا، المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+   "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن التمرين 5: الحل.",
+   "reveal_at": "auto",
+   "duration": 7
+  }
+ ]
+}

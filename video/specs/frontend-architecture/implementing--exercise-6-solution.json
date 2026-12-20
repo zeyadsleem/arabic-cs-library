@@ -1,0 +1,99 @@
+{
+ "id": "frontend-architecture/implementing--exercise-6-solution",
+ "book": "frontend-architecture",
+ "title": "Exercise 6: Solution (التمرين 6: الحل)",
+ "head_left": "Frontend Architecture (معمارية الواجهات الأمامية)",
+ "head_right": "Implementing · Lesson 35 (التنفيذ · الدرس الخامس والثلاثون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/frontend-architecture/implementing--exercise-6-solution.md",
+  "narration_source": "Written from that page's own Arabic transcript; every card line is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "fea-implementing--exercise-6-solution-p01",
+   "kicker": "البداية",
+   "kicker_en": "The start",
+   "title": "دالة جديدة للجلب",
+   "title_en": "A new fetch",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "نوع التقييمات من الدرس السابق",
+    "ودالة جلب لنقطة المراجعات",
+    "تشبه الدوال الأخرى"
+   ],
+   "narration": "بدأ الحل بنوع التقييمات الذي شُرح في الفيديو السابق، ثم دالة جديدة في وحدة واجهة البرمجة تستخدم دالة جلب عادية تستدعي نقطة نهاية المراجعات. وهي تشبه الدوال الأخرى تمامًا إلا في نقطة النهاية. فالتناسق هنا مقصود: القارئ يعرف الشكل قبل أن يقرأ التفصيل.",
+   "reveal_at": "auto",
+   "duration": 12.0
+  },
+  {
+   "template": "section",
+   "id": "fea-implementing--exercise-6-solution-p02",
+   "kicker": "النموذج",
+   "kicker_en": "The model",
+   "title": "دالة تجميع",
+   "title_en": "Aggregating",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "تأخذ معرّف مطعم",
+    "وتستدعي نقطتين",
+    "وتعيد كائن التقييمات"
+   ],
+   "narration": "ثم دالة في وحدة المطعم تعطي تقييمات المطعم: تأخذ معرّف مطعم وتعيد وعدًا يتوافق مع نوع التقييمات. وهي وحدة تجميع تستدعي نقطتين مختلفتين: نقطة نهاية المطعم ونقطة نهاية مراجعات المطعم، ثم تعيد التقييم وعدد التقييمات من الأولى والمراجعات من الثانية. فالتجميع هو عمل النموذج.",
+   "reveal_at": "auto",
+   "duration": 12.0
+  },
+  {
+   "template": "section",
+   "id": "fea-implementing--exercise-6-solution-p03",
+   "kicker": "السؤال",
+   "kicker_en": "The open question",
+   "title": "ماذا لو استُدعيت مرارًا",
+   "title_en": "Repeated calls",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "استدعاء الدالة عشر مرات",
+    "يعني عشر رحلات شبكة",
+    "فتحتاج تخزينًا مؤقتًا"
+   ],
+   "narration": "قد تتساءل عمّا لم يُذكر سابقًا: ماذا يحدث إن استدعيت هذه الدالة عدة مرات؟ فكل استدعاء يعني رحلة شبكة جديدة، والواجهة لا تحتفظ بشيء. فالسؤال يفتح باب التخزين المؤقت، وهو موضوع يُترك للقارئ. فالحل هنا صحيح ومحدود، ومعرفة حدّه جزء من الحل.",
+   "reveal_at": "auto",
+   "duration": 12.0
+  },
+  {
+   "template": "closing",
+   "id": "fea-implementing--exercise-6-solution-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "ضوابط الحماية والقيود",
+   "title_en": "Guardrails and Constraints",
+   "title_px": 88,
+   "byline": "الدرس التالي · ضوابط الحماية والقيود",
+   "url": "/book/frontend-architecture/implementing/guardrails-and-constraints",
+   "note": "أساسيات معمارية الواجهات الأمامية — ماكسي فيريرا، المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+   "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن ضوابط الحماية والقيود.",
+   "reveal_at": "auto",
+   "duration": 7
+  }
+ ]
+}
