@@ -427,6 +427,12 @@ def _page_name_forms(page_title):
     first, and either of those with the page's own leading ordinal dropped.
     """
     half = printed_arabic_half(page_title)
+    if not half and _has_arabic(page_title or ""):
+        # A page whose title is Arabic with no Latin half in front of it prints Arabic
+        # of its own just as plainly as one written "Latin (Arabic)". split_page_title
+        # only reads the bracketed half, so without this such a page was treated as
+        # having no Arabic and its card was judged by the row's label instead.
+        half = (page_title or "").strip()
     if not half:
         return [], ""
     forms = [half]
@@ -551,6 +557,11 @@ _GLUED_WAW = re.compile(r"\u0648(?=[A-Za-z`])")
 # verbatim: (card Arabic line, destination's printed title).
 LEAD_TWO_SHAPES = []
 
+# Cards whose destination prints no Arabic to judge them by: (card Arabic line,
+# destination's printed title, the row's label). Report-only, so the number stays
+# visible instead of the gate silently passing what it cannot read.
+LEAD_NO_PAGE_ARABIC = []
+
 
 def _needs_two_shapes(title):
     """True when the destination's own name cannot be printed verbatim by a card.
@@ -591,8 +602,11 @@ def _closing_distinct_case(card_title, card_title_en, page_title, label=None,
     card: where a label disagrees with its page, the label is the artefact at fault and
     is failed under its own check name (gate_label_defects), never the card.
 
-    The label is still read as a fallback, for a card whose destination page is not on
-    disk to judge it by.
+    The row's label is not read at all. main, 20 Dec 2026: "A card is owned by the
+    page. A label is owned by the page." A card whose destination prints no Arabic -
+    an off-site url, a page missing from disk, or a Latin-only title - is therefore
+    reported as a lead instead of judged against the label, because a label used as a
+    card's authority is one artefact standing in for another's owner.
 
     A destination that prints no Arabic at all has no name to carry, so the card prints
     that name in both lines, which is the one case where the two lines may match.
@@ -636,67 +650,17 @@ def _closing_distinct_case(card_title, card_title_en, page_title, label=None,
                         f"prints the same text in both lines ({arabic!r}) and its destination page "
                         f"prints Arabic of its own")
                 return True, ""
-        if not label:
-            if _needs_two_shapes(printed) and _latin_run_of(latin, printed):
-                LEAD_TWO_SHAPES.append((arabic, printed))
-                return True, ""
-            return False, (
-                f"prints {arabic!r} where its destination page prints {half!r}; the Arabic line "
-                f"carries the page's own Arabic, whole or as a contiguous run of it")
-
-    if label:
-        unknown = label_chrome_unknown(label)
-        if unknown and _k(arabic) != _k(label_name(label)):
-            return False, (
-                f"opens its destination's label with {unknown!r}, which is not one of the known "
-                f"chrome words ({', '.join(LABEL_CHROME_WORDS)}); if it is chrome the list needs "
-                f"it, and if it is part of the name the card should print it")
-        label = label_name(label)
-        if _k(arabic) != _k(label):
-            run = _is_contiguous_run(arabic, label)
-            if not run:
-                return False, (
-                    f"prints {arabic!r} where the destination's video label is {label!r}; the "
-                    f"Arabic line carries the label verbatim, because the label is what a reader "
-                    f"carries from the card to the page, and it is not a contiguous run of that "
-                    f"label either")
-            rivals = _shorter_string_rivals(arabic, book_names)
-            if rivals:
-                shown = ", ".join(repr(r) for r in sorted(rivals)[:3])
-                return False, (
-                    f"prints {arabic!r}, which is a contiguous run of its destination's own name, "
-                    f"but {len(rivals)} other page(s) in {book or 'this book'} carry that same "
-                    f"string ({shown}), so the shortening is ambiguous within the book")
-        if not single_line and _k(latin) == _k(arabic) and _has_arabic(label):
-            return False, (
-                f"prints the same text in both lines ({arabic!r}) and this destination's label "
-                f"has Arabic to print")
-        return True, ""
-
-    if not half:
-        if _k(arabic) != _k(printed):
-            return False, (
-                f"prints {arabic!r} where the destination page prints {printed!r} and carries "
-                f"no Arabic of its own, so the Arabic line is invented")
-        return True, ""
-
-    accepted = [half]
-    name = arabic_name_in_half(half)
-    if name:
-        accepted.append(name)
-    if not any(_k(arabic) == _k(a) for a in accepted):
-        if name:
-            return False, (
-                f"prints {arabic!r} where the destination page's own printed Arabic is {name!r} "
-                f"(or the whole printed half {half!r}); the Arabic line carries one of them, "
-                f"nothing invented and nothing shortened")
+        if _needs_two_shapes(printed) and _latin_run_of(latin, printed):
+            LEAD_TWO_SHAPES.append((arabic, printed))
+            return True, ""
         return False, (
-            f"prints {arabic!r} where the destination page's own printed Arabic half is {half!r}; "
-            f"the Arabic line carries that half verbatim, nothing invented and nothing tidied")
-    if _k(latin) == _k(arabic):
-        return False, (
-            f"prints the same text in both lines ({arabic!r}) and this destination has an Arabic "
-            f"half to print")
+            f"prints {arabic!r} where its destination page prints {half!r}; the Arabic line "
+            f"carries the page's own Arabic, whole or as a contiguous run of it")
+
+    # No page-side Arabic to judge the card by: an off-site url, a destination missing
+    # from disk, or a page whose title prints Latin only. The row's video label is not a
+    # substitute authority (main, 20 Dec 2026), so the card is reported as a lead.
+    LEAD_NO_PAGE_ARABIC.append((arabic, printed, label))
     return True, ""
 
 
@@ -731,8 +695,15 @@ _CLOSING_DISTINCT_FIXTURES = [
      "a label's ordinal is chrome and the title prints the name"),
     ("الحلقة المفقودة", "The missing loop", "", "الفيديو الثالث · الحلقة المفقودة", True,
      "a title that legitimately begins with a chrome word keeps it"),
-    ("المجموعات", "Sets", "", "الدرس الأول · المجموعات", False,
-     "a label opening with a word outside the chrome list fails and names the word"),
+    # main's rule of 20 Dec 2026: the page owns the card and the page owns the label,
+    # so a label that disagrees with a page printing Arabic cannot rescue a card that
+    # names something else. The label is failed by gate_label_defects instead.
+    ("تصميم REST", "REST design",
+     "تصميم الواجهة: لماذا يبدأ كل شيء من هنا",
+     "الفيديو الحادي عشر · تصميم REST", False,
+     "a label that disagrees with a page printing Arabic does not rescue the card"),
+    ("المجموعات", "Sets", "", "الدرس الأول · المجموعات", True,
+     "a destination that prints no Arabic is a lead, not a label judgement"),
     ("API", "API", "API", None, True, "no label, a destination that prints no Arabic at all"),
     ("التشغيل الآلي", "DevOps", "DevOps - Advanced (DevOps - متقدّم)", None, False,
      "no label, Arabic line invented"),
