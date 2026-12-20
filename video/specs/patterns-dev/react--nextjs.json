@@ -1,0 +1,158 @@
+{
+  "id": "patterns-dev/react--nextjs",
+  "book": "patterns-dev",
+  "title": "Overview of Next.js (نظرة عامة على Next.js)",
+  "head_left": "Patterns.dev — Web Design Patterns (أنماط تصميم تطبيقات الويب)",
+  "head_right": "React patterns (أنماط React)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "content/patterns-dev/react--nextjs.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "patterns-dev-nextjs-p01",
+      "eyebrow": "أنماط العرض",
+      "eyebrow_en": "Rendering patterns",
+      "title": "نظرة عامة على Next.js",
+      "title_en": "Overview of Next.js",
+      "title_px": 118,
+      "byline": "Lydia Hallie & Addy Osmani",
+      "lede": "إطار React كامل المكدس، محسّن للإنتاج، ومبني حول موجه التطبيقات ومكوّنات الخادم. كثير من أنماط هذا الفصل يتحقق داخله.",
+      "stats": [
+        {
+          "value": "App Router",
+          "label": "التوجيه الحديث"
+        },
+        {
+          "value": "RSC",
+          "label": "مكوّنات الخادم"
+        },
+        {
+          "value": "Vercel",
+          "label": "من أنشأه"
+        }
+      ],
+      "reveal_at": 2.2,
+      "narration": "بعد الأنماط التي رأيناها، يأتي الإطار الذي يجمعها. Next.js الذي أنشأته Vercel إطار عمل React كامل المكدس ومحسّن للإنتاج، ويركّز في تحديثاته الحديثة على موجه التطبيقات ومكوّنات الخادم."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-nextjs-p02",
+      "kicker": "التوجيه",
+      "kicker_en": "Routing",
+      "title": "مجلد app يصف المسارات",
+      "title_en": "A folder that describes routes",
+      "title_px": 82,
+      "item_px": 28,
+      "item_pad": 12,
+      "items": [
+        "page.tsx لكل مسار",
+        "layout.tsx يلفّ مجموعة مسارات",
+        "[slug] للمسار الديناميكي",
+        "...slug يلتقط الباقي"
+      ],
+      "reveal_at": 2.6,
+      "narration": "قدّم Next.js موجه التطبيقات أسلوبًا موصى به لبناء التطبيقات. المجلد app يصف المسارات: ملف page يمثل صفحة، وملف layout يمثل غلافًا يطبق على مجموعة مسارات، والأقواس المربعة تعني مقطعًا ديناميكيًا، والثلاث نقاط تلتقط بقية المسار، ومجموعات المسارات والمسارات المتوازية تنظم الشيفرة دون تغيير عنوان الصفحة."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-nextjs-p03",
+      "kicker": "العرض",
+      "kicker_en": "Rendering",
+      "title": "هجين بحسب الصفحة",
+      "title_en": "Hybrid, page by page",
+      "title_px": 88,
+      "item_px": 32,
+      "item_pad": 16,
+      "items": [
+        "توليد ساكن أو عرض من الخادم",
+        "اختيار لكل مسار",
+        "تقسيم الشيفرة تلقائيًا"
+      ],
+      "reveal_at": 2.6,
+      "narration": "من أهم ما يقدمه الإطار العرض الهجين: يمكنك اختيار التوليد الساكن أو العرض من الخادم أو مزيج بينهما لكل مسار بحسب حاجته. ويأتي تقسيم الشيفرة مع البنية نفسها، فتصل إلى المتصفح الشيفرة التي تحتاجها الصفحة وحدها."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-nextjs-p04",
+      "kicker": "البيانات",
+      "kicker_en": "Data",
+      "title": "جلب في الخادم أولًا",
+      "title_en": "Fetch on the server first",
+      "title_px": 88,
+      "item_px": 32,
+      "item_pad": 16,
+      "items": [
+        "جلب البيانات في مكوّنات الخادم",
+        "إجراءات الخادم للكتابة",
+        "إمكانات المكدس الكامل"
+      ],
+      "reveal_at": 2.6,
+      "narration": "جلب البيانات في موجه التطبيقات يميل إلى الخادم: المكوّن الخادمي يجلب ما يحتاجه ويعيد HTML، وإجراءات الخادم تتولى الكتابة. هذا ما يجعل الإطار كامل المكدس لا مكتبة واجهة فقط، ويقلّل الشيفرة التي تصل إلى المتصفح."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-nextjs-p05",
+      "kicker": "الأداء",
+      "kicker_en": "Performance",
+      "title": "صور وخطوط وسكربتات",
+      "title_en": "Images, fonts, scripts",
+      "title_px": 88,
+      "item_px": 32,
+      "item_pad": 16,
+      "items": [
+        "مكونات تحسين مدمجة",
+        "معالجة الصور والخطوط",
+        "وسيط للتوجيه المتقدم"
+      ],
+      "reveal_at": 2.6,
+      "narration": "يضم الإطار مكونات أداء مدمجة للصور والخطوط والسكربتات، ويضيف وسيطًا للتوجيه المتقدم. هذه المكونات هي موضوع الدرس التالي بالتفصيل، لأنها ما يجعل تحسين مقاييس الويب الأساسية جزءًا من الإطار لا عملًا لاحقًا."
+    },
+    {
+      "template": "takeaway",
+      "id": "patterns-dev-nextjs-p06",
+      "eyebrow": "خلاصة الدرس",
+      "eyebrow_en": "What stays with you",
+      "title": "إطار يجمع الأنماط",
+      "title_en": "A framework that gathers the patterns",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "app يصف المسارات بالملفات",
+        "العرض يُختار لكل مسار",
+        "الخادم يتولى البيانات"
+      ],
+      "reveal_at": 2.2,
+      "narration": "الخلاصة أن Next.js إطار يجمع أنماط العرض والتوجيه والبيانات في بنية واحدة. افهم مجلد app وملفاته، ثم اختر لكل مسار طريقة العرض التي تناسبه، ودع الخادم يحمل ما لا يحتاجه المتصفح."
+    },
+    {
+      "id": "patterns-dev-react--nextjs-closing",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تحسين تطبيقات Next.js وفق Core Web Vitals",
+      "title_en": "Optimize Next.js apps for the Core Web Vitals",
+      "title_px": 104,
+      "byline": "تحسين تطبيقات Next.js وفق Core Web Vitals",
+      "url": "/book/patterns-dev/react/nextjs-vitals/",
+      "note": "Patterns.dev — Lydia Hallie & Addy Osmani (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+      "reveal_at": "auto",
+      "narration": "يبقى السؤال: كيف يظهر هذا الإطار في الأرقام؟ الدرس التالي عن تحسين تطبيقات Next.js وفق مقاييس الويب الأساسية."
+    }
+  ]
+}

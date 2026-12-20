@@ -1,0 +1,157 @@
+{
+  "id": "patterns-dev/react--incremental-static-rendering",
+  "book": "patterns-dev",
+  "title": "Incremental Static Generation (التوليد الساكن التزايدي)",
+  "head_left": "Patterns.dev — Web Design Patterns (أنماط تصميم تطبيقات الويب)",
+  "head_right": "React patterns (أنماط React)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "content/patterns-dev/react--incremental-static-rendering.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "patterns-dev-incremental-static-rendering-p01",
+      "eyebrow": "أنماط العرض",
+      "eyebrow_en": "Rendering patterns",
+      "title": "التوليد الساكن التزايدي",
+      "title_en": "Incremental Static Generation",
+      "title_px": 118,
+      "byline": "Lydia Hallie & Addy Osmani",
+      "lede": "يبقى الموقع HTML ساكنًا يُقدَّم من ذاكرة مؤقتة، لكن مدخلاته تُحدَّث بعد النشر. صفحة قديمة تُخدم الآن، وتُجدَّد للزائر التالي.",
+      "stats": [
+        {
+          "value": "ISR",
+          "label": "الاسم المختصر"
+        },
+        {
+          "value": "revalidate",
+          "label": "نافذة الحداثة"
+        },
+        {
+          "value": "stale-while-revalidate",
+          "label": "نموذج السلوك"
+        }
+      ],
+      "reveal_at": 2.2,
+      "narration": "للتوليد الساكن الصرف حد صارم: أي تغيير يستلزم إعادة بناء الموقع ونشره كله. في موقع توثيق صغير لا يلاحظ أحد ذلك، لكن في سوق فيه مئة ألف صفحة منتج يصبح الأمر خط أنابيب ثقيلًا. التوليد الساكن التزايدي يخفف هذا القيد."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-incremental-static-rendering-p02",
+      "kicker": "ما يفعله",
+      "kicker_en": "What it does",
+      "title": "ساكن يُقدَّم، ويُحدَّث لاحقًا",
+      "title_en": "Served static, updated later",
+      "title_px": 86,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "الصفحة تُعرض إلى HTML",
+        "الخدمة من ذاكرة CDN المؤقتة",
+        "التحديث بعد النشر بمؤقت أو حدث"
+      ],
+      "reveal_at": 2.6,
+      "narration": "يبقي النمط الموقع معروضًا إلى HTML ويُقدَّم من ذاكرة الشبكة المؤقتة، لكنه يسمح بتحديث مدخلات تلك الذاكرة بعد النشر، إما وفق مؤقت أو استجابة لحدث ما. الموقع يبقى سريعًا، والمحتوى يبقى قابلًا للتجديد دون بناء كامل."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-incremental-static-rendering-p03",
+      "kicker": "نموذج السلوك",
+      "kicker_en": "The behavior",
+      "title": "قديم يُخدم ويُجدَّد في الخلفية",
+      "title_en": "Old is served, fresh is built behind",
+      "title_px": 84,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "الطلب يحصل على HTML المخزّن فورًا",
+        "إن تجاوز نافذة الحداثة يُعاد توليده",
+        "لا أحد ينتظر إعادة التوليد"
+      ],
+      "reveal_at": 2.6,
+      "narration": "نموذج السلوك هو الأسلوب الكلاسيكي في ذاكرة HTTP، أي خدمة نسخة قديمة مع إعادة تحقق في الخلفية. يحصل الطلب على HTML المخزّن فورًا، وإذا تجاوز المدخل نافذة حداثته أعاد الإطار توليده في الخلفية من أجل الزائر التالي. لا أحد ينتظر إعادة التوليد."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-incremental-static-rendering-p04",
+      "kicker": "قدرتان",
+      "kicker_en": "Two abilities",
+      "title": "مسارات جديدة ومسارات قديمة",
+      "title_en": "New paths and existing ones",
+      "title_px": 84,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "توليد المسار عند أول طلب",
+        "إعادة تحقق بعد فاصل زمني",
+        "أو بعد طلب إبطال صريح"
+      ],
+      "reveal_at": 2.6,
+      "narration": "النمط في الحقيقة قدرتان مترابطتان: توليد المسارات الجديدة عند أول طلب ثم تخزينها، وإعادة التحقق من المسارات الحالية إما بعد فاصل زمني أو بعد طلب إبطال صريح. في التوجيه الحديث تضبط النافذة على مستوى المسار أو لكل عملية جلب، فيمكن لبيانات مختلفة في الصفحة نفسها أن تحمل نوافذ مختلفة."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-incremental-static-rendering-p05",
+      "kicker": "متى يناسب",
+      "kicker_en": "When it fits",
+      "title": "محتوى كبير يتغير ببطء",
+      "title_en": "Large content that changes slowly",
+      "title_px": 86,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "كتالوجات وصفحات منتجات",
+        "محتوى يُفهرس ويحتاج سرعة",
+        "لا يصلح لبيانات لكل مستخدم"
+      ],
+      "reveal_at": 2.6,
+      "narration": "يناسب النمط المواقع الكبيرة التي يتغير محتواها ببطء ويحتاج إلى سرعة وفهرسة، مثل كتالوجات المنتجات وصفحات المقالات. ولا يصلح للبيانات الخاصة بكل مستخدم أو للحظات التي يجب أن تكون فيها الصفحة محدثة الآن، فثمة مقايضات بين الحداثة والسرعة."
+    },
+    {
+      "template": "takeaway",
+      "id": "patterns-dev-incremental-static-rendering-p06",
+      "eyebrow": "خلاصة الدرس",
+      "eyebrow_en": "What stays with you",
+      "title": "ساكن لكن حيّ",
+      "title_en": "Static but alive",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "البناء الكامل ليس الطريق الوحيد",
+        "الحداثة نافذة تُضبط",
+        "افهم المقايضات قبل الاختيار"
+      ],
+      "reveal_at": 2.2,
+      "narration": "الخلاصة أن النمط يفصل بين سرعة التقديم وحداثة المحتوى: تُخدم الصفحة من ذاكرة مؤقتة، وتُجدَّد في الخلفية. اضبط نافذة الحداثة بحسب حساسية المحتوى، وتذكّر أن هذا ليس عرضًا من الخادم لكل طلب."
+    },
+    {
+      "id": "patterns-dev-react--incremental-static-rendering-closing",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "نظرة عامة على Next.js",
+      "title_en": "Overview of Next.js",
+      "title_px": 104,
+      "byline": "نظرة عامة على Next.js",
+      "url": "/book/patterns-dev/react/nextjs/",
+      "note": "Patterns.dev — Lydia Hallie & Addy Osmani (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+      "reveal_at": "auto",
+      "narration": "هذه القدرات لا تأتي من React وحدها. الإطار الذي يقدمها في هذا الفصل هو Next.js، وهو موضوع الدرس التالي."
+    }
+  ]
+}

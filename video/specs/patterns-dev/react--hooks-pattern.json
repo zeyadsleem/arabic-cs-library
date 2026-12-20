@@ -1,0 +1,157 @@
+{
+  "id": "patterns-dev/react--hooks-pattern",
+  "book": "patterns-dev",
+  "title": "Hooks Pattern (نمط الخطافات)",
+  "head_left": "Patterns.dev — Web Design Patterns (أنماط تصميم تطبيقات الويب)",
+  "head_right": "React patterns (أنماط React)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "content/patterns-dev/react--hooks-pattern.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "patterns-dev-hooks-pattern-p01",
+      "eyebrow": "أنماط التركيب",
+      "eyebrow_en": "Composition patterns",
+      "title": "نمط الخطافات",
+      "title_en": "Hooks Pattern",
+      "title_px": 118,
+      "byline": "Lydia Hallie & Addy Osmani",
+      "lede": "دالة تعيش داخل المكوّن، تحتفظ بالحالة وتشغّل الآثار وتقرأ السياق. النمط الذي أنهى نقاشات الأنماط القديمة في React.",
+      "stats": [
+        {
+          "value": "React 16.8",
+          "label": "أول إصدار بالخطافات"
+        },
+        {
+          "value": "use",
+          "label": "بادئة كل خطاف"
+        },
+        {
+          "value": "React 19",
+          "label": "خطافات غير متزامنة"
+        }
+      ],
+      "reveal_at": 2.2,
+      "narration": "في مطلع عام ألفين وتسعة عشر أطلقت React الخطافات، وأنهت بهدوء معظم الأنماط التي كان مطوّروها يتجادلون بشأنها لسنوات. هذا الدرس عن النمط الذي حلّ محلها."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-hooks-pattern-p02",
+      "kicker": "ما الخطاف",
+      "kicker_en": "What a hook is",
+      "title": "دالة بلا غلاف",
+      "title_en": "A function, no wrapper",
+      "title_px": 86,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "يحتفظ بالحالة ويشغّل الآثار",
+        "يقرأ السياق ويشترك في مخازن خارجية",
+        "لا مكوّن غلاف ولا عقدة إضافية"
+      ],
+      "reveal_at": 2.6,
+      "narration": "الخطاف مجرد دالة. يمكنه الاحتفاظ بالحالة وتشغيل الآثار الجانبية وقراءة السياق والاشتراك في مخازن خارجية. تستدعي المكوّنات الخطافات، وتستدعي الخطافات خطافات أخرى. لا يوجد مكوّن غلاف، ولا عقدة إضافية في الشجرة، ولا خاصية تُمرَّر بحيلة."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-hooks-pattern-p03",
+      "kicker": "القاعدتان",
+      "kicker_en": "The two rules",
+      "title": "المستوى الأعلى ودوال React",
+      "title_en": "Top level, React functions only",
+      "title_px": 82,
+      "item_px": 28,
+      "item_pad": 12,
+      "items": [
+        "لا استدعاء داخل حلقة أو شرط",
+        "من مكوّن أو خطاف آخر فقط",
+        "بادئة use يعرفها المدقّق"
+      ],
+      "reveal_at": 2.6,
+      "narration": "قبل الواجهات البرمجية، القواعد. استدع الخطافات في المستوى الأعلى فقط، لا داخل الحلقات ولا الشروط ولا الدوال المتداخلة، لأن React يتعرّف على كل استدعاء من موضعه في ترتيب الاستدعاءات. واستدعها من دوال React فقط، أي المكوّنات أو الخطافات الأخرى، ولذلك تبدأ أي دالة تستدعي خطافات بـ use."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-hooks-pattern-p04",
+      "kicker": "الآثار",
+      "kicker_en": "Effects",
+      "title": "أكثر ما يُساء استخدامه",
+      "title_en": "The most misused hook",
+      "title_px": 86,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "معظم الآثار ليست آثارًا",
+        "بعضها حساب مشتق أثناء العرض",
+        "الخطاف المخصص يجمع المنطق"
+      ],
+      "reveal_at": 2.6,
+      "narration": "الآثار أكثر ما يُساء استخدامه. كثير مما يكتبه المطوّرون داخل أثر هو في الحقيقة حساب مشتق من الخصائص أو الحالة، ومكانه أثناء العرض لا بعد المتصفح. وحين يتكرر منطق حالة واحد بين مكوّنات، يصبح خطافًا مخصصًا مثل خطاف يقرأ التخزين المحلي أو خطاف يستمع إلى استعلام وسائط."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-hooks-pattern-p05",
+      "kicker": "React 19",
+      "kicker_en": "React 19",
+      "title": "خطافات للعمل غير المتزامن",
+      "title_en": "Hooks for async work",
+      "title_px": 84,
+      "item_px": 28,
+      "item_pad": 12,
+      "items": [
+        "use لقراءة الوعود والسياق",
+        "useActionState لحالة الإرسال",
+        "useFormStatus لحالة النموذج الأصل"
+      ],
+      "reveal_at": 2.6,
+      "narration": "أضافت React 19 في ديسمبر ألفين وأربعة وعشرين خطافات جديدة لهذا النموذج: use لقراءة الوعود والسياق، و useOptimistic للتحديث المتفائل، و useActionState لإدارة حالة إرسال النموذج، و useFormStatus لقراءة حالة النموذج الأصل. الاتجاه واحد: العمل غير المتزامن يدخل النموذج نفسه."
+    },
+    {
+      "template": "takeaway",
+      "id": "patterns-dev-hooks-pattern-p06",
+      "eyebrow": "خلاصة الدرس",
+      "eyebrow_en": "What stays with you",
+      "title": "دوال لا أغلفة",
+      "title_en": "Functions, not wrappers",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "الخطاف دالة تحمل الحالة والمنطق",
+        "قاعدتان تحكمان كل استدعاء",
+        "الخطاف المخصص مكان إعادة الاستخدام"
+      ],
+      "reveal_at": 2.2,
+      "narration": "الخلاصة أن الخطافات استبدلت الأغلفة بدوال: لا مكوّن يلفّ آخر ولا خاصية عرض، بل دالة تحمل الحالة والمنطق. احترم القاعدتين، ولا تحوّل كل شيء إلى أثر، وضع المنطق المتكرر في خطاف مخصص."
+    },
+    {
+      "id": "patterns-dev-react--hooks-pattern-closing",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "التوليد الساكن التزايدي",
+      "title_en": "Incremental Static Generation",
+      "title_px": 104,
+      "byline": "التوليد الساكن التزايدي",
+      "url": "/book/patterns-dev/react/incremental-static-rendering/",
+      "note": "Patterns.dev — Lydia Hallie & Addy Osmani (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+      "reveal_at": "auto",
+      "narration": "من الشيفرة إلى وقت البناء. الدرس التالي عن التوليد الساكن التزايدي، وكيف نحدّث صفحة سبق توليدها دون إعادة بناء الموقع كله."
+    }
+  ]
+}

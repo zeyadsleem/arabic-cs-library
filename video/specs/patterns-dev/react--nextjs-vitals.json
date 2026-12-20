@@ -1,0 +1,157 @@
+{
+  "id": "patterns-dev/react--nextjs-vitals",
+  "book": "patterns-dev",
+  "title": "Optimize Next.js apps for the Core Web Vitals (تحسين تطبيقات Next.js وفق Core Web Vitals)",
+  "head_left": "Patterns.dev — Web Design Patterns (أنماط تصميم تطبيقات الويب)",
+  "head_right": "React patterns (أنماط React)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "content/patterns-dev/react--nextjs-vitals.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "patterns-dev-nextjs-vitals-p01",
+      "eyebrow": "أنماط العرض",
+      "eyebrow_en": "Rendering patterns",
+      "title": "تحسين تطبيقات Next.js وفق Core Web Vitals",
+      "title_en": "Optimize Next.js apps for the Core Web Vitals",
+      "title_px": 118,
+      "byline": "Lydia Hallie & Addy Osmani",
+      "lede": "ثلاثة مكونات بُنيت بالتعاون مع فريق Chrome: صور وخطوط وسكربتات. لكل واحد مقياس يحسّنه، ولكل واحد ثمن إن أُسيء استخدامه.",
+      "stats": [
+        {
+          "value": "next/image",
+          "label": "الصور و LCP و CLS"
+        },
+        {
+          "value": "next/script",
+          "label": "السكربتات والتفاعل"
+        },
+        {
+          "value": "next/font",
+          "label": "الخطوط والاستقرار"
+        }
+      ],
+      "reveal_at": 2.2,
+      "narration": "بعد نظرة عامة على الإطار، ننزل إلى الأرقام. تحسين تجربة المستخدم وفق مقاييس الويب الأساسية يحتاج سرعة واستقرارًا بصريًا وتفاعلًا، ويقدم Next.js مكونات لذلك بُنيت بالتعاون مع فريق Chrome."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-nextjs-vitals-p02",
+      "kicker": "الصور",
+      "kicker_en": "Images",
+      "title": "الحجم الصحيح دائمًا",
+      "title_en": "Always the right size",
+      "title_px": 84,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "تقديم صورة بالحجم المناسب للجهاز",
+        "صيغ حديثة وضغط تلقائي",
+        "تحميل كسول عند دخول مجال الرؤية"
+      ],
+      "reveal_at": 2.6,
+      "narration": "مكوّن الصورة امتداد لعنصر img يضيف تحسينات تلقائية: يقدّم صورة بالحجم الصحيح لكل جهاز بصيغ حديثة، ويضغطها، ولا يحمّلها إلا عند دخولها مجال الرؤية، مع إمكانية عرض نسخة ضبابية نائبة أولًا. بهذا يخدم أكبر محتوى مرئي وتحميل الصور معًا."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-nextjs-vitals-p03",
+      "kicker": "الاستقرار",
+      "kicker_en": "Stability",
+      "title": "منع القفز البصري",
+      "title_en": "Preventing the jump",
+      "title_px": 88,
+      "item_px": 32,
+      "item_pad": 16,
+      "items": [
+        "حجز المساحة قبل وصول الصورة",
+        "CLS يقيس القفز",
+        "الخطوط أيضًا تسبب قفزًا"
+      ],
+      "reveal_at": 2.6,
+      "narration": "الاستقرار البصري مقياس يُغفل كثيرًا: حين تصل الصورة بعد النص تدفع ما حولها فيقفز المحتوى. مكوّن الصورة يحجز المساحة قبل وصولها فيمنع هذا القفز، والخطوط كذلك تسبب قفزًا حين تتبدّل بعد الرسم، ولهذا يوجد مكوّن خطوط."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-nextjs-vitals-p04",
+      "kicker": "السكربتات",
+      "kicker_en": "Scripts",
+      "title": "تحميل لا يحجب",
+      "title_en": "Loading that doesn't block",
+      "title_px": 88,
+      "item_px": 32,
+      "item_pad": 16,
+      "items": [
+        "تحميل غير متزامن لسكربتات الطرف الثالث",
+        "تأجيل غير الحرج",
+        "منع حجب التفاعل"
+      ],
+      "reveal_at": 2.6,
+      "narration": "مكوّن السكربت يحمّل سكربتات الأطراف الثالثة بصورة غير متزامنة، ويؤجّل غير الحرج منها مثل سكربتات التحليلات، فلا تحجب التفاعل ولا تؤخر ما يراه المستخدم. هذا هو الجواب العملي عن الدرس الذي خصصناه لتحميل الأطراف الثالثة."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-nextjs-vitals-p05",
+      "kicker": "الخطوط",
+      "kicker_en": "Fonts",
+      "title": "تحميل غير متزامن وأولوية",
+      "title_en": "Async loading with priority",
+      "title_px": 86,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "تحميل الخطوط بصورة غير متزامنة",
+        "أولوية لأنماط الخط المهمة",
+        "سرعة أعلى واستقرار أفضل"
+      ],
+      "reveal_at": 2.6,
+      "narration": "مكوّن الخطوط يحمّل خطوط الويب بصورة غير متزامنة ويعطي أولوية لأنماط الخطوط الأهم في التحميل الأولي للصفحة. النتيجة صفحة تظهر أسرع ونص لا يقفز بين خطين، وهما مكسبان في مقياسين مختلفين بجهد واحد."
+    },
+    {
+      "template": "takeaway",
+      "id": "patterns-dev-nextjs-vitals-p06",
+      "eyebrow": "خلاصة الدرس",
+      "eyebrow_en": "What stays with you",
+      "title": "ثلاثة مكونات ثلاثة مقاييس",
+      "title_en": "Three components, three metrics",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "الصورة لأكبر محتوى مرئي والاستقرار",
+        "السكربت للتفاعل",
+        "الخط للنص والقفز البصري"
+      ],
+      "reveal_at": 2.2,
+      "narration": "الخلاصة أن تحسين المقاييس في هذا الإطار ليس عملًا لاحقًا، بل ثلاثة مكونات تستخدمها من البداية: الصورة والسكربت والخط. استخدمها لأهدافها، وتذكّر أن لكل واحد إعداداته التي تحدد ما يكسبه وما يخسره."
+    },
+    {
+      "id": "patterns-dev-react--nextjs-vitals-closing",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "نمط الحاوية/العرض التقديمي",
+      "title_en": "Container/Presentational Pattern",
+      "title_px": 104,
+      "byline": "نمط الحاوية/العرض التقديمي",
+      "url": "/book/patterns-dev/react/presentational-container-pattern/",
+      "note": "Patterns.dev — Lydia Hallie & Addy Osmani (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+      "reveal_at": "auto",
+      "narration": "من أداء الإطار إلى تنظيم الشيفرة داخله. الدرس التالي عن نمط الحاوية والعرض التقديمي."
+    }
+  ]
+}
