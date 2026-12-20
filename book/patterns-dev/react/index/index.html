@@ -53,30 +53,30 @@
     <!-- مسوّدة لكل تمرين: practice/arabic-practice.css و practice/arabic-practice.js -->
     <link rel="stylesheet" href="../../../../practice/arabic-practice.css" />
     <script src="../../../../practice/arabic-practice.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.BKLc1gl_.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/C3nyx9Z6.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.MwGfW4OJ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DLeqZe7U.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DcdMUM34.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/C--qB9yu.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/IIsRKdDG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/lNhNUITf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.Cyx1Av6m.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.Bkx0uYhL.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DCq2H_n-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CiV_7_sg.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWKjh0YE.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.zNCs9KKe.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.CivO4KsH.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cu5AQAKG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BDlRklM1.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DtwUfBtU.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BdWvgfsy.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dy0qWICn.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CtJpVMXV.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Bv4QTnga.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.BoRsQAL1.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CrYcXZ1m.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CRILHSDX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/dMwUv5Cd.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.DuzVT35n.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Byxc09Zm.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BUehK63x.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBWtpdJh.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CiN3lADd.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CUGqXayc.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DfijEyhZ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/anqw5ffk.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C_kgKJOq.js" rel="modulepreload">
 		<!--12qhfyh--><meta name="description" content="ترجمات عربية كاملة لكتب علوم الحاسوب: الخوارزميات وبنى البيانات والأنظمة والشبكات وقواعد البيانات ولغات البرمجة، تُقرأ من المتصفّح."/><!----><!--1s55fxa--><meta name="description" content="Overview of React.js (نظرة عامة على React.js) — Overview of React.js (أنماط React وNext.js)"/><!----><title>Overview of React.js (نظرة عامة على React.js) | أنماط تصميم تطبيقات الويب</title>
@@ -89,6 +89,24 @@
 <p>React ليس بالطبع مكتبة واجهة المستخدم الوحيدة. فـ<a href="https://preactjs.com">Preact</a> و<a href="https://vuejs.org">Vue</a> و<a href="https://angular.io">Angular</a> و<a href="https://svelte.dev">Svelte</a> و<a href="https://lit.dev">Lit</a> وكثير غيرها ممتازة أيضًا لتركيب الواجهات من عناصر قابلة لإعادة الاستخدام. ونظرًا لشعبية React، يستحق الأمر أن نستعرض كيف يعمل، وسنستخدمه لشرح بعض أنماط التصميم <span class="latin-unit" dir="ltr">(patterns)</span> والعرض والأداء في هذا الدليل.</p>
 <p>عندما يتحدث مطوّرو الواجهة الأمامية <span class="latin-unit" dir="ltr">(front-end)</span> عن الشيفرة، فغالبًا ما يكون ذلك في سياق تصميم واجهات للويب. ونفكر في تركيب الواجهات على هيئة عناصر، مثل الأزرار والقوائم والتنقل وما شابه. توفر React طريقة محسّنة ومبسّطة للتعبير عن الواجهات بهذه العناصر. كما تساعد على بناء واجهات معقدة وصعبة التصميم من خلال تنظيم الواجهة في ثلاثة مفاهيم رئيسية: <em>المكوّنات والخصائص <span class="latin-unit" dir="ltr">(props)</span> والحالة <span class="latin-unit" dir="ltr">(state)</span>.</em></p>
 <p>ولأن React يركّز على التركيب، يمكنه مطابقة عناصر نظام التصميم لديك بدقة. وبذلك، فإن التصميم من أجل React يكافئك في التفكير بطريقة معيارية. فهو يتيح لك تصميم المكوّنات الفردية قبل تجميع صفحة أو عرض، لتفهم نطاق كل مكوّن وغرضه تمامًا، وهي عملية تسمى <em>التجميع المعتمد على المكوّنات</em> <span class="latin-unit" dir="ltr">(componentization)</span>.</p>
+<p>يغطّي هذا القسم الأنماط التالية:</p>
+<ul>
+<li><a href="/arabic-cs-library/book/patterns-dev/react/client-side-rendering">العرض في جانب العميل <span class="latin-unit" dir="ltr">(client-side-rendering)</span></a></li>
+<li><a href="/arabic-cs-library/book/patterns-dev/react/compound-pattern">النمط المركّب <span class="latin-unit" dir="ltr">(compound-pattern)</span></a></li>
+<li><a href="/arabic-cs-library/book/patterns-dev/react/hoc-pattern">نمط المكوّن من رتبة عليا <span class="latin-unit" dir="ltr">(hoc-pattern)</span></a></li>
+<li><a href="/arabic-cs-library/book/patterns-dev/react/hooks-pattern">نمط الخطافات <span class="latin-unit" dir="ltr">(hooks-pattern)</span></a></li>
+<li><a href="/arabic-cs-library/book/patterns-dev/react/incremental-static-rendering">التوليد الساكن التزايدي <span class="latin-unit" dir="ltr">(incremental-static-rendering)</span></a></li>
+<li><a href="/arabic-cs-library/book/patterns-dev/react/nextjs">نظرة عامة على Next.js <span class="latin-unit" dir="ltr">(nextjs)</span></a></li>
+<li><a href="/arabic-cs-library/book/patterns-dev/react/nextjs-vitals">تحسين تطبيقات Next.js وفق Core Web Vitals <span class="latin-unit" dir="ltr">(nextjs-vitals)</span></a></li>
+<li><a href="/arabic-cs-library/book/patterns-dev/react/presentational-container-pattern">نمط الحاوية/العرض التقديمي <span class="latin-unit" dir="ltr">(presentational-container-pattern)</span></a></li>
+<li><a href="/arabic-cs-library/book/patterns-dev/react/progressive-hydration">الترطيب التدريجي <span class="latin-unit" dir="ltr">(progressive-hydration)</span></a></li>
+<li><a href="/arabic-cs-library/book/patterns-dev/react/react-2026">أنماط حزمة React <span class="latin-unit" dir="ltr">(react-2026)</span></a></li>
+<li><a href="/arabic-cs-library/book/patterns-dev/react/react-server-components">مكوّنات React الخادمية <span class="latin-unit" dir="ltr">(react-server-components)</span></a></li>
+<li><a href="/arabic-cs-library/book/patterns-dev/react/render-props-pattern">نمط خصائص العرض <span class="latin-unit" dir="ltr">(render-props-pattern)</span></a></li>
+<li><a href="/arabic-cs-library/book/patterns-dev/react/server-side-rendering">العرض في جانب الخادم <span class="latin-unit" dir="ltr">(server-side-rendering)</span></a></li>
+<li><a href="/arabic-cs-library/book/patterns-dev/react/static-rendering">العرض الساكن <span class="latin-unit" dir="ltr">(static-rendering)</span></a></li>
+<li><a href="/arabic-cs-library/book/patterns-dev/react/streaming-ssr">البث مع العرض في جانب الخادم <span class="latin-unit" dir="ltr">(streaming-ssr)</span></a></li>
+</ul>
 <h2 id="terminology-we-will-use-المصطلحات-التي-سنستخدمها" dir="ltr">Terminology we will use <bdi dir="rtl">(المصطلحات التي سنستخدمها)</bdi></h2>
 <ul>
 <li><strong>React / React.js / ReactJS</strong> - مكتبة React، التي أنشأتها Facebook عام 2013</li>
@@ -493,7 +511,7 @@ lastCategory = tweet.<span class="hljs-property">category</span>;
 			
 			<script>
 				{
-					__sveltekit_b7gefv = {
+					__sveltekit_11adi5 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -501,8 +519,8 @@ lastCategory = tweet.<span class="hljs-property">category</span>;
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.BKLc1gl_.js"),
-						import("../../../../_app/immutable/entry/app.Cyx1Av6m.js")
+						import("../../../../_app/immutable/entry/start.MwGfW4OJ.js"),
+						import("../../../../_app/immutable/entry/app.Bkx0uYhL.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],
