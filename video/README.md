@@ -39,9 +39,16 @@ watches the film on its own sees the card and nothing else.
 
 This is enforced rather than noted. `scripts/video/check_licence_per_video.py` walks the
 rows the site serves, finds the spec that claims each page, reads that page's own closing
-card, and fails when a card names a licence but prints no URI for it. It is not yet in
-`check:library`, because 164 cards predate this rule and are queued for one rebuild wave;
-until that wave lands the check runs by hand.
+card as the renderer builds it, and fails when a card names a licence but prints no URI for
+it. It is in `check:library` and reads 0 findings over 1399 cards.
+
+This paragraph used to say the opposite: that the gate was not in the chain because 164
+cards predated the rule and were queued for one rebuild wave. The queue is gone, and the
+correction is worth keeping because a zero here is easy to read as more than it says. The
+gate judges the card, which is what the renderer emits, not the frame already published on
+archive.org. A green run says every card says what its book's licence requires. It does not
+say every served film was rebuilt with that line: the use-the-index-luke re-cuts are the
+standing example, and `rights-holds.md` carries their state.
 
 ## A gate is a promise about what the step has, not only about what it checks
 
