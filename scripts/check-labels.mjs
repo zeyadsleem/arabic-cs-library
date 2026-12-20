@@ -113,6 +113,18 @@ export function isBareOrdinalPrefix(byline, label) {
   return lbl === text || lbl.startsWith(text + ' · ');
 }
 
+/** One side is a contiguous run of the other, after chrome is off. main, 20 Dec 2026:
+ * the label is owned by the page, so a label or a card that prints the page's own words
+ * inside a longer title names the same page. Equality failed both directions: it failed
+ * a name the page prints inside a longer title, and it passed nothing a reader would
+ * call the same name. No length floor here - a label may legitimately be short. */
+function namesSame(a, b) {
+  const x = String(a || '').trim();
+  const y = String(b || '').trim();
+  if (!x || !y) return false;
+  return x === y || x.includes(y) || y.includes(x);
+}
+
 export function classifyCard(byline, label, pageHeading) {
   const text = String(byline || '').trim();
   if (text === label) return { kind: 'match' };
@@ -122,14 +134,14 @@ export function classifyCard(byline, label, pageHeading) {
     const rest = (chrome[2] || '').trim();
     const hasSubject = SEPARATORS.test(rest) || rest.split(/\s+/).filter(Boolean).length > 2;
     if (!hasSubject) return { kind: 'video', why: 'names the destination by an ordinal alone, with no subject' };
-    if (name === nameOf(label)) return { kind: 'video', why: 'names the right video with the wrong chrome or ordinal in front of it' };
-    if (pageHeading && name === pageHeading) return { kind: 'match' };
+    if (namesSame(name, nameOf(label))) return { kind: 'video', why: 'names the right video with the wrong chrome or ordinal in front of it' };
+    if (pageHeading && namesSame(name, pageHeading)) return { kind: 'match' };
     if (pageHeading && (pageHeading.includes(name) || name.includes(pageHeading))) {
       return { kind: 'page', why: 'names the destination page, but not in the words that page prints' };
     }
     return { kind: 'video', why: 'opens on an ordinal, so it names a video, but not the video that page carries' };
   }
-  if (pageHeading && name === pageHeading) return { kind: 'match' };
+  if (pageHeading && namesSame(name, pageHeading)) return { kind: 'match' };
   if (pageHeading && (pageHeading.includes(name) || name.includes(pageHeading))) {
     return { kind: 'page', why: 'names the destination page, but not in the words that page prints' };
   }
@@ -145,7 +157,12 @@ const FIXTURE = [
   ['الفصل الثالث · التجميع', 'الفيديو الثالث · تعديل البيانات', 'تعديل البيانات', 'video', 'wrong subject'],
   ['الفصل الثالث والعشرون', 'الفصل الثالث والعشرون · تمارين نادي الطبخ', 'تمارين SQL على قاعدة بيانات نادٍ للطبخ', 'video', 'ordinal alone, no subject'],
   ['النموّ المهني · هندسة السحابة', 'الفيديو العشرون · هندسة السحابة و FinOps', 'هندسة السحابة', 'match', 'names the page, correctly'],
-  ['النموّ المهني · هندسة السحابة و FinOps', 'الفيديو العشرون · هندسة السحابة و FinOps', 'هندسة السحابة', 'page', 'names the page, in other words than the page prints'],
+  // main, 20 Dec 2026: a card that prints the page's title and then a qualifier is
+  // embellishing, not lying. The page's words sit inside the card, so it names the page.
+  ['النموّ المهني · هندسة السحابة و FinOps', 'الفيديو العشرون · هندسة السحابة و FinOps', 'هندسة السحابة', 'match', 'names the page and adds a qualifier the page does not print'],
+  // The shape that must still fail: no run of words in common with the page.
+  ['القسم التالي · تخزين الكائنات: ما تحتاج معرفته، الجزء الأول', 'الفيديو الثالث · لماذا لا يكفي قرص الخادم', 'لماذا لا يكفي قرص الخادم', 'neither', 'names the chapter subject, shares no words with the page'],
+  ['القسم التالي · الويب هوكس: حين ينادي الخادم خادمك', 'الفيديو الرابع · Webhooks: حين ينادي الخادم خادمك', 'Webhooks: حين ينادي الخادم خادمك', 'neither', 'translates the page Latin word, so no run of words matches the label or the page'],
 ];
 
 function selfTest(quiet) {
