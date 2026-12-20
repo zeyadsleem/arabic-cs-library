@@ -80,8 +80,12 @@ wrong, and the debt is recorded here so the rebuild can be batched.
 
 Two more things to know about the 29. `fullstack-open-ar`
 (`0-b-fundamentals-of-web-apps`) was built and uploaded as
-`fullstack-open-ar--0-b-fundamentals-of-web-apps.mp4`, but no page plays it, so
-its spec fix lands before anything shows it. The other 23 corrected specs have no
+`fullstack-open-ar--0-b-fundamentals-of-web-apps.mp4`, and its book landing page
+plays it through `content/library.json`'s `book.video`; what is still open is its
+spec, which names `content/0/part0b.md`, a path the build does not emit (a row in
+`video/spec-pages-baseline.tsv`). This paragraph said no page played it until 20
+Dec, when the landing page had been playing it all along - a doc asserting a fixed
+defect is how the next audit gets a false positive. The other 23 corrected specs have no
 asset in the release at all: 19 mathematics-for-cs lessons, ostep/cpu-api,
 go-tour/basics and tanstack-form/index. They were fixed ahead of their first
 build, so no video carries them.

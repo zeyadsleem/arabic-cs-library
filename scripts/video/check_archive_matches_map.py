@@ -20,6 +20,17 @@ The map records sha256 and the archive records sha1/md5, so a hash comparison
 needs the bytes themselves; this check compares size and duration, which is what
 catches a different build under the same name.
 
+Book videos are checked beside the rows and reported separately. A book landing page
+plays a film from content/library.json's book.video, not from a map row - and a row
+for a book root is not allowed, because check_rows_have_specs.py resolves every row
+through the section manifest (video/known-issues.md, "A book-level video is not a map
+row"). So three served films sat outside this check entirely: sicp--overview,
+eloquent-javascript-ar--01-values-types-and-operators and
+fullstack-open-ar--0-b-fundamentals-of-web-apps. Each book.video entry is asked the
+same three questions - does the item have the file, are the bytes the recorded ones,
+does the duration still match - and a book video that fails says "book video", never
+"row", so nobody goes looking for a row that should not exist.
+
 A row whose item has no record of that filename, or whose identifier is not an
 item at all, is a reader downloading an HTML page, so those two classes fail the
 run. A size or duration difference stays a lead: an upload can honestly be in
@@ -39,6 +50,7 @@ import urllib.request
 
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 VIDEO_MAP = os.path.join(REPO, "src", "lib", "video-map.json")
+LIBRARY = os.path.join(REPO, "content", "library.json")
 CACHE = "/tmp/ia-metadata-cache.json"
 
 
@@ -96,6 +108,59 @@ def release_assets():
         for asset in release.get("assets") or []:
             out[asset.get("name")] = asset
     return out
+
+
+def book_videos(path=LIBRARY):
+    """Every book-level film a landing page plays, from content/library.json.
+
+    book.video is not a map row and must not become one: check_rows_have_specs.py
+    resolves every row through the section manifest, and a book root is not a
+    section. That is why these need their own loop rather than a second source of
+    rows.
+    """
+    with open(path, encoding="utf-8") as fh:
+        library = json.load(fh)
+    out = []
+    for book in library.get("books") or []:
+        video = book.get("video") or {}
+        src = (video.get("src") or "").strip()
+        if not src:
+            continue
+        out.append({"book": book.get("id") or "?", "src": src, "entry": video})
+    return out
+
+
+def book_video_target(src):
+    """(identifier, file name) for a book video's archive URL, or (None, why)."""
+    if "/download/" not in src:
+        return None, "no archive download URL"
+    tail = src.split("/download/", 1)[1]
+    parts = [p for p in tail.split("/") if p]
+    if len(parts) < 2:
+        return None, "a download URL with no file name"
+    return (parts[0], parts[-1]), None
+
+
+def compare_book_video(found, entry):
+    """(problems, unverified) for one book video against the archive's own record.
+
+    The same two questions the rows are asked - the bytes and the duration - plus the
+    one a row cannot ask: a book video with no recorded byte count has nothing to be
+    compared against, so it is unverified rather than passing. Silence there would be
+    the defect this check exists to catch.
+    """
+    problems, unverified = [], []
+    want = entry.get("bytes")
+    size = int(found.get("size") or 0)
+    if want in (None, ""):
+        unverified.append("no recorded bytes, so its size is unverified")
+    elif int(want) != size:
+        problems.append("bytes: recorded %s, archive %d" % (want, size))
+    dur = seconds(found.get("length"))
+    want_dur = seconds(entry.get("duration"))
+    if dur is not None and want_dur is not None and abs(dur - want_dur) > 1.5:
+        problems.append("duration: recorded %.0fs, archive %.2fs" % (want_dur, dur))
+    return problems, unverified
 
 
 def main(argv=None):
@@ -171,6 +236,37 @@ def main(argv=None):
                            row.get("sha256") or ""))
         else:
             counts["agree"] += 1
+    # Book videos: a landing page plays them from content/library.json, so they are
+    # not rows and the loop above can never see them. Reported apart, and never as a
+    # row, so the two counts cannot be read as one.
+    bv_agree, bv_differ, bv_missing, bv_no_item = 0, [], [], []
+    bv_unreachable, bv_unverified = [], []
+    for video in book_videos():
+        book, src, entry = video["book"], video["src"], video["entry"]
+        target, why = book_video_target(src)
+        if not target:
+            bv_no_item.append((book, src, why))
+            continue
+        identifier, name = target
+        data = metadata(identifier, cache)
+        if data is not None and data.get("unreachable"):
+            bv_unreachable.append((book, src, identifier))
+            continue
+        if data is None or "files" not in data:
+            bv_no_item.append((book, src, "the archive has no such item"))
+            continue
+        found = files_by_name(data).get(name)
+        if not found:
+            bv_missing.append((book, identifier, name))
+            continue
+        problems, unverified = compare_book_video(found, entry)
+        if unverified:
+            bv_unverified.append((book, name, unverified))
+        if problems:
+            bv_differ.append((book, identifier, name, problems))
+        elif not unverified:
+            bv_agree += 1
+
     counts["unreachable"] = len(unreachable)
     counts["differ"] = len(differ)
     counts["missing"] = len(missing)
@@ -203,14 +299,41 @@ def main(argv=None):
         for page, src, ident in unreachable:
             print("UNREACHABLE %s -> %s" % (page, ident))
 
+    print()
+    print("check_archive_matches_map: %d book video(s) checked, %d agree, %d differ, "
+          "%d absent, %d point at no archive item, %d could not be asked, "
+          "%d with no recorded bytes."
+          % (bv_agree + len(bv_differ) + len(bv_missing) + len(bv_no_item)
+             + len(bv_unreachable) + len(bv_unverified),
+             bv_agree, len(bv_differ), len(bv_missing), len(bv_no_item),
+             len(bv_unreachable), len(bv_unverified)))
+    for book, ident, name, problems in bv_differ:
+        print("book video %s: %s/%s is not the file the landing page was built for "
+              "(%s)" % (book, ident, name, "; ".join(problems)))
+    for book, ident, name in bv_missing:
+        print("book video %s: the archive item %s has no record of %s - a reader gets "
+              "an HTML page" % (book, ident, name))
+    for book, src, why in bv_no_item:
+        print("book video %s: %r (%s)" % (book, src, why))
+    for book, name, unverified in bv_unverified:
+        print("book video %s: %s has %s - add bytes to its book.video entry"
+              % (book, name, "; ".join(unverified)))
+    for book, src, ident in bv_unreachable:
+        print("book video %s: %s could not be asked" % (book, ident))
+
     fatal = counts["missing"] + counts["no item"]
+    book_fatal = len(bv_missing) + len(bv_no_item) + len(bv_unverified)
     if fatal and not args.report_only:
         print("  %d row(s) name a file the archive does not serve: a reader gets an "
               "HTML page. Failing." % fatal)
         return 1
-    if counts["unreachable"] and not args.report_only:
+    if book_fatal and not args.report_only:
+        print("  %d book video(s) cannot be shown to be the file their landing page "
+              "expects. Failing." % book_fatal)
+        return 1
+    if (counts["unreachable"] or bv_unreachable) and not args.report_only:
         print("  %d item(s) could not be asked, so nothing is known about their "
-              "rows: re-run; do not edit the map." % len(unreachable))
+              "rows or book videos: re-run; do not edit the map." % (len(unreachable) + len(bv_unreachable)))
         return 2
     return 0
 
