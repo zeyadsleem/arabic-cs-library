@@ -72,7 +72,7 @@
    "kicker_en": "Equality",
    "title": "مقارنة تحدّد ما يهمّ",
    "title_en": "A comparison that says what matters",
-   "code": "const OptimizedChart = React.memo(ExpensiveChart, (prevProps, nextProps) => {\n  return prevProps.data === nextProps.data &&\n    prevProps.config === nextProps.config;\n});",
+   "code": "const OptimizedChart = React.memo(\n  ExpensiveChart,\n  (prevProps, nextProps) => {\n  return prevProps.data === nextProps.data &&\n    prevProps.config === nextProps.config;\n});",
    "code_caption": "مقارنة مخصّصة لخصائص محددة",
    "narration": "المقارنة المخصّصة تُستخدم حين لا تكفي المقارنة السطحية: مكتبة طرف ثالث لا يفهمها المصرّف، أو كائن يتغيّر مرجعه دون أن يتغيّر معناه. فتقارن ما يهمّ فعلًا وتتجاهل الباقي. والخطر أن تكون المقارنة خاطئة: تتجاهل تغييرًا مهمًّا فيتوقّف العرض عن التحديث. ولهذا تُكتب بحذر وتُختبر.",
    "reveal_at": "auto",

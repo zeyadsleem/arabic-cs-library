@@ -7,11 +7,11 @@
 # in_*:     reached from that npm script's body, following `npm run <name>` into other npm
 #           scripts, the import graph between scripts, and the commands a .sh runs. An import
 #           counts as reached. A dash under npm_scripts means nothing names it directly.
-# scope:    89 of 266 scripts under scripts/ present themselves this way; 16 of those have no
+# scope:    89 of 267 scripts under scripts/ present themselves this way; 16 of those have no
 #           chain at all. test_* and *.test.* are excluded on both sides: a test that imports
 #           a gate is testing it, not running it. The three npm chains are read; the workflow
 #           file is not, so a "no" means no npm chain reaches it.
-# generated: 2026-12-20 from main efb76011ffdf (this line is not compared by --check)
+# generated: 2026-12-20 from main 7c0b3f749f5f (this line is not compared by --check)
 script	in_content	in_build	in_deploy	npm_scripts	says
 scripts/audit-content.mjs	no	no	yes	audit:content,check:heavy	(no header comment)
 scripts/check-anchors.mjs	yes	no	no	check:anchors,check:library:blocking	Report in-page anchors that address nothing, per course.

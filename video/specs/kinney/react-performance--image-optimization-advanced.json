@@ -59,7 +59,7 @@
    "kicker_en": "Caching",
    "title": "عمر للصور وآخر للتحويلات",
    "title_en": "One age for images, one for transforms",
-   "code": "interface CacheStrategy {\n  images: { maxAge: number; staleWhileRevalidate: number; immutable?: boolean };\n  transforms: { maxAge: number; staleWhileRevalidate: number };\n}",
+   "code": "interface CacheStrategy {\n  images: {\n    maxAge: number;\n    staleWhileRevalidate: number;\n    immutable?: boolean;\n  };\n  transforms: { maxAge: number; staleWhileRevalidate: number };\n}",
    "code_caption": "فصل عمر الصورة عن عمر التحويل",
    "narration": "الاستراتيجية الذكية تفصل عمر الصورة عن عمر التحويل: الصورة الأصلية قد تبقى طويلة، والنسخة المحوّلة تُعاد حسابها عند تغيّر إعداد. وقيمة إعادة التحقق أثناء الصلاحية تعطي المستخدم نسخة قديمة فورًا وتحدّثها في الخلفية. والفصل يمنع أن يكلّفك تغيير إعداد جودة واحد إعادة تصدير كل الصور.",
    "reveal_at": "auto",

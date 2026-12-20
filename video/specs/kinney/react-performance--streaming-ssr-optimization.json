@@ -46,7 +46,7 @@
    "kicker_en": "Traditional",
    "title": "الكل أو لا شيء",
    "title_en": "All or nothing",
-   "code": "app.get('/', async (req, res) => {\n  const user = await fetchUser();\n  const posts = await fetchPosts();\n  const comments = await fetchComments();\n\n  const html = renderToString(<App user={user} posts={posts} comments={comments} />);\n  res.send(html);\n});",
+   "code": "app.get('/', async (req, res) => {\n  const user = await fetchUser();\n  const posts = await fetchPosts();\n  const comments = await fetchComments();\n\n  const html = renderToString(\n    <App user={user} posts={posts} comments={comments} />\n  );\n  res.send(html);\n});",
    "code_caption": "انتظار تسلسلي قبل الإرسال",
    "narration": "الطريقة التقليدية تُنتظر كل شيء ثم تُرسل: كل استدعاء ينتظر سابقه في كثير من الحالات، والصفحة كلها تُبنى في الذاكرة قبل أول بايت. والنتيجة أن أبطأ جزء يحدّد تجربة المستخدم كلها. والانتباه إلى أن الانتظار هنا قد يكون تسلسليًا بلا سبب، فحتى بلا تدفق يمكن جمعه على التوازي.",
    "reveal_at": "auto",
