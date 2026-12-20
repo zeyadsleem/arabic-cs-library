@@ -1,0 +1,113 @@
+{
+  "id": "use-the-index-luke/sql-partial-results-top-n-queries--index",
+  "book": "use-the-index-luke",
+  "title": "Querying Top-N Rows (الاستعلام عن صفوف Top-N)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "Querying Top-N Rows (الاستعلام عن صفوف Top-N)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "uitl-sql-partial-results-top-n-queries--index-p01",
+      "kicker": "التعريف",
+      "kicker_en": "The definition",
+      "title": "استعلامات محدودة العدد",
+      "title_en": "Queries with a limit",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "تقصر النتيجة على عدد",
+        "وغالبًا أحدث المدخلات",
+        "أو أفضلها"
+      ],
+      "narration": "استعلامات أعلى عدد من الصفوف تقصر النتيجة على عدد محدد، وهي غالبًا عن أحدث المدخلات أو أفضلها في مجموعة نتائج.",
+      "duration": 13.3
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-partial-results-top-n-queries--index-p02",
+      "kicker": "المشكلة",
+      "kicker_en": "The problem",
+      "title": "المُحسِّن لا يعرف أنك ستتوقف",
+      "title_en": "The optimiser cannot tell",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "جلب الصفوف ثم الإغلاق",
+        "لا يظهر في الخطة",
+        "فيختار المُحسِّن خطة أسوأ"
+      ],
+      "narration": "أبسط طريقة جلب الصفوف الأولى ثم إغلاق الجملة، لكن المُحسِّن لا يستطيع التنبؤ بذلك، فيختار خطة تفترض جلب كل الصفوف.",
+      "duration": 13.3
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-partial-results-top-n-queries--index-p03",
+      "kicker": "النتيجة",
+      "kicker_en": "The consequence",
+      "title": "خطة كاملة لعمل جزئي",
+      "title_en": "A full plan for partial work",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "مسح كامل مع فرز",
+        "أفضل لو جلبت كل الصفوف",
+        "وأسوأ لو جلبت عشرة"
+      ],
+      "narration": "حين يجهل المُحسِّن توقّفك المبكر فقد يختار مسحًا كاملًا مع فرز، وهو أفضل لو جلبت كل الصفوف وأسوأ لو جلبت عشرة.",
+      "duration": 14.0
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-partial-results-top-n-queries--index-p04",
+      "kicker": "الإبلاغ",
+      "kicker_en": "Telling it",
+      "title": "قل إنك لا تحتاج الكل",
+      "title_en": "Say you need less",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "أبلغ قاعدة البيانات بالحدّ",
+        "فتختار خطة تناسب العدد",
+        "والامتداد معياري اليوم"
+      ],
+      "narration": "أبلغ قاعدة البيانات كلما لم تكن بحاجة إلى كل الصفوف، فالامتداد المعياري للحدّ متاح اليوم في أشهر قواعد البيانات، فتختار الخطة على أساس العدد المطلوب.",
+      "duration": 16.5
+    },
+    {
+      "template": "closing",
+      "id": "uitl-sql-partial-results-top-n-queries--index-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "التنقّل عبر الصفحات في النتائج",
+      "title_en": "Paging Through Results",
+      "title_px": 72,
+      "byline": "الصفحة التالية · التنقّل عبر الصفحات في النتائج",
+      "url": "/book/use-the-index-luke/sql-partial-results-fetch-next-page/index/",
+      "note": "Use The Index, Luke — ⁦use-the-index-luke.com⁩ (كل الحقوق محفوظة — Markus Winand)",
+      "narration": "بهذا ينتهي هذا القسم. الصفحة التالية عن التنقّل عبر الصفحات في النتائج.",
+      "duration": 8.2
+    }
+  ],
+  "provenance": {
+    "page": "content/use-the-index-luke/sql-partial-results-top-n-queries--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

@@ -1,0 +1,113 @@
+{
+  "id": "use-the-index-luke/sql-sorting-grouping-indexed-order-by--index",
+  "book": "use-the-index-luke",
+  "title": "Indexing Order By (فهرسة Order By)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "Indexing Order By (فهرسة Order By)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "uitl-sql-sorting-grouping-indexed-order-by--index-p01",
+      "kicker": "الشرط",
+      "kicker_en": "The condition",
+      "title": "الفهرس نفسه يغطّي الاثنين",
+      "title_en": "One index for both clauses",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "فهرس بند الشرط",
+        "يجب أن يغطّي الترتيب أيضًا",
+        "وإلا وقع الفرز"
+      ],
+      "narration": "لا تحتاج جملة فيها بند ترتيب إلى فرز صريح إن كان الفهرس المعني يعيد الصفوف بالترتيب المطلوب، أي إن الفهرس نفسه يغطّي الشرط والترتيب.",
+      "duration": 15.9
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-sorting-grouping-indexed-order-by--index-p02",
+      "kicker": "المثال",
+      "kicker_en": "The example",
+      "title": "مبيعات الأمس مرتَّبة",
+      "title_en": "Yesterday's sales, in order",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "شرط على تاريخ البيع",
+        "وترتيب بالتاريخ ثم المنتج",
+        "فالفهرس على تاريخ واحد لا يكفي"
+      ],
+      "narration": "استعلام يختار مبيعات الأمس مرتَّبة بتاريخ البيع ثم بمعرّف المنتج: الفهرس على تاريخ البيع يخدم الشرط وحده، فيبقى الترتيب على قاعدة البيانات.",
+      "duration": 14.6
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-sorting-grouping-indexed-order-by--index-p03",
+      "kicker": "النتيجة",
+      "kicker_en": "The result",
+      "title": "فرز صريح في الخطة",
+      "title_en": "An explicit sort",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "قراءة بالفهرس ثم جلب",
+        "ثم عملية فرز",
+        "فترتفع الكلفة"
+      ],
+      "narration": "تظهر الخطة قراءة بالفهرس ثم جلبًا للصفوف ثم عملية فرز صريحة، فترتفع الكلفة رغم أن الشرط استخدم فهرسًا.",
+      "duration": 12.1
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-sorting-grouping-indexed-order-by--index-p04",
+      "kicker": "الإصلاح",
+      "kicker_en": "The fix",
+      "title": "فهرس مركّب بالترتيب",
+      "title_en": "A composite index in order",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "أعمدة الشرط أولًا",
+        "ثم أعمدة الترتيب",
+        "فيمرّ الترتيب بلا فرز"
+      ],
+      "narration": "الإصلاح فهرس مركّب يبدأ بعمود الشرط ثم أعمدة الترتيب بالترتيب المطلوب، فيصير الترتيب متدفقًا بلا فرز صريح.",
+      "duration": 11.4
+    },
+    {
+      "template": "closing",
+      "id": "uitl-sql-sorting-grouping-indexed-order-by--index-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "فهرسة ASC",
+      "title_en": "Indexing `ASC`, `DESC` and `NULLS FIRST`/`LAST`",
+      "title_px": 72,
+      "byline": "الصفحة التالية · فهرسة ASC",
+      "url": "/book/use-the-index-luke/sql-sorting-grouping-order-by-asc-desc-nulls-last/index/",
+      "note": "Use The Index, Luke — ⁦use-the-index-luke.com⁩ (كل الحقوق محفوظة — Markus Winand)",
+      "narration": "بهذا ينتهي هذا القسم. الصفحة التالية عن فهرسة ASC و DESC والقيم الفارغة.",
+      "duration": 8.9
+    }
+  ],
+  "provenance": {
+    "page": "content/use-the-index-luke/sql-sorting-grouping-indexed-order-by--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

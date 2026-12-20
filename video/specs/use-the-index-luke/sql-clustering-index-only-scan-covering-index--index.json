@@ -1,0 +1,113 @@
+{
+  "id": "use-the-index-luke/sql-clustering-index-only-scan-covering-index--index",
+  "book": "use-the-index-luke",
+  "title": "Index-Only Scan: Avoiding Table Access (مسح الفهرس فقط: تجنّب الوصول إلى الجدول)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "Index-Only Scan: Avoiding Table Access (مسح الفهرس فقط: تجنّب الوصول إلى الجدول)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "uitl-sql-clustering-index-only-scan-covering-index--index-p01",
+      "kicker": "الفكرة",
+      "kicker_en": "The idea",
+      "title": "بلا وصول إلى الجدول",
+      "title_en": "No table access at all",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الفهرس يكفي للنتيجة",
+        "إن حمل كل الأعمدة",
+        "فيُلغى الوصول للجدول"
+      ],
+      "narration": "مسح الفهرس فقط يتجنّب الوصول إلى الجدول كليًا إن استطاعت قاعدة البيانات إيجاد كل الأعمدة المختارة في الفهرس نفسه.",
+      "duration": 12.7
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-clustering-index-only-scan-covering-index--index-p02",
+      "kicker": "الشرط",
+      "kicker_en": "The condition",
+      "title": "كل الأعمدة في الفهرس",
+      "title_en": "Every column in the index",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "أعمدة الشرط والاختيار",
+        "وجميع ما تحتاجه الجملة",
+        "وإلا رجع الوصول للجدول"
+      ],
+      "narration": "لتغطية الاستعلام كاملًا يجب أن يحمل الفهرس جميع الأعمدة الواردة في الجملة، وبخاصة أعمدة الاختيار لا الشرط وحده.",
+      "duration": 12.1
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-clustering-index-only-scan-covering-index--index-p03",
+      "kicker": "الترتيب",
+      "kicker_en": "Order",
+      "title": "عمود الشرط أولًا",
+      "title_en": "The where column first",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الفهرسة تبدأ ببند الشرط",
+        "فيقع عموده في الموضع الأول",
+        "ليكون مُسند وصول"
+      ],
+      "narration": "فهرسة بند الشرط تأتي أولًا، فيقع عمود الشرط في الموضع الأول ليكون مُسند وصول، وتأتي بعده أعمدة الاختيار.",
+      "duration": 12.1
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-clustering-index-only-scan-covering-index--index-p04",
+      "kicker": "الأثر",
+      "kicker_en": "The payoff",
+      "title": "توفير قراءة الصفوف",
+      "title_en": "Saving the row reads",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الخطة تُظهر مسح الفهرس",
+        "بلا وصول لاحق للصفوف",
+        "فالقراءة أسرع بكثير"
+      ],
+      "narration": "تظهر خطة التنفيذ مسح الفهرس دون وصول لاحق إلى صفوف الجدول، وهو من أقوى أساليب الضبط لأن القراءة تصير من الفهرس وحده.",
+      "duration": 14.6
+    },
+    {
+      "template": "closing",
+      "id": "uitl-sql-clustering-index-only-scan-covering-index--index-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الجداول المنظَّمة بالفهرس والفهارس العنقودية",
+      "title_en": "Index-Organized Tables and Clustered Indexes",
+      "title_px": 72,
+      "byline": "الصفحة التالية · الجداول المنظَّمة بالفهرس والفهارس العنقودية",
+      "url": "/book/use-the-index-luke/sql-clustering-index-organized-clustered-index/index/",
+      "note": "Use The Index, Luke — ⁦use-the-index-luke.com⁩ (كل الحقوق محفوظة — Markus Winand)",
+      "narration": "بهذا ينتهي هذا القسم. الصفحة التالية عن الجداول المنظَّمة بالفهرس والفهارس العنقودية.",
+      "duration": 8.2
+    }
+  ],
+  "provenance": {
+    "page": "content/use-the-index-luke/sql-clustering-index-only-scan-covering-index--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

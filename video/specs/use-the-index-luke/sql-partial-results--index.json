@@ -1,0 +1,113 @@
+{
+  "id": "use-the-index-luke/sql-partial-results--index",
+  "book": "use-the-index-luke",
+  "title": "Partial Results (النتائج الجزئية)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "Partial Results (النتائج الجزئية)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "uitl-sql-partial-results--index-p01",
+      "kicker": "الحاجة",
+      "kicker_en": "The need",
+      "title": "الصفوف الأولى فقط",
+      "title_en": "Only the first rows",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "أحدث عشر رسائل مثلًا",
+        "ثم تصفّح ما قبلها",
+        "فلا حاجة للنتيجة كاملة"
+      ],
+      "narration": "قد لا تحتاج إلى النتيجة الكاملة بل إلى الصفوف الأولى فقط، كأحدث عشر رسائل، ثم يتصفّح المستخدم ما قبلها.",
+      "duration": 12.7
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-partial-results--index-p02",
+      "kicker": "الخطر",
+      "kicker_en": "The risk",
+      "title": "ترتيب كل الصفوف",
+      "title_en": "Sorting everything",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الترتيب الكامل مكلف",
+        "خصوصًا مع مجموعات كبيرة",
+        "وقد يوقف الاستعلام"
+      ],
+      "narration": "الخطر أن يفرز الاستعلام جميع الرسائل ليعثر على أحدثها، وهو عمل كبير قد يوقف الاستعلام على مجموعات البيانات الكبيرة.",
+      "duration": 12.7
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-partial-results--index-p03",
+      "kicker": "الحل",
+      "kicker_en": "The fix",
+      "title": "ترتيب متدفق",
+      "title_en": "A streaming order",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الفهرس يعطي الصفوف مرتَّبة",
+        "فتُقرأ الأولى فقط",
+        "ثم يتوقف التنفيذ"
+      ],
+      "narration": "الترتيب المتدفق يعطي الصفوف مرتَّبة من الفهرس، فتُقرأ الصفوف الأولى فقط ثم يتوقف التنفيذ دون إكمال العمل.",
+      "duration": 11.4
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-partial-results--index-p04",
+      "kicker": "الفائدة",
+      "kicker_en": "The payoff",
+      "title": "كلفة بدء منخفضة",
+      "title_en": "Low startup cost",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الصف الأول يصل سريعًا",
+        "والكلفة تبقى صغيرة",
+        "فالتصفّح يستجيب فورًا"
+      ],
+      "narration": "كلفة بدء التشغيل تصير منخفضة جدًا، فيصل الصف الأول سريعًا ويبقى ما دُفع صغيرًا، فتصفح المستخدم يستجيب فورًا.",
+      "duration": 12.1
+    },
+    {
+      "template": "closing",
+      "id": "uitl-sql-partial-results--index-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الاستعلام عن صفوف Top-N",
+      "title_en": "Querying Top-N Rows",
+      "title_px": 72,
+      "byline": "الصفحة التالية · الاستعلام عن صفوف Top-N",
+      "url": "/book/use-the-index-luke/sql-partial-results-top-n-queries/index/",
+      "note": "Use The Index, Luke — ⁦use-the-index-luke.com⁩ (كل الحقوق محفوظة — Markus Winand)",
+      "narration": "بهذا ينتهي هذا القسم. الصفحة التالية عن الاستعلام عن صفوف Top-N.",
+      "duration": 7.6
+    }
+  ],
+  "provenance": {
+    "page": "content/use-the-index-luke/sql-partial-results--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

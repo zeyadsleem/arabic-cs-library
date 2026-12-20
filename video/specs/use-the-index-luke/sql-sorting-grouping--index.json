@@ -1,0 +1,113 @@
+{
+  "id": "use-the-index-luke/sql-sorting-grouping--index",
+  "book": "use-the-index-luke",
+  "title": "Sorting and Grouping (الفرز والتجميع)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "Sorting and Grouping (الفرز والتجميع)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "uitl-sql-sorting-grouping--index-p01",
+      "kicker": "الكلفة",
+      "kicker_en": "The cost",
+      "title": "الفرز مستهلك للموارد",
+      "title_en": "Sorting is expensive",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "وقت معالج كبير",
+        "وتخزين مؤقت للنتائج",
+        "وقراءة كاملة قبل أول صف"
+      ],
+      "narration": "الفرز عملية مستهلكة: تحتاج وقت معالج كبيرًا، وتخزّن النتائج مؤقتًا، وتقرأ المدخلات كاملة قبل أن تعطي أول صف.",
+      "duration": 12.1
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-sorting-grouping--index-p02",
+      "kicker": "البديل",
+      "kicker_en": "The alternative",
+      "title": "الفهرس مرتَّب سلفًا",
+      "title_en": "Already sorted",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الفهرس يخزّن بياناته مرتَّبة",
+        "كما لو كان بند ترتيب",
+        "فلا فرز صريح"
+      ],
+      "narration": "الفهرس يخزّن البيانات المفهرسة مرتَّبة سلفًا، كما لو استُخدم تعريفه في بند الترتيب، فلا حاجة إلى فرز صريح لتلبيته.",
+      "duration": 12.7
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-sorting-grouping--index-p03",
+      "kicker": "المفارقة",
+      "kicker_en": "The irony",
+      "title": "مسح النطاق قد يخسر",
+      "title_en": "Range scans can lose",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "المسح يعقبه وصول للجدول",
+        "فيتلاشى توفير الفرز",
+        "والمسح الكامل قد يكون أسرع"
+      ],
+      "narration": "مع مجموعات البيانات الكبيرة قد يصبح مسح النطاق غير فعّال، خصوصًا حين يعقبه وصول إلى الجدول، فيتلاشى توفير الفرز.",
+      "duration": 12.7
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-sorting-grouping--index-p04",
+      "kicker": "القرار",
+      "kicker_en": "The decision",
+      "title": "المُحسِّن يوازن",
+      "title_en": "The optimiser decides",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "خطتان متاحتان دائمًا",
+        "والكلفة تُقاس لا تُخمَّن",
+        "فالقرار للمُحسِّن"
+      ],
+      "narration": "مهمة المُحسِّن أن يوازن بين الخطتين: مسح نطاق بلا فرز، أو مسح كامل مع فرز صريح، لأن الكلفة تُقاس لا تُخمَّن.",
+      "duration": 14.0
+    },
+    {
+      "template": "closing",
+      "id": "uitl-sql-sorting-grouping--index-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "فهرسة Order By",
+      "title_en": "Indexing Order By",
+      "title_px": 72,
+      "byline": "الصفحة التالية · فهرسة Order By",
+      "url": "/book/use-the-index-luke/sql-sorting-grouping-indexed-order-by/index/",
+      "note": "Use The Index, Luke — ⁦use-the-index-luke.com⁩ (كل الحقوق محفوظة — Markus Winand)",
+      "narration": "بهذا ينتهي هذا القسم. الصفحة التالية عن فهرسة Order By.",
+      "duration": 7.0
+    }
+  ],
+  "provenance": {
+    "page": "content/use-the-index-luke/sql-sorting-grouping--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

@@ -1,0 +1,113 @@
+{
+  "id": "use-the-index-luke/sql-sorting-grouping-indexed-group-by--index",
+  "book": "use-the-index-luke",
+  "title": "Indexing Group By (فهرسة Group By)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "Indexing Group By (فهرسة Group By)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "uitl-sql-sorting-grouping-indexed-group-by--index-p01",
+      "kicker": "الخوارزميتان",
+      "kicker_en": "Two algorithms",
+      "title": "تجزئة أو فرز",
+      "title_en": "Hash or sort",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "التجزئة تجمع في جدول مؤقت",
+        "والفرز يرتّب بمفتاح التجميع",
+        "وكلتاهما تحتاج حالة وسيطة"
+      ],
+      "narration": "تستخدم قواعد البيانات خوارزميتين للتجميع: التجزئة التي تجمع السجلات في جدول مؤقت، والفرز الذي يرتّب المدخلات بمفتاح التجميع ثم يجمعها.",
+      "duration": 13.3
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-sorting-grouping-indexed-group-by--index-p02",
+      "kicker": "الفرق",
+      "kicker_en": "The difference",
+      "title": "الفرز يستطيع استخدام فهرس",
+      "title_en": "Sort can use an index",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الفرز يقرأ مرتَّبًا",
+        "فيتحوّل التجميع إلى تدفّق",
+        "والتجزئة لا تستفيد من الفهرس"
+      ],
+      "narration": "خوارزمية الفرز تستطيع استخدام فهرس لتجنّب عملية الفرز، فيصير التجميع متدفقًا، أما التجزئة فلا تستفيد من ترتيب الفهرس.",
+      "duration": 12.1
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-sorting-grouping-indexed-group-by--index-p03",
+      "kicker": "المثال",
+      "kicker_en": "The example",
+      "title": "إيرادات الأمس حسب المنتج",
+      "title_en": "Yesterday's revenue per product",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "شرط على تاريخ البيع",
+        "وتجميع بمعرّف المنتج",
+        "فالفهرس المركّب يخدم الاثنين"
+      ],
+      "narration": "استعلام يعرض إيرادات الأمس مجموعة حسب معرّف المنتج: فهرس مركّب يبدأ بتاريخ البيع ثم بمعرّف المنتج يجعل خوارزمية الفرز أنسب بلا فرز صريح.",
+      "duration": 15.2
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-sorting-grouping-indexed-group-by--index-p04",
+      "kicker": "التنبيه",
+      "kicker_en": "The caveat",
+      "title": "قاعدة بيانات بلا تجزئة",
+      "title_en": "A database without hashing",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "بعض الإصدارات لا تستخدم التجزئة",
+        "لكن تحسين الفرز يعمل",
+        "فالقاعدة واحدة"
+      ],
+      "narration": "بعض الإصدارات لا تستخدم خوارزمية التجزئة أصلًا، لكن تحسين خوارزمية الفرز بالتجميع يعمل فيها كما هو موصوف.",
+      "duration": 11.4
+    },
+    {
+      "template": "closing",
+      "id": "uitl-sql-sorting-grouping-indexed-group-by--index-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "النتائج الجزئية",
+      "title_en": "Partial Results",
+      "title_px": 72,
+      "byline": "الصفحة التالية · النتائج الجزئية",
+      "url": "/book/use-the-index-luke/sql-partial-results/index/",
+      "note": "Use The Index, Luke — ⁦use-the-index-luke.com⁩ (كل الحقوق محفوظة — Markus Winand)",
+      "narration": "بهذا ينتهي هذا القسم. الصفحة التالية عن النتائج الجزئية.",
+      "duration": 6.3
+    }
+  ],
+  "provenance": {
+    "page": "content/use-the-index-luke/sql-sorting-grouping-indexed-group-by--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

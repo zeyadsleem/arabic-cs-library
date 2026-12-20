@@ -1,0 +1,113 @@
+{
+  "id": "use-the-index-luke/sql-clustering-index-filter-predicates--index",
+  "book": "use-the-index-luke",
+  "title": "Index Filter Predicates Used Intentionally (مُسندات ترشيح الفهرس المستخدمة عمداً)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "Index Filter Predicates Used Intentionally (مُسندات ترشيح الفهرس المستخدمة عمداً)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "uitl-sql-clustering-index-filter-predicates--index-p01",
+      "kicker": "السياق",
+      "kicker_en": "Context",
+      "title": "استخدام غير سليم عادةً",
+      "title_en": "Usually a bad sign",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "مُسندات ترشيح الفهرس",
+        "تدلّ على ترتيب أعمدة خاطئ",
+        "في فهرس مُدمج"
+      ],
+      "narration": "مُسندات ترشيح الفهرس تدلّ عادةً على استخدام غير سليم للفهرس سببه ترتيب خاطئ للأعمدة في فهرس مُدمج.",
+      "duration": 11.4
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-clustering-index-filter-predicates--index-p02",
+      "kicker": "الاستثناء",
+      "kicker_en": "The exception",
+      "title": "لكن لها سبب وجيه",
+      "title_en": "A deliberate use",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "تجمع الصفوف المتجاورة",
+        "التي يُوصَل إليها تتابعيًا",
+        "بدل أن توسّع نطاق المسح"
+      ],
+      "narration": "لكن لها استخدامًا وجيهًا: جمع البيانات التي يُوصَل إليها تتابعيًا معًا، لا توسيع نطاق المسح.",
+      "duration": 10.2
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-clustering-index-filter-predicates--index-p03",
+      "kicker": "المثال",
+      "kicker_en": "The example",
+      "title": "بحث نصّي لا يفيد الفهرس",
+      "title_en": "A search the index cannot help",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "نسبة مئوية قبل النص",
+        "تمنع استخدام شجرة الفهرس",
+        "فلا يضيّق الشرط المسح"
+      ],
+      "narration": "تعبير بحث بمحارف بديلة في بدايته لا يستطيع استخدام شجرة الفهرس، فلا يضيّق الشرط نطاق المسح سواء فهرست العمود أو دالته.",
+      "duration": 14.0
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-clustering-index-filter-predicates--index-p04",
+      "kicker": "العمود المناسب",
+      "kicker_en": "The right column",
+      "title": "عمود أول في المفتاح",
+      "title_en": "Already the first column",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الشرط على الفرع مناسب",
+        "ولا يحتاج فهرسًا جديدًا",
+        "فهو أول أعمدة مفتاحه الأساسي"
+      ],
+      "narration": "الشرط على عمود الفرع مناسب للفهرسة، ولا يحتاج فهرسًا جديدًا، لأنه أصلًا العمود الأول في فهرس المفتاح الأساسي.",
+      "duration": 12.1
+    },
+    {
+      "template": "closing",
+      "id": "uitl-sql-clustering-index-filter-predicates--index-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مسح الفهرس فقط: تجنّب الوصول إلى الجدول",
+      "title_en": "Index-Only Scan: Avoiding Table Access",
+      "title_px": 72,
+      "byline": "الصفحة التالية · مسح الفهرس فقط: تجنّب الوصول إلى الجدول",
+      "url": "/book/use-the-index-luke/sql-clustering-index-only-scan-covering-index/index/",
+      "note": "Use The Index, Luke — ⁦use-the-index-luke.com⁩ (كل الحقوق محفوظة — Markus Winand)",
+      "narration": "بهذا ينتهي هذا القسم. الصفحة التالية عن مسح الفهرس فقط: تجنّب الوصول إلى الجدول.",
+      "duration": 9.5
+    }
+  ],
+  "provenance": {
+    "page": "content/use-the-index-luke/sql-clustering-index-filter-predicates--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

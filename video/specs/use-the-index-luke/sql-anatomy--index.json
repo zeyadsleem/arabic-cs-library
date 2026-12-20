@@ -1,0 +1,113 @@
+{
+  "id": "use-the-index-luke/sql-anatomy--index",
+  "book": "use-the-index-luke",
+  "title": "Anatomy of an SQL Index (تشريح فهرس SQL)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "Anatomy of an SQL Index (تشريح فهرس SQL)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "uitl-sql-anatomy--index-p01",
+      "kicker": "الفكرة",
+      "kicker_en": "The idea",
+      "title": "بنية مستقلة تشير إلى الجدول",
+      "title_en": "A separate structure pointing at the table",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "تُبنى بأمر إنشاء فهرس",
+        "وتحتل مساحة قرص خاصة",
+        "وتحفظ نسخة من بيانات الجدول"
+      ],
+      "narration": "الفهرس بنية مستقلة في قاعدة البيانات تُبنى بأمر إنشاء فهرس، وتحتل مساحة قرص خاصة بها، وتحتفظ بنسخة من بيانات الجدول المفهرس.",
+      "duration": 14.0
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-anatomy--index-p02",
+      "kicker": "التكرار",
+      "kicker_en": "Duplication",
+      "title": "تكرار محض لا يغيّر البيانات",
+      "title_en": "Pure duplication",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الفهرسة لا تعدّل الجدول",
+        "بل تنشئ بنية جديدة",
+        "تشير إلى الصفوف فيه"
+      ],
+      "narration": "الفهرسة ليست عملية تغيّر بيانات الجدول، بل عملية تنشئ بنية بيانات جديدة تشير إلى الجدول، فهي تكرار محض.",
+      "duration": 12.1
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-anatomy--index-p03",
+      "kicker": "التشبيه",
+      "kicker_en": "The analogy",
+      "title": "فهرس نهاية الكتاب",
+      "title_en": "The book index",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "يشغل مساحته الخاصة",
+        "ويكرّر ما في الكتاب",
+        "ويدلّ على الموضع لا على المحتوى"
+      ],
+      "narration": "فهرس قاعدة البيانات شبيه بفهرس نهاية الكتاب: يشغل مساحته الخاصة، ويكرّر ما في الكتاب، ويدلّ على الموضع بدل أن يحمل المحتوى.",
+      "duration": 14.0
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-anatomy--index-p04",
+      "kicker": "المصطلح",
+      "kicker_en": "Naming",
+      "title": "فهرس عنقودي وجدول منظّم",
+      "title_en": "Clustered and index-organized",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "قواعد البيانات تختلف في التسمية",
+        "فبعضها يسمّي الجدول فهرسًا",
+        "والمعنى واحد تقريبًا"
+      ],
+      "narration": "تختلف قواعد البيانات في التسمية: بعضها يسمّي الجدول الذي هو بنية الفهرس فهرسًا عنقوديًا، وأخرى تسمّيه جدولًا منظّمًا بالفهرس.",
+      "duration": 12.7
+    },
+    {
+      "template": "closing",
+      "id": "uitl-sql-anatomy--index-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "العقد الورقية للفهرس",
+      "title_en": "The Index Leaf Nodes",
+      "title_px": 72,
+      "byline": "الفيديو الثالث · العقد الورقية للفهرس",
+      "url": "/book/use-the-index-luke/sql-anatomy-the-leaf-nodes/index/",
+      "note": "Use The Index, Luke — ⁦use-the-index-luke.com⁩ (كل الحقوق محفوظة — Markus Winand)",
+      "narration": "بهذا ينتهي هذا القسم. الصفحة التالية عن العقد الورقية للفهرس.",
+      "duration": 7.0
+    }
+  ],
+  "provenance": {
+    "page": "content/use-the-index-luke/sql-anatomy--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

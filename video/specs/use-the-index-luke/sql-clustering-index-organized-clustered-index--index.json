@@ -1,0 +1,113 @@
+{
+  "id": "use-the-index-luke/sql-clustering-index-organized-clustered-index--index",
+  "book": "use-the-index-luke",
+  "title": "Index-Organized Tables and Clustered Indexes (الجداول المنظَّمة بالفهرس والفهارس العنقودية)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "Index-Organized Tables and Clustered Indexes (الجداول المنظَّمة بالفهرس والفهارس العنقودية)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "uitl-sql-clustering-index-organized-clustered-index--index-p01",
+      "kicker": "المفهوم",
+      "kicker_en": "The concept",
+      "title": "فهرس بلا جدول كومة",
+      "title_en": "An index without a heap",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "كل الأعمدة في الفهرس",
+        "فلا حاجة لجدول الكومة",
+        "وهو الجدول المنظّم بالفهرس"
+      ],
+      "narration": "إن وضعنا كل الأعمدة في الفهرس فلا حاجة إلى جدول الكومة أصلًا، وهذا ما تسمّيه بعض القواعد جدولًا منظّمًا بالفهرس وآخرون فهرسًا عنقوديًا.",
+      "duration": 15.2
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-clustering-index-organized-clustered-index--index-p02",
+      "kicker": "الفائدتان",
+      "kicker_en": "Two benefits",
+      "title": "مساحة ومسح دائم",
+      "title_en": "Space and a free scan",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "توفير مساحة بنية الكومة",
+        "وكل وصول صار مسح فهرس",
+        "فالفائدتان واعدتان"
+      ],
+      "narration": "الجدول المنظّم بالفهرس فهرس شجرة بلا جدول كومة، وله فائدتان: توفير مساحة الكومة، وأن كل وصول إليه يصبح مسحًا للفهرس فقط.",
+      "duration": 14.0
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-clustering-index-organized-clustered-index--index-p03",
+      "kicker": "الثمن",
+      "kicker_en": "The price",
+      "title": "عيوب تظهر عند الإدخال",
+      "title_en": "Costs on insert",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الفهرس يحمل الصف كاملًا",
+        "فالإدخال يعيد ترتيب أكبر",
+        "والحجم يثقل الحركة"
+      ],
+      "narration": "عيوب هذا الشكل تظهر عند الإدخال: الفهرس يحمل الصف كاملًا، فإضافة صف تعيد ترتيب بنية أكبر، وتثقل حركة البيانات.",
+      "duration": 12.7
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-clustering-index-organized-clustered-index--index-p04",
+      "kicker": "الحدّ",
+      "kicker_en": "The limit",
+      "title": "لا تكسب ما تبدو واعدة به",
+      "title_en": "Rarely worth it",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الفائدتان تبدوان كبيرتين",
+        "لكنهما قليلًا ما تتحقّقان",
+        "والاختيار يبقى للمُحسِّن"
+      ],
+      "narration": "الفائدتان تبدوان واعدتين، لكنهما بالكاد تتحقّقان عمليًا، لأن كلفة الكتابة والتحديث تأكل ما يوفّره الشكل.",
+      "duration": 10.2
+    },
+    {
+      "template": "closing",
+      "id": "uitl-sql-clustering-index-organized-clustered-index--index-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الفرز والتجميع",
+      "title_en": "Sorting and Grouping",
+      "title_px": 72,
+      "byline": "الصفحة التالية · الفرز والتجميع",
+      "url": "/book/use-the-index-luke/sql-sorting-grouping/index/",
+      "note": "Use The Index, Luke — ⁦use-the-index-luke.com⁩ (كل الحقوق محفوظة — Markus Winand)",
+      "narration": "بهذا ينتهي هذا القسم. الصفحة التالية عن الفرز والتجميع.",
+      "duration": 6.3
+    }
+  ],
+  "provenance": {
+    "page": "content/use-the-index-luke/sql-clustering-index-organized-clustered-index--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

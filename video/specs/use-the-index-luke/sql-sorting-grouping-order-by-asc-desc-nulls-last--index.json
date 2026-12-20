@@ -1,0 +1,113 @@
+{
+  "id": "use-the-index-luke/sql-sorting-grouping-order-by-asc-desc-nulls-last--index",
+  "book": "use-the-index-luke",
+  "title": "Indexing `ASC`, `DESC` and `NULLS FIRST`/`LAST` (فهرسة `ASC` و`DESC` و`NULLS FIRST`/`LAST`)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "Indexing `ASC`, `DESC` and `NULLS FIRST`/`LAST` (فهرسة `ASC` و`DESC` و`NULLS FIRST`/`LAST`)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "uitl-sql-sorting-grouping-order-by-asc-desc-nulls-last--index-p01",
+      "kicker": "الاتجاهان",
+      "kicker_en": "Two directions",
+      "title": "الفهرس يُقرأ في الاتجاهين",
+      "title_en": "Read both ways",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "قاعدة البيانات تقرأ معاكسًا",
+        "فالترتيب المتدفق ممكن",
+        "بلا فهرس جديد"
+      ],
+      "narration": "تستطيع قواعد البيانات قراءة الفهارس في الاتجاهين، فالترتيب المتدفق ممكن حتى إن كان النطاق الممسوح معاكسًا تمامًا لما يطلبه بند الترتيب.",
+      "duration": 14.0
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-sorting-grouping-order-by-asc-desc-nulls-last--index-p02",
+      "kicker": "المثال",
+      "kicker_en": "The example",
+      "title": "ترتيب تنازلي بالتاريخ والمنتج",
+      "title_en": "Descending on both",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الشرط على نطاق تاريخي",
+        "والترتيب تنازلي بالعمودين",
+        "فالخطة تقرأ معاكسًا"
+      ],
+      "narration": "مثال يعرض مبيعات الأمس مرتَّبة تنازليًا بتاريخ البيع ثم بمعرّف المنتج، وتُظهر الخطة أن قاعدة البيانات تقرأ الفهرس في اتجاه معاكس.",
+      "duration": 14.0
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-sorting-grouping-order-by-asc-desc-nulls-last--index-p03",
+      "kicker": "العرقلة",
+      "kicker_en": "The obstacle",
+      "title": "معدّلا الاتجاه",
+      "title_en": "Direction modifiers",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "معدّل تصاعدي أو تنازلي",
+        "قد يمنع التنفيذ المتدفق",
+        "حين يخالف ترتيب الفهرس"
+      ],
+      "narration": "معدّلا الاتجاه التصاعدي والتنازلي قد يمنعان التنفيذ المتدفق إن خالفا ترتيب الفهرس، فتنشأ عملية فرز لا يحتاجها الاستعلام.",
+      "duration": 12.1
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-sorting-grouping-order-by-asc-desc-nulls-last--index-p04",
+      "kicker": "الحل",
+      "kicker_en": "The fix",
+      "title": "فهرس بالاتجاه نفسه",
+      "title_en": "An index in that order",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "أنشئ الفهرس بالاتجاه المطلوب",
+        "فتُقرأ الصفوف كما هي",
+        "بلا فرز ولا إعادة ترتيب"
+      ],
+      "narration": "الحل أن يُنشأ الفهرس بالاتجاه المطلوب نفسه، أو بالاتجاه المعاكس تمامًا فيُقرأ معاكسًا، فتصير الصفوف جاهزة بلا فرز.",
+      "duration": 12.1
+    },
+    {
+      "template": "closing",
+      "id": "uitl-sql-sorting-grouping-order-by-asc-desc-nulls-last--index-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "فهرسة Group By",
+      "title_en": "Indexing Group By",
+      "title_px": 72,
+      "byline": "الصفحة التالية · فهرسة Group By",
+      "url": "/book/use-the-index-luke/sql-sorting-grouping-indexed-group-by/index/",
+      "note": "Use The Index, Luke — ⁦use-the-index-luke.com⁩ (كل الحقوق محفوظة — Markus Winand)",
+      "narration": "بهذا ينتهي هذا القسم. الصفحة التالية عن فهرسة Group By.",
+      "duration": 7.0
+    }
+  ],
+  "provenance": {
+    "page": "content/use-the-index-luke/sql-sorting-grouping-order-by-asc-desc-nulls-last--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}
