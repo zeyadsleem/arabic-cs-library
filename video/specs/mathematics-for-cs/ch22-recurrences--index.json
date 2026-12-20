@@ -15,14 +15,14 @@
   ],
   "poster": {
     "scene": 0,
-    "at": 3.5
+    "at": 1.994
   },
   "provenance": {
     "page": "content/mathematics-for-cs/ch22-recurrences--index.md",
     "narration_source": "Written for that lesson; voiced by Achird through the main agent. This spec was reconstructed from the delivered film.",
-    "reconstructed": "cards transcribed from the published film's own frames, narration from its caption track; the film was built before this spec existed"
+    "reconstructed": "cards transcribed from the published film's own frames, narration from its caption track; the film was built before this spec existed; corrected: the published film holds the title card through the definition sentence to 13.05 s, and the review card carries the last two sentences"
   },
-  "version": 1,
+  "version": 2,
   "scenes": [
     {
       "template": "title",
@@ -36,8 +36,8 @@
       "stats": [],
       "id": "mathematics-for-cs-ch22-recurrences--index-p01",
       "reveal_at": "auto",
-      "duration": 4.357,
-      "narration": "الفصل الثاني والعشرون: التعاودات."
+      "duration": 14.37,
+      "narration": "الفصل الثاني والعشرون: التعاودات. معادلة تعرّف الحد بما قبله، وحلّها يعطي صيغة مغلقة أو على الأقل نموًّا تعرفه."
     },
     {
       "template": "section",
@@ -53,10 +53,10 @@
         "وأوجدنا الجذور وحسبنا التكاملات",
         "والآن نبحث عن طريقة واحدة جامعة"
       ],
-      "id": "mathematics-for-cs-ch22-recurrences--index-p02",
+      "id": "mathematics-for-cs-ch22-recurrences--index-p02b",
       "reveal_at": "auto",
-      "duration": 20.573,
-      "narration": "معادلة تعرّف الحد بما قبله، وحلّها يعطي صيغة مغلقة أو على الأقل نموًّا تعرفه. خمّنّا وتحقّقنا، وعوّضنا وبسّطنا، وأوجدنا الجذور وحسبنا التكاملات. والآن نبحث عن طريقة واحدة جامعة."
+      "duration": 12.8,
+      "narration": "خمّنّا وتحقّقنا، وعوّضنا وبسّطنا، وأوجدنا الجذور وحسبنا التكاملات. والآن نبحث عن طريقة واحدة جامعة."
     },
     {
       "template": "section",
@@ -74,7 +74,7 @@
       ],
       "id": "mathematics-for-cs-ch22-recurrences--index-p03",
       "reveal_at": "auto",
-      "duration": 13.04,
+      "duration": 12.6,
       "narration": "التعاودات الخطية: كل حد مجموع حدود سابقة بمعاملات ثابتة، ولا تحتوي مربّعات أو جداءات للحدود. وهي الصنف الذي نملك له وصفة."
     },
     {
@@ -93,7 +93,7 @@
       ],
       "id": "mathematics-for-cs-ch22-recurrences--index-p04",
       "reveal_at": "auto",
-      "duration": 23.08,
+      "duration": 17.88,
       "narration": "تعاود الترتيب بالدمج هو T(n) يساوي اثنين T(n/2) زائد n، وفيه قسمة على اثنين لا معامل ثابت، فلا بدّ من طريقة أخرى. نقسم المسألة إلى مسائل أصغر، ونحلّ كلًّا منها تعاوديًّا، ثم نجمع الحلول بتكلفة تُضاف."
     },
     {
@@ -109,7 +109,7 @@
       "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
       "narration": "في الصفحة التالية أبراج هانوي.",
       "reveal_at": "auto",
-      "duration": 12
+      "duration": 4.34
     }
   ]
 }
