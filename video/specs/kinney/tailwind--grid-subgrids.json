@@ -1,0 +1,116 @@
+{
+  "id": "kinney/tailwind--grid-subgrids",
+  "book": "kinney",
+  "title": "Subgrids (الشبكات الفرعية)",
+  "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+  "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-tailwind-grid-subgrids-p01",
+      "kicker": "الفكرة",
+      "kicker_en": "The idea",
+      "title": "شبكة داخل شبكة",
+      "title_en": "A grid inside a grid",
+      "items": [
+        "العنصر يصبح شبكة",
+        "ويتبنّى مسارات أبيه",
+        "فتتحاذى العناصر المتداخلة"
+      ],
+      "narration": "الشبكة الفرعية تجعل عنصرًا داخل شبكة شبكةً بنفسه، لكنه يتبنّى مسارات أبيه، فتتحاذى العناصر المتداخلة مع الشبكة الأم.",
+      "duration": 12.1
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-grid-subgrids-p02",
+      "kicker": "الأعمدة",
+      "kicker_en": "Columns",
+      "title": "أعمدة موروثة",
+      "title_en": "Inherited columns",
+      "items": [
+        "صنف للشبكة الفرعية",
+        "يمتدّ على كل أعمدة الأب",
+        "ويوزّع أبناءه عليها"
+      ],
+      "narration": "للأعمدة يأخذ العنصر صنف الشبكة الفرعية ويمتدّ على كل أعمدة أبيه، ثم يوزّع أبناءه على تلك الأعمدة نفسها.",
+      "duration": 12.1
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-grid-subgrids-p03",
+      "kicker": "الصفوف",
+      "kicker_en": "Rows",
+      "title": "صفوف محاذاة رأسية",
+      "title_en": "Rows that line up",
+      "items": [
+        "صنف للصفوف",
+        "يورّث مسارات الأب",
+        "فيحفظ المحاذاة الرأسية"
+      ],
+      "narration": "الصفوف لها الصنف المقابل، فيورّث العنصر مسارات صفوف أبيه ويحفظ المحاذاة الرأسية بين الشبكتين.",
+      "duration": 9.5
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-grid-subgrids-p04",
+      "kicker": "الفائدة",
+      "kicker_en": "Why",
+      "title": "بنية مركّبة بلا حسابات",
+      "title_en": "Nested structure, no maths",
+      "items": [
+        "تخطيط متداخل معقّد",
+        "بلا تكرار تعريف الأعمدة",
+        "وبلا حسابات يدوية"
+      ],
+      "narration": "الفائدة أن التخطيطات المتداخلة المعقّدة تُبنى بلا إعادة تعريف الأعمدة ولا حسابات يدوية للمسافات.",
+      "duration": 9.5
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-grid-subgrids-p05",
+      "kicker": "الحدود",
+      "kicker_en": "Limits",
+      "title": "ما تحتاجه",
+      "title_en": "What it needs",
+      "items": [
+        "الأب يعرّف المسارات",
+        "والابن يمتدّ عليها",
+        "ودعم المتصفح شرط"
+      ],
+      "narration": "الشبكة الفرعية تحتاج أبًا يعرّف مساراته وابنًا يمتدّ عليها، ودعم المتصفحات لها شرط قبل الاعتماد عليها في الإنتاج.",
+      "duration": 12.1
+    },
+    {
+      "template": "closing",
+      "id": "kinney-tailwind-grid-subgrids-p06",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "إنشاء جدول فاتورة",
+      "title_en": "Creating an Invoice Table",
+      "title_px": 88,
+      "byline": "القسم التالي · إنشاء جدول فاتورة",
+      "url": "/book/kinney/tailwind/building-an-invoice-table/",
+      "note": "Tailwind CSS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا تعرف الشبكات الفرعية. الصفحة التالية تبني جدول فاتورة كاملًا.",
+      "duration": 7.0
+    }
+  ],
+  "provenance": {
+    "page": "content/kinney/tailwind--grid-subgrids.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+  },
+  "version": 1
+}

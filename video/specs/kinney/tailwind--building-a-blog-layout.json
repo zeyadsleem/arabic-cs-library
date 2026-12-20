@@ -1,0 +1,116 @@
+{
+  "id": "kinney/tailwind--building-a-blog-layout",
+  "book": "kinney",
+  "title": "Building a Blog Layout (بناء تخطيط مدوّنة)",
+  "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+  "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-tailwind-building-a-blog-layout-p01",
+      "kicker": "البداية",
+      "kicker_en": "The start",
+      "title": "كل شيء مكدّس",
+      "title_en": "Everything stacked",
+      "items": [
+        "ترويسة وفهرس ومقال",
+        "بعضها فوق بعض",
+        "بلا تخطيط بعد"
+      ],
+      "narration": "نبدأ بمقال مدوّنة فيه ترويسة وفهرس ومحتوى رئيسي، وكلها مكدّسة رأسيًا بلا تخطيط.",
+      "duration": 8.9
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-building-a-blog-layout-p02",
+      "kicker": "المناطق",
+      "kicker_en": "Areas",
+      "title": "أسماء بدل الأرقام",
+      "title_en": "Names instead of numbers",
+      "items": [
+        "مناطق شبكة مسمّاة",
+        "تصف البنية البصرية",
+        "فتُقرأ الشيفرة كتخطيط"
+      ],
+      "narration": "بدل التموضع الرقمي نستخدم مناطق شبكة مسمّاة، فيصف القالب البنية البصرية حرفيًا وتُقرأ الشيفرة كتخطيط لا كأرقام.",
+      "duration": 11.4
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-building-a-blog-layout-p03",
+      "kicker": "العمودان",
+      "kicker_en": "Two columns",
+      "title": "فهرس ومحتوى",
+      "title_en": "Sidebar and content",
+      "items": [
+        "الترويسة تمتدّ على العمودين",
+        "والفهرس في عمود",
+        "والمقال في الآخر"
+      ],
+      "narration": "في العرض الواسع تمتدّ الترويسة على العمودين، ويأخذ الفهرس عمودًا والمقال العمود الآخر، فتصير الصفحة تخطيطًا من عمودين.",
+      "duration": 12.1
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-building-a-blog-layout-p04",
+      "kicker": "الحاوية",
+      "kicker_en": "Container",
+      "title": "التخطيط يتبع الحاوية",
+      "title_en": "The layout follows its slot",
+      "items": [
+        "الاستعلام على الحاوية",
+        "لا على نافذة المتصفح",
+        "فيتكيّف في أي مكان"
+      ],
+      "narration": "الاستعلام هنا على حاوية العنصر لا على نافذة المتصفح، فيتكيّف التخطيط بحسب المساحة المتاحة له في أي موضع يوضع فيه.",
+      "duration": 13.3
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-building-a-blog-layout-p05",
+      "kicker": "الضيق",
+      "kicker_en": "Narrow",
+      "title": "عمود واحد على الجوّال",
+      "title_en": "One column on mobile",
+      "items": [
+        "المناطق تتغيّر في الضيق",
+        "فتصير ثلاثة صفوف",
+        "بلا شيفرة ثانية"
+      ],
+      "narration": "في المساحة الضيّقة تتغيّر المناطق إلى ثلاثة صفوف متتالية، فتصير الترويسة ثم الفهرس ثم المقال، بالقالب نفسه لا بشيفرة ثانية.",
+      "duration": 13.3
+    },
+    {
+      "template": "closing",
+      "id": "kinney-tailwind-building-a-blog-layout-p06",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "أدوات نقاط التوقف",
+      "title_en": "Breakpoint Utilities",
+      "title_px": 88,
+      "byline": "القسم التالي · أدوات نقاط التوقف",
+      "url": "/book/kinney/tailwind/breakpoint-utilities/",
+      "note": "Tailwind CSS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا يكتمل تخطيط المدوّنة. الصفحة التالية تنتقل إلى أدوات نقاط التوقّف.",
+      "duration": 7.6
+    }
+  ],
+  "provenance": {
+    "page": "content/kinney/tailwind--building-a-blog-layout.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+  },
+  "version": 1
+}

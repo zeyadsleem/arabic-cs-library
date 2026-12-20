@@ -1,0 +1,131 @@
+{
+  "id": "kinney/tailwind--button-exemplars",
+  "book": "kinney",
+  "title": "Button Exemplars (نماذج الأزرار)",
+  "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+  "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-tailwind-button-exemplars-p01",
+      "kicker": "الوضع الفاتح",
+      "kicker_en": "Light mode",
+      "title": "أربعة تنويعات",
+      "title_en": "Four variants",
+      "items": [
+        "أساسي وثانوي",
+        "وخطر وشبح",
+        "وأربعة تعيش معًا"
+      ],
+      "narration": "في الوضع الفاتح أربعة تنويعات جاهزة: أساسي وثانوي وخطر وشبح، وكلها بالحجم والاستدارة والخط نفسه.",
+      "duration": 10.2
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-button-exemplars-p02",
+      "kicker": "الأساسي",
+      "kicker_en": "Primary",
+      "title": "لون العلامة",
+      "title_en": "The brand colour",
+      "items": [
+        "خلفية بلون العلامة",
+        "وظل خفيف جدًا",
+        "وتركيز بحلقة خارجية"
+      ],
+      "narration": "التنويع الأساسي خلفية بلون العلامة ونص أبيض وظل خفيف، وعند التركيز حلقة خارجية واضحة مع محيط احتياطي.",
+      "duration": 11.4
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-button-exemplars-p03",
+      "kicker": "الثانوي",
+      "kicker_en": "Secondary",
+      "title": "أبيض بحد داخلي",
+      "title_en": "White with an inner ring",
+      "items": [
+        "خلفية بيضاء",
+        "وحد حلقة داخلي رقيق",
+        "فلا يتغيّر الحجم"
+      ],
+      "narration": "الثانوي خلفية بيضاء بحد على شكل حلقة داخلية رقيقة، فتبقى الأبعاد ثابتة مهما تغيّرت سماكة الحد.",
+      "duration": 10.8
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-button-exemplars-p04",
+      "kicker": "الخطر",
+      "kicker_en": "Danger",
+      "title": "أحمر للفعل المدمّر",
+      "title_en": "Red for the destructive act",
+      "items": [
+        "أحمر يحمل معنى الخطر",
+        "وبنفس أحجام الأساسي",
+        "فلا مفاجأة للمستخدم"
+      ],
+      "narration": "تنويع الخطر أحمر لأنه يحمل معنى الفعل المدمّر، ويأخذ أحجام الأساسي نفسها فلا يتغيّر شكل الصفحة بينهما.",
+      "duration": 11.4
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-button-exemplars-p05",
+      "kicker": "الشبح",
+      "kicker_en": "Ghost",
+      "title": "بلا خلفية ولا ظل",
+      "title_en": "No background, no shadow",
+      "items": [
+        "شفاف حتى التحويم",
+        "ثم خلفية رمادية خفيفة",
+        "فيناسب الأدوات الثانوية"
+      ],
+      "narration": "الشبح شفاف بلا خلفية ولا ظل، ويظهر بخلفية خفيفة عند التحويم، فيناسب الأدوات الثانوية التي لا يجب أن تنافس الزر الأساسي.",
+      "duration": 14.0
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-button-exemplars-p06",
+      "kicker": "الحالات",
+      "kicker_en": "States",
+      "title": "تعطيل ووضع داكن",
+      "title_en": "Disabled and dark",
+      "items": [
+        "المعطّل يبهت ويتغيّر مؤشّره",
+        "والوضع الداكن يبدّل الألوان",
+        "بلا صنف إضافي"
+      ],
+      "narration": "لكل تنويع حالة تعطيل تبهت ألوانه وتغيّر شكل المؤشّر، ولكل منها نسخة للوضع الداكن تعمل داخل حاوية تحمل صنف الوضع الداكن.",
+      "duration": 14.0
+    },
+    {
+      "template": "closing",
+      "id": "kinney-tailwind-button-exemplars-p07",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الأزرار الثانوية والخطرة",
+      "title_en": "Secondary and Dangerous Buttons",
+      "title_px": 88,
+      "byline": "القسم التالي · الأزرار الثانوية والخطرة",
+      "url": "/book/kinney/tailwind/button-solutions/",
+      "note": "Tailwind CSS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا تعرف النماذج الأربعة. الصفحة التالية تكمل بالأزرار الثانوية والخطرة.",
+      "duration": 7.0
+    }
+  ],
+  "provenance": {
+    "page": "content/kinney/tailwind--button-exemplars.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+  },
+  "version": 1
+}

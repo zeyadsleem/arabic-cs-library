@@ -1,0 +1,116 @@
+{
+  "id": "kinney/tailwind--grid-auto-placement-and-implicit-tracks",
+  "book": "kinney",
+  "title": "Auto-Placement and Implicit Tracks (الوضع التلقائي والمسارات الضمنية)",
+  "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+  "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-tailwind-grid-auto-placement-and-implicit-tracks-p01",
+      "kicker": "الاتجاه",
+      "kicker_en": "Direction",
+      "title": "صفوف أولًا أو أعمدة",
+      "title_en": "Rows first or columns",
+      "items": [
+        "الافتراضي يملأ الصفوف",
+        "وصنف يملأ الأعمدة",
+        "فيتغيّر ترتيب التدفّق"
+      ],
+      "narration": "الوضع التلقائي يملأ الصفوف أولًا بشكل افتراضي، ويمكن تحويله إلى الأعمدة، فيتغيّر ترتيب تدفّق العناصر في الشبكة.",
+      "duration": 11.4
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-grid-auto-placement-and-implicit-tracks-p02",
+      "kicker": "الكثافة",
+      "kicker_en": "Density",
+      "title": "ملء الفجوات",
+      "title_en": "Filling the gaps",
+      "items": [
+        "عناصر صغيرة تترك فراغًا",
+        "والحشد يعيد ترتيبها",
+        "فيمتلئ الفراغ بعنصر أصغر"
+      ],
+      "narration": "حين تترك العناصر الكبيرة فراغًا، يسمح الحشد الكثيف للعناصر الأصغر بالرجوع لملئه بدل تركه فارغًا.",
+      "duration": 10.2
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-grid-auto-placement-and-implicit-tracks-p03",
+      "kicker": "الصفوف",
+      "kicker_en": "Rows",
+      "title": "مقاس الصفوف الجديدة",
+      "title_en": "Sizing new rows",
+      "items": [
+        "مقاس ثابت بالبكسل",
+        "أو بحسب المحتوى",
+        "أو حصة متساوية"
+      ],
+      "narration": "الصفوف التي تنشأ تلقائيًا تأخذ مقاسًا تحدّده: قيمة ثابتة، أو بحسب المحتوى بأصغره أو أكبره، أو حصة متساوية من المساحة.",
+      "duration": 13.3
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-grid-auto-placement-and-implicit-tracks-p04",
+      "kicker": "الأعمدة",
+      "kicker_en": "Columns",
+      "title": "مقاس الأعمدة الجديدة",
+      "title_en": "Sizing new columns",
+      "items": [
+        "القيم نفسها للأعمدة",
+        "أو دالة تحديد بالحدّين",
+        "فتتحكّم في المرونة"
+      ],
+      "narration": "الأعمدة تأخذ الخيارات نفسها، ويمكن استخدام دالة تحديد بين حدّين أدنى وأقصى، فتحصل على عمود مرن بحدّ واضح.",
+      "duration": 12.1
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-grid-auto-placement-and-implicit-tracks-p05",
+      "kicker": "الاستجابة",
+      "kicker_en": "Responsive",
+      "title": "مقاس يتغيّر مع الشاشة",
+      "title_en": "A size that follows the screen",
+      "items": [
+        "مقاس أصغر على الجوّال",
+        "وأكبر على الشاشة الكبيرة",
+        "بصيغة نقطة توقّف"
+      ],
+      "narration": "ربط مقاس المسارات الضمنية بنقاط التوقّف ممكن، فيكون المقاس بحسب المحتوى على الجوّال وأكبر على الشاشة الكبيرة.",
+      "duration": 11.4
+    },
+    {
+      "template": "closing",
+      "id": "kinney-tailwind-grid-auto-placement-and-implicit-tracks-p06",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المحاذاة والتوزيع",
+      "title_en": "Alignment and Justification",
+      "title_px": 88,
+      "byline": "القسم التالي · المحاذاة والتوزيع",
+      "url": "/book/kinney/tailwind/grid-alignment-and-justification/",
+      "note": "Tailwind CSS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا تعرف الوضع التلقائي. الصفحة التالية تنتقل إلى المحاذاة والتوزيع داخل الشبكة.",
+      "duration": 8.2
+    }
+  ],
+  "provenance": {
+    "page": "content/kinney/tailwind--grid-auto-placement-and-implicit-tracks.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+  },
+  "version": 1
+}

@@ -1,0 +1,116 @@
+{
+  "id": "kinney/tailwind--building-an-invoice-table",
+  "book": "kinney",
+  "title": "Creating an Invoice Table (إنشاء جدول فاتورة)",
+  "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+  "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-tailwind-building-an-invoice-table-p01",
+      "kicker": "البداية",
+      "kicker_en": "The start",
+      "title": "أربعة أعمدة بلا محاذاة",
+      "title_en": "Four columns, unaligned",
+      "items": [
+        "وصف وكمية وسعر ومبلغ",
+        "داخل صفوف متساوية",
+        "بلا ترويسة ولا تسلسل"
+      ],
+      "narration": "نبدأ بجدول فاتورة بسيط فيه أربعة أعمدة: الوصف والكمية والسعر والمبلغ، لكن الأعمدة غير محاذاة ولا تسلسل بصري فيه.",
+      "duration": 12.7
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-building-an-invoice-table-p02",
+      "kicker": "الحاوية",
+      "kicker_en": "The container",
+      "title": "سياق استعلام وشبكة",
+      "title_en": "A container and a grid",
+      "items": [
+        "حاوية تستجيب لعرضها",
+        "وشبكة من أربعة أعمدة",
+        "والوصف يأخذ المتاح"
+      ],
+      "narration": "نعلن الحاوية سياق استعلام، ونبني شبكة من أربعة أعمدة يأخذ فيها عمود الوصف المساحة المتاحة ويأخذ الباقي مقاس محتواه.",
+      "duration": 12.7
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-building-an-invoice-table-p03",
+      "kicker": "contents",
+      "kicker_en": "contents",
+      "title": "صفوف شفافة أمام الشبكة",
+      "title_en": "Rows that vanish from layout",
+      "items": [
+        "الغلاف يخرج من التخطيط",
+        "ويبقى في HTML للبنية",
+        "فأبناؤه عناصر شبكة مباشرة"
+      ],
+      "narration": "أداة contents تجعل غلاف كل صف شفافًا أمام الشبكة: يخرج من التخطيط المرئي ويبقى في HTML، فيصير أبناؤه عناصر شبكة مباشرة.",
+      "duration": 14.0
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-building-an-invoice-table-p04",
+      "kicker": "الشبكة الفرعية",
+      "kicker_en": "Subgrid",
+      "title": "ترويسة تحاذي الصفوف",
+      "title_en": "A header that lines up",
+      "items": [
+        "الترويسة والصفوف شبكة واحدة",
+        "فتتحاذى الأعمدة تمامًا",
+        "ويظهر التسلسل البصري"
+      ],
+      "narration": "بالشبكة الفرعية تصير الترويسة والصفوف على مسارات أعمدة واحدة، فتتحاذى الأعمدة تمامًا ويظهر التسلسل البصري الذي كان غائبًا.",
+      "duration": 12.1
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-building-an-invoice-table-p05",
+      "kicker": "الاستجابة",
+      "kicker_en": "Responsive",
+      "title": "الجدول في حاوية ضيّقة",
+      "title_en": "The table in a narrow slot",
+      "items": [
+        "عمود الوصف يتقلّص",
+        "والأعمدة الرقمية تبقى",
+        "بلا تمرير أفقي"
+      ],
+      "narration": "الشبكة تستجيب لحاويتها لا للنافذة، فيبقى الجدول مقروءًا في شريط ضيّق: يتقلّص عمود الوصف وتبقى الأعمدة الرقمية في مكانها.",
+      "duration": 12.7
+    },
+    {
+      "template": "closing",
+      "id": "kinney-tailwind-building-an-invoice-table-p06",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الأعمدة الديناميكية",
+      "title_en": "Dynamic Columns",
+      "title_px": 88,
+      "byline": "القسم التالي · الأعمدة الديناميكية",
+      "url": "/book/kinney/tailwind/grid-dynamic-columns/",
+      "note": "Tailwind CSS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا يكتمل الجدول. الصفحة التالية تنتقل إلى الأعمدة الديناميكية.",
+      "duration": 6.3
+    }
+  ],
+  "provenance": {
+    "page": "content/kinney/tailwind--building-an-invoice-table.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+  },
+  "version": 1
+}

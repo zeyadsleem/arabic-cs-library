@@ -1,0 +1,131 @@
+{
+  "id": "kinney/tailwind--complex-grid-templates",
+  "book": "kinney",
+  "title": "Complex Grid Templates (قوالب Grid المعقّدة)",
+  "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+  "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-tailwind-complex-grid-templates-p01",
+      "kicker": "القوالب",
+      "kicker_en": "Templates",
+      "title": "الأعمدة والصفوف",
+      "title_en": "Columns and rows",
+      "items": [
+        "قالب الشبكة هو الأساس",
+        "أعمدة متساوية بتكرار",
+        "وصفوف بالطريقة نفسها"
+      ],
+      "narration": "قالب الشبكة هو أساس التخطيط: أعمدة متساوية تُعرَّف بتكرار، وصفوف بالطريقة نفسها، وكلاهما لا ينكمش تحت الصفر.",
+      "duration": 11.4
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-complex-grid-templates-p02",
+      "kicker": "الإزالة",
+      "kicker_en": "Removal",
+      "title": "بلا أعمدة ولا صفوف",
+      "title_en": "No columns, no rows",
+      "items": [
+        "صنف يزيل تعريف الأعمدة",
+        "وآخر يزيل الصفوف",
+        "فيعود التدفّق الطبيعي"
+      ],
+      "narration": "لإزالة التعريف صنف يزيل الأعمدة وآخر يزيل الصفوف، فيعود العنصر إلى التدفّق الطبيعي.",
+      "duration": 8.9
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-complex-grid-templates-p03",
+      "kicker": "التعسّف",
+      "kicker_en": "Arbitrary",
+      "title": "قالبك بين قوسين",
+      "title_en": "Your template in brackets",
+      "items": [
+        "وحدات مختلطة في قيمة واحدة",
+        "أو سطور مسمّاة",
+        "أو دوال تكرار وتحديد"
+      ],
+      "narration": "بالقيم التعسّفية بين قوسين مربّعين تكتب القالب كاملًا: وحدات مختلطة كالبكسل والـ rem والجزء، أو سطور مسمّاة، أو دوال تكرار وتحديد حجم.",
+      "duration": 14.6
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-complex-grid-templates-p04",
+      "kicker": "المتغيّرات",
+      "kicker_en": "Custom properties",
+      "title": "قالب في CSS",
+      "title_en": "A template in CSS",
+      "items": [
+        "عرّف القالب متغيّرًا",
+        "وأشِر إليه في الصنف",
+        "فتبقى القيم في مكان واحد"
+      ],
+      "narration": "تعريف القالب في متغيّر CSS ممكن، والإشارة إليه من الصنف تُبقي القيم المعقّدة في مكان واحد بدل تكرارها.",
+      "duration": 12.1
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-complex-grid-templates-p05",
+      "kicker": "الاستجابة",
+      "kicker_en": "Responsive",
+      "title": "قالب لكل مقاس",
+      "title_en": "A template per size",
+      "items": [
+        "عمود واحد افتراضيًا",
+        "وعمودان في المتوسط",
+        "وثلاثة في الكبير"
+      ],
+      "narration": "كل أدوات القالب تقبل نقاط التوقّف، فتبدأ بعمود واحد وتنتقل إلى عمودين ثم ثلاثة عند المقاسات الأكبر.",
+      "duration": 11.4
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-complex-grid-templates-p06",
+      "kicker": "الإكمال",
+      "kicker_en": "Finishing",
+      "title": "بعد القالب",
+      "title_en": "After the template",
+      "items": [
+        "ضع العناصر وحدّد امتدادها",
+        "واضبط الفجوات",
+        "فيكتمل التخطيط"
+      ],
+      "narration": "بعد تعريف القالب تضع العناصر وتحدّد امتدادها وبدايتها، وتضبط الفجوات، فيكتمل التخطيط بأدوات تعمل داخل القالب نفسه.",
+      "duration": 11.4
+    },
+    {
+      "template": "closing",
+      "id": "kinney-tailwind-complex-grid-templates-p07",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "بناء لوحة تحكم",
+      "title_en": "Building a Dashboard",
+      "title_px": 88,
+      "byline": "القسم التالي · بناء لوحة تحكم",
+      "url": "/book/kinney/tailwind/building-a-dashboard/",
+      "note": "Tailwind CSS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا تعرف القوالب المعقّدة. الصفحة التالية تبني لوحة تحكم كاملة.",
+      "duration": 7.0
+    }
+  ],
+  "provenance": {
+    "page": "content/kinney/tailwind--complex-grid-templates.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+  },
+  "version": 1
+}

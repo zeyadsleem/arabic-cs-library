@@ -1,0 +1,116 @@
+{
+  "id": "kinney/tailwind--has-solutions",
+  "book": "kinney",
+  "title": "Solutions for `has-*` Challenges (حلول تحديات أدوات has-*)",
+  "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+  "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-tailwind-has-solutions-p01",
+      "kicker": "الأساس",
+      "kicker_en": "The base",
+      "title": "حاوية وحقل",
+      "title_en": "A container and a field",
+      "items": [
+        "صف بمسافة وحشو",
+        "وحد رمادي رقيق",
+        "ونقطة انطلاق للتحدي"
+      ],
+      "narration": "نبدأ بحاوية على شكل صف بمسافة بين عنصريها وحشو داخلي وحد رمادي رقيق، ثم نبني عليها في كل تحدٍّ.",
+      "duration": 12.7
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-has-solutions-p02",
+      "kicker": "التحدي الأول",
+      "kicker_en": "Challenge one",
+      "title": "خلفية عند التحديد",
+      "title_en": "A background on selection",
+      "items": [
+        "الصيغة تقرأ ما داخل الحاوية",
+        "فتتغيّر الخلفية عند التحديد",
+        "ويتلوّن الحد معها"
+      ],
+      "narration": "في التحدي الأول نضيف صيغة has إلى الحاوية، فتقرأ حالة مربّع الاختيار داخلها وتغيّر الخلفية عند التحديد، ثم نضيف لون الحد للتغذية الراجعة الكاملة.",
+      "duration": 15.9
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-has-solutions-p03",
+      "kicker": "التحدي الثاني",
+      "kicker_en": "Challenge two",
+      "title": "حقل يخبر بحالته",
+      "title_en": "A field that reports",
+      "items": [
+        "الصالح يلوّن الحاوية أخضر",
+        "وغير الصالح يلوّنها أحمر",
+        "وانتقال يلين التبديل"
+      ],
+      "narration": "في التحدي الثاني تستجيب الحاوية لحالة التحقّق في الحقل: أخضر للصالح وأحمر لغير الصالح، مع انتقال يلين التبديل بينهما.",
+      "duration": 12.7
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-has-solutions-p04",
+      "kicker": "بلا سكربت",
+      "kicker_en": "No script",
+      "title": "الحالة من HTML",
+      "title_en": "State from HTML",
+      "items": [
+        "حالات التحقّق مدمجة",
+        "وتعمل مع الحقل المطلوب",
+        "فلا حاجة إلى JavaScript"
+      ],
+      "narration": "هذه الحالات جزء من HTML نفسه، فتعمل مع الحقل المطلوب ونوعه بلا سطر JavaScript، والحاوية تستجيب لها وحدها.",
+      "duration": 12.1
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-has-solutions-p05",
+      "kicker": "التحدي الثالث",
+      "kicker_en": "Challenge three",
+      "title": "حقل يظهر بشرط",
+      "title_en": "A field that appears",
+      "items": [
+        "خيار سيّئ يكشف حقل نص",
+        "والصيغة نفسها تتولّى الكشف",
+        "فتتغيّر الاستمارة بلا شيفرة"
+      ],
+      "narration": "التحدي الثالث يطلب سؤالًا يكشف حقل نص عند اختيار الإجابة السيّئة، والصيغة نفسها تتولّى الكشف فتتغيّر الاستمارة بلا شيفرة إضافية.",
+      "duration": 13.3
+    },
+    {
+      "template": "closing",
+      "id": "kinney-tailwind-has-solutions-p06",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "أداة in-*",
+      "title_en": "In Utility",
+      "title_px": 88,
+      "byline": "القسم التالي · أداة in-*",
+      "url": "/book/kinney/tailwind/in-utility/",
+      "note": "Tailwind CSS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا تكتمل الحلول. الصفحة التالية تعرض أداة تستغني عن صنف الأب.",
+      "duration": 7.6
+    }
+  ],
+  "provenance": {
+    "page": "content/kinney/tailwind--has-solutions.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+  },
+  "version": 1
+}

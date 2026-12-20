@@ -1,0 +1,116 @@
+{
+  "id": "kinney/tailwind--grid-alignment-and-justification",
+  "book": "kinney",
+  "title": "Alignment and Justification (المحاذاة والتوزيع)",
+  "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+  "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-tailwind-grid-alignment-and-justification-p01",
+      "kicker": "الحاوية",
+      "kicker_en": "The container",
+      "title": "عنصر يصير شبكة",
+      "title_en": "An element becomes a grid",
+      "items": [
+        "صنف عرض شبكة",
+        "وأبناؤه عناصر شبكة",
+        "أو شبكة سطرية داخل النص"
+      ],
+      "narration": "نبدأ بجعل العنصر حاوية شبكة، فيصير أبناؤه المباشرون عناصر شبكة، وهناك صنف آخر يجعلها شبكة سطرية تسير داخل النص.",
+      "duration": 12.7
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-grid-alignment-and-justification-p02",
+      "kicker": "العرضي",
+      "kicker_en": "Cross axis",
+      "title": "محاذاة رأسية",
+      "title_en": "Aligning across",
+      "items": [
+        "بداية أو نهاية أو وسط",
+        "أو تمدّد للملء",
+        "والبداية الآمنة عند ضيق المساحة"
+      ],
+      "narration": "المحور العرضي يحاذي العناصر رأسيًا: إلى البداية أو النهاية أو الوسط أو التمدّد، مع صيغ آمنة ترجع إلى البداية إن ضاقت المساحة.",
+      "duration": 14.6
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-grid-alignment-and-justification-p03",
+      "kicker": "السطري",
+      "kicker_en": "Row axis",
+      "title": "توزيع أفقي",
+      "title_en": "Justifying along",
+      "items": [
+        "بداية أو نهاية أو وسط",
+        "أو تمدّد على المحور",
+        "ولكل منها صيغة آمنة"
+      ],
+      "narration": "المحور السطري يوزّع العناصر أفقيًا داخل مناطقها: إلى البداية أو النهاية أو الوسط أو التمدّد، ولكل منها صيغة آمنة كذلك.",
+      "duration": 13.3
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-grid-alignment-and-justification-p04",
+      "kicker": "معًا",
+      "kicker_en": "Both",
+      "title": "اختصار المحورين",
+      "title_en": "One shorthand, two axes",
+      "items": [
+        "قيمة واحدة للمحورين",
+        "أو قيمتان بالتتابع",
+        "فتضبط الاثنين بسطر"
+      ],
+      "narration": "اختصار المحورين يضبط المحاذاة والتوزيع معًا: قيمة واحدة تسري على المحورين، وقيمتان تُطبَّقان على العرضي ثم السطري.",
+      "duration": 11.4
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-grid-alignment-and-justification-p05",
+      "kicker": "الفردي",
+      "kicker_en": "Single item",
+      "title": "عنصر يخرج عن الحاوية",
+      "title_en": "One item opts out",
+      "items": [
+        "محاذاة الحاوية تُتجاوز",
+        "لعنصر بعينه",
+        "بمحاذاة أو توزيع أو اختصارهما"
+      ],
+      "narration": "عنصر واحد يمكنه تجاوز إعدادات حاويته بمحاذاة خاصة أو توزيع خاص أو اختصارهما معًا.",
+      "duration": 9.5
+    },
+    {
+      "template": "closing",
+      "id": "kinney-tailwind-grid-alignment-and-justification-p06",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الشبكات الفرعية",
+      "title_en": "Subgrids",
+      "title_px": 88,
+      "byline": "القسم التالي · الشبكات الفرعية",
+      "url": "/book/kinney/tailwind/grid-subgrids/",
+      "note": "Tailwind CSS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا تعرف المحاذاة في الشبكة. الصفحة التالية تنتقل إلى الشبكات الفرعية.",
+      "duration": 7.6
+    }
+  ],
+  "provenance": {
+    "page": "content/kinney/tailwind--grid-alignment-and-justification.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+  },
+  "version": 1
+}

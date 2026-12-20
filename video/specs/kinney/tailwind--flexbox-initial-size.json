@@ -1,0 +1,131 @@
+{
+  "id": "kinney/tailwind--flexbox-initial-size",
+  "book": "kinney",
+  "title": "Initial Size (الحجم الأولي)",
+  "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+  "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-tailwind-flexbox-initial-size-p01",
+      "kicker": "الأساس",
+      "kicker_en": "The basis",
+      "title": "حجم قبل النمو",
+      "title_en": "Size before growing",
+      "items": [
+        "الحجم الأولي يُضبط أولًا",
+        "ثم يأتي النمو والانكماش",
+        "فالترتيب يهمّ"
+      ],
+      "narration": "الحجم الأولي لعنصر المرونة يُضبط قبل أن ينمو أو ينكمش، وهو ما تحدّده أدوات الأساس، فالترتيب يهمّ في النتيجة.",
+      "duration": 12.7
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-flexbox-initial-size-p02",
+      "kicker": "القيم",
+      "kicker_en": "Values",
+      "title": "من المحتوى إلى الكسور",
+      "title_en": "From content to fractions",
+      "items": [
+        "حجم المحتوى أو صفر",
+        "أو عرض كامل",
+        "أو نصف وثلث وربع"
+      ],
+      "narration": "القيم الشائعة تبدأ من حجم المحتوى، أو من صفر، أو من العرض الكامل، أو من كسور كالنصف والثلث والربع من الحاوية.",
+      "duration": 14.0
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-flexbox-initial-size-p03",
+      "kicker": "المقياس",
+      "kicker_en": "Scale",
+      "title": "قيم من مقياس التباعد",
+      "title_en": "Values from the scale",
+      "items": [
+        "أرقام من مقياس التباعد",
+        "فتحصل على rem محدّدة",
+        "وتنسجم مع بقية المسافات"
+      ],
+      "narration": "الأرقام من مقياس التباعد تُستخدم أيضًا، فتحصل على مقاسات بوحدة rem تنسجم مع بقية المسافات في المشروع.",
+      "duration": 11.4
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-flexbox-initial-size-p04",
+      "kicker": "الاختصار",
+      "kicker_en": "Shorthand",
+      "title": "ثلاثة في صنف واحد",
+      "title_en": "Three in one class",
+      "items": [
+        "النمو والانكماش والأساس",
+        "مجموعة في اختصار واحد",
+        "فأربعة اختصارات تكفي"
+      ],
+      "narration": "اختصار المرونة يجمع النمو والانكماش والأساس في صنف واحد، وأربعة اختصارات تغطّي الحالات الشائعة: من صفر، ومن المحتوى، وانكماش فقط، وحجم ثابت.",
+      "duration": 14.6
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-flexbox-initial-size-p05",
+      "kicker": "الأنماط",
+      "kicker_en": "Patterns",
+      "title": "أعمدة متساوية وشريط ثابت",
+      "title_en": "Equal columns, fixed sidebar",
+      "items": [
+        "ثلاثة أعمدة متساوية",
+        "وشريط جانبي بعرض ثابت",
+        "ومحتوى يأخذ الباقي"
+      ],
+      "narration": "من الأنماط الشائعة ثلاثة أعمدة متساوية تبدأ من الصفر، وشريط جانبي بعرض ثابت مع محتوى يتمدّد ليملأ ما بقي.",
+      "duration": 12.7
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind-flexbox-initial-size-p06",
+      "kicker": "الاستجابة",
+      "kicker_en": "Responsive",
+      "title": "حجم يتغيّر مع الشاشة",
+      "title_en": "A size that follows the screen",
+      "items": [
+        "كامل على الجوّال",
+        "ونصف على المتوسط",
+        "وثلث على الكبير"
+      ],
+      "narration": "تغيير الأساس ممكن عند نقاط التوقّف، فيأخذ العنصر العرض الكامل على الجوّال ونصفه على الشاشة المتوسطة وثلثه على الكبيرة.",
+      "duration": 12.7
+    },
+    {
+      "template": "closing",
+      "id": "kinney-tailwind-flexbox-initial-size-p07",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "محاذاة العناصر المفردة",
+      "title_en": "Aligning Individual Items",
+      "title_px": 88,
+      "byline": "القسم التالي · محاذاة العناصر المفردة",
+      "url": "/book/kinney/tailwind/flexbox-aligning-individual-items/",
+      "note": "Tailwind CSS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا تعرف الحجم الأولي. الصفحة التالية تنتقل إلى محاذاة العناصر المفردة.",
+      "duration": 7.6
+    }
+  ],
+  "provenance": {
+    "page": "content/kinney/tailwind--flexbox-initial-size.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+  },
+  "version": 1
+}
