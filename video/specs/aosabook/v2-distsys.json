@@ -2,8 +2,8 @@
  "id": "aosabook/v2-distsys",
  "book": "aosabook",
  "title": "Scalable Web Architecture and Distributed Systems (بنية الويب القابلة للتوسّع والأنظمة الموزّعة)",
- "head_left": "The Architecture of Open Source Applications (معمارية تطبيقات المصادر المفتوحة)",
- "head_right": "Volume two · chapter by chapter (المجلد الثاني · فصلًا فصلًا)",
+ "head_left": "The Architecture of Open Source Applications",
+ "head_right": "Scalable Web Architecture and Distributed Systems · Volume two (المجلد الثاني)",
  "voice": {
   "name": "Achird",
   "register": "فصحى تعليمية هادئة"
@@ -69,7 +69,8 @@
    ],
    "narration": "بعد الاعتبارات الجوهرية في تصميم الأنظمة الموزّعة يأتي الجزء الصعب: توسّع الوصول إلى البيانات. معظم تطبيقات الويب البسيطة تخدم أكثر من مستخدم، والبيانات تنمو أسرع من الحساب، فما ينجح على جهاز واحد يفشل حين تصير القراءة من عدة أماكن في وقت واحد، وهنا تُدفع المفاضلات كلها.",
    "duration": 28.8,
-   "reveal_at": "auto"
+   "reveal_at": "auto",
+   "title_px": 78
   },
   {
    "template": "section",

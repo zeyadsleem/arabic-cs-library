@@ -2,8 +2,8 @@
  "id": "aosabook/v1-hdfs",
  "book": "aosabook",
  "title": "The Hadoop Distributed File System (نظام الملفات الموزّع Hadoop)",
- "head_left": "The Architecture of Open Source Applications (معمارية تطبيقات المصادر المفتوحة)",
- "head_right": "Volume one · chapter by chapter (المجلد الأول · فصلًا فصلًا)",
+ "head_left": "The Architecture of Open Source Applications",
+ "head_right": "The Hadoop Distributed File System (نظام الملفات الموزّع Hadoop) · Volume one (المجلد الأول)",
  "voice": {
   "name": "Achird",
   "register": "فصحى تعليمية هادئة"

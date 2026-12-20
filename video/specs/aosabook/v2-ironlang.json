@@ -2,8 +2,8 @@
  "id": "aosabook/v2-ironlang",
  "book": "aosabook",
  "title": "The Dynamic Language Runtime and the Iron Languages (بيئة تشغيل اللغات الديناميكية ولغات Iron)",
- "head_left": "The Architecture of Open Source Applications (معمارية تطبيقات المصادر المفتوحة)",
- "head_right": "Volume two · chapter by chapter (المجلد الثاني · فصلًا فصلًا)",
+ "head_left": "The Architecture of Open Source Applications",
+ "head_right": "The Dynamic Language Runtime and the Iron Languages · Volume two (المجلد الثاني)",
  "voice": {
   "name": "Achird",
   "register": "فصحى تعليمية هادئة"
