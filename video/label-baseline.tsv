@@ -14,10 +14,7 @@ backend-first-principles/benefits#backend-first-principles-benefits-p10	/book/ba
 backend-first-principles/databases#backend-first-principles-databases-p08	/book/backend-first-principles/databases/data-modeling/
 backend-first-principles/databases--data-modeling#backend-first-principles-databases-data-modeling-p06	/book/backend-first-principles/databases/postgres-and-types/
 backend-first-principles/databases--indexes-and-performance#backend-first-principles-databases-indexes-and-performance-p05	/book/backend-first-principles/caching/index/
-backend-first-principles/databases--postgres-and-types#backend-first-principles-databases-postgres-and-types-p05	/book/backend-first-principles/databases/schema-and-constraints/
 backend-first-principles/databases--relations-and-integrity#backend-first-principles-databases-relations-and-integrity-p05	/book/backend-first-principles/databases/transactions-and-queries/
-backend-first-principles/databases--schema-and-constraints#backend-first-principles-databases-schema-and-constraints-p05	/book/backend-first-principles/databases/relations-and-integrity/
-backend-first-principles/databases--transactions-and-queries#backend-first-principles-databases-transactions-and-queries-p05	/book/backend-first-principles/databases/indexes-and-performance/
 backend-first-principles/graceful-shutdown#backend-first-principles-graceful-shutdown-p10	/book/backend-first-principles/graceful-shutdown/signals/
 backend-first-principles/layers#backend-first-principles-layers-p10	/book/backend-first-principles/layers/middlewares/
 backend-first-principles/layers--middlewares#backend-first-principles-layers-middlewares-p05	/book/backend-first-principles/layers/request-context/
@@ -25,13 +22,9 @@ backend-first-principles/layers--request-context#backend-first-principles-layers
 backend-first-principles/object-storage-part-2#backend-first-principles-object-storage-part-2-p09	/book/backend-first-principles/object-storage-part-2/browser-uploads/
 backend-first-principles/real-time#backend-first-principles-real-time-p08	/book/backend-first-principles/real-time/server-sent-events/
 backend-first-principles/rest-design#backend-first-principles-rest-design-p08	/book/backend-first-principles/rest-design/resources-and-paths/
-backend-first-principles/rest-design--building-endpoints#backend-first-principles-rest-design-building-endpoints-p05	/book/backend-first-principles/rest-design/pagination-and-filtering/
-backend-first-principles/rest-design--design-first#backend-first-principles-rest-design-design-first-p05	/book/backend-first-principles/rest-design/building-endpoints/
 backend-first-principles/rest-design--naming-and-docs#backend-first-principles-rest-design-naming-and-docs-p05	/book/backend-first-principles/databases/index/
 backend-first-principles/rest-design--pagination-and-filtering#backend-first-principles-rest-design-pagination-and-filtering-p05	/book/backend-first-principles/rest-design/naming-and-docs/
-backend-first-principles/rest-design--resources-and-paths#backend-first-principles-rest-design-resources-and-paths-p05	/book/backend-first-principles/rest-design/design-first/
 backend-first-principles/serialization#backend-first-principles-serialization-p09	/book/backend-first-principles/serialization/formats/
-backend-first-principles/validation#backend-first-principles-validation-p09	/book/backend-first-principles/validation/kinds/
 backend-first-principles/validation--client-vs-server#backend-first-principles-validation-client-vs-server-p05	/book/backend-first-principles/layers/index/
 backend-first-principles/validation--kinds#backend-first-principles-validation-kinds-p05	/book/backend-first-principles/validation/transformation/
 backend-first-principles/validation--transformation#backend-first-principles-validation-transformation-p05	/book/backend-first-principles/validation/client-vs-server/
@@ -39,37 +32,25 @@ devops-roadmap/foundations--module-01#devops-roadmap-foundations-module-01-p10	/
 devops-roadmap/foundations--module-02#devops-roadmap-foundations-module-02-p11	/book/devops-roadmap/foundations/module-03/
 devops-roadmap/foundations--module-06#devops-roadmap-foundations-module-06-p11	/book/devops-roadmap/foundations/module-07/
 devops-roadmap/foundations--next-steps#devops-roadmap-foundations-next-steps-p07	/book/devops-roadmap/projects/hivebox/
-devops-roadmap/general--faq#devops-roadmap-general-faq-p11	/book/devops-roadmap/getting-started/index/
-devops-roadmap/general--learning-plan#devops-roadmap-general-learning-plan-p06	/book/devops-roadmap/foundations/introduction/
 devops-roadmap/growth--dataops#devops-roadmap-growth-dataops-p06	/book/devops-roadmap/growth/mlops/
 devops-roadmap/growth--devops#devops-roadmap-growth-devops-p07	/book/devops-roadmap/growth/devsecops/
-devops-roadmap/growth--devsecops#devops-roadmap-growth-devsecops-p09	/book/devops-roadmap/growth/platform/
-devops-roadmap/growth--platform#devops-roadmap-growth-platform-p06	/book/devops-roadmap/growth/cloud/
-devops-roadmap/growth--sre#devops-roadmap-growth-sre-p06	/book/devops-roadmap/growth/platform/
 devops-roadmap/interview--best-practices#devops-roadmap-interview-best-practices-p10	/book/devops-roadmap/interview/common-questions/
 devops-roadmap/interview--common-questions#devops-roadmap-interview-common-questions-p08	/book/devops-roadmap/interview/scenario-questions/
 devops-roadmap/interview--scenario-questions#devops-roadmap-interview-scenario-questions-p06	/book/devops-roadmap/growth/devops/
-devops-roadmap/projects--container-best-practices#devops-roadmap-projects-container-best-practices-p08	/book/devops-roadmap/projects/deployment-automation/
 devops-roadmap/projects--deployment-automation#devops-roadmap-projects-deployment-automation-p06	/book/devops-roadmap/projects/kubernetes-operator/
 devops-roadmap/projects--hivebox#devops-roadmap-projects-hivebox-p08	/book/devops-roadmap/projects/container-best-practices/
-devops-roadmap/projects--kubernetes-operator#devops-roadmap-projects-kubernetes-operator-p06	/book/devops-roadmap/projects/multi-environment-setup/
-devops-roadmap/projects--multi-environment-setup#devops-roadmap-projects-multi-environment-setup-p06	/book/devops-roadmap/projects/release-automation/
 devops-roadmap/projects--release-automation#devops-roadmap-projects-release-automation-p06	/book/devops-roadmap/interview/best-practices/
 go-tour/generics#go-tour-generics-p07	/book/go-tour/concurrency/index/
 go-tour/methods#go-tour-methods-p12	/book/go-tour/generics/index/
 hono/api--index#hono-api-index-p04	/book/hono/api/hono/
-hono/getting-started#hono-getting-started-p06	/book/hono/concepts/index/
 hono/getting-started--ali-function-compute#hono-ali-p04	/book/hono/getting-started/cloudbase/
 hono/getting-started--cloudbase#hono-cloudbase-p04	/book/hono/getting-started/netlify/
 hono/guides--faq#hono-faq-p03	/book/hono/api/index/
 hono/middleware-builtin#hono-middleware-builtin-p09	/book/hono/middleware-third-party/index/
 hono/middleware-builtin--etag#hono-etag-p04	/book/hono/middleware-builtin/ip-restriction/
-hono/middleware-builtin--method-not-allowed#hono-mna-p04	/book/hono/middleware-builtin/method-override/
 hono/middleware-builtin--method-override#hono-mo-p04	/book/hono/middleware-builtin/mount/
-hono/middleware-builtin--mount#hono-mount-p04	/book/hono/middleware-builtin/pretty-json/
 hono/middleware-builtin--trailing-slash#hono-ts-p04	/book/hono/middleware-third-party/index/
 kinney/openclaw--index#kinney-koc-p11	/book/kinney/python-ai/index/
-kinney/tailwind--index#kinney-tw-p11	/book/kinney/testing/index/
 mathematics-for-cs/1-0-overview#mcs-1-0-overview-p04	/book/mathematics-for-cs/ch01-what-is-a-proof/sec-propositions/
 mathematics-for-cs/1-1-propositions#mcs-1-1-p06	/book/mathematics-for-cs/ch01-what-is-a-proof/sec-predicates/
 mathematics-for-cs/1-2-predicates#mcs-1-2-predicates-p05	/book/mathematics-for-cs/ch01-what-is-a-proof/sec-axiomatic-method/
@@ -185,10 +166,7 @@ ostep/file-integrity#ostep-45-p09	/book/ostep/file-dialogue/index/
 ostep/file-intro#ostep-39-p08	/book/ostep/file-implementation/index/
 ostep/file-raid#ostep-38-p08	/book/ostep/file-intro/index/
 ostep/file-ssd#ostep-44-p11	/book/ostep/file-integrity/index/
-ostep/lab-projects-systems--index#ostep-lab-projects-systems-p05	/book/ostep/lab-projects-xv6/index/
-ostep/lab-projects-xv6--index#ostep-lab-projects-xv6-p05	/book/ostep/lab-projects-xv6/index/
 ostep/lab-tutorial--index#ostep-lab-tutorial-p05	/book/ostep/lab-projects-systems/index/
-ostep/preface--index#ostep-preface-p08	/book/ostep/dialogue-threeeasy/index/
 ostep/security-access#ostep-55-p09	/book/ostep/security-crypto/index/
 ostep/security-authentication#ostep-54-p09	/book/ostep/security-access/index/
 ostep/security-intro#ostep-53-p10	/book/ostep/security-authentication/index/
@@ -243,12 +221,10 @@ kinney/ai-development--index#kinney-ai-development--index-p05	/book/kinney/ai-de
 # and the destination's label now reads «الفيديو الأربعون · تكامل Gmail وGoogle Calendar».
 # The film is served and carries the shorter line, so the card waits for a re-cut rather than
 # being edited away from the film.
-kinney/openclaw--automation-ideas#kinney-openclaw--automation-ideas-p05	/book/kinney/openclaw/gmail-and-google-calendar-integration/
 
 # 20 Dec, the label pass: three closing cards inside published films print the wording their
 # destination row carried before it moved to the page's own title. The film cannot move
 # without a re-cut, so each is a re-cut queue entry, not a decision that the old wording was
 # right.
-backend-first-principles/routing--versioning#backend-first-principles-routing-versions-p08	/book/backend-first-principles/serialization/index/
 backend-first-principles/concurrency--race-conditions#backend-first-principles-concurrency-race-p08	/book/backend-first-principles/object-storage/index/
 backend-first-principles/openapi--contract-in-ci#backend-first-principles-openapi-ci-p10	/book/backend-first-principles/webhooks/index/
