@@ -20,6 +20,23 @@ The licence itself is not judged here: video/licences.tsv is the survey, and its
 evidence_url is where the source's own words live. This only asks whether the
 card a viewer sees carries what that table says the source requires.
 
+"The card a viewer sees" is qc.card_note(book, note, licences), not the note the spec
+stores. The renderer appends the licence marker where the book requires one, adds the
+register's terms group and isolates the URL, so a spec-level comparison judged a string
+no reader ever sees. The luke rights group ("all rights reserved - Markus Winand") is
+added at render time, so no luke spec's note carries it and no luke card could pass
+here: six films failed CI that read correctly on their own last frame, while the 27
+older luke cards produced the identical message and were hidden by
+video/licence-wave-budget.tsv. The card also joins those parts with " · " where
+required_credit does not, so the comparison reads that separator as whitespace.
+
+A budget row this gate no longer fails is printed as BUDGET-UNSEEN on every run, with
+its reason, and is not a row that can come out. The budget records films owed a re-cut:
+their cards were built before the renderer added a book's terms group, so the frame the
+archive serves lacks it even though the spec renders it now. This gate judges the spec's
+card and cannot see that defect, so the row stays until the film is re-cut; printing it
+is what keeps the debt visible once this gate stopped failing it.
+
 Usage:
   python3 scripts/video/check_licence_per_video.py            # gate, exit 1 on any FAIL
   python3 scripts/video/check_licence_per_video.py --report    # exit 0, list only
@@ -32,6 +49,10 @@ import json
 import os
 import re
 import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+
+import qc  # noqa: E402  the renderer, so the card this judges is the card that ships
 
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 VIDEO_MAP = os.path.join(REPO, "src", "lib", "video-map.json")
@@ -108,6 +129,25 @@ BIDI_CONTROLS = dict.fromkeys(map(ord, "\u2066\u2067\u2068\u2069\u200e\u200f"), 
 
 
 PAREN = re.compile(r"\(([^)]*)\)")
+
+
+def card_key(text):
+    """credit_key with the house separator read as whitespace.
+
+    The renderer joins the credit, the rights group and the translation sentence with
+    " · ", while required_credit in video/licences.tsv carries the same content without
+    that separator - "Use The Index, Luke - use-the-index-luke.com (all rights reserved -
+    Markus Winand)". Comparing the raw strings made a card that prints exactly the
+    required credit fail on the separator alone, on every card of a book whose row puts
+    its rights group in parentheses. Judging the same content is the point; the
+    separator is the renderer's, not the source's.
+    """
+    return credit_key(text).replace(" \u00b7 ", " ")
+
+
+def prints_credit(required, note):
+    """Whether the rendered card prints the book's required credit."""
+    return bool(required) and card_key(required) in card_key(note)
 
 
 def credit_key(text):
@@ -240,6 +280,7 @@ def main():
     recorded.clear()
     recorded.update(load_recorded())
     budget = load_budget()
+    budget_used = set()
     no_card = []
     exceptions = []
     unverifiable = []
@@ -289,7 +330,15 @@ def main():
             continue
         if closing_only:
             judged_from_closing_only.append(site)
-        note = norm(closing[-1].get("note") or "")
+        # The card, not the note the spec stores. qc.card_note is what draws the line:
+        # it appends the licence marker where the book requires one, adds the register's
+        # terms group, and isolates the URL. Comparing the stored note judged a string no
+        # reader ever sees - the rights group ("all rights reserved - Markus Winand") is
+        # added at render time, so no luke spec's note carries it and no luke card could
+        # pass here. Six films failed CI that read correctly on their own last frame,
+        # while the 28 older luke cards produced the identical message and were hidden by
+        # video/licence-wave-budget.tsv. That is a gate passing a book by bookkeeping.
+        note = norm(qc.card_note(book, closing[-1].get("note") or "", licences))
         row = licences.get(book) or {}
         required = norm(row.get("required_credit") or "")
         marker_required = (row.get("marker_required") or "").strip()
@@ -302,13 +351,14 @@ def main():
                                  % recorded[(book, card_id, assertion)][:80]))
             elif (book, card_id) in budget:
                 budgeted.append((site, message))
+                budget_used.add((book, card_id))
             else:
                 failures.append((site, message))
 
         if not required:
             failures.append((site, "video/licences.tsv has no required_credit for %s" % book))
             continue
-        if required and credit_key(required) not in credit_key(note):
+        if required and not prints_credit(required, note):
             fail("credit", "card does not print the book's credit line")
             continue
         if marker_required and not MARKER.search(credit_key(note)):
@@ -354,6 +404,20 @@ def main():
     print("%d known exception(s), not failures:" % len(exceptions))
     for site, why in exceptions:
         print("  KNOWN %s - %s" % (site, why))
+    # A budget row this gate no longer sees is not a row that can come out. The budget
+    # records films owed a re-cut: their cards were built before the renderer added a
+    # book's terms group, so the served frame lacks it even though the spec now renders
+    # it. This gate judges the spec's card, so it cannot see that defect at all - and
+    # saying "the card passes, drop the row" would delete the only record of it. The
+    # rows are printed on every run, with their reason, so they stay visible instead of
+    # becoming invisible the moment this gate stopped failing them.
+    budget_unseen = sorted(set(budget) - budget_used)
+    if budget_unseen:
+        print("%d budget row(s) this gate no longer fails, because the spec's card renders "
+              "correctly now. They record films owed a re-cut, which this gate cannot see - "
+              "they stay until the films are re-cut:" % len(budget_unseen))
+        for book, card_id in budget_unseen:
+            print("  BUDGET-UNSEEN %s/%s - %s" % (book, card_id, budget[(book, card_id)][:110]))
     if budgeted:
         print("%d row(s) in the wave budget, re-cut owed and not failures:" % len(budgeted))
         for site, why in budgeted:
