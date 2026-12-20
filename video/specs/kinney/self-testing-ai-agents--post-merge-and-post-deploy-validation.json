@@ -1,0 +1,86 @@
+{
+  "id": "kinney/self-testing-ai-agents--post-merge-and-post-deploy-validation",
+  "book": "kinney",
+  "title": "Post-Merge and Post-Deploy Validation (التحقّق بعد الدمج وبعد النشر)",
+  "head_left": "Self-Testing AI Agents (وكلاء ذكاء اصطناعي يختبرون أنفسهم)",
+  "head_right": "Post-Merge and Post-Deploy Validation",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/self-testing-ai-agents--post-merge-and-post-deploy-validation.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--post-merge-and-post-deploy-validation-p01",
+      "kicker": "الفرق",
+      "kicker_en": "The difference",
+      "title": "أخضر ليس سليمًا",
+      "title_en": "Green is not healthy",
+      "items": [
+        "طلبات سحب خضراء انكسرت",
+        "متغيّرات وعناوين ونطاقات",
+        "ومهمة لم تُقلع"
+      ],
+      "narration": "أن يخضرّ التكامل المستمر شعور رائع، وهو أيضًا ليس الشيء نفسه الذي النشر سليم. فقد أطلقت ما يكفي من طلبات السحب الخضراء تمامًا التي انكسرت مع ذلك في البيئة الحقيقية حتى أتوقّف عن التظاهر بغير ذلك: متغيّرات بيئة خاطئة، وعنوان إعادة توجيه خاطئ، ونطاق ملف تعريف ارتباط خاطئ، ومهمة خلفية لم تُقلع، وشبكة تقديم قدّمت بيان الأصول القديم، وترحيل قاعدة بيانات نجح ومع ذلك انفجر المسار عند أول حركة مرور حقيقية.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--post-merge-and-post-deploy-validation-p02",
+      "kicker": "الموضع",
+      "kicker_en": "Where it sits",
+      "title": "أول بوابة بعد الدمج",
+      "title_en": "The first gate after the merge",
+      "items": [
+        "التكامل آخر بوابة قبله",
+        "والتحقّق أول بوابة بعده",
+        "فالسلسلة لا تنتهي بالدمج"
+      ],
+      "narration": "هذا الدرس عن الحلقة بعد بوابة الدمج. ويفترض أنك وصلت بالفعل إلى درس التكامل المستمر كحلقة الملاذ الأخير، فالتكامل المستمر هو آخر بوابة قبل الدمج، والتحقّق بعد النشر هو أول بوابة بعد الدمج. فالسلسلة لا تنتهي عند الدمج، بل تبدأ عنده حلقة أخرى تتحقّق مما وصل فعلًا إلى الناس.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--post-merge-and-post-deploy-validation-p03",
+      "kicker": "الشكل",
+      "kicker_en": "The shape",
+      "title": "بيئات ونشر ثم فحص",
+      "title_en": "Environments, a deploy, then a check",
+      "items": [
+        "بيئات النشر المُدارة",
+        "ثم خطوة تحقّق",
+        "والفشل يعيد الحلقة"
+      ],
+      "narration": "إن كنت تستخدم بيئات النشر المُدارة في منصّة السحابة أو نظام نشر مكافئًا، فتتبع الحلقة شكلًا واضحًا: بيئة تنتقل إليها النسخة، ثم خطوة تحقّق تعمل بعد النشر على العنوان الحقيقي لا على الحاسوب المحلي. وإن فشل التحقّق بعد النشر فذلك يعني أن البوابة التي قبل الدمج لم تكن كافية، وأن هناك شيئًا في البيئة لا يراه اختبار محلي.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-self-testing-ai-agents--post-merge-and-post-deploy-validation-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مختبر",
+      "title_en": "Lab",
+      "title_px": 66,
+      "byline": "القسم التالي · مختبر",
+      "url": "/book/kinney/self-testing-ai-agents/lab-add-post-deploy-smoke-checks-to-shelf/",
+      "note": "Self-Testing AI Agents — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "ثم المختبر: أضف فحوص دخان تعمل بعد النشر على Shelf.",
+      "reveal_at": "auto"
+    }
+  ]
+}

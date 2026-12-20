@@ -1,0 +1,101 @@
+{
+  "id": "kinney/self-testing-ai-agents--translate-the-shelf-loop-to-your-stack-solution",
+  "book": "kinney",
+  "title": "Solution (الحل)",
+  "head_left": "Self-Testing AI Agents (وكلاء ذكاء اصطناعي يختبرون أنفسهم)",
+  "head_right": "Translate the Shelf Loop to Your Stack: Solution",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/self-testing-ai-agents--translate-the-shelf-loop-to-your-stack-solution.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--translate-the-shelf-loop-to-your-stack-solution-p01",
+      "kicker": "المخرَج",
+      "kicker_en": "The deliverable",
+      "title": "عملية لا شيفرة",
+      "title_en": "A process, not code",
+      "items": [
+        "ملف واحد لكل حلقة",
+        "يقابلها في مكدّسك",
+        "والمخرَج ملكك"
+      ],
+      "narration": "هذا المختبر ليس فيه شيفرة مشحونة، فيه عملية مشحونة: تنشئ ملفًا يضع لكل حلقة تغذية راجعة في Shelf ما يقابلها في مكدّسك التقني، والمخرَج ملكك. فالقيمة ليست في نسخ ملفات Shelf، بل في أن تعرف أين تقع كل حلقة في مشروعك أنت.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--translate-the-shelf-loop-to-your-stack-solution-p02",
+      "kicker": "الخطر",
+      "kicker_en": "The risk",
+      "title": "جدول مليء بالكلام المرسل",
+      "title_en": "A table of hand-waving",
+      "items": [
+        "تعليمات بلا مثال جيد",
+        "تُنتج شيئًا نافعًا أو كلامًا",
+        "فالمثال المكتمل هو الفرق"
+      ],
+      "narration": "لكن ضع لكل حلقة ما يقابلها في مكدّسك من نوع التعليمات التي تُنتج إما شيئًا بالغ النفع وإما جدولًا مليئًا بالكلام المرسل، حسب ما إذا كنت قد رأيت مثالًا جيدًا. ولهذا يأتي معك ترجمة مكتملة لمكدّس افتراضي من Next.js وPrisma وJest، يتبعها معايير الحكم لتقييم أي ترجمة، بما فيها ترجمتك.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--translate-the-shelf-loop-to-your-stack-solution-p03",
+      "kicker": "الانضباط",
+      "kicker_en": "The discipline",
+      "title": "أربعة أجزاء في كل صف",
+      "title_en": "Four parts in every row",
+      "items": [
+        "ما يفعله Shelf",
+        "وما يفعله مكدّسك",
+        "والمسار الدقيق والأمر"
+      ],
+      "narration": "في كل صف أربعة أجزاء: ما يفعله Shelf، وما يفعله المكدّس المستهدف، والمسار الدقيق، والأمر. وحيث يغيب شيء يقول الصف مفقود ويقترح الملف أو الأمر المحدّد الذي يسدّ الفجوة. والفجوة المعلنة أنفع من صف يبدو مكتملًا وهو ليس كذلك، لأنها تصير مهمة لها اسم.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--translate-the-shelf-loop-to-your-stack-solution-p04",
+      "kicker": "المعيار",
+      "kicker_en": "The test",
+      "title": "أمر ينفّذه الوكيل",
+      "title_en": "A command an agent can run",
+      "items": [
+        "نستخدم أداة ليست ترجمة",
+        "بل الأمر والملف الذي يلتقطه",
+        "فالفرق أنه قابل للتنفيذ"
+      ],
+      "narration": "ليس المقصود تفاصيل المكدّس المستهدف، فتلك مجرد وسيلة، بل الانضباط في كتابة مسارات وأوامر دقيقة بدلًا من مفاهيم. فجملة نستخدم أداة كذا ليست ترجمة، أما أن يقول الصف إن هذا الأمر يشغّل ذلك الملف الذي يلتقط هذا النمط من الملفات فهي ترجمة، والفرق أن النسخة الثانية شيء يستطيع الوكيل تنفيذه فعلًا.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-self-testing-ai-agents--translate-the-shelf-loop-to-your-stack-solution-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "بناء أنظمة التصميم في Storybook",
+      "title_en": "Building Design Systems in Storybook",
+      "title_px": 58,
+      "byline": "الفيديو الثاني عشر · بناء أنظمة التصميم في Storybook",
+      "url": "/book/kinney/storybook/index/",
+      "note": "Self-Testing AI Agents — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا تُغلق حلقة الاختبار الذاتي، ويأتي بعدها فصل بناء أنظمة التصميم في Storybook.",
+      "reveal_at": "auto"
+    }
+  ]
+}

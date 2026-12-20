@@ -1,0 +1,86 @@
+{
+  "id": "kinney/self-testing-ai-agents--write-the-ci-workflow-from-scratch-solution",
+  "book": "kinney",
+  "title": "Solution (الحل)",
+  "head_left": "Self-Testing AI Agents (وكلاء ذكاء اصطناعي يختبرون أنفسهم)",
+  "head_right": "Write the CI Workflow From Scratch: Solution",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/self-testing-ai-agents--write-the-ci-workflow-from-scratch-solution.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--write-the-ci-workflow-from-scratch-solution-p01",
+      "kicker": "الحدّ",
+      "kicker_en": "The boundary",
+      "title": "تحليل محلي ليس تشغيلًا حقيقيًّا",
+      "title_en": "Local analysis is not a real run",
+      "items": [
+        "المهام تقابل أوامر محلية",
+        "والأجزاء المستضافة تحتاج مستودعًا",
+        "فلنفصل الحقيقتين"
+      ],
+      "narration": "هذا مختبر هجين آخر. ملفات سير العمل لا تأتي مع بادئة Shelf، لكن المهام ما زالت تقابل أوامر محلية حقيقية. والأجزاء المستضافة، وهي رفع المخرجات ومشغّلات الجدولة والفحوصات المطلوبة، تحتاج إلى مستودع بعيد مع تفعيل الخدمة. وسأُبقي هذين الحقيقتين منفصلتين كي لا يدّعي الحل أن تحليل ملف سير العمل محليًّا هو الشيء نفسه تشغيل تكامل مستمر حقيقي.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--write-the-ci-workflow-from-scratch-solution-p02",
+      "kicker": "الخط",
+      "kicker_en": "The pipeline",
+      "title": "ثلاث مهام على كل دفع",
+      "title_en": "Three jobs on every push",
+      "items": [
+        "قراءة المحتوى فقط",
+        "ويعمل عند الدفع وطلب السحب",
+        "أبقِه مملًّا"
+      ],
+      "narration": "سير العمل الرئيسي يعمل عند كل دفع وعند كل طلب سحب، ويطلب فقط صلاحية قراءة المحتوى، وهذا جيد: أبقِه مملًّا. فالصلاحيات الواسعة في سير عمل تُوسّع ما يستطيع أي خطأ أن يفعله، والملل هنا ميزة لا نقص.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--write-the-ci-workflow-from-scratch-solution-p03",
+      "kicker": "المهمة الأولى",
+      "kicker_en": "The first job",
+      "title": "خطوات لا مهام منفصلة",
+      "title_en": "Steps, not separate jobs",
+      "items": [
+        "كلفة التهيئة مشتركة",
+        "فأربع مهام تشتري بدءًا باردًا",
+        "لا مزيدًا من البصيرة"
+      ],
+      "narration": "المهمة الساكنة هي النسخة الأكمل بعد طبقة التحقّق الساكن، وإن لم تكن قد بنيت كشف الشيفرة الميتة أو فحص الأسرار بعد فاحذف هاتين الخطوتين في الجولة الأولى وأعدهما لاحقًا، فالمقصود ليس تقليد ملف السير تقليدًا أعمى، بل إغلاق البوابة أمام الإخفاقات الرخيصة قبل أن تنفق دقائق المتصفّح. وهي خطوات لا مهام منفصلة لأن كلفة التهيئة مشتركة، وتقسيمها إلى أربع مهام يشتري لك مزيدًا من عمليات البدء الباردة لا مزيدًا من البصيرة.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-self-testing-ai-agents--write-the-ci-workflow-from-scratch-solution-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "التحقّق بعد الدمج وبعد النشر",
+      "title_en": "Post-Merge and Post-Deploy Validation",
+      "title_px": 60,
+      "byline": "القسم التالي · التحقّق بعد الدمج وبعد النشر",
+      "url": "/book/kinney/self-testing-ai-agents/post-merge-and-post-deploy-validation/",
+      "note": "Self-Testing AI Agents — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "ثم نخرج من بوابة الدمج إلى ما بعدها: التحقّق بعد الدمج وبعد النشر.",
+      "reveal_at": "auto"
+    }
+  ]
+}
