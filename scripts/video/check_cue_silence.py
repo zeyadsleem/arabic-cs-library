@@ -35,6 +35,9 @@ sys.path.insert(0, os.path.join(REPO, "scripts"))
 # boundary lands on a word, and a word is longer than 50ms.
 TOUCH = 0.05
 
+# How far either way a last cue may end from the voice. Positive is a cue drawn over
+# silence; negative is speech with no caption under it, which is the closing narration on
+# twelve films in the 92-VTT sample. Both are the same fault seen from two sides.
 # How far past the voice a last cue may end. Measured, not guessed: three correct films
 # (go-tour/basics, missing-semester/qa, ostep/vm-api) read 1.37 to 1.72s after the voice
 # stops, and mit-6100l lecture-03--notes read 3.155s. A 1.0s threshold flagged all three
@@ -65,6 +68,17 @@ def speech_intervals(path, noise="-40dB", minimum=0.10):
         cursor = max(cursor, e)
     if total is not None and cursor < total:
         out.append((cursor, total))
+    # A sliver is not speech. When the last silence does not reach the file's final sample
+    # the construction above appends (cursor, total) - on ocaml ch21 a 91.6267 to 91.63
+    # interval of three thousandths - and judge() then took that sliver as the voice end, so
+    # the whole trailing silence was counted as speech and the gate reported the last cue at
+    # -3.012s when the truth was +0.146s. The same construction at the head of the file would
+    # produce the mirror bug, so both ends are filtered.
+    SLIVER = 0.25
+    while out and out[0][1] - out[0][0] < SLIVER:
+        out.pop(0)
+    while out and out[-1][1] - out[-1][0] < SLIVER:
+        out.pop()
     return out
 
 
@@ -140,6 +154,11 @@ def main(argv=None):
             from video.check_spec_against_film import served_film
             local = served_film(film)
         bad, total, overrun = judge(local, vtt)
+        if overrun < -OVERRUN:
+            bad_all.append({"film": os.path.basename(film), "cue": total,
+                            "start": 0.0, "end": round(overrun, 3), "speech_s": 0.0,
+                            "why": "the voice runs %.2fs past the last cue - closing "
+                                   "narration with no captions" % -overrun})
         if overrun > OVERRUN:
             bad_all.append({"film": os.path.basename(film), "cue": total,
                             "start": 0.0, "end": round(overrun, 3), "speech_s": 0.0,
