@@ -143,6 +143,7 @@ mathematics-for-cs/4-0-overview.json	content/mathematics-for-cs/ch04-math-data-t
 mathematics-for-cs/3-4-algebra-of-propositions.json	content/mathematics-for-cs/ch03-logical-formulas--sec-algebra-of-propositions.md	84.00	5	5	96.00	+12.00	1.25
 mathematics-for-cs/7-6-6-number-labels.json	content/mathematics-for-cs/ch07-recursive-data-types--sec-number-labels.md	84.00	5	5	96.00	+12.00	1.25
 sicp/1-3-higher-order.json	content/sicp/c1-building-abstractions-with-procedures--1-3.md	239.00	11	11	227.32	-11.68	2.75
+mathematics-for-cs/ch22-recurrences--index.json	content/mathematics-for-cs/ch22-recurrences--index.md	62.00	5	5	73.05	+11.05	1.25
 backend-first-principles/databases--schema-and-constraints.json	content/backend-first-principles/databases--schema-and-constraints.md	66.00	5	5	77.00	+11.00	1.25
 backend-first-principles/rest-design--resources-and-paths.json	content/backend-first-principles/rest-design--resources-and-paths.md	64.00	5	5	75.00	+11.00	1.25
 sicp/3-4-concurrency.json	content/sicp/c3-modularity-objects-and-state--3-4.md	276.00	12	12	265.33	-10.67	3.00
@@ -164,12 +165,9 @@ mathematics-for-cs/9-10-1-computing-eulers.json	content/mathematics-for-cs/ch09-
 ostep/dialogue-distribution.json	content/ostep/dialogue-distribution--index.md	119.00	7	7	127.00	+8.00	1.75
 ostep/dist-intro.json	content/ostep/dist-intro--index.md	170.00	10	10	178.00	+8.00	2.50
 ostep/security-authentication.json	content/ostep/security-authentication--index.md	170.00	9	9	178.00	+8.00	2.25
-use-the-index-luke/sql-where-clause-bind-parameters.json	content/use-the-index-luke/sql-where-clause-bind-parameters--index.md	204.00	11	11	196.20	-7.80	2.75
 use-the-index-luke/sql-join-hash-join-partial-objects.json	content/use-the-index-luke/sql-join-hash-join-partial-objects--index.md	180.00	12	12	172.31	-7.69	3.00
 devops-roadmap/foundations--module-04.json	content/devops-roadmap/foundations--module-04.md	142.00	11	11	134.47	-7.53	2.75
 ostep/threads-events.json	content/ostep/threads-events--index.md	138.00	8	8	130.50	-7.50	2.00
-use-the-index-luke/sql-where-clause-functions-case-insensitive-search.json	content/use-the-index-luke/sql-where-clause-functions-case-insensitive-search--index.md	169.00	11	11	161.58	-7.42	2.75
-use-the-index-luke/sql-where-clause-the-equals-operator-primary-keys.json	content/use-the-index-luke/sql-where-clause-the-equals-operator-primary-keys--index.md	111.00	7	7	103.60	-7.40	1.75
 sicp/3-2-environment-model.json	content/sicp/c3-modularity-objects-and-state--3-2.md	232.00	11	11	224.61	-7.39	2.75
 sicp/2-2-hierarchical-data.json	content/sicp/c2-building-abstractions-with-data--2-2.md	222.00	11	11	214.73	-7.27	2.75
 crypto-101/exclusive-or.json	content/crypto-101/exclusive-or--index.md	192.00	11	11	184.74	-7.26	2.75
@@ -183,10 +181,12 @@ mathematics-for-cs/5-1-6-faulty-proof.json	content/mathematics-for-cs/ch05-induc
 mathematics-for-cs/7-3-1-standard-recursive-functions.json	content/mathematics-for-cs/ch07-recursive-data-types--sec-some-standard-recursive-functions.md	54.00	4	4	61.00	+7.00	1.00
 mathematics-for-cs/8-1-1-infinity-is-different.json	content/mathematics-for-cs/ch08-infinite-sets--sec-infinity-is-different.md	99.00	5	5	92.00	-7.00	1.25
 devops-roadmap/foundations--module-05.json	content/devops-roadmap/foundations--module-05.md	142.00	11	11	135.13	-6.87	2.75
+use-the-index-luke/sql-where-clause-bind-parameters.json	content/use-the-index-luke/sql-where-clause-bind-parameters--index.md	203.00	11	11	196.20	-6.80	2.75
 sicp/4-2-lazy-evaluation.json	content/sicp/c4-metalinguistic-abstraction--4-2.md	232.00	11	11	225.34	-6.66	2.75
 hono/middleware-builtin.json	content/hono/middleware-builtin--index.md	158.00	9	9	151.38	-6.62	2.25
-use-the-index-luke/sql-where-clause-functions-over-indexing.json	content/use-the-index-luke/sql-where-clause-functions-over-indexing--index.md	111.00	8	8	104.38	-6.62	2.00
 use-the-index-luke/sql-anatomy-slow-indexes.json	content/use-the-index-luke/sql-anatomy-slow-indexes--index.md	142.00	9	9	135.45	-6.55	2.25
+use-the-index-luke/sql-where-clause-functions-case-insensitive-search.json	content/use-the-index-luke/sql-where-clause-functions-case-insensitive-search--index.md	168.00	11	11	161.58	-6.42	2.75
+use-the-index-luke/sql-where-clause-the-equals-operator-primary-keys.json	content/use-the-index-luke/sql-where-clause-the-equals-operator-primary-keys--index.md	110.00	7	7	103.60	-6.40	1.75
 use-the-index-luke/sql-where-clause-searching-for-ranges-like-performance-tuning.json	content/use-the-index-luke/sql-where-clause-searching-for-ranges-like-performance-tuning--index.md	144.00	8	8	137.81	-6.19	2.00
 kinney/storybook--index.json	content/kinney/storybook--index.md	163.00	11	11	156.92	-6.08	2.75
 mathematics-for-cs/ch20-deviation--sec-estimation-by-random-sampling.json	content/mathematics-for-cs/ch20-deviation--sec-estimation-by-random-sampling.md	74.00	7	7	80.05	+6.05	1.75
@@ -202,11 +202,11 @@ devops-roadmap/foundations--module-06.json	content/devops-roadmap/foundations--m
 nand2tetris-2/project07.json	content/nand2tetris-2/project07--index.md	203.00	11	11	197.10	-5.90	2.75
 hono/guides.json	content/hono/guides--index.md	154.00	9	9	148.20	-5.80	2.25
 mit-6100l/lecture-07.json	content/mit-6100l/lecture-07--index.md	155.00	10	10	149.21	-5.79	2.50
-use-the-index-luke/sql-where-clause-the-equals-operator.json	content/use-the-index-luke/sql-where-clause-the-equals-operator--index.md	100.00	7	7	94.22	-5.78	1.75
 devops-roadmap/foundations--module-03.json	content/devops-roadmap/foundations--module-03.md	141.00	11	11	135.26	-5.74	2.75
 devops-roadmap/general--faq.json	content/devops-roadmap/general--faq.md	122.00	11	11	116.26	-5.74	2.75
 kinney/ai-development-setup.json	content/kinney/ai-development-setup--index.md	165.00	11	11	159.37	-5.63	2.75
 use-the-index-luke/sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates.json	content/use-the-index-luke/sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates--index.md	161.00	9	9	155.37	-5.63	2.25
+use-the-index-luke/sql-where-clause-functions-over-indexing.json	content/use-the-index-luke/sql-where-clause-functions-over-indexing--index.md	110.00	8	8	104.38	-5.62	2.00
 use-the-index-luke/sql-where-clause-obfuscation.json	content/use-the-index-luke/sql-where-clause-obfuscation--index.md	105.00	7	7	99.38	-5.62	1.75
 use-the-index-luke/sql-where-clause-null-partial-index.json	content/use-the-index-luke/sql-where-clause-null-partial-index--index.md	133.00	8	8	127.41	-5.59	2.00
 kinney/react-performance--index.json	content/kinney/react-performance--index.md	111.00	11	11	105.45	-5.55	2.75
@@ -215,7 +215,6 @@ use-the-index-luke/sql-join-sort-merge-join.json	content/use-the-index-luke/sql-
 use-the-index-luke/sql-where-clause-functions.json	content/use-the-index-luke/sql-where-clause-functions--index.md	120.00	8	8	114.62	-5.38	2.00
 hono/helpers.json	content/hono/helpers--index.md	136.00	9	9	130.63	-5.37	2.25
 kinney/enterprise-ui--monoliths-microfrontends-and-monorepos.json	content/kinney/enterprise-ui--monoliths-microfrontends-and-monorepos.md	183.00	11	11	177.63	-5.37	2.75
-use-the-index-luke/sql-where-clause-searching-for-ranges.json	content/use-the-index-luke/sql-where-clause-searching-for-ranges--index.md	118.00	7	7	112.67	-5.33	1.75
 ocaml-cs3110/intro.json	content/ocaml-cs3110/intro--index.md	230.00	11	11	224.68	-5.32	2.75
 postgres-internals/pgsql01.json	content/postgres-internals/pgsql01--index.md	215.00	10	10	209.69	-5.31	2.50
 kinney/react-typescript--index.json	content/kinney/react-typescript--index.md	82.00	9	9	76.73	-5.27	2.25
@@ -240,6 +239,7 @@ mit-6100l/lecture-05.json	content/mit-6100l/lecture-05--index.md	166.00	10	10	16
 hono/getting-started.json	content/hono/getting-started--index.md	90.00	6	6	85.11	-4.89	1.50
 kinney/python-ai--index.json	content/kinney/python-ai--index.md	115.00	11	11	110.12	-4.88	2.75
 use-the-index-luke/sql-testing-scalability.json	content/use-the-index-luke/sql-testing-scalability--index.md	104.00	7	7	99.14	-4.86	1.75
+use-the-index-luke/sql-where-clause-the-equals-operator.json	content/use-the-index-luke/sql-where-clause-the-equals-operator--index.md	99.00	7	7	94.22	-4.78	1.75
 devops-roadmap/interview--best-practices.json	content/devops-roadmap/interview--best-practices.md	107.00	10	10	102.23	-4.77	2.50
 sicp/3-3-mutable-data.json	content/sicp/c3-modularity-objects-and-state--3-3.md	262.00	11	11	257.25	-4.75	2.75
 use-the-index-luke/sql-where-clause-null-index.json	content/use-the-index-luke/sql-where-clause-null-index--index.md	139.00	8	8	134.29	-4.71	2.00
@@ -253,6 +253,7 @@ ostep/cpu-intro.json	content/ostep/cpu-intro--index.md	384.00	10	10	379.53	-4.47
 use-the-index-luke/sql-where-clause-partial-and-filtered-indexes.json	content/use-the-index-luke/sql-where-clause-partial-and-filtered-indexes--index.md	144.00	8	8	139.54	-4.46	2.00
 devops-roadmap/growth--devsecops.json	content/devops-roadmap/growth--devsecops.md	102.00	9	9	97.57	-4.43	2.25
 hono/middleware-builtin--method-override.json	content/hono/middleware-builtin--method-override.md	32.00	4	4	27.63	-4.37	1.00
+use-the-index-luke/sql-where-clause-searching-for-ranges.json	content/use-the-index-luke/sql-where-clause-searching-for-ranges--index.md	117.00	7	7	112.67	-4.33	1.75
 devops-roadmap/projects--container-best-practices.json	content/devops-roadmap/projects--container-best-practices.md	84.00	8	8	79.70	-4.30	2.00
 hono/getting-started--netlify.json	content/hono/getting-started--netlify.md	32.00	4	4	27.72	-4.28	1.00
 hono/helpers--conninfo.json	content/hono/helpers--conninfo.md	27.00	4	4	22.76	-4.24	1.00
