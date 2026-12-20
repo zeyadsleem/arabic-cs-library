@@ -89,3 +89,68 @@ class ThePageResolvesTheMarker(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TheBidiBaselineAllowsOnlyWhatTheFilmCarries(unittest.TestCase):
+    """A served film's findings are known; a new one fails, and a film-less spec refuses.
+
+    On 20 Dec 294 served specs could not be rebuilt at all, because the bidi gate
+    refuses before the cards and the defect it names lives in the audio, where no
+    spec edit can reach it. The allowance is a file, not a switch: what the film
+    already carries is recorded by page, scene and rule, so a finding that is not in
+    it still fails.
+    """
+
+    def setUp(self):
+        from scripts.video import bidi_baseline
+        self.mod = bidi_baseline
+
+    def spec(self, byline_scene, page):
+        return {"provenance": {"page": page},
+                "scenes": [{"id": byline_scene, "template": "section",
+                            "narration": "والتفصيل في الصفحة التالية. ثم نعود."}]}
+
+    def test_a_recorded_finding_on_a_served_page_is_allowed(self):
+        problems = ["kinney-aws-p03: narration opens on a bare waw 'وأبقِ توثيق AWS'. The waw"]
+        base = {"specs": {"/book/kinney/aws/index/": [self.mod.key(problems[0])]}}
+        allowed, new, stale = self.mod.judge("/book/kinney/aws/index/", problems, base, True)
+        self.assertEqual(len(allowed), 1)
+        self.assertEqual(new, [])
+        self.assertEqual(stale, [])
+
+    def test_a_finding_that_is_not_recorded_fails_even_on_a_served_page(self):
+        problems = ["kinney-aws-p02: narration opens on a bare waw 'والتفصيل'. The waw"]
+        base = {"specs": {"/book/kinney/aws/index/": []}}
+        allowed, new, stale = self.mod.judge("/book/kinney/aws/index/", problems, base, True)
+        self.assertEqual(allowed, [])
+        self.assertEqual(len(new), 1)
+
+    def test_a_page_with_no_film_refuses_every_finding(self):
+        problems = ["x-p01: narration opens on a bare waw 'والتفصيل'. The waw"]
+        base = {"specs": {"/book/x/y/index/": [self.mod.key(problems[0])]}}
+        allowed, new, stale = self.mod.judge("/book/x/y/index/", problems, base, False)
+        self.assertEqual(allowed, [])
+        self.assertEqual(len(new), 1)
+        self.assertEqual(stale, [])
+
+    def test_a_finding_that_has_been_fixed_is_reported_stale(self):
+        recorded = self.mod.key("x-p01: narration opens on a bare waw 'والتفصيل'. The waw")
+        base = {"specs": {"/book/kinney/aws/index/": [recorded]}}
+        allowed, new, stale = self.mod.judge("/book/kinney/aws/index/", [], base, True)
+        self.assertEqual((allowed, new), ([], []))
+        self.assertEqual(len(stale), 1)
+
+    def test_the_recorded_counts_agree_with_the_recorded_entries(self):
+        """The per-book numbers are the file's audit trail, so they cannot drift."""
+        base = self.mod.load()
+        counted = {}
+        for route, entries in (base.get("specs") or {}).items():
+            counted[self.mod.book_of(route)] = counted.get(self.mod.book_of(route), 0) + len(entries)
+        self.assertEqual(base.get("counts_by_book"), counted)
+
+    def test_the_aws_page_records_the_four_findings_its_film_carries(self):
+        base = self.mod.load()
+        recorded = base["specs"]["/book/kinney/aws/index/"]
+        self.assertEqual(sorted(e["scene"] for e in recorded),
+                         ["kinney-aws-p03", "kinney-aws-p05", "kinney-aws-p06", "kinney-aws-p08"])
+        self.assertEqual({e["rule"] for e in recorded}, {"narration_waw"})

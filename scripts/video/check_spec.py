@@ -41,6 +41,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import pagemap   # noqa: E402  (after the path insert: this file is imported as
                  # scripts.video.check_spec by check_spec_against_film, where the
                  # script's own directory is not on sys.path yet)
+import bidi_baseline  # noqa: E402
 import qc        # noqa: E402
 import scenes    # noqa: E402  (the renderer's own template list, read not copied)
 import render    # noqa: E402
@@ -781,6 +782,7 @@ def main(argv=None):
     numbering = _load_numbering(NUMBERING)
     drift_checked = drift_unchecked = 0
     published_bidi = {}
+    stale_bidi = {}
     loaded = []
     # The rows are needed inside the loop below, not only after it: whether a
     # spec describes a published film decides whether a bidi finding fails the
@@ -830,11 +832,20 @@ def main(argv=None):
         # waw, and invisible. So the bidi findings are failures only for a page
         # that has no row yet; on a published page they are reported as known,
         # to be fixed in a re-cut, and do not fail the run.
+        # A published page's findings are known only when the film already carries
+        # them: video/bidi-baseline.json records them by page, scene and rule, so a
+        # NEW one fails here instead of riding in on the allowance, and one that has
+        # been fixed is reported stale rather than kept for ever.
         bidi = list(qc.gate_bidi(spec))
-        if _row_for_page((spec.get("provenance") or {}).get("page")):
-            for line in bidi:
+        if bidi:
+            page = (spec.get("provenance") or {}).get("page")
+            route = pagemap.page_key(page)
+            known, bidi, stale = bidi_baseline.judge(
+                route, bidi, bidi_baseline.load(), bool(_row_for_page(page)))
+            for line in known:
                 published_bidi.setdefault(path, []).append(line)
-            bidi = []
+            for entry in stale:
+                stale_bidi.setdefault(path, []).append(entry)
         found = (list(qc.gate_text(spec)) + bidi + bilingual_defects
                  + check_templates(spec)
                  + qc.gate_closing_distinct(spec, titles, known_failures, path, PageLabels())
@@ -1132,6 +1143,10 @@ def main(argv=None):
     if floor is not None and drift_checked > floor:
         print(f"closing-card coverage rose to {drift_checked} from {floor}; raise the "
               f"floor in {COVERAGE_FLOOR}.")
+    if stale_bidi:
+        total = sum(len(v) for v in stale_bidi.values())
+        print(f"bidi baseline: {total} recorded finding(s) across {len(stale_bidi)} spec(s) "
+              f"are no longer in their spec; drop them from video/bidi-baseline.json")
     if published_bidi:
         total = sum(len(v) for v in published_bidi.values())
         print(f"published films: {total} bidi finding(s) across {len(published_bidi)} spec(s), "

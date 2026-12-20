@@ -32,6 +32,7 @@ import captions as caps  # noqa: E402
 import provenance        # noqa: E402
 import qc                # noqa: E402
 import render            # noqa: E402
+import bidi_baseline  # noqa: E402
 import scenes as scene_lib  # noqa: E402
 import theme             # noqa: E402
 
@@ -684,8 +685,22 @@ def early_text_gates(spec):
     of a wrong term for an anomaly. Both are readable from the spec alone, so the
     cards stage refuses them before a card is drawn and long before a voice is
     spent. The gates that need pictures or a file stay where they are.
+
+    A spec whose page already carries a film is the exception on the bidi findings:
+    that film's audio says the words it says, and a spec edited to satisfy a rule
+    the recording predates describes a film that does not exist. The findings such a
+    film already carries are recorded in video/bidi-baseline.json, counted and
+    reported here, and do not refuse the build; one that is not in that file still
+    fails, and a spec with no film refuses all of them.
     """
-    return (qc.gate_text(spec) + qc.gate_bidi(spec) + qc.gate_anomaly_term(spec)
+    known, bidi, stale = bidi_baseline.judge_spec(spec)
+    if known:
+        print("text: %d bidi finding(s) this film already carries are known and not "
+              "refused; fix in a re-cut, never by editing the spec" % len(known), flush=True)
+    if stale:
+        print("text: %d bidi baseline entr(y/ies) for this page no longer found; drop them "
+              "from video/bidi-baseline.json" % len(stale), flush=True)
+    return (qc.gate_text(spec) + bidi + qc.gate_anomaly_term(spec)
             + qc.gate_closing_bilingual(spec) + qc.gate_closing_last(spec)
             + qc.gate_provenance(spec))
 
@@ -1051,7 +1066,7 @@ def main(argv=None):
             cards += [(f"{s['id']}-B", s["b_png"]) for s in built if s.get("b_png")]
             painted_problems, notes = qc.gate_painted(cards)
             clearance_notes.extend(notes)
-            return (qc.gate_text(spec) + qc.gate_bidi(spec) + qc.gate_anomaly_term(spec)
+            return (qc.gate_text(spec) + bidi_baseline.judge_spec(spec)[1] + qc.gate_anomaly_term(spec)
                     + qc.gate_closing_bilingual(spec)
                     + qc.gate_closing_last(spec)
                     + qc.gate_provenance(spec)
