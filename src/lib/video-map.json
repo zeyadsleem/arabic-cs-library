@@ -6879,6 +6879,76 @@
       "bytes": 2040924,
       "sha256": "7e8a1cade2254edc253d7ac26a48f623c7ea9a597f499294551ddbcb1cd1457d",
       "added": "2026-12-20"
+    },
+    "/book/kinney/openclaw/installation/": {
+      "label": "الفيديو الثالث والثلاثون · تثبيت OpenClaw",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--openclaw--installation.mp4",
+      "poster": "/media/kinney/openclaw--installation-poster.jpg",
+      "captions": "/media/kinney/openclaw--installation.ar.vtt",
+      "duration": "1:24",
+      "bytes": 1832787,
+      "sha256": "a077329b2b7d1b84f43b891861a0a76b0a1018219540b386ebd4ef653153579c",
+      "added": "2026-12-20"
+    },
+    "/book/kinney/openclaw/openclaw-setup/": {
+      "label": "الفيديو الرابع والثلاثون · تهيئة OpenClaw",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--openclaw--openclaw-setup.mp4",
+      "poster": "/media/kinney/openclaw--openclaw-setup-poster.jpg",
+      "captions": "/media/kinney/openclaw--openclaw-setup.ar.vtt",
+      "duration": "1:28",
+      "bytes": 1919758,
+      "sha256": "6407d304e29b707a65f0a62d4a2a3fb7465b8eac45f57644574f0fc2b9612433",
+      "added": "2026-12-20"
+    },
+    "/book/kinney/openclaw/adding-telegram-as-a-channel/": {
+      "label": "الفيديو السابع والثلاثون · إضافة Telegram بوصفها قناة",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--openclaw--adding-telegram-as-a-channel.mp4",
+      "poster": "/media/kinney/openclaw--adding-telegram-as-a-channel-poster.jpg",
+      "captions": "/media/kinney/openclaw--adding-telegram-as-a-channel.ar.vtt",
+      "duration": "1:56",
+      "bytes": 2511908,
+      "sha256": "043ceca8bbed6928e89f0619e918a9986e452b854335934d0136865f34d1a4a4",
+      "added": "2026-12-20"
+    },
+    "/book/kinney/openclaw/choosing-a-dm-policy/": {
+      "label": "الفيديو الثامن والثلاثون · اختيار سياسة الرسائل المباشرة",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--openclaw--choosing-a-dm-policy.mp4",
+      "poster": "/media/kinney/openclaw--choosing-a-dm-policy-poster.jpg",
+      "captions": "/media/kinney/openclaw--choosing-a-dm-policy.ar.vtt",
+      "duration": "2:02",
+      "bytes": 2720292,
+      "sha256": "cacd4365825627ad18fbe9b6ea6080a3d458400562d06221afb5df2c40f70bd0",
+      "added": "2026-12-20"
+    },
+    "/book/kinney/openclaw/llm-task/": {
+      "label": "الفيديو الثاني والخمسون · مهمة LLM",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--openclaw--llm-task.mp4",
+      "poster": "/media/kinney/openclaw--llm-task-poster.jpg",
+      "captions": "/media/kinney/openclaw--llm-task.ar.vtt",
+      "duration": "2:15",
+      "bytes": 3024629,
+      "sha256": "faf4dbd1b2e074c296a7a08a92775ce59c991c8b6cac8f640df67df562b57145",
+      "added": "2026-12-20"
+    },
+    "/book/kinney/openclaw/gmail-and-google-calendar-integration/": {
+      "label": "الفيديو الأربعون · تكامل Gmail وGoogle Calendar",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--openclaw--gmail-and-google-calendar-integration.mp4",
+      "poster": "/media/kinney/openclaw--gmail-and-google-calendar-integration-poster.jpg",
+      "captions": "/media/kinney/openclaw--gmail-and-google-calendar-integration.ar.vtt",
+      "duration": "1:38",
+      "bytes": 2260869,
+      "sha256": "09a20193a4bf92f603fb61f3be68582f7ea04bc813e7bf33f1bb16959e514d13",
+      "added": "2026-12-20"
+    },
+    "/book/kinney/openclaw/skills-and-clawhub/": {
+      "label": "الفيديو الرابع والأربعون · المهارات وClawHub",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--openclaw--skills-and-clawhub.mp4",
+      "poster": "/media/kinney/openclaw--skills-and-clawhub-poster.jpg",
+      "captions": "/media/kinney/openclaw--skills-and-clawhub.ar.vtt",
+      "duration": "2:12",
+      "bytes": 2877057,
+      "sha256": "abf245a73676dc5387041959ea5a3eace0113bdfaa24a60af6676462f73c0b51",
+      "added": "2026-12-20"
     }
   }
 }
