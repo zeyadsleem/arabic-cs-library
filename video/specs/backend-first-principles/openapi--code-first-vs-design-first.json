@@ -1,0 +1,183 @@
+{
+ "id": "backend-first-principles/openapi--code-first-vs-design-first",
+ "book": "backend-first-principles",
+ "title": "Generated clients, both directions (code-first أم design-first: أيّهما يسبق الآخر)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter twenty-nine · OpenAPI (الفصل التاسع والعشرون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/openapi--code-first-vs-design-first.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-openapi-codefirst-p01",
+   "eyebrow": "الفصل التاسع والعشرون · توصيف الواجهة",
+   "eyebrow_en": "Chapter twenty-nine · OpenAPI",
+   "title": "أيّهما يسبق الآخر",
+   "title_en": "Which comes first",
+   "title_px": 88,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "الشيفرة أم الملف؟ جوابان، وكلاهما مستعمل.",
+   "stats": [
+    {
+     "value": "2",
+     "label": "طريقتان"
+    },
+    {
+     "value": "1",
+     "label": "مصدر للحقيقة"
+    },
+    {
+     "value": "0",
+     "label": "انتظار بين الفريقين"
+    }
+   ],
+   "narration": "إن كان الملف عقدًا بين الشيفرة والعميل، فأيّهما يكتب أولًا؟ جوابان، وكلاهما مستعمل في الصناعة. والأول أن تكتب الشيفرة كاملة ثم يُشتقّ الملف منها، والثاني أن تكتب الملف أولًا ثم تتبعه الشيفرة والعميل والاختبارات. والفرق الحقيقي بينهما في مكان واحد: أين تعيش الحقيقة.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-openapi-codefirst-p02",
+   "kicker": "الطريقة الأولى",
+   "kicker_en": "The first way",
+   "title": "الشيفرة أولًا",
+   "title_en": "Code first",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "تكتب المعالجات كاملة",
+    "ثم يُشتقّ الملف من تعليقات أو أنواع",
+    "فالملف ناتج ثانوي عن الشيفرة"
+   ],
+   "narration": "في الطريقة الأولى تكتب المعالجات والخدمات كاملة، ثم يُشتقّ الملف من شيفرتك: إما من تعليقات فوق المعالج، أو من الأنواع نفسها. والملف هنا ناتج ثانوي عن الشيفرة، لا العكس. وميزتها أنها لا تطلب منك أن تبدأ من مستند، وأنها تناسب فريقًا عنده شيفرة قائمة يريد أن يوثّقها.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-openapi-codefirst-p03",
+   "kicker": "صورتان",
+   "kicker_en": "Two shapes",
+   "title": "تعليقات أو كائنات",
+   "title_en": "Comments or objects",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "تعليقات يقرأها محلّل فيولّد الملف",
+    "أو كائنات في الشيفرة تُربط بالمسارات",
+    "والكائنات أنظف لأنها تُرى وتُفحص"
+   ],
+   "narration": "للطريقة صورتان. الأولى تعليقات توضع فوق المعالج ثم يقرأها محلّل فيولّد الملف. والثانية، وهي الأنظف في رأي صاحب الفيديو، أن تكتب الأشكال في الشيفرة نفسها بكائنات، ثم تربطها بالمسارات والطرق، ثم يولّد مولدٌ الملف من ذلك. والفكرة أن تعتمد على الشيفرة لا على التعليقات، لأن الشيفرة أصعب في الانحراف: من يغيّر التعليق لا يخالف شيئًا، ومن يغيّر الكائن يخالف شيئًا يُرى.",
+   "duration": 32,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-openapi-codefirst-p04",
+   "kicker": "الطريقة الثانية",
+   "kicker_en": "The second way",
+   "title": "الملف أولًا",
+   "title_en": "Contract first",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "تكتب الملف قبل التنفيذ",
+    "ثم يتبعه الخادم والعميل والاختبارات",
+    "ونسخة وهمية تُبنى عليه قبل أن يوجد تنفيذ"
+   ],
+   "narration": "في الطريقة الثانية يُكتب الملف قبل التنفيذ، ثم تتفرّع عنه أشياء كثيرة: نسخة وهمية يبني عليها فريق الواجهة قبل أن يوجد التنفيذ، وأنواع للعميل، وواجهات للخادم، ووثيقة تفاعلية، واختبار عقد. ولهذا يقول صاحب الفيديو إنه بدأ بالطريقة الأولى لأنه كان يضع الملف فوق شيفرة قائمة، ثم صار يبدأ كل مشروع جديد بالعقد.",
+   "duration": 28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-openapi-codefirst-p05",
+   "kicker": "المكسب",
+   "kicker_en": "The gain",
+   "title": "الفريقان يعملان معًا",
+   "title_en": "Both sides work in parallel",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "تتفقان على العقد ثم تعملان بالتوازي",
+    "ولا ينتظر أحدهما الآخر",
+    "والنسخة الوهمية تجعل الواجهة قابلة للبناء"
+   ],
+   "narration": "السبب العملي أن العقد يحرّر الفريقين من الانتظار: تتفقان على العقد، ثم يعمل الخادم والعميل بالتوازي، ولا يحتاج أحدهما أن ينتظر الآخر. وهذا أهمّ مما يبدو في الفرق الصغيرة: فهو يحوّل التسليم من سلسلة إلى عملين متوازيين، ويجعل الخلاف حول الواجهة يقع قبل كتابة الشيفرة لا بعدها.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-openapi-codefirst-p06",
+   "kicker": "الحكم",
+   "kicker_en": "The judgement",
+   "title": "أين تعيش الحقيقة",
+   "title_en": "Where the truth lives",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "في الأولى الحقيقة في الشيفرة والملف يتبعها",
+    "وفي الثانية الحقيقة في الملف والشيفرة تتبعه",
+    "والأهم أن يكون مصدرًا واحدًا"
+   ],
+   "narration": "الطريقتان تصلان إلى الملف نفسه، والفرق في أيّهما يملك الحقيقة: في الطريقة الأولى الحقيقة في الشيفرة والملف يتبعها، وفي الثانية الحقيقة في الملف والشيفرة تتبعه. والأهم في الحالتين أن يكون هناك مصدر واحد، لا ثلاثة كما يبدأ الأمر عادة: شيفرة ووثيقة في مكان وملف في مكان آخر.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-openapi-codefirst-p07",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "اختر مصدرًا واحدًا",
+   "title_en": "Pick one source",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الشيفرة أولًا تناسب ما هو قائم",
+    "والملف أولًا يناسب ما سيُبنى",
+    "وكلتاهما تفشل بمصدرين"
+   ],
+   "narration": "ما يبقى أن السؤال ليس أي طريقة أصحّ، بل أين تعيش الحقيقة: في الشيفرة أو في العقد. وكلتاهما تعمل، وكلتاهما تفشل حين يصير هناك مصدران يتغيّر أحدهما ولا يتغيّر الآخر.",
+   "duration": 19,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-openapi-codefirst-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الإصدارات والتغييرات الكاسرة",
+   "title_en": "Versions and breaking changes",
+   "title_px": 56,
+   "byline": "القسم التالي · الإصدارات والتغييرات الكاسرة",
+   "url": "/book/backend-first-principles/openapi/versioning-and-evolution/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي يأتي ما يفرضه العقد: متى يتغيّر الملف تغييرًا يكسر عملاءه، وكيف يُنشر التغيير بلا كسر.",
+   "duration": 14,
+   "reveal_at": "auto"
+  }
+ ]
+}

@@ -1,0 +1,202 @@
+{
+ "id": "backend-first-principles/openapi--versioning-and-evolution",
+ "book": "backend-first-principles",
+ "title": "Versions and breaking changes (الإصدارات والتغييرات الكاسرة)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter twenty-nine · OpenAPI (الفصل التاسع والعشرون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/openapi--versioning-and-evolution.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-openapi-versions-p01",
+   "eyebrow": "الفصل التاسع والعشرون · توصيف الواجهة",
+   "eyebrow_en": "Chapter twenty-nine · OpenAPI",
+   "title": "الإصدارات والتغييرات الكاسرة",
+   "title_en": "Versions and breaking changes",
+   "title_px": 88,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "ما يكسر عميلك، وما يمرّ بلا أن يلاحظه أحد.",
+   "stats": [
+    {
+     "value": "2",
+     "label": "إصداران في الملف"
+    },
+    {
+     "value": "4",
+     "label": "تغييرات كاسرة"
+    },
+    {
+     "value": "3",
+     "label": "خطوات للتطوّر"
+    }
+   ],
+   "narration": "في أعلى الملف إصدار المواصفة، وفي حقل المعلومات إصدار الواجهة. الأول يقول بأي قواعد كُتب الملف، والثاني يقول أي نسخة من خدمتك يصف. والخلط بينهما خطأ شائع: أنت لا تختار إصدار المواصفة لأنك تحبّه، بل لأن أدواتك تدعمه.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-openapi-versions-p02",
+   "kicker": "اختيار الإصدار",
+   "kicker_en": "Choosing the version",
+   "title": "ما تفهمه أدواتك لا ما تحبّه",
+   "title_en": "What your tools understand",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "إصدار المواصفة تختاره بأدواتك",
+    "وإصدار الواجهة تختاره بخدمتك",
+    "والاثنان يُكتبان في مكانين مختلفين"
+   ],
+   "narration": "يكتب صاحب الفيديو إصدارًا مع أن المواصفة بلغت أحدث منه، لأن معظم الأدوات التي ترسم الوثيقة أو تولّد العملاء ما زالت تدعم ذلك الإصدار. فإصدار المواصفة ليس مسألة ذوق، بل مسألة ما تفهمه سلسلة أدواتك. وأما إصدار خدمتك فتختاره أنت بحسب تغيّراتها، ويُكتب في حقل المعلومات.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-openapi-versions-p03",
+   "kicker": "الكاسر",
+   "kicker_en": "The breaking",
+   "title": "ما يغيّر ما يعتمد عليه عميل",
+   "title_en": "What a client depends on",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "إعادة تسمية حقل أو تغيير نوعه",
+    "أو حذف حقل مطلوب أو إضافة حقل مطلوب",
+    "أو تغيير معنى رمز حالة"
+   ],
+   "narration": "التغيير الكاسر هو ما يغيّر شكل الطلب أو الردّ الذي يعتمد عليه عميل قائم: إعادة تسمية حقل، أو تغيير نوعه من نص إلى عدد، أو حذف حقل مطلوب، أو إضافة حقل مطلوب جديد، أو تغيير معنى رمز حالة. وكلها تغييرات تبدو صغيرة في الشيفرة، وكبيرة عند من بنى على الشكل القديم.",
+   "duration": 28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-openapi-versions-p04",
+   "kicker": "غير الكاسر",
+   "kicker_en": "The non-breaking",
+   "title": "الإضافة التي لا تُلزم أحدًا",
+   "title_en": "Additions that bind nobody",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "إضافة حقل اختياري",
+    "أو رمز حالة جديد لا يغيّر معنى القديم",
+    "وتوسيع قائمة القيم يحتاج حذرًا"
+   ],
+   "narration": "التغيير غير الكاسر: إضافة حقل اختياري، أو إضافة رمز حالة جديد لا يغيّر معنى القديم، أو توسيع قائمة القيم المسموحة. وهذا الأخير يحتاج حذرًا، لأن العميل الذي يبني على القائمة المغلقة ينكسر حين تظهر قيمة لم يعرفها. فالتوسيع ليس آمنًا بطبعه، بل بحسب ما يفترضه من يقرأ.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-openapi-versions-p05",
+   "kicker": "لماذا مبكرًا",
+   "kicker_en": "Why early",
+   "title": "من وقت التشغيل إلى وقت التصريف",
+   "title_en": "From runtime to compile time",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "العميل يُولَّد من الملف والخادم كذلك",
+    "فتغيير كاسر لا يمرّ صامتًا",
+    "والشيفرة القديمة لا تُصرَّف"
+   ],
+   "narration": "حين يولّد العميل أنواعه من الملف، وحين يولّد الخادم واجهته من الملف نفسه، فإن تغييرًا كاسرًا في الملف لا يمرّ صامتًا: الشيفرة المولّدة تتغيّر، فلا تُصرَّف الشيفرة القديمة التي كانت تتوقّع الشكل السابق. فيتحوّل ما كان خطأ وقت التشغيل إلى خطأ تصريف وقت التطوير، وهذا هو الفرق كله.",
+   "duration": 27,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-openapi-versions-p06",
+   "kicker": "المثال",
+   "kicker_en": "The example",
+   "title": "حقل يُعاد تسميته",
+   "title_en": "A renamed field",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "اسم حقل تغيّر إلى اسم آخر",
+    "فلو كان الملف هو المصدر لظهر الأثر فورًا",
+    "ولو كان وثيقة منسيّة لبقي نائمًا شهورًا"
+   ],
+   "narration": "في المثال الذي ساقه الفيديو: حقل باسم قديم أُعيدت تسميته إلى اسم جديد. لو كان الملف هو المصدر، لظهر الأثر في كل عميل مولّد فورًا. ولو كانت الوثيقة نصًّا منسيًّا، لبقي الخطأ نائمًا حتى يقرأها مهندس جديد بعد شهور، أو حتى يسقط شيء في الإنتاج. والفرق بين الحالين هو الفرق بين عقد ووثيقة.",
+   "duration": 29,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-openapi-versions-p07",
+   "kicker": "القاعدة",
+   "kicker_en": "The rule",
+   "title": "الملف أولًا ثم أعد التوليد",
+   "title_en": "Change the file, regenerate",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "غيّر الملف ثم أعد توليد ما يعتمد عليه",
+    "ثم أصلح ما لم يُصرَّف",
+    "وإن كان التغيير كاسرًا فمسار جديد إلى جانبه"
+   ],
+   "narration": "قاعدة التطوّر: غيّر الملف أولًا، ثم أعد توليد ما يعتمد عليه، ثم أصلح ما لم يُصرَّف. وبهذا الترتيب يكون الملف سجلًّا للتغيير نفسه، لا وثيقة تُلحق به لاحقًا. وإن كنت مضطرًّا إلى تغيير كاسر لعملاء لا تستطيع تحديثهم، فالطريق هو إصدار مسار جديد إلى جانبه، لا تغيير المسار القائم تحت أقدامهم.",
+   "duration": 28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-openapi-versions-p08",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "عقدٌ يسبق التغيير",
+   "title_en": "A contract ahead of the change",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "إصدار المواصفة لأدواتك وإصدار الخدمة لك",
+    "والكاسر ما يعتمد عليه عميل قائم",
+    "والتغيير الكاسر يأخذ مسارًا جديدًا"
+   ],
+   "narration": "ما يبقى أن الملف يصير عقدًا حين يسبق التغيير لا حين يلحقه: فمن غيّر الملف أولًا رأى الأثر في التصريف، ومن كتب الوثيقة بعد النشر لم يرَ شيئًا. والكاسر لا يُخفَّف بصياغة، بل بمسار جديد يعيش إلى جانب القديم حتى ينتقل العملاء.",
+   "duration": 24,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-openapi-versions-p09",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "العقد كفحص في خط البناء",
+   "title_en": "The contract as a build check",
+   "title_px": 56,
+   "byline": "القسم التالي · العقد كفحص في خط البناء",
+   "url": "/book/backend-first-principles/openapi/contract-in-ci/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي يصير العقد فحصًا: ست مراحل تتفّرع من ملف واحد، وكل واحدة تفشل بصوت عالٍ إن خالف أحد الملف.",
+   "duration": 15,
+   "reveal_at": "auto"
+  }
+ ]
+}

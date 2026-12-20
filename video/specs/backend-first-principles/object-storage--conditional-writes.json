@@ -1,0 +1,164 @@
+{
+ "id": "backend-first-principles/object-storage--conditional-writes",
+ "book": "backend-first-principles",
+ "title": "Conditional writes and silent overwrites (الكتابة المشروطة تمنع المحو الصامت)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter twenty-four · Object storage (الفصل الرابع والعشرون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/object-storage--conditional-writes.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-object-storage-cond-p01",
+   "eyebrow": "الفصل الرابع والعشرون · تخزين الكائنات",
+   "eyebrow_en": "Chapter twenty-four · Object storage",
+   "title": "الكتابة المشروطة",
+   "title_en": "Conditional writes",
+   "title_px": 88,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "عميلان وملف واحد: الثاني يمحو عمل الأول بلا اعتراض.",
+   "stats": [
+    {
+     "value": "2",
+     "label": "شكلان للشرط"
+    },
+    {
+     "value": "1",
+     "label": "بصمة تُحسب من البايتات"
+    },
+    {
+     "value": "0",
+     "label": "محو صامت"
+    }
+   ],
+   "narration": "تخيّل مستخدمين يحرّران الملف نفسه: كل واحد نزّل نسخة، وعدّلها على جهازه، ثم رفعها. الرفع الثاني يمحو الأول بلا اعتراض، ولا أحد يعرف أن عمله ذهب. وهذا ليس خطأً نادرًا: هو نتيجة طبيعية لأن الكتابة في تخزين الكائنات استبدال كامل.",
+   "duration": 23,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-object-storage-cond-p02",
+   "kicker": "السبب",
+   "kicker_en": "The cause",
+   "title": "الكتابة استبدال كامل",
+   "title_en": "A write replaces everything",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "من يرفع لا يقول: عدّل ما عندك",
+    "بل يقول: اجعل هذا هو المحتوى",
+    "فما كان قبله يزول بلا سؤال"
+   ],
+   "narration": "من يرفع إلى تخزين الكائنات لا يقول عدّل ما عندك، بل يقول اجعل هذا هو المحتوى. ولهذا يمحو الرفع الثاني الأول بلا اعتراض، ولأن الواجهة لا تحمل شرطًا فإن التخزين لا يعرف أن هناك من عمل على نسخة أقدم. وهذه هي الفجوة التي تسدّها الكتابة المشروطة.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-object-storage-cond-p03",
+   "kicker": "البصمة",
+   "kicker_en": "The fingerprint",
+   "title": "شرط يُرفق بالرفع",
+   "title_en": "A condition on the write",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "لكل كائن بصمة تُحسب من بايتاته",
+    "فتُقرأ قبل التعديل وتُرفق مع الرفع",
+    "فينفّذ الرفع فقط إن لم تتغيّر"
+   ],
+   "narration": "لكل كائن بصمة تُحسب من بايتاته، تتغيّر كلما تغيّر محتواه. فإذا قرأت البصمة قبل التعديل، ثم أرفقتها مع الرفع، صار الرفع مشروطًا: نفّذ فقط إن كانت البصمة عندك ما تزال هي البصمة عندي. فإن رفع أحد قبلك تغيّرت البصمة، ويُرفض رفعك بدل أن يمحو عمله صامتًا، فيقرأ عميلك النسخة الجديدة ويعيد دمجه.",
+   "duration": 28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-object-storage-cond-p04",
+   "kicker": "الشكل الثاني",
+   "kicker_en": "The second shape",
+   "title": "أنشئ فقط إن لم يكن موجودًا",
+   "title_en": "Create only if absent",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "شرط معاكس: لا تُنفّذ إن وُجد المفتاح",
+    "فالرفع الأول وحده ينجح",
+    "ويحمي من مهمّة تعمل مرتين"
+   ],
+   "narration": "الشكل الثاني للشرط معاكس: أنشئ هذا الكائن فقط إن لم يكن موجودًا. يُكتب ذلك بترويسة تعني لا تُنفّذ إن وُجد مفتاح بهذا الاسم، فيصير الرفع الأول وحده ناجحًا، وما بعده يُرفض. وهذا يحمي من حالة شائعة في المهامّ المتكرّرة: مهمّة تعمل مرتين بسبب إعادة محاولة، فتنشئ نسختين من الشيء نفسه.",
+   "duration": 28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-object-storage-cond-p05",
+   "kicker": "المكسب",
+   "kicker_en": "The gain",
+   "title": "خطأ معلن لا محو صامت",
+   "title_en": "A declared error",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "من كتب على نسخة قديمة يعرف",
+    "فيقرّر: يدمج أو يتخلّى",
+    "وهذا أرخص من استعادة نسخة سبقت الكتابة"
+   ],
+   "narration": "الفائدة المباشرة أن الكتابة الخاطئة صارت خطأً معلنًا لا محوًا صامتًا: من كتب على نسخة قديمة يعرف، فيقرّر. وهذا أرخص بكثير من محاولة استعادة نسخة سبقت الكتابة، لأن الاستعادة تحتاج نسخة سابقة تحتفظ بها، وتحتاج من يكتشف أن هناك ما يحتاج استعادة أصلًا.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-object-storage-cond-p06",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "الشرط في الطلب لا في الكود",
+   "title_en": "The condition rides the request",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "البصمة تجعل الرفع مشروطًا بحال الكائن",
+    "وشرط العدم يمنع التكرار",
+    "وكلاهما يجعل الخطر معلنًا"
+   ],
+   "narration": "ما يبقى أن تخزين الكائنات لا يحمي من الكتابة الخاطئة بنفسه، وأن الحماية شرط يُرسل مع الطلب: بصمة تجعل الرفع مشروطًا بحال الكائن، وشرط عدم يمنع إنشاء نسخة ثانية. وبهما يصير الخطر خطأً يظهر لمن كتبه، لا محوًا لا يعرفه أحد.",
+   "duration": 24,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-object-storage-cond-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الرفع المباشر برابط موقّع",
+   "title_en": "Pre-signed URLs and direct uploads",
+   "title_px": 56,
+   "byline": "القسم التالي · الرفع المباشر برابط موقّع",
+   "url": "/book/backend-first-principles/object-storage/presigned-uploads/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى الطريق الذي يسلكه الملف حتى يصل: لماذا لا يمرّ بخادمك، وكيف يوقّع الخادم رابطًا بدل أن يحمل البايتات.",
+   "duration": 16,
+   "reveal_at": "auto"
+  }
+ ]
+}

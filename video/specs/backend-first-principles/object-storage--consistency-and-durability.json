@@ -1,0 +1,183 @@
+{
+ "id": "backend-first-principles/object-storage--consistency-and-durability",
+ "book": "backend-first-principles",
+ "title": "Durability, erasure coding and strong consistency (المتانة والاتساق)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter twenty-four · Object storage (الفصل الرابع والعشرون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/object-storage--consistency-and-durability.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-object-storage-durable-p01",
+   "eyebrow": "الفصل الرابع والعشرون · تخزين الكائنات",
+   "eyebrow_en": "Chapter twenty-four · Object storage",
+   "title": "المتانة والاتساق",
+   "title_en": "Durability and consistency",
+   "title_px": 88,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "وعدٌ بتسعة أرقام، وسؤال عملي بعد كل كتابة.",
+   "stats": [
+    {
+     "value": "9",
+     "label": "أرقام في وعد المتانة"
+    },
+    {
+     "value": "2",
+     "label": "لوحتان: تحكّم وبيانات"
+    },
+    {
+     "value": "0",
+     "label": "معاملات على الكائنات"
+    }
+   ],
+   "narration": "تخزين الكائنات يعدك بمتانة تُكتب بتسعة أرقام: أن يبقى الكائن احتمالًا شبه مؤكّد. وهذا الوعد لا يأتي من قرص واحد، بل من تكرار داخلي لا تراه. ثم يأتي سؤال آخر بعد كل كتابة: ماذا أرى الآن؟ وهذا الدرس عن الوعدين معًا.",
+   "duration": 24,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-object-storage-durable-p02",
+   "kicker": "الطريقة",
+   "kicker_en": "The method",
+   "title": "لا ثلاث نسخ، بل أجزاء",
+   "title_en": "Not three copies, but parts",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "نسخ كل كائن ثلاث مرات يضاعف الكلفة",
+    "فالتقسيم إلى أجزاء مع تحقّق يوفّر المساحة",
+    "والكائن يُعاد بناؤه من مجموعة جزئية"
+   ],
+   "narration": "الطريقة الشائعة ليست نسخ كل كائن ثلاث مرّات، فذلك يضاعف الكلفة ثلاثًا. بل تقسيم الكائن إلى أجزاء مع أجزاء تحقّق إضافية، بحيث يمكن إعادة بناء الكائن كاملًا من مجموعة جزئية من الأجزاء. فيوفّر ذلك مساحة كبيرة مقابل المتانة نفسها تقريبًا، وهذا هو الفرق بين وعدٍ يُدفع ثمنه مرة، ووعدٍ يُدفع ثمنه ثلاث مرات.",
+   "duration": 29,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-object-storage-durable-p03",
+   "kicker": "اللوحتان",
+   "kicker_en": "The two planes",
+   "title": "تحكّم تُدير، وبيانات تحفظ",
+   "title_en": "Control manages, data keeps",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "لوحة تُنشئ الحاويات وتضبط الأذونات",
+    "ولوحة تُخزّن الكائنات وتجلبها",
+    "والوعد بالمتانة للبيانات لا للإدارة"
+   ],
+   "narration": "يفصل المؤلف بين مستويين: لوحة تحكّم تُنشئ الحاويات وتضبط الأذونات، ولوحة بيانات تُخزّن الكائنات وتجلبها. والوعد بالمتانة يتعلّق بالبيانات، أما التغيّرات الإدارية فلها زمن انتشار أقصر وأثر مختلف. والفصل نفسه يفيد عند التشخيص: عطل في إنشاء حاوية ليس عطلًا في قراءة ملف.",
+   "duration": 24,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-object-storage-durable-p04",
+   "kicker": "الاتساق",
+   "kicker_en": "Consistency",
+   "title": "أكتبه، فأراه",
+   "title_en": "Write it, see it",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "هل يظهر الكائن في القائمة فورًا",
+    "وهل يقرأ الطلب الجديد النسخة الجديدة",
+    "والمنصّات الحديثة تعطي اتساقًا قويًّا"
+   ],
+   "narration": "سؤال الاتساق عملي: بعد أن أكتب كائنًا، هل يظهر في القائمة فورًا؟ وهل يقرأ أي طلب جديد النسخة الجديدة؟ في الأنظمة القديمة كانت هناك نافذة تأخير، وكان على من يبني عليها أن يتعامل مع كتبتُه ولا أراه. والمنصّات الحديثة صارت تعطي اتساقًا قويًّا للقراءة بعد الكتابة والقوائم، فصار الاعتماد على ذلك ممكنًا.",
+   "duration": 28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-object-storage-durable-p05",
+   "kicker": "الحدّ",
+   "kicker_en": "The limit",
+   "title": "ليست معاملات",
+   "title_en": "Not transactions",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الاتساق القوي لا يعني معاملة",
+    "ولا تراجع جماعي لعدة كائنات",
+    "فما يحتاج وحدة يحتاج تصميمًا فوق التخزين"
+   ],
+   "narration": "لكن هذا لا يعني معاملة: العمليات على الكائنات ليست معاملات، ولا يوجد تراجع جماعي. فإن كتبت ثلاثة كائنات وفشل الثاني، بقي الأول والثالث كما هما. ومن يحتاج وحدة بين عدة كتابات يحتاج تصميمًا فوق التخزين: كائنًا واحدًا يجمعها، أو علامة تُكتب في النهاية لتقول إن المجموعة اكتملت.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-object-storage-durable-p06",
+   "kicker": "الوجه الآخر",
+   "kicker_en": "The other side",
+   "title": "المتانة تحفظ الخطأ أيضًا",
+   "title_en": "Durability keeps mistakes too",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "نسخة تالفة فوق سليم تبقى تالفة",
+    "فالنظام يحفظ ما كتبته بأمانة",
+    "والحماية من الكتابة الخاطئة طبقة أعلى"
+   ],
+   "narration": "تفصيل يبدو معاكسًا: إذا كتبت نسخة تالفة فوق كائن سليم، فالمتانة تحفظ التالف أيضًا. النظام يحفظ ما كتبته بأمانة، ولا يحكم على صحّته. فالحماية من الكتابة الخاطئة ليست من عمل التخزين، بل من عمل طبقة أعلى: كتابة مشروطة ترفض المحو الصامت، وهذا موضوع الدرس القادم.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-object-storage-durable-p07",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "حفظٌ لا حكم",
+   "title_en": "It keeps, it does not judge",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "التكرار الداخلي هو ما يعطي المتانة",
+    "والاتساق يجيب: ماذا أرى بعد الكتابة",
+    "وما يحمي من الخطأ يُبنى فوق التخزين"
+   ],
+   "narration": "ما يبقى أن المتانة وعد عن البقاء لا عن الصحّة، وأنها تُبنى بأجزاء وتحقّق لا بنسخ كاملة، وأن الاتساق يجيب سؤالًا عمليًّا بعد كل كتابة، وأن حماية البيانات من الخطأ مسؤولية طبقة فوق التخزين لا التخزين نفسه.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-object-storage-durable-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الكتابة المشروطة تمنع المحو الصامت",
+   "title_en": "Conditional writes and silent overwrites",
+   "title_px": 56,
+   "byline": "القسم التالي · الكتابة المشروطة تمنع المحو الصامت",
+   "url": "/book/backend-first-principles/object-storage/conditional-writes/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي تأتي الطبقة التي تحمي من الكتابة الخاطئة: شرط يُرفق بالكتابة فتُرفض إن لم يتحقّق، بدل أن تمحو ما كان سليمًا.",
+   "duration": 16,
+   "reveal_at": "auto"
+  }
+ ]
+}

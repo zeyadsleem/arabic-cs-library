@@ -1,0 +1,164 @@
+{
+ "id": "backend-first-principles/object-storage-part-2--downloads-and-cdn",
+ "book": "backend-first-principles",
+ "title": "Downloads, CDN and signed URLs (التنزيل: من يوقّع ومن يخدم)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter twenty-five · Object storage, part two (الفصل الخامس والعشرون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/object-storage-part-2--downloads-and-cdn.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-object-storage-cdn-p01",
+   "eyebrow": "الفصل الخامس والعشرون · تخزين الكائنات، الجزء الثاني",
+   "eyebrow_en": "Chapter twenty-five · Object storage, part two",
+   "title": "التنزيل: من يوقّع ومن يخدم",
+   "title_en": "Who signs, who serves",
+   "title_px": 84,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "الملف في حاوية خاصة، فكيف ينزل إلى المستخدم؟",
+   "stats": [
+    {
+     "value": "2",
+     "label": "من يوقّع"
+    },
+    {
+     "value": "3",
+     "label": "بنود في الفاتورة"
+    },
+    {
+     "value": "1",
+     "label": "طلب لا يجب أن يصل إليك"
+    }
+   ],
+   "narration": "الملف صار في الحاوية، والحاوية خاصة. فكيف يُنزّله المستخدم؟ الجواب المعتاد: رابط موقّع صالح لمدّة قصيرة، كالذي استُخدم في الرفع لكن في الاتجاه المعاكس. وهذا يعمل، لكنه يعني أن كل تنزيل يمرّ بحسابك.",
+   "duration": 20,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-object-storage-cdn-p02",
+   "kicker": "الطريق الأول",
+   "kicker_en": "The first route",
+   "title": "كل تنزيل يمرّ بك",
+   "title_en": "Every download through you",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "كل طلب يصل إلى خادمك ليأخذ توقيعًا",
+    "ثم يذهب إلى التخزين",
+    "فإن كثر التنزيل خدمتَ التوقيعات لا العمل"
+   ],
+   "narration": "رابط التنزيل الموقّع يعمل، لكنه يعني أن كل تنزيل يمرّ بحسابك: كل طلب يصل إلى خادمك ليأخذ توقيعًا، ثم يذهب إلى التخزين. فإذا كان الملف يُنزَّل آلاف المرّات في الساعة، صار خادمك يخدم التوقيعات لا العمل، وصار كل طلب انتظارًا مضافًا لا يحتاج إليه المستخدم.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-object-storage-cdn-p03",
+   "kicker": "الفرق",
+   "kicker_en": "The difference",
+   "title": "اليوم، وعلى النطاق",
+   "title_en": "Today, and at scale",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "اليوم: خادمك يوقّع وكل طلب يصلك",
+    "وعلى النطاق: الحافّة توقّع والطلب يتوقّف عندها",
+    "والحافّة تتحكّم في كاشها"
+   ],
+   "narration": "في الفيديو مقارنة صريحة. اليوم: خادمك يوقّع، وكل طلب يصل إليك، وأنت تتحكّم في ترويسات الكاش. وعلى النطاق: شبكة الحافّة توقّع، والطلب يتوقّف عند الحافّة، والشبكة تتحكّم في كاشها. والفرق ليس في الشكل فقط، بل في من يدفع ثمن كل طلب ومن ينتظر وراءه.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-object-storage-cdn-p04",
+   "kicker": "الحافّة",
+   "kicker_en": "The edge",
+   "title": "أجهزة قريبة من المستخدم",
+   "title_en": "Machines near the user",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "أجهزة صغيرة في نقاط الشبكة حول العالم",
+    "فالتنزيل لا يعود إلى قارة أخرى",
+    "والتوقيع يقع حيث يقع الطلب"
+   ],
+   "narration": "الحافّة هنا ليست غموضًا: أجهزة صغيرة موضوعة في نقاط الشبكة حول العالم، قريبة من المستخدم. فالتنزيل لا يعود إلى مركز واحد في القارة الأخرى، والزمن لا يُدفع مرّتين. وهذا هو الفرق الذي يجعل خدمة توزيع تستحقّ كلفتها حين يكثر الطلب ويتباعد المستخدمون.",
+   "duration": 24,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-object-storage-cdn-p05",
+   "kicker": "الاختيار",
+   "kicker_en": "The choice",
+   "title": "متى يكفي خادمك",
+   "title_en": "When your server is enough",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "حجم صغير وطلب قليل: يكفي توقيع خادمك",
+    "وطلب كثير أو مستخدمون متباعدون: الحافّة",
+    "وما تدفعه معروف في الحالتين"
+   ],
+   "narration": "القاعدة: ما دام الحجم صغيرًا والطلب قليلًا، يكفي التوقيع من خادمك. وحين يصير الملف يُنزَّل كثيرًا، أو حين يكون المستخدمون موزّعين جغرافيًّا، يصير التوقيع من الحافّة أرخص وأسرع. والمهم أن تفهم ما تدفعه في الحالتين: عندك تدفع حسابًا وزمن استجابة عند كل طلب، وعند الحافّة تدفع مقابل خدمة توزّع، وتكسب زمنًا وكلفة خروج أقل.",
+   "duration": 29,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-object-storage-cdn-p06",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "لا تُمرّر ما يمكن أن يُخدم",
+   "title_en": "Do not relay what can be served",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الحاوية الخاصة تحتاج توقيعًا لا فتحًا",
+    "والتوقيع من خادمك يكلّفك كل طلب",
+    "والحافّة تنقل التوقيع إلى حيث الطلب"
+   ],
+   "narration": "ما يبقى أن الحاوية الخاصة تحتاج إذنًا مؤقّتًا لكل تنزيل، وأن مكان التوقيع قرار كلفة: من خادمك يكلّفك طلبًا لكل تنزيل، ومن الحافّة يضع الخدمة قريبة من المستخدم. وأي تصميم يمرّر التنزيل عبر خادمك يدفع مرّتين: في الزمن وفي فاتورة الخروج.",
+   "duration": 24,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-object-storage-cdn-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الأجزاء والبثّ: الملف ليس كتلة واحدة",
+   "title_en": "Range requests, resumable downloads and video",
+   "title_px": 56,
+   "byline": "الفيديو الخامس والعشرون · الأجزاء والبثّ: الملف ليس كتلة واحدة",
+   "url": "/book/backend-first-principles/object-storage-part-2/ranges-and-streaming/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي يُفتح الملف نفسه: لماذا يُنزَّل في أجزاء، وكيف يستأنف ما انقطع، وكيف يُبثّ فيديو بلا تنزيله كله.",
+   "duration": 15,
+   "reveal_at": "auto"
+  }
+ ]
+}

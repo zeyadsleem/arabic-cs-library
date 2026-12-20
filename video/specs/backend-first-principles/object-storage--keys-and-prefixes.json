@@ -1,0 +1,164 @@
+{
+ "id": "backend-first-principles/object-storage--keys-and-prefixes",
+ "book": "backend-first-principles",
+ "title": "Keys, prefixes and a flat namespace (مفاتيح لا مجلدات)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter twenty-four · Object storage (الفصل الرابع والعشرون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/object-storage--keys-and-prefixes.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-object-storage-keys-p01",
+   "eyebrow": "الفصل الرابع والعشرون · تخزين الكائنات",
+   "eyebrow_en": "Chapter twenty-four · Object storage",
+   "title": "مفاتيح لا مجلدات",
+   "title_en": "Keys, not folders",
+   "title_px": 88,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "كل ما تظنّه شجرة هو اتفاق على شكل المفتاح.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "مفتاح نصّي"
+    },
+    {
+     "value": "0",
+     "label": "مجلّد في التخزين"
+    },
+    {
+     "value": "2",
+     "label": "قاعدتان للتوزيع"
+    }
+   ],
+   "narration": "في تخزين الكائنات لا يوجد مجلّد ولا مسار: يوجد مفتاح نصّي، وبايتات، وبيانات وصفية صغيرة. وكل ما تظنّه شجرة هو اتفاق على شكل المفتاح. وهذا الدرس عن أثر هذا الاتفاق في التصميم: في التوزيع، وفي التسمية، وفي المجلّد الفارغ الذي لا وجود له.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-object-storage-keys-p02",
+   "kicker": "المفتاح",
+   "kicker_en": "The key",
+   "title": "سلسلة واحدة فيها شرطات مائلة",
+   "title_en": "One string with slashes",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "مفتاح وبايتات وبيانات وصفية",
+    "وما يبدو ثلاثة مجلّدات سلسلة واحدة",
+    "والبادئة المشتركة تُعرض كأنها مجلّد"
+   ],
+   "narration": "المفتاح الذي يبدو ثلاثة مجلّدات وملفًا ليس كذلك: هو سلسلة واحدة فيها شرطات مائلة. وحين تطلب القائمة ببادئة وفاصل، يعيدك النظام بما يسمّى البادئات المشتركة، فتعرضها كأنها مجلّدات. فالواجهة تشبه شجرة لأنها اختارت أن تشبهها، لا لأن التخزين يحفظ شجرة.",
+   "duration": 23,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-object-storage-keys-p03",
+   "kicker": "أثر الشكل",
+   "kicker_en": "Why shape matters",
+   "title": "المفتاح يحدّد التوزيع",
+   "title_en": "The key drives placement",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "جزء عشوائي في الأول يتوزّع جيدًا",
+    "ومقدّمة ثابتة لكل المستخدمين تخلّ بالتوزيع",
+    "ولا تعتمد على إعادة التوزيع تلقائيًا"
+   ],
+   "narration": "لماذا يهمّ هذا في التصميم؟ لأن شكل المفتاح يحدّد كيف تتوزّع البيانات على الأقراص داخل المنصّة. المفتاح الذي يبدأ بجزء عشوائي يتوزّع جيّدًا، والمفتاح الذي يبدأ بمقدّمة ثابتة لكل المستخدمين قد يجعل التوزيع غير متوازن. ومن هنا قاعدتان: ضع الجزء العشوائي في أوّل المفتاح لا في آخره، ولا تعتمد على أن المنصّة ستعيد التوزيع نيابة عنك عند كل نموّ.",
+   "duration": 31,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-object-storage-keys-p04",
+   "kicker": "البصمة",
+   "kicker_en": "The fingerprint",
+   "title": "المفتاح بصمة محتواه",
+   "title_en": "The key is the content's hash",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "كل إصدار ملفًّا جديدًا بمفتاح جديد",
+    "فلا مسألة إبطال ولا انتظار صلاحية",
+    "والقديم يبقى مفتاحًا لا يطلبه أحد"
+   ],
+   "narration": "أفضل تصميم للمفاتيح في المحتوى الثابت أن يكون المفتاح بصمة محتواه. فيصير كل إصدار ملفًّا جديدًا بمفتاح جديد، ولا تبقى مسألة إبطال: القديم يبقى مفتاحًا آخر لا يطلبه أحد، ويمكن حذفه أو ترك عمره ينتهي. وهذا يخدم التخزين المؤقت أيضًا: عنوان جديد لا يعني نسخة قديمة، فلا حاجة إلى انتظار انتهاء صلاحية شيء لم يتغيّر عنوانه.",
+   "duration": 30,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-object-storage-keys-p05",
+   "kicker": "المجلّد الفارغ",
+   "kicker_en": "The empty folder",
+   "title": "لا يوجد ما لا وجود له",
+   "title_en": "Nothing holds nothing",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "إن لم توجد المجلّدات فالمجلّد الفارغ غير موجود",
+    "وبعض الأدوات تخلقه بكائن حجمه صفر",
+    "تعمل الحيلة، وتكشف أن البنية تسمية"
+   ],
+   "narration": "آخر تفصيل: لأن المجلّدات غير موجودة، فالمجلّد الفارغ غير موجود أيضًا. بعض الأدوات تخلقه بحيلة: كائن حجمه صفر ينتهي مفتاحه بشرطة مائلة. تعمل الحيلة، لكنها تكشف الحقيقة: ما تحسبه بنية هو تسمية. وهذا يفسّر أخطاء كثيرة عند من يبني على تخزين الكائنات كما يبني على قرص محلّي.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-object-storage-keys-p06",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "سمِّ بنيةً لا تعتمد عليها",
+   "title_en": "Name structure, do not rely on it",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "المفتاح نصّ والبادئة عُرف",
+    "والعشوائي أولًا لتوزيع متوازن",
+    "والبصمة مفتاحًا لما لا يتغيّر"
+   ],
+   "narration": "ما يبقى أن المفتاح نصّ حرّ، وأن ما يبدو بنية هو عُرف على شكل النص، وأن العشوائي في أول المفتاح يحفظ التوازن، وأن البصمة أفضل مفتاح لمحتوى ثابت لأنها تُلغي مسألة الإبطال من أصلها.",
+   "duration": 21,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-object-storage-keys-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المتانة والاتساق",
+   "title_en": "Durability, erasure coding and strong consistency",
+   "title_px": 56,
+   "byline": "القسم التالي · المتانة والاتساق",
+   "url": "/book/backend-first-principles/object-storage/consistency-and-durability/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي يأتي الوعد الذي تبنيه على هذا التخزين: متانة بتسعة أرقام، واتساق تعرف به ماذا ترى بعد أن تكتب.",
+   "duration": 15,
+   "reveal_at": "auto"
+  }
+ ]
+}

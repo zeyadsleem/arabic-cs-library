@@ -1,0 +1,221 @@
+{
+ "id": "backend-first-principles/openapi--schema-basics",
+ "book": "backend-first-principles",
+ "title": "Describing paths, schemas and required fields (وصف المسارات والـ schemas والحقول المطلوبة)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter twenty-nine · OpenAPI (الفصل التاسع والعشرون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/openapi--schema-basics.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-openapi-schema-p01",
+   "eyebrow": "الفصل التاسع والعشرون · توصيف الواجهة",
+   "eyebrow_en": "Chapter twenty-nine · OpenAPI",
+   "title": "وصف المسارات والـ schemas",
+   "title_en": "Paths and schemas",
+   "title_px": 88,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "ملف يبدأ بثلاثة حقول ويكفي لوصف واجهة كاملة.",
+   "stats": [
+    {
+     "value": "3",
+     "label": "حقول إلزامية"
+    },
+    {
+     "value": "2",
+     "label": "إصداران مختلفان"
+    },
+    {
+     "value": "4",
+     "label": "مواضع للوسائط"
+    }
+   ],
+   "narration": "الملف يبدأ بثلاثة حقول: حقل يقول أي إصدار من المواصفة يتبع الملف، وحقل فيه عنوان وإصدار، وحقل يسرد مسارات الخدمة. وفي الجذر ثلاثة حقول إلزامية، ثم اختيارية مثل العناوين والأمان والوسوم. وهذا الدرس في بنية الملف: من العنوان إلى الوسائط إلى شكل الردّ.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-openapi-schema-p02",
+   "kicker": "الإصداران",
+   "kicker_en": "The two versions",
+   "title": "إصدار المواصفة وإصدار خدمتك",
+   "title_en": "Spec version, service version",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "حقل يقول أي مواصفة يتبع الملف",
+    "وحقل داخل المعلومات يقول إصدار خدمتك",
+    "وهما ليسا الشيء نفسه"
+   ],
+   "narration": "انتبه إلى إصدارين مختلفين: إصدار المواصفة نفسها، وإصدار الواجهة داخل حقل المعلومات وهو إصدار خدمتك أنت. فالأول يقول بأي قواعد كُتب الملف، والثاني يقول أي نسخة من خدمتك يوصف. وخلط الاثنين خطأ شائع يجعل الأدوات تقرأ الملف بقواعد لا تتبعه.",
+   "duration": 23,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-openapi-schema-p03",
+   "kicker": "العناوين",
+   "kicker_en": "The servers",
+   "title": "قائمة لا عنوان واحد",
+   "title_en": "A list, not one address",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "محلي وتجريبي وإنتاج",
+    "عنوان الأساس يُكتب مرة واحدة",
+    "ولا يُكرَّر في كل مسار"
+   ],
+   "narration": "العناوين قائمة، لأن الخدمة قد تعمل على أكثر من عنوان: محلي وتجريبي وإنتاج. وتكتب عنوان الأساس مرّة واحدة، ثم لا تكرّره في كل مسار. وهذا التجميع هو أول ما يوفّره الملف على من يقرأه: يعرف من أين يبدأ كل مسار بلا أن يقرأ مئة سطر مكرّر.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-openapi-schema-p04",
+   "kicker": "المسارات",
+   "kicker_en": "The paths",
+   "title": "مفتاح لكل عنوان",
+   "title_en": "A key per address",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "كل مفتاح يبدأ بشرطة مائلة",
+    "وقيمته كل ما يمكن فعله على ذلك العنوان",
+    "والجزء المتغيّر بين قوسين معقوفين"
+   ],
+   "narration": "المسارات خريطة مفاتيحها العناوين، وكل مفتاح يبدأ بشرطة مائلة، وقيمة كل مفتاح تسمّى عنصر المسار: كل ما يمكن فعله على ذلك العنوان، وفيه مدخل لكل طريقة. والجزء المتغيّر من المسار، مثل معرّف المهمة، يُكتب بين قوسين معقوفين لأنه لا يُعرف قبل النداء.",
+   "duration": 24,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-openapi-schema-p05",
+   "kicker": "العملية",
+   "kicker_en": "The operation",
+   "title": "اسم يصير دالة",
+   "title_en": "A name that becomes a function",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "ملخّص سطر ووصف أطول",
+    "ومجموعة لتجميع المسارات في الوثيقة",
+    "ومعرّف فريد يُكتب كاسم دالة"
+   ],
+   "narration": "كل طريقة تسمّى عملية، ولها ملخّص في سطر ووصف أطول يقبل التنسيق، ومجموعة لتجميع المسارات في الوثيقة، ومعرّف فريد في الملف كله. والأفضل أن يُكتب المعرّف على شكل اسم دالة، لأنه سيصير دالة فعلًا في مكتبة العميل المولّدة، فيقرأه من يستعمل المكتبة كما يقرأ أي دالة.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-openapi-schema-p06",
+   "kicker": "الوسائط",
+   "kicker_en": "The parameters",
+   "title": "أربعة مواضع وجسم",
+   "title_en": "Four places and a body",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "المسار والاستعلام والرأس والكوكي",
+    "ولكل واحدة اسم وإلزام وشكل",
+    "ووسائط المسار مطلوبة دائمًا"
+   ],
+   "narration": "الوسائط قسمان: وسائط تُوجد في المسار أو الاستعلام أو الرأس أو الكوكي، ويحدّد موضعها حقل فيها؛ وجسم الطلب وهو الحمولة في طرق الإنشاء والتحديث. ولكل وسيطة اسم وإلزام وشكل. ووسائط المسار مطلوبة دائمًا، لأن غيابها يجعل العنوان غير قابل للبناء، فلا معنى لوسيطة في المسار اختيارية.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-openapi-schema-p07",
+   "kicker": "الردود",
+   "kicker_en": "The responses",
+   "title": "رمز لكل نتيجة",
+   "title_en": "A code per outcome",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "رمز مع وصف",
+    "ومحتوى بنوعه وشكله",
+    "فيعرف القارئ شكل الخطأ كما يعرف شكل النجاح"
+   ],
+   "narration": "لكل ردّ رمز يُكتب بين علامتي تنصيص، مع وصف، ومع محتوى فيه نوع الوسيط وشكله. وهكذا تعرف من الملف أن رمز النجاح يعيد شكل الحدث، وأن رمز عدم الوجود يعيد شكل خطأ. وهذا هو الفرق بين وثيقة تصف النجاح فقط، وملف يصير عقدًا يعرف به العميل ما يفعل حين لا ينجح شيء.",
+   "duration": 28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-openapi-schema-p08",
+   "kicker": "الشكل",
+   "kicker_en": "The schema",
+   "title": "قلب الملف",
+   "title_en": "The heart of the file",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "نص أو عدد أو قيمة منطقية أو مصفوفة",
+    "وللنص طول ونمط وقائمة قيم مسموحة",
+    "وللمصفوفة شكل لكل عنصر"
+   ],
+   "narration": "الشكل هو قلب الملف: يصف نوع الحقل، ويكون نصًّا أو عددًا أو عددًا صحيحًا أو قيمة منطقية أو مصفوفة أو كائنًا. وللنص طول أدنى وأقصى ونمط وقائمة قيم مسموحة، وللعدد حدّان، وللمصفوفة شكل لكل عنصر. وبتركيب هذه الخصائص يُوصف أي شكل بيانات تريده، وبها يصير التحقّق ممكنًا بلا كود مكتوب بيد.",
+   "duration": 28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-openapi-schema-p09",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "وصفٌ يقرأه إنسان وآلة",
+   "title_en": "Read by a person and a machine",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الجذر ثلاثة حقول والبقية اختيارية",
+    "والمسار مفتاح والعملية قيمته",
+    "والشكل هو ما يجعل التحقّق ممكنًا"
+   ],
+   "narration": "ما يبقى أن الملف ثلاثة مستويات: عنوان يقول أين، ومسار يقول ماذا يمكن أن يُفعل، وشكل يقول بأي بيانات. وهو في كل مستوى يقرأه إنسان ويفهمه برنامج، ومن هنا تأتي قيمته: وثيقة وعقد في ملف واحد.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-openapi-schema-p10",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "code-first أم design-first: أيّهما يسبق الآخر",
+   "title_en": "Generated clients, both directions",
+   "title_px": 56,
+   "byline": "القسم التالي · code-first أم design-first: أيّهما يسبق الآخر",
+   "url": "/book/backend-first-principles/openapi/code-first-vs-design-first/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي السؤال الذي يبدأ به كل فريق: إن كان الملف عقدًا، فأيّهما يكتب أولًا، الشيفرة أم الملف؟",
+   "duration": 14,
+   "reveal_at": "auto"
+  }
+ ]
+}

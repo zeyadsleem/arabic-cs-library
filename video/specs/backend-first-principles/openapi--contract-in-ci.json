@@ -1,0 +1,221 @@
+{
+ "id": "backend-first-principles/openapi--contract-in-ci",
+ "book": "backend-first-principles",
+ "title": "The contract as a build check (العقد كفحص في خط البناء)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter twenty-nine · OpenAPI (الفصل التاسع والعشرون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/openapi--contract-in-ci.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-openapi-ci-p01",
+   "eyebrow": "الفصل التاسع والعشرون · توصيف الواجهة",
+   "eyebrow_en": "Chapter twenty-nine · OpenAPI",
+   "title": "العقد كفحص في خط البناء",
+   "title_en": "The contract as a check",
+   "title_px": 84,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "ملف واحد يغذّي ست مراحل، وكلها تفشل بصوت عالٍ.",
+   "stats": [
+    {
+     "value": "6",
+     "label": "مراحل من ملف واحد"
+    },
+    {
+     "value": "1",
+     "label": "مصدر للحقيقة"
+    },
+    {
+     "value": "0",
+     "label": "تغيير يمرّ صامتًا"
+    }
+   ],
+   "narration": "حين يكون الملف هو المصدر، تتفرّع عنه ست مراحل، وكلها تقرأ الملف نفسه: فحص الشكل، ثم خادم وهمي، ثم عميل مولّد، ثم واجهة خادم، ثم وثيقة، ثم اختبار عقد. وهذه صورة خط النشر حين يكون العقد أولًا، وهذا الدرس في كل مرحلة ولماذا تصلح كفحص.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-openapi-ci-p02",
+   "kicker": "الأولى",
+   "kicker_en": "The first",
+   "title": "فحص شكل الملف",
+   "title_en": "Lint the file",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "كما لديك فاحص للشيفرة",
+    "يرفض عملية بلا معرّف أو ردًّا بلا شكل",
+    "فالأخطاء الشكلية تُمسك قبل غيرها"
+   ],
+   "narration": "المرحلة الأولى فاحص للمواصفة، كما لديك فاحص للشيفرة: يقرأ الملف ويرفض الخطأ الشكلي، كعملية بلا معرّف، أو ردّ بلا شكل، أو معلومات بلا بيانات تواصل. والأداة الشائعة هنا فيها قواعد المواصفة مدمجة، فتشغّلها فتعطيك الأخطاء، تصلحها فتمرّ. وهي أرخص مرحلة وأسرعها، ولهذا تُوضع أولًا.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-openapi-ci-p03",
+   "kicker": "الثانية",
+   "kicker_en": "The second",
+   "title": "خادم وهمي من الأمثلة",
+   "title_en": "A mock from examples",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "يقرأ الملف ويولّد خادمًا يردّ بالأمثلة",
+    "قبل أن يوجد تنفيذ حقيقي",
+    "فيبني فريق الواجهة على الوهمي"
+   ],
+   "narration": "المرحلة الثانية خادم وهمي يقرأ الملف ويولّد خادمًا يردّ بالأمثلة المكتوبة في الملف، قبل أن يوجد تنفيذ حقيقي. فيبني فريق الواجهة على الوهمي بينما يكتب فريق الخلفية المعالجات. وهذا هو المكسب العملي للعقد: لا فريق ينتظر فريقًا، والواجهة تُجرَّب على بيانات تشبه الحقيقية في الشكل.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-openapi-ci-p04",
+   "kicker": "الثالثة",
+   "kicker_en": "The third",
+   "title": "عميل مولّد",
+   "title_en": "A generated client",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "أنواع تُولَّد من الملف",
+    "ونداءات تنفّذها",
+    "فالخطأ الإملائي في اسم حقل خطأ تصريف"
+   ],
+   "narration": "المرحلة الثالثة توليد عميل: تُولَّد أنواع من الملف، وتُنفَّذ النداءات بها، فيصير كل مسار وكل حقل معروفًا للمصرّف، والخطأ الإملائي في اسم حقل خطأ تصريف لا خطأ يظهر عند المستخدم. وهذا يحوّل الشكل إلى قيد يفرضه المصرّف نفسه، فلا يحتاج أحد أن يتذكّر اسم حقل.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-openapi-ci-p05",
+   "kicker": "الرابعة",
+   "kicker_en": "The fourth",
+   "title": "واجهة خادم مولّدة",
+   "title_en": "A generated server interface",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الملف يُحوَّل إلى واجهات في لغة الخادم",
+    "وعلى المعالج أن يحقّقها",
+    "فإن تغيّر الملف ولم يتغيّر المعالج فشل البناء"
+   ],
+   "narration": "المرحلة الرابعة توليد واجهة الخادم: يُحوَّل الملف إلى واجهات في لغة الخادم، وعلى المعالج أن يحقّقها، فإذا تغيّر الملف ولم يتغيّر المعالج فشل البناء. وهنا يظهر أثر العقد في الجهة الثانية أيضًا: لم يبقَ التزام على العميل وحده، بل صار الخادم مسؤولًا أمام المصرّف عن تنفيذ ما وعد به الملف.",
+   "duration": 28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-openapi-ci-p06",
+   "kicker": "الخامسة",
+   "kicker_en": "The fifth",
+   "title": "الوثيقة من الملف نفسه",
+   "title_en": "Docs from the file",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الملف نفسه يُرسم بواجهة",
+    "ولا تعرف الواجهة شيئًا آخر",
+    "فلا وثيقة تتخلّف عن الشيفرة"
+   ],
+   "narration": "المرحلة الخامسة الوثيقة: الملف نفسه يُرسم بواجهة، وكل الواجهات تقرأ الملف ولا تعرف شيئًا آخر. وبهذا لا توجد وثيقة تتخلّف عن الشيفرة، لأن الوثيقة ليست نصًّا يُكتب بجانب الشيفرة بل عرض للملف الذي تُولَّد منه الشيفرة. وهذا يحلّ أقدم مشكلة في الوثائق: أنها تصدق يوم كُتبت.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-openapi-ci-p07",
+   "kicker": "السادسة",
+   "kicker_en": "The sixth",
+   "title": "اختبار العقد",
+   "title_en": "Contract testing",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "تولّد طلبات صحيحة وخاطئة من الأشكال",
+    "ترسلها إلى الخادم الحقيقي",
+    "وتفحص كل ردّ مقابل العقد"
+   ],
+   "narration": "المرحلة السادسة اختبار العقد: أداة تقرأ الأشكال وتولّد طلبات صحيحة وخاطئة، ترسلها إلى الخادم الحقيقي، ثم تفحص كل ردّ مقابل العقد. فإن خالف التنفيذ الملف، أشارت إلى الموضع. وهذه هي المرحلة التي تمسك التنفيذ لا الشكل: قد يكون الملف صحيحًا والكود لا يفعله، وهذا الاختبار يكشفه.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-openapi-ci-p08",
+   "kicker": "لماذا تصلح",
+   "kicker_en": "Why it works",
+   "title": "كل مرحلة تفشل بصوت عالٍ",
+   "title_en": "Each stage fails loudly",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الملف المخالف يسقط في الفحص",
+    "والمعالج المخالف يسقط في التصريف",
+    "والتنفيذ المخالف يسقط في اختبار العقد"
+   ],
+   "narration": "تصلح هذه المراحل كفحص في خط البناء لأن كل واحدة تفشل بصوت عالٍ: الملف المخالف للمواصفة يسقط في الفحص، والمعالج المخالف يسقط في التصريف، والتنفيذ المخالف يسقط في اختبار العقد. فلا يصل إلى الإنتاج تغيير لم يوافق عليه العقد. ولهذا تنشر المنصّات الكبيرة ملفها للعموم: ليقرأه أي عميل يريد التكامل معها، وليعرف به من يبني على واجهتها.",
+   "duration": 30,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-openapi-ci-p09",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "ست مراحل وملف واحد",
+   "title_en": "Six stages, one file",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الفحص والخادم الوهمي قبل التنفيذ",
+    "والتوليد يفرض الشكل على الطرفين",
+    "والوثيقة والاختبار يمنعان التخلّف"
+   ],
+   "narration": "ما يبقى أن قوة هذا الترتيب في أنه لا يترك مرحلة بلا فحص: الشكل يُفحص، والتنفيذ يُصرَّف، والسلوك يُختبر، والوثيقة تُرسم. وكل ذلك من ملف واحد، فإذا تغيّر شيء تغيّر كل شيء معه، وإذا نسي أحدهم تغييرًا أسقطه أحد الفحوص.",
+   "duration": 23,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-openapi-ci-p10",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "Webhooks: حين ينادي الخادم خادمك",
+   "title_en": "When the server calls yours",
+   "title_px": 56,
+   "byline": "الفيديو الثلاثون · الويب هوكس: حين ينادي الخادم خادمك",
+   "url": "/book/backend-first-principles/webhooks/index/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+   "narration": "ينتهي الفصل هنا. في الفصل التالي ينقلب الاتجاه: بدل أن تنادي خدمتك خدمة أخرى، تناديك هي، وكيف تتحقّق من أنها هي فعلًا.",
+   "duration": 16,
+   "reveal_at": "auto"
+  }
+ ]
+}

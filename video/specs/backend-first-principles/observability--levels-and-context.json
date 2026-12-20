@@ -1,0 +1,183 @@
+{
+ "id": "backend-first-principles/observability--levels-and-context",
+ "book": "backend-first-principles",
+ "title": "Levels, JSON and the context of each line (المستويات والسياق الذي يحمله كل سطر)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter eighteen · Observability (الفصل الثامن عشر)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/observability--levels-and-context.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-observability-levels-p01",
+   "eyebrow": "الفصل الثامن عشر · المراقبة",
+   "eyebrow_en": "Chapter eighteen · Observability",
+   "title": "المستويات والسياق",
+   "title_en": "Levels and context",
+   "title_px": 88,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "سطر يقول فشل الطلب لا يفيد. الفرق كله في السياق.",
+   "stats": [
+    {
+     "value": "5",
+     "label": "درجات"
+    },
+    {
+     "value": "1",
+     "label": "مستوى يُضبط بالإعداد"
+    },
+    {
+     "value": "6",
+     "label": "حقول تجعل السطر مفيدًا"
+    }
+   ],
+   "narration": "لكل سطر سجل درجة تقول كم هو مهمّ، والدرجات الشائعة خمس. والخطأ الشائع أن تُسجّل كل شيء بالدرجة نفسها، فتضيع الأهمية. ثم يأتي ما هو أهمّ من الدرجة: السياق الذي يحمله السطر، وهو ما يفصل بين سطر يقال مرة ولا يُقرأ، وسطر يقودك إلى السبب.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-observability-levels-p02",
+   "kicker": "الدرجات",
+   "kicker_en": "The levels",
+   "title": "من التفصيلي إلى الحرج",
+   "title_en": "From debug to critical",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "التفصيلي في التطوير وحده",
+    "والمعلوماتي للعمل العادي، والتحذيري لما يستحقّ",
+    "والخطأ لما فشل، والحرج لما يوقف التطبيق"
+   ],
+   "narration": "الدرجة الأدنى تفصيلية: تُكتب في التطوير فقط لأنك تريد أن ترى كل شيء، وتُغلق في الإنتاج لأنها تُغرق السجل فيما لا ينفع. ثم المعلوماتية لأحداث العمل العادية والعمليات الناجحة. ثم التحذيرية لحدث ليس نجاحًا وليس خطأً جللًا، كمن يحاول الدخول بكلمة مرور خاطئة. ثم الخطأ لما فشل فعلًا. وأخيرًا الحرجة لعطل يوقف التطبيق، وفيها يُسجَّل السطر ثم يتوقّف التطبيق أو يُعاد تشغيله.",
+   "duration": 33,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-observability-levels-p03",
+   "kicker": "القرار",
+   "kicker_en": "The decision",
+   "title": "المستوى قرار لا زينة",
+   "title_en": "A decision, not decoration",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "في الإنتاج تُظهر المعلوماتي وما فوقه",
+    "وفي التحقيق تنزل إلى التفصيلي في نطاق ضيّق",
+    "ويُضبط بالإعدادات لا بالشيفرة"
+   ],
+   "narration": "المستوى يحدّد ما سيُقرأ: في الإنتاج تُظهر المعلوماتي وما فوقه، وفي التحقيق تُنزل إلى التفصيلي في نطاق ضيّق. ولهذا يُضبط المستوى بالإعدادات لا بالشيفرة، فيتغيّر بحسب البيئة وبحسب الحاجة، ويبقى الكود نفسه. ومن يكتب المستوى ثابتًا في الشيفرة يضطرّ إلى نشر جديد كلما أراد أن يرى أكثر.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-observability-levels-p04",
+   "kicker": "السياق",
+   "kicker_en": "The context",
+   "title": "ما يجعل السطر مفيدًا",
+   "title_en": "What makes a line useful",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "اسم التطبيق والبيئة ورمز الخطأ",
+    "والوقت ومعرّف الطلب ومعرّف المستخدم",
+    "فيسأل السطر ويجيب بلا رجوع إلى مكان آخر"
+   ],
+   "narration": "سطر يقول فشل الطلب لا يفيد. وسطر يقول فشل الطلب بخطأ مصادقة، في خدمة المهام، على بيئة الإنتاج، بالرمز، قبل دقيقة، يفيد. الفرق أن الثاني يحمل سياقه: اسم التطبيق، والبيئة، ورمز الخطأ، والوقت، ومعرّف الطلب. وهذه الحقول ليست كثرة، بل هي ما يسمح لك أن تسأل السجل سؤالًا وتجد جوابه.",
+   "duration": 28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-observability-levels-p05",
+   "kicker": "الترابط",
+   "kicker_en": "The link",
+   "title": "من المقياس إلى السطر",
+   "title_en": "From the metric to the line",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "نسبة الأخطاء في المقاييس",
+    "تقودك إلى قائمة السجلات",
+    "فتفتح سطرًا فتجد السياق كله أمامك"
+   ],
+   "narration": "اللوحة التي يعرضها المؤلف تُظهر هذا الترابط عمليًّا: من نسبة الأخطاء في المقاييس تنتقل إلى قائمة السجلات، فتفتح سطرًا فتجد أمامك اسم التطبيق والبيئة والرمز وكل ما أُضيف إلى المعاملة. وهذا هو الفرق بين أدوات تجمع البيانات وأدوات تجعل التحقيق طريقًا معروفًا.",
+   "duration": 24,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-observability-levels-p06",
+   "kicker": "الاختبار",
+   "kicker_en": "The test",
+   "title": "اقرأ سطورك قبل أن تحتاجها",
+   "title_en": "Read them before you need them",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "افتح لوحة سجلاتك واسأل سؤالًا حقيقيًّا",
+    "كم طلبًا رُفض بسبب المصادقة في الساعة الأخيرة",
+    "وإن لم تجد الجواب فالسجل ناقص السياق"
+   ],
+   "narration": "الاختبار الحقيقي للسجلات ليس وقت الحريق، بل قبله: افتح لوحة سجلاتك واسأل سؤالًا حقيقيًّا، ككم طلبًا رُفض بسبب المصادقة في الساعة الأخيرة. إن لم تجد الجواب فسجلاتك ناقصة السياق، ووقت الحاجة سيكون الوقت الخطأ لاكتشاف ذلك. والسؤال الواحد يكشف نقصًا لا تكشفه قراءة ألف سطر بعينك.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-observability-levels-p07",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "درجة وسياق",
+   "title_en": "A level and a context",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الدرجة تقول كم يهمّ السطر",
+    "والسياق يقول عمّن يتكلّم",
+    "وكلاهما يُضبط من خارج الشيفرة"
+   ],
+   "narration": "ما يبقى أن السطر المفيد شيئان: درجة تقول كم يهمّ، وسياق يقول عمّن يتكلّم وفي أي طلب. والدرجة تُضبط من خارج الشيفرة لتصير قرارًا يمكن تغييره، والسياق يُبنى في الوسيط ليصل إلى كل سطر بعده بلا جهد.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-observability-levels-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "ما يحدث فعلًا حين تُوقف خادمك",
+   "title_en": "What really happens when you stop a server",
+   "title_px": 56,
+   "byline": "الفيديو التاسع عشر · الإيقاف اللطيف للخادم",
+   "url": "/book/backend-first-principles/graceful-shutdown/index/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+   "narration": "ينتهي الفصل هنا. في الفصل التالي ينتقل السؤال إلى لحظة الإيقاف: ما يحدث فعلًا حين تُطلب من الخادم أن يتوقّف، ولماذا لا يكفي أن يُقتل.",
+   "duration": 17,
+   "reveal_at": "auto"
+  }
+ ]
+}

@@ -1,0 +1,183 @@
+{
+ "id": "backend-first-principles/object-storage--presigned-uploads",
+ "book": "backend-first-principles",
+ "title": "Pre-signed URLs and direct uploads (الرفع المباشر برابط موقّع)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter twenty-four · Object storage (الفصل الرابع والعشرون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/object-storage--presigned-uploads.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-object-storage-presign-p01",
+   "eyebrow": "الفصل الرابع والعشرون · تخزين الكائنات",
+   "eyebrow_en": "Chapter twenty-four · Object storage",
+   "title": "الرفع المباشر برابط موقّع",
+   "title_en": "Direct upload, signed link",
+   "title_px": 84,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "الخادم يوقّع، والمتصفّح يرفع، والبايتات لا تمرّ بك.",
+   "stats": [
+    {
+     "value": "2",
+     "label": "مرّتان في الطريق الأولى"
+    },
+    {
+     "value": "5",
+     "label": "دقائق صلاحية الرابط"
+    },
+    {
+     "value": "0",
+     "label": "اعتماد يخرج من الخادم"
+    }
+   ],
+   "narration": "الطريقة الأولى التي يكتبها الناس: يرفع المتصفّح الملف إلى خادمك، وخادمك يرفعه إلى التخزين. وهي تعني أن الملف يمرّ في ذاكرة خادمك مرّتين، وأن خيطًا ينشغل بمئة ميغابايت حتى تنتهي. وهذا الدرس عن الطريق الذي يستبدلها.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-object-storage-presign-p02",
+   "kicker": "المشكلة",
+   "kicker_en": "The problem",
+   "title": "كل بايت يمرّ بك",
+   "title_en": "Every byte through you",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الملف في ذاكرة خادمك مرّتين",
+    "وكل رفع بطيء يشغل عاملًا",
+    "وسقف الحجم يصير سقف خادمك"
+   ],
+   "narration": "تحسين الطريق الأولى بالبثّ يخفّف الذاكرة، لكنه يُبقي المشكلة الكبرى: كل بايت يمرّ عبر خادمك، وكل رفع بطيء يشغل عاملًا، وسقف حجم الرفع يصير سقفًا لخادمك. فتصير سرعة رفع الملفات عند مستخدميك محدودة بسرعة خادمك أنت، لا بسرعة الشبكة بينهم وبين التخزين.",
+   "duration": 24,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-object-storage-presign-p03",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "تأكّد، وحدّد، ووقّع",
+   "title_en": "Verify, name, sign",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الخادم يتأكّد من المستخدم",
+    "ويحدّد المفتاح مسبقًا لا العميل",
+    "ويوقّع رابطًا صالحًا لمدّة قصيرة"
+   ],
+   "narration": "الحلّ أن يفعل الخادم شيئًا واحدًا: يتأكّد من المستخدم، ويحدّد المفتاح مسبقًا، ثم يوقّع رابطًا صالحًا لمدّة قصيرة. المتصفّح يرفع إلى التخزين مباشرة بذلك الرابط، وخادمك لا يرى بايتات الملف. وبهذا لا تحتاج إلى ذاكرة ولا إلى عامل ينتظر انتهاء رفع، وتتحوّل السرعة إلى سرعة الشبكة بين المستخدم والتخزين.",
+   "duration": 27,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-object-storage-presign-p04",
+   "kicker": "الحدود",
+   "kicker_en": "The limits",
+   "title": "ليس تصريحًا مفتوحًا",
+   "title_en": "Not an open permission",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "التوقيع يحدّد العملية والمفتاح والمدّة",
+    "ولا يخرج أي اعتماد إلى المتصفّح",
+    "والرابط ينتهي بانتهاء مدّته"
+   ],
+   "narration": "الرابط الموقّع ليس تصريحًا مفتوحًا: التوقيع يحدّد العملية، وهي رفع واحد، ويحدّد المفتاح، ويحدّد المدّة كخمس دقائق. ولا يخرج أي اعتماد من الخادم إلى المتصفّح، فالرابط ليس مفتاحًا دائمًا يُسرق ويُستعمل بعد سنة، بل إذن مؤقّت لعملية واحدة على مفتاح واحد.",
+   "duration": 24,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-object-storage-presign-p05",
+   "kicker": "الشروط",
+   "kicker_en": "The conditions",
+   "title": "الشروط داخل التوقيع نفسه",
+   "title_en": "Conditions inside the signature",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "نطاق حجم مسموح",
+    "ونوع محتوى مسموح",
+    "وبادئة مفتاح تخصّ هذا المستخدم وحده"
+   ],
+   "narration": "السؤال الذي يبدو خطيرًا: ما يمنع المستخدم من رفع ملف بحجم خمسمئة ميغابايت إلى الرابط الموقّع؟ الجواب أن الشروط تُثبَّت في التوقيع نفسه: نطاق حجم، ونوع محتوى مسموح، وبادئة مفتاح تخصّ هذا المستخدم وحده. فإن خالف الملف شرطًا رفض التخزين الرفع قبل أن يُخزَّن بايت واحد، ولم يصل إلى خادمك شيء.",
+   "duration": 28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-object-storage-presign-p06",
+   "kicker": "التفاصيل",
+   "kicker_en": "The details",
+   "title": "ما يُنسى في التشغيل",
+   "title_en": "What gets forgotten",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "أن يسمح التخزين بالطلبات من نطاق متصفّحك",
+    "وأن يُسجَّل نيّة الرفع قبل بدئه",
+    "ثم يُؤكَّد بعد انتهائه"
+   ],
+   "narration": "بعد ذلك تفاصيل تشغيلية: أن يسمح التخزين بالطلبات من نطاق متصفّحك، وأن يكون اسم الملف ومفتاحه محدّدين سلفًا لا يختارهما العميل، وأن يُسجَّل في قاعدة البيانات نيّة الرفع قبل بدئه ثم يُؤكَّد بعد انتهائه، لأن الرفع قد ينقطع في منتصفه فتبقى في قاعدتك صفوف تنوي رفعًا لم يكتمل.",
+   "duration": 27,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-object-storage-presign-p07",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "وقّع بدل أن تحمل",
+   "title_en": "Sign instead of carry",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الخادم يقرّر ويوقّع ولا ينقل بايتًا",
+    "والشروط تُثبَّت في التوقيع",
+    "والمدّة القصيرة تحدّ ما يمكن أن يُساء استعماله"
+   ],
+   "narration": "ما يبقى أن الخادم في هذا التصميم يقرّر ويوقّع ولا ينقل: فهو الذي يعرف من المستخدم، وأين يُكتب الملف، وبأي حجم ونوع. والشروط داخل التوقيع هي ما يجعله إذنًا محدودًا لا بابًا مفتوحًا، وقِصر المدّة يحدّ ما يمكن أن يُساء استعماله.",
+   "duration": 24,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-object-storage-presign-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الرفع متعدد الأجزاء: لماذا لا يكفي PUT واحد",
+   "title_en": "Multipart uploads: why one PUT is not enough",
+   "title_px": 56,
+   "byline": "الفيديو الخامس والعشرون · تخزين الكائنات: ما تحتاج معرفته، الجزء الثاني",
+   "url": "/book/backend-first-principles/object-storage-part-2/index/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+   "narration": "ينتهي هذا الفصل هنا. في الجزء الثاني يبدأ السؤال من الرفع الكبير: لماذا لا يكفي رفع واحد، وكيف يُقسَّم الملف إلى أجزاء.",
+   "duration": 16,
+   "reveal_at": "auto"
+  }
+ ]
+}

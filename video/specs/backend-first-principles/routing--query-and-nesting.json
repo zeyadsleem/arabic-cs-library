@@ -1,0 +1,202 @@
+{
+ "id": "backend-first-principles/routing--query-and-nesting",
+ "book": "backend-first-principles",
+ "title": "Query parameters and nested routes (معاملات الاستعلام والمسارات المتداخلة)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter six · Routing (الفصل السادس)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/routing--query-and-nesting.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-routing-query-p01",
+   "eyebrow": "الفصل السادس · التوجيه",
+   "eyebrow_en": "Chapter six · Routing",
+   "title": "معاملات الاستعلام والمسارات المتداخلة",
+   "title_en": "Query and nested routes",
+   "title_px": 84,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "الجلب بلا جسم، فكيف يرسل قيمة؟",
+   "stats": [
+    {
+     "value": "2",
+     "label": "طريقتان لتمرير قيمة"
+    },
+    {
+     "value": "3",
+     "label": "معاملات في كل صفحة"
+    },
+    {
+     "value": "1",
+     "label": "عُرف للتداخل"
+    }
+   ],
+   "narration": "في طلبات الإنشاء والتحديث جسم نحمله، فنرسل فيه ما نريد من القيم. أما الجلب فلا جسم له، ومع ذلك نريد أن نرسل إليه قيمة: المستخدم كتب كلمة في حقل البحث، فكيف تصل إلى الخادم؟ وهذا الدرس في الطريقين: معامل المسار ومعامل الاستعلام.",
+   "duration": 24,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-routing-query-p02",
+   "kicker": "لماذا لا المسار",
+   "kicker_en": "Why not the path",
+   "title": "قيمة البحث ليست جزءًا من المورد",
+   "title_en": "The search value is not the resource",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "قيمة البحث ليست جزءًا من المورد",
+    "ولو حُملت في المسار لاختلطت بالموارد",
+    "والمسار يعبّر عن هوية الشيء لا عن تصفية"
+   ],
+   "narration": "يمكن تقنيًّا وضع القيمة في المسار، فيصير عنوان البحث كأنه مورد باسم القيمة. لكن هذا يصعّب الصيانة ويهدم غرض الواجهات التي تعبّر عن الموارد، لأن معامل المسار يحمل معنى الجزء من المورد لا مجرّد قيمة يمرّرها العميل. والقيمة التي تتغيّر مع كل كلمة يكتبها مستخدم لا تستحق أن تصير جزءًا من هوية المورد.",
+   "duration": 29,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-routing-query-p03",
+   "kicker": "البديل",
+   "kicker_en": "The alternative",
+   "title": "أزواج مفتاح وقيمة بعد علامة الاستفهام",
+   "title_en": "Key and value after a question mark",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "تُرسل بعد علامة الاستفهام",
+    "وتُستعمل عادة مع الجلب",
+    "لأنه الوسيلة المتاحة لإرسال معطيات عن الطلب"
+   ],
+   "narration": "فجاءت معاملات الاستعلام: أزواج مفتاح وقيمة تُرسل بعد علامة الاستفهام، وتُستعمل عادة مع الجلب لأنها الوسيلة المتاحة لإرسال معطيات عن الطلب. وهي لا تُغيّر المورد الذي تطلبه، بل تصف كيف تريده: أي صفحة منه، وأي جزء، وبأي ترتيب.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-routing-query-p04",
+   "kicker": "الترقيم",
+   "kicker_en": "Paging",
+   "title": "الخادم يعيد صفحة ويخبر بالباقي",
+   "title_en": "One page, and the count",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "ردّ فيه مصفوفة ومعها العدد الكلي",
+    "والصفحة الحالية وعدد الصفحات",
+    "فيطلب العميل ما بعدها بمعاملين"
+   ],
+   "narration": "من أهم استعمالاتها الترقيم. يتلقّى الخادم طلب قائمة فيعيد كائنًا فيه مصفوفة العناصر، ومعه معطيات عن الاستجابة: العدد الكلي، والصفحة الحالية، وعدد الصفحات. ثم يجزّئ الخادم البيانات ويرسل قطعة منها، ولتكن عشرين عنصرًا، ويخبر العميل أن المجموع مئة وأن الصفحة الحالية الأولى وأن الصفحات خمس. فيعرف العميل كيف يطلب ما بعدها، ولم يكن عليه أن يرسل شيئًا في الطلب الأول لأن للخادم قيمًا افتراضية.",
+   "duration": 33,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-routing-query-p05",
+   "kicker": "التصفية",
+   "kicker_en": "Filtering",
+   "title": "معيار يختاره المستخدم",
+   "title_en": "A filter the user picks",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "وبها تُرسل التصفية بمعيار",
+    "والترتيب تصاعديًّا أو تنازليًّا",
+    "وحدود الحجم تُضبط في الخادم لا في الطلب"
+   ],
+   "narration": "بهذه الطريقة تُرسل أيضًا معاملات التصفية بمعيار يختاره المستخدم، والترتيب تصاعديًّا أو تنازليًّا. والقاعدة العملية أن تُضبط حدود الحجم في الخادم: حدّ أقصى للصفحة، وحدّ أقصى للنتائج، وإلا استطاع عميل أن يطلب مليون صفّ في طلب واحد وأن يسقط الخادم بطلب مشروع الشكل.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-routing-query-p06",
+   "kicker": "التداخل",
+   "kicker_en": "Nesting",
+   "title": "مستويات لكل منها معنى",
+   "title_en": "Levels, each with meaning",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "مستخدم ثم منشوراته ثم منشور واحد",
+    "ولكل مستوى معالجه الخاص",
+    "فهو عُرف لا نوع من التوجيه"
+   ],
+   "narration": "التداخل ليس نوعًا من التوجيه، بل عُرف تجده في كل مكان، لأن التعبير الدلالي يحتاج إلى تداخل الموارد. فالمسار قد يكون: مجموعة المستخدمين، ثم معرّف مستخدم، ثم منشوراته، ثم معرّف منشور. ومعناه: بيانات المستخدم ذي المعرّف المعطى، وما نريد منها منشوراته، وليس كل منشوراته بل المنشور المطلوب. ولكل مستوى معالجه الخاص.",
+   "duration": 28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-routing-query-p07",
+   "kicker": "المطابقة",
+   "kicker_en": "Matching",
+   "title": "طريقة ومسار",
+   "title_en": "Method and path",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الخادم يطابق الطريقة والمسار",
+    "ويقابل كل صيغة بمعالج يعيد معنى",
+    "فتصير المستويات معاني لا مجرد أطوال"
+   ],
+   "narration": "فالخادم يطابق الطريقة والمسار، ويقابل كل صيغة بمعالج مختلف يعيد معنى مختلفًا. ولهذا يسمّى هذا التداخل: مستويات من المعلومات، كل مستوى يعبّر عن معنى ويعيد استجابة مختلفة. وهو مريح ومنتشر في كل واجهة تتجاوز البساطة المتوسطة، لأنه يجعل الشكل نفسه يشرح العلاقة بين الأشياء.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-routing-query-p08",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "أين تمرّر القيمة",
+   "title_en": "Where the value rides",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "المسار لهوية المورد",
+    "والاستعلام لمعطيات عن الطلب",
+    "والتداخل يعبّر عن علاقة لا عن طول"
+   ],
+   "narration": "ما يبقى أن المسار يحمل هوية المورد والاستعلام يحمل معطيات عن الطلب، وأن الخلط بينهما يجعل العناوين تُقرأ خطأً. وأن التداخل عُرف يعبّر عن علاقة بين موردين، لا مجرّد تعميق في المسار.",
+   "duration": 20,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-routing-query-p09",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "نسخ المسار والتخلّص التدريجي، والمسار الجامع",
+   "title_en": "Route versioning and deprecation",
+   "title_px": 56,
+   "byline": "القسم التالي · نسخ المسار والتخلّص التدريجي، والمسار الجامع",
+   "url": "/book/backend-first-principles/routing/versioning/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي يأتي ما يحدث حين يتغيّر شكل الاستجابة: كيف تُنسخ المسارات، وكيف تُخرج نسخة من الخدمة تدريجيًّا، ومن يستقبل الطلب الذي لا معالج له.",
+   "duration": 17,
+   "reveal_at": "auto"
+  }
+ ]
+}

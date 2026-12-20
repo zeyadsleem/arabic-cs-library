@@ -1,0 +1,164 @@
+{
+ "id": "backend-first-principles/object-storage-part-2--cost-and-recap",
+ "book": "backend-first-principles",
+ "title": "Cost, durability and the recap (الكلفة وخلاصة الجزء الثاني)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter twenty-five · Object storage, part two (الفصل الخامس والعشرون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/object-storage-part-2--cost-and-recap.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-object-storage-recap-p01",
+   "eyebrow": "الفصل الخامس والعشرون · تخزين الكائنات، الجزء الثاني",
+   "eyebrow_en": "Chapter twenty-five · Object storage, part two",
+   "title": "الكلفة وخلاصة الجزء الثاني",
+   "title_en": "Cost and the recap",
+   "title_px": 84,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "حدٌّ واحد يقرّر التصميم كله، وفقرة فاتورة تفاجئ الناس.",
+   "stats": [
+    {
+     "value": "5",
+     "label": "جيجابايت للرفع الواحد"
+    },
+    {
+     "value": "3",
+     "label": "بنود في الفاتورة"
+    },
+    {
+     "value": "1",
+     "label": "عمل دوري بقي"
+    }
+   ],
+   "narration": "هذا الدرس يجمع ما بُني في الجزء الثاني ويضع أمامه رقمين: حدّ حجم الرفع الواحد، وفقرة الفاتورة التي تفاجئ الناس. ومن هذين الرقمين تُفهم كل الحلول التي مرّت: الرفع المتعدّد الأجزاء، وطلب الأجزاء، وعدم تمرير التنزيل عبر خادمك.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-object-storage-recap-p02",
+   "kicker": "الحدّ",
+   "kicker_en": "The limit",
+   "title": "الرفع الواحد يقف عند خمسة",
+   "title_en": "One upload stops at five",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "ملف بستّة جيجابايت لا يُرفع برفع واحد",
+    "والحدّ قيد في التصميم لا إعداد",
+    "ومنه جاءت الحلول الثلاثة"
+   ],
+   "narration": "الرفع الواحد يتوقّف عند حدّ أقصى للحجم: ملف بحجم ستّة جيجابايت لا يُرفع برفع واحد، لأن الرفع الواحد يقف عند خمسة. وهذا الحدّ ليس تفصيلًا تقنيًّا يُتجاوَز بالإعدادات، بل قيد في تصميم البروتوكول. ومنه جاءت الحلول الثلاثة التي بُنيت في هذا الجزء: الرفع المتعدّد الأجزاء للملفات الكبيرة، وطلب الأجزاء للتنزيل، وعدم تمرير التنزيل عبر خادمك.",
+   "duration": 30,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-object-storage-recap-p03",
+   "kicker": "الفاتورة",
+   "kicker_en": "The bill",
+   "title": "ثلاثة بنود لا واحد",
+   "title_en": "Three lines, not one",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "ما تخزّنه، وما تنزّله، وعدد العمليات",
+    "والتنزيل هو الذي يفاجئ الناس",
+    "فمرور التنزيل بك يضاعف الكلفة"
+   ],
+   "narration": "الفاتورة في تخزين الكائنات ثلاثة بنود: ما تخزّنه، وما تنزّله، وعدد العمليات. والبند الذي يفاجئ الناس هو التنزيل: كل بايت يخرج من الحاوية يُحسب، فمرور التنزيل عبر خادمك يضاعف الكلفة ويضيف زمنًا. ومن هنا جاءت النصيحة المتكرّرة في الفيديو: لا تمرّر التنزيل عبر خادمك، ودع المتصفّح يذهب إلى الحافّة أو إلى التخزين مباشرة، وخادمك يوقّع فقط.",
+   "duration": 30,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-object-storage-recap-p04",
+   "kicker": "ما بُني",
+   "kicker_en": "What was built",
+   "title": "الأساس ثم دورة الحياة",
+   "title_en": "The base, then the lifecycle",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الجزء الأول: لماذا يخرج الملف من الخادم",
+    "وأنواع التخزين والمفاتيح والمتانة والكتابة المشروطة",
+    "والثاني: الرفع المتعدّد والتنزيل والأجزاء"
+   ],
+   "narration": "الجزء الأول أعطى الأساس: لماذا يخرج الملف من الخادم، وأنواع التخزين، والمفاتيح، والمتانة، والكتابة المشروطة، والرفع الموقّع. وهذا الجزء أضاف دورة الحياة الكاملة: معرّف الرفع وحالة الصفّ، والرفع المتعدّد من المتصفّح، والتنزيل عبر الحافّة، والأجزاء والبثّ.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-object-storage-recap-p05",
+   "kicker": "ما بقي",
+   "kicker_en": "What is left",
+   "title": "التنظيف عمل دوري",
+   "title_en": "Cleanup is a job",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "أجزاء متروكة وصفوف معلّقة قديمة",
+    "لا يحذفها أحد تلقائيًا",
+    "وهي الفرق بين فاتورة تحت السيطرة وأخرى تنمو"
+   ],
+   "narration": "بقي سؤال واحد لم يُحلّ في هذه الجلسة، وهي التنظيف: من يحذف الأجزاء المتروكة والصفوف المعلّقة القديمة. وهي عمل دوري بسيط، لكنه الفرق بين فاتورة تحت السيطرة وفاتورة تنمو بلا سبب. وكل رفع ينقطع في منتصفه يترك أثرًا لا يراه أحد، حتى يظهر في الفاتورة أو في قائمة الملفات.",
+   "duration": 27,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-object-storage-recap-p06",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "ثلاثة أرقام تحكم التصميم",
+   "title_en": "Three numbers",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "حدّ الرفع الواحد",
+    "وثلاثة بنود في الفاتورة",
+    "وأثر كل رفع ينقطع"
+   ],
+   "narration": "ما يبقى أن ثلاثة أرقام تحكم هذا التصميم: حدّ حجم الرفع الواحد، وبنود الفاتورة الثلاثة وأثقلها التنزيل، وأثر كل رفع ينقطع في منتصفه. ومن ضبط الثلاثة معًا بنى نظامًا يعمل ويكلّف ما يتوقّعه، لا ما يفاجئه آخر الشهر.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-object-storage-recap-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التحديث في الوقت الحقيقي: لماذا لا يكفي السؤال المتكرّر",
+   "title_en": "Polling, then long polling",
+   "title_px": 56,
+   "byline": "الفيديو السادس والعشرون · الخلفية في الزمن الحقيقي",
+   "url": "/book/backend-first-principles/real-time/index/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+   "narration": "ينتهي هذا الفصل هنا. في الفصل التالي ينتقل السؤال إلى الزمن: لماذا لا يكفي أن يسأل المتصفّح كل ثانية، وما الذي يفعله الخادم بدل أن يُسأل.",
+   "duration": 17,
+   "reveal_at": "auto"
+  }
+ ]
+}

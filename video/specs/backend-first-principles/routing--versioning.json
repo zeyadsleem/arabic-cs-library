@@ -1,0 +1,183 @@
+{
+ "id": "backend-first-principles/routing--versioning",
+ "book": "backend-first-principles",
+ "title": "Route versioning and deprecation (نسخ المسار والتخلّص التدريجي، والمسار الجامع)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter six · Routing (الفصل السادس)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/routing--versioning.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-routing-versions-p01",
+   "eyebrow": "الفصل السادس · التوجيه",
+   "eyebrow_en": "Chapter six · Routing",
+   "title": "نسخ المسار والتخلّص التدريجي",
+   "title_en": "Versioning and deprecation",
+   "title_px": 84,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "حقل واحد يتغيّر اسمه، ومساران يتعايشان.",
+   "stats": [
+    {
+     "value": "2",
+     "label": "نسختان"
+    },
+    {
+     "value": "1",
+     "label": "حقل كاسر"
+    },
+    {
+     "value": "1",
+     "label": "مسار جامع"
+    }
+   ],
+   "narration": "يعرض المؤلف طلبين متشابهين، الفرق الوحيد بينهما كلمة في المسار: نسخة أولى ونسخة ثانية. في الردّ الأول تأتي المصفوفة بكائنات فيها اسم حقل، وفي الثاني تغيّر ذلك الاسم. تغيّر اسم حقل واحد، وهذا تغيير كاسر لمن يعتمد على الاسم القديم. وهذا الدرس في كيف يتعايش الشكلان.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-routing-versions-p02",
+   "kicker": "السبب",
+   "kicker_en": "The cause",
+   "title": "تطبيق ويب ثم تطبيق هاتف",
+   "title_en": "A web app, then a phone app",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "كنت تخدم تطبيق ويب",
+    "ثم صار عندك تطبيق هاتف",
+    "فاحتجت أن تغيّر شكل الاستجابة"
+   ],
+   "narration": "السبب الذي يذكره المؤلف عملي: كنت تخدم تطبيق ويب، ثم صار عندك تطبيق هاتف، فاحتجت أن تغيّر شكل الاستجابة. وأمامك طريقان: تغيير المسار كله إلى مسار جديد، أو إضافة نسخة إلى جانبه. والفرق بين الطريقين ليس في الشكل فقط، بل في من يدفع ثمن الانتقال: عميلك أم أنت.",
+   "duration": 27,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-routing-versions-p03",
+   "kicker": "النسخ",
+   "kicker_en": "Versioning",
+   "title": "نسخة في المسار",
+   "title_en": "A version in the path",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "المسار نفسه ببادئة نسخة",
+    "فالنسخة الأولى تبقى كما هي",
+    "والثانية تُضاف إلى جانبها"
+   ],
+   "narration": "النسخ أفضل لأنه يعبّر عن النيّة بوضوح: هذه استجابة النسخة الأولى، وهذه استجابة النسخة الثانية، ولأنك لا تحتاج إلى تغيير المسار كله. فالمورد نفسه والنسخة صفة على الطريق إليه، ومن يقرأ العنوان يعرف أي شكل ينتظر قبل أن ينادي.",
+   "duration": 23,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-routing-versions-p04",
+   "kicker": "النافذة",
+   "kicker_en": "The window",
+   "title": "إشعار ثم مهلة ثم إزالة",
+   "title_en": "Notify, wait, remove",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "إشعار لمهندسي الواجهة بأن الأولى ستُهمل",
+    "ووقت يهاجرون فيه إلى الجديدة",
+    "ثم تُزال الأولى ويأخذ مكانها اسم الثانية"
+   ],
+   "narration": "مع النسخ يمكن أن تُخرج النسخة الأولى من الخدمة تدريجيًا: تُرسل إشعارًا إلى مهندسي الواجهة بأن النسخة الأولى ستُهمل بعد إصدار الثانية، فيكون لهم وقت يهاجرون فيه إلى الصيغة الجديدة، ثم تُزال الأولى ويأخذ مكانها اسم النسخة الثانية. فالنتيجة أن عندك طريقًا مستقرًّا لإضافة بنية جديدة، ومعك نافذة يهاجر فيها العملاء.",
+   "duration": 28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-routing-versions-p05",
+   "kicker": "الجامع",
+   "kicker_en": "The catch-all",
+   "title": "ما لا معالج له",
+   "title_en": "What has no handler",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "بعد كل المطابقات يبقى مسار أخير",
+    "يُسجَّل على النجمة فيستقبل كل ما لم يُطابَق",
+    "فيردّ رسالة مفهومة لا ردًّا فارغًا"
+   ],
+   "narration": "في نهاية الدرس يعرض المؤلف مسارًا لا يخدمه الخادم، مثل نسخة ثالثة لم تُبنَ. ماذا يفعل الخادم حين لا يجد معالجًا؟ بعد أن يمرّ الطلب على كل مطابقات المسارات والطرق، يبقى مسار جامع في نهايته يُسجَّل على النجمة، فأي طلب لم يجد معالجه يصل إليه، فيردّ رسالة مفهومة للعميل بأن المسار المطلوب غير موجود، بدل أن يبقى الردّ فارغًا.",
+   "duration": 31,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-routing-versions-p06",
+   "kicker": "الغرض",
+   "kicker_en": "The purpose",
+   "title": "أن يفهم العميل",
+   "title_en": "So the client understands",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "رسالة تقول ما جرى",
+    "لا ردّ فارغ يُخمّنه من ينادي",
+    "وهذا آخر ما يُغلق في التوجيه"
+   ],
+   "narration": "غرض المسار الجامع أن يفهم العميل ما جرى لا أن يخمّنه: رسالة تقول إن المسار غير موجود، بدل ردّ فارغ يجعل العميل يظنّ أن الخادم أخفق. وبهذا يكون الفصل قد غطّى ما يلزم معرفته في التوجيه قبل الدخول في الشيفرة: معاملات المسار، ومعاملات الاستعلام، والتداخل، والنسخ، والمسار الجامع.",
+   "duration": 27,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-routing-versions-p07",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "تغيير بلا كسر",
+   "title_en": "A change without breaking",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "النسخة صفة على المسار لا مسار جديد كله",
+    "والنافذة هي ما يجعل الإزالة آمنة",
+    "والمسار الجامع يجعل الغياب مفهومًا"
+   ],
+   "narration": "ما يبقى أن النسخ طريقة لتغيير الشكل بلا كسر من يعتمد عليه: النسخة تُكتب في المسار، والنافذة تمنح العملاء وقتًا، والمسار الجامع يجعل الطلب الذي لا معالج له مفهومًا لا صامتًا.",
+   "duration": 20,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-routing-versions-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التسلسل وإعادة التسلسل: كيف يفهم الطرفان البيانات",
+   "title_en": "Serialization is the shared format both sides speak",
+   "title_px": 56,
+   "byline": "الفيديو السابع · التسلسل وإعادة التسلسل",
+   "url": "/book/backend-first-principles/serialization/index/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+   "narration": "ينتهي الفصل هنا. في الفصل التالي ينتقل السؤال من الطريق إلى المحتوى: كيف يتّفق الطرفان على صيغة يفهمها كلٌّ منهما.",
+   "duration": 15,
+   "reveal_at": "auto"
+  }
+ ]
+}

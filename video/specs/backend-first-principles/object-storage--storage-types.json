@@ -1,0 +1,164 @@
+{
+ "id": "backend-first-principles/object-storage--storage-types",
+ "book": "backend-first-principles",
+ "title": "Block, file and object storage (ثلاثة أنواع من التخزين)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter twenty-four · Object storage (الفصل الرابع والعشرون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/object-storage--storage-types.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-object-storage-types-p01",
+   "eyebrow": "الفصل الرابع والعشرون · تخزين الكائنات",
+   "eyebrow_en": "Chapter twenty-four · Object storage",
+   "title": "ثلاثة أنواع من التخزين",
+   "title_en": "Three kinds of storage",
+   "title_px": 88,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "كتلة، وشجرة، ومفتاح. ولكل واحد ثمنه.",
+   "stats": [
+    {
+     "value": "3",
+     "label": "أنواع"
+    },
+    {
+     "value": "2",
+     "label": "عملية تكتب الملف نفسه"
+    },
+    {
+     "value": "0",
+     "label": "قفل في تخزين الكائنات"
+    }
+   ],
+   "narration": "قبل أن نتكلّم عن تخزين الكائنات، لا بدّ من معرفة ما يختلف عنه. فالتخزين ثلاث صور: كتلة تعطيك مصفوفة ثابتة، ونظام ملفات يبني فوقها شجرة وأقفالًا، وتخزين كائنات يتخلّى عن الاثنين. وهذا الدرس عن الثمن الذي يدفعه كل نوع مقابل ما يعطيه.",
+   "duration": 24,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-object-storage-types-p02",
+   "kicker": "الكتلة",
+   "kicker_en": "The block",
+   "title": "واجهة بدائية بقصد",
+   "title_en": "Primitive on purpose",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "مصفوفة كتل ذات حجم ثابت",
+    "وأنت تبني فوقها ما تشاء",
+    "والزمن هنا الأقل: أجزاء من الملّي ثانية"
+   ],
+   "narration": "أبسط صورة للتخزين أن تعطيك المنصّة مصفوفة من الكتل ذات حجم ثابت، وأنت تبني عليها ما تشاء. هذه هي الكتلة كما يراها نظام التشغيل، ومنها تُبنى أنظمة الملفات الشائعة. والواجهة هنا بدائية بقصد: قراءة كتلة وكتابة كتلة، وكل ما فوقها من مجلّدات وأذونات وأقفال تبنيه أنت أو يبنيه نظام الملفات. ولذلك يكون الزمن هنا الأقل.",
+   "duration": 30,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-object-storage-types-p03",
+   "kicker": "نظام الملفات",
+   "kicker_en": "The file system",
+   "title": "شجرة وأقفال",
+   "title_en": "A tree and locks",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "مجلّدات وملفات وأسماء وأذونات",
+    "وعمليتان تكتبان الملف نفسه تحتاجان اتفاقًا",
+    "والقفل هو ما يصعّب التوسّع الأفقي"
+   ],
+   "narration": "فوق الكتل يأتي نظام الملفات، فيمنحك الشجرة المألوفة: مجلّدات وملفات وأسماء وأذونات. وهو الذي يعطيك الأقفال: عمليتان تكتبان الملف نفسه تحتاجان إلى اتفاق، وإلا تداخلت الكتابتان. والقفل نفسه هو ما يصعب توسيعه أفقيًّا: الأقفال تحتاج مكانًا واحدًا يعرف من يملكها، فتخزين الملفات المشترك بين عشرات النسخ يبقى نقطة تنسيق.",
+   "duration": 27,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-object-storage-types-p04",
+   "kicker": "الكائنات",
+   "kicker_en": "Objects",
+   "title": "مفتاح وبايتات",
+   "title_en": "A key and bytes",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "تخزين مسطّح بلا شجرة ولا أقفال",
+    "وعمليات عبر الشبكة: ضع واجلب واحذف",
+    "والكائن يُكتب كاملًا أو يُستبدل كاملًا"
+   ],
+   "narration": "النوع الثالث يتخلّى عن الشجرة والأقفال معًا: تخزين مسطّح، فيه مفتاح يُشير إلى بايتات، وعمليات عبر الشبكة: ضع، واجلب، واحذف. وما يخسره في الواجهة يربحه في التوسّع: أي نسخة من أي مكان تستطيع أن تخدم أي طلب، بلا تنسيق ولا قفل. والثمن أن التعديل الجزئي غير موجود، والزمن أعلى من القرص المحلّي.",
+   "duration": 28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-object-storage-types-p05",
+   "kicker": "الاختيار",
+   "kicker_en": "The choice",
+   "title": "لكل شيء مكانه",
+   "title_en": "Each thing its place",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "القرص المحلّي لما هو مؤقّت ويُعاد بناؤه",
+    "ونظام الملفات لما يحتاج شجرة وأقفالًا وسرعة",
+    "والكائنات لما يبقى ويُشارَك ويُنزَّل"
+   ],
+   "narration": "القاعدة العملية: القرص المحلّي لما هو مؤقّت ويُعاد بناؤه، ونظام الملفات لما يحتاج شجرة وأقفالًا وسرعة عالية، وتخزين الكائنات لكل ما يجب أن يبقى ويُشارَك ويُنزَّل عبر الشبكة: صور، وفيديوهات، ونسخ احتياطية، وملفات المستخدمين. والخطأ الشائع أن يُستعمل أحدها مكان الآخر لأن الواجهة مألوفة، لا لأن الثمن مقبول.",
+   "duration": 27,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-object-storage-types-p06",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "ما تدفعه مقابل ما تأخذه",
+   "title_en": "What you pay for what you get",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الكتلة أسرع وأبسط وواجهتها أدنى",
+    "والشجرة تعطيك أسماء وأقفالًا",
+    "والمفتاح يعطيك توسّعًا بلا تنسيق"
+   ],
+   "narration": "ما يبقى أن الأنواع الثلاثة ليست بدائل بل طبقات: الكتلة أساس، والشجرة تنظيم فوقه، والكائن نوع مستقل يعطي التوسّع مقابل التخلّي عن الأقفال والتعديل الجزئي. ومن عرف ما يدفعه في كل نوع اختار بلا تردّد.",
+   "duration": 21,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-object-storage-types-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مفاتيح لا مجلدات",
+   "title_en": "Keys, prefixes and a flat namespace",
+   "title_px": 56,
+   "byline": "القسم التالي · مفاتيح لا مجلدات",
+   "url": "/book/backend-first-principles/object-storage/keys-and-prefixes/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي نرى كيف يعمل هذا التخزين المسطّح عمليًّا: المفتاح والبادئة، ولماذا تبدو المجلدات موجودة وهي ليست كذلك.",
+   "duration": 14,
+   "reveal_at": "auto"
+  }
+ ]
+}

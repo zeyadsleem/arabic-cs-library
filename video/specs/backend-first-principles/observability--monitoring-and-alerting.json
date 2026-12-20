@@ -1,0 +1,202 @@
+{
+ "id": "backend-first-principles/observability--monitoring-and-alerting",
+ "book": "backend-first-principles",
+ "title": "Dashboards, alerts and what deserves a page (لوحات المراقبة والتنبيهات وما يستحقّ أن يوقظ أحدًا)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter eighteen · Observability (الفصل الثامن عشر)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/observability--monitoring-and-alerting.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-observability-monitor-p01",
+   "eyebrow": "الفصل الثامن عشر · المراقبة",
+   "eyebrow_en": "Chapter eighteen · Observability",
+   "title": "لوحات المراقبة والتنبيهات",
+   "title_en": "Dashboards and alerts",
+   "title_px": 88,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "أصعب قرار في التنبيه: ما لا يستحقّ أن يوقظ أحدًا.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "تعريف واحد للفشل"
+    },
+    {
+     "value": "4",
+     "label": "خطوات من التنبيه إلى السبب"
+    },
+    {
+     "value": "0",
+     "label": "تنبيه بلا سياق"
+    }
+   ],
+   "narration": "المقياس رقم واحد عن نظامك في لحظة أو في نافذة زمنية: كم طلبًا عالجت، وكم فشل، وكم عنصرًا أُنشئ. والمهم أنك تقرّر هذه الأرقام مقدّمًا حين تُعدّ نظام المراقبة، لا أن تكتشفها وقت الأزمة. ثم يأتي القرار الأصعب: ما الذي يستحقّ أن يوقظ أحدًا في الليل.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-observability-monitor-p02",
+   "kicker": "التعريف",
+   "kicker_en": "The definition",
+   "title": "الفشل بقاعدة صريحة",
+   "title_en": "A stated rule for failure",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "كل طلب لم يُرجع رمز نجاح يُعدّ فاشلًا",
+    "سواء رفضه الخادم أو رفضه العميل",
+    "فتصير للمقياس دلالة واحدة يفهمها الجميع"
+   ],
+   "narration": "الفشل يُقاس بقاعدة صريحة: كل طلب لم يُرجع رمز نجاح يُعدّ فاشلًا، سواء رفضه الخادم أو رفضه العميل. وبهذا التعريف يصير للمقياس معنى واحد يفهمه الجميع، ويمكن مقارنته بين يوم ويوم. والبديل أن يعرّف كل فريق الفشل بطريقته، فتصير الأرقام على اللوحة صحيحة ولا تقول شيئًا.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-observability-monitor-p03",
+   "kicker": "اللوحة",
+   "kicker_en": "The dashboard",
+   "title": "أرقام تصير صورة",
+   "title_en": "Numbers into a picture",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "متوسط زمن المعالجة ومعدّل التدفّق",
+    "وعدد الأخطاء وحالة الخدمات",
+    "والقيمة أنها تُظهر النمط لا الرقم وحده"
+   ],
+   "narration": "اللوحة تجمع هذه المقاييس في مكان واحد: متوسط زمن المعالجة، ومعدّل التدفّق، وعدد الأخطاء، وحالة الخدمات. وقيمتها أنها تجعل النمط مرئيًّا: خطأ يظهر في الثانية يتضخّم عند الساعة السادسة مساءً كل يوم، أو معدّل ينهار بعد كل نشرة. والرقم المفرد لا يقول ذلك، والنمط هو ما يقودك إلى السبب.",
+   "duration": 27,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-observability-monitor-p04",
+   "kicker": "التنبيه",
+   "kicker_en": "The alert",
+   "title": "القرار الأصعب",
+   "title_en": "The hardest decision",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "التنبيه على كل شيء يجعل الفريق يتجاهل الرسائل",
+    "وعدم التنبيه يجعل المستخدمين هم من يخبرك",
+    "والحدّ يُضبط مقدّمًا: نسبة أو زمن أو توقّف"
+   ],
+   "narration": "التنبيه قرار، والقرار الأصعب هو ما لا يستحقّ تنبيهًا. فإذا نبّهت على كل شيء صار الفريق يتجاهل الرسائل، وإن لم تنبّه على شيء عرفت بالمشكلة من مستخدميك. والحدّ الذي تضعه مقدّمًا هو ما يحدّد ذلك: نسبة أخطاء تتجاوز عتبة، أو زمن استجابة يتجاوز حدًّا، أو خدمة توقّفت.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-observability-monitor-p05",
+   "kicker": "الرحلة",
+   "kicker_en": "The journey",
+   "title": "من التنبيه إلى السبب",
+   "title_en": "From the alert to the cause",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "رسالة تنبيه إلى الفريق",
+    "ثم أرقام اللوحة",
+    "ثم سطور السجل ثم التتبّع"
+   ],
+   "narration": "من هذا الحدّ تبدأ الرحلة: رسالة تنبيه إلى فريقك، ثم أرقام اللوحة، ثم سطور السجل التي تشرح ما جرى، ثم التتبّع الذي يبيّن أي مكوّن تعطّل. وكل خطوة في هذه الرحلة تحتاج أن تكون موجودة قبل الحاجة إليها، لأن بناءها في أثناء العطل يستهلك الوقت الذي يحتاجه المستخدمون.",
+   "duration": 27,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-observability-monitor-p06",
+   "kicker": "السياق",
+   "kicker_en": "The context",
+   "title": "تنبيه يقول: هناك خطأ",
+   "title_en": "An alert that says: something broke",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "يفتح تحقيقًا من الصفر",
+    "والتنبيه الذي يحمل الخدمة والنوع والتوقيت",
+    "يضعك في منتصف الطريق"
+   ],
+   "narration": "تنبيه يقول هناك خطأ يفتح تحقيقًا من الصفر. أما تنبيه يقول نسبة الأخطاء تجاوزت الحدّ في خدمة الطلبات، وأغلبها رفض مصادقة، وقد بدأت قبل سبع دقائق، فيضعك في منتصف الطريق. والفرق ليس في الصياغة، بل في ما تحمله الرسالة من سياق يوفّر عليك أول عشر دقائق من البحث.",
+   "duration": 27,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-observability-monitor-p07",
+   "kicker": "الترابط",
+   "kicker_en": "The link",
+   "title": "كل تنبيه يقود إلى مقياسه",
+   "title_en": "Each alert points at its metric",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "كل مقياس يقود إلى سجله المرتبط",
+    "فلا تبحث في مكان آخر",
+    "وتصير المراقبة أداة تشخيص لا جرسًا"
+   ],
+   "narration": "التنبيهات تُصمَّم مع لوحاتها: كل تنبيه يشير إلى المقياس الذي أطلقه، وكل مقياس يقود إلى السجل المرتبط به. حين تترابط الثلاثة تصير المراقبة أداة تشخيص لا مجرّد جرس. وهذا الترابط هو ما يفرّق بين فريق يعرف من أين يبدأ وفريق يعيد بناء المعرفة في كل عطل.",
+   "duration": 26,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-observability-monitor-p08",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "قرارات مقدّمة",
+   "title_en": "Decisions made in advance",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "عرّف الفشل بقاعدة واحدة",
+    "واضبط حدّ التنبيه مقدّمًا",
+    "واربط كل تنبيه بمقياسه وسجله"
+   ],
+   "narration": "ما يبقى أن المراقبة قرارات تُتّخذ قبل الحاجة: تعريف واحد للفشل، وحدّ للتنبيه، وترابط بين التنبيه والمقياس والسجل. ومن أخّر هذه القرارات إلى وقت العطل وجد نفسه يبني أدواته وهو يحاول إطفاء الحريق.",
+   "duration": 20,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-observability-monitor-p09",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "سجلات مهيكلة على طول دورة حياة الطلب",
+   "title_en": "Structured logs along the request lifecycle",
+   "title_px": 56,
+   "byline": "القسم التالي · سجلات مهيكلة على طول دورة حياة الطلب",
+   "url": "/book/backend-first-principles/observability/structured-logging/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننزل من اللوحة إلى السطر: كيف تُكتب السجلات مهيكلة، وكيف يحمل الطلب الواحد أثرًا واحدًا متصلًا.",
+   "duration": 14,
+   "reveal_at": "auto"
+  }
+ ]
+}

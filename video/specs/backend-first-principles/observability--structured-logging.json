@@ -1,0 +1,183 @@
+{
+ "id": "backend-first-principles/observability--structured-logging",
+ "book": "backend-first-principles",
+ "title": "Structured logs along the request lifecycle (سجلات مهيكلة على طول دورة حياة الطلب)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter eighteen · Observability (الفصل الثامن عشر)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/observability--structured-logging.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-observability-slogs-p01",
+   "eyebrow": "الفصل الثامن عشر · المراقبة",
+   "eyebrow_en": "Chapter eighteen · Observability",
+   "title": "سجلات مهيكلة على دورة الطلب",
+   "title_en": "Structured logs along a request",
+   "title_px": 84,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "نصّ لعينك في جهازك، وبنية لأداة في الإنتاج.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "أثر لكل طلب"
+    },
+    {
+     "value": "4",
+     "label": "طبقات تسجّل في المعاملة"
+    },
+    {
+     "value": "1",
+     "label": "سؤال يصير له جواب"
+    }
+   ],
+   "narration": "في جهازك تريد السجل مقروءًا: سطر ملوّن تقرؤه بعينك وتكتشف الخطأ في ثانية. وفي الإنتاج تريد شيئًا آخر: سطرًا منظّمًا يفهمه غيرك من الأدوات. فأنظمة إدارة السجلات تجمعها وتبحث فيها، وإن كانت نصًّا حرًّا تعبت في استخراج معرّف المستخدم ومعرّف الطلب منها.",
+   "duration": 24,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-observability-slogs-p02",
+   "kicker": "الشكل",
+   "kicker_en": "The shape",
+   "title": "قيمة باسمها لا داخل نصّ",
+   "title_en": "A value with its name",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "سطر منظّم كل قيمة فيه باسمها",
+    "فتقرأه الأداة بلا تخمين",
+    "والشكل القبيح لعينك هو ما يجعل التحليل ممكنًا"
+   ],
+   "narration": "التسجيل في الإنتاج بصيغة منظّمة، كل قيمة فيها باسمها، فيسهل على الأداة أن تقرأها وتستخرج منها ما يفيد. والشكل نفسه الذي يبدو قبيحًا لعينك هو الذي يجعل التحليل ممكنًا: البحث عن معرّف مستخدم في نصّ حرّ يخطئ كثيرًا، والبحث عنه في حقل باسمه يصيب دائمًا.",
+   "duration": 25,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-observability-slogs-p03",
+   "kicker": "القياس",
+   "kicker_en": "Instrumentation",
+   "title": "اجعل الداخل مرئيًّا",
+   "title_en": "Make the inside visible",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "نقاط في الدوال تسجّل سماتها",
+    "كم استغرقت وماذا لمست",
+    "ومعيار مفتوح يجمع المكتبات والأدوات"
+   ],
+   "narration": "حين تقول إن نظامك قابل للفهم فأنت تدّعي أنك قادر على قياس ما يجري داخله. وهذه الممارسة تسمّى القياس: أن تُضيف إلى الدوال والمكوّنات نقاطًا تُسجّل سماتها، كم استغرقت وماذا لمست. وهناك معيار مفتوح يجمع لهذا الغرض مكتبات وأدوات وممارسات للغات البرمجة كلها، ويمكن دمجه مع أدوات تجارية أيضًا، فتظلّ حريتك في اختيار من يعالج بياناتك.",
+   "duration": 30,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-observability-slogs-p04",
+   "kicker": "البداية",
+   "kicker_en": "The start",
+   "title": "وسيط يلتقط الطلب أولًا",
+   "title_en": "A middleware catches it first",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "ينشئ معاملة ويضع فيها اسم الخدمة والبيئة",
+    "ومعرّف الطلب والمستخدم والمستأجر",
+    "ثم يضعها في سياق الطلب"
+   ],
+   "narration": "في التطبيق الذي يعرضه المؤلف يبدأ كل شيء من وسيط يلتقط الطلب أول ما يصل: ينشئ معاملة، ويضع فيها اسم الخدمة والبيئة وعنوان الشبكة ومعرّف الطلب ومعرّف المستخدم وبريده ومعرّف المستأجر، ثم يضع المعاملة في سياق الطلب. وبهذا لا تحتاج كل دالة إلى أن تعرف من أين جاءت، بل تجد السياق جاهزًا أمامها.",
+   "duration": 29,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-observability-slogs-p05",
+   "kicker": "الرحلة",
+   "kicker_en": "The journey",
+   "title": "أربع طبقات في معاملة واحدة",
+   "title_en": "Four layers, one trace",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "التحقق ثم الخدمة ثم المستودع",
+    "وكلها تسجّل في المعاملة نفسها",
+    "فتصل الدالة والمعاملة جاهزة في السياق"
+   ],
+   "narration": "من هناك يمرّ الطلب على طبقة التحقّق ثم الخدمة ثم المستودع، وكلها تسجّل في المعاملة نفسها. وحين تصل إلى دالة إنشاء المهمّة تجد المعاملة جاهزة في السياق، فتضيف إليها معرّف المستخدم وعنوان المهمّة وأولويّتها، ثم تسجّل حدثًا، ثم تنهي المعاملة عند خروجها. والنتيجة أن الطلب الواحد يترك أثرًا واحدًا متصلًا من الوسيط إلى القاعدة.",
+   "duration": 29,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-observability-slogs-p06",
+   "kicker": "المكسب",
+   "kicker_en": "The gain",
+   "title": "أين تعطّل هذا الطلب",
+   "title_en": "Where did it break",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "كل سطر يحمل سياقه معه",
+    "من أي خدمة وفي أي بيئة وعن أي مستخدم",
+    "فتجد سطور الفشل وحده لا آلاف غيرها"
+   ],
+   "narration": "المكسب ليس جمال السجلات، بل أن كل سطر يحمل سياقه معه: من أي خدمة صدر، وفي أي بيئة، وفي أي طلب، وعن أي مستخدم. وحين تبحث عن فشل واحد تجد سطوره وحدها، لا آلاف السطور التي لا علاقة لها به. ولهذا يصير السؤال أين تعطّل هذا الطلب سؤالًا له جواب، لا تخمينًا.",
+   "duration": 28,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-observability-slogs-p07",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "أثر واحد للطلب الواحد",
+   "title_en": "One trace per request",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الوسيط يفتح المعاملة ويضع السياق",
+    "وكل طبقة تضيف إليه",
+    "والبحث يصير عن أثر لا عن نصّ"
+   ],
+   "narration": "ما يبقى أن السجل المفيد ليس سطورًا كثيرة بل أثرًا واحدًا لكل طلب: معاملة يفتحها الوسيط، وكل طبقة تضيف إليها ما تعرفه، فتصير سطور الطلب الواحد متصلة. وبذلك يصير البحث عن فشل بحثًا عن أثر، لا بحثًا في نصّ.",
+   "duration": 23,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-observability-slogs-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المستويات والسياق الذي يحمله كل سطر",
+   "title_en": "Levels, JSON and the context of each line",
+   "title_px": 56,
+   "byline": "القسم التالي · المستويات والسياق الذي يحمله كل سطر",
+   "url": "/book/backend-first-principles/observability/levels-and-context/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننزل إلى السطر الواحد: خمس درجات لكل منها معنى، والسياق الذي يجعل السطر مفيدًا بدل أن يقول فشل الطلب فقط.",
+   "duration": 16,
+   "reveal_at": "auto"
+  }
+ ]
+}
