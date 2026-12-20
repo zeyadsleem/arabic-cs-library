@@ -1790,3 +1790,42 @@ items and never its byline. What refuses the string is the card at render time: 
 literally, and the waw takes its final form against the Latin token. So an editor who runs the gates,
 sees both candidates pass and prints the ticks will have changed a deliberate fragment into a
 rendering defect that no gate can see. The card carries the fragment on purpose. (video, 20 Dec)
+
+**Resolved the same day by the rule, not by a list.** `check_closing_names` now compares the
+destination's name with the row's chrome optional, and asks for the row's number only when a card
+prints `الفيديو <number>` (20 Dec, `1e00a092afad`). Both cards pass on the bylines they already carry:
+`القسم التالي · forwardRef` names the label's name, and so does `القسم التالي · وأنواع حمولات الترطيب`.
+No exemption list was needed, and the backlog fell from 360 to 198 of 1474 cards in the same change,
+so the one card of slack this entry was written about no longer exists to be spent.
+
+The paragraph above still stands, and it is the reason not to print the ticks: nothing in the gates
+would refuse the verbatim string, and the card would then carry a rendering defect that no gate can
+see. The fragment is deliberate.
+
+## kinney, `/book/kinney/self-testing-ai-agents/index/`, a closing card built before the rule that dropped its headline (20 Dec)
+
+The film and its spec show different cards, and no byline edit can close the gap. The served film
+(`kinney--self-testing-ai-agents--index-v2.mp4`, built 2026-12-13) ends on six text blocks: the
+eyebrow, the English line, a separate Arabic headline `بناء أنظمة التصميم في Storybook`, the byline
+`الفصل التالي · بناء أنظمة التصميم في Storybook (Building Design Systems in Storybook)`, the URL and the
+note. The spec renders five: the same card without the separate headline, because `scenes.py` drops
+the headline when the byline already carries the title (`294aa7756a38`, 19 Dec, "a closing card reads
+its own byline instead of trusting a flag"). The film predates that rule by six days, so it is the
+film that is stale relative to the renderer, not the spec that is stale relative to the film.
+
+Two things follow, both measured rather than reasoned:
+
+- Reverting the byline to the film's own words does not restore agreement, because the missing block
+  is the headline. `check_spec_against_film` still reports "the spec's card has 5 text block(s) where
+  the film has 6" with the film's byline in place.
+- The film's byline is itself refused by `check_spec --bylines`: it carries the destination's label
+  plus a parenthetical, which is not a shortening of the label the destination page prints. Putting it
+  back produces one new fatal, so the current byline stays.
+
+The fix is one re-cut of that film, which will print the current card. Until then
+`check_spec_against_film` reports this page and nothing else does.
+
+    $ python3 scripts/video/check_spec_against_film.py --specs video/specs/kinney/self-testing-ai-agents--index.json
+
+Found 20 Dec while reverting four bylines that had been edited to satisfy the closing-names gate;
+the other three reverted cleanly and now agree with their films.
