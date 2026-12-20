@@ -1,30 +1,110 @@
 {
   "id": "use-the-index-luke/sql-where-clause-the-equals-operator-concatenated-keys",
   "book": "use-the-index-luke",
-  "title": "sql-where-clause-the-equals-operator-concatenated-keys",
+  "title": "المفاتيح المسلسلة",
   "provenance": {
     "page": "content/use-the-index-luke/sql-where-clause-the-equals-operator-concatenated-keys--index.md",
-    "reconstructed": "closing-card only",
-    "read_from": "use-the-index-luke--sql-where-clause-the-equals-operator-concatenated-keys.mp4 at 166.8 s, the clip's last frame",
-    "rebuild_guard": "Not a build source: this file holds only the closing card, read off the served clip's last frame. The narration and every other scene were never recovered, so nothing may be re-rendered from this file until the narration is authored first."
+    "read_from": "the served film, read frame by frame at 4 fps: card boundaries from the frame-to-frame difference, every card's text read off its own frame, every scene's narration the caption cues that start inside that cut, word for word",
+    "reconstructed": "the placeholder that held only a closing card is replaced by the scenes the film plays",
+    "rebuild_guard": "Reconstruction of a film that is already served: scenes and durations are the film's, not the page's. The film runs 167.25 s and the scene durations sum to it."
   },
   "scenes": [
     {
+      "id": "utl-sql-where-clause-the-equals-operator-concatenated-keys-p01",
+      "template": "title",
+      "title": "المفاتيح المسلسلة",
+      "title_en": "Concatenated keys",
+      "duration": 18.03,
+      "narration": "سنرى فهرسًا واحدًا عبر عمودين، ولماذا لا يستطيع خدمة الاستعلام الذي يبحث بالعمود الثاني وحده."
+    },
+    {
+      "id": "utl-sql-where-clause-the-equals-operator-concatenated-keys-p02",
+      "template": "section",
+      "title": "مفتاح من عمودين",
+      "title_en": "A two-column key",
+      "eyebrow": "الاندماج",
+      "eyebrow_en": "The merger",
+      "duration": 18.78,
+      "narration": "اندماج شركتين يجعل رقم الموظف غير فريد عبر الشركتين، فيمتد المفتاح الأساسي بعمود ثانٍ هو معرّف الشركة الفرعية، ويصبح فهرس المفتاح فهرسًا واحدًا عبر هذين العمودين بترتيبهما هذا."
+    },
+    {
+      "id": "utl-sql-where-clause-the-equals-operator-concatenated-keys-p03",
+      "template": "section",
+      "title": "البحث بالمفتاح كاملًا",
+      "title_en": "Searching the whole key",
+      "eyebrow": "المفتاح الكامل",
+      "eyebrow_en": "The full key",
+      "duration": 15.02,
+      "narration": "إذا استخدم الاستعلام المفتاح الأساسي كاملًا، بالعمودين معًا، استطاعت القاعدة أن تجري مسحًا فريدًا للفهرس، مهما كان عدد أعمدة الفهرس."
+    },
+    {
+      "id": "utl-sql-where-clause-the-equals-operator-concatenated-keys-p04",
+      "template": "section",
+      "title": "البحث بالعمود الثاني وحده",
+      "title_en": "The second column alone",
+      "eyebrow": "عمود واحد",
+      "eyebrow_en": "One column",
+      "duration": 15.52,
+      "narration": "لكن البحث بالعمود الثاني وحده، مثل كل موظفي شركة فرعية، لا يستخدم الفهرس، فتنفّذ القاعدة مسحًا كاملًا للجدول وتقيّم كل صف مقابل البند."
+    },
+    {
+      "id": "utl-sql-where-clause-the-equals-operator-concatenated-keys-p05",
+      "template": "section",
+      "title": "الترتيب كدليل هاتف",
+      "title_en": "Like a phone book",
+      "eyebrow": "الترتيب",
+      "eyebrow_en": "The ordering",
+      "duration": 26.79,
+      "narration": "الفهرس المُسلسل شجرة كأي فهرس، لكن القاعدة تراعي كل عمود حسب موضعه في تعريف الفهرس، فالأول هو معيار الترتيب الأساسي والثاني لا يحدّد الترتيب إلا عند تساوي قيمتين. ولهذا يشبه ترتيب عمودين ترتيب دليل هاتف باسم العائلة ثم الاسم الأول، ولا يدعم البحث بالاسم الأول وحده."
+    },
+    {
+      "id": "utl-sql-where-clause-the-equals-operator-concatenated-keys-p06",
+      "template": "section",
+      "title": "عكس ترتيب العمودين",
+      "title_en": "Reversing the columns",
+      "eyebrow": "الترتيب المعكوس",
+      "eyebrow_en": "The reversed order",
+      "duration": 15.27,
+      "narration": "والحيلة أن نعكس ترتيب العمودين، فيصبح معرّف الشركة الفرعية أولًا، فتأتي مدخلات الشركة متتالية في الفهرس وتستطيع الشجرة العثور على موضعها."
+    },
+    {
+      "id": "utl-sql-where-clause-the-equals-operator-concatenated-keys-p07",
+      "template": "section",
+      "title": "مسح نطاق لا مسح فريد",
+      "title_en": "A range scan, not a unique one",
+      "eyebrow": "الخطة",
+      "eyebrow_en": "The plan",
+      "duration": 17.28,
+      "narration": "وتؤكد خطة التنفيذ ذلك، فالشركة الفرعية وحدها لم تعد فريدة، فتستخدم القاعدة مسح نطاق للفهرس ثم جلب الصف من الجدول، والمعنى واحد في كل قاعدة وإن اختلفت الأسماء."
+    },
+    {
+      "id": "utl-sql-where-clause-the-equals-operator-concatenated-keys-p08",
+      "template": "takeaway",
+      "title": "الترتيب هو القرار",
+      "title_en": "The order is the decision",
+      "eyebrow": "الدرس الباقي",
+      "eyebrow_en": "The lesson that stays",
+      "duration": 24.79,
+      "narration": "أهم اعتبار عند تعريف فهرس مُسلسل هو اختيار ترتيب أعمدته بحيث يُستخدم بأكبر قدر ممكن، فالبادئة الأكثر يسارًا هي التي تخدم البحث. وفهرس واحد معكوس أفضل من فهرسين: يوفر مساحة التخزين وعبء صيانة الفهرس الثاني الذي يبطئ الإدراج والتعديل."
+    },
+    {
       "template": "closing",
-      "id": "utl-sql-where-clause-the-equals-operator-concatenated-keys-card",
+      "id": "utl-sql-where-clause-the-equals-operator-concatenated-keys-closing",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "الفهارس البطيئة، الجزء الثاني",
-      "title_en": "",
+      "title_en": "Slow indexes, part II",
       "byline": "بند where · الفهارس البطيئة، الجزء الثاني",
       "url": "/book/use-the-index-luke/sql-where-clause-the-equals-operator-slow-indexes-part-ii/index/",
       "note": "Use The Index, Luke — use-the-index-luke.com",
       "narration": "بهذا ينتهي هذا القسم. الصفحة التالية عن الفهارس البطيئة، الجزء الثاني.",
-      "duration": 167.23
+      "duration": 15.77
     }
   ],
   "voice": {
     "name": "Achird",
     "register": "فصحى تعليمية هادئة"
-  }
+  },
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "Concatenated keys (المفاتيح المسلسلة)"
 }

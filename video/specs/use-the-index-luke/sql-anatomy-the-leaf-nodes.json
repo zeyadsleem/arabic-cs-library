@@ -1,30 +1,80 @@
 {
   "id": "use-the-index-luke/sql-anatomy-the-leaf-nodes",
   "book": "use-the-index-luke",
-  "title": "sql-anatomy-the-leaf-nodes",
+  "title": "العقد الورقية للفهرس",
   "provenance": {
     "page": "content/use-the-index-luke/sql-anatomy-the-leaf-nodes--index.md",
-    "reconstructed": "closing-card only",
-    "read_from": "use-the-index-luke--sql-anatomy-the-leaf-nodes.mp4 at 154.4 s, the clip's last frame",
-    "rebuild_guard": "Not a build source: this file holds only the closing card, read off the served clip's last frame. The narration and every other scene were never recovered, so nothing may be re-rendered from this file until the narration is authored first."
+    "read_from": "the served film, read frame by frame at 4 fps: card boundaries from the frame-to-frame difference, every card's text read off its own frame, every scene's narration the caption cues that start inside that cut, word for word",
+    "reconstructed": "the placeholder that held only a closing card is replaced by the scenes the film plays",
+    "rebuild_guard": "Reconstruction of a film that is already served: scenes and durations are the film's, not the page's. The film runs 154.75 s and the scene durations sum to it."
   },
   "scenes": [
     {
+      "id": "utl-sql-anatomy-the-leaf-nodes-p01",
+      "template": "title",
+      "title": "العقد الورقية للفهرس",
+      "title_en": "The leaf nodes",
+      "duration": 18.81,
+      "narration": "والسؤال الذي تبدأ به هذه الصفحة بسيط: لماذا لا تُخزَّن البيانات مرتّبة في مكانها؟ والجواب هو ما يجعل بنية الفهرس على ما هي عليه."
+    },
+    {
+      "id": "utl-sql-anatomy-the-leaf-nodes-p02",
+      "template": "section",
+      "title": "لماذا لا نخزن مرتبًا؟",
+      "title_en": "Why not store it in order?",
+      "eyebrow": "المشكلة",
+      "eyebrow_en": "The problem",
+      "duration": 26.59,
+      "narration": "لا يمكن تخزين البيانات تتابعيًا، لأن جملة الإدراج ستحتاج إلى نقل المدخلات التالية لإفساح مكان للمدخل الجديد، ونقل كميات كبيرة من البيانات مستهلك للوقت جدًا، ما يجعل الإدراج بطيئًا جدًا. والحل لهذه المشكلة هو إنشاء ترتيب منطقي مستقل عن الترتيب الفيزيائي في الذاكرة."
+    },
+    {
+      "id": "utl-sql-anatomy-the-leaf-nodes-p03",
+      "template": "section",
+      "title": "قائمة مترابطة مزدوجة",
+      "title_en": "A doubly linked list",
+      "eyebrow": "البنية",
+      "eyebrow_en": "The structure",
+      "duration": 34.61,
+      "narration": "يُنشأ الترتيب المنطقي عبر قائمة مترابطة مزدوجة: لكل عقدة رابطان إلى مدخلين مجاورين، أشبه بسلسلة. وتُدرَج العقد الجديدة بين عقدتين قائمتين بتحديث روابطهما، ولا يهم الموقع الفيزيائي للعقدة الجديدة. ولهذا تستطيع قاعدة البيانات أن تقرأ الفهرس إلى الأمام أو إلى الخلف، وأن تُدرج بلا نقل كبير، فكل ما يلزم تغيير بعض المؤشرات."
+    },
+    {
+      "id": "utl-sql-anatomy-the-leaf-nodes-p04",
+      "template": "section",
+      "title": "كل عقدة ورقية تُخزَّن في كتلة أو صفحة",
+      "title_en": "A leaf node is a block",
+      "eyebrow": "الكتلة",
+      "eyebrow_en": "The block",
+      "duration": 32.86,
+      "narration": "تستخدم قواعد البيانات هذه القوائم لربط ما يسمى العقد الورقية للفهرس، وكل عقدة ورقية تُخزَّن في كتلة قاعدة بيانات أو صفحة، وهي أصغر وحدة تخزين، وجميع كتل الفهرس بالحجم نفسه. ويعني ذلك أن ترتيب الفهرس محفوظ على مستويين: مدخلات الفهرس داخل كل عقدة، والعقد بعضها إزاء بعض. أما بيانات الجدول فتُخزَّن في كومة غير مرتبة إطلاقًا."
+    },
+    {
+      "id": "utl-sql-anatomy-the-leaf-nodes-p05",
+      "template": "takeaway",
+      "title": "مدخل واحد، عنوان صف",
+      "title_en": "One entry, one row address",
+      "eyebrow": "الدرس الباقي",
+      "eyebrow_en": "The lesson that stays",
+      "duration": 25.58,
+      "narration": "ويتألف كل مدخل فهرس من الأعمدة المفهرسة، ويشير إلى صف الجدول المقابل عبر معرّف الصف. فالفهرس مرتب، أما بيانات الجدول فغير مرتبة إطلاقًا، ولا علاقة بين الصفوف المخزنة في الكتلة نفسها. وهذا الفرق البسيط هو كل ما يفعله الفهرس، وهو أساس كل ما يأتي بعده."
+    },
+    {
       "template": "closing",
-      "id": "utl-sql-anatomy-the-leaf-nodes-card",
+      "id": "utl-sql-anatomy-the-leaf-nodes-closing",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
-      "title": "الشجرة التي تسرّع الفهرس",
-      "title_en": "",
+      "title": "شجرة البحث (شجرة B) تجعل الفهرس سريعاً",
+      "title_en": "The Search Tree (B-Tree) Makes the Index Fast",
       "byline": "الفيديو الرابع · شجرة البحث (B-Tree) تجعل الفهرس سريعًا",
       "url": "/book/use-the-index-luke/sql-anatomy-the-tree/index/",
       "note": "Use The Index, Luke — use-the-index-luke.com",
       "narration": "بهذا ينتهي هذا القسم. الصفحة التالية عن الشجرة التي تسرّع الفهرس.",
-      "duration": 154.8
+      "duration": 16.3
     }
   ],
   "voice": {
     "name": "Achird",
     "register": "فصحى تعليمية هادئة"
-  }
+  },
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "The leaf nodes (العقد الورقية للفهرس)"
 }

@@ -1,30 +1,130 @@
 {
   "id": "use-the-index-luke/sql-where-clause-the-equals-operator-slow-indexes-part-ii",
   "book": "use-the-index-luke",
-  "title": "sql-where-clause-the-equals-operator-slow-indexes-part-ii",
+  "title": "الفهارس البطيئة، الجزء الثاني",
   "provenance": {
     "page": "content/use-the-index-luke/sql-where-clause-the-equals-operator-slow-indexes-part-ii--index.md",
-    "reconstructed": "closing-card only",
-    "read_from": "use-the-index-luke--sql-where-clause-the-equals-operator-slow-indexes-part-ii.mp4 at 212.5 s, the clip's last frame",
-    "rebuild_guard": "Not a build source: this file holds only the closing card, read off the served clip's last frame. The narration and every other scene were never recovered, so nothing may be re-rendered from this file until the narration is authored first."
+    "read_from": "the served film, read frame by frame at 4 fps: card boundaries from the frame-to-frame difference, every card's text read off its own frame, every scene's narration the caption cues that start inside that cut, word for word",
+    "reconstructed": "the placeholder that held only a closing card is replaced by the scenes the film plays",
+    "rebuild_guard": "Reconstruction of a film that is already served: scenes and durations are the film's, not the page's. The film runs 213.0 s and the scene durations sum to it."
   },
   "scenes": [
     {
+      "id": "utl-sql-where-clause-the-equals-operator-slow-indexes-part-ii-p01",
+      "template": "title",
+      "title": "الفهارس البطيئة، الجزء الثاني",
+      "title_en": "Slow indexes, part II",
+      "duration": 17.54,
+      "narration": "سنرى استعلامًا واحدًا صار أبطأ بعده، ولماذا اختار له المحسّن مسحًا كاملًا."
+    },
+    {
+      "id": "utl-sql-where-clause-the-equals-operator-slow-indexes-part-ii-p02",
+      "template": "section",
+      "title": "فهرس يخدم أكثر مما ظننا",
+      "title_en": "An index serving more",
+      "eyebrow": "الأثر الجانبي",
+      "eyebrow_en": "The side effect",
+      "duration": 20.55,
+      "narration": "تحسين فهرس المفتاح جعل كل استعلام يبحث بالشركة الفرعية يستخدمه، لكنه صالح لكل استعلام يستخدم ذلك العمود مهما كانت بقية البند. وحين تتعدد مسارات الوصول، يصبح قرار أيها أفضل من عمل المحسّن."
+    },
+    {
+      "id": "utl-sql-where-clause-the-equals-operator-slow-indexes-part-ii-p03",
+      "template": "section",
+      "title": "من يختار الخطة",
+      "title_en": "Who picks the plan",
+      "eyebrow": "المحسّن",
+      "eyebrow_en": "The optimizer",
+      "duration": 20.55,
+      "narration": "المحسّن يحوّل الجملة إلى خطة تنفيذ، وهو نوعان: قائم على القواعد بقواعد ثابتة ونادر اليوم، وقائم على التكلفة يولّد خططًا كثيرة. ويحسب لكل خطة تكلفة من العمليات المستخدمة وأعداد الصفوف المقدّرة."
+    },
+    {
+      "id": "utl-sql-where-clause-the-equals-operator-slow-indexes-part-ii-p04",
+      "template": "section",
+      "title": "تطبيق الدليل الداخلي",
+      "title_en": "The phone book slows down",
+      "eyebrow": "الاستعلام البطيء",
+      "eyebrow_en": "The slow query",
+      "duration": 17.54,
+      "narration": "بعد الاندماج صار تطبيق دليل الهاتف الداخلي بطيئًا، والاستعلام يبحث باسم العائلة وبرقم الشركة معًا. وخطته تستخدم فهرس المفتاح الذي غيّرناه بتكلفة ثلاثين، وهذا وحده سبب كافٍ للاشتباه فيه."
+    },
+    {
+      "id": "utl-sql-where-clause-the-equals-operator-slow-indexes-part-ii-p05",
+      "template": "section",
+      "title": "منع الفهرس بتلميح",
+      "title_en": "Blocking the index",
+      "eyebrow": "التلميح",
+      "eyebrow_en": "The hint",
+      "duration": 17.54,
+      "narration": "لمقارنة الحال قبل التغيير نمنع الفهرس بتلميح من تلميحات المحسّن، فنحصل على الخطة القديمة: مسح كامل للجدول، لأن الفهرس القديم كان يبدأ برقم الموظف الذي لا يظهر في البند أصلًا."
+    },
+    {
+      "id": "utl-sql-where-clause-the-equals-operator-slow-indexes-part-ii-p06",
+      "template": "section",
+      "title": "المسح الكامل يبدو أسرع",
+      "title_en": "The full scan looks faster",
+      "eyebrow": "المفارقة",
+      "eyebrow_en": "The paradox",
+      "duration": 18.54,
+      "narration": "المدهش أن المسح الكامل بدا أسرع مع أن تكلفته أربع مئة وسبع وسبعون مقابل ثلاثين للفهرس، والاستعلام يطابق صفًا واحدًا فقط، فاستخدام فهرس للعثور على صف واحد يجب أن يكون أسرع بكثير."
+    },
+    {
+      "id": "utl-sql-where-clause-the-equals-operator-slow-indexes-part-ii-p07",
+      "template": "section",
+      "title": "جلب الصفوف فردًا فردًا",
+      "title_en": "Fetching many rows one by one",
+      "eyebrow": "السبب",
+      "eyebrow_en": "The cause",
+      "duration": 20.55,
+      "narration": "السبب أن الفهرس لا يغطي عمود اسم العائلة، فمسح النطاق يطبّق مرشّح الشركة الفرعية وحده ثم يجلب كل صفوفها فردًا فردًا. وكل صف يُقرأ كاملًا ليُقيَّم عليه اسم العائلة، فالمشكلة عدد الجلب لا عدد المطابقات."
+    },
+    {
+      "id": "utl-sql-where-clause-the-equals-operator-slow-indexes-part-ii-p08",
+      "template": "section",
+      "title": "الإحصاءات تخمّن",
+      "title_en": "The optimizer guesses",
+      "eyebrow": "الإحصاءات",
+      "eyebrow_en": "The statistics",
+      "duration": 21.55,
+      "narration": "يقدّر المحسّن عدد الصفوف من إحصاءات الجدول والأعمدة، وأهمها المدرج التكراري الذي يوزّع الموظفين على الشركات. وبتقدير افتراضي ظنّ الشركة أربعين صفًا وهي ألف، فحسب للفهرس تكلفة أقلّ مما هي."
+    },
+    {
+      "id": "utl-sql-where-clause-the-equals-operator-slow-indexes-part-ii-p09",
+      "template": "section",
+      "title": "فهرس على الاسم",
+      "title_en": "An index on the name",
+      "eyebrow": "الفهرس الصحيح",
+      "eyebrow_en": "The right index",
+      "duration": 21.05,
+      "narration": "وبإحصاءات صحيحة يرتفع تقدير الصفوف إلى ألف وترتفع تكلفة الفهرس إلى ست مئة وثمانين، فيفضّل المحسّن المسح الكامل، أما فهرس واحد على اسم العائلة فيعطي تكلفة ثلاثة، وهو الحل الصحيح."
+    },
+    {
+      "id": "utl-sql-where-clause-the-equals-operator-slow-indexes-part-ii-p10",
+      "template": "takeaway",
+      "title": "الفهرس ليس وعدًا",
+      "title_en": "An index is not a promise",
+      "eyebrow": "الدرس",
+      "eyebrow_en": "The lesson that stays",
+      "duration": 21.55,
+      "narration": "استخدام فهرس لا يعني تلقائيًا أفضل تنفيذ، فالخطتان في المثالين متطابقتان تقريبًا والتكلفة متقاربة والأداء مختلف جدًا. والفهرس المعرّف تعريفًا سليمًا يبقى أفضل من المسح الكامل، والمسح الكامل ليس عدوًا دائمًا."
+    },
+    {
       "template": "closing",
-      "id": "utl-sql-where-clause-the-equals-operator-slow-indexes-part-ii-card",
+      "id": "utl-sql-where-clause-the-equals-operator-slow-indexes-part-ii-closing",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
-      "title": "الدوال في بند البحث",
-      "title_en": "",
+      "title": "الدوال",
+      "title_en": "Functions",
       "byline": "بند where · الدوال",
       "url": "/book/use-the-index-luke/sql-where-clause-functions/index/",
       "note": "Use The Index, Luke — use-the-index-luke.com",
       "narration": "بهذا ينتهي هذا القسم. الصفحة التالية عن الدوال في بند البحث.",
-      "duration": 213.0
+      "duration": 16.04
     }
   ],
   "voice": {
     "name": "Achird",
     "register": "فصحى تعليمية هادئة"
-  }
+  },
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "Slow indexes, part II (الفهارس البطيئة، الجزء الثاني)"
 }
