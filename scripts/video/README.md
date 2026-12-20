@@ -55,8 +55,8 @@ not a requirements file.
 
 ```
 python3 scripts/video/build.py \
-  --spec video/specs/sicp/1-1-elements.json \
-  --out /tmp/video/sicp-1-1 \
+  --spec video/specs/sicp/1-2-procedures.json \
+  --out /tmp/video/sicp-1-2 \
   --audio-dir /tmp/vo/sicp-1-1
 ```
 
@@ -67,9 +67,9 @@ inspection.
 Next to each other in `--out`:
 
 ```
-sicp-1-1-elements.mp4      1920x1080 30fps H.264 yuv420p + AAC 48k mono
-sicp-1-1-elements.ar.vtt   captions for the web player
-sicp-1-1-elements.ar.srt   the same cues for YouTube
+sicp-1-2-procedures.mp4      1920x1080 30fps H.264 yuv420p + AAC 48k mono
+sicp-1-2-procedures.ar.vtt   captions for the web player
+sicp-1-2-procedures.ar.srt   the same cues for YouTube
 poster.jpg                 the poster frame
 qc.json                    every gate, every measured number, the provenance
 work/                      cards, segments, staged clips (safe to delete)
@@ -174,12 +174,12 @@ this one, and the number falls with cores.
 
 | thing | convention | example |
 |---|---|---|
-| spec | `video/specs/<book>/<section>.json` | `video/specs/sicp/1-1-elements.json` |
-| spec id | `<book>/<section>` | `sicp/1-1-elements` |
+| spec | `video/specs/<book>/<section>.json` | `video/specs/sicp/1-2-procedures.json` |
+| spec id | `<book>/<section>` | `sicp/1-2-procedures` |
 | scene id | `<book-slug>-<section>-p<NN>` | `sicp-1-1-p03` |
 | narration clip | `<scene id>.wav` in `--audio-dir` | `sicp-1-1-p03.wav` |
-| video | `<section>.mp4`, never a version suffix: the name has to survive a rebuild | `1-1-elements.mp4` |
-| captions | `<same stem>.ar.vtt`, `<same stem>.ar.srt` | `1-1-elements.ar.vtt` |
+| video | `<section>.mp4`, never a version suffix: the name has to survive a rebuild | `1-2-procedures.mp4` |
+| captions | `<same stem>.ar.vtt`, `<same stem>.ar.srt` | `1-2-procedures.ar.vtt` |
 | poster | `poster.jpg` in `--out` | `poster.jpg` |
 | gate report | `qc.json` in `--out` | `qc.json` |
 | work | `<out>/work/{png,clips}/`, `<out>/work/seg-<scene id>.mp4` | |
@@ -606,7 +606,7 @@ and the pipeline code that drew and cut it. Every render records both in
 
 ```
 "provenance": {
-  "spec": "video/specs/sicp/1-1-elements.json",
+  "spec": "video/specs/sicp/1-2-procedures.json",
   "spec_commit": "…",
   "page": "content-src/sicp/…md",
   "page_commit": "…",
@@ -711,10 +711,10 @@ and its ordinals are its chapters'.
 
 ```
 node scripts/video-embed.mjs \
-  --book sicp --chapter c1-building-abstractions-with-procedures --slug 1-1 \
-  --mp4 /tmp/video/web/1-1-elements-v2.mp4 \
+  --book sicp --chapter c1-building-abstractions-with-procedures --slug 1-2 \
+  --mp4 /tmp/video/web/1-2-procedures-v2.mp4 \
   --poster /tmp/video/web/poster.jpg \
-  --vtt /tmp/video/web/1-1-elements-v2.ar.vtt \
+  --vtt /tmp/video/web/1-2-procedures-v2.ar.vtt \
   --label "الفيديو الأول · عناصر البرمجة" --duration 5:05
 ```
 

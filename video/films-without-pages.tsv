@@ -13,6 +13,9 @@
 # carries section 1.1's own title and legitimately serves the 1-1 film.
 #
 # film, page it was built for, what is missing
+# Hand-maintained list: no script reads this file, so nothing here is a gate.
+# It records films that exist with no page to carry them, by name and sha, for a reader.
+# The count in any sentence below is prose, not a checked number - do not cite it as one.
 overview	content/library.json	the library landing page renders no video block, so the film has nowhere to appear
 0-b-fundamentals-of-web-apps	content/0/part0b.md	the page is not in the build; only content-src holds it
 1-1-elements	sicp--c1-building-abstractions-with-procedures--1-1.mp4	duplicate: c1's index page carries section 1.1 and already serves a film, so this one is withdrawn rather than wired
