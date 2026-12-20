@@ -1,0 +1,222 @@
+{
+ "id": "db-design/chapter-14",
+ "book": "db-design",
+ "title": "Database Users (مستخدمو قاعدة البيانات)",
+ "head_left": "Database Design (تصميم قواعد البيانات)",
+ "head_right": "Chapter 14 · Database Users (الفصل الرابع عشر: مستخدمو قاعدة البيانات)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 8.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "الفصل الرابع عشر",
+   "eyebrow_en": "Chapter 14",
+   "title": "مستخدمو قاعدة البيانات",
+   "title_en": "Database Users",
+   "title_px": 104,
+   "byline": "Database Design · Adrienne Watt & Nelson Eng",
+   "lede": "أربعة أدوار تختلف في ما تراه وما تغيّره، والصلاحيات تتبع الأدوار.",
+   "stats": [
+    {
+     "value": "4",
+     "label": "أدوار للمستخدمين"
+    },
+    {
+     "value": "2",
+     "label": "نوعان للمستخدم النهائي"
+    }
+   ],
+   "id": "db-design-chapter-14-p01",
+   "reveal_at": "auto",
+   "narration": "الفصل الرابع عشر يعرّف من يستعمل قاعدة البيانات: مستخدم تطبيق يعمل عبر شاشات، ومستخدم متقدّم يكتب استعلاماته، ومبرمج يستهلك المخطط، ومسؤول يحرس القاعدة. والمعرفة بهذه الأدوار هي ما يُبنى عليه التصميم والصلاحيات.",
+   "item_px": 34,
+   "item_pad": 18,
+   "duration": 22.07
+  },
+  {
+   "template": "section",
+   "kicker": "المستخدمون",
+   "kicker_en": "The users",
+   "title": "من يستعمل القاعدة",
+   "title_en": "Who uses it",
+   "title_px": 96,
+   "items": [
+    "مستخدم تطبيق",
+    "ومستخدم متقدّم",
+    "ومبرمج ومسؤول"
+   ],
+   "id": "db-design-chapter-14-p02",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "المستخدمون ليسوا نوعًا واحدًا: المستخدم النهائي قد يكون مستخدم تطبيق يعمل عبر شاشات جاهزة، أو مستخدمًا متقدّمًا يكتب استعلاماته. وإلى جانبهما مبرمجو التطبيقات الذين يكتبون الشيفرة، ومسؤولو قواعد البيانات الذين يحرسون التشغيل. وكل دور يختلف في ما يراه وما يغيّره.",
+   "duration": 27.59
+  },
+  {
+   "template": "section",
+   "kicker": "مستخدم التطبيق",
+   "kicker_en": "Application user",
+   "title": "عبر واجهة جاهزة",
+   "title_en": "Through a ready interface",
+   "title_px": 96,
+   "items": [
+    "لا يرى الجداول",
+    "يعمل عبر شاشات ونماذج",
+    "وصلاحياته محدودة"
+   ],
+   "id": "db-design-chapter-14-p03",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "مستخدم التطبيق لا يرى الجداول ولا يكتب استعلامات: يعمل عبر شاشات ونماذج بناها غيره، ويصل إلى البيانات من خلال عمليات محدّدة. وهذا هو المستخدم الأكثر عددًا في أي نظام، ومن أجله تُصمَّم الواجهات وتُضبط الصلاحيات بضيق، لأنه لا يحتاج إلى أكثر مما تعطيه شاشته.",
+   "duration": 30.34
+  },
+  {
+   "template": "section",
+   "kicker": "المتقدّم",
+   "kicker_en": "Sophisticated user",
+   "title": "يكتب استعلاماته",
+   "title_en": "Writes their own queries",
+   "title_px": 96,
+   "items": [
+    "يعرف المخطط",
+    "ويبني تقاريره بنفسه",
+    "ولا يعدّل التصميم"
+   ],
+   "id": "db-design-chapter-14-p04",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "المستخدم المتقدّم يعرف المخطط ويكتب استعلاماته ويبني تقاريره بنفسه، وغالبًا هو محلّل أو مدير يحتاج أرقامًا لا تُعرض في الشاشات الجاهزة. ويُمنح قراءة أوسع من مستخدم التطبيق، لكنه لا يعدّل التصميم ولا المخطط، لأن ذلك عمل المسؤول.",
+   "duration": 25.52
+  },
+  {
+   "template": "section",
+   "kicker": "المبرمج",
+   "kicker_en": "Programmers",
+   "title": "من يكتب التطبيقات",
+   "title_en": "Who writes the applications",
+   "title_px": 96,
+   "items": [
+    "يستهلك المخطط",
+    "ويطلب تعديلات عليه",
+    "ويعمل مع المسؤول"
+   ],
+   "id": "db-design-chapter-14-p05",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "مبرمجو التطبيقات يكتبون الشيفرة التي تستهلك القاعدة، فيقرأون المخطط ويطلبون تعديلات عليه حين لا يكفي لما يحتاجونه. وهم لا يغيّرون المخطط مباشرة في المشاريع المنظّمة، بل يمرّ الطلب عبر المسؤول، لأن التغيير يؤثّر في كل تطبيق آخر يقرأ الجدول نفسه.",
+   "duration": 27.59
+  },
+  {
+   "template": "section",
+   "kicker": "المسؤول",
+   "kicker_en": "The DBA",
+   "title": "حارس القاعدة",
+   "title_en": "The guardian",
+   "title_px": 104,
+   "items": [
+    "الصلاحيات والنسخ الاحتياطية",
+    "والأداء والمساحة",
+    "والتغيير المخطَّط للمخطط"
+   ],
+   "id": "db-design-chapter-14-p06",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "مسؤول قاعدة البيانات يحرس التشغيل: يمنح الصلاحيات ويسحبها، ويضبط النسخ الاحتياطية والاستعادة، ويراقب الأداء والمساحة، وينفّذ تغييرات المخطط في نافذة مخطَّطة. وهو الشخص الذي يُسأل حين يبطؤ استعلام أو حين تُفقد بيانات، ولهذا تكون صلاحياته الأوسع.",
+   "duration": 24.83
+  },
+  {
+   "template": "section",
+   "kicker": "الصلاحيات",
+   "kicker_en": "Privileges",
+   "title": "من يرى ماذا",
+   "title_en": "Who sees what",
+   "title_px": 104,
+   "items": [
+    "منح على مستوى الجدول",
+    "ومنح على مستوى العمود",
+    "والسحب عند تغيّر الدور"
+   ],
+   "id": "db-design-chapter-14-p07",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "الصلاحيات تُمنح على مستوى الجدول أو العمود أو الإجراء، وتُسحب حين يتغيّر دور الشخص. والقاعدة أن تُمنح أقلّ ما يكفي للعمل: قراءة فقط للمحلّل، وكتابة على جداول محدّدة للتطبيق، وإدارة كاملة للمسؤول. والصلاحية الواسعة تُنسى ولا تُسحب إلا إذا كانت هناك مراجعة دورية.",
+   "duration": 29.66
+  },
+  {
+   "template": "section",
+   "kicker": "التعاون",
+   "kicker_en": "Cooperation",
+   "title": "أدوار تتقاطع",
+   "title_en": "Roles that overlap",
+   "title_px": 104,
+   "items": [
+    "المتطلبات من المستخدمين",
+    "والتصميم من المصمّم",
+    "والتشغيل من المسؤول"
+   ],
+   "id": "db-design-chapter-14-p08",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "الأدوار تتقاطع في المشروع الواحد: المتطلبات تأتي من المستخدمين، والتصميم من المصمّم بالتشاور معهم، والتشغيل من المسؤول، والمبرمج بينهم جميعًا. ومن يفهم الخريطة يعرف من يسأل عن ماذا، وهذا يوفّر وقتًا أكبر مما يوفّره أي توثيق مكتوب بعد فوات الأوان.",
+   "duration": 27.59
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "Takeaway",
+   "title": "الأدوار تُصمّم",
+   "title_en": "Roles shape the design",
+   "title_px": 96,
+   "items": [
+    "اعرف من يستعمل ماذا",
+    "فالصلاحيات تتبع الاستعمال",
+    "والتصميم يبدأ من الأدوار"
+   ],
+   "id": "db-design-chapter-14-p09",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "الخلاصة أنّ معرفة المستخدمين ليست عملًا إداريًا بل جزء من التصميم: من يعرف أن المحلّل يحتاج قراءة واسعة والتطبيق يحتاج كتابة ضيقة يصمّم الصلاحيات والواجهات صحيحة من أول مرة. ومن يتجاهل الأدوار يبني نظامًا يصل فيه كل مستخدم إلى كل شيء، ثم يُصلح ذلك بعد أول حادثة.",
+   "duration": 32.41
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "لغة الاستعلامات البنيوية",
+   "title_en": "Structured Query Language",
+   "title_px": 88,
+   "byline": "لغة الاستعلامات البنيوية",
+   "url": "/book/db-design/chapter-sql/index/",
+   "note": "Database Design — 2nd Edition — Adrienne Watt & Nelson Eng (CC BY 4.0) · creativecommons.org/licenses/by/4.0",
+   "id": "db-design-chapter-14-closing",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18,
+   "narration": "فإن أردت أن تنتقل من التصميم إلى الاستعلام، فالفصل التالي يبدأ باللغة البنيوية للاستعلامات.",
+   "duration": 9.66
+  }
+ ],
+ "provenance": {
+  "page": "content/db-design/chapter-14--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

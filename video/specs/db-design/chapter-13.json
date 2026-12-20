@@ -1,0 +1,222 @@
+{
+ "id": "db-design/chapter-13",
+ "book": "db-design",
+ "title": "Database Development Process (عملية تطوير قاعدة البيانات)",
+ "head_left": "Database Design (تصميم قواعد البيانات)",
+ "head_right": "Chapter 13 · Database Development Process (الفصل الثالث عشر: عملية تطوير قاعدة البيانات)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 8.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "الفصل الثالث عشر",
+   "eyebrow_en": "Chapter 13",
+   "title": "عملية تطوير قاعدة البيانات",
+   "title_en": "Database Development Process",
+   "title_px": 104,
+   "byline": "Database Design · Adrienne Watt & Nelson Eng",
+   "lede": "مراحل متتابعة من المتطلبات إلى الصيانة، والقفز بينها هو ما يكلّف.",
+   "stats": [
+    {
+     "value": "6",
+     "label": "مراحل في الدورة"
+    },
+    {
+     "value": "1",
+     "label": "وثيقة تُثبت الفهم"
+    }
+   ],
+   "id": "db-design-chapter-13-p01",
+   "reveal_at": "auto",
+   "narration": "الفصل الثالث عشر يصف كيف تُبنى قاعدة البيانات في مشروع حقيقي: دورة حياة تمرّ من المتطلبات إلى التحليل إلى التصميم إلى التنفيذ ثم الصيانة. والقيمة العملية أنه يبيّن أن القفز إلى الجداول قبل الاتفاق على المتطلبات هو أغلى خطأ في المشروع.",
+   "item_px": 34,
+   "item_pad": 18,
+   "duration": 28.28
+  },
+  {
+   "template": "section",
+   "kicker": "الدورة",
+   "kicker_en": "The cycle",
+   "title": "الشلال",
+   "title_en": "Waterfall",
+   "title_px": 104,
+   "items": [
+    "مراحل متتابعة",
+    "كل مرحلة تُنهى قبل التالية",
+    "والرجوع إلى الخلف مكلف"
+   ],
+   "id": "db-design-chapter-13-p02",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "النموذج التقليدي هو الشلال: مراحل متتابعة، تُنهى كل واحدة قبل أن تبدأ التالية، ولا يعود المشروع إلى مرحلة سابقة إلا بكلفة. وهذا النموذج يناسب المشاريع التي تُعرف متطلباتها مبكرًا، ويُظهر قيمة المراحل نفسها أكثر مما يُظهر قيمة الترتيب الصارم.",
+   "duration": 26.9
+  },
+  {
+   "template": "section",
+   "kicker": "دورة القاعدة",
+   "kicker_en": "The database life cycle",
+   "title": "دورة داخل دورة",
+   "title_en": "A cycle inside a cycle",
+   "title_px": 96,
+   "items": [
+    "مراحل خاصة بالبيانات",
+    "تبدأ من المتطلبات",
+    "وتنتهي بالصيانة"
+   ],
+   "id": "db-design-chapter-13-p03",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "دورة حياة قاعدة البيانات تجري داخل دورة تطوير النظام: لها مراحلها الخاصة التي تبدأ بجمع متطلبات البيانات وتنتهي بالصيانة. والفرق أنها تُعنى بالبيانات نفسها لا بالشيفرة، فما يُنتج في كل مرحلة وثيقة عن البيانات لا برنامجًا يعمل.",
+   "duration": 25.52
+  },
+  {
+   "template": "section",
+   "kicker": "المتطلبات",
+   "kicker_en": "Requirements",
+   "title": "ما يريده المستخدمون",
+   "title_en": "What the users want",
+   "title_px": 88,
+   "items": [
+    "تشاور بين أصحاب المصلحة",
+    "واتفاق بينهم على المطلوب",
+    "ووثيقة متطلبات البيانات"
+   ],
+   "id": "db-design-chapter-13-p04",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "تحديد المتطلبات يشمل التشاور بين أصحاب المصلحة والاتفاق بينهم على ما يريدونه من النظام، ويُعبَّر عنه ببيان متطلبات. وتُكتب وثيقة متطلبات البيانات لتأكيد فهم المتطلبات مع المستخدم، فهي الوسيلة التي يكشف بها الاتفاق قبل أن يُبنى شيء.",
+   "duration": 25.52
+  },
+  {
+   "template": "section",
+   "kicker": "التحليل",
+   "kicker_en": "Analysis",
+   "title": "من البيان إلى المواصفة",
+   "title_en": "From statement to spec",
+   "title_px": 88,
+   "items": [
+    "يبدأ ببيان المتطلبات",
+    "وينتهي بمواصفة للنظام",
+    "ويُتحقَّق من الفهم مع المستخدم"
+   ],
+   "id": "db-design-chapter-13-p05",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "مرحلة التحليل تبدأ بالنظر في بيان المتطلبات وتنتهي بإنتاج مواصفة للنظام. وفيها يُتحقَّق من الفهم: ما الذي يعنيه المستخدم بكلمة معيّنة، وما الحالات الحدّية التي لم يذكرها. والمواصفة هي ما يُبنى عليه التصميم، فإن كانت غامضة صار التصميم تخمينًا.",
+   "duration": 26.9
+  },
+  {
+   "template": "section",
+   "kicker": "التصميم",
+   "kicker_en": "Design",
+   "title": "كيف يُبنى",
+   "title_en": "How it is built",
+   "title_px": 104,
+   "items": [
+    "منطقي ثم مادي",
+    "ووثائق تصميم مفصّلة",
+    "ولا يبدأ قبل المواصفة"
+   ],
+   "id": "db-design-chapter-13-p06",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "مرحلة التصميم تبدأ بمواصفة النظام وتُنتج وثائق تصميم تصف بالتفصيل كيفية بناء النظام. وفيها يُفصل المنطقي عن المادي: ما هي الكيانات والعلاقات، ثم كيف تُنفَّذ في نظام إدارة قواعد بيانات بعينه، بأي أنواع وأي فهارس وأي قيود.",
+   "duration": 25.52
+  },
+  {
+   "template": "section",
+   "kicker": "التنفيذ",
+   "kicker_en": "Implementation",
+   "title": "البناء والتحميل",
+   "title_en": "Build and load",
+   "title_px": 96,
+   "items": [
+    "إنشاء الجداول والقيود",
+    "والتطبيقات التي تستهلكها",
+    "وتحميل كمي للبيانات القائمة"
+   ],
+   "id": "db-design-chapter-13-p07",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "التنفيذ هو إنشاء الجداول والقيود والواجهات، ثم تحميل البيانات القائمة. والتحميل الكمي نقل كميات كبيرة من البيانات القديمة إلى القاعدة الجديدة، وهو موضع تُكتشف فيه أخطاء التصميم: بيانات لا تنطبق عليها القيود، وقيم لا تُقبل، وحالات لم تذكرها المتطلبات.",
+   "duration": 26.9
+  },
+  {
+   "template": "section",
+   "kicker": "الصيانة",
+   "kicker_en": "Maintenance",
+   "title": "ما بعد التشغيل",
+   "title_en": "After go-live",
+   "title_px": 96,
+   "items": [
+    "تعديلات على المخطط",
+    "وترقية البيانات",
+    "والدورة تعود إلى المتطلبات"
+   ],
+   "id": "db-design-chapter-13-p08",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "بعد التشغيل تبدأ الصيانة، وهي أطول المراحل في عمر أي نظام: تعديلات على المخطط، وترقية للبيانات، وتحسين للأداء. وفيها تعود الدورة إلى المتطلبات من جديد، لأن كل تغيير في العمل يبدأ بمطلب جديد، وهكذا تُدار القاعدة على مدى سنوات لا على مدى مشروع واحد.",
+   "duration": 30.34
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "Takeaway",
+   "title": "الترتيب يحمي",
+   "title_en": "Order is the protection",
+   "title_px": 104,
+   "items": [
+    "كل مرحلة تُخرج ما تستهلكه التالية",
+    "والقفز يكلّف أضعافًا",
+    "والتوثيق جزء من العمل لا زيادة"
+   ],
+   "id": "db-design-chapter-13-p09",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "الخلاصة أنّ قيمة هذه المراحل في ترتيبها: كل مرحلة تُخرج وثيقة تستهلكها التالية، فإذا قفزت إلى الجداول بلا متطلبات مكتوبة بنيت على تخمين. والتصحيح في مرحلة المتطلبات سطر واحد، وفي مرحلة التشغيل إعادة بناء وترحيل بيانات، ولهذا يُقال إنّ الترتيب نفسه هو الحماية.",
+   "duration": 29.66
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مستخدمو قاعدة البيانات",
+   "title_en": "Database Users",
+   "title_px": 88,
+   "byline": "مستخدمو قاعدة البيانات",
+   "url": "/book/db-design/chapter-14/index/",
+   "note": "Database Design — 2nd Edition — Adrienne Watt & Nelson Eng (CC BY 4.0) · creativecommons.org/licenses/by/4.0",
+   "id": "db-design-chapter-13-closing",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18,
+   "narration": "فإن أردت أن تعرف من يستعمل القاعدة وبأي صلاحيات، فالفصل التالي عن مستخدمي قاعدة البيانات.",
+   "duration": 10.34
+  }
+ ],
+ "provenance": {
+  "page": "content/db-design/chapter-13--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

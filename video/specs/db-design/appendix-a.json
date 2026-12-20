@@ -1,0 +1,203 @@
+{
+ "id": "db-design/appendix-a",
+ "book": "db-design",
+ "title": "University Registration Data Model Example (الملحق A: نموذج بيانات تسجيل في جامعة)",
+ "head_left": "Database Design (تصميم قواعد البيانات)",
+ "head_right": "Appendix A · University Registration Data Model Example (الملحق A: نموذج بيانات تسجيل في جامعة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 8.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "الملحق A",
+   "eyebrow_en": "Appendix A",
+   "title": "الملحق A: نموذج بيانات تسجيل في جامعة",
+   "title_en": "Appendix A: University Registration Data Model Example",
+   "title_px": 104,
+   "byline": "Database Design · Adrienne Watt & Nelson Eng",
+   "lede": "خطوات التصميم الخمس على مثال تسجيل جامعي واحد، من البذور إلى المخطط النهائي.",
+   "stats": [
+    {
+     "value": "5",
+     "label": "خطوات تصميم"
+    },
+    {
+     "value": "4",
+     "label": "كيانات"
+    }
+   ],
+   "id": "db-design-appendix-a-p01",
+   "reveal_at": "auto",
+   "narration": "الملحق الأول يعرض عملية التصميم كاملة على مثال واحد: تسجيل الطلاب في مقررات الجامعة. وهذه هي الخطوات التي مرّت مفصّلة في الفصول السابقة، مجموعة هنا بترتيبها حتى يُرى المسار من أوله إلى آخره.",
+   "item_px": 34,
+   "item_pad": 18,
+   "duration": 22.76
+  },
+  {
+   "template": "section",
+   "kicker": "البذور",
+   "kicker_en": "Kernels",
+   "title": "أول ما يُكتب",
+   "title_en": "Where it starts",
+   "title_px": 104,
+   "items": [
+    "أسماء تُستخرج من الوصف",
+    "لا أعمدة ولا أنواع بعد",
+    "والأسماء عادة أسماء أشياء"
+   ],
+   "id": "db-design-appendix-a-p02",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "الخطوة الأولى هي تحديد البذور: الأسماء التي يتكرّر ذكرها في وصف العمل. وفي مثال الجامعة تظهر أربعة: الطالب والمقرر والمحاضر والتسجيل. لاحظ أن هذه الخطوة لا تنتج جدولًا ولا عمودًا، بل قائمة أسماء تُراجَع مع صاحب العمل قبل أن يُبنى عليها شيء.",
+   "duration": 28.97
+  },
+  {
+   "template": "section",
+   "kicker": "الخصائص",
+   "kicker_en": "Attributes",
+   "title": "لكل اسم صفاته",
+   "title_en": "Attributes per entity",
+   "title_px": 96,
+   "items": [
+    "خصائص كل كيان",
+    "والتطبيع قبل المتابعة",
+    "والمفتاح من الخصائص"
+   ],
+   "id": "db-design-appendix-a-p03",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "ثم تُوثَّق خصائص كل كيان: الطالب له رقم واسم ومنطقة ومحاضر مسؤول، والمقرر له رمز وعنوان وساعات ومقاعد ومحاضر. والمهم هنا أن يُتحقّق من التطبيع قبل المتابعة، لأن خاصية في الكيان الخطأ تُكلّف تصحيحًا في كل ما يُبنى بعدها.",
+   "duration": 26.9
+  },
+  {
+   "template": "section",
+   "kicker": "المخطط",
+   "kicker_en": "The diagram",
+   "title": "الرسم الأول",
+   "title_en": "The first diagram",
+   "title_px": 104,
+   "items": [
+    "مخطط كيانات وعلاقات أولي",
+    "العلاقات بين الأسماء",
+    "والمفتاح في كل كيان"
+   ],
+   "id": "db-design-appendix-a-p04",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "يُرسم بعد ذلك مخطط كيانات وعلاقات أولي: كل بذرة في مستطيل، والعلاقات بينها بخطوط تحمل درجة الارتباط. ويُحدَّد في كل كيان مفتاحه، وفي مثال الجامعة يصير رقم الطالب ورمز المقرر معًا مفتاحًا لجدول التسجيل، لأن الطالب قد يسجّل في أكثر من مقرر.",
+   "duration": 28.97
+  },
+  {
+   "template": "section",
+   "kicker": "المراجعة",
+   "kicker_en": "Review",
+   "title": "المستخدم يقرأ",
+   "title_en": "The user reads it",
+   "title_px": 96,
+   "items": [
+    "العرض على المستخدمين",
+    "وأسماء تعرفها المنظمة",
+    "والتعديل بعد المراجعة"
+   ],
+   "id": "db-design-appendix-a-p05",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "المخطط الأول يُعرض على المستخدمين قبل أي بناء، لأنهم وحدهم يعرفون إن كان قد نسي شيئًا أو سمّى شيئًا بغير اسمه. وتُدخل التعديلات بعد هذه المراجعة، وهي أرخص تعديلات المشروع كلها، لأنها لا تكلّف إلا رسمًا لا بيانات.",
+   "duration": 26.21
+  },
+  {
+   "template": "section",
+   "kicker": "التحقق",
+   "kicker_en": "Verification",
+   "title": "الاختبار النهائي",
+   "title_en": "The final check",
+   "title_px": 96,
+   "items": [
+    "أسئلة على المخطط",
+    "هل يجيب عن كل سؤال؟",
+    "وإلا عاد التعديل"
+   ],
+   "id": "db-design-appendix-a-p06",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "الخطوة الأخيرة أن يُختبر المخطط بأسئلة من العمل: من الطلاب المسجّلون في مقرر كذا؟ ما متوسط درجات مقرر؟ ومن المحاضر المسؤول؟ فإن أجاب المخطط عن الأسئلة بلا التواء فهو جاهز، وإن احتاج سؤال إلى جدول غير موجود عاد التعديل إلى الخطوة السابقة.",
+   "duration": 28.97
+  },
+  {
+   "template": "section",
+   "kicker": "الجداول",
+   "kicker_en": "Tables",
+   "title": "من الرسم إلى الجداول",
+   "title_en": "From diagram to tables",
+   "title_px": 88,
+   "items": [
+    "كل كيان جدول",
+    "وكل علاقة كثيرة لكثير جدول",
+    "والمفتاح المركّب من الطرفين"
+   ],
+   "id": "db-design-appendix-a-p07",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "عند الانتقال إلى الجداول يصير كل كيان جدولًا، وتصير كل علاقة كثيرة لكثير جدولًا ثالثًا يحمل مفتاحي الطرفين. وبهذا يظهر جدول التسجيل بثلاثة أعمدة أساسية: رقم الطالب ورمز المقرر وتاريخ التسجيل، ثم الدرجة النهائية بعد أن تُرصد.",
+   "duration": 25.52
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "Takeaway",
+   "title": "المسار نفسه دائمًا",
+   "title_en": "The same path every time",
+   "title_px": 96,
+   "items": [
+    "بذور ثم خصائص",
+    "ثم مخطط ثم مراجعة",
+    "ثم تحقق قبل البناء"
+   ],
+   "id": "db-design-appendix-a-p08",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "الخلاصة أن المسار واحد في كل مشروع: بذور ثم خصائص ثم مخطط ثم مراجعة ثم تحقق. والمثال الجامعي لا يعلّم جدولًا بعينه، بل يعلّم أن هذه الخطوات إذا نُفّذت بترتيبها قلّ الخطأ، وإذا قُفز إلى الجداول مباشرة ظهر النقص بعد أن صار تصحيحه مكلفًا.",
+   "duration": 30.34
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الملحق B: تمارين مخطط الكيانات والعلاقات",
+   "title_en": "Appendix B: Sample ERD Exercises",
+   "title_px": 80,
+   "byline": "الملحق B: تمارين مخطط الكيانات والعلاقات",
+   "url": "/book/db-design/appendix-b/index/",
+   "note": "Database Design — 2nd Edition — Adrienne Watt & Nelson Eng (CC BY 4.0) · creativecommons.org/licenses/by/4.0",
+   "id": "db-design-appendix-a-closing",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18,
+   "narration": "فإن أردت أن تتدرّب على هذه الخطوات بنفسك، فالملحق التالي مجموعة تمارين على مخطط الكيانات والعلاقات.",
+   "duration": 11.03
+  }
+ ],
+ "provenance": {
+  "page": "content/db-design/appendix-a--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

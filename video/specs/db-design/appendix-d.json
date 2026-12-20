@@ -1,0 +1,184 @@
+{
+ "id": "db-design/appendix-d",
+ "book": "db-design",
+ "title": "SQL Lab with Solution (الملحق D: مختبر SQL مع الحلول)",
+ "head_left": "Database Design (تصميم قواعد البيانات)",
+ "head_right": "Appendix D · SQL Lab with Solution (الملحق D: مختبر SQL مع الحلول)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 8.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "الملحق D",
+   "eyebrow_en": "Appendix D",
+   "title": "الملحق D: مختبر SQL مع الحلول",
+   "title_en": "Appendix D: SQL Lab with Solution",
+   "title_px": 104,
+   "byline": "Database Design · Adrienne Watt & Nelson Eng",
+   "lede": "سكربت جاهز، وأسئلة متزايدة الصعوبة، وطريقة للتحقق من كل إجابة.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "سكربت جاهز"
+    },
+    {
+     "value": "4",
+     "label": "مستويات أسئلة"
+    }
+   ],
+   "id": "db-design-appendix-d-p01",
+   "reveal_at": "auto",
+   "narration": "الملحق الأخير مختبر عملي: سكربت يُنزَّل ويُنفَّذ فيُنشئ القاعدة وبياناتها، ثم أسئلة تبدأ بسيطة وتتدرّج إلى تجميع وربط. والغرض أن يُكتب الاستعلام ويُجرَّب ويُقارَن ناتجه، لا أن يُقرأ.",
+   "item_px": 34,
+   "item_pad": 18,
+   "duration": 19.31
+  },
+  {
+   "template": "section",
+   "kicker": "البداية",
+   "kicker_en": "Setup",
+   "title": "السكربت أولًا",
+   "title_en": "Run the script",
+   "title_px": 96,
+   "items": [
+    "نزّل السكربت",
+    "ونفّذه في القاعدة",
+    "وتحقّق من الجداول والصفوف"
+   ],
+   "id": "db-design-appendix-d-p02",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "يبدأ المختبر بتنزيل سكربت جاهز وتنفيذه، فينشئ الجداول ويملؤها ببيانات تجريبية. وقبل أي سؤال يُتحقّق من أن الجداول موجودة وعدد صفوفها معقول، لأن استعلامًا يُنفَّذ على قاعدة ناقصة يعطي نتيجة فارغة تُقرأ خطأً كأنها جواب.",
+   "duration": 24.14
+  },
+  {
+   "template": "section",
+   "kicker": "القراءة",
+   "kicker_en": "Reading",
+   "title": "اعرف الجداول",
+   "title_en": "Know the tables",
+   "title_px": 104,
+   "items": [
+    "أسماء الجداول والأعمدة",
+    "والمفاتيح بينها",
+    "ومن أين تُقرأ البيانات"
+   ],
+   "id": "db-design-appendix-d-p03",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "قبل كتابة أول استعلام تُقرأ بنية القاعدة: أسماء الجداول وأعمدتها، وأي عمود مفتاح في أي جدول. وهذا يوفّر وقتًا أكثر مما يكلّف، لأن معظم الاستعلامات الخاطئة سببها عمود اختير من جدول آخر، أو ربط بين عمودين لا يمثّلان المفتاح نفسه.",
+   "duration": 27.59
+  },
+  {
+   "template": "section",
+   "kicker": "التدرّج",
+   "kicker_en": "Graded tasks",
+   "title": "من سؤال إلى سؤال",
+   "title_en": "Task by task",
+   "title_px": 96,
+   "items": [
+    "اختيار وتصفية أولًا",
+    "ثم ترتيب وتجميع",
+    "ثم ربط جدولين"
+   ],
+   "id": "db-design-appendix-d-p04",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "الأسئلة متدرّجة: تبدأ باختيار أعمدة وتصفية بشرط، ثم ترتيب الناتج، ثم تجميع وعدّ، ثم ربط جدولين في استعلام واحد. والانتقال بالسؤال درجةً واحدة يجعل الخطأ سهل التحديد، لأن كل درجة تضيف جملة واحدة تُعرف وظيفتها.",
+   "duration": 24.14
+  },
+  {
+   "template": "section",
+   "kicker": "التحقق",
+   "kicker_en": "Checking",
+   "title": "قارن الناتج",
+   "title_en": "Compare the result",
+   "title_px": 104,
+   "items": [
+    "الناتج متوقّع قبل التنفيذ",
+    "والعدد يُتحقّق منه",
+    "والفرق يُفسَّر لا يُهمل"
+   ],
+   "id": "db-design-appendix-d-p05",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "لكل سؤال حلّ في المختبر، والطريقة أن تتوقّع الناتج قبل التنفيذ ثم تقارن. وإن اختلف العدد فُسّر الفرق: شرط زائد، أو صفوف فارغة لم تُستثنَ، أو ربط بلا شرط ضاعف الصفوف. والتفسير هو ما يجعل التجربة تعلّمًا لا مجرد محاولة.",
+   "duration": 27.59
+  },
+  {
+   "template": "section",
+   "kicker": "الخاتمة",
+   "kicker_en": "Closing",
+   "title": "من المختبر إلى العمل",
+   "title_en": "From lab to work",
+   "title_px": 88,
+   "items": [
+    "جرّب على نسخة",
+    "واقرأ الشرط قبل التنفيذ",
+    "واحفظ الاستعلام الناجح"
+   ],
+   "id": "db-design-appendix-d-p06",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "ما يُتعلَّم في المختبر ينتقل إلى العمل بقاعدتين: التجربة على نسخة لا على قاعدة حقيقية، وقراءة الشرط قبل تنفيذ أي تحديث أو حذف. ويُحفظ الاستعلام الذي نجح مع تعليق يشرح ما يجيبه، فيصير جزءًا من معرفة الفريق لا من ذاكرة كاتبه.",
+   "duration": 28.28
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "Takeaway",
+   "title": "التطبيق يُثبّت",
+   "title_en": "Practice fixes it",
+   "title_px": 96,
+   "items": [
+    "قاعدة جاهزة تختصر الوقت",
+    "والتدرّج يكشف الخطأ",
+    "والتفسير هو التعلّم"
+   ],
+   "id": "db-design-appendix-d-p07",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "الخلاصة أن الكتاب يُغلق بمختبر لا بفصل نظري: قاعدة جاهزة تختصر وقت الإعداد، وأسئلة متدرّجة تكشف موضع الخطأ، وتفسير الفرق بين المتوقّع والناتج هو التعلّم الحقيقي. ومن أنهى هذه الأسئلة يكون قد كتب استعلامات بنفسه لا قرأها.",
+   "duration": 25.52
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أتممت الكتاب",
+   "title_en": "You finished the book",
+   "title_px": 104,
+   "byline": "تصميم قواعد البيانات",
+   "url": "/book/db-design/",
+   "note": "Database Design — 2nd Edition — Adrienne Watt & Nelson Eng (CC BY 4.0) · creativecommons.org/licenses/by/4.0",
+   "id": "db-design-appendix-d-closing",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18,
+   "narration": "بهذا يُختم الكتاب. وإن أردت أن تعود إلى أوله، فمن صفحة الكتاب تبدأ من الفصل الأول: ما قبل ظهور أنظمة قواعد البيانات ودورها.",
+   "duration": 15.86
+  }
+ ],
+ "provenance": {
+  "page": "content/db-design/appendix-d--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

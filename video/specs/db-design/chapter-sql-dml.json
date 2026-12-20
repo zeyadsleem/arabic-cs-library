@@ -1,0 +1,222 @@
+{
+ "id": "db-design/chapter-sql-dml",
+ "book": "db-design",
+ "title": "SQL Data Manipulation Language (معالجة البيانات في SQL)",
+ "head_left": "Database Design (تصميم قواعد البيانات)",
+ "head_right": "Chapter 16 · SQL Data Manipulation Language (الفصل السادس عشر: معالجة البيانات في SQL)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 8.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "الفصل السادس عشر",
+   "eyebrow_en": "Chapter 16",
+   "title": "معالجة البيانات في SQL",
+   "title_en": "SQL Data Manipulation Language",
+   "title_px": 104,
+   "byline": "Database Design · Adrienne Watt & Nelson Eng",
+   "lede": "الاختيار والتصفية والترتيب والتجميع، وأربع أدوات تُقرأ بها البيانات.",
+   "stats": [
+    {
+     "value": "4",
+     "label": "جمل أساسية"
+    },
+    {
+     "value": "1",
+     "label": "قاعدة للتجميع"
+    }
+   ],
+   "id": "db-design-chapter-sql-dml-p01",
+   "reveal_at": "auto",
+   "narration": "الفصل السادس عشر يعالج البيانات بعد أن صار لها بنية: كيف تُختار الأعمدة والصفوف، وكيف تُصفّى بشرط، وكيف تُرتَّب، وكيف تُجمَّع لتحسب مجموعًا أو متوسطًا. وهذه الجمل الأربع هي معظم ما يُكتب في العمل اليومي.",
+   "item_px": 34,
+   "item_pad": 18,
+   "duration": 24.14
+  },
+  {
+   "template": "section",
+   "kicker": "الاختيار",
+   "kicker_en": "Selection",
+   "title": "ما تُخرجه",
+   "title_en": "What comes out",
+   "title_px": 104,
+   "items": [
+    "أعمدة مسمّاة بعد الاختيار",
+    "والنجمة تعني كل الأعمدة",
+    "والجداول تُذكر بعده"
+   ],
+   "id": "db-design-chapter-sql-dml-p02",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "عبارة الاختيار تحدد الأعمدة التي تريدها ثم الجداول التي تقرأ منها. ويمكن كتابة أسماء الأعمدة صريحة، وهي العادة الأفضل لأنها تُظهر ما يعتمد عليه التقرير، أو استخدام النجمة لجلب الكل، وهي مقبولة في الاستكشاف لا في الشيفرة التي تُنشر.",
+   "duration": 26.9
+  },
+  {
+   "template": "section",
+   "kicker": "التصفية",
+   "kicker_en": "Filtering",
+   "title": "معيار الاختيار",
+   "title_en": "The where criterion",
+   "title_px": 96,
+   "items": [
+    "شرط على الصفوف",
+    "ومقارنات وعمليات منطقية",
+    "والنص يحتاج علامات تنصيص"
+   ],
+   "id": "db-design-chapter-sql-dml-p03",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "جملة الشرط تُبقي الصفوف التي تحقّقه وحدها، وفيها مقارنات تساوٍ وعدم تساوٍ وأكبر وأصغر، وتُجمع بعمليات منطقية. والقاعدة العملية أن تُكتب الشروط كما تُقال: كل ما يجب أن يتحقّق معًا يُوصل بشرط الجمع، وكل بديل يُوصل بشرط الفصل.",
+   "duration": 26.21
+  },
+  {
+   "template": "section",
+   "kicker": "الأنماط",
+   "kicker_en": "Patterns",
+   "title": "بحث بالشكل",
+   "title_en": "Search by shape",
+   "title_px": 104,
+   "items": [
+    "محرف بديل لعدد من الحروف",
+    "ومحرف بديل لحرف واحد",
+    "والبحث لا يميّز الحالة عادةً"
+   ],
+   "id": "db-design-chapter-sql-dml-p04",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "للبحث عن نصّ لا تعرفه كاملًا تُستخدم الأنماط: محرف بديل يقف مكان أي عدد من الحروف، وآخر يقف مكان حرف واحد. وتُستعمل مع جملة الشرط على عمود نصّي، وهي كافية للبحث بالبداية أو النهاية أو بجزء في الوسط، بلا حاجة إلى مطابقة كاملة.",
+   "duration": 29.66
+  },
+  {
+   "template": "section",
+   "kicker": "الترتيب",
+   "kicker_en": "Ordering",
+   "title": "ترتيب النتيجة",
+   "title_en": "Ordering the result",
+   "title_px": 96,
+   "items": [
+    "ترتيب حسب عمود أو أكثر",
+    "تصاعدي أو تنازلي",
+    "والترتيب ليس افتراضيًا"
+   ],
+   "id": "db-design-chapter-sql-dml-p05",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "بدون جملة ترتيب لا توجد نتيجة مرتّبة: النظام يعيد الصفوف بترتيب لا يُضمن، وقد يتغيّر مع تغيّر الخطة أو إضافة فهرس. فمن يريد ترتيبًا يطلبه صريحًا بعمود أو أكثر، وللنصوص ترتيب أبجدي بحسب البايت لا بحسب المعنى اللغوي.",
+   "duration": 26.21
+  },
+  {
+   "template": "section",
+   "kicker": "التجميع",
+   "kicker_en": "Grouping",
+   "title": "مجموعات وحساب",
+   "title_en": "Groups and counting",
+   "title_px": 96,
+   "items": [
+    "تجميع حسب عمود",
+    "وعدّ أو مجموع أو متوسط",
+    "ولا تُختار أعمدة غير مجمّعة"
+   ],
+   "id": "db-design-chapter-sql-dml-p06",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "التجميع يجمع الصفوف التي تتشارك قيمة في عمود، ثم يحسب على كل مجموعة عددًا أو مجموعًا أو متوسطًا. والقاعدة أن كل عمود في الاختيار يجب أن يكون مجمّعًا أو داخل دالة حسابية، وإلا كان الطلب غامضًا، ويرفضه النظام في الوضع الصارم.",
+   "duration": 28.28
+  },
+  {
+   "template": "section",
+   "kicker": "الربط",
+   "kicker_en": "Joining",
+   "title": "قراءة من جدولين",
+   "title_en": "Reading two tables",
+   "title_px": 96,
+   "items": [
+    "ربط بشرط بين مفتاحين",
+    "والربط بلا شرط يُنتج ضربًا",
+    "والشرط هو ما يمنع الخلط"
+   ],
+   "id": "db-design-chapter-sql-dml-p07",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "قراءة بيانات من جدولين تحتاج ربطًا بشرط يساوي مفتاحًا في أحدهما بمفتاح في الآخر. ونسيان الشرط يُنتج كل تركيب ممكن بين الصفوف، فتظهر أرقام مضاعفة لا يعرف قارئها من أين جاءت، وهذا أشهر خطأ في التقارير المكتوبة على عجل.",
+   "duration": 26.9
+  },
+  {
+   "template": "section",
+   "kicker": "التعديل",
+   "kicker_en": "Changing data",
+   "title": "إدراج وتحديث وحذف",
+   "title_en": "Insert, update, delete",
+   "title_px": 96,
+   "items": [
+    "الإدراج يسمّي الأعمدة",
+    "والتحديث يحتاج شرطًا",
+    "والحذف بلا شرط يفرّغ الجدول"
+   ],
+   "id": "db-design-chapter-sql-dml-p08",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 24,
+   "narration": "أوامر التغيير ثلاثة: إدراج صفّ جديد، وتحديث صفوف موجودة، وحذف صفوف. والقاعدة التي تُحفظ أن كل تحديث وكل حذف يحتاج شرطًا صريحًا، لأن الأمر بلا شرط يطال كل الصفوف. ولهذا تُجرَّب هذه الأوامر على نسخة، ويُقرأ الشرط قبل تنفيذه لا بعده.",
+   "duration": 28.28
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "Takeaway",
+   "title": "أربع جمل تكفي",
+   "title_en": "Four clauses carry the work",
+   "title_px": 96,
+   "items": [
+    "اختيار ثم تصفية",
+    "وترتيب ثم تجميع",
+    "والشرط هو ما يحمي البيانات"
+   ],
+   "id": "db-design-chapter-sql-dml-p09",
+   "reveal_at": "auto",
+   "item_px": 38,
+   "item_pad": 22,
+   "narration": "الخلاصة أنّ أربع جمل تكفي لمعظم العمل اليومي: الاختيار والتصفية والترتيب والتجميع، ومعها الربط حين تحتاج جدولين. وأهم ما فيها الشرط: هو ما يحدّد أي الصفوف تخرج، وهو ما يحمي البيانات من تحديث أو حذف يطال كل شيء.",
+   "duration": 26.21
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الملحق A: نموذج بيانات تسجيل في جامعة",
+   "title_en": "Appendix A: University Registration Data Model Example",
+   "title_px": 80,
+   "byline": "الملحق A: نموذج بيانات تسجيل في جامعة",
+   "url": "/book/db-design/appendix-a/index/",
+   "note": "Database Design — 2nd Edition — Adrienne Watt & Nelson Eng (CC BY 4.0) · creativecommons.org/licenses/by/4.0",
+   "id": "db-design-chapter-sql-dml-closing",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18,
+   "narration": "فإن أردت أن ترى النموذج كاملًا في مثال واحد، فالملحق الأول يعرض نموذج تسجيل جامعي من أوله إلى آخره.",
+   "duration": 13.1
+  }
+ ],
+ "provenance": {
+  "page": "content/db-design/chapter-sql-dml--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}
