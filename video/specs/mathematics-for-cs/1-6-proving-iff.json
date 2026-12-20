@@ -130,7 +130,8 @@
   "provenance": {
     "page": "content/mathematics-for-cs/ch01-what-is-a-proof--sec-proving-iff.md",
     "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent",
-    "durations": "measured from the film's own cuts, read at 4 fps; the film runs 91.07 s and the scene durations sum to it"
+    "durations": "measured from the film's own cuts, read at 4 fps; the film runs 91.07 s and the scene durations sum to it",
+    "cards": "the durations are measured from the film; the cards themselves have not been read against the film frame by frame, so a wording difference between a card and its film would not have been caught by this pass"
   },
   "version": 1
 }
