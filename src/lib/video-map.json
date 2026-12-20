@@ -6459,6 +6459,26 @@
       "sha256": "5a09fe1550bcf4a323fd44d076f5cb951e60bf640e896226895487739796a0dd",
       "added": "2026-12-20"
     },
+    "/book/hello-algo/chapter_tree/array_representation_of_tree/": {
+      "label": "الفصل السابع · التمثيل المصفوفي للأشجار الثنائية",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_tree--array_representation_of_tree.mp4",
+      "poster": "/media/hello-algo/chapter_tree--array_representation_of_tree-poster.jpg",
+      "captions": "/media/hello-algo/chapter_tree--array_representation_of_tree.ar.vtt",
+      "duration": "1:47",
+      "bytes": 2354761,
+      "sha256": "89fcd34d44c5157a0d2c72c27728c4236d2d1438f974a1a0f9482395ae11f867",
+      "added": "2026-12-20"
+    },
+    "/book/hello-algo/chapter_tree/binary_search_tree/": {
+      "label": "الفصل السابع · شجرة البحث الثنائية",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_tree--binary_search_tree.mp4",
+      "poster": "/media/hello-algo/chapter_tree--binary_search_tree-poster.jpg",
+      "captions": "/media/hello-algo/chapter_tree--binary_search_tree.ar.vtt",
+      "duration": "2:13",
+      "bytes": 2747257,
+      "sha256": "26b1ddcc32dc913ac033b8e2486d9b92f4761e0ed0307913c561485c90dc34d0",
+      "added": "2026-12-20"
+    },
     "/book/hello-algo/chapter_backtracking/index/": {
       "label": "الفصل الثالث عشر · التتبع الرجعي",
       "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_backtracking--index.mp4",
