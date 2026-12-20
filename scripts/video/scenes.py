@@ -369,6 +369,12 @@ def closing(scene: dict) -> str:
     only when there is a line to draw and neither rule applies, and the headline
     takes the no-line gap in exactly those cases.
 
+    The promotion has a guard, added 20 Dec: a byline that would need more than one
+    line in the headline slot keeps the card's own headline instead. The build measures
+    the promoted line with the probe and rebuilds the card with `keep_headline` when it
+    wraps, so the decision is made where the text is drawn rather than from a character
+    count. Three cards in the corpus needed it on the day it landed.
+
     A mixed title can open with a Latin name and still read in Arabic order: the
     book index calls itself Go الفعّالة, and dir="auto" resolves that to LTR because
     the first strong character is Latin, so the headline drew as الفعّالة Go and sat
@@ -377,7 +383,11 @@ def closing(scene: dict) -> str:
     lets a spec say which one this card means. Omitted, the old behaviour stands.
     """
     title_px = scene.get("title_px", 112)
-    carries = _byline_has_title(scene)
+    # The promotion is a claim about layout, and only the render can settle it: the
+    # byline is often the destination's whole name plus a gloss, and at display size
+    # it wraps mid-name. The build measures the promoted line and sets keep_headline
+    # when it needs more than one line, which puts the card back on its own headline.
+    carries = _byline_has_title(scene) and not scene.get("keep_headline")
     title_dir = scene.get("title_dir") or ("ltr" if scene.get("latin_title_only") else "auto")
     if title_dir not in ("auto", "rtl", "ltr"):
         raise ValueError(f"title_dir must be auto, rtl or ltr, not {title_dir!r}")

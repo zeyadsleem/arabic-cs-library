@@ -844,6 +844,30 @@ def main(argv=None):
             probes[f"{scene['id']}-A"] = render.render(page_a, a_png, work, f"{scene['id']}-A")
             if page_b:
                 probes[f"{scene['id']}-B"] = render.render(page_b, b_png, work, f"{scene['id']}-B")
+            # A closing card promotes its byline into the headline slot, and that is only
+            # right when the promoted line fits there. Measure the line that was drawn and,
+            # when it wrapped, rebuild the card on its own headline. The decision needs the
+            # render: a byline is the destination's whole name plus a gloss often enough
+            # that a character count says nothing about whether it fits, and this is the
+            # one place the text is laid out. Cards that fit are not rebuilt.
+            if (scene.get("template") == "closing" and not scene.get("keep_headline")
+                    and scene_lib._byline_has_title(scene)):
+                byline = " ".join(str(scene.get("byline") or "").split())
+                drawn = next(
+                    (b for b in ((probes.get(f"{scene['id']}-A") or {}).get("dirAuto") or [])
+                     if " ".join(str(b.get("text") or "").split()) == byline), None)
+                if drawn and drawn.get("lines", 1) > 1:
+                    print(f"cards: {scene['id']} the promoted byline needs {drawn['lines']} "
+                          f"lines; keeping the card's own headline", flush=True)
+                    scene["keep_headline"] = True
+                    body = scene_lib.build(scene)
+                    page_a = theme.page(body, "A", scene.get("extra_css", ""), head_right, head_left)
+                    if b_png:
+                        page_b = theme.page(body, "B", scene.get("extra_css", ""), head_right, head_left)
+                    drop_scene_work(work, scene["id"])
+                    probes[f"{scene['id']}-A"] = render.render(page_a, a_png, work, f"{scene['id']}-A")
+                    if page_b:
+                        probes[f"{scene['id']}-B"] = render.render(page_b, b_png, work, f"{scene['id']}-B")
             built.append({"id": scene["id"], "a_png": a_png, "b_png": b_png,
                           "duration": durations[i], "reveal_at": scene.get("reveal_at") or 0,
                           "narration": scene.get("narration", "")})

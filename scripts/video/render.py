@@ -217,7 +217,23 @@ window.addEventListener('load', async () => {
       });
     }
   });
-  document.body.setAttribute('data-probe', JSON.stringify({ probe: __PROBE_VERSION__, fonts, overflow, leaks, clippedX, headLines, headFit, painted, clippedY, titleEn, enLine, h1Box, kept }));
+  // A closing card may promote its byline into the headline slot. That is only right
+  // when the promoted line fits there: the byline is often the destination's whole
+  // name plus a gloss, and at display size it wraps and breaks mid-name, which no
+  // other check can see because the card is the right height and nothing clips.
+  // Report the visual line count of each dir=auto block so the build can decide with
+  // a measurement taken where the text is drawn.
+  const dirAuto = [];
+  document.querySelectorAll('.zone div[dir="auto"]').forEach((el) => {
+    const range = document.createRange();
+    range.selectNodeContents(el);
+    const tops = new Set();
+    for (const r of range.getClientRects()) {
+      if (r.width > 0.5) tops.add(Math.round(r.top));
+    }
+    dirAuto.push({ text: (el.textContent || '').trim(), lines: tops.size });
+  });
+  document.body.setAttribute('data-probe', JSON.stringify({ probe: __PROBE_VERSION__, fonts, overflow, leaks, clippedX, headLines, headFit, painted, clippedY, titleEn, enLine, h1Box, kept, dirAuto }));
 });
 </script>
 """

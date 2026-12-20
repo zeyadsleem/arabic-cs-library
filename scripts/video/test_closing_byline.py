@@ -330,3 +330,59 @@ class BylineCarriesTheTitleItself(unittest.TestCase):
     def test_an_empty_byline_keeps_the_headline(self):
         html = self.card(byline="")
         self.assertIn("<h1", html)
+
+
+class KeepHeadlineWhenThePromotionWraps(unittest.TestCase):
+    """A promoted byline that wraps puts the card back on its own headline.
+
+    The promotion is a claim about layout, and the byline is often the destination's
+    whole name plus a gloss: at display size it wrapped mid-name and printed
+    "(Account" alone on a second line, on a card that was the right height and clipped
+    nothing, so no gate could see it. The build measures the drawn line with the probe
+    and sets `keep_headline`; these tests pin the card's side of that contract, and the
+    last two pin that the measurement still exists to be read.
+    """
+
+    def card(self, **scene):
+        from scripts.video import scenes
+        base = {"template": "closing", "eyebrow": "التالي", "eyebrow_en": "Next",
+                "title": "إنشاء حساب AWS وتأمينه", "title_en": "Creating and Securing an AWS Account",
+                "id": "t-p10", "note": "x", "url": "/book/kinney/aws/creating-and-securing-an-aws-account/",
+                "byline": "القسم التالي · إنشاء حساب AWS وتأمينه (Creating and Securing an AWS Account)",
+                "title_px": 88}
+        base.update(scene)
+        return scenes.build(base)
+
+    def byline_size(self, html):
+        import re
+        m = re.search(r'<div dir="auto" style="font-size:(\d+)px', html)
+        self.assertIsNotNone(m, "no byline block in the card")
+        return int(m.group(1))
+
+    def test_a_carrying_byline_is_promoted_by_default(self):
+        from scripts.video import scenes
+        html = self.card()
+        self.assertNotIn("<h1", html)
+        self.assertEqual(self.byline_size(html), scenes._byline_px(88))
+
+    def test_keep_headline_puts_the_headline_back(self):
+        html = self.card(keep_headline=True)
+        self.assertIn("<h1", html)
+        self.assertIn("إنشاء حساب AWS وتأمينه", html)
+
+    def test_keep_headline_returns_the_byline_to_its_own_size(self):
+        html = self.card(keep_headline=True)
+        self.assertEqual(self.byline_size(html), 34)
+
+    def test_the_probe_still_measures_the_promoted_line(self):
+        """The build reads `dirAuto`; a probe without it makes the guard a no-op."""
+        from scripts.video import render
+        self.assertIn('dirAuto', render.PROBE_JS)
+        self.assertIn('.zone div[dir="auto"]', render.PROBE_JS)
+
+    def test_the_build_reads_the_measurement(self):
+        here = os.path.dirname(os.path.abspath(__file__))
+        with open(os.path.join(here, 'build.py'), encoding='utf-8') as fh:
+            source = fh.read()
+        self.assertIn('"dirAuto"', source)
+        self.assertIn('scene["keep_headline"] = True', source)
