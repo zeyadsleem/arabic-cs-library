@@ -1,39 +1,191 @@
 {
-  "id": "better-auth/getting-started",
-  "book": "better-auth",
-  "head_left": "Better Auth — مصادقة شاملة لـ TypeScript",
-  "head_right": "Getting started (فصلاً فصلاً · مقدمات)",
-  "voice": {
-    "name": "Achird",
-    "register": "فصحى تعليمية هادئة"
-  },
-  "fps": 30,
-  "size": [
-    1920,
-    1080
-  ],
-  "scenes": [
+ "id": "better-auth/getting-started",
+ "book": "better-auth",
+ "head_left": "Better Auth — مصادقة شاملة لـ TypeScript",
+ "head_right": "Getting started (فصلاً فصلاً · مقدمات)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "مصادقة لـ TypeScript",
+   "eyebrow_en": "Auth for TypeScript",
+   "title": "مقدمة إلى Better Auth",
+   "title_en": "Introduction",
+   "title_px": 96,
+   "byline": "",
+   "lede": "إطار مصادقة وتفويض، محايد للإطار، وما يقدّمه جاهزًا.",
+   "stats": [
     {
-      "template": "closing",
-      "id": "better-auth-getting-started-closing",
-      "duration": 4.83,
-      "eyebrow": "التالي",
-      "eyebrow_en": "Next",
-      "title": "التثبيت",
-      "title_en": "Installation",
-      "title_px": 112,
-      "byline": "الصفحة التالية · التثبيت",
-      "url": "/book/better-auth/getting-started/installation/",
-      "note": "Better Auth — مصادقة شاملة لـ TypeScript — Bereket Engida (MIT) · الترجمة العربية · github.com/better-auth/better-auth/blob/main/LICENSE",
-      "reveal_at": "auto",
-      "narration": "بهذا ينتهي هذا القسم. الصفحة التالية: التثبيت."
+     "value": "2",
+     "label": "مصادقة وتفويض"
+    },
+    {
+     "value": "1",
+     "label": "منظومة إضافات"
     }
-  ],
-  "provenance": {
-    "page": "content/better-auth/getting-started--index.md",
-    "reconstructed": "closing-card only",
-    "read_from": "the served clip's closing frame",
-    "rebuild_guard": "Closing-card-only spec for a page that has a row in the video map and no spec anywhere in the tree (checked by provenance page, not by filename). The eyebrow, head strip, note and the fact that the card had no byline were read from the served clip's closing frame; the destination, its Arabic and English names, the byline and the corrected eyebrow التالي come from the manifest entry for getting-started/installation, because the previous destination (concepts/index) was a different chapter's index. fps, size and voice are renderer defaults. No narration, duration or audio reference is asserted: the splice copies the served audio untouched."
+   ],
+   "narration": "مقدمة إلى Better Auth: إطار مصادقة وتفويض، محايد للإطار، وما يقدّمه جاهزًا.",
+   "reveal_at": "auto",
+   "id": "ba-gs-p01",
+   "duration": 16.5
   },
-  "version": 1
+  {
+   "template": "section",
+   "kicker": "ما فيه",
+   "kicker_en": "What it is",
+   "title": "مصادقة وتفويض",
+   "title_en": "Auth, and authorization",
+   "title_px": 88,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "إطار مصادقة وتفويض",
+    "معاهد للأنواع",
+    "ومقاسات TypeScript"
+   ],
+   "narration": "Better Auth إطار مصادقة وتفويض، مع معاهد للأنواع ومقاسات TypeScript.",
+   "reveal_at": "auto",
+   "id": "ba-gs-p02",
+   "duration": 14.25
+  },
+  {
+   "template": "section",
+   "kicker": "ما لا يُبنى من الصفر",
+   "kicker_en": "What comes built in",
+   "title": "ميزات لا تُبنى من الصفر",
+   "title_en": "Features you don't build",
+   "title_px": 88,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "المصادقة بالبريد وكلمة المرور",
+    "تعدّد المستأجرين وعقد الجلسات",
+    "والدخول الموحّد للمؤسسات"
+   ],
+   "narration": "ميزات تأتي جاهزة: المصادقة بالبريد وكلمة المرور، وتعدّد المستأجرين وعقد الجلسات، والدخول الموحّد للمؤسسات.",
+   "reveal_at": "auto",
+   "id": "ba-gs-p03",
+   "duration": 14.25
+  },
+  {
+   "template": "section",
+   "kicker": "كيف يتوسّع",
+   "kicker_en": "How it extends",
+   "title": "منظومة إضافات",
+   "title_en": "A plugin ecosystem",
+   "title_px": 88,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "إضافات تثبيت وتكامل متقدّم",
+    "دون إعادة بناء الأساس",
+    "والتركيز يبقى على تطبيقك"
+   ],
+   "narration": "يتوسّع بمنظومة إضافات: إضافات تثبيت وتكامل متقدّم، دون إعادة بناء الأساس، والتركيز يبقى على تطبيقك.",
+   "reveal_at": "auto",
+   "id": "ba-gs-p04",
+   "duration": 13.75
+  },
+  {
+   "template": "section",
+   "kicker": "الفكرة",
+   "kicker_en": "The Idea",
+   "title": "لا تُعد اختراع العجلة",
+   "title_en": "Don't rebuild it",
+   "title_px": 88,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "التركيز على بناء تطبيقك",
+    "بدلًا من إعادة اختراع العجلة",
+    "والمصادقة تُشغَّل لك"
+   ],
+   "narration": "الفكرة: لا تُعد اختراع العجلة. ركّز على بناء تطبيقك بدلًا من إعادة اختراع العجلة، والمصادقة تُشغَّل لك.",
+   "reveal_at": "auto",
+   "id": "ba-gs-p05",
+   "duration": 11.0
+  },
+  {
+   "template": "section",
+   "kicker": "الاستخدام الأساسي",
+   "kicker_en": "Basic usage",
+   "title": "بريد وكلمة مرور",
+   "title_en": "Email and password",
+   "title_px": 88,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "دعم تسجيل الدخول وكلمة المرور",
+    "ومزوّدو الدخول الاجتماعي",
+    "والأدوار عبر الإضافات"
+   ],
+   "narration": "الاستخدام الأساسي: بريد وكلمة مرور، مع مزوّدي الدخول الاجتماعي، والأدوار عبر الإضافات.",
+   "reveal_at": "auto",
+   "id": "ba-gs-p06",
+   "duration": 14.25
+  },
+  {
+   "template": "section",
+   "kicker": "الفصل التالي",
+   "kicker_en": "The rest of the chapter",
+   "title": "التثبيت، ثم المقارنة",
+   "title_en": "Install, then compare",
+   "title_px": 88,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "صفحة التثبيت: كيف يُثبَّت",
+    "وصفحة الاستخدام: أول تسجيل دخول",
+    "وصفحة المقارنة: لماذا هو"
+   ],
+   "narration": "بقية الفصل: صفحة التثبيت كيف يُثبَّت، وصفحة الاستخدام أول تسجيل دخول، وصفحة المقارنة لماذا هو.",
+   "reveal_at": "auto",
+   "id": "ba-gs-p07",
+   "duration": 15.5
+  },
+  {
+   "template": "closing",
+   "eyebrow": "الفصل التالي",
+   "eyebrow_en": "Next chapter",
+   "title": "API",
+   "title_px": 84,
+   "byline": "الفصل التالي · API",
+   "url": "/book/better-auth/concepts/index/",
+   "note": "Better Auth — مصادقة شاملة لـ TypeScript — Bereket Engida (MIT) · الترجمة العربية · github.com/better-auth/better-auth/blob/main/LICENSE",
+   "narration": "الفصل التالي: المفاهيم.",
+   "reveal_at": "auto",
+   "id": "ba-gs-p08",
+   "duration": 7.75,
+   "title_en": "API"
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التثبيت",
+   "title_en": "Installation",
+   "title_px": 84,
+   "byline": "الصفحة التالية · التثبيت",
+   "url": "/book/better-auth/getting-started/installation/",
+   "note": "Better Auth — مصادقة شاملة لـ TypeScript — Bereket Engida (MIT) · الترجمة العربية · github.com/better-auth/better-auth/blob/main/LICENSE",
+   "narration": "الصفحة التالية: التثبيت.",
+   "reveal_at": "auto",
+   "id": "ba-gs-p09",
+   "duration": 6.0
+  }
+ ],
+ "provenance": {
+  "page": "content/better-auth/getting-started--index.md",
+  "read_from": "the served film better-auth--getting-started--index-v6.mp4, read frame by frame at 4 fps: seven cards and two closing cards, boundaries from the frame-to-frame difference, every card's text read off its own frame",
+  "rebuild_guard": "Scenes and durations are the film's own: 9 scenes summing 113.25 s against a 113.27 s stream. The film's chapter card prints only the Latin 'API' and no byline; the destination page's own title is also 'API' (content/better-auth/concepts--index.md), so the title is the film's, and the byline is added because a card that hands forward has to name where it hands - that one line is a re-cut, not a spec edit."
+ },
+ "version": 2
 }

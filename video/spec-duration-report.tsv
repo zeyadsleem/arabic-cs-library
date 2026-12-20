@@ -1,5 +1,4 @@
 spec	page	film_seconds	scenes	scenes_with_duration	declared_seconds	gap_seconds	tolerance_seconds
-pgexercises/basic--index.json	content/pgexercises/basic--index.md	255.00	1	1	15.17	-239.83	1.00
 effective-go/concurrency.json	content/effective-go/concurrency--index.md	406.00	8	8	209.68	-196.32	2.00
 effective-go/control-structures.json	content/effective-go/control-structures--index.md	62.00	8	8	217.24	+155.24	2.00
 backend-first-principles/real-time--fanout-and-reconnect.json	content/backend-first-principles/real-time--fanout-and-reconnect.md	45.00	8	8	190.00	+145.00	2.00
@@ -14,7 +13,6 @@ backend-first-principles/concurrency--green-threads.json	content/backend-first-p
 backend-first-principles/graceful-shutdown--signals.json	content/backend-first-principles/graceful-shutdown--signals.md	47.00	7	7	165.00	+118.00	1.75
 backend-first-principles/graceful-shutdown--draining.json	content/backend-first-principles/graceful-shutdown--draining.md	48.00	7	7	165.00	+117.00	1.75
 sql-mystery/walkthrough.json	content/sql-mystery/walkthrough--index.md	156.00	9	9	268.00	+112.00	2.25
-better-auth/getting-started--index.json	content/better-auth/getting-started--index.md	113.00	1	1	4.83	-108.17	1.00
 hello-algo/chapter_hello_algo--index.json	content/hello-algo/chapter_hello_algo--index.md	186.00	9	9	284.00	+98.00	2.25
 backend-first-principles/scaling.json	content/backend-first-principles/scaling--index.md	126.00	11	11	220.00	+94.00	2.75
 crafting-interpreters/scanning.json	content/crafting-interpreters/scanning--index.md	269.00	8	8	182.00	-87.00	2.00

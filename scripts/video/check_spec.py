@@ -1204,7 +1204,7 @@ def main(argv=None):
             if len(rows) > 3:
                 print(f"    ... and {len(rows) - 3} more of this reason")
     if duration_leads:
-        print(f"duration lead {len(duration_leads)} of {declaring} specs that declare "
+        print(f"duration lead {len(duration_leads)} of {len(fully)} specs that declare "
               f"durations. A stale set "
               f"changes no frame a reader sees; it means a rebuild from that spec would not "
               f"reproduce the file that shipped")
