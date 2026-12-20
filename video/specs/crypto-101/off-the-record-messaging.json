@@ -1,0 +1,154 @@
+{
+  "id": "crypto-101/off-the-record-messaging",
+  "book": "crypto-101",
+  "title": "Off-The-Record Messaging (OTR) (الرسائل التي لا تُخزَّن)",
+  "head_left": "Crypto 101 (تشفير 101)",
+  "head_right": "Off-The-Record Messaging (OTR) (الرسائل التي لا تُخزَّن)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.6
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "id": "crypto-101-off-the-record-messaging-p01",
+      "eyebrow": "Crypto 101",
+      "eyebrow_en": "",
+      "title": "أنظمة متكاملة",
+      "title_en": "Complete systems",
+      "title_px": 118,
+      "byline": "أنظمة تشفير متكاملة",
+      "lede": "محادثة فورية مشفّرة يعرف فيها كل طرف من يحدثه، ثم يستطيع الطرفان إنكار ما قالاه لاحقًا. هذا ليس تناقضًا بل تصميم.",
+      "stats": [
+        {
+          "value": "2",
+          "label": "خاصيتان: إنكار وسرية أمامية"
+        },
+        {
+          "value": "1",
+          "label": "زوج مفاتيح طويل الأمد"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "نأخذ الرسائل التي لا تُخزَّن، وهو بروتوكول لتأمين اتصالات المراسلة الفورية بين الأشخاص. المقصود منه أن يكون المكافئ الإلكتروني لمحادثة خاصة في الواقع الملموس: يشفّر الرسائل ويمنع المتنصتين من قراءتها."
+    },
+    {
+      "template": "section",
+      "id": "crypto-101-off-the-record-messaging-p02",
+      "kicker": "التوثيق",
+      "kicker_en": "Authentication",
+      "title": "تعرف من تحدث",
+      "title_en": "You know who you are talking to",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "كل طرف يوثّق هوية الآخر",
+        "لا متنصت يفهم المحادثة",
+        "التوثيق ليس توقيعًا"
+      ],
+      "reveal_at": "auto",
+      "narration": "يوثّق البروتوكول هوية كل طرف للآخر، فيعرف كل منهما مع من يتحدث، ويمنع المتنصتين من قراءة الرسائل. لكن هذا التوثيق مختلف عن التوقيع: هو تأكيد في اللحظة لا أثر يبقى بعدها، وهذا الفرق هو أصل ما يأتي."
+    },
+    {
+      "template": "section",
+      "id": "crypto-101-off-the-record-messaging-p03",
+      "kicker": "الإنكار",
+      "kicker_en": "Deniability",
+      "title": "لا أثر يمكن الاستناد إليه",
+      "title_en": "Nothing to appeal to",
+      "title_px": 82,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الطرفان يستطيعان إنكار ما قيل",
+        "عكس ما يضمنه OpenPGP",
+        "خاصية مقصودة لا ثغرة"
+      ],
+      "reveal_at": "auto",
+      "narration": "البروتوكول مصمم ليكون قابلًا للإنكار: يمكن للمشاركين أن ينكروا لاحقًا أمام أطراف ثالثة كل ما قاله بعضهم لبعض. وهذا عكس ما يضمنه OpenPGP عمدًا، فهو يضمن عدم الإنكار، وهي خاصية رائعة لتوقيع حزم البرمجيات أو الفواتير، وغير مرغوبة في محادثة بين شخصين."
+    },
+    {
+      "template": "section",
+      "id": "crypto-101-off-the-record-messaging-p04",
+      "kicker": "السرية الأمامية",
+      "kicker_en": "Forward secrecy",
+      "title": "المفتاح القديم لا يفشي الماضي",
+      "title_en": "An old key reveals nothing",
+      "title_px": 82,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "انكشاف المفتاح لا يفشي المحادثات",
+        "المفاتيح تُتفاوض باستمرار",
+        "النموذج الساكن يمنع ذلك"
+      ],
+      "reveal_at": "auto",
+      "narration": "ثمة خاصية ثانية: السرية الأمامية التامة. حتى انكشاف زوج المفاتيح العام طويل الأمد لا يفشي أي محادثة سابقة، لأن المفاتيح تُتفاوض باستمرار. والنموذج الساكن في OpenPGP يجعل هذا التفاوض المستمر مستحيلًا، ولذلك تختلف الخاصيتان اختلافًا كبيرًا."
+    },
+    {
+      "template": "section",
+      "id": "crypto-101-off-the-record-messaging-p05",
+      "kicker": "الاستعمال",
+      "kicker_en": "In practice",
+      "title": "انتهازي وفوق أي بروتوكول",
+      "title_en": "Opportunistic and transport-agnostic",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "يؤمّن إن كان الطرفان يفهمانه",
+        "لا يتدخل مع طرف لا يفهمه",
+        "يعمل فوق بروتوكولات محادثة كثيرة"
+      ],
+      "reveal_at": "auto",
+      "narration": "يُضبط البروتوكول عادة على نحو انتهازي: يحاول تأمين أي اتصال بين طرفين إذا كان كلاهما يفهمه، دون أن يتدخل في اتصال مع طرف لا يفهمه. ولأنه يعمل فوق الرسائل الفورية، يمكن استعماله عبر بروتوكولات محادثة كثيرة مختلفة."
+    },
+    {
+      "template": "takeaway",
+      "id": "crypto-101-off-the-record-messaging-p06",
+      "eyebrow": "خلاصة الدرس",
+      "eyebrow_en": "What stays with you",
+      "title": "أمان بحسب الغرض",
+      "title_en": "Security by purpose",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "الإنكار خاصية لا عيب",
+        "السرية الأمامية تحمي الماضي",
+        "لكل نظام غرضه"
+      ],
+      "reveal_at": "auto",
+      "narration": "الخلاصة أن أمان البروتوكول يُقاس بغرضه: محادثة خاصة تريد الإنكار والسرية الأمامية، وتوقيع إصدار برمجي يريد عدم الإنكار. النظام نفسه لا يكون آمنًا أو غير آمن في الفراغ، بل بحسب ما وُضع له."
+    },
+    {
+      "id": "crypto-101-off-the-record-messaging-closing",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "OpenPGP و GPG",
+      "title_en": "OpenPGP وGPG",
+      "title_px": 104,
+      "byline": "OpenPGP و GPG",
+      "url": "/book/crypto-101/openpgp-and-gpg/index/",
+      "note": "Crypto 101 — Laurens Van Houtven (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+      "reveal_at": "auto",
+      "narration": "بعد المحادثة الخاصة يأتي نظام يعمل على البيانات الساكنة: OpenPGP وGPG، معيار مفتوح لتشفير الرسائل وتوقيعها."
+    }
+  ],
+  "provenance": {
+    "page": "content/crypto-101/off-the-record-messaging--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1
+}

@@ -1,0 +1,154 @@
+{
+  "id": "crypto-101/block-ciphers",
+  "book": "crypto-101",
+  "title": "Block ciphers (شيفرات الكتل)",
+  "head_left": "Crypto 101 (تشفير 101)",
+  "head_right": "Block ciphers (شيفرات الكتل)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.6
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "id": "crypto-101-block-ciphers-p01",
+      "eyebrow": "Crypto 101",
+      "eyebrow_en": "",
+      "title": "اللبنات الأساسية",
+      "title_en": "Building blocks",
+      "title_px": 118,
+      "byline": "اللبنات الأساسية للتشفير",
+      "lede": "خوارزمية تأخذ كتلة بطول ثابت ومفتاحًا سريًا وتعيد كتلة مشفّرة بالطول نفسه. وهي تبديل مفتّح بمفتاح.",
+      "stats": [
+        {
+          "value": "2",
+          "label": "دالتان: تشفير وفك"
+        },
+        {
+          "value": "16",
+          "label": "كتلة في مثال أربع بتات"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "نأخذ شيفرات الكتل. هي خوارزمية تشفّر كتلًا ذات طول ثابت: دالة التشفير تأخذ كتلة نص صريح ومفتاحًا سريًا وتعيد كتلة نص مشفّر بالحجم نفسه، ودالة فك التشفير تعيد الكتلة الأصلية بالمفتاح نفسه."
+    },
+    {
+      "template": "section",
+      "id": "crypto-101-block-ciphers-p02",
+      "kicker": "التعريف",
+      "kicker_en": "The definition",
+      "title": "كتلة ومفتاح",
+      "title_en": "A block and a key",
+      "title_px": 90,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "حجم الكتلة ثابت",
+        "المفتاح يحدد التشفير",
+        "المفتاح نفسه يفك"
+      ],
+      "reveal_at": "auto",
+      "narration": "كتل النص الصريح وكتل النص المشفّر تسلسلات من البتات، وحجمها متطابق دائمًا، وهذا ما يسمى حجم الكتلة. أما مجموعة كل المفاتيح الممكنة فهي فضاء المفاتيح. والمفتاح نفسه يُستعمل في التشفير وفي فك التشفير، ولهذا تسمى هذه الأنظمة تشفيرًا بالمفتاح المتماثل."
+    },
+    {
+      "template": "section",
+      "id": "crypto-101-block-ciphers-p03",
+      "kicker": "التبديل",
+      "kicker_en": "The permutation",
+      "title": "لماذا يجب أن تكون تبديلًا",
+      "title_en": "Why it must be a permutation",
+      "title_px": 86,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "كل كتلة تُسقط على كتلة أخرى",
+        "المفتاح يحدد أي كتلة على أيها",
+        "المستقبل يحتاج العودة"
+      ],
+      "reveal_at": "auto",
+      "narration": "شيفرة الكتل تبديل مفتّح بمفتاح: تبديل لأنها تُسقط كل كتلة ممكنة على كتلة أخرى، ومفتّح لأن المفتاح يحدد تمامًا أي الكتل تُسقط على أيها. ولا بد أن تكون تبديلًا، لأن على المستقبل أن يعيد الكتل إلى أصلها، ولو أسقطت الشيفرة كتلتين على كتلة واحدة لضاع الفرق إلى الأبد."
+    },
+    {
+      "template": "section",
+      "id": "crypto-101-block-ciphers-p04",
+      "kicker": "مثال صغير",
+      "kicker_en": "A small example",
+      "title": "أربع بتات تكفي للفهم",
+      "title_en": "Four bits are enough to see it",
+      "title_px": 86,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "ست عشرة كتلة ممكنة",
+        "كل كتلة تمثَّل برقم ست عشري",
+        "المفتاح يرسم الأسهم"
+      ],
+      "reveal_at": "auto",
+      "narration": "لنأخذ شيفرة كتل حجم كتلتها أربع بتات، وهو حجم غير عملي لكنه يوضح الفكرة: ست عشرة كتلة ممكنة، كل واحدة تمثَّل برقم ست عشري. وبعد اختيار مفتاح سري تحدّد الشيفرة تشفير كل كتلة، فنرسم العلاقة سهمًا من الكتلة الأصلية إلى الكتلة المشفّرة."
+    },
+    {
+      "template": "section",
+      "id": "crypto-101-block-ciphers-p05",
+      "kicker": "الاستعمال",
+      "kicker_en": "In practice",
+      "title": "كتل أكبر بكثير",
+      "title_en": "Blocks far larger",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الأحجام العملية أكبر بكثير",
+        "الأمان يُقاس بالبحث الشامل",
+        "الشيفرة وحدها لا تكفي"
+      ],
+      "reveal_at": "auto",
+      "narration": "في الاستعمال الحقيقي تكون الكتل أكبر بكثير، والأمان يُقاس بكلفة البحث الشامل في فضاء المفاتيح. لكن الشيفرة وحدها لا تكفي: تشفير كل كتلة على حدة يفشل حين يتكرر النص الصريح، وهذا ما يفتح الباب للفصل التالي عن شيفرات التيار وأوضاع التشغيل."
+    },
+    {
+      "template": "takeaway",
+      "id": "crypto-101-block-ciphers-p06",
+      "eyebrow": "خلاصة الدرس",
+      "eyebrow_en": "What stays with you",
+      "title": "تبديل بمفتاح",
+      "title_en": "A keyed permutation",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "الكتلة ثابتة الطول",
+        "المفتاح يختار التبديل",
+        "العودة ممكنة بالمفتاح نفسه"
+      ],
+      "reveal_at": "auto",
+      "narration": "الخلاصة أن شيفرة الكتل تبديل مفتّح بمفتاح على كتل ثابتة الطول. فهم هذا التعريف يكفي لقراءة بقية الفصل، لأن كل الهجمات عليه تنطلق من سؤال واحد: ماذا يحدث حين يتكرر الدخل؟"
+    },
+    {
+      "id": "crypto-101-block-ciphers-closing",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "شيفرات التيار",
+      "title_en": "Stream ciphers",
+      "title_px": 104,
+      "byline": "شيفرات التيار",
+      "url": "/book/crypto-101/stream-ciphers/index/",
+      "note": "Crypto 101 — Laurens Van Houtven (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+      "reveal_at": "auto",
+      "narration": "يبقى سؤال ما تفعله حين يكون النص أطول من كتلة أو حين يتكرر. الفصل التالي عن شيفرات التيار وأوضاع التشغيل، وأشهر أخطائها."
+    }
+  ],
+  "provenance": {
+    "page": "content/crypto-101/block-ciphers--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1
+}

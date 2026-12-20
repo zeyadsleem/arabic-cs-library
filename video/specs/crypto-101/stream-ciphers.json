@@ -1,0 +1,190 @@
+{
+  "id": "crypto-101/stream-ciphers",
+  "book": "crypto-101",
+  "title": "Stream ciphers (شيفرات التيار)",
+  "head_left": "Crypto 101 (تشفير 101)",
+  "head_right": "Stream ciphers (شيفرات التيار)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.6
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "id": "crypto-101-stream-ciphers-p01",
+      "eyebrow": "Crypto 101",
+      "eyebrow_en": "",
+      "title": "اللبنات الأساسية",
+      "title_en": "Building blocks",
+      "title_px": 118,
+      "byline": "اللبنات الأساسية للتشفير",
+      "lede": "تشفير تدفق من البتات لا كتلة واحدة. أبسط طريقة لبنائها بشيفرة كتل هي أيضًا أخطرها، والفصل يشرح الهجومين اللذين يكسرانها.",
+      "stats": [
+        {
+          "value": "ECB",
+          "label": "الوضع الساذج"
+        },
+        {
+          "value": "2",
+          "label": "هجومان على الوضع"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "نأخذ شيفرات التيار: خوارزمية تشفير بمفتاح متماثل تشفّر تدفقًا من البتات، وقد يكون التدفق طويلًا كما نشاء. وسنبدأ من محاولة ساذجة لبناء شيفرة تيار من شيفرات الكتل، لنرى كيف تُكسر."
+    },
+    {
+      "template": "section",
+      "id": "crypto-101-stream-ciphers-p02",
+      "kicker": "المحاولة",
+      "kicker_en": "The attempt",
+      "title": "قسّم وشفّر كل كتلة",
+      "title_en": "Split and encrypt each block",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "تقسيم التدفق إلى كتل",
+        "تشفير كل كتلة على حدة",
+        "هذا هو وضع ECB"
+      ],
+      "reveal_at": "auto",
+      "narration": "بما أن لدينا شيفرات كتل، نستطيع تقسيم التدفق الوارد إلى كتل وتشفير كل كتلة. يسمى هذا وضع الكتاب الرمزي الإلكتروني، وهو إحدى الطرق التي تُستعمل بها شيفرات الكتل لبناء شيفرات تيار. وهو شائع في الأنظمة المنزلية، وهذا جزء من مشكلته."
+    },
+    {
+      "template": "section",
+      "id": "crypto-101-stream-ciphers-p03",
+      "kicker": "العيب الأول",
+      "kicker_en": "The first flaw",
+      "title": "كتل متطابقة تخرج متطابقة",
+      "title_en": "Equal blocks leave equal",
+      "title_px": 86,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الدخل المتطابق يعطي خرجًا متطابقًا",
+        "المهاجم يرى التكرار",
+        "التكرار نفسه معلومة"
+      ],
+      "reveal_at": "auto",
+      "narration": "في هذا الوضع تُسقط كتل الدخل المتطابقة دائمًا على كتل خرج متطابقة. وللوهلة الأولى لا يبدو ذلك خطيرًا: الشيفرة آمنة، والمهاجم لا يفك شيئًا. لكنه يستطيع أن يلاحظ أن كتلة مشفّرة تكررت، ويعرف بذلك أن كتلة النص الصريح نفسها تكررت، وهذه معلومة تكفي لهجوم."
+    },
+    {
+      "template": "section",
+      "id": "crypto-101-stream-ciphers-p04",
+      "kicker": "الهجوم الأول",
+      "kicker_en": "The first attack",
+      "title": "الفحص البصري",
+      "title_en": "Visual inspection",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "تشفير صورة بتكرار واضح",
+        "الوضع يبقي البنية مرئية",
+        "الصورة تكشف النمط"
+      ],
+      "reveal_at": "auto",
+      "narration": "أول هجوم على هذا الوضع بصري: تشفير صورة فيها مساحات متكررة يترك بنيتها مرئية في النص المشفّر، لأن الكتل المتشابهة تخرج متشابهة. لا تحتاج إلى فك تشفير لترى الشكل، بل إلى عين تنظر."
+    },
+    {
+      "template": "section",
+      "id": "crypto-101-stream-ciphers-p05",
+      "kicker": "الهجوم الثاني",
+      "kicker_en": "The second attack",
+      "title": "آلة تشفير في يد المهاجم",
+      "title_en": "An encryption oracle",
+      "title_px": 86,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "المهاجم يطلب تشفير ما يريد",
+        "يقارن الخرج بما يعرفه",
+        "يفك كتلة كاملة"
+      ],
+      "reveal_at": "auto",
+      "narration": "الهجوم الثاني أخطر: المهاجم يتواصل مع من يملك التشفير فيطلب منه تشفير كتل يختارها، ثم يقارن الخرج بما يعرفه. بهذه الطريقة يستطيع فك تشفير كتلة كاملة دون أن يعرف المفتاح، لأن الشيفرة صادقة مع كل من يسألها."
+    },
+    {
+      "template": "section",
+      "id": "crypto-101-stream-ciphers-p06",
+      "kicker": "الحشو",
+      "kicker_en": "Padding",
+      "title": "الحاجة إلى حشو آمن",
+      "title_en": "The need for safe padding",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الكتلة الأخيرة قد تنقص",
+        "الحشو بالأصفار يكشف الطول",
+        "الحشو القياسي يحمل طوله"
+      ],
+      "reveal_at": "auto",
+      "narration": "يبقى سؤال الكتلة الأخيرة حين لا يكتمل النص. الحشو بالأصفار أبسط الحلول وأسوأها، لأنه يخلط بين نص ينتهي بأصفار وحشو. ولهذا تُستعمل أنماط حشو قياسية تحمل طول الحشو في نفسها، وهي بدورها موضع هجوم حين يُبنى التشفير على وضع ضعيف."
+    },
+    {
+      "template": "section",
+      "id": "crypto-101-stream-ciphers-p07",
+      "kicker": "الدرس",
+      "kicker_en": "The lesson",
+      "title": "الوضع ليس تفصيلًا",
+      "title_en": "The mode is not a detail",
+      "title_px": 86,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الشيفرة الآمنة لا تكفي",
+        "طريقة الاستعمال تُكسر",
+        "البناء الصحيح يتجنب الوضع"
+      ],
+      "reveal_at": "auto",
+      "narration": "الدرس أن شيفرة الكتل الآمنة لا تصنع نظامًا آمنًا. طريقة استعمالها هي ما يُكسر هنا، وليس الخوارزمية. ولهذا ينتقل الكتاب إلى بناءات تُستعمل بها أوضاع تشغيل مصممة لهذا الغرض، لا إلى الوضع الساذج."
+    },
+    {
+      "template": "takeaway",
+      "id": "crypto-101-stream-ciphers-p08",
+      "eyebrow": "خلاصة الدرس",
+      "eyebrow_en": "What stays with you",
+      "title": "لا تشفّر كتلة كتلة",
+      "title_en": "Never block by block",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "الدخل المتكرر يخرج متكررًا",
+        "الفحص البصري يكشف البنية",
+        "آلة التشفير تفك الكتل"
+      ],
+      "reveal_at": "auto",
+      "narration": "الخلاصة أن تشفير كل كتلة على حدة يفشل فشلًا كاملًا: التكرار يظهر، والبنية تُرى، والمهاجم الذي يسأل عن تشفير يحصل على فك. لا تُبنِ نظامًا على هذا الوضع، ولو كانت الشيفرة تحته سليمة."
+    },
+    {
+      "id": "crypto-101-stream-ciphers-closing",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تبادل المفاتيح",
+      "title_en": "Key exchange",
+      "title_px": 104,
+      "byline": "تبادل المفاتيح",
+      "url": "/book/crypto-101/key-exchange/index/",
+      "note": "Crypto 101 — Laurens Van Houtven (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+      "reveal_at": "auto",
+      "narration": "بعد الشيفرات يأتي سؤال المفتاح نفسه: كيف يتفق طرفان لم يلتقيا على سر مشترك عبر قناة يتنصت عليها غيرهم؟ الفصل التالي عن تبادل المفاتيح."
+    }
+  ],
+  "provenance": {
+    "page": "content/crypto-101/stream-ciphers--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1
+}

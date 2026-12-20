@@ -212,7 +212,7 @@
       "duration": 24.83
     },
     {
-      "id": "postgres-internals/pgsql01--index-closing",
+      "id": "postgres-internals-pgsql01--index-closing",
       "template": "closing",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",

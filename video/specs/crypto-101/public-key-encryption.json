@@ -1,0 +1,172 @@
+{
+  "id": "crypto-101/public-key-encryption",
+  "book": "crypto-101",
+  "title": "Public-key encryption (التشفير بالمفتاح العام)",
+  "head_left": "Crypto 101 (تشفير 101)",
+  "head_right": "Public-key encryption (التشفير بالمفتاح العام)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.6
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "id": "crypto-101-public-key-encryption-p01",
+      "eyebrow": "Crypto 101",
+      "eyebrow_en": "",
+      "title": "اللبنات الأساسية",
+      "title_en": "Building blocks",
+      "title_px": 118,
+      "byline": "اللبنات الأساسية للتشفير",
+      "lede": "زوج من المفاتيح بدل مفتاح واحد: مفتاح عام توزعه بحرية، ومفتاح خاص تحتفظ به. الناس يشفّرون لك، وأنت وحدك تفك.",
+      "stats": [
+        {
+          "value": "2",
+          "label": "مفتاحان لا واحد"
+        },
+        {
+          "value": "4000",
+          "label": "مرة أبطأ من المتماثل"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "نأخذ التشفير بالمفتاح العام. حتى الآن لم ننجز إلا التشفير بالمفتاح السري. والآن تخيّل نظامًا فيه زوج من المفاتيح: مفتاح عام توزعه بحرية، ومفتاح خاص تحتفظ به لنفسك وحدك."
+    },
+    {
+      "template": "section",
+      "id": "crypto-101-public-key-encryption-p02",
+      "kicker": "الفكرة",
+      "kicker_en": "The idea",
+      "title": "يشفّرون بالعام وتفك بالخاص",
+      "title_en": "Encrypt with the public, decrypt with the private",
+      "title_px": 86,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "المفتاح العام يوزَّع بحرية",
+        "المفتاح الخاص يبقى عندك",
+        "الفك بلا الخاص مستحيل"
+      ],
+      "reveal_at": "auto",
+      "narration": "يستطيع الناس تشفير المعلومات الموجّهة إليك بمفتاحك العام، وعندئذ يستحيل فك تلك المعلومات دون مفتاحك الخاص. هذه هي الفكرة كلها: لا حاجة إلى اتفاق مسبق على سر، بل إلى إعلان مفتاح يستطيع كل أحد أن يقرأه."
+    },
+    {
+      "template": "section",
+      "id": "crypto-101-public-key-encryption-p03",
+      "kicker": "التاريخ",
+      "kicker_en": "The history",
+      "title": "من المستحيل إلى الشائع",
+      "title_en": "From impossible to standard",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "ظُنّ الأمر مستحيلًا طويلًا",
+        "ظهرت الخوارزميات في السبعينيات",
+        "أول نظام عام من ثلاثة باحثين في MIT"
+      ],
+      "reveal_at": "auto",
+      "narration": "ظن الناس طويلًا أن هذا مستحيل. لكن الخوارزميات بدأت تظهر منذ السبعينيات، وأول نظام تشفير متاح للعامة أنتجه ثلاثة خبراء في معهد ماساتشوستس للتكنولوجيا: رون ريفست، وعادي شامير، وليونارد أدلمان. والخوارزمية التي نشروها لا تزال الأشهر إلى اليوم، وتحمل الحروف الأولى من أسمائهم: RSA."
+    },
+    {
+      "template": "section",
+      "id": "crypto-101-public-key-encryption-p04",
+      "kicker": "ثلاثة أصناف",
+      "kicker_en": "Three classes",
+      "title": "ليست للتشفير وحده",
+      "title_en": "Not only for encryption",
+      "title_px": 82,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "تبادل المفاتيح مثل ديفي-هيلمان",
+        "التشفير بلا سر مشترك",
+        "التوقيع للتحقق بالعام"
+      ],
+      "reveal_at": "auto",
+      "narration": "خوارزميات المفتاح العام ليست للتشفير وحده، بل ثلاثة أصناف متصلة: خوارزميات تبادل المفاتيح التي تتيح الاتفاق على سر مشترك عبر وسيط غير آمن، وخوارزميات التشفير التي تتيح التشفير دون اتفاق سابق على سر، وخوارزميات التوقيع التي تتيح توقيع معلومة بمفتاحك الخاص ليتحقق منها أي شخص بمفتاحك العام."
+    },
+    {
+      "template": "section",
+      "id": "crypto-101-public-key-encryption-p05",
+      "kicker": "الثمن",
+      "kicker_en": "The price",
+      "title": "بطيء إلى حد متطرف",
+      "title_en": "Extremely slow",
+      "title_px": 80,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الأنظمة العملية هجينة",
+        "المتماثل يقوم بمعظم العمل",
+        "الفارق آلاف المرات"
+      ],
+      "reveal_at": "auto",
+      "narration": "لماذا لا نستعمل المفتاح العام لكل شيء؟ الجواب الأداء. الأنظمة العملية شبه دائمًا هجينة: خوارزميات المفتاح العام تؤدي دورًا مهمًا، لكن معظم التشفير والمصادقة يقوم به المتماثل. بمفتاح RSA بطول ألفين وثمانية وأربعين بتًا يستغرق التشفير تسعة وعشرين جزءًا من مئة من الميغادورة، والفك أحد عشر ميغادورة، بينما يفك المتماثل مئتين وستًّا وخمسين بايتًا في نحو ثلاثة كيلودورات، أي أسرع بنحو أربعة آلاف مرة."
+    },
+    {
+      "template": "section",
+      "id": "crypto-101-public-key-encryption-p06",
+      "kicker": "حدود أخرى",
+      "kicker_en": "Other limits",
+      "title": "حجم وطول مفتاح",
+      "title_en": "Size and key length",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "لا يشفّر RSA أكبر من مقياسه",
+        "المقياس عادة آلاف البتات",
+        "ولهذا تُستعمل هجينًا"
+      ],
+      "reveal_at": "auto",
+      "narration": "هناك مشكلات أخرى: لا يستطيع RSA تشفير أي شيء أكبر من مقياسه، وهو لا يتجاوز عادةً أربعة آلاف وستة وتسعين بتًا. ولهذا تُبنى الأنظمة هجينة: يشفّر المفتاح العام مفتاح جلسة صغيرًا، ثم يقوم المتماثل بالعمل الثقيل على الرسالة كلها."
+    },
+    {
+      "template": "takeaway",
+      "id": "crypto-101-public-key-encryption-p07",
+      "eyebrow": "خلاصة الدرس",
+      "eyebrow_en": "What stays with you",
+      "title": "زوج لا مفتاح",
+      "title_en": "A pair, not a key",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "العام للتشفير والخاص للفك",
+        "التوقيع يعكس الاتجاه",
+        "الهجين هو الاستعمال العملي"
+      ],
+      "reveal_at": "auto",
+      "narration": "الخلاصة أن التشفير بالمفتاح العام يستبدل السر المشترك بزوج من المفاتيح، وأنه ليس بديلًا عن التشفير المتماثل بل شريكه: المفتاح العام يحل مشكلة التوزيع، والمتماثل يحمل عبء العمل."
+    },
+    {
+      "id": "crypto-101-public-key-encryption-closing",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "دوال التجزئة",
+      "title_en": "Hash functions",
+      "title_px": 104,
+      "byline": "دوال التجزئة",
+      "url": "/book/crypto-101/hash-functions/index/",
+      "note": "Crypto 101 — Laurens Van Houtven (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+      "reveal_at": "auto",
+      "narration": "بعد المفاتيح يأتي سؤال آخر: كيف نختصر رسالة طويلة إلى قيمة قصيرة تمثلها؟ الفصل التالي عن دوال التجزئة."
+    }
+  ],
+  "provenance": {
+    "page": "content/crypto-101/public-key-encryption--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1
+}

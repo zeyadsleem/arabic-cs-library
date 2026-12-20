@@ -1,0 +1,118 @@
+{
+  "id": "crypto-101/building-blocks",
+  "book": "crypto-101",
+  "title": "Building blocks (اللبنات الأساسية)",
+  "head_left": "Crypto 101 (تشفير 101)",
+  "head_right": "Building blocks (اللبنات الأساسية)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.6
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "id": "crypto-101-building-blocks-p01",
+      "eyebrow": "Crypto 101",
+      "eyebrow_en": "",
+      "title": "اللبنات الأساسية",
+      "title_en": "Building blocks",
+      "title_px": 118,
+      "byline": "اللبنات الأساسية للتشفير",
+      "lede": "لا يوجد نظام تشفير عملي يبنى دفعة واحدة. عشر لبنات صغيرة، كل واحدة تُضاف حين تصبح الحاجة إليها واضحة.",
+      "stats": [
+        {
+          "value": "10",
+          "label": "لبنات في القسم"
+        },
+        {
+          "value": "0",
+          "label": "لبنة بلا حاجة"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "هذا القسم هو أرضية الكتاب كلها: لا يوجد نظام تشفير عملي يبنى دفعة واحدة، بل تبدأ من لبنات بسيطة جدًا وتضيف كل لبنة جديدة تدريجيًا مع بيان الحاجة إليها."
+    },
+    {
+      "template": "section",
+      "id": "crypto-101-building-blocks-p02",
+      "kicker": "القائمة",
+      "kicker_en": "The list",
+      "title": "عشر لبنات",
+      "title_en": "Ten primitives",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الأو الحصري وشيفرات الكتل والتيار",
+        "تبادل المفاتيح والتشفير بالمفتاح العام",
+        "التجزئة والتحقق والتوقيع والاشتقاق والعشوائية"
+      ],
+      "reveal_at": "auto",
+      "narration": "اللبنات عشر: الأو الحصري، وشيفرات الكتل، وشيفرات التيار، وتبادل المفاتيح، والتشفير بالمفتاح العام، ودوال التجزئة، ورموز التحقق من الرسالة، وخوارزميات التوقيع، ودوال اشتقاق المفاتيح، ومولدات الأعداد العشوائية. كل واحدة ستأخذ فصلها."
+    },
+    {
+      "template": "section",
+      "id": "crypto-101-building-blocks-p03",
+      "kicker": "الترتيب",
+      "kicker_en": "The order",
+      "title": "لماذا هذا التسلسل",
+      "title_en": "Why this sequence",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "كل لبنة تحل نقصًا ظهر قبلها",
+        "البناءات لا تُفهم منفردة",
+        "الترتيب نفسه جزء من الدرس"
+      ],
+      "reveal_at": "auto",
+      "narration": "الترتيب مقصود. كل لبنة تحل نقصًا ظهر في اللبنات السابقة، فلا تُقدَّم أداة قبل أن تشعر بالحاجة إليها. ولهذا لا يُقرأ هذا القسم كقائمة مصطلحات، بل كسلسلة مشكلات وحلولها."
+    },
+    {
+      "template": "takeaway",
+      "id": "crypto-101-building-blocks-p04",
+      "eyebrow": "خلاصة الدرس",
+      "eyebrow_en": "What stays with you",
+      "title": "لبنة بعد لبنة",
+      "title_en": "One block at a time",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "الأنظمة تُبنى ولا تُبتكر دفعة",
+        "كل بناء له سبب ظاهر",
+        "الترتيب يعلّم الحاجة"
+      ],
+      "reveal_at": "auto",
+      "narration": "الخلاصة أن الطريق إلى نظام تشفير كامل يمر بعشر لبنات، كل واحدة تجيب عن سؤال ظهر قبلها. تابع الترتيب، وستفهم في النهاية لماذا لا يعمل نظام كامل بأقل من ذلك."
+    },
+    {
+      "id": "crypto-101-building-blocks-closing",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "شيفرات الكتل",
+      "title_en": "Block ciphers",
+      "title_px": 104,
+      "byline": "شيفرات الكتل",
+      "url": "/book/crypto-101/block-ciphers/index/",
+      "note": "Crypto 101 — Laurens Van Houtven (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+      "reveal_at": "auto",
+      "narration": "أول لبنة تفصيلية بعد الأو الحصري هي شيفرات الكتل: خوارزميات تشفّر كتلًا ذات طول ثابت بمفتاح سري واحد."
+    }
+  ],
+  "provenance": {
+    "page": "content/crypto-101/building-blocks--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1
+}

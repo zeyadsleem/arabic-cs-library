@@ -659,6 +659,29 @@ def check_links(spec, index):
     return problems
 
 
+def check_scene_ids(spec):
+    """A scene id is a file name, because narrate.py writes <id>.wav.
+
+    A spec whose id carries a slash cannot be voiced: narrate.py makes the clip at
+    <id>.wav and the directory does not exist, so the run stops with a missing directory
+    rather than a bad id. Nothing else noticed - the spec is valid JSON, the schema is
+    satisfied, every gate passes, and the film simply never gets built. Fifteen specs
+    carried one, all of them closing cards named "<book>/<page>-closing", and they were
+    found when an author tried to voice one. main, 20 Dec 2026.
+    """
+    problems = []
+    for scene in spec.get("scenes") or []:
+        sid = scene.get("id") or ""
+        if not sid:
+            problems.append("a scene has no id")
+            continue
+        if sid != os.path.basename(sid) or re.search(r"\s", sid):
+            problems.append(f"{sid!r} is not a plain file name: narrate.py writes <id>.wav, "
+                            f"so a slash makes a directory that does not exist and a space "
+                            f"makes a name nobody types")
+    return problems
+
+
 def check_heads(spec, workdir, name):
     """Render just the running head and count its lines."""
     html = theme.page(
@@ -852,7 +875,8 @@ def main(argv=None):
         found = (list(qc.gate_text(spec)) + bidi + bilingual_defects
                  + check_templates(spec)
                  + qc.gate_closing_distinct(spec, titles, known_failures, path, PageLabels())
-                 + check_links(spec, index))
+                 + check_links(spec, index)
+                 + check_scene_ids(spec))
         if args.closings:
             found += qc.gate_closing_chapter(spec, titles)
             found += qc.gate_closing_part(spec)

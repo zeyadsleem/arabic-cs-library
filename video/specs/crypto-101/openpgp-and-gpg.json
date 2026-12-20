@@ -1,0 +1,154 @@
+{
+  "id": "crypto-101/openpgp-and-gpg",
+  "book": "crypto-101",
+  "title": "OpenPGP وGPG",
+  "head_left": "Crypto 101 (تشفير 101)",
+  "head_right": "OpenPGP وGPG",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.6
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "id": "crypto-101-openpgp-and-gpg-p01",
+      "eyebrow": "Crypto 101",
+      "eyebrow_en": "",
+      "title": "أنظمة متكاملة",
+      "title_en": "Complete systems",
+      "title_px": 118,
+      "byline": "أنظمة تشفير متكاملة",
+      "lede": "معيار مفتوح لتشفير الرسائل وتوقيعها، وأشهر تطبيق له. يعمل على البيانات الساكنة، لا على قناة مفتوحة أثناء عملها.",
+      "stats": [
+        {
+          "value": "1",
+          "label": "معيار مفتوح"
+        },
+        {
+          "value": "2",
+          "label": "تشفير وتوقيع"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "نأخذ OpenPGP: معيار مفتوح يصف طريقة لتشفير الرسائل وتوقيعها. وأشهر تطبيق لذلك المعيار هو GnuPG، ويشار إليه اختصارًا بـ GPG، وهو متاح برخصة برمجيات حرة."
+    },
+    {
+      "template": "section",
+      "id": "crypto-101-openpgp-and-gpg-p02",
+      "kicker": "الساكن والمتحرك",
+      "kicker_en": "Static and moving",
+      "title": "ليس TLS",
+      "title_en": "Not TLS",
+      "title_px": 80,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "TLS يعمل على البيانات أثناء الحركة",
+        "OpenPGP يعمل على البيانات الساكنة",
+        "لا يشترط إرسال شيء"
+      ],
+      "reveal_at": "auto",
+      "narration": "خلافًا لـ TLS الذي يركّز على البيانات أثناء حركتها، يركّز OpenPGP على البيانات الساكنة. جلسة TLS نشطة، تنتقل البايتات ذهابًا وإيابًا بينما ينشئ الطرفان القناة. أما تفاعل OpenPGP فساكن: المرسل يحسب الرسالة كاملة مقدمًا باستعمال معلومات متشاركة، ولا يشترط إرسال أي شيء، فيمكن استعماله لتوقيع إصدارات البرمجيات."
+    },
+    {
+      "template": "section",
+      "id": "crypto-101-openpgp-and-gpg-p03",
+      "kicker": "هجين",
+      "kicker_en": "Hybrid",
+      "title": "مفتاحان لكل مستخدم",
+      "title_en": "A pair per user",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "لكل مستخدم زوج مفاتيح",
+        "المفتاح العام للتوقيع والتشفير",
+        "المتماثل يحمل عبء الرسالة"
+      ],
+      "reveal_at": "auto",
+      "narration": "مثل TLS، هو نظام تشفير هجين. للمستخدمين أزواج مفاتيح من مفتاح عام ومفتاح خاص، وتُستعمل خوارزميات المفتاح العام في التوقيع وفي تشفير مفتاح الجلسة، ثم يقوم التشفير المتماثل بالرسالة نفسها. هذا الجمع هو ما يجعل النظام عمليًا."
+    },
+    {
+      "template": "section",
+      "id": "crypto-101-openpgp-and-gpg-p04",
+      "kicker": "عدم الإنكار",
+      "kicker_en": "Non-repudiation",
+      "title": "التوقيع يبقى",
+      "title_en": "The signature stays",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "التوقيع أثر دائم",
+        "يفيد في البرمجيات والفواتير",
+        "وهو عكس اختيار المحادثة"
+      ],
+      "reveal_at": "auto",
+      "narration": "خصيصته التي تفصله عن المحادثة الخاصة أن التوقيع يبقى: من وقّع لا يستطيع لاحقًا إنكار ما وقّع. هذه خاصية مرغوبة في توقيع حزم البرمجيات وقوائم البريد والفواتير، وهي التي جعلت اختيار OTR مختلفًا عنه عن قصد."
+    },
+    {
+      "template": "section",
+      "id": "crypto-101-openpgp-and-gpg-p05",
+      "kicker": "التطبيق",
+      "kicker_en": "The implementation",
+      "title": "GPG أشهر تنفيذ",
+      "title_en": "GPG is the common one",
+      "title_px": 82,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "GPG ينفّذ المعيار",
+        "ويضيف ما ليس منه",
+        "الرخصة الحرة سبب انتشاره"
+      ],
+      "reveal_at": "auto",
+      "narration": "GPG هو أشهر تنفيذ للمعيار، وهو متاح برخصة حرة، وهذا جزء من انتشاره. وينبغي التنبيه إلى أنه ينفّذ أيضًا معيارًا آخر لا علاقة له بـ OpenPGP، وهو ما يفسر بعض الالتباس حين يتحدث الناس عن GPG كأنه المعيار نفسه."
+    },
+    {
+      "template": "takeaway",
+      "id": "crypto-101-openpgp-and-gpg-p06",
+      "eyebrow": "خلاصة الدرس",
+      "eyebrow_en": "What stays with you",
+      "title": "توقيع يبقى",
+      "title_en": "A signature that stays",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "الساكن يحتاج حسمًا لا محادثة",
+        "المعيار مفتوح والتطبيق حر",
+        "الهجين هو التنفيذ"
+      ],
+      "reveal_at": "auto",
+      "narration": "الخلاصة أن OpenPGP يحوّل اللبنات إلى نظام للبيانات الساكنة: توقيع يبقى، وتشفير هجين يعمل دون قناة نشطة. وحين تختاره، اختره لأنك تريد أثرًا دائمًا، لا لأنك تريد محادثة."
+    },
+    {
+      "id": "crypto-101-openpgp-and-gpg-closing",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "SSL و TLS",
+      "title_en": "SSL وTLS",
+      "title_px": 104,
+      "byline": "SSL و TLS",
+      "url": "/book/crypto-101/ssl-and-tls/index/",
+      "note": "Crypto 101 — Laurens Van Houtven (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+      "reveal_at": "auto",
+      "narration": "بعد البيانات الساكنة يأتي النظام الذي يحمي البيانات أثناء حركتها على الويب: SSL وTLS، وهو أكثر بروتوكول تشفير يستعمله الناس دون أن يعرفوا."
+    }
+  ],
+  "provenance": {
+    "page": "content/crypto-101/openpgp-and-gpg--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1
+}

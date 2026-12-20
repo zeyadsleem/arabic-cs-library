@@ -165,7 +165,7 @@
    "narration": "خلاصة الدرس: الخوارزمية قبل الجهاز. خوارزمية أفضل قد تسبق عتادًا أسرع بملايين المرات، ولنعرف أن خوارزمية هي الأفضل نحتاج أن نبرهن استحالة ما هو أسرع منها. ومن هنا يبدأ الكتاب: تعريف الحساب بدقة، ثم حدوده."
   },
   {
-   "id": "introtcs/lec_01_introduction--index-closing",
+   "id": "introtcs-lec_01_introduction--index-closing",
    "template": "closing",
    "eyebrow": "التالي",
    "eyebrow_en": "Next",

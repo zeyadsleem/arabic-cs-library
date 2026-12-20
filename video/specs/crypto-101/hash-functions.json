@@ -1,0 +1,172 @@
+{
+  "id": "crypto-101/hash-functions",
+  "book": "crypto-101",
+  "title": "Hash functions (دوال التجزئة)",
+  "head_left": "Crypto 101 (تشفير 101)",
+  "head_right": "Hash functions (دوال التجزئة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.6
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "id": "crypto-101-hash-functions-p01",
+      "eyebrow": "Crypto 101",
+      "eyebrow_en": "",
+      "title": "اللبنات الأساسية",
+      "title_en": "Building blocks",
+      "title_px": 118,
+      "byline": "اللبنات الأساسية للتشفير",
+      "lede": "دالة تأخذ دخلًا بطول غير محدّد وتعيد قيمة بطول ثابت. البسيطة منها لبنية بيانات، والتشفيرية منها تحمل ثلاث ضمانات صارمة.",
+      "stats": [
+        {
+          "value": "3",
+          "label": "ضمانات للتجزئة التشفيرية"
+        },
+        {
+          "value": "50%",
+          "label": "احتمال قلب كل بت"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "نأخذ دوال التجزئة: دوال تأخذ دخلًا بطول غير محدّد وتنتج قيمة بطول ثابت تسمى التجزئة. وللدوال البسيطة تطبيقات كثيرة، أهمها جداول التجزئة في بنية البيانات."
+    },
+    {
+      "template": "section",
+      "id": "crypto-101-hash-functions-p02",
+      "kicker": "البسيطة",
+      "kicker_en": "The simple kind",
+      "title": "ضمان واحد فقط",
+      "title_en": "Only one guarantee",
+      "title_px": 86,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "دخل متطابق يعطي خرجًا متطابقًا",
+        "الخرج المتطابق لا يعني دخلًا متطابقًا",
+        "عدد التجزئات محدود والدخول لا نهائية"
+      ],
+      "reveal_at": "auto",
+      "narration": "دالة التجزئة البسيطة لا تضمن إلا أمرًا واحدًا: أن دخلين متطابقين ينتجان خرجًا متطابقًا. ولا ضمان بأن خرجين متطابقين يعنيان دخلين متطابقين، وهذا مستحيل أصلًا: فالتجزئات ذات حجم ثابت فعددها محدود، بينما الدخول لا نهائية."
+    },
+    {
+      "template": "section",
+      "id": "crypto-101-hash-functions-p03",
+      "kicker": "التشفيرية",
+      "kicker_en": "The cryptographic kind",
+      "title": "ثلاثة مستحيلات عملية",
+      "title_en": "Three practical impossibilities",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "تعديل رسالة دون تغيير تجزئتها",
+        "توليد رسالة لتجزئة معطاة",
+        "إيجاد رسالتين بتجزئة واحدة"
+      ],
+      "reveal_at": "auto",
+      "narration": "دوال التجزئة التشفيرية تحمل ضمانات أقوى: يستحيل عمليًا تعديل رسالة دون تغيير تجزئتها، ويستحيل توليد رسالة لها تجزئة معطاة، ويستحيل إيجاد رسالتين مختلفتين لهما التجزئة نفسها. هذه الضمانات الثلاثة هي ما يجعلها صالحة لبناء المصادقة والتوقيع."
+    },
+    {
+      "template": "section",
+      "id": "crypto-101-hash-functions-p04",
+      "kicker": "أثر الانهيار",
+      "kicker_en": "The avalanche",
+      "title": "بت واحد يقلب النصف",
+      "title_en": "One bit flips half",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "تغيير بت واحد يغيّر التجزئة كلها",
+        "لكل بت احتمال قلب قريب من النصف",
+        "التغيير ليس مضمونًا لكنه متوقع"
+      ],
+      "reveal_at": "auto",
+      "narration": "الخاصية الأولى تُظهر ما يسمى أثر الانهيار الجليدي: تغيير بت واحد فقط في الدخل يُحدث انهيارًا في التجزئة كلها، ولكل بت فيها احتمال يقارب خمسين بالمئة أن يُقلب. وهذا لا يعني أن كل تغيير سيقلب نصف البتات بالضبط، لكنه يعني أن أي صلة بين الدخل والخرج تكاد تنقطع."
+    },
+    {
+      "template": "section",
+      "id": "crypto-101-hash-functions-p05",
+      "kicker": "الهجمات",
+      "kicker_en": "The attacks",
+      "title": "ما يُكسر وما يصمد",
+      "title_en": "What breaks and what holds",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "هجمات على جولات مخففة لا كاملة",
+        "SHA-3 من عائلة مختلفة",
+        "الاختيار مسألة وقت لا ثقة"
+      ],
+      "reveal_at": "auto",
+      "narration": "من المهم أن نعرف حدود الثقة. أُثبتت هجمات تصادم على SHA-256 وSHA-512 بعدد جولات أقل من الكامل، وحذف الجولات لا يعني كسر الخوارزمية كاملة. ولهذا جاءت SHA-3 من عائلة مختلفة تمامًا، لا من عائلة SHA-2 نفسها، حتى لا يسقط الاثنان معًا."
+    },
+    {
+      "template": "section",
+      "id": "crypto-101-hash-functions-p06",
+      "kicker": "كلمات المرور",
+      "kicker_en": "Passwords",
+      "title": "التجزئة وحدها لا تحفظ",
+      "title_en": "A hash alone does not protect",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "جداول قوس قزح تكسر التجزئات الشائعة",
+        "الملح يمنع الجدول الجاهز",
+        "الكلفة الحسابية تحمي الباقي"
+      ],
+      "reveal_at": "auto",
+      "narration": "أشهر استعمال خاطئ للتجزئة هو حفظ كلمات المرور بها وحدها. فالجداول المحسوبة مسبقًا، ومنها جداول قوس قزح، تكسر التجزئات الشائعة في لحظة. والحل ملح يضاف إلى كل كلمة مرور قبل التجزئة، فتصبح الجداول الجاهزة بلا قيمة، ثم كلفة حسابية مقصودة تبطئ كل محاولة."
+    },
+    {
+      "template": "takeaway",
+      "id": "crypto-101-hash-functions-p07",
+      "eyebrow": "خلاصة الدرس",
+      "eyebrow_en": "What stays with you",
+      "title": "اختصر بأمان",
+      "title_en": "Compress safely",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "الطول الثابت في مقابل دخل مفتوح",
+        "ثلاثة ضمانات لا واحد",
+        "الملح والكلفة لكلمات المرور"
+      ],
+      "reveal_at": "auto",
+      "narration": "الخلاصة أن دالة التجزئة التشفيرية تختصر أي رسالة إلى قيمة قصيرة لا يمكن التلاعب بها، وأن قوتها في الضمانات الثلاثة لا في الطول. وحين تحفظ سرًّا، أضف ملحًا وكلفة، وإلا كانت التجزئة سجلًا عامًّا لما تحميه."
+    },
+    {
+      "id": "crypto-101-hash-functions-closing",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "رموز التحقق من الرسالة",
+      "title_en": "Message authentication codes",
+      "title_px": 104,
+      "byline": "رموز التحقق من الرسالة",
+      "url": "/book/crypto-101/message-authentication-codes/index/",
+      "note": "Crypto 101 — Laurens Van Houtven (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+      "reveal_at": "auto",
+      "narration": "التجزئة وحدها لا تثبت من أرسل الرسالة، لأن أي أحد يستطيع حسابها. الفصل التالي عن رموز التحقق من الرسالة، التي تضيف المفتاح السري إلى المعادلة."
+    }
+  ],
+  "provenance": {
+    "page": "content/crypto-101/hash-functions--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1
+}

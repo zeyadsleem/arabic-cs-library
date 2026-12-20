@@ -1,0 +1,156 @@
+{
+  "id": "db-design/chapter-5",
+  "book": "db-design",
+  "title": "Data Modelling (نمذجة البيانات)",
+  "head_left": "Database Design (تصميم قواعد البيانات)",
+  "head_right": "Chapter 5 · Data Modelling (الفصل الخامس: نمذجة البيانات)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 8.0
+  },
+  "provenance": {
+    "page": "content/db-design/chapter-5--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "db-design-chapter-5-p01",
+      "eyebrow": "Database Design — 2nd Edition",
+      "eyebrow_en": "",
+      "title": "نمذجة البيانات",
+      "title_en": "Data Modelling",
+      "title_px": 84,
+      "byline": "الفصل الخامس · الخطوة الأولى",
+      "lede": "قبل أن تكتب سطرًا واحدًا، ترسم ما تعنيه البيانات. النمذجة هي الخطوة الأولى في تصميم قاعدة البيانات، وهي التي تحدد ما يأتي بعدها.",
+      "stats": [
+        {
+          "value": "3",
+          "label": "مستويات للنموذج"
+        },
+        {
+          "value": "2",
+          "label": "استقلاليتان"
+        }
+      ],
+      "reveal_at": "auto",
+      "item_px": 34,
+      "item_pad": 18,
+      "narration": "نأخذ نمذجة البيانات، وهي الخطوة الأولى في عملية تصميم قاعدة البيانات. نموذج البيانات مجموعة من المفاهيم أو الرموز لوصف البيانات وعلاقاتها ودلالاتها وقيودها. من هنا يبدأ كل شيء."
+    },
+    {
+      "template": "section",
+      "id": "db-design-chapter-5-p02",
+      "kicker": "ثلاثة مستويات",
+      "kicker_en": "Three levels",
+      "title": "خارجي ومنطقي وداخلي",
+      "title_en": "External, logical, internal",
+      "title_px": 82,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "النموذج الخارجي رؤية المستخدم",
+        "المنطقي بنية القاعدة كلها",
+        "الداخلي ما يراه نظام الإدارة"
+      ],
+      "reveal_at": "auto",
+      "narration": "يُنظر إلى القاعدة على ثلاثة مستويات: النموذج الخارجي الذي يمثل رؤية المستخدم، والنموذج المفاهيمي أو المنطقي الذي يصف البنية المنطقية للقاعدة بأكملها، والنموذج الداخلي الذي يمثلها كما يراها نظام الإدارة. ثلاثة مستويات لشيء واحد، وهذا هو سرّ الاستقلالية."
+    },
+    {
+      "template": "section",
+      "id": "db-design-chapter-5-p03",
+      "kicker": "الاستقلالية",
+      "kicker_en": "Independence",
+      "title": "تغيير مستوى لا يهدم غيره",
+      "title_en": "Change one, keep the rest",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "استقلالية منطقية",
+        "استقلالية مادية",
+        "التطبيقات تصمد"
+      ],
+      "reveal_at": "auto",
+      "narration": "الاستقلالية المنطقية هي القدرة على تغيير المخطط المنطقي دون تغيير المخطط الخارجي، أي دون أن تشعر التطبيقات. والاستقلالية المادية نظيرتها في مستوى التخزين. من دون هذين المستويين يصبح كل تغيير في البنية إعادة كتابة للتطبيق كله."
+    },
+    {
+      "template": "section",
+      "id": "db-design-chapter-5-p04",
+      "kicker": "المنطقي والمادي",
+      "kicker_en": "Logical and physical",
+      "title": "ماذا نعرّف وماذا نخزّن",
+      "title_en": "What we define, what we store",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "التصميم المنطقي بنموذج النظام",
+        "التصميم المادي للتخزين والفهرسة",
+        "الترتيب مقصود"
+      ],
+      "reveal_at": "auto",
+      "narration": "التصميم المنطقي يعرّف القاعدة في نموذج بيانات خاص بنظام إدارة معيّن، والتصميم المادي يعرّف بنية التخزين الداخلية أو تنظيم الملفات أو تقنيات الفهرسة. الترتيب مقصود: نقرر المعنى أولًا، ثم نقرر كيف نخزّنه."
+    },
+    {
+      "template": "section",
+      "id": "db-design-chapter-5-p05",
+      "kicker": "المخطط",
+      "kicker_en": "The diagram",
+      "title": "الكيانات والعلاقات",
+      "title_en": "Entities and relationships",
+      "title_px": 86,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "مخطط الكيانات والعلاقات",
+        "يعرض الجداول والسمات",
+        "ويعرض العلاقات بينها"
+      ],
+      "reveal_at": "auto",
+      "narration": "مخطط الكيانات والعلاقات هو النموذج الذي يصف القاعدة عارضًا الجداول والسمات والعلاقات بينها. وهو اللغة المشتركة التي يتكلمها المصمم مع صاحب العمل قبل أن يتحول أي شيء إلى شيفرة."
+    },
+    {
+      "template": "takeaway",
+      "id": "db-design-chapter-5-p06",
+      "eyebrow": "خلاصة الدرس",
+      "eyebrow_en": "What stays with you",
+      "title": "ارسم قبل أن تبني",
+      "title_en": "Draw before you build",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "النمذجة أول خطوة",
+        "ثلاثة مستويات",
+        "الاستقلالية ثمرتها"
+      ],
+      "reveal_at": "auto",
+      "narration": "الخلاصة أن النمذجة ليست تمهيدًا شكليًا بل هي القرار الحقيقي. ارسم الكيانات والعلاقات، وفرّق بين المستويات الثلاثة، واحفظ الاستقلالية، وسيصمد تصميمك حين تتغير المتطلبات."
+    },
+    {
+      "id": "db-design-chapter-5-closing",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تصنيف أنظمة قواعد البيانات",
+      "title_en": "Classification of Database Management Systems",
+      "title_px": 104,
+      "byline": "تصنيف أنظمة قواعد البيانات",
+      "url": "/book/db-design/chapter-6/index/",
+      "note": "Database Design — 2nd Edition — Adrienne Watt & Nelson Eng (CC BY 4.0) · creativecommons.org/licenses/by/4.0",
+      "reveal_at": "auto",
+      "narration": "بعد النموذج يأتي السؤال: أي نظام إدارة يستضيفه؟ الفصل السادس يصنّف أنظمة قواعد البيانات بحسب نموذجها ومستخدميها وتوزيعها."
+    }
+  ]
+}

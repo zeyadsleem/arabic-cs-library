@@ -177,7 +177,15 @@ def main(argv=None):
     print(f"baseline {allowed} of {base.get('cards', '?')}, measured {base.get('measured_at')}")
     if fails > allowed:
         print(f"FAIL: {fails - allowed} card(s) more than the baseline")
-        for r in rows[:40]:
+        # The list below is the failing cards, capped, not the excess over the baseline:
+        # the baseline is a count and not a set, so there is no per-card answer to "which
+        # ones are new". Printing forty unlabelled rows under a count of eighteen read as
+        # a list that did not match its own number, which is how it was reported on 20 Dec.
+        shown = rows[:40]
+        print(f"  the {len(shown)} card(s) below are failing cards, not the {fails - allowed} over "
+              f"the baseline - a sample capped at 40" +
+              ("" if len(rows) <= 40 else f"; {len(rows) - 40} more are not printed"))
+        for r in shown:
             print("  %s#%s -> %s" % (r["spec"], r["scene"], r["key"]))
             print("      card:  %r" % r["byline"])
             print("      name:  %r" % r["target"])

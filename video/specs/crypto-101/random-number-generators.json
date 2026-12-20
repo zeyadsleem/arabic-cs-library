@@ -1,0 +1,154 @@
+{
+  "id": "crypto-101/random-number-generators",
+  "book": "crypto-101",
+  "title": "Random number generators (مولدات الأعداد العشوائية)",
+  "head_left": "Crypto 101 (تشفير 101)",
+  "head_right": "Random number generators (مولدات الأعداد العشوائية)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.6
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "id": "crypto-101-random-number-generators-p01",
+      "eyebrow": "Crypto 101",
+      "eyebrow_en": "",
+      "title": "اللبنات الأساسية",
+      "title_en": "Building blocks",
+      "title_px": 118,
+      "byline": "اللبنات الأساسية للتشفير",
+      "lede": "كل ما بنيناه حتى الآن يفترض عشوائية متاحة. هذا الفصل يقول من أين تأتي، ولماذا يخطئ الناس فيها وهم يظنون أن كل شيء سليم.",
+      "stats": [
+        {
+          "value": "3",
+          "label": "فئات للمولدات"
+        },
+        {
+          "value": "0",
+          "label": "عشوائية مجانية"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "نأخذ مولّدات الأعداد العشوائية. كثير من الأنظمة التشفيرية يحتاج أعدادًا عشوائية، وقد افترضنا حتى الآن أنها متاحة. وهذا الفصل يغوص في أهميتها وآلياتها، لأن الخطأ فيها سهل جدًا فيما يبدو كل شيء سليمًا."
+    },
+    {
+      "template": "section",
+      "id": "crypto-101-random-number-generators-p02",
+      "kicker": "ثلاث فئات",
+      "kicker_en": "Three classes",
+      "title": "حقيقية وآمنة وشبه عشوائية",
+      "title_en": "True, secure, and pseudo",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "مولّدات حقيقية من الفيزياء",
+        "مولّدات شبه عشوائية آمنة تشفيريًا",
+        "مولّدات شبه عشوائية عادية"
+      ],
+      "reveal_at": "auto",
+      "narration": "يقسّم الكتاب التوليد إلى ثلاث فئات: مولّدات حقيقية تأخذ عشوائيتها من الفيزياء، ومولّدات شبه عشوائية آمنة تشفيريًا، ومولّدات شبه عشوائية عادية. والفئة الثالثة هي ما يستعمله الناس في غير التشفير، وهي التي تُكسر."
+    },
+    {
+      "template": "section",
+      "id": "crypto-101-random-number-generators-p03",
+      "kicker": "الفيزياء",
+      "kicker_en": "Physics",
+      "title": "من النرد إلى الضجيج",
+      "title_en": "From dice to noise",
+      "title_px": 86,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "مكعبات النرد ما زالت مستعملة",
+        "عمليات كمية وحرارية",
+        "انحراف المذبذب وأحداث توقيتية"
+      ],
+      "reveal_at": "auto",
+      "narration": "تحصل المولّدات الحقيقية على عشوائيتها من عمليات فيزيائية: عمليات كمية وحرارية، وانحراف المذبذب، وأحداث توقيتية. ومكعبات النرد ما زالت مستعملة إلى اليوم، لكنها بطيئة جدًا وغير موثوقة بالمقدار الذي تحتاجه خوارزميات التشفير العملية."
+    },
+    {
+      "template": "section",
+      "id": "crypto-101-random-number-generators-p04",
+      "kicker": "التحذير",
+      "kicker_en": "The warning",
+      "title": "ليست كلها جيدة",
+      "title_en": "Not every source is good",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "المصدر الفيزيائي لا يكفي وحده",
+        "الجودة تحتاج معالجة",
+        "الاستعمال الخاطئ يمر بسلام"
+      ],
+      "reveal_at": "auto",
+      "narration": "احرص على ألا تكون كل هذه الخيارات بالضرورة مولّدة لأعداد عالية الجودة وفعليًا عشوائية. المصدر الفيزيائي يحتاج معالجة واستخراجًا، وإلا جاءت العشوائية ناقصة. والمشكلة أن النقص لا يظهر في الاختبار السريع، بل يظهر عند من يستغلها."
+    },
+    {
+      "template": "section",
+      "id": "crypto-101-random-number-generators-p05",
+      "kicker": "المزلق",
+      "kicker_en": "The trap",
+      "title": "مولّد شبه عشوائي في سياق تشفيري",
+      "title_en": "A pseudo generator in a crypto context",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "التنبؤ يكسر المفاتيح",
+        "التكرار يكشف الرسائل",
+        "السياق هو ما يحدد الصلاحية"
+      ],
+      "reveal_at": "auto",
+      "narration": "أخطر ما في الفصل أن مولّدًا شبه عشوائيًا ممتازًا لرسم الألعاب قد يكون كارثة في التشفير. فإذا أمكن التنبؤ بالخرج، أمكن التنبؤ بالمفاتيح. ولهذا لا يُختار المولّد بحسب سرعته، بل بحسب السياق الذي يُستعمل فيه."
+    },
+    {
+      "template": "takeaway",
+      "id": "crypto-101-random-number-generators-p06",
+      "eyebrow": "خلاصة الدرس",
+      "eyebrow_en": "What stays with you",
+      "title": "لا تتركها للصدفة",
+      "title_en": "Do not leave it to chance",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "العشوائية مادة أساسية لا خدمة",
+        "ثلاث فئات ولكل سياق",
+        "الخطأ فيها لا يظهر فورًا"
+      ],
+      "reveal_at": "auto",
+      "narration": "الخلاصة أن العشوائية ليست تفصيلًا تنفيذيًا بل مادة أساسية في كل ما سبق: المفاتيح والأملاح والقيم المؤقتة في التوقيع. اختر المولّد بحسب سياقه، وافترض أن الخطأ فيه سيظهر عند من يبحث عنه."
+    },
+    {
+      "id": "crypto-101-random-number-generators-closing",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "أنظمة تشفير متكاملة",
+      "title_en": "Complete cryptosystems",
+      "title_px": 104,
+      "byline": "أنظمة تشفير متكاملة",
+      "url": "/book/crypto-101/complete-cryptosystems/index/",
+      "note": "Crypto 101 — Laurens Van Houtven (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+      "reveal_at": "auto",
+      "narration": "بهذا تكتمل اللبنات. يأتي بعدها القسم الذي يجمعها في أنظمة تشفير متكاملة، وفيه ثلاثة أنظمة عملية."
+    }
+  ],
+  "provenance": {
+    "page": "content/crypto-101/random-number-generators--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1
+}

@@ -1,0 +1,156 @@
+{
+  "id": "db-design/chapter-3",
+  "book": "db-design",
+  "title": "Characteristics and Benefits of a Database (خصائص قاعدة البيانات وفوائدها)",
+  "head_left": "Database Design (تصميم قواعد البيانات)",
+  "head_right": "Chapter 3 · Characteristics and Benefits (الفصل الثالث: خصائص قاعدة البيانات وفوائدها)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 8.0
+  },
+  "provenance": {
+    "page": "content/db-design/chapter-3--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "db-design-chapter-3-p01",
+      "eyebrow": "Database Design — 2nd Edition",
+      "eyebrow_en": "",
+      "title": "الخصائص والفوائد",
+      "title_en": "Characteristics and Benefits",
+      "title_px": 84,
+      "byline": "الفصل الثالث · ما تكسبه من قاعدة البيانات",
+      "lede": "واصف لنفسه، ومستقل عن التطبيقات، ويحمي نفسه بالقيود والصلاحيات. هذه الخصائص هي ما يبيع قاعدة البيانات لمؤسسة.",
+      "stats": [
+        {
+          "value": "4",
+          "label": "فوائد جوهرية"
+        },
+        {
+          "value": "1",
+          "label": "وصف للذات"
+        }
+      ],
+      "reveal_at": "auto",
+      "item_px": 34,
+      "item_pad": 18,
+      "narration": "نأخذ خصائص قاعدة البيانات وفوائدها. إدارة المعلومات تعني العناية بها بحيث تعمل لصالحنا وتكون مفيدة للمهام التي نؤديها. ومع نظام إدارة قواعد البيانات لم تعد المعالجة ملفات متفرقة."
+    },
+    {
+      "template": "section",
+      "id": "db-design-chapter-3-p02",
+      "kicker": "واصف لنفسه",
+      "kicker_en": "Self-describing",
+      "title": "البيانات تصف نفسها",
+      "title_en": "Data describing data",
+      "title_px": 86,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "قاعدة البيانات تحوي بيانات وصفية",
+        "تعرّف العلاقات بين الجداول",
+        "التطبيق لا يحتاج أن يعرف"
+      ],
+      "reveal_at": "auto",
+      "narration": "من أهم الخصائص أن النظام واصف لنفسه: لا يحتوي قاعدة البيانات وحدها، بل يحتوي أيضًا البيانات الوصفية التي تعرّف البيانات والعلاقات بين الجداول وتصفها. فالتطبيق لا يحتاج إلى أن يحمل في شيفرته خريطة البنية كلها."
+    },
+    {
+      "template": "section",
+      "id": "db-design-chapter-3-p03",
+      "kicker": "الاستقلالية",
+      "kicker_en": "Independence",
+      "title": "تغيير البنية دون كسر التطبيقات",
+      "title_en": "Change the schema, keep the apps",
+      "title_px": 86,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "استقلالية البيانات",
+        "التطبيقات لا تتأثر بتغيير التعريف",
+        "أهم فائدة عملية"
+      ],
+      "reveal_at": "auto",
+      "narration": "هناك استقلالية البيانات، وهي مناعة تطبيقات المستخدم أمام التغييرات في تعريف البيانات وتنظيمها. أضف عمودًا أو أعد ترتيب الجداول، ويبقى التطبيق يعمل. هذه الخاصية وحدها تفرق بين نظام يُصان بسهولة ونظام يُعاد كتابته كل عام."
+    },
+    {
+      "template": "section",
+      "id": "db-design-chapter-3-p04",
+      "kicker": "القيود والصلاحيات",
+      "kicker_en": "Constraints and privileges",
+      "title": "ما يمنع الخطأ",
+      "title_en": "What blocks the error",
+      "title_px": 86,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "قيود تحدّد المسموح",
+        "أنواع بيانات تمنع الخلط",
+        "صلاحيات قراءة وكتابة"
+      ],
+      "reveal_at": "auto",
+      "narration": "يحمي النظام البيانات بثلاث أدوات: قيود تحدّد ما يُسمح بإدخاله أو تعديله في جدول، وأنواع بيانات تحدّد نوع القيمة المسموح بها، فتمنع الأعداد في حقل الأسماء. وصلاحيات تفرّق بين من يقرأ فقط ومن يقرأ ويكتب."
+    },
+    {
+      "template": "section",
+      "id": "db-design-chapter-3-p05",
+      "kicker": "التزامن والوحدانية",
+      "kicker_en": "Concurrency and uniqueness",
+      "title": "مستعملون كثيرون بلا فوضى",
+      "title_en": "Many users, no chaos",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "استراتيجيات تحكم في التزامن",
+        "وحدانية البيانات تمنع التكرار",
+        "العرض يخصّ كل مستخدم"
+      ],
+      "reveal_at": "auto",
+      "narration": "حين يعمل مستخدمون كثيرون في الوقت نفسه تحتاج القاعدة إلى استراتيجيات تحكم في التزامن تتيح الوصول إلى العنصر نفسه دون أن يفسد أحدهم عمل الآخر. وتضمن وحدانية البيانات عدم إدخال تكرارات، ويسمح العرض بأن يرى كل مستخدم مجموعة جزئية تناسبه."
+    },
+    {
+      "template": "takeaway",
+      "id": "db-design-chapter-3-p06",
+      "eyebrow": "خلاصة الدرس",
+      "eyebrow_en": "What stays with you",
+      "title": "أربع فوائد",
+      "title_en": "Four benefits",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "وصف ذاتي يغني التطبيق",
+        "استقلالية تحمي العمل",
+        "قيود وصلاحيات وتزامن"
+      ],
+      "reveal_at": "auto",
+      "narration": "الخلاصة أن قاعدة البيانات تكسب المؤسسة أربع فوائد: وصفًا ذاتيًا يغني التطبيقات، واستقلالية بيانات تحميها من التغيير، وقيودًا وصلاحيات تمنع الخطأ، وتزامنًا ينظّم المستخدمين. هذه هي الإجابة عن سؤال: لماذا لا نبقى على الملفات؟"
+    },
+    {
+      "id": "db-design-chapter-3-closing",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "أنواع نماذج قواعد البيانات",
+      "title_en": "Types of Data Models",
+      "title_px": 104,
+      "byline": "أنواع نماذج قواعد البيانات",
+      "url": "/book/db-design/chapter-4/index/",
+      "note": "Database Design — 2nd Edition — Adrienne Watt & Nelson Eng (CC BY 4.0) · creativecommons.org/licenses/by/4.0",
+      "reveal_at": "auto",
+      "narration": "بعد الفوائد يأتي التنوّع: ليست كل قاعدة بيانات على شكل واحد. الفصل الرابع عن أنواع نماذج البيانات."
+    }
+  ]
+}

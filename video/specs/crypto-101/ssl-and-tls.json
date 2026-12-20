@@ -1,0 +1,154 @@
+{
+  "id": "crypto-101/ssl-and-tls",
+  "book": "crypto-101",
+  "title": "SSL وTLS",
+  "head_left": "Crypto 101 (تشفير 101)",
+  "head_right": "SSL وTLS",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.6
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "id": "crypto-101-ssl-and-tls-p01",
+      "eyebrow": "Crypto 101",
+      "eyebrow_en": "",
+      "title": "أنظمة متكاملة",
+      "title_en": "Complete systems",
+      "title_px": 118,
+      "byline": "أنظمة تشفير متكاملة",
+      "lede": "البروتوكول الذي يحمي بايتات الويب. بدأ في متصفحات نتسكيب، وصار معيارًا، وظل اسمه القديم على كل لسان.",
+      "stats": [
+        {
+          "value": "2",
+          "label": "اسم قديم ومعيار حالي"
+        },
+        {
+          "value": "1",
+          "label": "غرض: نقل آمن"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "نأخذ SSL وTLS. SSL اختصار طبقة المنافذ الآمنة، وهو بروتوكول تشفير أدخلته أولًا شركة نتسكيب لتأمين حركة البيانات على الويب، وقد حل محله الآن TLS، أي أمن طبقة النقل، وهو معيار أهلته هيئة هندسة الإنترنت في سلسلة وثائق."
+    },
+    {
+      "template": "section",
+      "id": "crypto-101-ssl-and-tls-p02",
+      "kicker": "الاسم",
+      "kicker_en": "The name",
+      "title": "SSL اسم باقٍ",
+      "title_en": "SSL is a legacy name",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "المصطلح القديم ما زال شائعًا",
+        "المقصود غالبًا TLS",
+        "الكتاب يستعمل TLS"
+      ],
+      "reveal_at": "auto",
+      "narration": "لا يزال مصطلح SSL مستعملًا على نطاق واسع، حتى حين يقصد المتحدث في الحقيقة اتصال TLS. ومن الآن فصاعدًا لا يستعمل الكتاب إلا مصطلح TLS، ما لم يكن يعني حقًا المعيار القديم. وهذا التمييز مهم حين تقرأ توثيقًا أو إعدادًا قديمًا."
+    },
+    {
+      "template": "section",
+      "id": "crypto-101-ssl-and-tls-p03",
+      "kicker": "الغرض",
+      "kicker_en": "The purpose",
+      "title": "نقل البايتات بأمان",
+      "title_en": "Move bytes safely",
+      "title_px": 86,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "يعمل عبر أي وسط غير آمن",
+        "لا يهتم بمحتوى البايتات",
+        "الحماية للقناة لا للرسالة"
+      ],
+      "reveal_at": "auto",
+      "narration": "غرضه الأول نقل البايتات بأمان عبر الإنترنت أو عبر أي وسط غير آمن آخر. وهو لا يهتم بما تحمله البايتات، بل بحماية القناة التي تمر عليها، ولهذا يعمل مع أي بروتوكول تطبيقي فوقه."
+    },
+    {
+      "template": "section",
+      "id": "crypto-101-ssl-and-tls-p04",
+      "kicker": "الهجين",
+      "kicker_en": "Hybrid",
+      "title": "غير متماثل للتوثيق ومتماثل للعمل",
+      "title_en": "Asymmetric to authenticate, symmetric to work",
+      "title_px": 82,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "التوقيع يوثّق الأطراف",
+        "تبادل المفاتيح يتفق على الأسرار",
+        "المتماثل يحمل البيانات"
+      ],
+      "reveal_at": "auto",
+      "narration": "هو نظام تشفير هجين يستعمل الخوارزميات المتماثلة وغير المتماثلة في آن. فخوارزميات التوقيع توثّق هوية الأطراف، وتبادل المفاتيح يتفق على أسرار مشتركة، والتشفير المتماثل يحمل البيانات نفسها. كل لبنة في موضعها."
+    },
+    {
+      "template": "section",
+      "id": "crypto-101-ssl-and-tls-p05",
+      "kicker": "الدرس",
+      "kicker_en": "The lesson",
+      "title": "ما يُكسر في البروتوكولات",
+      "title_en": "What breaks in protocols",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "التفاصيل الصغيرة تكسر",
+        "التوثيق لا يكفي وحده",
+        "التنفيذ جزء من الأمان"
+      ],
+      "reveal_at": "auto",
+      "narration": "تاريخ هذا البروتوكول درس في أن الأمان لا يقوم بالخوارزميات وحدها. كثير من الهجمات التي نالت منه لم تكسر الخوارزمية، بل استغلت تفصيلًا في الترتيب أو في التعامل مع الأخطاء أو في التنفيذ. ولهذا تُقرأ البروتوكولات كنصوص كاملة لا كقوائم لبنات."
+    },
+    {
+      "template": "takeaway",
+      "id": "crypto-101-ssl-and-tls-p06",
+      "eyebrow": "خلاصة الدرس",
+      "eyebrow_en": "What stays with you",
+      "title": "قناة لا رسالة",
+      "title_en": "A channel, not a message",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "TLS يحمي القناة لا المحتوى",
+        "الهجين هو طريقته",
+        "التفاصيل تُكسر لا الخوارزميات"
+      ],
+      "reveal_at": "auto",
+      "narration": "الخلاصة أن TLS هو النظام الذي يحمي القناة: يوثّق الأطراف، ويتفق على أسرار، ثم يترك المتماثل يعمل. وحين تدرسه، ادرس الترتيب والتفاصيل، فهناك تقع أكثر الثغرات."
+    },
+    {
+      "id": "crypto-101-ssl-and-tls-closing",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الملاحق",
+      "title_en": "Appendices",
+      "title_px": 104,
+      "byline": "الملاحق",
+      "url": "/book/crypto-101/appendices/index/",
+      "note": "Crypto 101 — Laurens Van Houtven (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+      "reveal_at": "auto",
+      "narration": "بقي من الكتاب ملاحق: الحساب المعياري والمنحنيات الإهليلجية وهجمات القنوات الجانبية، وهي أدوات لمن يريد أن ينزل إلى الرياضيات والتنفيذ."
+    }
+  ],
+  "provenance": {
+    "page": "content/crypto-101/ssl-and-tls--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1
+}

@@ -1,0 +1,138 @@
+{
+  "id": "db-design/chapter-6",
+  "book": "db-design",
+  "title": "Classification of Database Management Systems (تصنيف أنظمة قواعد البيانات)",
+  "head_left": "Database Design (تصميم قواعد البيانات)",
+  "head_right": "Chapter 6 · Classification of DBMS (الفصل السادس: تصنيف أنظمة قواعد البيانات)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 8.0
+  },
+  "provenance": {
+    "page": "content/db-design/chapter-6--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "db-design-chapter-6-p01",
+      "eyebrow": "Database Design — 2nd Edition",
+      "eyebrow_en": "",
+      "title": "تصنيف الأنظمة",
+      "title_en": "Classification of DBMS",
+      "title_px": 84,
+      "byline": "الفصل السادس · معايير التصنيف",
+      "lede": "أنظمة إدارة قواعد البيانات تُصنَّف بثلاثة معايير: النموذج، وعدد المستخدمين، وتوزّع المواقع. لكل معيار ثمنه وفائدته.",
+      "stats": [
+        {
+          "value": "3",
+          "label": "معايير للتصنيف"
+        },
+        {
+          "value": "2",
+          "label": "مركزي وموزّع"
+        }
+      ],
+      "reveal_at": "auto",
+      "item_px": 34,
+      "item_pad": 18,
+      "narration": "نأخذ تصنيف أنظمة إدارة قواعد البيانات. يمكن تصنيفها وفق عدة معايير، مثل نموذج البيانات وعدد المستخدمين وتوزّع القاعدة، وكلها تجيب عن سؤال واحد: أي نظام يناسب هذا العمل؟"
+    },
+    {
+      "template": "section",
+      "id": "db-design-chapter-6-p02",
+      "kicker": "النموذج",
+      "kicker_en": "The model",
+      "title": "علائقي وكائني وتقليدي",
+      "title_en": "Relational, object, traditional",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "النموذج العلائقي هو السائد",
+        "النموذج الكائني يمثّل كائنات",
+        "نماذج تقليدية سبقته"
+      ],
+      "reveal_at": "auto",
+      "narration": "بمعيار النموذج نجد النموذج العلائقي السائد، والنموذج الكائني الذي تمثَّل فيه المعلومات كائنات كما في البرمجة الكائنية، والنماذج التقليدية التي سبقت العلائقي مثل الهرمي والشبكي. النموذج يحدد شكل التفكير والاستعلام معًا."
+    },
+    {
+      "template": "section",
+      "id": "db-design-chapter-6-p03",
+      "kicker": "المستخدمون",
+      "kicker_en": "Users",
+      "title": "مستخدم واحد أم كثيرون",
+      "title_en": "One user or many",
+      "title_px": 86,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "نظام أحادي المستخدم",
+        "نظام متعدد المستخدمين",
+        "الفرق في التزامن"
+      ],
+      "reveal_at": "auto",
+      "narration": "بمعيار المستخدمين يفرّق بين نظام أحادي يدعم مستخدمًا واحدًا في كل مرة، ونظام متعدد المستخدمين يدعم عدة مستخدمين في الوقت نفسه. الفرق ليس في العدد فقط، بل في حاجته إلى تحكم في التزامن وفي صلاحيات."
+    },
+    {
+      "template": "section",
+      "id": "db-design-chapter-6-p04",
+      "kicker": "التوزيع",
+      "kicker_en": "Distribution",
+      "title": "موقع واحد أم مواقع",
+      "title_en": "One site or many",
+      "title_px": 80,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "المركزي في موقع واحد",
+        "الموزّع على مواقع متصلة",
+        "متجانس وغير متجانس"
+      ],
+      "reveal_at": "auto",
+      "narration": "بمعيار التوزيع نجد النظام المركزي الذي يُخزَّن فيه نظام الإدارة والقاعدة في موقع واحد تستخدمه أنظمة أخرى، والنظام الموزّع الذي تنتشر فيه القاعدة وبرمجيات الإدارة على مواقع متصلة. والموزّع إما متجانس إن استعملت المواقع البرمجيات نفسها، وإما غير متجانس إن اختلفت."
+    },
+    {
+      "template": "takeaway",
+      "id": "db-design-chapter-6-p05",
+      "eyebrow": "خلاصة الدرس",
+      "eyebrow_en": "What stays with you",
+      "title": "ثلاثة أسئلة",
+      "title_en": "Three questions",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "أي نموذج للبيانات",
+        "كم مستخدمًا في الوقت نفسه",
+        "موقع واحد أم مواقع"
+      ],
+      "reveal_at": "auto",
+      "narration": "الخلاصة أن تصنيف الأنظمة ثلاثة أسئلة عملية: أي نموذج يناسب بياناتك، وكم مستخدمًا يعمل في الوقت نفسه، وهل بياناتك في موقع واحد أم موزّعة. الجواب يحدد ما تدفعه من تعقيد."
+    },
+    {
+      "id": "db-design-chapter-6-closing",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "نموذج البيانات العلائقي",
+      "title_en": "The Relational Data Model",
+      "title_px": 104,
+      "byline": "نموذج البيانات العلائقي",
+      "url": "/book/db-design/chapter-7/index/",
+      "note": "Database Design — 2nd Edition — Adrienne Watt & Nelson Eng (CC BY 4.0) · creativecommons.org/licenses/by/4.0",
+      "reveal_at": "auto",
+      "narration": "بعد التصنيف نأخذ النموذج السائد بالتفصيل: الفصل السابع عن نموذج البيانات العلائقي ومصطلحاته الدقيقة."
+    }
+  ]
+}

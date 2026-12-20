@@ -194,7 +194,7 @@
       "duration": 36.86
     },
     {
-      "id": "ostep/cpu-intro-closing",
+      "id": "ostep-cpu-intro-closing",
       "template": "closing",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",

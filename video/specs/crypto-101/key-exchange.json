@@ -1,0 +1,172 @@
+{
+  "id": "crypto-101/key-exchange",
+  "book": "crypto-101",
+  "title": "Key exchange (تبادل المفاتيح)",
+  "head_left": "Crypto 101 (تشفير 101)",
+  "head_right": "Key exchange (تبادل المفاتيح)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.6
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "id": "crypto-101-key-exchange-p01",
+      "eyebrow": "Crypto 101",
+      "eyebrow_en": "",
+      "title": "اللبنات الأساسية",
+      "title_en": "Building blocks",
+      "title_px": 118,
+      "byline": "اللبنات الأساسية للتشفير",
+      "lede": "طرفان لم يلتقيا قط، وقناة يتنصت عليها غيرهما، وعليهما الاتفاق على سر مشترك. المشكلة تبدو مستحيلة، وحلها ديفي-هيلمان.",
+      "stats": [
+        {
+          "value": "2",
+          "label": "طرفان وقناة مكشوفة"
+        },
+        {
+          "value": "1",
+          "label": "سر مشترك"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "نأخذ تبادل المفاتيح. المسألة تبدو مستحيلة في أولها: أليس وبوب لم يلتقيا من قبل، وعليهما الاتفاق على قيمة سرية، والقناة بينهما غير آمنة، فكل ما يرسلانه يُتنصت عليه. ومع ذلك يوجد حل."
+    },
+    {
+      "template": "section",
+      "id": "crypto-101-key-exchange-p02",
+      "kicker": "الحل",
+      "kicker_en": "The solution",
+      "title": "سر مشترك على قناة مكشوفة",
+      "title_en": "A shared secret over an open channel",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الطرفان ينتهيان بسر مشترك",
+        "القناة وحدها لا تكفي",
+        "إيف تعرف كل ما تبادلاه"
+      ],
+      "reveal_at": "auto",
+      "narration": "في بروتوكول ديفي-هيلمان ينتهي الطرفان إلى سر مشترك وهما يتواصلان عبر القناة غير الآمنة وحدها. وبرغم أن إيف تملك حرفيًا كل المعلومات التي تبادلاها، فإنها لا تستطيع استعمال أي منها لتعرف السر المشترك بينهما."
+    },
+    {
+      "template": "section",
+      "id": "crypto-101-key-exchange-p03",
+      "kicker": "الاسم",
+      "kicker_en": "The name",
+      "title": "ديفي وهيلمان وميركل",
+      "title_en": "Diffie, Hellman and Merkle",
+      "title_px": 86,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "البروتوكول منسوب إلى مكتشفيه",
+        "اقترح المؤلفان إضافة اسم ثالث",
+        "الاسم الأقصر هو الشائع"
+      ],
+      "reveal_at": "auto",
+      "narration": "البروتوكول منسوب إلى ويتفيلد ديفي ومارتن هيلمان، وهما من رواد التشفير الذين اكتشفاه. وقد اقترحا تسميته بتبادل مفاتيح ديفي-هيلمان-ميركل تقديرًا لإسهامات رالف ميركل، لكن هذا المصطلح لم ينتشر، ولهذا يستعمل الكتاب الاسم الأقصر الشائع."
+    },
+    {
+      "template": "section",
+      "id": "crypto-101-key-exchange-p04",
+      "kicker": "التشبيه",
+      "kicker_en": "The analogy",
+      "title": "مزج الألوان",
+      "title_en": "Mixing colors",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "مزج لونين سهل",
+        "الترتيب لا يغيّر الناتج",
+        "فصل المزيج مستحيل عمليًا"
+      ],
+      "reveal_at": "auto",
+      "narration": "قبل الرياضيات يشرح الكتاب الفكرة بمزج الألوان. مزج لونين في لون ثالث سهل جدًا، ومزج الألوان بالترتيب نفسه ينتج اللون نفسه، أما العملية العكسية فمستحيلة: لا يمكن أن تحدد أي الألوان مُزجت لتصنع لونًا معينًا، ولو عرفت بعضها."
+    },
+    {
+      "template": "section",
+      "id": "crypto-101-key-exchange-p05",
+      "kicker": "الرياضيات",
+      "kicker_en": "The mathematics",
+      "title": "مسألة سهلة في اتجاه وصعبة في آخر",
+      "title_en": "Easy one way, hard the other",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "التطبيقات تعتمد على مسائل رياضية",
+        "الحساب في الاتجاه الصحيح سهل",
+        "العكس صعب بما يكفي"
+      ],
+      "reveal_at": "auto",
+      "narration": "تعتمد التطبيقات العملية على مسائل رياضية يُعتقد أن حلها في الاتجاه الخاطئ صعب جدًا، بينما حسابها في الاتجاه الصحيح سهل. ولا حاجة لفهم التنفيذ الرياضي لفهم المبدأ، ولهذا يبدأ الشرح مجردًا ثم يعرض تطبيقين عمليين."
+    },
+    {
+      "template": "section",
+      "id": "crypto-101-key-exchange-p06",
+      "kicker": "إيف في الوسط",
+      "kicker_en": "Eve in the middle",
+      "title": "ما تعرفه وما تستطيع حسابه",
+      "title_en": "What she knows and can compute",
+      "title_px": 86,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "إيف تصغي إلى كل الرسائل",
+        "تعرف الأجزاء المتبادلة",
+        "لا تستطيع تكوين السر"
+      ],
+      "reveal_at": "auto",
+      "narration": "لتوضيح لماذا يبقى هذا آمنًا، يمشي الكتاب في عملية تبادل كاملة وإيف في الوسط تصغي إلى كل الرسائل. نتابع معها كل ما تعرفه وما تستطيع حسابه، وننتهي إلى سبب عجزها عن تكوين السر المشترك. هذا التتبع هو البرهان العملي على أمان البروتوكول."
+    },
+    {
+      "template": "takeaway",
+      "id": "crypto-101-key-exchange-p07",
+      "eyebrow": "خلاصة الدرس",
+      "eyebrow_en": "What stays with you",
+      "title": "اتفاق بلا لقاء",
+      "title_en": "Agreement without meeting",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "القناة المكشوفة لا تمنع الاتفاق",
+        "العملية أحادية الاتجاه تحمي السر",
+        "التنصت لا يكفي للكسر"
+      ],
+      "reveal_at": "auto",
+      "narration": "الخلاصة أن تبادل المفاتيح يحل ما يبدو مستحيلًا: سر مشترك يُتفق عليه عبر قناة مكشوفة، لأن العملية الرياضية سهلة في اتجاه وصعبة في الاتجاه الآخر. إيف تسمع كل شيء ولا تستطيع أن تفعل به شيئًا."
+    },
+    {
+      "id": "crypto-101-key-exchange-closing",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "التشفير بالمفتاح العام",
+      "title_en": "Public-key encryption",
+      "title_px": 104,
+      "byline": "التشفير بالمفتاح العام",
+      "url": "/book/crypto-101/public-key-encryption/index/",
+      "note": "Crypto 101 — Laurens Van Houtven (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+      "reveal_at": "auto",
+      "narration": "بعد أن صار للطرفين سر مشترك، يأتي سؤال أبعد: هل يمكن التشفير بلا سر مشترك سابق أصلًا؟ الفصل التالي عن التشفير بالمفتاح العام."
+    }
+  ],
+  "provenance": {
+    "page": "content/crypto-101/key-exchange--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1
+}

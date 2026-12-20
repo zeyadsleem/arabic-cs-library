@@ -482,3 +482,12 @@ a9906e586e589c4b3620409e40ff7fdc08f4485eaaee9770c41325457f99f505	video(sicp): th
 c86eaea4afaf81425aa8bce1095e800955e052f62da2fea2a2e21f1986ec07af	video(xv6): the thirteen pages the book had no film for	2026-12-20
 b68c1d4a12e5947d4c145280eae41bda604542b628d7dca1cc8a740f497c6f28	diff --git a/video/specs/patterns-dev/client-side-rendering.json b/video/specs/patterns-dev/client-side-rendering.json	2026-12-20
 6f52c8de270a0bf972d802c24cc515e4081141c59f40be99916cbf9705077313	video(licences): 405 ShareAlike cards state the licence, and	2026-12-20
+1a04af59aa9b7f5c85c36a26bc8727925465c460a971ce791a7ce93107f02686	video(gate): the closing-names list says what it is a list of	2026-12-20
+644f71b31e4f965ca72fc82b475594fc9339c20a2b7a1da44d53d12d1e0b01bc	video(labels): a label takes the page's rendered heading, not	2026-12-20
+245e891eb76041286a69e31b5f5ad0e81c9205f1805c4a86bec30de77c9a0134	diff --git a/video/specs/db-design/chapter-2.json b/video/specs/db-design/chapter-2.json	2026-12-20
+9eaad1a2b7292289fdd216ff17a9b3226467ef4d39a5ea8ec97bf7b7390e6814	diff --git a/video/specs/crypto-101/block-ciphers.json b/video/specs/crypto-101/block-ciphers.json	2026-12-20
+96cf2e9505d4ee1b0935d981bcb629b894798f605bc2dfb390783644f665840d	diff --git a/video/specs/crypto-101/hash-functions.json b/video/specs/crypto-101/hash-functions.json	2026-12-20
+95109e281bc5a2ab340cf17ce8553e4cfbb068d7558c4b7fa6e796bdba04a6d4	diff --git a/video/specs/crypto-101/appendices.json b/video/specs/crypto-101/appendices.json	2026-12-20
+64e39fdc1ede25c65ed2f86467c8d61b6a568cc5c466263132e6b60eb1137ab9	video(specs): fifteen scene ids that were paths, and a check	2026-12-20
+02e6a46c80fa01b40d1d7aaa200962f389cc4cd19d8e245e0da37ebe45b1a5d6	check_served_build: ask the served HTML, not the deploy	2026-12-20
+ae955312445ec733c0d9fbcb1a04776678ab985f6460a7be8bb50461ed44fb97	video: the register of generated artefacts, and the one row	2026-12-20

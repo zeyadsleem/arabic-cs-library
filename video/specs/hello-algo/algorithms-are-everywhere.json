@@ -163,7 +163,7 @@
    "narration": "خلاصة الدرس: القاموس بحث ثنائي، والورق ترتيب بالإدراج، والباقي خوارزمية جشعة. ثلاث خوارزميات تعلّمتها قبل أن تعرف لها اسمًا. وإن كانت هذه المفاهيم ما زالت نصف مألوفة، فهذا سبب وجود هذا الكتاب."
   },
   {
-   "id": "hello-algo/algorithms-are-everywhere-closing",
+   "id": "hello-algo-algorithms-are-everywhere-closing",
    "template": "closing",
    "eyebrow": "التالي",
    "eyebrow_en": "Next",

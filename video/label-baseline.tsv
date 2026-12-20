@@ -44,8 +44,6 @@ go-tour/generics#go-tour-generics-p07	/book/go-tour/concurrency/index/
 go-tour/methods#go-tour-methods-p12	/book/go-tour/generics/index/
 hono/api--index#hono-api-index-p04	/book/hono/api/hono/
 hono/getting-started--ali-function-compute#hono-ali-p04	/book/hono/getting-started/cloudbase/
-hono/getting-started--cloudbase#hono-cloudbase-p04	/book/hono/getting-started/netlify/
-hono/guides--faq#hono-faq-p03	/book/hono/api/index/
 hono/middleware-builtin#hono-middleware-builtin-p09	/book/hono/middleware-third-party/index/
 hono/middleware-builtin--etag#hono-etag-p04	/book/hono/middleware-builtin/ip-restriction/
 hono/middleware-builtin--method-override#hono-mo-p04	/book/hono/middleware-builtin/mount/
@@ -142,7 +140,7 @@ missing-semester/qa#missing-semester-qa-p11	/book/missing-semester/security/inde
 missing-semester/shipping-code#missing-semester-shipping-code-p11	/book/missing-semester/agentic-coding/index/
 mooc/part-14--1-game-project#mooc-part-14-1-p10	/book/mooc/part-14/2-robot-and-boxes/
 ostep/cpu-api#ostep-5-p09	/book/ostep/cpu-mechanisms/index/
-ostep/cpu-intro#ostep/cpu-intro-closing	/book/ostep/cpu-api/index/
+ostep/cpu-intro#ostep-cpu-intro-closing	/book/ostep/cpu-api/index/
 ostep/cpu-mechanisms--index#ostep-cpu-mechanisms-p11	/book/ostep/cpu-sched/index/
 ostep/cpu-sched--index#ostep-cpu-sched-p11	/book/ostep/cpu-sched-mlfq/index/
 ostep/cpu-sched-lottery--index#ostep-cpu-sched-lottery-p11	/book/ostep/cpu-sched-multi/index/

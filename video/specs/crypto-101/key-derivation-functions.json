@@ -1,0 +1,154 @@
+{
+  "id": "crypto-101/key-derivation-functions",
+  "book": "crypto-101",
+  "title": "Key derivation functions (دوال اشتقاق المفاتيح)",
+  "head_left": "Crypto 101 (تشفير 101)",
+  "head_right": "Key derivation functions (دوال اشتقاق المفاتيح)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.6
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "id": "crypto-101-key-derivation-functions-p01",
+      "eyebrow": "Crypto 101",
+      "eyebrow_en": "",
+      "title": "اللبنات الأساسية",
+      "title_en": "Building blocks",
+      "title_px": 118,
+      "byline": "اللبنات الأساسية للتشفير",
+      "lede": "قيمة سرية واحدة، ومفاتيح كثيرة تشتق منها. ومع كلمة مرور بشرية تصبح الدالة بطيئة عن قصد، لأن البطء هو الحماية.",
+      "stats": [
+        {
+          "value": "2",
+          "label": "فئتان بحسب الإنتروبيا"
+        },
+        {
+          "value": "1",
+          "label": "قيمة سرية تدخل"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "نأخذ دوال اشتقاق المفاتيح: دالة تشتق قيمة سرية واحدة أو أكثر، وهي المفاتيح، من قيمة سرية واحدة. وكثير منها يقبل معامل ملح اختياريًا، يمنعها من إعادة المفاتيح نفسها للقيمة نفسها في كل مرة."
+    },
+    {
+      "template": "section",
+      "id": "crypto-101-key-derivation-functions-p02",
+      "kicker": "الحاجة",
+      "kicker_en": "The need",
+      "title": "سر واحد ومفاتيح كثيرة",
+      "title_en": "One secret, many keys",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "بروتوكول يبدأ بسر واحد",
+        "ويحتاج مفاتيح تشفير ومصادقة",
+        "الاشتقاق يفصل الاستعمالات"
+      ],
+      "reveal_at": "auto",
+      "narration": "تفيد هذه الدوال حين يبدأ بروتوكول بقيمة سرية واحدة، مثل كلمة مرور مشتركة أو قيمة ناتجة عن تبادل مفاتيح، ثم يحتاج إلى عدة قيم سرية ليعمل: مفاتيح للتشفير ومفاتيح للمصادقة. الاشتقاق يفصل الاستعمالات، فلا يُستعمل المفتاح نفسه في وظيفتين."
+    },
+    {
+      "template": "section",
+      "id": "crypto-101-key-derivation-functions-p03",
+      "kicker": "الملح",
+      "kicker_en": "The salt",
+      "title": "ليس سرًّا",
+      "title_en": "Not a secret",
+      "title_px": 86,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الملح دخل إضافي",
+        "لا يلزم أن يكون سريًا",
+        "يمكن إعادة استعماله"
+      ],
+      "reveal_at": "auto",
+      "narration": "الملح يختلف جوهريًا عن الدخل السري: لا يلزم أن يكون سرًّا، ويمكن إعادة استعماله. وظيفته أن يغيّر الناتج لكل استعمال، فتمنع الجداول المحسوبة مسبقًا من أن تنفع، دون أن تضيف سرًّا جديدًا يجب حفظه."
+    },
+    {
+      "template": "section",
+      "id": "crypto-101-key-derivation-functions-p04",
+      "kicker": "الفئتان",
+      "kicker_en": "The two classes",
+      "title": "بحسب الإنتروبيا",
+      "title_en": "By entropy",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "كلمة مرور بشرية: إنتروبيا ضئيلة",
+        "قيمة من تبادل مفاتيح: إنتروبيا عالية",
+        "الحكم يتبع مصدر السر"
+      ],
+      "reveal_at": "auto",
+      "narration": "هناك فئتان بحسب محتوى الإنتروبيا في القيمة السرية، أي عدد القيم المختلفة التي يمكن أن تتخذها. فإن كانت القيمة كلمة مرور يقدمها المستخدم فهي ذات إنتروبيا ضئيلة جدًا، وإن كانت ناتجة عن تبادل مفاتيح فهي عالية. والفئة تحدد ما تحتاجه الدالة."
+    },
+    {
+      "template": "section",
+      "id": "crypto-101-key-derivation-functions-p05",
+      "kicker": "البطء",
+      "kicker_en": "Slowness",
+      "title": "البطء حماية",
+      "title_en": "Slow on purpose",
+      "title_px": 86,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "كلمة المرور تحتاج دالة مكلفة",
+        "دورات معالج وذاكرة",
+        "الكلفة ترفع ثمن كل محاولة"
+      ],
+      "reveal_at": "auto",
+      "narration": "حين تكون القيمة السرية كلمة مرور، يجب أن تكون دالة الاشتقاق صعبة الحساب: تتطلب مقدارًا غير تافه من الموارد، دورات معالج أو ذاكرة. البطء هنا ليس عيبًا في التنفيذ بل هو الحماية نفسها، لأنه يرفع ثمن كل محاولة على المهاجم."
+    },
+    {
+      "template": "takeaway",
+      "id": "crypto-101-key-derivation-functions-p06",
+      "eyebrow": "خلاصة الدرس",
+      "eyebrow_en": "What stays with you",
+      "title": "اشتقّ بحسب مصدرك",
+      "title_en": "Derive by source",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "سر واحد ينتج مفاتيح متعددة",
+        "الملح يمنع التكرار",
+        "بطء الدالة يحمي كلمات المرور"
+      ],
+      "reveal_at": "auto",
+      "narration": "الخلاصة أن دوال الاشتقاق تحوّل سرًّا واحدًا إلى مفاتيح متعددة الاستعمالات، وأن اختيارها يتبع مصدر السر: دالة سريعة لقيمة عالية الإنتروبيا، ودالة مكلفة عن قصد لكلمة مرور بشرية."
+    },
+    {
+      "id": "crypto-101-key-derivation-functions-closing",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مولّدات الأعداد العشوائية",
+      "title_en": "Random number generators",
+      "title_px": 104,
+      "byline": "مولّدات الأعداد العشوائية",
+      "url": "/book/crypto-101/random-number-generators/index/",
+      "note": "Crypto 101 — Laurens Van Houtven (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+      "reveal_at": "auto",
+      "narration": "بقي مصدر لا غنى عنه لكل ما سبق: العشوائية. الفصل التالي عن مولدات الأعداد العشوائية، ولماذا لا تُترك للصدفة."
+    }
+  ],
+  "provenance": {
+    "page": "content/crypto-101/key-derivation-functions--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1
+}

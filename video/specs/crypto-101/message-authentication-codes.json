@@ -1,0 +1,154 @@
+{
+  "id": "crypto-101/message-authentication-codes",
+  "book": "crypto-101",
+  "title": "Message authentication codes (رموز التحقق من الرسالة)",
+  "head_left": "Crypto 101 (تشفير 101)",
+  "head_right": "Message authentication codes (رموز التحقق من الرسالة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.6
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "id": "crypto-101-message-authentication-codes-p01",
+      "eyebrow": "Crypto 101",
+      "eyebrow_en": "",
+      "title": "اللبنات الأساسية",
+      "title_en": "Building blocks",
+      "title_px": 118,
+      "byline": "اللبنات الأساسية للتشفير",
+      "lede": "قدر صغير من المعلومات يثبت أن الرسالة جاءت من صاحب المفتاح ولم تتغير في الطريق. المفتاح السري هو ما يفصله عن التجزئة العادية.",
+      "stats": [
+        {
+          "value": "2",
+          "label": "خوارزميتان: إنتاج وتحقق"
+        },
+        {
+          "value": "1",
+          "label": "مفتاح سري"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "نأخذ رموز مصادقة الرسائل. الرمز قدر صغير من المعلومات يمكن استعماله للتحقق من أصالة الرسالة وسلامتها، ويسمى غالبًا وسمًا. خوارزمية الرمز تأخذ رسالة بطول عشوائي ومفتاحًا سريًا بطول ثابت وتنتج الوسم."
+    },
+    {
+      "template": "section",
+      "id": "crypto-101-message-authentication-codes-p02",
+      "kicker": "لماذا مفتاح",
+      "kicker_en": "Why a key",
+      "title": "المجموع غير المفتّح لا يحمي",
+      "title_en": "An unkeyed checksum protects nothing",
+      "title_px": 82,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "مجاميع مثل CRC32 أو SHA يحسبها الجميع",
+        "المهاجم يعيد حسابها بعد التعديل",
+        "المفتاح هو ما يمنع ذلك"
+      ],
+      "reveal_at": "auto",
+      "narration": "لماذا لا تكفي التجزئة وحدها؟ لأنك إن وزّعت حزمة برمجية مع تجزئتها، فحساب تلك التجزئة يستطيعه الجميع، وهذا هو ما يجعل التحقق ممكنًا. ومعناه أيضًا أن مهاجمًا عدّل ملفًا يستطيع ببساطة أن يعيد حساب التجزئة ويضعها مكانها. المفتاح السري هو ما يقطع هذا الطريق."
+    },
+    {
+      "template": "section",
+      "id": "crypto-101-message-authentication-codes-p03",
+      "kicker": "الأمان",
+      "kicker_en": "Security",
+      "title": "هجوم رسالة مختارة",
+      "title_en": "A chosen-message attack",
+      "title_px": 82,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "المهاجم يطلب وسومًا لرسائل يختارها",
+        "ثم يحاول تزويرًا وجوديًّا",
+        "الأمان يعني منع أي تزوير جديد"
+      ],
+      "reveal_at": "auto",
+      "narration": "يُعرَّف الرمز الآمن بمواجهة مهاجم نشط: يطلب منا الوسم لأي عدد من الرسائل التي يختارها، فنجيبه بصدق، ثم يحاول إنتاج تزوير وجودي، أي وسم صالح لرسالة لم نسأل عنها. إن استطاع ذلك ولو مرة، فالرمز مكسور، ولو كان التزوير لرسالة بلا معنى."
+    },
+    {
+      "template": "section",
+      "id": "crypto-101-message-authentication-codes-p04",
+      "kicker": "الترتيب",
+      "kicker_en": "The order",
+      "title": "صادق ثم شفّر",
+      "title_en": "Authenticate, then encrypt",
+      "title_px": 82,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الترتيب الخاطئ يفتح ثغرة",
+        "الوسم على النص المشفّر",
+        "أو الوسم على الاثنين معًا"
+      ],
+      "reveal_at": "auto",
+      "narration": "ثم يأتي سؤال الترتيب حين يجتمع التشفير مع المصادقة. صادق ثم شفّر، أو صادق وشفّر معًا، كلاهما مقبول إذا صادقت على النص المشفّر نفسه. أما الشفّر ثم صادق على النص الصريح فقد كُسر مرارًا، لأن الوسم يكشف معلومات عن النص الذي أردت إخفاءه."
+    },
+    {
+      "template": "section",
+      "id": "crypto-101-message-authentication-codes-p05",
+      "kicker": "الكسر",
+      "kicker_en": "The break",
+      "title": "بادئة مقصوصة",
+      "title_en": "A truncated prefix",
+      "title_px": 82,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "وسم مقطوع يقبل التمديد",
+        "الطول يعطي مهاجمًا فرصة",
+        "الوسم كاملًا أو لا"
+      ],
+      "reveal_at": "auto",
+      "narration": "من الأمثلة التي يعرضها الكتاب كسر نسخة تُبنى على بادئة: إذا قبل الرمز وسمًا مقطوعًا، أو إذا بُني على دالة قابلة للتمديد، استطاع المهاجم أن يمدد رسالة صحيحة برسالة إضافية ويحسب وسمًا صالحًا لها دون معرفة المفتاح. الحماية أن يكون الوسم كاملًا وأن تُبنى الخوارزمية على بناء آمن."
+    },
+    {
+      "template": "takeaway",
+      "id": "crypto-101-message-authentication-codes-p06",
+      "eyebrow": "خلاصة الدرس",
+      "eyebrow_en": "What stays with you",
+      "title": "المفتاح يصنع الفرق",
+      "title_en": "The key makes the difference",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "التجزئة تثبت السلامة فقط",
+        "الرمز يثبت الأصل والسلامة",
+        "الترتيب مع التشفير ليس تفصيلًا"
+      ],
+      "reveal_at": "auto",
+      "narration": "الخلاصة أن رمز مصادقة الرسالة هو تجزئة بمفتاح: يثبت أن الرسالة لم تتغير وأنها من صاحب المفتاح. وحين تجمعه مع التشفير، صادق على النص المشفّر، ولا تترك الترتيب للعادة."
+    },
+    {
+      "id": "crypto-101-message-authentication-codes-closing",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "خوارزميات التوقيع",
+      "title_en": "Signature algorithms",
+      "title_px": 104,
+      "byline": "خوارزميات التوقيع",
+      "url": "/book/crypto-101/signature-algorithms/index/",
+      "note": "Crypto 101 — Laurens Van Houtven (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+      "reveal_at": "auto",
+      "narration": "يبقى قيد واحد: الرمز يحتاج مفتاحًا سريًا مشتركًا بين الطرفين. الفصل التالي عن خوارزميات التوقيع، التي تتيح التحقق بمفتاح عام لا سري."
+    }
+  ],
+  "provenance": {
+    "page": "content/crypto-101/message-authentication-codes--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1
+}

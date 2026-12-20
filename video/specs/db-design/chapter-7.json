@@ -1,0 +1,156 @@
+{
+  "id": "db-design/chapter-7",
+  "book": "db-design",
+  "title": "The Relational Data Model (نموذج البيانات العلائقي)",
+  "head_left": "Database Design (تصميم قواعد البيانات)",
+  "head_right": "Chapter 7 · The Relational Data Model (الفصل السابع: نموذج البيانات العلائقي)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 8.0
+  },
+  "provenance": {
+    "page": "content/db-design/chapter-7--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "db-design-chapter-7-p01",
+      "eyebrow": "Database Design — 2nd Edition",
+      "eyebrow_en": "",
+      "title": "النموذج العلائقي",
+      "title_en": "The Relational Data Model",
+      "title_px": 84,
+      "byline": "الفصل السابع · الجدول باسمه الدقيق",
+      "lede": "العلاقة والصف والسمة والنطاق: أربعة مصطلحات تصف الجدول بدقة. من يخطئ فيها يخطئ في التصميم كله.",
+      "stats": [
+        {
+          "value": "4",
+          "label": "مصطلحات أساسية"
+        },
+        {
+          "value": "1",
+          "label": "قيمة ذرية"
+        }
+      ],
+      "reveal_at": "auto",
+      "item_px": 34,
+      "item_pad": 18,
+      "narration": "نأخذ نموذج البيانات العلائقي. ما رأيته جدولًا له اسم دقيق في هذا النموذج: علاقة، ولها صفوف وسمات ونطاقات. هذه المصطلحات ليست ترفًا، بل هي ما يجعل التصميم قابلًا للحكم."
+    },
+    {
+      "template": "section",
+      "id": "db-design-chapter-7-p02",
+      "kicker": "العلاقة",
+      "kicker_en": "The relation",
+      "title": "جدول باسم آخر",
+      "title_en": "A table by another name",
+      "title_px": 82,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "العلاقة مجموعة من الضرب الديكارتي",
+        "لها اسم",
+        "الملف والجدول مصطلحان قديمان"
+      ],
+      "reveal_at": "auto",
+      "narration": "العلاقة هي مجموعة جزئية من الضرب الديكارتي لقائمة من النطاقات، وتتميز باسم. وهي المصطلح التقني للجدول أو الملف. المصطلحات القديمة ما زالت مستعملة، لكن التعريف الدقيق هو ما يسمح بالحديث عن الدرجة والنطاق."
+    },
+    {
+      "template": "section",
+      "id": "db-design-chapter-7-p03",
+      "kicker": "الصف والسمة",
+      "kicker_en": "Tuple and attribute",
+      "title": "سجل وعمود",
+      "title_en": "A record and a column",
+      "title_px": 86,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "الصف سجل",
+        "السمة عمود وحقل",
+        "الدرجة عدد السمات"
+      ],
+      "reveal_at": "auto",
+      "narration": "الصف سجل يحمل حقولًا مترابطة، والسمة هي العمود أو الحقل، وهي وحدة التخزين الأساسية. وعدد السمات في الجدول يسمى الدرجة. هذه الكلمات الثلاث تكفي لوصف شكل أي جدول بدقة."
+    },
+    {
+      "template": "section",
+      "id": "db-design-chapter-7-p04",
+      "kicker": "النطاق",
+      "kicker_en": "The domain",
+      "title": "ما يُقبل في العمود",
+      "title_en": "What the column accepts",
+      "title_px": 82,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "النطاق مجموعة القيم المقبولة",
+        "القيمة ذرية لا تُجزأ",
+        "الذرية شرط التصميم"
+      ],
+      "reveal_at": "auto",
+      "narration": "أما النطاق فهو مجموعة القيم الذرية الأصلية المستخدمة لنمذجة البيانات، أي القيم المقبولة التي يُسمح للعمود بأن يحتويها. والقيمة ذرية، أي غير قابلة للتجزئة بقدر ما يتعلق بالنموذج. هذه الذرية هي الشرط الذي سيبني عليه التطبيع لاحقًا."
+    },
+    {
+      "template": "section",
+      "id": "db-design-chapter-7-p05",
+      "kicker": "اللغة",
+      "kicker_en": "The language",
+      "title": "SQL للوصول",
+      "title_en": "SQL to reach it",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "لغة الاستعلام البنيوية",
+        "لغة الوصول القياسية",
+        "تفصل السؤال عن التخزين"
+      ],
+      "reveal_at": "auto",
+      "narration": "للوصول إلى هذه العلاقات توجد لغة الاستعلام البنيوية، وهي لغة الوصول القياسية إلى قواعد البيانات. بها تسأل عن البيانات ولا تصف كيف تُجلب، وهذا الفصل بين السؤال والتنفيذ هو ما جعل النموذج العلائقي عمليًا."
+    },
+    {
+      "template": "takeaway",
+      "id": "db-design-chapter-7-p06",
+      "eyebrow": "خلاصة الدرس",
+      "eyebrow_en": "What stays with you",
+      "title": "أربعة مصطلحات",
+      "title_en": "Four terms",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "العلاقة جدول",
+        "الصف سجل والسمة عمود",
+        "النطاق ما يُقبل والذرية شرط"
+      ],
+      "reveal_at": "auto",
+      "narration": "الخلاصة أن العلاقة والصف والسمة والنطاق هي مفردات هذا النموذج، والذرية شرطه. أتقن هذه المفردات، فكل ما يأتي بعدها في الكتاب: الكيانات والعلاقات والقيود والتطبيع، مكتوب بها."
+    },
+    {
+      "id": "db-design-chapter-7-closing",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "نموذج الكيانات والعلاقات",
+      "title_en": "The Entity Relationship Data Model",
+      "title_px": 104,
+      "byline": "نموذج الكيانات والعلاقات",
+      "url": "/book/db-design/chapter-8/index/",
+      "note": "Database Design — 2nd Edition — Adrienne Watt & Nelson Eng (CC BY 4.0) · creativecommons.org/licenses/by/4.0",
+      "reveal_at": "auto",
+      "narration": "بعد الجدول يأتي الرسم: كيف نمثّل الكيانات والعلاقات بينها. الفصل الثامن عن نموذج الكيانات والعلاقات."
+    }
+  ]
+}

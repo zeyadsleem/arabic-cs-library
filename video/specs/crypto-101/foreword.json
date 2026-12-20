@@ -1,0 +1,154 @@
+{
+  "id": "crypto-101/foreword",
+  "book": "crypto-101",
+  "title": "Foreword (الكلمة التمهيدية)",
+  "head_left": "Crypto 101 (تشفير 101)",
+  "head_right": "Foreword (الكلمة التمهيدية)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.6
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "id": "crypto-101-foreword-p01",
+      "eyebrow": "Crypto 101",
+      "eyebrow_en": "",
+      "title": "الكلمة التمهيدية",
+      "title_en": "Foreword",
+      "title_px": 118,
+      "byline": "مقدمة الكتاب",
+      "lede": "كتاب تشفير مكتوب للمبرمجين لا للخبراء: من لبنات صغيرة إلى أنظمة كاملة، والطريق كله مفهوم من الأعلى.",
+      "stats": [
+        {
+          "value": "2013",
+          "label": "سنة المحاضرة التي سبقته"
+        },
+        {
+          "value": "18",
+          "label": "فصلًا في الكتاب"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "نبدأ من كلمة المؤلف التمهيدية. الكتاب مقدمة إلى التشفير للمبرمجين مهما كان مستواهم، وهو امتداد لمحاضرة بالعنوان نفسه ألقاها المؤلف في مؤتمر باي كون عام ألفين وثلاثة عشر."
+    },
+    {
+      "template": "section",
+      "id": "crypto-101-foreword-p02",
+      "kicker": "لمن كُتب",
+      "kicker_en": "Who it is for",
+      "title": "للمبرمج لا للباحث",
+      "title_en": "For programmers, not researchers",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "هدف الكتاب فهم لا بحث",
+        "من منظور علوي شامل",
+        "وكيف تُطبَّق في برمجيات حقيقية"
+      ],
+      "reveal_at": "auto",
+      "narration": "هدف الكتاب ليس أن يجعل أحدًا خبيرًا في التشفير أو باحثًا في الأمن، بل أن يفهم القارئ كيف تعمل الأنظمة التشفيرية الكاملة من منظور علوي شامل، وكيف تُطبَّق في برمجيات حقيقية. هذا سقف منخفض عن قصد، وهو ما يجعله مفيدًا للمبرمج العادي."
+    },
+    {
+      "template": "section",
+      "id": "crypto-101-foreword-p03",
+      "kicker": "طريقة الكتاب",
+      "kicker_en": "The method",
+      "title": "لبنات ثم تركيبات",
+      "title_en": "Primitives, then compositions",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "يبدأ من بناءات بسيطة جدًا",
+        "يضيف كل بناء عند الحاجة إليه",
+        "ينتهي بأنظمة تشفير كاملة"
+      ],
+      "reveal_at": "auto",
+      "narration": "بنية الكتاب تدريجية: يبدأ من بناءات بسيطة جدًا، ثم يقدّم بناءات جديدة واحدة بعد أخرى مع بيان سبب الحاجة إلى كل منها، حتى تجتمع كلها في أنظمة تشفير كاملة وعملية مثل TLS وGPG وOTR. الترتيب نفسه هو الدرس."
+    },
+    {
+      "template": "section",
+      "id": "crypto-101-foreword-p04",
+      "kicker": "التمارين",
+      "kicker_en": "The exercises",
+      "title": "التعلم بالكسر",
+      "title_en": "Learning by breaking",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "تمارين تكسر أنظمة رديئة",
+        "تعرف كيف كان الكسر",
+        "وتفهم لماذا لزمت البناءات"
+      ],
+      "reveal_at": "auto",
+      "narration": "التمارين المرافقة تركّز على تعليم التشفير عبر كسر الأنظمة الرديئة. بهذه الطريقة لا تكتفي بأن تعرف أن شيئًا مكسور، بل تعرف كيف كان مكسورًا، وتعرف أنك أنت نفسك تستطيع كسره ببعض الوقت ولغة البرمجة المفضلة لديك. ومن هنا يأتي الشك الصحي في التشفير المنزلي."
+    },
+    {
+      "template": "section",
+      "id": "crypto-101-foreword-p05",
+      "kicker": "الجسر",
+      "kicker_en": "The bridge",
+      "title": "لماذا يخصّ المبرمجين",
+      "title_en": "Why programmers need this",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "التشفير لم يبق حكرًا على الخبراء",
+        "التسريبات أثبتت ثمن الفصل",
+        "المبرمج المدرّب يرفع قيمة التدقيق"
+      ],
+      "reveal_at": "auto",
+      "narration": "ظل التشفير طويلًا حكرًا على الخبراء، والتسريبات المتكررة في الشركات الكبرى والصغيرة أثبتت أن هذا الفصل يؤذي أكثر مما ينفع. فالمبرمج المدرّب على أسس أمن المعلومات يعمل جنبًا إلى جنب مع المتخصصين، ويزيد الحاجة إلى تدقيق أمني محترف بدل أن يقلّلها."
+    },
+    {
+      "template": "takeaway",
+      "id": "crypto-101-foreword-p06",
+      "eyebrow": "خلاصة الدرس",
+      "eyebrow_en": "What stays with you",
+      "title": "من الأعلى",
+      "title_en": "From above",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "فهم الأنظمة لا صناعة الخبراء",
+        "التدرّج من لبنة إلى نظام",
+        "الكسر يعلّم أكثر من القراءة"
+      ],
+      "reveal_at": "auto",
+      "narration": "الخلاصة أن هذا الكتاب يدعوك إلى فهم التشفير من الأعلى: ما الذي يبنى على ما، ولماذا. اقرأه بترتيبه، ولا تتخطَّ لبنة قبل أن ترى الحاجة إليها، وستنتهي وأنت تفهم كيف تعمل الأنظمة الحقيقية."
+    },
+    {
+      "id": "crypto-101-foreword-closing",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "اللبنات الأساسية",
+      "title_en": "Building blocks",
+      "title_px": 104,
+      "byline": "اللبنات الأساسية",
+      "url": "/book/crypto-101/building-blocks/index/",
+      "note": "Crypto 101 — Laurens Van Houtven (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+      "reveal_at": "auto",
+      "narration": "بعد المقدمة يبدأ القسم الأول من الكتاب، اللبنات الأساسية، وفيه نتعرف على القطع الصغيرة التي يُبنى منها كل نظام تشفير."
+    }
+  ],
+  "provenance": {
+    "page": "content/crypto-101/foreword--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1
+}

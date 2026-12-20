@@ -265,7 +265,7 @@
    "narration": "خلاصة المجموعة أن التشفير عمل على البايتات: فك ترميز، ودمج، وتنقيط إحصائي، ثم كسر مفتاح متكرر. وهذه الشيفرة ستعود إليها في المجموعات التالية، فاكتبها نظيفة."
   },
   {
-   "id": "cryptopals/set-1-closing",
+   "id": "cryptopals-set-1-closing",
    "template": "closing",
    "eyebrow": "التالي",
    "eyebrow_en": "Next",

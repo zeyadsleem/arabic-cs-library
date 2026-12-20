@@ -11,7 +11,7 @@
       "added": "2026-12-12"
     },
     "/book/ahastack/astro/index/": {
-      "label": "الفيديو الأول · Astro",
+      "label": "الفيديو الأول · إطار عمل الواجهات",
       "src": "https://archive.org/download/arabic-cs-library-videos/ahastack-astro--index-v2.mp4",
       "poster": "/media/ahastack/astro--index-poster.jpg",
       "captions": "/media/ahastack/astro--index.ar.vtt",
@@ -2166,7 +2166,7 @@
       "added": "2026-12-12"
     },
     "/book/hono/api/exception/": {
-      "label": "الفيديو الثامن والعشرون · HTTPException",
+      "label": "الفيديو الثامن والعشرون · استثناء HTTP",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--api--exception.mp4",
       "poster": "/media/hono/api--exception-poster.jpg",
       "captions": "/media/hono/api--exception.ar.vtt",
@@ -2186,7 +2186,7 @@
       "added": "2026-12-12"
     },
     "/book/hono/api/index/": {
-      "label": "الفيديو الحادي عشر · API",
+      "label": "الفيديو الحادي عشر · واجهة برمجة التطبيقات",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--api--index-v2.mp4",
       "poster": "/media/hono/api--index-poster.jpg",
       "captions": "/media/hono/api--index.ar.vtt",
@@ -2236,7 +2236,7 @@
       "added": "2026-12-14"
     },
     "/book/hono/getting-started/ali-function-compute/": {
-      "label": "الفيديو الخامس والثلاثون · Alibaba Cloud Function Compute",
+      "label": "الفيديو الخامس والثلاثون · الدوال السحابية على علي بابا كلاود",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--getting-started--ali-function-compute-v2.mp4",
       "poster": "/media/hono/getting-started--ali-function-compute-poster.jpg",
       "captions": "/media/hono/getting-started--ali-function-compute.ar.vtt",
@@ -2277,7 +2277,7 @@
       "added": "2026-12-14"
     },
     "/book/hono/getting-started/netlify/": {
-      "label": "الفيديو التاسع عشر · Netlify",
+      "label": "الفيديو التاسع عشر · منصّة نشر الواجهات",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--getting-started--netlify.mp4",
       "poster": "/media/hono/getting-started--netlify-poster.jpg",
       "captions": "/media/hono/getting-started--netlify.ar.vtt",
@@ -2287,7 +2287,7 @@
       "added": "2026-12-14"
     },
     "/book/hono/getting-started/vercel/": {
-      "label": "الفيديو الحادي والعشرون · Vercel",
+      "label": "الفيديو الحادي والعشرون · منصّة نشر الواجهات",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--getting-started--vercel-v2.mp4",
       "poster": "/media/hono/getting-started--vercel-poster.jpg",
       "captions": "/media/hono/getting-started--vercel.ar.vtt",

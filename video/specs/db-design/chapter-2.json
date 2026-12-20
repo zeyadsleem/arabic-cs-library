@@ -1,0 +1,156 @@
+{
+  "id": "db-design/chapter-2",
+  "book": "db-design",
+  "title": "Fundamental Concepts (المفاهيم الأساسية)",
+  "head_left": "Database Design (تصميم قواعد البيانات)",
+  "head_right": "Chapter 2 · Fundamental Concepts (الفصل الثاني: المفاهيم الأساسية)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 8.0
+  },
+  "provenance": {
+    "page": "content/db-design/chapter-2--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "db-design-chapter-2-p01",
+      "eyebrow": "Database Design — 2nd Edition",
+      "eyebrow_en": "",
+      "title": "المفاهيم الأساسية",
+      "title_en": "Fundamental Concepts",
+      "title_px": 84,
+      "byline": "الفصل الثاني · مصطلحات لا غنى عنها",
+      "lede": "قبل أن نصمّم، نتفق على الكلمات: ما البيانات، وما قاعدة البيانات، وما نظام إدارتها، وما الجدول.",
+      "stats": [
+        {
+          "value": "5",
+          "label": "مصطلحات أساسية"
+        },
+        {
+          "value": "1",
+          "label": "مستودع مشترك"
+        }
+      ],
+      "reveal_at": "auto",
+      "item_px": 34,
+      "item_pad": 18,
+      "narration": "نبدأ من المفاهيم الأساسية. قبل أن نصمّم قاعدة بيانات، لا بد أن نتفق على الكلمات: ما البيانات، وما قاعدة البيانات، وما نظام إدارتها. هذه المصطلحات سترافقنا في الكتاب كله."
+    },
+    {
+      "template": "section",
+      "id": "db-design-chapter-2-p02",
+      "kicker": "البيانات",
+      "kicker_en": "Data",
+      "title": "حقائق من العالم الحقيقي",
+      "title_en": "Facts from the real world",
+      "title_px": 86,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "عناصر البيانات حقائق",
+        "تمثّل معلومات عن العالم",
+        "لا معنى لها وحدها"
+      ],
+      "reveal_at": "auto",
+      "narration": "عناصر البيانات حقائق تمثل معلومات من العالم الحقيقي. وحدها لا تعني شيئًا، لكنها تصبح معلومات حين تُنظَّم في سياق. وقاعدة البيانات هي ذلك التنظيم: مجموعة مشتركة من البيانات المترابطة تستخدم لدعم أنشطة مؤسسة بعينها."
+    },
+    {
+      "template": "section",
+      "id": "db-design-chapter-2-p03",
+      "kicker": "نظام الإدارة",
+      "kicker_en": "The DBMS",
+      "title": "البرمجيات التي تدير",
+      "title_en": "The software in charge",
+      "title_px": 86,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "إنشاء القواعد وصيانتها",
+        "التحكم في وسائل الوصول",
+        "البرمجيات لا البيانات"
+      ],
+      "reveal_at": "auto",
+      "narration": "أما نظام إدارة قواعد البيانات فهو مجموعة البرمجيات التي تتيح للمستخدمين إنشاء قواعد البيانات وصيانتها والتحكم في كل وسائل الوصول إليها. لاحظ الفرق: قاعدة البيانات هي البيانات نفسها، ونظام الإدارة هو البرنامج الذي يقف بين المستخدم وتلك البيانات."
+    },
+    {
+      "template": "section",
+      "id": "db-design-chapter-2-p04",
+      "kicker": "الجدول",
+      "kicker_en": "The table",
+      "title": "تركيب من الحقول",
+      "title_en": "A structure of fields",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "الجدول تركيب من الحقول",
+        "الحقل وحدة التخزين",
+        "الجدول هو ما تراه"
+      ],
+      "reveal_at": "auto",
+      "narration": "الجدول تركيب من الحقول، والحقل هو وحدة التخزين الأساسية. هذه البنية البسيطة هي ما يراه المستخدم من قاعدة البيانات، وهي التي سنجعلها في الفصول القادمة أكثر دقة: علاقة وسمة وصفًا."
+    },
+    {
+      "template": "section",
+      "id": "db-design-chapter-2-p05",
+      "kicker": "الخصائص",
+      "kicker_en": "The properties",
+      "title": "ما يجعلها قاعدة بيانات",
+      "title_en": "What makes it a database",
+      "title_px": 86,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "تمثيل لجانب من العالم",
+        "بيانات مترابطة لا أكوام",
+        "تدعم نشاط المؤسسة"
+      ],
+      "reveal_at": "auto",
+      "narration": "للقاعدة خصائص تميزها عن كومة ملفات: أنها تمثيل لجانب من العالم الحقيقي، وأن بياناتها مترابطة لا ملقاة، وأنها تدعم نشاط المؤسسة التي تستخدمها. غياب الترابط هو ما يفصل قاعدة البيانات عن مجلد من الملفات."
+    },
+    {
+      "template": "takeaway",
+      "id": "db-design-chapter-2-p06",
+      "eyebrow": "خلاصة الدرس",
+      "eyebrow_en": "What stays with you",
+      "title": "اتفق على الكلمات",
+      "title_en": "Agree on the words",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "البيانات حقائق",
+        "قاعدة البيانات مستودع مشترك",
+        "نظام الإدارة برمجيات لا بيانات"
+      ],
+      "reveal_at": "auto",
+      "narration": "الخلاصة أن هذه المصطلحات الخمسة هي أساس كل ما يأتي: البيانات، وقاعدة البيانات، ونظام إدارتها، والجدول، والحقل. من يخلط بين البيانات والبرنامج يخلط بين ما يصمّمه وما يستعمله."
+    },
+    {
+      "id": "db-design-chapter-2-closing",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "خصائص قاعدة البيانات وفوائدها",
+      "title_en": "Characteristics and Benefits",
+      "title_px": 104,
+      "byline": "خصائص قاعدة البيانات وفوائدها",
+      "url": "/book/db-design/chapter-3/index/",
+      "note": "Database Design — 2nd Edition — Adrienne Watt & Nelson Eng (CC BY 4.0) · creativecommons.org/licenses/by/4.0",
+      "reveal_at": "auto",
+      "narration": "بعد المصطلحات يأتي سؤال الفائدة: ما الذي تكسبه المؤسسة من قاعدة بيانات لا من ملفات؟ الفصل الثالث عن الخصائص والفوائد."
+    }
+  ]
+}

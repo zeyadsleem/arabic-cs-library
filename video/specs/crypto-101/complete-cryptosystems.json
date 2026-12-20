@@ -1,0 +1,118 @@
+{
+  "id": "crypto-101/complete-cryptosystems",
+  "book": "crypto-101",
+  "title": "Complete cryptosystems (أنظمة تشفير متكاملة)",
+  "head_left": "Crypto 101 (تشفير 101)",
+  "head_right": "Complete cryptosystems (أنظمة تشفير متكاملة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.6
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "id": "crypto-101-complete-cryptosystems-p01",
+      "eyebrow": "Crypto 101",
+      "eyebrow_en": "",
+      "title": "أنظمة متكاملة",
+      "title_en": "Complete systems",
+      "title_px": 118,
+      "byline": "أنظمة تشفير متكاملة",
+      "lede": "اللبنات صارت جاهزة، ويبقى جمعها. ثلاثة أنظمة عملية سنقرأها واحدًا بعد الآخر: TLS، وOpenPGP، والرسائل التي لا تُخزَّن.",
+      "stats": [
+        {
+          "value": "3",
+          "label": "أنظمة في القسم"
+        },
+        {
+          "value": "10",
+          "label": "لبنات تجمعها"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "بعد أن تعرفنا على اللبنات الأساسية، نجمعها معًا في ثلاثة أنظمة تشفير متكاملة عملية. هذا القسم قصير في نصه، لكنه مقصده أن يقول لك: من هنا يبدأ العمل الحقيقي."
+    },
+    {
+      "template": "section",
+      "id": "crypto-101-complete-cryptosystems-p02",
+      "kicker": "الثلاثة",
+      "kicker_en": "The three",
+      "title": "ثلاثة أنظمة ثلاثة أغراض",
+      "title_en": "Three systems, three purposes",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "TLS لحماية البيانات في الحركة",
+        "OpenPGP للبيانات الساكنة والتوقيع",
+        "OTR للمحادثة الخاصة"
+      ],
+      "reveal_at": "auto",
+      "narration": "الأنظمة الثلاثة: TLS لحماية البيانات أثناء حركتها على الشبكة، وOpenPGP للبيانات الساكنة والتوقيع عليها، والرسائل التي لا تُخزَّن للمحادثة الفورية الخاصة. كل نظام يجمع اللبنات نفسها بترتيب مختلف بحسب غرضه."
+    },
+    {
+      "template": "section",
+      "id": "crypto-101-complete-cryptosystems-p03",
+      "kicker": "لماذا الجمع",
+      "kicker_en": "Why compose",
+      "title": "اللبنة لا تكفي وحدها",
+      "title_en": "A primitive is not enough",
+      "title_px": 86,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "كل لبنة تحل جزءًا",
+        "التركيب هو ما يعطي الأمان",
+        "الخطأ يقع في الوصل لا في القطعة"
+      ],
+      "reveal_at": "auto",
+      "narration": "لا يوجد نظام عملي يستعمل لبنة واحدة. التركيب هو ما يعطي الأمان: تشفير مع مصادقة، ومفاتيح مشتقة، وعشوائية سليمة. وأكثر ما يُكسر في الأنظمة الحقيقية ليس الخوارزمية، بل الوصلة بين لبنة ولبنة."
+    },
+    {
+      "template": "takeaway",
+      "id": "crypto-101-complete-cryptosystems-p04",
+      "eyebrow": "خلاصة الدرس",
+      "eyebrow_en": "What stays with you",
+      "title": "اقرأ التركيب",
+      "title_en": "Read the composition",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "اللبنات تُجمع لا تُختار",
+        "لكل نظام ترتيبه",
+        "الوصل هو موضع الخطر"
+      ],
+      "reveal_at": "auto",
+      "narration": "الخلاصة أن هذا القسم يعلّمك قراءة التركيب لا حفظ اللبنات. حين تفتح أي نظام تشفير حقيقي، اسأل: أي لبنة استُعملت، وبأي ترتيب، وأين الوصلة التي قد تُكسر."
+    },
+    {
+      "id": "crypto-101-complete-cryptosystems-closing",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الرسائل التي لا تُخزَّن",
+      "title_en": "Off-The-Record Messaging (OTR)",
+      "title_px": 104,
+      "byline": "الرسائل التي لا تُخزَّن",
+      "url": "/book/crypto-101/off-the-record-messaging/index/",
+      "note": "Crypto 101 — Laurens Van Houtven (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+      "reveal_at": "auto",
+      "narration": "نبدأ بالرسائل التي لا تُخزَّن: بروتوكول للمحادثة الفورية يشبه المحادثة الخاصة في الواقع، بما فيها من إنكار وسرية أمامية."
+    }
+  ],
+  "provenance": {
+    "page": "content/crypto-101/complete-cryptosystems--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1
+}

@@ -1,0 +1,138 @@
+{
+  "id": "db-design/chapter-4",
+  "book": "db-design",
+  "title": "Types of Data Models (أنواع نماذج قواعد البيانات)",
+  "head_left": "Database Design (تصميم قواعد البيانات)",
+  "head_right": "Chapter 4 · Types of Data Models (الفصل الرابع: أنواع نماذج قواعد البيانات)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 8.0
+  },
+  "provenance": {
+    "page": "content/db-design/chapter-4--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "db-design-chapter-4-p01",
+      "eyebrow": "Database Design — 2nd Edition",
+      "eyebrow_en": "",
+      "title": "أنواع النماذج",
+      "title_en": "Types of Data Models",
+      "title_px": 84,
+      "byline": "الفصل الرابع · ثلاث عائلات",
+      "lede": "هرمي وشبكي وعلائقي: ثلاث طرق لتخيّل البيانات. العلائقي هو الذي انتصر في الاستعمال اليومي، وقصته تبدأ من هنا.",
+      "stats": [
+        {
+          "value": "3",
+          "label": "عائلات من النماذج"
+        },
+        {
+          "value": "1",
+          "label": "نموذج سائد"
+        }
+      ],
+      "reveal_at": "auto",
+      "item_px": 34,
+      "item_pad": 18,
+      "narration": "نأخذ أنواع نماذج البيانات. توفّر النماذج المفاهيمية عالية المستوى مفاهيم لعرض البيانات بطرق قريبة من الطريقة التي يدرك بها الناس البيانات، ومن أمثلتها النموذج الهرمي والنموذج الشبكي والنموذج العلائقي."
+    },
+    {
+      "template": "section",
+      "id": "db-design-chapter-4-p02",
+      "kicker": "المفاهيمي",
+      "kicker_en": "Conceptual",
+      "title": "قريب من تفكير الناس",
+      "title_en": "Close to how people think",
+      "title_px": 86,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "كيان وسمة وعلاقة",
+        "لا يهتم بالتنفيذ",
+        "أول ما يُرسم"
+      ],
+      "reveal_at": "auto",
+      "narration": "النماذج المفاهيمية عالية المستوى تعرض البيانات كما يفكر فيها الإنسان: كيان وسمة وعلاقة بين كيانين. لا تهتم بكيف ستخزَّن، بل بما تعنيه. ولهذا تكون أول ما يُرسم قبل أي قرار تقني."
+    },
+    {
+      "template": "section",
+      "id": "db-design-chapter-4-p03",
+      "kicker": "الهرمي والشبكي",
+      "kicker_en": "Hierarchical and network",
+      "title": "شجرة وشبكة",
+      "title_en": "A tree and a net",
+      "title_px": 86,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "الهرمي بنية شجرية",
+        "الشبكي أنواع من السجلات",
+        "كلاهما يقيّد الحركة"
+      ],
+      "reveal_at": "auto",
+      "narration": "النموذج الهرمي يمثّل البيانات بنية شجرية: لكل ابن أب واحد، والوصول يمشي على الشجرة. والنموذج الشبكي يمثّلها أنواعًا من السجلات تربطها مجموعات، فيسمح بأكثر من مسار. كلاهما يقيّد طريقة التنقل، وهذا القيد هو ما جاء العلائقي ليخففه."
+    },
+    {
+      "template": "section",
+      "id": "db-design-chapter-4-p04",
+      "kicker": "العلائقي",
+      "kicker_en": "Relational",
+      "title": "جداول لا مسارات",
+      "title_en": "Tables, not paths",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "العلاقة هي الجدول",
+        "النسخة سجل في الجدول",
+        "الوصول بالسؤال لا بالمسار"
+      ],
+      "reveal_at": "auto",
+      "narration": "النموذج العلائقي يمثّل البيانات علاقات أو جداول، والعلاقة مصطلح آخر للجدول، والنسخة سجل داخل الجدول. لم تعد بحاجة إلى معرفة مسار مسبق للوصول إلى بياناتك، بل تكتب سؤالًا والعلاقات تخبرك بالجواب. هذا ما جعله النموذج السائد."
+    },
+    {
+      "template": "takeaway",
+      "id": "db-design-chapter-4-p05",
+      "eyebrow": "خلاصة الدرس",
+      "eyebrow_en": "What stays with you",
+      "title": "ثلاث عائلات",
+      "title_en": "Three families",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "المفاهيمي للتفكير",
+        "الهرمي والشبكي يقيّدان",
+        "العلائقي يحرر بالسؤال"
+      ],
+      "reveal_at": "auto",
+      "narration": "الخلاصة أن اختيار النموذج قرار في طريقة التفكير قبل أن يكون قرارًا في البرنامج. العلائقي ساد لأنه يفصل ما تريده عمّا يجب أن تعرفه عن المسار، وبقية الفصل تفصيل هذا الفصل."
+    },
+    {
+      "id": "db-design-chapter-4-closing",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "نمذجة البيانات",
+      "title_en": "Data Modelling",
+      "title_px": 104,
+      "byline": "نمذجة البيانات",
+      "url": "/book/db-design/chapter-5/index/",
+      "note": "Database Design — 2nd Edition — Adrienne Watt & Nelson Eng (CC BY 4.0) · creativecommons.org/licenses/by/4.0",
+      "reveal_at": "auto",
+      "narration": "بعد أن عرفنا النماذج يأتي العمل نفسه: كيف نبني النموذج. الفصل الخامس عن نمذجة البيانات وخطواتها."
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "id": "crypto-101/appendices",
+  "book": "crypto-101",
+  "title": "Appendices (الملاحق)",
+  "head_left": "Crypto 101 (تشفير 101)",
+  "head_right": "Appendices (الملاحق)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.6
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "id": "crypto-101-appendices-p01",
+      "eyebrow": "Crypto 101",
+      "eyebrow_en": "",
+      "title": "الملاحق",
+      "title_en": "Appendices",
+      "title_px": 118,
+      "byline": "ملاحق الكتاب",
+      "lede": "ثلاثة ملاحق لمن يريد أن ينزل إلى الرياضيات والتنفيذ: الحساب المعياري، والمنحنيات الإهليلجية، وهجمات القنوات الجانبية.",
+      "stats": [
+        {
+          "value": "3",
+          "label": "ملاحق"
+        },
+        {
+          "value": "1",
+          "label": "سلّم مونتغومري"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "نأخذ الملاحق. هي لمن يريد أن ينزل من الصورة العلوية إلى الرياضيات والتنفيذ، وفيها الحساب المعياري والمنحنيات الإهليلجية وهجمات القنوات الجانبية."
+    },
+    {
+      "template": "section",
+      "id": "crypto-101-appendices-p02",
+      "kicker": "الحساب المعياري",
+      "kicker_en": "Modular arithmetic",
+      "title": "أساس ما سبق",
+      "title_en": "The base of what came before",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "خوارزمية أوكليد الممتدة",
+        "مبرهنة أويلر",
+        "اشتقاق السلّم"
+      ],
+      "reveal_at": "auto",
+      "narration": "الحساب المعياري هو أرضية كثير من أنظمة التشفير التي مرت. يعرض الملحق خوارزمية أوكليد الممتدة، واستعمال مبرهنة أويلر، واشتقاق السلّم الذي يُستعمل في الحساب الآمن ضد القنوات الجانبية، ثم تنفيذه بلغة بايثون."
+    },
+    {
+      "template": "section",
+      "id": "crypto-101-appendices-p03",
+      "kicker": "المنحنيات",
+      "kicker_en": "Elliptic curves",
+      "title": "بديل أصغر للمفاتيح",
+      "title_en": "Smaller keys, same strength",
+      "title_px": 86,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "مفتاح أقصر بأمان مكافئ",
+        "تستعمل في البروتوكولات الحديثة",
+        "رياضياتها مختلفة"
+      ],
+      "reveal_at": "auto",
+      "narration": "المنحنيات الإهليلجية تعطي أمانًا مكافئًا بمفاتيح أقصر بكثير، ولهذا صارت شائعة في البروتوكولات الحديثة. رياضياتها مختلفة عن الحساب المعياري العادي، ولهذا أُفرد لها ملحق كامل بدل أن تُذكر عابرًا."
+    },
+    {
+      "template": "section",
+      "id": "crypto-101-appendices-p04",
+      "kicker": "القنوات الجانبية",
+      "kicker_en": "Side channels",
+      "title": "ما تكشفه السرعة",
+      "title_en": "What timing reveals",
+      "title_px": 82,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "التوقيت يكشف الأسرار",
+        "ذاكرة التخزين المؤقت مصدر تسريب",
+        "الحماية هندسة لا خوارزمية"
+      ],
+      "reveal_at": "auto",
+      "narration": "هجمات القنوات الجانبية لا تهاجم الخوارزمية بل تنفيذها: زمن الحساب، أو سلوك ذاكرة التخزين المؤقت، أو استهلاك الطاقة، قد يكشف ما تحاول إخفاءه. ومنها هجوم توقيت ذاكرة التخزين المؤقت على معيار التشفير المتقدم، وهو مثال يبيّن أن الأمان هندسة تنفيذ لا خوارزمية فقط."
+    },
+    {
+      "template": "takeaway",
+      "id": "crypto-101-appendices-p05",
+      "eyebrow": "خلاصة الدرس",
+      "eyebrow_en": "What stays with you",
+      "title": "للنزول إلى العمق",
+      "title_en": "For going deeper",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "الرياضيات أرضية الأنظمة",
+        "المنحنيات بديل أصغر",
+        "التنفيذ يكشف ما تخفيه"
+      ],
+      "reveal_at": "auto",
+      "narration": "الخلاصة أن الملاحق ليست إضافات ثانوية بل العمق الذي تظهر فيه أسباب الاختيارات: أي حساب، وأي منحنى، وأي تنفيذ. اقرأها إن أردت أن تعرف لماذا، لا كيف فقط."
+    },
+    {
+      "id": "crypto-101-appendices-closing",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المسرد",
+      "title_en": "Glossary",
+      "title_px": 104,
+      "byline": "المسرد",
+      "url": "/book/crypto-101/glossary/index/",
+      "note": "Crypto 101 — Laurens Van Houtven (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+      "reveal_at": "auto",
+      "narration": "يأتي بعد الملاحق المسرد، وهو قائمة مصطلحات للرجوع السريع لا درسًا، ولذلك لا فيلم له. بهذا ينتهي كتاب تشفير 101."
+    }
+  ],
+  "provenance": {
+    "page": "content/crypto-101/appendices--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1
+}

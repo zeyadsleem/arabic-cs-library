@@ -1,0 +1,154 @@
+{
+  "id": "crypto-101/signature-algorithms",
+  "book": "crypto-101",
+  "title": "Signature algorithms (خوارزميات التوقيع)",
+  "head_left": "Crypto 101 (تشفير 101)",
+  "head_right": "Signature algorithms (خوارزميات التوقيع)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.6
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "id": "crypto-101-signature-algorithms-p01",
+      "eyebrow": "Crypto 101",
+      "eyebrow_en": "",
+      "title": "اللبنات الأساسية",
+      "title_en": "Building blocks",
+      "title_px": 118,
+      "byline": "اللبنات الأساسية للتشفير",
+      "lede": "نظير رمز المصادقة بالمفتاح العام: توقّع بمفتاحك الخاص، ويتحقق أي شخص بمفتاحك العام. لا سر مشترك بين المرسل والمستقبل.",
+      "stats": [
+        {
+          "value": "3",
+          "label": "أجزاء: توليد وتحقق وتوقيع"
+        },
+        {
+          "value": "1",
+          "label": "مفتاح خاص للتوقيع"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "نأخذ خوارزميات التوقيع، وهي نظير رمز مصادقة الرسالة لكن بالمفتاح العام. تتألف من ثلاثة أجزاء: توليد المفاتيح، وتوليد التوقيع، والتحقق من التوقيع."
+    },
+    {
+      "template": "section",
+      "id": "crypto-101-signature-algorithms-p02",
+      "kicker": "البناء",
+      "kicker_en": "The construction",
+      "title": "تشفير بالعكس",
+      "title_en": "Encryption, reversed",
+      "title_px": 82,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "قيمة مبنية على الرسالة",
+        "تُنتج بالمفتاح الخاص",
+        "تُفسَّر بالمفتاح العام"
+      ],
+      "reveal_at": "auto",
+      "narration": "يمكن بناء التوقيع من خوارزميات التشفير نفسها: بالمفتاح الخاص ننتج قيمة مبنية على الرسالة، عادةً عبر دالة تجزئة تشفيرية، ثم يستطيع أي شخص استعمال المفتاح العام ليسترجع تلك القيمة، ويحسب ما ينبغي أن تكون عليه من الرسالة، ويقارن. الفرق عن التشفير أن الاتجاه معكوس: الخاص ينتج والعام يفسّر."
+    },
+    {
+      "template": "section",
+      "id": "crypto-101-signature-algorithms-p03",
+      "kicker": "التحقق",
+      "kicker_en": "Verification",
+      "title": "ما يفعله المستلم",
+      "title_en": "What the recipient does",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "فك القيمة بالمفتاح العام",
+        "حساب المتوقع من الرسالة",
+        "المقارنة هي الحكم"
+      ],
+      "reveal_at": "auto",
+      "narration": "التحقق عملية حسابية بحتة: يأخذ المستلم الرسالة والتوقيع، ويسترجع القيمة بالمفتاح العام، ثم يحسب القيمة المتوقعة من الرسالة، ويقارن بين الاثنين. لا يحتاج إلى أي سر، ولهذا يستطيع أي شخص التحقق، وهو ما يجعل التوقيع صالحًا للنشر لا للسر."
+    },
+    {
+      "template": "section",
+      "id": "crypto-101-signature-algorithms-p04",
+      "kicker": "المخططات",
+      "kicker_en": "The schemes",
+      "title": "مخططات حقيقية بأسماء",
+      "title_en": "Real schemes with names",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "مخططات قديمة ما زالت مستعملة",
+        "مخططات أحدث أكثر أمانًا",
+        "الاختيار يتبع المعيار لا الذوق"
+      ],
+      "reveal_at": "auto",
+      "narration": "يعرض الفصل مخططات حقيقية مبنية على RSA، منها مخطط قديم شائع في الشهادات، ومنها مخطط أحدث صُمم ليكون أكثر أمانًا. القاعدة العملية أن تختار ما ينص عليه المعيار الذي تعمل معه، لا ما يبدو أحدث في مقال."
+    },
+    {
+      "template": "section",
+      "id": "crypto-101-signature-algorithms-p05",
+      "kicker": "الخطر",
+      "kicker_en": "The danger",
+      "title": "الرقم العشوائي في التوقيع",
+      "title_en": "The random value inside",
+      "title_px": 82,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "بعض المخططات تحتاج قيمة عشوائية",
+        "إعادة استعمالها تكشف المفتاح",
+        "العشوائية ليست تفصيلًا"
+      ],
+      "reveal_at": "auto",
+      "narration": "في بعض مخططات التوقيع ثمة خطر يستحق التوقف: قيمة عشوائية تُستعمل مرة واحدة لكل توقيع. وإعادة استعمال القيمة نفسها في توقيعين تكشف المفتاح الخاص نفسه، لا توقيعًا واحدًا. ولهذا يُعدّ توليد الأعداد العشوائية جزءًا من أمان التوقيع لا خدمة جانبية."
+    },
+    {
+      "template": "takeaway",
+      "id": "crypto-101-signature-algorithms-p06",
+      "eyebrow": "خلاصة الدرس",
+      "eyebrow_en": "What stays with you",
+      "title": "توقيع لا سر",
+      "title_en": "A signature, not a secret",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "الخاص يوقّع والعام يتحقق",
+        "التحقق متاح للجميع",
+        "العشوائية داخل التوقيع حرجة"
+      ],
+      "reveal_at": "auto",
+      "narration": "الخلاصة أن التوقيع يعكس اتجاه التشفير: مفتاحك الخاص ينتج، ومفتاحك العام يتحقق، فلا حاجة إلى سر مشترك. ونجاحه مشروط بأن تكون العشوائية داخله سليمة، فخطأ واحد فيها يسلّم المفتاح."
+    },
+    {
+      "id": "crypto-101-signature-algorithms-closing",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "دوال اشتقاق المفاتيح",
+      "title_en": "Key derivation functions",
+      "title_px": 104,
+      "byline": "دوال اشتقاق المفاتيح",
+      "url": "/book/crypto-101/key-derivation-functions/index/",
+      "note": "Crypto 101 — Laurens Van Houtven (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+      "reveal_at": "auto",
+      "narration": "يبقى سؤال المفاتيح نفسها: كيف نشتق مفاتيح كثيرة من قيمة سرية واحدة؟ الفصل التالي عن دوال اشتقاق المفاتيح."
+    }
+  ],
+  "provenance": {
+    "page": "content/crypto-101/signature-algorithms--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1
+}
