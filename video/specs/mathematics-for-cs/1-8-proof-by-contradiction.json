@@ -24,7 +24,7 @@
       "title_px": 104,
       "item_px": 38,
       "item_pad": 24,
-      "duration": 20,
+      "duration": 18.84,
       "items": [
         "افترض أن المقولة كاذبة",
         "استنتج أمرًا كذبه معلوم",
@@ -40,7 +40,7 @@
       "kicker_en": "The method",
       "title": "أربع خطوات",
       "title_en": "Four steps",
-      "duration": 22,
+      "duration": 18.09,
       "items": [
         "اكتب: نستخدم البرهان بالتناقض",
         "افترض أن P كاذبة",
@@ -60,7 +60,7 @@
       "kicker_en": "The classic example",
       "title": "جذر ٢ ليس جذريًّا",
       "title_en": "The square root of 2 is irrational",
-      "duration": 26,
+      "duration": 16.33,
       "items": [
         "الجذري: نسبة بين عددين صحيحين",
         "افترض أنه كسر في أبسط صورة",
@@ -82,7 +82,7 @@
       "eyebrow_en": "What stays with you",
       "title": "طريق صالح دائمًا",
       "title_en": "Always valid, not always first",
-      "duration": 20,
+      "duration": 17.33,
       "items": [
         "غير مباشر: التناقض يُبطل الفرض",
         "يُفضَّل المباشر متى أمكن",
@@ -108,12 +108,13 @@
       "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
       "narration": "في الصفحة التالية البرهان الجيّد في الممارسة.",
       "reveal_at": "auto",
-      "duration": 12
+      "duration": 6.28
     }
   ],
   "provenance": {
     "page": "content/mathematics-for-cs/ch01-what-is-a-proof--sec-proof-by-contradiction.md",
-    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent",
+    "durations": "measured from the film's own cuts, read at 4 fps; the film runs 76.87 s and the scene durations sum to it"
   },
   "version": 1
 }

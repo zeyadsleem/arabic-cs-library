@@ -24,7 +24,7 @@
       "title_px": 104,
       "item_px": 38,
       "item_pad": 24,
-      "duration": 20,
+      "duration": 11.49,
       "items": [
         "إقليدس، الإسكندرية، نحو ٣٠٠ قبل الميلاد",
         "خمس افتراضات عن الهندسة دون برهان",
@@ -40,7 +40,7 @@
       "kicker_en": "Two definitions",
       "title": "المسلَّمة والبرهان",
       "title_en": "Axiom and proof",
-      "duration": 22,
+      "duration": 13.23,
       "items": [
         "المسلَّمة: مقولة تُقبل دون برهان",
         "البرهان: سلسلة استنتاجات تنتهي بالمطلوب",
@@ -59,7 +59,7 @@
       "kicker_en": "Three roles",
       "title": "مبرهنة، مُعينة، نتيجة",
       "title_en": "Theorem, lemma, corollary",
-      "duration": 24,
+      "duration": 19.73,
       "items": [
         "المبرهنة: مقولة صادقة مهمّة",
         "المُعينة: مقولة تمهيدية تُفيد فيما بعد",
@@ -78,7 +78,7 @@
       "kicker_en": "Still the standard",
       "title": "حفنة من المسلَّمات",
       "title_en": "ZFC",
-      "duration": 20,
+      "duration": 12.48,
       "items": [
         "منهج إقليدس ما زال أساس الرياضيات",
         "مسلَّمات تسِرميلو-فرانكل مع الاختيار",
@@ -98,7 +98,7 @@
       "eyebrow_en": "What stays with you",
       "title": "نبدأ بما لا يُبرهن",
       "title_en": "Start from what is accepted",
-      "duration": 16,
+      "duration": 17.98,
       "items": [
         "مسلَّمات تُقبل دون برهان",
         "البرهان: استنتاجات تنتهي بالمطلوب",
@@ -124,12 +124,13 @@
       "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
       "narration": "في الصفحة التالية مسلَّماتنا.",
       "reveal_at": "auto",
-      "duration": 12
+      "duration": 5.24
     }
   ],
   "provenance": {
     "page": "content/mathematics-for-cs/ch01-what-is-a-proof--sec-axiomatic-method.md",
-    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent",
+    "durations": "measured from the film's own cuts, read at 4 fps; the film runs 80.15 s and the scene durations sum to it"
   },
   "version": 1
 }

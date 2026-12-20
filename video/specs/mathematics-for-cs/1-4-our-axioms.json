@@ -24,7 +24,7 @@
       "title_px": 104,
       "item_px": 38,
       "item_pad": 24,
-      "duration": 22,
+      "duration": 16.77,
       "items": [
         "ZFC بدائية أكثر من اللازم للعمل",
         "برهان أن مجموع ٢ و٢ يساوي ٤ يحتاج أكثر من ٢٠٬٠٠٠ خطوة",
@@ -40,7 +40,7 @@
       "kicker_en": "The working rule",
       "title": "كن صريحًا فيما تفترض",
       "title_en": "Say what you assume",
-      "duration": 20,
+      "duration": 15.52,
       "items": [
         "أأثبت هذه الحقيقة أم أتّخذها مسلَّمة؟",
         "لا جواب مطلق: يعتمد على الظروف والجمهور",
@@ -59,7 +59,7 @@
       "kicker_en": "Rules of inference",
       "title": "إثبات المقدَّم",
       "title_en": "Modus ponens",
-      "duration": 24,
+      "duration": 18.78,
       "items": [
         "من P ومن أن P تستلزم Q نصل إلى Q",
         "المقدَّمات فوق الخط، والنتيجة تحته",
@@ -80,7 +80,7 @@
       "kicker_en": "The essential condition",
       "title": "السلامة",
       "title_en": "Soundness",
-      "duration": 22,
+      "duration": 16.02,
       "items": [
         "كل إسناد يجعل المقدّمات صادقة يجب أن يجعل النتيجة صادقة",
         "مسلَّمات صادقة + قواعد سليمة = كل ما نثبته صادق",
@@ -100,7 +100,7 @@
       "eyebrow_en": "What stays with you",
       "title": "أساس وقواعد",
       "title_en": "A base and rules",
-      "duration": 18,
+      "duration": 16.02,
       "items": [
         "نبدأ من حقائق المدرسة الثانوية مسلَّمات",
         "قواعد الاستنتاج يجب أن تكون سليمة",
@@ -126,12 +126,13 @@
       "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
       "narration": "في الصفحة التالية إثبات الاستلزام.",
       "reveal_at": "auto",
-      "duration": 12
+      "duration": 5.52
     }
   ],
   "provenance": {
     "page": "content/mathematics-for-cs/ch01-what-is-a-proof--sec-our-axioms.md",
-    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent",
+    "durations": "measured from the film's own cuts, read at 4 fps; the film runs 88.63 s and the scene durations sum to it"
   },
   "version": 1
 }

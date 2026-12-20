@@ -32,7 +32,7 @@
         "و«الساعة الآن الخامسة» ليست مقولة"
       ],
       "reveal_at": "auto",
-      "duration": 17.01,
+      "duration": 17.02,
       "narration": "نبدأ من أصغر وحدة: المقولة، وهي عبارة صادقة أو كاذبة، ولا ثالث. وهذا الشرط يستبعد الأسئلة والأوامر، ويستبعد «الساعة الآن الخامسة» لأن صدقها يتغيّر."
     },
     {
@@ -53,7 +53,7 @@
         "ثم تسقط القيمة الأربعون"
       ],
       "reveal_at": "auto",
-      "duration": 16.6,
+      "duration": 16.52,
       "narration": "خذ ادعاءً: من أجل كل عدد صحيح غير سالب n، القيمة n تربيع زائد n زائد واحد وأربعين عدد أوّلي. يصدق من صفر إلى تسعة وثلاثين، ثم يكذب عند الأربعين."
     },
     {
@@ -72,7 +72,7 @@
         "وفيرما الأخيرة انتظرت من نحو ١٦٣٠ إلى ١٩٩٤"
       ],
       "reveal_at": "auto",
-      "duration": 17.08,
+      "duration": 17.02,
       "narration": "لا يمكن التحقّق من ادعاء يخصّ مجموعة لا نهائية بفحص عيّنة منتهية، مهما كبرت. وحدسية أويلر صمدت مئتين وثمانية عشر عامًا ثم دحضها إلكيز بحساب واحد."
     },
     {
@@ -91,7 +91,7 @@
         "طرائق رياضية للتحقّق: الفصل الخامس"
       ],
       "reveal_at": "auto",
-      "duration": 13.76,
+      "duration": 13.77,
       "narration": "ويهمّ هذا عالِم الحاسوب لأن أهمّ ما يحتاج إثباته صحة البرامج: هل تفعل ما يُفترض بها؟ وكبار مصنّعي الشرائح يستخدمون البراهين اليوم روتينيًّا."
     },
     {
@@ -110,7 +110,7 @@
         "«من أجل كل» لها رمز سنستخدمه كثيرًا"
       ],
       "reveal_at": "auto",
-      "duration": 15.8,
+      "duration": 15.77,
       "narration": "خلاصة القسم: المقولة صادقة أو كاذبة، ولا ثالث، والفحص لا يبرهن. وللادعاءات التي تتحدّث عن كل العناصر رمز واحد سنستخدمه كثيرًا."
     },
     {
@@ -126,12 +126,13 @@
       "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
       "narration": "في الصفحة التالية المحمولات.",
       "reveal_at": "auto",
-      "duration": 12
+      "duration": 4.5
     }
   ],
   "provenance": {
     "page": "content/mathematics-for-cs/ch01-what-is-a-proof--sec-propositions.md",
-    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent",
+    "durations": "measured from the film's own cuts, read at 4 fps; the film runs 84.6 s and the scene durations sum to it"
   },
   "version": 1
 }

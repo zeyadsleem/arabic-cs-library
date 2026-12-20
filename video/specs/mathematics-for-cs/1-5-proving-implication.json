@@ -24,7 +24,7 @@
       "title_px": 104,
       "item_px": 38,
       "item_pad": 24,
-      "duration": 22,
+      "duration": 17.07,
       "items": [
         "«إذا كان P فإن Q»",
         "وتُصاغ أيضًا: P تستلزم Q",
@@ -40,7 +40,7 @@
       "kicker_en": "Method one",
       "title": "افترض P",
       "title_en": "Assume P, show Q",
-      "duration": 20,
+      "duration": 15.56,
       "items": [
         "اكتب: افترض P",
         "بيّن أن Q تتبع منطقيًّا",
@@ -59,7 +59,7 @@
       "kicker_en": "Draft before you prove",
       "title": "لماذا تصدق؟",
       "title_en": "Why the claim holds",
-      "duration": 26,
+      "duration": 18.32,
       "items": [
         "عند x = 0 الطرف الأيسر يساوي ١",
         "الحد 4x يغلب x³ في البداية",
@@ -81,7 +81,7 @@
       "eyebrow_en": "What stays with you",
       "title": "الافتراض ثم الاستنتاج",
       "title_en": "Assume, then conclude",
-      "duration": 18,
+      "duration": 16.32,
       "items": [
         "افترض المقدّمة صريحًا",
         "استنتج النتيجة خطوة خطوة",
@@ -107,12 +107,13 @@
       "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
       "narration": "في الصفحة التالية إثبات «إذا وفقط إذا».",
       "reveal_at": "auto",
-      "duration": 12
+      "duration": 6.03
     }
   ],
   "provenance": {
     "page": "content/mathematics-for-cs/ch01-what-is-a-proof--sec-proving-implication.md",
-    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent",
+    "durations": "measured from the film's own cuts, read at 4 fps; the film runs 73.3 s and the scene durations sum to it"
   },
   "version": 1
 }

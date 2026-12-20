@@ -24,7 +24,7 @@
       "title_px": 104,
       "item_px": 38,
       "item_pad": 24,
-      "duration": 20,
+      "duration": 18.3,
       "items": [
         "تجزئة برهان معقّد إلى حالات",
         "كل حالة تُثبت على حدة",
@@ -40,7 +40,7 @@
       "kicker_en": "Two definitions",
       "title": "نادٍ ومجموعة غرباء",
       "title_en": "A club and a group of strangers",
-      "duration": 20,
+      "duration": 17.3,
       "items": [
         "التقى كل زوجين: نادٍ",
         "لم يلتقِ كل زوجين: مجموعة غرباء",
@@ -59,7 +59,7 @@
       "kicker_en": "The shape of the proof",
       "title": "حالتان ثم فرعان",
       "title_en": "Two cases, then two subcases",
-      "duration": 26,
+      "duration": 18.05,
       "items": [
         "خذ شخصًا واحدًا: x",
         "الحالة ١: التقى ثلاثة على الأقل",
@@ -79,7 +79,7 @@
       "kicker_en": "Why it works",
       "title": "الحالات تستنفد الاحتمال",
       "title_en": "The cases exhaust the possibilities",
-      "duration": 20,
+      "duration": 14.04,
       "items": [
         "إعلان الطريقة في البداية يوجّه القارئ",
         "كل فرع ينتهي إلى المطلوب",
@@ -99,7 +99,7 @@
       "eyebrow_en": "What stays with you",
       "title": "أعلن، قسّم، أثبت",
       "title_en": "Announce, split, prove",
-      "duration": 18,
+      "duration": 17.55,
       "items": [
         "أعلن أنك تحلّل إلى حالات",
         "تأكد أن الحالات تغطّي كل الاحتمالات",
@@ -125,12 +125,13 @@
       "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
       "narration": "في الصفحة التالية البرهان بالتناقض.",
       "reveal_at": "auto",
-      "duration": 12
+      "duration": 5.53
     }
   ],
   "provenance": {
     "page": "content/mathematics-for-cs/ch01-what-is-a-proof--sec-proof-by-cases.md",
-    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent",
+    "durations": "measured from the film's own cuts, read at 4 fps; the film runs 90.77 s and the scene durations sum to it"
   },
   "version": 1
 }

@@ -24,7 +24,7 @@
       "title_px": 104,
       "item_px": 38,
       "item_pad": 24,
-      "duration": 14.52,
+      "duration": 14.57,
       "items": [
         "الصحة وحدها لا تكفي",
         "الوضوح شرط ثانٍ",
@@ -40,7 +40,7 @@
       "kicker_en": "Writing rules",
       "title": "أعلن خطتك",
       "title_en": "Announce your plan",
-      "duration": 14.28,
+      "duration": 14.57,
       "items": [
         "«نستخدم التحليل إلى حالات»",
         "تدفّق خطّي، لا فسيفساء",
@@ -59,7 +59,7 @@
       "kicker_en": "Common traps",
       "title": "احذر «الواضح»",
       "title_en": "Beware of obvious",
-      "duration": 16.24,
+      "duration": 16.07,
       "items": [
         "لا تُرهب القارئ بـ«بجلاء»",
         "عرّف ترميزك قبل أن تستخدمه",
@@ -78,7 +78,7 @@
       "kicker_en": "Why it matters",
       "title": "من البرهان إلى النظام",
       "title_en": "From proof to system",
-      "duration": 14.92,
+      "duration": 15.07,
       "items": [
         "حجج ملوّحة باليد تُسقط أنظمة",
         "Therac 25: جرعات قاتلة بسبب حالة تسابق",
@@ -98,7 +98,7 @@
       "eyebrow_en": "What stays with you",
       "title": "يُفهم قبل أن يُقبل",
       "title_en": "Understood before accepted",
-      "duration": 14.0,
+      "duration": 14.06,
       "items": [
         "أعلن الخطة وحافظ على التدفّق",
         "الكلمات قبل الرموز",
@@ -122,14 +122,15 @@
       "byline": "الفصل الثاني · الجزء الأول · مبدأ الترتيب الجيّد",
       "url": "/book/mathematics-for-cs/ch02-well-ordering/index/",
       "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
-      "duration": 4.24,
+      "duration": 5.53,
       "reveal_at": "auto",
       "narration": "ننتقل الآن إلى مبدأ الترتيب الجيّد."
     }
   ],
   "provenance": {
     "page": "content/mathematics-for-cs/ch01-what-is-a-proof--sec-good-proofs.md",
-    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent",
+    "durations": "measured from the film's own cuts, read at 4 fps; the film runs 79.87 s and the scene durations sum to it"
   },
   "version": 1
 }

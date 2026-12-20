@@ -40,7 +40,7 @@
           "label": "صفحة"
         }
       ],
-      "duration": 22,
+      "duration": 14.34,
       "narration": "نبدأ من السؤال الأول: ما هو البرهان؟ الرياضيات تبدأ من مقولات نقبلها بلا برهان، ثم تبني فوقها بخطوات منطقية.",
       "id": "mcs-1-0-overview-p01",
       "reveal_at": "auto",
@@ -52,7 +52,7 @@
       "kicker_en": "What the chapter covers",
       "title": "من المقولة إلى البرهان",
       "title_en": "From propositions to proofs",
-      "duration": 26,
+      "duration": 16.11,
       "items": [
         "المقولات والمحمولات",
         "المنهج المسلَّماتي ومسلَّماتنا",
@@ -72,7 +72,7 @@
       "kicker_en": "The rest of the chapter",
       "title": "أربعة قوالب للبرهان",
       "title_en": "Four templates",
-      "duration": 24,
+      "duration": 17.87,
       "items": [
         "إثبات الاستلزام",
         "إثبات «إذا وفقط إذا»",
@@ -100,12 +100,13 @@
       "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
       "narration": "في الصفحة التالية المقولات.",
       "reveal_at": "auto",
-      "duration": 12
+      "duration": 12.83
     }
   ],
   "provenance": {
     "page": "content/mathematics-for-cs/ch01-what-is-a-proof--index.md",
-    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent",
+    "durations": "measured from the film's own cuts, read at 4 fps; the film runs 61.15 s and the scene durations sum to it"
   },
   "version": 1
 }
