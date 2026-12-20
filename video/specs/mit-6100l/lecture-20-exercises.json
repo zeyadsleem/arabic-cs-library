@@ -1,108 +1,108 @@
 {
- "id": "mit-6100l/lecture-20-exercises",
- "book": "mit-6100l",
- "title": "Finger Exercises Lecture 20 (التمرين القصير للمحاضرة 20)",
- "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
- "head_right": "Lecture 20 of 26 (المحاضرة 20 من 26)",
- "voice": {
-  "name": "Achird",
-  "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/mit-6100l/lecture-20--exercises.md",
-  "narration_source": "Written from that page's own Arabic text; the solution block is the page's own official solution, unmodified"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "mit-6100l-l20e-p01",
-   "kicker": "التمرين",
-   "kicker_en": "The exercise",
-   "title": "حاوية وطابور يرثها",
-   "title_en": "A container and a queue",
-   "items": [
-    "نفس الحاوية السابقة",
-    "وصنف طابور يرثها",
-    "يزيل من الأمام لا من الخلف"
-   ],
-   "narration": "التمرين يعيد الحاوية نفسها، ويطلب صنف طابور يرثها ويضيف دالة إزالة، لكن الإزالة هنا من الأمام لا من الخلف. فالطابور يدخل من الخلف ويخرج من الأمام، والمكدّس يدخل ويخرج من الطرف نفسه. والفرق كله في دالة واحدة.",
-   "duration": 23.1,
-   "reveal_at": "auto"
+  "id": "mit-6100l/lecture-20-exercises",
+  "book": "mit-6100l",
+  "title": "Finger Exercises Lecture 20 (التمرين القصير للمحاضرة 20)",
+  "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+  "head_right": "Lecture 20 of 26 (المحاضرة 20 من 26)",
+  "voice": {
+    "name": "Achird",
+    "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
   },
-  {
-   "template": "section",
-   "id": "mit-6100l-l20e-p02",
-   "kicker": "الطريق",
-   "kicker_en": "The way",
-   "title": "نفس الأب وسلوك مختلف",
-   "title_en": "Same parent, different rule",
-   "items": [
-    "الوراثة كما كانت",
-    "والفرق في موضع الإزالة",
-    "والباقي كله من الأب"
-   ],
-   "narration": "الطريق هو الطريق نفسه: الحاوية كما هي، والطابور يرثها، والدالة الجديدة تزيل من الموضع الأول لا الأخير. وكل ما عدا ذلك يأتي من الأب بلا كتابة. وهذا يبيّن أن الوراثة تفيد حين يشترك صنفان في معظم السلوك ويختلفان في جزء صغير.",
-   "duration": 25.6,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "mit-6100l-l20e-p03",
-   "kicker": "الحل",
-   "kicker_en": "The solution",
-   "title": "الحل الرسمي",
-   "title_en": "The official solution",
-   "items": [
-    "فحص الحجم كما في المكدّس",
-    "وإزالة الموضع الأول",
-    "وإرجاع لا شيء عند الفراغ"
-   ],
-   "narration": "الحل الرسمي كحل المكدّس إلا في موضع الإزالة: يفحص الحجم أولًا، فإن كان أكبر من صفر أزال الموضع الأول وأرجعه، وإلا أرجعت الدالة لا شيء. ولاحظ أن الفحص نفسه تكرّر في الصنفين، وهو ما كان يمكن أن يصعد إلى الأب لو كثر الأبناء.",
-   "duration": 26.9,
-   "reveal_at": "auto",
-   "code": "class Container(object):\n    def __init__(self):\n        self.myList = []\n\n    def size(self):\n        return len(self.myList)\n\n    def add(self, elem):\n        self.myList.append(elem)\n\nclass Queue(Container):\n    def remove(self):\n        if self.size() > 0:\n            return self.myList.pop(0)\n        return None",
-   "code_caption": "الحل الرسمي"
+  "provenance": {
+    "page": "content/mit-6100l/lecture-20--exercises.md",
+    "narration_source": "Written from that page's own Arabic text; the solution block is the page's own official solution, unmodified"
   },
-  {
-   "template": "section",
-   "id": "mit-6100l-l20e-p04",
-   "kicker": "لماذا",
-   "kicker_en": "What it drills",
-   "title": "نفس البيانات وترتيب مختلف",
-   "title_en": "Order is the difference",
-   "items": [
-    "البنية واحدة",
-    "والسياسة مختلفة",
-    "والسياسة هي ما يميّز الصنفين"
-   ],
-   "narration": "التمرين يعلّمك أن الفرق بين مكدّس وطابور ليس في البيانات بل في السياسة: كلاهما قائمة، والفرق من أين تخرج. وهذا يظهر في كل بنية بيانات لاحقة، حيث تكون البنية معروفة ويأتي الفرق من قاعدة الاستخدام، وهي ما يستحق أن يُكتب صنفًا مستقلًا.",
-   "duration": 26.2,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "mit-6100l-l20e-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "المحاضرة 21: قياس زمن البرامج وعدّ العمليات",
-   "title_en": "Lecture 21: Timing Programs, Counting Operations",
-   "byline": "الفيديو الحادي والعشرون · المحاضرة 21: قياس زمن البرامج وعدّ العمليات",
-   "url": "/book/mit-6100l/lecture-21/index/",
-   "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
-   "narration": "في المحاضرة التالية ننتقل إلى قياس زمن البرامج وعدّ العمليات.",
-   "reveal_at": "auto",
-   "duration": 14,
-   "title_px": 68
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "mit-6100l-l20e-p01",
+      "kicker": "التمرين",
+      "kicker_en": "The exercise",
+      "title": "حاوية وطابور يرثها",
+      "title_en": "A container and a queue",
+      "items": [
+        "نفس الحاوية السابقة",
+        "وصنف طابور يرثها",
+        "يزيل من الأمام لا من الخلف"
+      ],
+      "narration": "التمرين يعيد الحاوية نفسها، ويطلب صنف طابور يرثها ويضيف دالة إزالة، لكن الإزالة هنا من الأمام لا من الخلف. فالطابور يدخل من الخلف ويخرج من الأمام، والمكدّس يدخل ويخرج من الطرف نفسه. والفرق كله في دالة واحدة.",
+      "duration": 23.1,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "mit-6100l-l20e-p02",
+      "kicker": "الطريق",
+      "kicker_en": "The way",
+      "title": "نفس الأب وسلوك مختلف",
+      "title_en": "Same parent, different rule",
+      "items": [
+        "الوراثة كما كانت",
+        "والفرق في موضع الإزالة",
+        "والباقي كله من الأب"
+      ],
+      "narration": "الطريق هو الطريق نفسه: الحاوية كما هي، والطابور يرثها، والدالة الجديدة تزيل من الموضع الأول لا الأخير. وكل ما عدا ذلك يأتي من الأب بلا كتابة. وهذا يبيّن أن الوراثة تفيد حين يشترك صنفان في معظم السلوك ويختلفان في جزء صغير.",
+      "duration": 25.6,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "mit-6100l-l20e-p03",
+      "kicker": "الحل",
+      "kicker_en": "The solution",
+      "title": "الحل الرسمي",
+      "title_en": "The official solution",
+      "items": [
+        "فحص الحجم كما في المكدّس",
+        "وإزالة الموضع الأول",
+        "وإرجاع لا شيء عند الفراغ"
+      ],
+      "narration": "الحل الرسمي كحل المكدّس إلا في موضع الإزالة: يفحص الحجم أولًا، فإن كان أكبر من صفر أزال الموضع الأول وأرجعه، وإلا أرجعت الدالة لا شيء. ولاحظ أن الفحص نفسه تكرّر في الصنفين، وهو ما كان يمكن أن يصعد إلى الأب لو كثر الأبناء.",
+      "duration": 26.9,
+      "reveal_at": "auto",
+      "code": "class Container(object):\n    def __init__(self):\n        self.myList = []\n\n    def size(self):\n        return len(self.myList)\n\n    def add(self, elem):\n        self.myList.append(elem)\n\nclass Queue(Container):\n    def remove(self):\n        if self.size() > 0:\n            return self.myList.pop(0)\n        return None",
+      "code_caption": "الحل الرسمي"
+    },
+    {
+      "template": "section",
+      "id": "mit-6100l-l20e-p04",
+      "kicker": "لماذا",
+      "kicker_en": "What it drills",
+      "title": "نفس البيانات وترتيب مختلف",
+      "title_en": "Order is the difference",
+      "items": [
+        "البنية واحدة",
+        "والسياسة مختلفة",
+        "والسياسة هي ما يميّز الصنفين"
+      ],
+      "narration": "التمرين يعلّمك أن الفرق بين مكدّس وطابور ليس في البيانات بل في السياسة: كلاهما قائمة، والفرق من أين تخرج. وهذا يظهر في كل بنية بيانات لاحقة، حيث تكون البنية معروفة ويأتي الفرق من قاعدة الاستخدام، وهي ما يستحق أن يُكتب صنفًا مستقلًا.",
+      "duration": 26.2,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "mit-6100l-l20e-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المحاضرة 21: قياس زمن البرامج وعدّ العمليات",
+      "title_en": "Lecture 21: Timing Programs, Counting Operations",
+      "byline": "الفيديو الحادي والعشرون · المحاضرة 21: قياس زمن البرامج وعدّ العمليات",
+      "url": "/book/mit-6100l/lecture-21/index/",
+      "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
+      "narration": "في المحاضرة التالية ننتقل إلى قياس زمن البرامج وعدّ العمليات.",
+      "reveal_at": "auto",
+      "duration": 14,
+      "title_px": 68
+    }
+  ]
 }

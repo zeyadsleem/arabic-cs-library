@@ -1,107 +1,107 @@
 {
- "id": "mit-6100l/lecture-04-exercises",
- "book": "mit-6100l",
- "title": "Finger exercises, lecture 4 (المحاضرة ٤: تمرين الأصابع وحلّه الرسمي)",
- "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
- "head_right": "Lecture 4 of 26 (المحاضرة 4 من 26)",
- "voice": {
-  "name": "Achird",
-  "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/mit-6100l/lecture-04--exercises.md",
-  "narration_source": "Written from that page's own Arabic text; the solution block is the page's own official solution, unmodified"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "mit-6100l-l04e-p01",
-   "kicker": "التمرين",
-   "kicker_en": "The exercise",
-   "title": "جذر تكعيبي بالتجريب",
-   "title_en": "A cube root by trial",
-   "items": [
-    "لديك عدد صحيح موجب اسمه N",
-    "اطبع جذره التكعيبي إن كان مكعّبًا كاملًا",
-    "وإلا فاطبع error"
-   ],
-   "narration": "لديك عدد صحيح موجب اسمه N، والمطلوب أن تجد جذره التكعيبي: إن كان مكعّبًا كاملًا فاطبع الجذر، وإن لم يكن فاطبع error. والتلميح في التمرين أن تستخدم حلقة تزيد عدّادًا، وأنت تقرّر متى يتوقف العدّاد.",
-   "duration": 21.9,
-   "reveal_at": "auto"
+  "id": "mit-6100l/lecture-04-exercises",
+  "book": "mit-6100l",
+  "title": "Finger exercises, lecture 4 (المحاضرة ٤: تمرين الأصابع وحلّه الرسمي)",
+  "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+  "head_right": "Lecture 4 of 26 (المحاضرة 4 من 26)",
+  "voice": {
+    "name": "Achird",
+    "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
   },
-  {
-   "template": "section",
-   "id": "mit-6100l-l04e-p02",
-   "kicker": "الطريق",
-   "kicker_en": "The way",
-   "title": "عدّاد يتوقف عند التجاوز",
-   "title_en": "Stop past the target",
-   "items": [
-    "ابدأ من واحد",
-    "وزد ما دام المكعّب أصغر من N",
-    "ثم اسأل: هل تساوى؟"
-   ],
-   "narration": "الطريق أن تبدأ بعدّاد قيمته واحد، وتزيده ما دام مكعّبه أصغر من N. فتتوقف حين يبلغ المكعّب N أو يتجاوزه. وبعد التوقف سؤال واحد: هل المكعّب يساوي N تمامًا؟ إن كان الجواب نعم فالجذر هو العدّاد، وإن كان لا فليس هناك جذر صحيح.",
-   "duration": 26.9,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "mit-6100l-l04e-p03",
-   "kicker": "الحل",
-   "kicker_en": "The solution",
-   "title": "الحل الرسمي",
-   "title_en": "The official solution",
-   "items": [
-    "حلقة تزيد العدّاد",
-    "وشرط بعدها يفصل الحالتين"
-   ],
-   "narration": "الحل الرسمي يفعل ذلك بالحرف: يبدأ من واحد، ويزيد ما دام مكعّبه أصغر من N، ثم يسأل بعد الحلقة هل المكعّب يساوي N، فيطبع العدّاد أو يطبع error. ولاحظ أن الحلقة قد تنتهي والعدّاد أكبر من الجذر، وهذا هو معنى التجاوز الذي نتحدث عنه.",
-   "duration": 27.5,
-   "reveal_at": "auto",
-   "code": "i = 1\nwhile i**3 < N:\n    i += 1\nif i**3 == N:\n    print(i)\nelse:\n    print('error')",
-   "code_caption": "الحل الرسمي"
+  "provenance": {
+    "page": "content/mit-6100l/lecture-04--exercises.md",
+    "narration_source": "Written from that page's own Arabic text; the solution block is the page's own official solution, unmodified"
   },
-  {
-   "template": "section",
-   "id": "mit-6100l-l04e-p04",
-   "kicker": "لماذا",
-   "kicker_en": "What it drills",
-   "title": "الفرق بين التوقف والتساوي",
-   "title_en": "Stop versus equal",
-   "items": [
-    "الحلقة تتوقف عند التجاوز",
-    "والتساوي سؤال آخر",
-    "والخلط بينهما خطأ شائع"
-   ],
-   "narration": "التمرين يعلّمك الفرق بين أن تتوقف الحلقة وأن تصل إلى الهدف: الحلقة تتوقف عند التجاوز، وأما التساوي فهو سؤال آخر تسأله بعدها. والخلط بين الأمرين هو أصل كثير من الأخطاء في البحث بالتجريب، ويظهر عند الأعداد التي ليست مكعّبات كاملة.",
-   "duration": 25.0,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "mit-6100l-l04e-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "المحاضرة 5: الأعداد العشرية العائمة وطرق التقريب",
-   "title_en": "Lecture 5: Floats and approximation methods",
-   "byline": "الفيديو الخامس · المحاضرة 5: الأعداد العشرية العائمة وطرق التقريب",
-   "url": "/book/mit-6100l/lecture-05/index/",
-   "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
-   "narration": "في المحاضرة التالية ننتقل إلى الأعداد العشرية العائمة وطرق التقريب.",
-   "reveal_at": "auto",
-   "duration": 14,
-   "title_px": 60
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "mit-6100l-l04e-p01",
+      "kicker": "التمرين",
+      "kicker_en": "The exercise",
+      "title": "جذر تكعيبي بالتجريب",
+      "title_en": "A cube root by trial",
+      "items": [
+        "لديك عدد صحيح موجب اسمه N",
+        "اطبع جذره التكعيبي إن كان مكعّبًا كاملًا",
+        "وإلا فاطبع error"
+      ],
+      "narration": "لديك عدد صحيح موجب اسمه N، والمطلوب أن تجد جذره التكعيبي: إن كان مكعّبًا كاملًا فاطبع الجذر، وإن لم يكن فاطبع error. والتلميح في التمرين أن تستخدم حلقة تزيد عدّادًا، وأنت تقرّر متى يتوقف العدّاد.",
+      "duration": 21.9,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "mit-6100l-l04e-p02",
+      "kicker": "الطريق",
+      "kicker_en": "The way",
+      "title": "عدّاد يتوقف عند التجاوز",
+      "title_en": "Stop past the target",
+      "items": [
+        "ابدأ من واحد",
+        "وزد ما دام المكعّب أصغر من N",
+        "ثم اسأل: هل تساوى؟"
+      ],
+      "narration": "الطريق أن تبدأ بعدّاد قيمته واحد، وتزيده ما دام مكعّبه أصغر من N. فتتوقف حين يبلغ المكعّب N أو يتجاوزه. وبعد التوقف سؤال واحد: هل المكعّب يساوي N تمامًا؟ إن كان الجواب نعم فالجذر هو العدّاد، وإن كان لا فليس هناك جذر صحيح.",
+      "duration": 26.9,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "mit-6100l-l04e-p03",
+      "kicker": "الحل",
+      "kicker_en": "The solution",
+      "title": "الحل الرسمي",
+      "title_en": "The official solution",
+      "items": [
+        "حلقة تزيد العدّاد",
+        "وشرط بعدها يفصل الحالتين"
+      ],
+      "narration": "الحل الرسمي يفعل ذلك بالحرف: يبدأ من واحد، ويزيد ما دام مكعّبه أصغر من N، ثم يسأل بعد الحلقة هل المكعّب يساوي N، فيطبع العدّاد أو يطبع error. ولاحظ أن الحلقة قد تنتهي والعدّاد أكبر من الجذر، وهذا هو معنى التجاوز الذي نتحدث عنه.",
+      "duration": 27.5,
+      "reveal_at": "auto",
+      "code": "i = 1\nwhile i**3 < N:\n    i += 1\nif i**3 == N:\n    print(i)\nelse:\n    print('error')",
+      "code_caption": "الحل الرسمي"
+    },
+    {
+      "template": "section",
+      "id": "mit-6100l-l04e-p04",
+      "kicker": "لماذا",
+      "kicker_en": "What it drills",
+      "title": "الفرق بين التوقف والتساوي",
+      "title_en": "Stop versus equal",
+      "items": [
+        "الحلقة تتوقف عند التجاوز",
+        "والتساوي سؤال آخر",
+        "والخلط بينهما خطأ شائع"
+      ],
+      "narration": "التمرين يعلّمك الفرق بين أن تتوقف الحلقة وأن تصل إلى الهدف: الحلقة تتوقف عند التجاوز، وأما التساوي فهو سؤال آخر تسأله بعدها. والخلط بين الأمرين هو أصل كثير من الأخطاء في البحث بالتجريب، ويظهر عند الأعداد التي ليست مكعّبات كاملة.",
+      "duration": 25.0,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "mit-6100l-l04e-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المحاضرة 5: الأعداد العشرية العائمة وطرق التقريب",
+      "title_en": "Lecture 5: Floats and approximation methods",
+      "byline": "الفيديو الخامس · المحاضرة 5: الأعداد العشرية العائمة وطرق التقريب",
+      "url": "/book/mit-6100l/lecture-05/index/",
+      "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
+      "narration": "في المحاضرة التالية ننتقل إلى الأعداد العشرية العائمة وطرق التقريب.",
+      "reveal_at": "auto",
+      "duration": 14,
+      "title_px": 60
+    }
+  ]
 }

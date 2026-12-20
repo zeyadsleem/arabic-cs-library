@@ -1,107 +1,107 @@
 {
- "id": "mit-6100l/lecture-01-exercises",
- "book": "mit-6100l",
- "title": "Finger exercises, lecture 1 (المحاضرة 1: التمرين القصير والحل والشيفرة الأصلية)",
- "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
- "head_right": "Lecture 1 of 26 (المحاضرة 1 من 26)",
- "voice": {
-  "name": "Achird",
-  "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/mit-6100l/lecture-01--exercises.md",
-  "narration_source": "Written from that page's own Arabic text; the solution block is the page's own official solution, unmodified"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "mit-6100l-l01e-p01",
-   "kicker": "التمرين",
-   "kicker_en": "The exercise",
-   "title": "اجمع ثلاثة متغيّرات",
-   "title_en": "Combine three variables",
-   "items": [
-    "لديك ثلاثة متغيّرات معرّفة: a و b و c",
-    "أنشئ متغيّرًا اسمه total",
-    "يجمع a و b ثم يضرب الناتج في c"
-   ],
-   "narration": "التمرين الأول قصير: لديك ثلاثة متغيّرات معرّفة مسبقًا، a و b و c. والمطلوب أن تنشئ متغيّرًا اسمه total يجمع a و b ثم يضرب الناتج في c، ثم تطبع القيمة بسطر أخير. والمطلوب أن يكون الجمع قبل الضرب، لأن ترتيب العمليات هو كل ما في التمرين.",
-   "duration": 29.4,
-   "reveal_at": "auto"
+  "id": "mit-6100l/lecture-01-exercises",
+  "book": "mit-6100l",
+  "title": "Finger exercises, lecture 1 (المحاضرة 1: التمرين القصير والحل والشيفرة الأصلية)",
+  "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+  "head_right": "Lecture 1 of 26 (المحاضرة 1 من 26)",
+  "voice": {
+    "name": "Achird",
+    "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
   },
-  {
-   "template": "section",
-   "id": "mit-6100l-l01e-p02",
-   "kicker": "الطريق",
-   "kicker_en": "The way",
-   "title": "الأقواس تحدّد الترتيب",
-   "title_en": "Parentheses decide",
-   "items": [
-    "الضرب يسبق الجمع في لغة بايثون",
-    "فبلا أقواس يقع الضرب أولًا",
-    "والأقواس تفرض ما تريده"
-   ],
-   "narration": "في لغة بايثون يسبق الضرب الجمع، فلو كتبت a زائد b ضرب c لوقع الضرب على b وحدها قبل الجمع. والأقواس هي ما يفرض الترتيب الذي تريده: ضع الجمع بينها ليقع أولًا، ثم يُضرب الناتج في c. هذا الفرق الصغير هو ما يفصل جوابًا صحيحًا عن جواب يبدو صحيحًا.",
-   "duration": 30.6,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "mit-6100l-l01e-p03",
-   "kicker": "الحل",
-   "kicker_en": "The solution",
-   "title": "الحل الرسمي",
-   "title_en": "The official solution",
-   "items": [
-    "سطر واحد للجمع والضرب",
-    "وسطر للطباعة"
-   ],
-   "narration": "الحل الرسمي سطر واحد: total يساوي مجموع a و b بين قوسين، مضروبًا في c، ثم طباعة total. لاحظ أن اسم المتغيّر جاء كما طلبه التمرين بالحرف، وأن الطباعة بسطر مستقل، لأن التمرين طلب سطرًا أخيرًا للطباعة لا طباعة ضمنية.",
-   "duration": 25.0,
-   "reveal_at": "auto",
-   "code": "total = (a+b)*c\nprint(total)",
-   "code_caption": "الحل الرسمي"
+  "provenance": {
+    "page": "content/mit-6100l/lecture-01--exercises.md",
+    "narration_source": "Written from that page's own Arabic text; the solution block is the page's own official solution, unmodified"
   },
-  {
-   "template": "section",
-   "id": "mit-6100l-l01e-p04",
-   "kicker": "لماذا",
-   "kicker_en": "What it drills",
-   "title": "ما يدرّبه هذا التمرين",
-   "title_en": "What it drills",
-   "items": [
-    "أسبقية العمليات في التعبير",
-    "وإسناد نتيجة إلى اسم",
-    "وإخراجها بطباعة صريحة"
-   ],
-   "narration": "التمرين يدرّب ثلاثة أشياء في سطور قليلة: أسبقية العمليات في التعبير، وإسناد نتيجة إلى اسم، وإخراج النتيجة بطباعة صريحة. وهي الثلاثة التي يقوم عليها كل ما يأتي بعدها في المقرر، ولهذا يأتي التمرين الأول بهذا الصغر: ليظهر الفرق بين ما تظنه الشيفرة وما تفعله.",
-   "duration": 27.5,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "mit-6100l-l01e-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "المحاضرة 2: النصوص، والإدخال/الإخراج، والتفرّع",
-   "title_en": "Lecture 2: Strings, input/output, and branching",
-   "byline": "الفيديو الثاني · المحاضرة 2: النصوص، والإدخال/الإخراج، والتفرّع",
-   "url": "/book/mit-6100l/lecture-02/index/",
-   "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
-   "narration": "في المحاضرة التالية ننتقل إلى النصوص والإدخال والإخراج والتفرّع.",
-   "reveal_at": "auto",
-   "duration": 14,
-   "title_px": 68
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "mit-6100l-l01e-p01",
+      "kicker": "التمرين",
+      "kicker_en": "The exercise",
+      "title": "اجمع ثلاثة متغيّرات",
+      "title_en": "Combine three variables",
+      "items": [
+        "لديك ثلاثة متغيّرات معرّفة: a و b و c",
+        "أنشئ متغيّرًا اسمه total",
+        "يجمع a و b ثم يضرب الناتج في c"
+      ],
+      "narration": "التمرين الأول قصير: لديك ثلاثة متغيّرات معرّفة مسبقًا، a و b و c. والمطلوب أن تنشئ متغيّرًا اسمه total يجمع a و b ثم يضرب الناتج في c، ثم تطبع القيمة بسطر أخير. والمطلوب أن يكون الجمع قبل الضرب، لأن ترتيب العمليات هو كل ما في التمرين.",
+      "duration": 29.4,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "mit-6100l-l01e-p02",
+      "kicker": "الطريق",
+      "kicker_en": "The way",
+      "title": "الأقواس تحدّد الترتيب",
+      "title_en": "Parentheses decide",
+      "items": [
+        "الضرب يسبق الجمع في لغة بايثون",
+        "فبلا أقواس يقع الضرب أولًا",
+        "والأقواس تفرض ما تريده"
+      ],
+      "narration": "في لغة بايثون يسبق الضرب الجمع، فلو كتبت a زائد b ضرب c لوقع الضرب على b وحدها قبل الجمع. والأقواس هي ما يفرض الترتيب الذي تريده: ضع الجمع بينها ليقع أولًا، ثم يُضرب الناتج في c. هذا الفرق الصغير هو ما يفصل جوابًا صحيحًا عن جواب يبدو صحيحًا.",
+      "duration": 30.6,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "mit-6100l-l01e-p03",
+      "kicker": "الحل",
+      "kicker_en": "The solution",
+      "title": "الحل الرسمي",
+      "title_en": "The official solution",
+      "items": [
+        "سطر واحد للجمع والضرب",
+        "وسطر للطباعة"
+      ],
+      "narration": "الحل الرسمي سطر واحد: total يساوي مجموع a و b بين قوسين، مضروبًا في c، ثم طباعة total. لاحظ أن اسم المتغيّر جاء كما طلبه التمرين بالحرف، وأن الطباعة بسطر مستقل، لأن التمرين طلب سطرًا أخيرًا للطباعة لا طباعة ضمنية.",
+      "duration": 25.0,
+      "reveal_at": "auto",
+      "code": "total = (a+b)*c\nprint(total)",
+      "code_caption": "الحل الرسمي"
+    },
+    {
+      "template": "section",
+      "id": "mit-6100l-l01e-p04",
+      "kicker": "لماذا",
+      "kicker_en": "What it drills",
+      "title": "ما يدرّبه هذا التمرين",
+      "title_en": "What it drills",
+      "items": [
+        "أسبقية العمليات في التعبير",
+        "وإسناد نتيجة إلى اسم",
+        "وإخراجها بطباعة صريحة"
+      ],
+      "narration": "التمرين يدرّب ثلاثة أشياء في سطور قليلة: أسبقية العمليات في التعبير، وإسناد نتيجة إلى اسم، وإخراج النتيجة بطباعة صريحة. وهي الثلاثة التي يقوم عليها كل ما يأتي بعدها في المقرر، ولهذا يأتي التمرين الأول بهذا الصغر: ليظهر الفرق بين ما تظنه الشيفرة وما تفعله.",
+      "duration": 27.5,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "mit-6100l-l01e-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المحاضرة 2: النصوص، والإدخال/الإخراج، والتفرّع",
+      "title_en": "Lecture 2: Strings, input/output, and branching",
+      "byline": "الفيديو الثاني · المحاضرة 2: النصوص، والإدخال/الإخراج، والتفرّع",
+      "url": "/book/mit-6100l/lecture-02/index/",
+      "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
+      "narration": "في المحاضرة التالية ننتقل إلى النصوص والإدخال والإخراج والتفرّع.",
+      "reveal_at": "auto",
+      "duration": 14,
+      "title_px": 68
+    }
+  ]
 }

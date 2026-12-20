@@ -1,108 +1,108 @@
 {
- "id": "mit-6100l/lecture-15-exercises",
- "book": "mit-6100l",
- "title": "Finger Exercises Lecture 15 (التمرين القصير للمحاضرة 15)",
- "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
- "head_right": "Lecture 15 of 26 (المحاضرة 15 من 26)",
- "voice": {
-  "name": "Achird",
-  "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/mit-6100l/lecture-15--exercises.md",
-  "narration_source": "Written from that page's own Arabic text; the solution block is the page's own official solution, unmodified"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "mit-6100l-l15e-p01",
-   "kicker": "التمرين",
-   "kicker_en": "The exercise",
-   "title": "ارفع إلى قوة بالاستدعاء الذاتي",
-   "title_en": "Power by recursion",
-   "items": [
-    "أساس وأسّ صحيح غير سالب",
-    "أرجع الأساس مرفوعًا إلى الأسّ",
-    "بالاستدعاء الذاتي وحده"
-   ],
-   "narration": "التمرين يطلب دالة تأخذ أساسًا وأسًّا صحيحًا غير سالب، وتُرجع الأساس مرفوعًا إلى ذلك الأسّ، بالاستدعاء الذاتي لا بحلقة. والتلميح في الصفحة يحدّد الحالة الأساسية: حين يكون الأسّ صفرًا، والقاعدة أن ترجع الأساس مضروبًا في الأساس مرفوعًا إلى الأسّ ناقص واحد.",
-   "duration": 25.6,
-   "reveal_at": "auto"
+  "id": "mit-6100l/lecture-15-exercises",
+  "book": "mit-6100l",
+  "title": "Finger Exercises Lecture 15 (التمرين القصير للمحاضرة 15)",
+  "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+  "head_right": "Lecture 15 of 26 (المحاضرة 15 من 26)",
+  "voice": {
+    "name": "Achird",
+    "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
   },
-  {
-   "template": "section",
-   "id": "mit-6100l-l15e-p02",
-   "kicker": "الطريق",
-   "kicker_en": "The way",
-   "title": "حالة أساسية وحالة تعاود",
-   "title_en": "Base and recursive case",
-   "items": [
-    "إن كان الأسّ صفرًا فالجواب واحد",
-    "وإلا فالأساس ضرب النداء التالي",
-    "بأسّ أصغر بواحد"
-   ],
-   "narration": "كل دالة تعاودية تحتاج شيئين: حالة أساسية تتوقف عندها بلا نداء جديد، وحالة تعاودية تقترب من الحالة الأساسية في كل مرة. وهنا الحالة الأساسية أسّ يساوي صفرًا، وجوابها واحد دائمًا، والحالة التعاودية تضرب الأساس في نداء بالأسّ ناقص واحد، فيقترب الأسّ من الصفر بكل نداء.",
-   "duration": 28.1,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "mit-6100l-l15e-p03",
-   "kicker": "الحل",
-   "kicker_en": "The solution",
-   "title": "الحل الرسمي",
-   "title_en": "The official solution",
-   "items": [
-    "شرط واحد في البداية",
-    "وسطر إرجاع يحمل النداء",
-    "ولا حلقة في الدالة"
-   ],
-   "narration": "الحل الرسمي سطران: شرط يُرجع واحدًا إن كان الأسّ أصغر من واحد أو يساويه، ثم سطر إرجاع يضرب الأساس في نداء الدالة نفسها بالأسّ ناقص واحد. ولا حلقة فيه أصلًا، لأن التكرار هنا يقع في سلسلة النداءات لا في جسم الدالة.",
-   "duration": 25.6,
-   "reveal_at": "auto",
-   "code": "def recur_power(base, exp):\n    if exp <= 0:\n        return 1\n    return base * recur_power(base, exp - 1)",
-   "code_caption": "الحل الرسمي"
+  "provenance": {
+    "page": "content/mit-6100l/lecture-15--exercises.md",
+    "narration_source": "Written from that page's own Arabic text; the solution block is the page's own official solution, unmodified"
   },
-  {
-   "template": "section",
-   "id": "mit-6100l-l15e-p04",
-   "kicker": "لماذا",
-   "kicker_en": "What it drills",
-   "title": "الاقتراب من الحالة الأساسية",
-   "title_en": "Approaching the base",
-   "items": [
-    "كل نداء يجب أن يقترب من النهاية",
-    "وإلا دارت الدالة بلا توقف",
-    "والتصحيح هنا سطر واحد"
-   ],
-   "narration": "التمرين يعلّمك الشرط الذي يجعل التعاود ينتهي: كل نداء يجب أن يقرّبك من الحالة الأساسية، وإلا دارت الدالة إلى أن ينفد ما في المكدّس. ولو كتبت الأسّ زائد واحد بدل ناقص واحد لبقيت الشيفرة صحيحة في القراءة وانهارت عند التشغيل، ولهذا يُختبر التعاود بمثال صغير أولًا.",
-   "duration": 28.8,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "mit-6100l-l15e-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "المحاضرة 16: الاستدعاء الذاتي على غير الأعداد",
-   "title_en": "Lecture 16: Recursion on Non-Numerics",
-   "byline": "الفيديو السادس عشر · المحاضرة 16: الاستدعاء الذاتي على غير الأعداد",
-   "url": "/book/mit-6100l/lecture-16/index/",
-   "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
-   "narration": "في المحاضرة التالية ننتقل إلى الاستدعاء الذاتي على غير الأعداد.",
-   "reveal_at": "auto",
-   "duration": 14,
-   "title_px": 68
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "mit-6100l-l15e-p01",
+      "kicker": "التمرين",
+      "kicker_en": "The exercise",
+      "title": "ارفع إلى قوة بالاستدعاء الذاتي",
+      "title_en": "Power by recursion",
+      "items": [
+        "أساس وأسّ صحيح غير سالب",
+        "أرجع الأساس مرفوعًا إلى الأسّ",
+        "بالاستدعاء الذاتي وحده"
+      ],
+      "narration": "التمرين يطلب دالة تأخذ أساسًا وأسًّا صحيحًا غير سالب، وتُرجع الأساس مرفوعًا إلى ذلك الأسّ، بالاستدعاء الذاتي لا بحلقة. والتلميح في الصفحة يحدّد الحالة الأساسية: حين يكون الأسّ صفرًا، والقاعدة أن ترجع الأساس مضروبًا في الأساس مرفوعًا إلى الأسّ ناقص واحد.",
+      "duration": 25.6,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "mit-6100l-l15e-p02",
+      "kicker": "الطريق",
+      "kicker_en": "The way",
+      "title": "حالة أساسية وحالة تعاود",
+      "title_en": "Base and recursive case",
+      "items": [
+        "إن كان الأسّ صفرًا فالجواب واحد",
+        "وإلا فالأساس ضرب النداء التالي",
+        "بأسّ أصغر بواحد"
+      ],
+      "narration": "كل دالة تعاودية تحتاج شيئين: حالة أساسية تتوقف عندها بلا نداء جديد، وحالة تعاودية تقترب من الحالة الأساسية في كل مرة. وهنا الحالة الأساسية أسّ يساوي صفرًا، وجوابها واحد دائمًا، والحالة التعاودية تضرب الأساس في نداء بالأسّ ناقص واحد، فيقترب الأسّ من الصفر بكل نداء.",
+      "duration": 28.1,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "mit-6100l-l15e-p03",
+      "kicker": "الحل",
+      "kicker_en": "The solution",
+      "title": "الحل الرسمي",
+      "title_en": "The official solution",
+      "items": [
+        "شرط واحد في البداية",
+        "وسطر إرجاع يحمل النداء",
+        "ولا حلقة في الدالة"
+      ],
+      "narration": "الحل الرسمي سطران: شرط يُرجع واحدًا إن كان الأسّ أصغر من واحد أو يساويه، ثم سطر إرجاع يضرب الأساس في نداء الدالة نفسها بالأسّ ناقص واحد. ولا حلقة فيه أصلًا، لأن التكرار هنا يقع في سلسلة النداءات لا في جسم الدالة.",
+      "duration": 25.6,
+      "reveal_at": "auto",
+      "code": "def recur_power(base, exp):\n    if exp <= 0:\n        return 1\n    return base * recur_power(base, exp - 1)",
+      "code_caption": "الحل الرسمي"
+    },
+    {
+      "template": "section",
+      "id": "mit-6100l-l15e-p04",
+      "kicker": "لماذا",
+      "kicker_en": "What it drills",
+      "title": "الاقتراب من الحالة الأساسية",
+      "title_en": "Approaching the base",
+      "items": [
+        "كل نداء يجب أن يقترب من النهاية",
+        "وإلا دارت الدالة بلا توقف",
+        "والتصحيح هنا سطر واحد"
+      ],
+      "narration": "التمرين يعلّمك الشرط الذي يجعل التعاود ينتهي: كل نداء يجب أن يقرّبك من الحالة الأساسية، وإلا دارت الدالة إلى أن ينفد ما في المكدّس. ولو كتبت الأسّ زائد واحد بدل ناقص واحد لبقيت الشيفرة صحيحة في القراءة وانهارت عند التشغيل، ولهذا يُختبر التعاود بمثال صغير أولًا.",
+      "duration": 28.8,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "mit-6100l-l15e-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المحاضرة 16: الاستدعاء الذاتي على غير الأعداد",
+      "title_en": "Lecture 16: Recursion on Non-Numerics",
+      "byline": "الفيديو السادس عشر · المحاضرة 16: الاستدعاء الذاتي على غير الأعداد",
+      "url": "/book/mit-6100l/lecture-16/index/",
+      "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
+      "narration": "في المحاضرة التالية ننتقل إلى الاستدعاء الذاتي على غير الأعداد.",
+      "reveal_at": "auto",
+      "duration": 14,
+      "title_px": 68
+    }
+  ]
 }

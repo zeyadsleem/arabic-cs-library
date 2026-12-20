@@ -1,106 +1,106 @@
 {
- "id": "mit-6100l/problem-sets-ps2",
- "book": "mit-6100l",
- "title": "Problem Set 2: Hangman (مجموعة المسائل 2 — لعبة تخمين الكلمة)",
- "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
- "head_right": "Problem sets (مجموعات المسائل)",
- "voice": {
-  "name": "Achird",
-  "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/mit-6100l/problem-sets--ps2.md",
-  "narration_source": "Written from that page's own Arabic text; the solution block is the page's own official solution, unmodified"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "mit-6100l-ps2-p01",
-   "kicker": "ما تدرّبه",
-   "kicker_en": "What it teaches",
-   "title": "دوال وحلقات في لعبة",
-   "title_en": "Functions in a game",
-   "items": [
-    "كتابة الدوال واستدعاؤها",
-    "وتكرار عملية حتى يتحقق شرط",
-    "في لعبة تخمين كلمة"
-   ],
-   "narration": "هذه المجموعة تدرّبك على كتابة الدوال واستدعائها، وعلى استخدام الحلقات لتكرار عملية حتى يتحقق شرط، في لعبة تخمين كلمة. واللعبة نفسها بسيطة، لكن ما وراءها هو أول برنامج تكتبه بأكثر من دالة، وكل دالة لها عقد واضح.",
-   "duration": 23.1,
-   "reveal_at": "auto"
+  "id": "mit-6100l/problem-sets-ps2",
+  "book": "mit-6100l",
+  "title": "Problem Set 2: Hangman (مجموعة المسائل 2 — لعبة تخمين الكلمة)",
+  "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+  "head_right": "Problem sets (مجموعات المسائل)",
+  "voice": {
+    "name": "Achird",
+    "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
   },
-  {
-   "template": "section",
-   "id": "mit-6100l-ps2-p02",
-   "kicker": "الدوال المساعدة",
-   "kicker_en": "Helper functions",
-   "title": "ثلاث دوال قبل اللعبة",
-   "title_en": "Three helpers",
-   "items": [
-    "دالة تحدد إن كان اللاعب فاز",
-    "ودالة تكشف الحروف المخمّنة",
-    "ودالة تُرجع الحروف المتاحة"
-   ],
-   "narration": "قبل حلقة اللعبة تكتب ثلاث دوال مساعدة: دالة تحدّد إن كان اللاعب قد فاز، ودالة تكشف الحروف المخمّنة في الكلمة، ودالة تُرجع الحروف التي لم تُخمَّن بعد. وتكتبها أولًا وتختبرها وحدها، لأن الحلقة الرئيسة تصير بسيطة حين تكون هذه الدوال صحيحة.",
-   "duration": 25.6,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "mit-6100l-ps2-p03",
-   "kicker": "الحلقة",
-   "kicker_en": "The loop",
-   "title": "حلقة تدور حتى ينتهي الدور",
-   "title_en": "Until it ends",
-   "items": [
-    "اطبع الحالة في كل دورة",
-    "واقرأ تخمينًا",
-    "وحدّث ثم افحص الفوز"
-   ],
-   "narration": "حلقة اللعبة تدور حتى ينتهي عدد المحاولات أو يفوز اللاعب: تطبع حالة الكلمة وعدد المحاولات والحروف المتاحة، ثم تقرأ تخمينًا من اللاعب، ثم تحدّث الحالة وتفحص الفوز. وترتيب هذه الخطوات هو ما يجعل اللعبة مفهومة للاعب، وأي خلط فيه يجعل الشاشة تكذب.",
-   "duration": 26.2,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/mit-6100l/problem-sets--ps2.md",
+    "narration_source": "Written from that page's own Arabic text; the solution block is the page's own official solution, unmodified"
   },
-  {
-   "template": "section",
-   "id": "mit-6100l-ps2-p04",
-   "kicker": "الدرس",
-   "kicker_en": "The lesson",
-   "title": "برنامج من دوال لا من سطر واحد",
-   "title_en": "Programs of functions",
-   "items": [
-    "كل دالة تعرف مهمة واحدة",
-    "وتُختبر وحدها",
-    "والحلقة تجمعها"
-   ],
-   "narration": "أهم ما تعطيه هذه المجموعة أن البرنامج يصير مجموعة دوال لكل واحدة مهمة واحدة، تُختبر وحدها ثم تُجمع في حلقة. ومن يكتب اللعبة كلها في دالة واحدة يجد أنها تعمل ثم لا يستطيع أن يعدّل فيها شيئًا، لأن كل تعديل يمسّ عشرة أسطر متشابكة.",
-   "duration": 27.5,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "mit-6100l-ps2-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "مجموعة المسائل 3 — المسافة بين المستندات",
-   "title_en": "Problem Set 3: Document Distance",
-   "byline": "القسم التالي · مجموعة المسائل 3 — المسافة بين المستندات",
-   "url": "/book/mit-6100l/problem-sets/ps3/",
-   "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
-   "narration": "في مجموعة المسائل الثالثة ننتقل إلى المسافة بين المستندات.",
-   "reveal_at": "auto",
-   "duration": 14,
-   "title_px": 68
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "mit-6100l-ps2-p01",
+      "kicker": "ما تدرّبه",
+      "kicker_en": "What it teaches",
+      "title": "دوال وحلقات في لعبة",
+      "title_en": "Functions in a game",
+      "items": [
+        "كتابة الدوال واستدعاؤها",
+        "وتكرار عملية حتى يتحقق شرط",
+        "في لعبة تخمين كلمة"
+      ],
+      "narration": "هذه المجموعة تدرّبك على كتابة الدوال واستدعائها، وعلى استخدام الحلقات لتكرار عملية حتى يتحقق شرط، في لعبة تخمين كلمة. واللعبة نفسها بسيطة، لكن ما وراءها هو أول برنامج تكتبه بأكثر من دالة، وكل دالة لها عقد واضح.",
+      "duration": 23.1,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "mit-6100l-ps2-p02",
+      "kicker": "الدوال المساعدة",
+      "kicker_en": "Helper functions",
+      "title": "ثلاث دوال قبل اللعبة",
+      "title_en": "Three helpers",
+      "items": [
+        "دالة تحدد إن كان اللاعب فاز",
+        "ودالة تكشف الحروف المخمّنة",
+        "ودالة تُرجع الحروف المتاحة"
+      ],
+      "narration": "قبل حلقة اللعبة تكتب ثلاث دوال مساعدة: دالة تحدّد إن كان اللاعب قد فاز، ودالة تكشف الحروف المخمّنة في الكلمة، ودالة تُرجع الحروف التي لم تُخمَّن بعد. وتكتبها أولًا وتختبرها وحدها، لأن الحلقة الرئيسة تصير بسيطة حين تكون هذه الدوال صحيحة.",
+      "duration": 25.6,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "mit-6100l-ps2-p03",
+      "kicker": "الحلقة",
+      "kicker_en": "The loop",
+      "title": "حلقة تدور حتى ينتهي الدور",
+      "title_en": "Until it ends",
+      "items": [
+        "اطبع الحالة في كل دورة",
+        "واقرأ تخمينًا",
+        "وحدّث ثم افحص الفوز"
+      ],
+      "narration": "حلقة اللعبة تدور حتى ينتهي عدد المحاولات أو يفوز اللاعب: تطبع حالة الكلمة وعدد المحاولات والحروف المتاحة، ثم تقرأ تخمينًا من اللاعب، ثم تحدّث الحالة وتفحص الفوز. وترتيب هذه الخطوات هو ما يجعل اللعبة مفهومة للاعب، وأي خلط فيه يجعل الشاشة تكذب.",
+      "duration": 26.2,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "mit-6100l-ps2-p04",
+      "kicker": "الدرس",
+      "kicker_en": "The lesson",
+      "title": "برنامج من دوال لا من سطر واحد",
+      "title_en": "Programs of functions",
+      "items": [
+        "كل دالة تعرف مهمة واحدة",
+        "وتُختبر وحدها",
+        "والحلقة تجمعها"
+      ],
+      "narration": "أهم ما تعطيه هذه المجموعة أن البرنامج يصير مجموعة دوال لكل واحدة مهمة واحدة، تُختبر وحدها ثم تُجمع في حلقة. ومن يكتب اللعبة كلها في دالة واحدة يجد أنها تعمل ثم لا يستطيع أن يعدّل فيها شيئًا، لأن كل تعديل يمسّ عشرة أسطر متشابكة.",
+      "duration": 27.5,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "mit-6100l-ps2-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مجموعة المسائل 3 — المسافة بين المستندات",
+      "title_en": "Problem Set 3: Document Distance",
+      "byline": "القسم التالي · مجموعة المسائل 3 — المسافة بين المستندات",
+      "url": "/book/mit-6100l/problem-sets/ps3/",
+      "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
+      "narration": "في مجموعة المسائل الثالثة ننتقل إلى المسافة بين المستندات.",
+      "reveal_at": "auto",
+      "duration": 14,
+      "title_px": 68
+    }
+  ]
 }

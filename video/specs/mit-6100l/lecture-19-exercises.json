@@ -1,108 +1,108 @@
 {
- "id": "mit-6100l/lecture-19-exercises",
- "book": "mit-6100l",
- "title": "Finger Exercises Lecture 19 (التمرين القصير للمحاضرة 19)",
- "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
- "head_right": "Lecture 19 of 26 (المحاضرة 19 من 26)",
- "voice": {
-  "name": "Achird",
-  "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/mit-6100l/lecture-19--exercises.md",
-  "narration_source": "Written from that page's own Arabic text; the solution block is the page's own official solution, unmodified"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "mit-6100l-l19e-p01",
-   "kicker": "التمرين",
-   "kicker_en": "The exercise",
-   "title": "حاوية ومكدّس يرثها",
-   "title_en": "A container and a stack",
-   "items": [
-    "صنف حاوية يحفظ قائمة",
-    "ودوال للحجم والإضافة",
-    "وصنف مكدّس يرثه"
-   ],
-   "narration": "التمرين يطلب صنف حاوية يحفظ قائمة داخله، وله دالة تُرجع الحجم وأخرى تضيف عنصرًا. ثم صنف مكدّس يرث الحاوية ويضيف دالة إزالة تُرجع آخر عنصر أُضيف، أو لا تُرجع شيئًا إن كانت الحاوية فارغة. فالمكدّس يأخذ كل ما للحاوية ويضيف سلوكه الخاص.",
-   "duration": 26.2,
-   "reveal_at": "auto"
+  "id": "mit-6100l/lecture-19-exercises",
+  "book": "mit-6100l",
+  "title": "Finger Exercises Lecture 19 (التمرين القصير للمحاضرة 19)",
+  "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+  "head_right": "Lecture 19 of 26 (المحاضرة 19 من 26)",
+  "voice": {
+    "name": "Achird",
+    "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
   },
-  {
-   "template": "section",
-   "id": "mit-6100l-l19e-p02",
-   "kicker": "الطريق",
-   "kicker_en": "The way",
-   "title": "الوراثة تعني إعادة الاستخدام",
-   "title_en": "Reuse by inheritance",
-   "items": [
-    "الحاوية تعرف القائمة والحجم والإضافة",
-    "والمكدّس يرثها بلا إعادة كتابة",
-    "ويضيف الإزالة وحدها"
-   ],
-   "narration": "الطريق أن تكتب الحاوية مرة: قائمة تبدأ فارغة، ودالة حجم تُرجع طولها، ودالة إضافة تُضيف إليها. ثم تكتب المكدّس صنفًا يرث الحاوية، فلا تعيد كتابة الحجم ولا الإضافة، بل تضيف دالة إزالة وحدها. وهذه هي الفائدة الأولى من الوراثة: سلوك مشترك مكتوب مرة.",
-   "duration": 26.9,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "mit-6100l-l19e-p03",
-   "kicker": "الحل",
-   "kicker_en": "The solution",
-   "title": "الحل الرسمي",
-   "title_en": "The official solution",
-   "items": [
-    "دالة الإزالة تفحص الحجم أولًا",
-    "وتُرجع آخر عنصر",
-    "أو لا تُرجع شيئًا"
-   ],
-   "narration": "الحل الرسمي: الحاوية كما وُصفت، والمكدّس يرثها ويزيد دالة إزالة. وتلك الدالة تفحص الحجم أولًا، فإن كان أكبر من صفر أرجعت آخر عنصر وأزالته، وإلا أرجعت لا شيء. والفحص ضروري لأن الإزالة من حاوية فارغة خطأ في بايثون لا نتيجة فارغة.",
-   "duration": 25.6,
-   "reveal_at": "auto",
-   "code": "class Container(object):\n    def __init__(self):\n        self.myList = []\n\n    def size(self):\n        return len(self.myList)\n\n    def add(self, elem):\n        self.myList.append(elem)\n\nclass Stack(Container):\n    def remove(self):\n        if self.size() > 0:\n            return self.myList.pop()\n        return None",
-   "code_caption": "الحل الرسمي"
+  "provenance": {
+    "page": "content/mit-6100l/lecture-19--exercises.md",
+    "narration_source": "Written from that page's own Arabic text; the solution block is the page's own official solution, unmodified"
   },
-  {
-   "template": "section",
-   "id": "mit-6100l-l19e-p04",
-   "kicker": "لماذا",
-   "kicker_en": "What it drills",
-   "title": "السلوك المشترك في الأب",
-   "title_en": "Shared behaviour",
-   "items": [
-    "المشترك يصعد إلى الأب",
-    "والمختلف يبقى في الابن",
-    "فلا تُنسخ الشيفرة"
-   ],
-   "narration": "التمرين يعلّمك قاعدة تقسيم العمل بين الأب والابن: ما تشترك فيه الأصناف يصعد إلى الأب، وما يختلف يبقى في الابن. ولو كتبت الحجم والإضافة في المكدّس أيضًا لكان لديك نسختان تختلفان عند أول تعديل. والوراثة تجعل التعديل في مكان واحد.",
-   "duration": 25.0,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "mit-6100l-l19e-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "المحاضرة 20: مثال البرمجة كائنية التوجه: متتبّع اللياقة",
-   "title_en": "Lecture 20: Fitness Tracker Object-Oriented Programming Example",
-   "byline": "الفيديو العشرون · المحاضرة 20: مثال البرمجة كائنية التوجه: متتبّع اللياقة",
-   "url": "/book/mit-6100l/lecture-20/index/",
-   "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
-   "narration": "في المحاضرة التالية ننتقل إلى مثال متتبّع اللياقة.",
-   "reveal_at": "auto",
-   "duration": 14,
-   "title_px": 60
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "mit-6100l-l19e-p01",
+      "kicker": "التمرين",
+      "kicker_en": "The exercise",
+      "title": "حاوية ومكدّس يرثها",
+      "title_en": "A container and a stack",
+      "items": [
+        "صنف حاوية يحفظ قائمة",
+        "ودوال للحجم والإضافة",
+        "وصنف مكدّس يرثه"
+      ],
+      "narration": "التمرين يطلب صنف حاوية يحفظ قائمة داخله، وله دالة تُرجع الحجم وأخرى تضيف عنصرًا. ثم صنف مكدّس يرث الحاوية ويضيف دالة إزالة تُرجع آخر عنصر أُضيف، أو لا تُرجع شيئًا إن كانت الحاوية فارغة. فالمكدّس يأخذ كل ما للحاوية ويضيف سلوكه الخاص.",
+      "duration": 26.2,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "mit-6100l-l19e-p02",
+      "kicker": "الطريق",
+      "kicker_en": "The way",
+      "title": "الوراثة تعني إعادة الاستخدام",
+      "title_en": "Reuse by inheritance",
+      "items": [
+        "الحاوية تعرف القائمة والحجم والإضافة",
+        "والمكدّس يرثها بلا إعادة كتابة",
+        "ويضيف الإزالة وحدها"
+      ],
+      "narration": "الطريق أن تكتب الحاوية مرة: قائمة تبدأ فارغة، ودالة حجم تُرجع طولها، ودالة إضافة تُضيف إليها. ثم تكتب المكدّس صنفًا يرث الحاوية، فلا تعيد كتابة الحجم ولا الإضافة، بل تضيف دالة إزالة وحدها. وهذه هي الفائدة الأولى من الوراثة: سلوك مشترك مكتوب مرة.",
+      "duration": 26.9,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "mit-6100l-l19e-p03",
+      "kicker": "الحل",
+      "kicker_en": "The solution",
+      "title": "الحل الرسمي",
+      "title_en": "The official solution",
+      "items": [
+        "دالة الإزالة تفحص الحجم أولًا",
+        "وتُرجع آخر عنصر",
+        "أو لا تُرجع شيئًا"
+      ],
+      "narration": "الحل الرسمي: الحاوية كما وُصفت، والمكدّس يرثها ويزيد دالة إزالة. وتلك الدالة تفحص الحجم أولًا، فإن كان أكبر من صفر أرجعت آخر عنصر وأزالته، وإلا أرجعت لا شيء. والفحص ضروري لأن الإزالة من حاوية فارغة خطأ في بايثون لا نتيجة فارغة.",
+      "duration": 25.6,
+      "reveal_at": "auto",
+      "code": "class Container(object):\n    def __init__(self):\n        self.myList = []\n\n    def size(self):\n        return len(self.myList)\n\n    def add(self, elem):\n        self.myList.append(elem)\n\nclass Stack(Container):\n    def remove(self):\n        if self.size() > 0:\n            return self.myList.pop()\n        return None",
+      "code_caption": "الحل الرسمي"
+    },
+    {
+      "template": "section",
+      "id": "mit-6100l-l19e-p04",
+      "kicker": "لماذا",
+      "kicker_en": "What it drills",
+      "title": "السلوك المشترك في الأب",
+      "title_en": "Shared behaviour",
+      "items": [
+        "المشترك يصعد إلى الأب",
+        "والمختلف يبقى في الابن",
+        "فلا تُنسخ الشيفرة"
+      ],
+      "narration": "التمرين يعلّمك قاعدة تقسيم العمل بين الأب والابن: ما تشترك فيه الأصناف يصعد إلى الأب، وما يختلف يبقى في الابن. ولو كتبت الحجم والإضافة في المكدّس أيضًا لكان لديك نسختان تختلفان عند أول تعديل. والوراثة تجعل التعديل في مكان واحد.",
+      "duration": 25.0,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "mit-6100l-l19e-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المحاضرة 20: مثال البرمجة كائنية التوجه: متتبّع اللياقة",
+      "title_en": "Lecture 20: Fitness Tracker Object-Oriented Programming Example",
+      "byline": "الفيديو العشرون · المحاضرة 20: مثال البرمجة كائنية التوجه: متتبّع اللياقة",
+      "url": "/book/mit-6100l/lecture-20/index/",
+      "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
+      "narration": "في المحاضرة التالية ننتقل إلى مثال متتبّع اللياقة.",
+      "reveal_at": "auto",
+      "duration": 14,
+      "title_px": 60
+    }
+  ]
 }

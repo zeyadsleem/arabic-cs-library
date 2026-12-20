@@ -1,108 +1,108 @@
 {
- "id": "mit-6100l/lecture-10-exercises",
- "book": "mit-6100l",
- "title": "Finger Exercises, Lists and Mutability (المحاضرة 10: تمرين الإصبع وحلّه الرسمي — هل كلّ الدوال تُعيد True؟)",
- "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
- "head_right": "Lecture 10 of 26 (المحاضرة 10 من 26)",
- "voice": {
-  "name": "Achird",
-  "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/mit-6100l/lecture-10--exercises.md",
-  "narration_source": "Written from that page's own Arabic text; the solution block is the page's own official solution, unmodified"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "mit-6100l-l10e-p01",
-   "kicker": "التمرين",
-   "kicker_en": "The exercise",
-   "title": "هل تُرجع كل الدوال صحيحًا",
-   "title_en": "All functions true",
-   "items": [
-    "عدد صحيح وقائمة دوال",
-    "كل دالة تأخذ العدد وتُرجع قيمة منطقية",
-    "أرجع صحيحًا إن أرجعت كلها صحيحًا"
-   ],
-   "narration": "التمرين يطلب دالة تأخذ عددًا صحيحًا وقائمة من الدوال، وكل دالة فيها تأخذ عددًا وتُرجع قيمة منطقية. والمطلوب أن تُرجع صحيحًا إن أرجعت كل دالة في القائمة صحيحًا عند ذلك العدد، وخطأ إن أرجعت واحدة منها خطأ. فالقائمة هنا قائمة دوال لا قائمة قيم.",
-   "duration": 27.5,
-   "reveal_at": "auto"
+  "id": "mit-6100l/lecture-10-exercises",
+  "book": "mit-6100l",
+  "title": "Finger Exercises, Lists and Mutability (المحاضرة 10: تمرين الإصبع وحلّه الرسمي — هل كلّ الدوال تُعيد True؟)",
+  "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+  "head_right": "Lecture 10 of 26 (المحاضرة 10 من 26)",
+  "voice": {
+    "name": "Achird",
+    "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
   },
-  {
-   "template": "section",
-   "id": "mit-6100l-l10e-p02",
-   "kicker": "الطريق",
-   "kicker_en": "The way",
-   "title": "ابدأ صحيحًا وابحث عن المخالفة",
-   "title_en": "Look for the exception",
-   "items": [
-    "افترض النجاح في البداية",
-    "واقلب الجواب عند أول دالة تخالف",
-    "ثم اخرج من الحلقة"
-   ],
-   "narration": "الطريق أن تفترض النجاح ثم تبحث عن المخالفة: ابدأ بعَلم قيمته صحيح، وامرّ على الدوال، فإن أرجعت دالة خطأ فاجعل العَلم خطأ واخرج من الحلقة في الحال. ثم أرجع العَلم بعد الحلقة. والخروج المبكر ليس تحسينًا للأداء فقط، بل يمنع دالة لاحقة من إعادة العَلم إلى صحيح.",
-   "duration": 29.4,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "mit-6100l-l10e-p03",
-   "kicker": "الحل",
-   "kicker_en": "The solution",
-   "title": "الحل الرسمي",
-   "title_en": "The official solution",
-   "items": [
-    "عَلم يبدأ صحيحًا",
-    "واستدعاء كل دالة بالعدد",
-    "وإرجاع العَلم"
-   ],
-   "narration": "الحل الرسمي يفعل ذلك بالحرف: عَلم يبدأ صحيحًا، وحلقة على الدوال، فإن أرجعت دالة خطأ صار العَلم خطأ وخرجت الحلقة. وبعدها يُرجع العَلم. ولاحظ أن الدالة تُستدعى بالعدد نفسه في كل مرة، وأن الشرط هو نفي النتيجة لا مقارنتها بخطأ صريح، وهو أسلوب مقبول في بايثون.",
-   "duration": 28.8,
-   "reveal_at": "auto",
-   "code": "def all_true(n, Lf):\n    flag = True\n    for f in Lf:\n        if not f(n):\n            flag = False\n            break\n    return flag",
-   "code_caption": "الحل الرسمي"
+  "provenance": {
+    "page": "content/mit-6100l/lecture-10--exercises.md",
+    "narration_source": "Written from that page's own Arabic text; the solution block is the page's own official solution, unmodified"
   },
-  {
-   "template": "section",
-   "id": "mit-6100l-l10e-p04",
-   "kicker": "لماذا",
-   "kicker_en": "What it drills",
-   "title": "الدوال كقيم",
-   "title_en": "Functions as values",
-   "items": [
-    "القائمة تحمل دوال لا أعدادًا",
-    "ويمكن استدعاء عنصر منها",
-    "فالدالة قيمة تُمرَّر"
-   ],
-   "narration": "التمرين يثبّت فكرة أن الدالة قيمة: يمكن أن توضع في قائمة، وأن تُمرَّر إلى دالة أخرى، وأن تُستدعى من داخل حلقة. وهذه الفكرة هي أساس ما يسمّى الدوال ككائنات، وهي ما يجعل ممكنًا لاحقًا كتابة دوال تعمل على دوال دون أن تعرف ما تفعله بالضبط.",
-   "duration": 28.1,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "mit-6100l-l10e-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "المحاضرة 11: الأسماء المستعارة (Aliasing) والاستنساخ",
-   "title_en": "Cloning",
-   "byline": "الفيديو الحادي عشر · Cloning (المحاضرة 11",
-   "url": "/book/mit-6100l/lecture-11/index/",
-   "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
-   "narration": "في المحاضرة التالية ننتقل إلى الأسماء المستعارة والاستنساخ.",
-   "reveal_at": "auto",
-   "duration": 14,
-   "title_px": 60
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "mit-6100l-l10e-p01",
+      "kicker": "التمرين",
+      "kicker_en": "The exercise",
+      "title": "هل تُرجع كل الدوال صحيحًا",
+      "title_en": "All functions true",
+      "items": [
+        "عدد صحيح وقائمة دوال",
+        "كل دالة تأخذ العدد وتُرجع قيمة منطقية",
+        "أرجع صحيحًا إن أرجعت كلها صحيحًا"
+      ],
+      "narration": "التمرين يطلب دالة تأخذ عددًا صحيحًا وقائمة من الدوال، وكل دالة فيها تأخذ عددًا وتُرجع قيمة منطقية. والمطلوب أن تُرجع صحيحًا إن أرجعت كل دالة في القائمة صحيحًا عند ذلك العدد، وخطأ إن أرجعت واحدة منها خطأ. فالقائمة هنا قائمة دوال لا قائمة قيم.",
+      "duration": 27.5,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "mit-6100l-l10e-p02",
+      "kicker": "الطريق",
+      "kicker_en": "The way",
+      "title": "ابدأ صحيحًا وابحث عن المخالفة",
+      "title_en": "Look for the exception",
+      "items": [
+        "افترض النجاح في البداية",
+        "واقلب الجواب عند أول دالة تخالف",
+        "ثم اخرج من الحلقة"
+      ],
+      "narration": "الطريق أن تفترض النجاح ثم تبحث عن المخالفة: ابدأ بعَلم قيمته صحيح، وامرّ على الدوال، فإن أرجعت دالة خطأ فاجعل العَلم خطأ واخرج من الحلقة في الحال. ثم أرجع العَلم بعد الحلقة. والخروج المبكر ليس تحسينًا للأداء فقط، بل يمنع دالة لاحقة من إعادة العَلم إلى صحيح.",
+      "duration": 29.4,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "mit-6100l-l10e-p03",
+      "kicker": "الحل",
+      "kicker_en": "The solution",
+      "title": "الحل الرسمي",
+      "title_en": "The official solution",
+      "items": [
+        "عَلم يبدأ صحيحًا",
+        "واستدعاء كل دالة بالعدد",
+        "وإرجاع العَلم"
+      ],
+      "narration": "الحل الرسمي يفعل ذلك بالحرف: عَلم يبدأ صحيحًا، وحلقة على الدوال، فإن أرجعت دالة خطأ صار العَلم خطأ وخرجت الحلقة. وبعدها يُرجع العَلم. ولاحظ أن الدالة تُستدعى بالعدد نفسه في كل مرة، وأن الشرط هو نفي النتيجة لا مقارنتها بخطأ صريح، وهو أسلوب مقبول في بايثون.",
+      "duration": 28.8,
+      "reveal_at": "auto",
+      "code": "def all_true(n, Lf):\n    flag = True\n    for f in Lf:\n        if not f(n):\n            flag = False\n            break\n    return flag",
+      "code_caption": "الحل الرسمي"
+    },
+    {
+      "template": "section",
+      "id": "mit-6100l-l10e-p04",
+      "kicker": "لماذا",
+      "kicker_en": "What it drills",
+      "title": "الدوال كقيم",
+      "title_en": "Functions as values",
+      "items": [
+        "القائمة تحمل دوال لا أعدادًا",
+        "ويمكن استدعاء عنصر منها",
+        "فالدالة قيمة تُمرَّر"
+      ],
+      "narration": "التمرين يثبّت فكرة أن الدالة قيمة: يمكن أن توضع في قائمة، وأن تُمرَّر إلى دالة أخرى، وأن تُستدعى من داخل حلقة. وهذه الفكرة هي أساس ما يسمّى الدوال ككائنات، وهي ما يجعل ممكنًا لاحقًا كتابة دوال تعمل على دوال دون أن تعرف ما تفعله بالضبط.",
+      "duration": 28.1,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "mit-6100l-l10e-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المحاضرة 11: الأسماء المستعارة (Aliasing) والاستنساخ",
+      "title_en": "Cloning",
+      "byline": "الفيديو الحادي عشر · Cloning (المحاضرة 11",
+      "url": "/book/mit-6100l/lecture-11/index/",
+      "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
+      "narration": "في المحاضرة التالية ننتقل إلى الأسماء المستعارة والاستنساخ.",
+      "reveal_at": "auto",
+      "duration": 14,
+      "title_px": 60
+    }
+  ]
 }

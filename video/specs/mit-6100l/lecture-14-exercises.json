@@ -1,107 +1,107 @@
 {
- "id": "mit-6100l/lecture-14-exercises",
- "book": "mit-6100l",
- "title": "Finger Exercises, dictionaries (المحاضرة 14: تمارين الأصابع وحلولها — القواميس)",
- "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
- "head_right": "Lecture 14 of 26 (المحاضرة 14 من 26)",
- "voice": {
-  "name": "Achird",
-  "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/mit-6100l/lecture-14--exercises.md",
-  "narration_source": "Written from that page's own Arabic text; the solution block is the page's own official solution, unmodified"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "mit-6100l-l14e-p01",
-   "kicker": "التمرين",
-   "kicker_en": "The exercise",
-   "title": "مفاتيح تحمل قيمة معيّنة",
-   "title_en": "Keys with a value",
-   "items": [
-    "قاموس وقيمة هدف",
-    "أرجع مفاتيح القاموس التي قيمتها الهدف",
-    "مرتّبة"
-   ],
-   "narration": "التمرين يطلب دالة تأخذ قاموسًا وقيمة هدف، وتُرجع قائمة مرتّبة بمفاتيح القاموس التي تساوي قيمتها تلك القيمة. وإن لم يحتو القاموس على القيمة الهدف أرجعت قائمة فارغة. فالمطلوب مفتاح لا قيمة، والقائمة مرتّبة لا بترتيب ظهورها.",
-   "duration": 22.5,
-   "reveal_at": "auto"
+  "id": "mit-6100l/lecture-14-exercises",
+  "book": "mit-6100l",
+  "title": "Finger Exercises, dictionaries (المحاضرة 14: تمارين الأصابع وحلولها — القواميس)",
+  "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+  "head_right": "Lecture 14 of 26 (المحاضرة 14 من 26)",
+  "voice": {
+    "name": "Achird",
+    "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
   },
-  {
-   "template": "section",
-   "id": "mit-6100l-l14e-p02",
-   "kicker": "الطريق",
-   "kicker_en": "The way",
-   "title": "مرّ على المفاتيح",
-   "title_en": "Walk the keys",
-   "items": [
-    "قائمة فارغة للنتيجة",
-    "ولكل مفتاح قارن قيمته بالهدف",
-    "ثم رتّب قبل الإرجاع"
-   ],
-   "narration": "الطريق أن تبدأ بقائمة فارغة، وتمرّ على مفاتيح القاموس، وتقارن قيمة كل مفتاح بالهدف، فإن تساوت أضفت المفتاح إلى القائمة. وبعد الحلقة ترتّب القائمة قبل الإرجاع. والترتيب بعد الجمع لا أثناءه، لأن إضافات القاموس لا تأتي مرتّبة.",
-   "duration": 23.1,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "mit-6100l-l14e-p03",
-   "kicker": "الحل",
-   "kicker_en": "The solution",
-   "title": "الحل الرسمي",
-   "title_en": "The official solution",
-   "items": [
-    "حلقة على المفاتيح",
-    "وشرط على القيمة",
-    "وترتيب في النهاية"
-   ],
-   "narration": "الحل الرسمي يمرّ على مفاتيح القاموس، ويضيف المفتاح إلى قائمة النتيجة إن كانت قيمته تساوي الهدف، ثم يرتّب القائمة ويُرجعها. ولاحظ أنه لا يمرّ على الأزواج كلها، بل على المفاتيح ويستخرج القيمة بكل مفتاح، وهذا هو الأسلوب المعتاد في القواميس.",
-   "duration": 25.0,
-   "reveal_at": "auto",
-   "code": "def keys_with_value(aDict, target):\n    target_keys = []\n    for i in aDict.keys():\n        if aDict[i] == target:\n            target_keys.append(i)\n    target_keys.sort()\n    return target_keys",
-   "code_caption": "الحل الرسمي"
+  "provenance": {
+    "page": "content/mit-6100l/lecture-14--exercises.md",
+    "narration_source": "Written from that page's own Arabic text; the solution block is the page's own official solution, unmodified"
   },
-  {
-   "template": "section",
-   "id": "mit-6100l-l14e-p04",
-   "kicker": "لماذا",
-   "kicker_en": "What it drills",
-   "title": "المفتاح باب القيمة",
-   "title_en": "The key opens the value",
-   "items": [
-    "القاموس يُقرأ بالمفتاح",
-    "والقيمة تُستخرج لا تُبحث",
-    "والنتيجة تحتاج ترتيبًا صريحًا"
-   ],
-   "narration": "التمرين يثبّت أن القاموس يُقرأ بالمفتاح: تمرّ على المفاتيح وتستخرج القيمة، بدل أن تبحث في القيم عن موضع. وهذا هو ما يجعل القراءة سريعة في القواميس. وأما الترتيب فليس من طبيعة القاموس، ولهذا تحتاج القائمة الناتجة ترتيبًا صريحًا قبل أن تُرجع.",
-   "duration": 25.6,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "mit-6100l-l14e-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "المحاضرة 15: الاستدعاء الذاتي",
-   "title_en": "Lecture 15: Recursion",
-   "byline": "الفيديو الخامس عشر · المحاضرة 15: الاستدعاء الذاتي",
-   "url": "/book/mit-6100l/lecture-15/index/",
-   "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
-   "narration": "في المحاضرة التالية ننتقل إلى الاستدعاء الذاتي.",
-   "reveal_at": "auto",
-   "duration": 14
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "mit-6100l-l14e-p01",
+      "kicker": "التمرين",
+      "kicker_en": "The exercise",
+      "title": "مفاتيح تحمل قيمة معيّنة",
+      "title_en": "Keys with a value",
+      "items": [
+        "قاموس وقيمة هدف",
+        "أرجع مفاتيح القاموس التي قيمتها الهدف",
+        "مرتّبة"
+      ],
+      "narration": "التمرين يطلب دالة تأخذ قاموسًا وقيمة هدف، وتُرجع قائمة مرتّبة بمفاتيح القاموس التي تساوي قيمتها تلك القيمة. وإن لم يحتو القاموس على القيمة الهدف أرجعت قائمة فارغة. فالمطلوب مفتاح لا قيمة، والقائمة مرتّبة لا بترتيب ظهورها.",
+      "duration": 22.5,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "mit-6100l-l14e-p02",
+      "kicker": "الطريق",
+      "kicker_en": "The way",
+      "title": "مرّ على المفاتيح",
+      "title_en": "Walk the keys",
+      "items": [
+        "قائمة فارغة للنتيجة",
+        "ولكل مفتاح قارن قيمته بالهدف",
+        "ثم رتّب قبل الإرجاع"
+      ],
+      "narration": "الطريق أن تبدأ بقائمة فارغة، وتمرّ على مفاتيح القاموس، وتقارن قيمة كل مفتاح بالهدف، فإن تساوت أضفت المفتاح إلى القائمة. وبعد الحلقة ترتّب القائمة قبل الإرجاع. والترتيب بعد الجمع لا أثناءه، لأن إضافات القاموس لا تأتي مرتّبة.",
+      "duration": 23.1,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "mit-6100l-l14e-p03",
+      "kicker": "الحل",
+      "kicker_en": "The solution",
+      "title": "الحل الرسمي",
+      "title_en": "The official solution",
+      "items": [
+        "حلقة على المفاتيح",
+        "وشرط على القيمة",
+        "وترتيب في النهاية"
+      ],
+      "narration": "الحل الرسمي يمرّ على مفاتيح القاموس، ويضيف المفتاح إلى قائمة النتيجة إن كانت قيمته تساوي الهدف، ثم يرتّب القائمة ويُرجعها. ولاحظ أنه لا يمرّ على الأزواج كلها، بل على المفاتيح ويستخرج القيمة بكل مفتاح، وهذا هو الأسلوب المعتاد في القواميس.",
+      "duration": 25.0,
+      "reveal_at": "auto",
+      "code": "def keys_with_value(aDict, target):\n    target_keys = []\n    for i in aDict.keys():\n        if aDict[i] == target:\n            target_keys.append(i)\n    target_keys.sort()\n    return target_keys",
+      "code_caption": "الحل الرسمي"
+    },
+    {
+      "template": "section",
+      "id": "mit-6100l-l14e-p04",
+      "kicker": "لماذا",
+      "kicker_en": "What it drills",
+      "title": "المفتاح باب القيمة",
+      "title_en": "The key opens the value",
+      "items": [
+        "القاموس يُقرأ بالمفتاح",
+        "والقيمة تُستخرج لا تُبحث",
+        "والنتيجة تحتاج ترتيبًا صريحًا"
+      ],
+      "narration": "التمرين يثبّت أن القاموس يُقرأ بالمفتاح: تمرّ على المفاتيح وتستخرج القيمة، بدل أن تبحث في القيم عن موضع. وهذا هو ما يجعل القراءة سريعة في القواميس. وأما الترتيب فليس من طبيعة القاموس، ولهذا تحتاج القائمة الناتجة ترتيبًا صريحًا قبل أن تُرجع.",
+      "duration": 25.6,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "mit-6100l-l14e-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المحاضرة 15: الاستدعاء الذاتي",
+      "title_en": "Lecture 15: Recursion",
+      "byline": "الفيديو الخامس عشر · المحاضرة 15: الاستدعاء الذاتي",
+      "url": "/book/mit-6100l/lecture-15/index/",
+      "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
+      "narration": "في المحاضرة التالية ننتقل إلى الاستدعاء الذاتي.",
+      "reveal_at": "auto",
+      "duration": 14
+    }
+  ]
 }

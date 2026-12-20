@@ -1,108 +1,108 @@
 {
- "id": "mit-6100l/lecture-11-exercises",
- "book": "mit-6100l",
- "title": "Finger Exercises, remove and sort (المحاضرة 11: تمرين الإصبع وحلّه الرسمي — الحذف ثم الترتيب)",
- "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
- "head_right": "Lecture 11 of 26 (المحاضرة 11 من 26)",
- "voice": {
-  "name": "Achird",
-  "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/mit-6100l/lecture-11--exercises.md",
-  "narration_source": "Written from that page's own Arabic text; the solution block is the page's own official solution, unmodified"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "mit-6100l-l11e-p01",
-   "kicker": "التمرين",
-   "kicker_en": "The exercise",
-   "title": "احذف ثم رتّب في المكان",
-   "title_en": "Remove then sort",
-   "items": [
-    "قائمة أعداد وعدد k",
-    "احذف أول k عنصرًا",
-    "ثم رتّب الباقي تصاعديًّا"
-   ],
-   "narration": "التمرين يطلب دالة تأخذ قائمة أعداد وعددًا صحيحًا k، فتحذف أول k عنصرًا من القائمة، ثم ترتّب الباقي تصاعديًّا. والمطلوب أن تتغيّر القائمة نفسها لا أن تُرجع قائمة جديدة، وإن نفدت العناصر قبل k صارت القائمة فارغة.",
-   "duration": 23.1,
-   "reveal_at": "auto"
+  "id": "mit-6100l/lecture-11-exercises",
+  "book": "mit-6100l",
+  "title": "Finger Exercises, remove and sort (المحاضرة 11: تمرين الإصبع وحلّه الرسمي — الحذف ثم الترتيب)",
+  "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+  "head_right": "Lecture 11 of 26 (المحاضرة 11 من 26)",
+  "voice": {
+    "name": "Achird",
+    "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
   },
-  {
-   "template": "section",
-   "id": "mit-6100l-l11e-p02",
-   "kicker": "الطريق",
-   "kicker_en": "The way",
-   "title": "حالتان قبل الحلقة",
-   "title_en": "Two cases first",
-   "items": [
-    "قارن الطول بـ k أولًا",
-    "فإن كان الطول أصغر أو يساوي",
-    "فأفرغ القائمة واخرج"
-   ],
-   "narration": "قبل أن تحذف عنصرًا واحدًا اسأل: هل في القائمة عناصر تكفي؟ فإن كان طولها أصغر من k أو يساويه فالحذف يفرغها كلها، والقرار أن تفرغها وتخرج من الدالة بلا حلقة. وهذه الحالة الحدّية هي ما يسقط فيه أكثر الحلول، لأن الحلقة وحدها تخطئ حين لا يبقى ما تحذفه.",
-   "duration": 30.0,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "mit-6100l-l11e-p03",
-   "kicker": "الحل",
-   "kicker_en": "The solution",
-   "title": "الحل الرسمي",
-   "title_en": "The official solution",
-   "items": [
-    "حالة الإفراغ أولًا",
-    "ثم حذف العنصر الأول k مرة",
-    "ثم ترتيب القائمة نفسها"
-   ],
-   "narration": "الحل الرسمي يبدأ بحالة الإفراغ: إن كان الطول أصغر من k أو يساويه أفرغ القائمة وخرج. وإلا حذف العنصر الأول k مرة في حلقة، ثم رتّب القائمة نفسها. ولاحظ أنه لا يُرجع شيئًا، لأن المواصفة قالت إن الدالة تعدّل القائمة ولا تُرجع قيمة.",
-   "duration": 26.9,
-   "reveal_at": "auto",
-   "code": "def remove_and_sort(Lin, k):\n    if len(Lin) <= k:\n        Lin.clear()\n        return\n    for i in range(k):\n        del(Lin[0])\n    Lin.sort()",
-   "code_caption": "الحل الرسمي"
+  "provenance": {
+    "page": "content/mit-6100l/lecture-11--exercises.md",
+    "narration_source": "Written from that page's own Arabic text; the solution block is the page's own official solution, unmodified"
   },
-  {
-   "template": "section",
-   "id": "mit-6100l-l11e-p04",
-   "kicker": "لماذا",
-   "kicker_en": "What it drills",
-   "title": "التعديل في المكان",
-   "title_en": "Mutating in place",
-   "items": [
-    "الحذف من الأمام يزحزح الباقي",
-    "والترتيب يغيّر القائمة نفسها",
-    "والمستدعي يرى التغيير"
-   ],
-   "narration": "التمرين يدرّبك على التعديل في المكان: الدالة لا تُنشئ قائمة جديدة، بل تغيّر القائمة التي أُعطيت لها، فيرى المستدعي التغيير في متغيّره. وهذا يفسّر لماذا لا تُرجع شيئًا، ولماذا لا يصحّ أن تكتب قائمة جديدة وترتّبها، فذلك يترك قائمة المستدعي كما هي.",
-   "duration": 26.2,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "mit-6100l-l11e-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "المحاضرة 12: قوائم الفهم، والدوال ككائنات، والاختبار، وتصحيح الأخطاء",
-   "title_en": "List Comprehension, Functions as Objects, Testing, and Debugging",
-   "byline": "الفيديو الثاني عشر · المحاضرة 12",
-   "url": "/book/mit-6100l/lecture-12/index/",
-   "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
-   "narration": "في المحاضرة التالية ننتقل إلى قوائم الفهم والدوال ككائنات والاختبار.",
-   "reveal_at": "auto",
-   "duration": 14,
-   "title_px": 60
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "mit-6100l-l11e-p01",
+      "kicker": "التمرين",
+      "kicker_en": "The exercise",
+      "title": "احذف ثم رتّب في المكان",
+      "title_en": "Remove then sort",
+      "items": [
+        "قائمة أعداد وعدد k",
+        "احذف أول k عنصرًا",
+        "ثم رتّب الباقي تصاعديًّا"
+      ],
+      "narration": "التمرين يطلب دالة تأخذ قائمة أعداد وعددًا صحيحًا k، فتحذف أول k عنصرًا من القائمة، ثم ترتّب الباقي تصاعديًّا. والمطلوب أن تتغيّر القائمة نفسها لا أن تُرجع قائمة جديدة، وإن نفدت العناصر قبل k صارت القائمة فارغة.",
+      "duration": 23.1,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "mit-6100l-l11e-p02",
+      "kicker": "الطريق",
+      "kicker_en": "The way",
+      "title": "حالتان قبل الحلقة",
+      "title_en": "Two cases first",
+      "items": [
+        "قارن الطول بـ k أولًا",
+        "فإن كان الطول أصغر أو يساوي",
+        "فأفرغ القائمة واخرج"
+      ],
+      "narration": "قبل أن تحذف عنصرًا واحدًا اسأل: هل في القائمة عناصر تكفي؟ فإن كان طولها أصغر من k أو يساويه فالحذف يفرغها كلها، والقرار أن تفرغها وتخرج من الدالة بلا حلقة. وهذه الحالة الحدّية هي ما يسقط فيه أكثر الحلول، لأن الحلقة وحدها تخطئ حين لا يبقى ما تحذفه.",
+      "duration": 30.0,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "mit-6100l-l11e-p03",
+      "kicker": "الحل",
+      "kicker_en": "The solution",
+      "title": "الحل الرسمي",
+      "title_en": "The official solution",
+      "items": [
+        "حالة الإفراغ أولًا",
+        "ثم حذف العنصر الأول k مرة",
+        "ثم ترتيب القائمة نفسها"
+      ],
+      "narration": "الحل الرسمي يبدأ بحالة الإفراغ: إن كان الطول أصغر من k أو يساويه أفرغ القائمة وخرج. وإلا حذف العنصر الأول k مرة في حلقة، ثم رتّب القائمة نفسها. ولاحظ أنه لا يُرجع شيئًا، لأن المواصفة قالت إن الدالة تعدّل القائمة ولا تُرجع قيمة.",
+      "duration": 26.9,
+      "reveal_at": "auto",
+      "code": "def remove_and_sort(Lin, k):\n    if len(Lin) <= k:\n        Lin.clear()\n        return\n    for i in range(k):\n        del(Lin[0])\n    Lin.sort()",
+      "code_caption": "الحل الرسمي"
+    },
+    {
+      "template": "section",
+      "id": "mit-6100l-l11e-p04",
+      "kicker": "لماذا",
+      "kicker_en": "What it drills",
+      "title": "التعديل في المكان",
+      "title_en": "Mutating in place",
+      "items": [
+        "الحذف من الأمام يزحزح الباقي",
+        "والترتيب يغيّر القائمة نفسها",
+        "والمستدعي يرى التغيير"
+      ],
+      "narration": "التمرين يدرّبك على التعديل في المكان: الدالة لا تُنشئ قائمة جديدة، بل تغيّر القائمة التي أُعطيت لها، فيرى المستدعي التغيير في متغيّره. وهذا يفسّر لماذا لا تُرجع شيئًا، ولماذا لا يصحّ أن تكتب قائمة جديدة وترتّبها، فذلك يترك قائمة المستدعي كما هي.",
+      "duration": 26.2,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "mit-6100l-l11e-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المحاضرة 12: قوائم الفهم، والدوال ككائنات، والاختبار، وتصحيح الأخطاء",
+      "title_en": "List Comprehension, Functions as Objects, Testing, and Debugging",
+      "byline": "الفيديو الثاني عشر · المحاضرة 12",
+      "url": "/book/mit-6100l/lecture-12/index/",
+      "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
+      "narration": "في المحاضرة التالية ننتقل إلى قوائم الفهم والدوال ككائنات والاختبار.",
+      "reveal_at": "auto",
+      "duration": 14,
+      "title_px": 60
+    }
+  ]
 }

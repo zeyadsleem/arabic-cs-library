@@ -1,106 +1,106 @@
 {
- "id": "mit-6100l/lecture-07-exercises",
- "book": "mit-6100l",
- "title": "Finger exercises, lecture 7 (المحاضرة ٧: التمارين القصيرة وحلولها)",
- "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
- "head_right": "Lecture 7 of 26 (المحاضرة 7 من 26)",
- "voice": {
-  "name": "Achird",
-  "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/mit-6100l/lecture-07--exercises.md",
-  "narration_source": "Written from that page's own Arabic text; the solution block is the page's own official solution, unmodified"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "mit-6100l-l07e-p01",
-   "kicker": "التمرين",
-   "kicker_en": "The exercise",
-   "title": "دالة تحسب قيمة تربيعية",
-   "title_en": "Evaluate a quadratic",
-   "items": [
-    "أربعة معاملات وقيمة x",
-    "تُرجع قيمة التربيعية عند x",
-    "ولا تطبع شيئًا"
-   ],
-   "narration": "التمرين الأول في هذا الفصل يطلب أن تكتب دالة تستوفي مواصفة: أربعة معاملات، ثلاثة للتربيعية وواحد للقيمة التي تُحسب عندها، والدالة تُرجع قيمة التربيعية عند تلك القيمة ولا تطبع شيئًا. والفرق بين الإرجاع والطباعة هو أول ما يختبره هذا التمرين.",
-   "duration": 25.0,
-   "reveal_at": "auto"
+  "id": "mit-6100l/lecture-07-exercises",
+  "book": "mit-6100l",
+  "title": "Finger exercises, lecture 7 (المحاضرة ٧: التمارين القصيرة وحلولها)",
+  "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+  "head_right": "Lecture 7 of 26 (المحاضرة 7 من 26)",
+  "voice": {
+    "name": "Achird",
+    "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
   },
-  {
-   "template": "section",
-   "id": "mit-6100l-l07e-p02",
-   "kicker": "الطريق",
-   "kicker_en": "The way",
-   "title": "تعبير واحد بلا متغيّرات وسيطة",
-   "title_en": "One expression",
-   "items": [
-    "اضرب كل معامل في قوة x المناسبة",
-    "واجمع النواتج",
-    "وأرجع الناتج مباشرة"
-   ],
-   "narration": "الطريق هنا أقصر مما تتوقع: اضرب المعامل الأول في x تربيع، والثاني في x، وأضف الثالث، ثم أرجع المجموع. ولا تحتاج إلى متغيّر وسيط ولا إلى طباعة، لأن الدالة وظيفتها أن تُرجع قيمة لمن استدعاها، لا أن تخبر الشاشة بها.",
-   "duration": 25.0,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "mit-6100l-l07e-p03",
-   "kicker": "الحل",
-   "kicker_en": "The solution",
-   "title": "الحل الرسمي",
-   "title_en": "The official solution",
-   "items": [
-    "سطر إرجاع واحد",
-    "بثلاثة حدود"
-   ],
-   "narration": "الحل الرسمي سطر إرجاع واحد: a ضرب x ضرب x، زائد b ضرب x، زائد c. ولاحظ أنه كتب x ضرب x بدل الرفع إلى قوة، وهذا اختيار في الصياغة لا في المعنى. والمثال في الصفحة يطبع ثلاثة حين تكون المعاملات والقيمة كلها واحدًا، وهو ما يؤكد أن الترتيب صحيح.",
-   "duration": 31.2,
-   "reveal_at": "auto",
-   "code": "def eval_quadratic(a,b,c,x):\n    return a*x*x + b*x + c",
-   "code_caption": "الحل الرسمي"
+  "provenance": {
+    "page": "content/mit-6100l/lecture-07--exercises.md",
+    "narration_source": "Written from that page's own Arabic text; the solution block is the page's own official solution, unmodified"
   },
-  {
-   "template": "section",
-   "id": "mit-6100l-l07e-p04",
-   "kicker": "لماذا",
-   "kicker_en": "What it drills",
-   "title": "الإرجاع لا الطباعة",
-   "title_en": "Return, do not print",
-   "items": [
-    "الدالة تُرجع قيمة",
-    "والمستدعي يقرّر ما يفعل بها",
-    "والطباعة داخل الدالة تمنع ذلك"
-   ],
-   "narration": "التمرين يثبّت الفرق بين الإرجاع والطباعة، وهو فرق يخطئ فيه المبتدئون كثيرًا: الدالة التي تطبع بدل أن تُرجع تعمل في المثال ولا تعمل في أي مكان آخر، لأن من يستدعيها لا يستطيع أن يستخدم الناتج في حساب. والدالة التي تُرجع تعمل في المثال وفي غيره.",
-   "duration": 28.1,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "mit-6100l-l07e-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "المحاضرة 8: الدوال ككائنات",
-   "title_en": "Functions as Objects",
-   "byline": "الفيديو الثامن · الدوال ككائنات",
-   "url": "/book/mit-6100l/lecture-08/index/",
-   "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
-   "narration": "في المحاضرة التالية ننتقل إلى الدوال ككائنات.",
-   "reveal_at": "auto",
-   "duration": 14
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "mit-6100l-l07e-p01",
+      "kicker": "التمرين",
+      "kicker_en": "The exercise",
+      "title": "دالة تحسب قيمة تربيعية",
+      "title_en": "Evaluate a quadratic",
+      "items": [
+        "أربعة معاملات وقيمة x",
+        "تُرجع قيمة التربيعية عند x",
+        "ولا تطبع شيئًا"
+      ],
+      "narration": "التمرين الأول في هذا الفصل يطلب أن تكتب دالة تستوفي مواصفة: أربعة معاملات، ثلاثة للتربيعية وواحد للقيمة التي تُحسب عندها، والدالة تُرجع قيمة التربيعية عند تلك القيمة ولا تطبع شيئًا. والفرق بين الإرجاع والطباعة هو أول ما يختبره هذا التمرين.",
+      "duration": 25.0,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "mit-6100l-l07e-p02",
+      "kicker": "الطريق",
+      "kicker_en": "The way",
+      "title": "تعبير واحد بلا متغيّرات وسيطة",
+      "title_en": "One expression",
+      "items": [
+        "اضرب كل معامل في قوة x المناسبة",
+        "واجمع النواتج",
+        "وأرجع الناتج مباشرة"
+      ],
+      "narration": "الطريق هنا أقصر مما تتوقع: اضرب المعامل الأول في x تربيع، والثاني في x، وأضف الثالث، ثم أرجع المجموع. ولا تحتاج إلى متغيّر وسيط ولا إلى طباعة، لأن الدالة وظيفتها أن تُرجع قيمة لمن استدعاها، لا أن تخبر الشاشة بها.",
+      "duration": 25.0,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "mit-6100l-l07e-p03",
+      "kicker": "الحل",
+      "kicker_en": "The solution",
+      "title": "الحل الرسمي",
+      "title_en": "The official solution",
+      "items": [
+        "سطر إرجاع واحد",
+        "بثلاثة حدود"
+      ],
+      "narration": "الحل الرسمي سطر إرجاع واحد: a ضرب x ضرب x، زائد b ضرب x، زائد c. ولاحظ أنه كتب x ضرب x بدل الرفع إلى قوة، وهذا اختيار في الصياغة لا في المعنى. والمثال في الصفحة يطبع ثلاثة حين تكون المعاملات والقيمة كلها واحدًا، وهو ما يؤكد أن الترتيب صحيح.",
+      "duration": 31.2,
+      "reveal_at": "auto",
+      "code": "def eval_quadratic(a,b,c,x):\n    return a*x*x + b*x + c",
+      "code_caption": "الحل الرسمي"
+    },
+    {
+      "template": "section",
+      "id": "mit-6100l-l07e-p04",
+      "kicker": "لماذا",
+      "kicker_en": "What it drills",
+      "title": "الإرجاع لا الطباعة",
+      "title_en": "Return, do not print",
+      "items": [
+        "الدالة تُرجع قيمة",
+        "والمستدعي يقرّر ما يفعل بها",
+        "والطباعة داخل الدالة تمنع ذلك"
+      ],
+      "narration": "التمرين يثبّت الفرق بين الإرجاع والطباعة، وهو فرق يخطئ فيه المبتدئون كثيرًا: الدالة التي تطبع بدل أن تُرجع تعمل في المثال ولا تعمل في أي مكان آخر، لأن من يستدعيها لا يستطيع أن يستخدم الناتج في حساب. والدالة التي تُرجع تعمل في المثال وفي غيره.",
+      "duration": 28.1,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "mit-6100l-l07e-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المحاضرة 8: الدوال ككائنات",
+      "title_en": "Functions as Objects",
+      "byline": "الفيديو الثامن · الدوال ككائنات",
+      "url": "/book/mit-6100l/lecture-08/index/",
+      "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
+      "narration": "في المحاضرة التالية ننتقل إلى الدوال ككائنات.",
+      "reveal_at": "auto",
+      "duration": 14
+    }
+  ]
 }

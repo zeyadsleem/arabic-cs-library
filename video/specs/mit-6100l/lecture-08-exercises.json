@@ -1,108 +1,108 @@
 {
- "id": "mit-6100l/lecture-08-exercises",
- "book": "mit-6100l",
- "title": "Finger Exercises, Functions as Objects (المحاضرة 8: التمرين القصير والحل الرسمي)",
- "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
- "head_right": "Lecture 8 of 26 (المحاضرة 8 من 26)",
- "voice": {
-  "name": "Achird",
-  "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/mit-6100l/lecture-08--exercises.md",
-  "narration_source": "Written from that page's own Arabic text; the solution block is the page's own official solution, unmodified"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "mit-6100l-l08e-p01",
-   "kicker": "التمرين",
-   "kicker_en": "The exercise",
-   "title": "هل تحمل السلسلتان المحارف نفسها",
-   "title_en": "Same characters",
-   "items": [
-    "سلسلتان نصيتان",
-    "أرجع صحيحًا إن كانت كل محارف الأولى في الثانية",
-    "والعكس بالعكس"
-   ],
-   "narration": "التمرين يطلب دالة تأخذ سلسلتين نصيتين وتُرجع صحيحًا إن كان كل محرف في الأولى موجودًا في الثانية، وكل محرف في الثانية موجودًا في الأولى. فإن وُجد محرف في واحدة منهما وحدها كان الجواب خطأ. والمطلوب مقارنة المحارف لا ترتيبها.",
-   "duration": 24.4,
-   "reveal_at": "auto"
+  "id": "mit-6100l/lecture-08-exercises",
+  "book": "mit-6100l",
+  "title": "Finger Exercises, Functions as Objects (المحاضرة 8: التمرين القصير والحل الرسمي)",
+  "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+  "head_right": "Lecture 8 of 26 (المحاضرة 8 من 26)",
+  "voice": {
+    "name": "Achird",
+    "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
   },
-  {
-   "template": "section",
-   "id": "mit-6100l-l08e-p02",
-   "kicker": "الطريق",
-   "kicker_en": "The way",
-   "title": "فحصان لا فحص واحد",
-   "title_en": "Two passes",
-   "items": [
-    "مرّ على محارف الأولى",
-    "ثم مرّ على محارف الثانية",
-    "وأي محرف غائب يعني خطأ"
-   ],
-   "narration": "الطريق أن تمرّ على محارف السلسلة الأولى، فإن غاب أي محرف منها عن الثانية فأرجع خطأ في الحال. ثم تمرّ على الثانية بالطريقة نفسها. والفحصان ضروريان: فحص واحد يجيب عن نصف السؤال، ويسقط في حالة أن تكون الثانية أطول بمحارف لا وجود لها في الأولى.",
-   "duration": 28.1,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "mit-6100l-l08e-p03",
-   "kicker": "الحل",
-   "kicker_en": "The solution",
-   "title": "الحل الرسمي",
-   "title_en": "The official solution",
-   "items": [
-    "حلقتان متتاليتان",
-    "وإرجاع مبكر عند أول غياب",
-    "وإرجاع صحيح بعد الاثنتين"
-   ],
-   "narration": "الحل الرسمي حلقتان متتاليتان: الأولى تفحص محارف السلسلة الأولى في الثانية وتُرجع خطأ عند أول غياب، والثانية تفعل العكس. فإن انتهت الحلقتان بلا إرجاع كان الجواب صحيحًا. والإرجاع المبكر هنا ليس اختصارًا بل شرط صحة: بعده لا معنى لفحص بقية المحارف.",
-   "duration": 25.6,
-   "reveal_at": "auto",
-   "code": "def same_chars(s1, s2):\n    for i in s1:\n        if i not in s2:\n            return False\n    for i in s2:\n        if i not in s1:\n            return False\n    return True",
-   "code_caption": "الحل الرسمي"
+  "provenance": {
+    "page": "content/mit-6100l/lecture-08--exercises.md",
+    "narration_source": "Written from that page's own Arabic text; the solution block is the page's own official solution, unmodified"
   },
-  {
-   "template": "section",
-   "id": "mit-6100l-l08e-p04",
-   "kicker": "لماذا",
-   "kicker_en": "What it drills",
-   "title": "الاتجاهان لا اتجاه واحد",
-   "title_en": "Both directions",
-   "items": [
-    "الاحتوء ليس علاقة متماثلة بطبعه",
-    "فالفحص في اتجاه واحد ناقص",
-    "والتمرين يثبّت الاتجاهين"
-   ],
-   "narration": "التمرين يدرّبك على أن الاحتواء ليس علاقة متماثلة: كل محارف كلمة قصيرة قد توجد في كلمة طويلة، ولا يعني ذلك العكس. والفحص في اتجاه واحد يعطي جوابًا صحيحًا في نصف الحالات، وهو أخطر من جواب خاطئ دائمًا لأنه يمرّ في الاختبارات السهلة ويسقط في الحقيقية.",
-   "duration": 28.1,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "mit-6100l-l08e-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "المحاضرة 9: دوال Lambda، والصفوف (Tuples)، والقوائم",
-   "title_en": "Lists",
-   "byline": "الفيديو التاسع · Lists (المحاضرة 9: دوال Lambda، والصفوف (Tuples)، والقوائم)",
-   "url": "/book/mit-6100l/lecture-09/index/",
-   "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
-   "narration": "في المحاضرة التالية ننتقل إلى دوال lambda والصفوف والقوائم.",
-   "reveal_at": "auto",
-   "duration": 14,
-   "title_px": 60
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "mit-6100l-l08e-p01",
+      "kicker": "التمرين",
+      "kicker_en": "The exercise",
+      "title": "هل تحمل السلسلتان المحارف نفسها",
+      "title_en": "Same characters",
+      "items": [
+        "سلسلتان نصيتان",
+        "أرجع صحيحًا إن كانت كل محارف الأولى في الثانية",
+        "والعكس بالعكس"
+      ],
+      "narration": "التمرين يطلب دالة تأخذ سلسلتين نصيتين وتُرجع صحيحًا إن كان كل محرف في الأولى موجودًا في الثانية، وكل محرف في الثانية موجودًا في الأولى. فإن وُجد محرف في واحدة منهما وحدها كان الجواب خطأ. والمطلوب مقارنة المحارف لا ترتيبها.",
+      "duration": 24.4,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "mit-6100l-l08e-p02",
+      "kicker": "الطريق",
+      "kicker_en": "The way",
+      "title": "فحصان لا فحص واحد",
+      "title_en": "Two passes",
+      "items": [
+        "مرّ على محارف الأولى",
+        "ثم مرّ على محارف الثانية",
+        "وأي محرف غائب يعني خطأ"
+      ],
+      "narration": "الطريق أن تمرّ على محارف السلسلة الأولى، فإن غاب أي محرف منها عن الثانية فأرجع خطأ في الحال. ثم تمرّ على الثانية بالطريقة نفسها. والفحصان ضروريان: فحص واحد يجيب عن نصف السؤال، ويسقط في حالة أن تكون الثانية أطول بمحارف لا وجود لها في الأولى.",
+      "duration": 28.1,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "mit-6100l-l08e-p03",
+      "kicker": "الحل",
+      "kicker_en": "The solution",
+      "title": "الحل الرسمي",
+      "title_en": "The official solution",
+      "items": [
+        "حلقتان متتاليتان",
+        "وإرجاع مبكر عند أول غياب",
+        "وإرجاع صحيح بعد الاثنتين"
+      ],
+      "narration": "الحل الرسمي حلقتان متتاليتان: الأولى تفحص محارف السلسلة الأولى في الثانية وتُرجع خطأ عند أول غياب، والثانية تفعل العكس. فإن انتهت الحلقتان بلا إرجاع كان الجواب صحيحًا. والإرجاع المبكر هنا ليس اختصارًا بل شرط صحة: بعده لا معنى لفحص بقية المحارف.",
+      "duration": 25.6,
+      "reveal_at": "auto",
+      "code": "def same_chars(s1, s2):\n    for i in s1:\n        if i not in s2:\n            return False\n    for i in s2:\n        if i not in s1:\n            return False\n    return True",
+      "code_caption": "الحل الرسمي"
+    },
+    {
+      "template": "section",
+      "id": "mit-6100l-l08e-p04",
+      "kicker": "لماذا",
+      "kicker_en": "What it drills",
+      "title": "الاتجاهان لا اتجاه واحد",
+      "title_en": "Both directions",
+      "items": [
+        "الاحتوء ليس علاقة متماثلة بطبعه",
+        "فالفحص في اتجاه واحد ناقص",
+        "والتمرين يثبّت الاتجاهين"
+      ],
+      "narration": "التمرين يدرّبك على أن الاحتواء ليس علاقة متماثلة: كل محارف كلمة قصيرة قد توجد في كلمة طويلة، ولا يعني ذلك العكس. والفحص في اتجاه واحد يعطي جوابًا صحيحًا في نصف الحالات، وهو أخطر من جواب خاطئ دائمًا لأنه يمرّ في الاختبارات السهلة ويسقط في الحقيقية.",
+      "duration": 28.1,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "mit-6100l-l08e-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المحاضرة 9: دوال Lambda، والصفوف (Tuples)، والقوائم",
+      "title_en": "Lists",
+      "byline": "الفيديو التاسع · Lists (المحاضرة 9: دوال Lambda، والصفوف (Tuples)، والقوائم)",
+      "url": "/book/mit-6100l/lecture-09/index/",
+      "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
+      "narration": "في المحاضرة التالية ننتقل إلى دوال lambda والصفوف والقوائم.",
+      "reveal_at": "auto",
+      "duration": 14,
+      "title_px": 60
+    }
+  ]
 }

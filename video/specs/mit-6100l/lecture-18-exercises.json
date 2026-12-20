@@ -1,107 +1,107 @@
 {
- "id": "mit-6100l/lecture-18-exercises",
- "book": "mit-6100l",
- "title": "Finger Exercises Lecture 18 (التمرين القصير للمحاضرة 18)",
- "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
- "head_right": "Lecture 18 of 26 (المحاضرة 18 من 26)",
- "voice": {
-  "name": "Achird",
-  "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/mit-6100l/lecture-18--exercises.md",
-  "narration_source": "Written from that page's own Arabic text; the solution block is the page's own official solution, unmodified"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "mit-6100l-l18e-p01",
-   "kicker": "التمرين",
-   "kicker_en": "The exercise",
-   "title": "دائرة تُجمع وتُطبع",
-   "title_en": "A Circle that adds",
-   "items": [
-    "دالة بناء ودالة قراءة",
-    "ودالة جمع دائرتين",
-    "ودالة تُرجع نصًّا يمثّلها"
-   ],
-   "narration": "التمرين يعيد صنف الدائرة لكن بدالتين خاصتين: دالة تُتيح جمع دائرتين بعلامة الزائد فتُرجع دائرة جديدة نصف قطرها مجموع نصفَي القطرين، ودالة تُتيح طباعة الكائن فتُرجع نصًّا يمثّله. والدالتان تُكتبان بأسماء محجوزة تعرفها اللغة.",
-   "duration": 21.2,
-   "reveal_at": "auto"
+  "id": "mit-6100l/lecture-18-exercises",
+  "book": "mit-6100l",
+  "title": "Finger Exercises Lecture 18 (التمرين القصير للمحاضرة 18)",
+  "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+  "head_right": "Lecture 18 of 26 (المحاضرة 18 من 26)",
+  "voice": {
+    "name": "Achird",
+    "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
   },
-  {
-   "template": "section",
-   "id": "mit-6100l-l18e-p02",
-   "kicker": "الطريق",
-   "kicker_en": "The way",
-   "title": "أسماء تعرفها اللغة",
-   "title_en": "Names the language knows",
-   "items": [
-    "اسم خاص للجمع",
-    "واسم خاص للطباعة",
-    "فيتصرّف الكائن كأنه عدد"
-   ],
-   "narration": "الطريق أن تعرف أن لغة بايثون تحجز أسماء معيّنة لعمليات معيّنة: اسم للجمع، واسم لتحويل الكائن إلى نص. فإذا كتبت دالة بهذين الاسمين صار للكائن سلوك يشبه الأعداد: تستطيع أن تجمع دائرتين بعلامة الزائد، وأن تطبعه فيظهر كما وصفته. ولا تستدعي هاتين الدالتين بنفسك عادة.",
-   "duration": 28.1,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "mit-6100l-l18e-p03",
-   "kicker": "الحل",
-   "kicker_en": "The solution",
-   "title": "الحل الرسمي",
-   "title_en": "The official solution",
-   "items": [
-    "الجمع يُرجع دائرة جديدة",
-    "والطباعة تُرجع نصّ نصف القطر",
-    "ولا يطبع أي منهما"
-   ],
-   "narration": "الحل الرسمي: دالة الجمع تأخذ دائرة أخرى وتُرجع دائرة جديدة نصف قطرها مجموع النصفين، ولا تعدّل أيًّا من الدائرتين. ودالة الطباعة تُرجع نصًّا فيه نصف القطر، ولا تطبع شيئًا بنفسها. والفرق مهم: من يطبع داخل هاتين الدالتين يفسد سلوك الكائن في كل استخدام.",
-   "duration": 26.9,
-   "reveal_at": "auto",
-   "code": "class Circle():\n    def __init__(self, radius):\n        self.r = radius\n    def get_radius(self):\n        return self.r\n    def __add__(self, c):\n        return Circle(self.r + c.r)\n    def __str__(self):\n        return str(self.r)",
-   "code_caption": "الحل الرسمي"
+  "provenance": {
+    "page": "content/mit-6100l/lecture-18--exercises.md",
+    "narration_source": "Written from that page's own Arabic text; the solution block is the page's own official solution, unmodified"
   },
-  {
-   "template": "section",
-   "id": "mit-6100l-l18e-p04",
-   "kicker": "لماذا",
-   "kicker_en": "What it drills",
-   "title": "العمليات على الكائن",
-   "title_en": "Operators on objects",
-   "items": [
-    "اللغة تنادي دالتك عند الرمز",
-    "وأنت تحدّد المعنى",
-    "والعقد أن تُرجع لا تطبع"
-   ],
-   "narration": "التمرين يعلّمك أن رموز اللغة يمكن أن تعمل على كائناتك: حين تكتب زائد بين دائرتين تنادي اللغة دالتك، وأنت من يحدّد المعنى. والعقد في الحالتين أن تُرجع قيمة لا أن تطبع، لأن من كتب العلامة يتوقع نتيجة يعمل عليها، لا سطرًا على الشاشة.",
-   "duration": 26.9,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "mit-6100l-l18e-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "المحاضرة 19: الوراثة",
-   "title_en": "Lecture 19: Inheritance",
-   "byline": "الفيديو التاسع عشر · المحاضرة 19: الوراثة",
-   "url": "/book/mit-6100l/lecture-19/index/",
-   "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
-   "narration": "في المحاضرة التالية ننتقل إلى الوراثة.",
-   "reveal_at": "auto",
-   "duration": 14
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "mit-6100l-l18e-p01",
+      "kicker": "التمرين",
+      "kicker_en": "The exercise",
+      "title": "دائرة تُجمع وتُطبع",
+      "title_en": "A Circle that adds",
+      "items": [
+        "دالة بناء ودالة قراءة",
+        "ودالة جمع دائرتين",
+        "ودالة تُرجع نصًّا يمثّلها"
+      ],
+      "narration": "التمرين يعيد صنف الدائرة لكن بدالتين خاصتين: دالة تُتيح جمع دائرتين بعلامة الزائد فتُرجع دائرة جديدة نصف قطرها مجموع نصفَي القطرين، ودالة تُتيح طباعة الكائن فتُرجع نصًّا يمثّله. والدالتان تُكتبان بأسماء محجوزة تعرفها اللغة.",
+      "duration": 21.2,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "mit-6100l-l18e-p02",
+      "kicker": "الطريق",
+      "kicker_en": "The way",
+      "title": "أسماء تعرفها اللغة",
+      "title_en": "Names the language knows",
+      "items": [
+        "اسم خاص للجمع",
+        "واسم خاص للطباعة",
+        "فيتصرّف الكائن كأنه عدد"
+      ],
+      "narration": "الطريق أن تعرف أن لغة بايثون تحجز أسماء معيّنة لعمليات معيّنة: اسم للجمع، واسم لتحويل الكائن إلى نص. فإذا كتبت دالة بهذين الاسمين صار للكائن سلوك يشبه الأعداد: تستطيع أن تجمع دائرتين بعلامة الزائد، وأن تطبعه فيظهر كما وصفته. ولا تستدعي هاتين الدالتين بنفسك عادة.",
+      "duration": 28.1,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "mit-6100l-l18e-p03",
+      "kicker": "الحل",
+      "kicker_en": "The solution",
+      "title": "الحل الرسمي",
+      "title_en": "The official solution",
+      "items": [
+        "الجمع يُرجع دائرة جديدة",
+        "والطباعة تُرجع نصّ نصف القطر",
+        "ولا يطبع أي منهما"
+      ],
+      "narration": "الحل الرسمي: دالة الجمع تأخذ دائرة أخرى وتُرجع دائرة جديدة نصف قطرها مجموع النصفين، ولا تعدّل أيًّا من الدائرتين. ودالة الطباعة تُرجع نصًّا فيه نصف القطر، ولا تطبع شيئًا بنفسها. والفرق مهم: من يطبع داخل هاتين الدالتين يفسد سلوك الكائن في كل استخدام.",
+      "duration": 26.9,
+      "reveal_at": "auto",
+      "code": "class Circle():\n    def __init__(self, radius):\n        self.r = radius\n    def get_radius(self):\n        return self.r\n    def __add__(self, c):\n        return Circle(self.r + c.r)\n    def __str__(self):\n        return str(self.r)",
+      "code_caption": "الحل الرسمي"
+    },
+    {
+      "template": "section",
+      "id": "mit-6100l-l18e-p04",
+      "kicker": "لماذا",
+      "kicker_en": "What it drills",
+      "title": "العمليات على الكائن",
+      "title_en": "Operators on objects",
+      "items": [
+        "اللغة تنادي دالتك عند الرمز",
+        "وأنت تحدّد المعنى",
+        "والعقد أن تُرجع لا تطبع"
+      ],
+      "narration": "التمرين يعلّمك أن رموز اللغة يمكن أن تعمل على كائناتك: حين تكتب زائد بين دائرتين تنادي اللغة دالتك، وأنت من يحدّد المعنى. والعقد في الحالتين أن تُرجع قيمة لا أن تطبع، لأن من كتب العلامة يتوقع نتيجة يعمل عليها، لا سطرًا على الشاشة.",
+      "duration": 26.9,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "mit-6100l-l18e-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المحاضرة 19: الوراثة",
+      "title_en": "Lecture 19: Inheritance",
+      "byline": "الفيديو التاسع عشر · المحاضرة 19: الوراثة",
+      "url": "/book/mit-6100l/lecture-19/index/",
+      "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
+      "narration": "في المحاضرة التالية ننتقل إلى الوراثة.",
+      "reveal_at": "auto",
+      "duration": 14
+    }
+  ]
 }

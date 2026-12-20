@@ -1,107 +1,107 @@
 {
- "id": "mit-6100l/lecture-03-exercises",
- "book": "mit-6100l",
- "title": "Finger exercises, lecture 3 (المحاضرة 3: التمرين القصير وحلّه والشيفرة الأصلية)",
- "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
- "head_right": "Lecture 3 of 26 (المحاضرة 3 من 26)",
- "voice": {
-  "name": "Achird",
-  "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/mit-6100l/lecture-03--exercises.md",
-  "narration_source": "Written from that page's own Arabic text; the solution block is the page's own official solution, unmodified"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "mit-6100l-l03e-p01",
-   "kicker": "التمرين",
-   "kicker_en": "The exercise",
-   "title": "اطبع سطرًا N مرات",
-   "title_en": "Print N times",
-   "items": [
-    "لديك عدد صحيح موجب اسمه N",
-    "اطبع عبارة الترحيب على أسطر منفصلة",
-    "بعدد N من المرات"
-   ],
-   "narration": "لديك متغيّر لعدد صحيح موجب اسمه N، والمطلوب أن تكتب مقطعًا يطبع hello world على أسطر منفصلة، بعدد N من المرات. ويسمح لك التمرين بحلقة while أو حلقة for، فالمهم أن يتكرّر العمل العدد الصحيح من المرات لا أن تستخدم أداة بعينها.",
-   "duration": 26.2,
-   "reveal_at": "auto"
+  "id": "mit-6100l/lecture-03-exercises",
+  "book": "mit-6100l",
+  "title": "Finger exercises, lecture 3 (المحاضرة 3: التمرين القصير وحلّه والشيفرة الأصلية)",
+  "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+  "head_right": "Lecture 3 of 26 (المحاضرة 3 من 26)",
+  "voice": {
+    "name": "Achird",
+    "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
   },
-  {
-   "template": "section",
-   "id": "mit-6100l-l03e-p02",
-   "kicker": "الطريق",
-   "kicker_en": "The way",
-   "title": "عدّاد يبلغ N",
-   "title_en": "A counter to N",
-   "items": [
-    "التكرار يحتاج حدًّا يتوقف عنده",
-    "وحدك هو N",
-    "والطباعة داخل الحلقة"
-   ],
-   "narration": "كل تكرار يحتاج حدًّا يتوقف عنده، وإلا صار حلقة لا تنتهي. والحد هنا هو N، والطباعة تقع داخل الحلقة لا بعدها، وإلا طبعت مرة واحدة. وهذان هما الخطآن الشائعان في هذا التمرين: حلقة بلا حدّ، أو طباعة خارج الحلقة.",
-   "duration": 24.4,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "mit-6100l-l03e-p03",
-   "kicker": "الحل",
-   "kicker_en": "The solution",
-   "title": "الحل الرسمي",
-   "title_en": "The official solution",
-   "items": [
-    "حلقة على مدى الأعداد حتى N",
-    "وطباعة في كل دورة"
-   ],
-   "narration": "الحل الرسمي يستخدم حلقة for على مدى الأعداد من صفر إلى ما قبل N، ويطبع في كل دورة. وابتداء المدى من صفر لا يهم هنا لأننا لا نستخدم قيمة العدّاد، وإنما نستخدمه للعدّ فقط. وهذا هو الفرق بين تكرار نحتاج فيه إلى قيمة العدّاد وتكرار نحتاج فيه إلى عدده.",
-   "duration": 30.6,
-   "reveal_at": "auto",
-   "code": "for i in range(N):\n    print('hello world')",
-   "code_caption": "الحل الرسمي"
+  "provenance": {
+    "page": "content/mit-6100l/lecture-03--exercises.md",
+    "narration_source": "Written from that page's own Arabic text; the solution block is the page's own official solution, unmodified"
   },
-  {
-   "template": "section",
-   "id": "mit-6100l-l03e-p04",
-   "kicker": "لماذا",
-   "kicker_en": "What it drills",
-   "title": "التكرار بحدّ",
-   "title_en": "Loops with a bound",
-   "items": [
-    "الشكل العام للحلقة",
-    "وحدّ التوقف",
-    "وما يوضع داخلها"
-   ],
-   "narration": "التمرين يدرّبك على الشكل العام للحلقة قبل أن تدخل في تفاصيلها: حدّ تتوقف عنده، وجسم يتكرّر. وكل ما ستراه بعد ذلك من حلقات على النصوص والقوائم إنما هو هذا الشكل نفسه، بحدّ يطول ويقصر، وبجسم يقرأ عنصرًا أو يجمعه أو يبحث فيه.",
-   "duration": 26.2,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "mit-6100l-l03e-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "المحاضرة 4: التكرارات على النصوص، والتخمين والتحقّق، والأعداد الثنائية",
-   "title_en": "Lecture 4: Loops over strings, guess-and-check, binary",
-   "byline": "الفيديو الرابع · المحاضرة 4",
-   "url": "/book/mit-6100l/lecture-04/index/",
-   "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
-   "narration": "في المحاضرة التالية ننتقل إلى الحلقات على النصوص والتخمين والتحقّق.",
-   "reveal_at": "auto",
-   "duration": 14,
-   "title_px": 60
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "mit-6100l-l03e-p01",
+      "kicker": "التمرين",
+      "kicker_en": "The exercise",
+      "title": "اطبع سطرًا N مرات",
+      "title_en": "Print N times",
+      "items": [
+        "لديك عدد صحيح موجب اسمه N",
+        "اطبع عبارة الترحيب على أسطر منفصلة",
+        "بعدد N من المرات"
+      ],
+      "narration": "لديك متغيّر لعدد صحيح موجب اسمه N، والمطلوب أن تكتب مقطعًا يطبع hello world على أسطر منفصلة، بعدد N من المرات. ويسمح لك التمرين بحلقة while أو حلقة for، فالمهم أن يتكرّر العمل العدد الصحيح من المرات لا أن تستخدم أداة بعينها.",
+      "duration": 26.2,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "mit-6100l-l03e-p02",
+      "kicker": "الطريق",
+      "kicker_en": "The way",
+      "title": "عدّاد يبلغ N",
+      "title_en": "A counter to N",
+      "items": [
+        "التكرار يحتاج حدًّا يتوقف عنده",
+        "وحدك هو N",
+        "والطباعة داخل الحلقة"
+      ],
+      "narration": "كل تكرار يحتاج حدًّا يتوقف عنده، وإلا صار حلقة لا تنتهي. والحد هنا هو N، والطباعة تقع داخل الحلقة لا بعدها، وإلا طبعت مرة واحدة. وهذان هما الخطآن الشائعان في هذا التمرين: حلقة بلا حدّ، أو طباعة خارج الحلقة.",
+      "duration": 24.4,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "mit-6100l-l03e-p03",
+      "kicker": "الحل",
+      "kicker_en": "The solution",
+      "title": "الحل الرسمي",
+      "title_en": "The official solution",
+      "items": [
+        "حلقة على مدى الأعداد حتى N",
+        "وطباعة في كل دورة"
+      ],
+      "narration": "الحل الرسمي يستخدم حلقة for على مدى الأعداد من صفر إلى ما قبل N، ويطبع في كل دورة. وابتداء المدى من صفر لا يهم هنا لأننا لا نستخدم قيمة العدّاد، وإنما نستخدمه للعدّ فقط. وهذا هو الفرق بين تكرار نحتاج فيه إلى قيمة العدّاد وتكرار نحتاج فيه إلى عدده.",
+      "duration": 30.6,
+      "reveal_at": "auto",
+      "code": "for i in range(N):\n    print('hello world')",
+      "code_caption": "الحل الرسمي"
+    },
+    {
+      "template": "section",
+      "id": "mit-6100l-l03e-p04",
+      "kicker": "لماذا",
+      "kicker_en": "What it drills",
+      "title": "التكرار بحدّ",
+      "title_en": "Loops with a bound",
+      "items": [
+        "الشكل العام للحلقة",
+        "وحدّ التوقف",
+        "وما يوضع داخلها"
+      ],
+      "narration": "التمرين يدرّبك على الشكل العام للحلقة قبل أن تدخل في تفاصيلها: حدّ تتوقف عنده، وجسم يتكرّر. وكل ما ستراه بعد ذلك من حلقات على النصوص والقوائم إنما هو هذا الشكل نفسه، بحدّ يطول ويقصر، وبجسم يقرأ عنصرًا أو يجمعه أو يبحث فيه.",
+      "duration": 26.2,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "mit-6100l-l03e-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المحاضرة 4: التكرارات على النصوص، والتخمين والتحقّق، والأعداد الثنائية",
+      "title_en": "Lecture 4: Loops over strings, guess-and-check, binary",
+      "byline": "الفيديو الرابع · المحاضرة 4",
+      "url": "/book/mit-6100l/lecture-04/index/",
+      "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
+      "narration": "في المحاضرة التالية ننتقل إلى الحلقات على النصوص والتخمين والتحقّق.",
+      "reveal_at": "auto",
+      "duration": 14,
+      "title_px": 60
+    }
+  ]
 }

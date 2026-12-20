@@ -1,107 +1,107 @@
 {
- "id": "mit-6100l/lecture-13-exercises",
- "book": "mit-6100l",
- "title": "Finger Exercises, string lengths (المحاضرة 13: تمرين أطوال السلاسل النصية وحله)",
- "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
- "head_right": "Lecture 13 of 26 (المحاضرة 13 من 26)",
- "voice": {
-  "name": "Achird",
-  "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/mit-6100l/lecture-13--exercises.md",
-  "narration_source": "Written from that page's own Arabic text; the solution block is the page's own official solution, unmodified"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "mit-6100l-l13e-p01",
-   "kicker": "التمرين",
-   "kicker_en": "The exercise",
-   "title": "اجمع أطوال النصوص في قائمة مختلطة",
-   "title_en": "Sum string lengths",
-   "items": [
-    "قائمة عناصرها نصوص أو قوائم نصوص",
-    "أرجع مجموع أطوال النصوص كلها",
-    "وأثر استثناء إن وجدت عنصرًا غريبًا"
-   ],
-   "narration": "التمرين يطلب دالة تأخذ قائمة غير فارغة، عناصرها إمّا نصوص وإمّا قوائم فرعية من نصوص، وتُرجع مجموع أطوال النصوص في القائمة وفي قوائمها الفرعية. وإن وجدت عنصرًا ليس نصًّا ولا قائمة، أو وجدت داخل قائمة فرعية عنصرًا ليس نصًّا، فعليها أن تثير استثناء خطأ القيمة.",
-   "duration": 28.1,
-   "reveal_at": "auto"
+  "id": "mit-6100l/lecture-13-exercises",
+  "book": "mit-6100l",
+  "title": "Finger Exercises, string lengths (المحاضرة 13: تمرين أطوال السلاسل النصية وحله)",
+  "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+  "head_right": "Lecture 13 of 26 (المحاضرة 13 من 26)",
+  "voice": {
+    "name": "Achird",
+    "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
   },
-  {
-   "template": "section",
-   "id": "mit-6100l-l13e-p02",
-   "kicker": "الطريق",
-   "kicker_en": "The way",
-   "title": "افحص نوع كل عنصر",
-   "title_en": "Check the type",
-   "items": [
-    "إن كان نصًّا فخذ طوله",
-    "وإن كان قائمة فادخلها وافحص عناصرها",
-    "وإن كان غير ذلك فأثر الخطأ"
-   ],
-   "narration": "الطريق أن تفحص نوع كل عنصر: فإن كان نصًّا أضفت طوله، وإن كان قائمة دخلتها وفحصت عناصرها واحدًا واحدًا، وإن كان شيئًا آخر أثرت الاستثناء في الحال. والقاعدة نفسها تنطبق داخل القائمة الفرعية، ولهذا تحتاج الفحص فيها إلى تكرار مرة أخرى.",
-   "duration": 25.6,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "mit-6100l-l13e-p03",
-   "kicker": "الحل",
-   "kicker_en": "The solution",
-   "title": "الحل الرسمي",
-   "title_en": "The official solution",
-   "items": [
-    "مجموع يبدأ من صفر",
-    "وفرعان بحسب النوع",
-    "واستثناء في الحالتين الغريبتين"
-   ],
-   "narration": "الحل الرسمي يبدأ بمجموع صفر، ثم حلقة على عناصر القائمة: إن كان العنصر نصًّا أضاف طوله، وإن كان قائمة مرّ على عناصرها وأضاف أطوال نصوصها وأثار الاستثناء إن وجدت عنصرًا غريبًا، وإن كان غير ذلك أثار الاستثناء مباشرة. ثم يُرجع المجموع.",
-   "duration": 25.6,
-   "reveal_at": "auto",
-   "code": "def sum_str_lengths(L):\n    total = 0\n    for i in L:\n        if type(i) == str:\n            total += len(i)\n        elif type(i) == list:\n            for e in i:\n                if type(e) == str:\n                    total += len(e)\n                else:\n                    raise ValueError\n        else:\n            raise ValueError\n    return total",
-   "code_caption": "الحل الرسمي"
+  "provenance": {
+    "page": "content/mit-6100l/lecture-13--exercises.md",
+    "narration_source": "Written from that page's own Arabic text; the solution block is the page's own official solution, unmodified"
   },
-  {
-   "template": "section",
-   "id": "mit-6100l-l13e-p04",
-   "kicker": "لماذا",
-   "kicker_en": "What it drills",
-   "title": "الاستثناء عقد لا خيار",
-   "title_en": "Raising is a contract",
-   "items": [
-    "المواصفة طلبت استثناء لا رسالة",
-    "والتجاهل يخفي الخطأ",
-    "والمستدعي يحتاج أن يعرف"
-   ],
-   "narration": "التمرين يعلّمك أن إثارة الاستثناء جزء من العقد لا خيار: المواصفة طلبت استثناءً صريحًا، لا طباعة تحذير ولا تجاهلًا للعنصر الغريب. والتجاهل يجعل الدالة تُرجع مجموعًا يبدو صحيحًا لبيانات خاطئة، وهو أسوأ من أن تتوقف، لأن المستدعي لن يعرف أن مدخلاته كانت مغلوطة.",
-   "duration": 26.9,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "mit-6100l-l13e-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "المحاضرة 14: القواميس",
-   "title_en": "Dictionaries",
-   "byline": "الفيديو الرابع عشر · المحاضرة 14: القواميس",
-   "url": "/book/mit-6100l/lecture-14/index/",
-   "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
-   "narration": "في المحاضرة التالية ننتقل إلى القواميس.",
-   "reveal_at": "auto",
-   "duration": 14
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "mit-6100l-l13e-p01",
+      "kicker": "التمرين",
+      "kicker_en": "The exercise",
+      "title": "اجمع أطوال النصوص في قائمة مختلطة",
+      "title_en": "Sum string lengths",
+      "items": [
+        "قائمة عناصرها نصوص أو قوائم نصوص",
+        "أرجع مجموع أطوال النصوص كلها",
+        "وأثر استثناء إن وجدت عنصرًا غريبًا"
+      ],
+      "narration": "التمرين يطلب دالة تأخذ قائمة غير فارغة، عناصرها إمّا نصوص وإمّا قوائم فرعية من نصوص، وتُرجع مجموع أطوال النصوص في القائمة وفي قوائمها الفرعية. وإن وجدت عنصرًا ليس نصًّا ولا قائمة، أو وجدت داخل قائمة فرعية عنصرًا ليس نصًّا، فعليها أن تثير استثناء خطأ القيمة.",
+      "duration": 28.1,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "mit-6100l-l13e-p02",
+      "kicker": "الطريق",
+      "kicker_en": "The way",
+      "title": "افحص نوع كل عنصر",
+      "title_en": "Check the type",
+      "items": [
+        "إن كان نصًّا فخذ طوله",
+        "وإن كان قائمة فادخلها وافحص عناصرها",
+        "وإن كان غير ذلك فأثر الخطأ"
+      ],
+      "narration": "الطريق أن تفحص نوع كل عنصر: فإن كان نصًّا أضفت طوله، وإن كان قائمة دخلتها وفحصت عناصرها واحدًا واحدًا، وإن كان شيئًا آخر أثرت الاستثناء في الحال. والقاعدة نفسها تنطبق داخل القائمة الفرعية، ولهذا تحتاج الفحص فيها إلى تكرار مرة أخرى.",
+      "duration": 25.6,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "mit-6100l-l13e-p03",
+      "kicker": "الحل",
+      "kicker_en": "The solution",
+      "title": "الحل الرسمي",
+      "title_en": "The official solution",
+      "items": [
+        "مجموع يبدأ من صفر",
+        "وفرعان بحسب النوع",
+        "واستثناء في الحالتين الغريبتين"
+      ],
+      "narration": "الحل الرسمي يبدأ بمجموع صفر، ثم حلقة على عناصر القائمة: إن كان العنصر نصًّا أضاف طوله، وإن كان قائمة مرّ على عناصرها وأضاف أطوال نصوصها وأثار الاستثناء إن وجدت عنصرًا غريبًا، وإن كان غير ذلك أثار الاستثناء مباشرة. ثم يُرجع المجموع.",
+      "duration": 25.6,
+      "reveal_at": "auto",
+      "code": "def sum_str_lengths(L):\n    total = 0\n    for i in L:\n        if type(i) == str:\n            total += len(i)\n        elif type(i) == list:\n            for e in i:\n                if type(e) == str:\n                    total += len(e)\n                else:\n                    raise ValueError\n        else:\n            raise ValueError\n    return total",
+      "code_caption": "الحل الرسمي"
+    },
+    {
+      "template": "section",
+      "id": "mit-6100l-l13e-p04",
+      "kicker": "لماذا",
+      "kicker_en": "What it drills",
+      "title": "الاستثناء عقد لا خيار",
+      "title_en": "Raising is a contract",
+      "items": [
+        "المواصفة طلبت استثناء لا رسالة",
+        "والتجاهل يخفي الخطأ",
+        "والمستدعي يحتاج أن يعرف"
+      ],
+      "narration": "التمرين يعلّمك أن إثارة الاستثناء جزء من العقد لا خيار: المواصفة طلبت استثناءً صريحًا، لا طباعة تحذير ولا تجاهلًا للعنصر الغريب. والتجاهل يجعل الدالة تُرجع مجموعًا يبدو صحيحًا لبيانات خاطئة، وهو أسوأ من أن تتوقف، لأن المستدعي لن يعرف أن مدخلاته كانت مغلوطة.",
+      "duration": 26.9,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "mit-6100l-l13e-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المحاضرة 14: القواميس",
+      "title_en": "Dictionaries",
+      "byline": "الفيديو الرابع عشر · المحاضرة 14: القواميس",
+      "url": "/book/mit-6100l/lecture-14/index/",
+      "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
+      "narration": "في المحاضرة التالية ننتقل إلى القواميس.",
+      "reveal_at": "auto",
+      "duration": 14
+    }
+  ]
 }

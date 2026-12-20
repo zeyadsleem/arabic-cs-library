@@ -1,106 +1,106 @@
 {
- "id": "mit-6100l/lecture-22-exercises",
- "book": "mit-6100l",
- "title": "Finger Exercises Lecture 22 (تمارين المحاضرة 22 وحلولها: O الكبير وثيتا)",
- "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
- "head_right": "Lecture 22 of 26 (المحاضرة 22 من 26)",
- "voice": {
-  "name": "Achird",
-  "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/mit-6100l/lecture-22--exercises.md",
-  "narration_source": "Written from that page's own Arabic text; the solution block is the page's own official solution, unmodified"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "mit-6100l-l22e-p01",
-   "kicker": "التمرين",
-   "kicker_en": "The exercise",
-   "title": "بسّط ثلاثة تعابير",
-   "title_en": "Simplify three expressions",
-   "items": [
-    "ثلاثة تعابير بدلالة n",
-    "المطلوب رتبة النمو لا القيمة",
-    "بعد حذف ما لا يؤثر"
-   ],
-   "narration": "التمرين ثلاث مسائل من نوع واحد: تعبير بدلالة n، والمطلوب أن تبسّطه إلى رتبة نموّه، أي إلى الحد الذي يحكم نموه حين يكبر n. والتعبيرات مختلطة عمدًا: فيها حدود كثيرة، وبعضها لا علاقة له بـ n أصلًا، والاختبار أن تعرف أيّها يبقى.",
-   "duration": 26.2,
-   "reveal_at": "auto"
+  "id": "mit-6100l/lecture-22-exercises",
+  "book": "mit-6100l",
+  "title": "Finger Exercises Lecture 22 (تمارين المحاضرة 22 وحلولها: O الكبير وثيتا)",
+  "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+  "head_right": "Lecture 22 of 26 (المحاضرة 22 من 26)",
+  "voice": {
+    "name": "Achird",
+    "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
   },
-  {
-   "template": "section",
-   "id": "mit-6100l-l22e-p02",
-   "kicker": "الطريق",
-   "kicker_en": "The way",
-   "title": "احذف الأصغر واحتفظ بالأسرع نموًّا",
-   "title_en": "Keep the fastest growing",
-   "items": [
-    "الحدّ الأسرع نموًّا يحكم",
-    "والحدود الأصغر تُحذف",
-    "والمعاملات الثابتة تُحذف"
-   ],
-   "narration": "القاعدة أن الحدّ الأسرع نموًّا هو الذي يحكم، فتُحذف الحدود التي تنمو أبطأ منه، وتُحذف المعاملات الثابتة. ففي تعبير فيه n تربيع ولوغاريتم n وحدّ ثابت، يبقى n تربيع وحده. وهذا ليس تقريبًا متسامحًا بل تعريف: الرتبة تصف الشكل لا المقدار.",
-   "duration": 25.6,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "mit-6100l-l22e-p03",
-   "kicker": "الحل",
-   "kicker_en": "The solution",
-   "title": "الحلول المنشورة",
-   "title_en": "The published answers",
-   "items": [
-    "الأولى تربيعية",
-    "والثانية أُسّية",
-    "والثالثة ثابتة"
-   ],
-   "narration": "الحلول المنشورة على الصفحة: الأولى رتبتها n تربيع، لأن الحدّ التربيعي يغلب اللوغاريتم والثابت. والثانية رتبتها اثنان مرفوعة إلى n، لأن النمو الأُسّي يغلب كل كثيرة حدود مهما كان تعقيدها. والثالثة رتبتها واحد، لأن التعبير كله لا يحتوي n إطلاقًا، فلا ينمو مع حجم المدخل.",
-   "duration": 28.1,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/mit-6100l/lecture-22--exercises.md",
+    "narration_source": "Written from that page's own Arabic text; the solution block is the page's own official solution, unmodified"
   },
-  {
-   "template": "section",
-   "id": "mit-6100l-l22e-p04",
-   "kicker": "لماذا",
-   "kicker_en": "What it drills",
-   "title": "ما لا يدخل في الحساب",
-   "title_en": "What does not count",
-   "items": [
-    "الثابت لا يعني بطيئًا",
-    "والحدّ الذي لا n فيه لا ينمو",
-    "والمتغيّرات الأخرى ثوابت"
-   ],
-   "narration": "التمرين يعلّمك أن ما لا يحتوي n لا ينمو مع حجم المدخل، ولو كان عدده كبيرًا. وهذا يفسّر لماذا تكون رتبة تعبير فيه مليون وثابت مساوية لواحد: الزمن يطول لكنه لا يزداد مع المدخل. وأخطر خطأ هنا أن تحسب متغيّرات أخرى كأنها n.",
-   "duration": 26.9,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "mit-6100l-l22e-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "المحاضرة 23: أمثلة على أصناف التعقيد",
-   "title_en": "Lecture 23: Complexity Classes Examples",
-   "byline": "الفيديو الثالث والعشرون · المحاضرة 23: أمثلة على أصناف التعقيد",
-   "url": "/book/mit-6100l/lecture-23/index/",
-   "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
-   "narration": "في المحاضرة التالية ننتقل إلى أمثلة على أصناف التعقيد.",
-   "reveal_at": "auto",
-   "duration": 14,
-   "title_px": 68
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "mit-6100l-l22e-p01",
+      "kicker": "التمرين",
+      "kicker_en": "The exercise",
+      "title": "بسّط ثلاثة تعابير",
+      "title_en": "Simplify three expressions",
+      "items": [
+        "ثلاثة تعابير بدلالة n",
+        "المطلوب رتبة النمو لا القيمة",
+        "بعد حذف ما لا يؤثر"
+      ],
+      "narration": "التمرين ثلاث مسائل من نوع واحد: تعبير بدلالة n، والمطلوب أن تبسّطه إلى رتبة نموّه، أي إلى الحد الذي يحكم نموه حين يكبر n. والتعبيرات مختلطة عمدًا: فيها حدود كثيرة، وبعضها لا علاقة له بـ n أصلًا، والاختبار أن تعرف أيّها يبقى.",
+      "duration": 26.2,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "mit-6100l-l22e-p02",
+      "kicker": "الطريق",
+      "kicker_en": "The way",
+      "title": "احذف الأصغر واحتفظ بالأسرع نموًّا",
+      "title_en": "Keep the fastest growing",
+      "items": [
+        "الحدّ الأسرع نموًّا يحكم",
+        "والحدود الأصغر تُحذف",
+        "والمعاملات الثابتة تُحذف"
+      ],
+      "narration": "القاعدة أن الحدّ الأسرع نموًّا هو الذي يحكم، فتُحذف الحدود التي تنمو أبطأ منه، وتُحذف المعاملات الثابتة. ففي تعبير فيه n تربيع ولوغاريتم n وحدّ ثابت، يبقى n تربيع وحده. وهذا ليس تقريبًا متسامحًا بل تعريف: الرتبة تصف الشكل لا المقدار.",
+      "duration": 25.6,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "mit-6100l-l22e-p03",
+      "kicker": "الحل",
+      "kicker_en": "The solution",
+      "title": "الحلول المنشورة",
+      "title_en": "The published answers",
+      "items": [
+        "الأولى تربيعية",
+        "والثانية أُسّية",
+        "والثالثة ثابتة"
+      ],
+      "narration": "الحلول المنشورة على الصفحة: الأولى رتبتها n تربيع، لأن الحدّ التربيعي يغلب اللوغاريتم والثابت. والثانية رتبتها اثنان مرفوعة إلى n، لأن النمو الأُسّي يغلب كل كثيرة حدود مهما كان تعقيدها. والثالثة رتبتها واحد، لأن التعبير كله لا يحتوي n إطلاقًا، فلا ينمو مع حجم المدخل.",
+      "duration": 28.1,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "mit-6100l-l22e-p04",
+      "kicker": "لماذا",
+      "kicker_en": "What it drills",
+      "title": "ما لا يدخل في الحساب",
+      "title_en": "What does not count",
+      "items": [
+        "الثابت لا يعني بطيئًا",
+        "والحدّ الذي لا n فيه لا ينمو",
+        "والمتغيّرات الأخرى ثوابت"
+      ],
+      "narration": "التمرين يعلّمك أن ما لا يحتوي n لا ينمو مع حجم المدخل، ولو كان عدده كبيرًا. وهذا يفسّر لماذا تكون رتبة تعبير فيه مليون وثابت مساوية لواحد: الزمن يطول لكنه لا يزداد مع المدخل. وأخطر خطأ هنا أن تحسب متغيّرات أخرى كأنها n.",
+      "duration": 26.9,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "mit-6100l-l22e-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المحاضرة 23: أمثلة على أصناف التعقيد",
+      "title_en": "Lecture 23: Complexity Classes Examples",
+      "byline": "الفيديو الثالث والعشرون · المحاضرة 23: أمثلة على أصناف التعقيد",
+      "url": "/book/mit-6100l/lecture-23/index/",
+      "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
+      "narration": "في المحاضرة التالية ننتقل إلى أمثلة على أصناف التعقيد.",
+      "reveal_at": "auto",
+      "duration": 14,
+      "title_px": 68
+    }
+  ]
 }

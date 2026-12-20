@@ -1,107 +1,107 @@
 {
- "id": "mit-6100l/lecture-05-exercises",
- "book": "mit-6100l",
- "title": "Finger exercises, lecture 5 (المحاضرة ٥: تمرين الأصابع وحلّه الرسمي)",
- "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
- "head_right": "Lecture 5 of 26 (المحاضرة 5 من 26)",
- "voice": {
-  "name": "Achird",
-  "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/mit-6100l/lecture-05--exercises.md",
-  "narration_source": "Written from that page's own Arabic text; the solution block is the page's own official solution, unmodified"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "mit-6100l-l05e-p01",
-   "kicker": "التمرين",
-   "kicker_en": "The exercise",
-   "title": "خذ المحارف ذات الفهارس الزوجية",
-   "title_en": "Every other character",
-   "items": [
-    "لديك متغيّر سلسلة نصية اسمه my_str",
-    "اطبع سلسلة جديدة",
-    "بمحارف الفهارس الزوجية فقط"
-   ],
-   "narration": "لديك متغيّر سلسلة نصية اسمه my_str، والمطلوب أن تطبع سلسلة جديدة تحتوي على المحارف ذات الفهارس الزوجية منه. فإذا كانت السلسلة abcdefg كان الناتج aceg: المحرف الأول، ثم الثالث، ثم الخامس، ثم السابع.",
-   "duration": 20.6,
-   "reveal_at": "auto"
+  "id": "mit-6100l/lecture-05-exercises",
+  "book": "mit-6100l",
+  "title": "Finger exercises, lecture 5 (المحاضرة ٥: تمرين الأصابع وحلّه الرسمي)",
+  "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+  "head_right": "Lecture 5 of 26 (المحاضرة 5 من 26)",
+  "voice": {
+    "name": "Achird",
+    "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
   },
-  {
-   "template": "section",
-   "id": "mit-6100l-l05e-p02",
-   "kicker": "الطريق",
-   "kicker_en": "The way",
-   "title": "خطوة بمقدار اثنين",
-   "title_en": "Step by two",
-   "items": [
-    "الفهرس يبدأ من صفر",
-    "والخطوة اثنان",
-    "والناتج يُبنى محرفًا محرفًا"
-   ],
-   "narration": "الطريق أن تبدأ من الفهرس صفر وتتقدم خطوتين في كل مرة، فتحصل على 0 ثم 2 ثم 4. ولأن الناتج سلسلة جديدة لا يمكن تعديلها في مكانها، تبنيه محرفًا محرفًا في متغيّر يبدأ فارغًا. وهذا الفرق بين النص والقائمة يظهر في كل تمرين على النصوص.",
-   "duration": 28.1,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "mit-6100l-l05e-p03",
-   "kicker": "الحل",
-   "kicker_en": "The solution",
-   "title": "الحل الرسمي",
-   "title_en": "The official solution",
-   "items": [
-    "نص فارغ في البداية",
-    "وحلقة بخطوة اثنين",
-    "وإضافة المحرف في كل دورة"
-   ],
-   "narration": "الحل الرسمي يبدأ بنص فارغ، ثم حلقة على المدى من صفر إلى طول السلسلة بخطوة اثنين، ويضيف في كل دورة المحرف الذي عند الفهرس الحالي إلى الناتج. ثم يطبع الناتج بعد الحلقة. وبهذا لا يُعدَّل النص الأصلي أبدًا، وهو المطلوب.",
-   "duration": 25.0,
-   "reveal_at": "auto",
-   "code": "s = ''\nfor i in range(0, len(my_str), 2):\n    s += my_str[i]\nprint(s)",
-   "code_caption": "الحل الرسمي"
+  "provenance": {
+    "page": "content/mit-6100l/lecture-05--exercises.md",
+    "narration_source": "Written from that page's own Arabic text; the solution block is the page's own official solution, unmodified"
   },
-  {
-   "template": "section",
-   "id": "mit-6100l-l05e-p04",
-   "kicker": "لماذا",
-   "kicker_en": "What it drills",
-   "title": "الفهرسة والخطوة",
-   "title_en": "Index and step",
-   "items": [
-    "الفهرس يبدأ من صفر لا من واحد",
-    "والخطوة قد تكون أكثر من واحد",
-    "والنصوص لا تُعدّل في مكانها"
-   ],
-   "narration": "التمرين يدرّبك على ثلاث أفكار صغيرة: أن الفهرسة تبدأ من صفر لا من واحد، وأن الخطوة قد تكون أكثر من واحد، وأن النصوص لا تُعدّل في مكانها بل تُبنى من جديد. ومن يخطئ في الأولى يحصل على المحارف الفردية وهو يظن أنه أخذ الزوجية.",
-   "duration": 27.5,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "mit-6100l-l05e-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "المحاضرة 6: البحث بالتنصيف",
-   "title_en": "Lecture 6: Bisection search",
-   "byline": "الفيديو السادس · البحث بالتنصيف",
-   "url": "/book/mit-6100l/lecture-06/index/",
-   "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
-   "narration": "في المحاضرة التالية ننتقل إلى البحث بالتنصيف.",
-   "reveal_at": "auto",
-   "duration": 14
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "mit-6100l-l05e-p01",
+      "kicker": "التمرين",
+      "kicker_en": "The exercise",
+      "title": "خذ المحارف ذات الفهارس الزوجية",
+      "title_en": "Every other character",
+      "items": [
+        "لديك متغيّر سلسلة نصية اسمه my_str",
+        "اطبع سلسلة جديدة",
+        "بمحارف الفهارس الزوجية فقط"
+      ],
+      "narration": "لديك متغيّر سلسلة نصية اسمه my_str، والمطلوب أن تطبع سلسلة جديدة تحتوي على المحارف ذات الفهارس الزوجية منه. فإذا كانت السلسلة abcdefg كان الناتج aceg: المحرف الأول، ثم الثالث، ثم الخامس، ثم السابع.",
+      "duration": 20.6,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "mit-6100l-l05e-p02",
+      "kicker": "الطريق",
+      "kicker_en": "The way",
+      "title": "خطوة بمقدار اثنين",
+      "title_en": "Step by two",
+      "items": [
+        "الفهرس يبدأ من صفر",
+        "والخطوة اثنان",
+        "والناتج يُبنى محرفًا محرفًا"
+      ],
+      "narration": "الطريق أن تبدأ من الفهرس صفر وتتقدم خطوتين في كل مرة، فتحصل على 0 ثم 2 ثم 4. ولأن الناتج سلسلة جديدة لا يمكن تعديلها في مكانها، تبنيه محرفًا محرفًا في متغيّر يبدأ فارغًا. وهذا الفرق بين النص والقائمة يظهر في كل تمرين على النصوص.",
+      "duration": 28.1,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "mit-6100l-l05e-p03",
+      "kicker": "الحل",
+      "kicker_en": "The solution",
+      "title": "الحل الرسمي",
+      "title_en": "The official solution",
+      "items": [
+        "نص فارغ في البداية",
+        "وحلقة بخطوة اثنين",
+        "وإضافة المحرف في كل دورة"
+      ],
+      "narration": "الحل الرسمي يبدأ بنص فارغ، ثم حلقة على المدى من صفر إلى طول السلسلة بخطوة اثنين، ويضيف في كل دورة المحرف الذي عند الفهرس الحالي إلى الناتج. ثم يطبع الناتج بعد الحلقة. وبهذا لا يُعدَّل النص الأصلي أبدًا، وهو المطلوب.",
+      "duration": 25.0,
+      "reveal_at": "auto",
+      "code": "s = ''\nfor i in range(0, len(my_str), 2):\n    s += my_str[i]\nprint(s)",
+      "code_caption": "الحل الرسمي"
+    },
+    {
+      "template": "section",
+      "id": "mit-6100l-l05e-p04",
+      "kicker": "لماذا",
+      "kicker_en": "What it drills",
+      "title": "الفهرسة والخطوة",
+      "title_en": "Index and step",
+      "items": [
+        "الفهرس يبدأ من صفر لا من واحد",
+        "والخطوة قد تكون أكثر من واحد",
+        "والنصوص لا تُعدّل في مكانها"
+      ],
+      "narration": "التمرين يدرّبك على ثلاث أفكار صغيرة: أن الفهرسة تبدأ من صفر لا من واحد، وأن الخطوة قد تكون أكثر من واحد، وأن النصوص لا تُعدّل في مكانها بل تُبنى من جديد. ومن يخطئ في الأولى يحصل على المحارف الفردية وهو يظن أنه أخذ الزوجية.",
+      "duration": 27.5,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "mit-6100l-l05e-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المحاضرة 6: البحث بالتنصيف",
+      "title_en": "Lecture 6: Bisection search",
+      "byline": "الفيديو السادس · البحث بالتنصيف",
+      "url": "/book/mit-6100l/lecture-06/index/",
+      "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
+      "narration": "في المحاضرة التالية ننتقل إلى البحث بالتنصيف.",
+      "reveal_at": "auto",
+      "duration": 14
+    }
+  ]
 }
