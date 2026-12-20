@@ -55,11 +55,20 @@ class IsolateBecomesMarkedBdi(unittest.TestCase):
 
 class TemplatesCarryIt(unittest.TestCase):
     def test_the_closing_note_marks_its_deed_uri(self):
-        note = "الرخصة " + LRI + "https://creativecommons.org/licenses/by-nc-sa/4.0/" + PDI
+        # The deed URI is drawn as its own atom since licence-atoms-0001: a nowrap span with
+        # its own direction, so it cannot be broken across a line or reordered by the Arabic
+        # run beside it. This test's job is that the URI stays whole, and it does that job on
+        # the markup that now exists rather than on the one that used to.
+        note = "الرخصة creativecommons.org/licenses/by-nc-sa/4.0/ الترجمة العربية"
         html = scenes.closing({"title": "خاتمة", "title_en": "Closing", "byline": "b",
                                "url": "u", "note": note})
-        self.assertIn('<bdi dir="ltr" data-keep-whole="1">https://creativecommons.org', html)
-        self.assertNotIn(LRI, html)
+        self.assertIn('data-note-atom="licence"', html)
+        self.assertIn('white-space:nowrap;direction:ltr;unicode-bidi:isolate', html)
+        start = html.index('data-note-atom="licence"')
+        atom = html[start:html.index("</span>", start)]
+        self.assertIn("creativecommons.org/licenses/by-nc-sa/4.0/", atom)
+        for isolate in (LRI, "\u2067", "\u202a", "\u202b", PDI):
+            self.assertNotIn(isolate, atom)
 
     def test_the_title_card_marks_a_latin_run(self):
         html = scenes.title({"title": "لوحة " + LRI + "Server-Timing" + PDI, "title_en": "X",

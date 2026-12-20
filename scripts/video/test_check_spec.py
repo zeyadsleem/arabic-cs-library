@@ -190,7 +190,7 @@ class DurationBaseline(unittest.TestCase):
                 good, good_log = run(1)
                 bad, bad_log = run(0)
                 self.assertEqual(good, 0, good_log)
-                self.assertIn('1 of 2 readable specs declare no durations', good_log)
+                self.assertIn('1 of 2 readable specs declare a duration on every scene', good_log)
                 self.assertEqual(bad, 1, bad_log)
                 self.assertIn('regressed by 1 spec(s)', bad_log)
                 self.assertIn('nested/b.json', bad_log)

@@ -453,14 +453,31 @@ def main():
         print("%d row(s) excepted by video/licence-exceptions.tsv, not failures:" % len(excepted))
         for site, why in excepted:
             print("  EXCEPTED %s - %s" % (site, why))
-    if no_card:
-        print("%d rows whose spec carries no closing card at all:" % len(no_card))
-        no_card_records = load_missing_closing()
-        for site, spec_name in no_card:
-            rec = no_card_records.get(site)
-            cause = ("  [pending-target: %s - %s; %s]" % (rec["fault"], rec["film"], rec["why"])
-                     if rec else "")
-            print("  NO-CARD %s (spec %s)%s" % (site, spec_name, cause))
+    no_card_records = load_missing_closing() if no_card else {}
+    no_card_recorded = [(site, spec_name) for site, spec_name in no_card if site in no_card_records]
+    no_card_unrecorded = [(site, spec_name) for site, spec_name in no_card if site not in no_card_records]
+    # A row whose cause is recorded in video/recut-queue.tsv - a film that ends on its
+    # takeaway card and needs a re-cut - is printed with its cause and does not fail the run
+    # (main's ruling of 20 Dec 2026, the same one check_closing_step follows). A row with no
+    # record still fails, and a record whose row no longer flags is PENDING-STALE and fails
+    # until it is deleted, so the queue cannot rot.
+    if no_card_recorded:
+        print("%d row(s) whose spec carries no closing card, recorded in the re-cut queue:"
+              % len(no_card_recorded))
+        for site, spec_name in no_card_recorded:
+            rec = no_card_records[site]
+            print("  RECORDED NO-CARD %s (spec %s)  [pending-target: %s - %s; %s]"
+                  % (site, spec_name, rec["fault"], rec["film"], rec["why"]))
+    if no_card_unrecorded:
+        print("%d row(s) whose spec carries no closing card at all:" % len(no_card_unrecorded))
+        for site, spec_name in no_card_unrecorded:
+            print("  NO-CARD %s (spec %s)" % (site, spec_name))
+    sites_with_cards = {site for site, _ in no_card}
+    pending_stale = sorted(site for site in no_card_records if site not in sites_with_cards)
+    if pending_stale:
+        print("%d row(s) in the re-cut queue no longer flag - delete them:" % len(pending_stale))
+        for site in pending_stale:
+            print("  PENDING-STALE %s" % site)
     if failures:
         print("%d rows fail their own closing card:" % len(failures))
         for site, why in failures:
@@ -469,7 +486,8 @@ def main():
         print("no row fails its own closing card")
     if args.report:
         return 0
-    return 1 if (failures or no_card) else 0  # a known exception never fails the gate
+    # A known exception never fails the gate, and neither does a recorded pending row.
+    return 1 if (failures or no_card_unrecorded or pending_stale) else 0
 
 
 if __name__ == "__main__":
