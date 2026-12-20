@@ -1,0 +1,100 @@
+{
+ "id": "hono/helpers--jwt",
+ "book": "hono",
+ "title": "JWT Authentication Helper (مساعد مصادقة JWT)",
+ "head_left": "Hono Documentation (التوثيق الكامل)",
+ "head_right": "JWT Authentication Helper (مساعد مصادقة JWT)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "provenance": {
+  "page": "content/hono/helpers--jwt.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "hono-jwt-p01",
+   "title": "مساعد JWT",
+   "title_en": "JWT Authentication Helper",
+   "items": [
+    "ترميز وفكّ وتوقيع وتحقّق",
+    "خوارزميات متعدّدة",
+    "HS256 هي الأصل"
+   ],
+   "narration": "مساعد JWT يوفّر ترميز الرموز وفكّها وتوقيعها والتحقّق منها. تُستعمل هذه الرموز في المصادقة والتفويض، والمساعد يدعم خوارزميات متعدّدة، والافتراضي منها HS256، ويعمل معه وسيط JWT المدمج.",
+   "duration": 14.54,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-jwt-p02",
+   "kicker": "التوقيع",
+   "title": "sign",
+   "title_en": "sign",
+   "items": [
+    "payload و secret مطلوبان",
+    "alg اختياري",
+    "والافتراضي HS256"
+   ],
+   "narration": "sign تأخذ الحمولة والسرّ، وتُرجع رمزًا موقّعًا بالخوارزمية المحدّدة. الحمولة والسرّ مطلوبان، والخوارزمية اختيارية وأصلها HS256. ويمكن إضافة مطالَبات أخرى إلى الحمولة قبل التوقيع، كالمُصدِر والجمهور.",
+   "duration": 14.12,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-jwt-p03",
+   "kicker": "التحقّق",
+   "title": "verify",
+   "title_en": "verify",
+   "items": [
+    "يتحقّق من الأصل والصلاحية",
+    "issuer و aud للمطالَبات",
+    "alg يحدّد الخوارزمية"
+   ],
+   "narration": "verify تتحقّق من أنّ الرمز أصليّ ولم يُعدّل، ومن أنّه ما زال صالحًا. وإذا أضفت تحقّق الحمولة، فتمرّر المُصدِر المتوقّع والجمهور، ويجب أن يتضمّن الرمز قيمة جمهور مطابقة لواحدة على الأقلّ.",
+   "duration": 16.22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-jwt-p04",
+   "kicker": "الفكّ",
+   "title": "decode",
+   "title_en": "decode",
+   "items": [
+    "بلا تحقّق من التوقيع",
+    "يعيد الترويسة والحمولة",
+    "للتصحيح والفحص"
+   ],
+   "narration": "decode تفكّ ترميز الرمز دون تحقّق من التوقيع، وتُرجع الترويسة والحمولة. هذا مفيد للتصحيح وفحص ما يحمله الرمز، لكنّه ليس تحقّقًا، فلا تبنِ عليه قرار أمان، بل استعمل verify لذلك.",
+   "duration": 15.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hono-jwt-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مساعد Proxy",
+   "title_en": "Proxy Helper",
+   "byline": "الفيديو الرابع والثلاثون · مساعد Proxy",
+   "url": "/book/hono/helpers/proxy/",
+   "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+   "narration": "ثم ننتقل إلى مساعد Proxy.",
+   "duration": 5.3,
+   "reveal_at": "auto"
+  }
+ ]
+}

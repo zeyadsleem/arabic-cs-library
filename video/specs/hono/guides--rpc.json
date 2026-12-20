@@ -1,0 +1,115 @@
+{
+ "id": "hono/guides--rpc",
+ "book": "hono",
+ "title": "RPC",
+ "head_left": "Hono Documentation (التوثيق الكامل)",
+ "head_right": "RPC",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "provenance": {
+  "page": "content/hono/guides--rpc.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "hono-rpc-p01",
+   "title": "RPC",
+   "title_en": "RPC",
+   "items": [
+    "مواصفة واحدة للخادم والعميل",
+    "الأنواع تنتقل تلقائيًّا",
+    "بلا كود عميل مكتوب يدويًّا"
+   ],
+   "narration": "ميزة RPC في Hono تجعل مواصفة الواجهة تُكتب مرّة واحدة في الخادم، ثم يستنتج العميل منها مدخلاته ومخرجاته. فلا تكتب عميلًا يدويًّا، ولا تُبقي نسختين من الأنواع تفترقان مع الوقت.",
+   "duration": 15.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-rpc-p02",
+   "kicker": "الخادم",
+   "title": "الخادم",
+   "title_en": "Server",
+   "items": [
+    "صدّر typeof التطبيق باسم AppType",
+    "اكتب مدقّقًا للمدخلات",
+    "ثم أنشئ متغيّر route"
+   ],
+   "narration": "على الخادم تُصدّر typeof تطبيقك، أو المسارات التي تريد إتاحتها وحدها، باسم AppType. ويُكتب مدقّق للمدخلات، مثل مدقّق Zod، ليعرف العميل شكل الطلب. ثم يُنشأ متغيّر route لتُقرأ منه الأنواع.",
+   "duration": 15.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-rpc-p03",
+   "kicker": "العميل",
+   "title": "العميل",
+   "title_en": "Client",
+   "items": [
+    "hc بوسيط AppType وعنوان الخادم",
+    "client.post مع البيانات",
+    "والنتيجة تُقرأ بـ res.json"
+   ],
+   "narration": "في العميل تستورد hc و AppType، وتنشئ العميل بتمرير النوع كوسيط عام وعنوان الخادم. ثم تستدعي المسار والطريقة مع البيانات، فتعود استجابة متوافقة مع fetch تُقرأ بـ res.json.",
+   "duration": 14.96,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-rpc-p04",
+   "kicker": "الحالات",
+   "title": "رموز الحالة",
+   "title_en": "Status codes",
+   "items": [
+    "رمز صريح داخل c.json",
+    "يصير نوعًا عند العميل",
+    "فتُفصل النجاحات عن الأخطاء"
+   ],
+   "narration": "حين تحدّد رمز الحالة صراحةً داخل c.json، مثل 200 أو 404، ينتقل الرمز كنوع إلى العميل. فيمكنه أن يفصل بين الحالات ويقرأ البيانات في كلٍّ منها، بدل أن يتعامل مع كلّ استجابة كشيء واحد.",
+   "duration": 17.48,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-rpc-p05",
+   "kicker": "الحدود",
+   "title": "ما لا يُستنتج",
+   "title_en": "What is not inferred",
+   "items": [
+    "onError لا يدخل النوع تلقائيًّا",
+    "ApplyGlobalResponse للدمج",
+    "وتجنّب c.notFound مع عميل"
+   ],
+   "narration": "لا يستنتج العميل أنواع الاستجابات التي تصنعها معالجات الأخطاء العامة مثل onError، فاستعمل ApplyGlobalResponse لدمجها. وكذلك تجنّب c.notFound حين يكون للصفحة عميل، لأنّ بياناته لا تُستنتج بشكل صحيح.",
+   "duration": 14.96,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hono-rpc-p06",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أفضل الممارسات",
+   "title_en": "Best Practices",
+   "byline": "الصفحة التالية · أفضل الممارسات",
+   "url": "/book/hono/guides/best-practices/",
+   "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+   "narration": "ثم ننتقل إلى أفضل الممارسات قبل أن نغادر هذا الفصل.",
+   "duration": 7.4,
+   "reveal_at": "auto"
+  }
+ ]
+}

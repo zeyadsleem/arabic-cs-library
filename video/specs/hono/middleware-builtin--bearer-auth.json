@@ -1,0 +1,100 @@
+{
+ "id": "hono/middleware-builtin--bearer-auth",
+ "book": "hono",
+ "title": "Bearer Auth Middleware (البرمجية الوسيطة Bearer Auth)",
+ "head_left": "Hono Documentation (التوثيق الكامل)",
+ "head_right": "Bearer Auth Middleware (البرمجية الوسيطة Bearer Auth)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "provenance": {
+  "page": "content/hono/middleware-builtin--bearer-auth.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "hono-br-p01",
+   "title": "مصادقة Bearer",
+   "title_en": "Bearer Auth Middleware",
+   "items": [
+    "رمز في ترويسة Authorization",
+    "بالبادئة Bearer",
+    "أو verifyToken خاصّ بك"
+   ],
+   "narration": "مصادقة Bearer تحمي المسارات برمز في ترويسة الطلب. العميل يرسل الترويسة Authorization وقيمتها Bearer ثم الرمز. والوسيط يقارن الرمز بما لديك، ويرفض ما لا يطابق قبل أن يصل الطلب إلى المعالج.",
+   "duration": 16.22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-br-p02",
+   "kicker": "الاستعمال",
+   "title": "الاستعمال",
+   "title_en": "Usage",
+   "items": [
+    "bearerAuth مع token",
+    "وتعبير نمطي للرمز",
+    "وإلّا خطأ 400"
+   ],
+   "narration": "تستورد bearerAuth وتستدعيها بالرمز. ويجب أن يطابق الرمز تعبيرًا نمطيًّا محدّدًا، وإلّا عاد خطأ 400، وهذا التعبير يستوعب رموز JWT المرمّزة بأمان عناوين URL ورموز Base64 القياسية معًا.",
+   "duration": 14.96,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-br-p03",
+   "kicker": "التقييد",
+   "title": "التقييد والرموز",
+   "title_en": "Scope and tokens",
+   "items": [
+    "مسار وطريقة محدّدة",
+    "ومصفوفة رموز",
+    "verifyToken للتحقّق الخاصّ"
+   ],
+   "narration": "يمكن تقييد الوسيط بمسار وطريقة، فتُحمى عمليات الكتابة وحدها. وتُمرّر مصفوفة رموز، فيقرأ رمز منها ويكتب رمز آخر، أو تحدّد verifyToken بنفسك، وإرجاع true يعني القبول.",
+   "duration": 14.12,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-br-p04",
+   "kicker": "الخيارات",
+   "title": "الخيارات",
+   "title_en": "Options",
+   "items": [
+    "realm و prefix و headerName",
+    "hashFunction للمقارنة الآمنة",
+    "ورسائل خطأ مخصّصة"
+   ],
+   "narration": "للوسيط خيارات: اسم النطاق في ترويسة التحدّي، والبادئة وأصلها Bearer، واسم الترويسة وأصله Authorization، ودالة تجزئة للمقارنة الآمنة. وتخصّص رسائل الخطأ لحالتَي غياب الترويسة وفسادها.",
+   "duration": 13.7,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hono-br-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "البرمجية الوسيطة Body Limit",
+   "title_en": "Body Limit Middleware",
+   "byline": "الفيديو الثاني والثلاثون · البرمجية الوسيطة Body Limit",
+   "url": "/book/hono/middleware-builtin/body-limit/",
+   "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+   "narration": "ثم ننتقل إلى وسيط حدّ حجم الجسم.",
+   "duration": 6.14,
+   "reveal_at": "auto"
+  }
+ ]
+}

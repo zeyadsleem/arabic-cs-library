@@ -1,0 +1,115 @@
+{
+ "id": "hono/helpers--websocket",
+ "book": "hono",
+ "title": "WebSocket Helper (مُساعد WebSocket)",
+ "head_left": "Hono Documentation (التوثيق الكامل)",
+ "head_right": "WebSocket Helper (مُساعد WebSocket)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "provenance": {
+  "page": "content/hono/helpers--websocket.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "hono-ws-p01",
+   "title": "مساعد WebSocket",
+   "title_en": "WebSocket Helper",
+   "items": [
+    "WebSocket من جهة الخادم",
+    "محوّل لكلّ بيئة",
+    "والمعالج upgradeWebSocket"
+   ],
+   "narration": "مساعد WebSocket أداة لخوادم WebSocket داخل تطبيقات Hono. ولكلّ بيئة تشغيل محوّل، فتعمل الأداة نفسها على Cloudflare Workers وPages وDeno وBun وNode.js، والفرق في الحزمة التي تُثبّت.",
+   "duration": 14.54,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-ws-p02",
+   "kicker": "البيئات",
+   "title": "المحوّلات",
+   "title_en": "Adapters",
+   "items": [
+    "حزمة لكلّ بيئة تشغيل",
+    "Node.js عبر @hono/node-server",
+    "ws و @types/ws للأنواع"
+   ],
+   "narration": "لكلّ بيئة حزمة منفصلة، كـ @hono/cloudflare-workers و@hono/deno و@hono/bun. وعلى Node.js الدعم مدمج في @hono/node-server: تُثبّت ws، وأنواعه إن كنت تكتب TypeScript، ثم تنشئ WebSocketServer بخيار noServer وتمرّره إلى serve. والحزمة القديمة @hono/node-ws مهمَلة.",
+   "duration": 17.06,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-ws-p03",
+   "kicker": "الترقية",
+   "title": "upgradeWebSocket",
+   "title_en": "upgradeWebSocket",
+   "items": [
+    "onOpen و onMessage",
+    "onClose و onError",
+    "onOpen غير مدعوم على Workers"
+   ],
+   "narration": "upgradeWebSocket تُرجع معالجًا للاتّصال. أحداثه أربعة: onOpen وonMessage وonClose وonError. وonOpen غير مدعوم حاليًّا على Cloudflare Workers، فخطّط للتهيئة في أوّل رسالة إن كنت تستهدفها.",
+   "duration": 13.7,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-ws-p04",
+   "kicker": "تنبيه",
+   "title": "الترويسات",
+   "title_en": "Immutable headers",
+   "items": [
+    "الوسائط قد تعدّل الترويسات",
+    "والترويسات غير قابلة للتغيير",
+    "فينشأ خطأ عند الترقية"
+   ],
+   "narration": "إذا استعملت وسيطًا يعدّل الترويسات، مثل وسيط CORS، على مسار فيه WebSocket، فقد تظهر رسالة بأنّ الترويسات غير قابلة للتغيير. السبب أنّ upgradeWebSocket يغيّرها أيضًا، فانتبه حين تجمع بينهما.",
+   "duration": 15.38,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-ws-p05",
+   "kicker": "RPC",
+   "title": "وضع RPC",
+   "title_en": "RPC mode",
+   "items": [
+    "المعالجات تدعم RPC",
+    "والأنواع تنتقل للعميل",
+    "كمثل بقية المسارات"
+   ],
+   "narration": "المعالجات المعرّفة بمساعد WebSocket تدعم وضع RPC، فتصير أنواع الرسائل معروفة للعميل كما في بقية المسارات. وللصفحة أمثلة كاملة لخادم وعميل، ولـ Bun مع JSX، ولـ Node.js.",
+   "duration": 14.54,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hono-ws-p06",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الترحيل إلى v5",
+   "title_en": "Migrating to v5",
+   "byline": "الفيديو السادس · الترحيل إلى v5",
+   "url": "/book/hono/guides/index/",
+   "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+   "narration": "ثم ننتقل إلى فصل الوسائط المدمجة، ونبدأ بمصادقة Bearer.",
+   "duration": 6.98,
+   "reveal_at": "auto"
+  }
+ ]
+}

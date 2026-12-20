@@ -1,0 +1,100 @@
+{
+ "id": "hono/guides--validation",
+ "book": "hono",
+ "title": "Validation (التحقق)",
+ "head_left": "Hono Documentation (التوثيق الكامل)",
+ "head_right": "Validation (التحقق)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "provenance": {
+  "page": "content/hono/guides--validation.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "hono-vld-p01",
+   "title": "التحقّق",
+   "title_en": "Validation",
+   "items": [
+    "مدقّق رفيع في الأساس",
+    "وقوّة مع مكتبة خارجية",
+    "وأنواع تنتقل بـ RPC"
+   ],
+   "narration": "Hono يوفّر مدقّقًا رفيعًا جدًّا، لا يزيد على تمرير القيم إلى دالة تتحقّق منها. لكنّه يصير قويًّا حين يُدمج مع مكتبة تحقّق خارجية، وحين تُشارك المواصفة مع العميل عبر RPC.",
+   "duration": 15.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-vld-p02",
+   "kicker": "يدوي",
+   "title": "مدقّق يدوي",
+   "title_en": "Manual validator",
+   "items": [
+    "validator من hono/validator",
+    "form أو json أو query",
+    "والقراءة بـ c.req.valid"
+   ],
+   "narration": "تستورد validator من hono/validator، وتحدّد الهدف كوسيط أوّل: form أو json أو query أو header أو param أو cookie، ثم دالة استدعاء تتحقّق وتُرجع القيمة. وفي المعالج تقرأ القيمة المتحقَّق منها بـ c.req.valid.",
+   "duration": 17.06,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-vld-p03",
+   "kicker": "شرط",
+   "title": "نوع المحتوى",
+   "title_en": "Content type",
+   "items": [
+    "content-type شرط للتحليل",
+    "وإلّا فجسم فارغ",
+    "ومفاتيح الترويسات بحروف صغيرة"
+   ],
+   "narration": "عند التحقّق من json أو form يجب أن يحمل الطلب ترويسة نوع محتوى مطابقة، وإلّا لم يُحلّل الجسم ووصل كائنًا فارغًا. وفي الترويسات تُستعمل أسماء بحروف صغيرة، فمفتاح Idempotency-Key يُكتب idempotency-key.",
+   "duration": 16.22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-vld-p04",
+   "kicker": "خارجي",
+   "title": "مع Zod",
+   "title_en": "With Zod",
+   "items": [
+    "مخطّط يصف الشكل المطلوب",
+    "يُستعمل داخل دالة الاستدعاء",
+    "أو zValidator للاختصار"
+   ],
+   "narration": "مع Zod تكتب مخطّطًا يصف الشكل المطلوب، ثم تستعمله داخل دالة الاستدعاء. ويمكن اختصار ذلك بوسيط zValidator. وهناك أيضًا وسيط Standard Schema الذي يقبل أي مكتبة تحقّق متوافقة مع المواصفة القياسية.",
+   "duration": 16.22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hono-vld-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "RPC",
+   "title_en": "`RPC`",
+   "byline": "الصفحة التالية · RPC",
+   "url": "/book/hono/guides/rpc/",
+   "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+   "narration": "ثم ننتقل إلى مساعد ملفات تعريف الارتباط.",
+   "duration": 6.14,
+   "reveal_at": "auto"
+  }
+ ]
+}

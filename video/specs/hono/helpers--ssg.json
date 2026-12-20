@@ -1,0 +1,100 @@
+{
+ "id": "hono/helpers--ssg",
+ "book": "hono",
+ "title": "SSG Helper (مساعد SSG)",
+ "head_left": "Hono Documentation (التوثيق الكامل)",
+ "head_right": "SSG Helper (مساعد SSG)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "provenance": {
+  "page": "content/hono/helpers--ssg.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "hono-ssg-p01",
+   "title": "مساعد SSG",
+   "title_en": "SSG Helper",
+   "items": [
+    "موقع ثابت من تطبيق Hono",
+    "يجلب المسارات ويحفظها",
+    "ملفات جاهزة للنشر"
+   ],
+   "narration": "مساعد SSG يبني موقعًا ثابتًا من تطبيق Hono نفسه. يجلب محتويات المسارات المسجّلة ويحفظها ملفّات، فيصير لديك موقع كامل بلا خادم يعمل عند كلّ طلب، وينشر على أيّ استضافة ثابتة.",
+   "duration": 15.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-ssg-p02",
+   "kicker": "الدالة",
+   "title": "toSSG",
+   "title_en": "toSSG",
+   "items": [
+    "app و fs معاملان",
+    "Result نتيجة",
+    "dir و concurrency و extensionMap"
+   ],
+   "narration": "toSSG هي الدالة الرئيسية، تأخذ التطبيق ووحدة نظام الملفّات. ومن خياراتها مجلّد الإخراج، وعدد الملفّات المتزامنة، وخريطة الامتدادات التي تربط نوع المحتوى بامتداد الملف، وإضافات توسّع العملية. وتُرجع النتيجة في نوع Result.",
+   "duration": 16.64,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-ssg-p03",
+   "kicker": "التسمية",
+   "title": "المسار والملفّ",
+   "title_en": "Route and filename",
+   "items": [
+    "الجذر / يصير index.html",
+    "المسار /path يصير path.html",
+    "و/path/ مجلّد بداخله index"
+   ],
+   "narration": "قواعد التسمية واضحة: الجذر يصير index.html، والمسار بلا شرطة مائلة أخيرة يصير ملفًّا باسمه، والمسار بشرطة أخيرة يصير مجلّدًا بداخله index. والامتداد يأتي من نوع المحتوى، فاستجابة html تُحفظ html.",
+   "duration": 15.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-ssg-p04",
+   "kicker": "داخليًّا",
+   "title": "داخل التطبيق",
+   "title_en": "Inside the app",
+   "items": [
+    "ssgParams كـ generateStaticParams",
+    "isSSGContext للفحص",
+    "disableSSG لاستثناء مسار"
+   ],
+   "narration": "داخل التطبيق يمكن استعمال ssgParams على طريقة generateStaticParams في Next.js لتوليد مسارات متعدّدة. وisSSGContext تُرجع true إذا كان التطبيق يعمل في سياق التوليد. أمّا disableSSG فتستثني المسار من التوليد.",
+   "duration": 15.38,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hono-ssg-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مُساعد البث",
+   "title_en": "Streaming Helper",
+   "byline": "الفيديو الثامن والثلاثون · مُساعد البث",
+   "url": "/book/hono/helpers/streaming/",
+   "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+   "narration": "ثم ننتقل إلى مساعد البثّ.",
+   "duration": 5.3,
+   "reveal_at": "auto"
+  }
+ ]
+}

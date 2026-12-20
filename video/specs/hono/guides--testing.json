@@ -1,0 +1,100 @@
+{
+ "id": "hono/guides--testing",
+ "book": "hono",
+ "title": "Testing (الاختبار)",
+ "head_left": "Hono Documentation (التوثيق الكامل)",
+ "head_right": "Testing (الاختبار)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "provenance": {
+  "page": "content/hono/guides--testing.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "hono-tst-p01",
+   "title": "الاختبار",
+   "title_en": "Testing",
+   "items": [
+    "طلب داخل الاختبار",
+    "واستجابة تُفحص",
+    "بلا خادم يعمل"
+   ],
+   "narration": "اختبار تطبيق Hono يبدأ من طلب: تُنشئ كائن Request وتمرّره إلى التطبيق، فتحصل على Response تفحصه. لا تحتاج إلى تشغيل خادم ولا إلى منفذ، والخطوات نفسها تتكرّر في كلّ بيئة تشغيل تقريبًا.",
+   "duration": 16.64,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-tst-p02",
+   "kicker": "الطلب",
+   "title": "الطلب والاستجابة",
+   "title_en": "Request and Response",
+   "items": [
+    "تمرّر الطلب إلى app.request",
+    "وتفحص الرمز والجسم",
+    "والوعد يُنتظر"
+   ],
+   "narration": "كلّ ما عليك فعله أن تمرّر الطلب إلى app.request، فتُعاد الاستجابة، وتفحص رمز الحالة والجسم كما تشاء. والاختبار يعمل في Vitest، وهي ما توصي به Cloudflare مع حزمة العاملين الخاصة بها.",
+   "duration": 16.22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-tst-p03",
+   "kicker": "الأنواع",
+   "title": "أنواع الطلبات",
+   "title_en": "Kinds of request",
+   "items": [
+    "GET بلا جسم",
+    "POST بجسم JSON",
+    "أو بيانات multipart/form-data"
+   ],
+   "narration": "يمكن إرسال GET بلا جسم، أو POST بجسم JSON مع ترويسة نوع المحتوى، أو POST ببيانات نموذج من نوع multipart/form-data. ولكلّ حالة شكل طلب مختلف، والاستجابة تُفحص بالطريقة نفسها.",
+   "duration": 15.38,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-tst-p04",
+   "kicker": "البيئة",
+   "title": "البيئة",
+   "title_en": "Env",
+   "items": [
+    "الوسيط الثالث يضبط c.env",
+    "محاكاة روابط العاملين",
+    "وقيم ثابتة في كلّ تشغيل"
+   ],
+   "narration": "لضبط c.env في الاختبار تمرّر كائنًا كوسيط ثالث إلى app.request. يفيد هذا في محاكاة روابط Cloudflare Workers، كقاعدة بيانات أو اسم مضيف، فتصير القيم ثابتة ومعروفة في كلّ تشغيل.",
+   "duration": 15.38,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hono-tst-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التحقق",
+   "title_en": "Validation",
+   "byline": "الصفحة التالية · التحقق",
+   "url": "/book/hono/guides/validation/",
+   "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+   "narration": "ثم ننتقل إلى التحقّق من المدخلات.",
+   "duration": 5.72,
+   "reveal_at": "auto"
+  }
+ ]
+}

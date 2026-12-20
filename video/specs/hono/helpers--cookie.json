@@ -1,0 +1,115 @@
+{
+ "id": "hono/helpers--cookie",
+ "book": "hono",
+ "title": "Cookie Helper (مساعد Cookie)",
+ "head_left": "Hono Documentation (التوثيق الكامل)",
+ "head_right": "Cookie Helper (مساعد Cookie)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "provenance": {
+  "page": "content/hono/helpers--cookie.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "hono-ck-p01",
+   "title": "مساعد Cookie",
+   "title_en": "Cookie Helper",
+   "items": [
+    "تعيين وقراءة وحذف",
+    "ملفات عادية وموقّعة",
+    "وخيارات كاملة للإعداد"
+   ],
+   "narration": "مساعد ملفات تعريف الارتباط يوفّر واجهة واحدة لتعيينها وقراءتها وحذفها. ويعمل مع الملفات العادية والموقّعة، ويمرّر خيارات الأمان التي تحتاجها ملفات تعريف الارتباط الحديثة كلّها.",
+   "duration": 13.7,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-ck-p02",
+   "kicker": "الاستعمال",
+   "title": "الاستعمال",
+   "title_en": "Usage",
+   "items": [
+    "setCookie و getCookie",
+    "deleteCookie للحذف",
+    "والاستيراد من hono/cookie"
+   ],
+   "narration": "تستورد setCookie وgetCookie وdeleteCookie من hono/cookie. فتضبط قيمة باسم، ثم تقرأها في طلب آخر، أو تقرأ الكلّ بلا اسم، وتحذفها عند الخروج، والاستدعاءات قصيرة وواضحة.",
+   "duration": 13.7,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-ck-p03",
+   "kicker": "التوقيع",
+   "title": "ملفات موقّعة",
+   "title_en": "Signed cookies",
+   "items": [
+    "setSignedCookie و getSignedCookie",
+    "تُرجع وعدًا لأنّ التوقيع غير متزامن",
+    "والقيمة false لتوقيع فاشل"
+   ],
+   "narration": "الملفات الموقّعة تُوقّع بمفتاح سرّي، ولأنّ التوقيع يعتمد على WebCrypto فالدوال تُرجع وعدًا يجب انتظاره. وإذا حمل الملف توقيعًا ولم يتحقّق، عادت القيمة false، أمّا ما لا توقيع له فيُعدّ غير موقّع.",
+   "duration": 16.64,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-ck-p04",
+   "kicker": "الخيارات",
+   "title": "الخيارات",
+   "title_en": "Options",
+   "items": [
+    "domain و path و maxAge",
+    "httpOnly و secure و sameSite",
+    "priority و prefix و partitioned"
+   ],
+   "narration": "لكلّ ملف خيارات تحكّم: النطاق والمسار والعمر، ومنع جافاسكربت من قراءته، وإلزام HTTPS، وسياسة sameSite، والأولوية، والبادئة، والتقسيم. ضبطها بدقّة هو ما يفصل ملفًّا آمنًا عن ملف يُقرأ من أيّ موضع.",
+   "duration": 16.22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-ck-p05",
+   "kicker": "البادئات",
+   "title": "البادئات والممارسات",
+   "title_en": "Prefixes and practices",
+   "items": [
+    "__Secure- و__Host- بادئتان",
+    "تُفحص بخيار prefix",
+    "RFC6265bis و CHIPS مرجعان"
+   ],
+   "narration": "يدعم المساعد بادئتَي __Secure- و__Host-، ويمكن التحقّق من وجود البادئة بخيار prefix عند القراءة أو التعيين. وتذكر الصفحة مواصفة cookie-bis وCHIPS كمرجع لأفضل الممارسات، ومنها قيد العمر وقيد التقسيم.",
+   "duration": 15.38,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hono-ck-p06",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مساعد css",
+   "title_en": "css Helper",
+   "byline": "الصفحة التالية · مساعد css",
+   "url": "/book/hono/helpers/css/",
+   "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+   "narration": "ثم ننتقل إلى مساعد CSS.",
+   "duration": 5.3,
+   "reveal_at": "auto"
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "id": "hono/helpers--route",
+ "book": "hono",
+ "title": "Route Helper (مساعد Route)",
+ "head_left": "Hono Documentation (التوثيق الكامل)",
+ "head_right": "Route Helper (مساعد Route)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "provenance": {
+  "page": "content/hono/helpers--route.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "hono-rt-p01",
+   "title": "مساعد Route",
+   "title_en": "Route Helper",
+   "items": [
+    "معلومات توجيه أدقّ",
+    "للتشخيص وتطوير الوسائط",
+    "والمسارات المطابقة"
+   ],
+   "narration": "مساعد Route يعطي معلومات توجيه أوفى، تفيد في التشخيص وفي كتابة الوسائط. فتعرف أيّ مسار طابق الطلب، وما نمط المسار المسجّل للمعالج الحالي، وما المسار الأساسي الذي بُني عليه.",
+   "duration": 15.38,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-rt-p02",
+   "kicker": "المطابقة",
+   "title": "المسارات المطابقة",
+   "title_en": "Matched routes",
+   "items": [
+    "matchedRoutes تُرجع مصفوفة",
+    "تشمل الوسائط أيضًا",
+    "بالترتيب الذي طُبّقت به"
+   ],
+   "narration": "matchedRoutes تُرجع كلّ المسارات التي طابقت الطلب الحالي، بما فيها الوسائط، وبالترتيب الذي مرّت به. وهذا يكشف لماذا وصل الطلب إلى معالج معيّن، ولماذا لم يصل إلى آخر.",
+   "duration": 14.96,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-rt-p03",
+   "kicker": "النمط",
+   "title": "نمط المسار",
+   "title_en": "Route pattern",
+   "items": [
+    "routePath للمعالج الحالي",
+    "baseRoutePath للأساس",
+    "ومعامل index كـ Array.at"
+   ],
+   "narration": "routePath تُرجع نمط المسار المسجّل للمعالج الحالي، وbaseRoutePath تُرجع نمط الأساس كما هو في التوجيه. ويمكن تمرير معامل فهرس لأخذ العنصر في موضع محدّد، على غرار Array.at، كأن تسأل عن المسار السابق.",
+   "duration": 16.64,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-rt-p04",
+   "kicker": "الأساس",
+   "title": "المسار الأساسي",
+   "title_en": "Base path",
+   "items": [
+    "basePath بالمعاملات المضمّنة",
+    "من الطلب الفعلي",
+    "لا من النمط المسجّل"
+   ],
+   "narration": "basePath تُرجع المسار الأساسي مع المعاملات المضمّنة فيه من الطلب الفعلي. فالفرق بينها وبين baseRoutePath أنّ هذه تعطيك النمط، وتلك تعطيك ما جاء في الطلب، وهذا ما يلزم في السجلات.",
+   "duration": 15.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hono-rt-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مساعد SSG",
+   "title_en": "SSG Helper",
+   "byline": "الصفحة التالية · مساعد SSG",
+   "url": "/book/hono/helpers/ssg/",
+   "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+   "narration": "ثم ننتقل إلى مساعد SSG.",
+   "duration": 5.3,
+   "reveal_at": "auto"
+  }
+ ]
+}

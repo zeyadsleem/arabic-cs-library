@@ -1,0 +1,100 @@
+{
+ "id": "hono/helpers--factory",
+ "book": "hono",
+ "title": "Factory Helper (مساعد Factory)",
+ "head_left": "Hono Documentation (التوثيق الكامل)",
+ "head_right": "Factory Helper (مساعد Factory)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "provenance": {
+  "page": "content/hono/helpers--factory.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "hono-fct-p01",
+   "title": "مساعد Factory",
+   "title_en": "Factory Helper",
+   "items": [
+    "أنواع TypeScript صحيحة",
+    "لوسائط ومعالجات وتطبيقات",
+    "بلا تكرار في Env"
+   ],
+   "narration": "مساعد Factory يعين على كتابة مكوّنات Hono بأنواع TypeScript سليمة. فأنواع الوسائط والمعالجات ليست بديهية دائمًا، وهذا المساعد يجعلها واضحة، ويجمع تعريف البيئة في موضع واحد.",
+   "duration": 14.12,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-fct-p02",
+   "kicker": "الإنشاء",
+   "title": "createFactory",
+   "title_en": "createFactory",
+   "items": [
+    "نسخة من صنف Factory",
+    "تمرّر Env كوسيط عام",
+    "defaultAppOptions للتطبيق"
+   ],
+   "narration": "ينشئ createFactory نسخة من صنف Factory، وتمرّر أنواع البيئة كوسيط عام. ومن خياراته defaultAppOptions، وهي الإعدادات الافتراضية التي تُمرّر إلى التطبيق الذي ينشئه createApp لاحقًا.",
+   "duration": 13.7,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-fct-p03",
+   "kicker": "وسيط",
+   "title": "createMiddleware",
+   "title_en": "createMiddleware",
+   "items": [
+    "اختصار على نسخة المصنع",
+    "يصنع وسيطك المخصّص",
+    "والوسائط بدالة خارجية"
+   ],
+   "narration": "createMiddleware اختصار لاستدعاء الوسيط على نسخة المصنع. تكتب فيه وسيطك المخصّص بأنواعه. وإذا أردت وسيطًا مثل message، فأنشئه دالة تُرجع الوسيط، فتصل القيمة إلى الداخل.",
+   "duration": 13.7,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-fct-p04",
+   "kicker": "معالجات",
+   "title": "المعالجات والتطبيق",
+   "title_en": "Handlers and app",
+   "items": [
+    "createHandlers خارج app.get",
+    "createApp يضبط Env مرّة",
+    "initApp لتهيئة التطبيق"
+   ],
+   "narration": "يتيح createHandlers تعريف المعالجات بعيدًا عن app.get، فيُفصل التوجيه عن التنفيذ. وcreateApp ينشئ تطبيقًا بأنواع صحيحة، فإن جمعته مع المصنع ضبطت Env في موضع واحد. وinitApp يهيّئ التطبيق المنشأ.",
+   "duration": 15.38,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hono-fct-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مساعد html",
+   "title_en": "html Helper",
+   "byline": "الفيديو السابع والعشرون · مساعد html",
+   "url": "/book/hono/helpers/html/",
+   "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+   "narration": "ثم ننتقل إلى مساعد html.",
+   "duration": 5.3,
+   "reveal_at": "auto"
+  }
+ ]
+}

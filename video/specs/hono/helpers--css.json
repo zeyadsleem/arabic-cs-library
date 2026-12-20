@@ -1,0 +1,100 @@
+{
+ "id": "hono/helpers--css",
+ "book": "hono",
+ "title": "css Helper (مساعد css)",
+ "head_left": "Hono Documentation (التوثيق الكامل)",
+ "head_right": "css Helper (مساعد css)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "provenance": {
+  "page": "content/hono/helpers--css.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "hono-css-p01",
+   "title": "مساعد CSS",
+   "title_en": "css Helper",
+   "items": [
+    "CSS داخل JSX",
+    "قالب نصّي اسمه css",
+    "والنتيجة اسم صنف"
+   ],
+   "narration": "مساعد CSS يكتب الأنماط داخل JSX نفسه، في قالب نصّي اسمه css. القيمة التي يعيدها ليست نصّ الأنماط بل اسم صنف، تضعه في خاصية class، ثم يضع مكوّن Style محتوى CSS في المستند.",
+   "duration": 17.06,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-css-p02",
+   "kicker": "الكتابة",
+   "title": "الكتابة",
+   "title_en": "Writing styles",
+   "items": [
+    "اسم الصنف في خاصية class",
+    "والمكوّن Style ضروري",
+    "والمحدّد & للفئات الزائفة"
+   ],
+   "narration": "تكتب الأنماط في قالب css، فتحصل على اسم صنف تضعه في class، ولا تنسَ مكوّن Style لأنّه يحمل محتوى CSS. وتنسّق الفئات الزائفة مثل hover بمحدّد التداخل &. والمساعد ما زال تجريبيًّا.",
+   "duration": 16.64,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-css-p03",
+   "kicker": "التوسيع",
+   "title": "التوسيع والعالمي",
+   "title_en": "Extending and global",
+   "items": [
+    "تضمين اسم صنف داخل آخر",
+    "وصياغة ${baseClass} للتعشيش",
+    "و:-hono-global للأنماط العامة"
+   ],
+   "narration": "يمكن توسيع تعريف بتضمين اسم صنف داخل آخر، وصياغة ${baseClass} تتيح تعشيش الأصناف. وللأنماط العامة محدّد زائف اسمه :-hono-global، أو تُكتب داخل مكوّن Style. وتكتب keyframes محتوى الرسم المتحرك، وcx يدمج الأصناف.",
+   "duration": 16.64,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-css-p04",
+   "kicker": "التخصيص",
+   "title": "السياق والتخصيص",
+   "title_en": "Context and naming",
+   "items": [
+    "createCssContext لسياق خاص",
+    "classNameSlug لتسمية الأصناف",
+    "nonce مع الترويسات الآمنة"
+   ],
+   "narration": "ينشئ createCssContext دوال المساعد بسياق مخصّص، فتغيّر معرّف عنصر النمط وأسماء الأصناف. وتمرّر classNameSlug لتسمية الأصناف بدل التوليد الافتراضي، وتضيف nonce حين تعمل مع وسيط الترويسات الآمنة.",
+   "duration": 14.54,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hono-css-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مساعد التطوير",
+   "title_en": "Dev Helper",
+   "byline": "الفيديو الثاني عشر · مساعد التطوير",
+   "url": "/book/hono/helpers/dev/",
+   "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+   "narration": "ثم ننتقل إلى مساعد التطوير.",
+   "duration": 5.3,
+   "reveal_at": "auto"
+  }
+ ]
+}

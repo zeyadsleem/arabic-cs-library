@@ -1,9 +1,9 @@
 {
  "id": "hono/api--request",
  "book": "hono",
- "title": "`HonoRequest` ()",
+ "title": "HonoRequest",
  "head_left": "Hono Documentation (التوثيق الكامل)",
- "head_right": "`HonoRequest`",
+ "head_right": "HonoRequest",
  "voice": {
   "name": "Achird",
   "register": "فصحى تعليمية هادئة"

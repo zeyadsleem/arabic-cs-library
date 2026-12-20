@@ -1,0 +1,100 @@
+{
+ "id": "hono/helpers--testing",
+ "book": "hono",
+ "title": "Testing Helper (مساعد الاختبار)",
+ "head_left": "Hono Documentation (التوثيق الكامل)",
+ "head_right": "Testing Helper (مساعد الاختبار)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.0
+ },
+ "provenance": {
+  "page": "content/hono/helpers--testing.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "hono-th-p01",
+   "title": "مساعد الاختبار",
+   "title_en": "Testing Helper",
+   "items": [
+    "عميل مُنمّط للاختبار",
+    "من تطبيقك نفسه",
+    "بلا شبكة ولا خادم"
+   ],
+   "narration": "مساعد الاختبار يوفّر عميلًا مُنمّطًا يُبنى من تطبيقك، فتنادي مساراتك كما يناديها عميل RPC، وتفحص الاستجابة. لا شبكة ولا خادم، والأنواع تأتي من التطبيق، فيكشف الاختبار خطأ التوقيع قبل التشغيل.",
+   "duration": 15.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-th-p02",
+   "kicker": "الاستعمال",
+   "title": "testClient",
+   "title_en": "testClient",
+   "items": [
+    "تمرّر مثيل Hono",
+    "فتعود دوالّ المسارات",
+    "بأنواعها وإكمالها"
+   ],
+   "narration": "testClient تأخذ مثيل Hono كوسيط أوّل، وتُرجع كائنًا مُنمّطًا حسب مسارات تطبيقك. فتنادي المسار والطريقة وتقرأ الاستجابة، والأنواع والإكمال التلقائي يعملان كما في عميل Hono.",
+   "duration": 13.7,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-th-p03",
+   "kicker": "الشرط",
+   "title": "شرط الاستنتاج",
+   "title_en": "Type inference",
+   "items": [
+    "الطرق متسلسلة على المثيل",
+    "وإلّا ضاعت الأنواع",
+    "فلا إكمال تلقائي"
+   ],
+   "narration": "لكي يستنتج العميل الأنواع، عرّف المسارات بطرق متسلسلة على مثيل Hono مباشرة. فإذا فصلت التعريف عن الإنشاء، كما في المثال الشائع، لم يتدفّق النوع إلى العميل، وضاع الإكمال التلقائي.",
+   "duration": 15.38,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hono-th-p04",
+   "kicker": "الطلب",
+   "title": "الترويسات والخيارات",
+   "title_en": "Headers and init",
+   "items": [
+    "الوسيط الثاني للترويسات",
+    "أو خاصية init",
+    "بكائن RequestInit كامل"
+   ],
+   "narration": "يمكن تمرير الترويسات كوسيط ثانٍ في الاستدعاء. والوسيط الثاني نفسه يقبل خاصية init بكائن RequestInit، فتضبط الترويسات والطريقة والجسم، فتصير الحالة المختبرة أقرب إلى الطلب الحقيقي.",
+   "duration": 14.12,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hono-th-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مُساعد WebSocket",
+   "title_en": "WebSocket Helper",
+   "byline": "الصفحة التالية · مُساعد WebSocket",
+   "url": "/book/hono/helpers/websocket/",
+   "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+   "narration": "ثم ننتقل إلى مساعد WebSocket.",
+   "duration": 5.3,
+   "reveal_at": "auto"
+  }
+ ]
+}
