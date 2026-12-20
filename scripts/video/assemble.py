@@ -36,6 +36,35 @@ def _run(cmd, **kw):
 
 KEYFRAMES = "keyint=250:min-keyint=25:scenecut=40"
 
+# A segment that is short of its scene is the one failure the cache cannot see on
+# its own: the file is there, its key matches, and the mux splices it anyway, so
+# the delivered film runs short of its audio and only the media gate notices
+# (kinney/python-ai--pipeline-basics: segment p03 at 27.63s against a planned
+# 29.32s, delivered video 163.40s against 165.09s of audio). A segment is
+# accepted only when its own measured length is within this many seconds of the
+# scene's.
+SEGMENT_SLACK = 0.12
+
+
+def _segment_seconds(path):
+    """The segment's own measured length, or None when it cannot be read."""
+    res = _run(["ffprobe", "-v", "error", "-show_entries", "format=duration",
+                "-of", "csv=p=0", path])
+    try:
+        return float((res.stdout or "").strip())
+    except (TypeError, ValueError):
+        return None
+
+
+def _segment_is_sound(path, dur):
+    """True when the file exists, is not a stub, and measures its scene's length."""
+    if not os.path.exists(path) or os.path.getsize(path) <= 10000:
+        return False
+    measured = _segment_seconds(path)
+    if measured is None:
+        return False
+    return abs(measured - float(dur)) <= SEGMENT_SLACK
+
 
 def segment_key(scene, frames=None, crf=18):
     """Everything that decides what the segment file contains.
@@ -63,13 +92,15 @@ def encode_segment(scene, workdir, total, offset, fps=FPS, size=SIZE, frames=Non
     key = segment_key(scene, frames=frames, crf=crf)
     if os.path.exists(out) and os.path.getsize(out) > 10000:
         # Resumable: a killed run picks up where it stopped. The key decides
-        # whether what it picks up is still the right segment.
+        # whether what it picks up is still the right segment, and the segment's
+        # own measured length decides whether it was ever finished: a file can
+        # carry the right key and still be short of its scene.
         try:
             with open(out + ".key", encoding="utf-8") as fh:
                 cached = fh.read().strip()
         except OSError:
             cached = ""
-        if cached == key:
+        if cached == key and _segment_is_sound(out, scene["duration"]):
             return out
     tmp = out + ".part.mp4"  # encode to a temp name so a killed run leaves no half file
     a, b = scene["a_png"], scene.get("b_png")
@@ -142,6 +173,25 @@ def encode_segment(scene, workdir, total, offset, fps=FPS, size=SIZE, frames=Non
     os.replace(tmp, out)
     with open(out + ".key", "w", encoding="utf-8") as fh:
         fh.write(key)
+    if not _segment_is_sound(out, scene["duration"]):
+        # Encoded once, renamed, and still short of its scene. Do not hand a short
+        # segment to the mux where it will look finished and shift every later
+        # scene; rebuild it once from a clean temp file, then refuse.
+        os.remove(out)
+        if os.path.exists(out + ".key"):
+            os.remove(out + ".key")
+        res = _run(cmd)
+        if res.returncode == 0 and os.path.exists(tmp):
+            os.replace(tmp, out)
+            with open(out + ".key", "w", encoding="utf-8") as fh:
+                fh.write(key)
+        if not _segment_is_sound(out, scene["duration"]):
+            measured = _segment_seconds(out) if os.path.exists(out) else None
+            raise SystemExit(
+                f"segment {sid} measures {measured}s against a scene of "
+                f"{float(scene['duration']):.3f}s after two encodes; a short "
+                f"segment splices cleanly and shows up only as a film that runs "
+                f"short of its audio")
     return out
 
 
