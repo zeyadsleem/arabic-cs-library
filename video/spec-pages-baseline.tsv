@@ -1,0 +1,8 @@
+# Specs whose page the build does not emit, and the page each claims.
+# A queue, not an allowlist: a row whose spec resolves is a stale row and fails.
+# Empty this list by fixing the page a spec points at, not by deleting rows.
+video/specs/fullstack-open-ar/0-b-fundamentals-of-web-apps.json	content/0/part0b.md
+video/specs/sicp/2-1-data-abstraction.json	content-src/sicp/c2-building-abstractions-with-data/2-1.md
+video/specs/sicp/3-1-local-state.json	content-src/sicp/c3-modularity-objects-and-state/3-1.md
+video/specs/sicp/4-1-metacircular-evaluator.json	content-src/sicp/c4-metalinguistic-abstraction/4-1.md
+video/specs/sicp/5-1-register-machines.json	content-src/sicp/c5-computing-with-register-machines/5-1.md
