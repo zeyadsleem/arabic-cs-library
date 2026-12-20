@@ -1014,7 +1014,9 @@ def main(argv=None):
             # The gate compares the delivered file with the standard, not with
             # whatever ceiling the limiter was handed: lowering --true-peak must
             # not lower the bar the file has to clear.
-            return qc.gate_audio(video_path) if has_audio else []
+            return (qc.gate_audio(video_path,
+                                  closing_pad=tail_for(spec["scenes"][-1]))
+                    if has_audio else [])
         if name == "cuts":
             return qc.gate_cuts(video_path, starts, pngs, work, intended_dips=len(built) - 1)
         if name == "poster":

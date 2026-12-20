@@ -26,6 +26,16 @@ class ClosingTail(unittest.TestCase):
         self.assertFalse(hasattr(qc, "TAIL"), "qc must not keep its own copy of the tail")
         self.assertFalse(hasattr(qc, "LEAD"), "qc must not keep its own copy of the lead")
 
+    def test_the_dead_air_cap_allows_the_builders_own_pad(self):
+        # The pad and the clip's own tail merge into one span at the end of the
+        # film, so the cap there has to be the dead-air limit plus the pad.
+        self.assertEqual(qc.silence_cap(80.4, 80.4, build.CLOSING_TAIL),
+                         qc.SILENCE_MAX + build.CLOSING_TAIL)
+
+    def test_interior_dead_air_keeps_the_plain_cap(self):
+        self.assertEqual(qc.silence_cap(40.0, 80.4, build.CLOSING_TAIL), qc.SILENCE_MAX)
+        self.assertEqual(qc.silence_cap(80.4, 80.4, 0.0), qc.SILENCE_MAX)
+
 
 if __name__ == "__main__":
     unittest.main()

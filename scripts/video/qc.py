@@ -2673,7 +2673,22 @@ def size_warning(video, line=PER_FILE_REPORT_BYTES):
     return None
 
 
-def gate_audio(video, true_peak=TRUE_PEAK_MAX):
+def silence_cap(end, total, closing_pad=0.0):
+    """The dead-air cap for one span, with the builder's own pad allowed for.
+
+    A closing scene's pad is written after the narration, so the pad and the
+    clip's own trailing silence merge into a single span. Capping that span at
+    SILENCE_MAX refuses every closing card the moment the pad reaches the cap,
+    which it now does. Interior dead air keeps the plain cap: the allowance is
+    for the span the builder itself padded, and the pad is asked of the builder
+    rather than copied here.
+    """
+    if closing_pad and total is not None and end >= total - 0.15:
+        return SILENCE_MAX + closing_pad
+    return SILENCE_MAX
+
+
+def gate_audio(video, true_peak=TRUE_PEAK_MAX, closing_pad=0.0):
     problems = []
     stats = loudness(video)
     if stats:
@@ -2690,8 +2705,14 @@ def gate_audio(video, true_peak=TRUE_PEAK_MAX):
     top = max_volume(video)
     if top is not None and top < -12:
         problems.append(f"max volume {top} dB: the narration is barely there")
+    total = None
+    try:
+        total = float(probe(video).get("format", {}).get("duration"))
+    except (AttributeError, TypeError, ValueError):
+        total = None
     for start, end in silence_spans(video):
-        if end - start > SILENCE_MAX:
+        cap = silence_cap(end, total, closing_pad)
+        if end - start > cap:
             problems.append(f"silence {start:.1f}-{end:.1f}s ({end - start:.1f}s long)")
     return problems
 
