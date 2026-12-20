@@ -106,6 +106,18 @@ BIDI = dict.fromkeys(map(ord, '\u2066\u2067\u2068\u2069\u200e\u200f'
                               '\u202a\u202b\u202c\u202d\u202e'), None)
 
 
+def card_key(text):
+    """norm() with the renderer's ' · ' read as whitespace.
+
+    The card joins the credit, a book's rights group and the translation sentence with
+    " · ", while required_credit in video/licences.tsv carries the same content without
+    that separator. Comparing the raw strings failed every card of a book whose row puts
+    its rights group in parentheses - 27 use-the-index-luke cards - on the separator
+    alone, and the wave budget then hid them.
+    """
+    return norm(text).replace(' · ', ' ')
+
+
 def norm(text):
     return ' '.join((text or '').translate(BIDI).split())
 
@@ -316,25 +328,41 @@ def main():
         for row in csv.DictReader(open(BUDGET, encoding='utf-8'), delimiter='\t'):
             budget[(row['book'], row['card_id'])] = row
 
+    try:
+        served = set(json.load(open(MAP, encoding='utf-8'))['videos'])
+    except (OSError, ValueError, KeyError):
+        served = set()
+
     debt = {}
     if os.path.exists(DEBT):
         for row in csv.DictReader(open(DEBT, encoding='utf-8'), delimiter='\t'):
             debt[(row['book'], row['card_id'])] = row
 
     cards = []
+    card_site = {}
     for path in sorted(glob.glob(os.path.join(REPO, 'video/specs/**/*.json'), recursive=True)):
         spec = json.load(open(path, encoding='utf-8'))
         book = spec.get('book')
+        # The page this spec's card would ship on, so a spec-debt row can be checked
+        # against the world instead of against whether the card happens to fail.
+        page = (spec.get('provenance') or {}).get('page') or ''
+        stem = os.path.basename(page).rsplit('.', 1)[0]
+        site = None
+        if page.startswith('content/') and '--' in stem:
+            chapter, slug = stem.split('--', 1)
+            site = '/book/%s/%s/%s/' % (book, chapter, slug)
         for scene in spec.get('scenes') or []:
             if scene.get('template') != 'closing':
                 continue
             cards.append((book, scene.get('id') or '?', norm(scene.get('note')), path))
+            card_site[(book, scene.get('id') or '?')] = site
 
     deeds = load_deeds()
     findings = []
     holes = []
     info = []
     budgeted = set()
+    budget_unseen = []
     owed = set()
     by_book = {}
     families = {}
@@ -370,7 +398,7 @@ def main():
         misses = []
 
         # 1. credit - the row's own credit string, as the card prints it.
-        if required not in printed:
+        if card_key(required) not in card_key(printed):
             misses.append(('credit', 'the printed line does not carry the required credit %r'
                            % required))
 
@@ -469,18 +497,34 @@ def main():
             findings.append([book, card_id, 'STALE-EXCEPTION',
                              'recorded as %r but the card no longer fails %s'
                              % (row.get('reason', ''), assertion)])
+    # A budget row this gate no longer fails is not a row to take out. The budget records
+    # films owed a re-cut: their cards were built before the renderer added a book's terms
+    # group, so the frame the archive serves lacks it even though the spec renders it now.
+    # This gate reads the rendered line and cannot see a film's pixels, so "the card no
+    # longer fails here" is not evidence that the debt is paid - and deleting the row would
+    # erase the only record of it. Printed on every run, with the row's reason, so the debt
+    # stays visible instead of going quiet the moment this gate stopped failing it.
     for (book, card_id), row in sorted(budget.items()):
         if (book, card_id) not in budgeted:
-            findings.append([book, card_id, 'STALE-BUDGET',
-                             'budgeted as %r but the card no longer fails anything; '
-                             'take it out of the budget by hand'
-                             % (row.get('reason', ''),)])
+            budget_unseen.append((book, card_id, row.get('reason', '')))
+    # A spec-debt row says the card's page is not served, and that is a fact about the map,
+    # not about whether the card fails. Judging it by the failure meant the row went "stale"
+    # the moment the credit comparison stopped failing on the renderer's separator, which
+    # said nothing about the page. The claim is checked here instead: still absent from the
+    # map, the row holds and is printed; present in the map, the row is stale and is a
+    # finding, because the spec's page is served now and the debt is paid.
+    debt_unseen = []
     for (book, card_id), row in sorted(debt.items()):
-        if (book, card_id) not in owed:
+        if (book, card_id) in owed:
+            continue
+        site = card_site.get((book, card_id))
+        if site and site not in served:
+            debt_unseen.append((book, card_id, site))
+        else:
             findings.append([book, card_id, 'STALE-DEBT',
-                             'recorded as spec debt but the card no longer fails anything; '
-                             'take it out of the debt list by hand'
-                             % ()])
+                             'recorded as spec debt, but its page %s is served now - the '
+                             'spec claims a page the map carries, so the debt is paid'
+                             % (site or '(no page recorded)')])
 
     # Where the reserved statement belongs is a column, not a rule of the gate: the row
     # says either "every card" or the pages it is printed on, with the evidence beside it.
@@ -535,6 +579,17 @@ def main():
             print('  %-28s cards %3d  no-credit %3d  uri %3d  no-attrib %3d  no-marker %3d  excepted %3d'
                   % (book, s['cards'], s['credit'], s['uri'], s['attribution'], s['marker'],
                      s['excepted']))
+    if debt_unseen:
+        print('%d spec-debt card(s) still have no served page, so the row holds and the card '
+              'is not a finding:' % len(debt_unseen))
+        for book, card_id, site in debt_unseen:
+            print('  DEBT-NO-PAGE %s/%s - %s' % (book, card_id, site))
+    if budget_unseen:
+        print('%d budget row(s) this gate no longer fails, because the card renders correctly '
+              'now. They record films owed a re-cut, which this gate cannot see - they stay '
+              'until the films are re-cut:' % len(budget_unseen))
+        for book, card_id, reason in budget_unseen:
+            print('  BUDGET-UNSEEN %s/%s - %s' % (book, card_id, reason[:110]))
     if budgeted:
         print('%d card(s) in the wave budget, re-cut owed and not findings: %d book(s)'
               % (len(budgeted), len({b for b, _ in budgeted})))
