@@ -5469,8 +5469,8 @@
       "poster": "/media/use-the-index-luke/sql-anatomy-slow-indexes--index-poster.jpg",
       "captions": "/media/use-the-index-luke/sql-anatomy-slow-indexes--index.ar.vtt",
       "duration": "2:22",
-      "bytes": 3362910,
-      "sha256": "83cf02c93808f9635613160df1ec91d5cc16136684595320d66c42533395f3cb",
+      "bytes": 3390093,
+      "sha256": "2ac20543661051ba3cc3e817a786424f11fe9d292348841f9998d9a34360c1f6",
       "added": "2026-12-13"
     },
     "/book/use-the-index-luke/sql-anatomy-the-leaf-nodes/index/": {
@@ -5479,8 +5479,8 @@
       "poster": "/media/use-the-index-luke/sql-anatomy-the-leaf-nodes--index-poster.jpg",
       "captions": "/media/use-the-index-luke/sql-anatomy-the-leaf-nodes--index.ar.vtt",
       "duration": "2:34",
-      "bytes": 3881908,
-      "sha256": "2aac3ff78e6700720c95bfdde5938217125c73cca24349d2672b17273c443263",
+      "bytes": 3971667,
+      "sha256": "4f1d55651a4f80e8898e1c7085493371776b9eeee59cada28e6c4701df526444",
       "added": "2026-12-13"
     },
     "/book/use-the-index-luke/sql-anatomy-the-tree/index/": {
@@ -5489,8 +5489,8 @@
       "poster": "/media/use-the-index-luke/sql-anatomy-the-tree--index-poster.jpg",
       "captions": "/media/use-the-index-luke/sql-anatomy-the-tree--index.ar.vtt",
       "duration": "2:37",
-      "bytes": 3905106,
-      "sha256": "80d4a6aefd045ff1453daa3fe7d6a2da95284a110b1aadfbb0175873d9c66c58",
+      "bytes": 3981409,
+      "sha256": "a8a2e099a69b202e04c86f9efc52b2573c1ac8055ec668dd43864fdbeb13b8ee",
       "added": "2026-12-13"
     },
     "/book/use-the-index-luke/sql-anatomy/index/": {
@@ -5509,8 +5509,8 @@
       "poster": "/media/use-the-index-luke/sql-join-hash-join-partial-objects--index-poster.jpg",
       "captions": "/media/use-the-index-luke/sql-join-hash-join-partial-objects--index.ar.vtt",
       "duration": "3:00",
-      "bytes": 4288734,
-      "sha256": "e0a34fd699f7b1023efc11bb4a7a8cd3866a728746f0508667cf273e3f5a944b",
+      "bytes": 4310950,
+      "sha256": "785854469125229752b3b48b6b88546d15ee1f3a29040bad33d2529a88d426f6",
       "added": "2026-12-14"
     },
     "/book/use-the-index-luke/sql-join-sort-merge-join/index/": {
@@ -5519,8 +5519,8 @@
       "poster": "/media/use-the-index-luke/sql-join-sort-merge-join--index-poster.jpg",
       "captions": "/media/use-the-index-luke/sql-join-sort-merge-join--index.ar.vtt",
       "duration": "1:54",
-      "bytes": 2693193,
-      "sha256": "0d1d3a365e4ee599476ed0d973c48b91d7ae9cb505b7655fde838d7b2d1b7b9d",
+      "bytes": 2708941,
+      "sha256": "b1bf239f757dffb8b56cd2e730a81e7fabb25bdcbbe691b40280a5373ca04c2f",
       "added": "2026-12-14"
     },
     "/book/use-the-index-luke/sql-preface/index/": {
@@ -5529,8 +5529,8 @@
       "poster": "/media/use-the-index-luke/sql-preface--index-poster.jpg",
       "captions": "/media/use-the-index-luke/sql-preface--index.ar.vtt",
       "duration": "2:00",
-      "bytes": 2837992,
-      "sha256": "0b24687c798490460a0d38b2e9da57b940c1027e635b1126859c7cb08ee62119",
+      "bytes": 2891520,
+      "sha256": "f0b4eb9dba6c9e4dbc269ed25163734e6165065f856ceb36a7b7f4e01accb5af",
       "added": "2026-12-13"
     },
     "/book/use-the-index-luke/sql-testing-scalability/index/": {
@@ -5538,8 +5538,8 @@
       "src": "https://archive.org/download/arabic-cs-library-videos/use-the-index-luke--sql-testing-scalability.mp4",
       "poster": "/media/use-the-index-luke/sql-testing-scalability-poster.jpg",
       "duration": "1:44",
-      "bytes": 2629569,
-      "sha256": "4ff2fa537819fc4aa9214a0f73e51d17da90b9f78e328b256b2dc996f4cfa2e6",
+      "bytes": 2685915,
+      "sha256": "3ca0fd9c7e209a85486f464dde6647f9fa6492974b0a7438e642036dfa267e24",
       "added": "2026-12-14"
     },
     "/book/use-the-index-luke/sql-where-clause-bind-parameters/index/": {
