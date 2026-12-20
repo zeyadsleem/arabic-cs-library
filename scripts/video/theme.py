@@ -179,6 +179,15 @@ def page(body, state, extra="", head_right=DEFAULT_HEAD_RIGHT,
     # The head steps its type down until both fields fit beside each other with the gutter
     # intact. Clipping was the first fix and it deleted the gloss off ch27's frame; a smaller
     # head keeps every word and is what a reader can still read.
+    # A gloss that carries Arabic guillemets renders its closing paren outside them - the
+    # bidi run reorders the two pairs and the tail reads \u00ab\u00bb)( - because the guillemets and
+    # the bracket around them fall into one run. Each quoted run is isolated instead, so the
+    # bracket stays outside the quote and the words are untouched: the fix that worked on the
+    # closing note, applied to the head.
+    head_left = re.sub(r"\u00ab([^\u00bb]*)", "\u2068\u00ab\\1", head_left) + ""
+    head_left = re.sub(r"(\u00ab[^\u2069]*)\u00bb", "\\1\u00bb\u2069", head_left)
+    head_right = re.sub(r"\u00ab([^\u00bb]*)", "\u2068\u00ab\\1", head_right)
+    head_right = re.sub(r"(\u00ab[^\u2069]*)\u00bb", "\\1\u00bb\u2069", head_right)
     head_px = fit_head(head_left, head_right)
     extra = ".head{font-size:%dpx}" % head_px + (extra or "")
     head = HEAD_TMPL.format(left='<bdi dir="ltr">%s</bdi>' % head_left,
