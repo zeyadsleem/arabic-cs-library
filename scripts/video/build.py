@@ -677,6 +677,36 @@ def publish_assets(spec, poster_path, video_path):
                                     os.path.relpath(dst, repo)), flush=True)
 
 
+def spec_commit_note(spec_path, repo=None):
+    """A line when the spec on disk is not the spec in the commit, or None.
+
+    The build writes measured durations back into the spec, and that write-back is a
+    working-tree change. Unless the builder commits it, the branch keeps the estimates the
+    build already overrode - and every check downstream then trusts numbers the pipeline
+    itself replaced. react-19-compiler-guide shipped that way: the spec declared 23.8, 21.2,
+    25.1 and 26.4 seconds for clips that measure 33.4, 36.2, 38.2 and 37.6.
+
+    A number the pipeline measures should not depend on someone noticing it, so the film's
+    own report says whether the two agree.
+    """
+    repo = repo or os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+    rel = os.path.relpath(os.path.abspath(spec_path), repo)
+    try:
+        tracked = subprocess.run(["git", "-C", repo, "ls-files", "--error-unmatch", rel],
+                                 capture_output=True)
+    except OSError:
+        return None
+    if tracked.returncode != 0:
+        return ("spec: %s is not tracked by git, so this film's numbers live only on this box"
+                % rel)
+    diff = subprocess.run(["git", "-C", repo, "diff", "--quiet", "HEAD", "--", rel])
+    if diff.returncode == 1:
+        return ("spec: %s differs from the commit - the build's write-back is in the working "
+                "tree only, so commit it with the film or the branch keeps the estimates the "
+                "build overrode" % rel)
+    return None
+
+
 def assert_mux_outputs(video_path, poster_path):
     """A mux that produced a video without its poster did not finish.
 
@@ -1221,6 +1251,9 @@ def main(argv=None):
     if pending:
         print("  pending:", ", ".join(pending),
               "(run --stage gates --resume for the rest)")
+    commit_note = spec_commit_note(args.spec)
+    if commit_note:
+        print("  " + commit_note)
     # The gates prove the film is internally correct. Nothing in them proves its
     # assets reached the site, and on 17 Dec six ch05 films were built, gated,
     # uploaded and unplayable for an afternoon because their poster and caption
