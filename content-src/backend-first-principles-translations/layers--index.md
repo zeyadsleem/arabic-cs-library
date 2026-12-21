@@ -1,5 +1,6 @@
 ---
 title: "The handler, the service and the repository (ما يحدث داخل الخادم: دورة حياة الطلب)"
+name: "الوسائط وسياق الطلب"
 ---
 
 ## A short journey many never see (رحلة قصيرة يجهلها كثيرون)

@@ -1,6 +1,10 @@
 ---
 title: "What HTTP is, its evolution, and its messages (ما HTTP، وكيف تطوّر، وكيف تبدو رسائله)"
 lang: ar
+# name is the closing card's name for this page, for the card renderer and the
+# gate only. It never reaches the title tag, the h1, a listing, the sitemap, the
+# search index or an og: tag; the page keeps printing `title` everywhere it did.
+name: "فهم HTTP: من هنا تبدأ هندسة الخلفية"
 source: "https://www.youtube.com/watch?v=a3C1DMswClQ&t=0s"
 ---
 

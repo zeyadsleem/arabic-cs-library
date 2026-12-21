@@ -1,5 +1,6 @@
 ---
 title: "Multipart uploads: why one PUT is not enough (الرفع متعدد الأجزاء: لماذا لا يكفي PUT واحد)"
+name: "الرفع من المتصفّح مباشرةً"
 ---
 
 ## What remains from the first part (ما بقي من الجزء الأول)

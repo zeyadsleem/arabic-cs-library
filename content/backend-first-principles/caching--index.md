@@ -1,6 +1,10 @@
 ---
 title: "What caching is and why it exists (ما التخزين المؤقت ولماذا يقوم عليه الأداء)"
 lang: ar
+# name is the closing card's name for this page, for the card renderer and the
+# gate only. It never reaches the title tag, the h1, a listing, the sitemap, the
+# search index or an og: tag; the page keeps printing `title` everywhere it did.
+name: "أين يعيش التخزين المؤقت"
 source: "https://www.youtube.com/watch?v=estH64OkwxU&t=0s"
 ---
 

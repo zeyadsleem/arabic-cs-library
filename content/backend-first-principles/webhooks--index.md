@@ -1,6 +1,10 @@
 ---
 title: "When polling is not the answer (Webhooks: حين ينادي الخادم خادمك)"
 lang: ar
+# name is the closing card's name for this page, for the card renderer and the
+# gate only. It never reaches the title tag, the h1, a listing, the sitemap, the
+# search index or an og: tag; the page keeps printing `title` everywhere it did.
+name: "التسليم والتحقّق"
 source: "https://www.youtube.com/watch?v=eWM0CVReP04&t=0s"
 ---
 
