@@ -1,8 +1,17 @@
-# Generated JSON repeats its source page verbatim, so a string that looks like a
-# secret is reported twice: once where it lives and once in the build output made
-# from it. Only the generated tree is skipped. `content/` and `content-src/` keep
-# being scanned, because that is where a real secret would live.
+# What GitGuardian should not scan, and why.
+#
+# src/lib/generated/sections/ holds the generated section JSON for the books, one line of
+# JSON per page, written by scripts/build-content.mjs from the books' own markdown. Nothing
+# hand-written lives under that path - you can check the claim by looking at what generates
+# it - and every string in those files that looks like a credential is a lesson about
+# credentials: kinney__aws--the-problem-with-hardcoded-secrets is a lesson about hardcoded
+# secrets, hono__helpers--jwt is the JWT helper page, open-workbook-cryptology__ch03 is a
+# chapter on RSA. Because each file is a single line, adding one key rewrites the whole line
+# and the diff shows the entire file as new, so the detector reads the lesson as a secret.
+#
+# The path is deliberately this narrow. A real secret in a hand-written file must still be
+# caught, so this ignores the generated directory and not src/lib and not the repository.
 version: 2
 secret:
   ignored_paths:
-    - 'src/lib/generated/**'
+    - src/lib/generated/sections/**
