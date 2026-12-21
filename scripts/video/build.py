@@ -617,7 +617,7 @@ def check_clips(spec, audio_dir):
                          + "\n  ".join(problems))
 
 
-GATE_NAMES = ("render", "media", "audio", "voice", "cuts", "poster", "captions")
+GATE_NAMES = ("render", "media", "audio", "voice", "cuts", "poster", "captions", "complete")
 
 # How close a hand-written poster.at may sit to its reveal before the build warns.
 # The derivation itself samples at reveal - 0.6s, so a literal inside this margin
@@ -720,6 +720,53 @@ def caption_coverage_gate(cue_list, total, closing_pad=TAIL):
     """
     why = caps.coverage_problem(cue_list, total, closing_pad=closing_pad)
     return [why] if why else []
+
+
+def unfinished_artifact_problem(video_path):
+    """Why this path is not a finished film, or None.
+
+    A mux cut off mid-concatenation leaves <film>.mp4.part.mp4 AT the final path, not
+    beside it. That file measures about 0.2 dB quiet and nothing else about it is
+    wrong, so every gate passes it and a film built from it ships short and silent at
+    the end. The name is the only thing that says the encode is unfinished, which is
+    why the refusal is by name and runs before any gate reads the file.
+    """
+    if ".part." not in os.path.basename(video_path or ""):
+        return None
+    return (f"{video_path} is an unfinished encode, and its own name says so.\n"
+            f"  rm {video_path}\n"
+            f"  then rebuild the mux. A .part at the final path is a concatenation that\n"
+            f"  stopped mid-stream; it passes the gates because they were written for a\n"
+            f"  finished film, so nothing else will catch it.")
+
+
+def completeness_problem(measured, declared, tolerance=DELIVERED_TOLERANCE):
+    """Why a built film does not contain all of its own scenes, or None.
+
+    A film that stops before its last scene passes every other gate: the frames it has
+    are right, the audio is right, the poster is right, and the caption track covers
+    the picture it has. Six published films are in exactly that state - the last card
+    is a content card and the closing card is simply absent.
+    """
+    if measured is None:
+        return "the film's duration could not be measured, so its completeness is unknown"
+    if measured < declared - max(tolerance, 0.02 * declared):
+        return ("the film runs %.2fs against %.2fs declared: %.2fs of its own scenes are not "
+                "in it, which is how a film ends on a content card instead of its closing card"
+                % (measured, declared, declared - measured))
+    return None
+
+
+def ending_problem(spec):
+    """Why a spec's last scene is not the card the film should end on, or None."""
+    scenes = spec.get("scenes") or []
+    if not scenes:
+        return "the spec has no scenes"
+    last = (scenes[-1].get("template") or "").strip()
+    if last == "closing":
+        return None
+    return ("the last scene is a %r card, not a closing card: the film would end without "
+            "its credit and the way onward" % last)
 
 
 def short_clip_gate(spec, clip_durations):
@@ -1143,6 +1190,8 @@ def main(argv=None):
             f"  then --stage mux --resume  (the segments are already built)\n"
             f"  A pre-raise file left at the final path measures about 0.2 dB quiet\n"
             f"  and passes every gate, so it is never resumed from.")
+    if unfinished_artifact_problem(video_path):
+        raise SystemExit(unfinished_artifact_problem(video_path))
     vtt_path = os.path.join(out_dir, f"{stem}.ar.vtt")
     srt_path = os.path.join(out_dir, f"{stem}.ar.srt")
 
@@ -1289,6 +1338,10 @@ def main(argv=None):
             return qc.gate_cuts(video_path, starts, pngs, work, intended_dips=len(built) - 1)
         if name == "poster":
             return qc.gate_poster(poster_path) + poster_problems
+        if name == "complete":
+            notes = [ending_problem(spec),
+                     completeness_problem(ffprobe_duration(video_path), declared_total(spec))]
+            return [n for n in notes if n]
         if name == "captions":
             caption_notes.extend(caps.boundary_notes(cue_list, pauses))
             return (qc.gate_captions(caps.qc_cues(cue_list, total))
