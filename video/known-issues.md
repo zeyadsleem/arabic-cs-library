@@ -1983,3 +1983,31 @@ film from a spec, not repairing a cut one.
 This is also the case that shows the shape rules are one-sided: `check_spec_stub`'s half rule fails
 a spec that is under half its film, and a spec three times its film's length passes every shape
 test. Nothing in the tree catches a spec that describes a film nobody built.
+
+## Eighty of the Mathematics for CS pages carry no heading the math check can see
+
+`node scripts/check-mcs.mjs` exits 1 over the 219 pages of `content/mathematics-for-cs`: 139 ok,
+80 failed, and all 80 fail for the same reason, `- no heading`. The check's job is the extraction
+that seeded this book — KaTeX rendering, an Arabic declaration, Arabic prose — so a page with no
+heading is not the failure it was written to catch. The first thing to settle is whether those 80
+pages really carry no heading or whether the check reads headings from somewhere these pages do
+not write them; the two answers lead to different work.
+
+Counted at 89c0183e044, 21 Dec. A report, not a gate: 80 of 219 is a queue to work through, and
+wiring it now blocks every build until the queue drains. The first five, for whoever picks it up:
+ch01-what-is-a-proof--sec-axiomatic-method.md, ch01-what-is-a-proof--sec-predicates.md,
+ch01-what-is-a-proof--sec-proof-by-contradiction.md, ch03-logical-formulas--sec-sat-problem.md,
+ch04-math-data-types--sec-sequences.md.
+
+## 110 glossary rows point at a page whose headword is a different word
+
+`node scripts/check-glossary-pointers.mjs --all` exits 1 over 47 courses and 9,183 rows: no
+firstPage 0, page missing 0, stub page 3, other number 110 (103 by skeleton), suspicious 16,
+headword absent 22. The categories are kept apart on purpose — a row pointing at a page that does
+not exist is a different defect from a page that exists and carries a different form of the word —
+and 103 of the 110 are the skeleton form: a generated form standing where the page's own word
+belongs, the same class the waw and closing-card work kept turning up.
+
+Counted at 89c0183e044, 21 Dec. A report, not a gate: 110 findings across 9,183 rows is a queue.
+The 3 stub pages cannot establish absence at all, so they are neither defect nor clearance until
+the stub is filled.
