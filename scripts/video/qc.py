@@ -943,7 +943,7 @@ def _stems_in_order(needles, haystack):
     return i == len(needles)
 
 
-def gate_closing_byline(spec, page_titles):
+def gate_closing_byline(spec, page_titles, second_reference=None):
     """A closing card's Arabic byline must name the page it points at, in its own words.
 
     The byline carries the destination chapter's name, and the destination page
@@ -988,6 +988,17 @@ def gate_closing_byline(spec, page_titles):
     bites where someone is already working and can fix it in the same commit, and
     the standing count shrinks by attrition whenever one of those cards is re-cut
     for any reason.
+
+    The first reference is the label, and a page title written "<Latin> (<Arabic>)"
+    has a second half that is also the page's own words. second_reference is that
+    title, tried only when the label comparison fails, so a byline that is a
+    shortening of either half names the page it hands forward to. hono's
+    cloudflare-workers card settled it: it prints الصفحة التالية · Cloudflare Workers
+    and the page is titled "Cloudflare Workers (بيئة تشغيل JavaScript على الحافة)",
+    printing the Latin name in its title and again in its first sentence, while its
+    label is the Arabic name. Comparing the label alone called a correct card a
+    naming defect. A byline that matches neither half still fails, which is what
+    keeps this a corrected comparison rather than a lowered bar.
     """
     problems = []
     for scene in spec.get("scenes") or []:
@@ -1011,6 +1022,10 @@ def gate_closing_byline(spec, page_titles):
             # while the text gates forbid printing it, so where the destination has
             # that shape the byline is judged on its contiguous run and the case is
             # recorded as a lead rather than a failure.
+            alt = (second_reference.get(key) if second_reference is not None and key
+                   else None)
+            if alt and alt != title and _stems_in_order(needles, _stem_tokens(alt)):
+                continue
             if _needs_two_shapes(title) and _latin_run_of(arabic, title):
                 LEAD_TWO_SHAPES.append((byline.strip(), title))
                 continue
