@@ -14,7 +14,11 @@ import os
 import tempfile
 import unittest
 
-from PIL import Image
+try:
+    from PIL import Image
+except ImportError:  # the runner may have no Pillow
+    # The guard at the end of this file prints the count and skips the module.
+    Image = None
 
 from scripts.video import build, qc
 
@@ -113,3 +117,8 @@ class TheRunnerPassesTheHeadThrough(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+# The runner may have no Pillow; say so with a count rather than failing at import.
+from test_deps import guard as _guard
+_guard(__name__, ["PIL"], globals())
