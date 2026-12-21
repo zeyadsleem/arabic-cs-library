@@ -104,6 +104,30 @@ cannot see, and a reviewer will: a scene that repeats the card's items word for
 word, a scene whose narration describes a different page, and a closing card
 that points somewhere true but not useful.
 
+## The per-scene pixel knobs
+
+Five fields set the size of what a scene paints, and they are per scene, not per
+book: `title_px` (the card's own line), `item_px` and `item_pad` (the three
+items and the space between them), `note_px` (the credit line) and `code_px` (a
+code listing). Nothing validates a value except the render gate measuring the
+painted card, which is the right coverage: it refused a `code_px` of 25, 21 and
+19 and passed at 18, because the question is whether the longest line fits, not
+whether the number is in a range.
+
+`code_px` exists as a knob at all because a listing's longest line is the page's,
+not ours - the comment on `code_html` in `scenes.py` says so - and it is set on
+one spec by convention rather than by a rule.
+
+A scene can also carry fields that `check_spec.py` never names, so no gate knows
+their meaning: `kicker` and `kicker_en`, `eyebrow` and `eyebrow_en`, `title_en`,
+`title_dir`, `items`, `note`, `keep_headline`, `lede`, `rail`, `stats`,
+`code_caption` and `latin_title_only`. The render gate covers what they paint,
+not what they mean - `latin_title_only`, for instance, changes which string
+becomes the h1. The authoritative list of what a scene may carry is
+`grep -oE "scene(\.get\(|\[)[\"'][a-z_]+[\"']" scripts/video/scenes.py`; do
+not census the specs tree by hand, it is too large for a grep to answer
+honestly.
+
 ## The running head
 
 The head says where you are in the book and what you are watching. `head_right`
