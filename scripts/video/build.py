@@ -910,6 +910,13 @@ def main(argv=None):
                          "probes.json, the muxed file, and the gates already in qc.json")
     args = ap.parse_args(argv)
 
+    # Printed at build start, not only inside the voice gate: the gate runs per film, and a
+    # cached tree builds no films - so a count that only appears when something is built is a
+    # count nobody sees on almost every run, which is the same as not printing it.
+    _voice_note = voice.exemption_note()
+    if _voice_note:
+        print(_voice_note, flush=True)
+
     spec = json.load(open(args.spec, encoding="utf-8"))
     apply_licence_line(spec)
     check_clips(spec, args.audio_dir)
