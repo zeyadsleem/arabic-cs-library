@@ -85,7 +85,7 @@ def main():
         rel = os.path.relpath(path, REPO)
         page = os.path.basename(spec["provenance"]["page"])[:-3]
         key = "/book/%s/%s/" % (book, "/".join(page.split("--")))
-        statement = "هذه الترجمة مرخّصة بـ %s" % (row.get("licence_id") or "").strip()
+        statement = "هذه الترجمة مرخّصة بـ (%s)" % (row.get("licence_id") or "").strip()
         for scene in spec.get("scenes") or []:
             if scene.get("template") != "closing":
                 continue

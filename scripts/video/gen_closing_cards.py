@@ -79,7 +79,10 @@ def credit_line(row, deeds):
     # from the deed it names. Non-SA ids get no statement: attribution is the whole
     # obligation there, and an ND licence forbids the derivative outright.
     if is_sharealike(licence_id):
-        statement = "هذه الترجمة مرخّصة بـ %s" % licence_id
+        # The id prints as a token in parentheses: a licence statement names a
+        # licence, and a bare id runs on as prose. It also keeps the marker in the
+        # form the licence gate reads, so the credit line need not repeat it.
+        statement = "هذه الترجمة مرخّصة بـ (%s)" % licence_id
         if statement not in credit:
             credit = "%s · %s" % (credit, statement) if credit else statement
     return credit, uri
