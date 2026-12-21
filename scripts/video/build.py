@@ -1292,7 +1292,8 @@ def main(argv=None):
         if name == "captions":
             caption_notes.extend(caps.boundary_notes(cue_list, pauses))
             return (qc.gate_captions(caps.qc_cues(cue_list, total))
-                    + caption_coverage_gate(cue_list, total))
+                    + caption_coverage_gate(cue_list, total,
+                                           closing_pad=tail_for(spec["scenes"][-1])))
         raise SystemExit(f"unknown gate {name!r}; pick from {', '.join(GATE_NAMES)}")
 
     if args.stage == "all":
@@ -1416,7 +1417,18 @@ def main(argv=None):
           f"{prov['page_commit'][:11] or 'untracked'}, pipeline "
           f"{prov['pipeline_commit'][:11] or 'unknown'}"
           f"{' (dirty)' if prov['pipeline_dirty'] else ''}")
-    return 0 if (not failures or args.allow_fail) else 1
+    return gate_exit_code(failures, args.allow_fail)
+
+
+def gate_exit_code(failures, allow_fail):
+    """What the build exits with, given the gates that reported.
+
+    Named rather than written inline at the end of main(), because a build that
+    reports a failure and exits 0 is the defect this whole file exists to avoid,
+    and a decision buried inside a function that renders films cannot be tested.
+    --allow-fail relaxes the exit code and nothing else.
+    """
+    return 0 if (not failures or allow_fail) else 1
 
 
 if __name__ == "__main__":

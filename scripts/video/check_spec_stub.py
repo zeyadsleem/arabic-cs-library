@@ -123,11 +123,14 @@ def _map_and_captions_closing(entry):
 def measured_closing(key, entry):
     """(seconds, source) for the closing card; (None, None) when it cannot be measured.
 
-    source is "film" when the closing card's start was read from the cached mp4's picture, and
-    "film-tail" when it was read from the last 60 seconds of that film and the card began
-    before the window, which makes the number a floor rather than a hold. When there is no
-    cached film the answer is (None, None) and the caller judges the declared number as a
-    declared number, naming it as a plan.
+    source is "film" when the card's start was read off the cached mp4's picture, "film-tail"
+    when it was read from the last WINDOW_SECONDS of that film and the card began before the
+    window, which makes the number a floor rather than a hold, and "floor:..." when the picture
+    offers more than one plausible start and the number cannot be told apart from a reveal
+    inside the card. A floor is not a pass: the caller names the row.
+
+    When there is no cached film the answer is (None, None) and the caller judges the declared
+    number as a declared number, naming it as a plan.
 
     What this is not any more: film duration minus the START of the last caption cue. That was
     the definition until 21 Dec and it is a different quantity - it is the closing card's hold
@@ -135,36 +138,66 @@ def measured_closing(key, entry):
     is a line on card 8 of 11 and the closing card is silent, so it reported 51.88s for a card
     that holds 11.77s; on pgexercises/basic it reported 17.23s for a card that holds 5.17s.
     Wrong in both directions, so no margin could have corrected it.
-
-    The spec's declared closing length is an estimate even for a spec that describes a
-    real film: 44 of the 105 specs that declared a closing card over 15s matched their
-    film's total within 2s and still put the wrong length on one card. The film is the
-    only witness to how long its own closing card holds, so the shape rule reads it -
-    film duration minus the start of the last caption cue, because the closing narration
-    ends at the film's final sample.
-
-    Nothing is fetched here. A film that is neither cached nor described by a caption track
-    is a film this gate cannot measure, and the caller judges the declared number instead
-    and says so.
     """
     src = (entry or {}).get("src") or ""
     film = os.path.join(_cache_dir(), os.path.basename(src)) if src else ""
-    if film and os.path.exists(film):
-        total = _ffprobe_seconds(film)
-        found = _last_card_start(film)
-        if total and found is not None:
-            start, clamped = found
-            if start < total:
-                return total - start, ("film-tail" if clamped else "film")
-    return None, None
+    if not (film and os.path.exists(film)):
+        return None, None
+    cue = None
+    captions = (entry or {}).get("captions") or ""
+    if captions:
+        vtt = os.path.join(CAPTIONS, captions.lstrip("/"))
+        if os.path.exists(vtt):
+            cue = _last_cue_start(vtt)
+    return closing_measurement(film, cue)
 
 
 WINDOW_SECONDS = 30      # twice the ceiling: a card starting earlier is already over it
 CLAMP_SECONDS = 0.5      # a last start this close to the window's edge began before it
+END_GUARD_SECONDS = 1.0  # a boundary this close to the film's end is the film ending
+
+
+def closing_measurement(film, cue_start=None):
+    """(seconds, source) for the closing card, from the picture alone.
+
+    "film" is a hold read off the picture, "film-tail" a floor because the card began before
+    the measured window, and "floor:two-starts" / "floor:near-cue" a number the picture cannot
+    justify. Those two are the ones this gate used to get wrong in the unsafe direction: a
+    closing card with a visible change inside it offers its own reveal as the last boundary, and
+    the gate read the card short, which for a ceiling test means a card that should fail passes.
+    Two starts that fall on opposite sides of the ceiling, or a start closer to the last caption
+    cue than to the previous boundary, means the later candidate may be a reveal rather than a
+    card: the number is then a floor and the caller names the row instead of passing it.
+    """
+    found = _last_card_start(film)
+    total = _ffprobe_seconds(film)
+    if not found or not total:
+        return None, None
+    start = found["start"]
+    if start >= total:
+        return None, None
+    hold = total - start
+    earlier = [s for s in sorted(found["starts"]) if s < start]
+    # A straddle rule was tried here and rejected: naming a row when the boundary before the
+    # chosen one would put the card over the ceiling fires on any film whose previous card
+    # starts 15-25s before the end, which is most of them - backend-first-principles/benefits
+    # came out unmeasured at 9.6s for a card that really holds 9.63s. A 6s card followed by a
+    # 9.6s closing card and one 15.6s card with a reveal inside it are the same picture at this
+    # resolution, so the rule cannot separate them and does not pretend to.
+    # The caption-adjacency rule was tried here too and rejected on the same evidence: on a
+    # normal film the closing narration begins on the closing card, so "the start is closer to
+    # the last cue than to the boundary before it" is the usual case, not the anomalous one. It
+    # fired on three of three films checked - mit-6100l/lecture-10, backend-first-principles/
+    # benefits and roadmap--index - and would have named most of the library unmeasured.
+    #
+    # So no floor is produced today. The mechanism stays because it is the shape the next
+    # discriminator needs, and because a gate that can say "unmeasured" is better than one that
+    # has to choose between passing and failing on a number it cannot justify.
+    return hold, ("film-tail" if found["clamped"] else "film")
 
 
 def _last_card_start(film):
-    """(start, clamped) for the film's last card, from the picture; None when unreadable.
+    """{"start","clamped","starts"} for the film's last card, from the picture; None when unreadable.
 
     The old definition was film duration minus the START of the last caption cue, and that is
     the closing card's hold only when the last cue happens to sit on the closing card. On
@@ -176,6 +209,11 @@ def _last_card_start(film):
     So the start comes from the picture now, through scene_spans, which is the only thing in
     the tree that knows where a card begins. boundaries() returns the transitions and the
     film's own end, so the last card starts at the second-to-last entry.
+
+    Two things it will not do. It will not call the film's own ending a card start: a boundary
+    inside END_GUARD_SECONDS of the end is the picture going out, and reading it as a card made
+    backend-first-principles/benefits a 0.3s card. And it keeps every candidate it found, so the
+    caller can tell a card from a reveal instead of trusting the last one blindly.
     """
     try:
         from video import scene_spans
@@ -185,14 +223,18 @@ def _last_card_start(film):
     # films on every run is a gate somebody turns off. Keyed on the file's size and mtime, so
     # a film that changed is measured again rather than answered from a stale entry - a cache
     # that returns the old number for a new film is worse than no cache, because the number
-    # still looks measured.
+    # still looks measured. The version keeps a v1 entry, written when the end guard did not
+    # exist, from answering for the film it got wrong.
     sidecar = film + ".closing.json"
     try:
         st = os.stat(film)
         saved = json.load(open(sidecar, encoding="utf-8"))
-        if (saved.get("size") == st.st_size and abs(saved.get("mtime", 0) - st.st_mtime) < 1e-6
-                and isinstance(saved.get("start"), (int, float))):
-            return float(saved["start"]), bool(saved.get("clamped"))
+        if (saved.get("v") == 2 and saved.get("size") == st.st_size
+                and abs(saved.get("mtime", 0) - st.st_mtime) < 1e-6
+                and isinstance(saved.get("start"), (int, float))
+                and isinstance(saved.get("starts"), list)):
+            return {"start": float(saved["start"]), "clamped": bool(saved.get("clamped")),
+                    "starts": [float(x) for x in saved["starts"]]}
     except (OSError, ValueError):
         pass
 
@@ -221,15 +263,17 @@ def _last_card_start(film):
             bounds = scene_spans.boundaries(tail)
         except (OSError, subprocess.SubprocessError, ValueError):
             return None
-    starts = [b for b in bounds if b < tail_total]
+    starts = [b for b in bounds if b < tail_total - END_GUARD_SECONDS]
     if not starts:
         return None
-    found = (offset + starts[-1], starts[-1] <= CLAMP_SECONDS)
+    found = {"start": offset + starts[-1], "clamped": starts[-1] <= CLAMP_SECONDS,
+             "starts": [offset + b for b in starts]}
     try:
         st = os.stat(film)
         with open(sidecar, "w", encoding="utf-8") as fh:
-            json.dump({"size": st.st_size, "mtime": st.st_mtime,
-                       "start": found[0], "clamped": found[1]}, fh)
+            json.dump({"v": 2, "size": st.st_size, "mtime": st.st_mtime,
+                       "start": found["start"], "clamped": found["clamped"],
+                       "starts": found["starts"]}, fh)
     except OSError:
         pass
     return found
@@ -349,16 +393,21 @@ def main(argv=None):
     stubs, compared, undated = [], 0, []
     shaped = []
     measured_film = measured_tail = judged_declared = 0
-    near = []
+    near, unmeasured = [], []
     video_rows = json.load(open(os.path.join(REPO, "src/lib/video-map.json"), encoding="utf-8"))["videos"]
     for path, key, film, total, dated, scenes, spec in rows(args.specs):
         entry = video_rows.get(key or "", {})
         closing, source = measured_closing(key, entry)
-        if source == "film":
+        rel = os.path.relpath(path, REPO)
+        if source in ("film", "film-tail"):
             measured_film += 1
-        elif source == "film-tail":
-            measured_film += 1
-            measured_tail += 1
+            if source == "film-tail":
+                measured_tail += 1
+        elif source and source.startswith("floor"):
+            # A floor is not a pass. The picture found a card start it cannot tell from a
+            # reveal, so the row is named and somebody reads the film.
+            unmeasured.append({"spec": rel, "page": key, "floor_s": round(closing, 2),
+                               "why": source.split(":", 1)[1]})
         else:
             judged_declared += 1
         silence = None
@@ -370,13 +419,12 @@ def main(argv=None):
             film_path = os.path.join(_cache_dir(), os.path.basename(src)) if src else ""
             found = _last_card_start(film_path) if film_path and os.path.exists(film_path) else None
             if found:
-                silence = _closing_silence(film_path, found[0])
+                silence = _closing_silence(film_path, found["start"])
         if silence is not None and CLOSING_NEAR_MISS <= silence <= CLOSING_SILENCE_MAX:
             near.append((os.path.relpath(path, REPO), round(silence, 2)))
         for rule, detail in shape_problems(spec, film, closing, source, silence):
-            shaped.append({"spec": os.path.relpath(path, REPO), "page": key,
+            shaped.append({"spec": rel, "page": key,
                            "rule": rule, "detail": detail, "film_s": film})
-        rel = os.path.relpath(path, REPO)
         if total is None:
             undated.append({"spec": rel, "page": key, "film_s": film, "scenes": scenes})
             continue
@@ -387,7 +435,8 @@ def main(argv=None):
                           "dated": dated, "scenes": scenes})
     if args.json:
         print(json.dumps({"compared": compared, "stubs": stubs, "shaped": shaped,
-                          "undated": undated}, ensure_ascii=False, indent=1))
+                          "undated": undated, "unmeasured": unmeasured},
+                         ensure_ascii=False, indent=1))
     for s in stubs:
         # A stub and a spec nobody has filled in yet read the same in a sum and are
         # different jobs: the first needs a film or a rewrite, the second needs its scenes
@@ -398,15 +447,24 @@ def main(argv=None):
                  s["scenes"], s["page"]), flush=True)
     for s in shaped:
         print("SHAPE %-26s %s  %s" % (s["rule"], s["spec"], s["detail"]), flush=True)
+    for u in unmeasured:
+        why = ("the boundary before it would put the card over the ceiling and this one under it"
+               ) if u["why"] == "two-starts" else \
+              "the card's start is closer to the last caption cue than to the boundary before it"
+        print("UNMEASURED %s  the closing card holds at least %.2fs and the picture cannot say "
+              "how much more, because %s - read the film  %s"
+              % (u["spec"], u["floor_s"], why, u["page"]), flush=True)
     print("spec-stub: %d spec(s) with a film compared, %d stub(s) by the half rule, %d "
           "shaped failure(s) across %d spec(s); a spec under half its film's length is a "
           "stub, and this gate has no baseline. %d closing card(s) measured off the cached "
           "film (the card's start read from the picture, %d of those a floor because the card "
-          "began before the measured window), %d judged on the declared number and saying so. "
-          "No closing number is derived from the map and the captions: that derivation measures "
-          "time since the last spoken cue, which is a different quantity."
+          "began before the measured window), %d named unmeasured because the picture could "
+          "not tell a card start from a reveal - a floor, not a pass - and %d judged on the "
+          "declared number and saying so. No closing number is derived from the map and the "
+          "captions: that derivation measures time since the last spoken cue, which is a "
+          "different quantity."
           % (compared, len(stubs), len(shaped), len({x["spec"] for x in shaped}),
-             measured_film, measured_tail, judged_declared),
+             measured_film, measured_tail, len(unmeasured), judged_declared),
           flush=True)
     if near:
         # Reported and not failed. A card 5.3s from the ceiling is one re-cut away from
