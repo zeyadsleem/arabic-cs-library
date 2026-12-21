@@ -47,7 +47,6 @@ devops-roadmap	video/specs/devops-roadmap/projects--kubernetes-operator.json	/bo
 devops-roadmap	video/specs/devops-roadmap/projects--multi-environment-setup.json	/book/devops-roadmap/projects/multi-environment-setup/	d84ab1f95fe5531b675f7f0495ac418ba89a4c50ee7f070feb57567a4c5e9ad1	1:10
 devops-roadmap	video/specs/devops-roadmap/projects--release-automation.json	/book/devops-roadmap/projects/release-automation/	164235ec9ab01e197f9a9cec3f324bded1d3794181bc254c777c108c1de3badb	1:08
 discrete-math	video/specs/discrete-math/secintro-intro.json	/book/discrete-math/ch_intro/secintro-intro/	b4cf88407be58933d0fa2cbc292b971a369cbcba5af52491b2888f1e16a59df3	3:47
-hello-algo	video/specs/hello-algo/algorithms-are-everywhere.json	/book/hello-algo/chapter_introduction/algorithms_are_everywhere/	273919d0fb4af5821cc5493cd550d33f21d3b39d0535d5c929151782910b6570	3:31
 hello-algo	video/specs/hello-algo/chapter_array_and_linkedlist--array.json	/book/hello-algo/chapter_array_and_linkedlist/array/	606a879c9f5ded5ce0d2c75b454536e05f33682d93bdcb35c622abbcad6ca6de	2:19
 hello-algo	video/specs/hello-algo/chapter_array_and_linkedlist--index.json	/book/hello-algo/chapter_array_and_linkedlist/index/	f0442973d1e10d7ab8d78faa57971c9d8abf900907f875ca603f3d4759298687	1:44
 hello-algo	video/specs/hello-algo/chapter_array_and_linkedlist--linked_list.json	/book/hello-algo/chapter_array_and_linkedlist/linked_list/	4e0688175220d017d9cdaae298a8510e8df2eb3855882810d3ce24bb3af09865	2:31
@@ -62,7 +61,6 @@ hello-algo	video/specs/hello-algo/chapter_backtracking--subset_sum_problem.json	
 hello-algo	video/specs/hello-algo/chapter_backtracking--summary.json	/book/hello-algo/chapter_backtracking/summary/	751e07ade2fa1c7589acc832000eb7e6922f103c953460cfa897c7981a60de87	2:14
 hello-algo	video/specs/hello-algo/chapter_computational_complexity--index.json	/book/hello-algo/chapter_computational_complexity/index/	75f2779cc6ca47fbab9bc98bbfdf5604294df81a5ffd0bcd347b6b1a13dbdcaf	1:40
 hello-algo	video/specs/hello-algo/chapter_computational_complexity--iteration_and_recursion.json	/book/hello-algo/chapter_computational_complexity/iteration_and_recursion/	faa8a12de0101e6ff67df198b6b3116956c0cd48d199f4699efb133bf20db3ca	2:39
-hello-algo	video/specs/hello-algo/chapter_computational_complexity--performance_evaluation.json	/book/hello-algo/chapter_computational_complexity/performance_evaluation/	48aa8237b737f3b617d07d506292043ecc954741395a7c12e8e9a7fa15426b46	3:09
 hello-algo	video/specs/hello-algo/chapter_computational_complexity--space_complexity.json	/book/hello-algo/chapter_computational_complexity/space_complexity/	cd70b7a085472bbabaad12ac0237bcacebc5cec5ebf4fd674defb95240ac97f5	2:08
 hello-algo	video/specs/hello-algo/chapter_computational_complexity--summary.json	/book/hello-algo/chapter_computational_complexity/summary/	7cd634c864c8b5b918e520861275ddc3e4a3d9bbe205d8297c14357ac563eefa	1:51
 hello-algo	video/specs/hello-algo/chapter_computational_complexity--time_complexity.json	/book/hello-algo/chapter_computational_complexity/time_complexity/	a4319bcfb86bd5f7cd6a998c0312585c09150b42e707b883a6200b14435ded5e	2:59
@@ -106,11 +104,9 @@ hello-algo	video/specs/hello-algo/chapter_heap--heap.json	/book/hello-algo/chapt
 hello-algo	video/specs/hello-algo/chapter_heap--index.json	/book/hello-algo/chapter_heap/index/	3ca76dabe03e1e83fe48c77ed96a32453b4a15e7430e164da610d9259e16829c	1:44
 hello-algo	video/specs/hello-algo/chapter_heap--summary.json	/book/hello-algo/chapter_heap/summary/	f54c59b2836e03f72ae02ab210c113db9a624031fe83f3ff3bbe119319af86b0	1:56
 hello-algo	video/specs/hello-algo/chapter_heap--top_k.json	/book/hello-algo/chapter_heap/top_k/	ce7eee50220a7cbb14dfdd825357e7e817008382885a40d7b2b385d15d3cdefa	2:15
-hello-algo	video/specs/hello-algo/chapter_hello_algo--index.json	/book/hello-algo/chapter_hello_algo/index/	bddb9d531501d1c249fc320cb70ed1d5851a79131664feabe6beed486cd30ad2	3:06
 hello-algo	video/specs/hello-algo/chapter_introduction--index.json	/book/hello-algo/chapter_introduction/index/	e2f8e526ea13ac9c71df0250631520d07e48efc094e733cd6ec0ae03ddbc32c3	2:08
 hello-algo	video/specs/hello-algo/chapter_introduction--summary.json	/book/hello-algo/chapter_introduction/summary/	124a5bdd44c4045feba82c963433f581a40e6ad01af1ecb5496c1a2ea3e0ec52	2:29
 hello-algo	video/specs/hello-algo/chapter_introduction--what_is_dsa.json	/book/hello-algo/chapter_introduction/what_is_dsa/	3fb82bbc0a7300a4e1ea6271ee544edbc83576dacef7249b9c70e5635c97a4d5	2:35
-hello-algo	video/specs/hello-algo/chapter_preface--about_the_book.json	/book/hello-algo/chapter_preface/about_the_book/	2532ce54da3419734d24c0bc5ee557744b5db6c60afcb811bc9e2631bff7caef	3:09
 hello-algo	video/specs/hello-algo/chapter_preface--index.json	/book/hello-algo/chapter_preface/index/	6637494cd6bf8f212bfac624ca992dd9d3fd2409515395d33f0bfea8f6ff06b2	1:20
 hello-algo	video/specs/hello-algo/chapter_preface--suggestions.json	/book/hello-algo/chapter_preface/suggestions/	38c577caecd862fdf33459d211427dae0821bd860d6caca921991d4293be26c6	2:35
 hello-algo	video/specs/hello-algo/chapter_preface--summary.json	/book/hello-algo/chapter_preface/summary/	558b2b72954ac57203961df9b4f35e2e86698f6e7be09967a5d22c6cabd20aa9	1:28
