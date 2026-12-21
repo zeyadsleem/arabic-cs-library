@@ -400,3 +400,39 @@ class KeepHeadlineWhenThePromotionWraps(unittest.TestCase):
             source = fh.read()
         self.assertIn('"dirAuto"', source)
         self.assertIn('scene["keep_headline"] = True', source)
+
+
+class PromotedBylineSpeaksInTheCardsDirection(unittest.TestCase):
+    """A byline promoted into the headline slot is the card's voice, not a quotation.
+
+    aosabook's closing scenes carry no written title and put the destination's Latin
+    name in `byline`. The promotion lifts it into the headline slot; drawn with its own
+    direction it resolved LTR and sat at the left margin of a card that is right-aligned
+    everywhere else, with the right half of the headline band empty - seen on the
+    rendered card, not inferred. A note keeps the opposite rule: it quotes a foreign
+    credit and follows its own content.
+    """
+
+    def card(self, **scene):
+        from scripts.video import scenes
+        base = {"template": "closing", "id": "t", "eyebrow": "التالي", "eyebrow_en": "Next",
+                "title_en": "", "url": "/book/x/y/index/"}
+        base.update(scene)
+        return scenes.build(base)
+
+    def test_a_latin_byline_with_no_title_is_drawn_right_to_left(self):
+        html = self.card(title="", byline="Jitsi")
+        line = [l for l in html.splitlines() if '>Jitsi<' in l][0]
+        self.assertIn('dir="rtl"', line)
+        self.assertIn("text-align:right", line)
+
+    def test_an_arabic_byline_with_no_title_stays_right_to_left(self):
+        html = self.card(title="", byline="إطار عمل الواجهات")
+        line = [l for l in html.splitlines() if 'إطار عمل الواجهات' in l][0]
+        self.assertIn('dir="rtl"', line)
+
+    def test_a_byline_under_a_written_title_keeps_its_own_direction(self):
+        html = self.card(title="العميل", byline="Better Auth — Bereket Engida")
+        line = [l for l in html.splitlines() if 'Bereket' in l][0]
+        self.assertNotIn('dir="rtl"', line)
+        self.assertNotIn("text-align:right", line)
