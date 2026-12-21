@@ -189,7 +189,7 @@
       "title_px": 84,
       "url": "/book/database-foundations/sql-pgadmin/index/",
       "note": "Database Foundations — Steven Engels, Jan Van Hee and Bram Van Impe (المصدر لا يذكر ترخيصًا)",
-      "narration": "وفي الفيديو التالي ننتقل إلى تثبيت pgAdmin، أول خطوة عملية في المسار.",
+      "narration": "في الفيديو التالي ننتقل إلى تثبيت pgAdmin، أول خطوة عملية في المسار.",
       "reveal_at": "auto",
       "duration": 8.0
     }

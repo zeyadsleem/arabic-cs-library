@@ -166,7 +166,7 @@
       "id": "use-the-index-luke-sql-where-clause-functions-p08",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
-      "title": "البحث غير الحساس لحالة الأحرف باستخدام `UPPER` أو `LOWER`",
+      "title": "البحث غير الحساس لحالة الأحرف باستخدام UPPER أو LOWER",
       "title_en": "Case-Insensitive Search",
       "title_px": 84,
       "url": "/book/use-the-index-luke/sql-where-clause-functions-case-insensitive-search/index/",
