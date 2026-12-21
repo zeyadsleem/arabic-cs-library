@@ -1,0 +1,35 @@
+{
+ "measured": "2026-12-21",
+ "method": "median F0 by autocorrelation and its interquartile spread over 60s of a film's own audio, at 16 kHz mono. The spread is the discriminator: the two voices are separated by pitch movement (piper 16.4-23.4, everything published 35.8-139.2) and not by pitch alone, because the library's narrator ranges from 116.8 to 188.2 Hz across its films while piper sits at 107.4-116.8.",
+ "measured_from": "every one of the 700 published rows in src/lib/video-map.json plus the 126 films on the archive that have no row; 822 films measured, 818 of them long enough to judge",
+ "voices": {
+  "achird": {
+   "name": "Achird",
+   "source": "the Gemini voice every spec in this repository declares; 695 of the 700 published films",
+   "f0_median": 146.8,
+   "spread_median": 68.5,
+   "f0": [
+    100.0,
+    200.0
+   ],
+   "spread": [
+    30.0,
+    145.0
+   ]
+  },
+  "piper-kareem": {
+   "name": "ar_JO-kareem-medium",
+   "source": "the local piper voice on the build box; a synthesis of one sentence measured 111.9 Hz and 19.5, and the 94 archive films narrated with it measure 107.4-116.8 and 16.4-23.4",
+   "f0_median": 111.9,
+   "spread_median": 19.5,
+   "f0": [
+    95.0,
+    130.0
+   ],
+   "spread": [
+    8.0,
+    28.0
+   ]
+  }
+ }
+}

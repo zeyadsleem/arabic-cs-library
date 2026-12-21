@@ -36,6 +36,7 @@ import render            # noqa: E402
 import bidi_baseline  # noqa: E402
 import scenes as scene_lib  # noqa: E402
 import theme             # noqa: E402
+import voice             # noqa: E402
 
 LEAD = 0.45
 TAIL = 1.10
@@ -616,7 +617,7 @@ def check_clips(spec, audio_dir):
                          + "\n  ".join(problems))
 
 
-GATE_NAMES = ("render", "media", "audio", "cuts", "poster", "captions")
+GATE_NAMES = ("render", "media", "audio", "voice", "cuts", "poster", "captions")
 
 # How close a hand-written poster.at may sit to its reveal before the build warns.
 # The derivation itself samples at reveal - 0.6s, so a literal inside this margin
@@ -1267,6 +1268,16 @@ def main(argv=None):
                                    closing_pad=tail_for(spec["scenes"][-1]))
                      + short_clip_gate(spec, clip_durations))
                     if has_audio else [])
+        if name == "voice":
+            # The one gate that listens. It measures the narrator in the delivered
+            # file against the voice the spec declares, because a film can pass
+            # every other check while speaking in a voice nobody chose.
+            if not has_audio:
+                return []
+            note = voice.exemption_note()
+            if note:
+                print(note, flush=True)
+            return voice.gate(video_path, spec)
         if name == "cuts":
             return qc.gate_cuts(video_path, starts, pngs, work, intended_dips=len(built) - 1)
         if name == "poster":
