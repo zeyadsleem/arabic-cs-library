@@ -57,6 +57,10 @@ PAGE_URL = re.compile(r"^/book/([^/]+)/([^/]+)/([^/]+)/$")
 VIDEO_MAP = os.path.join("src", "lib", "video-map.json")
 DURATION_BASELINE = os.path.join("video", "duration-coverage-baseline.json")
 HEAD_CLAIM_BASELINE = os.path.join("video", "head-claim-baseline.tsv")
+# Worst first: a film with findings in more than one class is counted once, in its
+# highest class, so the four counts never sum past the row count.
+HEAD_CLAIM_CLASSES = ("chapter-contradicted", "lecture-contradicted",
+                      "chapter-uncorroborated", "lecture-uncorroborated")
 SPEC_ROOT = os.path.join("video", "specs")
 _PAGE_MD = re.compile(r"^content(?:-src)?/([^/]+)/([^/]+)--([^/]+)\.md$")
 _PAGE_FLAT = re.compile(r"^content(?:-src)?/([^/]+)/([^/]+)\.md$")
@@ -365,7 +369,7 @@ def load_head_claim_baseline(path=HEAD_CLAIM_BASELINE):
         if not line.strip():
             continue
         if line.lstrip().startswith("#"):
-            m = re.match(r"#\s*count-(chapter|lecture):\s*(\d+)", line)
+            m = re.match(r"#\s*count-([a-z-]+):\s*(\d+)", line)
             if m:
                 declared[m.group(1)] = int(m.group(2))
             continue
@@ -376,9 +380,9 @@ def load_head_claim_baseline(path=HEAD_CLAIM_BASELINE):
             bad.append("%s:%d: a row needs book, page, film, version, kind and head" % (path, n))
             continue
         book, page, film, version, kind, head = cols[:6]
-        if kind not in ("chapter", "lecture"):
-            bad.append("%s:%d: %s carries kind %r, which is neither chapter nor lecture"
-                       % (path, n, film, kind))
+        if kind not in HEAD_CLAIM_CLASSES:
+            bad.append("%s:%d: %s carries class %r, which is not one of %s"
+                       % (path, n, film, kind, ", ".join(HEAD_CLAIM_CLASSES)))
             continue
         if not book or not page or not film:
             bad.append("%s:%d: %s has no book, page or film" % (path, n, film or page or book))
@@ -399,8 +403,8 @@ def head_claim_status(claims, judged, unjudged, path=HEAD_CLAIM_BASELINE):
     rows, declared, bad = load_head_claim_baseline(path)
     problems = list(bad)
     seen = set()
-    live_by = {"chapter": 0, "lecture": 0}
-    void_by = {"chapter": 0, "lecture": 0}
+    live_by = {c: 0 for c in HEAD_CLAIM_CLASSES}
+    void_by = {c: 0 for c in HEAD_CLAIM_CLASSES}
     for book, page, film, notes, kind in claims:
         key = (book, page, film)
         seen.add(key)
@@ -420,13 +424,12 @@ def head_claim_status(claims, judged, unjudged, path=HEAD_CLAIM_BASELINE):
     # row for a page nobody judged this run is not evidence of anything.
     judged_pages = set(judged)
     stale = [k for k in rows if (k[0], k[1]) in judged_pages and k not in seen]
-    stale_by = {"chapter": [k for k in stale if rows[k]["kind"] == "chapter"],
-                "lecture": [k for k in stale if rows[k]["kind"] == "lecture"]}
+    stale_by = {c: [k for k in stale if rows[k]["kind"] == c] for c in HEAD_CLAIM_CLASSES}
     for key in stale:
         problems.append("%s %s: no longer prints a number its page does not, but it is still in %s; "
                         "remove the row in the same commit that fixed it" % (key[0], key[2], path))
     lines = []
-    for kind in ("chapter", "lecture"):
+    for kind in HEAD_CLAIM_CLASSES:
         held = [k for k in rows if rows[k]["kind"] == kind]
         want = declared.get(kind) if isinstance(declared, dict) else None
         if want is not None and len(held) > want:
@@ -440,7 +443,7 @@ def head_claim_status(claims, judged, unjudged, path=HEAD_CLAIM_BASELINE):
             direction = "shrank by %d" % (want - len(held))
         else:
             direction = "GREW by %d" % (len(held) - want)
-        lines.append("%d %s baseline row(s) (%s), %d live finding(s), %d void row(s), %d stale row(s)"
+        lines.append("%d %s row(s) (%s), %d live, %d void, %d stale"
                      % (len(held), kind, direction, live_by[kind], void_by[kind], len(stale_by[kind])))
     message = ("head-claim: " + "; ".join(lines)
                + "; %d film(s) unjudged" % len(unjudged))
@@ -1273,12 +1276,12 @@ def main(argv=None):
             for note in claim_notes:
                 lead_notes.append(f"{os.path.basename(path)}: {note}")
             if claim_notes:
-                claimed = [qc.head_claim(spec.get(k)) for k in ("head_left", "head_right")]
-                claimed += [qc.head_claim(sc.get(f)) for sc in spec.get("scenes") or []
-                            for f in ("eyebrow", "byline", "title")]
-                kind = "lecture" if any(c.startswith("lecture ") for c in claimed) else "chapter"
+                findings = qc.head_claim_findings(spec, page_title)
+                classes = [c for c in HEAD_CLAIM_CLASSES
+                           if any("%s-%s" % (k, sev) == c for k, sev, _n in findings)]
+                cls = classes[0] if classes else HEAD_CLAIM_CLASSES[2]
                 head_claims.append((claim_key[0], "%s--%s" % (claim_key[1], claim_key[2]),
-                                    os.path.basename(path), claim_notes, kind))
+                                    os.path.basename(path), claim_notes, cls))
         book = spec.get("book") or ""
         nav = qc.book_nav_numbers(book)
         class_a, class_b, _unjudged = qc.card_ordinal_classes(

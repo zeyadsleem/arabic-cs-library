@@ -3217,57 +3217,87 @@ def head_claim(text):
     return ("lecture " + m.group(1)) if m else ""
 
 
-def head_claim_notes(spec, page_title):
-    """The head is the film's own page's title, and nothing else.
+def _lecture_value(text):
+    m = _HEAD_LECTURE.search(text or "")
+    if not m:
+        return None
+    token = m.group(1)
+    return int(token) if token.isdigit() else int(_ascii_digits(token))
 
-    If the page prints a number, the head carries it because it came from the page.
-    If the page does not, the head has no number. That is the whole rule, and it
-    needs no table.
+
+def head_claim_findings(spec, page_title):
+    """(kind, severity, note) for every place a card claims a number its page does not.
+
+    The rule: the head is the film's own page's title. A card may print a number its
+    page prints; it may not print one its page contradicts, and a number the page does
+    not print at all is a claim the page cannot corroborate.
+
+    Two severities, because they are not the same harm and they do not cost the same to
+    fix. CONTRADICTED: the page prints a number and the card prints a different one -
+    a wrong fact on a card, which sends a reader to the wrong place. UNCORROBORATED:
+    the page prints no number and the card prints one - the number may be perfectly
+    true (kinney's "Lecture 8 of 16" is our own ordering of its lectures) and cannot be
+    checked from the page. Uncorroborated is the class that costs 403 re-renders; a
+    contradicted row is a handful of films and every one is actively wrong.
+
+    Two kinds, because a chapter number and a lecture ordinal are different claims:
+    chapter (Chapter 12, الفصل ١٢) and lecture (Lecture 1 of 16, المحاضرة ١ من ١٦).
 
     What this replaced: video/chapter-numbering.tsv, a table of books marked
-    not-numbered, which made the gate a policy about which books *should* number
-    their chapters and let a wrong row pass clean. The table's job is the other
-    question - whether a page ought to carry a number - and it belongs to the page,
-    not to this gate. So the gate compares the head with the film's own page title
-    and with nothing else.
-
-    A film whose own page cannot be resolved is not clean, it is unjudged, and the
-    caller must print it as such.
+    not-numbered, which made the gate a policy about which books *should* number their
+    chapters and let a wrong row pass clean. The table's job is the other question -
+    whether a page ought to carry a number - and it belongs to the page.
 
     Method note, recorded because it is the third of the day and all three were the
-    same mistake: the count this baseline was seeded from first read 1,052 because
-    each head was compared with the DESTINATION page's title instead of the film's
-    own. A head describes where you are; a closing card describes where you are
-    going. Every wrong number today - a scan for a tree, a letter for a word, a spec
-    for a card, an old worktree for main, a destination for a head - was right about
-    a real thing and wrong about which thing.
-
-    One finding per card, listing every place on that card that prints the number:
-    the eyebrow, the closing byline, the closing title. The running head is drawn on
-    every card of the clip, so it is one finding per clip rather than one per card.
+    same mistake: the count this baseline was seeded from first read 1,052 because each
+    head was compared with the DESTINATION page's title instead of the film's own. A
+    head describes where you are; a closing card describes where you are going. Every
+    wrong number today - a scan for a tree, a letter for a word, a spec for a card, an
+    old worktree for main, a destination for a head - was right about a real thing and
+    wrong about which thing.
     """
-    if head_claim(page_title or ""):
-        return []
-    book = spec.get("book")
-    notes = []
-    heads = [(key, head_claim(spec.get(key))) for key in ("head_left", "head_right")]
-    heads = [(k, v) for k, v in heads if v]
-    if heads:
-        notes.append("the running head prints " + ", ".join(repr(v) for _k, v in heads)
-                     + " on every card of the clip, but the film's own page title prints no "
-                     "chapter number (" + str(book) + "), so that number came from somewhere else")
+    page_chapter, _ = chapter_ordinal(page_title or "")
+    page_lecture = _lecture_value(page_title or "")
+    out = []
+
+    def judge(where, text):
+        chapter, phrase = chapter_ordinal(text or "")
+        lecture = _lecture_value(text or "")
+        if chapter is not None:
+            if page_chapter is not None:
+                if page_chapter != chapter:
+                    out.append(("chapter", "contradicted",
+                                "%s prints %r but the film's own page title prints chapter %d"
+                                % (where, phrase, page_chapter)))
+            else:
+                out.append(("chapter", "uncorroborated",
+                            "%s prints %r but the film's own page title prints no chapter number"
+                            % (where, phrase)))
+        elif lecture is not None:
+            if page_lecture is not None:
+                if page_lecture != lecture:
+                    out.append(("lecture", "contradicted",
+                                "%s prints lecture %d but the film's own page title prints lecture %d"
+                                % (where, lecture, page_lecture)))
+            else:
+                out.append(("lecture", "uncorroborated",
+                            "%s prints lecture %d but the film's own page title prints no number"
+                            % (where, lecture)))
+
+    for key in ("head_left", "head_right"):
+        if (spec.get(key) or "").strip():
+            judge("the running head (" + key + ")", spec.get(key))
     for scene in spec.get("scenes") or []:
-        places = []
         for field in ("eyebrow", "byline", "title"):
             if scene.get("template") == "closing" or field == "eyebrow":
-                found = head_claim(scene.get(field))
-                if found:
-                    places.append(field + " " + repr(found))
-        if places:
-            notes.append(str(scene.get("id", "?")) + ": the card prints " + " and ".join(places)
-                         + ", but the film's own page title prints no chapter number, "
-                         "so that number came from somewhere else")
-    return notes
+                if (scene.get(field) or "").strip():
+                    judge("%s: the %s" % (scene.get("id", "?"), field), scene.get(field))
+    return out
+
+
+def head_claim_notes(spec, page_title):
+    """The findings as lines, for readers that only want the messages."""
+    return [note for _kind, _severity, note in head_claim_findings(spec, page_title)]
 
 
 _AR_UNITS = {
