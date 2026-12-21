@@ -7,11 +7,11 @@
 # in_*:     reached from that npm script's body, following `npm run <name>` into other npm
 #           scripts, the import graph between scripts, and the commands a .sh runs. An import
 #           counts as reached. A dash under npm_scripts means nothing names it directly.
-# scope:    99 of 280 scripts under scripts/ present themselves this way; 19 of those have no
+# scope:    101 of 283 scripts under scripts/ present themselves this way; 20 of those have no
 #           chain at all. test_* and *.test.* are excluded on both sides: a test that imports
 #           a gate is testing it, not running it. The three npm chains are read; the workflow
 #           file is not, so a "no" means no npm chain reaches it.
-# generated: 2026-12-21 from main a7fae5a0576f (this line is not compared by --check)
+# generated: 2026-12-21 from main 410c512e5f12 (this line is not compared by --check)
 script	in_content	in_build	in_deploy	npm_scripts	says
 scripts/audit-content.mjs	no	no	yes	audit:content,check:heavy	(no header comment)
 scripts/check-anchors.mjs	yes	no	no	check:anchors,check:library:blocking	Report in-page anchors that address nothing, per course.
@@ -86,6 +86,7 @@ scripts/video/check_manifest_order.py	yes	no	no	check:library:blocking	Does each
 scripts/video/check_media_present.py	yes	no	no	check:library:blocking	Every static path the video map names must be a file this repo ships.
 scripts/video/check_no_bidi_isolates.py	yes	no	no	check:library:blocking	No spec may carry a bidi isolate character.
 scripts/video/check_note_isolates.py	yes	no	no	check:library:blocking	Fail when a closing note leaves a bidi isolate character in one of its atoms.
+scripts/video/check_note_names_own_book.py	yes	no	no	content:blocking	Fail when a closing note credits a book that is not the film's own.
 scripts/video/check_note_source_form.py	yes	no	no	check:library:blocking	A closing note is source, not a copy of the frame.
 scripts/video/check_poster_follows_spec.py	yes	no	no	content:blocking	A committed poster has to follow the spec that produces it.
 scripts/video/check_poster_from_film.py	yes	no	no	check:library:blocking	Judge a poster against its own film, with no derived field to trust.
@@ -107,6 +108,7 @@ scripts/video/check_src_host.py	yes	no	no	check:library:blocking	Fail when a row
 scripts/video/check_test_modules_run.py	yes	no	no	check:library:blocking	Every module the video test step names must actually run tests.
 scripts/video/check_test_modules_wired.py	yes	no	no	content:blocking	Fail when a test module in scripts/video is not named in `check:video-tests`.
 scripts/video/check_transcripts.py	no	no	no	-	Compare a spec's narration lines against transcripts of the clips that say them.
+scripts/video/check_wave_recut.py	no	no	no	-	Fail a wave report whose films were not actually re-cut.
 scripts/video/deploy_base.py	yes	no	no	-	The commit the diff-scoped gates compare against.
 scripts/video/film_gate_status.py	yes	no	no	check:library:blocking	Say, on every chain run, whether the film-level gates have looked at anything.
 scripts/video/fix_closing_credits.py	yes	no	no	content:queues	Normalize closing-card credits so a new spec cannot fail CI for form alone.
