@@ -1348,10 +1348,19 @@ def main(argv=None):
         if args.resume and reused and cards_before and cards_before != cards_now:
             print(f"mux: a card or the poster moment changed since {os.path.basename(video_path)} "
                   f"was built, so the mux runs again", flush=True)
+        stamp = card_stamp(spec, args.spec)
         assemble.build(built, audio_path, video_path, work,
                        poster_scene=poster_index, poster_at=poster_at,
                        crf=args.crf, audio_kbps=args.audio_kbps, true_peak=args.true_peak,
-                       metadata=card_stamp(spec, args.spec))
+                       metadata=stamp)
+        # The stream hashes can only be taken once the mux has finished, and the mux
+        # writes the stamp as it encodes, so the stamp is completed here by copying both
+        # streams. A rebuild that changes an encoder setting changes one of these hashes,
+        # which is the only thing that can see a film's streams move - a film is
+        # otherwise only ever compared to itself.
+        assemble.stamp_delivered(video_path, stamp["comment"],
+                                 audio_kbps=args.audio_kbps, true_peak=args.true_peak,
+                                 crf=args.crf)
         # The uploader wants the poster beside the video, not buried in work/.
         shutil.copyfile(os.path.join(work, "poster.jpg"), poster_path)
         with open(mux_record, "w", encoding="utf-8") as fh:
