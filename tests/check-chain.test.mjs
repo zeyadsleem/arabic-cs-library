@@ -32,12 +32,38 @@ test('a gate that did not run is not a pass', () => {
   assert.match(out, /NOT RUN: poster-from-film/);
 });
 
-test('every gate ran and none reported itself as not run', () => {
+test('every gate in the captured log ran and none reported itself as not run', () => {
   const { status, out } = judge([
     '### npm run --silent check:x',
     'poster-from-film: 12 posters, every one pre-reveal',
     'exit=0',
   ]);
   assert.equal(status, 0);
-  assert.match(out, /chain: PASS - every gate ran/);
+  // The line does not say "every gate ran": --log judges a log it did not produce, so the most
+  // it can honestly claim is that nothing in the log reported itself as not run.
+  assert.match(out, /chain: PASS - the captured run exited 0 and no gate reported itself as not run/);
+});
+
+// The && chain is fail-fast: the first failing gate ends the shell line, so a red run named one
+// failure and the eight behind it were invisible. These two fixtures are the reason to believe the
+// runner now reports the rest - one shows a later gate still ran, the other shows both are listed.
+function runChain(chain) {
+  const run = spawnSync(process.execPath, [path.join(root, 'scripts/check-chain.mjs'), '--chain', chain],
+    { cwd: root, encoding: 'utf8' });
+  return { status: run.status, out: `${run.stdout}${run.stderr}` };
+}
+
+test('a failing gate does not stop the gates behind it', () => {
+  const { status, out } = runChain("node -e \"process.exit(1)\" && node -e \"console.log('after the failure')\"");
+  assert.equal(status, 1);
+  assert.match(out, /after the failure/, 'the gate after the failure must still run');
+  assert.match(out, /chain: FAIL - 1 of 2 gate\(s\) failed/);
+});
+
+test('every failing gate is listed, not just the first', () => {
+  const { status, out } = runChain("node -e \"process.exit(1)\" && node -e \"process.exit(2)\" && node -e \"process.exit(0)\"");
+  assert.equal(status, 1);
+  assert.match(out, /FAILED \(exit 1\)/);
+  assert.match(out, /FAILED \(exit 2\)/);
+  assert.match(out, /chain: FAIL - 2 of 3 gate\(s\) failed/);
 });
