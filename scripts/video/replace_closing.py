@@ -16,8 +16,12 @@ What it keeps and what it re-encodes, stated plainly because it matters:
   own crf. A card that gets rebuilt ten times therefore costs one generation of
   picture, in a couple of seconds of film, and not ten generations of the whole body.
 
-The closing scene's start is read from the served file's own audio: the last pause
-that is followed by a single speech run ending in the file's final silence.
+The closing scene's start is the last plateau of the served picture, read by
+closing_card.measure - a run of frames that do not change from one to the next is a
+card, and where the final one starts is where the closing scene starts. Not the audio
+(the closing narration has breaths inside it, which cut two films seconds late) and
+not the spec's arithmetic (wrong in three directions on three books). A film whose
+card cannot be located is refused, not estimated.
 
 Usage:
   python3 scripts/video/replace_closing.py --video served.mp4 --spec spec.json \\
@@ -57,31 +61,35 @@ def duration_of(path):
     return float(out)
 
 
-def audio_closing_start(video):
-    """Where the closing scene begins, read from the served audio's own pauses.
+def choose_anchor(video, forced_start=None, measure=None):
+    """Which second the cut starts on, and what that second was read from.
 
-    The fallback, not the rule. The closing narration often has an internal
-    pause, and then the last pause before the tail silence is inside the card:
-    on crafting-interpreters/the-lox-language this returned 153.799 for a card
-    that starts at 150.73, and database-foundations model-conceptueel-oefeningen
-    hit the same shape at 197.226 against 192.25.
+    The measurement this trusts is closing_card.measure - the last plateau of the
+    picture - and it is the same call check_stale_card.py makes, so a cut and its
+    verification cannot disagree. It is not the spec's own arithmetic, which has
+    been wrong in three directions on three books and would have cut 1.26s inside
+    the card on missing-semester; and it is not the served audio's pauses, which
+    cut 4.976s and 6.795s late on two films because the closing narration has
+    breaths inside it.
+
+    No measurement, no verdict, no cut: a film whose card cannot be located is
+    refused here, and check_stale_card reports the same film unjudged. A fallback
+    estimate would land on exactly the films we understand least.
     """
-    fd, wav = tempfile.mkstemp(suffix=".wav")
-    os.close(fd)
-    try:
-        subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", video, "-ac", "1", "-ar", "48000", wav],
-                       check=True)
-        pauses = caps.detect_silences(wav)
-    finally:
-        os.unlink(wav)
-    dur = duration_of(video)
-    if not pauses:
-        raise SystemExit("no pauses found in the served audio; refusing to guess the boundary")
-    final_silence = pauses[-1][0] if pauses[-1][1] > dur - 0.6 else dur
-    candidates = [(a, b) for a, b in pauses if b < final_silence - 3.0 and b > final_silence - 25.0]
-    if not candidates:
-        raise SystemExit("could not find the pause before the closing line; refusing to guess")
-    return round(candidates[-1][1], 3)
+    if forced_start is not None:
+        return float(forced_start), "forced"
+    measured = (measure or closing_card.measure)(video)
+    if measured.get("start") is None:
+        raise SystemExit(
+            "the closing card could not be located in %s, so the cut is refused: %s. "
+            "No measurement, no verdict, no cut." % (video, measured.get("note")))
+    earlier = measured.get("earlier")
+    if earlier and earlier[-1][3]:
+        raise SystemExit(
+            "the served film already shows two cards in its closing scene: %s. "
+            "Splicing a third card onto that does not fix it - rebuild the film from its "
+            "spec and its clips." % measured.get("note"))
+    return measured["start"], "picture"
 
 
 @dataclass(frozen=True)
@@ -185,11 +193,12 @@ def main(argv=None):
     ap.add_argument("--work", default=None)
     ap.add_argument("--crf", type=int, default=18)
     ap.add_argument("--closing-start", type=float, default=None, metavar="SECONDS",
-                    help="force where the closing card starts, for a film whose closing "
-                         "narration does not begin at the pause this tool derives. It is a "
-                         "parameter and not a habit: without it the start is read from the "
-                         "served audio exactly as before, and with it the value must land on "
-                         "a keyframe so the body before it stays a copy.")
+                    help="force where the closing card starts, for a film whose closing card "
+                         "cannot be located by picture measurement. It is a parameter and not "
+                         "a habit: without it the start is the last plateau of the served "
+                         "picture, and a film with no locatable card is refused rather than "
+                         "estimated. With it the value must land on a keyframe so the body "
+                         "before it stays a copy.")
     args = ap.parse_args(argv)
 
     spec = json.load(open(args.spec, encoding="utf-8"))
@@ -204,19 +213,7 @@ def main(argv=None):
 
     dur = duration_of(args.video)
     forced = args.closing_start is not None
-    measured = closing_card.measure(args.video)
-    if not forced and measured["start"] is not None:
-        earlier = measured["earlier"]
-        if earlier and earlier[-1][3]:
-            raise SystemExit(
-                "the served film already shows two cards in its closing scene: %s. "
-                "Splicing a third card onto that does not fix it - rebuild the film from its "
-                "spec and its clips." % measured["note"])
-        requested = measured["start"]
-        anchor = "picture"
-    else:
-        requested = args.closing_start if forced else audio_closing_start(args.video)
-        anchor = "forced" if forced else "audio"
+    requested, anchor = choose_anchor(args.video, args.closing_start if forced else None)
     spec_closing = float(scene.get("duration") or 0)
     if spec_closing and anchor == "picture":
         print("anchor: picture %.3fs; the spec's closing scene is %.3fs, so its cumulative would "
@@ -233,7 +230,7 @@ def main(argv=None):
         raise SystemExit(f"cannot splice {args.video}: {exc}") from exc
     start = float(plan.start)
     length = float(plan.card / fps)
-    mode = {"picture": "picture-derived", "forced": "forced", "audio": "audio-derived"}[anchor]
+    mode = {"picture": "picture-derived", "forced": "forced"}[anchor]
     print(f"{mode} start {requested:.3f}s -> source frame at {start:.6f}s; "
           f"frame budget {plan.frames}: {plan.head} copied + {plan.bridge} bridge + {plan.card} card")
 
