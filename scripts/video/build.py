@@ -1258,6 +1258,7 @@ def main(argv=None):
     # the reveal, and one sampled at or after it is the fault. Ruled 17 Dec by
     # looking at both states at both sizes. An explicit poster.at after the reveal
     # is reported rather than obeyed.
+    fade = assemble.fade_window(poster_scene.get("reveal_at") or 0)
     poster_at, poster_late = assemble.poster_sample_at(
         poster_cfg, poster_scene.get("reveal_at"), poster_scene.get("duration"))
     # The derivation is the rule, so the build takes it and records it, rather than
@@ -1477,7 +1478,10 @@ def main(argv=None):
         if name == "cuts":
             return qc.gate_cuts(video_path, starts, pngs, work, intended_dips=len(built) - 1)
         if name == "poster":
-            return qc.gate_poster(poster_path) + poster_problems
+            return (qc.gate_poster(poster_path) + poster_problems
+                    + qc.gate_poster_fade({"at": poster_at,
+                                           "reveal_at": poster_scene.get("reveal_at"),
+                                           "fade_from": fade[0], "fade_to": fade[1]}))
         if name == "complete":
             notes = [ending_problem(spec),
                      completeness_problem(ffprobe_duration(video_path), declared_total(spec))]
@@ -1540,7 +1544,9 @@ def main(argv=None):
         "captions": {"vtt": vtt_path, "srt": srt_path, "cues": len(cue_list)},
         "poster_frame": poster_path,
         "poster": {"scene": poster_index, "at": poster_at,
-                   "reveal_at": float(poster_scene.get("reveal_at") or 0)},
+                   "reveal_at": float(poster_scene.get("reveal_at") or 0),
+                   "fade_from": fade[0], "fade_to": fade[1],
+                   "clear_of_fade": not assemble.in_fade(poster_at, poster_scene.get("reveal_at") or 0)},
         "clearance_notes": clearance_notes,
         "scene_copy": qc.scene_copy(spec),
         "caption_notes": caption_notes,
