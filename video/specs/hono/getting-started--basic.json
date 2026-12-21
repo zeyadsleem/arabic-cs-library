@@ -208,10 +208,9 @@
    "eyebrow_en": "Next",
    "title": "بيئة تشغيل JavaScript على الحافة",
    "title_en": "Cloudflare Workers",
-   "byline": "الصفحة التالية · Cloudflare Workers",
    "url": "/book/hono/getting-started/cloudflare-workers/",
    "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
-   "narration": "",
+   "narration": "وفي الصفحة التالية ننتقل إلى بيئة تشغيل JavaScript على الحافة.",
    "duration": 4.941,
    "reveal_at": "auto"
   }

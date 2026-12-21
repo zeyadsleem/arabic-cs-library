@@ -178,6 +178,20 @@
       "reveal_at": "auto",
       "duration": 25.75,
       "id": "dbf-model-data-p08"
+    },
+    {
+      "template": "closing",
+      "id": "dbf-model-data-p09",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تثبيت pgAdmin",
+      "title_en": "Installation of pgAdmin",
+      "title_px": 84,
+      "url": "/book/database-foundations/sql-pgadmin/index/",
+      "note": "Database Foundations — Steven Engels, Jan Van Hee and Bram Van Impe (المصدر لا يذكر ترخيصًا)",
+      "narration": "وفي الفيديو التالي ننتقل إلى تثبيت pgAdmin، أول خطوة عملية في المسار.",
+      "reveal_at": "auto",
+      "duration": 8.0
     }
   ]
 }
