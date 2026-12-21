@@ -22,6 +22,7 @@ import json
 import os
 import re
 import shutil
+import signal
 import subprocess
 import sys
 
@@ -43,6 +44,38 @@ TAIL = 1.10
 # than a narrated card does. The number lives here and nowhere else: a gate that
 # wants to talk about it asks this module rather than carrying its own copy.
 CLOSING_TAIL = 3.00
+
+
+def become_group_leader():
+    """Put this process in its own process group, so its children can be killed with it.
+
+    A driver that kills a build with `timeout` kills build.py and nothing else: the ffmpeg it
+    started keeps running at about a core, and the next slice races it. One builder found 54
+    orphans on a film that had spent ten slices building two segments - the film was never slow,
+    the slices were competing with the encoders of their own dead predecessors.
+
+    A killed wrapper leaving its worker alive is the same shape as a mux that exits clean without
+    producing a film: the thing you killed is not the thing that was running.
+    """
+    try:
+        os.setpgrp()
+    except OSError:
+        pass
+
+
+def install_child_reaper():
+    """On SIGTERM or SIGINT, take the whole process group down instead of only this process."""
+    def handler(signum, _frame):
+        try:
+            os.killpg(os.getpgrp(), signal.SIGKILL)
+        except OSError:
+            pass
+        os._exit(128 + signum)
+    for sig in (signal.SIGTERM, signal.SIGINT):
+        try:
+            signal.signal(sig, handler)
+        except (ValueError, OSError):
+            pass
 
 
 def tail_for(scene):
@@ -835,6 +868,8 @@ def early_text_gates(spec):
 
 
 def main(argv=None):
+    become_group_leader()
+    install_child_reaper()
     ap = argparse.ArgumentParser(description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--spec", required=True)
