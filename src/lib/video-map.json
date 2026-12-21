@@ -1431,9 +1431,9 @@
       "poster": "/media/go-tasker/part1--index-poster.jpg",
       "captions": "/media/go-tasker/part1--index.ar.vtt",
       "duration": "3:06",
-      "bytes": 5062210,
+      "bytes": 5134680,
       "added": "2026-12-12",
-      "sha256": "3854b8a5d16162f573ef504bceea28020420823b918eba7b10d0e0f1fe546d81"
+      "sha256": "67bc1890e662fb7c8f932c6080db79fe2511ef8068550153c30d0b5c53d1a9cd"
     },
     "/book/go-tour/basics/index/": {
       "label": "الفيديو الثاني · الحزم",
