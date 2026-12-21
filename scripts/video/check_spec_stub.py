@@ -41,7 +41,7 @@ HALF = 0.5
 # this check reported zero. Shape is the measure that sees it, and each test below is a
 # separate named failure rather than a general "stub", because a stub caught by one route
 # is a stub the next one arrives around.
-CARD_MAX_SECONDS = 15.0   # this library's closing cards run 11 to 13
+CARD_MAX_SECONDS = 15.0   # measured: closings run a median 8.5s, p90 11.7s, max 14.19s
 SHARE_MAX = 0.25          # one silent scene carrying more than a quarter of the film
 SHAPE_MIN_FILM = 30.0     # below this a one-card film is a legitimate short film
 
@@ -90,8 +90,39 @@ def _last_cue_start(path):
     return starts[-1] if starts else None
 
 
+def _map_and_captions_closing(entry):
+    """The closing card's length from the map's duration and the caption track, or None.
+
+    A film that is served and not cached is still a film that shipped: the map records its
+    total, and the caption track that ships with it is in the repo. The last cue's start is
+    where the closing narration ends, so total minus that start is the quantity the mp4
+    would give, one step removed. A track whose last cue starts after the film has ended
+    describes a different cut, and returns None rather than a negative card.
+    """
+    total = film_seconds((entry or {}).get("duration"))
+    captions = ((entry or {}).get("captions") or "").strip().lstrip("/")
+    if not total or not captions:
+        return None
+    for base, rel in ((CAPTIONS, captions),
+                      (os.path.join(REPO, "video", "pending-media"),
+                       captions.split("/", 1)[-1])):
+        path = os.path.join(base, rel)
+        if not os.path.isfile(path):
+            continue
+        last = _last_cue_start(path)
+        if last is None or last >= total:
+            return None
+        return total - last
+    return None
+
+
 def measured_closing(key, entry):
-    """How long the closing card really holds, from the film; None when there is no film.
+    """(seconds, source) for the closing card; (None, None) when it cannot be measured.
+
+    source is "film" when the number was read off the cached mp4, and "map+captions" when it
+    was derived from the map's duration and the caption track because the mp4 is not cached.
+    The caller prints the source, because a derived number and a measured one are different
+    evidence and a green line should say which it got.
 
     The spec's declared closing length is an estimate even for a spec that describes a
     real film: 44 of the 105 specs that declared a closing card over 15s matched their
@@ -100,22 +131,24 @@ def measured_closing(key, entry):
     film duration minus the start of the last caption cue, because the closing narration
     ends at the film's final sample.
 
-    Nothing is fetched here. A film that is not already in the cache is a film this gate
-    cannot measure, and the caller judges the declared number instead and says so.
+    Nothing is fetched here. A film that is neither cached nor described by a caption track
+    is a film this gate cannot measure, and the caller judges the declared number instead
+    and says so.
     """
     src = (entry or {}).get("src") or ""
     captions = (entry or {}).get("captions") or ""
-    if not src or not captions:
-        return None
-    film = os.path.join(_cache_dir(), os.path.basename(src))
-    vtt = os.path.join(CAPTIONS, captions.lstrip("/"))
-    if not (os.path.exists(film) and os.path.exists(vtt)):
-        return None
-    total = _ffprobe_seconds(film)
-    last = _last_cue_start(vtt)
-    if not total or last is None or last >= total:
-        return None
-    return total - last
+    if src and captions:
+        film = os.path.join(_cache_dir(), os.path.basename(src))
+        vtt = os.path.join(CAPTIONS, captions.lstrip("/"))
+        if os.path.exists(film) and os.path.exists(vtt):
+            total = _ffprobe_seconds(film)
+            last = _last_cue_start(vtt)
+            if total and last is not None and last < total:
+                return total - last, "film"
+    derived = _map_and_captions_closing(entry)
+    if derived is not None:
+        return derived, "map+captions"
+    return None, None
 
 
 def rows(specs_dir):
@@ -139,7 +172,7 @@ def rows(specs_dir):
         yield path, key, film, (total if dated else None), dated, len(scenes), spec
 
 
-def shape_problems(spec, film, closing_measured=None):
+def shape_problems(spec, film, closing_measured=None, closing_source=None):
     """[(rule, detail)] for a spec whose shape cannot describe the film it claims.
 
     Three tests, each answering a different way a stub can be shaped like a spec:
@@ -163,10 +196,17 @@ def shape_problems(spec, film, closing_measured=None):
                 # whatever the spec declares, and a card under it is not one however much
                 # the plan over-estimated.
                 if closing_measured > CARD_MAX_SECONDS:
-                    out.append(("closing-card-too-long",
-                                "closing scene %s holds %.2fs in the film, longer than a card "
-                                "can run (%.0fs); the spec declares %.2fs"
-                                % (sc.get("id"), closing_measured, CARD_MAX_SECONDS, dur)))
+                    if closing_source == "map+captions":
+                        out.append(("closing-card-too-long",
+                                    "closing scene %s holds %.2fs by the map's duration and "
+                                    "the caption track (the mp4 is not cached), longer than a "
+                                    "card can run (%.0fs); the spec declares %.2fs"
+                                    % (sc.get("id"), closing_measured, CARD_MAX_SECONDS, dur)))
+                    else:
+                        out.append(("closing-card-too-long",
+                                    "closing scene %s holds %.2fs in the film, longer than a "
+                                    "card can run (%.0fs); the spec declares %.2fs"
+                                    % (sc.get("id"), closing_measured, CARD_MAX_SECONDS, dur)))
             elif dur > CARD_MAX_SECONDS:
                 # No film to measure: the declared number is the only one there is, and it is
                 # judged - but named as declared, so a count of these is not read as films.
@@ -189,14 +229,18 @@ def main(argv=None):
 
     stubs, compared, undated = [], 0, []
     shaped = []
-    measured = 0
+    measured_film = measured_map = judged_declared = 0
     video_rows = json.load(open(os.path.join(REPO, "src/lib/video-map.json"), encoding="utf-8"))["videos"]
     for path, key, film, total, dated, scenes, spec in rows(args.specs):
         entry = video_rows.get(key or "", {})
-        closing = measured_closing(key, entry)
-        if closing is not None:
-            measured += 1
-        for rule, detail in shape_problems(spec, film, closing):
+        closing, source = measured_closing(key, entry)
+        if source == "film":
+            measured_film += 1
+        elif source == "map+captions":
+            measured_map += 1
+        else:
+            judged_declared += 1
+        for rule, detail in shape_problems(spec, film, closing, source):
             shaped.append({"spec": os.path.relpath(path, REPO), "page": key,
                            "rule": rule, "detail": detail, "film_s": film})
         rel = os.path.relpath(path, REPO)
@@ -223,9 +267,11 @@ def main(argv=None):
         print("SHAPE %-26s %s  %s" % (s["rule"], s["spec"], s["detail"]), flush=True)
     print("spec-stub: %d spec(s) with a film compared, %d stub(s) by the half rule, %d "
           "shaped failure(s) across %d spec(s); a spec under half its film's length is a "
-          "stub, and this gate has no baseline. %d spec(s) had their closing card measured "
-          "off the film; the rest are judged on the declared number and say so"
-          % (compared, len(stubs), len(shaped), len({x["spec"] for x in shaped}), measured),
+          "stub, and this gate has no baseline. %d closing card(s) measured off the cached "
+          "film, %d from the map's duration and the caption track (the mp4 is not cached), "
+          "%d judged on the declared number and saying so"
+          % (compared, len(stubs), len(shaped), len({x["spec"] for x in shaped}),
+             measured_film, measured_map, judged_declared),
           flush=True)
     return 1 if (stubs or shaped) else 0
 
