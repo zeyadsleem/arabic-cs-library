@@ -37,6 +37,7 @@ sys.path.insert(0, HERE)
 
 import assemble  # noqa: E402
 import captions as caps  # noqa: E402
+import closing_card  # noqa: E402
 import qc  # noqa: E402
 import render  # noqa: E402
 import scenes as scene_lib  # noqa: E402
@@ -56,30 +57,14 @@ def duration_of(path):
     return float(out)
 
 
-SNAP = 2.0
+def audio_closing_start(video):
+    """Where the closing scene begins, read from the served audio's own pauses.
 
-
-def closing_start(video, scene_duration=None):
-    """Where the closing scene begins.
-
-    The served audio alone cannot answer this: the closing narration carries its
-    own pauses, so the last pause before the tail is often a breath INSIDE the
-    closing line, not the dip before it. The old window ended at candidates[-1]
-    and therefore cut mid-narration - 4.976 s late on
-    database-foundations/model-conceptueel-oefeningen and 3.07 s late on another
-    film, both on 21 Dec 2026. The film kept its frame count and its duration, so
-    every downstream check passed while the first seconds of the closing scene
-    still showed the OLD card.
-
-    The spec already says how long the closing scene is, and the build writes the
-    measured duration back into it, so the start is dur - scene_duration. The
-    audio only snaps that estimate onto the scene's own dip: the pause edge
-    nearest the estimate, within SNAP seconds. The dip's START is the boundary,
-    because that is the frame the new card's fade-in begins on.
-
-    With no declared duration the dip is found by its own length instead: a pause
-    shorter than DIP_FLOOR is a breath between sentences, not the gap between
-    scenes.
+    The fallback, not the rule. The closing narration often has an internal
+    pause, and then the last pause before the tail silence is inside the card:
+    on crafting-interpreters/the-lox-language this returned 153.799 for a card
+    that starts at 150.73, and database-foundations model-conceptueel-oefeningen
+    hit the same shape at 197.226 against 192.25.
     """
     fd, wav = tempfile.mkstemp(suffix=".wav")
     os.close(fd)
@@ -93,26 +78,10 @@ def closing_start(video, scene_duration=None):
     if not pauses:
         raise SystemExit("no pauses found in the served audio; refusing to guess the boundary")
     final_silence = pauses[-1][0] if pauses[-1][1] > dur - 0.6 else dur
-    tail = max(dur - final_silence, 0.0)
-    if scene_duration:
-        predicted = round(dur - float(scene_duration), 3)
-        edges = [(a, 0) for a, _b in pauses] + [(b, 1) for _a, b in pauses]
-        near = [(abs(t - predicted), kind, t) for t, kind in edges if abs(t - predicted) <= SNAP]
-        if near:
-            near.sort()
-            return round(near[0][2], 3)
-        if 0.0 < predicted < dur - 0.5:
-            print(f"closing-start: no pause within {SNAP:g}s of the spec's own {predicted:.3f}s "
-                  f"({dur:.3f}s - a closing scene of {float(scene_duration):.3f}s); using the spec")
-            return predicted
-    # No usable declared duration: the gap between scenes is longer than a breath
-    # inside a sentence, and it starts where the picture starts to dip.
-    candidates = [(a, b) for a, b in pauses
-                  if b < final_silence - tail - 0.5 and b > final_silence - 25.0
-                  and (b - a) >= 0.4]
+    candidates = [(a, b) for a, b in pauses if b < final_silence - 3.0 and b > final_silence - 25.0]
     if not candidates:
         raise SystemExit("could not find the pause before the closing line; refusing to guess")
-    return round(candidates[-1][0], 3)
+    return round(candidates[-1][1], 3)
 
 
 @dataclass(frozen=True)
@@ -235,8 +204,26 @@ def main(argv=None):
 
     dur = duration_of(args.video)
     forced = args.closing_start is not None
-    requested = (args.closing_start if forced
-                 else closing_start(args.video, scene.get("duration")))
+    measured = closing_card.measure(args.video)
+    if not forced and measured["start"] is not None:
+        earlier = measured["earlier"]
+        if earlier and earlier[-1][3]:
+            raise SystemExit(
+                "the served film already shows two cards in its closing scene: %s. "
+                "Splicing a third card onto that does not fix it - rebuild the film from its "
+                "spec and its clips." % measured["note"])
+        requested = measured["start"]
+        anchor = "picture"
+    else:
+        requested = args.closing_start if forced else audio_closing_start(args.video)
+        anchor = "forced" if forced else "audio"
+    spec_closing = float(scene.get("duration") or 0)
+    if spec_closing and anchor == "picture":
+        print("anchor: picture %.3fs; the spec's closing scene is %.3fs, so its cumulative would "
+              "say %.3fs (%.3fs %s)" % (requested, spec_closing, dur - spec_closing,
+                                        abs(dur - spec_closing - requested),
+                                        "later" if dur - spec_closing > requested else "earlier"),
+              flush=True)
     if not 0.0 < requested < dur - 0.5:
         raise SystemExit(f"closing start {requested:.3f}s is not inside {args.video} ({dur:.3f}s)")
     try:
@@ -246,7 +233,7 @@ def main(argv=None):
         raise SystemExit(f"cannot splice {args.video}: {exc}") from exc
     start = float(plan.start)
     length = float(plan.card / fps)
-    mode = "forced" if forced else "audio-derived"
+    mode = {"picture": "picture-derived", "forced": "forced", "audio": "audio-derived"}[anchor]
     print(f"{mode} start {requested:.3f}s -> source frame at {start:.6f}s; "
           f"frame budget {plan.frames}: {plan.head} copied + {plan.bridge} bridge + {plan.card} card")
 
