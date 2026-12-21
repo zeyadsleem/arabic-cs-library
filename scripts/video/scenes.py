@@ -409,6 +409,9 @@ NOTE_GLUE = (
 NOTE_URI = re.compile(r"(?:https?://)?[A-Za-z0-9][A-Za-z0-9.-]*\.[A-Za-z]{2,}(?:/[^\s\u00b7]*)?")
 
 
+ISOLATES = "\u2066\u2067\u2068\u2069"
+
+
 def note_blocks(text: str):
     """(credit, licence) for a closing note: two blocks, and the URI is an atom.
 
@@ -430,10 +433,29 @@ def note_blocks(text: str):
     if match:
         # The atom carries the URL and nothing else: a note may wrap its URI in a pair of
         # its own, and a stray isolate inside the atom would print inside the copyable text.
-        uri = match.group(0).strip("\u2066\u2067\u2068\u2069")
-        text = (text[:match.start()] + " " + text[match.end():]).strip()
+        #
+        # The pair has to come out with the URL, and taking only the match did not do that:
+        # the pattern matches the URL, not the pair, so the opener stayed in the credit text
+        # and the closer was swallowed by the greedy tail of the match and stripped off with
+        # the atom. On 21 Dec a Crafting Interpreters note came out with the opener as the
+        # last character of the credit line and no closer anywhere - an isolate with no
+        # partner, across a block boundary, which reorders a line rather than printing an
+        # odd character. Widen the cut past the pair before lifting the atom out.
+        start, end = match.start(), match.end()
+        while start > 0 and text[start - 1] in ISOLATES:
+            start -= 1
+        while end < len(text) and text[end] in ISOLATES:
+            end += 1
+        uri = match.group(0).strip(ISOLATES)
+        text = (text[:start] + " " + text[end:]).strip()
     parts = [p.strip(" \u00b7") for p in text.split("\u00b7")]
     parts = [p for p in parts if p]
+    # The note's source may not carry isolate characters at all (check_note_source_form),
+    # so any that arrive here are the leftovers of a pair around the URI or around a name.
+    # An unpaired one cannot be honoured, and half a pair is worse than none: drop them all
+    # and let the layout and the atoms carry the direction.
+    parts = ["".join(c for c in p if c not in ISOLATES) for p in parts]
+    parts = [p for p in parts if p.strip()]
     # A doubled separator is what is left when the URI is lifted out of the middle of the
     # note: "\u00b7 \u00b7" collapses, and a separator at either end of the credit would strand
     # at a line edge, which is the fault the whole layout exists to remove.
