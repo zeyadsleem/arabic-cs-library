@@ -253,7 +253,14 @@ def merge_mid_sentence(cues, pauses, ceiling: int = MAX_CHARS,
         start, end, text = cues[i]
         while i + 1 < len(cues):
             nxt = cues[i + 1]
-            if ends_sentence(text) or on_pause(end, pauses, tolerance):
+            # A boundary belongs where the voice stops. `ends_sentence` alone used to
+            # be enough, and a lesson that discusses a period character proved it is
+            # not: the splitter read the character as a full stop and broke the track
+            # at a place with no pause in it at all (classes-and-instances,
+            # 126.39-128.69, 52 characters in 2.30s, the next cue starting the instant
+            # this one ended). The measured pause is the only evidence that the voice
+            # stopped, so it is the only thing that licenses a break.
+            if on_pause(end, pauses, tolerance):
                 break
             merged = text + " " + nxt[2]
             if len(merged) > ceiling or (nxt[1] - start) < len(merged) / MAX_CPS:
