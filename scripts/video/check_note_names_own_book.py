@@ -46,6 +46,21 @@ def norm(text):
     return re.sub(r"\s+", " ", t).strip()
 
 
+def words(text):
+    """The credit as a list of words, with the decoration taken out.
+
+    The first version of this compared the note to the register as a string and reported 88
+    cards. Every one of the 88 was punctuation: the go-tasker cards print an Arabic comma
+    where the register has a semicolon, and the use-the-index-luke cards print a middle dot
+    between the URI and the parenthetical. Not one of them lacked a name or a licence - which
+    is what the check exists to find - so the comparison is on words, not on the string, and a
+    card that drops a name still fails because that word is gone.
+    """
+    t = "".join(c for c in (text or "") if c not in ISOLATES).replace("\u00a0", " ")
+    t = re.sub(r"[\u060c\u061b:,.!?()\[\]\u00ab\u00bb\u00b7\u00a9\u061f\u0640]", " ", t)
+    return [w for w in re.split(r"\s+", t) if w]
+
+
 BASELINE = os.path.join(ROOT, "video", "note-own-book-baseline.tsv")
 
 
@@ -119,9 +134,11 @@ def main(argv=None):
                              "no register row with a required credit for this book"))
             continue
         judged += 1
-        note = norm(qc.card_note(book, raw, licences) or raw)
-        if credits[book] not in note:
-            missing.append((os.path.relpath(path, ROOT), book))
+        note = words(qc.card_note(book, raw, licences) or raw)
+        absent = [w for w in words(credits[book]) if w not in note]
+        if absent:
+            missing.append((os.path.relpath(path, ROOT), book,
+                            "lacks " + ", ".join(absent[:4])))
         for other in credits:
             if other == book:
                 continue
@@ -137,7 +154,7 @@ def main(argv=None):
                      "finding\n# that is not listed fails the run, and a row whose finding has "
                      "gone is reported.\n")
             fh.write("spec\tbook\treason\n")
-            for rel, book in missing:
+            for rel, book, why in missing:
                 fh.write("%s\t%s\t%s\n" % (rel, book,
                                              "the note does not carry the register's "
                                              "required credit for this book"))
@@ -152,7 +169,7 @@ def main(argv=None):
           "carrying another book's credit, %d baseline row(s) whose finding has gone"
           % (judged, len(unjudged), len(missing), len(known), len(foreign), len(gone)))
     by_book = {}
-    for rel, book in new_missing:
+    for rel, book, _ in new_missing:
         by_book.setdefault(book, []).append(rel)
     for book in sorted(by_book, key=lambda b: -len(by_book[b])):
         print("  MISSING %-28s %3d card(s), e.g. %s"
