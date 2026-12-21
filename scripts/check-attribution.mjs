@@ -21,7 +21,7 @@ import { join } from 'node:path';
 
 const MANIFEST = 'src/lib/generated/manifest.json';
 const GLOSSARIES = 'src/lib/generated/glossaries.json';
-const BUILD = 'build';
+const BUILD = process.env.ATTRIBUTION_BUILD || 'build';
 
 if (!existsSync(BUILD)) {
   // A gate that reads build output must not report success when there is no
@@ -126,21 +126,87 @@ for (const section of manifest.sections || []) {
   checkPage(label, section.book, candidatePaths(section.book, section.chapter, section.slug));
 }
 
+
+// The landing page is a page class of its own, and it carries the same credit in
+// a different shape: the author, the licence name and the translation line in the
+// aside card, the deed URI in the facts row and the source link in the header.
+// A gate that read only the section block would call every landing page missing,
+// and a gate that skipped the class would call a landing page with no credit at
+// all clean, which is the failure that reads as green.
+let landingChecked = 0;
+
+function asideCard(html) {
+  const heading = html.search(/<h2[^>]*>\s*الإسناد\s*<\/h2>/);
+  if (heading === -1) return null;
+  const list = html.indexOf('<ul', heading);
+  if (list === -1) return null;
+  const end = html.indexOf('</ul>', list);
+  if (end === -1) return null;
+  return html.slice(list, end);
+}
+
+function checkLanding(book) {
+  const page = join(BUILD, 'book', book.id, 'index.html');
+  if (!existsSync(page)) return;
+  landingChecked += 1;
+  const label = '/book/' + book.id + '/';
+  const html = readFileSync(page, 'utf8');
+  const hrefs = [...html.matchAll(/href="([^"]+)"/g)].map((m) => decode(m[1]));
+  const card = asideCard(html);
+  if (!card) {
+    problems.push([label, 'no attribution card on the landing page']);
+    return;
+  }
+  const text = decode(card.replace(/<[^>]*>/g, ' ')).replace(/\s+/g, ' ');
+  const want = [];
+  if (book.author) {
+    const author = String(book.author).replace(/\s+/g, ' ').trim();
+    if (!text.includes(author)) want.push('author "' + author + '"');
+  } else {
+    want.push('the book has no author in the manifest');
+  }
+  if (book.license) {
+    const license = String(book.license).replace(/\s+/g, ' ').trim();
+    if (!text.includes(license)) want.push('licence "' + license + '"');
+  } else {
+    want.push('the book has no licence in the manifest');
+  }
+  if (!text.includes('ترجمة عربية غير رسمية وغير تجارية')) {
+    want.push('the translation line');
+  }
+  if (book.licenseUrl) {
+    if (!hrefs.some((h) => h === book.licenseUrl)) want.push('licence link ' + book.licenseUrl);
+  } else {
+    want.push('the book has no licence URL in the manifest');
+  }
+  if (book.sourceUrl) {
+    if (!hrefs.some((h) => h === book.sourceUrl)) want.push('source link ' + book.sourceUrl);
+  } else {
+    want.push('the book has no source URL in the manifest');
+  }
+  if (want.length) problems.push([label, 'the landing page is missing ' + want.join(', ')]);
+}
+
+for (const book of books) checkLanding(book);
+
 for (const [page, detail] of problems.slice(0, 40)) console.log('  ' + page + ': ' + detail);
 if (problems.length > 40) console.log('  ... and ' + (problems.length - 40) + ' more');
 console.log(
   'check_attribution: ' +
     checked +
     ' page(s) checked, ' +
+    landingChecked +
+    ' landing page(s), ' +
     problems.length +
     ' problem(s), ' +
     missingPages +
     ' page(s) with no built file (the usual cause is a build older than the manifest; not counted as failures).'
 );
 
-if (checked === 0) {
+if (checked === 0 && landingChecked === 0) {
   // Every page in the manifest was missing from build/. That is a build that did
-  // not produce the site, not a clean run.
+  // not produce the site, not a clean run. A run that read landing pages has read
+  // something real, so it is not this case even when no section page was found.
   console.log('check_attribution: no page in the manifest was found in ' + BUILD + '/, so this checked nothing. Refusing to pass.');
   process.exitCode = 1;
 }
