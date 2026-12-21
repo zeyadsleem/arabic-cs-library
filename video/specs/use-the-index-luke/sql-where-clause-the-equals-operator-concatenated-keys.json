@@ -213,7 +213,7 @@
       "title_en": "",
       "title_px": 76,
       "url": "/book/use-the-index-luke/sql-where-clause-the-equals-operator-slow-indexes-part-ii/index/",
-      "note": "بند where · الفهارس البطيئة، الجزء الثاني",
+      "note": "بند where · الفهارس البطيئة، الجزء الثاني · هذه ترجمة عربية غير رسمية · © كل الحقوق محفوظة — Markus Winand · Use The Index, Luke — use-the-index-luke.com",
       "reveal_at": "auto",
       "duration": 8.26,
       "narration": "يبقى سؤال: لماذا قد يختار المحسّن مسحًا كاملًا للجدول وهو يعلم أن الفهرس موجود؟",
