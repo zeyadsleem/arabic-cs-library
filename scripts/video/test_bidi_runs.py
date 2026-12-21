@@ -103,7 +103,10 @@ class ThePageResolvesTheMarker(unittest.TestCase):
         self.assertIn("bdi[data-keep-whole]", js)
         self.assertIn("whiteSpace = 'nowrap'", js)
         self.assertIn("data-kept", js)
-        self.assertIn("kept", js.split("data-probe")[1])
+        # The record the probe writes has to carry `kept`. Split on the record itself rather
+        # than on the first mention of "data-probe": a comment that names the attribute moved
+        # that split earlier and made this assertion read the listener instead of the record.
+        self.assertIn("kept", js.split("setAttribute('data-probe', JSON.stringify({")[1].split("}))")[0])
 
     def test_a_run_that_does_not_fit_is_put_back_breakable(self):
         js = render.PROBE_JS
