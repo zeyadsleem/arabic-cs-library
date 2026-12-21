@@ -20,6 +20,12 @@ count puts the text over the wrong cards. So a film whose measured scene count
 differs from its spec's is not silently mapped onto the spec: it is named, and
 the caller is told to stop.
 
+The count says where to look; the cards say what is missing. A plateau count of 5
+against a spec of 7 is either a scene that was never rendered or two cards that
+merged, and this number cannot tell them apart. Anyone who reads the count as a
+diagnosis will pull a film that merged two cards and keep one that lost its
+summary - so the count opens the question and the cards answer it.
+
 What this cannot do, said out loud because it is the case that will bite: when
 the counts agree and the spans are wrong, this reports the spans it measured and
 cannot tell that the spec disagrees. `count_problems` is silent there by design,

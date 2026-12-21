@@ -51,17 +51,6 @@
       "sha256": "c7138b0d3c479ef9461f0c33cd6be5fbd18026c6c05d29a552caa2ccd7acc6fa",
       "added": "2026-12-12"
     },
-    "/book/backend-first-principles/auth/oauth/": {
-      "label": "OAuth 2.0 and authorization (OAuth 2.0 والتصريح)",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/backend-first-principles--auth--oauth.mp4",
-      "poster": "/media/backend-first-principles/auth--oauth-poster.jpg",
-      "captions": null,
-      "duration": "0:49",
-      "bytes": 1454041,
-      "sha256": "6afbca24c422ce69d8fd6e6286bfaf869b8d417c1eca5721539dd80313a19bc8",
-      "added": "2026-12-21",
-      "note": "captions owed: this film was uploaded before its caption track was published"
-    },
     "/book/backend-first-principles/auth/stateful-and-stateless/": {
       "label": "الفيديو الثامن · ملفات الارتباط، والمصادقة ذات الحالة وبلا حالة، ومفاتيح الواجهة",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/backend-first-principles--auth--stateful-and-stateless-v3.mp4",
@@ -324,17 +313,6 @@
       "bytes": 1340429,
       "sha256": "6b123e19f461d764e9d0c8dabac0a271b233137a08de43c1adb8fae520cdfe9e",
       "added": "2026-12-15"
-    },
-    "/book/backend-first-principles/object-storage-part-2/cost-and-recap/": {
-      "label": "Cost, durability and the recap (الكلفة وخلاصة الجزء الثاني)",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/backend-first-principles--object-storage-part-2--cost-and-recap.mp4",
-      "poster": "/media/backend-first-principles/object-storage-part-2--cost-and-recap-poster.jpg",
-      "captions": null,
-      "duration": "0:45",
-      "bytes": 1469469,
-      "sha256": "c4a6e266332a0cc77bd86b684254248c80f9ae3b9334eb32d280db04d0b9ab6d",
-      "added": "2026-12-21",
-      "note": "captions owed: this film was uploaded before its caption track was published"
     },
     "/book/backend-first-principles/object-storage-part-2/index/": {
       "label": "الفيديو الخامس والعشرون · تخزين الكائنات: ما تحتاج معرفته، الجزء الثاني",
@@ -600,7 +578,8 @@
       "bytes": 1428702,
       "sha256": "3c51c6fad97079d86ecc9959b158e09872d0f08e69561154e83bfe2b885caf2c",
       "added": "2026-12-21",
-      "note": "captions owed: this film was uploaded before its caption track was published"
+      "note": "captions owed: this film was uploaded before its caption track was published",
+      "note": "this film is missing its closing card and its licence line: the lesson content is complete, the 'Next' line and the credit are not there. Recorded, not fixed - a rebuild needs the Gemini voice and there is no key for it on either box"
     },
     "/book/backend-first-principles/task-queues/index/": {
       "label": "الفيديو الرابع عشر · طوابير المهام والأعمال الخلفية",
