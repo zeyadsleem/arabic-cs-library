@@ -80,3 +80,14 @@ class TheNoteNamesItsLicenceOnce(unittest.TestCase):
             found = len(re.findall(re.escape(licence), text))
             self.assertEqual(found, 1,
                              "%s: the card prints %r %d times: %r" % (name, licence, found, text))
+
+    def test_the_translation_marker_stands_apart(self):
+        blocks = self.blocks["marker"]
+        marker = [b for b in blocks if MARKER in b]
+        sentence = [b for b in blocks if SENTENCE in b]
+        self.assertTrue(marker, "no block carries the marker: %r" % blocks)
+        self.assertTrue(sentence, "no block carries the sentence: %r" % blocks)
+        for m in marker:
+            for s in sentence:
+                self.assertNotEqual(m, s,
+                                    "the marker and the sentence share one line box: %r" % m)

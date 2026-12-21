@@ -570,13 +570,27 @@ def note_segments(text: str) -> str:
     if credit:
         out.append('<div dir="rtl" style="width:1500px;margin-inline-start:auto;text-align:right">%s</div>'
                    % _words(credit))
-    if licence or uri:
-        glue = _words(licence) if licence else ""
-        atom = ('<span data-note-atom="licence" '
-                'style="white-space:nowrap;direction:ltr;unicode-bidi:isolate">%s</span>'
-                % esc_isolated(uri)) if uri else ""
+    atom = ('<span data-note-atom="licence" '
+            'style="white-space:nowrap;direction:ltr;unicode-bidi:isolate">%s</span>'
+            % esc_isolated(uri)) if uri else ""
+    # A note that states the translation's licence in a sentence of its own carries
+    # two licence statements - the marker and the sentence - and they were joined
+    # with a run of no-break spaces, which is a gap and not a separator: the card
+    # printed "الترجمة العربية  هذه الترجمة مرخّصة بـ ..." and the marker read as the
+    # sentence's opening words. Each statement gets its own line box, so the layout
+    # carries the structure and there is no typed separator for the renderer to
+    # strand. One statement keeps the single block it always had, so a note without
+    # the marker draws exactly as it did.
+    parts = [p for p in (licence or "").split("\u00a0\u00a0\u00a0") if p.strip()]
+    if parts:
+        for index, part in enumerate(parts):
+            last = index == len(parts) - 1
+            out.append('<div dir="rtl" style="width:1500px;margin-inline-start:auto;text-align:right;'
+                       'margin-top:%dpx">%s%s</div>'
+                       % (6, _words(part) + (" " if atom and last else ""), atom if last else ""))
+    elif atom:
         out.append('<div dir="rtl" style="width:1500px;margin-inline-start:auto;text-align:right;'
-                   'margin-top:6px">%s%s</div>' % (glue + (" " if glue and atom else ""), atom))
+                   'margin-top:6px">%s</div>' % atom)
     return "".join(out)
 
 
