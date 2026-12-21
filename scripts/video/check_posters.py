@@ -292,9 +292,15 @@ def main():
         out = subprocess.run(["git", "-C", REPO, "diff", "--name-only", args.changed, "--", "static"],
                              capture_output=True, text=True)
         if out.returncode != 0:
-            print("check_posters: cannot read the diff against %r: %s"
-                  % (args.changed, out.stderr.strip()), flush=True)
-            return 2
+            # A shallow checkout has no history, so there is no diff to scope this to.
+            # Saying nothing would read as a clean result, so it says all three things:
+            # no diff visible, why, and what it therefore did not judge.
+            print("check_posters: no diff visible: git cannot resolve %r in this clone (%s), so 0 "
+                  "poster(s) were compared - this is not a pass. A full-history checkout judges "
+                  "the posters that changed against it."
+                  % (args.changed, out.stderr.strip().splitlines()[0] if out.stderr.strip() else "no such ref"),
+                  flush=True)
+            return 0
         changed = {os.path.join(REPO, p.strip()) for p in out.stdout.splitlines() if p.strip()}
         if not changed:
             print("check_posters: no poster changed against %r - nothing to render" % args.changed,

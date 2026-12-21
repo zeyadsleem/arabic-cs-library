@@ -2034,3 +2034,35 @@ The fix, and it is the runner's, not the tests': install ffmpeg (apt) and Pillow
 .github/workflows/ci.yml. When the runner installs them
 the guard stops firing, these tests run for real, and this entry goes - the counts printed by the
 modules are the evidence that it is done, not this paragraph.
+
+## Three diff-scoped gates see no diff in CI, and say so
+
+CI checks out at depth 1, so `HEAD^` and `origin/main` do not exist there. Until the `content`
+chain was flipped on 21 Dec this never mattered, because the chain's exit code was discarded;
+the first honest run stopped at `check_posters: cannot read the diff against 'HEAD^'`.
+
+Three gates degrade now, each printing what it could not see rather than passing quietly:
+
+  check_posters --changed          no diff visible: git cannot resolve 'HEAD^' in this clone
+                                   (fatal: bad revision 'HEAD^'), so 0 poster(s) were compared -
+                                   this is not a pass.
+  check_poster_settled --changed   the same, for the settled-frame judgement.
+  check_poster_from_film --changed the diff could not be read for origin/main HEAD: fatal: bad
+                                   revision 'origin/main' - nothing judged, and this is not a pass.
+
+Two neighbours in the same class are already honest and need nothing: `ensure-strict-base.mjs`
+fetches its base from origin ("fetched the strict byline base ... from origin"), and
+`check_poster_follows_spec.py` falls back to `deploy/last-deployed.json`'s source_tip, loudly.
+
+So CI currently judges three fewer things than a developer's clone, for one reason.
+
+The stopgap's closure: `fetch-depth: 0` in `.github/workflows/ci.yml`, which nobody on this side
+can push. The real fix is better than the stopgap and should not be skipped because the stopgap
+works: these gates resolve a base from git history when what they want is "what changed since the
+last deploy", and that is available without history from the deployed tip that
+`check_served_build.py` reads. A gate that asks the deploy record instead of `HEAD^` works in a
+shallow clone and in a full one, and then there is nothing to skip.
+
+`check_poster_follows_spec` shows the cost of the stale record in the same breath: in a shallow
+clone it falls back to `deploy/last-deployed.json`, whose source_tip is 285 commits behind main,
+and then compares every spec since that tip - a much larger set than the diff it was written for.
