@@ -642,6 +642,23 @@ const run = () => {
     path.join(generatedDir, 'search-index.json'),
     JSON.stringify({ sections: searchIndex })
   );
+  // Which source each section page prints, in the compact form the attribution
+  // gate reads. The gate has to compare a page's credit line against the source
+  // that page is supposed to name, and that is the page's own when it records
+  // one and the book root otherwise; reading 2,862 section JSONs to find it
+  // would make a cheap gate expensive.
+  const pageSources = {};
+  for (const section of flatSections) {
+    const key = `${section.book}__${section.chapter}--${section.slug}`;
+    const file = path.join(generatedDir, 'sections', `${key}.json`);
+    if (!fs.existsSync(file)) continue;
+    const written = JSON.parse(fs.readFileSync(file, 'utf8'));
+    if (written.source) pageSources[key] = written.source;
+  }
+  fs.writeFileSync(
+    path.join(generatedDir, 'page-sources.json'),
+    JSON.stringify(pageSources)
+  );
 
   const glossaries = {};
   // A glossary row's "where it first appears" label is the title of the section

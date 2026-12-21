@@ -38,6 +38,14 @@ if (!existsSync(BUILD)) {
 
 const manifest = JSON.parse(readFileSync(MANIFEST, 'utf8'));
 const glossaries = JSON.parse(readFileSync(GLOSSARIES, 'utf8'));
+// Which source each section page is supposed to print, written by build-content:
+// the page's own when the translation records one, the book root otherwise. A
+// page's credit line names the page it came from, so the gate compares against
+// that, not against the book root the block stopped printing on 2,406 pages.
+const PAGE_SOURCES = 'src/lib/generated/page-sources.json';
+const pageSources = existsSync(PAGE_SOURCES)
+  ? JSON.parse(readFileSync(PAGE_SOURCES, 'utf8'))
+  : {};
 const books = manifest.books || [];
 const byId = new Map(books.map((b) => [b.id, b]));
 
@@ -69,7 +77,7 @@ function candidatePaths(book, chapter, slug) {
   return list;
 }
 
-function checkPage(label, bookId, paths) {
+function checkPage(label, bookId, paths, pageKey) {
   const book = byId.get(bookId);
   if (!book) {
     problems.push([label, 'no book entry in the manifest for ' + bookId]);
@@ -107,8 +115,9 @@ function checkPage(label, bookId, paths) {
   } else {
     want.push('the book has no licence URL in the manifest');
   }
-  if (book.sourceUrl) {
-    if (!hrefs.some((h) => h === book.sourceUrl)) want.push('source link ' + book.sourceUrl);
+  const expectedSource = (pageKey && pageSources[pageKey]) || book.sourceUrl;
+  if (expectedSource) {
+    if (!hrefs.some((h) => h === expectedSource)) want.push('source link ' + expectedSource);
   } else {
     want.push('the book has no source URL in the manifest');
   }
@@ -123,7 +132,12 @@ for (const book of books) {
 
 for (const section of manifest.sections || []) {
   const label = '/book/' + section.book + '/' + section.chapter + '/' + section.slug + '/';
-  checkPage(label, section.book, candidatePaths(section.book, section.chapter, section.slug));
+  checkPage(
+    label,
+    section.book,
+    candidatePaths(section.book, section.chapter, section.slug),
+    `${section.book}__${section.chapter}--${section.slug}`
+  );
 }
 
 
