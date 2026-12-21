@@ -128,7 +128,7 @@
       "url": "/book/backend-first-principles/graceful-shutdown/cleanup-and-timeouts/",
       "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
       "narration": "يبقى سؤالان: كم ننتظر، وماذا نُغلق بعد أن نفرغ. الدرس التالي يفصّل المهلة، وتنظيف ما أخذناه، وما تفعله الإشارة الثانية إن لم يكفِ الوقت.",
-      "duration": 7.18,
+      "duration": 7.33,
       "reveal_at": "auto"
     }
   ]
