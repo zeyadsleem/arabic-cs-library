@@ -629,6 +629,14 @@ def closing(scene: dict) -> str:
     with `keep_headline` when it wraps, so the decision is made where the text is drawn
     rather than from a character count.
 
+    A promoted byline is the headline, so it is drawn in the card's own direction and
+    alignment rather than its own: a card whose byline is a Latin name - aosabook's
+    "Jitsi" - resolved dir="auto" to LTR and sat at the left margin of a card that is
+    right-aligned everywhere else, once the Arabic label in front of the name was
+    stripped. `_byline_dir` keeps a pure-Latin byline on auto on purpose, for the
+    byline that sits under a headline; that reasoning does not apply to the line that
+    is standing in for the headline.
+
     A mixed title can open with a Latin name and still read in Arabic order: the
     book index calls itself Go الفعّالة, and dir="auto" resolves that to LTR because
     the first strong character is Latin, so the headline drew as الفعّالة Go and sat
@@ -652,7 +660,7 @@ def closing(scene: dict) -> str:
   {f'<div class="title-en" style="font-size:{_eyebrow_px(scene["title_en"], title_px)}px;letter-spacing:0.01em;margin-bottom:10px">{esc(scene["title_en"])}</div>' if (scene.get("title_en") and not scene.get("latin_title_only") and not _repeats_title(scene)) else ""}
   {'' if carries else f'<h1 dir="{title_dir}" style="{title_align}font-size:{title_px}px;margin-top:{30 if (scene.get("latin_title_only") or not scene.get("title_en") or _repeats_title(scene)) else 6}px;width:1450px">{esc_isolated(scene["title_en"] if scene.get("latin_title_only") else scene["title"])}</h1>'}
   <div style="height:1px;background:#b9a98d;margin:52px 0 28px;width:1450px"></div>
-  <div dir="{_byline_dir(scene.get("byline", ""))}" style="font-size:{_byline_px(title_px) if carries else 34}px;font-weight:500;line-height:1.25">{esc(scene.get("byline", ""))}</div>
+  <div dir="{(("rtl" if title_dir == "auto" else title_dir) if carries else _byline_dir(scene.get("byline", "")))}" style="font-size:{_byline_px(title_px) if carries else 34}px;font-weight:500;line-height:1.25{";text-align:right;width:1450px" if carries and (title_dir == "auto" or title_align) else (";width:1450px" if carries else "")}">{esc(scene.get("byline", ""))}</div>
   <div class="mono" style="font-size:26px;color:#14524a;margin-top:{26 if carries else 12}px;text-align:right">{esc(scene.get("url", ""))}</div>
   <div dir="rtl" style="font-size:{scene.get("note_px", 20)}px;color:#5f646d;margin-top:34px;text-align:right;width:1500px;margin-inline-start:auto;line-height:1.5">{note_segments(scene.get("note", ""))}</div>
 </div>"""
