@@ -120,6 +120,23 @@ def judge(scene, page):
             return "match", headline, title
         if a and b and (a in b or b in a):
             return "shortened form", headline, title
+        # A shortened form need not be a substring: "النموذج المنطقي للبيانات" and
+        # "نموذج البيانات المنطقي" are the same name with its words in another order, and
+        # fourteen cards were called mismatches for that alone. Every word of the card's
+        # line has to appear in the page's name; order and the definite article do not.
+        if a and b:
+            def bare(w):
+                # Arabic glues its prepositions to the article: البيانات, للبيانات, بالبيانات
+                # are one word wearing three prefixes, and a card that shortens a page's name
+                # may pick a different one.
+                for pre in ("وال", "بال", "كال", "فال", "لل", "ال"):
+                    if w.startswith(pre) and len(w) > len(pre) + 2:
+                        return w[len(pre):]
+                return w
+            want = [bare(t) for t in a.split() if len(t) > 2]
+            have = {bare(t) for t in b.split()}
+            if len(want) >= 2 and all(t in have for t in want):
+                return "shortened form", headline, title
     return "mismatch", headline, title
 
 
