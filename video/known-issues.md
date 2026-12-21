@@ -1894,3 +1894,40 @@ prints no Arabic at all, because the check returns early there. So the number ri
 commit with the page named, and it is the only rise this file has taken: every other change to it
 has been a fall after rows were fixed. (video, 20 Dec)
 - `gen_closing_cards.credit_line()` wraps the licence URI in bidi isolates (U+2066/U+2069) when it composes a note, and no spec may carry an isolate: the isolates belong to render time (`qc.card_note` adds them). The 405 ShareAlike cards rewritten on 20 Dec took the sentence from that function and left the isolates out. Regenerating a spec with the generator as it stands would write them back in, so the function needs fixing before the next regeneration - found 20 Dec, not fixed.
+
+## A head gate that measures width cannot see a head with no title (21 Dec)
+
+The head is one flex row: the book head on the left, the page's own head on the right,
+both 23px. The gate that guards it measures the row against the frame's width, so a
+head whose Latin half carries only a counter passes: `Chapter 3` is inside the width
+where `Chapter 3 · Counting` would not be, and nothing compares the Latin half against
+the Arabic half that sits beside it. The frame that showed it was
+`/book/discrete-math/ch_logic/index/`, whose head read `Chapter 1` on the Latin side
+and `الفصل الأول · المنطق والبراهين` on the Arabic side: number on one side, title on
+the other, all six gates green.
+
+What catches it is reading the rendered frame at delivery scale, and reading every
+spec in the book rather than a sample. All 44 discrete-math specs were read for it on
+20-21 Dec and three kinds of the same fault turned up; the two chapter covers that
+carried it, `ch_intro--index` and `ch_logic--index`, were re-cut so both halves name
+the chapter, and their films were rebuilt from the corrected specs.
+
+Three chapter covers still carry a number-only Latin head on the branch:
+`ch_counting--index` (`Chapter 3`), `ch_graphtheory--index` (`Chapter 2`) and
+`ch_sequences--index` (`Chapter 4`). Their films pass the gate for the reason above.
+Whether a chapter cover names its chapter on the Latin side or keeps the book's own
+counter is a content decision; the two changed on 21 Dec name it.
+
+## The poster moment is per film, and it is the frame where the card has finished drawing
+
+`poster.at` is a derived value, not a setting, and it must be read from the film it
+belongs to and written back to that film's own spec. The nine discrete-math re-cuts of
+21 Dec landed at 1.801, 3.543, 2.985, 6.073, 3.307, 2.424, 2.23, 2.568 and 3.855
+seconds: no two alike, because each card reaches its finished state at its own moment.
+Carrying one value across a batch, or quoting a value from an earlier film in a commit
+message, is the failure mode to watch for - the number is only meaningful next to the
+spec it was read from, and the build already fails an explicit `poster.at` that lands
+before the reveal.
+
+The same rule covers the head: a head string is per page. Both belong in the spec that
+produced the film, and both were re-cut one film at a time for that reason.
