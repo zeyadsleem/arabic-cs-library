@@ -734,6 +734,17 @@ that can see them.
 reused as is: RTL figure, poster, `<track>` captions in Arabic, a download
 fallback. The lesson page renders it under the `<h1>` when the map has an entry.
 
+An item also holds objects no row references, and they stay.
+`arabic-cs-library-videos` carries `go-tasker--part1--index.mp4` (4,937,572 B,
+sha1 `f89accabd662f3fa7fb7a4a03274de34fc29d78f`, written 12 Dec) beside the
+`-v2` object its row points at: the name that film had before the suffix, left
+behind when the card fix replaced it. No row names it, so
+`check_archive_matches_map.py` never asks about it and a sweep will keep
+finding it. An unreferenced object with an older mtime is archive history, not
+a defect: deleting one cannot be undone, keeping it costs megabytes, and an
+old link or a cached page may still ask for that name. Record one here when a
+sweep turns it up; do not delete it to tidy a listing.
+
 ## Lesson labels
 
 A label is `<ordinal> · <short title>`, and the ordinal is the number the page's
