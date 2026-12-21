@@ -3083,12 +3083,37 @@ def gate_cuts(video, scene_starts, scene_pngs, workdir, intended_dips=None):
     for start, end in spans:
         if end - start > 0.6:
             problems.append(f"black from {start:.2f}s to {end:.2f}s ({end - start:.2f}s)")
+    # The closing card is located in the delivered film, not taken from the caller's
+    # estimate. scene_starts is the spec's cumulative timeline, and a re-cut places the
+    # card at the picture's own anchor, which sits a dip (0.2-0.6 s) later. Sampling at
+    # the estimate compared the OLD card's last half-second with the new one and read
+    # 0.898 against a 0.90 floor on missing-semester/course-shell while the card itself
+    # scored 0.992. So the last scene's frame is taken from the last plateau of
+    # unchanged frames - the same measurement the cut uses - and both numbers are
+    # printed, so a future disagreement is visible instead of being settled by whichever
+    # one the gate happened to use.
+    located = None
+    if scene_pngs:
+        try:
+            import closing_card
+            located = closing_card.closing_start(video)
+        except Exception:                      # noqa: BLE001 - a check may not crash the gate
+            located = None
+        if located is None:
+            problems.append("the closing card could not be located in the delivered film, "
+                            "so the last scene was not judged")
     for i, (start, png) in enumerate(zip(scene_starts, scene_pngs)):
         if png is None:
             continue
-        score = frame_ssim(video, start + 0.45, png, workdir)
+        at = start
+        if i == len(scene_pngs) - 1 and located is not None:
+            at = located
+        score = frame_ssim(video, at + 0.45, png, workdir)
         if score < SSIM_MIN:
-            problems.append(f"scene {i + 1} at {start:.2f}s does not match its card (SSIM {score:.3f})")
+            where = (f"scene {i + 1} at {at:.2f}s" if at == start
+                     else f"scene {i + 1} at its located start {at:.2f}s "
+                          f"(the spec's cumulative says {start:.2f}s)")
+            problems.append(f"{where} does not match its card (SSIM {score:.3f})")
     return problems
 
 
