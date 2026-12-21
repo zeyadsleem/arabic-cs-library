@@ -1912,11 +1912,16 @@ spec in the book rather than a sample. All 44 discrete-math specs were read for 
 carried it, `ch_intro--index` and `ch_logic--index`, were re-cut so both halves name
 the chapter, and their films were rebuilt from the corrected specs.
 
-Three chapter covers still carry a number-only Latin head on the branch:
+At the time of writing the book was split two and three: `ch_intro--index` and
+`ch_logic--index` named their chapter on the Latin side, and three did not -
 `ch_counting--index` (`Chapter 3`), `ch_graphtheory--index` (`Chapter 2`) and
-`ch_sequences--index` (`Chapter 4`). Their films pass the gate for the reason above.
-Whether a chapter cover names its chapter on the Latin side or keeps the book's own
-counter is a content decision; the two changed on 21 Dec name it.
+`ch_sequences--index` (`Chapter 4`) - so the note is not hypothetical, and the three
+are named here rather than described. Their films passed the gate for the reason above.
+Those three specs were corrected and their films re-cut on 21 Dec, which ends the split.
+
+A chapter cover names its chapter, decided 21 Dec: every section head carries its number
+and its title on the Latin side, so a chapter cover carries them too rather than leaving
+the Latin half as a bare counter.
 
 ## The poster moment is per film, and it is the frame where the card has finished drawing
 
@@ -1926,8 +1931,15 @@ belongs to and written back to that film's own spec. The nine discrete-math re-c
 seconds: no two alike, because each card reaches its finished state at its own moment.
 Carrying one value across a batch, or quoting a value from an earlier film in a commit
 message, is the failure mode to watch for - the number is only meaningful next to the
-spec it was read from, and the build already fails an explicit `poster.at` that lands
-before the reveal.
+spec it was read from.
+
+What the pipeline does about it, read on the tip rather than remembered:
+`check_poster_follows_spec` judges a poster against the frame the spec names and fails
+when the poster is not that frame, but only where the frame can be judged; where it
+cannot be compared - no ffmpeg, or the poster bytes unchanged - it reports the spec as
+unjudged and does not fail. The separate rule about a poster within a second of its
+reveal prints "warned, not failed" by design. So an explicit `poster.at` that lands
+early is caught when the frame can be compared and not otherwise.
 
 The same rule covers the head: a head string is per page. Both belong in the spec that
 produced the film, and both were re-cut one film at a time for that reason.
