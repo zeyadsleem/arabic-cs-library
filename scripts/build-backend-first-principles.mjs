@@ -48,9 +48,16 @@ const main = () => {
     }
     fs.writeFileSync(
       path.join(output, `${entry.key}.md`),
-      `---\ntitle: ${JSON.stringify(translation.title)}\nlang: ar\nsource: ${JSON.stringify(
-        `https://www.youtube.com/watch?v=${entry.video.id}&t=${entry.lesson.start}s`
-      )}\n---\n\n${translation.body.trim()}\n`
+      `---\ntitle: ${JSON.stringify(translation.title)}\nlang: ar\n` +
+        (translation.name
+          ? `# name is the closing card's name for this page, for the card renderer and the\n` +
+            `# gate only. It never reaches the title tag, the h1, a listing, the sitemap, the\n` +
+            `# search index or an og: tag; the page keeps printing \`title\` everywhere it did.\n` +
+            `name: ${JSON.stringify(translation.name)}\n`
+          : '') +
+        `source: ${JSON.stringify(
+          `https://www.youtube.com/watch?v=${entry.video.id}&t=${entry.lesson.start}s`
+        )}\n---\n\n${translation.body.trim()}\n`
     );
     published.set(entry.key, translation.title);
   }

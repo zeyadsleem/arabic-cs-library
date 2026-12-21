@@ -1,9 +1,9 @@
 ---
 title: "The contract your backend already signed (twelve-factor app: عقدٌ وقّعته خدمتك الخلفية مسبقًا)"
 lang: ar
-# name is the closing card's name for this page, for the card renderer and the gate
-# only. It never reaches the title tag, the h1, a listing, the sitemap, the search
-# index or an og: tag; the page keeps printing `title` everywhere it did.
+# name is the closing card's name for this page, for the card renderer and the
+# gate only. It never reaches the title tag, the h1, a listing, the sitemap, the
+# search index or an og: tag; the page keeps printing `title` everywhere it did.
 name: "قاعدة كود واحدة والاعتماديات"
 source: "https://www.youtube.com/watch?v=2_fcv3-XfN4&t=0s"
 ---

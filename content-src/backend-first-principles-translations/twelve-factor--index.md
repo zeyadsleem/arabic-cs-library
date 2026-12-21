@@ -1,5 +1,6 @@
 ---
 title: "The contract your backend already signed (twelve-factor app: عقدٌ وقّعته خدمتك الخلفية مسبقًا)"
+name: "قاعدة كود واحدة والاعتماديات"
 ---
 
 ## Why we go back to the source now (لماذا نعود إلى الأصل الآن)

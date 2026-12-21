@@ -1,5 +1,6 @@
 ---
 title: "What HTTP is, its evolution, and its messages (ما HTTP، وكيف تطوّر، وكيف تبدو رسائله)"
+name: "فهم HTTP: من هنا تبدأ هندسة الخلفية"
 ---
 
 ## Why we start here (لماذا نبدأ من هنا)
