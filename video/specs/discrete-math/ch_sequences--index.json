@@ -3,7 +3,7 @@
  "book": "discrete-math",
  "title": "Sequences (المتتاليات)",
  "head_left": "Discrete Mathematics (الرياضيات المتقطعة)",
- "head_right": "Chapter 4 (الفصل الرابع · المتتاليات)",
+ "head_right": "Chapter 4 · Sequences (الفصل الرابع · المتتاليات)",
  "voice": {
   "name": "Achird",
   "register": "فصحى تعليمية هادئة"
@@ -15,7 +15,7 @@
  ],
  "poster": {
   "scene": 0,
-  "at": 1.6
+  "at": 1.467
  },
  "provenance": {
   "page": "content/discrete-math/ch_sequences--index.md",

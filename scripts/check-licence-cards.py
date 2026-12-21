@@ -106,6 +106,20 @@ BIDI = dict.fromkeys(map(ord, '\u2066\u2067\u2068\u2069\u200e\u200f'
                               '\u202a\u202b\u202c\u202d\u202e'), None)
 
 
+def split_required_credit(required):
+    """("credit", "reservation") for a required_credit written as "credit (reservation)".
+
+    The parenthetical is the source's reserved statement, and the card may print it in a
+    different place from the credit itself: use-the-index-luke's row carries both, and its
+    cards put the credit in the byline slot and the reservation in the note.
+    """
+    text = (required or '').strip()
+    m = re.match(r'^(.*?)\s*\(([^()]*)\)\s*$', text)
+    if not m or not m.group(1).strip():
+        return text, None
+    return m.group(1).strip(), m.group(2).strip()
+
+
 def card_key(text):
     """norm() with the renderer's ' · ' read as whitespace.
 
@@ -360,7 +374,14 @@ def main():
         for scene in spec.get('scenes') or []:
             if scene.get('template') != 'closing':
                 continue
-            cards.append((book, scene.get('id') or '?', norm(scene.get('note')), path))
+            # The card's other words, so the credit check reads the line the viewer
+            # sees rather than the note alone. A closing card composes three things:
+            # the byline slot above the path, the path, and the note that qc.card_note
+            # builds. Two use-the-index-luke cards carry the credit in the byline
+            # slot, and reading the note alone reported the credit missing while the
+            # frame printed it - the gate was reading one of the card's three lines.
+            rest = norm(' '.join(str(scene.get(k) or '') for k in ('byline', 'title', 'url')))
+            cards.append((book, scene.get('id') or '?', norm(scene.get('note')), path, rest))
             card_site[(book, scene.get('id') or '?')] = site
 
     deeds = load_deeds()
@@ -375,7 +396,7 @@ def main():
     disagreements = []
     failing = set()
 
-    for book, card_id, note, path in cards:
+    for book, card_id, note, path, rest in cards:
         rule = licences.get(book) or {}
         state = by_book.setdefault(book, {'cards': 0, 'credit': 0, 'uri': 0,
                                           'attribution': 0, 'marker': 0, 'excepted': 0})
@@ -384,7 +405,7 @@ def main():
             findings.append([book, card_id, 'NO-RULE',
                              'the book has no row in video/licences.tsv'])
             continue
-        printed = norm(qc.card_note(book, note, licences))
+        printed = norm(' '.join(filter(None, (qc.card_note(book, note, licences), rest))))
         required = norm(rule.get('required_credit'))
         if not required:
             holes.append((book, card_id))
@@ -404,9 +425,21 @@ def main():
         misses = []
 
         # 1. credit - the row's own credit string, as the card prints it.
+        #
+        # Two cards in the tree print the credit in the byline slot and the reservation in
+        # the note, so the required string's two halves are on the card but not adjacent -
+        # the path sits between them. Reading the note alone called the credit missing; now
+        # the card's byline, title and path are read with it, and a credit whose required
+        # form is "credit (reservation)" is satisfied when both halves are present, since
+        # the card composes them in that order across three lines and the viewer reads all
+        # three. The reservation is checked as its own rule further down either way.
         if card_key(required) not in card_key(printed):
-            misses.append(('credit', 'the printed line does not carry the required credit %r'
-                           % required))
+            credit_part, reservation = split_required_credit(required)
+            halves = (card_key(credit_part) in card_key(printed)
+                      and (reservation is None or card_key(reservation) in card_key(printed)))
+            if not halves:
+                misses.append(('credit', 'the printed line does not carry the required credit %r'
+                               % required))
 
         # 2. attribution - a line that names the source, not a bare marker.
         attribution = strip_credit(printed)

@@ -360,7 +360,10 @@ class KeepHeadlineWhenThePromotionWraps(unittest.TestCase):
 
     def byline_size(self, html):
         import re
-        m = re.search(r'<div dir="auto" style="font-size:(\d+)px', html)
+        # The direction is chosen from the byline's own script now (rtl when it carries Arabic,
+        # auto when it does not), so this matches either: what these tests are about is the size
+        # the byline is drawn at, and the fixture's byline is Arabic-first so it renders rtl.
+        m = re.search(r'<div dir="(?:auto|rtl)" style="font-size:(\d+)px', html)
         self.assertIsNotNone(m, "no byline block in the card")
         return int(m.group(1))
 

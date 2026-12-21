@@ -26,7 +26,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--offscreen-canvas-webgl-p01",
-      "duration": 33.79,
+      "duration": 36.557,
       "kicker": "الألم",
       "kicker_en": "The pain",
       "items": [
@@ -42,7 +42,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--offscreen-canvas-webgl-p02",
-      "duration": 33.1,
+      "duration": 32.705,
       "kicker": "الحلّ",
       "kicker_en": "The fix",
       "items": [
@@ -58,7 +58,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--offscreen-canvas-webgl-p03",
-      "duration": 28.28,
+      "duration": 27.423,
       "kicker": "البنية",
       "kicker_en": "The structure",
       "items": [
@@ -74,7 +74,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--offscreen-canvas-webgl-p04",
-      "duration": 27.59,
+      "duration": 25.078,
       "kicker": "الشرط",
       "kicker_en": "The condition",
       "items": [
@@ -90,7 +90,7 @@
     {
       "template": "closing",
       "id": "kinney-react-performance--offscreen-canvas-webgl-p05",
-      "duration": 10.34,
+      "duration": 12.195,
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "تحسين التصيير على الخادم (SSR)",

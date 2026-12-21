@@ -157,7 +157,7 @@
    "url": "/book/backend-first-principles/security/browser-and-config/",
    "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
    "narration": "القسم التالي ينقل الخطر من مدخلات تصل إلى خادمك إلى شيفرة تصل إلى متصفّح غيرك، ومعها أخطاء إعداد لا تحتاج مهاجمًا ذكيًّا.",
-   "duration": 16,
+   "duration": 13,
    "reveal_at": "auto"
   }
  ]

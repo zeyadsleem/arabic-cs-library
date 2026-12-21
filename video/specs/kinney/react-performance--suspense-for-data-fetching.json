@@ -26,7 +26,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--suspense-for-data-fetching-p01",
-      "duration": 31.72,
+      "duration": 35.988,
       "kicker": "التحوّل",
       "kicker_en": "The shift",
       "items": [
@@ -42,7 +42,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--suspense-for-data-fetching-p02",
-      "duration": 26.21,
+      "duration": 27.794,
       "kicker": "المكسب",
       "kicker_en": "The gain",
       "items": [
@@ -58,7 +58,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--suspense-for-data-fetching-p03",
-      "duration": 31.72,
+      "duration": 32.508,
       "kicker": "الشرط",
       "kicker_en": "The requirement",
       "items": [
@@ -74,7 +74,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--suspense-for-data-fetching-p04",
-      "duration": 29.66,
+      "duration": 31.010,
       "kicker": "التخزين",
       "kicker_en": "The cache",
       "items": [
@@ -90,7 +90,7 @@
     {
       "template": "closing",
       "id": "kinney-react-performance--suspense-for-data-fetching-p05",
-      "duration": 8.28,
+      "duration": 11.452,
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "تحليل الحزم بعمق",

@@ -22,6 +22,7 @@ import json
 import os
 import re
 import shutil
+import signal
 import subprocess
 import sys
 
@@ -35,6 +36,7 @@ import render            # noqa: E402
 import bidi_baseline  # noqa: E402
 import scenes as scene_lib  # noqa: E402
 import theme             # noqa: E402
+import voice             # noqa: E402
 
 LEAD = 0.45
 TAIL = 1.10
@@ -43,6 +45,38 @@ TAIL = 1.10
 # than a narrated card does. The number lives here and nowhere else: a gate that
 # wants to talk about it asks this module rather than carrying its own copy.
 CLOSING_TAIL = 3.00
+
+
+def become_group_leader():
+    """Put this process in its own process group, so its children can be killed with it.
+
+    A driver that kills a build with `timeout` kills build.py and nothing else: the ffmpeg it
+    started keeps running at about a core, and the next slice races it. One builder found 54
+    orphans on a film that had spent ten slices building two segments - the film was never slow,
+    the slices were competing with the encoders of their own dead predecessors.
+
+    A killed wrapper leaving its worker alive is the same shape as a mux that exits clean without
+    producing a film: the thing you killed is not the thing that was running.
+    """
+    try:
+        os.setpgrp()
+    except OSError:
+        pass
+
+
+def install_child_reaper():
+    """On SIGTERM or SIGINT, take the whole process group down instead of only this process."""
+    def handler(signum, _frame):
+        try:
+            os.killpg(os.getpgrp(), signal.SIGKILL)
+        except OSError:
+            pass
+        os._exit(128 + signum)
+    for sig in (signal.SIGTERM, signal.SIGINT):
+        try:
+            signal.signal(sig, handler)
+        except (ValueError, OSError):
+            pass
 
 
 def tail_for(scene):
@@ -360,8 +394,12 @@ def write_durations(spec, spec_path, durations, tolerance=2.0, retime=False):
         raise SystemExit(
             f"refusing to write {len(moved)} scene duration(s) that move by more than "
             f"{tolerance:.1f}s:\n{lines}\n"
-            f"  the clip is probably not the one this scene was written for. Check the "
-            f"audio directory, or pass --retime if the difference is the point.")
+            f"  two things can produce this, and they are different jobs. Either the clip is "
+            f"not the one this scene was written for - check the audio directory - or the "
+            f"declared duration was never measured, an estimate in the spec rather than a "
+            f"reading of the audio. When the clips are the right ones, the spec's numbers are "
+            f"the suspect and --retime is the path: it writes what the clips measure instead "
+            f"of refusing.")
     if not changed:
         return 0
     indent = 1
@@ -579,7 +617,7 @@ def check_clips(spec, audio_dir):
                          + "\n  ".join(problems))
 
 
-GATE_NAMES = ("render", "media", "audio", "cuts", "poster", "captions")
+GATE_NAMES = ("render", "media", "audio", "voice", "cuts", "poster", "captions")
 
 # How close a hand-written poster.at may sit to its reveal before the build warns.
 # The derivation itself samples at reveal - 0.6s, so a literal inside this margin
@@ -671,6 +709,69 @@ def publish_assets(spec, poster_path, video_path):
         shutil.copyfile(src, dst)
         print("assets: %s -> %s" % (os.path.basename(src),
                                     os.path.relpath(dst, repo)), flush=True)
+
+
+def caption_coverage_gate(cue_list, total, closing_pad=TAIL):
+    """Problems from a caption track that does not reach the end of its own film.
+
+    Wired here because this is where both halves are in hand: the track was just written from
+    the cues, and `total` is the film's measured duration. A gate that exists and is not called
+    is the same shape as a red check that stops nothing.
+    """
+    why = caps.coverage_problem(cue_list, total, closing_pad=closing_pad)
+    return [why] if why else []
+
+
+def short_clip_gate(spec, clip_durations):
+    """Problems from narration clips that are short for their own text at the film's pace.
+
+    `clip_durations` is what the audio directory actually measures, so this runs on measurements
+    by construction - the precondition short_clip_problems documents cannot be violated here.
+    """
+    scenes = []
+    for scene in spec.get("scenes") or []:
+        sid = scene.get("id")
+        scenes.append(((scene.get("narration") or "").strip(), clip_durations.get(sid)))
+    return caps.short_clip_problems(scenes)
+
+
+def spec_commit_note(spec_path, repo=None):
+    """A line when the spec on disk is not the spec in the commit, or None.
+
+    The build writes measured durations back into the spec, and that write-back is a
+    working-tree change. Unless the builder commits it, the branch keeps the estimates the
+    build already overrode - and every check downstream then trusts numbers the pipeline
+    itself replaced. react-19-compiler-guide shipped that way: the spec declared 23.8, 21.2,
+    25.1 and 26.4 seconds for clips that measure 33.4, 36.2, 38.2 and 37.6.
+
+    A number the pipeline measures should not depend on someone noticing it, so the film's
+    own report says whether the two agree.
+    """
+    repo = repo or os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+    rel = os.path.relpath(os.path.abspath(spec_path), repo)
+    could_not_ask = ("spec: could not ask git whether %s matches the commit (%s), so this "
+                     "film's numbers are unverified" % (rel, "%s"))
+    try:
+        tracked = subprocess.run(["git", "-C", repo, "ls-files", "--error-unmatch", rel],
+                                 capture_output=True)
+    except OSError as exc:
+        return could_not_ask % (exc.strerror or exc)
+    # 1 means "not tracked"; anything above that is git failing, and a silence there would be
+    # the same defect this line exists to catch - a check that could not run reported as a pass.
+    if tracked.returncode == 1:
+        return ("spec: %s is not tracked by git, so this film's numbers live only on this box"
+                % rel)
+    if tracked.returncode != 0:
+        return could_not_ask % ("git exited %d" % tracked.returncode)
+    diff = subprocess.run(["git", "-C", repo, "diff", "--quiet", "HEAD", "--", rel],
+                          capture_output=True)
+    if diff.returncode == 1:
+        return ("spec: %s differs from the commit - the build's write-back is in the working "
+                "tree only, so commit it with the film or the branch keeps the estimates the "
+                "build overrode" % rel)
+    if diff.returncode != 0:
+        return could_not_ask % ("git exited %d" % diff.returncode)
+    return None
 
 
 def assert_mux_outputs(video_path, poster_path):
@@ -768,6 +869,8 @@ def early_text_gates(spec):
 
 
 def main(argv=None):
+    become_group_leader()
+    install_child_reaper()
     ap = argparse.ArgumentParser(description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--spec", required=True)
@@ -806,6 +909,13 @@ def main(argv=None):
                     help="reuse the cards and probes in <work>/built.json and "
                          "probes.json, the muxed file, and the gates already in qc.json")
     args = ap.parse_args(argv)
+
+    # Printed at build start, not only inside the voice gate: the gate runs per film, and a
+    # cached tree builds no films - so a count that only appears when something is built is a
+    # count nobody sees on almost every run, which is the same as not printing it.
+    _voice_note = voice.exemption_note()
+    if _voice_note:
+        print(_voice_note, flush=True)
 
     spec = json.load(open(args.spec, encoding="utf-8"))
     apply_licence_line(spec)
@@ -1135,7 +1245,14 @@ def main(argv=None):
         if name == "render":
             cards = [(f"{s['id']}-A", s["a_png"]) for s in built]
             cards += [(f"{s['id']}-B", s["b_png"]) for s in built if s.get("b_png")]
-            painted_problems, notes = qc.gate_painted(cards)
+            heads = {}
+            for cname, pr in probes.items():
+                hl = (pr or {}).get("headLines") or []
+                if hl:
+                    worst = max(hl, key=lambda h: h.get("lines") or 1)
+                    heads[cname] = {"lines": worst.get("lines") or 1,
+                                    "pitch": worst.get("pitch") or 0}
+            painted_problems, notes = qc.gate_painted(cards, heads=heads)
             clearance_notes.extend(notes)
             keep_failing_cards(cards, out_dir)
             return (qc.gate_text(spec) + bidi_baseline.judge_spec(spec)[1] + qc.gate_anomaly_term(spec)
@@ -1154,16 +1271,28 @@ def main(argv=None):
             # The gate compares the delivered file with the standard, not with
             # whatever ceiling the limiter was handed: lowering --true-peak must
             # not lower the bar the file has to clear.
-            return (qc.gate_audio(video_path,
-                                  closing_pad=tail_for(spec["scenes"][-1]))
+            return ((qc.gate_audio(video_path,
+                                   closing_pad=tail_for(spec["scenes"][-1]))
+                     + short_clip_gate(spec, clip_durations))
                     if has_audio else [])
+        if name == "voice":
+            # The one gate that listens. It measures the narrator in the delivered
+            # file against the voice the spec declares, because a film can pass
+            # every other check while speaking in a voice nobody chose.
+            if not has_audio:
+                return []
+            note = voice.exemption_note()
+            if note:
+                print(note, flush=True)
+            return voice.gate(video_path, spec)
         if name == "cuts":
             return qc.gate_cuts(video_path, starts, pngs, work, intended_dips=len(built) - 1)
         if name == "poster":
             return qc.gate_poster(poster_path) + poster_problems
         if name == "captions":
             caption_notes.extend(caps.boundary_notes(cue_list, pauses))
-            return qc.gate_captions(caps.qc_cues(cue_list, total))
+            return (qc.gate_captions(caps.qc_cues(cue_list, total))
+                    + caption_coverage_gate(cue_list, total))
         raise SystemExit(f"unknown gate {name!r}; pick from {', '.join(GATE_NAMES)}")
 
     if args.stage == "all":
@@ -1243,6 +1372,9 @@ def main(argv=None):
     if pending:
         print("  pending:", ", ".join(pending),
               "(run --stage gates --resume for the rest)")
+    commit_note = spec_commit_note(args.spec)
+    if commit_note:
+        print("  " + commit_note)
     # The gates prove the film is internally correct. Nothing in them proves its
     # assets reached the site, and on 17 Dec six ch05 films were built, gated,
     # uploaded and unplayable for an afternoon because their poster and caption

@@ -15,7 +15,8 @@ scripts/video/
   narrate.py      narration: text out per scene, one WAV back per scene
   captions.py     Arabic captions: one cue per sentence, snapped to pauses
   assemble.py     stills to MP4: reveals, dips, progress bar, audio
-  qc.py           the six gates
+  qc.py           the gates: render, media, audio, cuts, poster, captions
+  voice.py        the seventh: the narrator the film actually carries
   build.py        the one command: render, narrate, assemble, caption, gate
   provenance.py   which page and which pipeline commit made a file
 video/specs/      one JSON per video: the input half
@@ -60,7 +61,7 @@ python3 scripts/video/build.py \
   --audio-dir /tmp/vo/sicp-1-1
 ```
 
-Exit status is the verdict: 0 when all six gates pass, 1 when any fails, and the
+Exit status is the verdict: 0 when all seven gates pass, 1 when any fails, and the
 failing gate prints what it caught. `--allow-fail` writes the outputs anyway for
 inspection.
 
@@ -163,8 +164,8 @@ a 12-core box, so its numbers are not this box's):
 |---|---|
 | 20 card states (10 scenes, A and B) | 29s, about 1.5s per card |
 | a 5 second two-scene video, end to end | 16s |
-| a 4:38 ten-scene video, picture only: cards, ten segments, mux, all six gates | 6m07s in total, about 1.3x the video's length: 40s of cards, 290s of x264, 37s of mux and gates |
-| the same lesson with sound: 5m05.3 of video, 48 caption cues, 16.0 MB | 9m08s end to end, about 1.8x the video's length, all six gates passing |
+| a 4:38 ten-scene video, picture only: cards, ten segments, mux, all seven gates | 6m07s in total, about 1.3x the video's length: 40s of cards, 290s of x264, 37s of mux and gates |
+| the same lesson with sound: 5m05.3 of video, 48 caption cues, 16.0 MB | 9m08s end to end, about 1.8x the video's length, all seven gates passing |
 
 Encode is the cost, not the cards: x264 at 1080p30 runs slower than realtime on
 one core, so budget roughly twice the video's length per video on a box like
@@ -198,15 +199,34 @@ The old object stays behind as an orphan, which is the harmless side of the fork
 an orphan nobody points at costs nothing, a row pointing at bytes nobody gated
 does. The spec's `version` is still recorded in `qc.json` as "which build is this".
 
-## The six gates
+## The gates
 
 `qc.json` records every gate. A failing gate exits non-zero.
+
+### Which gates run in CI, and which do not
+
+The chain in CI runs the **spec-level** gates: the checks under `scripts/` and
+`scripts/video/check_*.py` that read a spec, a page or a map row. It does not build films.
+
+The **film-level** gates in the table below - render, media, audio, voice, cuts, poster,
+captions - live in `build.py` and run only when a film is built. **A green chain says nothing
+about the films.** It says the pages and the specs are consistent; it does not say any film was
+rendered, narrated, muxed or listened to.
+
+That is not a footnote. Eleven defects were found in the pipeline on 20-21 Dec and not one of them
+was found by the chain: every one came from a person reading a frame, a builder measuring a clip,
+or a check run by hand. Read a green chain as coverage of the tree, never of the films.
+
+`scripts/video/film_gate_status.py` prints one line on every chain run saying which of the two it
+is: `film gates: not run in CI (...)` when the tree holds no films, or the real voice verdicts when
+it does. A line that is absent is indistinguishable from a pass, so the line is always printed.
 
 | gate | catches |
 |---|---|
 | render | a font that did not load (silent fallback), text that leaves its box, a code line wider than its box (it clips sideways while the bottom edge looks fine), a painted background that leaves the frame, a block taller than its own box, painted content within 24 px of the bottom edge of the card, an HTML entity printed as text, box-drawing characters in a code card, an Arabic letter glued to a Latin token, a backtick in an item, a `?` in a bilingual head, a running head that wraps to a second line, a spec with no `provenance.page` |
 | media | duration off the plan, wrong resolution or codec, audio not matching the picture, a code card on screen for under 15 seconds |
 | audio | loudness off -16 LUFS, true peak above -2.0 dBTP, a track that is barely there, silence longer than 3s |
+| voice | the film narrated in a voice the spec does not declare - measured from the film's own audio as median F0 and pitch spread against `video/voice-reference.json`, with `could not measure` reported as a failure and never as a pass |
 | cuts | black frames that are not the intended dips, a scene whose first frame does not match its card (SSIM 0.90) |
 | poster | a missing or flat poster frame, a poster sampled before its scene's reveal |
 | captions | cues out of order, past the end, too long, or too fast to read |
@@ -516,7 +536,7 @@ rm -rf <out>/work/png <out>/work/seg-*.mp4
 A mux killed between the audio raise and the rename leaves three files: an mp4 at the
 final path, and `<video>.raise.mp4` and `<video>.part.mp4` beside it. The mp4 at the
 final path is the pre-raise file. It measures about **0.2 dB quiet**, it plays, and it
-**passes all six gates** - render, media, audio, cuts, poster, captions - because every
+**passes all seven gates** - render, media, audio, voice, cuts, poster, captions - because every
 one of them is asking a question the wrong file still answers.
 
 The build refuses to resume from that state and prints the recovery, rather than

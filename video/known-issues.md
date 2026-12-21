@@ -1894,3 +1894,92 @@ prints no Arabic at all, because the check returns early there. So the number ri
 commit with the page named, and it is the only rise this file has taken: every other change to it
 has been a fall after rows were fixed. (video, 20 Dec)
 - `gen_closing_cards.credit_line()` wraps the licence URI in bidi isolates (U+2066/U+2069) when it composes a note, and no spec may carry an isolate: the isolates belong to render time (`qc.card_note` adds them). The 405 ShareAlike cards rewritten on 20 Dec took the sentence from that function and left the isolates out. Regenerating a spec with the generator as it stands would write them back in, so the function needs fixing before the next regeneration - found 20 Dec, not fixed.
+
+## A head gate that measures width cannot see a head with no title (21 Dec)
+
+The head is one flex row: the book head on the left, the page's own head on the right,
+both 23px. The gate that guards it measures the row against the frame's width, so a
+head whose Latin half carries only a counter passes: `Chapter 3` is inside the width
+where `Chapter 3 · Counting` would not be, and nothing compares the Latin half against
+the Arabic half that sits beside it. The frame that showed it was
+`/book/discrete-math/ch_logic/index/`, whose head read `Chapter 1` on the Latin side
+and `الفصل الأول · المنطق والبراهين` on the Arabic side: number on one side, title on
+the other, all six gates green.
+
+What catches it is reading the rendered frame at delivery scale, and reading every
+spec in the book rather than a sample. All 44 discrete-math specs were read for it on
+20-21 Dec and three kinds of the same fault turned up; the two chapter covers that
+carried it, `ch_intro--index` and `ch_logic--index`, were re-cut so both halves name
+the chapter, and their films were rebuilt from the corrected specs.
+
+At the time of writing the book was split two and three: `ch_intro--index` and
+`ch_logic--index` named their chapter on the Latin side, and three did not -
+`ch_counting--index` (`Chapter 3`), `ch_graphtheory--index` (`Chapter 2`) and
+`ch_sequences--index` (`Chapter 4`) - so the note is not hypothetical, and the three
+are named here rather than described. Their films passed the gate for the reason above.
+Those three specs were corrected and their films re-cut on 21 Dec, which ends the split.
+
+A chapter cover names its chapter, decided 21 Dec: every section head carries its number
+and its title on the Latin side, so a chapter cover carries them too rather than leaving
+the Latin half as a bare counter.
+
+## The poster moment is per film, and it is the frame where the card has finished drawing
+
+`poster.at` is a derived value, not a setting, and it must be read from the film it
+belongs to and written back to that film's own spec. The nine discrete-math re-cuts of
+21 Dec landed at 1.801, 3.543, 2.985, 6.073, 3.307, 2.424, 2.23, 2.568 and 3.855
+seconds: no two alike, because each card reaches its finished state at its own moment.
+Carrying one value across a batch, or quoting a value from an earlier film in a commit
+message, is the failure mode to watch for - the number is only meaningful next to the
+spec it was read from.
+
+What the pipeline does about it, read on the tip rather than remembered:
+`check_poster_follows_spec` judges a poster against the frame the spec names and fails
+when the poster is not that frame, but only where the frame can be judged; where it
+cannot be compared - no ffmpeg, or the poster bytes unchanged - it reports the spec as
+unjudged and does not fail. The separate rule about a poster within a second of its
+reveal prints "warned, not failed" by design. So an explicit `poster.at` that lands
+early is caught when the frame can be compared and not otherwise.
+
+The same rule covers the head: a head string is per page. Both belong in the spec that
+produced the film, and both were re-cut one film at a time for that reason.
+
+## A green chain does not mean the probe ran (21 Dec)
+
+The head-invariant probe speaks only when a card is rendered, and a cached tree renders none: a
+full build of this branch finishes in 32 seconds and mentions the probe nowhere, because nothing
+changed a card. So a green chain is not evidence that the probe looked at the tree and found it
+clean - it is evidence that nothing asked it anything.
+
+What proves the probe is the test: `test_a_rendered_card_carries_the_probe_and_the_head_rects`
+renders a real card with a real head pair and asserts the probe version, both head rects and a row
+width above zero, and `test_a_probe_that_throws_is_reported_not_defaulted` makes the load handler
+throw the ReferenceError that caused the original defect and asserts the card is reported as
+un-checked with the identifier in the message. The trigger for proving it on the chain is a spec
+that changes a card.
+
+## Two rows came out for the right reason and the wrong one was written down (21 Dec)
+
+Commit c1625b1af4c took `/book/backend-first-principles/auth/oauth/` and
+`/book/backend-first-principles/object-storage-part-2/cost-and-recap/` out of the map, and its
+message says they are missing their takeaway card and the closing card after it. That reason is
+wrong, and the rows are still right to be out.
+
+What the objects say, downloaded and read on 21 Dec:
+
+  auth--oauth.mp4                     1,454,041 bytes, 49.433s, sha256 6afbca24c422ce69...
+  object-storage-part-2--cost-and-recap.mp4  1,469,469 bytes, 45.550s, sha256 c4a6e266332a0cc7...
+
+Both sha256s and both byte counts are exactly what the rows recorded, so nothing in the archive is
+truncated or stale. But 49 and 46 seconds cannot be a 162-second film with its last two cards cut:
+the served films are different, much shorter cuts. What describes the longer film is the spec
+(162s and 170s over seven scenes) and the caption track (cues running to ~158s), and that cut was
+never built.
+
+So the rows came out because a page must not play a film that is not the lesson - not because two
+cards were missing from the film that plays. Anyone rebuilding these two is rebuilding a 158-second
+film from a spec, not repairing a cut one.
+
+This is also the case that shows the shape rules are one-sided: `check_spec_stub`'s half rule fails
+a spec that is under half its film, and a spec three times its film's length passes every shape
+test. Nothing in the tree catches a spec that describes a film nobody built.

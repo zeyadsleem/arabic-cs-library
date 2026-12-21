@@ -22,6 +22,8 @@ from __future__ import annotations
 import argparse
 import glob
 import json
+import re
+import tempfile
 import os
 import re
 import subprocess
@@ -41,7 +43,9 @@ HALF = 0.5
 # this check reported zero. Shape is the measure that sees it, and each test below is a
 # separate named failure rather than a general "stub", because a stub caught by one route
 # is a stub the next one arrives around.
-CARD_MAX_SECONDS = 15.0   # this library's closing cards run 11 to 13
+CARD_MAX_SECONDS = 15.0        # code cards: a viewer decoding past 15s is stalled
+CLOSING_SILENCE_MAX = 7.0      # closing cards: dead air after the last word
+CLOSING_NEAR_MISS = 5.0        # reported, not failed: the cards closest to the ceiling
 SHARE_MAX = 0.25          # one silent scene carrying more than a quarter of the film
 SHAPE_MIN_FILM = 30.0     # below this a one-card film is a legitimate short film
 
@@ -90,8 +94,47 @@ def _last_cue_start(path):
     return starts[-1] if starts else None
 
 
+def _map_and_captions_closing(entry):
+    """The closing card's length from the map's duration and the caption track, or None.
+
+    A film that is served and not cached is still a film that shipped: the map records its
+    total, and the caption track that ships with it is in the repo. The last cue's start is
+    where the closing narration ends, so total minus that start is the quantity the mp4
+    would give, one step removed. A track whose last cue starts after the film has ended
+    describes a different cut, and returns None rather than a negative card.
+    """
+    total = film_seconds((entry or {}).get("duration"))
+    captions = ((entry or {}).get("captions") or "").strip().lstrip("/")
+    if not total or not captions:
+        return None
+    for base, rel in ((CAPTIONS, captions),
+                      (os.path.join(REPO, "video", "pending-media"),
+                       captions.split("/", 1)[-1])):
+        path = os.path.join(base, rel)
+        if not os.path.isfile(path):
+            continue
+        last = _last_cue_start(path)
+        if last is None or last >= total:
+            return None
+        return total - last
+    return None
+
+
 def measured_closing(key, entry):
-    """How long the closing card really holds, from the film; None when there is no film.
+    """(seconds, source) for the closing card; (None, None) when it cannot be measured.
+
+    source is "film" when the closing card's start was read from the cached mp4's picture, and
+    "film-tail" when it was read from the last 60 seconds of that film and the card began
+    before the window, which makes the number a floor rather than a hold. When there is no
+    cached film the answer is (None, None) and the caller judges the declared number as a
+    declared number, naming it as a plan.
+
+    What this is not any more: film duration minus the START of the last caption cue. That was
+    the definition until 21 Dec and it is a different quantity - it is the closing card's hold
+    only when the last cue sits on the closing card. On kinney/react-performance the last cue
+    is a line on card 8 of 11 and the closing card is silent, so it reported 51.88s for a card
+    that holds 11.77s; on pgexercises/basic it reported 17.23s for a card that holds 5.17s.
+    Wrong in both directions, so no margin could have corrected it.
 
     The spec's declared closing length is an estimate even for a spec that describes a
     real film: 44 of the 105 specs that declared a closing card over 15s matched their
@@ -100,22 +143,137 @@ def measured_closing(key, entry):
     film duration minus the start of the last caption cue, because the closing narration
     ends at the film's final sample.
 
-    Nothing is fetched here. A film that is not already in the cache is a film this gate
-    cannot measure, and the caller judges the declared number instead and says so.
+    Nothing is fetched here. A film that is neither cached nor described by a caption track
+    is a film this gate cannot measure, and the caller judges the declared number instead
+    and says so.
     """
     src = (entry or {}).get("src") or ""
-    captions = (entry or {}).get("captions") or ""
-    if not src or not captions:
+    film = os.path.join(_cache_dir(), os.path.basename(src)) if src else ""
+    if film and os.path.exists(film):
+        total = _ffprobe_seconds(film)
+        found = _last_card_start(film)
+        if total and found is not None:
+            start, clamped = found
+            if start < total:
+                return total - start, ("film-tail" if clamped else "film")
+    return None, None
+
+
+WINDOW_SECONDS = 30      # twice the ceiling: a card starting earlier is already over it
+CLAMP_SECONDS = 0.5      # a last start this close to the window's edge began before it
+
+
+def _last_card_start(film):
+    """(start, clamped) for the film's last card, from the picture; None when unreadable.
+
+    The old definition was film duration minus the START of the last caption cue, and that is
+    the closing card's hold only when the last cue happens to sit on the closing card. On
+    kinney/react-performance the last cue is a line on card 8 of 11 and the closing card is
+    silent, so the old number was 51.88s for a card that holds 11.77s. The two are different
+    quantities, and the gap runs both ways: pgexercises/basic's card holds 5.17s where the old
+    number said 17.23.
+
+    So the start comes from the picture now, through scene_spans, which is the only thing in
+    the tree that knows where a card begins. boundaries() returns the transitions and the
+    film's own end, so the last card starts at the second-to-last entry.
+    """
+    try:
+        from video import scene_spans
+    except ImportError:
         return None
-    film = os.path.join(_cache_dir(), os.path.basename(src))
-    vtt = os.path.join(CAPTIONS, captions.lstrip("/"))
-    if not (os.path.exists(film) and os.path.exists(vtt)):
+    # The sidecar: measuring a film costs seconds, and a gate that re-measures 155 cached
+    # films on every run is a gate somebody turns off. Keyed on the file's size and mtime, so
+    # a film that changed is measured again rather than answered from a stale entry - a cache
+    # that returns the old number for a new film is worse than no cache, because the number
+    # still looks measured.
+    sidecar = film + ".closing.json"
+    try:
+        st = os.stat(film)
+        saved = json.load(open(sidecar, encoding="utf-8"))
+        if (saved.get("size") == st.st_size and abs(saved.get("mtime", 0) - st.st_mtime) < 1e-6
+                and isinstance(saved.get("start"), (int, float))):
+            return float(saved["start"]), bool(saved.get("clamped"))
+    except (OSError, ValueError):
+        pass
+
+    total = scene_spans.duration(film)
+    if not total:
         return None
+    # The tail window. A closing card longer than the window still fails the ceiling test -
+    # it started before the window opened - so the window only costs the NUMBER, and a row
+    # whose card starts at the window's edge is reported as "at least" and never written
+    # into a spec. 60s is four times the ceiling; a longer window buys nothing.
+    window = min(WINDOW_SECONDS, total)
+    with tempfile.TemporaryDirectory(prefix="closing-") as tmp:
+        tail = os.path.join(tmp, "tail.mp4")
+        cut = subprocess.run(["ffmpeg", "-v", "error", "-y", "-sseof", "-%d" % window,
+                              "-i", film, "-c", "copy", tail], capture_output=True)
+        if cut.returncode != 0 or not os.path.exists(tail):
+            return None
+        tail_total = scene_spans.duration(tail)
+        if not tail_total:
+            return None
+        offset = total - tail_total
+        try:
+            # fps 10: at 4 the same card measured 11.25s where the film holds 11.77, and a
+            # number that is half a second short is the unsafe direction for a ceiling test.
+            # The sidecar is what makes the cost acceptable, not a coarser sample.
+            bounds = scene_spans.boundaries(tail)
+        except (OSError, subprocess.SubprocessError, ValueError):
+            return None
+    starts = [b for b in bounds if b < tail_total]
+    if not starts:
+        return None
+    found = (offset + starts[-1], starts[-1] <= CLAMP_SECONDS)
+    try:
+        st = os.stat(film)
+        with open(sidecar, "w", encoding="utf-8") as fh:
+            json.dump({"size": st.st_size, "mtime": st.st_mtime,
+                       "start": found[0], "clamped": found[1]}, fh)
+    except OSError:
+        pass
+    return found
+
+
+def _closing_silence(film, start):
+    """Seconds of silence between the closing card's start and the film's end.
+
+    Silence is measured off the film's own audio at the pipeline's own threshold
+    (-32 dB, 0.22s), which is what captions.detect_silences uses when it anchors a cue
+    to speech. Cached beside the film like the card start, keyed on size and mtime.
+    """
+    sidecar = film + ".silence.json"
+    try:
+        st = os.stat(film)
+        saved = json.load(open(sidecar, encoding="utf-8"))
+        if (saved.get("size") == st.st_size
+                and abs(saved.get("mtime", 0) - st.st_mtime) < 1e-6
+                and isinstance(saved.get("silence"), (int, float))):
+            return float(saved["silence"])
+    except (OSError, ValueError):
+        pass
     total = _ffprobe_seconds(film)
-    last = _last_cue_start(vtt)
-    if not total or last is None or last >= total:
+    if not total or total <= start:
         return None
-    return total - last
+    # Only the closing window is decoded. detect_silences() reads a whole file, which is
+    # three to four seconds a film here and would make this gate the slowest in the chain;
+    # the window is the only part the rule is about.
+    proc = subprocess.run(
+        ["ffmpeg", "-v", "info", "-ss", "%.3f" % start, "-t", "%.3f" % (total - start),
+         "-i", film, "-af", "silencedetect=noise=-32dB:d=0.22", "-f", "null", "-"],
+        capture_output=True, text=True)
+    log = proc.stderr
+    silence = 0.0
+    for a, b in zip([float(x) for x in re.findall(r"silence_start: (-?\d+(?:\.\d+)?)", log)],
+                    [float(x) for x in re.findall(r"silence_end: (-?\d+(?:\.\d+)?)", log)]):
+        silence += max(0.0, b - max(0.0, a))
+    try:
+        st = os.stat(film)
+        with open(sidecar, "w", encoding="utf-8") as fh:
+            json.dump({"size": st.st_size, "mtime": st.st_mtime, "silence": silence}, fh)
+    except OSError:
+        pass
+    return silence
 
 
 def rows(specs_dir):
@@ -139,7 +297,8 @@ def rows(specs_dir):
         yield path, key, film, (total if dated else None), dated, len(scenes), spec
 
 
-def shape_problems(spec, film, closing_measured=None):
+def shape_problems(spec, film, closing_measured=None, closing_source=None,
+                   closing_silence=None):
     """[(rule, detail)] for a spec whose shape cannot describe the film it claims.
 
     Three tests, each answering a different way a stub can be shaped like a spec:
@@ -158,22 +317,22 @@ def shape_problems(spec, film, closing_measured=None):
         if not isinstance(dur, (int, float)):
             continue
         if (sc.get("template") or "") == "closing":
-            if closing_measured is not None:
-                # The film is the witness: a card over the ceiling in the cut is a defect,
-                # whatever the spec declares, and a card under it is not one however much
-                # the plan over-estimated.
-                if closing_measured > CARD_MAX_SECONDS:
-                    out.append(("closing-card-too-long",
-                                "closing scene %s holds %.2fs in the film, longer than a card "
-                                "can run (%.0fs); the spec declares %.2fs"
-                                % (sc.get("id"), closing_measured, CARD_MAX_SECONDS, dur)))
-            elif dur > CARD_MAX_SECONDS:
-                # No film to measure: the declared number is the only one there is, and it is
-                # judged - but named as declared, so a count of these is not read as films.
-                out.append(("closing-card-too-long-declared",
-                            "closing scene %s declares %.2fs against a %.0fs ceiling, and the "
-                            "film is not cut yet, so this is a plan and not a measurement"
-                            % (sc.get("id"), dur, CARD_MAX_SECONDS)))
+            # A closing card has no duration ceiling. The 15s ceiling is about a viewer
+            # decoding a code card and stalling, which a closing card is not: it is read
+            # once and it carries the credit, the licence and the way onward. What is a
+            # defect there is a card holding SILENCE - dead air at the end of a film.
+            #
+            # Measured on the 37 films the duration ceiling flagged: silent tails run 2.10
+            # to 6.13s and every one of those cards carries 11.6 to 24.7s of speech, so not
+            # one was dead air. That is why this rule measures silence and not hold, and
+            # why it is written here in those words - the next person to see a 17-second
+            # closing card should not re-derive it from the wrong quantity.
+            if closing_silence is not None and closing_silence > CLOSING_SILENCE_MAX:
+                out.append(("closing-card-dead-air",
+                            "closing scene %s holds %.2fs of silence after the last spoken "
+                            "word, past the %.0fs ceiling (the card runs %.2fs, the spec "
+                            "declares %.2fs)" % (sc.get("id"), closing_silence,
+                                                 CLOSING_SILENCE_MAX, closing_measured or 0.0, dur)))
         if dur > film * SHARE_MAX and not (sc.get("narration") or "").strip():
             out.append(("silent-scene-carries-film",
                         "scene %s carries %.2fs of a %.2fs film (%.0f%%) with no "
@@ -189,14 +348,32 @@ def main(argv=None):
 
     stubs, compared, undated = [], 0, []
     shaped = []
-    measured = 0
+    measured_film = measured_tail = judged_declared = 0
+    near = []
     video_rows = json.load(open(os.path.join(REPO, "src/lib/video-map.json"), encoding="utf-8"))["videos"]
     for path, key, film, total, dated, scenes, spec in rows(args.specs):
         entry = video_rows.get(key or "", {})
-        closing = measured_closing(key, entry)
-        if closing is not None:
-            measured += 1
-        for rule, detail in shape_problems(spec, film, closing):
+        closing, source = measured_closing(key, entry)
+        if source == "film":
+            measured_film += 1
+        elif source == "film-tail":
+            measured_film += 1
+            measured_tail += 1
+        else:
+            judged_declared += 1
+        silence = None
+        # Silence cannot exceed the card's own hold, so a card that holds no longer than the
+        # ceiling cannot be over it: only the long cards are decoded for silence. That keeps
+        # the gate's cost on the films the rule can actually fail.
+        if closing is not None and closing > CLOSING_SILENCE_MAX:
+            src = (entry or {}).get("src") or ""
+            film_path = os.path.join(_cache_dir(), os.path.basename(src)) if src else ""
+            found = _last_card_start(film_path) if film_path and os.path.exists(film_path) else None
+            if found:
+                silence = _closing_silence(film_path, found[0])
+        if silence is not None and CLOSING_NEAR_MISS <= silence <= CLOSING_SILENCE_MAX:
+            near.append((os.path.relpath(path, REPO), round(silence, 2)))
+        for rule, detail in shape_problems(spec, film, closing, source, silence):
             shaped.append({"spec": os.path.relpath(path, REPO), "page": key,
                            "rule": rule, "detail": detail, "film_s": film})
         rel = os.path.relpath(path, REPO)
@@ -223,10 +400,23 @@ def main(argv=None):
         print("SHAPE %-26s %s  %s" % (s["rule"], s["spec"], s["detail"]), flush=True)
     print("spec-stub: %d spec(s) with a film compared, %d stub(s) by the half rule, %d "
           "shaped failure(s) across %d spec(s); a spec under half its film's length is a "
-          "stub, and this gate has no baseline. %d spec(s) had their closing card measured "
-          "off the film; the rest are judged on the declared number and say so"
-          % (compared, len(stubs), len(shaped), len({x["spec"] for x in shaped}), measured),
+          "stub, and this gate has no baseline. %d closing card(s) measured off the cached "
+          "film (the card's start read from the picture, %d of those a floor because the card "
+          "began before the measured window), %d judged on the declared number and saying so. "
+          "No closing number is derived from the map and the captions: that derivation measures "
+          "time since the last spoken cue, which is a different quantity."
+          % (compared, len(stubs), len(shaped), len({x["spec"] for x in shaped}),
+             measured_film, measured_tail, judged_declared),
           flush=True)
+    if near:
+        # Reported and not failed. A card 5.3s from the ceiling is one re-cut away from
+        # failing, and the count is the early warning: the top four after the ceiling moved
+        # from hold to silence were 6.13, 5.78, 5.76 and 5.30.
+        print("near-miss: %d closing card(s) hold %.1fs or more of silence against the %.0fs "
+              "ceiling - %s" % (len(near), CLOSING_NEAR_MISS, CLOSING_SILENCE_MAX,
+                                ', '.join('%s %.2fs' % (n[0].split('/')[-1], n[1])
+                                          for n in sorted(near, key=lambda x: -x[1])[:6])),
+              flush=True)
     return 1 if (stubs or shaped) else 0
 
 

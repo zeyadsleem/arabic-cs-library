@@ -3,7 +3,7 @@
  "book": "discrete-math",
  "title": "Discrete Structures Revisited (البنى المتقطعة)",
  "head_left": "Discrete Mathematics (الرياضيات المتقطعة)",
- "head_right": "Chapter 5 (الفصل الخامس · البنى المتقطعة)",
+ "head_right": "Chapter 5 · Discrete Structures Revisited (الفصل الخامس · البنى المتقطعة)",
  "voice": {
   "name": "Achird",
   "register": "فصحى تعليمية هادئة"
@@ -15,7 +15,7 @@
  ],
  "poster": {
   "scene": 0,
-  "at": 1.6
+  "at": 3.405
  },
  "provenance": {
   "page": "content/discrete-math/ch_structures--index.md",

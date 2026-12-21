@@ -264,3 +264,108 @@ class TailHold(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class BoundaryNotesMeasureToPauseEdges(unittest.TestCase):
+    """A cue is anchored when it ends at the edge of a silence, not near its midpoint.
+
+    Measured to the midpoint, a long pause reports every correctly placed cue: a pause of
+    median length leaves a good cue about half the pause from the midpoint. Measured to the
+    edges, a long pause reports nothing until the cue is actually far from the silence.
+    """
+
+    def test_a_cue_half_a_second_past_a_pause_edge_is_reported(self):
+        pauses = [(10.0, 10.4)]
+        cues = [(8.0, 10.9, "a"), (10.9, 12.0, "b")]
+        notes = [n for n in captions.boundary_notes(cues, pauses) if "cue 1" in n]
+        self.assertEqual(len(notes), 1)
+        self.assertIn("0.50s", notes[0])
+
+    def test_a_cue_ending_at_the_edge_of_a_long_pause_is_silent(self):
+        # 3.2s hold: the midpoint rule put this 1.6s away and reported it
+        pauses = [(10.0, 13.2)]
+        cues = [(8.0, 10.0, "a"), (13.2, 15.0, "b")]
+        self.assertEqual(captions.boundary_notes(cues, pauses), [])
+
+    def test_a_cue_ending_inside_a_long_pause_is_silent(self):
+        pauses = [(10.0, 13.2)]
+        cues = [(8.0, 11.6, "a"), (13.2, 15.0, "b")]
+        self.assertEqual(captions.boundary_notes(cues, pauses), [])
+
+    def test_a_long_pause_does_not_widen_the_tolerance(self):
+        # a tolerance that grows with the pause would swallow this: 0.5s past a 3.2s pause
+        pauses = [(10.0, 13.2)]
+        cues = [(8.0, 13.7, "a"), (13.7, 15.0, "b")]
+        notes = [n for n in captions.boundary_notes(cues, pauses) if "cue 1" in n]
+        self.assertEqual(len(notes), 1)
+        self.assertIn("0.50s", notes[0])
+
+    def test_the_gap_is_zero_inside_and_the_edge_distance_outside(self):
+        self.assertEqual(captions.pause_gap(11.0, 10.0, 13.2), 0.0)
+        self.assertAlmostEqual(captions.pause_gap(13.7, 10.0, 13.2), 0.5)
+        self.assertAlmostEqual(captions.pause_gap(9.4, 10.0, 13.2), 0.6)
+
+
+class CaptionCoverage(unittest.TestCase):
+    """The track against the film, and nothing else - no spec, no declared duration."""
+
+    def test_a_track_that_stops_at_a_quarter_of_the_film_is_reported(self):
+        cues = [(0.0, 4.0, "a"), (4.0, 51.2, "b")]
+        why = captions.coverage_problem(cues, 165.0)
+        self.assertIsNotNone(why)
+        self.assertIn("51.2s of a 165.0s film", why)
+        self.assertIn("31%", why)
+
+    def test_a_track_that_reaches_the_end_is_silent(self):
+        cues = [(0.0, 4.0, "a"), (4.0, 51.19, "b")]
+        self.assertIsNone(captions.coverage_problem(cues, 51.199))
+
+    def test_a_track_that_stops_at_the_closing_pad_is_silent(self):
+        # crafting-interpreters: 117.69 of 120.70 is 3.01s of pad, and it is correct
+        cues = [(0.0, 60.0, "a"), (60.0, 117.69, "b")]
+        self.assertIsNone(captions.coverage_problem(cues, 120.70))
+
+    def test_the_pad_does_not_swallow_a_quarter_of_the_film(self):
+        cues = [(0.0, 4.0, "a"), (4.0, 51.2, "b")]
+        self.assertIsNotNone(captions.coverage_problem(cues, 165.0))
+
+    def test_the_pad_constant_is_builds_closing_tail(self):
+        from scripts.video import build
+        self.assertEqual(build.CLOSING_TAIL, captions.DEFAULT_CLOSING_PAD)
+
+    def test_a_track_running_past_the_film_is_reported(self):
+        cues = [(0.0, 60.0, "a")]
+        why = captions.coverage_problem(cues, 51.199)
+        self.assertIsNotNone(why)
+        self.assertIn("past the end", why)
+
+    def test_an_empty_track_is_reported(self):
+        self.assertEqual(captions.coverage_problem([], 51.199), "the caption track is empty")
+
+
+class ShortClips(unittest.TestCase):
+    """Text against audio at the film's own pace - the pair that can see a truncated clip."""
+
+    def scenes(self, rates):
+        # 100 characters each, so a duration in seconds sets the rate directly
+        return [("x" * 100, dur) for dur in rates]
+
+    def test_a_clip_at_63_percent_of_its_expected_length_is_reported(self):
+        # five scenes at ~9.4 chars/s, one cut to 63% - the mathematics-for-cs case
+        scenes = self.scenes([10.6, 10.7, 10.5, 6.7, 10.6])
+        found = captions.short_clip_problems(scenes)
+        self.assertEqual(len(found), 1)
+        self.assertIn("scene 4", found[0])
+        self.assertIn("truncated", found[0])
+
+    def test_a_film_that_speaks_slowly_is_not_a_defect(self):
+        # a whole film at 6 chars/s: every clip is uniform, so nothing is an outlier
+        self.assertEqual(captions.short_clip_problems(self.scenes([16.7, 16.8, 16.6, 16.7])), [])
+
+    def test_a_fast_book_is_not_penalised_either(self):
+        self.assertEqual(captions.short_clip_problems(self.scenes([7.7, 7.6, 7.8, 7.7])), [])
+
+    def test_the_track_against_the_film_is_not_the_test(self):
+        # a truncated clip and its track agree perfectly; only text-against-audio sees it
+        scenes = self.scenes([10.6, 10.7, 10.5, 6.7])
+        self.assertEqual(len(captions.short_clip_problems(scenes)), 1)

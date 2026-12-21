@@ -103,7 +103,10 @@ class ThePageResolvesTheMarker(unittest.TestCase):
         self.assertIn("bdi[data-keep-whole]", js)
         self.assertIn("whiteSpace = 'nowrap'", js)
         self.assertIn("data-kept", js)
-        self.assertIn("kept", js.split("data-probe")[1])
+        # The record the probe writes has to carry `kept`. Split on the record itself rather
+        # than on the first mention of "data-probe": a comment that names the attribute moved
+        # that split earlier and made this assertion read the listener instead of the record.
+        self.assertIn("kept", js.split("setAttribute('data-probe', JSON.stringify({")[1].split("}))")[0])
 
     def test_a_run_that_does_not_fit_is_put_back_breakable(self):
         js = render.PROBE_JS
@@ -111,10 +114,11 @@ class ThePageResolvesTheMarker(unittest.TestCase):
 
     def test_the_probe_version_moved_with_the_check(self):
         # Cards rendered before this probe never had a run measured; a stale probe
-        # number would let them pass on a check that did not exist yet. It is 8
-        # rather than 7 because main reached 7 first, for the running head's fit
-        # (fbd09505), so a card cached at 7 has to be rendered again for this check.
-        self.assertEqual(render.PROBE_VERSION, 8)
+        # number would let them pass on a check that did not exist yet. It is 9
+        # because the head invariant replaced the one-line proxy: a probe record
+        # written at 8 carries headLines without the rects and the row the invariant
+        # reads, so a card cached at 8 has to be rendered again for this check.
+        self.assertEqual(render.PROBE_VERSION, 9)
 
 
 if __name__ == "__main__":

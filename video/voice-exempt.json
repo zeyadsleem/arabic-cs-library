@@ -1,0 +1,158 @@
+{
+ "date": "2026-12-21",
+ "why": "Films narrated with the local piper voice before this gate existed, including the one that is already published (kinney/react-performance/index). The list is closed: it names pages, not books, so a new film in a listed book still fails. Delete this file when the narrator question is answered - either the films are re-narrated, or the specs are corrected to say piper.",
+ "measured": "F0 107.4-116.8 Hz, spread 16.4-23.4 over 60s of each film's own audio",
+ "count": 95,
+ "books": {
+  "aosabook": {
+   "count": 2,
+   "pages": [
+    "/book/aosabook/v1-audacity/index/",
+    "/book/aosabook/v1-bash/index/"
+   ]
+  },
+  "crafting-interpreters": {
+   "count": 4,
+   "pages": [
+    "/book/crafting-interpreters/a-bytecode-virtual-machine/index/",
+    "/book/crafting-interpreters/a-map-of-the-territory/index/",
+    "/book/crafting-interpreters/a-virtual-machine/index/",
+    "/book/crafting-interpreters/appendix-i/index/"
+   ]
+  },
+  "discrete-math": {
+   "count": 3,
+   "pages": [
+    "/book/discrete-math/ch_intro/index/",
+    "/book/discrete-math/frontmatter/index/",
+    "/book/discrete-math/preface/index/"
+   ]
+  },
+  "go-tasker": {
+   "count": 3,
+   "pages": [
+    "/book/go-tasker/part1/api-testing-and-docs/",
+    "/book/go-tasker/part1/cloning-the-boilerplate/",
+    "/book/go-tasker/part1/data-models/"
+   ]
+  },
+  "hello-algo": {
+   "count": 8,
+   "pages": [
+    "/book/hello-algo/chapter_appendix/contribution/",
+    "/book/hello-algo/chapter_appendix/index/",
+    "/book/hello-algo/chapter_appendix/installation/",
+    "/book/hello-algo/chapter_appendix/terminology/",
+    "/book/hello-algo/chapter_graph/summary/",
+    "/book/hello-algo/chapter_reference/index/",
+    "/book/hello-algo/chapter_sorting/bubble_sort/",
+    "/book/hello-algo/chapter_sorting/quick_sort/"
+   ]
+  },
+  "kinney": {
+   "count": 21,
+   "pages": [
+    "/book/kinney/react-performance/animation-performance/",
+    "/book/kinney/react-performance/apollo-client-optimization/",
+    "/book/kinney/react-performance/avoiding-over-memoization/",
+    "/book/kinney/react-performance/avoiding-unnecessary-dependencies/",
+    "/book/kinney/react-performance/bundle-analysis-deep-dive/",
+    "/book/kinney/react-performance/cdn-caching-immutable-assets/",
+    "/book/kinney/react-performance/code-splitting-and-lazy-loading/",
+    "/book/kinney/react-performance/colocation-of-state/",
+    "/book/kinney/react-performance/component-granularity-splitting/",
+    "/book/kinney/react-performance/concurrent-react-scheduling/",
+    "/book/kinney/react-performance/context-api-performance-pitfalls/",
+    "/book/kinney/react-performance/core-web-vitals-for-react/",
+    "/book/kinney/react-performance/custom-equality-checks-areequal/",
+    "/book/kinney/react-performance/derived-vs-stored-state/",
+    "/book/kinney/react-performance/flushsync-in-react-dom/",
+    "/book/kinney/react-performance/gpu-acceleration-patterns/",
+    "/book/kinney/react-performance/graphql-react-performance/",
+    "/book/kinney/react-performance/identity-stability-props/",
+    "/book/kinney/react-performance/image-and-asset-optimization/",
+    "/book/kinney/react-performance/index/",
+    "/book/kinney/react-performance/inp-optimization-long-tasks/"
+   ]
+  },
+  "mit-6100l": {
+   "count": 1,
+   "pages": [
+    "/book/mit-6100l/lecture-01/notes/"
+   ]
+  },
+  "ocaml-manual": {
+   "count": 9,
+   "pages": [
+    "/book/ocaml-manual/ch02/index/",
+    "/book/ocaml-manual/ch03/index/",
+    "/book/ocaml-manual/ch04/index/",
+    "/book/ocaml-manual/ch05/index/",
+    "/book/ocaml-manual/ch06/index/",
+    "/book/ocaml-manual/ch07/index/",
+    "/book/ocaml-manual/ch16/index/",
+    "/book/ocaml-manual/ch17/index/",
+    "/book/ocaml-manual/foreword/index/"
+   ]
+  },
+  "tanstack-router": {
+   "count": 26,
+   "pages": [
+    "/book/tanstack-router/router/adding-pagination/",
+    "/book/tanstack-router/router/catch-all-routes/",
+    "/book/tanstack-router/router/catchboundary/",
+    "/book/tanstack-router/router/code-based-router/",
+    "/book/tanstack-router/router/code-splitting/",
+    "/book/tanstack-router/router/context/",
+    "/book/tanstack-router/router/dynamic-path-segments/",
+    "/book/tanstack-router/router/error-handling/",
+    "/book/tanstack-router/router/file-based-router/",
+    "/book/tanstack-router/router/flat-routes/",
+    "/book/tanstack-router/router/handling-search-params-errors/",
+    "/book/tanstack-router/router/ignored-folders/",
+    "/book/tanstack-router/router/installation/",
+    "/book/tanstack-router/router/loader-functions-posts-page/",
+    "/book/tanstack-router/router/loading-data-in-the-background/",
+    "/book/tanstack-router/router/more-on-the-link-component/",
+    "/book/tanstack-router/router/navigation-links/",
+    "/book/tanstack-router/router/nesting-routes/",
+    "/book/tanstack-router/router/not-found-errors/",
+    "/book/tanstack-router/router/optional-parameters/",
+    "/book/tanstack-router/router/other-ways-to-navigate-programmatically/",
+    "/book/tanstack-router/router/passing-state-in-context/",
+    "/book/tanstack-router/router/pathless-layouts/",
+    "/book/tanstack-router/router/pending-state-component/",
+    "/book/tanstack-router/router/search-parameters/",
+    "/book/tanstack-router/router/validating-search-params-with-zod/"
+   ]
+  },
+  "use-the-index-luke": {
+   "count": 5,
+   "pages": [
+    "/book/use-the-index-luke/sql-testing-scalability-data-volume/index/",
+    "/book/use-the-index-luke/sql-testing-scalability-response-time-throughput-scaling-horizontal/index/",
+    "/book/use-the-index-luke/sql-testing-scalability-system-load/index/",
+    "/book/use-the-index-luke/sql-where-clause-null-not-null-constraint/index/",
+    "/book/use-the-index-luke/sql-where-clause-obfuscation-smart-logic/index/"
+   ]
+  },
+  "xv6": {
+   "count": 13,
+   "pages": [
+    "/book/xv6/first/index/",
+    "/book/xv6/foreword/index/",
+    "/book/xv6/fs/index/",
+    "/book/xv6/interrupt/index/",
+    "/book/xv6/lock/index/",
+    "/book/xv6/lock2/index/",
+    "/book/xv6/log/index/",
+    "/book/xv6/mem/index/",
+    "/book/xv6/pgfault/index/",
+    "/book/xv6/sched/index/",
+    "/book/xv6/sleep/index/",
+    "/book/xv6/sum/index/",
+    "/book/xv6/trap/index/"
+   ]
+  }
+ }
+}

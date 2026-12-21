@@ -3,7 +3,7 @@
  "book": "aosabook",
  "title": "GNU Mailman",
  "head_left": "The Architecture of Open Source Applications (معمارية تطبيقات المصادر المفتوحة)",
- "head_right": "Volume two · chapter by chapter (المجلد الثاني · فصلًا فصلًا)",
+ "head_right": "GNU Mailman · Volume two (المجلد الثاني)",
  "voice": {
   "name": "Achird",
   "register": "فصحى تعليمية هادئة"
@@ -85,7 +85,8 @@
    ],
    "narration": "يقدّم الفصل نظرة على بنية الإصدار الثالث ورؤية لكيفية تطوّر تلك البنية عبر خمسة عشر عامًا من وجود المشروع، شهدت ثلاث عمليات إعادة كتابة كبرى. وكل إعادة لم تكن تصحيحًا لخطأ فقط، بل نتيجة تغيّر البيئة: لغة أعيدت كتابتها، ومكتبات توفّرت، ومستخدمون طلبوا ما لم يكن ممكنًا قبله.",
    "duration": 30.0,
-   "reveal_at": "auto"
+   "reveal_at": "auto",
+   "title_px": 77
   },
   {
    "template": "closing",

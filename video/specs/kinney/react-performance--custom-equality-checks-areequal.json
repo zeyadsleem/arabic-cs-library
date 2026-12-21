@@ -26,7 +26,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--custom-equality-checks-areequal-p01",
-      "duration": 39.31,
+      "duration": 39.285,
       "kicker": "الحدّ",
       "kicker_en": "The limit",
       "items": [
@@ -42,7 +42,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--custom-equality-checks-areequal-p02",
-      "duration": 30.34,
+      "duration": 34.586,
       "kicker": "القصور",
       "kicker_en": "The shortfall",
       "items": [
@@ -58,7 +58,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--custom-equality-checks-areequal-p03",
-      "duration": 24.83,
+      "duration": 25.774,
       "kicker": "الكتابة",
       "kicker_en": "Writing it",
       "items": [
@@ -74,7 +74,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--custom-equality-checks-areequal-p04",
-      "duration": 30.34,
+      "duration": 33.146,
       "kicker": "المقايضة",
       "kicker_en": "The trade-off",
       "items": [
@@ -90,7 +90,7 @@
     {
       "template": "closing",
       "id": "kinney-react-performance--custom-equality-checks-areequal-p05",
-      "duration": 5.52,
+      "duration": 9.699,
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "مزالق أداء Context API",

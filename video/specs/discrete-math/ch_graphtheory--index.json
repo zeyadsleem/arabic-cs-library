@@ -3,7 +3,7 @@
  "book": "discrete-math",
  "title": "Graph Theory (نظرية الرسوم البيانية)",
  "head_left": "Discrete Mathematics (الرياضيات المتقطعة)",
- "head_right": "Chapter 2 (الفصل الثاني · نظرية الرسوم البيانية)",
+ "head_right": "Chapter 2 · Graph Theory (الفصل الثاني · نظرية الرسوم البيانية)",
  "voice": {
   "name": "Achird",
   "register": "فصحى تعليمية هادئة"
@@ -15,7 +15,7 @@
  ],
  "poster": {
   "scene": 0,
-  "at": 1.6
+  "at": 1.483
  },
  "provenance": {
   "page": "content/discrete-math/ch_graphtheory--index.md",

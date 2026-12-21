@@ -1,30 +1,238 @@
 {
   "id": "use-the-index-luke/sql-where-clause-the-equals-operator-concatenated-keys",
   "book": "use-the-index-luke",
-  "title": "sql-where-clause-the-equals-operator-concatenated-keys",
+  "title": "Concatenated Indexes (المفاتيح المُسلسلة)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوك)",
+  "head_right": "Chapter by chapter · Where clause (فصلًا فصلًا · بند where)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.75
+  },
   "provenance": {
     "page": "content/use-the-index-luke/sql-where-clause-the-equals-operator-concatenated-keys--index.md",
-    "reconstructed": "closing-card only",
-    "read_from": "use-the-index-luke--sql-where-clause-the-equals-operator-concatenated-keys.mp4 at 166.8 s, the clip's last frame",
-    "rebuild_guard": "Not a build source: this file holds only the closing card, read off the served clip's last frame. The narration and every other scene were never recovered, so nothing may be re-rendered from this file until the narration is authored first."
+    "narration_source": "the film's own caption track, static/media/use-the-index-luke/sql-where-clause-the-equals-operator-concatenated-keys--index.ar.vtt, 20 cues; each scene carries the cues that play over it, in order and unedited",
+    "reconstructed": "cards read off the film's own frames, scene by scene, after the cut and the voice existed; this file describes the film, it was not the film's source. The code blocks are transcribed from the cards as they are shown, spacing included",
+    "measured": "scene boundaries 18.25 / 37.13 / 52.25 / 67.61 / 94.41 / 109.61 / 126.93 / 151.77 / 160.03 s. Each is a caption cue start and a full-frame cut, found by frame differencing at 2 fps over 192x108 grey frames with the mean absolute difference above 1.2. Four other changes (24.1, 42.8, 55.3, 115.8 s) touch only the lower band, where a code block or the next bullet appears: those are reveals inside a card, not cuts",
+    "closing": "the film ends with two hand-off cards for the same page: 151.77-160.03 s drawn on this book's running head, then 160.03-167.23 s, the appended closing card, drawn on the theme's default running head (Structure and Interpretation of Computer Programs / Section by section). Both are recorded as they are on screen; the second card's head is a defect in the cut, not a reading of it, and a scene has no field for a per-card head; both closing headlines are Arabic-only while every other card in the film prints both languages, which the spec records as it stands The appended card's title also measures smaller in the film than the book-head card's does - 55 px of ink against 80 - and that card is being removed in a re-cut, so its 76 is an estimate that is not worth measuring further;",
+    "tail": "neither closing card is silent: the question about why the optimizer would pick a full scan plays over the first, and the sentence naming the next chapter plays over the second",
+    "film": "utl--cc.mp4, 167.232357 s, sha256 6878c18777b5e4f8820103563389882bd455e2cc41effa234e5943863b78720d"
   },
+  "version": 1,
   "scenes": [
     {
+      "template": "title",
+      "eyebrow": "بند where",
+      "eyebrow_en": "The where clause",
+      "title": "المفاتيح المُسلسلة",
+      "title_en": "Concatenated Indexes",
+      "title_px": 80,
+      "byline": "مفتاح من عمودين، وترتيبهما هو القرار",
+      "lede": "فهرس واحد عبر عدة أعمدة، يخدم الاستعلام الذي يحترم ترتيبه.",
+      "stats": [
+        {
+          "value": "2",
+          "label": "عمودان في المفتاح الأساسي الجديد"
+        },
+        {
+          "value": "1",
+          "label": "فهرس واحد يكفي بدل فهرسين"
+        }
+      ],
+      "reveal_at": "auto",
+      "duration": 18.25,
+      "narration": "بعد المفتاح الأساسي البسيط يأتي مفتاح من عمودين، وهنا يصبح ترتيب الأعمدة هو القرار كله. سنرى فهرسًا واحدًا عبر عمودين، ولماذا لا يستطيع خدمة الاستعلام الذي يبحث بالعمود الثاني وحده.",
+      "id": "use-the-index-luke-sql-where-clause-the-equals-operator-concatenated-keys-p01"
+    },
+    {
+      "template": "section",
+      "kicker": "الاندماج",
+      "kicker_en": "The merger",
+      "title": "مفتاح من عمودين",
+      "title_en": "A two-column key",
+      "title_px": 76,
+      "item_px": 30,
+      "item_pad": 16,
+      "items": [
+        "اندماج شركتين يجعل رقم الموظف غير فريد",
+        "فأُضيف معرّف الشركة الفرعية إلى المفتاح",
+        "وصار المفتاح عمودين: رقم الموظف ثم الشركة",
+        "والفهرس المُسلسل فهرس واحد عبر عدة أعمدة"
+      ],
+      "code": "CREATE UNIQUE INDEX employees_pk\n  ON employees (employee_id, subsidiary_id)",
+      "code_caption": "من الصفحة: فهرس المفتاح الجديد",
+      "extra_css": ".code pre{font-size:24px}",
+      "reveal_at": "auto",
+      "duration": 18.88,
+      "narration": "اندماج شركتين يجعل رقم الموظف غير فريد عبر الشركتين، فيمتد المفتاح الأساسي بعمود ثانٍ هو معرّف الشركة الفرعية، ويصبح فهرس المفتاح فهرسًا واحدًا عبر هذين العمودين بترتيبهما هذا.",
+      "id": "use-the-index-luke-sql-where-clause-the-equals-operator-concatenated-keys-p02"
+    },
+    {
+      "template": "section",
+      "kicker": "المفتاح الكامل",
+      "kicker_en": "The full key",
+      "title": "بحث بالمفتاح كاملًا",
+      "title_en": "Searching the whole key",
+      "title_px": 76,
+      "item_px": 30,
+      "item_pad": 16,
+      "items": [
+        "الاستعلام عن موظف يستخدم العمودين معًا",
+        "فتستخدم القاعدة مسحًا فريدًا للفهرس",
+        "مهما كان عدد أعمدة الفهرس"
+      ],
+      "code": "SELECT first_name, last_name\n  FROM employees\n WHERE employee_id  = 123\n   AND subsidiary_id = 30",
+      "code_caption": "من الصفحة: بحث بالعمودين",
+      "extra_css": ".code pre{font-size:24px}",
+      "reveal_at": "auto",
+      "duration": 15.12,
+      "narration": "إذا استخدم الاستعلام المفتاح الأساسي كاملًا، بالعمودين معًا، استطاعت القاعدة أن تجري مسحًا فريدًا للفهرس، مهما كان عدد أعمدة الفهرس.",
+      "id": "use-the-index-luke-sql-where-clause-the-equals-operator-concatenated-keys-p03"
+    },
+    {
+      "template": "section",
+      "kicker": "عمود واحد",
+      "kicker_en": "One column",
+      "title": "البحث بالعمود الثاني وحده",
+      "title_en": "The second column alone",
+      "title_px": 72,
+      "item_px": 30,
+      "item_pad": 16,
+      "items": [
+        "مثال: كل موظفي شركة فرعية واحدة",
+        "فلا تستخدم القاعدة الفهرس أصلًا",
+        "بل تقرأ الجدول كله وتقيّم كل صف",
+        "والزمن ينمو مع حجم الجدول"
+      ],
+      "code": "SELECT first_name, last_name\n  FROM employees\n WHERE subsidiary_id = 20",
+      "code_caption": "من الصفحة: بحث بالشركة الفرعية",
+      "extra_css": ".code pre{font-size:24px}",
+      "reveal_at": "auto",
+      "duration": 15.36,
+      "narration": "لكن البحث بالعمود الثاني وحده، مثل كل موظفي شركة فرعية، لا يستخدم الفهرس، فتنفّذ القاعدة مسحًا كاملًا للجدول وتقيّم كل صف مقابل البند.",
+      "id": "use-the-index-luke-sql-where-clause-the-equals-operator-concatenated-keys-p04"
+    },
+    {
+      "template": "section",
+      "kicker": "الترتيب",
+      "kicker_en": "The ordering",
+      "title": "كترتيب دليل الهاتف",
+      "title_en": "Like a phone book",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "العمود الأول هو معيار الترتيب الأساسي",
+        "والثاني لا يحدّد الترتيب إلا عند التساوي",
+        "ففهرس بعمودين لا يدعم الثاني وحده",
+        "والبحث به كالبحث بالاسم الأول في الدليل"
+      ],
+      "reveal_at": "auto",
+      "duration": 26.8,
+      "narration": "الفهرس المُسلسل شجرة كأي فهرس، لكن القاعدة تراعي كل عمود حسب موضعه في تعريف الفهرس، فالأول هو معيار الترتيب الأساسي والثاني لا يحدّد الترتيب إلا عند تساوي قيمتين. ولهذا يشبه ترتيب عمودين ترتيب دليل هاتف باسم العائلة ثم الاسم الأول، ولا يدعم البحث بالاسم الأول وحده.",
+      "id": "use-the-index-luke-sql-where-clause-the-equals-operator-concatenated-keys-p05"
+    },
+    {
+      "template": "section",
+      "kicker": "الترتيب المعكوس",
+      "kicker_en": "The reversed order",
+      "title": "عكس ترتيب العمودين",
+      "title_en": "Reversing the columns",
+      "title_px": 76,
+      "item_px": 30,
+      "item_pad": 16,
+      "items": [
+        "العمود الأول في الفهرس صالح للبحث دائمًا",
+        "فنضع الشركة الفرعية أولًا",
+        "فتأتي مدخلات الشركة متتالية في الفهرس",
+        "فتستطيع الشجرة العثور على موضعها"
+      ],
+      "code": "CREATE UNIQUE INDEX EMPLOYEES_PK\n  ON EMPLOYEES (SUBSIDIARY_ID, EMPLOYEE_ID)",
+      "code_caption": "من الصفحة: الفهرس المعكوس",
+      "extra_css": ".code pre{font-size:24px}",
+      "reveal_at": "auto",
+      "duration": 15.2,
+      "narration": "والحيلة أن نعكس ترتيب العمودين، فيصبح معرّف الشركة الفرعية أولًا، فتأتي مدخلات الشركة متتالية في الفهرس وتستطيع الشجرة العثور على موضعها.",
+      "id": "use-the-index-luke-sql-where-clause-the-equals-operator-concatenated-keys-p06"
+    },
+    {
+      "template": "section",
+      "kicker": "خطة التنفيذ",
+      "kicker_en": "The plan",
+      "title": "مسح نطاق لا مسح فريد",
+      "title_en": "A range scan, not a unique one",
+      "title_px": 72,
+      "item_px": 30,
+      "item_pad": 16,
+      "items": [
+        "الشركة الفرعية وحدها لم تعد فريدة",
+        "فتتبع القاعدة عقد الأوراق لكل المدخلات",
+        "والمعنى واحد في كل قاعدة، والأسماء تختلف"
+      ],
+      "code": "| 0 | SELECT STATEMENT            |              |\n| 1 | TABLE ACCESS BY INDEX ROWID | EMPLOYEES    |\n|*2 | INDEX RANGE SCAN            | EMPLOYEES_PK |",
+      "code_caption": "من الصفحة: خطة أوراكل",
+      "extra_css": ".code pre{font-size:24px}",
+      "reveal_at": "auto",
+      "duration": 17.32,
+      "narration": "وتؤكد خطة التنفيذ ذلك، فالشركة الفرعية وحدها لم تعد فريدة، فتستخدم القاعدة مسح نطاق للفهرس ثم جلب الصف من الجدول، والمعنى واحد في كل قاعدة وإن اختلفت الأسماء.",
+      "id": "use-the-index-luke-sql-where-clause-the-equals-operator-concatenated-keys-p07"
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "الدرس الباقي",
+      "eyebrow_en": "The lesson that stays",
+      "title": "الترتيب هو القرار",
+      "title_en": "The order is the decision",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "أهم اعتبار في الفهرس المُسلسل هو ترتيب أعمدته",
+        "فالبادئة الأكثر يسارًا هي التي تُستخدم أولًا",
+        "وفهرس واحد أفضل من فهرسين: مساحة وصيانة",
+        "وكل فهرس إضافي يبطئ الإدراج والتعديل والحذف"
+      ],
+      "reveal_at": "auto",
+      "duration": 24.84,
+      "narration": "أهم اعتبار عند تعريف فهرس مُسلسل هو اختيار ترتيب أعمدته بحيث يُستخدم بأكبر قدر ممكن، فالبادئة الأكثر يسارًا هي التي تخدم البحث. وفهرس واحد معكوس أفضل من فهرسين: يوفر مساحة التخزين وعبء صيانة الفهرس الثاني الذي يبطئ الإدراج والتعديل.",
+      "id": "use-the-index-luke-sql-where-clause-the-equals-operator-concatenated-keys-p08"
+    },
+    {
       "template": "closing",
-      "id": "utl-sql-where-clause-the-equals-operator-concatenated-keys-card",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "الفهارس البطيئة، الجزء الثاني",
       "title_en": "",
-      "byline": "بند where · الفهارس البطيئة، الجزء الثاني",
+      "title_px": 76,
+      "byline": "Use The Index, Luke — use-the-index-luke.com",
       "url": "/book/use-the-index-luke/sql-where-clause-the-equals-operator-slow-indexes-part-ii/index/",
-      "note": "Use The Index, Luke — use-the-index-luke.com",
-      "narration": "بهذا ينتهي هذا القسم. الصفحة التالية عن الفهارس البطيئة، الجزء الثاني.",
-      "duration": 167.23
+      "note": "بند where · الفهارس البطيئة، الجزء الثاني",
+      "reveal_at": "auto",
+      "duration": 8.26,
+      "narration": "يبقى سؤال: لماذا قد يختار المحسّن مسحًا كاملًا للجدول وهو يعلم أن الفهرس موجود؟",
+      "id": "use-the-index-luke-sql-where-clause-the-equals-operator-concatenated-keys-p09"
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "بند where · الفهارس البطيئة، الجزء الثاني",
+      "title_en": "",
+      "title_px": 76,
+      "url": "/book/use-the-index-luke/sql-where-clause-the-equals-operator-slow-indexes-part-ii/index/",
+      "note": "هذه ترجمة عربية غير رسمية · © كل الحقوق محفوظة — Markus Winand · Use The Index, Luke — use-the-index-luke.com",
+      "reveal_at": "auto",
+      "duration": 7.2,
+      "narration": "في الفصل التالي نرى الحالات التي يكون فيها المسح الكامل أسرع فعلًا.",
+      "id": "use-the-index-luke-sql-where-clause-the-equals-operator-concatenated-keys-p10"
     }
-  ],
-  "voice": {
-    "name": "Achird",
-    "register": "فصحى تعليمية هادئة"
-  }
+  ]
 }

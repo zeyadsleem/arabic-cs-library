@@ -512,14 +512,118 @@ def boundary_notes(cues, pauses, tolerance: float = 0.35):
     """
     if not pauses:
         return []
-    mids = sorted((s + e) / 2 for s, e in pauses)
     notes = list(EXTENSION_NOTES)
     for i, (_, b, _) in enumerate(cues[:-1], start=1):
-        gap = min((abs(b - m) for m in mids), default=None)
+        gap = min((pause_gap(b, s, e) for s, e in pauses), default=None)
         if gap is not None and gap > tolerance:
             notes.append(f"cue {i} ends {gap:.2f}s away from any measured pause; "
                          f"the caption can run ahead of the voice there")
     return notes
+
+
+def pause_gap(t, start, end):
+    """How far a time sits from a pause, measured to its edges.
+
+    Zero inside the silence, and the distance to the nearer edge outside it. The midpoint was
+    the first measure here and it is an artefact of nearest-point thinking: a pause of median
+    length puts a correctly placed cue about half the pause from the midpoint, so any pause
+    longer than 0.70s tripped a 0.35s tolerance with the cue exactly where it should be. Three
+    notes on two films came out at 0.47, 0.46 and 0.55 - near-identical across films with
+    different speech, because the number was (pause length)/2 and never speech. Against edges,
+    the same three cues sit 0.19s past a pause end, 0.12s past a pause end, and 0.23s before
+    the next pause begins: all inside the tolerance, all anchored to a real pause.
+
+    The tolerance stays fixed. Scaling it with pause length would make a long pause stop
+    producing anything however wrongly the cue was placed, which is a check that cannot fail.
+    """
+    if start <= t <= end:
+        return 0.0
+    return min(abs(t - start), abs(t - end))
+
+
+COVERAGE_TOLERANCE = 2.0   # a track may stop this far before the film and still cover it
+# build.CLOSING_TAIL: the silence the mux adds after the last card so it can hold. A correct
+# track ends that much before the film's measured duration, so measuring the track against the
+# film without subtracting it refuses every film in a book - crafting-interpreters' nine all
+# stop 3.00-3.01s early and were all refused. The value is duplicated here because build.py
+# imports this module and importing it back would be a cycle; test_captions asserts the two
+# constants are equal, so they cannot drift apart silently.
+DEFAULT_CLOSING_PAD = 3.00
+
+
+SHORT_CLIP_TOLERANCE = 0.30   # a clip may run this much under its film's own pace
+
+
+def short_clip_problems(scenes, tolerance: float = SHORT_CLIP_TOLERANCE):
+    """Scenes whose audio is materially shorter than their own text at their film's pace.
+
+    The caption track is generated FROM the clip, so a truncated clip produces a track that
+    covers the truncated film exactly - track end and film duration agree to the frame, and a
+    check comparing those two reads green on the defect it was built for. The pair that
+    discriminates is the text against the audio.
+
+    The rate is the film's own, the median characters-per-second of its scenes, not a fixed
+    ceiling: a book that speaks at 9.4 characters a second is not defective for being slower
+    than one that speaks at 13, and a ceiling set for the fastest book would pass a clip that
+    lost a third of itself in a slow one. Against the film's own pace, a clip that is 58% of
+    its expected length is an outlier however fast the book speaks.
+
+    The speaking band is not a substitute for this and must not be read as one: a clip at 9.4
+    characters a second has to lose more than a third of itself before it passes 14, so on a
+    25s clip about 8s has to vanish before the band fires and losing 3s leaves it at 10.6 and
+    passing. The band is a coarse net for a badly wrong clip; this is the check for a slightly
+    short one.
+
+    Precondition: the durations must be measurements. On a spec whose durations are still
+    estimates this compares the text against a number nobody measured and reports it with the
+    confidence of a real result - a plan in the duration field poisons every check that reads it,
+    which this tree has now demonstrated three times in one night. The build prints whether the
+    spec on disk matches the commit, and the caller that wires this should require that answer
+    before calling: no measurements, no verdict.
+    """
+    rows = [(text, float(dur)) for text, dur in scenes if text and dur and float(dur) > 0]
+    if len(rows) < 3:
+        return []
+    rates = sorted(len(text) / dur for text, dur in rows)
+    pace = rates[len(rates) // 2]
+    problems = []
+    for i, (text, dur) in enumerate(rows, start=1):
+        expected = len(text) / pace
+        if dur < expected * (1.0 - tolerance):
+            problems.append(
+                "scene %d: %d characters at this film's own pace of %.1f/s should run about "
+                "%.1fs, but the audio is %.1fs (%.0f%% of it) - the clip is probably truncated, "
+                "and the caption track will have been cut with it"
+                % (i, len(text), pace, expected, dur, 100.0 * dur / expected))
+    return problems
+
+
+def coverage_problem(cues, duration, closing_pad: float = DEFAULT_CLOSING_PAD,
+                     tolerance: float = COVERAGE_TOLERANCE):
+    """None when the caption track covers the film, or a message saying where it stops.
+
+    A caption file that exists was treated as a caption file that covers, and ten published
+    films disproved it: their tracks stop at a quarter of what their specs declare. The spec
+    was the wrong number there, but nothing in the chain could tell the two apart, because
+    every check read the spec and the captions separately and never compared the track to the
+    film. This compares the track to the film and to nothing else - no spec, no declared
+    duration, so a plan in a spec cannot make it lie.
+
+    The comparison is against the picture's last frame, which is duration minus the closing pad
+    the mux adds: the words stop where the last card starts to hold, not where the file ends.
+    """
+    if not cues:
+        return "the caption track is empty"
+    last = max(b for _, b, _ in cues)
+    spoken_end = max(duration - closing_pad, 0.0)
+    if last > duration + tolerance:
+        return ("the caption track runs %.1fs past the end of a %.1fs film"
+                % (last - duration, duration))
+    if last < spoken_end - tolerance:
+        return ("the caption track stops at %.1fs of a %.1fs film, %.0f%% of it - a viewer who "
+                "needs captions has none for the rest"
+                % (last, duration, 100.0 * last / duration))
+    return None
 
 
 def qc_cues(cues, duration: float, max_chars: int = MAX_CHARS, max_cps: float = MAX_CPS):

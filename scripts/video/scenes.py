@@ -494,7 +494,14 @@ def _words(text):
     text = LICENCE_RE.sub(lambda m: m.group(0).replace(" ", "\u00a0"), text)
     for phrase in NOTE_GLUE:
         text = text.replace(phrase, phrase.replace(" ", "\u00a0"))
-    tokens = text.split("\u00a0\u00a0\u00a0")
+    # Split on the ordinary spaces, not on a run of no-break spaces: the no-break
+    # ones are what hold a glue phrase or a licence name together, so a token with
+    # one inside it is one unit and everything else is a word. Splitting on a
+    # triple no-break space instead put the whole credit in a single nowrap span,
+    # which meant the line could not break anywhere - the tail token orphaned on a
+    # long credit, and the bidi algorithm had no break opportunity to resolve the
+    # separator at, which is the same defect seen from two sides.
+    tokens = [t for t in text.split(" ") if t]
     units, i = [], 0
     while i < len(tokens):
         tok = tokens[i]
@@ -530,16 +537,32 @@ def note_segments(text: str) -> str:
     credit, licence, uri = note_blocks(text)
     out = []
     if credit:
-        out.append('<div style="width:1500px;margin-inline-start:auto;text-align:right">%s</div>'
+        out.append('<div dir="rtl" style="width:1500px;margin-inline-start:auto;text-align:right">%s</div>'
                    % _words(credit))
     if licence or uri:
         glue = _words(licence) if licence else ""
         atom = ('<span data-note-atom="licence" '
                 'style="white-space:nowrap;direction:ltr;unicode-bidi:isolate">%s</span>'
                 % esc_isolated(uri)) if uri else ""
-        out.append('<div style="width:1500px;margin-inline-start:auto;text-align:right;'
+        out.append('<div dir="rtl" style="width:1500px;margin-inline-start:auto;text-align:right;'
                    'margin-top:6px">%s%s</div>' % (glue + (" " if glue and atom else ""), atom))
     return "".join(out)
+
+
+def _byline_dir(text: str) -> str:
+    """rtl when the byline carries Arabic, auto when it does not.
+
+    Same defect as the closing note: dir="auto" takes the paragraph's direction from its first
+    strong character, so "Better Auth — مصادقة شاملة لـ TypeScript" resolved LTR and drew its
+    Arabic backwards - "ل شاملة مصادقة" where the spec says "مصادقة شاملة لـ" - and sat at the
+    left margin of a card that is right-aligned everywhere else.
+
+    A pure-Latin byline is deliberately left on auto. It renders left-aligned today, and dir="rtl"
+    moves it to the right margin: measured on postgres-internals/pgsqlappendix, the byline jumped
+    from x=100 to the right edge, which is a layout change on 143 cards that nobody asked for. The
+    defect being fixed is the reversed Arabic, and that only exists where Arabic exists.
+    """
+    return "rtl" if ARABIC.search(text or "") else "auto"
 
 
 def closing(scene: dict) -> str:
@@ -593,9 +616,9 @@ def closing(scene: dict) -> str:
   {f'<div class="title-en" style="font-size:{_eyebrow_px(scene["title_en"], title_px)}px;letter-spacing:0.01em;margin-bottom:10px">{esc(scene["title_en"])}</div>' if (scene.get("title_en") and not scene.get("latin_title_only") and not _repeats_title(scene)) else ""}
   {'' if carries else f'<h1 dir="{title_dir}" style="{title_align}font-size:{title_px}px;margin-top:{30 if (scene.get("latin_title_only") or not scene.get("title_en") or _repeats_title(scene)) else 6}px;width:1450px">{esc_isolated(scene["title_en"] if scene.get("latin_title_only") else scene["title"])}</h1>'}
   <div style="height:1px;background:#b9a98d;margin:52px 0 28px;width:1450px"></div>
-  <div dir="auto" style="font-size:{_byline_px(title_px) if carries else 34}px;font-weight:500;line-height:1.25">{esc(scene.get("byline", ""))}</div>
+  <div dir="{_byline_dir(scene.get("byline", ""))}" style="font-size:{_byline_px(title_px) if carries else 34}px;font-weight:500;line-height:1.25">{esc(scene.get("byline", ""))}</div>
   <div class="mono" style="font-size:26px;color:#14524a;margin-top:{26 if carries else 12}px;text-align:right">{esc(scene.get("url", ""))}</div>
-  <div dir="auto" style="font-size:{scene.get("note_px", 20)}px;color:#5f646d;margin-top:34px;text-align:right;width:1500px;margin-inline-start:auto;line-height:1.5">{note_segments(scene.get("note", ""))}</div>
+  <div dir="rtl" style="font-size:{scene.get("note_px", 20)}px;color:#5f646d;margin-top:34px;text-align:right;width:1500px;margin-inline-start:auto;line-height:1.5">{note_segments(scene.get("note", ""))}</div>
 </div>"""
 
 

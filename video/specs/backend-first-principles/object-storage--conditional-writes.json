@@ -157,7 +157,7 @@
    "url": "/book/backend-first-principles/object-storage/presigned-uploads/",
    "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي ننتقل إلى الطريق الذي يسلكه الملف حتى يصل: لماذا لا يمرّ بخادمك، وكيف يوقّع الخادم رابطًا بدل أن يحمل البايتات.",
-   "duration": 16,
+   "duration": 13,
    "reveal_at": "auto"
   }
  ]

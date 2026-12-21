@@ -3,7 +3,7 @@
  "book": "discrete-math",
  "title": "Backmatter (ملاحق)",
  "head_left": "Discrete Mathematics (الرياضيات المتقطعة)",
- "head_right": "Chapter 6 (الفصل السادس · ملاحق)",
+ "head_right": "Chapter 6 · Backmatter (الفصل السادس · ملاحق)",
  "voice": {
   "name": "Achird",
   "register": "فصحى تعليمية هادئة"
@@ -15,7 +15,7 @@
  ],
  "poster": {
   "scene": 0,
-  "at": 1.6
+  "at": 2.403
  },
  "provenance": {
   "page": "content/discrete-math/backmatter--index.md",

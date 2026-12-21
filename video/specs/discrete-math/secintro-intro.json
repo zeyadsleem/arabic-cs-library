@@ -3,7 +3,7 @@
  "book": "discrete-math",
  "title": "What Is Discrete Mathematics (ما هي الرياضيات المتقطعة)",
  "head_left": "Discrete Mathematics (الرياضيات المتقطعة)",
- "head_right": "Chapter 0 (الفصل صفر · مقدّمة وتمهيد)",
+ "head_right": "Section 0.1 · What Is Discrete Mathematics (القسم 0.1 · ما هي الرياضيات المتقطعة)",
  "voice": {
   "name": "Achird",
   "register": "فصحى تعليمية هادئة"
@@ -202,7 +202,8 @@
  ],
  "provenance": {
   "page": "content/discrete-math/ch_intro--secintro-intro.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent",
+  "no_film": "No film in the discrete-math queue: the page is already served by src/lib/video-map.json (discrete-math--ch_intro--secintro-intro-v2.mp4), which is what the driver skips it for, and that served cut was built before the queue. The page is 0.1, a section, so the head above is a section head and not the chapter-0 head this spec carried until 21 Dec; the served cut still carries the old head and is a re-cut decision, not a spec edit."
  },
  "version": 1
 }

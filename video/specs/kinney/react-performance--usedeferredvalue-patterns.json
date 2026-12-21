@@ -26,7 +26,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--usedeferredvalue-patterns-p01",
-      "duration": 33.1,
+      "duration": 34.374,
       "kicker": "الألم",
       "kicker_en": "The pain",
       "items": [
@@ -35,6 +35,7 @@
         "فتبدو الواجهة خرقاء"
       ],
       "title": "حقل إدخال يتعلّق لجزء من الثانية",
+      "title_px": 86,
       "title_en": "An input that hangs for a moment",
       "narration": "بنيت مكوّن بحث يرشّح قائمة ضخمة من المنتجات، ويبدأ مستخدموك في كتابة اسم منتج فيلاحظون فورًا أن حقل الإدخال يبدو بطيئًا، فكل ضغطة مفتاح تكاد تتعلّق لجزء من الثانية. إذ تنهال على خيط واجهة المستخدم عمليات مكلفة تُطلق مع كل تغيير حرف، فتبدو واجهتك التي كانت سريعة خرقاء.",
       "reveal_at": "auto"
@@ -42,7 +43,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--usedeferredvalue-patterns-p02",
-      "duration": 43.45,
+      "duration": 49.633,
       "kicker": "الحلّ",
       "kicker_en": "The fix",
       "items": [
@@ -58,7 +59,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--usedeferredvalue-patterns-p03",
-      "duration": 34.48,
+      "duration": 34.377,
       "kicker": "النمط",
       "kicker_en": "The pattern",
       "items": [
@@ -74,7 +75,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--usedeferredvalue-patterns-p04",
-      "duration": 29.66,
+      "duration": 28.990,
       "kicker": "الشرط",
       "kicker_en": "The condition",
       "items": [
@@ -90,7 +91,7 @@
     {
       "template": "closing",
       "id": "kinney-react-performance--usedeferredvalue-patterns-p05",
-      "duration": 6.21,
+      "duration": 9.803,
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "أداء useActionState",
