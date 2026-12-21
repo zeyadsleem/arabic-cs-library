@@ -22,7 +22,7 @@
    "kicker_en": "The book stacking problem",
    "title": "هل يبرز الكتاب الأعلى؟",
    "title_en": "Can the top book overhang?",
-   "duration": 30.0,
+   "duration": 40.755,
    "items": [
     "كومة كتب على حافة طاولة بلا غراء",
     "معظم الناس يجيبون: لا",
@@ -38,7 +38,7 @@
    "kicker_en": "Formalising",
    "title": "الكومة المستقرّة والتدلّي",
    "title_en": "Stable stack and overhang",
-   "duration": 30.0,
+   "duration": 34.489,
    "items": [
     "كتاب واحد يتدلّى نصف طوله",
     "الكومة مستقرّة إذا لم ينقلب أيّ كتاب",
@@ -54,7 +54,7 @@
    "kicker_en": "Recursion",
    "title": "أقصى تدلٍّ لـ n من الكتب",
    "title_en": "The maximum overhang of n books",
-   "duration": 30.0,
+   "duration": 38.761,
    "items": [
     "B₁ تساوي نصفًا",
     "نضع كومة n بأقصى تدلٍّ فوق الكتاب الأسفل",
@@ -70,7 +70,7 @@
    "kicker_en": "The harmonic sum",
    "title": "مجموع توافقي يظهر من جديد",
    "title_en": "A harmonic sum appears",
-   "duration": 30.0,
+   "duration": 29.017,
    "items": [
     "كل كتاب يضيف جزءًا من طوله",
     "فالمجموع التوافقي هو الجواب",
@@ -94,7 +94,7 @@
    "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
    "narration": "في الصفحة التالية الجداءات.",
    "reveal_at": "auto",
-   "duration": 3.58
+   "duration": 5.844
   }
  ],
  "provenance": {

@@ -22,7 +22,7 @@
    "kicker_en": "Products",
    "title": "لا أدوات جديدة للجداءات",
    "title_en": "No new toolkit for products",
-   "duration": 30.0,
+   "duration": 26.355,
    "items": [
     "غطّينا تقنيات المجاميع",
     "وليس ثمّة طرائق للجداءات",
@@ -38,7 +38,7 @@
    "kicker_en": "The trick",
    "title": "خذ اللوغاريتم",
    "title_en": "Take the logarithm",
-   "duration": 30.0,
+   "duration": 24.288,
    "items": [
     "لوغاريتم الجداء يساوي مجموع اللوغاريتمات",
     "فنطبّق أدوات الجمع على اللوغاريتم",
@@ -54,7 +54,7 @@
    "kicker_en": "Stirling",
    "title": "مضروب n كمثال",
    "title_en": "Factorial n as the example",
-   "duration": 30.0,
+   "duration": 27.105,
    "items": [
     "لوغاريتم المضروب مجموع لوغاريتمات",
     "ومجموع متناقص نحسبه بالتقريب",
@@ -70,7 +70,7 @@
    "kicker_en": "Why it matters",
    "title": "من أين تأتي هذه التقريبات",
    "title_en": "Where the approximations come from",
-   "duration": 30.0,
+   "duration": 22.941,
    "items": [
     "الجداءات تتحول إلى مجاميع",
     "والمجاميع إلى تكاملات",
@@ -94,7 +94,7 @@
    "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
    "narration": "في الصفحة التالية المجاميع المزدوجة.",
    "reveal_at": "auto",
-   "duration": 4.48
+   "duration": 6.738
   }
  ],
  "provenance": {

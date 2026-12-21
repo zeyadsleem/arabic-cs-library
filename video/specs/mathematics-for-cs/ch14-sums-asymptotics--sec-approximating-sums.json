@@ -22,7 +22,7 @@
    "kicker_en": "Approximating sums",
    "title": "ليس كل مجموع له صيغة مغلقة",
    "title_en": "Not every sum has a closed form",
-   "duration": 30.0,
+   "duration": 34.153,
    "items": [
     "لا تُعرف صيغة مغلقة لمجموع الجذور التربيعية",
     "فنلجأ إلى التقريب",
@@ -38,7 +38,7 @@
    "kicker_en": "Monotone functions",
    "title": "المتزايدة والمتناقصة",
    "title_en": "Increasing and decreasing",
-   "duration": 30.0,
+   "duration": 31.493,
    "items": [
     "متزايدة تمامًا حين يزيد الحدّ بزيادة المتغيّر",
     "وضعيفة حين لا تنقص",
@@ -54,7 +54,7 @@
    "kicker_en": "Integral bounds",
    "title": "استبدل المجموع بتكامل",
    "title_en": "Replace the sum with an integral",
-   "duration": 30.0,
+   "duration": 29.017,
    "items": [
     "التكامل يحصر المجموع من أعلى ومن أسفل",
     "ثم نضيف الحدّ الأول أو الأخير",
@@ -70,7 +70,7 @@
    "kicker_en": "Why it matters",
    "title": "لماذا يهمّ هذا؟",
    "title_en": "Why it matters",
-   "duration": 30.0,
+   "duration": 23.096,
    "items": [
     "كثير من المجاميع لا تُحلّ بدقة",
     "لكن حدودها كافية للتحليل",
@@ -94,7 +94,7 @@
    "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
    "narration": "في الصفحة التالية التدلّي فوق الحافة.",
    "reveal_at": "auto",
-   "duration": 5.38
+   "duration": 6.762
   }
  ],
  "provenance": {
