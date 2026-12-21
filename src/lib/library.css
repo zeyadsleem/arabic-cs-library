@@ -878,6 +878,13 @@ html[dir='ltr'] .press-header__rule {
   text-decoration: underline;
 }
 
+/* A credit link that looks like plain text is not a link a reader can see, and
+   one book's upstream licence grants the translation on condition that every
+   page carries obvious links back to it. Underline only inside the credit card. */
+[data-book-credit] a {
+  text-decoration: underline;
+}
+
 /* ==========================================================================
    7. Reader
    ========================================================================== */

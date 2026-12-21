@@ -104,16 +104,21 @@ function checkPage(label, bookId, paths, pageKey) {
   } else {
     want.push('the book has no author in the manifest');
   }
-  if (book.license) {
+  if (book.licenseState === 'none') {
+    // A source that states no licence prints the absence, not a licence name.
+    if (!text.includes('المصدر لا يذكر ترخيصًا')) want.push('the no-licence line');
+  } else if (book.license) {
     const license = String(book.license).replace(/\s+/g, ' ').trim();
     if (!text.includes(license)) want.push('licence "' + license + '"');
   } else {
     want.push('the book has no licence in the manifest');
   }
-  if (book.licenseUrl) {
-    if (!hrefs.some((h) => h === book.licenseUrl)) want.push('licence link ' + book.licenseUrl);
-  } else {
-    want.push('the book has no licence URL in the manifest');
+  if (book.licenseState !== 'none') {
+    if (book.licenseUrl) {
+      if (!hrefs.some((h) => h === book.licenseUrl)) want.push('licence link ' + book.licenseUrl);
+    } else {
+      want.push('the book has no licence URL in the manifest');
+    }
   }
   const expectedSource = (pageKey && pageSources[pageKey]) || book.sourceUrl;
   if (expectedSource) {
@@ -179,7 +184,10 @@ function checkLanding(book) {
   } else {
     want.push('the book has no author in the manifest');
   }
-  if (book.license) {
+  if (book.licenseState === 'none') {
+    // A source that states no licence prints the absence, not a licence name.
+    if (!text.includes('المصدر لا يذكر ترخيصًا')) want.push('the no-licence line');
+  } else if (book.license) {
     const license = String(book.license).replace(/\s+/g, ' ').trim();
     if (!text.includes(license)) want.push('licence "' + license + '"');
   } else {
@@ -188,10 +196,12 @@ function checkLanding(book) {
   if (!text.includes('ترجمة عربية غير رسمية وغير تجارية')) {
     want.push('the translation line');
   }
-  if (book.licenseUrl) {
-    if (!hrefs.some((h) => h === book.licenseUrl)) want.push('licence link ' + book.licenseUrl);
-  } else {
-    want.push('the book has no licence URL in the manifest');
+  if (book.licenseState !== 'none') {
+    if (book.licenseUrl) {
+      if (!hrefs.some((h) => h === book.licenseUrl)) want.push('licence link ' + book.licenseUrl);
+    } else {
+      want.push('the book has no licence URL in the manifest');
+    }
   }
   if (book.sourceUrl) {
     if (!hrefs.some((h) => h === book.sourceUrl)) want.push('source link ' + book.sourceUrl);
