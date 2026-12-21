@@ -273,3 +273,8 @@ class RetimePassesInOneRun(unittest.TestCase):
     def test_a_missing_file_falls_back_to_the_object_in_hand(self):
         spec = {"scenes": [{"id": "a", "duration": 3}]}
         self.assertIs(spec, build.reload_spec("/nonexistent/spec.json", spec))
+
+
+# The runner may have no ffmpeg; say so with a count rather than failing or vanishing.
+from test_deps import guard as _guard
+_guard(__name__, ["ffmpeg"], globals())

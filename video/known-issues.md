@@ -2012,22 +2012,25 @@ Counted at 89c0183e044, 21 Dec. A report, not a gate: 110 findings across 9,183 
 The 3 stub pages cannot establish absence at all, so they are neither defect nor clearance until
 the stub is filled.
 
-## Thirty-two tests do not run in CI for want of two dependencies
+## Forty-three tests do not run in CI for want of three dependencies
 
-The runner has neither ffmpeg nor Pillow. `check:video-tests` names 681 tests; on the runner 649
-run and 32 do not, across five modules: test_voice (9), test_poster_follows_spec_unchanged (3),
-test_probe_reports (2), and test_head_invariant and test_qc_frames, which die at `from PIL import
-Image` at import time.
+The runner has no ffmpeg, no Pillow and no chrome. `check:video-tests` names 681 tests; on the
+runner 660 run and 43 are skipped - 30 by the guard below and 13 that were already skipped - across
+the modules that decode audio, read a frame or render a card: test_voice (12), test_head_invariant
+(8), test_qc_frames (5), test_poster_follows_spec_unchanged (3), test_probe_reports (2),
+test_note_wrap, test_film_stamp, test_scene_spans, test_build_guards, test_line,
+test_poster_gate_base, test_poster_retake and test_render_probe.
 
 This was invisible until 21 Dec because the `content` script discarded the exit code of
 content:blocking with a `;`, so CI was green on a chain that could not fail. The flip made it the
-first red the chain ever reported.
+first red the chain ever reported, and it reported it three times, once per dependency.
 
-Each module now calls test_deps.guard() and prints its own line when a dependency is absent:
+Each module calls test_deps.guard() at the end of its file and prints its own line when a
+dependency is absent:
 
-  test-deps: test_voice: 9 test(s) do not run here - ffmpeg not on this runner
+  test-deps: test_voice: 12 test(s) do not run here - ffmpeg not on this runner
 
-The fix, and it is the runner's, not the tests': install ffmpeg (apt) and Pillow (pip) in
-.github/workflows/ci.yml. When the runner installs them, the guard stops firing, these tests run
-for real, and this entry goes - the counts printed by the modules are the evidence that it is
-done, not this paragraph.
+The fix, and it is the runner's, not the tests': install ffmpeg (apt), Pillow (pip) and a chrome
+binary (.github/workflows/ci.yml) so the render path has a browser. When the runner installs them
+the guard stops firing, these tests run for real, and this entry goes - the counts printed by the
+modules are the evidence that it is done, not this paragraph.

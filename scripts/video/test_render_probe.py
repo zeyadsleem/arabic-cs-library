@@ -216,3 +216,8 @@ class PosterCheck(unittest.TestCase):
         self.assertEqual(cp.key_for_page("content-src/hono/api/hono.md"),
                          "/book/hono/api/hono/")
         self.assertIsNone(cp.key_for_page(""))
+
+
+# The runner may have no ffmpeg; say so with a count rather than failing or vanishing.
+from test_deps import guard as _guard
+_guard(__name__, ["ffmpeg"], globals())

@@ -18,6 +18,7 @@ defined, so the number is the number of tests that would have run.
 from __future__ import annotations
 
 import importlib.util
+import os
 import shutil
 import sys
 import unittest
@@ -26,13 +27,16 @@ import unittest
 def missing(*needs):
     """The subset of `needs` this machine does not have.
 
-    "ffmpeg" is a program on PATH; anything else is a Python module.
+    "ffmpeg" and "chrome" are programs on PATH; anything else is a Python module.
     """
     out = []
     for need in needs:
         if need == "ffmpeg":
             if not shutil.which("ffmpeg"):
                 out.append("ffmpeg")
+        elif need == "chrome":
+            if not (shutil.which(os.environ.get("CHROME", "google-chrome"))):
+                out.append("chrome")
         elif importlib.util.find_spec(need) is None:
             out.append(need)
     return out
