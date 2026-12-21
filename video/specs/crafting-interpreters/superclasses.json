@@ -154,7 +154,6 @@
    "title": "التحكّم في المسار",
    "title_en": "Control Flow",
    "title_px": 96,
-   "byline": "الفصل الخامس عشر · التحكّم في المسار",
    "url": "/book/crafting-interpreters/control-flow/index",
    "note": "Crafting Interpreters — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
    "narration": "ثم نعود إلى جذور اللغة: كيف يُنفَّذ التحكّم في المسار، من آلة تورنغ إلى حلقات for.",

@@ -154,7 +154,6 @@
    "title": "تقييم التعبيرات",
    "title_en": "Evaluating Expressions",
    "title_px": 96,
-   "byline": "الفصل السابع عشر · تقييم التعبيرات",
    "url": "/book/crafting-interpreters/evaluating-expressions/index",
    "note": "Crafting Interpreters — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
    "narration": "ثم ننفّذ ما بنيناه: كيف تُقيَّم شجرة التعبيرات، وكيف تُعامَل القيم وقت التشغيل.",

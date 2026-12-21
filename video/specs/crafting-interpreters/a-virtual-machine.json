@@ -135,7 +135,6 @@
    "title": "ترجمة التعبيرات",
    "title_en": "Compiling Expressions",
    "title_px": 96,
-   "byline": "الفصل الرابع والعشرون · ترجمة التعبيرات",
    "url": "/book/crafting-interpreters/compiling-expressions/index",
    "note": "Crafting Interpreters — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
    "narration": "ثم نكتب ما يملأ هذه الآلة: كيف تُترجم التعبيرات إلى شيفرة بايت بأسبقية صحيحة.",
