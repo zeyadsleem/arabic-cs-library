@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-15
 slug: notes
 lang: ar
-title: "Lecture 15: Recursion (شرائح المحاضرة 15: الاستدعاء الذاتي)"
+title: "Lecture 15: Recursion (المحاضرة 15: الاستدعاء الذاتي)"
 ---
 
 # Recursion (شرائح المحاضرة 15: الاستدعاء الذاتي)

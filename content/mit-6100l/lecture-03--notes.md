@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-03
 slug: notes
 lang: ar
-title: "Lecture 3: Iteration (المحاضرة 3: شرائح التكرار كاملة)"
+title: "Lecture 3: Iteration (المحاضرة 3: التكرار)"
 ---
 
 # Iteration (المحاضرة 3: شرائح التكرار)

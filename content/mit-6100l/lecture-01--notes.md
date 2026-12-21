@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-01
 slug: notes
 lang: ar
-title: "Lecture 1: Introduction (المحاضرة 1: شرائح مدخل إلى علوم الحاسوب كاملة)"
+title: "Lecture 1: Introduction (المحاضرة 1: مقدمة)"
 ---
 
 # Lecture 1: Introduction (المحاضرة 1: مدخل إلى علوم الحاسوب)

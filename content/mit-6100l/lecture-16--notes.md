@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-16
 slug: notes
 lang: ar
-title: "Recursion on Non-Numerics (المحاضرة 16: الاستدعاء الذاتي على غير الأعداد)"
+title: "Lecture 16: Recursion on Non-Numerics (المحاضرة 16: الاستدعاء الذاتي على غير الأعداد)"
 ---
 
 ## Sources, attribution and license (المصادر والنسبة والترخيص)

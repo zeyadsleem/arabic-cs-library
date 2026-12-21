@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-18
 slug: notes
 lang: ar
-title: "More Python class methods (المحاضرة 18: المزيد من طرائق الأصناف في Python)"
+title: "Lecture 18: More Python Class Methods (المحاضرة 18: المزيد من دوال الأصناف في بايثون)"
 ---
 
 ## Sources, attribution and license (المصادر والنسبة والترخيص)

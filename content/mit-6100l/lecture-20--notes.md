@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-20
 slug: notes
 lang: ar
-title: "Fitness tracker: an OOP example (المحاضرة 20: مثال البرمجة كائنية التوجه: متتبّع اللياقة)"
+title: "Lecture 20: Fitness Tracker Object-Oriented Programming Example (المحاضرة 20: مثال البرمجة كائنية التوجه: متتبّع اللياقة)"
 ---
 
 ## Sources, attribution and license (المصادر والنسبة والترخيص)
