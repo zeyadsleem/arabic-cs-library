@@ -279,14 +279,27 @@ window.addEventListener('load', async () => {
   // Report the visual line count of each dir=auto block so the build can decide with
   // a measurement taken where the text is drawn.
   const dirAuto = [];
-  document.querySelectorAll('.zone div[dir="auto"]').forEach((el) => {
+  // Both directions: the closing note is drawn dir="rtl" so its paragraph direction
+  // comes from the card's language rather than from whichever script the credit
+  // happens to open with, and a probe that only looked for dir="auto" could not see
+  // the block whose wrapping it is meant to measure.
+  document.querySelectorAll('.zone div[dir="auto"], .zone div[dir="rtl"]').forEach((el) => {
     const range = document.createRange();
     range.selectNodeContents(el);
-    const tops = new Set();
+    const tops = new Map();
     for (const r of range.getClientRects()) {
-      if (r.width > 0.5) tops.add(Math.round(r.top));
+      if (r.width <= 0.5) continue;
+      const top = Math.round(r.top);
+      const line = tops.get(top) || { top, left: r.left, right: r.right, rects: 0 };
+      line.left = Math.min(line.left, r.left);
+      line.right = Math.max(line.right, r.right);
+      line.rects += 1;
+      tops.set(top, line);
     }
-    dirAuto.push({ text: (el.textContent || '').trim(), lines: tops.size });
+    const lineBoxes = [...tops.values()]
+      .sort((a, b) => a.top - b.top)
+      .map((l) => ({ top: l.top, width: Math.round(l.right - l.left), rects: l.rects }));
+    dirAuto.push({ text: (el.textContent || '').trim(), lines: tops.size, lineBoxes });
   });
   document.body.setAttribute('data-probe', JSON.stringify({ probe: __PROBE_VERSION__, fonts, overflow, leaks, clippedX, headLines, headRects, headRow, headFit, painted, clippedY, titleEn, enLine, h1Box, kept, dirAuto }));
 });
