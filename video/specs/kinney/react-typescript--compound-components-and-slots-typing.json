@@ -97,7 +97,7 @@
    "title": "",
    "title_en": "forwardRef, memo, and displayName",
    "title_px": 80,
-   "byline": "القسم التالي · forwardRef",
+   "byline": "forwardRef",
    "url": "/book/kinney/react-typescript/forwardref-memo-and-displayname/",
    "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي ننتقل إلى forwardRef و memo و displayName مع الأنواع.",
