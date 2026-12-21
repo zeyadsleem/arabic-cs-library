@@ -104,9 +104,19 @@ GITHUB_RELEASES = "https://api.github.com/repos/zeyadsleem/arabic-cs-library/rel
 
 
 def release_assets():
-    """{asset name: asset} across the repository's releases, or {} if unavailable."""
+    """{asset name: asset} across the repository's releases, or {} if unavailable.
+
+    The call carries a token when one is in the environment. Unauthenticated, GitHub allows
+    60 requests an hour per address, and a CI runner shares its address with everyone else on
+    it: on 21 Dec this gate could not ask about 419 items on CI and exited 2, while the same
+    tree answered every one of them on a developer's box. A token is not a way to make the
+    gate pass - it is the difference between asking and being refused.
+    """
+    token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN") or ""
+    req = urllib.request.Request(GITHUB_RELEASES,
+                                 headers={"Authorization": "Bearer " + token} if token else {})
     try:
-        with urllib.request.urlopen(GITHUB_RELEASES, timeout=60) as fh:
+        with urllib.request.urlopen(req, timeout=60) as fh:
             data = json.load(fh)
     except Exception:
         return {}
