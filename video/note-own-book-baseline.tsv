@@ -1,0 +1,4 @@
+# Closing notes that do not yet carry their own book's register credit.
+# One row per spec. A finding listed here is printed and allowed; a finding
+# that is not listed fails the run, and a row whose finding has gone is reported.
+spec	book	reason

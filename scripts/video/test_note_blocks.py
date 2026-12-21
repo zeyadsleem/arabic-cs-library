@@ -57,6 +57,21 @@ class NoteAtoms(unittest.TestCase):
                          "a pair the note itself supplied was split across the credit and "
                          "the licence" % (opens, closes))
 
+
+    def test_a_latin_credit_block_resolves_left_to_right(self):
+        # The block's base direction decides where a trailing neutral clause lands. On an
+        # all-Latin credit an rtl base put "(editors)" in front of the book title; the words
+        # were right and the order was not. The block keeps its right alignment either way.
+        html = scenes.note_segments(
+            "Algorithms Unplugged \u2014 Berthold V\u00f6cking, Dorothea Wagner (editors)")
+        self.assertIn('dir="ltr"', html)
+
+    def test_an_arabic_credit_block_stays_right_to_left(self):
+        html = scenes.note_segments(
+            "Database Foundations \u2014 Steven Engels (\u0627\u0644\u0645\u0635\u062f\u0631 "
+            "\u0644\u0627 \u064a\u0630\u0643\u0631 \u062a\u0631\u062e\u064a\u0635\u064b\u0627)")
+        self.assertIn('dir="rtl"', html)
+
     def test_the_credit_still_ends_with_the_words_it_had(self):
         credit, _, _ = scenes.note_blocks(CRAFTING)
         self.assertTrue(credit.rstrip("\u00a0 ").endswith("MIT for the code)"),

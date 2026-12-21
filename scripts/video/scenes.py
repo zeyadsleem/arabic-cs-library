@@ -548,6 +548,19 @@ def _words(text):
     return " ".join(out)
 
 
+def _block_dir(text: str) -> str:
+    """rtl when the block carries Arabic, ltr when it does not.
+
+    The credit line is a block of its own inside an RTL card, and a block whose base direction
+    is rtl puts its logical end at its visual left. For an all-Latin credit that is wrong: the
+    algorithms-unplugged credit is authored "Algorithms Unplugged - Berthold Voecking ... Dorothea
+    Wagner (editors)" and drew with "(editors)" in front of the book title, which is a word moved
+    to the other end of the line rather than a word changed. The block keeps its right alignment
+    either way; only the direction it resolves neutrals against follows its own content.
+    """
+    return "rtl" if re.search(r"[\u0621-\u064A]", text or "") else "ltr"
+
+
 def note_segments(text: str) -> str:
     """The note as two blocks: the credit, a drawn divider, then the licence.
 
@@ -559,15 +572,16 @@ def note_segments(text: str) -> str:
     credit, licence, uri = note_blocks(text)
     out = []
     if credit:
-        out.append('<div dir="rtl" style="width:1500px;margin-inline-start:auto;text-align:right">%s</div>'
-                   % _words(credit))
+        out.append('<div dir="%s" style="width:1500px;margin-inline-start:auto;text-align:right">%s</div>'
+                   % (_block_dir(credit), _words(credit)))
     if licence or uri:
         glue = _words(licence) if licence else ""
         atom = ('<span data-note-atom="licence" '
                 'style="white-space:nowrap;direction:ltr;unicode-bidi:isolate">%s</span>'
                 % esc_isolated(uri)) if uri else ""
-        out.append('<div dir="rtl" style="width:1500px;margin-inline-start:auto;text-align:right;'
-                   'margin-top:6px">%s%s</div>' % (glue + (" " if glue and atom else ""), atom))
+        out.append('<div dir="%s" style="width:1500px;margin-inline-start:auto;text-align:right;'
+                   'margin-top:6px">%s%s</div>'
+                   % (_block_dir(licence or uri), glue + (" " if glue and atom else ""), atom))
     return "".join(out)
 
 

@@ -140,11 +140,38 @@ HEAD = HEAD_TMPL.format(left=DEFAULT_HEAD_LEFT, right=DEFAULT_HEAD_RIGHT)
 
 
 
+# A card makes no chapter claim (main, 21 Dec 2026). The byline rule took the ordinal out of the
+# byline; this takes it out of the running head, at the source, so every card built from now on
+# comes out without one. The head keeps everything else it carries: a claim followed by a title
+# keeps the title, and a head that was nothing but a claim empties and leaves the book name on
+# the other side of the band rather than taking the header with it.
+CHAPTER_CLAIM = re.compile(r"^(?:Chapter|Lecture|Part|Section|\u0627\u0644\u0641\u0635\u0644|\u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629|\u0627\u0644\u0642\u0633\u0645|\u0627\u0644\u062c\u0632\u0621)(?![\u0621-\u064A])")
+ARABIC_CLAIM_PAREN = re.compile(r"\s*\(\s*(?:\u0627\u0644\u0641\u0635\u0644|\u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629|\u0627\u0644\u0642\u0633\u0645|\u0627\u0644\u062c\u0632\u0621)\s+[^)]*\)\s*")
+
+
+def without_chapter_number(text):
+    """The same head with its chapter claim removed, and nothing else changed."""
+    t = (text or "").strip()
+    if not t:
+        return t
+    if "\u00b7" in t:
+        first, rest = t.split("\u00b7", 1)
+        if CHAPTER_CLAIM.match(first.strip()) and rest.strip():
+            return rest.strip()
+    stripped = ARABIC_CLAIM_PAREN.sub(" ", t).strip()
+    if stripped != t:
+        t = stripped
+    m = re.match(r"^(?:Chapter|Lecture|Part|Section)\s+[^\s:\u00b7\u2014-]+[:\u00b7\u2014-]?\s*(.*)$", t)
+    if m:
+        t = m.group(1).strip()
+    return t
+
+
 def _require_latin(value, field):
     """A running head with no Latin in it is the bug seen on 1.3: the Arabic-only
     head ships silently because the Arabic renders fine."""
     import re
-    if not re.search(r"[A-Za-z]", value or ""):
+    if value and not re.search(r"[A-Za-z]", value):
         raise ValueError(f"{field} has no English: {value!r}. Heads are "
                          f"'English (عربي)'; an Arabic-only head is not allowed.")
     return value
@@ -248,6 +275,8 @@ def page(body, state, extra="", head_right=DEFAULT_HEAD_RIGHT,
          head_left=DEFAULT_HEAD_LEFT, fonts_href=None):
     """The 1920x1080 stage. state "A" hides .late, state "B" shows it."""
     hide = ".late{visibility:hidden}" if state == "A" else ""
+    head_left = without_chapter_number(head_left)
+    head_right = without_chapter_number(head_right)
     _require_latin(head_left, "head_left")
     _require_latin(head_right, "head_right")
     # Each head field is Latin-first ("English (عربي)"), and in the page's RTL
