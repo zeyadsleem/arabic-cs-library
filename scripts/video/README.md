@@ -167,6 +167,10 @@ a 12-core box, so its numbers are not this box's):
 | a 4:38 ten-scene video, picture only: cards, ten segments, mux, all seven gates | 6m07s in total, about 1.3x the video's length: 40s of cards, 290s of x264, 37s of mux and gates |
 | the same lesson with sound: 5m05.3 of video, 48 caption cues, 16.0 MB | 9m08s end to end, about 1.8x the video's length, all seven gates passing |
 
+Both rows were measured with seven gates, before `complete` was added on 21 Dec; the
+build runs eight now, and the eighth reads the finished film for its last scene and its
+length, so it costs a duration probe rather than a pass over the frames.
+
 Encode is the cost, not the cards: x264 at 1080p30 runs slower than realtime on
 one core, so budget roughly twice the video's length per video on a box like
 this one, and the number falls with cores.
@@ -231,9 +235,12 @@ The chain in CI runs the **spec-level** gates: the checks under `scripts/` and
 `scripts/video/check_*.py` that read a spec, a page or a map row. It does not build films.
 
 The **film-level** gates in the table below - render, media, audio, voice, cuts, poster,
-captions - live in `build.py` and run only when a film is built. **A green chain says nothing
-about the films.** It says the pages and the specs are consistent; it does not say any film was
-rendered, narrated, muxed or listened to.
+captions, complete - live in `build.py` and run only when a film is built. **A green chain does
+not say a film was rendered, narrated, muxed or listened to.** What it does say about a film is
+narrow and worth knowing exactly: a row whose poster changed is judged against that film's own
+frames (`check_posters`, `check_poster_settled` and `check_poster_from_film`, each `--changed`),
+and every path the map names is a file the repo ships (`check_media_present`). The rest of it is
+about the pages and the specs.
 
 That is not a footnote. Eleven defects were found in the pipeline on 20-21 Dec and not one of them
 was found by the chain: every one came from a person reading a frame, a builder measuring a clip,
@@ -252,6 +259,16 @@ it does. A line that is absent is indistinguishable from a pass, so the line is 
 | cuts | black frames that are not the intended dips, a scene whose first frame does not match its card (SSIM 0.90) |
 | poster | a missing or flat poster frame, a poster sampled before its scene's reveal |
 | captions | cues out of order, past the end, too long, or too fast to read |
+| complete | a film that ends on a content card with its closing card missing, and a film shorter than the sum of its own scenes - both pass every other gate, because the frames it does have are right |
+
+Two checks here run by hand and by no chain: `check_cue_silence.py`, which fails a caption
+cue that sits entirely over silence, and `codewidth.py --changed=HEAD^`, which measures code width
+against the previous commit. npm script `check:library:films` names both, and no chain calls it, so
+a push runs neither. `video/gate-reachability.tsv` is where that is visible: it derives, for every
+script that presents itself as a check or a gate, which of the three push chains reaches it, and 23
+of the 104 at this tip have no chain at all. A gate with no chain is not a weaker gate, it is a
+promise with nothing behind it - so a row that matters to a push belongs in a chain, and until it
+is, it is run by hand and named here.
 
 A scene runs for its clip plus the lead and the tail. The spec's `duration` is a
 staging estimate for a rehearsal and the timeline never reads it, so a card whose
