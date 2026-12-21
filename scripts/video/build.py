@@ -637,20 +637,34 @@ def declared_total(spec):
     return round(sum(float(scene.get("duration") or 0) for scene in spec.get("scenes", [])), 3)
 
 
-def guard_delivered_duration(video_path, spec, tolerance=DELIVERED_TOLERANCE):
-    """Measure a delivered clip against its spec before anything replaces it.
+def guard_rebuild_over_delivered(video_path, spec, tolerance=DELIVERED_TOLERANCE):
+    """A resume guard: it fires only when a delivered film already sits at the output path.
 
-    A delivered file is what serves, so a stage that finds one has two honest
-    moves: proceed with it when it already runs to the spec's declared total,
-    or stop and name both numbers when it does not. What it must never do is
-    quietly cut a replacement from the spec, because the spec is the half in
-    doubt: main's mathematics specs said no closing scene while every served
-    clip carried one, and a rebuild from that spec produced a cardless clip
-    that passes every gate, a check comparing a file to its spec being blind
-    to a scene neither of them has.
+    This is NOT a delivery check and it has never run on a delivered film. `build.py`
+    writes to `<out>/<stem>.mp4`, so on a fresh build the file is absent, the function
+    returns None at the first line, and nothing is compared. It fires in exactly one
+    situation: a build whose output directory already holds the film from an earlier
+    run, which is the resume case, where replacing the file from a spec that disagrees
+    with it would silently swap what serves.
 
-    Returns the measured duration when the file matches, or None when there is
-    no delivered file to compare. Raises SystemExit on a mismatch.
+    The name it carried before, `guard_delivered_duration`, said the opposite: that
+    every delivered film is measured against its spec. It is not, and the difference
+    matters because the spec's scene sum is not a record of delivered length anywhere
+    in the library - measured 21 Dec over 720 map rows matched to a spec, 382 disagree
+    by more than 2s and 560 by more than the 0.5s tolerance, from -135s to +196s. A
+    guard with that name reads as coverage of a question nothing here answers; the
+    answer to "does this film match its spec" is the metadata stamp, not this.
+
+    A delivered file is what serves, so a resume that finds one has two honest moves:
+    proceed with it when it already runs to the spec's declared total, or stop and name
+    both numbers when it does not. What it must never do is quietly cut a replacement
+    from the spec, because the spec is the half in doubt: main's mathematics specs said
+    no closing scene while every served clip carried one, and a rebuild from that spec
+    produced a cardless clip that passes every gate, a check comparing a file to its
+    spec being blind to a scene neither of them has.
+
+    Returns the measured duration when the file matches, or None when there is no
+    delivered file to compare. Raises SystemExit on a mismatch.
     """
     if not os.path.exists(video_path):
         return None
@@ -1164,7 +1178,7 @@ def main(argv=None):
     # Before any card, segment or mux is touched: a delivered clip that already
     # runs to the spec's declared total is what serves, and one that does not is
     # a disagreement to settle, not a rebuild to run.
-    delivered = guard_delivered_duration(video_path, spec)
+    delivered = guard_rebuild_over_delivered(video_path, spec)
     if delivered is not None:
         print(f"delivered: {os.path.basename(video_path)} measures {delivered:.3f}s, "
               f"the spec declares {declared_total(spec):.3f}s", flush=True)

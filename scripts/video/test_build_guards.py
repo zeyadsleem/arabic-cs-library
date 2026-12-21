@@ -177,17 +177,17 @@ class DeliveredDurationAgainstItsSpec(unittest.TestCase):
                 "scenes": [{"id": "p%d" % i, "duration": d} for i, d in enumerate(durations)]}
 
     def test_a_delivered_clip_that_matches_is_returned(self):
-        measured = build.guard_delivered_duration(self.video, self.spec(1.0, 1.0))
+        measured = build.guard_rebuild_over_delivered(self.video, self.spec(1.0, 1.0))
         self.assertIsNotNone(measured)
         self.assertAlmostEqual(measured, 2.0, delta=0.2)
 
     def test_half_a_second_either_way_is_still_a_match(self):
-        build.guard_delivered_duration(self.video, self.spec(1.0, 1.4))
-        build.guard_delivered_duration(self.video, self.spec(1.0, 0.6))
+        build.guard_rebuild_over_delivered(self.video, self.spec(1.0, 1.4))
+        build.guard_rebuild_over_delivered(self.video, self.spec(1.0, 0.6))
 
     def test_a_mismatch_refuses_and_names_the_file_and_both_numbers(self):
         with self.assertRaises(SystemExit) as caught:
-            build.guard_delivered_duration(self.video, self.spec(1.0, 2.0))
+            build.guard_rebuild_over_delivered(self.video, self.spec(1.0, 2.0))
         message = str(caught.exception)
         self.assertIn(self.video, message)
         self.assertIn("spec declares: 3.000s", message)
@@ -196,7 +196,7 @@ class DeliveredDurationAgainstItsSpec(unittest.TestCase):
 
     def test_no_delivered_file_has_nothing_to_compare(self):
         missing = os.path.join(self.tmp, "not-built.mp4")
-        self.assertIsNone(build.guard_delivered_duration(missing, self.spec(1.0, 1.0)))
+        self.assertIsNone(build.guard_rebuild_over_delivered(missing, self.spec(1.0, 1.0)))
 
 
 class RetimePassesInOneRun(unittest.TestCase):
