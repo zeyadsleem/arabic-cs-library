@@ -17,12 +17,16 @@ class OneInternalPause(unittest.TestCase):
         return captions.build_cues([(0.0, 9.0, self.TEXT)], pauses)
 
     def test_every_sentence_gets_its_own_time(self):
+        # Two cues, not three: a boundary now needs a measured pause, and this
+        # paragraph has one. Both boundaries used to snap onto it; the rule that
+        # replaced the snap is stricter, not looser - the second sentence keeps
+        # its speech because the track is not broken where the voice does not
+        # stop. What the old assertion protected, no cue starved by a shared
+        # boundary, is asserted below on the cue that remains.
         cues = self.cues([(3.0, 3.4)])
-        self.assertEqual(len(cues), 3)
+        self.assertEqual(len(cues), 2)
         for start, end, _ in cues:
             self.assertGreaterEqual(end - start, 1.1 - 1e-6)
-        # Both boundaries used to snap onto the one pause, and the sentence
-        # between them was left with the 1.1s floor instead of its own speech.
         self.assertGreater(cues[1][1] - cues[1][0], 2.0)
 
 
@@ -369,3 +373,42 @@ class ShortClips(unittest.TestCase):
         # a truncated clip and its track agree perfectly; only text-against-audio sees it
         scenes = self.scenes([10.6, 10.7, 10.5, 6.7])
         self.assertEqual(len(captions.short_clip_problems(scenes)), 1)
+
+
+class ASentenceThatEndsOnNoPause(unittest.TestCase):
+    """A full stop in the text is not a beat in the voice.
+
+    classes-and-instances, cue 126.39-128.69: 52 characters in a 2.30s window, 22.6
+    chars/sec against the film's own 9.0, with the next cue starting the instant this
+    one ended. The sentence is a lesson about a period character, and the splitter
+    read that character as a sentence boundary. It sat under the 24 cps cap, which is
+    why the cap never caught it.
+
+    A boundary belongs where the voice stops. A sentence that ends on no measured
+    pause is not a place to break the track, so it takes the next one.
+    """
+
+    TEXT = ("تعبير على اليسار يُقيَّم فينتج نسخة، ثم نقطة ثم اسم. "
+            "ثم نمضي إلى السطر التالي لنرى كيف يعمل هذا في المثال.")
+    SPAN = 9.0
+    PAUSES = [(8.4, 9.0)]
+
+    def setUp(self):
+        self.cues = captions.build_cues([(0.0, self.SPAN, self.TEXT)], self.PAUSES)
+
+    def tearDown(self):
+        # build_cues leaves the module's boundary notes behind for the next reader;
+        # a test that builds a track must not hand its notes to the next test.
+        captions.EXTENSION_NOTES.clear()
+
+    def test_the_sentence_with_no_pause_after_it_does_not_become_its_own_cue(self):
+        self.assertEqual(len(self.cues), 1,
+                         f"the track broke on a boundary that sits on no pause: {self.cues}")
+
+    def test_no_cue_runs_faster_than_the_films_own_speech_rate_allows(self):
+        film_cps = len(self.TEXT) / self.SPAN
+        for i, (start, end, text) in enumerate(self.cues, start=1):
+            cps = len(text) / max(end - start, 0.001)
+            self.assertLessEqual(
+                cps, film_cps * 2.0,
+                f"cue {i} runs {cps:.1f} chars/sec against the film's {film_cps:.1f}: {text!r}")
