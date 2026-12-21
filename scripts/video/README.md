@@ -203,6 +203,24 @@ does. The spec's `version` is still recorded in `qc.json` as "which build is thi
 
 `qc.json` records every gate. A failing gate exits non-zero.
 
+### Which gates run in CI, and which do not
+
+The chain in CI runs the **spec-level** gates: the checks under `scripts/` and
+`scripts/video/check_*.py` that read a spec, a page or a map row. It does not build films.
+
+The **film-level** gates in the table below - render, media, audio, voice, cuts, poster,
+captions - live in `build.py` and run only when a film is built. **A green chain says nothing
+about the films.** It says the pages and the specs are consistent; it does not say any film was
+rendered, narrated, muxed or listened to.
+
+That is not a footnote. Eleven defects were found in the pipeline on 20-21 Dec and not one of them
+was found by the chain: every one came from a person reading a frame, a builder measuring a clip,
+or a check run by hand. Read a green chain as coverage of the tree, never of the films.
+
+`scripts/video/film_gate_status.py` prints one line on every chain run saying which of the two it
+is: `film gates: not run in CI (...)` when the tree holds no films, or the real voice verdicts when
+it does. A line that is absent is indistinguishable from a pass, so the line is always printed.
+
 | gate | catches |
 |---|---|
 | render | a font that did not load (silent fallback), text that leaves its box, a code line wider than its box (it clips sideways while the bottom edge looks fine), a painted background that leaves the frame, a block taller than its own box, painted content within 24 px of the bottom edge of the card, an HTML entity printed as text, box-drawing characters in a code card, an Arabic letter glued to a Latin token, a backtick in an item, a `?` in a bilingual head, a running head that wraps to a second line, a spec with no `provenance.page` |
