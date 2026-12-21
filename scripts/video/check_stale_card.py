@@ -58,13 +58,26 @@ def report(path):
     return closing_card.stale_window(path)
 
 
-def selftest():
-    bad = 0
+def selftest(exists=os.path.exists, judge=report):
+    """Every calibration case has to RUN to count, and a skip is not a pass.
+
+    The first version scored `len(CALIBRATION) - bad`, so a case whose film was not on
+    the box counted as a pass. On a box holding none of the nine films it printed
+    "9 of 9 cases behaved as expected" and exited 0 having compared nothing, and this is
+    the tool a builder's "no stale card" verdict comes from: a green that means nine
+    skips is worse than no gate at all.
+
+    So the count is of cases that ran. No case able to run is a failure, whatever the
+    reason, because a selftest that compared nothing has not tested anything.
+    """
+    ran = skipped = bad = 0
     for path, (lo, hi), what in CALIBRATION:
-        if not os.path.exists(path):
+        if not exists(path):
             print("SKIP  %s: %s is not here" % (what, path))
+            skipped += 1
             continue
-        seconds, note, start = report(path)
+        ran += 1
+        seconds, note, start = judge(path)
         if seconds is None:
             print("FAIL  %s: could not judge - %s" % (what, note))
             bad += 1
@@ -74,7 +87,11 @@ def selftest():
               % ("pass" if ok else "FAIL", what, seconds, note, start))
         if not ok:
             bad += 1
-    print("\n%d of %d cases behaved as expected" % (len(CALIBRATION) - bad, len(CALIBRATION)))
+    print("\n%d of %d case(s) ran, %d skipped, %d failed"
+          % (ran, len(CALIBRATION), skipped, bad))
+    if ran == 0:
+        print("VERDICT: selftest FAILED - no case could run, so nothing was compared")
+        return 1
     print("VERDICT: %s" % ("selftest passed" if not bad else "selftest FAILED"))
     return 1 if bad else 0
 
