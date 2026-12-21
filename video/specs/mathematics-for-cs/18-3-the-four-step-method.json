@@ -1,118 +1,118 @@
 {
- "id": "mathematics-for-cs/18-3-the-four-step-method",
- "book": "mathematics-for-cs",
- "title": "The Four-Step Method for Conditional Probability (طريقة الخطوات الأربع للاحتمال الشرطي)",
- "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
- "head_right": "Chapter 18 · Conditional Probability (الفصل الثامن عشر: الاحتمال الشرطي)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 5.613
- },
- "scenes": [
-  {
-   "template": "section",
-   "id": "mcs-18-3-the-four-step-method-p01",
-   "kicker": "دورة من ثلاث",
-   "kicker_en": "A best-of-three",
-   "title": "النتيجة تعتمد على السابقة",
-   "title_en": "The odds follow the last match",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "فوز أول باحتمال النصف",
-    "وبعد الفوز ثلثان وبعد الخسارة ثلث",
-    "والسؤال بشرط الفوز الأول"
-   ],
-   "reveal_at": "auto",
-   "duration": 25.291,
-   "narration": "دورة من ثلاث مباريات يفوز فيها من يسبق إلى مباراتين. الفريق المحلي يفوز بالأولى باحتمال النصف، وبعد الفوز يصير احتمال فوزه في التالية ثلثين، وبعد الخسارة ثلثًا. والسؤال عن احتمال فوزه بالدورة بشرط فوزه بالمباراة الأولى."
+  "id": "mathematics-for-cs/18-3-the-four-step-method",
+  "book": "mathematics-for-cs",
+  "title": "The Four-Step Method for Conditional Probability (طريقة الخطوات الأربع للاحتمال الشرطي)",
+  "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+  "head_right": "Chapter 18 · Conditional Probability (الفصل الثامن عشر: الاحتمال الشرطي)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "mcs-18-3-the-four-step-method-p02",
-   "kicker": "الشجرة",
-   "kicker_en": "The tree",
-   "title": "ستة مخارج",
-   "title_en": "Six outcomes",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "كل مباراة فرعان",
-    "والاحتمالات على الأضلاع شرطية",
-    "والضرب على المسار يعطي المخرج"
-   ],
-   "reveal_at": "auto",
-   "duration": 22.403,
-   "narration": "نرسم الشجرة كما في المسائل العادية: لكل مباراة فرعان، فوز وخسارة. وفضاء العيّنة ستة مخارج. ثم نضع على كل ضلع احتمال الفوز أو الخسارة بشرط الوصول إلى الرأس الأب، فاحتمال المخرج حاصل ضرب الأضلاع على مساره."
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 5.613
   },
-  {
-   "template": "section",
-   "id": "mcs-18-3-the-four-step-method-p03",
-   "kicker": "الحساب الشرطي",
-   "kicker_en": "The conditional count",
-   "title": "اقسم على الشرط",
-   "title_en": "Divide by the condition",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "اجمع مخارج الفوز بالدورة",
-    "واقسم على مخارج الفوز بالأولى",
-    "فتحصل على الجواب الشرطي"
-   ],
-   "reveal_at": "auto",
-   "duration": 23.436,
-   "narration": "نحدّد حادثة الفوز بالدورة وحادثة الفوز بالمباراة الأولى، ثم نجمع احتمالات مخارج كل منهما. والاحتمال الشرطي هو احتمال تقاطعهما مقسومًا على احتمال الشرط. فالطريقة نفسها تعمل، لكن القسمة في الخطوة الأخيرة هي الجديدة."
+  "scenes": [
+    {
+      "template": "section",
+      "id": "mcs-18-3-the-four-step-method-p01",
+      "kicker": "دورة من ثلاث",
+      "kicker_en": "A best-of-three",
+      "title": "النتيجة تعتمد على السابقة",
+      "title_en": "The odds follow the last match",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "فوز أول باحتمال النصف",
+        "وبعد الفوز ثلثان وبعد الخسارة ثلث",
+        "والسؤال بشرط الفوز الأول"
+      ],
+      "reveal_at": "auto",
+      "duration": 25.291,
+      "narration": "دورة من ثلاث مباريات يفوز فيها من يسبق إلى مباراتين. الفريق المحلي يفوز بالأولى باحتمال النصف، وبعد الفوز يصير احتمال فوزه في التالية ثلثين، وبعد الخسارة ثلثًا. والسؤال عن احتمال فوزه بالدورة بشرط فوزه بالمباراة الأولى."
+    },
+    {
+      "template": "section",
+      "id": "mcs-18-3-the-four-step-method-p02",
+      "kicker": "الشجرة",
+      "kicker_en": "The tree",
+      "title": "ستة مخارج",
+      "title_en": "Six outcomes",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "كل مباراة فرعان",
+        "والاحتمالات على الأضلاع شرطية",
+        "والضرب على المسار يعطي المخرج"
+      ],
+      "reveal_at": "auto",
+      "duration": 22.403,
+      "narration": "نرسم الشجرة كما في المسائل العادية: لكل مباراة فرعان، فوز وخسارة. وفضاء العيّنة ستة مخارج. ثم نضع على كل ضلع احتمال الفوز أو الخسارة بشرط الوصول إلى الرأس الأب، فاحتمال المخرج حاصل ضرب الأضلاع على مساره."
+    },
+    {
+      "template": "section",
+      "id": "mcs-18-3-the-four-step-method-p03",
+      "kicker": "الحساب الشرطي",
+      "kicker_en": "The conditional count",
+      "title": "اقسم على الشرط",
+      "title_en": "Divide by the condition",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "اجمع مخارج الفوز بالدورة",
+        "واقسم على مخارج الفوز بالأولى",
+        "فتحصل على الجواب الشرطي"
+      ],
+      "reveal_at": "auto",
+      "duration": 23.436,
+      "narration": "نحدّد حادثة الفوز بالدورة وحادثة الفوز بالمباراة الأولى، ثم نجمع احتمالات مخارج كل منهما. والاحتمال الشرطي هو احتمال تقاطعهما مقسومًا على احتمال الشرط. فالطريقة نفسها تعمل، لكن القسمة في الخطوة الأخيرة هي الجديدة."
+    },
+    {
+      "template": "takeaway",
+      "id": "mcs-18-3-the-four-step-method-p04",
+      "eyebrow": "خلاصة القسم",
+      "eyebrow_en": "What stays with you",
+      "title": "نفس الطريقة",
+      "title_en": "The same method",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "الشجرة كما هي",
+        "والاحتمالات على الأضلاع شرطية",
+        "والخطوة الأخيرة قسمة"
+      ],
+      "reveal_at": "auto",
+      "duration": 19.961,
+      "narration": "الخلاصة: أسئلة الاحتمال الشرطي تُحلّ بالخطوات الأربع نفسها، لكن الأضلاع تحمل احتمالات شرطية والخطوة الأخيرة قسمة على احتمال الشرط. فالشجرة لا تتغيّر، وفهم معنى الأضلاع هو كل الفرق."
+    },
+    {
+      "template": "closing",
+      "id": "mcs-18-3-the-four-step-method-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "لماذا تعمل مخططات الشجرة",
+      "title_en": "Why Tree Diagrams Work",
+      "title_px": 78,
+      "byline": "القسم ١٨٫٤ · لماذا تعمل مخططات الشجرة",
+      "url": "/book/mathematics-for-cs/ch18-conditional-probability/sec-why-tree-diagrams-work/",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 3.0)",
+      "narration": "في الصفحة التالية لماذا تعمل مخططات الشجرة.",
+      "reveal_at": "auto",
+      "duration": 8.155
+    }
+  ],
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch18-conditional-probability--sec-the-four-step-method.md",
+    "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
   },
-  {
-   "template": "takeaway",
-   "id": "mcs-18-3-the-four-step-method-p04",
-   "eyebrow": "خلاصة القسم",
-   "eyebrow_en": "What stays with you",
-   "title": "نفس الطريقة",
-   "title_en": "The same method",
-   "title_px": 92,
-   "item_px": 38,
-   "item_pad": 20,
-   "items": [
-    "الشجرة كما هي",
-    "والاحتمالات على الأضلاع شرطية",
-    "والخطوة الأخيرة قسمة"
-   ],
-   "reveal_at": "auto",
-   "duration": 19.961,
-   "narration": "الخلاصة: أسئلة الاحتمال الشرطي تُحلّ بالخطوات الأربع نفسها، لكن الأضلاع تحمل احتمالات شرطية والخطوة الأخيرة قسمة على احتمال الشرط. فالشجرة لا تتغيّر، وفهم معنى الأضلاع هو كل الفرق."
-  },
-  {
-   "template": "closing",
-   "id": "mcs-18-3-the-four-step-method-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "لماذا تعمل مخططات الشجرة",
-   "title_en": "Why Tree Diagrams Work",
-   "title_px": 78,
-   "byline": "القسم ١٨٫٤ · لماذا تعمل مخططات الشجرة",
-   "url": "/book/mathematics-for-cs/ch18-conditional-probability/sec-why-tree-diagrams-work/",
-   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
-   "narration": "في الصفحة التالية لماذا تعمل مخططات الشجرة.",
-   "reveal_at": "auto",
-   "duration": 8.155
-  }
- ],
- "provenance": {
-  "page": "content/mathematics-for-cs/ch18-conditional-probability--sec-the-four-step-method.md",
-  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

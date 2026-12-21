@@ -1,183 +1,183 @@
 {
- "id": "discrete-math/ch_sequences--secseqintro",
- "book": "discrete-math",
- "title": "Describing Sequences (وصف المتتاليات)",
- "head_left": "Discrete Mathematics (الرياضيات المتقطعة)",
- "head_right": "Section 4.1 · Describing Sequences (القسم 4.1 · وصف المتتاليات)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 4.757
- },
- "provenance": {
-  "page": "content/discrete-math/ch_sequences--secseqintro.md",
-  "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "title",
-   "id": "discrete-math-ch_sequences--secseqintro-p01",
-   "eyebrow": "Discrete Mathematics: An Open Introduction",
-   "eyebrow_en": "",
-   "title": "وصف المتتاليات",
-   "title_en": "Describing Sequences",
-   "title_px": 104,
-   "byline": "الفصل الرابع · القسم 4.1 · أوسكار ليفن",
-   "lede": "الترميز، والفرق بين الصيغة المغلقة والتعريف التكراري، واستخراج تعريف تكراري من وصف لفظي.",
-   "stats": [
+  "id": "discrete-math/ch_sequences--secseqintro",
+  "book": "discrete-math",
+  "title": "Describing Sequences (وصف المتتاليات)",
+  "head_left": "Discrete Mathematics (الرياضيات المتقطعة)",
+  "head_right": "Section 4.1 · Describing Sequences (القسم 4.1 · وصف المتتاليات)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 4.757
+  },
+  "provenance": {
+    "page": "content/discrete-math/ch_sequences--secseqintro.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
     {
-     "value": "3",
-     "label": "أهداف"
+      "template": "title",
+      "id": "discrete-math-ch_sequences--secseqintro-p01",
+      "eyebrow": "Discrete Mathematics: An Open Introduction",
+      "eyebrow_en": "",
+      "title": "وصف المتتاليات",
+      "title_en": "Describing Sequences",
+      "title_px": 104,
+      "byline": "الفصل الرابع · القسم 4.1 · أوسكار ليفن",
+      "lede": "الترميز، والفرق بين الصيغة المغلقة والتعريف التكراري، واستخراج تعريف تكراري من وصف لفظي.",
+      "stats": [
+        {
+          "value": "3",
+          "label": "أهداف"
+        },
+        {
+          "value": "4.1",
+          "label": "القسم"
+        },
+        {
+          "value": "3",
+          "label": "أعمدة"
+        }
+      ],
+      "reveal_at": "auto",
+      "duration": 25.4,
+      "narration": "القسم الأول من فصل المتتاليات: وصف المتتاليات. يبدأ بأبراج هانوي، ثم يعرض الترميز، والفرق بين الصيغة المغلقة والتعريف التكراري، وكيف تُستخرج قاعدة تكرارية من وصف لفظي بسؤال: كيف تكبر الحالة الكبيرة من الصغيرة؟"
     },
     {
-     "value": "4.1",
-     "label": "القسم"
+      "template": "section",
+      "id": "discrete-math-ch_sequences--secseqintro-p02",
+      "kicker": "المسألة",
+      "title": "أبراج هانوي",
+      "title_en": "Towers of Hanoi",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "ثلاثة أعمدة وأقراص",
+        "ونقل قرص واحد في المرة",
+        "فكم نقلة"
+      ],
+      "narration": "مسألة الاستكشاف هي حكاية أبراج هانوي: دير فيه ثلاثة أعمدة وأقراص، والمطلوب نقل الأقراص بشرط ألّا يوضع قرص أكبر على أصغر. فالسؤال كم نقلة. والجواب لا يُحسب بحدّ مباشر بل بعلاقة بين الحالة الصغيرة والكبيرة. وهذا هو التعريف التكراري.",
+      "reveal_at": "auto",
+      "duration": 30.0,
+      "kicker_en": "The problem"
     },
     {
-     "value": "3",
-     "label": "أعمدة"
+      "template": "section",
+      "id": "discrete-math-ch_sequences--secseqintro-p03",
+      "kicker": "الترميز",
+      "title": "الترميز",
+      "title_en": "Notation",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الحدّ العام يُكتب بفهرس",
+        "والمتتالية قائمة مرتّبة",
+        "والمجموع يُكتب مختصرًا"
+      ],
+      "narration": "الهدف الأول أن تستعمل الترميز المناسب لتمثيل متتالية: الحدّ العام بفهرسه، والمتتالية كقائمة مرتّبة، والمجموع بصيغة مختصرة. فالترميز هنا ليس تجميلًا: الخطأ في الفهرس يفسد البرهان كله. ومن أتقن الترميز قرأ الصيغ بلا التباس.",
+      "reveal_at": "auto",
+      "duration": 26.2,
+      "kicker_en": "Notation"
+    },
+    {
+      "template": "section",
+      "id": "discrete-math-ch_sequences--secseqintro-p04",
+      "kicker": "المغلقة",
+      "title": "الصيغة المغلقة",
+      "title_en": "Closed formula",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "تعطي الحدّ من فهرسه",
+        "بلا حاجة إلى سابق",
+        "فتُحسب مباشرة"
+      ],
+      "narration": "الصيغة المغلقة تعطي الحدّ من فهرسه مباشرة، بلا حاجة إلى حساب ما قبله. فميزتها أنك تستطيع أن تحسب الحدّ الألف دون أن تحسب ما قبله. وعيبها أنها قد تكون صعبة الاستخراج. فالمغلقة والقائمة التكرارية أداتان لا بديلان، وكلٌّ تصلح لسؤال.",
+      "reveal_at": "auto",
+      "duration": 30.8,
+      "kicker_en": "Closed form"
+    },
+    {
+      "template": "section",
+      "id": "discrete-math-ch_sequences--secseqintro-p05",
+      "kicker": "التكراري",
+      "title": "التعريف التكراري",
+      "title_en": "Recursive definition",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "يعطي الحدّ من سابقيه",
+        "ويحتاج شرطًا ابتدائيًّا",
+        "فيُحسب بالتتابع"
+      ],
+      "narration": "التعريف التكراري يعطي الحدّ بدلالة ما قبله، ويحتاج شرطًا ابتدائيًّا يبدأ منه. فميزته أنه يترجم الوصف اللفظي مباشرة، وعيبه أنه يجبرك على الحساب بالتتابع. والهدف الثاني أن تشرح الفرق بينه وبين الصيغة المغلقة. فمن خلط بينهما لم يعرف أيّ سؤال يجيب عنه.",
+      "reveal_at": "auto",
+      "duration": 32.0,
+      "kicker_en": "Recursive"
+    },
+    {
+      "template": "section",
+      "id": "discrete-math-ch_sequences--secseqintro-p06",
+      "kicker": "الاستخراج",
+      "title": "من الوصف إلى التعريف",
+      "title_en": "From words to a definition",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "اقرأ الحالة الصغيرة",
+        "ثم اسأل: كيف تكبر؟",
+        "فالزيادة هي القاعدة"
+      ],
+      "narration": "الهدف الثالث أن تجد تعريفًا تكراريًّا لمتتالية انطلاقًا من وصفها. والطريقة: اقرأ الحالة الصغيرة، ثم اسأل كيف تكبر الحالة الكبيرة من الصغيرة. ففي هانوي: لنقل الأقراص كلها تنقل ما عدا الأخير، ثم تنقل الأخير، ثم تعيد الباقي. فالقاعدة وُلدت من الوصف.",
+      "reveal_at": "auto",
+      "duration": 31.5,
+      "kicker_en": "Extraction"
+    },
+    {
+      "template": "takeaway",
+      "id": "discrete-math-ch_sequences--secseqintro-p07",
+      "eyebrow": "خلاصة القسم",
+      "eyebrow_en": "What stays with you",
+      "title": "مغلقة أو تكرارية",
+      "title_en": "Closed or recursive",
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "المغلقة تحسب مباشرة",
+        "والتكرارية تترجم الوصف",
+        "والشرط الابتدائي لا يُنسى"
+      ],
+      "narration": "الخلاصة: المتتالية تُوصف بصيغة مغلقة تحسب الحدّ مباشرة، أو بتعريف تكراري يبني الحدّ من سابقه بشرط ابتدائي. والوصف اللفظي يُترجم إلى تعريف تكراري بسؤال: كيف تكبر الحالة؟ فالأداتان لسؤالين مختلفين.",
+      "reveal_at": "auto",
+      "duration": 23.1
+    },
+    {
+      "template": "closing",
+      "id": "discrete-math-ch_sequences--secseqintro-p08",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "معدل النمو",
+      "title_en": "Rate of Growth",
+      "title_px": 92,
+      "byline": "القسم التالي · معدل النمو",
+      "url": "/book/discrete-math/ch_sequences/secseq-growth/",
+      "note": "الرياضيات المتقطعة: مقدمة مفتوحة — Oscar Levin · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
+      "narration": "في القسم التالي معدل النمو.",
+      "reveal_at": "auto",
+      "duration": 18
     }
-   ],
-   "reveal_at": "auto",
-   "duration": 25.4,
-   "narration": "القسم الأول من فصل المتتاليات: وصف المتتاليات. يبدأ بأبراج هانوي، ثم يعرض الترميز، والفرق بين الصيغة المغلقة والتعريف التكراري، وكيف تُستخرج قاعدة تكرارية من وصف لفظي بسؤال: كيف تكبر الحالة الكبيرة من الصغيرة؟"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_sequences--secseqintro-p02",
-   "kicker": "المسألة",
-   "title": "أبراج هانوي",
-   "title_en": "Towers of Hanoi",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "ثلاثة أعمدة وأقراص",
-    "ونقل قرص واحد في المرة",
-    "فكم نقلة"
-   ],
-   "narration": "مسألة الاستكشاف هي حكاية أبراج هانوي: دير فيه ثلاثة أعمدة وأقراص، والمطلوب نقل الأقراص بشرط ألّا يوضع قرص أكبر على أصغر. فالسؤال كم نقلة. والجواب لا يُحسب بحدّ مباشر بل بعلاقة بين الحالة الصغيرة والكبيرة. وهذا هو التعريف التكراري.",
-   "reveal_at": "auto",
-   "duration": 30.0,
-   "kicker_en": "The problem"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_sequences--secseqintro-p03",
-   "kicker": "الترميز",
-   "title": "الترميز",
-   "title_en": "Notation",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "الحدّ العام يُكتب بفهرس",
-    "والمتتالية قائمة مرتّبة",
-    "والمجموع يُكتب مختصرًا"
-   ],
-   "narration": "الهدف الأول أن تستعمل الترميز المناسب لتمثيل متتالية: الحدّ العام بفهرسه، والمتتالية كقائمة مرتّبة، والمجموع بصيغة مختصرة. فالترميز هنا ليس تجميلًا: الخطأ في الفهرس يفسد البرهان كله. ومن أتقن الترميز قرأ الصيغ بلا التباس.",
-   "reveal_at": "auto",
-   "duration": 26.2,
-   "kicker_en": "Notation"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_sequences--secseqintro-p04",
-   "kicker": "المغلقة",
-   "title": "الصيغة المغلقة",
-   "title_en": "Closed formula",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "تعطي الحدّ من فهرسه",
-    "بلا حاجة إلى سابق",
-    "فتُحسب مباشرة"
-   ],
-   "narration": "الصيغة المغلقة تعطي الحدّ من فهرسه مباشرة، بلا حاجة إلى حساب ما قبله. فميزتها أنك تستطيع أن تحسب الحدّ الألف دون أن تحسب ما قبله. وعيبها أنها قد تكون صعبة الاستخراج. فالمغلقة والقائمة التكرارية أداتان لا بديلان، وكلٌّ تصلح لسؤال.",
-   "reveal_at": "auto",
-   "duration": 30.8,
-   "kicker_en": "Closed form"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_sequences--secseqintro-p05",
-   "kicker": "التكراري",
-   "title": "التعريف التكراري",
-   "title_en": "Recursive definition",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "يعطي الحدّ من سابقيه",
-    "ويحتاج شرطًا ابتدائيًّا",
-    "فيُحسب بالتتابع"
-   ],
-   "narration": "التعريف التكراري يعطي الحدّ بدلالة ما قبله، ويحتاج شرطًا ابتدائيًّا يبدأ منه. فميزته أنه يترجم الوصف اللفظي مباشرة، وعيبه أنه يجبرك على الحساب بالتتابع. والهدف الثاني أن تشرح الفرق بينه وبين الصيغة المغلقة. فمن خلط بينهما لم يعرف أيّ سؤال يجيب عنه.",
-   "reveal_at": "auto",
-   "duration": 32.0,
-   "kicker_en": "Recursive"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_sequences--secseqintro-p06",
-   "kicker": "الاستخراج",
-   "title": "من الوصف إلى التعريف",
-   "title_en": "From words to a definition",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "اقرأ الحالة الصغيرة",
-    "ثم اسأل: كيف تكبر؟",
-    "فالزيادة هي القاعدة"
-   ],
-   "narration": "الهدف الثالث أن تجد تعريفًا تكراريًّا لمتتالية انطلاقًا من وصفها. والطريقة: اقرأ الحالة الصغيرة، ثم اسأل كيف تكبر الحالة الكبيرة من الصغيرة. ففي هانوي: لنقل الأقراص كلها تنقل ما عدا الأخير، ثم تنقل الأخير، ثم تعيد الباقي. فالقاعدة وُلدت من الوصف.",
-   "reveal_at": "auto",
-   "duration": 31.5,
-   "kicker_en": "Extraction"
-  },
-  {
-   "template": "takeaway",
-   "id": "discrete-math-ch_sequences--secseqintro-p07",
-   "eyebrow": "خلاصة القسم",
-   "eyebrow_en": "What stays with you",
-   "title": "مغلقة أو تكرارية",
-   "title_en": "Closed or recursive",
-   "item_px": 38,
-   "item_pad": 20,
-   "items": [
-    "المغلقة تحسب مباشرة",
-    "والتكرارية تترجم الوصف",
-    "والشرط الابتدائي لا يُنسى"
-   ],
-   "narration": "الخلاصة: المتتالية تُوصف بصيغة مغلقة تحسب الحدّ مباشرة، أو بتعريف تكراري يبني الحدّ من سابقه بشرط ابتدائي. والوصف اللفظي يُترجم إلى تعريف تكراري بسؤال: كيف تكبر الحالة؟ فالأداتان لسؤالين مختلفين.",
-   "reveal_at": "auto",
-   "duration": 23.1
-  },
-  {
-   "template": "closing",
-   "id": "discrete-math-ch_sequences--secseqintro-p08",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "معدل النمو",
-   "title_en": "Rate of Growth",
-   "title_px": 92,
-   "byline": "القسم التالي · معدل النمو",
-   "url": "/book/discrete-math/ch_sequences/secseq-growth/",
-   "note": "الرياضيات المتقطعة: مقدمة مفتوحة — Oscar Levin (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "narration": "في القسم التالي معدل النمو.",
-   "reveal_at": "auto",
-   "duration": 18
-  }
- ]
+  ]
 }

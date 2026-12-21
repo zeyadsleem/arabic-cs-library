@@ -1,110 +1,110 @@
 {
- "id": "mathematics-for-cs/18-0-overview",
- "book": "mathematics-for-cs",
- "title": "Conditional Probability (الاحتمال الشرطي)",
- "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
- "head_right": "Chapter 18 · Conditional Probability (الفصل الثامن عشر: الاحتمال الشرطي)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.989
- },
- "scenes": [
-  {
-   "template": "title",
-   "id": "mcs-18-0-overview-p01",
-   "eyebrow": "Mathematics for Computer Science",
-   "eyebrow_en": "",
-   "title": "الاحتمال الشرطي",
-   "title_en": "Conditional Probability",
-   "title_px": 112,
-   "byline": "الفصل الثامن عشر · تسعة أقسام",
-   "lede": "حين نتعلّم شيئًا جديدًا تتغيّر تقديراتنا. الاحتمال الشرطي هو احتمال حادثة بشرط وقوع أخرى، وهو مصدر أشهر أخطاء التفكير الاحتمالي.",
-   "stats": [
+  "id": "mathematics-for-cs/18-0-overview",
+  "book": "mathematics-for-cs",
+  "title": "Conditional Probability (الاحتمال الشرطي)",
+  "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+  "head_right": "Chapter 18 · Conditional Probability (الفصل الثامن عشر: الاحتمال الشرطي)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.989
+  },
+  "scenes": [
     {
-     "value": "9",
-     "label": "أقسام"
+      "template": "title",
+      "id": "mcs-18-0-overview-p01",
+      "eyebrow": "Mathematics for Computer Science",
+      "eyebrow_en": "",
+      "title": "الاحتمال الشرطي",
+      "title_en": "Conditional Probability",
+      "title_px": 112,
+      "byline": "الفصل الثامن عشر · تسعة أقسام",
+      "lede": "حين نتعلّم شيئًا جديدًا تتغيّر تقديراتنا. الاحتمال الشرطي هو احتمال حادثة بشرط وقوع أخرى، وهو مصدر أشهر أخطاء التفكير الاحتمالي.",
+      "stats": [
+        {
+          "value": "9",
+          "label": "أقسام"
+        },
+        {
+          "value": "22",
+          "label": "فصلًا في الكتاب"
+        },
+        {
+          "value": "1048",
+          "label": "صفحة"
+        }
+      ],
+      "duration": 13.631,
+      "narration": "نبدأ من فكرة بسيطة: ما نعرفه يغيّر التقدير. الاحتمال الشرطي يكتب هذا التغيّر بقسمة، ويكشف أخطاء حدسية شهيرة.",
+      "reveal_at": "auto",
+      "item_px": 34,
+      "item_pad": 18
     },
     {
-     "value": "22",
-     "label": "فصلًا في الكتاب"
+      "template": "section",
+      "id": "mcs-18-0-overview-p02",
+      "kicker": "محتوى الفصل",
+      "kicker_en": "What the chapter covers",
+      "title": "من الحيرة إلى القواعد",
+      "title_en": "From the confusion to the rules",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "حيرة مونتي هول وسببها",
+        "التعريف والترميز",
+        "ومخططات الشجرة والاحتمال الكلي"
+      ],
+      "reveal_at": "auto",
+      "duration": 18.568,
+      "narration": "أول الفصل نعود إلى مسألة الأبواب لنرى من أين جاء الخطأ: شرط لم يعكس كل ما نعرفه. ثم نكتب التعريف والترميز، ونفهم لماذا تعمل مخططات الشجرة، ثم قانون الاحتمال الكلي."
     },
     {
-     "value": "1048",
-     "label": "صفحة"
+      "template": "section",
+      "id": "mcs-18-0-overview-p03",
+      "kicker": "بقية الفصل",
+      "kicker_en": "The rest of the chapter",
+      "title": "ثلاثة أخطاء شائعة",
+      "title_en": "Three common errors",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "مفارقة سيمبسون",
+        "والاستقلال والاستقلال المتبادل",
+        "والفرق بين الاحتمال والثقة"
+      ],
+      "reveal_at": "auto",
+      "duration": 23.131,
+      "narration": "بعد القواعد ثلاثة موضوعات تكشف الأخطاء: مفارقة سيمبسون، حيث ينقلب الترتيب عند التجميع، والاستقلال وما يترتّب على خلطه بالاستقلال المتبادل، والفرق بين احتمال الحادثة وثقتنا بها. وكلها حالات يُخدع فيها الحدس."
+    },
+    {
+      "template": "closing",
+      "id": "mcs-18-0-overview-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "حيرة مونتي هول",
+      "title_en": "Monty Hall Confusion",
+      "title_px": 78,
+      "byline": "القسم ١٨٫١ · حيرة مونتي هول",
+      "url": "/book/mathematics-for-cs/ch18-conditional-probability/sec-monty-hall-confusion/",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 3.0)",
+      "narration": "في الصفحة التالية حيرة مونتي هول.",
+      "reveal_at": "auto",
+      "duration": 6.32
     }
-   ],
-   "duration": 13.631,
-   "narration": "نبدأ من فكرة بسيطة: ما نعرفه يغيّر التقدير. الاحتمال الشرطي يكتب هذا التغيّر بقسمة، ويكشف أخطاء حدسية شهيرة.",
-   "reveal_at": "auto",
-   "item_px": 34,
-   "item_pad": 18
+  ],
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch18-conditional-probability--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "mcs-18-0-overview-p02",
-   "kicker": "محتوى الفصل",
-   "kicker_en": "What the chapter covers",
-   "title": "من الحيرة إلى القواعد",
-   "title_en": "From the confusion to the rules",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "حيرة مونتي هول وسببها",
-    "التعريف والترميز",
-    "ومخططات الشجرة والاحتمال الكلي"
-   ],
-   "reveal_at": "auto",
-   "duration": 18.568,
-   "narration": "أول الفصل نعود إلى مسألة الأبواب لنرى من أين جاء الخطأ: شرط لم يعكس كل ما نعرفه. ثم نكتب التعريف والترميز، ونفهم لماذا تعمل مخططات الشجرة، ثم قانون الاحتمال الكلي."
-  },
-  {
-   "template": "section",
-   "id": "mcs-18-0-overview-p03",
-   "kicker": "بقية الفصل",
-   "kicker_en": "The rest of the chapter",
-   "title": "ثلاثة أخطاء شائعة",
-   "title_en": "Three common errors",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "مفارقة سيمبسون",
-    "والاستقلال والاستقلال المتبادل",
-    "والفرق بين الاحتمال والثقة"
-   ],
-   "reveal_at": "auto",
-   "duration": 23.131,
-   "narration": "بعد القواعد ثلاثة موضوعات تكشف الأخطاء: مفارقة سيمبسون، حيث ينقلب الترتيب عند التجميع، والاستقلال وما يترتّب على خلطه بالاستقلال المتبادل، والفرق بين احتمال الحادثة وثقتنا بها. وكلها حالات يُخدع فيها الحدس."
-  },
-  {
-   "template": "closing",
-   "id": "mcs-18-0-overview-p04",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "حيرة مونتي هول",
-   "title_en": "Monty Hall Confusion",
-   "title_px": 78,
-   "byline": "القسم ١٨٫١ · حيرة مونتي هول",
-   "url": "/book/mathematics-for-cs/ch18-conditional-probability/sec-monty-hall-confusion/",
-   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
-   "narration": "في الصفحة التالية حيرة مونتي هول.",
-   "reveal_at": "auto",
-   "duration": 6.32
-  }
- ],
- "provenance": {
-  "page": "content/mathematics-for-cs/ch18-conditional-probability--index.md",
-  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

@@ -1,127 +1,127 @@
 {
- "id": "mooc/part-6--index",
- "book": "mooc",
- "title": "Part 6 (الجزء 6)",
- "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
- "head_right": "Part 6 · Files and errors (الجزء 6 · الملفات والأخطاء)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 3.6
- },
- "scenes": [
-  {
-   "template": "title",
-   "id": "mooc-part-6-index-p01",
-   "eyebrow": "خريطة الجزء السادس",
-   "eyebrow_en": "The map of part 6",
-   "title": "الجزء السادس: الملفات والأخطاء والنطاق",
-   "title_en": "Part 6",
-   "title_px": 96,
-   "byline": "الجزء 6 · أربعة أقسام",
-   "lede": "يقرأ البرنامج من ملف ويكتب فيه، ويستعد للخطأ، ويعرف أين يعيش كل اسم.",
-   "stats": [
+  "id": "mooc/part-6--index",
+  "book": "mooc",
+  "title": "Part 6 (الجزء 6)",
+  "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+  "head_right": "Part 6 · Files and errors (الجزء 6 · الملفات والأخطاء)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.6
+  },
+  "scenes": [
     {
-     "value": "4",
-     "label": "أقسام يبنيها الجزء"
+      "template": "title",
+      "id": "mooc-part-6-index-p01",
+      "eyebrow": "خريطة الجزء السادس",
+      "eyebrow_en": "The map of part 6",
+      "title": "الجزء السادس: الملفات والأخطاء والنطاق",
+      "title_en": "Part 6",
+      "title_px": 96,
+      "byline": "الجزء 6 · أربعة أقسام",
+      "lede": "يقرأ البرنامج من ملف ويكتب فيه، ويستعد للخطأ، ويعرف أين يعيش كل اسم.",
+      "stats": [
+        {
+          "value": "4",
+          "label": "أقسام يبنيها الجزء"
+        },
+        {
+          "value": "2",
+          "label": "وضعان لفتح ملف"
+        },
+        {
+          "value": "1",
+          "label": "نطاق لكل اسم"
+        }
+      ],
+      "narration": "الجزء السادس يخرج بالبيانات من الذاكرة إلى القرص: قراءة ملف، ثم كتابة نتائج فيه، ثم الفئتان الأساسيتان من الأخطاء وكيف تتعامل معهما، وينتهي بنطاق المتغيّر: أين يكون الاسم متاحًا وأين لا يكون.",
+      "reveal_at": "auto",
+      "duration": 20.38
     },
     {
-     "value": "2",
-     "label": "وضعان لفتح ملف"
+      "template": "section",
+      "id": "mooc-part-6-index-p02",
+      "kicker": "الجزء 6 · نظرة عامة",
+      "kicker_en": "Part 6 · Overview",
+      "title": "الملف مصدرًا ومصيرًا",
+      "title_en": "The file as source and sink",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "تقرأ الأسطر من ملف",
+        "وتفصل الحقول",
+        "وتكتب النتيجة في ملف جديد"
+      ],
+      "narration": "يبدأ الجزء بالملف مصدرًا للبيانات: تقرأ أسطره، وتفصل كل سطر إلى حقوله، وتحوّل ما تحتاج تحويله. ثم يعود الملف مصيرًا: تكتب فيه النتيجة سطرًا سطرًا، في وضع الكتابة أو الإلحاق، بفاصل تختاره.",
+      "reveal_at": "auto",
+      "duration": 20.38
     },
     {
-     "value": "1",
-     "label": "نطاق لكل اسم"
+      "template": "section",
+      "id": "mooc-part-6-index-p03",
+      "kicker": "الجزء 6 · نظرة عامة",
+      "kicker_en": "Part 6 · Overview",
+      "title": "الأخطاء والنطاق",
+      "title_en": "Errors and scope",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "الاستثناء يُلتقط بـ try",
+        "والنطاق يحدّد ما يُرى",
+        "والدالة الرئيسية تمرّر البيانات"
+      ],
+      "narration": "ثم تأتي الأخطاء: خطأ الصياغة يمنع التشغيل، وخطأ التشغيل يُلتقط بكتلة try فيكمل البرنامج. ويُختم الجزء بنطاق المتغيّر: المحلي داخل دالته، والعام يقرأه الجميع، والبيانات تُمرَّر وسائط لا تُترك في متغيّر عام.",
+      "reveal_at": "auto",
+      "duration": 20.38
+    },
+    {
+      "template": "takeaway",
+      "id": "mooc-part-6-index-p04",
+      "eyebrow": "ما يبقى معك",
+      "eyebrow_en": "What stays with you",
+      "title": "ثلاث قدرات جديدة",
+      "title_en": "Three new abilities",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 16,
+      "items": [
+        "تقرأ وتكتب ملفات",
+        "وتلتقط الأخطاء",
+        "وتعرف نطاق كل اسم"
+      ],
+      "narration": "بعد هذا الجزء يقرأ برنامجك من ملف ويكتب فيه، ويتعامل مع الأخطاء بدل أن يسقط، ويعرف أين يكون كل اسم متاحًا. وبهذه الثلاث يصير برنامجك قادرًا على العمل على بيانات حقيقية.",
+      "reveal_at": "auto",
+      "duration": 19.75
+    },
+    {
+      "template": "closing",
+      "id": "mooc-part-6-index-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "قراءة الملفات",
+      "title_en": "Reading Files",
+      "title_px": 84,
+      "byline": "الفيديو السادس · قراءة الملفات",
+      "url": "/book/mooc/part-6/1-reading-files/",
+      "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
+      "narration": "نبدأ من القسم الأول: فتح ملف وقراءة أسطره ومعالجة محتواه.",
+      "reveal_at": "auto",
+      "duration": 10.0
     }
-   ],
-   "narration": "الجزء السادس يخرج بالبيانات من الذاكرة إلى القرص: قراءة ملف، ثم كتابة نتائج فيه، ثم الفئتان الأساسيتان من الأخطاء وكيف تتعامل معهما، وينتهي بنطاق المتغيّر: أين يكون الاسم متاحًا وأين لا يكون.",
-   "reveal_at": "auto",
-   "duration": 20.38
+  ],
+  "provenance": {
+    "page": "content/mooc/part-6--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "mooc-part-6-index-p02",
-   "kicker": "الجزء 6 · نظرة عامة",
-   "kicker_en": "Part 6 · Overview",
-   "title": "الملف مصدرًا ومصيرًا",
-   "title_en": "The file as source and sink",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "تقرأ الأسطر من ملف",
-    "وتفصل الحقول",
-    "وتكتب النتيجة في ملف جديد"
-   ],
-   "narration": "يبدأ الجزء بالملف مصدرًا للبيانات: تقرأ أسطره، وتفصل كل سطر إلى حقوله، وتحوّل ما تحتاج تحويله. ثم يعود الملف مصيرًا: تكتب فيه النتيجة سطرًا سطرًا، في وضع الكتابة أو الإلحاق، بفاصل تختاره.",
-   "reveal_at": "auto",
-   "duration": 20.38
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-6-index-p03",
-   "kicker": "الجزء 6 · نظرة عامة",
-   "kicker_en": "Part 6 · Overview",
-   "title": "الأخطاء والنطاق",
-   "title_en": "Errors and scope",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "الاستثناء يُلتقط بـ try",
-    "والنطاق يحدّد ما يُرى",
-    "والدالة الرئيسية تمرّر البيانات"
-   ],
-   "narration": "ثم تأتي الأخطاء: خطأ الصياغة يمنع التشغيل، وخطأ التشغيل يُلتقط بكتلة try فيكمل البرنامج. ويُختم الجزء بنطاق المتغيّر: المحلي داخل دالته، والعام يقرأه الجميع، والبيانات تُمرَّر وسائط لا تُترك في متغيّر عام.",
-   "reveal_at": "auto",
-   "duration": 20.38
-  },
-  {
-   "template": "takeaway",
-   "id": "mooc-part-6-index-p04",
-   "eyebrow": "ما يبقى معك",
-   "eyebrow_en": "What stays with you",
-   "title": "ثلاث قدرات جديدة",
-   "title_en": "Three new abilities",
-   "title_px": 76,
-   "item_px": 34,
-   "item_pad": 16,
-   "items": [
-    "تقرأ وتكتب ملفات",
-    "وتلتقط الأخطاء",
-    "وتعرف نطاق كل اسم"
-   ],
-   "narration": "بعد هذا الجزء يقرأ برنامجك من ملف ويكتب فيه، ويتعامل مع الأخطاء بدل أن يسقط، ويعرف أين يكون كل اسم متاحًا. وبهذه الثلاث يصير برنامجك قادرًا على العمل على بيانات حقيقية.",
-   "reveal_at": "auto",
-   "duration": 19.75
-  },
-  {
-   "template": "closing",
-   "id": "mooc-part-6-index-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "قراءة الملفات",
-   "title_en": "Reading Files",
-   "title_px": 84,
-   "byline": "الفيديو السادس · قراءة الملفات",
-   "url": "/book/mooc/part-6/1-reading-files/",
-   "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "narration": "نبدأ من القسم الأول: فتح ملف وقراءة أسطره ومعالجة محتواه.",
-   "reveal_at": "auto",
-   "duration": 10.0
-  }
- ],
- "provenance": {
-  "page": "content/mooc/part-6--index.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

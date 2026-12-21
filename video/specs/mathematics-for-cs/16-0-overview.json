@@ -1,110 +1,110 @@
 {
- "id": "mathematics-for-cs/16-0-overview",
- "book": "mathematics-for-cs",
- "title": "Generating Functions (الدوال المولِّدة)",
- "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
- "head_right": "Chapter 16 · Generating Functions (الفصل السادس عشر: الدوال المولِّدة)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.792
- },
- "scenes": [
-  {
-   "template": "title",
-   "id": "mcs-16-0-overview-p01",
-   "eyebrow": "Mathematics for Computer Science",
-   "eyebrow_en": "",
-   "title": "الدوال المولِّدة",
-   "title_en": "Generating Functions",
-   "title_px": 112,
-   "byline": "الفصل السادس عشر · ستة أقسام",
-   "lede": "متتالية من الأعداد تتحوّل إلى دالة، فتتحوّل مسألة العدّ إلى مسألة جبر. هذا الفصل يعرض الفكرة وأدواتها: المتسلسلات، والعدّ بالجداء، والكسور الجزئية، وحلّ التعاودات.",
-   "stats": [
+  "id": "mathematics-for-cs/16-0-overview",
+  "book": "mathematics-for-cs",
+  "title": "Generating Functions (الدوال المولِّدة)",
+  "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+  "head_right": "Chapter 16 · Generating Functions (الفصل السادس عشر: الدوال المولِّدة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.792
+  },
+  "scenes": [
     {
-     "value": "6",
-     "label": "أقسام"
+      "template": "title",
+      "id": "mcs-16-0-overview-p01",
+      "eyebrow": "Mathematics for Computer Science",
+      "eyebrow_en": "",
+      "title": "الدوال المولِّدة",
+      "title_en": "Generating Functions",
+      "title_px": 112,
+      "byline": "الفصل السادس عشر · ستة أقسام",
+      "lede": "متتالية من الأعداد تتحوّل إلى دالة، فتتحوّل مسألة العدّ إلى مسألة جبر. هذا الفصل يعرض الفكرة وأدواتها: المتسلسلات، والعدّ بالجداء، والكسور الجزئية، وحلّ التعاودات.",
+      "stats": [
+        {
+          "value": "6",
+          "label": "أقسام"
+        },
+        {
+          "value": "22",
+          "label": "فصلًا في الكتاب"
+        },
+        {
+          "value": "1048",
+          "label": "صفحة"
+        }
+      ],
+      "duration": 15.129,
+      "narration": "نبدأ من فكرة واحدة: نكتب المتتالية معاملات لمتسلسلة في متغيّر. فتصير المتتالية دالة، وتصير عمليات العدّ جمعًا وضربًا في الجبر.",
+      "reveal_at": "auto",
+      "item_px": 34,
+      "item_pad": 18
     },
     {
-     "value": "22",
-     "label": "فصلًا في الكتاب"
+      "template": "section",
+      "id": "mcs-16-0-overview-p02",
+      "kicker": "محتوى الفصل",
+      "kicker_en": "What the chapter covers",
+      "title": "من المتسلسلة إلى التعاود",
+      "title_en": "From the series to the recurrence",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "المتسلسلات اللانهائية وصيغها",
+        "العدّ بجداء الدوال المولِّدة",
+        "والكسور الجزئية ثم حلّ التعاودات"
+      ],
+      "reveal_at": "auto",
+      "duration": 20.402,
+      "narration": "أول الفصل نتعلم كيف نكتب المتسلسلة الهندسية في صورة مغلقة، ثم نستعمل ذلك في العدّ: جداء دالتين مولِّدتين يعدّ الخلائط. وبعده تأتي الكسور الجزئية، ثم حلّ التعاودات الخطية."
     },
     {
-     "value": "1048",
-     "label": "صفحة"
+      "template": "section",
+      "id": "mcs-16-0-overview-p03",
+      "kicker": "بقية الفصل",
+      "kicker_en": "The rest of the chapter",
+      "title": "أداتان للعمل",
+      "title_en": "Two tools at work",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "دالة مولِّدة لأعداد فيبوناتشي",
+        "وصيغة بينيه المغلقة",
+        "وأبراج هانوي تعاودًا"
+      ],
+      "reveal_at": "auto",
+      "duration": 22.902,
+      "narration": "بعد الأدوات نطبّقها: نستخرج دالة مولِّدة لأعداد فيبوناتشي، ومنها صيغة بينيه المغلقة. ثم نعود إلى أبراج هانوي لنحلّ تعاودها ونعرف كم خطوة تحتاج. وأما متسلسلات القوى الصورية فتضبط كل هذا جبريًّا."
+    },
+    {
+      "template": "closing",
+      "id": "mcs-16-0-overview-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المتسلسلات اللانهائية",
+      "title_en": "Infinite Series",
+      "title_px": 78,
+      "byline": "القسم ١٦٫١ · المتسلسلات اللانهائية",
+      "url": "/book/mathematics-for-cs/ch16-generating-functions/sec-infinite-series/",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 3.0)",
+      "narration": "في الصفحة التالية المتسلسلات اللانهائية.",
+      "reveal_at": "auto",
+      "duration": 7.435
     }
-   ],
-   "duration": 15.129,
-   "narration": "نبدأ من فكرة واحدة: نكتب المتتالية معاملات لمتسلسلة في متغيّر. فتصير المتتالية دالة، وتصير عمليات العدّ جمعًا وضربًا في الجبر.",
-   "reveal_at": "auto",
-   "item_px": 34,
-   "item_pad": 18
+  ],
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch16-generating-functions--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "mcs-16-0-overview-p02",
-   "kicker": "محتوى الفصل",
-   "kicker_en": "What the chapter covers",
-   "title": "من المتسلسلة إلى التعاود",
-   "title_en": "From the series to the recurrence",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "المتسلسلات اللانهائية وصيغها",
-    "العدّ بجداء الدوال المولِّدة",
-    "والكسور الجزئية ثم حلّ التعاودات"
-   ],
-   "reveal_at": "auto",
-   "duration": 20.402,
-   "narration": "أول الفصل نتعلم كيف نكتب المتسلسلة الهندسية في صورة مغلقة، ثم نستعمل ذلك في العدّ: جداء دالتين مولِّدتين يعدّ الخلائط. وبعده تأتي الكسور الجزئية، ثم حلّ التعاودات الخطية."
-  },
-  {
-   "template": "section",
-   "id": "mcs-16-0-overview-p03",
-   "kicker": "بقية الفصل",
-   "kicker_en": "The rest of the chapter",
-   "title": "أداتان للعمل",
-   "title_en": "Two tools at work",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "دالة مولِّدة لأعداد فيبوناتشي",
-    "وصيغة بينيه المغلقة",
-    "وأبراج هانوي تعاودًا"
-   ],
-   "reveal_at": "auto",
-   "duration": 22.902,
-   "narration": "بعد الأدوات نطبّقها: نستخرج دالة مولِّدة لأعداد فيبوناتشي، ومنها صيغة بينيه المغلقة. ثم نعود إلى أبراج هانوي لنحلّ تعاودها ونعرف كم خطوة تحتاج. وأما متسلسلات القوى الصورية فتضبط كل هذا جبريًّا."
-  },
-  {
-   "template": "closing",
-   "id": "mcs-16-0-overview-p04",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "المتسلسلات اللانهائية",
-   "title_en": "Infinite Series",
-   "title_px": 78,
-   "byline": "القسم ١٦٫١ · المتسلسلات اللانهائية",
-   "url": "/book/mathematics-for-cs/ch16-generating-functions/sec-infinite-series/",
-   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
-   "narration": "في الصفحة التالية المتسلسلات اللانهائية.",
-   "reveal_at": "auto",
-   "duration": 7.435
-  }
- ],
- "provenance": {
-  "page": "content/mathematics-for-cs/ch16-generating-functions--index.md",
-  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

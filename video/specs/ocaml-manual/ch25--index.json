@@ -1,89 +1,89 @@
 {
- "id": "ocaml-manual/ch25",
- "book": "ocaml-manual",
- "title": "25 Fuzzing with afl-fuzz (الاختبار العشوائي باستخدام afl-fuzz)",
- "head_left": "The OCaml Manual (دليل اللغة)",
- "head_right": "Chapter 25 · Fuzzing with afl-fuzz (الفصل الخامس والعشرون: الاختبار العشوائي باستخدام afl-fuzz)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/ocaml-manual/ch25--index.md",
-  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "ocaml-manual-ch25-index-p01",
-   "kicker": "ما هي الأداة",
-   "kicker_en": "What it is",
-   "title": "مدخلات تُولَّد للبحث عن انهيار",
-   "title_en": "Inputs to break it",
-   "items": [
-    "اختبار عشوائي للمدخلات",
-    "بهدف إيجاد ما يُسقط البرنامج",
-    "لا للتحقّق من نتائج صحيحة"
-   ],
-   "narration": "أداة الاختبار العشوائي تزوّد البرنامج بمدخلات مولَّدة عشوائيًّا وتبحث عن المدخلات التي تُسبّب انهياره. وهي لا تتحقّق من صحّة النتائج بل من قدرة البرنامج على النجاة، وهذا فرق في السؤال لا في الأداة.",
-   "duration": 21.735,
-   "reveal_at": "auto"
+  "id": "ocaml-manual/ch25",
+  "book": "ocaml-manual",
+  "title": "25 Fuzzing with afl-fuzz (الاختبار العشوائي باستخدام afl-fuzz)",
+  "head_left": "The OCaml Manual (دليل اللغة)",
+  "head_right": "Chapter 25 · Fuzzing with afl-fuzz (الفصل الخامس والعشرون: الاختبار العشوائي باستخدام afl-fuzz)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
   },
-  {
-   "template": "section",
-   "id": "ocaml-manual-ch25-index-p02",
-   "kicker": "ما يميّزها",
-   "kicker_en": "What sets it apart",
-   "title": "تراقب الداخل لا الخارج",
-   "title_en": "Watching inside",
-   "items": [
-    "تتابع مسارات التنفيذ",
-    "وتعدّل مدخلاتها تبعًا",
-    "فتغطّي أكثر من غيرها"
-   ],
-   "narration": "ما يميّز هذه الأداة أنّها تراقب السلوك الداخلي للبرنامج، وتعدّل حالات الاختبار التي تولّدها كي تبلغ مسارات تنفيذ لم تُستكشف بعد. ونتيجةً لذلك تغطّي من سلوكيات البرنامج أكثر ممّا تغطّيه الأدوات التي تولّد عشوائيًّا بلا نظر.",
-   "duration": 24.802,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "ocaml-manual-ch25-index-p03",
-   "kicker": "ما تحتاجه",
-   "kicker_en": "What it needs",
-   "title": "برنامج مُجهَّز للقياس",
-   "title_en": "Instrumented",
-   "items": [
-    "أدوات قياس تتواصل مع الأداة",
-    "مترجم يدعم ذلك",
-    "وإلّا فالنتيجة عشوائية بلا توجيه"
-   ],
-   "narration": "كل ذلك يتطلّب أن تكون البرامج المُختبَرة مُجهَّزة بأدوات قياس تتواصل مع الأداة، ومترجمًا يدعم ذلك. وبدون التجهيز يعمل الاختبار عشوائيًّا بلا توجيه، فتضيع الميزة كلّها.",
-   "duration": 18.847,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/ocaml-manual/ch25--index.md",
+    "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
   },
-  {
-   "template": "closing",
-   "id": "ocaml-manual-ch25-index-p04",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "تتبّع زمن التشغيل بأحداث runtime",
-   "title_en": "26 Runtime tracing with runtime events",
-   "byline": "الفصل التالي · تتبّع زمن التشغيل بأحداث runtime",
-   "url": "/book/ocaml-manual/ch26/index/",
-   "note": "دليل لغة OCaml — Xavier Leroy, Damien Doligez, Alain Frisch, Jacques Garrigue, Didier Rémy, KC Sivaramakrishnan and Jérôme Vouillon, INRIA (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-SA 4.0",
-   "narration": "في الفصل القادم ننتقل إلى التتبّع: كيف تُسجَّل أحداث وقت التشغيل وتُقرأ بعدها.",
-   "reveal_at": "auto",
-   "duration": 11.011
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch25-index-p01",
+      "kicker": "ما هي الأداة",
+      "kicker_en": "What it is",
+      "title": "مدخلات تُولَّد للبحث عن انهيار",
+      "title_en": "Inputs to break it",
+      "items": [
+        "اختبار عشوائي للمدخلات",
+        "بهدف إيجاد ما يُسقط البرنامج",
+        "لا للتحقّق من نتائج صحيحة"
+      ],
+      "narration": "أداة الاختبار العشوائي تزوّد البرنامج بمدخلات مولَّدة عشوائيًّا وتبحث عن المدخلات التي تُسبّب انهياره. وهي لا تتحقّق من صحّة النتائج بل من قدرة البرنامج على النجاة، وهذا فرق في السؤال لا في الأداة.",
+      "duration": 21.735,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch25-index-p02",
+      "kicker": "ما يميّزها",
+      "kicker_en": "What sets it apart",
+      "title": "تراقب الداخل لا الخارج",
+      "title_en": "Watching inside",
+      "items": [
+        "تتابع مسارات التنفيذ",
+        "وتعدّل مدخلاتها تبعًا",
+        "فتغطّي أكثر من غيرها"
+      ],
+      "narration": "ما يميّز هذه الأداة أنّها تراقب السلوك الداخلي للبرنامج، وتعدّل حالات الاختبار التي تولّدها كي تبلغ مسارات تنفيذ لم تُستكشف بعد. ونتيجةً لذلك تغطّي من سلوكيات البرنامج أكثر ممّا تغطّيه الأدوات التي تولّد عشوائيًّا بلا نظر.",
+      "duration": 24.802,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch25-index-p03",
+      "kicker": "ما تحتاجه",
+      "kicker_en": "What it needs",
+      "title": "برنامج مُجهَّز للقياس",
+      "title_en": "Instrumented",
+      "items": [
+        "أدوات قياس تتواصل مع الأداة",
+        "مترجم يدعم ذلك",
+        "وإلّا فالنتيجة عشوائية بلا توجيه"
+      ],
+      "narration": "كل ذلك يتطلّب أن تكون البرامج المُختبَرة مُجهَّزة بأدوات قياس تتواصل مع الأداة، ومترجمًا يدعم ذلك. وبدون التجهيز يعمل الاختبار عشوائيًّا بلا توجيه، فتضيع الميزة كلّها.",
+      "duration": 18.847,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "ocaml-manual-ch25-index-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تتبّع زمن التشغيل بأحداث runtime",
+      "title_en": "26 Runtime tracing with runtime events",
+      "byline": "الفصل التالي · تتبّع زمن التشغيل بأحداث runtime",
+      "url": "/book/ocaml-manual/ch26/index/",
+      "note": "دليل لغة OCaml — Xavier Leroy, Damien Doligez, Alain Frisch, Jacques Garrigue, Didier Rémy, KC Sivaramakrishnan and Jérôme Vouillon, INRIA · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 4.0)",
+      "narration": "في الفصل القادم ننتقل إلى التتبّع: كيف تُسجَّل أحداث وقت التشغيل وتُقرأ بعدها.",
+      "reveal_at": "auto",
+      "duration": 11.011
+    }
+  ]
 }

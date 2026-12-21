@@ -1,106 +1,106 @@
 {
- "id": "hello-algo/chapter_array_and_linkedlist--exercises",
- "book": "hello-algo",
- "title": "Exercises (تمارين)",
- "head_left": "Hello Algo (مرحباً بالخوارزميات)",
- "head_right": "Arrays and Linked Lists (المصفوفات والقوائم المترابطة)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/hello-algo/chapter_array_and_linkedlist--exercises.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "hello-algo-array-and-linkedlist--exercises-p01",
-   "kicker": "مراجعة المفاهيم",
-   "kicker_en": "Concept review",
-   "title": "الوصول والإدراج",
-   "title_en": "Access and insertion",
-   "items": [
-    "أي فهرس يصل إلى العنصر الرابع مباشرة",
-    "أي عقد تُزار بالترتيب عند اتباع التالي",
-    "وأين يوضع عنصر جديد بعد عقدة"
-   ],
-   "narration": "المراجعة تضع مصفوفة وقائمة مترابطة تحملان العناصر نفسها، وتسأل كيف يصل كل منهما إلى العنصر الرابع، فأي فهرس تستخدم المصفوفة وأي عقد تزار في القائمة. ثم تنتقل إلى الإدراج بعد عقدة معيّنة، وتسأل عن الحركات التي تسبق وضع العنصر الجديد في كل بنية، وعن نمو السعة حين تمتلئ القائمة المبنية على مصفوفة.",
-   "duration": 35.86,
-   "reveal_at": "auto"
+  "id": "hello-algo/chapter_array_and_linkedlist--exercises",
+  "book": "hello-algo",
+  "title": "Exercises (تمارين)",
+  "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+  "head_right": "Arrays and Linked Lists (المصفوفات والقوائم المترابطة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-array-and-linkedlist--exercises-p02",
-   "kicker": "الإجابات",
-   "kicker_en": "The answers",
-   "title": "الفهرس والعقدة",
-   "title_en": "The index and the node",
-   "items": [
-    "المصفوفة تصل بالفهرس في خطوة واحدة",
-    "والقائمة تبدأ من الرأس وتتبع التالي ثلاثًا",
-    "والسعة تتضاعف حين يمتلئ الموضع الأخير"
-   ],
-   "narration": "المصفوفة تصل إلى العنصر الرابع بفهرسه في خطوة واحدة لأن عنوانه يُحسب من العنوان الابتدائي. والقائمة المترابطة تبدأ من الرأس وتتبع التالي ثلاث مرات للوصول إلى العقدة الرابعة. وعند الإدراج تُزاح العناصر في المصفوفة، بينما يكفي في القائمة تغيير مرجعين، والسعة تتضاعف حين لا يبقى موضع فارغ.",
-   "duration": 32.41,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "hello-algo-array-and-linkedlist--exercises-p03",
-   "kicker": "التمارين البرمجية",
-   "kicker_en": "Programming exercises",
-   "title": "زائد واحد وعكس القائمة",
-   "title_en": "Add one and reverse",
-   "items": [
-    "أضف واحدًا إلى عدد مخزّن كمصفوفة",
-    "واعكس قائمة مترابطة أحادية بالتكرار",
-    "بلا دوال جاهزة"
-   ],
-   "narration": "التمرين الأول يطلب إضافة واحد إلى عدد صحيح كبير مخزّن في مصفوفة من الأرقام، والتمرين الثاني يطلب عكس قائمة مترابطة أحادية بأسلوب التكرار. كلاهما يقع على البنية نفسها التي راجعتها الصفحة: الأول يجعل الإزاحة والحمل مرئيّين، والثاني يجعل تغيير المراجع خطوة خطوة مرئيًا.",
-   "duration": 29.66,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/hello-algo/chapter_array_and_linkedlist--exercises.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-array-and-linkedlist--exercises-p04",
-   "kicker": "الطريق",
-   "kicker_en": "The way in",
-   "title": "من آخر رقم إلى الرأس",
-   "title_en": "From the last digit to the head",
-   "items": [
-    "ابدأ من الرقم الأخير كما في الجمع العمودي",
-    "التسعة تصير صفرًا وينتقل الحمل يسارًا",
-    "واحفظ التالي قبل أن تغيّر الحالي"
-   ],
-   "narration": "في الإضافة يبدأ العمل من الرقم الأخير كما في الجمع العمودي، فإن كان أقل من تسعة زيد واحدًا وانتهى العمل، وإن كان تسعة صار صفرًا وانتقل الحمل إلى ما قبله، وإن كانت الأرقام كلها تسعات أُضيف رقم في المقدمة. وفي العكس يُحفظ التالي قبل تغيير الحالي حتى لا تنقطع القائمة.",
-   "duration": 34.48,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "hello-algo-array-and-linkedlist--exercises-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "المكدسات والطوابير",
-   "title_en": "Stacks and Queues",
-   "title_px": 88,
-   "byline": "الفصل الخامس · المكدسات والطوابير",
-   "url": "/book/hello-algo/chapter_stack_and_queue/index/",
-   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "narration": "في الفصل التالي المكدسات والطوابير: بنيتان خطيتان بقاعدتين متعاكستين.",
-   "reveal_at": "auto",
-   "duration": 6.21
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hello-algo-array-and-linkedlist--exercises-p01",
+      "kicker": "مراجعة المفاهيم",
+      "kicker_en": "Concept review",
+      "title": "الوصول والإدراج",
+      "title_en": "Access and insertion",
+      "items": [
+        "أي فهرس يصل إلى العنصر الرابع مباشرة",
+        "أي عقد تُزار بالترتيب عند اتباع التالي",
+        "وأين يوضع عنصر جديد بعد عقدة"
+      ],
+      "narration": "المراجعة تضع مصفوفة وقائمة مترابطة تحملان العناصر نفسها، وتسأل كيف يصل كل منهما إلى العنصر الرابع، فأي فهرس تستخدم المصفوفة وأي عقد تزار في القائمة. ثم تنتقل إلى الإدراج بعد عقدة معيّنة، وتسأل عن الحركات التي تسبق وضع العنصر الجديد في كل بنية، وعن نمو السعة حين تمتلئ القائمة المبنية على مصفوفة.",
+      "duration": 35.86,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-array-and-linkedlist--exercises-p02",
+      "kicker": "الإجابات",
+      "kicker_en": "The answers",
+      "title": "الفهرس والعقدة",
+      "title_en": "The index and the node",
+      "items": [
+        "المصفوفة تصل بالفهرس في خطوة واحدة",
+        "والقائمة تبدأ من الرأس وتتبع التالي ثلاثًا",
+        "والسعة تتضاعف حين يمتلئ الموضع الأخير"
+      ],
+      "narration": "المصفوفة تصل إلى العنصر الرابع بفهرسه في خطوة واحدة لأن عنوانه يُحسب من العنوان الابتدائي. والقائمة المترابطة تبدأ من الرأس وتتبع التالي ثلاث مرات للوصول إلى العقدة الرابعة. وعند الإدراج تُزاح العناصر في المصفوفة، بينما يكفي في القائمة تغيير مرجعين، والسعة تتضاعف حين لا يبقى موضع فارغ.",
+      "duration": 32.41,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-array-and-linkedlist--exercises-p03",
+      "kicker": "التمارين البرمجية",
+      "kicker_en": "Programming exercises",
+      "title": "زائد واحد وعكس القائمة",
+      "title_en": "Add one and reverse",
+      "items": [
+        "أضف واحدًا إلى عدد مخزّن كمصفوفة",
+        "واعكس قائمة مترابطة أحادية بالتكرار",
+        "بلا دوال جاهزة"
+      ],
+      "narration": "التمرين الأول يطلب إضافة واحد إلى عدد صحيح كبير مخزّن في مصفوفة من الأرقام، والتمرين الثاني يطلب عكس قائمة مترابطة أحادية بأسلوب التكرار. كلاهما يقع على البنية نفسها التي راجعتها الصفحة: الأول يجعل الإزاحة والحمل مرئيّين، والثاني يجعل تغيير المراجع خطوة خطوة مرئيًا.",
+      "duration": 29.66,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-array-and-linkedlist--exercises-p04",
+      "kicker": "الطريق",
+      "kicker_en": "The way in",
+      "title": "من آخر رقم إلى الرأس",
+      "title_en": "From the last digit to the head",
+      "items": [
+        "ابدأ من الرقم الأخير كما في الجمع العمودي",
+        "التسعة تصير صفرًا وينتقل الحمل يسارًا",
+        "واحفظ التالي قبل أن تغيّر الحالي"
+      ],
+      "narration": "في الإضافة يبدأ العمل من الرقم الأخير كما في الجمع العمودي، فإن كان أقل من تسعة زيد واحدًا وانتهى العمل، وإن كان تسعة صار صفرًا وانتقل الحمل إلى ما قبله، وإن كانت الأرقام كلها تسعات أُضيف رقم في المقدمة. وفي العكس يُحفظ التالي قبل تغيير الحالي حتى لا تنقطع القائمة.",
+      "duration": 34.48,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "hello-algo-array-and-linkedlist--exercises-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المكدسات والطوابير",
+      "title_en": "Stacks and Queues",
+      "title_px": 88,
+      "byline": "الفصل الخامس · المكدسات والطوابير",
+      "url": "/book/hello-algo/chapter_stack_and_queue/index/",
+      "note": "Hello Algo — krahets · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
+      "narration": "في الفصل التالي المكدسات والطوابير: بنيتان خطيتان بقاعدتين متعاكستين.",
+      "reveal_at": "auto",
+      "duration": 6.21
+    }
+  ]
 }

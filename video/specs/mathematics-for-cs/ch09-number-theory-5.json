@@ -1,232 +1,232 @@
 {
- "id": "mathematics-for-cs/ch09-number-theory-5",
- "book": "mathematics-for-cs",
- "title": "فكّ التشفير وتورنغ وSAT (Decryption, Turing and SAT)",
- "head_left": "Mathematics for Computer Science (رياضيات علوم الحاسب)",
- "head_right": "Chapter 9 · section 9.12 (الفصل التاسع · القسم ٩٫١٢)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 2.223
- },
- "scenes": [
-  {
-   "template": "title",
-   "id": "mcs-9-5-p01",
-   "eyebrow": "Mathematics for Computer Science",
-   "eyebrow_en": "",
-   "title": "ما علاقة SAT بهذا؟",
-   "title_en": "Decryption and the man",
-   "title_px": 88,
-   "byline": "الفصل التاسع · الجزء الخامس",
-   "lede": "فكّ التشفير ضربٌ في نظير، ثم رجل بنى هذا كلّه. ويُختم الفصل بسؤال: ما الذي يُسقط التشفير كله؟",
-   "stats": [
+  "id": "mathematics-for-cs/ch09-number-theory-5",
+  "book": "mathematics-for-cs",
+  "title": "فكّ التشفير وتورنغ وSAT (Decryption, Turing and SAT)",
+  "head_left": "Mathematics for Computer Science (رياضيات علوم الحاسب)",
+  "head_right": "Chapter 9 · section 9.12 (الفصل التاسع · القسم ٩٫١٢)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 2.223
+  },
+  "scenes": [
     {
-     "value": "1",
-     "label": "نظير يفكّ الرسالة"
+      "template": "title",
+      "id": "mcs-9-5-p01",
+      "eyebrow": "Mathematics for Computer Science",
+      "eyebrow_en": "",
+      "title": "ما علاقة SAT بهذا؟",
+      "title_en": "Decryption and the man",
+      "title_px": 88,
+      "byline": "الفصل التاسع · الجزء الخامس",
+      "lede": "فكّ التشفير ضربٌ في نظير، ثم رجل بنى هذا كلّه. ويُختم الفصل بسؤال: ما الذي يُسقط التشفير كله؟",
+      "stats": [
+        {
+          "value": "1",
+          "label": "نظير يفكّ الرسالة"
+        },
+        {
+          "value": "1936",
+          "label": "بحث تورنغ قبل أي حاسوب"
+        },
+        {
+          "value": "SAT",
+          "label": "ما يُسقط RSA"
+        }
+      ],
+      "narration": "الفصل التاسع، الجزء الخامس: الفكّ والرجل. فكّ التشفير ضربٌ في نظير، ثم رجل بنى هذا كلّه، ويُختم الفصل بسؤال: ما الذي يُسقط التشفير كله؟",
+      "reveal_at": "auto",
+      "duration": 13
     },
     {
-     "value": "1936",
-     "label": "بحث تورنغ قبل أي حاسوب"
+      "template": "section",
+      "id": "mcs-9-5-p02",
+      "kicker": "الفكّ",
+      "kicker_en": "Decryption",
+      "title": "اضرب في النظير",
+      "title_en": "Multiply by the inverse",
+      "title_px": 88,
+      "items": [
+        "المشفَّر هو الرسالة مضروبة في المفتاح",
+        "وإن ضربت المشفَّر في نظير المفتاح عادت الرسالة",
+        "لأن المفتاح في نظيره يساوي واحدًا",
+        "فالفكّ يحتاج النظير وحده"
+      ],
+      "narration": "المشفَّر هو الرسالة مضروبة في المفتاح. وإن ضربت المشفَّر في نظير المفتاح عادت الرسالة، لأن المفتاح في نظيره يساوي واحدًا، فالفكّ يحتاج النظير وحده.",
+      "reveal_at": "auto",
+      "duration": 14
     },
     {
-     "value": "SAT",
-     "label": "ما يُسقط RSA"
+      "template": "section",
+      "id": "mcs-9-5-p03",
+      "kicker": "الشرط",
+      "kicker_en": "The condition",
+      "title": "اشترط أن يوجد النظير",
+      "title_en": "Guarantee the inverse exists",
+      "title_px": 84,
+      "items": [
+        "المُسحِق يجد النظير إن وُجد",
+        "وليس لكل عدد نظير في Z_n",
+        "فإن كان المقياس أوّليًّا فكل ما دونه له نظير",
+        "وهذا سبب اختيار قاعدة أوّلية في الإصدار الثاني"
+      ],
+      "narration": "المُسحِق يجد النظير إن وُجد، وليس لكل عدد نظير في Z_n. فإن كان المقياس أوّليًّا فكل ما دونه له نظير، وهذا سبب اختيار قاعدة أوّلية.",
+      "reveal_at": "auto",
+      "duration": 13
+    },
+    {
+      "template": "takeaway",
+      "id": "mcs-9-5-p04",
+      "eyebrow": "الرجل",
+      "eyebrow_en": "The man",
+      "title": "تورنغ",
+      "title_en": "Turing",
+      "title_px": 92,
+      "items": [
+        "كتب في الرابعة والعشرين بحثًا نمذج به الحاسوب رياضيًّا",
+        "فبرهن فورًا أن مسائل لا يستطيع أي حاسوب حلّها",
+        "وذلك عام ١٩٣٦، قبل وجود أي حاسوب إلكتروني",
+        "ثم كسر شفرة Enigma في مركز Bletchley"
+      ],
+      "narration": "كتب تورنغ في الرابعة والعشرين بحثًا نمذج به الحاسوب رياضيًّا، فبرهن فورًا أن مسائل لا يستطيع أي حاسوب حلّها. وذلك عام ١٩٣٦ قبل وجود أي حاسوب إلكتروني، ثم كسر Enigma.",
+      "reveal_at": "auto",
+      "duration": 16
+    },
+    {
+      "template": "section",
+      "id": "mcs-9-5-p05",
+      "kicker": "المحاكمة",
+      "kicker_en": "The trial",
+      "title": "ما جرى بعد الحرب",
+      "title_en": "What happened after",
+      "title_px": 88,
+      "items": [
+        "سُرق منزله، فاعتقل المحقّقون تورنغ نفسه",
+        "لأن المثلية كانت جريمة في بريطانيا حينها",
+        "فحُكم عليه بعلاج هرموني بالإستروجين",
+        "ومات بعد ثلاث سنوات"
+      ],
+      "narration": "سُرق منزله، فاعتقل المحقّقون تورنغ نفسه، لأن المثلية كانت جريمة في بريطانيا حينها. فحُكم عليه بعلاج هرموني بالإستروجين، ومات بعد ثلاث سنوات.",
+      "reveal_at": "auto",
+      "duration": 14
+    },
+    {
+      "template": "section",
+      "id": "mcs-9-5-p06",
+      "kicker": "النهاية",
+      "kicker_en": "The end",
+      "title": "تفاحة",
+      "title_en": "An apple",
+      "title_px": 92,
+      "items": [
+        "مات بالسيانيد، وأمّه روت الحادثة",
+        "وقد تحدّث قبل ذلك عن الانتحار بتفاحة مسمومة",
+        "فالطريقة نفسها تتيح لأمّه أن تعتقد أنه حادث",
+        "رجل أسّس العلم وأنقذ بلده، وأخذ حياته في النهاية"
+      ],
+      "narration": "مات بالسيانيد، وأمّه روت الحادثة، وقد تحدّث قبل ذلك عن الانتحار بتفاحة مسمومة. فالطريقة نفسها تتيح لأمّه أن تعتقد أنه حادث.",
+      "reveal_at": "auto",
+      "duration": 12
+    },
+    {
+      "template": "section",
+      "id": "mcs-9-5-p07",
+      "kicker": "السؤال",
+      "kicker_en": "The question",
+      "title": "ما علاقة SAT؟",
+      "title_en": "What has SAT to do with it",
+      "title_px": 84,
+      "items": [
+        "الضرب سريع، والتحليل يبدو صعبًا",
+        "وعليه يقوم أمان RSA",
+        "لكن الدارة الرقمية تُوصف بصيغ قضوية بحجمها",
+        "فاختبار دارة قابليةً للإرضاء هو مسألة SAT نفسها"
+      ],
+      "narration": "الضرب سريع والتحليل يبدو صعبًا، وعليه يقوم أمان RSA. لكن الدارة الرقمية تُوصف بصيغ قضوية بحجمها، فاختبار دارة قابليةً للإرضاء هو مسألة SAT نفسها.",
+      "reveal_at": "auto",
+      "duration": 14
+    },
+    {
+      "template": "section",
+      "id": "mcs-9-5-p08",
+      "kicker": "الدارة",
+      "kicker_en": "The circuit",
+      "title": "مدقّق حاصل ضرب",
+      "title_en": "A product checker",
+      "title_px": 84,
+      "items": [
+        "ابنِ دارة من بوابات AND و OR و NOT",
+        "مدخلاتها تمثيلات ثنائية لعددين وحاصل ضربهما",
+        "وخرجها واحد إن وفقط إن كان الحاصل صحيحًا",
+        "وعدد بواباتها يتناسب مع مربّع الطول"
+      ],
+      "narration": "ابنِ دارة من بوابات AND و OR و NOT، مدخلاتها تمثيلات ثنائية لعددين وحاصل ضربهما، وخرجها واحد إن وفقط إن كان الحاصل صحيحًا. وعدد بواباتها يتناسب مع مربّع الطول.",
+      "reveal_at": "auto",
+      "duration": 15
+    },
+    {
+      "template": "section",
+      "id": "mcs-9-5-p09",
+      "kicker": "التحليل",
+      "kicker_en": "Factoring",
+      "title": "ثبّت الحاصل واطلب العاملين",
+      "title_en": "Fix the product, ask for factors",
+      "title_px": 76,
+      "items": [
+        "ثبّت مدخلات الحاصل على العدد المطلوب تحليله",
+        "ثم اطلب من حلّال SAT إرضاء الدارة",
+        "فأي إرضاء يعطي عاملين صحيحين",
+        "فالتحليل يتحوّل إلى مسألة إرضاء واحدة"
+      ],
+      "narration": "ثبّت مدخلات الحاصل على العدد المطلوب تحليله، ثم اطلب من حلّال SAT إرضاء الدارة. فأي إرضاء يعطي عاملين صحيحين، فالتحليل يتحوّل إلى مسألة إرضاء واحدة.",
+      "reveal_at": "auto",
+      "duration": 14
+    },
+    {
+      "template": "takeaway",
+      "id": "mcs-9-5-p10",
+      "eyebrow": "النتيجة",
+      "eyebrow_en": "The consequence",
+      "title": "SAT كفء يعني لا تشفير",
+      "title_en": "Efficient SAT breaks everything",
+      "title_px": 80,
+      "items": [
+        "إن وُجد اختبار SAT يعمل في زمن كثير الحدود",
+        "انكسر RSA وكل ما يقوم على صعوبة التحليل",
+        "فمسألة تبدو في المنطق تحمل أمن الإنترنت كله",
+        "ولهذا كان سؤال P و NP مسألة عملية لا فلسفية"
+      ],
+      "narration": "إن وُجد اختبار SAT يعمل في زمن كثير الحدود، انكسر RSA وكل ما يقوم على صعوبة التحليل. فمسألة تبدو في المنطق تحمل أمن الإنترنت كله.",
+      "reveal_at": "auto",
+      "duration": 13
+    },
+    {
+      "template": "closing",
+      "id": "mcs-9-5-p11",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الرسوم الموجّهة",
+      "title_en": "Directed graphs",
+      "title_px": 92,
+      "byline": "الفصل العاشر",
+      "url": "/book/mathematics-for-cs/ch10-directed-graphs/index/",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 3.0)",
+      "narration": "بهذا يُختم الفصل، وقد رأيت علم أعداد بلا نفع يصير حصنًا للتجارة كلها. والفصل التالي ينتقل من الأعداد إلى علاقات على مجموعات: الرسوم الموجّهة.",
+      "reveal_at": "auto",
+      "duration": 14
     }
-   ],
-   "narration": "الفصل التاسع، الجزء الخامس: الفكّ والرجل. فكّ التشفير ضربٌ في نظير، ثم رجل بنى هذا كلّه، ويُختم الفصل بسؤال: ما الذي يُسقط التشفير كله؟",
-   "reveal_at": "auto",
-   "duration": 13
+  ],
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch09-number-theory--sec-what-has-sat-got-to-do-with-it.md",
+    "narration_source": "Written for this lesson from the chapter's own sections; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "mcs-9-5-p02",
-   "kicker": "الفكّ",
-   "kicker_en": "Decryption",
-   "title": "اضرب في النظير",
-   "title_en": "Multiply by the inverse",
-   "title_px": 88,
-   "items": [
-    "المشفَّر هو الرسالة مضروبة في المفتاح",
-    "وإن ضربت المشفَّر في نظير المفتاح عادت الرسالة",
-    "لأن المفتاح في نظيره يساوي واحدًا",
-    "فالفكّ يحتاج النظير وحده"
-   ],
-   "narration": "المشفَّر هو الرسالة مضروبة في المفتاح. وإن ضربت المشفَّر في نظير المفتاح عادت الرسالة، لأن المفتاح في نظيره يساوي واحدًا، فالفكّ يحتاج النظير وحده.",
-   "reveal_at": "auto",
-   "duration": 14
-  },
-  {
-   "template": "section",
-   "id": "mcs-9-5-p03",
-   "kicker": "الشرط",
-   "kicker_en": "The condition",
-   "title": "اشترط أن يوجد النظير",
-   "title_en": "Guarantee the inverse exists",
-   "title_px": 84,
-   "items": [
-    "المُسحِق يجد النظير إن وُجد",
-    "وليس لكل عدد نظير في Z_n",
-    "فإن كان المقياس أوّليًّا فكل ما دونه له نظير",
-    "وهذا سبب اختيار قاعدة أوّلية في الإصدار الثاني"
-   ],
-   "narration": "المُسحِق يجد النظير إن وُجد، وليس لكل عدد نظير في Z_n. فإن كان المقياس أوّليًّا فكل ما دونه له نظير، وهذا سبب اختيار قاعدة أوّلية.",
-   "reveal_at": "auto",
-   "duration": 13
-  },
-  {
-   "template": "takeaway",
-   "id": "mcs-9-5-p04",
-   "eyebrow": "الرجل",
-   "eyebrow_en": "The man",
-   "title": "تورنغ",
-   "title_en": "Turing",
-   "title_px": 92,
-   "items": [
-    "كتب في الرابعة والعشرين بحثًا نمذج به الحاسوب رياضيًّا",
-    "فبرهن فورًا أن مسائل لا يستطيع أي حاسوب حلّها",
-    "وذلك عام ١٩٣٦، قبل وجود أي حاسوب إلكتروني",
-    "ثم كسر شفرة Enigma في مركز Bletchley"
-   ],
-   "narration": "كتب تورنغ في الرابعة والعشرين بحثًا نمذج به الحاسوب رياضيًّا، فبرهن فورًا أن مسائل لا يستطيع أي حاسوب حلّها. وذلك عام ١٩٣٦ قبل وجود أي حاسوب إلكتروني، ثم كسر Enigma.",
-   "reveal_at": "auto",
-   "duration": 16
-  },
-  {
-   "template": "section",
-   "id": "mcs-9-5-p05",
-   "kicker": "المحاكمة",
-   "kicker_en": "The trial",
-   "title": "ما جرى بعد الحرب",
-   "title_en": "What happened after",
-   "title_px": 88,
-   "items": [
-    "سُرق منزله، فاعتقل المحقّقون تورنغ نفسه",
-    "لأن المثلية كانت جريمة في بريطانيا حينها",
-    "فحُكم عليه بعلاج هرموني بالإستروجين",
-    "ومات بعد ثلاث سنوات"
-   ],
-   "narration": "سُرق منزله، فاعتقل المحقّقون تورنغ نفسه، لأن المثلية كانت جريمة في بريطانيا حينها. فحُكم عليه بعلاج هرموني بالإستروجين، ومات بعد ثلاث سنوات.",
-   "reveal_at": "auto",
-   "duration": 14
-  },
-  {
-   "template": "section",
-   "id": "mcs-9-5-p06",
-   "kicker": "النهاية",
-   "kicker_en": "The end",
-   "title": "تفاحة",
-   "title_en": "An apple",
-   "title_px": 92,
-   "items": [
-    "مات بالسيانيد، وأمّه روت الحادثة",
-    "وقد تحدّث قبل ذلك عن الانتحار بتفاحة مسمومة",
-    "فالطريقة نفسها تتيح لأمّه أن تعتقد أنه حادث",
-    "رجل أسّس العلم وأنقذ بلده، وأخذ حياته في النهاية"
-   ],
-   "narration": "مات بالسيانيد، وأمّه روت الحادثة، وقد تحدّث قبل ذلك عن الانتحار بتفاحة مسمومة. فالطريقة نفسها تتيح لأمّه أن تعتقد أنه حادث.",
-   "reveal_at": "auto",
-   "duration": 12
-  },
-  {
-   "template": "section",
-   "id": "mcs-9-5-p07",
-   "kicker": "السؤال",
-   "kicker_en": "The question",
-   "title": "ما علاقة SAT؟",
-   "title_en": "What has SAT to do with it",
-   "title_px": 84,
-   "items": [
-    "الضرب سريع، والتحليل يبدو صعبًا",
-    "وعليه يقوم أمان RSA",
-    "لكن الدارة الرقمية تُوصف بصيغ قضوية بحجمها",
-    "فاختبار دارة قابليةً للإرضاء هو مسألة SAT نفسها"
-   ],
-   "narration": "الضرب سريع والتحليل يبدو صعبًا، وعليه يقوم أمان RSA. لكن الدارة الرقمية تُوصف بصيغ قضوية بحجمها، فاختبار دارة قابليةً للإرضاء هو مسألة SAT نفسها.",
-   "reveal_at": "auto",
-   "duration": 14
-  },
-  {
-   "template": "section",
-   "id": "mcs-9-5-p08",
-   "kicker": "الدارة",
-   "kicker_en": "The circuit",
-   "title": "مدقّق حاصل ضرب",
-   "title_en": "A product checker",
-   "title_px": 84,
-   "items": [
-    "ابنِ دارة من بوابات AND و OR و NOT",
-    "مدخلاتها تمثيلات ثنائية لعددين وحاصل ضربهما",
-    "وخرجها واحد إن وفقط إن كان الحاصل صحيحًا",
-    "وعدد بواباتها يتناسب مع مربّع الطول"
-   ],
-   "narration": "ابنِ دارة من بوابات AND و OR و NOT، مدخلاتها تمثيلات ثنائية لعددين وحاصل ضربهما، وخرجها واحد إن وفقط إن كان الحاصل صحيحًا. وعدد بواباتها يتناسب مع مربّع الطول.",
-   "reveal_at": "auto",
-   "duration": 15
-  },
-  {
-   "template": "section",
-   "id": "mcs-9-5-p09",
-   "kicker": "التحليل",
-   "kicker_en": "Factoring",
-   "title": "ثبّت الحاصل واطلب العاملين",
-   "title_en": "Fix the product, ask for factors",
-   "title_px": 76,
-   "items": [
-    "ثبّت مدخلات الحاصل على العدد المطلوب تحليله",
-    "ثم اطلب من حلّال SAT إرضاء الدارة",
-    "فأي إرضاء يعطي عاملين صحيحين",
-    "فالتحليل يتحوّل إلى مسألة إرضاء واحدة"
-   ],
-   "narration": "ثبّت مدخلات الحاصل على العدد المطلوب تحليله، ثم اطلب من حلّال SAT إرضاء الدارة. فأي إرضاء يعطي عاملين صحيحين، فالتحليل يتحوّل إلى مسألة إرضاء واحدة.",
-   "reveal_at": "auto",
-   "duration": 14
-  },
-  {
-   "template": "takeaway",
-   "id": "mcs-9-5-p10",
-   "eyebrow": "النتيجة",
-   "eyebrow_en": "The consequence",
-   "title": "SAT كفء يعني لا تشفير",
-   "title_en": "Efficient SAT breaks everything",
-   "title_px": 80,
-   "items": [
-    "إن وُجد اختبار SAT يعمل في زمن كثير الحدود",
-    "انكسر RSA وكل ما يقوم على صعوبة التحليل",
-    "فمسألة تبدو في المنطق تحمل أمن الإنترنت كله",
-    "ولهذا كان سؤال P و NP مسألة عملية لا فلسفية"
-   ],
-   "narration": "إن وُجد اختبار SAT يعمل في زمن كثير الحدود، انكسر RSA وكل ما يقوم على صعوبة التحليل. فمسألة تبدو في المنطق تحمل أمن الإنترنت كله.",
-   "reveal_at": "auto",
-   "duration": 13
-  },
-  {
-   "template": "closing",
-   "id": "mcs-9-5-p11",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "الرسوم الموجّهة",
-   "title_en": "Directed graphs",
-   "title_px": 92,
-   "byline": "الفصل العاشر",
-   "url": "/book/mathematics-for-cs/ch10-directed-graphs/index/",
-   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
-   "narration": "بهذا يُختم الفصل، وقد رأيت علم أعداد بلا نفع يصير حصنًا للتجارة كلها. والفصل التالي ينتقل من الأعداد إلى علاقات على مجموعات: الرسوم الموجّهة.",
-   "reveal_at": "auto",
-   "duration": 14
-  }
- ],
- "provenance": {
-  "page": "content/mathematics-for-cs/ch09-number-theory--sec-what-has-sat-got-to-do-with-it.md",
-  "narration_source": "Written for this lesson from the chapter's own sections; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

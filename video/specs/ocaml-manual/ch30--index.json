@@ -1,89 +1,89 @@
 {
- "id": "ocaml-manual/ch30",
- "book": "ocaml-manual",
- "title": "30 The standard library (المكتبة القياسية)",
- "head_left": "The OCaml Manual (دليل اللغة)",
- "head_right": "Chapter 30 · The standard library (الفصل الثلاثون: المكتبة القياسية)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/ocaml-manual/ch30--index.md",
-  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "ocaml-manual-ch30-index-p01",
-   "kicker": "ما هي",
-   "kicker_en": "What it is",
-   "title": "وحدات مربوطة لا مفتوحة",
-   "title_en": "Linked, not opened",
-   "items": [
-    "وحدات المكتبة القياسية",
-    "تُربط تلقائيًّا",
-    "ولا تُفتح تلقائيًّا"
-   ],
-   "narration": "المكتبة القياسية هي الوحدات التي توفّر دوالّ إضافية فوق الأنواع المدمجة. وهي تُربط تلقائيًّا بملفات الشيفرة، فلا يُضاف ملف وسيط في مرحلة الربط، لكنّها لا تُفتح تلقائيًّا كما تُفتح المكتبة الأساسية.",
-   "duration": 19.4,
-   "reveal_at": "auto"
+  "id": "ocaml-manual/ch30",
+  "book": "ocaml-manual",
+  "title": "30 The standard library (المكتبة القياسية)",
+  "head_left": "The OCaml Manual (دليل اللغة)",
+  "head_right": "Chapter 30 · The standard library (الفصل الثلاثون: المكتبة القياسية)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
   },
-  {
-   "template": "section",
-   "id": "ocaml-manual-ch30-index-p02",
-   "kicker": "التأهيل",
-   "kicker_en": "Qualifying",
-   "title": "اسم الوحدة قبل الدالّة",
-   "title_en": "Module before function",
-   "items": [
-    "الأسماء تُستعمل مؤهّلة",
-    "أو تُفتح الوحدة صراحةً",
-    "والفتح قرار القارئ"
-   ],
-   "narration": "لأنّ الوحدات لا تُفتح تلقائيًّا، تُستعمل دوالها بأسماء مؤهّلة، أو تُفتح الوحدة صراحةً في الملف. والفتح قرار القارئ، وهو ما يمنع أن تختفي أسماء من تحت يديك بلا سبب ظاهر.",
-   "duration": 18.8,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "ocaml-manual-ch30-index-p03",
-   "kicker": "لماذا هذا الترتيب",
-   "kicker_en": "Why so",
-   "title": "أسماء قليلة في المقدّمة",
-   "title_en": "Few names up front",
-   "items": [
-    "الفتح التلقائي يُدخل أسماء كثيرة",
-    "فتتعارض مع أسماء البرنامج",
-    "والتأهيل يمنع التعارض"
-   ],
-   "narration": "السبب أنّ الفتح التلقائي يُدخل أسماء كثيرة في المقدّمة، فتتعارض مع أسماء البرنامج وتُخفي أخطاء. والتأهيل يمنع التعارض، وثمنه كتابة أطول، وهو ثمن مقبول في مشروع كبير.",
-   "duration": 16.9,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/ocaml-manual/ch30--index.md",
+    "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
   },
-  {
-   "template": "closing",
-   "id": "ocaml-manual-ch30-index-p04",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "واجهة المترجم الأمامية",
-   "title_en": "31 The compiler front-end",
-   "byline": "الفصل التالي · واجهة المترجم الأمامية",
-   "url": "/book/ocaml-manual/ch31/index/",
-   "note": "دليل لغة OCaml — Xavier Leroy, Damien Doligez, Alain Frisch, Jacques Garrigue, Didier Rémy, KC Sivaramakrishnan and Jérôme Vouillon, INRIA (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-SA 4.0",
-   "narration": "في الفصل القادم ننتقل إلى واجهة المترجم الأمامية: كيف تُقرأ شيفرة OCaml وتُعالج قبل الترجمة.",
-   "reveal_at": "auto",
-   "duration": 14
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch30-index-p01",
+      "kicker": "ما هي",
+      "kicker_en": "What it is",
+      "title": "وحدات مربوطة لا مفتوحة",
+      "title_en": "Linked, not opened",
+      "items": [
+        "وحدات المكتبة القياسية",
+        "تُربط تلقائيًّا",
+        "ولا تُفتح تلقائيًّا"
+      ],
+      "narration": "المكتبة القياسية هي الوحدات التي توفّر دوالّ إضافية فوق الأنواع المدمجة. وهي تُربط تلقائيًّا بملفات الشيفرة، فلا يُضاف ملف وسيط في مرحلة الربط، لكنّها لا تُفتح تلقائيًّا كما تُفتح المكتبة الأساسية.",
+      "duration": 19.4,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch30-index-p02",
+      "kicker": "التأهيل",
+      "kicker_en": "Qualifying",
+      "title": "اسم الوحدة قبل الدالّة",
+      "title_en": "Module before function",
+      "items": [
+        "الأسماء تُستعمل مؤهّلة",
+        "أو تُفتح الوحدة صراحةً",
+        "والفتح قرار القارئ"
+      ],
+      "narration": "لأنّ الوحدات لا تُفتح تلقائيًّا، تُستعمل دوالها بأسماء مؤهّلة، أو تُفتح الوحدة صراحةً في الملف. والفتح قرار القارئ، وهو ما يمنع أن تختفي أسماء من تحت يديك بلا سبب ظاهر.",
+      "duration": 18.8,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch30-index-p03",
+      "kicker": "لماذا هذا الترتيب",
+      "kicker_en": "Why so",
+      "title": "أسماء قليلة في المقدّمة",
+      "title_en": "Few names up front",
+      "items": [
+        "الفتح التلقائي يُدخل أسماء كثيرة",
+        "فتتعارض مع أسماء البرنامج",
+        "والتأهيل يمنع التعارض"
+      ],
+      "narration": "السبب أنّ الفتح التلقائي يُدخل أسماء كثيرة في المقدّمة، فتتعارض مع أسماء البرنامج وتُخفي أخطاء. والتأهيل يمنع التعارض، وثمنه كتابة أطول، وهو ثمن مقبول في مشروع كبير.",
+      "duration": 16.9,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "ocaml-manual-ch30-index-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "واجهة المترجم الأمامية",
+      "title_en": "31 The compiler front-end",
+      "byline": "الفصل التالي · واجهة المترجم الأمامية",
+      "url": "/book/ocaml-manual/ch31/index/",
+      "note": "دليل لغة OCaml — Xavier Leroy, Damien Doligez, Alain Frisch, Jacques Garrigue, Didier Rémy, KC Sivaramakrishnan and Jérôme Vouillon, INRIA · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 4.0)",
+      "narration": "في الفصل القادم ننتقل إلى واجهة المترجم الأمامية: كيف تُقرأ شيفرة OCaml وتُعالج قبل الترجمة.",
+      "reveal_at": "auto",
+      "duration": 14
+    }
+  ]
 }

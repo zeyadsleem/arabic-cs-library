@@ -1,106 +1,106 @@
 {
- "id": "hello-algo/chapter_reference--index",
- "book": "hello-algo",
- "title": "References (المراجع)",
- "head_left": "Hello Algo (مرحباً بالخوارزميات)",
- "head_right": "References (المراجع)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/hello-algo/chapter_reference--index.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "hello-algo-reference--index-p01",
-   "kicker": "ما تستند إليه",
-   "kicker_en": "What it rests on",
-   "title": "قائمة مرقّمة",
-   "title_en": "A numbered list",
-   "items": [
-    "المراجع التي بُني عليها الكتاب",
-    "كلٌّ منها مرقّم",
-    "ليُشار إليه في موضعه"
-   ],
-   "narration": "تُختم مادة الكتاب بقائمة مراجع مرقّمة: الكتب والدروس التي استند إليها المؤلف في بناء الفصول. والترقيم ليس زينة، بل أداة إحالة، فإذا احتاج القارئ إلى أصل فكرة رجع إلى المرجع الذي يحمل رقمها.",
-   "duration": 20.6,
-   "reveal_at": "auto"
+  "id": "hello-algo/chapter_reference--index",
+  "book": "hello-algo",
+  "title": "References (المراجع)",
+  "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+  "head_right": "References (المراجع)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-reference--index-p02",
-   "kicker": "كتب مرجعية",
-   "kicker_en": "Classic textbooks",
-   "title": "مقدمة في الخوارزميات",
-   "title_en": "Introduction to Algorithms",
-   "items": [
-    "كتب دراسية كلاسيكية في الخوارزميات",
-    "وبنى البيانات بلغات مختلفة",
-    "وبعضها مترجم إلى العربية"
-   ],
-   "narration": "أكثر ما في القائمة كتب دراسية كلاسيكية: مقدمة في الخوارزميات، وكتاب الخوارزميات، وبنى البيانات بصورها المتعددة بلغة سي وبلس بلس وجافا، وكتب مبسّطة لبنى البيانات. وهي المراجع التي تُقرأ بعد فصل من هذا الكتاب لمن أراد التوسّع، إذ تشرح الموضوع نفسه بمزيد من التفصيل والبراهين.",
-   "duration": 28.1,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "hello-algo-reference--index-p03",
-   "kicker": "مراجع أخرى",
-   "kicker_en": "Other sources",
-   "title": "مقابلات وخبرة عملية",
-   "title_en": "Interviews and practice",
-   "items": [
-    "كتاب في اجتياز مقابلات البرمجة",
-    "وكتاب في جمال بنى البيانات",
-    "فالقائمة تجمع النظرية والتطبيق"
-   ],
-   "narration": "في القائمة أيضًا كتاب في اجتياز مقابلات البرمجة بأسئلته وحلوله، وكتاب في جمال بنى البيانات والخوارزميات. فالقائمة لا تقتصر على المراجع النظرية، بل تجمع ما يُقرأ للفهم وما يُقرأ للتمرين على المسائل، وهو ما يناسب قارئًا يريد أن يستعمل ما تعلّمه.",
-   "duration": 25.6,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/hello-algo/chapter_reference--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-reference--index-p04",
-   "kicker": "كيف تستعملها",
-   "kicker_en": "How to use them",
-   "title": "بعد الفصل لا قبله",
-   "title_en": "After the chapter",
-   "items": [
-    "ارجع إلى المرجع بعد إنهاء فصله",
-    "لا لتحلّ محلّ الكتاب",
-    "فالكتاب تمهيد وهذه المراجع توسّع"
-   ],
-   "narration": "الاستعمال الصحيح للقائمة أن تُقرأ بعد إنهاء الفصل لا قبله: فالكتاب تمهيد يفتح الباب، وهذه المراجع توسّع فيه. ومن رجع إليها بعد فهم الأساس وجد فيها ما لم يستوعبه من قبل، ومن بدأ بها انتهى إلى تفصيل يسبق تمهيده. وبهذه القائمة يُغلق الكتاب، ويبقى القارئ على أول الطريق.",
-   "duration": 30.0,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "hello-algo-reference--index-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "المقدمة",
-   "title_en": "Preface",
-   "title_px": 88,
-   "byline": "الفيديو الأول · المقدمة",
-   "url": "/book/hello-algo/chapter_hello_algo/index/",
-   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "narration": "بهذا ينتهي الكتاب، ونعود إلى صفحته الأولى لنبدأ من جديد.",
-   "reveal_at": "auto",
-   "duration": 14
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hello-algo-reference--index-p01",
+      "kicker": "ما تستند إليه",
+      "kicker_en": "What it rests on",
+      "title": "قائمة مرقّمة",
+      "title_en": "A numbered list",
+      "items": [
+        "المراجع التي بُني عليها الكتاب",
+        "كلٌّ منها مرقّم",
+        "ليُشار إليه في موضعه"
+      ],
+      "narration": "تُختم مادة الكتاب بقائمة مراجع مرقّمة: الكتب والدروس التي استند إليها المؤلف في بناء الفصول. والترقيم ليس زينة، بل أداة إحالة، فإذا احتاج القارئ إلى أصل فكرة رجع إلى المرجع الذي يحمل رقمها.",
+      "duration": 20.6,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-reference--index-p02",
+      "kicker": "كتب مرجعية",
+      "kicker_en": "Classic textbooks",
+      "title": "مقدمة في الخوارزميات",
+      "title_en": "Introduction to Algorithms",
+      "items": [
+        "كتب دراسية كلاسيكية في الخوارزميات",
+        "وبنى البيانات بلغات مختلفة",
+        "وبعضها مترجم إلى العربية"
+      ],
+      "narration": "أكثر ما في القائمة كتب دراسية كلاسيكية: مقدمة في الخوارزميات، وكتاب الخوارزميات، وبنى البيانات بصورها المتعددة بلغة سي وبلس بلس وجافا، وكتب مبسّطة لبنى البيانات. وهي المراجع التي تُقرأ بعد فصل من هذا الكتاب لمن أراد التوسّع، إذ تشرح الموضوع نفسه بمزيد من التفصيل والبراهين.",
+      "duration": 28.1,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-reference--index-p03",
+      "kicker": "مراجع أخرى",
+      "kicker_en": "Other sources",
+      "title": "مقابلات وخبرة عملية",
+      "title_en": "Interviews and practice",
+      "items": [
+        "كتاب في اجتياز مقابلات البرمجة",
+        "وكتاب في جمال بنى البيانات",
+        "فالقائمة تجمع النظرية والتطبيق"
+      ],
+      "narration": "في القائمة أيضًا كتاب في اجتياز مقابلات البرمجة بأسئلته وحلوله، وكتاب في جمال بنى البيانات والخوارزميات. فالقائمة لا تقتصر على المراجع النظرية، بل تجمع ما يُقرأ للفهم وما يُقرأ للتمرين على المسائل، وهو ما يناسب قارئًا يريد أن يستعمل ما تعلّمه.",
+      "duration": 25.6,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-reference--index-p04",
+      "kicker": "كيف تستعملها",
+      "kicker_en": "How to use them",
+      "title": "بعد الفصل لا قبله",
+      "title_en": "After the chapter",
+      "items": [
+        "ارجع إلى المرجع بعد إنهاء فصله",
+        "لا لتحلّ محلّ الكتاب",
+        "فالكتاب تمهيد وهذه المراجع توسّع"
+      ],
+      "narration": "الاستعمال الصحيح للقائمة أن تُقرأ بعد إنهاء الفصل لا قبله: فالكتاب تمهيد يفتح الباب، وهذه المراجع توسّع فيه. ومن رجع إليها بعد فهم الأساس وجد فيها ما لم يستوعبه من قبل، ومن بدأ بها انتهى إلى تفصيل يسبق تمهيده. وبهذه القائمة يُغلق الكتاب، ويبقى القارئ على أول الطريق.",
+      "duration": 30.0,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "hello-algo-reference--index-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المقدمة",
+      "title_en": "Preface",
+      "title_px": 88,
+      "byline": "الفيديو الأول · المقدمة",
+      "url": "/book/hello-algo/chapter_hello_algo/index/",
+      "note": "Hello Algo — krahets · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
+      "narration": "بهذا ينتهي الكتاب، ونعود إلى صفحته الأولى لنبدأ من جديد.",
+      "reveal_at": "auto",
+      "duration": 14
+    }
+  ]
 }

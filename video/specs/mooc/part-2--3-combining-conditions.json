@@ -1,152 +1,152 @@
 {
- "id": "mooc/part-2--3-combining-conditions",
- "book": "mooc",
- "title": "Combining Conditions (دمج الشروط)",
- "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
- "head_right": "Part 2 · Programming Terminology (الجزء 2 · مصطلحات البرمجة)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 3.6
- },
- "scenes": [
-  {
-   "template": "title",
-   "id": "mooc-part-2-3-p01",
-   "eyebrow": "شرطان في سطر",
-   "eyebrow_en": "Two conditions in one line",
-   "title": "دمج الشروط",
-   "title_en": "Combining Conditions",
-   "title_px": 96,
-   "byline": "الجزء 2 · القسم الثالث · دمج الشروط",
-   "lede": "شرط واحد يحمل شرطين: كلاهما صحيح، أو أحدهما يكفي، أو نفي لما بينهما.",
-   "stats": [
+  "id": "mooc/part-2--3-combining-conditions",
+  "book": "mooc",
+  "title": "Combining Conditions (دمج الشروط)",
+  "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+  "head_right": "Part 2 · Programming Terminology (الجزء 2 · مصطلحات البرمجة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.6
+  },
+  "scenes": [
     {
-     "value": "2",
-     "label": "مشغّلان منطقيان أساسيان"
+      "template": "title",
+      "id": "mooc-part-2-3-p01",
+      "eyebrow": "شرطان في سطر",
+      "eyebrow_en": "Two conditions in one line",
+      "title": "دمج الشروط",
+      "title_en": "Combining Conditions",
+      "title_px": 96,
+      "byline": "الجزء 2 · القسم الثالث · دمج الشروط",
+      "lede": "شرط واحد يحمل شرطين: كلاهما صحيح، أو أحدهما يكفي، أو نفي لما بينهما.",
+      "stats": [
+        {
+          "value": "2",
+          "label": "مشغّلان منطقيان أساسيان"
+        },
+        {
+          "value": "1",
+          "label": "نفي يقلب المعنى"
+        },
+        {
+          "value": "0",
+          "label": "حدّ لعمق التداخل"
+        }
+      ],
+      "narration": "أحيانًا لا يكفي شرط واحد: تريد عددًا بين خمسة وثمانية، أو اسمًا من قائمة، أو حالة ليست واحدة بعينها. فنجمع الشروط في تعبير واحد بالمشغّلات المنطقية، ونترك بايثون تحكم على التركيب كله.",
+      "reveal_at": "auto",
+      "duration": 20.38
     },
     {
-     "value": "1",
-     "label": "نفي يقلب المعنى"
+      "template": "section",
+      "id": "mooc-part-2-3-p02",
+      "kicker": "الجزء 2 · القسم الثالث",
+      "kicker_en": "Part 2 · Section 3",
+      "title": "و and أو or",
+      "title_en": "and, or",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "and يشترط صحة الجميع",
+        "or يكفيه شرط واحد",
+        "والنطاق يُكتب بشرطين معًا"
+      ],
+      "narration": "المشغّل and يشترط أن تكون كل الشروط صحيحة في الوقت نفسه، والمشغّل or يكفيه أن يصدق واحد منها. وبهما يُكتب النطاق: عدد أكبر من خمسة وأصغر من ثمانية هو شرطان معًا. أما خارج النطاق فشرطان بينهما or، لأن أحد الطرفين يكفي.",
+      "code": "number = int(input(\"Please type in a number: \"))\n\nif number >= 5 and number <= 8:\n    print(\"The number is between 5 and 8\")\n\nif number < 5 or number > 8:\n    print(\"The number is outside that range\")",
+      "code_caption": "النطاق مرتين: من الداخل ومن الخارج",
+      "reveal_at": "auto",
+      "duration": 26.11
     },
     {
-     "value": "0",
-     "label": "حدّ لعمق التداخل"
+      "template": "section",
+      "id": "mooc-part-2-3-p03",
+      "kicker": "الجزء 2 · القسم الثالث",
+      "kicker_en": "Part 2 · Section 3",
+      "title": "النفي",
+      "title_en": "Negation",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "not يقلب نتيجة التعبير",
+        "فيكفي لتعريف الحالة المقابلة",
+        "والأقواس تحفظ التركيب"
+      ],
+      "narration": "أحيانًا يكون وصف الحالة المقابلة أسهل من وصف الحالة نفسها، وهنا يأتي المشغّل not الذي يقلب نتيجة التعبير كله. وحين تضعه أمام تركيب من شرطين، ضع الأقواس حول التركيب ليكون النفي لما داخله، لا للشرط الأول وحده.",
+      "code": "number = int(input(\"Please type in a number: \"))\n\nif not (number >= 5 and number <= 8):\n    print(\"The number is outside that range\")",
+      "code_caption": "نفي التركيب كله",
+      "reveal_at": "auto",
+      "duration": 23.57
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-2-3-p04",
+      "kicker": "الجزء 2 · القسم الثالث",
+      "kicker_en": "Part 2 · Section 3",
+      "title": "الشروط المتداخلة",
+      "title_en": "Nested conditions",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "جملة شرطية داخل أخرى",
+        "والإزاحة تحدّد أي فرع لأي جملة",
+        "والترتيب يختصر الفحص"
+      ],
+      "narration": "يمكن أن توضع جملة شرطية داخل أخرى، فيُفحص الشرط الثاني فقط بعد نجاح الأول. وهنا تصير الإزاحة أهمّ: هي التي تقول أي فرع ينتمي إلى أي جملة. وكثيرًا ما يختصر دمج الشرطين بالمشغّل and التداخل، فاختر ما يُقرأ أوضح.",
+      "code": "number = int(input(\"Please type in a number: \"))\n\nif number > 0:\n    if number % 2 == 0:\n        print(\"The number is even\")\n    else:\n        print(\"The number is odd\")\nelse:\n    print(\"The number is negative or zero\")",
+      "code_caption": "الشرط الثاني لا يُفحص إلا بعد الأول",
+      "reveal_at": "auto",
+      "duration": 24.84
+    },
+    {
+      "template": "takeaway",
+      "id": "mooc-part-2-3-p05",
+      "eyebrow": "ما يبقى معك",
+      "eyebrow_en": "What stays with you",
+      "title": "ثلاث أدوات للشرط",
+      "title_en": "Three tools for a condition",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 16,
+      "items": [
+        "and للجمع و or للبديل",
+        "not للنفي",
+        "والإزاحة تربط الفروع"
+      ],
+      "narration": "خلاصة: and تجمع الشروط، وor تكتفي بأحدها، وnot تنفي التركيب. والإزاحة هي التي تربط كل فرع بجملته. وبها تكتب شروطًا مركّبة تُقرأ كما تُنطق.",
+      "reveal_at": "auto",
+      "duration": 15.29
+    },
+    {
+      "template": "closing",
+      "id": "mooc-part-2-3-p06",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الحلقات البسيطة",
+      "title_en": "Simple Loops",
+      "title_px": 84,
+      "byline": "الجزء 2 · القسم الرابع · الحلقات البسيطة",
+      "url": "/book/mooc/part-2/4-simple-loops/",
+      "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
+      "narration": "في الصفحة التالية يتوقف البرنامج عن التكرار: الحلقة while، والأمر break.",
+      "reveal_at": "auto",
+      "duration": 10.0
     }
-   ],
-   "narration": "أحيانًا لا يكفي شرط واحد: تريد عددًا بين خمسة وثمانية، أو اسمًا من قائمة، أو حالة ليست واحدة بعينها. فنجمع الشروط في تعبير واحد بالمشغّلات المنطقية، ونترك بايثون تحكم على التركيب كله.",
-   "reveal_at": "auto",
-   "duration": 20.38
+  ],
+  "provenance": {
+    "page": "content/mooc/part-2--3-combining-conditions.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "mooc-part-2-3-p02",
-   "kicker": "الجزء 2 · القسم الثالث",
-   "kicker_en": "Part 2 · Section 3",
-   "title": "و and أو or",
-   "title_en": "and, or",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "and يشترط صحة الجميع",
-    "or يكفيه شرط واحد",
-    "والنطاق يُكتب بشرطين معًا"
-   ],
-   "narration": "المشغّل and يشترط أن تكون كل الشروط صحيحة في الوقت نفسه، والمشغّل or يكفيه أن يصدق واحد منها. وبهما يُكتب النطاق: عدد أكبر من خمسة وأصغر من ثمانية هو شرطان معًا. أما خارج النطاق فشرطان بينهما or، لأن أحد الطرفين يكفي.",
-   "code": "number = int(input(\"Please type in a number: \"))\n\nif number >= 5 and number <= 8:\n    print(\"The number is between 5 and 8\")\n\nif number < 5 or number > 8:\n    print(\"The number is outside that range\")",
-   "code_caption": "النطاق مرتين: من الداخل ومن الخارج",
-   "reveal_at": "auto",
-   "duration": 26.11
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-2-3-p03",
-   "kicker": "الجزء 2 · القسم الثالث",
-   "kicker_en": "Part 2 · Section 3",
-   "title": "النفي",
-   "title_en": "Negation",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "not يقلب نتيجة التعبير",
-    "فيكفي لتعريف الحالة المقابلة",
-    "والأقواس تحفظ التركيب"
-   ],
-   "narration": "أحيانًا يكون وصف الحالة المقابلة أسهل من وصف الحالة نفسها، وهنا يأتي المشغّل not الذي يقلب نتيجة التعبير كله. وحين تضعه أمام تركيب من شرطين، ضع الأقواس حول التركيب ليكون النفي لما داخله، لا للشرط الأول وحده.",
-   "code": "number = int(input(\"Please type in a number: \"))\n\nif not (number >= 5 and number <= 8):\n    print(\"The number is outside that range\")",
-   "code_caption": "نفي التركيب كله",
-   "reveal_at": "auto",
-   "duration": 23.57
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-2-3-p04",
-   "kicker": "الجزء 2 · القسم الثالث",
-   "kicker_en": "Part 2 · Section 3",
-   "title": "الشروط المتداخلة",
-   "title_en": "Nested conditions",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "جملة شرطية داخل أخرى",
-    "والإزاحة تحدّد أي فرع لأي جملة",
-    "والترتيب يختصر الفحص"
-   ],
-   "narration": "يمكن أن توضع جملة شرطية داخل أخرى، فيُفحص الشرط الثاني فقط بعد نجاح الأول. وهنا تصير الإزاحة أهمّ: هي التي تقول أي فرع ينتمي إلى أي جملة. وكثيرًا ما يختصر دمج الشرطين بالمشغّل and التداخل، فاختر ما يُقرأ أوضح.",
-   "code": "number = int(input(\"Please type in a number: \"))\n\nif number > 0:\n    if number % 2 == 0:\n        print(\"The number is even\")\n    else:\n        print(\"The number is odd\")\nelse:\n    print(\"The number is negative or zero\")",
-   "code_caption": "الشرط الثاني لا يُفحص إلا بعد الأول",
-   "reveal_at": "auto",
-   "duration": 24.84
-  },
-  {
-   "template": "takeaway",
-   "id": "mooc-part-2-3-p05",
-   "eyebrow": "ما يبقى معك",
-   "eyebrow_en": "What stays with you",
-   "title": "ثلاث أدوات للشرط",
-   "title_en": "Three tools for a condition",
-   "title_px": 76,
-   "item_px": 34,
-   "item_pad": 16,
-   "items": [
-    "and للجمع و or للبديل",
-    "not للنفي",
-    "والإزاحة تربط الفروع"
-   ],
-   "narration": "خلاصة: and تجمع الشروط، وor تكتفي بأحدها، وnot تنفي التركيب. والإزاحة هي التي تربط كل فرع بجملته. وبها تكتب شروطًا مركّبة تُقرأ كما تُنطق.",
-   "reveal_at": "auto",
-   "duration": 15.29
-  },
-  {
-   "template": "closing",
-   "id": "mooc-part-2-3-p06",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "الحلقات البسيطة",
-   "title_en": "Simple Loops",
-   "title_px": 84,
-   "byline": "الجزء 2 · القسم الرابع · الحلقات البسيطة",
-   "url": "/book/mooc/part-2/4-simple-loops/",
-   "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "narration": "في الصفحة التالية يتوقف البرنامج عن التكرار: الحلقة while، والأمر break.",
-   "reveal_at": "auto",
-   "duration": 10.0
-  }
- ],
- "provenance": {
-  "page": "content/mooc/part-2--3-combining-conditions.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

@@ -1,118 +1,118 @@
 {
- "id": "mathematics-for-cs/12-9-special-walks-and-tours",
- "book": "mathematics-for-cs",
- "title": "Special Walks and Tours (المسارات والجولات الخاصة)",
- "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
- "head_right": "Chapter 12 · Simple Graphs (الفصل الثاني عشر: الرسوم البيانية البسيطة)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 5.878
- },
- "scenes": [
-  {
-   "template": "section",
-   "id": "mcs-12-9-special-walks-and-tours-p01",
-   "kicker": "جولة أويلر",
-   "kicker_en": "Euler tour",
-   "title": "كل حافة مرّة واحدة",
-   "title_en": "Every edge exactly once",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "مشي مغلق يشمل كل حافة مرّة",
-    "وسؤال جسور كونيغسبرغ أصله",
-    "وشرطها درجة كل رأس زوجية"
-   ],
-   "reveal_at": "auto",
-   "duration": 23.352,
-   "narration": "جولة أويلر مشي مغلق يشمل كل حافة مرّة واحدة بالضبط. وهي سؤال جسور كونيغسبرغ نفسه: هل تعبر كل جسر مرّة؟ وللرسم المتصل جولة أويلر إذا وفقط إذا كانت درجة كل رأس زوجية، فالسؤال يُحسم بقراءة الدرجات."
+  "id": "mathematics-for-cs/12-9-special-walks-and-tours",
+  "book": "mathematics-for-cs",
+  "title": "Special Walks and Tours (المسارات والجولات الخاصة)",
+  "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+  "head_right": "Chapter 12 · Simple Graphs (الفصل الثاني عشر: الرسوم البيانية البسيطة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "mcs-12-9-special-walks-and-tours-p02",
-   "kicker": "مسار بلا عودة",
-   "kicker_en": "A trail, not a tour",
-   "title": "رأسان فرديان",
-   "title_en": "Two odd vertices",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "مشي يشمل كل حافة وينتهي في مكان آخر",
-    "يوجد إذا كان رأسان بالضبط درجتهما فردية",
-    "ومخطط المتحف مثال عليه"
-   ],
-   "reveal_at": "auto",
-   "duration": 24.303,
-   "narration": "إذا كان في الرسم رأسان بالضبط درجتهما فردية، فثمة مشي يشمل كل حافة مرّة واحدة لكنه يبدأ وينتهي عند رأسين مختلفين، فلا يكون جولة. ومخطط أرضية المتحف في الصفحة من هذا النوع، فله مشي شامل وليست له جولة."
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 5.878
   },
-  {
-   "template": "section",
-   "id": "mcs-12-9-special-walks-and-tours-p03",
-   "kicker": "دورات هاملتون",
-   "kicker_en": "Hamiltonian cycles",
-   "title": "كل رأس مرّة واحدة",
-   "title_en": "Every vertex exactly once",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "دورة تزور كل رأس مرّة",
-    "ولا توصيف بسيط لها",
-    "ومسألة البائع المتجوّل أصعب صيغة منها"
-   ],
-   "reveal_at": "auto",
-   "duration": 26.846,
-   "narration": "دورة هاملتون تزور كل رأس مرّة واحدة، وهي قريبة الشبه بجولة أويلر لكنها تعسّر منها بكثير: لا توصيف بسيط لها، وتحديد وجودها من فئة مسألة SAT. وإذا أضفنا أوزانًا للحوافّ وطلبنا أرخص دورة هاملتون صارت المسألة مسألة البائع المتجوّل."
+  "scenes": [
+    {
+      "template": "section",
+      "id": "mcs-12-9-special-walks-and-tours-p01",
+      "kicker": "جولة أويلر",
+      "kicker_en": "Euler tour",
+      "title": "كل حافة مرّة واحدة",
+      "title_en": "Every edge exactly once",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "مشي مغلق يشمل كل حافة مرّة",
+        "وسؤال جسور كونيغسبرغ أصله",
+        "وشرطها درجة كل رأس زوجية"
+      ],
+      "reveal_at": "auto",
+      "duration": 23.352,
+      "narration": "جولة أويلر مشي مغلق يشمل كل حافة مرّة واحدة بالضبط. وهي سؤال جسور كونيغسبرغ نفسه: هل تعبر كل جسر مرّة؟ وللرسم المتصل جولة أويلر إذا وفقط إذا كانت درجة كل رأس زوجية، فالسؤال يُحسم بقراءة الدرجات."
+    },
+    {
+      "template": "section",
+      "id": "mcs-12-9-special-walks-and-tours-p02",
+      "kicker": "مسار بلا عودة",
+      "kicker_en": "A trail, not a tour",
+      "title": "رأسان فرديان",
+      "title_en": "Two odd vertices",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "مشي يشمل كل حافة وينتهي في مكان آخر",
+        "يوجد إذا كان رأسان بالضبط درجتهما فردية",
+        "ومخطط المتحف مثال عليه"
+      ],
+      "reveal_at": "auto",
+      "duration": 24.303,
+      "narration": "إذا كان في الرسم رأسان بالضبط درجتهما فردية، فثمة مشي يشمل كل حافة مرّة واحدة لكنه يبدأ وينتهي عند رأسين مختلفين، فلا يكون جولة. ومخطط أرضية المتحف في الصفحة من هذا النوع، فله مشي شامل وليست له جولة."
+    },
+    {
+      "template": "section",
+      "id": "mcs-12-9-special-walks-and-tours-p03",
+      "kicker": "دورات هاملتون",
+      "kicker_en": "Hamiltonian cycles",
+      "title": "كل رأس مرّة واحدة",
+      "title_en": "Every vertex exactly once",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "دورة تزور كل رأس مرّة",
+        "ولا توصيف بسيط لها",
+        "ومسألة البائع المتجوّل أصعب صيغة منها"
+      ],
+      "reveal_at": "auto",
+      "duration": 26.846,
+      "narration": "دورة هاملتون تزور كل رأس مرّة واحدة، وهي قريبة الشبه بجولة أويلر لكنها تعسّر منها بكثير: لا توصيف بسيط لها، وتحديد وجودها من فئة مسألة SAT. وإذا أضفنا أوزانًا للحوافّ وطلبنا أرخص دورة هاملتون صارت المسألة مسألة البائع المتجوّل."
+    },
+    {
+      "template": "takeaway",
+      "id": "mcs-12-9-special-walks-and-tours-p04",
+      "eyebrow": "خلاصة القسم",
+      "eyebrow_en": "What stays with you",
+      "title": "حافة أو رأس",
+      "title_en": "Edges or vertices",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "أويلر: كل حافة مرّة، والشرط الدرجات",
+        "هاملتون: كل رأس مرّة، ولا شرط بسيط",
+        "والبائع المتجوّل أرخص دورة موزونة"
+      ],
+      "reveal_at": "auto",
+      "duration": 24.628,
+      "narration": "الخلاصة: جولة أويلر تشمل كل حافة مرّة ولها شرط بسيط هو زوجية الدرجات، ودورة هاملتون تزور كل رأس مرّة ولا توصيف بسيط لها. ومسألة البائع المتجوّل تطلب أرخص دورة هاملتون في رسم موزون، وهي من أصعب المسائل."
+    },
+    {
+      "template": "closing",
+      "id": "mcs-12-9-special-walks-and-tours-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الرسوم البيانية ذات الاتصال k",
+      "title_en": "k-connected Graphs",
+      "title_px": 78,
+      "byline": "القسم ١٢٫١٠ · الرسوم البيانية ذات الاتصال k",
+      "url": "/book/mathematics-for-cs/ch12-simple-graphs/sec-k-connected-graphs/",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 3.0)",
+      "narration": "في الصفحة التالية الرسوم البيانية ذات الاتصال k.",
+      "reveal_at": "auto",
+      "duration": 8.19
+    }
+  ],
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch12-simple-graphs--sec-special-walks-and-tours.md",
+    "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
   },
-  {
-   "template": "takeaway",
-   "id": "mcs-12-9-special-walks-and-tours-p04",
-   "eyebrow": "خلاصة القسم",
-   "eyebrow_en": "What stays with you",
-   "title": "حافة أو رأس",
-   "title_en": "Edges or vertices",
-   "title_px": 92,
-   "item_px": 38,
-   "item_pad": 20,
-   "items": [
-    "أويلر: كل حافة مرّة، والشرط الدرجات",
-    "هاملتون: كل رأس مرّة، ولا شرط بسيط",
-    "والبائع المتجوّل أرخص دورة موزونة"
-   ],
-   "reveal_at": "auto",
-   "duration": 24.628,
-   "narration": "الخلاصة: جولة أويلر تشمل كل حافة مرّة ولها شرط بسيط هو زوجية الدرجات، ودورة هاملتون تزور كل رأس مرّة ولا توصيف بسيط لها. ومسألة البائع المتجوّل تطلب أرخص دورة هاملتون في رسم موزون، وهي من أصعب المسائل."
-  },
-  {
-   "template": "closing",
-   "id": "mcs-12-9-special-walks-and-tours-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "الرسوم البيانية ذات الاتصال k",
-   "title_en": "k-connected Graphs",
-   "title_px": 78,
-   "byline": "القسم ١٢٫١٠ · الرسوم البيانية ذات الاتصال k",
-   "url": "/book/mathematics-for-cs/ch12-simple-graphs/sec-k-connected-graphs/",
-   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
-   "narration": "في الصفحة التالية الرسوم البيانية ذات الاتصال k.",
-   "reveal_at": "auto",
-   "duration": 8.19
-  }
- ],
- "provenance": {
-  "page": "content/mathematics-for-cs/ch12-simple-graphs--sec-special-walks-and-tours.md",
-  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

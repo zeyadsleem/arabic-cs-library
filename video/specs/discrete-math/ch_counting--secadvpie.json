@@ -1,183 +1,183 @@
 {
- "id": "discrete-math/ch_counting--secadvpie",
- "book": "discrete-math",
- "title": "Advanced Counting Using PIE (العدّ المتقدّم باستخدام مبدأ الاحتواء والاستبعاد)",
- "head_left": "Discrete Mathematics (الرياضيات المتقطعة)",
- "head_right": "Section 3.8 · Advanced Counting Using PIE (القسم 3.8 · العدّ المتقدّم باستخدام مبدأ الاحتواء والاستبعاد)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.02
- },
- "provenance": {
-  "page": "content/discrete-math/ch_counting--secadvpie.md",
-  "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "title",
-   "id": "discrete-math-ch_counting--secadvpie-p01",
-   "eyebrow": "Discrete Mathematics: An Open Introduction",
-   "eyebrow_en": "",
-   "title": "العدّ المتقدّم باستخدام مبدأ الاحتواء والاستبعاد",
-   "title_en": "Advanced Counting Using PIE",
-   "title_px": 104,
-   "byline": "الفصل الثالث · القسم 3.8 · أوسكار ليفن",
-   "lede": "ثلاثة أنواع من المسائل يحلّها المبدأ: تكرار محدود، وتبديلات غير مطابقة، ودوال شاملة.",
-   "stats": [
+  "id": "discrete-math/ch_counting--secadvpie",
+  "book": "discrete-math",
+  "title": "Advanced Counting Using PIE (العدّ المتقدّم باستخدام مبدأ الاحتواء والاستبعاد)",
+  "head_left": "Discrete Mathematics (الرياضيات المتقطعة)",
+  "head_right": "Section 3.8 · Advanced Counting Using PIE (القسم 3.8 · العدّ المتقدّم باستخدام مبدأ الاحتواء والاستبعاد)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.02
+  },
+  "provenance": {
+    "page": "content/discrete-math/ch_counting--secadvpie.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
     {
-     "value": "3",
-     "label": "أهداف"
+      "template": "title",
+      "id": "discrete-math-ch_counting--secadvpie-p01",
+      "eyebrow": "Discrete Mathematics: An Open Introduction",
+      "eyebrow_en": "",
+      "title": "العدّ المتقدّم باستخدام مبدأ الاحتواء والاستبعاد",
+      "title_en": "Advanced Counting Using PIE",
+      "title_px": 104,
+      "byline": "الفصل الثالث · القسم 3.8 · أوسكار ليفن",
+      "lede": "ثلاثة أنواع من المسائل يحلّها المبدأ: تكرار محدود، وتبديلات غير مطابقة، ودوال شاملة.",
+      "stats": [
+        {
+          "value": "3",
+          "label": "أهداف"
+        },
+        {
+          "value": "3.8",
+          "label": "القسم"
+        },
+        {
+          "value": "11",
+          "label": "فطيرة"
+        }
+      ],
+      "reveal_at": "auto",
+      "duration": 24.6,
+      "narration": "القسم الثامن: العدّ المتقدّم باستخدام مبدأ الاحتواء والاستبعاد. يبدأ بمسألة فطائر بحدود، ثم يطبّق المبدأ على تكرار محدود، وتبديلات غير مطابقة، ودوال شاملة. والطريقة واحدة في الثلاثة: اعدّ المخالفة واطرحها من الكل."
     },
     {
-     "value": "3.8",
-     "label": "القسم"
+      "template": "section",
+      "id": "discrete-math-ch_counting--secadvpie-p02",
+      "kicker": "المسألة",
+      "title": "فطائر الليمون",
+      "title_en": "Lemon pies",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "إحدى عشرة فطيرة",
+        "على أربعة أطفال",
+        "ولكل طفل حدّ"
+      ],
+      "narration": "مسألة الاستكشاف: لديك إحدى عشرة فطيرة ليمون صغيرة متطابقة توزّعها على أربعة أطفال، لكنك لا تريد أن يأخذ أحدهم أكثر من حدّ معيّن. فالسؤال توزيع بحدود، وهذا ما لا تحلّه العصي والحصى مباشرة. فالحلّ أن تبدأ بالتوزيع بلا حدود ثم تستبعد ما يخالف.",
+      "reveal_at": "auto",
+      "duration": 32.0,
+      "kicker_en": "The problem"
     },
     {
-     "value": "11",
-     "label": "فطيرة"
+      "template": "section",
+      "id": "discrete-math-ch_counting--secadvpie-p03",
+      "kicker": "التكرار",
+      "title": "تكرار محدود",
+      "title_en": "Bounded repetition",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "ابدأ بلا حدود",
+        "ثم اطرح الحالات المخالفة",
+        "وأعد إضافة المتقاطعة"
+      ],
+      "narration": "الهدف الأول أن تطبّق المبدأ على مجموعات متعدّدة ذات تكرار محدود. والطريقة: اعدّ التوزيعات بلا حدود، ثم اطرح التي يخالف فيها طفل واحد الحدّ، ثم أعد إضافة التي يخالف فيها اثنان. فالمبدأ يعمل على المخالفات لا على المطابقات، وهذا انعكاس في التفكير.",
+      "reveal_at": "auto",
+      "duration": 32.0,
+      "kicker_en": "Repetition"
+    },
+    {
+      "template": "section",
+      "id": "discrete-math-ch_counting--secadvpie-p04",
+      "kicker": "التبديلات",
+      "title": "التبديلات غير المطابقة",
+      "title_en": "Derangements",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "ترتيب لا يبقى فيه شيء في موضعه",
+        "فنطرح ما يبقى",
+        "بالاحتواء والاستبعاد"
+      ],
+      "narration": "الهدف الثاني أن تطبّق المبدأ على التبديلات غير المطابقة، وهي ترتيب لعناصر بحيث لا يبقى أي عنصر في موضعه الأصلي. والحساب يبدأ من كل التبديلات ثم يطرح التي يبقى فيها عنصر أو أكثر، بالتبادل. فالنتيجة صيغة شهيرة تُبرهن هنا تركيبيًّا لا جبريًّا.",
+      "reveal_at": "auto",
+      "duration": 32.0,
+      "kicker_en": "Swaps"
+    },
+    {
+      "template": "section",
+      "id": "discrete-math-ch_counting--secadvpie-p05",
+      "kicker": "الشاملة",
+      "title": "الدوال الشاملة",
+      "title_en": "Surjective functions",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "دالة تغطي كل عنصر في المدى",
+        "فلا يبقى عنصر بلا سابق",
+        "فالمبدأ يعدّها"
+      ],
+      "narration": "الهدف الثالث أن تطبّق المبدأ على الدوال الشاملة، أي الدوال التي لكل عنصر في المدى سابق واحد على الأقل. فتبدأ من كل الدوال ثم تستبعد التي تترك عنصرًا بلا سابق، بالتبادل. فالمسألة نفسها بلغة الدوال. وهذا يبيّن أن المبدأ أداة عامة لا حيلة لمسألة واحدة.",
+      "reveal_at": "auto",
+      "duration": 32.0,
+      "kicker_en": "Inclusive"
+    },
+    {
+      "template": "section",
+      "id": "discrete-math-ch_counting--secadvpie-p06",
+      "kicker": "الانعكاس",
+      "title": "اعدد المخالفة",
+      "title_en": "Count the violation",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "المبدأ يعدّ ما لا تريده",
+        "ثم يطرحه من الكل",
+        "فاعكس سؤالك أولًا"
+      ],
+      "narration": "الطريقة نفسها في الأنواع الثلاثة: عُدّ ما لا تريده واطرحه. فقبل أن تبدأ، أعِد صياغة السؤال بصورة مخالفة: ما الذي يجعل التوزيع مرفوضًا؟ فمن لم يعرف المخالفة لم يستطع استعمال المبدأ، ووقف أمام مسألة تبدو بلا باب. فالتفكير في النقيض هو المهارة.",
+      "reveal_at": "auto",
+      "duration": 32.0,
+      "kicker_en": "Reflection"
+    },
+    {
+      "template": "takeaway",
+      "id": "discrete-math-ch_counting--secadvpie-p07",
+      "eyebrow": "خلاصة القسم",
+      "eyebrow_en": "What stays with you",
+      "title": "اعدد المخالفة",
+      "title_en": "Count the violation",
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "تكرار محدود",
+        "وتبديلات غير مطابقة",
+        "ودوال شاملة"
+      ],
+      "narration": "الخلاصة: مبدأ الاحتواء والاستبعاد المتقدّم يحلّ ثلاثة أنواع: تكرار محدود، وتبديلات غير مطابقة، ودوال شاملة. والطريقة واحدة: اعدّ المخالفة واطرحها. فالمهارة في صياغة المخالفة لا في الحساب.",
+      "reveal_at": "auto",
+      "duration": 20.8
+    },
+    {
+      "template": "closing",
+      "id": "discrete-math-ch_counting--secadvpie-p08",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "خلاصة الفصل",
+      "title_en": "Chapter Summary",
+      "title_px": 92,
+      "byline": "القسم التالي · خلاصة الفصل",
+      "url": "/book/discrete-math/ch_counting/seccount-conc/",
+      "note": "الرياضيات المتقطعة: مقدمة مفتوحة — Oscar Levin · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
+      "narration": "في القسم التالي خلاصة الفصل.",
+      "reveal_at": "auto",
+      "duration": 18
     }
-   ],
-   "reveal_at": "auto",
-   "duration": 24.6,
-   "narration": "القسم الثامن: العدّ المتقدّم باستخدام مبدأ الاحتواء والاستبعاد. يبدأ بمسألة فطائر بحدود، ثم يطبّق المبدأ على تكرار محدود، وتبديلات غير مطابقة، ودوال شاملة. والطريقة واحدة في الثلاثة: اعدّ المخالفة واطرحها من الكل."
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_counting--secadvpie-p02",
-   "kicker": "المسألة",
-   "title": "فطائر الليمون",
-   "title_en": "Lemon pies",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "إحدى عشرة فطيرة",
-    "على أربعة أطفال",
-    "ولكل طفل حدّ"
-   ],
-   "narration": "مسألة الاستكشاف: لديك إحدى عشرة فطيرة ليمون صغيرة متطابقة توزّعها على أربعة أطفال، لكنك لا تريد أن يأخذ أحدهم أكثر من حدّ معيّن. فالسؤال توزيع بحدود، وهذا ما لا تحلّه العصي والحصى مباشرة. فالحلّ أن تبدأ بالتوزيع بلا حدود ثم تستبعد ما يخالف.",
-   "reveal_at": "auto",
-   "duration": 32.0,
-   "kicker_en": "The problem"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_counting--secadvpie-p03",
-   "kicker": "التكرار",
-   "title": "تكرار محدود",
-   "title_en": "Bounded repetition",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "ابدأ بلا حدود",
-    "ثم اطرح الحالات المخالفة",
-    "وأعد إضافة المتقاطعة"
-   ],
-   "narration": "الهدف الأول أن تطبّق المبدأ على مجموعات متعدّدة ذات تكرار محدود. والطريقة: اعدّ التوزيعات بلا حدود، ثم اطرح التي يخالف فيها طفل واحد الحدّ، ثم أعد إضافة التي يخالف فيها اثنان. فالمبدأ يعمل على المخالفات لا على المطابقات، وهذا انعكاس في التفكير.",
-   "reveal_at": "auto",
-   "duration": 32.0,
-   "kicker_en": "Repetition"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_counting--secadvpie-p04",
-   "kicker": "التبديلات",
-   "title": "التبديلات غير المطابقة",
-   "title_en": "Derangements",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "ترتيب لا يبقى فيه شيء في موضعه",
-    "فنطرح ما يبقى",
-    "بالاحتواء والاستبعاد"
-   ],
-   "narration": "الهدف الثاني أن تطبّق المبدأ على التبديلات غير المطابقة، وهي ترتيب لعناصر بحيث لا يبقى أي عنصر في موضعه الأصلي. والحساب يبدأ من كل التبديلات ثم يطرح التي يبقى فيها عنصر أو أكثر، بالتبادل. فالنتيجة صيغة شهيرة تُبرهن هنا تركيبيًّا لا جبريًّا.",
-   "reveal_at": "auto",
-   "duration": 32.0,
-   "kicker_en": "Swaps"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_counting--secadvpie-p05",
-   "kicker": "الشاملة",
-   "title": "الدوال الشاملة",
-   "title_en": "Surjective functions",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "دالة تغطي كل عنصر في المدى",
-    "فلا يبقى عنصر بلا سابق",
-    "فالمبدأ يعدّها"
-   ],
-   "narration": "الهدف الثالث أن تطبّق المبدأ على الدوال الشاملة، أي الدوال التي لكل عنصر في المدى سابق واحد على الأقل. فتبدأ من كل الدوال ثم تستبعد التي تترك عنصرًا بلا سابق، بالتبادل. فالمسألة نفسها بلغة الدوال. وهذا يبيّن أن المبدأ أداة عامة لا حيلة لمسألة واحدة.",
-   "reveal_at": "auto",
-   "duration": 32.0,
-   "kicker_en": "Inclusive"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_counting--secadvpie-p06",
-   "kicker": "الانعكاس",
-   "title": "اعدد المخالفة",
-   "title_en": "Count the violation",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "المبدأ يعدّ ما لا تريده",
-    "ثم يطرحه من الكل",
-    "فاعكس سؤالك أولًا"
-   ],
-   "narration": "الطريقة نفسها في الأنواع الثلاثة: عُدّ ما لا تريده واطرحه. فقبل أن تبدأ، أعِد صياغة السؤال بصورة مخالفة: ما الذي يجعل التوزيع مرفوضًا؟ فمن لم يعرف المخالفة لم يستطع استعمال المبدأ، ووقف أمام مسألة تبدو بلا باب. فالتفكير في النقيض هو المهارة.",
-   "reveal_at": "auto",
-   "duration": 32.0,
-   "kicker_en": "Reflection"
-  },
-  {
-   "template": "takeaway",
-   "id": "discrete-math-ch_counting--secadvpie-p07",
-   "eyebrow": "خلاصة القسم",
-   "eyebrow_en": "What stays with you",
-   "title": "اعدد المخالفة",
-   "title_en": "Count the violation",
-   "item_px": 38,
-   "item_pad": 20,
-   "items": [
-    "تكرار محدود",
-    "وتبديلات غير مطابقة",
-    "ودوال شاملة"
-   ],
-   "narration": "الخلاصة: مبدأ الاحتواء والاستبعاد المتقدّم يحلّ ثلاثة أنواع: تكرار محدود، وتبديلات غير مطابقة، ودوال شاملة. والطريقة واحدة: اعدّ المخالفة واطرحها. فالمهارة في صياغة المخالفة لا في الحساب.",
-   "reveal_at": "auto",
-   "duration": 20.8
-  },
-  {
-   "template": "closing",
-   "id": "discrete-math-ch_counting--secadvpie-p08",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "خلاصة الفصل",
-   "title_en": "Chapter Summary",
-   "title_px": 92,
-   "byline": "القسم التالي · خلاصة الفصل",
-   "url": "/book/discrete-math/ch_counting/seccount-conc/",
-   "note": "الرياضيات المتقطعة: مقدمة مفتوحة — Oscar Levin (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "narration": "في القسم التالي خلاصة الفصل.",
-   "reveal_at": "auto",
-   "duration": 18
-  }
- ]
+  ]
 }

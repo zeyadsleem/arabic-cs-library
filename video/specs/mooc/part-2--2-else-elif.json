@@ -1,150 +1,150 @@
 {
- "id": "mooc/part-2--2-else-elif",
- "book": "mooc",
- "title": "Else Elif (المزيد عن الجمل الشرطية)",
- "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
- "head_right": "Part 2 · Programming Terminology (الجزء 2 · مصطلحات البرمجة)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 3.6
- },
- "scenes": [
-  {
-   "template": "title",
-   "id": "mooc-part-2-2-p01",
-   "eyebrow": "فرعان أو أكثر",
-   "eyebrow_en": "Two branches or more",
-   "title": "المزيد عن الجمل الشرطية",
-   "title_en": "Else Elif",
-   "title_px": 96,
-   "byline": "الجزء 2 · القسم الثاني · المزيد عن الجمل الشرطية",
-   "lede": "بدل جملتين شرطيتين متقابلتين، فرع واحد يكمل الآخر، وفروع بديلة بينهما.",
-   "stats": [
+  "id": "mooc/part-2--2-else-elif",
+  "book": "mooc",
+  "title": "Else Elif (المزيد عن الجمل الشرطية)",
+  "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+  "head_right": "Part 2 · Programming Terminology (الجزء 2 · مصطلحات البرمجة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.6
+  },
+  "scenes": [
     {
-     "value": "1",
-     "label": "فرع else يغطّي الباقي"
+      "template": "title",
+      "id": "mooc-part-2-2-p01",
+      "eyebrow": "فرعان أو أكثر",
+      "eyebrow_en": "Two branches or more",
+      "title": "المزيد عن الجمل الشرطية",
+      "title_en": "Else Elif",
+      "title_px": 96,
+      "byline": "الجزء 2 · القسم الثاني · المزيد عن الجمل الشرطية",
+      "lede": "بدل جملتين شرطيتين متقابلتين، فرع واحد يكمل الآخر، وفروع بديلة بينهما.",
+      "stats": [
+        {
+          "value": "1",
+          "label": "فرع else يغطّي الباقي"
+        },
+        {
+          "value": "0",
+          "label": "حدّ لعدد فروع elif"
+        },
+        {
+          "value": "1",
+          "label": "فرع يُنفَّذ في كل مرة"
+        }
+      ],
+      "narration": "حين يكون أمام البرنامج خياران متقابلان، لا حاجة إلى جملتين شرطيتين: جملة واحدة وفرع آخر يكملها. وحين تكون الخيارات أكثر من خيارين، يأتي الفرع البديل. وفي هذا القسم نضيف الاثنين إلى الجملة الشرطية التي عرفناها.",
+      "reveal_at": "auto",
+      "duration": 22.29
     },
     {
-     "value": "0",
-     "label": "حدّ لعدد فروع elif"
+      "template": "section",
+      "id": "mooc-part-2-2-p02",
+      "kicker": "الجزء 2 · القسم الثاني",
+      "kicker_en": "Part 2 · Section 2",
+      "title": "فرع يكمل الشرط",
+      "title_en": "The else branch",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "else يعمل حين يخيب الشرط",
+        "ولا يقبل شرطًا بعده",
+        "فيكتمل القرار بفرعين"
+      ],
+      "narration": "إذا كان الشرط خاطئًا فغالبًا نريد فعلًا آخر، لا أن نمرّ بلا شيء. هنا يأتي فرع else: كلمة واحدة تفتح كتلة تُنفَّذ حين يخيب الشرط، ولا تأخذ شرطًا ولا نقطتين بعد شرط. وبفرعين متقابلين تُغطّى الحالتان، ولا تبقى حالة بلا جواب.",
+      "code": "number = int(input(\"Please type in a number: \"))\n\nif number % 2 == 0:\n    print(\"The number is even\")\nelse:\n    print(\"The number is odd\")",
+      "code_caption": "زوجي أو فردي، ولا ثالث",
+      "reveal_at": "auto",
+      "duration": 26.11
     },
     {
-     "value": "1",
-     "label": "فرع يُنفَّذ في كل مرة"
+      "template": "section",
+      "id": "mooc-part-2-2-p03",
+      "kicker": "الجزء 2 · القسم الثاني",
+      "kicker_en": "Part 2 · Section 2",
+      "title": "الفروع البديلة",
+      "title_en": "The elif branch",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "elif بديل للشرط الأصلي",
+        "ولا يُفحص إلا بعد فشل ما قبله",
+        "ويمكن تكراره بلا حدّ"
+      ],
+      "narration": "أما إذا كانت الحالات ثلاثًا، كفوز المضيف أو فوز الضيف أو التعادل، فالفرع البديل elif هو الجواب: شرط جديد يُفحص فقط إذا خاب كل ما قبله. ويمكن أن تتكرر فروع elif بلا حدّ، وليس فرع else إلزاميًا، لكن واحدًا من الفروع سيُنفَّذ في كل الأحوال.",
+      "code": "goals_home = int(input(\"Home goals scored: \"))\ngoals_away = int(input(\"Away goals scored: \"))\n\nif goals_home > goals_away:\n    print(\"The home team won!\")\nelif goals_away > goals_home:\n    print(\"The away team won!\")\nelse:\n    print(\"It is a tie!\")",
+      "code_caption": "ثلاثة فروع، واحد يعمل",
+      "reveal_at": "auto",
+      "duration": 28.66
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-2-2-p04",
+      "kicker": "الجزء 2 · القسم الثاني",
+      "kicker_en": "Part 2 · Section 2",
+      "title": "الترتيب يهمّ",
+      "title_en": "Order matters",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "الفحص من الأعلى إلى الأسفل",
+        "وأول شرط يصدق يحسم الأمر",
+        "فضع الأخصّ قبل الأعمّ"
+      ],
+      "narration": "الفروع تُفحص بالترتيب من الأعلى إلى الأسفل، وأول شرط يصدق يُنفَّذ ويُغلق الباب على ما بعده. ولهذا يهمّ الترتيب: لو بدأت بالشرط الأعمّ لابتلع الحالات التي تريدها للفرع الأخصّ. رتّب شروطك من الأضيق إلى الأوسع.",
+      "reveal_at": "auto",
+      "duration": 22.29
+    },
+    {
+      "template": "takeaway",
+      "id": "mooc-part-2-2-p05",
+      "eyebrow": "ما يبقى معك",
+      "eyebrow_en": "What stays with you",
+      "title": "قرار واحد من فروع",
+      "title_en": "One decision, many branches",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 16,
+      "items": [
+        "else يغطّي الحالة المقابلة",
+        "elif يضيف حالة بينهما",
+        "والفحص بالترتيب حتى يصدق شرط"
+      ],
+      "narration": "خلاصة: else يغطّي ما يقابل الشرط، وelif يضيف حالة بين الحالتين، والفحص يجري بالترتيب حتى يصدق أول شرط. وبهذا تصير الجملة الشرطية قرارًا واحدًا بين فروع، لا مجموعة قرارات متفرقة.",
+      "reveal_at": "auto",
+      "duration": 19.11
+    },
+    {
+      "template": "closing",
+      "id": "mooc-part-2-2-p06",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "دمج الشروط",
+      "title_en": "Combining Conditions",
+      "title_px": 84,
+      "byline": "الجزء 2 · القسم الثالث · دمج الشروط",
+      "url": "/book/mooc/part-2/3-combining-conditions/",
+      "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
+      "narration": "في الصفحة التالية نجمع شرطين في شرط واحد، بالمشغّلين and و or.",
+      "reveal_at": "auto",
+      "duration": 10.0
     }
-   ],
-   "narration": "حين يكون أمام البرنامج خياران متقابلان، لا حاجة إلى جملتين شرطيتين: جملة واحدة وفرع آخر يكملها. وحين تكون الخيارات أكثر من خيارين، يأتي الفرع البديل. وفي هذا القسم نضيف الاثنين إلى الجملة الشرطية التي عرفناها.",
-   "reveal_at": "auto",
-   "duration": 22.29
+  ],
+  "provenance": {
+    "page": "content/mooc/part-2--2-else-elif.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "mooc-part-2-2-p02",
-   "kicker": "الجزء 2 · القسم الثاني",
-   "kicker_en": "Part 2 · Section 2",
-   "title": "فرع يكمل الشرط",
-   "title_en": "The else branch",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "else يعمل حين يخيب الشرط",
-    "ولا يقبل شرطًا بعده",
-    "فيكتمل القرار بفرعين"
-   ],
-   "narration": "إذا كان الشرط خاطئًا فغالبًا نريد فعلًا آخر، لا أن نمرّ بلا شيء. هنا يأتي فرع else: كلمة واحدة تفتح كتلة تُنفَّذ حين يخيب الشرط، ولا تأخذ شرطًا ولا نقطتين بعد شرط. وبفرعين متقابلين تُغطّى الحالتان، ولا تبقى حالة بلا جواب.",
-   "code": "number = int(input(\"Please type in a number: \"))\n\nif number % 2 == 0:\n    print(\"The number is even\")\nelse:\n    print(\"The number is odd\")",
-   "code_caption": "زوجي أو فردي، ولا ثالث",
-   "reveal_at": "auto",
-   "duration": 26.11
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-2-2-p03",
-   "kicker": "الجزء 2 · القسم الثاني",
-   "kicker_en": "Part 2 · Section 2",
-   "title": "الفروع البديلة",
-   "title_en": "The elif branch",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "elif بديل للشرط الأصلي",
-    "ولا يُفحص إلا بعد فشل ما قبله",
-    "ويمكن تكراره بلا حدّ"
-   ],
-   "narration": "أما إذا كانت الحالات ثلاثًا، كفوز المضيف أو فوز الضيف أو التعادل، فالفرع البديل elif هو الجواب: شرط جديد يُفحص فقط إذا خاب كل ما قبله. ويمكن أن تتكرر فروع elif بلا حدّ، وليس فرع else إلزاميًا، لكن واحدًا من الفروع سيُنفَّذ في كل الأحوال.",
-   "code": "goals_home = int(input(\"Home goals scored: \"))\ngoals_away = int(input(\"Away goals scored: \"))\n\nif goals_home > goals_away:\n    print(\"The home team won!\")\nelif goals_away > goals_home:\n    print(\"The away team won!\")\nelse:\n    print(\"It is a tie!\")",
-   "code_caption": "ثلاثة فروع، واحد يعمل",
-   "reveal_at": "auto",
-   "duration": 28.66
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-2-2-p04",
-   "kicker": "الجزء 2 · القسم الثاني",
-   "kicker_en": "Part 2 · Section 2",
-   "title": "الترتيب يهمّ",
-   "title_en": "Order matters",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "الفحص من الأعلى إلى الأسفل",
-    "وأول شرط يصدق يحسم الأمر",
-    "فضع الأخصّ قبل الأعمّ"
-   ],
-   "narration": "الفروع تُفحص بالترتيب من الأعلى إلى الأسفل، وأول شرط يصدق يُنفَّذ ويُغلق الباب على ما بعده. ولهذا يهمّ الترتيب: لو بدأت بالشرط الأعمّ لابتلع الحالات التي تريدها للفرع الأخصّ. رتّب شروطك من الأضيق إلى الأوسع.",
-   "reveal_at": "auto",
-   "duration": 22.29
-  },
-  {
-   "template": "takeaway",
-   "id": "mooc-part-2-2-p05",
-   "eyebrow": "ما يبقى معك",
-   "eyebrow_en": "What stays with you",
-   "title": "قرار واحد من فروع",
-   "title_en": "One decision, many branches",
-   "title_px": 76,
-   "item_px": 34,
-   "item_pad": 16,
-   "items": [
-    "else يغطّي الحالة المقابلة",
-    "elif يضيف حالة بينهما",
-    "والفحص بالترتيب حتى يصدق شرط"
-   ],
-   "narration": "خلاصة: else يغطّي ما يقابل الشرط، وelif يضيف حالة بين الحالتين، والفحص يجري بالترتيب حتى يصدق أول شرط. وبهذا تصير الجملة الشرطية قرارًا واحدًا بين فروع، لا مجموعة قرارات متفرقة.",
-   "reveal_at": "auto",
-   "duration": 19.11
-  },
-  {
-   "template": "closing",
-   "id": "mooc-part-2-2-p06",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "دمج الشروط",
-   "title_en": "Combining Conditions",
-   "title_px": 84,
-   "byline": "الجزء 2 · القسم الثالث · دمج الشروط",
-   "url": "/book/mooc/part-2/3-combining-conditions/",
-   "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "narration": "في الصفحة التالية نجمع شرطين في شرط واحد، بالمشغّلين and و or.",
-   "reveal_at": "auto",
-   "duration": 10.0
-  }
- ],
- "provenance": {
-  "page": "content/mooc/part-2--2-else-elif.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

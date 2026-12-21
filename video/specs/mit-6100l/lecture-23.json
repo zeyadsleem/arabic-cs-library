@@ -1,239 +1,239 @@
 {
- "id": "mit-6100l/lecture-23-complexity-classes",
- "book": "mit-6100l",
- "title": "Lecture 23: Complexity classes in practice (المحاضرة 23: أمثلة على أصناف التعقيد)",
- "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
- "head_right": "Lecture 23 · Complexity classes in practice",
- "voice": {
-  "name": "Achird",
-  "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 3.304
- },
- "provenance": {
-  "page": "content/mit-6100l/lecture-23--index.md",
-  "narration_source": "Achird reading of the narration text in this spec; card copy and every code block quoted from content/mit-6100l/lecture-23--notes.md"
- },
- "scenes": [
-  {
-   "template": "title",
-   "eyebrow": "MIT 6.100L",
-   "eyebrow_en": "",
-   "title": "أمثلة على أصناف التعقيد",
-   "title_en": "Complexity classes in practice",
-   "title_px": 66,
-   "byline": "المحاضرة 23 · د. آنا بيل",
-   "lede": "نأخذ الثيتا إلى الشيفرة: ثابت، وخطي، وتربيعي، وأُسّي.",
-   "stats": [
+  "id": "mit-6100l/lecture-23-complexity-classes",
+  "book": "mit-6100l",
+  "title": "Lecture 23: Complexity classes in practice (المحاضرة 23: أمثلة على أصناف التعقيد)",
+  "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+  "head_right": "Lecture 23 · Complexity classes in practice",
+  "voice": {
+    "name": "Achird",
+    "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.304
+  },
+  "provenance": {
+    "page": "content/mit-6100l/lecture-23--index.md",
+    "narration_source": "Achird reading of the narration text in this spec; card copy and every code block quoted from content/mit-6100l/lecture-23--notes.md"
+  },
+  "scenes": [
     {
-     "value": "69",
-     "label": "شريحة في المحاضرة"
+      "template": "title",
+      "eyebrow": "MIT 6.100L",
+      "eyebrow_en": "",
+      "title": "أمثلة على أصناف التعقيد",
+      "title_en": "Complexity classes in practice",
+      "title_px": 66,
+      "byline": "المحاضرة 23 · د. آنا بيل",
+      "lede": "نأخذ الثيتا إلى الشيفرة: ثابت، وخطي، وتربيعي، وأُسّي.",
+      "stats": [
+        {
+          "value": "69",
+          "label": "شريحة في المحاضرة"
+        },
+        {
+          "value": "Theta",
+          "label": "رمز الرتبة"
+        }
+      ],
+      "id": "mit-6100l-l23-p01",
+      "reveal_at": "auto",
+      "narration": "المحاضرة الثالثة والعشرون أمثلة على أصناف التعقيد. سنأخذ الرتبة إلى الشيفرة ونصنّف برامج حقيقية.",
+      "duration": 10.36
     },
     {
-     "value": "Theta",
-     "label": "رمز الرتبة"
+      "template": "section",
+      "kicker": "من جديد",
+      "kicker_en": "Recall",
+      "title": "نُسقط ما لا يهيمن",
+      "title_en": "Drop what does not dominate",
+      "title_px": 70,
+      "item_px": 32,
+      "item_pad": 16,
+      "items": [
+        "ننظر إلى الحد الذي يهيمن",
+        "ونُسقط الثوابت الجمعية والضربية",
+        "فتبقى أصناف قليلة"
+      ],
+      "id": "mit-6100l-l23-p02",
+      "reveal_at": "auto",
+      "narration": "نتذكّر أن التعقيد التقاربي ينظر إلى الحد الذي يهيمن على الدالة. نسقط الثوابت الجمعية والضربية، فينتهي الأمر إلى عدد قليل من الأصناف.",
+      "duration": 11.08
+    },
+    {
+      "template": "section",
+      "kicker": "ثابت",
+      "kicker_en": "Constant",
+      "title": "لا يعتمد على المدخل",
+      "title_en": "Independent of the input",
+      "title_px": 70,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "عدد التكرارات ثابت",
+        "والفهرسة والإلحاق والبحث في قاموس",
+        "كلها زمن ثابت في بايثون"
+      ],
+      "id": "mit-6100l-l23-p03",
+      "reveal_at": "auto",
+      "narration": "التعقيد الثابت لا يعتمد على حجم المدخل. قد توجد فيه حلقة، لكن عدد تكراراتها ثابت، وكذلك الفهرسة في قائمة والبحث في قاموس.",
+      "duration": 10.76
+    },
+    {
+      "template": "section",
+      "kicker": "مثال ثابت",
+      "kicker_en": "A constant example",
+      "title": "حلقة بمئة تكرار",
+      "title_en": "A loop that runs a hundred times",
+      "title_px": 70,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "مئة لا علاقة لها بالمدخل",
+        "فالرتبة ثابتة"
+      ],
+      "code": "def loop(x):\n    y = 100\n    total = 0\n    for i in range(y):\n        total += x\n    return total",
+      "code_caption": "من الشريحة 10",
+      "id": "mit-6100l-l23-p04",
+      "reveal_at": "auto",
+      "narration": "هذه الحلقة تدور مئة مرة مهما كان المدخل. العدد ثابت لا علاقة له بالمدخل، فالتعقيد بدلالة x ثابت. ولو كان المدخل سالبًا أو صفرًا، فالحلقة نفسها تدور مئة مرة. فالعدد مكتوب في الشيفرة.",
+      "duration": 15.92
+    },
+    {
+      "template": "section",
+      "kicker": "خطي",
+      "kicker_en": "Linear",
+      "title": "حلقة واحدة على المدخل",
+      "title_en": "One loop over the input",
+      "title_px": 72,
+      "item_px": 30,
+      "item_pad": 14,
+      "items": [
+        "مرور واحد على الخانات",
+        "فالرتبة بدلالة طول النص"
+      ],
+      "code": "def add_digits(s):\n    val = 0\n    for c in s:\n        val += int(c)\n    return val",
+      "code_caption": "من الشريحة 15",
+      "id": "mit-6100l-l23-p05",
+      "reveal_at": "auto",
+      "narration": "وجمع خانات نص يمر على النص مرة واحدة، وكل خانة تكلّف عملًا ثابتًا. فالتعقيد بدلالة طول النص، خطي في حجم المدخل. فلو ضاعفنا طول النص، تضاعف عدد الخطوات مرة واحدة فقط.",
+      "duration": 16.04
+    },
+    {
+      "template": "section",
+      "kicker": "الفكرة الكبرى",
+      "kicker_en": "Big idea",
+      "title": "انتبه: ما هو المدخل؟",
+      "title_en": "Watch what counts as the input",
+      "title_px": 68,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "نفس الشيفرة قد تعطي رتبتين",
+        "بحسب ما تختاره مدخلًا"
+      ],
+      "id": "mit-6100l-l23-p06",
+      "reveal_at": "auto",
+      "narration": "وهنا الفكرة الكبرى: انتبه إلى ما تعتبره مدخلًا. الشيفرة نفسها قد تعطي رتبتين مختلفتين بحسب المتغير الذي تقيس به.",
+      "duration": 10.4
+    },
+    {
+      "template": "section",
+      "kicker": "فائدة مركبة",
+      "kicker_en": "Compound interest",
+      "title": "عدد الأشهر هو المدخل",
+      "title_en": "The month count is the input",
+      "title_px": 66,
+      "item_px": 32,
+      "item_pad": 16,
+      "items": [
+        "الحلقة تدور بعدد الأشهر",
+        "وجسمها ثابت الزمن",
+        "فالرتبة بدلالة عدد الأشهر"
+      ],
+      "id": "mit-6100l-l23-p07",
+      "reveal_at": "auto",
+      "narration": "في حساب الفائدة المركبة، الحلقة تدور بعدد الأشهر وجسمها ثابت الزمن. فالرتبة خطية بدلالة عدد الأشهر، لا بدلالة المال.",
+      "duration": 10.68
+    },
+    {
+      "template": "section",
+      "kicker": "تربيعي",
+      "kicker_en": "Quadratic",
+      "title": "حلقتان متداخلتان",
+      "title_en": "Two nested loops",
+      "title_px": 74,
+      "item_px": 28,
+      "item_pad": 12,
+      "items": [
+        "كل حلقة تدور n مرة",
+        "والنتيجة n تربيع"
+      ],
+      "code": "def g(n):\n    \"\"\" assume n >= 0 \"\"\"\n    x = 0\n    for i in range(n):\n        for j in range(n):\n            x += 1\n    return x",
+      "code_caption": "من الشريحة 23",
+      "id": "mit-6100l-l23-p08",
+      "reveal_at": "auto",
+      "narration": "وحلقتان متداخلتان كل منهما تدور n مرة تعطيان رتبة تربيعية. فالدالة تحسب مربّع n بطريقة بطيئة عن قصد، لأنها تنفّذ n في n عملية.",
+      "duration": 15.05
+    },
+    {
+      "template": "section",
+      "kicker": "أُسّي",
+      "kicker_en": "Exponential",
+      "title": "استدعاءان في كل مستوى",
+      "title_en": "Two calls at every level",
+      "title_px": 68,
+      "item_px": 32,
+      "item_pad": 16,
+      "items": [
+        "فيبوناتشي الذاتي مثالها",
+        "وكلفتها تنفجر بسرعة",
+        "فنلجأ إلى حلول تقريبية"
+      ],
+      "id": "mit-6100l-l23-p09",
+      "reveal_at": "auto",
+      "narration": "وفي الأُسّي، الدالة الذاتية تستدعي نفسها أكثر من مرة في كل مستوى، وفيبوناتشي الذاتي مثالها. الكلفة تنفجر بسرعة، ولذلك نلجأ إلى حلول تقريبية أسرع.",
+      "duration": 13.0
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة",
+      "eyebrow_en": "What we gained",
+      "title": "أربعة أصناف في الشيفرة",
+      "title_en": "Four classes in real code",
+      "title_px": 70,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "ثابت لا يتحرك",
+        "وخطي يتبع حجم المدخل",
+        "وتربيعي يضاعف العمل",
+        "وأُسّي ينفجر"
+      ],
+      "id": "mit-6100l-l23-p10",
+      "reveal_at": "auto",
+      "narration": "الخلاصة: ثابت لا يتحرك مع المدخل، وخطي يتبعه، وتربيعي يضاعف العمل، وأُسّي ينفجر. وتصنيف الشيفرة يبدأ من سؤال: ما هو المدخل؟",
+      "duration": 15.48
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المحاضرة 24: خوارزميات الترتيب",
+      "title_en": "Lecture 24: Sorting Algorithms",
+      "title_px": 80,
+      "byline": "المحاضرة 24",
+      "url": "/book/mit-6100l/lecture-24/index/",
+      "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
+      "id": "mit-6100l-l23-p11",
+      "reveal_at": "auto",
+      "narration": "وبهذا نكون قد صنّفنا شيفرة حقيقية، والمحاضرة القادمة تنتقل إلى موضوع جديد تمامًا.",
+      "duration": 7.08
     }
-   ],
-   "id": "mit-6100l-l23-p01",
-   "reveal_at": "auto",
-   "narration": "المحاضرة الثالثة والعشرون أمثلة على أصناف التعقيد. سنأخذ الرتبة إلى الشيفرة ونصنّف برامج حقيقية.",
-   "duration": 10.36
-  },
-  {
-   "template": "section",
-   "kicker": "من جديد",
-   "kicker_en": "Recall",
-   "title": "نُسقط ما لا يهيمن",
-   "title_en": "Drop what does not dominate",
-   "title_px": 70,
-   "item_px": 32,
-   "item_pad": 16,
-   "items": [
-    "ننظر إلى الحد الذي يهيمن",
-    "ونُسقط الثوابت الجمعية والضربية",
-    "فتبقى أصناف قليلة"
-   ],
-   "id": "mit-6100l-l23-p02",
-   "reveal_at": "auto",
-   "narration": "نتذكّر أن التعقيد التقاربي ينظر إلى الحد الذي يهيمن على الدالة. نسقط الثوابت الجمعية والضربية، فينتهي الأمر إلى عدد قليل من الأصناف.",
-   "duration": 11.08
-  },
-  {
-   "template": "section",
-   "kicker": "ثابت",
-   "kicker_en": "Constant",
-   "title": "لا يعتمد على المدخل",
-   "title_en": "Independent of the input",
-   "title_px": 70,
-   "item_px": 30,
-   "item_pad": 14,
-   "items": [
-    "عدد التكرارات ثابت",
-    "والفهرسة والإلحاق والبحث في قاموس",
-    "كلها زمن ثابت في بايثون"
-   ],
-   "id": "mit-6100l-l23-p03",
-   "reveal_at": "auto",
-   "narration": "التعقيد الثابت لا يعتمد على حجم المدخل. قد توجد فيه حلقة، لكن عدد تكراراتها ثابت، وكذلك الفهرسة في قائمة والبحث في قاموس.",
-   "duration": 10.76
-  },
-  {
-   "template": "section",
-   "kicker": "مثال ثابت",
-   "kicker_en": "A constant example",
-   "title": "حلقة بمئة تكرار",
-   "title_en": "A loop that runs a hundred times",
-   "title_px": 70,
-   "item_px": 30,
-   "item_pad": 14,
-   "items": [
-    "مئة لا علاقة لها بالمدخل",
-    "فالرتبة ثابتة"
-   ],
-   "code": "def loop(x):\n    y = 100\n    total = 0\n    for i in range(y):\n        total += x\n    return total",
-   "code_caption": "من الشريحة 10",
-   "id": "mit-6100l-l23-p04",
-   "reveal_at": "auto",
-   "narration": "هذه الحلقة تدور مئة مرة مهما كان المدخل. العدد ثابت لا علاقة له بالمدخل، فالتعقيد بدلالة x ثابت. ولو كان المدخل سالبًا أو صفرًا، فالحلقة نفسها تدور مئة مرة. فالعدد مكتوب في الشيفرة.",
-   "duration": 15.92
-  },
-  {
-   "template": "section",
-   "kicker": "خطي",
-   "kicker_en": "Linear",
-   "title": "حلقة واحدة على المدخل",
-   "title_en": "One loop over the input",
-   "title_px": 72,
-   "item_px": 30,
-   "item_pad": 14,
-   "items": [
-    "مرور واحد على الخانات",
-    "فالرتبة بدلالة طول النص"
-   ],
-   "code": "def add_digits(s):\n    val = 0\n    for c in s:\n        val += int(c)\n    return val",
-   "code_caption": "من الشريحة 15",
-   "id": "mit-6100l-l23-p05",
-   "reveal_at": "auto",
-   "narration": "وجمع خانات نص يمر على النص مرة واحدة، وكل خانة تكلّف عملًا ثابتًا. فالتعقيد بدلالة طول النص، خطي في حجم المدخل. فلو ضاعفنا طول النص، تضاعف عدد الخطوات مرة واحدة فقط.",
-   "duration": 16.04
-  },
-  {
-   "template": "section",
-   "kicker": "الفكرة الكبرى",
-   "kicker_en": "Big idea",
-   "title": "انتبه: ما هو المدخل؟",
-   "title_en": "Watch what counts as the input",
-   "title_px": 68,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "نفس الشيفرة قد تعطي رتبتين",
-    "بحسب ما تختاره مدخلًا"
-   ],
-   "id": "mit-6100l-l23-p06",
-   "reveal_at": "auto",
-   "narration": "وهنا الفكرة الكبرى: انتبه إلى ما تعتبره مدخلًا. الشيفرة نفسها قد تعطي رتبتين مختلفتين بحسب المتغير الذي تقيس به.",
-   "duration": 10.4
-  },
-  {
-   "template": "section",
-   "kicker": "فائدة مركبة",
-   "kicker_en": "Compound interest",
-   "title": "عدد الأشهر هو المدخل",
-   "title_en": "The month count is the input",
-   "title_px": 66,
-   "item_px": 32,
-   "item_pad": 16,
-   "items": [
-    "الحلقة تدور بعدد الأشهر",
-    "وجسمها ثابت الزمن",
-    "فالرتبة بدلالة عدد الأشهر"
-   ],
-   "id": "mit-6100l-l23-p07",
-   "reveal_at": "auto",
-   "narration": "في حساب الفائدة المركبة، الحلقة تدور بعدد الأشهر وجسمها ثابت الزمن. فالرتبة خطية بدلالة عدد الأشهر، لا بدلالة المال.",
-   "duration": 10.68
-  },
-  {
-   "template": "section",
-   "kicker": "تربيعي",
-   "kicker_en": "Quadratic",
-   "title": "حلقتان متداخلتان",
-   "title_en": "Two nested loops",
-   "title_px": 74,
-   "item_px": 28,
-   "item_pad": 12,
-   "items": [
-    "كل حلقة تدور n مرة",
-    "والنتيجة n تربيع"
-   ],
-   "code": "def g(n):\n    \"\"\" assume n >= 0 \"\"\"\n    x = 0\n    for i in range(n):\n        for j in range(n):\n            x += 1\n    return x",
-   "code_caption": "من الشريحة 23",
-   "id": "mit-6100l-l23-p08",
-   "reveal_at": "auto",
-   "narration": "وحلقتان متداخلتان كل منهما تدور n مرة تعطيان رتبة تربيعية. فالدالة تحسب مربّع n بطريقة بطيئة عن قصد، لأنها تنفّذ n في n عملية.",
-   "duration": 15.05
-  },
-  {
-   "template": "section",
-   "kicker": "أُسّي",
-   "kicker_en": "Exponential",
-   "title": "استدعاءان في كل مستوى",
-   "title_en": "Two calls at every level",
-   "title_px": 68,
-   "item_px": 32,
-   "item_pad": 16,
-   "items": [
-    "فيبوناتشي الذاتي مثالها",
-    "وكلفتها تنفجر بسرعة",
-    "فنلجأ إلى حلول تقريبية"
-   ],
-   "id": "mit-6100l-l23-p09",
-   "reveal_at": "auto",
-   "narration": "وفي الأُسّي، الدالة الذاتية تستدعي نفسها أكثر من مرة في كل مستوى، وفيبوناتشي الذاتي مثالها. الكلفة تنفجر بسرعة، ولذلك نلجأ إلى حلول تقريبية أسرع.",
-   "duration": 13.0
-  },
-  {
-   "template": "takeaway",
-   "eyebrow": "خلاصة",
-   "eyebrow_en": "What we gained",
-   "title": "أربعة أصناف في الشيفرة",
-   "title_en": "Four classes in real code",
-   "title_px": 70,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "ثابت لا يتحرك",
-    "وخطي يتبع حجم المدخل",
-    "وتربيعي يضاعف العمل",
-    "وأُسّي ينفجر"
-   ],
-   "id": "mit-6100l-l23-p10",
-   "reveal_at": "auto",
-   "narration": "الخلاصة: ثابت لا يتحرك مع المدخل، وخطي يتبعه، وتربيعي يضاعف العمل، وأُسّي ينفجر. وتصنيف الشيفرة يبدأ من سؤال: ما هو المدخل؟",
-   "duration": 15.48
-  },
-  {
-   "template": "closing",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "المحاضرة 24: خوارزميات الترتيب",
-   "title_en": "Lecture 24: Sorting Algorithms",
-   "title_px": 80,
-   "byline": "المحاضرة 24",
-   "url": "/book/mit-6100l/lecture-24/index/",
-   "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "id": "mit-6100l-l23-p11",
-   "reveal_at": "auto",
-   "narration": "وبهذا نكون قد صنّفنا شيفرة حقيقية، والمحاضرة القادمة تنتقل إلى موضوع جديد تمامًا.",
-   "duration": 7.08
-  }
- ]
+  ]
 }

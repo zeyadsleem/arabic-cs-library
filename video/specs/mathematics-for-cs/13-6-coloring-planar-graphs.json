@@ -1,118 +1,118 @@
 {
- "id": "mathematics-for-cs/13-6-coloring-planar-graphs",
- "book": "mathematics-for-cs",
- "title": "Coloring Planar Graphs (تلوين الرسوم البيانية المستوية)",
- "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
- "head_right": "Chapter 13 · Planar Graphs (الفصل الثالث عشر: الرسوم المستوية)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 5.241
- },
- "scenes": [
-  {
-   "template": "section",
-   "id": "mcs-13-6-coloring-planar-graphs-p01",
-   "kicker": "رأس صغير الدرجة",
-   "kicker_en": "A vertex of small degree",
-   "title": "خمسة على الأكثر",
-   "title_en": "Five at most",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "كل رسم مستوٍ فيه رأس درجته خمسة أو أقل",
-    "وإلا لكانت الحواف أكثر من الحدّ",
-    "وهذا مفتاح البرهان"
-   ],
-   "reveal_at": "auto",
-   "duration": 26.22,
-   "narration": "لنبرهن أن كل رسم مستوٍ يمكن تلوينه بخمسة ألوان. نحتاج لمّة أولًا: في كل رسم مستوٍ رأس درجته لا تزيد على خمس. والبرهان بالتناقض: لو كانت كل الدرجات ستة أو أكثر لصار عدد الحوافّ ثلاثة أمثال الرؤوس، وهو ما يخالف حدّ المستوي."
+  "id": "mathematics-for-cs/13-6-coloring-planar-graphs",
+  "book": "mathematics-for-cs",
+  "title": "Coloring Planar Graphs (تلوين الرسوم البيانية المستوية)",
+  "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+  "head_right": "Chapter 13 · Planar Graphs (الفصل الثالث عشر: الرسوم المستوية)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "mcs-13-6-coloring-planar-graphs-p02",
-   "kicker": "الاستقراء",
-   "kicker_en": "The induction",
-   "title": "احذف ثم لوّن ثم أعد",
-   "title_en": "Remove, colour, put back",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "احذف الرأس الصغير الدرجة",
-    "لوّن الباقي بخمسة ألوان",
-    "وأعد الرأس بلون لا يستعمله جيرانه"
-   ],
-   "reveal_at": "auto",
-   "duration": 23.099,
-   "narration": "البرهان بالاستقراء القوي على عدد الرؤوس. احذف رأسًا درجته أقلّ من خمسة، فالباقي مستوٍ بأقلّ رؤوسًا، فيُلوَّن بخمسة ألوان. ثم أعد الرأس وأعطه لونًا لا يستعمله جيرانه، وهذا ممكن لأن جيرانه أقلّ من خمسة."
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 5.241
   },
-  {
-   "template": "section",
-   "id": "mcs-13-6-coloring-planar-graphs-p03",
-   "kicker": "حالة الخمسة",
-   "kicker_en": "The five-neighbour case",
-   "title": "جاران غير متجاورين",
-   "title_en": "Two non-adjacent neighbours",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "جيران الرأس الخمسة لا يشكّلون كاملًا",
-    "ففيهم جاران غير متجاورين",
-    "فادمجهما ثم أكمل"
-   ],
-   "reveal_at": "auto",
-   "duration": 24.57,
-   "narration": "إذا كانت درجة الرأس خمسة بالضبط، فجيرانه الخمسة لا يمكن أن يكونوا متجاورين جميعًا، لأن ذلك يعطي رسمًا غير مستوٍ. إذن فيهم جاران غير متجاورين، ويمكن دمجهما مع الرأس في رأس واحد، ثم تلوين الرسم الأصغر وإعادة اللونين معًا."
+  "scenes": [
+    {
+      "template": "section",
+      "id": "mcs-13-6-coloring-planar-graphs-p01",
+      "kicker": "رأس صغير الدرجة",
+      "kicker_en": "A vertex of small degree",
+      "title": "خمسة على الأكثر",
+      "title_en": "Five at most",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "كل رسم مستوٍ فيه رأس درجته خمسة أو أقل",
+        "وإلا لكانت الحواف أكثر من الحدّ",
+        "وهذا مفتاح البرهان"
+      ],
+      "reveal_at": "auto",
+      "duration": 26.22,
+      "narration": "لنبرهن أن كل رسم مستوٍ يمكن تلوينه بخمسة ألوان. نحتاج لمّة أولًا: في كل رسم مستوٍ رأس درجته لا تزيد على خمس. والبرهان بالتناقض: لو كانت كل الدرجات ستة أو أكثر لصار عدد الحوافّ ثلاثة أمثال الرؤوس، وهو ما يخالف حدّ المستوي."
+    },
+    {
+      "template": "section",
+      "id": "mcs-13-6-coloring-planar-graphs-p02",
+      "kicker": "الاستقراء",
+      "kicker_en": "The induction",
+      "title": "احذف ثم لوّن ثم أعد",
+      "title_en": "Remove, colour, put back",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "احذف الرأس الصغير الدرجة",
+        "لوّن الباقي بخمسة ألوان",
+        "وأعد الرأس بلون لا يستعمله جيرانه"
+      ],
+      "reveal_at": "auto",
+      "duration": 23.099,
+      "narration": "البرهان بالاستقراء القوي على عدد الرؤوس. احذف رأسًا درجته أقلّ من خمسة، فالباقي مستوٍ بأقلّ رؤوسًا، فيُلوَّن بخمسة ألوان. ثم أعد الرأس وأعطه لونًا لا يستعمله جيرانه، وهذا ممكن لأن جيرانه أقلّ من خمسة."
+    },
+    {
+      "template": "section",
+      "id": "mcs-13-6-coloring-planar-graphs-p03",
+      "kicker": "حالة الخمسة",
+      "kicker_en": "The five-neighbour case",
+      "title": "جاران غير متجاورين",
+      "title_en": "Two non-adjacent neighbours",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "جيران الرأس الخمسة لا يشكّلون كاملًا",
+        "ففيهم جاران غير متجاورين",
+        "فادمجهما ثم أكمل"
+      ],
+      "reveal_at": "auto",
+      "duration": 24.57,
+      "narration": "إذا كانت درجة الرأس خمسة بالضبط، فجيرانه الخمسة لا يمكن أن يكونوا متجاورين جميعًا، لأن ذلك يعطي رسمًا غير مستوٍ. إذن فيهم جاران غير متجاورين، ويمكن دمجهما مع الرأس في رأس واحد، ثم تلوين الرسم الأصغر وإعادة اللونين معًا."
+    },
+    {
+      "template": "takeaway",
+      "id": "mcs-13-6-coloring-planar-graphs-p04",
+      "eyebrow": "خلاصة القسم",
+      "eyebrow_en": "What stays with you",
+      "title": "خمسة تكفي",
+      "title_en": "Five colours suffice",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "رأس درجته خمسة على الأقل",
+        "والحذف يسمح بالاستقراء",
+        "والدمج يحلّ حالة الخمسة"
+      ],
+      "reveal_at": "auto",
+      "duration": 24.458,
+      "narration": "الخلاصة: كل رسم مستوٍ فيه رأس درجته خمسة أو أقل، ومنه يُبرهن بالاستقراء أن خمسة ألوان تكفي لتلوين أي رسم مستوٍ. وحالة الجيران الخمسة تُحلّ بدمج جارين غير متجاورين. وأما الأربعة فمبرهنة أخرى لم تُبرهن هنا."
+    },
+    {
+      "template": "closing",
+      "id": "mcs-13-6-coloring-planar-graphs-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تصنيف المجسّمات",
+      "title_en": "Classifying Polyhedra",
+      "title_px": 78,
+      "byline": "القسم ١٣٫٧ · تصنيف المجسّمات",
+      "url": "/book/mathematics-for-cs/ch13-planar-graphs/sec-classifying-polyhedra/",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 3.0)",
+      "narration": "في الصفحة التالية تصنيف المجسّمات.",
+      "reveal_at": "auto",
+      "duration": 6.762
+    }
+  ],
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch13-planar-graphs--sec-coloring-planar-graphs.md",
+    "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
   },
-  {
-   "template": "takeaway",
-   "id": "mcs-13-6-coloring-planar-graphs-p04",
-   "eyebrow": "خلاصة القسم",
-   "eyebrow_en": "What stays with you",
-   "title": "خمسة تكفي",
-   "title_en": "Five colours suffice",
-   "title_px": 92,
-   "item_px": 38,
-   "item_pad": 20,
-   "items": [
-    "رأس درجته خمسة على الأقل",
-    "والحذف يسمح بالاستقراء",
-    "والدمج يحلّ حالة الخمسة"
-   ],
-   "reveal_at": "auto",
-   "duration": 24.458,
-   "narration": "الخلاصة: كل رسم مستوٍ فيه رأس درجته خمسة أو أقل، ومنه يُبرهن بالاستقراء أن خمسة ألوان تكفي لتلوين أي رسم مستوٍ. وحالة الجيران الخمسة تُحلّ بدمج جارين غير متجاورين. وأما الأربعة فمبرهنة أخرى لم تُبرهن هنا."
-  },
-  {
-   "template": "closing",
-   "id": "mcs-13-6-coloring-planar-graphs-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "تصنيف المجسّمات",
-   "title_en": "Classifying Polyhedra",
-   "title_px": 78,
-   "byline": "القسم ١٣٫٧ · تصنيف المجسّمات",
-   "url": "/book/mathematics-for-cs/ch13-planar-graphs/sec-classifying-polyhedra/",
-   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
-   "narration": "في الصفحة التالية تصنيف المجسّمات.",
-   "reveal_at": "auto",
-   "duration": 6.762
-  }
- ],
- "provenance": {
-  "page": "content/mathematics-for-cs/ch13-planar-graphs--sec-coloring-planar-graphs.md",
-  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

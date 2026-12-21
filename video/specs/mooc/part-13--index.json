@@ -1,127 +1,127 @@
 {
- "id": "mooc/part-13--index",
- "book": "mooc",
- "title": "Part 13 (الجزء 13)",
- "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
- "head_right": "Part 13 · Games with pygame (الجزء 13 · الألعاب)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 3.6
- },
- "scenes": [
-  {
-   "template": "title",
-   "id": "mooc-part-13-index-p01",
-   "eyebrow": "خريطة الجزء الثالث عشر",
-   "eyebrow_en": "The map of part 13",
-   "title": "الجزء الثالث عشر: الألعاب",
-   "title_en": "Part 13",
-   "title_px": 96,
-   "byline": "الجزء 13 · أربعة أقسام",
-   "lede": "نافذة تُرسم فيها الأشكال، وتُحرَّك بالزمن، وتستجيب للمفاتيح والفأرة.",
-   "stats": [
+  "id": "mooc/part-13--index",
+  "book": "mooc",
+  "title": "Part 13 (الجزء 13)",
+  "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+  "head_right": "Part 13 · Games with pygame (الجزء 13 · الألعاب)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.6
+  },
+  "scenes": [
     {
-     "value": "4",
-     "label": "أقسام يبنيها الجزء"
+      "template": "title",
+      "id": "mooc-part-13-index-p01",
+      "eyebrow": "خريطة الجزء الثالث عشر",
+      "eyebrow_en": "The map of part 13",
+      "title": "الجزء الثالث عشر: الألعاب",
+      "title_en": "Part 13",
+      "title_px": 96,
+      "byline": "الجزء 13 · أربعة أقسام",
+      "lede": "نافذة تُرسم فيها الأشكال، وتُحرَّك بالزمن، وتستجيب للمفاتيح والفأرة.",
+      "stats": [
+        {
+          "value": "4",
+          "label": "أقسام يبنيها الجزء"
+        },
+        {
+          "value": "2",
+          "label": "مدخلان: المفاتيح والفأرة"
+        },
+        {
+          "value": "1",
+          "label": "حلقة ترسم وتمضي"
+        }
+      ],
+      "narration": "الجزء الثالث عشر يخرج بالبرنامج من الطرفية إلى نافذة. يبدأ بمكتبة pygame: نافذة تُفتح، وصورة تُرسم، وحلقة تعمل ما دامت اللعبة. ثم التحريك الذي يصنع وهم الحركة، فالأحداث التي تقرأ لوحة المفاتيح والفأرة، ثم تقنيات تجعل اللعبة تبدو تامّة.",
+      "reveal_at": "auto",
+      "duration": 24.84
     },
     {
-     "value": "2",
-     "label": "مدخلان: المفاتيح والفأرة"
+      "template": "section",
+      "id": "mooc-part-13-index-p02",
+      "kicker": "الجزء 13 · نظرة عامة",
+      "kicker_en": "Part 13 · Overview",
+      "title": "النافذة والحلقة",
+      "title_en": "The window and the loop",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "نافذة تُفتح مرة",
+        "وحلقة ترسم في كل دورة",
+        "والزمن يحدّد السرعة"
+      ],
+      "narration": "أساس كل لعبة نافذة تُفتح مرة، ثم حلقة تعمل ما دامت اللعبة: في كل دورة ترسم المشهد من جديد وتستقبل ما فعله اللاعب. والتحريك ليس إلا رسم الشيء في موضع جديد في كل دورة، بسرعة يحدّدها الزمن لا سرعة الحاسوب.",
+      "reveal_at": "auto",
+      "duration": 25.48
     },
     {
-     "value": "1",
-     "label": "حلقة ترسم وتمضي"
+      "template": "section",
+      "id": "mooc-part-13-index-p03",
+      "kicker": "الجزء 13 · نظرة عامة",
+      "kicker_en": "Part 13 · Overview",
+      "title": "الأحداث والتقنيات",
+      "title_en": "Events and polish",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "الأحداث تقرأ المفاتيح والفأرة",
+        "والتقنيات تُتمّم الشكل",
+        "والمنطق يبقى في الأصناف"
+      ],
+      "narration": "ثم تأتي الأحداث: ما يفعله اللاعب يُقرأ واحدًا واحدًا، فيتحرك الروبوت أو يُغلق البرنامج. وبعدها تقنيات تُتمّم اللعبة: عنوان للنافذة، وأشكال ونصوص تُرسم. ويبقى منطق اللعبة في أصناف منفصلة عن الرسم، فيسهل تعديله.",
+      "reveal_at": "auto",
+      "duration": 21.02
+    },
+    {
+      "template": "takeaway",
+      "id": "mooc-part-13-index-p04",
+      "eyebrow": "ما يبقى معك",
+      "eyebrow_en": "What stays with you",
+      "title": "ثلاث قدرات جديدة",
+      "title_en": "Three new abilities",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 16,
+      "items": [
+        "تفتح نافذة",
+        "وترسم وتحرّك",
+        "وتقرأ المفاتيح"
+      ],
+      "narration": "بعد هذا الجزء تفتح نافذة، وترسم فيها صورًا وأشكالًا ونصوصًا، وتحرّكها بحلقة، وتقرأ ما يفعله اللاعب بالمفاتيح والفأرة. وبهذا تصير قادرًا على بناء لعبة صغيرة كاملة.",
+      "reveal_at": "auto",
+      "duration": 16.56
+    },
+    {
+      "template": "closing",
+      "id": "mooc-part-13-index-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مكتبة pygame",
+      "title_en": "pygame",
+      "title_px": 84,
+      "byline": "الفيديو الثالث عشر · مكتبة pygame",
+      "url": "/book/mooc/part-13/1-pygame/",
+      "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
+      "narration": "نبدأ من القسم الأول: تثبيت المكتبة، وأول نافذة، وأول صورة.",
+      "reveal_at": "auto",
+      "duration": 10.0
     }
-   ],
-   "narration": "الجزء الثالث عشر يخرج بالبرنامج من الطرفية إلى نافذة. يبدأ بمكتبة pygame: نافذة تُفتح، وصورة تُرسم، وحلقة تعمل ما دامت اللعبة. ثم التحريك الذي يصنع وهم الحركة، فالأحداث التي تقرأ لوحة المفاتيح والفأرة، ثم تقنيات تجعل اللعبة تبدو تامّة.",
-   "reveal_at": "auto",
-   "duration": 24.84
+  ],
+  "provenance": {
+    "page": "content/mooc/part-13--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "mooc-part-13-index-p02",
-   "kicker": "الجزء 13 · نظرة عامة",
-   "kicker_en": "Part 13 · Overview",
-   "title": "النافذة والحلقة",
-   "title_en": "The window and the loop",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "نافذة تُفتح مرة",
-    "وحلقة ترسم في كل دورة",
-    "والزمن يحدّد السرعة"
-   ],
-   "narration": "أساس كل لعبة نافذة تُفتح مرة، ثم حلقة تعمل ما دامت اللعبة: في كل دورة ترسم المشهد من جديد وتستقبل ما فعله اللاعب. والتحريك ليس إلا رسم الشيء في موضع جديد في كل دورة، بسرعة يحدّدها الزمن لا سرعة الحاسوب.",
-   "reveal_at": "auto",
-   "duration": 25.48
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-13-index-p03",
-   "kicker": "الجزء 13 · نظرة عامة",
-   "kicker_en": "Part 13 · Overview",
-   "title": "الأحداث والتقنيات",
-   "title_en": "Events and polish",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "الأحداث تقرأ المفاتيح والفأرة",
-    "والتقنيات تُتمّم الشكل",
-    "والمنطق يبقى في الأصناف"
-   ],
-   "narration": "ثم تأتي الأحداث: ما يفعله اللاعب يُقرأ واحدًا واحدًا، فيتحرك الروبوت أو يُغلق البرنامج. وبعدها تقنيات تُتمّم اللعبة: عنوان للنافذة، وأشكال ونصوص تُرسم. ويبقى منطق اللعبة في أصناف منفصلة عن الرسم، فيسهل تعديله.",
-   "reveal_at": "auto",
-   "duration": 21.02
-  },
-  {
-   "template": "takeaway",
-   "id": "mooc-part-13-index-p04",
-   "eyebrow": "ما يبقى معك",
-   "eyebrow_en": "What stays with you",
-   "title": "ثلاث قدرات جديدة",
-   "title_en": "Three new abilities",
-   "title_px": 76,
-   "item_px": 34,
-   "item_pad": 16,
-   "items": [
-    "تفتح نافذة",
-    "وترسم وتحرّك",
-    "وتقرأ المفاتيح"
-   ],
-   "narration": "بعد هذا الجزء تفتح نافذة، وترسم فيها صورًا وأشكالًا ونصوصًا، وتحرّكها بحلقة، وتقرأ ما يفعله اللاعب بالمفاتيح والفأرة. وبهذا تصير قادرًا على بناء لعبة صغيرة كاملة.",
-   "reveal_at": "auto",
-   "duration": 16.56
-  },
-  {
-   "template": "closing",
-   "id": "mooc-part-13-index-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "مكتبة pygame",
-   "title_en": "pygame",
-   "title_px": 84,
-   "byline": "الفيديو الثالث عشر · مكتبة pygame",
-   "url": "/book/mooc/part-13/1-pygame/",
-   "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "narration": "نبدأ من القسم الأول: تثبيت المكتبة، وأول نافذة، وأول صورة.",
-   "reveal_at": "auto",
-   "duration": 10.0
-  }
- ],
- "provenance": {
-  "page": "content/mooc/part-13--index.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

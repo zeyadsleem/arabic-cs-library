@@ -1,118 +1,118 @@
 {
- "id": "mathematics-for-cs/16-4-solving-linear-recurrences",
- "book": "mathematics-for-cs",
- "title": "Solving Linear Recurrences (حلّ التعاودات الخطية)",
- "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
- "head_right": "Chapter 16 · Generating Functions (الفصل السادس عشر: الدوال المولِّدة)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 4.69
- },
- "scenes": [
-  {
-   "template": "section",
-   "id": "mcs-16-4-solving-linear-recurrences-p01",
-   "kicker": "فيبوناتشي",
-   "kicker_en": "Fibonacci",
-   "title": "تعاود قديم",
-   "title_en": "An old recurrence",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "كل حدّ مجموع الحدّين قبله",
-    "ونريد صيغة مغلقة",
-    "فنكتب دالته المولِّدة"
-   ],
-   "reveal_at": "auto",
-   "duration": 23.48,
-   "narration": "أعداد فيبوناتشي تُعرّف تعاوديًّا: صفر ثم واحد، وكل حدّ بعدهما مجموع الحدّين قبله. والسؤال القديم: هل لها صيغة مغلقة تُحسب بلا تنقيب في التعاود؟ الدوال المولِّدة تجيب: نكتب دالتها ثم نستخرج المعامل."
+  "id": "mathematics-for-cs/16-4-solving-linear-recurrences",
+  "book": "mathematics-for-cs",
+  "title": "Solving Linear Recurrences (حلّ التعاودات الخطية)",
+  "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+  "head_right": "Chapter 16 · Generating Functions (الفصل السادس عشر: الدوال المولِّدة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "mcs-16-4-solving-linear-recurrences-p02",
-   "kicker": "من التعاود إلى الكسر",
-   "kicker_en": "From recurrence to fraction",
-   "title": "اضرب واطرح",
-   "title_en": "Multiply and subtract",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "نضرب الدالة في x وفي مربعها",
-    "ونطرح من الدالة نفسها",
-    "فيبقى حدّ واحد وحدود صفرية"
-   ],
-   "reveal_at": "auto",
-   "duration": 24.295,
-   "narration": "نكتب دالة فيبوناتشي، ونضربها في x وفي x مربعًا، ثم نطرح المجموعين من الدالة. فتُحذف الحدود الداخلية الواحد بالآخر لأن كل حدّ مجموع الحدّين قبله، ويبقى حدّ واحد فقط. فنحصل على كسر بسيط هو دالة فيبوناتشي المولِّدة."
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 4.69
   },
-  {
-   "template": "section",
-   "id": "mcs-16-4-solving-linear-recurrences-p03",
-   "kicker": "بينيه وأبراج هانوي",
-   "kicker_en": "Binet and Hanoi",
-   "title": "صيغة مغلقة ثم تعاود آخر",
-   "title_en": "A closed form, then another recurrence",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "الكسور الجزئية تعطي صيغة بينيه",
-    "وفيها جذر خمسة رغم أن الحدود صحيحة",
-    "وأبراج هانوي تعاود آخر"
-   ],
-   "reveal_at": "auto",
-   "duration": 23.784,
-   "narration": "بتحليل الكسر إلى كسور جزئية نحصل على صيغة بينيه: فرق قوّتين مقسومًا على جذر خمسة. وهي صيغة مغلقة تُظهر النموّ الأُسّي وتُحسب بالتربيع المتكرّر. والطريقة نفسها تحلّ تعاود أبراج هانوي، وعدد خطواته أسّي أيضًا."
+  "scenes": [
+    {
+      "template": "section",
+      "id": "mcs-16-4-solving-linear-recurrences-p01",
+      "kicker": "فيبوناتشي",
+      "kicker_en": "Fibonacci",
+      "title": "تعاود قديم",
+      "title_en": "An old recurrence",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "كل حدّ مجموع الحدّين قبله",
+        "ونريد صيغة مغلقة",
+        "فنكتب دالته المولِّدة"
+      ],
+      "reveal_at": "auto",
+      "duration": 23.48,
+      "narration": "أعداد فيبوناتشي تُعرّف تعاوديًّا: صفر ثم واحد، وكل حدّ بعدهما مجموع الحدّين قبله. والسؤال القديم: هل لها صيغة مغلقة تُحسب بلا تنقيب في التعاود؟ الدوال المولِّدة تجيب: نكتب دالتها ثم نستخرج المعامل."
+    },
+    {
+      "template": "section",
+      "id": "mcs-16-4-solving-linear-recurrences-p02",
+      "kicker": "من التعاود إلى الكسر",
+      "kicker_en": "From recurrence to fraction",
+      "title": "اضرب واطرح",
+      "title_en": "Multiply and subtract",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "نضرب الدالة في x وفي مربعها",
+        "ونطرح من الدالة نفسها",
+        "فيبقى حدّ واحد وحدود صفرية"
+      ],
+      "reveal_at": "auto",
+      "duration": 24.295,
+      "narration": "نكتب دالة فيبوناتشي، ونضربها في x وفي x مربعًا، ثم نطرح المجموعين من الدالة. فتُحذف الحدود الداخلية الواحد بالآخر لأن كل حدّ مجموع الحدّين قبله، ويبقى حدّ واحد فقط. فنحصل على كسر بسيط هو دالة فيبوناتشي المولِّدة."
+    },
+    {
+      "template": "section",
+      "id": "mcs-16-4-solving-linear-recurrences-p03",
+      "kicker": "بينيه وأبراج هانوي",
+      "kicker_en": "Binet and Hanoi",
+      "title": "صيغة مغلقة ثم تعاود آخر",
+      "title_en": "A closed form, then another recurrence",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "الكسور الجزئية تعطي صيغة بينيه",
+        "وفيها جذر خمسة رغم أن الحدود صحيحة",
+        "وأبراج هانوي تعاود آخر"
+      ],
+      "reveal_at": "auto",
+      "duration": 23.784,
+      "narration": "بتحليل الكسر إلى كسور جزئية نحصل على صيغة بينيه: فرق قوّتين مقسومًا على جذر خمسة. وهي صيغة مغلقة تُظهر النموّ الأُسّي وتُحسب بالتربيع المتكرّر. والطريقة نفسها تحلّ تعاود أبراج هانوي، وعدد خطواته أسّي أيضًا."
+    },
+    {
+      "template": "takeaway",
+      "id": "mcs-16-4-solving-linear-recurrences-p04",
+      "eyebrow": "خلاصة القسم",
+      "eyebrow_en": "What stays with you",
+      "title": "تعاود إلى صيغة",
+      "title_en": "From recurrence to formula",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "الدالة المولِّدة تحوّل التعاود إلى كسر",
+        "والكسور الجزئية تعطي الصيغة",
+        "والصيغة تُحسب أسرع من التنقيب"
+      ],
+      "reveal_at": "auto",
+      "duration": 23.889,
+      "narration": "الخلاصة: الدالة المولِّدة تحوّل التعاود الخطي إلى كسر في متغيّر، والكسور الجزئية تحوّله إلى صيغة مغلقة. وهكذا نصل إلى صيغة بينيه لأعداد فيبوناتشي وإلى حلّ أبراج هانوي. والصيغة المغلقة أسرع حسابًا وأوضح نموًّا."
+    },
+    {
+      "template": "closing",
+      "id": "mcs-16-4-solving-linear-recurrences-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "متسلسلات القوى الصورية",
+      "title_en": "Formal Power Series",
+      "title_px": 78,
+      "byline": "القسم ١٦٫٥ · متسلسلات القوى الصورية",
+      "url": "/book/mathematics-for-cs/ch16-generating-functions/sec-formal-power-series/",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 3.0)",
+      "narration": "في الصفحة التالية متسلسلات القوى الصورية.",
+      "reveal_at": "auto",
+      "duration": 7.377
+    }
+  ],
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch16-generating-functions--sec-solving-linear-recurrences.md",
+    "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
   },
-  {
-   "template": "takeaway",
-   "id": "mcs-16-4-solving-linear-recurrences-p04",
-   "eyebrow": "خلاصة القسم",
-   "eyebrow_en": "What stays with you",
-   "title": "تعاود إلى صيغة",
-   "title_en": "From recurrence to formula",
-   "title_px": 92,
-   "item_px": 38,
-   "item_pad": 20,
-   "items": [
-    "الدالة المولِّدة تحوّل التعاود إلى كسر",
-    "والكسور الجزئية تعطي الصيغة",
-    "والصيغة تُحسب أسرع من التنقيب"
-   ],
-   "reveal_at": "auto",
-   "duration": 23.889,
-   "narration": "الخلاصة: الدالة المولِّدة تحوّل التعاود الخطي إلى كسر في متغيّر، والكسور الجزئية تحوّله إلى صيغة مغلقة. وهكذا نصل إلى صيغة بينيه لأعداد فيبوناتشي وإلى حلّ أبراج هانوي. والصيغة المغلقة أسرع حسابًا وأوضح نموًّا."
-  },
-  {
-   "template": "closing",
-   "id": "mcs-16-4-solving-linear-recurrences-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "متسلسلات القوى الصورية",
-   "title_en": "Formal Power Series",
-   "title_px": 78,
-   "byline": "القسم ١٦٫٥ · متسلسلات القوى الصورية",
-   "url": "/book/mathematics-for-cs/ch16-generating-functions/sec-formal-power-series/",
-   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
-   "narration": "في الصفحة التالية متسلسلات القوى الصورية.",
-   "reveal_at": "auto",
-   "duration": 7.377
-  }
- ],
- "provenance": {
-  "page": "content/mathematics-for-cs/ch16-generating-functions--sec-solving-linear-recurrences.md",
-  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

@@ -1,118 +1,118 @@
 {
- "id": "mathematics-for-cs/18-8-mutual-independence",
- "book": "mathematics-for-cs",
- "title": "Mutual Independence (الاستقلال المتبادل)",
- "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
- "head_right": "Chapter 18 · Conditional Probability (الفصل الثامن عشر: الاحتمال الشرطي)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 3.056
- },
- "scenes": [
-  {
-   "template": "section",
-   "id": "mcs-18-8-mutual-independence-p01",
-   "kicker": "أكثر من حادثتين",
-   "kicker_en": "More than two",
-   "title": "كل اختيار",
-   "title_en": "Every choice of them",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "الاستقلال الثنائي لا يكفي",
-    "بل كل مجموعة جزئية",
-    "فالشرط أوسع"
-   ],
-   "reveal_at": "auto",
-   "duration": 26.045,
-   "narration": "إذا كان في اللعبة أكثر من حادثتين، فالاستقلال الثنائي لا يكفي. الاستقلال المتبادل يعني أن احتمال وقوع أي اختيار من الحوادث معًا يساوي حاصل ضرب احتمالاتها. فأربع حوادث تطلب إحدى عشرة معادلة: ستة أزواج وأربع ثلاثيات والرباعية كلها."
+  "id": "mathematics-for-cs/18-8-mutual-independence",
+  "book": "mathematics-for-cs",
+  "title": "Mutual Independence (الاستقلال المتبادل)",
+  "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+  "head_right": "Chapter 18 · Conditional Probability (الفصل الثامن عشر: الاحتمال الشرطي)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "mcs-18-8-mutual-independence-p02",
-   "kicker": "اختبار الحمض النووي",
-   "kicker_en": "DNA testing",
-   "title": "ضرب التكرارات",
-   "title_en": "Multiplying the frequencies",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "علامة واحدة في كل مئة",
-    "وأخرى في كل خمسين",
-    "فالضرب يعطي واحدًا في مئة وسبعين مليونًا"
-   ],
-   "reveal_at": "auto",
-   "duration": 26.381,
-   "narration": "في محاكمة مشهورة شهد خبير بأن احتمال تطابق العلامات الوراثية في شخص عشوائي لا يزيد على واحد في مئة وسبعين مليونًا، وقد حصل على ذلك بضرب تكرارات العلامات: واحد في المئة، وواحد في الخمسين، وهكذا. فالضرب يفترض الاستقلال بين العلامات."
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.056
   },
-  {
-   "template": "section",
-   "id": "mcs-18-8-mutual-independence-p03",
-   "kicker": "الافتراض الخطر",
-   "kicker_en": "The risky assumption",
-   "title": "هل هي مستقلة",
-   "title_en": "Are they independent",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "الضرب يحتاج الاستقلال",
-    "وقد لا تكون العلامات مستقلة",
-    "فالرقم الفلكي يتضخّم"
-   ],
-   "reveal_at": "auto",
-   "duration": 25.294,
-   "narration": "الرقم كله مبني على افتراض أن العلامات مستقلة، وهذا ما سُئل عنه الخبير صراحة. فإن كانت العلامات مترابطة، لأنها قريبة على الكروموسوم مثلًا، فالضرب يضخّم الرقم تضخيمًا كبيرًا. والافتراض الخاطئ هنا ليس خطأً حسابيًّا بل خطأً في النموذج."
+  "scenes": [
+    {
+      "template": "section",
+      "id": "mcs-18-8-mutual-independence-p01",
+      "kicker": "أكثر من حادثتين",
+      "kicker_en": "More than two",
+      "title": "كل اختيار",
+      "title_en": "Every choice of them",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "الاستقلال الثنائي لا يكفي",
+        "بل كل مجموعة جزئية",
+        "فالشرط أوسع"
+      ],
+      "reveal_at": "auto",
+      "duration": 26.045,
+      "narration": "إذا كان في اللعبة أكثر من حادثتين، فالاستقلال الثنائي لا يكفي. الاستقلال المتبادل يعني أن احتمال وقوع أي اختيار من الحوادث معًا يساوي حاصل ضرب احتمالاتها. فأربع حوادث تطلب إحدى عشرة معادلة: ستة أزواج وأربع ثلاثيات والرباعية كلها."
+    },
+    {
+      "template": "section",
+      "id": "mcs-18-8-mutual-independence-p02",
+      "kicker": "اختبار الحمض النووي",
+      "kicker_en": "DNA testing",
+      "title": "ضرب التكرارات",
+      "title_en": "Multiplying the frequencies",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "علامة واحدة في كل مئة",
+        "وأخرى في كل خمسين",
+        "فالضرب يعطي واحدًا في مئة وسبعين مليونًا"
+      ],
+      "reveal_at": "auto",
+      "duration": 26.381,
+      "narration": "في محاكمة مشهورة شهد خبير بأن احتمال تطابق العلامات الوراثية في شخص عشوائي لا يزيد على واحد في مئة وسبعين مليونًا، وقد حصل على ذلك بضرب تكرارات العلامات: واحد في المئة، وواحد في الخمسين، وهكذا. فالضرب يفترض الاستقلال بين العلامات."
+    },
+    {
+      "template": "section",
+      "id": "mcs-18-8-mutual-independence-p03",
+      "kicker": "الافتراض الخطر",
+      "kicker_en": "The risky assumption",
+      "title": "هل هي مستقلة",
+      "title_en": "Are they independent",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "الضرب يحتاج الاستقلال",
+        "وقد لا تكون العلامات مستقلة",
+        "فالرقم الفلكي يتضخّم"
+      ],
+      "reveal_at": "auto",
+      "duration": 25.294,
+      "narration": "الرقم كله مبني على افتراض أن العلامات مستقلة، وهذا ما سُئل عنه الخبير صراحة. فإن كانت العلامات مترابطة، لأنها قريبة على الكروموسوم مثلًا، فالضرب يضخّم الرقم تضخيمًا كبيرًا. والافتراض الخاطئ هنا ليس خطأً حسابيًّا بل خطأً في النموذج."
+    },
+    {
+      "template": "takeaway",
+      "id": "mcs-18-8-mutual-independence-p04",
+      "eyebrow": "خلاصة القسم",
+      "eyebrow_en": "What stays with you",
+      "title": "كل مجموعة",
+      "title_en": "Every subset",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "المتبادل يطلب كل المجموعات",
+        "والضرب يفترض الاستقلال",
+        "والافتراض الخاطئ يضخّم الأرقام"
+      ],
+      "reveal_at": "auto",
+      "duration": 26.455,
+      "narration": "الخلاصة: الاستقلال المتبادل يعني أن حاصل ضرب احتمالات أي اختيار من الحوادث يساوي احتمال وقوعها معًا، وهو أوسع من الاستقلال الثنائي. والضرب في اختبارات الحمض النووي يفترضه، فإن سقط الافتراض تضخّم الرقم. والافتراض الخاطئ عيب نموذج لا عيب حساب."
+    },
+    {
+      "template": "closing",
+      "id": "mcs-18-8-mutual-independence-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الاحتمال مقابل الثقة",
+      "title_en": "Probability versus Confidence",
+      "title_px": 78,
+      "byline": "القسم ١٨٫٩ · الاحتمال مقابل الثقة",
+      "url": "/book/mathematics-for-cs/ch18-conditional-probability/sec-probability-versus-confidence/",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 3.0)",
+      "narration": "في الصفحة التالية الاحتمال مقابل الثقة.",
+      "reveal_at": "auto",
+      "duration": 6.878
+    }
+  ],
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch18-conditional-probability--sec-mutual-independence.md",
+    "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
   },
-  {
-   "template": "takeaway",
-   "id": "mcs-18-8-mutual-independence-p04",
-   "eyebrow": "خلاصة القسم",
-   "eyebrow_en": "What stays with you",
-   "title": "كل مجموعة",
-   "title_en": "Every subset",
-   "title_px": 92,
-   "item_px": 38,
-   "item_pad": 20,
-   "items": [
-    "المتبادل يطلب كل المجموعات",
-    "والضرب يفترض الاستقلال",
-    "والافتراض الخاطئ يضخّم الأرقام"
-   ],
-   "reveal_at": "auto",
-   "duration": 26.455,
-   "narration": "الخلاصة: الاستقلال المتبادل يعني أن حاصل ضرب احتمالات أي اختيار من الحوادث يساوي احتمال وقوعها معًا، وهو أوسع من الاستقلال الثنائي. والضرب في اختبارات الحمض النووي يفترضه، فإن سقط الافتراض تضخّم الرقم. والافتراض الخاطئ عيب نموذج لا عيب حساب."
-  },
-  {
-   "template": "closing",
-   "id": "mcs-18-8-mutual-independence-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "الاحتمال مقابل الثقة",
-   "title_en": "Probability versus Confidence",
-   "title_px": 78,
-   "byline": "القسم ١٨٫٩ · الاحتمال مقابل الثقة",
-   "url": "/book/mathematics-for-cs/ch18-conditional-probability/sec-probability-versus-confidence/",
-   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
-   "narration": "في الصفحة التالية الاحتمال مقابل الثقة.",
-   "reveal_at": "auto",
-   "duration": 6.878
-  }
- ],
- "provenance": {
-  "page": "content/mathematics-for-cs/ch18-conditional-probability--sec-mutual-independence.md",
-  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

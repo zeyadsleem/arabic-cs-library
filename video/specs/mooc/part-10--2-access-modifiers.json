@@ -1,150 +1,150 @@
 {
- "id": "mooc/part-10--2-access-modifiers",
- "book": "mooc",
- "title": "Access Modifiers (مُعدِّلات الوصول)",
- "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
- "head_right": "Part 10 · Class hierarchies (الجزء 10 · تراكيب الأصناف)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 3.6
- },
- "scenes": [
-  {
-   "template": "title",
-   "id": "mooc-part-10-2-p01",
-   "eyebrow": "ما يرثه الابن",
-   "eyebrow_en": "What the child inherits",
-   "title": "مُعدِّلات الوصول",
-   "title_en": "Access Modifiers",
-   "title_px": 96,
-   "byline": "الجزء 10 · القسم الثاني · مُعدِّلات الوصول",
-   "lede": "الخاصية الخاصة لا تصل إليها الأصناف المشتقّة، والمحمية تصل.",
-   "stats": [
+  "id": "mooc/part-10--2-access-modifiers",
+  "book": "mooc",
+  "title": "Access Modifiers (مُعدِّلات الوصول)",
+  "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+  "head_right": "Part 10 · Class hierarchies (الجزء 10 · تراكيب الأصناف)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.6
+  },
+  "scenes": [
     {
-     "value": "2",
-     "label": "شرطتان للإخفاء"
+      "template": "title",
+      "id": "mooc-part-10-2-p01",
+      "eyebrow": "ما يرثه الابن",
+      "eyebrow_en": "What the child inherits",
+      "title": "مُعدِّلات الوصول",
+      "title_en": "Access Modifiers",
+      "title_px": 96,
+      "byline": "الجزء 10 · القسم الثاني · مُعدِّلات الوصول",
+      "lede": "الخاصية الخاصة لا تصل إليها الأصناف المشتقّة، والمحمية تصل.",
+      "stats": [
+        {
+          "value": "2",
+          "label": "شرطتان للإخفاء"
+        },
+        {
+          "value": "1",
+          "label": "شرطة للحماية"
+        },
+        {
+          "value": "0",
+          "label": "وصول للخاصة من الابن"
+        }
+      ],
+      "narration": "الصنف المشتق يرث من صنفه الأساس، لكن ليس كل شيء. الخاصية الخاصة تبقى في الأساس لا يراها الابن، وهذه قيد حقيقي عند بناء تراكيب الأصناف. والحل شرطة واحدة بدل شرطتين، تجعلها محمية.",
+      "reveal_at": "auto",
+      "duration": 20.38
     },
     {
-     "value": "1",
-     "label": "شرطة للحماية"
+      "template": "section",
+      "id": "mooc-part-10-2-p02",
+      "kicker": "الجزء 10 · القسم الثاني",
+      "kicker_en": "Part 10 · Section 2",
+      "title": "الخاصة لا تُورَّث",
+      "title_en": "Private stays private",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "الابن لا يرى الخاصة",
+        "ومحاولة قراءتها ترفع خطأ",
+        "والباني العام يُنادى عاديًا"
+      ],
+      "narration": "إذا عُرّفت الخاصية بشرطتين في الأساس، فلا يصل إليها الصنف المشتق، ومحاولة قراءتها من الابن ترفع خطأ في الاسم. أما باني الأساس فعام، فيُنادى من باني الابن عاديًا، فتبقى التهيئة في مكانها.",
+      "code": "class Notebook:\n\n    def __init__(self):\n        self.__notes = []\n\nclass NotebookPro(Notebook):\n\n    def __init__(self):\n        super().__init()\n\n    def find_notes(self, term):\n        return self.__notes",
+      "code_caption": "الابن يبحث في خاصية لا يراها",
+      "reveal_at": "auto",
+      "duration": 20.38
     },
     {
-     "value": "0",
-     "label": "وصول للخاصة من الابن"
+      "template": "section",
+      "id": "mooc-part-10-2-p03",
+      "kicker": "الجزء 10 · القسم الثاني",
+      "kicker_en": "Part 10 · Section 2",
+      "title": "المحمية",
+      "title_en": "Protected",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "شرطة واحدة بدل شرطتين",
+        "فتصل إليها الأصناف المشتقّة",
+        "وتبقى مخفية عن العميل"
+      ],
+      "narration": "كثير من اللغات فيها كلمة تمنح الحماية: تُخفى الخاصية عن العميل وتبقى متاحة للأصناف المشتقّة. وبايثون تعبّر عن ذلك بشرطة واحدة بدل شرطتين: اتفاق بين المبرمجين لا قاعدة يفرضها المترجم، لكنه يوضّح النية.",
+      "code": "class Notebook:\n\n    def __init__(self):\n        self._notes = []\n\n    def add_note(self, note):\n        self._notes.append(note)",
+      "code_caption": "شرطة واحدة، ووصول للابن",
+      "reveal_at": "auto",
+      "duration": 21.02
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-10-2-p04",
+      "kicker": "الجزء 10 · القسم الثاني",
+      "kicker_en": "Part 10 · Section 2",
+      "title": "أي مستوى تختار",
+      "title_en": "Which level to choose",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "خاصة لما لا يُلمس",
+        "ومحمية لما يحتاجه الابن",
+        "وعامة لما يخدم العميل"
+      ],
+      "narration": "القاعدة العملية: خاصة لما لا يجب أن يلمسه أحد، ومحمية لما تحتاجه الأصناف المشتقّة، وعامة لما يخدم العميل. وكلما ضاق سطح الصنف كان تغييره أسهل، فالاختيار قرار تصميم لا تفصيل لغوي.",
+      "reveal_at": "auto",
+      "duration": 19.75
+    },
+    {
+      "template": "takeaway",
+      "id": "mooc-part-10-2-p05",
+      "eyebrow": "ما يبقى معك",
+      "eyebrow_en": "What stays with you",
+      "title": "ثلاثة مستويات",
+      "title_en": "Three levels",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 16,
+      "items": [
+        "خاصة للداخل",
+        "ومحمية للابن",
+        "وعامة للعميل"
+      ],
+      "narration": "خلاصة: الخاصة للداخل وحده، والمحمية للابن، والعامة للعميل. وبهذا التمييز تعرف ما يبقى قابلًا للتغيير وما يصير عقدًا مع من يستعمل صنفك.",
+      "reveal_at": "auto",
+      "duration": 14.01
+    },
+    {
+      "template": "closing",
+      "id": "mooc-part-10-2-p06",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تقنيات البرمجة الكائنية",
+      "title_en": "Programming Techniques",
+      "title_px": 84,
+      "byline": "الجزء 10 · القسم الثالث · تقنيات البرمجة الكائنية",
+      "url": "/book/mooc/part-10/3-oo-programming-techniques/",
+      "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
+      "narration": "في الصفحة التالية تقنيات تصنع الفرق: كائن يُعيد كائنًا، ومشغّلات تعمل على كائناتك.",
+      "reveal_at": "auto",
+      "duration": 10.0
     }
-   ],
-   "narration": "الصنف المشتق يرث من صنفه الأساس، لكن ليس كل شيء. الخاصية الخاصة تبقى في الأساس لا يراها الابن، وهذه قيد حقيقي عند بناء تراكيب الأصناف. والحل شرطة واحدة بدل شرطتين، تجعلها محمية.",
-   "reveal_at": "auto",
-   "duration": 20.38
+  ],
+  "provenance": {
+    "page": "content/mooc/part-10--2-access-modifiers.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "mooc-part-10-2-p02",
-   "kicker": "الجزء 10 · القسم الثاني",
-   "kicker_en": "Part 10 · Section 2",
-   "title": "الخاصة لا تُورَّث",
-   "title_en": "Private stays private",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "الابن لا يرى الخاصة",
-    "ومحاولة قراءتها ترفع خطأ",
-    "والباني العام يُنادى عاديًا"
-   ],
-   "narration": "إذا عُرّفت الخاصية بشرطتين في الأساس، فلا يصل إليها الصنف المشتق، ومحاولة قراءتها من الابن ترفع خطأ في الاسم. أما باني الأساس فعام، فيُنادى من باني الابن عاديًا، فتبقى التهيئة في مكانها.",
-   "code": "class Notebook:\n\n    def __init__(self):\n        self.__notes = []\n\nclass NotebookPro(Notebook):\n\n    def __init__(self):\n        super().__init()\n\n    def find_notes(self, term):\n        return self.__notes",
-   "code_caption": "الابن يبحث في خاصية لا يراها",
-   "reveal_at": "auto",
-   "duration": 20.38
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-10-2-p03",
-   "kicker": "الجزء 10 · القسم الثاني",
-   "kicker_en": "Part 10 · Section 2",
-   "title": "المحمية",
-   "title_en": "Protected",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "شرطة واحدة بدل شرطتين",
-    "فتصل إليها الأصناف المشتقّة",
-    "وتبقى مخفية عن العميل"
-   ],
-   "narration": "كثير من اللغات فيها كلمة تمنح الحماية: تُخفى الخاصية عن العميل وتبقى متاحة للأصناف المشتقّة. وبايثون تعبّر عن ذلك بشرطة واحدة بدل شرطتين: اتفاق بين المبرمجين لا قاعدة يفرضها المترجم، لكنه يوضّح النية.",
-   "code": "class Notebook:\n\n    def __init__(self):\n        self._notes = []\n\n    def add_note(self, note):\n        self._notes.append(note)",
-   "code_caption": "شرطة واحدة، ووصول للابن",
-   "reveal_at": "auto",
-   "duration": 21.02
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-10-2-p04",
-   "kicker": "الجزء 10 · القسم الثاني",
-   "kicker_en": "Part 10 · Section 2",
-   "title": "أي مستوى تختار",
-   "title_en": "Which level to choose",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "خاصة لما لا يُلمس",
-    "ومحمية لما يحتاجه الابن",
-    "وعامة لما يخدم العميل"
-   ],
-   "narration": "القاعدة العملية: خاصة لما لا يجب أن يلمسه أحد، ومحمية لما تحتاجه الأصناف المشتقّة، وعامة لما يخدم العميل. وكلما ضاق سطح الصنف كان تغييره أسهل، فالاختيار قرار تصميم لا تفصيل لغوي.",
-   "reveal_at": "auto",
-   "duration": 19.75
-  },
-  {
-   "template": "takeaway",
-   "id": "mooc-part-10-2-p05",
-   "eyebrow": "ما يبقى معك",
-   "eyebrow_en": "What stays with you",
-   "title": "ثلاثة مستويات",
-   "title_en": "Three levels",
-   "title_px": 76,
-   "item_px": 34,
-   "item_pad": 16,
-   "items": [
-    "خاصة للداخل",
-    "ومحمية للابن",
-    "وعامة للعميل"
-   ],
-   "narration": "خلاصة: الخاصة للداخل وحده، والمحمية للابن، والعامة للعميل. وبهذا التمييز تعرف ما يبقى قابلًا للتغيير وما يصير عقدًا مع من يستعمل صنفك.",
-   "reveal_at": "auto",
-   "duration": 14.01
-  },
-  {
-   "template": "closing",
-   "id": "mooc-part-10-2-p06",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "تقنيات البرمجة الكائنية",
-   "title_en": "Programming Techniques",
-   "title_px": 84,
-   "byline": "الجزء 10 · القسم الثالث · تقنيات البرمجة الكائنية",
-   "url": "/book/mooc/part-10/3-oo-programming-techniques/",
-   "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "narration": "في الصفحة التالية تقنيات تصنع الفرق: كائن يُعيد كائنًا، ومشغّلات تعمل على كائناتك.",
-   "reveal_at": "auto",
-   "duration": 10.0
-  }
- ],
- "provenance": {
-  "page": "content/mooc/part-10--2-access-modifiers.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

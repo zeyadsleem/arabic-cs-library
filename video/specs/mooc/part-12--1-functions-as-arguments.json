@@ -1,231 +1,231 @@
 {
- "id": "mooc/part-12--1-functions-as-arguments",
- "book": "mooc",
- "title": "Functions as Arguments (الدوال كوسائط)",
- "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
- "head_right": "Part 12 · Functions as Arguments (الجزء 12 · الدوال كوسائط)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 5.635
- },
- "scenes": [
-  {
-   "template": "title",
-   "id": "mooc-part-12-1-p01",
-   "eyebrow": "دالة تخبر الترتيب كيف يقارن",
-   "eyebrow_en": "A function decides the order",
-   "title": "الدوال كوسائط",
-   "title_en": "Functions as Arguments",
-   "title_px": 96,
-   "byline": "الجزء 12 · القسم الأول · برمجة بايثون 2026",
-   "lede": "الترتيب الافتراضي لا يعرف ما يهمك، فتمرّر له دالة تقول له أي قيمة يقارن بها.",
-   "stats": [
+  "id": "mooc/part-12--1-functions-as-arguments",
+  "book": "mooc",
+  "title": "Functions as Arguments (الدوال كوسائط)",
+  "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+  "head_right": "Part 12 · Functions as Arguments (الجزء 12 · الدوال كوسائط)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 5.635
+  },
+  "scenes": [
     {
-     "value": "4",
-     "label": "منتجات في القائمة"
+      "template": "title",
+      "id": "mooc-part-12-1-p01",
+      "eyebrow": "دالة تخبر الترتيب كيف يقارن",
+      "eyebrow_en": "A function decides the order",
+      "title": "الدوال كوسائط",
+      "title_en": "Functions as Arguments",
+      "title_px": 96,
+      "byline": "الجزء 12 · القسم الأول · برمجة بايثون 2026",
+      "lede": "الترتيب الافتراضي لا يعرف ما يهمك، فتمرّر له دالة تقول له أي قيمة يقارن بها.",
+      "stats": [
+        {
+          "value": "4",
+          "label": "منتجات في القائمة"
+        },
+        {
+          "value": "2",
+          "label": "وسيطان مسمّيان: key و reverse"
+        },
+        {
+          "value": "1",
+          "label": "تعبير lambda يختصر الدالة"
+        }
+      ],
+      "narration": "الترتيب الافتراضي في بايثون لا يعرف ما يهمك في العنصر. تمرّر له دالة تقول له أي قيمة يقارن بها، فيرتّب على أساسها. في هذا القسم نمرّر دالة مسمّاة، ثم نعرّف دالة داخل دالة، ثم نستبدل الدالة الصغيرة بتعبير lambda.",
+      "reveal_at": "auto",
+      "duration": 22.0
     },
     {
-     "value": "2",
-     "label": "وسيطان مسمّيان: key و reverse"
+      "template": "section",
+      "id": "mooc-part-12-1-p02",
+      "kicker": "الجزء 12 · القسم الأول",
+      "kicker_en": "Part 12 · Section 1",
+      "title": "الترتيب الافتراضي",
+      "title_en": "The default order",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "الترتيب الافتراضي يقارن العنصر الأول",
+        "السعر لا يدخل في المقارنة"
+      ],
+      "code": "products = [(\"banana\", 5.95), (\"apple\", 3.95),\n            (\"orange\", 4.50), (\"watermelon\", 4.95)]\n\nproducts.sort()\n\nfor product in products:\n    print(product)",
+      "code_caption": "أبجديًا بالاسم، لا بالسعر",
+      "narration": "لدينا قائمة صفوف: اسم منتج وسعره. الترتيب الافتراضي يقارن العنصر الأول في كل صف، أي الاسم، فيأتي أبجديًا. السعر لم يدخل في المقارنة أصلًا، مع أن الترتيب بالسعر هو ما نريده غالبًا.",
+      "reveal_at": "auto",
+      "duration": 19.28
     },
     {
-     "value": "1",
-     "label": "تعبير lambda يختصر الدالة"
+      "template": "section",
+      "id": "mooc-part-12-1-p03",
+      "kicker": "الجزء 12 · القسم الأول",
+      "kicker_en": "Part 12 · Section 1",
+      "title": "دالة تقرأ السعر",
+      "title_en": "A function that reads the price",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "تأخذ عنصرًا واحدًا وتعيد قيمة",
+        "هنا تعيد العنصر الثاني في الصف"
+      ],
+      "code": "def order_by_price(item: tuple):\n    # Return the price, which is the second item within the tuple\n    return item[1]",
+      "code_caption": "دالة صغيرة تحوّل العنصر إلى قيمة ترتيب",
+      "narration": "نكتب دالة صغيرة تأخذ عنصرًا واحدًا وتعيد قيمة له. هنا تعيد العنصر الثاني في الصف، وهو السعر. هذه القيمة هي ما ستقارن به بايثون بين العناصر، فالدالة لا ترتّب شيئًا بنفسها، بل تقول كيف يُقاس.",
+      "reveal_at": "auto",
+      "duration": 22.0
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-12-1-p04",
+      "kicker": "الجزء 12 · القسم الأول",
+      "kicker_en": "Part 12 · Section 1",
+      "title": "تمرير الدالة نفسها",
+      "title_en": "Passing the function itself",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "نمرّر الدالة لا ناتجها",
+        "الترتيب يستدعيها مرة لكل عنصر"
+      ],
+      "code": "products.sort(key=order_by_price)",
+      "code_caption": "وسيط مسمّى اسمه key",
+      "narration": "ثم نمرّر الدالة إلى الترتيب بالوسيط المسمّى key. لاحظ أننا نمرّر الدالة نفسها لا القيمة التي تعيدها: لا أقواس بعد اسمها. وأثناء الترتيب تستدعي بايثون هذه الدالة مرة لكل عنصر، وتقارن بالقيم التي تعود بها.",
+      "reveal_at": "auto",
+      "duration": 20.12
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-12-1-p05",
+      "kicker": "الجزء 12 · القسم الأول",
+      "kicker_en": "Part 12 · Section 1",
+      "title": "عكس الترتيب",
+      "title_en": "Reversing the order",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "reverse يعكس المقارنة",
+        "sorted تعيد قائمة جديدة"
+      ],
+      "code": "products.sort(key=order_by_price, reverse=True)\n\nt2 = sorted(products, key=order_by_price, reverse=True)",
+      "code_caption": "الوسيط نفسه يعمل مع sort ومع sorted",
+      "narration": "ويمكن عكس الترتيب بوسيط مسمّى آخر هو reverse. وهو متاح مع الطريقة sort ومع الدالة sorted. الفرق بينهما أن sort ترتّب القائمة نفسها، أما sorted فتعيد قائمة جديدة وتترك الأصلية كما هي.",
+      "reveal_at": "auto",
+      "duration": 20.92
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-12-1-p06",
+      "kicker": "الجزء 12 · القسم الأول",
+      "kicker_en": "Part 12 · Section 1",
+      "title": "دالة داخل دالة",
+      "title_en": "A function inside a function",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "المساعدة لا تُستخدم في الخارج",
+        "فنعرّفها داخل الدالة التي تحتاجها"
+      ],
+      "code": "def sort_by_price(items: list):\n    # helper function defined within the function\n    def order_by_price(item: tuple):\n        return item[1]\n\n    return sorted(items, key=order_by_price)",
+      "code_caption": "الدالة المساعدة تعيش داخل صاحبها",
+      "narration": "لو كانت الدالة المساعدة لا تُستخدم في أي مكان خارج دالة الترتيب، فمن الأوضح أن نعرّفها في داخلها. هنا sort_by_price تعرّف order_by_price في سطرها الأول، ثم تمرّرها إلى sorted. الاسم لا يظهر خارج الدالة، فلا يشوش على بقية البرنامج.",
+      "reveal_at": "auto",
+      "duration": 23.68
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-12-1-p07",
+      "kicker": "الجزء 12 · القسم الأول",
+      "kicker_en": "Part 12 · Section 1",
+      "title": "ترتيب كائناتك",
+      "title_en": "Sorting your own objects",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "الدالة تقرأ خاصية من الكائن",
+        "الترتيب يتبع الرصيد لا الاسم"
+      ],
+      "code": "def by_credits(item: Student):\n    return item.credits",
+      "code_caption": "المبدأ نفسه مع أصناف كتبتها",
+      "narration": "المبدأ نفسه يعمل مع كائنات صنفك. نكتب دالة تأخذ الكائن وتعيد الخاصية التي نرتّب بها، مثل الرصيد. فتأتي القائمة مرتبة حسب الرصيد، مع أن الترتيب الافتراضي للكائنات لا معنى له أصلًا.",
+      "reveal_at": "auto",
+      "duration": 18.4
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-12-1-p08",
+      "kicker": "الجزء 12 · القسم الأول",
+      "kicker_en": "Part 12 · Section 1",
+      "title": "تعبير lambda",
+      "title_en": "A lambda expression",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "دالة بلا اسم تُنشأ عند الحاجة",
+        "الشكل: lambda ثم المعامل ثم النقطتان"
+      ],
+      "code": "products.sort(key=lambda item: item[1])",
+      "code_caption": "مكافئ لدالة باسم price تعيد العنصر الثاني",
+      "narration": "أحيانًا تحتاج دالة صغيرة تستخدمها مرة واحدة فقط. تعبير lambda ينشئ دالة مجهولة في مكانها: كلمة lambda، ثم المعامل، ثم نقطتان، ثم التعبير. السطر أعلاه يكافئ دالة باسم price تعيد العنصر الثاني، لكنه لا يشغل اسمًا في البرنامج.",
+      "reveal_at": "auto",
+      "duration": 24.56
+    },
+    {
+      "template": "takeaway",
+      "id": "mooc-part-12-1-p09",
+      "eyebrow": "ما يبقى معك",
+      "eyebrow_en": "What stays with you",
+      "title": "الدالة تقول كيف تُقاس العناصر",
+      "title_en": "The function says how to measure",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 16,
+      "items": [
+        "key يأخذ دالة تعيد قيمة لكل عنصر",
+        "نمرّر الدالة نفسها، لا ناتجها",
+        "reverse يعكس، و sorted تعيد قائمة جديدة",
+        "lambda تكتب الدالة الصغيرة في مكانها"
+      ],
+      "narration": "الترتيب يقبل دالة تحدد كيف تُقاس العناصر. تمرّر الدالة نفسها إلى key، لا ناتجها. وreverse يعكس الترتيب، وsorted تعيد قائمة جديدة. وللدوال الصغيرة التي تُستخدم مرة واحدة، يكتب lambda الدالة في مكانها.",
+      "reveal_at": "auto",
+      "duration": 21.52
+    },
+    {
+      "template": "closing",
+      "id": "mooc-part-12-1-p10",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المولّدات",
+      "title_en": "Generators",
+      "title_px": 84,
+      "byline": "الجزء 12 · القسم الثاني · المولّدات",
+      "url": "/book/mooc/part-12/2-generators/",
+      "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
+      "narration": "الآن تعرف كيف تمرّر دالة إلى دالة أخرى. في القسم التالي ننتقل إلى المولّدات، ونرى كيف تنتج دالة قيمها واحدة بعد أخرى بدل أن تبني القائمة كلها في الذاكرة.",
+      "reveal_at": "auto",
+      "duration": 16.88
     }
-   ],
-   "narration": "الترتيب الافتراضي في بايثون لا يعرف ما يهمك في العنصر. تمرّر له دالة تقول له أي قيمة يقارن بها، فيرتّب على أساسها. في هذا القسم نمرّر دالة مسمّاة، ثم نعرّف دالة داخل دالة، ثم نستبدل الدالة الصغيرة بتعبير lambda.",
-   "reveal_at": "auto",
-   "duration": 22.0
+  ],
+  "provenance": {
+    "page": "content/mooc/part-12--1-functions-as-arguments.md",
+    "page_commit": "c957a21c8554c9b31b96052774de8f03bcedaca7",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "mooc-part-12-1-p02",
-   "kicker": "الجزء 12 · القسم الأول",
-   "kicker_en": "Part 12 · Section 1",
-   "title": "الترتيب الافتراضي",
-   "title_en": "The default order",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "الترتيب الافتراضي يقارن العنصر الأول",
-    "السعر لا يدخل في المقارنة"
-   ],
-   "code": "products = [(\"banana\", 5.95), (\"apple\", 3.95),\n            (\"orange\", 4.50), (\"watermelon\", 4.95)]\n\nproducts.sort()\n\nfor product in products:\n    print(product)",
-   "code_caption": "أبجديًا بالاسم، لا بالسعر",
-   "narration": "لدينا قائمة صفوف: اسم منتج وسعره. الترتيب الافتراضي يقارن العنصر الأول في كل صف، أي الاسم، فيأتي أبجديًا. السعر لم يدخل في المقارنة أصلًا، مع أن الترتيب بالسعر هو ما نريده غالبًا.",
-   "reveal_at": "auto",
-   "duration": 19.28
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-12-1-p03",
-   "kicker": "الجزء 12 · القسم الأول",
-   "kicker_en": "Part 12 · Section 1",
-   "title": "دالة تقرأ السعر",
-   "title_en": "A function that reads the price",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "تأخذ عنصرًا واحدًا وتعيد قيمة",
-    "هنا تعيد العنصر الثاني في الصف"
-   ],
-   "code": "def order_by_price(item: tuple):\n    # Return the price, which is the second item within the tuple\n    return item[1]",
-   "code_caption": "دالة صغيرة تحوّل العنصر إلى قيمة ترتيب",
-   "narration": "نكتب دالة صغيرة تأخذ عنصرًا واحدًا وتعيد قيمة له. هنا تعيد العنصر الثاني في الصف، وهو السعر. هذه القيمة هي ما ستقارن به بايثون بين العناصر، فالدالة لا ترتّب شيئًا بنفسها، بل تقول كيف يُقاس.",
-   "reveal_at": "auto",
-   "duration": 22.0
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-12-1-p04",
-   "kicker": "الجزء 12 · القسم الأول",
-   "kicker_en": "Part 12 · Section 1",
-   "title": "تمرير الدالة نفسها",
-   "title_en": "Passing the function itself",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "نمرّر الدالة لا ناتجها",
-    "الترتيب يستدعيها مرة لكل عنصر"
-   ],
-   "code": "products.sort(key=order_by_price)",
-   "code_caption": "وسيط مسمّى اسمه key",
-   "narration": "ثم نمرّر الدالة إلى الترتيب بالوسيط المسمّى key. لاحظ أننا نمرّر الدالة نفسها لا القيمة التي تعيدها: لا أقواس بعد اسمها. وأثناء الترتيب تستدعي بايثون هذه الدالة مرة لكل عنصر، وتقارن بالقيم التي تعود بها.",
-   "reveal_at": "auto",
-   "duration": 20.12
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-12-1-p05",
-   "kicker": "الجزء 12 · القسم الأول",
-   "kicker_en": "Part 12 · Section 1",
-   "title": "عكس الترتيب",
-   "title_en": "Reversing the order",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "reverse يعكس المقارنة",
-    "sorted تعيد قائمة جديدة"
-   ],
-   "code": "products.sort(key=order_by_price, reverse=True)\n\nt2 = sorted(products, key=order_by_price, reverse=True)",
-   "code_caption": "الوسيط نفسه يعمل مع sort ومع sorted",
-   "narration": "ويمكن عكس الترتيب بوسيط مسمّى آخر هو reverse. وهو متاح مع الطريقة sort ومع الدالة sorted. الفرق بينهما أن sort ترتّب القائمة نفسها، أما sorted فتعيد قائمة جديدة وتترك الأصلية كما هي.",
-   "reveal_at": "auto",
-   "duration": 20.92
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-12-1-p06",
-   "kicker": "الجزء 12 · القسم الأول",
-   "kicker_en": "Part 12 · Section 1",
-   "title": "دالة داخل دالة",
-   "title_en": "A function inside a function",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "المساعدة لا تُستخدم في الخارج",
-    "فنعرّفها داخل الدالة التي تحتاجها"
-   ],
-   "code": "def sort_by_price(items: list):\n    # helper function defined within the function\n    def order_by_price(item: tuple):\n        return item[1]\n\n    return sorted(items, key=order_by_price)",
-   "code_caption": "الدالة المساعدة تعيش داخل صاحبها",
-   "narration": "لو كانت الدالة المساعدة لا تُستخدم في أي مكان خارج دالة الترتيب، فمن الأوضح أن نعرّفها في داخلها. هنا sort_by_price تعرّف order_by_price في سطرها الأول، ثم تمرّرها إلى sorted. الاسم لا يظهر خارج الدالة، فلا يشوش على بقية البرنامج.",
-   "reveal_at": "auto",
-   "duration": 23.68
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-12-1-p07",
-   "kicker": "الجزء 12 · القسم الأول",
-   "kicker_en": "Part 12 · Section 1",
-   "title": "ترتيب كائناتك",
-   "title_en": "Sorting your own objects",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "الدالة تقرأ خاصية من الكائن",
-    "الترتيب يتبع الرصيد لا الاسم"
-   ],
-   "code": "def by_credits(item: Student):\n    return item.credits",
-   "code_caption": "المبدأ نفسه مع أصناف كتبتها",
-   "narration": "المبدأ نفسه يعمل مع كائنات صنفك. نكتب دالة تأخذ الكائن وتعيد الخاصية التي نرتّب بها، مثل الرصيد. فتأتي القائمة مرتبة حسب الرصيد، مع أن الترتيب الافتراضي للكائنات لا معنى له أصلًا.",
-   "reveal_at": "auto",
-   "duration": 18.4
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-12-1-p08",
-   "kicker": "الجزء 12 · القسم الأول",
-   "kicker_en": "Part 12 · Section 1",
-   "title": "تعبير lambda",
-   "title_en": "A lambda expression",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "دالة بلا اسم تُنشأ عند الحاجة",
-    "الشكل: lambda ثم المعامل ثم النقطتان"
-   ],
-   "code": "products.sort(key=lambda item: item[1])",
-   "code_caption": "مكافئ لدالة باسم price تعيد العنصر الثاني",
-   "narration": "أحيانًا تحتاج دالة صغيرة تستخدمها مرة واحدة فقط. تعبير lambda ينشئ دالة مجهولة في مكانها: كلمة lambda، ثم المعامل، ثم نقطتان، ثم التعبير. السطر أعلاه يكافئ دالة باسم price تعيد العنصر الثاني، لكنه لا يشغل اسمًا في البرنامج.",
-   "reveal_at": "auto",
-   "duration": 24.56
-  },
-  {
-   "template": "takeaway",
-   "id": "mooc-part-12-1-p09",
-   "eyebrow": "ما يبقى معك",
-   "eyebrow_en": "What stays with you",
-   "title": "الدالة تقول كيف تُقاس العناصر",
-   "title_en": "The function says how to measure",
-   "title_px": 76,
-   "item_px": 34,
-   "item_pad": 16,
-   "items": [
-    "key يأخذ دالة تعيد قيمة لكل عنصر",
-    "نمرّر الدالة نفسها، لا ناتجها",
-    "reverse يعكس، و sorted تعيد قائمة جديدة",
-    "lambda تكتب الدالة الصغيرة في مكانها"
-   ],
-   "narration": "الترتيب يقبل دالة تحدد كيف تُقاس العناصر. تمرّر الدالة نفسها إلى key، لا ناتجها. وreverse يعكس الترتيب، وsorted تعيد قائمة جديدة. وللدوال الصغيرة التي تُستخدم مرة واحدة، يكتب lambda الدالة في مكانها.",
-   "reveal_at": "auto",
-   "duration": 21.52
-  },
-  {
-   "template": "closing",
-   "id": "mooc-part-12-1-p10",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "المولّدات",
-   "title_en": "Generators",
-   "title_px": 84,
-   "byline": "الجزء 12 · القسم الثاني · المولّدات",
-   "url": "/book/mooc/part-12/2-generators/",
-   "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "narration": "الآن تعرف كيف تمرّر دالة إلى دالة أخرى. في القسم التالي ننتقل إلى المولّدات، ونرى كيف تنتج دالة قيمها واحدة بعد أخرى بدل أن تبني القائمة كلها في الذاكرة.",
-   "reveal_at": "auto",
-   "duration": 16.88
-  }
- ],
- "provenance": {
-  "page": "content/mooc/part-12--1-functions-as-arguments.md",
-  "page_commit": "c957a21c8554c9b31b96052774de8f03bcedaca7",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

@@ -1,171 +1,171 @@
 {
- "id": "mooc/auxiliary--error_messages",
- "book": "mooc",
- "title": "Error Messages (رسائل الأخطاء الشائعة)",
- "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
- "head_right": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 3.6
- },
- "scenes": [
-  {
-   "template": "title",
-   "id": "mooc-aux-error-p01",
-   "eyebrow": "اقرأ الرسالة",
-   "eyebrow_en": "Read the message",
-   "title": "رسائل الأخطاء الشائعة",
-   "title_en": "Error Messages",
-   "title_px": 96,
-   "byline": "القسم التمهيدي · رسائل الأخطاء الشائعة",
-   "lede": "أشهر ما يوقف المبتدئ، وما تعنيه كل رسالة، وكيف تُصلح.",
-   "stats": [
+  "id": "mooc/auxiliary--error_messages",
+  "book": "mooc",
+  "title": "Error Messages (رسائل الأخطاء الشائعة)",
+  "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+  "head_right": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.6
+  },
+  "scenes": [
     {
-     "value": "5",
-     "label": "رسائل شائعة"
+      "template": "title",
+      "id": "mooc-aux-error-p01",
+      "eyebrow": "اقرأ الرسالة",
+      "eyebrow_en": "Read the message",
+      "title": "رسائل الأخطاء الشائعة",
+      "title_en": "Error Messages",
+      "title_px": 96,
+      "byline": "القسم التمهيدي · رسائل الأخطاء الشائعة",
+      "lede": "أشهر ما يوقف المبتدئ، وما تعنيه كل رسالة، وكيف تُصلح.",
+      "stats": [
+        {
+          "value": "5",
+          "label": "رسائل شائعة"
+        },
+        {
+          "value": "1",
+          "label": "سبب لكل رسالة"
+        },
+        {
+          "value": "0",
+          "label": "حاجة إلى تخمين"
+        }
+      ],
+      "narration": "هذه الصفحة مرجع لا درس: تجمع أشهر رسائل الأخطاء التي تلقاها في تمارين الدورة، ومع كل واحدة سببها وكيف تُصلح. وقراءتها مرة توفّر عليك ساعات من التخمين لاحقًا.",
+      "reveal_at": "auto",
+      "duration": 17.83
     },
     {
-     "value": "1",
-     "label": "سبب لكل رسالة"
+      "template": "section",
+      "id": "mooc-aux-error-p02",
+      "kicker": "القسم التمهيدي",
+      "kicker_en": "Introduction",
+      "title": "المخرجات تبدو مطابقة",
+      "title_en": "The output looks identical",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "مسافة زائدة تُفشل الاختبار",
+        "والفاصلة تضيف مسافة تلقائيًا",
+        "فافحص المحارف لا الكلمات"
+      ],
+      "narration": "أشهر شكوى أن المطبوع يبدو مطابقًا للمثال والتقديم يفشل. والسبب غالبًا مسافة زائدة: الفاصلة في الطباعة تضيف مسافة بين الأجزاء من نفسها، والاختبار يقارن محرفًا بمحرف. فافحص المسافات لا الكلمات.",
+      "code": "print(\"Hello\", \"World!\")",
+      "code_caption": "مسافة أضافتها الفاصلة",
+      "reveal_at": "auto",
+      "duration": 19.11
     },
     {
-     "value": "0",
-     "label": "حاجة إلى تخمين"
+      "template": "section",
+      "id": "mooc-aux-error-p03",
+      "kicker": "القسم التمهيدي",
+      "kicker_en": "Introduction",
+      "title": "أخطاء الصياغة",
+      "title_en": "Syntax errors",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "نقطتان ناقصتان بعد الشرط",
+        "أو كلمة مفتاحية مكتوبة خطأ",
+        "فالمفسّر لا يستطيع قراءة السطر"
+      ],
+      "narration": "خطأ الصياغة يمنع تشغيل البرنامج من أصله. وأشهر سببه نقطتان ناقصتان في نهاية سطر الشرط أو الحلقة، أو كلمة مفتاحية مكتوبة خطأ. ورسالة الخطأ تشير إلى السطر، فابدأ منه لا من أول البرنامج.",
+      "code": "if number1 < number2\n    print(\"number2 is greater\")",
+      "code_caption": "نقطتان ناقصتان",
+      "reveal_at": "auto",
+      "duration": 21.02
+    },
+    {
+      "template": "section",
+      "id": "mooc-aux-error-p04",
+      "kicker": "القسم التمهيدي",
+      "kicker_en": "Introduction",
+      "title": "الاسم غير معرَّف",
+      "title_en": "Name not defined",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "اسم مكتوب خطأ",
+        "أو متغيّر لم يُسند إليه",
+        "فالاسم غير موجود عند هذه النقطة"
+      ],
+      "narration": "رسالة الاسم غير المعرَّف تعني أنك تشير إلى اسم لا وجود له في تلك النقطة: إما أنه لم يُسند إليه شيء بعد، أو أنك كتبته بحرف مختلف، أو أنه متغيّر محلي خارج دالته. وافحص الاسم حرفًا حرفًا قبل أن تبحث أبعد.",
+      "code": "person = input(\"Your name: \")\nprint(\"Hi\", pearson)",
+      "code_caption": "حرف واحد يغيّر كل شيء",
+      "reveal_at": "auto",
+      "duration": 26.11
+    },
+    {
+      "template": "section",
+      "id": "mooc-aux-error-p05",
+      "kicker": "القسم التمهيدي",
+      "kicker_en": "Introduction",
+      "title": "النوع غير مدعوم",
+      "title_en": "Unsupported operand",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "جمع عدد بنص",
+        "أو قسمة نص على عدد",
+        "والحل تحويل قبل العملية"
+      ],
+      "narration": "رسالة النوع غير المدعوم تعني أنك جمعت عددًا إلى نص، أو قسمت نصًا على عدد. والمُدخَل من المستخدم يصل نصًا دائمًا، فحوّله قبل أن تحسب: إلى عدد صحيح أو عشري. والحل سطر تحويل قبل السطر الذي فشل.",
+      "reveal_at": "auto",
+      "duration": 23.57
+    },
+    {
+      "template": "takeaway",
+      "id": "mooc-aux-error-p06",
+      "eyebrow": "ما يبقى معك",
+      "eyebrow_en": "What stays with you",
+      "title": "ثلاث عادات",
+      "title_en": "Three habits",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 16,
+      "items": [
+        "اقرأ آخر سطر في الرسالة",
+        "وابدأ من السطر المشار إليه",
+        "وافحص المحارف لا المعنى"
+      ],
+      "narration": "خلاصة: اقرأ آخر سطر في رسالة الخطأ فهو نوع الخطأ، وابدأ من السطر الذي تشير إليه، وافحص المحارف لا المعنى. وبهذه الثلاث يصير الخطأ إشارة تدلّك بدل أن يكون عقبة.",
+      "reveal_at": "auto",
+      "duration": 19.11
+    },
+    {
+      "template": "closing",
+      "id": "mooc-aux-error-p07",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "البدء",
+      "title_en": "Getting Started",
+      "title_px": 84,
+      "byline": "الفيديو الأول · البدء",
+      "url": "/book/mooc/part-1/1-getting-started/",
+      "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
+      "narration": "بعد هذه الرسائل نعود إلى البداية: أول برنامج، وأمر واحد يطبع سطرًا.",
+      "reveal_at": "auto",
+      "duration": 10.0
     }
-   ],
-   "narration": "هذه الصفحة مرجع لا درس: تجمع أشهر رسائل الأخطاء التي تلقاها في تمارين الدورة، ومع كل واحدة سببها وكيف تُصلح. وقراءتها مرة توفّر عليك ساعات من التخمين لاحقًا.",
-   "reveal_at": "auto",
-   "duration": 17.83
+  ],
+  "provenance": {
+    "page": "content/mooc/auxiliary--error_messages.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "mooc-aux-error-p02",
-   "kicker": "القسم التمهيدي",
-   "kicker_en": "Introduction",
-   "title": "المخرجات تبدو مطابقة",
-   "title_en": "The output looks identical",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "مسافة زائدة تُفشل الاختبار",
-    "والفاصلة تضيف مسافة تلقائيًا",
-    "فافحص المحارف لا الكلمات"
-   ],
-   "narration": "أشهر شكوى أن المطبوع يبدو مطابقًا للمثال والتقديم يفشل. والسبب غالبًا مسافة زائدة: الفاصلة في الطباعة تضيف مسافة بين الأجزاء من نفسها، والاختبار يقارن محرفًا بمحرف. فافحص المسافات لا الكلمات.",
-   "code": "print(\"Hello\", \"World!\")",
-   "code_caption": "مسافة أضافتها الفاصلة",
-   "reveal_at": "auto",
-   "duration": 19.11
-  },
-  {
-   "template": "section",
-   "id": "mooc-aux-error-p03",
-   "kicker": "القسم التمهيدي",
-   "kicker_en": "Introduction",
-   "title": "أخطاء الصياغة",
-   "title_en": "Syntax errors",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "نقطتان ناقصتان بعد الشرط",
-    "أو كلمة مفتاحية مكتوبة خطأ",
-    "فالمفسّر لا يستطيع قراءة السطر"
-   ],
-   "narration": "خطأ الصياغة يمنع تشغيل البرنامج من أصله. وأشهر سببه نقطتان ناقصتان في نهاية سطر الشرط أو الحلقة، أو كلمة مفتاحية مكتوبة خطأ. ورسالة الخطأ تشير إلى السطر، فابدأ منه لا من أول البرنامج.",
-   "code": "if number1 < number2\n    print(\"number2 is greater\")",
-   "code_caption": "نقطتان ناقصتان",
-   "reveal_at": "auto",
-   "duration": 21.02
-  },
-  {
-   "template": "section",
-   "id": "mooc-aux-error-p04",
-   "kicker": "القسم التمهيدي",
-   "kicker_en": "Introduction",
-   "title": "الاسم غير معرَّف",
-   "title_en": "Name not defined",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "اسم مكتوب خطأ",
-    "أو متغيّر لم يُسند إليه",
-    "فالاسم غير موجود عند هذه النقطة"
-   ],
-   "narration": "رسالة الاسم غير المعرَّف تعني أنك تشير إلى اسم لا وجود له في تلك النقطة: إما أنه لم يُسند إليه شيء بعد، أو أنك كتبته بحرف مختلف، أو أنه متغيّر محلي خارج دالته. وافحص الاسم حرفًا حرفًا قبل أن تبحث أبعد.",
-   "code": "person = input(\"Your name: \")\nprint(\"Hi\", pearson)",
-   "code_caption": "حرف واحد يغيّر كل شيء",
-   "reveal_at": "auto",
-   "duration": 26.11
-  },
-  {
-   "template": "section",
-   "id": "mooc-aux-error-p05",
-   "kicker": "القسم التمهيدي",
-   "kicker_en": "Introduction",
-   "title": "النوع غير مدعوم",
-   "title_en": "Unsupported operand",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "جمع عدد بنص",
-    "أو قسمة نص على عدد",
-    "والحل تحويل قبل العملية"
-   ],
-   "narration": "رسالة النوع غير المدعوم تعني أنك جمعت عددًا إلى نص، أو قسمت نصًا على عدد. والمُدخَل من المستخدم يصل نصًا دائمًا، فحوّله قبل أن تحسب: إلى عدد صحيح أو عشري. والحل سطر تحويل قبل السطر الذي فشل.",
-   "reveal_at": "auto",
-   "duration": 23.57
-  },
-  {
-   "template": "takeaway",
-   "id": "mooc-aux-error-p06",
-   "eyebrow": "ما يبقى معك",
-   "eyebrow_en": "What stays with you",
-   "title": "ثلاث عادات",
-   "title_en": "Three habits",
-   "title_px": 76,
-   "item_px": 34,
-   "item_pad": 16,
-   "items": [
-    "اقرأ آخر سطر في الرسالة",
-    "وابدأ من السطر المشار إليه",
-    "وافحص المحارف لا المعنى"
-   ],
-   "narration": "خلاصة: اقرأ آخر سطر في رسالة الخطأ فهو نوع الخطأ، وابدأ من السطر الذي تشير إليه، وافحص المحارف لا المعنى. وبهذه الثلاث يصير الخطأ إشارة تدلّك بدل أن يكون عقبة.",
-   "reveal_at": "auto",
-   "duration": 19.11
-  },
-  {
-   "template": "closing",
-   "id": "mooc-aux-error-p07",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "البدء",
-   "title_en": "Getting Started",
-   "title_px": 84,
-   "byline": "الفيديو الأول · البدء",
-   "url": "/book/mooc/part-1/1-getting-started/",
-   "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "narration": "بعد هذه الرسائل نعود إلى البداية: أول برنامج، وأمر واحد يطبع سطرًا.",
-   "reveal_at": "auto",
-   "duration": 10.0
-  }
- ],
- "provenance": {
-  "page": "content/mooc/auxiliary--error_messages.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

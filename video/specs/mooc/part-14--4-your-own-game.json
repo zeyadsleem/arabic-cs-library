@@ -1,228 +1,228 @@
 {
- "id": "mooc/part-14--4-your-own-game",
- "book": "mooc",
- "title": "Your Own Game (لعبتك الخاصة)",
- "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
- "head_right": "Part 14 · Your Own Game (الجزء 14 · لعبتك الخاصة)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 3.7
- },
- "scenes": [
-  {
-   "template": "title",
-   "id": "mooc-part-14-4-p01",
-   "eyebrow": "التمرين الأخير في الدورة",
-   "eyebrow_en": "The last exercise of the course",
-   "title": "لعبتك الخاصة",
-   "title_en": "Your Own Game",
-   "title_px": 84,
-   "byline": "الجزء 14 · القسم الرابع · برمجة بايثون 2026",
-   "lede": "تصمّم لعبة صغيرة بـ pygame، وتقدّمها، وتراجع لعبتين من زملائك.",
-   "stats": [
+  "id": "mooc/part-14--4-your-own-game",
+  "book": "mooc",
+  "title": "Your Own Game (لعبتك الخاصة)",
+  "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+  "head_right": "Part 14 · Your Own Game (الجزء 14 · لعبتك الخاصة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.7
+  },
+  "scenes": [
     {
-     "value": "5",
-     "label": "ميزات يجب أن تحتويها اللعبة"
+      "template": "title",
+      "id": "mooc-part-14-4-p01",
+      "eyebrow": "التمرين الأخير في الدورة",
+      "eyebrow_en": "The last exercise of the course",
+      "title": "لعبتك الخاصة",
+      "title_en": "Your Own Game",
+      "title_px": 84,
+      "byline": "الجزء 14 · القسم الرابع · برمجة بايثون 2026",
+      "lede": "تصمّم لعبة صغيرة بـ pygame، وتقدّمها، وتراجع لعبتين من زملائك.",
+      "stats": [
+        {
+          "value": "5",
+          "label": "ميزات يجب أن تحتويها اللعبة"
+        },
+        {
+          "value": "2",
+          "label": "لعبتان من زملائك تراجعهما"
+        },
+        {
+          "value": "4",
+          "label": "معايير للتقييم والمراجعة"
+        }
+      ],
+      "narration": "وصلنا إلى التمرين الأخير في الدورة، وفيه تبني لعبتك الخاصة. تصمّم لعبة صغيرة بمكتبة pygame، وتقدّمها، ثم تراجع لعبتين من زملائك. موضوع اللعبة متروك لك بالكامل.",
+      "reveal_at": "auto",
+      "duration": 17.56
     },
     {
-     "value": "2",
-     "label": "لعبتان من زملائك تراجعهما"
+      "template": "section",
+      "id": "mooc-part-14-4-p02",
+      "kicker": "الجزء 14 · القسم الرابع",
+      "kicker_en": "Part 14 · Section 4",
+      "title": "تمرين البرمجة الأخير",
+      "title_en": "The last programming exercise",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "لعبة صغيرة بـ pygame، أعقد من سوكوبان",
+        "الصور من قالب التمرين وحدها",
+        "ليختبرها غيرك من الشيفرة وحدها"
+      ],
+      "narration": "التمرين الأخير هو إنشاء لعبة صغيرة خاصة بك. يحتوي قالب التمرين على صور تستعملها، ولا تستعمل صورًا غيرها، حتى يتمكّن الآخرون من اختبار لعبتك بالشيفرة المصدرية وحدها. وينبغي أن تكون اللعبة بقدر تعقيد سوكوبان على الأقل.",
+      "reveal_at": "auto",
+      "duration": 22.48
     },
     {
-     "value": "4",
-     "label": "معايير للتقييم والمراجعة"
+      "template": "section",
+      "id": "mooc-part-14-4-p03",
+      "kicker": "الجزء 14 · القسم الرابع",
+      "kicker_en": "Part 14 · Section 4",
+      "title": "ما يجب أن تحتويه",
+      "title_en": "Required features",
+      "title_px": 76,
+      "item_px": 24,
+      "item_pad": 10,
+      "items": [
+        "كائن رسومي يحرّكه اللاعب",
+        "عناصر قابلة للجمع أو أعداء",
+        "مهمة واضحة للاعب",
+        "عدّاد يبيّن أداءه",
+        "شيفرة مقسّمة إلى دوال"
+      ],
+      "narration": "للّعبة خمس ميزات مطلوبة. كائن رسومي يحرّكه اللاعب بطريقة ما. وعناصر يجمعها أو أعداء يتجنّبهم. ومهمة واضحة. وعدّاد يخبره كيف يؤدّي. وشيفرة مقسّمة إلى دوال، كما في مثال سوكوبان.",
+      "reveal_at": "auto",
+      "duration": 21.96
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-14-4-p04",
+      "kicker": "الجزء 14 · القسم الرابع",
+      "kicker_en": "Part 14 · Section 4",
+      "title": "تقديم اللعبة",
+      "title_en": "Submitting the game",
+      "title_px": 76,
+      "item_px": 24,
+      "item_pad": 10,
+      "items": [
+        "افتح قائمة TMC في المحرّر",
+        "وابحث فيها بكتابة send",
+        "اختر إرسال التمرين إلى TMC",
+        "انسخ الرابط والصقه في النموذج"
+      ],
+      "narration": "تقدّم الشيفرة عبر ميزة TMC Paste. من قائمة TMC في Visual Studio Code، اكتب send، واختر إرسال التمرين إلى TMC Paste. ثم انسخ الرابط الذي يظهر في الإشعار، والصقه في النموذج.",
+      "reveal_at": "auto",
+      "duration": 18.76
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-14-4-p05",
+      "kicker": "الجزء 14 · القسم الرابع",
+      "kicker_en": "Part 14 · Section 4",
+      "title": "كيف يُقيَّم الجزء 14",
+      "title_en": "How part 14 is graded",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "مهمة واحدة، والنقاط مقابل الجهد",
+        "قدّم لعبتك حتى لو لم تعمل كما أردت",
+        "واكتب تعليقات تشرح ما كان يُفترض أن يحدث"
+      ],
+      "narration": "في هذا الجزء مهمة واحدة فقط، وتحصل على نقاط مقابل الجهد. لذلك قدّم لعبتك حتى لو لم تعمل كما أردت. وإن لم تعمل، فاكتب تعليقات في الشيفرة تشرح كيف كان يُفترض أن تعمل، وما الميزات الناقصة.",
+      "reveal_at": "auto",
+      "duration": 20.56
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-14-4-p06",
+      "kicker": "الجزء 14 · القسم الرابع",
+      "kicker_en": "Part 14 · Section 4",
+      "title": "لعبة جمع",
+      "title_en": "A collecting game",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "الروبوت يتحرّك بمفاتيح الأسهم",
+        "عملة في موضع عشوائي تنتقل عند لمسها",
+        "ووحوش على الشاشة يتجنّبها الروبوت"
+      ],
+      "narration": "هذه فكرة لتبدأ بها: لعبة جمع. يحرّك اللاعب الروبوت بمفاتيح الأسهم. وتظهر عملة في موضع عشوائي، فإذا وصل إليها الروبوت انتقلت إلى موضع جديد. وهناك وحوش على الشاشة يجب أن يتجنّبها.",
+      "reveal_at": "auto",
+      "duration": 21.56
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-14-4-p07",
+      "kicker": "الجزء 14 · القسم الرابع",
+      "kicker_en": "Part 14 · Section 4",
+      "title": "مطر من العملات",
+      "title_en": "A rain of coins",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "الروبوت يتحرّك يمينًا ويسارًا أسفل الشاشة",
+        "العملات تتساقط من السماء ويجمعها",
+        "والوحوش تتساقط أيضًا ويتجنّبها"
+      ],
+      "narration": "والفكرة الثانية مطر من العملات. يتحرّك الروبوت يمينًا ويسارًا في أسفل الشاشة، وتتساقط العملات من السماء فيجمعها، وتتساقط الوحوش أيضًا فيتجنّبها. وفي الجزء الثالث عشر أمثلة تساعدك على تنفيذ ذلك.",
+      "reveal_at": "auto",
+      "duration": 20.8
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-14-4-p08",
+      "kicker": "الجزء 14 · القسم الرابع",
+      "kicker_en": "Part 14 · Section 4",
+      "title": "المراجعة بين الأقران",
+      "title_en": "Peer review",
+      "title_px": 76,
+      "item_px": 24,
+      "item_pad": 10,
+      "items": [
+        "كيف تبدو اللعبة؟",
+        "هل هي قابلة للعب، مسلية وسهلة؟",
+        "هل الفكرة مثيرة للاهتمام؟",
+        "وهل الشيفرة مقروءة، بأصناف ودوال مناسبة؟"
+      ],
+      "narration": "بعد التقديم تراجع لعبتين من زملائك. انظر إلى شكل اللعبة، وهل هي مسلية وسهلة اللعب، وهل فكرتها مثيرة، وهل شيفرتها مقروءة وتستعمل الأصناف والدوال بشكل مناسب. والمراجعة الجيدة تذكر الميزات الجيدة وبعض الاقتراحات.",
+      "reveal_at": "auto",
+      "duration": 22.32
+    },
+    {
+      "template": "takeaway",
+      "id": "mooc-part-14-4-p09",
+      "eyebrow": "ما يبقى معك",
+      "eyebrow_en": "What stays with you",
+      "title": "لعبتك أنت",
+      "title_en": "Your game, your idea",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 16,
+      "items": [
+        "الموضوع لك، بكائن رسومي ومهمة وعدّاد",
+        "قدّم العمل حتى إن لم يكتمل",
+        "اشرح في تعليقات الشيفرة ما ينقص",
+        "وراجع لعبة زميلك بما يفيده"
+      ],
+      "narration": "خلاصة التمرين أربع نقاط: الموضوع لك، بكائن رسومي ومهمة وعدّاد. وقدّم عملك حتى إن لم يكتمل. واشرح في تعليقات الشيفرة ما ينقصه. وراجع ألعاب زملائك بما يفيدهم.",
+      "reveal_at": "auto",
+      "duration": 18.6
+    },
+    {
+      "template": "closing",
+      "id": "mooc-part-14-4-p10",
+      "eyebrow": "ختام الدورة",
+      "eyebrow_en": "End of the course",
+      "title": "بالتوفيق في لعبتك",
+      "title_en": "Good luck with your game",
+      "title_px": 84,
+      "byline": "الجزء 14 · القسم الرابع · برمجة بايثون 2026",
+      "url": "/book/mooc/",
+      "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
+      "narration": "هذا آخر درس في الدورة. ابنِ لعبتك، وقدّمها، ثم أجب عن استبيانَي الختام. بالتوفيق، ومنكم نتعلّم.",
+      "reveal_at": "auto",
+      "duration": 11.32
     }
-   ],
-   "narration": "وصلنا إلى التمرين الأخير في الدورة، وفيه تبني لعبتك الخاصة. تصمّم لعبة صغيرة بمكتبة pygame، وتقدّمها، ثم تراجع لعبتين من زملائك. موضوع اللعبة متروك لك بالكامل.",
-   "reveal_at": "auto",
-   "duration": 17.56
+  ],
+  "provenance": {
+    "page": "content/mooc/part-14--4-your-own-game.md",
+    "page_commit": "a35d18d166428b2c4b405ef6b14dfe841106d076",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "mooc-part-14-4-p02",
-   "kicker": "الجزء 14 · القسم الرابع",
-   "kicker_en": "Part 14 · Section 4",
-   "title": "تمرين البرمجة الأخير",
-   "title_en": "The last programming exercise",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "لعبة صغيرة بـ pygame، أعقد من سوكوبان",
-    "الصور من قالب التمرين وحدها",
-    "ليختبرها غيرك من الشيفرة وحدها"
-   ],
-   "narration": "التمرين الأخير هو إنشاء لعبة صغيرة خاصة بك. يحتوي قالب التمرين على صور تستعملها، ولا تستعمل صورًا غيرها، حتى يتمكّن الآخرون من اختبار لعبتك بالشيفرة المصدرية وحدها. وينبغي أن تكون اللعبة بقدر تعقيد سوكوبان على الأقل.",
-   "reveal_at": "auto",
-   "duration": 22.48
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-14-4-p03",
-   "kicker": "الجزء 14 · القسم الرابع",
-   "kicker_en": "Part 14 · Section 4",
-   "title": "ما يجب أن تحتويه",
-   "title_en": "Required features",
-   "title_px": 76,
-   "item_px": 24,
-   "item_pad": 10,
-   "items": [
-    "كائن رسومي يحرّكه اللاعب",
-    "عناصر قابلة للجمع أو أعداء",
-    "مهمة واضحة للاعب",
-    "عدّاد يبيّن أداءه",
-    "شيفرة مقسّمة إلى دوال"
-   ],
-   "narration": "للّعبة خمس ميزات مطلوبة. كائن رسومي يحرّكه اللاعب بطريقة ما. وعناصر يجمعها أو أعداء يتجنّبهم. ومهمة واضحة. وعدّاد يخبره كيف يؤدّي. وشيفرة مقسّمة إلى دوال، كما في مثال سوكوبان.",
-   "reveal_at": "auto",
-   "duration": 21.96
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-14-4-p04",
-   "kicker": "الجزء 14 · القسم الرابع",
-   "kicker_en": "Part 14 · Section 4",
-   "title": "تقديم اللعبة",
-   "title_en": "Submitting the game",
-   "title_px": 76,
-   "item_px": 24,
-   "item_pad": 10,
-   "items": [
-    "افتح قائمة TMC في المحرّر",
-    "وابحث فيها بكتابة send",
-    "اختر إرسال التمرين إلى TMC",
-    "انسخ الرابط والصقه في النموذج"
-   ],
-   "narration": "تقدّم الشيفرة عبر ميزة TMC Paste. من قائمة TMC في Visual Studio Code، اكتب send، واختر إرسال التمرين إلى TMC Paste. ثم انسخ الرابط الذي يظهر في الإشعار، والصقه في النموذج.",
-   "reveal_at": "auto",
-   "duration": 18.76
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-14-4-p05",
-   "kicker": "الجزء 14 · القسم الرابع",
-   "kicker_en": "Part 14 · Section 4",
-   "title": "كيف يُقيَّم الجزء 14",
-   "title_en": "How part 14 is graded",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "مهمة واحدة، والنقاط مقابل الجهد",
-    "قدّم لعبتك حتى لو لم تعمل كما أردت",
-    "واكتب تعليقات تشرح ما كان يُفترض أن يحدث"
-   ],
-   "narration": "في هذا الجزء مهمة واحدة فقط، وتحصل على نقاط مقابل الجهد. لذلك قدّم لعبتك حتى لو لم تعمل كما أردت. وإن لم تعمل، فاكتب تعليقات في الشيفرة تشرح كيف كان يُفترض أن تعمل، وما الميزات الناقصة.",
-   "reveal_at": "auto",
-   "duration": 20.56
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-14-4-p06",
-   "kicker": "الجزء 14 · القسم الرابع",
-   "kicker_en": "Part 14 · Section 4",
-   "title": "لعبة جمع",
-   "title_en": "A collecting game",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "الروبوت يتحرّك بمفاتيح الأسهم",
-    "عملة في موضع عشوائي تنتقل عند لمسها",
-    "ووحوش على الشاشة يتجنّبها الروبوت"
-   ],
-   "narration": "هذه فكرة لتبدأ بها: لعبة جمع. يحرّك اللاعب الروبوت بمفاتيح الأسهم. وتظهر عملة في موضع عشوائي، فإذا وصل إليها الروبوت انتقلت إلى موضع جديد. وهناك وحوش على الشاشة يجب أن يتجنّبها.",
-   "reveal_at": "auto",
-   "duration": 21.56
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-14-4-p07",
-   "kicker": "الجزء 14 · القسم الرابع",
-   "kicker_en": "Part 14 · Section 4",
-   "title": "مطر من العملات",
-   "title_en": "A rain of coins",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "الروبوت يتحرّك يمينًا ويسارًا أسفل الشاشة",
-    "العملات تتساقط من السماء ويجمعها",
-    "والوحوش تتساقط أيضًا ويتجنّبها"
-   ],
-   "narration": "والفكرة الثانية مطر من العملات. يتحرّك الروبوت يمينًا ويسارًا في أسفل الشاشة، وتتساقط العملات من السماء فيجمعها، وتتساقط الوحوش أيضًا فيتجنّبها. وفي الجزء الثالث عشر أمثلة تساعدك على تنفيذ ذلك.",
-   "reveal_at": "auto",
-   "duration": 20.8
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-14-4-p08",
-   "kicker": "الجزء 14 · القسم الرابع",
-   "kicker_en": "Part 14 · Section 4",
-   "title": "المراجعة بين الأقران",
-   "title_en": "Peer review",
-   "title_px": 76,
-   "item_px": 24,
-   "item_pad": 10,
-   "items": [
-    "كيف تبدو اللعبة؟",
-    "هل هي قابلة للعب، مسلية وسهلة؟",
-    "هل الفكرة مثيرة للاهتمام؟",
-    "وهل الشيفرة مقروءة، بأصناف ودوال مناسبة؟"
-   ],
-   "narration": "بعد التقديم تراجع لعبتين من زملائك. انظر إلى شكل اللعبة، وهل هي مسلية وسهلة اللعب، وهل فكرتها مثيرة، وهل شيفرتها مقروءة وتستعمل الأصناف والدوال بشكل مناسب. والمراجعة الجيدة تذكر الميزات الجيدة وبعض الاقتراحات.",
-   "reveal_at": "auto",
-   "duration": 22.32
-  },
-  {
-   "template": "takeaway",
-   "id": "mooc-part-14-4-p09",
-   "eyebrow": "ما يبقى معك",
-   "eyebrow_en": "What stays with you",
-   "title": "لعبتك أنت",
-   "title_en": "Your game, your idea",
-   "title_px": 76,
-   "item_px": 34,
-   "item_pad": 16,
-   "items": [
-    "الموضوع لك، بكائن رسومي ومهمة وعدّاد",
-    "قدّم العمل حتى إن لم يكتمل",
-    "اشرح في تعليقات الشيفرة ما ينقص",
-    "وراجع لعبة زميلك بما يفيده"
-   ],
-   "narration": "خلاصة التمرين أربع نقاط: الموضوع لك، بكائن رسومي ومهمة وعدّاد. وقدّم عملك حتى إن لم يكتمل. واشرح في تعليقات الشيفرة ما ينقصه. وراجع ألعاب زملائك بما يفيدهم.",
-   "reveal_at": "auto",
-   "duration": 18.6
-  },
-  {
-   "template": "closing",
-   "id": "mooc-part-14-4-p10",
-   "eyebrow": "ختام الدورة",
-   "eyebrow_en": "End of the course",
-   "title": "بالتوفيق في لعبتك",
-   "title_en": "Good luck with your game",
-   "title_px": 84,
-   "byline": "الجزء 14 · القسم الرابع · برمجة بايثون 2026",
-   "url": "/book/mooc/",
-   "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "narration": "هذا آخر درس في الدورة. ابنِ لعبتك، وقدّمها، ثم أجب عن استبيانَي الختام. بالتوفيق، ومنكم نتعلّم.",
-   "reveal_at": "auto",
-   "duration": 11.32
-  }
- ],
- "provenance": {
-  "page": "content/mooc/part-14--4-your-own-game.md",
-  "page_commit": "a35d18d166428b2c4b405ef6b14dfe841106d076",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

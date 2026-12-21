@@ -1,118 +1,118 @@
 {
- "id": "mathematics-for-cs/10-2-walks-and-paths",
- "book": "mathematics-for-cs",
- "title": "Walks and Paths (المشي والمسارات)",
- "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
- "head_right": "Chapter 10 · Directed Graphs (الفصل العاشر: الرسوم البيانية الموجّهة)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 5.448
- },
- "scenes": [
-  {
-   "template": "section",
-   "id": "mcs-10-2-walks-and-paths-p01",
-   "kicker": "ما المشي",
-   "kicker_en": "What a walk is",
-   "title": "متتالية من رؤوس وحواف",
-   "title_en": "A sequence of vertices and edges",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "يبدأ برأس وينتهي برأس",
-    "وكل حافة بين الرأسين المتعاقبين",
-    "والتكرار مسموح"
-   ],
-   "reveal_at": "auto",
-   "duration": 20.736,
-   "narration": "المشي في رسم موجّه متتالية متبادلة من الرؤوس والحواف، تبدأ برأس وتنتهي برأس، وتكون كل حافة بين الرأس الذي قبلها والرأس الذي بعدها. ولا يمنع التعريف أن يعود المشي إلى رأس زاره من قبل."
+  "id": "mathematics-for-cs/10-2-walks-and-paths",
+  "book": "mathematics-for-cs",
+  "title": "Walks and Paths (المشي والمسارات)",
+  "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+  "head_right": "Chapter 10 · Directed Graphs (الفصل العاشر: الرسوم البيانية الموجّهة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "mcs-10-2-walks-and-paths-p02",
-   "kicker": "المسار والدورة",
-   "kicker_en": "Path and cycle",
-   "title": "المسار لا يكرّر رأسًا",
-   "title_en": "A path visits each vertex once",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "المسار مشي بلا تكرار رؤوس",
-    "والدورة مشي مغلق لا يتكرّر فيه إلا الطرفان",
-    "ورأس واحد مسار طوله صفر"
-   ],
-   "reveal_at": "auto",
-   "duration": 21.137,
-   "narration": "المسار مشي لا يزور أي رأس أكثر من مرّة. وإذا بدأ المشي وانتهى عند الرأس نفسه سمّي مغلقًا، وإذا كان مغلقًا وطوله موجبًا ولم يتكرّر فيه إلا رأسا الطرفين فهو دورة. ورأس واحد مسار طوله صفر."
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 5.448
   },
-  {
-   "template": "section",
-   "id": "mcs-10-2-walks-and-paths-p03",
-   "kicker": "الطول والحلقات",
-   "kicker_en": "Length and self-loops",
-   "title": "الطول عدد الحواف",
-   "title_en": "Length counts edges",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "طول المشي عدد الحواف فيه",
-    "والحلقة الذاتية دورة طولها واحد",
-    "والتكرار يسهّل عدّ المرور"
-   ],
-   "reveal_at": "auto",
-   "duration": 24.272,
-   "narration": "طول المشي هو عدد الحواف التي يمرّ بها، وهو أقلّ بواحد من عدد الرؤوس. والدورة قد يكون طولها واحدًا إذا كان للرأس سهم يعود إلى نفسه، وتسمّى حينئذ حلقة ذاتية. وهذا التكرار في التعريف يسهّل السؤال عن عدد مرّات المرور."
+  "scenes": [
+    {
+      "template": "section",
+      "id": "mcs-10-2-walks-and-paths-p01",
+      "kicker": "ما المشي",
+      "kicker_en": "What a walk is",
+      "title": "متتالية من رؤوس وحواف",
+      "title_en": "A sequence of vertices and edges",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "يبدأ برأس وينتهي برأس",
+        "وكل حافة بين الرأسين المتعاقبين",
+        "والتكرار مسموح"
+      ],
+      "reveal_at": "auto",
+      "duration": 20.736,
+      "narration": "المشي في رسم موجّه متتالية متبادلة من الرؤوس والحواف، تبدأ برأس وتنتهي برأس، وتكون كل حافة بين الرأس الذي قبلها والرأس الذي بعدها. ولا يمنع التعريف أن يعود المشي إلى رأس زاره من قبل."
+    },
+    {
+      "template": "section",
+      "id": "mcs-10-2-walks-and-paths-p02",
+      "kicker": "المسار والدورة",
+      "kicker_en": "Path and cycle",
+      "title": "المسار لا يكرّر رأسًا",
+      "title_en": "A path visits each vertex once",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "المسار مشي بلا تكرار رؤوس",
+        "والدورة مشي مغلق لا يتكرّر فيه إلا الطرفان",
+        "ورأس واحد مسار طوله صفر"
+      ],
+      "reveal_at": "auto",
+      "duration": 21.137,
+      "narration": "المسار مشي لا يزور أي رأس أكثر من مرّة. وإذا بدأ المشي وانتهى عند الرأس نفسه سمّي مغلقًا، وإذا كان مغلقًا وطوله موجبًا ولم يتكرّر فيه إلا رأسا الطرفين فهو دورة. ورأس واحد مسار طوله صفر."
+    },
+    {
+      "template": "section",
+      "id": "mcs-10-2-walks-and-paths-p03",
+      "kicker": "الطول والحلقات",
+      "kicker_en": "Length and self-loops",
+      "title": "الطول عدد الحواف",
+      "title_en": "Length counts edges",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "طول المشي عدد الحواف فيه",
+        "والحلقة الذاتية دورة طولها واحد",
+        "والتكرار يسهّل عدّ المرور"
+      ],
+      "reveal_at": "auto",
+      "duration": 24.272,
+      "narration": "طول المشي هو عدد الحواف التي يمرّ بها، وهو أقلّ بواحد من عدد الرؤوس. والدورة قد يكون طولها واحدًا إذا كان للرأس سهم يعود إلى نفسه، وتسمّى حينئذ حلقة ذاتية. وهذا التكرار في التعريف يسهّل السؤال عن عدد مرّات المرور."
+    },
+    {
+      "template": "takeaway",
+      "id": "mcs-10-2-walks-and-paths-p04",
+      "eyebrow": "خلاصة القسم",
+      "eyebrow_en": "What stays with you",
+      "title": "مشي، مسار، دورة",
+      "title_en": "Three words",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "المشي يكرّر، والمسار لا يكرّر",
+        "والدورة مشي مغلق بلا تكرار",
+        "والطول عدد الحواف لا الرؤوس"
+      ],
+      "reveal_at": "auto",
+      "duration": 20.255,
+      "narration": "الخلاصة: المشي متتالية تسمح بالتكرار، والمسار مشي لا يكرّر رأسًا، والدورة مشي مغلق لا يكرّر إلا رأس البداية. والطول عدد الحواف. وبهذه الثلاث تصف أي تنقّل في شبكة وصفًا دقيقًا."
+    },
+    {
+      "template": "closing",
+      "id": "mcs-10-2-walks-and-paths-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مصفوفات التجاور",
+      "title_en": "Adjacency Matrices",
+      "title_px": 78,
+      "byline": "القسم ١٠٫٣ · مصفوفات التجاور",
+      "url": "/book/mathematics-for-cs/ch10-directed-graphs/sec-adjacency-matrices/",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 3.0)",
+      "narration": "في الصفحة التالية مصفوفات التجاور.",
+      "reveal_at": "auto",
+      "duration": 6.541
+    }
+  ],
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch10-directed-graphs--sec-walks-and-paths.md",
+    "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
   },
-  {
-   "template": "takeaway",
-   "id": "mcs-10-2-walks-and-paths-p04",
-   "eyebrow": "خلاصة القسم",
-   "eyebrow_en": "What stays with you",
-   "title": "مشي، مسار، دورة",
-   "title_en": "Three words",
-   "title_px": 92,
-   "item_px": 38,
-   "item_pad": 20,
-   "items": [
-    "المشي يكرّر، والمسار لا يكرّر",
-    "والدورة مشي مغلق بلا تكرار",
-    "والطول عدد الحواف لا الرؤوس"
-   ],
-   "reveal_at": "auto",
-   "duration": 20.255,
-   "narration": "الخلاصة: المشي متتالية تسمح بالتكرار، والمسار مشي لا يكرّر رأسًا، والدورة مشي مغلق لا يكرّر إلا رأس البداية. والطول عدد الحواف. وبهذه الثلاث تصف أي تنقّل في شبكة وصفًا دقيقًا."
-  },
-  {
-   "template": "closing",
-   "id": "mcs-10-2-walks-and-paths-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "مصفوفات التجاور",
-   "title_en": "Adjacency Matrices",
-   "title_px": 78,
-   "byline": "القسم ١٠٫٣ · مصفوفات التجاور",
-   "url": "/book/mathematics-for-cs/ch10-directed-graphs/sec-adjacency-matrices/",
-   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
-   "narration": "في الصفحة التالية مصفوفات التجاور.",
-   "reveal_at": "auto",
-   "duration": 6.541
-  }
- ],
- "provenance": {
-  "page": "content/mathematics-for-cs/ch10-directed-graphs--sec-walks-and-paths.md",
-  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

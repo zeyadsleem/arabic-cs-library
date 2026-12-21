@@ -1,127 +1,127 @@
 {
- "id": "mooc/part-5--index",
- "book": "mooc",
- "title": "Part 5 (الجزء 5)",
- "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
- "head_right": "Part 5 · Lists and other structures (الجزء 5 · القوائم والبنى الأخرى)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 3.6
- },
- "scenes": [
-  {
-   "template": "title",
-   "id": "mooc-part-5-index-p01",
-   "eyebrow": "خريطة الجزء الخامس",
-   "eyebrow_en": "The map of part 5",
-   "title": "الجزء الخامس: القوائم والمراجع والقواميس والصفوف",
-   "title_en": "Part 5",
-   "title_px": 96,
-   "byline": "الجزء 5 · أربعة أقسام",
-   "lede": "ما يحمله المتغيّر فعلًا، ثم بنيتان جديدتان للبيانات.",
-   "stats": [
+  "id": "mooc/part-5--index",
+  "book": "mooc",
+  "title": "Part 5 (الجزء 5)",
+  "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+  "head_right": "Part 5 · Lists and other structures (الجزء 5 · القوائم والبنى الأخرى)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.6
+  },
+  "scenes": [
     {
-     "value": "4",
-     "label": "أقسام يبنيها الجزء"
+      "template": "title",
+      "id": "mooc-part-5-index-p01",
+      "eyebrow": "خريطة الجزء الخامس",
+      "eyebrow_en": "The map of part 5",
+      "title": "الجزء الخامس: القوائم والمراجع والقواميس والصفوف",
+      "title_en": "Part 5",
+      "title_px": 96,
+      "byline": "الجزء 5 · أربعة أقسام",
+      "lede": "ما يحمله المتغيّر فعلًا، ثم بنيتان جديدتان للبيانات.",
+      "stats": [
+        {
+          "value": "4",
+          "label": "أقسام يبنيها الجزء"
+        },
+        {
+          "value": "2",
+          "label": "بنيتان جديدتان"
+        },
+        {
+          "value": "1",
+          "label": "فكرة واحدة تفسّر الكل"
+        }
+      ],
+      "narration": "الجزء الخامس يعمّق فهمك للبيانات: يبدأ بالقوائم، ثم يشرح المراجع وهي ما يحمله المتغيّر فعلًا لا القيمة، ثم يعرّف القاموس الذي يُوصل إليه بمفتاح، والصف الذي لا يتغيّر بعد إنشائه.",
+      "reveal_at": "auto",
+      "duration": 19.11
     },
     {
-     "value": "2",
-     "label": "بنيتان جديدتان"
+      "template": "section",
+      "id": "mooc-part-5-index-p02",
+      "kicker": "الجزء 5 · نظرة عامة",
+      "kicker_en": "Part 5 · Overview",
+      "title": "القائمة والمرجع",
+      "title_en": "The list and the reference",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "قائمة بأنواع مختلطة",
+        "والمتغيّر يحمل مرجعًا",
+        "فالنسخ قد يكون نسخًا للمرجع"
+      ],
+      "narration": "يبدأ الجزء بالقوائم وقد صارت تقبل أنواعًا مختلطة، ثم يصل إلى الفكرة التي تفسّر كثيرًا من المفاجآت: المتغيّر يحمل مرجعًا إلى كائن، فإسناد قائمة إلى اسم جديد لا ينسخ القائمة، وتعديل أحدهما يظهر في الآخر.",
+      "reveal_at": "auto",
+      "duration": 22.29
     },
     {
-     "value": "1",
-     "label": "فكرة واحدة تفسّر الكل"
+      "template": "section",
+      "id": "mooc-part-5-index-p03",
+      "kicker": "الجزء 5 · نظرة عامة",
+      "kicker_en": "Part 5 · Overview",
+      "title": "القاموس والصف",
+      "title_en": "The dictionary and the tuple",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "القاموس يصل بالمفتاح",
+        "والمفتاح لا يتكرر",
+        "والصف لا يتغيّر بعد إنشائه"
+      ],
+      "narration": "ثم تأتي بنيتان: القاموس الذي تصل فيه إلى القيمة بمفتاح لا بفهرس، ويصلح للعدّ والتصنيف ووصف كائن بصفاته، والصف الذي يشبه القائمة لكنه لا يتغيّر، فيصلح للقيم المترابطة وللمفاتيح.",
+      "reveal_at": "auto",
+      "duration": 18.47
+    },
+    {
+      "template": "takeaway",
+      "id": "mooc-part-5-index-p04",
+      "eyebrow": "ما يبقى معك",
+      "eyebrow_en": "What stays with you",
+      "title": "ثلاث قدرات جديدة",
+      "title_en": "Three new abilities",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 16,
+      "items": [
+        "تفهم ما يحمله المتغيّر",
+        "وتصل إلى القيم بمفتاح",
+        "وتختار البنية المناسبة"
+      ],
+      "narration": "بعد هذا الجزء تفهم ما يحمله المتغيّر فعلًا، وتصل إلى القيم بمفتاح لا بفهرس، وتختار بين قائمة وقاموس وصف بحسب طبيعة البيانات. وهذا الاختيار هو نصف تصميم البرنامج.",
+      "reveal_at": "auto",
+      "duration": 17.83
+    },
+    {
+      "template": "closing",
+      "id": "mooc-part-5-index-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المزيد عن القوائم",
+      "title_en": "More Lists",
+      "title_px": 84,
+      "byline": "الفيديو الخامس · المزيد عن القوائم",
+      "url": "/book/mooc/part-5/1-more-lists/",
+      "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
+      "narration": "نبدأ من القسم الأول: القوائم بأنواع مختلطة، وطرق العمل عليها بعمق أكبر.",
+      "reveal_at": "auto",
+      "duration": 10.0
     }
-   ],
-   "narration": "الجزء الخامس يعمّق فهمك للبيانات: يبدأ بالقوائم، ثم يشرح المراجع وهي ما يحمله المتغيّر فعلًا لا القيمة، ثم يعرّف القاموس الذي يُوصل إليه بمفتاح، والصف الذي لا يتغيّر بعد إنشائه.",
-   "reveal_at": "auto",
-   "duration": 19.11
+  ],
+  "provenance": {
+    "page": "content/mooc/part-5--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "mooc-part-5-index-p02",
-   "kicker": "الجزء 5 · نظرة عامة",
-   "kicker_en": "Part 5 · Overview",
-   "title": "القائمة والمرجع",
-   "title_en": "The list and the reference",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "قائمة بأنواع مختلطة",
-    "والمتغيّر يحمل مرجعًا",
-    "فالنسخ قد يكون نسخًا للمرجع"
-   ],
-   "narration": "يبدأ الجزء بالقوائم وقد صارت تقبل أنواعًا مختلطة، ثم يصل إلى الفكرة التي تفسّر كثيرًا من المفاجآت: المتغيّر يحمل مرجعًا إلى كائن، فإسناد قائمة إلى اسم جديد لا ينسخ القائمة، وتعديل أحدهما يظهر في الآخر.",
-   "reveal_at": "auto",
-   "duration": 22.29
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-5-index-p03",
-   "kicker": "الجزء 5 · نظرة عامة",
-   "kicker_en": "Part 5 · Overview",
-   "title": "القاموس والصف",
-   "title_en": "The dictionary and the tuple",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "القاموس يصل بالمفتاح",
-    "والمفتاح لا يتكرر",
-    "والصف لا يتغيّر بعد إنشائه"
-   ],
-   "narration": "ثم تأتي بنيتان: القاموس الذي تصل فيه إلى القيمة بمفتاح لا بفهرس، ويصلح للعدّ والتصنيف ووصف كائن بصفاته، والصف الذي يشبه القائمة لكنه لا يتغيّر، فيصلح للقيم المترابطة وللمفاتيح.",
-   "reveal_at": "auto",
-   "duration": 18.47
-  },
-  {
-   "template": "takeaway",
-   "id": "mooc-part-5-index-p04",
-   "eyebrow": "ما يبقى معك",
-   "eyebrow_en": "What stays with you",
-   "title": "ثلاث قدرات جديدة",
-   "title_en": "Three new abilities",
-   "title_px": 76,
-   "item_px": 34,
-   "item_pad": 16,
-   "items": [
-    "تفهم ما يحمله المتغيّر",
-    "وتصل إلى القيم بمفتاح",
-    "وتختار البنية المناسبة"
-   ],
-   "narration": "بعد هذا الجزء تفهم ما يحمله المتغيّر فعلًا، وتصل إلى القيم بمفتاح لا بفهرس، وتختار بين قائمة وقاموس وصف بحسب طبيعة البيانات. وهذا الاختيار هو نصف تصميم البرنامج.",
-   "reveal_at": "auto",
-   "duration": 17.83
-  },
-  {
-   "template": "closing",
-   "id": "mooc-part-5-index-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "المزيد عن القوائم",
-   "title_en": "More Lists",
-   "title_px": 84,
-   "byline": "الفيديو الخامس · المزيد عن القوائم",
-   "url": "/book/mooc/part-5/1-more-lists/",
-   "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "narration": "نبدأ من القسم الأول: القوائم بأنواع مختلطة، وطرق العمل عليها بعمق أكبر.",
-   "reveal_at": "auto",
-   "duration": 10.0
-  }
- ],
- "provenance": {
-  "page": "content/mooc/part-5--index.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

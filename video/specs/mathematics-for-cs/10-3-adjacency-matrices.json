@@ -1,118 +1,118 @@
 {
- "id": "mathematics-for-cs/10-3-adjacency-matrices",
- "book": "mathematics-for-cs",
- "title": "Adjacency Matrices (مصفوفات التجاور)",
- "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
- "head_right": "Chapter 10 · Directed Graphs (الفصل العاشر: الرسوم البيانية الموجّهة)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 5.767
- },
- "scenes": [
-  {
-   "template": "section",
-   "id": "mcs-10-3-adjacency-matrices-p01",
-   "kicker": "الرسم يصير جدولًا",
-   "kicker_en": "The graph becomes a table",
-   "title": "أصفار وآحاد",
-   "title_en": "Zeros and ones",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "صفّ لكل رأس وعمود لكل رأس",
-    "واحد إن وُجد سهم، وصفر إن لم يوجد",
-    "فيتحوّل الرسم إلى مصفوفة"
-   ],
-   "reveal_at": "auto",
-   "duration": 21.97,
-   "narration": "لكل رسم بياني موجّه ذي n رأسًا مصفوفة من n صفًّا وn عمودًا. الخانة التي في الصفّ i والعمود j تساوي واحدًا إذا وُجد سهم من الرأس i إلى الرأس j، وتساوي صفرًا إن لم يوجد. فالمعلومة كلها صارت جدولًا يُقرأ ويُضرب."
+  "id": "mathematics-for-cs/10-3-adjacency-matrices",
+  "book": "mathematics-for-cs",
+  "title": "Adjacency Matrices (مصفوفات التجاور)",
+  "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+  "head_right": "Chapter 10 · Directed Graphs (الفصل العاشر: الرسوم البيانية الموجّهة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "mcs-10-3-adjacency-matrices-p02",
-   "kicker": "القوى تعدّ المشي",
-   "kicker_en": "Powers count walks",
-   "title": "مربّع المصفوفة",
-   "title_en": "Squaring counts walks of length two",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "خانة المربّع عدد المشيَات بطول اثنين",
-    "ومكعّبها عدد المشيَات بطول ثلاثة",
-    "والقوّة k تعدّ المشيَات بطول k"
-   ],
-   "reveal_at": "auto",
-   "duration": 21.207,
-   "narration": "اضرب المصفوفة في نفسها، فتكون الخانة في الصفّ i والعمود j عدد المشيَات بطول اثنين من الرأس i إلى الرأس j. وبتكرار الضرب تصير القوّة k عدًّا للمشيَات بطول k. فالحساب الذي يبدو جبريًّا هو عدّ للمسارات."
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 5.767
   },
-  {
-   "template": "section",
-   "id": "mcs-10-3-adjacency-matrices-p03",
-   "kicker": "لماذا يعمل الضرب",
-   "kicker_en": "Why the multiplication works",
-   "title": "رأس في المنتصف",
-   "title_en": "One vertex in the middle",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "كل مشي طويل يُقطع عند رأس أوسط",
-    "فتُضرب الأعداد وتُجمع",
-    "وهذا هو قانون ضرب المصفوفات"
-   ],
-   "reveal_at": "auto",
-   "duration": 22.171,
-   "narration": "أي مشي بطول k زائد m يمرّ برأس أوسط في الخطوة k. فعدد المشيَات التي تمرّ بذلك الرأس حاصل ضرب عددين، والمجموع على كل الرؤوس الوسطى هو قانون ضرب المصفوفات نفسه. فالمبرهنة تقول إن العدّ والضرب شيء واحد."
+  "scenes": [
+    {
+      "template": "section",
+      "id": "mcs-10-3-adjacency-matrices-p01",
+      "kicker": "الرسم يصير جدولًا",
+      "kicker_en": "The graph becomes a table",
+      "title": "أصفار وآحاد",
+      "title_en": "Zeros and ones",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "صفّ لكل رأس وعمود لكل رأس",
+        "واحد إن وُجد سهم، وصفر إن لم يوجد",
+        "فيتحوّل الرسم إلى مصفوفة"
+      ],
+      "reveal_at": "auto",
+      "duration": 21.97,
+      "narration": "لكل رسم بياني موجّه ذي n رأسًا مصفوفة من n صفًّا وn عمودًا. الخانة التي في الصفّ i والعمود j تساوي واحدًا إذا وُجد سهم من الرأس i إلى الرأس j، وتساوي صفرًا إن لم يوجد. فالمعلومة كلها صارت جدولًا يُقرأ ويُضرب."
+    },
+    {
+      "template": "section",
+      "id": "mcs-10-3-adjacency-matrices-p02",
+      "kicker": "القوى تعدّ المشي",
+      "kicker_en": "Powers count walks",
+      "title": "مربّع المصفوفة",
+      "title_en": "Squaring counts walks of length two",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "خانة المربّع عدد المشيَات بطول اثنين",
+        "ومكعّبها عدد المشيَات بطول ثلاثة",
+        "والقوّة k تعدّ المشيَات بطول k"
+      ],
+      "reveal_at": "auto",
+      "duration": 21.207,
+      "narration": "اضرب المصفوفة في نفسها، فتكون الخانة في الصفّ i والعمود j عدد المشيَات بطول اثنين من الرأس i إلى الرأس j. وبتكرار الضرب تصير القوّة k عدًّا للمشيَات بطول k. فالحساب الذي يبدو جبريًّا هو عدّ للمسارات."
+    },
+    {
+      "template": "section",
+      "id": "mcs-10-3-adjacency-matrices-p03",
+      "kicker": "لماذا يعمل الضرب",
+      "kicker_en": "Why the multiplication works",
+      "title": "رأس في المنتصف",
+      "title_en": "One vertex in the middle",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "كل مشي طويل يُقطع عند رأس أوسط",
+        "فتُضرب الأعداد وتُجمع",
+        "وهذا هو قانون ضرب المصفوفات"
+      ],
+      "reveal_at": "auto",
+      "duration": 22.171,
+      "narration": "أي مشي بطول k زائد m يمرّ برأس أوسط في الخطوة k. فعدد المشيَات التي تمرّ بذلك الرأس حاصل ضرب عددين، والمجموع على كل الرؤوس الوسطى هو قانون ضرب المصفوفات نفسه. فالمبرهنة تقول إن العدّ والضرب شيء واحد."
+    },
+    {
+      "template": "takeaway",
+      "id": "mcs-10-3-adjacency-matrices-p04",
+      "eyebrow": "خلاصة القسم",
+      "eyebrow_en": "What stays with you",
+      "title": "مصفوفة التجاور وقواها",
+      "title_en": "A table that counts",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "الخانة واحد تعني سهمًا",
+        "والقوّة الثانية تعني مشيًا بطول اثنين",
+        "والقوّة k تعدّ المشيَات بطول k"
+      ],
+      "reveal_at": "auto",
+      "duration": 19.651,
+      "narration": "الخلاصة: مصفوفة التجاور تكتب الرسم أصفارًا وآحادًا، وقواها تعدّ المشيَات بأطوالها. والسبب رأس أوسط يُقطع عنده المشي، فيصير العدّ ضربًا وجمعًا. ومن هنا صار للرسم البياني حساب."
+    },
+    {
+      "template": "closing",
+      "id": "mcs-10-3-adjacency-matrices-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "علاقات المشي",
+      "title_en": "Walk Relations",
+      "title_px": 78,
+      "byline": "القسم ١٠٫٤ · علاقات المشي",
+      "url": "/book/mathematics-for-cs/ch10-directed-graphs/sec-walk-relations/",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 3.0)",
+      "narration": "في الصفحة التالية علاقات المشي.",
+      "reveal_at": "auto",
+      "duration": 6.204
+    }
+  ],
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch10-directed-graphs--sec-adjacency-matrices.md",
+    "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
   },
-  {
-   "template": "takeaway",
-   "id": "mcs-10-3-adjacency-matrices-p04",
-   "eyebrow": "خلاصة القسم",
-   "eyebrow_en": "What stays with you",
-   "title": "مصفوفة التجاور وقواها",
-   "title_en": "A table that counts",
-   "title_px": 92,
-   "item_px": 38,
-   "item_pad": 20,
-   "items": [
-    "الخانة واحد تعني سهمًا",
-    "والقوّة الثانية تعني مشيًا بطول اثنين",
-    "والقوّة k تعدّ المشيَات بطول k"
-   ],
-   "reveal_at": "auto",
-   "duration": 19.651,
-   "narration": "الخلاصة: مصفوفة التجاور تكتب الرسم أصفارًا وآحادًا، وقواها تعدّ المشيَات بأطوالها. والسبب رأس أوسط يُقطع عنده المشي، فيصير العدّ ضربًا وجمعًا. ومن هنا صار للرسم البياني حساب."
-  },
-  {
-   "template": "closing",
-   "id": "mcs-10-3-adjacency-matrices-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "علاقات المشي",
-   "title_en": "Walk Relations",
-   "title_px": 78,
-   "byline": "القسم ١٠٫٤ · علاقات المشي",
-   "url": "/book/mathematics-for-cs/ch10-directed-graphs/sec-walk-relations/",
-   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
-   "narration": "في الصفحة التالية علاقات المشي.",
-   "reveal_at": "auto",
-   "duration": 6.204
-  }
- ],
- "provenance": {
-  "page": "content/mathematics-for-cs/ch10-directed-graphs--sec-adjacency-matrices.md",
-  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

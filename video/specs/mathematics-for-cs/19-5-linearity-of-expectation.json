@@ -1,118 +1,118 @@
 {
- "id": "mathematics-for-cs/19-5-linearity-of-expectation",
- "book": "mathematics-for-cs",
- "title": "Linearity of Expectation (خطّية التوقّع)",
- "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
- "head_right": "Chapter 19 · Random Variables (الفصل التاسع عشر: المتغيّرات العشوائية)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 2.426
- },
- "scenes": [
-  {
-   "template": "section",
-   "id": "mcs-19-5-linearity-of-expectation-p01",
-   "kicker": "توقّع المجموع",
-   "kicker_en": "The expectation of a sum",
-   "title": "اجمع التوقّعين",
-   "title_en": "Add the two expectations",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "توقّع مجموع متغيّرين",
-    "هو مجموع توقّعيهما",
-    "والبرهان إعادة ترتيب حدود"
-   ],
-   "reveal_at": "auto",
-   "duration": 25.024,
-   "narration": "أبسط صور خطّية التوقّع: توقّع مجموع متغيّرين هو مجموع توقّعيهما. والبرهان إعادة ترتيب الحدود في تعريف التوقّع: نجمع كل قيمة مضروبة في احتمالها، فينفصل المجموع إلى مجموعين. ولا حاجة إلى أي شرط على المتغيّرين."
+  "id": "mathematics-for-cs/19-5-linearity-of-expectation",
+  "book": "mathematics-for-cs",
+  "title": "Linearity of Expectation (خطّية التوقّع)",
+  "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+  "head_right": "Chapter 19 · Random Variables (الفصل التاسع عشر: المتغيّرات العشوائية)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "mcs-19-5-linearity-of-expectation-p02",
-   "kicker": "الثوابت",
-   "kicker_en": "Constants",
-   "title": "اضرب الثابت",
-   "title_en": "Pull the constant out",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "توقّع ثابت في متغيّر",
-    "هو الثابت في توقّع المتغيّر",
-    "فتصلح الخطّية للجمع والضرب"
-   ],
-   "reveal_at": "auto",
-   "duration": 23.645,
-   "narration": "إلى جانب الجمع، يخرج الثابت من التوقّع: توقّع ثابت في متغيّر يساوي الثابت في توقّع المتغيّر. وبالجمع والضرب تصير الخطّية صحيحة لأي مجموع مرجّح بمجاميع ثوابت. وبالاستقراء تمتدّ إلى أي عدد من المتغيّرات."
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 2.426
   },
-  {
-   "template": "section",
-   "id": "mcs-19-5-linearity-of-expectation-p03",
-   "kicker": "بلا استقلال",
-   "kicker_en": "No independence needed",
-   "title": "أقوى ما فيها",
-   "title_en": "The strongest part",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "الخطّية لا تحتاج استقلالًا",
-    "فتعمل مع المتغيّرات المترابطة",
-    "وحجرا النرد يعطيان سبعة"
-   ],
-   "reveal_at": "auto",
-   "duration": 27.732,
-   "narration": "الرائع في الخطّية أنها لا تحتاج استقلالًا، وهذا نافع لأن التعامل مع الاستقلال متعب. فحتى لو كان المتغيّران مترابطين، توقّع المجموع مجموع التوقّعين. وبهذا يُحسب توقّع مجموع حجري نرد بلا حساب كل المجاميع: ثلاثة ونصف وثلاثة ونصف، فسبعة."
+  "scenes": [
+    {
+      "template": "section",
+      "id": "mcs-19-5-linearity-of-expectation-p01",
+      "kicker": "توقّع المجموع",
+      "kicker_en": "The expectation of a sum",
+      "title": "اجمع التوقّعين",
+      "title_en": "Add the two expectations",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "توقّع مجموع متغيّرين",
+        "هو مجموع توقّعيهما",
+        "والبرهان إعادة ترتيب حدود"
+      ],
+      "reveal_at": "auto",
+      "duration": 25.024,
+      "narration": "أبسط صور خطّية التوقّع: توقّع مجموع متغيّرين هو مجموع توقّعيهما. والبرهان إعادة ترتيب الحدود في تعريف التوقّع: نجمع كل قيمة مضروبة في احتمالها، فينفصل المجموع إلى مجموعين. ولا حاجة إلى أي شرط على المتغيّرين."
+    },
+    {
+      "template": "section",
+      "id": "mcs-19-5-linearity-of-expectation-p02",
+      "kicker": "الثوابت",
+      "kicker_en": "Constants",
+      "title": "اضرب الثابت",
+      "title_en": "Pull the constant out",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "توقّع ثابت في متغيّر",
+        "هو الثابت في توقّع المتغيّر",
+        "فتصلح الخطّية للجمع والضرب"
+      ],
+      "reveal_at": "auto",
+      "duration": 23.645,
+      "narration": "إلى جانب الجمع، يخرج الثابت من التوقّع: توقّع ثابت في متغيّر يساوي الثابت في توقّع المتغيّر. وبالجمع والضرب تصير الخطّية صحيحة لأي مجموع مرجّح بمجاميع ثوابت. وبالاستقراء تمتدّ إلى أي عدد من المتغيّرات."
+    },
+    {
+      "template": "section",
+      "id": "mcs-19-5-linearity-of-expectation-p03",
+      "kicker": "بلا استقلال",
+      "kicker_en": "No independence needed",
+      "title": "أقوى ما فيها",
+      "title_en": "The strongest part",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "الخطّية لا تحتاج استقلالًا",
+        "فتعمل مع المتغيّرات المترابطة",
+        "وحجرا النرد يعطيان سبعة"
+      ],
+      "reveal_at": "auto",
+      "duration": 27.732,
+      "narration": "الرائع في الخطّية أنها لا تحتاج استقلالًا، وهذا نافع لأن التعامل مع الاستقلال متعب. فحتى لو كان المتغيّران مترابطين، توقّع المجموع مجموع التوقّعين. وبهذا يُحسب توقّع مجموع حجري نرد بلا حساب كل المجاميع: ثلاثة ونصف وثلاثة ونصف، فسبعة."
+    },
+    {
+      "template": "takeaway",
+      "id": "mcs-19-5-linearity-of-expectation-p04",
+      "eyebrow": "خلاصة القسم",
+      "eyebrow_en": "What stays with you",
+      "title": "اجمع ولا تحسب",
+      "title_en": "Add, do not enumerate",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "توقّع المجموع مجموع التوقّعات",
+        "والثابت يخرج",
+        "ولا حاجة لاستقلال"
+      ],
+      "reveal_at": "auto",
+      "duration": 21.695,
+      "narration": "الخلاصة: توقّع مجموع المتغيّرات مجموع توقّعاتها، والثوابت تخرج من التوقّع، ولا يُشترط استقلال. وبذلك يُحسب توقّع معقّد من أجزاء بسيطة، كما في مجموع حجري النرد. وهي أقوى أداة في الفصل."
+    },
+    {
+      "template": "closing",
+      "id": "mcs-19-5-linearity-of-expectation-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "توقّعات كبيرة حقًّا",
+      "title_en": "Really Great Expectations",
+      "title_px": 78,
+      "byline": "القسم ١٩٫٦ · توقّعات كبيرة حقًّا",
+      "url": "/book/mathematics-for-cs/ch19-random-variables/sec-really-great-expectations/",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 3.0)",
+      "narration": "في الصفحة التالية توقّعات كبيرة حقًّا.",
+      "reveal_at": "auto",
+      "duration": 7.214
+    }
+  ],
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch19-random-variables--sec-linearity-of-expectation.md",
+    "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
   },
-  {
-   "template": "takeaway",
-   "id": "mcs-19-5-linearity-of-expectation-p04",
-   "eyebrow": "خلاصة القسم",
-   "eyebrow_en": "What stays with you",
-   "title": "اجمع ولا تحسب",
-   "title_en": "Add, do not enumerate",
-   "title_px": 92,
-   "item_px": 38,
-   "item_pad": 20,
-   "items": [
-    "توقّع المجموع مجموع التوقّعات",
-    "والثابت يخرج",
-    "ولا حاجة لاستقلال"
-   ],
-   "reveal_at": "auto",
-   "duration": 21.695,
-   "narration": "الخلاصة: توقّع مجموع المتغيّرات مجموع توقّعاتها، والثوابت تخرج من التوقّع، ولا يُشترط استقلال. وبذلك يُحسب توقّع معقّد من أجزاء بسيطة، كما في مجموع حجري النرد. وهي أقوى أداة في الفصل."
-  },
-  {
-   "template": "closing",
-   "id": "mcs-19-5-linearity-of-expectation-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "توقّعات كبيرة حقًّا",
-   "title_en": "Really Great Expectations",
-   "title_px": 78,
-   "byline": "القسم ١٩٫٦ · توقّعات كبيرة حقًّا",
-   "url": "/book/mathematics-for-cs/ch19-random-variables/sec-really-great-expectations/",
-   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
-   "narration": "في الصفحة التالية توقّعات كبيرة حقًّا.",
-   "reveal_at": "auto",
-   "duration": 7.214
-  }
- ],
- "provenance": {
-  "page": "content/mathematics-for-cs/ch19-random-variables--sec-linearity-of-expectation.md",
-  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

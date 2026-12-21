@@ -1,171 +1,171 @@
 {
- "id": "mooc/part-8--2-classes-and-objects",
- "book": "mooc",
- "title": "Classes and Objects (الأصناف والكائنات)",
- "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
- "head_right": "Part 8 · Classes and objects (الجزء 8 · الأصناف والكائنات)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 3.6
- },
- "scenes": [
-  {
-   "template": "title",
-   "id": "mooc-part-8-2-p01",
-   "eyebrow": "مخطط وكائن",
-   "eyebrow_en": "A blueprint and an instance",
-   "title": "الأصناف والكائنات",
-   "title_en": "Classes and Objects",
-   "title_px": 96,
-   "byline": "الجزء 8 · القسم الثاني · الأصناف والكائنات",
-   "lede": "الصنف مخطط، والكائن نسخة منه، والباني يملأ خصائصه عند الإنشاء.",
-   "stats": [
+  "id": "mooc/part-8--2-classes-and-objects",
+  "book": "mooc",
+  "title": "Classes and Objects (الأصناف والكائنات)",
+  "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+  "head_right": "Part 8 · Classes and objects (الجزء 8 · الأصناف والكائنات)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.6
+  },
+  "scenes": [
     {
-     "value": "1",
-     "label": "صنف لكل نوع"
+      "template": "title",
+      "id": "mooc-part-8-2-p01",
+      "eyebrow": "مخطط وكائن",
+      "eyebrow_en": "A blueprint and an instance",
+      "title": "الأصناف والكائنات",
+      "title_en": "Classes and Objects",
+      "title_px": 96,
+      "byline": "الجزء 8 · القسم الثاني · الأصناف والكائنات",
+      "lede": "الصنف مخطط، والكائن نسخة منه، والباني يملأ خصائصه عند الإنشاء.",
+      "stats": [
+        {
+          "value": "1",
+          "label": "صنف لكل نوع"
+        },
+        {
+          "value": "0",
+          "label": "حدّ لعدد الكائنات"
+        },
+        {
+          "value": "3",
+          "label": "خصائص في المثال"
+        }
+      ],
+      "narration": "تعاملت مع قوائم وقواميس ونصوص، وكلها أنواع جاهزة في اللغة. والصنف يعطيك أنت القدرة على تعريف نوعك: مخطط تصف فيه ما يحمله الكائن، والباني يملأ تلك الخصائص عند إنشائه.",
+      "reveal_at": "auto",
+      "duration": 18.47
     },
     {
-     "value": "0",
-     "label": "حدّ لعدد الكائنات"
+      "template": "section",
+      "id": "mooc-part-8-2-p02",
+      "kicker": "الجزء 8 · القسم الثاني",
+      "kicker_en": "Part 8 · Section 2",
+      "title": "الصنف والباني",
+      "title_en": "The class and the constructor",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "النوع الجاهز يُعلن بصيغته",
+        "والصنف يُنشأ بنداء بانيه",
+        "والباني دالة خاصة في الصنف"
+      ],
+      "narration": "القائمة تُعلن بأقواس مربعة، والقوس المعقوف للقاموس، والتنصيص للنص. أما الصنف فيُنشأ بنداء بانيه: تكتب اسم الصنف ثم قوسين، فتحصل على كائن جديد. وفي المثال صنف الكسور من وحدته، ينشأ ببسط ومقام.",
+      "code": "from fractions import Fraction\n\nhalf = Fraction(1, 2)\nthird = Fraction(1, 3)\nprint(half + third)",
+      "code_caption": "كائنان من الصنف نفسه",
+      "reveal_at": "auto",
+      "duration": 20.38
     },
     {
-     "value": "3",
-     "label": "خصائص في المثال"
+      "template": "section",
+      "id": "mooc-part-8-2-p03",
+      "kicker": "الجزء 8 · القسم الثاني",
+      "kicker_en": "Part 8 · Section 2",
+      "title": "الخصائص",
+      "title_en": "Attributes",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "لكل كائن قيمه الخاصة",
+        "والخصائص تُقرأ بنقطة",
+        "وكائنان من صنف واحد يختلفان"
+      ],
+      "narration": "لكل كائن خصائصه: قيم مسماة يحملها. وتصل إليها بكتابة اسم الكائن ثم نقطة ثم اسم الخاصية. وكائنان من الصنف نفسه يحملان القيم نفسها في البنية، ويختلفان في القيم المخزّنة، فتاريخان مختلفان لهما الشهر نفسه في بعض الأحيان وغيره في أخرى.",
+      "code": "from datetime import date\n\nxmas_eve = date(2020, 12, 24)\nmidsummer = date(2020, 6, 20)\nprint(xmas_eve.month)\nprint(midsummer.month)",
+      "code_caption": "خاصية واحدة، وقيمتان",
+      "reveal_at": "auto",
+      "duration": 25.48
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-8-2-p04",
+      "kicker": "الجزء 8 · القسم الثاني",
+      "kicker_en": "Part 8 · Section 2",
+      "title": "الطرق والمتغيّرات",
+      "title_en": "Methods and variables",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "الخاصية تُقرأ بلا أقواس",
+        "والطريقة تُنادى بأقواس",
+        "ونسيان الأقواس يعطي وصفًا لا قيمة"
+      ],
+      "narration": "في الكائن شيئان: خصائص تُقرأ بلا أقواس، وطرق تُنادى بأقواس. والفرق مهم: إن نسيت الأقواس بعد اسم الطريقة، لم تُنادِها بل عرضت وصفها، فتظهر لك عبارة تقنية بدل القيمة التي تريدها.",
+      "reveal_at": "auto",
+      "duration": 19.75
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-8-2-p05",
+      "kicker": "الجزء 8 · القسم الثاني",
+      "kicker_en": "Part 8 · Section 2",
+      "title": "كائن كوسيط",
+      "title_en": "An object as an argument",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "الكائن يُمرَّر إلى الدالة",
+        "والدالة تعمل على خصائصه",
+        "فتبقى الدالة عامة"
+      ],
+      "narration": "الكائن يُمرَّر إلى الدالة كأي وسيط آخر، فتعمل الدالة على خصائصه وتُعيد نتيجة. وبهذا تُكتب دالة مرة واحدة وتعمل على كل كائن من ذلك النوع، كدالة تخبرك هل تاريخ معيّن يقع في نهاية الأسبوع.",
+      "code": "def is_it_weekend(my_date):\n    weekday = my_date.isoweekday()\n    return weekday == 6 or weekday == 7\n\nprint(is_it_weekend(xmas_eve))",
+      "code_caption": "دالة واحدة، وأي تاريخ",
+      "reveal_at": "auto",
+      "duration": 21.66
+    },
+    {
+      "template": "takeaway",
+      "id": "mooc-part-8-2-p06",
+      "eyebrow": "ما يبقى معك",
+      "eyebrow_en": "What stays with you",
+      "title": "ثلاث كلمات للأصناف",
+      "title_en": "Three words for classes",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 16,
+      "items": [
+        "الصنف مخطط",
+        "والكائن نسخة",
+        "والباني يملأ الخصائص"
+      ],
+      "narration": "خلاصة: الصنف مخطط، والكائن نسخة منه، والباني دالة خاصة تملأ خصائص الكائن عند إنشائه. وبعد الإنشاء تقرأ الخصائص بنقطة وتنادي الطرق بأقواس.",
+      "reveal_at": "auto",
+      "duration": 14.01
+    },
+    {
+      "template": "closing",
+      "id": "mooc-part-8-2-p07",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تعريف الأصناف",
+      "title_en": "Defining Classes",
+      "title_px": 84,
+      "byline": "الجزء 8 · القسم الثالث · تعريف الأصناف",
+      "url": "/book/mooc/part-8/3-defining-classes/",
+      "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
+      "narration": "في الصفحة التالية تكتب صنفك الأول: الكلمة class، والباني، والخصائص.",
+      "reveal_at": "auto",
+      "duration": 10.0
     }
-   ],
-   "narration": "تعاملت مع قوائم وقواميس ونصوص، وكلها أنواع جاهزة في اللغة. والصنف يعطيك أنت القدرة على تعريف نوعك: مخطط تصف فيه ما يحمله الكائن، والباني يملأ تلك الخصائص عند إنشائه.",
-   "reveal_at": "auto",
-   "duration": 18.47
+  ],
+  "provenance": {
+    "page": "content/mooc/part-8--2-classes-and-objects.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "mooc-part-8-2-p02",
-   "kicker": "الجزء 8 · القسم الثاني",
-   "kicker_en": "Part 8 · Section 2",
-   "title": "الصنف والباني",
-   "title_en": "The class and the constructor",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "النوع الجاهز يُعلن بصيغته",
-    "والصنف يُنشأ بنداء بانيه",
-    "والباني دالة خاصة في الصنف"
-   ],
-   "narration": "القائمة تُعلن بأقواس مربعة، والقوس المعقوف للقاموس، والتنصيص للنص. أما الصنف فيُنشأ بنداء بانيه: تكتب اسم الصنف ثم قوسين، فتحصل على كائن جديد. وفي المثال صنف الكسور من وحدته، ينشأ ببسط ومقام.",
-   "code": "from fractions import Fraction\n\nhalf = Fraction(1, 2)\nthird = Fraction(1, 3)\nprint(half + third)",
-   "code_caption": "كائنان من الصنف نفسه",
-   "reveal_at": "auto",
-   "duration": 20.38
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-8-2-p03",
-   "kicker": "الجزء 8 · القسم الثاني",
-   "kicker_en": "Part 8 · Section 2",
-   "title": "الخصائص",
-   "title_en": "Attributes",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "لكل كائن قيمه الخاصة",
-    "والخصائص تُقرأ بنقطة",
-    "وكائنان من صنف واحد يختلفان"
-   ],
-   "narration": "لكل كائن خصائصه: قيم مسماة يحملها. وتصل إليها بكتابة اسم الكائن ثم نقطة ثم اسم الخاصية. وكائنان من الصنف نفسه يحملان القيم نفسها في البنية، ويختلفان في القيم المخزّنة، فتاريخان مختلفان لهما الشهر نفسه في بعض الأحيان وغيره في أخرى.",
-   "code": "from datetime import date\n\nxmas_eve = date(2020, 12, 24)\nmidsummer = date(2020, 6, 20)\nprint(xmas_eve.month)\nprint(midsummer.month)",
-   "code_caption": "خاصية واحدة، وقيمتان",
-   "reveal_at": "auto",
-   "duration": 25.48
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-8-2-p04",
-   "kicker": "الجزء 8 · القسم الثاني",
-   "kicker_en": "Part 8 · Section 2",
-   "title": "الطرق والمتغيّرات",
-   "title_en": "Methods and variables",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "الخاصية تُقرأ بلا أقواس",
-    "والطريقة تُنادى بأقواس",
-    "ونسيان الأقواس يعطي وصفًا لا قيمة"
-   ],
-   "narration": "في الكائن شيئان: خصائص تُقرأ بلا أقواس، وطرق تُنادى بأقواس. والفرق مهم: إن نسيت الأقواس بعد اسم الطريقة، لم تُنادِها بل عرضت وصفها، فتظهر لك عبارة تقنية بدل القيمة التي تريدها.",
-   "reveal_at": "auto",
-   "duration": 19.75
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-8-2-p05",
-   "kicker": "الجزء 8 · القسم الثاني",
-   "kicker_en": "Part 8 · Section 2",
-   "title": "كائن كوسيط",
-   "title_en": "An object as an argument",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "الكائن يُمرَّر إلى الدالة",
-    "والدالة تعمل على خصائصه",
-    "فتبقى الدالة عامة"
-   ],
-   "narration": "الكائن يُمرَّر إلى الدالة كأي وسيط آخر، فتعمل الدالة على خصائصه وتُعيد نتيجة. وبهذا تُكتب دالة مرة واحدة وتعمل على كل كائن من ذلك النوع، كدالة تخبرك هل تاريخ معيّن يقع في نهاية الأسبوع.",
-   "code": "def is_it_weekend(my_date):\n    weekday = my_date.isoweekday()\n    return weekday == 6 or weekday == 7\n\nprint(is_it_weekend(xmas_eve))",
-   "code_caption": "دالة واحدة، وأي تاريخ",
-   "reveal_at": "auto",
-   "duration": 21.66
-  },
-  {
-   "template": "takeaway",
-   "id": "mooc-part-8-2-p06",
-   "eyebrow": "ما يبقى معك",
-   "eyebrow_en": "What stays with you",
-   "title": "ثلاث كلمات للأصناف",
-   "title_en": "Three words for classes",
-   "title_px": 76,
-   "item_px": 34,
-   "item_pad": 16,
-   "items": [
-    "الصنف مخطط",
-    "والكائن نسخة",
-    "والباني يملأ الخصائص"
-   ],
-   "narration": "خلاصة: الصنف مخطط، والكائن نسخة منه، والباني دالة خاصة تملأ خصائص الكائن عند إنشائه. وبعد الإنشاء تقرأ الخصائص بنقطة وتنادي الطرق بأقواس.",
-   "reveal_at": "auto",
-   "duration": 14.01
-  },
-  {
-   "template": "closing",
-   "id": "mooc-part-8-2-p07",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "تعريف الأصناف",
-   "title_en": "Defining Classes",
-   "title_px": 84,
-   "byline": "الجزء 8 · القسم الثالث · تعريف الأصناف",
-   "url": "/book/mooc/part-8/3-defining-classes/",
-   "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "narration": "في الصفحة التالية تكتب صنفك الأول: الكلمة class، والباني، والخصائص.",
-   "reveal_at": "auto",
-   "duration": 10.0
-  }
- ],
- "provenance": {
-  "page": "content/mooc/part-8--2-classes-and-objects.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

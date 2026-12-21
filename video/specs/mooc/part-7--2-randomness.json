@@ -1,169 +1,169 @@
 {
- "id": "mooc/part-7--2-randomness",
- "book": "mooc",
- "title": "Randomness (العشوائية)",
- "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
- "head_right": "Part 7 · Modules (الجزء 7 · الوحدات)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 3.6
- },
- "scenes": [
-  {
-   "template": "title",
-   "id": "mooc-part-7-2-p01",
-   "eyebrow": "عشوائية تحت الطلب",
-   "eyebrow_en": "Randomness on demand",
-   "title": "العشوائية",
-   "title_en": "Randomness",
-   "title_px": 96,
-   "byline": "الجزء 7 · القسم الثاني · العشوائية",
-   "lede": "عدد عشوائي من مدى، وخلط قائمة، واختيار عنصر، وسحب بلا تكرار.",
-   "stats": [
+  "id": "mooc/part-7--2-randomness",
+  "book": "mooc",
+  "title": "Randomness (العشوائية)",
+  "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+  "head_right": "Part 7 · Modules (الجزء 7 · الوحدات)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.6
+  },
+  "scenes": [
     {
-     "value": "1",
-     "label": "مدى للأعداد العشوائية"
+      "template": "title",
+      "id": "mooc-part-7-2-p01",
+      "eyebrow": "عشوائية تحت الطلب",
+      "eyebrow_en": "Randomness on demand",
+      "title": "العشوائية",
+      "title_en": "Randomness",
+      "title_px": 96,
+      "byline": "الجزء 7 · القسم الثاني · العشوائية",
+      "lede": "عدد عشوائي من مدى، وخلط قائمة، واختيار عنصر، وسحب بلا تكرار.",
+      "stats": [
+        {
+          "value": "1",
+          "label": "مدى للأعداد العشوائية"
+        },
+        {
+          "value": "3",
+          "label": "دوال جاهزة في وحدة واحدة"
+        },
+        {
+          "value": "0",
+          "label": "تكرار في سحب اليانصيب"
+        }
+      ],
+      "narration": "المكتبة القياسية فيها وحدة للعشوائية تعطيك أدوات جاهزة: عدد عشوائي من مدى، وخلط ترتيب قائمة، واختيار عنصر منها. وبها تُبنى ألعاب ونماذج اختبار وكلمات مرور، بدل أن تكتب العشوائية بنفسك.",
+      "reveal_at": "auto",
+      "duration": 19.11
     },
     {
-     "value": "3",
-     "label": "دوال جاهزة في وحدة واحدة"
+      "template": "section",
+      "id": "mooc-part-7-2-p02",
+      "kicker": "الجزء 7 · القسم الثاني",
+      "kicker_en": "Part 7 · Section 2",
+      "title": "عدد من مدى",
+      "title_en": "A number from a range",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "استورد الدالة من الوحدة",
+        "وحدّد الطرفين",
+        "والطرفان يدخلان في المدى"
+      ],
+      "narration": "الدالة التي تعطي عددًا صحيحًا عشوائيًا تأخذ طرفي المدى، والطرفان داخلان في النتيجة. تستوردها من الوحدة في أول البرنامج، ثم تناديها في كل مرة تريد عددًا جديدًا. فحجر نرد بسيط: عدد من واحد إلى ستة.",
+      "code": "from random import randint\n\nprint(\"The result of the throw:\", randint(1, 6))",
+      "code_caption": "حجر نرد في سطر",
+      "reveal_at": "auto",
+      "duration": 22.29
     },
     {
-     "value": "0",
-     "label": "تكرار في سحب اليانصيب"
+      "template": "section",
+      "id": "mooc-part-7-2-p03",
+      "kicker": "الجزء 7 · القسم الثاني",
+      "kicker_en": "Part 7 · Section 2",
+      "title": "الخلط والاختيار",
+      "title_en": "Shuffle and choice",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "shuffle تخلط القائمة في مكانها",
+        "choice تختار عنصرًا",
+        "وكلتاهما تعمل على أي بنية مرتّبة"
+      ],
+      "narration": "دالة الخلط تأخذ قائمة وتخلط ترتيبها في مكانها، فلا تُعيد قائمة جديدة بل تعدّل التي أعطيتها. ودالة الاختيار تُعيد عنصرًا واحدًا من البنية. وبينهما تحصل على ترتيب عشوائي، وعلى عنصر عشوائي، بسطر واحد.",
+      "code": "from random import shuffle, choice\n\nwords = [\"atlas\", \"banana\", \"carrot\"]\nshuffle(words)\nprint(words)\nprint(choice(words))",
+      "code_caption": "ترتيب جديد، ثم عنصر واحد",
+      "reveal_at": "auto",
+      "duration": 21.02
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-7-2-p04",
+      "kicker": "الجزء 7 · القسم الثاني",
+      "kicker_en": "Part 7 · Section 2",
+      "title": "سحب بلا تكرار",
+      "title_en": "A draw without repeats",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "العدد العشوائي قد يتكرر",
+        "فافحص قبل أن تضيف",
+        "أو اخلط ثم اقتطع"
+      ],
+      "narration": "حين تسحب أعدادًا للعبة يانصيب، لا تريد العدد نفسه مرتين. والطريقة الأولى أن تفحص كل عدد جديد قبل إضافته، والثانية أن تخلط مجموعة كاملة ثم تقتطع منها ما تحتاج. والثالثة دالة تسحب عينة بلا تكرار في خطوة واحدة.",
+      "reveal_at": "auto",
+      "duration": 24.2
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-7-2-p05",
+      "kicker": "الجزء 7 · القسم الثاني",
+      "kicker_en": "Part 7 · Section 2",
+      "title": "من أين تأتي",
+      "title_en": "Where it comes from",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "مولّد يعتمد على بذرة",
+        "والبذرة الثابتة تعيد النتيجة نفسها",
+        "فالعشوائية تُضبط للاختبار"
+      ],
+      "narration": "الأعداد العشوائية ليست عشوائية تمامًا: مولّد يحسبها من قيمة ابتدائية تسمى البذرة. وإن ثبّتت البذرة، أعطاك البرنامج النتيجة نفسها في كل تشغيل، وهذا مفيد للاختبار ومضرّ بلعبة حقيقية. ومن هنا يبدأ الحديث عن أمان العشوائية.",
+      "reveal_at": "auto",
+      "duration": 22.29
+    },
+    {
+      "template": "takeaway",
+      "id": "mooc-part-7-2-p06",
+      "eyebrow": "ما يبقى معك",
+      "eyebrow_en": "What stays with you",
+      "title": "ثلاث أدوات عشوائية",
+      "title_en": "Three random tools",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 16,
+      "items": [
+        "عدد من مدى",
+        "وخلط قائمة",
+        "واختيار عنصر"
+      ],
+      "narration": "خلاصة: عدد عشوائي من مدى، وخلط ترتيب قائمة، واختيار عنصر منها. وبهذه الثلاث تُبنى لعبة أو نموذج اختبار بلا أن تكتب خوارزمية عشوائية بنفسك.",
+      "reveal_at": "auto",
+      "duration": 15.29
+    },
+    {
+      "template": "closing",
+      "id": "mooc-part-7-2-p07",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الأوقات والتواريخ",
+      "title_en": "Times and Dates",
+      "title_px": 84,
+      "byline": "الجزء 7 · القسم الثالث · الأوقات والتواريخ",
+      "url": "/book/mooc/part-7/3-times-and-dates/",
+      "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
+      "narration": "في الصفحة التالية نتعامل مع الزمن: كائن التاريخ والوقت، والفروق بينهما، وتنسيقهما.",
+      "reveal_at": "auto",
+      "duration": 10.0
     }
-   ],
-   "narration": "المكتبة القياسية فيها وحدة للعشوائية تعطيك أدوات جاهزة: عدد عشوائي من مدى، وخلط ترتيب قائمة، واختيار عنصر منها. وبها تُبنى ألعاب ونماذج اختبار وكلمات مرور، بدل أن تكتب العشوائية بنفسك.",
-   "reveal_at": "auto",
-   "duration": 19.11
+  ],
+  "provenance": {
+    "page": "content/mooc/part-7--2-randomness.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "mooc-part-7-2-p02",
-   "kicker": "الجزء 7 · القسم الثاني",
-   "kicker_en": "Part 7 · Section 2",
-   "title": "عدد من مدى",
-   "title_en": "A number from a range",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "استورد الدالة من الوحدة",
-    "وحدّد الطرفين",
-    "والطرفان يدخلان في المدى"
-   ],
-   "narration": "الدالة التي تعطي عددًا صحيحًا عشوائيًا تأخذ طرفي المدى، والطرفان داخلان في النتيجة. تستوردها من الوحدة في أول البرنامج، ثم تناديها في كل مرة تريد عددًا جديدًا. فحجر نرد بسيط: عدد من واحد إلى ستة.",
-   "code": "from random import randint\n\nprint(\"The result of the throw:\", randint(1, 6))",
-   "code_caption": "حجر نرد في سطر",
-   "reveal_at": "auto",
-   "duration": 22.29
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-7-2-p03",
-   "kicker": "الجزء 7 · القسم الثاني",
-   "kicker_en": "Part 7 · Section 2",
-   "title": "الخلط والاختيار",
-   "title_en": "Shuffle and choice",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "shuffle تخلط القائمة في مكانها",
-    "choice تختار عنصرًا",
-    "وكلتاهما تعمل على أي بنية مرتّبة"
-   ],
-   "narration": "دالة الخلط تأخذ قائمة وتخلط ترتيبها في مكانها، فلا تُعيد قائمة جديدة بل تعدّل التي أعطيتها. ودالة الاختيار تُعيد عنصرًا واحدًا من البنية. وبينهما تحصل على ترتيب عشوائي، وعلى عنصر عشوائي، بسطر واحد.",
-   "code": "from random import shuffle, choice\n\nwords = [\"atlas\", \"banana\", \"carrot\"]\nshuffle(words)\nprint(words)\nprint(choice(words))",
-   "code_caption": "ترتيب جديد، ثم عنصر واحد",
-   "reveal_at": "auto",
-   "duration": 21.02
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-7-2-p04",
-   "kicker": "الجزء 7 · القسم الثاني",
-   "kicker_en": "Part 7 · Section 2",
-   "title": "سحب بلا تكرار",
-   "title_en": "A draw without repeats",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "العدد العشوائي قد يتكرر",
-    "فافحص قبل أن تضيف",
-    "أو اخلط ثم اقتطع"
-   ],
-   "narration": "حين تسحب أعدادًا للعبة يانصيب، لا تريد العدد نفسه مرتين. والطريقة الأولى أن تفحص كل عدد جديد قبل إضافته، والثانية أن تخلط مجموعة كاملة ثم تقتطع منها ما تحتاج. والثالثة دالة تسحب عينة بلا تكرار في خطوة واحدة.",
-   "reveal_at": "auto",
-   "duration": 24.2
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-7-2-p05",
-   "kicker": "الجزء 7 · القسم الثاني",
-   "kicker_en": "Part 7 · Section 2",
-   "title": "من أين تأتي",
-   "title_en": "Where it comes from",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "مولّد يعتمد على بذرة",
-    "والبذرة الثابتة تعيد النتيجة نفسها",
-    "فالعشوائية تُضبط للاختبار"
-   ],
-   "narration": "الأعداد العشوائية ليست عشوائية تمامًا: مولّد يحسبها من قيمة ابتدائية تسمى البذرة. وإن ثبّتت البذرة، أعطاك البرنامج النتيجة نفسها في كل تشغيل، وهذا مفيد للاختبار ومضرّ بلعبة حقيقية. ومن هنا يبدأ الحديث عن أمان العشوائية.",
-   "reveal_at": "auto",
-   "duration": 22.29
-  },
-  {
-   "template": "takeaway",
-   "id": "mooc-part-7-2-p06",
-   "eyebrow": "ما يبقى معك",
-   "eyebrow_en": "What stays with you",
-   "title": "ثلاث أدوات عشوائية",
-   "title_en": "Three random tools",
-   "title_px": 76,
-   "item_px": 34,
-   "item_pad": 16,
-   "items": [
-    "عدد من مدى",
-    "وخلط قائمة",
-    "واختيار عنصر"
-   ],
-   "narration": "خلاصة: عدد عشوائي من مدى، وخلط ترتيب قائمة، واختيار عنصر منها. وبهذه الثلاث تُبنى لعبة أو نموذج اختبار بلا أن تكتب خوارزمية عشوائية بنفسك.",
-   "reveal_at": "auto",
-   "duration": 15.29
-  },
-  {
-   "template": "closing",
-   "id": "mooc-part-7-2-p07",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "الأوقات والتواريخ",
-   "title_en": "Times and Dates",
-   "title_px": 84,
-   "byline": "الجزء 7 · القسم الثالث · الأوقات والتواريخ",
-   "url": "/book/mooc/part-7/3-times-and-dates/",
-   "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "narration": "في الصفحة التالية نتعامل مع الزمن: كائن التاريخ والوقت، والفروق بينهما، وتنسيقهما.",
-   "reveal_at": "auto",
-   "duration": 10.0
-  }
- ],
- "provenance": {
-  "page": "content/mooc/part-7--2-randomness.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

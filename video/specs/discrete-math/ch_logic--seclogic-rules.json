@@ -1,202 +1,202 @@
 {
- "id": "discrete-math/ch_logic--seclogic-rules",
- "book": "discrete-math",
- "title": "Rules of Logic (قواعد المنطق)",
- "head_left": "Discrete Mathematics (الرياضيات المتقطعة)",
- "head_right": "Section 1.3 · Rules of Logic (القسم 1.3 · قواعد المنطق)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 2.568
- },
- "provenance": {
-  "page": "content/discrete-math/ch_logic--seclogic-rules.md",
-  "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "title",
-   "id": "discrete-math-ch_logic--seclogic-rules-p01",
-   "eyebrow": "Discrete Mathematics: An Open Introduction",
-   "eyebrow_en": "",
-   "title": "قواعد المنطق",
-   "title_en": "Rules of Logic",
-   "title_px": 104,
-   "byline": "الفصل الأول · القسم 1.3 · أوسكار ليفن",
-   "lede": "جداول الصدق والتكافؤ المنطقي وقواعد الاستنتاج: كيف تُفحص قاعدة بدل أن تُحفظ.",
-   "stats": [
+  "id": "discrete-math/ch_logic--seclogic-rules",
+  "book": "discrete-math",
+  "title": "Rules of Logic (قواعد المنطق)",
+  "head_left": "Discrete Mathematics (الرياضيات المتقطعة)",
+  "head_right": "Section 1.3 · Rules of Logic (القسم 1.3 · قواعد المنطق)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 2.568
+  },
+  "provenance": {
+    "page": "content/discrete-math/ch_logic--seclogic-rules.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
     {
-     "value": "3",
-     "label": "أهداف"
+      "template": "title",
+      "id": "discrete-math-ch_logic--seclogic-rules-p01",
+      "eyebrow": "Discrete Mathematics: An Open Introduction",
+      "eyebrow_en": "",
+      "title": "قواعد المنطق",
+      "title_en": "Rules of Logic",
+      "title_px": 104,
+      "byline": "الفصل الأول · القسم 1.3 · أوسكار ليفن",
+      "lede": "جداول الصدق والتكافؤ المنطقي وقواعد الاستنتاج: كيف تُفحص قاعدة بدل أن تُحفظ.",
+      "stats": [
+        {
+          "value": "3",
+          "label": "أهداف"
+        },
+        {
+          "value": "1.3",
+          "label": "القسم"
+        },
+        {
+          "value": "2",
+          "label": "أداة فحص"
+        }
+      ],
+      "reveal_at": "auto",
+      "duration": 24.6,
+      "narration": "القسم الثالث: قواعد المنطق. المنطق يدرس صيغ العبارات لا مضمونها، وجداول الصدق تفحص التكافؤ وصلاحية قواعد الاستنتاج. وفيه لغز هولمز بستّ عبارات، وواحدة فقط ذرّية. والغاية أن تُفحص القاعدة لا أن تُحفظ."
     },
     {
-     "value": "1.3",
-     "label": "القسم"
+      "template": "section",
+      "id": "discrete-math-ch_logic--seclogic-rules-p02",
+      "kicker": "ما يدرسه المنطق",
+      "title": "الصيغة لا المضمون",
+      "title_en": "Form, not content",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "المنطق يدرس تفاعل الصيغ",
+        "لا محتوى العبارات الذرّية",
+        "فعبارتان مختلفتان قد تتطابقان"
+      ],
+      "narration": "يدرس المنطق الطرق التي تتفاعل بها العبارات، وبالأدق الصيغ المنطقية لها. ولا يهتمّ بمحتوى العبارات الذرّية ولا بمعنى المُنشِّقات. فدعوتان مثل «إذا كانت للعنكبوتات ستة أرجل فإن سامًا يمشي أعرج» و«إذا كان القمر من الجبن فإن الشيدر جبن» متطابقتان منطقيًّا: كلتاهما استلزام.",
+      "reveal_at": "auto",
+      "duration": 32.0,
+      "kicker_en": "What logic studies"
     },
     {
-     "value": "2",
-     "label": "أداة فحص"
+      "template": "section",
+      "id": "discrete-math-ch_logic--seclogic-rules-p03",
+      "kicker": "جداول الصدق",
+      "title": "جداول الصدق",
+      "title_en": "Truth tables",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "جدول لكل الحالات",
+        "وفيه قيمة الصدق",
+        "فتُفحص العبارة كاملة"
+      ],
+      "narration": "جدول الصدق يسرد كل الحالات الممكنة لقيم صدق العبارات الذرّية، ويعطي قيمة العبارة المركّبة في كل حالة. فهو أداة فحص لا اختصار: تُكتب مرة وتقرأ النتيجة. وبه تُحدَّد المكافأة المنطقية بين عبارتين، وقواعد الاستنتاج الصالحة.",
+      "reveal_at": "auto",
+      "duration": 26.9,
+      "kicker_en": "Truth tables"
+    },
+    {
+      "template": "section",
+      "id": "discrete-math-ch_logic--seclogic-rules-p04",
+      "kicker": "التكافؤ",
+      "title": "التكافؤ المنطقي",
+      "title_en": "Logical equivalence",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "عبارتان متكافئتان",
+        "إذا تطابقت قيمهما في كل صف",
+        "فتُستبدل إحداهما بالأخرى"
+      ],
+      "narration": "عبارتان متكافئتان منطقيًّا إذا كانت لهما القيمة نفسها في كل صفوف الجدول. وهذا يسمح باستبدال إحداهما بالأخرى في أي سياق. ومن هنا تأتي قوانين التبسيط التي تُختصر بها العبارات الطويلة. فالتكافؤ ليس ترفًا بل رخصة استبدال.",
+      "reveal_at": "auto",
+      "duration": 27.7,
+      "kicker_en": "Equivalence"
+    },
+    {
+      "template": "section",
+      "id": "discrete-math-ch_logic--seclogic-rules-p05",
+      "kicker": "الاستنتاج",
+      "title": "قواعد الاستنتاج",
+      "title_en": "Deduction rules",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "من مقدمات إلى نتيجة",
+        "والقاعدة صالحة أو لا",
+        "والجدول يفصل بينهما"
+      ],
+      "narration": "قاعدة الاستنتاج تنتقل من مقدمات إلى نتيجة، وتوصف بالصلاحية إذا لم توجد حالة تكون فيها المقدمات صادقة والنتيجة كاذبة. والجدول يكشف هذه الحالة إن وُجدت. فالقاعدة لا تُحفظ بل تُختبر، وهذا هو الفرق بين منطق يُتعلَّم ومنطق يُقلَّد.",
+      "reveal_at": "auto",
+      "duration": 29.2,
+      "kicker_en": "Inference"
+    },
+    {
+      "template": "section",
+      "id": "discrete-math-ch_logic--seclogic-rules-p06",
+      "kicker": "هولمز",
+      "title": "لغز هولمز",
+      "title_en": "Holmes and the waistcoats",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "سترتان وربطة عنق",
+        "وست عبارات",
+        "وواحدة فقط ذرّية"
+      ],
+      "narration": "مسألة الاستكشاف: هولمز يلبس دائمًا إحدى سترتيه، وإمّا السترة الخضراء وإمّا حذاءً أحمر، ولا يلبس الخضراء إلا مع قميص بنفسجي أو حذاء أحمر، واليوم لبس ربطة عنق. فما الذي لبسه أيضًا؟ من بين العبارات الستّ واحدة فقط ذرّية، وبها تُستنتج البقية.",
+      "reveal_at": "auto",
+      "duration": 31.5,
+      "kicker_en": "Holmes"
+    },
+    {
+      "template": "section",
+      "id": "discrete-math-ch_logic--seclogic-rules-p07",
+      "kicker": "التبسيط",
+      "title": "تبسيط العبارات",
+      "title_en": "Simplifying statements",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "استبدال بالمكافئ",
+        "واستنتاج بالقواعد",
+        "فالعبارة الطويلة تُختصر"
+      ],
+      "narration": "الهدف الثالث للقسم أن تستعمل التكافؤ المنطقي وقواعد الاستنتاج لتبسيط العبارات وإجراء الاستنتاجات. فالتبسيط ليس تجميلًا: عبارة أقصر مكافئة أسهل في البرهان وأقلّ عرضة للخطأ. وهذا ما ستحتاجه في كل برهان لاحق.",
+      "reveal_at": "auto",
+      "duration": 24.6,
+      "kicker_en": "Simplification"
+    },
+    {
+      "template": "takeaway",
+      "id": "discrete-math-ch_logic--seclogic-rules-p08",
+      "eyebrow": "خلاصة القسم",
+      "eyebrow_en": "What stays with you",
+      "title": "افحص لا تحفظ",
+      "title_en": "Check, do not memorise",
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "الجدول يفحص التكافؤ",
+        "والقاعدة تُختبر بصف واحد",
+        "والتبسيط رخصة استبدال"
+      ],
+      "narration": "الخلاصة: المنطق يدرس الصيغ لا المضمون، وجداول الصدق تفحص التكافؤ وصلاحية القواعد. والتبسيط يستبدل عبارة بمكافئها. فالقاعدة لا تُحفظ بل تُختبر، وهذا ما يميّز المنطق عن الحساب.",
+      "reveal_at": "auto",
+      "duration": 20.8
+    },
+    {
+      "template": "closing",
+      "id": "discrete-math-ch_logic--seclogic-rules-p09",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "البراهين",
+      "title_en": "Proofs",
+      "title_px": 92,
+      "byline": "القسم التالي · البراهين",
+      "url": "/book/discrete-math/ch_logic/seclogic-proofs/",
+      "note": "الرياضيات المتقطعة: مقدمة مفتوحة — Oscar Levin · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
+      "narration": "في القسم التالي البراهين.",
+      "reveal_at": "auto",
+      "duration": 18
     }
-   ],
-   "reveal_at": "auto",
-   "duration": 24.6,
-   "narration": "القسم الثالث: قواعد المنطق. المنطق يدرس صيغ العبارات لا مضمونها، وجداول الصدق تفحص التكافؤ وصلاحية قواعد الاستنتاج. وفيه لغز هولمز بستّ عبارات، وواحدة فقط ذرّية. والغاية أن تُفحص القاعدة لا أن تُحفظ."
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_logic--seclogic-rules-p02",
-   "kicker": "ما يدرسه المنطق",
-   "title": "الصيغة لا المضمون",
-   "title_en": "Form, not content",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "المنطق يدرس تفاعل الصيغ",
-    "لا محتوى العبارات الذرّية",
-    "فعبارتان مختلفتان قد تتطابقان"
-   ],
-   "narration": "يدرس المنطق الطرق التي تتفاعل بها العبارات، وبالأدق الصيغ المنطقية لها. ولا يهتمّ بمحتوى العبارات الذرّية ولا بمعنى المُنشِّقات. فدعوتان مثل «إذا كانت للعنكبوتات ستة أرجل فإن سامًا يمشي أعرج» و«إذا كان القمر من الجبن فإن الشيدر جبن» متطابقتان منطقيًّا: كلتاهما استلزام.",
-   "reveal_at": "auto",
-   "duration": 32.0,
-   "kicker_en": "What logic studies"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_logic--seclogic-rules-p03",
-   "kicker": "جداول الصدق",
-   "title": "جداول الصدق",
-   "title_en": "Truth tables",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "جدول لكل الحالات",
-    "وفيه قيمة الصدق",
-    "فتُفحص العبارة كاملة"
-   ],
-   "narration": "جدول الصدق يسرد كل الحالات الممكنة لقيم صدق العبارات الذرّية، ويعطي قيمة العبارة المركّبة في كل حالة. فهو أداة فحص لا اختصار: تُكتب مرة وتقرأ النتيجة. وبه تُحدَّد المكافأة المنطقية بين عبارتين، وقواعد الاستنتاج الصالحة.",
-   "reveal_at": "auto",
-   "duration": 26.9,
-   "kicker_en": "Truth tables"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_logic--seclogic-rules-p04",
-   "kicker": "التكافؤ",
-   "title": "التكافؤ المنطقي",
-   "title_en": "Logical equivalence",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "عبارتان متكافئتان",
-    "إذا تطابقت قيمهما في كل صف",
-    "فتُستبدل إحداهما بالأخرى"
-   ],
-   "narration": "عبارتان متكافئتان منطقيًّا إذا كانت لهما القيمة نفسها في كل صفوف الجدول. وهذا يسمح باستبدال إحداهما بالأخرى في أي سياق. ومن هنا تأتي قوانين التبسيط التي تُختصر بها العبارات الطويلة. فالتكافؤ ليس ترفًا بل رخصة استبدال.",
-   "reveal_at": "auto",
-   "duration": 27.7,
-   "kicker_en": "Equivalence"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_logic--seclogic-rules-p05",
-   "kicker": "الاستنتاج",
-   "title": "قواعد الاستنتاج",
-   "title_en": "Deduction rules",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "من مقدمات إلى نتيجة",
-    "والقاعدة صالحة أو لا",
-    "والجدول يفصل بينهما"
-   ],
-   "narration": "قاعدة الاستنتاج تنتقل من مقدمات إلى نتيجة، وتوصف بالصلاحية إذا لم توجد حالة تكون فيها المقدمات صادقة والنتيجة كاذبة. والجدول يكشف هذه الحالة إن وُجدت. فالقاعدة لا تُحفظ بل تُختبر، وهذا هو الفرق بين منطق يُتعلَّم ومنطق يُقلَّد.",
-   "reveal_at": "auto",
-   "duration": 29.2,
-   "kicker_en": "Inference"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_logic--seclogic-rules-p06",
-   "kicker": "هولمز",
-   "title": "لغز هولمز",
-   "title_en": "Holmes and the waistcoats",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "سترتان وربطة عنق",
-    "وست عبارات",
-    "وواحدة فقط ذرّية"
-   ],
-   "narration": "مسألة الاستكشاف: هولمز يلبس دائمًا إحدى سترتيه، وإمّا السترة الخضراء وإمّا حذاءً أحمر، ولا يلبس الخضراء إلا مع قميص بنفسجي أو حذاء أحمر، واليوم لبس ربطة عنق. فما الذي لبسه أيضًا؟ من بين العبارات الستّ واحدة فقط ذرّية، وبها تُستنتج البقية.",
-   "reveal_at": "auto",
-   "duration": 31.5,
-   "kicker_en": "Holmes"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_logic--seclogic-rules-p07",
-   "kicker": "التبسيط",
-   "title": "تبسيط العبارات",
-   "title_en": "Simplifying statements",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "استبدال بالمكافئ",
-    "واستنتاج بالقواعد",
-    "فالعبارة الطويلة تُختصر"
-   ],
-   "narration": "الهدف الثالث للقسم أن تستعمل التكافؤ المنطقي وقواعد الاستنتاج لتبسيط العبارات وإجراء الاستنتاجات. فالتبسيط ليس تجميلًا: عبارة أقصر مكافئة أسهل في البرهان وأقلّ عرضة للخطأ. وهذا ما ستحتاجه في كل برهان لاحق.",
-   "reveal_at": "auto",
-   "duration": 24.6,
-   "kicker_en": "Simplification"
-  },
-  {
-   "template": "takeaway",
-   "id": "discrete-math-ch_logic--seclogic-rules-p08",
-   "eyebrow": "خلاصة القسم",
-   "eyebrow_en": "What stays with you",
-   "title": "افحص لا تحفظ",
-   "title_en": "Check, do not memorise",
-   "item_px": 38,
-   "item_pad": 20,
-   "items": [
-    "الجدول يفحص التكافؤ",
-    "والقاعدة تُختبر بصف واحد",
-    "والتبسيط رخصة استبدال"
-   ],
-   "narration": "الخلاصة: المنطق يدرس الصيغ لا المضمون، وجداول الصدق تفحص التكافؤ وصلاحية القواعد. والتبسيط يستبدل عبارة بمكافئها. فالقاعدة لا تُحفظ بل تُختبر، وهذا ما يميّز المنطق عن الحساب.",
-   "reveal_at": "auto",
-   "duration": 20.8
-  },
-  {
-   "template": "closing",
-   "id": "discrete-math-ch_logic--seclogic-rules-p09",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "البراهين",
-   "title_en": "Proofs",
-   "title_px": 92,
-   "byline": "القسم التالي · البراهين",
-   "url": "/book/discrete-math/ch_logic/seclogic-proofs/",
-   "note": "الرياضيات المتقطعة: مقدمة مفتوحة — Oscar Levin (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "narration": "في القسم التالي البراهين.",
-   "reveal_at": "auto",
-   "duration": 18
-  }
- ]
+  ]
 }

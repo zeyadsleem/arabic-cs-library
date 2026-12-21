@@ -1,202 +1,202 @@
 {
- "id": "discrete-math/ch_graphtheory--secgt-intro",
- "book": "discrete-math",
- "title": "Problems and Definitions (المسائل والتعريفات)",
- "head_left": "Discrete Mathematics (الرياضيات المتقطعة)",
- "head_right": "Section 2.1 · Problems and Definitions (القسم 2.1 · المسائل والتعريفات)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 2.412
- },
- "provenance": {
-  "page": "content/discrete-math/ch_graphtheory--secgt-intro.md",
-  "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "title",
-   "id": "discrete-math-ch_graphtheory--secgt-intro-p01",
-   "eyebrow": "Discrete Mathematics: An Open Introduction",
-   "eyebrow_en": "",
-   "title": "المسائل والتعريفات",
-   "title_en": "Problems and Definitions",
-   "title_px": 104,
-   "byline": "الفصل الثاني · القسم 2.1 · أوسكار ليفن",
-   "lede": "لغة الرسوم البيانية: الرأس والحافة والدرجة، ثم مبرهنة المصافحة التي تربط مجموع الدرجات بعدد الحواف.",
-   "stats": [
+  "id": "discrete-math/ch_graphtheory--secgt-intro",
+  "book": "discrete-math",
+  "title": "Problems and Definitions (المسائل والتعريفات)",
+  "head_left": "Discrete Mathematics (الرياضيات المتقطعة)",
+  "head_right": "Section 2.1 · Problems and Definitions (القسم 2.1 · المسائل والتعريفات)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 2.412
+  },
+  "provenance": {
+    "page": "content/discrete-math/ch_graphtheory--secgt-intro.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
     {
-     "value": "3",
-     "label": "أهداف"
+      "template": "title",
+      "id": "discrete-math-ch_graphtheory--secgt-intro-p01",
+      "eyebrow": "Discrete Mathematics: An Open Introduction",
+      "eyebrow_en": "",
+      "title": "المسائل والتعريفات",
+      "title_en": "Problems and Definitions",
+      "title_px": 104,
+      "byline": "الفصل الثاني · القسم 2.1 · أوسكار ليفن",
+      "lede": "لغة الرسوم البيانية: الرأس والحافة والدرجة، ثم مبرهنة المصافحة التي تربط مجموع الدرجات بعدد الحواف.",
+      "stats": [
+        {
+          "value": "3",
+          "label": "أهداف"
+        },
+        {
+          "value": "2.1",
+          "label": "القسم"
+        },
+        {
+          "value": "7",
+          "label": "جسور"
+        }
+      ],
+      "reveal_at": "auto",
+      "duration": 22.3,
+      "narration": "القسم الأول من الفصل الثاني: المسائل والتعريفات. يبدأ بمسألة جسور كونيجسبرغ، ثم يعرّف الرأس والحافة والدرجة، ويعرض تمثيلات متعددة للرسم، ويشرح مبرهنة المصافحة: مجموع الدرجات يساوي ضعف عدد الحواف."
     },
     {
-     "value": "2.1",
-     "label": "القسم"
+      "template": "section",
+      "id": "discrete-math-ch_graphtheory--secgt-intro-p02",
+      "kicker": "المسألة",
+      "title": "سبعة جسور",
+      "title_en": "Seven bridges",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "جزيرتان وسبعة جسور",
+        "والسؤال: أيمرّ كل جسر مرة",
+        "دون تكرار"
+      ],
+      "narration": "مسألة الاستكشاف هي مسألة كونيجسبرغ: جزيرتان في نهر، موصولتان إلى الضفتين بسبعة جسور، وأهل المدينة يريدون عبور الجسور كلها مرة واحدة بلا تكرار. فالسؤال يبدو ترفيهيًّا، لكنه أول سؤال في نظرية الرسوم البيانية. والجواب لا يحتاج عدًّا بل بنية.",
+      "reveal_at": "auto",
+      "duration": 30.0,
+      "kicker_en": "The problem"
     },
     {
-     "value": "7",
-     "label": "جسور"
+      "template": "section",
+      "id": "discrete-math-ch_graphtheory--secgt-intro-p03",
+      "kicker": "اللغة",
+      "title": "الرأس والحافة",
+      "title_en": "Vertices and edges",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الرأس نقطة",
+        "والحافة تصل بين رأسين",
+        "والدرجة عدد الحواف عند الرأس"
+      ],
+      "narration": "لغة النظرية بسيطة: الرأس نقطة، والحافة تصل بين رأسين، ودرجة الرأس عدد الحواف المتصلة به. وبهذه الثلاثة تُوصف خصائص أي رسم. فالهدف الأول للقسم أن تستخدم هذه اللغة في وصف الرسوم، لأن ما لا تصفه لا تستطيع أن تبرهن عليه.",
+      "reveal_at": "auto",
+      "duration": 30.8,
+      "kicker_en": "The language"
+    },
+    {
+      "template": "section",
+      "id": "discrete-math-ch_graphtheory--secgt-intro-p04",
+      "kicker": "التمثيلات",
+      "title": "أكثر من تمثيل",
+      "title_en": "Many representations",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "رسم بالدوائر والخطوط",
+        "أو مصفوفة تجاور",
+        "أو قائمة جيران"
+      ],
+      "narration": "للرسم البياني أكثر من تمثيل: رسم بالدوائر والخطوط، أو مصفوفة تجاور، أو قائمة جيران. وكل تمثيل يخدم سؤالًا: الرسم للنظر، والمصفوفة للحساب، والقائمة للبرمجة. فالهدف الثاني للقسم أن تستعمل تمثيلات متعددة، واختيار التمثيل جزء من الحلّ.",
+      "reveal_at": "auto",
+      "duration": 27.7,
+      "kicker_en": "Representations"
+    },
+    {
+      "template": "section",
+      "id": "discrete-math-ch_graphtheory--secgt-intro-p05",
+      "kicker": "المصافحة",
+      "title": "مبرهنة المصافحة",
+      "title_en": "The Handshake Lemma",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "مجموع الدرجات يساوي ضعف الحواف",
+        "لأن كل حافة تُحسب مرتين",
+        "فالمجموع زوجي دائمًا"
+      ],
+      "narration": "مبرهنة المصافحة تقول إن مجموع درجات الرؤوس يساوي ضعف عدد الحواف، لأن كل حافة تُحسب عند طرفيها. ومنها نتيجة مباشرة: مجموع الدرجات زوجي دائمًا، فلا يمكن أن يكون في رسم بياني عدد فردي من الرؤوس الفردية الدرجة. وهذا يفسّر مسألة الحفلة في الفصل السابق.",
+      "reveal_at": "auto",
+      "duration": 32.0,
+      "kicker_en": "Handshake"
+    },
+    {
+      "template": "section",
+      "id": "discrete-math-ch_graphtheory--secgt-intro-p06",
+      "kicker": "الاستعمال",
+      "title": "كيف تُستعمل",
+      "title_en": "How it is used",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "اسأل عن مجموع الدرجات",
+        "فإن كان فرديًّا فلا رسم",
+        "وإن كان زوجيًّا فالبناء مطلوب"
+      ],
+      "narration": "تستعمل المبرهنة للإجابة عن أسئلة: إن طُلب منك رسم بياني بدرجات معيّنة، فاجمع الدرجات أولًا. فإن كان المجموع فرديًّا فلا وجود للرسم، وانتهى السؤال. وإن كان زوجيًّا فالشرط لازم لا كافٍ، فتحتاج بناءً. فالمبرهنة تستبعد ولا تثبت.",
+      "reveal_at": "auto",
+      "duration": 28.5,
+      "kicker_en": "Using it"
+    },
+    {
+      "template": "section",
+      "id": "discrete-math-ch_graphtheory--secgt-intro-p07",
+      "kicker": "أويلر",
+      "title": "العودة إلى الجسور",
+      "title_en": "Back to the bridges",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "درجات الرؤوس تحكم المرور",
+        "فالرأس الفردي يستهلك مرورًا",
+        "ومن هنا يُحكم على المسألة"
+      ],
+      "narration": "بالمبرهنة تبدأ قراءة مسألة الجسور: انظر إلى درجات رؤوس الرسم الذي يمثّل الجزر والضفتين. فدرجات الرؤوس هي التي تحدّد إن كان المرور بكل حافة مرة واحدة ممكنًا. وهذا ما سيُصاغ في قسم دروب أويلر بدقّة أكبر. فالتعريف هنا، والحكم هناك.",
+      "reveal_at": "auto",
+      "duration": 30.8,
+      "kicker_en": "Euler"
+    },
+    {
+      "template": "takeaway",
+      "id": "discrete-math-ch_graphtheory--secgt-intro-p08",
+      "eyebrow": "خلاصة القسم",
+      "eyebrow_en": "What stays with you",
+      "title": "درجات تحكم",
+      "title_en": "Degrees decide",
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "الرأس والحافة والدرجة",
+        "ومجموع الدرجات ضعف الحواف",
+        "فالمجموع زوجي دائمًا"
+      ],
+      "narration": "الخلاصة: القسم يعطي لغة الرسوم: رأس وحافة ودرجة، وتمثيلات متعددة، ومبرهنة المصافحة التي تربط مجموع الدرجات بعدد الحواف. والمبرهنة تستبعد وجود رسوم ولا تثبته. فابدأ بها في أي سؤال عن درجات.",
+      "reveal_at": "auto",
+      "duration": 23.8
+    },
+    {
+      "template": "closing",
+      "id": "discrete-math-ch_graphtheory--secgt-intro-p09",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الأشجار",
+      "title_en": "Trees",
+      "title_px": 92,
+      "byline": "القسم التالي · الأشجار",
+      "url": "/book/discrete-math/ch_graphtheory/sectrees/",
+      "note": "الرياضيات المتقطعة: مقدمة مفتوحة — Oscar Levin · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
+      "narration": "في القسم التالي الأشجار.",
+      "reveal_at": "auto",
+      "duration": 18
     }
-   ],
-   "reveal_at": "auto",
-   "duration": 22.3,
-   "narration": "القسم الأول من الفصل الثاني: المسائل والتعريفات. يبدأ بمسألة جسور كونيجسبرغ، ثم يعرّف الرأس والحافة والدرجة، ويعرض تمثيلات متعددة للرسم، ويشرح مبرهنة المصافحة: مجموع الدرجات يساوي ضعف عدد الحواف."
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_graphtheory--secgt-intro-p02",
-   "kicker": "المسألة",
-   "title": "سبعة جسور",
-   "title_en": "Seven bridges",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "جزيرتان وسبعة جسور",
-    "والسؤال: أيمرّ كل جسر مرة",
-    "دون تكرار"
-   ],
-   "narration": "مسألة الاستكشاف هي مسألة كونيجسبرغ: جزيرتان في نهر، موصولتان إلى الضفتين بسبعة جسور، وأهل المدينة يريدون عبور الجسور كلها مرة واحدة بلا تكرار. فالسؤال يبدو ترفيهيًّا، لكنه أول سؤال في نظرية الرسوم البيانية. والجواب لا يحتاج عدًّا بل بنية.",
-   "reveal_at": "auto",
-   "duration": 30.0,
-   "kicker_en": "The problem"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_graphtheory--secgt-intro-p03",
-   "kicker": "اللغة",
-   "title": "الرأس والحافة",
-   "title_en": "Vertices and edges",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "الرأس نقطة",
-    "والحافة تصل بين رأسين",
-    "والدرجة عدد الحواف عند الرأس"
-   ],
-   "narration": "لغة النظرية بسيطة: الرأس نقطة، والحافة تصل بين رأسين، ودرجة الرأس عدد الحواف المتصلة به. وبهذه الثلاثة تُوصف خصائص أي رسم. فالهدف الأول للقسم أن تستخدم هذه اللغة في وصف الرسوم، لأن ما لا تصفه لا تستطيع أن تبرهن عليه.",
-   "reveal_at": "auto",
-   "duration": 30.8,
-   "kicker_en": "The language"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_graphtheory--secgt-intro-p04",
-   "kicker": "التمثيلات",
-   "title": "أكثر من تمثيل",
-   "title_en": "Many representations",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "رسم بالدوائر والخطوط",
-    "أو مصفوفة تجاور",
-    "أو قائمة جيران"
-   ],
-   "narration": "للرسم البياني أكثر من تمثيل: رسم بالدوائر والخطوط، أو مصفوفة تجاور، أو قائمة جيران. وكل تمثيل يخدم سؤالًا: الرسم للنظر، والمصفوفة للحساب، والقائمة للبرمجة. فالهدف الثاني للقسم أن تستعمل تمثيلات متعددة، واختيار التمثيل جزء من الحلّ.",
-   "reveal_at": "auto",
-   "duration": 27.7,
-   "kicker_en": "Representations"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_graphtheory--secgt-intro-p05",
-   "kicker": "المصافحة",
-   "title": "مبرهنة المصافحة",
-   "title_en": "The Handshake Lemma",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "مجموع الدرجات يساوي ضعف الحواف",
-    "لأن كل حافة تُحسب مرتين",
-    "فالمجموع زوجي دائمًا"
-   ],
-   "narration": "مبرهنة المصافحة تقول إن مجموع درجات الرؤوس يساوي ضعف عدد الحواف، لأن كل حافة تُحسب عند طرفيها. ومنها نتيجة مباشرة: مجموع الدرجات زوجي دائمًا، فلا يمكن أن يكون في رسم بياني عدد فردي من الرؤوس الفردية الدرجة. وهذا يفسّر مسألة الحفلة في الفصل السابق.",
-   "reveal_at": "auto",
-   "duration": 32.0,
-   "kicker_en": "Handshake"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_graphtheory--secgt-intro-p06",
-   "kicker": "الاستعمال",
-   "title": "كيف تُستعمل",
-   "title_en": "How it is used",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "اسأل عن مجموع الدرجات",
-    "فإن كان فرديًّا فلا رسم",
-    "وإن كان زوجيًّا فالبناء مطلوب"
-   ],
-   "narration": "تستعمل المبرهنة للإجابة عن أسئلة: إن طُلب منك رسم بياني بدرجات معيّنة، فاجمع الدرجات أولًا. فإن كان المجموع فرديًّا فلا وجود للرسم، وانتهى السؤال. وإن كان زوجيًّا فالشرط لازم لا كافٍ، فتحتاج بناءً. فالمبرهنة تستبعد ولا تثبت.",
-   "reveal_at": "auto",
-   "duration": 28.5,
-   "kicker_en": "Using it"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_graphtheory--secgt-intro-p07",
-   "kicker": "أويلر",
-   "title": "العودة إلى الجسور",
-   "title_en": "Back to the bridges",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "درجات الرؤوس تحكم المرور",
-    "فالرأس الفردي يستهلك مرورًا",
-    "ومن هنا يُحكم على المسألة"
-   ],
-   "narration": "بالمبرهنة تبدأ قراءة مسألة الجسور: انظر إلى درجات رؤوس الرسم الذي يمثّل الجزر والضفتين. فدرجات الرؤوس هي التي تحدّد إن كان المرور بكل حافة مرة واحدة ممكنًا. وهذا ما سيُصاغ في قسم دروب أويلر بدقّة أكبر. فالتعريف هنا، والحكم هناك.",
-   "reveal_at": "auto",
-   "duration": 30.8,
-   "kicker_en": "Euler"
-  },
-  {
-   "template": "takeaway",
-   "id": "discrete-math-ch_graphtheory--secgt-intro-p08",
-   "eyebrow": "خلاصة القسم",
-   "eyebrow_en": "What stays with you",
-   "title": "درجات تحكم",
-   "title_en": "Degrees decide",
-   "item_px": 38,
-   "item_pad": 20,
-   "items": [
-    "الرأس والحافة والدرجة",
-    "ومجموع الدرجات ضعف الحواف",
-    "فالمجموع زوجي دائمًا"
-   ],
-   "narration": "الخلاصة: القسم يعطي لغة الرسوم: رأس وحافة ودرجة، وتمثيلات متعددة، ومبرهنة المصافحة التي تربط مجموع الدرجات بعدد الحواف. والمبرهنة تستبعد وجود رسوم ولا تثبته. فابدأ بها في أي سؤال عن درجات.",
-   "reveal_at": "auto",
-   "duration": 23.8
-  },
-  {
-   "template": "closing",
-   "id": "discrete-math-ch_graphtheory--secgt-intro-p09",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "الأشجار",
-   "title_en": "Trees",
-   "title_px": 92,
-   "byline": "القسم التالي · الأشجار",
-   "url": "/book/discrete-math/ch_graphtheory/sectrees/",
-   "note": "الرياضيات المتقطعة: مقدمة مفتوحة — Oscar Levin (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "narration": "في القسم التالي الأشجار.",
-   "reveal_at": "auto",
-   "duration": 18
-  }
- ]
+  ]
 }

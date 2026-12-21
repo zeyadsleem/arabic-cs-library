@@ -1,137 +1,137 @@
 {
- "id": "learn-ocaml/queues",
- "book": "learn-ocaml",
- "title": "Queues (الطوابير)",
- "head_left": "Learn Programming with OCaml (تعلّم البرمجة بلغة OCaml)",
- "head_right": "Learn Programming with OCaml · 6 (الفصل السادس)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/learn-ocaml/queues--index.md",
-  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "learn-ocaml-queues-index-p01",
-   "kicker": "الطابور",
-   "kicker_en": "The queue",
-   "title": "يدخل من هنا ويخرج من هناك",
-   "title_en": "In one end, out the other",
-   "items": [
-    "إضافة في النهاية",
-    "وحذف من البداية",
-    "والترتيب محفوظ"
-   ],
-   "narration": "الطابور بنية يدخل العنصر في نهايته ويخرج من بدايته، فيُحفظ ترتيب الوصول. وهذا هو الفرق بينه وبين المكدّس الذي يدخل ويخرج من الطرف نفسه.",
-   "duration": 15.0,
-   "reveal_at": "auto"
+  "id": "learn-ocaml/queues",
+  "book": "learn-ocaml",
+  "title": "Queues (الطوابير)",
+  "head_left": "Learn Programming with OCaml (تعلّم البرمجة بلغة OCaml)",
+  "head_right": "Learn Programming with OCaml · 6 (الفصل السادس)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
   },
-  {
-   "template": "section",
-   "id": "learn-ocaml-queues-index-p02",
-   "kicker": "أمري",
-   "kicker_en": "Imperative",
-   "title": "مصفوفة ومؤشّران",
-   "title_en": "An array, two indices",
-   "items": [
-    "مصفوفة دائرية",
-    "ومؤشّر للبداية وآخر للنهاية",
-    "فالعمليتان ثابتتان"
-   ],
-   "narration": "الطابور الأمري يُنفَّذ بمصفوفة دائرية ومؤشّرين: واحد للبداية وآخر للنهاية. فتصير الإضافة والحذف عمليتين ثابتتين، بلا نقل عناصر، وهذا هو سبب شيوع هذا التمثيل.",
-   "duration": 15.0,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "learn-ocaml-queues-index-p03",
-   "kicker": "دائم",
-   "kicker_en": "Persistent",
-   "title": "قائمتان بلا نسخ",
-   "title_en": "Two lists, no copying",
-   "items": [
-    "قائمة للداخل وأخرى للخارج",
-    "والقلب عند الحاجة",
-    "فالنسخة رخيصة"
-   ],
-   "narration": "الطابور الدائم يُبنى من قائمتين: واحدة يستقبل فيها العناصر وأخرى يخرج منها، وعند فراغ الثانية تُقلب الأولى. والنسخة تصير رخيصة لأنّ النسخ يشترك في القوائم لا في عناصرها.",
-   "duration": 17.5,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/learn-ocaml/queues--index.md",
+    "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "learn-ocaml-queues-index-p04",
-   "kicker": "أولوية",
-   "kicker_en": "Priority",
-   "title": "الخروج بالأهمّ لا بالأول",
-   "title_en": "By importance",
-   "items": [
-    "كل عنصر له أولوية",
-    "والخروج للأعلى أولوية",
-    "والكومة تمثيله المعتاد"
-   ],
-   "narration": "طابور الأولوية يخرج العنصر الأعلى أولوية لا الأقدم وصولًا. والكومة تمثيله المعتاد: شجرة جزئية الترتيب تعطي أعلى أولوية في الجذر، وتُبقي الإضافة والحذف في زمن لوغاريتمي.",
-   "duration": 16.2,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "section",
-   "id": "learn-ocaml-queues-index-p05",
-   "kicker": "أولوية دائم",
-   "kicker_en": "Persistent priority",
-   "title": "كومة تُنسخ بلا نسخ",
-   "title_en": "A heap that copies cheaply",
-   "items": [
-    "النسخة تشترك في معظم الشجرة",
-    "والتعديل يبني مسارًا جديدًا",
-    "فالثبات بلا كلفة كبيرة"
-   ],
-   "narration": "طابور الأولوية الدائم يُبنى على كومة تُعدّل بلا تغيير الأصل: التعديل يبني مسارًا جديدًا من الجذر إلى موضع التغيير، ويشترك الباقي. وبهذا يُحفظ الثبات بكلفة لوغاريتمية لا بنسخ الشجرة كلها.",
-   "duration": 18.8,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "section",
-   "id": "learn-ocaml-queues-index-p06",
-   "kicker": "المقارنة",
-   "kicker_en": "Comparison",
-   "title": "أمرية أسرع ودائمة أنفع",
-   "title_en": "Fast or reusable",
-   "items": [
-    "الأمرية أقلّ كلفة في المعدّل",
-    "والدائمة تصلح للتشارك",
-    "والاختيار بحسب الاستعمال"
-   ],
-   "narration": "الطابور الأمري أقلّ كلفة في المعدّل لأنّه لا يبني شيئًا جديدًا، والدائم أنفع حين تحتاج نسخًا كثيرة تتشارك الحالة. والاختيار بينهما بحسب الاستعمال لا بحسب التفضيل.",
-   "duration": 16.2,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "learn-ocaml-queues-index-p07",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "الرسوم البيانية",
-   "title_en": "Graphs",
-   "byline": "الفصل التالي · الرسوم البيانية",
-   "url": "/book/learn-ocaml/graphs/index/",
-   "note": "تعلّم البرمجة بلغة OCaml — Sylvain Conchon and Jean-Christophe Filliâtre (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-SA 4.0",
-   "narration": "في الفصل القادم ننتقل إلى الرسوم البيانية: ثلاث تمثيلات للتجاور ومقارنة أدائها.",
-   "reveal_at": "auto",
-   "duration": 14
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "learn-ocaml-queues-index-p01",
+      "kicker": "الطابور",
+      "kicker_en": "The queue",
+      "title": "يدخل من هنا ويخرج من هناك",
+      "title_en": "In one end, out the other",
+      "items": [
+        "إضافة في النهاية",
+        "وحذف من البداية",
+        "والترتيب محفوظ"
+      ],
+      "narration": "الطابور بنية يدخل العنصر في نهايته ويخرج من بدايته، فيُحفظ ترتيب الوصول. وهذا هو الفرق بينه وبين المكدّس الذي يدخل ويخرج من الطرف نفسه.",
+      "duration": 15.0,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "learn-ocaml-queues-index-p02",
+      "kicker": "أمري",
+      "kicker_en": "Imperative",
+      "title": "مصفوفة ومؤشّران",
+      "title_en": "An array, two indices",
+      "items": [
+        "مصفوفة دائرية",
+        "ومؤشّر للبداية وآخر للنهاية",
+        "فالعمليتان ثابتتان"
+      ],
+      "narration": "الطابور الأمري يُنفَّذ بمصفوفة دائرية ومؤشّرين: واحد للبداية وآخر للنهاية. فتصير الإضافة والحذف عمليتين ثابتتين، بلا نقل عناصر، وهذا هو سبب شيوع هذا التمثيل.",
+      "duration": 15.0,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "learn-ocaml-queues-index-p03",
+      "kicker": "دائم",
+      "kicker_en": "Persistent",
+      "title": "قائمتان بلا نسخ",
+      "title_en": "Two lists, no copying",
+      "items": [
+        "قائمة للداخل وأخرى للخارج",
+        "والقلب عند الحاجة",
+        "فالنسخة رخيصة"
+      ],
+      "narration": "الطابور الدائم يُبنى من قائمتين: واحدة يستقبل فيها العناصر وأخرى يخرج منها، وعند فراغ الثانية تُقلب الأولى. والنسخة تصير رخيصة لأنّ النسخ يشترك في القوائم لا في عناصرها.",
+      "duration": 17.5,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "learn-ocaml-queues-index-p04",
+      "kicker": "أولوية",
+      "kicker_en": "Priority",
+      "title": "الخروج بالأهمّ لا بالأول",
+      "title_en": "By importance",
+      "items": [
+        "كل عنصر له أولوية",
+        "والخروج للأعلى أولوية",
+        "والكومة تمثيله المعتاد"
+      ],
+      "narration": "طابور الأولوية يخرج العنصر الأعلى أولوية لا الأقدم وصولًا. والكومة تمثيله المعتاد: شجرة جزئية الترتيب تعطي أعلى أولوية في الجذر، وتُبقي الإضافة والحذف في زمن لوغاريتمي.",
+      "duration": 16.2,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "learn-ocaml-queues-index-p05",
+      "kicker": "أولوية دائم",
+      "kicker_en": "Persistent priority",
+      "title": "كومة تُنسخ بلا نسخ",
+      "title_en": "A heap that copies cheaply",
+      "items": [
+        "النسخة تشترك في معظم الشجرة",
+        "والتعديل يبني مسارًا جديدًا",
+        "فالثبات بلا كلفة كبيرة"
+      ],
+      "narration": "طابور الأولوية الدائم يُبنى على كومة تُعدّل بلا تغيير الأصل: التعديل يبني مسارًا جديدًا من الجذر إلى موضع التغيير، ويشترك الباقي. وبهذا يُحفظ الثبات بكلفة لوغاريتمية لا بنسخ الشجرة كلها.",
+      "duration": 18.8,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "learn-ocaml-queues-index-p06",
+      "kicker": "المقارنة",
+      "kicker_en": "Comparison",
+      "title": "أمرية أسرع ودائمة أنفع",
+      "title_en": "Fast or reusable",
+      "items": [
+        "الأمرية أقلّ كلفة في المعدّل",
+        "والدائمة تصلح للتشارك",
+        "والاختيار بحسب الاستعمال"
+      ],
+      "narration": "الطابور الأمري أقلّ كلفة في المعدّل لأنّه لا يبني شيئًا جديدًا، والدائم أنفع حين تحتاج نسخًا كثيرة تتشارك الحالة. والاختيار بينهما بحسب الاستعمال لا بحسب التفضيل.",
+      "duration": 16.2,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "learn-ocaml-queues-index-p07",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الرسوم البيانية",
+      "title_en": "Graphs",
+      "byline": "الفصل التالي · الرسوم البيانية",
+      "url": "/book/learn-ocaml/graphs/index/",
+      "note": "تعلّم البرمجة بلغة OCaml — Sylvain Conchon and Jean-Christophe Filliâtre · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 4.0)",
+      "narration": "في الفصل القادم ننتقل إلى الرسوم البيانية: ثلاث تمثيلات للتجاور ومقارنة أدائها.",
+      "reveal_at": "auto",
+      "duration": 14
+    }
+  ]
 }

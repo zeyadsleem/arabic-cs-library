@@ -1,118 +1,118 @@
 {
- "id": "mathematics-for-cs/10-1-vertex-degrees",
- "book": "mathematics-for-cs",
- "title": "Vertex Degrees (درجات الرؤوس)",
- "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
- "head_right": "Chapter 10 · Directed Graphs (الفصل العاشر: الرسوم البيانية الموجّهة)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 4.186
- },
- "scenes": [
-  {
-   "template": "section",
-   "id": "mcs-10-1-vertex-degrees-p01",
-   "kicker": "تعريفان في رقم واحد",
-   "kicker_en": "Two numbers per vertex",
-   "title": "درجة الدخول ودرجة الخروج",
-   "title_en": "In-degree and out-degree",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "عدد الأسهم الداخلة إلى الرأس",
-    "عدد الأسهم الخارجة منه",
-    "لكل رأس رقمان لا رقم واحد"
-   ],
-   "reveal_at": "auto",
-   "duration": 23.944,
-   "narration": "نبدأ من أبسط قياس في الرسم البياني الموجّه: لكل رأس رقمان. درجة الدخول عدد الأسهم التي تنتهي عنده، ودرجة الخروج عدد الأسهم التي تبدأ منه. ورأس واحد قد يكون دخوله كبيرًا وخروجه صفرًا، كطرف خرج في شبكة."
+  "id": "mathematics-for-cs/10-1-vertex-degrees",
+  "book": "mathematics-for-cs",
+  "title": "Vertex Degrees (درجات الرؤوس)",
+  "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+  "head_right": "Chapter 10 · Directed Graphs (الفصل العاشر: الرسوم البيانية الموجّهة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "mcs-10-1-vertex-degrees-p02",
-   "kicker": "لمّة بلا حساب",
-   "kicker_en": "The lemma that costs nothing",
-   "title": "المجموعان متساويان",
-   "title_en": "Both sums are the edge count",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "مجموع درجات الدخول يساوي عدد الحواف",
-    "ومجموع درجات الخروج العدد نفسه",
-    "كل سهم يُحسب عند ذيله وعند رأسه"
-   ],
-   "reveal_at": "auto",
-   "duration": 21.563,
-   "narration": "من التعريف تتبع لمّة قصيرة: مجموع درجات الدخول على كل الرؤوس يساوي مجموع درجات الخروج، وكلاهما يساوي عدد الحواف. والسبب أن كل سهم يخرج من رأس واحد ويدخل إلى رأس واحد، فلا يضيع ولا يتكرّر."
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 4.186
   },
-  {
-   "template": "section",
-   "id": "mcs-10-1-vertex-degrees-p03",
-   "kicker": "علاقة القسمة",
-   "kicker_en": "The divisibility graph",
-   "title": "مثال من الأعداد",
-   "title_en": "Multiples and divisors",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "من كل عدد سهم إلى مضاعفاته",
-    "ومن ثمّ سهم إلى نفسه",
-    "فالخروج عدد المضاعفات والدخول عدد القواسم"
-   ],
-   "reveal_at": "auto",
-   "duration": 21.888,
-   "narration": "خذ الأعداد من واحد إلى اثني عشر، وضع سهمًا من كل عدد إلى كل مضاعف له في المجموعة. درجة خروج العدد صارت عدد مضاعفاته، ودرجة دخوله عدد قواسمه، ولكل عدد سهم إلى نفسه، فهي حلقة ذاتية."
+  "scenes": [
+    {
+      "template": "section",
+      "id": "mcs-10-1-vertex-degrees-p01",
+      "kicker": "تعريفان في رقم واحد",
+      "kicker_en": "Two numbers per vertex",
+      "title": "درجة الدخول ودرجة الخروج",
+      "title_en": "In-degree and out-degree",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "عدد الأسهم الداخلة إلى الرأس",
+        "عدد الأسهم الخارجة منه",
+        "لكل رأس رقمان لا رقم واحد"
+      ],
+      "reveal_at": "auto",
+      "duration": 23.944,
+      "narration": "نبدأ من أبسط قياس في الرسم البياني الموجّه: لكل رأس رقمان. درجة الدخول عدد الأسهم التي تنتهي عنده، ودرجة الخروج عدد الأسهم التي تبدأ منه. ورأس واحد قد يكون دخوله كبيرًا وخروجه صفرًا، كطرف خرج في شبكة."
+    },
+    {
+      "template": "section",
+      "id": "mcs-10-1-vertex-degrees-p02",
+      "kicker": "لمّة بلا حساب",
+      "kicker_en": "The lemma that costs nothing",
+      "title": "المجموعان متساويان",
+      "title_en": "Both sums are the edge count",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "مجموع درجات الدخول يساوي عدد الحواف",
+        "ومجموع درجات الخروج العدد نفسه",
+        "كل سهم يُحسب عند ذيله وعند رأسه"
+      ],
+      "reveal_at": "auto",
+      "duration": 21.563,
+      "narration": "من التعريف تتبع لمّة قصيرة: مجموع درجات الدخول على كل الرؤوس يساوي مجموع درجات الخروج، وكلاهما يساوي عدد الحواف. والسبب أن كل سهم يخرج من رأس واحد ويدخل إلى رأس واحد، فلا يضيع ولا يتكرّر."
+    },
+    {
+      "template": "section",
+      "id": "mcs-10-1-vertex-degrees-p03",
+      "kicker": "علاقة القسمة",
+      "kicker_en": "The divisibility graph",
+      "title": "مثال من الأعداد",
+      "title_en": "Multiples and divisors",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "من كل عدد سهم إلى مضاعفاته",
+        "ومن ثمّ سهم إلى نفسه",
+        "فالخروج عدد المضاعفات والدخول عدد القواسم"
+      ],
+      "reveal_at": "auto",
+      "duration": 21.888,
+      "narration": "خذ الأعداد من واحد إلى اثني عشر، وضع سهمًا من كل عدد إلى كل مضاعف له في المجموعة. درجة خروج العدد صارت عدد مضاعفاته، ودرجة دخوله عدد قواسمه، ولكل عدد سهم إلى نفسه، فهي حلقة ذاتية."
+    },
+    {
+      "template": "takeaway",
+      "id": "mcs-10-1-vertex-degrees-p04",
+      "eyebrow": "خلاصة القسم",
+      "eyebrow_en": "What stays with you",
+      "title": "دخول وخروج، والعدّ واحد",
+      "title_en": "Two degrees, one edge count",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "الدخول والخروج وجهان لسهم واحد",
+        "ومجموعهما على الرؤوس عدد الحواف",
+        "والحلقة الذاتية تزيد الاثنين معًا"
+      ],
+      "reveal_at": "auto",
+      "duration": 20.812,
+      "narration": "الخلاصة: لكل رأس في رسم موجّه درجتا دخول وخروج، ومجموع كل منهما على الرؤوس يساوي عدد الحواف. والحلقة الذاتية تُحسب مرّة في الدرجتين معًا. ومن رأى ذلك قرأ أي شبكة بأرقامها لا برسمها."
+    },
+    {
+      "template": "closing",
+      "id": "mcs-10-1-vertex-degrees-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المشي والمسارات",
+      "title_en": "Walks and Paths",
+      "title_px": 78,
+      "byline": "القسم ١٠٫٢ · المشي والمسارات",
+      "url": "/book/mathematics-for-cs/ch10-directed-graphs/sec-walks-and-paths/",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 3.0)",
+      "narration": "في الصفحة التالية المشي والمسارات.",
+      "reveal_at": "auto",
+      "duration": 6.483
+    }
+  ],
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch10-directed-graphs--sec-vertex-degrees.md",
+    "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
   },
-  {
-   "template": "takeaway",
-   "id": "mcs-10-1-vertex-degrees-p04",
-   "eyebrow": "خلاصة القسم",
-   "eyebrow_en": "What stays with you",
-   "title": "دخول وخروج، والعدّ واحد",
-   "title_en": "Two degrees, one edge count",
-   "title_px": 92,
-   "item_px": 38,
-   "item_pad": 20,
-   "items": [
-    "الدخول والخروج وجهان لسهم واحد",
-    "ومجموعهما على الرؤوس عدد الحواف",
-    "والحلقة الذاتية تزيد الاثنين معًا"
-   ],
-   "reveal_at": "auto",
-   "duration": 20.812,
-   "narration": "الخلاصة: لكل رأس في رسم موجّه درجتا دخول وخروج، ومجموع كل منهما على الرؤوس يساوي عدد الحواف. والحلقة الذاتية تُحسب مرّة في الدرجتين معًا. ومن رأى ذلك قرأ أي شبكة بأرقامها لا برسمها."
-  },
-  {
-   "template": "closing",
-   "id": "mcs-10-1-vertex-degrees-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "المشي والمسارات",
-   "title_en": "Walks and Paths",
-   "title_px": 78,
-   "byline": "القسم ١٠٫٢ · المشي والمسارات",
-   "url": "/book/mathematics-for-cs/ch10-directed-graphs/sec-walks-and-paths/",
-   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
-   "narration": "في الصفحة التالية المشي والمسارات.",
-   "reveal_at": "auto",
-   "duration": 6.483
-  }
- ],
- "provenance": {
-  "page": "content/mathematics-for-cs/ch10-directed-graphs--sec-vertex-degrees.md",
-  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

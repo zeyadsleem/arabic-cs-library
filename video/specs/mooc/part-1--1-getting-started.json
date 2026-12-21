@@ -1,211 +1,211 @@
 {
- "id": "mooc/part-1--1-getting-started",
- "book": "mooc",
- "title": "Getting Started (البدء)",
- "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
- "head_right": "Part 1 · Getting Started (الجزء 1 · البدء)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 3.7
- },
- "scenes": [
-  {
-   "template": "title",
-   "id": "mooc-part-1-1-p01",
-   "eyebrow": "أول برنامج بايثون",
-   "eyebrow_en": "Your first Python program",
-   "title": "البدء",
-   "title_en": "Getting Started",
-   "title_px": 96,
-   "byline": "الجزء 1 · القسم الأول · برمجة بايثون 2026",
-   "lede": "أمر يطبع سطرًا، وأوامر متعددة تُنفَّذ بالترتيب، وحساب يُطبع ناتجه، وتعليق يشرح ولا ينفّذ.",
-   "stats": [
+  "id": "mooc/part-1--1-getting-started",
+  "book": "mooc",
+  "title": "Getting Started (البدء)",
+  "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+  "head_right": "Part 1 · Getting Started (الجزء 1 · البدء)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.7
+  },
+  "scenes": [
     {
-     "value": "1",
-     "label": "أمر print يبدأ به كل شيء"
+      "template": "title",
+      "id": "mooc-part-1-1-p01",
+      "eyebrow": "أول برنامج بايثون",
+      "eyebrow_en": "Your first Python program",
+      "title": "البدء",
+      "title_en": "Getting Started",
+      "title_px": 96,
+      "byline": "الجزء 1 · القسم الأول · برمجة بايثون 2026",
+      "lede": "أمر يطبع سطرًا، وأوامر متعددة تُنفَّذ بالترتيب، وحساب يُطبع ناتجه، وتعليق يشرح ولا ينفّذ.",
+      "stats": [
+        {
+          "value": "1",
+          "label": "أمر print يبدأ به كل شيء"
+        },
+        {
+          "value": "3",
+          "label": "أسطر تُطبع بالترتيب"
+        },
+        {
+          "value": "365×24",
+          "label": "حساب في سطر واحد"
+        }
+      ],
+      "narration": "هذه أول خطوة في البرمجة: أمر واحد يطبع سطرًا على الشاشة. ثم نكتب عدة أوامر تُنفَّذ بالترتيب، ونجري حسابًا يُطبع ناتجه، ونضيف تعليقًا يشرح الشيفرة ولا ينفّذه الحاسوب.",
+      "reveal_at": "auto",
+      "duration": 18.44
     },
     {
-     "value": "3",
-     "label": "أسطر تُطبع بالترتيب"
+      "template": "section",
+      "id": "mooc-part-1-1-p02",
+      "kicker": "الجزء 1 · القسم الأول",
+      "kicker_en": "Part 1 · Section 1",
+      "title": "أمر واحد",
+      "title_en": "One command",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "البرنامج أوامر ينفّذها الحاسوب واحدًا بعد الآخر",
+        "print تطبع نصًا على الشاشة"
+      ],
+      "code": "print(\"Hi there!\")",
+      "code_caption": "قوسان، والنص بين علامتي تنصيص",
+      "narration": "برامج الحاسوب أوامر، ينفّذها الحاسوب واحدًا بعد الآخر. وأول أمر نتعلّمه هو print، وهو يطبع نصًا على الشاشة. نكتب print، ثم قوسين، ثم النص بين علامتي تنصيص، فيظهر السطر عند التشغيل.",
+      "reveal_at": "auto",
+      "duration": 20.96
     },
     {
-     "value": "365×24",
-     "label": "حساب في سطر واحد"
+      "template": "section",
+      "id": "mooc-part-1-1-p03",
+      "kicker": "الجزء 1 · القسم الأول",
+      "kicker_en": "Part 1 · Section 1",
+      "title": "لماذا التنصيص",
+      "title_en": "Why the quotes",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "بلا تنصيص يقرأ بايثون النص كأنه شيفرة",
+        "فيرفع خطأ في الصياغة بدل أن يطبع"
+      ],
+      "code": "print(Hi there!)",
+      "code_caption": "SyntaxError: invalid syntax",
+      "narration": "علامات التنصيص ليست زينة: هي ما يجعل النص سلسلة. فإن كتبت print بلا تنصيص، حسب بايثون أن ما بعدها شيفرة، فلم يجد معنى، ورفع خطأ في الصياغة. النص كله داخل التنصيص، وإلا لم يعمل البرنامج.",
+      "reveal_at": "auto",
+      "duration": 20.92
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-1-1-p04",
+      "kicker": "الجزء 1 · القسم الأول",
+      "kicker_en": "Part 1 · Section 1",
+      "title": "أوامر متعددة",
+      "title_en": "Several commands",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "تُنفَّذ بالترتيب من الأول إلى الأخير",
+        "وكل print يبدأ سطرًا جديدًا"
+      ],
+      "code": "print(\"Welcome to Introduction to Programming!\")\nprint(\"First we will practice using the print command.\")\nprint(\"This program prints three lines of text on the screen.\")",
+      "code_caption": "ثلاثة أوامر، ثلاثة أسطر",
+      "narration": "الأوامر المكتوبة تباعًا تُنفَّذ بالترتيب، من الأول إلى الأخير، وكل print يبدأ سطرًا جديدًا. ثلاثة أوامر، ثلاثة أسطر، بالترتيب نفسه الذي كتبتها به.",
+      "reveal_at": "auto",
+      "duration": 16.92
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-1-1-p05",
+      "kicker": "الجزء 1 · القسم الأول",
+      "kicker_en": "Part 1 · Section 1",
+      "title": "الحساب داخل print",
+      "title_en": "Arithmetic inside print",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "يُطبع الناتج لا العملية",
+        "والضرب قبل الجمع كما في الرياضيات"
+      ],
+      "code": "print(2 + 5)\nprint(3 * 3)\nprint(2 + 2 * 10)",
+      "code_caption": "يطبع 7 و 9 و 22",
+      "narration": "ويمكن وضع حساب داخل print، فيُطبع الناتج لا العملية. والضرب قبل الجمع كما في الرياضيات، فالسطر الثالث يطبع اثنين وعشرين، لا أربعين.",
+      "reveal_at": "auto",
+      "duration": 15.0
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-1-1-p06",
+      "kicker": "الجزء 1 · القسم الأول",
+      "kicker_en": "Part 1 · Section 1",
+      "title": "الفرق الذي تصنعه التنصيص",
+      "title_en": "What the quotes change",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "بلا تنصيص: الناتج 22",
+        "ومع التنصيص: السلسلة كما كُتبت"
+      ],
+      "code": "print(2 + 2 * 10)\nprint(\"2 + 2 * 10\")",
+      "code_caption": "سطران ينتجان نتيجتين مختلفتين",
+      "narration": "لاحظ الفرق: بلا تنصيص يحسب بايثون العملية ويطبع ناتجها. ومع التنصيص يطبع العملية نفسها كما كتبتها. السلاسل النصية تُطبع كما هي، دون أن يقرأ بايثون معناها.",
+      "reveal_at": "auto",
+      "duration": 17.84
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-1-1-p07",
+      "kicker": "الجزء 1 · القسم الأول",
+      "kicker_en": "Part 1 · Section 1",
+      "title": "التعليقات",
+      "title_en": "Comments",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "كل ما بعد # يتجاهله بايثون",
+        "التعليق لمن يقرأ الشيفرة، لا للمستخدم"
+      ],
+      "code": "print(\"Hours in a year:\")\n# there are 365 days in a year and 24 hours in each day\nprint(365*24)",
+      "code_caption": "يطبع 8760 بلا ظهور التعليق",
+      "narration": "وأي سطر يبدأ بعلامة # هو تعليق، يتجاهله بايثون تمامًا. نكتب فيه ما يشرح الشيفرة لمن يقرأها، ولن يراه المستخدم عند التشغيل. وهنا يشرح التعليق من أين جاء الرقم 8760.",
+      "reveal_at": "auto",
+      "duration": 20.48
+    },
+    {
+      "template": "takeaway",
+      "id": "mooc-part-1-1-p08",
+      "eyebrow": "ما يبقى معك",
+      "eyebrow_en": "What stays with you",
+      "title": "أربع خطوات في البداية",
+      "title_en": "Four first steps",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 16,
+      "items": [
+        "print تطبع نصًا محاطًا بتنصيص",
+        "الأوامر تُنفَّذ بالترتيب من الأعلى إلى الأسفل",
+        "الحساب داخل print يُطبع ناتجه لا صورته",
+        "و # تبدأ تعليقًا لا ينفّذه الحاسوب"
+      ],
+      "narration": "أربع خطوات في هذه البداية: print تطبع نصًا بين تنصيص، والأوامر تُنفَّذ بالترتيب، والحساب داخل print يُطبع ناتجه، وعلامة # تبدأ تعليقًا لا ينفَّذ.",
+      "reveal_at": "auto",
+      "duration": 17.64
+    },
+    {
+      "template": "closing",
+      "id": "mooc-part-1-1-p09",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "معلومات من المستخدم",
+      "title_en": "Information from the user",
+      "title_px": 84,
+      "byline": "الجزء 1 · القسم الثاني · المعلومات من المستخدم",
+      "url": "/book/mooc/part-1/2-information-from-the-user/",
+      "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
+      "narration": "الآن يطبع برنامجك ما تكتبه أنت. في القسم التالي نجعله يطلب من المستخدم أن يكتب، ويقرأ ما كتبه.",
+      "reveal_at": "auto",
+      "duration": 11.12
     }
-   ],
-   "narration": "هذه أول خطوة في البرمجة: أمر واحد يطبع سطرًا على الشاشة. ثم نكتب عدة أوامر تُنفَّذ بالترتيب، ونجري حسابًا يُطبع ناتجه، ونضيف تعليقًا يشرح الشيفرة ولا ينفّذه الحاسوب.",
-   "reveal_at": "auto",
-   "duration": 18.44
+  ],
+  "provenance": {
+    "page": "content/mooc/part-1--1-getting-started.md",
+    "page_commit": "a35d18d166428b2c4b405ef6b14dfe841106d076",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "mooc-part-1-1-p02",
-   "kicker": "الجزء 1 · القسم الأول",
-   "kicker_en": "Part 1 · Section 1",
-   "title": "أمر واحد",
-   "title_en": "One command",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "البرنامج أوامر ينفّذها الحاسوب واحدًا بعد الآخر",
-    "print تطبع نصًا على الشاشة"
-   ],
-   "code": "print(\"Hi there!\")",
-   "code_caption": "قوسان، والنص بين علامتي تنصيص",
-   "narration": "برامج الحاسوب أوامر، ينفّذها الحاسوب واحدًا بعد الآخر. وأول أمر نتعلّمه هو print، وهو يطبع نصًا على الشاشة. نكتب print، ثم قوسين، ثم النص بين علامتي تنصيص، فيظهر السطر عند التشغيل.",
-   "reveal_at": "auto",
-   "duration": 20.96
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-1-1-p03",
-   "kicker": "الجزء 1 · القسم الأول",
-   "kicker_en": "Part 1 · Section 1",
-   "title": "لماذا التنصيص",
-   "title_en": "Why the quotes",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "بلا تنصيص يقرأ بايثون النص كأنه شيفرة",
-    "فيرفع خطأ في الصياغة بدل أن يطبع"
-   ],
-   "code": "print(Hi there!)",
-   "code_caption": "SyntaxError: invalid syntax",
-   "narration": "علامات التنصيص ليست زينة: هي ما يجعل النص سلسلة. فإن كتبت print بلا تنصيص، حسب بايثون أن ما بعدها شيفرة، فلم يجد معنى، ورفع خطأ في الصياغة. النص كله داخل التنصيص، وإلا لم يعمل البرنامج.",
-   "reveal_at": "auto",
-   "duration": 20.92
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-1-1-p04",
-   "kicker": "الجزء 1 · القسم الأول",
-   "kicker_en": "Part 1 · Section 1",
-   "title": "أوامر متعددة",
-   "title_en": "Several commands",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "تُنفَّذ بالترتيب من الأول إلى الأخير",
-    "وكل print يبدأ سطرًا جديدًا"
-   ],
-   "code": "print(\"Welcome to Introduction to Programming!\")\nprint(\"First we will practice using the print command.\")\nprint(\"This program prints three lines of text on the screen.\")",
-   "code_caption": "ثلاثة أوامر، ثلاثة أسطر",
-   "narration": "الأوامر المكتوبة تباعًا تُنفَّذ بالترتيب، من الأول إلى الأخير، وكل print يبدأ سطرًا جديدًا. ثلاثة أوامر، ثلاثة أسطر، بالترتيب نفسه الذي كتبتها به.",
-   "reveal_at": "auto",
-   "duration": 16.92
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-1-1-p05",
-   "kicker": "الجزء 1 · القسم الأول",
-   "kicker_en": "Part 1 · Section 1",
-   "title": "الحساب داخل print",
-   "title_en": "Arithmetic inside print",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "يُطبع الناتج لا العملية",
-    "والضرب قبل الجمع كما في الرياضيات"
-   ],
-   "code": "print(2 + 5)\nprint(3 * 3)\nprint(2 + 2 * 10)",
-   "code_caption": "يطبع 7 و 9 و 22",
-   "narration": "ويمكن وضع حساب داخل print، فيُطبع الناتج لا العملية. والضرب قبل الجمع كما في الرياضيات، فالسطر الثالث يطبع اثنين وعشرين، لا أربعين.",
-   "reveal_at": "auto",
-   "duration": 15.0
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-1-1-p06",
-   "kicker": "الجزء 1 · القسم الأول",
-   "kicker_en": "Part 1 · Section 1",
-   "title": "الفرق الذي تصنعه التنصيص",
-   "title_en": "What the quotes change",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "بلا تنصيص: الناتج 22",
-    "ومع التنصيص: السلسلة كما كُتبت"
-   ],
-   "code": "print(2 + 2 * 10)\nprint(\"2 + 2 * 10\")",
-   "code_caption": "سطران ينتجان نتيجتين مختلفتين",
-   "narration": "لاحظ الفرق: بلا تنصيص يحسب بايثون العملية ويطبع ناتجها. ومع التنصيص يطبع العملية نفسها كما كتبتها. السلاسل النصية تُطبع كما هي، دون أن يقرأ بايثون معناها.",
-   "reveal_at": "auto",
-   "duration": 17.84
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-1-1-p07",
-   "kicker": "الجزء 1 · القسم الأول",
-   "kicker_en": "Part 1 · Section 1",
-   "title": "التعليقات",
-   "title_en": "Comments",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "كل ما بعد # يتجاهله بايثون",
-    "التعليق لمن يقرأ الشيفرة، لا للمستخدم"
-   ],
-   "code": "print(\"Hours in a year:\")\n# there are 365 days in a year and 24 hours in each day\nprint(365*24)",
-   "code_caption": "يطبع 8760 بلا ظهور التعليق",
-   "narration": "وأي سطر يبدأ بعلامة # هو تعليق، يتجاهله بايثون تمامًا. نكتب فيه ما يشرح الشيفرة لمن يقرأها، ولن يراه المستخدم عند التشغيل. وهنا يشرح التعليق من أين جاء الرقم 8760.",
-   "reveal_at": "auto",
-   "duration": 20.48
-  },
-  {
-   "template": "takeaway",
-   "id": "mooc-part-1-1-p08",
-   "eyebrow": "ما يبقى معك",
-   "eyebrow_en": "What stays with you",
-   "title": "أربع خطوات في البداية",
-   "title_en": "Four first steps",
-   "title_px": 76,
-   "item_px": 34,
-   "item_pad": 16,
-   "items": [
-    "print تطبع نصًا محاطًا بتنصيص",
-    "الأوامر تُنفَّذ بالترتيب من الأعلى إلى الأسفل",
-    "الحساب داخل print يُطبع ناتجه لا صورته",
-    "و # تبدأ تعليقًا لا ينفّذه الحاسوب"
-   ],
-   "narration": "أربع خطوات في هذه البداية: print تطبع نصًا بين تنصيص، والأوامر تُنفَّذ بالترتيب، والحساب داخل print يُطبع ناتجه، وعلامة # تبدأ تعليقًا لا ينفَّذ.",
-   "reveal_at": "auto",
-   "duration": 17.64
-  },
-  {
-   "template": "closing",
-   "id": "mooc-part-1-1-p09",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "معلومات من المستخدم",
-   "title_en": "Information from the user",
-   "title_px": 84,
-   "byline": "الجزء 1 · القسم الثاني · المعلومات من المستخدم",
-   "url": "/book/mooc/part-1/2-information-from-the-user/",
-   "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "narration": "الآن يطبع برنامجك ما تكتبه أنت. في القسم التالي نجعله يطلب من المستخدم أن يكتب، ويقرأ ما كتبه.",
-   "reveal_at": "auto",
-   "duration": 11.12
-  }
- ],
- "provenance": {
-  "page": "content/mooc/part-1--1-getting-started.md",
-  "page_commit": "a35d18d166428b2c4b405ef6b14dfe841106d076",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

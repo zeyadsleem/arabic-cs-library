@@ -1,105 +1,105 @@
 {
- "id": "learn-ocaml/zippers",
- "book": "learn-ocaml",
- "title": "Zippers (السحّابات)",
- "head_left": "Learn Programming with OCaml (تعلّم البرمجة بلغة OCaml)",
- "head_right": "Learn Programming with OCaml · 9 (الفصل التاسع)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/learn-ocaml/zippers--index.md",
-  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "learn-ocaml-zippers-index-p01",
-   "kicker": "المشكلة",
-   "kicker_en": "The problem",
-   "title": "موضع داخل بنية دائمة",
-   "title_en": "A place in a persistent structure",
-   "items": [
-    "البنية الدائمة لا تُعدَّل",
-    "فكيف نتذكّر موضعًا",
-    "ونتحرّك منه ونعود"
-   ],
-   "narration": "البنية الدائمة لا تُعدَّل في مكانها، فكيف نتذكّر موضعًا داخلها ونتحرّك منه ونعود؟ السحّاب جواب هذا السؤال: بنية تحمل الموضع مع ما تبقّى من الشجرة.",
-   "duration": 15.6,
-   "reveal_at": "auto"
+  "id": "learn-ocaml/zippers",
+  "book": "learn-ocaml",
+  "title": "Zippers (السحّابات)",
+  "head_left": "Learn Programming with OCaml (تعلّم البرمجة بلغة OCaml)",
+  "head_right": "Learn Programming with OCaml · 9 (الفصل التاسع)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
   },
-  {
-   "template": "section",
-   "id": "learn-ocaml-zippers-index-p02",
-   "kicker": "على القوائم",
-   "kicker_en": "On lists",
-   "title": "قبل وبعد",
-   "title_en": "Before and after",
-   "items": [
-    "الموضع بين قائمتين",
-    "الأولى معكوسة",
-    "فالتحرّك خطوة واحدة"
-   ],
-   "narration": "على القائمة السحّاب زوج من قوائم: ما قبل الموضع معكوسًا وما بعده. والتحرّك خطوة واحدة ينقل عنصرًا من واحدة إلى الأخرى، فتصير الحركة ثابتة الكلفة.",
-   "duration": 15.6,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "learn-ocaml-zippers-index-p03",
-   "kicker": "على الأشجار",
-   "kicker_en": "On trees",
-   "title": "مسار محفوظ",
-   "title_en": "A kept path",
-   "items": [
-    "الشجرة الحالية",
-    "ومعها المسار من الجذر",
-    "فالنزول والصعود متاحان"
-   ],
-   "narration": "على الشجرة يحمل السحّاب الشجرة الحالية ومعها المسار من الجذر، فيستطيع النزول إلى ابن والصعود إلى الأب. والبنية تبقى دائمة: الصعود لا يعدّل شيئًا، بل يعيد بناء الشجرة من المسار.",
-   "duration": 18.8,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/learn-ocaml/zippers--index.md",
+    "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "learn-ocaml-zippers-index-p04",
-   "kicker": "المؤشّرات",
-   "kicker_en": "Cursors",
-   "title": "تحرّك بواجهة واحدة",
-   "title_en": "One interface",
-   "items": [
-    "واجهة موحّدة للحركة",
-    "تخفي اختلاف البنية",
-    "فالكود يُكتب مرّة"
-   ],
-   "narration": "المؤشّرات تعطي واجهة موحّدة للحركة على بنى مختلفة، فتخفي اختلاف التمثيل عن الكود الذي يستعملها. وبهذا يُكتب التحرير مرّة واحدة ويعمل على قائمة أو شجرة بلا فرعين في الشيفرة.",
-   "duration": 18.1,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "learn-ocaml-zippers-index-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "الحسابيات",
-   "title_en": "Arithmetic",
-   "byline": "الفصل التالي · الحسابيات",
-   "url": "/book/learn-ocaml/arithmetic/index/",
-   "note": "تعلّم البرمجة بلغة OCaml — Sylvain Conchon and Jean-Christophe Filliâtre (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-SA 4.0",
-   "narration": "في الفصل القادم ننتقل إلى الحسابيات: الخوارزمية الإقليدية، والرفع إلى الأس بالتربيع، والحساب النمطي، وحساب المصفوفات.",
-   "reveal_at": "auto",
-   "duration": 14
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "learn-ocaml-zippers-index-p01",
+      "kicker": "المشكلة",
+      "kicker_en": "The problem",
+      "title": "موضع داخل بنية دائمة",
+      "title_en": "A place in a persistent structure",
+      "items": [
+        "البنية الدائمة لا تُعدَّل",
+        "فكيف نتذكّر موضعًا",
+        "ونتحرّك منه ونعود"
+      ],
+      "narration": "البنية الدائمة لا تُعدَّل في مكانها، فكيف نتذكّر موضعًا داخلها ونتحرّك منه ونعود؟ السحّاب جواب هذا السؤال: بنية تحمل الموضع مع ما تبقّى من الشجرة.",
+      "duration": 15.6,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "learn-ocaml-zippers-index-p02",
+      "kicker": "على القوائم",
+      "kicker_en": "On lists",
+      "title": "قبل وبعد",
+      "title_en": "Before and after",
+      "items": [
+        "الموضع بين قائمتين",
+        "الأولى معكوسة",
+        "فالتحرّك خطوة واحدة"
+      ],
+      "narration": "على القائمة السحّاب زوج من قوائم: ما قبل الموضع معكوسًا وما بعده. والتحرّك خطوة واحدة ينقل عنصرًا من واحدة إلى الأخرى، فتصير الحركة ثابتة الكلفة.",
+      "duration": 15.6,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "learn-ocaml-zippers-index-p03",
+      "kicker": "على الأشجار",
+      "kicker_en": "On trees",
+      "title": "مسار محفوظ",
+      "title_en": "A kept path",
+      "items": [
+        "الشجرة الحالية",
+        "ومعها المسار من الجذر",
+        "فالنزول والصعود متاحان"
+      ],
+      "narration": "على الشجرة يحمل السحّاب الشجرة الحالية ومعها المسار من الجذر، فيستطيع النزول إلى ابن والصعود إلى الأب. والبنية تبقى دائمة: الصعود لا يعدّل شيئًا، بل يعيد بناء الشجرة من المسار.",
+      "duration": 18.8,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "learn-ocaml-zippers-index-p04",
+      "kicker": "المؤشّرات",
+      "kicker_en": "Cursors",
+      "title": "تحرّك بواجهة واحدة",
+      "title_en": "One interface",
+      "items": [
+        "واجهة موحّدة للحركة",
+        "تخفي اختلاف البنية",
+        "فالكود يُكتب مرّة"
+      ],
+      "narration": "المؤشّرات تعطي واجهة موحّدة للحركة على بنى مختلفة، فتخفي اختلاف التمثيل عن الكود الذي يستعملها. وبهذا يُكتب التحرير مرّة واحدة ويعمل على قائمة أو شجرة بلا فرعين في الشيفرة.",
+      "duration": 18.1,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "learn-ocaml-zippers-index-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الحسابيات",
+      "title_en": "Arithmetic",
+      "byline": "الفصل التالي · الحسابيات",
+      "url": "/book/learn-ocaml/arithmetic/index/",
+      "note": "تعلّم البرمجة بلغة OCaml — Sylvain Conchon and Jean-Christophe Filliâtre · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 4.0)",
+      "narration": "في الفصل القادم ننتقل إلى الحسابيات: الخوارزمية الإقليدية، والرفع إلى الأس بالتربيع، والحساب النمطي، وحساب المصفوفات.",
+      "reveal_at": "auto",
+      "duration": 14
+    }
+  ]
 }

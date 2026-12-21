@@ -1,118 +1,118 @@
 {
- "id": "mathematics-for-cs/22-2-merge-sort",
- "book": "mathematics-for-cs",
- "title": "Merge Sort (الترتيب بالدمج)",
- "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
- "head_right": "Chapter 22 · Recurrences (الفصل الثاني والعشرون: التعاودات)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 2.874
- },
- "scenes": [
-  {
-   "template": "section",
-   "id": "mcs-22-2-merge-sort-p01",
-   "kicker": "كيف يعمل",
-   "kicker_en": "How it works",
-   "title": "رتّب النصفين ثم ادمج",
-   "title_en": "Sort the halves, then merge",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "قائمة من عدد واحد مرتّبة",
-    "وإلا فرتّب النصفين بالتعاود",
-    "ثم ادمج"
-   ],
-   "reveal_at": "auto",
-   "duration": 25.407,
-   "narration": "الترتيب بالدمج يعمل على قائمة: إن كان فيها عدد واحد فهي مرتّبة، فلا تفعل الخوارزمية شيئًا. وإلا فرتّب النصف الأول والنصف الثاني بالتعاود، ثم ادمج القائمتين المرتّبتين في قائمة واحدة. فالخوارزمية تعاودية على نصف الحجم."
+  "id": "mathematics-for-cs/22-2-merge-sort",
+  "book": "mathematics-for-cs",
+  "title": "Merge Sort (الترتيب بالدمج)",
+  "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+  "head_right": "Chapter 22 · Recurrences (الفصل الثاني والعشرون: التعاودات)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "mcs-22-2-merge-sort-p02",
-   "kicker": "الدمج",
-   "kicker_en": "The merge",
-   "title": "الأصغر أولًا",
-   "title_en": "The smaller first",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "قارن أول كل قائمة",
-    "وأخرج الأصغر",
-    "وحين تفرغ واحدة أخرج الأخرى"
-   ],
-   "reveal_at": "auto",
-   "duration": 23.204,
-   "narration": "الدمج هو الجزء الذي يجمع: قارن الحدّ الأول من كل قائمة، وأخرج الأصغر، وكرّر. وحين تفرغ إحدى القائمتين أخرج الأخرى كاملة، فهي مرتّبة أصلًا. فعدد المقارنات في الدمج لا يزيد على حجم القائمة، وهذا هو ثمن الخطوة."
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 2.874
   },
-  {
-   "template": "section",
-   "id": "mcs-22-2-merge-sort-p03",
-   "kicker": "الثمن",
-   "kicker_en": "The cost",
-   "title": "قسمة ودمج",
-   "title_en": "Divide and merge",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "القسمة إلى نصفين",
-    "والدمج خطّي",
-    "فالثمن لوغاريتمي في المجموع"
-   ],
-   "reveal_at": "auto",
-   "duration": 22.774,
-   "narration": "ثمن الخوارزمية يوصف بتعاود: توقّت قائمة من n يساوي ضعف توقّت نصفها زائد خطوة الدمج الخطّية. وحلّ ذلك يعطي أن الثمن يتناسب مع n في لوغاريتم n. فالقسمة إلى نصفين هي التي تخفض الأسّ من تربيعي إلى لوغاريتمي."
+  "scenes": [
+    {
+      "template": "section",
+      "id": "mcs-22-2-merge-sort-p01",
+      "kicker": "كيف يعمل",
+      "kicker_en": "How it works",
+      "title": "رتّب النصفين ثم ادمج",
+      "title_en": "Sort the halves, then merge",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "قائمة من عدد واحد مرتّبة",
+        "وإلا فرتّب النصفين بالتعاود",
+        "ثم ادمج"
+      ],
+      "reveal_at": "auto",
+      "duration": 25.407,
+      "narration": "الترتيب بالدمج يعمل على قائمة: إن كان فيها عدد واحد فهي مرتّبة، فلا تفعل الخوارزمية شيئًا. وإلا فرتّب النصف الأول والنصف الثاني بالتعاود، ثم ادمج القائمتين المرتّبتين في قائمة واحدة. فالخوارزمية تعاودية على نصف الحجم."
+    },
+    {
+      "template": "section",
+      "id": "mcs-22-2-merge-sort-p02",
+      "kicker": "الدمج",
+      "kicker_en": "The merge",
+      "title": "الأصغر أولًا",
+      "title_en": "The smaller first",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "قارن أول كل قائمة",
+        "وأخرج الأصغر",
+        "وحين تفرغ واحدة أخرج الأخرى"
+      ],
+      "reveal_at": "auto",
+      "duration": 23.204,
+      "narration": "الدمج هو الجزء الذي يجمع: قارن الحدّ الأول من كل قائمة، وأخرج الأصغر، وكرّر. وحين تفرغ إحدى القائمتين أخرج الأخرى كاملة، فهي مرتّبة أصلًا. فعدد المقارنات في الدمج لا يزيد على حجم القائمة، وهذا هو ثمن الخطوة."
+    },
+    {
+      "template": "section",
+      "id": "mcs-22-2-merge-sort-p03",
+      "kicker": "الثمن",
+      "kicker_en": "The cost",
+      "title": "قسمة ودمج",
+      "title_en": "Divide and merge",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "القسمة إلى نصفين",
+        "والدمج خطّي",
+        "فالثمن لوغاريتمي في المجموع"
+      ],
+      "reveal_at": "auto",
+      "duration": 22.774,
+      "narration": "ثمن الخوارزمية يوصف بتعاود: توقّت قائمة من n يساوي ضعف توقّت نصفها زائد خطوة الدمج الخطّية. وحلّ ذلك يعطي أن الثمن يتناسب مع n في لوغاريتم n. فالقسمة إلى نصفين هي التي تخفض الأسّ من تربيعي إلى لوغاريتمي."
+    },
+    {
+      "template": "takeaway",
+      "id": "mcs-22-2-merge-sort-p04",
+      "eyebrow": "خلاصة القسم",
+      "eyebrow_en": "What stays with you",
+      "title": "نصفان ثم دمج",
+      "title_en": "Halves, then merge",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "التعاود على النصفين",
+        "والدمج خطّي",
+        "فالثمن n في لوغاريتم n"
+      ],
+      "reveal_at": "auto",
+      "duration": 23.169,
+      "narration": "الخلاصة: الترتيب بالدمج يرتّب النصفين بالتعاود ثم يدمجهما بمقارنة الحدود الأولى. وثمنه تعاود على نصف الحجم مع دمج خطّي، وحلّه n في لوغاريتم n. وهو أول مثال على تعاود تقسيم وتغلّب يأتي تفصيله بعد قليل."
+    },
+    {
+      "template": "closing",
+      "id": "mcs-22-2-merge-sort-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "التعاودات الخطية",
+      "title_en": "Linear Recurrences",
+      "title_px": 78,
+      "byline": "القسم ٢٢٫٣ · التعاودات الخطية",
+      "url": "/book/mathematics-for-cs/ch22-recurrences/sec-linear-recurrences/",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 3.0)",
+      "narration": "في الصفحة التالية التعاودات الخطية.",
+      "reveal_at": "auto",
+      "duration": 6.727
+    }
+  ],
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch22-recurrences--sec-merge-sort.md",
+    "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
   },
-  {
-   "template": "takeaway",
-   "id": "mcs-22-2-merge-sort-p04",
-   "eyebrow": "خلاصة القسم",
-   "eyebrow_en": "What stays with you",
-   "title": "نصفان ثم دمج",
-   "title_en": "Halves, then merge",
-   "title_px": 92,
-   "item_px": 38,
-   "item_pad": 20,
-   "items": [
-    "التعاود على النصفين",
-    "والدمج خطّي",
-    "فالثمن n في لوغاريتم n"
-   ],
-   "reveal_at": "auto",
-   "duration": 23.169,
-   "narration": "الخلاصة: الترتيب بالدمج يرتّب النصفين بالتعاود ثم يدمجهما بمقارنة الحدود الأولى. وثمنه تعاود على نصف الحجم مع دمج خطّي، وحلّه n في لوغاريتم n. وهو أول مثال على تعاود تقسيم وتغلّب يأتي تفصيله بعد قليل."
-  },
-  {
-   "template": "closing",
-   "id": "mcs-22-2-merge-sort-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "التعاودات الخطية",
-   "title_en": "Linear Recurrences",
-   "title_px": 78,
-   "byline": "القسم ٢٢٫٣ · التعاودات الخطية",
-   "url": "/book/mathematics-for-cs/ch22-recurrences/sec-linear-recurrences/",
-   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
-   "narration": "في الصفحة التالية التعاودات الخطية.",
-   "reveal_at": "auto",
-   "duration": 6.727
-  }
- ],
- "provenance": {
-  "page": "content/mathematics-for-cs/ch22-recurrences--sec-merge-sort.md",
-  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

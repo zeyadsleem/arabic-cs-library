@@ -1,118 +1,118 @@
 {
- "id": "mathematics-for-cs/11-2-routing-measures",
- "book": "mathematics-for-cs",
- "title": "Routing Measures (مقاييس التوجيه)",
- "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
- "head_right": "Chapter 11 · Communication Networks (الفصل الحادي عشر: شبكات الاتصال)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 5.519
- },
- "scenes": [
-  {
-   "template": "section",
-   "id": "mcs-11-2-routing-measures-p01",
-   "kicker": "القطر",
-   "kicker_en": "Diameter",
-   "title": "أسوأ تأخير",
-   "title_en": "The worst delay",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "التأخير عدد الوصلات التي تعبرها الرزمة",
-    "وأقصاه مع أقصر المسارات هو القطر",
-    "وفي الشجرة يساوي ضعف اللوغاريتم زائد اثنين"
-   ],
-   "reveal_at": "auto",
-   "duration": 28.449,
-   "narration": "إذا افترضنا أن عبور وصلة واحدة يستغرق وحدة زمنية، كان تأخير الرزمة عدد الوصلات التي تعبرها. وأسوأ تأخير مع التوجيه عبر أقصر المسارات هو قطر الشبكة، أي أكبر طول لأقصر مسار بين مدخل ومخرج. وفي الشجرة الثنائية الكاملة يساوي ضعف اللوغاريتم زائد اثنين."
+  "id": "mathematics-for-cs/11-2-routing-measures",
+  "book": "mathematics-for-cs",
+  "title": "Routing Measures (مقاييس التوجيه)",
+  "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+  "head_right": "Chapter 11 · Communication Networks (الفصل الحادي عشر: شبكات الاتصال)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "mcs-11-2-routing-measures-p02",
-   "kicker": "حجم المبدّل وعدده",
-   "kicker_en": "Switch size and count",
-   "title": "ما نبنيه وما ندفعه",
-   "title_en": "What we build and what we pay",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "مبدّل كبير يخفي المسألة لا يحلّها",
-    "والشجرة تستعمل مبدّلات ثلاثية",
-    "وعددها ضعف الأطراف ناقص واحد"
-   ],
-   "reveal_at": "auto",
-   "duration": 24.524,
-   "narration": "تقليص القطر بمبدّلات أكبر يبدو حلًّا، لكن مبدّلًا واحدًا ضخمًا يخفي مسألة التصميم داخل نفسه، فنعود إلى حيث بدأنا. والشجرة الثنائية تستعمل مبدّلات ثلاثية، وعددها ضعف عدد الأطراف ناقص واحد، وهو قريب من أفضل ما يمكن."
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 5.519
   },
-  {
-   "template": "section",
-   "id": "mcs-11-2-routing-measures-p03",
-   "kicker": "الازدحام",
-   "kicker_en": "Congestion",
-   "title": "عنق زجاجة واحد",
-   "title_en": "One bottleneck",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "ازدحام التوجيه أكبر عدد مسارات في مبدّل",
-    "وكل مسار في الشجرة يصعد إلى الجذر",
-    "فالتبديلة العاكسة تجعل الازدحام أربعة"
-   ],
-   "reveal_at": "auto",
-   "duration": 26.962,
-   "narration": "الازدحام هو أكبر عدد من المسارات يمرّ عبر مبدّل واحد. وفي الشجرة مبدّل الجذر عنق زجاجة: التوجيه الذي يرسل كل مدخل إلى مخرجه نفسه ازدحامه واحد، وأما التبديلة التي تعكس الترتيب فترفع الازدحام إلى أربعة، لأن كل مسار يصعد إلى الجذر ثم ينزل."
+  "scenes": [
+    {
+      "template": "section",
+      "id": "mcs-11-2-routing-measures-p01",
+      "kicker": "القطر",
+      "kicker_en": "Diameter",
+      "title": "أسوأ تأخير",
+      "title_en": "The worst delay",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "التأخير عدد الوصلات التي تعبرها الرزمة",
+        "وأقصاه مع أقصر المسارات هو القطر",
+        "وفي الشجرة يساوي ضعف اللوغاريتم زائد اثنين"
+      ],
+      "reveal_at": "auto",
+      "duration": 28.449,
+      "narration": "إذا افترضنا أن عبور وصلة واحدة يستغرق وحدة زمنية، كان تأخير الرزمة عدد الوصلات التي تعبرها. وأسوأ تأخير مع التوجيه عبر أقصر المسارات هو قطر الشبكة، أي أكبر طول لأقصر مسار بين مدخل ومخرج. وفي الشجرة الثنائية الكاملة يساوي ضعف اللوغاريتم زائد اثنين."
+    },
+    {
+      "template": "section",
+      "id": "mcs-11-2-routing-measures-p02",
+      "kicker": "حجم المبدّل وعدده",
+      "kicker_en": "Switch size and count",
+      "title": "ما نبنيه وما ندفعه",
+      "title_en": "What we build and what we pay",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "مبدّل كبير يخفي المسألة لا يحلّها",
+        "والشجرة تستعمل مبدّلات ثلاثية",
+        "وعددها ضعف الأطراف ناقص واحد"
+      ],
+      "reveal_at": "auto",
+      "duration": 24.524,
+      "narration": "تقليص القطر بمبدّلات أكبر يبدو حلًّا، لكن مبدّلًا واحدًا ضخمًا يخفي مسألة التصميم داخل نفسه، فنعود إلى حيث بدأنا. والشجرة الثنائية تستعمل مبدّلات ثلاثية، وعددها ضعف عدد الأطراف ناقص واحد، وهو قريب من أفضل ما يمكن."
+    },
+    {
+      "template": "section",
+      "id": "mcs-11-2-routing-measures-p03",
+      "kicker": "الازدحام",
+      "kicker_en": "Congestion",
+      "title": "عنق زجاجة واحد",
+      "title_en": "One bottleneck",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "ازدحام التوجيه أكبر عدد مسارات في مبدّل",
+        "وكل مسار في الشجرة يصعد إلى الجذر",
+        "فالتبديلة العاكسة تجعل الازدحام أربعة"
+      ],
+      "reveal_at": "auto",
+      "duration": 26.962,
+      "narration": "الازدحام هو أكبر عدد من المسارات يمرّ عبر مبدّل واحد. وفي الشجرة مبدّل الجذر عنق زجاجة: التوجيه الذي يرسل كل مدخل إلى مخرجه نفسه ازدحامه واحد، وأما التبديلة التي تعكس الترتيب فترفع الازدحام إلى أربعة، لأن كل مسار يصعد إلى الجذر ثم ينزل."
+    },
+    {
+      "template": "takeaway",
+      "id": "mcs-11-2-routing-measures-p04",
+      "eyebrow": "خلاصة القسم",
+      "eyebrow_en": "What stays with you",
+      "title": "تأخير ومبدّلات وازدحام",
+      "title_en": "Delay, switches, congestion",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "القطر يقيس أسوأ تأخير",
+        "وعدد المبدّلات يقيس الكلفة",
+        "والازدحام يقيس عنق الزجاجة"
+      ],
+      "reveal_at": "auto",
+      "duration": 21.799,
+      "narration": "الخلاصة: للشبكة ثلاثة مقاييس: القطر أي أسوأ تأخير، وعدد المبدّلات أي الكلفة، والازدحام أي أكبر عدد مسارات في مبدّل. والشجرة تكسب في الأولين وتخسر في الثالث عند الجذر. والتصميم الجيد يوازن الثلاثة."
+    },
+    {
+      "template": "closing",
+      "id": "mcs-11-2-routing-measures-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تصاميم الشبكات",
+      "title_en": "Network Designs",
+      "title_px": 78,
+      "byline": "القسم ١١٫٣ · تصاميم الشبكات",
+      "url": "/book/mathematics-for-cs/ch11-communication-networks/sec-network-designs/",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 3.0)",
+      "narration": "في الصفحة التالية تصاميم الشبكات.",
+      "reveal_at": "auto",
+      "duration": 6.437
+    }
+  ],
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch11-communication-networks--sec-routing-measures.md",
+    "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
   },
-  {
-   "template": "takeaway",
-   "id": "mcs-11-2-routing-measures-p04",
-   "eyebrow": "خلاصة القسم",
-   "eyebrow_en": "What stays with you",
-   "title": "تأخير ومبدّلات وازدحام",
-   "title_en": "Delay, switches, congestion",
-   "title_px": 92,
-   "item_px": 38,
-   "item_pad": 20,
-   "items": [
-    "القطر يقيس أسوأ تأخير",
-    "وعدد المبدّلات يقيس الكلفة",
-    "والازدحام يقيس عنق الزجاجة"
-   ],
-   "reveal_at": "auto",
-   "duration": 21.799,
-   "narration": "الخلاصة: للشبكة ثلاثة مقاييس: القطر أي أسوأ تأخير، وعدد المبدّلات أي الكلفة، والازدحام أي أكبر عدد مسارات في مبدّل. والشجرة تكسب في الأولين وتخسر في الثالث عند الجذر. والتصميم الجيد يوازن الثلاثة."
-  },
-  {
-   "template": "closing",
-   "id": "mcs-11-2-routing-measures-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "تصاميم الشبكات",
-   "title_en": "Network Designs",
-   "title_px": 78,
-   "byline": "القسم ١١٫٣ · تصاميم الشبكات",
-   "url": "/book/mathematics-for-cs/ch11-communication-networks/sec-network-designs/",
-   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
-   "narration": "في الصفحة التالية تصاميم الشبكات.",
-   "reveal_at": "auto",
-   "duration": 6.437
-  }
- ],
- "provenance": {
-  "page": "content/mathematics-for-cs/ch11-communication-networks--sec-routing-measures.md",
-  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

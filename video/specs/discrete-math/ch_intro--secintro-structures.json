@@ -1,202 +1,202 @@
 {
- "id": "discrete-math/ch_intro--secintro-structures",
- "book": "discrete-math",
- "title": "Discrete Structures (البنى المنفصلة)",
- "head_left": "Discrete Mathematics (الرياضيات المتقطعة)",
- "head_right": "Section 0.2 · Discrete Structures (القسم 0.2 · البنى المنفصلة)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 6.073
- },
- "provenance": {
-  "page": "content/discrete-math/ch_intro--secintro-structures.md",
-  "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "title",
-   "id": "discrete-math-ch_intro--secintro-structures-p01",
-   "eyebrow": "Discrete Mathematics: An Open Introduction",
-   "eyebrow_en": "",
-   "title": "البنى المنفصلة",
-   "title_en": "Discrete Structures",
-   "title_px": 104,
-   "byline": "الفصل صفر · القسم 0.2 · أوسكار ليفن",
-   "lede": "نظرة سريعة على الأدوات التي ستُستعمل في الكتاب: المجموعات والدوال والمتتاليات والعلاقات والرسوم البيانية.",
-   "stats": [
+  "id": "discrete-math/ch_intro--secintro-structures",
+  "book": "discrete-math",
+  "title": "Discrete Structures (البنى المنفصلة)",
+  "head_left": "Discrete Mathematics (الرياضيات المتقطعة)",
+  "head_right": "Section 0.2 · Discrete Structures (القسم 0.2 · البنى المنفصلة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 6.073
+  },
+  "provenance": {
+    "page": "content/discrete-math/ch_intro--secintro-structures.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
     {
-     "value": "5",
-     "label": "بنى"
+      "template": "title",
+      "id": "discrete-math-ch_intro--secintro-structures-p01",
+      "eyebrow": "Discrete Mathematics: An Open Introduction",
+      "eyebrow_en": "",
+      "title": "البنى المنفصلة",
+      "title_en": "Discrete Structures",
+      "title_px": 104,
+      "byline": "الفصل صفر · القسم 0.2 · أوسكار ليفن",
+      "lede": "نظرة سريعة على الأدوات التي ستُستعمل في الكتاب: المجموعات والدوال والمتتاليات والعلاقات والرسوم البيانية.",
+      "stats": [
+        {
+          "value": "5",
+          "label": "بنى"
+        },
+        {
+          "value": "2",
+          "label": "قسمًا في الفصل"
+        },
+        {
+          "value": "44",
+          "label": "صفحة"
+        }
+      ],
+      "reveal_at": "auto",
+      "duration": 25.4,
+      "narration": "القسم الثاني من الفصل صفر يعرض الأدوات التي ستُستعمل في الكتاب: المجموعات، والدوال، والمتتاليات، والعلاقات، والرسوم البيانية. عرضها موجز هنا ويعود إليها الكتاب مفصّلة. فمنه تعرف أسماء ما سيُبنى عليه كل ما بعده."
     },
     {
-     "value": "2",
-     "label": "قسمًا في الفصل"
+      "template": "section",
+      "id": "discrete-math-ch_intro--secintro-structures-p02",
+      "kicker": "الغرض",
+      "title": "لماذا هذا القسم",
+      "title_en": "Why this section",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "فهم الأدوات يساعد على استعمالها",
+        "فنعرضها الآن بإيجاز",
+        "ونعود إليها عند الحاجة"
+      ],
+      "narration": "هذا القسم يعرض الأدوات الأساسية المستخدمة في الرياضيات المتقطعة بإيجاز، لأن فهم أدواتك يساعدك على استخدامها. وسنعود إلى هذه الأدوات في مختلف مواضع دراستنا ونتفهّمها أكثر كلّما احتجنا إليها. فهو فهرس أدوات لا درسًا فيها.",
+      "reveal_at": "auto",
+      "duration": 26.9,
+      "kicker_en": "Purpose"
     },
     {
-     "value": "44",
-     "label": "صفحة"
+      "template": "section",
+      "id": "discrete-math-ch_intro--secintro-structures-p03",
+      "kicker": "المجموعات",
+      "title": "المجموعات",
+      "title_en": "Sets",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "المجموعة: تجميعة أشياء",
+        "والعضوية فيها بلا ترتيب",
+        "والتكرار لا يغيّرها"
+      ],
+      "narration": "المجموعة تجميعة من الأشياء، وعضويتها لا تعتمد على ترتيب، وتكرار العنصر لا يغيّرها. فهي البنية الأولى التي تُبنى عليها البقية. وستجدها في كل تعريف لاحق تقريبًا، لأن العدّ والعلاقات والدوال كلها تُصاغ بها.",
+      "reveal_at": "auto",
+      "duration": 25.4,
+      "kicker_en": "Sets"
+    },
+    {
+      "template": "section",
+      "id": "discrete-math-ch_intro--secintro-structures-p04",
+      "kicker": "الدوال",
+      "title": "الدوال",
+      "title_en": "Functions",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "دالة من مجموعة إلى أخرى",
+        "لكل مدخل مخرج واحد",
+        "وهي علاقة خاصة"
+      ],
+      "narration": "الدالة تربط كل عنصر من مجموعة بمدخل واحد في مجموعة أخرى، ولكل مدخل مخرج واحد لا أكثر. وهي حالة خاصة من العلاقة، وهذا الترتيب مهم: تُعرَّف العلاقة أولًا ثم الدالة. فمن خلط بينهما لم يفهم لماذا لكل مدخل مخرج واحد.",
+      "reveal_at": "auto",
+      "duration": 30.8,
+      "kicker_en": "Functions"
+    },
+    {
+      "template": "section",
+      "id": "discrete-math-ch_intro--secintro-structures-p05",
+      "kicker": "المتتاليات",
+      "title": "المتتاليات",
+      "title_en": "Sequences",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "قائمة مرتّبة من العناصر",
+        "مرتبطة بقاعدة أو صيغة",
+        "وسنعود إليها في فصل كامل"
+      ],
+      "narration": "المتتالية قائمة مرتّبة من العناصر تربطها قاعدة أو صيغة. وهي أقرب البنى إلى الحساب المدرسي، لكن التعامل معها هنا مختلف: نبحث عن صيغة مغلقة أو عن نموّ. وسيأتي لها فصل كامل لاحقًا، فما هنا تعريف فقط.",
+      "reveal_at": "auto",
+      "duration": 27.7,
+      "kicker_en": "Sequences"
+    },
+    {
+      "template": "section",
+      "id": "discrete-math-ch_intro--secintro-structures-p06",
+      "kicker": "العلاقات",
+      "title": "العلاقات",
+      "title_en": "Relations",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "تربط عناصر مجموعتين",
+        "أو عناصر مجموعة واحدة",
+        "والترتيب والتكافؤ حالتان منها"
+      ],
+      "narration": "العلاقة تربط عناصر مجموعتين، أو عناصر مجموعة واحدة بنفسها. وعلاقات الترتيب والتكافؤ حالتان خاصتان منها. وستراها في الرسوم البيانية أيضًا، لأن الرسم البياني نفسه علاقة بين رؤوس. فالمفهوم واحد بأشكال مختلفة.",
+      "reveal_at": "auto",
+      "duration": 23.8,
+      "kicker_en": "Relations"
+    },
+    {
+      "template": "section",
+      "id": "discrete-math-ch_intro--secintro-structures-p07",
+      "kicker": "الرسوم",
+      "title": "الرسوم البيانية",
+      "title_en": "Graphs",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "رؤوس وحواف تصل بينها",
+        "أداة لنمذجة العلاقات",
+        "ولها فصل كامل بعد المنطق"
+      ],
+      "narration": "الرسم البياني مجموعة رؤوس وحواف تصل بينها، وهو أداة لنمذجة العلاقات: طرق، وصداقات، وارتباطات. وله فصل كامل بعد المنطق. فما تراه هنا رسم سريع لبنية ستعود إليها مطوّلة. والقصد أن تعرف اسمها الآن.",
+      "reveal_at": "auto",
+      "duration": 25.4,
+      "kicker_en": "Graphs"
+    },
+    {
+      "template": "takeaway",
+      "id": "discrete-math-ch_intro--secintro-structures-p08",
+      "eyebrow": "خلاصة القسم",
+      "eyebrow_en": "What stays with you",
+      "title": "أدوات تُعرَّف مرة",
+      "title_en": "Tools defined once",
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "المجموعات والدوال",
+        "والمتتاليات والعلاقات",
+        "والرسوم البيانية"
+      ],
+      "narration": "الخلاصة: القسم يعرّف خمس بنى بإيجاز: المجموعات والدوال والمتتاليات والعلاقات والرسوم البيانية. والتعريف هنا موجز لأنه يُفصَّل لاحقًا. فاحفظ الأسماء والعلاقة بينها، فكل فصل تالٍ يفترضها.",
+      "reveal_at": "auto",
+      "duration": 20.0
+    },
+    {
+      "template": "closing",
+      "id": "discrete-math-ch_intro--secintro-structures-p09",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المنطق والبراهين",
+      "title_en": "Logic and Proofs",
+      "title_px": 92,
+      "byline": "القسم التالي · المنطق والبراهين",
+      "url": "/book/discrete-math/ch_logic/index/",
+      "note": "الرياضيات المتقطعة: مقدمة مفتوحة — Oscar Levin · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
+      "narration": "في القسم التالي نبدأ الفصل الأول: المنطق والبراهين.",
+      "reveal_at": "auto",
+      "duration": 18
     }
-   ],
-   "reveal_at": "auto",
-   "duration": 25.4,
-   "narration": "القسم الثاني من الفصل صفر يعرض الأدوات التي ستُستعمل في الكتاب: المجموعات، والدوال، والمتتاليات، والعلاقات، والرسوم البيانية. عرضها موجز هنا ويعود إليها الكتاب مفصّلة. فمنه تعرف أسماء ما سيُبنى عليه كل ما بعده."
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_intro--secintro-structures-p02",
-   "kicker": "الغرض",
-   "title": "لماذا هذا القسم",
-   "title_en": "Why this section",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "فهم الأدوات يساعد على استعمالها",
-    "فنعرضها الآن بإيجاز",
-    "ونعود إليها عند الحاجة"
-   ],
-   "narration": "هذا القسم يعرض الأدوات الأساسية المستخدمة في الرياضيات المتقطعة بإيجاز، لأن فهم أدواتك يساعدك على استخدامها. وسنعود إلى هذه الأدوات في مختلف مواضع دراستنا ونتفهّمها أكثر كلّما احتجنا إليها. فهو فهرس أدوات لا درسًا فيها.",
-   "reveal_at": "auto",
-   "duration": 26.9,
-   "kicker_en": "Purpose"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_intro--secintro-structures-p03",
-   "kicker": "المجموعات",
-   "title": "المجموعات",
-   "title_en": "Sets",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "المجموعة: تجميعة أشياء",
-    "والعضوية فيها بلا ترتيب",
-    "والتكرار لا يغيّرها"
-   ],
-   "narration": "المجموعة تجميعة من الأشياء، وعضويتها لا تعتمد على ترتيب، وتكرار العنصر لا يغيّرها. فهي البنية الأولى التي تُبنى عليها البقية. وستجدها في كل تعريف لاحق تقريبًا، لأن العدّ والعلاقات والدوال كلها تُصاغ بها.",
-   "reveal_at": "auto",
-   "duration": 25.4,
-   "kicker_en": "Sets"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_intro--secintro-structures-p04",
-   "kicker": "الدوال",
-   "title": "الدوال",
-   "title_en": "Functions",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "دالة من مجموعة إلى أخرى",
-    "لكل مدخل مخرج واحد",
-    "وهي علاقة خاصة"
-   ],
-   "narration": "الدالة تربط كل عنصر من مجموعة بمدخل واحد في مجموعة أخرى، ولكل مدخل مخرج واحد لا أكثر. وهي حالة خاصة من العلاقة، وهذا الترتيب مهم: تُعرَّف العلاقة أولًا ثم الدالة. فمن خلط بينهما لم يفهم لماذا لكل مدخل مخرج واحد.",
-   "reveal_at": "auto",
-   "duration": 30.8,
-   "kicker_en": "Functions"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_intro--secintro-structures-p05",
-   "kicker": "المتتاليات",
-   "title": "المتتاليات",
-   "title_en": "Sequences",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "قائمة مرتّبة من العناصر",
-    "مرتبطة بقاعدة أو صيغة",
-    "وسنعود إليها في فصل كامل"
-   ],
-   "narration": "المتتالية قائمة مرتّبة من العناصر تربطها قاعدة أو صيغة. وهي أقرب البنى إلى الحساب المدرسي، لكن التعامل معها هنا مختلف: نبحث عن صيغة مغلقة أو عن نموّ. وسيأتي لها فصل كامل لاحقًا، فما هنا تعريف فقط.",
-   "reveal_at": "auto",
-   "duration": 27.7,
-   "kicker_en": "Sequences"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_intro--secintro-structures-p06",
-   "kicker": "العلاقات",
-   "title": "العلاقات",
-   "title_en": "Relations",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "تربط عناصر مجموعتين",
-    "أو عناصر مجموعة واحدة",
-    "والترتيب والتكافؤ حالتان منها"
-   ],
-   "narration": "العلاقة تربط عناصر مجموعتين، أو عناصر مجموعة واحدة بنفسها. وعلاقات الترتيب والتكافؤ حالتان خاصتان منها. وستراها في الرسوم البيانية أيضًا، لأن الرسم البياني نفسه علاقة بين رؤوس. فالمفهوم واحد بأشكال مختلفة.",
-   "reveal_at": "auto",
-   "duration": 23.8,
-   "kicker_en": "Relations"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_intro--secintro-structures-p07",
-   "kicker": "الرسوم",
-   "title": "الرسوم البيانية",
-   "title_en": "Graphs",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "رؤوس وحواف تصل بينها",
-    "أداة لنمذجة العلاقات",
-    "ولها فصل كامل بعد المنطق"
-   ],
-   "narration": "الرسم البياني مجموعة رؤوس وحواف تصل بينها، وهو أداة لنمذجة العلاقات: طرق، وصداقات، وارتباطات. وله فصل كامل بعد المنطق. فما تراه هنا رسم سريع لبنية ستعود إليها مطوّلة. والقصد أن تعرف اسمها الآن.",
-   "reveal_at": "auto",
-   "duration": 25.4,
-   "kicker_en": "Graphs"
-  },
-  {
-   "template": "takeaway",
-   "id": "discrete-math-ch_intro--secintro-structures-p08",
-   "eyebrow": "خلاصة القسم",
-   "eyebrow_en": "What stays with you",
-   "title": "أدوات تُعرَّف مرة",
-   "title_en": "Tools defined once",
-   "item_px": 38,
-   "item_pad": 20,
-   "items": [
-    "المجموعات والدوال",
-    "والمتتاليات والعلاقات",
-    "والرسوم البيانية"
-   ],
-   "narration": "الخلاصة: القسم يعرّف خمس بنى بإيجاز: المجموعات والدوال والمتتاليات والعلاقات والرسوم البيانية. والتعريف هنا موجز لأنه يُفصَّل لاحقًا. فاحفظ الأسماء والعلاقة بينها، فكل فصل تالٍ يفترضها.",
-   "reveal_at": "auto",
-   "duration": 20.0
-  },
-  {
-   "template": "closing",
-   "id": "discrete-math-ch_intro--secintro-structures-p09",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "المنطق والبراهين",
-   "title_en": "Logic and Proofs",
-   "title_px": 92,
-   "byline": "القسم التالي · المنطق والبراهين",
-   "url": "/book/discrete-math/ch_logic/index/",
-   "note": "الرياضيات المتقطعة: مقدمة مفتوحة — Oscar Levin (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "narration": "في القسم التالي نبدأ الفصل الأول: المنطق والبراهين.",
-   "reveal_at": "auto",
-   "duration": 18
-  }
- ]
+  ]
 }

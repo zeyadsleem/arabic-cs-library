@@ -1,251 +1,251 @@
 {
- "id": "mooc/part-13--1-pygame",
- "book": "mooc",
- "title": "Pygame (مكتبة pygame)",
- "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
- "head_right": "Part 13 · Pygame (الجزء 13 · مكتبة pygame)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 5.6
- },
- "scenes": [
-  {
-   "template": "title",
-   "id": "mooc-part-13-1-p01",
-   "eyebrow": "مكتبة بايثون لبرمجة الألعاب",
-   "eyebrow_en": "A library for making games",
-   "title": "مكتبة pygame",
-   "title_en": "Pygame",
-   "title_px": 88,
-   "byline": "الجزء 13 · القسم الأول · برمجة بايثون 2026",
-   "lede": "نافذة تُفتح، وصورة تُرسم فيها، وحلقة تنتظر إغلاقها: هذه أول خطوات أي لعبة.",
-   "stats": [
+  "id": "mooc/part-13--1-pygame",
+  "book": "mooc",
+  "title": "Pygame (مكتبة pygame)",
+  "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+  "head_right": "Part 13 · Pygame (الجزء 13 · مكتبة pygame)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 5.6
+  },
+  "scenes": [
     {
-     "value": "1",
-     "label": "سطر واحد لتثبيت المكتبة"
+      "template": "title",
+      "id": "mooc-part-13-1-p01",
+      "eyebrow": "مكتبة بايثون لبرمجة الألعاب",
+      "eyebrow_en": "A library for making games",
+      "title": "مكتبة pygame",
+      "title_en": "Pygame",
+      "title_px": 88,
+      "byline": "الجزء 13 · القسم الأول · برمجة بايثون 2026",
+      "lede": "نافذة تُفتح، وصورة تُرسم فيها، وحلقة تنتظر إغلاقها: هذه أول خطوات أي لعبة.",
+      "stats": [
+        {
+          "value": "1",
+          "label": "سطر واحد لتثبيت المكتبة"
+        },
+        {
+          "value": "640×480",
+          "label": "أبعاد أول نافذة"
+        },
+        {
+          "value": "2",
+          "label": "خطوتان: تحميل الصورة ثم رسمها"
+        }
+      ],
+      "narration": "مكتبة pygame مخصّصة لبرمجة الألعاب في بايثون. تفتح نافذة، وترسم فيها صورًا، وتستقبل ضغطات لوحة المفاتيح والفأرة. في هذا القسم نثبّتها، ثم نفتح أول نافذة، ثم نرسم صورة داخل النافذة.",
+      "reveal_at": "auto",
+      "duration": 20.733
     },
     {
-     "value": "640×480",
-     "label": "أبعاد أول نافذة"
+      "template": "section",
+      "id": "mooc-part-13-1-p02",
+      "kicker": "الجزء 13 · القسم الأول",
+      "kicker_en": "Part 13 · Section 1",
+      "title": "تثبيت المكتبة",
+      "title_en": "Installing pygame",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "الأمر نفسه في لينكس وماك وويندوز",
+        "وإن رفض ويندوز التثبيت فشغّل الطرفية كمسؤول"
+      ],
+      "code": "pip3 install pygame",
+      "code_caption": "سطر واحد في طرفية النظام",
+      "narration": "التثبيت سطر واحد في الأنظمة الثلاثة: pip3 install pygame. في لينكس وماك تكتبه في الطرفية، وفي ويندوز في نافذة الأوامر. وإن رفض ويندوز التثبيت، شغّل الطرفية كمسؤول ثم أعد المحاولة. ولا بد أن يكون بايثون نفسه مضبوطًا في المسار، وإلا لم يجد الأمر pip3 أصلًا.",
+      "reveal_at": "auto",
+      "duration": 26.367
     },
     {
-     "value": "2",
-     "label": "خطوتان: تحميل الصورة ثم رسمها"
+      "template": "section",
+      "id": "mooc-part-13-1-p03",
+      "kicker": "الجزء 13 · القسم الأول",
+      "kicker_en": "Part 13 · Section 1",
+      "title": "أول نافذة",
+      "title_en": "Your first window",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "init يهيّئ وحدات المكتبة",
+        "set_mode تنشئ النافذة وتأخذ بعديها في صف"
+      ],
+      "code": "import pygame\n\npygame.init()\nwindow = pygame.display.set_mode((640, 480))",
+      "code_caption": "عرض 640 بكسل وارتفاع 480",
+      "narration": "نبدأ ببرنامج لا يفعل شيئًا سوى فتح نافذة. الاستيراد يجلب المكتبة، وinit يهيّئ وحداتها، وset_mode تنشئ نافذة عرضها 640 بكسل وارتفاعها 480، والصف هو الوسيط الذي يحمل البعدين.",
+      "reveal_at": "auto",
+      "duration": 22.767
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-13-1-p03b",
+      "kicker": "الجزء 13 · القسم الأول",
+      "kicker_en": "Part 13 · Section 1",
+      "title": "تعبئة النافذة",
+      "title_en": "Filling the window",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "fill تملأ النافذة باللون الممرّر",
+        "flip تُظهر ما رُسم فيها"
+      ],
+      "code": "window.fill((0, 0, 0))\npygame.display.flip()",
+      "code_caption": "الأسود هو الصف (0, 0, 0)",
+      "narration": "ثم fill تملأ النافذة بالأسود، وflip تُظهر ما رُسم فيها.",
+      "reveal_at": "auto",
+      "duration": 7.033
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-13-1-p04",
+      "kicker": "الجزء 13 · القسم الأول",
+      "kicker_en": "Part 13 · Section 1",
+      "title": "الحلقة الرئيسية",
+      "title_en": "The main loop",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "event.get تعيد أحداث التكرار السابق",
+        "QUIT يُرفع عند النقر على زر الإغلاق"
+      ],
+      "code": "while True:\n    for event in pygame.event.get():\n        if event.type == pygame.QUIT:\n            exit()",
+      "code_caption": "بلا QUIT تبقى النافذة مفتوحة لا تستجيب",
+      "narration": "بعد التهيئة تبدأ الحلقة الرئيسية. event.get تعيد الأحداث المجمّعة منذ التكرار السابق: نقرة، أو ضغطة مفتاح، أو محاولة إغلاق. في هذا المثال نعالج حدث QUIT وحده، وهو يُرفع عند النقر على زر الإغلاق، فيخرج البرنامج. وإن أهملته، ظلّت النافذة مفتوحة لا تستجيب.",
+      "reveal_at": "auto",
+      "duration": 27.867
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-13-1-p05",
+      "kicker": "الجزء 13 · القسم الأول",
+      "kicker_en": "Part 13 · Section 1",
+      "title": "تحميل صورة",
+      "title_en": "Loading an image",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "image.load يقرأ الملف ويحفظ إحالة إليه",
+        "blit يرسمها في الموقع الممرّر له"
+      ],
+      "code": "robot = pygame.image.load(\"robot.png\")\n\nwindow.fill((0, 0, 0))\nwindow.blit(robot, (100, 50))\npygame.display.flip()",
+      "code_caption": "الموقع هو الزاوية العليا اليسرى للصورة",
+      "narration": "لنضع صورة في النافذة. image.load يقرأ الملف robot.png ويحفظ إحالة إليه في المتغيّر robot، ثم blit يرسمه في الموقع 100 و50، والموقع يعني الزاوية العليا اليسرى للصورة. وflip تُظهر النتيجة كما في السابق.",
+      "reveal_at": "auto",
+      "duration": 25.666
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-13-1-p06",
+      "kicker": "الجزء 13 · القسم الأول",
+      "kicker_en": "Part 13 · Section 1",
+      "title": "أين نقطة الأصل",
+      "title_en": "Where the origin sits",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "الأصل في الزاوية العليا اليسرى",
+        "x يمينًا و y أسفلًا، فالسفلية اليمنى 640 و480"
+      ],
+      "code": "window = pygame.display.set_mode((640, 480))",
+      "code_caption": "الزاوية السفلية اليمنى عند 640 و480",
+      "narration": "الإحداثيات في pygame تُقاس من الزاوية العليا اليسرى للنافذة، وهي النقطة صفر صفر. تزداد x إلى اليمين، وتزداد y إلى الأسفل، فتقع الزاوية السفلية اليمنى عند 640 و480. هذا خلاف ما اعتدته في الرياضيات، لكنه شائع في البرمجة.",
+      "reveal_at": "auto",
+      "duration": 23.667
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-13-1-p06b",
+      "kicker": "الجزء 13 · القسم الأول",
+      "kicker_en": "Part 13 · Section 1",
+      "title": "الصورة في عدة مواضع",
+      "title_en": "One image, many places",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "الصورة المحمّلة تُرسم مرات",
+        "بلا قراءة الملف من جديد"
+      ],
+      "code": "window.blit(robot, (0, 0))\nwindow.blit(robot, (300, 0))\nwindow.blit(robot, (100, 200))",
+      "code_caption": "ثلاثة مواضع من الصورة نفسها",
+      "narration": "وبما أن الصورة محمّلة مرة واحدة، يمكن رسمها في عدة مواضع.",
+      "reveal_at": "auto",
+      "duration": 6.267
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-13-1-p07",
+      "kicker": "الجزء 13 · القسم الأول",
+      "kicker_en": "Part 13 · Section 1",
+      "title": "توسيط الصورة",
+      "title_en": "Centering the image",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "get_width و get_height يعيدان البعدين بالبكسل",
+        "وسط النافذة عند 320 و240"
+      ],
+      "code": "width = robot.get_width()\nheight = robot.get_height()\nwindow.blit(robot, (320-width/2, 240-height/2))",
+      "code_caption": "نطرح نصف البعد من مركز النافذة",
+      "narration": "لتوسيط الصورة نحتاج بُعديها. get_width تعيد العرض، وget_height تعيد الارتفاع، وكلاهما بالبكسل. وسط النافذة عند 320 و240، أي نصف العرض ونصف الارتفاع. فنطرح نصف عرض الصورة من 320، ونصف ارتفاعها من 240، فيقع مركز الصورة في وسط النافذة تمامًا.",
+      "reveal_at": "auto",
+      "duration": 28.8
+    },
+    {
+      "template": "takeaway",
+      "id": "mooc-part-13-1-p08",
+      "eyebrow": "ما يبقى معك",
+      "eyebrow_en": "What stays with you",
+      "title": "أربع خطوات تفتح نافذة",
+      "title_en": "Four steps to a window",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 16,
+      "items": [
+        "التثبيت: أمر pip3 واحد في الطرفية",
+        "set_mode تنشئ النافذة، والحلقة تعالج QUIT",
+        "image.load تحمّل، و blit ترسم في موقع",
+        "الأصل أعلى اليسار، و x يمينًا و y أسفلًا"
+      ],
+      "narration": "أول خطوات pygame: تثبيت بسطر واحد، ونافذة تنشئها set_mode، وحلقة رئيسية تعالج حدث الإغلاق، وصورة تُحمَّل بـ image.load وتُرسم بـ blit. وتذكّر أن نقطة الأصل في الزاوية العليا اليسرى، وأن x يمينًا و y أسفلًا.",
+      "reveal_at": "auto",
+      "duration": 25.9
+    },
+    {
+      "template": "closing",
+      "id": "mooc-part-13-1-p09",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "التحريك",
+      "title_en": "Animation",
+      "title_px": 84,
+      "byline": "الفيديو الثالث عشر · التحريك",
+      "url": "/book/mooc/part-13/2-animation/",
+      "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
+      "narration": "الآن لديك نافذة تعرض صورة ثابتة. في القسم التالي نحرّكها: نضيف إلى الحلقة الرئيسية عدّادًا يغيّر الموقع في كل تكرار، فتظهر الصورة كأنها تتحرك.",
+      "reveal_at": "auto",
+      "duration": 18.633
     }
-   ],
-   "narration": "مكتبة pygame مخصّصة لبرمجة الألعاب في بايثون. تفتح نافذة، وترسم فيها صورًا، وتستقبل ضغطات لوحة المفاتيح والفأرة. في هذا القسم نثبّتها، ثم نفتح أول نافذة، ثم نرسم صورة داخل النافذة.",
-   "reveal_at": "auto",
-   "duration": 20.733
+  ],
+  "provenance": {
+    "page": "content/mooc/part-13--1-pygame.md",
+    "page_commit": "24933d62960cae075f443412863bec8f7bcc82dc",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "mooc-part-13-1-p02",
-   "kicker": "الجزء 13 · القسم الأول",
-   "kicker_en": "Part 13 · Section 1",
-   "title": "تثبيت المكتبة",
-   "title_en": "Installing pygame",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "الأمر نفسه في لينكس وماك وويندوز",
-    "وإن رفض ويندوز التثبيت فشغّل الطرفية كمسؤول"
-   ],
-   "code": "pip3 install pygame",
-   "code_caption": "سطر واحد في طرفية النظام",
-   "narration": "التثبيت سطر واحد في الأنظمة الثلاثة: pip3 install pygame. في لينكس وماك تكتبه في الطرفية، وفي ويندوز في نافذة الأوامر. وإن رفض ويندوز التثبيت، شغّل الطرفية كمسؤول ثم أعد المحاولة. ولا بد أن يكون بايثون نفسه مضبوطًا في المسار، وإلا لم يجد الأمر pip3 أصلًا.",
-   "reveal_at": "auto",
-   "duration": 26.367
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-13-1-p03",
-   "kicker": "الجزء 13 · القسم الأول",
-   "kicker_en": "Part 13 · Section 1",
-   "title": "أول نافذة",
-   "title_en": "Your first window",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "init يهيّئ وحدات المكتبة",
-    "set_mode تنشئ النافذة وتأخذ بعديها في صف"
-   ],
-   "code": "import pygame\n\npygame.init()\nwindow = pygame.display.set_mode((640, 480))",
-   "code_caption": "عرض 640 بكسل وارتفاع 480",
-   "narration": "نبدأ ببرنامج لا يفعل شيئًا سوى فتح نافذة. الاستيراد يجلب المكتبة، وinit يهيّئ وحداتها، وset_mode تنشئ نافذة عرضها 640 بكسل وارتفاعها 480، والصف هو الوسيط الذي يحمل البعدين.",
-   "reveal_at": "auto",
-   "duration": 22.767
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-13-1-p03b",
-   "kicker": "الجزء 13 · القسم الأول",
-   "kicker_en": "Part 13 · Section 1",
-   "title": "تعبئة النافذة",
-   "title_en": "Filling the window",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "fill تملأ النافذة باللون الممرّر",
-    "flip تُظهر ما رُسم فيها"
-   ],
-   "code": "window.fill((0, 0, 0))\npygame.display.flip()",
-   "code_caption": "الأسود هو الصف (0, 0, 0)",
-   "narration": "ثم fill تملأ النافذة بالأسود، وflip تُظهر ما رُسم فيها.",
-   "reveal_at": "auto",
-   "duration": 7.033
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-13-1-p04",
-   "kicker": "الجزء 13 · القسم الأول",
-   "kicker_en": "Part 13 · Section 1",
-   "title": "الحلقة الرئيسية",
-   "title_en": "The main loop",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "event.get تعيد أحداث التكرار السابق",
-    "QUIT يُرفع عند النقر على زر الإغلاق"
-   ],
-   "code": "while True:\n    for event in pygame.event.get():\n        if event.type == pygame.QUIT:\n            exit()",
-   "code_caption": "بلا QUIT تبقى النافذة مفتوحة لا تستجيب",
-   "narration": "بعد التهيئة تبدأ الحلقة الرئيسية. event.get تعيد الأحداث المجمّعة منذ التكرار السابق: نقرة، أو ضغطة مفتاح، أو محاولة إغلاق. في هذا المثال نعالج حدث QUIT وحده، وهو يُرفع عند النقر على زر الإغلاق، فيخرج البرنامج. وإن أهملته، ظلّت النافذة مفتوحة لا تستجيب.",
-   "reveal_at": "auto",
-   "duration": 27.867
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-13-1-p05",
-   "kicker": "الجزء 13 · القسم الأول",
-   "kicker_en": "Part 13 · Section 1",
-   "title": "تحميل صورة",
-   "title_en": "Loading an image",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "image.load يقرأ الملف ويحفظ إحالة إليه",
-    "blit يرسمها في الموقع الممرّر له"
-   ],
-   "code": "robot = pygame.image.load(\"robot.png\")\n\nwindow.fill((0, 0, 0))\nwindow.blit(robot, (100, 50))\npygame.display.flip()",
-   "code_caption": "الموقع هو الزاوية العليا اليسرى للصورة",
-   "narration": "لنضع صورة في النافذة. image.load يقرأ الملف robot.png ويحفظ إحالة إليه في المتغيّر robot، ثم blit يرسمه في الموقع 100 و50، والموقع يعني الزاوية العليا اليسرى للصورة. وflip تُظهر النتيجة كما في السابق.",
-   "reveal_at": "auto",
-   "duration": 25.666
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-13-1-p06",
-   "kicker": "الجزء 13 · القسم الأول",
-   "kicker_en": "Part 13 · Section 1",
-   "title": "أين نقطة الأصل",
-   "title_en": "Where the origin sits",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "الأصل في الزاوية العليا اليسرى",
-    "x يمينًا و y أسفلًا، فالسفلية اليمنى 640 و480"
-   ],
-   "code": "window = pygame.display.set_mode((640, 480))",
-   "code_caption": "الزاوية السفلية اليمنى عند 640 و480",
-   "narration": "الإحداثيات في pygame تُقاس من الزاوية العليا اليسرى للنافذة، وهي النقطة صفر صفر. تزداد x إلى اليمين، وتزداد y إلى الأسفل، فتقع الزاوية السفلية اليمنى عند 640 و480. هذا خلاف ما اعتدته في الرياضيات، لكنه شائع في البرمجة.",
-   "reveal_at": "auto",
-   "duration": 23.667
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-13-1-p06b",
-   "kicker": "الجزء 13 · القسم الأول",
-   "kicker_en": "Part 13 · Section 1",
-   "title": "الصورة في عدة مواضع",
-   "title_en": "One image, many places",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "الصورة المحمّلة تُرسم مرات",
-    "بلا قراءة الملف من جديد"
-   ],
-   "code": "window.blit(robot, (0, 0))\nwindow.blit(robot, (300, 0))\nwindow.blit(robot, (100, 200))",
-   "code_caption": "ثلاثة مواضع من الصورة نفسها",
-   "narration": "وبما أن الصورة محمّلة مرة واحدة، يمكن رسمها في عدة مواضع.",
-   "reveal_at": "auto",
-   "duration": 6.267
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-13-1-p07",
-   "kicker": "الجزء 13 · القسم الأول",
-   "kicker_en": "Part 13 · Section 1",
-   "title": "توسيط الصورة",
-   "title_en": "Centering the image",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "get_width و get_height يعيدان البعدين بالبكسل",
-    "وسط النافذة عند 320 و240"
-   ],
-   "code": "width = robot.get_width()\nheight = robot.get_height()\nwindow.blit(robot, (320-width/2, 240-height/2))",
-   "code_caption": "نطرح نصف البعد من مركز النافذة",
-   "narration": "لتوسيط الصورة نحتاج بُعديها. get_width تعيد العرض، وget_height تعيد الارتفاع، وكلاهما بالبكسل. وسط النافذة عند 320 و240، أي نصف العرض ونصف الارتفاع. فنطرح نصف عرض الصورة من 320، ونصف ارتفاعها من 240، فيقع مركز الصورة في وسط النافذة تمامًا.",
-   "reveal_at": "auto",
-   "duration": 28.8
-  },
-  {
-   "template": "takeaway",
-   "id": "mooc-part-13-1-p08",
-   "eyebrow": "ما يبقى معك",
-   "eyebrow_en": "What stays with you",
-   "title": "أربع خطوات تفتح نافذة",
-   "title_en": "Four steps to a window",
-   "title_px": 76,
-   "item_px": 34,
-   "item_pad": 16,
-   "items": [
-    "التثبيت: أمر pip3 واحد في الطرفية",
-    "set_mode تنشئ النافذة، والحلقة تعالج QUIT",
-    "image.load تحمّل، و blit ترسم في موقع",
-    "الأصل أعلى اليسار، و x يمينًا و y أسفلًا"
-   ],
-   "narration": "أول خطوات pygame: تثبيت بسطر واحد، ونافذة تنشئها set_mode، وحلقة رئيسية تعالج حدث الإغلاق، وصورة تُحمَّل بـ image.load وتُرسم بـ blit. وتذكّر أن نقطة الأصل في الزاوية العليا اليسرى، وأن x يمينًا و y أسفلًا.",
-   "reveal_at": "auto",
-   "duration": 25.9
-  },
-  {
-   "template": "closing",
-   "id": "mooc-part-13-1-p09",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "التحريك",
-   "title_en": "Animation",
-   "title_px": 84,
-   "byline": "الفيديو الثالث عشر · التحريك",
-   "url": "/book/mooc/part-13/2-animation/",
-   "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "narration": "الآن لديك نافذة تعرض صورة ثابتة. في القسم التالي نحرّكها: نضيف إلى الحلقة الرئيسية عدّادًا يغيّر الموقع في كل تكرار، فتظهر الصورة كأنها تتحرك.",
-   "reveal_at": "auto",
-   "duration": 18.633
-  }
- ],
- "provenance": {
-  "page": "content/mooc/part-13--1-pygame.md",
-  "page_commit": "24933d62960cae075f443412863bec8f7bcc82dc",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

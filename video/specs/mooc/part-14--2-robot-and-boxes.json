@@ -1,252 +1,252 @@
 {
- "id": "mooc/part-14--2-robot-and-boxes",
- "book": "mooc",
- "title": "Robot and Boxes (الروبوت والصناديق)",
- "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
- "head_right": "Part 14 · Robot and Boxes (الجزء 14 · الروبوت والصناديق)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 6.5
- },
- "scenes": [
-  {
-   "template": "title",
-   "id": "mooc-part-14-2-p01",
-   "eyebrow": "دفع الصناديق بالاتجاه الصحيح",
-   "eyebrow_en": "Pushing boxes the right way",
-   "title": "الروبوت والصناديق",
-   "title_en": "Robot and Boxes",
-   "title_px": 84,
-   "byline": "الجزء 14 · القسم الثاني · برمجة بايثون 2026",
-   "lede": "أصعب ما في سوكوبان: أن يعرف الروبوت متى يتحرّك، ومتى يدفع صندوقًا، ومتى يقف.",
-   "stats": [
+  "id": "mooc/part-14--2-robot-and-boxes",
+  "book": "mooc",
+  "title": "Robot and Boxes (الروبوت والصناديق)",
+  "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+  "head_right": "Part 14 · Robot and Boxes (الجزء 14 · الروبوت والصناديق)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 6.5
+  },
+  "scenes": [
     {
-     "value": "4",
-     "label": "مفاتيح أسهم، ولكل مفتاح زوج وسائط"
+      "template": "title",
+      "id": "mooc-part-14-2-p01",
+      "eyebrow": "دفع الصناديق بالاتجاه الصحيح",
+      "eyebrow_en": "Pushing boxes the right way",
+      "title": "الروبوت والصناديق",
+      "title_en": "Robot and Boxes",
+      "title_px": 84,
+      "byline": "الجزء 14 · القسم الثاني · برمجة بايثون 2026",
+      "lede": "أصعب ما في سوكوبان: أن يعرف الروبوت متى يتحرّك، ومتى يدفع صندوقًا، ومتى يقف.",
+      "stats": [
+        {
+          "value": "4",
+          "label": "مفاتيح أسهم، ولكل مفتاح زوج وسائط"
+        },
+        {
+          "value": "2",
+          "label": "وسيطان: حركة رأسية وحركة أفقية"
+        },
+        {
+          "value": "3",
+          "label": "و 4: الفرق بين الصندوق والروبوت في الترقيم"
+        }
+      ],
+      "narration": "أصعب ما في سوكوبان أن يدفع الروبوت الصناديق بالاتجاه الصحيح. تحتاج اللعبة إلى أن تعرف متى يتحرّك الروبوت، ومتى يدفع صندوقًا، ومتى لا يتحرّك أصلًا. هذا هو التحدّي في هذا القسم.",
+      "reveal_at": "auto",
+      "duration": 18.867
     },
     {
-     "value": "2",
-     "label": "وسيطان: حركة رأسية وحركة أفقية"
+      "template": "section",
+      "id": "mooc-part-14-2-p02",
+      "kicker": "الجزء 14 · القسم الثاني",
+      "kicker_en": "Part 14 · Section 2",
+      "title": "أحداث المفاتيح",
+      "title_en": "Handling key events",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "أربعة مفاتيح أسهم، ولكل مفتاح زوج وسائط",
+        "الأول للحركة الرأسية، والثاني للأفقية"
+      ],
+      "code": "if event.key == pygame.K_LEFT:\n    self.move(0, -1)\nif event.key == pygame.K_RIGHT:\n    self.move(0, 1)",
+      "code_caption": "اليسار 0 و 1-، واليمين 0 و 1",
+      "narration": "معالج الأحداث يستمع إلى أربعة مفاتيح أسهم. ولكل مفتاح يستدعي الطريقة move بزوج وسائط: الأول للحركة الرأسية، والثاني للأفقية. فاليسار مثلًا يمرّر صفرًا وسالب واحد، واليمين صفرًا وواحدًا.",
+      "reveal_at": "auto",
+      "duration": 21.6
     },
     {
-     "value": "3",
-     "label": "و 4: الفرق بين الصندوق والروبوت في الترقيم"
+      "template": "section",
+      "id": "mooc-part-14-2-p03",
+      "kicker": "الجزء 14 · القسم الثاني",
+      "kicker_en": "Part 14 · Section 2",
+      "title": "البحث عن الروبوت",
+      "title_en": "Searching for the robot",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "نمرّ على الشبكة حتى نجد 4 أو 6",
+        "فنعيد موضعه: الصفّ ثم العمود",
+        "والحالة كلها في الشبكة وحدها، لا في متغيّرات منفصلة"
+      ],
+      "code": "for y in range(self.height):\n    for x in range(self.width):\n        if self.map[y][x] in [4, 6]:\n            return (y, x)",
+      "code_caption": "العدد 6 روبوت داخل مربّع هدف",
+      "narration": "قبل كل حركة نبحث عن الروبوت: نمرّ على الشبكة كلها حتى نجد مربّعًا يحمل أربعة أو ستة، أي روبوتًا وحده أو روبوتًا داخل هدف، فنعيد موضعه. وقد يبدو البحث بطيئًا، لكن الحالة كلها في الشبكة وحدها.",
+      "reveal_at": "auto",
+      "duration": 20.7
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-14-2-p04",
+      "kicker": "الجزء 14 · القسم الثاني",
+      "kicker_en": "Part 14 · Section 2",
+      "title": "الموقع القديم والجديد",
+      "title_en": "Old and new location",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "نحفظ موقع الروبوت قبل الحركة",
+        "ونحسب الموقع المتوقّع بجمع الوسيطين"
+      ],
+      "code": "robot_old_y, robot_old_x = self.find_robot()\nrobot_new_y = robot_old_y + move_y\nrobot_new_x = robot_old_x + move_x",
+      "code_caption": "موقعان: قبل الحركة وبعدها",
+      "narration": "تأخذ الطريقة move الوسيطين، وتحفظ موقع الروبوت الحالي، ثم تحسب الموقع الجديد بجمع الوسيطين على الموقع القديم. صار عندنا موضعان: موضع قبل الحركة وموضع متوقّع بعدها.",
+      "reveal_at": "auto",
+      "duration": 17.033
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-14-2-p05",
+      "kicker": "الجزء 14 · القسم الثاني",
+      "kicker_en": "Part 14 · Section 2",
+      "title": "هل اصطدم بجدار؟",
+      "title_en": "Did the robot hit a wall?",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "العدد 1 هو الجدار",
+        "فإن كان المربّع الجديد جدارًا عادت الطريقة دون شيء"
+      ],
+      "code": "if self.map[robot_new_y][robot_new_x] == 1:\n    return",
+      "code_caption": "العودة المبكرة تترك الشبكة كما هي",
+      "narration": "أول فحص: هل المربّع الجديد جدار؟ نتذكّر أن الواحد هو موضع صورة الجدار. فإن كان جدارًا عادت الطريقة فورًا دون أن تغيّر شيئًا في الشبكة، وكأن الضغطة لم تكن.",
+      "reveal_at": "auto",
+      "duration": 16.733
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-14-2-p06",
+      "kicker": "الجزء 14 · القسم الثاني",
+      "kicker_en": "Part 14 · Section 2",
+      "title": "تحريك صندوق",
+      "title_en": "Moving a box",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "3 صندوق، و 5 صندوق داخل هدف",
+        "ولا يتحرّك إلى جدار أو صندوق آخر أو هدف مشغول"
+      ],
+      "code": "if self.map[robot_new_y][robot_new_x] in [3, 5]:\n    box_new_y = robot_new_y + move_y\n    box_new_x = robot_new_x + move_x\n\n    if self.map[box_new_y][box_new_x] in [1, 3, 5]:\n        return",
+      "code_caption": "مربّع واحد بعد الروبوت",
+      "narration": "وإن كان المربّع الجديد صندوقًا، جرّبنا دفعه مربّعًا واحدًا في الاتجاه نفسه. ولا يتحرّك الصندوق إلى جدار، ولا فوق صندوق آخر، ولا إلى هدف فيه صندوق. وفي كل هذه الحالات تعود الطريقة دون تغيير.",
+      "reveal_at": "auto",
+      "duration": 20.767
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-14-2-p07",
+      "kicker": "الجزء 14 · القسم الثاني",
+      "kicker_en": "Part 14 · Section 2",
+      "title": "الطرح والجمع",
+      "title_en": "Subtract and add",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "نخصم 3 من موضع الصندوق القديم ونضيفها للجديد",
+        "ويعمل هذا بفضل ترتيب الصور: 0 و 3 و 5"
+      ],
+      "code": "self.map[robot_new_y][robot_new_x] -= 3\nself.map[box_new_y][box_new_x] += 3",
+      "code_caption": "صندوق على أرضية أو على هدف، بالحساب نفسه",
+      "narration": "وإن كان الدفع مسموحًا، خصمنا ثلاثة من موضع الصندوق القديم وأضفناها إلى موضعه الجديد. وهذا يعمل سواء كان تحت الصندوق أرضية عادية أو مربّع هدف، لأن ترتيب الصور في القائمة يجعل الفرق دائمًا ثلاثة.",
+      "reveal_at": "auto",
+      "duration": 20.5
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-14-2-p08",
+      "kicker": "الجزء 14 · القسم الثاني",
+      "kicker_en": "Part 14 · Section 2",
+      "title": "ثم يتحرّك الروبوت",
+      "title_en": "Then the robot moves",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "خصم 4 من موضعه القديم وإضافتها للجديد",
+        "وإن وصل التنفيذ إلى هنا فالحركة مسموحة"
+      ],
+      "code": "self.map[robot_old_y][robot_old_x] -= 4\nself.map[robot_new_y][robot_new_x] += 4",
+      "code_caption": "الروبوت آخر من يتحرّك في الطريقة",
+      "narration": "وإن وصل التنفيذ إلى السطرين الأخيرين دون عودة، فالحركة مسموحة، فيتحرّك الروبوت: نخصم أربعة من موضعه القديم ونضيفها إلى موضعه الجديد. لاحظ الترتيب: الصندوق أولًا ثم الروبوت.",
+      "reveal_at": "auto",
+      "duration": 18.333
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-14-2-p09",
+      "kicker": "الجزء 14 · القسم الثاني",
+      "kicker_en": "Part 14 · Section 2",
+      "title": "الأرقام السحرية",
+      "title_en": "Magic numbers",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "الشبكة وحدها تحمل الحالة، فتحديثها جمع وطرح",
+        "لكن القارئ يحتاج إلى معرفة معنى كل رقم"
+      ],
+      "code": "if self.map[box_new_y][box_new_x] in [1, 3, 5]:",
+      "code_caption": "من يقرأ السطر عليه أن يعرف 1 و 3 و 5",
+      "narration": "هذا التصميم بسيط وقوي، لكنه يجعل الشيفرة أصعب قراءة. من يرى السطر أعلاه عليه أن يعرف أن الواحد جدار والثلاثة صندوق والخمسة صندوق على هدف، وإلا لم يفهم لماذا مُنعت الحركة.",
+      "reveal_at": "auto",
+      "duration": 21.767
+    },
+    {
+      "template": "takeaway",
+      "id": "mooc-part-14-2-p10",
+      "eyebrow": "ما يبقى معك",
+      "eyebrow_en": "What stays with you",
+      "title": "أربع خطوات للحركة",
+      "title_en": "Four steps of a move",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 16,
+      "items": [
+        "اقرأ المفتاح، ثم ابحث عن الروبوت",
+        "ارفض الجدار، وادفع الصندوق إن أمكن",
+        "ثم حرّك الروبوت نفسه",
+        "والحالة كلها في الشبكة، بجمع وطرح بسيطين"
+      ],
+      "narration": "خلاصة الحركة أربع خطوات: اقرأ المفتاح، وابحث عن الروبوت، وارفض الجدار وادفع الصندوق إن كان الدفع ممكنًا، ثم حرّك الروبوت. وكل ذلك بتغيير أرقام الشبكة وحدها.",
+      "reveal_at": "auto",
+      "duration": 17.7
+    },
+    {
+      "template": "closing",
+      "id": "mooc-part-14-2-p11",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "إنهاء اللعبة",
+      "title_en": "Finishing the game",
+      "title_px": 84,
+      "byline": "الفيديو الرابع عشر · إنهاء اللعبة",
+      "url": "/book/mooc/part-14/3-finishing-the-game/",
+      "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
+      "narration": "الآن يتحرّك الروبوت ويدفع الصناديق. في القسم التالي ننهي اللعبة: نعدّ الحركات، ونكشف النصر، ونعيد البدء بمفتاح واحد.",
+      "reveal_at": "auto",
+      "duration": 14.533
     }
-   ],
-   "narration": "أصعب ما في سوكوبان أن يدفع الروبوت الصناديق بالاتجاه الصحيح. تحتاج اللعبة إلى أن تعرف متى يتحرّك الروبوت، ومتى يدفع صندوقًا، ومتى لا يتحرّك أصلًا. هذا هو التحدّي في هذا القسم.",
-   "reveal_at": "auto",
-   "duration": 18.867
+  ],
+  "provenance": {
+    "page": "content/mooc/part-14--2-robot-and-boxes.md",
+    "page_commit": "a35d18d166428b2c4b405ef6b14dfe841106d076",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "mooc-part-14-2-p02",
-   "kicker": "الجزء 14 · القسم الثاني",
-   "kicker_en": "Part 14 · Section 2",
-   "title": "أحداث المفاتيح",
-   "title_en": "Handling key events",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "أربعة مفاتيح أسهم، ولكل مفتاح زوج وسائط",
-    "الأول للحركة الرأسية، والثاني للأفقية"
-   ],
-   "code": "if event.key == pygame.K_LEFT:\n    self.move(0, -1)\nif event.key == pygame.K_RIGHT:\n    self.move(0, 1)",
-   "code_caption": "اليسار 0 و 1-، واليمين 0 و 1",
-   "narration": "معالج الأحداث يستمع إلى أربعة مفاتيح أسهم. ولكل مفتاح يستدعي الطريقة move بزوج وسائط: الأول للحركة الرأسية، والثاني للأفقية. فاليسار مثلًا يمرّر صفرًا وسالب واحد، واليمين صفرًا وواحدًا.",
-   "reveal_at": "auto",
-   "duration": 21.6
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-14-2-p03",
-   "kicker": "الجزء 14 · القسم الثاني",
-   "kicker_en": "Part 14 · Section 2",
-   "title": "البحث عن الروبوت",
-   "title_en": "Searching for the robot",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "نمرّ على الشبكة حتى نجد 4 أو 6",
-    "فنعيد موضعه: الصفّ ثم العمود",
-    "والحالة كلها في الشبكة وحدها، لا في متغيّرات منفصلة"
-   ],
-   "code": "for y in range(self.height):\n    for x in range(self.width):\n        if self.map[y][x] in [4, 6]:\n            return (y, x)",
-   "code_caption": "العدد 6 روبوت داخل مربّع هدف",
-   "narration": "قبل كل حركة نبحث عن الروبوت: نمرّ على الشبكة كلها حتى نجد مربّعًا يحمل أربعة أو ستة، أي روبوتًا وحده أو روبوتًا داخل هدف، فنعيد موضعه. وقد يبدو البحث بطيئًا، لكن الحالة كلها في الشبكة وحدها.",
-   "reveal_at": "auto",
-   "duration": 20.7
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-14-2-p04",
-   "kicker": "الجزء 14 · القسم الثاني",
-   "kicker_en": "Part 14 · Section 2",
-   "title": "الموقع القديم والجديد",
-   "title_en": "Old and new location",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "نحفظ موقع الروبوت قبل الحركة",
-    "ونحسب الموقع المتوقّع بجمع الوسيطين"
-   ],
-   "code": "robot_old_y, robot_old_x = self.find_robot()\nrobot_new_y = robot_old_y + move_y\nrobot_new_x = robot_old_x + move_x",
-   "code_caption": "موقعان: قبل الحركة وبعدها",
-   "narration": "تأخذ الطريقة move الوسيطين، وتحفظ موقع الروبوت الحالي، ثم تحسب الموقع الجديد بجمع الوسيطين على الموقع القديم. صار عندنا موضعان: موضع قبل الحركة وموضع متوقّع بعدها.",
-   "reveal_at": "auto",
-   "duration": 17.033
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-14-2-p05",
-   "kicker": "الجزء 14 · القسم الثاني",
-   "kicker_en": "Part 14 · Section 2",
-   "title": "هل اصطدم بجدار؟",
-   "title_en": "Did the robot hit a wall?",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "العدد 1 هو الجدار",
-    "فإن كان المربّع الجديد جدارًا عادت الطريقة دون شيء"
-   ],
-   "code": "if self.map[robot_new_y][robot_new_x] == 1:\n    return",
-   "code_caption": "العودة المبكرة تترك الشبكة كما هي",
-   "narration": "أول فحص: هل المربّع الجديد جدار؟ نتذكّر أن الواحد هو موضع صورة الجدار. فإن كان جدارًا عادت الطريقة فورًا دون أن تغيّر شيئًا في الشبكة، وكأن الضغطة لم تكن.",
-   "reveal_at": "auto",
-   "duration": 16.733
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-14-2-p06",
-   "kicker": "الجزء 14 · القسم الثاني",
-   "kicker_en": "Part 14 · Section 2",
-   "title": "تحريك صندوق",
-   "title_en": "Moving a box",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "3 صندوق، و 5 صندوق داخل هدف",
-    "ولا يتحرّك إلى جدار أو صندوق آخر أو هدف مشغول"
-   ],
-   "code": "if self.map[robot_new_y][robot_new_x] in [3, 5]:\n    box_new_y = robot_new_y + move_y\n    box_new_x = robot_new_x + move_x\n\n    if self.map[box_new_y][box_new_x] in [1, 3, 5]:\n        return",
-   "code_caption": "مربّع واحد بعد الروبوت",
-   "narration": "وإن كان المربّع الجديد صندوقًا، جرّبنا دفعه مربّعًا واحدًا في الاتجاه نفسه. ولا يتحرّك الصندوق إلى جدار، ولا فوق صندوق آخر، ولا إلى هدف فيه صندوق. وفي كل هذه الحالات تعود الطريقة دون تغيير.",
-   "reveal_at": "auto",
-   "duration": 20.767
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-14-2-p07",
-   "kicker": "الجزء 14 · القسم الثاني",
-   "kicker_en": "Part 14 · Section 2",
-   "title": "الطرح والجمع",
-   "title_en": "Subtract and add",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "نخصم 3 من موضع الصندوق القديم ونضيفها للجديد",
-    "ويعمل هذا بفضل ترتيب الصور: 0 و 3 و 5"
-   ],
-   "code": "self.map[robot_new_y][robot_new_x] -= 3\nself.map[box_new_y][box_new_x] += 3",
-   "code_caption": "صندوق على أرضية أو على هدف، بالحساب نفسه",
-   "narration": "وإن كان الدفع مسموحًا، خصمنا ثلاثة من موضع الصندوق القديم وأضفناها إلى موضعه الجديد. وهذا يعمل سواء كان تحت الصندوق أرضية عادية أو مربّع هدف، لأن ترتيب الصور في القائمة يجعل الفرق دائمًا ثلاثة.",
-   "reveal_at": "auto",
-   "duration": 20.5
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-14-2-p08",
-   "kicker": "الجزء 14 · القسم الثاني",
-   "kicker_en": "Part 14 · Section 2",
-   "title": "ثم يتحرّك الروبوت",
-   "title_en": "Then the robot moves",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "خصم 4 من موضعه القديم وإضافتها للجديد",
-    "وإن وصل التنفيذ إلى هنا فالحركة مسموحة"
-   ],
-   "code": "self.map[robot_old_y][robot_old_x] -= 4\nself.map[robot_new_y][robot_new_x] += 4",
-   "code_caption": "الروبوت آخر من يتحرّك في الطريقة",
-   "narration": "وإن وصل التنفيذ إلى السطرين الأخيرين دون عودة، فالحركة مسموحة، فيتحرّك الروبوت: نخصم أربعة من موضعه القديم ونضيفها إلى موضعه الجديد. لاحظ الترتيب: الصندوق أولًا ثم الروبوت.",
-   "reveal_at": "auto",
-   "duration": 18.333
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-14-2-p09",
-   "kicker": "الجزء 14 · القسم الثاني",
-   "kicker_en": "Part 14 · Section 2",
-   "title": "الأرقام السحرية",
-   "title_en": "Magic numbers",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "الشبكة وحدها تحمل الحالة، فتحديثها جمع وطرح",
-    "لكن القارئ يحتاج إلى معرفة معنى كل رقم"
-   ],
-   "code": "if self.map[box_new_y][box_new_x] in [1, 3, 5]:",
-   "code_caption": "من يقرأ السطر عليه أن يعرف 1 و 3 و 5",
-   "narration": "هذا التصميم بسيط وقوي، لكنه يجعل الشيفرة أصعب قراءة. من يرى السطر أعلاه عليه أن يعرف أن الواحد جدار والثلاثة صندوق والخمسة صندوق على هدف، وإلا لم يفهم لماذا مُنعت الحركة.",
-   "reveal_at": "auto",
-   "duration": 21.767
-  },
-  {
-   "template": "takeaway",
-   "id": "mooc-part-14-2-p10",
-   "eyebrow": "ما يبقى معك",
-   "eyebrow_en": "What stays with you",
-   "title": "أربع خطوات للحركة",
-   "title_en": "Four steps of a move",
-   "title_px": 76,
-   "item_px": 34,
-   "item_pad": 16,
-   "items": [
-    "اقرأ المفتاح، ثم ابحث عن الروبوت",
-    "ارفض الجدار، وادفع الصندوق إن أمكن",
-    "ثم حرّك الروبوت نفسه",
-    "والحالة كلها في الشبكة، بجمع وطرح بسيطين"
-   ],
-   "narration": "خلاصة الحركة أربع خطوات: اقرأ المفتاح، وابحث عن الروبوت، وارفض الجدار وادفع الصندوق إن كان الدفع ممكنًا، ثم حرّك الروبوت. وكل ذلك بتغيير أرقام الشبكة وحدها.",
-   "reveal_at": "auto",
-   "duration": 17.7
-  },
-  {
-   "template": "closing",
-   "id": "mooc-part-14-2-p11",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "إنهاء اللعبة",
-   "title_en": "Finishing the game",
-   "title_px": 84,
-   "byline": "الفيديو الرابع عشر · إنهاء اللعبة",
-   "url": "/book/mooc/part-14/3-finishing-the-game/",
-   "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "narration": "الآن يتحرّك الروبوت ويدفع الصناديق. في القسم التالي ننهي اللعبة: نعدّ الحركات، ونكشف النصر، ونعيد البدء بمفتاح واحد.",
-   "reveal_at": "auto",
-   "duration": 14.533
-  }
- ],
- "provenance": {
-  "page": "content/mooc/part-14--2-robot-and-boxes.md",
-  "page_commit": "a35d18d166428b2c4b405ef6b14dfe841106d076",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

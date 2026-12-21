@@ -1,137 +1,137 @@
 {
- "id": "ocaml-manual/ch08",
- "book": "ocaml-manual",
- "title": "8 Advanced examples with classes and modules (أمثلة متقدّمة بالأصناف والوحدات)",
- "head_left": "The OCaml Manual (دليل اللغة)",
- "head_right": "Chapter 8 · Advanced examples with classes and modules (الفصل الثامن: أمثلة متقدّمة بالأصناف والوحدات)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/ocaml-manual/ch08--index.md",
-  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "ocaml-manual-ch08-index-p01",
-   "kicker": "مثال موسّع",
-   "kicker_en": "An extended example",
-   "title": "حسابات مصرفية",
-   "title_en": "Bank accounts",
-   "items": [
-    "صنف أساسي للحساب",
-    "حقول محمية ودوال معلنة",
-    "الحالة تُغيّر بالرسائل لا مباشرةً"
-   ],
-   "narration": "المثال الأول في الفصل موسّع: حسابات مصرفية مبنية على صنف أساسي فيه الحقول المشتركة والدوال المعلنة، وحالات تُغيّر بالرسائل لا بالوصول المباشر إلى الحقول. وبهذا تُختبر قواعد العمل في مكان واحد.",
-   "duration": 22.129,
-   "reveal_at": "auto"
+  "id": "ocaml-manual/ch08",
+  "book": "ocaml-manual",
+  "title": "8 Advanced examples with classes and modules (أمثلة متقدّمة بالأصناف والوحدات)",
+  "head_left": "The OCaml Manual (دليل اللغة)",
+  "head_right": "Chapter 8 · Advanced examples with classes and modules (الفصل الثامن: أمثلة متقدّمة بالأصناف والوحدات)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
   },
-  {
-   "template": "section",
-   "id": "ocaml-manual-ch08-index-p02",
-   "kicker": "الإيداع والسحب",
-   "kicker_en": "Deposit and withdraw",
-   "title": "رسالة تُغيّر الحالة",
-   "title_en": "Messages change state",
-   "items": [
-    "السحب يتحقّق من الرصيد",
-    "الرسالة تعيد الحالة الجديدة",
-    "الحدّ الأدنى يُفرض في الصنف"
-   ],
-   "narration": "السحب رسالة إلى الحساب تتحقّق من الرصيد قبل أن تغيّره، والإيداع رسالة أخرى. والحدّ الأدنى يُفرض داخل الصنف لا في الكود الذي يستدعيه، فلا يستطيع مستعمل أن يتجاوزه ولو أراد.",
-   "duration": 18.974,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "ocaml-manual-ch08-index-p03",
-   "kicker": "وحدات على هيئة أصناف",
-   "kicker_en": "Modules as classes",
-   "title": "الواجهة نفسها، شكلان",
-   "title_en": "Same interface, two shapes",
-   "items": [
-    "وحدة قياسية تُغلَّف في صنف",
-    "الوظيفة نفسها بالرسائل",
-    "الاختيار بحسب الاستعمال"
-   ],
-   "narration": "القسم الثاني يعرض فكرة معكوسة: وحدات بسيطة تُغلَّف في أصناف، فتصير الوظيفة نفسها متاحة بالرسائل. وهذا يبيّن أنّ الحدّ بين الوحدة والصنف اختيار في الشكل لا في القدرة.",
-   "duration": 18.115,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/ocaml-manual/ch08--index.md",
+    "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "ocaml-manual-ch08-index-p04",
-   "kicker": "ثلاث وحدات",
-   "kicker_en": "Three modules",
-   "title": "سلاسل وجداول ومجموعات",
-   "title_en": "Strings, tables, sets",
-   "items": [
-    "واجهة السلاسل",
-    "جدول تجزئة عامّ",
-    "مجموعات مبنية على شجرة"
-   ],
-   "narration": "الأمثلة الثلاثة سلاسل وجداول تجزئة ومجموعات. وكل واحدة تُغلَّف في صنف بواجهة صغيرة، فتظهر الفكرة نفسها ثلاث مرّات على أنواع مختلفة، وهذا ما يجعل الدرس قاعدة لا حالة.",
-   "duration": 19.973,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "section",
-   "id": "ocaml-manual-ch08-index-p05",
-   "kicker": "نمط الموضوع والمراقب",
-   "kicker_en": "Subject and observer",
-   "title": "إعلام عند التغيّر",
-   "title_en": "Told when it changes",
-   "items": [
-    "موضوع يحمل قائمة مراقبين",
-    "كل تغيّر يبلّغهم",
-    "المراقب لا يعرف من يبلّغه"
-   ],
-   "narration": "القسم الأخير يعرض نمط الموضوع والمراقب: كائن يحمل قائمة مراقبين، وكل تغيّر يبلّغهم بالرسالة نفسها. والمراقب لا يعرف من بلّغه، فيبقى الاثنان مستقلّين، وهذا هو معنى النمط لا مجرّد شكله.",
-   "duration": 21.227,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "section",
-   "id": "ocaml-manual-ch08-index-p06",
-   "kicker": "ما يجمع الأمثلة",
-   "kicker_en": "The thread",
-   "title": "الأصناف والوحدات أداتان",
-   "title_en": "Two tools",
-   "items": [
-    "الوحدة تنظّم على مستوى البرنامج",
-    "الصنف ينظّم على مستوى القيمة",
-    "الاثنان يُجمعان في مشروع واحد"
-   ],
-   "narration": "الخيط الذي يجمع الأمثلة أنّ الأصناف والوحدات أداتان لتنظيم مختلف: الوحدة تنظّم على مستوى البرنامج، والصنف ينظّم على مستوى القيمة. والمشروع الحقيقي يستعمل الاثنين معًا، وليس عليه أن يختار واحدة.",
-   "duration": 20.971,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "ocaml-manual-ch08-index-p07",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "البرمجة المتوازية",
-   "title_en": "9 Parallel programming",
-   "byline": "الفصل التالي · البرمجة المتوازية",
-   "url": "/book/ocaml-manual/ch09/index/",
-   "note": "دليل لغة OCaml — Xavier Leroy, Damien Doligez, Alain Frisch, Jacques Garrigue, Didier Rémy, KC Sivaramakrishnan and Jérôme Vouillon, INRIA (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-SA 4.0",
-   "narration": "في الفصل القادم ننتقل إلى البرمجة المتوازية: كيف تُكتب برامج تستفيد من عدّة أنوية في OCaml 5.",
-   "reveal_at": "auto",
-   "duration": 12.52
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch08-index-p01",
+      "kicker": "مثال موسّع",
+      "kicker_en": "An extended example",
+      "title": "حسابات مصرفية",
+      "title_en": "Bank accounts",
+      "items": [
+        "صنف أساسي للحساب",
+        "حقول محمية ودوال معلنة",
+        "الحالة تُغيّر بالرسائل لا مباشرةً"
+      ],
+      "narration": "المثال الأول في الفصل موسّع: حسابات مصرفية مبنية على صنف أساسي فيه الحقول المشتركة والدوال المعلنة، وحالات تُغيّر بالرسائل لا بالوصول المباشر إلى الحقول. وبهذا تُختبر قواعد العمل في مكان واحد.",
+      "duration": 22.129,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch08-index-p02",
+      "kicker": "الإيداع والسحب",
+      "kicker_en": "Deposit and withdraw",
+      "title": "رسالة تُغيّر الحالة",
+      "title_en": "Messages change state",
+      "items": [
+        "السحب يتحقّق من الرصيد",
+        "الرسالة تعيد الحالة الجديدة",
+        "الحدّ الأدنى يُفرض في الصنف"
+      ],
+      "narration": "السحب رسالة إلى الحساب تتحقّق من الرصيد قبل أن تغيّره، والإيداع رسالة أخرى. والحدّ الأدنى يُفرض داخل الصنف لا في الكود الذي يستدعيه، فلا يستطيع مستعمل أن يتجاوزه ولو أراد.",
+      "duration": 18.974,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch08-index-p03",
+      "kicker": "وحدات على هيئة أصناف",
+      "kicker_en": "Modules as classes",
+      "title": "الواجهة نفسها، شكلان",
+      "title_en": "Same interface, two shapes",
+      "items": [
+        "وحدة قياسية تُغلَّف في صنف",
+        "الوظيفة نفسها بالرسائل",
+        "الاختيار بحسب الاستعمال"
+      ],
+      "narration": "القسم الثاني يعرض فكرة معكوسة: وحدات بسيطة تُغلَّف في أصناف، فتصير الوظيفة نفسها متاحة بالرسائل. وهذا يبيّن أنّ الحدّ بين الوحدة والصنف اختيار في الشكل لا في القدرة.",
+      "duration": 18.115,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch08-index-p04",
+      "kicker": "ثلاث وحدات",
+      "kicker_en": "Three modules",
+      "title": "سلاسل وجداول ومجموعات",
+      "title_en": "Strings, tables, sets",
+      "items": [
+        "واجهة السلاسل",
+        "جدول تجزئة عامّ",
+        "مجموعات مبنية على شجرة"
+      ],
+      "narration": "الأمثلة الثلاثة سلاسل وجداول تجزئة ومجموعات. وكل واحدة تُغلَّف في صنف بواجهة صغيرة، فتظهر الفكرة نفسها ثلاث مرّات على أنواع مختلفة، وهذا ما يجعل الدرس قاعدة لا حالة.",
+      "duration": 19.973,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch08-index-p05",
+      "kicker": "نمط الموضوع والمراقب",
+      "kicker_en": "Subject and observer",
+      "title": "إعلام عند التغيّر",
+      "title_en": "Told when it changes",
+      "items": [
+        "موضوع يحمل قائمة مراقبين",
+        "كل تغيّر يبلّغهم",
+        "المراقب لا يعرف من يبلّغه"
+      ],
+      "narration": "القسم الأخير يعرض نمط الموضوع والمراقب: كائن يحمل قائمة مراقبين، وكل تغيّر يبلّغهم بالرسالة نفسها. والمراقب لا يعرف من بلّغه، فيبقى الاثنان مستقلّين، وهذا هو معنى النمط لا مجرّد شكله.",
+      "duration": 21.227,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch08-index-p06",
+      "kicker": "ما يجمع الأمثلة",
+      "kicker_en": "The thread",
+      "title": "الأصناف والوحدات أداتان",
+      "title_en": "Two tools",
+      "items": [
+        "الوحدة تنظّم على مستوى البرنامج",
+        "الصنف ينظّم على مستوى القيمة",
+        "الاثنان يُجمعان في مشروع واحد"
+      ],
+      "narration": "الخيط الذي يجمع الأمثلة أنّ الأصناف والوحدات أداتان لتنظيم مختلف: الوحدة تنظّم على مستوى البرنامج، والصنف ينظّم على مستوى القيمة. والمشروع الحقيقي يستعمل الاثنين معًا، وليس عليه أن يختار واحدة.",
+      "duration": 20.971,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "ocaml-manual-ch08-index-p07",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "البرمجة المتوازية",
+      "title_en": "9 Parallel programming",
+      "byline": "الفصل التالي · البرمجة المتوازية",
+      "url": "/book/ocaml-manual/ch09/index/",
+      "note": "دليل لغة OCaml — Xavier Leroy, Damien Doligez, Alain Frisch, Jacques Garrigue, Didier Rémy, KC Sivaramakrishnan and Jérôme Vouillon, INRIA · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 4.0)",
+      "narration": "في الفصل القادم ننتقل إلى البرمجة المتوازية: كيف تُكتب برامج تستفيد من عدّة أنوية في OCaml 5.",
+      "reveal_at": "auto",
+      "duration": 12.52
+    }
+  ]
 }

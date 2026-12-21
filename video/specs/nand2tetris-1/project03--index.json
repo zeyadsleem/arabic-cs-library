@@ -1,126 +1,126 @@
 {
- "id": "nand2tetris-1/project03--index",
- "book": "nand2tetris-1",
- "title": "Project 3: Memory (المشروع 3: الذاكرة)",
- "head_left": "Nand2Tetris — الجزء الأول",
- "head_right": "Project 3: Memory (المشروع 3: الذاكرة)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0
- },
- "provenance": {
-  "page": "content/nand2tetris-1/project03--index.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "title",
-   "id": "n2t1-p03-p01",
-   "eyebrow": "من الجزء الأول",
-   "eyebrow_en": "Part I",
-   "title": "الذاكرة",
-   "title_px": 96,
-   "title_en": "Memory",
-   "byline": "المشروع 3 · الذاكرة",
-   "lede": "كيف تحفظ بوابة بتًا واحدًا عبر الزمن، وكيف تختار المسجّل الذي تريده بالعنوان.",
-   "stats": [
+  "id": "nand2tetris-1/project03--index",
+  "book": "nand2tetris-1",
+  "title": "Project 3: Memory (المشروع 3: الذاكرة)",
+  "head_left": "Nand2Tetris — الجزء الأول",
+  "head_right": "Project 3: Memory (المشروع 3: الذاكرة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "content/nand2tetris-1/project03--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
     {
-     "value": "2",
-     "label": "مسألتان: الحفظ والعنونة"
+      "template": "title",
+      "id": "n2t1-p03-p01",
+      "eyebrow": "من الجزء الأول",
+      "eyebrow_en": "Part I",
+      "title": "الذاكرة",
+      "title_px": 96,
+      "title_en": "Memory",
+      "byline": "المشروع 3 · الذاكرة",
+      "lede": "كيف تحفظ بوابة بتًا واحدًا عبر الزمن، وكيف تختار المسجّل الذي تريده بالعنوان.",
+      "stats": [
+        {
+          "value": "2",
+          "label": "مسألتان: الحفظ والعنونة"
+        },
+        {
+          "value": "16",
+          "label": "بت عرض كل مسجّل"
+        },
+        {
+          "value": "6",
+          "label": "شرائح حتى RAM512"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "الذاكرة الرئيسية للحاسوب، أو RAM، هي متتالية قابلة للعنونة من مسجّلات، كل منها يحفظ قيمة بطول ستة عشر بت. وفي هذا المشروع مسألتان: كيف نحفظ البتات عبر الزمن بمنطق البوابات، وكيف نعنون المسجّل الذي نريد العمل عليه.",
+      "duration": 23.45
     },
     {
-     "value": "16",
-     "label": "بت عرض كل مسجّل"
+      "template": "section",
+      "id": "n2t1-p03-p02",
+      "kicker": "الحفظ",
+      "kicker_en": "Keeping a bit",
+      "title": "القلب الثنائي",
+      "title_en": "The flip-flop",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "DFF بوابة أولية تحفظ بتًا واحدًا",
+        "Bit مسجّل من بت واحد فوقها",
+        "Register ستة عشر بت متجاورة"
+      ],
+      "reveal_at": "auto",
+      "narration": "الحفظ يبدأ من بوابة DFF الأولية، وهي قلب ثنائي للبيانات يحفظ بتًا واحدًا عبر الزمن، ثم نبني فوقها مسجّل البت الواحد، ثم المسجّل بطول ستة عشر بت.",
+      "duration": 16.84
     },
     {
-     "value": "6",
-     "label": "شرائح حتى RAM512"
+      "template": "section",
+      "id": "n2t1-p03-p03",
+      "kicker": "العنونة",
+      "kicker_en": "Addressing",
+      "title": "من RAM8 إلى RAM512",
+      "title_en": "From RAM8 to RAM512",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "مُفكّك عنوان يختار مسجّلًا واحدًا",
+        "مُلتقِط يمرّر الكتابة إلى المسجّل المختار",
+        "كل مستوى يضاعف عدد المسجّلات"
+      ],
+      "reveal_at": "auto",
+      "narration": "أما العنونة فتتم بمُفكّك عنوان يختار مسجّلًا واحدًا من بين المسجّلات، ومُلتقِط يوجّه الكتابة إليه، ثم نضاعف العدد مستوى بعد مستوى: ثمانية، ثم أربعة وستون، ثم خمسمئة واثنا عشر.",
+      "duration": 20.8
+    },
+    {
+      "template": "section",
+      "id": "n2t1-p03-p04",
+      "kicker": "القاعدة",
+      "kicker_en": "The rule",
+      "title": "ما يُسمح باستخدامه",
+      "title_en": "What you may use",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "بوابات DFF الأولية فقط للتخزين",
+        "وشرائح الفصول السابقة",
+        "اختبار كل شريحة قبل الانتقال"
+      ],
+      "reveal_at": "auto",
+      "narration": "مكوّنات البناء الوحيدة هي بوابات DFF الأولية والشرائح التي تبنيها فوقها والشرائح الموصوفة في الفصول السابقة، وكل شريحة تُختبر قبل أن تصبح لبنة للتي بعدها.",
+      "duration": 17.16
+    },
+    {
+      "template": "closing",
+      "id": "n2t1-p03-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المشروع 4: لغة الآلة",
+      "title_en": "Machine language",
+      "title_px": 96,
+      "byline": "المشروع 4: لغة الآلة",
+      "url": "/book/nand2tetris-1/project04/index/",
+      "note": "Nand2Tetris Part I — Nisan & Schocken · creativecommons.org/licenses/by-nc-sa/3.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 3.0)",
+      "reveal_at": "auto",
+      "narration": "بعد أن صار لدينا حساب وذاكرة، نكتب أوامر الآلة نفسها.",
+      "duration": 7.38
     }
-   ],
-   "reveal_at": "auto",
-   "narration": "الذاكرة الرئيسية للحاسوب، أو RAM، هي متتالية قابلة للعنونة من مسجّلات، كل منها يحفظ قيمة بطول ستة عشر بت. وفي هذا المشروع مسألتان: كيف نحفظ البتات عبر الزمن بمنطق البوابات، وكيف نعنون المسجّل الذي نريد العمل عليه.",
-   "duration": 23.45
-  },
-  {
-   "template": "section",
-   "id": "n2t1-p03-p02",
-   "kicker": "الحفظ",
-   "kicker_en": "Keeping a bit",
-   "title": "القلب الثنائي",
-   "title_en": "The flip-flop",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "DFF بوابة أولية تحفظ بتًا واحدًا",
-    "Bit مسجّل من بت واحد فوقها",
-    "Register ستة عشر بت متجاورة"
-   ],
-   "reveal_at": "auto",
-   "narration": "الحفظ يبدأ من بوابة DFF الأولية، وهي قلب ثنائي للبيانات يحفظ بتًا واحدًا عبر الزمن، ثم نبني فوقها مسجّل البت الواحد، ثم المسجّل بطول ستة عشر بت.",
-   "duration": 16.84
-  },
-  {
-   "template": "section",
-   "id": "n2t1-p03-p03",
-   "kicker": "العنونة",
-   "kicker_en": "Addressing",
-   "title": "من RAM8 إلى RAM512",
-   "title_en": "From RAM8 to RAM512",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "مُفكّك عنوان يختار مسجّلًا واحدًا",
-    "مُلتقِط يمرّر الكتابة إلى المسجّل المختار",
-    "كل مستوى يضاعف عدد المسجّلات"
-   ],
-   "reveal_at": "auto",
-   "narration": "أما العنونة فتتم بمُفكّك عنوان يختار مسجّلًا واحدًا من بين المسجّلات، ومُلتقِط يوجّه الكتابة إليه، ثم نضاعف العدد مستوى بعد مستوى: ثمانية، ثم أربعة وستون، ثم خمسمئة واثنا عشر.",
-   "duration": 20.8
-  },
-  {
-   "template": "section",
-   "id": "n2t1-p03-p04",
-   "kicker": "القاعدة",
-   "kicker_en": "The rule",
-   "title": "ما يُسمح باستخدامه",
-   "title_en": "What you may use",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "بوابات DFF الأولية فقط للتخزين",
-    "وشرائح الفصول السابقة",
-    "اختبار كل شريحة قبل الانتقال"
-   ],
-   "reveal_at": "auto",
-   "narration": "مكوّنات البناء الوحيدة هي بوابات DFF الأولية والشرائح التي تبنيها فوقها والشرائح الموصوفة في الفصول السابقة، وكل شريحة تُختبر قبل أن تصبح لبنة للتي بعدها.",
-   "duration": 17.16
-  },
-  {
-   "template": "closing",
-   "id": "n2t1-p03-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "المشروع 4: لغة الآلة",
-   "title_en": "Machine language",
-   "title_px": 96,
-   "byline": "المشروع 4: لغة الآلة",
-   "url": "/book/nand2tetris-1/project04/index/",
-   "note": "Nand2Tetris Part I — Nisan & Schocken (CC BY-NC-SA 3.0) · creativecommons.org/licenses/by-nc-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 3.0",
-   "reveal_at": "auto",
-   "narration": "بعد أن صار لدينا حساب وذاكرة، نكتب أوامر الآلة نفسها.",
-   "duration": 7.38
-  }
- ]
+  ]
 }

@@ -1,106 +1,106 @@
 {
- "id": "hello-algo/chapter_computational_complexity--exercises",
- "book": "hello-algo",
- "title": "Exercises (تمارين)",
- "head_left": "Hello Algo (مرحباً بالخوارزميات)",
- "head_right": "Complexity Analysis (تحليل التعقيد)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/hello-algo/chapter_computational_complexity--exercises.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "hello-algo-computational-complexity--exercises-p01",
-   "kicker": "مراجعة المفاهيم",
-   "kicker_en": "Concept review",
-   "title": "التكرار والتعاود",
-   "title_en": "Iteration and recursion",
-   "items": [
-    "دالتان تحسبان المجموع نفسه بطريقتين",
-    "الحلقة تكرّر، والاستدعاء يعود إلى نفسه",
-    "ثم ثلاثة مقاطع شيفرة تنتظر الترتيب"
-   ],
-   "narration": "تبدأ مراجعة المفاهيم بدالتين تحسبان المجموع من واحد إلى n، واحدة بحلقة والأخرى باستدعاء يعود إلى نفسه. والمطلوب أن تُتبع خطوات التنفيذ الفعلية حين تكون n أربعة، ثم تُرتَّب ثلاثة مقاطع شيفرة من الأقل تعقيدًا إلى الأعلى، ويُقال أي الطريقتين في عكس المصفوفة يستهلك مساحة أقل.",
-   "duration": 31.72,
-   "reveal_at": "auto"
+  "id": "hello-algo/chapter_computational_complexity--exercises",
+  "book": "hello-algo",
+  "title": "Exercises (تمارين)",
+  "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+  "head_right": "Complexity Analysis (تحليل التعقيد)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-computational-complexity--exercises-p02",
-   "kicker": "الإجابات",
-   "kicker_en": "The answers",
-   "title": "الزمن والمساحة",
-   "title_en": "Time and space",
-   "items": [
-    "الحلقة تعمل n مرة، والتعاود يعود n مرة",
-    "المقطع الذي ينصّف n في كل دورة هو اللوغاريتمي",
-    "العكس بمصفوفة مساعدة خطّي، وبمؤشرين ثابت"
-   ],
-   "narration": "الحلقة تجمع في n دورة، والتعاود ينزل بالوسيطة من أربعة إلى واحد ثم يعود يجمع. والمقاطع الثلاثة تُرتَّب بحسب عدد الدورات لا بحسب طول الشيفرة، فالمقطع الذي ينصّف n في كل دورة يسبق الخطّي ويسبق المربّع. والعكس بمصفوفة مساعدة يأخذ مساحة خطّية، والعكس بمؤشرين يعمل في المكان بمساحة ثابتة.",
-   "duration": 33.79,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "hello-algo-computational-complexity--exercises-p03",
-   "kicker": "التمارين البرمجية",
-   "kicker_en": "Programming exercises",
-   "title": "فيبوناتشي بحلقة",
-   "title_en": "Fibonacci in a loop",
-   "items": [
-    "احسب الحد رقم n من فيبوناتشي",
-    "بحلقة لا باستدعاء متكرّر",
-    "بلا دالة جاهزة في اللغة"
-   ],
-   "narration": "التمرين البرمجي يطلب حساب الحد رقم n من متتالية فيبوناتشي بحلقة، مع حالتين تُعالجان على حدة هما صفر وواحد. والشرط أن يُحتفظ في كل خطوة بحدّين فقط، فالحد التالي مجموع الحدّين السابقين، ولا حاجة إلى تخزين المتتالية كاملة، وهذا ما يجعل الزمن خطّيًا والمساحة ثابتة.",
-   "duration": 31.03,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/hello-algo/chapter_computational_complexity--exercises.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-computational-complexity--exercises-p04",
-   "kicker": "الطريق",
-   "kicker_en": "The way in",
-   "title": "قبل أن تكتب الشيفرة",
-   "title_en": "Before the code",
-   "items": [
-    "اضبط n على أربعة واتبع التنفيذ",
-    "رتّب المقاطع بعدد الدورات لا بالسطور",
-    "لا تخزّن المتتالية حين يكفي حدّان"
-   ],
-   "narration": "الطريق إلى هذه التمارين يبدأ بضبط n على أربعة وكتابة ما يصير إليه المتغيّر بعد كل دورة، لأن الترتيب وحده لا يكشف التعقيد. ثم تُرتَّب المقاطع بعدد الدورات، وتُحفظ القيم القديمة قبل تحديثها في فيبوناتشي حتى لا يُكتب فوق قيمة لم تُستعمل بعد.",
-   "duration": 29.66,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "hello-algo-computational-complexity--exercises-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "بنى البيانات",
-   "title_en": "Data Structures",
-   "title_px": 88,
-   "byline": "الفصل الثالث · بنى البيانات",
-   "url": "/book/hello-algo/chapter_data_structure/index/",
-   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "narration": "في الفصل التالي بنى البيانات: ما هي، وكيف تختلف عن بعضها.",
-   "reveal_at": "auto",
-   "duration": 7.59
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hello-algo-computational-complexity--exercises-p01",
+      "kicker": "مراجعة المفاهيم",
+      "kicker_en": "Concept review",
+      "title": "التكرار والتعاود",
+      "title_en": "Iteration and recursion",
+      "items": [
+        "دالتان تحسبان المجموع نفسه بطريقتين",
+        "الحلقة تكرّر، والاستدعاء يعود إلى نفسه",
+        "ثم ثلاثة مقاطع شيفرة تنتظر الترتيب"
+      ],
+      "narration": "تبدأ مراجعة المفاهيم بدالتين تحسبان المجموع من واحد إلى n، واحدة بحلقة والأخرى باستدعاء يعود إلى نفسه. والمطلوب أن تُتبع خطوات التنفيذ الفعلية حين تكون n أربعة، ثم تُرتَّب ثلاثة مقاطع شيفرة من الأقل تعقيدًا إلى الأعلى، ويُقال أي الطريقتين في عكس المصفوفة يستهلك مساحة أقل.",
+      "duration": 31.72,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-computational-complexity--exercises-p02",
+      "kicker": "الإجابات",
+      "kicker_en": "The answers",
+      "title": "الزمن والمساحة",
+      "title_en": "Time and space",
+      "items": [
+        "الحلقة تعمل n مرة، والتعاود يعود n مرة",
+        "المقطع الذي ينصّف n في كل دورة هو اللوغاريتمي",
+        "العكس بمصفوفة مساعدة خطّي، وبمؤشرين ثابت"
+      ],
+      "narration": "الحلقة تجمع في n دورة، والتعاود ينزل بالوسيطة من أربعة إلى واحد ثم يعود يجمع. والمقاطع الثلاثة تُرتَّب بحسب عدد الدورات لا بحسب طول الشيفرة، فالمقطع الذي ينصّف n في كل دورة يسبق الخطّي ويسبق المربّع. والعكس بمصفوفة مساعدة يأخذ مساحة خطّية، والعكس بمؤشرين يعمل في المكان بمساحة ثابتة.",
+      "duration": 33.79,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-computational-complexity--exercises-p03",
+      "kicker": "التمارين البرمجية",
+      "kicker_en": "Programming exercises",
+      "title": "فيبوناتشي بحلقة",
+      "title_en": "Fibonacci in a loop",
+      "items": [
+        "احسب الحد رقم n من فيبوناتشي",
+        "بحلقة لا باستدعاء متكرّر",
+        "بلا دالة جاهزة في اللغة"
+      ],
+      "narration": "التمرين البرمجي يطلب حساب الحد رقم n من متتالية فيبوناتشي بحلقة، مع حالتين تُعالجان على حدة هما صفر وواحد. والشرط أن يُحتفظ في كل خطوة بحدّين فقط، فالحد التالي مجموع الحدّين السابقين، ولا حاجة إلى تخزين المتتالية كاملة، وهذا ما يجعل الزمن خطّيًا والمساحة ثابتة.",
+      "duration": 31.03,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-computational-complexity--exercises-p04",
+      "kicker": "الطريق",
+      "kicker_en": "The way in",
+      "title": "قبل أن تكتب الشيفرة",
+      "title_en": "Before the code",
+      "items": [
+        "اضبط n على أربعة واتبع التنفيذ",
+        "رتّب المقاطع بعدد الدورات لا بالسطور",
+        "لا تخزّن المتتالية حين يكفي حدّان"
+      ],
+      "narration": "الطريق إلى هذه التمارين يبدأ بضبط n على أربعة وكتابة ما يصير إليه المتغيّر بعد كل دورة، لأن الترتيب وحده لا يكشف التعقيد. ثم تُرتَّب المقاطع بعدد الدورات، وتُحفظ القيم القديمة قبل تحديثها في فيبوناتشي حتى لا يُكتب فوق قيمة لم تُستعمل بعد.",
+      "duration": 29.66,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "hello-algo-computational-complexity--exercises-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "بنى البيانات",
+      "title_en": "Data Structures",
+      "title_px": 88,
+      "byline": "الفصل الثالث · بنى البيانات",
+      "url": "/book/hello-algo/chapter_data_structure/index/",
+      "note": "Hello Algo — krahets · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
+      "narration": "في الفصل التالي بنى البيانات: ما هي، وكيف تختلف عن بعضها.",
+      "reveal_at": "auto",
+      "duration": 7.59
+    }
+  ]
 }

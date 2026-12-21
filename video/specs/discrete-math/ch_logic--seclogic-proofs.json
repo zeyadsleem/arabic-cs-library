@@ -1,202 +1,202 @@
 {
- "id": "discrete-math/ch_logic--seclogic-proofs",
- "book": "discrete-math",
- "title": "Proofs (البراهين)",
- "head_left": "Discrete Mathematics (الرياضيات المتقطعة)",
- "head_right": "Section 1.4 · Proofs (القسم 1.4 · البراهين)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 2.23
- },
- "provenance": {
-  "page": "content/discrete-math/ch_logic--seclogic-proofs.md",
-  "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "title",
-   "id": "discrete-math-ch_logic--seclogic-proofs-p01",
-   "eyebrow": "Discrete Mathematics: An Open Introduction",
-   "eyebrow_en": "",
-   "title": "البراهين",
-   "title_en": "Proofs",
-   "title_px": 104,
-   "byline": "الفصل الأول · القسم 1.4 · أوسكار ليفن",
-   "lede": "البرهان المباشر، والبرهان بنقيض المضمون، والبرهان بالتناقض: ثلاثة قوالب ونقد البرهان الخاطئ.",
-   "stats": [
+  "id": "discrete-math/ch_logic--seclogic-proofs",
+  "book": "discrete-math",
+  "title": "Proofs (البراهين)",
+  "head_left": "Discrete Mathematics (الرياضيات المتقطعة)",
+  "head_right": "Section 1.4 · Proofs (القسم 1.4 · البراهين)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 2.23
+  },
+  "provenance": {
+    "page": "content/discrete-math/ch_logic--seclogic-proofs.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
     {
-     "value": "3",
-     "label": "قوالب"
+      "template": "title",
+      "id": "discrete-math-ch_logic--seclogic-proofs-p01",
+      "eyebrow": "Discrete Mathematics: An Open Introduction",
+      "eyebrow_en": "",
+      "title": "البراهين",
+      "title_en": "Proofs",
+      "title_px": 104,
+      "byline": "الفصل الأول · القسم 1.4 · أوسكار ليفن",
+      "lede": "البرهان المباشر، والبرهان بنقيض المضمون، والبرهان بالتناقض: ثلاثة قوالب ونقد البرهان الخاطئ.",
+      "stats": [
+        {
+          "value": "3",
+          "label": "قوالب"
+        },
+        {
+          "value": "1.4",
+          "label": "القسم"
+        },
+        {
+          "value": "1742",
+          "label": "سنة حدس غولدباخ"
+        }
+      ],
+      "reveal_at": "auto",
+      "duration": 20.8,
+      "narration": "القسم الرابع: البراهين. ثلاثة قوالب: المباشر، وبنقيض المضمون، وبالتناقض. وفيه حدس غولدباخ الذي تحقّقت منه الحواسيب ولم يُبرهن، ومهارة نقد البرهان الخاطئ وتشخيص الخطأ. فالمهارة تُبنى بالتمرين."
     },
     {
-     "value": "1.4",
-     "label": "القسم"
+      "template": "section",
+      "id": "discrete-math-ch_logic--seclogic-proofs-p02",
+      "kicker": "الغاية",
+      "title": "لماذا البرهان",
+      "title_en": "Why prove",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "إقناع العالم بالضرورة",
+        "لا بالمثال",
+        "وهو عمل شاقّ بلا طريق مضمون"
+      ],
+      "narration": "من لا يؤمن بأن في الرياضيات إبداعًا لم يجرّب كتابة البراهين قط. فإيجاد طريقة لإقناع العالم بأن عبارة ما بالضرورة صادقة عمل عظيم، وغالبًا بالغ الصعوبة، ولا يوجد طريق مضمون للنجاح في البحث عن البراهين. فالمهارة هنا تُبنى بالتمرين لا بقاعدة تُحفظ.",
+      "reveal_at": "auto",
+      "duration": 32.0,
+      "kicker_en": "Aim"
     },
     {
-     "value": "1742",
-     "label": "سنة حدس غولدباخ"
+      "template": "section",
+      "id": "discrete-math-ch_logic--seclogic-proofs-p03",
+      "kicker": "غولدباخ",
+      "title": "حدس غولدباخ",
+      "title_en": "Goldbach",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "كل زوجي أكبر من 2 مجموع أوليين",
+        "تحقّقت منه الحواسيب إلى حدّ كبير",
+        "ولا برهان له بعد"
+      ],
+      "narration": "في صيف عام ألف وسبعمئة واثنين وأربعين تساءل غولدباخ هل يمكن كتابة كل عدد صحيح زوجي أكبر من اثنين على صورة مجموع عددين أوليين. وبعد قرون ما زلنا لا نملك برهانًا، وقد تحقّقت الحواسيب من الحدس لكل الأعداد الأصغر من أربعة في عشرة أس ثمانية عشر. فالمثال يبيّن الفرق بين التحقّق والبرهان.",
+      "reveal_at": "auto",
+      "duration": 32.0,
+      "kicker_en": "Goldbach"
+    },
+    {
+      "template": "section",
+      "id": "discrete-math-ch_logic--seclogic-proofs-p04",
+      "kicker": "المباشر",
+      "title": "البرهان المباشر",
+      "title_en": "Direct proof",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "افترض الفرضية",
+        "واتّجه إلى النتيجة",
+        "بخطوات منطقية"
+      ],
+      "narration": "البرهان المباشر يبدأ بافتراض الفرضية وينتقل منها بخطوات منطقية إلى النتيجة. وهو أبسط القوالب وأكثرها استعمالًا. ففي عبارة تبدأ بمكمِّم كليّ تبدأ بقولك: لتكن ن عددًا صحيحًا اعتباطيًّا، ثم تفترض جزء الشرط، ثم تسعى إلى إيجاد ما يطلبه النتيجة.",
+      "reveal_at": "auto",
+      "duration": 30.0,
+      "kicker_en": "Direct"
+    },
+    {
+      "template": "section",
+      "id": "discrete-math-ch_logic--seclogic-proofs-p05",
+      "kicker": "نقيض المضمون",
+      "title": "البرهان بنقيض المضمون",
+      "title_en": "Contrapositive",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "اثبت عكس المقابل",
+        "فتثبت الأصل",
+        "لأنهما متكافئان"
+      ],
+      "narration": "البرهان بنقيض المضمون يعتمد على أن الاستلزام وعكس المقابل متكافئان. فبدل أن تثبت أن P تستلزم Q، تثبت أن نفي Q يستلزم نفي P. ويكون هذا أسهل كثيرًا حين تكون الفرضية الأصلية صعبة الاستعمال. فاختيار القالب هنا قرار استراتيجي لا شكلي.",
+      "reveal_at": "auto",
+      "duration": 31.5,
+      "kicker_en": "Contrapositive"
+    },
+    {
+      "template": "section",
+      "id": "discrete-math-ch_logic--seclogic-proofs-p06",
+      "kicker": "التناقض",
+      "title": "البرهان بالتناقض",
+      "title_en": "Contradiction",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "افترض نفي العبارة",
+        "واستنتج تناقضًا",
+        "فيثبت الأصل"
+      ],
+      "narration": "البرهان بالتناقض يفترض نفي العبارة التي تريد إثباتها، ثم يستنتج تناقضًا، فيثبت الأصل. والمفتاح أن تصوغ النفي صحيحًا: خطأ واحد في النفي يفسد البرهان كله. وقد رأيت في القسم السابق كيف يُنفى الاستلزام والمكمِّم، وهنا يُستعمل ذلك عمليًّا.",
+      "reveal_at": "auto",
+      "duration": 29.2,
+      "kicker_en": "Contradiction"
+    },
+    {
+      "template": "section",
+      "id": "discrete-math-ch_logic--seclogic-proofs-p07",
+      "kicker": "النقد",
+      "title": "أوجه القصور",
+      "title_en": "What goes wrong",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "هل الخلل في المنطق",
+        "أم في المفاهيم",
+        "فالتشخيص نصف التصحيح"
+      ],
+      "narration": "الهدف الثاني للقسم أن تحدّد أوجه القصور في برهان خاطئ، وأن تحدّد ما إذا كانت في المنطق أم في المفاهيم الرياضية. فهذان نوعان مختلفان من الخطأ: الأول يُصلَح بتعديل الخطوات، والثاني بمراجعة التعريفات. ومن لم يفرّق بينهما أعاد الخطأ نفسه.",
+      "reveal_at": "auto",
+      "duration": 30.8,
+      "kicker_en": "Critique"
+    },
+    {
+      "template": "takeaway",
+      "id": "discrete-math-ch_logic--seclogic-proofs-p08",
+      "eyebrow": "خلاصة القسم",
+      "eyebrow_en": "What stays with you",
+      "title": "ثلاثة قوالب",
+      "title_en": "Three templates",
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "مباشر",
+        "وبنقيض المضمون",
+        "وبالتناقض"
+      ],
+      "narration": "الخلاصة: ثمّة ثلاثة قوالب للبرهان: المباشر، وبنقيض المضمون، وبالتناقض. واختيار القالب استراتيجية لا شكل، والنفي الصحيح شرط في الثالث. ومعها مهارة نقد البرهان وتشخيص موضع الخطأ.",
+      "reveal_at": "auto",
+      "duration": 20.0
+    },
+    {
+      "template": "closing",
+      "id": "discrete-math-ch_logic--seclogic-proofs-p09",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "البراهين حول البنى المنفصلة",
+      "title_en": "Proofs about Discrete Structures",
+      "title_px": 92,
+      "byline": "القسم التالي · البراهين حول البنى المنفصلة",
+      "url": "/book/discrete-math/ch_logic/seclogic-structures/",
+      "note": "الرياضيات المتقطعة: مقدمة مفتوحة — Oscar Levin · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
+      "narration": "في القسم التالي البراهين حول البنى المنفصلة.",
+      "reveal_at": "auto",
+      "duration": 18
     }
-   ],
-   "reveal_at": "auto",
-   "duration": 20.8,
-   "narration": "القسم الرابع: البراهين. ثلاثة قوالب: المباشر، وبنقيض المضمون، وبالتناقض. وفيه حدس غولدباخ الذي تحقّقت منه الحواسيب ولم يُبرهن، ومهارة نقد البرهان الخاطئ وتشخيص الخطأ. فالمهارة تُبنى بالتمرين."
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_logic--seclogic-proofs-p02",
-   "kicker": "الغاية",
-   "title": "لماذا البرهان",
-   "title_en": "Why prove",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "إقناع العالم بالضرورة",
-    "لا بالمثال",
-    "وهو عمل شاقّ بلا طريق مضمون"
-   ],
-   "narration": "من لا يؤمن بأن في الرياضيات إبداعًا لم يجرّب كتابة البراهين قط. فإيجاد طريقة لإقناع العالم بأن عبارة ما بالضرورة صادقة عمل عظيم، وغالبًا بالغ الصعوبة، ولا يوجد طريق مضمون للنجاح في البحث عن البراهين. فالمهارة هنا تُبنى بالتمرين لا بقاعدة تُحفظ.",
-   "reveal_at": "auto",
-   "duration": 32.0,
-   "kicker_en": "Aim"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_logic--seclogic-proofs-p03",
-   "kicker": "غولدباخ",
-   "title": "حدس غولدباخ",
-   "title_en": "Goldbach",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "كل زوجي أكبر من 2 مجموع أوليين",
-    "تحقّقت منه الحواسيب إلى حدّ كبير",
-    "ولا برهان له بعد"
-   ],
-   "narration": "في صيف عام ألف وسبعمئة واثنين وأربعين تساءل غولدباخ هل يمكن كتابة كل عدد صحيح زوجي أكبر من اثنين على صورة مجموع عددين أوليين. وبعد قرون ما زلنا لا نملك برهانًا، وقد تحقّقت الحواسيب من الحدس لكل الأعداد الأصغر من أربعة في عشرة أس ثمانية عشر. فالمثال يبيّن الفرق بين التحقّق والبرهان.",
-   "reveal_at": "auto",
-   "duration": 32.0,
-   "kicker_en": "Goldbach"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_logic--seclogic-proofs-p04",
-   "kicker": "المباشر",
-   "title": "البرهان المباشر",
-   "title_en": "Direct proof",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "افترض الفرضية",
-    "واتّجه إلى النتيجة",
-    "بخطوات منطقية"
-   ],
-   "narration": "البرهان المباشر يبدأ بافتراض الفرضية وينتقل منها بخطوات منطقية إلى النتيجة. وهو أبسط القوالب وأكثرها استعمالًا. ففي عبارة تبدأ بمكمِّم كليّ تبدأ بقولك: لتكن ن عددًا صحيحًا اعتباطيًّا، ثم تفترض جزء الشرط، ثم تسعى إلى إيجاد ما يطلبه النتيجة.",
-   "reveal_at": "auto",
-   "duration": 30.0,
-   "kicker_en": "Direct"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_logic--seclogic-proofs-p05",
-   "kicker": "نقيض المضمون",
-   "title": "البرهان بنقيض المضمون",
-   "title_en": "Contrapositive",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "اثبت عكس المقابل",
-    "فتثبت الأصل",
-    "لأنهما متكافئان"
-   ],
-   "narration": "البرهان بنقيض المضمون يعتمد على أن الاستلزام وعكس المقابل متكافئان. فبدل أن تثبت أن P تستلزم Q، تثبت أن نفي Q يستلزم نفي P. ويكون هذا أسهل كثيرًا حين تكون الفرضية الأصلية صعبة الاستعمال. فاختيار القالب هنا قرار استراتيجي لا شكلي.",
-   "reveal_at": "auto",
-   "duration": 31.5,
-   "kicker_en": "Contrapositive"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_logic--seclogic-proofs-p06",
-   "kicker": "التناقض",
-   "title": "البرهان بالتناقض",
-   "title_en": "Contradiction",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "افترض نفي العبارة",
-    "واستنتج تناقضًا",
-    "فيثبت الأصل"
-   ],
-   "narration": "البرهان بالتناقض يفترض نفي العبارة التي تريد إثباتها، ثم يستنتج تناقضًا، فيثبت الأصل. والمفتاح أن تصوغ النفي صحيحًا: خطأ واحد في النفي يفسد البرهان كله. وقد رأيت في القسم السابق كيف يُنفى الاستلزام والمكمِّم، وهنا يُستعمل ذلك عمليًّا.",
-   "reveal_at": "auto",
-   "duration": 29.2,
-   "kicker_en": "Contradiction"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_logic--seclogic-proofs-p07",
-   "kicker": "النقد",
-   "title": "أوجه القصور",
-   "title_en": "What goes wrong",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "هل الخلل في المنطق",
-    "أم في المفاهيم",
-    "فالتشخيص نصف التصحيح"
-   ],
-   "narration": "الهدف الثاني للقسم أن تحدّد أوجه القصور في برهان خاطئ، وأن تحدّد ما إذا كانت في المنطق أم في المفاهيم الرياضية. فهذان نوعان مختلفان من الخطأ: الأول يُصلَح بتعديل الخطوات، والثاني بمراجعة التعريفات. ومن لم يفرّق بينهما أعاد الخطأ نفسه.",
-   "reveal_at": "auto",
-   "duration": 30.8,
-   "kicker_en": "Critique"
-  },
-  {
-   "template": "takeaway",
-   "id": "discrete-math-ch_logic--seclogic-proofs-p08",
-   "eyebrow": "خلاصة القسم",
-   "eyebrow_en": "What stays with you",
-   "title": "ثلاثة قوالب",
-   "title_en": "Three templates",
-   "item_px": 38,
-   "item_pad": 20,
-   "items": [
-    "مباشر",
-    "وبنقيض المضمون",
-    "وبالتناقض"
-   ],
-   "narration": "الخلاصة: ثمّة ثلاثة قوالب للبرهان: المباشر، وبنقيض المضمون، وبالتناقض. واختيار القالب استراتيجية لا شكل، والنفي الصحيح شرط في الثالث. ومعها مهارة نقد البرهان وتشخيص موضع الخطأ.",
-   "reveal_at": "auto",
-   "duration": 20.0
-  },
-  {
-   "template": "closing",
-   "id": "discrete-math-ch_logic--seclogic-proofs-p09",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "البراهين حول البنى المنفصلة",
-   "title_en": "Proofs about Discrete Structures",
-   "title_px": 92,
-   "byline": "القسم التالي · البراهين حول البنى المنفصلة",
-   "url": "/book/discrete-math/ch_logic/seclogic-structures/",
-   "note": "الرياضيات المتقطعة: مقدمة مفتوحة — Oscar Levin (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "narration": "في القسم التالي البراهين حول البنى المنفصلة.",
-   "reveal_at": "auto",
-   "duration": 18
-  }
- ]
+  ]
 }

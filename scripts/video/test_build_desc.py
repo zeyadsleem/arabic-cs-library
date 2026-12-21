@@ -20,7 +20,9 @@ from scripts.video import qc, derive_book_credits
 
 MATH = {"book_slug": "mathematics-for-cs",
         "book_label": "الرياضيات لعلوم الحاسوب",
-        "credit": "Lehman, Leighton & Meyer (CC BY-SA 3.0)",
+        # The register's credit is author-only since 21 Dec 2026; the licence id lives in
+        # the ShareAlike sentence, so a credit that carries it is the old shape.
+        "credit": "Lehman, Leighton & Meyer",
         "licence_id": "CC BY-SA 3.0",
         "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/"}
 
@@ -33,8 +35,11 @@ SHIPPED = (f"{WATER_JUG} | الرياضيات لعلوم الحاسوب | "
            "الترجمة العربية · CC BY-SA 3.0 · creativecommons.org/licenses/by-sa/3.0/ | "
            f"الصفحة: {PAGE}")
 
+# The register stopped carrying the licence id on the credit line (21 Dec 2026): the
+# ShareAlike sentence is the only line that does licensing work, so the corrected
+# description carries the credit without the bracketed id, and the id once.
 CORRECTED = (f"{WATER_JUG} | الرياضيات لعلوم الحاسوب | "
-             "Lehman, Leighton & Meyer (CC BY-SA 3.0) | "
+             "Lehman, Leighton & Meyer | "
              "الترجمة العربية · CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/ | "
              f"الصفحة: {PAGE}")
 
@@ -180,3 +185,100 @@ class AuthorCredit(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+# The closing card names its licence once, in the sentence, and the register says
+# the same thing the card prints. The earlier shape of this check compared the
+# registry's author-only credit against required_credit and stopped there, which is
+# how a card could print the licence id twice and still pass: the duplication lived
+# in the note, and nothing read the note.
+#
+# The four assertions below are the standard, not the current state:
+#   1. the register's required_credit carries no bracketed licence id - the sentence
+#      is the only line that does licensing work, so the id lives there and nowhere
+#      else on the card;
+#   2. the card's credit block is required_credit, exactly, once the deed URI that
+#      credit_line appends is set aside;
+#   3. the licence id appears once in the whole note;
+#   4. the id appears in parentheses, the form a licence statement uses and the form
+#      the licence gate reads.
+import re as _re
+from scripts.video import scenes as _scenes
+
+_ISOLATES = "\u2066\u2067\u2068\u2069"
+_ID = _re.compile(r"CC\s+BY(?:[\s-](?:NC|SA|ND))*\s+\d\.\d")
+_URI = _re.compile(r"(?:https?://)?creativecommons\.org/\S+")
+
+
+def _norm(text):
+    text = (text or "").replace("\u00a0", " ")
+    text = "".join(ch for ch in text if ch not in _ISOLATES)
+    # The separator is layout, not content: the card draws the gaps between its blocks,
+    # so the register's typed "·" and the card's drawn one are the same statement.
+    text = text.replace("\u00b7", " ")
+    return " ".join(text.split())
+
+
+class TheCardNamesItsLicenceOnce(unittest.TestCase):
+    """Every ShareAlike closing card, read as the card composes it."""
+
+    @classmethod
+    def setUpClass(cls):
+        import glob
+        import json
+        import os
+        cls.licences = {}
+        with open(build_desc.repo_root() / "video" / "licences.tsv", encoding="utf-8") as handle:
+            for row in csv.DictReader(handle, delimiter="\t"):
+                cls.licences[row["book_slug"]] = row
+        cls.cards = []
+        for path in glob.glob(str(build_desc.repo_root() / "video" / "specs" / "**" / "*.json"),
+                              recursive=True):
+            with open(path, encoding="utf-8") as handle:
+                spec = json.load(handle)
+            book = spec.get("book")
+            row = cls.licences.get(book) or {}
+            if "SA" not in (row.get("licence_id") or ""):
+                continue
+            for scene in spec.get("scenes") or []:
+                if scene.get("template") == "closing":
+                    cls.cards.append((book, os.path.basename(path), scene.get("note") or ""))
+
+    def test_the_register_does_not_repeat_the_id_on_the_credit(self):
+        for book, path, _ in self.cards:
+            row = self.licences[book]
+            with self.subTest(book=book, spec=path):
+                self.assertEqual([], _ID.findall(row.get("required_credit") or ""),
+                                 "the register's required_credit carries a licence id")
+
+    def test_the_note_is_the_register_s_credit(self):
+        """The note minus the URI and the sentence is required_credit, exactly.
+
+        The card splits the note into blocks - the credit, the translation marker, the
+        sentence - and the register writes it as one line, so the comparison is against
+        the whole note with the two pieces the register does not carry removed. What it
+        catches is the thing that went wrong: a credit that gained or lost a clause, or
+        a marker left on the credit line after the register stopped carrying it.
+        """
+        for book, path, note in self.cards:
+            with self.subTest(book=book, spec=path):
+                stripped = _URI.sub(" ", note)
+                stripped = stripped.replace("هذه الترجمة مرخّصة بـ", " ")
+                stripped = _re.sub(r"\([^()]*\)", " ", stripped)
+                required = _URI.sub(" ", self.licences[book].get("required_credit") or "")
+                required = _re.sub(r"\([^()]*\)", " ", required)
+                self.assertEqual(_norm(required), _norm(stripped))
+
+    def test_the_licence_id_prints_once(self):
+        for book, path, note in self.cards:
+            with self.subTest(book=book, spec=path):
+                self.assertEqual(1, len(_ID.findall(note)),
+                                 "the note names the licence %d times: %r"
+                                 % (len(_ID.findall(note)), note))
+
+    def test_the_licence_id_is_parenthesised(self):
+        for book, path, note in self.cards:
+            with self.subTest(book=book, spec=path):
+                bracketed = [m for m in _re.finditer(r"\(([^()]*)\)", note)
+                             if _ID.search(m.group(1))]
+                self.assertTrue(bracketed, "the licence id is not in parentheses: %r" % note)

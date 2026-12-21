@@ -1,148 +1,148 @@
 {
- "id": "mooc/part-11--4-more-recursion-examples",
- "book": "mooc",
- "title": "More Recursion Examples (المزيد من أمثلة التعاود)",
- "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
- "head_right": "Part 11 · Comprehensions and recursion (الجزء 11 · الإدراكات والتعاود)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 3.6
- },
- "scenes": [
-  {
-   "template": "title",
-   "id": "mooc-part-11-4-p01",
-   "eyebrow": "شجرة من عقد",
-   "eyebrow_en": "A tree of nodes",
-   "title": "المزيد من أمثلة التعاود",
-   "title_en": "More Recursion Examples",
-   "title_px": 96,
-   "byline": "الجزء 11 · القسم الرابع · المزيد من أمثلة التعاود",
-   "lede": "عقدة تحمل عقدتين، والتعاود يمرّ على الشجرة كلها بلا حلقة معقّدة.",
-   "stats": [
+  "id": "mooc/part-11--4-more-recursion-examples",
+  "book": "mooc",
+  "title": "More Recursion Examples (المزيد من أمثلة التعاود)",
+  "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+  "head_right": "Part 11 · Comprehensions and recursion (الجزء 11 · الإدراكات والتعاود)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.6
+  },
+  "scenes": [
     {
-     "value": "2",
-     "label": "عقدتان لكل عقدة"
+      "template": "title",
+      "id": "mooc-part-11-4-p01",
+      "eyebrow": "شجرة من عقد",
+      "eyebrow_en": "A tree of nodes",
+      "title": "المزيد من أمثلة التعاود",
+      "title_en": "More Recursion Examples",
+      "title_px": 96,
+      "byline": "الجزء 11 · القسم الرابع · المزيد من أمثلة التعاود",
+      "lede": "عقدة تحمل عقدتين، والتعاود يمرّ على الشجرة كلها بلا حلقة معقّدة.",
+      "stats": [
+        {
+          "value": "2",
+          "label": "عقدتان لكل عقدة"
+        },
+        {
+          "value": "1",
+          "label": "شرط توقف عند الغياب"
+        },
+        {
+          "value": "0",
+          "label": "حاجة إلى حلقة متداخلة"
+        }
+      ],
+      "narration": "الشجرة الثنائية بنية تصفها عقدة تحمل قيمة وعقدتين: يمنى ويسرى، وكل منهما شجرة مثلها. والتعاود هو الطريق الطبيعي للعمل عليها، لأن تعريف الشجرة يشبه تعريف الدالة التي تمرّ عليها.",
+      "reveal_at": "auto",
+      "duration": 18.47
     },
     {
-     "value": "1",
-     "label": "شرط توقف عند الغياب"
+      "template": "section",
+      "id": "mooc-part-11-4-p02",
+      "kicker": "الجزء 11 · القسم الرابع",
+      "kicker_en": "Part 11 · Section 4",
+      "title": "المرور على العقد",
+      "title_en": "Walking the nodes",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "اطبع العقدة",
+        "ثم مرّ على اليسرى",
+        "ثم على اليمنى"
+      ],
+      "narration": "أبسط خوارزمية تطبع كل عقدة: اطبع قيمة العقدة، ثم إن كان لها ابن يسرى فمرّ عليه، ثم إن كان لها ابن يمنى فمرّ عليه. وكل ابن شجرة بنفسها، فتُستدعى الدالة نفسها. وشرط التوقف أن يكون الابن غائبًا.",
+      "code": "def print_nodes(root):\n    print(root.value)\n    if root.left_child is not None:\n        print_nodes(root.left_child)\n    if root.right_child is not None:\n        print_nodes(root.right_child)",
+      "code_caption": "العقدة ثم ابناها",
+      "reveal_at": "auto",
+      "duration": 23.57
     },
     {
-     "value": "0",
-     "label": "حاجة إلى حلقة متداخلة"
+      "template": "section",
+      "id": "mooc-part-11-4-p03",
+      "kicker": "الجزء 11 · القسم الرابع",
+      "kicker_en": "Part 11 · Section 4",
+      "title": "شجرة مرتّبة",
+      "title_en": "A sorted tree",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "الأصغر يسارًا والأكبر يمينًا",
+        "فالبحث ينزل فرعًا واحدًا",
+        "وكل خطوة تُهمل نصف الشجرة"
+      ],
+      "narration": "الشجرة تفيد أكثر حين تُرتَّب: كل ما هو أصغر من العقدة يسارها، وما هو أكبر يمينها. فالبحث عن قيمة ينزل فرعًا واحدًا في كل خطوة، ويُهمل النصف الآخر. وهذا هو البحث الثنائي نفسه، لكن على بنية تُبنى مرة وتُستعمل مرات.",
+      "reveal_at": "auto",
+      "duration": 25.48
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-11-4-p04",
+      "kicker": "الجزء 11 · القسم الرابع",
+      "kicker_en": "Part 11 · Section 4",
+      "title": "من التعاود إلى الأصناف",
+      "title_en": "From recursion to classes",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "شجرة من كائنات",
+        "وطرق تبني وتمرّ",
+        "ومشروع أكبر يختم"
+      ],
+      "narration": "يُختم القسم بمشروع يجمع التعاود والأصناف: شجرة من كائنات موظفين، وطرق تحسب عدد المرؤوسين. وفي المشروع الأخير تبنى صنف مهمة وصنف دفتر طلبات، فترى كيف تتعاون الأصناف على بنية أكبر.",
+      "reveal_at": "auto",
+      "duration": 19.11
+    },
+    {
+      "template": "takeaway",
+      "id": "mooc-part-11-4-p05",
+      "eyebrow": "ما يبقى معك",
+      "eyebrow_en": "What stays with you",
+      "title": "ثلاث قواعد للأشجار",
+      "title_en": "Three rules for trees",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 16,
+      "items": [
+        "العقدة تحمل أبناءها",
+        "والدالة تمرّ على كل ابن",
+        "والتوقف عند الغياب"
+      ],
+      "narration": "خلاصة: العقدة تحمل أبناءها، والدالة تمرّ على كل ابن بنداء جديد، والتوقف عند غياب الابن. وبهذه الثلاث تمرّ على شجرة كاملة بسطور قليلة.",
+      "reveal_at": "auto",
+      "duration": 14.65
+    },
+    {
+      "template": "closing",
+      "id": "mooc-part-11-4-p06",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الدوال كوسائط",
+      "title_en": "Functions as Arguments",
+      "title_px": 84,
+      "byline": "الفيديو الثاني عشر · الدوال كوسائط",
+      "url": "/book/mooc/part-12/1-functions-as-arguments/",
+      "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
+      "narration": "في الجزء الثاني عشر تصير الدالة قيمة تُمرَّر إلى دالة أخرى.",
+      "reveal_at": "auto",
+      "duration": 10.0
     }
-   ],
-   "narration": "الشجرة الثنائية بنية تصفها عقدة تحمل قيمة وعقدتين: يمنى ويسرى، وكل منهما شجرة مثلها. والتعاود هو الطريق الطبيعي للعمل عليها، لأن تعريف الشجرة يشبه تعريف الدالة التي تمرّ عليها.",
-   "reveal_at": "auto",
-   "duration": 18.47
+  ],
+  "provenance": {
+    "page": "content/mooc/part-11--4-more-recursion-examples.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "mooc-part-11-4-p02",
-   "kicker": "الجزء 11 · القسم الرابع",
-   "kicker_en": "Part 11 · Section 4",
-   "title": "المرور على العقد",
-   "title_en": "Walking the nodes",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "اطبع العقدة",
-    "ثم مرّ على اليسرى",
-    "ثم على اليمنى"
-   ],
-   "narration": "أبسط خوارزمية تطبع كل عقدة: اطبع قيمة العقدة، ثم إن كان لها ابن يسرى فمرّ عليه، ثم إن كان لها ابن يمنى فمرّ عليه. وكل ابن شجرة بنفسها، فتُستدعى الدالة نفسها. وشرط التوقف أن يكون الابن غائبًا.",
-   "code": "def print_nodes(root):\n    print(root.value)\n    if root.left_child is not None:\n        print_nodes(root.left_child)\n    if root.right_child is not None:\n        print_nodes(root.right_child)",
-   "code_caption": "العقدة ثم ابناها",
-   "reveal_at": "auto",
-   "duration": 23.57
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-11-4-p03",
-   "kicker": "الجزء 11 · القسم الرابع",
-   "kicker_en": "Part 11 · Section 4",
-   "title": "شجرة مرتّبة",
-   "title_en": "A sorted tree",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "الأصغر يسارًا والأكبر يمينًا",
-    "فالبحث ينزل فرعًا واحدًا",
-    "وكل خطوة تُهمل نصف الشجرة"
-   ],
-   "narration": "الشجرة تفيد أكثر حين تُرتَّب: كل ما هو أصغر من العقدة يسارها، وما هو أكبر يمينها. فالبحث عن قيمة ينزل فرعًا واحدًا في كل خطوة، ويُهمل النصف الآخر. وهذا هو البحث الثنائي نفسه، لكن على بنية تُبنى مرة وتُستعمل مرات.",
-   "reveal_at": "auto",
-   "duration": 25.48
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-11-4-p04",
-   "kicker": "الجزء 11 · القسم الرابع",
-   "kicker_en": "Part 11 · Section 4",
-   "title": "من التعاود إلى الأصناف",
-   "title_en": "From recursion to classes",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "شجرة من كائنات",
-    "وطرق تبني وتمرّ",
-    "ومشروع أكبر يختم"
-   ],
-   "narration": "يُختم القسم بمشروع يجمع التعاود والأصناف: شجرة من كائنات موظفين، وطرق تحسب عدد المرؤوسين. وفي المشروع الأخير تبنى صنف مهمة وصنف دفتر طلبات، فترى كيف تتعاون الأصناف على بنية أكبر.",
-   "reveal_at": "auto",
-   "duration": 19.11
-  },
-  {
-   "template": "takeaway",
-   "id": "mooc-part-11-4-p05",
-   "eyebrow": "ما يبقى معك",
-   "eyebrow_en": "What stays with you",
-   "title": "ثلاث قواعد للأشجار",
-   "title_en": "Three rules for trees",
-   "title_px": 76,
-   "item_px": 34,
-   "item_pad": 16,
-   "items": [
-    "العقدة تحمل أبناءها",
-    "والدالة تمرّ على كل ابن",
-    "والتوقف عند الغياب"
-   ],
-   "narration": "خلاصة: العقدة تحمل أبناءها، والدالة تمرّ على كل ابن بنداء جديد، والتوقف عند غياب الابن. وبهذه الثلاث تمرّ على شجرة كاملة بسطور قليلة.",
-   "reveal_at": "auto",
-   "duration": 14.65
-  },
-  {
-   "template": "closing",
-   "id": "mooc-part-11-4-p06",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "الدوال كوسائط",
-   "title_en": "Functions as Arguments",
-   "title_px": 84,
-   "byline": "الفيديو الثاني عشر · الدوال كوسائط",
-   "url": "/book/mooc/part-12/1-functions-as-arguments/",
-   "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "narration": "في الجزء الثاني عشر تصير الدالة قيمة تُمرَّر إلى دالة أخرى.",
-   "reveal_at": "auto",
-   "duration": 10.0
-  }
- ],
- "provenance": {
-  "page": "content/mooc/part-11--4-more-recursion-examples.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

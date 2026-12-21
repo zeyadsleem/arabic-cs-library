@@ -1,137 +1,137 @@
 {
- "id": "learn-ocaml/dynamic-programming",
- "book": "learn-ocaml",
- "title": "Dynamic Programming and Memoization (البرمجة الديناميكية)",
- "head_left": "Learn Programming with OCaml (تعلّم البرمجة بلغة OCaml)",
- "head_right": "Learn Programming with OCaml · 11 (الفصل الحادي عشر)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/learn-ocaml/dynamic-programming--index.md",
-  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "learn-ocaml-dynamic-programming-index-p01",
-   "kicker": "الفكرة",
-   "kicker_en": "The idea",
-   "title": "احفظ ما حسبته",
-   "title_en": "Keep what you computed",
-   "items": [
-    "المسألة تنقسم إلى مسائل أصغر",
-    "وتتكرّر نفس المسائل",
-    "فالحفظ يوفّر التكرار"
-   ],
-   "narration": "الفكرة الأساسية أنّ المسألة تنقسم إلى مسائل أصغر، وأنّ نفس المسائل الصغيرة تتكرّر. فإذا حُفظت نتيجة كل مسألة صغيرة مرّة واحدة، اختفى التكرار الذي يجعل الحلّ الساذج بطيئًا.",
-   "duration": 17.5,
-   "reveal_at": "auto"
+  "id": "learn-ocaml/dynamic-programming",
+  "book": "learn-ocaml",
+  "title": "Dynamic Programming and Memoization (البرمجة الديناميكية)",
+  "head_left": "Learn Programming with OCaml (تعلّم البرمجة بلغة OCaml)",
+  "head_right": "Learn Programming with OCaml · 11 (الفصل الحادي عشر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
   },
-  {
-   "template": "section",
-   "id": "learn-ocaml-dynamic-programming-index-p02",
-   "kicker": "الحفظ الآلي",
-   "kicker_en": "Memoization",
-   "title": "دالّة تُغلَّف",
-   "title_en": "A function, wrapped",
-   "items": [
-    "الدالّة تبقى كما هي",
-    "والغلاف يحفظ النتائج",
-    "فلا تتغيّر الشيفرة"
-   ],
-   "narration": "الحفظ الآلي يغلّف الدالّة كما هي: الغلاف يسجّل النتيجة لكل مدخل، وقبل الحساب يسأل إن كانت محفوظة. وبه لا تتغيّر الشيفرة إلّا في الغلاف، وهذا ما يجعل التحويل رخيصًا.",
-   "duration": 18.1,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "learn-ocaml-dynamic-programming-index-p03",
-   "kicker": "الفرق",
-   "kicker_en": "The difference",
-   "title": "من أعلى إلى أسفل أو العكس",
-   "title_en": "Top-down or bottom-up",
-   "items": [
-    "الحفظ يبدأ من المسألة الكبرى",
-    "والبرمجة الديناميكية من الصغرى",
-    "والنتيجة نفسها بكلفتين مختلفتين"
-   ],
-   "narration": "الفرق بينهما في الاتجاه: الحفظ يبدأ من المسألة الكبرى وينزل عند الحاجة، والبرمجة الديناميكية تبدأ من المسائل الصغرى وتبني حتى الكبرى. والنتيجة واحدة، والكلفة تختلف في الذاكرة وفي عدد الحالات المحسوبة.",
-   "duration": 19.4,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/learn-ocaml/dynamic-programming--index.md",
+    "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "learn-ocaml-dynamic-programming-index-p04",
-   "kicker": "التجزئة",
-   "kicker_en": "Hash-consing",
-   "title": "قيمة واحدة للشيء الواحد",
-   "title_en": "One value per thing",
-   "items": [
-    "القيم المتساوية تُشارك التمثيل",
-    "فالمقارنة تصير بالعنوان",
-    "والذاكرة تصغر"
-   ],
-   "narration": "التجزئة تضمن أنّ القيم المتساوية تُشارك التمثيل نفسه، فتصير المقارنة بالعنوان لا بالمحتوى، وتصغر الذاكرة. وهي الفكرة التي تُبنى عليها البنى الدائمة في الفصول السابقة.",
-   "duration": 15.6,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "section",
-   "id": "learn-ocaml-dynamic-programming-index-p05",
-   "kicker": "متى تُستعمل",
-   "kicker_en": "When to use it",
-   "title": "حين تتكرّر المسائل",
-   "title_en": "When subproblems repeat",
-   "items": [
-    "لا تفيد إن لم تتكرّر",
-    "وتكلّف ذاكرة",
-    "والتحليل قبل التطبيق"
-   ],
-   "narration": "هذان الأسلوبان لا يفيدان إن لم تتكرّر المسائل الصغيرة، ويكلّفان ذاكرة. ولهذا يبدأ الحلّ بتحليل: هل تتكرّر المسائل؟ وكم حالة؟ وما حجم الذاكرة؟ ثم يُختار الأسلوب، لا العكس.",
-   "duration": 17.5,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "section",
-   "id": "learn-ocaml-dynamic-programming-index-p06",
-   "kicker": "التمارين",
-   "kicker_en": "Exercises",
-   "title": "من العودية إلى الجدول",
-   "title_en": "Recursion to table",
-   "items": [
-    "مسائل تُحلّ بالحفظ",
-    "وأخرى بالجدول",
-    "ومقارنة بين الحلّين"
-   ],
-   "narration": "تمارين الفصل تطلب حلّ المسألة مرّتين: مرّة بالحفظ ومرّة بالجدول، ثم مقارنة الحلّين في الزمن والذاكرة. والمقارنة هي الدرس، لأنّ الأسلوبين ليسا بديلين متساويين.",
-   "duration": 15.0,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "learn-ocaml-dynamic-programming-index-p07",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "خوارزميات الترتيب",
-   "title_en": "Sorting Algorithms",
-   "byline": "الفصل التالي · خوارزميات الترتيب",
-   "url": "/book/learn-ocaml/sorting/index/",
-   "note": "تعلّم البرمجة بلغة OCaml — Sylvain Conchon and Jean-Christophe Filliâtre (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-SA 4.0",
-   "narration": "في الفصل القادم ننتقل إلى خوارزميات الترتيب: أربع خوارزميات، وتعقيد أمثل، وتقييم تجريبي.",
-   "reveal_at": "auto",
-   "duration": 14
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "learn-ocaml-dynamic-programming-index-p01",
+      "kicker": "الفكرة",
+      "kicker_en": "The idea",
+      "title": "احفظ ما حسبته",
+      "title_en": "Keep what you computed",
+      "items": [
+        "المسألة تنقسم إلى مسائل أصغر",
+        "وتتكرّر نفس المسائل",
+        "فالحفظ يوفّر التكرار"
+      ],
+      "narration": "الفكرة الأساسية أنّ المسألة تنقسم إلى مسائل أصغر، وأنّ نفس المسائل الصغيرة تتكرّر. فإذا حُفظت نتيجة كل مسألة صغيرة مرّة واحدة، اختفى التكرار الذي يجعل الحلّ الساذج بطيئًا.",
+      "duration": 17.5,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "learn-ocaml-dynamic-programming-index-p02",
+      "kicker": "الحفظ الآلي",
+      "kicker_en": "Memoization",
+      "title": "دالّة تُغلَّف",
+      "title_en": "A function, wrapped",
+      "items": [
+        "الدالّة تبقى كما هي",
+        "والغلاف يحفظ النتائج",
+        "فلا تتغيّر الشيفرة"
+      ],
+      "narration": "الحفظ الآلي يغلّف الدالّة كما هي: الغلاف يسجّل النتيجة لكل مدخل، وقبل الحساب يسأل إن كانت محفوظة. وبه لا تتغيّر الشيفرة إلّا في الغلاف، وهذا ما يجعل التحويل رخيصًا.",
+      "duration": 18.1,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "learn-ocaml-dynamic-programming-index-p03",
+      "kicker": "الفرق",
+      "kicker_en": "The difference",
+      "title": "من أعلى إلى أسفل أو العكس",
+      "title_en": "Top-down or bottom-up",
+      "items": [
+        "الحفظ يبدأ من المسألة الكبرى",
+        "والبرمجة الديناميكية من الصغرى",
+        "والنتيجة نفسها بكلفتين مختلفتين"
+      ],
+      "narration": "الفرق بينهما في الاتجاه: الحفظ يبدأ من المسألة الكبرى وينزل عند الحاجة، والبرمجة الديناميكية تبدأ من المسائل الصغرى وتبني حتى الكبرى. والنتيجة واحدة، والكلفة تختلف في الذاكرة وفي عدد الحالات المحسوبة.",
+      "duration": 19.4,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "learn-ocaml-dynamic-programming-index-p04",
+      "kicker": "التجزئة",
+      "kicker_en": "Hash-consing",
+      "title": "قيمة واحدة للشيء الواحد",
+      "title_en": "One value per thing",
+      "items": [
+        "القيم المتساوية تُشارك التمثيل",
+        "فالمقارنة تصير بالعنوان",
+        "والذاكرة تصغر"
+      ],
+      "narration": "التجزئة تضمن أنّ القيم المتساوية تُشارك التمثيل نفسه، فتصير المقارنة بالعنوان لا بالمحتوى، وتصغر الذاكرة. وهي الفكرة التي تُبنى عليها البنى الدائمة في الفصول السابقة.",
+      "duration": 15.6,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "learn-ocaml-dynamic-programming-index-p05",
+      "kicker": "متى تُستعمل",
+      "kicker_en": "When to use it",
+      "title": "حين تتكرّر المسائل",
+      "title_en": "When subproblems repeat",
+      "items": [
+        "لا تفيد إن لم تتكرّر",
+        "وتكلّف ذاكرة",
+        "والتحليل قبل التطبيق"
+      ],
+      "narration": "هذان الأسلوبان لا يفيدان إن لم تتكرّر المسائل الصغيرة، ويكلّفان ذاكرة. ولهذا يبدأ الحلّ بتحليل: هل تتكرّر المسائل؟ وكم حالة؟ وما حجم الذاكرة؟ ثم يُختار الأسلوب، لا العكس.",
+      "duration": 17.5,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "learn-ocaml-dynamic-programming-index-p06",
+      "kicker": "التمارين",
+      "kicker_en": "Exercises",
+      "title": "من العودية إلى الجدول",
+      "title_en": "Recursion to table",
+      "items": [
+        "مسائل تُحلّ بالحفظ",
+        "وأخرى بالجدول",
+        "ومقارنة بين الحلّين"
+      ],
+      "narration": "تمارين الفصل تطلب حلّ المسألة مرّتين: مرّة بالحفظ ومرّة بالجدول، ثم مقارنة الحلّين في الزمن والذاكرة. والمقارنة هي الدرس، لأنّ الأسلوبين ليسا بديلين متساويين.",
+      "duration": 15.0,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "learn-ocaml-dynamic-programming-index-p07",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "خوارزميات الترتيب",
+      "title_en": "Sorting Algorithms",
+      "byline": "الفصل التالي · خوارزميات الترتيب",
+      "url": "/book/learn-ocaml/sorting/index/",
+      "note": "تعلّم البرمجة بلغة OCaml — Sylvain Conchon and Jean-Christophe Filliâtre · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 4.0)",
+      "narration": "في الفصل القادم ننتقل إلى خوارزميات الترتيب: أربع خوارزميات، وتعقيد أمثل، وتقييم تجريبي.",
+      "reveal_at": "auto",
+      "duration": 14
+    }
+  ]
 }

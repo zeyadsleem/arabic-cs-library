@@ -211,7 +211,7 @@
       "title_px": 76,
       "byline": "الأساسيات · الوحدة الثانية · خارطة طريق DevOps",
       "url": "/book/devops-roadmap/foundations/module-02/",
-      "note": "خارطة طريق DevOps الديناميكية — DevOps Hive (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-SA 4.0",
+      "note": "خارطة طريق DevOps الديناميكية — DevOps Hive · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 4.0)",
       "narration": "في الوحدة التالية ننتقل إلى الأساسيات العملية: Python وأدوات التطوير، ثم Git. وبعدها Linux والبرمجة النصية بـ Bash، وأساسيات Docker.",
       "reveal_at": "auto",
       "duration": 11.08

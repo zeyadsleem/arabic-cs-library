@@ -1,126 +1,126 @@
 {
- "id": "nand2tetris-2/project12--index",
- "book": "nand2tetris-2",
- "title": "Project 12: The Operating System (المشروع 12: نظام التشغيل)",
- "head_left": "Nand2Tetris — الجزء الثاني",
- "head_right": "Project 12: The Operating System (المشروع 12: نظام التشغيل)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0
- },
- "provenance": {
-  "page": "content/nand2tetris-2/project12--index.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "title",
-   "id": "n2t2-p12-p01",
-   "eyebrow": "من الجزء الثاني",
-   "eyebrow_en": "Part II",
-   "title": "نظام التشغيل",
-   "title_px": 96,
-   "title_en": "The operating system",
-   "byline": "المشروع 12 · نظام التشغيل",
-   "lede": "الطبقة التي تسدّ الفجوة بين العتاد والبرامج.",
-   "stats": [
+  "id": "nand2tetris-2/project12--index",
+  "book": "nand2tetris-2",
+  "title": "Project 12: The Operating System (المشروع 12: نظام التشغيل)",
+  "head_left": "Nand2Tetris — الجزء الثاني",
+  "head_right": "Project 12: The Operating System (المشروع 12: نظام التشغيل)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "content/nand2tetris-2/project12--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
     {
-     "value": "1",
-     "label": "نظام تشغيل Jack OS"
+      "template": "title",
+      "id": "n2t2-p12-p01",
+      "eyebrow": "من الجزء الثاني",
+      "eyebrow_en": "Part II",
+      "title": "نظام التشغيل",
+      "title_px": 96,
+      "title_en": "The operating system",
+      "byline": "المشروع 12 · نظام التشغيل",
+      "lede": "الطبقة التي تسدّ الفجوة بين العتاد والبرامج.",
+      "stats": [
+        {
+          "value": "1",
+          "label": "نظام تشغيل Jack OS"
+        },
+        {
+          "value": "2",
+          "label": "خدمات: عتاد ولغة"
+        },
+        {
+          "value": "8",
+          "label": "أصناف تكتبها"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "نظام التشغيل مجموعة من الخدمات البرمجية صُمّمت لسدّ الفجوات بين عتاد الحاسوب وبرمجيات التطبيقات. فإذا كتبت برنامجًا يطلب من المستخدم إدخالًا بلوحة المفاتيح، فالشيفرة المولّدة ستضمّ نداءات إلى روتينات نظام التشغيل التي تتولّى معالجة تلك المدخلات.",
+      "duration": 24.69
     },
     {
-     "value": "2",
-     "label": "خدمات: عتاد ولغة"
+      "template": "section",
+      "id": "n2t2-p12-p02",
+      "kicker": "النظرة",
+      "kicker_en": "The view",
+      "title": "امتداد للغة",
+      "title_en": "An extension of the language",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "نظام التشغيل امتداد للغة عالية المستوى",
+        "نظرة مبسّطة لكنها تكفي",
+        "وهدفنا هنا تعليمي لا تجاري"
+      ],
+      "reveal_at": "auto",
+      "narration": "لذلك يمكن النظر إلى نظام التشغيل بوصفه امتدادًا للغة البرمجة عالية المستوى. وهذه نظرة مبسّطة إلى حدّ ما لأنظمة التشغيل الحقيقية، لكنها تكفي لهدفنا.",
+      "duration": 14.36
     },
     {
-     "value": "8",
-     "label": "أصناف تكتبها"
+      "template": "section",
+      "id": "n2t2-p12-p03",
+      "kicker": "المهمة",
+      "kicker_en": "The task",
+      "title": "أصناف نظام التشغيل",
+      "title_en": "The OS classes",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "نفّذ ما يحدده الفصل 12",
+        "من إدارة الذاكرة إلى الرياضيات",
+        "إلى الشاشة ولوحة المفاتيح"
+      ],
+      "reveal_at": "auto",
+      "narration": "المطلوب تنفيذ نظام التشغيل Jack OS المحدّد في الفصل الثاني عشر: أصناف لإدارة الذاكرة والرياضيات والنصوص والمصفوفات والشاشة ولوحة المفاتيح، كلٌّ باختباره.",
+      "duration": 17.2
+    },
+    {
+      "template": "section",
+      "id": "n2t2-p12-p04",
+      "kicker": "المكسب",
+      "kicker_en": "The payoff",
+      "title": "خوارزميات جميلة",
+      "title_en": "Some fine algorithms",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "ضرب وقسمة على عدد صحيح",
+        "تحويل بين الأنظمة العددية",
+        "وإدارة ذاكرة بالكتل"
+      ],
+      "reveal_at": "auto",
+      "narration": "خلال بناء نظام التشغيل هذا ستنفّذ مجموعة معيارية من بعض الخوارزميات الجميلة في علوم الحاسوب التطبيقية: ضرب وقسمة على الأعداد الصحيحة، وتحويل بين الأنظمة العددية، وإدارة ذاكرة بالكتل.",
+      "duration": 18.52
+    },
+    {
+      "template": "closing",
+      "id": "n2t2-p12-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "واجهات نظام التشغيل",
+      "title_en": "Operating system interfaces",
+      "title_px": 96,
+      "byline": "الفيديو الأول · واجهات نظام التشغيل",
+      "url": "/book/xv6/unix/index/",
+      "note": "Nand2Tetris Part II — Nisan & Schocken · creativecommons.org/licenses/by-nc-sa/3.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 3.0)",
+      "reveal_at": "auto",
+      "narration": "في الكتاب التالي، xv6، نرى كيف تبدو واجهات نظام تشغيل حقيقي من الخارج.",
+      "duration": 9.42
     }
-   ],
-   "reveal_at": "auto",
-   "narration": "نظام التشغيل مجموعة من الخدمات البرمجية صُمّمت لسدّ الفجوات بين عتاد الحاسوب وبرمجيات التطبيقات. فإذا كتبت برنامجًا يطلب من المستخدم إدخالًا بلوحة المفاتيح، فالشيفرة المولّدة ستضمّ نداءات إلى روتينات نظام التشغيل التي تتولّى معالجة تلك المدخلات.",
-   "duration": 24.69
-  },
-  {
-   "template": "section",
-   "id": "n2t2-p12-p02",
-   "kicker": "النظرة",
-   "kicker_en": "The view",
-   "title": "امتداد للغة",
-   "title_en": "An extension of the language",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "نظام التشغيل امتداد للغة عالية المستوى",
-    "نظرة مبسّطة لكنها تكفي",
-    "وهدفنا هنا تعليمي لا تجاري"
-   ],
-   "reveal_at": "auto",
-   "narration": "لذلك يمكن النظر إلى نظام التشغيل بوصفه امتدادًا للغة البرمجة عالية المستوى. وهذه نظرة مبسّطة إلى حدّ ما لأنظمة التشغيل الحقيقية، لكنها تكفي لهدفنا.",
-   "duration": 14.36
-  },
-  {
-   "template": "section",
-   "id": "n2t2-p12-p03",
-   "kicker": "المهمة",
-   "kicker_en": "The task",
-   "title": "أصناف نظام التشغيل",
-   "title_en": "The OS classes",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "نفّذ ما يحدده الفصل 12",
-    "من إدارة الذاكرة إلى الرياضيات",
-    "إلى الشاشة ولوحة المفاتيح"
-   ],
-   "reveal_at": "auto",
-   "narration": "المطلوب تنفيذ نظام التشغيل Jack OS المحدّد في الفصل الثاني عشر: أصناف لإدارة الذاكرة والرياضيات والنصوص والمصفوفات والشاشة ولوحة المفاتيح، كلٌّ باختباره.",
-   "duration": 17.2
-  },
-  {
-   "template": "section",
-   "id": "n2t2-p12-p04",
-   "kicker": "المكسب",
-   "kicker_en": "The payoff",
-   "title": "خوارزميات جميلة",
-   "title_en": "Some fine algorithms",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "ضرب وقسمة على عدد صحيح",
-    "تحويل بين الأنظمة العددية",
-    "وإدارة ذاكرة بالكتل"
-   ],
-   "reveal_at": "auto",
-   "narration": "خلال بناء نظام التشغيل هذا ستنفّذ مجموعة معيارية من بعض الخوارزميات الجميلة في علوم الحاسوب التطبيقية: ضرب وقسمة على الأعداد الصحيحة، وتحويل بين الأنظمة العددية، وإدارة ذاكرة بالكتل.",
-   "duration": 18.52
-  },
-  {
-   "template": "closing",
-   "id": "n2t2-p12-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "واجهات نظام التشغيل",
-   "title_en": "Operating system interfaces",
-   "title_px": 96,
-   "byline": "الفيديو الأول · واجهات نظام التشغيل",
-   "url": "/book/xv6/unix/index/",
-   "note": "Nand2Tetris Part II — Nisan & Schocken (CC BY-NC-SA 3.0) · creativecommons.org/licenses/by-nc-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 3.0",
-   "reveal_at": "auto",
-   "narration": "في الكتاب التالي، xv6، نرى كيف تبدو واجهات نظام تشغيل حقيقي من الخارج.",
-   "duration": 9.42
-  }
- ]
+  ]
 }

@@ -1,126 +1,126 @@
 {
- "id": "nand2tetris-1/project04--index",
- "book": "nand2tetris-1",
- "title": "Project 4: Machine Language Programming (المشروع 4: البرمجة بلغة الآلة)",
- "head_left": "Nand2Tetris — الجزء الأول",
- "head_right": "Project 4: Machine Language Programming (المشروع 4: البرمجة بلغة الآلة)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0
- },
- "provenance": {
-  "page": "content/nand2tetris-1/project04--index.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "title",
-   "id": "n2t1-p04-p01",
-   "eyebrow": "من الجزء الأول",
-   "eyebrow_en": "Part I",
-   "title": "البرمجة بلغة الآلة",
-   "title_px": 96,
-   "title_en": "Machine Language Programming",
-   "byline": "المشروع 4 · لغة الآلة",
-   "lede": "أول مرة تكتب فيها ما تفهمه الآلة مباشرة، بدلًا من أن تترك ذلك للمُجمِّع.",
-   "stats": [
+  "id": "nand2tetris-1/project04--index",
+  "book": "nand2tetris-1",
+  "title": "Project 4: Machine Language Programming (المشروع 4: البرمجة بلغة الآلة)",
+  "head_left": "Nand2Tetris — الجزء الأول",
+  "head_right": "Project 4: Machine Language Programming (المشروع 4: البرمجة بلغة الآلة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "content/nand2tetris-1/project04--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
     {
-     "value": "3",
-     "label": "أوامر: حساب، وصول، تفريع"
+      "template": "title",
+      "id": "n2t1-p04-p01",
+      "eyebrow": "من الجزء الأول",
+      "eyebrow_en": "Part I",
+      "title": "البرمجة بلغة الآلة",
+      "title_px": 96,
+      "title_en": "Machine Language Programming",
+      "byline": "المشروع 4 · لغة الآلة",
+      "lede": "أول مرة تكتب فيها ما تفهمه الآلة مباشرة، بدلًا من أن تترك ذلك للمُجمِّع.",
+      "stats": [
+        {
+          "value": "3",
+          "label": "أوامر: حساب، وصول، تفريع"
+        },
+        {
+          "value": "16",
+          "label": "بت عرض الأمر الواحد"
+        },
+        {
+          "value": "1",
+          "label": "مُجمِّع يترجمها لاحقًا"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "كل منصة عتاد مصممة لتنفيذ أوامر بلغة آلة معيّنة، معبَّرًا عنها برموز ثنائية متفق عليها. وكتابة البرامج بالثنائي ممكنة، لكننا نكتبها بلغة تجميع رمزية ونترك ترجمتها للمُجمِّع.",
+      "duration": 18.53
     },
     {
-     "value": "16",
-     "label": "بت عرض الأمر الواحد"
+      "template": "section",
+      "id": "n2t1-p04-p02",
+      "kicker": "الهدف",
+      "kicker_en": "The goal",
+      "title": "لمحة من المستوى المنخفض",
+      "title_en": "A look at the low level",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "كتابة برامج تجميع لمنصة Hack",
+        "التعرّف على عملية التجميع",
+        "تقدير اللغات عالية المستوى بعدها"
+      ],
+      "reveal_at": "auto",
+      "narration": "الهدف أن تأخذ لمحة عن البرمجة منخفضة المستوى بلغة الآلة، وأن تتعرّف على منصة حاسوب Hack. وخلال العمل تألف عملية التجميع، أي الترجمة من لغة رمزية إلى لغة الآلة، وتقدّر بعدها لماذا نكتب بلغات عالية المستوى.",
+      "duration": 20.6
     },
     {
-     "value": "1",
-     "label": "مُجمِّع يترجمها لاحقًا"
+      "template": "section",
+      "id": "n2t1-p04-p03",
+      "kicker": "الأوامر",
+      "kicker_en": "Instructions",
+      "title": "ثلاثة أنواع من الأوامر",
+      "title_en": "Three kinds of instruction",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "حساب على القيم",
+        "وصول إلى الذاكرة بعنوان",
+        "تفريع يغيّر مسار التنفيذ"
+      ],
+      "reveal_at": "auto",
+      "narration": "تتوزع الأوامر التي ستكتبها على ثلاثة أنواع: أوامر حساب، وأوامر وصول إلى الذاكرة بعنوان، وأوامر تفريع تغيّر مسار التنفيذ. وبهذه الثلاثة وحدها تكتب حلقات وشروطًا كاملة.",
+      "duration": 19.48
+    },
+    {
+      "template": "section",
+      "id": "n2t1-p04-p04",
+      "kicker": "المتعة",
+      "kicker_en": "The reward",
+      "title": "تحكّم كامل",
+      "title_en": "Full control",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "لغة التجميع مرهقة في البداية",
+        "لكنها تمنح تحكّمًا مباشرًا وكاملًا",
+        "وهي الطريق لفهم ما يفعله المصرّف"
+      ],
+      "reveal_at": "auto",
+      "narration": "البرمجة بلغة التجميع مجزية على الرغم من إرهاقها، لأنها تتيح تحكّمًا مباشرًا وكاملًا في الآلة الأساسية، وهي الطريق لفهم ما يفعله المصرّف من بعدها.",
+      "duration": 14.52
+    },
+    {
+      "template": "closing",
+      "id": "n2t1-p04-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المشروع 5: معمارية الحاسوب",
+      "title_en": "Computer architecture",
+      "title_px": 96,
+      "byline": "المشروع 5: معمارية الحاسوب",
+      "url": "/book/nand2tetris-1/project05/index/",
+      "note": "Nand2Tetris Part I — Nisan & Schocken · creativecommons.org/licenses/by-nc-sa/3.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 3.0)",
+      "reveal_at": "auto",
+      "narration": "ثم نجمع الحساب والذاكرة في منصة حاسوب كاملة.",
+      "duration": 5.7
     }
-   ],
-   "reveal_at": "auto",
-   "narration": "كل منصة عتاد مصممة لتنفيذ أوامر بلغة آلة معيّنة، معبَّرًا عنها برموز ثنائية متفق عليها. وكتابة البرامج بالثنائي ممكنة، لكننا نكتبها بلغة تجميع رمزية ونترك ترجمتها للمُجمِّع.",
-   "duration": 18.53
-  },
-  {
-   "template": "section",
-   "id": "n2t1-p04-p02",
-   "kicker": "الهدف",
-   "kicker_en": "The goal",
-   "title": "لمحة من المستوى المنخفض",
-   "title_en": "A look at the low level",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "كتابة برامج تجميع لمنصة Hack",
-    "التعرّف على عملية التجميع",
-    "تقدير اللغات عالية المستوى بعدها"
-   ],
-   "reveal_at": "auto",
-   "narration": "الهدف أن تأخذ لمحة عن البرمجة منخفضة المستوى بلغة الآلة، وأن تتعرّف على منصة حاسوب Hack. وخلال العمل تألف عملية التجميع، أي الترجمة من لغة رمزية إلى لغة الآلة، وتقدّر بعدها لماذا نكتب بلغات عالية المستوى.",
-   "duration": 20.6
-  },
-  {
-   "template": "section",
-   "id": "n2t1-p04-p03",
-   "kicker": "الأوامر",
-   "kicker_en": "Instructions",
-   "title": "ثلاثة أنواع من الأوامر",
-   "title_en": "Three kinds of instruction",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "حساب على القيم",
-    "وصول إلى الذاكرة بعنوان",
-    "تفريع يغيّر مسار التنفيذ"
-   ],
-   "reveal_at": "auto",
-   "narration": "تتوزع الأوامر التي ستكتبها على ثلاثة أنواع: أوامر حساب، وأوامر وصول إلى الذاكرة بعنوان، وأوامر تفريع تغيّر مسار التنفيذ. وبهذه الثلاثة وحدها تكتب حلقات وشروطًا كاملة.",
-   "duration": 19.48
-  },
-  {
-   "template": "section",
-   "id": "n2t1-p04-p04",
-   "kicker": "المتعة",
-   "kicker_en": "The reward",
-   "title": "تحكّم كامل",
-   "title_en": "Full control",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "لغة التجميع مرهقة في البداية",
-    "لكنها تمنح تحكّمًا مباشرًا وكاملًا",
-    "وهي الطريق لفهم ما يفعله المصرّف"
-   ],
-   "reveal_at": "auto",
-   "narration": "البرمجة بلغة التجميع مجزية على الرغم من إرهاقها، لأنها تتيح تحكّمًا مباشرًا وكاملًا في الآلة الأساسية، وهي الطريق لفهم ما يفعله المصرّف من بعدها.",
-   "duration": 14.52
-  },
-  {
-   "template": "closing",
-   "id": "n2t1-p04-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "المشروع 5: معمارية الحاسوب",
-   "title_en": "Computer architecture",
-   "title_px": 96,
-   "byline": "المشروع 5: معمارية الحاسوب",
-   "url": "/book/nand2tetris-1/project05/index/",
-   "note": "Nand2Tetris Part I — Nisan & Schocken (CC BY-NC-SA 3.0) · creativecommons.org/licenses/by-nc-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 3.0",
-   "reveal_at": "auto",
-   "narration": "ثم نجمع الحساب والذاكرة في منصة حاسوب كاملة.",
-   "duration": 5.7
-  }
- ]
+  ]
 }

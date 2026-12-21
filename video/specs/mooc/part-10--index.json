@@ -1,127 +1,127 @@
 {
- "id": "mooc/part-10--index",
- "book": "mooc",
- "title": "Part 10 (الجزء 10)",
- "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
- "head_right": "Part 10 · Class hierarchies (الجزء 10 · تراكيب الأصناف)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 3.6
- },
- "scenes": [
-  {
-   "template": "title",
-   "id": "mooc-part-10-index-p01",
-   "eyebrow": "خريطة الجزء العاشر",
-   "eyebrow_en": "The map of part 10",
-   "title": "الجزء العاشر: تراكيب الأصناف",
-   "title_en": "Part 10",
-   "title_px": 96,
-   "byline": "الجزء 10 · أربعة أقسام",
-   "lede": "صنف يُبنى على صنف، وما يرثه وما لا يرثه، ثم تطبيق كامل.",
-   "stats": [
+  "id": "mooc/part-10--index",
+  "book": "mooc",
+  "title": "Part 10 (الجزء 10)",
+  "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+  "head_right": "Part 10 · Class hierarchies (الجزء 10 · تراكيب الأصناف)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.6
+  },
+  "scenes": [
     {
-     "value": "4",
-     "label": "أقسام يبنيها الجزء"
+      "template": "title",
+      "id": "mooc-part-10-index-p01",
+      "eyebrow": "خريطة الجزء العاشر",
+      "eyebrow_en": "The map of part 10",
+      "title": "الجزء العاشر: تراكيب الأصناف",
+      "title_en": "Part 10",
+      "title_px": 96,
+      "byline": "الجزء 10 · أربعة أقسام",
+      "lede": "صنف يُبنى على صنف، وما يرثه وما لا يرثه، ثم تطبيق كامل.",
+      "stats": [
+        {
+          "value": "4",
+          "label": "أقسام يبنيها الجزء"
+        },
+        {
+          "value": "1",
+          "label": "صنف يرث من آخر"
+        },
+        {
+          "value": "3",
+          "label": "أصناف في التطبيق الأخير"
+        }
+      ],
+      "narration": "الجزء العاشر يبني على ما تعلّمته في الأصناف: يبدأ بالوراثة، أي صنف يُبنى على صنف آخر، ثم مُعدِّلات الوصول التي تحجب عضوًا عن الأصناف المشتقّة، ثم تقنيات كائنية، وينتهي بتطبيق يكبر حتى يحتاج إليها كلها.",
+      "reveal_at": "auto",
+      "duration": 22.29
     },
     {
-     "value": "1",
-     "label": "صنف يرث من آخر"
+      "template": "section",
+      "id": "mooc-part-10-index-p02",
+      "kicker": "الجزء 10 · نظرة عامة",
+      "kicker_en": "Part 10 · Overview",
+      "title": "الوراثة وما يرثه الابن",
+      "title_en": "Inheritance",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "الصنف المشتق يورث من الأساس",
+        "والخاصة لا تصل إليه",
+        "والمحمية تصل"
+      ],
+      "narration": "يبدأ الجزء بالوراثة: صنف مشتق يبني على صنف أساس فيرث طرقه، ويضيف ما يخصّه. ومعها مسألة ما يراه الابن: الخاصة لا تصل إليه، والمحمية تصل. وبهذا التمييز تعرف كيف تُصمّم أساسًا صالحًا للوراثة.",
+      "reveal_at": "auto",
+      "duration": 21.02
     },
     {
-     "value": "3",
-     "label": "أصناف في التطبيق الأخير"
+      "template": "section",
+      "id": "mooc-part-10-index-p03",
+      "kicker": "الجزء 10 · نظرة عامة",
+      "kicker_en": "Part 10 · Overview",
+      "title": "تقنيات ثم تطبيق",
+      "title_en": "Techniques, then an application",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "مشغّلات تعمل على كائناتك",
+        "وتمثيل نصي يصفها",
+        "وتطبيق من ثلاثة أصناف"
+      ],
+      "narration": "ثم تأتي تقنيات تجعل أصنافك مريحة: طريقة تُعيد كائنًا جديدًا، ومشغّلات محمّلة تعمل عليها علامات المقارنة والجمع، وتمثيلان نصيان. ويُختم الجزء بتطبيق دفتر هاتف يُقسّم المسؤوليات بين البيانات والواجهة والملف.",
+      "reveal_at": "auto",
+      "duration": 19.11
+    },
+    {
+      "template": "takeaway",
+      "id": "mooc-part-10-index-p04",
+      "eyebrow": "ما يبقى معك",
+      "eyebrow_en": "What stays with you",
+      "title": "ثلاث قدرات جديدة",
+      "title_en": "Three new abilities",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 16,
+      "items": [
+        "تبني صنفًا على صنف",
+        "وتختار ما يُحجب وما يُورَّث",
+        "وتُقسّم تطبيقًا إلى مسؤوليات"
+      ],
+      "narration": "بعد هذا الجزء تبني صنفًا على صنف، وتختار ما يُحجب عن الابن وما يُتاح له، وتُقسّم تطبيقًا كاملًا إلى أصناف لكل منها مسؤولية. وبهذا تنتقل من التمارين إلى البرامج.",
+      "reveal_at": "auto",
+      "duration": 18.47
+    },
+    {
+      "template": "closing",
+      "id": "mooc-part-10-index-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تراكيب الأصناف",
+      "title_en": "Class Hierarchies",
+      "title_px": 84,
+      "byline": "الفيديو العاشر · تراكيب الأصناف",
+      "url": "/book/mooc/part-10/1-class-hierarchies/",
+      "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
+      "narration": "نبدأ من القسم الأول: كيف يُبنى صنف على صنف، وما الذي يورثه الابن.",
+      "reveal_at": "auto",
+      "duration": 10.0
     }
-   ],
-   "narration": "الجزء العاشر يبني على ما تعلّمته في الأصناف: يبدأ بالوراثة، أي صنف يُبنى على صنف آخر، ثم مُعدِّلات الوصول التي تحجب عضوًا عن الأصناف المشتقّة، ثم تقنيات كائنية، وينتهي بتطبيق يكبر حتى يحتاج إليها كلها.",
-   "reveal_at": "auto",
-   "duration": 22.29
+  ],
+  "provenance": {
+    "page": "content/mooc/part-10--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "mooc-part-10-index-p02",
-   "kicker": "الجزء 10 · نظرة عامة",
-   "kicker_en": "Part 10 · Overview",
-   "title": "الوراثة وما يرثه الابن",
-   "title_en": "Inheritance",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "الصنف المشتق يورث من الأساس",
-    "والخاصة لا تصل إليه",
-    "والمحمية تصل"
-   ],
-   "narration": "يبدأ الجزء بالوراثة: صنف مشتق يبني على صنف أساس فيرث طرقه، ويضيف ما يخصّه. ومعها مسألة ما يراه الابن: الخاصة لا تصل إليه، والمحمية تصل. وبهذا التمييز تعرف كيف تُصمّم أساسًا صالحًا للوراثة.",
-   "reveal_at": "auto",
-   "duration": 21.02
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-10-index-p03",
-   "kicker": "الجزء 10 · نظرة عامة",
-   "kicker_en": "Part 10 · Overview",
-   "title": "تقنيات ثم تطبيق",
-   "title_en": "Techniques, then an application",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "مشغّلات تعمل على كائناتك",
-    "وتمثيل نصي يصفها",
-    "وتطبيق من ثلاثة أصناف"
-   ],
-   "narration": "ثم تأتي تقنيات تجعل أصنافك مريحة: طريقة تُعيد كائنًا جديدًا، ومشغّلات محمّلة تعمل عليها علامات المقارنة والجمع، وتمثيلان نصيان. ويُختم الجزء بتطبيق دفتر هاتف يُقسّم المسؤوليات بين البيانات والواجهة والملف.",
-   "reveal_at": "auto",
-   "duration": 19.11
-  },
-  {
-   "template": "takeaway",
-   "id": "mooc-part-10-index-p04",
-   "eyebrow": "ما يبقى معك",
-   "eyebrow_en": "What stays with you",
-   "title": "ثلاث قدرات جديدة",
-   "title_en": "Three new abilities",
-   "title_px": 76,
-   "item_px": 34,
-   "item_pad": 16,
-   "items": [
-    "تبني صنفًا على صنف",
-    "وتختار ما يُحجب وما يُورَّث",
-    "وتُقسّم تطبيقًا إلى مسؤوليات"
-   ],
-   "narration": "بعد هذا الجزء تبني صنفًا على صنف، وتختار ما يُحجب عن الابن وما يُتاح له، وتُقسّم تطبيقًا كاملًا إلى أصناف لكل منها مسؤولية. وبهذا تنتقل من التمارين إلى البرامج.",
-   "reveal_at": "auto",
-   "duration": 18.47
-  },
-  {
-   "template": "closing",
-   "id": "mooc-part-10-index-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "تراكيب الأصناف",
-   "title_en": "Class Hierarchies",
-   "title_px": 84,
-   "byline": "الفيديو العاشر · تراكيب الأصناف",
-   "url": "/book/mooc/part-10/1-class-hierarchies/",
-   "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "narration": "نبدأ من القسم الأول: كيف يُبنى صنف على صنف، وما الذي يورثه الابن.",
-   "reveal_at": "auto",
-   "duration": 10.0
-  }
- ],
- "provenance": {
-  "page": "content/mooc/part-10--index.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

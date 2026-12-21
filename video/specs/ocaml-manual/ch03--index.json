@@ -1,153 +1,153 @@
 {
- "id": "ocaml-manual/ch03",
- "book": "ocaml-manual",
- "title": "3 Objects in OCaml (الكائنات في OCaml)",
- "head_left": "The OCaml Manual (دليل اللغة)",
- "head_right": "Chapter 3 · Objects in OCaml (الفصل الثالث: الكائنات في OCaml)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/ocaml-manual/ch03--index.md",
-  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "ocaml-manual-ch03-index-p01",
-   "kicker": "الأصناف والكائنات",
-   "kicker_en": "Classes and objects",
-   "title": "وصف ثم قيمة",
-   "title_en": "A description, then a value",
-   "items": [
-    "الصنف وصف للسلوك والحقول",
-    "الكائن قيمة من ذلك الصنف",
-    "الاستدعاء عبر إرسال رسالة"
-   ],
-   "narration": "الصنف وصف للسلوك والحقول، والكائن قيمة من ذلك الصنف. والاستدعاء يحدث بإرسال رسالة إلى الكائن، فينفّذ دالة الصنف التي تحمل ذلك الاسم، وهذا هو الفرق الجوهري عن دالة عادية تأخذ قيمة أولى.",
-   "duration": 21.479,
-   "reveal_at": "auto"
+  "id": "ocaml-manual/ch03",
+  "book": "ocaml-manual",
+  "title": "3 Objects in OCaml (الكائنات في OCaml)",
+  "head_left": "The OCaml Manual (دليل اللغة)",
+  "head_right": "Chapter 3 · Objects in OCaml (الفصل الثالث: الكائنات في OCaml)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
   },
-  {
-   "template": "section",
-   "id": "ocaml-manual-ch03-index-p02",
-   "kicker": "الكائنات المباشرة",
-   "kicker_en": "Immediate objects",
-   "title": "كائن بلا صنف مسمّى",
-   "title_en": "No class name",
-   "items": [
-    "يُكتب في مكانه",
-    "يُستعمل مرّة واحدة",
-    "نوعه ما يظهر من دواله"
-   ],
-   "narration": "الكائن المباشر يُكتب في مكانه بلا صنف مسمّى، ويُستعمل مرّة واحدة، ونوعه هو ما يظهر من دواله. وهو مفيد حين تحتاج كائنًا واحدًا لا صنفًا يعيش في البرنامج كلّه.",
-   "duration": 17.419,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "ocaml-manual-ch03-index-p03",
-   "kicker": "الذات والمهيّئات",
-   "kicker_en": "Self and initializers",
-   "title": "الإشارة إلى الكائن نفسه",
-   "title_en": "Referring to itself",
-   "items": [
-    "اسم الذات يُعلن في الصنف",
-    "المهيّئ يعمل عند الإنشاء",
-    "الحقول تُهيّأ قبل أول رسالة"
-   ],
-   "narration": "داخل الصنف يُعلن اسم يشير إلى الذات، فتصير الدوال قادرة على نداء دوال أخرى على الكائن نفسه. والمهيّئ يعمل عند الإنشاء، فتُهيّأ الحقول قبل أن تصل أول رسالة إلى الكائن.",
-   "duration": 18.498,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/ocaml-manual/ch03--index.md",
+    "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "ocaml-manual-ch03-index-p04",
-   "kicker": "الدوال المجرّدة",
-   "kicker_en": "Virtual methods",
-   "title": "معلنة بلا تنفيذ",
-   "title_en": "Declared, not implemented",
-   "items": [
-    "الصنف يعلن الدالة ولا يعرّفها",
-    "كل صنف وارث يقدّم تنفيذها",
-    "الصنف المجرّد لا يُنشأ منه كائن"
-   ],
-   "narration": "الدالة المجرّدة تُعلن في الصنف ولا تُعرَّف فيه، وكل صنف وارث يقدّم تنفيذها. والصنف الذي يحمل دالة مجرّدة لا يُنشأ منه كائن مباشرة، لأنّ تنفيذًا واحدًا على الأقل غائب.",
-   "duration": 18.347,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "section",
-   "id": "ocaml-manual-ch03-index-p05",
-   "kicker": "الدوال الخاصة",
-   "kicker_en": "Private methods",
-   "title": "داخل الصنف فقط",
-   "title_en": "Inside only",
-   "items": [
-    "الدالة الخاصة لا تُرى من الخارج",
-    "تُستدعى من دوال الصنف",
-    "الواجهة تبقى أصغر"
-   ],
-   "narration": "الدالة الخاصة تُرى داخل الصنف ولا تُرى من الخارج، فتُستدعى من دوال الصنف نفسها ولا تظهر في واجهته. وبهذا تبقى الواجهة أصغر، ولا يعتمد المستعمل على تفصيل داخلي يمكن أن يتغيّر.",
-   "duration": 19.276,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "section",
-   "id": "ocaml-manual-ch03-index-p06",
-   "kicker": "واجهات الأصناف",
-   "kicker_en": "Class interfaces",
-   "title": "عقد الصنف مكتوب",
-   "title_en": "A written contract",
-   "items": [
-    "الواجهة تسرد ما يُرى من الصنف",
-    "التنفيذ يمكن أن يخفي أكثر",
-    "المستعمل يعتمد على الواجهة"
-   ],
-   "narration": "عقد الصنف يسرد ما يُرى منه، والتنفيذ يمكن أن يحتفظ بأكثر ممّا تعلنه الواجهة. والمستعمل يعتمد على الواجهة وحدها، فتصير الواجهة عقدًا مكتوبًا بين الصنف ومن يستعمله.",
-   "duration": 17.813,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "section",
-   "id": "ocaml-manual-ch03-index-p07",
-   "kicker": "الوراثة",
-   "kicker_en": "Inheritance",
-   "title": "صنف فوق صنف",
-   "title_en": "One class over another",
-   "items": [
-    "الوارث يأخذ الحقول والدوال",
-    "ويستطيع إعادة تعريف دالة",
-    "الوراثة المتعددة تجمع صنفين"
-   ],
-   "narration": "الوراثة تجعل صنفًا يأخذ حقول صنف آخر ودواله، ويستطيع إعادة تعريف دالة منها فيتغيّر سلوكها عنده وحده. والوراثة المتعددة تجمع صنفين في صنف واحد، ويُرتَّب حلّ الاسم بينهما بقواعد معلنة.",
-   "duration": 21.877,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "ocaml-manual-ch03-index-p08",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "الوسائط المُعنونة",
-   "title_en": "4 Labeled arguments",
-   "byline": "الفصل التالي · الوسائط المُعنونة",
-   "url": "/book/ocaml-manual/ch04/index/",
-   "note": "دليل لغة OCaml — Xavier Leroy, Damien Doligez, Alain Frisch, Jacques Garrigue, Didier Rémy, KC Sivaramakrishnan and Jérôme Vouillon, INRIA (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-SA 4.0",
-   "narration": "في الفصل القادم ننتقل إلى الوسائط المعنونة: وسم قبل الوسيط يجعل النداء مقروءًا، ووسائط اختيارية لها قيم افتراضية.",
-   "reveal_at": "auto",
-   "duration": 15.423
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch03-index-p01",
+      "kicker": "الأصناف والكائنات",
+      "kicker_en": "Classes and objects",
+      "title": "وصف ثم قيمة",
+      "title_en": "A description, then a value",
+      "items": [
+        "الصنف وصف للسلوك والحقول",
+        "الكائن قيمة من ذلك الصنف",
+        "الاستدعاء عبر إرسال رسالة"
+      ],
+      "narration": "الصنف وصف للسلوك والحقول، والكائن قيمة من ذلك الصنف. والاستدعاء يحدث بإرسال رسالة إلى الكائن، فينفّذ دالة الصنف التي تحمل ذلك الاسم، وهذا هو الفرق الجوهري عن دالة عادية تأخذ قيمة أولى.",
+      "duration": 21.479,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch03-index-p02",
+      "kicker": "الكائنات المباشرة",
+      "kicker_en": "Immediate objects",
+      "title": "كائن بلا صنف مسمّى",
+      "title_en": "No class name",
+      "items": [
+        "يُكتب في مكانه",
+        "يُستعمل مرّة واحدة",
+        "نوعه ما يظهر من دواله"
+      ],
+      "narration": "الكائن المباشر يُكتب في مكانه بلا صنف مسمّى، ويُستعمل مرّة واحدة، ونوعه هو ما يظهر من دواله. وهو مفيد حين تحتاج كائنًا واحدًا لا صنفًا يعيش في البرنامج كلّه.",
+      "duration": 17.419,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch03-index-p03",
+      "kicker": "الذات والمهيّئات",
+      "kicker_en": "Self and initializers",
+      "title": "الإشارة إلى الكائن نفسه",
+      "title_en": "Referring to itself",
+      "items": [
+        "اسم الذات يُعلن في الصنف",
+        "المهيّئ يعمل عند الإنشاء",
+        "الحقول تُهيّأ قبل أول رسالة"
+      ],
+      "narration": "داخل الصنف يُعلن اسم يشير إلى الذات، فتصير الدوال قادرة على نداء دوال أخرى على الكائن نفسه. والمهيّئ يعمل عند الإنشاء، فتُهيّأ الحقول قبل أن تصل أول رسالة إلى الكائن.",
+      "duration": 18.498,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch03-index-p04",
+      "kicker": "الدوال المجرّدة",
+      "kicker_en": "Virtual methods",
+      "title": "معلنة بلا تنفيذ",
+      "title_en": "Declared, not implemented",
+      "items": [
+        "الصنف يعلن الدالة ولا يعرّفها",
+        "كل صنف وارث يقدّم تنفيذها",
+        "الصنف المجرّد لا يُنشأ منه كائن"
+      ],
+      "narration": "الدالة المجرّدة تُعلن في الصنف ولا تُعرَّف فيه، وكل صنف وارث يقدّم تنفيذها. والصنف الذي يحمل دالة مجرّدة لا يُنشأ منه كائن مباشرة، لأنّ تنفيذًا واحدًا على الأقل غائب.",
+      "duration": 18.347,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch03-index-p05",
+      "kicker": "الدوال الخاصة",
+      "kicker_en": "Private methods",
+      "title": "داخل الصنف فقط",
+      "title_en": "Inside only",
+      "items": [
+        "الدالة الخاصة لا تُرى من الخارج",
+        "تُستدعى من دوال الصنف",
+        "الواجهة تبقى أصغر"
+      ],
+      "narration": "الدالة الخاصة تُرى داخل الصنف ولا تُرى من الخارج، فتُستدعى من دوال الصنف نفسها ولا تظهر في واجهته. وبهذا تبقى الواجهة أصغر، ولا يعتمد المستعمل على تفصيل داخلي يمكن أن يتغيّر.",
+      "duration": 19.276,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch03-index-p06",
+      "kicker": "واجهات الأصناف",
+      "kicker_en": "Class interfaces",
+      "title": "عقد الصنف مكتوب",
+      "title_en": "A written contract",
+      "items": [
+        "الواجهة تسرد ما يُرى من الصنف",
+        "التنفيذ يمكن أن يخفي أكثر",
+        "المستعمل يعتمد على الواجهة"
+      ],
+      "narration": "عقد الصنف يسرد ما يُرى منه، والتنفيذ يمكن أن يحتفظ بأكثر ممّا تعلنه الواجهة. والمستعمل يعتمد على الواجهة وحدها، فتصير الواجهة عقدًا مكتوبًا بين الصنف ومن يستعمله.",
+      "duration": 17.813,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch03-index-p07",
+      "kicker": "الوراثة",
+      "kicker_en": "Inheritance",
+      "title": "صنف فوق صنف",
+      "title_en": "One class over another",
+      "items": [
+        "الوارث يأخذ الحقول والدوال",
+        "ويستطيع إعادة تعريف دالة",
+        "الوراثة المتعددة تجمع صنفين"
+      ],
+      "narration": "الوراثة تجعل صنفًا يأخذ حقول صنف آخر ودواله، ويستطيع إعادة تعريف دالة منها فيتغيّر سلوكها عنده وحده. والوراثة المتعددة تجمع صنفين في صنف واحد، ويُرتَّب حلّ الاسم بينهما بقواعد معلنة.",
+      "duration": 21.877,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "ocaml-manual-ch03-index-p08",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الوسائط المُعنونة",
+      "title_en": "4 Labeled arguments",
+      "byline": "الفصل التالي · الوسائط المُعنونة",
+      "url": "/book/ocaml-manual/ch04/index/",
+      "note": "دليل لغة OCaml — Xavier Leroy, Damien Doligez, Alain Frisch, Jacques Garrigue, Didier Rémy, KC Sivaramakrishnan and Jérôme Vouillon, INRIA · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 4.0)",
+      "narration": "في الفصل القادم ننتقل إلى الوسائط المعنونة: وسم قبل الوسيط يجعل النداء مقروءًا، ووسائط اختيارية لها قيم افتراضية.",
+      "reveal_at": "auto",
+      "duration": 15.423
+    }
+  ]
 }

@@ -1,137 +1,137 @@
 {
- "id": "ocaml-manual/ch10",
- "book": "ocaml-manual",
- "title": "10 Memory model: The hard bits (نموذج الذاكرة: الأجزاء الصعبة)",
- "head_left": "The OCaml Manual (دليل اللغة)",
- "head_right": "Chapter 10 · Memory model: The hard bits (الفصل العاشر: نموذج الذاكرة: الأجزاء الصعبة)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/ocaml-manual/ch10--index.md",
-  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "ocaml-manual-ch10-index-p01",
-   "kicker": "ما يصفه الفصل",
-   "kicker_en": "What it describes",
-   "title": "أي القيم يجوز أن تُرى",
-   "title_en": "Which values may be seen",
-   "items": [
-    "نموذج الذاكرة المرخي",
-    "يحدّد ما يُسمح بقراءته",
-    "ليس وصفًا للعتاد وحده"
-   ],
-   "narration": "يصف هذا الفصل تفاصيل نموذج الذاكرة المرخي في OCaml: أي القيم يُسمح لبرنامج أن يشاهدها عند قراءة موقع من الذاكرة. وهو ليس وصفًا للعتاد وحده، بل عقد بين المترجم والمبرمج.",
-   "duration": 20.086,
-   "reveal_at": "auto"
+  "id": "ocaml-manual/ch10",
+  "book": "ocaml-manual",
+  "title": "10 Memory model: The hard bits (نموذج الذاكرة: الأجزاء الصعبة)",
+  "head_left": "The OCaml Manual (دليل اللغة)",
+  "head_right": "Chapter 10 · Memory model: The hard bits (الفصل العاشر: نموذج الذاكرة: الأجزاء الصعبة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
   },
-  {
-   "template": "section",
-   "id": "ocaml-manual-ch10-index-p02",
-   "kicker": "لماذا مرخي",
-   "kicker_en": "Why weak",
-   "title": "تحسينات على طرفين",
-   "title_en": "Optimisations on both sides",
-   "items": [
-    "المترجم يعيد ترتيب ما لا يرى بينه علاقة",
-    "والعتاد يفعل الشيء نفسه",
-    "والمبرمج يرى النتيجة"
-   ],
-   "narration": "الذاكرة مرخية لأنّ المترجم والعتاد كلاهما يعيد ترتيب العمليات ما لم تكن بينها علاقة معلنة. والبرنامج الذي لا يعلن علاقاته يرى ترتيبًا يخالف ما كتبه، وهذا ليس خطأً في التنفيذ بل في التوقّع.",
-   "duration": 20.727,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "ocaml-manual-ch10-index-p03",
-   "kicker": "الحدوث-قبل",
-   "kicker_en": "Happens-before",
-   "title": "العلاقة التي تُرتّب",
-   "title_en": "The ordering relation",
-   "items": [
-    "علاقة بين عمليتين",
-    "تُبنى بالمزامنة لا بالزمن",
-    "وما لا علاقة بينه يجوز أن يختلف ترتيبه"
-   ],
-   "narration": "علاقة الحدوث-قبل هي ما يُرتّب عمليتين: تُبنى بالمزامنة، لا بترتيب الكتابة في الملف ولا بالساعة. وما لا علاقة بينه يجوز أن يختلف ترتيبه، ولهذا لا يصحّ أن يعتمد برنامج متوازٍ على ترتيب لم يُعلن.",
-   "duration": 21.9,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/ocaml-manual/ch10--index.md",
+    "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "ocaml-manual-ch10-index-p04",
-   "kicker": "تسابق البيانات",
-   "kicker_en": "Data races",
-   "title": "التعريف الدقيق",
-   "title_en": "The definition",
-   "items": [
-    "عمليتان على الموقع نفسه",
-    "إحداهما كتابة",
-    "بلا علاقة تحدث-قبل بينهما"
-   ],
-   "narration": "تسابق البيانات يعرّفه الفصل بدقّة: عمليتان على الموقع نفسه، إحداهما كتابة، بلا علاقة حدوث-قبل بينهما. وبهذا التعريف يصير التسابق حالة تُفحص لا شعورًا يُخمَّن.",
-   "duration": 18.51,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "section",
-   "id": "ocaml-manual-ch10-index-p05",
-   "kicker": "ضمانة DRF-SC",
-   "kicker_en": "DRF-SC",
-   "title": "لا تسابق يعني ترتيبًا",
-   "title_en": "Race-free means ordered",
-   "items": [
-    "برنامج بلا تسابق يُنفَّذ كأنه متتابع",
-    "الضمانة هي عقد النموذج",
-    "وتجعل التفكير ممكنًا"
-   ],
-   "narration": "الضمانة المركزية في الفصل: البرنامج الخالي من تسابق البيانات يُنفَّذ كأنّه متتابع، أي بالترتيب الذي يقرأه القارئ. وهذه الضمانة هي ما يجعل التفكير في برنامج متوازٍ ممكنًا، لأنّك لا تحتاج إلى تخمين إعادة الترتيب.",
-   "duration": 23.316,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "section",
-   "id": "ocaml-manual-ch10-index-p06",
-   "kicker": "الاستدلال",
-   "kicker_en": "Reasoning",
-   "title": "حرية محلية ورؤية تشغيلية",
-   "title_en": "Local freedom, operational view",
-   "items": [
-    "الحرية المحلية تسمح بالفصل",
-    "الرؤية التشغيلية تفسّر ما يحدث",
-    "والاثنان يقودان إلى قواعد كتابة"
-   ],
-   "narration": "بعد الضمانة يأتي الاستدلال: حرية تسابق البيانات المحلية تسمح بفصل أجزاء البرنامج والاستدلال على كل جزء وحده، والرؤية التشغيلية تفسّر ما يحدث في التنفيذ خطوةً خطوة. والاثنان معًا يقودان إلى قواعد كتابة عملية لا إلى نظرية مجرّدة.",
-   "duration": 25.754,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "ocaml-manual-ch10-index-p07",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "لغة OCaml",
-   "title_en": "11 The OCaml language",
-   "byline": "الفصل التالي · لغة OCaml",
-   "url": "/book/ocaml-manual/ch11/index/",
-   "note": "دليل لغة OCaml — Xavier Leroy, Damien Doligez, Alain Frisch, Jacques Garrigue, Didier Rémy, KC Sivaramakrishnan and Jérôme Vouillon, INRIA (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-SA 4.0",
-   "narration": "في الفصل القادم نبدأ مرجع اللغة نفسه: من الاصطلاحات المعجمية إلى القيم والأنواع والتعابير.",
-   "reveal_at": "auto",
-   "duration": 12.543
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch10-index-p01",
+      "kicker": "ما يصفه الفصل",
+      "kicker_en": "What it describes",
+      "title": "أي القيم يجوز أن تُرى",
+      "title_en": "Which values may be seen",
+      "items": [
+        "نموذج الذاكرة المرخي",
+        "يحدّد ما يُسمح بقراءته",
+        "ليس وصفًا للعتاد وحده"
+      ],
+      "narration": "يصف هذا الفصل تفاصيل نموذج الذاكرة المرخي في OCaml: أي القيم يُسمح لبرنامج أن يشاهدها عند قراءة موقع من الذاكرة. وهو ليس وصفًا للعتاد وحده، بل عقد بين المترجم والمبرمج.",
+      "duration": 20.086,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch10-index-p02",
+      "kicker": "لماذا مرخي",
+      "kicker_en": "Why weak",
+      "title": "تحسينات على طرفين",
+      "title_en": "Optimisations on both sides",
+      "items": [
+        "المترجم يعيد ترتيب ما لا يرى بينه علاقة",
+        "والعتاد يفعل الشيء نفسه",
+        "والمبرمج يرى النتيجة"
+      ],
+      "narration": "الذاكرة مرخية لأنّ المترجم والعتاد كلاهما يعيد ترتيب العمليات ما لم تكن بينها علاقة معلنة. والبرنامج الذي لا يعلن علاقاته يرى ترتيبًا يخالف ما كتبه، وهذا ليس خطأً في التنفيذ بل في التوقّع.",
+      "duration": 20.727,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch10-index-p03",
+      "kicker": "الحدوث-قبل",
+      "kicker_en": "Happens-before",
+      "title": "العلاقة التي تُرتّب",
+      "title_en": "The ordering relation",
+      "items": [
+        "علاقة بين عمليتين",
+        "تُبنى بالمزامنة لا بالزمن",
+        "وما لا علاقة بينه يجوز أن يختلف ترتيبه"
+      ],
+      "narration": "علاقة الحدوث-قبل هي ما يُرتّب عمليتين: تُبنى بالمزامنة، لا بترتيب الكتابة في الملف ولا بالساعة. وما لا علاقة بينه يجوز أن يختلف ترتيبه، ولهذا لا يصحّ أن يعتمد برنامج متوازٍ على ترتيب لم يُعلن.",
+      "duration": 21.9,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch10-index-p04",
+      "kicker": "تسابق البيانات",
+      "kicker_en": "Data races",
+      "title": "التعريف الدقيق",
+      "title_en": "The definition",
+      "items": [
+        "عمليتان على الموقع نفسه",
+        "إحداهما كتابة",
+        "بلا علاقة تحدث-قبل بينهما"
+      ],
+      "narration": "تسابق البيانات يعرّفه الفصل بدقّة: عمليتان على الموقع نفسه، إحداهما كتابة، بلا علاقة حدوث-قبل بينهما. وبهذا التعريف يصير التسابق حالة تُفحص لا شعورًا يُخمَّن.",
+      "duration": 18.51,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch10-index-p05",
+      "kicker": "ضمانة DRF-SC",
+      "kicker_en": "DRF-SC",
+      "title": "لا تسابق يعني ترتيبًا",
+      "title_en": "Race-free means ordered",
+      "items": [
+        "برنامج بلا تسابق يُنفَّذ كأنه متتابع",
+        "الضمانة هي عقد النموذج",
+        "وتجعل التفكير ممكنًا"
+      ],
+      "narration": "الضمانة المركزية في الفصل: البرنامج الخالي من تسابق البيانات يُنفَّذ كأنّه متتابع، أي بالترتيب الذي يقرأه القارئ. وهذه الضمانة هي ما يجعل التفكير في برنامج متوازٍ ممكنًا، لأنّك لا تحتاج إلى تخمين إعادة الترتيب.",
+      "duration": 23.316,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch10-index-p06",
+      "kicker": "الاستدلال",
+      "kicker_en": "Reasoning",
+      "title": "حرية محلية ورؤية تشغيلية",
+      "title_en": "Local freedom, operational view",
+      "items": [
+        "الحرية المحلية تسمح بالفصل",
+        "الرؤية التشغيلية تفسّر ما يحدث",
+        "والاثنان يقودان إلى قواعد كتابة"
+      ],
+      "narration": "بعد الضمانة يأتي الاستدلال: حرية تسابق البيانات المحلية تسمح بفصل أجزاء البرنامج والاستدلال على كل جزء وحده، والرؤية التشغيلية تفسّر ما يحدث في التنفيذ خطوةً خطوة. والاثنان معًا يقودان إلى قواعد كتابة عملية لا إلى نظرية مجرّدة.",
+      "duration": 25.754,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "ocaml-manual-ch10-index-p07",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "لغة OCaml",
+      "title_en": "11 The OCaml language",
+      "byline": "الفصل التالي · لغة OCaml",
+      "url": "/book/ocaml-manual/ch11/index/",
+      "note": "دليل لغة OCaml — Xavier Leroy, Damien Doligez, Alain Frisch, Jacques Garrigue, Didier Rémy, KC Sivaramakrishnan and Jérôme Vouillon, INRIA · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 4.0)",
+      "narration": "في الفصل القادم نبدأ مرجع اللغة نفسه: من الاصطلاحات المعجمية إلى القيم والأنواع والتعابير.",
+      "reveal_at": "auto",
+      "duration": 12.543
+    }
+  ]
 }

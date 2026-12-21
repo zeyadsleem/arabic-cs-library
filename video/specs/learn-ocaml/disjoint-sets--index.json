@@ -1,105 +1,105 @@
 {
- "id": "learn-ocaml/disjoint-sets",
- "book": "learn-ocaml",
- "title": "Disjoint Sets (المجموعات المنفصلة)",
- "head_left": "Learn Programming with OCaml (تعلّم البرمجة بلغة OCaml)",
- "head_right": "Learn Programming with OCaml · 8 (الفصل الثامن)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/learn-ocaml/disjoint-sets--index.md",
-  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "learn-ocaml-disjoint-sets-index-p01",
-   "kicker": "المشكلة",
-   "kicker_en": "The problem",
-   "title": "من في مجموعة من",
-   "title_en": "Who is in which set",
-   "items": [
-    "عناصر تُقسَّم مجموعات",
-    "ونسأل: هل هذان في مجموعة واحدة",
-    "مع دمج المجموعات"
-   ],
-   "narration": "المجموعات المنفصلة تحلّ سؤالًا واحدًا: عناصر مقسّمة إلى مجموعات، ونسأل هل عنصران في مجموعة واحدة، مع إمكان دمج مجموعتين. وهي البنية التي تجعل خوارزميات الرسوم سريعة.",
-   "duration": 16.2,
-   "reveal_at": "auto"
+  "id": "learn-ocaml/disjoint-sets",
+  "book": "learn-ocaml",
+  "title": "Disjoint Sets (المجموعات المنفصلة)",
+  "head_left": "Learn Programming with OCaml (تعلّم البرمجة بلغة OCaml)",
+  "head_right": "Learn Programming with OCaml · 8 (الفصل الثامن)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
   },
-  {
-   "template": "section",
-   "id": "learn-ocaml-disjoint-sets-index-p02",
-   "kicker": "الفكرة",
-   "kicker_en": "The idea",
-   "title": "ممثّل لكل مجموعة",
-   "title_en": "One representative",
-   "items": [
-    "لكل مجموعة ممثّل واحد",
-    "وكل عنصر يشير إلى أبيه",
-    "والجذر هو الممثّل"
-   ],
-   "narration": "الفكرة أنّ لكل مجموعة ممثّلًا واحدًا: كل عنصر يشير إلى أبيه، والجذر هو ممثّل المجموعة. فالسؤال عن مجموعة عنصر يصير سؤالًا عن جذره، والدمج يصير ربط جذر بجذر.",
-   "duration": 17.5,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "learn-ocaml-disjoint-sets-index-p03",
-   "kicker": "الضغط",
-   "kicker_en": "Compression",
-   "title": "اجعل الطريق قصيرًا",
-   "title_en": "Shorten the path",
-   "items": [
-    "كل عنصر يُربط بالجذر مباشرة",
-    "فيقصر الطريق مع الاستعمال",
-    "والكلفة تقترب من الثابت"
-   ],
-   "narration": "الضغط يجعل الطريق إلى الجذر قصيرًا: كل عنصر يُربط بالجذر مباشرة عند المرور به، فيقصر الطريق مع كل استعمال. والكلفة بعد ذلك تقترب من الثابت، وهذا ما يجعل البنية عملية على بيانات كبيرة.",
-   "duration": 20.6,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/learn-ocaml/disjoint-sets--index.md",
+    "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "learn-ocaml-disjoint-sets-index-p04",
-   "kicker": "الاستعمال",
-   "kicker_en": "The use",
-   "title": "حيث تُستعمل",
-   "title_en": "Where it is used",
-   "items": [
-    "خوارزمية الشجرة الممتدة الدنيا",
-    "وتجميع العناصر",
-    "وكل ما يسأل عن اتصال"
-   ],
-   "narration": "تُستعمل هذه البنية في الشجرة الممتدة الدنيا، وفي تجميع العناصر المتشابهة، وفي كل مسألة تسأل عن اتصال بين عنصرين. وهي صغيرة الحجم وواسعة الأثر، وهذا سبب وجودها في الكتاب.",
-   "duration": 18.1,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "learn-ocaml-disjoint-sets-index-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "السحّابات",
-   "title_en": "Zippers",
-   "byline": "الفصل التالي · السحّابات",
-   "url": "/book/learn-ocaml/zippers/index/",
-   "note": "تعلّم البرمجة بلغة OCaml — Sylvain Conchon and Jean-Christophe Filliâtre (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-SA 4.0",
-   "narration": "في الفصل القادم ننتقل إلى السحّابات: كيف تتحرّك داخل بنية دائمة بلا نسخها.",
-   "reveal_at": "auto",
-   "duration": 14
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "learn-ocaml-disjoint-sets-index-p01",
+      "kicker": "المشكلة",
+      "kicker_en": "The problem",
+      "title": "من في مجموعة من",
+      "title_en": "Who is in which set",
+      "items": [
+        "عناصر تُقسَّم مجموعات",
+        "ونسأل: هل هذان في مجموعة واحدة",
+        "مع دمج المجموعات"
+      ],
+      "narration": "المجموعات المنفصلة تحلّ سؤالًا واحدًا: عناصر مقسّمة إلى مجموعات، ونسأل هل عنصران في مجموعة واحدة، مع إمكان دمج مجموعتين. وهي البنية التي تجعل خوارزميات الرسوم سريعة.",
+      "duration": 16.2,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "learn-ocaml-disjoint-sets-index-p02",
+      "kicker": "الفكرة",
+      "kicker_en": "The idea",
+      "title": "ممثّل لكل مجموعة",
+      "title_en": "One representative",
+      "items": [
+        "لكل مجموعة ممثّل واحد",
+        "وكل عنصر يشير إلى أبيه",
+        "والجذر هو الممثّل"
+      ],
+      "narration": "الفكرة أنّ لكل مجموعة ممثّلًا واحدًا: كل عنصر يشير إلى أبيه، والجذر هو ممثّل المجموعة. فالسؤال عن مجموعة عنصر يصير سؤالًا عن جذره، والدمج يصير ربط جذر بجذر.",
+      "duration": 17.5,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "learn-ocaml-disjoint-sets-index-p03",
+      "kicker": "الضغط",
+      "kicker_en": "Compression",
+      "title": "اجعل الطريق قصيرًا",
+      "title_en": "Shorten the path",
+      "items": [
+        "كل عنصر يُربط بالجذر مباشرة",
+        "فيقصر الطريق مع الاستعمال",
+        "والكلفة تقترب من الثابت"
+      ],
+      "narration": "الضغط يجعل الطريق إلى الجذر قصيرًا: كل عنصر يُربط بالجذر مباشرة عند المرور به، فيقصر الطريق مع كل استعمال. والكلفة بعد ذلك تقترب من الثابت، وهذا ما يجعل البنية عملية على بيانات كبيرة.",
+      "duration": 20.6,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "learn-ocaml-disjoint-sets-index-p04",
+      "kicker": "الاستعمال",
+      "kicker_en": "The use",
+      "title": "حيث تُستعمل",
+      "title_en": "Where it is used",
+      "items": [
+        "خوارزمية الشجرة الممتدة الدنيا",
+        "وتجميع العناصر",
+        "وكل ما يسأل عن اتصال"
+      ],
+      "narration": "تُستعمل هذه البنية في الشجرة الممتدة الدنيا، وفي تجميع العناصر المتشابهة، وفي كل مسألة تسأل عن اتصال بين عنصرين. وهي صغيرة الحجم وواسعة الأثر، وهذا سبب وجودها في الكتاب.",
+      "duration": 18.1,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "learn-ocaml-disjoint-sets-index-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "السحّابات",
+      "title_en": "Zippers",
+      "byline": "الفصل التالي · السحّابات",
+      "url": "/book/learn-ocaml/zippers/index/",
+      "note": "تعلّم البرمجة بلغة OCaml — Sylvain Conchon and Jean-Christophe Filliâtre · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 4.0)",
+      "narration": "في الفصل القادم ننتقل إلى السحّابات: كيف تتحرّك داخل بنية دائمة بلا نسخها.",
+      "reveal_at": "auto",
+      "duration": 14
+    }
+  ]
 }

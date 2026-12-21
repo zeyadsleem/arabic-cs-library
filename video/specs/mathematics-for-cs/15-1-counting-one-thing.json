@@ -1,118 +1,118 @@
 {
- "id": "mathematics-for-cs/15-1-counting-one-thing",
- "book": "mathematics-for-cs",
- "title": "Counting One Thing by Counting Another (عدّ شيء بعدّ شيء آخر)",
- "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
- "head_right": "Chapter 15 · Cardinality Rules (الفصل الخامس عشر: قواعد العددية)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 2.816
- },
- "scenes": [
-  {
-   "template": "section",
-   "id": "mcs-15-1-counting-one-thing-p01",
-   "kicker": "الرؤوس والآذان",
-   "kicker_en": "Heads and ears",
-   "title": "عدّ بديل",
-   "title_en": "Counting something else",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "عدّ الرؤوس أو عدّ الآذان والقسمة",
-    "لكل شخص رأس واحد بالضبط",
-    "فالعدّ غير المباشر يجوز"
-   ],
-   "reveal_at": "auto",
-   "duration": 22.473,
-   "narration": "كيف تعدّ الناس في غرفة مزدحمة؟ تعدّ الرؤوس، ولكل شخص رأس واحد. أو تعدّ الآذان وتقسم على اثنين. والفكرة أنك تستطيع في كثير من الأحيان أن تعدّ شيئًا بعدّ شيء آخر أسهل منه، وهذا محور كل مسائل العدّ."
+  "id": "mathematics-for-cs/15-1-counting-one-thing",
+  "book": "mathematics-for-cs",
+  "title": "Counting One Thing by Counting Another (عدّ شيء بعدّ شيء آخر)",
+  "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+  "head_right": "Chapter 15 · Cardinality Rules (الفصل الخامس عشر: قواعد العددية)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "mcs-15-1-counting-one-thing-p02",
-   "kicker": "قاعدة التقابل",
-   "kicker_en": "The bijection rule",
-   "title": "الحجم نفسه",
-   "title_en": "The same size",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "تقابل بين مجموعتين يعطي الحجم نفسه",
-    "فإذا عرفت أحدهما عرفت الآخر",
-    "من دون عدّ أي منهما مباشرة"
-   ],
-   "reveal_at": "auto",
-   "duration": 21.842,
-   "narration": "إذا وُجد تقابل بين مجموعتين فلهما الحجم نفسه، وهذه قاعدة التقابل. وهي تعمل عمل المكبّر: تعرف حجم مجموعة واحدة، فتعرف به أحجام مجموعات كثيرة تُقابلها، من غير أن تعدّها واحدة واحدة."
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 2.816
   },
-  {
-   "template": "section",
-   "id": "mcs-15-1-counting-one-thing-p03",
-   "kicker": "الدونات",
-   "kicker_en": "The doughnuts",
-   "title": "دستة وخمس نكهات",
-   "title_en": "A dozen and five flavours",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "خمس نكهات تعني أربعة فواصل",
-    "والدستة ستة عشر بتًا وأربعة آحاد",
-    "فالمجموعتان متقابلتان"
-   ],
-   "reveal_at": "auto",
-   "duration": 26.327,
-   "narration": "خذ دستة دونات من خمس نكهات. مثّل كل نكهة بأصفار بعدد كعكاتها، وضع فاصلًا بين كل نكهتين، فتحصل على متتالية من ستة عشر بتًا فيها أربعة آحاد بالضبط. والتقابل بين الدستات والمتتاليات تامّ في الاتجاهين، فحجماهما متساويان."
+  "scenes": [
+    {
+      "template": "section",
+      "id": "mcs-15-1-counting-one-thing-p01",
+      "kicker": "الرؤوس والآذان",
+      "kicker_en": "Heads and ears",
+      "title": "عدّ بديل",
+      "title_en": "Counting something else",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "عدّ الرؤوس أو عدّ الآذان والقسمة",
+        "لكل شخص رأس واحد بالضبط",
+        "فالعدّ غير المباشر يجوز"
+      ],
+      "reveal_at": "auto",
+      "duration": 22.473,
+      "narration": "كيف تعدّ الناس في غرفة مزدحمة؟ تعدّ الرؤوس، ولكل شخص رأس واحد. أو تعدّ الآذان وتقسم على اثنين. والفكرة أنك تستطيع في كثير من الأحيان أن تعدّ شيئًا بعدّ شيء آخر أسهل منه، وهذا محور كل مسائل العدّ."
+    },
+    {
+      "template": "section",
+      "id": "mcs-15-1-counting-one-thing-p02",
+      "kicker": "قاعدة التقابل",
+      "kicker_en": "The bijection rule",
+      "title": "الحجم نفسه",
+      "title_en": "The same size",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "تقابل بين مجموعتين يعطي الحجم نفسه",
+        "فإذا عرفت أحدهما عرفت الآخر",
+        "من دون عدّ أي منهما مباشرة"
+      ],
+      "reveal_at": "auto",
+      "duration": 21.842,
+      "narration": "إذا وُجد تقابل بين مجموعتين فلهما الحجم نفسه، وهذه قاعدة التقابل. وهي تعمل عمل المكبّر: تعرف حجم مجموعة واحدة، فتعرف به أحجام مجموعات كثيرة تُقابلها، من غير أن تعدّها واحدة واحدة."
+    },
+    {
+      "template": "section",
+      "id": "mcs-15-1-counting-one-thing-p03",
+      "kicker": "الدونات",
+      "kicker_en": "The doughnuts",
+      "title": "دستة وخمس نكهات",
+      "title_en": "A dozen and five flavours",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "خمس نكهات تعني أربعة فواصل",
+        "والدستة ستة عشر بتًا وأربعة آحاد",
+        "فالمجموعتان متقابلتان"
+      ],
+      "reveal_at": "auto",
+      "duration": 26.327,
+      "narration": "خذ دستة دونات من خمس نكهات. مثّل كل نكهة بأصفار بعدد كعكاتها، وضع فاصلًا بين كل نكهتين، فتحصل على متتالية من ستة عشر بتًا فيها أربعة آحاد بالضبط. والتقابل بين الدستات والمتتاليات تامّ في الاتجاهين، فحجماهما متساويان."
+    },
+    {
+      "template": "takeaway",
+      "id": "mcs-15-1-counting-one-thing-p04",
+      "eyebrow": "خلاصة القسم",
+      "eyebrow_en": "What stays with you",
+      "title": "عدّ الشيء بغيره",
+      "title_en": "Count the other thing",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "التقابل يعطي الحجم نفسه",
+        "والفواصل تتحوّل إلى آحاد",
+        "فمسألة جديدة تصير مسألة معروفة"
+      ],
+      "reveal_at": "auto",
+      "duration": 20.951,
+      "narration": "الخلاصة: قاعدة التقابل تنقل الحجم من مجموعة تعرفها إلى مجموعة تُقابلها. ومثال الدونات يحوّل اختيار الكعك إلى عدّ متتاليات ثنائية. فالعثور على التقابل هو نصف الحلّ، والباقي حساب تعرفه."
+    },
+    {
+      "template": "closing",
+      "id": "mcs-15-1-counting-one-thing-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "عدّ المتتاليات",
+      "title_en": "Counting Sequences",
+      "title_px": 78,
+      "byline": "القسم ١٥٫٢ · عدّ المتتاليات",
+      "url": "/book/mathematics-for-cs/ch15-cardinality-rules/sec-counting-sequences/",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 3.0)",
+      "narration": "في الصفحة التالية عدّ المتتاليات.",
+      "reveal_at": "auto",
+      "duration": 6.529
+    }
+  ],
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch15-cardinality-rules--sec-counting-one-thing-by-counting-another.md",
+    "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
   },
-  {
-   "template": "takeaway",
-   "id": "mcs-15-1-counting-one-thing-p04",
-   "eyebrow": "خلاصة القسم",
-   "eyebrow_en": "What stays with you",
-   "title": "عدّ الشيء بغيره",
-   "title_en": "Count the other thing",
-   "title_px": 92,
-   "item_px": 38,
-   "item_pad": 20,
-   "items": [
-    "التقابل يعطي الحجم نفسه",
-    "والفواصل تتحوّل إلى آحاد",
-    "فمسألة جديدة تصير مسألة معروفة"
-   ],
-   "reveal_at": "auto",
-   "duration": 20.951,
-   "narration": "الخلاصة: قاعدة التقابل تنقل الحجم من مجموعة تعرفها إلى مجموعة تُقابلها. ومثال الدونات يحوّل اختيار الكعك إلى عدّ متتاليات ثنائية. فالعثور على التقابل هو نصف الحلّ، والباقي حساب تعرفه."
-  },
-  {
-   "template": "closing",
-   "id": "mcs-15-1-counting-one-thing-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "عدّ المتتاليات",
-   "title_en": "Counting Sequences",
-   "title_px": 78,
-   "byline": "القسم ١٥٫٢ · عدّ المتتاليات",
-   "url": "/book/mathematics-for-cs/ch15-cardinality-rules/sec-counting-sequences/",
-   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
-   "narration": "في الصفحة التالية عدّ المتتاليات.",
-   "reveal_at": "auto",
-   "duration": 6.529
-  }
- ],
- "provenance": {
-  "page": "content/mathematics-for-cs/ch15-cardinality-rules--sec-counting-one-thing-by-counting-another.md",
-  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

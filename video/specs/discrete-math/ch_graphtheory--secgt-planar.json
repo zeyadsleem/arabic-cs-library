@@ -1,183 +1,183 @@
 {
- "id": "discrete-math/ch_graphtheory--secgt-planar",
- "book": "discrete-math",
- "title": "Planar Graphs (الرسوم البيانية المستوية)",
- "head_left": "Discrete Mathematics (الرياضيات المتقطعة)",
- "head_right": "Section 2.3 · Planar Graphs (القسم 2.3 · الرسوم البيانية المستوية)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 3.903
- },
- "provenance": {
-  "page": "content/discrete-math/ch_graphtheory--secgt-planar.md",
-  "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "title",
-   "id": "discrete-math-ch_graphtheory--secgt-planar-p01",
-   "eyebrow": "Discrete Mathematics: An Open Introduction",
-   "eyebrow_en": "",
-   "title": "الرسوم البيانية المستوية",
-   "title_en": "Planar Graphs",
-   "title_px": 104,
-   "byline": "الفصل الثاني · القسم 2.3 · أوسكار ليفن",
-   "lede": "متى يُرسم الرسم دون تقاطع، وكيف تستعمل صيغة أويلر لإثبات أن رسمًا ليس مستويًا.",
-   "stats": [
+  "id": "discrete-math/ch_graphtheory--secgt-planar",
+  "book": "discrete-math",
+  "title": "Planar Graphs (الرسوم البيانية المستوية)",
+  "head_left": "Discrete Mathematics (الرياضيات المتقطعة)",
+  "head_right": "Section 2.3 · Planar Graphs (القسم 2.3 · الرسوم البيانية المستوية)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.903
+  },
+  "provenance": {
+    "page": "content/discrete-math/ch_graphtheory--secgt-planar.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
     {
-     "value": "3",
-     "label": "أهداف"
+      "template": "title",
+      "id": "discrete-math-ch_graphtheory--secgt-planar-p01",
+      "eyebrow": "Discrete Mathematics: An Open Introduction",
+      "eyebrow_en": "",
+      "title": "الرسوم البيانية المستوية",
+      "title_en": "Planar Graphs",
+      "title_px": 104,
+      "byline": "الفصل الثاني · القسم 2.3 · أوسكار ليفن",
+      "lede": "متى يُرسم الرسم دون تقاطع، وكيف تستعمل صيغة أويلر لإثبات أن رسمًا ليس مستويًا.",
+      "stats": [
+        {
+          "value": "3",
+          "label": "أهداف"
+        },
+        {
+          "value": "2.3",
+          "label": "القسم"
+        },
+        {
+          "value": "1",
+          "label": "صيغة أويلر"
+        }
+      ],
+      "reveal_at": "auto",
+      "duration": 25.4,
+      "narration": "القسم الثالث: الرسوم البيانية المستوية. الرسم مستوٍ إذا أمكن رسمه دون تقاطع، ويقسم المستوى إلى أوجه. وصيغة أويلر تربط الرؤوس والحواف والأوجه، ومنها تُستبعد الرسوم غير المستوية ببرهان التناقض. وتُطبَّق على متعدّدات الوجوه."
     },
     {
-     "value": "2.3",
-     "label": "القسم"
+      "template": "section",
+      "id": "discrete-math-ch_graphtheory--secgt-planar-p02",
+      "kicker": "التعريف",
+      "title": "المستوي",
+      "title_en": "Planar",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "يُرسم دون تقاطع أضلاع",
+        "والمناطق تُسمّى أوجهًا",
+        "فالرسم يقسّم المستوى"
+      ],
+      "narration": "حين يمكن رسم رسم بياني متّصل دون أن يتقاطع أي من أضلاعه نسمّيه مستويًّا. وحين يُرسم على هذا النحو فإنه يقسّم المستوى إلى مناطق تسمّى أوجهًا. فالمفهوم إذن عن إمكان الرسم لا عن الشكل المرسوم. وهذا فرق دقيق يخطئ فيه كثيرون.",
+      "reveal_at": "auto",
+      "duration": 31.5,
+      "kicker_en": "Definition"
     },
     {
-     "value": "1",
-     "label": "صيغة أويلر"
+      "template": "section",
+      "id": "discrete-math-ch_graphtheory--secgt-planar-p03",
+      "kicker": "صيغة أويلر",
+      "title": "صيغة أويلر",
+      "title_en": "Euler formula",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الرؤوس ناقص الحواف زائد الأوجه",
+        "تساوي اثنين",
+        "للرسم المتّصل المستوي"
+      ],
+      "narration": "صيغة أويلر تربط عدد الرؤوس والحواف والأوجه في رسم متّصل مستوي: الرؤوس ناقص الحواف زائد الأوجه يساوي اثنين. وهي علاقة ثابتة لا تعتمد على شكل الرسم. فمنها تستنتج حدودًا على عدد الحواف، ومن الحدود تستبعد الاستواء.",
+      "reveal_at": "auto",
+      "duration": 27.7,
+      "kicker_en": "Euler's formula"
+    },
+    {
+      "template": "section",
+      "id": "discrete-math-ch_graphtheory--secgt-planar-p04",
+      "kicker": "الاستبعاد",
+      "title": "إثبات عدم الاستواء",
+      "title_en": "Proving non-planarity",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "افترض أنه مستوٍ",
+        "فيسري حدّ الحواف",
+        "فإن خالفه فالافتراض باطل"
+      ],
+      "narration": "الهدف الثاني أن تستعمل صيغة أويلر لإثبات أن بعض الرسوم غير مستوية. والطريقة برهان بالتناقض: افترض أن الرسم مستوٍ، فتسري عليه حدود الحواف، فإن خالفها الحدّ فالافتراض باطل. فالصيغة هنا أداة نفي لا بناء. وهذا مثال جيد لقالب التناقض.",
+      "reveal_at": "auto",
+      "duration": 30.0,
+      "kicker_en": "Exclusion"
+    },
+    {
+      "template": "section",
+      "id": "discrete-math-ch_graphtheory--secgt-planar-p05",
+      "kicker": "المجسمات",
+      "title": "متعدّدات الوجوه",
+      "title_en": "Polyhedra",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "كل مجسم محدّب يعطي رسمًا مستويًّا",
+        "فالصيغة تسري على أوجهه",
+        "ومنها تأتي الصيغة أصلًا"
+      ],
+      "narration": "الهدف الثالث أن تطبّق صيغة أويلر على متعدّدات الوجوه. فكل مجسم محدّب يعطي رسمًا مستويًّا إذا سُطح على المستوى، والرؤوس والحواف والأوجه تبقى كما هي. فالصيغة أصلًا جاءت من المجسمات، وتطبيقها عليها عودة إلى المصدر.",
+      "reveal_at": "auto",
+      "duration": 26.9,
+      "kicker_en": "Solids"
+    },
+    {
+      "template": "section",
+      "id": "discrete-math-ch_graphtheory--secgt-planar-p06",
+      "kicker": "التمرين",
+      "title": "رسمان بمعطيات متساوية",
+      "title_en": "Two graphs, same numbers",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "نفس عدد الرؤوس والحواف",
+        "وأحدهما مستوٍ والآخر لا",
+        "فما الفرق"
+      ],
+      "narration": "نشاط الاستكشاف يطلب رسم رسمين بيانيين مستويين مختلفين لهما العدد نفسه من الرؤوس، ثم مقارنة الأوجه. فالسؤال يكشف أن عدد الرؤوس والحواف لا يحدّد الاستواء وحده. فالأوجه هي المتغيّر الذي تُقاس به الحالة، وهذه هي فكرة القسم.",
+      "reveal_at": "auto",
+      "duration": 28.5,
+      "kicker_en": "Exercise"
+    },
+    {
+      "template": "takeaway",
+      "id": "discrete-math-ch_graphtheory--secgt-planar-p07",
+      "eyebrow": "خلاصة القسم",
+      "eyebrow_en": "What stays with you",
+      "title": "إمكان الرسم",
+      "title_en": "The possibility of drawing",
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "المستوي: يُرسم بلا تقاطع",
+        "وأويلر تربط الرؤوس والحواف والأوجه",
+        "والحدود تستبعد الاستواء"
+      ],
+      "narration": "الخلاصة: الاستواء إمكان رسم لا شكل، والأوجه هي ما يقسّمه الرسم. وصيغة أويلر تربط الرؤوس والحواف والأوجه، ومنها حدود تُستعمل في برهان التناقض على عدم الاستواء. وتُطبَّق على متعدّدات الوجوه أيضًا.",
+      "reveal_at": "auto",
+      "duration": 23.8
+    },
+    {
+      "template": "closing",
+      "id": "discrete-math-ch_graphtheory--secgt-planar-p08",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "دروب ودوائر أويلر",
+      "title_en": "Euler Trails and Circuits",
+      "title_px": 92,
+      "byline": "القسم التالي · دروب ودوائر أويلر",
+      "url": "/book/discrete-math/ch_graphtheory/secgt-paths/",
+      "note": "الرياضيات المتقطعة: مقدمة مفتوحة — Oscar Levin · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
+      "narration": "في القسم التالي دروب ودوائر أويلر.",
+      "reveal_at": "auto",
+      "duration": 18
     }
-   ],
-   "reveal_at": "auto",
-   "duration": 25.4,
-   "narration": "القسم الثالث: الرسوم البيانية المستوية. الرسم مستوٍ إذا أمكن رسمه دون تقاطع، ويقسم المستوى إلى أوجه. وصيغة أويلر تربط الرؤوس والحواف والأوجه، ومنها تُستبعد الرسوم غير المستوية ببرهان التناقض. وتُطبَّق على متعدّدات الوجوه."
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_graphtheory--secgt-planar-p02",
-   "kicker": "التعريف",
-   "title": "المستوي",
-   "title_en": "Planar",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "يُرسم دون تقاطع أضلاع",
-    "والمناطق تُسمّى أوجهًا",
-    "فالرسم يقسّم المستوى"
-   ],
-   "narration": "حين يمكن رسم رسم بياني متّصل دون أن يتقاطع أي من أضلاعه نسمّيه مستويًّا. وحين يُرسم على هذا النحو فإنه يقسّم المستوى إلى مناطق تسمّى أوجهًا. فالمفهوم إذن عن إمكان الرسم لا عن الشكل المرسوم. وهذا فرق دقيق يخطئ فيه كثيرون.",
-   "reveal_at": "auto",
-   "duration": 31.5,
-   "kicker_en": "Definition"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_graphtheory--secgt-planar-p03",
-   "kicker": "صيغة أويلر",
-   "title": "صيغة أويلر",
-   "title_en": "Euler formula",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "الرؤوس ناقص الحواف زائد الأوجه",
-    "تساوي اثنين",
-    "للرسم المتّصل المستوي"
-   ],
-   "narration": "صيغة أويلر تربط عدد الرؤوس والحواف والأوجه في رسم متّصل مستوي: الرؤوس ناقص الحواف زائد الأوجه يساوي اثنين. وهي علاقة ثابتة لا تعتمد على شكل الرسم. فمنها تستنتج حدودًا على عدد الحواف، ومن الحدود تستبعد الاستواء.",
-   "reveal_at": "auto",
-   "duration": 27.7,
-   "kicker_en": "Euler's formula"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_graphtheory--secgt-planar-p04",
-   "kicker": "الاستبعاد",
-   "title": "إثبات عدم الاستواء",
-   "title_en": "Proving non-planarity",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "افترض أنه مستوٍ",
-    "فيسري حدّ الحواف",
-    "فإن خالفه فالافتراض باطل"
-   ],
-   "narration": "الهدف الثاني أن تستعمل صيغة أويلر لإثبات أن بعض الرسوم غير مستوية. والطريقة برهان بالتناقض: افترض أن الرسم مستوٍ، فتسري عليه حدود الحواف، فإن خالفها الحدّ فالافتراض باطل. فالصيغة هنا أداة نفي لا بناء. وهذا مثال جيد لقالب التناقض.",
-   "reveal_at": "auto",
-   "duration": 30.0,
-   "kicker_en": "Exclusion"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_graphtheory--secgt-planar-p05",
-   "kicker": "المجسمات",
-   "title": "متعدّدات الوجوه",
-   "title_en": "Polyhedra",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "كل مجسم محدّب يعطي رسمًا مستويًّا",
-    "فالصيغة تسري على أوجهه",
-    "ومنها تأتي الصيغة أصلًا"
-   ],
-   "narration": "الهدف الثالث أن تطبّق صيغة أويلر على متعدّدات الوجوه. فكل مجسم محدّب يعطي رسمًا مستويًّا إذا سُطح على المستوى، والرؤوس والحواف والأوجه تبقى كما هي. فالصيغة أصلًا جاءت من المجسمات، وتطبيقها عليها عودة إلى المصدر.",
-   "reveal_at": "auto",
-   "duration": 26.9,
-   "kicker_en": "Solids"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_graphtheory--secgt-planar-p06",
-   "kicker": "التمرين",
-   "title": "رسمان بمعطيات متساوية",
-   "title_en": "Two graphs, same numbers",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "نفس عدد الرؤوس والحواف",
-    "وأحدهما مستوٍ والآخر لا",
-    "فما الفرق"
-   ],
-   "narration": "نشاط الاستكشاف يطلب رسم رسمين بيانيين مستويين مختلفين لهما العدد نفسه من الرؤوس، ثم مقارنة الأوجه. فالسؤال يكشف أن عدد الرؤوس والحواف لا يحدّد الاستواء وحده. فالأوجه هي المتغيّر الذي تُقاس به الحالة، وهذه هي فكرة القسم.",
-   "reveal_at": "auto",
-   "duration": 28.5,
-   "kicker_en": "Exercise"
-  },
-  {
-   "template": "takeaway",
-   "id": "discrete-math-ch_graphtheory--secgt-planar-p07",
-   "eyebrow": "خلاصة القسم",
-   "eyebrow_en": "What stays with you",
-   "title": "إمكان الرسم",
-   "title_en": "The possibility of drawing",
-   "item_px": 38,
-   "item_pad": 20,
-   "items": [
-    "المستوي: يُرسم بلا تقاطع",
-    "وأويلر تربط الرؤوس والحواف والأوجه",
-    "والحدود تستبعد الاستواء"
-   ],
-   "narration": "الخلاصة: الاستواء إمكان رسم لا شكل، والأوجه هي ما يقسّمه الرسم. وصيغة أويلر تربط الرؤوس والحواف والأوجه، ومنها حدود تُستعمل في برهان التناقض على عدم الاستواء. وتُطبَّق على متعدّدات الوجوه أيضًا.",
-   "reveal_at": "auto",
-   "duration": 23.8
-  },
-  {
-   "template": "closing",
-   "id": "discrete-math-ch_graphtheory--secgt-planar-p08",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "دروب ودوائر أويلر",
-   "title_en": "Euler Trails and Circuits",
-   "title_px": 92,
-   "byline": "القسم التالي · دروب ودوائر أويلر",
-   "url": "/book/discrete-math/ch_graphtheory/secgt-paths/",
-   "note": "الرياضيات المتقطعة: مقدمة مفتوحة — Oscar Levin (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "narration": "في القسم التالي دروب ودوائر أويلر.",
-   "reveal_at": "auto",
-   "duration": 18
-  }
- ]
+  ]
 }

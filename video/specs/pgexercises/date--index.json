@@ -1,225 +1,225 @@
 {
- "id": "pgexercises/date--index",
- "book": "pgexercises",
- "title": "Working with Timestamps (التعامل مع الطوابع الزمنية)",
- "head_left": "pgexercises (تمارين SQL)",
- "head_right": "Working with Timestamps (التعامل مع الطوابع الزمنية)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 2.015
- },
- "provenance": {
-  "page": "content/pgexercises/date--index.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent",
-  "code_source": "The page's own answer blocks for questions 1, 4, 7 and 9; leading tabs rendered as four spaces, SQL text unchanged. Questions 2, 3, 5, 6, 8 and 10 have answer lines wider than the code box, so their ideas are taught in items and narration instead"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "title",
-   "id": "pgx-d-p01",
-   "eyebrow": "من قسم التعامل مع الطوابع الزمنية",
-   "eyebrow_en": "From the timestamps section",
-   "title": "التعامل مع الطوابع الزمنية",
-   "title_px": 76,
-   "title_en": "Working with Timestamps",
-   "byline": "",
-   "lede": "كيف تكتب طابعًا زمنيًا، وتستخرج منه جزءًا، وتحسب ما بين طابعين، وتجمّع بحسب الشهر.",
-   "stats": [
+  "id": "pgexercises/date--index",
+  "book": "pgexercises",
+  "title": "Working with Timestamps (التعامل مع الطوابع الزمنية)",
+  "head_left": "pgexercises (تمارين SQL)",
+  "head_right": "Working with Timestamps (التعامل مع الطوابع الزمنية)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 2.015
+  },
+  "provenance": {
+    "page": "content/pgexercises/date--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent",
+    "code_source": "The page's own answer blocks for questions 1, 4, 7 and 9; leading tabs rendered as four spaces, SQL text unchanged. Questions 2, 3, 5, 6, 8 and 10 have answer lines wider than the code box, so their ideas are taught in items and narration instead"
+  },
+  "version": 1,
+  "scenes": [
     {
-     "value": "10",
-     "label": "تمارين في القسم"
+      "template": "title",
+      "id": "pgx-d-p01",
+      "eyebrow": "من قسم التعامل مع الطوابع الزمنية",
+      "eyebrow_en": "From the timestamps section",
+      "title": "التعامل مع الطوابع الزمنية",
+      "title_px": 76,
+      "title_en": "Working with Timestamps",
+      "byline": "",
+      "lede": "كيف تكتب طابعًا زمنيًا، وتستخرج منه جزءًا، وتحسب ما بين طابعين، وتجمّع بحسب الشهر.",
+      "stats": [
+        {
+          "value": "10",
+          "label": "تمارين في القسم"
+        },
+        {
+          "value": "3",
+          "label": "أنواع: طابع وتاريخ وفاصل"
+        },
+        {
+          "value": "1",
+          "label": "قاعدة: الأشهر متغيرة الطول"
+        }
+      ],
+      "reveal_at": "auto",
+      "duration": 14.05,
+      "narration": "في هذا الفصل نتعامل مع الوقت: نكتب طابعًا زمنيًا، ونستخرج منه جزءًا، ونحسب ما بين طابعين، ونجمّع بحسب الشهر."
     },
     {
-     "value": "3",
-     "label": "أنواع: طابع وتاريخ وفاصل"
+      "template": "section",
+      "id": "pgx-d-p02",
+      "kicker": "نوع البيانات",
+      "kicker_en": "The data type",
+      "title": "الوقت نوع بيانات كامل",
+      "title_px": 84,
+      "title_en": "Time is a type, not text",
+      "items": [
+        "الطابع الزمني يجمع تاريخًا ووقتًا في قيمة واحدة",
+        "ويقبل الجمع والطرح مباشرة",
+        "والفاصل الزمني نوع مستقل يمثل مدة",
+        "والأشهر متغيرة الطول فلا تفترض ثلاثين يومًا"
+      ],
+      "reveal_at": "auto",
+      "duration": 21.04,
+      "narration": "الطابع الزمني نوع بيانات يجمع تاريخًا ووقتًا في قيمة واحدة، ويقبل الجمع والطرح مباشرة. والفاصل الزمني نوع مستقل يمثل مدة، والأشهر متغيرة الطول فلا تفترض أنها ثلاثون يومًا."
     },
     {
-     "value": "1",
-     "label": "قاعدة: الأشهر متغيرة الطول"
+      "template": "section",
+      "id": "pgx-d-p03",
+      "kicker": "الكتابة",
+      "kicker_en": "Writing one",
+      "title": "اكتب الطابع بصيغة صريحة",
+      "title_px": 84,
+      "title_en": "Write the literal explicitly",
+      "items": [
+        "الطابع يُكتب كنص بصيغة معروفة",
+        "والنوع يُذكر قبل النص فيقرأه المحرك طابعًا",
+        "فلا تحتاج تحويلًا بعد ذلك"
+      ],
+      "code": "select timestamp '2012-08-31 01:00:00';",
+      "code_caption": "سؤال ١: طابع للساعة الواحدة صباحًا",
+      "reveal_at": "auto",
+      "duration": 19.76,
+      "narration": "الطابع الزمني يُكتب كنص بصيغة معروفة، والنوع يُذكر قبل النص فيقرأه المحرك طابعًا زمنيًا لا نصًا، فلا تحتاج تحويلًا بعد ذلك. والنص يوضع بين علامتي اقتباس واحدة، فيبقى كما كتبته تمامًا."
+    },
+    {
+      "template": "section",
+      "id": "pgx-d-p04",
+      "kicker": "الاستخراج",
+      "kicker_en": "Extracting a part",
+      "title": "خذ جزءًا واحدًا من الطابع",
+      "title_px": 84,
+      "title_en": "Take one part of the timestamp",
+      "item_px": 32,
+      "item_pad": 12,
+      "items": [
+        "دالة الاستخراج تأخذ اسم الجزء المطلوب",
+        "وتعيد رقمًا لا طابعًا",
+        "والأجزاء: اليوم والشهر والسنة والساعة"
+      ],
+      "code": "select extract(day from timestamp '2012-08-31');",
+      "code_caption": "سؤال ٤: يوم الشهر من طابع",
+      "reveal_at": "auto",
+      "duration": 16.24,
+      "narration": "دالة الاستخراج تأخذ اسم الجزء المطلوب، وتعطي رقمًا لا طابعًا: اليوم أو الشهر أو السنة أو الساعة. ولأن الناتج رقم، يمكنك مقارنته وطرحه مباشرة بدل تنسيقه."
+    },
+    {
+      "template": "section",
+      "id": "pgx-d-p05",
+      "kicker": "الفرق",
+      "kicker_en": "The difference",
+      "title": "اطرح طابعًا من طابع",
+      "title_px": 84,
+      "title_en": "Subtract one timestamp from another",
+      "items": [
+        "الفرق بين طابعين فاصل زمني لا رقم",
+        "ومنه تستخرج الثواني أو الأيام كما تشاء",
+        "والطرح نفسه يجري على القيم مباشرة"
+      ],
+      "reveal_at": "auto",
+      "duration": 14.88,
+      "narration": "الفرق بين طابعين فاصل زمني لا رقم، ومنه تستخرج الثواني أو الأيام كما تشاء، والطرح نفسه يجري على القيم مباشرة."
+    },
+    {
+      "template": "section",
+      "id": "pgx-d-p06",
+      "kicker": "حدود الشهر",
+      "kicker_en": "Month boundaries",
+      "title": "احسب على أول الشهر",
+      "title_px": 84,
+      "title_en": "Compute from the first of the month",
+      "item_px": 32,
+      "item_pad": 12,
+      "items": [
+        "التقريب إلى أول الشهر يجعل الحساب مضبوطًا",
+        "ثم نضيف شهرًا ونطرح الطابع الأصلي",
+        "فتحصل على ما تبقى في الشهر"
+      ],
+      "code": "select (date_trunc('month',ts.testts) + interval '1 month')\n        - date_trunc('day', ts.testts) as remaining\n    from (select timestamp '2012-02-11 01:00:00' as testts) ts",
+      "code_caption": "سؤال ٧: ما تبقى من الشهر",
+      "reveal_at": "auto",
+      "duration": 15.76,
+      "narration": "التقريب إلى أول الشهر يجعل الحساب مضبوطًا: نضيف شهرًا إلى أول الشهر، ثم نطرح الطابع الأصلي، فنحصل على ما تبقى فيه. والفرق بين الطابعين يعطيك المدة المتبقية بدقة."
+    },
+    {
+      "template": "section",
+      "id": "pgx-d-p07",
+      "kicker": "التوليد",
+      "kicker_en": "Generating rows",
+      "title": "سلسلة تواريخ من تاريخين",
+      "title_px": 84,
+      "title_en": "A series of dates from two",
+      "items": [
+        "دالة التوليد تصنع صفوفًا بين تاريخين",
+        "وخطوة الفاصل تحدد المسافة بين الصفوف",
+        "فتحصل على صف لكل يوم في الشهر"
+      ],
+      "reveal_at": "auto",
+      "duration": 12.68,
+      "narration": "دالة التوليد تصنع صفوفًا بين تاريخين، وخطوة الفاصل تحدد المسافة بين الصفوف، فتحصل على صف لكل يوم في الشهر."
+    },
+    {
+      "template": "section",
+      "id": "pgx-d-p08",
+      "kicker": "التجميع",
+      "kicker_en": "Grouping by month",
+      "title": "جمّع بحسب الشهر",
+      "title_px": 84,
+      "title_en": "Group by month",
+      "item_px": 32,
+      "item_pad": 12,
+      "items": [
+        "التقريب إلى الشهر يجعل التجميع ممكنًا",
+        "فكل حجز يقع في شهر واحد بالضبط",
+        "ثم يعدّ التجميع حجوزات كل شهر"
+      ],
+      "code": "select date_trunc('month', starttime) as month, count(*)\n    from cd.bookings\n    group by month\n    order by month",
+      "code_caption": "سؤال ٩: عدد الحجوزات لكل شهر",
+      "reveal_at": "auto",
+      "duration": 18.24,
+      "narration": "التقريب إلى الشهر يجعل التجميع ممكنًا، فكل حجز يقع في شهر واحد بالضبط، ثم يعدّ التجميع حجوزات كل شهر. وبهذا يظهر لك عدد الحجوزات في كل شهر بترتيب زمني، فتعرف أي شهر كان الأكثر حجزًا."
+    },
+    {
+      "template": "takeaway",
+      "id": "pgx-d-p09",
+      "eyebrow": "خلاصة الفصل",
+      "eyebrow_en": "What this chapter leaves you with",
+      "title": "الوقت يُحسب ولا يُخمَّن",
+      "title_px": 80,
+      "title_en": "Compute time, do not guess it",
+      "item_px": 33,
+      "item_pad": 14,
+      "items": [
+        "اكتب الطوابع بصيغة صريحة",
+        "واستخرج منها الجزء الذي تحتاجه",
+        "واجعل حدود الشهر أساس أي تجميع زمني"
+      ],
+      "note": "الأشهر متغيرة الطول، فحسابك أولى من افتراضك.",
+      "reveal_at": "auto",
+      "duration": 13.04,
+      "narration": "خلاصة الفصل: اكتب الطوابع بصيغة صريحة، واستخرج منها الجزء الذي تحتاجه، واجعل حدود الشهر أساس أي تجميع زمني."
+    },
+    {
+      "template": "closing",
+      "id": "pgx-d-p10",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title_en": "Arrays",
+      "title": "المصفوفات",
+      "title_px": 96,
+      "byline": "الفصل السابع · المصفوفات",
+      "url": "/book/pgexercises/arrays/index/",
+      "note": "تمارين PostgreSQL التفاعلية — Alisdair Owens · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 3.0)",
+      "reveal_at": "auto",
+      "duration": 17.175,
+      "narration": "بهذا ينتهي كتاب تمارين PostgreSQL. وإن أردت أن تختبر ما تعلمته، فلغز جريمة SQL قضية تحلها باستعلاماتك. تابع معنا."
     }
-   ],
-   "reveal_at": "auto",
-   "duration": 14.05,
-   "narration": "في هذا الفصل نتعامل مع الوقت: نكتب طابعًا زمنيًا، ونستخرج منه جزءًا، ونحسب ما بين طابعين، ونجمّع بحسب الشهر."
-  },
-  {
-   "template": "section",
-   "id": "pgx-d-p02",
-   "kicker": "نوع البيانات",
-   "kicker_en": "The data type",
-   "title": "الوقت نوع بيانات كامل",
-   "title_px": 84,
-   "title_en": "Time is a type, not text",
-   "items": [
-    "الطابع الزمني يجمع تاريخًا ووقتًا في قيمة واحدة",
-    "ويقبل الجمع والطرح مباشرة",
-    "والفاصل الزمني نوع مستقل يمثل مدة",
-    "والأشهر متغيرة الطول فلا تفترض ثلاثين يومًا"
-   ],
-   "reveal_at": "auto",
-   "duration": 21.04,
-   "narration": "الطابع الزمني نوع بيانات يجمع تاريخًا ووقتًا في قيمة واحدة، ويقبل الجمع والطرح مباشرة. والفاصل الزمني نوع مستقل يمثل مدة، والأشهر متغيرة الطول فلا تفترض أنها ثلاثون يومًا."
-  },
-  {
-   "template": "section",
-   "id": "pgx-d-p03",
-   "kicker": "الكتابة",
-   "kicker_en": "Writing one",
-   "title": "اكتب الطابع بصيغة صريحة",
-   "title_px": 84,
-   "title_en": "Write the literal explicitly",
-   "items": [
-    "الطابع يُكتب كنص بصيغة معروفة",
-    "والنوع يُذكر قبل النص فيقرأه المحرك طابعًا",
-    "فلا تحتاج تحويلًا بعد ذلك"
-   ],
-   "code": "select timestamp '2012-08-31 01:00:00';",
-   "code_caption": "سؤال ١: طابع للساعة الواحدة صباحًا",
-   "reveal_at": "auto",
-   "duration": 19.76,
-   "narration": "الطابع الزمني يُكتب كنص بصيغة معروفة، والنوع يُذكر قبل النص فيقرأه المحرك طابعًا زمنيًا لا نصًا، فلا تحتاج تحويلًا بعد ذلك. والنص يوضع بين علامتي اقتباس واحدة، فيبقى كما كتبته تمامًا."
-  },
-  {
-   "template": "section",
-   "id": "pgx-d-p04",
-   "kicker": "الاستخراج",
-   "kicker_en": "Extracting a part",
-   "title": "خذ جزءًا واحدًا من الطابع",
-   "title_px": 84,
-   "title_en": "Take one part of the timestamp",
-   "item_px": 32,
-   "item_pad": 12,
-   "items": [
-    "دالة الاستخراج تأخذ اسم الجزء المطلوب",
-    "وتعيد رقمًا لا طابعًا",
-    "والأجزاء: اليوم والشهر والسنة والساعة"
-   ],
-   "code": "select extract(day from timestamp '2012-08-31');",
-   "code_caption": "سؤال ٤: يوم الشهر من طابع",
-   "reveal_at": "auto",
-   "duration": 16.24,
-   "narration": "دالة الاستخراج تأخذ اسم الجزء المطلوب، وتعطي رقمًا لا طابعًا: اليوم أو الشهر أو السنة أو الساعة. ولأن الناتج رقم، يمكنك مقارنته وطرحه مباشرة بدل تنسيقه."
-  },
-  {
-   "template": "section",
-   "id": "pgx-d-p05",
-   "kicker": "الفرق",
-   "kicker_en": "The difference",
-   "title": "اطرح طابعًا من طابع",
-   "title_px": 84,
-   "title_en": "Subtract one timestamp from another",
-   "items": [
-    "الفرق بين طابعين فاصل زمني لا رقم",
-    "ومنه تستخرج الثواني أو الأيام كما تشاء",
-    "والطرح نفسه يجري على القيم مباشرة"
-   ],
-   "reveal_at": "auto",
-   "duration": 14.88,
-   "narration": "الفرق بين طابعين فاصل زمني لا رقم، ومنه تستخرج الثواني أو الأيام كما تشاء، والطرح نفسه يجري على القيم مباشرة."
-  },
-  {
-   "template": "section",
-   "id": "pgx-d-p06",
-   "kicker": "حدود الشهر",
-   "kicker_en": "Month boundaries",
-   "title": "احسب على أول الشهر",
-   "title_px": 84,
-   "title_en": "Compute from the first of the month",
-   "item_px": 32,
-   "item_pad": 12,
-   "items": [
-    "التقريب إلى أول الشهر يجعل الحساب مضبوطًا",
-    "ثم نضيف شهرًا ونطرح الطابع الأصلي",
-    "فتحصل على ما تبقى في الشهر"
-   ],
-   "code": "select (date_trunc('month',ts.testts) + interval '1 month')\n        - date_trunc('day', ts.testts) as remaining\n    from (select timestamp '2012-02-11 01:00:00' as testts) ts",
-   "code_caption": "سؤال ٧: ما تبقى من الشهر",
-   "reveal_at": "auto",
-   "duration": 15.76,
-   "narration": "التقريب إلى أول الشهر يجعل الحساب مضبوطًا: نضيف شهرًا إلى أول الشهر، ثم نطرح الطابع الأصلي، فنحصل على ما تبقى فيه. والفرق بين الطابعين يعطيك المدة المتبقية بدقة."
-  },
-  {
-   "template": "section",
-   "id": "pgx-d-p07",
-   "kicker": "التوليد",
-   "kicker_en": "Generating rows",
-   "title": "سلسلة تواريخ من تاريخين",
-   "title_px": 84,
-   "title_en": "A series of dates from two",
-   "items": [
-    "دالة التوليد تصنع صفوفًا بين تاريخين",
-    "وخطوة الفاصل تحدد المسافة بين الصفوف",
-    "فتحصل على صف لكل يوم في الشهر"
-   ],
-   "reveal_at": "auto",
-   "duration": 12.68,
-   "narration": "دالة التوليد تصنع صفوفًا بين تاريخين، وخطوة الفاصل تحدد المسافة بين الصفوف، فتحصل على صف لكل يوم في الشهر."
-  },
-  {
-   "template": "section",
-   "id": "pgx-d-p08",
-   "kicker": "التجميع",
-   "kicker_en": "Grouping by month",
-   "title": "جمّع بحسب الشهر",
-   "title_px": 84,
-   "title_en": "Group by month",
-   "item_px": 32,
-   "item_pad": 12,
-   "items": [
-    "التقريب إلى الشهر يجعل التجميع ممكنًا",
-    "فكل حجز يقع في شهر واحد بالضبط",
-    "ثم يعدّ التجميع حجوزات كل شهر"
-   ],
-   "code": "select date_trunc('month', starttime) as month, count(*)\n    from cd.bookings\n    group by month\n    order by month",
-   "code_caption": "سؤال ٩: عدد الحجوزات لكل شهر",
-   "reveal_at": "auto",
-   "duration": 18.24,
-   "narration": "التقريب إلى الشهر يجعل التجميع ممكنًا، فكل حجز يقع في شهر واحد بالضبط، ثم يعدّ التجميع حجوزات كل شهر. وبهذا يظهر لك عدد الحجوزات في كل شهر بترتيب زمني، فتعرف أي شهر كان الأكثر حجزًا."
-  },
-  {
-   "template": "takeaway",
-   "id": "pgx-d-p09",
-   "eyebrow": "خلاصة الفصل",
-   "eyebrow_en": "What this chapter leaves you with",
-   "title": "الوقت يُحسب ولا يُخمَّن",
-   "title_px": 80,
-   "title_en": "Compute time, do not guess it",
-   "item_px": 33,
-   "item_pad": 14,
-   "items": [
-    "اكتب الطوابع بصيغة صريحة",
-    "واستخرج منها الجزء الذي تحتاجه",
-    "واجعل حدود الشهر أساس أي تجميع زمني"
-   ],
-   "note": "الأشهر متغيرة الطول، فحسابك أولى من افتراضك.",
-   "reveal_at": "auto",
-   "duration": 13.04,
-   "narration": "خلاصة الفصل: اكتب الطوابع بصيغة صريحة، واستخرج منها الجزء الذي تحتاجه، واجعل حدود الشهر أساس أي تجميع زمني."
-  },
-  {
-   "template": "closing",
-   "id": "pgx-d-p10",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title_en": "Arrays",
-   "title": "المصفوفات",
-   "title_px": 96,
-   "byline": "الفصل السابع · المصفوفات",
-   "url": "/book/pgexercises/arrays/index/",
-   "note": "تمارين PostgreSQL التفاعلية — Alisdair Owens (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
-   "reveal_at": "auto",
-   "duration": 17.175,
-   "narration": "بهذا ينتهي كتاب تمارين PostgreSQL. وإن أردت أن تختبر ما تعلمته، فلغز جريمة SQL قضية تحلها باستعلاماتك. تابع معنا."
-  }
- ]
+  ]
 }

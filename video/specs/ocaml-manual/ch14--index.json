@@ -1,137 +1,137 @@
 {
- "id": "ocaml-manual/ch14",
- "book": "ocaml-manual",
- "title": "14 The toplevel system or REPL (ocaml) (النظام التفاعلي أو REPL (ocaml))",
- "head_left": "The OCaml Manual (دليل اللغة)",
- "head_right": "Chapter 14 · The toplevel system or REPL (ocaml) (الفصل الرابع عشر: النظام التفاعلي أو REPL (ocaml))",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/ocaml-manual/ch14--index.md",
-  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "ocaml-manual-ch14-index-p01",
-   "kicker": "ما هو",
-   "kicker_en": "What it is",
-   "title": "لغة تُجرَّب سطرًا",
-   "title_en": "Try it line by line",
-   "items": [
-    "تعبير يُكتب فيُقيَّم",
-    "ونتيجته ونوعه يُطبعان",
-    "بلا ملف ولا بناء"
-   ],
-   "narration": "النظام التفاعلي يسمح بتجربة اللغة سطرًا سطرًا: تكتب تعبيرًا فيُقيَّم، ويُطبع نوعه ونتيجته، بلا ملف ولا بناء. وهو أفضل أداة لتعلّم اللغة وللتحقّق من سلوك صغير قبل كتابته في مشروع.",
-   "duration": 22.129,
-   "reveal_at": "auto"
+  "id": "ocaml-manual/ch14",
+  "book": "ocaml-manual",
+  "title": "14 The toplevel system or REPL (ocaml) (النظام التفاعلي أو REPL (ocaml))",
+  "head_left": "The OCaml Manual (دليل اللغة)",
+  "head_right": "Chapter 14 · The toplevel system or REPL (ocaml) (الفصل الرابع عشر: النظام التفاعلي أو REPL (ocaml))",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
   },
-  {
-   "template": "section",
-   "id": "ocaml-manual-ch14-index-p02",
-   "kicker": "الخيارات",
-   "kicker_en": "Options",
-   "title": "ما يُضبط عند الإطلاق",
-   "title_en": "Set at launch",
-   "items": [
-    "مجلدات البحث والمكتبات",
-    "تحميل وحدات مسبقًا",
-    "ومستوى التحذيرات"
-   ],
-   "narration": "خيارات النظام التفاعلي تضبط ما يُحمَّل عند إطلاقه: مجلّدات البحث والمكتبات التي تُربط، ووحدات تُحمَّل مسبقًا. وضبطها في سطر الإطلاق يوفّر إعادة كتابة التوجيهات في كل جلسة.",
-   "duration": 19.102,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "ocaml-manual-ch14-index-p03",
-   "kicker": "التوجيهات",
-   "kicker_en": "Directives",
-   "title": "أوامر تبدأ بعلامة",
-   "title_en": "Commands with a mark",
-   "items": [
-    "تحميل وحدة أو تثبيت مكتبة",
-    "عرض النوع أو البحث عنه",
-    "وتنفيذ ملف كامل"
-   ],
-   "narration": "التوجيهات أوامر تبدأ بعلامة مميّزة داخل النظام التفاعلي: تحميل وحدة، أو تثبيت مكتبة، أو عرض نوع تعبير، أو تنفيذ ملف كامل. وبهذه التوجيهات يصير النظام التفاعلي بيئة عمل لا مجرّد آلة حساب.",
-   "duration": 22.643,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/ocaml-manual/ch14--index.md",
+    "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "ocaml-manual-ch14-index-p04",
-   "kicker": "نظام الوحدات",
-   "kicker_en": "Modules",
-   "title": "ما يُفتح وما يبقى مؤهّلًا",
-   "title_en": "Opened or qualified",
-   "items": [
-    "الوحدة تُفتح بأمر",
-    "وإلّا فالأسماء مؤهّلة",
-    "والتوقيع يُفحص عند التحميل"
-   ],
-   "narration": "النظام التفاعلي يعمل مع الوحدات كما يعمل الملف: الوحدة تُفتح بأمر وإلّا فالأسماء مؤهّلة باسمها، والتوقيع يُفحص عند التحميل. ولهذا تظهر أخطاء الواجهة في الجلسة كما تظهر في البناء.",
-   "duration": 19.311,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "section",
-   "id": "ocaml-manual-ch14-index-p05",
-   "kicker": "الأخطاء الشائعة",
-   "kicker_en": "Common errors",
-   "title": "ما يربك المبتدئ",
-   "title_en": "What confuses",
-   "items": [
-    "ترتيب التعريفات",
-    "أسماء مخفيّة بعد فتح وحدة",
-    "ووحدة لم تُحمَّل"
-   ],
-   "narration": "أكثر ما يربك في النظام التفاعلي ترتيب التعريفات: تعريف يعتمد على تعريف لم يُكتب بعد، أو اسم اختفى لأنّ وحدة فُتحت بعده فأخفته، أو وحدة لم تُحمَّل أصلًا. وكلها أخطاء تختفي حين تُقرأ رسالة الخطأ إلى آخرها.",
-   "duration": 22.539,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "section",
-   "id": "ocaml-manual-ch14-index-p06",
-   "kicker": "بناء نظام خاص",
-   "kicker_en": "Custom toplevels",
-   "title": "نظام بلغتك",
-   "title_en": "Your own",
-   "items": [
-    "نظام تفاعلي مخصّص",
-    "مبني على وحداتك",
-    "ونظام أصلي تجريبي"
-   ],
-   "narration": "يمكن بناء نظام تفاعلي مخصّص يحمل وحداتك فيبدأ جاهزًا، وهناك نظام أصلي يُترجم إلى شيفرة الآلة لكنه ما زال تجريبيًّا. والأوّل مفيد في تعليم مكتبتك، والثاني يُراقب ولا يُعتمد عليه بعد.",
-   "duration": 21.47,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "ocaml-manual-ch14-index-p07",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "نظام التشغيل (ocamlrun)",
-   "title_en": "15 The runtime system (ocamlrun)",
-   "byline": "الفصل التالي · نظام التشغيل (ocamlrun)",
-   "url": "/book/ocaml-manual/ch15/index/",
-   "note": "دليل لغة OCaml — Xavier Leroy, Damien Doligez, Alain Frisch, Jacques Garrigue, Didier Rémy, KC Sivaramakrishnan and Jérôme Vouillon, INRIA (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-SA 4.0",
-   "narration": "في الفصل القادم ننتقل إلى نظام التشغيل: ما يشغّل الشيفرة البايتية، وكيف تُحمَّل المكتبات المشتركة.",
-   "reveal_at": "auto",
-   "duration": 13.321
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch14-index-p01",
+      "kicker": "ما هو",
+      "kicker_en": "What it is",
+      "title": "لغة تُجرَّب سطرًا",
+      "title_en": "Try it line by line",
+      "items": [
+        "تعبير يُكتب فيُقيَّم",
+        "ونتيجته ونوعه يُطبعان",
+        "بلا ملف ولا بناء"
+      ],
+      "narration": "النظام التفاعلي يسمح بتجربة اللغة سطرًا سطرًا: تكتب تعبيرًا فيُقيَّم، ويُطبع نوعه ونتيجته، بلا ملف ولا بناء. وهو أفضل أداة لتعلّم اللغة وللتحقّق من سلوك صغير قبل كتابته في مشروع.",
+      "duration": 22.129,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch14-index-p02",
+      "kicker": "الخيارات",
+      "kicker_en": "Options",
+      "title": "ما يُضبط عند الإطلاق",
+      "title_en": "Set at launch",
+      "items": [
+        "مجلدات البحث والمكتبات",
+        "تحميل وحدات مسبقًا",
+        "ومستوى التحذيرات"
+      ],
+      "narration": "خيارات النظام التفاعلي تضبط ما يُحمَّل عند إطلاقه: مجلّدات البحث والمكتبات التي تُربط، ووحدات تُحمَّل مسبقًا. وضبطها في سطر الإطلاق يوفّر إعادة كتابة التوجيهات في كل جلسة.",
+      "duration": 19.102,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch14-index-p03",
+      "kicker": "التوجيهات",
+      "kicker_en": "Directives",
+      "title": "أوامر تبدأ بعلامة",
+      "title_en": "Commands with a mark",
+      "items": [
+        "تحميل وحدة أو تثبيت مكتبة",
+        "عرض النوع أو البحث عنه",
+        "وتنفيذ ملف كامل"
+      ],
+      "narration": "التوجيهات أوامر تبدأ بعلامة مميّزة داخل النظام التفاعلي: تحميل وحدة، أو تثبيت مكتبة، أو عرض نوع تعبير، أو تنفيذ ملف كامل. وبهذه التوجيهات يصير النظام التفاعلي بيئة عمل لا مجرّد آلة حساب.",
+      "duration": 22.643,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch14-index-p04",
+      "kicker": "نظام الوحدات",
+      "kicker_en": "Modules",
+      "title": "ما يُفتح وما يبقى مؤهّلًا",
+      "title_en": "Opened or qualified",
+      "items": [
+        "الوحدة تُفتح بأمر",
+        "وإلّا فالأسماء مؤهّلة",
+        "والتوقيع يُفحص عند التحميل"
+      ],
+      "narration": "النظام التفاعلي يعمل مع الوحدات كما يعمل الملف: الوحدة تُفتح بأمر وإلّا فالأسماء مؤهّلة باسمها، والتوقيع يُفحص عند التحميل. ولهذا تظهر أخطاء الواجهة في الجلسة كما تظهر في البناء.",
+      "duration": 19.311,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch14-index-p05",
+      "kicker": "الأخطاء الشائعة",
+      "kicker_en": "Common errors",
+      "title": "ما يربك المبتدئ",
+      "title_en": "What confuses",
+      "items": [
+        "ترتيب التعريفات",
+        "أسماء مخفيّة بعد فتح وحدة",
+        "ووحدة لم تُحمَّل"
+      ],
+      "narration": "أكثر ما يربك في النظام التفاعلي ترتيب التعريفات: تعريف يعتمد على تعريف لم يُكتب بعد، أو اسم اختفى لأنّ وحدة فُتحت بعده فأخفته، أو وحدة لم تُحمَّل أصلًا. وكلها أخطاء تختفي حين تُقرأ رسالة الخطأ إلى آخرها.",
+      "duration": 22.539,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch14-index-p06",
+      "kicker": "بناء نظام خاص",
+      "kicker_en": "Custom toplevels",
+      "title": "نظام بلغتك",
+      "title_en": "Your own",
+      "items": [
+        "نظام تفاعلي مخصّص",
+        "مبني على وحداتك",
+        "ونظام أصلي تجريبي"
+      ],
+      "narration": "يمكن بناء نظام تفاعلي مخصّص يحمل وحداتك فيبدأ جاهزًا، وهناك نظام أصلي يُترجم إلى شيفرة الآلة لكنه ما زال تجريبيًّا. والأوّل مفيد في تعليم مكتبتك، والثاني يُراقب ولا يُعتمد عليه بعد.",
+      "duration": 21.47,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "ocaml-manual-ch14-index-p07",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "نظام التشغيل (ocamlrun)",
+      "title_en": "15 The runtime system (ocamlrun)",
+      "byline": "الفصل التالي · نظام التشغيل (ocamlrun)",
+      "url": "/book/ocaml-manual/ch15/index/",
+      "note": "دليل لغة OCaml — Xavier Leroy, Damien Doligez, Alain Frisch, Jacques Garrigue, Didier Rémy, KC Sivaramakrishnan and Jérôme Vouillon, INRIA · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 4.0)",
+      "narration": "في الفصل القادم ننتقل إلى نظام التشغيل: ما يشغّل الشيفرة البايتية، وكيف تُحمَّل المكتبات المشتركة.",
+      "reveal_at": "auto",
+      "duration": 13.321
+    }
+  ]
 }

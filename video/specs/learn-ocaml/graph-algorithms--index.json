@@ -1,153 +1,153 @@
 {
- "id": "learn-ocaml/graph-algorithms",
- "book": "learn-ocaml",
- "title": "Graph Algorithms (خوارزميات الرسوم البيانية)",
- "head_left": "Learn Programming with OCaml (تعلّم البرمجة بلغة OCaml)",
- "head_right": "Learn Programming with OCaml · 13 (الفصل الثالث عشر)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/learn-ocaml/graph-algorithms--index.md",
-  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "learn-ocaml-graph-algorithms-index-p01",
-   "kicker": "البحث بالعرض",
-   "kicker_en": "Breadth-first",
-   "title": "طبقة بعد طبقة",
-   "title_en": "Layer by layer",
-   "items": [
-    "طابور للعُقد",
-    "والجيران يُضافون",
-    "فالمسافة بالحواف صحيحة"
-   ],
-   "narration": "البحث بالعرض يزور العُقد طبقة بعد طبقة باستعمال طابور: تُضاف العقدة ثم جيرانها، فيُزار كل ما يبعد حافة واحدة قبل ما يبعد حافتين. ولهذا يعطي أقصر مسافة بعدد الحواف في رسم غير موزون.",
-   "duration": 20.6,
-   "reveal_at": "auto"
+  "id": "learn-ocaml/graph-algorithms",
+  "book": "learn-ocaml",
+  "title": "Graph Algorithms (خوارزميات الرسوم البيانية)",
+  "head_left": "Learn Programming with OCaml (تعلّم البرمجة بلغة OCaml)",
+  "head_right": "Learn Programming with OCaml · 13 (الفصل الثالث عشر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
   },
-  {
-   "template": "section",
-   "id": "learn-ocaml-graph-algorithms-index-p02",
-   "kicker": "البحث بالعمق",
-   "kicker_en": "Depth-first",
-   "title": "انزل حتى لا تستطيع",
-   "title_en": "Down until you cannot",
-   "items": [
-    "مكدّس أو عودية",
-    "والنزول قبل الاتساع",
-    "فيكشف الاتصال والدورات"
-   ],
-   "narration": "البحث بالعمق ينزل في الفرع حتى لا يستطيع ثم يعود، بمكدّس أو بعودية. وهو الأنسب لكشف الاتصال والدورات والترتيب الطوبولوجي، لأنّه يصل إلى أعمق نقطة قبل أن يعود.",
-   "duration": 17.5,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "learn-ocaml-graph-algorithms-index-p03",
-   "kicker": "أقصر مسار",
-   "kicker_en": "Shortest path",
-   "title": "الأوزان تغيّر الخوارزمية",
-   "title_en": "Weights change it",
-   "items": [
-    "بلا أوزان: عرض يكفي",
-    "وبأوزان: خوارزمية أخرى",
-    "والاختيار بحسب الحواف"
-   ],
-   "narration": "أقصر مسار بلا أوزان يكفيه البحث بالعرض، وبأوزان غير متساوية يحتاج خوارزمية أخرى تختار العقدة الأقرب في كل خطوة. والاختيار بينهما بحسب الحواف لا بحسب الرسم.",
-   "duration": 16.2,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/learn-ocaml/graph-algorithms--index.md",
+    "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "learn-ocaml-graph-algorithms-index-p04",
-   "kicker": "الشجرة الممتدة",
-   "kicker_en": "Minimum spanning tree",
-   "title": "أرخص شبكة تصل الكل",
-   "title_en": "Cheapest network",
-   "items": [
-    "تُختار الحواف الأرخص",
-    "بلا أن تُغلق دورة",
-    "والمجموعات المنفصلة تكشف الدورة"
-   ],
-   "narration": "الشجرة الممتدة الدنيا تختار الحواف الأرخص التي تصل كل العُقد بلا أن تُغلق دورة. وهنا تظهر المجموعات المنفصلة: بها يُعرف في زمن يكاد يكون ثابتًا هل الحافة الجديدة تصل عقدتين في مجموعة واحدة.",
-   "duration": 20.6,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "section",
-   "id": "learn-ocaml-graph-algorithms-index-p05",
-   "kicker": "الترابط",
-   "kicker_en": "The link",
-   "title": "بنى من فصول سابقة",
-   "title_en": "Structures from earlier",
-   "items": [
-    "الطابور من فصل الطوابير",
-    "والكومة من طوابير الأولوية",
-    "والمجموعات المنفصلة من فصلها"
-   ],
-   "narration": "خوارزميات الرسوم في هذا الفصل تُبنى من بنى الفصول السابقة: الطابور للبحث بالعرض، والكومة لأقصر مسار بأوزان، والمجموعات المنفصلة للشجرة الممتدة. وبهذا يُقرأ الكتاب كاملًا في فصل واحد.",
-   "duration": 17.5,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "section",
-   "id": "learn-ocaml-graph-algorithms-index-p06",
-   "kicker": "التكلفة",
-   "kicker_en": "The cost",
-   "title": "التمثيل يقرّر الكلفة",
-   "title_en": "Representation decides",
-   "items": [
-    "نفس الخوارزمية على تمثيلين",
-    "كلفة مختلفة",
-    "فالاختيار هندسي"
-   ],
-   "narration": "ما يخرج به القارئ أنّ نفس الخوارزمية على تمثيلين مختلفين تكلّف كلفتين مختلفتين. ولهذا لا تُختار الخوارزمية وحدها، بل مع تمثيل الرسم، وهذا هو الدرس الذي بدأ في فصل الرسوم وينتهي هنا.",
-   "duration": 20.0,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "section",
-   "id": "learn-ocaml-graph-algorithms-index-p07",
-   "kicker": "التمارين",
-   "kicker_en": "Exercises",
-   "title": "من الرسم إلى البرنامج",
-   "title_en": "Graph to program",
-   "items": [
-    "تمارين تُنفّذ الخوارزميات",
-    "على التمثيلات الثلاثة",
-    "مع قياس"
-   ],
-   "narration": "تمارين الفصل تُنفّذ الخوارزميات على التمثيلات الثلاثة مع قياس. وبه يرى القارئ الفرق بنفسه، لا يقرأه في جدول، وهذا هو الغرض من الكتاب كلّه.",
-   "duration": 15.0,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "learn-ocaml-graph-algorithms-index-p08",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "أتممت الكتاب",
-   "title_en": "You finished the book",
-   "byline": "خوارزميات الرسوم البيانية",
-   "url": "/book/learn-ocaml/",
-   "note": "تعلّم البرمجة بلغة OCaml — Sylvain Conchon and Jean-Christophe Filliâtre (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-SA 4.0",
-   "narration": "بهذا ينتهي الكتاب: من الخطوات الأولى في اللغة إلى خوارزميات الرسوم، وكل بنية فيه بُنيت مرّة وقيست مرّة.",
-   "reveal_at": "auto",
-   "duration": 14
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "learn-ocaml-graph-algorithms-index-p01",
+      "kicker": "البحث بالعرض",
+      "kicker_en": "Breadth-first",
+      "title": "طبقة بعد طبقة",
+      "title_en": "Layer by layer",
+      "items": [
+        "طابور للعُقد",
+        "والجيران يُضافون",
+        "فالمسافة بالحواف صحيحة"
+      ],
+      "narration": "البحث بالعرض يزور العُقد طبقة بعد طبقة باستعمال طابور: تُضاف العقدة ثم جيرانها، فيُزار كل ما يبعد حافة واحدة قبل ما يبعد حافتين. ولهذا يعطي أقصر مسافة بعدد الحواف في رسم غير موزون.",
+      "duration": 20.6,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "learn-ocaml-graph-algorithms-index-p02",
+      "kicker": "البحث بالعمق",
+      "kicker_en": "Depth-first",
+      "title": "انزل حتى لا تستطيع",
+      "title_en": "Down until you cannot",
+      "items": [
+        "مكدّس أو عودية",
+        "والنزول قبل الاتساع",
+        "فيكشف الاتصال والدورات"
+      ],
+      "narration": "البحث بالعمق ينزل في الفرع حتى لا يستطيع ثم يعود، بمكدّس أو بعودية. وهو الأنسب لكشف الاتصال والدورات والترتيب الطوبولوجي، لأنّه يصل إلى أعمق نقطة قبل أن يعود.",
+      "duration": 17.5,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "learn-ocaml-graph-algorithms-index-p03",
+      "kicker": "أقصر مسار",
+      "kicker_en": "Shortest path",
+      "title": "الأوزان تغيّر الخوارزمية",
+      "title_en": "Weights change it",
+      "items": [
+        "بلا أوزان: عرض يكفي",
+        "وبأوزان: خوارزمية أخرى",
+        "والاختيار بحسب الحواف"
+      ],
+      "narration": "أقصر مسار بلا أوزان يكفيه البحث بالعرض، وبأوزان غير متساوية يحتاج خوارزمية أخرى تختار العقدة الأقرب في كل خطوة. والاختيار بينهما بحسب الحواف لا بحسب الرسم.",
+      "duration": 16.2,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "learn-ocaml-graph-algorithms-index-p04",
+      "kicker": "الشجرة الممتدة",
+      "kicker_en": "Minimum spanning tree",
+      "title": "أرخص شبكة تصل الكل",
+      "title_en": "Cheapest network",
+      "items": [
+        "تُختار الحواف الأرخص",
+        "بلا أن تُغلق دورة",
+        "والمجموعات المنفصلة تكشف الدورة"
+      ],
+      "narration": "الشجرة الممتدة الدنيا تختار الحواف الأرخص التي تصل كل العُقد بلا أن تُغلق دورة. وهنا تظهر المجموعات المنفصلة: بها يُعرف في زمن يكاد يكون ثابتًا هل الحافة الجديدة تصل عقدتين في مجموعة واحدة.",
+      "duration": 20.6,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "learn-ocaml-graph-algorithms-index-p05",
+      "kicker": "الترابط",
+      "kicker_en": "The link",
+      "title": "بنى من فصول سابقة",
+      "title_en": "Structures from earlier",
+      "items": [
+        "الطابور من فصل الطوابير",
+        "والكومة من طوابير الأولوية",
+        "والمجموعات المنفصلة من فصلها"
+      ],
+      "narration": "خوارزميات الرسوم في هذا الفصل تُبنى من بنى الفصول السابقة: الطابور للبحث بالعرض، والكومة لأقصر مسار بأوزان، والمجموعات المنفصلة للشجرة الممتدة. وبهذا يُقرأ الكتاب كاملًا في فصل واحد.",
+      "duration": 17.5,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "learn-ocaml-graph-algorithms-index-p06",
+      "kicker": "التكلفة",
+      "kicker_en": "The cost",
+      "title": "التمثيل يقرّر الكلفة",
+      "title_en": "Representation decides",
+      "items": [
+        "نفس الخوارزمية على تمثيلين",
+        "كلفة مختلفة",
+        "فالاختيار هندسي"
+      ],
+      "narration": "ما يخرج به القارئ أنّ نفس الخوارزمية على تمثيلين مختلفين تكلّف كلفتين مختلفتين. ولهذا لا تُختار الخوارزمية وحدها، بل مع تمثيل الرسم، وهذا هو الدرس الذي بدأ في فصل الرسوم وينتهي هنا.",
+      "duration": 20.0,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "learn-ocaml-graph-algorithms-index-p07",
+      "kicker": "التمارين",
+      "kicker_en": "Exercises",
+      "title": "من الرسم إلى البرنامج",
+      "title_en": "Graph to program",
+      "items": [
+        "تمارين تُنفّذ الخوارزميات",
+        "على التمثيلات الثلاثة",
+        "مع قياس"
+      ],
+      "narration": "تمارين الفصل تُنفّذ الخوارزميات على التمثيلات الثلاثة مع قياس. وبه يرى القارئ الفرق بنفسه، لا يقرأه في جدول، وهذا هو الغرض من الكتاب كلّه.",
+      "duration": 15.0,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "learn-ocaml-graph-algorithms-index-p08",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "أتممت الكتاب",
+      "title_en": "You finished the book",
+      "byline": "خوارزميات الرسوم البيانية",
+      "url": "/book/learn-ocaml/",
+      "note": "تعلّم البرمجة بلغة OCaml — Sylvain Conchon and Jean-Christophe Filliâtre · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 4.0)",
+      "narration": "بهذا ينتهي الكتاب: من الخطوات الأولى في اللغة إلى خوارزميات الرسوم، وكل بنية فيه بُنيت مرّة وقيست مرّة.",
+      "reveal_at": "auto",
+      "duration": 14
+    }
+  ]
 }

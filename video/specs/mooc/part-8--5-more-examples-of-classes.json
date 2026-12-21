@@ -1,169 +1,169 @@
 {
- "id": "mooc/part-8--5-more-examples-of-classes",
- "book": "mooc",
- "title": "More Examples of Classes (مزيد من الأمثلة على الأصناف)",
- "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
- "head_right": "Part 8 · Classes and objects (الجزء 8 · الأصناف والكائنات)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 3.6
- },
- "scenes": [
-  {
-   "template": "title",
-   "id": "mooc-part-8-5-p01",
-   "eyebrow": "أصناف تعمل",
-   "eyebrow_en": "Classes at work",
-   "title": "مزيد من الأمثلة على الأصناف",
-   "title_en": "More Examples of Classes",
-   "title_px": 96,
-   "byline": "الجزء 8 · القسم الخامس · مزيد من الأمثلة على الأصناف",
-   "lede": "خصائص تُحسب من غيرها، وكائن يُطبع كما تريد، وأصناف تحمل قوائم.",
-   "stats": [
+  "id": "mooc/part-8--5-more-examples-of-classes",
+  "book": "mooc",
+  "title": "More Examples of Classes (مزيد من الأمثلة على الأصناف)",
+  "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+  "head_right": "Part 8 · Classes and objects (الجزء 8 · الأصناف والكائنات)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.6
+  },
+  "scenes": [
     {
-     "value": "2",
-     "label": "خاصيتان محسوبتان"
+      "template": "title",
+      "id": "mooc-part-8-5-p01",
+      "eyebrow": "أصناف تعمل",
+      "eyebrow_en": "Classes at work",
+      "title": "مزيد من الأمثلة على الأصناف",
+      "title_en": "More Examples of Classes",
+      "title_px": 96,
+      "byline": "الجزء 8 · القسم الخامس · مزيد من الأمثلة على الأصناف",
+      "lede": "خصائص تُحسب من غيرها، وكائن يُطبع كما تريد، وأصناف تحمل قوائم.",
+      "stats": [
+        {
+          "value": "2",
+          "label": "خاصيتان محسوبتان"
+        },
+        {
+          "value": "1",
+          "label": "طريقة للطباعة"
+        },
+        {
+          "value": "0",
+          "label": "حاجة إلى طباعة تقنية"
+        }
+      ],
+      "narration": "نمرّ على أمثلة أكبر: مستطيل يحسب عرضه وارتفاعه من زاويتيه، وكائن يُطبع كما تريده أنت لا كما تريده اللغة، وبطاقة غداء رصيدها يُدفع منه، وقائمة مهام ترتّب أولوياتها.",
+      "reveal_at": "auto",
+      "duration": 17.83
     },
     {
-     "value": "1",
-     "label": "طريقة للطباعة"
+      "template": "section",
+      "id": "mooc-part-8-5-p02",
+      "kicker": "الجزء 8 · القسم الخامس",
+      "kicker_en": "Part 8 · Section 5",
+      "title": "خصائص محسوبة",
+      "title_en": "Computed attributes",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "العرض والارتفاع يُحسبان في الباني",
+        "ثم يُستخدمان في الطرق",
+        "فلا يُعاد الحساب في كل مرة"
+      ],
+      "narration": "بعض الخصائص تُحسب من غيرها عند الإنشاء: من زاويتي المستطيل يُحسب عرضه وارتفاعه، فيُخزَّنان خاصيتين. وبعد ذلك تحسب الطرق المحيط والمساحة من القيم الجاهزة، بلا أن تعيد الحساب في كل نداء.",
+      "code": "class Rectangle:\n\n    def __init__(self, left_upper: tuple, right_lower: tuple):\n        self.left_upper = left_upper\n        self.right_lower = right_lower\n        self.width = right_lower[0] - left_upper[0]\n        self.height = right_lower[1] - left_upper[1]",
+      "code_caption": "عرض وارتفاع من نقطتين",
+      "reveal_at": "auto",
+      "duration": 19.75
     },
     {
-     "value": "0",
-     "label": "حاجة إلى طباعة تقنية"
+      "template": "section",
+      "id": "mooc-part-8-5-p03",
+      "kicker": "الجزء 8 · القسم الخامس",
+      "kicker_en": "Part 8 · Section 5",
+      "title": "طباعة الكائن",
+      "title_en": "Printing an object",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "الطباعة الافتراضية تعرض وصفًا تقنيًا",
+        "وطريقة خاصة تُعيد نصًا",
+        "فتُطبع الكائن كما تريد"
+      ],
+      "narration": "حين تطبع كائنًا من صنفك بلا أكثر، تحصل على وصف تقني فيه اسم الصنف وموضعه في الذاكرة، وهذا لا يفيد قارئًا. والحل طريقة خاصة اسمها ثابت تُعيد نصًا تصفه، فتطبع الكائن فتظهر الجملة التي كتبتها أنت.",
+      "code": "class Rectangle:\n\n    def __str__(self):\n        return f\"rectangle {self.left_upper} ... {self.right_lower}\"",
+      "code_caption": "نص يصف الكائن",
+      "reveal_at": "auto",
+      "duration": 22.93
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-8-5-p04",
+      "kicker": "الجزء 8 · القسم الخامس",
+      "kicker_en": "Part 8 · Section 5",
+      "title": "صنف يحمل قائمة",
+      "title_en": "A class that holds a list",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "الخاصية قائمة داخل الكائن",
+        "والطرق تضيف وتحذف",
+        "والمثال: قائمة مهام بأولويات"
+      ],
+      "narration": "يمكن أن تكون الخاصية قائمة، فتصير الطرق تضيف إليها وتحذف منها. وقائمة المهام مثال: كل مهمة تُخزَّن مع أولويتها، والطريقة التي تعطي المهمة التالية ترتّب القائمة ثم تأخذ الأولى. وبذلك يبقى الترتيب داخل الصنف لا في البرنامج كله.",
+      "reveal_at": "auto",
+      "duration": 24.2
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-8-5-p05",
+      "kicker": "الجزء 8 · القسم الخامس",
+      "kicker_en": "Part 8 · Section 5",
+      "title": "من الخصائص إلى السلوك",
+      "title_en": "From data to behaviour",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "الصنف يجمع البيانات والسلوك",
+        "فيتغيّر في مكان واحد",
+        "ويُختبر وحده"
+      ],
+      "narration": "الصنف يجمع البيانات والسلوك في مكان واحد: إن تغيّر شكل البيانات تغيّرت طرقه معه، ولا تبحث عن كل موضع في البرنامج يلمسها. ولهذا تُختبر الأصناف وحدها قبل وصلها، ويبقى البرنامج الكبير قابلًا للتعديل.",
+      "reveal_at": "auto",
+      "duration": 21.02
+    },
+    {
+      "template": "takeaway",
+      "id": "mooc-part-8-5-p06",
+      "eyebrow": "ما يبقى معك",
+      "eyebrow_en": "What stays with you",
+      "title": "ثلاث عادات للصنف",
+      "title_en": "Three habits for a class",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 16,
+      "items": [
+        "احسب ما يمكن حسابه مرة",
+        "واطبع كما تريد بطريقة",
+        "واجمع البيانات وسلوكها"
+      ],
+      "narration": "خلاصة: احسب في الباني ما يمكن حسابه مرة واحدة، واكتب طريقة طباعة تصف كائنك، واجمع البيانات وسلوكها في الصنف نفسه. وبهذه الثلاث يصير صنفك وحدة تُفهم وحدها.",
+      "reveal_at": "auto",
+      "duration": 17.2
+    },
+    {
+      "template": "closing",
+      "id": "mooc-part-8-5-p07",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الكائنات والمراجع",
+      "title_en": "Objects and References",
+      "title_px": 84,
+      "byline": "الفيديو التاسع · الكائنات والمراجع",
+      "url": "/book/mooc/part-9/1-objects-and-references/",
+      "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
+      "narration": "في الجزء التاسع نرى الكائنات كما تراها بايثون: مراجع تُمرَّر وتُنسخ بحذر.",
+      "reveal_at": "auto",
+      "duration": 10.0
     }
-   ],
-   "narration": "نمرّ على أمثلة أكبر: مستطيل يحسب عرضه وارتفاعه من زاويتيه، وكائن يُطبع كما تريده أنت لا كما تريده اللغة، وبطاقة غداء رصيدها يُدفع منه، وقائمة مهام ترتّب أولوياتها.",
-   "reveal_at": "auto",
-   "duration": 17.83
+  ],
+  "provenance": {
+    "page": "content/mooc/part-8--5-more-examples-of-classes.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "mooc-part-8-5-p02",
-   "kicker": "الجزء 8 · القسم الخامس",
-   "kicker_en": "Part 8 · Section 5",
-   "title": "خصائص محسوبة",
-   "title_en": "Computed attributes",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "العرض والارتفاع يُحسبان في الباني",
-    "ثم يُستخدمان في الطرق",
-    "فلا يُعاد الحساب في كل مرة"
-   ],
-   "narration": "بعض الخصائص تُحسب من غيرها عند الإنشاء: من زاويتي المستطيل يُحسب عرضه وارتفاعه، فيُخزَّنان خاصيتين. وبعد ذلك تحسب الطرق المحيط والمساحة من القيم الجاهزة، بلا أن تعيد الحساب في كل نداء.",
-   "code": "class Rectangle:\n\n    def __init__(self, left_upper: tuple, right_lower: tuple):\n        self.left_upper = left_upper\n        self.right_lower = right_lower\n        self.width = right_lower[0] - left_upper[0]\n        self.height = right_lower[1] - left_upper[1]",
-   "code_caption": "عرض وارتفاع من نقطتين",
-   "reveal_at": "auto",
-   "duration": 19.75
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-8-5-p03",
-   "kicker": "الجزء 8 · القسم الخامس",
-   "kicker_en": "Part 8 · Section 5",
-   "title": "طباعة الكائن",
-   "title_en": "Printing an object",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "الطباعة الافتراضية تعرض وصفًا تقنيًا",
-    "وطريقة خاصة تُعيد نصًا",
-    "فتُطبع الكائن كما تريد"
-   ],
-   "narration": "حين تطبع كائنًا من صنفك بلا أكثر، تحصل على وصف تقني فيه اسم الصنف وموضعه في الذاكرة، وهذا لا يفيد قارئًا. والحل طريقة خاصة اسمها ثابت تُعيد نصًا تصفه، فتطبع الكائن فتظهر الجملة التي كتبتها أنت.",
-   "code": "class Rectangle:\n\n    def __str__(self):\n        return f\"rectangle {self.left_upper} ... {self.right_lower}\"",
-   "code_caption": "نص يصف الكائن",
-   "reveal_at": "auto",
-   "duration": 22.93
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-8-5-p04",
-   "kicker": "الجزء 8 · القسم الخامس",
-   "kicker_en": "Part 8 · Section 5",
-   "title": "صنف يحمل قائمة",
-   "title_en": "A class that holds a list",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "الخاصية قائمة داخل الكائن",
-    "والطرق تضيف وتحذف",
-    "والمثال: قائمة مهام بأولويات"
-   ],
-   "narration": "يمكن أن تكون الخاصية قائمة، فتصير الطرق تضيف إليها وتحذف منها. وقائمة المهام مثال: كل مهمة تُخزَّن مع أولويتها، والطريقة التي تعطي المهمة التالية ترتّب القائمة ثم تأخذ الأولى. وبذلك يبقى الترتيب داخل الصنف لا في البرنامج كله.",
-   "reveal_at": "auto",
-   "duration": 24.2
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-8-5-p05",
-   "kicker": "الجزء 8 · القسم الخامس",
-   "kicker_en": "Part 8 · Section 5",
-   "title": "من الخصائص إلى السلوك",
-   "title_en": "From data to behaviour",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "الصنف يجمع البيانات والسلوك",
-    "فيتغيّر في مكان واحد",
-    "ويُختبر وحده"
-   ],
-   "narration": "الصنف يجمع البيانات والسلوك في مكان واحد: إن تغيّر شكل البيانات تغيّرت طرقه معه، ولا تبحث عن كل موضع في البرنامج يلمسها. ولهذا تُختبر الأصناف وحدها قبل وصلها، ويبقى البرنامج الكبير قابلًا للتعديل.",
-   "reveal_at": "auto",
-   "duration": 21.02
-  },
-  {
-   "template": "takeaway",
-   "id": "mooc-part-8-5-p06",
-   "eyebrow": "ما يبقى معك",
-   "eyebrow_en": "What stays with you",
-   "title": "ثلاث عادات للصنف",
-   "title_en": "Three habits for a class",
-   "title_px": 76,
-   "item_px": 34,
-   "item_pad": 16,
-   "items": [
-    "احسب ما يمكن حسابه مرة",
-    "واطبع كما تريد بطريقة",
-    "واجمع البيانات وسلوكها"
-   ],
-   "narration": "خلاصة: احسب في الباني ما يمكن حسابه مرة واحدة، واكتب طريقة طباعة تصف كائنك، واجمع البيانات وسلوكها في الصنف نفسه. وبهذه الثلاث يصير صنفك وحدة تُفهم وحدها.",
-   "reveal_at": "auto",
-   "duration": 17.2
-  },
-  {
-   "template": "closing",
-   "id": "mooc-part-8-5-p07",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "الكائنات والمراجع",
-   "title_en": "Objects and References",
-   "title_px": 84,
-   "byline": "الفيديو التاسع · الكائنات والمراجع",
-   "url": "/book/mooc/part-9/1-objects-and-references/",
-   "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "narration": "في الجزء التاسع نرى الكائنات كما تراها بايثون: مراجع تُمرَّر وتُنسخ بحذر.",
-   "reveal_at": "auto",
-   "duration": 10.0
-  }
- ],
- "provenance": {
-  "page": "content/mooc/part-8--5-more-examples-of-classes.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

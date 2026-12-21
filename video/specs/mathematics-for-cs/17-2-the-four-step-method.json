@@ -1,118 +1,118 @@
 {
- "id": "mathematics-for-cs/17-2-the-four-step-method",
- "book": "mathematics-for-cs",
- "title": "The Four Step Method (طريقة الخطوات الأربع)",
- "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
- "head_right": "Chapter 17 · Events and Probability Spaces (الفصل السابع عشر: الحوادث وفضاءات الاحتمال)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 3.579
- },
- "scenes": [
-  {
-   "template": "section",
-   "id": "mcs-17-2-the-four-step-method-p01",
-   "kicker": "أربع خطوات",
-   "kicker_en": "Four steps",
-   "title": "من السؤال إلى الحساب",
-   "title_en": "From question to count",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "فضاء العيّنة أولًا",
-    "ثم الحوادث ثم الاحتمالات",
-    "ثم حساب احتمال الحادثة"
-   ],
-   "reveal_at": "auto",
-   "duration": 28.727,
-   "narration": "كل مسألة احتمالية تجربة عشوائية، ولكل مسألة تحديان: كيف ننمذجها، وكيف نحلّ النموذج. والطريقة أربع خطوات: إيجاد فضاء العيّنة، ثم تعريف الحوادث موضع الاهتمام، ثم تحديد احتمالات النتائج، ثم حساب احتمال الحادثة. والترتيب ليس اعتباطيًّا."
+  "id": "mathematics-for-cs/17-2-the-four-step-method",
+  "book": "mathematics-for-cs",
+  "title": "The Four Step Method (طريقة الخطوات الأربع)",
+  "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+  "head_right": "Chapter 17 · Events and Probability Spaces (الفصل السابع عشر: الحوادث وفضاءات الاحتمال)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "mcs-17-2-the-four-step-method-p02",
-   "kicker": "المخطّط الشجري",
-   "kicker_en": "The tree diagram",
-   "title": "طبقة بعد طبقة",
-   "title_en": "Layer after layer",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "كل فرع مخرَج محتمل",
-    "والطبقات على ترتيب العشوائية",
-    "فيُرى فضاء العيّنة كاملًا"
-   ],
-   "reveal_at": "auto",
-   "duration": 24.04,
-   "narration": "المخطّط الشجري أداة للمسائل حسنة البنية. في مسألة الأبواب ثلاثة أشياء تحدّدها العشوائية: موضع السيارة، واختيار اللاعب، وباب المقدّم. ولكل منها طبقة في الشجرة، فتظهر النتائج كلها مرتبة، ويسهل عدّها."
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.579
   },
-  {
-   "template": "section",
-   "id": "mcs-17-2-the-four-step-method-p03",
-   "kicker": "لماذا الترتيب",
-   "kicker_en": "Why the order matters",
-   "title": "النموذج يسبق الحساب",
-   "title_en": "The model comes first",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "من يبدأ بالحساب يخطئ",
-    "ومن يبني الشجرة يرى النتائج",
-    "فالاحتمال مجموع النتائج"
-   ],
-   "reveal_at": "auto",
-   "duration": 24.086,
-   "narration": "قيمة الطريقة في ترتيبها: من يبدأ بالحساب قبل بناء النموذج يخطئ، كما حدث لكثير من قرّاء مسألة الأبواب. ومن يبني الشجرة يرى النتائج كلها ويعرف أيّها يساوي أيّها في الاحتمال. ثم يصير الاحتمال مجموع احتمالات النتائج في الحادثة."
+  "scenes": [
+    {
+      "template": "section",
+      "id": "mcs-17-2-the-four-step-method-p01",
+      "kicker": "أربع خطوات",
+      "kicker_en": "Four steps",
+      "title": "من السؤال إلى الحساب",
+      "title_en": "From question to count",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "فضاء العيّنة أولًا",
+        "ثم الحوادث ثم الاحتمالات",
+        "ثم حساب احتمال الحادثة"
+      ],
+      "reveal_at": "auto",
+      "duration": 28.727,
+      "narration": "كل مسألة احتمالية تجربة عشوائية، ولكل مسألة تحديان: كيف ننمذجها، وكيف نحلّ النموذج. والطريقة أربع خطوات: إيجاد فضاء العيّنة، ثم تعريف الحوادث موضع الاهتمام، ثم تحديد احتمالات النتائج، ثم حساب احتمال الحادثة. والترتيب ليس اعتباطيًّا."
+    },
+    {
+      "template": "section",
+      "id": "mcs-17-2-the-four-step-method-p02",
+      "kicker": "المخطّط الشجري",
+      "kicker_en": "The tree diagram",
+      "title": "طبقة بعد طبقة",
+      "title_en": "Layer after layer",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "كل فرع مخرَج محتمل",
+        "والطبقات على ترتيب العشوائية",
+        "فيُرى فضاء العيّنة كاملًا"
+      ],
+      "reveal_at": "auto",
+      "duration": 24.04,
+      "narration": "المخطّط الشجري أداة للمسائل حسنة البنية. في مسألة الأبواب ثلاثة أشياء تحدّدها العشوائية: موضع السيارة، واختيار اللاعب، وباب المقدّم. ولكل منها طبقة في الشجرة، فتظهر النتائج كلها مرتبة، ويسهل عدّها."
+    },
+    {
+      "template": "section",
+      "id": "mcs-17-2-the-four-step-method-p03",
+      "kicker": "لماذا الترتيب",
+      "kicker_en": "Why the order matters",
+      "title": "النموذج يسبق الحساب",
+      "title_en": "The model comes first",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "من يبدأ بالحساب يخطئ",
+        "ومن يبني الشجرة يرى النتائج",
+        "فالاحتمال مجموع النتائج"
+      ],
+      "reveal_at": "auto",
+      "duration": 24.086,
+      "narration": "قيمة الطريقة في ترتيبها: من يبدأ بالحساب قبل بناء النموذج يخطئ، كما حدث لكثير من قرّاء مسألة الأبواب. ومن يبني الشجرة يرى النتائج كلها ويعرف أيّها يساوي أيّها في الاحتمال. ثم يصير الاحتمال مجموع احتمالات النتائج في الحادثة."
+    },
+    {
+      "template": "takeaway",
+      "id": "mcs-17-2-the-four-step-method-p04",
+      "eyebrow": "خلاصة القسم",
+      "eyebrow_en": "What stays with you",
+      "title": "أربع خطوات",
+      "title_en": "Four steps",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "فضاء العيّنة والحوادث",
+        "ثم احتمالات النتائج",
+        "ثم الجمع على الحادثة"
+      ],
+      "reveal_at": "auto",
+      "duration": 23.018,
+      "narration": "الخلاصة: الطريقة أربع خطوات مرتّبة: فضاء العيّنة، ثم الحوادث، ثم احتمالات النتائج، ثم حساب احتمال الحادثة بجمع نتائجها. والمخطّط الشجري يعرض الفضاء كاملًا. والالتزام بالترتيب يمنع أخطاء الحدس."
+    },
+    {
+      "template": "closing",
+      "id": "mcs-17-2-the-four-step-method-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "أحجار النرد الغريبة",
+      "title_en": "Strange Dice",
+      "title_px": 78,
+      "byline": "القسم ١٧٫٣ · أحجار النرد الغريبة",
+      "url": "/book/mathematics-for-cs/ch17-events-probability/sec-strange-dice/",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 3.0)",
+      "narration": "في الصفحة التالية أحجار النرد الغريبة.",
+      "reveal_at": "auto",
+      "duration": 6.704
+    }
+  ],
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch17-events-probability--sec-the-four-step-method.md",
+    "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
   },
-  {
-   "template": "takeaway",
-   "id": "mcs-17-2-the-four-step-method-p04",
-   "eyebrow": "خلاصة القسم",
-   "eyebrow_en": "What stays with you",
-   "title": "أربع خطوات",
-   "title_en": "Four steps",
-   "title_px": 92,
-   "item_px": 38,
-   "item_pad": 20,
-   "items": [
-    "فضاء العيّنة والحوادث",
-    "ثم احتمالات النتائج",
-    "ثم الجمع على الحادثة"
-   ],
-   "reveal_at": "auto",
-   "duration": 23.018,
-   "narration": "الخلاصة: الطريقة أربع خطوات مرتّبة: فضاء العيّنة، ثم الحوادث، ثم احتمالات النتائج، ثم حساب احتمال الحادثة بجمع نتائجها. والمخطّط الشجري يعرض الفضاء كاملًا. والالتزام بالترتيب يمنع أخطاء الحدس."
-  },
-  {
-   "template": "closing",
-   "id": "mcs-17-2-the-four-step-method-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "أحجار النرد الغريبة",
-   "title_en": "Strange Dice",
-   "title_px": 78,
-   "byline": "القسم ١٧٫٣ · أحجار النرد الغريبة",
-   "url": "/book/mathematics-for-cs/ch17-events-probability/sec-strange-dice/",
-   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
-   "narration": "في الصفحة التالية أحجار النرد الغريبة.",
-   "reveal_at": "auto",
-   "duration": 6.704
-  }
- ],
- "provenance": {
-  "page": "content/mathematics-for-cs/ch17-events-probability--sec-the-four-step-method.md",
-  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

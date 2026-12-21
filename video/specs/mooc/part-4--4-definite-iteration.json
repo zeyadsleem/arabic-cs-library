@@ -1,173 +1,173 @@
 {
- "id": "mooc/part-4--4-definite-iteration",
- "book": "mooc",
- "title": "Definite Iteration (التكرار المحدَّد)",
- "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
- "head_right": "Part 4 · The editor and the interpreter (الجزء 4 · المحرر والمفسّر)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 3.6
- },
- "scenes": [
-  {
-   "template": "title",
-   "id": "mooc-part-4-4-p01",
-   "eyebrow": "مرور على مجموعة",
-   "eyebrow_en": "Walking a collection",
-   "title": "التكرار المحدَّد",
-   "title_en": "Definite Iteration",
-   "title_px": 96,
-   "byline": "الجزء 4 · القسم الرابع · التكرار المحدَّد",
-   "lede": "حلقة تمرّ على العناصر واحدًا واحدًا، ومدى يولّد الأعداد، وقائمة تُبنى من مدى.",
-   "stats": [
+  "id": "mooc/part-4--4-definite-iteration",
+  "book": "mooc",
+  "title": "Definite Iteration (التكرار المحدَّد)",
+  "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+  "head_right": "Part 4 · The editor and the interpreter (الجزء 4 · المحرر والمفسّر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.6
+  },
+  "scenes": [
     {
-     "value": "1",
-     "label": "حلقة تعرف مجموعتها"
+      "template": "title",
+      "id": "mooc-part-4-4-p01",
+      "eyebrow": "مرور على مجموعة",
+      "eyebrow_en": "Walking a collection",
+      "title": "التكرار المحدَّد",
+      "title_en": "Definite Iteration",
+      "title_px": 96,
+      "byline": "الجزء 4 · القسم الرابع · التكرار المحدَّد",
+      "lede": "حلقة تمرّ على العناصر واحدًا واحدًا، ومدى يولّد الأعداد، وقائمة تُبنى من مدى.",
+      "stats": [
+        {
+          "value": "1",
+          "label": "حلقة تعرف مجموعتها"
+        },
+        {
+          "value": "3",
+          "label": "صيغ لمدى الأعداد"
+        },
+        {
+          "value": "0",
+          "label": "حاجة إلى عدّاد يدوي"
+        }
+      ],
+      "narration": "كانت الحلقة عندنا تعمل ما دام الشرط صحيحًا. أما حين تكون المجموعة جاهزة، فالحلقة for تمرّ عليها عنصرًا عنصرًا بلا عدّاد ولا شرط. ومعها الدالة range تولّد سلسلة أعداد تمرّ عليها الحلقة.",
+      "reveal_at": "auto",
+      "duration": 20.38
     },
     {
-     "value": "3",
-     "label": "صيغ لمدى الأعداد"
+      "template": "section",
+      "id": "mooc-part-4-4-p02",
+      "kicker": "الجزء 4 · القسم الرابع",
+      "kicker_en": "Part 4 · Section 4",
+      "title": "حلقة for",
+      "title_en": "The for loop",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "تعمل على مجموعة جاهزة",
+        "وتأخذ عنصرًا في كل دورة",
+        "ولا تحتاج شرطًا"
+      ],
+      "narration": "الحلقة for تُكتب: كلمة for، ثم متغيّر، ثم in، ثم المجموعة، ثم نقطتان. وفي كل دورة يأخذ المتغيّر العنصر التالي من المجموعة، فتعمل الكتلة عليه. ولا شرط هنا ولا عدّاد: الحلقة تعرف متى تنتهي المجموعة فتتوقف.",
+      "code": "my_list = [3, 2, 4, 5, 2]\n\nfor item in my_list:\n    print(item)",
+      "code_caption": "عنصر في كل دورة",
+      "reveal_at": "auto",
+      "duration": 22.93
     },
     {
-     "value": "0",
-     "label": "حاجة إلى عدّاد يدوي"
+      "template": "section",
+      "id": "mooc-part-4-4-p03",
+      "kicker": "الجزء 4 · القسم الرابع",
+      "kicker_en": "Part 4 · Section 4",
+      "title": "الدالة range",
+      "title_en": "The range function",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "وسيط واحد يعني نقطة النهاية",
+        "ووسيطان بداية ونهاية",
+        "والنهاية لا تُضمَّن"
+      ],
+      "narration": "الدالة range تولّد سلسلة أعداد تمرّ عليها الحلقة. بوسيط واحد تبدأ من الصفر وتقف قبل الرقم الذي أعطيته. وبوسيطين تحدّد البداية والنهاية، والنهاية لا تُضمَّن أبدًا. وبثلاثة وسائط تحدّد الخطوة بين الأعداد.",
+      "code": "for i in range(5):\n    print(i)\n\nfor i in range(3, 7):\n    print(i)",
+      "code_caption": "من الصفر إلى أربعة، ثم من ثلاثة إلى ستة",
+      "reveal_at": "auto",
+      "duration": 20.38
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-4-4-p04",
+      "kicker": "الجزء 4 · القسم الرابع",
+      "kicker_en": "Part 4 · Section 4",
+      "title": "من مدى إلى قائمة",
+      "title_en": "From a range to a list",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "range تعيد مدى لا قائمة",
+        "وطبعه يعرض وصفًا لا قيمًا",
+        "list تحوّله إلى قائمة"
+      ],
+      "narration": "range لا تعيد قائمة بل كائن مدى يتصرف كأنه قائمة في المرور والفحص، لكن طبعه يعرض وصفًا لا القيم. وإذا أردت القيم نفسها قائمة، فحوّل المدى بالدالة list، فتحصل على قائمة عناصرها كل الأعداد في ذلك المدى.",
+      "code": "numbers = range(2, 7)\nprint(numbers)\nprint(list(range(2, 7)))",
+      "code_caption": "الوصف أولًا، ثم القيم",
+      "reveal_at": "auto",
+      "duration": 23.57
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-4-4-p05",
+      "kicker": "الجزء 4 · القسم الرابع",
+      "kicker_en": "Part 4 · Section 4",
+      "title": "أفضل عنصر في قائمة",
+      "title_en": "The best item in a list",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "احفظ الأفضل حتى الآن",
+        "وقارنه بكل عنصر",
+        "وفي النهاية تحصل على الأفضل"
+      ],
+      "narration": "من أشهر ما تفعله الحلقة أن تجد أفضل عنصر في قائمة. الطريقة أن تحفظ في متغيّر مساعد أفضل ما رأيته حتى الآن، ثم تمرّ على العناصر واحدًا واحدًا وتقارن كل عنصر به، وتستبدله إن كان العنصر الجديد أفضل. وفي نهاية الحلقة يكون المتغيّر هو الأفضل.",
+      "code": "def longest(my_list: list):\n    best = my_list[0]\n    for item in my_list:\n        if len(item) > len(best):\n            best = item\n    return best",
+      "code_caption": "الأفضل يتغيّر كلما ظهر أفضل منه",
+      "reveal_at": "auto",
+      "duration": 28.66
+    },
+    {
+      "template": "takeaway",
+      "id": "mooc-part-4-4-p06",
+      "eyebrow": "ما يبقى معك",
+      "eyebrow_en": "What stays with you",
+      "title": "ثلاث أدوات للمرور",
+      "title_en": "Three tools for walking a collection",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 16,
+      "items": [
+        "for على مجموعة جاهزة",
+        "range على أعداد متسلسلة",
+        "ومتغيّر يحفظ الأفضل"
+      ],
+      "narration": "خلاصة: for تمرّ على مجموعة جاهزة، وrange تولّد أعدادًا متسلسلة، ومتغيّر مساعد يحفظ أفضل ما رأيته. وبهذه الثلاثة تعالج قائمة كاملة بسطور قليلة.",
+      "reveal_at": "auto",
+      "duration": 14.65
+    },
+    {
+      "template": "closing",
+      "id": "mooc-part-4-4-p07",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تنسيق أمر الطباعة",
+      "title_en": "Print Statement Formatting",
+      "title_px": 84,
+      "byline": "الجزء 4 · القسم الخامس · تنسيق أمر الطباعة",
+      "url": "/book/mooc/part-4/5-print-statement-formatting/",
+      "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
+      "narration": "في الصفحة التالية نضبط شكل ما نطبعه: الفاصلة، والبادئة f، وعدد المنازل العشرية.",
+      "reveal_at": "auto",
+      "duration": 10.0
     }
-   ],
-   "narration": "كانت الحلقة عندنا تعمل ما دام الشرط صحيحًا. أما حين تكون المجموعة جاهزة، فالحلقة for تمرّ عليها عنصرًا عنصرًا بلا عدّاد ولا شرط. ومعها الدالة range تولّد سلسلة أعداد تمرّ عليها الحلقة.",
-   "reveal_at": "auto",
-   "duration": 20.38
+  ],
+  "provenance": {
+    "page": "content/mooc/part-4--4-definite-iteration.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "mooc-part-4-4-p02",
-   "kicker": "الجزء 4 · القسم الرابع",
-   "kicker_en": "Part 4 · Section 4",
-   "title": "حلقة for",
-   "title_en": "The for loop",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "تعمل على مجموعة جاهزة",
-    "وتأخذ عنصرًا في كل دورة",
-    "ولا تحتاج شرطًا"
-   ],
-   "narration": "الحلقة for تُكتب: كلمة for، ثم متغيّر، ثم in، ثم المجموعة، ثم نقطتان. وفي كل دورة يأخذ المتغيّر العنصر التالي من المجموعة، فتعمل الكتلة عليه. ولا شرط هنا ولا عدّاد: الحلقة تعرف متى تنتهي المجموعة فتتوقف.",
-   "code": "my_list = [3, 2, 4, 5, 2]\n\nfor item in my_list:\n    print(item)",
-   "code_caption": "عنصر في كل دورة",
-   "reveal_at": "auto",
-   "duration": 22.93
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-4-4-p03",
-   "kicker": "الجزء 4 · القسم الرابع",
-   "kicker_en": "Part 4 · Section 4",
-   "title": "الدالة range",
-   "title_en": "The range function",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "وسيط واحد يعني نقطة النهاية",
-    "ووسيطان بداية ونهاية",
-    "والنهاية لا تُضمَّن"
-   ],
-   "narration": "الدالة range تولّد سلسلة أعداد تمرّ عليها الحلقة. بوسيط واحد تبدأ من الصفر وتقف قبل الرقم الذي أعطيته. وبوسيطين تحدّد البداية والنهاية، والنهاية لا تُضمَّن أبدًا. وبثلاثة وسائط تحدّد الخطوة بين الأعداد.",
-   "code": "for i in range(5):\n    print(i)\n\nfor i in range(3, 7):\n    print(i)",
-   "code_caption": "من الصفر إلى أربعة، ثم من ثلاثة إلى ستة",
-   "reveal_at": "auto",
-   "duration": 20.38
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-4-4-p04",
-   "kicker": "الجزء 4 · القسم الرابع",
-   "kicker_en": "Part 4 · Section 4",
-   "title": "من مدى إلى قائمة",
-   "title_en": "From a range to a list",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "range تعيد مدى لا قائمة",
-    "وطبعه يعرض وصفًا لا قيمًا",
-    "list تحوّله إلى قائمة"
-   ],
-   "narration": "range لا تعيد قائمة بل كائن مدى يتصرف كأنه قائمة في المرور والفحص، لكن طبعه يعرض وصفًا لا القيم. وإذا أردت القيم نفسها قائمة، فحوّل المدى بالدالة list، فتحصل على قائمة عناصرها كل الأعداد في ذلك المدى.",
-   "code": "numbers = range(2, 7)\nprint(numbers)\nprint(list(range(2, 7)))",
-   "code_caption": "الوصف أولًا، ثم القيم",
-   "reveal_at": "auto",
-   "duration": 23.57
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-4-4-p05",
-   "kicker": "الجزء 4 · القسم الرابع",
-   "kicker_en": "Part 4 · Section 4",
-   "title": "أفضل عنصر في قائمة",
-   "title_en": "The best item in a list",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "احفظ الأفضل حتى الآن",
-    "وقارنه بكل عنصر",
-    "وفي النهاية تحصل على الأفضل"
-   ],
-   "narration": "من أشهر ما تفعله الحلقة أن تجد أفضل عنصر في قائمة. الطريقة أن تحفظ في متغيّر مساعد أفضل ما رأيته حتى الآن، ثم تمرّ على العناصر واحدًا واحدًا وتقارن كل عنصر به، وتستبدله إن كان العنصر الجديد أفضل. وفي نهاية الحلقة يكون المتغيّر هو الأفضل.",
-   "code": "def longest(my_list: list):\n    best = my_list[0]\n    for item in my_list:\n        if len(item) > len(best):\n            best = item\n    return best",
-   "code_caption": "الأفضل يتغيّر كلما ظهر أفضل منه",
-   "reveal_at": "auto",
-   "duration": 28.66
-  },
-  {
-   "template": "takeaway",
-   "id": "mooc-part-4-4-p06",
-   "eyebrow": "ما يبقى معك",
-   "eyebrow_en": "What stays with you",
-   "title": "ثلاث أدوات للمرور",
-   "title_en": "Three tools for walking a collection",
-   "title_px": 76,
-   "item_px": 34,
-   "item_pad": 16,
-   "items": [
-    "for على مجموعة جاهزة",
-    "range على أعداد متسلسلة",
-    "ومتغيّر يحفظ الأفضل"
-   ],
-   "narration": "خلاصة: for تمرّ على مجموعة جاهزة، وrange تولّد أعدادًا متسلسلة، ومتغيّر مساعد يحفظ أفضل ما رأيته. وبهذه الثلاثة تعالج قائمة كاملة بسطور قليلة.",
-   "reveal_at": "auto",
-   "duration": 14.65
-  },
-  {
-   "template": "closing",
-   "id": "mooc-part-4-4-p07",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "تنسيق أمر الطباعة",
-   "title_en": "Print Statement Formatting",
-   "title_px": 84,
-   "byline": "الجزء 4 · القسم الخامس · تنسيق أمر الطباعة",
-   "url": "/book/mooc/part-4/5-print-statement-formatting/",
-   "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "narration": "في الصفحة التالية نضبط شكل ما نطبعه: الفاصلة، والبادئة f، وعدد المنازل العشرية.",
-   "reveal_at": "auto",
-   "duration": 10.0
-  }
- ],
- "provenance": {
-  "page": "content/mooc/part-4--4-definite-iteration.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

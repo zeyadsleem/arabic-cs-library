@@ -1,192 +1,192 @@
 {
- "id": "mooc/part-4--2-more-functions",
- "book": "mooc",
- "title": "More Functions (المزيد من الدوال)",
- "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
- "head_right": "Part 4 · The editor and the interpreter (الجزء 4 · المحرر والمفسّر)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 3.6
- },
- "scenes": [
-  {
-   "template": "title",
-   "id": "mooc-part-4-2-p01",
-   "eyebrow": "الدالة تعطي لا تطبع فقط",
-   "eyebrow_en": "A function can give back",
-   "title": "المزيد من الدوال",
-   "title_en": "More Functions",
-   "title_px": 96,
-   "byline": "الجزء 4 · القسم الثاني · المزيد من الدوال",
-   "lede": "معاملات ووسائط، ودوال تنادي دوالًا، وقيمة تعود من الدالة إلى من ناداها.",
-   "stats": [
+  "id": "mooc/part-4--2-more-functions",
+  "book": "mooc",
+  "title": "More Functions (المزيد من الدوال)",
+  "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+  "head_right": "Part 4 · The editor and the interpreter (الجزء 4 · المحرر والمفسّر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.6
+  },
+  "scenes": [
     {
-     "value": "2",
-     "label": "معاملان في دالة واحدة"
+      "template": "title",
+      "id": "mooc-part-4-2-p01",
+      "eyebrow": "الدالة تعطي لا تطبع فقط",
+      "eyebrow_en": "A function can give back",
+      "title": "المزيد من الدوال",
+      "title_en": "More Functions",
+      "title_px": 96,
+      "byline": "الجزء 4 · القسم الثاني · المزيد من الدوال",
+      "lede": "معاملات ووسائط، ودوال تنادي دوالًا، وقيمة تعود من الدالة إلى من ناداها.",
+      "stats": [
+        {
+          "value": "2",
+          "label": "معاملان في دالة واحدة"
+        },
+        {
+          "value": "1",
+          "label": "عبارة تُرجع القيمة"
+        },
+        {
+          "value": "0",
+          "label": "فرق بين الطباعة والإرجاع"
+        }
+      ],
+      "narration": "عرفنا الدوال التي تطبع. اليوم نضيف إليها ما يجعلها تُنتج: معاملات تُمرَّر، ودوال تنادي دوالًا أخرى، وعبارة return تُعيد قيمة إلى مكان النداء. وبها تصير الدالة قطعة تُبنى بها قطع أكبر.",
+      "reveal_at": "auto",
+      "duration": 19.75
     },
     {
-     "value": "1",
-     "label": "عبارة تُرجع القيمة"
+      "template": "section",
+      "id": "mooc-part-4-2-p02",
+      "kicker": "الجزء 4 · القسم الثاني",
+      "kicker_en": "Part 4 · Section 2",
+      "title": "المعاملات والوسائط",
+      "title_en": "Parameters and arguments",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "المعامل اسم داخل التعريف",
+        "والوسيط قيمة عند النداء",
+        "والترتيب هو ما يربطهما"
+      ],
+      "narration": "المعاملات هي الأسماء بين قوسين في تعريف الدالة، والوسائط هي القيم التي تمرّرها عند النداء. والربط بينهما بالترتيب: أول وسيط يذهب إلى أول معامل. ويمكن أن تأخذ الدالة معاملًا واحدًا أو أكثر، وأن تستخدمها كما تشاء في جسمها.",
+      "code": "def greet(name):\n    print(\"Hello there,\", name)\n\ndef total(a, b):\n    print(\"The sum of the arguments is\", a + b)\n\ngreet(\"Emily\")\ntotal(2, 3)",
+      "code_caption": "معامل واحد، ثم معاملان",
+      "reveal_at": "auto",
+      "duration": 24.2
     },
     {
-     "value": "0",
-     "label": "فرق بين الطباعة والإرجاع"
+      "template": "section",
+      "id": "mooc-part-4-2-p03",
+      "kicker": "الجزء 4 · القسم الثاني",
+      "kicker_en": "Part 4 · Section 2",
+      "title": "دالة تنادي دالة",
+      "title_en": "A function calling a function",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "الدالة تُستدعى من داخل أخرى",
+        "فتبني طبقة فوق طبقة",
+        "والتكرار يقع على عاتق الخارجية"
+      ],
+      "narration": "يمكن أن تنادي الدالة دالة أخرى، وقد فعلنا ذلك كثيرًا حين نادينا الطباعة داخل دوالنا. وبهذا البناء تصير الدالة الصغيرة لبنة، والدالة الكبيرة تجمعها وتكرّرها بعدد يحدّده وسيطها. وكل مستوى يُكتب مرة واحدة ويُستعمل مرات.",
+      "code": "def greet(name):\n    print(\"Hello there,\", name)\n\ndef greet_many_times(name, times):\n    while times > 0:\n        greet(name)\n        times -= 1\n\ngreet_many_times(\"Emily\", 3)",
+      "code_caption": "حلقة تنادي دالة",
+      "reveal_at": "auto",
+      "duration": 22.29
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-4-2-p04",
+      "kicker": "الجزء 4 · القسم الثاني",
+      "kicker_en": "Part 4 · Section 2",
+      "title": "عبارة return",
+      "title_en": "The return statement",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "return تُنهي الدالة فورًا",
+        "وتُعيد قيمة إلى مكان النداء",
+        "فيمكن تخزينها في متغيّر"
+      ],
+      "narration": "الدالة التي تُعيد قيمة تستخدم عبارة return، وهي تُنهي تنفيذ الدالة في اللحظة نفسها وتُعيد القيمة إلى من ناداها. وتلك القيمة تُخزَّن في متغيّر أو تُمرَّر إلى دالة أخرى. ولهذا تفرّق الدالة بين ما تحسبه وما تطبعه.",
+      "code": "def my_sum(a, b):\n    return a + b\n\nresult = my_sum(2, 3)\nprint(\"Sum:\", result)",
+      "code_caption": "القيمة تعود فتُخزَّن",
+      "reveal_at": "auto",
+      "duration": 23.57
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-4-2-p05",
+      "kicker": "الجزء 4 · القسم الثاني",
+      "kicker_en": "Part 4 · Section 2",
+      "title": "الإرجاع أم الطباعة",
+      "title_en": "Return or print",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "الإرجاع يعطي قيمة للاستخدام",
+        "والطباعة تُظهرها فقط",
+        "والدالة التي ترجع تُختبر وتُركَّب"
+      ],
+      "narration": "الفرق بين أن تُعيد الدالة قيمة وأن تطبعها جوهري: المطبوعة تظهر على الشاشة ولا يبقى منها شيء للبرنامج، أما المعادة فتصير قيمة كأي قيمة، تُخزَّن وتُقارن وتُمرَّر. والدالة التي ترجع قيمة أسهل في الاختبار وفي التركيب داخل دوال أخرى.",
+      "code": "def max1(a, b):\n    if a > b:\n        return a\n    else:\n        return b\n\nresult = max1(3, 5)\nprint(result)",
+      "code_caption": "قيمة تعود، ثم تُطبع مرة واحدة",
+      "reveal_at": "auto",
+      "duration": 24.84
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-4-2-p06",
+      "kicker": "الجزء 4 · القسم الثاني",
+      "kicker_en": "Part 4 · Section 2",
+      "title": "نوع الوسيط",
+      "title_en": "The type of the argument",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "لكل قيمة نوعها",
+        "والدالة تعمل إن جاءها النوع الصحيح",
+        "والنوع الخاطئ يوقفها بخطأ"
+      ],
+      "narration": "عندما تنادي دالة، لا تعمل عملًا صحيحًا إلا إذا كانت الوسائط من النوع الذي تتوقعه: عددًا حيث تنتظر عددًا، وسلسلة حيث تنتظر سلسلة. فإن مرّرت نصًا حيث تنتظر عددًا توقف البرنامج بخطأ، ولهذا تُقرأ رسالة الخطأ لتعرف أي وسيط خالف التوقّع.",
+      "reveal_at": "auto",
+      "duration": 26.11
+    },
+    {
+      "template": "takeaway",
+      "id": "mooc-part-4-2-p07",
+      "eyebrow": "ما يبقى معك",
+      "eyebrow_en": "What stays with you",
+      "title": "ثلاث خطوات للدالة",
+      "title_en": "Three steps of a function",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 16,
+      "items": [
+        "معاملات في التعريف",
+        "ونداء بقيم مناسبة النوع",
+        "وإرجاع لما تحسبه"
+      ],
+      "narration": "خلاصة: عرّف معاملاتك، ونادِ الدالة بوسائط من النوع الصحيح، وأرجع ما تحسبه بدل أن تطبعه. وبذلك تصير دالتك لبنة يعتمد عليها بقية البرنامج.",
+      "reveal_at": "auto",
+      "duration": 14.65
+    },
+    {
+      "template": "closing",
+      "id": "mooc-part-4-2-p08",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "القوائم",
+      "title_en": "Lists",
+      "title_px": 84,
+      "byline": "الجزء 4 · القسم الثالث · القوائم",
+      "url": "/book/mooc/part-4/3-lists/",
+      "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
+      "narration": "في الصفحة التالية نضع قيمًا كثيرة تحت اسم واحد: القوائم، وفهرستها وإضافتها وترتيبها.",
+      "reveal_at": "auto",
+      "duration": 10.0
     }
-   ],
-   "narration": "عرفنا الدوال التي تطبع. اليوم نضيف إليها ما يجعلها تُنتج: معاملات تُمرَّر، ودوال تنادي دوالًا أخرى، وعبارة return تُعيد قيمة إلى مكان النداء. وبها تصير الدالة قطعة تُبنى بها قطع أكبر.",
-   "reveal_at": "auto",
-   "duration": 19.75
+  ],
+  "provenance": {
+    "page": "content/mooc/part-4--2-more-functions.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "mooc-part-4-2-p02",
-   "kicker": "الجزء 4 · القسم الثاني",
-   "kicker_en": "Part 4 · Section 2",
-   "title": "المعاملات والوسائط",
-   "title_en": "Parameters and arguments",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "المعامل اسم داخل التعريف",
-    "والوسيط قيمة عند النداء",
-    "والترتيب هو ما يربطهما"
-   ],
-   "narration": "المعاملات هي الأسماء بين قوسين في تعريف الدالة، والوسائط هي القيم التي تمرّرها عند النداء. والربط بينهما بالترتيب: أول وسيط يذهب إلى أول معامل. ويمكن أن تأخذ الدالة معاملًا واحدًا أو أكثر، وأن تستخدمها كما تشاء في جسمها.",
-   "code": "def greet(name):\n    print(\"Hello there,\", name)\n\ndef total(a, b):\n    print(\"The sum of the arguments is\", a + b)\n\ngreet(\"Emily\")\ntotal(2, 3)",
-   "code_caption": "معامل واحد، ثم معاملان",
-   "reveal_at": "auto",
-   "duration": 24.2
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-4-2-p03",
-   "kicker": "الجزء 4 · القسم الثاني",
-   "kicker_en": "Part 4 · Section 2",
-   "title": "دالة تنادي دالة",
-   "title_en": "A function calling a function",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "الدالة تُستدعى من داخل أخرى",
-    "فتبني طبقة فوق طبقة",
-    "والتكرار يقع على عاتق الخارجية"
-   ],
-   "narration": "يمكن أن تنادي الدالة دالة أخرى، وقد فعلنا ذلك كثيرًا حين نادينا الطباعة داخل دوالنا. وبهذا البناء تصير الدالة الصغيرة لبنة، والدالة الكبيرة تجمعها وتكرّرها بعدد يحدّده وسيطها. وكل مستوى يُكتب مرة واحدة ويُستعمل مرات.",
-   "code": "def greet(name):\n    print(\"Hello there,\", name)\n\ndef greet_many_times(name, times):\n    while times > 0:\n        greet(name)\n        times -= 1\n\ngreet_many_times(\"Emily\", 3)",
-   "code_caption": "حلقة تنادي دالة",
-   "reveal_at": "auto",
-   "duration": 22.29
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-4-2-p04",
-   "kicker": "الجزء 4 · القسم الثاني",
-   "kicker_en": "Part 4 · Section 2",
-   "title": "عبارة return",
-   "title_en": "The return statement",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "return تُنهي الدالة فورًا",
-    "وتُعيد قيمة إلى مكان النداء",
-    "فيمكن تخزينها في متغيّر"
-   ],
-   "narration": "الدالة التي تُعيد قيمة تستخدم عبارة return، وهي تُنهي تنفيذ الدالة في اللحظة نفسها وتُعيد القيمة إلى من ناداها. وتلك القيمة تُخزَّن في متغيّر أو تُمرَّر إلى دالة أخرى. ولهذا تفرّق الدالة بين ما تحسبه وما تطبعه.",
-   "code": "def my_sum(a, b):\n    return a + b\n\nresult = my_sum(2, 3)\nprint(\"Sum:\", result)",
-   "code_caption": "القيمة تعود فتُخزَّن",
-   "reveal_at": "auto",
-   "duration": 23.57
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-4-2-p05",
-   "kicker": "الجزء 4 · القسم الثاني",
-   "kicker_en": "Part 4 · Section 2",
-   "title": "الإرجاع أم الطباعة",
-   "title_en": "Return or print",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "الإرجاع يعطي قيمة للاستخدام",
-    "والطباعة تُظهرها فقط",
-    "والدالة التي ترجع تُختبر وتُركَّب"
-   ],
-   "narration": "الفرق بين أن تُعيد الدالة قيمة وأن تطبعها جوهري: المطبوعة تظهر على الشاشة ولا يبقى منها شيء للبرنامج، أما المعادة فتصير قيمة كأي قيمة، تُخزَّن وتُقارن وتُمرَّر. والدالة التي ترجع قيمة أسهل في الاختبار وفي التركيب داخل دوال أخرى.",
-   "code": "def max1(a, b):\n    if a > b:\n        return a\n    else:\n        return b\n\nresult = max1(3, 5)\nprint(result)",
-   "code_caption": "قيمة تعود، ثم تُطبع مرة واحدة",
-   "reveal_at": "auto",
-   "duration": 24.84
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-4-2-p06",
-   "kicker": "الجزء 4 · القسم الثاني",
-   "kicker_en": "Part 4 · Section 2",
-   "title": "نوع الوسيط",
-   "title_en": "The type of the argument",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "لكل قيمة نوعها",
-    "والدالة تعمل إن جاءها النوع الصحيح",
-    "والنوع الخاطئ يوقفها بخطأ"
-   ],
-   "narration": "عندما تنادي دالة، لا تعمل عملًا صحيحًا إلا إذا كانت الوسائط من النوع الذي تتوقعه: عددًا حيث تنتظر عددًا، وسلسلة حيث تنتظر سلسلة. فإن مرّرت نصًا حيث تنتظر عددًا توقف البرنامج بخطأ، ولهذا تُقرأ رسالة الخطأ لتعرف أي وسيط خالف التوقّع.",
-   "reveal_at": "auto",
-   "duration": 26.11
-  },
-  {
-   "template": "takeaway",
-   "id": "mooc-part-4-2-p07",
-   "eyebrow": "ما يبقى معك",
-   "eyebrow_en": "What stays with you",
-   "title": "ثلاث خطوات للدالة",
-   "title_en": "Three steps of a function",
-   "title_px": 76,
-   "item_px": 34,
-   "item_pad": 16,
-   "items": [
-    "معاملات في التعريف",
-    "ونداء بقيم مناسبة النوع",
-    "وإرجاع لما تحسبه"
-   ],
-   "narration": "خلاصة: عرّف معاملاتك، ونادِ الدالة بوسائط من النوع الصحيح، وأرجع ما تحسبه بدل أن تطبعه. وبذلك تصير دالتك لبنة يعتمد عليها بقية البرنامج.",
-   "reveal_at": "auto",
-   "duration": 14.65
-  },
-  {
-   "template": "closing",
-   "id": "mooc-part-4-2-p08",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "القوائم",
-   "title_en": "Lists",
-   "title_px": 84,
-   "byline": "الجزء 4 · القسم الثالث · القوائم",
-   "url": "/book/mooc/part-4/3-lists/",
-   "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "narration": "في الصفحة التالية نضع قيمًا كثيرة تحت اسم واحد: القوائم، وفهرستها وإضافتها وترتيبها.",
-   "reveal_at": "auto",
-   "duration": 10.0
-  }
- ],
- "provenance": {
-  "page": "content/mooc/part-4--2-more-functions.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

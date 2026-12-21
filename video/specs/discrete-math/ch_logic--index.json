@@ -1,202 +1,202 @@
 {
- "id": "discrete-math/ch_logic--index",
- "book": "discrete-math",
- "title": "Logic and Proofs (المنطق والبراهين)",
- "head_left": "Discrete Mathematics (الرياضيات المتقطعة)",
- "head_right": "Chapter 1 · Logic and Proofs (الفصل الأول · المنطق والبراهين)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 3.307
- },
- "provenance": {
-  "page": "content/discrete-math/ch_logic--index.md",
-  "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "title",
-   "id": "discrete-math-ch_logic--index-p01",
-   "eyebrow": "Discrete Mathematics: An Open Introduction",
-   "eyebrow_en": "",
-   "title": "المنطق والبراهين",
-   "title_en": "Logic and Proofs",
-   "title_px": 104,
-   "byline": "الفصل الأول · المنطق والبراهين · أوسكار ليفن",
-   "lede": "لغة المنطق وعملياته، ثم قواعد الاستنتاج، ثم فنّ صياغة البرهان. هذا هو الفصل الذي يبني آلة الإثبات.",
-   "stats": [
+  "id": "discrete-math/ch_logic--index",
+  "book": "discrete-math",
+  "title": "Logic and Proofs (المنطق والبراهين)",
+  "head_left": "Discrete Mathematics (الرياضيات المتقطعة)",
+  "head_right": "Chapter 1 · Logic and Proofs (الفصل الأول · المنطق والبراهين)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.307
+  },
+  "provenance": {
+    "page": "content/discrete-math/ch_logic--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
     {
-     "value": "6",
-     "label": "أقسام"
+      "template": "title",
+      "id": "discrete-math-ch_logic--index-p01",
+      "eyebrow": "Discrete Mathematics: An Open Introduction",
+      "eyebrow_en": "",
+      "title": "المنطق والبراهين",
+      "title_en": "Logic and Proofs",
+      "title_px": 104,
+      "byline": "الفصل الأول · المنطق والبراهين · أوسكار ليفن",
+      "lede": "لغة المنطق وعملياته، ثم قواعد الاستنتاج، ثم فنّ صياغة البرهان. هذا هو الفصل الذي يبني آلة الإثبات.",
+      "stats": [
+        {
+          "value": "6",
+          "label": "أقسام"
+        },
+        {
+          "value": "1",
+          "label": "فصل"
+        },
+        {
+          "value": "44",
+          "label": "صفحة"
+        }
+      ],
+      "reveal_at": "auto",
+      "duration": 25.4,
+      "narration": "نبدأ الفصل الأول: المنطق والبراهين. الفصل يبني آلة الإثبات على ثلاث طبقات: لغة المنطق وعباراته ومكمِّماته، ثم قواعد الاستنتاج وجداول الصدق، ثم قوالب البرهان وتطبيقها على البنى المنفصلة. وهو أساس كل فصل بعده."
     },
     {
-     "value": "1",
-     "label": "فصل"
+      "template": "section",
+      "id": "discrete-math-ch_logic--index-p02",
+      "kicker": "الغرض",
+      "title": "ما يبنيه هذا الفصل",
+      "title_en": "What this chapter builds",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "لغة المنطق",
+        "وقواعد الاستنتاج",
+        "وفنّ صياغة البرهان"
+      ],
+      "narration": "نتناول في هذا الفصل لغة المنطق والعمليات التي تؤسس عليها، ثم قواعد الاستنتاج، ثم فنّ صياغة البرهان. فالترتيب تصاعدي: مفردات، ثم قواعد تحريكها، ثم استخدامها في الإثبات. ومن أتمّ الفصل صار قادرًا على قراءة برهان والحكم عليه.",
+      "reveal_at": "auto",
+      "duration": 28.5,
+      "kicker_en": "Purpose"
     },
     {
-     "value": "44",
-     "label": "صفحة"
+      "template": "section",
+      "id": "discrete-math-ch_logic--index-p03",
+      "kicker": "البداية",
+      "title": "العبارات",
+      "title_en": "Statements",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "ما هي العبارة",
+        "وكيف تُبنى من عبارات أبسط",
+        "والمكمِّمات"
+      ],
+      "narration": "يبدأ الفصل بالعبارات: ما يجعل جملةً عبارة رياضية، وكيف تُبنى عبارة مركّبة من أبسط منها بالروابط، وكيف تغيّر المكمِّمات معناها. فهذه هي المفردات التي تُكتب بها كل عبارة لاحقة. وبلا إتقانها يبقى كل برهان بعدها طلاسم.",
+      "reveal_at": "auto",
+      "duration": 27.7,
+      "kicker_en": "The start"
+    },
+    {
+      "template": "section",
+      "id": "discrete-math-ch_logic--index-p04",
+      "kicker": "الاستلزام",
+      "title": "الاستلزامات",
+      "title_en": "Implications",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "أهم أنواع العبارات",
+        "وأقلّها حدسيًّا",
+        "وعكسه وعكس مقابله"
+      ],
+      "narration": "الاستلزام أهم أنواع العبارات في الرياضيات على الإطلاق، وهو أيضًا أقل أنواع العبارات المركبة حدسيًّا. فقيم صدقه لا توافق الحدس المدرّب على السببية اليومية. ولهذا يُفرَد له قسم كامل يشرح العكس وعكس المقابل والفرق بينهما.",
+      "reveal_at": "auto",
+      "duration": 26.9,
+      "kicker_en": "Implication"
+    },
+    {
+      "template": "section",
+      "id": "discrete-math-ch_logic--index-p05",
+      "kicker": "القواعد",
+      "title": "قواعد المنطق",
+      "title_en": "Rules of Logic",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "جداول الصدق",
+        "والتكافؤ المنطقي",
+        "وقواعد الاستنتاج الصالحة"
+      ],
+      "narration": "ثم تأتي قواعد المنطق: جداول الصدق لتحديد التكافؤ المنطقي، والتحقق من صلاحية قاعدة استنتاج، وتبسيط العبارات بالاستنتاج. فالقاعدة هنا ليست حفظًا بل أداة تُختبر: إمّا أن تصحّ في كل الصفوف أو لا تصحّ. وهذا ما يجعل الاستنتاج قابلًا للفحص.",
+      "reveal_at": "auto",
+      "duration": 30.0,
+      "kicker_en": "Rules"
+    },
+    {
+      "template": "section",
+      "id": "discrete-math-ch_logic--index-p06",
+      "kicker": "البراهين",
+      "title": "البراهين",
+      "title_en": "Proofs",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "المباشر",
+        "وبنقيض المضمون",
+        "وبالتناقض"
+      ],
+      "narration": "ثم البراهين: البنية المنطقية للبرهان المباشر، والبرهان بنقيض المضمون، والبرهان بالتناقض، والتمييز بينها. ومعها كيف تحدّد أوجه القصور في برهان خاطئ، وهل هي في المنطق أم في المفاهيم. فالقدرة على نقد برهان أهمّ من حفظ قالب.",
+      "reveal_at": "auto",
+      "duration": 27.7,
+      "kicker_en": "Proofs"
+    },
+    {
+      "template": "section",
+      "id": "discrete-math-ch_logic--index-p07",
+      "kicker": "البنى",
+      "title": "البراهين حول البنى",
+      "title_en": "Proofs about structures",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "قراءة التعريفات قراءة دقيقة",
+        "وتطبيقها تطبيقًا صحيحًا",
+        "وكتابة براهين حولها"
+      ],
+      "narration": "آخر أقسام الفصل يعود إلى البنى: كيف تقرأ تعريفات البنى المنفصلة وتفهمها بحيث تطبّقها تطبيقًا صحيحًا، وكيف تكتب براهين حولها. فالمثال المطروح سؤال عن خمسة عشر شخصًا في حفلة. وهنا يلتقي المنطق بما تعلّمته في الفصل صفر.",
+      "reveal_at": "auto",
+      "duration": 28.5,
+      "kicker_en": "Structures"
+    },
+    {
+      "template": "takeaway",
+      "id": "discrete-math-ch_logic--index-p08",
+      "eyebrow": "خلاصة القسم",
+      "eyebrow_en": "What stays with you",
+      "title": "آلة الإثبات",
+      "title_en": "The machine of proof",
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "مفردات ثم قواعد",
+        "ثم قوالب البرهان",
+        "ثم تطبيقها على البنى"
+      ],
+      "narration": "الخلاصة: الفصل يبني آلة الإثبات على ثلاث طبقات: لغة المنطق ومفرداته، ثم قواعد الاستنتاج، ثم قوالب البرهان وتطبيقها على البنى. وكل طبقة تفترض ما قبلها. فمن أتمّه قرأ برهانًا وعرف لماذا يصحّ أو لا يصحّ.",
+      "reveal_at": "auto",
+      "duration": 26.9
+    },
+    {
+      "template": "closing",
+      "id": "discrete-math-ch_logic--index-p09",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "العبارات الرياضية",
+      "title_en": "Mathematical Statements",
+      "title_px": 92,
+      "byline": "القسم التالي · العبارات الرياضية",
+      "url": "/book/discrete-math/ch_logic/seclogic-statements/",
+      "note": "الرياضيات المتقطعة: مقدمة مفتوحة — Oscar Levin · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
+      "narration": "في القسم التالي العبارات الرياضية.",
+      "reveal_at": "auto",
+      "duration": 18
     }
-   ],
-   "reveal_at": "auto",
-   "duration": 25.4,
-   "narration": "نبدأ الفصل الأول: المنطق والبراهين. الفصل يبني آلة الإثبات على ثلاث طبقات: لغة المنطق وعباراته ومكمِّماته، ثم قواعد الاستنتاج وجداول الصدق، ثم قوالب البرهان وتطبيقها على البنى المنفصلة. وهو أساس كل فصل بعده."
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_logic--index-p02",
-   "kicker": "الغرض",
-   "title": "ما يبنيه هذا الفصل",
-   "title_en": "What this chapter builds",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "لغة المنطق",
-    "وقواعد الاستنتاج",
-    "وفنّ صياغة البرهان"
-   ],
-   "narration": "نتناول في هذا الفصل لغة المنطق والعمليات التي تؤسس عليها، ثم قواعد الاستنتاج، ثم فنّ صياغة البرهان. فالترتيب تصاعدي: مفردات، ثم قواعد تحريكها، ثم استخدامها في الإثبات. ومن أتمّ الفصل صار قادرًا على قراءة برهان والحكم عليه.",
-   "reveal_at": "auto",
-   "duration": 28.5,
-   "kicker_en": "Purpose"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_logic--index-p03",
-   "kicker": "البداية",
-   "title": "العبارات",
-   "title_en": "Statements",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "ما هي العبارة",
-    "وكيف تُبنى من عبارات أبسط",
-    "والمكمِّمات"
-   ],
-   "narration": "يبدأ الفصل بالعبارات: ما يجعل جملةً عبارة رياضية، وكيف تُبنى عبارة مركّبة من أبسط منها بالروابط، وكيف تغيّر المكمِّمات معناها. فهذه هي المفردات التي تُكتب بها كل عبارة لاحقة. وبلا إتقانها يبقى كل برهان بعدها طلاسم.",
-   "reveal_at": "auto",
-   "duration": 27.7,
-   "kicker_en": "The start"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_logic--index-p04",
-   "kicker": "الاستلزام",
-   "title": "الاستلزامات",
-   "title_en": "Implications",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "أهم أنواع العبارات",
-    "وأقلّها حدسيًّا",
-    "وعكسه وعكس مقابله"
-   ],
-   "narration": "الاستلزام أهم أنواع العبارات في الرياضيات على الإطلاق، وهو أيضًا أقل أنواع العبارات المركبة حدسيًّا. فقيم صدقه لا توافق الحدس المدرّب على السببية اليومية. ولهذا يُفرَد له قسم كامل يشرح العكس وعكس المقابل والفرق بينهما.",
-   "reveal_at": "auto",
-   "duration": 26.9,
-   "kicker_en": "Implication"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_logic--index-p05",
-   "kicker": "القواعد",
-   "title": "قواعد المنطق",
-   "title_en": "Rules of Logic",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "جداول الصدق",
-    "والتكافؤ المنطقي",
-    "وقواعد الاستنتاج الصالحة"
-   ],
-   "narration": "ثم تأتي قواعد المنطق: جداول الصدق لتحديد التكافؤ المنطقي، والتحقق من صلاحية قاعدة استنتاج، وتبسيط العبارات بالاستنتاج. فالقاعدة هنا ليست حفظًا بل أداة تُختبر: إمّا أن تصحّ في كل الصفوف أو لا تصحّ. وهذا ما يجعل الاستنتاج قابلًا للفحص.",
-   "reveal_at": "auto",
-   "duration": 30.0,
-   "kicker_en": "Rules"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_logic--index-p06",
-   "kicker": "البراهين",
-   "title": "البراهين",
-   "title_en": "Proofs",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "المباشر",
-    "وبنقيض المضمون",
-    "وبالتناقض"
-   ],
-   "narration": "ثم البراهين: البنية المنطقية للبرهان المباشر، والبرهان بنقيض المضمون، والبرهان بالتناقض، والتمييز بينها. ومعها كيف تحدّد أوجه القصور في برهان خاطئ، وهل هي في المنطق أم في المفاهيم. فالقدرة على نقد برهان أهمّ من حفظ قالب.",
-   "reveal_at": "auto",
-   "duration": 27.7,
-   "kicker_en": "Proofs"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_logic--index-p07",
-   "kicker": "البنى",
-   "title": "البراهين حول البنى",
-   "title_en": "Proofs about structures",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "قراءة التعريفات قراءة دقيقة",
-    "وتطبيقها تطبيقًا صحيحًا",
-    "وكتابة براهين حولها"
-   ],
-   "narration": "آخر أقسام الفصل يعود إلى البنى: كيف تقرأ تعريفات البنى المنفصلة وتفهمها بحيث تطبّقها تطبيقًا صحيحًا، وكيف تكتب براهين حولها. فالمثال المطروح سؤال عن خمسة عشر شخصًا في حفلة. وهنا يلتقي المنطق بما تعلّمته في الفصل صفر.",
-   "reveal_at": "auto",
-   "duration": 28.5,
-   "kicker_en": "Structures"
-  },
-  {
-   "template": "takeaway",
-   "id": "discrete-math-ch_logic--index-p08",
-   "eyebrow": "خلاصة القسم",
-   "eyebrow_en": "What stays with you",
-   "title": "آلة الإثبات",
-   "title_en": "The machine of proof",
-   "item_px": 38,
-   "item_pad": 20,
-   "items": [
-    "مفردات ثم قواعد",
-    "ثم قوالب البرهان",
-    "ثم تطبيقها على البنى"
-   ],
-   "narration": "الخلاصة: الفصل يبني آلة الإثبات على ثلاث طبقات: لغة المنطق ومفرداته، ثم قواعد الاستنتاج، ثم قوالب البرهان وتطبيقها على البنى. وكل طبقة تفترض ما قبلها. فمن أتمّه قرأ برهانًا وعرف لماذا يصحّ أو لا يصحّ.",
-   "reveal_at": "auto",
-   "duration": 26.9
-  },
-  {
-   "template": "closing",
-   "id": "discrete-math-ch_logic--index-p09",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "العبارات الرياضية",
-   "title_en": "Mathematical Statements",
-   "title_px": 92,
-   "byline": "القسم التالي · العبارات الرياضية",
-   "url": "/book/discrete-math/ch_logic/seclogic-statements/",
-   "note": "الرياضيات المتقطعة: مقدمة مفتوحة — Oscar Levin (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "narration": "في القسم التالي العبارات الرياضية.",
-   "reveal_at": "auto",
-   "duration": 18
-  }
- ]
+  ]
 }

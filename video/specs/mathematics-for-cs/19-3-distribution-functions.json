@@ -1,118 +1,118 @@
 {
- "id": "mathematics-for-cs/19-3-distribution-functions",
- "book": "mathematics-for-cs",
- "title": "Distribution Functions (دوال التوزيع)",
- "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
- "head_right": "Chapter 19 · Random Variables (الفصل التاسع عشر: المتغيّرات العشوائية)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 6.346
- },
- "scenes": [
-  {
-   "template": "section",
-   "id": "mcs-19-3-distribution-functions-p01",
-   "kicker": "وصف المتغيّر",
-   "kicker_en": "Describing a variable",
-   "title": "احتمال كل قيمة",
-   "title_en": "The probability of each value",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "دالة الكثافة تعطي احتمال القيمة",
-    "ومجموعها واحد",
-    "فتصف المتغيّر كاملًا"
-   ],
-   "reveal_at": "auto",
-   "duration": 25.256,
-   "narration": "دالة الكثافة الاحتمالية لمتغيّر تعطي احتمال أن يأخذ كل قيمة، وصفرًا خارج مداه. ومجموعها على كل القيم واحد، لأن المتغيّر لا بدّ أن يأخذ قيمة. وبهذه الدالة يوصف المتغيّر وصفًا تامًّا، ولو كان فضاء عيّنته مختلفًا عن غيره."
+  "id": "mathematics-for-cs/19-3-distribution-functions",
+  "book": "mathematics-for-cs",
+  "title": "Distribution Functions (دوال التوزيع)",
+  "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+  "head_right": "Chapter 19 · Random Variables (الفصل التاسع عشر: المتغيّرات العشوائية)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "mcs-19-3-distribution-functions-p02",
-   "kicker": "التراكمي",
-   "kicker_en": "The cumulative",
-   "title": "أقلّ أو يساوي",
-   "title_en": "At most x",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "دالة التوزيع التراكمي احتمال أن يكون المتغيّر لا يزيد على قيمة",
-    "وهي متزايدة",
-    "وتصل إلى واحد"
-   ],
-   "reveal_at": "auto",
-   "duration": 24.887,
-   "narration": "دالة التوزيع التراكمي تعطي احتمال أن يكون المتغيّر أقلّ من قيمة أو يساويها. وهي متزايدة في تلك القيمة، وتنتهي عند واحد، لأن كل القيم تحت حدّ أعلى. وترتبط بالكثافة بالجمع، فالكثافة احتمال قيمة والتراكمي مجموعها حتى حدّ."
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 6.346
   },
-  {
-   "template": "section",
-   "id": "mcs-19-3-distribution-functions-p03",
-   "kicker": "مجموع حجري نرد",
-   "kicker_en": "Two dice",
-   "title": "الانتفاخ في الوسط",
-   "title_en": "The bulge in the middle",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "القيم من اثنين إلى اثني عشر",
-    "والسبعة أرجحها",
-    "ومساحات الأعمدة واحد"
-   ],
-   "reveal_at": "auto",
-   "duration": 23.529,
-   "narration": "مثال: مجموع حجري نرد يأخذ القيم من اثنين إلى اثني عشر. ودالة كثافته لها انتفاخ في الوسط، لأن السبعة أرجح المجاميع، وسِتَّة على ستة وثلاثين. ومجموع مساحات الأعمدة كلها واحد، وهذا هو شرط دالة الكثافة."
+  "scenes": [
+    {
+      "template": "section",
+      "id": "mcs-19-3-distribution-functions-p01",
+      "kicker": "وصف المتغيّر",
+      "kicker_en": "Describing a variable",
+      "title": "احتمال كل قيمة",
+      "title_en": "The probability of each value",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "دالة الكثافة تعطي احتمال القيمة",
+        "ومجموعها واحد",
+        "فتصف المتغيّر كاملًا"
+      ],
+      "reveal_at": "auto",
+      "duration": 25.256,
+      "narration": "دالة الكثافة الاحتمالية لمتغيّر تعطي احتمال أن يأخذ كل قيمة، وصفرًا خارج مداه. ومجموعها على كل القيم واحد، لأن المتغيّر لا بدّ أن يأخذ قيمة. وبهذه الدالة يوصف المتغيّر وصفًا تامًّا، ولو كان فضاء عيّنته مختلفًا عن غيره."
+    },
+    {
+      "template": "section",
+      "id": "mcs-19-3-distribution-functions-p02",
+      "kicker": "التراكمي",
+      "kicker_en": "The cumulative",
+      "title": "أقلّ أو يساوي",
+      "title_en": "At most x",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "دالة التوزيع التراكمي احتمال أن يكون المتغيّر لا يزيد على قيمة",
+        "وهي متزايدة",
+        "وتصل إلى واحد"
+      ],
+      "reveal_at": "auto",
+      "duration": 24.887,
+      "narration": "دالة التوزيع التراكمي تعطي احتمال أن يكون المتغيّر أقلّ من قيمة أو يساويها. وهي متزايدة في تلك القيمة، وتنتهي عند واحد، لأن كل القيم تحت حدّ أعلى. وترتبط بالكثافة بالجمع، فالكثافة احتمال قيمة والتراكمي مجموعها حتى حدّ."
+    },
+    {
+      "template": "section",
+      "id": "mcs-19-3-distribution-functions-p03",
+      "kicker": "مجموع حجري نرد",
+      "kicker_en": "Two dice",
+      "title": "الانتفاخ في الوسط",
+      "title_en": "The bulge in the middle",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "القيم من اثنين إلى اثني عشر",
+        "والسبعة أرجحها",
+        "ومساحات الأعمدة واحد"
+      ],
+      "reveal_at": "auto",
+      "duration": 23.529,
+      "narration": "مثال: مجموع حجري نرد يأخذ القيم من اثنين إلى اثني عشر. ودالة كثافته لها انتفاخ في الوسط، لأن السبعة أرجح المجاميع، وسِتَّة على ستة وثلاثين. ومجموع مساحات الأعمدة كلها واحد، وهذا هو شرط دالة الكثافة."
+    },
+    {
+      "template": "takeaway",
+      "id": "mcs-19-3-distribution-functions-p04",
+      "eyebrow": "خلاصة القسم",
+      "eyebrow_en": "What stays with you",
+      "title": "توزيع يصف",
+      "title_en": "A distribution describes",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "الكثافة احتمال كل قيمة",
+        "والتراكمي احتمال ما دون حدّ",
+        "والمجموع واحد"
+      ],
+      "reveal_at": "auto",
+      "duration": 23.572,
+      "narration": "الخلاصة: دالة الكثافة تعطي احتمال كل قيمة، ودالة التوزيع التراكمي تعطي احتمال ما لا يزيد على قيمة، ومجموع الكثافة واحد. وبالتوزيع يوصف المتغيّر وصفًا تامًّا، فمتغيّران بتوزيع واحد يتصرّفان تصرّفًا واحدًا."
+    },
+    {
+      "template": "closing",
+      "id": "mcs-19-3-distribution-functions-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "التوقّعات الكبيرة",
+      "title_en": "Great Expectations",
+      "title_px": 78,
+      "byline": "القسم ١٩٫٤ · التوقّعات الكبيرة",
+      "url": "/book/mathematics-for-cs/ch19-random-variables/sec-great-expectations/",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 3.0)",
+      "narration": "في الصفحة التالية التوقّعات الكبيرة.",
+      "reveal_at": "auto",
+      "duration": 6.657
+    }
+  ],
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch19-random-variables--sec-distribution-functions.md",
+    "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
   },
-  {
-   "template": "takeaway",
-   "id": "mcs-19-3-distribution-functions-p04",
-   "eyebrow": "خلاصة القسم",
-   "eyebrow_en": "What stays with you",
-   "title": "توزيع يصف",
-   "title_en": "A distribution describes",
-   "title_px": 92,
-   "item_px": 38,
-   "item_pad": 20,
-   "items": [
-    "الكثافة احتمال كل قيمة",
-    "والتراكمي احتمال ما دون حدّ",
-    "والمجموع واحد"
-   ],
-   "reveal_at": "auto",
-   "duration": 23.572,
-   "narration": "الخلاصة: دالة الكثافة تعطي احتمال كل قيمة، ودالة التوزيع التراكمي تعطي احتمال ما لا يزيد على قيمة، ومجموع الكثافة واحد. وبالتوزيع يوصف المتغيّر وصفًا تامًّا، فمتغيّران بتوزيع واحد يتصرّفان تصرّفًا واحدًا."
-  },
-  {
-   "template": "closing",
-   "id": "mcs-19-3-distribution-functions-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "التوقّعات الكبيرة",
-   "title_en": "Great Expectations",
-   "title_px": 78,
-   "byline": "القسم ١٩٫٤ · التوقّعات الكبيرة",
-   "url": "/book/mathematics-for-cs/ch19-random-variables/sec-great-expectations/",
-   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
-   "narration": "في الصفحة التالية التوقّعات الكبيرة.",
-   "reveal_at": "auto",
-   "duration": 6.657
-  }
- ],
- "provenance": {
-  "page": "content/mathematics-for-cs/ch19-random-variables--sec-distribution-functions.md",
-  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

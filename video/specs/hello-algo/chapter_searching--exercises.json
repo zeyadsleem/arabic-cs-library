@@ -1,106 +1,106 @@
 {
- "id": "hello-algo/chapter_searching--exercises",
- "book": "hello-algo",
- "title": "Exercises (تمارين)",
- "head_left": "Hello Algo (مرحباً بالخوارزميات)",
- "head_right": "Searching (البحث)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/hello-algo/chapter_searching--exercises.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "hello-algo-searching--exercises-p01",
-   "kicker": "مراجعة المفاهيم",
-   "kicker_en": "Concept review",
-   "title": "تضييق المجال",
-   "title_en": "Narrowing the interval",
-   "items": [
-    "ابحث عن ستة عشر في سبعة أعداد مرتبة",
-    "وحدّا العدد المكرر في مصفوفة",
-    "وأي طريقة تناسب أي بيانات"
-   ],
-   "narration": "المراجعة تبدأ بالبحث عن قيمة في مصفوفة مرتبة من سبعة أعداد، وتطلب اتباع المجال المغلق وحساب نقطة المنتصف في كل جولة. ثم تسأل عن الحدين الأيسر والأيمن لعدد مكرر، وهل تكفي العودة عند أول مطابقة. وتنتهي بثلاث حالات من البيانات يُختار لكل منها بين البحث الخطّي والثنائي وجدول التجزئة.",
-   "duration": 33.79,
-   "reveal_at": "auto"
+  "id": "hello-algo/chapter_searching--exercises",
+  "book": "hello-algo",
+  "title": "Exercises (تمارين)",
+  "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+  "head_right": "Searching (البحث)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-searching--exercises-p02",
-   "kicker": "الإجابات",
-   "kicker_en": "The answers",
-   "title": "المنتصف والحدّان",
-   "title_en": "The middle and the edges",
-   "items": [
-    "المجال المغلق يتقلّص حتى فهرس واحد",
-    "والعودة عند أول مطابقة لا تعطي الحد",
-    "والمرتب الثابت للثنائي والمفتاح للتجزئة"
-   ],
-   "narration": "المجال المغلق يتقلّص في كل جولة إلى النصف الذي قد يحوي الهدف، حتى يبقى فهرس واحد أو يفرغ المجال. والعودة عند أول مطابقة تعطي موضعًا ما للعدد المكرر لا حده الأيسر ولا الأيمن، فالحاجة إلى مواصلة البحث بعد المطابقة. والبيانات المرتبة الثابتة تناسب البحث الثنائي، والبحث المتكرر بالمفتاح يناسب جدول التجزئة.",
-   "duration": 35.17,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "hello-algo-searching--exercises-p03",
-   "kicker": "التمارين البرمجية",
-   "kicker_en": "Programming exercises",
-   "title": "البحث ونقطة الإدراج",
-   "title_en": "Searching and insertion points",
-   "items": [
-    "ابحث عن هدف في مصفوفة مرتبة تصاعديًا",
-    "وأعد نقطة إدراجه إن غاب",
-    "ببحث ثنائي واحد في الحالتين"
-   ],
-   "narration": "التمرينان يطلبان بحثًا ثنائيًا في مصفوفة مرتبة تصاعديًا: الأول يعيد فهرس الهدف إن وُجد، والثاني يعيد نقطة الإدراج التي يحفظ بها الترتيب إن غاب. والحالتان تتشاركان المجال المغلق نفسه، والفرق بينهما في شرط التوقف وما يُعاد بعده.",
-   "duration": 25.52,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/hello-algo/chapter_searching--exercises.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-searching--exercises-p04",
-   "kicker": "الطريق",
-   "kicker_en": "The way in",
-   "title": "حدّان ومنتصف",
-   "title_en": "Two bounds and a middle",
-   "items": [
-    "المجال غير فارغ ما دام الحد الأيسر لا يتجاوز الأيمن",
-    "ونقطة المنتصف تُحسب من الفرق لا من المجموع",
-    "والجواب قد يكون صفرًا أو طول المصفوفة"
-   ],
-   "narration": "الطريق إلى الحل يبدأ بمجال مغلق طرفاه أول المصفوفة وآخرها، ويستمر ما دام الحد الأيسر لا يتجاوز الأيمن. وتُحسب نقطة المنتصف بجمع الأيسر إلى نصف الفرق بين الحدّين، لا بجمعهما ثم قسمة المجموع، تجنّبًا للتجاوز. وفي نقطة الإدراج قد يكون الجواب صفرًا أو طول المصفوفة، وهما الحالتان اللتان تغيب عنهما المطابقة.",
-   "duration": 35.17,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "hello-algo-searching--exercises-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "الترتيب",
-   "title_en": "Sorting",
-   "title_px": 88,
-   "byline": "الفصل الحادي عشر · الترتيب",
-   "url": "/book/hello-algo/chapter_sorting/index/",
-   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "narration": "في الفصل التالي الترتيب: كيف تُرتَّب البنية نفسها.",
-   "reveal_at": "auto",
-   "duration": 5.52
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hello-algo-searching--exercises-p01",
+      "kicker": "مراجعة المفاهيم",
+      "kicker_en": "Concept review",
+      "title": "تضييق المجال",
+      "title_en": "Narrowing the interval",
+      "items": [
+        "ابحث عن ستة عشر في سبعة أعداد مرتبة",
+        "وحدّا العدد المكرر في مصفوفة",
+        "وأي طريقة تناسب أي بيانات"
+      ],
+      "narration": "المراجعة تبدأ بالبحث عن قيمة في مصفوفة مرتبة من سبعة أعداد، وتطلب اتباع المجال المغلق وحساب نقطة المنتصف في كل جولة. ثم تسأل عن الحدين الأيسر والأيمن لعدد مكرر، وهل تكفي العودة عند أول مطابقة. وتنتهي بثلاث حالات من البيانات يُختار لكل منها بين البحث الخطّي والثنائي وجدول التجزئة.",
+      "duration": 33.79,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-searching--exercises-p02",
+      "kicker": "الإجابات",
+      "kicker_en": "The answers",
+      "title": "المنتصف والحدّان",
+      "title_en": "The middle and the edges",
+      "items": [
+        "المجال المغلق يتقلّص حتى فهرس واحد",
+        "والعودة عند أول مطابقة لا تعطي الحد",
+        "والمرتب الثابت للثنائي والمفتاح للتجزئة"
+      ],
+      "narration": "المجال المغلق يتقلّص في كل جولة إلى النصف الذي قد يحوي الهدف، حتى يبقى فهرس واحد أو يفرغ المجال. والعودة عند أول مطابقة تعطي موضعًا ما للعدد المكرر لا حده الأيسر ولا الأيمن، فالحاجة إلى مواصلة البحث بعد المطابقة. والبيانات المرتبة الثابتة تناسب البحث الثنائي، والبحث المتكرر بالمفتاح يناسب جدول التجزئة.",
+      "duration": 35.17,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-searching--exercises-p03",
+      "kicker": "التمارين البرمجية",
+      "kicker_en": "Programming exercises",
+      "title": "البحث ونقطة الإدراج",
+      "title_en": "Searching and insertion points",
+      "items": [
+        "ابحث عن هدف في مصفوفة مرتبة تصاعديًا",
+        "وأعد نقطة إدراجه إن غاب",
+        "ببحث ثنائي واحد في الحالتين"
+      ],
+      "narration": "التمرينان يطلبان بحثًا ثنائيًا في مصفوفة مرتبة تصاعديًا: الأول يعيد فهرس الهدف إن وُجد، والثاني يعيد نقطة الإدراج التي يحفظ بها الترتيب إن غاب. والحالتان تتشاركان المجال المغلق نفسه، والفرق بينهما في شرط التوقف وما يُعاد بعده.",
+      "duration": 25.52,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-searching--exercises-p04",
+      "kicker": "الطريق",
+      "kicker_en": "The way in",
+      "title": "حدّان ومنتصف",
+      "title_en": "Two bounds and a middle",
+      "items": [
+        "المجال غير فارغ ما دام الحد الأيسر لا يتجاوز الأيمن",
+        "ونقطة المنتصف تُحسب من الفرق لا من المجموع",
+        "والجواب قد يكون صفرًا أو طول المصفوفة"
+      ],
+      "narration": "الطريق إلى الحل يبدأ بمجال مغلق طرفاه أول المصفوفة وآخرها، ويستمر ما دام الحد الأيسر لا يتجاوز الأيمن. وتُحسب نقطة المنتصف بجمع الأيسر إلى نصف الفرق بين الحدّين، لا بجمعهما ثم قسمة المجموع، تجنّبًا للتجاوز. وفي نقطة الإدراج قد يكون الجواب صفرًا أو طول المصفوفة، وهما الحالتان اللتان تغيب عنهما المطابقة.",
+      "duration": 35.17,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "hello-algo-searching--exercises-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الترتيب",
+      "title_en": "Sorting",
+      "title_px": 88,
+      "byline": "الفصل الحادي عشر · الترتيب",
+      "url": "/book/hello-algo/chapter_sorting/index/",
+      "note": "Hello Algo — krahets · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
+      "narration": "في الفصل التالي الترتيب: كيف تُرتَّب البنية نفسها.",
+      "reveal_at": "auto",
+      "duration": 5.52
+    }
+  ]
 }

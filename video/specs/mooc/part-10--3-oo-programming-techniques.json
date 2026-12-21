@@ -1,169 +1,169 @@
 {
- "id": "mooc/part-10--3-oo-programming-techniques",
- "book": "mooc",
- "title": "object-oriented Programming Techniques (تقنيات البرمجة الكائنية)",
- "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
- "head_right": "Part 10 · Class hierarchies (الجزء 10 · تراكيب الأصناف)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 3.6
- },
- "scenes": [
-  {
-   "template": "title",
-   "id": "mooc-part-10-3-p01",
-   "eyebrow": "كائنات تتصرّف كأنواع",
-   "eyebrow_en": "Objects that behave like types",
-   "title": "تقنيات البرمجة الكائنية",
-   "title_en": "Programming Techniques",
-   "title_px": 96,
-   "byline": "الجزء 10 · القسم الثالث · تقنيات البرمجة الكائنية",
-   "lede": "طريقة تُعيد كائنًا جديدًا، ومشغّلات تعمل على كائناتك كأنها أعداد.",
-   "stats": [
+  "id": "mooc/part-10--3-oo-programming-techniques",
+  "book": "mooc",
+  "title": "object-oriented Programming Techniques (تقنيات البرمجة الكائنية)",
+  "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+  "head_right": "Part 10 · Class hierarchies (الجزء 10 · تراكيب الأصناف)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.6
+  },
+  "scenes": [
     {
-     "value": "1",
-     "label": "كائن يعود من طريقة"
+      "template": "title",
+      "id": "mooc-part-10-3-p01",
+      "eyebrow": "كائنات تتصرّف كأنواع",
+      "eyebrow_en": "Objects that behave like types",
+      "title": "تقنيات البرمجة الكائنية",
+      "title_en": "Programming Techniques",
+      "title_px": 96,
+      "byline": "الجزء 10 · القسم الثالث · تقنيات البرمجة الكائنية",
+      "lede": "طريقة تُعيد كائنًا جديدًا، ومشغّلات تعمل على كائناتك كأنها أعداد.",
+      "stats": [
+        {
+          "value": "1",
+          "label": "كائن يعود من طريقة"
+        },
+        {
+          "value": "2",
+          "label": "تمثيلان نصيان"
+        },
+        {
+          "value": "0",
+          "label": "حدّ للمشغّلات المحمّلة"
+        }
+      ],
+      "narration": "الكائن قد يُنتج كائنًا آخر: منتج تُعيد طريقته نسخة بسعر مخفّض. وقد تقارن كائنين بعلامة أكبر، أو تجمعهما بعلامة زائد، فتتصرف كأنها أعداد. وهذه التقنيات تجعل أصنافك تُستعمل كما تُستعمل الأنواع الجاهزة.",
+      "reveal_at": "auto",
+      "duration": 20.38
     },
     {
-     "value": "2",
-     "label": "تمثيلان نصيان"
+      "template": "section",
+      "id": "mooc-part-10-3-p02",
+      "kicker": "الجزء 10 · القسم الثالث",
+      "kicker_en": "Part 10 · Section 3",
+      "title": "كائن يُنتج كائنًا",
+      "title_en": "An object that makes objects",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "الطريقة تنشئ نسخة جديدة",
+        "وتُعيدها إلى العميل",
+        "والأصل لا يتغيّر"
+      ],
+      "narration": "الطريقة التي تُعيد كائنًا من الصنف نفسه تفتح بابًا واسعًا: منتج يُعيد نسخة بسعر مخفّض، فلا تعدّل الأصل ولا تكرّر بناء الكائن في كل موضع. والقاعدة أن يُعاد كائن جديد، فيبقى الأصل كما كان.",
+      "code": "class Product:\n\n    def __init__(self, name: str, price: float):\n        self.__name = name\n        self.__price = price\n\n    def on_sale(self):\n        return Product(self.__name, self.__price * 0.75)",
+      "code_caption": "نسخة أرخص، والأصل كما هو",
+      "reveal_at": "auto",
+      "duration": 21.66
     },
     {
-     "value": "0",
-     "label": "حدّ للمشغّلات المحمّلة"
+      "template": "section",
+      "id": "mooc-part-10-3-p03",
+      "kicker": "الجزء 10 · القسم الثالث",
+      "kicker_en": "Part 10 · Section 3",
+      "title": "تحميل المشغّلات",
+      "title_en": "Operator overloading",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "لكل مشغّل طريقة باسم ثابت",
+        "فتعمل العلامة على كائناتك",
+        "والمنطق داخل الصنف"
+      ],
+      "narration": "لكل مشغّل في بايثون طريقة مدمجة باسم خاص: للمقارنة، وللجمع، وللطرح. فإن نفّذتها في صنفك، عملت العلامة على كائناتك كما تعمل على الأعداد. وبهذا تُخفي التفصيل داخل الصنف ويستعمل العميل العلامة المألوفة.",
+      "code": "orange = Product(\"Orange\", 2.90)\napple = Product(\"Apple\", 3.95)\n\nif orange > apple:\n    print(\"Orange costs more\")\nelse:\n    print(\"Apple costs more\")",
+      "code_caption": "مقارنة بعلامة أكبر",
+      "reveal_at": "auto",
+      "duration": 20.38
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-10-3-p04",
+      "kicker": "الجزء 10 · القسم الثالث",
+      "kicker_en": "Part 10 · Section 3",
+      "title": "تمثيلان نصيان",
+      "title_en": "Two string forms",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "واحد يقرأه الإنسان",
+        "وآخر يقرأه المبرمج",
+        "والطباعة تفضّل الأول"
+      ],
+      "narration": "للصنف تمثيلان نصيان: واحد يصف الكائن لقارئ، وواحد تقني يصلح للتصحيح ويُظهر ما يمكن أن يُعاد بناؤه منه. والطباعة تستعمل الأول، والقشرة التفاعلية تستعمل الثاني. ولكل منهما موضعه، وخلطهما ينتج نصًا لا يفيد أحدًا.",
+      "reveal_at": "auto",
+      "duration": 21.66
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-10-3-p05",
+      "kicker": "الجزء 10 · القسم الثالث",
+      "kicker_en": "Part 10 · Section 3",
+      "title": "التكرار على كائنك",
+      "title_en": "Iterating your own object",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "for تعمل على ما يُعدّ مكرّرًا",
+        "والتنفيذ داخل الصنف",
+        "فيتصرّف كائنك كمتتالية"
+      ],
+      "narration": "يمكن أن يعمل كائنك مع حلقة for كما تعمل القوائم. فتُنفّذ في الصنف ما يجعل بايثون تعرف كيف تُعطي العنصر التالي، فيمرّ العميل على كائنك بلا أن يعرف كيف بُني داخله. وهذه آخر خطوة في جعل صنفك نوعًا كاملًا.",
+      "reveal_at": "auto",
+      "duration": 24.84
+    },
+    {
+      "template": "takeaway",
+      "id": "mooc-part-10-3-p06",
+      "eyebrow": "ما يبقى معك",
+      "eyebrow_en": "What stays with you",
+      "title": "ثلاث تقنيات",
+      "title_en": "Three techniques",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 16,
+      "items": [
+        "طريقة تُعيد كائنًا",
+        "ومشغّلات محمّلة",
+        "وتمثيل نصي يصف"
+      ],
+      "narration": "خلاصة: طريقة تُعيد كائنًا جديدًا، ومشغّلات محمّلة تجعل العلامات المألوفة تعمل على كائناتك، وتمثيل نصي يصف الكائن لقارئه. وبهذه الثلاث يصير صنفك مريحًا في الاستعمال.",
+      "reveal_at": "auto",
+      "duration": 15.92
+    },
+    {
+      "template": "closing",
+      "id": "mooc-part-10-3-p07",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تطوير تطبيق أكبر",
+      "title_en": "Application Development",
+      "title_px": 84,
+      "byline": "الجزء 10 · القسم الرابع · تطوير تطبيق أكبر",
+      "url": "/book/mooc/part-10/4-application-development/",
+      "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
+      "narration": "في الصفحة التالية نبني تطبيقًا كاملًا من عدة أصناف، خطوة خطوة.",
+      "reveal_at": "auto",
+      "duration": 10.0
     }
-   ],
-   "narration": "الكائن قد يُنتج كائنًا آخر: منتج تُعيد طريقته نسخة بسعر مخفّض. وقد تقارن كائنين بعلامة أكبر، أو تجمعهما بعلامة زائد، فتتصرف كأنها أعداد. وهذه التقنيات تجعل أصنافك تُستعمل كما تُستعمل الأنواع الجاهزة.",
-   "reveal_at": "auto",
-   "duration": 20.38
+  ],
+  "provenance": {
+    "page": "content/mooc/part-10--3-oo-programming-techniques.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "mooc-part-10-3-p02",
-   "kicker": "الجزء 10 · القسم الثالث",
-   "kicker_en": "Part 10 · Section 3",
-   "title": "كائن يُنتج كائنًا",
-   "title_en": "An object that makes objects",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "الطريقة تنشئ نسخة جديدة",
-    "وتُعيدها إلى العميل",
-    "والأصل لا يتغيّر"
-   ],
-   "narration": "الطريقة التي تُعيد كائنًا من الصنف نفسه تفتح بابًا واسعًا: منتج يُعيد نسخة بسعر مخفّض، فلا تعدّل الأصل ولا تكرّر بناء الكائن في كل موضع. والقاعدة أن يُعاد كائن جديد، فيبقى الأصل كما كان.",
-   "code": "class Product:\n\n    def __init__(self, name: str, price: float):\n        self.__name = name\n        self.__price = price\n\n    def on_sale(self):\n        return Product(self.__name, self.__price * 0.75)",
-   "code_caption": "نسخة أرخص، والأصل كما هو",
-   "reveal_at": "auto",
-   "duration": 21.66
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-10-3-p03",
-   "kicker": "الجزء 10 · القسم الثالث",
-   "kicker_en": "Part 10 · Section 3",
-   "title": "تحميل المشغّلات",
-   "title_en": "Operator overloading",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "لكل مشغّل طريقة باسم ثابت",
-    "فتعمل العلامة على كائناتك",
-    "والمنطق داخل الصنف"
-   ],
-   "narration": "لكل مشغّل في بايثون طريقة مدمجة باسم خاص: للمقارنة، وللجمع، وللطرح. فإن نفّذتها في صنفك، عملت العلامة على كائناتك كما تعمل على الأعداد. وبهذا تُخفي التفصيل داخل الصنف ويستعمل العميل العلامة المألوفة.",
-   "code": "orange = Product(\"Orange\", 2.90)\napple = Product(\"Apple\", 3.95)\n\nif orange > apple:\n    print(\"Orange costs more\")\nelse:\n    print(\"Apple costs more\")",
-   "code_caption": "مقارنة بعلامة أكبر",
-   "reveal_at": "auto",
-   "duration": 20.38
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-10-3-p04",
-   "kicker": "الجزء 10 · القسم الثالث",
-   "kicker_en": "Part 10 · Section 3",
-   "title": "تمثيلان نصيان",
-   "title_en": "Two string forms",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "واحد يقرأه الإنسان",
-    "وآخر يقرأه المبرمج",
-    "والطباعة تفضّل الأول"
-   ],
-   "narration": "للصنف تمثيلان نصيان: واحد يصف الكائن لقارئ، وواحد تقني يصلح للتصحيح ويُظهر ما يمكن أن يُعاد بناؤه منه. والطباعة تستعمل الأول، والقشرة التفاعلية تستعمل الثاني. ولكل منهما موضعه، وخلطهما ينتج نصًا لا يفيد أحدًا.",
-   "reveal_at": "auto",
-   "duration": 21.66
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-10-3-p05",
-   "kicker": "الجزء 10 · القسم الثالث",
-   "kicker_en": "Part 10 · Section 3",
-   "title": "التكرار على كائنك",
-   "title_en": "Iterating your own object",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "for تعمل على ما يُعدّ مكرّرًا",
-    "والتنفيذ داخل الصنف",
-    "فيتصرّف كائنك كمتتالية"
-   ],
-   "narration": "يمكن أن يعمل كائنك مع حلقة for كما تعمل القوائم. فتُنفّذ في الصنف ما يجعل بايثون تعرف كيف تُعطي العنصر التالي، فيمرّ العميل على كائنك بلا أن يعرف كيف بُني داخله. وهذه آخر خطوة في جعل صنفك نوعًا كاملًا.",
-   "reveal_at": "auto",
-   "duration": 24.84
-  },
-  {
-   "template": "takeaway",
-   "id": "mooc-part-10-3-p06",
-   "eyebrow": "ما يبقى معك",
-   "eyebrow_en": "What stays with you",
-   "title": "ثلاث تقنيات",
-   "title_en": "Three techniques",
-   "title_px": 76,
-   "item_px": 34,
-   "item_pad": 16,
-   "items": [
-    "طريقة تُعيد كائنًا",
-    "ومشغّلات محمّلة",
-    "وتمثيل نصي يصف"
-   ],
-   "narration": "خلاصة: طريقة تُعيد كائنًا جديدًا، ومشغّلات محمّلة تجعل العلامات المألوفة تعمل على كائناتك، وتمثيل نصي يصف الكائن لقارئه. وبهذه الثلاث يصير صنفك مريحًا في الاستعمال.",
-   "reveal_at": "auto",
-   "duration": 15.92
-  },
-  {
-   "template": "closing",
-   "id": "mooc-part-10-3-p07",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "تطوير تطبيق أكبر",
-   "title_en": "Application Development",
-   "title_px": 84,
-   "byline": "الجزء 10 · القسم الرابع · تطوير تطبيق أكبر",
-   "url": "/book/mooc/part-10/4-application-development/",
-   "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "narration": "في الصفحة التالية نبني تطبيقًا كاملًا من عدة أصناف، خطوة خطوة.",
-   "reveal_at": "auto",
-   "duration": 10.0
-  }
- ],
- "provenance": {
-  "page": "content/mooc/part-10--3-oo-programming-techniques.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

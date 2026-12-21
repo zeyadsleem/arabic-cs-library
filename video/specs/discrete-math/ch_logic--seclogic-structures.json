@@ -1,202 +1,202 @@
 {
- "id": "discrete-math/ch_logic--seclogic-structures",
- "book": "discrete-math",
- "title": "Proofs about Discrete Structures (البراهين حول البنى المنفصلة)",
- "head_left": "Discrete Mathematics (الرياضيات المتقطعة)",
- "head_right": "Section 1.5 · Proofs about Discrete Structures (القسم 1.5 · البراهين حول البنى المنفصلة)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 4.112
- },
- "provenance": {
-  "page": "content/discrete-math/ch_logic--seclogic-structures.md",
-  "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "title",
-   "id": "discrete-math-ch_logic--seclogic-structures-p01",
-   "eyebrow": "Discrete Mathematics: An Open Introduction",
-   "eyebrow_en": "",
-   "title": "البراهين حول البنى المنفصلة",
-   "title_en": "Proofs about Discrete Structures",
-   "title_px": 104,
-   "byline": "الفصل الأول · القسم 1.5 · أوسكار ليفن",
-   "lede": "قراءة التعريفات قراءة دقيقة، ثم كتابة براهين حول المجموعات والدوال. ولماذا التجريد يجعل البرهان أنفع.",
-   "stats": [
+  "id": "discrete-math/ch_logic--seclogic-structures",
+  "book": "discrete-math",
+  "title": "Proofs about Discrete Structures (البراهين حول البنى المنفصلة)",
+  "head_left": "Discrete Mathematics (الرياضيات المتقطعة)",
+  "head_right": "Section 1.5 · Proofs about Discrete Structures (القسم 1.5 · البراهين حول البنى المنفصلة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 4.112
+  },
+  "provenance": {
+    "page": "content/discrete-math/ch_logic--seclogic-structures.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
     {
-     "value": "2",
-     "label": "أهداف"
+      "template": "title",
+      "id": "discrete-math-ch_logic--seclogic-structures-p01",
+      "eyebrow": "Discrete Mathematics: An Open Introduction",
+      "eyebrow_en": "",
+      "title": "البراهين حول البنى المنفصلة",
+      "title_en": "Proofs about Discrete Structures",
+      "title_px": 104,
+      "byline": "الفصل الأول · القسم 1.5 · أوسكار ليفن",
+      "lede": "قراءة التعريفات قراءة دقيقة، ثم كتابة براهين حول المجموعات والدوال. ولماذا التجريد يجعل البرهان أنفع.",
+      "stats": [
+        {
+          "value": "2",
+          "label": "أهداف"
+        },
+        {
+          "value": "1.5",
+          "label": "القسم"
+        },
+        {
+          "value": "15",
+          "label": "شخصًا في الحفلة"
+        }
+      ],
+      "reveal_at": "auto",
+      "duration": 23.1,
+      "narration": "القسم الخامس: البراهين حول البنى المنفصلة. فيه مسألة الحفلة بخمسة عشر شخصًا، وقراءة التعريفات قراءة دقيقة، وقيمة التجريد في أن برهانًا واحدًا يخدم مسائل كثيرة. ولكل بنية أنماط برهان تناسبها."
     },
     {
-     "value": "1.5",
-     "label": "القسم"
+      "template": "section",
+      "id": "discrete-math-ch_logic--seclogic-structures-p02",
+      "kicker": "المسألة",
+      "title": "حفلة بخمسة عشر شخصًا",
+      "title_en": "A party of fifteen",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "هل يمكن أن يصافح كل واحد ثلاثة",
+        "بالضبط",
+        "فما الجواب ولماذا"
+      ],
+      "narration": "مسألة الاستكشاف: ثمّة خمسة عشر شخصًا في حفلة، وبعضهم يعرف بعضًا، وثمّة من يقرّر مصافحة الأيدي. هل من الممكن أن يتصافح كل شخص في الحفلة مع ثلاثة أشخاص آخرين بالضبط؟ فالسؤال بسيط الصياغة، والجواب يحتاج برهانًا لا مثالًا.",
+      "reveal_at": "auto",
+      "duration": 29.2,
+      "kicker_en": "The problem"
     },
     {
-     "value": "15",
-     "label": "شخصًا في الحفلة"
+      "template": "section",
+      "id": "discrete-math-ch_logic--seclogic-structures-p03",
+      "kicker": "ما ينقص",
+      "title": "ما لا يكفيه المنطق",
+      "title_en": "What logic alone misses",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الصيغة ترسم هيكل البرهان",
+        "لكن الكائنات نفسها",
+        "تحتاج فهمًا آخر"
+      ],
+      "narration": "رأينا كيف تدلّنا الصيغة المنطقية للجملة على كيفية بناء الهيكل العظمي للبرهان، لكن هذا لا يأخذنا بعيدًا. فلكمال الهيكل لا بدّ من فهم الكائنات والبنى الرياضية التي تتناولها البراهين. وبعض هذا الفهم يأتي من قراءة التعريفات قراءةً متأنّية.",
+      "reveal_at": "auto",
+      "duration": 29.2,
+      "kicker_en": "What is missing"
+    },
+    {
+      "template": "section",
+      "id": "discrete-math-ch_logic--seclogic-structures-p04",
+      "kicker": "الدورتان",
+      "title": "دراسة متبادلة",
+      "title_en": "Two directions",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "ندرس البنى لنبرهن عنها",
+        "ونبرهن عنها لنفهمها",
+        "فالأساس يُبنى بعضه على بعض"
+      ],
+      "narration": "التعمّق في براهين دقيقة حول البنى المنفصلة وسيلة لتعلّم المزيد عن البنى نفسها: ساحة للعب واستكشاف تبني البديهية تجاهها. فندرس البنى كي تساعدنا على كتابة براهين عنها، ونكتب براهين عنها كي تساعدنا على فهم البنى. وهكذا يُبنى الأساس بعضه على بعض.",
+      "reveal_at": "auto",
+      "duration": 31.5,
+      "kicker_en": "Two rounds"
+    },
+    {
+      "template": "section",
+      "id": "discrete-math-ch_logic--seclogic-structures-p05",
+      "kicker": "التجريد",
+      "title": "قيمة التجريد",
+      "title_en": "The value of abstraction",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "كنّا نبرهن وقائع بعينها",
+        "ثم نلاحظ تشابهًا بين البراهين",
+        "فنبرهن العام ونطبّقه كثيرًا"
+      ],
+      "narration": "سبب آخر لتحويل البؤرة إلى البراهين حول البنى هو أنها توضح خاصية مهمة: التجريد. كنّا نبرهن وقائع بعينها في مسائل بعينها، ثم نلاحظ أوجه تشابه بين براهين بعض الجمل. وقد يكون ذلك راجعًا إلى بنى كامنة في الخفاء، فإذا برهنّا العام أمكننا تطبيق المبرهنات على مسائل كثيرة.",
+      "reveal_at": "auto",
+      "duration": 32.0,
+      "kicker_en": "Abstraction"
+    },
+    {
+      "template": "section",
+      "id": "discrete-math-ch_logic--seclogic-structures-p06",
+      "kicker": "التعريفات",
+      "title": "قراءة التعريف",
+      "title_en": "Reading a definition",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "كل كلمة في التعريف شرط",
+        "والتطبيق الخاطئ يبدأ من هنا",
+        "فالتعريف يُقرأ ببطء"
+      ],
+      "narration": "الهدف الأول للقسم أن تقرأ تعريفات البنى المنفصلة وتفهمها بحيث تتمكّن من تطبيقها تطبيقًا صحيحًا. فكل كلمة في التعريف شرط، وقراءته السريعة هي أول موضع للخطأ. وهذا ما يفسّر لماذا يُطلب منك في نشاط تمهيدي أن تختبر خصائص المجموعات والدوال قبل أن تبرهن.",
+      "reveal_at": "auto",
+      "duration": 32.0,
+      "kicker_en": "Definitions"
+    },
+    {
+      "template": "section",
+      "id": "discrete-math-ch_logic--seclogic-structures-p07",
+      "kicker": "الأنماط",
+      "title": "لكل بنية نمط",
+      "title_en": "Patterns per structure",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "بعض البنى تناسب براهين معيّنة",
+        "وبعض التقنيات تخصّ بنًى بعينها",
+        "وستراها في الفصول القادمة"
+      ],
+      "narration": "بعض البنى المنفصلة تناسب أنماطًا خاصة من البراهين، وبعض تقنيات البرهان المعيارية تنطبق على بنًى بعينها. وسنرى بعضًا من ذلك هنا، لكن القسم يستثمر الفرصة في معظمه لتذكّر تعريفات البنى الأساسية وخصائصها. فالفائدة مزدوجة: تعريف وتقنية.",
+      "reveal_at": "auto",
+      "duration": 27.7,
+      "kicker_en": "Patterns"
+    },
+    {
+      "template": "takeaway",
+      "id": "discrete-math-ch_logic--seclogic-structures-p08",
+      "eyebrow": "خلاصة القسم",
+      "eyebrow_en": "What stays with you",
+      "title": "تعريف ثم برهان",
+      "title_en": "Definition, then proof",
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "القراءة الدقيقة شرط",
+        "والتجريد يوسّع التطبيق",
+        "ولكل بنية نمط"
+      ],
+      "narration": "الخلاصة: البراهين حول البنى تحتاج قراءة دقيقة للتعريفات، والتجريد هو ما يجعل البرهان الواحد ينفع في مسائل كثيرة. ولكل بنية أنماط برهان تناسبها. فالفصل يعلّم التعريف والتقنية معًا.",
+      "reveal_at": "auto",
+      "duration": 21.5
+    },
+    {
+      "template": "closing",
+      "id": "discrete-math-ch_logic--seclogic-structures-p09",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "خلاصة الفصل",
+      "title_en": "Chapter Summary",
+      "title_px": 92,
+      "byline": "القسم التالي · خلاصة الفصل",
+      "url": "/book/discrete-math/ch_logic/seclogic-conc/",
+      "note": "الرياضيات المتقطعة: مقدمة مفتوحة — Oscar Levin · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
+      "narration": "في القسم التالي خلاصة الفصل.",
+      "reveal_at": "auto",
+      "duration": 18
     }
-   ],
-   "reveal_at": "auto",
-   "duration": 23.1,
-   "narration": "القسم الخامس: البراهين حول البنى المنفصلة. فيه مسألة الحفلة بخمسة عشر شخصًا، وقراءة التعريفات قراءة دقيقة، وقيمة التجريد في أن برهانًا واحدًا يخدم مسائل كثيرة. ولكل بنية أنماط برهان تناسبها."
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_logic--seclogic-structures-p02",
-   "kicker": "المسألة",
-   "title": "حفلة بخمسة عشر شخصًا",
-   "title_en": "A party of fifteen",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "هل يمكن أن يصافح كل واحد ثلاثة",
-    "بالضبط",
-    "فما الجواب ولماذا"
-   ],
-   "narration": "مسألة الاستكشاف: ثمّة خمسة عشر شخصًا في حفلة، وبعضهم يعرف بعضًا، وثمّة من يقرّر مصافحة الأيدي. هل من الممكن أن يتصافح كل شخص في الحفلة مع ثلاثة أشخاص آخرين بالضبط؟ فالسؤال بسيط الصياغة، والجواب يحتاج برهانًا لا مثالًا.",
-   "reveal_at": "auto",
-   "duration": 29.2,
-   "kicker_en": "The problem"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_logic--seclogic-structures-p03",
-   "kicker": "ما ينقص",
-   "title": "ما لا يكفيه المنطق",
-   "title_en": "What logic alone misses",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "الصيغة ترسم هيكل البرهان",
-    "لكن الكائنات نفسها",
-    "تحتاج فهمًا آخر"
-   ],
-   "narration": "رأينا كيف تدلّنا الصيغة المنطقية للجملة على كيفية بناء الهيكل العظمي للبرهان، لكن هذا لا يأخذنا بعيدًا. فلكمال الهيكل لا بدّ من فهم الكائنات والبنى الرياضية التي تتناولها البراهين. وبعض هذا الفهم يأتي من قراءة التعريفات قراءةً متأنّية.",
-   "reveal_at": "auto",
-   "duration": 29.2,
-   "kicker_en": "What is missing"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_logic--seclogic-structures-p04",
-   "kicker": "الدورتان",
-   "title": "دراسة متبادلة",
-   "title_en": "Two directions",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "ندرس البنى لنبرهن عنها",
-    "ونبرهن عنها لنفهمها",
-    "فالأساس يُبنى بعضه على بعض"
-   ],
-   "narration": "التعمّق في براهين دقيقة حول البنى المنفصلة وسيلة لتعلّم المزيد عن البنى نفسها: ساحة للعب واستكشاف تبني البديهية تجاهها. فندرس البنى كي تساعدنا على كتابة براهين عنها، ونكتب براهين عنها كي تساعدنا على فهم البنى. وهكذا يُبنى الأساس بعضه على بعض.",
-   "reveal_at": "auto",
-   "duration": 31.5,
-   "kicker_en": "Two rounds"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_logic--seclogic-structures-p05",
-   "kicker": "التجريد",
-   "title": "قيمة التجريد",
-   "title_en": "The value of abstraction",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "كنّا نبرهن وقائع بعينها",
-    "ثم نلاحظ تشابهًا بين البراهين",
-    "فنبرهن العام ونطبّقه كثيرًا"
-   ],
-   "narration": "سبب آخر لتحويل البؤرة إلى البراهين حول البنى هو أنها توضح خاصية مهمة: التجريد. كنّا نبرهن وقائع بعينها في مسائل بعينها، ثم نلاحظ أوجه تشابه بين براهين بعض الجمل. وقد يكون ذلك راجعًا إلى بنى كامنة في الخفاء، فإذا برهنّا العام أمكننا تطبيق المبرهنات على مسائل كثيرة.",
-   "reveal_at": "auto",
-   "duration": 32.0,
-   "kicker_en": "Abstraction"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_logic--seclogic-structures-p06",
-   "kicker": "التعريفات",
-   "title": "قراءة التعريف",
-   "title_en": "Reading a definition",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "كل كلمة في التعريف شرط",
-    "والتطبيق الخاطئ يبدأ من هنا",
-    "فالتعريف يُقرأ ببطء"
-   ],
-   "narration": "الهدف الأول للقسم أن تقرأ تعريفات البنى المنفصلة وتفهمها بحيث تتمكّن من تطبيقها تطبيقًا صحيحًا. فكل كلمة في التعريف شرط، وقراءته السريعة هي أول موضع للخطأ. وهذا ما يفسّر لماذا يُطلب منك في نشاط تمهيدي أن تختبر خصائص المجموعات والدوال قبل أن تبرهن.",
-   "reveal_at": "auto",
-   "duration": 32.0,
-   "kicker_en": "Definitions"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_logic--seclogic-structures-p07",
-   "kicker": "الأنماط",
-   "title": "لكل بنية نمط",
-   "title_en": "Patterns per structure",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "بعض البنى تناسب براهين معيّنة",
-    "وبعض التقنيات تخصّ بنًى بعينها",
-    "وستراها في الفصول القادمة"
-   ],
-   "narration": "بعض البنى المنفصلة تناسب أنماطًا خاصة من البراهين، وبعض تقنيات البرهان المعيارية تنطبق على بنًى بعينها. وسنرى بعضًا من ذلك هنا، لكن القسم يستثمر الفرصة في معظمه لتذكّر تعريفات البنى الأساسية وخصائصها. فالفائدة مزدوجة: تعريف وتقنية.",
-   "reveal_at": "auto",
-   "duration": 27.7,
-   "kicker_en": "Patterns"
-  },
-  {
-   "template": "takeaway",
-   "id": "discrete-math-ch_logic--seclogic-structures-p08",
-   "eyebrow": "خلاصة القسم",
-   "eyebrow_en": "What stays with you",
-   "title": "تعريف ثم برهان",
-   "title_en": "Definition, then proof",
-   "item_px": 38,
-   "item_pad": 20,
-   "items": [
-    "القراءة الدقيقة شرط",
-    "والتجريد يوسّع التطبيق",
-    "ولكل بنية نمط"
-   ],
-   "narration": "الخلاصة: البراهين حول البنى تحتاج قراءة دقيقة للتعريفات، والتجريد هو ما يجعل البرهان الواحد ينفع في مسائل كثيرة. ولكل بنية أنماط برهان تناسبها. فالفصل يعلّم التعريف والتقنية معًا.",
-   "reveal_at": "auto",
-   "duration": 21.5
-  },
-  {
-   "template": "closing",
-   "id": "discrete-math-ch_logic--seclogic-structures-p09",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "خلاصة الفصل",
-   "title_en": "Chapter Summary",
-   "title_px": 92,
-   "byline": "القسم التالي · خلاصة الفصل",
-   "url": "/book/discrete-math/ch_logic/seclogic-conc/",
-   "note": "الرياضيات المتقطعة: مقدمة مفتوحة — Oscar Levin (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "narration": "في القسم التالي خلاصة الفصل.",
-   "reveal_at": "auto",
-   "duration": 18
-  }
- ]
+  ]
 }

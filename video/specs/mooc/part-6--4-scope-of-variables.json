@@ -1,169 +1,169 @@
 {
- "id": "mooc/part-6--4-scope-of-variables",
- "book": "mooc",
- "title": "Scope of Variables (المتغيّرات المحلية والعالمية)",
- "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
- "head_right": "Part 6 · Files and errors (الجزء 6 · الملفات والأخطاء)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 3.6
- },
- "scenes": [
-  {
-   "template": "title",
-   "id": "mooc-part-6-4-p01",
-   "eyebrow": "أين يعيش الاسم",
-   "eyebrow_en": "Where a name lives",
-   "title": "المتغيّرات المحلية والعالمية",
-   "title_en": "Scope of Variables",
-   "title_px": 96,
-   "byline": "الجزء 6 · القسم الرابع · المتغيّرات المحلية والعالمية",
-   "lede": "متغيّر داخل الدالة لا يُرى خارجها، ومتغيّر في البرنامج الرئيسي تراه الدوال.",
-   "stats": [
+  "id": "mooc/part-6--4-scope-of-variables",
+  "book": "mooc",
+  "title": "Scope of Variables (المتغيّرات المحلية والعالمية)",
+  "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+  "head_right": "Part 6 · Files and errors (الجزء 6 · الملفات والأخطاء)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.6
+  },
+  "scenes": [
     {
-     "value": "2",
-     "label": "نطاقان: محلي وعام"
+      "template": "title",
+      "id": "mooc-part-6-4-p01",
+      "eyebrow": "أين يعيش الاسم",
+      "eyebrow_en": "Where a name lives",
+      "title": "المتغيّرات المحلية والعالمية",
+      "title_en": "Scope of Variables",
+      "title_px": 96,
+      "byline": "الجزء 6 · القسم الرابع · المتغيّرات المحلية والعالمية",
+      "lede": "متغيّر داخل الدالة لا يُرى خارجها، ومتغيّر في البرنامج الرئيسي تراه الدوال.",
+      "stats": [
+        {
+          "value": "2",
+          "label": "نطاقان: محلي وعام"
+        },
+        {
+          "value": "1",
+          "label": "دالة رئيسية تحفظ البيانات"
+        },
+        {
+          "value": "0",
+          "label": "حاجة إلى المتغيّر العام"
+        }
+      ],
+      "narration": "لكل اسم في البرنامج نطاق: أجزاء البرنامج التي يكون فيها متاحًا. المتغيّر المعرّف داخل دالة محلي لا يُرى خارجها، والمعرّف في البرنامج الرئيسي عام تراه الدوال. ومعرفة ذلك تمنع أخطاء يبحث عنها المبتدئ طويلًا.",
+      "reveal_at": "auto",
+      "duration": 21.66
     },
     {
-     "value": "1",
-     "label": "دالة رئيسية تحفظ البيانات"
+      "template": "section",
+      "id": "mooc-part-6-4-p02",
+      "kicker": "الجزء 6 · القسم الرابع",
+      "kicker_en": "Part 6 · Section 4",
+      "title": "المتغيّر المحلي",
+      "title_en": "The local variable",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "يُعرَّف داخل الدالة",
+        "ولا وجود له خارجها",
+        "وطبعه خارجها يرفع خطأ"
+      ],
+      "narration": "كل متغيّر يُعرَّف داخل دالة، بما فيه معاملاتها، محلي: يعيش أثناء تنفيذ الدالة وينتهي معها. وإذا حاولت استخدامه بعد انتهاء الدالة، رفعت بايثون خطأ في الاسم لأنه غير معرّف في ذلك الموضع.",
+      "code": "def testing():\n    x = 5\n    print(x)\n\ntesting()\nprint(x)",
+      "code_caption": "يعمل داخل الدالة، ويفشل خارجها",
+      "reveal_at": "auto",
+      "duration": 20.38
     },
     {
-     "value": "0",
-     "label": "حاجة إلى المتغيّر العام"
+      "template": "section",
+      "id": "mooc-part-6-4-p03",
+      "kicker": "الجزء 6 · القسم الرابع",
+      "kicker_en": "Part 6 · Section 4",
+      "title": "المتغيّر العام",
+      "title_en": "The global variable",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "يُعرَّف في البرنامج الرئيسي",
+        "وتقرأه الدوال من الخارج",
+        "وإسناده داخلها يحتاج إعلانًا"
+      ],
+      "narration": "المتغيّر المعرّف في البرنامج الرئيسي، خارج كل دالة، عام: تستطيع أي دالة أن تقرأ قيمته. لكن إن أردت أن تُسند إليه من داخل دالة، احتجت أن تعلنه بـ global، وإلا أنشأت متغيّرًا محليًا جديدًا بالاسم نفسه وحجبت العام.",
+      "code": "x = 3\n\ndef testing():\n    x = 5\n    print(x)\n\ntesting()\nprint(x)",
+      "code_caption": "محلي في الدالة، وعام خارجها",
+      "reveal_at": "auto",
+      "duration": 24.2
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-6-4-p04",
+      "kicker": "الجزء 6 · القسم الرابع",
+      "kicker_en": "Part 6 · Section 4",
+      "title": "متى تستخدمه",
+      "title_en": "When to use it",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "العام ليس بديلًا عن الوسائط",
+        "ولا عن قيمة الإرجاع",
+        "إلا لعدّاد يخصّ البرنامج كله"
+      ],
+      "narration": "المتغيّر العام ليس وسيلة لتجاوز معاملات الدالة وقيم الإرجاع، ولا ينبغي أن يُستخدم لذلك. الحالة الوحيدة المعقولة أن يكون حالة تخصّ البرنامج كله، كعدّاد يزيد مع كل نداء، فيكون إعلانه صريحًا ومقصودًا.",
+      "reveal_at": "auto",
+      "duration": 20.38
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-6-4-p05",
+      "kicker": "الجزء 6 · القسم الرابع",
+      "kicker_en": "Part 6 · Section 4",
+      "title": "الدالة الرئيسية",
+      "title_en": "The main function",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "تحفظ البيانات في متغيّراتها",
+        "وتمرّر منها إلى الدوال",
+        "فتصير البيانات واضحة المسار"
+      ],
+      "narration": "حين يتكوّن البرنامج من دوال كثيرة، تحفظ الدالة الرئيسية البيانات في متغيّراتها، وتمرّر ما تحتاجه كل دالة وسيطًا. فتكون مسارات البيانات واضحة: من أين جاءت، وأين عولجت، وأين طُبعت. وهذا هو البناء الذي يبقى مفهومًا وأنت تكبر بالبرنامج.",
+      "reveal_at": "auto",
+      "duration": 24.2
+    },
+    {
+      "template": "takeaway",
+      "id": "mooc-part-6-4-p06",
+      "eyebrow": "ما يبقى معك",
+      "eyebrow_en": "What stays with you",
+      "title": "ثلاث قواعد للنطاق",
+      "title_en": "Three rules for scope",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 16,
+      "items": [
+        "المحلي يعيش في دالته",
+        "والعام تقرأه الدوال",
+        "والبيانات تُمرَّر وسائط"
+      ],
+      "narration": "خلاصة: المتغيّر المحلي يعيش في دالته ولا يُرى خارجها، والعام تقرأه الدوال، والبيانات تُمرَّر وسائط بين الدوال بدل أن تُترك في متغيّر عام. وبهذه الثلاث يبقى أثر كل قيمة معروفًا.",
+      "reveal_at": "auto",
+      "duration": 19.11
+    },
+    {
+      "template": "closing",
+      "id": "mooc-part-6-4-p07",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الوحدات",
+      "title_en": "Modules",
+      "title_px": 84,
+      "byline": "الفيديو السابع · الوحدات",
+      "url": "/book/mooc/part-7/1-modules/",
+      "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
+      "narration": "في الجزء السابع نستعير شيفرة جاهزة: الوحدات من المكتبة القياسية، ثم وحداتك.",
+      "reveal_at": "auto",
+      "duration": 10.0
     }
-   ],
-   "narration": "لكل اسم في البرنامج نطاق: أجزاء البرنامج التي يكون فيها متاحًا. المتغيّر المعرّف داخل دالة محلي لا يُرى خارجها، والمعرّف في البرنامج الرئيسي عام تراه الدوال. ومعرفة ذلك تمنع أخطاء يبحث عنها المبتدئ طويلًا.",
-   "reveal_at": "auto",
-   "duration": 21.66
+  ],
+  "provenance": {
+    "page": "content/mooc/part-6--4-scope-of-variables.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "mooc-part-6-4-p02",
-   "kicker": "الجزء 6 · القسم الرابع",
-   "kicker_en": "Part 6 · Section 4",
-   "title": "المتغيّر المحلي",
-   "title_en": "The local variable",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "يُعرَّف داخل الدالة",
-    "ولا وجود له خارجها",
-    "وطبعه خارجها يرفع خطأ"
-   ],
-   "narration": "كل متغيّر يُعرَّف داخل دالة، بما فيه معاملاتها، محلي: يعيش أثناء تنفيذ الدالة وينتهي معها. وإذا حاولت استخدامه بعد انتهاء الدالة، رفعت بايثون خطأ في الاسم لأنه غير معرّف في ذلك الموضع.",
-   "code": "def testing():\n    x = 5\n    print(x)\n\ntesting()\nprint(x)",
-   "code_caption": "يعمل داخل الدالة، ويفشل خارجها",
-   "reveal_at": "auto",
-   "duration": 20.38
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-6-4-p03",
-   "kicker": "الجزء 6 · القسم الرابع",
-   "kicker_en": "Part 6 · Section 4",
-   "title": "المتغيّر العام",
-   "title_en": "The global variable",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "يُعرَّف في البرنامج الرئيسي",
-    "وتقرأه الدوال من الخارج",
-    "وإسناده داخلها يحتاج إعلانًا"
-   ],
-   "narration": "المتغيّر المعرّف في البرنامج الرئيسي، خارج كل دالة، عام: تستطيع أي دالة أن تقرأ قيمته. لكن إن أردت أن تُسند إليه من داخل دالة، احتجت أن تعلنه بـ global، وإلا أنشأت متغيّرًا محليًا جديدًا بالاسم نفسه وحجبت العام.",
-   "code": "x = 3\n\ndef testing():\n    x = 5\n    print(x)\n\ntesting()\nprint(x)",
-   "code_caption": "محلي في الدالة، وعام خارجها",
-   "reveal_at": "auto",
-   "duration": 24.2
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-6-4-p04",
-   "kicker": "الجزء 6 · القسم الرابع",
-   "kicker_en": "Part 6 · Section 4",
-   "title": "متى تستخدمه",
-   "title_en": "When to use it",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "العام ليس بديلًا عن الوسائط",
-    "ولا عن قيمة الإرجاع",
-    "إلا لعدّاد يخصّ البرنامج كله"
-   ],
-   "narration": "المتغيّر العام ليس وسيلة لتجاوز معاملات الدالة وقيم الإرجاع، ولا ينبغي أن يُستخدم لذلك. الحالة الوحيدة المعقولة أن يكون حالة تخصّ البرنامج كله، كعدّاد يزيد مع كل نداء، فيكون إعلانه صريحًا ومقصودًا.",
-   "reveal_at": "auto",
-   "duration": 20.38
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-6-4-p05",
-   "kicker": "الجزء 6 · القسم الرابع",
-   "kicker_en": "Part 6 · Section 4",
-   "title": "الدالة الرئيسية",
-   "title_en": "The main function",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "تحفظ البيانات في متغيّراتها",
-    "وتمرّر منها إلى الدوال",
-    "فتصير البيانات واضحة المسار"
-   ],
-   "narration": "حين يتكوّن البرنامج من دوال كثيرة، تحفظ الدالة الرئيسية البيانات في متغيّراتها، وتمرّر ما تحتاجه كل دالة وسيطًا. فتكون مسارات البيانات واضحة: من أين جاءت، وأين عولجت، وأين طُبعت. وهذا هو البناء الذي يبقى مفهومًا وأنت تكبر بالبرنامج.",
-   "reveal_at": "auto",
-   "duration": 24.2
-  },
-  {
-   "template": "takeaway",
-   "id": "mooc-part-6-4-p06",
-   "eyebrow": "ما يبقى معك",
-   "eyebrow_en": "What stays with you",
-   "title": "ثلاث قواعد للنطاق",
-   "title_en": "Three rules for scope",
-   "title_px": 76,
-   "item_px": 34,
-   "item_pad": 16,
-   "items": [
-    "المحلي يعيش في دالته",
-    "والعام تقرأه الدوال",
-    "والبيانات تُمرَّر وسائط"
-   ],
-   "narration": "خلاصة: المتغيّر المحلي يعيش في دالته ولا يُرى خارجها، والعام تقرأه الدوال، والبيانات تُمرَّر وسائط بين الدوال بدل أن تُترك في متغيّر عام. وبهذه الثلاث يبقى أثر كل قيمة معروفًا.",
-   "reveal_at": "auto",
-   "duration": 19.11
-  },
-  {
-   "template": "closing",
-   "id": "mooc-part-6-4-p07",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "الوحدات",
-   "title_en": "Modules",
-   "title_px": 84,
-   "byline": "الفيديو السابع · الوحدات",
-   "url": "/book/mooc/part-7/1-modules/",
-   "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "narration": "في الجزء السابع نستعير شيفرة جاهزة: الوحدات من المكتبة القياسية، ثم وحداتك.",
-   "reveal_at": "auto",
-   "duration": 10.0
-  }
- ],
- "provenance": {
-  "page": "content/mooc/part-6--4-scope-of-variables.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

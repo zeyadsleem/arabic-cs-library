@@ -1,118 +1,118 @@
 {
- "id": "mathematics-for-cs/15-8-the-pigeonhole-principle",
- "book": "mathematics-for-cs",
- "title": "The Pigeonhole Principle (مبدأ برج الحمام)",
- "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
- "head_right": "Chapter 15 · Cardinality Rules (الفصل الخامس عشر: قواعد العددية)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 4.174
- },
- "scenes": [
-  {
-   "template": "section",
-   "id": "mcs-15-8-the-pigeonhole-principle-p01",
-   "kicker": "الجوارب",
-   "kicker_en": "The socks",
-   "title": "كم جوربًا تكفي",
-   "title_en": "How many socks suffice",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "ثلاثة ألوان في الدرج",
-    "وسحب ثلاثة لا يكفي",
-    "والرابع يضمن زوجًا"
-   ],
-   "reveal_at": "auto",
-   "duration": 23.816,
-   "narration": "درج مظلم فيه جوارب حمراء وخضراء وزرقاء، فكم جوربًا تسحب لتتأكّد من زوج متطابق؟ ثلاثة لا تكفي، فقد تحصل على واحد من كل لون. والرابع يكفي، لأن الحمام أربعة والحفر ثلاث، فلا بدّ أن يقع اثنان في حفرة واحدة."
+  "id": "mathematics-for-cs/15-8-the-pigeonhole-principle",
+  "book": "mathematics-for-cs",
+  "title": "The Pigeonhole Principle (مبدأ برج الحمام)",
+  "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+  "head_right": "Chapter 15 · Cardinality Rules (الفصل الخامس عشر: قواعد العددية)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "mcs-15-8-the-pigeonhole-principle-p02",
-   "kicker": "الصياغة",
-   "kicker_en": "The statement",
-   "title": "أكثر من عدد الحفر",
-   "title_en": "More pigeons than holes",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "مجموعة أكبر من صورها",
-    "فدالة كلية تربط عنصرين بالصورة نفسها",
-    "وهي نقيض التباين"
-   ],
-   "reveal_at": "auto",
-   "duration": 27.314,
-   "narration": "الصياغة الدقيقة: إذا كان حجم المجموعة أكبر من حجم المجموعة المقابلة، فكل دالة كلية بينهما تربط عنصرين مختلفين بالعنصر نفسه. وهي نقيض حالة الدالة المتباينة في قواعد التطبيق. والحمام عناصر، والحفر صور، والدالة تحدّد حفرة كل حمامة."
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 4.174
   },
-  {
-   "template": "section",
-   "id": "mcs-15-8-the-pigeonhole-principle-p03",
-   "kicker": "الشعرات",
-   "kicker_en": "The hairs",
-   "title": "عدد محدود ورؤوس كثيرة",
-   "title_en": "Few counts, many heads",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "نصف مليون غير أصلع في بوسطن",
-    "والشعرات مئتا ألف على الأكثر",
-    "فثلاثة لهم العدد نفسه"
-   ],
-   "reveal_at": "auto",
-   "duration": 24.678,
-   "narration": "إذا كان في مدينة نصف مليون شخص غير أصلع، وعدد الشعرات على الرأس لا يتجاوز مئتي ألف، فبحسب المبدأ المعمَّم ثلاثة منهم على الأقل لهم العدد نفسه من الشعرات. لا نعرف من هم، لكن وجودهم مضمون. وهذا نمط حجج المبدأ: وجود بلا تعيين."
+  "scenes": [
+    {
+      "template": "section",
+      "id": "mcs-15-8-the-pigeonhole-principle-p01",
+      "kicker": "الجوارب",
+      "kicker_en": "The socks",
+      "title": "كم جوربًا تكفي",
+      "title_en": "How many socks suffice",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "ثلاثة ألوان في الدرج",
+        "وسحب ثلاثة لا يكفي",
+        "والرابع يضمن زوجًا"
+      ],
+      "reveal_at": "auto",
+      "duration": 23.816,
+      "narration": "درج مظلم فيه جوارب حمراء وخضراء وزرقاء، فكم جوربًا تسحب لتتأكّد من زوج متطابق؟ ثلاثة لا تكفي، فقد تحصل على واحد من كل لون. والرابع يكفي، لأن الحمام أربعة والحفر ثلاث، فلا بدّ أن يقع اثنان في حفرة واحدة."
+    },
+    {
+      "template": "section",
+      "id": "mcs-15-8-the-pigeonhole-principle-p02",
+      "kicker": "الصياغة",
+      "kicker_en": "The statement",
+      "title": "أكثر من عدد الحفر",
+      "title_en": "More pigeons than holes",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "مجموعة أكبر من صورها",
+        "فدالة كلية تربط عنصرين بالصورة نفسها",
+        "وهي نقيض التباين"
+      ],
+      "reveal_at": "auto",
+      "duration": 27.314,
+      "narration": "الصياغة الدقيقة: إذا كان حجم المجموعة أكبر من حجم المجموعة المقابلة، فكل دالة كلية بينهما تربط عنصرين مختلفين بالعنصر نفسه. وهي نقيض حالة الدالة المتباينة في قواعد التطبيق. والحمام عناصر، والحفر صور، والدالة تحدّد حفرة كل حمامة."
+    },
+    {
+      "template": "section",
+      "id": "mcs-15-8-the-pigeonhole-principle-p03",
+      "kicker": "الشعرات",
+      "kicker_en": "The hairs",
+      "title": "عدد محدود ورؤوس كثيرة",
+      "title_en": "Few counts, many heads",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "نصف مليون غير أصلع في بوسطن",
+        "والشعرات مئتا ألف على الأكثر",
+        "فثلاثة لهم العدد نفسه"
+      ],
+      "reveal_at": "auto",
+      "duration": 24.678,
+      "narration": "إذا كان في مدينة نصف مليون شخص غير أصلع، وعدد الشعرات على الرأس لا يتجاوز مئتي ألف، فبحسب المبدأ المعمَّم ثلاثة منهم على الأقل لهم العدد نفسه من الشعرات. لا نعرف من هم، لكن وجودهم مضمون. وهذا نمط حجج المبدأ: وجود بلا تعيين."
+    },
+    {
+      "template": "takeaway",
+      "id": "mcs-15-8-the-pigeonhole-principle-p04",
+      "eyebrow": "خلاصة القسم",
+      "eyebrow_en": "What stays with you",
+      "title": "وجود بلا تعيين",
+      "title_en": "Existence without a name",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "حدّد الحمام والحفر والدالة",
+        "والعدد الأكبر يفرض التكرار",
+        "فتثبت الوجود بلا تعيين"
+      ],
+      "reveal_at": "auto",
+      "duration": 22.937,
+      "narration": "الخلاصة: مبدأ برج الحمام يثبت وجود تكرار حين يكون عدد العناصر أكبر من عدد الصور. وطريقته أن تحدّد المجموعة والحفر والدالة تحديدًا واضحًا. وهو يعطي وجودًا بلا تعيين، كما في الشعرات والمجموعات ذات المجموع نفسه."
+    },
+    {
+      "template": "closing",
+      "id": "mcs-15-8-the-pigeonhole-principle-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مبدأ الشمول والاستبعاد",
+      "title_en": "Inclusion-Exclusion",
+      "title_px": 78,
+      "byline": "القسم ١٥٫٩ · مبدأ الشمول والاستبعاد",
+      "url": "/book/mathematics-for-cs/ch15-cardinality-rules/sec-inclusion-exclusion/",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 3.0)",
+      "narration": "في الصفحة التالية مبدأ الشمول والاستبعاد.",
+      "reveal_at": "auto",
+      "duration": 7.052
+    }
+  ],
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch15-cardinality-rules--sec-the-pigeonhole-principle.md",
+    "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
   },
-  {
-   "template": "takeaway",
-   "id": "mcs-15-8-the-pigeonhole-principle-p04",
-   "eyebrow": "خلاصة القسم",
-   "eyebrow_en": "What stays with you",
-   "title": "وجود بلا تعيين",
-   "title_en": "Existence without a name",
-   "title_px": 92,
-   "item_px": 38,
-   "item_pad": 20,
-   "items": [
-    "حدّد الحمام والحفر والدالة",
-    "والعدد الأكبر يفرض التكرار",
-    "فتثبت الوجود بلا تعيين"
-   ],
-   "reveal_at": "auto",
-   "duration": 22.937,
-   "narration": "الخلاصة: مبدأ برج الحمام يثبت وجود تكرار حين يكون عدد العناصر أكبر من عدد الصور. وطريقته أن تحدّد المجموعة والحفر والدالة تحديدًا واضحًا. وهو يعطي وجودًا بلا تعيين، كما في الشعرات والمجموعات ذات المجموع نفسه."
-  },
-  {
-   "template": "closing",
-   "id": "mcs-15-8-the-pigeonhole-principle-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "مبدأ الشمول والاستبعاد",
-   "title_en": "Inclusion-Exclusion",
-   "title_px": 78,
-   "byline": "القسم ١٥٫٩ · مبدأ الشمول والاستبعاد",
-   "url": "/book/mathematics-for-cs/ch15-cardinality-rules/sec-inclusion-exclusion/",
-   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
-   "narration": "في الصفحة التالية مبدأ الشمول والاستبعاد.",
-   "reveal_at": "auto",
-   "duration": 7.052
-  }
- ],
- "provenance": {
-  "page": "content/mathematics-for-cs/ch15-cardinality-rules--sec-the-pigeonhole-principle.md",
-  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

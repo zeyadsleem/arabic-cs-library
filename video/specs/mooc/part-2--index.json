@@ -1,127 +1,127 @@
 {
- "id": "mooc/part-2--index",
- "book": "mooc",
- "title": "Part 2 (الجزء 2)",
- "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
- "head_right": "Part 2 · Programming Terminology (الجزء 2 · مصطلحات البرمجة)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 3.6
- },
- "scenes": [
-  {
-   "template": "title",
-   "id": "mooc-part-2-index-p01",
-   "eyebrow": "خريطة الجزء الثاني",
-   "eyebrow_en": "The map of part 2",
-   "title": "الجزء الثاني: المصطلحات والقرار والتكرار",
-   "title_en": "Part 2",
-   "title_px": 96,
-   "byline": "الجزء 2 · أربعة أقسام",
-   "lede": "أسماء دقيقة لما استعملناه، ثم قرار يتشعّب، ثم حلقة تعيد نفسها.",
-   "stats": [
+  "id": "mooc/part-2--index",
+  "book": "mooc",
+  "title": "Part 2 (الجزء 2)",
+  "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+  "head_right": "Part 2 · Programming Terminology (الجزء 2 · مصطلحات البرمجة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.6
+  },
+  "scenes": [
     {
-     "value": "4",
-     "label": "أقسام يبنيها الجزء"
+      "template": "title",
+      "id": "mooc-part-2-index-p01",
+      "eyebrow": "خريطة الجزء الثاني",
+      "eyebrow_en": "The map of part 2",
+      "title": "الجزء الثاني: المصطلحات والقرار والتكرار",
+      "title_en": "Part 2",
+      "title_px": 96,
+      "byline": "الجزء 2 · أربعة أقسام",
+      "lede": "أسماء دقيقة لما استعملناه، ثم قرار يتشعّب، ثم حلقة تعيد نفسها.",
+      "stats": [
+        {
+          "value": "4",
+          "label": "أقسام يبنيها الجزء"
+        },
+        {
+          "value": "2",
+          "label": "كلمتان جديدتان في الشرط"
+        },
+        {
+          "value": "1",
+          "label": "حلقة تفتح باب التكرار"
+        }
+      ],
+      "narration": "الجزء الثاني يعيد ترتيب ما تعلّمته: يسمّي المصطلحات بأسمائها، ثم يوسّع الجملة الشرطية بفرعين، ثم يعلّمك دمج الشروط، وينتهي بالحلقة التي تعيد تنفيذ الكتلة ما دام شرطها صحيحًا.",
+      "reveal_at": "auto",
+      "duration": 17.83
     },
     {
-     "value": "2",
-     "label": "كلمتان جديدتان في الشرط"
+      "template": "section",
+      "id": "mooc-part-2-index-p02",
+      "kicker": "الجزء 2 · نظرة عامة",
+      "kicker_en": "Part 2 · Overview",
+      "title": "أسماء وقرارات",
+      "title_en": "Names and decisions",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "الجملة والكتلة والتعبير",
+        "وفرع else يكمل الشرط",
+        "elif يضيف حالة بينهما"
+      ],
+      "narration": "يبدأ الجزء بتسمية ما جرى في الجزء الأول: الجملة والكتلة والتعبير والمتغيّر، بأسماء دقيقة تُستخدم في كل كتاب برمجة. ثم يعود إلى الجملة الشرطية فيضيف إليها فرع else الذي يغطّي الحالة المقابلة، وفرع elif الذي يضيف حالة بين الحالتين.",
+      "reveal_at": "auto",
+      "duration": 24.84
     },
     {
-     "value": "1",
-     "label": "حلقة تفتح باب التكرار"
+      "template": "section",
+      "id": "mooc-part-2-index-p03",
+      "kicker": "الجزء 2 · نظرة عامة",
+      "kicker_en": "Part 2 · Overview",
+      "title": "شروط مركّبة ثم حلقة",
+      "title_en": "Combined conditions, then a loop",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "and و or يجمعان الشروط",
+        "والتداخل يفحص شرطًا بعد شرط",
+        "while تعيد الكتلة ما دام الشرط"
+      ],
+      "narration": "ثم تتعلّم أن تجمع شرطين في تعبير واحد بالمشغّلين and و or، وأن تنفي التركيب، وأن تتداخل الجمل الشرطية. ويُختم الجزء بالحلقة while التي تعيد الكتلة ما دام الشرط صحيحًا، ومعها الأمر break الذي يوقفها من داخلها.",
+      "reveal_at": "auto",
+      "duration": 23.57
+    },
+    {
+      "template": "takeaway",
+      "id": "mooc-part-2-index-p04",
+      "eyebrow": "ما يبقى معك",
+      "eyebrow_en": "What stays with you",
+      "title": "ثلاث قدرات جديدة",
+      "title_en": "Three new abilities",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 16,
+      "items": [
+        "تسمّي ما تكتبه بمصطلحه",
+        "وتشعّب القرار إلى فروع",
+        "وتكرّر كتلة بحلقة"
+      ],
+      "narration": "بعد هذا الجزء تسمّي ما تكتبه بمصطلحه، وتشعّب القرار إلى فروع متعددة، وتكرّر كتلة بحلقة. وهذه آخر بنى التحكّم الأساسية، وبها تصير قادرًا على كتابة برامج حقيقية.",
+      "reveal_at": "auto",
+      "duration": 17.2
+    },
+    {
+      "template": "closing",
+      "id": "mooc-part-2-index-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مصطلحات البرمجة",
+      "title_en": "Programming Terminology",
+      "title_px": 84,
+      "byline": "الفيديو الثاني · مصطلحات البرمجة",
+      "url": "/book/mooc/part-2/1-programming_terminology/",
+      "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
+      "narration": "نبدأ من القسم الأول: أسماء الأشياء التي نكتبها، من الجملة إلى التعبير.",
+      "reveal_at": "auto",
+      "duration": 10.0
     }
-   ],
-   "narration": "الجزء الثاني يعيد ترتيب ما تعلّمته: يسمّي المصطلحات بأسمائها، ثم يوسّع الجملة الشرطية بفرعين، ثم يعلّمك دمج الشروط، وينتهي بالحلقة التي تعيد تنفيذ الكتلة ما دام شرطها صحيحًا.",
-   "reveal_at": "auto",
-   "duration": 17.83
+  ],
+  "provenance": {
+    "page": "content/mooc/part-2--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "mooc-part-2-index-p02",
-   "kicker": "الجزء 2 · نظرة عامة",
-   "kicker_en": "Part 2 · Overview",
-   "title": "أسماء وقرارات",
-   "title_en": "Names and decisions",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "الجملة والكتلة والتعبير",
-    "وفرع else يكمل الشرط",
-    "elif يضيف حالة بينهما"
-   ],
-   "narration": "يبدأ الجزء بتسمية ما جرى في الجزء الأول: الجملة والكتلة والتعبير والمتغيّر، بأسماء دقيقة تُستخدم في كل كتاب برمجة. ثم يعود إلى الجملة الشرطية فيضيف إليها فرع else الذي يغطّي الحالة المقابلة، وفرع elif الذي يضيف حالة بين الحالتين.",
-   "reveal_at": "auto",
-   "duration": 24.84
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-2-index-p03",
-   "kicker": "الجزء 2 · نظرة عامة",
-   "kicker_en": "Part 2 · Overview",
-   "title": "شروط مركّبة ثم حلقة",
-   "title_en": "Combined conditions, then a loop",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "and و or يجمعان الشروط",
-    "والتداخل يفحص شرطًا بعد شرط",
-    "while تعيد الكتلة ما دام الشرط"
-   ],
-   "narration": "ثم تتعلّم أن تجمع شرطين في تعبير واحد بالمشغّلين and و or، وأن تنفي التركيب، وأن تتداخل الجمل الشرطية. ويُختم الجزء بالحلقة while التي تعيد الكتلة ما دام الشرط صحيحًا، ومعها الأمر break الذي يوقفها من داخلها.",
-   "reveal_at": "auto",
-   "duration": 23.57
-  },
-  {
-   "template": "takeaway",
-   "id": "mooc-part-2-index-p04",
-   "eyebrow": "ما يبقى معك",
-   "eyebrow_en": "What stays with you",
-   "title": "ثلاث قدرات جديدة",
-   "title_en": "Three new abilities",
-   "title_px": 76,
-   "item_px": 34,
-   "item_pad": 16,
-   "items": [
-    "تسمّي ما تكتبه بمصطلحه",
-    "وتشعّب القرار إلى فروع",
-    "وتكرّر كتلة بحلقة"
-   ],
-   "narration": "بعد هذا الجزء تسمّي ما تكتبه بمصطلحه، وتشعّب القرار إلى فروع متعددة، وتكرّر كتلة بحلقة. وهذه آخر بنى التحكّم الأساسية، وبها تصير قادرًا على كتابة برامج حقيقية.",
-   "reveal_at": "auto",
-   "duration": 17.2
-  },
-  {
-   "template": "closing",
-   "id": "mooc-part-2-index-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "مصطلحات البرمجة",
-   "title_en": "Programming Terminology",
-   "title_px": 84,
-   "byline": "الفيديو الثاني · مصطلحات البرمجة",
-   "url": "/book/mooc/part-2/1-programming_terminology/",
-   "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "narration": "نبدأ من القسم الأول: أسماء الأشياء التي نكتبها، من الجملة إلى التعبير.",
-   "reveal_at": "auto",
-   "duration": 10.0
-  }
- ],
- "provenance": {
-  "page": "content/mooc/part-2--index.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

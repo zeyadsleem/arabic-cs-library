@@ -1,118 +1,118 @@
 {
- "id": "mathematics-for-cs/18-4-why-tree-diagrams-work",
- "book": "mathematics-for-cs",
- "title": "Why Tree Diagrams Work (لماذا تعمل مخططات الشجرة)",
- "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
- "head_right": "Chapter 18 · Conditional Probability (الفصل الثامن عشر: الاحتمال الشرطي)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 3.975
- },
- "scenes": [
-  {
-   "template": "section",
-   "id": "mcs-18-4-why-tree-diagrams-work-p01",
-   "kicker": "الأضلاع شرطية",
-   "kicker_en": "The edges are conditional",
-   "title": "كنا نستعملها دائمًا",
-   "title_en": "We were using them all along",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "ضلع الفوز الأول احتمال عادي",
-    "وضلع الفوز الثاني بشرط الأول",
-    "فكل ضلع شرطي"
-   ],
-   "reveal_at": "auto",
-   "duration": 24.292,
-   "narration": "صرنا نستعمل مخططات الشجرة بلا تفسير. والتفسير أن الأعداد على الأضلاع احتمالات شرطية: ضلع الفوز بالمباراة الثانية يحمل احتمال الفوز بها بشرط الوصول إلى تلك النقطة. فكنا نستعمل الاحتمال الشرطي طوال الوقت بلا أن نسمّيه."
+  "id": "mathematics-for-cs/18-4-why-tree-diagrams-work",
+  "book": "mathematics-for-cs",
+  "title": "Why Tree Diagrams Work (لماذا تعمل مخططات الشجرة)",
+  "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+  "head_right": "Chapter 18 · Conditional Probability (الفصل الثامن عشر: الاحتمال الشرطي)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "mcs-18-4-why-tree-diagrams-work-p02",
-   "kicker": "قاعدة الضرب",
-   "kicker_en": "The product rule",
-   "title": "ضرب الأضلاع مبرَّر",
-   "title_en": "Multiplying edges is justified",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "احتمال التقاطع يساوي الأول في الثاني بشرطه",
-    "ولثلاث حوادث يتكرّر الضرب",
-    "فالمسار حاصل ضرب"
-   ],
-   "reveal_at": "auto",
-   "duration": 24.121,
-   "narration": "ضرب احتمالات الأضلاع على مسار مبرَّر بقاعدة الضرب: احتمال تقاطع حادثتين يساوي احتمال الأولى في احتمال الثانية بشرط الأولى. ولثلاث حوادث يتكرّر الضرب بالشرط المتراكم. فاحتمال المخرج هو حاصل ضرب الأضلاع، وهذا هو التعريف نفسه."
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.975
   },
-  {
-   "template": "section",
-   "id": "mcs-18-4-why-tree-diagrams-work-p03",
-   "kicker": "تطبيق",
-   "kicker_en": "An application",
-   "title": "المجموعات الجزئية",
-   "title_en": "Subsets again",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "اختيار مجموعة عشوائيًّا",
-    "واحتمال هدف معيّن واحد على عددها",
-    "فنستخرج الصيغة من جديد"
-   ],
-   "reveal_at": "auto",
-   "duration": 26.664,
-   "narration": "تطبيق: اختر مجموعة جزئية ذات k عنصر من الأعداد حتى n، واحسب احتمال أن تكون مجموعة بعينها. الاختيارات المتتالية شرطية، لأن ما اخترته يمنع تكراره. وبضرب الاحتمالات نحصل على مقلوب عدد المجموعات، فنستخرج صيغة n اختر k من جديد."
+  "scenes": [
+    {
+      "template": "section",
+      "id": "mcs-18-4-why-tree-diagrams-work-p01",
+      "kicker": "الأضلاع شرطية",
+      "kicker_en": "The edges are conditional",
+      "title": "كنا نستعملها دائمًا",
+      "title_en": "We were using them all along",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "ضلع الفوز الأول احتمال عادي",
+        "وضلع الفوز الثاني بشرط الأول",
+        "فكل ضلع شرطي"
+      ],
+      "reveal_at": "auto",
+      "duration": 24.292,
+      "narration": "صرنا نستعمل مخططات الشجرة بلا تفسير. والتفسير أن الأعداد على الأضلاع احتمالات شرطية: ضلع الفوز بالمباراة الثانية يحمل احتمال الفوز بها بشرط الوصول إلى تلك النقطة. فكنا نستعمل الاحتمال الشرطي طوال الوقت بلا أن نسمّيه."
+    },
+    {
+      "template": "section",
+      "id": "mcs-18-4-why-tree-diagrams-work-p02",
+      "kicker": "قاعدة الضرب",
+      "kicker_en": "The product rule",
+      "title": "ضرب الأضلاع مبرَّر",
+      "title_en": "Multiplying edges is justified",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "احتمال التقاطع يساوي الأول في الثاني بشرطه",
+        "ولثلاث حوادث يتكرّر الضرب",
+        "فالمسار حاصل ضرب"
+      ],
+      "reveal_at": "auto",
+      "duration": 24.121,
+      "narration": "ضرب احتمالات الأضلاع على مسار مبرَّر بقاعدة الضرب: احتمال تقاطع حادثتين يساوي احتمال الأولى في احتمال الثانية بشرط الأولى. ولثلاث حوادث يتكرّر الضرب بالشرط المتراكم. فاحتمال المخرج هو حاصل ضرب الأضلاع، وهذا هو التعريف نفسه."
+    },
+    {
+      "template": "section",
+      "id": "mcs-18-4-why-tree-diagrams-work-p03",
+      "kicker": "تطبيق",
+      "kicker_en": "An application",
+      "title": "المجموعات الجزئية",
+      "title_en": "Subsets again",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "اختيار مجموعة عشوائيًّا",
+        "واحتمال هدف معيّن واحد على عددها",
+        "فنستخرج الصيغة من جديد"
+      ],
+      "reveal_at": "auto",
+      "duration": 26.664,
+      "narration": "تطبيق: اختر مجموعة جزئية ذات k عنصر من الأعداد حتى n، واحسب احتمال أن تكون مجموعة بعينها. الاختيارات المتتالية شرطية، لأن ما اخترته يمنع تكراره. وبضرب الاحتمالات نحصل على مقلوب عدد المجموعات، فنستخرج صيغة n اختر k من جديد."
+    },
+    {
+      "template": "takeaway",
+      "id": "mcs-18-4-why-tree-diagrams-work-p04",
+      "eyebrow": "خلاصة القسم",
+      "eyebrow_en": "What stays with you",
+      "title": "الشرط في الضلع",
+      "title_en": "The condition is on the edge",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "كل ضلع شرطي",
+        "وضرب الأضلاع قاعدة الضرب",
+        "فالمخطط برهان لا رسم"
+      ],
+      "reveal_at": "auto",
+      "duration": 23.61,
+      "narration": "الخلاصة: مخططات الشجرة تعمل لأن أعدادها احتمالات شرطية، وضربها على المسار هو قاعدة الضرب للاحتمال الشرطي. فالمخطط ليس وسيلة عرض فقط، بل تطبيق متكرّر لقاعدة واحدة. ومن فهمها فهم سبب نجاح الطريقة."
+    },
+    {
+      "template": "closing",
+      "id": "mcs-18-4-why-tree-diagrams-work-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "قانون الاحتمال الكلي",
+      "title_en": "The Law of Total Probability",
+      "title_px": 78,
+      "byline": "القسم ١٨٫٥ · قانون الاحتمال الكلي",
+      "url": "/book/mathematics-for-cs/ch18-conditional-probability/sec-the-law-of-total-probability/",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 3.0)",
+      "narration": "في الصفحة التالية قانون الاحتمال الكلي.",
+      "reveal_at": "auto",
+      "duration": 7.191
+    }
+  ],
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch18-conditional-probability--sec-why-tree-diagrams-work.md",
+    "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
   },
-  {
-   "template": "takeaway",
-   "id": "mcs-18-4-why-tree-diagrams-work-p04",
-   "eyebrow": "خلاصة القسم",
-   "eyebrow_en": "What stays with you",
-   "title": "الشرط في الضلع",
-   "title_en": "The condition is on the edge",
-   "title_px": 92,
-   "item_px": 38,
-   "item_pad": 20,
-   "items": [
-    "كل ضلع شرطي",
-    "وضرب الأضلاع قاعدة الضرب",
-    "فالمخطط برهان لا رسم"
-   ],
-   "reveal_at": "auto",
-   "duration": 23.61,
-   "narration": "الخلاصة: مخططات الشجرة تعمل لأن أعدادها احتمالات شرطية، وضربها على المسار هو قاعدة الضرب للاحتمال الشرطي. فالمخطط ليس وسيلة عرض فقط، بل تطبيق متكرّر لقاعدة واحدة. ومن فهمها فهم سبب نجاح الطريقة."
-  },
-  {
-   "template": "closing",
-   "id": "mcs-18-4-why-tree-diagrams-work-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "قانون الاحتمال الكلي",
-   "title_en": "The Law of Total Probability",
-   "title_px": 78,
-   "byline": "القسم ١٨٫٥ · قانون الاحتمال الكلي",
-   "url": "/book/mathematics-for-cs/ch18-conditional-probability/sec-the-law-of-total-probability/",
-   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
-   "narration": "في الصفحة التالية قانون الاحتمال الكلي.",
-   "reveal_at": "auto",
-   "duration": 7.191
-  }
- ],
- "provenance": {
-  "page": "content/mathematics-for-cs/ch18-conditional-probability--sec-why-tree-diagrams-work.md",
-  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }
