@@ -537,14 +537,14 @@ def note_segments(text: str) -> str:
     credit, licence, uri = note_blocks(text)
     out = []
     if credit:
-        out.append('<div style="width:1500px;margin-inline-start:auto;text-align:right">%s</div>'
+        out.append('<div dir="rtl" style="width:1500px;margin-inline-start:auto;text-align:right">%s</div>'
                    % _words(credit))
     if licence or uri:
         glue = _words(licence) if licence else ""
         atom = ('<span data-note-atom="licence" '
                 'style="white-space:nowrap;direction:ltr;unicode-bidi:isolate">%s</span>'
                 % esc_isolated(uri)) if uri else ""
-        out.append('<div style="width:1500px;margin-inline-start:auto;text-align:right;'
+        out.append('<div dir="rtl" style="width:1500px;margin-inline-start:auto;text-align:right;'
                    'margin-top:6px">%s%s</div>' % (glue + (" " if glue and atom else ""), atom))
     return "".join(out)
 
@@ -602,7 +602,7 @@ def closing(scene: dict) -> str:
   <div style="height:1px;background:#b9a98d;margin:52px 0 28px;width:1450px"></div>
   <div dir="auto" style="font-size:{_byline_px(title_px) if carries else 34}px;font-weight:500;line-height:1.25">{esc(scene.get("byline", ""))}</div>
   <div class="mono" style="font-size:26px;color:#14524a;margin-top:{26 if carries else 12}px;text-align:right">{esc(scene.get("url", ""))}</div>
-  <div dir="auto" style="font-size:{scene.get("note_px", 20)}px;color:#5f646d;margin-top:34px;text-align:right;width:1500px;margin-inline-start:auto;line-height:1.5">{note_segments(scene.get("note", ""))}</div>
+  <div dir="rtl" style="font-size:{scene.get("note_px", 20)}px;color:#5f646d;margin-top:34px;text-align:right;width:1500px;margin-inline-start:auto;line-height:1.5">{note_segments(scene.get("note", ""))}</div>
 </div>"""
 
 
