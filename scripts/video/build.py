@@ -385,8 +385,20 @@ def write_durations(spec, spec_path, durations, tolerance=2.0, retime=False):
             continue
         if have is not None and abs(have - float(dur)) > tolerance:
             moved.append((scene.get("id") or "?", have, float(dur)))
+            # The plan the measurement overwrites, kept on the scene that lost it. A spec
+            # that says only "measured" tells the guard to be quiet; a spec that says
+            # "measured, and this scene moved 3.44s from the plan" tells a reader which
+            # films were retimed past a tolerance a person should look at. Only the scenes
+            # that moved carry it, so a normal write-back adds nothing.
+            if retime and have is not None:
+                scene["duration_planned"] = round(have, 3)
         scene["duration"] = round(float(dur), 3)
         changed += 1
+    if retime and changed:
+        # Set here and nowhere else, because this is the only path that writes a duration
+        # the plan did not have. A spec written without the flag stays unmarked, and that
+        # combination - a duration that moved with no marker - is the alarm.
+        fresh["durations_from"] = "measured"
     if moved and not retime:
         lines = "\n".join(
             f"  {sid}: spec declares {have:.2f}s, the clip measures {dur:.2f}s"
@@ -400,6 +412,11 @@ def write_durations(spec, spec_path, durations, tolerance=2.0, retime=False):
             f"reading of the audio. When the clips are the right ones, the spec's numbers are "
             f"the suspect and --retime is the path: it writes what the clips measure instead "
             f"of refusing.")
+    if moved and retime:
+        print("  retime: %d scene(s) moved more than %.1fs from the plan: %s"
+              % (len(moved), tolerance,
+                 ", ".join("%s %.2f->%.2f" % (sid, have, dur) for sid, have, dur in moved)),
+              flush=True)
     if not changed:
         return 0
     indent = 1
@@ -637,6 +654,40 @@ def declared_total(spec):
     return round(sum(float(scene.get("duration") or 0) for scene in spec.get("scenes", [])), 3)
 
 
+def card_stamp(spec, spec_path):
+    """What the film should carry so a reader can tell whether it still matches its spec.
+
+    A card is drawn from a spec, and the two can drift apart afterwards: a spec edited
+    after its film was cut leaves a film that passes every spec-side check and prints
+    something the spec no longer says. Nothing in the chain could see that until this.
+
+    So the mux writes the card's own identity into the container, and a reader compares it
+    to the spec without decoding a frame. The stamp proves what the film says about
+    itself - NOT what a viewer sees. A card rendered wrong by the renderer carries a stamp
+    that agrees with the spec, because both came from the same fields. That is the frame's
+    job, and it is why this is prevention rather than verification.
+    """
+    scenes = spec.get("scenes") or []
+    closing = None
+    for scene in scenes:
+        if (scene.get("template") or "") == "closing":
+            closing = scene
+    card = json.dumps(closing or {}, ensure_ascii=False, sort_keys=True).encode("utf-8")
+    spec_bytes = b""
+    if spec_path and os.path.exists(spec_path):
+        with open(spec_path, "rb") as fh:
+            spec_bytes = fh.read()
+    # One supported mp4 key, not custom keys: the mov muxer silently drops metadata
+    # names it does not know, and a stamp that is dropped is a stamp that reads as
+    # "no stamp" - the failure this whole file exists to stop. `comment` is carried by
+    # every mp4 reader, and the value says what it is.
+    value = "acsl1 card=%s spec=%s url=%s" % (
+        hashlib.sha256(card).hexdigest(),
+        hashlib.sha256(spec_bytes).hexdigest() if spec_bytes else "-",
+        (closing or {}).get("url") or "-")
+    return {"comment": value}
+
+
 def guard_rebuild_over_delivered(video_path, spec, tolerance=DELIVERED_TOLERANCE):
     """A resume guard: it fires only when a delivered film already sits at the output path.
 
@@ -670,6 +721,15 @@ def guard_rebuild_over_delivered(video_path, spec, tolerance=DELIVERED_TOLERANCE
         return None
     measured = ffprobe_duration(video_path)
     declared = declared_total(spec)
+    if (spec.get("durations_from") or "").strip() == "measured":
+        moved = [(s.get("id"), s.get("duration_planned"), s.get("duration"))
+                 for s in spec.get("scenes") or [] if s.get("duration_planned") is not None]
+        print("  delivered-duration guard: this spec's durations were written back by a "
+              "build, so comparing the film to them proves nothing - not asserted"
+              + ("; %d scene(s) moved from the plan: %s" % (
+                  len(moved), ", ".join("%s %.2f->%.2f" % (i, a, b) for i, a, b in moved))
+                 if moved else ""), flush=True)
+        return measured
     if abs(measured - declared) <= tolerance:
         return measured
     raise SystemExit(
@@ -1290,7 +1350,8 @@ def main(argv=None):
                   f"was built, so the mux runs again", flush=True)
         assemble.build(built, audio_path, video_path, work,
                        poster_scene=poster_index, poster_at=poster_at,
-                       crf=args.crf, audio_kbps=args.audio_kbps, true_peak=args.true_peak)
+                       crf=args.crf, audio_kbps=args.audio_kbps, true_peak=args.true_peak,
+                       metadata=card_stamp(spec, args.spec))
         # The uploader wants the poster beside the video, not buried in work/.
         shutil.copyfile(os.path.join(work, "poster.jpg"), poster_path)
         with open(mux_record, "w", encoding="utf-8") as fh:

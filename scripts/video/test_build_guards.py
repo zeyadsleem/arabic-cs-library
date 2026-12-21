@@ -199,6 +199,19 @@ class DeliveredDurationAgainstItsSpec(unittest.TestCase):
         self.assertIsNone(build.guard_rebuild_over_delivered(missing, self.spec(1.0, 1.0)))
 
 
+    def test_the_guard_does_not_assert_on_a_spec_a_build_wrote(self):
+        """A measured spec's durations are the build's own output; comparing is circular."""
+        measured = build.guard_rebuild_over_delivered(
+            self.video, {"durations_from": "measured",
+                         "scenes": [{"id": "a", "duration": 1.0},
+                                    {"id": "b", "duration": 9.0, "duration_planned": 2.0}]})
+        self.assertIsNotNone(measured)
+
+    def test_the_guard_still_asserts_on_an_authored_spec(self):
+        with self.assertRaises(SystemExit):
+            build.guard_rebuild_over_delivered(self.video, self.spec(1.0, 2.0))
+
+
 class RetimePassesInOneRun(unittest.TestCase):
     """A --retime run corrects the spec and then passes the guard on that spec.
 
@@ -222,6 +235,38 @@ class RetimePassesInOneRun(unittest.TestCase):
             fresh = build.reload_spec(path, stale)
             self.assertAlmostEqual(20.34, build.declared_total(stale), places=2)
             self.assertAlmostEqual(15.30, build.declared_total(fresh), places=2)
+        finally:
+            shutil.rmtree(tmp)
+
+
+    def test_a_retime_write_marks_the_spec_and_keeps_the_plan_it_overwrote(self):
+        tmp = tempfile.mkdtemp()
+        try:
+            path = os.path.join(tmp, "spec.json")
+            spec = {"scenes": [{"id": "a", "duration": 14},
+                               {"id": "b", "duration": 6.34}]}
+            with open(path, "w", encoding="utf-8") as fh:
+                json.dump(spec, fh)
+            build.write_durations(spec, path, [8.96, 6.34], retime=True)
+            fresh = json.load(open(path, encoding="utf-8"))
+            self.assertEqual("measured", fresh.get("durations_from"))
+            self.assertAlmostEqual(14.0, fresh["scenes"][0]["duration_planned"], places=2)
+            self.assertNotIn("duration_planned", fresh["scenes"][1])
+        finally:
+            shutil.rmtree(tmp)
+
+    def test_a_write_without_the_flag_refuses_and_leaves_the_file_alone(self):
+        tmp = tempfile.mkdtemp()
+        try:
+            path = os.path.join(tmp, "spec.json")
+            spec = {"scenes": [{"id": "a", "duration": 14}]}
+            with open(path, "w", encoding="utf-8") as fh:
+                json.dump(spec, fh)
+            before = open(path, encoding="utf-8").read()
+            with self.assertRaises(SystemExit):
+                build.write_durations(spec, path, [8.96])
+            self.assertEqual(before, open(path, encoding="utf-8").read())
+            self.assertNotIn("durations_from", json.load(open(path, encoding="utf-8")))
         finally:
             shutil.rmtree(tmp)
 
