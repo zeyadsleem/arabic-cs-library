@@ -153,6 +153,22 @@ def plan_splice(packets, time_base, fps, requested, forced=False):
     return Splice(head, target - head, len(pts) - target, start, fps)
 
 
+def note_for_card(scene):
+    """The note a re-cut card draws: the spec's own, untouched.
+
+    This used to pass the note through qc.card_note first, which wraps the licence in
+    directional isolates and turns its spaces into no-break spaces. scenes.note_segments
+    already does that isolating at print time, so the two paths drew different cards
+    from the same spec - and nothing compared them. A fix to the note composition
+    landed in scenes.py and changed nothing on a re-cut, which read as a cache problem
+    and was not one: the re-cut was drawing a pre-processed note through a renderer
+    that processes it again.
+
+    One place adds the isolates. This is not that place.
+    """
+    return scene.get("note") or ""
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--video", required=True)
@@ -197,11 +213,7 @@ def main(argv=None):
     scene["duration"] = length
     reveal = scene.get("reveal_at", 0)
     scene["reveal_at"] = float(reveal) if isinstance(reveal, (int, float)) else round(min(max(length * 0.4, 1.0), 2.4), 3)
-    # The licence line comes from video/licences.tsv where that code is present on the
-    # branch; where it is not, the spec's note is left exactly as it is, which is right
-    # for a byline fix: the card's credit is not what changed.
-    if hasattr(qc, "card_note"):
-        scene["note"] = qc.card_note(spec.get("book"), scene.get("note"), qc.load_licences())
+    scene["note"] = note_for_card(scene)
 
     head_left = spec.get("head_left", theme.DEFAULT_HEAD_LEFT)
     head_right = spec.get("head_right", theme.DEFAULT_HEAD_RIGHT)
