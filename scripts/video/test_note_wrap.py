@@ -86,5 +86,5 @@ if __name__ == "__main__":
 
 
 # The runner has no chrome and no ffmpeg, and this module renders a card to judge it.
-from test_deps import guard as _guard
+from deps_guard import guard as _guard
 _guard(__name__, ["chrome", "ffmpeg"], globals())

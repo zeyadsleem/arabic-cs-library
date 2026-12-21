@@ -276,5 +276,5 @@ class RetimePassesInOneRun(unittest.TestCase):
 
 
 # The runner may have no ffmpeg; say so with a count rather than failing or vanishing.
-from test_deps import guard as _guard
+from deps_guard import guard as _guard
 _guard(__name__, ["ffmpeg"], globals())
