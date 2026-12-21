@@ -3225,6 +3225,23 @@ def _lecture_value(text):
     return int(token) if token.isdigit() else int(_ascii_digits(token))
 
 
+def page_chapter_number(title):
+    """The chapter number a page's own title prints, or None.
+
+    A page title can contain two numbers and only one of them is the page's: dive-
+    into-systems prints "16. Appendix 1: Chapter 1 for Java Programmers", where 16
+    is the chapter the page belongs to and "Chapter 1" is part of its name. The
+    leading "N." is the page's number; chapter_ordinal would find the embedded
+    phrase and report the page as chapter 1, which turned a correct card into a
+    contradicted one. So the leading number is read first and the phrase is only
+    the fallback.
+    """
+    m = re.match(r"^\s*(\d+)\s*[.\-\u2013]", title or "")
+    if m:
+        return int(m.group(1))
+    return chapter_ordinal(title or "")[0]
+
+
 def head_claim_findings(spec, page_title):
     """(kind, severity, note) for every place a card claims a number its page does not.
 
@@ -3256,7 +3273,7 @@ def head_claim_findings(spec, page_title):
     old worktree for main, a destination for a head - was right about a real thing and
     wrong about which thing.
     """
-    page_chapter, _ = chapter_ordinal(page_title or "")
+    page_chapter = page_chapter_number(page_title or "")
     page_lecture = _lecture_value(page_title or "")
     out = []
 
