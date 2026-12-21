@@ -107,10 +107,28 @@ def moved_fields(old, new):
     return sorted(k for k in set(a) | set(b) if a.get(k) != b.get(k))
 
 
+def _names(pattern, field):
+    """True when pattern names field or one of its parents, segment by segment.
+
+    A segment of `*` stands for exactly one segment at that position, so
+    "scenes.*.duration" names scenes.0.duration and scenes.12.duration and nothing
+    else. Without that, a caller who does not already know the scene indices has to
+    diff the file to name them, which is the opposite of what a guard is for:
+    declaring the intent should be cheaper than enumerating it.
+    """
+    p, f = pattern.split("."), field.split(".")
+    if len(p) > len(f):
+        return False
+    return all(part == "*" or part == f[i] for i, part in enumerate(p))
+
+
 def _covered(field, allowed):
-    """A moved field is allowed when an allowed prefix names it, or names its parent."""
-    return any(field == a or field.startswith(a + ".") or a.startswith(field + ".")
-               for a in allowed)
+    """A moved field is allowed when an allowed pattern names it, or names its parent.
+
+    The second direction is the old rule kept: an allowed field below the moved one
+    means the whole subtree moved and the caller declared a part of it.
+    """
+    return any(_names(a, field) or _names(field, a) for a in allowed)
 
 
 def write_spec(path, spec, allowed_fields=()):
