@@ -877,11 +877,6 @@
     "scene": "crafting-interpreters-the-lox-language-p09",
     "rule": "narration_waw",
     "text": "وفي الطريق الآخر أصناف بوراثة مفردة. cla"
-   },
-   {
-    "scene": "crafting-interpreters-the-lox-language-p11",
-    "rule": "narration_waw",
-    "text": "والخطوة التالية هي الفحص: كيف يتحوّل نصّ"
    }
   ],
   "/book/crypto-101/exclusive-or/index/": [
@@ -5188,7 +5183,7 @@
   "aosabook": 3,
   "backend-first-principles": 125,
   "better-auth": 10,
-  "crafting-interpreters": 5,
+  "crafting-interpreters": 4,
   "crypto-101": 3,
   "cryptopals": 1,
   "database-foundations": 69,
@@ -5233,7 +5228,7 @@
   "xv6": 6
  },
  "counts_by_rule": {
-  "narration_waw": 843,
+  "narration_waw": 842,
   "digit_colon": 16,
   "item_waw_latin": 50
  }
