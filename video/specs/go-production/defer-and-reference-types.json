@@ -150,7 +150,6 @@
    "title": "البنى والمصفوفات",
    "title_en": "Structs and Arrays",
    "title_px": 96,
-   "byline": "القسم التالي · البنى والمصفوفات",
    "url": "/book/go-production/go/structs-and-arrays",
    "note": "Production grade Go from scratch — Sriniously (YouTube playlist) (المصدر لا يذكر ترخيصًا)",
    "id": "go-production-defer-and-reference-types-p07",

@@ -104,7 +104,6 @@
    "eyebrow_en": "Next",
    "title": "المساعدات",
    "title_en": "Helpers",
-   "byline": "المساعدات",
    "url": "/book/hono/guides/helpers/",
    "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
    "narration": "ثم ننتقل إلى RPC: كيف يشارك الخادم أنواعه مع العميل.",

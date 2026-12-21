@@ -155,7 +155,6 @@
       "title": "الأقفال",
       "title_en": "Chapter 28 Locks",
       "title_px": 96,
-      "byline": "الفصل الثامن والعشرون · الأقفال",
       "url": "/book/ostep/threads-locks/index/",
       "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
       "narration": "بهذا صارت الواجهة معروفة. ويبقى السؤال الأعمق: كيف يُصنع القفل نفسه على العتاد؟ وهذا موضوع الفصل التالي.",

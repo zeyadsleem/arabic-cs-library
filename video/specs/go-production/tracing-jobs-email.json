@@ -150,7 +150,6 @@
    "title": "بنية الخادم والوسائط والمسارات",
    "title_en": "Server architecture",
    "title_px": 80,
-   "byline": "القسم التالي · بنية الخادم والوسائط والمسارات",
    "url": "/book/go-production/go/server-handlers",
    "note": "Production grade Go from scratch — Sriniously (YouTube playlist) (المصدر لا يذكر ترخيصًا)",
    "id": "go-production-tracing-jobs-email-p07",

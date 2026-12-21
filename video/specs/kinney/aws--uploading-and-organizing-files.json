@@ -97,7 +97,6 @@
       "title": "سياسات الحاويات والوصول العام",
       "title_en": "Bucket Policies and Public Access",
       "title_px": 88,
-      "byline": "القسم التالي · سياسات الحاويات والوصول العام",
       "url": "/book/kinney/aws/bucket-policies-and-public-access/",
       "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
       "narration": "في الصفحة التالية: سياسات الحاويات والوصول العام، أي من يستطيع قراءة ما رفعته ومن لا يستطيع.",

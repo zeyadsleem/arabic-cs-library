@@ -86,7 +86,6 @@
    "title": "مساعدات createContext أكثر أمانًا",
    "title_en": "Safer createContext Helpers",
    "title_px": 88,
-   "byline": "القسم التالي · مساعدات createContext أكثر أمانًا",
    "url": "/book/kinney/react-typescript/safer-createcontext-helpers/",
    "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "لمساعدات أكثر أمانًا لإنشاء السياق، انتقل إلى مساعدات createContext أكثر أمانًا.",

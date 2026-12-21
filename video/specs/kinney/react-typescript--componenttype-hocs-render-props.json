@@ -86,7 +86,6 @@
    "title": "أنماط تحديد الأنواع للخصائص التزامنية",
    "title_en": "Concurrent Features Typing Patterns",
    "title_px": 88,
-   "byline": "القسم التالي · أنماط تحديد الأنواع للخصائص التزامنية",
    "url": "/book/kinney/react-typescript/concurrent-features-typing-patterns/",
    "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "للانتقال إلى أنماط الأنواع في الخصائص التزامنية، انتقل إلى أنماط تحديد الأنواع للخصائص التزامنية.",

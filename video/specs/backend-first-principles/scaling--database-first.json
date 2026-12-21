@@ -134,7 +134,6 @@
    "title": "الكاش والذروة وإبطال ما خزّنته",
    "title_en": "Caching, spikes and invalidation",
    "title_px": 56,
-   "byline": "القسم التالي · الكاش والذروة وإبطال ما خزّنته",
    "url": "/book/backend-first-principles/scaling/caching-and-spikes/",
    "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي: هل يجب أن يُنفَّذ هذا العمل في كل مرّة؟ وما الذي تفعله الذروة بنظام لم يُعدّ لها.",

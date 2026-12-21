@@ -97,7 +97,6 @@
       "title": "مبدأ الامتياز الأقل",
       "title_en": "The Principle of Least Privilege",
       "title_px": 88,
-      "byline": "القسم التالي · مبدأ الامتياز الأقل",
       "url": "/book/kinney/aws/principle-of-least-privilege/",
       "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
       "narration": "في الصفحة التالية: مبدأ الامتياز الأقل، أي كيف تُضيَّق هذه السياسة إلى ما تحتاجه فعلًا.",

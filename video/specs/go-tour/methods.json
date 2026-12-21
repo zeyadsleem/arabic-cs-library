@@ -239,7 +239,6 @@
       "title": "معاملات الأنواع",
       "title_en": "Type parameters",
       "title_px": 96,
-      "byline": "الوحدة السادسة · البرمجة العامة",
       "url": "/book/go-tour/generics/index/",
       "note": "A Tour of Go — The Go Authors (BSD-3-Clause)",
       "narration": "بهذا تنتهي الوحدة الخامسة. في التالية ننتقل إلى البرمجة العامة: معاملات الأنواع والأنواع العامة.",

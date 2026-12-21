@@ -80,8 +80,7 @@
       "title": "أتممت الدورة",
       "title_en": "You finished the course",
       "title_px": 100,
-      "byline": "دورة TanStack Form الكاملة",
-      "url": "/book/tanstack-form/",
+      "url": "/book/tanstack-form",
       "note": "TanStack Form Full Course — Ali Alaa (المصدر لا يذكر ترخيصًا)",
       "narration": "بهذا تنتهي الدورة: استمارة آمنة الأنواع، وحقول صارت مكوّنات، ونموذج قُسّم إلى أجزاء تُعاد في أي استمارة.",
       "duration": 11.4

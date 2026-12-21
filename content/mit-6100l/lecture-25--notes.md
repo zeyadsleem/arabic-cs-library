@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-25
 slug: notes
 lang: ar
-title: "Plotting (المحاضرة 25: الرسم البياني)"
+title: "Lecture 25: Plotting (المحاضرة 25: الرسم البياني)"
 ---
 
 ## Sources, attribution and license (المصادر والنسبة والترخيص)

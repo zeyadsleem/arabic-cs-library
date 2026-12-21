@@ -229,7 +229,6 @@
    "title": "الآلات والنسخ الاحتياطي وحالة النظام",
    "title_en": "Machine setup, install scripts and backups",
    "title_px": 56,
-   "byline": "القسم التالي · الآلات والنسخ الاحتياطي وحالة النظام",
    "url": "/book/backend-first-principles/devops/infrastructure-and-backups/",
    "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي يرتفع السؤال درجة: هل تستطيع إعادة بناء بنيتك كلها في ساعة من الصفر، وما الذي يقيسه المستخدم من ذلك كلّه.",

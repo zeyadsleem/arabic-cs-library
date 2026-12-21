@@ -3,7 +3,7 @@
  "book": "crafting-interpreters",
  "title": "Optimization (التحسين)",
  "head_left": "Crafting Interpreters (صناعة المفسّرات)",
- "head_right": "Chapter 31 · Optimization (الفصل الحادي والثلاثون: التحسين)",
+ "head_right": "Optimization (التحسين)",
  "voice": {
   "name": "Achird",
   "register": "فصحى تعليمية هادئة"
@@ -154,7 +154,6 @@
    "title": "جمع النفايات",
    "title_en": "Garbage Collection",
    "title_px": 96,
-   "byline": "الفصل الثاني والثلاثون · جمع النفايات",
    "url": "/book/crafting-interpreters/garbage-collection/index",
    "note": "Crafting Interpreters — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
    "narration": "ثم نعود إلى ما تركناه معلّقًا: من يحرّر الذاكرة التي نخصّصها، وكيف يعرف ما لم يعد مستعملًا.",

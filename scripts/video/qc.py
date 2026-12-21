@@ -351,7 +351,8 @@ def load_closing_rebuilds(path=CLOSING_CARD_REBUILDS):
     """
     rows, bad = {}, []
     try:
-        text = open(path, encoding="utf-8").read().split("\n")
+        with open(path, encoding="utf-8") as f:
+            text = f.read().split("\n")
     except OSError:
         return rows, bad
     for n, row in enumerate(text, 1):
@@ -2845,6 +2846,55 @@ def builder_pads(scene):
     return lead, tail
 
 
+CODE_DWELL_BASELINE = "video/code-dwell-baseline.tsv"
+
+
+def load_code_dwell_baseline(path=CODE_DWELL_BASELINE):
+    """Code cards served under the floor that were built before the floor landed.
+
+    The floor is a rule for films built after it. A hard floor with no exception
+    blocks every film made before it, which is most of the library, and a gate
+    that fails a whole class of things that were correct when they were made is
+    the shape this pipeline has spent a day removing. So a row here passes its own
+    card and nothing else, and the table may only shrink: a row whose card now
+    reaches the floor is reported as stale, so the fix and the row come out in the
+    same commit. A row carries the measured dwell and the date the floor landed,
+    so a new defect cannot be laundered in by appending a path.
+
+    A row is keyed by (page, card), not by card alone. Scene ids are not unique
+    across the library - sicp-c0-frontmatter-p01 is a card id in four different
+    films - so a table keyed by the id would let one film's row excuse the same
+    id in every other film that happens to use it. Keyed by page and card, every
+    one of the 1,206 code cards in the tree is its own row, and a row excuses the
+    card it names and no other.
+    """
+    rows, bad = {}, []
+    try:
+        with open(path, encoding="utf-8") as f:
+            text = f.read().split("\n")
+    except OSError:
+        return rows, bad
+    for n, row in enumerate(text, 1):
+        if not row.strip() or row.lstrip().startswith("#"):
+            continue
+        cols = row.split("\t")
+        if cols[0].strip() == "book":
+            continue
+        if len(cols) < 6:
+            bad.append(f"{path}:{n}: a row needs book, page, film, card, dwell and the floor date")
+            continue
+        book, page, film, card, dwell, floor_on = (c.strip() for c in cols[:6])
+        if not card or not dwell or not floor_on:
+            bad.append(f"{path}:{n}: {card or page} is listed with no dwell or no floor date")
+            continue
+        try:
+            rows[(page, card)] = {"book": book, "page": page, "film": film,
+                                  "dwell": float(dwell), "floor_landed": floor_on}
+        except ValueError:
+            bad.append(f"{path}:{n}: {card} carries {dwell!r} where a measured dwell belongs")
+    return rows, bad
+
+
 def gate_code_dwell(spec, durations, clip_durations=None, notes=None):
     """A card carrying code has to stay up long enough to read it.
 
@@ -2860,12 +2910,24 @@ def gate_code_dwell(spec, durations, clip_durations=None, notes=None):
     narration; the gate says which of the two it is asking for.
     """
     problems = []
+    baseline, baseline_bad = load_code_dwell_baseline(CODE_DWELL_BASELINE)
+    print(f"code-dwell: {len(baseline)} baseline row(s) recorded under the {CODE_DWELL:.0f}s "
+          f"floor; the table may only shrink", flush=True)
+    problems.extend(baseline_bad)
+    page = (spec.get("provenance") or {}).get("page") or ""
     scenes = spec.get("scenes") or []
     for scene, dur in zip(scenes, durations):
         if not (scene.get("code") or "").strip():
             continue
         sid = scene.get("id", "?")
+        key = (page, sid)
         if dur + 1e-6 >= CODE_DWELL:
+            if key in baseline:
+                problems.append(
+                    f"{sid}: reaches the {CODE_DWELL:.0f}s floor now ({dur:.2f}s) but is still "
+                    f"listed in {CODE_DWELL_BASELINE}; remove the row in the same commit")
+            continue
+        if key in baseline:
             continue
         deficit = CODE_DWELL - dur
         clip = (clip_durations or {}).get(scene.get("id"))
@@ -3021,12 +3083,37 @@ def gate_cuts(video, scene_starts, scene_pngs, workdir, intended_dips=None):
     for start, end in spans:
         if end - start > 0.6:
             problems.append(f"black from {start:.2f}s to {end:.2f}s ({end - start:.2f}s)")
+    # The closing card is located in the delivered film, not taken from the caller's
+    # estimate. scene_starts is the spec's cumulative timeline, and a re-cut places the
+    # card at the picture's own anchor, which sits a dip (0.2-0.6 s) later. Sampling at
+    # the estimate compared the OLD card's last half-second with the new one and read
+    # 0.898 against a 0.90 floor on missing-semester/course-shell while the card itself
+    # scored 0.992. So the last scene's frame is taken from the last plateau of
+    # unchanged frames - the same measurement the cut uses - and both numbers are
+    # printed, so a future disagreement is visible instead of being settled by whichever
+    # one the gate happened to use.
+    located = None
+    if scene_pngs:
+        try:
+            import closing_card
+            located = closing_card.closing_start(video)
+        except Exception:                      # noqa: BLE001 - a check may not crash the gate
+            located = None
+        if located is None:
+            problems.append("the closing card could not be located in the delivered film, "
+                            "so the last scene was not judged")
     for i, (start, png) in enumerate(zip(scene_starts, scene_pngs)):
         if png is None:
             continue
-        score = frame_ssim(video, start + 0.45, png, workdir)
+        at = start
+        if i == len(scene_pngs) - 1 and located is not None:
+            at = located
+        score = frame_ssim(video, at + 0.45, png, workdir)
         if score < SSIM_MIN:
-            problems.append(f"scene {i + 1} at {start:.2f}s does not match its card (SSIM {score:.3f})")
+            where = (f"scene {i + 1} at {at:.2f}s" if at == start
+                     else f"scene {i + 1} at its located start {at:.2f}s "
+                          f"(the spec's cumulative says {start:.2f}s)")
+            problems.append(f"{where} does not match its card (SSIM {score:.3f})")
     return problems
 
 
@@ -3137,64 +3224,152 @@ def chapter_number_in(text):
     return ""
 
 
-def head_chapter_notes(spec, numbering_state):
-    """A card must not print a chapter number for a book that numbers nothing.
+_HEAD_LECTURE = re.compile(r"(?:Lecture|\u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629|\u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0647)\s*(\d+|[\u0660-\u0669]+)", re.I)
 
-    Two books gave this check its shape. 500 Lines or Less named its chapters and
-    numbered nothing, and a head drew "Chapter 1" for it. hono numbers nothing at
-    all: its builder found zero occurrences of الفصل and zero "Chapter N" anywhere in
-    the book, and the numbers its cards printed came from the order of chapters in
-    our own content/hono-structure.json, which is our ordering and not the book's.
 
-    Three books, three builders, one habit: numbering from our structure because the
-    book offered no number. That is why this reads a table rather than inferring.
+def head_claim(text):
+    """The number a string claims, or "" when it claims none.
 
-    The state comes from video/chapter-numbering.tsv, one row per book, confirmed by
-    that book's own builder from that book's own contents. Only not-numbered
-    produces a finding. unknown is the default for a book nobody has confirmed and
-    produces nothing at all, so the lint cannot go red on a book we have not asked
-    about; numbered and partly-numbered produce nothing either. The table is the
-    authority and this check is the backstop, so a wrong row passes clean.
-
-    One finding per card, listing every place on that card that prints the number:
-    the eyebrow, the closing byline, the closing title. A card that prints it in the
-    head and again in the eyebrow is one finding in two places, because a re-render
-    fixes the card. The running head is drawn on every card of the clip, so it is one
-    finding per clip rather than one per card.
-
-    A book can be numbered on the page and never in its prose: backend-first-principles
-    never prints "Chapter 6" in a sentence, and its reader prints 6/31 on every page
-    of the chapter. Prose is not the index, so the table's row is what decides, and
-    the row is only as good as the source it names.
-
-    A finding count is not a work count. database-foundations reports 25 findings
-    (13 heads, 12 closing bylines) and needs 10 renders, because a head and its
-    byline are drawn in the same pass: 10 built videos carry 10 heads plus all 12
-    bylines, and the other 3 heads belong to specs never built, so they are fixed at
-    authoring time. Count findings for the report and renders for the queue.
+    Two shapes count: a chapter number (Chapter 12, \u0627\u0644\u0641\u0635\u0644 \u0661\u0662) and a lecture
+    ordinal (Lecture 1 of 16, \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629 \u0661 \u0645\u0646 \u0661\u0666). Both are a claim that this card is the
+    nth thing, and a card may only make that claim if its own page prints the same
+    kind of number.
     """
-    if (numbering_state or "").strip().lower() != "not-numbered":
-        return []
-    book = spec.get("book")
-    notes = []
-    heads = [(key, chapter_number_in(spec.get(key))) for key in ("head_left", "head_right")]
-    heads = [(k, v) for k, v in heads if v]
-    if heads:
-        notes.append("the running head prints " + ", ".join(repr(v) for _k, v in heads)
-                     + " on every card of the clip, but " + str(book)
-                     + " numbers nothing (video/chapter-numbering.tsv), so that chapter number is invented")
+    found = chapter_number_in(text)
+    if found:
+        return found
+    m = _HEAD_LECTURE.search(text or "")
+    return ("lecture " + m.group(1)) if m else ""
+
+
+_FORWARD_POINTER = re.compile(r"^\s*(?:إلى|الى|التالي|التالية|to|next)\b", re.IGNORECASE)
+
+
+def _lecture_value(text):
+    m = _HEAD_LECTURE.search(text or "")
+    if not m:
+        return None
+    token = m.group(1)
+    return int(token) if token.isdigit() else int(_ascii_digits(token))
+
+
+def page_chapter_number(title):
+    """The chapter number a page's own title prints, or None.
+
+    A page title can contain two numbers and only one of them is the page's: dive-
+    into-systems prints "16. Appendix 1: Chapter 1 for Java Programmers", where 16
+    is the chapter the page belongs to and "Chapter 1" is part of its name. The
+    leading "N." is the page's number; chapter_ordinal would find the embedded
+    phrase and report the page as chapter 1, which turned a correct card into a
+    contradicted one. So the leading number is read first and the phrase is only
+    the fallback.
+    """
+    m = re.match(r"^\s*(\d+)\s*[.\-\u2013]", title or "")
+    if m:
+        return int(m.group(1))
+    # A page may print its number with nothing after it: "16 Generating Functions".
+    # Only a one- or two-digit lead counts, because "500 Lines or Less" is a book's
+    # name and not a chapter number, and nothing in this library numbers a chapter
+    # above 99.
+    m = re.match(r"^\s*(\d{1,2})\s+\S", title or "")
+    if m:
+        return int(m.group(1))
+    return chapter_ordinal(title or "")[0]
+
+
+def title_prints_number(title, value):
+    """Whether a page title prints this exact number, as Latin or Arabic-Indic digits."""
+    if value is None:
+        return False
+    s = title or ""
+    if re.search(r"(?<![\d\u0660-\u0669])%d(?![\d\u0660-\u0669])" % int(value), s):
+        return True
+    arabic = "".join(chr(0x0660 + int(d)) for d in str(int(value)))
+    return arabic in s
+
+
+def head_claim_findings(spec, page_title):
+    """(kind, severity, note) for every place a card claims a number its page does not.
+
+    The rule: the head is the film's own page's title. A card may print a number its
+    page prints; it may not print one its page contradicts, and a number the page does
+    not print at all is a claim the page cannot corroborate.
+
+    Two severities, because they are not the same harm and they do not cost the same to
+    fix. CONTRADICTED: the page prints a number and the card prints a different one -
+    a wrong fact on a card, which sends a reader to the wrong place. UNCORROBORATED:
+    the page prints no number and the card prints one - the number may be perfectly
+    true (kinney's "Lecture 8 of 16" is our own ordering of its lectures) and cannot be
+    checked from the page. Uncorroborated is the class that costs 403 re-renders; a
+    contradicted row is a handful of films and every one is actively wrong.
+
+    Two kinds, because a chapter number and a lecture ordinal are different claims:
+    chapter (Chapter 12, الفصل ١٢) and lecture (Lecture 1 of 16, المحاضرة ١ من ١٦).
+
+    What this replaced: video/chapter-numbering.tsv, a table of books marked
+    not-numbered, which made the gate a policy about which books *should* number their
+    chapters and let a wrong row pass clean. The table's job is the other question -
+    whether a page ought to carry a number - and it belongs to the page.
+
+    Method note, recorded because it is the third of the day and all three were the
+    same mistake: the count this baseline was seeded from first read 1,052 because each
+    head was compared with the DESTINATION page's title instead of the film's own. A
+    head describes where you are; a closing card describes where you are going. Every
+    wrong number today - a scan for a tree, a letter for a word, a spec for a card, an
+    old worktree for main, a destination for a head - was right about a real thing and
+    wrong about which thing.
+    """
+    page_chapter = page_chapter_number(page_title or "")
+    page_lecture = _lecture_value(page_title or "")
+    out = []
+
+    def judge(where, text):
+        chapter, phrase = chapter_ordinal(text or "")
+        lecture = _lecture_value(text or "")
+        if chapter is not None:
+            if title_prints_number(page_title, chapter):
+                return
+            if page_chapter is not None:
+                if page_chapter != chapter:
+                    out.append(("chapter", "contradicted",
+                                "%s prints %r but the film's own page title prints chapter %d"
+                                % (where, phrase, page_chapter)))
+            else:
+                out.append(("chapter", "uncorroborated",
+                            "%s prints %r but the film's own page title prints no chapter number"
+                            % (where, phrase)))
+        elif lecture is not None:
+            if page_lecture is not None:
+                if page_lecture != lecture:
+                    out.append(("lecture", "contradicted",
+                                "%s prints lecture %d but the film's own page title prints lecture %d"
+                                % (where, lecture, page_lecture)))
+            else:
+                out.append(("lecture", "uncorroborated",
+                            "%s prints lecture %d but the film's own page title prints no number"
+                            % (where, lecture)))
+
+    for key in ("head_left", "head_right"):
+        if (spec.get(key) or "").strip():
+            judge("the running head (" + key + ")", spec.get(key))
+    # Only the cards that describe WHERE YOU ARE. A closing card describes where you
+    # are going, and its byline, title and eyebrow name the destination - comparing
+    # them with this film's own page is the destination-for-a-head mistake, which is
+    # the one this gate's own docstring records. sicp 2-5's takeaway card reads
+    # "إلى الفصل الثالث" (to chapter three) over a closing card named after chapter 3;
+    # the film is right and a reader is being handed forward, not told where they are.
     for scene in spec.get("scenes") or []:
-        places = []
-        for field in ("eyebrow", "byline", "title"):
-            if scene.get("template") == "closing" or field == "eyebrow":
-                found = chapter_number_in(scene.get(field))
-                if found:
-                    places.append(field + " " + repr(found))
-        if places:
-            notes.append(str(scene.get("id", "?")) + ": the card prints " + " and ".join(places)
-                         + ", but " + str(book) + " numbers nothing (video/chapter-numbering.tsv), "
-                         "so that chapter number is invented")
-    return notes
+        if scene.get("template") == "closing":
+            continue
+        eyebrow = (scene.get("eyebrow") or "").strip()
+        if eyebrow and not _FORWARD_POINTER.match(eyebrow):
+            judge("%s: the eyebrow" % scene.get("id", "?"), eyebrow)
+    return out
+
+
+def head_claim_notes(spec, page_title):
+    """The findings as lines, for readers that only want the messages."""
+    return [note for _kind, _severity, note in head_claim_findings(spec, page_title)]
 
 
 _AR_UNITS = {

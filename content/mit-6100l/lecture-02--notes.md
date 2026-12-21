@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-02
 slug: notes
 lang: ar
-title: "Lecture 2: Strings, input/output, and branching (المحاضرة 2: شرائح السلاسل النصية والإدخال/الإخراج والتفريع كاملة)"
+title: "Lecture 2: Strings, input/output, and branching (المحاضرة 2: النصوص، والإدخال/الإخراج، والتفرّع)"
 ---
 
 # Strings, input/output, and branching (المحاضرة 2: السلاسل النصية والإدخال/الإخراج والتفريع)

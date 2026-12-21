@@ -95,7 +95,6 @@
    "title": "تهيئة CORS",
    "title_en": "CORS Configuration",
    "title_px": 88,
-   "byline": "القسم التالي · تهيئة CORS",
    "url": "/book/kinney/aws/api-gateway-cors-configuration/",
    "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي ننتقل إلى تهيئة CORS.",

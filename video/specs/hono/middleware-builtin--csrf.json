@@ -89,7 +89,6 @@
    "eyebrow_en": "Next",
    "title": "برمجية وسيطة ETag",
    "title_en": "ETag Middleware",
-   "byline": "الفيديو السابع عشر · برمجية وسيطة ETag",
    "url": "/book/hono/middleware-builtin/etag/",
    "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
    "narration": "ثم ننتقل إلى وسيط ETag.",

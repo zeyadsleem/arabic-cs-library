@@ -94,7 +94,6 @@
    "eyebrow_en": "Next",
    "title": "عمليات خطة التنفيذ في Db2 (LUW)",
    "title_en": "Db2 (LUW) Execution Plan Operations",
-   "byline": "عمليات خطة التنفيذ في Db2 (LUW)",
    "url": "/book/use-the-index-luke/sql-explain-plan-db2-operations/index/",
    "note": "Use The Index, Luke — use-the-index-luke.com (كل الحقوق محفوظة — Markus Winand) · هذه ترجمة عربية غير رسمية",
    "narration": "بهذا نغلق درس استخراج الخطة. وفي الصفحة التالية ننتقل إلى قراءة العمليات التي تظهر في الخطة، وما تعنيه كل واحدة منها.",

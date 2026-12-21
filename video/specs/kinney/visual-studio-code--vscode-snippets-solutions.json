@@ -95,7 +95,6 @@
    "title": "أمن الويب",
    "title_en": "Web Security",
    "title_px": 88,
-   "byline": "القسم التالي · أمن الويب",
    "url": "/book/kinney/web-security/index/",
    "note": "Visual Studio Code — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "بهذا تُغلق رحلة المقاطع: من prefix و body إلى المتغيّرات و regex، وقد صار عندك ما يكفي لتكتب مقاطعك بنفسك. ويليها في الكتاب فصل أمن الويب.",

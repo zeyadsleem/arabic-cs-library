@@ -3,7 +3,7 @@
  "book": "crafting-interpreters",
  "title": "Control Flow (التحكّم في المسار)",
  "head_left": "Crafting Interpreters (صناعة المفسّرات)",
- "head_right": "Chapter 15 · Control Flow (الفصل الخامس عشر: التحكّم في المسار)",
+ "head_right": "Control Flow (التحكّم في المسار)",
  "voice": {
   "name": "Achird",
   "register": "فصحى تعليمية هادئة"
@@ -173,7 +173,6 @@
    "title": "تحليل التعبيرات",
    "title_en": "Parsing Expressions",
    "title_px": 96,
-   "byline": "الفصل السادس عشر · تحليل التعبيرات",
    "url": "/book/crafting-interpreters/parsing-expressions/index",
    "note": "Crafting Interpreters — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
    "narration": "ثم ننتقل إلى المحلّل: كيف تُقرأ التعبيرات التي تتداخل، وكيف تُحلّ الأسبقية بين عواملها.",

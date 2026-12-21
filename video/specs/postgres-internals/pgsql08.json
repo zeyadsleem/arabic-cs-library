@@ -134,7 +134,6 @@
    "eyebrow_en": "Next",
    "title": "سجل ما قبل الكتابة (WAL)",
    "title_en": "Write Ahead Logging",
-   "byline": "سجل ما قبل الكتابة (WAL)",
    "url": "/book/postgres-internals/pgsql09/index/",
    "note": "The Internals of PostgreSQL — Hironobu Suzuki (كل الحقوق محفوظة)",
    "narration": "ثم ننتقل إلى سجل ما قبل الكتابة.",

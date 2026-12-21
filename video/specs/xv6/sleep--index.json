@@ -3,7 +3,7 @@
  "book": "xv6",
  "title": "Sleep and Wakeup (النوم والإيقاظ)",
  "head_left": "xv6: A Simple, Unix-like Teaching Operating System (نظام يونكس تعليمي)",
- "head_right": "Chapter 9 (الفصل التاسع)",
+ "head_right": "Sleep and Wakeup (النوم والإيقاظ)",
  "voice": {
   "name": "Achird",
   "register": "فصحى تعليمية هادئة"
@@ -142,7 +142,6 @@
    "eyebrow_en": "Next",
    "title": "نظام الملفات",
    "title_en": "File system",
-   "byline": "الفصل العاشر",
    "url": "/book/xv6/fs/index/",
    "note": "xv6 — نظام يونكس تعليمي — Russ Cox, Frans Kaashoek and Robert Morris (MIT) · الترجمة العربية · opensource.org/licenses/MIT",
    "narration": "في الفصل التالي أكبر بنية في النظام: نظام الملفات.",

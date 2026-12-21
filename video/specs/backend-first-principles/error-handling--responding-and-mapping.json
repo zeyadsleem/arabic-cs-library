@@ -172,7 +172,6 @@
    "title": "ما هي الإعدادات وما ليست هي",
    "title_en": "What configuration is, and what it is not",
    "title_px": 56,
-   "byline": "الفيديو السابع عشر · إدارة الإعدادات بمستوى الإنتاج",
    "url": "/book/backend-first-principles/configuration/index/",
    "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
    "narration": "ينتهي الفصل هنا. في الفصل التالي ينتقل السؤال من الأخطاء إلى ما يسبّب أكثرها: الإعدادات، وما هي وما ليست.",

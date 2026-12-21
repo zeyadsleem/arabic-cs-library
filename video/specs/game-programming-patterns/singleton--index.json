@@ -126,7 +126,6 @@
    "eyebrow_en": "Next",
    "title": "الحالة",
    "title_en": "We've All Been There",
-   "byline": "الحالة",
    "url": "/book/game-programming-patterns/state/index/",
    "note": "أنماط برمجة الألعاب — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · الترجمة العربية · creativecommons.org/licenses/by-nc-nd/4.0",
    "narration": "في الفصل القادم ننتقل إلى الحالة: آلات الحالات المنتهية، ومتى يصير النمط أنسب من التعداد.",

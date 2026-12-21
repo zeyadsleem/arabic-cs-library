@@ -165,7 +165,6 @@
       "title": "تحديد المعدل",
       "title_en": "Rate Limit",
       "title_px": 96,
-      "byline": "الصفحة التالية · تحديد المعدل",
       "url": "/book/better-auth/concepts/rate-limit/",
       "note": "Better Auth — مصادقة شاملة لـ TypeScript — Bereket Engida (MIT) · الترجمة العربية · github.com/better-auth/better-auth/blob/main/LICENSE",
       "id": "better-auth-concepts-plugins-closing",

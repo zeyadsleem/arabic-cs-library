@@ -94,7 +94,6 @@
    "eyebrow_en": "Next",
    "title": "نظرة عامة على الجزء الرابع",
    "title_en": "Introduction to the deployment",
-   "byline": "الدرس التالي · نظرة عامة على الجزء الرابع",
    "url": "/book/go-tasker/part4/index/",
    "note": "Production Ready Task Management Backend in Go — Sriniously ؛ الترجمة العربية: المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
    "narration": "بهذا ينتهي الجزء الثالث: المرفقات والبريد والطابور والمهام المجدولة تعمل. في الجزء الرابع نختبر وننشر ونراقب.",

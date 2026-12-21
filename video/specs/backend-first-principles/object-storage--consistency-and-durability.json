@@ -172,7 +172,6 @@
    "title": "الكتابة المشروطة تمنع المحو الصامت",
    "title_en": "Conditional writes and silent overwrites",
    "title_px": 56,
-   "byline": "القسم التالي · الكتابة المشروطة تمنع المحو الصامت",
    "url": "/book/backend-first-principles/object-storage/conditional-writes/",
    "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي تأتي الطبقة التي تحمي من الكتابة الخاطئة: شرط يُرفق بالكتابة فتُرفض إن لم يتحقّق، بدل أن تمحو ما كان سليمًا.",

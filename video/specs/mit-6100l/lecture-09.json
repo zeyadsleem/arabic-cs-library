@@ -3,7 +3,7 @@
   "book": "mit-6100l",
   "title": "Lecture 9: Lambda, Tuples and Lists (المحاضرة 9: دوال Lambda والصفوف والقوائم)",
   "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
-  "head_right": "Lecture 9 · Lambda, Tuples and Lists",
+  "head_right": "Lecture 9 · Lists (دوال Lambda، والصفوف (Tuples)، والقوائم)",
   "voice": {
     "name": "Achird",
     "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
@@ -210,10 +210,9 @@
       "template": "closing",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
-      "title": "المحاضرة 10: القوائم وقابلية التغيير",
+      "title": "القوائم وقابلية التغيير",
       "title_en": "Mutability",
       "title_px": 88,
-      "byline": "الفيديو العاشر · المحاضرة 10: القوائم وقابلية التغيير",
       "url": "/book/mit-6100l/lecture-10/index/",
       "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
       "id": "mit-6100l-l09-p10",

@@ -142,7 +142,6 @@
       "eyebrow_en": "Next",
       "title": "الطوابير",
       "title_en": "Queues",
-      "byline": "الفصل التالي · الطوابير",
       "url": "/book/learn-ocaml/queues/index/",
       "note": "تعلّم البرمجة بلغة OCaml — Sylvain Conchon and Jean-Christophe Filliâtre · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 4.0)",
       "narration": "في الفصل القادم ننتقل إلى الطوابير: أمرية ودائمة، وعادية وبأولوية.",

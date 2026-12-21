@@ -92,7 +92,6 @@
    "title": "التحقق عبر DNS مقابل التحقق عبر البريد الإلكتروني",
    "title_en": "DNS Validation vs. Email Validation",
    "title_px": 88,
-   "byline": "القسم التالي · التحقق عبر DNS مقابل التحقق عبر البريد الإلكتروني",
    "url": "/book/kinney/aws/dns-validation-vs-email-validation/",
    "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي المقارنة بين طريقتي التحقّق: التحقق عبر DNS مقابل التحقق عبر البريد الإلكتروني.",

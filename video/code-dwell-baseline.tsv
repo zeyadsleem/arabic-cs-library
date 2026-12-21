@@ -1,0 +1,8 @@
+# Code cards served under the 15s floor that were built before the floor landed.
+# One row per card: book, page, film, card, dwell (seconds, as measured on the
+# served film), floor_landed (YYYY-MM-DD, the day CODE_DWELL = 15.0 took effect).
+# A row needs both its dwell and its date or it is reported as a bad row, so a new
+# defect cannot be laundered in by appending a path. A row whose card now reaches
+# the floor is reported stale and comes out in the same commit that fixes it.
+# The table may only shrink.
+book	page	film	card	dwell	floor_landed

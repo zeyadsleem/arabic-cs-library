@@ -158,7 +158,6 @@
    "eyebrow_en": "Next",
    "title": "نمذجة زمن التنفيذ",
    "title_en": "Modeling running time",
-   "byline": "نمذجة زمن التنفيذ",
    "url": "/book/introtcs/lec_11_running_time/index/",
    "note": "Introduction to Theoretical Computer Science — Boaz Barak (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
    "narration": "في الفصل القادم ننتقل إلى نمذجة زمن التنفيذ: كيف يُعرَّف الزمن رسميًّا، وما معنى زمن متعدّد الحدود.",

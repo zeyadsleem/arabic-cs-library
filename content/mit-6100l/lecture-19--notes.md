@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-19
 slug: notes
 lang: ar
-title: "Inheritance (المحاضرة 19: الوراثة)"
+title: "Lecture 19: Inheritance (المحاضرة 19: الوراثة)"
 ---
 
 ## Sources, attribution and license (المصادر والنسبة والترخيص)

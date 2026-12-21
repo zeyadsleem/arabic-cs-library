@@ -219,7 +219,6 @@
       "title": "حوار: الأنظمة الموزّعة، خلاصة",
       "title_en": "Chapter 51 Dialogue: Distributed Systems (Summary)",
       "title_px": 96,
-      "byline": "الفصل الحادي والخمسون · حوار: الأنظمة الموزّعة، خلاصة",
       "url": "/book/ostep/dist-dialogue/index/",
       "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
       "narration": "بهذا تُغلق الأنظمة الموزّعة على نظامين: أحدهما بلا حالة، والآخر يجرؤ على التخزين الكامل. ويبقى أن نجمع الخيوط في حوار ختامي.",

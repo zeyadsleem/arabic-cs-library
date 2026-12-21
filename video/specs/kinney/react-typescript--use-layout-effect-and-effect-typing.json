@@ -95,7 +95,6 @@
    "title": "useOptimistic والتحديثات المتفائلة ذات الأنواع",
    "title_en": "useOptimistic and Typed Optimistic Updates",
    "title_px": 72,
-   "byline": "القسم التالي · useOptimistic والتحديثات المتفائلة ذات الأنواع",
    "url": "/book/kinney/react-typescript/useoptimistic-typed-optimism/",
    "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي ننتقل إلى التفاؤل المحدَّد الأنواع.",

@@ -119,7 +119,6 @@
    "eyebrow_en": "Next",
    "title": "النسخ المتماثل المنطقي",
    "title_en": "Logical Replication",
-   "byline": "النسخ المتماثل المنطقي",
    "url": "/book/postgres-internals/pgsql12/index/",
    "note": "The Internals of PostgreSQL — Hironobu Suzuki (كل الحقوق محفوظة)",
    "narration": "ثم ننتقل إلى النسخ المتماثل المنطقي.",

@@ -855,6 +855,13 @@
     "text": "وفي الصفحة التالية ننتقل إلى CLI: أداة س"
    }
   ],
+  "/book/crafting-interpreters/scanning/index/": [
+   {
+    "scene": "crafting-interpreters-scanning-p07",
+    "rule": "narration_waw",
+    "text": "وبهذا ينتهي الفصل الأول. وفي القسم التال"
+   }
+  ],
   "/book/crafting-interpreters/the-lox-language/index/": [
    {
     "scene": "crafting-interpreters-the-lox-language-p04",
@@ -870,11 +877,6 @@
     "scene": "crafting-interpreters-the-lox-language-p09",
     "rule": "narration_waw",
     "text": "وفي الطريق الآخر أصناف بوراثة مفردة. cla"
-   },
-   {
-    "scene": "crafting-interpreters-the-lox-language-p11",
-    "rule": "narration_waw",
-    "text": "والخطوة التالية هي الفحص: كيف يتحوّل نصّ"
    }
   ],
   "/book/crypto-101/exclusive-or/index/": [

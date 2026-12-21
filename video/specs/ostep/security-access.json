@@ -199,7 +199,6 @@
       "title": "التعمية",
       "title_en": "Cryptography",
       "title_px": 96,
-      "byline": "الفصل السادس والخمسون · التعمية",
       "url": "/book/ostep/security-crypto/index/",
       "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
       "narration": "بهذا عرفنا كيف يقرّر النظام من يمرّ ومن يُمنع. ويبدأ الفصل التالي بالأداة التي تحمي ما يُنقل ويُخزَّن: التعمية، وما يمكن أن تعد به وما لا تعد.",

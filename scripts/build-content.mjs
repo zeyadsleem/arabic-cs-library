@@ -347,7 +347,7 @@ const run = () => {
   const pageSource = (bookId, chapterKey, slug) =>
     pageSourceByBook.get(bookId)?.get(`${chapterKey}--${slug}`) || undefined;
 
-  const emitSection = (book, chapter, slug, title, html, source) => {
+  const emitSection = (book, chapter, slug, title, html, name, source) => {
     html = resolveImages(html);
     const entry = {
       book: book.id, chapter: chapter.key, chapterTitle: chapter.titleAr || chapter.title,
@@ -358,6 +358,11 @@ const run = () => {
       ...(source ? { source } : {}),
       html,
     };
+    // The page's card name, when it declares one. For the closing-card renderer and
+    // the gate that judges it, and for nothing else: it must never reach the title
+    // tag, the h1, a listing, the sitemap, the search index or an og: tag, which is
+    // why it is carried here as its own field and never substituted for `title`.
+    if (typeof name === 'string' && name.trim()) entry.name = name.trim();
     fs.writeFileSync(
       path.join(generatedDir, 'sections', `${book.id}__${chapter.key}--${slug}.json`),
       JSON.stringify(entry)
@@ -481,7 +486,8 @@ const run = () => {
         html = dedupeIds(html);
         html = withBasePath(html);
 
-        emitSection(book, chapterEntry, slug, pageTitle, html, data.source || pageSource(book.id, chapterEntry.key, slug));
+        emitSection(book, chapterEntry, slug, pageTitle, html, data.name,
+          data.source || pageSource(book.id, chapterEntry.key, slug));
         count += 1;
       }
 

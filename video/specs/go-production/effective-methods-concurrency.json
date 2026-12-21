@@ -150,7 +150,6 @@
    "title": "OpenAPI وتوليد التوثيق",
    "title_en": "OpenAPI and Docs Generation",
    "title_px": 88,
-   "byline": "القسم التالي · OpenAPI وتوليد التوثيق",
    "url": "/book/go-production/go/openapi",
    "note": "Production grade Go from scratch — Sriniously (YouTube playlist) (المصدر لا يذكر ترخيصًا)",
    "id": "go-production-effective-methods-concurrency-p07",

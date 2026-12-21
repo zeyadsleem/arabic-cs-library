@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-22
 slug: notes
 lang: ar
-title: "Big Oh and Theta (المحاضرة 22: الصنف O الكبير والصنف ثيتا)"
+title: "Lecture 22: Big Oh and Theta (المحاضرة 22: الصنف O الكبير والصنف ثيتا)"
 ---
 
 ## Sources, attribution and license (المصادر والنسبة والترخيص)

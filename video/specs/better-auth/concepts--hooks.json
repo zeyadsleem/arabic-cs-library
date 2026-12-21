@@ -146,7 +146,6 @@
       "title": "بروتوكول OAuth",
       "title_en": "OAuth",
       "title_px": 96,
-      "byline": "الصفحة التالية · بروتوكول OAuth",
       "url": "/book/better-auth/concepts/oauth/",
       "note": "Better Auth — مصادقة شاملة لـ TypeScript — Bereket Engida (MIT) · الترجمة العربية · github.com/better-auth/better-auth/blob/main/LICENSE",
       "id": "better-auth-concepts-hooks-closing",

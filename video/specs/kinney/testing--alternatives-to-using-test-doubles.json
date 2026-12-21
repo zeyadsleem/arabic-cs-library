@@ -97,7 +97,6 @@
       "title": "حقن الاعتماديات",
       "title_en": "Dependency Injection",
       "title_px": 88,
-      "byline": "القسم التالي · حقن الاعتماديات",
       "url": "/book/kinney/testing/dependency-injection/",
       "note": "Introduction to Testing — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
       "narration": "في الصفحة التالية: حقن الاعتماديات، أي النمط الذي يجعل الاستغناء عن البدائل ممكنًا.",

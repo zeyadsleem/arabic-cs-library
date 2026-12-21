@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-04
 slug: notes
 lang: ar
-title: "Lecture 4: Loops over strings, guess-and-check, binary (المحاضرة 4: شرائح التكرار على السلاسل والتخمين والبحث وشروح الثنائية كاملة)"
+title: "Lecture 4: Loops over strings, guess-and-check, binary (المحاضرة 4: التكرارات على النصوص، والتخمين والتحقّق، والأعداد الثنائية)"
 ---
 
 # Loops over strings, guess-and-check, binary (المحاضرة 4: التكرار على السلاسل النصية والتخمين والاختبار والبحث الثنائي)

@@ -172,7 +172,6 @@
    "title": "ما يحدث فعلًا حين تُوقف خادمك",
    "title_en": "What really happens when you stop a server",
    "title_px": 56,
-   "byline": "الفيديو التاسع عشر · الإيقاف اللطيف للخادم",
    "url": "/book/backend-first-principles/graceful-shutdown/index/",
    "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
    "narration": "ينتهي الفصل هنا. في الفصل التالي ينتقل السؤال إلى لحظة الإيقاف: ما يحدث فعلًا حين تُطلب من الخادم أن يتوقّف، ولماذا لا يكفي أن يُقتل.",

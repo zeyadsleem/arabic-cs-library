@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-05
 slug: notes
 lang: ar
-title: "Lecture 5: Floats and approximation methods (المحاضرة 5: شرائح الأعداد العشرية وطرق التقريب كاملة)"
+title: "Lecture 5: Floats and approximation methods (المحاضرة 5: الأعداد العشرية العائمة وطرق التقريب)"
 ---
 
 # Floats and approximation methods (المحاضرة 5: الأعداد العشرية وطرق التقريب)

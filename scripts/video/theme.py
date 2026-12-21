@@ -146,7 +146,18 @@ HEAD = HEAD_TMPL.format(left=DEFAULT_HEAD_LEFT, right=DEFAULT_HEAD_RIGHT)
 # keeps the title, and a head that was nothing but a claim empties and leaves the book name on
 # the other side of the band rather than taking the header with it.
 CHAPTER_CLAIM = re.compile(r"^(?:Chapter|Lecture|Part|Section|\u0627\u0644\u0641\u0635\u0644|\u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629|\u0627\u0644\u0642\u0633\u0645|\u0627\u0644\u062c\u0632\u0621)(?![\u0621-\u064A])")
-ARABIC_CLAIM_PAREN = re.compile(r"\s*\(\s*(?:\u0627\u0644\u0641\u0635\u0644|\u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629|\u0627\u0644\u0642\u0633\u0645|\u0627\u0644\u062c\u0632\u0621)\s+[^)]*\)\s*")
+# A bracket that opens with a positional label carries two things: the label and its number,
+# and the name that follows. Only the first is a claim. The earlier form removed the whole
+# bracket, which on a page titled "Lecture 2: Strings, ... (المحاضرة 2: النصوص، والإدخال/الإخراج،
+# والتفرّع)" deleted the translation and left an English-only head on an Arabic card. The
+# label and its number go; everything after the colon stays.
+ARABIC_CLAIM_PAREN = re.compile(
+    r"\s*\(\s*(?:\u0627\u0644\u0641\u0635\u0644|\u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629|"
+    r"\u0627\u0644\u0642\u0633\u0645|\u0627\u0644\u062c\u0632\u0621)\s+[^):]*:\s*")
+# A bracket that is only the claim has no name to keep.
+ARABIC_CLAIM_ONLY = re.compile(
+    r"\s*\(\s*(?:\u0627\u0644\u0641\u0635\u0644|\u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629|"
+    r"\u0627\u0644\u0642\u0633\u0645|\u0627\u0644\u062c\u0632\u0621)\s+[^)]*\)\s*")
 
 
 def without_chapter_number(text):
@@ -158,7 +169,10 @@ def without_chapter_number(text):
         first, rest = t.split("\u00b7", 1)
         if CHAPTER_CLAIM.match(first.strip()) and rest.strip():
             return rest.strip()
-    stripped = ARABIC_CLAIM_PAREN.sub(" ", t).strip()
+    # Strip the label inside a bracket first, so its translation survives; then any bracket
+    # that was nothing but the claim.
+    t = ARABIC_CLAIM_PAREN.sub(" (", t)
+    stripped = ARABIC_CLAIM_ONLY.sub(" ", t).strip()
     if stripped != t:
         t = stripped
     m = re.match(r"^(?:Chapter|Lecture|Part|Section)\s+[^\s:\u00b7\u2014-]+[:\u00b7\u2014-]?\s*(.*)$", t)

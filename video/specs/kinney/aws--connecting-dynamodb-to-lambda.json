@@ -95,7 +95,6 @@
    "title": "تمرين: بناء واجهة API للبيانات باستخدام DynamoDB",
    "title_en": "Exercise: Build a Data API with DynamoDB",
    "title_px": 88,
-   "byline": "القسم التالي · تمرين: بناء واجهة API للبيانات باستخدام DynamoDB",
    "url": "/book/kinney/aws/dynamodb-lambda-exercise/",
    "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي ننتقل إلى تمرين: بناء واجهة API للبيانات باستخدام DynamoDB.",

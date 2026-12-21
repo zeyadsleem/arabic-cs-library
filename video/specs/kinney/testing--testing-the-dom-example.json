@@ -81,7 +81,6 @@
       "title": "اختبار التخزين المحلي",
       "title_en": "Testing Local Storage",
       "title_px": 88,
-      "byline": "القسم التالي · اختبار التخزين المحلي",
       "url": "/book/kinney/testing/testing-local-storage/",
       "note": "Introduction to Testing — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
       "narration": "في الصفحة التالية: اختبار التخزين المحلي، أي كيف تُختبر حالة تعيش خارج الصفحة.",

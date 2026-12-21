@@ -3,7 +3,7 @@
  "book": "crafting-interpreters",
  "title": "Classes (الأصناف)",
  "head_left": "Crafting Interpreters (صناعة المفسّرات)",
- "head_right": "Chapter 10 · Classes (الفصل العاشر: الأصناف)",
+ "head_right": "Classes (الأصناف)",
  "voice": {
   "name": "Achird",
   "register": "فصحى تعليمية هادئة"
@@ -173,7 +173,6 @@
    "title": "الأصناف والنسخ",
    "title_en": "Classes and Instances",
    "title_px": 96,
-   "byline": "الفصل الحادي عشر · الأصناف والنسخ",
    "url": "/book/crafting-interpreters/classes-and-instances/index",
    "note": "Crafting Interpreters — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
    "narration": "ثم نعود إلى C: كيف يُمثَّل الصنف والنسخة في clox، وكيف تُقرأ الخصائص وتُكتب.",

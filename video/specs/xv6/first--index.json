@@ -3,7 +3,7 @@
  "book": "xv6",
  "title": "Operating system organization (تنظيم نظام التشغيل)",
  "head_left": "xv6: A Simple, Unix-like Teaching Operating System (نظام يونكس تعليمي)",
- "head_right": "Chapter 2 (الفصل الثاني)",
+ "head_right": "Operating system organization (تنظيم نظام التشغيل)",
  "voice": {
   "name": "Achird",
   "register": "فصحى تعليمية هادئة"
@@ -174,7 +174,6 @@
    "eyebrow_en": "Next",
    "title": "جداول الصفحات",
    "title_en": "Page tables",
-   "byline": "الفصل الثالث",
    "url": "/book/xv6/mem/index/",
    "note": "xv6 — نظام يونكس تعليمي — Russ Cox, Frans Kaashoek and Robert Morris (MIT) · الترجمة العربية · opensource.org/licenses/MIT",
    "narration": "في الفصل التالي الآلية التي تمنح كل عملية ذاكرتها الخاصة: جداول الصفحات.",

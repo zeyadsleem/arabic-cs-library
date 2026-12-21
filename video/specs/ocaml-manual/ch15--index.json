@@ -94,7 +94,6 @@
       "eyebrow_en": "Next",
       "title": "الترجمة إلى الشيفرة الأصلية (ocamlopt)",
       "title_en": "16 Native-code compilation (ocamlopt)",
-      "byline": "الفصل التالي · الترجمة إلى الشيفرة الأصلية (ocamlopt)",
       "url": "/book/ocaml-manual/ch16/index/",
       "note": "دليل لغة OCaml — Xavier Leroy, Damien Doligez, Alain Frisch, Jacques Garrigue, Didier Rémy, KC Sivaramakrishnan and Jérôme Vouillon, INRIA · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 4.0)",
       "narration": "في الفصل القادم ننتقل إلى الترجمة إلى الشيفرة الأصلية: كيف تُترجم إلى شيفرة آلة، وما الفرق عن الشيفرة البايتية.",

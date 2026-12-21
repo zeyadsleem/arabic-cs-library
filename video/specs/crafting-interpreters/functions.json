@@ -3,7 +3,7 @@
  "book": "crafting-interpreters",
  "title": "Functions (الدوال)",
  "head_left": "Crafting Interpreters (صناعة المفسّرات)",
- "head_right": "Chapter 19 · Functions (الفصل التاسع عشر: الدوال)",
+ "head_right": "Functions (الدوال)",
  "voice": {
   "name": "Achird",
   "register": "فصحى تعليمية هادئة"
@@ -173,7 +173,6 @@
    "title": "الاستدعاءات والدوال",
    "title_en": "Calls and Functions",
    "title_px": 96,
-   "byline": "الفصل العشرون · الاستدعاءات والدوال",
    "url": "/book/crafting-interpreters/calls-and-functions/index",
    "note": "Crafting Interpreters — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
    "narration": "ثم نعيد البناء في C: كائنات الدوال، وإطارات الاستدعاء، وكيف تُصرَّف الدالّة إلى قطعة.",

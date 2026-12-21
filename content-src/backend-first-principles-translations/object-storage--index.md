@@ -1,5 +1,6 @@
 ---
 title: "Why a local disk cannot hold your uploads (لماذا لا يكفي قرص الخادم)"
+name: "أنواع التخزين"
 ---
 
 ## The path everyone starts with when uploading a file (المسار الذي يبدأ به كل من يرفع ملفًا)

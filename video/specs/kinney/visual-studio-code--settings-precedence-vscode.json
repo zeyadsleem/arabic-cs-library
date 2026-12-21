@@ -95,7 +95,6 @@
    "title": "إعداد حاوية تطوير",
    "title_en": "Setting Up a Dev Container",
    "title_px": 88,
-   "byline": "القسم التالي · إعداد حاوية تطوير",
    "url": "/book/kinney/visual-studio-code/using-dev-containers-in-vscode/",
    "note": "Visual Studio Code — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي ننتقل إلى إعداد حاوية تطوير.",

@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-21
 slug: notes
 lang: ar
-title: "Timing programs, counting operations (شرائح المحاضرة 21: توقيت البرامج وعدّ العمليات)"
+title: "Lecture 21: Timing Programs, Counting Operations (المحاضرة 21: قياس زمن البرامج وعدّ العمليات)"
 ---
 
 **المصادر الأصلية:** [الشرائح الرسمية](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/mit6_100l_f22_lec21.pdf)، و[ملف الكود الرسمي](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/mit6_100l_f22_lec21_code.py).

@@ -180,7 +180,6 @@
       "title": "تنفيذ نظم الملفات",
       "title_en": "Chapter 40 File System Implementation",
       "title_px": 96,
-      "byline": "الفصل الأربعون · تنفيذ نظم الملفات",
       "url": "/book/ostep/file-implementation/index/",
       "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
       "narration": "بهذا صارت الواجهة واضحة: ملفات وأدلّة وواصفات وإزاحات. والسؤال التالي هو كيف يبني نظام التشغيل هذا كله فوق قطاعات القرص، وهو موضوع الفصل التالي.",

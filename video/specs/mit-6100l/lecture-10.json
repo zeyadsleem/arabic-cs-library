@@ -3,7 +3,7 @@
   "book": "mit-6100l",
   "title": "Mutability (المحاضرة 10: القوائم وقابلية التغيير)",
   "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
-  "head_right": "Lecture 10 · Mutability",
+  "head_right": "Lecture 10 · Mutability (القوائم وقابلية التغيير)",
   "voice": {
     "name": "Achird",
     "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
@@ -203,9 +203,8 @@
       "template": "closing",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
-      "title": "المحاضرة 11: الأسماء المستعارة (Aliasing) والاستنساخ",
+      "title": "الأسماء المستعارة (Aliasing) والاستنساخ",
       "title_px": 80,
-      "byline": "الفيديو الحادي عشر · Cloning (المحاضرة 11",
       "url": "/book/mit-6100l/lecture-11/index/",
       "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
       "id": "mit-6100l-l10-p10",

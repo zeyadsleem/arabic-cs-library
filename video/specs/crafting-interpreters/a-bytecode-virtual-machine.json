@@ -3,7 +3,7 @@
  "book": "crafting-interpreters",
  "title": "A Bytecode Virtual Machine (آلة افتراضية لشيفرة البايت)",
  "head_left": "Crafting Interpreters (صناعة المفسّرات)",
- "head_right": "Chapter 25 · A Bytecode Virtual Machine (الفصل الخامس والعشرون: آلة افتراضية لشيفرة البايت)",
+ "head_right": "A Bytecode Virtual Machine (آلة افتراضية لشيفرة البايت)",
  "voice": {
   "name": "Achird",
   "register": "فصحى تعليمية هادئة"
@@ -116,7 +116,6 @@
    "title": "قطع شيفرة البايت",
    "title_en": "Chunks of Bytecode",
    "title_px": 96,
-   "byline": "الفصل السادس والعشرون · قطع شيفرة البايت",
    "url": "/book/crafting-interpreters/chunks-of-bytecode/index",
    "note": "Crafting Interpreters — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
    "narration": "الخطوة الأولى أن نعرف لماذا شيفرة البايت، وما البدائل التي رفضناها.",

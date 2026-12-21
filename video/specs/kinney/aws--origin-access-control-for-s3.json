@@ -95,7 +95,6 @@
    "title": "سلوكات التخزين المؤقت وعمليات الإبطال",
    "title_en": "Cache Behaviors and Invalidations",
    "title_px": 88,
-   "byline": "القسم التالي · سلوكات التخزين المؤقت وعمليات الإبطال",
    "url": "/book/kinney/aws/cache-behaviors-and-invalidations/",
    "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي ننتقل إلى سلوكات التخزين المؤقت وعمليات الإبطال.",

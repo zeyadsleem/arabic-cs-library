@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-10
 slug: notes
 lang: ar
-title: "Lists, Mutability (المحاضرة 10: القوائم وقابلية التغيير)"
+title: "Mutability (المحاضرة 10: القوائم وقابلية التغيير)"
 ---
 
 ## Sources, attribution and license (المصادر والنسبة والترخيص)

@@ -3,7 +3,7 @@
  "book": "crafting-interpreters",
  "title": "Types of Values (أنواع القيم)",
  "head_left": "Crafting Interpreters (صناعة المفسّرات)",
- "head_right": "Chapter 4 · Types of Values (الفصل الرابع: أنواع القيم)",
+ "head_right": "Types of Values (أنواع القيم)",
  "voice": {
   "name": "Achird",
   "register": "فصحى تعليمية هادئة"
@@ -154,7 +154,6 @@
    "title": "التحليل المعجمي",
    "title_en": "Scanning",
    "title_px": 96,
-   "byline": "فيديو الفصل · الفحص (التحليل المعجمي)",
    "url": "/book/crafting-interpreters/scanning/index",
    "note": "Crafting Interpreters — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
    "narration": "بعد أن صار للقيم أنواع، نعود إلى البداية: كيف يتحوّل نصّ الشيفرة إلى رموز، محرفًا محرفًا.",

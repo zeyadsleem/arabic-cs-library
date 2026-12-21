@@ -97,7 +97,6 @@
       "title": "تمرين: إعداد توزيع CloudFront",
       "title_en": "Exercise: Set Up a CloudFront Distribution",
       "title_px": 88,
-      "byline": "القسم التالي · تمرين: إعداد توزيع CloudFront",
       "url": "/book/kinney/aws/cloudfront-distribution-exercise/",
       "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
       "narration": "في الصفحة التالية: تمرين إعداد توزيع CloudFront، حيث تُنشئ التوزيع بيدك خطوة خطوة.",

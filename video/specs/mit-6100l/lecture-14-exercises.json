@@ -3,7 +3,7 @@
   "book": "mit-6100l",
   "title": "Finger Exercises, dictionaries (المحاضرة 14: تمارين الأصابع وحلولها — القواميس)",
   "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
-  "head_right": "Lecture 14 of 26 (المحاضرة 14 من 26)",
+  "head_right": "Finger Exercises, dictionaries (تمارين الأصابع وحلولها — القواميس)",
   "voice": {
     "name": "Achird",
     "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
@@ -94,9 +94,8 @@
       "id": "mit-6100l-l14e-p05",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
-      "title": "المحاضرة 15: الاستدعاء الذاتي",
+      "title": "الاستدعاء الذاتي",
       "title_en": "Lecture 15: Recursion",
-      "byline": "الفيديو الخامس عشر · المحاضرة 15: الاستدعاء الذاتي",
       "url": "/book/mit-6100l/lecture-15/index/",
       "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
       "narration": "في المحاضرة التالية ننتقل إلى الاستدعاء الذاتي.",

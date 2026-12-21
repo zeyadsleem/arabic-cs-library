@@ -3,7 +3,7 @@
  "book": "crafting-interpreters",
  "title": "Global Variables (المتغيّرات العامة)",
  "head_left": "Crafting Interpreters (صناعة المفسّرات)",
- "head_right": "Chapter 29 · Global Variables (الفصل التاسع والعشرون: المتغيّرات العامة)",
+ "head_right": "Global Variables (المتغيّرات العامة)",
  "voice": {
   "name": "Achird",
   "register": "فصحى تعليمية هادئة"
@@ -135,7 +135,6 @@
    "title": "جداول التجزئة",
    "title_en": "Hash Tables",
    "title_px": 96,
-   "byline": "الفصل الثلاثون · جداول التجزئة",
    "url": "/book/crafting-interpreters/hash-tables/index",
    "note": "Crafting Interpreters — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
    "narration": "ثم نبني ما يحتاجه كلّ ذلك: جدول تجزئة حقيقي، ودوالّ تجزئة، وتدويل النصوص.",

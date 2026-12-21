@@ -3,7 +3,7 @@
   "book": "mit-6100l",
   "title": "Finger exercises, lecture 6 (المحاضرة ٦: تمرين الأصابع وحلّه الرسمي)",
   "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
-  "head_right": "Lecture 6 of 26 (المحاضرة 6 من 26)",
+  "head_right": "Finger exercises, lecture 6 (تمرين الأصابع وحلّه الرسمي)",
   "voice": {
     "name": "Achird",
     "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
@@ -94,9 +94,8 @@
       "id": "mit-6100l-l06e-p05",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
-      "title": "المحاضرة 7: التفكيك والتجريد والدوال",
+      "title": "التفكيك والتجريد والدوال",
       "title_en": "Lecture 7: Decomposition, abstraction, functions",
-      "byline": "الفيديو السابع · المحاضرة 7: التفكيك والتجريد والدوال",
       "url": "/book/mit-6100l/lecture-07/index/",
       "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
       "narration": "في المحاضرة التالية ننتقل إلى التفكيك والتجريد والدوال.",

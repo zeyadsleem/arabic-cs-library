@@ -150,7 +150,6 @@
    "title": "ORM أم SQL مباشر",
    "title_en": "ORMs vs raw SQL",
    "title_px": 96,
-   "byline": "القسم التالي · ORM أم SQL مباشر",
    "url": "/book/go-production/go/orms-vs-sql",
    "note": "Production grade Go from scratch — Sriniously (YouTube playlist) (المصدر لا يذكر ترخيصًا)",
    "id": "go-production-errors-and-structure-p07",

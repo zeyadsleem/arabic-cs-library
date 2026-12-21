@@ -3,7 +3,7 @@
  "book": "crafting-interpreters",
  "title": "Garbage Collection (جمع النفايات)",
  "head_left": "Crafting Interpreters (صناعة المفسّرات)",
- "head_right": "Chapter 32 · Garbage Collection (الفصل الثاني والثلاثون: جمع النفايات)",
+ "head_right": "Garbage Collection (جمع النفايات)",
  "voice": {
   "name": "Achird",
   "register": "فصحى تعليمية هادئة"
@@ -173,7 +173,6 @@
    "title": "الملحق الأول",
    "title_en": "Appendix I: Lox Grammar",
    "title_px": 96,
-   "byline": "الملحق الأول",
    "url": "/book/crafting-interpreters/appendix-i/index",
    "note": "Crafting Interpreters — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
    "narration": "ثم نغلق اللغة بقواعدها: ملحق كامل بصياغة Lox وقواعدها المعجمية.",

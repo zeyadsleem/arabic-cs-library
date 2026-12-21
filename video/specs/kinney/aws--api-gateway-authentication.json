@@ -92,7 +92,6 @@
    "title": "بناء API باستخدام API Gateway",
    "title_en": "Exercise: Build an API with API Gateway and Lambda",
    "title_px": 88,
-   "byline": "القسم التالي · بناء API باستخدام API Gateway",
    "url": "/book/kinney/aws/api-gateway-lambda-exercise/",
    "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي تمرين يبني واجهة كاملة موثّقة: تمرين: بناء API باستخدام API Gateway وLambda.",

@@ -3,7 +3,7 @@
   "book": "mit-6100l",
   "title": "Timing and counting (المحاضرة 21: قياس زمن البرامج وعدّ العمليات)",
   "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
-  "head_right": "Lecture 21 · Timing and counting",
+  "head_right": "Lecture 21 · Timing Programs, Counting Operations (قياس زمن البرامج وعدّ العمليات)",
   "voice": {
     "name": "Achird",
     "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
@@ -213,9 +213,8 @@
       "template": "closing",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
-      "title": "المحاضرة 22: الصنف O الكبير والصنف ثيتا",
+      "title": "الصنف O الكبير والصنف ثيتا",
       "title_px": 88,
-      "byline": "الفيديو الثاني والعشرون · المحاضرة 22: الصنف O الكبير والصنف ثيتا",
       "url": "/book/mit-6100l/lecture-22/index/",
       "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
       "id": "mit-6100l-l21-p11",

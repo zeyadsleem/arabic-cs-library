@@ -153,7 +153,6 @@
    "title": "الأجزاء والبثّ: الملف ليس كتلة واحدة",
    "title_en": "Range requests, resumable downloads and video",
    "title_px": 56,
-   "byline": "الفيديو الخامس والعشرون · الأجزاء والبثّ: الملف ليس كتلة واحدة",
    "url": "/book/backend-first-principles/object-storage-part-2/ranges-and-streaming/",
    "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي يُفتح الملف نفسه: لماذا يُنزَّل في أجزاء، وكيف يستأنف ما انقطع، وكيف يُبثّ فيديو بلا تنزيله كله.",

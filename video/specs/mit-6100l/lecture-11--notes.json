@@ -3,7 +3,7 @@
   "book": "mit-6100l",
   "title": "Lecture 11 slides (شرائح المحاضرة 11: الأسماء المستعارة والاستنساخ)",
   "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
-  "head_right": "Lecture 11 · slides (المحاضرة 11 · الشرائح)",
+  "head_right": "Cloning (الأسماء المستعارة (Aliasing) والاستنساخ)",
   "voice": {
     "name": "Achird",
     "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
@@ -98,10 +98,9 @@
       "template": "closing",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
-      "title": "المحاضرة 12: قوائم الفهم، والدوال ككائنات، والاختبار، وتصحيح الأخطاء",
+      "title": "قوائم الفهم، والدوال ككائنات، والاختبار، وتصحيح الأخطاء",
       "title_en": "List Comprehension, Functions as Objects, Testing, and Debugging",
       "title_px": 62,
-      "byline": "الصفحة التالية · المحاضرة 12: قوائم الفهم، والدوال ككائنات، والاختبار، وتصحيح الأخطاء",
       "url": "/book/mit-6100l/lecture-12/notes/",
       "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
       "id": "mit-6100l-l11n-p05",

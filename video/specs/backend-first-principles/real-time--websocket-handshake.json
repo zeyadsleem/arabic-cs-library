@@ -124,7 +124,6 @@
       "title": "حدود الاتصالات المفتوحة",
       "title_en": "Frames, ping/pong and the limits of one machine",
       "title_px": 56,
-      "byline": "الفيديو السادس والعشرون · حدود الاتصالات المفتوحة",
       "url": "/book/backend-first-principles/real-time/connection-limits/",
       "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
       "narration": "يبقى سؤال العدد: كم قناة تستطيع آلة واحدة أن تحمل؟ الدرس التالي يحسب الكلفة الثابتة لكل اتصال، ويبيّن أين تنتهي حدود الآلة الواحدة.",

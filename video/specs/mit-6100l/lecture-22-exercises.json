@@ -3,7 +3,7 @@
   "book": "mit-6100l",
   "title": "Finger Exercises Lecture 22 (تمارين المحاضرة 22 وحلولها: O الكبير وثيتا)",
   "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
-  "head_right": "Lecture 22 of 26 (المحاضرة 22 من 26)",
+  "head_right": "Finger Exercises Lecture 22 (تمارين المحاضرة 22 وحلولها: O الكبير وثيتا)",
   "voice": {
     "name": "Achird",
     "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
@@ -92,9 +92,8 @@
       "id": "mit-6100l-l22e-p05",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
-      "title": "المحاضرة 23: أمثلة على أصناف التعقيد",
+      "title": "أمثلة على أصناف التعقيد",
       "title_en": "Lecture 23: Complexity Classes Examples",
-      "byline": "الفيديو الثالث والعشرون · المحاضرة 23: أمثلة على أصناف التعقيد",
       "url": "/book/mit-6100l/lecture-23/index/",
       "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
       "narration": "في المحاضرة التالية ننتقل إلى أمثلة على أصناف التعقيد.",

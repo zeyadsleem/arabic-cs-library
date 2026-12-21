@@ -232,7 +232,6 @@
       "title": "إدارة المساحة الحرة",
       "title_en": "Chapter 17 Free-Space Management",
       "title_px": 70,
-      "byline": "الفصل السابع عشر · إدارة المساحة الحرة",
       "url": "/book/ostep/vm-freespace/index/",
       "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
       "reveal_at": "auto",

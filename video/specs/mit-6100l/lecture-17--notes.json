@@ -3,7 +3,7 @@
   "book": "mit-6100l",
   "title": "Lecture 17 slides (شرائح المحاضرة 17: الأصناف في بايثون)",
   "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
-  "head_right": "Lecture 17 · slides (المحاضرة 17 · الشرائح)",
+  "head_right": "Lecture 17 · Python Classes (الأصناف في بايثون)",
   "voice": {
     "name": "Achird",
     "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
@@ -98,10 +98,9 @@
       "template": "closing",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
-      "title": "المحاضرة 18: المزيد من دوال الأصناف في بايثون",
+      "title": "المزيد من دوال الأصناف في بايثون",
       "title_en": "Lecture 18: More Python Class Methods",
       "title_px": 74,
-      "byline": "الصفحة التالية · المحاضرة 18: المزيد من دوال الأصناف في بايثون",
       "url": "/book/mit-6100l/lecture-18/notes/",
       "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
       "id": "mit-6100l-l17n-p05",

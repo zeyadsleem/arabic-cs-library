@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-24
 slug: notes
 lang: ar
-title: "Sorting Algorithms (المحاضرة 24: خوارزميات الترتيب)"
+title: "Lecture 24: Sorting Algorithms (المحاضرة 24: خوارزميات الترتيب)"
 ---
 
 ## Sources, attribution and license (المصادر والنسبة والترخيص)

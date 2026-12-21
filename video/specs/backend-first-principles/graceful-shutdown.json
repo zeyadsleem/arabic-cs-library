@@ -211,7 +211,6 @@
    "title_en": "Signals: how the system asks a process to stop",
    "title": "الإشارات",
    "title_px": 104,
-   "byline": "القسم التالي: الإشارات وكيف يطلب النظام التوقّف",
    "url": "/book/backend-first-principles/graceful-shutdown/signals/",
    "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
    "reveal_at": 0,

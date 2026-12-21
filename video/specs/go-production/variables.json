@@ -150,7 +150,6 @@
    "title": "الحلقات والشروط والمفاتيح",
    "title_en": "Loops, Conditions and Switch",
    "title_px": 80,
-   "byline": "القسم التالي · الحلقات والشروط والمفاتيح",
    "url": "/book/go-production/go/control-flow",
    "note": "Production grade Go from scratch — Sriniously (YouTube playlist) (المصدر لا يذكر ترخيصًا)",
    "id": "go-production-variables-p07",

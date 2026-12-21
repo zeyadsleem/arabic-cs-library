@@ -3,7 +3,7 @@
  "book": "crafting-interpreters",
  "title": "Evaluating Expressions (تقييم التعبيرات)",
  "head_left": "Crafting Interpreters (صناعة المفسّرات)",
- "head_right": "Chapter 17 · Evaluating Expressions (الفصل السابع عشر: تقييم التعبيرات)",
+ "head_right": "Evaluating Expressions (تقييم التعبيرات)",
  "voice": {
   "name": "Achird",
   "register": "فصحى تعليمية هادئة"
@@ -154,7 +154,6 @@
    "title": "النصوص",
    "title_en": "Strings",
    "title_px": 96,
-   "byline": "الفصل الثامن عشر · النصوص",
    "url": "/book/crafting-interpreters/strings/index",
    "note": "Crafting Interpreters — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
    "narration": "ثم ننتقل إلى clox: كيف تُنفَّذ النصوص ككائنات في الكومة، وكيف تُحرَّر.",

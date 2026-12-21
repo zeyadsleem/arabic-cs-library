@@ -92,7 +92,6 @@
    "title": "فهم المطابقة في React 19",
    "title_en": "Understanding Reconciliation in React 19",
    "title_px": 88,
-   "byline": "القسم التالي · فهم المطابقة في React 19",
    "url": "/book/kinney/react-performance/understanding-reconciliation-react-19/",
    "note": "React Performance — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "للتفصيل في خطوات المطابقة، انتقل إلى فهم المطابقة في React 19.",

@@ -3,7 +3,7 @@
   "book": "mit-6100l",
   "title": "Lecture 9 slides (شرائح المحاضرة 9: الدوال المجهولة والصفوف والقوائم)",
   "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
-  "head_right": "Lecture 9 · slides (المحاضرة 9 · الشرائح)",
+  "head_right": "Lists (دوال Lambda، والصفوف (Tuples)، والقوائم)",
   "voice": {
     "name": "Achird",
     "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
@@ -98,10 +98,9 @@
       "template": "closing",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
-      "title": "المحاضرة 10: القوائم وقابلية التغيير",
+      "title": "القوائم وقابلية التغيير",
       "title_en": "Mutability",
       "title_px": 84,
-      "byline": "الصفحة التالية · المحاضرة 10: القوائم وقابلية التغيير",
       "url": "/book/mit-6100l/lecture-10/notes/",
       "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
       "id": "mit-6100l-l09n-p05",

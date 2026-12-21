@@ -104,7 +104,6 @@
    "eyebrow_en": "Next",
    "title": "معايير الأداء",
    "title_en": "Benchmarks",
-   "byline": "الصفحة التالية · معايير الأداء",
    "url": "/book/hono/concepts/benchmarks/",
    "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
    "narration": "ثم ننتقل إلى ما يُبنى فوق هذه النواة: حزمة RPC والتحقّق بمكتبة Zod.",

@@ -95,7 +95,6 @@
    "title": "تهيئة هيكل إضافة",
    "title_en": "Scaffolding an Extension",
    "title_px": 88,
-   "byline": "القسم التالي · تهيئة هيكل إضافة",
    "url": "/book/kinney/visual-studio-code/vscode-extension-scaffold/",
    "note": "Visual Studio Code — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي ننتقل إلى تهيئة هيكل إضافة.",

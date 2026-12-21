@@ -94,7 +94,6 @@
    "eyebrow_en": "Next",
    "title": "قوالب البريد بـ React Email",
    "title_en": "Email templates with React Email",
-   "byline": "الدرس التالي · قوالب البريد بـ React Email",
    "url": "/book/go-tasker/part3/email-templates/",
    "note": "Production Ready Task Management Backend in Go — Sriniously ؛ الترجمة العربية: المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
    "narration": "في الدرس القادم نكتب قوالب البريد: مكوّنات تُصيَّر إلى HTML، وخصائص هي بيانات القالب.",

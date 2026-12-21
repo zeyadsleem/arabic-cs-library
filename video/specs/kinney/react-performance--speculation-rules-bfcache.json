@@ -95,7 +95,6 @@
    "title": "تحسين التدفق في التصيير على الخادم",
    "title_en": "Streaming SSR Optimization",
    "title_px": 88,
-   "byline": "القسم التالي · تحسين التدفق في التصيير على الخادم",
    "url": "/book/kinney/react-performance/streaming-ssr-optimization/",
    "note": "React Performance — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي ننتقل إلى تحسين التدفق في التصيير على الخادم.",

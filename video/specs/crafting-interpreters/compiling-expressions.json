@@ -3,7 +3,7 @@
  "book": "crafting-interpreters",
  "title": "Compiling Expressions (ترجمة التعبيرات)",
  "head_left": "Crafting Interpreters (صناعة المفسّرات)",
- "head_right": "Chapter 24 · Compiling Expressions (الفصل الرابع والعشرون: ترجمة التعبيرات)",
+ "head_right": "Compiling Expressions (ترجمة التعبيرات)",
  "voice": {
   "name": "Achird",
   "register": "فصحى تعليمية هادئة"
@@ -154,7 +154,6 @@
    "title": "آلة افتراضية لشيفرة البايت",
    "title_en": "A Bytecode Virtual Machine",
    "title_px": 96,
-   "byline": "الفصل الخامس والعشرون · آلة افتراضية لشيفرة البايت",
    "url": "/book/crafting-interpreters/a-bytecode-virtual-machine/index",
    "note": "Crafting Interpreters — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
    "narration": "ثم نكمل الآلة: كتل البايت-كود، وكيف تُخزَّن التعليمات وتُقرأ.",

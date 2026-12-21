@@ -97,7 +97,6 @@
       "title": "ربط الطلبات والاستجابات",
       "title_en": "Request and Response Mapping",
       "title_px": 88,
-      "byline": "القسم التالي · ربط الطلبات والاستجابات",
       "url": "/book/kinney/aws/request-and-response-mapping/",
       "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
       "narration": "في الصفحة التالية: ربط الطلبات والاستجابات، كيف يصل الطلب إلى الدالة ويعود منها.",

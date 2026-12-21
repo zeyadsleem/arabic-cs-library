@@ -89,7 +89,6 @@
    "eyebrow_en": "Next",
    "title": "وسيط Method Not Allowed",
    "title_en": "Method Not Allowed Middleware",
-   "byline": "الفيديو الخامس عشر · وسيط Method Not Allowed",
    "url": "/book/hono/middleware-builtin/method-not-allowed/",
    "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
    "narration": "ثم ننتقل إلى وسيط الطرق غير المسموحة.",

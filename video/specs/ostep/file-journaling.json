@@ -114,7 +114,6 @@
    "eyebrow_en": "Next",
    "title": "نظم الملفات ذات البنية السجلية",
    "title_en": "Chapter 43 Log-structured File Systems",
-   "byline": "الفصل الثالث والأربعون · نظم الملفات ذات البنية السجلية",
    "url": "/book/ostep/file-lfs/index/",
    "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
    "narration": "ثم ننتقل إلى نظم الملفات ذات البنية السجلية.",

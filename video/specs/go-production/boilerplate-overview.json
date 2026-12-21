@@ -150,7 +150,6 @@
    "title": "إعداد المستودع وبنية المجلدات",
    "title_en": "Project Setup and Folder Structure",
    "title_px": 80,
-   "byline": "القسم التالي · إعداد المستودع وبنية المجلدات",
    "url": "/book/go-production/go/project-setup",
    "note": "Production grade Go from scratch — Sriniously (YouTube playlist) (المصدر لا يذكر ترخيصًا)",
    "id": "go-production-boilerplate-overview-p07",

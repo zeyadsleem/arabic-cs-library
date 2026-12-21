@@ -126,7 +126,6 @@
    "eyebrow_en": "Next",
    "title": "طابور الأحداث",
    "title_en": "Intent",
-   "byline": "طابور الأحداث",
    "url": "/book/game-programming-patterns/event-queue/index/",
    "note": "أنماط برمجة الألعاب — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · الترجمة العربية · creativecommons.org/licenses/by-nc-nd/4.0",
    "narration": "في الفصل القادم ننتقل إلى طابور الأحداث: كيف تُفصل لحظة إرسال الحدث عن لحظة معالجته.",

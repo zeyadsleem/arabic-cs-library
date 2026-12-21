@@ -3,7 +3,7 @@
  "book": "xv6",
  "title": "Concurrency revisited (التزامن من جديد)",
  "head_left": "xv6: A Simple, Unix-like Teaching Operating System (نظام يونكس تعليمي)",
- "head_right": "Chapter 12 (الفصل الثاني عشر)",
+ "head_right": "Concurrency revisited (التزامن من جديد)",
  "voice": {
   "name": "Achird",
   "register": "فصحى تعليمية هادئة"
@@ -110,7 +110,6 @@
    "eyebrow_en": "Next",
    "title": "الخلاصة",
    "title_en": "Summary",
-   "byline": "الفصل الثالث عشر",
    "url": "/book/xv6/sum/index/",
    "note": "xv6 — نظام يونكس تعليمي — Russ Cox, Frans Kaashoek and Robert Morris (MIT) · الترجمة العربية · opensource.org/licenses/MIT",
    "narration": "في الفصل الأخير الخلاصة: ماذا تعلّمنا من نظام كامل؟",

@@ -3,7 +3,7 @@
   "book": "mit-6100l",
   "title": "Finger Exercises, Functions as Objects (المحاضرة 8: التمرين القصير والحل الرسمي)",
   "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
-  "head_right": "Lecture 8 of 26 (المحاضرة 8 من 26)",
+  "head_right": "Finger Exercises, Functions as Objects (التمرين القصير والحل الرسمي)",
   "voice": {
     "name": "Achird",
     "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
@@ -94,9 +94,8 @@
       "id": "mit-6100l-l08e-p05",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
-      "title": "المحاضرة 9: دوال Lambda، والصفوف (Tuples)، والقوائم",
+      "title": "دوال Lambda، والصفوف (Tuples)، والقوائم",
       "title_en": "Lists",
-      "byline": "الفيديو التاسع · Lists (المحاضرة 9: دوال Lambda، والصفوف (Tuples)، والقوائم)",
       "url": "/book/mit-6100l/lecture-09/index/",
       "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
       "narration": "في المحاضرة التالية ننتقل إلى دوال lambda والصفوف والقوائم.",

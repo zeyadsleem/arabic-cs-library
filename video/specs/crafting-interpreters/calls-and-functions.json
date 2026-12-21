@@ -3,7 +3,7 @@
  "book": "crafting-interpreters",
  "title": "Calls and Functions (الاستدعاءات والدوال)",
  "head_left": "Crafting Interpreters (صناعة المفسّرات)",
- "head_right": "Chapter 20 · Calls and Functions (الفصل العشرون: الاستدعاءات والدوال)",
+ "head_right": "Calls and Functions (الاستدعاءات والدوال)",
  "voice": {
   "name": "Achird",
   "register": "فصحى تعليمية هادئة"
@@ -173,7 +173,6 @@
    "title": "الإغلاقات",
    "title_en": "Closures",
    "title_px": 96,
-   "byline": "الفصل الحادي والعشرون · الإغلاقات",
    "url": "/book/crafting-interpreters/closures/index",
    "note": "Crafting Interpreters — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
    "narration": "ثم نعود إلى الثقب الذي تركناه: كيف ترى الدالّة متغيّرات محيطها بعد أن تعود؟",

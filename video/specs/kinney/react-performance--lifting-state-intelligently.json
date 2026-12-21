@@ -95,7 +95,6 @@
    "title": "الحالة المشتقّة مقابل الحالة المخزّنة",
    "title_en": "Derived vs Stored State",
    "title_px": 88,
-   "byline": "القسم التالي · الحالة المشتقّة مقابل الحالة المخزّنة",
    "url": "/book/kinney/react-performance/derived-vs-stored-state/",
    "note": "React Performance — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي ننتقل إلى الحالة المشتقّة مقابل الحالة المخزّنة.",

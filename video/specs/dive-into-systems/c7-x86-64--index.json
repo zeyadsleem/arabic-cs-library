@@ -80,7 +80,6 @@
       "title": "تجميع x86 ذو 32 بت (IA32)",
       "title_en": "32-bit x86 Assembly",
       "title_px": 88,
-      "byline": "الفصل الثامن · تجميع x86 ذو 32 بت (IA32)",
       "url": "/book/dive-into-systems/c8-ia32/index",
       "note": "Dive into Systems — Suzanne J. Matthews, Tia Newhall and Kevin C. Webb (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
       "narration": "بهذا ينتهي هذا الفصل. الفصل التالي عن تجميع x86 ذو 32 بت (IA32).",

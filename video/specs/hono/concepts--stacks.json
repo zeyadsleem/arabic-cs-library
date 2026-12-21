@@ -104,7 +104,6 @@
    "eyebrow_en": "Next",
    "title": "البرمجية الوسيطة Basic Auth",
    "title_en": "Basic Auth Middleware",
-   "byline": "الفيديو الثالث · البرمجية الوسيطة: Basic Auth",
    "url": "/book/hono/middleware-builtin/index/",
    "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
    "narration": "ثم ننتقل إلى الممارسات: كيف تُنظَّم التطبيقات الكبيرة في Hono.",

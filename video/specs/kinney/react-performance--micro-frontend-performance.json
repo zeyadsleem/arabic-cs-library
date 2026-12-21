@@ -89,7 +89,6 @@
    "title": "OffscreenCanvas و WebGL في React",
    "title_en": "OffscreenCanvas & WebGL for React",
    "title_px": 88,
-   "byline": "القسم التالي · OffscreenCanvas و WebGL في React",
    "url": "/book/kinney/react-performance/offscreen-canvas-webgl/",
    "note": "React Performance — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "للرسم خارج الخيط الرئيسي، انتقل إلى قسم الرسم في React.",

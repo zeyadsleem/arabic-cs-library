@@ -95,7 +95,6 @@
    "title": "حدود الأخطاء وحدود Suspense",
    "title_en": "Error Boundaries and Suspense Boundaries",
    "title_px": 88,
-   "byline": "القسم التالي · حدود الأخطاء وحدود Suspense",
    "url": "/book/kinney/react-typescript/error-boundaries-and-suspense-boundaries/",
    "note": "React with TypeScript — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي ننتقل إلى حدود الأخطاء وحدود Suspense.",

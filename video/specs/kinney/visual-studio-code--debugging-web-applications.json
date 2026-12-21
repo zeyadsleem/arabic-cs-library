@@ -95,7 +95,6 @@
    "title": "تنقيح عمليات Node قيد التشغيل",
    "title_en": "Debugging Running Node Processes",
    "title_px": 88,
-   "byline": "القسم التالي · تنقيح عمليات Node قيد التشغيل",
    "url": "/book/kinney/visual-studio-code/debugging-running-node-processes/",
    "note": "Visual Studio Code — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي ننتقل إلى تنقيح عمليات Node قيد التشغيل.",

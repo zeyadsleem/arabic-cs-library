@@ -3,7 +3,7 @@
   "book": "mit-6100l",
   "title": "Problem Set 3: Document Distance (مجموعة المسائل 3 — المسافة بين المستندات)",
   "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
-  "head_right": "Problem sets (مجموعات المسائل)",
+  "head_right": "Problem Set 3: Document Distance (مجموعة المسائل 3 — المسافة بين المستندات)",
   "voice": {
     "name": "Achird",
     "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
@@ -94,7 +94,6 @@
       "eyebrow_en": "Next",
       "title": "مجموعة المسائل 4 — العودية والتشفير",
       "title_en": "Problem Set 4: Recursion and Caesar Cipher",
-      "byline": "القسم التالي · مجموعة المسائل 4 — العودية والتشفير",
       "url": "/book/mit-6100l/problem-sets/ps4/",
       "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
       "narration": "في مجموعة المسائل الرابعة ننتقل إلى العودية والتشفير.",

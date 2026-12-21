@@ -89,7 +89,6 @@
    "title": "React.memo في عصر React 19 والمُصرّف",
    "title_en": "React.memo",
    "title_px": 88,
-   "byline": "القسم التالي · React.memo في عصر React 19 والمُصرّف",
    "url": "/book/kinney/react-performance/react-memo-react-19-and-compiler-era/",
    "note": "React Performance — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "للحديث عن حفظ نتائج المكوّنات في عصر المصرّف، انتقل إلى React.memo في عصر React 19 والمُصرّف.",

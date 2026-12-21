@@ -578,7 +578,6 @@
       "bytes": 1428702,
       "sha256": "3c51c6fad97079d86ecc9959b158e09872d0f08e69561154e83bfe2b885caf2c",
       "added": "2026-12-21",
-      "note": "captions owed: this film was uploaded before its caption track was published",
       "note": "this film is missing its closing card and its licence line: the lesson content is complete, the 'Next' line and the credit are not there. Recorded, not fixed - a rebuild needs the Gemini voice and there is no key for it on either box"
     },
     "/book/backend-first-principles/task-queues/index/": {
@@ -1432,9 +1431,9 @@
       "poster": "/media/go-tasker/part1--index-poster.jpg",
       "captions": "/media/go-tasker/part1--index.ar.vtt",
       "duration": "3:06",
-      "bytes": 5062210,
+      "bytes": 5134680,
       "added": "2026-12-12",
-      "sha256": "3854b8a5d16162f573ef504bceea28020420823b918eba7b10d0e0f1fe546d81"
+      "sha256": "67bc1890e662fb7c8f932c6080db79fe2511ef8068550153c30d0b5c53d1a9cd"
     },
     "/book/go-tour/basics/index/": {
       "label": "الفيديو الثاني · الحزم",
@@ -7338,6 +7337,36 @@
       "bytes": 2390254,
       "sha256": "a9b786d81ccf01e0e12a9c8c6e8184d59f90314089ffc0649fb38be740722851",
       "added": "2026-12-16"
+    },
+    "/book/go-tasker/part1/api-testing-and-docs/": {
+      "label": "API testing and docs (اختبار الواجهة وتوثيقها)",
+      "src": "https://archive.org/download/arabic-cs-library-videos-3/go-tasker--part1--api-testing-and-docs-49541ab7.mp4",
+      "poster": "/media/go-tasker/part1--api-testing-and-docs-poster.jpg",
+      "captions": "/media/go-tasker/part1--api-testing-and-docs.ar.vtt",
+      "duration": "1:50",
+      "bytes": 2911350,
+      "sha256": "3fc13660402e7f08055bbf8d56c6589225e87db14621e943781b2e02c462ad33",
+      "added": "2026-12-21"
+    },
+    "/book/go-tasker/part1/cloning-the-boilerplate/": {
+      "label": "Cloning the boilerplate (نسخ المشروع الأساسي)",
+      "src": "https://archive.org/download/arabic-cs-library-videos-3/go-tasker--part1--cloning-the-boilerplate.mp4",
+      "poster": "/media/go-tasker/part1--cloning-the-boilerplate-poster.jpg",
+      "captions": "/media/go-tasker/part1--cloning-the-boilerplate.ar.vtt",
+      "duration": "2:01",
+      "bytes": 3052254,
+      "sha256": "94dbfc2a102d0617b8f0874f52261a662b0621430765e958ed4bda4a8721dfbb",
+      "added": "2026-12-21"
+    },
+    "/book/go-tasker/part1/data-models/": {
+      "label": "Data model creation (بناء النماذج)",
+      "src": "https://archive.org/download/arabic-cs-library-videos-3/go-tasker--part1--data-models.mp4",
+      "poster": "/media/go-tasker/part1--data-models-poster.jpg",
+      "captions": "/media/go-tasker/part1--data-models.ar.vtt",
+      "duration": "1:59",
+      "bytes": 2993218,
+      "sha256": "e5fb06d8c509e0c7499a79c5feb031cb11115f2e760263d5e3ec99c12787d547",
+      "added": "2026-12-21"
     }
   }
 }

@@ -89,7 +89,6 @@
    "title": "توليد OpenAPI من Express",
    "title_en": "Generating OpenAPI from Express",
    "title_px": 88,
-   "byline": "القسم التالي · توليد OpenAPI من Express",
    "url": "/book/kinney/full-stack-typescript/generating-open-api-from-express/",
    "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "لتوليد المواصفة من تطبيقك، انتقل إلى توليد OpenAPI من Express.",

@@ -1,5 +1,6 @@
 ---
 title: "The point of a test: catching regressions (غاية الاختبار: منع الارتداد)"
+name: "اختبارات الوحدة والتكامل"
 ---
 
 ## Why no test was written in twenty-five videos (لماذا لم يُكتب اختبار في خمسة وعشرين فيديو)

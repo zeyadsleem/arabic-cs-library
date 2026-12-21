@@ -3,7 +3,7 @@
   "book": "mit-6100l",
   "title": "Lecture 4 slides (شرائح المحاضرة 4: التكرار على النصوص والتخمين والأعداد الثنائية)",
   "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
-  "head_right": "Lecture 4 · slides (المحاضرة 4 · الشرائح)",
+  "head_right": "Lecture 4 · Loops over strings, guess-and-check, binary (التكرارات على النصوص، والتخمين والتحقّق، والأعداد الثنائية)",
   "voice": {
     "name": "Achird",
     "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
@@ -98,10 +98,9 @@
       "template": "closing",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
-      "title": "المحاضرة 5: الأعداد العشرية العائمة وطرق التقريب",
+      "title": "الأعداد العشرية العائمة وطرق التقريب",
       "title_en": "Lecture 5: Floats and approximation methods",
       "title_px": 74,
-      "byline": "الصفحة التالية · المحاضرة 5: الأعداد العشرية العائمة وطرق التقريب",
       "url": "/book/mit-6100l/lecture-05/notes/",
       "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
       "id": "mit-6100l-l04n-p05",

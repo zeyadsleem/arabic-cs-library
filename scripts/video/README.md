@@ -167,9 +167,35 @@ a 12-core box, so its numbers are not this box's):
 | a 4:38 ten-scene video, picture only: cards, ten segments, mux, all seven gates | 6m07s in total, about 1.3x the video's length: 40s of cards, 290s of x264, 37s of mux and gates |
 | the same lesson with sound: 5m05.3 of video, 48 caption cues, 16.0 MB | 9m08s end to end, about 1.8x the video's length, all seven gates passing |
 
+Both rows were measured with seven gates, before `complete` was added on 21 Dec; the
+build runs eight now, and the eighth reads the finished film for its last scene and its
+length, so it costs a duration probe rather than a pass over the frames.
+
 Encode is the cost, not the cards: x264 at 1080p30 runs slower than realtime on
 one core, so budget roughly twice the video's length per video on a box like
 this one, and the number falls with cores.
+
+Those figures are a box to itself. Under contention they stretch, and past a
+point the shape changes rather than just the total: with five builders sharing
+the one core (load average about 6), **a single 34 second 1080p30 scene took over
+112 seconds to encode** - longer than one foreground command window. A run
+started in the foreground therefore died mid-segment every time and threw away
+its `.part`, and the mux restarted that scene from scratch on each attempt: six
+segments finished, the seventh never did, and no number of retries converged.
+
+A segment that outlasts the call it was started in cannot be finished from the
+foreground. Start the stage detached, keep its log, and poll it from later
+calls:
+
+```
+cd <repo> && setsid nohup python3 scripts/video/build.py --spec <spec> --out <out> \
+  --audio-dir <dir> --stage mux --resume > /tmp/mux.log 2>&1 < /dev/null &
+# later calls: tail /tmp/mux.log
+```
+
+The detached run outlives the call and keeps the segments it finishes, so the
+next attempt resumes instead of restarting. Give the same treatment to any stage
+whose slowest unit can exceed the call's time budget.
 
 ## File naming
 
@@ -209,9 +235,12 @@ The chain in CI runs the **spec-level** gates: the checks under `scripts/` and
 `scripts/video/check_*.py` that read a spec, a page or a map row. It does not build films.
 
 The **film-level** gates in the table below - render, media, audio, voice, cuts, poster,
-captions - live in `build.py` and run only when a film is built. **A green chain says nothing
-about the films.** It says the pages and the specs are consistent; it does not say any film was
-rendered, narrated, muxed or listened to.
+captions, complete - live in `build.py` and run only when a film is built. **A green chain does
+not say a film was rendered, narrated, muxed or listened to.** What it does say about a film is
+narrow and worth knowing exactly: a row whose poster changed is judged against that film's own
+frames (`check_posters`, `check_poster_settled` and `check_poster_from_film`, each `--changed`),
+and every path the map names is a file the repo ships (`check_media_present`). The rest of it is
+about the pages and the specs.
 
 That is not a footnote. Eleven defects were found in the pipeline on 20-21 Dec and not one of them
 was found by the chain: every one came from a person reading a frame, a builder measuring a clip,
@@ -230,6 +259,16 @@ it does. A line that is absent is indistinguishable from a pass, so the line is 
 | cuts | black frames that are not the intended dips, a scene whose first frame does not match its card (SSIM 0.90) |
 | poster | a missing or flat poster frame, a poster sampled before its scene's reveal |
 | captions | cues out of order, past the end, too long, or too fast to read |
+| complete | a film that ends on a content card with its closing card missing, and a film shorter than the sum of its own scenes - both pass every other gate, because the frames it does have are right |
+
+Two checks here run by hand and by no chain: `check_cue_silence.py`, which fails a caption
+cue that sits entirely over silence, and `codewidth.py --changed=HEAD^`, which measures code width
+against the previous commit. npm script `check:library:films` names both, and no chain calls it, so
+a push runs neither. `video/gate-reachability.tsv` is where that is visible: it derives, for every
+script that presents itself as a check or a gate, which of the three push chains reaches it, and 23
+of the 104 at this tip have no chain at all. A gate with no chain is not a weaker gate, it is a
+promise with nothing behind it - so a row that matters to a push belongs in a chain, and until it
+is, it is run by hand and named here.
 
 A scene runs for its clip plus the lead and the tail. The spec's `duration` is a
 staging estimate for a rehearsal and the timeline never reads it, so a card whose
@@ -539,6 +578,16 @@ final path is the pre-raise file. It measures about **0.2 dB quiet**, it plays, 
 **passes all seven gates** - render, media, audio, voice, cuts, poster, captions - because every
 one of them is asking a question the wrong file still answers.
 
+Do not use loudness to work out which file is which. A detached mux in the
+2026-12-21 wave finished its work and then left a `.part.mp4` beside the
+finished film, and **both measured -16.0 LUFS and -2.8 dBTP** - identical to the
+dB, so a level comparison called them the same file and would have kept the
+wrong one. What separated them was the build refusing to gate on that state, and
+the filename. Read the refusal, delete the leftovers, re-mux from the segments.
+
+A leftover `.part.mp4` is not by itself proof that the file at the final path is
+pre-raise, and the 0.2 dB above is a typical size, not a guaranteed one.
+
 The build refuses to resume from that state and prints the recovery, rather than
 carrying on: `--stage mux` exits with "left by an interrupted mux" and names the three
 files. The recovery is to delete all three and resume from the segments, which are
@@ -701,6 +750,17 @@ that can see them.
 `src/lib/VideoPlayer.svelte` was already there for the book-level video and is
 reused as is: RTL figure, poster, `<track>` captions in Arabic, a download
 fallback. The lesson page renders it under the `<h1>` when the map has an entry.
+
+An item also holds objects no row references, and they stay.
+`arabic-cs-library-videos` carries `go-tasker--part1--index.mp4` (4,937,572 B,
+sha1 `f89accabd662f3fa7fb7a4a03274de34fc29d78f`, written 12 Dec) beside the
+`-v2` object its row points at: the name that film had before the suffix, left
+behind when the card fix replaced it. No row names it, so
+`check_archive_matches_map.py` never asks about it and a sweep will keep
+finding it. An unreferenced object with an older mtime is archive history, not
+a defect: deleting one cannot be undone, keeping it costs megabytes, and an
+old link or a cached page may still ask for that name. Record one here when a
+sweep turns it up; do not delete it to tidy a listing.
 
 ## Lesson labels
 

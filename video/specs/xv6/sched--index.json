@@ -3,7 +3,7 @@
  "book": "xv6",
  "title": "Scheduling (الجدولة)",
  "head_left": "xv6: A Simple, Unix-like Teaching Operating System (نظام يونكس تعليمي)",
- "head_right": "Chapter 8 (الفصل الثامن)",
+ "head_right": "Scheduling (الجدولة)",
  "voice": {
   "name": "Achird",
   "register": "فصحى تعليمية هادئة"
@@ -128,7 +128,6 @@
    "eyebrow_en": "Next",
    "title": "النوم والإيقاظ",
    "title_en": "Sleep and Wakeup",
-   "byline": "الفصل التاسع",
    "url": "/book/xv6/sleep/index/",
    "note": "xv6 — نظام يونكس تعليمي — Russ Cox, Frans Kaashoek and Robert Morris (MIT) · الترجمة العربية · opensource.org/licenses/MIT",
    "narration": "في الفصل التالي النوم والإيقاظ: كيف تنتظر عمليّة حدثًا دون أن تحرق المعالج؟",

@@ -3,7 +3,7 @@
  "book": "crafting-interpreters",
  "title": "Methods and Initializers (الطرق والمُهيّئات)",
  "head_left": "Crafting Interpreters (صناعة المفسّرات)",
- "head_right": "Chapter 12 · Methods and Initializers (الفصل الثاني عشر: الطرق والمُهيّئات)",
+ "head_right": "Methods and Initializers (الطرق والمُهيّئات)",
  "voice": {
   "name": "Achird",
   "register": "فصحى تعليمية هادئة"
@@ -173,7 +173,6 @@
    "title": "الوراثة",
    "title_en": "Inheritance",
    "title_px": 96,
-   "byline": "الفصل الثالث عشر · الوراثة",
    "url": "/book/crafting-interpreters/inheritance/index",
    "note": "Crafting Interpreters — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
    "narration": "ثم نضيف ما يبني على الطرق: الوراثة، وكيف ترث صنفًا عن صنف آخر.",

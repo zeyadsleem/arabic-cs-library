@@ -191,7 +191,6 @@
    "title": "سجلات مهيكلة على طول دورة حياة الطلب",
    "title_en": "Structured logs along the request lifecycle",
    "title_px": 56,
-   "byline": "القسم التالي · سجلات مهيكلة على طول دورة حياة الطلب",
    "url": "/book/backend-first-principles/observability/structured-logging/",
    "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي ننزل من اللوحة إلى السطر: كيف تُكتب السجلات مهيكلة، وكيف يحمل الطلب الواحد أثرًا واحدًا متصلًا.",

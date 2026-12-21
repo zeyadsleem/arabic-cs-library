@@ -80,8 +80,7 @@
       "title": "أتممت الكتاب",
       "title_en": "You finished the book",
       "title_px": 100,
-      "byline": "الأداء العالي لشبكات المتصفح",
-      "url": "/book/hpbn/",
+      "url": "/book/hpbn",
       "note": "High Performance Browser Networking — Ilya Grigorik (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
       "narration": "بهذا ينتهي الكتاب: من زمن الانتقال وعرض النطاق إلى النقل والتشفير، ثم الشبكات اللاسلكية والمحمولة، ثم البروتوكولات ووسائل النقل في المتصفّح.",
       "duration": 14.0

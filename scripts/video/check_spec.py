@@ -56,6 +56,11 @@ NUMBERING = os.path.join("video", "chapter-numbering.tsv")
 PAGE_URL = re.compile(r"^/book/([^/]+)/([^/]+)/([^/]+)/$")
 VIDEO_MAP = os.path.join("src", "lib", "video-map.json")
 DURATION_BASELINE = os.path.join("video", "duration-coverage-baseline.json")
+HEAD_CLAIM_BASELINE = os.path.join("video", "head-claim-baseline.tsv")
+# Worst first: a film with findings in more than one class is counted once, in its
+# highest class, so the four counts never sum past the row count.
+HEAD_CLAIM_CLASSES = ("chapter-contradicted", "lecture-contradicted",
+                      "chapter-uncorroborated", "lecture-uncorroborated")
 SPEC_ROOT = os.path.join("video", "specs")
 _PAGE_MD = re.compile(r"^content(?:-src)?/([^/]+)/([^/]+)--([^/]+)\.md$")
 _PAGE_FLAT = re.compile(r"^content(?:-src)?/([^/]+)/([^/]+)\.md$")
@@ -319,6 +324,132 @@ def _structure(book):
         except (OSError, ValueError):
             _STRUCTURES[book] = {}
     return _STRUCTURES[book]
+
+
+def _own_page_from_provenance(spec):
+    """The film's own page as (book, chapter, slug), read from provenance.page.
+
+    The spec's file name is not always a chapter key - a section spec called
+    secintro-intro.json resolves to nothing - so the provenance is the resolver and
+    the file name is the fallback.
+    """
+    prov = (spec.get("provenance") or {}).get("page") or ""
+    m = re.match(r"^content(?:-src)?/([^/]+)/(.+)\.md$", prov)
+    if not m:
+        return None
+    parts = m.group(2).split("--")
+    return (m.group(1), parts[0], parts[1] if len(parts) > 1 else "index")
+
+
+def _served_version(book, page):
+    """The version the site serves for this page, or "" when nothing is served."""
+    row = (globals().get("_VIDEO_ROWS") or {}).get("/book/%s/%s/" % (book, page.replace("--", "/")))
+    src = (row or {}).get("src") or ""
+    if not src:
+        return ""
+    m = re.search(r"-v(\d+)\.mp4$", src)
+    return m.group(1) if m else "1"
+
+
+def load_head_claim_baseline(path=HEAD_CLAIM_BASELINE):
+    """Rows of films whose head prints a number their own page does not, and the count.
+
+    Keyed by (book, page, film), never by a number: the row says this film printed
+    this claim on the day the gate landed, and it carries the version of the film
+    that was served then. A film rebuilt since then and still failing is a void row,
+    not a covered one - a row excuses the film as it shipped, not the page forever.
+    """
+    rows, bad, declared = {}, [], {}
+    try:
+        with open(path, encoding="utf-8") as f:
+            text = f.read().split("\n")
+    except OSError:
+        return rows, declared, bad
+    for n, line in enumerate(text, 1):
+        if not line.strip():
+            continue
+        if line.lstrip().startswith("#"):
+            m = re.match(r"#\s*count-([a-z-]+):\s*(\d+)", line)
+            if m:
+                declared[m.group(1)] = int(m.group(2))
+            continue
+        cols = [c.strip() for c in line.split("\t")]
+        if cols[0] == "book":
+            continue
+        if len(cols) < 6:
+            bad.append("%s:%d: a row needs book, page, film, version, kind and head" % (path, n))
+            continue
+        book, page, film, version, kind, head = cols[:6]
+        if kind not in HEAD_CLAIM_CLASSES:
+            bad.append("%s:%d: %s carries class %r, which is not one of %s"
+                       % (path, n, film, kind, ", ".join(HEAD_CLAIM_CLASSES)))
+            continue
+        if not book or not page or not film:
+            bad.append("%s:%d: %s has no book, page or film" % (path, n, film or page or book))
+            continue
+        rows[(book, page, film)] = {"version": version, "head": head, "kind": kind}
+    return rows, declared, bad
+
+
+def head_claim_status(claims, judged, unjudged, path=HEAD_CLAIM_BASELINE):
+    """(problems, message) for the head-claim gate: live, void, stale and unjudged.
+
+    A claim that is not in the baseline fails. A claim whose film has been rebuilt
+    since the row was written fails: the row excuses the film as it shipped, not the
+    page forever. A row whose film no longer claims anything is stale and comes out
+    in the same commit that fixes it. Unjudged films are printed with their count,
+    because zero films compared is not zero films wrong.
+    """
+    rows, declared, bad = load_head_claim_baseline(path)
+    problems = list(bad)
+    seen = set()
+    live_by = {c: 0 for c in HEAD_CLAIM_CLASSES}
+    void_by = {c: 0 for c in HEAD_CLAIM_CLASSES}
+    for book, page, film, notes, kind in claims:
+        key = (book, page, film)
+        seen.add(key)
+        current = _served_version(book, page)
+        if key not in rows:
+            live_by[kind] += 1
+            problems.append("%s %s: %s" % (book, film, notes[0]))
+            continue
+        if (rows[key]["version"] or "") != (current or ""):
+            void_by[kind] += 1
+            problems.append("%s %s: the head still prints a number its page does not, and the film "
+                            "has been rebuilt since its baseline row (v%s recorded, v%s served): a row "
+                            "excuses the film as it shipped, so this one is fixed or it fails"
+                            % (book, film, rows[key]["version"] or "0", current or "unserved"))
+    # Staleness is judged only for the pages this run actually looked at: a worker
+    # handed one spec must not be told that the other 1,062 rows are stale, and a
+    # row for a page nobody judged this run is not evidence of anything.
+    judged_pages = set(judged)
+    stale = [k for k in rows if (k[0], k[1]) in judged_pages and k not in seen]
+    stale_by = {c: [k for k in stale if rows[k]["kind"] == c] for c in HEAD_CLAIM_CLASSES}
+    for key in stale:
+        problems.append("%s %s: no longer prints a number its page does not, but it is still in %s; "
+                        "remove the row in the same commit that fixed it" % (key[0], key[2], path))
+    lines = []
+    for kind in HEAD_CLAIM_CLASSES:
+        held = [k for k in rows if rows[k]["kind"] == kind]
+        want = declared.get(kind) if isinstance(declared, dict) else None
+        if want is not None and len(held) > want:
+            problems.append("%s records %d %s row(s) but holds %d: a baseline may only shrink"
+                            % (path, want, kind, len(held)))
+        if want is None:
+            direction = "no count recorded"
+        elif len(held) == want:
+            direction = "unchanged"
+        elif len(held) < want:
+            direction = "shrank by %d" % (want - len(held))
+        else:
+            direction = "GREW by %d" % (len(held) - want)
+        lines.append("%d %s row(s) (%s), %d live, %d void, %d stale"
+                     % (len(held), kind, direction, live_by[kind], void_by[kind], len(stale_by[kind])))
+    message = ("head-claim: " + "; ".join(lines)
+               + "; %d film(s) unjudged" % len(unjudged))
+    for film, why in unjudged:
+        message += "\n  unjudged: %s (%s)" % (film, why)
+    return problems, message
 
 
 def _own_page_key(path, spec, structure):
@@ -810,6 +941,7 @@ def main(argv=None):
     published_bidi = {}
     stale_bidi = {}
     loaded = []
+    head_claims, head_claim_pages, head_claim_unjudged = [], [], []
     # The rows are needed inside the loop below, not only after it: whether a
     # spec describes a published film decides whether a bidi finding fails the
     # run or is reported as a known re-cut. Loading them later made every spec
@@ -1132,9 +1264,24 @@ def main(argv=None):
             duration_leads.append("%s: %s" % (os.path.basename(path), _dnote))
         for note in qc.head_notes(spec):
             lead_notes.append(f"{os.path.basename(path)}: {note}")
-        for note in qc.head_chapter_notes(spec, numbering.get(spec.get("book") or "")):
-            lead_notes.append(f"{os.path.basename(path)}: {note}")
         own = _own_page_key(path, spec, _structure(spec.get("book") or ""))
+        claim_key = _own_page_from_provenance(spec) or own
+        page_title = titles.get(claim_key) if claim_key else None
+        if claim_key is None or page_title is None:
+            head_claim_unjudged.append((os.path.basename(path),
+                                        "no own page" if claim_key is None else "no section file for %s" % (claim_key,)))
+        else:
+            head_claim_pages.append((claim_key[0], "%s--%s" % (claim_key[1], claim_key[2])))
+            claim_notes = qc.head_claim_notes(spec, page_title)
+            for note in claim_notes:
+                lead_notes.append(f"{os.path.basename(path)}: {note}")
+            if claim_notes:
+                findings = qc.head_claim_findings(spec, page_title)
+                classes = [c for c in HEAD_CLAIM_CLASSES
+                           if any("%s-%s" % (k, sev) == c for k, sev, _n in findings)]
+                cls = classes[0] if classes else HEAD_CLAIM_CLASSES[2]
+                head_claims.append((claim_key[0], "%s--%s" % (claim_key[1], claim_key[2]),
+                                    os.path.basename(path), claim_notes, cls))
         book = spec.get("book") or ""
         nav = qc.book_nav_numbers(book)
         class_a, class_b, _unjudged = qc.card_ordinal_classes(
@@ -1152,6 +1299,14 @@ def main(argv=None):
         for note in label_leads.get(path, []):
             lead_notes.append(f"LEAD {os.path.basename(path)}: {note}")
 
+    # This run's own work, not a global: a worker handed two specs must never be
+    # told that the other 1,061 rows are stale.
+
+    head_problems, head_message = head_claim_status(head_claims, head_claim_pages,
+                                                    head_claim_unjudged)
+    print(head_message)
+    if head_problems:
+        problems["HEAD CLAIM"] = head_problems
     floor, floor_specs = _coverage_floor()
     partial = floor_specs is not None and checked < floor_specs
     coverage_problem = None if partial else qc.coverage_floor_problem(drift_checked, floor)

@@ -154,7 +154,6 @@
       "title": "البث مع العرض في جانب الخادم",
       "title_en": "Streaming Server-Side Rendering",
       "title_px": 104,
-      "byline": "البث مع العرض في جانب الخادم",
       "url": "/book/patterns-dev/react/streaming-ssr/",
       "note": "Patterns.dev — Lydia Hallie & Addy Osmani (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
       "reveal_at": "auto",

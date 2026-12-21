@@ -190,7 +190,6 @@
       "eyebrow_en": "Next",
       "title": "الترجمة الدفعية (ocamlc)",
       "title_en": "13 Batch compilation (ocamlc)",
-      "byline": "الفصل التالي · الترجمة الدفعية (ocamlc)",
       "url": "/book/ocaml-manual/ch13/index/",
       "note": "دليل لغة OCaml — Xavier Leroy, Damien Doligez, Alain Frisch, Jacques Garrigue, Didier Rémy, KC Sivaramakrishnan and Jérôme Vouillon, INRIA · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 4.0)",
       "narration": "في الفصل القادم ننتقل إلى المترجم الدفعي: كيف يُترجم مشروع من ملفات، وما الأخطاء التي تتكرّر.",

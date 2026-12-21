@@ -95,7 +95,6 @@
    "title": "استراتيجيات Service Worker في تطبيقات React",
    "title_en": "Service Worker Strategies for React Apps",
    "title_px": 88,
-   "byline": "القسم التالي · استراتيجيات Service Worker في تطبيقات React",
    "url": "/book/kinney/react-performance/service-worker-strategies/",
    "note": "React Performance — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي ننتقل إلى استراتيجيات Service Worker في تطبيقات React.",

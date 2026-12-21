@@ -3,7 +3,7 @@
   "book": "mit-6100l",
   "title": "Lecture 24 (المحاضرة 24: خوارزميات الترتيب)",
   "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
-  "head_right": "Lecture 24 · Sorting algorithms",
+  "head_right": "Lecture 24 · Sorting Algorithms (خوارزميات الترتيب)",
   "voice": {
     "name": "Achird",
     "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
@@ -98,10 +98,9 @@
       "template": "closing",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
-      "title": "المحاضرة 25: الرسم البياني",
+      "title": "الرسم البياني",
       "title_en": "Lecture 25: Plotting",
       "title_px": 92,
-      "byline": "الصفحة التالية · المحاضرة 25: الرسم البياني",
       "url": "/book/mit-6100l/lecture-25/index/",
       "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
       "id": "mit-6100l-l24i-p05",

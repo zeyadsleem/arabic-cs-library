@@ -172,7 +172,6 @@
    "title": "التزامن ليس التوازي",
    "title_en": "Concurrency versus parallelism, IO bound versus CPU bound",
    "title_px": 56,
-   "byline": "الفيديو الثالث والعشرون · التزامن والتوازي",
    "url": "/book/backend-first-principles/concurrency/index/",
    "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
    "narration": "ينتهي فصل التوسيع هنا. في الفصل التالي يبدأ سؤال التزامن: لماذا ليس التوازي، وما الفرق بين عمل ينتظر الشبكة وعمل يستهلك المعالج.",

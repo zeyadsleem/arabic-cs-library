@@ -231,7 +231,6 @@
    "title": "علاقات واحد إلى متعدد",
    "title_en": "One-to-many relationships",
    "title_px": 84,
-   "byline": "الفصل الثالث عشر · العلاقات واحد إلى متعدد",
    "url": "/book/database-foundations/sql-eenopveel/index/",
    "note": "Database Foundations — Steven Engels, Jan Van Hee and Bram Van Impe (المصدر لا يذكر ترخيصًا)",
    "narration": "وفي الفصل الثالث عشر ننتقل من جدول واحد إلى جدولين بينهما علاقة واحد إلى متعدد.",

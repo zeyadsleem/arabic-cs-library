@@ -234,7 +234,6 @@
    "title": "ربط الجداول بواسطة OUTER JOIN",
    "title_en": "Combining tables with OUTER JOIN",
    "title_px": 84,
-   "byline": "الفصل الخامس عشر · ربط الجداول بواسطة OUTER JOIN",
    "url": "/book/database-foundations/sql-outerjoin/index/",
    "note": "Database Foundations — Steven Engels, Jan Van Hee and Bram Van Impe (المصدر لا يذكر ترخيصًا)",
    "narration": "وفي الفصل الخامس عشر نصل الجداول مرة أخرى، لكننا نحتفظ بالصفوف التي لا تجد لها قرينًا في الجدول الآخر.",

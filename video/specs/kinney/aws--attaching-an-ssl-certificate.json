@@ -95,7 +95,6 @@
    "title": "سجلات Alias مقابل سجلات CNAME",
    "title_en": "Alias Records vs. CNAME Records",
    "title_px": 88,
-   "byline": "القسم التالي · سجلات Alias مقابل سجلات CNAME",
    "url": "/book/kinney/aws/alias-records-vs-cname-records/",
    "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي ننتقل إلى سجلات Alias مقابل سجلات CNAME.",

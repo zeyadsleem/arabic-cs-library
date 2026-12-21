@@ -3,7 +3,7 @@
   "book": "mit-6100l",
   "title": "Lecture 20 slides (شرائح المحاضرة 20: متتبّع اللياقة مثالًا كائني التوجه)",
   "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
-  "head_right": "Lecture 20 · slides (المحاضرة 20 · الشرائح)",
+  "head_right": "Lecture 20 · Fitness Tracker Object-Oriented Programming Example (مثال البرمجة كائنية التوجه: متتبّع اللياقة)",
   "voice": {
     "name": "Achird",
     "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
@@ -98,10 +98,9 @@
       "template": "closing",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
-      "title": "المحاضرة 21: قياس زمن البرامج وعدّ العمليات",
+      "title": "قياس زمن البرامج وعدّ العمليات",
       "title_en": "Lecture 21: Timing Programs, Counting Operations",
       "title_px": 66,
-      "byline": "الصفحة التالية · المحاضرة 21: قياس زمن البرامج وعدّ العمليات",
       "url": "/book/mit-6100l/lecture-21/notes/",
       "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
       "id": "mit-6100l-l20n-p05",

@@ -3,7 +3,7 @@
   "book": "mit-6100l",
   "title": "Finger exercises, lecture 5 (المحاضرة ٥: تمرين الأصابع وحلّه الرسمي)",
   "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
-  "head_right": "Lecture 5 of 26 (المحاضرة 5 من 26)",
+  "head_right": "Finger exercises, lecture 5 (تمرين الأصابع وحلّه الرسمي)",
   "voice": {
     "name": "Achird",
     "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
@@ -94,9 +94,8 @@
       "id": "mit-6100l-l05e-p05",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
-      "title": "المحاضرة 6: البحث بالتنصيف",
+      "title": "البحث بالتنصيف",
       "title_en": "Lecture 6: Bisection search",
-      "byline": "الفيديو السادس · البحث بالتنصيف",
       "url": "/book/mit-6100l/lecture-06/index/",
       "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
       "narration": "في المحاضرة التالية ننتقل إلى البحث بالتنصيف.",

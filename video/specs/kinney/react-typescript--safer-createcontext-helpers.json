@@ -95,7 +95,6 @@
    "title": "تمرير dispatch واستخدام Context",
    "title_en": "Passing Dispatch and Context",
    "title_px": 88,
-   "byline": "القسم التالي · تمرير dispatch واستخدام Context",
    "url": "/book/kinney/react-typescript/passing-dispatch-and-context/",
    "note": "React with TypeScript — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي ننتقل إلى تمرير dispatch واستخدام Context.",

@@ -3,7 +3,7 @@
  "book": "crafting-interpreters",
  "title": "Scanning on Demand (التحليل المعجمي عند الطلب)",
  "head_left": "Crafting Interpreters (صناعة المفسّرات)",
- "head_right": "Chapter 6 · Scanning on Demand (الفصل السادس: التحليل المعجمي عند الطلب)",
+ "head_right": "Scanning on Demand (التحليل المعجمي عند الطلب)",
  "voice": {
   "name": "Achird",
   "register": "فصحى تعليمية هادئة"
@@ -154,7 +154,6 @@
    "title": "تمثيل الشيفرة",
    "title_en": "Representing Code",
    "title_px": 96,
-   "byline": "الفصل السابع · تمثيل الشيفرة",
    "url": "/book/crafting-interpreters/representing-code/index",
    "note": "Crafting Interpreters — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
    "narration": "ثم ننتقل من الرموز إلى الشجرة: كيف تُمثَّل التعبيرات في الذاكرة، وكيف تُولَّد أصنافها.",

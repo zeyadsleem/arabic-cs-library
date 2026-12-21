@@ -179,7 +179,6 @@
       "title": "التزامن القائم على الأحداث، متقدّم",
       "title_en": "Chapter 33 Event-based Concurrency (Advanced)",
       "title_px": 96,
-      "byline": "الفصل الثالث والثلاثون · التزامن القائم على الأحداث",
       "url": "/book/ostep/threads-events/index/",
       "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
       "narration": "بهذا عرفنا أين تقع أخطاء التزامن وكيف نمنع أكثرها. لكن ثمة طريقًا آخر يقلّل هذه الأخطاء من أصلها، بأن يبني الخادم بحلقة أحداث واحدة بلا خيوط.",

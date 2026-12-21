@@ -3,7 +3,7 @@
  "book": "xv6",
  "title": "Locking (القفل)",
  "head_left": "xv6: A Simple, Unix-like Teaching Operating System (نظام يونكس تعليمي)",
- "head_right": "Chapter 7 (الفصل السابع)",
+ "head_right": "Locking (القفل)",
  "voice": {
   "name": "Achird",
   "register": "فصحى تعليمية هادئة"
@@ -174,7 +174,6 @@
    "eyebrow_en": "Next",
    "title": "الجدولة",
    "title_en": "Scheduling",
-   "byline": "الفصل الثامن",
    "url": "/book/xv6/sched/index/",
    "note": "xv6 — نظام يونكس تعليمي — Russ Cox, Frans Kaashoek and Robert Morris (MIT) · الترجمة العربية · opensource.org/licenses/MIT",
    "narration": "في الفصل التالي الجدولة: كيف تتقاسم العمليات المعالج؟",

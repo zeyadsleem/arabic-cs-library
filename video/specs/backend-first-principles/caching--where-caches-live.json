@@ -172,7 +172,6 @@
    "title": "الإبطال والتقادم: مقايضات التخزين المؤقت",
    "title_en": "Invalidation, staleness and the tradeoffs",
    "title_px": 56,
-   "byline": "الفيديو الثالث عشر · الصلاحية والتخلّص من القديم",
    "url": "/book/backend-first-principles/caching/invalidation-and-tradeoffs/",
    "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي يأتي الثمن: متى يصير المحفوظ قديمًا، وكيف يُبطَل، وأي مقايضة تقبلها بين السرعة والحداثة.",

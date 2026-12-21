@@ -210,7 +210,6 @@
    "title": "code-first أم design-first: أيّهما يسبق الآخر",
    "title_en": "Generated clients, both directions",
    "title_px": 56,
-   "byline": "القسم التالي · code-first أم design-first: أيّهما يسبق الآخر",
    "url": "/book/backend-first-principles/openapi/code-first-vs-design-first/",
    "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي السؤال الذي يبدأ به كل فريق: إن كان الملف عقدًا، فأيّهما يكتب أولًا، الشيفرة أم الملف؟",

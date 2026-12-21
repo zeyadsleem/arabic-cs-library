@@ -101,7 +101,6 @@
       "title": "إنشاء جدول فاتورة",
       "title_en": "Creating an Invoice Table",
       "title_px": 88,
-      "byline": "القسم التالي · إنشاء جدول فاتورة",
       "url": "/book/kinney/tailwind/building-an-invoice-table/",
       "note": "Tailwind CSS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
       "narration": "بهذا تعرف الشبكات الفرعية. الصفحة التالية تبني جدول فاتورة كاملًا.",

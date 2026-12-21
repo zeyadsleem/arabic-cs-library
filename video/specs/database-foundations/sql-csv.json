@@ -236,7 +236,6 @@
    "title": "بند SELECT بالتفصيل",
    "title_en": "The SELECT clause in detail",
    "title_px": 84,
-   "byline": "الفصل الثامن · بند SELECT بالتفصيل",
    "url": "/book/database-foundations/sql-select/index/",
    "note": "Database Foundations — Steven Engels, Jan Van Hee and Bram Van Impe (المصدر لا يذكر ترخيصًا)",
    "narration": "وفي الفصل الثامن نأخذ بند SELECT بالتفصيل، فنرى كل ما يمكن أن يفعله بالأعمدة والصفوف قبل أن نصل إلى التجميع.",

@@ -89,7 +89,6 @@
    "eyebrow_en": "Next",
    "title": "حماية CSRF",
    "title_en": "CSRF Protection",
-   "byline": "الصفحة التالية · حماية CSRF",
    "url": "/book/hono/middleware-builtin/csrf/",
    "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
    "narration": "ثم ننتقل إلى حماية CSRF.",

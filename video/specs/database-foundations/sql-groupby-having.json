@@ -235,7 +235,6 @@
    "title": "بند ORDER BY بالتفصيل",
    "title_en": "The ORDER BY clause in detail",
    "title_px": 84,
-   "byline": "الفصل الحادي عشر · بند ORDER BY بالتفصيل",
    "url": "/book/database-foundations/sql-orderby/index/",
    "note": "Database Foundations — Steven Engels, Jan Van Hee and Bram Van Impe (المصدر لا يذكر ترخيصًا)",
    "narration": "وفي الفصل الحادي عشر نأخذ بند ORDER BY بالتفصيل: كيف نرتّب الناتج، وبأي عمود، وفي أي اتجاه.",

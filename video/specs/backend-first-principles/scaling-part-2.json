@@ -212,7 +212,6 @@
    "title_en": "Load balancer algorithms and health checks",
    "title": "موازن الحِمل",
    "title_px": 104,
-   "byline": "القسم التالي: من يستلم الطلب التالي",
    "url": "/book/backend-first-principles/scaling-part-2/load-balancing/",
    "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
    "reveal_at": 0,

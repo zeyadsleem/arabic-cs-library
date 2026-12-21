@@ -232,7 +232,6 @@
       "title": "تجاوز الذاكرة المادية: الآليات",
       "title_en": "Chapter 21 Beyond Physical Memory: Mechanisms",
       "title_px": 96,
-      "byline": "الفصل الحادي والعشرون · تجاوز الذاكرة المادية",
       "url": "/book/ostep/vm-beyondphys/index/",
       "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
       "narration": "بهذا صار عندنا جدول صفحات صغير بما يكفي. في الفصل التالي نرى ماذا يحدث حين لا تكفي الذاكرة المادية نفسها.",

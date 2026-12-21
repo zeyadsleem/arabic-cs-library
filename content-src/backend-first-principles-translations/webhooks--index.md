@@ -1,5 +1,6 @@
 ---
 title: "When polling is not the answer (Webhooks: حين ينادي الخادم خادمك)"
+name: "التسليم والتحقّق"
 ---
 
 ## The assumption that was never broken (الفرضية التي لم تُخرَق)

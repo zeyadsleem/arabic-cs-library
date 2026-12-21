@@ -112,7 +112,6 @@
       "title": "أسبقية الإعدادات في Visual Studio Code",
       "title_en": "Settings Precedence in Visual Studio Code",
       "title_px": 54,
-      "byline": "القسم التالي · أسبقية الإعدادات في Visual Studio Code",
       "url": "/book/kinney/visual-studio-code/settings-precedence-vscode/",
       "note": "Visual Studio Code — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
       "narration": "من إعداد بيئة كاملة إلى سؤال أي إعداد يحكم عند التعارض: أسبقية الإعدادات.",

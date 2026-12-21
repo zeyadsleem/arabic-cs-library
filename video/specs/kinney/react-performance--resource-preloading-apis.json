@@ -96,7 +96,6 @@
       "title": "الترطيب الانتقائي في تطبيقات React الحديثة",
       "title_en": "Selective Hydration in Modern React Apps",
       "title_px": 54,
-      "byline": "القسم التالي · الترطيب الانتقائي في تطبيقات React الحديثة",
       "url": "/book/kinney/react-performance/selective-hydration-react-19/",
       "note": "React Performance — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
       "narration": "من تجهيز الموارد مسبقًا إلى تجهيز المكوّنات بالتفاعل: الترطيب الانتقائي.",

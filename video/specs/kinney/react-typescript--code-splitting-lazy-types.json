@@ -95,7 +95,6 @@
    "title": "flushSync والـ DOM الأمْرِيّ مع الأنواع",
    "title_en": "flushSync and Imperative DOM with Types",
    "title_px": 72,
-   "byline": "القسم التالي · flushSync والـ DOM الأمْرِيّ مع الأنواع",
    "url": "/book/kinney/react-typescript/flushsync-and-imperative-dom/",
    "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي ننتقل إلى flushSync والتعامل الأمْرِيّ مع DOM.",

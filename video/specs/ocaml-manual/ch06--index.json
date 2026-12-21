@@ -126,7 +126,6 @@
       "eyebrow_en": "Next",
       "title": "أنواع البيانات الجبرية المعمّمة",
       "title_en": "7 Generalized algebraic datatypes",
-      "byline": "الفصل التالي · أنواع البيانات الجبرية المعمّمة",
       "url": "/book/ocaml-manual/ch07/index/",
       "note": "دليل لغة OCaml — Xavier Leroy, Damien Doligez, Alain Frisch, Jacques Garrigue, Didier Rémy, KC Sivaramakrishnan and Jérôme Vouillon, INRIA · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 4.0)",
       "narration": "في الفصل القادم ننتقل إلى أنواع البيانات الجبرية المعمّمة: أنواع مجموع تتغيّر قيودها بحسب الباني، ويُدقّق بها المدقّق أدقّ تدقيق.",

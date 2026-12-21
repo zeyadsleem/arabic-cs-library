@@ -81,7 +81,6 @@
       "title": "أي إطار اختبار ينبغي أن أستخدم؟",
       "title_en": "Which Testing Framework Should I Use?",
       "title_px": 88,
-      "byline": "القسم التالي · أي إطار اختبار ينبغي أن أستخدم؟",
       "url": "/book/kinney/testing/test-runners-and-assertion-libraries/",
       "note": "Introduction to Testing — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
       "narration": "في الصفحة التالية: أي إطار اختبار ينبغي أن تستخدم، أي كيف تختار الأداة بعد أن عرفت الدورة.",

@@ -3,7 +3,7 @@
   "book": "mit-6100l",
   "title": "Lecture 12 slides (شرائح المحاضرة 12: قوائم الفهم والمعاملات الافتراضية والاختبار)",
   "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
-  "head_right": "Lecture 12 · slides (المحاضرة 12 · الشرائح)",
+  "head_right": "List comprehension and testing (قوائم الفهم والاختبار)",
   "voice": {
     "name": "Achird",
     "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
@@ -98,10 +98,9 @@
       "template": "closing",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
-      "title": "المحاضرة 13: الاستثناءات (Exceptions) والتأكيدات",
+      "title": "الاستثناءات (Exceptions) والتأكيدات",
       "title_en": "Assertions",
       "title_px": 80,
-      "byline": "الصفحة التالية · المحاضرة 13: الاستثناءات (Exceptions) والتأكيدات",
       "url": "/book/mit-6100l/lecture-13/notes/",
       "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
       "id": "mit-6100l-l12n-p05",

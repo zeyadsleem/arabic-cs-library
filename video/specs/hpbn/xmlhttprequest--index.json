@@ -80,7 +80,6 @@
       "title": "الأحداث المرسلة من الخادم",
       "title_en": "Server-Sent Events (SSE)",
       "title_px": 88,
-      "byline": "الفصل السادس عشر · الأحداث المرسلة من الخادم",
       "url": "/book/hpbn/server-sent-events-sse/index",
       "note": "High Performance Browser Networking — Ilya Grigorik (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
       "narration": "بهذا ينتهي هذا الفصل. الفصل التالي عن الأحداث المرسلة من الخادم.",

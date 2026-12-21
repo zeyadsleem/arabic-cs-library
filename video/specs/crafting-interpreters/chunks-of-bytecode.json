@@ -3,7 +3,7 @@
  "book": "crafting-interpreters",
  "title": "Chunks of Bytecode (قطع الشيفرة بايت)",
  "head_left": "Crafting Interpreters (صناعة المفسّرات)",
- "head_right": "Chapter 26 · Chunks of Bytecode (الفصل السادس والعشرون: قطع الشيفرة بايت)",
+ "head_right": "Chunks of Bytecode (قطع شيفرة البايت)",
  "voice": {
   "name": "Achird",
   "register": "فصحى تعليمية هادئة"
@@ -173,7 +173,6 @@
    "title": "مفسّر تجوّل الشجرة",
    "title_en": "A Tree-Walk Interpreter",
    "title_px": 96,
-   "byline": "الفصل السابع والعشرون · مفسّر تجوّل الشجرة",
    "url": "/book/crafting-interpreters/a-tree-walk-interpreter/index",
    "note": "Crafting Interpreters — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
    "narration": "ثم نعود إلى البداية الثانية: مفسّر المشي على الشجرة، كيف بُني وما علّمناه.",

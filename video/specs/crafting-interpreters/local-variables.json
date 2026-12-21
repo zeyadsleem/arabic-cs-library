@@ -3,7 +3,7 @@
  "book": "crafting-interpreters",
  "title": "Local Variables (المتغيّرات المحلّية)",
  "head_left": "Crafting Interpreters (صناعة المفسّرات)",
- "head_right": "Chapter 22 · Local Variables (الفصل الثاني والعشرون: المتغيّرات المحلّية)",
+ "head_right": "Local Variables (المتغيّرات المحلّية)",
  "voice": {
   "name": "Achird",
   "register": "فصحى تعليمية هادئة"
@@ -135,7 +135,6 @@
    "title": "آلة افتراضية",
    "title_en": "A Virtual Machine",
    "title_px": 96,
-   "byline": "الفصل الثالث والعشرون · آلة افتراضية",
    "url": "/book/crafting-interpreters/a-virtual-machine/index",
    "note": "Crafting Interpreters — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
    "narration": "ثم نبني ما يحمل الشيفرة نفسها: آلة افتراضية تنفّذ تعليمات، ومكدّس قيم بينها.",

@@ -194,7 +194,6 @@
       "title": "حوار: المراقبات",
       "title_en": "A dialogue on monitors",
       "title_px": 96,
-      "byline": "حوار: المراقبات",
       "url": "/book/ostep/dialogue-monitors/index/",
       "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
       "narration": "بهذا عرفنا كيف يبني المراقب وهمه. ويأتي بعده حوار يعيد ترتيب الأفكار قبل أن ندخل في التفاصيل: لماذا يحتاج المراقب إلى نظام تشغيل يعرف أنه يعمل فوقه؟",

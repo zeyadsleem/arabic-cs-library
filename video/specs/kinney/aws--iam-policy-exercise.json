@@ -95,7 +95,6 @@
    "title": "الحل",
    "title_en": "Solution",
    "title_px": 88,
-   "byline": "تمرين سياسة بوت النشر · الحل",
    "url": "/book/kinney/aws/iam-policy-solution/",
    "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي حلّ تمرين سياسة بوت النشر: المستخدم، ومفاتيح الوصول، والسياسة التي تسمح بأربع عمليات بالضبط.",

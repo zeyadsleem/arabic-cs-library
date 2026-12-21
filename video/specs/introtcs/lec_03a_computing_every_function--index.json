@@ -174,7 +174,6 @@
    "eyebrow_en": "Next",
    "title": "الشيفرة بيانات والبيانات شيفرة",
    "title_en": "Code as Data, Data as Code",
-   "byline": "الشيفرة بيانات والبيانات شيفرة",
    "url": "/book/introtcs/lec_04_code_and_data/index/",
    "note": "Introduction to Theoretical Computer Science — Boaz Barak (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
    "narration": "في الفصل القادم ننتقل إلى الشيفرة كبيانات: كيف يمثّل البرنامج نفسه سلسلة، ولماذا يفتح ذلك بابًا جديدًا.",

@@ -135,7 +135,6 @@
       "title": "مشروع حالة استخدام: تطوير Kubernetes Operator",
       "title_en": "A Kubernetes operator",
       "title_px": 88,
-      "byline": "المشروع التالي · تطوير مشغّل Kubernetes",
       "url": "/book/devops-roadmap/projects/kubernetes-operator/",
       "note": "خارطة طريق DevOps الديناميكية — DevOps Hive · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 4.0)",
       "narration": "في المشروع التالي ننتقل إلى داخل العنقود. نبني مشغّلًا يوسّع Kubernetes بمنطق مجالي خاص بتطبيقك.",

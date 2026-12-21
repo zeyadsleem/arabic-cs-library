@@ -3,7 +3,7 @@
  "book": "xv6",
  "title": "Page faults (أخطاء الصفحات)",
  "head_left": "xv6: A Simple, Unix-like Teaching Operating System (نظام يونكس تعليمي)",
- "head_right": "Chapter 5 (الفصل الخامس)",
+ "head_right": "Page faults (أخطاء الصفحات)",
  "voice": {
   "name": "Achird",
   "register": "فصحى تعليمية هادئة"
@@ -126,7 +126,6 @@
    "eyebrow_en": "Next",
    "title": "المقاطعات ومُشغّلات الأجهزة",
    "title_en": "Interrupts and device drivers",
-   "byline": "الفصل السادس",
    "url": "/book/xv6/interrupt/index/",
    "note": "xv6 — نظام يونكس تعليمي — Russ Cox, Frans Kaashoek and Robert Morris (MIT) · الترجمة العربية · opensource.org/licenses/MIT",
    "narration": "في الفصل التالي نخرج من الذاكرة إلى الأجهزة: المقاطعات ومُشغّلاتها.",

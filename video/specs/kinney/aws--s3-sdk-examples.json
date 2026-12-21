@@ -97,7 +97,6 @@
       "title": "تمرين: نشر موقع ثابت على S3",
       "title_en": "Exercise: Deploy a Static Site to S3",
       "title_px": 88,
-      "byline": "القسم التالي · تمرين: نشر موقع ثابت على S3",
       "url": "/book/kinney/aws/s3-static-site-exercise/",
       "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
       "narration": "في الصفحة التالية: تمرين نشر موقع ثابت على S3، أي هذه العمليات مجتمعة في سكربت واحد.",

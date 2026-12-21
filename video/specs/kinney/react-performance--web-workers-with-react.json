@@ -96,7 +96,6 @@
       "title": "دمج WebAssembly في React",
       "title_en": "WebAssembly Integration in React",
       "title_px": 62,
-      "byline": "القسم التالي · دمج WebAssembly في React",
       "url": "/book/kinney/react-performance/webassembly-integration/",
       "note": "React Performance — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
       "narration": "متى نقلت الحساب إلى خيط آخر، يبقى سؤال لغة الحساب نفسه: دمج WebAssembly في React.",

@@ -75,6 +75,31 @@ def name_of(text):
     return parts[-1] if parts else ""
 
 
+def page_name(book, chapter, page):
+    """The card name a page declares in its frontmatter, or None.
+
+    A page may carry a `name` that is shorter than its printed title - the card needs
+    "الوسائط وسياق الطلب" where the page is called "What are controllers, services,
+    repositories, middlewares and request context?". The field is for the card renderer
+    and for this gate and for nothing else, so it is read here and only here: the page
+    keeps printing its title everywhere it printed it.
+    """
+    candidates = [
+        os.path.join(REPO, "content", book, "%s--%s.md" % (chapter, page)),
+        os.path.join(REPO, "content", book, chapter, page + ".md"),
+        os.path.join(REPO, "content", book, page + ".md"),
+    ]
+    path = next((c for c in candidates if os.path.exists(c)), None)
+    if path is None:
+        return None
+    for line in open(path, encoding="utf-8"):
+        if line.startswith("name:"):
+            return line.split(":", 1)[1].strip().strip('"').strip("'") or None
+        if line.startswith("---") and "title:" in line:
+            break
+    return None
+
+
 def page_title(book, chapter, page):
     """The page's own printed title, from whichever shape the book uses on disk."""
     candidates = [
@@ -472,7 +497,8 @@ def main(argv=None):
         key = "/" + "/".join(parts[i:i + take]) + "/"
         row = doc.get(key)
         page = parts[i + 2] if take == 3 else parts[i + 3]
-        target = row["label"] if row else page_title(parts[i + 1], parts[i + 2], page)
+        declared = page_name(parts[i + 1], parts[i + 2], page)
+        target = declared or (row["label"] if row else page_title(parts[i + 1], parts[i + 2], page))
         numbers = destination_numbers(parts[i + 1], parts[i + 2] if take == 4 else None, page)
         if judged(by, target, numbers):
             named = carries(plain(by), plain(target) or "") or name_carried(plain(by), plain(target) or "")

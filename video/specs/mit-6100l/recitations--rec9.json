@@ -3,7 +3,7 @@
   "book": "mit-6100l",
   "title": "Recitation 9 (الجلسة التطبيقية 9: البرمجة الكائنية والوراثة)",
   "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
-  "head_right": "Recitation 9 (الجلسة التطبيقية 9)",
+  "head_right": "Recitation 9 (الجلسة التطبيقية 9: البرمجة الكائنية والوراثة)",
   "voice": {
     "name": "Achird",
     "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
@@ -101,7 +101,6 @@
       "title": "الجلسة التطبيقية 10: كفاءة البرامج والتعقيد",
       "title_en": "Recitation 10",
       "title_px": 72,
-      "byline": "الصفحة التالية · الجلسة التطبيقية 10: كفاءة البرامج والتعقيد",
       "url": "/book/mit-6100l/recitations/rec10/",
       "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
       "id": "mit-6100l-rec9-p05",

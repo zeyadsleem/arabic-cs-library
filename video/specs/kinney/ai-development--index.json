@@ -97,7 +97,6 @@
       "title": "نمط الطلب: خطّط → نفّذ → تحقّق",
       "title_en": "Plan → Implement → Verify Prompt Pattern",
       "title_px": 88,
-      "byline": "القسم التالي · الفيديو الأول · خطّط ثم نفّذ ثم تحقّق",
       "url": "/book/kinney/ai-development/plan-implement-verify/",
       "note": "Developing with AI Tools — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
       "narration": "القسم التالي يبدأ من أبسط سير عمل موثوق: خطّط، ثم نفّذ، ثم تحقّق.",

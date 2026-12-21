@@ -179,7 +179,6 @@
       "title": "حوار حول الاستمرارية",
       "title_en": "Chapter 35 A Dialogue on Persistence",
       "title_px": 96,
-      "byline": "الفصل الخامس والثلاثون · حوار حول الاستمرارية",
       "url": "/book/ostep/dialogue-persistence/index/",
       "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
       "narration": "بهذا أُغلق قسم التزامن على نصائح لا على تقنيات. ومن هنا ننتقل إلى الحفظ، أي كيف تبقى البيانات بعد انقطاع الكهرباء، وأول ما نلقاه حوار حول الاستمرارية.",

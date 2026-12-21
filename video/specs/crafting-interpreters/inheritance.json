@@ -3,7 +3,7 @@
  "book": "crafting-interpreters",
  "title": "Inheritance (الوراثة)",
  "head_left": "Crafting Interpreters (صناعة المفسّرات)",
- "head_right": "Chapter 13 · Inheritance (الفصل الثالث عشر: الوراثة)",
+ "head_right": "Inheritance (الوراثة)",
  "voice": {
   "name": "Achird",
   "register": "فصحى تعليمية هادئة"
@@ -173,7 +173,6 @@
    "title": "الأصناف الآباء",
    "title_en": "Superclasses",
    "title_px": 96,
-   "byline": "الفصل الرابع عشر · الأصناف الآباء",
    "url": "/book/crafting-interpreters/superclasses/index",
    "note": "Crafting Interpreters — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
    "narration": "ثم نعيد البناء من الأسفل: الصنف الأب في clox، وكيف تُخزَّن الآباء وتُنفَّذ استدعاءات super.",

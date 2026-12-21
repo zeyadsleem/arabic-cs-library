@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-23
 slug: notes
 lang: ar
-title: "Complexity Classes Examples (المحاضرة 23: أمثلة على أصناف التعقيد)"
+title: "Lecture 23: Complexity Classes Examples (المحاضرة 23: أمثلة على أصناف التعقيد)"
 ---
 
 ## Sources, attribution and license (المصادر والنسبة والترخيص)

@@ -153,7 +153,6 @@
    "title": "processes بلا ذاكرة، و disposability في أي لحظة",
    "title_en": "Processes, scaling and crash-only",
    "title_px": 56,
-   "byline": "القسم التالي · processes بلا ذاكرة، وdisposability في أي لحظة",
    "url": "/book/backend-first-principles/twelve-factor/concurrency-and-disposability/",
    "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
    "narration": "القسم التالي: لماذا لا تتذكّر العملية شيئًا، وكيف يُصمَّم التطبيق ليُقتل في أي لحظة بلا ضرر.",

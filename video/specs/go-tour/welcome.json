@@ -94,7 +94,6 @@
    "eyebrow_en": "Next",
    "title": "الحزم",
    "title_en": "Packages",
-   "byline": "الوحدة التالية · الحزم",
    "url": "/book/go-tour/basics/index/",
    "note": "A Tour of Go — The Go Authors (BSD-3-Clause)",
    "narration": "في الوحدة التالية نبدأ بالحزم والمتغيّرات والدوال، وهي أول ما تحتاجه لكتابة برنامج.",

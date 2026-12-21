@@ -96,7 +96,6 @@
       "title": "استكشاف devcontainer.json",
       "title_en": "Exploring devcontainer.json",
       "title_px": 60,
-      "byline": "القسم التالي · استكشاف devcontainer.json",
       "url": "/book/kinney/visual-studio-code/exploring-devcontainer-json/",
       "note": "Visual Studio Code — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
       "narration": "بعد أن عرفت ما الحاوية، يأتي الملف الذي يعرّفها: استكشاف devcontainer.json.",

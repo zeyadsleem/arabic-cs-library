@@ -3,7 +3,7 @@
  "book": "crafting-interpreters",
  "title": "Strings (النصوص)",
  "head_left": "Crafting Interpreters (صناعة المفسّرات)",
- "head_right": "Chapter 18 · Strings (الفصل الثامن عشر: النصوص)",
+ "head_right": "Strings (النصوص)",
  "voice": {
   "name": "Achird",
   "register": "فصحى تعليمية هادئة"
@@ -173,7 +173,6 @@
    "title": "الدوال",
    "title_en": "Functions",
    "title_px": 96,
-   "byline": "الفصل التاسع عشر · الدوال",
    "url": "/book/crafting-interpreters/functions/index",
    "note": "Crafting Interpreters — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
    "narration": "ثم نضيف ما يجعل الشيفرة تُنظَّم: الدوالّ، وكيف تُصرَّف وتُستدعى.",

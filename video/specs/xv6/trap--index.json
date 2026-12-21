@@ -3,7 +3,7 @@
  "book": "xv6",
  "title": "Traps and system calls (المصائد ونداءات النظام)",
  "head_left": "xv6: A Simple, Unix-like Teaching Operating System (نظام يونكس تعليمي)",
- "head_right": "Chapter 4 (الفصل الرابع)",
+ "head_right": "Traps and system calls (المصائد ونداءات النظام)",
  "voice": {
   "name": "Achird",
   "register": "فصحى تعليمية هادئة"
@@ -144,7 +144,6 @@
    "eyebrow_en": "Next",
    "title": "أخطاء الصفحات",
    "title_en": "Page faults",
-   "byline": "الفصل الخامس",
    "url": "/book/xv6/pgfault/index/",
    "note": "xv6 — نظام يونكس تعليمي — Russ Cox, Frans Kaashoek and Robert Morris (MIT) · الترجمة العربية · opensource.org/licenses/MIT",
    "narration": "في الفصل التالي نرى كيف يستفيد نظام التشغيل من المصائد: أخطاء الصفحات.",

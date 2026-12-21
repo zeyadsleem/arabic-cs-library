@@ -3,7 +3,7 @@
  "book": "xv6",
  "title": "Logging (التسجيل)",
  "head_left": "xv6: A Simple, Unix-like Teaching Operating System (نظام يونكس تعليمي)",
- "head_right": "Chapter 11 (الفصل الحادي عشر)",
+ "head_right": "Logging (التسجيل)",
  "voice": {
   "name": "Achird",
   "register": "فصحى تعليمية هادئة"
@@ -126,7 +126,6 @@
    "eyebrow_en": "Next",
    "title": "التزامن من جديد",
    "title_en": "Concurrency revisited",
-   "byline": "الفصل الثاني عشر",
    "url": "/book/xv6/lock2/index/",
    "note": "xv6 — نظام يونكس تعليمي — Russ Cox, Frans Kaashoek and Robert Morris (MIT) · الترجمة العربية · opensource.org/licenses/MIT",
    "narration": "في الفصل التالي نعود إلى التزامن من جديد: حيث لا تكفي الأقفال المباشرة.",

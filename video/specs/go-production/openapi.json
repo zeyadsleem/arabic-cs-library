@@ -150,7 +150,6 @@
    "title": "الواجهات والتزامن: متى تحتاجهما فعلًا",
    "title_en": "When You Need Interfaces and Concurrency",
    "title_px": 80,
-   "byline": "القسم التالي · الواجهات والتزامن: متى تحتاجهما فعلًا",
    "url": "/book/go-production/go/interfaces-and-concurrency",
    "note": "Production grade Go from scratch — Sriniously (YouTube playlist) (المصدر لا يذكر ترخيصًا)",
    "id": "go-production-openapi-p07",

@@ -179,7 +179,6 @@
       "title": "الملفات والأدلّة",
       "title_en": "Files and directories",
       "title_px": 96,
-      "byline": "الفصل التاسع والثلاثون · استراحة: الملفات والأدلّة",
       "url": "/book/ostep/file-intro/index/",
       "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
       "narration": "بهذا عرفنا كيف نجمع أقراصًا لنكسب سعة وسرعة وأمانًا. ومن هنا نرتفع طبقة إلى ما يراه المستخدم فعلًا: الملفات والأدلّة، وكيف يخزّنها نظام التشغيل.",

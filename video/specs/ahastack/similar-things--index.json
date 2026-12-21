@@ -78,7 +78,6 @@
    "eyebrow_en": "Next",
    "title": "أتممت الكتاب",
    "title_en": "You finished the book",
-   "byline": "هل هو مثل Hotwire أو Livewire؟",
    "url": "/book/ahastack/",
    "note": "The AHA Stack (Astro + htmx + Alpine.js) — Flavio Copes",
    "narration": "بهذا ينتهي الكتاب: حزمة من ثلاث أدوات، ومبدأ واحد هو HTML أولًا، وأمثلة كاملة تُجرَّب لا تُصدَّق.",

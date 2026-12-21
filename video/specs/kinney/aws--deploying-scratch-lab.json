@@ -97,7 +97,6 @@
       "title": "الحوسبة على الحافة: Lambda@Edge مقابل CloudFront Functions",
       "title_en": "Edge Compute: Lambda@Edge vs. CloudFront Functions",
       "title_px": 88,
-      "byline": "القسم التالي · الحوسبة على الحافة: Lambda@Edge مقابل CloudFront Functions",
       "url": "/book/kinney/aws/edge-compute-comparison/",
       "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
       "narration": "في الصفحة التالية: الحوسبة على الحافة، والمقارنة بين الخيارين اللذين يصلحان هذا.",

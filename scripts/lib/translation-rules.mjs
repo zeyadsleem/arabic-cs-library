@@ -424,6 +424,10 @@ export const readTranslation = (directory, key) => {
   const parsed = matter(fs.readFileSync(file, 'utf8'));
   return {
     title: typeof parsed.data.title === 'string' ? parsed.data.title.trim() : '',
+    // The card name, when the translation declares one. It is for the closing-card
+    // renderer and the gate that judges it and for nothing else, so it is carried
+    // through the pipeline as its own field and never substituted for the title.
+    name: typeof parsed.data.name === 'string' ? parsed.data.name.trim() : '',
     body: parsed.content,
   };
 };
