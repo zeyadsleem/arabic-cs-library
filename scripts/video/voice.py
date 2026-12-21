@@ -236,5 +236,17 @@ def main(argv=None):
     return 1 if any(r.get("problems") for r in out) else 0
 
 
+def note(argv=None):
+    """Print the exemption count, so a chain run says how much of the tree the gate covers.
+
+    Always prints a line, including when the list is empty: "no films exempt" is a fact about
+    the list, and silence would be indistinguishable from the gate not running.
+    """
+    print(exemption_note() or "voice: no films exempt under the current list", flush=True)
+    return 0
+
+
 if __name__ == "__main__":
+    if "--note" in (sys.argv[1:] or []):
+        sys.exit(note())
     sys.exit(main())
