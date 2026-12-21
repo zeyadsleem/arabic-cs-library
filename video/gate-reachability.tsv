@@ -11,7 +11,7 @@
 #           chain at all. test_* and *.test.* are excluded on both sides: a test that imports
 #           a gate is testing it, not running it. The three npm chains are read; the workflow
 #           file is not, so a "no" means no npm chain reaches it.
-# generated: 2026-12-21 from main d8664c19bbd4 (this line is not compared by --check)
+# generated: 2026-12-21 from main adab7ecbddd2 (this line is not compared by --check)
 script	in_content	in_build	in_deploy	npm_scripts	says
 scripts/audit-content.mjs	no	no	yes	audit:content,check:heavy	(no header comment)
 scripts/check-anchors.mjs	yes	no	no	check:anchors,check:library:blocking	Report in-page anchors that address nothing, per course.
@@ -76,7 +76,7 @@ scripts/video/check_closing_headline.py	no	no	no	-	Every closing card's headline
 scripts/video/check_closing_names.py	yes	no	no	check:library:reporting,content:reporting:all	Every closing card's byline against the page it hands forward to.
 scripts/video/check_closing_note.py	no	no	no	-	Fail a closing note that breaks where a credit may not break.
 scripts/video/check_closing_step.py	yes	no	no	check:library:blocking	Report closing cards that do not step exactly one filmed page forward.
-scripts/video/check_cue_silence.py	no	no	no	-	Fail a caption cue that sits entirely over silence.
+scripts/video/check_cue_silence.py	no	no	no	-	Fail a caption cue that sits entirely over silence - scheduled, not on the push path.
 scripts/video/check_film_exclusions.py	yes	no	no	check:library:blocking	The exclusions file has to be a record, not a note.
 scripts/video/check_film_stamp.py	no	no	no	-	Read the card stamp out of a film and compare it to the spec that should have drawn it.
 scripts/video/check_head_order.py	yes	no	no	content:blocking	The running head's order is settled in the template, and this holds it there.
