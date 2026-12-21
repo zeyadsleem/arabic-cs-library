@@ -105,6 +105,21 @@ class ThePosterFade(unittest.TestCase):
         problems = qc.gate_poster_fade({"at": 1.6, "reveal_at": 1.5})
         self.assertIn("cannot be answered from the tree", problems[0])
 
+    def test_a_film_with_no_recorded_poster_position_is_unjudged_not_passing(self):
+        # The absent poster position is not the same case as an absent fade: the film
+        # recorded a reveal, so a blend exists, and nobody wrote down where the poster
+        # was sampled. Clean here would be a green line over a poster nobody measured.
+        problems = qc.gate_poster_fade({"reveal_at": 1.5, "fade_from": 1.25, "fade_to": 1.75})
+        self.assertTrue(problems, "an absent poster.at must not pass silently")
+        self.assertIn("unjudged", problems[0])
+        self.assertIn("not recorded", problems[0])
+
+    def test_a_card_with_no_reveal_has_no_blend_and_is_clean(self):
+        # No reveal means no crossfade, so no frame can be inside one. This one is a pass,
+        # and the comment in the gate says so, because it is the case that looks the same
+        # as the one above and must not be treated the same.
+        self.assertEqual(qc.gate_poster_fade({"at": 1.6}), [])
+
 
 if __name__ == "__main__":
     unittest.main()

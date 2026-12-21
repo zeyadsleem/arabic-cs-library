@@ -3134,12 +3134,17 @@ def gate_poster_fade(block):
     block = block or {}
     at = block.get("at")
     reveal = block.get("reveal_at")
-    if at is None:
+    if reveal is None:
+        # No reveal recorded means the card never crossfades, so no frame of it can be
+        # inside a blend. Clean on the fact, and not the same case as a poster whose
+        # position was never recorded: only this one is a pass.
         return []
+    if at is None:
+        return ["unjudged: the poster's position is not recorded for this film (reveal %ss), "
+                "so whether it was sampled inside the blend cannot be answered from the "
+                "tree - a poster nobody measured is not a poster that agrees" % (reveal,)]
     from_s, to_s = block.get("fade_from"), block.get("fade_to")
     if from_s is None or to_s is None:
-        if not reveal:
-            return []
         return ["the poster's fade is not recorded for this film (poster.at %s, reveal %s), "
                 "so whether it was sampled inside the blend cannot be answered from the "
                 "tree - rebuild it to record the fade" % (at, reveal)]
