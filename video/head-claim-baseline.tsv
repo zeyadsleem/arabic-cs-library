@@ -12,7 +12,7 @@
 # is its name, so reading the phrase first made a correct card look contradicted.
 # count-chapter-contradicted: 0
 # count-lecture-contradicted: 0
-# count-chapter-uncorroborated: 395
+# count-chapter-uncorroborated: 382
 # count-lecture-uncorroborated: 415
 book	page	film	version	class	finding
 ahastack	ai-agents--index	ai-agents--index.json		chapter-uncorroborated	the running head (head_right) prints 'Chapter 7' but the film's own page title prints no chapter number
@@ -812,16 +812,3 @@ select-star-sql	longtail--index	longtail--index.json	2	chapter-uncorroborated	ss
 select-star-sql	questions--index	questions--index.json	3	chapter-uncorroborated	sss-q-p01: the eyebrow prints 'الفصل السادس والأخير' but the film's own page title prints no chapter number
 use-the-index-luke	sql-anatomy--index	sql-anatomy--index.json	2	chapter-uncorroborated	the running head (head_right) prints 'Chapter 1' but the film's own page title prints no chapter number
 use-the-index-luke	sql-join--index	sql-join.json	1	chapter-uncorroborated	use-the-index-luke-sql-join-p01: the eyebrow prints 'الفصل الرابع' but the film's own page title prints no chapter number
-xv6	first--index	first--index.json		chapter-uncorroborated	the running head (head_right) prints 'Chapter 2' but the film's own page title prints no chapter number
-xv6	fs--index	fs--index.json		chapter-uncorroborated	the running head (head_right) prints 'Chapter 10' but the film's own page title prints no chapter number
-xv6	interrupt--index	interrupt--index.json		chapter-uncorroborated	the running head (head_right) prints 'Chapter 6' but the film's own page title prints no chapter number
-xv6	lock--index	lock--index.json		chapter-uncorroborated	the running head (head_right) prints 'Chapter 7' but the film's own page title prints no chapter number
-xv6	lock2--index	lock2--index.json		chapter-uncorroborated	the running head (head_right) prints 'Chapter 12' but the film's own page title prints no chapter number
-xv6	log--index	log--index.json		chapter-uncorroborated	the running head (head_right) prints 'Chapter 11' but the film's own page title prints no chapter number
-xv6	mem--index	mem--index.json		chapter-uncorroborated	the running head (head_right) prints 'Chapter 3' but the film's own page title prints no chapter number
-xv6	pgfault--index	pgfault--index.json		chapter-uncorroborated	the running head (head_right) prints 'Chapter 5' but the film's own page title prints no chapter number
-xv6	sched--index	sched--index.json		chapter-uncorroborated	the running head (head_right) prints 'Chapter 8' but the film's own page title prints no chapter number
-xv6	sleep--index	sleep--index.json		chapter-uncorroborated	the running head (head_right) prints 'Chapter 9' but the film's own page title prints no chapter number
-xv6	sum--index	sum--index.json		chapter-uncorroborated	the running head (head_right) prints 'Chapter 13' but the film's own page title prints no chapter number
-xv6	trap--index	trap--index.json		chapter-uncorroborated	the running head (head_right) prints 'Chapter 4' but the film's own page title prints no chapter number
-xv6	unix--index	unix.json	2	chapter-uncorroborated	the running head (head_right) prints 'Chapter 1' but the film's own page title prints no chapter number
