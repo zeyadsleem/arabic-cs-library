@@ -1,14 +1,18 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""The audio half of the film stamp: the hash, the settings string, and the reader.
+"""The stream half of the film stamp: the hashes, the settings strings, and the reader.
 
 Why this exists. A rebuild with the same narration and the same encoder settings produces
-the same audio bytes - measured on the same input twice, md5 equal, including the raise
-pass. That determinism is what lets a card-only repair claim it did not touch the audio.
-It is also what makes a silent change possible: change the bitrate or the loudness target
-and every film rebuilt afterwards carries different audio, and no gate can notice, because
-a film is only ever compared to itself. So the film carries the hash of its own audio
+the same bytes - measured on the same input twice, md5 equal, including the raise pass.
+That determinism is what lets a card-only repair claim it did not touch the audio. It is
+also what makes a silent change possible: change the bitrate or the loudness target and
+every film rebuilt afterwards carries different audio, and no gate can notice, because a
+film is only ever compared to itself. So the film carries the hash of its own audio
 stream, taken from the delivered file, plus the settings that produced it.
+
+The picture is the same story one level up: the card is the input and the picture is the
+output, so a change to crf, preset or the keyframe interval moves every picture rebuilt
+afterwards while the card hash stays identical. The film carries that hash too.
 
 Every test here builds a real one-second film and reads the real container. A stamp test
 that never opens an mp4 proves nothing about mp4.
@@ -134,6 +138,42 @@ class StampAudio(unittest.TestCase):
         self.assertIn("audio differs", out)
         self.assertIn("FAIL audio:", out)
         self.assertIn("card ok", out)
+
+    def test_stamp_names_the_hash_of_the_delivered_picture(self):
+        film = self.stamped("pic.mp4")
+        stamp = check_film_stamp.parse_stamp(check_film_stamp.tags_of(film)["comment"])
+        self.assertEqual(stamp["video"], assemble.video_stream_sha256(film),
+                         "the stamp's picture hash is not the hash of the stream it ships")
+        self.assertEqual(stamp["venc"],
+                         "h264veryfast/crf18/yuv420p/30fps/"
+                         "keyint=250:min-keyint=25:scenecut=40")
+
+    def test_the_copy_that_stamps_leaves_the_picture_alone(self):
+        film = self.mux("pic-two.mp4")
+        before = assemble.video_stream_sha256(film)
+        assemble.stamp_delivered(film, self.comment)
+        self.assertEqual(before, assemble.video_stream_sha256(film),
+                         "stamping re-encoded the picture")
+
+    def test_the_picture_settings_string_follows_the_arguments(self):
+        self.assertIn("crf23", assemble.mux_video_settings(crf=23))
+
+    def test_reader_flags_a_picture_that_moved_under_an_unchanged_card(self):
+        film = self.stamped("pic-ok.mp4")
+        # A second segment encoded at a different crf: same card, same narration, same
+        # audio bytes, different picture. Nothing but the picture hash can see it.
+        other = os.path.join(self.dir, "seg-40.mp4")
+        ff(["ffmpeg", "-y", "-v", "error", "-f", "lavfi",
+            "-i", "color=c=0xefe7d8:s=320x180:d=%s:r=30" % SECONDS,
+            "-c:v", "libx264", "-preset", "veryfast", "-crf", "40",
+            "-pix_fmt", "yuv420p", other])
+        moved = os.path.join(self.dir, "pic-moved.mp4")
+        assemble.concat_and_mux([other], self.wav, moved, self.dir, SECONDS,
+                                metadata={"comment": check_film_stamp.tags_of(film)["comment"]})
+        code, out = self.read(moved)
+        self.assertEqual(code, 1, "a film whose picture moved was passed:\n" + out)
+        self.assertIn("video: film carries", out)
+        self.assertIn("audio ok", out)
 
     def test_reader_says_uncompared_when_the_stamp_predates_the_field(self):
         film = self.mux("old.mp4")

@@ -15,8 +15,8 @@ agrees with the spec**, because the stamp is built from the fields, not from the
 Reading the frame is still the only thing that catches that, and this file says so in its
 own output so nobody reads a green stamp as a green frame.
 
-The stamp also carries the hash of the audio stream as delivered, and the encoder settings
-that produced it. That field answers a different question from the card's: not "is this the
+The stamp also carries the hash of each delivered stream - audio and picture - and the
+encoder settings that produced them. That field answers a different question from the card's: not "is this the
 card the spec draws" but "is this the audio the film had". A rebuild is deterministic - the
 same mix and the same encoder settings give the same bytes - so a film rebuilt after a
 setting changed carries a different audio hash, and nothing else in the chain can notice,
@@ -24,8 +24,8 @@ because a film is only ever compared to itself. The hash says the audio moved; t
 string beside it says why.
 
 A film with no stamp says "compared nothing" and exits 2. It is not a pass: the stamp
-arrived on 21 Dec and every film cut before it is unstamped. A stamp that carries no audio
-hash predates that field, and its audio is likewise compared to nothing.
+arrived on 21 Dec and every film cut before it is unstamped. A stamp that carries no audio or
+picture hash predates that field, and that stream is likewise compared to nothing.
 """
 import argparse
 import hashlib
@@ -87,24 +87,27 @@ def main(argv=None):
     # The audio field is not compared to the spec - the spec says nothing about audio.
     # It is compared to the film's own stream, which is what makes it a claim about the
     # bytes a viewer gets rather than about the spec that asked for them.
-    audio = None
-    if "audio" not in stamp:
-        audio = "uncompared"
-    else:
-        import assemble  # noqa: E402
-        got = assemble.audio_stream_sha256(args.film)
-        audio = "ok" if got == stamp["audio"] else "differs"
-        if audio == "differs":
-            problems.append("audio: film carries %r, its stream hashes to %r (encoder "
+    import assemble  # noqa: E402
+    streams = {}
+    for key, settings, measure in (
+            ("audio", "enc", assemble.audio_stream_sha256),
+            ("video", "venc", assemble.video_stream_sha256)):
+        if key not in stamp:
+            streams[key] = "uncompared"
+            continue
+        got = measure(args.film)
+        streams[key] = "ok" if got == stamp[key] else "differs"
+        if streams[key] == "differs":
+            problems.append("%s: film carries %r, its stream hashes to %r (encoder "
                             "settings on the stamp: %s)" % (
-                                stamp["audio"], got, stamp.get("enc", "-")))
-    print("%s: stamped %s, card %s, url %s, spec %s, audio %s" % (
+                                key, stamp[key], got, stamp.get(settings, "-")))
+    print("%s: stamped %s, card %s, url %s, spec %s, audio %s, video %s" % (
         os.path.basename(args.film),
         "matches" if not problems else "DOES NOT MATCH",
         "ok" if stamp.get("card") == want.get("card") else "differs",
         "ok" if stamp.get("url") == want.get("url") else "differs",
         "ok" if stamp.get("spec") == want.get("spec") else "differs",
-        audio))
+        streams["audio"], streams["video"]))
     for p in problems:
         print("  FAIL " + p)
     print("  a matching stamp proves the film and the spec came from the same fields; "

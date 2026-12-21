@@ -35,6 +35,9 @@ def _run(cmd, **kw):
 
 
 KEYFRAMES = "keyint=250:min-keyint=25:scenecut=40"
+# Named for the same reason SAMPLE_RATE is: the encode command and the stamp that records
+# what the mux did both read the preset from here.
+PRESET = "veryfast"
 
 # A segment that is short of its scene is the one failure the cache cannot see on
 # its own: the file is there, its key matches, and the mux splices it anyway, so
@@ -156,7 +159,7 @@ def encode_segment(scene, workdir, total, offset, fps=FPS, size=SIZE, frames=Non
             "-filter_complex_script", graph, "-map", "[vout]",
             *( ["-frames:v", str(frames)] if frames else ["-t", f"{dur:.3f}"] ),
             "-r", str(fps),
-            "-c:v", "libx264", "-preset", "veryfast", "-crf", str(crf),
+            "-c:v", "libx264", "-preset", PRESET, "-crf", str(crf),
             "-pix_fmt", "yuv420p",
             # A card sits still for 25 to 38 seconds, so a keyframe every two
             # seconds was paying for seekability this content never uses: on a
@@ -259,6 +262,33 @@ def audio_stream_sha256(path):
     return hashlib.sha256(res.stdout).hexdigest()
 
 
+def video_stream_sha256(path):
+    """The hash of the picture stream as a viewer receives it.
+
+    The card is the input and the picture is the output: the mux encodes the segments
+    from the card PNGs at the build's own crf, so changing crf, preset, frame rate or the
+    keyframe interval changes every picture rebuilt afterwards while the card PNG - and
+    therefore the card hash - stays exactly the same. Extracted with -c copy, so this is
+    the encoded stream and not a decode of it.
+    """
+    res = subprocess.run(["ffmpeg", "-v", "error", "-i", path, "-map", "0:v",
+                          "-c", "copy", "-f", "h264", "-"], capture_output=True)
+    if res.returncode != 0 or not res.stdout:
+        raise SystemExit("cannot read the picture stream of %s:\n%s"
+                         % (path, res.stderr.decode("utf-8", "replace")[-500:]))
+    return hashlib.sha256(res.stdout).hexdigest()
+
+
+def mux_video_settings(crf=18, fps=FPS):
+    """What the mux did to the picture, as one short string with no spaces.
+
+    Built from the same constants the encode command uses, so a change to the codec, the
+    preset, the crf, the pixel format, the frame rate or the keyframe interval changes
+    what every film built after it records.
+    """
+    return "h264%s/crf%g/yuv420p/%dfps/%s" % (PRESET, crf, fps, KEYFRAMES)
+
+
 def mux_audio_settings(audio_kbps=96, true_peak=-2.0):
     """What the mux did to the audio, as one short string with no spaces.
 
@@ -270,7 +300,8 @@ def mux_audio_settings(audio_kbps=96, true_peak=-2.0):
         audio_kbps, SAMPLE_RATE // 1000, LOUDNESS_TARGET, true_peak, LIMITER_MARGIN_DB)
 
 
-def stamp_delivered(path, comment, settings=None, audio_kbps=96, true_peak=-2.0):
+def stamp_delivered(path, comment, settings=None, audio_kbps=96, true_peak=-2.0,
+                    crf=18):
     """Complete a finished film's stamp with the hash of the audio it actually carries.
 
     The hash can only be taken once the mux has finished, and the mux writes the stamp as
@@ -281,8 +312,10 @@ def stamp_delivered(path, comment, settings=None, audio_kbps=96, true_peak=-2.0)
     it. Returns the full stamp value.
     """
     audio = audio_stream_sha256(path)
-    full = "%s audio=%s enc=%s" % (
-        comment, audio, settings or mux_audio_settings(audio_kbps, true_peak))
+    video = video_stream_sha256(path)
+    full = "%s audio=%s enc=%s video=%s venc=%s" % (
+        comment, audio, settings or mux_audio_settings(audio_kbps, true_peak),
+        video, mux_video_settings(crf))
     tmp = path + ".stamp.mp4"
     cmd = ["ffmpeg", "-y", "-v", "error", "-i", path, "-map", "0", "-c", "copy",
            "-metadata", "comment=%s" % full, "-movflags", "+faststart", tmp]
@@ -293,6 +326,10 @@ def stamp_delivered(path, comment, settings=None, audio_kbps=96, true_peak=-2.0)
     if audio_stream_sha256(tmp) != audio:
         os.remove(tmp)
         raise SystemExit("stamping %s changed its audio stream, so the hash it would "
+                         "carry is not the hash of the file - refusing to write it" % path)
+    if video_stream_sha256(tmp) != video:
+        os.remove(tmp)
+        raise SystemExit("stamping %s changed its picture stream, so the hash it would "
                          "carry is not the hash of the file - refusing to write it" % path)
     os.replace(tmp, path)
     return full
