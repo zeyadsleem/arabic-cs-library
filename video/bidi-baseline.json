@@ -855,6 +855,13 @@
     "text": "وفي الصفحة التالية ننتقل إلى CLI: أداة س"
    }
   ],
+  "/book/crafting-interpreters/scanning/index/": [
+   {
+    "scene": "crafting-interpreters-scanning-p07",
+    "rule": "narration_waw",
+    "text": "وبهذا ينتهي الفصل الأول. وفي القسم التال"
+   }
+  ],
   "/book/crafting-interpreters/the-lox-language/index/": [
    {
     "scene": "crafting-interpreters-the-lox-language-p04",
@@ -5181,7 +5188,7 @@
   "aosabook": 3,
   "backend-first-principles": 125,
   "better-auth": 10,
-  "crafting-interpreters": 4,
+  "crafting-interpreters": 5,
   "crypto-101": 3,
   "cryptopals": 1,
   "database-foundations": 69,
@@ -5226,7 +5233,7 @@
   "xv6": 6
  },
  "counts_by_rule": {
-  "narration_waw": 842,
+  "narration_waw": 843,
   "digit_colon": 16,
   "item_waw_latin": 50
  }
