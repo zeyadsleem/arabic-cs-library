@@ -312,6 +312,28 @@ def main(argv=None):
     finally:
         if os.path.exists(staged):
             os.unlink(staged)
+    # The cut's job is to place the card, so the assertion belongs here: the anchor this
+    # run chose and the plateau the delivered film actually has must agree. A plateau
+    # BEFORE the anchor is the defect this whole day was about - the old card left on
+    # screen - and it fails outright. After the anchor the gap is the dip itself
+    # (assemble.DIP, 0.26 s): the anchor is where the fade to paper begins and the
+    # plateau is where the picture stops changing. Measured on the six cuts staged on
+    # 21 Dec the delta was 0.237 to 0.392 s, so the bound is the dip plus one 4 fps
+    # sample of the plateau detector, and anything outside it is a cut that placed the
+    # card somewhere it is not.
+    import closing_card
+    located = closing_card.closing_start(out)
+    if located is None:
+        raise SystemExit(f"refusing {out}: the delivered film has no settled closing card, so "
+                         f"where the card landed cannot be checked")
+    delta = located - start
+    if delta < -1.0 / 30 or delta > assemble.DIP + 0.30:
+        raise SystemExit(f"refusing {out}: the cut placed the card at {start:.3f}s but the "
+                         f"delivered picture's last plateau starts at {located:.3f}s "
+                         f"({delta:+.3f}s). A plateau before the anchor means the old card is "
+                         f"still on screen; after it, the gap should be the dip ({assemble.DIP:.2f}s).")
+    print(f"anchor {start:.3f}s, delivered plateau {located:.3f}s (delta {delta:+.3f}s; the dip is "
+          f"{assemble.DIP:.2f}s)")
     print(f"wrote {out}: {plan.frames} frames (unchanged), {new_dur:.6f}s against the served "
           f"{dur:.6f}s (difference {new_dur - dur:+.6f}s)")
     return 0
