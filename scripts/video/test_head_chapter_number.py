@@ -64,6 +64,32 @@ class HeadChapterNumber(unittest.TestCase):
         got = head_html(right="Python 3 (بايثون ٣)")
         self.assertIn("Python 3", got)
 
+    def test_a_position_only_head_keeps_its_position(self):
+        # 403 kinney spec heads carry a position and no title. Stripping the label left
+        # "of 16" on the frame: a fragment where the only copy of the position had been.
+        got = head_html(right="Lecture 9 of 16 (المحاضرة 9 من 16)")
+        self.assertIn("Lecture 9 of 16", got)
+        self.assertIn("المحاضرة 9 من 16", got)
+
+    def test_an_english_only_position_keeps_its_label(self):
+        got = head_html(right="Lecture 12 of 16")
+        self.assertIn("Lecture 12 of 16", got)
+        self.assertNotIn(">of 16<", got)
+
+    def test_a_claim_with_nothing_after_it_still_empties(self):
+        # The predicate is "a position and not nothing": a claim-only head has no remainder,
+        # so it keeps emptying rather than showing an Arabic-only claim in the band.
+        got = head_html(right="Chapter 7 (الفصل 7)")
+        self.assertNotIn("Chapter 7", got)
+        self.assertNotIn("الفصل 7", got)
+
+    def test_a_claim_before_a_dot_title_still_drops_the_claim(self):
+        # The must-not-change case: "From" is not a position fragment, and the title after
+        # the dot is what the head keeps.
+        got = head_html(right="Chapter 4 · From question to data (الفصل الرابع: من السؤال إلى البيانات)")
+        self.assertNotIn("Chapter 4", got)
+        self.assertIn("From question to data", got)
+
 
 if __name__ == "__main__":
     unittest.main()
