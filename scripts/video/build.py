@@ -385,8 +385,20 @@ def write_durations(spec, spec_path, durations, tolerance=2.0, retime=False):
             continue
         if have is not None and abs(have - float(dur)) > tolerance:
             moved.append((scene.get("id") or "?", have, float(dur)))
+            # The plan the measurement overwrites, kept on the scene that lost it. A spec
+            # that says only "measured" tells the guard to be quiet; a spec that says
+            # "measured, and this scene moved 3.44s from the plan" tells a reader which
+            # films were retimed past a tolerance a person should look at. Only the scenes
+            # that moved carry it, so a normal write-back adds nothing.
+            if retime and have is not None:
+                scene["duration_planned"] = round(have, 3)
         scene["duration"] = round(float(dur), 3)
         changed += 1
+    if retime and changed:
+        # Set here and nowhere else, because this is the only path that writes a duration
+        # the plan did not have. A spec written without the flag stays unmarked, and that
+        # combination - a duration that moved with no marker - is the alarm.
+        fresh["durations_from"] = "measured"
     if moved and not retime:
         lines = "\n".join(
             f"  {sid}: spec declares {have:.2f}s, the clip measures {dur:.2f}s"
@@ -400,6 +412,11 @@ def write_durations(spec, spec_path, durations, tolerance=2.0, retime=False):
             f"reading of the audio. When the clips are the right ones, the spec's numbers are "
             f"the suspect and --retime is the path: it writes what the clips measure instead "
             f"of refusing.")
+    if moved and retime:
+        print("  retime: %d scene(s) moved more than %.1fs from the plan: %s"
+              % (len(moved), tolerance,
+                 ", ".join("%s %.2f->%.2f" % (sid, have, dur) for sid, have, dur in moved)),
+              flush=True)
     if not changed:
         return 0
     indent = 1
@@ -704,6 +721,15 @@ def guard_rebuild_over_delivered(video_path, spec, tolerance=DELIVERED_TOLERANCE
         return None
     measured = ffprobe_duration(video_path)
     declared = declared_total(spec)
+    if (spec.get("durations_from") or "").strip() == "measured":
+        moved = [(s.get("id"), s.get("duration_planned"), s.get("duration"))
+                 for s in spec.get("scenes") or [] if s.get("duration_planned") is not None]
+        print("  delivered-duration guard: this spec's durations were written back by a "
+              "build, so comparing the film to them proves nothing - not asserted"
+              + ("; %d scene(s) moved from the plan: %s" % (
+                  len(moved), ", ".join("%s %.2f->%.2f" % (i, a, b) for i, a, b in moved))
+                 if moved else ""), flush=True)
+        return measured
     if abs(measured - declared) <= tolerance:
         return measured
     raise SystemExit(
