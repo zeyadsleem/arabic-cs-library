@@ -7,11 +7,11 @@
 # in_*:     reached from that npm script's body, following `npm run <name>` into other npm
 #           scripts, the import graph between scripts, and the commands a .sh runs. An import
 #           counts as reached. A dash under npm_scripts means nothing names it directly.
-# scope:    95 of 276 scripts under scripts/ present themselves this way; 18 of those have no
+# scope:    97 of 278 scripts under scripts/ present themselves this way; 19 of those have no
 #           chain at all. test_* and *.test.* are excluded on both sides: a test that imports
 #           a gate is testing it, not running it. The three npm chains are read; the workflow
 #           file is not, so a "no" means no npm chain reaches it.
-# generated: 2026-12-21 from main dcd56c488085 (this line is not compared by --check)
+# generated: 2026-12-21 from main 3c6b1adbb15b (this line is not compared by --check)
 script	in_content	in_build	in_deploy	npm_scripts	says
 scripts/audit-content.mjs	no	no	yes	audit:content,check:heavy	(no header comment)
 scripts/check-anchors.mjs	yes	no	no	check:anchors,check:library:blocking	Report in-page anchors that address nothing, per course.
@@ -77,12 +77,14 @@ scripts/video/check_closing_note.py	no	no	no	-	Fail a closing note that breaks w
 scripts/video/check_closing_step.py	yes	no	no	check:library:blocking	Report closing cards that do not step exactly one filmed page forward.
 scripts/video/check_cue_silence.py	no	no	no	-	Fail a caption cue that sits entirely over silence.
 scripts/video/check_film_exclusions.py	yes	no	no	check:library:blocking	The exclusions file has to be a record, not a note.
+scripts/video/check_film_stamp.py	no	no	no	-	Read the card stamp out of a film and compare it to the spec that should have drawn it.
 scripts/video/check_index_head.py	yes	no	no	check:library:blocking	Every index film's running head names the lecture and its English title.
 scripts/video/check_licence_exceptions.py	yes	no	no	check:library:blocking	An exception that is no longer needed is a defect, not a record.
 scripts/video/check_licence_per_video.py	yes	no	no	check:library:blocking	Fail on the video, not on the total: every served video's own closing card.
 scripts/video/check_manifest_order.py	yes	no	no	check:library:blocking	Does each book's structure order match the order its own pages imply?
 scripts/video/check_media_present.py	yes	no	no	check:library:blocking	Every static path the video map names must be a file this repo ships.
 scripts/video/check_no_bidi_isolates.py	yes	no	no	check:library:blocking	No spec may carry a bidi isolate character.
+scripts/video/check_note_isolates.py	yes	no	no	check:library:blocking	Fail when a closing note leaves a bidi isolate character in one of its atoms.
 scripts/video/check_note_source_form.py	yes	no	no	check:library:blocking	A closing note is source, not a copy of the frame.
 scripts/video/check_poster_follows_spec.py	yes	no	no	content:blocking	A committed poster has to follow the spec that produces it.
 scripts/video/check_poster_from_film.py	yes	no	no	check:library:blocking	Judge a poster against its own film, with no derived field to trust.
