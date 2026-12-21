@@ -2582,8 +2582,10 @@ def gate_render(probes):
     problems = []
     for name, probe_result in probes.items():
         if probe_result.get("missing_probe"):
-            problems.append(f"{name}: card was not checked (cached without a probe "
-                            f"record); delete its PNG to re-render it")
+            why = probe_result.get("probe_error")
+            problems.append(f"{name}: card was not checked "
+                            + ("(the probe threw: %s)" % why if why else
+                               "(cached without a probe record); delete its PNG to re-render it"))
         for leak in probe_result.get("leaks", []):
             problems.append(f"{name}: HTML entity printed as text -> {leak!r}")
         # The running head's invariant is that its two halves never intersect. "One line" was a

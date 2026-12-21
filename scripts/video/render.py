@@ -36,6 +36,14 @@ PROBE_VERSION = 9
 
 PROBE_JS = r"""
 <script>
+// A throw inside the async load handler below is a promise rejection, not an error event:
+// window.onerror never sees it, the data-probe attribute is never set, and the build falls back
+// to an empty probe that reads as "nothing wrong". This listener is the only thing that sees it.
+window.addEventListener('unhandledrejection', (e) => {
+  const r = e.reason || {};
+  document.documentElement.setAttribute('data-probe-error',
+    String((r.stack || r.message || r)).slice(0, 800));
+});
 window.addEventListener('load', async () => {
   try { await document.fonts.ready; } catch (e) {}
   // Check the families the page actually applies, read from computed style,
@@ -401,12 +409,18 @@ def render(html: str, out_png: str, workdir: str, name: str) -> dict:
         raise SystemExit(f"chrome produced no screenshot for {name}: {res.stderr[-400:]}")
 
     match = re.search(r'data-probe="([^"]*)"', res.stdout)
-    probe = {"fonts": {}, "overflow": []}
+    failure = re.search(r'data-probe-error="([^"]*)"', res.stdout)
+    probe = {"fonts": {}, "overflow": [], "missing_probe": True}
     if match:
         try:
             probe = json.loads(match.group(1).replace("&quot;", '"').replace("&amp;", "&"))
         except json.JSONDecodeError:
-            probe["parse_error"] = True
+            probe = {"fonts": {}, "overflow": [], "missing_probe": True, "parse_error": True}
+    if failure and probe.get("missing_probe"):
+        # the probe threw; say what it said instead of returning a clean-looking empty record
+        probe["probe_error"] = (failure.group(1)
+                                .replace("&quot;", '"').replace("&amp;", "&")
+                                .replace("&#39;", "'").replace("&lt;", "<").replace("&gt;", ">"))
 
     out = out_png
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", shot,
