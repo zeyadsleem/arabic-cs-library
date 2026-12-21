@@ -355,7 +355,7 @@ def load_head_claim_baseline(path=HEAD_CLAIM_BASELINE):
     that was served then. A film rebuilt since then and still failing is a void row,
     not a covered one - a row excuses the film as it shipped, not the page forever.
     """
-    rows, bad, declared = {}, [], None
+    rows, bad, declared = {}, [], {}
     try:
         with open(path, encoding="utf-8") as f:
             text = f.read().split("\n")
@@ -365,21 +365,25 @@ def load_head_claim_baseline(path=HEAD_CLAIM_BASELINE):
         if not line.strip():
             continue
         if line.lstrip().startswith("#"):
-            m = re.match(r"#\s*count:\s*(\d+)", line)
+            m = re.match(r"#\s*count-(chapter|lecture):\s*(\d+)", line)
             if m:
-                declared = int(m.group(1))
+                declared[m.group(1)] = int(m.group(2))
             continue
         cols = [c.strip() for c in line.split("\t")]
         if cols[0] == "book":
             continue
-        if len(cols) < 5:
-            bad.append("%s:%d: a row needs book, page, film, version and head" % (path, n))
+        if len(cols) < 6:
+            bad.append("%s:%d: a row needs book, page, film, version, kind and head" % (path, n))
             continue
-        book, page, film, version, head = cols[:5]
+        book, page, film, version, kind, head = cols[:6]
+        if kind not in ("chapter", "lecture"):
+            bad.append("%s:%d: %s carries kind %r, which is neither chapter nor lecture"
+                       % (path, n, film, kind))
+            continue
         if not book or not page or not film:
             bad.append("%s:%d: %s has no book, page or film" % (path, n, film or page or book))
             continue
-        rows[(book, page, film)] = {"version": version, "head": head}
+        rows[(book, page, film)] = {"version": version, "head": head, "kind": kind}
     return rows, declared, bad
 
 
@@ -394,17 +398,19 @@ def head_claim_status(claims, judged, unjudged, path=HEAD_CLAIM_BASELINE):
     """
     rows, declared, bad = load_head_claim_baseline(path)
     problems = list(bad)
-    seen, live, void = set(), 0, 0
-    for book, page, film, notes in claims:
+    seen = set()
+    live_by = {"chapter": 0, "lecture": 0}
+    void_by = {"chapter": 0, "lecture": 0}
+    for book, page, film, notes, kind in claims:
         key = (book, page, film)
         seen.add(key)
         current = _served_version(book, page)
         if key not in rows:
-            live += 1
+            live_by[kind] += 1
             problems.append("%s %s: %s" % (book, film, notes[0]))
             continue
         if (rows[key]["version"] or "") != (current or ""):
-            void += 1
+            void_by[kind] += 1
             problems.append("%s %s: the head still prints a number its page does not, and the film "
                             "has been rebuilt since its baseline row (v%s recorded, v%s served): a row "
                             "excuses the film as it shipped, so this one is fixed or it fails"
@@ -414,24 +420,30 @@ def head_claim_status(claims, judged, unjudged, path=HEAD_CLAIM_BASELINE):
     # row for a page nobody judged this run is not evidence of anything.
     judged_pages = set(judged)
     stale = [k for k in rows if (k[0], k[1]) in judged_pages and k not in seen]
+    stale_by = {"chapter": [k for k in stale if rows[k]["kind"] == "chapter"],
+                "lecture": [k for k in stale if rows[k]["kind"] == "lecture"]}
     for key in stale:
         problems.append("%s %s: no longer prints a number its page does not, but it is still in %s; "
                         "remove the row in the same commit that fixed it" % (key[0], key[2], path))
-    if declared is not None and len(rows) > declared:
-        problems.append("%s records %d row(s) but holds %d: a baseline may only shrink"
-                        % (path, declared, len(rows)))
-    if declared is None:
-        direction = "no count recorded"
-    elif len(rows) == declared:
-        direction = "unchanged"
-    elif len(rows) < declared:
-        direction = "shrank by %d" % (declared - len(rows))
-    else:
-        direction = "GREW by %d" % (len(rows) - declared)
-    message = ("head-claim: %d baseline row(s) (%s), %d live finding(s), %d void row(s), "
-               "%d stale row(s), %d film(s) unjudged"
-               % (len(rows), direction, live, void, len(stale), len(unjudged)))
-
+    lines = []
+    for kind in ("chapter", "lecture"):
+        held = [k for k in rows if rows[k]["kind"] == kind]
+        want = declared.get(kind) if isinstance(declared, dict) else None
+        if want is not None and len(held) > want:
+            problems.append("%s records %d %s row(s) but holds %d: a baseline may only shrink"
+                            % (path, want, kind, len(held)))
+        if want is None:
+            direction = "no count recorded"
+        elif len(held) == want:
+            direction = "unchanged"
+        elif len(held) < want:
+            direction = "shrank by %d" % (want - len(held))
+        else:
+            direction = "GREW by %d" % (len(held) - want)
+        lines.append("%d %s baseline row(s) (%s), %d live finding(s), %d void row(s), %d stale row(s)"
+                     % (len(held), kind, direction, live_by[kind], void_by[kind], len(stale_by[kind])))
+    message = ("head-claim: " + "; ".join(lines)
+               + "; %d film(s) unjudged" % len(unjudged))
     for film, why in unjudged:
         message += "\n  unjudged: %s (%s)" % (film, why)
     return problems, message
@@ -1261,8 +1273,12 @@ def main(argv=None):
             for note in claim_notes:
                 lead_notes.append(f"{os.path.basename(path)}: {note}")
             if claim_notes:
+                claimed = [qc.head_claim(spec.get(k)) for k in ("head_left", "head_right")]
+                claimed += [qc.head_claim(sc.get(f)) for sc in spec.get("scenes") or []
+                            for f in ("eyebrow", "byline", "title")]
+                kind = "lecture" if any(c.startswith("lecture ") for c in claimed) else "chapter"
                 head_claims.append((claim_key[0], "%s--%s" % (claim_key[1], claim_key[2]),
-                                    os.path.basename(path), claim_notes))
+                                    os.path.basename(path), claim_notes, kind))
         book = spec.get("book") or ""
         nav = qc.book_nav_numbers(book)
         class_a, class_b, _unjudged = qc.card_ordinal_classes(
