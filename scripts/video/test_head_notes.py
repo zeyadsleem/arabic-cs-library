@@ -91,40 +91,42 @@ class HeadNotes(unittest.TestCase):
         self.assertEqual(qc.head_notes({"scenes": scenes}), [])
 
 
-class HeadChapterInvention(unittest.TestCase):
-    """Only a book the table says numbers nothing can have an invented chapter."""
+class HeadClaimAgainstItsOwnPage(unittest.TestCase):
+    """The head is the film's own page's title. A page that prints no number has no
+    head that prints one, whatever book it belongs to."""
 
-    def test_not_numbered_book_with_a_chapter_head_is_flagged(self):
-        notes = qc.head_chapter_notes({"book": "500-lines", "head_right": "Chapter 1 · Blockcode (الفصل الأول)"},
-                                      "not-numbered")
+    def test_a_head_numbering_a_page_that_numbers_nothing_is_flagged(self):
+        notes = qc.head_claim_notes({"book": "500-lines", "head_right": "Chapter 1 \u00b7 Blockcode (\u0627\u0644\u0641\u0635\u0644 \u0627\u0644\u0623\u0648\u0644)"},
+                                    "Blockcode (\u0628\u0644\u0648\u0643 \u0643\u0648\u062f)")
         self.assertEqual(len(notes), 1)
-        self.assertIn("invented", notes[0])
+        self.assertIn("page title prints no chapter number", notes[0])
 
-    def test_numbered_book_is_quiet(self):
-        self.assertEqual(qc.head_chapter_notes({"book": "mathematics-for-cs",
-                                                "head_right": "Chapter 13 · Planar graphs"},
-                                               "numbered"), [])
+    def test_a_page_that_prints_a_number_may_carry_it_in_the_head(self):
+        self.assertEqual(qc.head_claim_notes({"book": "mathematics-for-cs",
+                                              "head_right": "Chapter 13 \u00b7 Planar graphs"},
+                                             "Chapter 13 \u00b7 Planar graphs"), [])
 
-    def test_unknown_book_is_quiet(self):
-        self.assertEqual(qc.head_chapter_notes({"book": "somewhere", "head_right": "Chapter 4 · X"}, "unknown"), [])
-
-    def test_a_book_with_no_row_is_quiet(self):
-        self.assertEqual(qc.head_chapter_notes({"book": "somewhere", "head_right": "Chapter 4 · X"}, ""), [])
+    def test_a_lecture_ordinal_is_a_number_the_page_must_print_too(self):
+        notes = qc.head_claim_notes({"book": "kinney",
+                                     "head_right": "Lecture 1 of 16 (\u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629 \u0661 \u0645\u0646 \u0661\u0666)"},
+                                    "Claude Code Commands and Skills")
+        self.assertEqual(len(notes), 1)
+        self.assertIn("lecture", notes[0])
 
     def test_an_arabic_ordinal_in_a_closing_byline_is_flagged(self):
-        notes = qc.head_chapter_notes({"book": "hono", "scenes": [
-            {"id": "c1", "template": "closing", "byline": "الفصل السادس · الأدلة"}]}, "not-numbered")
+        notes = qc.head_claim_notes({"book": "hono", "scenes": [
+            {"id": "c1", "template": "closing", "byline": "\u0627\u0644\u0641\u0635\u0644 \u0627\u0644\u0633\u0627\u062f\u0633 \u00b7 \u0627\u0644\u0623\u062f\u0644\u0629"}]}, "Notes")
         self.assertEqual(len(notes), 1)
         self.assertIn("byline", notes[0])
 
     def test_a_version_number_is_not_a_chapter_number(self):
-        notes = qc.head_chapter_notes({"book": "hono", "scenes": [
-            {"id": "c1", "template": "closing", "byline": "الإصدار الخامس · الأدلة"}]}, "not-numbered")
+        notes = qc.head_claim_notes({"book": "hono", "scenes": [
+            {"id": "c1", "template": "closing", "byline": "\u0627\u0644\u0625\u0635\u062f\u0627\u0631 \u0627\u0644\u062e\u0627\u0645\u0633 \u00b7 \u0627\u0644\u0623\u062f\u0644\u0629"}]}, "Notes")
         self.assertEqual(notes, [])
 
-    def test_partly_numbered_is_quiet(self):
-        self.assertEqual(qc.head_chapter_notes({"book": "somewhere", "head_right": "Chapter 4 · X"},
-                                               "partly-numbered"), [])
+    def test_a_plain_head_with_no_number_is_quiet(self):
+        self.assertEqual(qc.head_claim_notes({"book": "hono", "head_right": "Routing"},
+                                             "Routing"), [])
 
 
 class CardOrdinalAgainstItsPage(unittest.TestCase):
