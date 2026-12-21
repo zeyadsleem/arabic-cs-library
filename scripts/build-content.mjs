@@ -315,11 +315,16 @@ const run = () => {
   const flatSections = [];
   const chaptersByBook = new Map();
 
-  const emitSection = (book, chapter, slug, title, html) => {
+  const emitSection = (book, chapter, slug, title, html, source) => {
     html = resolveImages(html);
     const entry = {
       book: book.id, chapter: chapter.key, chapterTitle: chapter.titleAr || chapter.title,
-      slug, title, headings: extractHeadings(html), html,
+      slug, title, headings: extractHeadings(html),
+      // The page's own source, when the translation records one. The credit
+      // block prints it in place of the book root, so a reader on one lesson
+      // gets that lesson's source rather than the book's front page.
+      ...(source ? { source } : {}),
+      html,
     };
     fs.writeFileSync(
       path.join(generatedDir, 'sections', `${book.id}__${chapter.key}--${slug}.json`),
@@ -444,7 +449,7 @@ const run = () => {
         html = dedupeIds(html);
         html = withBasePath(html);
 
-        emitSection(book, chapterEntry, slug, pageTitle, html);
+        emitSection(book, chapterEntry, slug, pageTitle, html, data.source);
         count += 1;
       }
 

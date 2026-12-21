@@ -24,6 +24,13 @@
   const headings = $derived(content?.headings || []);
   const examples = $derived(content?.examples || []);
   const isTour = $derived(book.id === 'go-tour');
+  /**
+   * The source this page was translated from. Most pages record their own in
+   * frontmatter, and the credit is the page's, not the book's; a page that
+   * records none falls back to the book root, which is what every page printed
+   * before this existed.
+   */
+  const pageSource = $derived(content?.source || book.sourceUrl);
   /** The quiz for this lesson, if the lesson ships one. */
   const quizFile = $derived.by(() => {
     const file = quizMap.quizzes?.[`/book/${book.id}/${chapter.key}/${section.slug}/`];
@@ -301,8 +308,8 @@
         <p><a href={book.licenseUrl} target="_blank" rel="noopener noreferrer">{book.licenseUrl}</a></p>
       {/if}
       <p>ترجمة عربية غير رسمية وغير تجارية.</p>
-      {#if book.sourceUrl}
-        <p><a href={book.sourceUrl} target="_blank" rel="noopener noreferrer">{book.sourceUrl}</a></p>
+      {#if pageSource}
+        <p><a href={pageSource} target="_blank" rel="noopener noreferrer">{pageSource}</a></p>
       {/if}
     </section>
 
