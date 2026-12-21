@@ -51,6 +51,17 @@
       "sha256": "c7138b0d3c479ef9461f0c33cd6be5fbd18026c6c05d29a552caa2ccd7acc6fa",
       "added": "2026-12-12"
     },
+    "/book/backend-first-principles/auth/oauth/": {
+      "label": "OAuth 2.0 and authorization (OAuth 2.0 والتصريح)",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/backend-first-principles--auth--oauth.mp4",
+      "poster": "/media/backend-first-principles/auth--oauth-poster.jpg",
+      "captions": null,
+      "duration": "0:49",
+      "bytes": 1454041,
+      "sha256": "6afbca24c422ce69d8fd6e6286bfaf869b8d417c1eca5721539dd80313a19bc8",
+      "added": "2026-12-21",
+      "note": "captions owed: this film was uploaded before its caption track was published"
+    },
     "/book/backend-first-principles/auth/stateful-and-stateless/": {
       "label": "الفيديو الثامن · ملفات الارتباط، والمصادقة ذات الحالة وبلا حالة، ومفاتيح الواجهة",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/backend-first-principles--auth--stateful-and-stateless-v3.mp4",
@@ -314,6 +325,17 @@
       "sha256": "6b123e19f461d764e9d0c8dabac0a271b233137a08de43c1adb8fae520cdfe9e",
       "added": "2026-12-15"
     },
+    "/book/backend-first-principles/object-storage-part-2/cost-and-recap/": {
+      "label": "Cost, durability and the recap (الكلفة وخلاصة الجزء الثاني)",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/backend-first-principles--object-storage-part-2--cost-and-recap.mp4",
+      "poster": "/media/backend-first-principles/object-storage-part-2--cost-and-recap-poster.jpg",
+      "captions": null,
+      "duration": "0:45",
+      "bytes": 1469469,
+      "sha256": "c4a6e266332a0cc77bd86b684254248c80f9ae3b9334eb32d280db04d0b9ab6d",
+      "added": "2026-12-21",
+      "note": "captions owed: this film was uploaded before its caption track was published"
+    },
     "/book/backend-first-principles/object-storage-part-2/index/": {
       "label": "الفيديو الخامس والعشرون · تخزين الكائنات: ما تحتاج معرفته، الجزء الثاني",
       "src": "https://archive.org/download/arabic-cs-library-videos/backend-first-principles--object-storage-part-2--index-v2.mp4",
@@ -568,6 +590,17 @@
       "bytes": 4314402,
       "sha256": "262cb4fe01bcc3b6378da4367e7129475d170e42a8c5b16e8c2775fb442bcc84",
       "added": "2026-12-12"
+    },
+    "/book/backend-first-principles/serialization/on-the-wire/": {
+      "label": "Serialization on the wire (التسلسل على الشبكة)",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/backend-first-principles--serialization--on-the-wire.mp4",
+      "poster": "/media/backend-first-principles/serialization--on-the-wire-poster.jpg",
+      "captions": null,
+      "duration": "0:48",
+      "bytes": 1428702,
+      "sha256": "3c51c6fad97079d86ecc9959b158e09872d0f08e69561154e83bfe2b885caf2c",
+      "added": "2026-12-21",
+      "note": "captions owed: this film was uploaded before its caption track was published"
     },
     "/book/backend-first-principles/task-queues/index/": {
       "label": "الفيديو الرابع عشر · طوابير المهام والأعمال الخلفية",
@@ -2717,6 +2750,83 @@
       "sha256": "715dd2c9cec75cbe90f4d42cac255cb90c651cb132808889b0b2ab335ee13aa7",
       "added": "2026-12-12"
     },
+    "/book/kinney/figma/creating-a-button-component/": {
+      "label": "Creating a Button Component (إنشاء مكوّن زرّ)",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--figma--creating-a-button-component.mp4",
+      "poster": "/media/kinney/figma--creating-a-button-component-poster.jpg",
+      "captions": null,
+      "duration": "2:18",
+      "bytes": 3190729,
+      "sha256": "00aadf433786bd97cc03073bdad5052f6528f5d914624c5794e63b27cfa3e6db",
+      "added": "2026-12-21",
+      "note": "captions owed: this film was uploaded before its caption track was published"
+    },
+    "/book/kinney/figma/creating-a-callout-component/": {
+      "label": "Creating a Callout Component (إنشاء مكوّن صندوق توضيحي)",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--figma--creating-a-callout-component.mp4",
+      "poster": "/media/kinney/figma--creating-a-callout-component-poster.jpg",
+      "captions": null,
+      "duration": "2:02",
+      "bytes": 2789827,
+      "sha256": "61b33850da3e1469aa95c4399bda6f569cabaf7eb21bc3434011b29043b1be43",
+      "added": "2026-12-21",
+      "note": "captions owed: this film was uploaded before its caption track was published"
+    },
+    "/book/kinney/figma/cropped-grid-components/": {
+      "label": "Cropped Grid Components (مكوّنات الشبكة المقصوصة)",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--figma--cropped-grid-components.mp4",
+      "poster": "/media/kinney/figma--cropped-grid-components-poster.jpg",
+      "captions": null,
+      "duration": "1:39",
+      "bytes": 2177520,
+      "sha256": "ad9662a122d293757aed07f7e0690373b7cb5ae57ff9e0bda5f36c78702b0515",
+      "added": "2026-12-21",
+      "note": "captions owed: this film was uploaded before its caption track was published"
+    },
+    "/book/kinney/figma/dev-mode/": {
+      "label": "Dev Mode (وضع المطوّر)",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--figma--dev-mode.mp4",
+      "poster": "/media/kinney/figma--dev-mode-poster.jpg",
+      "captions": null,
+      "duration": "2:18",
+      "bytes": 3045797,
+      "sha256": "1f9db18d7f3b7c0a3a0d8aba2c5f8d0111b74c65706300d0c54885ad783fde6d",
+      "added": "2026-12-21",
+      "note": "captions owed: this film was uploaded before its caption track was published"
+    },
+    "/book/kinney/figma/generating-a-color-palette/": {
+      "label": "Generating a Color Palette (توليد لوحة ألوان)",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--figma--generating-a-color-palette.mp4",
+      "poster": "/media/kinney/figma--generating-a-color-palette-poster.jpg",
+      "captions": null,
+      "duration": "2:09",
+      "bytes": 2917759,
+      "sha256": "70bd86d5d6108465155013893e187ca27183a61e20ffb04c35d295cfcb17710c",
+      "added": "2026-12-21",
+      "note": "captions owed: this film was uploaded before its caption track was published"
+    },
+    "/book/kinney/figma/generating-an-icon-library/": {
+      "label": "Generating an Icon Library (توليد مكتبة أيقونات)",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--figma--generating-an-icon-library.mp4",
+      "poster": "/media/kinney/figma--generating-an-icon-library-poster.jpg",
+      "captions": null,
+      "duration": "1:50",
+      "bytes": 2425091,
+      "sha256": "5b783f0f524fbcbee574c7f7ac8b7a38f3551b5af522a4cf6cf3fe74bd8bee16",
+      "added": "2026-12-21",
+      "note": "captions owed: this film was uploaded before its caption track was published"
+    },
+    "/book/kinney/figma/getting-started/": {
+      "label": "Getting Started (البدء)",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--figma--getting-started.mp4",
+      "poster": "/media/kinney/figma--getting-started-poster.jpg",
+      "captions": null,
+      "duration": "2:23",
+      "bytes": 3195171,
+      "sha256": "513952393d41f2a82d102de2147c10f3348670fc5355cc9e78a5d66d97bf71cf",
+      "added": "2026-12-21",
+      "note": "captions owed: this film was uploaded before its caption track was published"
+    },
     "/book/kinney/figma/index/": {
       "label": "الفيديو الخامس · Figma للمطوّرين",
       "src": "https://archive.org/download/arabic-cs-library-videos/kinney--figma--index.mp4",
@@ -2726,6 +2836,171 @@
       "bytes": 3669888,
       "sha256": "709ce5b6eddaed66159f63ed2169355821b6695ed1bc8923445339992e3a9421",
       "added": "2026-12-13"
+    },
+    "/book/kinney/figma/layers/": {
+      "label": "Working with Layers (العمل مع الطبقات)",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--figma--layers.mp4",
+      "poster": "/media/kinney/figma--layers-poster.jpg",
+      "captions": null,
+      "duration": "2:18",
+      "bytes": 3057752,
+      "sha256": "0600c84ad0c5899c219650559d798c86554cd7c23938756a6716fc8b8311a366",
+      "added": "2026-12-21",
+      "note": "captions owed: this film was uploaded before its caption track was published"
+    },
+    "/book/kinney/figma/layout-grids/": {
+      "label": "Layout Grids (شبكات التخطيط)",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--figma--layout-grids.mp4",
+      "poster": "/media/kinney/figma--layout-grids-poster.jpg",
+      "captions": null,
+      "duration": "2:02",
+      "bytes": 2760765,
+      "sha256": "9372b0fdf090dc333b78a0114910444625ca4da8b1aeae5c4091aaadd874d19f",
+      "added": "2026-12-21",
+      "note": "captions owed: this film was uploaded before its caption track was published"
+    },
+    "/book/kinney/figma/libraries/": {
+      "label": "Working with Libraries in Figma (العمل مع المكتبات في Figma)",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--figma--libraries.mp4",
+      "poster": "/media/kinney/figma--libraries-poster.jpg",
+      "captions": null,
+      "duration": "2:01",
+      "bytes": 2588592,
+      "sha256": "1e3f3cd45037b9bdf05e461884eed683a4f9f81c82a903393672149bb0fa0b4f",
+      "added": "2026-12-21",
+      "note": "captions owed: this film was uploaded before its caption track was published"
+    },
+    "/book/kinney/figma/number-variable-tokens/": {
+      "label": "Using Variables for Tokens (استخدام المتغيّرات للرموز)",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--figma--number-variable-tokens.mp4",
+      "poster": "/media/kinney/figma--number-variable-tokens-poster.jpg",
+      "captions": null,
+      "duration": "1:44",
+      "bytes": 2369255,
+      "sha256": "3cda77bbdbd0fe177dd37662d6fe1ccfebd519026f20f0ca23eb42bb8bea0527",
+      "added": "2026-12-21",
+      "note": "captions owed: this film was uploaded before its caption track was published"
+    },
+    "/book/kinney/figma/placeholder-components/": {
+      "label": "Placeholder Components (مكوّنات حجز المكان)",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--figma--placeholder-components.mp4",
+      "poster": "/media/kinney/figma--placeholder-components-poster.jpg",
+      "captions": null,
+      "duration": "1:59",
+      "bytes": 2731752,
+      "sha256": "0832d6c3075cb3d24a8499026ea1fd72b31a6f19a5bc8e7cb1e781a9581246ef",
+      "added": "2026-12-21",
+      "note": "captions owed: this film was uploaded before its caption track was published"
+    },
+    "/book/kinney/figma/prototyping/": {
+      "label": "Prototyping (النمذجة الأولية)",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--figma--prototyping.mp4",
+      "poster": "/media/kinney/figma--prototyping-poster.jpg",
+      "captions": null,
+      "duration": "1:48",
+      "bytes": 2397063,
+      "sha256": "0c6920812e730507e3afb27f136e3eb6677e42fdd545076b7b1296156cf9a1fb",
+      "added": "2026-12-21",
+      "note": "captions owed: this film was uploaded before its caption track was published"
+    },
+    "/book/kinney/figma/publishing-figma-libraries/": {
+      "label": "Publishing Libraries (نشر المكتبات)",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--figma--publishing-figma-libraries.mp4",
+      "poster": "/media/kinney/figma--publishing-figma-libraries-poster.jpg",
+      "captions": null,
+      "duration": "1:41",
+      "bytes": 2318596,
+      "sha256": "50ad268e4511e424d4215f24708868e6fd3aa73e91ea8c0dbe2ea47887799bda",
+      "added": "2026-12-21",
+      "note": "captions owed: this film was uploaded before its caption track was published"
+    },
+    "/book/kinney/figma/selecting-and-inspecting/": {
+      "label": "Selecting and Inspecting (التحديد والفحص)",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--figma--selecting-and-inspecting.mp4",
+      "poster": "/media/kinney/figma--selecting-and-inspecting-poster.jpg",
+      "captions": null,
+      "duration": "2:01",
+      "bytes": 2728442,
+      "sha256": "73c36fc74585456490b258c01c37d76c1e73cd7f44ba93a6ca851be64f6cfefa",
+      "added": "2026-12-21",
+      "note": "captions owed: this film was uploaded before its caption track was published"
+    },
+    "/book/kinney/figma/semantic-colors/": {
+      "label": "Semantic Colors (الألوان الدلالية)",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--figma--semantic-colors.mp4",
+      "poster": "/media/kinney/figma--semantic-colors-poster.jpg",
+      "captions": null,
+      "duration": "1:16",
+      "bytes": 1601853,
+      "sha256": "53edf79d8c25bba4702522bb7f23c1477d4645f3dc8195df8998961a04b38a8c",
+      "added": "2026-12-21",
+      "note": "captions owed: this film was uploaded before its caption track was published"
+    },
+    "/book/kinney/figma/styles-vs-variables/": {
+      "label": "Styles Versus Variables (الأنماط مقابل المتغيّرات)",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--figma--styles-vs-variables.mp4",
+      "poster": "/media/kinney/figma--styles-vs-variables-poster.jpg",
+      "captions": null,
+      "duration": "2:34",
+      "bytes": 3336038,
+      "sha256": "7156790b1ba3aa21950d2cf7f6740a3d680a6ee110452b60f68bb17376ec4378",
+      "added": "2026-12-21",
+      "note": "captions owed: this film was uploaded before its caption track was published"
+    },
+    "/book/kinney/figma/styles/": {
+      "label": "Styles (الأنماط)",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--figma--styles.mp4",
+      "poster": "/media/kinney/figma--styles-poster.jpg",
+      "captions": null,
+      "duration": "2:11",
+      "bytes": 2894442,
+      "sha256": "9639ec8f0d6d303fbc9060e366cf56a04d52c5008cf60b5dc53710fd29b9d6da",
+      "added": "2026-12-21",
+      "note": "captions owed: this film was uploaded before its caption track was published"
+    },
+    "/book/kinney/figma/typography/": {
+      "label": "Typography (التصميم الطباعي)",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--figma--typography.mp4",
+      "poster": "/media/kinney/figma--typography-poster.jpg",
+      "captions": null,
+      "duration": "1:39",
+      "bytes": 2173142,
+      "sha256": "a78ca2be08ab4f887d472a6790698db19eeb9417882aa1b41d27e0163f496ca2",
+      "added": "2026-12-21",
+      "note": "captions owed: this film was uploaded before its caption track was published"
+    },
+    "/book/kinney/figma/variables-variants-responsive-text/": {
+      "label": "Variants and Variable Modes for Responsive Text (المُبدّلات وأوضاع المتغيّرات للنص المتجاوب)",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--figma--variables-variants-responsive-text.mp4",
+      "poster": "/media/kinney/figma--variables-variants-responsive-text-poster.jpg",
+      "captions": null,
+      "duration": "2:40",
+      "bytes": 3455556,
+      "sha256": "044a6a0ab38277138a735b29b7479a45f9a32252bafcec87a30cc34c5d0b4bc8",
+      "added": "2026-12-21",
+      "note": "captions owed: this film was uploaded before its caption track was published"
+    },
+    "/book/kinney/figma/variables/": {
+      "label": "Variables (المتغيّرات)",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--figma--variables.mp4",
+      "poster": "/media/kinney/figma--variables-poster.jpg",
+      "captions": null,
+      "duration": "2:22",
+      "bytes": 3126390,
+      "sha256": "f17671fa3208402c7610d904d6b5cb4834979136b4488febcdccbfe415af6154",
+      "added": "2026-12-21",
+      "note": "captions owed: this film was uploaded before its caption track was published"
+    },
+    "/book/kinney/figma/variants/": {
+      "label": "Variants (المُبدّلات)",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--figma--variants.mp4",
+      "poster": "/media/kinney/figma--variants-poster.jpg",
+      "captions": null,
+      "duration": "1:45",
+      "bytes": 2256304,
+      "sha256": "c531a4b50b0a9a13fed23e8d72d3d1e3cdab592cd9dd19bf1caf8e6b8391bf3a",
+      "added": "2026-12-21",
+      "note": "captions owed: this film was uploaded before its caption track was published"
     },
     "/book/kinney/full-stack-typescript/index/": {
       "label": "الفيديو السادس · TypeScript للويب الكامل",
@@ -5585,6 +5860,17 @@
       "sha256": "3fb9e332a618f56cfb06cf6160ffaa19a1eadd9c2dfa50bcf4c710383be2a609",
       "added": "2026-12-19"
     },
+    "/book/sicp/c4-metalinguistic-abstraction/index/": {
+      "label": "Chapter 4 (التجريد فوق اللغوي)",
+      "src": "https://archive.org/download/arabic-cs-library-videos/sicp--c4-metalinguistic-abstraction--index.mp4",
+      "poster": "/media/sicp/c4-metalinguistic-abstraction--index-poster.jpg",
+      "captions": null,
+      "duration": "4:29",
+      "bytes": 13987073,
+      "sha256": "10b222d91f6123118a20877bac8f7d62be7b4f63320c7472a5c1633fee1a76f0",
+      "added": "2026-12-21",
+      "note": "captions owed: this film was uploaded before its caption track was published"
+    },
     "/book/sicp/c5-computing-with-register-machines/5-2/": {
       "label": "محاكي آلة مسجّلات",
       "src": "https://archive.org/download/arabic-cs-library-videos/sicp--c5-computing-with-register-machines--5-2.mp4",
@@ -6371,6 +6657,28 @@
       "sha256": "cbdcec7c89933932fc291d07a607162e0dcc385c9b23ef65b6bfc4833a795fdb",
       "added": "2026-12-19"
     },
+    "/book/mathematics-for-cs/ch14-sums-asymptotics/sec-hanging-out-over-the-edge/": {
+      "label": "14.4 Hanging Out Over the Edge (التدلّي فوق الحافة)",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch14-sums-asymptotics--sec-hanging-out-over-the-edge.mp4",
+      "poster": "/media/mathematics-for-cs/ch14-sums-asymptotics--sec-hanging-out-over-the-edge-poster.jpg",
+      "captions": null,
+      "duration": "2:18",
+      "bytes": 3305153,
+      "sha256": "02dafd8efe51e29c7158adcef22923e406e3af6939fe902ec2e52c5c9ad3c37c",
+      "added": "2026-12-21",
+      "note": "captions owed: this film was uploaded before its caption track was published"
+    },
+    "/book/mathematics-for-cs/ch14-sums-asymptotics/sec-products/": {
+      "label": "14.5 Products (الجداءات)",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch14-sums-asymptotics--sec-products.mp4",
+      "poster": "/media/mathematics-for-cs/ch14-sums-asymptotics--sec-products-poster.jpg",
+      "captions": null,
+      "duration": "1:31",
+      "bytes": 2276625,
+      "sha256": "8bdf1f16ad50dc3c65fc79592ea4595806769bc07d5526b01e937fd79fcdb406",
+      "added": "2026-12-21",
+      "note": "captions owed: this film was uploaded before its caption track was published"
+    },
     "/book/mathematics-for-cs/ch14-sums-asymptotics/sec-sums-of-powers/": {
       "label": "القسم ١٤٫٢ · مجاميع القوى",
       "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch14-sums-asymptotics--sec-sums-of-powers.mp4",
@@ -6390,6 +6698,17 @@
       "bytes": 2397500,
       "sha256": "5eda556b620710a988319b5b488fa02447c60a3f2319655c79bdb360fa7ef5fc",
       "added": "2026-12-19"
+    },
+    "/book/mathematics-for-cs/ch14-sums-asymptotics/sec-approximating-sums/": {
+      "label": "14.3 Approximating Sums (تقريب المجاميع)",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch14-sums-asymptotics--sec-approximating-sums.mp4",
+      "poster": "/media/mathematics-for-cs/ch14-sums-asymptotics--sec-approximating-sums-poster.jpg",
+      "captions": null,
+      "duration": "1:50",
+      "bytes": 2746101,
+      "sha256": "9d9931184779deb968386750a3dbfe9ff002bb99f2f36075d5c938a5d9823857",
+      "added": "2026-12-21",
+      "note": "captions owed: this film was uploaded before its caption track was published"
     },
     "/book/mathematics-for-cs/ch14-sums-asymptotics/sec-asymptotic-notation/": {
       "label": "القسم ١٤٫٧ · الترميز التقاربي",
