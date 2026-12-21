@@ -7,11 +7,11 @@
 # in_*:     reached from that npm script's body, following `npm run <name>` into other npm
 #           scripts, the import graph between scripts, and the commands a .sh runs. An import
 #           counts as reached. A dash under npm_scripts means nothing names it directly.
-# scope:    104 of 287 scripts under scripts/ present themselves this way; 23 of those have no
+# scope:    105 of 288 scripts under scripts/ present themselves this way; 23 of those have no
 #           chain at all. test_* and *.test.* are excluded on both sides: a test that imports
 #           a gate is testing it, not running it. The three npm chains are read; the workflow
 #           file is not, so a "no" means no npm chain reaches it.
-# generated: 2026-12-21 from main de284cada43f (this line is not compared by --check)
+# generated: 2026-12-21 from main d8664c19bbd4 (this line is not compared by --check)
 script	in_content	in_build	in_deploy	npm_scripts	says
 scripts/audit-content.mjs	no	no	yes	audit:content,check:heavy	(no header comment)
 scripts/check-anchors.mjs	yes	no	no	check:anchors,check:library:blocking	Report in-page anchors that address nothing, per course.
@@ -89,6 +89,7 @@ scripts/video/check_no_bidi_isolates.py	yes	no	no	check:library:blocking	No spec
 scripts/video/check_note_isolates.py	yes	no	no	check:library:blocking	Fail when a closing note leaves a bidi isolate character in one of its atoms.
 scripts/video/check_note_names_own_book.py	yes	no	no	content:blocking	Fail when a closing note credits a book that is not the film's own.
 scripts/video/check_note_source_form.py	yes	no	no	check:library:blocking	A closing note is source, not a copy of the frame.
+scripts/video/check_page_name.py	yes	no	no	check:library:blocking	A page's `name` is for the closing card and the gate, and for nothing else.
 scripts/video/check_poster_follows_spec.py	yes	no	no	content:blocking	A committed poster has to follow the spec that produces it.
 scripts/video/check_poster_from_film.py	yes	no	no	check:library:blocking	Judge a poster against its own film, with no derived field to trust.
 scripts/video/check_poster_settled.py	yes	no	no	-	A poster has to be a settled frame, not a moment in a dissolve.
