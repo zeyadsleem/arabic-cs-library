@@ -18,6 +18,8 @@ import re
 
 import html as _html
 
+import theme
+
 DEFAULT_CHAPTERS = [
     "بناء التجريدات بالإجراءات",
     "بناء التجريدات بالبيانات",
@@ -664,7 +666,7 @@ def closing(scene: dict) -> str:
     return f"""
 <div class="zone">
   <div class="eyebrow">{esc(eyebrow_html(scene))}</div>
-  {f'<div class="title-en" style="font-size:{_eyebrow_px(scene["title_en"], title_px)}px;letter-spacing:0.01em;margin-bottom:10px">{esc(scene["title_en"])}</div>' if (scene.get("title_en") and not scene.get("latin_title_only") and not _repeats_title(scene)) else ""}
+  {f'<div class="title-en" style="font-size:{_eyebrow_px(scene["title_en"], title_px)}px;letter-spacing:0.01em;margin-bottom:10px">{esc(theme.without_chapter_number(scene["title_en"]))}</div>' if (scene.get("title_en") and not scene.get("latin_title_only") and not _repeats_title(scene)) else ""}
   {'' if carries else f'<h1 dir="{title_dir}" style="{title_align}font-size:{title_px}px;margin-top:{30 if (scene.get("latin_title_only") or not scene.get("title_en") or _repeats_title(scene)) else 6}px;width:1450px">{esc_isolated(scene["title_en"] if scene.get("latin_title_only") else scene["title"])}</h1>'}
   <div style="height:1px;background:#b9a98d;margin:52px 0 28px;width:1450px"></div>
   <div dir="{(("rtl" if title_dir == "auto" else title_dir) if carries else _byline_dir(scene.get("byline", "")))}" style="font-size:{_byline_px(title_px) if carries else 34}px;font-weight:500;line-height:1.25{";text-align:right;width:1450px" if carries and (title_dir == "auto" or title_align) else (";width:1450px" if carries else "")}">{esc(scene.get("byline", ""))}</div>
