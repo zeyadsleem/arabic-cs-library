@@ -16,6 +16,11 @@ what a viewer hears, and a spec that disagrees with its audio gets the audio's n
     python3 scripts/video/check_spec_durations.py kinney react-performance --fix
 
 Exit 1 when any scene is off by more than the threshold, so it can gate a build.
+
+This is a builder-side tool, not a chain step: its evidence is the clips, which live where the
+films are built. Run it there. Run it anywhere else and it will say it found no clips and exit
+non-zero, because a check that compared nothing has not passed - silence is a claim, and this
+one may only be silent when it actually looked.
 """
 import argparse
 import glob
@@ -53,12 +58,14 @@ def clip_dir(clips_roots, book, film):
     return None
 
 
-def rows(book, prefix, clips_roots):
+def rows(book, prefix, clips_roots, skipped=None):
     for path in sorted(glob.glob(os.path.join(REPO, "video", "specs", book, prefix + "*.json"))):
         film = os.path.basename(path)[:-5]
         spec = json.load(open(path, encoding="utf-8"))
         clips = clip_dir(clips_roots, book, film)
         if clips is None:
+            if skipped is not None:
+                skipped.append(film)
             continue
         for index, scene in enumerate(spec["scenes"]):
             wav = os.path.join(clips, scene["id"] + ".wav")
@@ -82,8 +89,9 @@ def main():
         clips_roots = sorted(glob.glob("/tmp/clips/*-raw"))
 
     films, off, scenes = set(), set(), 0
+    skipped = []
     worst = (0.0, None, None)
-    for path, spec, scene, want, gap in rows(args.book, args.prefix, clips_roots):
+    for path, spec, scene, want, gap in rows(args.book, args.prefix, clips_roots, skipped):
         films.add(path)
         if abs(gap) > args.threshold:
             off.add(path)
@@ -101,8 +109,21 @@ def main():
                 open(path, "w", encoding="utf-8").write(text.replace(old, new, 1))
                 spec["scenes"][spec["scenes"].index(scene)]["duration"] = round(want, 3)
 
-    print("\n%d films, %d with a scene off by more than %.2fs, %d scenes off"
+    if not films:
+        # Zero films compared is not zero films wrong. Say what was looked for and refuse.
+        print("no clips found for %s/%s - searched %s, and compared nothing. "
+              "This is not a pass." % (args.book, args.prefix,
+                                       ", ".join(clips_roots) if clips_roots else
+                                       "no clips directory at all (/tmp/clips/*-raw does not exist)"))
+        if skipped:
+            print("  %d spec(s) had no clips directory: %s" % (len(skipped), ", ".join(sorted(skipped)[:5])))
+        return 2
+    print("\n%d films compared, %d with a scene off by more than %.2fs, %d scenes off"
           % (len(films), len(off), args.threshold, scenes))
+    if skipped:
+        print("%d film(s) skipped, no clips directory: %s%s"
+              % (len(skipped), ", ".join(sorted(skipped)[:5]),
+                 " and %d more" % (len(skipped) - 5) if len(skipped) > 5 else ""))
     if worst[1]:
         print("worst: %.2fs  %s %s" % (worst[0], os.path.basename(worst[1])[:-5], worst[2]))
     return 1 if scenes else 0
