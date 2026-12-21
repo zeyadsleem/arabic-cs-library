@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Fail a caption cue that sits entirely over silence.
+"""Fail a caption cue that sits entirely over silence - scheduled, not on the push path.
 
 mit-6100l lecture-03--notes shipped a closing cue at 156.63 to 157.905 over digital silence:
 the builder decoded the audio to 16 kHz, read RMS in 0.1s windows, and every sample from
@@ -15,8 +15,19 @@ arithmetic; it is a cue and the audio.
 Run from the repo root:
     python3 -m scripts.video.check_cue_silence --film film.mp4 --vtt film.vtt
     python3 -m scripts.video.check_cue_silence --book mit-6100l     # served films
+    python3 -m scripts.video.check_cue_silence --changed=HEAD^      # what a push touched
+    python3 -m scripts.video.check_cue_silence --served --book ostep # the served sweep
 
 Exit status: 1 when a cue sits entirely over silence, 0 otherwise.
+
+--changed is the work-in-front-of-you form, and --served is the sweep. Neither belongs
+on a push: the unqualified run walks the 92 pending-media captions, and the sweep walks
+the 699 served ones, and every film not already held is fetched from the archive before
+it can be judged. Measured on 21 Dec: about 7s of decode per film, and 8-38s to fetch
+one. That is 13-60 minutes for hello-algo's 95 captions in a single push, which is how
+the first book to publish would fail its own deploy on a check added for its benefit.
+So a push measures the code widths it touched and nothing else; this runs on a schedule
+over the served library, where a reader's captions are the ones worth checking.
 """
 from __future__ import annotations
 
@@ -120,32 +131,97 @@ def judge(film, vtt):
     return bad, len(all_cues), overrun
 
 
+def pair_for_vtt(path):
+    """(film source, vtt path) for a caption file, from the map row that names its page.
+
+    A caption's file name carries the book and the slug, and the row is keyed by the
+    page's url path, so the two meet in the middle: `<book>--<slug>.ar*.vtt` is
+    /book/<book>/<slug>/ with `--index` folded back into the slug it came from.
+    """
+    videos = json.load(open(os.path.join(REPO, "src/lib/video-map.json"), encoding="utf-8"))["videos"]
+    book = os.path.basename(os.path.dirname(path))
+    stem = os.path.basename(path).split(".ar")[0]
+    slug = stem[len(book) + 2:] if stem.startswith(book + "--") else stem
+    if slug.endswith("--index"):
+        slug = slug[:-len("--index")] + "/index"
+    row = videos.get("/book/%s/%s/" % (book, slug)) or {}
+    if not row.get("src"):
+        return None
+    return (row["src"], path)
+
+
+def changed_pairs(ref):
+    """The captions this push touched, as pairs, and the ones it touched that we skip.
+
+    Only the two caption directories are read: a vtt under video/pending-media is a film
+    waiting to be published, and one under static/media is served. A deleted caption is
+    skipped rather than judged - there is nothing to read - and a caption with no row is
+    named, because a caption nothing points at is a defect a later gate would miss.
+    """
+    res = subprocess.run(["git", "diff", "--name-only", ref], cwd=REPO,
+                         capture_output=True, text=True)
+    if res.returncode != 0:
+        raise SystemExit("git diff against %r failed: %s" % (ref, res.stderr.strip()[-400:]))
+    pairs, skipped = [], []
+    for line in res.stdout.splitlines():
+        path = line.strip()
+        if not path.endswith(".vtt"):
+            continue
+        if not (path.startswith("video/pending-media/") or path.startswith("static/media/")):
+            continue
+        if not os.path.exists(os.path.join(REPO, path)):
+            continue
+        pair = pair_for_vtt(path)
+        if pair is None:
+            skipped.append(path)
+            continue
+        pairs.append(pair)
+    for path in skipped:
+        print("SKIP    %s has no map row with a film, so nothing could be judged" % path)
+    return pairs
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--film")
     ap.add_argument("--vtt")
     ap.add_argument("--book")
+    ap.add_argument("--changed", metavar="REF",
+                    help="judge only the captions that differ from this git ref")
+    ap.add_argument("--served", action="store_true",
+                    help="judge the captions the site serves, under static/media")
     ap.add_argument("--json", action="store_true")
     args = ap.parse_args(argv)
 
     pairs = []
     if args.film and args.vtt:
         pairs.append((args.film, args.vtt))
+    elif args.changed:
+        pairs = changed_pairs(args.changed)
+        if not pairs:
+            print("cue-silence: no caption changed against %s; nothing to measure" % args.changed)
+            return 0
+    elif args.served:
+        for path in sorted(glob.glob(os.path.join(REPO, "static/media/*/*.ar*.vtt"))):
+            book = os.path.basename(os.path.dirname(path))
+            if args.book and book != args.book:
+                continue
+            pair = pair_for_vtt(path)
+            if pair is None:
+                print("SKIP    %s has no map row with a film, so nothing could be judged"
+                      % os.path.relpath(path, REPO))
+                continue
+            pairs.append(pair)
     else:
         videos = json.load(open(os.path.join(REPO, "src/lib/video-map.json"), encoding="utf-8"))["videos"]
         for path in sorted(glob.glob(os.path.join(REPO, "video/pending-media/*/*.ar*.vtt"))):
             book = os.path.basename(os.path.dirname(path))
             if args.book and book != args.book:
                 continue
-            stem = os.path.basename(path).split(".ar")[0]
-            slug = stem[len(book) + 2:] if stem.startswith(book + "--") else stem
-            if slug.endswith("--index"):
-                slug = slug[:-len("--index")] + "/index"
-            key = "/book/%s/%s/" % (book, slug)
-            row = videos.get(key) or {}
-            if not row.get("src"):
+            pair = pair_for_vtt(path)
+            if pair is None:
                 continue
-            pairs.append((row["src"], path))
+            pairs.append(pair)
 
     bad_all, checked = [], 0
     for film, vtt in pairs:
