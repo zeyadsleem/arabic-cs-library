@@ -1587,13 +1587,14 @@
     },
     "/book/hello-algo/chapter_computational_complexity/performance_evaluation/": {
       "label": "الفيديو الرابع · تقييم كفاءة الخوارزمية",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/hello-algo--chapter_computational_complexity--performance_evaluation-v3.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hello-algo--chapter_computational_complexity--performance_evaluation-v4.mp4",
       "poster": "/media/hello-algo/chapter_computational_complexity--performance_evaluation-poster.jpg",
       "captions": "/media/hello-algo/chapter_computational_complexity--performance_evaluation.ar.vtt",
-      "duration": "3:09",
-      "bytes": 4701615,
-      "sha256": "48aa8237b737f3b617d07d506292043ecc954741395a7c12e8e9a7fa15426b46",
-      "added": "2026-12-12"
+      "duration": "3:06",
+      "bytes": 4525510,
+      "sha256": "c2a3673cfb6960722296389e001cc24c314bd32d6a27f3fa06da9255352af160",
+      "added": "2026-12-12",
+      "repointed": "2026-12-21"
     },
     "/book/hello-algo/chapter_computational_complexity/space_complexity/": {
       "label": "الفصل الثاني · التعقيد المكاني",
@@ -1767,24 +1768,26 @@
     },
     "/book/hello-algo/chapter_hello_algo/index/": {
       "label": "الفيديو الأول · المقدمة",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/chapter_hello_algo--index-v3.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/chapter_hello_algo--index-v4.mp4",
       "poster": "/media/hello-algo/chapter_hello_algo--index-poster.jpg",
       "captions": "/media/hello-algo/chapter_hello_algo--index.ar.vtt",
-      "duration": "3:06",
-      "bytes": 4948372,
-      "sha256": "bddb9d531501d1c249fc320cb70ed1d5851a79131664feabe6beed486cd30ad2",
-      "added": "2026-12-12"
+      "duration": "3:02",
+      "bytes": 4746533,
+      "sha256": "1105420573bcacb1bcadb8f63c3423e6ad102824bf3c7c5af024afca0d0efefb",
+      "added": "2026-12-12",
+      "repointed": "2026-12-21"
     },
     "/book/hello-algo/chapter_introduction/algorithms_are_everywhere/": {
       "label": "الفيديو الثالث · الخوارزميات في كل مكان",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/hello-algo-algorithms-are-everywhere-v3.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hello-algo-algorithms-are-everywhere-v4.mp4",
       "poster": "/media/hello-algo/chapter_introduction--algorithms_are_everywhere-poster.jpg",
       "captions": "/media/hello-algo/chapter_introduction--algorithms_are_everywhere.ar.vtt",
-      "duration": "3:31",
-      "bytes": 5417771,
+      "duration": "2:55",
+      "bytes": 4585121,
       "added": "2026-12-12",
-      "sha256": "273919d0fb4af5821cc5493cd550d33f21d3b39d0535d5c929151782910b6570",
-      "appended": "2026-12-14"
+      "sha256": "b9bcd2aab9e92afab1459845ef2934b69b74de529bbbe062ba75590f76fcbe0b",
+      "appended": "2026-12-14",
+      "repointed": "2026-12-21"
     },
     "/book/hello-algo/chapter_introduction/summary/": {
       "label": "الفصل الأول · ملخص",
@@ -1808,13 +1811,14 @@
     },
     "/book/hello-algo/chapter_preface/about_the_book/": {
       "label": "الفيديو الثاني · عن هذا الكتاب",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/chapter_preface--about_the_book-v3.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/chapter_preface--about_the_book-v4.mp4",
       "poster": "/media/hello-algo/chapter_preface--about_the_book-poster.jpg",
       "captions": "/media/hello-algo/chapter_preface--about_the_book.ar.vtt",
       "duration": "3:09",
-      "bytes": 4627717,
-      "sha256": "2532ce54da3419734d24c0bc5ee557744b5db6c60afcb811bc9e2631bff7caef",
-      "added": "2026-12-12"
+      "bytes": 4653932,
+      "sha256": "768b2fe2e2a9b45cfaad62f5e046cf5013b3fc258b395f0f2ff7fb4294f1af95",
+      "added": "2026-12-12",
+      "repointed": "2026-12-21"
     },
     "/book/hello-algo/chapter_preface/suggestions/": {
       "label": "الفصل 0 · كيف تستخدم هذا الكتاب",
