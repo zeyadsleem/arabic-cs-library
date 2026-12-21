@@ -72,6 +72,33 @@
     })[value] || value;
 </script>
 
+<!--
+  The credit every page of a book carries. One card, three cases, and the case is
+  read from the manifest rather than from a list of books: a source that states
+  no licence says so instead of printing one; a source that keeps its rights and
+  grants the translation on a condition prints the links that condition needs; a
+  source with a named licence prints it. The no-sections branch renders the same
+  card, because a book published on its own site is still translated from
+  somewhere and its landing page is where a reader arrives.
+-->
+{#snippet creditCard()}
+  <section class="aside-card" data-book-credit>
+    <h2>الإسناد</h2>
+    <ul>
+      <li>{book.author}</li>
+      {#if book.licenseState === 'none'}
+        <li>المصدر لا يذكر ترخيصًا.</li>
+      {:else if book.license}
+        <li>{book.license}</li>
+      {/if}
+      <li>ترجمة عربية غير رسمية وغير تجارية.</li>
+      {#each book.creditLinks || [] as link}
+        <li><a href={link.url} target="_blank" rel="noopener noreferrer">{link.label}</a></li>
+      {/each}
+    </ul>
+  </section>
+{/snippet}
+
 <svelte:head>
   <title>{book.title} | {book.titleEn}</title>
   <meta name="description" content={book.description} />
@@ -219,6 +246,8 @@
           <a href={bookPath(replacement.id)}>{replacement.title}</a>
         </p>
       {/if}
+
+      {@render creditCard()}
     </div>
   </div>
 </section>
@@ -280,14 +309,7 @@
           </ul>
         </section>
       {/if}
-      <section class="aside-card">
-        <h2>الإسناد</h2>
-        <ul>
-          <li>{book.author}</li>
-          {#if book.license}<li>{book.license}</li>{/if}
-          <li>ترجمة عربية غير رسمية وغير تجارية.</li>
-        </ul>
-      </section>
+      {@render creditCard()}
     </aside>
   </div>
 {/if}

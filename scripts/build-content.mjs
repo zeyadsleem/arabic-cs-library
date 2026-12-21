@@ -18,6 +18,7 @@ import { resolveBasePath } from './lib/base-path.mjs';
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, '..');
 const contentDir = path.join(root, 'content');
+const contentSrcDir = path.join(root, 'content-src');
 const generatedDir = path.join(root, 'src', 'lib', 'generated');
 
 const library = JSON.parse(
@@ -315,11 +316,47 @@ const run = () => {
   const flatSections = [];
   const chaptersByBook = new Map();
 
-  const emitSection = (book, chapter, slug, title, html, name) => {
+  // A few importers keep each lesson's own URL in content-src/<book>/source.json
+  // rather than in the page's frontmatter, so the frontmatter is not the only
+  // place a page's source can be recorded. Read it once per book, keyed the same
+  // way the sections are (chapter--slug); a book with no such file, or a key it
+  // does not carry, has no page source and falls through to the book root. The
+  // module index pages of a course are the case that must stay on the root: they
+  // are pages the site builds itself and the file has no entry for them.
+  const pageSourceByBook = new Map();
+  for (const entry of fs.readdirSync(contentSrcDir, { withFileTypes: true })) {
+    if (!entry.isDirectory()) continue;
+    const mapFile = path.join(contentSrcDir, entry.name, 'source.json');
+    if (!fs.existsSync(mapFile)) continue;
+    let rows;
+    try {
+      rows = JSON.parse(fs.readFileSync(mapFile, 'utf8'));
+    } catch {
+      continue;
+    }
+    if (!Array.isArray(rows)) continue;
+    const byKey = new Map();
+    for (const row of rows) {
+      if (row && typeof row.key === 'string' && typeof row.url === 'string' && row.url) {
+        byKey.set(row.key, row.url);
+      }
+    }
+    if (byKey.size) pageSourceByBook.set(entry.name, byKey);
+  }
+
+  const pageSource = (bookId, chapterKey, slug) =>
+    pageSourceByBook.get(bookId)?.get(`${chapterKey}--${slug}`) || undefined;
+
+  const emitSection = (book, chapter, slug, title, html, name, source) => {
     html = resolveImages(html);
     const entry = {
       book: book.id, chapter: chapter.key, chapterTitle: chapter.titleAr || chapter.title,
-      slug, title, headings: extractHeadings(html), html,
+      slug, title, headings: extractHeadings(html),
+      // The page's own source, when the translation records one. The credit
+      // block prints it in place of the book root, so a reader on one lesson
+      // gets that lesson's source rather than the book's front page.
+      ...(source ? { source } : {}),
+      html,
     };
     // The page's card name, when it declares one. For the closing-card renderer and
     // the gate that judges it, and for nothing else: it must never reach the title
@@ -449,7 +486,8 @@ const run = () => {
         html = dedupeIds(html);
         html = withBasePath(html);
 
-        emitSection(book, chapterEntry, slug, pageTitle, html, data.name);
+        emitSection(book, chapterEntry, slug, pageTitle, html, data.name,
+          data.source || pageSource(book.id, chapterEntry.key, slug));
         count += 1;
       }
 
@@ -609,6 +647,23 @@ const run = () => {
   fs.writeFileSync(
     path.join(generatedDir, 'search-index.json'),
     JSON.stringify({ sections: searchIndex })
+  );
+  // Which source each section page prints, in the compact form the attribution
+  // gate reads. The gate has to compare a page's credit line against the source
+  // that page is supposed to name, and that is the page's own when it records
+  // one and the book root otherwise; reading 2,862 section JSONs to find it
+  // would make a cheap gate expensive.
+  const pageSources = {};
+  for (const section of flatSections) {
+    const key = `${section.book}__${section.chapter}--${section.slug}`;
+    const file = path.join(generatedDir, 'sections', `${key}.json`);
+    if (!fs.existsSync(file)) continue;
+    const written = JSON.parse(fs.readFileSync(file, 'utf8'));
+    if (written.source) pageSources[key] = written.source;
+  }
+  fs.writeFileSync(
+    path.join(generatedDir, 'page-sources.json'),
+    JSON.stringify(pageSources)
   );
 
   const glossaries = {};
