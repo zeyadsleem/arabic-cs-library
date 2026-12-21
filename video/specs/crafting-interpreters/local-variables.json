@@ -137,7 +137,7 @@
    "title_px": 96,
    "byline": "الفصل الثالث والعشرون · آلة افتراضية",
    "url": "/book/crafting-interpreters/a-virtual-machine/index",
-   "note": "Crafting Interpreters — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية · (CC BY-NC-ND 4.0)",
+   "note": "Crafting Interpreters — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
    "narration": "ثم نبني ما يحمل الشيفرة نفسها: آلة افتراضية تنفّذ تعليمات، ومكدّس قيم بينها.",
    "duration": 12,
    "reveal_at": "auto"

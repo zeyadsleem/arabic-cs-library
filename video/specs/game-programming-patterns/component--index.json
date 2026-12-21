@@ -128,7 +128,7 @@
    "title_en": "The Patterns",
    "byline": "أنماط فصل الترابط",
    "url": "/book/game-programming-patterns/decoupling-patterns/index/",
-   "note": "أنماط برمجة الألعاب — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · الترجمة العربية · creativecommons.org/licenses/by-nc-nd/4.0 · (CC BY-NC-ND 4.0)",
+   "note": "أنماط برمجة الألعاب — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · الترجمة العربية · creativecommons.org/licenses/by-nc-nd/4.0",
    "narration": "في الفصل القادم نبدأ قسم فصل الترابط: أنماط تجعل التغيير أرخص.",
    "reveal_at": "auto",
    "duration": 14
