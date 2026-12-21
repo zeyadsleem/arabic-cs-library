@@ -1957,3 +1957,29 @@ width above zero, and `test_a_probe_that_throws_is_reported_not_defaulted` makes
 throw the ReferenceError that caused the original defect and asserts the card is reported as
 un-checked with the identifier in the message. The trigger for proving it on the chain is a spec
 that changes a card.
+
+## Two rows came out for the right reason and the wrong one was written down (21 Dec)
+
+Commit c1625b1af4c took `/book/backend-first-principles/auth/oauth/` and
+`/book/backend-first-principles/object-storage-part-2/cost-and-recap/` out of the map, and its
+message says they are missing their takeaway card and the closing card after it. That reason is
+wrong, and the rows are still right to be out.
+
+What the objects say, downloaded and read on 21 Dec:
+
+  auth--oauth.mp4                     1,454,041 bytes, 49.433s, sha256 6afbca24c422ce69...
+  object-storage-part-2--cost-and-recap.mp4  1,469,469 bytes, 45.550s, sha256 c4a6e266332a0cc7...
+
+Both sha256s and both byte counts are exactly what the rows recorded, so nothing in the archive is
+truncated or stale. But 49 and 46 seconds cannot be a 162-second film with its last two cards cut:
+the served films are different, much shorter cuts. What describes the longer film is the spec
+(162s and 170s over seven scenes) and the caption track (cues running to ~158s), and that cut was
+never built.
+
+So the rows came out because a page must not play a film that is not the lesson - not because two
+cards were missing from the film that plays. Anyone rebuilding these two is rebuilding a 158-second
+film from a spec, not repairing a cut one.
+
+This is also the case that shows the shape rules are one-sided: `check_spec_stub`'s half rule fails
+a spec that is under half its film, and a spec three times its film's length passes every shape
+test. Nothing in the tree catches a spec that describes a film nobody built.
