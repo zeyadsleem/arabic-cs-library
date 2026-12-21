@@ -41,3 +41,45 @@ class FrameBudget(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class TheCutRefusesRatherThanGuesses(unittest.TestCase):
+    """No measurement, no verdict, no cut.
+
+    The anchor used to fall back to the served audio's pauses, which cut 4.976s and
+    6.795s late on two films; the spec's arithmetic has been wrong in three
+    directions on three books. Both are gone. A film whose closing card cannot be
+    located is refused here, and check_stale_card reports the same film unjudged.
+    """
+
+    def test_a_measured_card_is_cut_on_the_measurement(self):
+        from scripts.video import replace_closing
+        start, anchor = replace_closing.choose_anchor(
+            "film.mp4", measure=lambda p: {"start": 158.56, "earlier": [], "note": "ok"})
+        self.assertEqual(start, 158.56)
+        self.assertEqual(anchor, "picture")
+
+    def test_a_film_with_no_locatable_card_is_refused(self):
+        from scripts.video import replace_closing
+        with self.assertRaises(SystemExit) as caught:
+            replace_closing.choose_anchor(
+                "film.mp4", measure=lambda p: {"start": None, "earlier": [],
+                                               "note": "no plateau of 0.5s or more"})
+        self.assertIn("no measurement, no verdict, no cut", str(caught.exception).lower())
+        self.assertIn("no plateau", str(caught.exception))
+
+    def test_a_film_already_showing_two_cards_is_refused(self):
+        from scripts.video import replace_closing
+        earlier = [(0.0, 1.0, 1.0, True)]
+        with self.assertRaises(SystemExit) as caught:
+            replace_closing.choose_anchor(
+                "film.mp4", measure=lambda p: {"start": 100.0, "earlier": earlier,
+                                               "note": "two cards"})
+        self.assertIn("rebuild the film from its spec", str(caught.exception))
+
+    def test_a_forced_start_is_taken_as_given(self):
+        from scripts.video import replace_closing
+        start, anchor = replace_closing.choose_anchor(
+            "film.mp4", forced_start=120.5,
+            measure=lambda p: {"start": 158.56, "earlier": [], "note": "ok"})
+        self.assertEqual((start, anchor), (120.5, "forced"))
