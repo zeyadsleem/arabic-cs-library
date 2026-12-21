@@ -9,8 +9,8 @@ import shutil
 import tempfile
 import unittest
 
-from scripts.video.spec_write import (SpecWriteRefused, bidi_violations, moved_fields,
-                                      write_spec)
+from scripts.video.spec_write import (SpecWriteRefused, _covered, bidi_violations,
+                                      moved_fields, write_spec)
 
 LRI = "\u2066"
 PDI = "\u2069"
@@ -127,6 +127,23 @@ class Helpers(unittest.TestCase):
         b = fresh()
         b["poster"] = {"scene": 0, "at": 2.5}
         self.assertEqual(moved_fields(a, b), ["poster.at", "poster.scene"])
+
+    def test_a_star_names_one_segment(self):
+        """`scenes.*.duration` names scenes.0.duration, and only that kind of field.
+
+        A caller that does not already know the scene indices would otherwise have
+        to diff the file to name them, which is the opposite of what a guard is for.
+        """
+        self.assertTrue(_covered("scenes.0.duration", ("scenes.*.duration",)))
+        self.assertTrue(_covered("scenes.12.duration", ("scenes.*.duration",)))
+        self.assertFalse(_covered("scenes.0.title", ("scenes.*.duration",)))
+        self.assertFalse(_covered("duration", ("scenes.*.duration",)))
+        self.assertFalse(_covered("scenes.0.duration", ("scenes.duration",)))
+
+    def test_the_old_prefix_rule_still_holds(self):
+        self.assertTrue(_covered("poster.at", ("poster",)))
+        self.assertTrue(_covered("poster.at", ("poster.at", "durations_from")))
+        self.assertFalse(_covered("poster.at", ("durations_from",)))
 
     def test_bidi_violations_ignores_head_right(self):
         spec = fresh()
