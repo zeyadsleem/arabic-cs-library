@@ -677,6 +677,30 @@ def publish_assets(spec, poster_path, video_path):
                                     os.path.relpath(dst, repo)), flush=True)
 
 
+def caption_coverage_gate(cue_list, total, closing_pad=TAIL):
+    """Problems from a caption track that does not reach the end of its own film.
+
+    Wired here because this is where both halves are in hand: the track was just written from
+    the cues, and `total` is the film's measured duration. A gate that exists and is not called
+    is the same shape as a red check that stops nothing.
+    """
+    why = caps.coverage_problem(cue_list, total, closing_pad=closing_pad)
+    return [why] if why else []
+
+
+def short_clip_gate(spec, clip_durations):
+    """Problems from narration clips that are short for their own text at the film's pace.
+
+    `clip_durations` is what the audio directory actually measures, so this runs on measurements
+    by construction - the precondition short_clip_problems documents cannot be violated here.
+    """
+    scenes = []
+    for scene in spec.get("scenes") or []:
+        sid = scene.get("id")
+        scenes.append(((scene.get("narration") or "").strip(), clip_durations.get(sid)))
+    return caps.short_clip_problems(scenes)
+
+
 def spec_commit_note(spec_path, repo=None):
     """A line when the spec on disk is not the spec in the commit, or None.
 
@@ -1171,8 +1195,9 @@ def main(argv=None):
             # The gate compares the delivered file with the standard, not with
             # whatever ceiling the limiter was handed: lowering --true-peak must
             # not lower the bar the file has to clear.
-            return (qc.gate_audio(video_path,
-                                  closing_pad=tail_for(spec["scenes"][-1]))
+            return ((qc.gate_audio(video_path,
+                                   closing_pad=tail_for(spec["scenes"][-1]))
+                     + short_clip_gate(spec, clip_durations))
                     if has_audio else [])
         if name == "cuts":
             return qc.gate_cuts(video_path, starts, pngs, work, intended_dips=len(built) - 1)
@@ -1180,7 +1205,8 @@ def main(argv=None):
             return qc.gate_poster(poster_path) + poster_problems
         if name == "captions":
             caption_notes.extend(caps.boundary_notes(cue_list, pauses))
-            return qc.gate_captions(caps.qc_cues(cue_list, total))
+            return (qc.gate_captions(caps.qc_cues(cue_list, total))
+                    + caption_coverage_gate(cue_list, total))
         raise SystemExit(f"unknown gate {name!r}; pick from {', '.join(GATE_NAMES)}")
 
     if args.stage == "all":
