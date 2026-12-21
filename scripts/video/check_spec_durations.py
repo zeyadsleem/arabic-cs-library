@@ -21,6 +21,15 @@ This is a builder-side tool, not a chain step: its evidence is the clips, which 
 films are built. Run it there. Run it anywhere else and it will say it found no clips and exit
 non-zero, because a check that compared nothing has not passed - silence is a claim, and this
 one may only be silent when it actually looked.
+
+Where it looks: /tmp/clips/<batch>-raw/, one directory per film named kinney__<film>, holding
+the raw per-scene wavs the build consumes. For this book that is /tmp/clips/rp-raw; the other
+books' batches have the same shape under their own prefix (ha-raw, luke-raw). There is no
+/tmp/clips/kinney-raw on any box - a reader who looks for one finds nothing and concludes the
+check is broken.
+
+The default searches every /tmp/clips/*-raw directory rather than requiring one named path, so a
+new book works without an edit. What it searches is the fact; what it expects is nothing.
 """
 import argparse
 import glob
