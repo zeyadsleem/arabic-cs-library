@@ -593,10 +593,17 @@ def _byline_dir(text: str) -> str:
     Arabic backwards - "ل شاملة مصادقة" where the spec says "مصادقة شاملة لـ" - and sat at the
     left margin of a card that is right-aligned everywhere else.
 
-    A pure-Latin byline is deliberately left on auto. It renders left-aligned today, and dir="rtl"
-    moves it to the right margin: measured on postgres-internals/pgsqlappendix, the byline jumped
-    from x=100 to the right edge, which is a layout change on 143 cards that nobody asked for. The
-    defect being fixed is the reversed Arabic, and that only exists where Arabic exists.
+    A pure-Latin byline under a headline is deliberately left on auto: it renders left-aligned
+    today, and dir="rtl" moves it to the right margin - measured on postgres-internals/pgsqlappendix,
+    x=100 to the right edge - which is a layout change on 143 cards for no gain, because the defect
+    being fixed here is reversed Arabic and that only exists where Arabic exists.
+
+    That reasoning stops at the headline slot. A byline promoted into it is the card's one large
+    line, and a Latin destination name there resolved LTR and sat in the opposite corner from every
+    other line on the card: aosabook's "Jitsi" at the left margin above a right-aligned path and
+    credits. Those 143 cards are exactly the cards that read wrong, so the promoted case takes the
+    card's direction and alignment, decided in closing() where the promotion happens. Changing this
+    function back to govern the promoted line would restore the corner defect; do not.
     """
     return "rtl" if ARABIC.search(text or "") else "auto"
 
