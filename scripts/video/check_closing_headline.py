@@ -105,11 +105,21 @@ def judge(scene, page):
     claim = CLAIM.match(headline)
     if claim and headline[claim.end():].strip():
         return "claim", headline, title
-    a, b = names.normalise(headline), names.normalise(title)
-    if a and b and a == b:
-        return "match", headline, title
-    if a and b and (a in b or b in a):
-        return "shortened form", headline, title
+    # A page title written "<Latin> (<Arabic>)" carries the name twice, and a card drawn for
+    # an Arabic reader carries one half. Comparing the whole title called fourteen correct
+    # cards mismatches - database-foundations' "النموذج المنطقي للبيانات" against "Logical
+    # data model (نموذج البيانات المنطقي)" is the same name twice. The byline gate settled
+    # this shape; this one compares the same way, Arabic half first and the whole title as a
+    # fallback for a page that carries only one.
+    latin, arabic = qc.split_page_title(title)
+    for candidate in [arabic, title]:
+        if not candidate:
+            continue
+        a, b = names.normalise(headline), names.normalise(candidate)
+        if a and b and a == b:
+            return "match", headline, title
+        if a and b and (a in b or b in a):
+            return "shortened form", headline, title
     return "mismatch", headline, title
 
 
