@@ -1,118 +1,118 @@
 {
- "id": "mathematics-for-cs/10-11-summary-of-relational-properties",
- "book": "mathematics-for-cs",
- "title": "Summary of Relational Properties (خلاصة خواص العلاقات)",
- "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
- "head_right": "Chapter 10 · Directed Graphs (الفصل العاشر: الرسوم البيانية الموجّهة)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 6.757
- },
- "scenes": [
-  {
-   "template": "section",
-   "id": "mcs-10-11-summary-of-relational-properties-p01",
-   "kicker": "العلاقة رسم موجّه",
-   "kicker_en": "A relation is a digraph",
-   "title": "اقرأ الخاصية في الأسهم",
-   "title_en": "Read the property in the arrows",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "كل علاقة على مجموعة رسم موجّه",
-    "فالانعكاسية حلقة ذاتية عند كل رأس",
-    "والتماثل سهمان متعاكسان"
-   ],
-   "reveal_at": "auto",
-   "duration": 24.486,
-   "narration": "العلاقة من مجموعة إلى نفسها هي رسم بياني موجّه رؤوسه تلك المجموعة. فتصير كل خاصية صورة تقرأها في الأسهم: الانعكاسية حلقة ذاتية عند كل رأس، والتماثل سهم يعود من حيث جاء، والتعدّي مسار يختصر إلى سهم واحد."
+  "id": "mathematics-for-cs/10-11-summary-of-relational-properties",
+  "book": "mathematics-for-cs",
+  "title": "Summary of Relational Properties (خلاصة خواص العلاقات)",
+  "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+  "head_right": "Chapter 10 · Directed Graphs (الفصل العاشر: الرسوم البيانية الموجّهة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "mcs-10-11-summary-of-relational-properties-p02",
-   "kicker": "ترتيبان لا واحد",
-   "kicker_en": "Two orders, not one",
-   "title": "الصارم والضعيف",
-   "title_en": "Strict and weak",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "الصارم متعدٍّ وغير انعكاسي",
-    "والضعيف متعدٍّ وضادّ التماثل وانعكاسي",
-    "والصارم هو مشي رسم لادوري الموجب"
-   ],
-   "reveal_at": "auto",
-   "duration": 23.668,
-   "narration": "الترتيب الجزئي الصارم متعدٍّ وغير انعكاسي، ويفيد معه أيضًا أن يكون غير متماثل. والترتيب الجزئي الضعيف متعدٍّ وضادّ التماثل وانعكاسي، وهو علاقة المشي في رسم لادوري. فالصارم لا يعدّ العنصر مع نفسه، والضعيف يعدّه."
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 6.757
   },
-  {
-   "template": "section",
-   "id": "mcs-10-11-summary-of-relational-properties-p03",
-   "kicker": "علاقة التكافؤ",
-   "kicker_en": "The equivalence relation",
-   "title": "ثلاث خواص معًا",
-   "title_en": "Three properties together",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "انعكاسية ومتماثلة ومتعدّية",
-    "فتقسم المجموعة كتلًا",
-    "وكل كتلة تُقرأ من أي عنصر فيها"
-   ],
-   "reveal_at": "auto",
-   "duration": 22.797,
-   "narration": "إذا كانت العلاقة انعكاسية ومتماثلة ومتعدّية فهي علاقة تكافؤ. وهي في هذه الحالة علاقة الوجود في الكتلة نفسها من أجل تجزيء للمجموعة. فالتكافؤ لا يرتّب العناصر بعضها فوق بعض، بل يقسمها كتلًا متساوية المنزلة."
+  "scenes": [
+    {
+      "template": "section",
+      "id": "mcs-10-11-summary-of-relational-properties-p01",
+      "kicker": "العلاقة رسم موجّه",
+      "kicker_en": "A relation is a digraph",
+      "title": "اقرأ الخاصية في الأسهم",
+      "title_en": "Read the property in the arrows",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "كل علاقة على مجموعة رسم موجّه",
+        "فالانعكاسية حلقة ذاتية عند كل رأس",
+        "والتماثل سهمان متعاكسان"
+      ],
+      "reveal_at": "auto",
+      "duration": 24.486,
+      "narration": "العلاقة من مجموعة إلى نفسها هي رسم بياني موجّه رؤوسه تلك المجموعة. فتصير كل خاصية صورة تقرأها في الأسهم: الانعكاسية حلقة ذاتية عند كل رأس، والتماثل سهم يعود من حيث جاء، والتعدّي مسار يختصر إلى سهم واحد."
+    },
+    {
+      "template": "section",
+      "id": "mcs-10-11-summary-of-relational-properties-p02",
+      "kicker": "ترتيبان لا واحد",
+      "kicker_en": "Two orders, not one",
+      "title": "الصارم والضعيف",
+      "title_en": "Strict and weak",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "الصارم متعدٍّ وغير انعكاسي",
+        "والضعيف متعدٍّ وضادّ التماثل وانعكاسي",
+        "والصارم هو مشي رسم لادوري الموجب"
+      ],
+      "reveal_at": "auto",
+      "duration": 23.668,
+      "narration": "الترتيب الجزئي الصارم متعدٍّ وغير انعكاسي، ويفيد معه أيضًا أن يكون غير متماثل. والترتيب الجزئي الضعيف متعدٍّ وضادّ التماثل وانعكاسي، وهو علاقة المشي في رسم لادوري. فالصارم لا يعدّ العنصر مع نفسه، والضعيف يعدّه."
+    },
+    {
+      "template": "section",
+      "id": "mcs-10-11-summary-of-relational-properties-p03",
+      "kicker": "علاقة التكافؤ",
+      "kicker_en": "The equivalence relation",
+      "title": "ثلاث خواص معًا",
+      "title_en": "Three properties together",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "انعكاسية ومتماثلة ومتعدّية",
+        "فتقسم المجموعة كتلًا",
+        "وكل كتلة تُقرأ من أي عنصر فيها"
+      ],
+      "reveal_at": "auto",
+      "duration": 22.797,
+      "narration": "إذا كانت العلاقة انعكاسية ومتماثلة ومتعدّية فهي علاقة تكافؤ. وهي في هذه الحالة علاقة الوجود في الكتلة نفسها من أجل تجزيء للمجموعة. فالتكافؤ لا يرتّب العناصر بعضها فوق بعض، بل يقسمها كتلًا متساوية المنزلة."
+    },
+    {
+      "template": "takeaway",
+      "id": "mcs-10-11-summary-of-relational-properties-p04",
+      "eyebrow": "خلاصة القسم",
+      "eyebrow_en": "What stays with you",
+      "title": "جدول الخواص",
+      "title_en": "Properties you can read",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "كل خاصية صورة في الأسهم",
+        "والصارم والضعيف يفترقان في الحلقة الذاتية",
+        "والتكافؤ تجزيء إلى كتل"
+      ],
+      "reveal_at": "auto",
+      "duration": 21.636,
+      "narration": "الخلاصة: العلاقة رسم موجّه، وكل خاصية صورة في أسهمه. والترتيب الصارم لا يعدّ العنصر مع نفسه، والضعيف يعدّه، والتكافؤ يقسم المجموعة كتلًا. وهذا الجدول مرجع يُقرأ عند كل علاقة جديدة."
+    },
+    {
+      "template": "closing",
+      "id": "mcs-10-11-summary-of-relational-properties-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "شبكات الاتصال",
+      "title_en": "Communication Networks",
+      "title_px": 78,
+      "byline": "الفصل التالي · شبكات الاتصال",
+      "url": "/book/mathematics-for-cs/ch11-communication-networks/index/",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 3.0)",
+      "narration": "في الفصل التالي ننتقل إلى شبكات الاتصال.",
+      "reveal_at": "auto",
+      "duration": 5.624
+    }
+  ],
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch10-directed-graphs--sec-summary-of-relational-properties.md",
+    "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
   },
-  {
-   "template": "takeaway",
-   "id": "mcs-10-11-summary-of-relational-properties-p04",
-   "eyebrow": "خلاصة القسم",
-   "eyebrow_en": "What stays with you",
-   "title": "جدول الخواص",
-   "title_en": "Properties you can read",
-   "title_px": 92,
-   "item_px": 38,
-   "item_pad": 20,
-   "items": [
-    "كل خاصية صورة في الأسهم",
-    "والصارم والضعيف يفترقان في الحلقة الذاتية",
-    "والتكافؤ تجزيء إلى كتل"
-   ],
-   "reveal_at": "auto",
-   "duration": 21.636,
-   "narration": "الخلاصة: العلاقة رسم موجّه، وكل خاصية صورة في أسهمه. والترتيب الصارم لا يعدّ العنصر مع نفسه، والضعيف يعدّه، والتكافؤ يقسم المجموعة كتلًا. وهذا الجدول مرجع يُقرأ عند كل علاقة جديدة."
-  },
-  {
-   "template": "closing",
-   "id": "mcs-10-11-summary-of-relational-properties-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "شبكات الاتصال",
-   "title_en": "Communication Networks",
-   "title_px": 78,
-   "byline": "الفصل التالي · شبكات الاتصال",
-   "url": "/book/mathematics-for-cs/ch11-communication-networks/index/",
-   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
-   "narration": "في الفصل التالي ننتقل إلى شبكات الاتصال.",
-   "reveal_at": "auto",
-   "duration": 5.624
-  }
- ],
- "provenance": {
-  "page": "content/mathematics-for-cs/ch10-directed-graphs--sec-summary-of-relational-properties.md",
-  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

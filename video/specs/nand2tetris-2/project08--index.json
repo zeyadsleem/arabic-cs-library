@@ -1,126 +1,126 @@
 {
- "id": "nand2tetris-2/project08--index",
- "book": "nand2tetris-2",
- "title": "Project 8: Virtual Machine II - Program Control (المشروع 8: الآلة الافتراضية II)",
- "head_left": "Nand2Tetris — الجزء الثاني",
- "head_right": "Project 8: Virtual Machine II - Program Control (المشروع 8: الآلة الافتراضية II)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0
- },
- "provenance": {
-  "page": "content/nand2tetris-2/project08--index.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "title",
-   "id": "n2t2-p08-p01",
-   "eyebrow": "من الجزء الثاني",
-   "eyebrow_en": "Part II",
-   "title": "الآلة الافتراضية II",
-   "title_px": 96,
-   "title_en": "Virtual Machine II",
-   "byline": "المشروع 8 · التحكم في البرنامج",
-   "lede": "المرحلة الثانية من المترجم: من الحساب على المكدس إلى التفريع واستدعاء الدوال.",
-   "stats": [
+  "id": "nand2tetris-2/project08--index",
+  "book": "nand2tetris-2",
+  "title": "Project 8: Virtual Machine II - Program Control (المشروع 8: الآلة الافتراضية II)",
+  "head_left": "Nand2Tetris — الجزء الثاني",
+  "head_right": "Project 8: Virtual Machine II - Program Control (المشروع 8: الآلة الافتراضية II)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "content/nand2tetris-2/project08--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
     {
-     "value": "2",
-     "label": "المرحلتان: حساب ثم تحكّم"
+      "template": "title",
+      "id": "n2t2-p08-p01",
+      "eyebrow": "من الجزء الثاني",
+      "eyebrow_en": "Part II",
+      "title": "الآلة الافتراضية II",
+      "title_px": 96,
+      "title_en": "Virtual Machine II",
+      "byline": "المشروع 8 · التحكم في البرنامج",
+      "lede": "المرحلة الثانية من المترجم: من الحساب على المكدس إلى التفريع واستدعاء الدوال.",
+      "stats": [
+        {
+          "value": "2",
+          "label": "المرحلتان: حساب ثم تحكّم"
+        },
+        {
+          "value": "2",
+          "label": "نوعا الأمر الجديدان"
+        },
+        {
+          "value": "1",
+          "label": "مترجم VM متكامل"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "نواصل بناء مترجم الآلة الافتراضية، وهو برنامج يترجم برامج لغة VM إلى برامج بلغة آلة Hack. وهذه قطعة هندسية محترمة، لذا نؤديها على مرحلتين، ومرحبًا بك في المرحلة الثانية.",
+      "duration": 18.05
     },
     {
-     "value": "2",
-     "label": "نوعا الأمر الجديدان"
+      "template": "section",
+      "id": "n2t2-p08-p02",
+      "kicker": "ما كان",
+      "kicker_en": "What came before",
+      "title": "الحساب على المكدس",
+      "title_en": "Stack arithmetic",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "أوامر الحساب على المكدس في المشروع 7",
+        "والوصول إلى الذاكرة",
+        "مترجم أساسي يعمل"
+      ],
+      "reveal_at": "auto",
+      "narration": "في المشروع السابع ركّزنا على أوامر الحساب على المكدس والوصول إلى الذاكرة في لغة VM، وخرجنا بمترجم أساسي يعمل على تلك الأوامر.",
+      "duration": 12.88
     },
     {
-     "value": "1",
-     "label": "مترجم VM متكامل"
+      "template": "section",
+      "id": "n2t2-p08-p03",
+      "kicker": "ما يأتي",
+      "kicker_en": "What comes now",
+      "title": "التفريع والدوال",
+      "title_en": "Branching and functions",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "أوامر التفريع تغيّر مسار التنفيذ",
+        "استدعاء الدوال وإرجاعها",
+        "مواصفة VM الجزء الثاني، القسم 8.2"
+      ],
+      "reveal_at": "auto",
+      "narration": "ننتقل الآن إلى أوامر التفريع واستدعاء الدوال. والمطلوب مترجم متكامل من VM إلى Hack، موسّع للمترجم الأساسي، ومطابق لمواصفة VM الجزء الثاني في القسم الثامن فقرة اثنين.",
+      "duration": 17.68
+    },
+    {
+      "template": "section",
+      "id": "n2t2-p08-p04",
+      "kicker": "لماذا مرحلتان",
+      "kicker_en": "Why two stages",
+      "title": "قرار هندسي",
+      "title_en": "An engineering choice",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "المرحلة الأولى أثبتت صحة التصميم",
+        "الثانية تضيف الحالة الأصعب",
+        "وكل مرحلة تُختبر وحدها"
+      ],
+      "reveal_at": "auto",
+      "narration": "تقسيم العمل إلى مرحلتين قرار هندسي: الأولى أثبتت صحة التصميم على أبسط الأوامر، والثانية تضيف الحالة الأصعب، وكل مرحلة تُختبر وحدها قبل أن تُبنى عليها التالية.",
+      "duration": 17.44
+    },
+    {
+      "template": "closing",
+      "id": "n2t2-p08-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المشروع 9: لغة عالية المستوى",
+      "title_en": "High-level programming",
+      "title_px": 96,
+      "byline": "المشروع 9: لغة عالية المستوى",
+      "url": "/book/nand2tetris-2/project09/index/",
+      "note": "Nand2Tetris Part II — Nisan & Schocken · creativecommons.org/licenses/by-nc-sa/3.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 3.0)",
+      "reveal_at": "auto",
+      "narration": "في المرة القادمة نترك لغة الآلة ونكتب بلغة عالية المستوى اسمها Jack.",
+      "duration": 9.82
     }
-   ],
-   "reveal_at": "auto",
-   "narration": "نواصل بناء مترجم الآلة الافتراضية، وهو برنامج يترجم برامج لغة VM إلى برامج بلغة آلة Hack. وهذه قطعة هندسية محترمة، لذا نؤديها على مرحلتين، ومرحبًا بك في المرحلة الثانية.",
-   "duration": 18.05
-  },
-  {
-   "template": "section",
-   "id": "n2t2-p08-p02",
-   "kicker": "ما كان",
-   "kicker_en": "What came before",
-   "title": "الحساب على المكدس",
-   "title_en": "Stack arithmetic",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "أوامر الحساب على المكدس في المشروع 7",
-    "والوصول إلى الذاكرة",
-    "مترجم أساسي يعمل"
-   ],
-   "reveal_at": "auto",
-   "narration": "في المشروع السابع ركّزنا على أوامر الحساب على المكدس والوصول إلى الذاكرة في لغة VM، وخرجنا بمترجم أساسي يعمل على تلك الأوامر.",
-   "duration": 12.88
-  },
-  {
-   "template": "section",
-   "id": "n2t2-p08-p03",
-   "kicker": "ما يأتي",
-   "kicker_en": "What comes now",
-   "title": "التفريع والدوال",
-   "title_en": "Branching and functions",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "أوامر التفريع تغيّر مسار التنفيذ",
-    "استدعاء الدوال وإرجاعها",
-    "مواصفة VM الجزء الثاني، القسم 8.2"
-   ],
-   "reveal_at": "auto",
-   "narration": "ننتقل الآن إلى أوامر التفريع واستدعاء الدوال. والمطلوب مترجم متكامل من VM إلى Hack، موسّع للمترجم الأساسي، ومطابق لمواصفة VM الجزء الثاني في القسم الثامن فقرة اثنين.",
-   "duration": 17.68
-  },
-  {
-   "template": "section",
-   "id": "n2t2-p08-p04",
-   "kicker": "لماذا مرحلتان",
-   "kicker_en": "Why two stages",
-   "title": "قرار هندسي",
-   "title_en": "An engineering choice",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "المرحلة الأولى أثبتت صحة التصميم",
-    "الثانية تضيف الحالة الأصعب",
-    "وكل مرحلة تُختبر وحدها"
-   ],
-   "reveal_at": "auto",
-   "narration": "تقسيم العمل إلى مرحلتين قرار هندسي: الأولى أثبتت صحة التصميم على أبسط الأوامر، والثانية تضيف الحالة الأصعب، وكل مرحلة تُختبر وحدها قبل أن تُبنى عليها التالية.",
-   "duration": 17.44
-  },
-  {
-   "template": "closing",
-   "id": "n2t2-p08-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "المشروع 9: لغة عالية المستوى",
-   "title_en": "High-level programming",
-   "title_px": 96,
-   "byline": "المشروع 9: لغة عالية المستوى",
-   "url": "/book/nand2tetris-2/project09/index/",
-   "note": "Nand2Tetris Part II — Nisan & Schocken (CC BY-NC-SA 3.0) · creativecommons.org/licenses/by-nc-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 3.0",
-   "reveal_at": "auto",
-   "narration": "في المرة القادمة نترك لغة الآلة ونكتب بلغة عالية المستوى اسمها Jack.",
-   "duration": 9.82
-  }
- ]
+  ]
 }

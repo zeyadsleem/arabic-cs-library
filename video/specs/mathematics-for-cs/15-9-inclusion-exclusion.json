@@ -1,118 +1,118 @@
 {
- "id": "mathematics-for-cs/15-9-inclusion-exclusion",
- "book": "mathematics-for-cs",
- "title": "Inclusion-Exclusion (مبدأ الشمول والاستبعاد)",
- "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
- "head_right": "Chapter 15 · Cardinality Rules (الفصل الخامس عشر: قواعد العددية)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.954
- },
- "scenes": [
-  {
-   "template": "section",
-   "id": "mcs-15-9-inclusion-exclusion-p01",
-   "kicker": "اتحاد لا جمع",
-   "kicker_en": "A union is not a sum",
-   "title": "التقاطع يفسد الجمع",
-   "title_en": "Overlap breaks the sum",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "ستون في الرياضيات ومئتان في الهندسة",
-    "وأربعون في الفيزياء",
-    "والجمع يعدّ المزدوجين مرّتين"
-   ],
-   "reveal_at": "auto",
-   "duration": 22.76,
-   "narration": "كم طالبًا في ثلاثة أقسام؟ قاعدة الجمع لا تكفي، لأن طالبًا قد يكون في قسمين، فيُعدّ مرّتين، ومن كان في ثلاثة يُعدّ ثلاث مرّات. فحجم الاتحاد يحتاج تصحيحًا بقدر التقاطعات، وهذا هو مبدأ الشمول والاستبعاد."
+  "id": "mathematics-for-cs/15-9-inclusion-exclusion",
+  "book": "mathematics-for-cs",
+  "title": "Inclusion-Exclusion (مبدأ الشمول والاستبعاد)",
+  "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+  "head_right": "Chapter 15 · Cardinality Rules (الفصل الخامس عشر: قواعد العددية)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "mcs-15-9-inclusion-exclusion-p02",
-   "kicker": "مجموعتان",
-   "kicker_en": "Two sets",
-   "title": "اطرح التقاطع",
-   "title_en": "Subtract the overlap",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "اجمع الحجمين",
-    "واطرح تقاطعهما",
-    "فيُحسب كل عنصر مرّة"
-   ],
-   "reveal_at": "auto",
-   "duration": 22.739,
-   "narration": "لمجموعتين: حجم الاتحاد يساوي مجموع الحجمين ناقص حجم التقاطع. فكل عنصر في إحداهما يُحسب مرّة، والعنصر المشترك يُحسب مرّتين فيُطرح مرّة واحدة. وبذلك يُحسب كل عنصر في الاتحاد مرّة واحدة بالضبط."
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.954
   },
-  {
-   "template": "section",
-   "id": "mcs-15-9-inclusion-exclusion-p03",
-   "kicker": "ثلاث مجموعات",
-   "kicker_en": "Three sets",
-   "title": "اجمع ثم اطرح ثم اجمع",
-   "title_en": "Add, subtract, add",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "اجمع الأحجام الثلاثة",
-    "واطرح التقاطعات الثنائية",
-    "واجمع التقاطع الثلاثي"
-   ],
-   "reveal_at": "auto",
-   "duration": 23.436,
-   "narration": "لثلاث مجموعات: نجمع الأحجام، ونطرح التقاطعات الثنائية، ثم نجمع التقاطع الثلاثي. والعنصر الذي في الثلاث يُحسب ثلاثًا ثم يُطرح ثلاثًا ثم يُضاف مرّة، فيعود إلى مرّة واحدة. والتناوب بين الجمع والطرح هو سرّ الصيغة."
+  "scenes": [
+    {
+      "template": "section",
+      "id": "mcs-15-9-inclusion-exclusion-p01",
+      "kicker": "اتحاد لا جمع",
+      "kicker_en": "A union is not a sum",
+      "title": "التقاطع يفسد الجمع",
+      "title_en": "Overlap breaks the sum",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "ستون في الرياضيات ومئتان في الهندسة",
+        "وأربعون في الفيزياء",
+        "والجمع يعدّ المزدوجين مرّتين"
+      ],
+      "reveal_at": "auto",
+      "duration": 22.76,
+      "narration": "كم طالبًا في ثلاثة أقسام؟ قاعدة الجمع لا تكفي، لأن طالبًا قد يكون في قسمين، فيُعدّ مرّتين، ومن كان في ثلاثة يُعدّ ثلاث مرّات. فحجم الاتحاد يحتاج تصحيحًا بقدر التقاطعات، وهذا هو مبدأ الشمول والاستبعاد."
+    },
+    {
+      "template": "section",
+      "id": "mcs-15-9-inclusion-exclusion-p02",
+      "kicker": "مجموعتان",
+      "kicker_en": "Two sets",
+      "title": "اطرح التقاطع",
+      "title_en": "Subtract the overlap",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "اجمع الحجمين",
+        "واطرح تقاطعهما",
+        "فيُحسب كل عنصر مرّة"
+      ],
+      "reveal_at": "auto",
+      "duration": 22.739,
+      "narration": "لمجموعتين: حجم الاتحاد يساوي مجموع الحجمين ناقص حجم التقاطع. فكل عنصر في إحداهما يُحسب مرّة، والعنصر المشترك يُحسب مرّتين فيُطرح مرّة واحدة. وبذلك يُحسب كل عنصر في الاتحاد مرّة واحدة بالضبط."
+    },
+    {
+      "template": "section",
+      "id": "mcs-15-9-inclusion-exclusion-p03",
+      "kicker": "ثلاث مجموعات",
+      "kicker_en": "Three sets",
+      "title": "اجمع ثم اطرح ثم اجمع",
+      "title_en": "Add, subtract, add",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "اجمع الأحجام الثلاثة",
+        "واطرح التقاطعات الثنائية",
+        "واجمع التقاطع الثلاثي"
+      ],
+      "reveal_at": "auto",
+      "duration": 23.436,
+      "narration": "لثلاث مجموعات: نجمع الأحجام، ونطرح التقاطعات الثنائية، ثم نجمع التقاطع الثلاثي. والعنصر الذي في الثلاث يُحسب ثلاثًا ثم يُطرح ثلاثًا ثم يُضاف مرّة، فيعود إلى مرّة واحدة. والتناوب بين الجمع والطرح هو سرّ الصيغة."
+    },
+    {
+      "template": "takeaway",
+      "id": "mcs-15-9-inclusion-exclusion-p04",
+      "eyebrow": "خلاصة القسم",
+      "eyebrow_en": "What stays with you",
+      "title": "صحّح العدّ",
+      "title_en": "Correct the count",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "الجمع يعدّ المشترك أكثر من مرّة",
+        "والطرح يصحّح التقاطعات",
+        "والتناوب يعمّم على أي عدد"
+      ],
+      "reveal_at": "auto",
+      "duration": 22.693,
+      "narration": "الخلاصة: مبدأ الشمول والاستبعاد يحسب حجم الاتحاد بالجمع والطرح بالتناوب، بحسب عدد المجموعات المتقاطعة عند كل عنصر. فكل عنصر يُحسب في النهاية مرّة واحدة. وهو الطريق الوحيد حين لا تكون المجموعات منفصلة."
+    },
+    {
+      "template": "closing",
+      "id": "mcs-15-9-inclusion-exclusion-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "البراهين التوافقية",
+      "title_en": "Combinatorial Proofs",
+      "title_px": 78,
+      "byline": "القسم ١٥٫١٠ · البراهين التوافقية",
+      "url": "/book/mathematics-for-cs/ch15-cardinality-rules/sec-combinatorial-proofs/",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 3.0)",
+      "narration": "في الصفحة التالية البراهين التوافقية.",
+      "reveal_at": "auto",
+      "duration": 6.971
+    }
+  ],
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch15-cardinality-rules--sec-inclusion-exclusion.md",
+    "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
   },
-  {
-   "template": "takeaway",
-   "id": "mcs-15-9-inclusion-exclusion-p04",
-   "eyebrow": "خلاصة القسم",
-   "eyebrow_en": "What stays with you",
-   "title": "صحّح العدّ",
-   "title_en": "Correct the count",
-   "title_px": 92,
-   "item_px": 38,
-   "item_pad": 20,
-   "items": [
-    "الجمع يعدّ المشترك أكثر من مرّة",
-    "والطرح يصحّح التقاطعات",
-    "والتناوب يعمّم على أي عدد"
-   ],
-   "reveal_at": "auto",
-   "duration": 22.693,
-   "narration": "الخلاصة: مبدأ الشمول والاستبعاد يحسب حجم الاتحاد بالجمع والطرح بالتناوب، بحسب عدد المجموعات المتقاطعة عند كل عنصر. فكل عنصر يُحسب في النهاية مرّة واحدة. وهو الطريق الوحيد حين لا تكون المجموعات منفصلة."
-  },
-  {
-   "template": "closing",
-   "id": "mcs-15-9-inclusion-exclusion-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "البراهين التوافقية",
-   "title_en": "Combinatorial Proofs",
-   "title_px": 78,
-   "byline": "القسم ١٥٫١٠ · البراهين التوافقية",
-   "url": "/book/mathematics-for-cs/ch15-cardinality-rules/sec-combinatorial-proofs/",
-   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
-   "narration": "في الصفحة التالية البراهين التوافقية.",
-   "reveal_at": "auto",
-   "duration": 6.971
-  }
- ],
- "provenance": {
-  "page": "content/mathematics-for-cs/ch15-cardinality-rules--sec-inclusion-exclusion.md",
-  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

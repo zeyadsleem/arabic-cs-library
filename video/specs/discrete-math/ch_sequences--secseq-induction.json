@@ -1,183 +1,183 @@
 {
- "id": "discrete-math/ch_sequences--secseq-induction",
- "book": "discrete-math",
- "title": "Proof by Induction (البرهان بالاستدلال)",
- "head_left": "Discrete Mathematics (الرياضيات المتقطعة)",
- "head_right": "Section 4.5 · Proof by Induction (القسم 4.5 · البرهان بالاستدلال)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 3.242
- },
- "provenance": {
-  "page": "content/discrete-math/ch_sequences--secseq-induction.md",
-  "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "title",
-   "id": "discrete-math-ch_sequences--secseq-induction-p01",
-   "eyebrow": "Discrete Mathematics: An Open Introduction",
-   "eyebrow_en": "",
-   "title": "البرهان بالاستدلال",
-   "title_en": "Proof by Induction",
-   "title_px": 104,
-   "byline": "الفصل الرابع · القسم 4.5 · أوسكار ليفن",
-   "lede": "الأساس والخطوة: قالب البرهان على كل الأعداد الطبيعية، ولماذا يصحّ.",
-   "stats": [
+  "id": "discrete-math/ch_sequences--secseq-induction",
+  "book": "discrete-math",
+  "title": "Proof by Induction (البرهان بالاستدلال)",
+  "head_left": "Discrete Mathematics (الرياضيات المتقطعة)",
+  "head_right": "Section 4.5 · Proof by Induction (القسم 4.5 · البرهان بالاستدلال)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.242
+  },
+  "provenance": {
+    "page": "content/discrete-math/ch_sequences--secseq-induction.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
     {
-     "value": "3",
-     "label": "أهداف"
+      "template": "title",
+      "id": "discrete-math-ch_sequences--secseq-induction-p01",
+      "eyebrow": "Discrete Mathematics: An Open Introduction",
+      "eyebrow_en": "",
+      "title": "البرهان بالاستدلال",
+      "title_en": "Proof by Induction",
+      "title_px": 104,
+      "byline": "الفصل الرابع · القسم 4.5 · أوسكار ليفن",
+      "lede": "الأساس والخطوة: قالب البرهان على كل الأعداد الطبيعية، ولماذا يصحّ.",
+      "stats": [
+        {
+          "value": "3",
+          "label": "أهداف"
+        },
+        {
+          "value": "4.5",
+          "label": "القسم"
+        },
+        {
+          "value": "2",
+          "label": "جزءان"
+        }
+      ],
+      "reveal_at": "auto",
+      "duration": 23.8,
+      "narration": "القسم الخامس: البرهان بالاستدلال. قالب من جزأين: أساس وخطوة. والأساس لأصغر حالة، والخطوة تفترض الحالة k وتثبت k زائد واحد. وصحّته من حسن ترتيب الأعداد الطبيعية، فلا ينطبق على المتغيّرات الحقيقية."
     },
     {
-     "value": "4.5",
-     "label": "القسم"
+      "template": "section",
+      "id": "discrete-math-ch_sequences--secseq-induction-p02",
+      "kicker": "القالب",
+      "title": "قالب من جزأين",
+      "title_en": "A two-part template",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "أساس: الحالة الأولى",
+        "وخطوة: من الحالة إلى التالية",
+        "فيسقط كل شيء كالقطع"
+      ],
+      "narration": "الاستدلال الرياضي برهان من جزأين: الأساس، وفيه تثبت العبارة لأصغر حالة، والخطوة، وفيه تثبت أنها إن صحّت لحالة صحّت للتالية. فإذا صحّ الاثنان صحّت العبارة لكل الحالات. فالصورة دومينو: تسقط الأولى، وكل واحدة تُسقط التالية. والقالب لا يحتاج أكثر من ذلك.",
+      "reveal_at": "auto",
+      "duration": 31.5,
+      "kicker_en": "The template"
     },
     {
-     "value": "2",
-     "label": "جزءان"
+      "template": "section",
+      "id": "discrete-math-ch_sequences--secseq-induction-p03",
+      "kicker": "الأجزاء",
+      "title": "ربط الأجزاء بالعبارة",
+      "title_en": "Parts tied to the statement",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الأساس هو أصغر عدد يخضع للعبارة",
+        "والخطوة تفترض الحالة k",
+        "وتثبت الحالة k زائد واحد"
+      ],
+      "narration": "الهدف الأول أن تحدّد أجزاء البرهان وكيف ترتبط بالعبارة التي تُثبت. فأصغر حالة تعتمد على العبارة: قد تكون صفرًا أو واحدًا أو غيرهما. والخطوة تفترض العبارة عند حالة اعتباطية وتثبتها عند التالية. فالربط الصحيح هو ما يمنع البرهان من أن يثبت شيئًا آخر.",
+      "reveal_at": "auto",
+      "duration": 32.0,
+      "kicker_en": "The parts"
+    },
+    {
+      "template": "section",
+      "id": "discrete-math-ch_sequences--secseq-induction-p04",
+      "kicker": "التطبيق",
+      "title": "كيف يُكتب",
+      "title_en": "How it is written",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "افترض العبارة عند k",
+        "واستعملها لإثبات k زائد واحد",
+        "ولا تنسَ الأساس"
+      ],
+      "narration": "الهدف الثاني أن تثبت عبارات بالاستدلال الرياضي. والكتابة تبدأ بتصريح العبارة بدقّة، ثم الأساس، ثم الخطوة التي تفترض العبارة عند حالة وتستعملها لإثبات التالية. فالخطوة استعمال للفرض لا إعادة إثباته. وأشيع خطأ أن يعيد الطالب إثبات الفرض بدل استعماله.",
+      "reveal_at": "auto",
+      "duration": 30.0,
+      "kicker_en": "Application"
+    },
+    {
+      "template": "section",
+      "id": "discrete-math-ch_sequences--secseq-induction-p05",
+      "kicker": "لماذا",
+      "title": "لماذا يصحّ",
+      "title_en": "Why it holds",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "لأن الأعداد الطبيعية حسنة الترتيب",
+        "فلو فشلت حالة لوُجد أصغر فاشل",
+        "وذلك يناقض الأساس"
+      ],
+      "narration": "الهدف الثالث أن تشرح لماذا يكون البرهان صحيحًا. والحجة أن الأعداد الطبيعية حسنة الترتيب: لو فشلت العبارة عند حالة، لوُجد أصغر حالة تفشل، وهي إمّا الأساس فيناقضه، أو ليست الأساس فيناقضها أن السابقة لها تصحّ والخطوة تنقل الصحة. فالقالب ليس عادة بل نتيجة بنية الأعداد.",
+      "reveal_at": "auto",
+      "duration": 32.0,
+      "kicker_en": "Why"
+    },
+    {
+      "template": "section",
+      "id": "discrete-math-ch_sequences--secseq-induction-p06",
+      "kicker": "الحدّ",
+      "title": "حين لا ينطبق",
+      "title_en": "When it does not apply",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "العبارة عن الأعداد الطبيعية",
+        "أو عن بنًى معدودة",
+        "لا عن الأعداد الحقيقية"
+      ],
+      "narration": "القالب ينطبق على العبارات المفهرسة بأعداد طبيعية أو ببنًى معدودة كالأشجار. ولا ينطبق على الأعداد الحقيقية، لأنها ليست حسنة الترتيب. فمن حاول الاستدلال على متغيّر حقيقي كتب برهانًا لا معنى له. فاعرف نوع المتغيّر قبل اختيار القالب.",
+      "reveal_at": "auto",
+      "duration": 28.5,
+      "kicker_en": "The limit"
+    },
+    {
+      "template": "takeaway",
+      "id": "discrete-math-ch_sequences--secseq-induction-p07",
+      "eyebrow": "خلاصة القسم",
+      "eyebrow_en": "What stays with you",
+      "title": "أساس وخطوة",
+      "title_en": "A base and a step",
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "الأساس للحالة الأولى",
+        "والخطوة تنقل الصحة",
+        "والحجة حسن الترتيب"
+      ],
+      "narration": "الخلاصة: الاستدلال الرياضي أساس وخطوة، والأساس لأصغر حالة تخضع للعبارة، والخطوة تستعمل الفرض لتثبت التالية. وصحّته من حسن ترتيب الأعداد الطبيعية. ولا ينطبق على المتغيّرات الحقيقية.",
+      "reveal_at": "auto",
+      "duration": 20.0
+    },
+    {
+      "template": "closing",
+      "id": "discrete-math-ch_sequences--secseq-induction-p08",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الاستدلال القوي",
+      "title_en": "Strong Induction",
+      "title_px": 92,
+      "byline": "القسم التالي · الاستدلال القوي",
+      "url": "/book/discrete-math/ch_sequences/secseq-strong-induction/",
+      "note": "الرياضيات المتقطعة: مقدمة مفتوحة — Oscar Levin · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
+      "narration": "في القسم التالي الاستدلال القوي.",
+      "reveal_at": "auto",
+      "duration": 18
     }
-   ],
-   "reveal_at": "auto",
-   "duration": 23.8,
-   "narration": "القسم الخامس: البرهان بالاستدلال. قالب من جزأين: أساس وخطوة. والأساس لأصغر حالة، والخطوة تفترض الحالة k وتثبت k زائد واحد. وصحّته من حسن ترتيب الأعداد الطبيعية، فلا ينطبق على المتغيّرات الحقيقية."
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_sequences--secseq-induction-p02",
-   "kicker": "القالب",
-   "title": "قالب من جزأين",
-   "title_en": "A two-part template",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "أساس: الحالة الأولى",
-    "وخطوة: من الحالة إلى التالية",
-    "فيسقط كل شيء كالقطع"
-   ],
-   "narration": "الاستدلال الرياضي برهان من جزأين: الأساس، وفيه تثبت العبارة لأصغر حالة، والخطوة، وفيه تثبت أنها إن صحّت لحالة صحّت للتالية. فإذا صحّ الاثنان صحّت العبارة لكل الحالات. فالصورة دومينو: تسقط الأولى، وكل واحدة تُسقط التالية. والقالب لا يحتاج أكثر من ذلك.",
-   "reveal_at": "auto",
-   "duration": 31.5,
-   "kicker_en": "The template"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_sequences--secseq-induction-p03",
-   "kicker": "الأجزاء",
-   "title": "ربط الأجزاء بالعبارة",
-   "title_en": "Parts tied to the statement",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "الأساس هو أصغر عدد يخضع للعبارة",
-    "والخطوة تفترض الحالة k",
-    "وتثبت الحالة k زائد واحد"
-   ],
-   "narration": "الهدف الأول أن تحدّد أجزاء البرهان وكيف ترتبط بالعبارة التي تُثبت. فأصغر حالة تعتمد على العبارة: قد تكون صفرًا أو واحدًا أو غيرهما. والخطوة تفترض العبارة عند حالة اعتباطية وتثبتها عند التالية. فالربط الصحيح هو ما يمنع البرهان من أن يثبت شيئًا آخر.",
-   "reveal_at": "auto",
-   "duration": 32.0,
-   "kicker_en": "The parts"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_sequences--secseq-induction-p04",
-   "kicker": "التطبيق",
-   "title": "كيف يُكتب",
-   "title_en": "How it is written",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "افترض العبارة عند k",
-    "واستعملها لإثبات k زائد واحد",
-    "ولا تنسَ الأساس"
-   ],
-   "narration": "الهدف الثاني أن تثبت عبارات بالاستدلال الرياضي. والكتابة تبدأ بتصريح العبارة بدقّة، ثم الأساس، ثم الخطوة التي تفترض العبارة عند حالة وتستعملها لإثبات التالية. فالخطوة استعمال للفرض لا إعادة إثباته. وأشيع خطأ أن يعيد الطالب إثبات الفرض بدل استعماله.",
-   "reveal_at": "auto",
-   "duration": 30.0,
-   "kicker_en": "Application"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_sequences--secseq-induction-p05",
-   "kicker": "لماذا",
-   "title": "لماذا يصحّ",
-   "title_en": "Why it holds",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "لأن الأعداد الطبيعية حسنة الترتيب",
-    "فلو فشلت حالة لوُجد أصغر فاشل",
-    "وذلك يناقض الأساس"
-   ],
-   "narration": "الهدف الثالث أن تشرح لماذا يكون البرهان صحيحًا. والحجة أن الأعداد الطبيعية حسنة الترتيب: لو فشلت العبارة عند حالة، لوُجد أصغر حالة تفشل، وهي إمّا الأساس فيناقضه، أو ليست الأساس فيناقضها أن السابقة لها تصحّ والخطوة تنقل الصحة. فالقالب ليس عادة بل نتيجة بنية الأعداد.",
-   "reveal_at": "auto",
-   "duration": 32.0,
-   "kicker_en": "Why"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_sequences--secseq-induction-p06",
-   "kicker": "الحدّ",
-   "title": "حين لا ينطبق",
-   "title_en": "When it does not apply",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "العبارة عن الأعداد الطبيعية",
-    "أو عن بنًى معدودة",
-    "لا عن الأعداد الحقيقية"
-   ],
-   "narration": "القالب ينطبق على العبارات المفهرسة بأعداد طبيعية أو ببنًى معدودة كالأشجار. ولا ينطبق على الأعداد الحقيقية، لأنها ليست حسنة الترتيب. فمن حاول الاستدلال على متغيّر حقيقي كتب برهانًا لا معنى له. فاعرف نوع المتغيّر قبل اختيار القالب.",
-   "reveal_at": "auto",
-   "duration": 28.5,
-   "kicker_en": "The limit"
-  },
-  {
-   "template": "takeaway",
-   "id": "discrete-math-ch_sequences--secseq-induction-p07",
-   "eyebrow": "خلاصة القسم",
-   "eyebrow_en": "What stays with you",
-   "title": "أساس وخطوة",
-   "title_en": "A base and a step",
-   "item_px": 38,
-   "item_pad": 20,
-   "items": [
-    "الأساس للحالة الأولى",
-    "والخطوة تنقل الصحة",
-    "والحجة حسن الترتيب"
-   ],
-   "narration": "الخلاصة: الاستدلال الرياضي أساس وخطوة، والأساس لأصغر حالة تخضع للعبارة، والخطوة تستعمل الفرض لتثبت التالية. وصحّته من حسن ترتيب الأعداد الطبيعية. ولا ينطبق على المتغيّرات الحقيقية.",
-   "reveal_at": "auto",
-   "duration": 20.0
-  },
-  {
-   "template": "closing",
-   "id": "discrete-math-ch_sequences--secseq-induction-p08",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "الاستدلال القوي",
-   "title_en": "Strong Induction",
-   "title_px": 92,
-   "byline": "القسم التالي · الاستدلال القوي",
-   "url": "/book/discrete-math/ch_sequences/secseq-strong-induction/",
-   "note": "الرياضيات المتقطعة: مقدمة مفتوحة — Oscar Levin (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "narration": "في القسم التالي الاستدلال القوي.",
-   "reveal_at": "auto",
-   "duration": 18
-  }
- ]
+  ]
 }

@@ -1,232 +1,232 @@
 {
- "id": "mooc/part-14--1-game-project",
- "book": "mooc",
- "title": "Game Project (مشروع اللعبة)",
- "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
- "head_right": "Part 14 · Game Project (الجزء 14 · مشروع اللعبة)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.9
- },
- "scenes": [
-  {
-   "template": "title",
-   "id": "mooc-part-14-1-p01",
-   "eyebrow": "لعبة كاملة على الشبكة",
-   "eyebrow_en": "A full game on a grid",
-   "title": "مشروع اللعبة",
-   "title_en": "Game Project",
-   "title_px": 84,
-   "byline": "الجزء 14 · القسم الأول · برمجة بايثون 2026",
-   "lede": "سوكوبان: روبوت على شبكة يدفع الصناديق إلى مواضعها الصحيحة، ونبنيها صنفًا واحدًا.",
-   "stats": [
+  "id": "mooc/part-14--1-game-project",
+  "book": "mooc",
+  "title": "Game Project (مشروع اللعبة)",
+  "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+  "head_right": "Part 14 · Game Project (الجزء 14 · مشروع اللعبة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.9
+  },
+  "scenes": [
     {
-     "value": "17×6",
-     "label": "شبكة اللعبة: سبعة عشر عمودًا وستة صفوف"
+      "template": "title",
+      "id": "mooc-part-14-1-p01",
+      "eyebrow": "لعبة كاملة على الشبكة",
+      "eyebrow_en": "A full game on a grid",
+      "title": "مشروع اللعبة",
+      "title_en": "Game Project",
+      "title_px": 84,
+      "byline": "الجزء 14 · القسم الأول · برمجة بايثون 2026",
+      "lede": "سوكوبان: روبوت على شبكة يدفع الصناديق إلى مواضعها الصحيحة، ونبنيها صنفًا واحدًا.",
+      "stats": [
+        {
+          "value": "17×6",
+          "label": "شبكة اللعبة: سبعة عشر عمودًا وستة صفوف"
+        },
+        {
+          "value": "7",
+          "label": "صور مربّعات: أرضية وجدار وهدف وصندوق وروبوت"
+        },
+        {
+          "value": "3",
+          "label": "طرق: تحميل الصور والخريطة والحلقة"
+        }
+      ],
+      "narration": "في هذا الجزء نبني لعبة كاملة: سوكوبان. روبوت على شبكة يدفع الصناديق إلى مواضعها الصحيحة. نبدأ بالخريطة والباني وتحميل الصور، ثم بالحلقة التي ترسم الشبكة.",
+      "reveal_at": "auto",
+      "duration": 16.367
     },
     {
-     "value": "7",
-     "label": "صور مربّعات: أرضية وجدار وهدف وصندوق وروبوت"
+      "template": "section",
+      "id": "mooc-part-14-1-p02",
+      "kicker": "الجزء 14 · القسم الأول",
+      "kicker_en": "Part 14 · Section 1",
+      "title": "خريطة اللعبة",
+      "title_en": "The game map",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "الخريطة قائمة ثنائية الأبعاد، صفٌّ لكل صف في الشبكة",
+        "وكل رقم يشير إلى موضع صورة في قائمة الصور"
+      ],
+      "code": "[1, 1, 1, 1, 1, 1, 1, 1, 1,\n 1, 1, 1, 1, 1, 1, 1, 1],\n[1, 0, 0, 1, 0, 0, 1, 0,\n 0, 1, 0, 0, 1, 0, 0, 1],",
+      "code_caption": "أول صفّين من الخريطة: الجدار ثم الأرضية",
+      "narration": "الخريطة قائمة ثنائية الأبعاد: صفٌّ لكل صف في الشبكة، وعددٌ لكل مربّع. والعدد ليس شيئًا في نفسه، بل موضع صورة في قائمة الصور، فتصف الخريطة شكل المستوى كله في سطور قليلة.",
+      "reveal_at": "auto",
+      "duration": 19.533
     },
     {
-     "value": "3",
-     "label": "طرق: تحميل الصور والخريطة والحلقة"
+      "template": "section",
+      "id": "mooc-part-14-1-p03",
+      "kicker": "الجزء 14 · القسم الأول",
+      "kicker_en": "Part 14 · Section 1",
+      "title": "الباني",
+      "title_en": "The constructor",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "يهيّئ pygame، ثم يحمّل الصور ويبني الخريطة",
+        "ثم يقيس الارتفاع والعرض من الخريطة نفسها"
+      ],
+      "code": "self.height = len(self.map)\nself.width = len(self.map[0])\nself.scale = self.images[0].get_width()",
+      "code_caption": "كل القياسات من الخريطة والصورة الأولى",
+      "narration": "الباني يهيّئ الصنف. يستدعي pygame.init، ثم يحمّل الصور ويبني الخريطة، ثم يقيس الارتفاع والعرض من أبعاد الخريطة نفسها، ويأخذ scale من عرض الصورة الأولى، لأن كل الصور مربّعات بالحجم ذاته.",
+      "reveal_at": "auto",
+      "duration": 21.1
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-14-1-p04",
+      "kicker": "الجزء 14 · القسم الأول",
+      "kicker_en": "Part 14 · Section 1",
+      "title": "حجم النافذة",
+      "title_en": "Sizing the window",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "العرض scale في عدد الأعمدة، والارتفاع scale في عدد الصفوف",
+        "فتناسب الشبكة النافذة تمامًا"
+      ],
+      "code": "window_height = self.scale * self.height\nwindow_width = self.scale * self.width\nself.window = pygame.display.set_mode(\n    (window_width, window_height))",
+      "code_caption": "نافذة بحجم الشبكة، ثم set_caption والحلقة",
+      "narration": "ومن هذه القياسات يحسب حجم النافذة: الارتفاع scale في عدد الصفوف، والعرض scale في عدد الأعمدة. فتناسب الشبكة النافذة تمامًا، ولا يبقى فيها فراغ. ثم يضع عنوان النافذة ويستدعي الحلقة الرئيسية.",
+      "reveal_at": "auto",
+      "duration": 21.533
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-14-1-p05",
+      "kicker": "الجزء 14 · القسم الأول",
+      "kicker_en": "Part 14 · Section 1",
+      "title": "تحميل الصور",
+      "title_en": "Loading images",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "سبع صور، كل واحدة مربّع من مربّعات الشبكة",
+        "والاسم من القائمة ثم ‎.png، والإضافة إلى قائمة الصور"
+      ],
+      "code": "self.images = []\nself.images.append(\n    pygame.image.load(name + \".png\"))",
+      "code_caption": "داخل حلقة على أسماء الصور السبعة",
+      "narration": "تحميل الصور حلقة قصيرة: نبدأ بقائمة فارغة، ثم نمرّ على أسماء الصور السبعة، فنحمّل كل اسم مع ‎.png ونضيفه إلى القائمة. وترتيب الأسماء هو نفسه ترتيب الأرقام في الخريطة، فلا نحتاج إلى غير الموضع.",
+      "reveal_at": "auto",
+      "duration": 19.434
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-14-1-p06",
+      "kicker": "الجزء 14 · القسم الأول",
+      "kicker_en": "Part 14 · Section 1",
+      "title": "الأرقام السبعة",
+      "title_en": "The seven numbers",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "0 أرضية، 1 جدار، 2 هدف، 3 صندوق، 4 روبوت",
+        "و 5 صندوق على هدف، و 6 روبوت على هدف",
+        "والأخيران لا يظهران في الخريطة الأولى"
+      ],
+      "code": "[1, 2, 3, 0, 0, 0, 1, 0, 0,\n 1, 2, 3, 0, 0, 0, 0, 1],",
+      "code_caption": "صفّ فيه هدف وصندوق وأرضية",
+      "narration": "والأرقام سبعة: صفر للأرضية، وواحد للجدار، واثنان للهدف، وثلاثة للصندوق، وأربعة للروبوت. ثم خمسة للصندوق فوق هدف، وستة للروبوت فوق هدف. والعددان الأخيران لا يظهران في الخريطة الأولى.",
+      "reveal_at": "auto",
+      "duration": 22.5
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-14-1-p07",
+      "kicker": "الجزء 14 · القسم الأول",
+      "kicker_en": "Part 14 · Section 1",
+      "title": "الحلقة الرئيسية",
+      "title_en": "The main loop",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "في كل دورة: اقرأ الأحداث، ثم ارسم النافذة",
+        "والحدث الوحيد الآن هو إغلاق النافذة"
+      ],
+      "code": "while True:\n    self.check_events()\n    self.draw_window()",
+      "code_caption": "exit عند QUIT، ثم الخروج من اللعبة",
+      "narration": "الحلقة الرئيسية سطران: في كل دورة نقرأ الأحداث، ثم نرسم النافذة. والحدث الوحيد الذي نتعامل معه الآن هو إغلاق النافذة، فنستدعي exit ونخرج من اللعبة.",
+      "reveal_at": "auto",
+      "duration": 16.833
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-14-1-p08",
+      "kicker": "الجزء 14 · القسم الأول",
+      "kicker_en": "Part 14 · Section 1",
+      "title": "رسم الشبكة",
+      "title_en": "Drawing the grid",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "نمرّ على كل صف، وفي كل صف على كل مربّع",
+        "ونرسم صورة المربّع في موضعه من الشبكة"
+      ],
+      "code": "for y in range(self.height):\n    for x in range(self.width):\n        square = self.map[y][x]\n        self.window.blit(self.images[square],\n            (x * self.scale, y * self.scale))",
+      "code_caption": "الصفّ أولًا للخريطة، والإحداثي x أولًا لـ blit",
+      "narration": "ورسم النافذة يمرّ على الشبكة كلها: صفٌّ صفًّا، وفي كل صف مربّعٌ مربّعًا. نقرأ رقم المربّع من الخريطة، ونرسم صورته في موضعه: الإحداثي x مضروبًا في scale، وكذلك y. ثم flip فيظهر كل شيء.",
+      "reveal_at": "auto",
+      "duration": 22.467
+    },
+    {
+      "template": "takeaway",
+      "id": "mooc-part-14-1-p09",
+      "eyebrow": "ما يبقى معك",
+      "eyebrow_en": "What stays with you",
+      "title": "أربع خطوات للعبة",
+      "title_en": "Four steps to a game",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 16,
+      "items": [
+        "خريطة من الأرقام تصف المستوى كله",
+        "وبانٍ يقيس النافذة من حجم الشبكة",
+        "وصور محمّلة بترتيب الأرقام نفسه",
+        "وحلقة ترسم الشبكة كلها في كل إطار"
+      ],
+      "narration": "خلاصة القسم أربع خطوات: خريطة من الأرقام، وبانٍ يقيس النافذة، وصور محمّلة بترتيب الأرقام، وحلقة ترسم الشبكة كلها في كل إطار.",
+      "reveal_at": "auto",
+      "duration": 15.933
+    },
+    {
+      "template": "closing",
+      "id": "mooc-part-14-1-p10",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الروبوت والصناديق",
+      "title_en": "Robot and Boxes",
+      "title_px": 84,
+      "byline": "الجزء 14 · الروبوت والصناديق",
+      "url": "/book/mooc/part-14/2-robot-and-boxes/",
+      "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
+      "narration": "بهذا تعرض اللعبة حالتها الأولى. في القسم التالي نحرّك الروبوت ونضيف الصناديق، ونبدأ اللعب فعلًا.",
+      "reveal_at": "auto",
+      "duration": 11.3
     }
-   ],
-   "narration": "في هذا الجزء نبني لعبة كاملة: سوكوبان. روبوت على شبكة يدفع الصناديق إلى مواضعها الصحيحة. نبدأ بالخريطة والباني وتحميل الصور، ثم بالحلقة التي ترسم الشبكة.",
-   "reveal_at": "auto",
-   "duration": 16.367
+  ],
+  "provenance": {
+    "page": "content/mooc/part-14--1-game-project.md",
+    "page_commit": "a35d18d166428b2c4b405ef6b14dfe841106d076",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "mooc-part-14-1-p02",
-   "kicker": "الجزء 14 · القسم الأول",
-   "kicker_en": "Part 14 · Section 1",
-   "title": "خريطة اللعبة",
-   "title_en": "The game map",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "الخريطة قائمة ثنائية الأبعاد، صفٌّ لكل صف في الشبكة",
-    "وكل رقم يشير إلى موضع صورة في قائمة الصور"
-   ],
-   "code": "[1, 1, 1, 1, 1, 1, 1, 1, 1,\n 1, 1, 1, 1, 1, 1, 1, 1],\n[1, 0, 0, 1, 0, 0, 1, 0,\n 0, 1, 0, 0, 1, 0, 0, 1],",
-   "code_caption": "أول صفّين من الخريطة: الجدار ثم الأرضية",
-   "narration": "الخريطة قائمة ثنائية الأبعاد: صفٌّ لكل صف في الشبكة، وعددٌ لكل مربّع. والعدد ليس شيئًا في نفسه، بل موضع صورة في قائمة الصور، فتصف الخريطة شكل المستوى كله في سطور قليلة.",
-   "reveal_at": "auto",
-   "duration": 19.533
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-14-1-p03",
-   "kicker": "الجزء 14 · القسم الأول",
-   "kicker_en": "Part 14 · Section 1",
-   "title": "الباني",
-   "title_en": "The constructor",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "يهيّئ pygame، ثم يحمّل الصور ويبني الخريطة",
-    "ثم يقيس الارتفاع والعرض من الخريطة نفسها"
-   ],
-   "code": "self.height = len(self.map)\nself.width = len(self.map[0])\nself.scale = self.images[0].get_width()",
-   "code_caption": "كل القياسات من الخريطة والصورة الأولى",
-   "narration": "الباني يهيّئ الصنف. يستدعي pygame.init، ثم يحمّل الصور ويبني الخريطة، ثم يقيس الارتفاع والعرض من أبعاد الخريطة نفسها، ويأخذ scale من عرض الصورة الأولى، لأن كل الصور مربّعات بالحجم ذاته.",
-   "reveal_at": "auto",
-   "duration": 21.1
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-14-1-p04",
-   "kicker": "الجزء 14 · القسم الأول",
-   "kicker_en": "Part 14 · Section 1",
-   "title": "حجم النافذة",
-   "title_en": "Sizing the window",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "العرض scale في عدد الأعمدة، والارتفاع scale في عدد الصفوف",
-    "فتناسب الشبكة النافذة تمامًا"
-   ],
-   "code": "window_height = self.scale * self.height\nwindow_width = self.scale * self.width\nself.window = pygame.display.set_mode(\n    (window_width, window_height))",
-   "code_caption": "نافذة بحجم الشبكة، ثم set_caption والحلقة",
-   "narration": "ومن هذه القياسات يحسب حجم النافذة: الارتفاع scale في عدد الصفوف، والعرض scale في عدد الأعمدة. فتناسب الشبكة النافذة تمامًا، ولا يبقى فيها فراغ. ثم يضع عنوان النافذة ويستدعي الحلقة الرئيسية.",
-   "reveal_at": "auto",
-   "duration": 21.533
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-14-1-p05",
-   "kicker": "الجزء 14 · القسم الأول",
-   "kicker_en": "Part 14 · Section 1",
-   "title": "تحميل الصور",
-   "title_en": "Loading images",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "سبع صور، كل واحدة مربّع من مربّعات الشبكة",
-    "والاسم من القائمة ثم ‎.png، والإضافة إلى قائمة الصور"
-   ],
-   "code": "self.images = []\nself.images.append(\n    pygame.image.load(name + \".png\"))",
-   "code_caption": "داخل حلقة على أسماء الصور السبعة",
-   "narration": "تحميل الصور حلقة قصيرة: نبدأ بقائمة فارغة، ثم نمرّ على أسماء الصور السبعة، فنحمّل كل اسم مع ‎.png ونضيفه إلى القائمة. وترتيب الأسماء هو نفسه ترتيب الأرقام في الخريطة، فلا نحتاج إلى غير الموضع.",
-   "reveal_at": "auto",
-   "duration": 19.434
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-14-1-p06",
-   "kicker": "الجزء 14 · القسم الأول",
-   "kicker_en": "Part 14 · Section 1",
-   "title": "الأرقام السبعة",
-   "title_en": "The seven numbers",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "0 أرضية، 1 جدار، 2 هدف، 3 صندوق، 4 روبوت",
-    "و 5 صندوق على هدف، و 6 روبوت على هدف",
-    "والأخيران لا يظهران في الخريطة الأولى"
-   ],
-   "code": "[1, 2, 3, 0, 0, 0, 1, 0, 0,\n 1, 2, 3, 0, 0, 0, 0, 1],",
-   "code_caption": "صفّ فيه هدف وصندوق وأرضية",
-   "narration": "والأرقام سبعة: صفر للأرضية، وواحد للجدار، واثنان للهدف، وثلاثة للصندوق، وأربعة للروبوت. ثم خمسة للصندوق فوق هدف، وستة للروبوت فوق هدف. والعددان الأخيران لا يظهران في الخريطة الأولى.",
-   "reveal_at": "auto",
-   "duration": 22.5
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-14-1-p07",
-   "kicker": "الجزء 14 · القسم الأول",
-   "kicker_en": "Part 14 · Section 1",
-   "title": "الحلقة الرئيسية",
-   "title_en": "The main loop",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "في كل دورة: اقرأ الأحداث، ثم ارسم النافذة",
-    "والحدث الوحيد الآن هو إغلاق النافذة"
-   ],
-   "code": "while True:\n    self.check_events()\n    self.draw_window()",
-   "code_caption": "exit عند QUIT، ثم الخروج من اللعبة",
-   "narration": "الحلقة الرئيسية سطران: في كل دورة نقرأ الأحداث، ثم نرسم النافذة. والحدث الوحيد الذي نتعامل معه الآن هو إغلاق النافذة، فنستدعي exit ونخرج من اللعبة.",
-   "reveal_at": "auto",
-   "duration": 16.833
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-14-1-p08",
-   "kicker": "الجزء 14 · القسم الأول",
-   "kicker_en": "Part 14 · Section 1",
-   "title": "رسم الشبكة",
-   "title_en": "Drawing the grid",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "نمرّ على كل صف، وفي كل صف على كل مربّع",
-    "ونرسم صورة المربّع في موضعه من الشبكة"
-   ],
-   "code": "for y in range(self.height):\n    for x in range(self.width):\n        square = self.map[y][x]\n        self.window.blit(self.images[square],\n            (x * self.scale, y * self.scale))",
-   "code_caption": "الصفّ أولًا للخريطة، والإحداثي x أولًا لـ blit",
-   "narration": "ورسم النافذة يمرّ على الشبكة كلها: صفٌّ صفًّا، وفي كل صف مربّعٌ مربّعًا. نقرأ رقم المربّع من الخريطة، ونرسم صورته في موضعه: الإحداثي x مضروبًا في scale، وكذلك y. ثم flip فيظهر كل شيء.",
-   "reveal_at": "auto",
-   "duration": 22.467
-  },
-  {
-   "template": "takeaway",
-   "id": "mooc-part-14-1-p09",
-   "eyebrow": "ما يبقى معك",
-   "eyebrow_en": "What stays with you",
-   "title": "أربع خطوات للعبة",
-   "title_en": "Four steps to a game",
-   "title_px": 76,
-   "item_px": 34,
-   "item_pad": 16,
-   "items": [
-    "خريطة من الأرقام تصف المستوى كله",
-    "وبانٍ يقيس النافذة من حجم الشبكة",
-    "وصور محمّلة بترتيب الأرقام نفسه",
-    "وحلقة ترسم الشبكة كلها في كل إطار"
-   ],
-   "narration": "خلاصة القسم أربع خطوات: خريطة من الأرقام، وبانٍ يقيس النافذة، وصور محمّلة بترتيب الأرقام، وحلقة ترسم الشبكة كلها في كل إطار.",
-   "reveal_at": "auto",
-   "duration": 15.933
-  },
-  {
-   "template": "closing",
-   "id": "mooc-part-14-1-p10",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "الروبوت والصناديق",
-   "title_en": "Robot and Boxes",
-   "title_px": 84,
-   "byline": "الجزء 14 · الروبوت والصناديق",
-   "url": "/book/mooc/part-14/2-robot-and-boxes/",
-   "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "narration": "بهذا تعرض اللعبة حالتها الأولى. في القسم التالي نحرّك الروبوت ونضيف الصناديق، ونبدأ اللعب فعلًا.",
-   "reveal_at": "auto",
-   "duration": 11.3
-  }
- ],
- "provenance": {
-  "page": "content/mooc/part-14--1-game-project.md",
-  "page_commit": "a35d18d166428b2c4b405ef6b14dfe841106d076",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

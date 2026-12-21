@@ -1,118 +1,118 @@
 {
- "id": "mathematics-for-cs/21-1-gamblers-ruin",
- "book": "mathematics-for-cs",
- "title": "Gambler’s Ruin (خراب الميسر)",
- "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
- "head_right": "Chapter 21 · Random Walks (الفصل الحادي والعشرون: المشي العشوائي)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 6.46
- },
- "scenes": [
-  {
-   "template": "section",
-   "id": "mcs-21-1-gamblers-ruin-p01",
-   "kicker": "خطّ ورأسمال",
-   "kicker_en": "A line and a bankroll",
-   "title": "خطوة دولار",
-   "title_en": "A one-dollar step",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "الموضع على الخطّ هو رأس المال",
-    "الكسب خطوة يمينًا والخسارة يسارًا",
-    "والرهانات مستقلة"
-   ],
-   "reveal_at": "auto",
-   "duration": 26.069,
-   "narration": "ميسر يبدأ برأسمال قدره n دولارًا ويراهن دولارًا في كل مرّة. ننمذج ذلك مشيًا عشوائيًّا على الأعداد الصحيحة: الموضع هو رأس المال، والكسب خطوة إلى اليمين، والخسارة خطوة إلى اليسار. ولكل رهان الاحتمال نفسه، والرهانات مستقلة."
+  "id": "mathematics-for-cs/21-1-gamblers-ruin",
+  "book": "mathematics-for-cs",
+  "title": "Gambler’s Ruin (خراب الميسر)",
+  "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+  "head_right": "Chapter 21 · Random Walks (الفصل الحادي والعشرون: المشي العشوائي)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "mcs-21-1-gamblers-ruin-p02",
-   "kicker": "حدّان",
-   "kicker_en": "Two barriers",
-   "title": "صفر والهدف",
-   "title_en": "Zero and the target",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "يلعب حتى ينفد المال أو يبلغ الهدف",
-    "وبلوغ صفر خراب",
-    "وبلوغ الهدف فوز"
-   ],
-   "reveal_at": "auto",
-   "duration": 21.907,
-   "narration": "يلعب الميسر حتى ينفد ماله أو يبلغ رأسماله هدفًا محدّدًا. فالمشي له حدّان: الصفر والهدف، وينتهي عند بلوغ أحدهما. وبلوغ الصفر خراب، وبلوغ الهدف فوز بالربح المقصود. والسؤال: ما احتمال الفوز؟"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 6.46
   },
-  {
-   "template": "section",
-   "id": "mcs-21-1-gamblers-ruin-p03",
-   "kicker": "الاحتمال",
-   "kicker_en": "The probability",
-   "title": "الحدّان يحكمان",
-   "title_en": "The barriers decide",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "إذا كان الرهان عادلًا فالاحتمال نسبة البداية",
-    "وإن كان غير عادل تغيّرت النسبة",
-    "فالرهانات الطويلة تخسر"
-   ],
-   "reveal_at": "auto",
-   "duration": 23.831,
-   "narration": "إذا كان الرهان عادلًا، فاحتمال الفوز هو نسبة رأسمالك إلى الهدف: من يبدأ بعشرة من مئة يفوز بعُشر. وإن كان الرهان غير عادل لصالح الخصم قلّ الاحتمال كثيرًا. فالميسر الذي يلعب كثيرًا ينتهي إلى الخراب، وهذا معنى اسم المسألة."
+  "scenes": [
+    {
+      "template": "section",
+      "id": "mcs-21-1-gamblers-ruin-p01",
+      "kicker": "خطّ ورأسمال",
+      "kicker_en": "A line and a bankroll",
+      "title": "خطوة دولار",
+      "title_en": "A one-dollar step",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "الموضع على الخطّ هو رأس المال",
+        "الكسب خطوة يمينًا والخسارة يسارًا",
+        "والرهانات مستقلة"
+      ],
+      "reveal_at": "auto",
+      "duration": 26.069,
+      "narration": "ميسر يبدأ برأسمال قدره n دولارًا ويراهن دولارًا في كل مرّة. ننمذج ذلك مشيًا عشوائيًّا على الأعداد الصحيحة: الموضع هو رأس المال، والكسب خطوة إلى اليمين، والخسارة خطوة إلى اليسار. ولكل رهان الاحتمال نفسه، والرهانات مستقلة."
+    },
+    {
+      "template": "section",
+      "id": "mcs-21-1-gamblers-ruin-p02",
+      "kicker": "حدّان",
+      "kicker_en": "Two barriers",
+      "title": "صفر والهدف",
+      "title_en": "Zero and the target",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "يلعب حتى ينفد المال أو يبلغ الهدف",
+        "وبلوغ صفر خراب",
+        "وبلوغ الهدف فوز"
+      ],
+      "reveal_at": "auto",
+      "duration": 21.907,
+      "narration": "يلعب الميسر حتى ينفد ماله أو يبلغ رأسماله هدفًا محدّدًا. فالمشي له حدّان: الصفر والهدف، وينتهي عند بلوغ أحدهما. وبلوغ الصفر خراب، وبلوغ الهدف فوز بالربح المقصود. والسؤال: ما احتمال الفوز؟"
+    },
+    {
+      "template": "section",
+      "id": "mcs-21-1-gamblers-ruin-p03",
+      "kicker": "الاحتمال",
+      "kicker_en": "The probability",
+      "title": "الحدّان يحكمان",
+      "title_en": "The barriers decide",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "إذا كان الرهان عادلًا فالاحتمال نسبة البداية",
+        "وإن كان غير عادل تغيّرت النسبة",
+        "فالرهانات الطويلة تخسر"
+      ],
+      "reveal_at": "auto",
+      "duration": 23.831,
+      "narration": "إذا كان الرهان عادلًا، فاحتمال الفوز هو نسبة رأسمالك إلى الهدف: من يبدأ بعشرة من مئة يفوز بعُشر. وإن كان الرهان غير عادل لصالح الخصم قلّ الاحتمال كثيرًا. فالميسر الذي يلعب كثيرًا ينتهي إلى الخراب، وهذا معنى اسم المسألة."
+    },
+    {
+      "template": "takeaway",
+      "id": "mcs-21-1-gamblers-ruin-p04",
+      "eyebrow": "خلاصة القسم",
+      "eyebrow_en": "What stays with you",
+      "title": "حدّان ورأسمال",
+      "title_en": "Two barriers",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "المشي بين صفر وهدف",
+        "والاحتمال نسبة الرأسمال إن كان عادلًا",
+        "والرهان غير العادل يقصّر العمر"
+      ],
+      "reveal_at": "auto",
+      "duration": 21.648,
+      "narration": "الخلاصة: خراب الميسر مشي عشوائي بين حدّي الصفر والهدف، ورأس المال هو موضعه. فإن كان الرهان عادلًا كان احتمال الفوز نسبة رأسماله إلى الهدف، وإلا قلّ. ولهذا لا ينجو من يلعب طويلًا برأسمال صغير."
+    },
+    {
+      "template": "closing",
+      "id": "mcs-21-1-gamblers-ruin-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المشي العشوائي على الرسوم البيانية",
+      "title_en": "Random Walks on Graphs",
+      "title_px": 78,
+      "byline": "القسم ٢١٫٢ · المشي العشوائي على الرسوم البيانية",
+      "url": "/book/mathematics-for-cs/ch21-random-walks/sec-random-walks-on-graphs/",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 3.0)",
+      "narration": "في الصفحة التالية المشي العشوائي على الرسوم البيانية.",
+      "reveal_at": "auto",
+      "duration": 8.631
+    }
+  ],
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch21-random-walks--sec-gamblers-ruin.md",
+    "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
   },
-  {
-   "template": "takeaway",
-   "id": "mcs-21-1-gamblers-ruin-p04",
-   "eyebrow": "خلاصة القسم",
-   "eyebrow_en": "What stays with you",
-   "title": "حدّان ورأسمال",
-   "title_en": "Two barriers",
-   "title_px": 92,
-   "item_px": 38,
-   "item_pad": 20,
-   "items": [
-    "المشي بين صفر وهدف",
-    "والاحتمال نسبة الرأسمال إن كان عادلًا",
-    "والرهان غير العادل يقصّر العمر"
-   ],
-   "reveal_at": "auto",
-   "duration": 21.648,
-   "narration": "الخلاصة: خراب الميسر مشي عشوائي بين حدّي الصفر والهدف، ورأس المال هو موضعه. فإن كان الرهان عادلًا كان احتمال الفوز نسبة رأسماله إلى الهدف، وإلا قلّ. ولهذا لا ينجو من يلعب طويلًا برأسمال صغير."
-  },
-  {
-   "template": "closing",
-   "id": "mcs-21-1-gamblers-ruin-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "المشي العشوائي على الرسوم البيانية",
-   "title_en": "Random Walks on Graphs",
-   "title_px": 78,
-   "byline": "القسم ٢١٫٢ · المشي العشوائي على الرسوم البيانية",
-   "url": "/book/mathematics-for-cs/ch21-random-walks/sec-random-walks-on-graphs/",
-   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
-   "narration": "في الصفحة التالية المشي العشوائي على الرسوم البيانية.",
-   "reveal_at": "auto",
-   "duration": 8.631
-  }
- ],
- "provenance": {
-  "page": "content/mathematics-for-cs/ch21-random-walks--sec-gamblers-ruin.md",
-  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

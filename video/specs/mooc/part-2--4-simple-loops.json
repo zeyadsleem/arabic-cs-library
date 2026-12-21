@@ -1,195 +1,195 @@
 {
- "id": "mooc/part-2--4-simple-loops",
- "book": "mooc",
- "title": "Simple Loops (الحلقات البسيطة)",
- "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
- "head_right": "Part 2 · Programming Terminology (الجزء 2 · مصطلحات البرمجة)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 3.6
- },
- "scenes": [
-  {
-   "template": "title",
-   "id": "mooc-part-2-4-p01",
-   "eyebrow": "التكرار",
-   "eyebrow_en": "Iteration",
-   "title": "الحلقات البسيطة",
-   "title_en": "Simple Loops",
-   "title_px": 96,
-   "byline": "الجزء 2 · القسم الرابع · الحلقات البسيطة",
-   "lede": "كتلة تعيد نفسها ما دام الشرط صحيحًا، وأمر يوقفها من داخلها.",
-   "stats": [
+  "id": "mooc/part-2--4-simple-loops",
+  "book": "mooc",
+  "title": "Simple Loops (الحلقات البسيطة)",
+  "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+  "head_right": "Part 2 · Programming Terminology (الجزء 2 · مصطلحات البرمجة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.6
+  },
+  "scenes": [
     {
-     "value": "1",
-     "label": "شرط يحكم الحلقة"
+      "template": "title",
+      "id": "mooc-part-2-4-p01",
+      "eyebrow": "التكرار",
+      "eyebrow_en": "Iteration",
+      "title": "الحلقات البسيطة",
+      "title_en": "Simple Loops",
+      "title_px": 96,
+      "byline": "الجزء 2 · القسم الرابع · الحلقات البسيطة",
+      "lede": "كتلة تعيد نفسها ما دام الشرط صحيحًا، وأمر يوقفها من داخلها.",
+      "stats": [
+        {
+          "value": "1",
+          "label": "شرط يحكم الحلقة"
+        },
+        {
+          "value": "1",
+          "label": "أمر يوقفها فورًا"
+        },
+        {
+          "value": "0",
+          "label": "حدّ لعدد التكرارات"
+        }
+      ],
+      "narration": "الجمل الشرطية تختار، والحلقات تكرّر. والحلقة البسيطة في بايثون تبدأ بشرط، وتعيد الكتلة التي تحته ما دام الشرط صحيحًا. وبها يتوقف برنامجك عن أن يكون خطًّا مستقيمًا، ويصير قادرًا على انتظار المستخدم إلى ما لا نهاية.",
+      "reveal_at": "auto",
+      "duration": 22.93
     },
     {
-     "value": "1",
-     "label": "أمر يوقفها فورًا"
+      "template": "section",
+      "id": "mooc-part-2-4-p02",
+      "kicker": "الجزء 2 · القسم الرابع",
+      "kicker_en": "Part 2 · Section 4",
+      "title": "الحلقة والشرط",
+      "title_en": "The while loop",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "while تفحص الشرط قبل كل دورة",
+        "والكتلة تُعاد ما دام صحيحًا",
+        "وشرط دائم الصحة حلقة لا تنتهي"
+      ],
+      "narration": "الحلقة تبدأ بالكلمة while ثم شرط ثم نقطتان، وتعيد الكتلة ما دام الشرط صحيحًا، وتفحصه قبل كل دورة. وإن كان الشرط صحيحًا دائمًا فلا تنتهي الحلقة أبدًا، ولهذا نحتاج إلى طريقة للخروج من داخلها.",
+      "code": "while True:\n    number = int(input(\"A number, -1 to quit: \"))\n    if number == -1:\n        break\n    print(number ** 2)\n\nprint(\"Thanks and bye!\")",
+      "code_caption": "الحلقة تنتهي بأمر من داخلها",
+      "reveal_at": "auto",
+      "duration": 21.66
     },
     {
-     "value": "0",
-     "label": "حدّ لعدد التكرارات"
+      "template": "section",
+      "id": "mooc-part-2-4-p03",
+      "kicker": "الجزء 2 · القسم الرابع",
+      "kicker_en": "Part 2 · Section 4",
+      "title": "الأمر break",
+      "title_en": "The break command",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "break يخرج من الحلقة فورًا",
+        "وما بعده في الحلقة لا يُنفَّذ",
+        "والسطر بعد الحلقة يكمل عاديًا"
+      ],
+      "narration": "الأمر break يوقف الحلقة في اللحظة التي يُنفَّذ فيها، ويتجاوز ما بقي من الكتلة، ويكمل البرنامج من أول سطر بعد الحلقة. وبه نكتب حلقة شرطها صحيح دائمًا، ونضع شرط الخروج في داخلها حيث نستطيع أن نفحص المُدخَل نفسه.",
+      "code": "number = int(input(\"A number, -1 to quit: \"))\n\nwhile True:\n    if number == -1:\n        break\n    print(number ** 2)\n\nprint(\"Thanks and bye!\")",
+      "code_caption": "القراءة خارج الحلقة تعيد الطباعة نفسها",
+      "reveal_at": "auto",
+      "duration": 24.2
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-2-4-p04",
+      "kicker": "الجزء 2 · القسم الرابع",
+      "kicker_en": "Part 2 · Section 4",
+      "title": "متغيّرات مساعدة",
+      "title_en": "Helper variables",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "متغيّر يعدّ المحاولات",
+        "ومتغيّر يسجّل النجاح",
+        "والحلقة تنتهي بأول الشرطين"
+      ],
+      "narration": "كثير من الحلقات تحتاج متغيّرًا مساعدًا خارجها: عدّاد يزيد في كل دورة، أو علامة تسجّل هل نجح المستخدم. وبتلك العلامة تنتهي الحلقة إما بنجاح وإما باستنفاد المحاولات، ثم يقرّر ما بعد الحلقة ما يُطبع.",
+      "code": "attempts = 0\n\nwhile True:\n    code = input(\"Please type in your PIN: \")\n    attempts += 1\n\n    if code == \"1234\":\n        success = True\n        break\n    if attempts == 3:\n        success = False\n        break",
+      "code_caption": "عدّاد ومحاولات محدودة",
+      "reveal_at": "auto",
+      "duration": 21.66
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-2-4-p05",
+      "kicker": "الجزء 2 · القسم الرابع",
+      "kicker_en": "Part 2 · Section 4",
+      "title": "الطباعة للتصحيح",
+      "title_en": "Printing to debug",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "اطبع قيمة العدّاد في كل دورة",
+        "واطبع نتيجة كل شرط",
+        "فترى أين ينحرف البرنامج"
+      ],
+      "narration": "حين تتصرف الحلقة على غير المتوقع، أضف أوامر طباعة داخل الكتلة: قيمة العدّاد، ونتيجة كل شرط. فترى تسلسل القيم كما جرى فعلًا، لا كما تظنّ. ثم احذف هذه السطور بعد أن تجد السبب.",
+      "code": "while True:\n    code = input(\"Please type in your PIN: \")\n    attempts += 1\n    print(\"attempts:\", attempts)\n    print(\"at the limit:\", attempts == 3)",
+      "code_caption": "سطران يكشفان ما يجري",
+      "reveal_at": "auto",
+      "duration": 21.02
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-2-4-p06",
+      "kicker": "الجزء 2 · القسم الرابع",
+      "kicker_en": "Part 2 · Section 4",
+      "title": "التراكم في سلسلة",
+      "title_en": "Building a string",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "ابدأ بسلسلة فارغة",
+        "وأضف في كل دورة",
+        "فتجمع ما كتبه المستخدم"
+      ],
+      "narration": "المتغيّر المساعد لا يكون عددًا دائمًا: يمكن أن يبدأ بسلسلة فارغة، ثم نضيف إليها في كل دورة ما كتبه المستخدم مع فاصلة. فيتجمّع سجلّ كامل لما جرى في الحلقة، نطبعه مرة واحدة بعد انتهائها.",
+      "code": "codes = \"\"\n\nwhile True:\n    code = input(\"Please type in your PIN: \")\n    codes += code + \", \"\n    if code == \"1234\":\n        break\n\nprint(\"You typed:\", codes)",
+      "code_caption": "سلسلة تنمو دورة بعد دورة",
+      "reveal_at": "auto",
+      "duration": 21.66
+    },
+    {
+      "template": "takeaway",
+      "id": "mooc-part-2-4-p07",
+      "eyebrow": "ما يبقى معك",
+      "eyebrow_en": "What stays with you",
+      "title": "أربع عادات للحلقة",
+      "title_en": "Four habits of a loop",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 16,
+      "items": [
+        "شرط واضح أو خروج بأمر",
+        "وعدّاد للحدّ الأقصى",
+        "وطباعة عند الحاجة",
+        "وتجميع النتائج في متغيّر"
+      ],
+      "narration": "خلاصة: حلقة بشرط واضح أو بخروج من داخلها، وعدّاد يحمي من الدوران بلا نهاية، وطباعة عند الحاجة للتصحيح، ومتغيّر يجمع النتيجة. بهذه العادات تصير الحلقة أداة آمنة.",
+      "reveal_at": "auto",
+      "duration": 17.2
+    },
+    {
+      "template": "closing",
+      "id": "mooc-part-2-4-p08",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الحلقات مع الشروط",
+      "title_en": "Loops with Conditions",
+      "title_px": 84,
+      "byline": "الفيديو الثالث · الحلقات مع الشروط",
+      "url": "/book/mooc/part-3/1-loops-with-conditions/",
+      "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
+      "narration": "في الجزء الثالث نبدأ من الحلقة نفسها: التهيئة والشرط والتحديث، وكيف نكتب شرطًا لا يدور بلا نهاية.",
+      "reveal_at": "auto",
+      "duration": 10.83
     }
-   ],
-   "narration": "الجمل الشرطية تختار، والحلقات تكرّر. والحلقة البسيطة في بايثون تبدأ بشرط، وتعيد الكتلة التي تحته ما دام الشرط صحيحًا. وبها يتوقف برنامجك عن أن يكون خطًّا مستقيمًا، ويصير قادرًا على انتظار المستخدم إلى ما لا نهاية.",
-   "reveal_at": "auto",
-   "duration": 22.93
+  ],
+  "provenance": {
+    "page": "content/mooc/part-2--4-simple-loops.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "mooc-part-2-4-p02",
-   "kicker": "الجزء 2 · القسم الرابع",
-   "kicker_en": "Part 2 · Section 4",
-   "title": "الحلقة والشرط",
-   "title_en": "The while loop",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "while تفحص الشرط قبل كل دورة",
-    "والكتلة تُعاد ما دام صحيحًا",
-    "وشرط دائم الصحة حلقة لا تنتهي"
-   ],
-   "narration": "الحلقة تبدأ بالكلمة while ثم شرط ثم نقطتان، وتعيد الكتلة ما دام الشرط صحيحًا، وتفحصه قبل كل دورة. وإن كان الشرط صحيحًا دائمًا فلا تنتهي الحلقة أبدًا، ولهذا نحتاج إلى طريقة للخروج من داخلها.",
-   "code": "while True:\n    number = int(input(\"A number, -1 to quit: \"))\n    if number == -1:\n        break\n    print(number ** 2)\n\nprint(\"Thanks and bye!\")",
-   "code_caption": "الحلقة تنتهي بأمر من داخلها",
-   "reveal_at": "auto",
-   "duration": 21.66
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-2-4-p03",
-   "kicker": "الجزء 2 · القسم الرابع",
-   "kicker_en": "Part 2 · Section 4",
-   "title": "الأمر break",
-   "title_en": "The break command",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "break يخرج من الحلقة فورًا",
-    "وما بعده في الحلقة لا يُنفَّذ",
-    "والسطر بعد الحلقة يكمل عاديًا"
-   ],
-   "narration": "الأمر break يوقف الحلقة في اللحظة التي يُنفَّذ فيها، ويتجاوز ما بقي من الكتلة، ويكمل البرنامج من أول سطر بعد الحلقة. وبه نكتب حلقة شرطها صحيح دائمًا، ونضع شرط الخروج في داخلها حيث نستطيع أن نفحص المُدخَل نفسه.",
-   "code": "number = int(input(\"A number, -1 to quit: \"))\n\nwhile True:\n    if number == -1:\n        break\n    print(number ** 2)\n\nprint(\"Thanks and bye!\")",
-   "code_caption": "القراءة خارج الحلقة تعيد الطباعة نفسها",
-   "reveal_at": "auto",
-   "duration": 24.2
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-2-4-p04",
-   "kicker": "الجزء 2 · القسم الرابع",
-   "kicker_en": "Part 2 · Section 4",
-   "title": "متغيّرات مساعدة",
-   "title_en": "Helper variables",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "متغيّر يعدّ المحاولات",
-    "ومتغيّر يسجّل النجاح",
-    "والحلقة تنتهي بأول الشرطين"
-   ],
-   "narration": "كثير من الحلقات تحتاج متغيّرًا مساعدًا خارجها: عدّاد يزيد في كل دورة، أو علامة تسجّل هل نجح المستخدم. وبتلك العلامة تنتهي الحلقة إما بنجاح وإما باستنفاد المحاولات، ثم يقرّر ما بعد الحلقة ما يُطبع.",
-   "code": "attempts = 0\n\nwhile True:\n    code = input(\"Please type in your PIN: \")\n    attempts += 1\n\n    if code == \"1234\":\n        success = True\n        break\n    if attempts == 3:\n        success = False\n        break",
-   "code_caption": "عدّاد ومحاولات محدودة",
-   "reveal_at": "auto",
-   "duration": 21.66
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-2-4-p05",
-   "kicker": "الجزء 2 · القسم الرابع",
-   "kicker_en": "Part 2 · Section 4",
-   "title": "الطباعة للتصحيح",
-   "title_en": "Printing to debug",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "اطبع قيمة العدّاد في كل دورة",
-    "واطبع نتيجة كل شرط",
-    "فترى أين ينحرف البرنامج"
-   ],
-   "narration": "حين تتصرف الحلقة على غير المتوقع، أضف أوامر طباعة داخل الكتلة: قيمة العدّاد، ونتيجة كل شرط. فترى تسلسل القيم كما جرى فعلًا، لا كما تظنّ. ثم احذف هذه السطور بعد أن تجد السبب.",
-   "code": "while True:\n    code = input(\"Please type in your PIN: \")\n    attempts += 1\n    print(\"attempts:\", attempts)\n    print(\"at the limit:\", attempts == 3)",
-   "code_caption": "سطران يكشفان ما يجري",
-   "reveal_at": "auto",
-   "duration": 21.02
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-2-4-p06",
-   "kicker": "الجزء 2 · القسم الرابع",
-   "kicker_en": "Part 2 · Section 4",
-   "title": "التراكم في سلسلة",
-   "title_en": "Building a string",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "ابدأ بسلسلة فارغة",
-    "وأضف في كل دورة",
-    "فتجمع ما كتبه المستخدم"
-   ],
-   "narration": "المتغيّر المساعد لا يكون عددًا دائمًا: يمكن أن يبدأ بسلسلة فارغة، ثم نضيف إليها في كل دورة ما كتبه المستخدم مع فاصلة. فيتجمّع سجلّ كامل لما جرى في الحلقة، نطبعه مرة واحدة بعد انتهائها.",
-   "code": "codes = \"\"\n\nwhile True:\n    code = input(\"Please type in your PIN: \")\n    codes += code + \", \"\n    if code == \"1234\":\n        break\n\nprint(\"You typed:\", codes)",
-   "code_caption": "سلسلة تنمو دورة بعد دورة",
-   "reveal_at": "auto",
-   "duration": 21.66
-  },
-  {
-   "template": "takeaway",
-   "id": "mooc-part-2-4-p07",
-   "eyebrow": "ما يبقى معك",
-   "eyebrow_en": "What stays with you",
-   "title": "أربع عادات للحلقة",
-   "title_en": "Four habits of a loop",
-   "title_px": 76,
-   "item_px": 34,
-   "item_pad": 16,
-   "items": [
-    "شرط واضح أو خروج بأمر",
-    "وعدّاد للحدّ الأقصى",
-    "وطباعة عند الحاجة",
-    "وتجميع النتائج في متغيّر"
-   ],
-   "narration": "خلاصة: حلقة بشرط واضح أو بخروج من داخلها، وعدّاد يحمي من الدوران بلا نهاية، وطباعة عند الحاجة للتصحيح، ومتغيّر يجمع النتيجة. بهذه العادات تصير الحلقة أداة آمنة.",
-   "reveal_at": "auto",
-   "duration": 17.2
-  },
-  {
-   "template": "closing",
-   "id": "mooc-part-2-4-p08",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "الحلقات مع الشروط",
-   "title_en": "Loops with Conditions",
-   "title_px": 84,
-   "byline": "الفيديو الثالث · الحلقات مع الشروط",
-   "url": "/book/mooc/part-3/1-loops-with-conditions/",
-   "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "narration": "في الجزء الثالث نبدأ من الحلقة نفسها: التهيئة والشرط والتحديث، وكيف نكتب شرطًا لا يدور بلا نهاية.",
-   "reveal_at": "auto",
-   "duration": 10.83
-  }
- ],
- "provenance": {
-  "page": "content/mooc/part-2--4-simple-loops.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

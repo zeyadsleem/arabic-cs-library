@@ -1,148 +1,148 @@
 {
- "id": "mooc/part-7--5-creating-modules",
- "book": "mooc",
- "title": "Creating Modules (إنشاء وحداتك الخاصة)",
- "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
- "head_right": "Part 7 · Modules (الجزء 7 · الوحدات)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 3.6
- },
- "scenes": [
-  {
-   "template": "title",
-   "id": "mooc-part-7-5-p01",
-   "eyebrow": "ملفك وحدة",
-   "eyebrow_en": "Your file is a module",
-   "title": "إنشاء وحداتك الخاصة",
-   "title_en": "Creating Modules",
-   "title_px": 96,
-   "byline": "الجزء 7 · القسم الخامس · إنشاء وحداتك الخاصة",
-   "lede": "أي ملف شيفرة صحيحة يصير وحدة تستوردها، بشرط أن تحمي شيفرتك الرئيسية.",
-   "stats": [
+  "id": "mooc/part-7--5-creating-modules",
+  "book": "mooc",
+  "title": "Creating Modules (إنشاء وحداتك الخاصة)",
+  "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+  "head_right": "Part 7 · Modules (الجزء 7 · الوحدات)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.6
+  },
+  "scenes": [
     {
-     "value": "1",
-     "label": "ملف يصير وحدة"
+      "template": "title",
+      "id": "mooc-part-7-5-p01",
+      "eyebrow": "ملفك وحدة",
+      "eyebrow_en": "Your file is a module",
+      "title": "إنشاء وحداتك الخاصة",
+      "title_en": "Creating Modules",
+      "title_px": 96,
+      "byline": "الجزء 7 · القسم الخامس · إنشاء وحداتك الخاصة",
+      "lede": "أي ملف شيفرة صحيحة يصير وحدة تستوردها، بشرط أن تحمي شيفرتك الرئيسية.",
+      "stats": [
+        {
+          "value": "1",
+          "label": "ملف يصير وحدة"
+        },
+        {
+          "value": "2",
+          "label": "طريقتان للاستيراد"
+        },
+        {
+          "value": "0",
+          "label": "تنفيذ لشيفرة عند الاستيراد"
+        }
+      ],
+      "narration": "استوردت وحدات من المكتبة القياسية، والآن تكتب وحدتك: أي ملف يحتوي شيفرة بايثون صحيحة يمكن استيراده. وبذلك تقسّم برنامجك إلى ملفات، وتعيد استخدام دوالك في برامج أخرى بلا نسخ ولصق.",
+      "reveal_at": "auto",
+      "duration": 19.11
     },
     {
-     "value": "2",
-     "label": "طريقتان للاستيراد"
+      "template": "section",
+      "id": "mooc-part-7-5-p02",
+      "kicker": "الجزء 7 · القسم الخامس",
+      "kicker_en": "Part 7 · Section 5",
+      "title": "الاستيراد",
+      "title_en": "Importing",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "استورد الملف باسمه",
+        "وصل إلى دواله بنقطة",
+        "أو استورد الدوال وحدها"
+      ],
+      "narration": "لتستورد ملفًا، اكتب import ثم اسم الملف بلا امتداد، ثم اصل إلى دواله باسم الملف ونقطة ثم اسم الدالة. وإن أردت أسماء أقصر، فاستورد الدوال نفسها بـ from ثم اسم الملف ثم import ثم أسماء الدوال.",
+      "code": "import words\n\nprint(words.first_word(\"Sheila sells seashells\"))\n\nfrom words import last_word\nprint(last_word(\"Sheila sells seashells\"))",
+      "code_caption": "الوحدة كلها، ثم دالة منها",
+      "reveal_at": "auto",
+      "duration": 22.93
     },
     {
-     "value": "0",
-     "label": "تنفيذ لشيفرة عند الاستيراد"
+      "template": "section",
+      "id": "mooc-part-7-5-p03",
+      "kicker": "الجزء 7 · القسم الخامس",
+      "kicker_en": "Part 7 · Section 5",
+      "title": "تلميحات النوع",
+      "title_en": "Type hints",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "التلميح يعلن نوع المعامل",
+        "ويعلن نوع القيمة المعادة",
+        "والمحرر يستفيد منه في الوحدة"
+      ],
+      "narration": "حين تستخدم وحدات، تصير تلميحات النوع مفيدة أكثر: تكتب بعد المعامل نوعه، وبعد القوسين نوع القيمة المعادة. والمحرر الذي يدعم التلميحات يعرض لك ما تتوقعه الدالة وأنت تكتب، فتقلّ الأخطاء قبل أن تشغّل البرنامج.",
+      "reveal_at": "auto",
+      "duration": 21.66
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-7-5-p04",
+      "kicker": "الجزء 7 · القسم الخامس",
+      "kicker_en": "Part 7 · Section 5",
+      "title": "احمِ شيفرتك الرئيسية",
+      "title_en": "Protect your main code",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "الاستيراد ينفّذ الشيفرة غير المحمية",
+        "فاحطها في كتلة شرطية",
+        "فلا تعمل إلا عند التشغيل المباشر"
+      ],
+      "narration": "حين تستورد وحدة، تُنفَّذ كل شيفرة فيها ليست داخل دالة. فإن كان الملف يجرب دواله في آخره، عملت تلك التجارب عند كل استيراد. والحل أن تضع شيفرة التجربة داخل كتلة شرطية تتحقق من اسم البرنامج، فلا تعمل إلا حين تشغّل الملف مباشرة.",
+      "reveal_at": "auto",
+      "duration": 26.75
+    },
+    {
+      "template": "takeaway",
+      "id": "mooc-part-7-5-p05",
+      "eyebrow": "ما يبقى معك",
+      "eyebrow_en": "What stays with you",
+      "title": "ثلاث قواعد للوحدة",
+      "title_en": "Three rules for a module",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 16,
+      "items": [
+        "ملف واحد شيفرة صحيحة",
+        "ودوال بلا شيفرة عائمة",
+        "وحمية الكتلة الشرطية"
+      ],
+      "narration": "خلاصة: الملف الذي يحوي شيفرة صحيحة وحدة، ودواله تُستورد بأسمائها، وشيفرة التجربة تُحمى بكتلة شرطية. وبهذه الثلاث تصير شيفرتك مكتبة صغيرة تعود إليها.",
+      "reveal_at": "auto",
+      "duration": 14.65
+    },
+    {
+      "template": "closing",
+      "id": "mooc-part-7-5-p06",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المزيد من ميزات Python",
+      "title_en": "More Features",
+      "title_px": 84,
+      "byline": "المزيد من ميزات Python",
+      "url": "/book/mooc/part-7/6-more-features/",
+      "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
+      "narration": "في الصفحة التالية ميزات صغيرة تفيد في الكتابة اليومية، من الشرط في سطر إلى معاملات متغيّرة.",
+      "reveal_at": "auto",
+      "duration": 10.19
     }
-   ],
-   "narration": "استوردت وحدات من المكتبة القياسية، والآن تكتب وحدتك: أي ملف يحتوي شيفرة بايثون صحيحة يمكن استيراده. وبذلك تقسّم برنامجك إلى ملفات، وتعيد استخدام دوالك في برامج أخرى بلا نسخ ولصق.",
-   "reveal_at": "auto",
-   "duration": 19.11
+  ],
+  "provenance": {
+    "page": "content/mooc/part-7--5-creating-modules.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "mooc-part-7-5-p02",
-   "kicker": "الجزء 7 · القسم الخامس",
-   "kicker_en": "Part 7 · Section 5",
-   "title": "الاستيراد",
-   "title_en": "Importing",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "استورد الملف باسمه",
-    "وصل إلى دواله بنقطة",
-    "أو استورد الدوال وحدها"
-   ],
-   "narration": "لتستورد ملفًا، اكتب import ثم اسم الملف بلا امتداد، ثم اصل إلى دواله باسم الملف ونقطة ثم اسم الدالة. وإن أردت أسماء أقصر، فاستورد الدوال نفسها بـ from ثم اسم الملف ثم import ثم أسماء الدوال.",
-   "code": "import words\n\nprint(words.first_word(\"Sheila sells seashells\"))\n\nfrom words import last_word\nprint(last_word(\"Sheila sells seashells\"))",
-   "code_caption": "الوحدة كلها، ثم دالة منها",
-   "reveal_at": "auto",
-   "duration": 22.93
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-7-5-p03",
-   "kicker": "الجزء 7 · القسم الخامس",
-   "kicker_en": "Part 7 · Section 5",
-   "title": "تلميحات النوع",
-   "title_en": "Type hints",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "التلميح يعلن نوع المعامل",
-    "ويعلن نوع القيمة المعادة",
-    "والمحرر يستفيد منه في الوحدة"
-   ],
-   "narration": "حين تستخدم وحدات، تصير تلميحات النوع مفيدة أكثر: تكتب بعد المعامل نوعه، وبعد القوسين نوع القيمة المعادة. والمحرر الذي يدعم التلميحات يعرض لك ما تتوقعه الدالة وأنت تكتب، فتقلّ الأخطاء قبل أن تشغّل البرنامج.",
-   "reveal_at": "auto",
-   "duration": 21.66
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-7-5-p04",
-   "kicker": "الجزء 7 · القسم الخامس",
-   "kicker_en": "Part 7 · Section 5",
-   "title": "احمِ شيفرتك الرئيسية",
-   "title_en": "Protect your main code",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "الاستيراد ينفّذ الشيفرة غير المحمية",
-    "فاحطها في كتلة شرطية",
-    "فلا تعمل إلا عند التشغيل المباشر"
-   ],
-   "narration": "حين تستورد وحدة، تُنفَّذ كل شيفرة فيها ليست داخل دالة. فإن كان الملف يجرب دواله في آخره، عملت تلك التجارب عند كل استيراد. والحل أن تضع شيفرة التجربة داخل كتلة شرطية تتحقق من اسم البرنامج، فلا تعمل إلا حين تشغّل الملف مباشرة.",
-   "reveal_at": "auto",
-   "duration": 26.75
-  },
-  {
-   "template": "takeaway",
-   "id": "mooc-part-7-5-p05",
-   "eyebrow": "ما يبقى معك",
-   "eyebrow_en": "What stays with you",
-   "title": "ثلاث قواعد للوحدة",
-   "title_en": "Three rules for a module",
-   "title_px": 76,
-   "item_px": 34,
-   "item_pad": 16,
-   "items": [
-    "ملف واحد شيفرة صحيحة",
-    "ودوال بلا شيفرة عائمة",
-    "وحمية الكتلة الشرطية"
-   ],
-   "narration": "خلاصة: الملف الذي يحوي شيفرة صحيحة وحدة، ودواله تُستورد بأسمائها، وشيفرة التجربة تُحمى بكتلة شرطية. وبهذه الثلاث تصير شيفرتك مكتبة صغيرة تعود إليها.",
-   "reveal_at": "auto",
-   "duration": 14.65
-  },
-  {
-   "template": "closing",
-   "id": "mooc-part-7-5-p06",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "المزيد من ميزات Python",
-   "title_en": "More Features",
-   "title_px": 84,
-   "byline": "المزيد من ميزات Python",
-   "url": "/book/mooc/part-7/6-more-features/",
-   "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "narration": "في الصفحة التالية ميزات صغيرة تفيد في الكتابة اليومية، من الشرط في سطر إلى معاملات متغيّرة.",
-   "reveal_at": "auto",
-   "duration": 10.19
-  }
- ],
- "provenance": {
-  "page": "content/mooc/part-7--5-creating-modules.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

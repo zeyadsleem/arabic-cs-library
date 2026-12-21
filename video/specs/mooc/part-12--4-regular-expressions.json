@@ -1,169 +1,169 @@
 {
- "id": "mooc/part-12--4-regular-expressions",
- "book": "mooc",
- "title": "Regular Expressions (التعبيرات النمطية)",
- "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
- "head_right": "Part 12 · Functional programming (الجزء 12 · البرمجة الدالية)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 3.6
- },
- "scenes": [
-  {
-   "template": "title",
-   "id": "mooc-part-12-4-p01",
-   "eyebrow": "نمط يصف النص",
-   "eyebrow_en": "A pattern that describes text",
-   "title": "التعبيرات النمطية",
-   "title_en": "Regular Expressions",
-   "title_px": 96,
-   "byline": "الجزء 12 · القسم الرابع · التعبيرات النمطية",
-   "lede": "صيغة تصف ما تبحث عنه في نص: بدايته ونهايته، وأحرفه، وتكرارها.",
-   "stats": [
+  "id": "mooc/part-12--4-regular-expressions",
+  "book": "mooc",
+  "title": "Regular Expressions (التعبيرات النمطية)",
+  "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+  "head_right": "Part 12 · Functional programming (الجزء 12 · البرمجة الدالية)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.6
+  },
+  "scenes": [
     {
-     "value": "1",
-     "label": "وحدة للبحث بالنمط"
+      "template": "title",
+      "id": "mooc-part-12-4-p01",
+      "eyebrow": "نمط يصف النص",
+      "eyebrow_en": "A pattern that describes text",
+      "title": "التعبيرات النمطية",
+      "title_en": "Regular Expressions",
+      "title_px": 96,
+      "byline": "الجزء 12 · القسم الرابع · التعبيرات النمطية",
+      "lede": "صيغة تصف ما تبحث عنه في نص: بدايته ونهايته، وأحرفه، وتكرارها.",
+      "stats": [
+        {
+          "value": "1",
+          "label": "وحدة للبحث بالنمط"
+        },
+        {
+          "value": "3",
+          "label": "أدوات: بحث واستخراج"
+        },
+        {
+          "value": "0",
+          "label": "حاجة إلى حلقة على المحارف"
+        }
+      ],
+      "narration": "التعبير النمطي لغة صغيرة داخل اللغة: تكتب وصفًا لما تبحث عنه، فتعطيك أدوات البحث ما يطابقه. فبدل أن تمرّ على المحارف واحدًا واحدًا، تصف الشكل مرة واحدة، ويجد البحث كل مطابقة.",
+      "reveal_at": "auto",
+      "duration": 19.75
     },
     {
-     "value": "3",
-     "label": "أدوات: بحث واستخراج"
+      "template": "section",
+      "id": "mooc-part-12-4-p02",
+      "kicker": "الجزء 12 · القسم الرابع",
+      "kicker_en": "Part 12 · Section 4",
+      "title": "البحث والاستخراج",
+      "title_en": "Search and find all",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "دالة تجيب هل وُجد",
+        "وأخرى تجمع كل المطابقات",
+        "والنمط نص عادي"
+      ],
+      "narration": "في وحدة التعبيرات النمطية دالة تجيب سؤالًا واحدًا: هل يوجد في النص ما يطابق النمط؟ وأخرى تجمع كل المطابقات في قائمة. والنمط نص عادي، فيمكن أن تأتي به من المستخدم وتجرّبه على أي نص.",
+      "code": "import re\n\nsentence = \"First, 2 !#third 44 five 678xyz962\"\nnumbers = re.findall(r\"\\d+\", sentence)\nprint(numbers)",
+      "code_caption": "كل تسلسل أرقام في النص",
+      "reveal_at": "auto",
+      "duration": 21.66
     },
     {
-     "value": "0",
-     "label": "حاجة إلى حلقة على المحارف"
+      "template": "section",
+      "id": "mooc-part-12-4-p03",
+      "kicker": "الجزء 12 · القسم الرابع",
+      "kicker_en": "Part 12 · Section 4",
+      "title": "صياغة النمط",
+      "title_en": "The syntax",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "بديل بخط عمودي",
+        "ومجموعة بأقواس مربعة",
+        "وتكرار بعلامات"
+      ],
+      "narration": "صياغة النمط قليلة ومتراكمة: الشريط العمودي يعني أو، فيطابق واحدًا من بدائل. والأقواس المربعة تعني مجموعة أحرف مقبولة، ويمكن أن تكون مدى. وعلامات التكرار تحدّد كم مرة يتكرر ما قبلها: مرة أو أكثر، أو أي عدد، أو عددًا محدّدًا.",
+      "code": "import re\n\nwords = [\"Python\", \"Pantone\", \"Pontoon\"]\nfor word in words:\n    if re.search(r\"^P.*on$\", word):\n        print(word, \"found!\")",
+      "code_caption": "يبدأ بحرف، وينتهي بآخر",
+      "reveal_at": "auto",
+      "duration": 24.84
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-12-4-p04",
+      "kicker": "الجزء 12 · القسم الرابع",
+      "kicker_en": "Part 12 · Section 4",
+      "title": "الأحرف الخاصة",
+      "title_en": "Special characters",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "النقطة تعني أي محرف",
+        "والبداية والنهاية بعلامتين",
+        "والشرطة العكسية تُهرّب العلامة"
+      ],
+      "narration": "بعض المحارف في النمط لا تعني نفسها: النقطة تطابق أي محرف واحد، وعلامة البداية تثبّت أول السطر، وعلامة النهاية تثبّت آخره. وإن أردت أن تعني العلامة نفسها، وضعت قبلها شرطة عكسية. وهذا من أكثر ما يربك في البداية.",
+      "reveal_at": "auto",
+      "duration": 24.2
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-12-4-p05",
+      "kicker": "الجزء 12 · القسم الرابع",
+      "kicker_en": "Part 12 · Section 4",
+      "title": "متى تستعملها",
+      "title_en": "When to use them",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "للتحقق من صيغة",
+        "وللاستخراج من نص",
+        "ولا تُفرط في تعقيدها"
+      ],
+      "narration": "التعبير النمطي مناسب للتحقق من صيغة، كتاريخ أو وقت أو رمز، وللاستخراج من نص غير مرتّب. وغير مناسب حين تحتاج تحليلًا يفهم المعنى. والقاعدة أن تكتب أبسط نمط يؤدي الغرض، فالنمط المعقّد يصير لغزًا لا يفهمه كاتبه بعد أسبوع.",
+      "reveal_at": "auto",
+      "duration": 24.84
+    },
+    {
+      "template": "takeaway",
+      "id": "mooc-part-12-4-p06",
+      "eyebrow": "ما يبقى معك",
+      "eyebrow_en": "What stays with you",
+      "title": "ثلاث خطوات للنمط",
+      "title_en": "Three steps for a pattern",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 16,
+      "items": [
+        "اكتب ما تبحث عنه",
+        "وجرّبه على أمثلة",
+        "وقلّل التعقيد"
+      ],
+      "narration": "خلاصة: اكتب وصف ما تبحث عنه، وجرّبه على أمثلة تُطابق وأخرى لا تُطابق، وقلّل التعقيد ما استطعت. وبهذه الثلاث يصير النمط أداة تفهمها بعد شهر.",
+      "reveal_at": "auto",
+      "duration": 15.92
+    },
+    {
+      "template": "closing",
+      "id": "mooc-part-12-4-p07",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مكتبة pygame",
+      "title_en": "pygame",
+      "title_px": 84,
+      "byline": "الفيديو الثالث عشر · مكتبة pygame",
+      "url": "/book/mooc/part-13/1-pygame/",
+      "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
+      "narration": "في الجزء الثالث عشر نخرج من الطرفية إلى نافذة: مكتبة pygame والرسم والتحريك.",
+      "reveal_at": "auto",
+      "duration": 10.0
     }
-   ],
-   "narration": "التعبير النمطي لغة صغيرة داخل اللغة: تكتب وصفًا لما تبحث عنه، فتعطيك أدوات البحث ما يطابقه. فبدل أن تمرّ على المحارف واحدًا واحدًا، تصف الشكل مرة واحدة، ويجد البحث كل مطابقة.",
-   "reveal_at": "auto",
-   "duration": 19.75
+  ],
+  "provenance": {
+    "page": "content/mooc/part-12--4-regular-expressions.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "mooc-part-12-4-p02",
-   "kicker": "الجزء 12 · القسم الرابع",
-   "kicker_en": "Part 12 · Section 4",
-   "title": "البحث والاستخراج",
-   "title_en": "Search and find all",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "دالة تجيب هل وُجد",
-    "وأخرى تجمع كل المطابقات",
-    "والنمط نص عادي"
-   ],
-   "narration": "في وحدة التعبيرات النمطية دالة تجيب سؤالًا واحدًا: هل يوجد في النص ما يطابق النمط؟ وأخرى تجمع كل المطابقات في قائمة. والنمط نص عادي، فيمكن أن تأتي به من المستخدم وتجرّبه على أي نص.",
-   "code": "import re\n\nsentence = \"First, 2 !#third 44 five 678xyz962\"\nnumbers = re.findall(r\"\\d+\", sentence)\nprint(numbers)",
-   "code_caption": "كل تسلسل أرقام في النص",
-   "reveal_at": "auto",
-   "duration": 21.66
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-12-4-p03",
-   "kicker": "الجزء 12 · القسم الرابع",
-   "kicker_en": "Part 12 · Section 4",
-   "title": "صياغة النمط",
-   "title_en": "The syntax",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "بديل بخط عمودي",
-    "ومجموعة بأقواس مربعة",
-    "وتكرار بعلامات"
-   ],
-   "narration": "صياغة النمط قليلة ومتراكمة: الشريط العمودي يعني أو، فيطابق واحدًا من بدائل. والأقواس المربعة تعني مجموعة أحرف مقبولة، ويمكن أن تكون مدى. وعلامات التكرار تحدّد كم مرة يتكرر ما قبلها: مرة أو أكثر، أو أي عدد، أو عددًا محدّدًا.",
-   "code": "import re\n\nwords = [\"Python\", \"Pantone\", \"Pontoon\"]\nfor word in words:\n    if re.search(r\"^P.*on$\", word):\n        print(word, \"found!\")",
-   "code_caption": "يبدأ بحرف، وينتهي بآخر",
-   "reveal_at": "auto",
-   "duration": 24.84
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-12-4-p04",
-   "kicker": "الجزء 12 · القسم الرابع",
-   "kicker_en": "Part 12 · Section 4",
-   "title": "الأحرف الخاصة",
-   "title_en": "Special characters",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "النقطة تعني أي محرف",
-    "والبداية والنهاية بعلامتين",
-    "والشرطة العكسية تُهرّب العلامة"
-   ],
-   "narration": "بعض المحارف في النمط لا تعني نفسها: النقطة تطابق أي محرف واحد، وعلامة البداية تثبّت أول السطر، وعلامة النهاية تثبّت آخره. وإن أردت أن تعني العلامة نفسها، وضعت قبلها شرطة عكسية. وهذا من أكثر ما يربك في البداية.",
-   "reveal_at": "auto",
-   "duration": 24.2
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-12-4-p05",
-   "kicker": "الجزء 12 · القسم الرابع",
-   "kicker_en": "Part 12 · Section 4",
-   "title": "متى تستعملها",
-   "title_en": "When to use them",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "للتحقق من صيغة",
-    "وللاستخراج من نص",
-    "ولا تُفرط في تعقيدها"
-   ],
-   "narration": "التعبير النمطي مناسب للتحقق من صيغة، كتاريخ أو وقت أو رمز، وللاستخراج من نص غير مرتّب. وغير مناسب حين تحتاج تحليلًا يفهم المعنى. والقاعدة أن تكتب أبسط نمط يؤدي الغرض، فالنمط المعقّد يصير لغزًا لا يفهمه كاتبه بعد أسبوع.",
-   "reveal_at": "auto",
-   "duration": 24.84
-  },
-  {
-   "template": "takeaway",
-   "id": "mooc-part-12-4-p06",
-   "eyebrow": "ما يبقى معك",
-   "eyebrow_en": "What stays with you",
-   "title": "ثلاث خطوات للنمط",
-   "title_en": "Three steps for a pattern",
-   "title_px": 76,
-   "item_px": 34,
-   "item_pad": 16,
-   "items": [
-    "اكتب ما تبحث عنه",
-    "وجرّبه على أمثلة",
-    "وقلّل التعقيد"
-   ],
-   "narration": "خلاصة: اكتب وصف ما تبحث عنه، وجرّبه على أمثلة تُطابق وأخرى لا تُطابق، وقلّل التعقيد ما استطعت. وبهذه الثلاث يصير النمط أداة تفهمها بعد شهر.",
-   "reveal_at": "auto",
-   "duration": 15.92
-  },
-  {
-   "template": "closing",
-   "id": "mooc-part-12-4-p07",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "مكتبة pygame",
-   "title_en": "pygame",
-   "title_px": 84,
-   "byline": "الفيديو الثالث عشر · مكتبة pygame",
-   "url": "/book/mooc/part-13/1-pygame/",
-   "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "narration": "في الجزء الثالث عشر نخرج من الطرفية إلى نافذة: مكتبة pygame والرسم والتحريك.",
-   "reveal_at": "auto",
-   "duration": 10.0
-  }
- ],
- "provenance": {
-  "page": "content/mooc/part-12--4-regular-expressions.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

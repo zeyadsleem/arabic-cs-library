@@ -1,118 +1,118 @@
 {
- "id": "mathematics-for-cs/20-2-chebyshevs-theorem",
- "book": "mathematics-for-cs",
- "title": "Chebyshev’s Theorem (مبرهنة تشيبيشيف)",
- "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
- "head_right": "Chapter 20 · Deviation from the Mean (الفصل العشرون: الانحراف عن المتوسط)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 5.847
- },
- "scenes": [
-  {
-   "template": "section",
-   "id": "mcs-20-2-chebyshevs-theorem-p01",
-   "kicker": "طبّق على القوى",
-   "kicker_en": "Apply to powers",
-   "title": "قوى القيمة المطلقة",
-   "title_en": "Powers of the absolute value",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "القوى غير سالبة",
-    "فمبرهنة ماركوف تنطبق عليها",
-    "والحادثة تبقى الانحراف"
-   ],
-   "reveal_at": "auto",
-   "duration": 21.936,
-   "narration": "لتحسين حدّ ماركوف نطبّقه على قوى القيمة المطلقة للانحراف. فالقوى غير سالبة، فتنطبق المبرهنة، والحادثة التي نسأل عنها تبقى أن يتجاوز الانحراف حدًّا. فنحصل على حدّ يعتمد على توقّع تلك القوّة."
+  "id": "mathematics-for-cs/20-2-chebyshevs-theorem",
+  "book": "mathematics-for-cs",
+  "title": "Chebyshev’s Theorem (مبرهنة تشيبيشيف)",
+  "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+  "head_right": "Chapter 20 · Deviation from the Mean (الفصل العشرون: الانحراف عن المتوسط)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "mcs-20-2-chebyshevs-theorem-p02",
-   "kicker": "التباين",
-   "kicker_en": "Variance",
-   "title": "القوّة الثانية",
-   "title_en": "The second power",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "القوّة الثانية تعطي التباين",
-    "ومربّع الحدّ في المقام",
-    "فالحدّ يقلّ بتربيع المسافة"
-   ],
-   "reveal_at": "auto",
-   "duration": 25.119,
-   "narration": "الحالة الثانية أهمّها: توقّع مربّع الانحراف يسمّى التباين، ويقاس به تشتّت المتغيّر. وبالقسمة على مربّع الحدّ يصير الحدّ الأعلى للانحراف الكبير صغيرًا بسرعة تربيعية. فمن عرف التباين عرف حدًّا أقوى بكثير من حدّ المتوسط وحده."
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 5.847
   },
-  {
-   "template": "section",
-   "id": "mcs-20-2-chebyshevs-theorem-p03",
-   "kicker": "معناه",
-   "kicker_en": "What it says",
-   "title": "قليل أن ينحرف كثيرًا",
-   "title_en": "Few values drift far",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "احتمال انحراف أكبر من حدّ",
-    "لا يزيد على التباين على مربّع الحدّ",
-    "فالتشتّت يقلّ"
-   ],
-   "reveal_at": "auto",
-   "duration": 23.749,
-   "narration": "مبرهنة تشيبيشيف تقول إن احتمال أن ينحرف المتغيّر عن متوسطه بحدّ معيّن لا يزيد على التباين مقسومًا على مربّع ذلك الحدّ. فكلّما صغر التباين قلّ احتمال الانحراف الكبير. وهي حدّ عامّ لا يحتاج توزيعًا، لكنه أدقّ من ماركوف."
+  "scenes": [
+    {
+      "template": "section",
+      "id": "mcs-20-2-chebyshevs-theorem-p01",
+      "kicker": "طبّق على القوى",
+      "kicker_en": "Apply to powers",
+      "title": "قوى القيمة المطلقة",
+      "title_en": "Powers of the absolute value",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "القوى غير سالبة",
+        "فمبرهنة ماركوف تنطبق عليها",
+        "والحادثة تبقى الانحراف"
+      ],
+      "reveal_at": "auto",
+      "duration": 21.936,
+      "narration": "لتحسين حدّ ماركوف نطبّقه على قوى القيمة المطلقة للانحراف. فالقوى غير سالبة، فتنطبق المبرهنة، والحادثة التي نسأل عنها تبقى أن يتجاوز الانحراف حدًّا. فنحصل على حدّ يعتمد على توقّع تلك القوّة."
+    },
+    {
+      "template": "section",
+      "id": "mcs-20-2-chebyshevs-theorem-p02",
+      "kicker": "التباين",
+      "kicker_en": "Variance",
+      "title": "القوّة الثانية",
+      "title_en": "The second power",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "القوّة الثانية تعطي التباين",
+        "ومربّع الحدّ في المقام",
+        "فالحدّ يقلّ بتربيع المسافة"
+      ],
+      "reveal_at": "auto",
+      "duration": 25.119,
+      "narration": "الحالة الثانية أهمّها: توقّع مربّع الانحراف يسمّى التباين، ويقاس به تشتّت المتغيّر. وبالقسمة على مربّع الحدّ يصير الحدّ الأعلى للانحراف الكبير صغيرًا بسرعة تربيعية. فمن عرف التباين عرف حدًّا أقوى بكثير من حدّ المتوسط وحده."
+    },
+    {
+      "template": "section",
+      "id": "mcs-20-2-chebyshevs-theorem-p03",
+      "kicker": "معناه",
+      "kicker_en": "What it says",
+      "title": "قليل أن ينحرف كثيرًا",
+      "title_en": "Few values drift far",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "احتمال انحراف أكبر من حدّ",
+        "لا يزيد على التباين على مربّع الحدّ",
+        "فالتشتّت يقلّ"
+      ],
+      "reveal_at": "auto",
+      "duration": 23.749,
+      "narration": "مبرهنة تشيبيشيف تقول إن احتمال أن ينحرف المتغيّر عن متوسطه بحدّ معيّن لا يزيد على التباين مقسومًا على مربّع ذلك الحدّ. فكلّما صغر التباين قلّ احتمال الانحراف الكبير. وهي حدّ عامّ لا يحتاج توزيعًا، لكنه أدقّ من ماركوف."
+    },
+    {
+      "template": "takeaway",
+      "id": "mcs-20-2-chebyshevs-theorem-p04",
+      "eyebrow": "خلاصة القسم",
+      "eyebrow_en": "What stays with you",
+      "title": "التشتّت مقياس",
+      "title_en": "Scatter as a measure",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "القوّة الثانية تعطي التباين",
+        "والحدّ يقلّ بالتربيع",
+        "فالتشتّت الصغير يعني انحرافًا نادرًا"
+      ],
+      "reveal_at": "auto",
+      "duration": 22.287,
+      "narration": "الخلاصة: مبرهنة تشيبيشيف تطبّق ماركوف على مربّع الانحراف، فتحدّ احتمال الانحراف الكبير بالتباين مقسومًا على مربّع الحدّ. فهي أدقّ من ماركوف ولا تحتاج توزيعًا. وبهذا صار التباين مقياس التشتّت الذي يعتدّ به."
+    },
+    {
+      "template": "closing",
+      "id": "mcs-20-2-chebyshevs-theorem-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "خواص التباين",
+      "title_en": "Properties of Variance",
+      "title_px": 78,
+      "byline": "القسم ٢٠٫٣ · خواص التباين",
+      "url": "/book/mathematics-for-cs/ch20-deviation/sec-properties-of-variance/",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 3.0)",
+      "narration": "في الصفحة التالية خواص التباين.",
+      "reveal_at": "auto",
+      "duration": 6.03
+    }
+  ],
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch20-deviation--sec-chebyshevs-theorem.md",
+    "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
   },
-  {
-   "template": "takeaway",
-   "id": "mcs-20-2-chebyshevs-theorem-p04",
-   "eyebrow": "خلاصة القسم",
-   "eyebrow_en": "What stays with you",
-   "title": "التشتّت مقياس",
-   "title_en": "Scatter as a measure",
-   "title_px": 92,
-   "item_px": 38,
-   "item_pad": 20,
-   "items": [
-    "القوّة الثانية تعطي التباين",
-    "والحدّ يقلّ بالتربيع",
-    "فالتشتّت الصغير يعني انحرافًا نادرًا"
-   ],
-   "reveal_at": "auto",
-   "duration": 22.287,
-   "narration": "الخلاصة: مبرهنة تشيبيشيف تطبّق ماركوف على مربّع الانحراف، فتحدّ احتمال الانحراف الكبير بالتباين مقسومًا على مربّع الحدّ. فهي أدقّ من ماركوف ولا تحتاج توزيعًا. وبهذا صار التباين مقياس التشتّت الذي يعتدّ به."
-  },
-  {
-   "template": "closing",
-   "id": "mcs-20-2-chebyshevs-theorem-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "خواص التباين",
-   "title_en": "Properties of Variance",
-   "title_px": 78,
-   "byline": "القسم ٢٠٫٣ · خواص التباين",
-   "url": "/book/mathematics-for-cs/ch20-deviation/sec-properties-of-variance/",
-   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
-   "narration": "في الصفحة التالية خواص التباين.",
-   "reveal_at": "auto",
-   "duration": 6.03
-  }
- ],
- "provenance": {
-  "page": "content/mathematics-for-cs/ch20-deviation--sec-chebyshevs-theorem.md",
-  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

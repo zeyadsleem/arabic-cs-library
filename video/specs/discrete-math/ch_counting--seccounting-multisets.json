@@ -1,183 +1,183 @@
 {
- "id": "discrete-math/ch_counting--seccounting-multisets",
- "book": "discrete-math",
- "title": "Counting Multisets (عدّ المجموعات المتعدّدة)",
- "head_left": "Discrete Mathematics (الرياضيات المتقطعة)",
- "head_right": "Section 3.5 · Counting Multisets (القسم 3.5 · عدّ المجموعات المتعدّدة)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 3.69
- },
- "provenance": {
-  "page": "content/discrete-math/ch_counting--seccounting-multisets.md",
-  "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "title",
-   "id": "discrete-math-ch_counting--seccounting-multisets-p01",
-   "eyebrow": "Discrete Mathematics: An Open Introduction",
-   "eyebrow_en": "",
-   "title": "عدّ المجموعات المتعدّدة",
-   "title_en": "Counting Multisets",
-   "title_px": 104,
-   "byline": "الفصل الثالث · القسم 3.5 · أوسكار ليفن",
-   "lede": "العصي والحصى: كيف تُعدّ التوزيعات حين تتكرّر العناصر ولا يهمّ الترتيب.",
-   "stats": [
+  "id": "discrete-math/ch_counting--seccounting-multisets",
+  "book": "discrete-math",
+  "title": "Counting Multisets (عدّ المجموعات المتعدّدة)",
+  "head_left": "Discrete Mathematics (الرياضيات المتقطعة)",
+  "head_right": "Section 3.5 · Counting Multisets (القسم 3.5 · عدّ المجموعات المتعدّدة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.69
+  },
+  "provenance": {
+    "page": "content/discrete-math/ch_counting--seccounting-multisets.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
     {
-     "value": "3",
-     "label": "أهداف"
+      "template": "title",
+      "id": "discrete-math-ch_counting--seccounting-multisets-p01",
+      "eyebrow": "Discrete Mathematics: An Open Introduction",
+      "eyebrow_en": "",
+      "title": "عدّ المجموعات المتعدّدة",
+      "title_en": "Counting Multisets",
+      "title_px": 104,
+      "byline": "الفصل الثالث · القسم 3.5 · أوسكار ليفن",
+      "lede": "العصي والحصى: كيف تُعدّ التوزيعات حين تتكرّر العناصر ولا يهمّ الترتيب.",
+      "stats": [
+        {
+          "value": "3",
+          "label": "أهداف"
+        },
+        {
+          "value": "3.5",
+          "label": "القسم"
+        },
+        {
+          "value": "8",
+          "label": "حبّات"
+        }
+      ],
+      "reveal_at": "auto",
+      "duration": 26.2,
+      "narration": "القسم الخامس: عدّ المجموعات المتعدّدة. يبدأ بأكوام سكيتلز وتوزيع كعكبات، ثم يميّز المجموعة المتعدّدة: عناصر تتكرّر بلا ترتيب. والتمثيل العصي والحصى يحوّل التوزيع إلى اختيار مواضع العصي. وشرط الأداء: عناصر متطابقة وخانات بلا حدّ."
     },
     {
-     "value": "3.5",
-     "label": "القسم"
+      "template": "section",
+      "id": "discrete-math-ch_counting--seccounting-multisets-p02",
+      "kicker": "المسألة",
+      "title": "أكوام سكيتلز",
+      "title_en": "Piles of Skittles",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "خمس نكهات",
+        "وثماني حبّات",
+        "فكم كومة مختلفة"
+      ],
+      "narration": "مسألة الاستكشاف: تأتي حبّات سكيتلز بخمسة نكهات مختلفة، فكم عدد الأكوام المختلفة الممكنة من ثماني حبّات؟ والسؤال الثاني: ثمانية كعكبات متطابقة على خمسة معلّمين. والسؤالان إجابتهما واحدة. فالمسألة عن توزيع عناصر متطابقة على خانات، لا عن اختيار عناصر مختلفة.",
+      "reveal_at": "auto",
+      "duration": 30.0,
+      "kicker_en": "The problem"
     },
     {
-     "value": "8",
-     "label": "حبّات"
+      "template": "section",
+      "id": "discrete-math-ch_counting--seccounting-multisets-p03",
+      "kicker": "التمييز",
+      "title": "ما المجموعة المتعدّدة",
+      "title_en": "What a multiset is",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "عناصرها قد تتكرّر",
+        "والترتيب لا يهمّ",
+        "فليست مجموعة ولا متتالية"
+      ],
+      "narration": "المجموعة المتعدّدة كالمجموعة إلا أن العناصر قد تتكرّر فيها، والترتيب لا يهمّ. فالكومة التي فيها ثلاث حبّات حمراء وحبتان خضراء هي كومة واحدة أيًّا كان ترتيب الحبّات. والهدف الأول للقسم أن تميّز مسائل العدّ التي تمثّل نتائجها بمجموعات متعدّدة.",
+      "reveal_at": "auto",
+      "duration": 30.0,
+      "kicker_en": "Distinguishing"
+    },
+    {
+      "template": "section",
+      "id": "discrete-math-ch_counting--seccounting-multisets-p04",
+      "kicker": "العصي",
+      "title": "العصي والحصى",
+      "title_en": "Stars and bars",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الحبّات حصى",
+        "والفصل بين الخانات عصي",
+        "فالتوزيع سلسلة واحدة"
+      ],
+      "narration": "التمثيل هو العصي والحصى: الحبّات حصى، والفصل بين الخانات عصي. فتوزيع ثماني حبّات على خمس نكهات يصير سلسلة من ثمانية حصى وأربع عصي، أي اثني عشر موضعًا تُختار منها أربعة للعصي. فالعدّ صار توفيقًا. وهذا هو الهدف الثاني: تمثيل النتائج بالعصي والحصى.",
+      "reveal_at": "auto",
+      "duration": 32.0,
+      "kicker_en": "Sticks"
+    },
+    {
+      "template": "section",
+      "id": "discrete-math-ch_counting--seccounting-multisets-p05",
+      "kicker": "الصيغة",
+      "title": "لماذا هذا العدد",
+      "title_en": "Why this number",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "عدد الحصى زائد العصي",
+        "واختيار مواضع العصي",
+        "يعطي كل التوزيعات"
+      ],
+      "narration": "الصيغة تتبع التمثيل: عدد المواضع يساوي عدد الحبّات زائد عدد العصي، والعصي واحدة أقلّ من عدد الخانات. فعدد التوزيعات هو عدد طرق اختيار مواضع العصي. فالهدف الثالث أن تحلّ المسائل بهذا التمثيل. فمن فهم التمثيل لم يحتج إلى حفظ صيغة.",
+      "reveal_at": "auto",
+      "duration": 30.8,
+      "kicker_en": "The formula"
+    },
+    {
+      "template": "section",
+      "id": "discrete-math-ch_counting--seccounting-multisets-p06",
+      "kicker": "الحدّ",
+      "title": "متى لا يصلح",
+      "title_en": "When it does not apply",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "إن اختلفت العناصر",
+        "أو كان لكل خانة حدّ",
+        "فالتمثيل يتغيّر"
+      ],
+      "narration": "التمثيل يصلح حين تكون العناصر متطابقة والخانات بلا حدّ. فإن اختلفت العناصر صار السؤال تبديلًا أو توفيقًا، وإن كان لكل خانة حدّ أعلى احتجت مبدأ الاحتواء والاستبعاد كما في القسم المتقدّم. فاعرف شرط الأداء قبل استعمالها، فاستعمالها في غير موضعها يعطي جوابًا واثقًا خاطئًا.",
+      "reveal_at": "auto",
+      "duration": 32.0,
+      "kicker_en": "The limit"
+    },
+    {
+      "template": "takeaway",
+      "id": "discrete-math-ch_counting--seccounting-multisets-p07",
+      "eyebrow": "خلاصة القسم",
+      "eyebrow_en": "What stays with you",
+      "title": "حصى وعصي",
+      "title_en": "Stars and bars",
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "العناصر المتطابقة حصى",
+        "والخانات تفصلها عصي",
+        "فالعدّ اختيار مواضع"
+      ],
+      "narration": "الخلاصة: مسائل توزيع عناصر متطابقة على خانات تُعدّ بالعصي والحصى، فتصير اختيار مواضع العصي. وهذا تمثيل لا صيغة تُحفظ. وشرطه: عناصر متطابقة وخانات بلا حدود. فتمييز المسألة هو نصف الحلّ.",
+      "reveal_at": "auto",
+      "duration": 23.1
+    },
+    {
+      "template": "closing",
+      "id": "discrete-math-ch_counting--seccounting-multisets-p08",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "البراهين التركيبيّة",
+      "title_en": "Combinatorial Proofs",
+      "title_px": 92,
+      "byline": "القسم التالي · البراهين التركيبيّة",
+      "url": "/book/discrete-math/ch_counting/seccomb-proofs/",
+      "note": "الرياضيات المتقطعة: مقدمة مفتوحة — Oscar Levin · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
+      "narration": "في القسم التالي البراهين التركيبيّة.",
+      "reveal_at": "auto",
+      "duration": 18
     }
-   ],
-   "reveal_at": "auto",
-   "duration": 26.2,
-   "narration": "القسم الخامس: عدّ المجموعات المتعدّدة. يبدأ بأكوام سكيتلز وتوزيع كعكبات، ثم يميّز المجموعة المتعدّدة: عناصر تتكرّر بلا ترتيب. والتمثيل العصي والحصى يحوّل التوزيع إلى اختيار مواضع العصي. وشرط الأداء: عناصر متطابقة وخانات بلا حدّ."
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_counting--seccounting-multisets-p02",
-   "kicker": "المسألة",
-   "title": "أكوام سكيتلز",
-   "title_en": "Piles of Skittles",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "خمس نكهات",
-    "وثماني حبّات",
-    "فكم كومة مختلفة"
-   ],
-   "narration": "مسألة الاستكشاف: تأتي حبّات سكيتلز بخمسة نكهات مختلفة، فكم عدد الأكوام المختلفة الممكنة من ثماني حبّات؟ والسؤال الثاني: ثمانية كعكبات متطابقة على خمسة معلّمين. والسؤالان إجابتهما واحدة. فالمسألة عن توزيع عناصر متطابقة على خانات، لا عن اختيار عناصر مختلفة.",
-   "reveal_at": "auto",
-   "duration": 30.0,
-   "kicker_en": "The problem"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_counting--seccounting-multisets-p03",
-   "kicker": "التمييز",
-   "title": "ما المجموعة المتعدّدة",
-   "title_en": "What a multiset is",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "عناصرها قد تتكرّر",
-    "والترتيب لا يهمّ",
-    "فليست مجموعة ولا متتالية"
-   ],
-   "narration": "المجموعة المتعدّدة كالمجموعة إلا أن العناصر قد تتكرّر فيها، والترتيب لا يهمّ. فالكومة التي فيها ثلاث حبّات حمراء وحبتان خضراء هي كومة واحدة أيًّا كان ترتيب الحبّات. والهدف الأول للقسم أن تميّز مسائل العدّ التي تمثّل نتائجها بمجموعات متعدّدة.",
-   "reveal_at": "auto",
-   "duration": 30.0,
-   "kicker_en": "Distinguishing"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_counting--seccounting-multisets-p04",
-   "kicker": "العصي",
-   "title": "العصي والحصى",
-   "title_en": "Stars and bars",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "الحبّات حصى",
-    "والفصل بين الخانات عصي",
-    "فالتوزيع سلسلة واحدة"
-   ],
-   "narration": "التمثيل هو العصي والحصى: الحبّات حصى، والفصل بين الخانات عصي. فتوزيع ثماني حبّات على خمس نكهات يصير سلسلة من ثمانية حصى وأربع عصي، أي اثني عشر موضعًا تُختار منها أربعة للعصي. فالعدّ صار توفيقًا. وهذا هو الهدف الثاني: تمثيل النتائج بالعصي والحصى.",
-   "reveal_at": "auto",
-   "duration": 32.0,
-   "kicker_en": "Sticks"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_counting--seccounting-multisets-p05",
-   "kicker": "الصيغة",
-   "title": "لماذا هذا العدد",
-   "title_en": "Why this number",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "عدد الحصى زائد العصي",
-    "واختيار مواضع العصي",
-    "يعطي كل التوزيعات"
-   ],
-   "narration": "الصيغة تتبع التمثيل: عدد المواضع يساوي عدد الحبّات زائد عدد العصي، والعصي واحدة أقلّ من عدد الخانات. فعدد التوزيعات هو عدد طرق اختيار مواضع العصي. فالهدف الثالث أن تحلّ المسائل بهذا التمثيل. فمن فهم التمثيل لم يحتج إلى حفظ صيغة.",
-   "reveal_at": "auto",
-   "duration": 30.8,
-   "kicker_en": "The formula"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_counting--seccounting-multisets-p06",
-   "kicker": "الحدّ",
-   "title": "متى لا يصلح",
-   "title_en": "When it does not apply",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "إن اختلفت العناصر",
-    "أو كان لكل خانة حدّ",
-    "فالتمثيل يتغيّر"
-   ],
-   "narration": "التمثيل يصلح حين تكون العناصر متطابقة والخانات بلا حدّ. فإن اختلفت العناصر صار السؤال تبديلًا أو توفيقًا، وإن كان لكل خانة حدّ أعلى احتجت مبدأ الاحتواء والاستبعاد كما في القسم المتقدّم. فاعرف شرط الأداء قبل استعمالها، فاستعمالها في غير موضعها يعطي جوابًا واثقًا خاطئًا.",
-   "reveal_at": "auto",
-   "duration": 32.0,
-   "kicker_en": "The limit"
-  },
-  {
-   "template": "takeaway",
-   "id": "discrete-math-ch_counting--seccounting-multisets-p07",
-   "eyebrow": "خلاصة القسم",
-   "eyebrow_en": "What stays with you",
-   "title": "حصى وعصي",
-   "title_en": "Stars and bars",
-   "item_px": 38,
-   "item_pad": 20,
-   "items": [
-    "العناصر المتطابقة حصى",
-    "والخانات تفصلها عصي",
-    "فالعدّ اختيار مواضع"
-   ],
-   "narration": "الخلاصة: مسائل توزيع عناصر متطابقة على خانات تُعدّ بالعصي والحصى، فتصير اختيار مواضع العصي. وهذا تمثيل لا صيغة تُحفظ. وشرطه: عناصر متطابقة وخانات بلا حدود. فتمييز المسألة هو نصف الحلّ.",
-   "reveal_at": "auto",
-   "duration": 23.1
-  },
-  {
-   "template": "closing",
-   "id": "discrete-math-ch_counting--seccounting-multisets-p08",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "البراهين التركيبيّة",
-   "title_en": "Combinatorial Proofs",
-   "title_px": 92,
-   "byline": "القسم التالي · البراهين التركيبيّة",
-   "url": "/book/discrete-math/ch_counting/seccomb-proofs/",
-   "note": "الرياضيات المتقطعة: مقدمة مفتوحة — Oscar Levin (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "narration": "في القسم التالي البراهين التركيبيّة.",
-   "reveal_at": "auto",
-   "duration": 18
-  }
- ]
+  ]
 }

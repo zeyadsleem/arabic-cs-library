@@ -1,137 +1,137 @@
 {
- "id": "learn-ocaml/graphs",
- "book": "learn-ocaml",
- "title": "Graphs (الرسوم البيانية)",
- "head_left": "Learn Programming with OCaml (تعلّم البرمجة بلغة OCaml)",
- "head_right": "Learn Programming with OCaml · 7 (الفصل السابع)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/learn-ocaml/graphs--index.md",
-  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "learn-ocaml-graphs-index-p01",
-   "kicker": "ما هو الرسم",
-   "kicker_en": "What a graph is",
-   "title": "عُقد وحواف",
-   "title_en": "Nodes and edges",
-   "items": [
-    "مجموعة عُقد",
-    "وحواف تصل بينها",
-    "وقد تكون موجّهة أو موزونة"
-   ],
-   "narration": "الرسم البياني مجموعة عُقد وحواف تصل بينها، وقد تكون الحواف موجّهة أو تحمل أوزانًا. وكل ما يليه في هذا الفصل هو طرق تمثيل هذه العُقد والحواف في الذاكرة.",
-   "duration": 17.5,
-   "reveal_at": "auto"
+  "id": "learn-ocaml/graphs",
+  "book": "learn-ocaml",
+  "title": "Graphs (الرسوم البيانية)",
+  "head_left": "Learn Programming with OCaml (تعلّم البرمجة بلغة OCaml)",
+  "head_right": "Learn Programming with OCaml · 7 (الفصل السابع)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
   },
-  {
-   "template": "section",
-   "id": "learn-ocaml-graphs-index-p02",
-   "kicker": "مصفوفة التجاور",
-   "kicker_en": "Adjacency matrix",
-   "title": "جدول ثنائي",
-   "title_en": "A table of pairs",
-   "items": [
-    "صفّ لكل عقدة وعمود لكل عقدة",
-    "والخلية تقول: هل توجد حافة",
-    "والفحص ثابت والذاكرة تربيعية"
-   ],
-   "narration": "مصفوفة التجاور جدول: صفّ لكل عقدة وعمود لكل عقدة، والخلية تقول هل توجد حافة. وفحص وجود حافة ثابت، والثمن ذاكرة تربيعية تُدفع ولو كان الرسم قليل الحواف.",
-   "duration": 16.9,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "learn-ocaml-graphs-index-p03",
-   "kicker": "قوائم التجاور",
-   "kicker_en": "Adjacency lists",
-   "title": "لكل عقدة جيرانها",
-   "title_en": "Neighbours per node",
-   "items": [
-    "قائمة لكل عقدة",
-    "والذاكرة بحجم الحواف",
-    "والفحص بحجم الجيران"
-   ],
-   "narration": "قوائم التجاور تحفظ لكل عقدة قائمة جيرانها، فتصير الذاكرة بحجم الحواف لا بحجم مربّع العُقد. والفحص عن حافة يمرّ على جيران العقدة، وهذا مقبول حين تكون الحواف قليلة.",
-   "duration": 17.5,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/learn-ocaml/graphs--index.md",
+    "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "learn-ocaml-graphs-index-p04",
-   "kicker": "قواميس التجاور",
-   "kicker_en": "Adjacency dictionaries",
-   "title": "اسم العقدة مفتاحًا",
-   "title_en": "Named nodes",
-   "items": [
-    "لكل عقدة قاموس جيران",
-    "فالعُقد تُسمّى لا تُرقَّم",
-    "والوصول بالاسم مباشر"
-   ],
-   "narration": "قواميس التجاور مثل القوائم لكن بمفتاح: لكل عقدة قاموس من جارها إلى الوزن. وبهذا تُسمّى العُقد بأسمائها لا بأرقامها، ويصير الوصول إلى حافة مباشرًا بلا بحث في قائمة.",
-   "duration": 17.5,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "section",
-   "id": "learn-ocaml-graphs-index-p05",
-   "kicker": "المقارنة",
-   "kicker_en": "Comparison",
-   "title": "ثلاثة تمثيلات وثلاث كلف",
-   "title_en": "Three costs",
-   "items": [
-    "المصفوفة للرسوم الكثيفة",
-    "القوائم للقليلة الحواف",
-    "والقواميس حين تُسمّى العُقد"
-   ],
-   "narration": "المقارنة في الفصل تقول إنّ المصفوفة تناسب الرسوم الكثيفة، والقوائم تناسب قليلة الحواف، والقواميس تناسب ما تُسمّى فيه العُقد. والقياس هو ما يقرّر، لأنّ الفرق يظهر عند حجم لا في مثال صغير.",
-   "duration": 20.0,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "section",
-   "id": "learn-ocaml-graphs-index-p06",
-   "kicker": "الفكرة العامة",
-   "kicker_en": "The general point",
-   "title": "التمثيل يحدّد الخوارزمية",
-   "title_en": "Representation decides",
-   "items": [
-    "الكلفة تأتي من التمثيل",
-    "لا من الخوارزمية وحدها",
-    "فاختر التمثيل أولًا"
-   ],
-   "narration": "الفكرة العامة أنّ كلفة الخوارزمية تأتي من التمثيل قبل أن تأتي من خطواتها: نفس البحث يكلّف شيئًا مختلفًا على كل تمثيل. ولهذا يُختار التمثيل أوّلًا، ثم تُكتب الخوارزمية عليه.",
-   "duration": 18.1,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "learn-ocaml-graphs-index-p07",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "المجموعات المنفصلة",
-   "title_en": "Disjoint Sets",
-   "byline": "الفصل التالي · المجموعات المنفصلة",
-   "url": "/book/learn-ocaml/disjoint-sets/index/",
-   "note": "تعلّم البرمجة بلغة OCaml — Sylvain Conchon and Jean-Christophe Filliâtre (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-SA 4.0",
-   "narration": "في الفصل القادم ننتقل إلى المجموعات المنفصلة: بنية صغيرة تحلّ مشكلة الاتصال في الرسوم بكلفة تكاد تكون ثابتة.",
-   "reveal_at": "auto",
-   "duration": 14
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "learn-ocaml-graphs-index-p01",
+      "kicker": "ما هو الرسم",
+      "kicker_en": "What a graph is",
+      "title": "عُقد وحواف",
+      "title_en": "Nodes and edges",
+      "items": [
+        "مجموعة عُقد",
+        "وحواف تصل بينها",
+        "وقد تكون موجّهة أو موزونة"
+      ],
+      "narration": "الرسم البياني مجموعة عُقد وحواف تصل بينها، وقد تكون الحواف موجّهة أو تحمل أوزانًا. وكل ما يليه في هذا الفصل هو طرق تمثيل هذه العُقد والحواف في الذاكرة.",
+      "duration": 17.5,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "learn-ocaml-graphs-index-p02",
+      "kicker": "مصفوفة التجاور",
+      "kicker_en": "Adjacency matrix",
+      "title": "جدول ثنائي",
+      "title_en": "A table of pairs",
+      "items": [
+        "صفّ لكل عقدة وعمود لكل عقدة",
+        "والخلية تقول: هل توجد حافة",
+        "والفحص ثابت والذاكرة تربيعية"
+      ],
+      "narration": "مصفوفة التجاور جدول: صفّ لكل عقدة وعمود لكل عقدة، والخلية تقول هل توجد حافة. وفحص وجود حافة ثابت، والثمن ذاكرة تربيعية تُدفع ولو كان الرسم قليل الحواف.",
+      "duration": 16.9,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "learn-ocaml-graphs-index-p03",
+      "kicker": "قوائم التجاور",
+      "kicker_en": "Adjacency lists",
+      "title": "لكل عقدة جيرانها",
+      "title_en": "Neighbours per node",
+      "items": [
+        "قائمة لكل عقدة",
+        "والذاكرة بحجم الحواف",
+        "والفحص بحجم الجيران"
+      ],
+      "narration": "قوائم التجاور تحفظ لكل عقدة قائمة جيرانها، فتصير الذاكرة بحجم الحواف لا بحجم مربّع العُقد. والفحص عن حافة يمرّ على جيران العقدة، وهذا مقبول حين تكون الحواف قليلة.",
+      "duration": 17.5,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "learn-ocaml-graphs-index-p04",
+      "kicker": "قواميس التجاور",
+      "kicker_en": "Adjacency dictionaries",
+      "title": "اسم العقدة مفتاحًا",
+      "title_en": "Named nodes",
+      "items": [
+        "لكل عقدة قاموس جيران",
+        "فالعُقد تُسمّى لا تُرقَّم",
+        "والوصول بالاسم مباشر"
+      ],
+      "narration": "قواميس التجاور مثل القوائم لكن بمفتاح: لكل عقدة قاموس من جارها إلى الوزن. وبهذا تُسمّى العُقد بأسمائها لا بأرقامها، ويصير الوصول إلى حافة مباشرًا بلا بحث في قائمة.",
+      "duration": 17.5,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "learn-ocaml-graphs-index-p05",
+      "kicker": "المقارنة",
+      "kicker_en": "Comparison",
+      "title": "ثلاثة تمثيلات وثلاث كلف",
+      "title_en": "Three costs",
+      "items": [
+        "المصفوفة للرسوم الكثيفة",
+        "القوائم للقليلة الحواف",
+        "والقواميس حين تُسمّى العُقد"
+      ],
+      "narration": "المقارنة في الفصل تقول إنّ المصفوفة تناسب الرسوم الكثيفة، والقوائم تناسب قليلة الحواف، والقواميس تناسب ما تُسمّى فيه العُقد. والقياس هو ما يقرّر، لأنّ الفرق يظهر عند حجم لا في مثال صغير.",
+      "duration": 20.0,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "learn-ocaml-graphs-index-p06",
+      "kicker": "الفكرة العامة",
+      "kicker_en": "The general point",
+      "title": "التمثيل يحدّد الخوارزمية",
+      "title_en": "Representation decides",
+      "items": [
+        "الكلفة تأتي من التمثيل",
+        "لا من الخوارزمية وحدها",
+        "فاختر التمثيل أولًا"
+      ],
+      "narration": "الفكرة العامة أنّ كلفة الخوارزمية تأتي من التمثيل قبل أن تأتي من خطواتها: نفس البحث يكلّف شيئًا مختلفًا على كل تمثيل. ولهذا يُختار التمثيل أوّلًا، ثم تُكتب الخوارزمية عليه.",
+      "duration": 18.1,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "learn-ocaml-graphs-index-p07",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المجموعات المنفصلة",
+      "title_en": "Disjoint Sets",
+      "byline": "الفصل التالي · المجموعات المنفصلة",
+      "url": "/book/learn-ocaml/disjoint-sets/index/",
+      "note": "تعلّم البرمجة بلغة OCaml — Sylvain Conchon and Jean-Christophe Filliâtre · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 4.0)",
+      "narration": "في الفصل القادم ننتقل إلى المجموعات المنفصلة: بنية صغيرة تحلّ مشكلة الاتصال في الرسوم بكلفة تكاد تكون ثابتة.",
+      "reveal_at": "auto",
+      "duration": 14
+    }
+  ]
 }

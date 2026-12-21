@@ -1,121 +1,121 @@
 {
- "id": "ocaml-manual/ch02",
- "book": "ocaml-manual",
- "title": "2 The module system (نظام الوحدات)",
- "head_left": "The OCaml Manual (دليل اللغة)",
- "head_right": "Chapter 2 · The module system (الفصل الثاني: نظام الوحدات)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/ocaml-manual/ch02--index.md",
-  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "ocaml-manual-ch02-index-p01",
-   "kicker": "لماذا الوحدات",
-   "kicker_en": "Why modules",
-   "title": "حدود واضحة داخل البرنامج",
-   "title_en": "Boundaries inside a program",
-   "items": [
-    "الوحدة تجمع تعريفات مترابطة",
-    "التوقيع يعلن ما يُرى منها",
-    "الخارج لا يعرف ما لا يُعلن"
-   ],
-   "narration": "نظام الوحدات هو أداة تنظيم البرامج الكبيرة: الوحدة تجمع تعريفات مترابطة، والتوقيع يعلن ما يُرى منها للخارج. وما لا يُعلن يبقى مخفيًّا، فيصير للبرنامج حدود واضحة لا جدار واحد من الشيفرة.",
-   "duration": 21.874,
-   "reveal_at": "auto"
+  "id": "ocaml-manual/ch02",
+  "book": "ocaml-manual",
+  "title": "2 The module system (نظام الوحدات)",
+  "head_left": "The OCaml Manual (دليل اللغة)",
+  "head_right": "Chapter 2 · The module system (الفصل الثاني: نظام الوحدات)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
   },
-  {
-   "template": "section",
-   "id": "ocaml-manual-ch02-index-p02",
-   "kicker": "البنى والتوقيعات",
-   "kicker_en": "Structures and signatures",
-   "title": "ما تُخفيه وما تُظهره",
-   "title_en": "What is hidden",
-   "items": [
-    "البنية تنفيذ",
-    "التوقيع واجهة",
-    "الربط بينهما هو ما يحدّد الرؤية"
-   ],
-   "narration": "البنية هي التنفيذ، والتوقيع هو الواجهة، والربط بينهما هو ما يحدّد ما يراه الخارج. ويمكن أن يطابق التوقيع البنية أو يخفي منها، وهذا الإخفاء هو ما يمنع الاعتماد على تفاصيل تنفيذ قد تتغيّر.",
-   "duration": 20.89,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "ocaml-manual-ch02-index-p03",
-   "kicker": "الموصِّلات",
-   "kicker_en": "Functors",
-   "title": "وحدة تأخذ وحدة",
-   "title_en": "A module over a module",
-   "items": [
-    "الموصِّل دالة على الوحدات",
-    "يأخذ وحدة ويعيد وحدة",
-    "يُكتب مرّة ويُستعمل بأنواع مختلفة"
-   ],
-   "narration": "الموصِّل وحدة تأخذ وحدة أخرى وتعطي وحدة: دالة على مستوى الوحدات لا على مستوى القيم. وبه يُكتب التنفيذ مرّة واحدة ويُستعمل مع أنواع مختلفة، ما دام كل نوع يقدّم التوقيع الذي يتوقّعه الموصِّل.",
-   "duration": 21.946,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/ocaml-manual/ch02--index.md",
+    "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "ocaml-manual-ch02-index-p04",
-   "kicker": "تجريد الأنواع",
-   "kicker_en": "Type abstraction",
-   "title": "الموصِّل يخفي النوع",
-   "title_en": "The functor hides the type",
-   "items": [
-    "التوقيع يعلن النوع بلا تعريفه",
-    "العمليات وحدها تصل إليه",
-    "التنفيذ حرّ في التغيير"
-   ],
-   "narration": "مع الموصِّلات يظهر تجريد الأنواع في أقوى صوره: التوقيع يعلن وجود النوع دون أن يعرّفه، فلا يصل إليه أحد إلّا عبر العمليات المعلنة. وبهذا يستطيع المنفّذ أن يغيّر التمثيل الداخلي بلا أن يتغيّر سطر في المستعمل.",
-   "duration": 22.469,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "section",
-   "id": "ocaml-manual-ch02-index-p05",
-   "kicker": "الترجمة المنفصلة",
-   "kicker_en": "Separate compilation",
-   "title": "كل وحدة تُترجم وحدها",
-   "title_en": "Compiled alone",
-   "items": [
-    "وحدة واحدة في ملف واحد",
-    "الاعتماد على التوقيع لا على التنفيذ",
-    "تغيير التنفيذ لا يعيد بناء الكل"
-   ],
-   "narration": "الوحدات والترجمة المنفصلة وجهان لشيء واحد: كل وحدة تُترجم وحدها، وما يعتمد عليه غيرها هو توقيعها لا تنفيذها. ولهذا لا يعيد تغييرُ تنفيذٍ بناءَ كل البرنامج، وهذا مكسب عملي في مشروع كبير.",
-   "duration": 22.155,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "ocaml-manual-ch02-index-p06",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "الكائنات في OCaml",
-   "title_en": "3 Objects in OCaml",
-   "byline": "الفصل التالي · الكائنات في OCaml",
-   "url": "/book/ocaml-manual/ch03/index/",
-   "note": "دليل لغة OCaml — Xavier Leroy, Damien Doligez, Alain Frisch, Jacques Garrigue, Didier Rémy, KC Sivaramakrishnan and Jérôme Vouillon, INRIA (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-SA 4.0",
-   "narration": "في الفصل القادم ننتقل إلى الكائنات في OCaml: الأصناف والوراثة والدوال المجرّدة، وكيف تختلف عن الوحدات.",
-   "reveal_at": "auto",
-   "duration": 13.17
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch02-index-p01",
+      "kicker": "لماذا الوحدات",
+      "kicker_en": "Why modules",
+      "title": "حدود واضحة داخل البرنامج",
+      "title_en": "Boundaries inside a program",
+      "items": [
+        "الوحدة تجمع تعريفات مترابطة",
+        "التوقيع يعلن ما يُرى منها",
+        "الخارج لا يعرف ما لا يُعلن"
+      ],
+      "narration": "نظام الوحدات هو أداة تنظيم البرامج الكبيرة: الوحدة تجمع تعريفات مترابطة، والتوقيع يعلن ما يُرى منها للخارج. وما لا يُعلن يبقى مخفيًّا، فيصير للبرنامج حدود واضحة لا جدار واحد من الشيفرة.",
+      "duration": 21.874,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch02-index-p02",
+      "kicker": "البنى والتوقيعات",
+      "kicker_en": "Structures and signatures",
+      "title": "ما تُخفيه وما تُظهره",
+      "title_en": "What is hidden",
+      "items": [
+        "البنية تنفيذ",
+        "التوقيع واجهة",
+        "الربط بينهما هو ما يحدّد الرؤية"
+      ],
+      "narration": "البنية هي التنفيذ، والتوقيع هو الواجهة، والربط بينهما هو ما يحدّد ما يراه الخارج. ويمكن أن يطابق التوقيع البنية أو يخفي منها، وهذا الإخفاء هو ما يمنع الاعتماد على تفاصيل تنفيذ قد تتغيّر.",
+      "duration": 20.89,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch02-index-p03",
+      "kicker": "الموصِّلات",
+      "kicker_en": "Functors",
+      "title": "وحدة تأخذ وحدة",
+      "title_en": "A module over a module",
+      "items": [
+        "الموصِّل دالة على الوحدات",
+        "يأخذ وحدة ويعيد وحدة",
+        "يُكتب مرّة ويُستعمل بأنواع مختلفة"
+      ],
+      "narration": "الموصِّل وحدة تأخذ وحدة أخرى وتعطي وحدة: دالة على مستوى الوحدات لا على مستوى القيم. وبه يُكتب التنفيذ مرّة واحدة ويُستعمل مع أنواع مختلفة، ما دام كل نوع يقدّم التوقيع الذي يتوقّعه الموصِّل.",
+      "duration": 21.946,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch02-index-p04",
+      "kicker": "تجريد الأنواع",
+      "kicker_en": "Type abstraction",
+      "title": "الموصِّل يخفي النوع",
+      "title_en": "The functor hides the type",
+      "items": [
+        "التوقيع يعلن النوع بلا تعريفه",
+        "العمليات وحدها تصل إليه",
+        "التنفيذ حرّ في التغيير"
+      ],
+      "narration": "مع الموصِّلات يظهر تجريد الأنواع في أقوى صوره: التوقيع يعلن وجود النوع دون أن يعرّفه، فلا يصل إليه أحد إلّا عبر العمليات المعلنة. وبهذا يستطيع المنفّذ أن يغيّر التمثيل الداخلي بلا أن يتغيّر سطر في المستعمل.",
+      "duration": 22.469,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch02-index-p05",
+      "kicker": "الترجمة المنفصلة",
+      "kicker_en": "Separate compilation",
+      "title": "كل وحدة تُترجم وحدها",
+      "title_en": "Compiled alone",
+      "items": [
+        "وحدة واحدة في ملف واحد",
+        "الاعتماد على التوقيع لا على التنفيذ",
+        "تغيير التنفيذ لا يعيد بناء الكل"
+      ],
+      "narration": "الوحدات والترجمة المنفصلة وجهان لشيء واحد: كل وحدة تُترجم وحدها، وما يعتمد عليه غيرها هو توقيعها لا تنفيذها. ولهذا لا يعيد تغييرُ تنفيذٍ بناءَ كل البرنامج، وهذا مكسب عملي في مشروع كبير.",
+      "duration": 22.155,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "ocaml-manual-ch02-index-p06",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الكائنات في OCaml",
+      "title_en": "3 Objects in OCaml",
+      "byline": "الفصل التالي · الكائنات في OCaml",
+      "url": "/book/ocaml-manual/ch03/index/",
+      "note": "دليل لغة OCaml — Xavier Leroy, Damien Doligez, Alain Frisch, Jacques Garrigue, Didier Rémy, KC Sivaramakrishnan and Jérôme Vouillon, INRIA · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 4.0)",
+      "narration": "في الفصل القادم ننتقل إلى الكائنات في OCaml: الأصناف والوراثة والدوال المجرّدة، وكيف تختلف عن الوحدات.",
+      "reveal_at": "auto",
+      "duration": 13.17
+    }
+  ]
 }

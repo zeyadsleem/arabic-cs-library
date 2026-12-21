@@ -1,118 +1,118 @@
 {
- "id": "mathematics-for-cs/10-9-product-orders",
- "book": "mathematics-for-cs",
- "title": "Product Orders (ترتيبات الجداء)",
- "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
- "head_right": "Chapter 10 · Directed Graphs (الفصل العاشر: الرسوم البيانية الموجّهة)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 4.097
- },
- "scenes": [
-  {
-   "template": "section",
-   "id": "mcs-10-9-product-orders-p01",
-   "kicker": "جداء علاقتين",
-   "kicker_en": "The product of two relations",
-   "title": "بناء علاقة من علاقتين",
-   "title_en": "Building a relation from two",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "المجال جداء المجالين",
-    "والربط في المركّبتين معًا",
-    "فتنتقل الخواص إلى الجداء"
-   ],
-   "reveal_at": "auto",
-   "duration": 23.282,
-   "narration": "جداء علاقتين علاقة على أزواج العناصر: الزوج الأول يرتبط بالزوج الثاني إذا ارتبطت المركّبة الأولى بالثانية والثانية بالثانية. والمجال جداء المجالين، والمجال المقابل جداء المقابلين. فنبني علاقة جديدة من قديمة."
+  "id": "mathematics-for-cs/10-9-product-orders",
+  "book": "mathematics-for-cs",
+  "title": "Product Orders (ترتيبات الجداء)",
+  "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+  "head_right": "Chapter 10 · Directed Graphs (الفصل العاشر: الرسوم البيانية الموجّهة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "mcs-10-9-product-orders-p02",
-   "kicker": "العمر والطول",
-   "kicker_en": "Age and height",
-   "title": "أصغر سنًّا وأقصر",
-   "title_en": "Younger and shorter",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "الزوج الأول أصغر أو يساوي في العمر والطول",
-    "والجداء ترتيب جزئي",
-    "لأن كليهما كذلك"
-   ],
-   "reveal_at": "auto",
-   "duration": 23.799,
-   "narration": "مثال: علاقة على أزواج العمر والطول تعني أصغر سنًّا وأقصر. وهي جداء علاقتي أصغر من أو يساوي على الأعمار وعلى الأطوال. وبما أن كلتيهما ترتيب جزئي، فجداؤهما ترتيب جزئي. ولهذا تنتقل خواص التعدّي والانعكاسية إلى الجداء."
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 4.097
   },
-  {
-   "template": "section",
-   "id": "mcs-10-9-product-orders-p03",
-   "kicker": "ما لا ينتقل",
-   "kicker_en": "What does not carry over",
-   "title": "الخطية لا تُحفظ",
-   "title_en": "Linearity is not preserved",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "جداء ترتيبين خطيين ليس خطيًّا بالضرورة",
-    "فثمة أزواج لا تُقارن",
-    "ومنه لمّة ديلورث في صفّ الطلاب"
-   ],
-   "reveal_at": "auto",
-   "duration": 30.356,
-   "narration": "خاصية الترتيب الخطي لا تنتقل إلى الجداء. فزوج عمره مئتان وأربعون شهرًا وطوله ثمانية وستون بوصة لا يُقارن بزوج أصغر سنًّا وأطول. ومن هذا الجداء تتبع لمّة ديلورث: في صفّ من مئة وطالب واحد سلسلة من أحد عشر متزايدة في العمر والطول أو متزايدة في أحدهما وناقصة في الآخر."
+  "scenes": [
+    {
+      "template": "section",
+      "id": "mcs-10-9-product-orders-p01",
+      "kicker": "جداء علاقتين",
+      "kicker_en": "The product of two relations",
+      "title": "بناء علاقة من علاقتين",
+      "title_en": "Building a relation from two",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "المجال جداء المجالين",
+        "والربط في المركّبتين معًا",
+        "فتنتقل الخواص إلى الجداء"
+      ],
+      "reveal_at": "auto",
+      "duration": 23.282,
+      "narration": "جداء علاقتين علاقة على أزواج العناصر: الزوج الأول يرتبط بالزوج الثاني إذا ارتبطت المركّبة الأولى بالثانية والثانية بالثانية. والمجال جداء المجالين، والمجال المقابل جداء المقابلين. فنبني علاقة جديدة من قديمة."
+    },
+    {
+      "template": "section",
+      "id": "mcs-10-9-product-orders-p02",
+      "kicker": "العمر والطول",
+      "kicker_en": "Age and height",
+      "title": "أصغر سنًّا وأقصر",
+      "title_en": "Younger and shorter",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "الزوج الأول أصغر أو يساوي في العمر والطول",
+        "والجداء ترتيب جزئي",
+        "لأن كليهما كذلك"
+      ],
+      "reveal_at": "auto",
+      "duration": 23.799,
+      "narration": "مثال: علاقة على أزواج العمر والطول تعني أصغر سنًّا وأقصر. وهي جداء علاقتي أصغر من أو يساوي على الأعمار وعلى الأطوال. وبما أن كلتيهما ترتيب جزئي، فجداؤهما ترتيب جزئي. ولهذا تنتقل خواص التعدّي والانعكاسية إلى الجداء."
+    },
+    {
+      "template": "section",
+      "id": "mcs-10-9-product-orders-p03",
+      "kicker": "ما لا ينتقل",
+      "kicker_en": "What does not carry over",
+      "title": "الخطية لا تُحفظ",
+      "title_en": "Linearity is not preserved",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "جداء ترتيبين خطيين ليس خطيًّا بالضرورة",
+        "فثمة أزواج لا تُقارن",
+        "ومنه لمّة ديلورث في صفّ الطلاب"
+      ],
+      "reveal_at": "auto",
+      "duration": 30.356,
+      "narration": "خاصية الترتيب الخطي لا تنتقل إلى الجداء. فزوج عمره مئتان وأربعون شهرًا وطوله ثمانية وستون بوصة لا يُقارن بزوج أصغر سنًّا وأطول. ومن هذا الجداء تتبع لمّة ديلورث: في صفّ من مئة وطالب واحد سلسلة من أحد عشر متزايدة في العمر والطول أو متزايدة في أحدهما وناقصة في الآخر."
+    },
+    {
+      "template": "takeaway",
+      "id": "mcs-10-9-product-orders-p04",
+      "eyebrow": "خلاصة القسم",
+      "eyebrow_en": "What stays with you",
+      "title": "شرطان معًا",
+      "title_en": "A relation on pairs",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "الجداء يربط زوجين بشرطين معًا",
+        "ويحفظ التعدّي والانعكاسية",
+        "ولا يحفظ الخطية"
+      ],
+      "reveal_at": "auto",
+      "duration": 23.332,
+      "narration": "الخلاصة: جداء العلاقتين علاقة على الأزواج، تربط زوجين إذا ارتبطت مركّبتاهما في العلاقتين. ويحفظ التعدّي والانعكاسية وضادّية التماثل، ولا يحفظ الخطية. فجداء ترتيبين جزئيين ترتيب جزئي، وقد لا يكون خطيًّا."
+    },
+    {
+      "template": "closing",
+      "id": "mcs-10-9-product-orders-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "علاقات التكافؤ",
+      "title_en": "Equivalence Relations",
+      "title_px": 78,
+      "byline": "القسم ١٠٫١٠ · علاقات التكافؤ",
+      "url": "/book/mathematics-for-cs/ch10-directed-graphs/sec-equivalence-relations/",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 3.0)",
+      "narration": "في الصفحة التالية علاقات التكافؤ.",
+      "reveal_at": "auto",
+      "duration": 6.448
+    }
+  ],
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch10-directed-graphs--sec-product-orders.md",
+    "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
   },
-  {
-   "template": "takeaway",
-   "id": "mcs-10-9-product-orders-p04",
-   "eyebrow": "خلاصة القسم",
-   "eyebrow_en": "What stays with you",
-   "title": "شرطان معًا",
-   "title_en": "A relation on pairs",
-   "title_px": 92,
-   "item_px": 38,
-   "item_pad": 20,
-   "items": [
-    "الجداء يربط زوجين بشرطين معًا",
-    "ويحفظ التعدّي والانعكاسية",
-    "ولا يحفظ الخطية"
-   ],
-   "reveal_at": "auto",
-   "duration": 23.332,
-   "narration": "الخلاصة: جداء العلاقتين علاقة على الأزواج، تربط زوجين إذا ارتبطت مركّبتاهما في العلاقتين. ويحفظ التعدّي والانعكاسية وضادّية التماثل، ولا يحفظ الخطية. فجداء ترتيبين جزئيين ترتيب جزئي، وقد لا يكون خطيًّا."
-  },
-  {
-   "template": "closing",
-   "id": "mcs-10-9-product-orders-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "علاقات التكافؤ",
-   "title_en": "Equivalence Relations",
-   "title_px": 78,
-   "byline": "القسم ١٠٫١٠ · علاقات التكافؤ",
-   "url": "/book/mathematics-for-cs/ch10-directed-graphs/sec-equivalence-relations/",
-   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
-   "narration": "في الصفحة التالية علاقات التكافؤ.",
-   "reveal_at": "auto",
-   "duration": 6.448
-  }
- ],
- "provenance": {
-  "page": "content/mathematics-for-cs/ch10-directed-graphs--sec-product-orders.md",
-  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

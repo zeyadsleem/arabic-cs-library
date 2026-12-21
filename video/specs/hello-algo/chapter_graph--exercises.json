@@ -1,106 +1,106 @@
 {
- "id": "hello-algo/chapter_graph--exercises",
- "book": "hello-algo",
- "title": "Exercises (تمارين)",
- "head_left": "Hello Algo (مرحباً بالخوارزميات)",
- "head_right": "Graph (الرسم البياني)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/hello-algo/chapter_graph--exercises.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "hello-algo-graph--exercises-p01",
-   "kicker": "مراجعة المفاهيم",
-   "kicker_en": "Concept review",
-   "title": "التمثيل والاجتياز",
-   "title_en": "Representing and traversing",
-   "items": [
-    "قائمة تجاور ومصفوفة للرسم نفسه",
-    "وترتيب الزيارة بالعرض وبالعمق",
-    "وهل يكفي اجتياز واحد من رأس واحد"
-   ],
-   "narration": "المراجعة تضع رسمًا غير موجّه بأربعة رؤوس وأربعة أضلاع، وتطلب كتابة قائمة تجاوره ثم ملء مصفوفة تجاوره، فتقابل الطريقتين على الرسم نفسه. ثم تنتقل إلى رسم آخر وتطلب ترتيب الزيارة بالعرض أولًا وبالعمق أولًا انطلاقًا من رأس واحد، وتنتهي برسم فيه ثلاثة أجزاء منفصلة وتسأل ما يزوره اجتياز واحد.",
-   "duration": 33.79,
-   "reveal_at": "auto"
+  "id": "hello-algo/chapter_graph--exercises",
+  "book": "hello-algo",
+  "title": "Exercises (تمارين)",
+  "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+  "head_right": "Graph (الرسم البياني)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-graph--exercises-p02",
-   "kicker": "الإجابات",
-   "kicker_en": "The answers",
-   "title": "الأضلاع والمكوّنات",
-   "title_en": "Edges and components",
-   "items": [
-    "كل جار في القائمة واحد في المصفوفة",
-    "والعرض يزور القريب قبل البعيد",
-    "والرأس المعزول لا يصله اجتياز"
-   ],
-   "narration": "قائمة التجاور والمصفوفة تصفان الأضلاع نفسها، فما يظهر جارًا في القائمة يظهر واحدًا في المصفوفة. والاجتياز بالعرض يزور الرؤوس على مسافة ضلع واحد قبل التي على مسافة ضلعين، والاجتياز بالعمق ينزل في أول جار غير مزار حتى لا يبقى أمامه شيء ثم يعود. والرسم المفصول إلى ثلاثة أجزاء لا يزوره اجتياز واحد من رأس واحد.",
-   "duration": 37.93,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "hello-algo-graph--exercises-p03",
-   "kicker": "التمارين البرمجية",
-   "kicker_en": "Programming exercises",
-   "title": "هل يوجد مسار",
-   "title_en": "Does a path exist",
-   "items": [
-    "رسم غير موجّه فيه n من الرؤوس",
-    "وأضلاع معطاة كمصفوفة أزواج",
-    "أعد صحة وجود مسار بين رأسين"
-   ],
-   "narration": "التمرين يعطي رسمًا غير موجّه فيه n من الرؤوس وأضلاعه في مصفوفة أزواج، ويطلب تحديد ما إذا كان هناك مسار بين رأس بداية ورأس نهاية. وهو تمرين على الاجتياز لا على التمثيل، لأن السؤال لا يطلب شكل الرسم بل يطلب بلوغ رأس منه، ويكفي فيه اجتياز واحد يبدأ من رأس البداية.",
-   "duration": 35.17,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/hello-algo/chapter_graph--exercises.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-graph--exercises-p04",
-   "kicker": "الطريق",
-   "kicker_en": "The way in",
-   "title": "أضف الضلع في الاتجاهين",
-   "title_en": "Add the edge both ways",
-   "items": [
-    "كل ضلع غير موجّه يُضاف مرتين",
-    "سجّل الرؤوس المزارة منعًا للدورات",
-    "وتوقّف فور بلوغ الهدف"
-   ],
-   "narration": "الطريق إلى الحل يبدأ ببناء قوائم التجاور، وكل ضلع غير موجّه يُضاف في الاتجاهين لأن الرسم غير موجّه. ثم يُجتاز من رأس البداية مع تسجيل كل رأس زُير، لأن الرسم قد يحوي دورات فيدور الاجتياز بلا نهاية. فإن بلغ الهدف أُعيدت الصحة، وإن انتهى الاجتياز دونه أُعيد النفي.",
-   "duration": 33.1,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "hello-algo-graph--exercises-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "البحث",
-   "title_en": "Searching",
-   "title_px": 88,
-   "byline": "الفصل العاشر · البحث",
-   "url": "/book/hello-algo/chapter_searching/index/",
-   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "narration": "في الفصل التالي البحث: كيف نجد قيمة داخل بنية.",
-   "reveal_at": "auto",
-   "duration": 6.21
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hello-algo-graph--exercises-p01",
+      "kicker": "مراجعة المفاهيم",
+      "kicker_en": "Concept review",
+      "title": "التمثيل والاجتياز",
+      "title_en": "Representing and traversing",
+      "items": [
+        "قائمة تجاور ومصفوفة للرسم نفسه",
+        "وترتيب الزيارة بالعرض وبالعمق",
+        "وهل يكفي اجتياز واحد من رأس واحد"
+      ],
+      "narration": "المراجعة تضع رسمًا غير موجّه بأربعة رؤوس وأربعة أضلاع، وتطلب كتابة قائمة تجاوره ثم ملء مصفوفة تجاوره، فتقابل الطريقتين على الرسم نفسه. ثم تنتقل إلى رسم آخر وتطلب ترتيب الزيارة بالعرض أولًا وبالعمق أولًا انطلاقًا من رأس واحد، وتنتهي برسم فيه ثلاثة أجزاء منفصلة وتسأل ما يزوره اجتياز واحد.",
+      "duration": 33.79,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-graph--exercises-p02",
+      "kicker": "الإجابات",
+      "kicker_en": "The answers",
+      "title": "الأضلاع والمكوّنات",
+      "title_en": "Edges and components",
+      "items": [
+        "كل جار في القائمة واحد في المصفوفة",
+        "والعرض يزور القريب قبل البعيد",
+        "والرأس المعزول لا يصله اجتياز"
+      ],
+      "narration": "قائمة التجاور والمصفوفة تصفان الأضلاع نفسها، فما يظهر جارًا في القائمة يظهر واحدًا في المصفوفة. والاجتياز بالعرض يزور الرؤوس على مسافة ضلع واحد قبل التي على مسافة ضلعين، والاجتياز بالعمق ينزل في أول جار غير مزار حتى لا يبقى أمامه شيء ثم يعود. والرسم المفصول إلى ثلاثة أجزاء لا يزوره اجتياز واحد من رأس واحد.",
+      "duration": 37.93,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-graph--exercises-p03",
+      "kicker": "التمارين البرمجية",
+      "kicker_en": "Programming exercises",
+      "title": "هل يوجد مسار",
+      "title_en": "Does a path exist",
+      "items": [
+        "رسم غير موجّه فيه n من الرؤوس",
+        "وأضلاع معطاة كمصفوفة أزواج",
+        "أعد صحة وجود مسار بين رأسين"
+      ],
+      "narration": "التمرين يعطي رسمًا غير موجّه فيه n من الرؤوس وأضلاعه في مصفوفة أزواج، ويطلب تحديد ما إذا كان هناك مسار بين رأس بداية ورأس نهاية. وهو تمرين على الاجتياز لا على التمثيل، لأن السؤال لا يطلب شكل الرسم بل يطلب بلوغ رأس منه، ويكفي فيه اجتياز واحد يبدأ من رأس البداية.",
+      "duration": 35.17,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-graph--exercises-p04",
+      "kicker": "الطريق",
+      "kicker_en": "The way in",
+      "title": "أضف الضلع في الاتجاهين",
+      "title_en": "Add the edge both ways",
+      "items": [
+        "كل ضلع غير موجّه يُضاف مرتين",
+        "سجّل الرؤوس المزارة منعًا للدورات",
+        "وتوقّف فور بلوغ الهدف"
+      ],
+      "narration": "الطريق إلى الحل يبدأ ببناء قوائم التجاور، وكل ضلع غير موجّه يُضاف في الاتجاهين لأن الرسم غير موجّه. ثم يُجتاز من رأس البداية مع تسجيل كل رأس زُير، لأن الرسم قد يحوي دورات فيدور الاجتياز بلا نهاية. فإن بلغ الهدف أُعيدت الصحة، وإن انتهى الاجتياز دونه أُعيد النفي.",
+      "duration": 33.1,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "hello-algo-graph--exercises-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "البحث",
+      "title_en": "Searching",
+      "title_px": 88,
+      "byline": "الفصل العاشر · البحث",
+      "url": "/book/hello-algo/chapter_searching/index/",
+      "note": "Hello Algo — krahets · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
+      "narration": "في الفصل التالي البحث: كيف نجد قيمة داخل بنية.",
+      "reveal_at": "auto",
+      "duration": 6.21
+    }
+  ]
 }

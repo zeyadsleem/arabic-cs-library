@@ -1,153 +1,153 @@
 {
- "id": "learn-ocaml/sets-and-dictionaries",
- "book": "learn-ocaml",
- "title": "Sets and Dictionaries (المجموعات والقواميس)",
- "head_left": "Learn Programming with OCaml (تعلّم البرمجة بلغة OCaml)",
- "head_right": "Learn Programming with OCaml · 5 (الفصل الخامس)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/learn-ocaml/sets-and-dictionaries--index.md",
-  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "learn-ocaml-sets-and-dictionaries-index-p01",
-   "kicker": "السؤال",
-   "kicker_en": "The question",
-   "title": "بحث وإضافة وحذف",
-   "title_en": "Find, add, remove",
-   "items": [
-    "ثلاث عمليات تحكم البنية",
-    "والكلفة تختلف بالتمثيل",
-    "وكل بنية في هذا الفصل جواب"
-   ],
-   "narration": "المجموعات والقواميس تُبنى لثلاث عمليات: البحث والإضافة والحذف. وكل بنية في هذا الفصل جواب عن سؤال واحد: كيف تُنفَّذ الثلاث بكلفة مقبولة على بيانات كبيرة؟",
-   "duration": 15.6,
-   "reveal_at": "auto"
+  "id": "learn-ocaml/sets-and-dictionaries",
+  "book": "learn-ocaml",
+  "title": "Sets and Dictionaries (المجموعات والقواميس)",
+  "head_left": "Learn Programming with OCaml (تعلّم البرمجة بلغة OCaml)",
+  "head_right": "Learn Programming with OCaml · 5 (الفصل الخامس)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
   },
-  {
-   "template": "section",
-   "id": "learn-ocaml-sets-and-dictionaries-index-p02",
-   "kicker": "أشجار البحث",
-   "kicker_en": "Search trees",
-   "title": "ترتيب يوجّه البحث",
-   "title_en": "Order guides the search",
-   "items": [
-    "كل عقدة تفصل أصغر من أكبر",
-    "فالبحث ينزل فرعًا واحدًا",
-    "والكلفة بقدر ارتفاع الشجرة"
-   ],
-   "narration": "شجرة البحث الثنائية تحفظ الترتيب: كل عقدة تفصل ما هو أصغر من مفتاحها عمّا هو أكبر. فالبحث ينزل فرعًا واحدًا في كل مستوى، وتصير الكلفة بقدر ارتفاع الشجرة لا بعدد عناصرها.",
-   "duration": 19.4,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "learn-ocaml-sets-and-dictionaries-index-p03",
-   "kicker": "أشجار AVL",
-   "kicker_en": "AVL trees",
-   "title": "ارتفاع مضمون",
-   "title_en": "Bounded height",
-   "items": [
-    "الشجرة تعيد التوازن",
-    "فلا تنحرف إلى قائمة",
-    "والكلفة لوغاريتمية دائمًا"
-   ],
-   "narration": "أشجار AVL تضيف شرطًا يحفظ التوازن: إذا انحرف فرعان عن الارتفاع المسموح تُعاد الشجرة متوازنة. وبهذا لا تنحرف الشجرة إلى قائمة مهما أُضيف بترتيب سيّئ، وتبقى الكلفة لوغاريتمية دائمًا.",
-   "duration": 18.1,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/learn-ocaml/sets-and-dictionaries--index.md",
+    "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "learn-ocaml-sets-and-dictionaries-index-p04",
-   "kicker": "جداول التجزئة",
-   "kicker_en": "Hash tables",
-   "title": "الحساب بدل المقارنة",
-   "title_en": "Compute, do not compare",
-   "items": [
-    "دالّة تحوّل المفتاح إلى موضع",
-    "فالوصول بالزمن الثابت",
-    "والتعارض يُحلّ بقائمة أو غيرها"
-   ],
-   "narration": "جداول التجزئة تستبدل المقارنة بالحساب: دالّة تحوّل المفتاح إلى موضع في مصفوفة، فالوصول بالزمن الثابت في المعدّل. والتعارض بين مفتاحين يُحلّ بسلسلة أو بمسح، وطريقة الحلّ تحدّد الكلفة في أسوأ حال.",
-   "duration": 19.4,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "section",
-   "id": "learn-ocaml-sets-and-dictionaries-index-p05",
-   "kicker": "أشجار البادئة",
-   "kicker_en": "Prefix trees",
-   "title": "الحرف يقود إلى التالي",
-   "title_en": "A letter to the next",
-   "items": [
-    "كل عقدة حرف",
-    "والمسار كلمة",
-    "فالبحث بالسابقة طبيعي"
-   ],
-   "narration": "شجرة البادئة تخزّن الكلمات حرفًا حرفًا: كل عقدة حرف، والمسار من الجذر إلى عقدة كلمة. وبهذا يصير البحث بالسابقة طبيعيًّا، لأنّ كل بادئة مسار في الشجرة لا عملية إضافية.",
-   "duration": 18.1,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "section",
-   "id": "learn-ocaml-sets-and-dictionaries-index-p06",
-   "kicker": "باتريشيا",
-   "kicker_en": "Patricia",
-   "title": "ضغط المسارات",
-   "title_en": "Compressed paths",
-   "items": [
-    "المسار الواحد يُضغط",
-    "فتقلّ العقد",
-    "وتقلّ الذاكرة والزيارات"
-   ],
-   "narration": "أشجار باتريشيا تضغط المسارات التي لا تتفرّع: بدل عقدة لكل حرف تُحفظ القطعة كلها في عقدة واحدة. فتقّل العقد والذاكرة، وتقلّ الزيارات في كل بحث، وهذا مكسب في مجموعات كبيرة من النصوص.",
-   "duration": 20.0,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "section",
-   "id": "learn-ocaml-sets-and-dictionaries-index-p07",
-   "kicker": "الاختيار",
-   "kicker_en": "Choosing",
-   "title": "حسب العمل الغالب",
-   "title_en": "By the common operation",
-   "items": [
-    "بحث فقط: شجرة متوازنة",
-    "إضافة كثيرة: جدول تجزئة",
-    "وبحث بالسابقة: شجرة بادئة"
-   ],
-   "narration": "الاختيار بين هذه البنى بحسب العمل الغالب: بحث فقط يستفيد من شجرة متوازنة، وإضافة كثيرة من جدول تجزئة، وبحث بالسابقة من شجرة بادئة. ولا بنية أفضل في كل الحالات، وهذا هو الدرس.",
-   "duration": 20.0,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "learn-ocaml-sets-and-dictionaries-index-p08",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "الطوابير",
-   "title_en": "Queues",
-   "byline": "الفصل التالي · الطوابير",
-   "url": "/book/learn-ocaml/queues/index/",
-   "note": "تعلّم البرمجة بلغة OCaml — Sylvain Conchon and Jean-Christophe Filliâtre (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-SA 4.0",
-   "narration": "في الفصل القادم ننتقل إلى الطوابير: أمرية ودائمة، وعادية وبأولوية.",
-   "reveal_at": "auto",
-   "duration": 14
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "learn-ocaml-sets-and-dictionaries-index-p01",
+      "kicker": "السؤال",
+      "kicker_en": "The question",
+      "title": "بحث وإضافة وحذف",
+      "title_en": "Find, add, remove",
+      "items": [
+        "ثلاث عمليات تحكم البنية",
+        "والكلفة تختلف بالتمثيل",
+        "وكل بنية في هذا الفصل جواب"
+      ],
+      "narration": "المجموعات والقواميس تُبنى لثلاث عمليات: البحث والإضافة والحذف. وكل بنية في هذا الفصل جواب عن سؤال واحد: كيف تُنفَّذ الثلاث بكلفة مقبولة على بيانات كبيرة؟",
+      "duration": 15.6,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "learn-ocaml-sets-and-dictionaries-index-p02",
+      "kicker": "أشجار البحث",
+      "kicker_en": "Search trees",
+      "title": "ترتيب يوجّه البحث",
+      "title_en": "Order guides the search",
+      "items": [
+        "كل عقدة تفصل أصغر من أكبر",
+        "فالبحث ينزل فرعًا واحدًا",
+        "والكلفة بقدر ارتفاع الشجرة"
+      ],
+      "narration": "شجرة البحث الثنائية تحفظ الترتيب: كل عقدة تفصل ما هو أصغر من مفتاحها عمّا هو أكبر. فالبحث ينزل فرعًا واحدًا في كل مستوى، وتصير الكلفة بقدر ارتفاع الشجرة لا بعدد عناصرها.",
+      "duration": 19.4,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "learn-ocaml-sets-and-dictionaries-index-p03",
+      "kicker": "أشجار AVL",
+      "kicker_en": "AVL trees",
+      "title": "ارتفاع مضمون",
+      "title_en": "Bounded height",
+      "items": [
+        "الشجرة تعيد التوازن",
+        "فلا تنحرف إلى قائمة",
+        "والكلفة لوغاريتمية دائمًا"
+      ],
+      "narration": "أشجار AVL تضيف شرطًا يحفظ التوازن: إذا انحرف فرعان عن الارتفاع المسموح تُعاد الشجرة متوازنة. وبهذا لا تنحرف الشجرة إلى قائمة مهما أُضيف بترتيب سيّئ، وتبقى الكلفة لوغاريتمية دائمًا.",
+      "duration": 18.1,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "learn-ocaml-sets-and-dictionaries-index-p04",
+      "kicker": "جداول التجزئة",
+      "kicker_en": "Hash tables",
+      "title": "الحساب بدل المقارنة",
+      "title_en": "Compute, do not compare",
+      "items": [
+        "دالّة تحوّل المفتاح إلى موضع",
+        "فالوصول بالزمن الثابت",
+        "والتعارض يُحلّ بقائمة أو غيرها"
+      ],
+      "narration": "جداول التجزئة تستبدل المقارنة بالحساب: دالّة تحوّل المفتاح إلى موضع في مصفوفة، فالوصول بالزمن الثابت في المعدّل. والتعارض بين مفتاحين يُحلّ بسلسلة أو بمسح، وطريقة الحلّ تحدّد الكلفة في أسوأ حال.",
+      "duration": 19.4,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "learn-ocaml-sets-and-dictionaries-index-p05",
+      "kicker": "أشجار البادئة",
+      "kicker_en": "Prefix trees",
+      "title": "الحرف يقود إلى التالي",
+      "title_en": "A letter to the next",
+      "items": [
+        "كل عقدة حرف",
+        "والمسار كلمة",
+        "فالبحث بالسابقة طبيعي"
+      ],
+      "narration": "شجرة البادئة تخزّن الكلمات حرفًا حرفًا: كل عقدة حرف، والمسار من الجذر إلى عقدة كلمة. وبهذا يصير البحث بالسابقة طبيعيًّا، لأنّ كل بادئة مسار في الشجرة لا عملية إضافية.",
+      "duration": 18.1,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "learn-ocaml-sets-and-dictionaries-index-p06",
+      "kicker": "باتريشيا",
+      "kicker_en": "Patricia",
+      "title": "ضغط المسارات",
+      "title_en": "Compressed paths",
+      "items": [
+        "المسار الواحد يُضغط",
+        "فتقلّ العقد",
+        "وتقلّ الذاكرة والزيارات"
+      ],
+      "narration": "أشجار باتريشيا تضغط المسارات التي لا تتفرّع: بدل عقدة لكل حرف تُحفظ القطعة كلها في عقدة واحدة. فتقّل العقد والذاكرة، وتقلّ الزيارات في كل بحث، وهذا مكسب في مجموعات كبيرة من النصوص.",
+      "duration": 20.0,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "learn-ocaml-sets-and-dictionaries-index-p07",
+      "kicker": "الاختيار",
+      "kicker_en": "Choosing",
+      "title": "حسب العمل الغالب",
+      "title_en": "By the common operation",
+      "items": [
+        "بحث فقط: شجرة متوازنة",
+        "إضافة كثيرة: جدول تجزئة",
+        "وبحث بالسابقة: شجرة بادئة"
+      ],
+      "narration": "الاختيار بين هذه البنى بحسب العمل الغالب: بحث فقط يستفيد من شجرة متوازنة، وإضافة كثيرة من جدول تجزئة، وبحث بالسابقة من شجرة بادئة. ولا بنية أفضل في كل الحالات، وهذا هو الدرس.",
+      "duration": 20.0,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "learn-ocaml-sets-and-dictionaries-index-p08",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الطوابير",
+      "title_en": "Queues",
+      "byline": "الفصل التالي · الطوابير",
+      "url": "/book/learn-ocaml/queues/index/",
+      "note": "تعلّم البرمجة بلغة OCaml — Sylvain Conchon and Jean-Christophe Filliâtre · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 4.0)",
+      "narration": "في الفصل القادم ننتقل إلى الطوابير: أمرية ودائمة، وعادية وبأولوية.",
+      "reveal_at": "auto",
+      "duration": 14
+    }
+  ]
 }

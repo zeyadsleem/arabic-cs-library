@@ -1,106 +1,106 @@
 {
- "id": "hello-algo/chapter_dynamic_programming--exercises",
- "book": "hello-algo",
- "title": "Exercises (تمارين)",
- "head_left": "Hello Algo (مرحباً بالخوارزميات)",
- "head_right": "Dynamic Programming (البرمجة الديناميكية)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/hello-algo/chapter_dynamic_programming--exercises.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "hello-algo-dynamic-programming--exercises-p01",
-   "kicker": "مراجعة المفاهيم",
-   "kicker_en": "Concept review",
-   "title": "متى تصلح",
-   "title_en": "When it applies",
-   "items": [
-    "هل كل علاقة تعاودية برمجة ديناميكية",
-    "وخلية واحدة في جدول الحقيبة",
-    "وأي ترتيب لتحديث السعات"
-   ],
-   "narration": "المراجعة تعرض قول طالب بأن كل علاقة تعاودية تُحلّ بالبرمجة الديناميكية، وتطلب الحكم على مهام متعددة. ثم تنتقل إلى مسألة حقيبة بأوزان وقيم وسعة أربعة وتطلب حساب خلية واحدة من جدولها من الخليتين اللتين تسبقانها. وتنتهي بسؤال عن ترتيب تحديث السعات حين يُختار العنصر مرة واحدة على الأكثر.",
-   "duration": 33.1,
-   "reveal_at": "auto"
+  "id": "hello-algo/chapter_dynamic_programming--exercises",
+  "book": "hello-algo",
+  "title": "Exercises (تمارين)",
+  "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+  "head_right": "Dynamic Programming (البرمجة الديناميكية)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-dynamic-programming--exercises-p02",
-   "kicker": "الإجابات",
-   "kicker_en": "The answers",
-   "title": "الاختيار والترتيب",
-   "title_en": "Choice and order",
-   "items": [
-    "أدنى عدد عملات لبناء مبلغ",
-    "وقيمة الخلية هي الأفضل بين الأخذ والترك",
-    "والسعات تُحدَّث من الأكبر إلى الأصغر"
-   ],
-   "narration": "قول الطالب غير صحيح، فالتعاود وحده لا يكفي: لا بد من تداخل المسائل الفرعية حتى يُستفاد من حفظها. وقيمة الخلية في جدول الحقيبة هي الأفضل بين ترك العنصر كما هو في الصف السابق وأخذه بإضافة قيمته إلى خلية السعة المتبقية. وتحديث السعات من الأكبر إلى الأصغر يمنع اختيار العنصر نفسه أكثر من مرة.",
-   "duration": 36.55,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "hello-algo-dynamic-programming--exercises-p03",
-   "kicker": "التمارين البرمجية",
-   "kicker_en": "Programming exercises",
-   "title": "الدرج والحقيبة",
-   "title_en": "Stairs and knapsack",
-   "items": [
-    "عدد طرق صعود درج من n درجة",
-    "وحقيبة صفر وواحد بالجدول",
-    "وكل عنصر مرة واحدة على الأكثر"
-   ],
-   "narration": "التمرينان يمثّلان الحالتين اللتين راجعتهما الصفحة: عدد طرق صعود درج بخطوة أو خطوتين، وهي مسألة تعاودية تشبه فيبوناتشي، وحقيبة صفر وواحد تُملأ بالجدول. والأول يُحلّ بمصفوفة أحادية، والثاني يحتاج صفًا لكل عنصر وعمودًا لكل سعة.",
-   "duration": 24.14,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/hello-algo/chapter_dynamic_programming--exercises.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-dynamic-programming--exercises-p04",
-   "kicker": "الطريق",
-   "kicker_en": "The way in",
-   "title": "الحالة والانتقال",
-   "title_en": "State and transition",
-   "items": [
-    "الخطوة الأخيرة تغطي درجة أو درجتين",
-    "فعدد الطرق مجموع الحالتين قبلها",
-    "وامسح السعات تنازليًا"
-   ],
-   "narration": "الطريق إلى الحل يبدأ بتحديد الحالة: في الدرج الحالة هي عدد الطرق للوصول إلى درجة معيّنة، والخطوة الأخيرة تغطي درجة واحدة أو درجتين، فالحالة مجموع الحالتين قبلها. وفي الحقيبة تُمسح السعات من الأكبر إلى الأصغر في كل صف، حتى لا يدخل العنصر الحالي في حسابه أكثر من مرة.",
-   "duration": 33.1,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "hello-algo-dynamic-programming--exercises-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "الجشع",
-   "title_en": "Greedy",
-   "title_px": 88,
-   "byline": "الفصل الخامس عشر · الجشع",
-   "url": "/book/hello-algo/chapter_greedy/index/",
-   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "narration": "في الفصل التالي الجشع: قرار محلي في كل خطوة.",
-   "reveal_at": "auto",
-   "duration": 6.21
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hello-algo-dynamic-programming--exercises-p01",
+      "kicker": "مراجعة المفاهيم",
+      "kicker_en": "Concept review",
+      "title": "متى تصلح",
+      "title_en": "When it applies",
+      "items": [
+        "هل كل علاقة تعاودية برمجة ديناميكية",
+        "وخلية واحدة في جدول الحقيبة",
+        "وأي ترتيب لتحديث السعات"
+      ],
+      "narration": "المراجعة تعرض قول طالب بأن كل علاقة تعاودية تُحلّ بالبرمجة الديناميكية، وتطلب الحكم على مهام متعددة. ثم تنتقل إلى مسألة حقيبة بأوزان وقيم وسعة أربعة وتطلب حساب خلية واحدة من جدولها من الخليتين اللتين تسبقانها. وتنتهي بسؤال عن ترتيب تحديث السعات حين يُختار العنصر مرة واحدة على الأكثر.",
+      "duration": 33.1,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-dynamic-programming--exercises-p02",
+      "kicker": "الإجابات",
+      "kicker_en": "The answers",
+      "title": "الاختيار والترتيب",
+      "title_en": "Choice and order",
+      "items": [
+        "أدنى عدد عملات لبناء مبلغ",
+        "وقيمة الخلية هي الأفضل بين الأخذ والترك",
+        "والسعات تُحدَّث من الأكبر إلى الأصغر"
+      ],
+      "narration": "قول الطالب غير صحيح، فالتعاود وحده لا يكفي: لا بد من تداخل المسائل الفرعية حتى يُستفاد من حفظها. وقيمة الخلية في جدول الحقيبة هي الأفضل بين ترك العنصر كما هو في الصف السابق وأخذه بإضافة قيمته إلى خلية السعة المتبقية. وتحديث السعات من الأكبر إلى الأصغر يمنع اختيار العنصر نفسه أكثر من مرة.",
+      "duration": 36.55,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-dynamic-programming--exercises-p03",
+      "kicker": "التمارين البرمجية",
+      "kicker_en": "Programming exercises",
+      "title": "الدرج والحقيبة",
+      "title_en": "Stairs and knapsack",
+      "items": [
+        "عدد طرق صعود درج من n درجة",
+        "وحقيبة صفر وواحد بالجدول",
+        "وكل عنصر مرة واحدة على الأكثر"
+      ],
+      "narration": "التمرينان يمثّلان الحالتين اللتين راجعتهما الصفحة: عدد طرق صعود درج بخطوة أو خطوتين، وهي مسألة تعاودية تشبه فيبوناتشي، وحقيبة صفر وواحد تُملأ بالجدول. والأول يُحلّ بمصفوفة أحادية، والثاني يحتاج صفًا لكل عنصر وعمودًا لكل سعة.",
+      "duration": 24.14,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-dynamic-programming--exercises-p04",
+      "kicker": "الطريق",
+      "kicker_en": "The way in",
+      "title": "الحالة والانتقال",
+      "title_en": "State and transition",
+      "items": [
+        "الخطوة الأخيرة تغطي درجة أو درجتين",
+        "فعدد الطرق مجموع الحالتين قبلها",
+        "وامسح السعات تنازليًا"
+      ],
+      "narration": "الطريق إلى الحل يبدأ بتحديد الحالة: في الدرج الحالة هي عدد الطرق للوصول إلى درجة معيّنة، والخطوة الأخيرة تغطي درجة واحدة أو درجتين، فالحالة مجموع الحالتين قبلها. وفي الحقيبة تُمسح السعات من الأكبر إلى الأصغر في كل صف، حتى لا يدخل العنصر الحالي في حسابه أكثر من مرة.",
+      "duration": 33.1,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "hello-algo-dynamic-programming--exercises-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الجشع",
+      "title_en": "Greedy",
+      "title_px": 88,
+      "byline": "الفصل الخامس عشر · الجشع",
+      "url": "/book/hello-algo/chapter_greedy/index/",
+      "note": "Hello Algo — krahets · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
+      "narration": "في الفصل التالي الجشع: قرار محلي في كل خطوة.",
+      "reveal_at": "auto",
+      "duration": 6.21
+    }
+  ]
 }

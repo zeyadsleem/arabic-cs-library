@@ -1,192 +1,192 @@
 {
- "id": "mooc/part-13--4-more-pygame-techniques",
- "book": "mooc",
- "title": "More Pygame Techniques (تقنيات pygame إضافية)",
- "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
- "head_right": "Part 13 · More Pygame Techniques (الجزء 13 · تقنيات pygame إضافية)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 4.1
- },
- "scenes": [
-  {
-   "template": "title",
-   "id": "mooc-part-13-4-p01",
-   "eyebrow": "آخر أدوات pygame",
-   "eyebrow_en": "The last pygame tools",
-   "title": "تقنيات pygame إضافية",
-   "title_en": "More Pygame Techniques",
-   "title_px": 84,
-   "byline": "الجزء 13 · القسم الرابع · برمجة بايثون 2026",
-   "lede": "ثلاث أدوات صغيرة تُكمل ما بنيناه: عنوان للنافذة، وأشكال مرسومة، ونص مكتوب على الشاشة.",
-   "stats": [
+  "id": "mooc/part-13--4-more-pygame-techniques",
+  "book": "mooc",
+  "title": "More Pygame Techniques (تقنيات pygame إضافية)",
+  "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+  "head_right": "Part 13 · More Pygame Techniques (الجزء 13 · تقنيات pygame إضافية)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 4.1
+  },
+  "scenes": [
     {
-     "value": "3",
-     "label": "أدوات: عنوان وأشكال ونص"
+      "template": "title",
+      "id": "mooc-part-13-4-p01",
+      "eyebrow": "آخر أدوات pygame",
+      "eyebrow_en": "The last pygame tools",
+      "title": "تقنيات pygame إضافية",
+      "title_en": "More Pygame Techniques",
+      "title_px": 84,
+      "byline": "الجزء 13 · القسم الرابع · برمجة بايثون 2026",
+      "lede": "ثلاث أدوات صغيرة تُكمل ما بنيناه: عنوان للنافذة، وأشكال مرسومة، ونص مكتوب على الشاشة.",
+      "stats": [
+        {
+          "value": "3",
+          "label": "أدوات: عنوان وأشكال ونص"
+        },
+        {
+          "value": "3",
+          "label": "أشكال: مستطيل ودائرة وخط"
+        },
+        {
+          "value": "2",
+          "label": "خطوتان لرسم النص"
+        }
+      ],
+      "narration": "هذا آخر قسم في pygame: ثلاث أدوات صغيرة تُكمل ما بنيناه. عنوان يظهر في شريط النافذة، وأشكال نرسمها داخل الشاشة، ونص نكتبه على اللوحة نفسها.",
+      "reveal_at": "auto",
+      "duration": 17.3
     },
     {
-     "value": "3",
-     "label": "أشكال: مستطيل ودائرة وخط"
+      "template": "section",
+      "id": "mooc-part-13-4-p02",
+      "kicker": "الجزء 13 · القسم الرابع",
+      "kicker_en": "Part 13 · Section 4",
+      "title": "عنوان النافذة",
+      "title_en": "The window title",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "العنوان يظهر في شريط النافذة لا داخل اللوحة",
+        "و set_caption تأخذ الاسم نصًّا بين تنصيص"
+      ],
+      "code": "pygame.display.set_caption(\"Great Adventure\")",
+      "code_caption": "اسم البرنامج بدل «نافذة pygame»",
+      "narration": "عنوان النافذة يظهر في الشريط الأعلى، لا داخل اللوحة. افتراضيًا يقرأ نافذة pygame، وهو عنوان عام لا يقول شيئًا. نستبدله بالدالة set_caption فنمرّر اسم البرنامج نصًّا بين علامتي تنصيص، فيبدو البرنامج عملًا مكتملًا.",
+      "reveal_at": "auto",
+      "duration": 22.433
     },
     {
-     "value": "2",
-     "label": "خطوتان لرسم النص"
+      "template": "section",
+      "id": "mooc-part-13-4-p03",
+      "kicker": "الجزء 13 · القسم الرابع",
+      "kicker_en": "Part 13 · Section 4",
+      "title": "رسم الأشكال",
+      "title_en": "Drawing shapes",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "ثلاث دوال: draw.rect و draw.circle و draw.line",
+        "وكل واحدة تأخذ الشاشة واللون والإحداثيات"
+      ],
+      "code": "pygame.draw.rect(display, (0, 255, 0), (50, 100, 200, 250))\npygame.draw.circle(display, (255, 0, 0), (200, 150), 40)\npygame.draw.line(display, (0, 0, 255), (80, 120), (300, 160), 2)",
+      "code_caption": "المستطيل ثم الدائرة ثم الخط",
+      "narration": "لرسم الأشكال ثلاث دوال: draw.rect للمستطيل، و draw.circle للدائرة، و draw.line للخط. وكل دالة تأخذ الشاشة أولًا، ثم اللون كثلاثة أعداد بين الصفر ومئتين وخمسة وخمسين، ثم الإحداثيات.",
+      "reveal_at": "auto",
+      "duration": 23.467
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-13-4-p04",
+      "kicker": "الجزء 13 · القسم الرابع",
+      "kicker_en": "Part 13 · Section 4",
+      "title": "ترتيب الرسم",
+      "title_en": "The order of drawing",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "fill يمسح الشاشة بالأسود قبل كل شيء",
+        "ثم flip يعرض ما رسمته دفعة واحدة"
+      ],
+      "code": "display.fill((0, 0, 0))\npygame.draw.circle(display, (255, 0, 0), (200, 150), 40)\npygame.display.flip()",
+      "code_caption": "امسح، ثم ارسم، ثم اعرض",
+      "narration": "الترتيب نصف العمل. نمسح الشاشة أولًا بـ fill باللون الأسود، ثم نرسم الأشكال فوق السواد، ثم نستدعي flip فيظهر كل ما رسمته دفعة واحدة. ولو نسيت flip لما رأيت شيئًا.",
+      "reveal_at": "auto",
+      "duration": 18.5
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-13-4-p05",
+      "kicker": "الجزء 13 · القسم الرابع",
+      "kicker_en": "Part 13 · Section 4",
+      "title": "رسم النص",
+      "title_en": "Drawing text",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "الخط كائن يُنشأ مرة واحدة بـ SysFont",
+        "ثم render يصنع صورة للنص، و blit يرسمها"
+      ],
+      "code": "game_font = pygame.font.SysFont(\"Arial\", 24)\ntext = game_font.render(\"Moikka!\", True, (255, 0, 0))\ndisplay.blit(text, (100, 50))",
+      "code_caption": "خط، ثم صورة، ثم رسم على الشاشة",
+      "narration": "ورسم النص على خطوتين. ننشئ أولًا كائنًا للخط بالدالة SysFont بالاسم Arial والحجم أربعة وعشرين، ثم تصنع الطريقة render صورةً للنص باللون المطلوب، وأخيرًا ترسمها الطريقة blit على الشاشة.",
+      "reveal_at": "auto",
+      "duration": 20.466
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-13-4-p06",
+      "kicker": "الجزء 13 · القسم الرابع",
+      "kicker_en": "Part 13 · Section 4",
+      "title": "الخطوط تختلف",
+      "title_en": "Fonts vary",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "Arial شائع، لكنه ليس على كل نظام",
+        "وإن غاب استُخدم الخط الافتراضي بدلًا منه",
+        "ولخط من ملف: font.Font بمسار الملف"
+      ],
+      "code": "game_font = pygame.font.Font(\"myfont.ttf\", 24)",
+      "code_caption": "ملف الخط داخل مجلد اللعبة",
+      "narration": "لكن الخطوط تختلف من نظام إلى نظام. Arial شائع، ومع ذلك قد يغيب، وحينها يستخدم pygame الخط الافتراضي بدلًا منه. وإن أردت خطًا معيّنًا للعبتك فضع ملفه في مجلد اللعبة وحدّد مساره للدالة font.Font.",
+      "reveal_at": "auto",
+      "duration": 20.934
+    },
+    {
+      "template": "takeaway",
+      "id": "mooc-part-13-4-p07",
+      "eyebrow": "ما يبقى معك",
+      "eyebrow_en": "What stays with you",
+      "title": "أربع أدوات في يدك",
+      "title_en": "Four tools in hand",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 16,
+      "items": [
+        "set_caption تعطي النافذة اسمها",
+        "draw.rect و draw.circle و draw.line ترسم الأشكال",
+        "ورسم النص: خط، ثم render، ثم blit",
+        "والخط تطلبه بالاسم أو بمسار ملف"
+      ],
+      "narration": "خلاصة القسم أربع نقاط: set_caption تعطي النافذة اسمها، و draw.rect و draw.circle و draw.line ترسم الأشكال، ورسم النص خط ثم render ثم blit، والخط تطلبه باسمه أو بمسار ملف.",
+      "reveal_at": "auto",
+      "duration": 23.4
+    },
+    {
+      "template": "closing",
+      "id": "mooc-part-13-4-p08",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الجزء 14",
+      "title_en": "Part 14",
+      "title_px": 84,
+      "byline": "الجزء التالي · الجزء 14",
+      "url": "/book/mooc/part-14/index/",
+      "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
+      "narration": "بهذا تكتمل أدوات pygame. في الجزء الرابع عشر نبدأ مشروع اللعبة: نضع الخطة، ثم نحرّك الروبوت ونجمع الصناديق، وننهي لعبة كاملة تعمل.",
+      "reveal_at": "auto",
+      "duration": 16.133
     }
-   ],
-   "narration": "هذا آخر قسم في pygame: ثلاث أدوات صغيرة تُكمل ما بنيناه. عنوان يظهر في شريط النافذة، وأشكال نرسمها داخل الشاشة، ونص نكتبه على اللوحة نفسها.",
-   "reveal_at": "auto",
-   "duration": 17.3
+  ],
+  "provenance": {
+    "page": "content/mooc/part-13--4-more-pygame-techniques.md",
+    "page_commit": "a35d18d166428b2c4b405ef6b14dfe841106d076",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "mooc-part-13-4-p02",
-   "kicker": "الجزء 13 · القسم الرابع",
-   "kicker_en": "Part 13 · Section 4",
-   "title": "عنوان النافذة",
-   "title_en": "The window title",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "العنوان يظهر في شريط النافذة لا داخل اللوحة",
-    "و set_caption تأخذ الاسم نصًّا بين تنصيص"
-   ],
-   "code": "pygame.display.set_caption(\"Great Adventure\")",
-   "code_caption": "اسم البرنامج بدل «نافذة pygame»",
-   "narration": "عنوان النافذة يظهر في الشريط الأعلى، لا داخل اللوحة. افتراضيًا يقرأ نافذة pygame، وهو عنوان عام لا يقول شيئًا. نستبدله بالدالة set_caption فنمرّر اسم البرنامج نصًّا بين علامتي تنصيص، فيبدو البرنامج عملًا مكتملًا.",
-   "reveal_at": "auto",
-   "duration": 22.433
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-13-4-p03",
-   "kicker": "الجزء 13 · القسم الرابع",
-   "kicker_en": "Part 13 · Section 4",
-   "title": "رسم الأشكال",
-   "title_en": "Drawing shapes",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "ثلاث دوال: draw.rect و draw.circle و draw.line",
-    "وكل واحدة تأخذ الشاشة واللون والإحداثيات"
-   ],
-   "code": "pygame.draw.rect(display, (0, 255, 0), (50, 100, 200, 250))\npygame.draw.circle(display, (255, 0, 0), (200, 150), 40)\npygame.draw.line(display, (0, 0, 255), (80, 120), (300, 160), 2)",
-   "code_caption": "المستطيل ثم الدائرة ثم الخط",
-   "narration": "لرسم الأشكال ثلاث دوال: draw.rect للمستطيل، و draw.circle للدائرة، و draw.line للخط. وكل دالة تأخذ الشاشة أولًا، ثم اللون كثلاثة أعداد بين الصفر ومئتين وخمسة وخمسين، ثم الإحداثيات.",
-   "reveal_at": "auto",
-   "duration": 23.467
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-13-4-p04",
-   "kicker": "الجزء 13 · القسم الرابع",
-   "kicker_en": "Part 13 · Section 4",
-   "title": "ترتيب الرسم",
-   "title_en": "The order of drawing",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "fill يمسح الشاشة بالأسود قبل كل شيء",
-    "ثم flip يعرض ما رسمته دفعة واحدة"
-   ],
-   "code": "display.fill((0, 0, 0))\npygame.draw.circle(display, (255, 0, 0), (200, 150), 40)\npygame.display.flip()",
-   "code_caption": "امسح، ثم ارسم، ثم اعرض",
-   "narration": "الترتيب نصف العمل. نمسح الشاشة أولًا بـ fill باللون الأسود، ثم نرسم الأشكال فوق السواد، ثم نستدعي flip فيظهر كل ما رسمته دفعة واحدة. ولو نسيت flip لما رأيت شيئًا.",
-   "reveal_at": "auto",
-   "duration": 18.5
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-13-4-p05",
-   "kicker": "الجزء 13 · القسم الرابع",
-   "kicker_en": "Part 13 · Section 4",
-   "title": "رسم النص",
-   "title_en": "Drawing text",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "الخط كائن يُنشأ مرة واحدة بـ SysFont",
-    "ثم render يصنع صورة للنص، و blit يرسمها"
-   ],
-   "code": "game_font = pygame.font.SysFont(\"Arial\", 24)\ntext = game_font.render(\"Moikka!\", True, (255, 0, 0))\ndisplay.blit(text, (100, 50))",
-   "code_caption": "خط، ثم صورة، ثم رسم على الشاشة",
-   "narration": "ورسم النص على خطوتين. ننشئ أولًا كائنًا للخط بالدالة SysFont بالاسم Arial والحجم أربعة وعشرين، ثم تصنع الطريقة render صورةً للنص باللون المطلوب، وأخيرًا ترسمها الطريقة blit على الشاشة.",
-   "reveal_at": "auto",
-   "duration": 20.466
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-13-4-p06",
-   "kicker": "الجزء 13 · القسم الرابع",
-   "kicker_en": "Part 13 · Section 4",
-   "title": "الخطوط تختلف",
-   "title_en": "Fonts vary",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "Arial شائع، لكنه ليس على كل نظام",
-    "وإن غاب استُخدم الخط الافتراضي بدلًا منه",
-    "ولخط من ملف: font.Font بمسار الملف"
-   ],
-   "code": "game_font = pygame.font.Font(\"myfont.ttf\", 24)",
-   "code_caption": "ملف الخط داخل مجلد اللعبة",
-   "narration": "لكن الخطوط تختلف من نظام إلى نظام. Arial شائع، ومع ذلك قد يغيب، وحينها يستخدم pygame الخط الافتراضي بدلًا منه. وإن أردت خطًا معيّنًا للعبتك فضع ملفه في مجلد اللعبة وحدّد مساره للدالة font.Font.",
-   "reveal_at": "auto",
-   "duration": 20.934
-  },
-  {
-   "template": "takeaway",
-   "id": "mooc-part-13-4-p07",
-   "eyebrow": "ما يبقى معك",
-   "eyebrow_en": "What stays with you",
-   "title": "أربع أدوات في يدك",
-   "title_en": "Four tools in hand",
-   "title_px": 76,
-   "item_px": 34,
-   "item_pad": 16,
-   "items": [
-    "set_caption تعطي النافذة اسمها",
-    "draw.rect و draw.circle و draw.line ترسم الأشكال",
-    "ورسم النص: خط، ثم render، ثم blit",
-    "والخط تطلبه بالاسم أو بمسار ملف"
-   ],
-   "narration": "خلاصة القسم أربع نقاط: set_caption تعطي النافذة اسمها، و draw.rect و draw.circle و draw.line ترسم الأشكال، ورسم النص خط ثم render ثم blit، والخط تطلبه باسمه أو بمسار ملف.",
-   "reveal_at": "auto",
-   "duration": 23.4
-  },
-  {
-   "template": "closing",
-   "id": "mooc-part-13-4-p08",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "الجزء 14",
-   "title_en": "Part 14",
-   "title_px": 84,
-   "byline": "الجزء التالي · الجزء 14",
-   "url": "/book/mooc/part-14/index/",
-   "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "narration": "بهذا تكتمل أدوات pygame. في الجزء الرابع عشر نبدأ مشروع اللعبة: نضع الخطة، ثم نحرّك الروبوت ونجمع الصناديق، وننهي لعبة كاملة تعمل.",
-   "reveal_at": "auto",
-   "duration": 16.133
-  }
- ],
- "provenance": {
-  "page": "content/mooc/part-13--4-more-pygame-techniques.md",
-  "page_commit": "a35d18d166428b2c4b405ef6b14dfe841106d076",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

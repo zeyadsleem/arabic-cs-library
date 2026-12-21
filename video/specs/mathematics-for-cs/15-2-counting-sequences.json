@@ -1,118 +1,118 @@
 {
- "id": "mathematics-for-cs/15-2-counting-sequences",
- "book": "mathematics-for-cs",
- "title": "Counting Sequences (عدّ المتتاليات)",
- "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
- "head_right": "Chapter 15 · Cardinality Rules (الفصل الخامس عشر: قواعد العددية)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 4.561
- },
- "scenes": [
-  {
-   "template": "section",
-   "id": "mcs-15-2-counting-sequences-p01",
-   "kicker": "أتقن القليل",
-   "kicker_en": "Master the few",
-   "title": "استراتيجية العدّ",
-   "title_en": "The counting strategy",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "أتقن عدّ المتتاليات",
-    "ثم استعمل التقابلات للباقي",
-    "فكل مسألة تُترجم إلى متتالية"
-   ],
-   "reveal_at": "auto",
-   "duration": 23.615,
-   "narration": "الاستراتيجية أن نتقن عدّ بضعة أشياء فقط، ثم نستعمل التقابلات لعدّ ما تبقّى. وأهمّ ما نتقنه المتتاليات: إذا أردنا عدّ مجموعة، بحثنا عن تقابل بينها وبين مجموعة متتاليات، وعددنا المتتاليات بقواعدها."
+  "id": "mathematics-for-cs/15-2-counting-sequences",
+  "book": "mathematics-for-cs",
+  "title": "Counting Sequences (عدّ المتتاليات)",
+  "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+  "head_right": "Chapter 15 · Cardinality Rules (الفصل الخامس عشر: قواعد العددية)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "mcs-15-2-counting-sequences-p02",
-   "kicker": "قاعدة الجداء",
-   "kicker_en": "The product rule",
-   "title": "اضرب الاختيارات",
-   "title_en": "Multiply the choices",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "الحجم جداء الأحجام",
-    "وكل حدّ يُختار من مجموعته",
-    "فأربعة وثلاثة وخمسة تعطي ستين"
-   ],
-   "reveal_at": "auto",
-   "duration": 21.586,
-   "narration": "قاعدة الجداء: حجم جداء مجموعات هو جداء أحجامها. فإذا كان الفطور من أربعة أطعمة والغداء من ثلاثة والعشاء من خمسة، فالنظم الغذائية الممكنة ستون، لأن كل حدّ من المتتالية يُختار مستقلًّا عن غيره."
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 4.561
   },
-  {
-   "template": "section",
-   "id": "mcs-15-2-counting-sequences-p03",
-   "kicker": "الجمع والمنفصل",
-   "kicker_en": "The sum rule",
-   "title": "لا تقاطع",
-   "title_en": "No overlap",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "الاتحاد حجمه مجموع الأحجام",
-    "بشرط أن تكون المجموعات منفصلة",
-    "وإلا لزمت قاعدة أخرى"
-   ],
-   "reveal_at": "auto",
-   "duration": 27.035,
-   "narration": "قاعدة الجمع: إذا كانت المجموعات منفصلة، فحجم اتحادها مجموع أحجامها. وعشرون يومًا من الغضب وأربعون من الانفعال وستون من العبوس تعطي مئة وعشرين يومًا، بشرط ألّا يكون اليوم الواحد في مجموعتين. وإن تقاطعت المجموعات لزمت قاعدة الشمول والاستبعاد."
+  "scenes": [
+    {
+      "template": "section",
+      "id": "mcs-15-2-counting-sequences-p01",
+      "kicker": "أتقن القليل",
+      "kicker_en": "Master the few",
+      "title": "استراتيجية العدّ",
+      "title_en": "The counting strategy",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "أتقن عدّ المتتاليات",
+        "ثم استعمل التقابلات للباقي",
+        "فكل مسألة تُترجم إلى متتالية"
+      ],
+      "reveal_at": "auto",
+      "duration": 23.615,
+      "narration": "الاستراتيجية أن نتقن عدّ بضعة أشياء فقط، ثم نستعمل التقابلات لعدّ ما تبقّى. وأهمّ ما نتقنه المتتاليات: إذا أردنا عدّ مجموعة، بحثنا عن تقابل بينها وبين مجموعة متتاليات، وعددنا المتتاليات بقواعدها."
+    },
+    {
+      "template": "section",
+      "id": "mcs-15-2-counting-sequences-p02",
+      "kicker": "قاعدة الجداء",
+      "kicker_en": "The product rule",
+      "title": "اضرب الاختيارات",
+      "title_en": "Multiply the choices",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "الحجم جداء الأحجام",
+        "وكل حدّ يُختار من مجموعته",
+        "فأربعة وثلاثة وخمسة تعطي ستين"
+      ],
+      "reveal_at": "auto",
+      "duration": 21.586,
+      "narration": "قاعدة الجداء: حجم جداء مجموعات هو جداء أحجامها. فإذا كان الفطور من أربعة أطعمة والغداء من ثلاثة والعشاء من خمسة، فالنظم الغذائية الممكنة ستون، لأن كل حدّ من المتتالية يُختار مستقلًّا عن غيره."
+    },
+    {
+      "template": "section",
+      "id": "mcs-15-2-counting-sequences-p03",
+      "kicker": "الجمع والمنفصل",
+      "kicker_en": "The sum rule",
+      "title": "لا تقاطع",
+      "title_en": "No overlap",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "الاتحاد حجمه مجموع الأحجام",
+        "بشرط أن تكون المجموعات منفصلة",
+        "وإلا لزمت قاعدة أخرى"
+      ],
+      "reveal_at": "auto",
+      "duration": 27.035,
+      "narration": "قاعدة الجمع: إذا كانت المجموعات منفصلة، فحجم اتحادها مجموع أحجامها. وعشرون يومًا من الغضب وأربعون من الانفعال وستون من العبوس تعطي مئة وعشرين يومًا، بشرط ألّا يكون اليوم الواحد في مجموعتين. وإن تقاطعت المجموعات لزمت قاعدة الشمول والاستبعاد."
+    },
+    {
+      "template": "takeaway",
+      "id": "mcs-15-2-counting-sequences-p04",
+      "eyebrow": "خلاصة القسم",
+      "eyebrow_en": "What stays with you",
+      "title": "متتالية ثم مجموع",
+      "title_en": "Sequences, then sums",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "المتتاليات تُعدّ بالضرب",
+        "والمجموعات المنفصلة بالجمع",
+        "والمتقاطعة تحتاج تصحيحًا"
+      ],
+      "reveal_at": "auto",
+      "duration": 21.354,
+      "narration": "الخلاصة: قاعدة الجداء تعدّ المتتاليات بضرب الاختيارات، وقاعدة الجمع تعدّ اتحاد مجموعات منفصلة بالجمع. وهما أداتان تكفيان لكثير من المسائل، وما يعجز عنهما يعالجه الشمول والاستبعاد."
+    },
+    {
+      "template": "closing",
+      "id": "mcs-15-2-counting-sequences-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "قاعدة الجداء المعمَّمة",
+      "title_en": "The Generalized Product Rule",
+      "title_px": 78,
+      "byline": "القسم ١٥٫٣ · قاعدة الجداء المعمَّمة",
+      "url": "/book/mathematics-for-cs/ch15-cardinality-rules/sec-the-generalized-product-rule/",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 3.0)",
+      "narration": "في الصفحة التالية قاعدة الجداء المعمَّمة.",
+      "reveal_at": "auto",
+      "duration": 7.261
+    }
+  ],
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch15-cardinality-rules--sec-counting-sequences.md",
+    "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
   },
-  {
-   "template": "takeaway",
-   "id": "mcs-15-2-counting-sequences-p04",
-   "eyebrow": "خلاصة القسم",
-   "eyebrow_en": "What stays with you",
-   "title": "متتالية ثم مجموع",
-   "title_en": "Sequences, then sums",
-   "title_px": 92,
-   "item_px": 38,
-   "item_pad": 20,
-   "items": [
-    "المتتاليات تُعدّ بالضرب",
-    "والمجموعات المنفصلة بالجمع",
-    "والمتقاطعة تحتاج تصحيحًا"
-   ],
-   "reveal_at": "auto",
-   "duration": 21.354,
-   "narration": "الخلاصة: قاعدة الجداء تعدّ المتتاليات بضرب الاختيارات، وقاعدة الجمع تعدّ اتحاد مجموعات منفصلة بالجمع. وهما أداتان تكفيان لكثير من المسائل، وما يعجز عنهما يعالجه الشمول والاستبعاد."
-  },
-  {
-   "template": "closing",
-   "id": "mcs-15-2-counting-sequences-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "قاعدة الجداء المعمَّمة",
-   "title_en": "The Generalized Product Rule",
-   "title_px": 78,
-   "byline": "القسم ١٥٫٣ · قاعدة الجداء المعمَّمة",
-   "url": "/book/mathematics-for-cs/ch15-cardinality-rules/sec-the-generalized-product-rule/",
-   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
-   "narration": "في الصفحة التالية قاعدة الجداء المعمَّمة.",
-   "reveal_at": "auto",
-   "duration": 7.261
-  }
- ],
- "provenance": {
-  "page": "content/mathematics-for-cs/ch15-cardinality-rules--sec-counting-sequences.md",
-  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

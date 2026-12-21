@@ -1,246 +1,246 @@
 {
- "id": "mit-6100l/lecture-18",
- "book": "mit-6100l",
- "title": "More class methods (المحاضرة 18: المزيد من دوال الأصناف في بايثون)",
- "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
- "head_right": "Lecture 18 · More class methods",
- "voice": {
-  "name": "Achird",
-  "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 4.8
- },
- "scenes": [
-  {
-   "template": "title",
-   "eyebrow": "MIT 6.100L",
-   "eyebrow_en": "",
-   "title": "المزيد من طرائق الأصناف",
-   "title_en": "More class methods",
-   "title_px": 92,
-   "byline": "المحاضرة 18 · د. آنا بيل",
-   "lede": "الرموز التي نستخدمها كل يوم دوالّ في الخلف، ونحن من يكتبها لأنواعنا.",
-   "stats": [
+  "id": "mit-6100l/lecture-18",
+  "book": "mit-6100l",
+  "title": "More class methods (المحاضرة 18: المزيد من دوال الأصناف في بايثون)",
+  "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+  "head_right": "Lecture 18 · More class methods",
+  "voice": {
+    "name": "Achird",
+    "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 4.8
+  },
+  "scenes": [
     {
-     "value": "41",
-     "label": "شريحة في المحاضرة"
+      "template": "title",
+      "eyebrow": "MIT 6.100L",
+      "eyebrow_en": "",
+      "title": "المزيد من طرائق الأصناف",
+      "title_en": "More class methods",
+      "title_px": 92,
+      "byline": "المحاضرة 18 · د. آنا بيل",
+      "lede": "الرموز التي نستخدمها كل يوم دوالّ في الخلف، ونحن من يكتبها لأنواعنا.",
+      "stats": [
+        {
+          "value": "41",
+          "label": "شريحة في المحاضرة"
+        },
+        {
+          "value": "dunder",
+          "label": "دوال خلف الرمز"
+        }
+      ],
+      "id": "mit-6100l-l18-p01",
+      "reveal_at": "auto",
+      "narration": "المحاضرة الثامنة عشرة عن المزيد من طرائق الأصناف، وكيف نتحكم في الطباعة والعمليات على كائناتنا.",
+      "duration": 8.7
     },
     {
-     "value": "dunder",
-     "label": "دوال خلف الرمز"
-    }
-   ],
-   "id": "mit-6100l-l18-p01",
-   "reveal_at": "auto",
-   "narration": "المحاضرة الثامنة عشرة عن المزيد من طرائق الأصناف، وكيف نتحكم في الطباعة والعمليات على كائناتنا.",
-   "duration": 8.7
-  },
-  {
-   "template": "section",
-   "kicker": "من جديد",
-   "kicker_en": "Recall",
-   "title": "صنف الإحداثيّ",
-   "title_en": "The coordinate class",
-   "title_px": 84,
-   "item_px": 31,
-   "item_pad": 20,
-   "items": [],
-   "code": "class Coordinate(object):\n    \"\"\" A coordinate made up of an x and y value \"\"\"\n    def __init__(self, x, y):\n        \"\"\" Sets the x and y values \"\"\"\n        self.x = x\n        self.y = y\n\n    def distance(self, other):\n        \"\"\" Returns euclidean dist between two Coord obj \"\"\"\n        x_diff_sq = (self.x-other.x)**2\n        y_diff_sq = (self.y-other.y)**2\n        return (x_diff_sq + y_diff_sq)**0.5",
-   "code_caption": "من الشريحة 3",
-   "id": "mit-6100l-l18-p02",
-   "reveal_at": 2.2,
-   "narration": "نعود إلى صنف الإحداثيّ: تعريفه مخطّط للنوع، وفيه التهيئة وطريقة المسافة. والدوال هنا تعمل مع كائنات هذا النوع وحده.",
-   "duration": 12.1
-  },
-  {
-   "template": "section",
-   "kicker": "النسخ",
-   "kicker_en": "Instances",
-   "title": "ننسخ ونستدعي",
-   "title_en": "Create and call",
-   "title_px": 84,
-   "item_px": 31,
-   "item_pad": 20,
-   "items": [
-    "نسخ فعلية في الذاكرة",
-    "النقطة تصل إلى السمات والطرائق"
-   ],
-   "code": "c = Coordinate(3,4)\norigin = Coordinate(0,0)\nprint(f\"c's x is {c.x} and origin's x is {origin.x}\")\nprint(c.distance(origin))\nc.to_origin()\nprint(c.x, c.y)",
-   "code_caption": "من الشريحة 5",
-   "id": "mit-6100l-l18-p03",
-   "reveal_at": 4.2,
-   "narration": "وإنشاء النسخ ينشئ كائنات فعلية في الذاكرة، نتعامل معها بترميز النقطة. وهنا نقرأ سماتها، ونستدعي المسافة، ثم نغيّر الإحداثيّ إلى نقطة الأصل.",
-   "duration": 12.9
-  },
-  {
-   "template": "section",
-   "kicker": "صنف من صنف",
-   "kicker_en": "One class from another",
-   "title": "دائرة لها مركز",
-   "title_en": "A circle with a center",
-   "title_px": 84,
-   "item_px": 31,
-   "item_pad": 20,
-   "items": [
-    "المركز كائن Coordinate",
-    "ونصف القطر عدد صحيح"
-   ],
-   "code": "class Circle(object):\n    def __init__(self, center, radius):\n        self.center = center\n        self.radius = radius\n\ncenter = Coordinate(2, 2)\nmy_circle = Circle(center, 2)",
-   "code_caption": "من الشريحة 8",
-   "id": "mit-6100l-l18-p04",
-   "reveal_at": 3.2,
-   "narration": "ويمكننا بناء صنف من صنف آخر: الدائرة مركزها كائن إحداثيّ ونصف قطرها عدد. فصار للصنف سمات من نوعٍ كتبناه بأنفسنا.",
-   "duration": 12.5
-  },
-  {
-   "template": "section",
-   "kicker": "الكسور",
-   "kicker_en": "Fractions",
-   "title": "كسر يضرب كسرًا",
-   "title_en": "A fraction times a fraction",
-   "title_px": 84,
-   "item_px": 31,
-   "item_pad": 20,
-   "items": [
-    "بسط ومقام كسمات",
-    "الضرب طريقة عادية"
-   ],
-   "code": "class SimpleFraction(object):\n    def __init__(self, n, d):\n        self.num = n\n        self.denom = d\n\n    def times(self, oth):\n        top = self.num*oth.num\n        bottom = self.denom*oth.denom\n        return top/bottom",
-   "code_caption": "من الشريحة 14",
-   "id": "mit-6100l-l18-p05",
-   "reveal_at": 2.2,
-   "narration": "والكسر بسط ومقام، وضربه طريقة عادية تأخذ كسرًا آخر. لكن هذه الطريقة تعيد عددًا عشريًا، لا كسرًا، وهذا ما سنصلحه بعد قليل.",
-   "duration": 12.8
-  },
-  {
-   "template": "section",
-   "kicker": "الرموز",
-   "kicker_en": "Operators",
-   "title": "كل رمز دالة في الخلف",
-   "title_en": "Every symbol is a function",
-   "title_px": 84,
-   "item_px": 31,
-   "item_pad": 20,
-   "items": [
-    "add للجمع و mul للضرب",
-    "eq للمساواة و lt للمقارنة",
-    "str للطباعة و len للطول"
-   ],
-   "id": "mit-6100l-l18-p06",
-   "reveal_at": "auto",
-   "narration": "الرموز مثل الجمع والضرب والمساواة ترميزات مختصرة، تُستبدل في الخلف بدوال. ونسميها طرائق dunder، ونكتبها بشرطتين سفليتين قبل الاسم وبعده.",
-   "duration": 13.4
-  },
-  {
-   "template": "section",
-   "kicker": "الطباعة",
-   "kicker_en": "Printing",
-   "title": "التمثيل الافتراضي غير مفيد",
-   "title_en": "The default print tells you nothing",
-   "title_px": 84,
-   "item_px": 31,
-   "item_pad": 20,
-   "items": [
-    "عنوان الكائن لا معناه",
-    "فنكتب التمثيل بأنفسنا"
-   ],
-   "code": ">>> c = Coordinate(3,4)\n>>> print(c)\n<__main__.Coordinate object at 0x7fa918510488>",
-   "code_caption": "من الشريحة 22",
-   "id": "mit-6100l-l18-p07",
-   "reveal_at": 2.5,
-   "narration": "إن طبعنا كائنًا بلا تعريف، حصلنا على اسم النوع وعنوانه في الذاكرة، وهذا لا يقول شيئًا عن قيمته. ولذلك نكتب تمثيل الطباعة بأنفسنا.",
-   "duration": 11.7
-  },
-  {
-   "template": "section",
-   "kicker": "الطباعة (تمثيل __str__)",
-   "kicker_en": "Printing",
-   "title": "نقرّر شكل الطباعة",
-   "title_en": "We decide how it prints",
-   "title_px": 84,
-   "item_px": 31,
-   "item_pad": 20,
-   "items": [
-    "الدالة str تحدد الشكل",
-    "تستدعيها print تلقائيًا"
-   ],
-   "code": "class Coordinate(object):\n    def __init__(self, xval, yval):\n        self.x = xval\n        self.y = yval\n\n    def __str__(self):\n        return \"<\"+str(self.x)+\",\"+str(self.y)+\">\"",
-   "code_caption": "من الشريحة 23",
-   "id": "mit-6100l-l18-p08",
-   "reveal_at": 4.5,
-   "narration": "نعرّف الدالة str فتصير الطباعة بالشكل الذي نختاره، مثل زوج بين قوسين زاويّين. وبايثون تستدعيها تلقائيًا كلما طُبع الكائن.",
-   "duration": 11.8
-  },
-  {
-   "template": "section",
-   "kicker": "التجريد",
-   "kicker_en": "Abstraction",
-   "title": "ثلاث صيغ لعملية واحدة",
-   "title_en": "Three spellings, one operation",
-   "title_px": 84,
-   "item_px": 31,
-   "item_pad": 20,
-   "items": [
-    "الرمز والطريقة والدالة",
-    "كلها تؤدي العمل نفسه",
-    "والأولى أخفى للتفاصيل"
-   ],
-   "code": "print(a * b)\nprint(a.__mul__(b))\nprint(fraction.__mul__(a, b))",
-   "code_caption": "من الشريحة 32",
-   "id": "mit-6100l-l18-p09",
-   "reveal_at": 3.4,
-   "narration": "وهذه الصيغ الثلاث لعملية واحدة: الرمز، والطريقة، والدالة نفسها. والأولى تجعل العملية واضحة دون أن نعرف تفاصيلها، وهذا هو التجريد في العمل.",
-   "duration": 14.1
-  },
-  {
-   "template": "takeaway",
-   "eyebrow": "خلاصة",
-   "eyebrow_en": "What we gained",
-   "title": "نوع يتصرف كأنواع بايثون",
-   "title_en": "A type that behaves like the built-ins",
-   "title_px": 88,
-   "item_px": 38,
-   "item_pad": 22,
-   "items": [
-    "dunder تتحكم في الرموز",
-    "str تتحكم في الطباعة",
-    "والتجريد يخفي التفاصيل"
-   ],
-   "id": "mit-6100l-l18-p10",
-   "reveal_at": "auto",
-   "narration": "الخلاصة: بطرائق dunder يصير نوعنا يتصرف كأنواع بايثون نفسها، فيُطبع ويُجمع ويُقارن. والتجريد يخفي التفاصيل عمّن يستخدم النوع.",
-   "duration": 13.7
-  },
-  {
-   "template": "closing",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "المحاضرة 19: الوراثة",
+      "template": "section",
+      "kicker": "من جديد",
+      "kicker_en": "Recall",
+      "title": "صنف الإحداثيّ",
+      "title_en": "The coordinate class",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [],
+      "code": "class Coordinate(object):\n    \"\"\" A coordinate made up of an x and y value \"\"\"\n    def __init__(self, x, y):\n        \"\"\" Sets the x and y values \"\"\"\n        self.x = x\n        self.y = y\n\n    def distance(self, other):\n        \"\"\" Returns euclidean dist between two Coord obj \"\"\"\n        x_diff_sq = (self.x-other.x)**2\n        y_diff_sq = (self.y-other.y)**2\n        return (x_diff_sq + y_diff_sq)**0.5",
+      "code_caption": "من الشريحة 3",
+      "id": "mit-6100l-l18-p02",
+      "reveal_at": 2.2,
+      "narration": "نعود إلى صنف الإحداثيّ: تعريفه مخطّط للنوع، وفيه التهيئة وطريقة المسافة. والدوال هنا تعمل مع كائنات هذا النوع وحده.",
+      "duration": 12.1
+    },
+    {
+      "template": "section",
+      "kicker": "النسخ",
+      "kicker_en": "Instances",
+      "title": "ننسخ ونستدعي",
+      "title_en": "Create and call",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "نسخ فعلية في الذاكرة",
+        "النقطة تصل إلى السمات والطرائق"
+      ],
+      "code": "c = Coordinate(3,4)\norigin = Coordinate(0,0)\nprint(f\"c's x is {c.x} and origin's x is {origin.x}\")\nprint(c.distance(origin))\nc.to_origin()\nprint(c.x, c.y)",
+      "code_caption": "من الشريحة 5",
+      "id": "mit-6100l-l18-p03",
+      "reveal_at": 4.2,
+      "narration": "وإنشاء النسخ ينشئ كائنات فعلية في الذاكرة، نتعامل معها بترميز النقطة. وهنا نقرأ سماتها، ونستدعي المسافة، ثم نغيّر الإحداثيّ إلى نقطة الأصل.",
+      "duration": 12.9
+    },
+    {
+      "template": "section",
+      "kicker": "صنف من صنف",
+      "kicker_en": "One class from another",
+      "title": "دائرة لها مركز",
+      "title_en": "A circle with a center",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "المركز كائن Coordinate",
+        "ونصف القطر عدد صحيح"
+      ],
+      "code": "class Circle(object):\n    def __init__(self, center, radius):\n        self.center = center\n        self.radius = radius\n\ncenter = Coordinate(2, 2)\nmy_circle = Circle(center, 2)",
+      "code_caption": "من الشريحة 8",
+      "id": "mit-6100l-l18-p04",
+      "reveal_at": 3.2,
+      "narration": "ويمكننا بناء صنف من صنف آخر: الدائرة مركزها كائن إحداثيّ ونصف قطرها عدد. فصار للصنف سمات من نوعٍ كتبناه بأنفسنا.",
+      "duration": 12.5
+    },
+    {
+      "template": "section",
+      "kicker": "الكسور",
+      "kicker_en": "Fractions",
+      "title": "كسر يضرب كسرًا",
+      "title_en": "A fraction times a fraction",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "بسط ومقام كسمات",
+        "الضرب طريقة عادية"
+      ],
+      "code": "class SimpleFraction(object):\n    def __init__(self, n, d):\n        self.num = n\n        self.denom = d\n\n    def times(self, oth):\n        top = self.num*oth.num\n        bottom = self.denom*oth.denom\n        return top/bottom",
+      "code_caption": "من الشريحة 14",
+      "id": "mit-6100l-l18-p05",
+      "reveal_at": 2.2,
+      "narration": "والكسر بسط ومقام، وضربه طريقة عادية تأخذ كسرًا آخر. لكن هذه الطريقة تعيد عددًا عشريًا، لا كسرًا، وهذا ما سنصلحه بعد قليل.",
+      "duration": 12.8
+    },
+    {
+      "template": "section",
+      "kicker": "الرموز",
+      "kicker_en": "Operators",
+      "title": "كل رمز دالة في الخلف",
+      "title_en": "Every symbol is a function",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "add للجمع و mul للضرب",
+        "eq للمساواة و lt للمقارنة",
+        "str للطباعة و len للطول"
+      ],
+      "id": "mit-6100l-l18-p06",
+      "reveal_at": "auto",
+      "narration": "الرموز مثل الجمع والضرب والمساواة ترميزات مختصرة، تُستبدل في الخلف بدوال. ونسميها طرائق dunder، ونكتبها بشرطتين سفليتين قبل الاسم وبعده.",
+      "duration": 13.4
+    },
+    {
+      "template": "section",
+      "kicker": "الطباعة",
+      "kicker_en": "Printing",
+      "title": "التمثيل الافتراضي غير مفيد",
+      "title_en": "The default print tells you nothing",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "عنوان الكائن لا معناه",
+        "فنكتب التمثيل بأنفسنا"
+      ],
+      "code": ">>> c = Coordinate(3,4)\n>>> print(c)\n<__main__.Coordinate object at 0x7fa918510488>",
+      "code_caption": "من الشريحة 22",
+      "id": "mit-6100l-l18-p07",
+      "reveal_at": 2.5,
+      "narration": "إن طبعنا كائنًا بلا تعريف، حصلنا على اسم النوع وعنوانه في الذاكرة، وهذا لا يقول شيئًا عن قيمته. ولذلك نكتب تمثيل الطباعة بأنفسنا.",
+      "duration": 11.7
+    },
+    {
+      "template": "section",
+      "kicker": "الطباعة (تمثيل __str__)",
+      "kicker_en": "Printing",
+      "title": "نقرّر شكل الطباعة",
+      "title_en": "We decide how it prints",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "الدالة str تحدد الشكل",
+        "تستدعيها print تلقائيًا"
+      ],
+      "code": "class Coordinate(object):\n    def __init__(self, xval, yval):\n        self.x = xval\n        self.y = yval\n\n    def __str__(self):\n        return \"<\"+str(self.x)+\",\"+str(self.y)+\">\"",
+      "code_caption": "من الشريحة 23",
+      "id": "mit-6100l-l18-p08",
+      "reveal_at": 4.5,
+      "narration": "نعرّف الدالة str فتصير الطباعة بالشكل الذي نختاره، مثل زوج بين قوسين زاويّين. وبايثون تستدعيها تلقائيًا كلما طُبع الكائن.",
+      "duration": 11.8
+    },
+    {
+      "template": "section",
+      "kicker": "التجريد",
+      "kicker_en": "Abstraction",
+      "title": "ثلاث صيغ لعملية واحدة",
+      "title_en": "Three spellings, one operation",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "الرمز والطريقة والدالة",
+        "كلها تؤدي العمل نفسه",
+        "والأولى أخفى للتفاصيل"
+      ],
+      "code": "print(a * b)\nprint(a.__mul__(b))\nprint(fraction.__mul__(a, b))",
+      "code_caption": "من الشريحة 32",
+      "id": "mit-6100l-l18-p09",
+      "reveal_at": 3.4,
+      "narration": "وهذه الصيغ الثلاث لعملية واحدة: الرمز، والطريقة، والدالة نفسها. والأولى تجعل العملية واضحة دون أن نعرف تفاصيلها، وهذا هو التجريد في العمل.",
+      "duration": 14.1
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة",
+      "eyebrow_en": "What we gained",
+      "title": "نوع يتصرف كأنواع بايثون",
+      "title_en": "A type that behaves like the built-ins",
+      "title_px": 88,
+      "item_px": 38,
+      "item_pad": 22,
+      "items": [
+        "dunder تتحكم في الرموز",
+        "str تتحكم في الطباعة",
+        "والتجريد يخفي التفاصيل"
+      ],
+      "id": "mit-6100l-l18-p10",
+      "reveal_at": "auto",
+      "narration": "الخلاصة: بطرائق dunder يصير نوعنا يتصرف كأنواع بايثون نفسها، فيُطبع ويُجمع ويُقارن. والتجريد يخفي التفاصيل عمّن يستخدم النوع.",
+      "duration": 13.7
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المحاضرة 19: الوراثة",
       "title_en": "Lecture 19: Inheritance",
-   "title_px": 88,
-   "byline": "الفيديو التاسع عشر · المحاضرة 19: الوراثة",
-   "url": "/book/mit-6100l/lecture-19/index/",
-   "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "id": "mit-6100l-l18-p11",
-   "reveal_at": "auto",
-   "narration": "بهذا تكتمل سلسلة الأصناف، وبهذه المحاضرة يصير كتاب المحاضرات متصلًا من أوله إلى آخره.",
-   "duration": 10.65
+      "title_px": 88,
+      "byline": "الفيديو التاسع عشر · المحاضرة 19: الوراثة",
+      "url": "/book/mit-6100l/lecture-19/index/",
+      "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
+      "id": "mit-6100l-l18-p11",
+      "reveal_at": "auto",
+      "narration": "بهذا تكتمل سلسلة الأصناف، وبهذه المحاضرة يصير كتاب المحاضرات متصلًا من أوله إلى آخره.",
+      "duration": 10.65
+    }
+  ],
+  "provenance": {
+    "page": "content/mit-6100l/lecture-18--index.md",
+    "narration_source": "The delivered captions' own cues (static/media/mit-6100l/lecture-18--index.ar.vtt), each scene's cues joined in order and split at the file's own cuts; nothing here was written for this spec",
+    "durations_source": "measured from the delivered mp4 in archive.org arabic-cs-library-videos (mit-6100l--lecture-18--index.mp4, 3974056 bytes, 134.35 s): boundaries read off the file's own cuts with the title-band gate, so the durations sum to its length. The gate rejected two whole-frame peaks inside scenes, at 11.1 s and 48.7 s, whose title band barely moved (0.11 and 0.07); frames sampled either side of both show the same card with its items and code fading in, so they are reveals and not missed cards. The first scene is 8.7 s and carries the title card alone.",
+    "reveal_at": "measured from the file: a reveal is a moment the lower band changes while the title band holds still, to 0.1 s. The title card's two stats fade in slowly and never register, and the takeaway and the closing card carry 0.0 for the same reason.",
+    "observed_card_text": "The delivered title card prints its own name as 'المزيد من طرائق الأصناف' while the page prints 'المزيد من دوال الأصناف في بايثون': the card says طرائق (methods) where the page says دوال (functions), the same difference recorded for lecture-17's closing card and the same one the page's own video label carries. The spec keeps the card's words so it reproduces the frame. The delivered closing card prints only the ordinal, 'المحاضرة 19', as its title line and again as its byline, with no subject: the destination page content/mit-6100l/lecture-19--index.md names the lesson 'الوراثة', so the card is a signpost with the number and no name. It also prints the credit alone, 'MIT 6.100L — Introduction to CS and Programming Using Python, Fall 2022 · د. آنا بيل', with no licence marker and no الترجمة العربية ending; the note carries the current form from the book's own terms.",
+    "byline_form": "The title card's byline reads 'المحاضرة 18 · د. آنا بيل'; the closing card's byline is the ordinal alone, 'المحاضرة 19', with the credit line below the URL.",
+    "open_cards": "All eleven cards are open at the house values (mean abs difference against the delivered frame at 480x270, bottom 20 px cropped): p01 5.07, p02 4.92, p03 5.40, p04 5.39, p05 5.21, p06 5.16, p07 6.74, p08 6.24, p09 6.90, p10 6.48, p11 3.03. None is under 2.0 and the spread is narrow (3.03 to 6.90), the shape lectures 16 and 17 measure, so this is the same card generation rather than a transcription error on any single card: the words, order, colours and layout match, and the delivered cards print their type at roughly 0.78 of the current template size inside an unchanged column. The title card sweeps to 2.68 at 72 px against 5.07 at 92, and the widest section card to 5.49 at 68/25 against 7.34 at 84/31, with no further movement below that: the type is the difference and the column around it is not. Recorded here, not tuned per card."
   }
- ],
- "provenance": {
-  "page": "content/mit-6100l/lecture-18--index.md",
-  "narration_source": "The delivered captions' own cues (static/media/mit-6100l/lecture-18--index.ar.vtt), each scene's cues joined in order and split at the file's own cuts; nothing here was written for this spec",
-  "durations_source": "measured from the delivered mp4 in archive.org arabic-cs-library-videos (mit-6100l--lecture-18--index.mp4, 3974056 bytes, 134.35 s): boundaries read off the file's own cuts with the title-band gate, so the durations sum to its length. The gate rejected two whole-frame peaks inside scenes, at 11.1 s and 48.7 s, whose title band barely moved (0.11 and 0.07); frames sampled either side of both show the same card with its items and code fading in, so they are reveals and not missed cards. The first scene is 8.7 s and carries the title card alone.",
-  "reveal_at": "measured from the file: a reveal is a moment the lower band changes while the title band holds still, to 0.1 s. The title card's two stats fade in slowly and never register, and the takeaway and the closing card carry 0.0 for the same reason.",
-  "observed_card_text": "The delivered title card prints its own name as 'المزيد من طرائق الأصناف' while the page prints 'المزيد من دوال الأصناف في بايثون': the card says طرائق (methods) where the page says دوال (functions), the same difference recorded for lecture-17's closing card and the same one the page's own video label carries. The spec keeps the card's words so it reproduces the frame. The delivered closing card prints only the ordinal, 'المحاضرة 19', as its title line and again as its byline, with no subject: the destination page content/mit-6100l/lecture-19--index.md names the lesson 'الوراثة', so the card is a signpost with the number and no name. It also prints the credit alone, 'MIT 6.100L — Introduction to CS and Programming Using Python, Fall 2022 · د. آنا بيل', with no licence marker and no الترجمة العربية ending; the note carries the current form from the book's own terms.",
-  "byline_form": "The title card's byline reads 'المحاضرة 18 · د. آنا بيل'; the closing card's byline is the ordinal alone, 'المحاضرة 19', with the credit line below the URL.",
-  "open_cards": "All eleven cards are open at the house values (mean abs difference against the delivered frame at 480x270, bottom 20 px cropped): p01 5.07, p02 4.92, p03 5.40, p04 5.39, p05 5.21, p06 5.16, p07 6.74, p08 6.24, p09 6.90, p10 6.48, p11 3.03. None is under 2.0 and the spread is narrow (3.03 to 6.90), the shape lectures 16 and 17 measure, so this is the same card generation rather than a transcription error on any single card: the words, order, colours and layout match, and the delivered cards print their type at roughly 0.78 of the current template size inside an unchanged column. The title card sweeps to 2.68 at 72 px against 5.07 at 92, and the widest section card to 5.49 at 68/25 against 7.34 at 84/31, with no further movement below that: the type is the difference and the column around it is not. Recorded here, not tuned per card."
- }
 }

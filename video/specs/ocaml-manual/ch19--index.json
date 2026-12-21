@@ -1,137 +1,137 @@
 {
- "id": "ocaml-manual/ch19",
- "book": "ocaml-manual",
- "title": "19 The documentation generator (ocamldoc) (مولّد التوثيق (ocamldoc))",
- "head_left": "The OCaml Manual (دليل اللغة)",
- "head_right": "Chapter 19 · The documentation generator (ocamldoc) (الفصل التاسع عشر: مولّد التوثيق (ocamldoc))",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/ocaml-manual/ch19--index.md",
-  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "ocaml-manual-ch19-index-p01",
-   "kicker": "ما يفعله",
-   "kicker_en": "What it does",
-   "title": "وثائق من التعليقات",
-   "title_en": "Docs from comments",
-   "items": [
-    "يقرأ تعليقات خاصّة",
-    "ويبني وثيقة منظّمة",
-    "بصيغ إخراج متعدّدة"
-   ],
-   "narration": "مولّد التوثيق يقرأ تعليقات خاصّة في الشيفرة ويبني منها وثيقة منظّمة، بصيغ إخراج متعدّدة. وبهذا تبقى الوثيقة قريبة من الشيفرة، فلا تبتعد عنها مع كل تعديل.",
-   "duration": 18.461,
-   "reveal_at": "auto"
+  "id": "ocaml-manual/ch19",
+  "book": "ocaml-manual",
+  "title": "19 The documentation generator (ocamldoc) (مولّد التوثيق (ocamldoc))",
+  "head_left": "The OCaml Manual (دليل اللغة)",
+  "head_right": "Chapter 19 · The documentation generator (ocamldoc) (الفصل التاسع عشر: مولّد التوثيق (ocamldoc))",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
   },
-  {
-   "template": "section",
-   "id": "ocaml-manual-ch19-index-p02",
-   "kicker": "الاستعمال",
-   "kicker_en": "Usage",
-   "title": "ملفات ومخرج",
-   "title_en": "Files in, docs out",
-   "items": [
-    "تُمرَّر الملفات أو الوحدات",
-    "ويُحدَّد قالب الإخراج",
-    "والنتيجة مجلّد وثائق"
-   ],
-   "narration": "الاستعمال بسيط: تُمرَّر الملفات أو الوحدات، ويُحدَّد قالب الإخراج، فتخرج وثيقة كاملة. والقوالب تسمح بأن تُدمج الوثيقة في موقع أو أن تُقرأ كملف واحد.",
-   "duration": 16.78,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "ocaml-manual-ch19-index-p03",
-   "kicker": "صيغة التعليقات",
-   "kicker_en": "Comment syntax",
-   "title": "علامة تعني وثيقة",
-   "title_en": "A marker means doc",
-   "items": [
-    "تعليق بعلامة إضافية",
-    "يحمل وصفًا وأنواعًا",
-    "ويُقرأ ترتيبه كترتيب الشيفرة"
-   ],
-   "narration": "صيغة تعليقات التوثيق تعتمد علامة إضافية تفرّقها عن التعليق العادي: التعليق العادي للقارئ، وهذا للقارئ والمولّد معًا. ويحمل وصفًا ووسومًا للأنواع والاستثناءات، ويُقرأ بترتيب الشيفرة نفسها.",
-   "duration": 22.121,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/ocaml-manual/ch19--index.md",
+    "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "ocaml-manual-ch19-index-p04",
-   "kicker": "المولّدات المخصّصة",
-   "kicker_en": "Custom generators",
-   "title": "إخراج بشكل آخر",
-   "title_en": "Another shape",
-   "items": [
-    "المولّد يقرأ الوثيقة كبنية",
-    "لا كنصّ",
-    "فتُبنى صيغ جديدة"
-   ],
-   "narration": "المولّدات المخصّصة تبيّن أنّ المولّد يقرأ الوثيقة كبنية لا كنصّ، فتُبنى منها صيغ جديدة: صفحة ويب، أو ملف مساعدة، أو فهرس بحث. وهذا ما يجعل التوثيق جزءًا من الأدوات لا ملحقًا خارجها.",
-   "duration": 20.948,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "section",
-   "id": "ocaml-manual-ch19-index-p05",
-   "kicker": "خيارات إضافية",
-   "kicker_en": "Extra options",
-   "title": "ما يضيفه المولّد",
-   "title_en": "What it adds",
-   "items": [
-    "خيارات تُعلن في الملفات",
-    "وتظهر في سطر الأوامر",
-    "فتبقى الوثيقة والأداة متزامنتين"
-   ],
-   "narration": "يمكن للمولّد المخصّص أن يضيف خيارات سطر أوامر تُعلن في الملفات، فتظهر لمن يشغّل الأداة. وبهذا تبقى الوثيقة والأداة متزامنتين، ولا يعرف المستخدم خيارًا لم يوثَّق.",
-   "duration": 18.312,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "section",
-   "id": "ocaml-manual-ch19-index-p06",
-   "kicker": "لماذا يهمّ",
-   "kicker_en": "Why it matters",
-   "title": "الوثيقة لا تتخلّف",
-   "title_en": "Docs do not drift",
-   "items": [
-    "الوثيقة من الشيفرة نفسها",
-    "وتُبنى في البناء",
-    "فلا تبتعد عن الواقع"
-   ],
-   "narration": "قيمة هذا كلّه أنّ الوثيقة لا تتخلّف: هي من الشيفرة نفسها، وتُبنى في البناء، فلا تبتعد عن الواقع. والوثيقة التي تبتعد أسوأ من غيابها، لأنّها تُقرأ بثقة.",
-   "duration": 16.838,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "ocaml-manual-ch19-index-p07",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "المنقّح (ocamldebug)",
-   "title_en": "20 The debugger (ocamldebug)",
-   "byline": "الفصل التالي · المنقّح (ocamldebug)",
-   "url": "/book/ocaml-manual/ch20/index/",
-   "note": "دليل لغة OCaml — Xavier Leroy, Damien Doligez, Alain Frisch, Jacques Garrigue, Didier Rémy, KC Sivaramakrishnan and Jérôme Vouillon, INRIA (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-SA 4.0",
-   "narration": "في الفصل القادم ننتقل إلى المنقّح: كيف تُترجم من أجل التنقيح، وكيف تُفحص الحالة عند نقطة توقّف.",
-   "reveal_at": "auto",
-   "duration": 12.938
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch19-index-p01",
+      "kicker": "ما يفعله",
+      "kicker_en": "What it does",
+      "title": "وثائق من التعليقات",
+      "title_en": "Docs from comments",
+      "items": [
+        "يقرأ تعليقات خاصّة",
+        "ويبني وثيقة منظّمة",
+        "بصيغ إخراج متعدّدة"
+      ],
+      "narration": "مولّد التوثيق يقرأ تعليقات خاصّة في الشيفرة ويبني منها وثيقة منظّمة، بصيغ إخراج متعدّدة. وبهذا تبقى الوثيقة قريبة من الشيفرة، فلا تبتعد عنها مع كل تعديل.",
+      "duration": 18.461,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch19-index-p02",
+      "kicker": "الاستعمال",
+      "kicker_en": "Usage",
+      "title": "ملفات ومخرج",
+      "title_en": "Files in, docs out",
+      "items": [
+        "تُمرَّر الملفات أو الوحدات",
+        "ويُحدَّد قالب الإخراج",
+        "والنتيجة مجلّد وثائق"
+      ],
+      "narration": "الاستعمال بسيط: تُمرَّر الملفات أو الوحدات، ويُحدَّد قالب الإخراج، فتخرج وثيقة كاملة. والقوالب تسمح بأن تُدمج الوثيقة في موقع أو أن تُقرأ كملف واحد.",
+      "duration": 16.78,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch19-index-p03",
+      "kicker": "صيغة التعليقات",
+      "kicker_en": "Comment syntax",
+      "title": "علامة تعني وثيقة",
+      "title_en": "A marker means doc",
+      "items": [
+        "تعليق بعلامة إضافية",
+        "يحمل وصفًا وأنواعًا",
+        "ويُقرأ ترتيبه كترتيب الشيفرة"
+      ],
+      "narration": "صيغة تعليقات التوثيق تعتمد علامة إضافية تفرّقها عن التعليق العادي: التعليق العادي للقارئ، وهذا للقارئ والمولّد معًا. ويحمل وصفًا ووسومًا للأنواع والاستثناءات، ويُقرأ بترتيب الشيفرة نفسها.",
+      "duration": 22.121,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch19-index-p04",
+      "kicker": "المولّدات المخصّصة",
+      "kicker_en": "Custom generators",
+      "title": "إخراج بشكل آخر",
+      "title_en": "Another shape",
+      "items": [
+        "المولّد يقرأ الوثيقة كبنية",
+        "لا كنصّ",
+        "فتُبنى صيغ جديدة"
+      ],
+      "narration": "المولّدات المخصّصة تبيّن أنّ المولّد يقرأ الوثيقة كبنية لا كنصّ، فتُبنى منها صيغ جديدة: صفحة ويب، أو ملف مساعدة، أو فهرس بحث. وهذا ما يجعل التوثيق جزءًا من الأدوات لا ملحقًا خارجها.",
+      "duration": 20.948,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch19-index-p05",
+      "kicker": "خيارات إضافية",
+      "kicker_en": "Extra options",
+      "title": "ما يضيفه المولّد",
+      "title_en": "What it adds",
+      "items": [
+        "خيارات تُعلن في الملفات",
+        "وتظهر في سطر الأوامر",
+        "فتبقى الوثيقة والأداة متزامنتين"
+      ],
+      "narration": "يمكن للمولّد المخصّص أن يضيف خيارات سطر أوامر تُعلن في الملفات، فتظهر لمن يشغّل الأداة. وبهذا تبقى الوثيقة والأداة متزامنتين، ولا يعرف المستخدم خيارًا لم يوثَّق.",
+      "duration": 18.312,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch19-index-p06",
+      "kicker": "لماذا يهمّ",
+      "kicker_en": "Why it matters",
+      "title": "الوثيقة لا تتخلّف",
+      "title_en": "Docs do not drift",
+      "items": [
+        "الوثيقة من الشيفرة نفسها",
+        "وتُبنى في البناء",
+        "فلا تبتعد عن الواقع"
+      ],
+      "narration": "قيمة هذا كلّه أنّ الوثيقة لا تتخلّف: هي من الشيفرة نفسها، وتُبنى في البناء، فلا تبتعد عن الواقع. والوثيقة التي تبتعد أسوأ من غيابها، لأنّها تُقرأ بثقة.",
+      "duration": 16.838,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "ocaml-manual-ch19-index-p07",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المنقّح (ocamldebug)",
+      "title_en": "20 The debugger (ocamldebug)",
+      "byline": "الفصل التالي · المنقّح (ocamldebug)",
+      "url": "/book/ocaml-manual/ch20/index/",
+      "note": "دليل لغة OCaml — Xavier Leroy, Damien Doligez, Alain Frisch, Jacques Garrigue, Didier Rémy, KC Sivaramakrishnan and Jérôme Vouillon, INRIA · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 4.0)",
+      "narration": "في الفصل القادم ننتقل إلى المنقّح: كيف تُترجم من أجل التنقيح، وكيف تُفحص الحالة عند نقطة توقّف.",
+      "reveal_at": "auto",
+      "duration": 12.938
+    }
+  ]
 }

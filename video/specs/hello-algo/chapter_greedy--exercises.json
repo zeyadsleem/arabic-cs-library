@@ -1,106 +1,106 @@
 {
- "id": "hello-algo/chapter_greedy--exercises",
- "book": "hello-algo",
- "title": "Exercises (تمارين)",
- "head_left": "Hello Algo (مرحباً بالخوارزميات)",
- "head_right": "Greedy (الجشع)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/hello-algo/chapter_greedy--exercises.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "hello-algo-greedy--exercises-p01",
-   "kicker": "مراجعة المفاهيم",
-   "kicker_en": "Concept review",
-   "title": "الاختيار المحلي",
-   "title_en": "The local choice",
-   "items": [
-    "هل أكبر عملة هي الأفضل دائمًا",
-    "وأي عنصر يدخل الحقيبة أولًا",
-    "وأي مؤشر يتحرّك تاليًا"
-   ],
-   "narration": "المراجعة تبدأ بفئات عملات ومبلغ هدف، وتطلب اتباع قاعدة اختيار أكبر فئة لا تتجاوز المتبقي ثم السؤال هل يوجد حل بأقل. وتنتقل إلى حقيبة تُقبل فيها الأجزاء وتسأل أي عنصر يوضع أولًا، وتنتهي بمصفوفة ارتفاعات ومؤشرين عند الطرفين وتسأل أي مؤشر يتحرّك في كل خطوة.",
-   "duration": 31.03,
-   "reveal_at": "auto"
+  "id": "hello-algo/chapter_greedy--exercises",
+  "book": "hello-algo",
+  "title": "Exercises (تمارين)",
+  "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+  "head_right": "Greedy (الجشع)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-greedy--exercises-p02",
-   "kicker": "الإجابات",
-   "kicker_en": "The answers",
-   "title": "المثال المضاد",
-   "title_en": "The counterexample",
-   "items": [
-    "القاعدة الجشعة تختار خمس عملات",
-    "ويوجد حل بعملتين فقط",
-    "والقيمة لكل كيلوغرام تحدّد الأولوية"
-   ],
-   "narration": "القاعدة الجشعة تختار أكبر فئة متاحة ثم تعيد الكرّة، فتصل إلى المبلغ بخمس عملات، بينما يوجد حل بعملتين فقط، وهذا مثال مضاد يبيّن أن الاختيار المحلي لا يضمن الأمثل. وفي الحقيبة الكسرية تُحسب لكل عنصر قيمته لكل وحدة وزن، فيوضع الأعلى قيمة أولًا لأن ما يأخذه من السعة يعطي أكبر مقابل.",
-   "duration": 35.17,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "hello-algo-greedy--exercises-p03",
-   "kicker": "التمارين البرمجية",
-   "kicker_en": "Programming exercises",
-   "title": "الحقيبة الكسرية",
-   "title_en": "Fractional knapsack",
-   "items": [
-    "أوزان وقيم وسعة محدودة",
-    "ويجوز أخذ جزء من العنصر",
-    "ومن كل عنصر نسخة واحدة"
-   ],
-   "narration": "التمرين يطلب الحقيبة الكسرية: أوزان وقيم وسعة، ويجوز أخذ جزء من أي عنصر، والقيمة المتحصلة تتناسب مع الوزن المأخوذ. وهو الحالة التي يعمل فيها الاختيار الجشع عملًا صحيحًا، بخلاف حقيبة صفر وواحد التي تحتاج جدولًا، والفرق بينهما أن الكسر يجعل كل وحدة وزن قابلة للقسمة.",
-   "duration": 31.03,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/hello-algo/chapter_greedy--exercises.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-greedy--exercises-p04",
-   "kicker": "الطريق",
-   "kicker_en": "The way in",
-   "title": "قيمة الوحدة",
-   "title_en": "Value per unit",
-   "items": [
-    "احسب قيمة كل عنصر لكل وحدة وزن",
-    "ورتّب العناصر بحسبها",
-    "وخذ كسرًا عند امتلاء السعة"
-   ],
-   "narration": "الطريق إلى الحل يبدأ بحساب قيمة كل عنصر مقسومة على وزنه، مع الاحتفاظ بالكسر لا بقطعه. ثم تُرتَّب العناصر بحسب هذه القيمة تنازليًا وتوضع واحدًا بعد آخر، وإن لم تكف السعة المتبقية للعنصر التالي أُخذ منه بقدر ما يكفي وانتهى العمل.",
-   "duration": 28.28,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "hello-algo-greedy--exercises-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "الملحق",
-   "title_en": "Appendix",
-   "title_px": 88,
-   "byline": "hello-algo · الملحق",
-   "url": "/book/hello-algo/chapter_appendix/index/",
-   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "narration": "في الفصل التالي الملحق: بيئة البرمجة والمصطلحات.",
-   "reveal_at": "auto",
-   "duration": 4.83
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hello-algo-greedy--exercises-p01",
+      "kicker": "مراجعة المفاهيم",
+      "kicker_en": "Concept review",
+      "title": "الاختيار المحلي",
+      "title_en": "The local choice",
+      "items": [
+        "هل أكبر عملة هي الأفضل دائمًا",
+        "وأي عنصر يدخل الحقيبة أولًا",
+        "وأي مؤشر يتحرّك تاليًا"
+      ],
+      "narration": "المراجعة تبدأ بفئات عملات ومبلغ هدف، وتطلب اتباع قاعدة اختيار أكبر فئة لا تتجاوز المتبقي ثم السؤال هل يوجد حل بأقل. وتنتقل إلى حقيبة تُقبل فيها الأجزاء وتسأل أي عنصر يوضع أولًا، وتنتهي بمصفوفة ارتفاعات ومؤشرين عند الطرفين وتسأل أي مؤشر يتحرّك في كل خطوة.",
+      "duration": 31.03,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-greedy--exercises-p02",
+      "kicker": "الإجابات",
+      "kicker_en": "The answers",
+      "title": "المثال المضاد",
+      "title_en": "The counterexample",
+      "items": [
+        "القاعدة الجشعة تختار خمس عملات",
+        "ويوجد حل بعملتين فقط",
+        "والقيمة لكل كيلوغرام تحدّد الأولوية"
+      ],
+      "narration": "القاعدة الجشعة تختار أكبر فئة متاحة ثم تعيد الكرّة، فتصل إلى المبلغ بخمس عملات، بينما يوجد حل بعملتين فقط، وهذا مثال مضاد يبيّن أن الاختيار المحلي لا يضمن الأمثل. وفي الحقيبة الكسرية تُحسب لكل عنصر قيمته لكل وحدة وزن، فيوضع الأعلى قيمة أولًا لأن ما يأخذه من السعة يعطي أكبر مقابل.",
+      "duration": 35.17,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-greedy--exercises-p03",
+      "kicker": "التمارين البرمجية",
+      "kicker_en": "Programming exercises",
+      "title": "الحقيبة الكسرية",
+      "title_en": "Fractional knapsack",
+      "items": [
+        "أوزان وقيم وسعة محدودة",
+        "ويجوز أخذ جزء من العنصر",
+        "ومن كل عنصر نسخة واحدة"
+      ],
+      "narration": "التمرين يطلب الحقيبة الكسرية: أوزان وقيم وسعة، ويجوز أخذ جزء من أي عنصر، والقيمة المتحصلة تتناسب مع الوزن المأخوذ. وهو الحالة التي يعمل فيها الاختيار الجشع عملًا صحيحًا، بخلاف حقيبة صفر وواحد التي تحتاج جدولًا، والفرق بينهما أن الكسر يجعل كل وحدة وزن قابلة للقسمة.",
+      "duration": 31.03,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-greedy--exercises-p04",
+      "kicker": "الطريق",
+      "kicker_en": "The way in",
+      "title": "قيمة الوحدة",
+      "title_en": "Value per unit",
+      "items": [
+        "احسب قيمة كل عنصر لكل وحدة وزن",
+        "ورتّب العناصر بحسبها",
+        "وخذ كسرًا عند امتلاء السعة"
+      ],
+      "narration": "الطريق إلى الحل يبدأ بحساب قيمة كل عنصر مقسومة على وزنه، مع الاحتفاظ بالكسر لا بقطعه. ثم تُرتَّب العناصر بحسب هذه القيمة تنازليًا وتوضع واحدًا بعد آخر، وإن لم تكف السعة المتبقية للعنصر التالي أُخذ منه بقدر ما يكفي وانتهى العمل.",
+      "duration": 28.28,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "hello-algo-greedy--exercises-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الملحق",
+      "title_en": "Appendix",
+      "title_px": 88,
+      "byline": "hello-algo · الملحق",
+      "url": "/book/hello-algo/chapter_appendix/index/",
+      "note": "Hello Algo — krahets · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
+      "narration": "في الفصل التالي الملحق: بيئة البرمجة والمصطلحات.",
+      "reveal_at": "auto",
+      "duration": 4.83
+    }
+  ]
 }

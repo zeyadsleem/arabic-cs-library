@@ -1,201 +1,201 @@
 {
- "id": "ocaml-manual/ch12",
- "book": "ocaml-manual",
- "title": "12 Language extensions (امتدادات اللغة)",
- "head_left": "The OCaml Manual (دليل اللغة)",
- "head_right": "Chapter 12 · Language extensions (الفصل الثاني عشر: امتدادات اللغة)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/ocaml-manual/ch12--index.md",
-  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "ocaml-manual-ch12-index-p01",
-   "kicker": "ما هذه الامتدادات",
-   "kicker_en": "What these are",
-   "title": "فوق اللغة القياسية",
-   "title_en": "Above the core language",
-   "items": [
-    "تركيبات يقبلها المترجم",
-    "بعضها مفعّل دائمًا وبعضها بخيار",
-    "كلها موثّقة هنا بلا استثناء"
-   ],
-   "narration": "هذا الفصل يسرد امتدادات اللغة: تراكيب يقبلها المترجم فوق اللغة القياسية، بعضها مفعّل دائمًا وبعضها يحتاج خيارًا. وقراءته ضرورية لأنّ شيفرة OCaml الحقيقية تستعملها، ومن لا يعرفها يقرأ برامج لا يفهم نصفها.",
-   "duration": 24.533,
-   "reveal_at": "auto"
+  "id": "ocaml-manual/ch12",
+  "book": "ocaml-manual",
+  "title": "12 Language extensions (امتدادات اللغة)",
+  "head_left": "The OCaml Manual (دليل اللغة)",
+  "head_right": "Chapter 12 · Language extensions (الفصل الثاني عشر: امتدادات اللغة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
   },
-  {
-   "template": "section",
-   "id": "ocaml-manual-ch12-index-p02",
-   "kicker": "تعريفات عودية",
-   "kicker_en": "Recursive definitions",
-   "title": "قيمة تشير إلى نفسها",
-   "title_en": "A value that names itself",
-   "items": [
-    "القيم العودية تحتاج شرطًا",
-    "البنية تُبنى قبل الإشارة",
-    "وإلّا فالنتيجة غير معرّفة"
-   ],
-   "narration": "التعريفات العودية للقيم تسمح لقيمة أن تشير إلى نفسها، لكن ليس بلا شرط: البنية يجب أن تُبنى قبل الإشارة إليها، وإلّا كانت النتيجة غير معرّفة. والمترجم يرفض الأشكال التي لا يمكن أن تكتمل.",
-   "duration": 20.971,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "ocaml-manual-ch12-index-p03",
-   "kicker": "وحدات عودية",
-   "kicker_en": "Recursive modules",
-   "title": "وحدتان تتشاركان",
-   "title_en": "Two modules, one knot",
-   "items": [
-    "وحدة تشير إلى أخرى والعكس",
-    "التوقيع يُعلن قبل التعريف",
-    "الربط يحدث بعد الاثنين"
-   ],
-   "narration": "الوحدات العودية تسمح لوحدتين أن تشير كل واحدة إلى الأخرى، وهو ما يحدث في البرامج الكبيرة كثيرًا. ويُحلّ ذلك بإعلان التوقيع قبل التعريف، فيُربط الاثنان بعد أن يوجد كل منهما.",
-   "duration": 19.16,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/ocaml-manual/ch12--index.md",
+    "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "ocaml-manual-ch12-index-p04",
-   "kicker": "الأنواع الخاصة",
-   "kicker_en": "Private types",
-   "title": "يُقرأ ولا يُبنى",
-   "title_en": "Read, not built",
-   "items": [
-    "النوع الخاص يُرى من الخارج",
-    "ولا يُبنى إلّا داخل وحدته",
-    "الواجهة تعرض القيمة بلا إنشائها"
-   ],
-   "narration": "النوع الخاص نوع يُرى من الخارج ولا يُبنى إلّا داخل وحدته: يمكن قراءته ومطابقته، ولا يمكن إنشاء قيمة منه. وبهذا تستطيع المكتبة أن تعرض بنية بيانات بلا أن تسمح للخارج بإنشاء قيمة لا تمرّ بتحقّقاتها.",
-   "duration": 22.98,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "section",
-   "id": "ocaml-manual-ch12-index-p05",
-   "kicker": "أنواع مجرّدة محليًا",
-   "kicker_en": "Locally abstract types",
-   "title": "متغيّر نوع في دالة",
-   "title_en": "A type variable in a function",
-   "items": [
-    "يُعلن في تعريف الدالة",
-    "لا يتسرّب إلى الخارج",
-    "يفيد مع GADTs والموصّلات"
-   ],
-   "narration": "الأنواع المجرّدة محليًا تُعلن في تعريف الدالة ولا تتسرّب إلى الخارج، فتصير الدالة متعدّدة الأشكال بطريقة لا يستنتجها المدقّق وحده. وهي ضرورية مع الأنواع المعمّمة والموصّلات، حيث يجب أن يُعلن النوع صراحةً.",
-   "duration": 22.306,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "section",
-   "id": "ocaml-manual-ch12-index-p06",
-   "kicker": "وحدات من المرتبة الأولى",
-   "kicker_en": "First-class modules",
-   "title": "وحدة تُمرَّر كقيمة",
-   "title_en": "A module as a value",
-   "items": [
-    "الوحدة تُغلَّف في قيمة",
-    "وتُمرَّر إلى دالة",
-    "وتُفتح في مكان آخر"
-   ],
-   "narration": "الوحدات من المرتبة الأولى تجعل الوحدة قيمة: تُغلَّف وتُمرَّر إلى دالة وتُفتح في مكان آخر. وبهذا تُكتب دوالّ تعمل على أي وحدة تحقّق توقيعًا معيّنًا، بلا أن تُكتب لكل وحدة دالة خاصة.",
-   "duration": 19.949,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "section",
-   "id": "ocaml-manual-ch12-index-p07",
-   "kicker": "استعادة نوع وحدة",
-   "kicker_en": "Recovering a type",
-   "title": "ما تعرفه الواجهة",
-   "title_en": "What the interface knows",
-   "items": [
-    "النوع يُستعاد من التوقيع",
-    "لا من التنفيذ",
-    "فلا يعتمد الخارج على تفصيل"
-   ],
-   "narration": "استعادة نوع وحدة تعني الحصول على النوع من توقيعها لا من تنفيذها. وهذا يحفظ التجريد: الخارج يعرف ما أعلنته الواجهة فقط، ولو تغيّر التنفيذ لم يتغيّر ما يستطيع الخارج أن يعرفه.",
-   "duration": 19.299,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "section",
-   "id": "ocaml-manual-ch12-index-p08",
-   "kicker": "الإحلال والتجاوز",
-   "kicker_en": "Substitution and overriding",
-   "title": "تعديل توقيع بلا نسخه",
-   "title_en": "Edit without copying",
-   "items": [
-    "إحلال نوع داخل توقيع",
-    "اسم وحدة مستعار على مستوى النوع",
-    "وتجاوز في عبارة open"
-   ],
-   "narration": "ثلاثة امتدادات تخدم التوقيعات: الإحلال داخل توقيع يبدّل نوعًا بآخر بلا نسخ التوقيع كلّه، واسم الوحدة المستعار على مستوى النوع يجعل الوحدة تُعرف باسمين، والتجاوز في عبارة open يجعل فتح وحدة يُخفي ما كان ظاهرًا بدل أن يضيف فوقه فقط.",
-   "duration": 24.485,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "section",
-   "id": "ocaml-manual-ch12-index-p09",
-   "kicker": "الأنواع المعمّمة والسمات",
-   "kicker_en": "GADTs and attributes",
-   "title": "ما يبقى من الامتدادات",
-   "title_en": "The rest",
-   "items": [
-    "أنواع البيانات المعمّمة هنا بصياغتها",
-    "تركيب خاص للوصول إلى Bigarray",
-    "السمات التي يقرأها المترجم والأدوات"
-   ],
-   "narration": "يبقى في الفصل أنواع البيانات الجبرية المعمّمة بصياغتها الكاملة، وتركيب خاص للوصول إلى المصفوفات الكبيرة بلا دالّة، والسمات التي يقرأها المترجم والأدوات ويُكتب بها سلوك إضافي بلا تغيير المعنى.",
-   "duration": 20.271,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "section",
-   "id": "ocaml-manual-ch12-index-p10",
-   "kicker": "كيف تُقرأ",
-   "kicker_en": "How to read it",
-   "title": "مرجع لا يُقرأ مرّة",
-   "title_en": "A reference",
-   "items": [
-    "كل امتداد في قسمه",
-    "مع خيار التفعيل إن وُجد",
-    "يُرجع إليه عند الحاجة"
-   ],
-   "narration": "هذا الفصل مرجع لا يُقرأ مرّة واحدة: كل امتداد في قسمه مع خيار تفعيله إن كان له خيار. والصواب أن يُرجع إليه عند الحاجة، وأن يُعرف أنّ الشيء موجود حتى يُبحث عنه في مكانه.",
-   "duration": 19.276,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "ocaml-manual-ch12-index-p11",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "الترجمة الدفعية (ocamlc)",
-   "title_en": "13 Batch compilation (ocamlc)",
-   "byline": "الفصل التالي · الترجمة الدفعية (ocamlc)",
-   "url": "/book/ocaml-manual/ch13/index/",
-   "note": "دليل لغة OCaml — Xavier Leroy, Damien Doligez, Alain Frisch, Jacques Garrigue, Didier Rémy, KC Sivaramakrishnan and Jérôme Vouillon, INRIA (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-SA 4.0",
-   "narration": "في الفصل القادم ننتقل إلى المترجم الدفعي: كيف يُترجم مشروع من ملفات، وما الأخطاء التي تتكرّر.",
-   "reveal_at": "auto",
-   "duration": 13.414
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch12-index-p01",
+      "kicker": "ما هذه الامتدادات",
+      "kicker_en": "What these are",
+      "title": "فوق اللغة القياسية",
+      "title_en": "Above the core language",
+      "items": [
+        "تركيبات يقبلها المترجم",
+        "بعضها مفعّل دائمًا وبعضها بخيار",
+        "كلها موثّقة هنا بلا استثناء"
+      ],
+      "narration": "هذا الفصل يسرد امتدادات اللغة: تراكيب يقبلها المترجم فوق اللغة القياسية، بعضها مفعّل دائمًا وبعضها يحتاج خيارًا. وقراءته ضرورية لأنّ شيفرة OCaml الحقيقية تستعملها، ومن لا يعرفها يقرأ برامج لا يفهم نصفها.",
+      "duration": 24.533,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch12-index-p02",
+      "kicker": "تعريفات عودية",
+      "kicker_en": "Recursive definitions",
+      "title": "قيمة تشير إلى نفسها",
+      "title_en": "A value that names itself",
+      "items": [
+        "القيم العودية تحتاج شرطًا",
+        "البنية تُبنى قبل الإشارة",
+        "وإلّا فالنتيجة غير معرّفة"
+      ],
+      "narration": "التعريفات العودية للقيم تسمح لقيمة أن تشير إلى نفسها، لكن ليس بلا شرط: البنية يجب أن تُبنى قبل الإشارة إليها، وإلّا كانت النتيجة غير معرّفة. والمترجم يرفض الأشكال التي لا يمكن أن تكتمل.",
+      "duration": 20.971,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch12-index-p03",
+      "kicker": "وحدات عودية",
+      "kicker_en": "Recursive modules",
+      "title": "وحدتان تتشاركان",
+      "title_en": "Two modules, one knot",
+      "items": [
+        "وحدة تشير إلى أخرى والعكس",
+        "التوقيع يُعلن قبل التعريف",
+        "الربط يحدث بعد الاثنين"
+      ],
+      "narration": "الوحدات العودية تسمح لوحدتين أن تشير كل واحدة إلى الأخرى، وهو ما يحدث في البرامج الكبيرة كثيرًا. ويُحلّ ذلك بإعلان التوقيع قبل التعريف، فيُربط الاثنان بعد أن يوجد كل منهما.",
+      "duration": 19.16,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch12-index-p04",
+      "kicker": "الأنواع الخاصة",
+      "kicker_en": "Private types",
+      "title": "يُقرأ ولا يُبنى",
+      "title_en": "Read, not built",
+      "items": [
+        "النوع الخاص يُرى من الخارج",
+        "ولا يُبنى إلّا داخل وحدته",
+        "الواجهة تعرض القيمة بلا إنشائها"
+      ],
+      "narration": "النوع الخاص نوع يُرى من الخارج ولا يُبنى إلّا داخل وحدته: يمكن قراءته ومطابقته، ولا يمكن إنشاء قيمة منه. وبهذا تستطيع المكتبة أن تعرض بنية بيانات بلا أن تسمح للخارج بإنشاء قيمة لا تمرّ بتحقّقاتها.",
+      "duration": 22.98,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch12-index-p05",
+      "kicker": "أنواع مجرّدة محليًا",
+      "kicker_en": "Locally abstract types",
+      "title": "متغيّر نوع في دالة",
+      "title_en": "A type variable in a function",
+      "items": [
+        "يُعلن في تعريف الدالة",
+        "لا يتسرّب إلى الخارج",
+        "يفيد مع GADTs والموصّلات"
+      ],
+      "narration": "الأنواع المجرّدة محليًا تُعلن في تعريف الدالة ولا تتسرّب إلى الخارج، فتصير الدالة متعدّدة الأشكال بطريقة لا يستنتجها المدقّق وحده. وهي ضرورية مع الأنواع المعمّمة والموصّلات، حيث يجب أن يُعلن النوع صراحةً.",
+      "duration": 22.306,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch12-index-p06",
+      "kicker": "وحدات من المرتبة الأولى",
+      "kicker_en": "First-class modules",
+      "title": "وحدة تُمرَّر كقيمة",
+      "title_en": "A module as a value",
+      "items": [
+        "الوحدة تُغلَّف في قيمة",
+        "وتُمرَّر إلى دالة",
+        "وتُفتح في مكان آخر"
+      ],
+      "narration": "الوحدات من المرتبة الأولى تجعل الوحدة قيمة: تُغلَّف وتُمرَّر إلى دالة وتُفتح في مكان آخر. وبهذا تُكتب دوالّ تعمل على أي وحدة تحقّق توقيعًا معيّنًا، بلا أن تُكتب لكل وحدة دالة خاصة.",
+      "duration": 19.949,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch12-index-p07",
+      "kicker": "استعادة نوع وحدة",
+      "kicker_en": "Recovering a type",
+      "title": "ما تعرفه الواجهة",
+      "title_en": "What the interface knows",
+      "items": [
+        "النوع يُستعاد من التوقيع",
+        "لا من التنفيذ",
+        "فلا يعتمد الخارج على تفصيل"
+      ],
+      "narration": "استعادة نوع وحدة تعني الحصول على النوع من توقيعها لا من تنفيذها. وهذا يحفظ التجريد: الخارج يعرف ما أعلنته الواجهة فقط، ولو تغيّر التنفيذ لم يتغيّر ما يستطيع الخارج أن يعرفه.",
+      "duration": 19.299,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch12-index-p08",
+      "kicker": "الإحلال والتجاوز",
+      "kicker_en": "Substitution and overriding",
+      "title": "تعديل توقيع بلا نسخه",
+      "title_en": "Edit without copying",
+      "items": [
+        "إحلال نوع داخل توقيع",
+        "اسم وحدة مستعار على مستوى النوع",
+        "وتجاوز في عبارة open"
+      ],
+      "narration": "ثلاثة امتدادات تخدم التوقيعات: الإحلال داخل توقيع يبدّل نوعًا بآخر بلا نسخ التوقيع كلّه، واسم الوحدة المستعار على مستوى النوع يجعل الوحدة تُعرف باسمين، والتجاوز في عبارة open يجعل فتح وحدة يُخفي ما كان ظاهرًا بدل أن يضيف فوقه فقط.",
+      "duration": 24.485,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch12-index-p09",
+      "kicker": "الأنواع المعمّمة والسمات",
+      "kicker_en": "GADTs and attributes",
+      "title": "ما يبقى من الامتدادات",
+      "title_en": "The rest",
+      "items": [
+        "أنواع البيانات المعمّمة هنا بصياغتها",
+        "تركيب خاص للوصول إلى Bigarray",
+        "السمات التي يقرأها المترجم والأدوات"
+      ],
+      "narration": "يبقى في الفصل أنواع البيانات الجبرية المعمّمة بصياغتها الكاملة، وتركيب خاص للوصول إلى المصفوفات الكبيرة بلا دالّة، والسمات التي يقرأها المترجم والأدوات ويُكتب بها سلوك إضافي بلا تغيير المعنى.",
+      "duration": 20.271,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch12-index-p10",
+      "kicker": "كيف تُقرأ",
+      "kicker_en": "How to read it",
+      "title": "مرجع لا يُقرأ مرّة",
+      "title_en": "A reference",
+      "items": [
+        "كل امتداد في قسمه",
+        "مع خيار التفعيل إن وُجد",
+        "يُرجع إليه عند الحاجة"
+      ],
+      "narration": "هذا الفصل مرجع لا يُقرأ مرّة واحدة: كل امتداد في قسمه مع خيار تفعيله إن كان له خيار. والصواب أن يُرجع إليه عند الحاجة، وأن يُعرف أنّ الشيء موجود حتى يُبحث عنه في مكانه.",
+      "duration": 19.276,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "ocaml-manual-ch12-index-p11",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الترجمة الدفعية (ocamlc)",
+      "title_en": "13 Batch compilation (ocamlc)",
+      "byline": "الفصل التالي · الترجمة الدفعية (ocamlc)",
+      "url": "/book/ocaml-manual/ch13/index/",
+      "note": "دليل لغة OCaml — Xavier Leroy, Damien Doligez, Alain Frisch, Jacques Garrigue, Didier Rémy, KC Sivaramakrishnan and Jérôme Vouillon, INRIA · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 4.0)",
+      "narration": "في الفصل القادم ننتقل إلى المترجم الدفعي: كيف يُترجم مشروع من ملفات، وما الأخطاء التي تتكرّر.",
+      "reveal_at": "auto",
+      "duration": 13.414
+    }
+  ]
 }

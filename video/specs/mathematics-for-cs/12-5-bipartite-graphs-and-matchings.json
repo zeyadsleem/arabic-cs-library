@@ -1,118 +1,118 @@
 {
- "id": "mathematics-for-cs/12-5-bipartite-graphs-and-matchings",
- "book": "mathematics-for-cs",
- "title": "Bipartite Graphs & Matchings (الرسوم البيانية ثنائية التجزئة والمطابقات)",
- "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
- "head_right": "Chapter 12 · Simple Graphs (الفصل الثاني عشر: الرسوم البيانية البسيطة)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 5.277
- },
- "scenes": [
-  {
-   "template": "section",
-   "id": "mcs-12-5-bipartite-graphs-and-matchings-p01",
-   "kicker": "كتلتان وحوافّ بينهما",
-   "kicker_en": "Two blocks, edges between",
-   "title": "ثنائي التجزئة",
-   "title_en": "Bipartite",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "الرؤوس كتلتان",
-    "وكل حافة طرف في كل كتلة",
-    "فرسم الجنس في أمريكا مثال عليه"
-   ],
-   "reveal_at": "auto",
-   "duration": 20.783,
-   "narration": "الرسم ثنائي التجزئة رسم يمكن تجزئة رؤوسه إلى كتلتين، بحيث يكون لكل حافة طرف في كل من الكتلتين. فرسم الجنس في أمريكا كان ثنائي التجزئة: ذكور وإناث، ولا حافة داخل الكتلة الواحدة."
+  "id": "mathematics-for-cs/12-5-bipartite-graphs-and-matchings",
+  "book": "mathematics-for-cs",
+  "title": "Bipartite Graphs & Matchings (الرسوم البيانية ثنائية التجزئة والمطابقات)",
+  "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+  "head_right": "Chapter 12 · Simple Graphs (الفصل الثاني عشر: الرسوم البيانية البسيطة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "mcs-12-5-bipartite-graphs-and-matchings-p02",
-   "kicker": "مسألة المطابقة",
-   "kicker_en": "The matching problem",
-   "title": "زوج لكل رجل",
-   "title_en": "A partner for each man",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "كل رجل يُقرن بامرأة يحبّها",
-    "ولا امرأة تُقرن بأكثر من واحد",
-    "والسؤال متى يوجد ذلك"
-   ],
-   "reveal_at": "auto",
-   "duration": 21.598,
-   "narration": "مسألة المطابقة: هل يمكن أن يُقرن كل رجل بامرأة يحبّها، بحيث لا تُقرن امرأة بأكثر من رجل؟ الجواب يعتمد على الرسم، لكن الخبر السار أن ثمة شرطًا بسيطًا يحدّده تحديدًا تامًّا، وهو شرط المطابقة."
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 5.277
   },
-  {
-   "template": "section",
-   "id": "mcs-12-5-bipartite-graphs-and-matchings-p03",
-   "kicker": "شرط المطابقة",
-   "kicker_en": "The matching condition",
-   "title": "لا مجموعة أصغر من جيرانها",
-   "title_en": "No set smaller than its neighbours",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "كل مجموعة رجال تحبّ نساءً لا يقللن عنها عددًا",
-    "والشرط لازم",
-    "ومبرهنة هول تقول إنه كافٍ"
-   ],
-   "reveal_at": "auto",
-   "duration": 25.967,
-   "narration": "شرط المطابقة أن كل مجموعة جزئية من الرجال تحبّ مجموعة من النساء لا يقلّ حجمها عن حجم تلك المجموعة. وهو شرط لازم بوضوح، ومبرهنة هول تقول إنه كافٍ أيضًا: إذا تحقّق وُجدت مطابقة. وبرهانها بالاستقراء القوي على عدد الرجال."
+  "scenes": [
+    {
+      "template": "section",
+      "id": "mcs-12-5-bipartite-graphs-and-matchings-p01",
+      "kicker": "كتلتان وحوافّ بينهما",
+      "kicker_en": "Two blocks, edges between",
+      "title": "ثنائي التجزئة",
+      "title_en": "Bipartite",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "الرؤوس كتلتان",
+        "وكل حافة طرف في كل كتلة",
+        "فرسم الجنس في أمريكا مثال عليه"
+      ],
+      "reveal_at": "auto",
+      "duration": 20.783,
+      "narration": "الرسم ثنائي التجزئة رسم يمكن تجزئة رؤوسه إلى كتلتين، بحيث يكون لكل حافة طرف في كل من الكتلتين. فرسم الجنس في أمريكا كان ثنائي التجزئة: ذكور وإناث، ولا حافة داخل الكتلة الواحدة."
+    },
+    {
+      "template": "section",
+      "id": "mcs-12-5-bipartite-graphs-and-matchings-p02",
+      "kicker": "مسألة المطابقة",
+      "kicker_en": "The matching problem",
+      "title": "زوج لكل رجل",
+      "title_en": "A partner for each man",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "كل رجل يُقرن بامرأة يحبّها",
+        "ولا امرأة تُقرن بأكثر من واحد",
+        "والسؤال متى يوجد ذلك"
+      ],
+      "reveal_at": "auto",
+      "duration": 21.598,
+      "narration": "مسألة المطابقة: هل يمكن أن يُقرن كل رجل بامرأة يحبّها، بحيث لا تُقرن امرأة بأكثر من رجل؟ الجواب يعتمد على الرسم، لكن الخبر السار أن ثمة شرطًا بسيطًا يحدّده تحديدًا تامًّا، وهو شرط المطابقة."
+    },
+    {
+      "template": "section",
+      "id": "mcs-12-5-bipartite-graphs-and-matchings-p03",
+      "kicker": "شرط المطابقة",
+      "kicker_en": "The matching condition",
+      "title": "لا مجموعة أصغر من جيرانها",
+      "title_en": "No set smaller than its neighbours",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "كل مجموعة رجال تحبّ نساءً لا يقللن عنها عددًا",
+        "والشرط لازم",
+        "ومبرهنة هول تقول إنه كافٍ"
+      ],
+      "reveal_at": "auto",
+      "duration": 25.967,
+      "narration": "شرط المطابقة أن كل مجموعة جزئية من الرجال تحبّ مجموعة من النساء لا يقلّ حجمها عن حجم تلك المجموعة. وهو شرط لازم بوضوح، ومبرهنة هول تقول إنه كافٍ أيضًا: إذا تحقّق وُجدت مطابقة. وبرهانها بالاستقراء القوي على عدد الرجال."
+    },
+    {
+      "template": "takeaway",
+      "id": "mcs-12-5-bipartite-graphs-and-matchings-p04",
+      "eyebrow": "خلاصة القسم",
+      "eyebrow_en": "What stays with you",
+      "title": "شرط لازم وكافٍ",
+      "title_en": "Necessary and sufficient",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "المطابقة تقرن كل رجل بمن يحبّها",
+        "والشرط: لا مجموعة أصغر من جيرانها",
+        "ومبرهنة هول تجعله كافيًا"
+      ],
+      "reveal_at": "auto",
+      "duration": 22.67,
+      "narration": "الخلاصة: الرسم ثنائي التجزئة إذا انقسمت رؤوسه كتلتين وكانت كل حافة بينهما. والمطابقة تقرن كل رجل بامرأة يحبّها دون تكرار. وشرط المطابقة لازم وكافٍ بحسب مبرهنة هول، فالسؤال صار حسابيًّا لا تخمينيًّا."
+    },
+    {
+      "template": "closing",
+      "id": "mcs-12-5-bipartite-graphs-and-matchings-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "التلوين",
+      "title_en": "Coloring",
+      "title_px": 78,
+      "byline": "القسم ١٢٫٦ · التلوين",
+      "url": "/book/mathematics-for-cs/ch12-simple-graphs/sec-coloring/",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 3.0)",
+      "narration": "في الصفحة التالية التلوين.",
+      "reveal_at": "auto",
+      "duration": 5.519
+    }
+  ],
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch12-simple-graphs--sec-bipartite-graphs-and-matchings.md",
+    "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
   },
-  {
-   "template": "takeaway",
-   "id": "mcs-12-5-bipartite-graphs-and-matchings-p04",
-   "eyebrow": "خلاصة القسم",
-   "eyebrow_en": "What stays with you",
-   "title": "شرط لازم وكافٍ",
-   "title_en": "Necessary and sufficient",
-   "title_px": 92,
-   "item_px": 38,
-   "item_pad": 20,
-   "items": [
-    "المطابقة تقرن كل رجل بمن يحبّها",
-    "والشرط: لا مجموعة أصغر من جيرانها",
-    "ومبرهنة هول تجعله كافيًا"
-   ],
-   "reveal_at": "auto",
-   "duration": 22.67,
-   "narration": "الخلاصة: الرسم ثنائي التجزئة إذا انقسمت رؤوسه كتلتين وكانت كل حافة بينهما. والمطابقة تقرن كل رجل بامرأة يحبّها دون تكرار. وشرط المطابقة لازم وكافٍ بحسب مبرهنة هول، فالسؤال صار حسابيًّا لا تخمينيًّا."
-  },
-  {
-   "template": "closing",
-   "id": "mcs-12-5-bipartite-graphs-and-matchings-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "التلوين",
-   "title_en": "Coloring",
-   "title_px": 78,
-   "byline": "القسم ١٢٫٦ · التلوين",
-   "url": "/book/mathematics-for-cs/ch12-simple-graphs/sec-coloring/",
-   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
-   "narration": "في الصفحة التالية التلوين.",
-   "reveal_at": "auto",
-   "duration": 5.519
-  }
- ],
- "provenance": {
-  "page": "content/mathematics-for-cs/ch12-simple-graphs--sec-bipartite-graphs-and-matchings.md",
-  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

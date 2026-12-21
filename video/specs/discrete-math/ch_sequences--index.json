@@ -1,183 +1,183 @@
 {
- "id": "discrete-math/ch_sequences--index",
- "book": "discrete-math",
- "title": "Sequences (المتتاليات)",
- "head_left": "Discrete Mathematics (الرياضيات المتقطعة)",
- "head_right": "Chapter 4 · Sequences (الفصل الرابع · المتتاليات)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.467
- },
- "provenance": {
-  "page": "content/discrete-math/ch_sequences--index.md",
-  "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "title",
-   "id": "discrete-math-ch_sequences--index-p01",
-   "eyebrow": "Discrete Mathematics: An Open Introduction",
-   "eyebrow_en": "",
-   "title": "المتتاليات",
-   "title_en": "Sequences",
-   "title_px": 104,
-   "byline": "الفصل الرابع · المتتاليات · أوسكار ليفن",
-   "lede": "من وصف المتتالية إلى معدل نموها وصيغها المغلقة، ثم الاستدلال والاستدلال القوي.",
-   "stats": [
+  "id": "discrete-math/ch_sequences--index",
+  "book": "discrete-math",
+  "title": "Sequences (المتتاليات)",
+  "head_left": "Discrete Mathematics (الرياضيات المتقطعة)",
+  "head_right": "Chapter 4 · Sequences (الفصل الرابع · المتتاليات)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.467
+  },
+  "provenance": {
+    "page": "content/discrete-math/ch_sequences--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
     {
-     "value": "7",
-     "label": "أقسام"
+      "template": "title",
+      "id": "discrete-math-ch_sequences--index-p01",
+      "eyebrow": "Discrete Mathematics: An Open Introduction",
+      "eyebrow_en": "",
+      "title": "المتتاليات",
+      "title_en": "Sequences",
+      "title_px": 104,
+      "byline": "الفصل الرابع · المتتاليات · أوسكار ليفن",
+      "lede": "من وصف المتتالية إلى معدل نموها وصيغها المغلقة، ثم الاستدلال والاستدلال القوي.",
+      "stats": [
+        {
+          "value": "7",
+          "label": "أقسام"
+        },
+        {
+          "value": "4",
+          "label": "فصل"
+        },
+        {
+          "value": "2",
+          "label": "نوعا استدلال"
+        }
+      ],
+      "reveal_at": "auto",
+      "duration": 22.3,
+      "narration": "نبدأ الفصل الرابع: المتتاليات. الفصل ينتقل من وصف المتتالية بصيغة مغلقة أو تعريف تكراري، إلى معدل النمو: حسابية وهندسية ومتعدّدة الحدود وأسية، ثم إلى البرهان بالاستدلال الرياضي والاستدلال القوي."
     },
     {
-     "value": "4",
-     "label": "فصل"
+      "template": "section",
+      "id": "discrete-math-ch_sequences--index-p02",
+      "kicker": "الغرض",
+      "title": "ما يفعله هذا الفصل",
+      "title_en": "What this chapter does",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "المتتاليات ومعدل نموها",
+        "وصيغها المغلقة",
+        "ثم الاستدلال"
+      ],
+      "narration": "نتعرّف في هذا الفصل على المتتاليات، ونناقش معدل نموها وصيغها المغلقة، والمتتاليات الأسية، ثم الاستدلال ثم الاستدلال القوي. فالفصل ينتقل من الوصف إلى النمو إلى البرهان. وهذا الترتيب منطقي: لا تبرهن على متتالية قبل أن تعرف كيف تُوصف.",
+      "reveal_at": "auto",
+      "duration": 29.2,
+      "kicker_en": "Purpose"
     },
     {
-     "value": "2",
-     "label": "نوعا استدلال"
+      "template": "section",
+      "id": "discrete-math-ch_sequences--index-p03",
+      "kicker": "الوصف",
+      "title": "كيف تُوصف",
+      "title_en": "How a sequence is described",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "بصيغة مغلقة",
+        "أو بتعريف تكراري",
+        "والتعريف التكراري يُستخرج من الوصف"
+      ],
+      "narration": "المتتالية تُوصف بصيغة مغلقة تعطي الحدّ مباشرة، أو بتعريف تكراري يعطي الحدّ من سابقيه. والقسم الأول يعرض الترميز والفرق بين الاثنين، وكيف تستخرج تعريفًا تكراريًّا من وصف لفظي. فالمهارة هنا ترجمة، وما بعدها تحليل.",
+      "reveal_at": "auto",
+      "duration": 26.2,
+      "kicker_en": "Describing it"
+    },
+    {
+      "template": "section",
+      "id": "discrete-math-ch_sequences--index-p04",
+      "kicker": "النمو",
+      "title": "معدل النمو",
+      "title_en": "Rate of growth",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "حسابية أو هندسية",
+        "ثم متعدّدة الحدود",
+        "ثم أسية"
+      ],
+      "narration": "ثم يأتي معدل النمو: المتتاليات الحسابية والهندسية، ثم متعدّدة الحدود، ثم الأسية. والترتيب بحسب سرعة النمو، وهو ما يهمّ في تحليل الخوارزميات. فالمتتالية نفسها قد تبدو صغيرة في حدودها الأولى ثم تنفجر. فمعرفة نوع النمو أهمّ من حساب حدّ بعينه.",
+      "reveal_at": "auto",
+      "duration": 30.8,
+      "kicker_en": "Growth"
+    },
+    {
+      "template": "section",
+      "id": "discrete-math-ch_sequences--index-p05",
+      "kicker": "البرهان",
+      "title": "ثم البرهان",
+      "title_en": "Then proof",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الاستدلال الرياضي",
+        "والاستدلال القوي",
+        "وكلاهما يُبرَّر"
+      ],
+      "narration": "ينتهي الفصل بالاستدلال الرياضي والاستدلال القوي، وهما قالبا برهان للعبارات التي تقول إن شيئًا يصحّ لكل عدد طبيعي. والفرق بينهما في قوة الفرض. والفصل يشرح لماذا يصحّ كل منهما، لا كيف يُستعمل فقط. فالقوالب هنا تُبرَّر لا تُحفظ.",
+      "reveal_at": "auto",
+      "duration": 29.2,
+      "kicker_en": "Proof"
+    },
+    {
+      "template": "section",
+      "id": "discrete-math-ch_sequences--index-p06",
+      "kicker": "الربط",
+      "title": "ما علاقته بما قبله",
+      "title_en": "How it connects",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "العدّ يعطي صيغًا",
+        "والمتتاليات تدرسها",
+        "والاستدلال يثبتها"
+      ],
+      "narration": "ما تعلّمته في فصل العدّ يظهر هنا: كثير من المتتاليات عددُ أشياء بعدد معيّن، وصيغها المغلقة توافيق أو قوى. فالعدّ يعطي الصيغة، والمتتاليات تدرس سلوكها، والاستدلال يثبت صحّتها لكل الحدود. فالفصول الثلاثة مترابطة ترابطًا حقيقيًّا.",
+      "reveal_at": "auto",
+      "duration": 26.9,
+      "kicker_en": "The link"
+    },
+    {
+      "template": "takeaway",
+      "id": "discrete-math-ch_sequences--index-p07",
+      "eyebrow": "خلاصة القسم",
+      "eyebrow_en": "What stays with you",
+      "title": "وصف ثم نمو ثم برهان",
+      "title_en": "Describe, grow, prove",
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "صيغة أو تعريف تكراري",
+        "ثم معدل النمو",
+        "ثم الاستدلال"
+      ],
+      "narration": "الخلاصة: الفصل ينتقل من وصف المتتالية إلى معدل نموها إلى البرهان عليها بالاستدلال والاستدلال القوي. وكثير من صيغه جاءت من فصل العدّ. فابدأ بالوصف، فبالنمو، ثم بالبرهان.",
+      "reveal_at": "auto",
+      "duration": 20.8
+    },
+    {
+      "template": "closing",
+      "id": "discrete-math-ch_sequences--index-p08",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "وصف المتتاليات",
+      "title_en": "Describing Sequences",
+      "title_px": 92,
+      "byline": "القسم التالي · وصف المتتاليات",
+      "url": "/book/discrete-math/ch_sequences/secseqintro/",
+      "note": "الرياضيات المتقطعة: مقدمة مفتوحة — Oscar Levin · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
+      "narration": "في القسم التالي وصف المتتاليات.",
+      "reveal_at": "auto",
+      "duration": 18
     }
-   ],
-   "reveal_at": "auto",
-   "duration": 22.3,
-   "narration": "نبدأ الفصل الرابع: المتتاليات. الفصل ينتقل من وصف المتتالية بصيغة مغلقة أو تعريف تكراري، إلى معدل النمو: حسابية وهندسية ومتعدّدة الحدود وأسية، ثم إلى البرهان بالاستدلال الرياضي والاستدلال القوي."
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_sequences--index-p02",
-   "kicker": "الغرض",
-   "title": "ما يفعله هذا الفصل",
-   "title_en": "What this chapter does",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "المتتاليات ومعدل نموها",
-    "وصيغها المغلقة",
-    "ثم الاستدلال"
-   ],
-   "narration": "نتعرّف في هذا الفصل على المتتاليات، ونناقش معدل نموها وصيغها المغلقة، والمتتاليات الأسية، ثم الاستدلال ثم الاستدلال القوي. فالفصل ينتقل من الوصف إلى النمو إلى البرهان. وهذا الترتيب منطقي: لا تبرهن على متتالية قبل أن تعرف كيف تُوصف.",
-   "reveal_at": "auto",
-   "duration": 29.2,
-   "kicker_en": "Purpose"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_sequences--index-p03",
-   "kicker": "الوصف",
-   "title": "كيف تُوصف",
-   "title_en": "How a sequence is described",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "بصيغة مغلقة",
-    "أو بتعريف تكراري",
-    "والتعريف التكراري يُستخرج من الوصف"
-   ],
-   "narration": "المتتالية تُوصف بصيغة مغلقة تعطي الحدّ مباشرة، أو بتعريف تكراري يعطي الحدّ من سابقيه. والقسم الأول يعرض الترميز والفرق بين الاثنين، وكيف تستخرج تعريفًا تكراريًّا من وصف لفظي. فالمهارة هنا ترجمة، وما بعدها تحليل.",
-   "reveal_at": "auto",
-   "duration": 26.2,
-   "kicker_en": "Describing it"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_sequences--index-p04",
-   "kicker": "النمو",
-   "title": "معدل النمو",
-   "title_en": "Rate of growth",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "حسابية أو هندسية",
-    "ثم متعدّدة الحدود",
-    "ثم أسية"
-   ],
-   "narration": "ثم يأتي معدل النمو: المتتاليات الحسابية والهندسية، ثم متعدّدة الحدود، ثم الأسية. والترتيب بحسب سرعة النمو، وهو ما يهمّ في تحليل الخوارزميات. فالمتتالية نفسها قد تبدو صغيرة في حدودها الأولى ثم تنفجر. فمعرفة نوع النمو أهمّ من حساب حدّ بعينه.",
-   "reveal_at": "auto",
-   "duration": 30.8,
-   "kicker_en": "Growth"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_sequences--index-p05",
-   "kicker": "البرهان",
-   "title": "ثم البرهان",
-   "title_en": "Then proof",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "الاستدلال الرياضي",
-    "والاستدلال القوي",
-    "وكلاهما يُبرَّر"
-   ],
-   "narration": "ينتهي الفصل بالاستدلال الرياضي والاستدلال القوي، وهما قالبا برهان للعبارات التي تقول إن شيئًا يصحّ لكل عدد طبيعي. والفرق بينهما في قوة الفرض. والفصل يشرح لماذا يصحّ كل منهما، لا كيف يُستعمل فقط. فالقوالب هنا تُبرَّر لا تُحفظ.",
-   "reveal_at": "auto",
-   "duration": 29.2,
-   "kicker_en": "Proof"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_sequences--index-p06",
-   "kicker": "الربط",
-   "title": "ما علاقته بما قبله",
-   "title_en": "How it connects",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "العدّ يعطي صيغًا",
-    "والمتتاليات تدرسها",
-    "والاستدلال يثبتها"
-   ],
-   "narration": "ما تعلّمته في فصل العدّ يظهر هنا: كثير من المتتاليات عددُ أشياء بعدد معيّن، وصيغها المغلقة توافيق أو قوى. فالعدّ يعطي الصيغة، والمتتاليات تدرس سلوكها، والاستدلال يثبت صحّتها لكل الحدود. فالفصول الثلاثة مترابطة ترابطًا حقيقيًّا.",
-   "reveal_at": "auto",
-   "duration": 26.9,
-   "kicker_en": "The link"
-  },
-  {
-   "template": "takeaway",
-   "id": "discrete-math-ch_sequences--index-p07",
-   "eyebrow": "خلاصة القسم",
-   "eyebrow_en": "What stays with you",
-   "title": "وصف ثم نمو ثم برهان",
-   "title_en": "Describe, grow, prove",
-   "item_px": 38,
-   "item_pad": 20,
-   "items": [
-    "صيغة أو تعريف تكراري",
-    "ثم معدل النمو",
-    "ثم الاستدلال"
-   ],
-   "narration": "الخلاصة: الفصل ينتقل من وصف المتتالية إلى معدل نموها إلى البرهان عليها بالاستدلال والاستدلال القوي. وكثير من صيغه جاءت من فصل العدّ. فابدأ بالوصف، فبالنمو، ثم بالبرهان.",
-   "reveal_at": "auto",
-   "duration": 20.8
-  },
-  {
-   "template": "closing",
-   "id": "discrete-math-ch_sequences--index-p08",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "وصف المتتاليات",
-   "title_en": "Describing Sequences",
-   "title_px": 92,
-   "byline": "القسم التالي · وصف المتتاليات",
-   "url": "/book/discrete-math/ch_sequences/secseqintro/",
-   "note": "الرياضيات المتقطعة: مقدمة مفتوحة — Oscar Levin (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "narration": "في القسم التالي وصف المتتاليات.",
-   "reveal_at": "auto",
-   "duration": 18
-  }
- ]
+  ]
 }

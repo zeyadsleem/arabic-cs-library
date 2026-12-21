@@ -1,106 +1,106 @@
 {
- "id": "ocaml-manual/ch15",
- "book": "ocaml-manual",
- "title": "15 The runtime system (ocamlrun) (نظام التشغيل (ocamlrun))",
- "head_left": "The OCaml Manual (دليل اللغة)",
- "head_right": "Chapter 15 · The runtime system (ocamlrun) (الفصل الخامس عشر: نظام التشغيل (ocamlrun))",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/ocaml-manual/ch15--index.md",
-  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "ocaml-manual-ch15-index-p01",
-   "kicker": "نظرة عامة",
-   "kicker_en": "Overview",
-   "title": "ما يشغّل الشيفرة البايتية",
-   "title_en": "What runs bytecode",
-   "items": [
-    "مفسّر للشيفرة البايتية",
-    "محمول بين الأنظمة",
-    "وبلا ترجمة إلى شيفرة الآلة"
-   ],
-   "narration": "نظام التشغيل هو ما يشغّل الشيفرة البايتية: مفسّر محمول يعمل حيث يُثبَّت، بلا ترجمة إلى شيفرة الآلة. وهذا هو سبب قابلية الشيفرة البايتية للنقل، وسبب أنها أبطأ من الشيفرة الأصلية.",
-   "duration": 21.096,
-   "reveal_at": "auto"
+  "id": "ocaml-manual/ch15",
+  "book": "ocaml-manual",
+  "title": "15 The runtime system (ocamlrun) (نظام التشغيل (ocamlrun))",
+  "head_left": "The OCaml Manual (دليل اللغة)",
+  "head_right": "Chapter 15 · The runtime system (ocamlrun) (الفصل الخامس عشر: نظام التشغيل (ocamlrun))",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
   },
-  {
-   "template": "section",
-   "id": "ocaml-manual-ch15-index-p02",
-   "kicker": "الخيارات",
-   "kicker_en": "Options",
-   "title": "ما يُضبط قبل التشغيل",
-   "title_en": "Before it runs",
-   "items": [
-    "حجم الكومة",
-    "تحميل مكتبات مشتركة",
-    "ومسارات البحث"
-   ],
-   "narration": "خيارات نظام التشغيل تُضبط قبل التشغيل: حجم الكومة، والمكتبات المشتركة التي تُحمَّل، ومسارات البحث عنها. وضبط الكومة خصوصًا يغيّر سلوك برنامج ثقيل أكثر مما يتوقّع كثيرون.",
-   "duration": 19.032,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "ocaml-manual-ch15-index-p03",
-   "kicker": "التحميل الدينامي",
-   "kicker_en": "Dynamic loading",
-   "title": "مكتبة تُحمَّل عند الحاجة",
-   "title_en": "Loaded when needed",
-   "items": [
-    "المكتبة لا تُربط في الملف",
-    "تُحمَّل في وقت التشغيل",
-    "وفشلها يظهر متأخّرًا"
-   ],
-   "narration": "التحميل الدينامي للمكتبات المشتركة يعني أنّ المكتبة لا تُربط في الملف التنفيذي بل تُحمَّل في وقت التشغيل. والمكسب ملف أصغر، والثمن أنّ فشل التحميل يظهر عند التشغيل لا عند البناء.",
-   "duration": 18.591,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/ocaml-manual/ch15--index.md",
+    "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "ocaml-manual-ch15-index-p04",
-   "kicker": "الأخطاء الشائعة",
-   "kicker_en": "Common errors",
-   "title": "ما يظهر متأخّرًا",
-   "title_en": "What shows late",
-   "items": [
-    "مكتبة غير موجودة على الجهاز",
-    "مسار بحث خاطئ",
-    "وإصدار غير متوافق"
-   ],
-   "narration": "أخطاء نظام التشغيل تظهر متأخّرة: مكتبة غير موجودة على الجهاز الذي يشغّل، أو مسار بحث خاطئ، أو إصدار غير متوافق. ولهذا يُختبر التشغيل على الجهاز الحقيقي، لا على جهاز البناء وحده.",
-   "duration": 20.878,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "ocaml-manual-ch15-index-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "الترجمة إلى الشيفرة الأصلية (ocamlopt)",
-   "title_en": "16 Native-code compilation (ocamlopt)",
-   "byline": "الفصل التالي · الترجمة إلى الشيفرة الأصلية (ocamlopt)",
-   "url": "/book/ocaml-manual/ch16/index/",
-   "note": "دليل لغة OCaml — Xavier Leroy, Damien Doligez, Alain Frisch, Jacques Garrigue, Didier Rémy, KC Sivaramakrishnan and Jérôme Vouillon, INRIA (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-SA 4.0",
-   "narration": "في الفصل القادم ننتقل إلى الترجمة إلى الشيفرة الأصلية: كيف تُترجم إلى شيفرة آلة، وما الفرق عن الشيفرة البايتية.",
-   "reveal_at": "auto",
-   "duration": 14.668,
-   "title_px": 68
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch15-index-p01",
+      "kicker": "نظرة عامة",
+      "kicker_en": "Overview",
+      "title": "ما يشغّل الشيفرة البايتية",
+      "title_en": "What runs bytecode",
+      "items": [
+        "مفسّر للشيفرة البايتية",
+        "محمول بين الأنظمة",
+        "وبلا ترجمة إلى شيفرة الآلة"
+      ],
+      "narration": "نظام التشغيل هو ما يشغّل الشيفرة البايتية: مفسّر محمول يعمل حيث يُثبَّت، بلا ترجمة إلى شيفرة الآلة. وهذا هو سبب قابلية الشيفرة البايتية للنقل، وسبب أنها أبطأ من الشيفرة الأصلية.",
+      "duration": 21.096,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch15-index-p02",
+      "kicker": "الخيارات",
+      "kicker_en": "Options",
+      "title": "ما يُضبط قبل التشغيل",
+      "title_en": "Before it runs",
+      "items": [
+        "حجم الكومة",
+        "تحميل مكتبات مشتركة",
+        "ومسارات البحث"
+      ],
+      "narration": "خيارات نظام التشغيل تُضبط قبل التشغيل: حجم الكومة، والمكتبات المشتركة التي تُحمَّل، ومسارات البحث عنها. وضبط الكومة خصوصًا يغيّر سلوك برنامج ثقيل أكثر مما يتوقّع كثيرون.",
+      "duration": 19.032,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch15-index-p03",
+      "kicker": "التحميل الدينامي",
+      "kicker_en": "Dynamic loading",
+      "title": "مكتبة تُحمَّل عند الحاجة",
+      "title_en": "Loaded when needed",
+      "items": [
+        "المكتبة لا تُربط في الملف",
+        "تُحمَّل في وقت التشغيل",
+        "وفشلها يظهر متأخّرًا"
+      ],
+      "narration": "التحميل الدينامي للمكتبات المشتركة يعني أنّ المكتبة لا تُربط في الملف التنفيذي بل تُحمَّل في وقت التشغيل. والمكسب ملف أصغر، والثمن أنّ فشل التحميل يظهر عند التشغيل لا عند البناء.",
+      "duration": 18.591,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch15-index-p04",
+      "kicker": "الأخطاء الشائعة",
+      "kicker_en": "Common errors",
+      "title": "ما يظهر متأخّرًا",
+      "title_en": "What shows late",
+      "items": [
+        "مكتبة غير موجودة على الجهاز",
+        "مسار بحث خاطئ",
+        "وإصدار غير متوافق"
+      ],
+      "narration": "أخطاء نظام التشغيل تظهر متأخّرة: مكتبة غير موجودة على الجهاز الذي يشغّل، أو مسار بحث خاطئ، أو إصدار غير متوافق. ولهذا يُختبر التشغيل على الجهاز الحقيقي، لا على جهاز البناء وحده.",
+      "duration": 20.878,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "ocaml-manual-ch15-index-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الترجمة إلى الشيفرة الأصلية (ocamlopt)",
+      "title_en": "16 Native-code compilation (ocamlopt)",
+      "byline": "الفصل التالي · الترجمة إلى الشيفرة الأصلية (ocamlopt)",
+      "url": "/book/ocaml-manual/ch16/index/",
+      "note": "دليل لغة OCaml — Xavier Leroy, Damien Doligez, Alain Frisch, Jacques Garrigue, Didier Rémy, KC Sivaramakrishnan and Jérôme Vouillon, INRIA · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 4.0)",
+      "narration": "في الفصل القادم ننتقل إلى الترجمة إلى الشيفرة الأصلية: كيف تُترجم إلى شيفرة آلة، وما الفرق عن الشيفرة البايتية.",
+      "reveal_at": "auto",
+      "duration": 14.668,
+      "title_px": 68
+    }
+  ]
 }

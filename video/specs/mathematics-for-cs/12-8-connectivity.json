@@ -1,118 +1,118 @@
 {
- "id": "mathematics-for-cs/12-8-connectivity",
- "book": "mathematics-for-cs",
- "title": "Connectivity (الاتصال)",
- "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
- "head_right": "Chapter 12 · Simple Graphs (الفصل الثاني عشر: الرسوم البيانية البسيطة)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 6.75
- },
- "scenes": [
-  {
-   "template": "section",
-   "id": "mcs-12-8-connectivity-p01",
-   "kicker": "من يصل إلى من",
-   "kicker_en": "Who reaches whom",
-   "title": "رأسان متصلان بمسار",
-   "title_en": "Two vertices joined by a path",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "رأسان متصلان إن وُجد مسار بينهما",
-    "وكل رأس متصل بنفسه",
-    "والرسم متصل إن كان كل زوج كذلك"
-   ],
-   "reveal_at": "auto",
-   "duration": 23.41,
-   "narration": "رأسان متصلان إذا وُجد مسار يبدأ عند أحدهما وينتهي عند الآخر، وكل رأس متصل بنفسه بمسار طوله صفر. والرسم متصل إذا كان كل زوج من رؤوسه متصلين. وهذا هو أول تقسيم للرسوم: متصل ومتقطّع."
+  "id": "mathematics-for-cs/12-8-connectivity",
+  "book": "mathematics-for-cs",
+  "title": "Connectivity (الاتصال)",
+  "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+  "head_right": "Chapter 12 · Simple Graphs (الفصل الثاني عشر: الرسوم البيانية البسيطة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "mcs-12-8-connectivity-p02",
-   "kicker": "المركّبات",
-   "kicker_en": "Components",
-   "title": "قطع لا تواصل بينها",
-   "title_en": "Pieces with no links between them",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "المكوّنة المتصلة رأس وكل ما يتصل به",
-    "والرسم متصل إن كانت له مكوّنة واحدة",
-    "والفارغ n مكوّنة"
-   ],
-   "reveal_at": "auto",
-   "duration": 28.057,
-   "narration": "ليست كل الرسوم متصلة: خريطة طرق لأمريكا الشمالية تصير غير متصلة إذا أضفت مدن أستراليا. وتسمّى كل قطعة متصلة بذاتها ولا مسار بينها وبين غيرها مكوّنة متصلة. والرسم متصل إذا كانت له مكوّنة واحدة بالضبط، والفارغ ذو n رأس n مكوّنة."
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 6.75
   },
-  {
-   "template": "section",
-   "id": "mcs-12-8-connectivity-p03",
-   "kicker": "دورات فردية ولونان",
-   "kicker_en": "Odd cycles and two colours",
-   "title": "ثلاث خواص متكافئة",
-   "title_en": "Three equivalent properties",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "دورة فردية تعني عدم التلوين بلونين",
-    "وعدم التلوين يعني مشيًا مغلقًا فرديًّا",
-    "والثلاث متكافئة"
-   ],
-   "reveal_at": "auto",
-   "duration": 31.362,
-   "narration": "ثلاث خواص متكافئة: أن يحوي الرسم دورة طولها فردي، وأن يكون غير قابل للتلوين بلونين، وأن يحوي مشيًا مغلقًا طوله فردي. والدليل يمرّ من واحدة إلى الأخرى: تلوين بالمسافة من رأس ثابت يكشف حافة بين لونين متطابقين، فينتج مشي مغلق فردي، وأقصر مشي كهذا لا بدّ أن يكون دورة."
+  "scenes": [
+    {
+      "template": "section",
+      "id": "mcs-12-8-connectivity-p01",
+      "kicker": "من يصل إلى من",
+      "kicker_en": "Who reaches whom",
+      "title": "رأسان متصلان بمسار",
+      "title_en": "Two vertices joined by a path",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "رأسان متصلان إن وُجد مسار بينهما",
+        "وكل رأس متصل بنفسه",
+        "والرسم متصل إن كان كل زوج كذلك"
+      ],
+      "reveal_at": "auto",
+      "duration": 23.41,
+      "narration": "رأسان متصلان إذا وُجد مسار يبدأ عند أحدهما وينتهي عند الآخر، وكل رأس متصل بنفسه بمسار طوله صفر. والرسم متصل إذا كان كل زوج من رؤوسه متصلين. وهذا هو أول تقسيم للرسوم: متصل ومتقطّع."
+    },
+    {
+      "template": "section",
+      "id": "mcs-12-8-connectivity-p02",
+      "kicker": "المركّبات",
+      "kicker_en": "Components",
+      "title": "قطع لا تواصل بينها",
+      "title_en": "Pieces with no links between them",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "المكوّنة المتصلة رأس وكل ما يتصل به",
+        "والرسم متصل إن كانت له مكوّنة واحدة",
+        "والفارغ n مكوّنة"
+      ],
+      "reveal_at": "auto",
+      "duration": 28.057,
+      "narration": "ليست كل الرسوم متصلة: خريطة طرق لأمريكا الشمالية تصير غير متصلة إذا أضفت مدن أستراليا. وتسمّى كل قطعة متصلة بذاتها ولا مسار بينها وبين غيرها مكوّنة متصلة. والرسم متصل إذا كانت له مكوّنة واحدة بالضبط، والفارغ ذو n رأس n مكوّنة."
+    },
+    {
+      "template": "section",
+      "id": "mcs-12-8-connectivity-p03",
+      "kicker": "دورات فردية ولونان",
+      "kicker_en": "Odd cycles and two colours",
+      "title": "ثلاث خواص متكافئة",
+      "title_en": "Three equivalent properties",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "دورة فردية تعني عدم التلوين بلونين",
+        "وعدم التلوين يعني مشيًا مغلقًا فرديًّا",
+        "والثلاث متكافئة"
+      ],
+      "reveal_at": "auto",
+      "duration": 31.362,
+      "narration": "ثلاث خواص متكافئة: أن يحوي الرسم دورة طولها فردي، وأن يكون غير قابل للتلوين بلونين، وأن يحوي مشيًا مغلقًا طوله فردي. والدليل يمرّ من واحدة إلى الأخرى: تلوين بالمسافة من رأس ثابت يكشف حافة بين لونين متطابقين، فينتج مشي مغلق فردي، وأقصر مشي كهذا لا بدّ أن يكون دورة."
+    },
+    {
+      "template": "takeaway",
+      "id": "mcs-12-8-connectivity-p04",
+      "eyebrow": "خلاصة القسم",
+      "eyebrow_en": "What stays with you",
+      "title": "متصلا أو لا",
+      "title_en": "Connected or not",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "الاتصال وجود مسار بين كل زوج",
+        "والمكوّنات قطع لا تواصل بينها",
+        "والدورة الفردية تمنع لونين"
+      ],
+      "reveal_at": "auto",
+      "duration": 24.129,
+      "narration": "الخلاصة: الرسم متصل إذا وُجد مسار بين كل رأسين، وإلا انقسم مكوّنات متصلة، وعددها يقيس تقطّعه. والدورة الفردية وعدم التلوين بلونين ووجود مشي مغلق فردي ثلاث خواص متكافئة، وهي مفتاح الحالة السهلة من التلوين."
+    },
+    {
+      "template": "closing",
+      "id": "mcs-12-8-connectivity-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المسارات والجولات الخاصة",
+      "title_en": "Special Walks and Tours",
+      "title_px": 78,
+      "byline": "القسم ١٢٫٩ · المسارات والجولات الخاصة",
+      "url": "/book/mathematics-for-cs/ch12-simple-graphs/sec-special-walks-and-tours/",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 3.0)",
+      "narration": "في الصفحة التالية المسارات والجولات الخاصة.",
+      "reveal_at": "auto",
+      "duration": 7.47
+    }
+  ],
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch12-simple-graphs--sec-connectivity.md",
+    "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
   },
-  {
-   "template": "takeaway",
-   "id": "mcs-12-8-connectivity-p04",
-   "eyebrow": "خلاصة القسم",
-   "eyebrow_en": "What stays with you",
-   "title": "متصلا أو لا",
-   "title_en": "Connected or not",
-   "title_px": 92,
-   "item_px": 38,
-   "item_pad": 20,
-   "items": [
-    "الاتصال وجود مسار بين كل زوج",
-    "والمكوّنات قطع لا تواصل بينها",
-    "والدورة الفردية تمنع لونين"
-   ],
-   "reveal_at": "auto",
-   "duration": 24.129,
-   "narration": "الخلاصة: الرسم متصل إذا وُجد مسار بين كل رأسين، وإلا انقسم مكوّنات متصلة، وعددها يقيس تقطّعه. والدورة الفردية وعدم التلوين بلونين ووجود مشي مغلق فردي ثلاث خواص متكافئة، وهي مفتاح الحالة السهلة من التلوين."
-  },
-  {
-   "template": "closing",
-   "id": "mcs-12-8-connectivity-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "المسارات والجولات الخاصة",
-   "title_en": "Special Walks and Tours",
-   "title_px": 78,
-   "byline": "القسم ١٢٫٩ · المسارات والجولات الخاصة",
-   "url": "/book/mathematics-for-cs/ch12-simple-graphs/sec-special-walks-and-tours/",
-   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
-   "narration": "في الصفحة التالية المسارات والجولات الخاصة.",
-   "reveal_at": "auto",
-   "duration": 7.47
-  }
- ],
- "provenance": {
-  "page": "content/mathematics-for-cs/ch12-simple-graphs--sec-connectivity.md",
-  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

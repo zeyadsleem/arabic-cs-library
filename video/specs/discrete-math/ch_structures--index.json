@@ -1,183 +1,183 @@
 {
- "id": "discrete-math/ch_structures--index",
- "book": "discrete-math",
- "title": "Discrete Structures Revisited (البنى المتقطعة)",
- "head_left": "Discrete Mathematics (الرياضيات المتقطعة)",
- "head_right": "Chapter 5 · Discrete Structures Revisited (الفصل الخامس · البنى المتقطعة)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 3.405
- },
- "provenance": {
-  "page": "content/discrete-math/ch_structures--index.md",
-  "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "title",
-   "id": "discrete-math-ch_structures--index-p01",
-   "eyebrow": "Discrete Mathematics: An Open Introduction",
-   "eyebrow_en": "",
-   "title": "البنى المتقطعة",
-   "title_en": "Discrete Structures Revisited",
-   "title_px": 104,
-   "byline": "الفصل الخامس · البنى المتقطعة · أوسكار ليفن",
-   "lede": "عودة إلى المجموعات والدوال لفحصهما بتفصيل أكبر: ترميز، وخصائص، وأحجام.",
-   "stats": [
+  "id": "discrete-math/ch_structures--index",
+  "book": "discrete-math",
+  "title": "Discrete Structures Revisited (البنى المتقطعة)",
+  "head_left": "Discrete Mathematics (الرياضيات المتقطعة)",
+  "head_right": "Chapter 5 · Discrete Structures Revisited (الفصل الخامس · البنى المتقطعة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.405
+  },
+  "provenance": {
+    "page": "content/discrete-math/ch_structures--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
     {
-     "value": "2",
-     "label": "أقسام"
+      "template": "title",
+      "id": "discrete-math-ch_structures--index-p01",
+      "eyebrow": "Discrete Mathematics: An Open Introduction",
+      "eyebrow_en": "",
+      "title": "البنى المتقطعة",
+      "title_en": "Discrete Structures Revisited",
+      "title_px": 104,
+      "byline": "الفصل الخامس · البنى المتقطعة · أوسكار ليفن",
+      "lede": "عودة إلى المجموعات والدوال لفحصهما بتفصيل أكبر: ترميز، وخصائص، وأحجام.",
+      "stats": [
+        {
+          "value": "2",
+          "label": "أقسام"
+        },
+        {
+          "value": "5",
+          "label": "فصل"
+        },
+        {
+          "value": "44",
+          "label": "صفحة"
+        }
+      ],
+      "reveal_at": "auto",
+      "duration": 24.6,
+      "narration": "نبدأ الفصل الخامس: البنى المتقطعة، عودة إلى المجموعات والدوال بتفصيل أكبر. فما كان تعريفًا عابرًا في الفصل صفر صار هنا ترميزًا وخصائص وأحجامًا، لأن كل فصل لاحق يفترض إتقانهما. وبعده تأتي الملاحق."
     },
     {
-     "value": "5",
-     "label": "فصل"
+      "template": "section",
+      "id": "discrete-math-ch_structures--index-p02",
+      "kicker": "الغرض",
+      "title": "عودة لا تكرار",
+      "title_en": "A return, not a repeat",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "عدنا إلى المجموعات والدوال",
+        "لكن بتفصيل أكبر",
+        "وبترميز أدقّ"
+      ],
+      "narration": "نعود في هذا الفصل إلى المجموعات والدوال لنفحصهما بمزيد من التفصيل. فما رأيته في الفصل صفر كان تعريفًا عابرًا، وما هنا ترميز وخصائص وأحجام. فالمراجعة هنا ليست تكرارًا بل تعميق. ومن ظنّ أنه يعرف الموضوع سلفًا فاته أن الترميز الدقيق هو ما يجعل البراهين اللاحقة ممكنة.",
+      "reveal_at": "auto",
+      "duration": 32.0,
+      "kicker_en": "Purpose"
     },
     {
-     "value": "44",
-     "label": "صفحة"
+      "template": "section",
+      "id": "discrete-math-ch_structures--index-p03",
+      "kicker": "لماذا",
+      "title": "لماذا نعود",
+      "title_en": "Why come back",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "لأن كل فصل بعده يفترضهما",
+        "والترميز القياسي ضروري",
+        "والأخطاء هنا تتكرّر"
+      ],
+      "narration": "كل فصل بعد هذا يفترض أنك تتقن لغة المجموعات والدوال. فمعظم الترميز المستعمل ترميز قياسي، وإن كان بعضه يختلف قليلًا عمّا رأيته من قبل. فالهدف أن تكون متقنًا للغة، لأن خطأً صغيرًا في الترميز يفسد برهانًا كاملًا في فصل لاحق.",
+      "reveal_at": "auto",
+      "duration": 30.8,
+      "kicker_en": "Why"
+    },
+    {
+      "template": "section",
+      "id": "discrete-math-ch_structures--index-p04",
+      "kicker": "المجموعات",
+      "title": "المجموعات",
+      "title_en": "Sets",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "تجميعة غير مرتّبة",
+        "لا تكرار فيها",
+        "والعضوية أساس كل شيء"
+      ],
+      "narration": "المجموعة تجميعة غير مرتّبة من الأشياء، ولا تكرار فيها، وعضويتها أساس كل تعريف لاحق. فمثال الكتاب: مجموعة كل الممثلين الذين لعبوا دور البطولة. والخصائص التي ستُفحص هنا هي الاتحاد والتقاطع والفرق والمجموعة الجزئية. فكلها أدوات تُستعمل في البرهان لا في الوصف فقط.",
+      "reveal_at": "auto",
+      "duration": 32.0,
+      "kicker_en": "Sets"
+    },
+    {
+      "template": "section",
+      "id": "discrete-math-ch_structures--index-p05",
+      "kicker": "الدوال",
+      "title": "الدوال",
+      "title_en": "Functions",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "قاعدة تُسند لكل مدخل مخرجًا واحدًا",
+        "والمجال والمجال المقابل",
+        "والصورة"
+      ],
+      "narration": "الدالة قاعدة تُسند إلى كل مدخل مخرجًا واحدًا بالضبط، ويسمّى المخرج صورة المدخل. ومجموعة المدخلات هي المجال، ومجموعة المخرجات المسموح بها هي المجال المقابل. فالقسم يعرض هذه التفاصيل بتفصيل أكبر مما مرّ. والتمييز بين المجال والمجال المقابل من أكثر مواضع الالتباس.",
+      "reveal_at": "auto",
+      "duration": 31.5,
+      "kicker_en": "Functions"
+    },
+    {
+      "template": "section",
+      "id": "discrete-math-ch_structures--index-p06",
+      "kicker": "الاستعمال",
+      "title": "ما بعده",
+      "title_en": "What comes after",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الملاحق",
+        "ثم نهاية الكتاب",
+        "فالفصل يجمع ما سبق"
+      ],
+      "narration": "بعد هذا الفصل تأتي الملاحق: الدوال المولّدة ونظرية الأعداد. فالفصل الخامس هو آخر فصل في المتن، ووظيفته أن يجمع ما تفرّق من لغة البنى. فمن أتمّه دخل الملاحق بلغة كاملة. ولهذا هو قصير الأقسام طويل التفاصيل.",
+      "reveal_at": "auto",
+      "duration": 27.7,
+      "kicker_en": "Using it"
+    },
+    {
+      "template": "takeaway",
+      "id": "discrete-math-ch_structures--index-p07",
+      "eyebrow": "خلاصة القسم",
+      "eyebrow_en": "What stays with you",
+      "title": "لغة تُتقن",
+      "title_en": "A language to master",
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "مجموعات ودوال",
+        "بترميز دقيق",
+        "لأن كل ما بعده يفترضه"
+      ],
+      "narration": "الخلاصة: الفصل الخامس يعود إلى المجموعات والدوال بتفصيل أكبر وترميز دقيق، لأنهما لغة كل ما بعده. وفيه خصائص المجموعات وتفاصيل الدوال: المجال والمجال المقابل والصورة. فإتقان اللغة هنا شرط لما يأتي.",
+      "reveal_at": "auto",
+      "duration": 23.8
+    },
+    {
+      "template": "closing",
+      "id": "discrete-math-ch_structures--index-p08",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المجموعات",
+      "title_en": "Sets",
+      "title_px": 92,
+      "byline": "القسم التالي · المجموعات",
+      "url": "/book/discrete-math/ch_structures/secstructures-sets/",
+      "note": "الرياضيات المتقطعة: مقدمة مفتوحة — Oscar Levin · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
+      "narration": "في القسم التالي المجموعات.",
+      "reveal_at": "auto",
+      "duration": 18
     }
-   ],
-   "reveal_at": "auto",
-   "duration": 24.6,
-   "narration": "نبدأ الفصل الخامس: البنى المتقطعة، عودة إلى المجموعات والدوال بتفصيل أكبر. فما كان تعريفًا عابرًا في الفصل صفر صار هنا ترميزًا وخصائص وأحجامًا، لأن كل فصل لاحق يفترض إتقانهما. وبعده تأتي الملاحق."
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_structures--index-p02",
-   "kicker": "الغرض",
-   "title": "عودة لا تكرار",
-   "title_en": "A return, not a repeat",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "عدنا إلى المجموعات والدوال",
-    "لكن بتفصيل أكبر",
-    "وبترميز أدقّ"
-   ],
-   "narration": "نعود في هذا الفصل إلى المجموعات والدوال لنفحصهما بمزيد من التفصيل. فما رأيته في الفصل صفر كان تعريفًا عابرًا، وما هنا ترميز وخصائص وأحجام. فالمراجعة هنا ليست تكرارًا بل تعميق. ومن ظنّ أنه يعرف الموضوع سلفًا فاته أن الترميز الدقيق هو ما يجعل البراهين اللاحقة ممكنة.",
-   "reveal_at": "auto",
-   "duration": 32.0,
-   "kicker_en": "Purpose"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_structures--index-p03",
-   "kicker": "لماذا",
-   "title": "لماذا نعود",
-   "title_en": "Why come back",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "لأن كل فصل بعده يفترضهما",
-    "والترميز القياسي ضروري",
-    "والأخطاء هنا تتكرّر"
-   ],
-   "narration": "كل فصل بعد هذا يفترض أنك تتقن لغة المجموعات والدوال. فمعظم الترميز المستعمل ترميز قياسي، وإن كان بعضه يختلف قليلًا عمّا رأيته من قبل. فالهدف أن تكون متقنًا للغة، لأن خطأً صغيرًا في الترميز يفسد برهانًا كاملًا في فصل لاحق.",
-   "reveal_at": "auto",
-   "duration": 30.8,
-   "kicker_en": "Why"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_structures--index-p04",
-   "kicker": "المجموعات",
-   "title": "المجموعات",
-   "title_en": "Sets",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "تجميعة غير مرتّبة",
-    "لا تكرار فيها",
-    "والعضوية أساس كل شيء"
-   ],
-   "narration": "المجموعة تجميعة غير مرتّبة من الأشياء، ولا تكرار فيها، وعضويتها أساس كل تعريف لاحق. فمثال الكتاب: مجموعة كل الممثلين الذين لعبوا دور البطولة. والخصائص التي ستُفحص هنا هي الاتحاد والتقاطع والفرق والمجموعة الجزئية. فكلها أدوات تُستعمل في البرهان لا في الوصف فقط.",
-   "reveal_at": "auto",
-   "duration": 32.0,
-   "kicker_en": "Sets"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_structures--index-p05",
-   "kicker": "الدوال",
-   "title": "الدوال",
-   "title_en": "Functions",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "قاعدة تُسند لكل مدخل مخرجًا واحدًا",
-    "والمجال والمجال المقابل",
-    "والصورة"
-   ],
-   "narration": "الدالة قاعدة تُسند إلى كل مدخل مخرجًا واحدًا بالضبط، ويسمّى المخرج صورة المدخل. ومجموعة المدخلات هي المجال، ومجموعة المخرجات المسموح بها هي المجال المقابل. فالقسم يعرض هذه التفاصيل بتفصيل أكبر مما مرّ. والتمييز بين المجال والمجال المقابل من أكثر مواضع الالتباس.",
-   "reveal_at": "auto",
-   "duration": 31.5,
-   "kicker_en": "Functions"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_structures--index-p06",
-   "kicker": "الاستعمال",
-   "title": "ما بعده",
-   "title_en": "What comes after",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "الملاحق",
-    "ثم نهاية الكتاب",
-    "فالفصل يجمع ما سبق"
-   ],
-   "narration": "بعد هذا الفصل تأتي الملاحق: الدوال المولّدة ونظرية الأعداد. فالفصل الخامس هو آخر فصل في المتن، ووظيفته أن يجمع ما تفرّق من لغة البنى. فمن أتمّه دخل الملاحق بلغة كاملة. ولهذا هو قصير الأقسام طويل التفاصيل.",
-   "reveal_at": "auto",
-   "duration": 27.7,
-   "kicker_en": "Using it"
-  },
-  {
-   "template": "takeaway",
-   "id": "discrete-math-ch_structures--index-p07",
-   "eyebrow": "خلاصة القسم",
-   "eyebrow_en": "What stays with you",
-   "title": "لغة تُتقن",
-   "title_en": "A language to master",
-   "item_px": 38,
-   "item_pad": 20,
-   "items": [
-    "مجموعات ودوال",
-    "بترميز دقيق",
-    "لأن كل ما بعده يفترضه"
-   ],
-   "narration": "الخلاصة: الفصل الخامس يعود إلى المجموعات والدوال بتفصيل أكبر وترميز دقيق، لأنهما لغة كل ما بعده. وفيه خصائص المجموعات وتفاصيل الدوال: المجال والمجال المقابل والصورة. فإتقان اللغة هنا شرط لما يأتي.",
-   "reveal_at": "auto",
-   "duration": 23.8
-  },
-  {
-   "template": "closing",
-   "id": "discrete-math-ch_structures--index-p08",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "المجموعات",
-   "title_en": "Sets",
-   "title_px": 92,
-   "byline": "القسم التالي · المجموعات",
-   "url": "/book/discrete-math/ch_structures/secstructures-sets/",
-   "note": "الرياضيات المتقطعة: مقدمة مفتوحة — Oscar Levin (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "narration": "في القسم التالي المجموعات.",
-   "reveal_at": "auto",
-   "duration": 18
-  }
- ]
+  ]
 }

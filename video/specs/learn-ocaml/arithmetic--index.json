@@ -1,137 +1,137 @@
 {
- "id": "learn-ocaml/arithmetic",
- "book": "learn-ocaml",
- "title": "Arithmetic (الحسابيات)",
- "head_left": "Learn Programming with OCaml (تعلّم البرمجة بلغة OCaml)",
- "head_right": "Learn Programming with OCaml · 10 (الفصل العاشر)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/learn-ocaml/arithmetic--index.md",
-  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "learn-ocaml-arithmetic-index-p01",
-   "kicker": "الخوارزمية الإقليدية",
-   "kicker_en": "Euclid",
-   "title": "القاسم المشترك بالباقي",
-   "title_en": "By remainder",
-   "items": [
-    "قسمة ثم باقٍ",
-    "والأصغر يصير الأكبر",
-    "حتى يصير الباقي صفرًا"
-   ],
-   "narration": "الخوارزمية الإقليدية تجد القاسم المشترك الأكبر بالقسمة والباقي: يُقسم الأكبر على الأصغر، ثم يصير المقسوم عليه هو المقسوم، والباقي هو المقسوم عليه، حتى يصير الباقي صفرًا. وهي أقدم خوارزمية في الكتاب وأوضح مثال على العودية.",
-   "duration": 21.9,
-   "reveal_at": "auto"
+  "id": "learn-ocaml/arithmetic",
+  "book": "learn-ocaml",
+  "title": "Arithmetic (الحسابيات)",
+  "head_left": "Learn Programming with OCaml (تعلّم البرمجة بلغة OCaml)",
+  "head_right": "Learn Programming with OCaml · 10 (الفصل العاشر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
   },
-  {
-   "template": "section",
-   "id": "learn-ocaml-arithmetic-index-p02",
-   "kicker": "الرفع إلى الأس",
-   "kicker_en": "Exponentiation",
-   "title": "بالتربيع لا بالضرب",
-   "title_en": "By squaring",
-   "items": [
-    "الأس يُنصَّف",
-    "والأساس يُربَّع",
-    "فالخطوات لوغاريتمية"
-   ],
-   "narration": "الرفع إلى الأس بالتربيع يحسب الأس بعدد خطوات لوغاريتمي: إذا كان الأس زوجيًّا يُنصَّف ويُربَّع الأساس، وإلّا يُضرب الأساس مرّة. والفرق عن الضرب المتكرّر يظهر في الأسس الكبيرة بأرقام هائلة.",
-   "duration": 18.8,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "learn-ocaml-arithmetic-index-p03",
-   "kicker": "الحساب النمطي",
-   "kicker_en": "Modular",
-   "title": "العمل داخل حلقة",
-   "title_en": "Inside a ring",
-   "items": [
-    "كل عملية تُختصر بباقيها",
-    "فلا تكبر الأعداد",
-    "ويبقى الحساب صحيحًا"
-   ],
-   "narration": "الحساب النمطي يعمل داخل حلقة: كل عملية تُختصر بباقيها على عدد معيّن، فلا تكبر الأعداد أبدًا ويبقى الحساب صحيحًا. وبه تُنفَّذ خوارزميات التشفير التي تحتاج أسسًا كبيرة بلا أعداد عملاقة.",
-   "duration": 18.8,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/learn-ocaml/arithmetic--index.md",
+    "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "learn-ocaml-arithmetic-index-p04",
-   "kicker": "حساب المصفوفات",
-   "kicker_en": "Matrices",
-   "title": "ضرب بتعقيد معروف",
-   "title_en": "Known cost",
-   "items": [
-    "الضرب عملية مركّبة",
-    "وتعقيده مكعّب في البسيط",
-    "والتحسين موضوع بحث"
-   ],
-   "narration": "حساب المصفوفات يعطي عملية ضرب مركّبة وتعقيدها المكعّب في التنفيذ البسيط. والتحسين في هذه العملية موضوع بحث قديم، لأنّها تظهر في كل مكان من الرسوم إلى الحساب العلمي.",
-   "duration": 17.5,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "section",
-   "id": "learn-ocaml-arithmetic-index-p05",
-   "kicker": "الترابط",
-   "kicker_en": "The link",
-   "title": "كلها تعود إلى نفس الفكرة",
-   "title_en": "One idea",
-   "items": [
-    "حساب صحيح بخطوات أقلّ",
-    "وتمثيل يمنع الفساد",
-    "واختبار يكشف الحدّ"
-   ],
-   "narration": "الخوارزميات الأربع تعود إلى فكرة واحدة: الحصول على النتيجة الصحيحة بخطوات أقلّ، مع تمثيل يمنع أن تفسد الأعداد. والاختبار يكشف الحدّ الذي يبدأ عنده الخطأ، وهو ما يهمّ في الحساب أكثر من غيره.",
-   "duration": 20.6,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "section",
-   "id": "learn-ocaml-arithmetic-index-p06",
-   "kicker": "التمارين",
-   "kicker_en": "Exercises",
-   "title": "برهان ثم قياس",
-   "title_en": "Prove, then measure",
-   "items": [
-    "تمارين على الصحّة",
-    "وتمارين على الزمن",
-    "والاثنان مطلوبان"
-   ],
-   "narration": "تمارين الفصل على الصحّة وعلى الزمن معًا: أن يُبرهن القارئ أنّ الخوارزمية تعطي النتيجة الصحيحة، وأن يقيس عدد خطواتها. والاثنان مطلوبان، لأنّ خوارزمية سريعة خاطئة لا تنفع.",
-   "duration": 16.9,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "learn-ocaml-arithmetic-index-p07",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "البرمجة الديناميكية",
-   "title_en": "Dynamic Programming and Memoization",
-   "byline": "الفصل التالي · البرمجة الديناميكية",
-   "url": "/book/learn-ocaml/dynamic-programming/index/",
-   "note": "تعلّم البرمجة بلغة OCaml — Sylvain Conchon and Jean-Christophe Filliâtre (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-SA 4.0",
-   "narration": "في الفصل القادم ننتقل إلى البرمجة الديناميكية والحفظ: كيف نتجنّب إعادة حساب ما حُسب.",
-   "reveal_at": "auto",
-   "duration": 14
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "learn-ocaml-arithmetic-index-p01",
+      "kicker": "الخوارزمية الإقليدية",
+      "kicker_en": "Euclid",
+      "title": "القاسم المشترك بالباقي",
+      "title_en": "By remainder",
+      "items": [
+        "قسمة ثم باقٍ",
+        "والأصغر يصير الأكبر",
+        "حتى يصير الباقي صفرًا"
+      ],
+      "narration": "الخوارزمية الإقليدية تجد القاسم المشترك الأكبر بالقسمة والباقي: يُقسم الأكبر على الأصغر، ثم يصير المقسوم عليه هو المقسوم، والباقي هو المقسوم عليه، حتى يصير الباقي صفرًا. وهي أقدم خوارزمية في الكتاب وأوضح مثال على العودية.",
+      "duration": 21.9,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "learn-ocaml-arithmetic-index-p02",
+      "kicker": "الرفع إلى الأس",
+      "kicker_en": "Exponentiation",
+      "title": "بالتربيع لا بالضرب",
+      "title_en": "By squaring",
+      "items": [
+        "الأس يُنصَّف",
+        "والأساس يُربَّع",
+        "فالخطوات لوغاريتمية"
+      ],
+      "narration": "الرفع إلى الأس بالتربيع يحسب الأس بعدد خطوات لوغاريتمي: إذا كان الأس زوجيًّا يُنصَّف ويُربَّع الأساس، وإلّا يُضرب الأساس مرّة. والفرق عن الضرب المتكرّر يظهر في الأسس الكبيرة بأرقام هائلة.",
+      "duration": 18.8,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "learn-ocaml-arithmetic-index-p03",
+      "kicker": "الحساب النمطي",
+      "kicker_en": "Modular",
+      "title": "العمل داخل حلقة",
+      "title_en": "Inside a ring",
+      "items": [
+        "كل عملية تُختصر بباقيها",
+        "فلا تكبر الأعداد",
+        "ويبقى الحساب صحيحًا"
+      ],
+      "narration": "الحساب النمطي يعمل داخل حلقة: كل عملية تُختصر بباقيها على عدد معيّن، فلا تكبر الأعداد أبدًا ويبقى الحساب صحيحًا. وبه تُنفَّذ خوارزميات التشفير التي تحتاج أسسًا كبيرة بلا أعداد عملاقة.",
+      "duration": 18.8,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "learn-ocaml-arithmetic-index-p04",
+      "kicker": "حساب المصفوفات",
+      "kicker_en": "Matrices",
+      "title": "ضرب بتعقيد معروف",
+      "title_en": "Known cost",
+      "items": [
+        "الضرب عملية مركّبة",
+        "وتعقيده مكعّب في البسيط",
+        "والتحسين موضوع بحث"
+      ],
+      "narration": "حساب المصفوفات يعطي عملية ضرب مركّبة وتعقيدها المكعّب في التنفيذ البسيط. والتحسين في هذه العملية موضوع بحث قديم، لأنّها تظهر في كل مكان من الرسوم إلى الحساب العلمي.",
+      "duration": 17.5,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "learn-ocaml-arithmetic-index-p05",
+      "kicker": "الترابط",
+      "kicker_en": "The link",
+      "title": "كلها تعود إلى نفس الفكرة",
+      "title_en": "One idea",
+      "items": [
+        "حساب صحيح بخطوات أقلّ",
+        "وتمثيل يمنع الفساد",
+        "واختبار يكشف الحدّ"
+      ],
+      "narration": "الخوارزميات الأربع تعود إلى فكرة واحدة: الحصول على النتيجة الصحيحة بخطوات أقلّ، مع تمثيل يمنع أن تفسد الأعداد. والاختبار يكشف الحدّ الذي يبدأ عنده الخطأ، وهو ما يهمّ في الحساب أكثر من غيره.",
+      "duration": 20.6,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "learn-ocaml-arithmetic-index-p06",
+      "kicker": "التمارين",
+      "kicker_en": "Exercises",
+      "title": "برهان ثم قياس",
+      "title_en": "Prove, then measure",
+      "items": [
+        "تمارين على الصحّة",
+        "وتمارين على الزمن",
+        "والاثنان مطلوبان"
+      ],
+      "narration": "تمارين الفصل على الصحّة وعلى الزمن معًا: أن يُبرهن القارئ أنّ الخوارزمية تعطي النتيجة الصحيحة، وأن يقيس عدد خطواتها. والاثنان مطلوبان، لأنّ خوارزمية سريعة خاطئة لا تنفع.",
+      "duration": 16.9,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "learn-ocaml-arithmetic-index-p07",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "البرمجة الديناميكية",
+      "title_en": "Dynamic Programming and Memoization",
+      "byline": "الفصل التالي · البرمجة الديناميكية",
+      "url": "/book/learn-ocaml/dynamic-programming/index/",
+      "note": "تعلّم البرمجة بلغة OCaml — Sylvain Conchon and Jean-Christophe Filliâtre · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 4.0)",
+      "narration": "في الفصل القادم ننتقل إلى البرمجة الديناميكية والحفظ: كيف نتجنّب إعادة حساب ما حُسب.",
+      "reveal_at": "auto",
+      "duration": 14
+    }
+  ]
 }

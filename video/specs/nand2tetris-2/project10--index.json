@@ -1,126 +1,126 @@
 {
- "id": "nand2tetris-2/project10--index",
- "book": "nand2tetris-2",
- "title": "Project 10: Compiler I - Syntax Analysis (المشروع 10: المصرِّف I)",
- "head_left": "Nand2Tetris — الجزء الثاني",
- "head_right": "Project 10: Compiler I - Syntax Analysis (المشروع 10: المصرِّف I)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0
- },
- "provenance": {
-  "page": "content/nand2tetris-2/project10--index.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "title",
-   "id": "n2t2-p10-p01",
-   "eyebrow": "من الجزء الثاني",
-   "eyebrow_en": "Part II",
-   "title": "المصرِّف I",
-   "title_px": 96,
-   "title_en": "Compiler I",
-   "byline": "المشروع 10 · التحليل الصياغيّ",
-   "lede": "الواجهة الأمامية للمصرِّف: من نص Jack إلى شجرة تُظهر بنية البرنامج.",
-   "stats": [
+  "id": "nand2tetris-2/project10--index",
+  "book": "nand2tetris-2",
+  "title": "Project 10: Compiler I - Syntax Analysis (المشروع 10: المصرِّف I)",
+  "head_left": "Nand2Tetris — الجزء الثاني",
+  "head_right": "Project 10: Compiler I - Syntax Analysis (المشروع 10: المصرِّف I)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "content/nand2tetris-2/project10--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
     {
-     "value": "2",
-     "label": "طبقتان: أمامية وخلفية"
+      "template": "title",
+      "id": "n2t2-p10-p01",
+      "eyebrow": "من الجزء الثاني",
+      "eyebrow_en": "Part II",
+      "title": "المصرِّف I",
+      "title_px": 96,
+      "title_en": "Compiler I",
+      "byline": "المشروع 10 · التحليل الصياغيّ",
+      "lede": "الواجهة الأمامية للمصرِّف: من نص Jack إلى شجرة تُظهر بنية البرنامج.",
+      "stats": [
+        {
+          "value": "2",
+          "label": "طبقتان: أمامية وخلفية"
+        },
+        {
+          "value": "1",
+          "label": "مُحلّل صياغيّ"
+        },
+        {
+          "value": "1",
+          "label": "ملف XML يظهر البنية"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "مصرِّف Jack، مثل مصرِّفات Java وC، ذو طبقتين: واجهة أمامية تترجم من اللغة عالية المستوى إلى لغة VM وسيطة، وواجهة خلفية تترجم من VM إلى شيفرة المنصة. وقد بنينا الخلفية في المشروعين السابع والثامن، وننتقل الآن إلى الأمامية.",
+      "duration": 22.61
     },
     {
-     "value": "1",
-     "label": "مُحلّل صياغيّ"
+      "template": "section",
+      "id": "n2t2-p10-p02",
+      "kicker": "الطبقتان",
+      "kicker_en": "The two tiers",
+      "title": "ما بنيناه وما نبنيه",
+      "title_en": "Built and to build",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "الخلفية: VM إلى Hack، تمّت",
+        "الأمامية: Jack إلى VM، تبدأ الآن",
+        "وتستغرق مشروعين"
+      ],
+      "reveal_at": "auto",
+      "narration": "بنينا في المشروعين السابع والثامن الواجهة الخلفية للمصرِّف، أي مترجم VM. وننتقل الآن إلى الواجهة الأمامية، وسيمتد تطويرها على مشروعين: التحليل الصياغي في هذا المشروع، وتوليد الشيفرة في التالي.",
+      "duration": 18.84
     },
     {
-     "value": "1",
-     "label": "ملف XML يظهر البنية"
+      "template": "section",
+      "id": "n2t2-p10-p03",
+      "kicker": "المهمة",
+      "kicker_en": "The task",
+      "title": "مُحلّل صياغيّ",
+      "title_en": "A syntax analyser",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "يفكّك برنامج Jack وفق قواعده النحوية",
+        "يُخرج ملف XML يظهر البنية",
+        "وسوم مفتوحة ومغلقة لكل عنصر"
+      ],
+      "reveal_at": "auto",
+      "narration": "نبني في هذا المشروع مُحلِّلًا صياغيًا يفكّك برامج Jack وفقًا لقواعد Jack النحوية، منتجًا ملف XML يظهر بنية البرنامج بنص موسوم: كل عنصر بين وسمين، مفتوح ومغلق.",
+      "duration": 16.36
+    },
+    {
+      "template": "section",
+      "id": "n2t2-p10-p04",
+      "kicker": "الطريق",
+      "kicker_en": "The path",
+      "title": "من المحلّل اللغوي إلى الشجرة",
+      "title_en": "From tokens to a tree",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "تقسيم النص إلى رموز",
+        "قواعد تُبنى على الرموز",
+        "والناتج بنية لا نص"
+      ],
+      "reveal_at": "auto",
+      "narration": "الطريق يبدأ بتقسيم النص إلى رموز، ثم تُبنى القواعد على تلك الرموز، فيخرج الناتج بنيةً لا نصًا. ولهذا يُختبر المُحلّل بمقارنة ملف XML الناتج بملف مرجعي.",
+      "duration": 17.08
+    },
+    {
+      "template": "closing",
+      "id": "n2t2-p10-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المشروع 11: المصرِّف II: توليد الشيفرة",
+      "title_en": "Compiler II",
+      "title_px": 96,
+      "byline": "المشروع 11: المصرِّف II: توليد الشيفرة",
+      "url": "/book/nand2tetris-2/project11/index/",
+      "note": "Nand2Tetris Part II — Nisan & Schocken · creativecommons.org/licenses/by-nc-sa/3.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 3.0)",
+      "reveal_at": "auto",
+      "narration": "ثم نكمل المصرِّف حتى يولّد شيفرة VM تعمل.",
+      "duration": 6.14
     }
-   ],
-   "reveal_at": "auto",
-   "narration": "مصرِّف Jack، مثل مصرِّفات Java وC، ذو طبقتين: واجهة أمامية تترجم من اللغة عالية المستوى إلى لغة VM وسيطة، وواجهة خلفية تترجم من VM إلى شيفرة المنصة. وقد بنينا الخلفية في المشروعين السابع والثامن، وننتقل الآن إلى الأمامية.",
-   "duration": 22.61
-  },
-  {
-   "template": "section",
-   "id": "n2t2-p10-p02",
-   "kicker": "الطبقتان",
-   "kicker_en": "The two tiers",
-   "title": "ما بنيناه وما نبنيه",
-   "title_en": "Built and to build",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "الخلفية: VM إلى Hack، تمّت",
-    "الأمامية: Jack إلى VM، تبدأ الآن",
-    "وتستغرق مشروعين"
-   ],
-   "reveal_at": "auto",
-   "narration": "بنينا في المشروعين السابع والثامن الواجهة الخلفية للمصرِّف، أي مترجم VM. وننتقل الآن إلى الواجهة الأمامية، وسيمتد تطويرها على مشروعين: التحليل الصياغي في هذا المشروع، وتوليد الشيفرة في التالي.",
-   "duration": 18.84
-  },
-  {
-   "template": "section",
-   "id": "n2t2-p10-p03",
-   "kicker": "المهمة",
-   "kicker_en": "The task",
-   "title": "مُحلّل صياغيّ",
-   "title_en": "A syntax analyser",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "يفكّك برنامج Jack وفق قواعده النحوية",
-    "يُخرج ملف XML يظهر البنية",
-    "وسوم مفتوحة ومغلقة لكل عنصر"
-   ],
-   "reveal_at": "auto",
-   "narration": "نبني في هذا المشروع مُحلِّلًا صياغيًا يفكّك برامج Jack وفقًا لقواعد Jack النحوية، منتجًا ملف XML يظهر بنية البرنامج بنص موسوم: كل عنصر بين وسمين، مفتوح ومغلق.",
-   "duration": 16.36
-  },
-  {
-   "template": "section",
-   "id": "n2t2-p10-p04",
-   "kicker": "الطريق",
-   "kicker_en": "The path",
-   "title": "من المحلّل اللغوي إلى الشجرة",
-   "title_en": "From tokens to a tree",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "تقسيم النص إلى رموز",
-    "قواعد تُبنى على الرموز",
-    "والناتج بنية لا نص"
-   ],
-   "reveal_at": "auto",
-   "narration": "الطريق يبدأ بتقسيم النص إلى رموز، ثم تُبنى القواعد على تلك الرموز، فيخرج الناتج بنيةً لا نصًا. ولهذا يُختبر المُحلّل بمقارنة ملف XML الناتج بملف مرجعي.",
-   "duration": 17.08
-  },
-  {
-   "template": "closing",
-   "id": "n2t2-p10-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "المشروع 11: المصرِّف II: توليد الشيفرة",
-   "title_en": "Compiler II",
-   "title_px": 96,
-   "byline": "المشروع 11: المصرِّف II: توليد الشيفرة",
-   "url": "/book/nand2tetris-2/project11/index/",
-   "note": "Nand2Tetris Part II — Nisan & Schocken (CC BY-NC-SA 3.0) · creativecommons.org/licenses/by-nc-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 3.0",
-   "reveal_at": "auto",
-   "narration": "ثم نكمل المصرِّف حتى يولّد شيفرة VM تعمل.",
-   "duration": 6.14
-  }
- ]
+  ]
 }

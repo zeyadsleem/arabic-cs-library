@@ -1,150 +1,150 @@
 {
- "id": "mooc/part-12--2-generators",
- "book": "mooc",
- "title": "Generators (المولّدات)",
- "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
- "head_right": "Part 12 · Functional programming (الجزء 12 · البرمجة الدالية)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 3.6
- },
- "scenes": [
-  {
-   "template": "title",
-   "id": "mooc-part-12-2-p01",
-   "eyebrow": "عنصر في كل طلب",
-   "eyebrow_en": "One item per request",
-   "title": "المولّدات",
-   "title_en": "Generators",
-   "title_px": 96,
-   "byline": "الجزء 12 · القسم الثاني · المولّدات",
-   "lede": "دالة تُنتج العنصر التالي عند الطلب، بدل أن تبني المتتالية كلها.",
-   "stats": [
+  "id": "mooc/part-12--2-generators",
+  "book": "mooc",
+  "title": "Generators (المولّدات)",
+  "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+  "head_right": "Part 12 · Functional programming (الجزء 12 · البرمجة الدالية)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.6
+  },
+  "scenes": [
     {
-     "value": "1",
-     "label": "كلمة تفتح الإنتاج"
+      "template": "title",
+      "id": "mooc-part-12-2-p01",
+      "eyebrow": "عنصر في كل طلب",
+      "eyebrow_en": "One item per request",
+      "title": "المولّدات",
+      "title_en": "Generators",
+      "title_px": 96,
+      "byline": "الجزء 12 · القسم الثاني · المولّدات",
+      "lede": "دالة تُنتج العنصر التالي عند الطلب، بدل أن تبني المتتالية كلها.",
+      "stats": [
+        {
+          "value": "1",
+          "label": "كلمة تفتح الإنتاج"
+        },
+        {
+          "value": "1",
+          "label": "دالة تُعيد العنصر التالي"
+        },
+        {
+          "value": "0",
+          "label": "حاجة إلى بناء القائمة كاملة"
+        }
+      ],
+      "narration": "أحيانًا تحتاج العنصر التالي من سلسلة ولا تريد بناء السلسلة كلها في الذاكرة. المولّد يفعل ذلك: دالة تُنتج عنصرًا كلما طلبت منها، وتتوقف عند كل إنتاج، ثم تكمل من حيث توقفت. والمتتالية قد لا تنتهي أصلًا.",
+      "reveal_at": "auto",
+      "duration": 22.93
     },
     {
-     "value": "1",
-     "label": "دالة تُعيد العنصر التالي"
+      "template": "section",
+      "id": "mooc-part-12-2-p02",
+      "kicker": "الجزء 12 · القسم الثاني",
+      "kicker_en": "Part 12 · Section 2",
+      "title": "الكلمة المفتاحية",
+      "title_en": "The yield keyword",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "yield تُنتج عنصرًا وتتوقف",
+        "والدالة تحفظ موضعها",
+        "next تطلب التالي"
+      ],
+      "narration": "المولّد دالة فيها الكلمة المفتاحية التي تُنتج قيمة بدل أن تُرجعها. وكل مرة تُنفَّذ، تُعطي عنصرًا وتتوقف عندها، محتفظةً بموضعها ومتغيّراتها. ثم تطلب العنصر التالي فتستأنف من الموضع نفسه.",
+      "code": "def counter(max_value: int):\n    number = 0\n    while number <= max_value:\n        yield number\n        number += 1\n\nnumbers = counter(10)\nprint(next(numbers))\nprint(next(numbers))",
+      "code_caption": "صفر، ثم واحد",
+      "reveal_at": "auto",
+      "duration": 18.47
     },
     {
-     "value": "0",
-     "label": "حاجة إلى بناء القائمة كاملة"
+      "template": "section",
+      "id": "mooc-part-12-2-p03",
+      "kicker": "الجزء 12 · القسم الثاني",
+      "kicker_en": "Part 12 · Section 2",
+      "title": "إدراك المولّد",
+      "title_en": "A generator comprehension",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "أقواس دائرية بدل مربعة",
+        "فتُنتج عند الطلب",
+        "ولا تُبنى القائمة كلها"
+      ],
+      "narration": "لا تحتاج دالة لتكتب مولّدًا: الإدراك نفسه يصير مولّدًا إذا كتبته بأقواس دائرية بدل المربعة. وحينها لا تُبنى المتتالية كلها، بل تُنتج العناصر عند الطلب. وهذا مفيد حين تكون السلسلة طويلة أو لا نهائية.",
+      "code": "squares = (x ** 2 for x in range(1, 64))\nfor i in range(5):\n    print(next(squares))",
+      "code_caption": "مربعات تُنتج عند الطلب",
+      "reveal_at": "auto",
+      "duration": 21.66
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-12-2-p04",
+      "kicker": "الجزء 12 · القسم الثاني",
+      "kicker_en": "Part 12 · Section 2",
+      "title": "نهاية المولّد",
+      "title_en": "The end of a generator",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "كل مولّد ينتهي",
+        "وطَلَب عنصر بعده يرفع خطأ",
+        "والحلقة for تعرف كيف تتوقف"
+      ],
+      "narration": "المولّد ينتهي حين تنتهي عناصره، وطلب عنصر بعده يرفع خطأ. ولذلك تُستعمل معه الحلقة for التي تعرف كيف تتوقف عند النهاية، بدل أن تطلب عنصرًا عنصرًا بلا حساب. وهذه هي الطريقة المعتادة في استعماله.",
+      "reveal_at": "auto",
+      "duration": 21.66
+    },
+    {
+      "template": "takeaway",
+      "id": "mooc-part-12-2-p05",
+      "eyebrow": "ما يبقى معك",
+      "eyebrow_en": "What stays with you",
+      "title": "ثلاث قواعد للمولّد",
+      "title_en": "Three rules for a generator",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 16,
+      "items": [
+        "أَنتج عند الطلب",
+        "واحفظ الموضع",
+        "واستهلكه بحلقة"
+      ],
+      "narration": "خلاصة: أنتج العنصر عند الطلب، واحفظ الموضع بين الطلبات، واستهلك المولّد بحلقة تعرف كيف تتوقف. وبهذه الثلاث تعمل على متتاليات لا تُبنى في الذاكرة.",
+      "reveal_at": "auto",
+      "duration": 15.29
+    },
+    {
+      "template": "closing",
+      "id": "mooc-part-12-2-p06",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "البرمجة الدالية",
+      "title_en": "Functional Programming",
+      "title_px": 84,
+      "byline": "الجزء 12 · القسم الثالث · البرمجة الدالية",
+      "url": "/book/mooc/part-12/3-functional-programming/",
+      "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
+      "narration": "في الصفحة التالية تمرّ الدوال قيمًا: map و filter والدوال المجهولة.",
+      "reveal_at": "auto",
+      "duration": 10.0
     }
-   ],
-   "narration": "أحيانًا تحتاج العنصر التالي من سلسلة ولا تريد بناء السلسلة كلها في الذاكرة. المولّد يفعل ذلك: دالة تُنتج عنصرًا كلما طلبت منها، وتتوقف عند كل إنتاج، ثم تكمل من حيث توقفت. والمتتالية قد لا تنتهي أصلًا.",
-   "reveal_at": "auto",
-   "duration": 22.93
+  ],
+  "provenance": {
+    "page": "content/mooc/part-12--2-generators.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "mooc-part-12-2-p02",
-   "kicker": "الجزء 12 · القسم الثاني",
-   "kicker_en": "Part 12 · Section 2",
-   "title": "الكلمة المفتاحية",
-   "title_en": "The yield keyword",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "yield تُنتج عنصرًا وتتوقف",
-    "والدالة تحفظ موضعها",
-    "next تطلب التالي"
-   ],
-   "narration": "المولّد دالة فيها الكلمة المفتاحية التي تُنتج قيمة بدل أن تُرجعها. وكل مرة تُنفَّذ، تُعطي عنصرًا وتتوقف عندها، محتفظةً بموضعها ومتغيّراتها. ثم تطلب العنصر التالي فتستأنف من الموضع نفسه.",
-   "code": "def counter(max_value: int):\n    number = 0\n    while number <= max_value:\n        yield number\n        number += 1\n\nnumbers = counter(10)\nprint(next(numbers))\nprint(next(numbers))",
-   "code_caption": "صفر، ثم واحد",
-   "reveal_at": "auto",
-   "duration": 18.47
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-12-2-p03",
-   "kicker": "الجزء 12 · القسم الثاني",
-   "kicker_en": "Part 12 · Section 2",
-   "title": "إدراك المولّد",
-   "title_en": "A generator comprehension",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "أقواس دائرية بدل مربعة",
-    "فتُنتج عند الطلب",
-    "ولا تُبنى القائمة كلها"
-   ],
-   "narration": "لا تحتاج دالة لتكتب مولّدًا: الإدراك نفسه يصير مولّدًا إذا كتبته بأقواس دائرية بدل المربعة. وحينها لا تُبنى المتتالية كلها، بل تُنتج العناصر عند الطلب. وهذا مفيد حين تكون السلسلة طويلة أو لا نهائية.",
-   "code": "squares = (x ** 2 for x in range(1, 64))\nfor i in range(5):\n    print(next(squares))",
-   "code_caption": "مربعات تُنتج عند الطلب",
-   "reveal_at": "auto",
-   "duration": 21.66
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-12-2-p04",
-   "kicker": "الجزء 12 · القسم الثاني",
-   "kicker_en": "Part 12 · Section 2",
-   "title": "نهاية المولّد",
-   "title_en": "The end of a generator",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "كل مولّد ينتهي",
-    "وطَلَب عنصر بعده يرفع خطأ",
-    "والحلقة for تعرف كيف تتوقف"
-   ],
-   "narration": "المولّد ينتهي حين تنتهي عناصره، وطلب عنصر بعده يرفع خطأ. ولذلك تُستعمل معه الحلقة for التي تعرف كيف تتوقف عند النهاية، بدل أن تطلب عنصرًا عنصرًا بلا حساب. وهذه هي الطريقة المعتادة في استعماله.",
-   "reveal_at": "auto",
-   "duration": 21.66
-  },
-  {
-   "template": "takeaway",
-   "id": "mooc-part-12-2-p05",
-   "eyebrow": "ما يبقى معك",
-   "eyebrow_en": "What stays with you",
-   "title": "ثلاث قواعد للمولّد",
-   "title_en": "Three rules for a generator",
-   "title_px": 76,
-   "item_px": 34,
-   "item_pad": 16,
-   "items": [
-    "أَنتج عند الطلب",
-    "واحفظ الموضع",
-    "واستهلكه بحلقة"
-   ],
-   "narration": "خلاصة: أنتج العنصر عند الطلب، واحفظ الموضع بين الطلبات، واستهلك المولّد بحلقة تعرف كيف تتوقف. وبهذه الثلاث تعمل على متتاليات لا تُبنى في الذاكرة.",
-   "reveal_at": "auto",
-   "duration": 15.29
-  },
-  {
-   "template": "closing",
-   "id": "mooc-part-12-2-p06",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "البرمجة الدالية",
-   "title_en": "Functional Programming",
-   "title_px": 84,
-   "byline": "الجزء 12 · القسم الثالث · البرمجة الدالية",
-   "url": "/book/mooc/part-12/3-functional-programming/",
-   "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "narration": "في الصفحة التالية تمرّ الدوال قيمًا: map و filter والدوال المجهولة.",
-   "reveal_at": "auto",
-   "duration": 10.0
-  }
- ],
- "provenance": {
-  "page": "content/mooc/part-12--2-generators.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

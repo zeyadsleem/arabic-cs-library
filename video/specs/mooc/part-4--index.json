@@ -1,127 +1,127 @@
 {
- "id": "mooc/part-4--index",
- "book": "mooc",
- "title": "Part 4 (الجزء 4)",
- "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
- "head_right": "Part 4 · The editor and the interpreter (الجزء 4 · المحرر والمفسّر)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 3.6
- },
- "scenes": [
-  {
-   "template": "title",
-   "id": "mooc-part-4-index-p01",
-   "eyebrow": "خريطة الجزء الرابع",
-   "eyebrow_en": "The map of part 4",
-   "title": "الجزء الرابع: المحرر والقوائم والتكرار",
-   "title_en": "Part 4",
-   "title_px": 96,
-   "byline": "الجزء 4 · ستة أقسام",
-   "lede": "من محرر المتصفح إلى محرر مستقل، ثم القائمة التي تحمل قيمًا كثيرة.",
-   "stats": [
+  "id": "mooc/part-4--index",
+  "book": "mooc",
+  "title": "Part 4 (الجزء 4)",
+  "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+  "head_right": "Part 4 · The editor and the interpreter (الجزء 4 · المحرر والمفسّر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.6
+  },
+  "scenes": [
     {
-     "value": "6",
-     "label": "أقسام يبنيها الجزء"
+      "template": "title",
+      "id": "mooc-part-4-index-p01",
+      "eyebrow": "خريطة الجزء الرابع",
+      "eyebrow_en": "The map of part 4",
+      "title": "الجزء الرابع: المحرر والقوائم والتكرار",
+      "title_en": "Part 4",
+      "title_px": 96,
+      "byline": "الجزء 4 · ستة أقسام",
+      "lede": "من محرر المتصفح إلى محرر مستقل، ثم القائمة التي تحمل قيمًا كثيرة.",
+      "stats": [
+        {
+          "value": "6",
+          "label": "أقسام يبنيها الجزء"
+        },
+        {
+          "value": "1",
+          "label": "بنية جديدة: القائمة"
+        },
+        {
+          "value": "1",
+          "label": "حلقة تعرف مجموعتها"
+        }
+      ],
+      "narration": "الجزء الرابع ينتقل بك من محرر المتصفح إلى محرر مستقل وأدواته، ثم يعود إلى الدوال بعمق أكبر، ويعرّف القائمة أول بنية تحمل قيمًا كثيرة، ثم حلقة for، وينتهي بتنسيق الطباعة وبالنص والقائمة معًا.",
+      "reveal_at": "auto",
+      "duration": 21.02
     },
     {
-     "value": "1",
-     "label": "بنية جديدة: القائمة"
+      "template": "section",
+      "id": "mooc-part-4-index-p02",
+      "kicker": "الجزء 4 · نظرة عامة",
+      "kicker_en": "Part 4 · Overview",
+      "title": "المحرر والقوائم",
+      "title_en": "The editor and lists",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "محرر ومفسّر ومنقّح",
+        "ودوال تُرجع قيمًا",
+        "وقائمة تُقرأ بالفهرس"
+      ],
+      "narration": "يبدأ الجزء بأدوات العمل: محرر مستقل، ومفسّر تفاعلي، ومنقّح. ثم تعود إلى الدوال وقد صارت تُرجع قيمًا وتستقبل معاملات. وبعدها تأتي القائمة، أول بنية تجمع قيمًا كثيرة تحت اسم واحد، تُقرأ بفهرس وتنمو بالطرق.",
+      "reveal_at": "auto",
+      "duration": 21.66
     },
     {
-     "value": "1",
-     "label": "حلقة تعرف مجموعتها"
+      "template": "section",
+      "id": "mooc-part-4-index-p03",
+      "kicker": "الجزء 4 · نظرة عامة",
+      "kicker_en": "Part 4 · Overview",
+      "title": "التكرار ثم التنسيق",
+      "title_en": "Iteration, then formatting",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "for تمرّ على مجموعة جاهزة",
+        "range تولّد أعدادًا",
+        "والتنسيق يضبط شكل المطبوع"
+      ],
+      "narration": "ثم تأتي حلقة for التي تمرّ على مجموعة جاهزة، ومعها الدالة range. ويُختم الجزء بتنسيق الطباعة: الفاصلة والبادئة f وعدد المنازل العشرية، ثم النص والقائمة معًا في تقطيع وطرق وثبات.",
+      "reveal_at": "auto",
+      "duration": 19.11
+    },
+    {
+      "template": "takeaway",
+      "id": "mooc-part-4-index-p04",
+      "eyebrow": "ما يبقى معك",
+      "eyebrow_en": "What stays with you",
+      "title": "ثلاث قدرات جديدة",
+      "title_en": "Three new abilities",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 16,
+      "items": [
+        "تعمل في محرر حقيقي",
+        "وتحمل قيمًا كثيرة في قائمة",
+        "وتمرّ عليها بحلقة for"
+      ],
+      "narration": "بعد هذا الجزء تعمل في محرر حقيقي بأدواته، وتحمل قيمًا كثيرة في قائمة واحدة، وتمرّ عليها بحلقة for بلا عدّاد، وتضبط شكل ما تطبعه. وهذه أول أدوات لبرامج أكبر من تمرين.",
+      "reveal_at": "auto",
+      "duration": 19.75
+    },
+    {
+      "template": "closing",
+      "id": "mooc-part-4-index-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "محرر Visual Studio Code ومفسر Python وأداة التصحيح المدمجة",
+      "title_en": "The Visual Studio Code editor, Python interpreter and built-in debugging tool",
+      "title_px": 54,
+      "byline": "الفيديو الرابع · المحرر والمفسّر",
+      "url": "/book/mooc/part-4/1-vscode/",
+      "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
+      "narration": "نبدأ من القسم الأول: المحرر المستقل، والمفسّر التفاعلي، وأداة التصحيح.",
+      "reveal_at": "auto",
+      "duration": 10.0
     }
-   ],
-   "narration": "الجزء الرابع ينتقل بك من محرر المتصفح إلى محرر مستقل وأدواته، ثم يعود إلى الدوال بعمق أكبر، ويعرّف القائمة أول بنية تحمل قيمًا كثيرة، ثم حلقة for، وينتهي بتنسيق الطباعة وبالنص والقائمة معًا.",
-   "reveal_at": "auto",
-   "duration": 21.02
+  ],
+  "provenance": {
+    "page": "content/mooc/part-4--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "mooc-part-4-index-p02",
-   "kicker": "الجزء 4 · نظرة عامة",
-   "kicker_en": "Part 4 · Overview",
-   "title": "المحرر والقوائم",
-   "title_en": "The editor and lists",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "محرر ومفسّر ومنقّح",
-    "ودوال تُرجع قيمًا",
-    "وقائمة تُقرأ بالفهرس"
-   ],
-   "narration": "يبدأ الجزء بأدوات العمل: محرر مستقل، ومفسّر تفاعلي، ومنقّح. ثم تعود إلى الدوال وقد صارت تُرجع قيمًا وتستقبل معاملات. وبعدها تأتي القائمة، أول بنية تجمع قيمًا كثيرة تحت اسم واحد، تُقرأ بفهرس وتنمو بالطرق.",
-   "reveal_at": "auto",
-   "duration": 21.66
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-4-index-p03",
-   "kicker": "الجزء 4 · نظرة عامة",
-   "kicker_en": "Part 4 · Overview",
-   "title": "التكرار ثم التنسيق",
-   "title_en": "Iteration, then formatting",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "for تمرّ على مجموعة جاهزة",
-    "range تولّد أعدادًا",
-    "والتنسيق يضبط شكل المطبوع"
-   ],
-   "narration": "ثم تأتي حلقة for التي تمرّ على مجموعة جاهزة، ومعها الدالة range. ويُختم الجزء بتنسيق الطباعة: الفاصلة والبادئة f وعدد المنازل العشرية، ثم النص والقائمة معًا في تقطيع وطرق وثبات.",
-   "reveal_at": "auto",
-   "duration": 19.11
-  },
-  {
-   "template": "takeaway",
-   "id": "mooc-part-4-index-p04",
-   "eyebrow": "ما يبقى معك",
-   "eyebrow_en": "What stays with you",
-   "title": "ثلاث قدرات جديدة",
-   "title_en": "Three new abilities",
-   "title_px": 76,
-   "item_px": 34,
-   "item_pad": 16,
-   "items": [
-    "تعمل في محرر حقيقي",
-    "وتحمل قيمًا كثيرة في قائمة",
-    "وتمرّ عليها بحلقة for"
-   ],
-   "narration": "بعد هذا الجزء تعمل في محرر حقيقي بأدواته، وتحمل قيمًا كثيرة في قائمة واحدة، وتمرّ عليها بحلقة for بلا عدّاد، وتضبط شكل ما تطبعه. وهذه أول أدوات لبرامج أكبر من تمرين.",
-   "reveal_at": "auto",
-   "duration": 19.75
-  },
-  {
-   "template": "closing",
-   "id": "mooc-part-4-index-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "محرر Visual Studio Code ومفسر Python وأداة التصحيح المدمجة",
-   "title_en": "The Visual Studio Code editor, Python interpreter and built-in debugging tool",
-   "title_px": 54,
-   "byline": "الفيديو الرابع · المحرر والمفسّر",
-   "url": "/book/mooc/part-4/1-vscode/",
-   "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "narration": "نبدأ من القسم الأول: المحرر المستقل، والمفسّر التفاعلي، وأداة التصحيح.",
-   "reveal_at": "auto",
-   "duration": 10.0
-  }
- ],
- "provenance": {
-  "page": "content/mooc/part-4--index.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

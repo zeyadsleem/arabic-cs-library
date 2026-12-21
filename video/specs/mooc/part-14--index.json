@@ -1,127 +1,127 @@
 {
- "id": "mooc/part-14--index",
- "book": "mooc",
- "title": "Part 14 (الجزء 14)",
- "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
- "head_right": "Part 14 · The game project (الجزء 14 · مشروع اللعبة)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 3.6
- },
- "scenes": [
-  {
-   "template": "title",
-   "id": "mooc-part-14-index-p01",
-   "eyebrow": "خريطة الجزء الرابع عشر",
-   "eyebrow_en": "The map of part 14",
-   "title": "الجزء الرابع عشر: مشروع اللعبة",
-   "title_en": "Part 14",
-   "title_px": 96,
-   "byline": "الجزء 14 · أربعة أقسام",
-   "lede": "لعبة كاملة تُبنى على مراحل: شبكة، وروبوت، وصناديق، وعدّاد حركات.",
-   "stats": [
+  "id": "mooc/part-14--index",
+  "book": "mooc",
+  "title": "Part 14 (الجزء 14)",
+  "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+  "head_right": "Part 14 · The game project (الجزء 14 · مشروع اللعبة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.6
+  },
+  "scenes": [
     {
-     "value": "4",
-     "label": "أقسام يبنيها الجزء"
+      "template": "title",
+      "id": "mooc-part-14-index-p01",
+      "eyebrow": "خريطة الجزء الرابع عشر",
+      "eyebrow_en": "The map of part 14",
+      "title": "الجزء الرابع عشر: مشروع اللعبة",
+      "title_en": "Part 14",
+      "title_px": 96,
+      "byline": "الجزء 14 · أربعة أقسام",
+      "lede": "لعبة كاملة تُبنى على مراحل: شبكة، وروبوت، وصناديق، وعدّاد حركات.",
+      "stats": [
+        {
+          "value": "4",
+          "label": "أقسام يبنيها الجزء"
+        },
+        {
+          "value": "1",
+          "label": "لعبة تُبنى بالتدريج"
+        },
+        {
+          "value": "1",
+          "label": "تمرين أخير من صنعك"
+        }
+      ],
+      "narration": "الجزء الرابع عشر يختم الدورة ببرنامج أكبر: تنويعة من لعبة سوكوبان، يحرّك فيها اللاعب روبوتًا على شبكة ويدفع الصناديق إلى مواضعها. ويُبنى على مراحل، من تحريك الروبوت إلى عدّاد الحركات وإعادة البدء، ويُترك التمرين الأخير للعبة من صنعك.",
+      "reveal_at": "auto",
+      "duration": 24.2
     },
     {
-     "value": "1",
-     "label": "لعبة تُبنى بالتدريج"
+      "template": "section",
+      "id": "mooc-part-14-index-p02",
+      "kicker": "الجزء 14 · نظرة عامة",
+      "kicker_en": "Part 14 · Overview",
+      "title": "الشبكة والروبوت",
+      "title_en": "The grid and the robot",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "خريطة تُقرأ من ملف",
+        "ومربّعات للأرض والجدار",
+        "والروبوت كائن على الشبكة"
+      ],
+      "narration": "يبدأ المشروع بالخريطة: شبكة تُقرأ من ملف، ولكل مربّع نوعه، أرض أو جدار أو هدف أو صندوق. ثم يأتي الروبوت كائنًا يعرف موضعه، ويُحرَّك بالمفاتيح، ويُفحص قبل الحركة: هل أمامه جدار، وهل يدفع صندوقًا، وأين يذهب الصندوق.",
+      "reveal_at": "auto",
+      "duration": 23.57
     },
     {
-     "value": "1",
-     "label": "تمرين أخير من صنعك"
+      "template": "section",
+      "id": "mooc-part-14-index-p03",
+      "kicker": "الجزء 14 · نظرة عامة",
+      "kicker_en": "Part 14 · Overview",
+      "title": "اللمسات الأخيرة",
+      "title_en": "The finishing touches",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "عدّاد للحركات",
+        "وإعادة بدء",
+        "وفوز يُعلن"
+      ],
+      "narration": "ثم تُضاف اللمسات: عدّاد يعدّ الحركات، وإعادة بدء تعيد اللعبة إلى حالتها الأولى، وفحص للفوز يُعلن انتهاء المرحلة حين تصل الصناديق إلى أهدافها. وبهذه الإضافات تتحوّل الحركة إلى لعبة لها بداية ونهاية.",
+      "reveal_at": "auto",
+      "duration": 20.38
+    },
+    {
+      "template": "takeaway",
+      "id": "mooc-part-14-index-p04",
+      "eyebrow": "ما يبقى معك",
+      "eyebrow_en": "What stays with you",
+      "title": "ثلاث قدرات جديدة",
+      "title_en": "Three new abilities",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 16,
+      "items": [
+        "تبني لعبة على مراحل",
+        "وتفصل المنطق عن الرسم",
+        "وتنهيها بشرط فوز"
+      ],
+      "narration": "بعد هذا الجزء تبني لعبة كاملة على مراحل، وتفصل منطق اللعبة عن رسمها، وتنهيها بشرط فوز. وهذه آخر مهارة في الدورة: أن تجمع ما تعلّمته في برنامج واحد يعمل.",
+      "reveal_at": "auto",
+      "duration": 18.47
+    },
+    {
+      "template": "closing",
+      "id": "mooc-part-14-index-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مشروع اللعبة",
+      "title_en": "The Game Project",
+      "title_px": 84,
+      "byline": "الفيديو الرابع عشر · مشروع اللعبة",
+      "url": "/book/mooc/part-14/1-game-project/",
+      "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
+      "narration": "نبدأ من القسم الأول: خريطة اللعبة، والمربّعات، وأول رسم للروبوت.",
+      "reveal_at": "auto",
+      "duration": 10.0
     }
-   ],
-   "narration": "الجزء الرابع عشر يختم الدورة ببرنامج أكبر: تنويعة من لعبة سوكوبان، يحرّك فيها اللاعب روبوتًا على شبكة ويدفع الصناديق إلى مواضعها. ويُبنى على مراحل، من تحريك الروبوت إلى عدّاد الحركات وإعادة البدء، ويُترك التمرين الأخير للعبة من صنعك.",
-   "reveal_at": "auto",
-   "duration": 24.2
+  ],
+  "provenance": {
+    "page": "content/mooc/part-14--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "mooc-part-14-index-p02",
-   "kicker": "الجزء 14 · نظرة عامة",
-   "kicker_en": "Part 14 · Overview",
-   "title": "الشبكة والروبوت",
-   "title_en": "The grid and the robot",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "خريطة تُقرأ من ملف",
-    "ومربّعات للأرض والجدار",
-    "والروبوت كائن على الشبكة"
-   ],
-   "narration": "يبدأ المشروع بالخريطة: شبكة تُقرأ من ملف، ولكل مربّع نوعه، أرض أو جدار أو هدف أو صندوق. ثم يأتي الروبوت كائنًا يعرف موضعه، ويُحرَّك بالمفاتيح، ويُفحص قبل الحركة: هل أمامه جدار، وهل يدفع صندوقًا، وأين يذهب الصندوق.",
-   "reveal_at": "auto",
-   "duration": 23.57
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-14-index-p03",
-   "kicker": "الجزء 14 · نظرة عامة",
-   "kicker_en": "Part 14 · Overview",
-   "title": "اللمسات الأخيرة",
-   "title_en": "The finishing touches",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "عدّاد للحركات",
-    "وإعادة بدء",
-    "وفوز يُعلن"
-   ],
-   "narration": "ثم تُضاف اللمسات: عدّاد يعدّ الحركات، وإعادة بدء تعيد اللعبة إلى حالتها الأولى، وفحص للفوز يُعلن انتهاء المرحلة حين تصل الصناديق إلى أهدافها. وبهذه الإضافات تتحوّل الحركة إلى لعبة لها بداية ونهاية.",
-   "reveal_at": "auto",
-   "duration": 20.38
-  },
-  {
-   "template": "takeaway",
-   "id": "mooc-part-14-index-p04",
-   "eyebrow": "ما يبقى معك",
-   "eyebrow_en": "What stays with you",
-   "title": "ثلاث قدرات جديدة",
-   "title_en": "Three new abilities",
-   "title_px": 76,
-   "item_px": 34,
-   "item_pad": 16,
-   "items": [
-    "تبني لعبة على مراحل",
-    "وتفصل المنطق عن الرسم",
-    "وتنهيها بشرط فوز"
-   ],
-   "narration": "بعد هذا الجزء تبني لعبة كاملة على مراحل، وتفصل منطق اللعبة عن رسمها، وتنهيها بشرط فوز. وهذه آخر مهارة في الدورة: أن تجمع ما تعلّمته في برنامج واحد يعمل.",
-   "reveal_at": "auto",
-   "duration": 18.47
-  },
-  {
-   "template": "closing",
-   "id": "mooc-part-14-index-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "مشروع اللعبة",
-   "title_en": "The Game Project",
-   "title_px": 84,
-   "byline": "الفيديو الرابع عشر · مشروع اللعبة",
-   "url": "/book/mooc/part-14/1-game-project/",
-   "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "narration": "نبدأ من القسم الأول: خريطة اللعبة، والمربّعات، وأول رسم للروبوت.",
-   "reveal_at": "auto",
-   "duration": 10.0
-  }
- ],
- "provenance": {
-  "page": "content/mooc/part-14--index.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

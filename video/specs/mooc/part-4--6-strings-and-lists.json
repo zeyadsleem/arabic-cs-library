@@ -1,171 +1,171 @@
 {
- "id": "mooc/part-4--6-strings-and-lists",
- "book": "mooc",
- "title": "Strings and Lists (المزيد من السلاسل النصية والقوائم)",
- "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
- "head_right": "Part 4 · The editor and the interpreter (الجزء 4 · المحرر والمفسّر)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 3.6
- },
- "scenes": [
-  {
-   "template": "title",
-   "id": "mooc-part-4-6-p01",
-   "eyebrow": "النص والقائمة وجهان",
-   "eyebrow_en": "Text and list, two faces",
-   "title": "المزيد من السلاسل النصية والقوائم",
-   "title_en": "Strings and Lists",
-   "title_px": 96,
-   "byline": "الجزء 4 · القسم السادس · المزيد من السلاسل النصية والقوائم",
-   "lede": "تقطيع بخطوة، ونص لا يتغيّر، وطرق تعمل على الاثنين.",
-   "stats": [
+  "id": "mooc/part-4--6-strings-and-lists",
+  "book": "mooc",
+  "title": "Strings and Lists (المزيد من السلاسل النصية والقوائم)",
+  "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+  "head_right": "Part 4 · The editor and the interpreter (الجزء 4 · المحرر والمفسّر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.6
+  },
+  "scenes": [
     {
-     "value": "1",
-     "label": "خطوة في التقطيع"
+      "template": "title",
+      "id": "mooc-part-4-6-p01",
+      "eyebrow": "النص والقائمة وجهان",
+      "eyebrow_en": "Text and list, two faces",
+      "title": "المزيد من السلاسل النصية والقوائم",
+      "title_en": "Strings and Lists",
+      "title_px": 96,
+      "byline": "الجزء 4 · القسم السادس · المزيد من السلاسل النصية والقوائم",
+      "lede": "تقطيع بخطوة، ونص لا يتغيّر، وطرق تعمل على الاثنين.",
+      "stats": [
+        {
+          "value": "1",
+          "label": "خطوة في التقطيع"
+        },
+        {
+          "value": "0",
+          "label": "تغيير في نص ثابت"
+        },
+        {
+          "value": "2",
+          "label": "نوعان يتشاركان الطرق"
+        }
+      ],
+      "narration": "السلسلة والقائمة تتشابهان أكثر مما تتوقع: كلتاهما تُقطع، وكلتاهما تمرّ عليها الحلقة، ولكل منهما طرق جاهزة. والفرق الجوهري واحد: النص لا يتغيّر بعد إنشائه، والقائمة تتغيّر. وهذا الفرق يحكم ما يمكن أن تفعله بكل منهما.",
+      "reveal_at": "auto",
+      "duration": 22.29
     },
     {
-     "value": "0",
-     "label": "تغيير في نص ثابت"
+      "template": "section",
+      "id": "mooc-part-4-6-p02",
+      "kicker": "الجزء 4 · القسم السادس",
+      "kicker_en": "Part 4 · Section 6",
+      "title": "تقطيع بخطوة",
+      "title_en": "Slicing with a step",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "الشريحة تقبل خطوة ثالثة",
+        "والخطوة السالبة تعكس الاتجاه",
+        "وترك الطرفين يعني الكل"
+      ],
+      "narration": "الشريحة تقبل قيمة ثالثة بعد النقطتين هي الخطوة، فتمشي في المجموعة بمقدارها لا عنصرًا عنصرًا. والخطوة السالبة تمشي إلى الخلف، فتعكس الترتيب. وإن تركت الطرفين ووضعت خطوة سالبة، حصلت على المجموعة كلها معكوسة.",
+      "code": "my_string = \"exemplary\"\nprint(my_string[0:7:2])\nprint(my_string[::-1])",
+      "code_caption": "كل ثاني محرف، ثم النص معكوسًا",
+      "reveal_at": "auto",
+      "duration": 21.02
     },
     {
-     "value": "2",
-     "label": "نوعان يتشاركان الطرق"
+      "template": "section",
+      "id": "mooc-part-4-6-p03",
+      "kicker": "الجزء 4 · القسم السادس",
+      "kicker_en": "Part 4 · Section 6",
+      "title": "النص لا يتغيّر",
+      "title_en": "Strings do not change",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "لا يمكن إسناد محرف في نص",
+        "والقائمة تقبل ذلك",
+        "فبناء نص جديد هو الطريق"
+      ],
+      "narration": "لا يمكنك أن تغيّر محرفًا داخل سلسلة نصية: الإسناد إلى موضع فيها يرفع خطأ في النوع. أما القائمة فتقبل الإسناد إلى موضعها. ولذلك تُبنى النصوص الجديدة من القديمة بالدمج أو بالطرق التي تُعيد نصًا جديدًا، لا بتعديل الأصل.",
+      "code": "my_list = [1, 2, 3]\nmy_list[0] = 10\nprint(my_list)\n\nmy_string = \"Hey\"\nmy_string = my_string + \"!\"\nprint(my_string)",
+      "code_caption": "القائمة تتغيّر، والنص يُستبدل",
+      "reveal_at": "auto",
+      "duration": 24.2
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-4-6-p04",
+      "kicker": "الجزء 4 · القسم السادس",
+      "kicker_en": "Part 4 · Section 6",
+      "title": "طرق تعمل على الاثنين",
+      "title_en": "Methods for both",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "count تعدّ الورود",
+        "replace تُعيد نصًا جديدًا",
+        "isupper تفحص حالة الأحرف"
+      ],
+      "narration": "بعض الطرق تعمل على النص والقائمة معًا: count تعدّ كم مرة ورد العنصر أو السلسلة الفرعية. وبعضها للنص وحده: replace تُعيد نصًا جديدًا بعد الاستبدال، وisupper تخبرك هل كل الحروف كبيرة. وتذكّر أن replace لا تعدّل الأصل، فأسند الناتج إن أردت الاحتفاظ به.",
+      "code": "my_string = \"Hi there\"\nprint(my_string.replace(\"Hi\", \"Hey\"))\nprint(my_string.count(\"e\"))\nprint(\"XYZ\".isupper())",
+      "code_caption": "استبدال، وعدّ، وفحص",
+      "reveal_at": "auto",
+      "duration": 27.39
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-4-6-p05",
+      "kicker": "الجزء 4 · القسم السادس",
+      "kicker_en": "Part 4 · Section 6",
+      "title": "برنامج من دوال",
+      "title_en": "A program of functions",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "ابدأ بدالة رئيسية",
+        "وافصل كل مهمة في دالة",
+        "وجرّب كل قطعة وحدها"
+      ],
+      "narration": "يُختم هذا الجزء بمشروع أكبر، وقاعدته أن لا تحلّ كل شيء دفعة واحدة: دالة رئيسية تحفظ البيانات، ودوال مساعدة كل واحدة تؤدي مهمة واحدة، وتجربة كل دالة وحدها قبل وصلها. وبهذا البناء يبقى البرنامج الكبير قابلًا للفهم والتعديل.",
+      "reveal_at": "auto",
+      "duration": 24.2
+    },
+    {
+      "template": "takeaway",
+      "id": "mooc-part-4-6-p06",
+      "eyebrow": "ما يبقى معك",
+      "eyebrow_en": "What stays with you",
+      "title": "ثلاث قواعد للبيانات",
+      "title_en": "Three rules for data",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 16,
+      "items": [
+        "النص ثابت والقائمة متغيّرة",
+        "والطرق قد تُعيد نسخة",
+        "وقسّم البرنامج دوالًا"
+      ],
+      "narration": "خلاصة: اعرف أي نوع بين يديك، فالنص ثابت والقائمة قابلة للتغيير، وانتبه إلى الطرق التي تُعيد نسخة بدل أن تعدّل الأصل، وقسّم البرنامج الكبير إلى دوال صغيرة. وبهذه الثلاث يبقى برنامجك مفهومًا وأنت تكبر به.",
+      "reveal_at": "auto",
+      "duration": 22.29
+    },
+    {
+      "template": "closing",
+      "id": "mooc-part-4-6-p07",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المزيد عن القوائم",
+      "title_en": "More Lists",
+      "title_px": 84,
+      "byline": "الفيديو الخامس · المزيد عن القوائم",
+      "url": "/book/mooc/part-5/1-more-lists/",
+      "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
+      "narration": "في الجزء الخامس نعود إلى القوائم بعمق أكبر: أنواع مختلطة، ومراجع، وقاموس وصف.",
+      "reveal_at": "auto",
+      "duration": 10.0
     }
-   ],
-   "narration": "السلسلة والقائمة تتشابهان أكثر مما تتوقع: كلتاهما تُقطع، وكلتاهما تمرّ عليها الحلقة، ولكل منهما طرق جاهزة. والفرق الجوهري واحد: النص لا يتغيّر بعد إنشائه، والقائمة تتغيّر. وهذا الفرق يحكم ما يمكن أن تفعله بكل منهما.",
-   "reveal_at": "auto",
-   "duration": 22.29
+  ],
+  "provenance": {
+    "page": "content/mooc/part-4--6-strings-and-lists.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "mooc-part-4-6-p02",
-   "kicker": "الجزء 4 · القسم السادس",
-   "kicker_en": "Part 4 · Section 6",
-   "title": "تقطيع بخطوة",
-   "title_en": "Slicing with a step",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "الشريحة تقبل خطوة ثالثة",
-    "والخطوة السالبة تعكس الاتجاه",
-    "وترك الطرفين يعني الكل"
-   ],
-   "narration": "الشريحة تقبل قيمة ثالثة بعد النقطتين هي الخطوة، فتمشي في المجموعة بمقدارها لا عنصرًا عنصرًا. والخطوة السالبة تمشي إلى الخلف، فتعكس الترتيب. وإن تركت الطرفين ووضعت خطوة سالبة، حصلت على المجموعة كلها معكوسة.",
-   "code": "my_string = \"exemplary\"\nprint(my_string[0:7:2])\nprint(my_string[::-1])",
-   "code_caption": "كل ثاني محرف، ثم النص معكوسًا",
-   "reveal_at": "auto",
-   "duration": 21.02
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-4-6-p03",
-   "kicker": "الجزء 4 · القسم السادس",
-   "kicker_en": "Part 4 · Section 6",
-   "title": "النص لا يتغيّر",
-   "title_en": "Strings do not change",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "لا يمكن إسناد محرف في نص",
-    "والقائمة تقبل ذلك",
-    "فبناء نص جديد هو الطريق"
-   ],
-   "narration": "لا يمكنك أن تغيّر محرفًا داخل سلسلة نصية: الإسناد إلى موضع فيها يرفع خطأ في النوع. أما القائمة فتقبل الإسناد إلى موضعها. ولذلك تُبنى النصوص الجديدة من القديمة بالدمج أو بالطرق التي تُعيد نصًا جديدًا، لا بتعديل الأصل.",
-   "code": "my_list = [1, 2, 3]\nmy_list[0] = 10\nprint(my_list)\n\nmy_string = \"Hey\"\nmy_string = my_string + \"!\"\nprint(my_string)",
-   "code_caption": "القائمة تتغيّر، والنص يُستبدل",
-   "reveal_at": "auto",
-   "duration": 24.2
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-4-6-p04",
-   "kicker": "الجزء 4 · القسم السادس",
-   "kicker_en": "Part 4 · Section 6",
-   "title": "طرق تعمل على الاثنين",
-   "title_en": "Methods for both",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "count تعدّ الورود",
-    "replace تُعيد نصًا جديدًا",
-    "isupper تفحص حالة الأحرف"
-   ],
-   "narration": "بعض الطرق تعمل على النص والقائمة معًا: count تعدّ كم مرة ورد العنصر أو السلسلة الفرعية. وبعضها للنص وحده: replace تُعيد نصًا جديدًا بعد الاستبدال، وisupper تخبرك هل كل الحروف كبيرة. وتذكّر أن replace لا تعدّل الأصل، فأسند الناتج إن أردت الاحتفاظ به.",
-   "code": "my_string = \"Hi there\"\nprint(my_string.replace(\"Hi\", \"Hey\"))\nprint(my_string.count(\"e\"))\nprint(\"XYZ\".isupper())",
-   "code_caption": "استبدال، وعدّ، وفحص",
-   "reveal_at": "auto",
-   "duration": 27.39
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-4-6-p05",
-   "kicker": "الجزء 4 · القسم السادس",
-   "kicker_en": "Part 4 · Section 6",
-   "title": "برنامج من دوال",
-   "title_en": "A program of functions",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "ابدأ بدالة رئيسية",
-    "وافصل كل مهمة في دالة",
-    "وجرّب كل قطعة وحدها"
-   ],
-   "narration": "يُختم هذا الجزء بمشروع أكبر، وقاعدته أن لا تحلّ كل شيء دفعة واحدة: دالة رئيسية تحفظ البيانات، ودوال مساعدة كل واحدة تؤدي مهمة واحدة، وتجربة كل دالة وحدها قبل وصلها. وبهذا البناء يبقى البرنامج الكبير قابلًا للفهم والتعديل.",
-   "reveal_at": "auto",
-   "duration": 24.2
-  },
-  {
-   "template": "takeaway",
-   "id": "mooc-part-4-6-p06",
-   "eyebrow": "ما يبقى معك",
-   "eyebrow_en": "What stays with you",
-   "title": "ثلاث قواعد للبيانات",
-   "title_en": "Three rules for data",
-   "title_px": 76,
-   "item_px": 34,
-   "item_pad": 16,
-   "items": [
-    "النص ثابت والقائمة متغيّرة",
-    "والطرق قد تُعيد نسخة",
-    "وقسّم البرنامج دوالًا"
-   ],
-   "narration": "خلاصة: اعرف أي نوع بين يديك، فالنص ثابت والقائمة قابلة للتغيير، وانتبه إلى الطرق التي تُعيد نسخة بدل أن تعدّل الأصل، وقسّم البرنامج الكبير إلى دوال صغيرة. وبهذه الثلاث يبقى برنامجك مفهومًا وأنت تكبر به.",
-   "reveal_at": "auto",
-   "duration": 22.29
-  },
-  {
-   "template": "closing",
-   "id": "mooc-part-4-6-p07",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "المزيد عن القوائم",
-   "title_en": "More Lists",
-   "title_px": 84,
-   "byline": "الفيديو الخامس · المزيد عن القوائم",
-   "url": "/book/mooc/part-5/1-more-lists/",
-   "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "narration": "في الجزء الخامس نعود إلى القوائم بعمق أكبر: أنواع مختلطة، ومراجع، وقاموس وصف.",
-   "reveal_at": "auto",
-   "duration": 10.0
-  }
- ],
- "provenance": {
-  "page": "content/mooc/part-4--6-strings-and-lists.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

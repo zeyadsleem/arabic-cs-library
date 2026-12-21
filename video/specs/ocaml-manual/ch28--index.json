@@ -1,105 +1,105 @@
 {
- "id": "ocaml-manual/ch28",
- "book": "ocaml-manual",
- "title": "28 Runtime detection of data races with ThreadSanitizer (الكشف عن تسابقات البيانات وقت التشغيل باستخدام ThreadSanitizer)",
- "head_left": "The OCaml Manual (دليل اللغة)",
- "head_right": "Chapter 28 · Runtime detection of data races with ThreadSanitizer (الفصل الثامن والعشرون: الكشف عن تسابقات البيانات)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/ocaml-manual/ch28--index.md",
-  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "ocaml-manual-ch28-index-p01",
-   "kicker": "ما تفعله",
-   "kicker_en": "What it does",
-   "title": "تراقب الوصول المشترك",
-   "title_en": "Watching shared access",
-   "items": [
-    "تُسجّل كل قراءة وكتابة",
-    "وتبحث عن تسابق",
-    "حسب تعريف معلن"
-   ],
-   "narration": "الأداة تراقب الوصول المشترك إلى الذاكرة في وقت التشغيل: تُسجّل كل قراءة وكتابة، وتبحث عن تسابق حسب تعريف معلن. وهي تكشف ما لا تكشفه المراجعة، لأنّ التسابق يعتمد على ترتيب لا يظهر في الشيفرة.",
-   "duration": 21.549,
-   "reveal_at": "auto"
+  "id": "ocaml-manual/ch28",
+  "book": "ocaml-manual",
+  "title": "28 Runtime detection of data races with ThreadSanitizer (الكشف عن تسابقات البيانات وقت التشغيل باستخدام ThreadSanitizer)",
+  "head_left": "The OCaml Manual (دليل اللغة)",
+  "head_right": "Chapter 28 · Runtime detection of data races with ThreadSanitizer (الفصل الثامن والعشرون: الكشف عن تسابقات البيانات)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
   },
-  {
-   "template": "section",
-   "id": "ocaml-manual-ch28-index-p02",
-   "kicker": "الأداء",
-   "kicker_en": "Performance",
-   "title": "الثمن معروف",
-   "title_en": "A known price",
-   "items": [
-    "بطء كبير",
-    "وذاكرة أكثر",
-    "فلا تُستعمل في الإنتاج"
-   ],
-   "narration": "الثمن معروف: بطء كبير واستهلاك ذاكرة أعلى، لأنّ كل وصول يُسجَّل ويُحلَّل. ولهذا تُستعمل في الاختبار لا في الإنتاج، ويُختار لها اختبار يمرّ بالمسارات المتوازية الحقيقية.",
-   "duration": 19.334,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "ocaml-manual-ch28-index-p03",
-   "kicker": "الكاذب",
-   "kicker_en": "False results",
-   "title": "ما يفلت وما يُتّهم باطلًا",
-   "title_en": "Misses and accusations",
-   "items": [
-    "تسابق لا يُكشف",
-    "وتسابق يُبلَّغ عنه بلا ضرر",
-    "والاثنان يحتاجان قراءة"
-   ],
-   "narration": "الأداة قد تُفلت تسابقًا حقيقيًّا، وقد تُبلّغ عن تسابق لا ضرر منه. والاثنان يحتاجان قراءة لا تصديقًا أعمى: الأوّل يعني أنّ غياب التبليغ ليس براءة، والثاني يعني أنّ التبليغ ليس حكمًا.",
-   "duration": 19.752,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/ocaml-manual/ch28--index.md",
+    "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "ocaml-manual-ch28-index-p04",
-   "kicker": "الربط",
-   "kicker_en": "Linking",
-   "title": "إرشادات لا تُتجاوز",
-   "title_en": "Rules for linking",
-   "items": [
-    "ترتيب ربط معيّن",
-    "ومكتبة تُسبق غيرها",
-    "وتغيير في تسليم الإشارات"
-   ],
-   "narration": "الفصل يعطي إرشادات ربط لا تُتجاوز: ترتيب معيّن، ومكتبة تُسبق غيرها، وتغيير في طريقة تسليم الإشارات. ومن ربط بلا هذه الإرشادات حصل على أداة تعمل جزئيًّا، وهذا أسوأ من أداة لا تعمل.",
-   "duration": 20.913,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "ocaml-manual-ch28-index-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "المكتبة الأساسية",
-   "title_en": "29 The core library",
-   "byline": "الفصل التالي · المكتبة الأساسية",
-   "url": "/book/ocaml-manual/ch29/index/",
-   "note": "دليل لغة OCaml — Xavier Leroy, Damien Doligez, Alain Frisch, Jacques Garrigue, Didier Rémy, KC Sivaramakrishnan and Jérôme Vouillon, INRIA (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-SA 4.0",
-   "narration": "في الفصل القادم ننتقل إلى المكتبة الأساسية: الأنواع المدمجة والوحدة التي تُفتح تلقائيًّا في كل برنامج.",
-   "reveal_at": "auto",
-   "duration": 13.809
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch28-index-p01",
+      "kicker": "ما تفعله",
+      "kicker_en": "What it does",
+      "title": "تراقب الوصول المشترك",
+      "title_en": "Watching shared access",
+      "items": [
+        "تُسجّل كل قراءة وكتابة",
+        "وتبحث عن تسابق",
+        "حسب تعريف معلن"
+      ],
+      "narration": "الأداة تراقب الوصول المشترك إلى الذاكرة في وقت التشغيل: تُسجّل كل قراءة وكتابة، وتبحث عن تسابق حسب تعريف معلن. وهي تكشف ما لا تكشفه المراجعة، لأنّ التسابق يعتمد على ترتيب لا يظهر في الشيفرة.",
+      "duration": 21.549,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch28-index-p02",
+      "kicker": "الأداء",
+      "kicker_en": "Performance",
+      "title": "الثمن معروف",
+      "title_en": "A known price",
+      "items": [
+        "بطء كبير",
+        "وذاكرة أكثر",
+        "فلا تُستعمل في الإنتاج"
+      ],
+      "narration": "الثمن معروف: بطء كبير واستهلاك ذاكرة أعلى، لأنّ كل وصول يُسجَّل ويُحلَّل. ولهذا تُستعمل في الاختبار لا في الإنتاج، ويُختار لها اختبار يمرّ بالمسارات المتوازية الحقيقية.",
+      "duration": 19.334,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch28-index-p03",
+      "kicker": "الكاذب",
+      "kicker_en": "False results",
+      "title": "ما يفلت وما يُتّهم باطلًا",
+      "title_en": "Misses and accusations",
+      "items": [
+        "تسابق لا يُكشف",
+        "وتسابق يُبلَّغ عنه بلا ضرر",
+        "والاثنان يحتاجان قراءة"
+      ],
+      "narration": "الأداة قد تُفلت تسابقًا حقيقيًّا، وقد تُبلّغ عن تسابق لا ضرر منه. والاثنان يحتاجان قراءة لا تصديقًا أعمى: الأوّل يعني أنّ غياب التبليغ ليس براءة، والثاني يعني أنّ التبليغ ليس حكمًا.",
+      "duration": 19.752,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch28-index-p04",
+      "kicker": "الربط",
+      "kicker_en": "Linking",
+      "title": "إرشادات لا تُتجاوز",
+      "title_en": "Rules for linking",
+      "items": [
+        "ترتيب ربط معيّن",
+        "ومكتبة تُسبق غيرها",
+        "وتغيير في تسليم الإشارات"
+      ],
+      "narration": "الفصل يعطي إرشادات ربط لا تُتجاوز: ترتيب معيّن، ومكتبة تُسبق غيرها، وتغيير في طريقة تسليم الإشارات. ومن ربط بلا هذه الإرشادات حصل على أداة تعمل جزئيًّا، وهذا أسوأ من أداة لا تعمل.",
+      "duration": 20.913,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "ocaml-manual-ch28-index-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المكتبة الأساسية",
+      "title_en": "29 The core library",
+      "byline": "الفصل التالي · المكتبة الأساسية",
+      "url": "/book/ocaml-manual/ch29/index/",
+      "note": "دليل لغة OCaml — Xavier Leroy, Damien Doligez, Alain Frisch, Jacques Garrigue, Didier Rémy, KC Sivaramakrishnan and Jérôme Vouillon, INRIA · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 4.0)",
+      "narration": "في الفصل القادم ننتقل إلى المكتبة الأساسية: الأنواع المدمجة والوحدة التي تُفتح تلقائيًّا في كل برنامج.",
+      "reveal_at": "auto",
+      "duration": 13.809
+    }
+  ]
 }

@@ -1,231 +1,231 @@
 {
- "id": "mooc/part-14--3-finishing-the-game",
- "book": "mooc",
- "title": "Finishing the Game (إنهاء اللعبة)",
- "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
- "head_right": "Part 14 · Finishing the Game (الجزء 14 · إنهاء اللعبة)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 3.75
- },
- "scenes": [
-  {
-   "template": "title",
-   "id": "mooc-part-14-3-p01",
-   "eyebrow": "اللمسات الأخيرة",
-   "eyebrow_en": "The finishing touches",
-   "title": "إنهاء اللعبة",
-   "title_en": "Finishing the Game",
-   "title_px": 84,
-   "byline": "الجزء 14 · القسم الثالث · برمجة بايثون 2026",
-   "lede": "عدّاد حركات، ولعبة جديدة بمفتاح، ورسالة نجاح عند الحلّ.",
-   "stats": [
+  "id": "mooc/part-14--3-finishing-the-game",
+  "book": "mooc",
+  "title": "Finishing the Game (إنهاء اللعبة)",
+  "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+  "head_right": "Part 14 · Finishing the Game (الجزء 14 · إنهاء اللعبة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.75
+  },
+  "scenes": [
     {
-     "value": "3",
-     "label": "إضافات: عدّاد ومفاتيح ورسالة نجاح"
+      "template": "title",
+      "id": "mooc-part-14-3-p01",
+      "eyebrow": "اللمسات الأخيرة",
+      "eyebrow_en": "The finishing touches",
+      "title": "إنهاء اللعبة",
+      "title_en": "Finishing the Game",
+      "title_px": 84,
+      "byline": "الجزء 14 · القسم الثالث · برمجة بايثون 2026",
+      "lede": "عدّاد حركات، ولعبة جديدة بمفتاح، ورسالة نجاح عند الحلّ.",
+      "stats": [
+        {
+          "value": "3",
+          "label": "إضافات: عدّاد ومفاتيح ورسالة نجاح"
+        },
+        {
+          "value": "F2",
+          "label": "يبدأ لعبة جديدة، و Esc ينهيها"
+        },
+        {
+          "value": "2 و 6",
+          "label": "قيمتان تعنيان أن اللعبة لم تُحَل"
+        }
+      ],
+      "narration": "الروبوت يتحرّك ويدفع الصناديق، لكن اللعبة لم تنتهِ بعد. في هذا القسم نضيف ثلاث لمسات أخيرة: عدّادًا يعرض عدد الحركات، ومفاتيح لبدء لعبة جديدة وللخروج، ورسالة تهنئة عندما يحلّ اللاعب اللعبة.",
+      "reveal_at": "auto",
+      "duration": 20.4
     },
     {
-     "value": "F2",
-     "label": "يبدأ لعبة جديدة، و Esc ينهيها"
+      "template": "section",
+      "id": "mooc-part-14-3-p02",
+      "kicker": "الجزء 14 · القسم الثالث",
+      "kicker_en": "Part 14 · Section 3",
+      "title": "عدّاد الحركات",
+      "title_en": "Move counter",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "نترك تحت الشبكة صفًّا إضافيًا للنص",
+        "ونجهّز خطًّا لرسم العدد"
+      ],
+      "code": "self.window = pygame.display.set_mode(\n    (window_width, window_height + self.scale))\n\nself.game_font = pygame.font.SysFont(\n    \"Arial\", 24)",
+      "code_caption": "ارتفاع النافذة يزيد صفًّا، والخط Arial بحجم 24",
+      "narration": "العدّاد يعرض عدد الحركات قرب الحافة السفلية. لذلك نزيد ارتفاع النافذة بمقدار مربّع واحد ليتّسع للنص، وننشئ خطًّا لرسمه. وبهذا يمكن للاعب أن يسعى إلى الحلّ بأقل عدد من الحركات.",
+      "reveal_at": "auto",
+      "duration": 18.467
     },
     {
-     "value": "2 و 6",
-     "label": "قيمتان تعنيان أن اللعبة لم تُحَل"
+      "template": "section",
+      "id": "mooc-part-14-3-p03",
+      "kicker": "الجزء 14 · القسم الثالث",
+      "kicker_en": "Part 14 · Section 3",
+      "title": "العدّ والرسم",
+      "title_en": "Counting and drawing",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "نبدأ العدّاد بصفر مع كل لعبة جديدة",
+        "وكل حركة تزيده بمقدار واحد"
+      ],
+      "code": "self.moves = 0\n\nself.moves += 1",
+      "code_caption": "الأول في new_game، والثاني في move",
+      "narration": "العدّاد يبدأ بصفر في الطريقة new_game، وكل استدعاء للطريقة move يزيده بواحد. وفي كل مرة تُرسم النافذة، نرسم النص Moves ومعه هذا العدد في أسفل الشاشة.",
+      "reveal_at": "auto",
+      "duration": 18.433
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-14-3-p04",
+      "kicker": "الجزء 14 · القسم الثالث",
+      "kicker_en": "Part 14 · Section 3",
+      "title": "لعبة جديدة وخروج",
+      "title_en": "New game and exit",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "المفتاح F2 يبدأ لعبة جديدة",
+        "والمفتاح Esc ينهي البرنامج"
+      ],
+      "code": "if event.key == pygame.K_F2:\n    self.new_game()\nif event.key == pygame.K_ESCAPE:\n    exit()",
+      "code_caption": "كلاهما داخل check_events",
+      "narration": "أوامر لوحة المفاتيح سهلة التنفيذ. عند الضغط على F2 نستدعي الطريقة new_game فتبدأ لعبة نظيفة، وعند الضغط على Esc نستدعي exit فينتهي البرنامج. ونكتب هذين الأمرين على الشاشة ليراهما اللاعب.",
+      "reveal_at": "auto",
+      "duration": 21.467
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-14-3-p05",
+      "kicker": "الجزء 14 · القسم الثالث",
+      "kicker_en": "Part 14 · Section 3",
+      "title": "حلّ اللعبة",
+      "title_en": "Solving the game",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "القيمة 2 مربّع هدف فارغ",
+        "والقيمة 6 روبوت داخل هدف",
+        "لا قيمة منهما، إذن حُلّت اللعبة"
+      ],
+      "code": "def game_solved(self):\n    for y in range(self.height):\n        for x in range(self.width):\n            if self.map[y][x] in [2, 6]:\n                return False\n    return True",
+      "code_caption": "False إن بقي هدف فارغ، وإلا True",
+      "narration": "تُحَلّ اللعبة عندما يكون كل هدف مشغولًا بصندوق. تمرّ الطريقة game_solved على الشبكة، فإن وجدت مربّعًا قيمته اثنان أو ستة، أي هدفًا فارغًا، أعادت False. وإن لم تجد شيئًا من ذلك أعادت True.",
+      "reveal_at": "auto",
+      "duration": 18.5
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-14-3-p06",
+      "kicker": "الجزء 14 · القسم الثالث",
+      "kicker_en": "Part 14 · Section 3",
+      "title": "بعد الحلّ",
+      "title_en": "After the solve",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "إذا حُلّت اللعبة ظهرت رسالة تهنئة",
+        "ويتوقّف الروبوت عن الحركة"
+      ],
+      "code": "def move(self, move_y, move_x):\n    if self.game_solved():\n        return",
+      "code_caption": "هذا في بداية move، وتبقى الشبكة ظاهرة",
+      "narration": "عندما تُحَلّ اللعبة نعرض الرسالة في الطريقة draw_window. ولا نريد أن يستمر اللاعب في التحريك، فنضع في بداية move شرطًا يعيد فورًا إذا كانت اللعبة محلولة. وتبقى الشبكة ظاهرة بحالتها النهائية.",
+      "reveal_at": "auto",
+      "duration": 18.933
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-14-3-p07",
+      "kicker": "الجزء 14 · القسم الثالث",
+      "kicker_en": "Part 14 · Section 3",
+      "title": "تلميح للاختبار",
+      "title_en": "A hint for testing",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "الوصول إلى الحلّ لاختباره يتطلّب حلّ اللعبة",
+        "فنعدّل الطريقة تعديلًا مؤقتًا"
+      ],
+      "code": "def game_solved(self):\n    return True",
+      "code_caption": "اللعبة تبدو محلولة من أول لحظة",
+      "narration": "كيف نختبر لحظة الحلّ دون أن نحلّ اللعبة في كل مرة؟ نعدّل الطريقة game_solved مؤقتًا لتعيد True دائمًا. فنرى الرسالة فورًا، ونتأكد أن اللاعب لا يستطيع التحرّك، ثم نتراجع عن التعديل.",
+      "reveal_at": "auto",
+      "duration": 19.467
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-14-3-p08",
+      "kicker": "الجزء 14 · القسم الثالث",
+      "kicker_en": "Part 14 · Section 3",
+      "title": "لعبتك على GitHub",
+      "title_en": "Your game on GitHub",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "انتهت اللعبة، والمصدر على GitHub",
+        "وهو مكان لحفظ مشاريعك أيضًا",
+        "وأقصر حلّ ممكن موضوع في مقرّر بنى البيانات والخوارزميات"
+      ],
+      "narration": "انتهت اللعبة، ويمكنك تنزيل شيفرتها وصورها من GitHub. وهو مكان شائع لحفظ مشاريعك أنت، بنظام التحكم في الإصدارات git. وأما السؤال عن أقصر حلّ ممكن، فله جواب حسابي، وهو من موضوعات مقرّر بنى البيانات والخوارزميات.",
+      "reveal_at": "auto",
+      "duration": 20.933
+    },
+    {
+      "template": "takeaway",
+      "id": "mooc-part-14-3-p09",
+      "eyebrow": "ما يبقى معك",
+      "eyebrow_en": "What stays with you",
+      "title": "أربع نقاط أخيرة",
+      "title_en": "Four last points",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 16,
+      "items": [
+        "عدّاد يزيد مع كل حركة",
+        "مفتاح F2 للبدء ومفتاح Esc للخروج",
+        "وطريقة game_solved تفحص الشبكة وتوقف اللعبة",
+        "ومن أراد اختبارها عدّل الطريقة مؤقتًا"
+      ],
+      "narration": "خلاصة القسم أربع نقاط: عدّاد يزيد مع كل حركة، ومفتاحان للبدء من جديد وللخروج، وطريقة game_solved تفحص الشبكة وتوقف اللعبة عند الحلّ، وتعديل مؤقت يسهّل اختبار النهاية.",
+      "reveal_at": "auto",
+      "duration": 18.867
+    },
+    {
+      "template": "closing",
+      "id": "mooc-part-14-3-p10",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "لعبتك الخاصة",
+      "title_en": "Your Own Game",
+      "title_px": 84,
+      "byline": "الفيديو الرابع عشر · لعبتك الخاصة",
+      "url": "/book/mooc/part-14/4-your-own-game/",
+      "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
+      "narration": "اكتملت لعبة سوكوبان. في القسم التالي والأخير يأتي دورك: تصمّم لعبتك الخاصة وتبنيها بما تعلمته.",
+      "reveal_at": "auto",
+      "duration": 11.466
     }
-   ],
-   "narration": "الروبوت يتحرّك ويدفع الصناديق، لكن اللعبة لم تنتهِ بعد. في هذا القسم نضيف ثلاث لمسات أخيرة: عدّادًا يعرض عدد الحركات، ومفاتيح لبدء لعبة جديدة وللخروج، ورسالة تهنئة عندما يحلّ اللاعب اللعبة.",
-   "reveal_at": "auto",
-   "duration": 20.4
+  ],
+  "provenance": {
+    "page": "content/mooc/part-14--3-finishing-the-game.md",
+    "page_commit": "a35d18d166428b2c4b405ef6b14dfe841106d076",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "mooc-part-14-3-p02",
-   "kicker": "الجزء 14 · القسم الثالث",
-   "kicker_en": "Part 14 · Section 3",
-   "title": "عدّاد الحركات",
-   "title_en": "Move counter",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "نترك تحت الشبكة صفًّا إضافيًا للنص",
-    "ونجهّز خطًّا لرسم العدد"
-   ],
-   "code": "self.window = pygame.display.set_mode(\n    (window_width, window_height + self.scale))\n\nself.game_font = pygame.font.SysFont(\n    \"Arial\", 24)",
-   "code_caption": "ارتفاع النافذة يزيد صفًّا، والخط Arial بحجم 24",
-   "narration": "العدّاد يعرض عدد الحركات قرب الحافة السفلية. لذلك نزيد ارتفاع النافذة بمقدار مربّع واحد ليتّسع للنص، وننشئ خطًّا لرسمه. وبهذا يمكن للاعب أن يسعى إلى الحلّ بأقل عدد من الحركات.",
-   "reveal_at": "auto",
-   "duration": 18.467
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-14-3-p03",
-   "kicker": "الجزء 14 · القسم الثالث",
-   "kicker_en": "Part 14 · Section 3",
-   "title": "العدّ والرسم",
-   "title_en": "Counting and drawing",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "نبدأ العدّاد بصفر مع كل لعبة جديدة",
-    "وكل حركة تزيده بمقدار واحد"
-   ],
-   "code": "self.moves = 0\n\nself.moves += 1",
-   "code_caption": "الأول في new_game، والثاني في move",
-   "narration": "العدّاد يبدأ بصفر في الطريقة new_game، وكل استدعاء للطريقة move يزيده بواحد. وفي كل مرة تُرسم النافذة، نرسم النص Moves ومعه هذا العدد في أسفل الشاشة.",
-   "reveal_at": "auto",
-   "duration": 18.433
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-14-3-p04",
-   "kicker": "الجزء 14 · القسم الثالث",
-   "kicker_en": "Part 14 · Section 3",
-   "title": "لعبة جديدة وخروج",
-   "title_en": "New game and exit",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "المفتاح F2 يبدأ لعبة جديدة",
-    "والمفتاح Esc ينهي البرنامج"
-   ],
-   "code": "if event.key == pygame.K_F2:\n    self.new_game()\nif event.key == pygame.K_ESCAPE:\n    exit()",
-   "code_caption": "كلاهما داخل check_events",
-   "narration": "أوامر لوحة المفاتيح سهلة التنفيذ. عند الضغط على F2 نستدعي الطريقة new_game فتبدأ لعبة نظيفة، وعند الضغط على Esc نستدعي exit فينتهي البرنامج. ونكتب هذين الأمرين على الشاشة ليراهما اللاعب.",
-   "reveal_at": "auto",
-   "duration": 21.467
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-14-3-p05",
-   "kicker": "الجزء 14 · القسم الثالث",
-   "kicker_en": "Part 14 · Section 3",
-   "title": "حلّ اللعبة",
-   "title_en": "Solving the game",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "القيمة 2 مربّع هدف فارغ",
-    "والقيمة 6 روبوت داخل هدف",
-    "لا قيمة منهما، إذن حُلّت اللعبة"
-   ],
-   "code": "def game_solved(self):\n    for y in range(self.height):\n        for x in range(self.width):\n            if self.map[y][x] in [2, 6]:\n                return False\n    return True",
-   "code_caption": "False إن بقي هدف فارغ، وإلا True",
-   "narration": "تُحَلّ اللعبة عندما يكون كل هدف مشغولًا بصندوق. تمرّ الطريقة game_solved على الشبكة، فإن وجدت مربّعًا قيمته اثنان أو ستة، أي هدفًا فارغًا، أعادت False. وإن لم تجد شيئًا من ذلك أعادت True.",
-   "reveal_at": "auto",
-   "duration": 18.5
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-14-3-p06",
-   "kicker": "الجزء 14 · القسم الثالث",
-   "kicker_en": "Part 14 · Section 3",
-   "title": "بعد الحلّ",
-   "title_en": "After the solve",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "إذا حُلّت اللعبة ظهرت رسالة تهنئة",
-    "ويتوقّف الروبوت عن الحركة"
-   ],
-   "code": "def move(self, move_y, move_x):\n    if self.game_solved():\n        return",
-   "code_caption": "هذا في بداية move، وتبقى الشبكة ظاهرة",
-   "narration": "عندما تُحَلّ اللعبة نعرض الرسالة في الطريقة draw_window. ولا نريد أن يستمر اللاعب في التحريك، فنضع في بداية move شرطًا يعيد فورًا إذا كانت اللعبة محلولة. وتبقى الشبكة ظاهرة بحالتها النهائية.",
-   "reveal_at": "auto",
-   "duration": 18.933
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-14-3-p07",
-   "kicker": "الجزء 14 · القسم الثالث",
-   "kicker_en": "Part 14 · Section 3",
-   "title": "تلميح للاختبار",
-   "title_en": "A hint for testing",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "الوصول إلى الحلّ لاختباره يتطلّب حلّ اللعبة",
-    "فنعدّل الطريقة تعديلًا مؤقتًا"
-   ],
-   "code": "def game_solved(self):\n    return True",
-   "code_caption": "اللعبة تبدو محلولة من أول لحظة",
-   "narration": "كيف نختبر لحظة الحلّ دون أن نحلّ اللعبة في كل مرة؟ نعدّل الطريقة game_solved مؤقتًا لتعيد True دائمًا. فنرى الرسالة فورًا، ونتأكد أن اللاعب لا يستطيع التحرّك، ثم نتراجع عن التعديل.",
-   "reveal_at": "auto",
-   "duration": 19.467
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-14-3-p08",
-   "kicker": "الجزء 14 · القسم الثالث",
-   "kicker_en": "Part 14 · Section 3",
-   "title": "لعبتك على GitHub",
-   "title_en": "Your game on GitHub",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "انتهت اللعبة، والمصدر على GitHub",
-    "وهو مكان لحفظ مشاريعك أيضًا",
-    "وأقصر حلّ ممكن موضوع في مقرّر بنى البيانات والخوارزميات"
-   ],
-   "narration": "انتهت اللعبة، ويمكنك تنزيل شيفرتها وصورها من GitHub. وهو مكان شائع لحفظ مشاريعك أنت، بنظام التحكم في الإصدارات git. وأما السؤال عن أقصر حلّ ممكن، فله جواب حسابي، وهو من موضوعات مقرّر بنى البيانات والخوارزميات.",
-   "reveal_at": "auto",
-   "duration": 20.933
-  },
-  {
-   "template": "takeaway",
-   "id": "mooc-part-14-3-p09",
-   "eyebrow": "ما يبقى معك",
-   "eyebrow_en": "What stays with you",
-   "title": "أربع نقاط أخيرة",
-   "title_en": "Four last points",
-   "title_px": 76,
-   "item_px": 34,
-   "item_pad": 16,
-   "items": [
-    "عدّاد يزيد مع كل حركة",
-    "مفتاح F2 للبدء ومفتاح Esc للخروج",
-    "وطريقة game_solved تفحص الشبكة وتوقف اللعبة",
-    "ومن أراد اختبارها عدّل الطريقة مؤقتًا"
-   ],
-   "narration": "خلاصة القسم أربع نقاط: عدّاد يزيد مع كل حركة، ومفتاحان للبدء من جديد وللخروج، وطريقة game_solved تفحص الشبكة وتوقف اللعبة عند الحلّ، وتعديل مؤقت يسهّل اختبار النهاية.",
-   "reveal_at": "auto",
-   "duration": 18.867
-  },
-  {
-   "template": "closing",
-   "id": "mooc-part-14-3-p10",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "لعبتك الخاصة",
-   "title_en": "Your Own Game",
-   "title_px": 84,
-   "byline": "الفيديو الرابع عشر · لعبتك الخاصة",
-   "url": "/book/mooc/part-14/4-your-own-game/",
-   "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "narration": "اكتملت لعبة سوكوبان. في القسم التالي والأخير يأتي دورك: تصمّم لعبتك الخاصة وتبنيها بما تعلمته.",
-   "reveal_at": "auto",
-   "duration": 11.466
-  }
- ],
- "provenance": {
-  "page": "content/mooc/part-14--3-finishing-the-game.md",
-  "page_commit": "a35d18d166428b2c4b405ef6b14dfe841106d076",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

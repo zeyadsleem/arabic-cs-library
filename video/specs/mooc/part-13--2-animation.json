@@ -1,211 +1,211 @@
 {
- "id": "mooc/part-13--2-animation",
- "book": "mooc",
- "title": "Animation (التحريك)",
- "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
- "head_right": "Part 13 · Animation (الجزء 13 · التحريك)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 5.6
- },
- "scenes": [
-  {
-   "template": "title",
-   "id": "mooc-part-13-2-p01",
-   "eyebrow": "الحركة تُصنع بتكرار الرسم",
-   "eyebrow_en": "Movement from repeated drawing",
-   "title": "التحريك",
-   "title_en": "Animation",
-   "title_px": 96,
-   "byline": "الجزء 13 · القسم الثاني · برمجة بايثون 2026",
-   "lede": "الصورة نفسها تُرسم في مواضع مختلفة بسرعة، فتظهر على الشاشة كأنها تتحرك.",
-   "stats": [
+  "id": "mooc/part-13--2-animation",
+  "book": "mooc",
+  "title": "Animation (التحريك)",
+  "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+  "head_right": "Part 13 · Animation (الجزء 13 · التحريك)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 5.6
+  },
+  "scenes": [
     {
-     "value": "60",
-     "label": "إطارًا في الثانية"
+      "template": "title",
+      "id": "mooc-part-13-2-p01",
+      "eyebrow": "الحركة تُصنع بتكرار الرسم",
+      "eyebrow_en": "Movement from repeated drawing",
+      "title": "التحريك",
+      "title_en": "Animation",
+      "title_px": 96,
+      "byline": "الجزء 13 · القسم الثاني · برمجة بايثون 2026",
+      "lede": "الصورة نفسها تُرسم في مواضع مختلفة بسرعة، فتظهر على الشاشة كأنها تتحرك.",
+      "stats": [
+        {
+          "value": "60",
+          "label": "إطارًا في الثانية"
+        },
+        {
+          "value": "1",
+          "label": "بكسل في كل تكرار"
+        },
+        {
+          "value": "2π",
+          "label": "الدورة الكاملة بالراديان"
+        }
+      ],
+      "narration": "الحركة على الشاشة ليست أكثر من صورة تُرسم في مواضع مختلفة بسرعة. في هذا القسم نحرّك الروبوت من اليسار إلى اليمين، ثم نجعله يرتدّ عن الجدار، ثم نديره في دائرة حول مركز النافذة.",
+      "reveal_at": "auto",
+      "duration": 19.733
     },
     {
-     "value": "1",
-     "label": "بكسل في كل تكرار"
+      "template": "section",
+      "id": "mooc-part-13-2-p02",
+      "kicker": "الجزء 13 · القسم الثاني",
+      "kicker_en": "Part 13 · Section 2",
+      "title": "موقع الصورة",
+      "title_en": "Where the image is",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "x و y هما الزاوية العليا اليسرى للصورة",
+        "نبدأ من الصفر ثم نغيّر القيمة في كل تكرار"
+      ],
+      "code": "x = 0\ny = 0",
+      "code_caption": "متغيّران نتتبّع بهما الموقع",
+      "narration": "لنتتبّع موقع الصورة نحتاج متغيّرين: x و y لزاوية الصورة العليا اليسرى. نبدأ من الصفر، ثم نغيّر القيمة في كل تكرار، فتتحرك الصورة على الشاشة.",
+      "reveal_at": "auto",
+      "duration": 15.967
     },
     {
-     "value": "2π",
-     "label": "الدورة الكاملة بالراديان"
+      "template": "section",
+      "id": "mooc-part-13-2-p03",
+      "kicker": "الجزء 13 · القسم الثاني",
+      "kicker_en": "Part 13 · Section 2",
+      "title": "الساعة",
+      "title_en": "The clock",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "ننشئها مرة واحدة قبل الحلقة",
+        "و tick في نهاية كل تكرار تحدّد السرعة"
+      ],
+      "code": "clock = pygame.time.Clock()",
+      "code_caption": "أداة ضبط سرعة التحريك",
+      "narration": "الساعة أداة تضبط سرعة التحريك. ننشئها مرة واحدة قبل الحلقة، ثم نستدعي tick في نهاية كل تكرار، فتُنفَّذ الحلقة بالعدد الذي نطلبه من المرات في الثانية.",
+      "reveal_at": "auto",
+      "duration": 16.567
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-13-2-p04",
+      "kicker": "الجزء 13 · القسم الثاني",
+      "kicker_en": "Part 13 · Section 2",
+      "title": "رسم كل إطار",
+      "title_en": "Drawing each frame",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "fill يمحو ما قبلها في كل إطار",
+        "ثم blit في الموقع الحالي، ثم flip"
+      ],
+      "code": "window.fill((0, 0, 0))\nwindow.blit(robot, (x, y))\npygame.display.flip()",
+      "code_caption": "ثلاثة أسطر تتكرّر مع كل إطار",
+      "narration": "في كل إطار نملأ النافذة بالأسود، ثم نرسم الصورة في موقعها الحالي، ثم نُظهر النتيجة بـ flip. والملء أولًا ضروري، وإلا تراكمت الصور القديمة فوق بعضها وبدت الصورة كأنها تترك أثرًا.",
+      "reveal_at": "auto",
+      "duration": 18.633
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-13-2-p05",
+      "kicker": "الجزء 13 · القسم الثاني",
+      "kicker_en": "Part 13 · Section 2",
+      "title": "خطوة في كل تكرار",
+      "title_en": "One step per iteration",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "x += 1 ينقل الصورة بكسلًا واحدًا",
+        "و 60 مع tick تعني ستين بكسلًا في الثانية"
+      ],
+      "code": "x += 1\nclock.tick(60)",
+      "code_caption": "بلا الساعة تعتمد السرعة على الحاسوب",
+      "narration": "ننقل الصورة بخطوة واحدة كل تكرار: x += 1. ومع tick 60 تصير الخطوة ستين بكسلًا في الثانية. ولو حذفنا الساعة لجرت الحركة بسرعة حاسوبك، فتختلف من جهاز إلى جهاز، ولهذا لا بد منها.",
+      "reveal_at": "auto",
+      "duration": 21.867
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-13-2-p06",
+      "kicker": "الجزء 13 · القسم الثاني",
+      "kicker_en": "Part 13 · Section 2",
+      "title": "الارتداد عن الجدار",
+      "title_en": "Bouncing off a wall",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "velocity يحدّد الاتجاه: موجب يمينًا وسالب يسارًا",
+        "نعكسه عند كل حافة"
+      ],
+      "code": "x += velocity\nif velocity > 0 and x+robot.get_width() >= 640:\n    velocity = -velocity\nif velocity < 0 and x <= 0:\n    velocity = -velocity",
+      "code_caption": "بدل الواحد نضيف الاتجاه نفسه",
+      "narration": "لجعل الروبوت يرتدّ عن الجدار نحتاج متغيّر اتجاه اسمه velocity. نضيفه إلى x بدل الواحد، ونعكسه عند الحافة: إذا كان موجبًا وبلغت حافة الصورة اليمنى 640 صار سالبًا، وإذا كان سالبًا ووصل x إلى الصفر صار موجبًا من جديد.",
+      "reveal_at": "auto",
+      "duration": 24.2
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-13-2-p07",
+      "kicker": "الجزء 13 · القسم الثاني",
+      "kicker_en": "Part 13 · Section 2",
+      "title": "الدوران في دائرة",
+      "title_en": "Rotating in a circle",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "جيب التمام يعطي البعد الأفقي، والجيب العمودي",
+        "والزاوية تكبر في كل تكرار"
+      ],
+      "code": "x = 320+math.cos(angle)*100-robot.get_width()/2\ny = 240+math.sin(angle)*100-robot.get_height()/2",
+      "code_caption": "نصف قطر 100 حول مركز النافذة",
+      "narration": "وللدوران في دائرة نحتاج مثلثات. الزاوية تكبر في كل تكرار، ونحسب الموضع من مركز النافذة: جيب التمام يعطي البعد الأفقي، والجيب يعطي البعد العمودي، مضروبين في نصف القطر مئة. ثم نطرح نصف عرض الصورة لنضع مركزها على الدائرة.",
+      "reveal_at": "auto",
+      "duration": 25.033
+    },
+    {
+      "template": "takeaway",
+      "id": "mooc-part-13-2-p08",
+      "eyebrow": "ما يبقى معك",
+      "eyebrow_en": "What stays with you",
+      "title": "ثلاث خطوات تصنع الحركة",
+      "title_en": "Three steps make movement",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 16,
+      "items": [
+        "موقع يتغيّر في كل تكرار",
+        "ساعة تحدّد عدد التكرارات في الثانية",
+        "رسم كامل في كل إطار: fill ثم blit ثم flip",
+        "عند الحافة نعكس velocity، وبالجيب وجيب التمام ندور"
+      ],
+      "narration": "الحركة إذن ثلاث خطوات: موقع يتغيّر في كل تكرار، وساعة تضبط عدد التكرارات في الثانية، وإعادة رسم كاملة في كل إطار. وبالارتداد تعكس الاتجاه عند الحافة، وبالجيب وجيب التمام تتحرك في دائرة.",
+      "reveal_at": "auto",
+      "duration": 22.767
+    },
+    {
+      "template": "closing",
+      "id": "mooc-part-13-2-p09",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الأحداث",
+      "title_en": "Events",
+      "title_px": 84,
+      "byline": "الفيديو الثالث عشر · الأحداث",
+      "url": "/book/mooc/part-13/3-events/",
+      "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
+      "narration": "الآن تعرف كيف تتحرك الصور. في القسم التالي نستمع إلى المستخدم: نقرأ ضغطات المفاتيح والنقر بالفأرة، ونجعل الحركة تتغيّر بسببها.",
+      "reveal_at": "auto",
+      "duration": 15.233
     }
-   ],
-   "narration": "الحركة على الشاشة ليست أكثر من صورة تُرسم في مواضع مختلفة بسرعة. في هذا القسم نحرّك الروبوت من اليسار إلى اليمين، ثم نجعله يرتدّ عن الجدار، ثم نديره في دائرة حول مركز النافذة.",
-   "reveal_at": "auto",
-   "duration": 19.733
+  ],
+  "provenance": {
+    "page": "content/mooc/part-13--2-animation.md",
+    "page_commit": "a35d18d166428b2c4b405ef6b14dfe841106d076",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "mooc-part-13-2-p02",
-   "kicker": "الجزء 13 · القسم الثاني",
-   "kicker_en": "Part 13 · Section 2",
-   "title": "موقع الصورة",
-   "title_en": "Where the image is",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "x و y هما الزاوية العليا اليسرى للصورة",
-    "نبدأ من الصفر ثم نغيّر القيمة في كل تكرار"
-   ],
-   "code": "x = 0\ny = 0",
-   "code_caption": "متغيّران نتتبّع بهما الموقع",
-   "narration": "لنتتبّع موقع الصورة نحتاج متغيّرين: x و y لزاوية الصورة العليا اليسرى. نبدأ من الصفر، ثم نغيّر القيمة في كل تكرار، فتتحرك الصورة على الشاشة.",
-   "reveal_at": "auto",
-   "duration": 15.967
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-13-2-p03",
-   "kicker": "الجزء 13 · القسم الثاني",
-   "kicker_en": "Part 13 · Section 2",
-   "title": "الساعة",
-   "title_en": "The clock",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "ننشئها مرة واحدة قبل الحلقة",
-    "و tick في نهاية كل تكرار تحدّد السرعة"
-   ],
-   "code": "clock = pygame.time.Clock()",
-   "code_caption": "أداة ضبط سرعة التحريك",
-   "narration": "الساعة أداة تضبط سرعة التحريك. ننشئها مرة واحدة قبل الحلقة، ثم نستدعي tick في نهاية كل تكرار، فتُنفَّذ الحلقة بالعدد الذي نطلبه من المرات في الثانية.",
-   "reveal_at": "auto",
-   "duration": 16.567
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-13-2-p04",
-   "kicker": "الجزء 13 · القسم الثاني",
-   "kicker_en": "Part 13 · Section 2",
-   "title": "رسم كل إطار",
-   "title_en": "Drawing each frame",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "fill يمحو ما قبلها في كل إطار",
-    "ثم blit في الموقع الحالي، ثم flip"
-   ],
-   "code": "window.fill((0, 0, 0))\nwindow.blit(robot, (x, y))\npygame.display.flip()",
-   "code_caption": "ثلاثة أسطر تتكرّر مع كل إطار",
-   "narration": "في كل إطار نملأ النافذة بالأسود، ثم نرسم الصورة في موقعها الحالي، ثم نُظهر النتيجة بـ flip. والملء أولًا ضروري، وإلا تراكمت الصور القديمة فوق بعضها وبدت الصورة كأنها تترك أثرًا.",
-   "reveal_at": "auto",
-   "duration": 18.633
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-13-2-p05",
-   "kicker": "الجزء 13 · القسم الثاني",
-   "kicker_en": "Part 13 · Section 2",
-   "title": "خطوة في كل تكرار",
-   "title_en": "One step per iteration",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "x += 1 ينقل الصورة بكسلًا واحدًا",
-    "و 60 مع tick تعني ستين بكسلًا في الثانية"
-   ],
-   "code": "x += 1\nclock.tick(60)",
-   "code_caption": "بلا الساعة تعتمد السرعة على الحاسوب",
-   "narration": "ننقل الصورة بخطوة واحدة كل تكرار: x += 1. ومع tick 60 تصير الخطوة ستين بكسلًا في الثانية. ولو حذفنا الساعة لجرت الحركة بسرعة حاسوبك، فتختلف من جهاز إلى جهاز، ولهذا لا بد منها.",
-   "reveal_at": "auto",
-   "duration": 21.867
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-13-2-p06",
-   "kicker": "الجزء 13 · القسم الثاني",
-   "kicker_en": "Part 13 · Section 2",
-   "title": "الارتداد عن الجدار",
-   "title_en": "Bouncing off a wall",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "velocity يحدّد الاتجاه: موجب يمينًا وسالب يسارًا",
-    "نعكسه عند كل حافة"
-   ],
-   "code": "x += velocity\nif velocity > 0 and x+robot.get_width() >= 640:\n    velocity = -velocity\nif velocity < 0 and x <= 0:\n    velocity = -velocity",
-   "code_caption": "بدل الواحد نضيف الاتجاه نفسه",
-   "narration": "لجعل الروبوت يرتدّ عن الجدار نحتاج متغيّر اتجاه اسمه velocity. نضيفه إلى x بدل الواحد، ونعكسه عند الحافة: إذا كان موجبًا وبلغت حافة الصورة اليمنى 640 صار سالبًا، وإذا كان سالبًا ووصل x إلى الصفر صار موجبًا من جديد.",
-   "reveal_at": "auto",
-   "duration": 24.2
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-13-2-p07",
-   "kicker": "الجزء 13 · القسم الثاني",
-   "kicker_en": "Part 13 · Section 2",
-   "title": "الدوران في دائرة",
-   "title_en": "Rotating in a circle",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "جيب التمام يعطي البعد الأفقي، والجيب العمودي",
-    "والزاوية تكبر في كل تكرار"
-   ],
-   "code": "x = 320+math.cos(angle)*100-robot.get_width()/2\ny = 240+math.sin(angle)*100-robot.get_height()/2",
-   "code_caption": "نصف قطر 100 حول مركز النافذة",
-   "narration": "وللدوران في دائرة نحتاج مثلثات. الزاوية تكبر في كل تكرار، ونحسب الموضع من مركز النافذة: جيب التمام يعطي البعد الأفقي، والجيب يعطي البعد العمودي، مضروبين في نصف القطر مئة. ثم نطرح نصف عرض الصورة لنضع مركزها على الدائرة.",
-   "reveal_at": "auto",
-   "duration": 25.033
-  },
-  {
-   "template": "takeaway",
-   "id": "mooc-part-13-2-p08",
-   "eyebrow": "ما يبقى معك",
-   "eyebrow_en": "What stays with you",
-   "title": "ثلاث خطوات تصنع الحركة",
-   "title_en": "Three steps make movement",
-   "title_px": 76,
-   "item_px": 34,
-   "item_pad": 16,
-   "items": [
-    "موقع يتغيّر في كل تكرار",
-    "ساعة تحدّد عدد التكرارات في الثانية",
-    "رسم كامل في كل إطار: fill ثم blit ثم flip",
-    "عند الحافة نعكس velocity، وبالجيب وجيب التمام ندور"
-   ],
-   "narration": "الحركة إذن ثلاث خطوات: موقع يتغيّر في كل تكرار، وساعة تضبط عدد التكرارات في الثانية، وإعادة رسم كاملة في كل إطار. وبالارتداد تعكس الاتجاه عند الحافة، وبالجيب وجيب التمام تتحرك في دائرة.",
-   "reveal_at": "auto",
-   "duration": 22.767
-  },
-  {
-   "template": "closing",
-   "id": "mooc-part-13-2-p09",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "الأحداث",
-   "title_en": "Events",
-   "title_px": 84,
-   "byline": "الفيديو الثالث عشر · الأحداث",
-   "url": "/book/mooc/part-13/3-events/",
-   "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "narration": "الآن تعرف كيف تتحرك الصور. في القسم التالي نستمع إلى المستخدم: نقرأ ضغطات المفاتيح والنقر بالفأرة، ونجعل الحركة تتغيّر بسببها.",
-   "reveal_at": "auto",
-   "duration": 15.233
-  }
- ],
- "provenance": {
-  "page": "content/mooc/part-13--2-animation.md",
-  "page_commit": "a35d18d166428b2c4b405ef6b14dfe841106d076",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

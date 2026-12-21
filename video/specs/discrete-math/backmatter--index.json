@@ -1,164 +1,164 @@
 {
- "id": "discrete-math/backmatter--index",
- "book": "discrete-math",
- "title": "Backmatter (ملاحق)",
- "head_left": "Discrete Mathematics (الرياضيات المتقطعة)",
- "head_right": "Chapter 6 · Backmatter (الفصل السادس · ملاحق)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 2.403
- },
- "provenance": {
-  "page": "content/discrete-math/backmatter--index.md",
-  "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "title",
-   "id": "discrete-math-backmatter--index-p01",
-   "eyebrow": "Discrete Mathematics: An Open Introduction",
-   "eyebrow_en": "",
-   "title": "ملاحق",
-   "title_en": "Backmatter",
-   "title_px": 104,
-   "byline": "الفصل السادس · ملاحق · أوسكار ليفن",
-   "lede": "موضوعان إضافيان يكمّلان الكتاب: الدوال المولّدة، ومقدمة في نظرية الأعداد.",
-   "stats": [
+  "id": "discrete-math/backmatter--index",
+  "book": "discrete-math",
+  "title": "Backmatter (ملاحق)",
+  "head_left": "Discrete Mathematics (الرياضيات المتقطعة)",
+  "head_right": "Chapter 6 · Backmatter (الفصل السادس · ملاحق)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 2.403
+  },
+  "provenance": {
+    "page": "content/discrete-math/backmatter--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
     {
-     "value": "2",
-     "label": "موضوعان"
+      "template": "title",
+      "id": "discrete-math-backmatter--index-p01",
+      "eyebrow": "Discrete Mathematics: An Open Introduction",
+      "eyebrow_en": "",
+      "title": "ملاحق",
+      "title_en": "Backmatter",
+      "title_px": 104,
+      "byline": "الفصل السادس · ملاحق · أوسكار ليفن",
+      "lede": "موضوعان إضافيان يكمّلان الكتاب: الدوال المولّدة، ومقدمة في نظرية الأعداد.",
+      "stats": [
+        {
+          "value": "2",
+          "label": "موضوعان"
+        },
+        {
+          "value": "6",
+          "label": "فصل"
+        },
+        {
+          "value": "44",
+          "label": "صفحة"
+        }
+      ],
+      "reveal_at": "auto",
+      "duration": 26.9,
+      "narration": "ننتقل إلى ملاحق الكتاب: موضوعان إضافيان يكمّلان ما سبق. الأول الدوال المولّدة، وهي أداة لمعالجة المتتاليات بتحويلها إلى دالة واحدة. والثاني مقدمة في نظرية الأعداد، حيث نتوقف لفحص الأعداد الطبيعية نفسها بعد أن استعملناها أداةً."
     },
     {
-     "value": "6",
-     "label": "فصل"
+      "template": "section",
+      "id": "discrete-math-backmatter--index-p02",
+      "kicker": "الغرض",
+      "title": "ما هذه الملاحق",
+      "title_en": "What these appendices are",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "موضوعات إضافية",
+        "تكمّل ما سبق",
+        "لا تفترض ترتيبًا صارمًا"
+      ],
+      "narration": "هذه الملاحق موضوعات إضافية تكمّل ما سبق في الكتاب. فليست فصولًا في التسلسل، لكنها تفترض الأدوات التي بُنيت: العدّ والمتتاليات والمجموعات. فمن قرأها بلا ما قبلها وجدها صعبة، ومن قرأها بعده وجدها مكمّلة. فاعرف موضعها في الخريطة.",
+      "reveal_at": "auto",
+      "duration": 28.5,
+      "kicker_en": "Purpose"
     },
     {
-     "value": "44",
-     "label": "صفحة"
+      "template": "section",
+      "id": "discrete-math-backmatter--index-p03",
+      "kicker": "الأول",
+      "title": "الدوال المولّدة",
+      "title_en": "Generating functions",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "متتالية تُمثَّل بدالة",
+        "فتُعالج بها المسائل",
+        "وأداة قوية في العدّ"
+      ],
+      "narration": "الموضوع الأول الدوال المولّدة: أداة بالغة القوة تُستخدم لمعالجة المتتاليات. وفكرتها أن ننظر إلى دالة واحدة ترمّز المتتالية بدل النظر إلى متتالية لا نهائية. فالأداة تنقل المسألة من العدّ إلى الجبر. وهذا تحويل يبدو غريبًا أول مرة ثم يصير طبيعيًّا.",
+      "reveal_at": "auto",
+      "duration": 30.8,
+      "kicker_en": "The first"
+    },
+    {
+      "template": "section",
+      "id": "discrete-math-backmatter--index-p04",
+      "kicker": "الثاني",
+      "title": "نظرية الأعداد",
+      "title_en": "Number theory",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الأعداد الطبيعية أداة",
+        "فنتفحصها هي",
+        "والقسمة والأولية"
+      ],
+      "narration": "الموضوع الثاني مقدمة في نظرية الأعداد. استخدمنا الأعداد الطبيعية أداةً لحل المسائل، لأننا تعاملنا دائمًا مع عدد صحيح من الأشياء. والآن نتوقف لنفحص هذه الأداة نفسها: ما الاكتشافات الرياضية التي يمكن التوصل إليها عن الأعداد الطبيعية؟ فهذا سؤال نظرية الأعداد.",
+      "reveal_at": "auto",
+      "duration": 30.8,
+      "kicker_en": "The second"
+    },
+    {
+      "template": "section",
+      "id": "discrete-math-backmatter--index-p05",
+      "kicker": "الترتيب",
+      "title": "بأيّهما تبدأ",
+      "title_en": "Which to read first",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الدوال المولّدة تحتاج العدّ",
+        "ونظرية الأعداد تحتاج القسمة",
+        "فابدأ بما تعرفه"
+      ],
+      "narration": "الملحقان لا يترتّب أحدهما على الآخر، فابدأ بما تعرفه أكثر. فالدوال المولّدة تفترض راحة مع العدّ والمتتاليات، ونظرية الأعداد تفترض راحة مع القسمة والباقي. فمن كان أقوى في العدّ بدأ بالأول، ومن كان أقوى في الحساب بدأ بالثاني. والكتاب لا يفرض ترتيبًا.",
+      "reveal_at": "auto",
+      "duration": 32.0,
+      "kicker_en": "Order"
+    },
+    {
+      "template": "takeaway",
+      "id": "discrete-math-backmatter--index-p06",
+      "eyebrow": "خلاصة القسم",
+      "eyebrow_en": "What stays with you",
+      "title": "ملحقان لا فصلان",
+      "title_en": "Two appendices, not chapters",
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "الدوال المولّدة",
+        "ونظرية الأعداد",
+        "يكمّلان ما سبق"
+      ],
+      "narration": "الخلاصة: الملاحق موضوعان إضافيان يكمّلان الكتاب: الدوال المولّدة لمعالجة المتتاليات، ونظرية الأعداد لفحص الأعداد الطبيعية نفسها. وكلاهما يفترض ما سبق ولا يفرض ترتيبًا بينهما. فاقرأ ما يناسب أدواتك.",
+      "reveal_at": "auto",
+      "duration": 21.5
+    },
+    {
+      "template": "closing",
+      "id": "discrete-math-backmatter--index-p07",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الدوال المولِّدة",
+      "title_en": "Generating Functions",
+      "title_px": 92,
+      "byline": "القسم التالي · الدوال المولِّدة",
+      "url": "/book/discrete-math/backmatter/secaddtops-genfun/",
+      "note": "الرياضيات المتقطعة: مقدمة مفتوحة — Oscar Levin · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
+      "narration": "في القسم التالي الدوال المولِّدة.",
+      "reveal_at": "auto",
+      "duration": 18
     }
-   ],
-   "reveal_at": "auto",
-   "duration": 26.9,
-   "narration": "ننتقل إلى ملاحق الكتاب: موضوعان إضافيان يكمّلان ما سبق. الأول الدوال المولّدة، وهي أداة لمعالجة المتتاليات بتحويلها إلى دالة واحدة. والثاني مقدمة في نظرية الأعداد، حيث نتوقف لفحص الأعداد الطبيعية نفسها بعد أن استعملناها أداةً."
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-backmatter--index-p02",
-   "kicker": "الغرض",
-   "title": "ما هذه الملاحق",
-   "title_en": "What these appendices are",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "موضوعات إضافية",
-    "تكمّل ما سبق",
-    "لا تفترض ترتيبًا صارمًا"
-   ],
-   "narration": "هذه الملاحق موضوعات إضافية تكمّل ما سبق في الكتاب. فليست فصولًا في التسلسل، لكنها تفترض الأدوات التي بُنيت: العدّ والمتتاليات والمجموعات. فمن قرأها بلا ما قبلها وجدها صعبة، ومن قرأها بعده وجدها مكمّلة. فاعرف موضعها في الخريطة.",
-   "reveal_at": "auto",
-   "duration": 28.5,
-   "kicker_en": "Purpose"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-backmatter--index-p03",
-   "kicker": "الأول",
-   "title": "الدوال المولّدة",
-   "title_en": "Generating functions",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "متتالية تُمثَّل بدالة",
-    "فتُعالج بها المسائل",
-    "وأداة قوية في العدّ"
-   ],
-   "narration": "الموضوع الأول الدوال المولّدة: أداة بالغة القوة تُستخدم لمعالجة المتتاليات. وفكرتها أن ننظر إلى دالة واحدة ترمّز المتتالية بدل النظر إلى متتالية لا نهائية. فالأداة تنقل المسألة من العدّ إلى الجبر. وهذا تحويل يبدو غريبًا أول مرة ثم يصير طبيعيًّا.",
-   "reveal_at": "auto",
-   "duration": 30.8,
-   "kicker_en": "The first"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-backmatter--index-p04",
-   "kicker": "الثاني",
-   "title": "نظرية الأعداد",
-   "title_en": "Number theory",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "الأعداد الطبيعية أداة",
-    "فنتفحصها هي",
-    "والقسمة والأولية"
-   ],
-   "narration": "الموضوع الثاني مقدمة في نظرية الأعداد. استخدمنا الأعداد الطبيعية أداةً لحل المسائل، لأننا تعاملنا دائمًا مع عدد صحيح من الأشياء. والآن نتوقف لنفحص هذه الأداة نفسها: ما الاكتشافات الرياضية التي يمكن التوصل إليها عن الأعداد الطبيعية؟ فهذا سؤال نظرية الأعداد.",
-   "reveal_at": "auto",
-   "duration": 30.8,
-   "kicker_en": "The second"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-backmatter--index-p05",
-   "kicker": "الترتيب",
-   "title": "بأيّهما تبدأ",
-   "title_en": "Which to read first",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "الدوال المولّدة تحتاج العدّ",
-    "ونظرية الأعداد تحتاج القسمة",
-    "فابدأ بما تعرفه"
-   ],
-   "narration": "الملحقان لا يترتّب أحدهما على الآخر، فابدأ بما تعرفه أكثر. فالدوال المولّدة تفترض راحة مع العدّ والمتتاليات، ونظرية الأعداد تفترض راحة مع القسمة والباقي. فمن كان أقوى في العدّ بدأ بالأول، ومن كان أقوى في الحساب بدأ بالثاني. والكتاب لا يفرض ترتيبًا.",
-   "reveal_at": "auto",
-   "duration": 32.0,
-   "kicker_en": "Order"
-  },
-  {
-   "template": "takeaway",
-   "id": "discrete-math-backmatter--index-p06",
-   "eyebrow": "خلاصة القسم",
-   "eyebrow_en": "What stays with you",
-   "title": "ملحقان لا فصلان",
-   "title_en": "Two appendices, not chapters",
-   "item_px": 38,
-   "item_pad": 20,
-   "items": [
-    "الدوال المولّدة",
-    "ونظرية الأعداد",
-    "يكمّلان ما سبق"
-   ],
-   "narration": "الخلاصة: الملاحق موضوعان إضافيان يكمّلان الكتاب: الدوال المولّدة لمعالجة المتتاليات، ونظرية الأعداد لفحص الأعداد الطبيعية نفسها. وكلاهما يفترض ما سبق ولا يفرض ترتيبًا بينهما. فاقرأ ما يناسب أدواتك.",
-   "reveal_at": "auto",
-   "duration": 21.5
-  },
-  {
-   "template": "closing",
-   "id": "discrete-math-backmatter--index-p07",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "الدوال المولِّدة",
-   "title_en": "Generating Functions",
-   "title_px": 92,
-   "byline": "القسم التالي · الدوال المولِّدة",
-   "url": "/book/discrete-math/backmatter/secaddtops-genfun/",
-   "note": "الرياضيات المتقطعة: مقدمة مفتوحة — Oscar Levin (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "narration": "في القسم التالي الدوال المولِّدة.",
-   "reveal_at": "auto",
-   "duration": 18
-  }
- ]
+  ]
 }

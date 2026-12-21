@@ -1,118 +1,118 @@
 {
- "id": "mathematics-for-cs/19-1-rv-examples",
- "book": "mathematics-for-cs",
- "title": "Random Variable Examples (أمثلة على المتغيّرات العشوائية)",
- "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
- "head_right": "Chapter 19 · Random Variables (الفصل التاسع عشر: المتغيّرات العشوائية)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 5.399
- },
- "scenes": [
-  {
-   "template": "section",
-   "id": "mcs-19-1-rv-examples-p01",
-   "kicker": "دالة لا متغيّر",
-   "kicker_en": "A function, not a variable",
-   "title": "الاسم مضلّل",
-   "title_en": "The name misleads",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "المتغيّر العشوائي دالة كلية",
-    "مجالها فضاء العيّنة",
-    "وقيمها أعداد عادة"
-   ],
-   "reveal_at": "auto",
-   "duration": 22.017,
-   "narration": "المتغيّر العشوائي دالة كلية مجالها فضاء العيّنة، ومستقرّها أي شيء، وغالبًا أعداد حقيقية. فالاسم مضلّل: ليس متغيّرًا بل دالة تُسند إلى كل مخرج عددًا. ومن فهم ذلك فهم بقيّة الفصل."
+  "id": "mathematics-for-cs/19-1-rv-examples",
+  "book": "mathematics-for-cs",
+  "title": "Random Variable Examples (أمثلة على المتغيّرات العشوائية)",
+  "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+  "head_right": "Chapter 19 · Random Variables (الفصل التاسع عشر: المتغيّرات العشوائية)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "mcs-19-1-rv-examples-p02",
-   "kicker": "ثلاث قطع",
-   "kicker_en": "Three coins",
-   "title": "عدّ الصور وتطابقها",
-   "title_en": "Count heads, flag a match",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "عدد الصور متغيّر",
-    "وتطابق القطع الثلاث متغيّر آخر",
-    "وكل مخرج يحدّد الاثنين"
-   ],
-   "reveal_at": "auto",
-   "duration": 25.328,
-   "narration": "نرمي ثلاث قطع، ولتكن C عدد الصور، وM واحدًا إذا تطابقت القطع كلها وصفرًا إن لم تتطابق. فكل مخرج من المخارج الثمانية يحدّد قيمتَي المتغيّرين تحديدًا وحيدًا. فالمتغيّران دالتان على فضاء العيّنة نفسه بصورتين مختلفتين."
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 5.399
   },
-  {
-   "template": "section",
-   "id": "mcs-19-1-rv-examples-p03",
-   "kicker": "المؤشّر",
-   "kicker_en": "The indicator",
-   "title": "واحد أو صفر",
-   "title_en": "One or zero",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "المؤشّر واحد عند وقوع الحادثة",
-    "وصفر عند عدم وقوعها",
-    "فتوقّعه احتمال الحادثة"
-   ],
-   "reveal_at": "auto",
-   "duration": 23.146,
-   "narration": "المتغيّر المؤشّر لحادثة يأخذ واحدًا إذا وقعت الحادثة وصفرًا إن لم تقع. وهو أبسط متغيّر عشوائي وأكثرها استعمالًا، لأن توقّعه هو احتمال الحادثة نفسها. وبه تُحسب متغيّرات معقّدة مجموعًا من مؤشّرات بسيطة."
+  "scenes": [
+    {
+      "template": "section",
+      "id": "mcs-19-1-rv-examples-p01",
+      "kicker": "دالة لا متغيّر",
+      "kicker_en": "A function, not a variable",
+      "title": "الاسم مضلّل",
+      "title_en": "The name misleads",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "المتغيّر العشوائي دالة كلية",
+        "مجالها فضاء العيّنة",
+        "وقيمها أعداد عادة"
+      ],
+      "reveal_at": "auto",
+      "duration": 22.017,
+      "narration": "المتغيّر العشوائي دالة كلية مجالها فضاء العيّنة، ومستقرّها أي شيء، وغالبًا أعداد حقيقية. فالاسم مضلّل: ليس متغيّرًا بل دالة تُسند إلى كل مخرج عددًا. ومن فهم ذلك فهم بقيّة الفصل."
+    },
+    {
+      "template": "section",
+      "id": "mcs-19-1-rv-examples-p02",
+      "kicker": "ثلاث قطع",
+      "kicker_en": "Three coins",
+      "title": "عدّ الصور وتطابقها",
+      "title_en": "Count heads, flag a match",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "عدد الصور متغيّر",
+        "وتطابق القطع الثلاث متغيّر آخر",
+        "وكل مخرج يحدّد الاثنين"
+      ],
+      "reveal_at": "auto",
+      "duration": 25.328,
+      "narration": "نرمي ثلاث قطع، ولتكن C عدد الصور، وM واحدًا إذا تطابقت القطع كلها وصفرًا إن لم تتطابق. فكل مخرج من المخارج الثمانية يحدّد قيمتَي المتغيّرين تحديدًا وحيدًا. فالمتغيّران دالتان على فضاء العيّنة نفسه بصورتين مختلفتين."
+    },
+    {
+      "template": "section",
+      "id": "mcs-19-1-rv-examples-p03",
+      "kicker": "المؤشّر",
+      "kicker_en": "The indicator",
+      "title": "واحد أو صفر",
+      "title_en": "One or zero",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "المؤشّر واحد عند وقوع الحادثة",
+        "وصفر عند عدم وقوعها",
+        "فتوقّعه احتمال الحادثة"
+      ],
+      "reveal_at": "auto",
+      "duration": 23.146,
+      "narration": "المتغيّر المؤشّر لحادثة يأخذ واحدًا إذا وقعت الحادثة وصفرًا إن لم تقع. وهو أبسط متغيّر عشوائي وأكثرها استعمالًا، لأن توقّعه هو احتمال الحادثة نفسها. وبه تُحسب متغيّرات معقّدة مجموعًا من مؤشّرات بسيطة."
+    },
+    {
+      "template": "takeaway",
+      "id": "mcs-19-1-rv-examples-p04",
+      "eyebrow": "خلاصة القسم",
+      "eyebrow_en": "What stays with you",
+      "title": "دوال على المخارج",
+      "title_en": "Functions on outcomes",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "المتغيّر دالة على فضاء العيّنة",
+        "والمؤشّر أبسطها",
+        "وتوقّعه احتمال حادثته"
+      ],
+      "reveal_at": "auto",
+      "duration": 21.242,
+      "narration": "الخلاصة: المتغيّر العشوائي دالة من فضاء العيّنة إلى الأعداد، وكل مخرج يحدّد قيمته. والمؤشّر يأخذ واحدًا أو صفرًا وتوقّعه احتمال الحادثة. وبهذين التعريفين يصير السؤال عن العدد سؤالًا عن دالة."
+    },
+    {
+      "template": "closing",
+      "id": "mcs-19-1-rv-examples-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الاستقلال",
+      "title_en": "Independence",
+      "title_px": 78,
+      "byline": "القسم ١٩٫٢ · الاستقلال",
+      "url": "/book/mathematics-for-cs/ch19-random-variables/sec-independence/",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 3.0)",
+      "narration": "في الصفحة التالية الاستقلال.",
+      "reveal_at": "auto",
+      "duration": 5.856
+    }
+  ],
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch19-random-variables--sec-random-variable-examples.md",
+    "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
   },
-  {
-   "template": "takeaway",
-   "id": "mcs-19-1-rv-examples-p04",
-   "eyebrow": "خلاصة القسم",
-   "eyebrow_en": "What stays with you",
-   "title": "دوال على المخارج",
-   "title_en": "Functions on outcomes",
-   "title_px": 92,
-   "item_px": 38,
-   "item_pad": 20,
-   "items": [
-    "المتغيّر دالة على فضاء العيّنة",
-    "والمؤشّر أبسطها",
-    "وتوقّعه احتمال حادثته"
-   ],
-   "reveal_at": "auto",
-   "duration": 21.242,
-   "narration": "الخلاصة: المتغيّر العشوائي دالة من فضاء العيّنة إلى الأعداد، وكل مخرج يحدّد قيمته. والمؤشّر يأخذ واحدًا أو صفرًا وتوقّعه احتمال الحادثة. وبهذين التعريفين يصير السؤال عن العدد سؤالًا عن دالة."
-  },
-  {
-   "template": "closing",
-   "id": "mcs-19-1-rv-examples-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "الاستقلال",
-   "title_en": "Independence",
-   "title_px": 78,
-   "byline": "القسم ١٩٫٢ · الاستقلال",
-   "url": "/book/mathematics-for-cs/ch19-random-variables/sec-independence/",
-   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
-   "narration": "في الصفحة التالية الاستقلال.",
-   "reveal_at": "auto",
-   "duration": 5.856
-  }
- ],
- "provenance": {
-  "page": "content/mathematics-for-cs/ch19-random-variables--sec-random-variable-examples.md",
-  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

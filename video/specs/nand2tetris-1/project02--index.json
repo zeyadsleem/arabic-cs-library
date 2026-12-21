@@ -1,127 +1,127 @@
 {
- "id": "nand2tetris-1/project02--index",
- "book": "nand2tetris-1",
- "title": "Project 2: Boolean Arithmetic (المشروع 2: الحساب البولياني)",
- "head_left": "Nand2Tetris — الجزء الأول",
- "head_right": "Project 2: Boolean Arithmetic (المشروع 2: الحساب البولياني)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0
- },
- "provenance": {
-  "page": "content/nand2tetris-1/project02--index.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "title",
-   "id": "n2t1-p02-p01",
-   "eyebrow": "من الجزء الأول",
-   "eyebrow_en": "Part I",
-   "title": "الحساب البولياني",
-   "title_px": 96,
-   "title_en": "Boolean Arithmetic",
-   "byline": "المشروع 2 · الحساب البولياني",
-   "lede": "من نصف جامع إلى وحدة حسابية كاملة: كيف تُبنى الجمع والطرح من بوابات بسيطة.",
-   "stats": [
+  "id": "nand2tetris-1/project02--index",
+  "book": "nand2tetris-1",
+  "title": "Project 2: Boolean Arithmetic (المشروع 2: الحساب البولياني)",
+  "head_left": "Nand2Tetris — الجزء الأول",
+  "head_right": "Project 2: Boolean Arithmetic (المشروع 2: الحساب البولياني)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "content/nand2tetris-1/project02--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
     {
-     "value": "5",
-     "label": "شرائح تبنيها بالترتيب"
+      "template": "title",
+      "id": "n2t1-p02-p01",
+      "eyebrow": "من الجزء الأول",
+      "eyebrow_en": "Part I",
+      "title": "الحساب البولياني",
+      "title_px": 96,
+      "title_en": "Boolean Arithmetic",
+      "byline": "المشروع 2 · الحساب البولياني",
+      "lede": "من نصف جامع إلى وحدة حسابية كاملة: كيف تُبنى الجمع والطرح من بوابات بسيطة.",
+      "stats": [
+        {
+          "value": "5",
+          "label": "شرائح تبنيها بالترتيب"
+        },
+        {
+          "value": "1",
+          "label": "وحدة ALU تتوّج المشروع"
+        },
+        {
+          "value": "16",
+          "label": "بت عرض كل مدخل"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "في هذا المشروع نبني الحساب داخل الحاسوب. محور معمارية الحاسوب هو وحدة المعالجة المركزية، ومحورها هي الوحدة الحسابية المنطقية، وسنبنيها تدريجيًا من بوابات بسيطة.",
+      "duration": 16.69
     },
     {
-     "value": "1",
-     "label": "وحدة ALU تتوّج المشروع"
+      "template": "section",
+      "id": "n2t1-p02-p02",
+      "kicker": "الشرائح",
+      "kicker_en": "The chips",
+      "title": "من نصف جامع إلى جامع كامل",
+      "title_en": "From half adder to full adder",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "نصف جامع يجمع بتّين ويُخرج المجموع والحمل",
+        "جامع كامل يضمّ الحمل القادم من المرتبة السابقة",
+        "جامع بستة عشر بت على التوازي",
+        "مُزايد يزيد العدد واحدًا دون جامع آخر"
+      ],
+      "reveal_at": "auto",
+      "narration": "نبدأ بنصف جامع يجمع بتّين ويُخرج المجموع والحمل، ثم جامع كامل يضمّ الحمل القادم من المرتبة السابقة، ثم نجمع ستة عشر جامعًا كاملًا لنحصل على جامع بطول ستة عشر بت، ونضيف مُزايدًا يزيد العدد واحدًا.",
+      "duration": 21.2
     },
     {
-     "value": "16",
-     "label": "بت عرض كل مدخل"
+      "template": "section",
+      "id": "n2t1-p02-p03",
+      "kicker": "الوحدة",
+      "kicker_en": "The unit",
+      "title": "وحدة ALU",
+      "title_en": "The ALU",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "ست عمليات حسابية وست منطقية",
+        "مدخلات تحكم تختار العملية",
+        "المخرجان: القيمة وأعلام الحالة"
+      ],
+      "reveal_at": "auto",
+      "narration": "تتويج المشروع هو وحدة ALU لحاسوب Hack: تقوم بست عمليات حسابية وست عمليات منطقية، تختار بينها مدخلات تحكم، وتُخرج القيمة وأعلام الحالة. وهي الشريحة الوحيدة في المشروع التي تختلف من معمارية حاسوب إلى أخرى، أما البقية فقياسية.",
+      "duration": 22.76
+    },
+    {
+      "template": "section",
+      "id": "n2t1-p02-p04",
+      "kicker": "البناء",
+      "kicker_en": "Building",
+      "title": "لبنات البناء الوحيدة",
+      "title_en": "Only what you have built",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "شرائح الفصل الأول، والشرائح التي بنيتها هنا",
+        "لا دوال جاهزة ولا مكتبات",
+        "ملفات .tst و.cmp تختبر كل شريحة"
+      ],
+      "reveal_at": "auto",
+      "narration": "القاعدة التي تحكم المشروع: لبنات البناء الوحيدة المسموح بها هي شرائح الفصل الأول والشرائح التي تبنيها تدريجيًا في هذا المشروع، وتختبر كل شريحة بملف اختبار وملف مقارنة مرفقين.",
+      "duration": 17.24
+    },
+    {
+      "template": "closing",
+      "id": "n2t1-p02-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المشروع 3: الذاكرة",
+      "title_en": "Memory",
+      "title_px": 96,
+      "byline": "المشروع 3: الذاكرة",
+      "url": "/book/nand2tetris-1/project03/index/",
+      "note": "Nand2Tetris Part I — Nisan & Schocken · creativecommons.org/licenses/by-nc-sa/3.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 3.0)",
+      "reveal_at": "auto",
+      "narration": "في المشروع التالي ننتقل من الحساب إلى التخزين: الذاكرة.",
+      "duration": 8.06
     }
-   ],
-   "reveal_at": "auto",
-   "narration": "في هذا المشروع نبني الحساب داخل الحاسوب. محور معمارية الحاسوب هو وحدة المعالجة المركزية، ومحورها هي الوحدة الحسابية المنطقية، وسنبنيها تدريجيًا من بوابات بسيطة.",
-   "duration": 16.69
-  },
-  {
-   "template": "section",
-   "id": "n2t1-p02-p02",
-   "kicker": "الشرائح",
-   "kicker_en": "The chips",
-   "title": "من نصف جامع إلى جامع كامل",
-   "title_en": "From half adder to full adder",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "نصف جامع يجمع بتّين ويُخرج المجموع والحمل",
-    "جامع كامل يضمّ الحمل القادم من المرتبة السابقة",
-    "جامع بستة عشر بت على التوازي",
-    "مُزايد يزيد العدد واحدًا دون جامع آخر"
-   ],
-   "reveal_at": "auto",
-   "narration": "نبدأ بنصف جامع يجمع بتّين ويُخرج المجموع والحمل، ثم جامع كامل يضمّ الحمل القادم من المرتبة السابقة، ثم نجمع ستة عشر جامعًا كاملًا لنحصل على جامع بطول ستة عشر بت، ونضيف مُزايدًا يزيد العدد واحدًا.",
-   "duration": 21.2
-  },
-  {
-   "template": "section",
-   "id": "n2t1-p02-p03",
-   "kicker": "الوحدة",
-   "kicker_en": "The unit",
-   "title": "وحدة ALU",
-   "title_en": "The ALU",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "ست عمليات حسابية وست منطقية",
-    "مدخلات تحكم تختار العملية",
-    "المخرجان: القيمة وأعلام الحالة"
-   ],
-   "reveal_at": "auto",
-   "narration": "تتويج المشروع هو وحدة ALU لحاسوب Hack: تقوم بست عمليات حسابية وست عمليات منطقية، تختار بينها مدخلات تحكم، وتُخرج القيمة وأعلام الحالة. وهي الشريحة الوحيدة في المشروع التي تختلف من معمارية حاسوب إلى أخرى، أما البقية فقياسية.",
-   "duration": 22.76
-  },
-  {
-   "template": "section",
-   "id": "n2t1-p02-p04",
-   "kicker": "البناء",
-   "kicker_en": "Building",
-   "title": "لبنات البناء الوحيدة",
-   "title_en": "Only what you have built",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "شرائح الفصل الأول، والشرائح التي بنيتها هنا",
-    "لا دوال جاهزة ولا مكتبات",
-    "ملفات .tst و.cmp تختبر كل شريحة"
-   ],
-   "reveal_at": "auto",
-   "narration": "القاعدة التي تحكم المشروع: لبنات البناء الوحيدة المسموح بها هي شرائح الفصل الأول والشرائح التي تبنيها تدريجيًا في هذا المشروع، وتختبر كل شريحة بملف اختبار وملف مقارنة مرفقين.",
-   "duration": 17.24
-  },
-  {
-   "template": "closing",
-   "id": "n2t1-p02-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "المشروع 3: الذاكرة",
-   "title_en": "Memory",
-   "title_px": 96,
-   "byline": "المشروع 3: الذاكرة",
-   "url": "/book/nand2tetris-1/project03/index/",
-   "note": "Nand2Tetris Part I — Nisan & Schocken (CC BY-NC-SA 3.0) · creativecommons.org/licenses/by-nc-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 3.0",
-   "reveal_at": "auto",
-   "narration": "في المشروع التالي ننتقل من الحساب إلى التخزين: الذاكرة.",
-   "duration": 8.06
-  }
- ]
+  ]
 }

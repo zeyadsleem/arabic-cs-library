@@ -1,127 +1,127 @@
 {
- "id": "pgexercises/arrays--index",
- "book": "pgexercises",
- "title": "Arrays (المصفوفات)",
- "head_left": "pgexercises (تمارين SQL)",
- "head_right": "Arrays (المصفوفات)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0
- },
- "provenance": {
-  "page": "content/pgexercises/arrays--index.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "title",
-   "id": "pgx-a-p01",
-   "eyebrow": "من قسم المصفوفات",
-   "eyebrow_en": "From the arrays section",
-   "title": "المصفوفات",
-   "title_px": 96,
-   "title_en": "Arrays",
-   "byline": "الفصل السابع · المصفوفات",
-   "lede": "عمود واحد يحمل قيمًا عدة: متى يكون ذلك مكسبًا في التصميم، ومتى يكون الخطأ الذي يظهر بعد سنة.",
-   "stats": [
+  "id": "pgexercises/arrays--index",
+  "book": "pgexercises",
+  "title": "Arrays (المصفوفات)",
+  "head_left": "pgexercises (تمارين SQL)",
+  "head_right": "Arrays (المصفوفات)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "content/pgexercises/arrays--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
     {
-     "value": "1",
-     "label": "عمود يحمل قيمًا عدة"
+      "template": "title",
+      "id": "pgx-a-p01",
+      "eyebrow": "من قسم المصفوفات",
+      "eyebrow_en": "From the arrays section",
+      "title": "المصفوفات",
+      "title_px": 96,
+      "title_en": "Arrays",
+      "byline": "الفصل السابع · المصفوفات",
+      "lede": "عمود واحد يحمل قيمًا عدة: متى يكون ذلك مكسبًا في التصميم، ومتى يكون الخطأ الذي يظهر بعد سنة.",
+      "stats": [
+        {
+          "value": "1",
+          "label": "عمود يحمل قيمًا عدة"
+        },
+        {
+          "value": "3",
+          "label": "أسئلة قبل أن تستخدمها"
+        },
+        {
+          "value": "0",
+          "label": "سبب لتترك التسوية"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "في هذا القسم نتناول نوع المصفوفة في Postgres: عمود واحد يحمل قيمًا عدة، ومتى يكون ذلك مكسبًا في التصميم، ومتى يكون الخطأ الذي يظهر بعد سنة.",
+      "duration": 14.65
     },
     {
-     "value": "3",
-     "label": "أسئلة قبل أن تستخدمها"
+      "template": "section",
+      "id": "pgx-a-p02",
+      "kicker": "النوع",
+      "kicker_en": "The type",
+      "title": "عمود يحمل قيمًا عدة",
+      "title_en": "One column, many values",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "ARRAY يحزم قيمًا متعددة في عمود واحد",
+        "الأنواع في Postgres أغنى من النصوص والأعداد والتواريخ",
+        "موجودة في SQL القياسية، لكن التوافقية بين الأنظمة ضعيفة"
+      ],
+      "reveal_at": "auto",
+      "narration": "يدعم Postgres تنوعًا غنيًا على نحو غير معتاد من أنواع البيانات، يتجاوز بكثير الأساسيات من النصوص والأعداد الصحيحة والتواريخ والأوقات، ومن الأمثلة المفيدة نوع ARRAY: فهو يتيح لك حزم قيم متعددة في عمود واحد. وأنواع المصفوفات متاحة في SQL القياسية، وإن كانت التوافقية بين الأنظمة المختلفة تبقى ضعيفة إلى حد كبير.",
+      "duration": 29.76
     },
     {
-     "value": "0",
-     "label": "سبب لتترك التسوية"
+      "template": "section",
+      "id": "pgx-a-p03",
+      "kicker": "التحذير",
+      "kicker_en": "The warning",
+      "title": "التسوية أولًا",
+      "title_en": "Normalise first",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "معظم البيانات مكانها جداول بأنواع قياسية",
+        "جدول جديد وربط به أفضل من مصفوفة",
+        "المعلومة الواحدة في مكان واحد فقط"
+      ],
+      "reveal_at": "auto",
+      "narration": "قد تكون المصفوفات مفيدة جدًا، لكن احترس من التسرع في استخدامها: فبوجه عام ينبغي تسوية معظم البيانات ووضعها في جداول بأنواع بيانات قياسية. وإن كنت تميل إلى المصفوفات، ففكّر جديًا في إنشاء جدول جديد والربط به بدلًا من ذلك، فهذه عادةً مقاربة أفضل لأنها تحافظ على تسوية بياناتك: أي أن المعلومة الواحدة توجد في مكان واحد فقط. والحفاظ على تسوية البيانات يسهّل تجنّب الأخطاء أو الأخطاء المرتبطة بالتزامن عند تحديث المعلومات.",
+      "duration": 39.92
+    },
+    {
+      "template": "takeaway",
+      "id": "pgx-a-p04",
+      "eyebrow": "خلاصة القسم",
+      "eyebrow_en": "What this section leaves you with",
+      "title": "المصفوفة استثناء لا قاعدة",
+      "title_en": "An array is the exception, not the rule",
+      "title_px": 80,
+      "item_px": 33,
+      "item_pad": 14,
+      "items": [
+        "استخدمها حين تثق بتجنّب الشذوذات",
+        "وإلا فجدول جديد وربط به",
+        "ووثائق Postgres مرجعك إن أردت التعمق"
+      ],
+      "note": "المصفوفة تختصر التصميم، والتسوية تحمي البيانات؛ ولا تُقايض الثانية بالأولى.",
+      "reveal_at": "auto",
+      "narration": "خلاصة القسم: المصفوفة استثناء لا قاعدة. استخدمها حين يمكنك الوثوق بتجنّب الشذوذات، وإلا فأنشئ جدولًا جديدًا واربط به، ووثائق Postgres مرجعك إن أردت التعمق.",
+      "duration": 16.6
+    },
+    {
+      "template": "closing",
+      "id": "pgx-a-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "لغز جريمة SQL",
+      "title_en": "New to SQL?",
+      "title_px": 96,
+      "byline": "كتاب آخر · لغز جريمة SQL",
+      "url": "/book/sql-mystery/index/index/",
+      "note": "تمارين PostgreSQL التفاعلية — Alisdair Owens · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 3.0)",
+      "reveal_at": "auto",
+      "narration": "في الكتاب التالي لغز جريمة SQL.",
+      "duration": 5.3
     }
-   ],
-   "reveal_at": "auto",
-   "narration": "في هذا القسم نتناول نوع المصفوفة في Postgres: عمود واحد يحمل قيمًا عدة، ومتى يكون ذلك مكسبًا في التصميم، ومتى يكون الخطأ الذي يظهر بعد سنة.",
-   "duration": 14.65
-  },
-  {
-   "template": "section",
-   "id": "pgx-a-p02",
-   "kicker": "النوع",
-   "kicker_en": "The type",
-   "title": "عمود يحمل قيمًا عدة",
-   "title_en": "One column, many values",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "ARRAY يحزم قيمًا متعددة في عمود واحد",
-    "الأنواع في Postgres أغنى من النصوص والأعداد والتواريخ",
-    "موجودة في SQL القياسية، لكن التوافقية بين الأنظمة ضعيفة"
-   ],
-   "reveal_at": "auto",
-   "narration": "يدعم Postgres تنوعًا غنيًا على نحو غير معتاد من أنواع البيانات، يتجاوز بكثير الأساسيات من النصوص والأعداد الصحيحة والتواريخ والأوقات، ومن الأمثلة المفيدة نوع ARRAY: فهو يتيح لك حزم قيم متعددة في عمود واحد. وأنواع المصفوفات متاحة في SQL القياسية، وإن كانت التوافقية بين الأنظمة المختلفة تبقى ضعيفة إلى حد كبير.",
-   "duration": 29.76
-  },
-  {
-   "template": "section",
-   "id": "pgx-a-p03",
-   "kicker": "التحذير",
-   "kicker_en": "The warning",
-   "title": "التسوية أولًا",
-   "title_en": "Normalise first",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "معظم البيانات مكانها جداول بأنواع قياسية",
-    "جدول جديد وربط به أفضل من مصفوفة",
-    "المعلومة الواحدة في مكان واحد فقط"
-   ],
-   "reveal_at": "auto",
-   "narration": "قد تكون المصفوفات مفيدة جدًا، لكن احترس من التسرع في استخدامها: فبوجه عام ينبغي تسوية معظم البيانات ووضعها في جداول بأنواع بيانات قياسية. وإن كنت تميل إلى المصفوفات، ففكّر جديًا في إنشاء جدول جديد والربط به بدلًا من ذلك، فهذه عادةً مقاربة أفضل لأنها تحافظ على تسوية بياناتك: أي أن المعلومة الواحدة توجد في مكان واحد فقط. والحفاظ على تسوية البيانات يسهّل تجنّب الأخطاء أو الأخطاء المرتبطة بالتزامن عند تحديث المعلومات.",
-   "duration": 39.92
-  },
-  {
-   "template": "takeaway",
-   "id": "pgx-a-p04",
-   "eyebrow": "خلاصة القسم",
-   "eyebrow_en": "What this section leaves you with",
-   "title": "المصفوفة استثناء لا قاعدة",
-   "title_en": "An array is the exception, not the rule",
-   "title_px": 80,
-   "item_px": 33,
-   "item_pad": 14,
-   "items": [
-    "استخدمها حين تثق بتجنّب الشذوذات",
-    "وإلا فجدول جديد وربط به",
-    "ووثائق Postgres مرجعك إن أردت التعمق"
-   ],
-   "note": "المصفوفة تختصر التصميم، والتسوية تحمي البيانات؛ ولا تُقايض الثانية بالأولى.",
-   "reveal_at": "auto",
-   "narration": "خلاصة القسم: المصفوفة استثناء لا قاعدة. استخدمها حين يمكنك الوثوق بتجنّب الشذوذات، وإلا فأنشئ جدولًا جديدًا واربط به، ووثائق Postgres مرجعك إن أردت التعمق.",
-   "duration": 16.6
-  },
-  {
-   "template": "closing",
-   "id": "pgx-a-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "لغز جريمة SQL",
-   "title_en": "New to SQL?",
-   "title_px": 96,
-   "byline": "كتاب آخر · لغز جريمة SQL",
-   "url": "/book/sql-mystery/index/index/",
-   "note": "تمارين PostgreSQL التفاعلية — Alisdair Owens (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
-   "reveal_at": "auto",
-   "narration": "في الكتاب التالي لغز جريمة SQL.",
-   "duration": 5.3
-  }
- ]
+  ]
 }

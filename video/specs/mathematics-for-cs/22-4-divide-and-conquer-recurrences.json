@@ -1,118 +1,118 @@
 {
- "id": "mathematics-for-cs/22-4-divide-and-conquer-recurrences",
- "book": "mathematics-for-cs",
- "title": "Divide-and-Conquer Recurrences (تعاودات التقسيم والتغلّب)",
- "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
- "head_right": "Chapter 22 · Recurrences (الفصل الثاني والعشرون: التعاودات)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 2.824
- },
- "scenes": [
-  {
-   "template": "section",
-   "id": "mcs-22-4-divide-and-conquer-recurrences-p01",
-   "kicker": "ليست خطّية",
-   "kicker_en": "Not linear",
-   "title": "نصف الطريق رجوعًا",
-   "title_en": "Halfway back",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "تعاود الترتيب بالدمج ليس خطيًّا",
-    "لأنه يستدعي نصف الحجم",
-    "فتسمّى تعاودات تقسيم وتغلّب"
-   ],
-   "reveal_at": "auto",
-   "duration": 27.462,
-   "narration": "تعاود الترتيب بالدمج ليس خطيًّا: حده لا يستدعي حدودًا سابقة مباشرة بل نصف الحجم. وتسمّى هذه تعاودات تقسيم وتغلّب، لأن الخوارزمية تقسّم المدخل وتتغلّب على القطع ثم تجمع النتائج. ولها شكل عام: مجموع حدود في أنصبة من الحجم زائد دالة."
+  "id": "mathematics-for-cs/22-4-divide-and-conquer-recurrences",
+  "book": "mathematics-for-cs",
+  "title": "Divide-and-Conquer Recurrences (تعاودات التقسيم والتغلّب)",
+  "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+  "head_right": "Chapter 22 · Recurrences (الفصل الثاني والعشرون: التعاودات)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "mcs-22-4-divide-and-conquer-recurrences-p02",
-   "kicker": "صيغة أكرا-بازي",
-   "kicker_en": "The Akra-Bazzi formula",
-   "title": "أسّ يحلّ المعادلة",
-   "title_en": "An exponent solves the equation",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "الأسّ p يحقّق معادلة الأوزان",
-    "والحلّ قوّة n في تكامل",
-    "فتحلّ كل التعاودات تقريبًا"
-   ],
-   "reveal_at": "auto",
-   "duration": 27.496,
-   "narration": "صيغة أكرا-بازي تعطي الحلّ التقاربي لأي تعاود من هذا الشكل: قوّة n أسّها p مضروبة في واحد زائد تكامل للدالة مقسومة على قوّة، حيث p يحقّق معادلة مجموع الأوزان في الأنصبة أسّها p يساوي واحدًا. فالصيغة تحلّ كل التعاودات تقريبًا بشرط معقول على الدالة."
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 2.824
   },
-  {
-   "template": "section",
-   "id": "mcs-22-4-divide-and-conquer-recurrences-p03",
-   "kicker": "لماذا تنفع",
-   "kicker_en": "Why it helps",
-   "title": "لا تخمين",
-   "title_en": "No guessing",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "كان الحلّ بالتخمين والتحقّق",
-    "والصيغة تعطي الجواب",
-    "فيتحقّق الحلّ لا يُخمَّن"
-   ],
-   "reveal_at": "auto",
-   "duration": 24.852,
-   "narration": "قبل الصيغة كان الحلّ يبدأ بتخمين من قيم صغيرة ثم يُثبت بالاستقراء. والصيغة تعطي الجواب مباشرة، فيصير التخمين غير لازم، ويُستعمل الاستقراء للتحقّق. وهذا يفسّر لماذا صارت تحليل خوارزميات التقسيم والتغلّب عملًا روتينيًّا."
+  "scenes": [
+    {
+      "template": "section",
+      "id": "mcs-22-4-divide-and-conquer-recurrences-p01",
+      "kicker": "ليست خطّية",
+      "kicker_en": "Not linear",
+      "title": "نصف الطريق رجوعًا",
+      "title_en": "Halfway back",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "تعاود الترتيب بالدمج ليس خطيًّا",
+        "لأنه يستدعي نصف الحجم",
+        "فتسمّى تعاودات تقسيم وتغلّب"
+      ],
+      "reveal_at": "auto",
+      "duration": 27.462,
+      "narration": "تعاود الترتيب بالدمج ليس خطيًّا: حده لا يستدعي حدودًا سابقة مباشرة بل نصف الحجم. وتسمّى هذه تعاودات تقسيم وتغلّب، لأن الخوارزمية تقسّم المدخل وتتغلّب على القطع ثم تجمع النتائج. ولها شكل عام: مجموع حدود في أنصبة من الحجم زائد دالة."
+    },
+    {
+      "template": "section",
+      "id": "mcs-22-4-divide-and-conquer-recurrences-p02",
+      "kicker": "صيغة أكرا-بازي",
+      "kicker_en": "The Akra-Bazzi formula",
+      "title": "أسّ يحلّ المعادلة",
+      "title_en": "An exponent solves the equation",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "الأسّ p يحقّق معادلة الأوزان",
+        "والحلّ قوّة n في تكامل",
+        "فتحلّ كل التعاودات تقريبًا"
+      ],
+      "reveal_at": "auto",
+      "duration": 27.496,
+      "narration": "صيغة أكرا-بازي تعطي الحلّ التقاربي لأي تعاود من هذا الشكل: قوّة n أسّها p مضروبة في واحد زائد تكامل للدالة مقسومة على قوّة، حيث p يحقّق معادلة مجموع الأوزان في الأنصبة أسّها p يساوي واحدًا. فالصيغة تحلّ كل التعاودات تقريبًا بشرط معقول على الدالة."
+    },
+    {
+      "template": "section",
+      "id": "mcs-22-4-divide-and-conquer-recurrences-p03",
+      "kicker": "لماذا تنفع",
+      "kicker_en": "Why it helps",
+      "title": "لا تخمين",
+      "title_en": "No guessing",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "كان الحلّ بالتخمين والتحقّق",
+        "والصيغة تعطي الجواب",
+        "فيتحقّق الحلّ لا يُخمَّن"
+      ],
+      "reveal_at": "auto",
+      "duration": 24.852,
+      "narration": "قبل الصيغة كان الحلّ يبدأ بتخمين من قيم صغيرة ثم يُثبت بالاستقراء. والصيغة تعطي الجواب مباشرة، فيصير التخمين غير لازم، ويُستعمل الاستقراء للتحقّق. وهذا يفسّر لماذا صارت تحليل خوارزميات التقسيم والتغلّب عملًا روتينيًّا."
+    },
+    {
+      "template": "takeaway",
+      "id": "mcs-22-4-divide-and-conquer-recurrences-p04",
+      "eyebrow": "خلاصة القسم",
+      "eyebrow_en": "What stays with you",
+      "title": "شكل عام وحلّ",
+      "title_en": "A general shape and its solution",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "الحدود في أنصبة من الحجم",
+        "والأسّ من معادلة الأوزان",
+        "والتكامل يصحّح الباقي"
+      ],
+      "reveal_at": "auto",
+      "duration": 21.041,
+      "narration": "الخلاصة: تعاودات التقسيم والتغلّب حدّها مجموع حدود في أنصبة من الحجم زائد دالة، وصيغة أكرا-بازي تحلّها بأسّ من معادلة أوزان وتكامل يصحّح الباقي. فصار حلّ هذه التعاودات حسابًا لا تخمينًا."
+    },
+    {
+      "template": "closing",
+      "id": "mcs-22-4-divide-and-conquer-recurrences-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "إحساس بالتعاودات",
+      "title_en": "A Feel for Recurrences",
+      "title_px": 78,
+      "byline": "القسم ٢٢٫٥ · إحساس بالتعاودات",
+      "url": "/book/mathematics-for-cs/ch22-recurrences/sec-a-feel-for-recurrences/",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 3.0)",
+      "narration": "في الصفحة التالية إحساس بالتعاودات.",
+      "reveal_at": "auto",
+      "duration": 6.866
+    }
+  ],
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch22-recurrences--sec-divide-and-conquer-recurrences.md",
+    "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
   },
-  {
-   "template": "takeaway",
-   "id": "mcs-22-4-divide-and-conquer-recurrences-p04",
-   "eyebrow": "خلاصة القسم",
-   "eyebrow_en": "What stays with you",
-   "title": "شكل عام وحلّ",
-   "title_en": "A general shape and its solution",
-   "title_px": 92,
-   "item_px": 38,
-   "item_pad": 20,
-   "items": [
-    "الحدود في أنصبة من الحجم",
-    "والأسّ من معادلة الأوزان",
-    "والتكامل يصحّح الباقي"
-   ],
-   "reveal_at": "auto",
-   "duration": 21.041,
-   "narration": "الخلاصة: تعاودات التقسيم والتغلّب حدّها مجموع حدود في أنصبة من الحجم زائد دالة، وصيغة أكرا-بازي تحلّها بأسّ من معادلة أوزان وتكامل يصحّح الباقي. فصار حلّ هذه التعاودات حسابًا لا تخمينًا."
-  },
-  {
-   "template": "closing",
-   "id": "mcs-22-4-divide-and-conquer-recurrences-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "إحساس بالتعاودات",
-   "title_en": "A Feel for Recurrences",
-   "title_px": 78,
-   "byline": "القسم ٢٢٫٥ · إحساس بالتعاودات",
-   "url": "/book/mathematics-for-cs/ch22-recurrences/sec-a-feel-for-recurrences/",
-   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
-   "narration": "في الصفحة التالية إحساس بالتعاودات.",
-   "reveal_at": "auto",
-   "duration": 6.866
-  }
- ],
- "provenance": {
-  "page": "content/mathematics-for-cs/ch22-recurrences--sec-divide-and-conquer-recurrences.md",
-  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

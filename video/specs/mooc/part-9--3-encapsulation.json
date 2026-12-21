@@ -1,169 +1,169 @@
 {
- "id": "mooc/part-9--3-encapsulation",
- "book": "mooc",
- "title": "Encapsulation (التغليف)",
- "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
- "head_right": "Part 9 · Objects and references (الجزء 9 · الكائنات والمراجع)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 3.6
- },
- "scenes": [
-  {
-   "template": "title",
-   "id": "mooc-part-9-3-p01",
-   "eyebrow": "اخفِ الداخل",
-   "eyebrow_en": "Hide the inside",
-   "title": "التغليف",
-   "title_en": "Encapsulation",
-   "title_px": 96,
-   "byline": "الجزء 9 · القسم الثالث · التغليف",
-   "lede": "خصائص لا تُلمس من الخارج، وطرق وحدها تعدّلها بعد فحص.",
-   "stats": [
+  "id": "mooc/part-9--3-encapsulation",
+  "book": "mooc",
+  "title": "Encapsulation (التغليف)",
+  "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+  "head_right": "Part 9 · Objects and references (الجزء 9 · الكائنات والمراجع)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.6
+  },
+  "scenes": [
     {
-     "value": "2",
-     "label": "شرطتان تخفيان الخاصية"
+      "template": "title",
+      "id": "mooc-part-9-3-p01",
+      "eyebrow": "اخفِ الداخل",
+      "eyebrow_en": "Hide the inside",
+      "title": "التغليف",
+      "title_en": "Encapsulation",
+      "title_px": 96,
+      "byline": "الجزء 9 · القسم الثالث · التغليف",
+      "lede": "خصائص لا تُلمس من الخارج، وطرق وحدها تعدّلها بعد فحص.",
+      "stats": [
+        {
+          "value": "2",
+          "label": "شرطتان تخفيان الخاصية"
+        },
+        {
+          "value": "1",
+          "label": "طريق واحد للتعديل"
+        },
+        {
+          "value": "0",
+          "label": "خصوصية مطلقة في بايثون"
+        }
+      ],
+      "narration": "في البرمجة الكائنية يُسمّى البرنامج الذي يستعمل الصنف عميلًا. والتغليف أن تُخفي الصنف بياناته الداخلية عن العميل، فلا يعدّلها إلا عبر طرق تفحصها أولًا، فيبقى الكائن في حال صالحة دائمًا.",
+      "reveal_at": "auto",
+      "duration": 19.11
     },
     {
-     "value": "1",
-     "label": "طريق واحد للتعديل"
+      "template": "section",
+      "id": "mooc-part-9-3-p02",
+      "kicker": "الجزء 9 · القسم الثالث",
+      "kicker_en": "Part 9 · Section 3",
+      "title": "الخاصية الخاصة",
+      "title_en": "The private attribute",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "شرطتان قبل الاسم",
+        "فلا تُقرأ من الخارج",
+        "والطرق داخله تصل إليها"
+      ],
+      "narration": "الخاصية تصير خاصة إذا بدأ اسمها بشرطتين سفليتين. عندها لا يصل إليها العميل من الخارج، وترفع بايثون خطأً إن حاول. أما الطرق داخل الصنف فتصل إليها وتعدّلها، وهذا هو المقصود: الباب الوحيد هو الطرق.",
+      "code": "class CreditCard:\n\n    def __init__(self, number: str, name: str):\n        self.__number = number\n        self.name = name\n\ncard = CreditCard(\"123456\", \"Randy Riches\")\nprint(card.name)",
+      "code_caption": "الاسم يُقرأ، والرقم لا",
+      "reveal_at": "auto",
+      "duration": 21.66
     },
     {
-     "value": "0",
-     "label": "خصوصية مطلقة في بايثون"
+      "template": "section",
+      "id": "mooc-part-9-3-p03",
+      "kicker": "الجزء 9 · القسم الثالث",
+      "kicker_en": "Part 9 · Section 3",
+      "title": "القارئ والكاتب",
+      "title_en": "Getters and setters",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "القارئ يُعيد القيمة",
+        "والكاتب يفحص ثم يعدّل",
+        "والتعليمة تجعلهما كخاصية"
+      ],
+      "narration": "الطرق التي تصل إلى الخاصية الخاصة وتعدّلها تسمّى قارئة وكاتبة: القارئة تُعيد القيمة، والكاتبة تفحص ما يُعطى لها ثم تعدّل. ويمكن كتابتهما بحيث تُستعمل كخاصية عادية بلا أقواس، مع بقاء الفحص في الداخل.",
+      "code": "class Wallet:\n\n    def __init__(self):\n        self.__money = 0\n\n    @property\n    def money(self):\n        return self.__money",
+      "code_caption": "قارئة تُستعمل كخاصية",
+      "reveal_at": "auto",
+      "duration": 21.02
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-9-3-p04",
+      "kicker": "الجزء 9 · القسم الثالث",
+      "kicker_en": "Part 9 · Section 3",
+      "title": "الخصوصية ليست مطلقة",
+      "title_en": "Privacy is not absolute",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "توجد طرق لتجاوز الإخفاء",
+        "والخصوصية اتفاق بين المبرمجين",
+        "فلا تعتمد عليها للأمان"
+      ],
+      "narration": "لا توجد في بايثون خصوصية مطلقة: من يعرف كيف تعمل اللغة يستطيع تجاوز الإخفاء. فالخصوصية اتفاق بين المبرمجين على حدود الكود، لا جدار أمان. ولا تضع فيها سرًّا حقيقيًا، بل استخدمها لتمنع التعديل العابر.",
+      "reveal_at": "auto",
+      "duration": 21.66
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-9-3-p05",
+      "kicker": "الجزء 9 · القسم الثالث",
+      "kicker_en": "Part 9 · Section 3",
+      "title": "لماذا التغليف",
+      "title_en": "Why encapsulate",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "الطريقة تفحص قبل أن تغيّر",
+        "فلا تصل الكائن قيمة غير صالحة",
+        "والتغيير يقع في مكان واحد"
+      ],
+      "narration": "الفائدة العملية أن التعديل يمرّ بمكان واحد: إن أردت أن يمنع الرصيد من النزول تحت الصفر، كتبت الفحص في طريقة السحب مرة واحدة، فلم يعد ممكنًا تجاوزها من موضع آخر. ولهذا يُغيّر التغليف سلوك الصنف في مكان واحد لا في عشرة.",
+      "reveal_at": "auto",
+      "duration": 26.11
+    },
+    {
+      "template": "takeaway",
+      "id": "mooc-part-9-3-p06",
+      "eyebrow": "ما يبقى معك",
+      "eyebrow_en": "What stays with you",
+      "title": "ثلاث قواعد للتغليف",
+      "title_en": "Three rules for encapsulation",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 16,
+      "items": [
+        "أخفِ ما لا يُلمس",
+        "وافتح طرقًا تفحص",
+        "ولا تعد بالخصوصية أمانًا"
+      ],
+      "narration": "خلاصة: أخفِ الخصائص التي لا يجب أن تُلمس من الخارج، وافتح طرقًا تفحص قبل أن تعدّل، ولا تعد بالخصوصية أمانًا مطلقًا. وبهذه الثلاث يبقى كائنك في حال صالحة مهما استعمله غيرك.",
+      "reveal_at": "auto",
+      "duration": 19.75
+    },
+    {
+      "template": "closing",
+      "id": "mooc-part-9-3-p07",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "نطاق الطرق",
+      "title_en": "Scope of Methods",
+      "title_px": 84,
+      "byline": "الجزء 9 · القسم الرابع · نطاق الطرق",
+      "url": "/book/mooc/part-9/4-scope-of-methods/",
+      "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
+      "narration": "في الصفحة التالية نسأل: هل تحتاج هذه الطريقة أن يراها العميل، أم تكفيها الداخل؟",
+      "reveal_at": "auto",
+      "duration": 10.0
     }
-   ],
-   "narration": "في البرمجة الكائنية يُسمّى البرنامج الذي يستعمل الصنف عميلًا. والتغليف أن تُخفي الصنف بياناته الداخلية عن العميل، فلا يعدّلها إلا عبر طرق تفحصها أولًا، فيبقى الكائن في حال صالحة دائمًا.",
-   "reveal_at": "auto",
-   "duration": 19.11
+  ],
+  "provenance": {
+    "page": "content/mooc/part-9--3-encapsulation.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "mooc-part-9-3-p02",
-   "kicker": "الجزء 9 · القسم الثالث",
-   "kicker_en": "Part 9 · Section 3",
-   "title": "الخاصية الخاصة",
-   "title_en": "The private attribute",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "شرطتان قبل الاسم",
-    "فلا تُقرأ من الخارج",
-    "والطرق داخله تصل إليها"
-   ],
-   "narration": "الخاصية تصير خاصة إذا بدأ اسمها بشرطتين سفليتين. عندها لا يصل إليها العميل من الخارج، وترفع بايثون خطأً إن حاول. أما الطرق داخل الصنف فتصل إليها وتعدّلها، وهذا هو المقصود: الباب الوحيد هو الطرق.",
-   "code": "class CreditCard:\n\n    def __init__(self, number: str, name: str):\n        self.__number = number\n        self.name = name\n\ncard = CreditCard(\"123456\", \"Randy Riches\")\nprint(card.name)",
-   "code_caption": "الاسم يُقرأ، والرقم لا",
-   "reveal_at": "auto",
-   "duration": 21.66
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-9-3-p03",
-   "kicker": "الجزء 9 · القسم الثالث",
-   "kicker_en": "Part 9 · Section 3",
-   "title": "القارئ والكاتب",
-   "title_en": "Getters and setters",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "القارئ يُعيد القيمة",
-    "والكاتب يفحص ثم يعدّل",
-    "والتعليمة تجعلهما كخاصية"
-   ],
-   "narration": "الطرق التي تصل إلى الخاصية الخاصة وتعدّلها تسمّى قارئة وكاتبة: القارئة تُعيد القيمة، والكاتبة تفحص ما يُعطى لها ثم تعدّل. ويمكن كتابتهما بحيث تُستعمل كخاصية عادية بلا أقواس، مع بقاء الفحص في الداخل.",
-   "code": "class Wallet:\n\n    def __init__(self):\n        self.__money = 0\n\n    @property\n    def money(self):\n        return self.__money",
-   "code_caption": "قارئة تُستعمل كخاصية",
-   "reveal_at": "auto",
-   "duration": 21.02
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-9-3-p04",
-   "kicker": "الجزء 9 · القسم الثالث",
-   "kicker_en": "Part 9 · Section 3",
-   "title": "الخصوصية ليست مطلقة",
-   "title_en": "Privacy is not absolute",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "توجد طرق لتجاوز الإخفاء",
-    "والخصوصية اتفاق بين المبرمجين",
-    "فلا تعتمد عليها للأمان"
-   ],
-   "narration": "لا توجد في بايثون خصوصية مطلقة: من يعرف كيف تعمل اللغة يستطيع تجاوز الإخفاء. فالخصوصية اتفاق بين المبرمجين على حدود الكود، لا جدار أمان. ولا تضع فيها سرًّا حقيقيًا، بل استخدمها لتمنع التعديل العابر.",
-   "reveal_at": "auto",
-   "duration": 21.66
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-9-3-p05",
-   "kicker": "الجزء 9 · القسم الثالث",
-   "kicker_en": "Part 9 · Section 3",
-   "title": "لماذا التغليف",
-   "title_en": "Why encapsulate",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "الطريقة تفحص قبل أن تغيّر",
-    "فلا تصل الكائن قيمة غير صالحة",
-    "والتغيير يقع في مكان واحد"
-   ],
-   "narration": "الفائدة العملية أن التعديل يمرّ بمكان واحد: إن أردت أن يمنع الرصيد من النزول تحت الصفر، كتبت الفحص في طريقة السحب مرة واحدة، فلم يعد ممكنًا تجاوزها من موضع آخر. ولهذا يُغيّر التغليف سلوك الصنف في مكان واحد لا في عشرة.",
-   "reveal_at": "auto",
-   "duration": 26.11
-  },
-  {
-   "template": "takeaway",
-   "id": "mooc-part-9-3-p06",
-   "eyebrow": "ما يبقى معك",
-   "eyebrow_en": "What stays with you",
-   "title": "ثلاث قواعد للتغليف",
-   "title_en": "Three rules for encapsulation",
-   "title_px": 76,
-   "item_px": 34,
-   "item_pad": 16,
-   "items": [
-    "أخفِ ما لا يُلمس",
-    "وافتح طرقًا تفحص",
-    "ولا تعد بالخصوصية أمانًا"
-   ],
-   "narration": "خلاصة: أخفِ الخصائص التي لا يجب أن تُلمس من الخارج، وافتح طرقًا تفحص قبل أن تعدّل، ولا تعد بالخصوصية أمانًا مطلقًا. وبهذه الثلاث يبقى كائنك في حال صالحة مهما استعمله غيرك.",
-   "reveal_at": "auto",
-   "duration": 19.75
-  },
-  {
-   "template": "closing",
-   "id": "mooc-part-9-3-p07",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "نطاق الطرق",
-   "title_en": "Scope of Methods",
-   "title_px": 84,
-   "byline": "الجزء 9 · القسم الرابع · نطاق الطرق",
-   "url": "/book/mooc/part-9/4-scope-of-methods/",
-   "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "narration": "في الصفحة التالية نسأل: هل تحتاج هذه الطريقة أن يراها العميل، أم تكفيها الداخل؟",
-   "reveal_at": "auto",
-   "duration": 10.0
-  }
- ],
- "provenance": {
-  "page": "content/mooc/part-9--3-encapsulation.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

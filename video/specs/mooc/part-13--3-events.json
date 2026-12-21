@@ -1,231 +1,231 @@
 {
- "id": "mooc/part-13--3-events",
- "book": "mooc",
- "title": "Events (الأحداث)",
- "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
- "head_right": "Part 13 · Events (الجزء 13 · الأحداث)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 5.6
- },
- "scenes": [
-  {
-   "template": "title",
-   "id": "mooc-part-13-3-p01",
-   "eyebrow": "الحلقة تسمع ما يفعله المستخدم",
-   "eyebrow_en": "The loop hears the user",
-   "title": "الأحداث",
-   "title_en": "Events",
-   "title_px": 96,
-   "byline": "الجزء 13 · القسم الثالث · برمجة بايثون 2026",
-   "lede": "نظام التشغيل يرسل كل ضغطة وكل حركة إلى برنامجك، والحلقة الرئيسية تقرأها وتتفاعل معها.",
-   "stats": [
+  "id": "mooc/part-13--3-events",
+  "book": "mooc",
+  "title": "Events (الأحداث)",
+  "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+  "head_right": "Part 13 · Events (الجزء 13 · الأحداث)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 5.6
+  },
+  "scenes": [
     {
-     "value": "2",
-     "label": "حدثان لكل مفتاح: ضغط وإفلات"
+      "template": "title",
+      "id": "mooc-part-13-3-p01",
+      "eyebrow": "الحلقة تسمع ما يفعله المستخدم",
+      "eyebrow_en": "The loop hears the user",
+      "title": "الأحداث",
+      "title_en": "Events",
+      "title_px": 96,
+      "byline": "الجزء 13 · القسم الثالث · برمجة بايثون 2026",
+      "lede": "نظام التشغيل يرسل كل ضغطة وكل حركة إلى برنامجك، والحلقة الرئيسية تقرأها وتتفاعل معها.",
+      "stats": [
+        {
+          "value": "2",
+          "label": "حدثان لكل مفتاح: ضغط وإفلات"
+        },
+        {
+          "value": "1",
+          "label": "زر الفأرة الأيسر"
+        },
+        {
+          "value": "120",
+          "label": "بكسلًا في الثانية مع العلمين"
+        }
+      ],
+      "narration": "حتى الآن كانت حلقتنا الرئيسية تتجاهل كل شيء إلا الإغلاق، مع أن نظام التشغيل يرسل إليها كل ضغطة مفتاح وكل حركة فأرة. في هذا القسم نقرأ هذه الأحداث ونستخدمها في تحريك الروبوت والتفاعل معه.",
+      "reveal_at": "auto",
+      "duration": 20.4
     },
     {
-     "value": "1",
-     "label": "زر الفأرة الأيسر"
+      "template": "section",
+      "id": "mooc-part-13-3-p02",
+      "kicker": "الجزء 13 · القسم الثالث",
+      "kicker_en": "Part 13 · Section 3",
+      "title": "لكل حدث نوع",
+      "title_en": "Every event has a type",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "النوع يخبرك ما وقع، والبيانات تخبرك أين وكيف",
+        "أسهل طريقة للاستكشاف: اطبع الحدث وجرّب"
+      ],
+      "code": "while True:\n    for event in pygame.event.get():\n        print(event)\n        if event.type == pygame.QUIT:\n            exit()",
+      "code_caption": "كل حدث مطبوع يحمل نوعه وبياناته",
+      "narration": "كل حدث يحمل نوعًا، وقد يحمل معه معلومات إضافية: موقع المؤشر، أو المفتاح الذي ضُغط. أسهل طريقة لمعرفة ما يصلك هي أن تطبع كل حدث وأنت تجرّب، فتقرأ النوع والبيانات معًا.",
+      "reveal_at": "auto",
+      "duration": 19.133
     },
     {
-     "value": "120",
-     "label": "بكسلًا في الثانية مع العلمين"
+      "template": "section",
+      "id": "mooc-part-13-3-p03",
+      "kicker": "الجزء 13 · القسم الثالث",
+      "kicker_en": "Part 13 · Section 3",
+      "title": "أحداث المفاتيح",
+      "title_en": "Keyboard events",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "KEYDOWN عند الضغط و KEYUP عند الإفلات",
+        "ولكل مفتاح ثابت مثل K_LEFT و K_RIGHT"
+      ],
+      "code": "if event.type == pygame.KEYDOWN:\n    if event.key == pygame.K_LEFT:\n        print(\"left\")\n    if event.key == pygame.K_RIGHT:\n        print(\"right\")",
+      "code_caption": "نقارن المفتاح بالثابت الذي يهمّنا",
+      "narration": "أحداث لوحة المفاتيح نوعان: KEYDOWN عند الضغط، و KEYUP عند الإفلات. ولكل مفتاح ثابت في pygame، مثل K_LEFT و K_RIGHT، فتقارن به لتسمع المفتاح الذي يهمك.",
+      "reveal_at": "auto",
+      "duration": 18.734
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-13-3-p04",
+      "kicker": "الجزء 13 · القسم الثالث",
+      "kicker_en": "Part 13 · Section 3",
+      "title": "خطوة عند كل ضغطة",
+      "title_en": "One step per press",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "كل ضغطة تحرّك الروبوت عشرة بكسلات",
+        "وإبقاء المفتاح مضغوطًا لا يحرّكه أكثر"
+      ],
+      "code": "if event.key == pygame.K_LEFT:\n    x -= 10\nif event.key == pygame.K_RIGHT:\n    x += 10",
+      "code_caption": "حركة واحدة لكل حدث ضغط",
+      "narration": "أبسط تفاعل: عند كل ضغطة نغيّر x بمقدار عشرة. البرنامج يعمل، لكنك تحتاج ضغطة جديدة لكل خطوة، فإذا أبقيت المفتاح مضغوطًا توقّف الروبوت بعد أول نقلة.",
+      "reveal_at": "auto",
+      "duration": 17.533
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-13-3-p05",
+      "kicker": "الجزء 13 · القسم الثالث",
+      "kicker_en": "Part 13 · Section 3",
+      "title": "المفتاح المضغوط",
+      "title_en": "While the key is held",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "علم لكل اتجاه: صحيح عند الضغط وخطأ عند الإفلات",
+        "والحركة تُنفَّذ في كل إطار ما دام العلم صحيحًا"
+      ],
+      "code": "to_right = False\nto_left = False\n\nif to_right:\n    x += 2\nif to_left:\n    x -= 2",
+      "code_caption": "بكسلان في كل إطار: 120 في الثانية",
+      "narration": "لحركة متواصلة نحتفظ بعلمين: to_right و to_left. عند الضغط نصيّر العلم صحيحًا، وعند الإفلات نعيده خطأ، ثم نحرّك في كل إطار ما دام العلم صحيحًا. والحركة الآن مئة وعشرون بكسلًا في الثانية.",
+      "reveal_at": "auto",
+      "duration": 21.933
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-13-3-p06",
+      "kicker": "الجزء 13 · القسم الثالث",
+      "kicker_en": "Part 13 · Section 3",
+      "title": "أحداث الفأرة",
+      "title_en": "Mouse events",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "MOUSEBUTTONDOWN يحمل الزر وموقعه",
+        "الزر 1 هو الأيسر، و 3 هو الأيمن"
+      ],
+      "code": "if event.type == pygame.MOUSEBUTTONDOWN:\n    print(\"you pressed the button number\",\n          event.button, \"at location\", event.pos)",
+      "code_caption": "بيانات الحدث تُقرأ من الحقول",
+      "narration": "وأحداث الفأرة تأتي بالنقر والحركة. MOUSEBUTTONDOWN يحمل الزر الذي ضُغط وموقعه: الزر واحد هو الأيسر، وثلاثة هو الأيمن. و MOUSEMOTION يحمل موقع المؤشر أثناء تحركه.",
+      "reveal_at": "auto",
+      "duration": 17.834
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-13-3-p07",
+      "kicker": "الجزء 13 · القسم الثالث",
+      "kicker_en": "Part 13 · Section 3",
+      "title": "رسم عند النقر",
+      "title_en": "Drawing where you click",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "نطرح نصف البعد ليقع مركز الصورة عند المؤشر",
+        "والرسم يحدث داخل معالجة الحدث"
+      ],
+      "code": "x = event.pos[0]-robot.get_width()/2\ny = event.pos[1]-robot.get_height()/2",
+      "code_caption": "من موقع النقر إلى زاوية الصورة",
+      "narration": "لنرسم روبوتًا حيث ينقر المستخدم: نأخذ موقع النقر، ونطرح نصف عرض الصورة ونصف ارتفاعها، فيقع مركز الروبوت عند المؤشر لا زاويته. ثم نرسم ونحدّث النافذة داخل معالجة الحدث نفسها.",
+      "reveal_at": "auto",
+      "duration": 19.366
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-13-3-p08",
+      "kicker": "الجزء 13 · القسم الثالث",
+      "kicker_en": "Part 13 · Section 3",
+      "title": "الروبوت يتبع المؤشر",
+      "title_en": "Following the pointer",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "موقع الروبوت وموقع الهدف في متغيّرين",
+        "وكل إطار يقرّبه خطوة واحدة"
+      ],
+      "code": "if robot_x > target_x:\n    robot_x -= 1\nif robot_x < target_x:\n    robot_x += 1",
+      "code_caption": "MOUSEMOTION يحدّث الهدف",
+      "narration": "ولجعل الروبوت يتبع المؤشر نحتفظ بموقعين: موقع الروبوت وموقع الهدف الذي يحدّده MOUSEMOTION. وفي كل إطار نقارن الإحداثيين ونحرّك الروبوت بكسلًا نحو الهدف، فيصل بعد قليل ويبقى عنده.",
+      "reveal_at": "auto",
+      "duration": 19.567
+    },
+    {
+      "template": "takeaway",
+      "id": "mooc-part-13-3-p09",
+      "eyebrow": "ما يبقى معك",
+      "eyebrow_en": "What stays with you",
+      "title": "أربع خطوات لكل حدث",
+      "title_en": "Four steps for every event",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 16,
+      "items": [
+        "اقرأ نوع الحدث، ثم اقرأ بياناته",
+        "KEYDOWN و KEYUP يضبطان علمًا لكل اتجاه",
+        "MOUSEBUTTONDOWN يحمل الزر و event.pos",
+        "والحركة تُحسب في الحلقة، لا في الحدث"
+      ],
+      "narration": "الأحداث أربع خطوات: اقرأ نوع الحدث، وقارن بمعلوماته، وخزّن الحالة في متغيّر، ثم حرّك أو ارسم في الحلقة. وبالعلمين تحصل على حركة متواصلة، وبالموقعين على تتبّع سلس.",
+      "reveal_at": "auto",
+      "duration": 19.233
+    },
+    {
+      "template": "closing",
+      "id": "mooc-part-13-3-p10",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تقنيات pygame إضافية",
+      "title_en": "More Pygame Techniques",
+      "title_px": 84,
+      "byline": "الفيديو الثالث عشر · تقنيات pygame إضافية",
+      "url": "/book/mooc/part-13/4-more-pygame-techniques/",
+      "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
+      "narration": "الآن يستجيب برنامجك للمستخدم. في القسم التالي نضيف ما تبقّى من أدوات pygame: عنوان النافذة، ورسم الأشكال، ورسم النص على الشاشة.",
+      "reveal_at": "auto",
+      "duration": 14.867
     }
-   ],
-   "narration": "حتى الآن كانت حلقتنا الرئيسية تتجاهل كل شيء إلا الإغلاق، مع أن نظام التشغيل يرسل إليها كل ضغطة مفتاح وكل حركة فأرة. في هذا القسم نقرأ هذه الأحداث ونستخدمها في تحريك الروبوت والتفاعل معه.",
-   "reveal_at": "auto",
-   "duration": 20.4
+  ],
+  "provenance": {
+    "page": "content/mooc/part-13--3-events.md",
+    "page_commit": "a35d18d166428b2c4b405ef6b14dfe841106d076",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "mooc-part-13-3-p02",
-   "kicker": "الجزء 13 · القسم الثالث",
-   "kicker_en": "Part 13 · Section 3",
-   "title": "لكل حدث نوع",
-   "title_en": "Every event has a type",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "النوع يخبرك ما وقع، والبيانات تخبرك أين وكيف",
-    "أسهل طريقة للاستكشاف: اطبع الحدث وجرّب"
-   ],
-   "code": "while True:\n    for event in pygame.event.get():\n        print(event)\n        if event.type == pygame.QUIT:\n            exit()",
-   "code_caption": "كل حدث مطبوع يحمل نوعه وبياناته",
-   "narration": "كل حدث يحمل نوعًا، وقد يحمل معه معلومات إضافية: موقع المؤشر، أو المفتاح الذي ضُغط. أسهل طريقة لمعرفة ما يصلك هي أن تطبع كل حدث وأنت تجرّب، فتقرأ النوع والبيانات معًا.",
-   "reveal_at": "auto",
-   "duration": 19.133
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-13-3-p03",
-   "kicker": "الجزء 13 · القسم الثالث",
-   "kicker_en": "Part 13 · Section 3",
-   "title": "أحداث المفاتيح",
-   "title_en": "Keyboard events",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "KEYDOWN عند الضغط و KEYUP عند الإفلات",
-    "ولكل مفتاح ثابت مثل K_LEFT و K_RIGHT"
-   ],
-   "code": "if event.type == pygame.KEYDOWN:\n    if event.key == pygame.K_LEFT:\n        print(\"left\")\n    if event.key == pygame.K_RIGHT:\n        print(\"right\")",
-   "code_caption": "نقارن المفتاح بالثابت الذي يهمّنا",
-   "narration": "أحداث لوحة المفاتيح نوعان: KEYDOWN عند الضغط، و KEYUP عند الإفلات. ولكل مفتاح ثابت في pygame، مثل K_LEFT و K_RIGHT، فتقارن به لتسمع المفتاح الذي يهمك.",
-   "reveal_at": "auto",
-   "duration": 18.734
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-13-3-p04",
-   "kicker": "الجزء 13 · القسم الثالث",
-   "kicker_en": "Part 13 · Section 3",
-   "title": "خطوة عند كل ضغطة",
-   "title_en": "One step per press",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "كل ضغطة تحرّك الروبوت عشرة بكسلات",
-    "وإبقاء المفتاح مضغوطًا لا يحرّكه أكثر"
-   ],
-   "code": "if event.key == pygame.K_LEFT:\n    x -= 10\nif event.key == pygame.K_RIGHT:\n    x += 10",
-   "code_caption": "حركة واحدة لكل حدث ضغط",
-   "narration": "أبسط تفاعل: عند كل ضغطة نغيّر x بمقدار عشرة. البرنامج يعمل، لكنك تحتاج ضغطة جديدة لكل خطوة، فإذا أبقيت المفتاح مضغوطًا توقّف الروبوت بعد أول نقلة.",
-   "reveal_at": "auto",
-   "duration": 17.533
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-13-3-p05",
-   "kicker": "الجزء 13 · القسم الثالث",
-   "kicker_en": "Part 13 · Section 3",
-   "title": "المفتاح المضغوط",
-   "title_en": "While the key is held",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "علم لكل اتجاه: صحيح عند الضغط وخطأ عند الإفلات",
-    "والحركة تُنفَّذ في كل إطار ما دام العلم صحيحًا"
-   ],
-   "code": "to_right = False\nto_left = False\n\nif to_right:\n    x += 2\nif to_left:\n    x -= 2",
-   "code_caption": "بكسلان في كل إطار: 120 في الثانية",
-   "narration": "لحركة متواصلة نحتفظ بعلمين: to_right و to_left. عند الضغط نصيّر العلم صحيحًا، وعند الإفلات نعيده خطأ، ثم نحرّك في كل إطار ما دام العلم صحيحًا. والحركة الآن مئة وعشرون بكسلًا في الثانية.",
-   "reveal_at": "auto",
-   "duration": 21.933
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-13-3-p06",
-   "kicker": "الجزء 13 · القسم الثالث",
-   "kicker_en": "Part 13 · Section 3",
-   "title": "أحداث الفأرة",
-   "title_en": "Mouse events",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "MOUSEBUTTONDOWN يحمل الزر وموقعه",
-    "الزر 1 هو الأيسر، و 3 هو الأيمن"
-   ],
-   "code": "if event.type == pygame.MOUSEBUTTONDOWN:\n    print(\"you pressed the button number\",\n          event.button, \"at location\", event.pos)",
-   "code_caption": "بيانات الحدث تُقرأ من الحقول",
-   "narration": "وأحداث الفأرة تأتي بالنقر والحركة. MOUSEBUTTONDOWN يحمل الزر الذي ضُغط وموقعه: الزر واحد هو الأيسر، وثلاثة هو الأيمن. و MOUSEMOTION يحمل موقع المؤشر أثناء تحركه.",
-   "reveal_at": "auto",
-   "duration": 17.834
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-13-3-p07",
-   "kicker": "الجزء 13 · القسم الثالث",
-   "kicker_en": "Part 13 · Section 3",
-   "title": "رسم عند النقر",
-   "title_en": "Drawing where you click",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "نطرح نصف البعد ليقع مركز الصورة عند المؤشر",
-    "والرسم يحدث داخل معالجة الحدث"
-   ],
-   "code": "x = event.pos[0]-robot.get_width()/2\ny = event.pos[1]-robot.get_height()/2",
-   "code_caption": "من موقع النقر إلى زاوية الصورة",
-   "narration": "لنرسم روبوتًا حيث ينقر المستخدم: نأخذ موقع النقر، ونطرح نصف عرض الصورة ونصف ارتفاعها، فيقع مركز الروبوت عند المؤشر لا زاويته. ثم نرسم ونحدّث النافذة داخل معالجة الحدث نفسها.",
-   "reveal_at": "auto",
-   "duration": 19.366
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-13-3-p08",
-   "kicker": "الجزء 13 · القسم الثالث",
-   "kicker_en": "Part 13 · Section 3",
-   "title": "الروبوت يتبع المؤشر",
-   "title_en": "Following the pointer",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "موقع الروبوت وموقع الهدف في متغيّرين",
-    "وكل إطار يقرّبه خطوة واحدة"
-   ],
-   "code": "if robot_x > target_x:\n    robot_x -= 1\nif robot_x < target_x:\n    robot_x += 1",
-   "code_caption": "MOUSEMOTION يحدّث الهدف",
-   "narration": "ولجعل الروبوت يتبع المؤشر نحتفظ بموقعين: موقع الروبوت وموقع الهدف الذي يحدّده MOUSEMOTION. وفي كل إطار نقارن الإحداثيين ونحرّك الروبوت بكسلًا نحو الهدف، فيصل بعد قليل ويبقى عنده.",
-   "reveal_at": "auto",
-   "duration": 19.567
-  },
-  {
-   "template": "takeaway",
-   "id": "mooc-part-13-3-p09",
-   "eyebrow": "ما يبقى معك",
-   "eyebrow_en": "What stays with you",
-   "title": "أربع خطوات لكل حدث",
-   "title_en": "Four steps for every event",
-   "title_px": 76,
-   "item_px": 34,
-   "item_pad": 16,
-   "items": [
-    "اقرأ نوع الحدث، ثم اقرأ بياناته",
-    "KEYDOWN و KEYUP يضبطان علمًا لكل اتجاه",
-    "MOUSEBUTTONDOWN يحمل الزر و event.pos",
-    "والحركة تُحسب في الحلقة، لا في الحدث"
-   ],
-   "narration": "الأحداث أربع خطوات: اقرأ نوع الحدث، وقارن بمعلوماته، وخزّن الحالة في متغيّر، ثم حرّك أو ارسم في الحلقة. وبالعلمين تحصل على حركة متواصلة، وبالموقعين على تتبّع سلس.",
-   "reveal_at": "auto",
-   "duration": 19.233
-  },
-  {
-   "template": "closing",
-   "id": "mooc-part-13-3-p10",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "تقنيات pygame إضافية",
-   "title_en": "More Pygame Techniques",
-   "title_px": 84,
-   "byline": "الفيديو الثالث عشر · تقنيات pygame إضافية",
-   "url": "/book/mooc/part-13/4-more-pygame-techniques/",
-   "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "narration": "الآن يستجيب برنامجك للمستخدم. في القسم التالي نضيف ما تبقّى من أدوات pygame: عنوان النافذة، ورسم الأشكال، ورسم النص على الشاشة.",
-   "reveal_at": "auto",
-   "duration": 14.867
-  }
- ],
- "provenance": {
-  "page": "content/mooc/part-13--3-events.md",
-  "page_commit": "a35d18d166428b2c4b405ef6b14dfe841106d076",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

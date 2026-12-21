@@ -1,138 +1,138 @@
 {
- "id": "ocaml-manual/ch27",
- "book": "ocaml-manual",
- "title": "27 The “Tail Modulo Constructor” program transformation (تحويل البرنامج «ذَيلِي مع الباني»)",
- "head_left": "The OCaml Manual (دليل اللغة)",
- "head_right": "Chapter 27 · The “Tail Modulo Constructor” program transformation (الفصل السابع والعشرون: تحويل البرنامج «ذَيلِي مع الباني»)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/ocaml-manual/ch27--index.md",
-  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "ocaml-manual-ch27-index-p01",
-   "kicker": "المشكلة",
-   "kicker_en": "The problem",
-   "title": "بناء حول النتيجة",
-   "title_en": "Work after the call",
-   "items": [
-    "نداء ذيلي يعني لا عمل بعده",
-    "وبناء قيمة حول النتيجة عمل",
-    "فيفقد النداء ذيليّته"
-   ],
-   "narration": "النداء الذيلِي هو نداء لا عمل بعده، ولهذا لا يستهلك إطارًا جديدًا. لكنّ بناء قيمة حول نتيجة النداء، كتغليفها في باني، عملٌ يقع بعد النداء فيفقد النداء ذيليّته، ويستهلك مكدّسًا مع كل خطوة.",
-   "duration": 22.594,
-   "reveal_at": "auto"
+  "id": "ocaml-manual/ch27",
+  "book": "ocaml-manual",
+  "title": "27 The “Tail Modulo Constructor” program transformation (تحويل البرنامج «ذَيلِي مع الباني»)",
+  "head_left": "The OCaml Manual (دليل اللغة)",
+  "head_right": "Chapter 27 · The “Tail Modulo Constructor” program transformation (الفصل السابع والعشرون: تحويل البرنامج «ذَيلِي مع الباني»)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
   },
-  {
-   "template": "section",
-   "id": "ocaml-manual-ch27-index-p02",
-   "kicker": "التحويل",
-   "kicker_en": "The transformation",
-   "title": "إزالة الالتباس أولًا",
-   "title_en": "Disambiguate first",
-   "items": [
-    "أي بناء يُقصد",
-    "وأي ترتيب تنفيذ",
-    "حتى لا يخطئ المحوّل"
-   ],
-   "narration": "التحويل يبدأ بإزالة الالتباس: أي بناء يُقصد، وبأي ترتيب تُنفَّذ الأجزاء. وبلا هذا التوضيح يخطئ المحوّل، فينتج برنامجًا يعمل لكن بترتيب مختلف عن الذي كتبته.",
-   "duration": 18.672,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "ocaml-manual-ch27-index-p03",
-   "kicker": "الخطر",
-   "kicker_en": "The danger",
-   "title": "الخروج من التحويل",
-   "title_en": "Leaving it",
-   "items": [
-    "بعض الأشكال تُخرج الشيفرة من التحويل",
-    "فتعود كلفة المكدّس",
-    "بلا إشعار واضح"
-   ],
-   "narration": "الخطر أنّ بعض الأشكال تُخرج الشيفرة من التحويل بصمت، فتعود كلفة المكدّس بلا إشعار. ولهذا يعرض الفصل الأشكال التي تخرج منه صراحةً، لأنّ الخطأ هنا لا يظهر إلّا في بيانات كبيرة.",
-   "duration": 19.636,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/ocaml-manual/ch27--index.md",
+    "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "ocaml-manual-ch27-index-p04",
-   "kicker": "التفاصيل",
-   "kicker_en": "Details",
-   "title": "كيف يعمل",
-   "title_en": "How it works",
-   "items": [
-    "البناء يُؤجَّل",
-    "والنتيجة تُمرَّر",
-    "ثم تُبنى في النهاية"
-   ],
-   "narration": "التحويل يعمل بتأجيل البناء: يُمرَّر ما يلزم لبناء القيمة بدل بناءها فورًا، ثم تُبنى في النهاية. وبه يصير النداء ذيليًّا رغم أنّ الشيفرة المكتوبة تبني قيمة حول النتيجة.",
-   "duration": 18.359,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "section",
-   "id": "ocaml-manual-ch27-index-p05",
-   "kicker": "القيود",
-   "kicker_en": "Limitations",
-   "title": "ما لا يغطّيه بعد",
-   "title_en": "Not yet",
-   "items": [
-    "أشكال لا يدعمها",
-    "وحالات تحتاج كتابة يدوية",
-    "والفصل يعدّدها"
-   ],
-   "narration": "القيود مذكورة صراحةً: أشكال لا يدعمها التحويل، وحالات تحتاج كتابة يدوية. ومن يعرفها يكتب الشيفرة بالشكل الذي يُحوَّل، بدل أن يكتشف بعد القياس أنّ التحويل لم يحدث.",
-   "duration": 19.23,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "section",
-   "id": "ocaml-manual-ch27-index-p06",
-   "kicker": "لماذا يهمّ",
-   "kicker_en": "Why it matters",
-   "title": "عمومية بلا ثمن مكدّس",
-   "title_en": "Generality, no stack cost",
-   "items": [
-    "شيفرة تُقرأ كبناء عادي",
-    "وتعمل كحلقة",
-    "وهذا مكسب الشكل"
-   ],
-   "narration": "قيمة هذا التحويل أنّ الشيفرة تُقرأ كبناء عادي على نتيجة، وتعمل كحلقة بلا نموّ في المكدّس. وهو مكسب للمكتبات التي تبني أنواعًا عامّة وتريد أن تعمل على بيانات كبيرة بلا انهيار.",
-   "duration": 19.462,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "ocaml-manual-ch27-index-p07",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "الكشف عن تسابقات البيانات وقت التشغيل باستخدام ThreadSanitizer",
-   "title_en": "28 Runtime detection of data races with ThreadSanitizer",
-   "byline": "الفصل التالي · الكشف عن تسابقات البيانات وقت التشغيل باستخدام ThreadSanitizer",
-   "url": "/book/ocaml-manual/ch28/index/",
-   "note": "دليل لغة OCaml — Xavier Leroy, Damien Doligez, Alain Frisch, Jacques Garrigue, Didier Rémy, KC Sivaramakrishnan and Jérôme Vouillon, INRIA (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-SA 4.0",
-   "narration": "في الفصل القادم ننتقل إلى كشف تسابقات البيانات في وقت التشغيل بأداة معروفة.",
-   "reveal_at": "auto",
-   "duration": 11.231,
-   "title_px": 60
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch27-index-p01",
+      "kicker": "المشكلة",
+      "kicker_en": "The problem",
+      "title": "بناء حول النتيجة",
+      "title_en": "Work after the call",
+      "items": [
+        "نداء ذيلي يعني لا عمل بعده",
+        "وبناء قيمة حول النتيجة عمل",
+        "فيفقد النداء ذيليّته"
+      ],
+      "narration": "النداء الذيلِي هو نداء لا عمل بعده، ولهذا لا يستهلك إطارًا جديدًا. لكنّ بناء قيمة حول نتيجة النداء، كتغليفها في باني، عملٌ يقع بعد النداء فيفقد النداء ذيليّته، ويستهلك مكدّسًا مع كل خطوة.",
+      "duration": 22.594,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch27-index-p02",
+      "kicker": "التحويل",
+      "kicker_en": "The transformation",
+      "title": "إزالة الالتباس أولًا",
+      "title_en": "Disambiguate first",
+      "items": [
+        "أي بناء يُقصد",
+        "وأي ترتيب تنفيذ",
+        "حتى لا يخطئ المحوّل"
+      ],
+      "narration": "التحويل يبدأ بإزالة الالتباس: أي بناء يُقصد، وبأي ترتيب تُنفَّذ الأجزاء. وبلا هذا التوضيح يخطئ المحوّل، فينتج برنامجًا يعمل لكن بترتيب مختلف عن الذي كتبته.",
+      "duration": 18.672,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch27-index-p03",
+      "kicker": "الخطر",
+      "kicker_en": "The danger",
+      "title": "الخروج من التحويل",
+      "title_en": "Leaving it",
+      "items": [
+        "بعض الأشكال تُخرج الشيفرة من التحويل",
+        "فتعود كلفة المكدّس",
+        "بلا إشعار واضح"
+      ],
+      "narration": "الخطر أنّ بعض الأشكال تُخرج الشيفرة من التحويل بصمت، فتعود كلفة المكدّس بلا إشعار. ولهذا يعرض الفصل الأشكال التي تخرج منه صراحةً، لأنّ الخطأ هنا لا يظهر إلّا في بيانات كبيرة.",
+      "duration": 19.636,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch27-index-p04",
+      "kicker": "التفاصيل",
+      "kicker_en": "Details",
+      "title": "كيف يعمل",
+      "title_en": "How it works",
+      "items": [
+        "البناء يُؤجَّل",
+        "والنتيجة تُمرَّر",
+        "ثم تُبنى في النهاية"
+      ],
+      "narration": "التحويل يعمل بتأجيل البناء: يُمرَّر ما يلزم لبناء القيمة بدل بناءها فورًا، ثم تُبنى في النهاية. وبه يصير النداء ذيليًّا رغم أنّ الشيفرة المكتوبة تبني قيمة حول النتيجة.",
+      "duration": 18.359,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch27-index-p05",
+      "kicker": "القيود",
+      "kicker_en": "Limitations",
+      "title": "ما لا يغطّيه بعد",
+      "title_en": "Not yet",
+      "items": [
+        "أشكال لا يدعمها",
+        "وحالات تحتاج كتابة يدوية",
+        "والفصل يعدّدها"
+      ],
+      "narration": "القيود مذكورة صراحةً: أشكال لا يدعمها التحويل، وحالات تحتاج كتابة يدوية. ومن يعرفها يكتب الشيفرة بالشكل الذي يُحوَّل، بدل أن يكتشف بعد القياس أنّ التحويل لم يحدث.",
+      "duration": 19.23,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "ocaml-manual-ch27-index-p06",
+      "kicker": "لماذا يهمّ",
+      "kicker_en": "Why it matters",
+      "title": "عمومية بلا ثمن مكدّس",
+      "title_en": "Generality, no stack cost",
+      "items": [
+        "شيفرة تُقرأ كبناء عادي",
+        "وتعمل كحلقة",
+        "وهذا مكسب الشكل"
+      ],
+      "narration": "قيمة هذا التحويل أنّ الشيفرة تُقرأ كبناء عادي على نتيجة، وتعمل كحلقة بلا نموّ في المكدّس. وهو مكسب للمكتبات التي تبني أنواعًا عامّة وتريد أن تعمل على بيانات كبيرة بلا انهيار.",
+      "duration": 19.462,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "ocaml-manual-ch27-index-p07",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الكشف عن تسابقات البيانات وقت التشغيل باستخدام ThreadSanitizer",
+      "title_en": "28 Runtime detection of data races with ThreadSanitizer",
+      "byline": "الفصل التالي · الكشف عن تسابقات البيانات وقت التشغيل باستخدام ThreadSanitizer",
+      "url": "/book/ocaml-manual/ch28/index/",
+      "note": "دليل لغة OCaml — Xavier Leroy, Damien Doligez, Alain Frisch, Jacques Garrigue, Didier Rémy, KC Sivaramakrishnan and Jérôme Vouillon, INRIA · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 4.0)",
+      "narration": "في الفصل القادم ننتقل إلى كشف تسابقات البيانات في وقت التشغيل بأداة معروفة.",
+      "reveal_at": "auto",
+      "duration": 11.231,
+      "title_px": 60
+    }
+  ]
 }

@@ -1,106 +1,106 @@
 {
- "id": "hello-algo/chapter_divide_and_conquer--exercises",
- "book": "hello-algo",
- "title": "Exercises (تمارين)",
- "head_left": "Hello Algo (مرحباً بالخوارزميات)",
- "head_right": "Divide and Conquer (التقسيم والتغلب)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/hello-algo/chapter_divide_and_conquer--exercises.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "hello-algo-divide-and-conquer--exercises-p01",
-   "kicker": "مراجعة المفاهيم",
-   "kicker_en": "Concept review",
-   "title": "ما يصلح للتقسيم",
-   "title_en": "What suits divide and conquer",
-   "items": [
-    "أي مهمة تُقسَم إلى نصفين ثم تُدمج",
-    "وكيف ينصّف الرفع بالتربيع الأُس",
-    "وأي عقدة جذر لمتتاليتي اجتياز"
-   ],
-   "narration": "المراجعة تعرض مهام وترفض أو تقبل تقسيمها إلى نصفين ثم دمج النتيجتين، وتسأل عن كل مهمة على حدة. ثم تنتقل إلى دالة تعاودية ترفع عددًا إلى أُس بالتربيع وتطلب تتبّع قيم الوسيطة حتى الحالة الأساسية، وتنتهي بمتتاليتي اجتياز لشجرة واحدة وتسأل أي عقدة هي الجذر وأين ينقسم الاجتياز.",
-   "duration": 33.1,
-   "reveal_at": "auto"
+  "id": "hello-algo/chapter_divide_and_conquer--exercises",
+  "book": "hello-algo",
+  "title": "Exercises (تمارين)",
+  "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+  "head_right": "Divide and Conquer (التقسيم والتغلب)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-divide-and-conquer--exercises-p02",
-   "kicker": "الإجابات",
-   "kicker_en": "The answers",
-   "title": "النصف والنصفان",
-   "title_en": "Halves and the middle",
-   "items": [
-    "ترتيب الدمج يصلح، والمسح الكامل لا يقلّل العمل",
-    "والأُس يسير خمسة ثم اثنين ثم واحدًا ثم صفرًا",
-    "وأول عقدة في الاجتياز المسبق هي الجذر"
-   ],
-   "narration": "ترتيب الدمج يصلح للتقسيم والتغلب لأن النصفين يُرتَّبان مستقلين ثم يُدمجان في زمن خطّي، أما مسح جميع العناصر فقسمته لا تقلّل العمل الكلي. والأُس في الرفع بالتربيع ينزل إلى نصفه في كل نداء حتى يبلغ صفرًا. وفي متتاليتي الاجتياز تكون أول عقدة في المسبق هي الجذر، وهي التي تقسم الداخلي إلى يسار ويمين.",
-   "duration": 36.55,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "hello-algo-divide-and-conquer--exercises-p03",
-   "kicker": "التمارين البرمجية",
-   "kicker_en": "Programming exercises",
-   "title": "الرفع إلى قوة",
-   "title_en": "Exponentiation",
-   "items": [
-    "احسب عددًا مرفوعًا إلى أُس صحيح",
-    "بنصفة الأُس في كل نداء",
-    "بلا دالة رفع جاهزة"
-   ],
-   "narration": "التمرين يطلب حساب عدد حقيقي مرفوع إلى أُس صحيح دون استدعاء دالة الرفع المدمجة، بطريقة التقسيم والتغلب: يُنصَّف الأُس في كل نداء، ويُضرب نصف الناتج في نفسه، ويُضاف ضرب واحد في x إن كان الأُس فرديًا. وهذا يقلّل عدد الضربات من خطّي في الأُس إلى لوغاريتمي.",
-   "duration": 31.72,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/hello-algo/chapter_divide_and_conquer--exercises.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-divide-and-conquer--exercises-p04",
-   "kicker": "الطريق",
-   "kicker_en": "The way in",
-   "title": "احفظ النصف",
-   "title_en": "Keep the half",
-   "items": [
-    "الأُس صفر يعيد واحدًا",
-    "وخزّن النصف بدلًا من نداءين",
-    "والأُس السالب يقلب العدد أولًا"
-   ],
-   "narration": "الطريق إلى الحل يبدأ بالحالة الأساسية: أُس صفر يعيد واحدًا. ثم يُحسب النصف مرة واحدة ويُخزَّن، لأن نداءه مرتين يعيد العمل إلى تعقيد خطّي ويهدم الغرض كله. وإن كان الأُس سالبًا يُقلب العدد إلى مقلوبه ويصير الأُس موجبًا قبل أي حساب.",
-   "duration": 28.28,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "hello-algo-divide-and-conquer--exercises-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "التتبّع الرجعي",
-   "title_en": "Backtracking",
-   "title_px": 88,
-   "byline": "الفصل الثالث عشر · التتبّع الرجعي",
-   "url": "/book/hello-algo/chapter_backtracking/index/",
-   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "narration": "في الفصل التالي التتبّع الرجعي: بحث يجرّب ثم يرجع.",
-   "reveal_at": "auto",
-   "duration": 6.21
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hello-algo-divide-and-conquer--exercises-p01",
+      "kicker": "مراجعة المفاهيم",
+      "kicker_en": "Concept review",
+      "title": "ما يصلح للتقسيم",
+      "title_en": "What suits divide and conquer",
+      "items": [
+        "أي مهمة تُقسَم إلى نصفين ثم تُدمج",
+        "وكيف ينصّف الرفع بالتربيع الأُس",
+        "وأي عقدة جذر لمتتاليتي اجتياز"
+      ],
+      "narration": "المراجعة تعرض مهام وترفض أو تقبل تقسيمها إلى نصفين ثم دمج النتيجتين، وتسأل عن كل مهمة على حدة. ثم تنتقل إلى دالة تعاودية ترفع عددًا إلى أُس بالتربيع وتطلب تتبّع قيم الوسيطة حتى الحالة الأساسية، وتنتهي بمتتاليتي اجتياز لشجرة واحدة وتسأل أي عقدة هي الجذر وأين ينقسم الاجتياز.",
+      "duration": 33.1,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-divide-and-conquer--exercises-p02",
+      "kicker": "الإجابات",
+      "kicker_en": "The answers",
+      "title": "النصف والنصفان",
+      "title_en": "Halves and the middle",
+      "items": [
+        "ترتيب الدمج يصلح، والمسح الكامل لا يقلّل العمل",
+        "والأُس يسير خمسة ثم اثنين ثم واحدًا ثم صفرًا",
+        "وأول عقدة في الاجتياز المسبق هي الجذر"
+      ],
+      "narration": "ترتيب الدمج يصلح للتقسيم والتغلب لأن النصفين يُرتَّبان مستقلين ثم يُدمجان في زمن خطّي، أما مسح جميع العناصر فقسمته لا تقلّل العمل الكلي. والأُس في الرفع بالتربيع ينزل إلى نصفه في كل نداء حتى يبلغ صفرًا. وفي متتاليتي الاجتياز تكون أول عقدة في المسبق هي الجذر، وهي التي تقسم الداخلي إلى يسار ويمين.",
+      "duration": 36.55,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-divide-and-conquer--exercises-p03",
+      "kicker": "التمارين البرمجية",
+      "kicker_en": "Programming exercises",
+      "title": "الرفع إلى قوة",
+      "title_en": "Exponentiation",
+      "items": [
+        "احسب عددًا مرفوعًا إلى أُس صحيح",
+        "بنصفة الأُس في كل نداء",
+        "بلا دالة رفع جاهزة"
+      ],
+      "narration": "التمرين يطلب حساب عدد حقيقي مرفوع إلى أُس صحيح دون استدعاء دالة الرفع المدمجة، بطريقة التقسيم والتغلب: يُنصَّف الأُس في كل نداء، ويُضرب نصف الناتج في نفسه، ويُضاف ضرب واحد في x إن كان الأُس فرديًا. وهذا يقلّل عدد الضربات من خطّي في الأُس إلى لوغاريتمي.",
+      "duration": 31.72,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-divide-and-conquer--exercises-p04",
+      "kicker": "الطريق",
+      "kicker_en": "The way in",
+      "title": "احفظ النصف",
+      "title_en": "Keep the half",
+      "items": [
+        "الأُس صفر يعيد واحدًا",
+        "وخزّن النصف بدلًا من نداءين",
+        "والأُس السالب يقلب العدد أولًا"
+      ],
+      "narration": "الطريق إلى الحل يبدأ بالحالة الأساسية: أُس صفر يعيد واحدًا. ثم يُحسب النصف مرة واحدة ويُخزَّن، لأن نداءه مرتين يعيد العمل إلى تعقيد خطّي ويهدم الغرض كله. وإن كان الأُس سالبًا يُقلب العدد إلى مقلوبه ويصير الأُس موجبًا قبل أي حساب.",
+      "duration": 28.28,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "hello-algo-divide-and-conquer--exercises-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "التتبّع الرجعي",
+      "title_en": "Backtracking",
+      "title_px": 88,
+      "byline": "الفصل الثالث عشر · التتبّع الرجعي",
+      "url": "/book/hello-algo/chapter_backtracking/index/",
+      "note": "Hello Algo — krahets · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
+      "narration": "في الفصل التالي التتبّع الرجعي: بحث يجرّب ثم يرجع.",
+      "reveal_at": "auto",
+      "duration": 6.21
+    }
+  ]
 }

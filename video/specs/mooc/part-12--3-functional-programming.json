@@ -1,171 +1,171 @@
 {
- "id": "mooc/part-12--3-functional-programming",
- "book": "mooc",
- "title": "Functional Programming (البرمجة الدالية)",
- "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
- "head_right": "Part 12 · Functional programming (الجزء 12 · البرمجة الدالية)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 3.6
- },
- "scenes": [
-  {
-   "template": "title",
-   "id": "mooc-part-12-3-p01",
-   "eyebrow": "الدوال تمرّ قيمًا",
-   "eyebrow_en": "Functions travel as values",
-   "title": "البرمجة الدالية",
-   "title_en": "Functional Programming",
-   "title_px": 96,
-   "byline": "الجزء 12 · القسم الثالث · البرمجة الدالية",
-   "lede": "دالة تُمرَّر إلى دالة: تعمل على كل عنصر، أو تصفيه، أو تُقلّصه إلى قيمة.",
-   "stats": [
+  "id": "mooc/part-12--3-functional-programming",
+  "book": "mooc",
+  "title": "Functional Programming (البرمجة الدالية)",
+  "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+  "head_right": "Part 12 · Functional programming (الجزء 12 · البرمجة الدالية)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.6
+  },
+  "scenes": [
     {
-     "value": "3",
-     "label": "دوال أساسية في النمط"
+      "template": "title",
+      "id": "mooc-part-12-3-p01",
+      "eyebrow": "الدوال تمرّ قيمًا",
+      "eyebrow_en": "Functions travel as values",
+      "title": "البرمجة الدالية",
+      "title_en": "Functional Programming",
+      "title_px": 96,
+      "byline": "الجزء 12 · القسم الثالث · البرمجة الدالية",
+      "lede": "دالة تُمرَّر إلى دالة: تعمل على كل عنصر، أو تصفيه، أو تُقلّصه إلى قيمة.",
+      "stats": [
+        {
+          "value": "3",
+          "label": "دوال أساسية في النمط"
+        },
+        {
+          "value": "1",
+          "label": "دالة بلا اسم"
+        },
+        {
+          "value": "0",
+          "label": "حاجة إلى حلقة"
+        }
+      ],
+      "narration": "البرمجة الدالية نمط يمرّر الدوال كما تمرّر القيم: دالة تعمل على كل عنصر، ودالة تصفّي العناصر بشرط، ودالة تُقلّص السلسلة إلى قيمة واحدة. وكلها تعمل بلا حلقة تكتبها أنت، فتصير النية أوضح.",
+      "reveal_at": "auto",
+      "duration": 20.38
     },
     {
-     "value": "1",
-     "label": "دالة بلا اسم"
+      "template": "section",
+      "id": "mooc-part-12-3-p02",
+      "kicker": "الجزء 12 · القسم الثالث",
+      "kicker_en": "Part 12 · Section 3",
+      "title": "التطبيق على العناصر",
+      "title_en": "Mapping",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "الدالة تُطبَّق على كل عنصر",
+        "والنتيجة مكرّر لا قائمة",
+        "ويُستهلك مرة واحدة"
+      ],
+      "narration": "الدالة التي تعمل على كل عنصر تأخذ دالة أخرى وقائمة، فتُطبّقها على كل عنصر. ونتيجتها مكرّر لا قائمة: يُمرّ عليه مرة واحدة، فإن مررت عليه مرة ثانية لم يبقَ فيه شيء. وإن أردت قائمة تحتفظ بها، فحوّل النتيجة إلى قائمة.",
+      "code": "words = [\"first\", \"second\", \"third\"]\ncapitalized = list(map(str.capitalize, words))\nprint(capitalized)",
+      "code_caption": "قائمة جديدة من قائمة قديمة",
+      "reveal_at": "auto",
+      "duration": 25.48
     },
     {
-     "value": "0",
-     "label": "حاجة إلى حلقة"
+      "template": "section",
+      "id": "mooc-part-12-3-p03",
+      "kicker": "الجزء 12 · القسم الثالث",
+      "kicker_en": "Part 12 · Section 3",
+      "title": "التصفية",
+      "title_en": "Filtering",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "دالة المعيار تُعيد صحيحًا أو خاطئًا",
+        "وما يصدق يبقى",
+        "وما يكذب يُستبعد"
+      ],
+      "narration": "دالة التصفية تشبه الأولى، لكنها لا تأخذ كل العناصر: تمرّر كل عنصر إلى دالة معيار، فإن أعادت صحيحًا بقي العنصر، وإن أعادت خاطئًا استُبعد. ونتيجتها مكرّر أيضًا، فحوّلها إلى قائمة إن احتجت أن تبقى.",
+      "code": "numbers = [1, 2, 3, 5, 6, 4, 9, 10]\nevens = list(filter(lambda n: n % 2 == 0, numbers))\nprint(evens)",
+      "code_caption": "الأعداد الزوجية وحدها",
+      "reveal_at": "auto",
+      "duration": 21.66
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-12-3-p04",
+      "kicker": "الجزء 12 · القسم الثالث",
+      "kicker_en": "Part 12 · Section 3",
+      "title": "التقليص",
+      "title_en": "Reducing",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "العناصر تُجمع في قيمة واحدة",
+        "بخطوة تُطبَّق مرة بعد مرة",
+        "وبقيمة ابتدائية تختارها"
+      ],
+      "narration": "دالة التقليص تأخذ العناصر كلها وتُخرج قيمة واحدة: تبدأ بقيمة ابتدائية، ثم تُطبّق خطوة على القيمة المتراكمة والعنصر التالي، فتصير النتيجة مدخلًا للخطوة التالية. وبها يُحسب المجموع أو الجداء أو أكبر قيمة.",
+      "code": "from functools import reduce\n\nnumbers = [2, 3, 1, 5]\ntotal = reduce(lambda acc, n: acc + n, numbers, 0)\nprint(total)",
+      "code_caption": "المجموع من صفر",
+      "reveal_at": "auto",
+      "duration": 20.38
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-12-3-p05",
+      "kicker": "الجزء 12 · القسم الثالث",
+      "kicker_en": "Part 12 · Section 3",
+      "title": "دالة بلا اسم",
+      "title_en": "A function without a name",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "تُكتب في موضعها",
+        "وتختصر ما لا يستحق تعريفًا",
+        "وتُقرأ كجملة"
+      ],
+      "narration": "كثير من الدوال التي تمرّرها لا تحتاج اسمًا، لأنها تُستعمل مرة واحدة في موضعها. والدالة المجهولة تُكتب في سطر: كلمة ثم المعاملات ثم تعبير تُعيده. وبهذا يبقى الكود قريبًا من نيته، بلا دوال صغيرة مبعثرة.",
+      "reveal_at": "auto",
+      "duration": 22.29
+    },
+    {
+      "template": "takeaway",
+      "id": "mooc-part-12-3-p06",
+      "eyebrow": "ما يبقى معك",
+      "eyebrow_en": "What stays with you",
+      "title": "ثلاث أدوات دالية",
+      "title_en": "Three functional tools",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 16,
+      "items": [
+        "طبّق على الكل",
+        "وصفِّ بالشرط",
+        "وقلّص إلى قيمة"
+      ],
+      "narration": "خلاصة: طبّق دالة على كل عنصر، وصفِّ العناصر بشرط، وقلّص السلسلة إلى قيمة واحدة. وتذكّر أن النتائج مكرّرات تُستهلك مرة، فحوّلها إلى قائمة حين تحتاج أن تبقى.",
+      "reveal_at": "auto",
+      "duration": 17.2
+    },
+    {
+      "template": "closing",
+      "id": "mooc-part-12-3-p07",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "التعبيرات النمطية",
+      "title_en": "Regular Expressions",
+      "title_px": 84,
+      "byline": "الجزء 12 · القسم الرابع · التعبيرات النمطية",
+      "url": "/book/mooc/part-12/4-regular-expressions/",
+      "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
+      "narration": "في الصفحة التالية لغة صغيرة داخل اللغة: تعبير نمطي يصف ما تبحث عنه في نص.",
+      "reveal_at": "auto",
+      "duration": 10.0
     }
-   ],
-   "narration": "البرمجة الدالية نمط يمرّر الدوال كما تمرّر القيم: دالة تعمل على كل عنصر، ودالة تصفّي العناصر بشرط، ودالة تُقلّص السلسلة إلى قيمة واحدة. وكلها تعمل بلا حلقة تكتبها أنت، فتصير النية أوضح.",
-   "reveal_at": "auto",
-   "duration": 20.38
+  ],
+  "provenance": {
+    "page": "content/mooc/part-12--3-functional-programming.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "mooc-part-12-3-p02",
-   "kicker": "الجزء 12 · القسم الثالث",
-   "kicker_en": "Part 12 · Section 3",
-   "title": "التطبيق على العناصر",
-   "title_en": "Mapping",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "الدالة تُطبَّق على كل عنصر",
-    "والنتيجة مكرّر لا قائمة",
-    "ويُستهلك مرة واحدة"
-   ],
-   "narration": "الدالة التي تعمل على كل عنصر تأخذ دالة أخرى وقائمة، فتُطبّقها على كل عنصر. ونتيجتها مكرّر لا قائمة: يُمرّ عليه مرة واحدة، فإن مررت عليه مرة ثانية لم يبقَ فيه شيء. وإن أردت قائمة تحتفظ بها، فحوّل النتيجة إلى قائمة.",
-   "code": "words = [\"first\", \"second\", \"third\"]\ncapitalized = list(map(str.capitalize, words))\nprint(capitalized)",
-   "code_caption": "قائمة جديدة من قائمة قديمة",
-   "reveal_at": "auto",
-   "duration": 25.48
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-12-3-p03",
-   "kicker": "الجزء 12 · القسم الثالث",
-   "kicker_en": "Part 12 · Section 3",
-   "title": "التصفية",
-   "title_en": "Filtering",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "دالة المعيار تُعيد صحيحًا أو خاطئًا",
-    "وما يصدق يبقى",
-    "وما يكذب يُستبعد"
-   ],
-   "narration": "دالة التصفية تشبه الأولى، لكنها لا تأخذ كل العناصر: تمرّر كل عنصر إلى دالة معيار، فإن أعادت صحيحًا بقي العنصر، وإن أعادت خاطئًا استُبعد. ونتيجتها مكرّر أيضًا، فحوّلها إلى قائمة إن احتجت أن تبقى.",
-   "code": "numbers = [1, 2, 3, 5, 6, 4, 9, 10]\nevens = list(filter(lambda n: n % 2 == 0, numbers))\nprint(evens)",
-   "code_caption": "الأعداد الزوجية وحدها",
-   "reveal_at": "auto",
-   "duration": 21.66
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-12-3-p04",
-   "kicker": "الجزء 12 · القسم الثالث",
-   "kicker_en": "Part 12 · Section 3",
-   "title": "التقليص",
-   "title_en": "Reducing",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "العناصر تُجمع في قيمة واحدة",
-    "بخطوة تُطبَّق مرة بعد مرة",
-    "وبقيمة ابتدائية تختارها"
-   ],
-   "narration": "دالة التقليص تأخذ العناصر كلها وتُخرج قيمة واحدة: تبدأ بقيمة ابتدائية، ثم تُطبّق خطوة على القيمة المتراكمة والعنصر التالي، فتصير النتيجة مدخلًا للخطوة التالية. وبها يُحسب المجموع أو الجداء أو أكبر قيمة.",
-   "code": "from functools import reduce\n\nnumbers = [2, 3, 1, 5]\ntotal = reduce(lambda acc, n: acc + n, numbers, 0)\nprint(total)",
-   "code_caption": "المجموع من صفر",
-   "reveal_at": "auto",
-   "duration": 20.38
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-12-3-p05",
-   "kicker": "الجزء 12 · القسم الثالث",
-   "kicker_en": "Part 12 · Section 3",
-   "title": "دالة بلا اسم",
-   "title_en": "A function without a name",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "تُكتب في موضعها",
-    "وتختصر ما لا يستحق تعريفًا",
-    "وتُقرأ كجملة"
-   ],
-   "narration": "كثير من الدوال التي تمرّرها لا تحتاج اسمًا، لأنها تُستعمل مرة واحدة في موضعها. والدالة المجهولة تُكتب في سطر: كلمة ثم المعاملات ثم تعبير تُعيده. وبهذا يبقى الكود قريبًا من نيته، بلا دوال صغيرة مبعثرة.",
-   "reveal_at": "auto",
-   "duration": 22.29
-  },
-  {
-   "template": "takeaway",
-   "id": "mooc-part-12-3-p06",
-   "eyebrow": "ما يبقى معك",
-   "eyebrow_en": "What stays with you",
-   "title": "ثلاث أدوات دالية",
-   "title_en": "Three functional tools",
-   "title_px": 76,
-   "item_px": 34,
-   "item_pad": 16,
-   "items": [
-    "طبّق على الكل",
-    "وصفِّ بالشرط",
-    "وقلّص إلى قيمة"
-   ],
-   "narration": "خلاصة: طبّق دالة على كل عنصر، وصفِّ العناصر بشرط، وقلّص السلسلة إلى قيمة واحدة. وتذكّر أن النتائج مكرّرات تُستهلك مرة، فحوّلها إلى قائمة حين تحتاج أن تبقى.",
-   "reveal_at": "auto",
-   "duration": 17.2
-  },
-  {
-   "template": "closing",
-   "id": "mooc-part-12-3-p07",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "التعبيرات النمطية",
-   "title_en": "Regular Expressions",
-   "title_px": 84,
-   "byline": "الجزء 12 · القسم الرابع · التعبيرات النمطية",
-   "url": "/book/mooc/part-12/4-regular-expressions/",
-   "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "narration": "في الصفحة التالية لغة صغيرة داخل اللغة: تعبير نمطي يصف ما تبحث عنه في نص.",
-   "reveal_at": "auto",
-   "duration": 10.0
-  }
- ],
- "provenance": {
-  "page": "content/mooc/part-12--3-functional-programming.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

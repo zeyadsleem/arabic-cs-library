@@ -1,208 +1,208 @@
 {
- "id": "sicp/c3-modularity-objects-and-state",
- "book": "sicp",
- "title": "Chapter 3 (الوحدانية والكائنات والحالة)",
- "head_left": "Structure and Interpretation of Computer Programs (بنية وتفسير برامج الحاسوب)",
- "head_right": "Chapter 3 (الفصل 3)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/sicp/c3-modularity-objects-and-state--index.md",
-  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "sicp-c3-modularity-objects-and-state-p01",
-   "kicker": "افتتاح الفصل",
-   "kicker_en": "Chapter opening",
-   "title": "الأدوات لا تكفي",
-   "title_en": "Tools are not enough",
-   "items": [
-    "الفصلان السابقان أعطيا العناصر",
-    "والعناصر وحدها لا تُصمّم برنامجًا",
-    "نحتاج مبادئ تنظيم"
-   ],
-   "narration": "قدّم الفصلان السابقان العناصر التي تُبنى منها البرامج: إجراءات وبيانات تُجمَع لتكوين كائنات مركّبة، وتجريد يواجه تعقيد النظم. لكن هذه الأدوات غير كافية للتصميم. فتركيب برنامج تركيبًا فعّالًا يحتاج مبادئ تنظيمية ترشدنا في صياغة التصميم الكلّي.",
-   "duration": 22.5,
-   "reveal_at": "auto"
+  "id": "sicp/c3-modularity-objects-and-state",
+  "book": "sicp",
+  "title": "Chapter 3 (الوحدانية والكائنات والحالة)",
+  "head_left": "Structure and Interpretation of Computer Programs (بنية وتفسير برامج الحاسوب)",
+  "head_right": "Chapter 3 (الفصل 3)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
   },
-  {
-   "template": "section",
-   "id": "sicp-c3-modularity-objects-and-state-p02",
-   "kicker": "الوحدانية",
-   "kicker_en": "Modularity",
-   "title": "تقسيم طبيعيّ",
-   "title_en": "A natural division",
-   "items": [
-    "أجزاء متماسكة",
-    "كل جزء يُطوَّر ويُصان وحده",
-    "والتغيير يبقى موضعيًّا"
-   ],
-   "narration": "الاستراتيجية الأولى أن نبني النظم الكبيرة بحيث تكون وحدانية: تُقسَّم تقسيمًا طبيعيًّا إلى أجزاء متماسكة، يمكن تطوير كل جزء وصيانته وحده. وإذا نجح التنظيم، فإضافة ميزة أو إصلاح علة يعمل على جزء موضعيّ واحد فقط.",
-   "duration": 21.9,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "sicp-c3-modularity-objects-and-state-p03",
-   "kicker": "بنية على بنية",
-   "kicker_en": "Structure on structure",
-   "title": "لكل كائن حسابيّ مقابل",
-   "title_en": "One computational object each",
-   "items": [
-    "نبني البرنامج على بنية النظام الممثَّل",
-    "لكل فعل عمليّة رمزية",
-    "والتوسيع إضافة أمثال لا تغيير استراتيجية"
-   ],
-   "narration": "من الاستراتيجيات القوية، خاصّة في نمذجة النظم المادية، أن نبني بنية البرنامج على بنية النظام نفسه: مقابل كل كائن في النظام كائن حسابي، ومقابل كل فعل فيه عمليّة رمزية في النموذج. وحينها يستوعب النموذج كائنات جديدة بالإضافة لا بإعادة التصميم.",
-   "duration": 25.0,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/sicp/c3-modularity-objects-and-state--index.md",
+    "narration_source": "Written from that page's own Arabic text; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "sicp-c3-modularity-objects-and-state-p04",
-   "kicker": "نظرتان إلى العالم",
-   "kicker_en": "Two views of the world",
-   "title": "الكائنات أم المجاري",
-   "title_en": "Objects or streams",
-   "items": [
-    "الكائنات: أشياء يتغيّر سلوكها بالزمن",
-    "المجاري: معلومات تجري في النظام",
-    "الأولى أقرب إلى الفيزياء، والثانية إلى معالجة الإشارات"
-   ],
-   "narration": "في هذا الفصل استراتيجيتان للتنظيم تنشآن من نظرتين مختلفتين إلى العالم. الأولى تركّز على الكائنات، فترى النظام مجموعة كائنات متميّزة قد تتغيّر سلوكياتها بمرور الزمن. والثانية تركّز على مجاري المعلومات التي تجري في النظام، كما يرى مهندس الإشارات.",
-   "duration": 23.8,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "section",
-   "id": "sicp-c3-modularity-objects-and-state-p05",
-   "kicker": "الحالة",
-   "kicker_en": "State",
-   "title": "الكائن له تاريخ",
-   "title_en": "An object has a history",
-   "items": [
-    "له حالة إذا أثّر تاريخه في سلوكه",
-    "الحساب البنكيّ مثال",
-    "ومتغيّر الحالة يختصر التاريخ"
-   ],
-   "narration": "يقال عن كائن إنّ له حالة إذا كان سلوكه متأثرًا بتاريخه. فجواب الحساب البنكي عن سؤال «هل يمكنني سحب مئة؟» يعتمد على ما جرى فيه من إيداع وسحب. ونحن نصف حالته بمتغيّر أو أكثر يحتفظ بما يكفي من التاريخ لتحديد السلوك الحالي.",
-   "duration": 26.2,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "section",
-   "id": "sicp-c3-modularity-objects-and-state-p06",
-   "kicker": "الإحلال",
-   "kicker_en": "Assignment",
-   "title": "نداءان بقيمتين",
-   "title_en": "Two calls, two values",
-   "items": [
-    "withdraw يعيد الرصيد الباقي",
-    "أو رسالة: رصيد غير كافٍ",
-    "والنداء نفسه لا يعطي النتيجة نفسها"
-   ],
-   "narration": "لنمثّل السحب بإجراء withdraw يأخذ المبلغ ويعيد الرصيد الباقي، أو رسالة رصيد غير كافٍ. ولاحظ السلوك الجديد: التعبير نفسه، إذا قُيّم مرّتين، يعطي قيمتين مختلفتين. حتى الآن كانت كل إجراءاتنا مواصفات لدوالّ رياضية، والنداء نفسه يعطي النتيجة نفسها دائمًا.",
-   "duration": 24.4,
-   "reveal_at": "auto",
-   "code": "(withdraw 25)  ; 75\n(withdraw 25)  ; 50\n(withdraw 60)  ; \"Insufficient funds\"\n(withdraw 15)  ; 35",
-   "code_caption": "سجلّ حساب واحد، أربعة نداءات"
-  },
-  {
-   "template": "section",
-   "id": "sicp-c3-modularity-objects-and-state-p07",
-   "kicker": "balance",
-   "kicker_en": "The balance",
-   "title": "الاسم المكشوف",
-   "title_en": "The exposed name",
-   "items": [
-    "set! تغيّر ارتباط اسم",
-    "balance اسم في البيئة العامّة",
-    "فأيّ إجراء يستطيع العبث به"
-   ],
-   "narration": "التنفيذ يستخدم set! لتغيير قيمة balance. لكنّ balance هنا اسم معرَّف في البيئة العامّة، يستطيع أي إجراء أن يقرأه أو يعدّله. والأفضل أن يكون داخليًّا بالنسبة إلى withdraw، فلا يصل إليه غيره إلا عبر نداءاته.",
-   "duration": 21.9,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "section",
-   "id": "sicp-c3-modularity-objects-and-state-p08",
-   "kicker": "البيئة المحليّة",
-   "kicker_en": "The local environment",
-   "title": "let يخفي الرصيد",
-   "title_en": "let hides the balance",
-   "items": [
-    "let يقيم بيئة بمتغيّر محلّيّ",
-    "lambda يعيد الإجراء داخلها",
-    "فلا منفذ إلى balance من الخارج"
-   ],
-   "narration": "بإعادة الكتابة يصبح balance محلّيًّا: let يقيم بيئة فيها متغيّر balance مربوط بمئة، وداخل هذه البيئة يُنشأ إجراء بـlambda يتصرّف كما تصرّف withdraw. والنتيجة إجراء جديد لا يستطيع أحد غيره الوصول إلى رصيده.",
-   "duration": 20.6,
-   "reveal_at": "auto",
-   "code": "(define new-withdraw\n  (let ((balance 100))\n    (lambda (amount)\n      (if (>= balance amount)\n          (begin (set! balance (- balance amount))\n                 balance)\n          \"Insufficient funds\"))))",
-   "code_caption": "متغيّر محلّيّ محبوس في بيئة"
-  },
-  {
-   "template": "section",
-   "id": "sicp-c3-modularity-objects-and-state-p09",
-   "kicker": "أزمة النموذج",
-   "kicker_en": "The model breaks",
-   "title": "الاستبدال لم يعد يفسّر",
-   "title_en": "Substitution stops explaining",
-   "items": [
-    "نموذج الاستبدال شرح تطبيق الإجراء",
-    "وبعد set! لم يعد كافيًا",
-    "فنحتاج نموذج البيئة"
-   ],
-   "narration": "هنا تنشأ مشكلة: نموذج الاستبدال، الذي شرحنا به تطبيق الإجراء، لم يعد كافيًا بعد إدخال الإحلال. فليس لدينا الآن تفسير لما يحدث داخل هذا الإجراء. وسنطوّر النموذج الجديد، نموذج البيئة، في القسم التالي.",
-   "duration": 20.6,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "section",
-   "id": "sicp-c3-modularity-objects-and-state-p10",
-   "kicker": "تمرير الرسائل",
-   "kicker_en": "Message passing",
-   "title": "الكائن إجراء يستقبل رسالة",
-   "title_en": "The object takes a message",
-   "items": [
-    "make-account يبني كائنًا",
-    "dispatch يختار withdraw أو deposit",
-    "وكل نداء بيئة مستقلّة"
-   ],
-   "narration": "ثمّ التعميم: make-account يبني كائن حساب مصرفي. داخله إجراءا السحب والإيداع، وإجراء dispatch يستقبل رسالة ويعيد أحدهما. والكائن نفسه هو dispatch، وكل نداء لـmake-account يقيم بيئة مستقلّة برصيدها، وهذا هو تمرير الرسائل مقرونًا بالحالة المحلّيّة.",
-   "duration": 21.9,
-   "reveal_at": "auto",
-   "code": "(define acc (make-account 100))\n((acc 'withdraw) 50)  ; 50\n((acc 'deposit) 40)   ; 90",
-   "code_caption": "رسالة أولًا، مبلغ بعدها"
-  },
-  {
-   "template": "closing",
-   "id": "sicp-c3-modularity-objects-and-state-p11",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "نموذج البيئة للتقييم",
-   "title_en": "3.2 The Environment Model of Evaluation",
-   "byline": "نموذج البيئة للتقييم",
- "byline_carries_name": true,
-   "url": "/book/sicp/c3-modularity-objects-and-state/3-2/",
-   "note": "Structure and Interpretation of Computer Programs — Abelson & Sussman (CC BY-SA 4.0) · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-SA 4.0",
-   "narration": "في القسم التالي نموذج يفسّر ما يحدث فعلًا: نموذج البيئة للتقييم.",
-   "reveal_at": "auto",
-   "duration": 14
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "sicp-c3-modularity-objects-and-state-p01",
+      "kicker": "افتتاح الفصل",
+      "kicker_en": "Chapter opening",
+      "title": "الأدوات لا تكفي",
+      "title_en": "Tools are not enough",
+      "items": [
+        "الفصلان السابقان أعطيا العناصر",
+        "والعناصر وحدها لا تُصمّم برنامجًا",
+        "نحتاج مبادئ تنظيم"
+      ],
+      "narration": "قدّم الفصلان السابقان العناصر التي تُبنى منها البرامج: إجراءات وبيانات تُجمَع لتكوين كائنات مركّبة، وتجريد يواجه تعقيد النظم. لكن هذه الأدوات غير كافية للتصميم. فتركيب برنامج تركيبًا فعّالًا يحتاج مبادئ تنظيمية ترشدنا في صياغة التصميم الكلّي.",
+      "duration": 22.5,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "sicp-c3-modularity-objects-and-state-p02",
+      "kicker": "الوحدانية",
+      "kicker_en": "Modularity",
+      "title": "تقسيم طبيعيّ",
+      "title_en": "A natural division",
+      "items": [
+        "أجزاء متماسكة",
+        "كل جزء يُطوَّر ويُصان وحده",
+        "والتغيير يبقى موضعيًّا"
+      ],
+      "narration": "الاستراتيجية الأولى أن نبني النظم الكبيرة بحيث تكون وحدانية: تُقسَّم تقسيمًا طبيعيًّا إلى أجزاء متماسكة، يمكن تطوير كل جزء وصيانته وحده. وإذا نجح التنظيم، فإضافة ميزة أو إصلاح علة يعمل على جزء موضعيّ واحد فقط.",
+      "duration": 21.9,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "sicp-c3-modularity-objects-and-state-p03",
+      "kicker": "بنية على بنية",
+      "kicker_en": "Structure on structure",
+      "title": "لكل كائن حسابيّ مقابل",
+      "title_en": "One computational object each",
+      "items": [
+        "نبني البرنامج على بنية النظام الممثَّل",
+        "لكل فعل عمليّة رمزية",
+        "والتوسيع إضافة أمثال لا تغيير استراتيجية"
+      ],
+      "narration": "من الاستراتيجيات القوية، خاصّة في نمذجة النظم المادية، أن نبني بنية البرنامج على بنية النظام نفسه: مقابل كل كائن في النظام كائن حسابي، ومقابل كل فعل فيه عمليّة رمزية في النموذج. وحينها يستوعب النموذج كائنات جديدة بالإضافة لا بإعادة التصميم.",
+      "duration": 25.0,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "sicp-c3-modularity-objects-and-state-p04",
+      "kicker": "نظرتان إلى العالم",
+      "kicker_en": "Two views of the world",
+      "title": "الكائنات أم المجاري",
+      "title_en": "Objects or streams",
+      "items": [
+        "الكائنات: أشياء يتغيّر سلوكها بالزمن",
+        "المجاري: معلومات تجري في النظام",
+        "الأولى أقرب إلى الفيزياء، والثانية إلى معالجة الإشارات"
+      ],
+      "narration": "في هذا الفصل استراتيجيتان للتنظيم تنشآن من نظرتين مختلفتين إلى العالم. الأولى تركّز على الكائنات، فترى النظام مجموعة كائنات متميّزة قد تتغيّر سلوكياتها بمرور الزمن. والثانية تركّز على مجاري المعلومات التي تجري في النظام، كما يرى مهندس الإشارات.",
+      "duration": 23.8,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "sicp-c3-modularity-objects-and-state-p05",
+      "kicker": "الحالة",
+      "kicker_en": "State",
+      "title": "الكائن له تاريخ",
+      "title_en": "An object has a history",
+      "items": [
+        "له حالة إذا أثّر تاريخه في سلوكه",
+        "الحساب البنكيّ مثال",
+        "ومتغيّر الحالة يختصر التاريخ"
+      ],
+      "narration": "يقال عن كائن إنّ له حالة إذا كان سلوكه متأثرًا بتاريخه. فجواب الحساب البنكي عن سؤال «هل يمكنني سحب مئة؟» يعتمد على ما جرى فيه من إيداع وسحب. ونحن نصف حالته بمتغيّر أو أكثر يحتفظ بما يكفي من التاريخ لتحديد السلوك الحالي.",
+      "duration": 26.2,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "sicp-c3-modularity-objects-and-state-p06",
+      "kicker": "الإحلال",
+      "kicker_en": "Assignment",
+      "title": "نداءان بقيمتين",
+      "title_en": "Two calls, two values",
+      "items": [
+        "withdraw يعيد الرصيد الباقي",
+        "أو رسالة: رصيد غير كافٍ",
+        "والنداء نفسه لا يعطي النتيجة نفسها"
+      ],
+      "narration": "لنمثّل السحب بإجراء withdraw يأخذ المبلغ ويعيد الرصيد الباقي، أو رسالة رصيد غير كافٍ. ولاحظ السلوك الجديد: التعبير نفسه، إذا قُيّم مرّتين، يعطي قيمتين مختلفتين. حتى الآن كانت كل إجراءاتنا مواصفات لدوالّ رياضية، والنداء نفسه يعطي النتيجة نفسها دائمًا.",
+      "duration": 24.4,
+      "reveal_at": "auto",
+      "code": "(withdraw 25)  ; 75\n(withdraw 25)  ; 50\n(withdraw 60)  ; \"Insufficient funds\"\n(withdraw 15)  ; 35",
+      "code_caption": "سجلّ حساب واحد، أربعة نداءات"
+    },
+    {
+      "template": "section",
+      "id": "sicp-c3-modularity-objects-and-state-p07",
+      "kicker": "balance",
+      "kicker_en": "The balance",
+      "title": "الاسم المكشوف",
+      "title_en": "The exposed name",
+      "items": [
+        "set! تغيّر ارتباط اسم",
+        "balance اسم في البيئة العامّة",
+        "فأيّ إجراء يستطيع العبث به"
+      ],
+      "narration": "التنفيذ يستخدم set! لتغيير قيمة balance. لكنّ balance هنا اسم معرَّف في البيئة العامّة، يستطيع أي إجراء أن يقرأه أو يعدّله. والأفضل أن يكون داخليًّا بالنسبة إلى withdraw، فلا يصل إليه غيره إلا عبر نداءاته.",
+      "duration": 21.9,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "sicp-c3-modularity-objects-and-state-p08",
+      "kicker": "البيئة المحليّة",
+      "kicker_en": "The local environment",
+      "title": "let يخفي الرصيد",
+      "title_en": "let hides the balance",
+      "items": [
+        "let يقيم بيئة بمتغيّر محلّيّ",
+        "lambda يعيد الإجراء داخلها",
+        "فلا منفذ إلى balance من الخارج"
+      ],
+      "narration": "بإعادة الكتابة يصبح balance محلّيًّا: let يقيم بيئة فيها متغيّر balance مربوط بمئة، وداخل هذه البيئة يُنشأ إجراء بـlambda يتصرّف كما تصرّف withdraw. والنتيجة إجراء جديد لا يستطيع أحد غيره الوصول إلى رصيده.",
+      "duration": 20.6,
+      "reveal_at": "auto",
+      "code": "(define new-withdraw\n  (let ((balance 100))\n    (lambda (amount)\n      (if (>= balance amount)\n          (begin (set! balance (- balance amount))\n                 balance)\n          \"Insufficient funds\"))))",
+      "code_caption": "متغيّر محلّيّ محبوس في بيئة"
+    },
+    {
+      "template": "section",
+      "id": "sicp-c3-modularity-objects-and-state-p09",
+      "kicker": "أزمة النموذج",
+      "kicker_en": "The model breaks",
+      "title": "الاستبدال لم يعد يفسّر",
+      "title_en": "Substitution stops explaining",
+      "items": [
+        "نموذج الاستبدال شرح تطبيق الإجراء",
+        "وبعد set! لم يعد كافيًا",
+        "فنحتاج نموذج البيئة"
+      ],
+      "narration": "هنا تنشأ مشكلة: نموذج الاستبدال، الذي شرحنا به تطبيق الإجراء، لم يعد كافيًا بعد إدخال الإحلال. فليس لدينا الآن تفسير لما يحدث داخل هذا الإجراء. وسنطوّر النموذج الجديد، نموذج البيئة، في القسم التالي.",
+      "duration": 20.6,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "sicp-c3-modularity-objects-and-state-p10",
+      "kicker": "تمرير الرسائل",
+      "kicker_en": "Message passing",
+      "title": "الكائن إجراء يستقبل رسالة",
+      "title_en": "The object takes a message",
+      "items": [
+        "make-account يبني كائنًا",
+        "dispatch يختار withdraw أو deposit",
+        "وكل نداء بيئة مستقلّة"
+      ],
+      "narration": "ثمّ التعميم: make-account يبني كائن حساب مصرفي. داخله إجراءا السحب والإيداع، وإجراء dispatch يستقبل رسالة ويعيد أحدهما. والكائن نفسه هو dispatch، وكل نداء لـmake-account يقيم بيئة مستقلّة برصيدها، وهذا هو تمرير الرسائل مقرونًا بالحالة المحلّيّة.",
+      "duration": 21.9,
+      "reveal_at": "auto",
+      "code": "(define acc (make-account 100))\n((acc 'withdraw) 50)  ; 50\n((acc 'deposit) 40)   ; 90",
+      "code_caption": "رسالة أولًا، مبلغ بعدها"
+    },
+    {
+      "template": "closing",
+      "id": "sicp-c3-modularity-objects-and-state-p11",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "نموذج البيئة للتقييم",
+      "title_en": "3.2 The Environment Model of Evaluation",
+      "byline": "نموذج البيئة للتقييم",
+      "byline_carries_name": true,
+      "url": "/book/sicp/c3-modularity-objects-and-state/3-2/",
+      "note": "Structure and Interpretation of Computer Programs — Abelson & Sussman · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 4.0)",
+      "narration": "في القسم التالي نموذج يفسّر ما يحدث فعلًا: نموذج البيئة للتقييم.",
+      "reveal_at": "auto",
+      "duration": 14
+    }
+  ]
 }

@@ -1,202 +1,202 @@
 {
- "id": "discrete-math/ch_intro--index",
- "book": "discrete-math",
- "title": "Introduction and Preliminaries (مقدّمة)",
- "head_left": "Discrete Mathematics (الرياضيات المتقطعة)",
- "head_right": "Chapter 0 · Introduction and Preliminaries (الفصل صفر · مقدّمة وتمهيد)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 2.985
- },
- "provenance": {
-  "page": "content/discrete-math/ch_intro--index.md",
-  "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "title",
-   "id": "discrete-math-ch_intro--index-p01",
-   "eyebrow": "Discrete Mathematics: An Open Introduction",
-   "eyebrow_en": "",
-   "title": "مقدّمة",
-   "title_en": "Introduction and Preliminaries",
-   "title_px": 104,
-   "byline": "الفصل صفر · مقدّمة · أوسكار ليفن",
-   "lede": "الفصل صفر: تعريف بالرياضيات المتقطعة، ثم البنى المنفصلة التي ستتكرّر في بقية الكتاب.",
-   "stats": [
+  "id": "discrete-math/ch_intro--index",
+  "book": "discrete-math",
+  "title": "Introduction and Preliminaries (مقدّمة)",
+  "head_left": "Discrete Mathematics (الرياضيات المتقطعة)",
+  "head_right": "Chapter 0 · Introduction and Preliminaries (الفصل صفر · مقدّمة وتمهيد)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 2.985
+  },
+  "provenance": {
+    "page": "content/discrete-math/ch_intro--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
     {
-     "value": "2",
-     "label": "قسمًا"
+      "template": "title",
+      "id": "discrete-math-ch_intro--index-p01",
+      "eyebrow": "Discrete Mathematics: An Open Introduction",
+      "eyebrow_en": "",
+      "title": "مقدّمة",
+      "title_en": "Introduction and Preliminaries",
+      "title_px": 104,
+      "byline": "الفصل صفر · مقدّمة · أوسكار ليفن",
+      "lede": "الفصل صفر: تعريف بالرياضيات المتقطعة، ثم البنى المنفصلة التي ستتكرّر في بقية الكتاب.",
+      "stats": [
+        {
+          "value": "2",
+          "label": "قسمًا"
+        },
+        {
+          "value": "5",
+          "label": "بنى أساسية"
+        },
+        {
+          "value": "9",
+          "label": "فصول"
+        }
+      ],
+      "reveal_at": "auto",
+      "duration": 23.8,
+      "narration": "نبدأ الفصل صفر: مقدّمة وتمهيد. هذا الفصل يعرّف الرياضيات المتقطعة ويقدّم البنى المنفصلة التي ستتكرّر في بقية الكتاب: المجموعات والدوال والمتتاليات والعلاقات والرسوم البيانية. وهو قصير لأنه يضع المفردات لا التقنيات."
     },
     {
-     "value": "5",
-     "label": "بنى أساسية"
+      "template": "section",
+      "id": "discrete-math-ch_intro--index-p02",
+      "kicker": "الغرض",
+      "title": "ما يفعله هذا الفصل",
+      "title_en": "What this chapter does",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "فصل تمهيدي قصير",
+        "يعرّف الموضوع",
+        "ويقدّم بناه الأساسية"
+      ],
+      "narration": "هذا الفصل التمهيدي يعرّف الرياضيات المتقطعة ويقدّم البنى المنفصلة التي ستتكرّر في بقية الكتاب. فهو لا يعلّم تقنية بل يضع المفردات. فمن تجاوزه وجد كل مصطلح لاحقًا بلا تعريف، ومن قرأه دخل الفصل الأول وقد عرف ما سيُبنى عليه.",
+      "reveal_at": "auto",
+      "duration": 30.0,
+      "kicker_en": "Purpose"
     },
     {
-     "value": "9",
-     "label": "فصول"
+      "template": "section",
+      "id": "discrete-math-ch_intro--index-p03",
+      "kicker": "البنى",
+      "title": "خمس بنى تتكرّر",
+      "title_en": "Five structures",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "المجموعات",
+        "والدوال والمتتاليات",
+        "والعلاقات والرسوم البيانية"
+      ],
+      "narration": "البنى التي ستتكرّر: المجموعات، والدوال، والمتتاليات، والعلاقات، والرسوم البيانية. وكلها أشياء منفصلة يمكن عدّها وعزلها، وهذا هو معنى المتقطّع. فستراها في كل فصل لاحق، وتسميتها الآن توفّر عليك تعريفًا في كل مرة.",
+      "reveal_at": "auto",
+      "duration": 24.6,
+      "kicker_en": "Structures"
+    },
+    {
+      "template": "section",
+      "id": "discrete-math-ch_intro--index-p04",
+      "kicker": "القسمان",
+      "title": "قسمان فقط",
+      "title_en": "Two sections",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "ما هي الرياضيات المتقطعة؟",
+        "ثم البنى المنفصلة",
+        "وبعدهما يبدأ المنطق"
+      ],
+      "narration": "الفصل قسمان فقط: الأول يسأل ما هي الرياضيات المتقطعة، والثاني يعرض البنى المنفصلة. ثم يبدأ الفصل الأول في المنطق والبراهين. فقِصَر الفصل مقصود: هو مدخل لا مادة، والانتقال منه إلى الجدّ سريع.",
+      "reveal_at": "auto",
+      "duration": 24.6,
+      "kicker_en": "The two sections"
+    },
+    {
+      "template": "section",
+      "id": "discrete-math-ch_intro--index-p05",
+      "kicker": "المنهج",
+      "title": "منهج قائم على المسائل",
+      "title_en": "Problem-based",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الكتاب يبدأ بالأسئلة",
+        "ويبحث في الإجابة",
+        "وفي إثبات صحّتها"
+      ],
+      "narration": "المنهج المتبع قائم على حل المسائل: سندرس مجموعة كبيرة ومتنوعة من الأسئلة ذات الطابع المتقطع، ونبحث في كيفية الإجابة عنها وفي إثبات صحّة إجاباتنا. فالإثبات ليس ملحقًا في آخر الكتاب بل جزء من كل إجابة. وهذا ما يجعل المنطق هو الفصل التالي.",
+      "reveal_at": "auto",
+      "duration": 32.0,
+      "kicker_en": "Method"
+    },
+    {
+      "template": "section",
+      "id": "discrete-math-ch_intro--index-p06",
+      "kicker": "الأدوات",
+      "title": "أدوات لا رسم",
+      "title_en": "Tools, not painting",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "ثمّة منهج آخر: دراسة الأدوات",
+        "والأدوات تُفهم بالاستعمال",
+        "فتعود إليها كلّما تقدّمت"
+      ],
+      "narration": "ثمّة منهج آخر هو دراسة الأدوات المستخدمة في حل المسائل. ومثال المؤلف: طالب الرسم يدرس الفرش والمساند وتركيب الطلاء، لكن رسم الأشجار أمتع من ذلك. ومع ذلك، فهم أدواتك يساعدك على استخدامها، فسندرس بعض الأدوات الأساسية ونعود إليها كلّما تقدّمنا.",
+      "reveal_at": "auto",
+      "duration": 30.8,
+      "kicker_en": "The tools"
+    },
+    {
+      "template": "section",
+      "id": "discrete-math-ch_intro--index-p07",
+      "kicker": "الترتيب",
+      "title": "لماذا هذا الترتيب",
+      "title_en": "Why this order",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "التعريف أولًا",
+        "ثم البنى",
+        "ثم المنطق والبرهان"
+      ],
+      "narration": "الترتيب مقصود: تعريف بالموضوع، ثم البنى التي ستُستعمل، ثم المنطق والبرهان الذي يفحص ما تقوله عن تلك البنى. فكل فصل يعتمد على ما قبله اعتمادًا صريحًا. فإن قفزت إلى البراهين بلا البنى لم تجد ما تبرهن عليه.",
+      "reveal_at": "auto",
+      "duration": 28.5,
+      "kicker_en": "Order"
+    },
+    {
+      "template": "takeaway",
+      "id": "discrete-math-ch_intro--index-p08",
+      "eyebrow": "خلاصة القسم",
+      "eyebrow_en": "What stays with you",
+      "title": "فصل يضع المفردات",
+      "title_en": "A chapter that sets the vocabulary",
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "تعريف بالموضوع",
+        "وخمس بنى تتكرّر",
+        "ومنطق يأتي بعدها"
+      ],
+      "narration": "الخلاصة: الفصل صفر تعريف بالرياضيات المتقطعة وبناها الخمس، لا تدريب على تقنية. ومنهجه قائم على المسائل، والأدوات تُفهم بالاستعمال. فاقرأه لتعرف المفردات، ثم انتقل إلى المنطق.",
+      "reveal_at": "auto",
+      "duration": 20.0
+    },
+    {
+      "template": "closing",
+      "id": "discrete-math-ch_intro--index-p09",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "ما هي الرياضيات المتقطعة؟",
+      "title_en": "What Is Discrete Mathematics?",
+      "title_px": 92,
+      "byline": "القسم التالي · ما هي الرياضيات المتقطعة؟",
+      "url": "/book/discrete-math/ch_intro/secintro-intro/",
+      "note": "الرياضيات المتقطعة: مقدمة مفتوحة — Oscar Levin · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
+      "narration": "في القسم التالي ما هي الرياضيات المتقطعة.",
+      "reveal_at": "auto",
+      "duration": 18
     }
-   ],
-   "reveal_at": "auto",
-   "duration": 23.8,
-   "narration": "نبدأ الفصل صفر: مقدّمة وتمهيد. هذا الفصل يعرّف الرياضيات المتقطعة ويقدّم البنى المنفصلة التي ستتكرّر في بقية الكتاب: المجموعات والدوال والمتتاليات والعلاقات والرسوم البيانية. وهو قصير لأنه يضع المفردات لا التقنيات."
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_intro--index-p02",
-   "kicker": "الغرض",
-   "title": "ما يفعله هذا الفصل",
-   "title_en": "What this chapter does",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "فصل تمهيدي قصير",
-    "يعرّف الموضوع",
-    "ويقدّم بناه الأساسية"
-   ],
-   "narration": "هذا الفصل التمهيدي يعرّف الرياضيات المتقطعة ويقدّم البنى المنفصلة التي ستتكرّر في بقية الكتاب. فهو لا يعلّم تقنية بل يضع المفردات. فمن تجاوزه وجد كل مصطلح لاحقًا بلا تعريف، ومن قرأه دخل الفصل الأول وقد عرف ما سيُبنى عليه.",
-   "reveal_at": "auto",
-   "duration": 30.0,
-   "kicker_en": "Purpose"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_intro--index-p03",
-   "kicker": "البنى",
-   "title": "خمس بنى تتكرّر",
-   "title_en": "Five structures",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "المجموعات",
-    "والدوال والمتتاليات",
-    "والعلاقات والرسوم البيانية"
-   ],
-   "narration": "البنى التي ستتكرّر: المجموعات، والدوال، والمتتاليات، والعلاقات، والرسوم البيانية. وكلها أشياء منفصلة يمكن عدّها وعزلها، وهذا هو معنى المتقطّع. فستراها في كل فصل لاحق، وتسميتها الآن توفّر عليك تعريفًا في كل مرة.",
-   "reveal_at": "auto",
-   "duration": 24.6,
-   "kicker_en": "Structures"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_intro--index-p04",
-   "kicker": "القسمان",
-   "title": "قسمان فقط",
-   "title_en": "Two sections",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "ما هي الرياضيات المتقطعة؟",
-    "ثم البنى المنفصلة",
-    "وبعدهما يبدأ المنطق"
-   ],
-   "narration": "الفصل قسمان فقط: الأول يسأل ما هي الرياضيات المتقطعة، والثاني يعرض البنى المنفصلة. ثم يبدأ الفصل الأول في المنطق والبراهين. فقِصَر الفصل مقصود: هو مدخل لا مادة، والانتقال منه إلى الجدّ سريع.",
-   "reveal_at": "auto",
-   "duration": 24.6,
-   "kicker_en": "The two sections"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_intro--index-p05",
-   "kicker": "المنهج",
-   "title": "منهج قائم على المسائل",
-   "title_en": "Problem-based",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "الكتاب يبدأ بالأسئلة",
-    "ويبحث في الإجابة",
-    "وفي إثبات صحّتها"
-   ],
-   "narration": "المنهج المتبع قائم على حل المسائل: سندرس مجموعة كبيرة ومتنوعة من الأسئلة ذات الطابع المتقطع، ونبحث في كيفية الإجابة عنها وفي إثبات صحّة إجاباتنا. فالإثبات ليس ملحقًا في آخر الكتاب بل جزء من كل إجابة. وهذا ما يجعل المنطق هو الفصل التالي.",
-   "reveal_at": "auto",
-   "duration": 32.0,
-   "kicker_en": "Method"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_intro--index-p06",
-   "kicker": "الأدوات",
-   "title": "أدوات لا رسم",
-   "title_en": "Tools, not painting",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "ثمّة منهج آخر: دراسة الأدوات",
-    "والأدوات تُفهم بالاستعمال",
-    "فتعود إليها كلّما تقدّمت"
-   ],
-   "narration": "ثمّة منهج آخر هو دراسة الأدوات المستخدمة في حل المسائل. ومثال المؤلف: طالب الرسم يدرس الفرش والمساند وتركيب الطلاء، لكن رسم الأشجار أمتع من ذلك. ومع ذلك، فهم أدواتك يساعدك على استخدامها، فسندرس بعض الأدوات الأساسية ونعود إليها كلّما تقدّمنا.",
-   "reveal_at": "auto",
-   "duration": 30.8,
-   "kicker_en": "The tools"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_intro--index-p07",
-   "kicker": "الترتيب",
-   "title": "لماذا هذا الترتيب",
-   "title_en": "Why this order",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "التعريف أولًا",
-    "ثم البنى",
-    "ثم المنطق والبرهان"
-   ],
-   "narration": "الترتيب مقصود: تعريف بالموضوع، ثم البنى التي ستُستعمل، ثم المنطق والبرهان الذي يفحص ما تقوله عن تلك البنى. فكل فصل يعتمد على ما قبله اعتمادًا صريحًا. فإن قفزت إلى البراهين بلا البنى لم تجد ما تبرهن عليه.",
-   "reveal_at": "auto",
-   "duration": 28.5,
-   "kicker_en": "Order"
-  },
-  {
-   "template": "takeaway",
-   "id": "discrete-math-ch_intro--index-p08",
-   "eyebrow": "خلاصة القسم",
-   "eyebrow_en": "What stays with you",
-   "title": "فصل يضع المفردات",
-   "title_en": "A chapter that sets the vocabulary",
-   "item_px": 38,
-   "item_pad": 20,
-   "items": [
-    "تعريف بالموضوع",
-    "وخمس بنى تتكرّر",
-    "ومنطق يأتي بعدها"
-   ],
-   "narration": "الخلاصة: الفصل صفر تعريف بالرياضيات المتقطعة وبناها الخمس، لا تدريب على تقنية. ومنهجه قائم على المسائل، والأدوات تُفهم بالاستعمال. فاقرأه لتعرف المفردات، ثم انتقل إلى المنطق.",
-   "reveal_at": "auto",
-   "duration": 20.0
-  },
-  {
-   "template": "closing",
-   "id": "discrete-math-ch_intro--index-p09",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "ما هي الرياضيات المتقطعة؟",
-   "title_en": "What Is Discrete Mathematics?",
-   "title_px": 92,
-   "byline": "القسم التالي · ما هي الرياضيات المتقطعة؟",
-   "url": "/book/discrete-math/ch_intro/secintro-intro/",
-   "note": "الرياضيات المتقطعة: مقدمة مفتوحة — Oscar Levin (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "narration": "في القسم التالي ما هي الرياضيات المتقطعة.",
-   "reveal_at": "auto",
-   "duration": 18
-  }
- ]
+  ]
 }

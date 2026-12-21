@@ -1,118 +1,118 @@
 {
- "id": "mathematics-for-cs/18-5-the-law-of-total-probability",
- "book": "mathematics-for-cs",
- "title": "The Law of Total Probability (قانون الاحتمال الكلي)",
- "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
- "head_right": "Chapter 18 · Conditional Probability (الفصل الثامن عشر: الاحتمال الشرطي)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 4.521
- },
- "scenes": [
-  {
-   "template": "section",
-   "id": "mcs-18-5-the-law-of-total-probability-p01",
-   "kicker": "قسّم الحالات",
-   "kicker_en": "Split into cases",
-   "title": "حادثة وحالتان",
-   "title_en": "One event, two cases",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "احسب احتمال الحادثة مع الشرط",
-    "ومع نقيضه",
-    "واجمع الاثنين"
-   ],
-   "reveal_at": "auto",
-   "duration": 23.669,
-   "narration": "تجزئة الاحتمال إلى حالات تبسّط مسائل كثيرة. نحسب احتمال الحادثة مع وقوع حادثة أخرى، ثم مع عدم وقوعها، ونجمع. وقاعدة الجمع تبرّر الجمع، وقاعدة الضرب تعطي كل جزء. فتصير الحادثة المعقّدة حالتين أبسط."
+  "id": "mathematics-for-cs/18-5-the-law-of-total-probability",
+  "book": "mathematics-for-cs",
+  "title": "The Law of Total Probability (قانون الاحتمال الكلي)",
+  "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+  "head_right": "Chapter 18 · Conditional Probability (الفصل الثامن عشر: الاحتمال الشرطي)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "mcs-18-5-the-law-of-total-probability-p02",
-   "kicker": "العملة والنرد",
-   "kicker_en": "The coin and the die",
-   "title": "وجه أو ظهر",
-   "title_en": "Heads or tails",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "وجه: حجر واحد واحتمال السدس",
-    "ظهر: حجران واحتمال جزء من ستة وثلاثين",
-    "فالمجموع سبعة على اثنين وسبعين"
-   ],
-   "reveal_at": "auto",
-   "duration": 25.169,
-   "narration": "مثال: نقلب عملة عادلة. إن ظهر الوجه رمينا حجر نرد واحدًا، وإن ظهر الظهر رمينا حجرين وجمعنا. ما احتمال الحصول على اثنين؟ مع الوجه الاحتمال سدس، ومع الظهر جزء من ستة وثلاثين، وبمتوسط النصفين يصير الجواب سبعة على اثنين وسبعين."
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 4.521
   },
-  {
-   "template": "section",
-   "id": "mcs-18-5-the-law-of-total-probability-p03",
-   "kicker": "بايز",
-   "kicker_en": "Bayes",
-   "title": "اعكس الشرط",
-   "title_en": "Reverse the condition",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "القانون يعطي الاحتمال الكلي",
-    "وبايز يعطي الشرط المعكوس",
-    "فنعرف احتمال السبب بعد النتيجة"
-   ],
-   "reveal_at": "auto",
-   "duration": 26.172,
-   "narration": "من قانون الاحتمال الكلي يتبع قانون بايز: احتمال الحالة بشرط النتيجة يساوي احتمال النتيجة بشرط الحالة في احتمال الحالة، مقسومًا على الاحتمال الكلي للنتيجة. فبه نعكس اتجاه الشرط: من احتمال النتيجة إذا عرفنا السبب إلى احتمال السبب بعد رؤية النتيجة."
+  "scenes": [
+    {
+      "template": "section",
+      "id": "mcs-18-5-the-law-of-total-probability-p01",
+      "kicker": "قسّم الحالات",
+      "kicker_en": "Split into cases",
+      "title": "حادثة وحالتان",
+      "title_en": "One event, two cases",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "احسب احتمال الحادثة مع الشرط",
+        "ومع نقيضه",
+        "واجمع الاثنين"
+      ],
+      "reveal_at": "auto",
+      "duration": 23.669,
+      "narration": "تجزئة الاحتمال إلى حالات تبسّط مسائل كثيرة. نحسب احتمال الحادثة مع وقوع حادثة أخرى، ثم مع عدم وقوعها، ونجمع. وقاعدة الجمع تبرّر الجمع، وقاعدة الضرب تعطي كل جزء. فتصير الحادثة المعقّدة حالتين أبسط."
+    },
+    {
+      "template": "section",
+      "id": "mcs-18-5-the-law-of-total-probability-p02",
+      "kicker": "العملة والنرد",
+      "kicker_en": "The coin and the die",
+      "title": "وجه أو ظهر",
+      "title_en": "Heads or tails",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "وجه: حجر واحد واحتمال السدس",
+        "ظهر: حجران واحتمال جزء من ستة وثلاثين",
+        "فالمجموع سبعة على اثنين وسبعين"
+      ],
+      "reveal_at": "auto",
+      "duration": 25.169,
+      "narration": "مثال: نقلب عملة عادلة. إن ظهر الوجه رمينا حجر نرد واحدًا، وإن ظهر الظهر رمينا حجرين وجمعنا. ما احتمال الحصول على اثنين؟ مع الوجه الاحتمال سدس، ومع الظهر جزء من ستة وثلاثين، وبمتوسط النصفين يصير الجواب سبعة على اثنين وسبعين."
+    },
+    {
+      "template": "section",
+      "id": "mcs-18-5-the-law-of-total-probability-p03",
+      "kicker": "بايز",
+      "kicker_en": "Bayes",
+      "title": "اعكس الشرط",
+      "title_en": "Reverse the condition",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "القانون يعطي الاحتمال الكلي",
+        "وبايز يعطي الشرط المعكوس",
+        "فنعرف احتمال السبب بعد النتيجة"
+      ],
+      "reveal_at": "auto",
+      "duration": 26.172,
+      "narration": "من قانون الاحتمال الكلي يتبع قانون بايز: احتمال الحالة بشرط النتيجة يساوي احتمال النتيجة بشرط الحالة في احتمال الحالة، مقسومًا على الاحتمال الكلي للنتيجة. فبه نعكس اتجاه الشرط: من احتمال النتيجة إذا عرفنا السبب إلى احتمال السبب بعد رؤية النتيجة."
+    },
+    {
+      "template": "takeaway",
+      "id": "mcs-18-5-the-law-of-total-probability-p04",
+      "eyebrow": "خلاصة القسم",
+      "eyebrow_en": "What stays with you",
+      "title": "حالات ثم جمع",
+      "title_en": "Cases, then add",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "قسّم على حادثة وحالتها",
+        "واضرب في كل حالة",
+        "واجمع فتحصل على الكلي"
+      ],
+      "reveal_at": "auto",
+      "duration": 23.738,
+      "narration": "الخلاصة: قانون الاحتمال الكلي يحسب احتمال حادثة بتقسيمه على حالات منفصلة تغطي الفضاء، ثم جمع الاحتمالات الشرطية مضروبة في احتمالات الحالات. ومنه يأتي قانون بايز لعكس الشرط. وهو أداة الاختبارات الطبية والتشخيص."
+    },
+    {
+      "template": "closing",
+      "id": "mcs-18-5-the-law-of-total-probability-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مفارقة سيمبسون",
+      "title_en": "Simpson’s Paradox",
+      "title_px": 78,
+      "byline": "القسم ١٨٫٦ · مفارقة سيمبسون",
+      "url": "/book/mathematics-for-cs/ch18-conditional-probability/sec-simpsons-paradox/",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 3.0)",
+      "narration": "في الصفحة التالية مفارقة سيمبسون.",
+      "reveal_at": "auto",
+      "duration": 6.529
+    }
+  ],
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch18-conditional-probability--sec-the-law-of-total-probability.md",
+    "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
   },
-  {
-   "template": "takeaway",
-   "id": "mcs-18-5-the-law-of-total-probability-p04",
-   "eyebrow": "خلاصة القسم",
-   "eyebrow_en": "What stays with you",
-   "title": "حالات ثم جمع",
-   "title_en": "Cases, then add",
-   "title_px": 92,
-   "item_px": 38,
-   "item_pad": 20,
-   "items": [
-    "قسّم على حادثة وحالتها",
-    "واضرب في كل حالة",
-    "واجمع فتحصل على الكلي"
-   ],
-   "reveal_at": "auto",
-   "duration": 23.738,
-   "narration": "الخلاصة: قانون الاحتمال الكلي يحسب احتمال حادثة بتقسيمه على حالات منفصلة تغطي الفضاء، ثم جمع الاحتمالات الشرطية مضروبة في احتمالات الحالات. ومنه يأتي قانون بايز لعكس الشرط. وهو أداة الاختبارات الطبية والتشخيص."
-  },
-  {
-   "template": "closing",
-   "id": "mcs-18-5-the-law-of-total-probability-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "مفارقة سيمبسون",
-   "title_en": "Simpson’s Paradox",
-   "title_px": 78,
-   "byline": "القسم ١٨٫٦ · مفارقة سيمبسون",
-   "url": "/book/mathematics-for-cs/ch18-conditional-probability/sec-simpsons-paradox/",
-   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
-   "narration": "في الصفحة التالية مفارقة سيمبسون.",
-   "reveal_at": "auto",
-   "duration": 6.529
-  }
- ],
- "provenance": {
-  "page": "content/mathematics-for-cs/ch18-conditional-probability--sec-the-law-of-total-probability.md",
-  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

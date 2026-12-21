@@ -1,195 +1,195 @@
 {
- "id": "mooc/part-4--3-lists",
- "book": "mooc",
- "title": "Lists (القوائم)",
- "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
- "head_right": "Part 4 · The editor and the interpreter (الجزء 4 · المحرر والمفسّر)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 3.6
- },
- "scenes": [
-  {
-   "template": "title",
-   "id": "mooc-part-4-3-p01",
-   "eyebrow": "قيم كثيرة تحت اسم",
-   "eyebrow_en": "Many values, one name",
-   "title": "القوائم",
-   "title_en": "Lists",
-   "title_px": 96,
-   "byline": "الجزء 4 · القسم الثالث · القوائم",
-   "lede": "قائمة واحدة تحمل ما كان يحتاج متغيّرات كثيرة، وتُقرأ بالفهرس وتنمو بالطرق.",
-   "stats": [
+  "id": "mooc/part-4--3-lists",
+  "book": "mooc",
+  "title": "Lists (القوائم)",
+  "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+  "head_right": "Part 4 · The editor and the interpreter (الجزء 4 · المحرر والمفسّر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.6
+  },
+  "scenes": [
     {
-     "value": "1",
-     "label": "اسم لقيم كثيرة"
+      "template": "title",
+      "id": "mooc-part-4-3-p01",
+      "eyebrow": "قيم كثيرة تحت اسم",
+      "eyebrow_en": "Many values, one name",
+      "title": "القوائم",
+      "title_en": "Lists",
+      "title_px": 96,
+      "byline": "الجزء 4 · القسم الثالث · القوائم",
+      "lede": "قائمة واحدة تحمل ما كان يحتاج متغيّرات كثيرة، وتُقرأ بالفهرس وتنمو بالطرق.",
+      "stats": [
+        {
+          "value": "1",
+          "label": "اسم لقيم كثيرة"
+        },
+        {
+          "value": "0",
+          "label": "بداية فهرسة القائمة"
+        },
+        {
+          "value": "4",
+          "label": "طرق تعمل على القائمة"
+        }
+      ],
+      "narration": "حتى الآن كان لكل قطعة بيانات متغيّر باسمها. وحين تتراكم البيانات يصير ذلك عبئًا. القائمة تحمل قيمًا كثيرة تحت اسم واحد، وتصل إلى كل قيمة بفهرسها، وتضيف وتحذف وترتّب بطرق جاهزة.",
+      "reveal_at": "auto",
+      "duration": 19.75
     },
     {
-     "value": "0",
-     "label": "بداية فهرسة القائمة"
+      "template": "section",
+      "id": "mooc-part-4-3-p02",
+      "kicker": "الجزء 4 · القسم الثالث",
+      "kicker_en": "Part 4 · Section 3",
+      "title": "الفهرسة",
+      "title_en": "Indexing",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "الفهرس يبدأ من الصفر",
+        "وآخر عنصر فهرسه الطول ناقص واحد",
+        "ويمكن جمع عنصرين بفهرسيهما"
+      ],
+      "narration": "عناصر القائمة مرقّمة كما تُرقَّم محارف السلسلة: من الصفر، وآخر عنصر فهرسه طول القائمة ناقص واحد. وتصل إلى العنصر بفهرسه بين قوسين مربعين، ويمكن أن تجمع عنصرين أو تطبعهما، وتطبع القائمة كلها فتظهر بين قوسين مربعين.",
+      "code": "my_list = [7, 2, 2, 5, 2]\n\nprint(my_list[0])\nprint(my_list[3])\nprint(\"The sum of the first two items:\", my_list[0] + my_list[1])",
+      "code_caption": "العنصر الأول والرابع، ثم مجموعهما",
+      "reveal_at": "auto",
+      "duration": 22.93
     },
     {
-     "value": "4",
-     "label": "طرق تعمل على القائمة"
+      "template": "section",
+      "id": "mooc-part-4-3-p03",
+      "kicker": "الجزء 4 · القسم الثالث",
+      "kicker_en": "Part 4 · Section 3",
+      "title": "الإضافة",
+      "title_en": "Adding items",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "append تضيف إلى النهاية",
+        "insert تضيف عند فهرس",
+        "وما بعد الموضع يُزاح"
+      ],
+      "narration": "الطريقة append تضيف عنصرًا إلى نهاية القائمة، وهي الأكثر استعمالًا لأنها لا تحتاج فهرسًا. أما insert فتضيف عند فهرس تحدّده، وتُزيح كل ما بعده موضعًا واحدًا إلى اليمين. وكلتاهما تعدّل القائمة نفسها ولا تُعيد قيمة.",
+      "code": "numbers = []\nnumbers.append(5)\nnumbers.append(10)\nnumbers.insert(0, 1)\nprint(numbers)",
+      "code_caption": "قائمة تبدأ فارغة ثم تنمو",
+      "reveal_at": "auto",
+      "duration": 22.29
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-4-3-p04",
+      "kicker": "الجزء 4 · القسم الثالث",
+      "kicker_en": "Part 4 · Section 3",
+      "title": "الحذف والترتيب",
+      "title_en": "Removing and sorting",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "pop تحذف بالفهرس وتُعيده",
+        "remove تحذف بالقيمة",
+        "sort ترتّب في مكانها"
+      ],
+      "narration": "للحذف نهجان: pop تحذف العنصر بفهرسه وتُعيده إليك، وremove تحذفه بقيمته. وللترتيب طريقتان: sort ترتّب القائمة نفسها في مكانها، وsorted تُعيد قائمة مرتّبة جديدة وتترك الأصلية كما هي. والفرق بينهما هو الفرق بين التغيير والنسخ.",
+      "code": "my_list = [2, 5, 1, 2, 4]\nmy_list.sort()\nprint(my_list)\n\nprint(sorted([3, 1, 2]))",
+      "code_caption": "ترتيب في المكان، ثم نسخة مرتّبة",
+      "reveal_at": "auto",
+      "duration": 22.29
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-4-3-p05",
+      "kicker": "الجزء 4 · القسم الثالث",
+      "kicker_en": "Part 4 · Section 3",
+      "title": "طرق ودوال",
+      "title_en": "Methods and functions",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "الطريقة تُنادى على القائمة",
+        "والدالة تأخذ القائمة وسيطًا",
+        "والفرق في موضع النقطة"
+      ],
+      "narration": "في بايثون طريقتان لمعالجة القائمة: طرق تُنادى عليها بنقطة، مثل الإضافة والترتيب، ودوال تأخذ القائمة وسيطًا بين قوسين، مثل الأكبر والأصغر والمجموع والطول. والفرق في الشكل: الطريقة تنتمي إلى القائمة، والدالة تقف خارجها وتأخذها وسيطًا.",
+      "code": "numbers = [5, 2, 3, 1, 4]\n\nprint(max(numbers))\nprint(min(numbers))\nprint(sum(numbers))",
+      "code_caption": "ثلاث دوال، قائمة واحدة",
+      "reveal_at": "auto",
+      "duration": 22.29
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-4-3-p06",
+      "kicker": "الجزء 4 · القسم الثالث",
+      "kicker_en": "Part 4 · Section 3",
+      "title": "قائمة تعود من دالة",
+      "title_en": "A list as a return value",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "الدالة تقبل قائمة وسيطًا",
+        "وتبني قائمة جديدة",
+        "وتُعيدها إلى النداء"
+      ],
+      "narration": "يمكن لدالتك أن تأخذ قائمة وسيطًا وأن تُعيد قائمة. فتحسب مثلًا القيمة الوسطى: تنسخ القائمة مرتّبة، ثم تأخذ العنصر الذي في وسطها، وتُعيده. وبهذا تصير الدالة أداة تعمل على أي قائمة تُعطى لها، لا على قائمة بعينها.",
+      "code": "def median(my_list: list):\n    ordered = sorted(my_list)\n    centre = len(ordered) // 2\n    return ordered[centre]\n\nprint(median([45, 44, 36, 39, 40]))",
+      "code_caption": "نسخة مرتّبة، ثم الوسط",
+      "reveal_at": "auto",
+      "duration": 23.57
+    },
+    {
+      "template": "takeaway",
+      "id": "mooc-part-4-3-p07",
+      "eyebrow": "ما يبقى معك",
+      "eyebrow_en": "What stays with you",
+      "title": "أربع عمليات على القائمة",
+      "title_en": "Four operations on a list",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 16,
+      "items": [
+        "اقرأ بالفهرس",
+        "وأضف واحذف بالطرق",
+        "ورتّب في المكان أو في نسخة",
+        "واحسب بالأدوال"
+      ],
+      "narration": "خلاصة: اقرأ بالفهرس من الصفر، وأضف بالطريقة append أو insert، واحذف بـ pop أو remove، ورتّب بـ sort أو sorted، واحسب بالأدوال. وبهذه الأربع تعمل على مجموعة قيم كما عملت على قيمة واحدة.",
+      "reveal_at": "auto",
+      "duration": 21.02
+    },
+    {
+      "template": "closing",
+      "id": "mooc-part-4-3-p08",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "التكرار المحدَّد",
+      "title_en": "Definite Iteration",
+      "title_px": 84,
+      "byline": "الجزء 4 · القسم الرابع · التكرار المحدَّد",
+      "url": "/book/mooc/part-4/4-definite-iteration/",
+      "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
+      "narration": "في الصفحة التالية نمرّ على القائمة بحلقة for، ومعها الدالة range.",
+      "reveal_at": "auto",
+      "duration": 10.0
     }
-   ],
-   "narration": "حتى الآن كان لكل قطعة بيانات متغيّر باسمها. وحين تتراكم البيانات يصير ذلك عبئًا. القائمة تحمل قيمًا كثيرة تحت اسم واحد، وتصل إلى كل قيمة بفهرسها، وتضيف وتحذف وترتّب بطرق جاهزة.",
-   "reveal_at": "auto",
-   "duration": 19.75
+  ],
+  "provenance": {
+    "page": "content/mooc/part-4--3-lists.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "mooc-part-4-3-p02",
-   "kicker": "الجزء 4 · القسم الثالث",
-   "kicker_en": "Part 4 · Section 3",
-   "title": "الفهرسة",
-   "title_en": "Indexing",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "الفهرس يبدأ من الصفر",
-    "وآخر عنصر فهرسه الطول ناقص واحد",
-    "ويمكن جمع عنصرين بفهرسيهما"
-   ],
-   "narration": "عناصر القائمة مرقّمة كما تُرقَّم محارف السلسلة: من الصفر، وآخر عنصر فهرسه طول القائمة ناقص واحد. وتصل إلى العنصر بفهرسه بين قوسين مربعين، ويمكن أن تجمع عنصرين أو تطبعهما، وتطبع القائمة كلها فتظهر بين قوسين مربعين.",
-   "code": "my_list = [7, 2, 2, 5, 2]\n\nprint(my_list[0])\nprint(my_list[3])\nprint(\"The sum of the first two items:\", my_list[0] + my_list[1])",
-   "code_caption": "العنصر الأول والرابع، ثم مجموعهما",
-   "reveal_at": "auto",
-   "duration": 22.93
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-4-3-p03",
-   "kicker": "الجزء 4 · القسم الثالث",
-   "kicker_en": "Part 4 · Section 3",
-   "title": "الإضافة",
-   "title_en": "Adding items",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "append تضيف إلى النهاية",
-    "insert تضيف عند فهرس",
-    "وما بعد الموضع يُزاح"
-   ],
-   "narration": "الطريقة append تضيف عنصرًا إلى نهاية القائمة، وهي الأكثر استعمالًا لأنها لا تحتاج فهرسًا. أما insert فتضيف عند فهرس تحدّده، وتُزيح كل ما بعده موضعًا واحدًا إلى اليمين. وكلتاهما تعدّل القائمة نفسها ولا تُعيد قيمة.",
-   "code": "numbers = []\nnumbers.append(5)\nnumbers.append(10)\nnumbers.insert(0, 1)\nprint(numbers)",
-   "code_caption": "قائمة تبدأ فارغة ثم تنمو",
-   "reveal_at": "auto",
-   "duration": 22.29
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-4-3-p04",
-   "kicker": "الجزء 4 · القسم الثالث",
-   "kicker_en": "Part 4 · Section 3",
-   "title": "الحذف والترتيب",
-   "title_en": "Removing and sorting",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "pop تحذف بالفهرس وتُعيده",
-    "remove تحذف بالقيمة",
-    "sort ترتّب في مكانها"
-   ],
-   "narration": "للحذف نهجان: pop تحذف العنصر بفهرسه وتُعيده إليك، وremove تحذفه بقيمته. وللترتيب طريقتان: sort ترتّب القائمة نفسها في مكانها، وsorted تُعيد قائمة مرتّبة جديدة وتترك الأصلية كما هي. والفرق بينهما هو الفرق بين التغيير والنسخ.",
-   "code": "my_list = [2, 5, 1, 2, 4]\nmy_list.sort()\nprint(my_list)\n\nprint(sorted([3, 1, 2]))",
-   "code_caption": "ترتيب في المكان، ثم نسخة مرتّبة",
-   "reveal_at": "auto",
-   "duration": 22.29
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-4-3-p05",
-   "kicker": "الجزء 4 · القسم الثالث",
-   "kicker_en": "Part 4 · Section 3",
-   "title": "طرق ودوال",
-   "title_en": "Methods and functions",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "الطريقة تُنادى على القائمة",
-    "والدالة تأخذ القائمة وسيطًا",
-    "والفرق في موضع النقطة"
-   ],
-   "narration": "في بايثون طريقتان لمعالجة القائمة: طرق تُنادى عليها بنقطة، مثل الإضافة والترتيب، ودوال تأخذ القائمة وسيطًا بين قوسين، مثل الأكبر والأصغر والمجموع والطول. والفرق في الشكل: الطريقة تنتمي إلى القائمة، والدالة تقف خارجها وتأخذها وسيطًا.",
-   "code": "numbers = [5, 2, 3, 1, 4]\n\nprint(max(numbers))\nprint(min(numbers))\nprint(sum(numbers))",
-   "code_caption": "ثلاث دوال، قائمة واحدة",
-   "reveal_at": "auto",
-   "duration": 22.29
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-4-3-p06",
-   "kicker": "الجزء 4 · القسم الثالث",
-   "kicker_en": "Part 4 · Section 3",
-   "title": "قائمة تعود من دالة",
-   "title_en": "A list as a return value",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "الدالة تقبل قائمة وسيطًا",
-    "وتبني قائمة جديدة",
-    "وتُعيدها إلى النداء"
-   ],
-   "narration": "يمكن لدالتك أن تأخذ قائمة وسيطًا وأن تُعيد قائمة. فتحسب مثلًا القيمة الوسطى: تنسخ القائمة مرتّبة، ثم تأخذ العنصر الذي في وسطها، وتُعيده. وبهذا تصير الدالة أداة تعمل على أي قائمة تُعطى لها، لا على قائمة بعينها.",
-   "code": "def median(my_list: list):\n    ordered = sorted(my_list)\n    centre = len(ordered) // 2\n    return ordered[centre]\n\nprint(median([45, 44, 36, 39, 40]))",
-   "code_caption": "نسخة مرتّبة، ثم الوسط",
-   "reveal_at": "auto",
-   "duration": 23.57
-  },
-  {
-   "template": "takeaway",
-   "id": "mooc-part-4-3-p07",
-   "eyebrow": "ما يبقى معك",
-   "eyebrow_en": "What stays with you",
-   "title": "أربع عمليات على القائمة",
-   "title_en": "Four operations on a list",
-   "title_px": 76,
-   "item_px": 34,
-   "item_pad": 16,
-   "items": [
-    "اقرأ بالفهرس",
-    "وأضف واحذف بالطرق",
-    "ورتّب في المكان أو في نسخة",
-    "واحسب بالأدوال"
-   ],
-   "narration": "خلاصة: اقرأ بالفهرس من الصفر، وأضف بالطريقة append أو insert، واحذف بـ pop أو remove، ورتّب بـ sort أو sorted، واحسب بالأدوال. وبهذه الأربع تعمل على مجموعة قيم كما عملت على قيمة واحدة.",
-   "reveal_at": "auto",
-   "duration": 21.02
-  },
-  {
-   "template": "closing",
-   "id": "mooc-part-4-3-p08",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "التكرار المحدَّد",
-   "title_en": "Definite Iteration",
-   "title_px": 84,
-   "byline": "الجزء 4 · القسم الرابع · التكرار المحدَّد",
-   "url": "/book/mooc/part-4/4-definite-iteration/",
-   "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "narration": "في الصفحة التالية نمرّ على القائمة بحلقة for، ومعها الدالة range.",
-   "reveal_at": "auto",
-   "duration": 10.0
-  }
- ],
- "provenance": {
-  "page": "content/mooc/part-4--3-lists.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

@@ -1,118 +1,118 @@
 {
- "id": "mathematics-for-cs/17-3-strange-dice",
- "book": "mathematics-for-cs",
- "title": "Strange Dice (أحجار النرد الغريبة)",
- "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
- "head_right": "Chapter 17 · Events and Probability Spaces (الفصل السابع عشر: الحوادث وفضاءات الاحتمال)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 2.178
- },
- "scenes": [
-  {
-   "template": "section",
-   "id": "mcs-17-3-strange-dice-p01",
-   "kicker": "رهان في حانة",
-   "kicker_en": "A bet in a bar",
-   "title": "ثلاثة أحجار غريبة",
-   "title_en": "Three strange dice",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "كل حجر ستة أوجه",
-    "والأعداد مختلفة بينها",
-    "والأعلى يفوز"
-   ],
-   "reveal_at": "auto",
-   "duration": 22.086,
-   "narration": "ثلاثة أحجار نرد غريبة: لكل حجر ستة أوجه، لكن الأوجه المتقابلة تحمل العدد نفسه، والأعداد مختلفة بين الأحجار. يختار كل لاعب حجرًا ويرميه مرّة، والأعلى يفوز. والسؤال: أيّ حجر تختار؟"
+  "id": "mathematics-for-cs/17-3-strange-dice",
+  "book": "mathematics-for-cs",
+  "title": "Strange Dice (أحجار النرد الغريبة)",
+  "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+  "head_right": "Chapter 17 · Events and Probability Spaces (الفصل السابع عشر: الحوادث وفضاءات الاحتمال)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "mcs-17-3-strange-dice-p02",
-   "kicker": "الحجر B",
-   "kicker_en": "Die B",
-   "title": "تسعة تغري",
-   "title_en": "Nine looks safe",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "حجر B فيه تسعة",
-    "فالفوز مؤكّد إن ظهر",
-    "لكن الحجر A يغلبه"
-   ],
-   "reveal_at": "auto",
-   "duration": 22.995,
-   "narration": "تختار حجر B لأن فيه تسعة تضمن الفوز إن ظهرت. لكن الخصم يختار حجر A، وهو يغلب B: من تسع نتائج ممكنة يفوز A في خمس. فالعدد الكبير في وجه واحد لا يعني أفضلية، لأن المقارنة بين توزيعين لا بين عددين."
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 2.178
   },
-  {
-   "template": "section",
-   "id": "mcs-17-3-strange-dice-p03",
-   "kicker": "الخطوات الأربع",
-   "kicker_en": "The four steps",
-   "title": "تسع نتائج وخمس",
-   "title_en": "Nine outcomes, five of them",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "فضاء العيّنة أزواج القيم",
-    "والحادثة أكبر قيمة",
-    "فالاحتمال خمسة على تسعة"
-   ],
-   "reveal_at": "auto",
-   "duration": 22.914,
-   "narration": "بالمخطّط الشجري يكون فضاء العيّنة تسعة أزواج من قيم الحجرين، ولكل زوج الاحتمال نفسه. والحادثة موضع الاهتمام هي أن تكون قيمة A أكبر، وهي خمسة من التسعة. فاحتمال فوز A خمسة على تسعة، وهذا يقلب التوقّع."
+  "scenes": [
+    {
+      "template": "section",
+      "id": "mcs-17-3-strange-dice-p01",
+      "kicker": "رهان في حانة",
+      "kicker_en": "A bet in a bar",
+      "title": "ثلاثة أحجار غريبة",
+      "title_en": "Three strange dice",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "كل حجر ستة أوجه",
+        "والأعداد مختلفة بينها",
+        "والأعلى يفوز"
+      ],
+      "reveal_at": "auto",
+      "duration": 22.086,
+      "narration": "ثلاثة أحجار نرد غريبة: لكل حجر ستة أوجه، لكن الأوجه المتقابلة تحمل العدد نفسه، والأعداد مختلفة بين الأحجار. يختار كل لاعب حجرًا ويرميه مرّة، والأعلى يفوز. والسؤال: أيّ حجر تختار؟"
+    },
+    {
+      "template": "section",
+      "id": "mcs-17-3-strange-dice-p02",
+      "kicker": "الحجر B",
+      "kicker_en": "Die B",
+      "title": "تسعة تغري",
+      "title_en": "Nine looks safe",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "حجر B فيه تسعة",
+        "فالفوز مؤكّد إن ظهر",
+        "لكن الحجر A يغلبه"
+      ],
+      "reveal_at": "auto",
+      "duration": 22.995,
+      "narration": "تختار حجر B لأن فيه تسعة تضمن الفوز إن ظهرت. لكن الخصم يختار حجر A، وهو يغلب B: من تسع نتائج ممكنة يفوز A في خمس. فالعدد الكبير في وجه واحد لا يعني أفضلية، لأن المقارنة بين توزيعين لا بين عددين."
+    },
+    {
+      "template": "section",
+      "id": "mcs-17-3-strange-dice-p03",
+      "kicker": "الخطوات الأربع",
+      "kicker_en": "The four steps",
+      "title": "تسع نتائج وخمس",
+      "title_en": "Nine outcomes, five of them",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "فضاء العيّنة أزواج القيم",
+        "والحادثة أكبر قيمة",
+        "فالاحتمال خمسة على تسعة"
+      ],
+      "reveal_at": "auto",
+      "duration": 22.914,
+      "narration": "بالمخطّط الشجري يكون فضاء العيّنة تسعة أزواج من قيم الحجرين، ولكل زوج الاحتمال نفسه. والحادثة موضع الاهتمام هي أن تكون قيمة A أكبر، وهي خمسة من التسعة. فاحتمال فوز A خمسة على تسعة، وهذا يقلب التوقّع."
+    },
+    {
+      "template": "takeaway",
+      "id": "mcs-17-3-strange-dice-p04",
+      "eyebrow": "خلاصة القسم",
+      "eyebrow_en": "What stays with you",
+      "title": "لا حجر أفضل",
+      "title_en": "No best die",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "التوزيع لا أكبر عدد",
+        "والعلاقة غير متعدّية",
+        "فالاختيار يغيّر الفائز"
+      ],
+      "reveal_at": "auto",
+      "duration": 21.996,
+      "narration": "الخلاصة: في أحجار النرد الغريبة يغلب كل حجر حجرًا ويخسر أمام آخر، فلا حجر أفضل مطلقًا. والسبب أن المقارنة بين توزيعين لا بين أكبر عددين. والخطوات الأربع تحسب الاحتمال بدقة فتكشف ما يخفيه الحدس."
+    },
+    {
+      "template": "closing",
+      "id": "mcs-17-3-strange-dice-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مبدأ أعياد الميلاد",
+      "title_en": "The Birthday Principle",
+      "title_px": 78,
+      "byline": "القسم ١٧٫٤ · مبدأ أعياد الميلاد",
+      "url": "/book/mathematics-for-cs/ch17-events-probability/sec-the-birthday-principle/",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 3.0)",
+      "narration": "في الصفحة التالية مبدأ أعياد الميلاد.",
+      "reveal_at": "auto",
+      "duration": 6.843
+    }
+  ],
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch17-events-probability--sec-strange-dice.md",
+    "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
   },
-  {
-   "template": "takeaway",
-   "id": "mcs-17-3-strange-dice-p04",
-   "eyebrow": "خلاصة القسم",
-   "eyebrow_en": "What stays with you",
-   "title": "لا حجر أفضل",
-   "title_en": "No best die",
-   "title_px": 92,
-   "item_px": 38,
-   "item_pad": 20,
-   "items": [
-    "التوزيع لا أكبر عدد",
-    "والعلاقة غير متعدّية",
-    "فالاختيار يغيّر الفائز"
-   ],
-   "reveal_at": "auto",
-   "duration": 21.996,
-   "narration": "الخلاصة: في أحجار النرد الغريبة يغلب كل حجر حجرًا ويخسر أمام آخر، فلا حجر أفضل مطلقًا. والسبب أن المقارنة بين توزيعين لا بين أكبر عددين. والخطوات الأربع تحسب الاحتمال بدقة فتكشف ما يخفيه الحدس."
-  },
-  {
-   "template": "closing",
-   "id": "mcs-17-3-strange-dice-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "مبدأ أعياد الميلاد",
-   "title_en": "The Birthday Principle",
-   "title_px": 78,
-   "byline": "القسم ١٧٫٤ · مبدأ أعياد الميلاد",
-   "url": "/book/mathematics-for-cs/ch17-events-probability/sec-the-birthday-principle/",
-   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
-   "narration": "في الصفحة التالية مبدأ أعياد الميلاد.",
-   "reveal_at": "auto",
-   "duration": 6.843
-  }
- ],
- "provenance": {
-  "page": "content/mathematics-for-cs/ch17-events-probability--sec-strange-dice.md",
-  "narration_source": "Written for this lesson from that page's own Arabic content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

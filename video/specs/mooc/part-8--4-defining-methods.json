@@ -1,167 +1,167 @@
 {
- "id": "mooc/part-8--4-defining-methods",
- "book": "mooc",
- "title": "Defining Methods (تعريف الطرق)",
- "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
- "head_right": "Part 8 · Classes and objects (الجزء 8 · الأصناف والكائنات)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 3.6
- },
- "scenes": [
-  {
-   "template": "title",
-   "id": "mooc-part-8-4-p01",
-   "eyebrow": "الصنف يتصرّف",
-   "eyebrow_en": "A class that behaves",
-   "title": "تعريف الطرق",
-   "title_en": "Defining Methods",
-   "title_px": 96,
-   "byline": "الجزء 8 · القسم الرابع · تعريف الطرق",
-   "lede": "طرق تعمل على الكائن نفسه، وتحمي بياناته من العبث، وتُعيد ما يصلح للحكم.",
-   "stats": [
+  "id": "mooc/part-8--4-defining-methods",
+  "book": "mooc",
+  "title": "Defining Methods (تعريف الطرق)",
+  "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+  "head_right": "Part 8 · Classes and objects (الجزء 8 · الأصناف والكائنات)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.6
+  },
+  "scenes": [
     {
-     "value": "1",
-     "label": "طريقة لكل عمل"
+      "template": "title",
+      "id": "mooc-part-8-4-p01",
+      "eyebrow": "الصنف يتصرّف",
+      "eyebrow_en": "A class that behaves",
+      "title": "تعريف الطرق",
+      "title_en": "Defining Methods",
+      "title_px": 96,
+      "byline": "الجزء 8 · القسم الرابع · تعريف الطرق",
+      "lede": "طرق تعمل على الكائن نفسه، وتحمي بياناته من العبث، وتُعيد ما يصلح للحكم.",
+      "stats": [
+        {
+          "value": "1",
+          "label": "طريقة لكل عمل"
+        },
+        {
+          "value": "2",
+          "label": "طريقتان لحساب مصرفي"
+        },
+        {
+          "value": "0",
+          "label": "حماية للبيانات الداخلية"
+        }
+      ],
+      "narration": "الصنف الذي لا يحمل إلا خصائص لا يختلف كثيرًا عن قاموس. ما يجعله صنفًا حقيقيًا هو طرقه: دوال مكتوبة داخله تعمل على الكائن نفسه، فتعدّل رصيده أو تحسب فائدته أو ترفض سحبًا لا يصلح.",
+      "reveal_at": "auto",
+      "duration": 21.66
     },
     {
-     "value": "2",
-     "label": "طريقتان لحساب مصرفي"
+      "template": "section",
+      "id": "mooc-part-8-4-p02",
+      "kicker": "الجزء 8 · القسم الرابع",
+      "kicker_en": "Part 8 · Section 4",
+      "title": "الطريقة داخل الصنف",
+      "title_en": "A method inside the class",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "تُعرَّف داخل تعريف الصنف",
+        "وتأخذ الكائن نفسه أولًا",
+        "وتصل إلى خصائصه بلا وسائط"
+      ],
+      "narration": "الطريقة تُعرَّف داخل تعريف الصنف كأي دالة، إلا أن أول معاملاتها الكائن نفسه. ولذلك تصل إلى خصائصه مباشرة بلا أن تمرّرها، وتعدّلها في مكانها. والعميل يناديها على الكائن بنقطة ثم اسم الطريقة.",
+      "code": "class BankAccount:\n\n    def __init__(self, balance: float, rate: float):\n        self.balance = balance\n        self.rate = rate\n\n    def add_interest(self):\n        self.balance += self.balance * self.rate",
+      "code_caption": "الطريقة تعدّل رصيد كائنها",
+      "reveal_at": "auto",
+      "duration": 20.38
     },
     {
-     "value": "0",
-     "label": "حماية للبيانات الداخلية"
+      "template": "section",
+      "id": "mooc-part-8-4-p03",
+      "kicker": "الجزء 8 · القسم الرابع",
+      "kicker_en": "Part 8 · Section 4",
+      "title": "من الطريقة إلى القرار",
+      "title_en": "From method to decision",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "الطريقة قد تُعيد صحيحًا أو خاطئًا",
+        "فيقرّر العميل بعدها",
+        "والقرار يبقى خارج الصنف"
+      ],
+      "narration": "الطريقة قد لا تطبع ولا تعدّل، بل تُعيد نتيجة منطقية: هل نجح السحب؟ فيقرّر العميل بعدها ما يطبعه. وبهذا يفصل الصنف بين ما يعرفه عن نفسه وما يُعرض للمستخدم، ويبقى القرار في مكان واحد.",
+      "reveal_at": "auto",
+      "duration": 21.66
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-8-4-p04",
+      "kicker": "الجزء 8 · القسم الرابع",
+      "kicker_en": "Part 8 · Section 4",
+      "title": "التغليف",
+      "title_en": "Encapsulation",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "العمل الداخلي يبقى مخفيًا",
+        "والطرق وحدها تلمس البيانات",
+        "فلا تتسرّب قيم غير صالحة"
+      ],
+      "narration": "حين تصل البيانات عبر طرق فقط، يبقى العمل الداخلي مخفيًا عن العميل، ويُسمّى ذلك التغليف. والفائدة أن الطريقة تفحص القيمة قبل أن تغيّر الرصيد، فلا يصير الرصيد سالبًا من حيث لا ينتظر أحد.",
+      "reveal_at": "auto",
+      "duration": 21.02
+    },
+    {
+      "template": "section",
+      "id": "mooc-part-8-4-p05",
+      "kicker": "الجزء 8 · القسم الرابع",
+      "kicker_en": "Part 8 · Section 4",
+      "title": "أمثلة تكبر",
+      "title_en": "Examples that grow",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "صنف بطاقة غداء",
+        "وصنف قائمة مهام",
+        "وكائنات تُجرَّب في الدالة الرئيسية"
+      ],
+      "narration": "تُختم الأقسام بأمثلة أكبر: بطاقة غداء برصيد وطرق دفع وإيداع، وقائمة مهام بأولويات. وفي كل مثال كائنات تُجرَّب في الدالة الرئيسية، فترى الصنف يعمل قبل أن تعتمد عليه في برنامج أكبر.",
+      "reveal_at": "auto",
+      "duration": 19.75
+    },
+    {
+      "template": "takeaway",
+      "id": "mooc-part-8-4-p06",
+      "eyebrow": "ما يبقى معك",
+      "eyebrow_en": "What stays with you",
+      "title": "ثلاث قواعد للطريقة",
+      "title_en": "Three rules for a method",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 16,
+      "items": [
+        "داخل الصنف",
+        "وتأخذ الكائن نفسه",
+        "وتُعيد ما يصلح للحكم"
+      ],
+      "narration": "خلاصة: اكتب الطريقة داخل الصنف، واجعل أول معاملاتها الكائن نفسه، وأعد منها ما يصلح للحكم بدل أن تطبع. وبذلك يصير الصنف مسؤولًا عن بياناته، والعميل مسؤولًا عن قراره.",
+      "reveal_at": "auto",
+      "duration": 17.83
+    },
+    {
+      "template": "closing",
+      "id": "mooc-part-8-4-p07",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المزيد من أمثلة الأصناف",
+      "title_en": "More Examples of Classes",
+      "title_px": 84,
+      "byline": "المزيد من أمثلة الأصناف",
+      "url": "/book/mooc/part-8/5-more-examples-of-classes/",
+      "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
+      "narration": "في الصفحة التالية أمثلة أكبر: مستطيل، وبطاقة غداء، وقائمة مهام، وطباعة الكائن.",
+      "reveal_at": "auto",
+      "duration": 10.0
     }
-   ],
-   "narration": "الصنف الذي لا يحمل إلا خصائص لا يختلف كثيرًا عن قاموس. ما يجعله صنفًا حقيقيًا هو طرقه: دوال مكتوبة داخله تعمل على الكائن نفسه، فتعدّل رصيده أو تحسب فائدته أو ترفض سحبًا لا يصلح.",
-   "reveal_at": "auto",
-   "duration": 21.66
+  ],
+  "provenance": {
+    "page": "content/mooc/part-8--4-defining-methods.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "mooc-part-8-4-p02",
-   "kicker": "الجزء 8 · القسم الرابع",
-   "kicker_en": "Part 8 · Section 4",
-   "title": "الطريقة داخل الصنف",
-   "title_en": "A method inside the class",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "تُعرَّف داخل تعريف الصنف",
-    "وتأخذ الكائن نفسه أولًا",
-    "وتصل إلى خصائصه بلا وسائط"
-   ],
-   "narration": "الطريقة تُعرَّف داخل تعريف الصنف كأي دالة، إلا أن أول معاملاتها الكائن نفسه. ولذلك تصل إلى خصائصه مباشرة بلا أن تمرّرها، وتعدّلها في مكانها. والعميل يناديها على الكائن بنقطة ثم اسم الطريقة.",
-   "code": "class BankAccount:\n\n    def __init__(self, balance: float, rate: float):\n        self.balance = balance\n        self.rate = rate\n\n    def add_interest(self):\n        self.balance += self.balance * self.rate",
-   "code_caption": "الطريقة تعدّل رصيد كائنها",
-   "reveal_at": "auto",
-   "duration": 20.38
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-8-4-p03",
-   "kicker": "الجزء 8 · القسم الرابع",
-   "kicker_en": "Part 8 · Section 4",
-   "title": "من الطريقة إلى القرار",
-   "title_en": "From method to decision",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "الطريقة قد تُعيد صحيحًا أو خاطئًا",
-    "فيقرّر العميل بعدها",
-    "والقرار يبقى خارج الصنف"
-   ],
-   "narration": "الطريقة قد لا تطبع ولا تعدّل، بل تُعيد نتيجة منطقية: هل نجح السحب؟ فيقرّر العميل بعدها ما يطبعه. وبهذا يفصل الصنف بين ما يعرفه عن نفسه وما يُعرض للمستخدم، ويبقى القرار في مكان واحد.",
-   "reveal_at": "auto",
-   "duration": 21.66
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-8-4-p04",
-   "kicker": "الجزء 8 · القسم الرابع",
-   "kicker_en": "Part 8 · Section 4",
-   "title": "التغليف",
-   "title_en": "Encapsulation",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "العمل الداخلي يبقى مخفيًا",
-    "والطرق وحدها تلمس البيانات",
-    "فلا تتسرّب قيم غير صالحة"
-   ],
-   "narration": "حين تصل البيانات عبر طرق فقط، يبقى العمل الداخلي مخفيًا عن العميل، ويُسمّى ذلك التغليف. والفائدة أن الطريقة تفحص القيمة قبل أن تغيّر الرصيد، فلا يصير الرصيد سالبًا من حيث لا ينتظر أحد.",
-   "reveal_at": "auto",
-   "duration": 21.02
-  },
-  {
-   "template": "section",
-   "id": "mooc-part-8-4-p05",
-   "kicker": "الجزء 8 · القسم الرابع",
-   "kicker_en": "Part 8 · Section 4",
-   "title": "أمثلة تكبر",
-   "title_en": "Examples that grow",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "صنف بطاقة غداء",
-    "وصنف قائمة مهام",
-    "وكائنات تُجرَّب في الدالة الرئيسية"
-   ],
-   "narration": "تُختم الأقسام بأمثلة أكبر: بطاقة غداء برصيد وطرق دفع وإيداع، وقائمة مهام بأولويات. وفي كل مثال كائنات تُجرَّب في الدالة الرئيسية، فترى الصنف يعمل قبل أن تعتمد عليه في برنامج أكبر.",
-   "reveal_at": "auto",
-   "duration": 19.75
-  },
-  {
-   "template": "takeaway",
-   "id": "mooc-part-8-4-p06",
-   "eyebrow": "ما يبقى معك",
-   "eyebrow_en": "What stays with you",
-   "title": "ثلاث قواعد للطريقة",
-   "title_en": "Three rules for a method",
-   "title_px": 76,
-   "item_px": 34,
-   "item_pad": 16,
-   "items": [
-    "داخل الصنف",
-    "وتأخذ الكائن نفسه",
-    "وتُعيد ما يصلح للحكم"
-   ],
-   "narration": "خلاصة: اكتب الطريقة داخل الصنف، واجعل أول معاملاتها الكائن نفسه، وأعد منها ما يصلح للحكم بدل أن تطبع. وبذلك يصير الصنف مسؤولًا عن بياناته، والعميل مسؤولًا عن قراره.",
-   "reveal_at": "auto",
-   "duration": 17.83
-  },
-  {
-   "template": "closing",
-   "id": "mooc-part-8-4-p07",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "المزيد من أمثلة الأصناف",
-   "title_en": "More Examples of Classes",
-   "title_px": 84,
-   "byline": "المزيد من أمثلة الأصناف",
-   "url": "/book/mooc/part-8/5-more-examples-of-classes/",
-   "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "narration": "في الصفحة التالية أمثلة أكبر: مستطيل، وبطاقة غداء، وقائمة مهام، وطباعة الكائن.",
-   "reveal_at": "auto",
-   "duration": 10.0
-  }
- ],
- "provenance": {
-  "page": "content/mooc/part-8--4-defining-methods.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

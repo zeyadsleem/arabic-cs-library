@@ -1,183 +1,183 @@
 {
- "id": "discrete-math/ch_counting--seccomb-proofs",
- "book": "discrete-math",
- "title": "Combinatorial Proofs (البراهين التركيبيّة)",
- "head_left": "Discrete Mathematics (الرياضيات المتقطعة)",
- "head_right": "Section 3.6 · Combinatorial Proofs (القسم 3.6 · البراهين التركيبيّة)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 3.19
- },
- "provenance": {
-  "page": "content/discrete-math/ch_counting--seccomb-proofs.md",
-  "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "title",
-   "id": "discrete-math-ch_counting--seccomb-proofs-p01",
-   "eyebrow": "Discrete Mathematics: An Open Introduction",
-   "eyebrow_en": "",
-   "title": "البراهين التركيبيّة",
-   "title_en": "Combinatorial Proofs",
-   "title_px": 104,
-   "byline": "الفصل الثالث · القسم 3.6 · أوسكار ليفن",
-   "lede": "إثبات متطابقة بعدّ الشيء نفسه بطريقتين: بناء المسألة، ثم حلّان مختلفان، ثم النتيجة.",
-   "stats": [
+  "id": "discrete-math/ch_counting--seccomb-proofs",
+  "book": "discrete-math",
+  "title": "Combinatorial Proofs (البراهين التركيبيّة)",
+  "head_left": "Discrete Mathematics (الرياضيات المتقطعة)",
+  "head_right": "Section 3.6 · Combinatorial Proofs (القسم 3.6 · البراهين التركيبيّة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.19
+  },
+  "provenance": {
+    "page": "content/discrete-math/ch_counting--seccomb-proofs.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
     {
-     "value": "3",
-     "label": "أهداف"
+      "template": "title",
+      "id": "discrete-math-ch_counting--seccomb-proofs-p01",
+      "eyebrow": "Discrete Mathematics: An Open Introduction",
+      "eyebrow_en": "",
+      "title": "البراهين التركيبيّة",
+      "title_en": "Combinatorial Proofs",
+      "title_px": 104,
+      "byline": "الفصل الثالث · القسم 3.6 · أوسكار ليفن",
+      "lede": "إثبات متطابقة بعدّ الشيء نفسه بطريقتين: بناء المسألة، ثم حلّان مختلفان، ثم النتيجة.",
+      "stats": [
+        {
+          "value": "3",
+          "label": "أهداف"
+        },
+        {
+          "value": "3.6",
+          "label": "القسم"
+        },
+        {
+          "value": "2",
+          "label": "طريقان"
+        }
+      ],
+      "reveal_at": "auto",
+      "duration": 22.3,
+      "narration": "القسم السادس: البراهين التركيبيّة. الفكرة أن الشيء نفسه يُعدّ بطريقتين فيتساوى العدّان وتنتج متطابقة. وفيه بناء مسائل عدّ لها إجابة معطاة، وحلّان مختلفان، وإثبات المتطابقات الثنائية بمعنى لا بحساب."
     },
     {
-     "value": "3.6",
-     "label": "القسم"
+      "template": "section",
+      "id": "discrete-math-ch_counting--seccomb-proofs-p02",
+      "kicker": "الفكرة",
+      "title": "عدّ بطريقتين",
+      "title_en": "Count twice",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الشيء نفسه يُعدّ بطريقتين",
+        "فيتساوى العدّان",
+        "فتنتج متطابقة"
+      ],
+      "narration": "البرهان التركيبي لا يحسب شيئًا جديدًا: يعدّ الشيء نفسه بطريقتين مختلفتين، فيتساوى العدّان، فتنتج متطابقة. فالفكرة بسيطة وقوية: بدل التلاعب بالرموز، تبحث عن مسألة عدّ لها إجابتان. وهذا النوع من البرهان يشرح لماذا تصحّ المتطابقة لا أنها تصحّ فقط.",
+      "reveal_at": "auto",
+      "duration": 30.0,
+      "kicker_en": "The idea"
     },
     {
-     "value": "2",
-     "label": "طريقان"
+      "template": "section",
+      "id": "discrete-math-ch_counting--seccomb-proofs-p03",
+      "kicker": "البناء",
+      "title": "بناء مسألة",
+      "title_en": "Building a problem",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "اختر مجموعة",
+        "وعدّ مجموعاتها الجزئية",
+        "بعدّين مختلفين"
+      ],
+      "narration": "الهدف الأول أن تكتب مسائل عدّ لها إجابة معطاة. فمثلًا: كم مجموعة جزئية من مجموعة فيها ن عنصرًا؟ الجواب معروف، والمسألة يمكن أن تُعدّ بطريقتين: بعدّ المجموعات الجزئية بحسب الحجم، أو بالاختيار لكل عنصر. فالعدّان يعطيان المتطابقة.",
+      "reveal_at": "auto",
+      "duration": 28.5,
+      "kicker_en": "Construction"
+    },
+    {
+      "template": "section",
+      "id": "discrete-math-ch_counting--seccomb-proofs-p04",
+      "kicker": "الحلّان",
+      "title": "حلّان مختلفان",
+      "title_en": "Two different solutions",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "نفس المسألة",
+        "وطريقان مشروعان",
+        "والنتيجة تساوٍ"
+      ],
+      "narration": "الهدف الثاني أن تكتب حلّين مختلفين لمسألة عدّ. والمهمّ أن يكون الطريقان مشروعين فعلًا: كلاهما يعدّ النتائج نفسها بلا تكرار ولا إسقاط. فإذا كان أحدهما يعدّ شيئًا آخر فالبرهان باطل وإن بدا التساوي صحيحًا. فالدقّة في تحديد المعدود شرط.",
+      "reveal_at": "auto",
+      "duration": 30.0,
+      "kicker_en": "Two solutions"
+    },
+    {
+      "template": "section",
+      "id": "discrete-math-ch_counting--seccomb-proofs-p05",
+      "kicker": "باسكال",
+      "title": "الخليّة وجيرانها",
+      "title_en": "A cell and its neighbours",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "ستّ خلايا حول خليّة",
+        "فكيف تُعدّ",
+        "وبأيّ طريقين"
+      ],
+      "narration": "مسألة الاستكشاف تنظر إلى خليّة داخليّة في مثلث باسكال والأعداد الستّة التي تحيط بها، وتطلب تقسيمها. فالعدّ بطريقتين يعطي متطابقة عن مجموع أعداد حول خليّة. وهذا مثال على متطابقات ثنائية تُبرهن تركيبيًّا بدل الاستقراء أو الجبر.",
+      "reveal_at": "auto",
+      "duration": 27.7,
+      "kicker_en": "Pascal"
+    },
+    {
+      "template": "section",
+      "id": "discrete-math-ch_counting--seccomb-proofs-p06",
+      "kicker": "المتطابقات",
+      "title": "المتطابقات الثنائية",
+      "title_en": "Binomial identities",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "صيغ عن التوافيق",
+        "تُبرهن بعدّ بطريقتين",
+        "فتصير مفهومة لا محفوظة"
+      ],
+      "narration": "الهدف الثالث أن تثبت المتطابقات الثنائية بالبراهين التركيبية. وهذه المتطابقات صيغ عن التوافيق تبدو غريبة حين تُكتب بالرموز، وتصير بديهية حين توجد المسألة التي تعدّها بطريقتين. فقيمة البرهان التركيبي أنه يعطي معنى لا مجرّد تحقّق. وهذا ما يجعله أداة تدريس أيضًا.",
+      "reveal_at": "auto",
+      "duration": 31.5,
+      "kicker_en": "Identities"
+    },
+    {
+      "template": "takeaway",
+      "id": "discrete-math-ch_counting--seccomb-proofs-p07",
+      "eyebrow": "خلاصة القسم",
+      "eyebrow_en": "What stays with you",
+      "title": "طريقان لشيء واحد",
+      "title_en": "Two routes, one thing",
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "ابنِ مسألة",
+        "وعدّها بطريقتين",
+        "فتنتج المتطابقة"
+      ],
+      "narration": "الخلاصة: البرهان التركيبي يعدّ الشيء نفسه بطريقتين مشروعين، فيتساوى العدّان وتنتج المتطابقة. ويُستعمل لإثبات المتطابقات الثنائية بمعنى لا بحساب. فالشرط أن يكون الطريقان يعدّان النتائج نفسها فعلًا.",
+      "reveal_at": "auto",
+      "duration": 20.8
+    },
+    {
+      "template": "closing",
+      "id": "discrete-math-ch_counting--seccomb-proofs-p08",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "العدّ المتقدّم باستخدام مبدأ الاحتواء والاستبعاد",
+      "title_en": "Advanced Counting Using PIE",
+      "title_px": 92,
+      "byline": "القسم التالي · العدّ المتقدّم باستخدام مبدأ الاحتواء والاستبعاد",
+      "url": "/book/discrete-math/ch_counting/secadvpie/",
+      "note": "الرياضيات المتقطعة: مقدمة مفتوحة — Oscar Levin · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
+      "narration": "في القسم التالي العدّ المتقدّم باستخدام مبدأ الاحتواء والاستبعاد.",
+      "reveal_at": "auto",
+      "duration": 18
     }
-   ],
-   "reveal_at": "auto",
-   "duration": 22.3,
-   "narration": "القسم السادس: البراهين التركيبيّة. الفكرة أن الشيء نفسه يُعدّ بطريقتين فيتساوى العدّان وتنتج متطابقة. وفيه بناء مسائل عدّ لها إجابة معطاة، وحلّان مختلفان، وإثبات المتطابقات الثنائية بمعنى لا بحساب."
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_counting--seccomb-proofs-p02",
-   "kicker": "الفكرة",
-   "title": "عدّ بطريقتين",
-   "title_en": "Count twice",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "الشيء نفسه يُعدّ بطريقتين",
-    "فيتساوى العدّان",
-    "فتنتج متطابقة"
-   ],
-   "narration": "البرهان التركيبي لا يحسب شيئًا جديدًا: يعدّ الشيء نفسه بطريقتين مختلفتين، فيتساوى العدّان، فتنتج متطابقة. فالفكرة بسيطة وقوية: بدل التلاعب بالرموز، تبحث عن مسألة عدّ لها إجابتان. وهذا النوع من البرهان يشرح لماذا تصحّ المتطابقة لا أنها تصحّ فقط.",
-   "reveal_at": "auto",
-   "duration": 30.0,
-   "kicker_en": "The idea"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_counting--seccomb-proofs-p03",
-   "kicker": "البناء",
-   "title": "بناء مسألة",
-   "title_en": "Building a problem",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "اختر مجموعة",
-    "وعدّ مجموعاتها الجزئية",
-    "بعدّين مختلفين"
-   ],
-   "narration": "الهدف الأول أن تكتب مسائل عدّ لها إجابة معطاة. فمثلًا: كم مجموعة جزئية من مجموعة فيها ن عنصرًا؟ الجواب معروف، والمسألة يمكن أن تُعدّ بطريقتين: بعدّ المجموعات الجزئية بحسب الحجم، أو بالاختيار لكل عنصر. فالعدّان يعطيان المتطابقة.",
-   "reveal_at": "auto",
-   "duration": 28.5,
-   "kicker_en": "Construction"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_counting--seccomb-proofs-p04",
-   "kicker": "الحلّان",
-   "title": "حلّان مختلفان",
-   "title_en": "Two different solutions",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "نفس المسألة",
-    "وطريقان مشروعان",
-    "والنتيجة تساوٍ"
-   ],
-   "narration": "الهدف الثاني أن تكتب حلّين مختلفين لمسألة عدّ. والمهمّ أن يكون الطريقان مشروعين فعلًا: كلاهما يعدّ النتائج نفسها بلا تكرار ولا إسقاط. فإذا كان أحدهما يعدّ شيئًا آخر فالبرهان باطل وإن بدا التساوي صحيحًا. فالدقّة في تحديد المعدود شرط.",
-   "reveal_at": "auto",
-   "duration": 30.0,
-   "kicker_en": "Two solutions"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_counting--seccomb-proofs-p05",
-   "kicker": "باسكال",
-   "title": "الخليّة وجيرانها",
-   "title_en": "A cell and its neighbours",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "ستّ خلايا حول خليّة",
-    "فكيف تُعدّ",
-    "وبأيّ طريقين"
-   ],
-   "narration": "مسألة الاستكشاف تنظر إلى خليّة داخليّة في مثلث باسكال والأعداد الستّة التي تحيط بها، وتطلب تقسيمها. فالعدّ بطريقتين يعطي متطابقة عن مجموع أعداد حول خليّة. وهذا مثال على متطابقات ثنائية تُبرهن تركيبيًّا بدل الاستقراء أو الجبر.",
-   "reveal_at": "auto",
-   "duration": 27.7,
-   "kicker_en": "Pascal"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_counting--seccomb-proofs-p06",
-   "kicker": "المتطابقات",
-   "title": "المتطابقات الثنائية",
-   "title_en": "Binomial identities",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "صيغ عن التوافيق",
-    "تُبرهن بعدّ بطريقتين",
-    "فتصير مفهومة لا محفوظة"
-   ],
-   "narration": "الهدف الثالث أن تثبت المتطابقات الثنائية بالبراهين التركيبية. وهذه المتطابقات صيغ عن التوافيق تبدو غريبة حين تُكتب بالرموز، وتصير بديهية حين توجد المسألة التي تعدّها بطريقتين. فقيمة البرهان التركيبي أنه يعطي معنى لا مجرّد تحقّق. وهذا ما يجعله أداة تدريس أيضًا.",
-   "reveal_at": "auto",
-   "duration": 31.5,
-   "kicker_en": "Identities"
-  },
-  {
-   "template": "takeaway",
-   "id": "discrete-math-ch_counting--seccomb-proofs-p07",
-   "eyebrow": "خلاصة القسم",
-   "eyebrow_en": "What stays with you",
-   "title": "طريقان لشيء واحد",
-   "title_en": "Two routes, one thing",
-   "item_px": 38,
-   "item_pad": 20,
-   "items": [
-    "ابنِ مسألة",
-    "وعدّها بطريقتين",
-    "فتنتج المتطابقة"
-   ],
-   "narration": "الخلاصة: البرهان التركيبي يعدّ الشيء نفسه بطريقتين مشروعين، فيتساوى العدّان وتنتج المتطابقة. ويُستعمل لإثبات المتطابقات الثنائية بمعنى لا بحساب. فالشرط أن يكون الطريقان يعدّان النتائج نفسها فعلًا.",
-   "reveal_at": "auto",
-   "duration": 20.8
-  },
-  {
-   "template": "closing",
-   "id": "discrete-math-ch_counting--seccomb-proofs-p08",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "العدّ المتقدّم باستخدام مبدأ الاحتواء والاستبعاد",
-   "title_en": "Advanced Counting Using PIE",
-   "title_px": 92,
-   "byline": "القسم التالي · العدّ المتقدّم باستخدام مبدأ الاحتواء والاستبعاد",
-   "url": "/book/discrete-math/ch_counting/secadvpie/",
-   "note": "الرياضيات المتقطعة: مقدمة مفتوحة — Oscar Levin (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "narration": "في القسم التالي العدّ المتقدّم باستخدام مبدأ الاحتواء والاستبعاد.",
-   "reveal_at": "auto",
-   "duration": 18
-  }
- ]
+  ]
 }

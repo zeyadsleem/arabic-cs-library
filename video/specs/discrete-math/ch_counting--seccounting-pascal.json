@@ -1,202 +1,202 @@
 {
- "id": "discrete-math/ch_counting--seccounting-pascal",
- "book": "discrete-math",
- "title": "Pascal’s Arithmetical Triangle (مثلث باسكال الحسابي)",
- "head_left": "Discrete Mathematics (الرياضيات المتقطعة)",
- "head_right": "Section 3.1 · Pascal’s Arithmetical Triangle (القسم 3.1 · مثلث باسكال الحسابي)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 2.29
- },
- "provenance": {
-  "page": "content/discrete-math/ch_counting--seccounting-pascal.md",
-  "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "title",
-   "id": "discrete-math-ch_counting--seccounting-pascal-p01",
-   "eyebrow": "Discrete Mathematics: An Open Introduction",
-   "eyebrow_en": "",
-   "title": "مثلث باسكال الحسابي",
-   "title_en": "Pascal’s Arithmetical Triangle",
-   "title_px": 104,
-   "byline": "الفصل الثالث · القسم 3.1 · أوسكار ليفن",
-   "lede": "جدول أعداد يعدّ المسارات الشبكية والسلاسل الثنائية والمجموعات الجزئية، ويُبنى بجمع العددين فوقه.",
-   "stats": [
+  "id": "discrete-math/ch_counting--seccounting-pascal",
+  "book": "discrete-math",
+  "title": "Pascal’s Arithmetical Triangle (مثلث باسكال الحسابي)",
+  "head_left": "Discrete Mathematics (الرياضيات المتقطعة)",
+  "head_right": "Section 3.1 · Pascal’s Arithmetical Triangle (القسم 3.1 · مثلث باسكال الحسابي)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 2.29
+  },
+  "provenance": {
+    "page": "content/discrete-math/ch_counting--seccounting-pascal.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
     {
-     "value": "3",
-     "label": "أهداف"
+      "template": "title",
+      "id": "discrete-math-ch_counting--seccounting-pascal-p01",
+      "eyebrow": "Discrete Mathematics: An Open Introduction",
+      "eyebrow_en": "",
+      "title": "مثلث باسكال الحسابي",
+      "title_en": "Pascal’s Arithmetical Triangle",
+      "title_px": 104,
+      "byline": "الفصل الثالث · القسم 3.1 · أوسكار ليفن",
+      "lede": "جدول أعداد يعدّ المسارات الشبكية والسلاسل الثنائية والمجموعات الجزئية، ويُبنى بجمع العددين فوقه.",
+      "stats": [
+        {
+          "value": "3",
+          "label": "أهداف"
+        },
+        {
+          "value": "3.1",
+          "label": "القسم"
+        },
+        {
+          "value": "8",
+          "label": "رقعة شطرنج"
+        }
+      ],
+      "reveal_at": "auto",
+      "duration": 26.9,
+      "narration": "القسم الأول من فصل العدّ: مثلث باسكال الحسابي. يبدأ بمسألة الرخ على رقعة الشطرنج، ثم يبيّن كيف يُبنى المثلث بجمع العددين فوقه، ولماذا يعدّ المسارات الشبكية والسلاسل الثنائية والمجموعات الجزئية. وسؤال البيتزا مثال على الأخيرة."
     },
     {
-     "value": "3.1",
-     "label": "القسم"
+      "template": "section",
+      "id": "discrete-math-ch_counting--seccounting-pascal-p02",
+      "kicker": "المسألة",
+      "title": "الرخ على الرقعة",
+      "title_en": "A rook on the board",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "يتحرّك أسفل ويمينًا فقط",
+        "فكم طريقًا إلى الزاوية",
+        "والرقعة ثمانية في ثمانية"
+      ],
+      "narration": "مسألة الاستكشاف: في الشطرنج لا يتحرّك الرخ إلا في خطوط مستقيمة، فكم طريقًا من الزاوية العلوية اليسرى إلى السفلى اليمنى إذا تحرّك إلى الأسفل وإلى اليمين فقط؟ والمربّع في الصف الثالث والعمود الثالث يحمل العدد ستة. فالمسألة عن عدّ مسارات، وستكشف بنية المثلث قبل أن يُعرَّف.",
+      "reveal_at": "auto",
+      "duration": 32.0,
+      "kicker_en": "The problem"
     },
     {
-     "value": "8",
-     "label": "رقعة شطرنج"
+      "template": "section",
+      "id": "discrete-math-ch_counting--seccounting-pascal-p03",
+      "kicker": "البناء",
+      "title": "كيف يُبنى",
+      "title_en": "How it is built",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "كل عدد مجموع العددين فوقه",
+        "والحواف كلها واحد",
+        "فيُبنى المثلث صفًّا صفًّا"
+      ],
+      "narration": "يُبنى مثلث باسكال بسيطًا: كل عدد فيه مجموع العددين اللذين فوقه مباشرة، وحواف المثلث كلها واحد. فيُبنى صفًّا صفًّا بلا صيغة. والهدف الثاني للقسم أن تشرح كيف يُولَّد وكيف يرتبط بمسائل العدّ. فالبناء نفسه هو أول برهان على خصائصه.",
+      "reveal_at": "auto",
+      "duration": 30.0,
+      "kicker_en": "Construction"
+    },
+    {
+      "template": "section",
+      "id": "discrete-math-ch_counting--seccounting-pascal-p04",
+      "kicker": "التطابق",
+      "title": "لماذا هذا العدد",
+      "title_en": "Why the same number",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "عدد المسارات إلى مربّع",
+        "يساوي مجموع مسارات الجارين",
+        "فالقاعدة تُعاد إنتاج العدّ"
+      ],
+      "narration": "العدد في مربّع من الرقعة يساوي عدد المسارات إليه، وهو مجموع مسارات المربّعين اللذين يمكن القدوم منهما. فقاعدة الجمع في المثلث هي نفسها قاعدة العدّ في الرقعة. وهذا سبب واحد من ثلاثة: المسارات الشبكية والسلاسل الثنائية والمجموعات الجزئية كلها تُبنى بالقاعدة نفسها.",
+      "reveal_at": "auto",
+      "duration": 32.0,
+      "kicker_en": "Matching"
+    },
+    {
+      "template": "section",
+      "id": "discrete-math-ch_counting--seccounting-pascal-p05",
+      "kicker": "الوجوه",
+      "title": "ثلاثة وجوه لجدول",
+      "title_en": "Three faces of one table",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "مسارات على شبكة",
+        "وسلاسل من خيارين",
+        "ومجموعات جزئية"
+      ],
+      "narration": "المثلث يعدّ ثلاثة أشياء تبدو مختلفة: مسارات على شبكة، وسلاسل من خيارين، ومجموعات جزئية من مجموعة. وكلها في الحقيقة الشيء نفسه بثلاث لغات. فالهدف الثالث للقسم أن تشرح لماذا يرتبط مثلث باسكال بهذا العدد الكبير من مسائل العدّ. والجواب: لأنها مسألة واحدة.",
+      "reveal_at": "auto",
+      "duration": 32.0,
+      "kicker_en": "Faces"
+    },
+    {
+      "template": "section",
+      "id": "discrete-math-ch_counting--seccounting-pascal-p06",
+      "kicker": "البيتزا",
+      "title": "سؤال البيتزا",
+      "title_en": "The pizza question",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "أربعة عشر إضافة",
+        "ونصفها فقط",
+        "فكم تشكيلة"
+      ],
+      "narration": "الصفحة تضيف سؤالًا يبدو بعيدًا: كم بيتزاوات يمكنك طلبها إذا استخدمت نصف الإضافات الأربعة عشرة المتاحة؟ وهذا عدّ مجموعات جزئية بحجم معيّن من مجموعة أكبر، وهو صفّ في المثلث. فالمسألة نفسها بلغة مطعم. وهذا ما يجعل المثلث نافعًا خارج الرياضيات.",
+      "reveal_at": "auto",
+      "duration": 30.8,
+      "kicker_en": "Pizza"
+    },
+    {
+      "template": "section",
+      "id": "discrete-math-ch_counting--seccounting-pascal-p07",
+      "kicker": "الاستعمال",
+      "title": "كيف تستعمله",
+      "title_en": "How to use it",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "اقرأ الصفّ والعمود",
+        "فالعدد هو الجواب",
+        "وأحيانًا تحتاج الصيغة لا الجدول"
+      ],
+      "narration": "تستعمل المثلث بالقراءة: الصفّ والعمود يعطيان العدد المطلوب مباشرة. وحين يكبر العدد تحتاج الصيغة المغلقة لأن الجدول يصير ضخمًا. فالمثلث أداة فهم أولًا وحساب ثانيًا. وهذا الترتيب مقصود: من فهم البناء لم يحتج إلى حفظ الجدول.",
+      "reveal_at": "auto",
+      "duration": 27.7,
+      "kicker_en": "Using it"
+    },
+    {
+      "template": "takeaway",
+      "id": "discrete-math-ch_counting--seccounting-pascal-p08",
+      "eyebrow": "خلاصة القسم",
+      "eyebrow_en": "What stays with you",
+      "title": "جدول واحد، ثلاثة أسئلة",
+      "title_en": "One table, three questions",
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "يُبنى بالجمع",
+        "ويعدّ المسارات والسلاسل والمجموعات",
+        "فالأسئلة الثلاثة سؤال واحد"
+      ],
+      "narration": "الخلاصة: مثلث باسكال يُبنى بجمع العددين فوقه، ويعدّ المسارات الشبكية والسلاسل الثنائية والمجموعات الجزئية. وهذه الأسئلة الثلاثة مسألة واحدة بلغات مختلفة. فافهم البناء، فيصير الجدول نتيجة لا حفظًا.",
+      "reveal_at": "auto",
+      "duration": 21.5
+    },
+    {
+      "template": "closing",
+      "id": "discrete-math-ch_counting--seccounting-pascal-p09",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "دمج النتائج",
+      "title_en": "Combining Outcomes",
+      "title_px": 92,
+      "byline": "القسم التالي · دمج النتائج",
+      "url": "/book/discrete-math/ch_counting/seccounting-combine-outcomes/",
+      "note": "الرياضيات المتقطعة: مقدمة مفتوحة — Oscar Levin · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
+      "narration": "في القسم التالي دمج النتائج.",
+      "reveal_at": "auto",
+      "duration": 18
     }
-   ],
-   "reveal_at": "auto",
-   "duration": 26.9,
-   "narration": "القسم الأول من فصل العدّ: مثلث باسكال الحسابي. يبدأ بمسألة الرخ على رقعة الشطرنج، ثم يبيّن كيف يُبنى المثلث بجمع العددين فوقه، ولماذا يعدّ المسارات الشبكية والسلاسل الثنائية والمجموعات الجزئية. وسؤال البيتزا مثال على الأخيرة."
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_counting--seccounting-pascal-p02",
-   "kicker": "المسألة",
-   "title": "الرخ على الرقعة",
-   "title_en": "A rook on the board",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "يتحرّك أسفل ويمينًا فقط",
-    "فكم طريقًا إلى الزاوية",
-    "والرقعة ثمانية في ثمانية"
-   ],
-   "narration": "مسألة الاستكشاف: في الشطرنج لا يتحرّك الرخ إلا في خطوط مستقيمة، فكم طريقًا من الزاوية العلوية اليسرى إلى السفلى اليمنى إذا تحرّك إلى الأسفل وإلى اليمين فقط؟ والمربّع في الصف الثالث والعمود الثالث يحمل العدد ستة. فالمسألة عن عدّ مسارات، وستكشف بنية المثلث قبل أن يُعرَّف.",
-   "reveal_at": "auto",
-   "duration": 32.0,
-   "kicker_en": "The problem"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_counting--seccounting-pascal-p03",
-   "kicker": "البناء",
-   "title": "كيف يُبنى",
-   "title_en": "How it is built",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "كل عدد مجموع العددين فوقه",
-    "والحواف كلها واحد",
-    "فيُبنى المثلث صفًّا صفًّا"
-   ],
-   "narration": "يُبنى مثلث باسكال بسيطًا: كل عدد فيه مجموع العددين اللذين فوقه مباشرة، وحواف المثلث كلها واحد. فيُبنى صفًّا صفًّا بلا صيغة. والهدف الثاني للقسم أن تشرح كيف يُولَّد وكيف يرتبط بمسائل العدّ. فالبناء نفسه هو أول برهان على خصائصه.",
-   "reveal_at": "auto",
-   "duration": 30.0,
-   "kicker_en": "Construction"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_counting--seccounting-pascal-p04",
-   "kicker": "التطابق",
-   "title": "لماذا هذا العدد",
-   "title_en": "Why the same number",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "عدد المسارات إلى مربّع",
-    "يساوي مجموع مسارات الجارين",
-    "فالقاعدة تُعاد إنتاج العدّ"
-   ],
-   "narration": "العدد في مربّع من الرقعة يساوي عدد المسارات إليه، وهو مجموع مسارات المربّعين اللذين يمكن القدوم منهما. فقاعدة الجمع في المثلث هي نفسها قاعدة العدّ في الرقعة. وهذا سبب واحد من ثلاثة: المسارات الشبكية والسلاسل الثنائية والمجموعات الجزئية كلها تُبنى بالقاعدة نفسها.",
-   "reveal_at": "auto",
-   "duration": 32.0,
-   "kicker_en": "Matching"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_counting--seccounting-pascal-p05",
-   "kicker": "الوجوه",
-   "title": "ثلاثة وجوه لجدول",
-   "title_en": "Three faces of one table",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "مسارات على شبكة",
-    "وسلاسل من خيارين",
-    "ومجموعات جزئية"
-   ],
-   "narration": "المثلث يعدّ ثلاثة أشياء تبدو مختلفة: مسارات على شبكة، وسلاسل من خيارين، ومجموعات جزئية من مجموعة. وكلها في الحقيقة الشيء نفسه بثلاث لغات. فالهدف الثالث للقسم أن تشرح لماذا يرتبط مثلث باسكال بهذا العدد الكبير من مسائل العدّ. والجواب: لأنها مسألة واحدة.",
-   "reveal_at": "auto",
-   "duration": 32.0,
-   "kicker_en": "Faces"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_counting--seccounting-pascal-p06",
-   "kicker": "البيتزا",
-   "title": "سؤال البيتزا",
-   "title_en": "The pizza question",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "أربعة عشر إضافة",
-    "ونصفها فقط",
-    "فكم تشكيلة"
-   ],
-   "narration": "الصفحة تضيف سؤالًا يبدو بعيدًا: كم بيتزاوات يمكنك طلبها إذا استخدمت نصف الإضافات الأربعة عشرة المتاحة؟ وهذا عدّ مجموعات جزئية بحجم معيّن من مجموعة أكبر، وهو صفّ في المثلث. فالمسألة نفسها بلغة مطعم. وهذا ما يجعل المثلث نافعًا خارج الرياضيات.",
-   "reveal_at": "auto",
-   "duration": 30.8,
-   "kicker_en": "Pizza"
-  },
-  {
-   "template": "section",
-   "id": "discrete-math-ch_counting--seccounting-pascal-p07",
-   "kicker": "الاستعمال",
-   "title": "كيف تستعمله",
-   "title_en": "How to use it",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "اقرأ الصفّ والعمود",
-    "فالعدد هو الجواب",
-    "وأحيانًا تحتاج الصيغة لا الجدول"
-   ],
-   "narration": "تستعمل المثلث بالقراءة: الصفّ والعمود يعطيان العدد المطلوب مباشرة. وحين يكبر العدد تحتاج الصيغة المغلقة لأن الجدول يصير ضخمًا. فالمثلث أداة فهم أولًا وحساب ثانيًا. وهذا الترتيب مقصود: من فهم البناء لم يحتج إلى حفظ الجدول.",
-   "reveal_at": "auto",
-   "duration": 27.7,
-   "kicker_en": "Using it"
-  },
-  {
-   "template": "takeaway",
-   "id": "discrete-math-ch_counting--seccounting-pascal-p08",
-   "eyebrow": "خلاصة القسم",
-   "eyebrow_en": "What stays with you",
-   "title": "جدول واحد، ثلاثة أسئلة",
-   "title_en": "One table, three questions",
-   "item_px": 38,
-   "item_pad": 20,
-   "items": [
-    "يُبنى بالجمع",
-    "ويعدّ المسارات والسلاسل والمجموعات",
-    "فالأسئلة الثلاثة سؤال واحد"
-   ],
-   "narration": "الخلاصة: مثلث باسكال يُبنى بجمع العددين فوقه، ويعدّ المسارات الشبكية والسلاسل الثنائية والمجموعات الجزئية. وهذه الأسئلة الثلاثة مسألة واحدة بلغات مختلفة. فافهم البناء، فيصير الجدول نتيجة لا حفظًا.",
-   "reveal_at": "auto",
-   "duration": 21.5
-  },
-  {
-   "template": "closing",
-   "id": "discrete-math-ch_counting--seccounting-pascal-p09",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "دمج النتائج",
-   "title_en": "Combining Outcomes",
-   "title_px": 92,
-   "byline": "القسم التالي · دمج النتائج",
-   "url": "/book/discrete-math/ch_counting/seccounting-combine-outcomes/",
-   "note": "الرياضيات المتقطعة: مقدمة مفتوحة — Oscar Levin (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "narration": "في القسم التالي دمج النتائج.",
-   "reveal_at": "auto",
-   "duration": 18
-  }
- ]
+  ]
 }

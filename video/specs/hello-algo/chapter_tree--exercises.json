@@ -1,106 +1,106 @@
 {
- "id": "hello-algo/chapter_tree--exercises",
- "book": "hello-algo",
- "title": "Exercises (تمارين)",
- "head_left": "Hello Algo (مرحباً بالخوارزميات)",
- "head_right": "Tree (الشجرة)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/hello-algo/chapter_tree--exercises.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "hello-algo-tree--exercises-p01",
-   "kicker": "مراجعة المفاهيم",
-   "kicker_en": "Concept review",
-   "title": "أشكال الشجرة",
-   "title_en": "Shapes of a tree",
-   "items": [
-    "أي المصفوفتين تمثّل شجرة ثنائية كاملة",
-    "وثلاثة أوامر اجتياز لشجرة واحدة",
-    "وشجرتا بحث من متتاليتين مختلفتين"
-   ],
-   "narration": "المراجعة تضع مصفوفتين تمثّلان شجرتين ثنائيتين بترتيب المستويات، وتسأل أيهما كاملة وأيهما ممتلئة وأيهما تامة، ثم تطلب رسم شجرة من مصفوفة وكتابة الاجتياز المسبق والداخلي واللاحق لها. وتنتهي بإدخال متتاليتين مختلفتين في شجرة بحث فارغة ومقارنة الشكلين اللذين تنتجان.",
-   "duration": 26.9,
-   "reveal_at": "auto"
+  "id": "hello-algo/chapter_tree--exercises",
+  "book": "hello-algo",
+  "title": "Exercises (تمارين)",
+  "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+  "head_right": "Tree (الشجرة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-tree--exercises-p02",
-   "kicker": "الإجابات",
-   "kicker_en": "The answers",
-   "title": "الاكتمال والارتفاع",
-   "title_en": "Completeness and height",
-   "items": [
-    "الكاملة تملأ المستوى الأدنى من اليسار",
-    "والمسبق والداخلي واللاحق من الجذر نفسه",
-    "والمتتالية المرتبة تبني شجرة ملتوية"
-   ],
-   "narration": "الشجرة الكاملة تملأ كل المستويات إلا الأخير، وتملؤه من اليسار إلى اليمين، فوجود فراغ على اليسار وعقدة على اليمين ينقض الاكتمال. وأوامر الاجتياز الثلاثة تختلف في موضع زيارة الجذر: قبله أو بين الابنين أو بعده. وإدخال متتالية مرتبة يبني شجرة ملتوية يشبه بحثها المشي في قائمة.",
-   "duration": 31.72,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "hello-algo-tree--exercises-p03",
-   "kicker": "التمارين البرمجية",
-   "kicker_en": "Programming exercises",
-   "title": "العمق والاجتياز والرتبة",
-   "title_en": "Depth, levels and rank",
-   "items": [
-    "أقصى عمق لشجرة ثنائية",
-    "واجتياز مستوى بمستوى بطابور",
-    "وأصغر عنصر من الرتبة k في شجرة بحث"
-   ],
-   "narration": "التمارين الثلاثة تنتقل من الشكل إلى العمليات: حساب أقصى عمق لشجرة ثنائية، واجتياز عقدها مستوى بمستوى، وإيجاد العنصر ذي الرتبة k في شجرة بحث ثنائية. والثلاثة تُحلّ بالبنية نفسها التي راجعتها الصفحة، لكن كلاً منها يفرض ترتيب زيارة مختلفًا عن الآخر.",
-   "duration": 28.28,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/hello-algo/chapter_tree--exercises.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-tree--exercises-p04",
-   "kicker": "الطريق",
-   "kicker_en": "The way in",
-   "title": "التعاود والطابور",
-   "title_en": "Recursion and the queue",
-   "items": [
-    "العمق هنا عدد العقد لا عدد الأضلاع",
-    "سجّل طول الطابور قبل كل مستوى",
-    "والداخلي يعطي الرتبة بالترتيب"
-   ],
-   "narration": "العمق في هذا التمرين يُقاس بعدد العقد على المسار، فشجرة فيها الجذر وحده عمقها واحد، وتعود الدالة صفرًا للعقدة الفارغة. وفي الاجتياز مستوى بمستوى يُسجَّل طول الطابور في بداية كل جولة، لأن ما فيه حينها ينتمي إلى المستوى نفسه. والاجتياز الداخلي لشجرة البحث يعطي القيم مرتبة، فيكفي عدّ حتى الرتبة k.",
-   "duration": 35.17,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "hello-algo-tree--exercises-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "الكومة",
-   "title_en": "Heap",
-   "title_px": 88,
-   "byline": "الفصل الثامن · الكومة",
-   "url": "/book/hello-algo/chapter_heap/index/",
-   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-NC-SA 4.0",
-   "narration": "في الفصل التالي الكومة: شجرة تُستعمل طابور أولوية.",
-   "reveal_at": "auto",
-   "duration": 5.52
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hello-algo-tree--exercises-p01",
+      "kicker": "مراجعة المفاهيم",
+      "kicker_en": "Concept review",
+      "title": "أشكال الشجرة",
+      "title_en": "Shapes of a tree",
+      "items": [
+        "أي المصفوفتين تمثّل شجرة ثنائية كاملة",
+        "وثلاثة أوامر اجتياز لشجرة واحدة",
+        "وشجرتا بحث من متتاليتين مختلفتين"
+      ],
+      "narration": "المراجعة تضع مصفوفتين تمثّلان شجرتين ثنائيتين بترتيب المستويات، وتسأل أيهما كاملة وأيهما ممتلئة وأيهما تامة، ثم تطلب رسم شجرة من مصفوفة وكتابة الاجتياز المسبق والداخلي واللاحق لها. وتنتهي بإدخال متتاليتين مختلفتين في شجرة بحث فارغة ومقارنة الشكلين اللذين تنتجان.",
+      "duration": 26.9,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-tree--exercises-p02",
+      "kicker": "الإجابات",
+      "kicker_en": "The answers",
+      "title": "الاكتمال والارتفاع",
+      "title_en": "Completeness and height",
+      "items": [
+        "الكاملة تملأ المستوى الأدنى من اليسار",
+        "والمسبق والداخلي واللاحق من الجذر نفسه",
+        "والمتتالية المرتبة تبني شجرة ملتوية"
+      ],
+      "narration": "الشجرة الكاملة تملأ كل المستويات إلا الأخير، وتملؤه من اليسار إلى اليمين، فوجود فراغ على اليسار وعقدة على اليمين ينقض الاكتمال. وأوامر الاجتياز الثلاثة تختلف في موضع زيارة الجذر: قبله أو بين الابنين أو بعده. وإدخال متتالية مرتبة يبني شجرة ملتوية يشبه بحثها المشي في قائمة.",
+      "duration": 31.72,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-tree--exercises-p03",
+      "kicker": "التمارين البرمجية",
+      "kicker_en": "Programming exercises",
+      "title": "العمق والاجتياز والرتبة",
+      "title_en": "Depth, levels and rank",
+      "items": [
+        "أقصى عمق لشجرة ثنائية",
+        "واجتياز مستوى بمستوى بطابور",
+        "وأصغر عنصر من الرتبة k في شجرة بحث"
+      ],
+      "narration": "التمارين الثلاثة تنتقل من الشكل إلى العمليات: حساب أقصى عمق لشجرة ثنائية، واجتياز عقدها مستوى بمستوى، وإيجاد العنصر ذي الرتبة k في شجرة بحث ثنائية. والثلاثة تُحلّ بالبنية نفسها التي راجعتها الصفحة، لكن كلاً منها يفرض ترتيب زيارة مختلفًا عن الآخر.",
+      "duration": 28.28,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-tree--exercises-p04",
+      "kicker": "الطريق",
+      "kicker_en": "The way in",
+      "title": "التعاود والطابور",
+      "title_en": "Recursion and the queue",
+      "items": [
+        "العمق هنا عدد العقد لا عدد الأضلاع",
+        "سجّل طول الطابور قبل كل مستوى",
+        "والداخلي يعطي الرتبة بالترتيب"
+      ],
+      "narration": "العمق في هذا التمرين يُقاس بعدد العقد على المسار، فشجرة فيها الجذر وحده عمقها واحد، وتعود الدالة صفرًا للعقدة الفارغة. وفي الاجتياز مستوى بمستوى يُسجَّل طول الطابور في بداية كل جولة، لأن ما فيه حينها ينتمي إلى المستوى نفسه. والاجتياز الداخلي لشجرة البحث يعطي القيم مرتبة، فيكفي عدّ حتى الرتبة k.",
+      "duration": 35.17,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "hello-algo-tree--exercises-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الكومة",
+      "title_en": "Heap",
+      "title_px": 88,
+      "byline": "الفصل الثامن · الكومة",
+      "url": "/book/hello-algo/chapter_heap/index/",
+      "note": "Hello Algo — krahets · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
+      "narration": "في الفصل التالي الكومة: شجرة تُستعمل طابور أولوية.",
+      "reveal_at": "auto",
+      "duration": 5.52
+    }
+  ]
 }
