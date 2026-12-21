@@ -21,6 +21,15 @@ films it came from and the date. It is never recomputed from whatever is on the
 box: a box that only has piper would calibrate to piper and pass everything,
 which is exactly how the first batch happened.
 
+The band answers one question and it is not "which voice is this". Achird's band is
+[100, 200] Hz by [30, 145] Hz of spread, which is wide enough to swallow a second Gemini
+voice with similar pitch movement: sicp--overview measures 111.9 Hz and 58.8 spread and
+sits inside it, and the film is Charon - measured at 116.9 Hz on its second scene against
+Charon reading the same words at 117.1, where Achird reads them at 142.9. The gate would
+call that film Achird and never complain, and it is right to: the question it answers is
+"is this the piper voice", because that is the defect that shipped. A pass here means "not
+piper", never "identified".
+
 A film with too little speech to measure is not a pass. It is `could not
 measure`, which is a third outcome and is reported as such, because a gate that
 answers a question it could not read is the defect this file exists to catch.

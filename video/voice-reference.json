@@ -1,6 +1,6 @@
 {
  "measured": "2026-12-21",
- "method": "median F0 by autocorrelation and its interquartile spread over 60s of a film's own audio, at 16 kHz mono. The spread is the discriminator: the two voices are separated by pitch movement (piper 16.4-23.4, everything published 35.8-139.2) and not by pitch alone, because the library's narrator ranges from 116.8 to 188.2 Hz across its films while piper sits at 107.4-116.8.",
+ "method": "median F0 by autocorrelation and its interquartile spread over 60s of a film's own audio, at 16 kHz mono. The spread is the discriminator: the two voices are separated by pitch movement (piper 16.4-23.4, everything published 35.8-139.2) and not by pitch alone, because the library's narrator ranges from 116.8 to 188.2 Hz across its films while piper sits at 107.4-116.8. The bands answer 'is this the piper voice', not 'which voice is this': the achird band is wide enough to contain a second Gemini voice (sicp--overview is Charon at 111.9 Hz / 58.8 spread and falls inside it), so a pass means not-piper and never identified.",
  "measured_from": "every one of the 700 published rows in src/lib/video-map.json plus the 126 films on the archive that have no row; 822 films measured, 818 of them long enough to judge",
  "voices": {
   "achird": {
