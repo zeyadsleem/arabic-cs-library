@@ -83,6 +83,20 @@ class HeadChapterNumber(unittest.TestCase):
         self.assertNotIn("Chapter 7", got)
         self.assertNotIn("الفصل 7", got)
 
+    def test_a_closing_cards_only_english_line_keeps_its_claim(self):
+        """A closing card whose destination is the next part has "Part 14" and nothing else.
+
+        Stripping the claim there leaves nothing to draw and the card prints a blank
+        line, so the closing-card surface asks for the claim back. This is the
+        mooc/part-13--4-more-pygame-techniques case, where the render gate failed with
+        "should draw its English line 'Part 14' but the rendered card carries ['']".
+        """
+        self.assertEqual(theme.without_chapter_number("Part 14", keep_if_empty=True), "Part 14")
+
+    def test_the_same_claim_still_empties_on_a_head(self):
+        # On the head the position lives in another field, so the default keeps deleting it.
+        self.assertEqual(theme.without_chapter_number("Part 14"), "")
+
     def test_a_claim_before_a_dot_title_still_drops_the_claim(self):
         # The must-not-change case: "From" is not a position fragment, and the title after
         # the dot is what the head keeps.

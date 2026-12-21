@@ -170,12 +170,18 @@ ARABIC_CLAIM_ONLY = re.compile(
 POSITION_ONLY = re.compile(r"^(?:of\s+\d+|\d+)\s*$", re.IGNORECASE)
 
 
-def without_chapter_number(text):
+def without_chapter_number(text, keep_if_empty=False):
     """The same head with its chapter claim removed, and nothing else changed.
 
     A head that is a position and nothing else - "Lecture 9 of 16" - keeps the position: the
     claim is the head, so there is no title underneath it to keep instead, and a stripped
     "of 16" is a fragment rather than a head.
+
+    `keep_if_empty` is for the surfaces where this string is the only English on the card. A
+    closing card whose destination is the next part carries "Part 14" and nothing else, so
+    stripping the claim leaves nothing to draw and the card prints a blank line; the caller
+    says which surface it is on, and asks for the claim back rather than for a line to
+    disappear.
     """
     t = (text or "").strip()
     if not t:
@@ -197,6 +203,8 @@ def without_chapter_number(text):
         if POSITION_ONLY.match(rest):
             return original
         t = rest
+    if keep_if_empty and not t:
+        return original
     return t
 
 
