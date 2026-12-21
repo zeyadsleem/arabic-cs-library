@@ -198,6 +198,29 @@ def exemption_note(exempt=None):
                ", ".join("%s %d" % (b, v["count"]) for b, v in sorted((exempt.get("books") or {}).items()))))
 
 
+PIPER_NOTE = ("a pass on this check means not the piper voice, never identified as Achird: "
+              "the achird band is wide enough to hold a second Gemini voice - sicp--overview "
+              "measures Charon at 111.9 Hz / 58.8 spread and sits inside it.")
+
+
+def piper_problems(sig, reference=None):
+    """The piper band, judged whatever the spec declares and whatever the page is.
+
+    The exemption list is a record of films that predate the narrator gate, and a
+    film that measures as piper is not one of them when it is built again: the list
+    exists so an old film is not refused for a voice nobody chose then, not so that
+    a re-cut of it may keep that voice. So this runs before the declared-voice
+    judgement and before the exemption, and a rebuild of a piper page fails here.
+    """
+    reference = reference or load_reference()
+    band = reference["voices"].get("piper-kareem")
+    if not band or not _inside(sig, band):
+        return []
+    return ["this film is narrated in %s (F0 %.1f Hz, spread %.1f), which is inside the "
+            "piper voice's band - not the voice this library declares. "
+            % (band.get("name") or "the piper voice", sig["f0"], sig["spread"]) + PIPER_NOTE]
+
+
 def gate(path, spec):
     """The build gate: the film's narrator against the voice the spec declares.
 
@@ -211,6 +234,9 @@ def gate(path, spec):
     sig, err = signature(path)
     if sig is None:
         return ["voice: could not measure the narrator, so this is not a pass: %s" % err]
+    piper = piper_problems(sig)
+    if piper:
+        return ["voice: " + p for p in piper]
     problems = judge(sig, declared)
     if not problems:
         return []

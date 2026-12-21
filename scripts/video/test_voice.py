@@ -122,8 +122,16 @@ class TheClosedExemptionList(unittest.TestCase):
     def spec(self, page):
         return {"voice": {"name": "Achird"}, "provenance": {"page": page}}
 
-    def test_a_listed_page_is_exempt(self):
-        self.assertEqual(voice.gate(self.narrow, self.spec("/book/kinney/react-performance/index/")), [])
+    def test_a_listed_page_is_exempt_for_the_voice_question_only(self):
+        """The list excuses the declared-voice judgement, and not the piper band.
+
+        A listed page is a film that predates the gate; building it again is a
+        choice made now, and a piper film is not re-published as piper. Measured on
+        the served kinney/react-performance/index film, which is on the list.
+        """
+        problems = voice.gate(self.narrow, self.spec("/book/kinney/react-performance/index/"))
+        self.assertTrue(problems, "an exempt page re-built in the piper voice passed")
+        self.assertIn("piper voice's band", problems[0])
 
     def test_a_new_film_in_an_exempt_book_still_fails(self):
         problems = voice.gate(self.narrow, self.spec("/book/kinney/react-performance/brand-new-topic/"))
