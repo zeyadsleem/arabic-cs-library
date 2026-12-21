@@ -1,5 +1,5 @@
 {
- "measured": "2026-12-20",
+ "measured": "2026-12-21",
  "specs": {
   "/book/500-lines/blockcode/index/": [
    {
@@ -4563,6 +4563,18 @@
     "text": "وبهذا ينتهي فصل تشريح الفهرس. وفي الفصل "
    }
   ],
+  "/book/use-the-index-luke/sql-anatomy-the-leaf-nodes/index/": [
+   {
+    "scene": "use-the-index-luke-sql-anatomy-the-leaf-nodes-p05",
+    "rule": "narration_waw",
+    "text": "ويتألف كل مدخل فهرس من الأعمدة المفهرسة،"
+   },
+   {
+    "scene": "use-the-index-luke-sql-anatomy-the-leaf-nodes-p07",
+    "rule": "narration_waw",
+    "text": "وفي الصفحة التالية ندخل شجرة البحث التي "
+   }
+  ],
   "/book/use-the-index-luke/sql-join-hash-join-partial-objects/index/": [
    {
     "scene": "use-the-index-luke-sql-join-hash-p03",
@@ -5049,6 +5061,18 @@
     "text": "وفي الصفحة التالية نبدأ بالحالة الأولى: "
    }
   ],
+  "/book/use-the-index-luke/sql-where-clause-the-equals-operator-concatenated-keys/index/": [
+   {
+    "scene": "use-the-index-luke-sql-where-clause-the-equals-operator-concatenated-keys-p06",
+    "rule": "narration_waw",
+    "text": "والحيلة أن نعكس ترتيب العمودين، فيصبح مع"
+   },
+   {
+    "scene": "use-the-index-luke-sql-where-clause-the-equals-operator-concatenated-keys-p07",
+    "rule": "narration_waw",
+    "text": "وتؤكد خطة التنفيذ ذلك، فالشركة الفرعية و"
+   }
+  ],
   "/book/use-the-index-luke/sql-where-clause-the-equals-operator-primary-keys/index/": [
    {
     "scene": "use-the-index-luke-sql-where-clause-the-equals-operator-primary-keys-p04",
@@ -5064,6 +5088,13 @@
     "scene": "use-the-index-luke-sql-where-clause-the-equals-operator-primary-keys-p07",
     "rule": "narration_waw",
     "text": "وفي الصفحة التالية ننتقل إلى المفاتيح ال"
+   }
+  ],
+  "/book/use-the-index-luke/sql-where-clause-the-equals-operator-slow-indexes-part-ii/index/": [
+   {
+    "scene": "use-the-index-luke-sql-where-clause-the-equals-operator-slow-indexes-part-ii-p09",
+    "rule": "narration_waw",
+    "text": "وبإحصاءات صحيحة يرتفع تقدير الصفوف إلى أ"
    }
   ],
   "/book/use-the-index-luke/sql-where-clause-the-equals-operator/index/": [
@@ -5191,11 +5222,11 @@
   "sicp": 2,
   "sql-mystery": 4,
   "tanstack-router": 4,
-  "use-the-index-luke": 110,
+  "use-the-index-luke": 115,
   "xv6": 6
  },
  "counts_by_rule": {
-  "narration_waw": 837,
+  "narration_waw": 842,
   "digit_colon": 16,
   "item_waw_latin": 50
  }
