@@ -3,7 +3,7 @@
   "book": "mit-6100l",
   "title": "Lecture 13 slides (شرائح المحاضرة 13: الاستثناءات والتأكيدات)",
   "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
-  "head_right": "Assertions",
+  "head_right": "Assertions (الاستثناءات (Exceptions) والتأكيدات)",
   "voice": {
     "name": "Achird",
     "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
