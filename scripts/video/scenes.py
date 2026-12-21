@@ -409,6 +409,27 @@ NOTE_GLUE = (
 NOTE_URI = re.compile(r"(?:https?://)?[A-Za-z0-9][A-Za-z0-9.-]*\.[A-Za-z]{2,}(?:/[^\s\u00b7]*)?")
 
 
+def _licence_ids(text: str) -> set:
+    """The licence identifiers a string names, normalised for comparison."""
+    return {" ".join(m.group(0).replace("-", " ").split()).casefold()
+            for m in LICENCE_ID_RE.finditer(text or "")}
+
+
+def _drop_repeated_terms(credit: str, ids: set) -> str:
+    """The credit with a trailing bracketed terms group that repeats `ids` removed.
+
+    Only a bracketed group naming the same licence goes: a bracket that says
+    something else - a reservation, a year, a different licence - stays, and a
+    credit with no bracket is returned unchanged.
+    """
+    match = re.search(r"\s*\(([^()]*)\)\s*$", credit or "")
+    if not match:
+        return credit
+    if not (_licence_ids(match.group(1)) & ids):
+        return credit
+    return credit[:match.start()].rstrip()
+
+
 def note_blocks(text: str):
     """(credit, licence) for a closing note: two blocks, and the URI is an atom.
 
@@ -451,6 +472,15 @@ def note_blocks(text: str):
     credit_parts = [p for p in parts if not _is_licence(p)]
     credit = "\u00a0\u00a0\u00a0".join(credit_parts).strip(" \u00b7")
     licence = "\u00a0\u00a0\u00a0".join(licence_parts).strip(" \u00b7")
+    # The licence is named once on the card. The credit carries the source's own
+    # bracketed terms group, and a book whose note also states the translation's
+    # licence printed that id a second time one line below - devops-roadmap's card
+    # read "... DevOps Hive (CC BY-SA 4.0)" and then "هذه الترجمة مرخّصة بـ CC BY-SA
+    # 4.0". The sentence is the operative statement about the translation, so it
+    # keeps the id and the credit keeps its words without the repeated group.
+    shared = _licence_ids(licence)
+    if shared:
+        credit = _drop_repeated_terms(credit, shared)
     return credit, licence, uri
 
 
@@ -459,6 +489,7 @@ def note_blocks(text: str):
 # 4.0)" at the end - and on Crafting Interpreters ch26 the second one broke: line one ended
 # "(CC BY-NC-ND" and line two was "4.0)". The URI was the one we saw break first, not the
 # only thing of its class.
+LICENCE_ID_RE = re.compile(r"CC\s+BY(?:[\s-](?:NC|SA|ND))*\s+\d\.\d")
 LICENCE_RE = re.compile(r"(?:CC\s+BY(?:[\s-](?:NC|SA|ND))*\s+\d\.\d"
                         r"|creativecommons\.org/\S+|https?://\S+)")
 
