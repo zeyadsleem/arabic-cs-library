@@ -3,7 +3,7 @@
  "book": "xv6",
  "title": "Page tables (جداول الصفحات)",
  "head_left": "xv6: A Simple, Unix-like Teaching Operating System (نظام يونكس تعليمي)",
- "head_right": "Chapter 3 (الفصل الثالث)",
+ "head_right": "Page tables (جداول الصفحات)",
  "voice": {
   "name": "Achird",
   "register": "فصحى تعليمية هادئة"

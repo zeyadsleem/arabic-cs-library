@@ -3,7 +3,7 @@
  "book": "xv6",
  "title": "File system (نظام الملفات)",
  "head_left": "xv6: A Simple, Unix-like Teaching Operating System (نظام يونكس تعليمي)",
- "head_right": "Chapter 10 (الفصل العاشر)",
+ "head_right": "File system (نظام الملفات)",
  "voice": {
   "name": "Achird",
   "register": "فصحى تعليمية هادئة"

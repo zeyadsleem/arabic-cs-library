@@ -3,7 +3,7 @@
  "book": "xv6",
  "title": "Traps and system calls (المصائد ونداءات النظام)",
  "head_left": "xv6: A Simple, Unix-like Teaching Operating System (نظام يونكس تعليمي)",
- "head_right": "Chapter 4 (الفصل الرابع)",
+ "head_right": "Traps and system calls (المصائد ونداءات النظام)",
  "voice": {
   "name": "Achird",
   "register": "فصحى تعليمية هادئة"

@@ -3,7 +3,7 @@
   "book": "mit-6100l",
   "title": "Lecture 2 slides (شرائح المحاضرة 2: النصوص والإدخال والإخراج والتفرّع)",
   "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
-  "head_right": "Lecture 2 · slides (المحاضرة 2 · الشرائح)",
+  "head_right": "Lecture 2 · Strings, input/output, and branching",
   "voice": {
     "name": "Achird",
     "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"

@@ -3,7 +3,7 @@
  "book": "xv6",
  "title": "Interrupts and device drivers (المقاطعات ومُشغّلات الأجهزة)",
  "head_left": "xv6: A Simple, Unix-like Teaching Operating System (نظام يونكس تعليمي)",
- "head_right": "Chapter 6 (الفصل السادس)",
+ "head_right": "Interrupts and device drivers (المقاطعات ومُشغّلات الأجهزة)",
  "voice": {
   "name": "Achird",
   "register": "فصحى تعليمية هادئة"
