@@ -161,14 +161,32 @@ def frames(video, work, seconds=9.0, fps=4):
     return out
 
 
+def reveal_frame(sampled, A, B):
+    """The first sampled frame the gate itself would call post-reveal, or None.
+
+    The reveal is found with the same relative rule verdict() applies to a poster,
+    not with a pixel threshold. An absolute threshold cannot work here: a frame of
+    a real film sits about 230 pixels from a rendered card on this film's own
+    numbers, so a bar of REVEAL_MIN (25) is never met by any frame of any film, and
+    a retake that waits for it silently falls through to its fallback every time.
+    """
+    ab = diff_count(A, B)
+    for t, png in sampled:
+        if verdict(ab, diff_count(png, A), diff_count(png, B)).upper() == "POST-REVEAL":
+            return t, png
+    return None
+
+
 def retake(entry, spec, poster, work, log):
     """Download the asset, find the reveal, and replace the poster if it matches.
 
-    Two ways to know where the reveal is. Preferred: the frame that matches the
-    spec's rendered revealed card. Fallback, for a video whose card no longer
-    matches its spec (edited after the build): the video's own two states, taken
-    as its first frame and the frame furthest from it inside the poster scene, so
-    the poster still shows the card the video actually holds.
+    Two ways to know where the reveal is. Preferred: the frame the gate would call
+    post-reveal against the spec's rendered cards. Fallback, for a video whose card
+    no longer matches its spec (edited after the build): the video's own two states,
+    taken as its first frame and the frame furthest from it inside the poster scene,
+    so the poster still shows the card the video actually holds. Either way the
+    reveal is a frame, and the poster is the frame before it - not the frame before
+    whichever frame happened to differ most from the opening.
     """
     url = entry["src"]
     video = os.path.join(work, "asset.mp4")
@@ -182,12 +200,8 @@ def retake(entry, spec, poster, work, log):
     scene = (spec.get("scenes") or [{}])[(spec.get("poster") or {}).get("scene", 0)]
     window = max(4.0, min(float(scene.get("duration") or 9.0) - 0.5, 30.0))
     sampled = frames(video, os.path.join(work, "frames"), seconds=window)
-    hit, source = None, "rendered card"
-    for t, png in sampled:
-        da, db = diff_count(png, A), diff_count(png, B)
-        if db is not None and da is not None and db <= REVEAL_MIN and da >= PRE_MIN:
-            hit = (t, png)
-            break
+    source = "rendered card"
+    hit = reveal_frame(sampled, A, B)
     if hit is None:
         # The video's own states: the opening frame, and the frame furthest from it.
         first = sampled[0]
@@ -196,7 +210,9 @@ def retake(entry, spec, poster, work, log):
         if spread < PRE_MIN:
             return "no reveal in the poster scene", {"spread": spread}
         A, B, source = first[1], far[1], "the video's own states"
-        hit = far
+        hit = reveal_frame(sampled, A, B)
+        if hit is None:
+            return "no reveal in the poster scene", {"source": source}
     t, png = hit
     # The poster is the frame BEFORE the reveal, so walk back from it rather than
     # forward: the last sampled frame at or before reveal - POSTER_SETTLE, and
@@ -206,11 +222,13 @@ def retake(entry, spec, poster, work, log):
     tmp = os.path.join(work, "poster.jpg")
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", pick[1], "-q:v", "2", tmp], check=True)
     pa, pb = diff_count(tmp, A), diff_count(tmp, B)
-    # The bar is "much closer to the pre-reveal card than to the revealed one",
-    # not an absolute number: a frame taken from the video carries its encoding
-    # noise and the progress bar, which the rendered card does not.
-    ok = (pa is not None and pb is not None and pb >= PRE_MIN
-          and pa <= max(REVEAL_MIN, pb * 0.25))
+    # The bar is the gate's own: the frame has to be one verdict() calls PRE-REVEAL,
+    # which is a relative comparison, not an absolute number. A frame taken from the
+    # video carries its encoding noise and the progress bar, which the rendered card
+    # does not, so an absolute bar rejects every real frame - and did, silently,
+    # until this was written as the gate's rule instead of a second opinion of it.
+    ok = (pa is not None and pb is not None
+          and verdict(diff_count(A, B), pa, pb).upper() == "PRE-REVEAL")
     if not ok:
         return f"verify failed (A {pa}, B {pb})", {"source": source}
     shutil.copyfile(tmp, poster)
@@ -218,7 +236,8 @@ def retake(entry, spec, poster, work, log):
     # rewrite tool that reports success without looking at its own output is how
     # the late posters happened in the first place.
     back_a, back_b = diff_count(poster, A), diff_count(poster, B)
-    if back_a is None or back_b is None or back_b < PRE_MIN:
+    if (back_a is None or back_b is None
+            or verdict(diff_count(A, B), back_a, back_b).upper() != "PRE-REVEAL"):
         return (f"wrote a frame that does not read as pre-reveal "
                 f"(A {back_a}, B {back_b})"), {"source": source}
     return (f"re-taken from {source}: frame at {pick[0]:.2f}s, wanted at or before "
