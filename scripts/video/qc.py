@@ -3217,6 +3217,9 @@ def head_claim(text):
     return ("lecture " + m.group(1)) if m else ""
 
 
+_FORWARD_POINTER = re.compile(r"^\s*(?:إلى|الى|التالي|التالية|to|next)\b", re.IGNORECASE)
+
+
 def _lecture_value(text):
     m = _HEAD_LECTURE.search(text or "")
     if not m:
@@ -3304,11 +3307,18 @@ def head_claim_findings(spec, page_title):
     for key in ("head_left", "head_right"):
         if (spec.get(key) or "").strip():
             judge("the running head (" + key + ")", spec.get(key))
+    # Only the cards that describe WHERE YOU ARE. A closing card describes where you
+    # are going, and its byline, title and eyebrow name the destination - comparing
+    # them with this film's own page is the destination-for-a-head mistake, which is
+    # the one this gate's own docstring records. sicp 2-5's takeaway card reads
+    # "إلى الفصل الثالث" (to chapter three) over a closing card named after chapter 3;
+    # the film is right and a reader is being handed forward, not told where they are.
     for scene in spec.get("scenes") or []:
-        for field in ("eyebrow", "byline", "title"):
-            if scene.get("template") == "closing" or field == "eyebrow":
-                if (scene.get(field) or "").strip():
-                    judge("%s: the %s" % (scene.get("id", "?"), field), scene.get(field))
+        if scene.get("template") == "closing":
+            continue
+        eyebrow = (scene.get("eyebrow") or "").strip()
+        if eyebrow and not _FORWARD_POINTER.match(eyebrow):
+            judge("%s: the eyebrow" % scene.get("id", "?"), eyebrow)
     return out
 
 

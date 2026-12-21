@@ -10,7 +10,7 @@
 # The page number is read from a leading "N." first: dive-into-systems prints "16.
 # Appendix 1: Chapter 1 for Java Programmers", where 16 is the page and "Chapter 1"
 # is its name, so reading the phrase first made a correct card look contradicted.
-# count-chapter-contradicted: 1
+# count-chapter-contradicted: 0
 # count-lecture-contradicted: 0
 # count-chapter-uncorroborated: 455
 # count-lecture-uncorroborated: 415
@@ -870,7 +870,6 @@ select-star-sql	hiatuses--index	hiatuses--index.json	3	chapter-uncorroborated	ss
 select-star-sql	innocence--index	innocence--index.json	3	chapter-uncorroborated	sss-in-p01: the eyebrow prints 'الفصل الثالث' but the film's own page title prints no chapter number
 select-star-sql	longtail--index	longtail--index.json	2	chapter-uncorroborated	sss-lt-p01: the eyebrow prints 'الفصل الخامس' but the film's own page title prints no chapter number
 select-star-sql	questions--index	questions--index.json	3	chapter-uncorroborated	sss-q-p01: the eyebrow prints 'الفصل السادس والأخير' but the film's own page title prints no chapter number
-sicp	c2-building-abstractions-with-data--2-5	2-5-generic-operations.json	1	chapter-contradicted	sicp-2-5-p10: the eyebrow prints 'الفصل الثالث' but the film's own page title prints chapter 2
 use-the-index-luke	sql-anatomy--index	sql-anatomy--index.json	2	chapter-uncorroborated	the running head (head_right) prints 'Chapter 1' but the film's own page title prints no chapter number
 use-the-index-luke	sql-join--index	sql-join.json	1	chapter-uncorroborated	use-the-index-luke-sql-join-p01: the eyebrow prints 'الفصل الرابع' but the film's own page title prints no chapter number
 xv6	first--index	first--index.json		chapter-uncorroborated	the running head (head_right) prints 'Chapter 2' but the film's own page title prints no chapter number

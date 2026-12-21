@@ -113,11 +113,12 @@ class HeadClaimAgainstItsOwnPage(unittest.TestCase):
         self.assertEqual(len(notes), 1)
         self.assertIn("lecture", notes[0])
 
-    def test_an_arabic_ordinal_in_a_closing_byline_is_flagged(self):
+    def test_a_closing_byline_is_not_judged_against_this_page(self):
+        # A closing card names the page it hands forward to, so its byline is the
+        # destination's claim and belongs to the closing checks, not to this gate.
         notes = qc.head_claim_notes({"book": "hono", "scenes": [
             {"id": "c1", "template": "closing", "byline": "\u0627\u0644\u0641\u0635\u0644 \u0627\u0644\u0633\u0627\u062f\u0633 \u00b7 \u0627\u0644\u0623\u062f\u0644\u0629"}]}, "Notes")
-        self.assertEqual(len(notes), 1)
-        self.assertIn("byline", notes[0])
+        self.assertEqual(notes, [])
 
     def test_a_version_number_is_not_a_chapter_number(self):
         notes = qc.head_claim_notes({"book": "hono", "scenes": [
@@ -127,6 +128,26 @@ class HeadClaimAgainstItsOwnPage(unittest.TestCase):
     def test_a_plain_head_with_no_number_is_quiet(self):
         self.assertEqual(qc.head_claim_notes({"book": "hono", "head_right": "Routing"},
                                              "Routing"), [])
+
+
+    def test_a_takeaway_card_pointing_forward_is_not_a_claim_about_this_page(self):
+        # sicp 2-5 hands forward to chapter 3 with "إلى الفصل الثالث" and its closing
+        # card is named after chapter 3. Both are right; neither is this page's number.
+        spec = {"book": "sicp", "scenes": [
+            {"id": "p10", "template": "takeaway", "eyebrow": "إلى الفصل الثالث"},
+            {"id": "p11", "template": "closing", "eyebrow": "التالي",
+             "title": "الوحدانية والكائنات والحالة"}]}
+        self.assertEqual(qc.head_claim_findings(spec, "2.5 Generic Operations"), [])
+
+    def test_a_head_that_contradicts_its_own_page_is_reported_as_contradicted(self):
+        found = qc.head_claim_findings({"book": "x", "head_right": "Chapter 9"},
+                                       "Chapter 2 \u00b7 Something")
+        self.assertEqual(len(found), 1)
+        self.assertEqual(found[0][0], "chapter")
+        self.assertEqual(found[0][1], "contradicted")
+
+    def test_a_page_number_is_its_leading_ordinal_not_a_phrase_in_its_name(self):
+        self.assertEqual(qc.page_chapter_number("16. Appendix 1: Chapter 1 for Java Programmers"), 16)
 
 
 class CardOrdinalAgainstItsPage(unittest.TestCase):
@@ -195,7 +216,5 @@ class CardOrdinalAgainstItsPage(unittest.TestCase):
         spec = {"book": "x", "head_right": "Chapter one", "scenes": []}
         a, b, u = qc.card_ordinal_classes(spec, self.structure, None, None, None, False)
         self.assertEqual((a, b, u), ([], [], []))
-
-
 if __name__ == "__main__":
     unittest.main()
