@@ -275,3 +275,101 @@ class GateBidiTests(unittest.TestCase):
         spec = self.spec()
         spec["head_right"] = "Chapter 15 \u00b7 section 15.6 (\u0627\u0644\u0641\u0635\u0644 \u0627\u0644\u062e\u0627\u0645\u0633 \u0639\u0634\u0631 \u00b7 \u0627\u0644\u0642\u0633\u0645 \u0661\u0665\u066b\u0666)"
         self.assertEqual(qc.gate_bidi(spec), [])
+
+
+class CodeCardDwellBaseline(unittest.TestCase):
+    """A legacy code card under the floor passes by its own row and no other.
+
+    The floor is a rule for films built after it, so films made before it need an
+    exception or the gate fails a whole class of cards that were correct when
+    they were made. The exception is one row per card, carrying the dwell that
+    was measured and the date the floor landed, and the table may only shrink.
+    """
+
+    PAGE = "content/crafting-interpreters/scanning.md"
+
+    def setUp(self):
+        import os, tempfile
+        from scripts.video import qc
+        self.qc = qc
+        self.dir = tempfile.mkdtemp()
+        self.path = os.path.join(self.dir, "code-dwell-baseline.tsv")
+        self.old = qc.CODE_DWELL_BASELINE
+        qc.CODE_DWELL_BASELINE = self.path
+        self.write("book\tpage\tfilm\tcard\tdwell\tfloor_landed\n")
+
+    def tearDown(self):
+        self.qc.CODE_DWELL_BASELINE = self.old
+
+    def write(self, body):
+        with open(self.path, "w", encoding="utf-8") as f:
+            f.write(body)
+
+    def row(self, card, dwell="12.80", page=None, film="crafting-interpreters/scanning",
+            floor="2026-12-21"):
+        return f"crafting-interpreters\t{page or self.PAGE}\t{film}\t{card}\t{dwell}\t{floor}\n"
+
+    def spec(self, card="ci-s-p04", page=None):
+        return {"provenance": {"page": page or self.PAGE},
+                "scenes": [{"id": card, "code": "x = 1"}]}
+
+    def gate(self, spec, dur):
+        return self.qc.gate_code_dwell(spec, [dur])
+
+    def test_a_listed_card_under_the_floor_passes(self):
+        self.write("book\tpage\tfilm\tcard\tdwell\tfloor_landed\n" + self.row("ci-s-p04"))
+        self.assertEqual(self.gate(self.spec(), 12.80), [])
+
+    def test_an_unlisted_card_under_the_floor_still_fails(self):
+        self.write("book\tpage\tfilm\tcard\tdwell\tfloor_landed\n" + self.row("ci-s-p04"))
+        found = self.gate(self.spec(card="ci-s-p05"), 13.96)
+        self.assertEqual(len(found), 1)
+        self.assertIn("ci-s-p05", found[0])
+
+    def test_a_row_does_not_excuse_the_same_card_id_in_another_film(self):
+        # The id alone is not the identity: scene ids repeat across the library.
+        self.write("book\tpage\tfilm\tcard\tdwell\tfloor_landed\n" + self.row("p01"))
+        other = "content/crafting-interpreters/other-page.md"
+        found = self.gate(self.spec(card="p01", page=other), 12.70)
+        self.assertEqual(len(found), 1)
+        self.assertIn("12.70s", found[0])
+
+    def test_a_row_whose_card_reaches_the_floor_is_reported_stale(self):
+        self.write("book\tpage\tfilm\tcard\tdwell\tfloor_landed\n" + self.row("ci-s-p04"))
+        found = self.gate(self.spec(), 15.20)
+        self.assertEqual(len(found), 1)
+        self.assertIn("still listed", found[0])
+        self.assertIn("remove the row in the same commit", found[0])
+
+    def test_a_row_with_no_dwell_is_a_bad_row(self):
+        self.write("book\tpage\tfilm\tcard\tdwell\tfloor_landed\n"
+                   + self.row("ci-s-p04", dwell=""))
+        found = self.gate(self.spec(card="ci-s-p09"), 16.0)
+        self.assertEqual(len(found), 1)
+        self.assertIn("no dwell or no floor date", found[0])
+
+    def test_a_row_with_no_floor_date_is_a_bad_row(self):
+        self.write("book\tpage\tfilm\tcard\tdwell\tfloor_landed\n"
+                   + self.row("ci-s-p04", floor=""))
+        found = self.gate(self.spec(card="ci-s-p09"), 16.0)
+        self.assertEqual(len(found), 1)
+        self.assertIn("no dwell or no floor date", found[0])
+
+    def test_a_short_row_is_a_bad_row(self):
+        self.write("book\tpage\tfilm\tcard\tdwell\tfloor_landed\ncrafting-interpreters\tx\n")
+        found = self.gate(self.spec(card="ci-s-p09"), 16.0)
+        self.assertEqual(len(found), 1)
+        self.assertIn("a row needs book, page, film, card, dwell and the floor date", found[0])
+
+    def test_a_dwell_that_is_not_a_number_is_a_bad_row(self):
+        self.write("book\tpage\tfilm\tcard\tdwell\tfloor_landed\n"
+                   + self.row("ci-s-p04", dwell="about fifteen"))
+        found = self.gate(self.spec(card="ci-s-p09"), 16.0)
+        self.assertEqual(len(found), 1)
+        self.assertIn("where a measured dwell belongs", found[0])
+
+    def test_an_absent_table_is_zero_rows_not_an_error(self):
+        import os
+        os.unlink(self.path)
+        self.assertEqual(self.gate(self.spec(), 12.80) != [], True)
+        self.assertEqual(len(self.gate(self.spec(), 16.0)), 0)
