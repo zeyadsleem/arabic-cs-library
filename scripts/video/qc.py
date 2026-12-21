@@ -2586,12 +2586,38 @@ def gate_render(probes):
                             f"record); delete its PNG to re-render it")
         for leak in probe_result.get("leaks", []):
             problems.append(f"{name}: HTML entity printed as text -> {leak!r}")
+        # The running head's invariant is that its two halves never intersect. "One line" was a
+        # proxy for that, and the proxy became wrong when wrap mode started putting the book name
+        # on its own second line beside a whole chapter head: the layout was changed to produce
+        # exactly what the check refused. The two guards below keep the relaxation from opening a
+        # hole - a wrapped book name is fine, an unbounded one is not, and a line may not break
+        # inside a parenthetical pair.
+        halves = {r.get("half"): r for r in (probe_result.get("headRects") or [])}
+        l, r = halves.get("head_left"), halves.get("head_right")
+        if l and r:
+            if (l["right"] > r["left"] and l["left"] < r["right"]
+                    and l["bottom"] > r["top"] and l["top"] < r["bottom"]):
+                problems.append(
+                    f"{name}: the two head halves are painted over each other -> head_left spans "
+                    f"x {l['left']}-{l['right']} and head_right spans x {r['left']}-{r['right']}; "
+                    f"one field was given less room than its own words need, so its words land on "
+                    f"the other field.")
+            row = probe_result.get("headRow")
+            if row and r["width"] > row + 0.5:
+                problems.append(
+                    f"{name}: the chapter head alone is {r['width']}px wide in a {row}px row; a "
+                    f"head wider than the row it sits in is too long at its source, so the fix is "
+                    f"the head, not the layout.")
         for head in probe_result.get("headLines") or []:
-            problems.append(
-                f"{name}: the running head wraps to {head.get('lines')} lines -> "
-                f"{head.get('text')!r}; the second line grows past the rule and "
-                f"over the card, and nothing clips, so no other check sees it. "
-                f"Shorten it until it holds one line.")
+            if head.get("lines", 1) > 3:
+                problems.append(
+                    f"{name}: the {head.get('half', 'head')} takes {head.get('lines')} lines -> "
+                    f"{head.get('text')!r}; three is the cap, and past it the head is a paragraph "
+                    f"above the card rather than a running head.")
+            for bad in head.get("broken") or []:
+                problems.append(
+                    f"{name}: a head line breaks inside a parenthetical pair -> {bad!r}; a paren "
+                    f"that opens has to close on the same line.")
         for item in probe_result.get("clippedX") or []:
             problems.append(
                 f"{name}: a code line is wider than its box -> {item.get('line')!r} "
@@ -2688,7 +2714,7 @@ def painted_failures(cards):
             if clearance < PAINT_FLOOR]
 
 
-def gate_painted(cards):
+def gate_painted(cards, heads=None):
     """cards: [(name, png)] -> (problems, notes).
 
     A card whose painted content reaches the frame edge is clipped and fails;
@@ -2700,10 +2726,19 @@ def gate_painted(cards):
     problems, notes = [], []
     for name, png, clearance in painted_clearances(cards):
         if clearance < PAINT_FLOOR:
+            # When the head wrapped, say so here. The clearance number alone sends the next
+            # person looking at the body when the cause was the head, and the band the head grew
+            # is the space the body lost.
+            head = (heads or {}).get(name) or {}
+            lines, pitch = head.get("lines") or 1, head.get("pitch") or 0
+            cause = ""
+            if lines > 1:
+                cause = (" The running head wrapped to %d lines and the band grew %dpx, which is "
+                         "where the body's clearance went." % (lines, (lines - 1) * pitch))
             problems.append(
                 f"{name}: painted content runs into the bottom edge ({clearance}px "
                 f"clear of it); the frame cuts the background off. Trim a line, "
-                f"shrink the type, or split the card.")
+                f"shrink the type, or split the card." + cause)
         elif clearance < PAINT_TIGHT:
             notes.append(f"{name}: painted content ends {clearance}px from the "
                          f"bottom edge; the card zone keeps {PAINT_TIGHT}px")

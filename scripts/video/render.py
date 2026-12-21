@@ -29,7 +29,10 @@ STAGE = (theme.STAGE_W, theme.STAGE_H)   # the theme declares the stage
 # 7: the running head's fit is measured on the page (main, fbd09505).
 # 8: an isolated Latin run's nowrap is decided on the page by measured width, and
 # the decision is recorded, so a card rendered before that has to be rendered again.
-PROBE_VERSION = 8
+# 9: the head's two halves report their rects, their line counts and pitch, and which lines
+# break inside a parenthetical pair - the invariant is that the halves never intersect, which
+# "one line" was only ever a proxy for.
+PROBE_VERSION = 9
 
 PROBE_JS = r"""
 <script>
@@ -165,21 +168,65 @@ window.addEventListener('load', async () => {
     }
     sides.forEach((el) => { el.style.whiteSpace = ''; });
   }
-  // A running head that wraps to a second line grows past the rule and over the
-  // card, and nothing else sees it: the box gets taller instead of clipping, so
-  // the overflow check passes. Count the visual lines by their top edge.
+  // A running head that wraps grows past the rule and over the card, and nothing else sees it:
+  // the box gets taller instead of clipping, so the overflow check passes. Counting lines was a
+  // proxy for the real invariant, which is that the two halves never intersect - wrap mode
+  // deliberately puts the book name on a second line in its own column, so "one line" fails the
+  // card that the layout was changed to produce. Report the halves' rects, the row they share,
+  // each half's line count and pitch, and any line that breaks inside a parenthetical pair.
+  function headLineTops(el) {
+    const byTop = new Map();
+    const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+    let n;
+    while ((n = walker.nextNode())) {
+      const t = n.textContent || '';
+      for (let i = 0; i < t.length; i++) {
+        const r = document.createRange();
+        r.setStart(n, i); r.setEnd(n, i + 1);
+        const rects = r.getClientRects();
+        if (!rects.length || rects[0].width <= 0.5) continue;
+        const top = Math.round(rects[0].top);
+        byTop.set(top, (byTop.get(top) || '') + t[i]);
+      }
+    }
+    return [...byTop.entries()].sort((a, b) => a[0] - b[0]);
+  }
+  // A paren that opens has to close on the same line: a credit or a chapter name split
+  // between "(" and ")" is unreadable in a way no width or overlap test can see.
+  function brokenParens(lines) {
+    const bad = [];
+    lines.forEach((entry) => {
+      const text = entry[1];
+      let depth = 0, opened = false;
+      for (const ch of text) {
+        if (ch === '(' || ch === '\uff08') { depth++; opened = true; }
+        else if (ch === ')' || ch === '\uff09') depth--;
+      }
+      if ((opened && depth !== 0) || (!opened && depth < 0)) bad.push(text.trim());
+    });
+    return bad;
+  }
   const headLines = [];
-  document.querySelectorAll('.head > div').forEach((el) => {
-    const range = document.createRange();
-    range.selectNodeContents(el);
-    const tops = new Set();
-    for (const r of range.getClientRects()) {
-      if (r.width > 0.5) tops.add(Math.round(r.top));
-    }
-    if (tops.size > 1) {
-      headLines.push({ text: (el.textContent || '').trim(), lines: tops.size });
-    }
-  });
+  const headRects = [];
+  let headRow = null;
+  const headEl = document.querySelector('.head');
+  if (headEl) {
+    headRow = headEl.clientWidth;
+    headEl.querySelectorAll(':scope > div').forEach((el, i) => {
+      const r = el.getBoundingClientRect();
+      headRects.push({half: i === 0 ? 'head_left' : 'head_right',
+                      left: Math.round(r.left), right: Math.round(r.right),
+                      top: Math.round(r.top), bottom: Math.round(r.bottom),
+                      width: Math.round(r.width)});
+      const lines = headLineTops(el);
+      if (lines.length > 1) {
+        headLines.push({text: (el.textContent || '').trim(), lines: lines.length,
+                        pitch: lines[1][0] - lines[0][0],
+                        half: i === 0 ? 'head_left' : 'head_right',
+                        broken: brokenParens(lines)});
+      }
+    });
+  }
   // A padded wrapper paints past the frame even when the text inside it fits:
   // the code block's tan background is on .code, not on the pre, so measuring
   // the pre's box says nothing about whether that background is clipped. Measure
@@ -233,7 +280,7 @@ window.addEventListener('load', async () => {
     }
     dirAuto.push({ text: (el.textContent || '').trim(), lines: tops.size });
   });
-  document.body.setAttribute('data-probe', JSON.stringify({ probe: __PROBE_VERSION__, fonts, overflow, leaks, clippedX, headLines, headFit, painted, clippedY, titleEn, enLine, h1Box, kept, dirAuto }));
+  document.body.setAttribute('data-probe', JSON.stringify({ probe: __PROBE_VERSION__, fonts, overflow, leaks, clippedX, headLines, headRects, headRow, headFit, painted, clippedY, titleEn, enLine, h1Box, kept, dirAuto }));
 });
 </script>
 """

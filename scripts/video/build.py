@@ -1202,7 +1202,14 @@ def main(argv=None):
         if name == "render":
             cards = [(f"{s['id']}-A", s["a_png"]) for s in built]
             cards += [(f"{s['id']}-B", s["b_png"]) for s in built if s.get("b_png")]
-            painted_problems, notes = qc.gate_painted(cards)
+            heads = {}
+            for cname, pr in probes.items():
+                hl = (pr or {}).get("headLines") or []
+                if hl:
+                    worst = max(hl, key=lambda h: h.get("lines") or 1)
+                    heads[cname] = {"lines": worst.get("lines") or 1,
+                                    "pitch": worst.get("pitch") or 0}
+            painted_problems, notes = qc.gate_painted(cards, heads=heads)
             clearance_notes.extend(notes)
             keep_failing_cards(cards, out_dir)
             return (qc.gate_text(spec) + bidi_baseline.judge_spec(spec)[1] + qc.gate_anomaly_term(spec)
