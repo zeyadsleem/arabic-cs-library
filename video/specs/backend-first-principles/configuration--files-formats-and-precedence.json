@@ -172,7 +172,6 @@
    "title": "الأسرار وتشفيرها وتدويرها",
    "title_en": "Secrets, encryption and rotation",
    "title_px": 56,
-   "byline": "القسم التالي · الأسرار وتشفيرها وتدويرها",
    "url": "/book/backend-first-principles/configuration/secrets-and-encryption/",
    "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي يبقى أثقل ما في الإعدادات: الأسرار. كيف تُخزَّن مشفّرة، وكيف تُدوَّر بلا أن تسقط الخدمة في أثناء التدوير.",

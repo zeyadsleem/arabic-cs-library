@@ -236,7 +236,6 @@
    "title": "جلب المعلومات من ملف بيانات عبر SQL",
    "title_en": "Fetching information from a data file via SQL",
    "title_px": 84,
-   "byline": "الفصل السابع · جلب المعلومات من ملف بيانات عبر SQL",
    "url": "/book/database-foundations/sql-csv/index/",
    "note": "Database Foundations — Steven Engels, Jan Van Hee and Bram Van Impe (المصدر لا يذكر ترخيصًا)",
    "narration": "وفي الفصل السابع ننتقل من الرسم إلى البيانات: نستخرج المعلومات من ملف بيانات باستخدام SQL.",

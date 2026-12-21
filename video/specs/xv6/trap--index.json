@@ -144,7 +144,6 @@
    "eyebrow_en": "Next",
    "title": "أخطاء الصفحات",
    "title_en": "Page faults",
-   "byline": "الفصل الخامس",
    "url": "/book/xv6/pgfault/index/",
    "note": "xv6 — نظام يونكس تعليمي — Russ Cox, Frans Kaashoek and Robert Morris (MIT) · الترجمة العربية · opensource.org/licenses/MIT",
    "narration": "في الفصل التالي نرى كيف يستفيد نظام التشغيل من المصائد: أخطاء الصفحات.",

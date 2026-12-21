@@ -179,7 +179,6 @@
       "title": "حوار التزامن",
       "title_en": "A dialogue on concurrency",
       "title_px": 96,
-      "byline": "الفصل الخامس والعشرون · حوار: التزامن",
       "url": "/book/ostep/dialogue-concurrency/index/",
       "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
       "narration": "بهذا أُغلق قسم الذاكرة الافتراضية على نموذج لا على قائمة. ثم يعود الكتاب إلى التزامن، بحوار ختامي يجمع ما قيل فيه قبل أن ننتقل إلى الحفظ.",

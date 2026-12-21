@@ -95,7 +95,6 @@
    "title": "استخدام useLayoutEffect وتحديد أنواع التأثيرات",
    "title_en": "Use Layout Effect And Effect Typing",
    "title_px": 72,
-   "byline": "القسم التالي · استخدام useLayoutEffect وتحديد أنواع التأثيرات",
    "url": "/book/kinney/react-typescript/use-layout-effect-and-effect-typing/",
    "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي ننتقل إلى useLayoutEffect وتحديد أنواع التأثيرات.",

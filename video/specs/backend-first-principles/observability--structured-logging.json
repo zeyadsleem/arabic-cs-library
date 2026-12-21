@@ -172,7 +172,6 @@
    "title": "المستويات والسياق الذي يحمله كل سطر",
    "title_en": "Levels, JSON and the context of each line",
    "title_px": 56,
-   "byline": "القسم التالي · المستويات والسياق الذي يحمله كل سطر",
    "url": "/book/backend-first-principles/observability/levels-and-context/",
    "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي ننزل إلى السطر الواحد: خمس درجات لكل منها معنى، والسياق الذي يجعل السطر مفيدًا بدل أن يقول فشل الطلب فقط.",

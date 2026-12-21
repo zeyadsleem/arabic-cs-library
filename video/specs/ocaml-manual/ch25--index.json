@@ -78,7 +78,6 @@
       "eyebrow_en": "Next",
       "title": "تتبّع زمن التشغيل بأحداث runtime",
       "title_en": "26 Runtime tracing with runtime events",
-      "byline": "الفصل التالي · تتبّع زمن التشغيل بأحداث runtime",
       "url": "/book/ocaml-manual/ch26/index/",
       "note": "دليل لغة OCaml — Xavier Leroy, Damien Doligez, Alain Frisch, Jacques Garrigue, Didier Rémy, KC Sivaramakrishnan and Jérôme Vouillon, INRIA · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 4.0)",
       "narration": "في الفصل القادم ننتقل إلى التتبّع: كيف تُسجَّل أحداث وقت التشغيل وتُقرأ بعدها.",

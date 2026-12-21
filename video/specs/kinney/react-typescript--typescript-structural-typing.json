@@ -95,7 +95,6 @@
    "title": "أنواع JSX: ReactNode",
    "title_en": "JSX Types: ReactNode, ReactElement",
    "title_px": 88,
-   "byline": "القسم التالي · أنواع JSX: ReactNode",
    "url": "/book/kinney/react-typescript/jsx-types-reactnode-reactelement/",
    "note": "React with TypeScript — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي ننتقل إلى أنواع JSX: ReactNode وReactElement.",

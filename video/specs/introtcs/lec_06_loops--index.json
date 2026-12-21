@@ -174,7 +174,6 @@
    "eyebrow_en": "Next",
    "title": "نماذج حوسبة مكافئة",
    "title_en": "Equivalent models of computation",
-   "byline": "نماذج حوسبة مكافئة",
    "url": "/book/introtcs/lec_07_other_models/index/",
    "note": "Introduction to Theoretical Computer Science — Boaz Barak (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
    "narration": "في الفصل القادم ننتقل إلى نماذج مكافئة: آلات الذاكرة العشوائية، والمصفوفات ثنائية البعد، وتكافؤ تورينج.",

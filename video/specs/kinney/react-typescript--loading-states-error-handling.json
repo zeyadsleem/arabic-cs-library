@@ -97,7 +97,6 @@
    "title": "إرسال البيانات",
    "title_en": "Sending Data",
    "title_px": 88,
-   "byline": "القسم التالي · إرسال البيانات",
    "url": "/book/kinney/react-typescript/creating-todos-post-typescript/",
    "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي ننتقل إلى إنشاء المهام بطلب POST.",

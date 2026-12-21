@@ -124,7 +124,6 @@
       "title": "التنظيف والمهل والإشارة الثانية",
       "title_en": "Cleanup, timeouts and the second signal",
       "title_px": 56,
-      "byline": "الفيديو التاسع عشر · التنظيف والمهل والإشارة الثانية",
       "url": "/book/backend-first-principles/graceful-shutdown/cleanup-and-timeouts/",
       "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
       "narration": "يبقى سؤالان: كم ننتظر، وماذا نُغلق بعد أن نفرغ. الدرس التالي يفصّل المهلة، وتنظيف ما أخذناه، وما تفعله الإشارة الثانية إن لم يكفِ الوقت.",

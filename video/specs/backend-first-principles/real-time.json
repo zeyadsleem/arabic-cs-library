@@ -174,7 +174,6 @@
    "title_en": "Server-sent events",
    "title": "الأحداث المُرسَلة من الخادم",
    "title_px": 84,
-   "byline": "القسم التالي: بثّ في اتجاه واحد",
    "url": "/book/backend-first-principles/real-time/server-sent-events/",
    "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
    "reveal_at": 0,

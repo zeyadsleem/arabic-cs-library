@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-26
 slug: notes
 lang: ar
-title: "List Access, Hashing, Simulations, and Wrap-Up (المحاضرة 26: الوصول إلى عناصر القائمة، والتجزئة، والمحاكاة، والختام)"
+title: "Lecture 26: List Access, Hashing, Simulations, and Wrap-Up (المحاضرة 26: الوصول إلى عناصر القائمة، والتجزئة، والمحاكاة، والختام)"
 ---
 
 ## Sources, attribution and license (المصادر والنسبة والترخيص)

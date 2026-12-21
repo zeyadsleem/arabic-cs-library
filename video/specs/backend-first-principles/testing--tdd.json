@@ -134,7 +134,6 @@
    "title": "التغطية واختبار الطفرات والتعقيد",
    "title_en": "Coverage, mutation testing and complexity",
    "title_px": 56,
-   "byline": "القسم التالي · التغطية واختبار الطفرات والتعقيد",
    "url": "/book/backend-first-principles/testing/coverage-and-mutation/",
    "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
    "narration": "القسم التالي: ماذا يقول رقم التغطية فعلًا، وكيف تختبر الاختبارات نفسها.",

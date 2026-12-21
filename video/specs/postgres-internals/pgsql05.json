@@ -149,7 +149,6 @@
    "eyebrow_en": "Next",
    "title": "معالجة التفريغ (Vacuum)",
    "title_en": "Vacuum Processing",
-   "byline": "معالجة التفريغ (Vacuum)",
    "url": "/book/postgres-internals/pgsql06/index/",
    "note": "The Internals of PostgreSQL — Hironobu Suzuki (كل الحقوق محفوظة)",
    "narration": "ثم ننتقل إلى معالجة التفريغ.",

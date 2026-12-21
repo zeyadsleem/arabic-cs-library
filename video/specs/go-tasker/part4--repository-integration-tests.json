@@ -96,7 +96,6 @@
    "eyebrow_en": "Next",
    "title": "اختبار بقية دوال المستودع",
    "title_en": "Testing remaining repository methods",
-   "byline": "الدرس التالي · اختبار بقية دوال المستودع",
    "url": "/book/go-tasker/part4/remaining-repository-tests/",
    "note": "Production Ready Task Management Backend in Go — Sriniously ؛ الترجمة العربية: المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
    "narration": "في الدرس القادم نكمل بقية دوال المستودع: التعديل والحذف والقوائم، وكل حالة على حدة.",

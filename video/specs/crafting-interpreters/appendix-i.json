@@ -116,7 +116,6 @@
    "title": "الملحق الثاني",
    "title_en": "Appendix II: Generated Syntax Tree Classes",
    "title_px": 96,
-   "byline": "الملحق الثاني",
    "url": "/book/crafting-interpreters/appendix-ii/index",
    "note": "Crafting Interpreters — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
    "narration": "ثم الملحق الثاني: أصناف شجرة التحليل المولّدة، كما يعرضها الكتاب.",

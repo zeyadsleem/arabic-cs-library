@@ -149,7 +149,6 @@
    "eyebrow_en": "Next",
    "title": "الملحق: اشتقاق صيغ حساب التباين",
    "title_en": "Appendix: Derivation of Variance Calculation Formulas",
-   "byline": "الملحق: اشتقاق صيغ حساب التباين",
    "url": "/book/postgres-internals/pgsqlappendix/index/",
    "note": "The Internals of PostgreSQL — Hironobu Suzuki (كل الحقوق محفوظة)",
    "narration": "ثم ننتقل إلى الملحق: اشتقاق صيغ حساب التباين.",

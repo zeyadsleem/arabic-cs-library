@@ -86,7 +86,6 @@
    "title": "useState مع TypeScript: الأساسيات",
    "title_en": "useState with TypeScript: The Basics",
    "title_px": 88,
-   "byline": "القسم التالي · useState مع TypeScript: الأساسيات",
    "url": "/book/kinney/react-typescript/usestate-typescript-basics/",
    "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "للبدء بأساسيات الحالة مع الأنواع، انتقل إلى useState مع TypeScript: الأساسيات.",

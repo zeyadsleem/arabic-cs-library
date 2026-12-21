@@ -95,7 +95,6 @@
    "title": "خصائص الأداء في useLayoutEffect",
    "title_en": "Performance Characteristics of useLayoutEffect",
    "title_px": 88,
-   "byline": "القسم التالي · خصائص الأداء في useLayoutEffect",
    "url": "/book/kinney/react-performance/uselayouteffect-performance/",
    "note": "React Performance — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي ننتقل إلى خصائص الأداء في useLayoutEffect.",

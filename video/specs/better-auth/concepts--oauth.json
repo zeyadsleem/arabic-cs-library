@@ -165,7 +165,6 @@
       "title": "الإضافات",
       "title_en": "Plugins",
       "title_px": 96,
-      "byline": "الصفحة التالية · الإضافات",
       "url": "/book/better-auth/concepts/plugins/",
       "note": "Better Auth — مصادقة شاملة لـ TypeScript — Bereket Engida (MIT) · الترجمة العربية · github.com/better-auth/better-auth/blob/main/LICENSE",
       "id": "better-auth-concepts-oauth-closing",

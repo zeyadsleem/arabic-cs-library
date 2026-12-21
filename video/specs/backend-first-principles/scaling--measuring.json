@@ -153,7 +153,6 @@
    "title": "قاعدة البيانات هي العنق عادة",
    "title_en": "The database is usually the bottleneck",
    "title_px": 56,
-   "byline": "القسم التالي · قاعدة البيانات هي العنق عادة",
    "url": "/book/backend-first-principles/scaling/database-first/",
    "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي يأتي أشهر عنق في الخلفية: النمط الذي يبدو بريئًا في القراءة، ويصنع عشرين استعلامًا حيث يكفي اثنان.",

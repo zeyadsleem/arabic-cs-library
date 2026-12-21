@@ -96,7 +96,6 @@
       "title": "دليل الانتقال إلى مصرّف React",
       "title_en": "React Compiler Migration Guide",
       "title_px": 58,
-      "byline": "القسم التالي · دليل الانتقال إلى مصرّف React",
       "url": "/book/kinney/react-performance/react-compiler-migration-guide/",
       "note": "React Performance — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
       "narration": "متى صار الحفظ جزءًا من الشجرة، يأتي من يؤتمته: مصرّف React ودليل الانتقال إليه.",

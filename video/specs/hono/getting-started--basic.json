@@ -1,219 +1,218 @@
 {
- "id": "hono/getting-started--basic",
- "book": "hono",
- "title": "Getting Started: your first Hono app (البدء: أول تطبيق بـ Hono)",
- "head_left": "Getting Started (البدء)",
- "head_right": "Hono Docs (توثيق هونو)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 3.9
- },
- "provenance": {
-  "page": "content/hono/getting-started--basic.md",
-  "narration_source": "Taken from the delivered .vtt (static/media/hono/getting-started--basic.ar.vtt): each scene's narration is the cues that fall inside that scene",
-  "durations_source": "measured from the delivered mp4 in archive.org arabic-cs-library-videos (hono--getting-started--basic.mp4, 272.270 s): scene boundaries read off the file's own cuts, so the durations sum to its length",
-  "cards_source": "transcribed from the delivered frames; every card re-rendered and compared pixel for pixel",
-  "known_drift": "The delivered cards were rendered by an earlier theme, so this spec describes the file but a rebuild would not match it. Rebuilt today, the section card's English title line prints right-aligned, where the delivered file has it at the left edge of the text column (x 704), and the item rows set larger and tighter than the current defaults produce. Measured at 480x270 with the progress bar cropped: this card reads 6.5 to 8.0 mean against the delivered frame for every item size and padding tried, while a control card rebuilt from its own spec reads 1.88 with no pixel over 8. The words match; the geometry cannot. Do not rebuild this clip to chase pixel identity.",
-  "closing_card_reconstructed": "21 Dec 2026: the film's own closing card was not conforming - it pointed back at the chapter index the page already sits under, printed no credit line, and printed the source name with a typo (لليوب). The card is written from the page and the register instead: the next page by order is cloudflare-workers, and the note is the required_credit the licences table carries for hono. The film is re-cut to this card."
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "hono-gsb-p01",
-   "kicker": "الدرس الأول · البدء",
-   "kicker_en": "Lesson 1 · Getting Started",
-   "title": "أول تطبيق بـ Hono",
-   "title_en": "Your first Hono app",
-   "title_px": 88,
-   "items": [
-    "قالب جاهز لكل بيئة تشغيل",
-    "الكود نفسه في كل مكان",
-    "من الأمر الأول إلى خادم يعمل"
-   ],
-   "narration": "نبدأ من صفحة البدء في توثيق Hono. الفكرة التي تفتح الباب كله: إعداد المشروع وكتابة الكود والتطوير على خادم محلي والنشر، كلها خطوات قصيرة. والأهم أن الكود نفسه يعمل على أي runtime، والفرق الوحيد هو نقطة الدخول. هذه الصفحة تمشي بك من الأمر الأول إلى أول تطبيق يعمل.",
-   "duration": 28.5,
-   "item_px": 36,
-   "item_pad": 24,
-   "reveal_at": "auto"
+  "id": "hono/getting-started--basic",
+  "book": "hono",
+  "title": "Getting Started: your first Hono app (البدء: أول تطبيق بـ Hono)",
+  "head_left": "Getting Started (البدء)",
+  "head_right": "Hono Docs (توثيق هونو)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
   },
-  {
-   "template": "section",
-   "id": "hono-gsb-p02",
-   "kicker": "الخطوة الأولى",
-   "kicker_en": "Step one",
-   "title": "قالب البدء",
-   "title_en": "The starter template",
-   "title_px": 88,
-   "items": [
-    "قالب لكل منصة، تختار عند الإنشاء",
-    "نختار قالب cloudflare-workers من القائمة",
-    "yarn و pnpm و bun و deno بالأمر نفسه"
-   ],
-   "code_caption": "أوامر يبني المشروع، ثم التثبيت، ثم خادم التطوير",
-   "code": "npm create hono@latest my-app\ncd my-app\nnpm i\nnpm run dev",
-   "narration": "البداية قالب جاهز لكل منصة. الأمر npm create hono@latest my-app ينشئ مشروعًا باسم my-app، ثم يسألك عن القالب، ونختار Cloudflare Workers كما في المثال. ادخل المجلد، ثم npm i لتثبيت الاعتماديات، ثم npm run dev لتشغيل خادم التطوير. والأمر نفسه متاح عبر yarn و pnpm و bun و deno بفروق صغيرة في الصياغة.",
-   "duration": 35.0,
-   "item_px": 36,
-   "item_pad": 12,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.9
   },
-  {
-   "template": "section",
-   "id": "hono-gsb-p03",
-   "kicker": "أول تطبيق",
-   "kicker_en": "Hello World",
-   "title": "مرحبًا من Hono",
-   "title_en": "Hello Hono",
-   "title_px": 88,
-   "items": [
-    "c.text يردّ نصًا عاديًا",
-    "الاستيراد والتصدير يختلفان حسب runtime"
-   ],
-   "code_caption": "الملف src/index.ts: استيراد تطبيق، مسار واحد، تصدير",
-   "code": "import { Hono } from 'hono'\n\nconst app = new Hono()\n\napp.get('/', (c) => c.text('Hello Hono!'))\n\nexport default app",
-   "narration": "الآن أول تطبيق. الملف src/index.ts يستورد Hono، وينشئ نسخة من التطبيق، ثم يعرّف مسارًا واحدًا: طلب GET على الجذر يردّ بنص Hello Hono. والسطر الأخير يصدّر التطبيق إلى بيئة التشغيل. سطرا الاستيراد والتصدير قد يختلفان من runtime إلى آخر، أما بقية الكود فكما هو. شغّل الخادم وافتح localhost:8787.",
-   "duration": 35.5,
-   "item_px": 36,
-   "item_pad": 12,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/hono/getting-started--basic.md",
+    "narration_source": "Taken from the delivered .vtt (static/media/hono/getting-started--basic.ar.vtt): each scene's narration is the cues that fall inside that scene",
+    "durations_source": "measured from the delivered mp4 in archive.org arabic-cs-library-videos (hono--getting-started--basic.mp4, 272.270 s): scene boundaries read off the file's own cuts, so the durations sum to its length",
+    "cards_source": "transcribed from the delivered frames; every card re-rendered and compared pixel for pixel",
+    "known_drift": "The delivered cards were rendered by an earlier theme, so this spec describes the file but a rebuild would not match it. Rebuilt today, the section card's English title line prints right-aligned, where the delivered file has it at the left edge of the text column (x 704), and the item rows set larger and tighter than the current defaults produce. Measured at 480x270 with the progress bar cropped: this card reads 6.5 to 8.0 mean against the delivered frame for every item size and padding tried, while a control card rebuilt from its own spec reads 1.88 with no pixel over 8. The words match; the geometry cannot. Do not rebuild this clip to chase pixel identity.",
+    "closing_card_reconstructed": "21 Dec 2026: the film's own closing card was not conforming - it pointed back at the chapter index the page already sits under, printed no credit line, and printed the source name with a typo (لليوب). The card is written from the page and the register instead: the next page by order is cloudflare-workers, and the note is the required_credit the licences table carries for hono. The film is re-cut to this card."
   },
-  {
-   "template": "section",
-   "id": "hono-gsb-p04",
-   "kicker": "الإرجاع",
-   "kicker_en": "JSON",
-   "title": "استجابة JSON",
-   "title_en": "Return JSON",
-   "title_px": 88,
-   "items": [
-    "المسار api/hello يحدّد العنوان",
-    "الحقول عادية: ok و message"
-   ],
-   "code_caption": "c.json تضبط application/json وتسلسل الكائن",
-   "code": "app.get('/api/hello', (c) => {\n  return c.json({\n    ok: true,\n    message: 'Hello Hono!',\n  })\n})",
-   "narration": "والردّ ليس نصًّا فقط. هذا المسار، api/hello، يردّ بكائن JSON: الدالة c.json تضبط نوع المحتوى application/json وتحوّل الكائن إلى نص. لاحظ أن الحقول عادية: ok و message. ولأن Hono مبني على معايير الويب، فما تردّه هنا يفهمه أي عميل.",
-   "duration": 28.2,
-   "item_px": 36,
-   "item_pad": 12,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "section",
-   "id": "hono-gsb-p05",
-   "kicker": "الطلب والاستجابة",
-   "kicker_en": "Request and Response",
-   "title": "اقرأ الطلب",
-   "title_en": "Request and Response",
-   "title_px": 88,
-   "items": [
-    "c.req.query يقرأ page من العنوان",
-    "c.req.param يقرأ id من المسار",
-    "c.header تضيف ترويسة للاستجابة"
-   ],
-   "code_caption": "مسار واحد يجمع query و param و header",
-   "code": "app.get('/posts/:id', (c) => {\n  const page = c.req.query('page')\n  const id = c.req.param('id')\n  c.header('X-Message', 'Hi!')\n  return c.text(`You want to see ${page} of ${id}`)\n})",
-   "narration": "وقراءة الطلب سهلة أيضًا. c.req.query تقرأ قيمة من العنوان مثل page، و c.req.param تقرأ متغير المسار id، و c.header تضيف ترويسة إلى الاستجابة. المثال يجمع الثلاثة في مسار واحد، ويردّ نصًّا يذكر الصفحة والمعرّف. ولا يقتصر الأمر على GET: post و put و delete تُعرَّف بالطريقة نفسها، ومعها رمز الحالة، مثل 201 عند الإنشاء.",
-   "duration": 38.9,
-   "item_px": 36,
-   "item_pad": 12,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "section",
-   "id": "hono-gsb-p06",
-   "kicker": "الإرجاع",
-   "kicker_en": "HTML",
-   "title": "صفحة كاملة",
-   "title_en": "HTML and raw responses",
-   "title_px": 88,
-   "items": [
-    "c.html يعرض المكوّن",
-    "أو Response خام كما هو"
-   ],
-   "code_caption": "JSX بعد إعادة تسمية الملف إلى tsx",
-   "code": "const View = () => (\n  <html>\n    <body><h1>Hello Hono!</h1></body>\n  </html>\n)\n\napp.get('/page', (c) => c.html(<View />))",
-   "narration": "وإذا أردت صفحة كاملة فلديك طريقان: مساعد html، أو صياغة JSX بعد إعادة تسمية الملف إلى tsx وضبط الإعداد في بيئتك. المكوّن View يعيد وسم html كاملًا، و c.html يعرضه. وأبسط من ذلك: أعد كائن Response خامًا، وستحصل على الردّ كما هو.",
-   "duration": 29.6,
-   "item_px": 36,
-   "item_pad": 12,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "section",
-   "id": "hono-gsb-p07",
-   "kicker": "الوسائط والمهايئات",
-   "kicker_en": "Middleware and adapters",
-   "title": "وسيط بسطر واحد",
-   "title_en": "Middleware in one line",
-   "title_px": 88,
-   "narration": "ثم تأتي الوسائط.",
-   "duration": 2.1,
-   "item_px": 36,
-   "item_pad": 24,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "section",
-   "id": "hono-gsb-p08",
-   "kicker": "الوسائط والمهايئات",
-   "kicker_en": "Middleware and adapters",
-   "title": "وسيط بسطر واحد",
-   "title_en": "Middleware in one line",
-   "title_px": 88,
-   "items": [
-    "Bearer و JWT و CORS و ETag مدمجة",
-    "الملفات الثابتة و WebSocket في حزم adapters"
-   ],
-   "code_caption": "حماية المسارات تحت admin",
-   "code": "import { basicAuth } from 'hono/basic-auth'\n\napp.use('/admin/*', basicAuth({\n  username: 'admin',\n  password: 'secret',\n}))",
-   "narration": "سطر واحد يضيف Basic Authentication على كل المسارات تحت admin، عبر basicAuth المستوردة من hono/basic-auth. وهناك وسائط مدمجة أخرى مثل Bearer و JWT و CORS و ETag، ووسائط خارجية مثل GraphQL و Firebase، ويمكنك كتابة وسيطك. وما يعتمد على المنصة، مثل الملفات الثابتة و WebSocket، يأتي في حزم منفصلة تسمى adapters، مثل @hono/cloudflare-workers.",
-   "duration": 38.6,
-   "item_px": 36,
-   "item_pad": 12,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "takeaway",
-   "id": "hono-gsb-p09",
-   "eyebrow": "خلاصة الدرس",
-   "eyebrow_en": "What stays with you",
-   "title": "قالب واحد، ملف واحد",
-   "title_en": "One template, one file",
-   "title_px": 92,
-   "items": [
-    "القالب يجهّز المشروع بأمر واحد",
-    "app.get و c.text و c.json هي الأساس",
-    "c.req للطلب و c.header للاستجابة",
-    "الوسائط والـ adapters عند الحاجة فقط"
-   ],
-   "note": "التالي: صفحة المنصة التي تختارها.",
-   "narration": "خلاصة الدرس: قالب واحد يجهّز المشروع، وملف واحد فيه تطبيق كامل. app.get و c.text و c.json هي الأساس، و c.req للطلب و c.header للاستجابة. والوسائط والـ adapters تأتي عند الحاجة إلى ميزة خاصة ببيئة. بهذا تكون جاهزًا للانتقال إلى المنصة التي تختارها.",
-   "duration": 35.87,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "hono-gsb-p10",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "بيئة تشغيل JavaScript على الحافة",
-   "title_en": "Cloudflare Workers",
-   "byline": "الصفحة التالية · Cloudflare Workers",
-   "url": "/book/hono/getting-started/cloudflare-workers/",
-   "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
-   "narration": "",
-   "duration": 4.941,
-   "reveal_at": "auto"
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hono-gsb-p01",
+      "kicker": "الدرس الأول · البدء",
+      "kicker_en": "Lesson 1 · Getting Started",
+      "title": "أول تطبيق بـ Hono",
+      "title_en": "Your first Hono app",
+      "title_px": 88,
+      "items": [
+        "قالب جاهز لكل بيئة تشغيل",
+        "الكود نفسه في كل مكان",
+        "من الأمر الأول إلى خادم يعمل"
+      ],
+      "narration": "نبدأ من صفحة البدء في توثيق Hono. الفكرة التي تفتح الباب كله: إعداد المشروع وكتابة الكود والتطوير على خادم محلي والنشر، كلها خطوات قصيرة. والأهم أن الكود نفسه يعمل على أي runtime، والفرق الوحيد هو نقطة الدخول. هذه الصفحة تمشي بك من الأمر الأول إلى أول تطبيق يعمل.",
+      "duration": 28.5,
+      "item_px": 36,
+      "item_pad": 24,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hono-gsb-p02",
+      "kicker": "الخطوة الأولى",
+      "kicker_en": "Step one",
+      "title": "قالب البدء",
+      "title_en": "The starter template",
+      "title_px": 88,
+      "items": [
+        "قالب لكل منصة، تختار عند الإنشاء",
+        "نختار قالب cloudflare-workers من القائمة",
+        "yarn و pnpm و bun و deno بالأمر نفسه"
+      ],
+      "code_caption": "أوامر يبني المشروع، ثم التثبيت، ثم خادم التطوير",
+      "code": "npm create hono@latest my-app\ncd my-app\nnpm i\nnpm run dev",
+      "narration": "البداية قالب جاهز لكل منصة. الأمر npm create hono@latest my-app ينشئ مشروعًا باسم my-app، ثم يسألك عن القالب، ونختار Cloudflare Workers كما في المثال. ادخل المجلد، ثم npm i لتثبيت الاعتماديات، ثم npm run dev لتشغيل خادم التطوير. والأمر نفسه متاح عبر yarn و pnpm و bun و deno بفروق صغيرة في الصياغة.",
+      "duration": 35.0,
+      "item_px": 36,
+      "item_pad": 12,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hono-gsb-p03",
+      "kicker": "أول تطبيق",
+      "kicker_en": "Hello World",
+      "title": "مرحبًا من Hono",
+      "title_en": "Hello Hono",
+      "title_px": 88,
+      "items": [
+        "c.text يردّ نصًا عاديًا",
+        "الاستيراد والتصدير يختلفان حسب runtime"
+      ],
+      "code_caption": "الملف src/index.ts: استيراد تطبيق، مسار واحد، تصدير",
+      "code": "import { Hono } from 'hono'\n\nconst app = new Hono()\n\napp.get('/', (c) => c.text('Hello Hono!'))\n\nexport default app",
+      "narration": "الآن أول تطبيق. الملف src/index.ts يستورد Hono، وينشئ نسخة من التطبيق، ثم يعرّف مسارًا واحدًا: طلب GET على الجذر يردّ بنص Hello Hono. والسطر الأخير يصدّر التطبيق إلى بيئة التشغيل. سطرا الاستيراد والتصدير قد يختلفان من runtime إلى آخر، أما بقية الكود فكما هو. شغّل الخادم وافتح localhost:8787.",
+      "duration": 35.5,
+      "item_px": 36,
+      "item_pad": 12,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hono-gsb-p04",
+      "kicker": "الإرجاع",
+      "kicker_en": "JSON",
+      "title": "استجابة JSON",
+      "title_en": "Return JSON",
+      "title_px": 88,
+      "items": [
+        "المسار api/hello يحدّد العنوان",
+        "الحقول عادية: ok و message"
+      ],
+      "code_caption": "c.json تضبط application/json وتسلسل الكائن",
+      "code": "app.get('/api/hello', (c) => {\n  return c.json({\n    ok: true,\n    message: 'Hello Hono!',\n  })\n})",
+      "narration": "والردّ ليس نصًّا فقط. هذا المسار، api/hello، يردّ بكائن JSON: الدالة c.json تضبط نوع المحتوى application/json وتحوّل الكائن إلى نص. لاحظ أن الحقول عادية: ok و message. ولأن Hono مبني على معايير الويب، فما تردّه هنا يفهمه أي عميل.",
+      "duration": 28.2,
+      "item_px": 36,
+      "item_pad": 12,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hono-gsb-p05",
+      "kicker": "الطلب والاستجابة",
+      "kicker_en": "Request and Response",
+      "title": "اقرأ الطلب",
+      "title_en": "Request and Response",
+      "title_px": 88,
+      "items": [
+        "c.req.query يقرأ page من العنوان",
+        "c.req.param يقرأ id من المسار",
+        "c.header تضيف ترويسة للاستجابة"
+      ],
+      "code_caption": "مسار واحد يجمع query و param و header",
+      "code": "app.get('/posts/:id', (c) => {\n  const page = c.req.query('page')\n  const id = c.req.param('id')\n  c.header('X-Message', 'Hi!')\n  return c.text(`You want to see ${page} of ${id}`)\n})",
+      "narration": "وقراءة الطلب سهلة أيضًا. c.req.query تقرأ قيمة من العنوان مثل page، و c.req.param تقرأ متغير المسار id، و c.header تضيف ترويسة إلى الاستجابة. المثال يجمع الثلاثة في مسار واحد، ويردّ نصًّا يذكر الصفحة والمعرّف. ولا يقتصر الأمر على GET: post و put و delete تُعرَّف بالطريقة نفسها، ومعها رمز الحالة، مثل 201 عند الإنشاء.",
+      "duration": 38.9,
+      "item_px": 36,
+      "item_pad": 12,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hono-gsb-p06",
+      "kicker": "الإرجاع",
+      "kicker_en": "HTML",
+      "title": "صفحة كاملة",
+      "title_en": "HTML and raw responses",
+      "title_px": 88,
+      "items": [
+        "c.html يعرض المكوّن",
+        "أو Response خام كما هو"
+      ],
+      "code_caption": "JSX بعد إعادة تسمية الملف إلى tsx",
+      "code": "const View = () => (\n  <html>\n    <body><h1>Hello Hono!</h1></body>\n  </html>\n)\n\napp.get('/page', (c) => c.html(<View />))",
+      "narration": "وإذا أردت صفحة كاملة فلديك طريقان: مساعد html، أو صياغة JSX بعد إعادة تسمية الملف إلى tsx وضبط الإعداد في بيئتك. المكوّن View يعيد وسم html كاملًا، و c.html يعرضه. وأبسط من ذلك: أعد كائن Response خامًا، وستحصل على الردّ كما هو.",
+      "duration": 29.6,
+      "item_px": 36,
+      "item_pad": 12,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hono-gsb-p07",
+      "kicker": "الوسائط والمهايئات",
+      "kicker_en": "Middleware and adapters",
+      "title": "وسيط بسطر واحد",
+      "title_en": "Middleware in one line",
+      "title_px": 88,
+      "narration": "ثم تأتي الوسائط.",
+      "duration": 2.1,
+      "item_px": 36,
+      "item_pad": 24,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hono-gsb-p08",
+      "kicker": "الوسائط والمهايئات",
+      "kicker_en": "Middleware and adapters",
+      "title": "وسيط بسطر واحد",
+      "title_en": "Middleware in one line",
+      "title_px": 88,
+      "items": [
+        "Bearer و JWT و CORS و ETag مدمجة",
+        "الملفات الثابتة و WebSocket في حزم adapters"
+      ],
+      "code_caption": "حماية المسارات تحت admin",
+      "code": "import { basicAuth } from 'hono/basic-auth'\n\napp.use('/admin/*', basicAuth({\n  username: 'admin',\n  password: 'secret',\n}))",
+      "narration": "سطر واحد يضيف Basic Authentication على كل المسارات تحت admin، عبر basicAuth المستوردة من hono/basic-auth. وهناك وسائط مدمجة أخرى مثل Bearer و JWT و CORS و ETag، ووسائط خارجية مثل GraphQL و Firebase، ويمكنك كتابة وسيطك. وما يعتمد على المنصة، مثل الملفات الثابتة و WebSocket، يأتي في حزم منفصلة تسمى adapters، مثل @hono/cloudflare-workers.",
+      "duration": 38.6,
+      "item_px": 36,
+      "item_pad": 12,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "takeaway",
+      "id": "hono-gsb-p09",
+      "eyebrow": "خلاصة الدرس",
+      "eyebrow_en": "What stays with you",
+      "title": "قالب واحد، ملف واحد",
+      "title_en": "One template, one file",
+      "title_px": 92,
+      "items": [
+        "القالب يجهّز المشروع بأمر واحد",
+        "app.get و c.text و c.json هي الأساس",
+        "c.req للطلب و c.header للاستجابة",
+        "الوسائط والـ adapters عند الحاجة فقط"
+      ],
+      "note": "التالي: صفحة المنصة التي تختارها.",
+      "narration": "خلاصة الدرس: قالب واحد يجهّز المشروع، وملف واحد فيه تطبيق كامل. app.get و c.text و c.json هي الأساس، و c.req للطلب و c.header للاستجابة. والوسائط والـ adapters تأتي عند الحاجة إلى ميزة خاصة ببيئة. بهذا تكون جاهزًا للانتقال إلى المنصة التي تختارها.",
+      "duration": 35.87,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "hono-gsb-p10",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "بيئة تشغيل JavaScript على الحافة",
+      "title_en": "Cloudflare Workers",
+      "url": "/book/hono/getting-started/cloudflare-workers/",
+      "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+      "narration": "في الصفحة التالية ننتقل إلى بيئة تشغيل JavaScript على الحافة.",
+      "duration": 4.941,
+      "reveal_at": "auto"
+    }
+  ]
 }

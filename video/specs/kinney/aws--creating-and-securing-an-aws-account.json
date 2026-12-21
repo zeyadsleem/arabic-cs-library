@@ -97,7 +97,6 @@
       "title": "نموذج IAM الذهني",
       "title_en": "The IAM Mental Model",
       "title_px": 88,
-      "byline": "القسم التالي · نموذج IAM الذهني",
       "url": "/book/kinney/aws/iam-mental-model/",
       "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
       "narration": "في الصفحة التالية: نموذج IAM الذهني، أي كيف تُفكّر في المستخدمين والدوارات والسياسات.",

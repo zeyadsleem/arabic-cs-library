@@ -92,7 +92,6 @@
    "title": "التحقق من واجهتك باستخدام OpenAPI",
    "title_en": "Validating Your API with OpenAPI",
    "title_px": 88,
-   "byline": "القسم التالي · التحقق من واجهتك باستخدام OpenAPI",
    "url": "/book/kinney/full-stack-typescript/validating-your-api-openapi/",
    "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "للتحقق من الواجهة نفسها بالمواصفة، انتقل إلى التحقق من واجهتك باستخدام OpenAPI.",

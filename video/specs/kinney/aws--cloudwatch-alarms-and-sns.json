@@ -95,7 +95,6 @@
    "title": "تتبّع الطلبات عبر الخدمات",
    "title_en": "Tracing Requests Across Services",
    "title_px": 88,
-   "byline": "القسم التالي · تتبّع الطلبات عبر الخدمات",
    "url": "/book/kinney/aws/tracing-requests-across-services/",
    "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي ننتقل إلى تتبّع الطلبات عبر الخدمات.",

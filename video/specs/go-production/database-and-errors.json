@@ -150,7 +150,6 @@
    "title": "التتبّع والاتصال بقاعدة البيانات والترحيلات",
    "title_en": "Tracing, Database Connection and Migrations",
    "title_px": 80,
-   "byline": "القسم التالي · التتبّع والاتصال بقاعدة البيانات والترحيلات",
    "url": "/book/go-production/go/tracing-jobs-email",
    "note": "Production grade Go from scratch — Sriniously (YouTube playlist) (المصدر لا يذكر ترخيصًا)",
    "id": "go-production-database-and-errors-p07",

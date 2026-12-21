@@ -191,7 +191,6 @@
    "title": "العقد كفحص في خط البناء",
    "title_en": "The contract as a build check",
    "title_px": 56,
-   "byline": "القسم التالي · العقد كفحص في خط البناء",
    "url": "/book/backend-first-principles/openapi/contract-in-ci/",
    "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي يصير العقد فحصًا: ست مراحل تتفّرع من ملف واحد، وكل واحدة تفشل بصوت عالٍ إن خالف أحد الملف.",

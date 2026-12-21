@@ -97,7 +97,6 @@
       "title": "الاختبار داخل المصدر",
       "title_en": "In-Source Testing",
       "title_px": 88,
-      "byline": "القسم التالي · الاختبار داخل المصدر",
       "url": "/book/kinney/testing/in-source-testing/",
       "note": "Introduction to Testing — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
       "narration": "في الصفحة التالية: الاختبار داخل المصدر، أي حين يوضع الاختبار بجوار الشيفرة التي يقيسها.",

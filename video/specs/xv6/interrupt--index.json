@@ -126,7 +126,6 @@
    "eyebrow_en": "Next",
    "title": "القفل",
    "title_en": "Locking",
-   "byline": "الفصل السابع",
    "url": "/book/xv6/lock/index/",
    "note": "xv6 — نظام يونكس تعليمي — Russ Cox, Frans Kaashoek and Robert Morris (MIT) · الترجمة العربية · opensource.org/licenses/MIT",
    "narration": "في الفصل التالي الأقفال نفسها: كيف تمنع خيطين من إفساد بنية واحدة؟",

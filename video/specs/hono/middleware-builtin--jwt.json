@@ -89,7 +89,6 @@
    "eyebrow_en": "Next",
    "title": "برمجية وسيطة للتسجيل",
    "title_en": "Logger Middleware",
-   "byline": "الفيديو الثلاثون · برمجية وسيطة للتسجيل",
    "url": "/book/hono/middleware-builtin/logger/",
    "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
    "narration": "ثم ننتقل إلى وسيط السجلات.",

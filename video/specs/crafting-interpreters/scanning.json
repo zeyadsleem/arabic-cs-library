@@ -173,7 +173,6 @@
    "title": "التحليل المعجمي عند الطلب",
    "title_en": "Scanning on Demand",
    "title_px": 96,
-   "byline": "الفصل السادس · التحليل المعجمي عند الطلب",
    "url": "/book/crafting-interpreters/scanning-on-demand/index",
    "note": "Crafting Interpreters — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
    "narration": "ثم ننتقل إلى النسخة الثانية: المحلّل المعجمي نفسه، لكن هذه المرّة على الطلب وفي C.",

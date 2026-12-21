@@ -1,108 +1,108 @@
 {
- "id": "kinney/react-typescript--compound-components-and-slots-typing",
- "book": "kinney",
- "title": "Compound Components and Slots Typing (أنواع المكوّنات المركّبة والخانات)",
- "head_left": "React with TypeScript (React مع TypeScript)",
- "head_right": "Lecture 10 of 16 (المحاضرة 10 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/kinney/react-typescript--compound-components-and-slots-typing.md",
-  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "kinney-react-typescript-compound-components-and-slots-typing-p01",
-   "kicker": "مكوّنات تعمل معًا",
-   "kicker_en": "Components that work together",
-   "title": "الأصل يدير والفرع يعرض",
-   "title_en": "Parent holds, children render",
-   "items": [
-    "الأصل يدير الحالة المشتركة",
-    "والفرع يعرض بحسب ما يستقبله",
-    "كالقائمة وخياراتها"
-   ],
-   "narration": "المكوّنات المركّبة نمط أنيق في React: مجموعة مكوّنات مصمّمة لتعمل معًا، فيدير الأصل الحالة المشتركة، وتتولّى الفروع منطق عرضها بحسب ما تستقبله. والمثال الأصلي في HTML هو قائمة الاختيار وخياراتها، لكن التصميم هنا بيدك لا بيد المتصفّح.",
-   "duration": 23.1,
-   "reveal_at": "auto"
+  "id": "kinney/react-typescript--compound-components-and-slots-typing",
+  "book": "kinney",
+  "title": "Compound Components and Slots Typing (أنواع المكوّنات المركّبة والخانات)",
+  "head_left": "React with TypeScript (React مع TypeScript)",
+  "head_right": "Lecture 10 of 16 (المحاضرة 10 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
   },
-  {
-   "template": "section",
-   "id": "kinney-react-typescript-compound-components-and-slots-typing-p02",
-   "kicker": "الواجهة بلا أنواع",
-   "kicker_en": "The untyped version",
-   "title": "ما ينكسر بلا أنواع",
-   "title_en": "What breaks without types",
-   "items": [
-    "الأصل يمرّر أي شيء",
-    "والفرع قد لا يستقبل ما يتوقّعه",
-    "ولا ضمان على شكل البيانات"
-   ],
-   "narration": "النسخة التي تُكتب بلا أنواع تعمل، لكنها لا تضمن شيئًا: الأصل يستطيع تمرير أي قيمة إلى أبنائه، والفرع قد لا يستقبل الخصائص التي يتوقّعها فينكسر في وقت التشغيل، ولا ضمان على شكل البيانات المارّة بينهما. وأمان الأنواع هنا يعني أن يكتب الأصل عقد ما يمرّره صراحةً.",
-   "duration": 28.8,
-   "reveal_at": "auto",
-   "code": "<Menu>\n  <MenuItem onSelect={pick}>فتح</MenuItem>\n</Menu>",
-   "code_caption": "العقد بين الأصل والفرع كما يُكتب"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "kinney-react-typescript-compound-components-and-slots-typing-p03",
-   "kicker": "السياق",
-   "kicker_en": "Context",
-   "title": "السياق بدل استنساخ العناصر",
-   "title_en": "Context instead of cloning",
-   "items": [
-    "السياق يحمل ما يحتاجه الفرع",
-    "ويغني عن cloneElement",
-    "ويحفظ تمرير المراجع"
-   ],
-   "narration": "الطريقة النظيفة أن يحمل السياق ما تحتاجه الفروع بدل استنساخ العناصر. فاستخدام السياق يغني عن استنساخ العنصر الواحد، وهو استنساخ يسبّب مشكلات مع TypeScript ولا يحافظ على تمرير المراجع، فينكسر ما يبدو أنه يعمل حين يحتاج أحدهم إلى مرجع لعنصر داخلي.",
-   "duration": 25.6,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/kinney/react-typescript--compound-components-and-slots-typing.md",
+    "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
   },
-  {
-   "template": "section",
-   "id": "kinney-react-typescript-compound-components-and-slots-typing-p04",
-   "kicker": "الخانات",
-   "kicker_en": "Slots",
-   "title": "خصائص تصيير للتحكّم",
-   "title_en": "Render props for control",
-   "items": [
-    "خانة تُمرَّر كدالة تصيير",
-    "فيحدّد المستخدم شكل العرض",
-    "ويبقى النوع صريحًا"
-   ],
-   "narration": "لمن يريد تحكّمًا أكبر في العرض تُضاف خصائص الخانات: يمرّر المستخدم دالة تصيير يتولّاها المكوّن في موضع معيّن، فيحدّد شكل ذلك الجزء من الخارج ويبقى نوعه صريحًا. وبهذا يجمع النمط بين بنية يفرضها الأصل وحرية يملكها المستخدم.",
-   "duration": 23.1,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "kinney-react-typescript-compound-components-and-slots-typing-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "",
-   "title_en": "forwardRef, memo, and displayName",
-   "title_px": 80,
-   "byline": "القسم التالي · forwardRef",
-   "url": "/book/kinney/react-typescript/forwardref-memo-and-displayname/",
-   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "narration": "في القسم التالي ننتقل إلى forwardRef و memo و displayName مع الأنواع.",
-   "reveal_at": "auto",
-   "duration": 14
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-react-typescript-compound-components-and-slots-typing-p01",
+      "kicker": "مكوّنات تعمل معًا",
+      "kicker_en": "Components that work together",
+      "title": "الأصل يدير والفرع يعرض",
+      "title_en": "Parent holds, children render",
+      "items": [
+        "الأصل يدير الحالة المشتركة",
+        "والفرع يعرض بحسب ما يستقبله",
+        "كالقائمة وخياراتها"
+      ],
+      "narration": "المكوّنات المركّبة نمط أنيق في React: مجموعة مكوّنات مصمّمة لتعمل معًا، فيدير الأصل الحالة المشتركة، وتتولّى الفروع منطق عرضها بحسب ما تستقبله. والمثال الأصلي في HTML هو قائمة الاختيار وخياراتها، لكن التصميم هنا بيدك لا بيد المتصفّح.",
+      "duration": 23.1,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-react-typescript-compound-components-and-slots-typing-p02",
+      "kicker": "الواجهة بلا أنواع",
+      "kicker_en": "The untyped version",
+      "title": "ما ينكسر بلا أنواع",
+      "title_en": "What breaks without types",
+      "items": [
+        "الأصل يمرّر أي شيء",
+        "والفرع قد لا يستقبل ما يتوقّعه",
+        "ولا ضمان على شكل البيانات"
+      ],
+      "narration": "النسخة التي تُكتب بلا أنواع تعمل، لكنها لا تضمن شيئًا: الأصل يستطيع تمرير أي قيمة إلى أبنائه، والفرع قد لا يستقبل الخصائص التي يتوقّعها فينكسر في وقت التشغيل، ولا ضمان على شكل البيانات المارّة بينهما. وأمان الأنواع هنا يعني أن يكتب الأصل عقد ما يمرّره صراحةً.",
+      "duration": 28.8,
+      "reveal_at": "auto",
+      "code": "<Menu>\n  <MenuItem onSelect={pick}>فتح</MenuItem>\n</Menu>",
+      "code_caption": "العقد بين الأصل والفرع كما يُكتب"
+    },
+    {
+      "template": "section",
+      "id": "kinney-react-typescript-compound-components-and-slots-typing-p03",
+      "kicker": "السياق",
+      "kicker_en": "Context",
+      "title": "السياق بدل استنساخ العناصر",
+      "title_en": "Context instead of cloning",
+      "items": [
+        "السياق يحمل ما يحتاجه الفرع",
+        "ويغني عن cloneElement",
+        "ويحفظ تمرير المراجع"
+      ],
+      "narration": "الطريقة النظيفة أن يحمل السياق ما تحتاجه الفروع بدل استنساخ العناصر. فاستخدام السياق يغني عن استنساخ العنصر الواحد، وهو استنساخ يسبّب مشكلات مع TypeScript ولا يحافظ على تمرير المراجع، فينكسر ما يبدو أنه يعمل حين يحتاج أحدهم إلى مرجع لعنصر داخلي.",
+      "duration": 25.6,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-react-typescript-compound-components-and-slots-typing-p04",
+      "kicker": "الخانات",
+      "kicker_en": "Slots",
+      "title": "خصائص تصيير للتحكّم",
+      "title_en": "Render props for control",
+      "items": [
+        "خانة تُمرَّر كدالة تصيير",
+        "فيحدّد المستخدم شكل العرض",
+        "ويبقى النوع صريحًا"
+      ],
+      "narration": "لمن يريد تحكّمًا أكبر في العرض تُضاف خصائص الخانات: يمرّر المستخدم دالة تصيير يتولّاها المكوّن في موضع معيّن، فيحدّد شكل ذلك الجزء من الخارج ويبقى نوعه صريحًا. وبهذا يجمع النمط بين بنية يفرضها الأصل وحرية يملكها المستخدم.",
+      "duration": 23.1,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-react-typescript-compound-components-and-slots-typing-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "forwardRef و memo و displayName",
+      "title_en": "forwardRef, memo, and displayName",
+      "title_px": 80,
+      "byline": "forwardRef",
+      "url": "/book/kinney/react-typescript/forwardref-memo-and-displayname/",
+      "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "في القسم التالي ننتقل إلى forwardRef و memo و displayName مع الأنواع.",
+      "reveal_at": "auto",
+      "duration": 14
+    }
+  ]
 }

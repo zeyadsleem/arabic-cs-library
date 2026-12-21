@@ -150,7 +150,6 @@
    "title": "الإعدادات وقاعدة البيانات والتسجيل",
    "title_en": "Configuration, Database and Logging",
    "title_px": 80,
-   "byline": "القسم التالي · الإعدادات وقاعدة البيانات والتسجيل",
    "url": "/book/go-production/go/database-and-errors",
    "note": "Production grade Go from scratch — Sriniously (YouTube playlist) (المصدر لا يذكر ترخيصًا)",
    "id": "go-production-project-setup-p07",

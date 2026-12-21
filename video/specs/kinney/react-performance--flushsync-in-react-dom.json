@@ -96,7 +96,6 @@
       "title": "أنماط تسريع GPU",
       "title_en": "GPU Acceleration Patterns",
       "title_px": 62,
-      "byline": "القسم التالي · أنماط تسريع GPU",
       "url": "/book/kinney/react-performance/gpu-acceleration-patterns/",
       "note": "React Performance — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
       "narration": "من التحكّم الدقيق في التوقيت إلى نقل العمل الثقيل: أنماط تسريع الرسوميات.",

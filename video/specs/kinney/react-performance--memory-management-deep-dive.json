@@ -95,7 +95,6 @@
    "title": "أداء الواجهات المصغّرة",
    "title_en": "Micro-Frontend Performance",
    "title_px": 88,
-   "byline": "القسم التالي · أداء الواجهات المصغّرة",
    "url": "/book/kinney/react-performance/micro-frontend-performance/",
    "note": "React Performance — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي ننتقل إلى أداء الواجهات المصغّرة.",

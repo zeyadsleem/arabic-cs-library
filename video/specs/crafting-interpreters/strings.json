@@ -173,7 +173,6 @@
    "title": "الدوال",
    "title_en": "Functions",
    "title_px": 96,
-   "byline": "الفصل التاسع عشر · الدوال",
    "url": "/book/crafting-interpreters/functions/index",
    "note": "Crafting Interpreters — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
    "narration": "ثم نضيف ما يجعل الشيفرة تُنظَّم: الدوالّ، وكيف تُصرَّف وتُستدعى.",

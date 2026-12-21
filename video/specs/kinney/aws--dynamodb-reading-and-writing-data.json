@@ -97,7 +97,6 @@
       "title": "الاستعلام والمسح الضوئي في DynamoDB",
       "title_en": "Querying and Scanning",
       "title_px": 88,
-      "byline": "القسم التالي · الاستعلام والمسح الضوئي في DynamoDB",
       "url": "/book/kinney/aws/dynamodb-querying-and-scanning/",
       "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
       "narration": "في الصفحة التالية: الاستعلام والمسح الضوئي، أي كيف تقرأ أكثر من عنصر واحد.",

@@ -89,7 +89,6 @@
    "eyebrow_en": "Next",
    "title": "أتممت الكتاب",
    "title_en": "You finished the book",
-   "byline": "PostgreSQL Internals",
    "url": "/book/postgres-internals/",
    "note": "The Internals of PostgreSQL — Hironobu Suzuki (كل الحقوق محفوظة)",
    "narration": "بهذا يكتمل الكتاب: من العنقود والصفحة إلى الاستعلام والنسخ المتماثل.",

@@ -179,7 +179,6 @@
       "title": "أجهزة الإدخال والإخراج",
       "title_en": "I/O devices",
       "title_px": 96,
-      "byline": "الفصل السادس والثلاثون · أجهزة الإدخال والإخراج",
       "url": "/book/ostep/file-devices/index/",
       "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
       "narration": "بهذا فُتح قسم الاستمرارية على مثال وثلاث قواعد. ونبدأه من الأسفل، من الجهاز نفسه، أي من أجهزة الإدخال والإخراج وكيف يكلّمها نظام التشغيل.",

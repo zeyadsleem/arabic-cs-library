@@ -96,7 +96,6 @@
       "title": "أداء useActionState",
       "title_en": "useActionState Performance",
       "title_px": 62,
-      "byline": "القسم التالي · أداء useActionState",
       "url": "/book/kinney/react-performance/useactionstate-performance/",
       "note": "React Performance — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
       "narration": "ثم ننتقل من الانتقالات إلى حالة الإجراء وأدائها.",

@@ -110,7 +110,6 @@
    "eyebrow_en": "Next",
    "title": "الخلاصة",
    "title_en": "Summary",
-   "byline": "الفصل الثالث عشر",
    "url": "/book/xv6/sum/index/",
    "note": "xv6 — نظام يونكس تعليمي — Russ Cox, Frans Kaashoek and Robert Morris (MIT) · الترجمة العربية · opensource.org/licenses/MIT",
    "narration": "في الفصل الأخير الخلاصة: ماذا تعلّمنا من نظام كامل؟",

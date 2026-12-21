@@ -134,7 +134,6 @@
       "title": "البرمجة الدالية",
       "title_en": "Functional Programming",
       "title_px": 84,
-      "byline": "الجزء 12 · القسم الثالث · البرمجة الدالية",
       "url": "/book/mooc/part-12/3-functional-programming/",
       "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
       "narration": "في الصفحة التالية تمرّ الدوال قيمًا: map و filter والدوال المجهولة.",

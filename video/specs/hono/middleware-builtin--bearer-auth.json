@@ -89,7 +89,6 @@
    "eyebrow_en": "Next",
    "title": "البرمجية الوسيطة Body Limit",
    "title_en": "Body Limit Middleware",
-   "byline": "الفيديو الثاني والثلاثون · البرمجية الوسيطة Body Limit",
    "url": "/book/hono/middleware-builtin/body-limit/",
    "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
    "narration": "ثم ننتقل إلى وسيط حدّ حجم الجسم.",

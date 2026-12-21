@@ -81,7 +81,6 @@
       "title": "وسيط تقييد IP",
       "title_en": "IP Restriction",
       "title_px": 96,
-      "byline": "الصفحة التالية · تقييد العناوين",
       "url": "/book/hono/middleware-builtin/ip-restriction/",
       "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
       "reveal_at": "auto",

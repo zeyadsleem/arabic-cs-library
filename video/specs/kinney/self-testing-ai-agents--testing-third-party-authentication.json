@@ -96,7 +96,6 @@
       "title": "APIRequestContext: ما هو أبعد من حالة التخزين",
       "title_en": "APIRequestContext: Beyond Storage State",
       "title_px": 66,
-      "byline": "القسم التالي · APIRequestContext: ما هو أبعد من حالة التخزين",
       "url": "/book/kinney/self-testing-ai-agents/api-request-context-beyond-storage-state/",
       "note": "Self-Testing AI Agents — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
       "narration": "حين تصير الجلسة جاهزة، يأتي السؤال التالي: كيف تُهيّئ البيانات نفسها قبل الاختبار؟ الجواب في سياق طلبات API.",

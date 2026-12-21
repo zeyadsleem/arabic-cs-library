@@ -97,7 +97,6 @@
       "title": "التحكّم في الوصول إلى الأصل في S3",
       "title_en": "Origin Access Control for S3",
       "title_px": 88,
-      "byline": "القسم التالي · التحكّم في الوصول إلى الأصل في S3",
       "url": "/book/kinney/aws/origin-access-control-for-s3/",
       "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
       "narration": "في الصفحة التالية: التحكّم في الوصول إلى الأصل في S3، وهو ما يحوّل الرفض المقصود إلى وصول آمن.",

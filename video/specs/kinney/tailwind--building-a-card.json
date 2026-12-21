@@ -131,7 +131,6 @@
       "title": "بناء حقل نموذج",
       "title_en": "Building a Form Input",
       "title_px": 88,
-      "byline": "القسم التالي · بناء حقل نموذج",
       "url": "/book/kinney/tailwind/building-a-form-input/",
       "note": "Tailwind CSS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
       "narration": "بهذا اكتملت البطاقة. الصفحة التالية تنتقل من العرض إلى الإدخال، وتبني حقل نموذج.",

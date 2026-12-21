@@ -96,7 +96,6 @@
       "title": "محاكاة واجهات المتصفح البرمجية",
       "title_en": "Mocking Browser APIs",
       "title_px": 66,
-      "byline": "القسم التالي · محاكاة واجهات المتصفح البرمجية",
       "url": "/book/kinney/self-testing-ai-agents/mocking-browser-apis/",
       "note": "Self-Testing AI Agents — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
       "narration": "بعد الشبكة يأتي ما لا يمرّ بها أصلًا: واجهات المتصفّح نفسه، وكيف تُحاكى في الاختبار.",

@@ -97,7 +97,6 @@
       "title": "المصادقة باستخدام API Gateway",
       "title_en": "Authentication with API Gateway",
       "title_px": 88,
-      "byline": "القسم التالي · المصادقة باستخدام API Gateway",
       "url": "/book/kinney/aws/api-gateway-authentication/",
       "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
       "narration": "في الصفحة التالية: المصادقة باستخدام API Gateway، وكيف تُحمي الواجهة بعد أن صار لها عنوان.",

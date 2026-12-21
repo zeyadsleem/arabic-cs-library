@@ -95,7 +95,6 @@
    "title": "اختبار A/B على الحافة",
    "title_en": "A/B Testing at the Edge",
    "title_px": 88,
-   "byline": "القسم التالي · اختبار A/B على الحافة",
    "url": "/book/kinney/aws/ab-testing-at-the-edge/",
    "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي ننتقل إلى اختبار A/B على الحافة.",

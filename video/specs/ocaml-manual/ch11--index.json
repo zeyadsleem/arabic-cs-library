@@ -174,7 +174,6 @@
       "eyebrow_en": "Next",
       "title": "امتدادات اللغة",
       "title_en": "12 Language extensions",
-      "byline": "الفصل التالي · امتدادات اللغة",
       "url": "/book/ocaml-manual/ch12/index/",
       "note": "دليل لغة OCaml — Xavier Leroy, Damien Doligez, Alain Frisch, Jacques Garrigue, Didier Rémy, KC Sivaramakrishnan and Jérôme Vouillon, INRIA · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 4.0)",
       "narration": "في الفصل القادم ننتقل إلى امتدادات اللغة: ما يضيفه المترجم فوق اللغة القياسية، وكيف تُفعَّل.",

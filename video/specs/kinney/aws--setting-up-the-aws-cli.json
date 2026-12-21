@@ -92,7 +92,6 @@
    "title": "تمرين: سياسة IAM لبوت النشر",
    "title_en": "Exercise: IAM Policy for a Deploy Bot",
    "title_px": 88,
-   "byline": "القسم التالي · تمرين: سياسة IAM لبوت النشر",
    "url": "/book/kinney/aws/iam-policy-exercise/",
    "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي تمرين يكتب سياسة لبوت النشر: تمرين: سياسة IAM لبوت النشر.",

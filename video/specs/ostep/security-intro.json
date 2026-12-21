@@ -219,7 +219,6 @@
       "title": "المصادقة",
       "title_en": "Authentication",
       "title_px": 96,
-      "byline": "الفصل الرابع والخمسون · المصادقة",
       "url": "/book/ostep/security-authentication/index/",
       "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
       "narration": "بهذا عرفنا ما نحميه وبأي أهداف. ويبدأ الفصل التالي بالسؤال الذي يسبق كل حماية: من أنت، وكيف نتحقّق من أنك أنت؟",

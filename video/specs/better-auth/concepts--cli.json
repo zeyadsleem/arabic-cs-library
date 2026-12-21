@@ -146,7 +146,6 @@
       "title": "العميل",
       "title_en": "Client",
       "title_px": 96,
-      "byline": "الصفحة التالية · العميل",
       "url": "/book/better-auth/concepts/client/",
       "note": "Better Auth — مصادقة شاملة لـ TypeScript — Bereket Engida (MIT) · الترجمة العربية · github.com/better-auth/better-auth/blob/main/LICENSE",
       "id": "better-auth-concepts-cli-closing",

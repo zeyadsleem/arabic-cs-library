@@ -153,7 +153,6 @@
    "title": "حقن التبعيات وقاعدة البيانات والزمن",
    "title_en": "Dependency injection, the database and time",
    "title_px": 56,
-   "byline": "القسم التالي · حقن التبعيات وقاعدة البيانات والزمن",
    "url": "/book/backend-first-principles/testing/injection-db-and-time/",
    "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
    "narration": "القسم التالي: ماذا تخسر حين تستبدل قاعدة البيانات، وكيف تمرّر الزمن كما تمرّر أي تبعية.",

@@ -92,7 +92,6 @@
    "title": "استقرار هوية الخصائص",
    "title_en": "Prop Identity Stability",
    "title_px": 88,
-   "byline": "القسم التالي · استقرار هوية الخصائص",
    "url": "/book/kinney/react-performance/identity-stability-props/",
    "note": "React Performance — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "للتفصيل في أثر هوية الخصائص، انتقل إلى استقرار هوية الخصائص.",

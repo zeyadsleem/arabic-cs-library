@@ -62,7 +62,6 @@
    "eyebrow_en": "Next",
    "title": "أتممت الكتاب",
    "title_en": "You finished the book",
-   "byline": "الخلاصة",
    "url": "/book/xv6/",
    "note": "xv6 — نظام يونكس تعليمي — Russ Cox, Frans Kaashoek and Robert Morris (MIT) · الترجمة العربية · opensource.org/licenses/MIT",
    "narration": "أتممتَ الكتاب. الأفكار التي رأيتها في واجهة يونكس تمتدّ إلى تصميم أنظمة التشغيل الأخرى.",

@@ -92,7 +92,6 @@
    "title": "أدوار التنفيذ والأذونات",
    "title_en": "Execution Roles and Permissions",
    "title_px": 88,
-   "byline": "القسم التالي · أدوار التنفيذ والأذونات",
    "url": "/book/kinney/aws/lambda-execution-roles-and-permissions/",
    "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي من يستطيع أن تفعل دالتك ما تفعله: أدوار التنفيذ والأذونات.",

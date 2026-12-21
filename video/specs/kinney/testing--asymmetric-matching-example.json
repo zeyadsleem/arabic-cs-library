@@ -89,7 +89,6 @@
    "title": "اختبار المصادقة باستخدام Vitest",
    "title_en": "Testing Authentication with Vitest",
    "title_px": 88,
-   "byline": "القسم التالي · اختبار المصادقة باستخدام Vitest",
    "url": "/book/kinney/testing/authentication-example/",
    "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي اختبار المصادقة: اختبار المصادقة باستخدام Vitest.",

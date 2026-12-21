@@ -81,7 +81,6 @@
       "title": "قائمة الأحداث التي يمكنك إطلاقها",
       "title_en": "List of Events You Can Fire",
       "title_px": 88,
-      "byline": "القسم التالي · قائمة الأحداث التي يمكنك إطلاقها",
       "url": "/book/kinney/testing/fire-event-events/",
       "note": "Introduction to Testing — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
       "narration": "في الصفحة التالية: قائمة الأحداث التي يمكنك إطلاقها، أي كيف تُحاكى تفاعلات المستخدم في اختبار الواجهة.",

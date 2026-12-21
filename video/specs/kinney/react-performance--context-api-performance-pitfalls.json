@@ -95,7 +95,6 @@
    "title": "فصل الإجراءات عن الحالة: سياقان",
    "title_en": "Separating Actions from State: Two Contexts",
    "title_px": 88,
-   "byline": "القسم التالي · فصل الإجراءات عن الحالة: سياقان",
    "url": "/book/kinney/react-performance/separating-actions-from-state-two-contexts/",
    "note": "React Performance — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي ننتقل إلى فصل الإجراءات عن الحالة: سياقان.",

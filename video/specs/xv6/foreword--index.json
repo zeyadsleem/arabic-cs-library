@@ -78,7 +78,6 @@
    "eyebrow_en": "Next",
    "title": "واجهات نظام التشغيل",
    "title_en": "Operating system interfaces",
-   "byline": "الفصل الأول",
    "url": "/book/xv6/unix/index/",
    "note": "xv6 — نظام يونكس تعليمي — Russ Cox, Frans Kaashoek and Robert Morris (MIT) · الترجمة العربية · opensource.org/licenses/MIT",
    "narration": "في الفصل الأول نبدأ من الواجهة التي يراها البرنامج: نداءات النظام.",

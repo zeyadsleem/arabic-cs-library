@@ -104,7 +104,6 @@
    "eyebrow_en": "Next",
    "title": "Cloudflare Workers + Vite",
    "title_en": "Cloudflare Workers + Vite",
-   "byline": "الصفحة التالية · Cloudflare Workers + Vite",
    "url": "/book/hono/getting-started/cloudflare-workers-vite/",
    "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
    "narration": "ثم ننتقل إلى Workers مع Vite.",

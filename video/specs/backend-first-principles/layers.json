@@ -218,7 +218,6 @@
       "title_en": "Middleware and the request context",
       "title": "الوسائط وسياق الطلب",
       "title_px": 84,
-      "byline": "القسم التالي: ما يُنفَّذ في كل حدّ، وما يحمله الطلب معه",
       "url": "/book/backend-first-principles/layers/middlewares/",
       "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
       "reveal_at": 0,

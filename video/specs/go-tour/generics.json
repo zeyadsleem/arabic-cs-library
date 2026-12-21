@@ -138,7 +138,6 @@
       "title": "مسارات التنفيذ الخفيفة",
       "title_en": "Goroutines",
       "title_px": 96,
-      "byline": "الوحدة السابعة · التزامن",
       "url": "/book/go-tour/concurrency/index/",
       "note": "A Tour of Go — The Go Authors (BSD-3-Clause)",
       "narration": "بهذا تنتهي الوحدة السادسة. في التالية ننتقل إلى التزامن: مسارات التنفيذ الخفيفة والقنوات.",

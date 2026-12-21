@@ -97,7 +97,6 @@
       "title": "REST APIs مقابل HTTP APIs",
       "title_en": "REST APIs vs. HTTP APIs",
       "title_px": 88,
-      "byline": "القسم التالي · REST APIs مقابل HTTP APIs",
       "url": "/book/kinney/aws/rest-apis-vs-http-apis/",
       "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
       "narration": "في الصفحة التالية: الفرق بين واجهات REST وواجهات HTTP، وأي نوع تختار لطبقتك.",

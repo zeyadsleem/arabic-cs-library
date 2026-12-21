@@ -89,7 +89,6 @@
    "title": "واجهات التحميل المسبق للموارد",
    "title_en": "Resource Preloading APIs",
    "title_px": 88,
-   "byline": "القسم التالي · واجهات التحميل المسبق للموارد",
    "url": "/book/kinney/react-performance/resource-preloading-apis/",
    "note": "React Performance — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "للتحميل المسبق للموارد، انتقل إلى واجهات التحميل المسبق للموارد.",

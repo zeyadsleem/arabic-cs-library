@@ -174,7 +174,6 @@
    "eyebrow_en": "Next",
    "title": "نماذج الحوسبة المقيَّدة",
    "title_en": "Restricted computational models",
-   "byline": "نماذج الحوسبة المقيَّدة",
    "url": "/book/introtcs/lec_08a_restricted_models/index/",
    "note": "Introduction to Theoretical Computer Science — Boaz Barak (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
    "narration": "في الفصل القادم ننتقل إلى النماذج المقيَّدة: ما يحدث حين يُقيَّد النموذج، واكتمال تورينج بوصفه خللًا.",

@@ -92,7 +92,6 @@
    "title": "إضافة الأنواع إلى طلبات Express",
    "title_en": "Adding Types to Express Requests",
    "title_px": 88,
-   "byline": "القسم التالي · إضافة الأنواع إلى طلبات Express",
    "url": "/book/kinney/full-stack-typescript/adding-types-to-express/",
    "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "للانتقال إلى أنواع الطلبات في الخادم، انتقل إلى إضافة الأنواع إلى طلبات Express.",

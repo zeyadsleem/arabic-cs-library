@@ -95,7 +95,6 @@
       "title": "استراتيجية التحسين بالتجزئة",
       "title_en": "Hash Optimization Strategy",
       "title_px": 88,
-      "byline": "الفصل العاشر · استراتيجية التحسين بالتجزئة",
       "url": "/book/hello-algo/chapter_searching/replace_linear_by_hashing/",
       "note": "Hello Algo — krahets · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
       "narration": "في الصفحة التالية استراتيجية تُخفّض كلفة البحث: التجزئة.",

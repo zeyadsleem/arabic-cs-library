@@ -172,7 +172,6 @@
    "title": "الإصدارات والتغييرات الكاسرة",
    "title_en": "Versions and breaking changes",
    "title_px": 56,
-   "byline": "القسم التالي · الإصدارات والتغييرات الكاسرة",
    "url": "/book/backend-first-principles/openapi/versioning-and-evolution/",
    "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي يأتي ما يفرضه العقد: متى يتغيّر الملف تغييرًا يكسر عملاءه، وكيف يُنشر التغيير بلا كسر.",

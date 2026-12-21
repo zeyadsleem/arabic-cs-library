@@ -190,7 +190,6 @@
    "eyebrow_en": "Next",
    "title": "الحساب الاحتمالي",
    "title_en": "Probabilistic computation",
-   "byline": "الحساب الاحتمالي",
    "url": "/book/introtcs/lec_16_randomized_alg/index/",
    "note": "Introduction to Theoretical Computer Science — Boaz Barak (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
    "narration": "في الفصل القادم ننتقل إلى الحساب الاحتمالي: كيف تُستعمل العشوائية في خوارزميات تعطي نتائج جيّدة باحتمال عالٍ.",

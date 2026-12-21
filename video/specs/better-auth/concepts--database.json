@@ -146,7 +146,6 @@
       "title": "البريد الإلكتروني",
       "title_en": "Email",
       "title_px": 96,
-      "byline": "الصفحة التالية · البريد الإلكتروني",
       "url": "/book/better-auth/concepts/email/",
       "note": "Better Auth — مصادقة شاملة لـ TypeScript — Bereket Engida (MIT) · الترجمة العربية · github.com/better-auth/better-auth/blob/main/LICENSE",
       "id": "better-auth-concepts-database-closing",

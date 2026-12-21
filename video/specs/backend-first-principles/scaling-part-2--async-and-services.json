@@ -153,7 +153,6 @@
    "title": "الحجم المناسب: التوسيع التلقائي والدوال",
    "title_en": "Autoscaling, serverless and where to start",
    "title_px": 56,
-   "byline": "القسم التالي · الحجم المناسب: التوسيع التلقائي والدوال",
    "url": "/book/backend-first-principles/scaling-part-2/autoscaling-and-serverless/",
    "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي: كم نواة وكم ذاكرة؟ وكيف يتّبع الحجم الحمل بدل أن يُقدَّر بالتخمين.",

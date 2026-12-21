@@ -96,7 +96,6 @@
    "eyebrow_en": "Next",
    "title": "نظرة عامة على الجزء الثالث",
    "title_en": "Attachments models and DTOs",
-   "byline": "الدرس التالي · نظرة عامة على الجزء الثالث",
    "url": "/book/go-tasker/part3/index/",
    "note": "Production Ready Task Management Backend in Go — Sriniously ؛ الترجمة العربية: المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
    "narration": "بهذا ينتهي الجزء الثاني: المستودعات والخدمات والمعالجات والمسارات وعقد الواجهة. في الجزء الثالث نضيف المرفقات والبريد والمهام المجدولة.",

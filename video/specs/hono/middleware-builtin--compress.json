@@ -89,7 +89,6 @@
    "eyebrow_en": "Next",
    "title": "وسيط تخزين السياق",
    "title_en": "Context Storage Middleware",
-   "byline": "الفيديو السادس عشر · وسيط تخزين السياق",
    "url": "/book/hono/middleware-builtin/context-storage/",
    "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
    "narration": "ثم ننتقل إلى وسيط CORS.",

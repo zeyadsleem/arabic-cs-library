@@ -116,7 +116,6 @@
       "title": "دعم قارئات الشاشة",
       "title_en": "Screen Reader Support",
       "title_px": 88,
-      "byline": "القسم التالي · دعم قارئات الشاشة",
       "url": "/book/kinney/tailwind/screen-reader-support/",
       "note": "Tailwind CSS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
       "narration": "بهذا نعرف كيف تُربط الأنماط بحالة ARIA. الصفحة التالية تجمع أدوات دعم قارئات الشاشة.",

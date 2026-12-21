@@ -214,7 +214,6 @@
       "title": "تنظيم نظام التشغيل",
       "title_en": "Operating system organization",
       "title_px": 96,
-      "byline": "الفصل الثاني",
       "url": "/book/xv6/first/index/",
       "note": "xv6 — نظام يونكس تعليمي — Russ Cox, Frans Kaashoek and Robert Morris (MIT) · الترجمة العربية · opensource.org/licenses/MIT",
       "reveal_at": "auto",

@@ -95,7 +95,6 @@
    "title": "المستودعات الموحّدة وأنواع واجهة المستخدم المشتركة",
    "title_en": "Install all dependencies",
    "title_px": 88,
-   "byline": "القسم التالي · المستودعات الموحّدة وأنواع واجهة المستخدم المشتركة",
    "url": "/book/kinney/react-typescript/monorepos-and-shared-ui-types/",
    "note": "React with TypeScript — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي ننتقل إلى المستودعات الموحّدة وأنواع واجهة المستخدم المشتركة.",

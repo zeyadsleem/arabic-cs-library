@@ -142,7 +142,6 @@
    "eyebrow_en": "Next",
    "title": "كائن النوع",
    "title_en": "Intent",
-   "byline": "كائن النوع",
    "url": "/book/game-programming-patterns/type-object/index/",
    "note": "أنماط برمجة الألعاب — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · الترجمة العربية · creativecommons.org/licenses/by-nc-nd/4.0",
    "narration": "في الفصل القادم ننتقل إلى كائن النوع: كيف تُضاف أنواع جديدة بلا أصناف جديدة.",

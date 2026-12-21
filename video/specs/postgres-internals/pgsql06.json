@@ -119,7 +119,6 @@
    "eyebrow_en": "Next",
    "title": "الصفوف المكتفية بالكومة (HOT)",
    "title_en": "Heap Only Tuple (HOT)",
-   "byline": "الصفوف المكتفية بالكومة (HOT)",
    "url": "/book/postgres-internals/pgsql07/index/",
    "note": "The Internals of PostgreSQL — Hironobu Suzuki (كل الحقوق محفوظة)",
    "narration": "ثم ننتقل إلى الصفوف المكتفية بالكومة.",

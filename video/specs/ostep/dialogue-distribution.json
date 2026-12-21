@@ -162,7 +162,6 @@
       "title": "الأنظمة الموزّعة",
       "title_en": "Distributed systems",
       "title_px": 96,
-      "byline": "الفصل الثامن والأربعون · الأنظمة الموزّعة",
       "url": "/book/ostep/dist-intro/index/",
       "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
       "narration": "بهذا يُفتح الباب على الأنظمة الموزّعة. ويبدأ الفصل التالي بالسؤال الأول: ما الذي يجعل جهازًا بعيدًا مختلفًا عن جهاز على مكتبك؟",

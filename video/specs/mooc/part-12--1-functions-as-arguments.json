@@ -214,7 +214,6 @@
       "title": "المولّدات",
       "title_en": "Generators",
       "title_px": 84,
-      "byline": "الجزء 12 · القسم الثاني · المولّدات",
       "url": "/book/mooc/part-12/2-generators/",
       "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
       "narration": "الآن تعرف كيف تمرّر دالة إلى دالة أخرى. في القسم التالي ننتقل إلى المولّدات، ونرى كيف تنتج دالة قيمها واحدة بعد أخرى بدل أن تبني القائمة كلها في الذاكرة.",

@@ -89,7 +89,6 @@
    "eyebrow_en": "Next",
    "title": "مدير المخزن المؤقت",
    "title_en": "Buffer Manager",
-   "byline": "مدير المخزن المؤقت",
    "url": "/book/postgres-internals/pgsql08/index/",
    "note": "The Internals of PostgreSQL — Hironobu Suzuki (كل الحقوق محفوظة)",
    "narration": "ثم ننتقل إلى مدير المخزن المؤقت.",

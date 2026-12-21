@@ -89,7 +89,6 @@
    "title": "البدء البارد والأداء",
    "title_en": "Cold Starts and Performance",
    "title_px": 88,
-   "byline": "القسم التالي · البدء البارد والأداء",
    "url": "/book/kinney/aws/lambda-cold-starts-and-performance/",
    "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي أثر هذه الإعدادات على زمن البدء: البدء البارد والأداء.",

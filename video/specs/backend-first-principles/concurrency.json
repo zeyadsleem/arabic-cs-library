@@ -192,7 +192,6 @@
    "title_en": "Threads: what the OS does for you",
    "title": "الخيوط",
    "title_px": 104,
-   "byline": "القسم التالي: الخيوط وما يفعله نظام التشغيل نيابةً عنك",
    "url": "/book/backend-first-principles/concurrency/threads/",
    "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
    "reveal_at": 0,

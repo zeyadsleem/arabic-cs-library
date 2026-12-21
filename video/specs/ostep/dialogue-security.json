@@ -162,7 +162,6 @@
       "title": "مقدمة في الأمن",
       "title_en": "Introduction to security",
       "title_px": 96,
-      "byline": "الفصل الثالث والخمسون · مقدمة في الأمن",
       "url": "/book/ostep/security-intro/index/",
       "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
       "narration": "بهذا يُفتح باب الأمن على خصم حقيقي. ويبدأ الفصل التالي من أوله: ما الأصول التي نحميها، ومن الذي نهتم بأمره، وكيف نفكّر في الخصم قبل أن نفكّر في الحل.",

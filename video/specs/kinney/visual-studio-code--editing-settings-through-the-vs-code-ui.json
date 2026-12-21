@@ -95,7 +95,6 @@
    "title": "تحرير الإعدادات عبر JSON",
    "title_en": "Editing Settings via JSON",
    "title_px": 88,
-   "byline": "القسم التالي · تحرير الإعدادات عبر JSON",
    "url": "/book/kinney/visual-studio-code/editing-settings-through-json/",
    "note": "Visual Studio Code — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي ننتقل إلى تحرير الإعدادات عبر JSON.",

@@ -108,7 +108,6 @@
    "title": "أمان الأنواع مقابل التحقّق في وقت التشغيل",
    "title_en": "Type Safety vs. Runtime Validation",
    "title_px": 88,
-   "byline": "القسم التالي · أمان الأنواع مقابل التحقّق في وقت التشغيل",
    "url": "/book/kinney/full-stack-typescript/type-safety-vs-runtime-validation/",
    "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "للمقارنة بين أمان الأنواع والتحقق في وقت التشغيل، انتقل إلى أمان الأنواع مقابل التحقّق في وقت التشغيل.",

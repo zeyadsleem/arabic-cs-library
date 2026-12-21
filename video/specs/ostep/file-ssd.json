@@ -240,7 +240,6 @@
       "title": "سلامة البيانات وحمايتها",
       "title_en": "Chapter 45 Data Integrity and Protection",
       "title_px": 96,
-      "byline": "الفصل الخامس والأربعون · سلامة البيانات وحمايتها",
       "url": "/book/ostep/file-integrity/index/",
       "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
       "narration": "بقيت مسألة واحدة: القرص يعدنا بأن ما كتبناه سيُقرأ كما هو. والسؤال التالي: كيف يتحقق نظام التخزين من أن البيانات لم تتلف وهي ساكنة على القرص؟",

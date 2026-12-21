@@ -235,7 +235,6 @@
    "title": "بنتا GROUP BY و HAVING بالتفصيل",
    "title_en": "The GROUP BY and HAVING clauses in detail",
    "title_px": 84,
-   "byline": "الفصل العاشر · بنتا GROUP BY و HAVING بالتفصيل",
    "url": "/book/database-foundations/sql-groupby-having/index/",
    "note": "Database Foundations — Steven Engels, Jan Van Hee and Bram Van Impe (المصدر لا يذكر ترخيصًا)",
    "narration": "وفي الفصل العاشر نجمّع الصفوف في مجموعات، ونحسب لكل مجموعة، ونفلتر المجموعات نفسها لا الصفوف.",

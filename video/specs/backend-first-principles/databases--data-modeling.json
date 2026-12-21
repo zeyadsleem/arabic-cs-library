@@ -134,7 +134,6 @@
    "title_en": "Postgres and the types that fit",
    "title": "Postgres والأنواع التي تناسبها",
    "title_px": 96,
-   "byline": "القسم التالي: الجداول والأنواع، اختيار الحقل الصحيح",
    "url": "/book/backend-first-principles/databases/postgres-and-types/",
    "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
    "reveal_at": 0,

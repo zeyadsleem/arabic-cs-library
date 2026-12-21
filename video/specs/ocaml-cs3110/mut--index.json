@@ -128,7 +128,6 @@
       "eyebrow_en": "Next",
       "title": "التزامن",
       "title_en": "Concurrency",
-      "byline": "التزامن",
       "url": "/book/ocaml-cs3110/conc/index/",
       "note": "Cornell CS 3110 (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
       "narration": "في الفصل التالي التزامن: عدّة خيوط تنفّذ معًا.",

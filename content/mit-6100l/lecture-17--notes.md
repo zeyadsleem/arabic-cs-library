@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-17
 slug: notes
 lang: ar
-title: "Python classes (المحاضرة 17: الأصناف في Python)"
+title: "Lecture 17: Python Classes (المحاضرة 17: الأصناف في بايثون)"
 ---
 
 ## Sources, attribution and license (المصادر والنسبة والترخيص)

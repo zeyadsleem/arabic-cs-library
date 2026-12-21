@@ -94,7 +94,6 @@
    "eyebrow_en": "Next",
    "title": "استخدام دوال النوافذ لترقيم فعّال",
    "title_en": "Using Window Functions for Efficient Pagination",
-   "byline": "استخدام دوال النوافذ لترقيم فعّال",
    "url": "/book/use-the-index-luke/sql-partial-results-window-functions/index/",
    "note": "Use The Index, Luke — use-the-index-luke.com (كل الحقوق محفوظة — Markus Winand) · هذه ترجمة عربية غير رسمية",
    "narration": "بهذا نغلق درس التنقّل عبر الصفحات. وفي الصفحة التالية ننتقل إلى طريقة أخرى للترقيم: دوال النوافذ، ومتى تكون فعّالة فعلًا.",

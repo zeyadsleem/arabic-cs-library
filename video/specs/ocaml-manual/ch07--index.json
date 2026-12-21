@@ -94,7 +94,6 @@
       "eyebrow_en": "Next",
       "title": "أمثلة متقدّمة بالأصناف والوحدات",
       "title_en": "8 Advanced examples with classes and modules",
-      "byline": "الفصل التالي · أمثلة متقدّمة بالأصناف والوحدات",
       "url": "/book/ocaml-manual/ch08/index/",
       "note": "دليل لغة OCaml — Xavier Leroy, Damien Doligez, Alain Frisch, Jacques Garrigue, Didier Rémy, KC Sivaramakrishnan and Jérôme Vouillon, INRIA · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 4.0)",
       "narration": "في الفصل القادم ننتقل إلى أمثلة موسّعة تجمع الأصناف والوحدات: حسابات مصرفية، ووحدات على هيئة أصناف، ونمط الموضوع والمراقب.",

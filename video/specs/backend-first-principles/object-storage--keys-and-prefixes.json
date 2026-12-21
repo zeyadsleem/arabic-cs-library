@@ -153,7 +153,6 @@
    "title": "المتانة والاتساق",
    "title_en": "Durability, erasure coding and strong consistency",
    "title_px": 56,
-   "byline": "القسم التالي · المتانة والاتساق",
    "url": "/book/backend-first-principles/object-storage/consistency-and-durability/",
    "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي يأتي الوعد الذي تبنيه على هذا التخزين: متانة بتسعة أرقام، واتساق تعرف به ماذا ترى بعد أن تكتب.",

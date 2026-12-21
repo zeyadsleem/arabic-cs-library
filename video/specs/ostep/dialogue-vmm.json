@@ -154,7 +154,6 @@
       "title": "مراقبات الآلات الافتراضية",
       "title_en": "Virtual machine monitors",
       "title_px": 96,
-      "byline": "مراقبات الآلات الافتراضية",
       "url": "/book/ostep/vmm-intro/index/",
       "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
       "narration": "بهذا يُفتح باب المراقبات. ويبدأ الفصل التالي من الداخل: كيف يقسّم المراقب العتاد، وكيف يظنّ كل نظام تشغيل فوقه أنه يملك الآلة وحده؟",

@@ -128,7 +128,6 @@
    "eyebrow_en": "Next",
    "title": "النوم والإيقاظ",
    "title_en": "Sleep and Wakeup",
-   "byline": "الفصل التاسع",
    "url": "/book/xv6/sleep/index/",
    "note": "xv6 — نظام يونكس تعليمي — Russ Cox, Frans Kaashoek and Robert Morris (MIT) · الترجمة العربية · opensource.org/licenses/MIT",
    "narration": "في الفصل التالي النوم والإيقاظ: كيف تنتظر عمليّة حدثًا دون أن تحرق المعالج؟",

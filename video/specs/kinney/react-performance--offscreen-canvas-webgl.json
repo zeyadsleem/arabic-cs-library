@@ -96,7 +96,6 @@
       "title": "تحسين التصيير على الخادم (SSR)",
       "title_en": "Optimizing Server-Side Rendering",
       "title_px": 58,
-      "byline": "القسم التالي · تحسين التصيير على الخادم (SSR)",
       "url": "/book/kinney/react-performance/optimizing-server-side-rendering/",
       "note": "React Performance — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
       "narration": "من نقل العمل إلى عامل في المتصفّح، إلى نقله إلى الخادم: تحسين التصيير على الخادم.",

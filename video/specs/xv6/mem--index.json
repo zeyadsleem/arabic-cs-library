@@ -190,7 +190,6 @@
    "eyebrow_en": "Next",
    "title": "المصائد ونداءات النظام",
    "title_en": "Traps and system calls",
-   "byline": "الفصل الرابع",
    "url": "/book/xv6/trap/index/",
    "note": "xv6 — نظام يونكس تعليمي — Russ Cox, Frans Kaashoek and Robert Morris (MIT) · الترجمة العربية · opensource.org/licenses/MIT",
    "narration": "في الفصل التالي نرى كيف يستخدم المعالج هذه الجداول عند المصائد: المصائد ونداءات النظام.",

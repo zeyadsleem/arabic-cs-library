@@ -116,7 +116,6 @@
    "title": "اللّغة Lox",
    "title_en": "The Lox Language",
    "title_px": 96,
-   "byline": "الفيديو الأول · اللغة",
    "url": "/book/crafting-interpreters/the-lox-language/index",
    "note": "Crafting Interpreters — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
    "narration": "أوّل ما نتعرّف عليه هو الإقليم كلّه: خريطة المراحل التي تمرّ بها لغة من النصّ إلى التنفيذ.",

@@ -153,7 +153,6 @@
    "title": "سطح المتصفّح وسوء الإعداد والدفاع بالطبقات",
    "title_en": "The browser surface, misconfiguration and defence in depth",
    "title_px": 56,
-   "byline": "القسم التالي · سطح المتصفّح وسوء الإعداد والدفاع بالطبقات",
    "url": "/book/backend-first-principles/security/browser-and-config/",
    "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
    "narration": "القسم التالي ينقل الخطر من مدخلات تصل إلى خادمك إلى شيفرة تصل إلى متصفّح غيرك، ومعها أخطاء إعداد لا تحتاج مهاجمًا ذكيًّا.",

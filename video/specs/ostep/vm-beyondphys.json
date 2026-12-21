@@ -195,7 +195,6 @@
       "title": "تجاوز الذاكرة المادية: السياسات",
       "title_en": "Chapter 22 Beyond Physical Memory: Policies",
       "title_px": 96,
-      "byline": "الفصل الثاني والعشرون · تجاوز الذاكرة المادية: السياسات",
       "url": "/book/ostep/vm-beyondphys-policy/index/",
       "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
       "narration": "بهذا صار عندنا آليات تجاوز الذاكرة. ويبقى السؤال الأهم: أي صفحة نُخرج حين يضيق المكان؟ وهذا موضوع الفصل التالي.",

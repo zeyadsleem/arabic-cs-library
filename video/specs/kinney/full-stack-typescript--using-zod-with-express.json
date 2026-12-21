@@ -86,7 +86,6 @@
    "title": "إضافة التحقق من جهة العميل",
    "title_en": "Adding Client-Side Validation",
    "title_px": 88,
-   "byline": "القسم التالي · إضافة التحقق من جهة العميل",
    "url": "/book/kinney/full-stack-typescript/adding-client-side-validation/",
    "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "للتحقق من المدخلات في جهة العميل أيضًا، انتقل إلى إضافة التحقق من جهة العميل.",

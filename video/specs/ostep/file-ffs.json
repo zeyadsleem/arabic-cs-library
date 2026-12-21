@@ -180,7 +180,6 @@
       "title": "الاتساق بعد الانهيار: FSCK والسجلّات",
       "title_en": "Chapter 42 Crash Consistency: FSCK and Journaling",
       "title_px": 96,
-      "byline": "الفصل الثاني والأربعون · الاتساق بعد الانهيار: FSCK والسجلّات",
       "url": "/book/ostep/file-journaling/index/",
       "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
       "narration": "بهذا صار نظام الملفات أسرع لأنه يعرف شكل القرص الذي يسكنه. والسؤال التالي أصعب: ماذا يحدث إن انقطعت الكهرباء في منتصف الكتابة، وكيف يبقى النظام سليمًا بعدها؟",

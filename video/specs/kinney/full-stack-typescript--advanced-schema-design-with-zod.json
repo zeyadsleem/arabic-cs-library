@@ -89,7 +89,6 @@
    "title": "اختبار مخطط Zod",
    "title_en": "Testing Zod Schema",
    "title_px": 88,
-   "byline": "القسم التالي · اختبار مخطط Zod",
    "url": "/book/kinney/full-stack-typescript/testing-zod-schema/",
    "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "للاختبار على هذه المخططات، انتقل إلى اختبار مخطط Zod.",

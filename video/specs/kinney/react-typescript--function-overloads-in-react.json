@@ -89,7 +89,6 @@
    "title": "الانتقال من PropTypes إلى TypeScript",
    "title_en": "Migrating from PropTypes to TypeScript",
    "title_px": 88,
-   "byline": "القسم التالي · الانتقال من PropTypes إلى TypeScript",
    "url": "/book/kinney/react-typescript/migrating-from-proptypes/",
    "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "للانتقال من أنواع وقت التشغيل إلى الأنواع، انتقل إلى الانتقال من PropTypes إلى TypeScript.",

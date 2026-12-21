@@ -95,7 +95,6 @@
    "title": "الحل",
    "title_en": "Solution",
    "title_px": 88,
-   "byline": "تمرين دوال الحافة في CloudFront · الحل",
    "url": "/book/kinney/aws/cloudfront-function-solution/",
    "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي حلّ تمرين دوال الحافة في CloudFront: دالة رؤوس الأمان ودالة إعادة التوجيه، ونشرهما وربطهما بالتوزيع.",

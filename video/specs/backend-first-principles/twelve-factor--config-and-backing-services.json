@@ -172,7 +172,6 @@
    "title": "build، ثم release، ثم run: ثلاث مراحل لا تُخلط",
    "title_en": "Build, release, run",
    "title_px": 56,
-   "byline": "القسم التالي · build، ثم release، ثم run: ثلاث مراحل لا تُخلط",
    "url": "/book/backend-first-principles/twelve-factor/build-release-run/",
    "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
    "narration": "القسم التالي: ثلاث مراحل بحدود صريحة، ولماذا يجعل فصلها الرجوع إلى إصدار سابق مسألة ثوانٍ.",

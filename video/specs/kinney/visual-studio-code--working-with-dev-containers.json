@@ -80,7 +80,6 @@
       "title": "حاويات التطوير وملفات Dockerfile",
       "title_en": "Dev Containers and Dockerfiles",
       "title_px": 56,
-      "byline": "القسم التالي · حاويات التطوير وملفات Dockerfile",
       "url": "/book/kinney/visual-studio-code/dev-containers-and-dockerfiles/",
       "note": "Visual Studio Code — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
       "narration": "بعد أن عملت داخل الحاوية، يأتي سؤال كيف تُبنى: حاويات التطوير وملفات Dockerfile.",

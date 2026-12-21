@@ -210,7 +210,6 @@
    "title": "بلا توقّف ومع تراجع",
    "title_en": "Zero downtime and rollback",
    "title_px": 56,
-   "byline": "القسم التالي · بلا توقّف ومع تراجع",
    "url": "/book/backend-first-principles/devops/deployment-strategies/",
    "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي يأتي سؤال النشر نفسه: كيف تُبدّل النسخة بلا ثانية توقّف، وكيف ترجع عنها إن ساءت.",

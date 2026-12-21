@@ -97,7 +97,6 @@
       "title": "نمط الترتيب والتنفيذ والتحقق",
       "title_en": "Arrange-Act-Assert (AAA) Pattern",
       "title_px": 88,
-      "byline": "القسم التالي · نمط الترتيب والتنفيذ والتحقق",
       "url": "/book/kinney/testing/structure-of-a-unit-test/",
       "note": "Introduction to Testing — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
       "narration": "في الصفحة التالية: نمط الترتيب والتنفيذ والتحقق، أي الهيكل الذي تُكتب به هذه الحالات.",

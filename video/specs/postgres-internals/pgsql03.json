@@ -134,7 +134,6 @@
    "eyebrow_en": "Next",
    "title": "مغلّف البيانات الخارجية",
    "title_en": "Foreign Data Wrapper",
-   "byline": "مغلّف البيانات الخارجية",
    "url": "/book/postgres-internals/pgsql04/index/",
    "note": "The Internals of PostgreSQL — Hironobu Suzuki (كل الحقوق محفوظة)",
    "narration": "ثم ننتقل إلى مغلّف البيانات الخارجية.",

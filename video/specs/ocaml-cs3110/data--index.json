@@ -192,7 +192,6 @@
       "eyebrow_en": "Next",
       "title": "البرمجة من الرتبة العليا",
       "title_en": "Higher-Order Programming",
-      "byline": "البرمجة من الرتبة العليا",
       "url": "/book/ocaml-cs3110/hop/index/",
       "note": "Cornell CS 3110 (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
       "narration": "في الفصل التالي نرفع المستوى: دوال تأخذ دوالًّا وتعطيها.",

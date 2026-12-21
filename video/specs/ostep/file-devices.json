@@ -179,7 +179,6 @@
       "title": "الأقراص الصلبة",
       "title_en": "Hard disk drives",
       "title_px": 96,
-      "byline": "الفصل السابع والثلاثون · محرّكات الأقراص الصلبة",
       "url": "/book/ostep/file-disks/index/",
       "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
       "narration": "بهذا صار عندنا جهاز نمطي وسائق يخفي تفاصيله. ومن هنا ننزل إلى الجهاز الذي يعني هذا القسم كله: القرص الصلب، وكيف يعمل وكيف نقيس زمنه.",

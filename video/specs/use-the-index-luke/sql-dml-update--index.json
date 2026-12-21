@@ -94,7 +94,6 @@
    "eyebrow_en": "Next",
    "title": "الحصول على خطة تنفيذ",
    "title_en": "Getting an Execution Plan",
-   "byline": "الحصول على خطة تنفيذ",
    "url": "/book/use-the-index-luke/sql-explain-plan-db2-getting-an-execution-plan/index/",
    "note": "Use The Index, Luke — use-the-index-luke.com (كل الحقوق محفوظة — Markus Winand) · هذه ترجمة عربية غير رسمية",
    "narration": "بهذا نغلق درس التحديث. وفي الصفحة التالية ننتقل إلى خطط التنفيذ، ونبدأ بقاعدة بيانات واحدة نتعلّم عليها كيف نستخرج الخطة ونقرأها.",

@@ -191,7 +191,6 @@
    "title": "ما تقوله للمستخدم وما لا تقوله أبدًا",
    "title_en": "Mapping errors to responses, and what not to reveal",
    "title_px": 56,
-   "byline": "القسم التالي · ما تقوله للمستخدم وما لا تقوله أبدًا",
    "url": "/book/backend-first-principles/error-handling/responding-and-mapping/",
    "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي يأتي سؤال الصياغة: ما الذي يُقال للمستخدم، وما الذي لا يُقال أبدًا، وما الذي لا يُكتب في السجلّات أيضًا.",

@@ -92,7 +92,6 @@
    "title": "نزع الأنواع",
    "title_en": "Type Stripping",
    "title_px": 88,
-   "byline": "القسم التالي · نزع الأنواع",
    "url": "/book/kinney/full-stack-typescript/type-stripping/",
    "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "للانتقال إلى تشغيل الشيفرة بلا خطوة بناء، انتقل إلى نزع الأنواع.",

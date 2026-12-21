@@ -172,7 +172,6 @@
    "title": "حالة السباق لا تختفي بخيط واحد",
    "title_en": "Race conditions survive a single thread",
    "title_px": 56,
-   "byline": "القسم التالي · حالة السباق لا تختفي بخيط واحد",
    "url": "/book/backend-first-principles/concurrency/race-conditions/",
    "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي نرى هذا التداخل في مثال واحد: عدّاد يبدأ بصفر، ومهمّتان تزيدانه، فينتهي إلى واحد بدل اثنين.",

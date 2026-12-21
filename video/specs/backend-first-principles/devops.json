@@ -212,7 +212,6 @@
    "title_en": "The pipeline in the repository",
    "title": "خط الأنابيب داخل المستودع",
    "title_px": 96,
-   "byline": "القسم التالي: التكامل المستمر وما يُبنى عند كل دفع",
    "url": "/book/backend-first-principles/devops/continuous-integration/",
    "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
    "reveal_at": 0,

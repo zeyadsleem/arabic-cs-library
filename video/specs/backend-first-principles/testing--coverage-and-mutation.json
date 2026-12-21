@@ -153,7 +153,6 @@
    "title": "twelve-factor app: عقدٌ وقّعته خدمتك الخلفية مسبقًا",
    "title_en": "The contract your backend already signed",
    "title_px": 56,
-   "byline": "الفيديو الثامن والعشرون · منهجية التطبيقات ذات الاثني عشر عاملًا",
    "url": "/book/backend-first-principles/twelve-factor/index/",
    "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
    "narration": "ينتهي الفصل هنا. في الفصل التالي يبدأ سؤال التشغيل: عقدٌ وقّعته خدمتك الخلفية مسبقًا، وما يعنيه كل بند منه.",

@@ -172,7 +172,6 @@
    "title": "التسلسل وإعادة التسلسل: كيف يفهم الطرفان البيانات",
    "title_en": "What serialization is and why both sides need it",
    "title_px": 56,
-   "byline": "القسم التالي · التسلسل وإعادة التسلسل",
    "url": "/book/backend-first-principles/serialization/index/",
    "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
    "narration": "ينتهي الفصل هنا. في الفصل التالي ينتقل السؤال من الطريق إلى المحتوى: كيف يتّفق الطرفان على صيغة يفهمها كلٌّ منهما.",

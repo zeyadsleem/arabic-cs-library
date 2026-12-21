@@ -153,7 +153,6 @@
    "title": "الصلاحيات: الملكية والأدوار والمنع افتراضيًّا",
    "title_en": "Authorization: ownership, roles and default deny",
    "title_px": 56,
-   "byline": "القسم التالي · الصلاحيات: الملكية والأدوار والمنع افتراضيًّا",
    "url": "/book/backend-first-principles/security/authorization/",
    "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
    "narration": "القسم التالي ينقل السؤال من الهوية إلى الصلاحية: من أنت لا يكفي، فماذا يُسمح لك أن تفعل.",

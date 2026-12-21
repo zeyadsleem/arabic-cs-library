@@ -135,7 +135,6 @@
    "eyebrow_en": "Next",
    "title": "معالجة الاستعلامات",
    "title_en": "Query Processing",
-   "byline": "معالجة الاستعلامات",
    "url": "/book/postgres-internals/pgsql03/index/",
    "note": "The Internals of PostgreSQL — Hironobu Suzuki (كل الحقوق محفوظة)",
    "narration": "ثم ننتقل إلى معالجة الاستعلامات من النص إلى النتيجة.",

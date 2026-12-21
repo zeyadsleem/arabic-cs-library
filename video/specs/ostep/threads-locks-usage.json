@@ -175,7 +175,6 @@
       "title": "المتغيّرات الشرطية",
       "title_en": "Chapter 30 Condition Variables",
       "title_px": 96,
-      "byline": "الفيديو الثلاثون · الانتظار بشرط",
       "url": "/book/ostep/threads-cv/index/",
       "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
       "narration": "بهذا عرفنا كيف نستخدم القفل بلا أن نقتل التوازي أو نجمّد البرنامج. لكن القفل لا يكفي حين ينتظر خيط نتيجة غيره، ومن هنا متغيّرات الشرط.",

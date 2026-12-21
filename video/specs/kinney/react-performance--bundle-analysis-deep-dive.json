@@ -95,7 +95,6 @@
    "title": "تحسين اهتزاز الشجرة",
    "title_en": "Tree Shaking Optimization",
    "title_px": 88,
-   "byline": "القسم التالي · تحسين اهتزاز الشجرة",
    "url": "/book/kinney/react-performance/tree-shaking-optimization/",
    "note": "React Performance — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي ننتقل إلى تحسين اهتزاز الشجرة.",

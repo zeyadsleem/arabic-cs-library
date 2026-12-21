@@ -150,7 +150,6 @@
    "title": "الدوال المجهولة والإغلاقات والطرائق",
    "title_en": "Anonymous Functions, Closures and Methods",
    "title_px": 80,
-   "byline": "القسم التالي · الدوال المجهولة والإغلاقات والطرائق",
    "url": "/book/go-production/go/closures-and-methods",
    "note": "Production grade Go from scratch — Sriniously (YouTube playlist) (المصدر لا يذكر ترخيصًا)",
    "id": "go-production-range-and-maps-p07",

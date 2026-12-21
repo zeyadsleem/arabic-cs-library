@@ -92,7 +92,6 @@
    "title": "معالجات المسارات غير المتزامنة الآمنة الأنواع",
    "title_en": "Type Safe Asynchronous Route Handlers",
    "title_px": 88,
-   "byline": "القسم التالي · معالجات المسارات غير المتزامنة الآمنة الأنواع",
    "url": "/book/kinney/full-stack-typescript/type-safe-asynchronous-route-handlers-with-express/",
    "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "للتعامل مع المعالجات غير المتزامنة في هذا الأسلوب، انتقل إلى معالجات المسارات غير المتزامنة الآمنة الأنواع.",

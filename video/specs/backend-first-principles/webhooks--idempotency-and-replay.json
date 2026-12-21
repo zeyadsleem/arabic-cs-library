@@ -172,7 +172,6 @@
    "title": "أجب بسرعة، واعمل لاحقًا",
    "title_en": "Answer fast, work later",
    "title_px": 56,
-   "byline": "القسم التالي · أجب بسرعة، واعمل لاحقًا",
    "url": "/book/backend-first-principles/webhooks/queueing-and-failures/",
    "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
    "narration": "القسم التالي: مستلم رفيع يجيب في أجزاء الثانية، وعمل حقيقي يمضي في عامل خلفي، وأنت مزوّد أيضًا.",
