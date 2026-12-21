@@ -201,7 +201,7 @@
       "eyebrow_en": "Next",
       "title": "الوحدات الأساسية لـ TCP",
       "title_en": "Building Blocks of TCP",
-      "url": "/book/hpbn/building-blocks-of-tcp/index/",
+      "url": "/book/hpbn/building-blocks-of-tcp/index",
       "note": "High Performance Browser Networking — Ilya Grigorik (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
       "reveal_at": "auto",
       "narration": "الخلاصة: السرعة ميزة تُقاس بزمن الانتقال وعرض النطاق معًا. وبعد أن عرفنا المكوّنات والحدود، ننتقل إلى الفصل الثاني: الوحدات الأساسية لبروتوكول TCP."
