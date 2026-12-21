@@ -2011,3 +2011,58 @@ belongs, the same class the waw and closing-card work kept turning up.
 Counted at 89c0183e044, 21 Dec. A report, not a gate: 110 findings across 9,183 rows is a queue.
 The 3 stub pages cannot establish absence at all, so they are neither defect nor clearance until
 the stub is filled.
+
+## 138 tests do not run in CI for want of two dependencies
+
+The runner has no ffmpeg and no Pillow. `check:video-tests` runs 681 tests there and 138 are
+skipped, in the modules that decode audio, read a frame or render a card: test_build_guards (26),
+test_line (26), test_render_probe (25), test_voice (12), test_film_stamp (11), test_head_invariant
+(8), test_scene_spans (6), test_poster_gate_base (5), test_qc_frames (5), test_poster_retake (5),
+test_note_wrap (4), test_poster_follows_spec_unchanged (3) and test_probe_reports (2). Chrome is
+present on the runner; the render path fails for ffmpeg, not for a browser.
+
+This was invisible until 21 Dec because the `content` script discarded the exit code of
+content:blocking with a `;`, so CI was green on a chain that could not fail. The flip made it the
+first red the chain ever reported, and it reported it three times, once per dependency.
+
+Each module calls test_deps.guard() at the end of its file and prints its own line when a
+dependency is absent:
+
+  test-deps: test_voice: 12 test(s) do not run here - ffmpeg not on this runner
+
+The fix, and it is the runner's, not the tests': install ffmpeg (apt) and Pillow (pip) in
+.github/workflows/ci.yml. When the runner installs them
+the guard stops firing, these tests run for real, and this entry goes - the counts printed by the
+modules are the evidence that it is done, not this paragraph.
+
+## Three diff-scoped gates see no diff in CI, and say so
+
+CI checks out at depth 1, so `HEAD^` and `origin/main` do not exist there. Until the `content`
+chain was flipped on 21 Dec this never mattered, because the chain's exit code was discarded;
+the first honest run stopped at `check_posters: cannot read the diff against 'HEAD^'`.
+
+Three gates degrade now, each printing what it could not see rather than passing quietly:
+
+  check_posters --changed          no diff visible: git cannot resolve 'HEAD^' in this clone
+                                   (fatal: bad revision 'HEAD^'), so 0 poster(s) were compared -
+                                   this is not a pass.
+  check_poster_settled --changed   the same, for the settled-frame judgement.
+  check_poster_from_film --changed the diff could not be read for origin/main HEAD: fatal: bad
+                                   revision 'origin/main' - nothing judged, and this is not a pass.
+
+Two neighbours in the same class are already honest and need nothing: `ensure-strict-base.mjs`
+fetches its base from origin ("fetched the strict byline base ... from origin"), and
+`check_poster_follows_spec.py` falls back to `deploy/last-deployed.json`'s source_tip, loudly.
+
+So CI currently judges three fewer things than a developer's clone, for one reason.
+
+The stopgap's closure: `fetch-depth: 0` in `.github/workflows/ci.yml`, which nobody on this side
+can push. The real fix is better than the stopgap and should not be skipped because the stopgap
+works: these gates resolve a base from git history when what they want is "what changed since the
+last deploy", and that is available without history from the deployed tip that
+`check_served_build.py` reads. A gate that asks the deploy record instead of `HEAD^` works in a
+shallow clone and in a full one, and then there is nothing to skip.
+
+`check_poster_follows_spec` shows the cost of the stale record in the same breath: in a shallow
+clone it falls back to `deploy/last-deployed.json`, whose source_tip is 285 commits behind main,
+and then compares every spec since that tip - a much larger set than the diff it was written for.

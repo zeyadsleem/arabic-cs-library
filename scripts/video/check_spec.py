@@ -950,7 +950,8 @@ def main(argv=None):
             # is logged in video/known-issues.md, and the rule for new cards is that a
             # closing card names the destination's subject, not only its place.
             byline_findings = qc.gate_closing_byline(
-                spec, BylineTargets(PageTitleArabic(titles), PageLabels()))
+                spec, BylineTargets(PageTitleArabic(titles), PageLabels()),
+                second_reference=titles)
             rel = repo_path(path)
             known_here, new_here = byline_verdict(byline_findings, rel, byline_baseline)
             for finding in known_here:
