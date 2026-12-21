@@ -320,6 +320,19 @@ class CaptionCoverage(unittest.TestCase):
         cues = [(0.0, 4.0, "a"), (4.0, 51.19, "b")]
         self.assertIsNone(captions.coverage_problem(cues, 51.199))
 
+    def test_a_track_that_stops_at_the_closing_pad_is_silent(self):
+        # crafting-interpreters: 117.69 of 120.70 is 3.01s of pad, and it is correct
+        cues = [(0.0, 60.0, "a"), (60.0, 117.69, "b")]
+        self.assertIsNone(captions.coverage_problem(cues, 120.70))
+
+    def test_the_pad_does_not_swallow_a_quarter_of_the_film(self):
+        cues = [(0.0, 4.0, "a"), (4.0, 51.2, "b")]
+        self.assertIsNotNone(captions.coverage_problem(cues, 165.0))
+
+    def test_the_pad_constant_is_builds_closing_tail(self):
+        from scripts.video import build
+        self.assertEqual(build.CLOSING_TAIL, captions.DEFAULT_CLOSING_PAD)
+
     def test_a_track_running_past_the_film_is_reported(self):
         cues = [(0.0, 60.0, "a")]
         why = captions.coverage_problem(cues, 51.199)

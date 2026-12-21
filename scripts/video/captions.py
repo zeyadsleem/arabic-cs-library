@@ -542,9 +542,17 @@ def pause_gap(t, start, end):
 
 
 COVERAGE_TOLERANCE = 2.0   # a track may stop this far before the film and still cover it
+# build.CLOSING_TAIL: the silence the mux adds after the last card so it can hold. A correct
+# track ends that much before the film's measured duration, so measuring the track against the
+# film without subtracting it refuses every film in a book - crafting-interpreters' nine all
+# stop 3.00-3.01s early and were all refused. The value is duplicated here because build.py
+# imports this module and importing it back would be a cycle; test_captions asserts the two
+# constants are equal, so they cannot drift apart silently.
+DEFAULT_CLOSING_PAD = 3.00
 
 
-def coverage_problem(cues, duration, tolerance: float = COVERAGE_TOLERANCE):
+def coverage_problem(cues, duration, closing_pad: float = DEFAULT_CLOSING_PAD,
+                     tolerance: float = COVERAGE_TOLERANCE):
     """None when the caption track covers the film, or a message saying where it stops.
 
     A caption file that exists was treated as a caption file that covers, and ten published
@@ -553,14 +561,18 @@ def coverage_problem(cues, duration, tolerance: float = COVERAGE_TOLERANCE):
     every check read the spec and the captions separately and never compared the track to the
     film. This compares the track to the film and to nothing else - no spec, no declared
     duration, so a plan in a spec cannot make it lie.
+
+    The comparison is against the picture's last frame, which is duration minus the closing pad
+    the mux adds: the words stop where the last card starts to hold, not where the file ends.
     """
     if not cues:
         return "the caption track is empty"
     last = max(b for _, b, _ in cues)
+    spoken_end = max(duration - closing_pad, 0.0)
     if last > duration + tolerance:
         return ("the caption track runs %.1fs past the end of a %.1fs film"
                 % (last - duration, duration))
-    if last < duration - tolerance:
+    if last < spoken_end - tolerance:
         return ("the caption track stops at %.1fs of a %.1fs film, %.0f%% of it - a viewer who "
                 "needs captions has none for the rest"
                 % (last, duration, 100.0 * last / duration))
