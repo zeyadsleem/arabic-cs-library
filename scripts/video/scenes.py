@@ -494,7 +494,14 @@ def _words(text):
     text = LICENCE_RE.sub(lambda m: m.group(0).replace(" ", "\u00a0"), text)
     for phrase in NOTE_GLUE:
         text = text.replace(phrase, phrase.replace(" ", "\u00a0"))
-    tokens = text.split("\u00a0\u00a0\u00a0")
+    # Split on the ordinary spaces, not on a run of no-break spaces: the no-break
+    # ones are what hold a glue phrase or a licence name together, so a token with
+    # one inside it is one unit and everything else is a word. Splitting on a
+    # triple no-break space instead put the whole credit in a single nowrap span,
+    # which meant the line could not break anywhere - the tail token orphaned on a
+    # long credit, and the bidi algorithm had no break opportunity to resolve the
+    # separator at, which is the same defect seen from two sides.
+    tokens = [t for t in text.split(" ") if t]
     units, i = [], 0
     while i < len(tokens):
         tok = tokens[i]
