@@ -373,3 +373,23 @@ class CodeCardDwellBaseline(unittest.TestCase):
         os.unlink(self.path)
         self.assertEqual(self.gate(self.spec(), 12.80) != [], True)
         self.assertEqual(len(self.gate(self.spec(), 16.0)), 0)
+
+
+class LabelPrintsOnce(unittest.TestCase):
+    """A gloss that is the term itself is not a gloss.
+
+    `swtch` glossed `swtch` reached a rendered card and read as a bug: the same
+    word twice in the small rubric line. The card prints the term once.
+    """
+
+    def test_identical_gloss_prints_the_term_once(self):
+        html = scenes.kicker_html({"id": "s1", "kicker": "swtch", "kicker_en": "swtch"})
+        self.assertEqual(html, "swtch")
+
+    def test_a_real_gloss_still_prints_both(self):
+        html = scenes.kicker_html({"id": "s1", "kicker": "\u0627\u0644\u0641\u0643\u0631\u0629", "kicker_en": "The idea"})
+        self.assertEqual(html, "The idea (\u0627\u0644\u0641\u0643\u0631\u0629)")
+
+    def test_spacing_does_not_hide_the_repeat(self):
+        html = scenes.kicker_html({"id": "s1", "kicker": "satp", "kicker_en": " satp "})
+        self.assertEqual(html, "satp")

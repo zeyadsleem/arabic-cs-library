@@ -207,6 +207,13 @@ def _bilingual(ar, en, field, scene_id):
     nobody reads is how it ships."""
     ar = (ar or "").strip()
     en = (en or "").strip()
+    # A label prints its name once. When the gloss is the term itself - "swtch"
+    # glossed "swtch", "satp" glossed "satp" - the pair reads like a bug rather
+    # than a bilingual label, and a reader stops to work out which one they were
+    # meant to read. The same rule already governs the title line
+    # (_repeats_title); this is the same question asked of the small label.
+    if en and ar and _flat(en) == _flat(ar):
+        return en
     if en and ar:
         return f"{en} ({ar})"
     if en:
