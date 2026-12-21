@@ -98,6 +98,59 @@ def destination_problems(page, url, pages=None, books=None):
     return []
 
 
+def url_shape(url):
+    """The shape a closing url is written in: "trailing", "bare", or "" when it is not ours."""
+    u = (url or "").strip()
+    if not u.startswith("/book/"):
+        return ""
+    return "trailing" if u.endswith("/") else "bare"
+
+
+def book_shape_problems(rows):
+    """Books that print their closing urls in more than one shape.
+
+    A closing url renders as a path line on a card, so its shape is visible to a
+    reader. The rule is not that one shape is right library-wide - aosabook's house
+    shape carries the trailing slash and every card in that book prints it - but that
+    a book is consistent with itself.
+
+    A split book FAILS. It is not judged against its majority: taking a plurality as
+    the house shape would quietly rewrite a genuinely split book's minority cards to
+    match whichever side happened to be larger, and the split is the thing worth
+    knowing about. The line names every shape in the book and how many cards print it.
+
+    Two cases are counted and printed rather than failed, because neither is a
+    disagreement and both are cases where a per-book rule has nothing to compare
+    against: a book whose cards print no url at all, and a book with a single card.
+    Printing them is the point - a rule that passes everything because it had nothing
+    to look at is the failure mode this check exists to avoid, and a silent pass is
+    how it would happen.
+
+    rows: (spec path, book, scene id, url).
+    """
+    from collections import Counter
+    by_book = {}
+    for path, book, sid, url in rows:
+        if not book:
+            continue
+        by_book.setdefault(book, []).append((url_shape(url), path, sid, url))
+    problems, lone, silent = [], [], []
+    for book, items in sorted(by_book.items()):
+        shapes = Counter(shape for shape, _p, _s, _u in items if shape)
+        if not shapes:
+            silent.append(book)
+            continue
+        if len(shapes) == 1:
+            if sum(shapes.values()) == 1:
+                lone.append(book)
+            continue
+        problems.append("%s: its %d closing card(s) print %s - a book is consistent with itself, "
+                        "and a split is reconciled rather than outvoted"
+                        % (book, sum(shapes.values()),
+                           ", ".join("%d %s" % (n, shape) for shape, n in shapes.most_common())))
+    return problems, lone, silent
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--specs", default=os.path.join(REPO, "video", "specs"))
@@ -106,7 +159,7 @@ def main(argv=None):
         print("no manifest at %s: compared nothing. This is not a pass." % MANIFEST)
         return 2
     pages, books = load_pages()
-    cards, bad = 0, []
+    cards, bad, shape_rows = 0, [], []
     for path in sorted(glob.glob(os.path.join(args.specs, "**", "*.json"), recursive=True)):
         try:
             with open(path, encoding="utf-8") as fh:
@@ -120,13 +173,22 @@ def main(argv=None):
             if scene.get("template") != "closing":
                 continue
             cards += 1
+            shape_rows.append((path, (spec.get("book") or ""), scene.get("id", "?"), scene.get("url")))
             why = destination_problems(page, scene.get("url"), pages, books)
             if why:
                 bad.append((os.path.relpath(path, REPO), page, why))
+    shape_problems, lone, silent = book_shape_problems(shape_rows)
+    books = {book for _p, book, _s, _u in shape_rows if book}
+    print("closing-url shape: %d book(s) read, %d print one shape, %d split and failing; "
+          "%d with a single card and nothing to compare against, %d printing no url at all"
+          % (len(books), len(books) - len(shape_problems) - len(lone) - len(silent),
+             len(shape_problems), len(lone), len(silent)))
+    for line in shape_problems:
+        print("  - " + line)
     print("closing cards read: %d; destinations that are not a way onward: %d" % (cards, len(bad)))
     for path, page, why in bad:
         print("  %-58s %-46s %s" % (path, page, why[0]))
-    return 1 if bad else 0
+    return 1 if (bad or shape_problems) else 0
 
 
 if __name__ == "__main__":
