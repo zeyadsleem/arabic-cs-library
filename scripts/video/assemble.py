@@ -215,6 +215,9 @@ def measure_loudness(audio, true_peak=-2.0):
 LIMITER_MARGIN_DB = 2.0
 DELIVERED_PEAK_PASSES = 3
 LOUDNESS_TARGET = -16.0
+# The sample rate the mux delivers at, named once: the encode command and the stamp that
+# records what the mux did both read it from here, so they cannot drift apart.
+SAMPLE_RATE = 48000
 # Room left under the standard when the level is raised back up: the raise is
 # predicted, the overshoot it causes is not, so the prediction keeps a margin.
 # 0.25 was too tight to be a margin: on hello-algo the raise consumed it exactly
@@ -237,6 +240,62 @@ def delivered_stats(path):
 def delivered_true_peak(path):
     """The true peak of the file as delivered."""
     return delivered_stats(path)[0]
+
+
+def audio_stream_sha256(path):
+    """The hash of the audio stream as a viewer receives it.
+
+    Taken from the delivered file, not from the narration mix: a re-mux that changes an
+    encoder setting leaves the same narration and different bytes, and only the bytes a
+    viewer gets can say so. Extraction is `-c copy`, so this is the stream itself and not
+    a decode of it - two encodes of the same audio decode alike but hash apart, which is
+    the whole point.
+    """
+    res = subprocess.run(["ffmpeg", "-v", "error", "-i", path, "-map", "0:a",
+                          "-c", "copy", "-f", "adts", "-"], capture_output=True)
+    if res.returncode != 0 or not res.stdout:
+        raise SystemExit("cannot read the audio stream of %s:\n%s"
+                         % (path, res.stderr.decode("utf-8", "replace")[-500:]))
+    return hashlib.sha256(res.stdout).hexdigest()
+
+
+def mux_audio_settings(audio_kbps=96, true_peak=-2.0):
+    """What the mux did to the audio, as one short string with no spaces.
+
+    Built from the same constants the encode command uses, so changing the bitrate, the
+    rate, the loudness target or the limiter margin changes what every film built after
+    it records. The hash in the stamp says the audio moved; this says why.
+    """
+    return "aac%dk/%dk/I%g/TP%g/LRA11/lim%g" % (
+        audio_kbps, SAMPLE_RATE // 1000, LOUDNESS_TARGET, true_peak, LIMITER_MARGIN_DB)
+
+
+def stamp_delivered(path, comment, settings=None, audio_kbps=96, true_peak=-2.0):
+    """Complete a finished film's stamp with the hash of the audio it actually carries.
+
+    The hash can only be taken once the mux has finished, and the mux writes the stamp as
+    it encodes. So a film is stamped twice: once with the card's identity at encode time,
+    once here with the audio's. The second pass copies both streams rather than encoding
+    them, and the copy is verified - if the audio bytes changed across the remux, the
+    hash would describe a file that no longer exists, so this raises instead of writing
+    it. Returns the full stamp value.
+    """
+    audio = audio_stream_sha256(path)
+    full = "%s audio=%s enc=%s" % (
+        comment, audio, settings or mux_audio_settings(audio_kbps, true_peak))
+    tmp = path + ".stamp.mp4"
+    cmd = ["ffmpeg", "-y", "-v", "error", "-i", path, "-map", "0", "-c", "copy",
+           "-metadata", "comment=%s" % full, "-movflags", "+faststart", tmp]
+    res = subprocess.run(cmd, capture_output=True)
+    if res.returncode != 0 or not os.path.exists(tmp):
+        raise SystemExit("stamping %s failed:\n%s"
+                         % (path, res.stderr.decode("utf-8", "replace")[-800:]))
+    if audio_stream_sha256(tmp) != audio:
+        os.remove(tmp)
+        raise SystemExit("stamping %s changed its audio stream, so the hash it would "
+                         "carry is not the hash of the file - refusing to write it" % path)
+    os.replace(tmp, path)
+    return full
 
 
 def concat_and_mux(segments, audio, out_mp4, workdir, total, audio_kbps=96,
@@ -276,7 +335,7 @@ def concat_and_mux(segments, audio, out_mp4, workdir, total, audio_kbps=96,
             cmd = ["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0",
                    "-i", listing, "-i", audio, "-map", "0:v", "-map", "1:a",
                    "-c:v", "copy", "-af", filters, "-c:a", "aac",
-                   "-b:a", f"{audio_kbps}k", "-ar", "48000",
+                   "-b:a", f"{audio_kbps}k", "-ar", str(SAMPLE_RATE),
                    "-t", f"{total:.3f}", "-movflags", "+faststart"]
             for key, value in (metadata or {}).items():
                 cmd += ["-metadata", f"{key}={value}"]
