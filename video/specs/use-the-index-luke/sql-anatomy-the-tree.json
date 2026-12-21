@@ -1,30 +1,166 @@
 {
   "id": "use-the-index-luke/sql-anatomy-the-tree",
   "book": "use-the-index-luke",
-  "title": "sql-anatomy-the-tree",
+  "title": "The Search Tree Makes the Index Fast (شجرة البحث تجعل الفهرس سريعًا)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوك)",
+  "head_right": "Chapter by chapter · Anatomy (فصلًا فصلًا · التشريح)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.75
+  },
   "provenance": {
     "page": "content/use-the-index-luke/sql-anatomy-the-tree--index.md",
-    "reconstructed": "closing-card only",
-    "read_from": "use-the-index-luke--sql-anatomy-the-tree.mp4 at 157.5 s, the clip's last frame",
-    "rebuild_guard": "Not a build source: this file holds only the closing card, read off the served clip's last frame. The narration and every other scene were never recovered, so nothing may be re-rendered from this file until the narration is authored first."
+    "narration_source": "the film's own caption track, static/media/use-the-index-luke/sql-anatomy-the-tree--index.ar.vtt, 20 cues; each scene carries the cues that play over it, in order and unedited",
+    "reconstructed": "cards read off the film's own frames, scene by scene, after the cut and the voice existed; this file describes the film, it was not the film's source",
+    "measured": "scene boundaries 22.37 / 39.37 / 76.13 / 108.85 / 142.09 / 146.85 s; each is a caption cue start and a full-frame cut, found by frame differencing at 2 fps over 192x108 grey frames with the mean absolute difference above 1.2",
+    "closing": "the film ends with two hand-off cards for the same page: 142.09-146.85 s drawn on this book's running head, then 146.85-157.95 s, the appended closing card, drawn on the theme's default running head (Structure and Interpretation of Computer Programs / Section by section). Both are recorded as they are on screen; the second card's head is a defect in the cut, not a reading of it, and a scene has no field for a per-card head; both closing headlines are Arabic-only while every other card in the film prints both languages, which the spec records as it stands The appended card's title also measures smaller in the film than the book-head card's does - 57 px of ink against 85 - and that card is being removed in a re-cut, so its 76 is an estimate that is not worth measuring further;",
+    "tail": "neither closing card is silent: the sentence on a sound tree not being a fast index plays over the first, and the sentence naming the next page plays over the second",
+    "film": "utl--tree.mp4, 157.950000 s, sha256 a8a2e099a69b202e04c86f9efc52b2573c1ac8055ec668dd43864fdbeb13b8ee"
   },
+  "version": 1,
   "scenes": [
     {
+      "template": "title",
+      "eyebrow": "التشريح",
+      "eyebrow_en": "Anatomy",
+      "title": "شجرة البحث تجعل الفهرس سريعًا",
+      "title_en": "The Search Tree Makes the Index Fast",
+      "title_px": 80,
+      "byline": "من قائمة مرتّبة إلى شجرة متوازنة",
+      "lede": "الترتيب المنطقي وحده لا يكفي حين تكون الصفحات مبعثرة.",
+      "stats": [
+        {
+          "value": "4-5",
+          "label": "عمق شجرة فهرس بملايين السجلات"
+        },
+        {
+          "value": "B-tree",
+          "label": "شجرة بحث متوازنة، لا ثنائية"
+        }
+      ],
+      "reveal_at": "auto",
+      "duration": 22.37,
+      "narration": "عقد أوراق الفهرس تُخزَّن بترتيب عشوائي، فالموضع على القرص لا يقابل الموضع المنطقي في ترتيب الفهرس. فكيف تجد قاعدة البيانات مدخلًا واحدًا بين كل هذه الصفحات بسرعة؟ هنا تدخل شجرة البحث المتوازنة، أي شجرة B.",
+      "id": "use-the-index-luke-sql-anatomy-the-tree-p01"
+    },
+    {
+      "template": "section",
+      "kicker": "المشكلة",
+      "kicker_en": "The problem",
+      "title": "دليل هاتف مبعثر",
+      "title_en": "A scattered phone book",
+      "title_px": 76,
+      "item_px": 30,
+      "item_pad": 16,
+      "items": [
+        "عقد الأوراق مخزّنة بترتيب عشوائي على القرص",
+        "فالموضع الفيزيائي لا يقابل الموضع المنطقي",
+        "كفتح دليل هاتف صفحاته مبعثرة",
+        "فتحت عند Robinson، فلا ضمان أن يأتي Smith بعده",
+        "فتحتاج قاعدة البيانات بنية ثانية للبحث"
+      ],
+      "reveal_at": "auto",
+      "duration": 17.0,
+      "narration": "تخزّن قاعدة البيانات عقد الأوراق بترتيب عشوائي، فالموضع على القرص لا يقابل الموضع المنطقي وفق ترتيب الفهرس. ولذلك تحتاج بنية ثانية للعثور على المدخل بسرعة.",
+      "id": "use-the-index-luke-sql-anatomy-the-tree-p02"
+    },
+    {
+      "template": "section",
+      "kicker": "البنية",
+      "kicker_en": "The structure",
+      "title": "طبقة فوق طبقة",
+      "title_en": "Branch nodes above leaves",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "كل مدخل في العقدة الفرعية يحمل أكبر قيمة في ورقتها",
+        "وتُبنى طبقة فرعية تغطي جميع عقد الأوراق",
+        "ثم طبقة فوقها، حتى تتسع كل المفاتيح في عقدة جذرية",
+        "والعمق متساوٍ في كل موضع، فهي شجرة متوازنة"
+      ],
+      "reveal_at": "auto",
+      "duration": 36.76,
+      "narration": "تُبنى شجرة البحث طبقة فوق طبقة. فكل مدخل في العقدة الفرعية يقابل أكبر قيمة في عقدة الورقة التي يشير إليها، فتحمل العقدة الفرعية في مثال الكتاب القيم ستة وأربعين وثلاثة وخمسين وسبعة وخمسين وثلاثة وثمانين. وتُبنى طبقة أخرى فوق هذه، وتتكرر العملية حتى تتسع كل المفاتيح في عقدة واحدة هي الجذر. والعمق متساوٍ في كل موضع، ولهذا تسمى شجرة متوازنة.",
+      "id": "use-the-index-luke-sql-anatomy-the-tree-p03"
+    },
+    {
+      "template": "section",
+      "kicker": "البحث",
+      "kicker_en": "The traversal",
+      "title": "اجتياز الشجرة",
+      "title_en": "Tree traversal",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "نبدأ من العقدة الجذرية",
+        "ونقرأ المدخلات تصاعديًا حتى نجد قيمة أكبر من المفتاح أو تساويه",
+        "ثم نتبع الإشارة إلى العقدة الفرعية المقابلة",
+        "ونكرر حتى نصل إلى عقدة ورقية"
+      ],
+      "reveal_at": "auto",
+      "duration": 32.72,
+      "narration": "للبحث عن مفتاح، يبدأ الاجتياز عند العقدة الجذرية، وتُعالَج كل مدخلة بترتيب تصاعدي حتى تُوجد قيمة أكبر من مصطلح البحث أو تساويه، ثم تتبع قاعدة البيانات الإشارة إلى العقدة الفرعية المقابلة، وتكرر العملية حتى تصل إلى عقدة ورقة. فالبحث عن سبعة وخمسين مثلًا يمر بثلاثة وثمانين ثم ينزل، لا يقرأ الفهرس كله.",
+      "id": "use-the-index-luke-sql-anatomy-the-tree-p04"
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "الدرس الباقي",
+      "eyebrow_en": "The lesson that stays",
+      "title": "القوة الأولى للفهرسة",
+      "title_en": "Indexing's first power",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الوصول إلى أي عنصر بالعدد نفسه من الخطوات",
+        "فالعمق ينمو لوغاريتميًا، ببطء شديد",
+        "فهرس بملايين السجلات عمقه أربعة أو خمسة",
+        "والثمن: صيانة الشجرة عند كل كتابة"
+      ],
+      "reveal_at": "auto",
+      "duration": 33.24,
+      "narration": "اجتياز الشجرة هو القوة الأولى للفهرسة: الوصول إلى أي عنصر بالعدد نفسه من الخطوات، لأن الشجرة متوازنة، ولأن عمقها ينمو لوغاريتميًا ببطء شديد. فالفهارس الحقيقية التي تضم ملايين السجلات لها عمق أربعة أو خمسة، ونادرًا ما يُرى عمق ستة. والثمن أن قاعدة البيانات تحافظ على توازن الشجرة بعد كل إدراج وتعديل وحذف، وذلك عبء على الكتابة.",
+      "id": "use-the-index-luke-sql-anatomy-the-tree-p05"
+    },
+    {
       "template": "closing",
-      "id": "utl-sql-anatomy-the-tree-card",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "الفهارس البطيئة، الجزء الأول",
       "title_en": "",
-      "byline": "التشريح · الفهارس البطيئة، الجزء الأول",
+      "title_px": 76,
+      "byline": "التشريح · الفهارس البطيئة",
       "url": "/book/use-the-index-luke/sql-anatomy-slow-indexes/index/",
       "note": "Use The Index, Luke — use-the-index-luke.com",
-      "narration": "بهذا ينتهي هذا القسم. الصفحة التالية عن الفهارس البطيئة، الجزء الأول.",
-      "duration": 157.95
+      "reveal_at": "auto",
+      "duration": 4.76,
+      "narration": "لكن الشجرة السليمة لا تعني فهرسًا سريعًا دائمًا.",
+      "id": "use-the-index-luke-sql-anatomy-the-tree-p06"
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "التشريح · الفهارس البطيئة، الجزء الأول",
+      "title_en": "",
+      "title_px": 72,
+      "url": "/book/use-the-index-luke/sql-anatomy-slow-indexes/index/",
+      "note": "هذه ترجمة عربية غير رسمية · © كل الحقوق محفوظة — Markus Winand · Use The Index, Luke — use-the-index-luke.com",
+      "reveal_at": "auto",
+      "duration": 11.1,
+      "narration": "ففي الصفحة التالية نرى أول أسباب الفهرس البطيء، وهو ما يحدث حين يقرأ الاستعلام صفحات أكثر مما ينبغي.",
+      "id": "use-the-index-luke-sql-anatomy-the-tree-p07"
     }
-  ],
-  "voice": {
-    "name": "Achird",
-    "register": "فصحى تعليمية هادئة"
-  }
+  ]
 }

@@ -1,30 +1,280 @@
 {
   "id": "use-the-index-luke/sql-where-clause-the-equals-operator-slow-indexes-part-ii",
   "book": "use-the-index-luke",
-  "title": "sql-where-clause-the-equals-operator-slow-indexes-part-ii",
+  "title": "Slow Indexes, Part II (الفهارس البطيئة، الجزء الثاني)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوك)",
+  "head_right": "Chapter by chapter · Where clause (فصلًا فصلًا · بند where)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.75
+  },
   "provenance": {
     "page": "content/use-the-index-luke/sql-where-clause-the-equals-operator-slow-indexes-part-ii--index.md",
-    "reconstructed": "closing-card only",
-    "read_from": "use-the-index-luke--sql-where-clause-the-equals-operator-slow-indexes-part-ii.mp4 at 212.5 s, the clip's last frame",
-    "rebuild_guard": "Not a build source: this file holds only the closing card, read off the served clip's last frame. The narration and every other scene were never recovered, so nothing may be re-rendered from this file until the narration is authored first."
+    "narration_source": "the film's own caption track, static/media/use-the-index-luke/sql-where-clause-the-equals-operator-slow-indexes-part-ii--index.ar.vtt, 26 cues; each scene carries the cues that play over it, in order and unedited",
+    "reconstructed": "cards read off the film's own frames, scene by scene, after the cut and the voice existed; this file describes the film, it was not the film's source. The code blocks are transcribed from the cards as they are shown, spacing included",
+    "measured": "scene boundaries 17.93 / 38.29 / 58.93 / 76.33 / 93.93 / 112.33 / 133.01 / 154.29 / 175.49 / 196.93 / 203.56 s. Each is a caption cue start and a full-frame cut, found by frame differencing at 2 fps over 192x108 grey frames with the mean absolute difference above 1.2. Three other changes (63.5, 79.0 and 208.5 s) fall inside a card: those are reveals, not cuts",
+    "closing": "the film ends with two hand-off cards for the same page: 196.93-203.56 s drawn on this book's running head, then 203.56-212.99 s, the appended closing card, drawn on the theme's default running head (Structure and Interpretation of Computer Programs / Section by section). Both are recorded as they are on screen; the second card's head is a defect in the cut, not a reading of it, and a scene has no field for a per-card head; both closing headlines are Arabic-only while every other card in the film prints both languages, which the spec records as it stands The appended card's title also measures smaller in the film than the book-head card's does, and that card is being removed in a re-cut, so its 76 is an estimate that is not worth measuring further;",
+    "tail": "neither closing card is silent: the sentence on sound indexing starting from the query plays over the first, and the sentence naming the next chapter plays over the second",
+    "film": "utl--si2.mp4, 212.999349 s, sha256 3ca4ed41589b27ecb7f099799130d083a7d788b883458254809630756427f094"
   },
+  "version": 1,
   "scenes": [
     {
+      "template": "title",
+      "eyebrow": "بند where",
+      "eyebrow_en": "The where clause",
+      "title": "الفهارس البطيئة، الجزء الثاني",
+      "title_en": "Slow Indexes, Part II",
+      "title_px": 80,
+      "byline": "فهرس واحد، وأثر جانبي لم يتوقعه أحد",
+      "lede": "تحسين استعلام بفهرس قد يجعل استعلامًا آخر أبطأ.",
+      "stats": [
+        {
+          "value": "2",
+          "label": "خطتان لنفس الاستعلام: ثلاثون وسبع مئة"
+        },
+        {
+          "value": "1",
+          "label": "فهرس واحد يقلب القرار"
+        }
+      ],
+      "reveal_at": "auto",
+      "duration": 17.93,
+      "narration": "الفهرس الذي عكسناه في الفصل السابق خدم استعلامات كثيرة، لكن تغييره لم يخدم كل استعلام على الجدول. سنرى استعلامًا واحدًا صار أبطأ بعده، ولماذا اختار له المحسّن مسحًا كاملًا.",
+      "id": "use-the-index-luke-sql-where-clause-the-equals-operator-slow-indexes-part-ii-p01"
+    },
+    {
+      "template": "section",
+      "kicker": "الأثر الجانبي",
+      "kicker_en": "The side effect",
+      "title": "فهرس يخدم أكثر مما ظننا",
+      "title_en": "An index serving more",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "تغيير فهرس يؤثر في كل استعلام على الجدول",
+        "والفهرس المعكوس صالح لكل بحث بالشركة الفرعية",
+        "مهما كانت بقية شروط البند",
+        "فتتعدد مسارات الوصول للاستعلام الواحد"
+      ],
+      "reveal_at": "auto",
+      "duration": 20.36,
+      "narration": "تحسين فهرس المفتاح جعل كل استعلام يبحث بالشركة الفرعية يستخدمه، لكنه صالح لكل استعلام يستخدم ذلك العمود مهما كانت بقية البند. وحين تتعدد مسارات الوصول، يصبح قرار أيها أفضل من عمل المحسّن.",
+      "id": "use-the-index-luke-sql-where-clause-the-equals-operator-slow-indexes-part-ii-p02"
+    },
+    {
+      "template": "section",
+      "kicker": "المحسّن",
+      "kicker_en": "The optimizer",
+      "title": "من يختار الخطة",
+      "title_en": "Who picks the plan",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "يحوّل الجملة إلى خطة تنفيذ",
+        "القائم على القواعد: قواعد ثابتة، ونادر اليوم",
+        "القائم على التكلفة: خطط كثيرة ولكل واحدة تكلفة",
+        "والتكلفة من العمليات وأعداد الصفوف المقدّرة"
+      ],
+      "reveal_at": "auto",
+      "duration": 20.64,
+      "narration": "المحسّن يحوّل الجملة إلى خطة تنفيذ، وهو نوعان: قائم على القواعد بقواعد ثابتة ونادر اليوم، وقائم على التكلفة يولّد خططًا كثيرة. ويحسب لكل خطة تكلفة من العمليات المستخدمة وأعداد الصفوف المقدّرة.",
+      "id": "use-the-index-luke-sql-where-clause-the-equals-operator-slow-indexes-part-ii-p03"
+    },
+    {
+      "template": "section",
+      "kicker": "الاستعلام البطيء",
+      "kicker_en": "The slow query",
+      "title": "تطبيق الدليل الداخلي",
+      "title_en": "The phone book slows down",
+      "title_px": 76,
+      "item_px": 30,
+      "item_pad": 16,
+      "items": [
+        "بطؤ بعد الاندماج فحدّد استعلامه سببًا",
+        "يبحث باسم العائلة وبرقم الشركة معًا",
+        "وخطته تستخدم فهرس المفتاح الذي غيّرناه",
+        "بتكلفة ثلاثين، وهذا سبب كافٍ للاشتباه"
+      ],
+      "code": "SELECT first_name, last_name, subsidiary_id, phone_number\n  FROM employees\n WHERE last_name  = 'WINAND'\n   AND subsidiary_id = 30",
+      "code_caption": "من الصفحة: الاستعلام البطيء",
+      "extra_css": ".code pre{font-size:24px}",
+      "reveal_at": "auto",
+      "duration": 17.4,
+      "narration": "بعد الاندماج صار تطبيق دليل الهاتف الداخلي بطيئًا، والاستعلام يبحث باسم العائلة وبرقم الشركة معًا. وخطته تستخدم فهرس المفتاح الذي غيّرناه بتكلفة ثلاثين، وهذا وحده سبب كافٍ للاشتباه فيه.",
+      "id": "use-the-index-luke-sql-where-clause-the-equals-operator-slow-indexes-part-ii-p04"
+    },
+    {
+      "template": "section",
+      "kicker": "التلميح",
+      "kicker_en": "The hint",
+      "title": "منع الفهرس للمقارنة",
+      "title_en": "Blocking the index",
+      "title_px": 76,
+      "item_px": 30,
+      "item_pad": 16,
+      "items": [
+        "تلميح المحسّن يمنع استخدام فهرس بعينه",
+        "فنحصل على الخطة التي كانت قبل التغيير",
+        "ولا فهرس فيها أصلًا",
+        "لأن الفهرس القديم بدأ بعمود لا يظهر في البند"
+      ],
+      "code": "SELECT /*+ NO_INDEX(EMPLOYEES EMPLOYEES_PK) */\n       first_name, last_name\n  FROM employees\n WHERE last_name = 'WINAND'\n   AND subsidiary_id = 30",
+      "code_caption": "من الصفحة: تلميح يمنع الفهرس",
+      "extra_css": ".code pre{font-size:22px}",
+      "reveal_at": "auto",
+      "duration": 17.6,
+      "narration": "لمقارنة الحال قبل التغيير نمنع الفهرس بتلميح من تلميحات المحسّن، فنحصل على الخطة القديمة: مسح كامل للجدول، لأن الفهرس القديم كان يبدأ برقم الموظف الذي لا يظهر في البند أصلًا.",
+      "id": "use-the-index-luke-sql-where-clause-the-equals-operator-slow-indexes-part-ii-p05"
+    },
+    {
+      "template": "section",
+      "kicker": "المفارقة",
+      "kicker_en": "The paradox",
+      "title": "المسح الكامل يبدو أسرع",
+      "title_en": "The full scan looks faster",
+      "title_px": 76,
+      "item_px": 30,
+      "item_pad": 16,
+      "items": [
+        "تكلفة المسح أربع مئة وسبع وسبعون",
+        "وتكلفة الفهرس ثلاثون فقط",
+        "والاستعلام يطابق صفًا واحدًا لا أكثر",
+        "ومع ذلك المسح الكامل أسرع في القياس"
+      ],
+      "code": "|  0 | SELECT STATEMENT   |           |   1 | 477 |\n|* 1 |  TABLE ACCESS FULL | EMPLOYEES |   1 | 477 |",
+      "code_caption": "من الصفحة: الخطة القديمة",
+      "extra_css": ".code pre{font-size:24px}",
+      "reveal_at": "auto",
+      "duration": 18.4,
+      "narration": "المدهش أن المسح الكامل بدا أسرع مع أن تكلفته أربع مئة وسبع وسبعون مقابل ثلاثين للفهرس، والاستعلام يطابق صفًا واحدًا فقط، فاستخدام فهرس للعثور على صف واحد يجب أن يكون أسرع بكثير.",
+      "id": "use-the-index-luke-sql-where-clause-the-equals-operator-slow-indexes-part-ii-p06"
+    },
+    {
+      "template": "section",
+      "kicker": "السبب",
+      "kicker_en": "The cause",
+      "title": "جلب صفوف كثيرة فردًا فردًا",
+      "title_en": "Fetching many rows one by one",
+      "title_px": 72,
+      "item_px": 30,
+      "item_pad": 16,
+      "items": [
+        "الفهرس لا يغطي عمود اسم العائلة",
+        "فمسح النطاق يطبق مرشّح الشركة وحده",
+        "ثم تُجلب كل صفوف تلك الشركة من الجدول",
+        "وكل صف يُقرأ كاملًا ليُقيَّم عليه الاسم",
+        "فالمشكلة عدد الجلب لا عدد المطابقات"
+      ],
+      "reveal_at": "auto",
+      "duration": 20.68,
+      "narration": "السبب أن الفهرس لا يغطي عمود اسم العائلة، فمسح النطاق يطبّق مرشّح الشركة الفرعية وحده ثم يجلب كل صفوفها فردًا فردًا. وكل صف يُقرأ كاملًا ليُقيَّم عليه اسم العائلة، فالمشكلة عدد الجلب لا عدد المطابقات.",
+      "id": "use-the-index-luke-sql-where-clause-the-equals-operator-slow-indexes-part-ii-p07"
+    },
+    {
+      "template": "section",
+      "kicker": "الإحصاءات",
+      "kicker_en": "The statistics",
+      "title": "المحسّن يقدّر بالظن",
+      "title_en": "The optimizer guesses",
+      "title_px": 76,
+      "item_px": 30,
+      "item_pad": 16,
+      "items": [
+        "يقدّر الصفوف من إحصاءات الجداول والأعمدة",
+        "وأهمها المدرج التكراري لتوزيع الموظفين",
+        "وبتقدير افتراضي ظنّ الشركة أربعين صفًا",
+        "وهي في الحقيقة ألف صف",
+        "فحسب للفهرس تكلفة أقلّ مما هي"
+      ],
+      "reveal_at": "auto",
+      "duration": 21.28,
+      "narration": "يقدّر المحسّن عدد الصفوف من إحصاءات الجدول والأعمدة، وأهمها المدرج التكراري الذي يوزّع الموظفين على الشركات. وبتقدير افتراضي ظنّ الشركة أربعين صفًا وهي ألف، فحسب للفهرس تكلفة أقلّ مما هي.",
+      "id": "use-the-index-luke-sql-where-clause-the-equals-operator-slow-indexes-part-ii-p08"
+    },
+    {
+      "template": "section",
+      "kicker": "الفهرس الصحيح",
+      "kicker_en": "The right index",
+      "title": "فهرس على اسم العائلة",
+      "title_en": "An index on the name",
+      "title_px": 76,
+      "item_px": 30,
+      "item_pad": 16,
+      "items": [
+        "بإحصاءات صحيحة ترتفع التكلفة إلى ست مئة وثمانين",
+        "فيفضّل المحسّن المسح الكامل تلقائيًا",
+        "وفهرس على اسم العائلة يعطي تكلفة ثلاثة",
+        "فالفهرس المعرّف سليمًا يبقى الحل"
+      ],
+      "code": "CREATE INDEX emp_name ON employees (last_name)",
+      "code_caption": "من الصفحة: فهرس مختص للاسم",
+      "extra_css": ".code pre{font-size:24px}",
+      "reveal_at": "auto",
+      "duration": 21.2,
+      "narration": "وبإحصاءات صحيحة يرتفع تقدير الصفوف إلى ألف وترتفع تكلفة الفهرس إلى ست مئة وثمانين، فيفضّل المحسّن المسح الكامل، أما فهرس واحد على اسم العائلة فيعطي تكلفة ثلاثة، وهو الحل الصحيح.",
+      "id": "use-the-index-luke-sql-where-clause-the-equals-operator-slow-indexes-part-ii-p09"
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "الدرس",
+      "eyebrow_en": "The lesson that stays",
+      "title": "استخدام الفهرس ليس ضمانًا",
+      "title_en": "An index is not a promise",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "استخدام فهرس لا يعني أفضل تنفيذ ممكن",
+        "فالخطتان متطابقتان تقريبًا والأداء مختلف جدًا",
+        "والفهرس المعرّف سليمًا يبقى أفضل",
+        "والمسح الكامل ليس عدوًا دائمًا"
+      ],
+      "reveal_at": "auto",
+      "duration": 21.44,
+      "narration": "استخدام فهرس لا يعني تلقائيًا أفضل تنفيذ، فالخطتان في المثالين متطابقتان تقريبًا والتكلفة متقاربة والأداء مختلف جدًا. والفهرس المعرّف تعريفًا سليمًا يبقى أفضل من المسح الكامل، والمسح الكامل ليس عدوًا دائمًا.",
+      "id": "use-the-index-luke-sql-where-clause-the-equals-operator-slow-indexes-part-ii-p10"
+    },
+    {
       "template": "closing",
-      "id": "utl-sql-where-clause-the-equals-operator-slow-indexes-part-ii-card",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "الدوال في بند البحث",
       "title_en": "",
+      "title_px": 76,
+      "byline": "Use The Index, Luke — use-the-index-luke.com",
+      "url": "/book/use-the-index-luke/sql-where-clause-functions/index/",
+      "note": "بند where · الدوال",
+      "reveal_at": "auto",
+      "duration": 6.63,
+      "narration": "يبقى أن الفهرسة السليمة تبدأ من الاستعلام نفسه، لا من الفهرس.",
+      "id": "use-the-index-luke-sql-where-clause-the-equals-operator-slow-indexes-part-ii-p11"
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الدوال في بند البحث",
+      "title_en": "",
+      "title_px": 76,
       "byline": "بند where · الدوال",
       "url": "/book/use-the-index-luke/sql-where-clause-functions/index/",
-      "note": "Use The Index, Luke — use-the-index-luke.com",
-      "narration": "بهذا ينتهي هذا القسم. الصفحة التالية عن الدوال في بند البحث.",
-      "duration": 213.0
+      "note": "هذه ترجمة عربية غير رسمية · © كل الحقوق محفوظة — Markus Winand · Use The Index, Luke — use-the-index-luke.com",
+      "reveal_at": "auto",
+      "duration": 9.43,
+      "narration": "في الفصل التالي نرى أول ما يفسد الفهرسة: أن تلفّ العمود بدالة في بند البحث.",
+      "id": "use-the-index-luke-sql-where-clause-the-equals-operator-slow-indexes-part-ii-p12"
     }
-  ],
-  "voice": {
-    "name": "Achird",
-    "register": "فصحى تعليمية هادئة"
-  }
+  ]
 }

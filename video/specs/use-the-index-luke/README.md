@@ -18,6 +18,6 @@ Kept as a lesson, deliberately.
 - 19 contents indexes: the landing pages whose whole body is their section links.
 - 1 glossary stub: the covering-index entry.
 
-## The four closing-card-only reconstructions
+## The four reconstructed from their films
 
-`sql-anatomy-the-leaf-nodes`, `sql-anatomy-the-tree`, `sql-where-clause-the-equals-operator-concatenated-keys` and `sql-where-clause-the-equals-operator-slow-indexes-part-ii` are single-scene records of what shipped, not full specs. They count as specs in the page arithmetic. The last two fail `check_spec` on their card's Arabic line against the destination page's title; that defect is in the reconstruction, not in a film.
+`sql-anatomy-the-leaf-nodes`, `sql-anatomy-the-tree`, `sql-where-clause-the-equals-operator-concatenated-keys` and `sql-where-clause-the-equals-operator-slow-indexes-part-ii` were single-scene records of what shipped until 21 Dec 2026. Each was then reconstructed from its own film: the cards read off the film's frames, the narration taken verbatim from the film's caption track, the scene boundaries and the closing card's hold measured from the film. They are full specs now, and each describes what its film does, including the two closing cards the film ends with.
