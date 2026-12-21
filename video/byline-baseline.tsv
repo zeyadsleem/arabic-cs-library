@@ -11,4 +11,3 @@
 #   step 80 python3 scripts/video/check_siblings.py - lists 1917 specs whose page has no map row
 #           and whose head can only have come from the page title.
 # Written by: python3 scripts/video/check_spec.py --no-heads --bylines --write-byline-baseline video/specs
-video/specs/go-tasker/part1.json	go-tasker-part1-index-p07: the closing byline 'الجزء الأول · الدرس الثاني' is not a shortening of the label its destination page prints 'نسخ المشروع الأساسي'. The byline names the chapter the card hands forward to, in that page's words.
