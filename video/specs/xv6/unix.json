@@ -3,7 +3,7 @@
   "book": "xv6",
   "title": "Operating system interfaces (واجهات نظام التشغيل)",
   "head_left": "xv6: A Simple, Unix-like Teaching Operating System (نظام يونكس تعليمي)",
-  "head_right": "Chapter 1 (الفصل الأول)",
+  "head_right": "Operating system interfaces (واجهات نظام التشغيل)",
   "voice": {
     "name": "Achird",
     "register": "فصحى تعليمية هادئة"

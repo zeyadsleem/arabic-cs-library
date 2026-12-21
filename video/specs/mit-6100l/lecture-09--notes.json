@@ -3,7 +3,7 @@
   "book": "mit-6100l",
   "title": "Lecture 9 slides (شرائح المحاضرة 9: الدوال المجهولة والصفوف والقوائم)",
   "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
-  "head_right": "Lecture 9 · slides (المحاضرة 9 · الشرائح)",
+  "head_right": "Lists (دوال Lambda، والصفوف (Tuples)، والقوائم)",
   "voice": {
     "name": "Achird",
     "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"

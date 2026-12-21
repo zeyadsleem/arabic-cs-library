@@ -3,7 +3,7 @@
  "book": "xv6",
  "title": "Locking (القفل)",
  "head_left": "xv6: A Simple, Unix-like Teaching Operating System (نظام يونكس تعليمي)",
- "head_right": "Chapter 7 (الفصل السابع)",
+ "head_right": "Locking (القفل)",
  "voice": {
   "name": "Achird",
   "register": "فصحى تعليمية هادئة"
