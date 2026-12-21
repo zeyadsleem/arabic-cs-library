@@ -80,7 +80,7 @@
    "title_en": "Configuring Input",
    "byline": "الأمر",
    "url": "/book/game-programming-patterns/command/index/",
-   "note": "أنماط برمجة الألعاب — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · الترجمة العربية · creativecommons.org/licenses/by-nc-nd/4.0 · (CC BY-NC-ND 4.0)",
+   "note": "أنماط برمجة الألعاب — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · الترجمة العربية · creativecommons.org/licenses/by-nc-nd/4.0",
    "narration": "في الفصل القادم نبدأ بأوّل نمط: الوزن الخفيف، وألف شجرة تشترك في ما بينها.",
    "reveal_at": "auto",
    "duration": 14

@@ -156,7 +156,7 @@
    "title_px": 96,
    "byline": "الفصل الثاني والعشرون · المتغيّرات المحلّية",
    "url": "/book/crafting-interpreters/local-variables/index",
-   "note": "Crafting Interpreters — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية · (CC BY-NC-ND 4.0)",
+   "note": "Crafting Interpreters — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
    "narration": "ثم نعود إلى المكدّس من أوّله: كيف تُخزَّن المتغيّرات المحلّية، وكيف تُفتح الكتل وتُغلق.",
    "duration": 12,
    "reveal_at": "auto"

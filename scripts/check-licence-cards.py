@@ -424,6 +424,25 @@ def main():
         licence_id = (rule.get('licence_id') or '').strip()
         misses = []
 
+        # A card states its licence once. The id appears twice when a book's credit
+        # carries a compound bracket - "(CC BY-NC-ND 4.0 for the text / MIT for the
+        # code)" - and a marker is appended on top of it: the reader then sees the same
+        # licence twice and the sentence's id no longer says what it means about the
+        # code. The composer suppresses the marker for such a credit, so a duplicate
+        # here is stored text that predates that rule. Found on 21 Dec by reading
+        # eleven crafting-interpreters frames: 61 specs across two books carried it and
+        # this check passed every one of them.
+        #
+        # A URI carries the licence's own short name - opensource.org/licenses/MIT - so
+        # the id inside a URL is not a second statement of the licence. Counting it
+        # would fail every MIT book that prints a URI, which is a false positive of the
+        # kind that teaches people to skip a check.
+        prose = re.sub(r"\S*/\S*", " ", printed)
+        if licence_id and prose.count(licence_id) > 1:
+            misses.append(('marker', 'the card states %r %d times; a credit that already '
+                            'carries its licence must not be given a marker as well'
+                            % (licence_id, prose.count(licence_id))))
+
         # 1. credit - the row's own credit string, as the card prints it.
         #
         # Two cards in the tree print the credit in the byline slot and the reservation in

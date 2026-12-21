@@ -118,7 +118,7 @@
    "title_px": 96,
    "byline": "الفصل الثامن والعشرون · القفز ذهابًا وإيابًا",
    "url": "/book/crafting-interpreters/jumping-back-and-forth/index",
-   "note": "Crafting Interpreters — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية · (CC BY-NC-ND 4.0)",
+   "note": "Crafting Interpreters — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
    "narration": "أوّل ما نبنيه هو أبسط مرحلة: كيف تتحوّل محارف الشيفرة إلى رموز.",
    "duration": 12,
    "reveal_at": "auto"
