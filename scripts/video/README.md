@@ -171,6 +171,28 @@ Encode is the cost, not the cards: x264 at 1080p30 runs slower than realtime on
 one core, so budget roughly twice the video's length per video on a box like
 this one, and the number falls with cores.
 
+Those figures are a box to itself. Under contention they stretch, and past a
+point the shape changes rather than just the total: with five builders sharing
+the one core (load average about 6), **a single 34 second 1080p30 scene took over
+112 seconds to encode** - longer than one foreground command window. A run
+started in the foreground therefore died mid-segment every time and threw away
+its `.part`, and the mux restarted that scene from scratch on each attempt: six
+segments finished, the seventh never did, and no number of retries converged.
+
+A segment that outlasts the call it was started in cannot be finished from the
+foreground. Start the stage detached, keep its log, and poll it from later
+calls:
+
+```
+cd <repo> && setsid nohup python3 scripts/video/build.py --spec <spec> --out <out> \
+  --audio-dir <dir> --stage mux --resume > /tmp/mux.log 2>&1 < /dev/null &
+# later calls: tail /tmp/mux.log
+```
+
+The detached run outlives the call and keeps the segments it finishes, so the
+next attempt resumes instead of restarting. Give the same treatment to any stage
+whose slowest unit can exceed the call's time budget.
+
 ## File naming
 
 | thing | convention | example |
@@ -538,6 +560,16 @@ final path, and `<video>.raise.mp4` and `<video>.part.mp4` beside it. The mp4 at
 final path is the pre-raise file. It measures about **0.2 dB quiet**, it plays, and it
 **passes all seven gates** - render, media, audio, voice, cuts, poster, captions - because every
 one of them is asking a question the wrong file still answers.
+
+Do not use loudness to work out which file is which. A detached mux in the
+2026-12-21 wave finished its work and then left a `.part.mp4` beside the
+finished film, and **both measured -16.0 LUFS and -2.8 dBTP** - identical to the
+dB, so a level comparison called them the same file and would have kept the
+wrong one. What separated them was the build refusing to gate on that state, and
+the filename. Read the refusal, delete the leftovers, re-mux from the segments.
+
+A leftover `.part.mp4` is not by itself proof that the file at the final path is
+pre-raise, and the 0.2 dB above is a typical size, not a guaranteed one.
 
 The build refuses to resume from that state and prints the recovery, rather than
 carrying on: `--stage mux` exits with "left by an interrupted mux" and names the three
