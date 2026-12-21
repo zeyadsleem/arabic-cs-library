@@ -53,12 +53,23 @@ class ShortClipsAreWired(unittest.TestCase):
 
 
 class TheGateLoopStopsTheFilm(unittest.TestCase):
+    """The exit code, tested as a decision rather than as the text of a call.
+
+    These four assertions used to read build.py and search it for the exact
+    source text of the caption calls. That tests where a word appears, not what
+    the build does: the captions patch passed closing_pad to one of those calls
+    and the test failed while the behaviour it names was untouched. gate_exit_code
+    is that decision, pulled out of main() so it can be called.
+    """
+
     def test_the_build_exits_non_zero_when_a_gate_reports(self):
-        src = open(build.__file__, encoding="utf-8").read()
-        self.assertIn("return 0 if (not failures or args.allow_fail) else 1", src)
-        self.assertIn("failures = {k: v for k, v in gates.items() if v}", src)
-        self.assertIn("caption_coverage_gate(cue_list, total)", src)
-        self.assertIn("short_clip_gate(spec, clip_durations)", src)
+        self.assertEqual(build.gate_exit_code({"caption_coverage": ["stops at 51.2s"]}, False), 1)
+
+    def test_a_build_whose_gates_are_all_silent_exits_zero(self):
+        self.assertEqual(build.gate_exit_code({}, False), 0)
+
+    def test_allow_fail_relaxes_the_exit_code_and_nothing_else(self):
+        self.assertEqual(build.gate_exit_code({"caption_coverage": ["stops at 51.2s"]}, True), 0)
 
 
 if __name__ == "__main__":
