@@ -7,11 +7,11 @@
 # in_*:     reached from that npm script's body, following `npm run <name>` into other npm
 #           scripts, the import graph between scripts, and the commands a .sh runs. An import
 #           counts as reached. A dash under npm_scripts means nothing names it directly.
-# scope:    94 of 274 scripts under scripts/ present themselves this way; 18 of those have no
+# scope:    95 of 276 scripts under scripts/ present themselves this way; 18 of those have no
 #           chain at all. test_* and *.test.* are excluded on both sides: a test that imports
 #           a gate is testing it, not running it. The three npm chains are read; the workflow
 #           file is not, so a "no" means no npm chain reaches it.
-# generated: 2026-12-21 from main 59f9e9049b62 (this line is not compared by --check)
+# generated: 2026-12-21 from main dcd56c488085 (this line is not compared by --check)
 script	in_content	in_build	in_deploy	npm_scripts	says
 scripts/audit-content.mjs	no	no	yes	audit:content,check:heavy	(no header comment)
 scripts/check-anchors.mjs	yes	no	no	check:anchors,check:library:blocking	Report in-page anchors that address nothing, per course.
@@ -86,6 +86,7 @@ scripts/video/check_no_bidi_isolates.py	yes	no	no	check:library:blocking	No spec
 scripts/video/check_note_source_form.py	yes	no	no	check:library:blocking	A closing note is source, not a copy of the frame.
 scripts/video/check_poster_follows_spec.py	yes	no	no	content:blocking	A committed poster has to follow the spec that produces it.
 scripts/video/check_poster_from_film.py	yes	no	no	check:library:blocking	Judge a poster against its own film, with no derived field to trust.
+scripts/video/check_poster_settled.py	yes	no	no	-	A poster has to be a settled frame, not a moment in a dissolve.
 scripts/video/check_posters.py	yes	no	no	-	Check that every wired poster shows the card BEFORE its reveal.
 scripts/video/check_reveal_hold.py	yes	no	no	check:library:blocking	Every authored reveal has to finish inside its own scene, and hold before the cut.
 scripts/video/check_row_labels.py	yes	no	no	check:library:reporting,content:reporting:all	Every row's label against the title its page prints.
