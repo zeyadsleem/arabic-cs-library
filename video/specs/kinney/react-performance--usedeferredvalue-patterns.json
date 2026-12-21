@@ -26,7 +26,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--usedeferredvalue-patterns-p01",
-      "duration": 33.1,
+      "duration": 34.374,
       "kicker": "الألم",
       "kicker_en": "The pain",
       "items": [
@@ -42,7 +42,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--usedeferredvalue-patterns-p02",
-      "duration": 43.45,
+      "duration": 49.633,
       "kicker": "الحلّ",
       "kicker_en": "The fix",
       "items": [
@@ -58,7 +58,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--usedeferredvalue-patterns-p03",
-      "duration": 34.48,
+      "duration": 34.377,
       "kicker": "النمط",
       "kicker_en": "The pattern",
       "items": [
@@ -74,7 +74,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--usedeferredvalue-patterns-p04",
-      "duration": 29.66,
+      "duration": 28.990,
       "kicker": "الشرط",
       "kicker_en": "The condition",
       "items": [
@@ -90,7 +90,7 @@
     {
       "template": "closing",
       "id": "kinney-react-performance--usedeferredvalue-patterns-p05",
-      "duration": 6.21,
+      "duration": 9.803,
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "أداء useActionState",

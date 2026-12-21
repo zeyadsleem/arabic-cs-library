@@ -26,7 +26,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--tree-shaking-optimization-p01",
-      "duration": 37.24,
+      "duration": 42.896,
       "kicker": "التعريف",
       "kicker_en": "The definition",
       "items": [
@@ -42,7 +42,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--tree-shaking-optimization-p02",
-      "duration": 40,
+      "duration": 43.247,
       "kicker": "الرهان",
       "kicker_en": "The stakes",
       "items": [
@@ -58,7 +58,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--tree-shaking-optimization-p03",
-      "duration": 31.72,
+      "duration": 35.051,
       "kicker": "الكيف",
       "kicker_en": "The mechanism",
       "items": [
@@ -74,7 +74,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--tree-shaking-optimization-p04",
-      "duration": 32.41,
+      "duration": 34.064,
       "kicker": "الحدّ",
       "kicker_en": "The limit",
       "items": [
@@ -90,7 +90,7 @@
     {
       "template": "closing",
       "id": "kinney-react-performance--tree-shaking-optimization-p05",
-      "duration": 8.28,
+      "duration": 11.766,
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "ميزانيات الأداء والأتمتة",

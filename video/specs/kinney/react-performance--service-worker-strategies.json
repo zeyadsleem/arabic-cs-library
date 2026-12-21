@@ -26,7 +26,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--service-worker-strategies-p01",
-      "duration": 24.14,
+      "duration": 25.446,
       "kicker": "اللحظة",
       "kicker_en": "The moment",
       "items": [
@@ -42,7 +42,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--service-worker-strategies-p02",
-      "duration": 33.79,
+      "duration": 38.859,
       "kicker": "الدور",
       "kicker_en": "The role",
       "items": [
@@ -58,7 +58,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--service-worker-strategies-p03",
-      "duration": 30.34,
+      "duration": 33.251,
       "kicker": "أبعد من الاتصال",
       "kicker_en": "Beyond offline",
       "items": [
@@ -74,7 +74,7 @@
     {
       "template": "section",
       "id": "kinney-react-performance--service-worker-strategies-p04",
-      "duration": 33.1,
+      "duration": 33.785,
       "kicker": "القاعدة",
       "kicker_en": "The rule",
       "items": [
@@ -90,7 +90,7 @@
     {
       "template": "closing",
       "id": "kinney-react-performance--service-worker-strategies-p05",
-      "duration": 8.28,
+      "duration": 12.242,
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "قواعد التخمين وتحسين ذاكرة bfcache",
