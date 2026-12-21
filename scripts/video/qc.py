@@ -3242,7 +3242,25 @@ def page_chapter_number(title):
     m = re.match(r"^\s*(\d+)\s*[.\-\u2013]", title or "")
     if m:
         return int(m.group(1))
+    # A page may print its number with nothing after it: "16 Generating Functions".
+    # Only a one- or two-digit lead counts, because "500 Lines or Less" is a book's
+    # name and not a chapter number, and nothing in this library numbers a chapter
+    # above 99.
+    m = re.match(r"^\s*(\d{1,2})\s+\S", title or "")
+    if m:
+        return int(m.group(1))
     return chapter_ordinal(title or "")[0]
+
+
+def title_prints_number(title, value):
+    """Whether a page title prints this exact number, as Latin or Arabic-Indic digits."""
+    if value is None:
+        return False
+    s = title or ""
+    if re.search(r"(?<![\d\u0660-\u0669])%d(?![\d\u0660-\u0669])" % int(value), s):
+        return True
+    arabic = "".join(chr(0x0660 + int(d)) for d in str(int(value)))
+    return arabic in s
 
 
 def head_claim_findings(spec, page_title):
@@ -3284,6 +3302,8 @@ def head_claim_findings(spec, page_title):
         chapter, phrase = chapter_ordinal(text or "")
         lecture = _lecture_value(text or "")
         if chapter is not None:
+            if title_prints_number(page_title, chapter):
+                return
             if page_chapter is not None:
                 if page_chapter != chapter:
                     out.append(("chapter", "contradicted",

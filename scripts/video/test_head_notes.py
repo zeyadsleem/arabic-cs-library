@@ -150,6 +150,20 @@ class HeadClaimAgainstItsOwnPage(unittest.TestCase):
         self.assertEqual(qc.page_chapter_number("16. Appendix 1: Chapter 1 for Java Programmers"), 16)
 
 
+    def test_a_page_that_prints_the_number_corroborates_the_card(self):
+        # mathematics-for-cs prints "16 Generating Functions": the number is there,
+        # with no separator after it, and a reader that needs "16." misses it.
+        self.assertEqual(qc.head_claim_findings({"head_right": "Chapter 16"},
+                                                "16 Generating Functions (\u0627\u0644\u062f\u0648\u0627\u0644 \u0627\u0644\u0645\u0648\u0644\u0651\u062f\u0629)"), [])
+
+    def test_a_page_that_prints_a_different_number_contradicts_the_card(self):
+        found = qc.head_claim_findings({"head_right": "Chapter 17"}, "16 Generating Functions")
+        self.assertEqual(found[0][1], "contradicted")
+
+    def test_a_book_title_starting_with_a_big_number_is_not_a_chapter(self):
+        self.assertIsNone(qc.page_chapter_number("500 Lines or Less (\u062e\u0645\u0633\u0645\u0626\u0629 \u0633\u0637\u0631 \u0623\u0648 \u0623\u0642\u0644)"))
+
+
 class CardOrdinalAgainstItsPage(unittest.TestCase):
     """Class A contradicts a number the book prints; class B prints one where it prints none."""
 

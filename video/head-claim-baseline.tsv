@@ -12,7 +12,7 @@
 # is its name, so reading the phrase first made a correct card look contradicted.
 # count-chapter-contradicted: 0
 # count-lecture-contradicted: 0
-# count-chapter-uncorroborated: 455
+# count-chapter-uncorroborated: 395
 # count-lecture-uncorroborated: 415
 book	page	film	version	class	finding
 ahastack	ai-agents--index	ai-agents--index.json		chapter-uncorroborated	the running head (head_right) prints 'Chapter 7' but the film's own page title prints no chapter number
@@ -267,12 +267,6 @@ db-performance-at-scale	ch09--index	ch09--index.json		chapter-uncorroborated	the
 db-performance-at-scale	ch10--index	ch10--index.json		chapter-uncorroborated	the running head (head_right) prints 'Chapter 10' but the film's own page title prints no chapter number
 db-performance-at-scale	ch11--index	ch11--index.json		chapter-uncorroborated	the running head (head_right) prints 'Chapter 11' but the film's own page title prints no chapter number
 discrete-math	backmatter--index	backmatter--index.json		chapter-uncorroborated	the running head (head_right) prints 'Chapter 6' but the film's own page title prints no chapter number
-discrete-math	ch_counting--index	ch_counting--index.json		chapter-uncorroborated	the running head (head_right) prints 'Chapter 3' but the film's own page title prints no chapter number
-discrete-math	ch_graphtheory--index	ch_graphtheory--index.json		chapter-uncorroborated	the running head (head_right) prints 'Chapter 2' but the film's own page title prints no chapter number
-discrete-math	ch_intro--index	ch_intro--index.json		chapter-uncorroborated	the running head (head_right) prints 'Chapter 0' but the film's own page title prints no chapter number
-discrete-math	ch_logic--index	ch_logic--index.json		chapter-uncorroborated	the running head (head_right) prints 'Chapter 1' but the film's own page title prints no chapter number
-discrete-math	ch_sequences--index	ch_sequences--index.json		chapter-uncorroborated	the running head (head_right) prints 'Chapter 4' but the film's own page title prints no chapter number
-discrete-math	ch_structures--index	ch_structures--index.json		chapter-uncorroborated	the running head (head_right) prints 'Chapter 5' but the film's own page title prints no chapter number
 effective-go	commentary--index	commentary.json		chapter-uncorroborated	effective-go-commentary-p01: the eyebrow prints 'الفصل الثالث' but the film's own page title prints no chapter number
 effective-go	concurrency--index	concurrency.json	1	chapter-uncorroborated	effective-go-concurrency-p01: the eyebrow prints 'الفصل الرابع عشر' but the film's own page title prints no chapter number
 effective-go	data--index	data.json	1	chapter-uncorroborated	effective-go-data-p01: the eyebrow prints 'الفصل الثامن' but the film's own page title prints no chapter number
@@ -750,29 +744,7 @@ learn-ocaml	sets-and-dictionaries--index	sets-and-dictionaries--index.json		chap
 learn-ocaml	sorting--index	sorting--index.json		chapter-uncorroborated	the running head (head_right) prints 'الفصل الثاني عشر' but the film's own page title prints no chapter number
 learn-ocaml	working-environment--index	working-environment-index.json	2	chapter-uncorroborated	the running head (head_right) prints 'الفصل الأول' but the film's own page title prints no chapter number
 learn-ocaml	zippers--index	zippers--index.json		chapter-uncorroborated	the running head (head_right) prints 'الفصل التاسع' but the film's own page title prints no chapter number
-mathematics-for-cs	ch01-what-is-a-proof--index	1-0-overview.json	1	chapter-uncorroborated	the running head (head_right) prints 'Chapter 1' but the film's own page title prints no chapter number
-mathematics-for-cs	ch16-generating-functions--index	16-0-overview.json		chapter-uncorroborated	the running head (head_right) prints 'Chapter 16' but the film's own page title prints no chapter number
-mathematics-for-cs	ch17-events-probability--index	17-0-overview.json		chapter-uncorroborated	the running head (head_right) prints 'Chapter 17' but the film's own page title prints no chapter number
-mathematics-for-cs	ch18-conditional-probability--index	18-0-overview.json		chapter-uncorroborated	the running head (head_right) prints 'Chapter 18' but the film's own page title prints no chapter number
-mathematics-for-cs	ch19-random-variables--index	19-0-overview.json		chapter-uncorroborated	the running head (head_right) prints 'Chapter 19' but the film's own page title prints no chapter number
-mathematics-for-cs	ch02-well-ordering--index	2-0-overview.json	2	chapter-uncorroborated	the running head (head_right) prints 'Chapter 2' but the film's own page title prints no chapter number
-mathematics-for-cs	ch20-deviation--index	20-0-overview.json		chapter-uncorroborated	the running head (head_right) prints 'Chapter 20' but the film's own page title prints no chapter number
-mathematics-for-cs	ch03-logical-formulas--index	3-0-overview.json	2	chapter-uncorroborated	the running head (head_right) prints 'Chapter 3' but the film's own page title prints no chapter number
-mathematics-for-cs	ch04-math-data-types--index	4-0-overview.json	2	chapter-uncorroborated	the running head (head_right) prints 'Chapter 4' but the film's own page title prints no chapter number
 mathematics-for-cs	ch08-infinite-sets--sec-more-countable-and-uncountable-sets	8-1-5-more-countable.json	2	chapter-uncorroborated	the running head (head_right) prints 'Chapter 8' but the film's own page title prints no chapter number
-mathematics-for-cs	ch05-induction--index	ch05-induction-1.json	3	chapter-uncorroborated	the running head (head_right) prints 'Chapter 5' but the film's own page title prints no chapter number
-mathematics-for-cs	ch06-state-machines--index	ch06-state-machines-1.json	2	chapter-uncorroborated	the running head (head_right) prints 'Chapter 6' but the film's own page title prints no chapter number
-mathematics-for-cs	ch07-recursive-data-types--index	ch07-recursive-data-types--index.json	1	chapter-uncorroborated	the running head (head_right) prints 'Chapter 7' but the film's own page title prints no chapter number
-mathematics-for-cs	ch08-infinite-sets--index	ch08-infinite-sets-1.json	1	chapter-uncorroborated	the running head (head_right) prints 'Chapter 8' but the film's own page title prints no chapter number
-mathematics-for-cs	ch09-number-theory--index	ch09-number-theory-1.json	1	chapter-uncorroborated	the running head (head_right) prints 'Chapter 9' but the film's own page title prints no chapter number
-mathematics-for-cs	ch10-directed-graphs--index	ch10-directed-graphs-1.json	1	chapter-uncorroborated	the running head (head_right) prints 'Chapter 10' but the film's own page title prints no chapter number
-mathematics-for-cs	ch11-communication-networks--index	ch11-communication-networks-1.json	2	chapter-uncorroborated	the running head (head_right) prints 'Chapter 11' but the film's own page title prints no chapter number
-mathematics-for-cs	ch12-simple-graphs--index	ch12-simple-graphs-1.json	2	chapter-uncorroborated	the running head (head_right) prints 'Chapter 12' but the film's own page title prints no chapter number
-mathematics-for-cs	ch13-planar-graphs--index	ch13-planar-graphs--index.json	2	chapter-uncorroborated	the running head (head_right) prints 'Chapter 13' but the film's own page title prints no chapter number
-mathematics-for-cs	ch14-sums-asymptotics--index	ch14-sums-asymptotics--index.json	1	chapter-uncorroborated	the running head (head_right) prints 'Chapter 14' but the film's own page title prints no chapter number
-mathematics-for-cs	ch15-cardinality-rules--index	ch15-cardinality-rules-1.json	2	chapter-uncorroborated	the running head (head_right) prints 'Chapter 15' but the film's own page title prints no chapter number
-mathematics-for-cs	ch21-random-walks--index	ch21-random-walks--index.json	1	chapter-uncorroborated	the running head (head_right) prints 'Chapter 21' but the film's own page title prints no chapter number
-mathematics-for-cs	ch22-recurrences--index	ch22-recurrences--index.json	1	chapter-uncorroborated	the running head (head_right) prints 'Chapter 22' but the film's own page title prints no chapter number
 missing-semester	agentic-coding--index	agentic-coding.json	3	lecture-uncorroborated	the running head (head_right) prints lecture 7 but the film's own page title prints no number
 missing-semester	beyond-code--index	beyond-code.json	3	lecture-uncorroborated	the running head (head_right) prints lecture 8 but the film's own page title prints no number
 missing-semester	code-quality--index	code-quality.json	2	lecture-uncorroborated	the running head (head_right) prints lecture 9 but the film's own page title prints no number
@@ -804,38 +776,6 @@ ocaml-cs3110	interp--index	interp--index.json		chapter-uncorroborated	the runnin
 ocaml-cs3110	intro--index	intro.json	1	chapter-uncorroborated	the running head (head_right) prints 'Chapter 1' but the film's own page title prints no chapter number
 ocaml-cs3110	modules--index	modules--index.json		chapter-uncorroborated	the running head (head_right) prints 'Chapter 5' but the film's own page title prints no chapter number
 ocaml-cs3110	mut--index	mut--index.json		chapter-uncorroborated	the running head (head_right) prints 'Chapter 6' but the film's own page title prints no chapter number
-ocaml-manual	ch01--index	ch01.json	2	chapter-uncorroborated	the running head (head_right) prints 'Chapter 1' but the film's own page title prints no chapter number
-ocaml-manual	ch02--index	ch02--index.json		chapter-uncorroborated	the running head (head_right) prints 'Chapter 2' but the film's own page title prints no chapter number
-ocaml-manual	ch03--index	ch03--index.json		chapter-uncorroborated	the running head (head_right) prints 'Chapter 3' but the film's own page title prints no chapter number
-ocaml-manual	ch04--index	ch04--index.json		chapter-uncorroborated	the running head (head_right) prints 'Chapter 4' but the film's own page title prints no chapter number
-ocaml-manual	ch05--index	ch05--index.json		chapter-uncorroborated	the running head (head_right) prints 'Chapter 5' but the film's own page title prints no chapter number
-ocaml-manual	ch06--index	ch06--index.json		chapter-uncorroborated	the running head (head_right) prints 'Chapter 6' but the film's own page title prints no chapter number
-ocaml-manual	ch07--index	ch07--index.json		chapter-uncorroborated	the running head (head_right) prints 'Chapter 7' but the film's own page title prints no chapter number
-ocaml-manual	ch08--index	ch08--index.json		chapter-uncorroborated	the running head (head_right) prints 'Chapter 8' but the film's own page title prints no chapter number
-ocaml-manual	ch09--index	ch09--index.json		chapter-uncorroborated	the running head (head_right) prints 'Chapter 9' but the film's own page title prints no chapter number
-ocaml-manual	ch10--index	ch10--index.json		chapter-uncorroborated	the running head (head_right) prints 'Chapter 10' but the film's own page title prints no chapter number
-ocaml-manual	ch11--index	ch11--index.json		chapter-uncorroborated	the running head (head_right) prints 'Chapter 11' but the film's own page title prints no chapter number
-ocaml-manual	ch12--index	ch12--index.json		chapter-uncorroborated	the running head (head_right) prints 'Chapter 12' but the film's own page title prints no chapter number
-ocaml-manual	ch13--index	ch13--index.json		chapter-uncorroborated	the running head (head_right) prints 'Chapter 13' but the film's own page title prints no chapter number
-ocaml-manual	ch14--index	ch14--index.json		chapter-uncorroborated	the running head (head_right) prints 'Chapter 14' but the film's own page title prints no chapter number
-ocaml-manual	ch15--index	ch15--index.json		chapter-uncorroborated	the running head (head_right) prints 'Chapter 15' but the film's own page title prints no chapter number
-ocaml-manual	ch16--index	ch16--index.json		chapter-uncorroborated	the running head (head_right) prints 'Chapter 16' but the film's own page title prints no chapter number
-ocaml-manual	ch17--index	ch17--index.json		chapter-uncorroborated	the running head (head_right) prints 'Chapter 17' but the film's own page title prints no chapter number
-ocaml-manual	ch18--index	ch18--index.json		chapter-uncorroborated	the running head (head_right) prints 'Chapter 18' but the film's own page title prints no chapter number
-ocaml-manual	ch19--index	ch19--index.json		chapter-uncorroborated	the running head (head_right) prints 'Chapter 19' but the film's own page title prints no chapter number
-ocaml-manual	ch20--index	ch20--index.json		chapter-uncorroborated	the running head (head_right) prints 'Chapter 20' but the film's own page title prints no chapter number
-ocaml-manual	ch21--index	ch21--index.json		chapter-uncorroborated	the running head (head_right) prints 'Chapter 21' but the film's own page title prints no chapter number
-ocaml-manual	ch22--index	ch22--index.json		chapter-uncorroborated	the running head (head_right) prints 'Chapter 22' but the film's own page title prints no chapter number
-ocaml-manual	ch23--index	ch23--index.json		chapter-uncorroborated	the running head (head_right) prints 'Chapter 23' but the film's own page title prints no chapter number
-ocaml-manual	ch24--index	ch24--index.json		chapter-uncorroborated	the running head (head_right) prints 'Chapter 24' but the film's own page title prints no chapter number
-ocaml-manual	ch25--index	ch25--index.json		chapter-uncorroborated	the running head (head_right) prints 'Chapter 25' but the film's own page title prints no chapter number
-ocaml-manual	ch26--index	ch26--index.json		chapter-uncorroborated	the running head (head_right) prints 'Chapter 26' but the film's own page title prints no chapter number
-ocaml-manual	ch27--index	ch27--index.json		chapter-uncorroborated	the running head (head_right) prints 'Chapter 27' but the film's own page title prints no chapter number
-ocaml-manual	ch28--index	ch28--index.json		chapter-uncorroborated	the running head (head_right) prints 'Chapter 28' but the film's own page title prints no chapter number
-ocaml-manual	ch29--index	ch29--index.json		chapter-uncorroborated	the running head (head_right) prints 'Chapter 29' but the film's own page title prints no chapter number
-ocaml-manual	ch30--index	ch30--index.json		chapter-uncorroborated	the running head (head_right) prints 'Chapter 30' but the film's own page title prints no chapter number
-ocaml-manual	ch31--index	ch31--index.json		chapter-uncorroborated	the running head (head_right) prints 'Chapter 31' but the film's own page title prints no chapter number
-ocaml-manual	ch32--index	ch32--index.json		chapter-uncorroborated	the running head (head_right) prints 'Chapter 32' but the film's own page title prints no chapter number
 patterns-dev	vanilla--bundle-splitting	bundle-splitting.json	2	chapter-uncorroborated	patterns-dev-bundle-p01: the eyebrow prints 'الفصل الأول' but the film's own page title prints no chapter number
 patterns-dev	vanilla--compression	compression.json		chapter-uncorroborated	patterns-dev-compression-p01: the eyebrow prints 'الفصل الأول' but the film's own page title prints no chapter number
 patterns-dev	vanilla--dynamic-import	dynamic-import.json		chapter-uncorroborated	patterns-dev-dynamic-import-p01: the eyebrow prints 'الفصل الأول' but the film's own page title prints no chapter number
