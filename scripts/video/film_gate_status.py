@@ -39,7 +39,10 @@ def films():
 def spec_for(film):
     """The spec whose id the film's name carries, or None."""
     stem = os.path.basename(film)[:-4]
-    for path in glob.glob(os.path.join(REPO, "video", "specs", "*", "*.json")):
+    # Recursive: one nested spec exists (postgres-internals/pgsql*.json is the only book at
+    # specs/<book>/<file>, the rest are flat), and a one-level glob would report a film whose
+    # spec is nested as a film with no spec at all.
+    for path in glob.glob(os.path.join(REPO, "video", "specs", "**", "*.json"), recursive=True):
         if os.path.basename(path)[:-5] in stem:
             return json.load(open(path, encoding="utf-8"))
     return None
