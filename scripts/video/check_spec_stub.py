@@ -22,6 +22,7 @@ from __future__ import annotations
 import argparse
 import glob
 import json
+import tempfile
 import os
 import re
 import subprocess
@@ -119,10 +120,18 @@ def _map_and_captions_closing(entry):
 def measured_closing(key, entry):
     """(seconds, source) for the closing card; (None, None) when it cannot be measured.
 
-    source is "film" when the number was read off the cached mp4, and "map+captions" when it
-    was derived from the map's duration and the caption track because the mp4 is not cached.
-    The caller prints the source, because a derived number and a measured one are different
-    evidence and a green line should say which it got.
+    source is "film" when the closing card's start was read from the cached mp4's picture, and
+    "film-tail" when it was read from the last 60 seconds of that film and the card began
+    before the window, which makes the number a floor rather than a hold. When there is no
+    cached film the answer is (None, None) and the caller judges the declared number as a
+    declared number, naming it as a plan.
+
+    What this is not any more: film duration minus the START of the last caption cue. That was
+    the definition until 21 Dec and it is a different quantity - it is the closing card's hold
+    only when the last cue sits on the closing card. On kinney/react-performance the last cue
+    is a line on card 8 of 11 and the closing card is silent, so it reported 51.88s for a card
+    that holds 11.77s; on pgexercises/basic it reported 17.23s for a card that holds 5.17s.
+    Wrong in both directions, so no margin could have corrected it.
 
     The spec's declared closing length is an estimate even for a spec that describes a
     real film: 44 of the 105 specs that declared a closing card over 15s matched their
@@ -136,19 +145,91 @@ def measured_closing(key, entry):
     and says so.
     """
     src = (entry or {}).get("src") or ""
-    captions = (entry or {}).get("captions") or ""
-    if src and captions:
-        film = os.path.join(_cache_dir(), os.path.basename(src))
-        vtt = os.path.join(CAPTIONS, captions.lstrip("/"))
-        if os.path.exists(film) and os.path.exists(vtt):
-            total = _ffprobe_seconds(film)
-            last = _last_cue_start(vtt)
-            if total and last is not None and last < total:
-                return total - last, "film"
-    derived = _map_and_captions_closing(entry)
-    if derived is not None:
-        return derived, "map+captions"
+    film = os.path.join(_cache_dir(), os.path.basename(src)) if src else ""
+    if film and os.path.exists(film):
+        total = _ffprobe_seconds(film)
+        found = _last_card_start(film)
+        if total and found is not None:
+            start, clamped = found
+            if start < total:
+                return total - start, ("film-tail" if clamped else "film")
     return None, None
+
+
+WINDOW_SECONDS = 30      # twice the ceiling: a card starting earlier is already over it
+CLAMP_SECONDS = 0.5      # a last start this close to the window's edge began before it
+
+
+def _last_card_start(film):
+    """(start, clamped) for the film's last card, from the picture; None when unreadable.
+
+    The old definition was film duration minus the START of the last caption cue, and that is
+    the closing card's hold only when the last cue happens to sit on the closing card. On
+    kinney/react-performance the last cue is a line on card 8 of 11 and the closing card is
+    silent, so the old number was 51.88s for a card that holds 11.77s. The two are different
+    quantities, and the gap runs both ways: pgexercises/basic's card holds 5.17s where the old
+    number said 17.23.
+
+    So the start comes from the picture now, through scene_spans, which is the only thing in
+    the tree that knows where a card begins. boundaries() returns the transitions and the
+    film's own end, so the last card starts at the second-to-last entry.
+    """
+    try:
+        from video import scene_spans
+    except ImportError:
+        return None
+    # The sidecar: measuring a film costs seconds, and a gate that re-measures 155 cached
+    # films on every run is a gate somebody turns off. Keyed on the file's size and mtime, so
+    # a film that changed is measured again rather than answered from a stale entry - a cache
+    # that returns the old number for a new film is worse than no cache, because the number
+    # still looks measured.
+    sidecar = film + ".closing.json"
+    try:
+        st = os.stat(film)
+        saved = json.load(open(sidecar, encoding="utf-8"))
+        if (saved.get("size") == st.st_size and abs(saved.get("mtime", 0) - st.st_mtime) < 1e-6
+                and isinstance(saved.get("start"), (int, float))):
+            return float(saved["start"]), bool(saved.get("clamped"))
+    except (OSError, ValueError):
+        pass
+
+    total = scene_spans.duration(film)
+    if not total:
+        return None
+    # The tail window. A closing card longer than the window still fails the ceiling test -
+    # it started before the window opened - so the window only costs the NUMBER, and a row
+    # whose card starts at the window's edge is reported as "at least" and never written
+    # into a spec. 60s is four times the ceiling; a longer window buys nothing.
+    window = min(WINDOW_SECONDS, total)
+    with tempfile.TemporaryDirectory(prefix="closing-") as tmp:
+        tail = os.path.join(tmp, "tail.mp4")
+        cut = subprocess.run(["ffmpeg", "-v", "error", "-y", "-sseof", "-%d" % window,
+                              "-i", film, "-c", "copy", tail], capture_output=True)
+        if cut.returncode != 0 or not os.path.exists(tail):
+            return None
+        tail_total = scene_spans.duration(tail)
+        if not tail_total:
+            return None
+        offset = total - tail_total
+        try:
+            # fps 10: at 4 the same card measured 11.25s where the film holds 11.77, and a
+            # number that is half a second short is the unsafe direction for a ceiling test.
+            # The sidecar is what makes the cost acceptable, not a coarser sample.
+            bounds = scene_spans.boundaries(tail)
+        except (OSError, subprocess.SubprocessError, ValueError):
+            return None
+    starts = [b for b in bounds if b < tail_total]
+    if not starts:
+        return None
+    found = (offset + starts[-1], starts[-1] <= CLAMP_SECONDS)
+    try:
+        st = os.stat(film)
+        with open(sidecar, "w", encoding="utf-8") as fh:
+            json.dump({"size": st.st_size, "mtime": st.st_mtime,
+                       "start": found[0], "clamped": found[1]}, fh)
+    except OSError:
+        pass
+    return found
 
 
 def rows(specs_dir):
@@ -196,17 +277,13 @@ def shape_problems(spec, film, closing_measured=None, closing_source=None):
                 # whatever the spec declares, and a card under it is not one however much
                 # the plan over-estimated.
                 if closing_measured > CARD_MAX_SECONDS:
-                    if closing_source == "map+captions":
-                        out.append(("closing-card-too-long",
-                                    "closing scene %s holds %.2fs by the map's duration and "
-                                    "the caption track (the mp4 is not cached), longer than a "
-                                    "card can run (%.0fs); the spec declares %.2fs"
-                                    % (sc.get("id"), closing_measured, CARD_MAX_SECONDS, dur)))
-                    else:
-                        out.append(("closing-card-too-long",
-                                    "closing scene %s holds %.2fs in the film, longer than a "
-                                    "card can run (%.0fs); the spec declares %.2fs"
-                                    % (sc.get("id"), closing_measured, CARD_MAX_SECONDS, dur)))
+                    at_least = "at least " if closing_source == "film-tail" else ""
+                    out.append(("closing-card-too-long",
+                                "closing scene %s holds %s%.2fs in the film, longer than a "
+                                "card can run (%.0fs); the spec declares %.2fs%s"
+                                % (sc.get("id"), at_least, closing_measured, CARD_MAX_SECONDS, dur,
+                                   " (the card begins before the measured window, so the hold "
+                                   "is a floor)" if at_least else "")))
             elif dur > CARD_MAX_SECONDS:
                 # No film to measure: the declared number is the only one there is, and it is
                 # judged - but named as declared, so a count of these is not read as films.
@@ -229,15 +306,16 @@ def main(argv=None):
 
     stubs, compared, undated = [], 0, []
     shaped = []
-    measured_film = measured_map = judged_declared = 0
+    measured_film = measured_tail = judged_declared = 0
     video_rows = json.load(open(os.path.join(REPO, "src/lib/video-map.json"), encoding="utf-8"))["videos"]
     for path, key, film, total, dated, scenes, spec in rows(args.specs):
         entry = video_rows.get(key or "", {})
         closing, source = measured_closing(key, entry)
         if source == "film":
             measured_film += 1
-        elif source == "map+captions":
-            measured_map += 1
+        elif source == "film-tail":
+            measured_film += 1
+            measured_tail += 1
         else:
             judged_declared += 1
         for rule, detail in shape_problems(spec, film, closing, source):
@@ -268,10 +346,12 @@ def main(argv=None):
     print("spec-stub: %d spec(s) with a film compared, %d stub(s) by the half rule, %d "
           "shaped failure(s) across %d spec(s); a spec under half its film's length is a "
           "stub, and this gate has no baseline. %d closing card(s) measured off the cached "
-          "film, %d from the map's duration and the caption track (the mp4 is not cached), "
-          "%d judged on the declared number and saying so"
+          "film (the card's start read from the picture, %d of those a floor because the card "
+          "began before the measured window), %d judged on the declared number and saying so. "
+          "No closing number is derived from the map and the captions: that derivation measures "
+          "time since the last spoken cue, which is a different quantity."
           % (compared, len(stubs), len(shaped), len({x["spec"] for x in shaped}),
-             measured_film, measured_map, judged_declared),
+             measured_film, measured_tail, judged_declared),
           flush=True)
     return 1 if (stubs or shaped) else 0
 
