@@ -37,6 +37,7 @@ import bidi_baseline  # noqa: E402
 import scenes as scene_lib  # noqa: E402
 import theme             # noqa: E402
 import voice             # noqa: E402
+import spec_write        # noqa: E402
 
 LEAD = 0.45
 TAIL = 1.10
@@ -336,6 +337,18 @@ def reload_spec(spec_path, fallback):
         return fallback
 
 
+# Exactly what a duration write-back legitimately moves, and nothing wider. A field
+# outside this list moving during a retime is a bug, and the guard should say so
+# rather than write it. `poster.at` is here because a retime may re-anchor the poster
+# to a scene whose frame moved.
+DURATION_WRITE_FIELDS = (
+    "scenes.*.duration",
+    "scenes.*.duration_planned",
+    "durations_from",
+    "poster.at",
+)
+
+
 def write_durations(spec, spec_path, durations, tolerance=2.0, retime=False):
     """Write each scene's measured duration back into the spec.
 
@@ -419,18 +432,13 @@ def write_durations(spec, spec_path, durations, tolerance=2.0, retime=False):
               flush=True)
     if not changed:
         return 0
-    indent = 1
-    for line in raw.splitlines()[1:]:
-        stripped = len(line) - len(line.lstrip(" "))
-        if stripped:
-            indent = stripped
-            break
-    tmp = path + ".tmp"
-    with open(tmp, "w", encoding="utf-8") as fh:
-        json.dump(fresh, fh, ensure_ascii=False, indent=indent)
-        if raw.endswith("\n"):
-            fh.write("\n")
-    os.replace(tmp, path)
+    # The write goes through the same guard every other spec write uses. Without this,
+    # the one path that systematically rewrites scenes[N].duration across whole books
+    # was the one path outside the guard, so a change to anything else could ride along
+    # in a retime commit and nothing would say so. write_spec re-reads the file, keeps
+    # its indent and trailing newline, refuses a field outside DURATION_WRITE_FIELDS,
+    # and writes beside the file so a reader never sees half a spec.
+    spec_write.write_spec(path, fresh, allowed_fields=DURATION_WRITE_FIELDS)
     return changed
 
 

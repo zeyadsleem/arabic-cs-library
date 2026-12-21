@@ -109,6 +109,33 @@ class WriteBack(unittest.TestCase):
         changed = build.write_durations(SPEC, self.path, [21.437, 18.0, 7.18])
         self.assertEqual(changed, 2)
 
+    def test_the_write_goes_through_the_guard_with_the_fields_a_retime_moves(self):
+        """The one path that rewrites durations across whole books is not outside the guard.
+
+        Same shape as any guard test: the file on disk is what the guard compares
+        against, so a change that is not one of the declared fields is refused rather
+        than written. Here the working spec changes a duration and a title, and only
+        the duration is declared.
+        """
+        from scripts.video.spec_write import SpecWriteRefused, write_spec
+        self.write()
+        working = json.loads(self.text())
+        working["scenes"][0]["duration"] = 21.437
+        working["scenes"][0]["title"] = "a title the retime did not declare"
+        with self.assertRaises(SpecWriteRefused) as caught:
+            write_spec(self.path, working, allowed_fields=build.DURATION_WRITE_FIELDS)
+        self.assertIn("scenes.0.title", str(caught.exception))
+
+    def test_a_retime_still_writes_the_fields_it_declares(self):
+        self.write()
+        # 22.00 -> 19.00 is past the 2.0s tolerance, which is the case that keeps the
+        # plan on the scene it overwrote.
+        changed = build.write_durations(SPEC, self.path, [19.0, 18.0, 7.18], retime=True)
+        self.assertEqual(changed, 2)
+        written = json.loads(self.text())
+        self.assertEqual(written["scenes"][0]["duration"], 19.0)
+        self.assertEqual(written["scenes"][0]["duration_planned"], 22)
+
     def test_a_missing_spec_is_not_an_error(self):
         self.assertEqual(build.write_durations(SPEC, os.path.join(self.dir, "nope.json"), [1.0, 2.0, 3.0]), 0)
 
