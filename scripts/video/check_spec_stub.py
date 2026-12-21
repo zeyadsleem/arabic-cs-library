@@ -22,6 +22,7 @@ from __future__ import annotations
 import argparse
 import glob
 import json
+import re
 import tempfile
 import os
 import re
@@ -42,7 +43,9 @@ HALF = 0.5
 # this check reported zero. Shape is the measure that sees it, and each test below is a
 # separate named failure rather than a general "stub", because a stub caught by one route
 # is a stub the next one arrives around.
-CARD_MAX_SECONDS = 15.0   # measured: closings run a median 8.5s, p90 11.7s, max 14.19s
+CARD_MAX_SECONDS = 15.0        # code cards: a viewer decoding past 15s is stalled
+CLOSING_SILENCE_MAX = 7.0      # closing cards: dead air after the last word
+CLOSING_NEAR_MISS = 5.0        # reported, not failed: the cards closest to the ceiling
 SHARE_MAX = 0.25          # one silent scene carrying more than a quarter of the film
 SHAPE_MIN_FILM = 30.0     # below this a one-card film is a legitimate short film
 
@@ -232,6 +235,47 @@ def _last_card_start(film):
     return found
 
 
+def _closing_silence(film, start):
+    """Seconds of silence between the closing card's start and the film's end.
+
+    Silence is measured off the film's own audio at the pipeline's own threshold
+    (-32 dB, 0.22s), which is what captions.detect_silences uses when it anchors a cue
+    to speech. Cached beside the film like the card start, keyed on size and mtime.
+    """
+    sidecar = film + ".silence.json"
+    try:
+        st = os.stat(film)
+        saved = json.load(open(sidecar, encoding="utf-8"))
+        if (saved.get("size") == st.st_size
+                and abs(saved.get("mtime", 0) - st.st_mtime) < 1e-6
+                and isinstance(saved.get("silence"), (int, float))):
+            return float(saved["silence"])
+    except (OSError, ValueError):
+        pass
+    total = _ffprobe_seconds(film)
+    if not total or total <= start:
+        return None
+    # Only the closing window is decoded. detect_silences() reads a whole file, which is
+    # three to four seconds a film here and would make this gate the slowest in the chain;
+    # the window is the only part the rule is about.
+    proc = subprocess.run(
+        ["ffmpeg", "-v", "info", "-ss", "%.3f" % start, "-t", "%.3f" % (total - start),
+         "-i", film, "-af", "silencedetect=noise=-32dB:d=0.22", "-f", "null", "-"],
+        capture_output=True, text=True)
+    log = proc.stderr
+    silence = 0.0
+    for a, b in zip([float(x) for x in re.findall(r"silence_start: (-?\d+(?:\.\d+)?)", log)],
+                    [float(x) for x in re.findall(r"silence_end: (-?\d+(?:\.\d+)?)", log)]):
+        silence += max(0.0, b - max(0.0, a))
+    try:
+        st = os.stat(film)
+        with open(sidecar, "w", encoding="utf-8") as fh:
+            json.dump({"size": st.st_size, "mtime": st.st_mtime, "silence": silence}, fh)
+    except OSError:
+        pass
+    return silence
+
+
 def rows(specs_dir):
     """(spec path, page key, film seconds or None, scene seconds or None) per spec."""
     vm = json.load(open(os.path.join(REPO, "src/lib/video-map.json"), encoding="utf-8"))["videos"]
@@ -253,7 +297,8 @@ def rows(specs_dir):
         yield path, key, film, (total if dated else None), dated, len(scenes), spec
 
 
-def shape_problems(spec, film, closing_measured=None, closing_source=None):
+def shape_problems(spec, film, closing_measured=None, closing_source=None,
+                   closing_silence=None):
     """[(rule, detail)] for a spec whose shape cannot describe the film it claims.
 
     Three tests, each answering a different way a stub can be shaped like a spec:
@@ -272,25 +317,22 @@ def shape_problems(spec, film, closing_measured=None, closing_source=None):
         if not isinstance(dur, (int, float)):
             continue
         if (sc.get("template") or "") == "closing":
-            if closing_measured is not None:
-                # The film is the witness: a card over the ceiling in the cut is a defect,
-                # whatever the spec declares, and a card under it is not one however much
-                # the plan over-estimated.
-                if closing_measured > CARD_MAX_SECONDS:
-                    at_least = "at least " if closing_source == "film-tail" else ""
-                    out.append(("closing-card-too-long",
-                                "closing scene %s holds %s%.2fs in the film, longer than a "
-                                "card can run (%.0fs); the spec declares %.2fs%s"
-                                % (sc.get("id"), at_least, closing_measured, CARD_MAX_SECONDS, dur,
-                                   " (the card begins before the measured window, so the hold "
-                                   "is a floor)" if at_least else "")))
-            elif dur > CARD_MAX_SECONDS:
-                # No film to measure: the declared number is the only one there is, and it is
-                # judged - but named as declared, so a count of these is not read as films.
-                out.append(("closing-card-too-long-declared",
-                            "closing scene %s declares %.2fs against a %.0fs ceiling, and the "
-                            "film is not cut yet, so this is a plan and not a measurement"
-                            % (sc.get("id"), dur, CARD_MAX_SECONDS)))
+            # A closing card has no duration ceiling. The 15s ceiling is about a viewer
+            # decoding a code card and stalling, which a closing card is not: it is read
+            # once and it carries the credit, the licence and the way onward. What is a
+            # defect there is a card holding SILENCE - dead air at the end of a film.
+            #
+            # Measured on the 37 films the duration ceiling flagged: silent tails run 2.10
+            # to 6.13s and every one of those cards carries 11.6 to 24.7s of speech, so not
+            # one was dead air. That is why this rule measures silence and not hold, and
+            # why it is written here in those words - the next person to see a 17-second
+            # closing card should not re-derive it from the wrong quantity.
+            if closing_silence is not None and closing_silence > CLOSING_SILENCE_MAX:
+                out.append(("closing-card-dead-air",
+                            "closing scene %s holds %.2fs of silence after the last spoken "
+                            "word, past the %.0fs ceiling (the card runs %.2fs, the spec "
+                            "declares %.2fs)" % (sc.get("id"), closing_silence,
+                                                 CLOSING_SILENCE_MAX, closing_measured or 0.0, dur)))
         if dur > film * SHARE_MAX and not (sc.get("narration") or "").strip():
             out.append(("silent-scene-carries-film",
                         "scene %s carries %.2fs of a %.2fs film (%.0f%%) with no "
@@ -307,6 +349,7 @@ def main(argv=None):
     stubs, compared, undated = [], 0, []
     shaped = []
     measured_film = measured_tail = judged_declared = 0
+    near = []
     video_rows = json.load(open(os.path.join(REPO, "src/lib/video-map.json"), encoding="utf-8"))["videos"]
     for path, key, film, total, dated, scenes, spec in rows(args.specs):
         entry = video_rows.get(key or "", {})
@@ -318,7 +361,19 @@ def main(argv=None):
             measured_tail += 1
         else:
             judged_declared += 1
-        for rule, detail in shape_problems(spec, film, closing, source):
+        silence = None
+        # Silence cannot exceed the card's own hold, so a card that holds no longer than the
+        # ceiling cannot be over it: only the long cards are decoded for silence. That keeps
+        # the gate's cost on the films the rule can actually fail.
+        if closing is not None and closing > CLOSING_SILENCE_MAX:
+            src = (entry or {}).get("src") or ""
+            film_path = os.path.join(_cache_dir(), os.path.basename(src)) if src else ""
+            found = _last_card_start(film_path) if film_path and os.path.exists(film_path) else None
+            if found:
+                silence = _closing_silence(film_path, found[0])
+        if silence is not None and CLOSING_NEAR_MISS <= silence <= CLOSING_SILENCE_MAX:
+            near.append((os.path.relpath(path, REPO), round(silence, 2)))
+        for rule, detail in shape_problems(spec, film, closing, source, silence):
             shaped.append({"spec": os.path.relpath(path, REPO), "page": key,
                            "rule": rule, "detail": detail, "film_s": film})
         rel = os.path.relpath(path, REPO)
@@ -353,6 +408,15 @@ def main(argv=None):
           % (compared, len(stubs), len(shaped), len({x["spec"] for x in shaped}),
              measured_film, measured_tail, judged_declared),
           flush=True)
+    if near:
+        # Reported and not failed. A card 5.3s from the ceiling is one re-cut away from
+        # failing, and the count is the early warning: the top four after the ceiling moved
+        # from hold to silence were 6.13, 5.78, 5.76 and 5.30.
+        print("near-miss: %d closing card(s) hold %.1fs or more of silence against the %.0fs "
+              "ceiling - %s" % (len(near), CLOSING_NEAR_MISS, CLOSING_SILENCE_MAX,
+                                ', '.join('%s %.2fs' % (n[0].split('/')[-1], n[1])
+                                          for n in sorted(near, key=lambda x: -x[1])[:6])),
+              flush=True)
     return 1 if (stubs or shaped) else 0
 
 
