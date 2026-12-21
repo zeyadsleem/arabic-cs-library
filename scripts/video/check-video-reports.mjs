@@ -12,7 +12,13 @@
 // A baseline is the form that accepts a population honestly and still makes growth
 // impossible: each check's count is compared to the number in
 // scripts/video/video-reports-baseline.json, and the run fails when a count rises
-// above it. Lowering a baseline after fixing rows is a one-line edit anyone may
+// above it. One class is the exception, and it is the exception because it already has
+// a register: closing cards that point backward are allowed one row at a time in
+// video/closing-forward-baseline.tsv, each row carrying its reason, so that file's row
+// count is the number this run holds the class to. A number typed in two places is a
+// number that can disagree with itself, and on 21 Dec 2026 this one did: the register
+// held ten rows while the JSON still said eight, so this run called the class red while
+// check_closing_forward called it green. Lowering a baseline after fixing rows is a one-line edit anyone may
 // make. A count this script cannot read is a failure, not a pass - a run that cannot
 // see must not read green.
 //
@@ -40,6 +46,26 @@ for (let i = 0; i < args.length; i += 1) {
   }
 }
 
+// A register is a tsv a person edits: comment lines, then one row per allowed card. Its row count
+// is the number of allowed cards, which is the only copy of that number there should be.
+//
+// A row is identified by its first two fields, the spec and the card - the same pair the check
+// matches on. The reason may run past them: the mooc row carries a fourth field, its reason
+// continued, so the guard is on identity and not on width. A line that cannot name a card is the
+// thing to refuse, because counting it would put a row in the register that allows nothing.
+function readRegister(rel) {
+  const lines = fs
+    .readFileSync(path.join(root, rel), 'utf8')
+    .split('\n')
+    .filter((line) => line.trim() && !line.startsWith('#'));
+  const bad = lines.filter((line) => {
+    const fields = line.split('\t');
+    return fields.length < 2 || !fields[0].trim() || !fields[1].trim();
+  });
+  if (bad.length) throw new Error(`${rel}: ${bad.length} row(s) do not name a spec and a card`);
+  return { file: rel, count: lines.length };
+}
+
 // Each check: how to run it, and how to read its counts out of what it prints.
 const CHECKS = [
   {
@@ -55,6 +81,10 @@ const CHECKS = [
     id: 'closing_forward',
     command: ['python3', 'scripts/video/check_closing_forward.py'],
     counts: [{ key: 'backward', re: /(\d+) pointing backward/ }],
+    // Held to its register, not to a number in the JSON: one row per allowed card, and the
+    // row count is the count. scripts/video/video-reports-baseline.json carries no entry for
+    // this class, and --update-baseline does not write one.
+    registerRows: 'video/closing-forward-baseline.tsv',
   },
   {
     id: 'labels',
@@ -82,7 +112,7 @@ const baseline = (() => {
 })();
 
 console.log(
-  `video-reports: four counts, each held to ${path.relative(root, baselinePath)} - a count that rises above its baseline fails this run, and lowering a baseline after fixing rows is a one-line edit.`,
+  `video-reports: four counts, each held to the record that owns it - ${path.relative(root, baselinePath)}, or for closing_forward the row count of its register. A count that rises above its record fails this run.`,
 );
 
 const measured = {};
@@ -111,16 +141,36 @@ for (const check of CHECKS) {
 for (const check of CHECKS) {
   const counts = measured[check.id];
   const allowed = baseline?.checks?.[check.id];
+  let register = null;
+  if (check.registerRows) {
+    try {
+      register = readRegister(check.registerRows);
+    } catch (error) {
+      console.log(`${check.id}: cannot be judged - ${error.message}`);
+      failures.push(`${check.id}: its register cannot be read (${error.message})`);
+      continue;
+    }
+  }
   const parts = [];
   let grew = false;
   for (const [key, value] of Object.entries(counts)) {
-    const limit = allowed?.[key];
-    const limitText = typeof limit === 'number' ? String(limit) : 'no baseline';
-    parts.push(`${key} ${value} (baseline ${limitText})`);
-    if (typeof limit !== 'number' || value > limit) grew = true;
+    const limit = register ? register.count : allowed?.[key];
+    const where = register ? `${register.count} row(s) in ${register.file}` : String(limit);
+    const limitText = typeof limit === 'number' ? where : 'no baseline';
+    parts.push(`${key} ${value} (${register ? 'register' : 'baseline'} ${limitText})`);
+    // A register is a set, not a ceiling: the cards the check finds and the rows that allow them
+    // have to be the same set, in both directions. A count above the rows is a card nobody allowed;
+    // a count below them is a row whose card no longer points backward, and the register may only
+    // shrink by hand, in the commit that fixes the card.
+    if (typeof limit !== 'number') grew = true;
+    else if (register ? value !== limit : value > limit) grew = true;
   }
   console.log(`${check.id}: ${parts.join(', ')}`);
-  if (grew) failures.push(`${check.id}: grew past ${path.relative(root, baselinePath)}`);
+  if (grew) {
+    failures.push(register
+      ? `${check.id}: ${Object.values(counts)[0]} card(s) measured against ${register.count} row(s) in ${register.file} - the register and the tree must name the same set`
+      : `${check.id}: grew past ${path.relative(root, baselinePath)}`);
+  }
 }
 
 if (update) {
@@ -131,11 +181,17 @@ if (update) {
   for (const check of CHECKS) {
     if (!Object.keys(measured[check.id]).length) failures.push(`${check.id}: could not read its count, so no baseline was written for it`);
   }
+  // A class held to its register gets no entry here: writing one would create the second copy
+  // this run exists to stop reading.
+  const written = {};
+  for (const check of CHECKS) {
+    if (!check.registerRows) written[check.id] = measured[check.id];
+  }
   fs.writeFileSync(
     baselinePath,
     `${JSON.stringify({
-      note: 'counts the video report checks allow; a check that rises above one of them fails the run. Lower a number after fixing rows, raise one only in a commit that says why. Regenerate with --update-baseline.',
-      checks: measured,
+      note: 'counts the video report checks allow; a check that rises above one of them fails the run. Lower a number after fixing rows, raise one only in a commit that says why. closing_forward is held to the row count of video/closing-forward-baseline.tsv and has no entry here. Regenerate with --update-baseline.',
+      checks: written,
     }, null, 2)}\n`,
   );
   console.log(`baseline written: ${path.relative(root, baselinePath)}`);
