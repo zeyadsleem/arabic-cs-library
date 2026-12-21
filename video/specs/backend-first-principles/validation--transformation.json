@@ -114,7 +114,7 @@
    "eyebrow": "التالي",
    "eyebrow_en": "Next",
    "title_en": "Client validation and server validation",
-   "title": "تحقق الواجهة وتحقق الخادم",
+   "title": "تحقق الواجهة للناس، وتحقق الخادم لسلامة البيانات",
    "title_px": 76,
    "url": "/book/backend-first-principles/validation/client-vs-server/",
    "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",

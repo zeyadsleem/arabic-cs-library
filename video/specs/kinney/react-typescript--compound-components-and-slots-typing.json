@@ -94,7 +94,7 @@
    "id": "kinney-react-typescript-compound-components-and-slots-typing-p05",
    "eyebrow": "التالي",
    "eyebrow_en": "Next",
-   "title": "",
+   "title": "`forwardRef` و`memo` و`displayName`",
    "title_en": "forwardRef, memo, and displayName",
    "title_px": 80,
    "byline": "forwardRef",

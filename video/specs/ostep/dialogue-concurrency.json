@@ -151,7 +151,7 @@
       "template": "closing",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
-      "title": "مقدمة التزامن",
+      "title": "التزامن: مقدمة",
       "title_en": "An introduction to concurrency",
       "title_px": 96,
       "url": "/book/ostep/threads-intro/index/",

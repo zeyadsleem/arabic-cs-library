@@ -78,7 +78,7 @@
       "id": "hono-ht-p04",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
-      "title": "مساعد JWT",
+      "title": "مساعد مصادقة JWT",
       "title_en": "The JWT helper",
       "title_px": 96,
       "url": "/book/hono/helpers/jwt/",
