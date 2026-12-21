@@ -9,9 +9,13 @@ say one thing while the served HTML says another. This asks the served HTML.
 
 How it decides:
 
-1. The tip is deploy/last-deployed.json's source_tip, or --tip when given. The record is
-   what the pipeline says shipped; the live page is what a reader gets. When the two
-   disagree the live page wins and the script says which one it trusted.
+1. The tip is the source sha named in the gh-pages head commit's message, or --tip when
+   given. CI publishes gh-pages on every green push to main with the message
+   "deploy: <sha>", so the thing that deploys writes it and it cannot go stale.
+   deploy/last-deployed.json is the fallback for a clone that cannot see gh-pages: it is
+   written by hand, and on 21 Dec it had not been written since the previous morning
+   while 285 commits landed and every one of them deployed. When the two disagree the
+   gh-pages head wins and the script says the record is behind.
 2. It takes the OLDEST content change after that tip - a line added to a page - so any
    build of that tip or later has to carry it. A change that only deletes lines proves
    nothing about a build, so only additions are used.
@@ -42,6 +46,21 @@ def git(*args):
     if out.returncode != 0:
         return ""
     return out.stdout
+
+
+def deployed_tip():
+    """(tip, where) from the gh-pages head commit's message, or (None, why not).
+
+    CI's publish step commits "deploy: <full sha>" for every green push to main, so this
+    is written by the thing that deploys rather than by a person remembering to.
+    """
+    subject = git("log", "-1", "--format=%s", "origin/gh-pages").strip()
+    if not subject:
+        return None, "origin/gh-pages cannot be read in this clone"
+    m = re.match(r"deploy:\s*([0-9a-f]{7,40})\s*$", subject)
+    if not m:
+        return None, "the gh-pages head is not a deploy commit: %r" % subject
+    return m.group(1), "origin/gh-pages head: %s" % subject
 
 
 def recorded_tip():
@@ -107,10 +126,18 @@ def main(argv=None):
     args = ap.parse_args(argv)
 
     recorded, deployed_at = recorded_tip()
-    tip = args.tip or recorded
+    served, where = deployed_tip()
+    if served and recorded and served[:12] != recorded[:12]:
+        behind = git("rev-list", "--count", "%s..%s" % (recorded, served)).strip() or "?"
+        print("served-build: deploy/last-deployed.json is behind the site: the record says "
+              "%s, the gh-pages head says %s (%s commit(s) apart, record last written %s). "
+              "The gh-pages head is used."
+              % (recorded[:12], served[:12], behind, deployed_at or "at an unknown time"))
+    tip = args.tip or served or recorded
     if not tip:
-        print("served-build: no tip to check - deploy/last-deployed.json has no source_tip "
-              "and none was given with --tip")
+        print("served-build: no tip to check - the gh-pages head could not be read (%s), "
+              "deploy/last-deployed.json has no source_tip, and none was given with --tip"
+              % where)
         return 2
 
     head = git("rev-parse", "--short", "HEAD").strip()
