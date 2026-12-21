@@ -442,6 +442,56 @@ def write_durations(spec, spec_path, durations, tolerance=2.0, retime=False):
     return changed
 
 
+def write_title_px(spec_path, fitted):
+    """Write each card's fitted headline size back into the spec.
+
+    A headline that leaves its box is fixed by stepping the type down until it fits
+    (see the fit loop in the cards stage). That size is a measurement of the drawn
+    text, made in the browser that drew it, and if it is not kept the next card stage
+    sees a card that no longer matches the spec, throws the cards away and measures
+    the same thing again. Keeping it is what makes the fit stable rather than a
+    re-render on every run.
+
+    This is deliberately not the same kind of write-back as a poster position taken
+    from the film's own poster. The render gate measures the drawn text on the
+    rendered card afterwards, so this number cannot make its own check pass: it is
+    an input that was measured, and the result is re-measured independently.
+
+    The file is re-read here rather than written from the in-memory spec, and indent
+    and trailing newline are preserved, for the same reasons write_durations does it.
+    """
+    if not spec_path or not os.path.exists(spec_path) or not fitted:
+        return 0
+    raw = open(spec_path, encoding="utf-8").read()
+    fresh = json.loads(raw)
+    changed = 0
+    for scene in fresh.get("scenes") or []:
+        px = fitted.get(scene.get("id"))
+        if px is None:
+            continue
+        if int(scene.get("title_px") or 0) == int(px):
+            continue
+        scene["title_px"] = int(px)
+        changed += 1
+        print(f"spec: {scene.get('id')} title_px written back as {int(px)}px, the size its "
+              f"headline was measured to fit at", flush=True)
+    if not changed:
+        return 0
+    indent = 1
+    for line in raw.splitlines()[1:]:
+        stripped = len(line) - len(line.lstrip(" "))
+        if stripped:
+            indent = stripped
+            break
+    tmp = spec_path + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as fh:
+        json.dump(fresh, fh, ensure_ascii=False, indent=indent)
+        if raw.endswith("\n"):
+            fh.write("\n")
+    os.replace(tmp, spec_path)
+    return changed
+
+
 def plan(spec, audio_dir):
     """Scene durations, plus the narration track if the clips exist."""
     scene_list = spec["scenes"]
@@ -1175,6 +1225,7 @@ def main(argv=None):
         print(f"cards: {len(built)} reused from {built_path}", flush=True)
     else:
         built, probes = [], {}
+        fitted = {}
         for i, scene in enumerate(scene_list):
             scene = dict(scene)
             scene["duration"] = durations[i]
@@ -1224,9 +1275,44 @@ def main(argv=None):
                     probes[f"{scene['id']}-A"] = render.render(page_a, a_png, work, f"{scene['id']}-A")
                     if page_b:
                         probes[f"{scene['id']}-B"] = render.render(page_b, b_png, work, f"{scene['id']}-B")
+            # A headline that leaves its box has no fit path: the type is set once and the
+            # words run past the edge, and the gate then refuses the whole film over a few
+            # pixels. The running head solves the same problem by stepping its size down to a
+            # floor (theme.fit_head); the card headline gets the same treatment here, where
+            # the render has already measured the line that was drawn. The floor is
+            # deliberate: below it the card stops looking like the rest of the book, so a
+            # headline that still does not fit at the floor is left for the gate to refuse
+            # rather than shrunk into something that no longer matches its neighbours.
+            fit_defaults = {"section": 88, "takeaway": 92, "closing": 112}
+            fit_floor = 56
+            for _ in range(9):
+                over = next((o for o in ((probes.get(f"{scene['id']}-A") or {}).get("overflow") or [])
+                             if o.get("tag") == "h1"), None)
+                if not over:
+                    break
+                px = int(scene.get("title_px") or fit_defaults.get(scene.get("template"), 88))
+                if px <= fit_floor:
+                    print(f"cards: {scene['id']} the headline still leaves its box at {px}px "
+                          f"({over.get('scrollW')}>{over.get('clientW')}px); leaving it for the gate",
+                          flush=True)
+                    break
+                scene["title_px"] = max(fit_floor, px - 4)
+                fitted[scene["id"]] = scene["title_px"]
+                print(f"cards: {scene['id']} the headline leaves its box at {px}px "
+                      f"({over.get('scrollW')}>{over.get('clientW')}px); refitting at "
+                      f"{scene['title_px']}px", flush=True)
+                body = scene_lib.build(scene)
+                page_a = theme.page(body, "A", scene.get("extra_css", ""), head_right, head_left)
+                if b_png:
+                    page_b = theme.page(body, "B", scene.get("extra_css", ""), head_right, head_left)
+                drop_scene_work(work, scene["id"])
+                probes[f"{scene['id']}-A"] = render.render(page_a, a_png, work, f"{scene['id']}-A")
+                if b_png:
+                    probes[f"{scene['id']}-B"] = render.render(page_b, b_png, work, f"{scene['id']}-B")
             built.append({"id": scene["id"], "a_png": a_png, "b_png": b_png,
                           "duration": durations[i], "reveal_at": scene.get("reveal_at") or 0,
                           "narration": scene.get("narration", "")})
+        write_title_px(args.spec, fitted)
         json.dump(built, open(built_path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         json.dump(probes, open(probes_path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
