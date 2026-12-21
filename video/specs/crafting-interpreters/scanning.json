@@ -1,183 +1,178 @@
 {
- "id": "crafting-interpreters/scanning",
- "book": "crafting-interpreters",
- "title": "Scanning (التحليل المعجمي)",
- "head_left": "Crafting Interpreters (صناعة المفسّرات)",
- "head_right": "Scanning (التحليل المعجمي)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 9.0
- },
- "provenance": {
-  "page": "content/crafting-interpreters/scanning--index.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "title",
-   "id": "crafting-interpreters-scanning-p01",
-   "eyebrow": "Crafting Interpreters",
-   "eyebrow_en": "",
-   "title": "التحليل المعجمي",
-   "title_en": "Scanning",
-   "title_px": 112,
-   "byline": "الفصل الخامس · التحليل المعجمي · صناعة المفسّرات",
-   "lede": "من محارف في ملفّ نصّي إلى رموز يفهمها المحلّل.",
-   "stats": [
+  "id": "crafting-interpreters/scanning",
+  "book": "crafting-interpreters",
+  "title": "Scanning (التحليل المعجمي)",
+  "head_left": "Crafting Interpreters (صناعة المفسّرات)",
+  "head_right": "Scanning (التحليل المعجمي)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 16.0
+  },
+  "provenance": {
+    "page": "content/crafting-interpreters/scanning--index.md",
+    "reconstructed": "seven scenes, from the served film",
+    "narration_source": "Transcribed from the rebuilt film's own audio track, block for block against its seven cards, with the code the recogniser spelled out (var language = \"lox\") restored to its source form.",
+    "known_limit": "The six body cards are transcribed from frames and no gate compares them: a mistyped word in a body item would survive check_spec. The closing card is checked against the rebuilt film itself with card_match, which is the only comparison available while the row still serves the cardless original.",
+    "durations": "Measured with scripts/video/find_merged_scenes.py on the served file: cuts at 32.7, 79.0, 124.8, 166.1, 217.2 and 259.4 s, seven segments summing to 269.30. The fade the detector reports at 219.0-219.6 s sits inside the sixth segment, just after its boundary, and the frames either side of it carry the same card.",
+    "closing_card_check": "Rendered from this spec and judged against the rebuilt film's own last frame: seven text blocks in both, the ink profile within tolerance, mean absolute difference 0.91, worst pixel 3, no pixel over 8. The judge still refuses it on one edge, block 7's left edge at 131 in the film against 161 in the render, because that row's leftmost ink pixel is 159 in the film and 160 in the render, one level apart across the gate's INK threshold of 160; the row carries 8 ink pixels in both, exactly BAND_MIN. No pixel in the two frames differs by more than 3, so the card is the same card and the refusal is a threshold artefact, not a card difference.",
+    "licence_line": "The closing note is video/licences.tsv's required_credit for crafting-interpreters, read from the table rather than from the film, including the U+2066/U+2069 isolates around the deed URL. It renders identically to the film's own line.",
+    "replaces": "This spec replaces an eight-scene spec for the same page that was authored from the page and never built; the site serves the seven-scene film this one describes. The eight-scene text stays in git history."
+  },
+  "version": 1,
+  "scenes": [
     {
-     "value": "1",
-     "label": "حلقة واحدة تنتج الرموز"
+      "template": "title",
+      "id": "crafting-interpreters-scanning-p01",
+      "eyebrow": "Crafting Interpreters · Chapter 4 (الفصل الرابع)",
+      "eyebrow_en": "",
+      "title": "الفحص",
+      "title_en": "Scanning",
+      "title_px": 118,
+      "byline": "صناعة المفسّرات · روبرت نايستروم",
+      "lede": "كيف يتحوّل نصّ الشيفرة إلى رموز، قبل أن يعرف المفسّر معناها.",
+      "stats": [
+        {
+          "value": "2",
+          "label": "مؤشران يتباينان الموقع: current و start"
+        },
+        {
+          "value": "1",
+          "label": "محرف واحد من النظرة التقديمية"
+        },
+        {
+          "value": "4",
+          "label": "حقول في كل رمز: نوع ونص وقيمة وسط"
+        }
+      ],
+      "reveal_at": "auto",
+      "duration": 32.7,
+      "narration": "من هنا يبدأ كل مفسر. قبل أن تفهم الشفرة وقبل أن تنفذها عليك أن تقرأها كما تقرأ الجملة، كلمات وعلامات ترقيم. في هذا الفصل نبني المحلل المعجمي للغة Lox من أول محرف حتى آخر رمز، وهي المرحلة الأسهل في الكتاب كله ولذلك نبدأ بها. شفرة قصيرة ومخرج تراه بعينك وأساس يقف عليه كل ما بعده."
     },
     {
-     "value": "2",
-     "label": "مفهومان: وحدة معجمية ورمز"
+      "template": "section",
+      "id": "crafting-interpreters-scanning-p02",
+      "kicker": "Lexemes and tokens (الوحدة المعجمية والرمز)",
+      "kicker_en": "A token is not text",
+      "title": "الرمز ليس نصًّا",
+      "title_en": "A token is not text",
+      "title_px": 96,
+      "items": [
+        "الوحدة المعجمية: أصغر تسلسل محارف ما زال يعني شيئًا",
+        "الرمز: الوحدة، ونوعها، وقيمتها الحرفية، ورقم السطر",
+        "النوع يُحسب مرة واحدة، لا في كل خطوة بعده"
+      ],
+      "code": "class Token {\n  final TokenType type;\n  final String lexeme;\n  final Object literal;\n  final int line;\n}",
+      "code_caption": "من صنف Token في الفصل",
+      "item_px": 36,
+      "item_pad": 22,
+      "reveal_at": "auto",
+      "duration": 46.3,
+      "narration": "خذ السطر: var language = \"lox\". خمس قطع كل واحدة تعني شيئًا. لكن انزع ثلاثة محارف من وسط language فلا تعني شيئًا. من هنا يبدأ الفصل. الوحدة المعجمية مجرد نص، والرمز هو ذلك النص بعد أن عرفنا نوعه. ولماذا يحتاج المحلل إلى النوع؟ لأنه لا يسأل هل هذا النص هو var، بل يسأل هل هذا الرمز كلمة مفتاحية؟ والسؤال الثاني أرخص بكثير، ولهذا نحسب النوع مرة واحدة عند المسح ولا نعيد استنتاجه في كل خطوة بعده."
     },
     {
-     "value": "1",
-     "label": "أوّل مفسّر: jlox"
+      "template": "section",
+      "id": "crafting-interpreters-scanning-p03",
+      "kicker": "Two indices (موضعان في النص)",
+      "kicker_en": "start and current",
+      "title": "مؤشّران لا أكثر",
+      "title_en": "start and current",
+      "title_px": 96,
+      "items": [
+        "start: أول محرف في الرمز الجاري مسحه",
+        "current: المحرف الذي نُفكّر فيه الآن",
+        "peek ينظر ولا يستهلك؛ والمحرف المستهلك لا يعود"
+      ],
+      "code": "while (!isAtEnd()) {\n  start = current;\n  scanToken();\n}",
+      "code_caption": "حلقة scanTokens",
+      "item_px": 36,
+      "item_pad": 22,
+      "reveal_at": "auto",
+      "duration": 45.8,
+      "narration": "الماسح لا يحفظ الشفرة كلها بل يحفظ موضعين. start يشير إلى أول محرف في الرمز الذي نمسحه الآن، وcurrent يشير إلى المحرف الذي نفكر فيه. وما بينهما هو ما قرأناه ولم نصدره بعد. وحين يبلغ current نهاية الرمز يصبح ما بين المؤشرين هو الوحدة المعجمية، فنصدر الرمز وننقل start إلى current. ولاحظ أن كل ما نحتاجه للنظر إلى الأمام محرف واحد. peek يقرأ ولا يستهلك فتعود بعدها إلى موضعك، وكل محرف إضافي في النظرة التقدمية يدفع من سرعة الماسح."
+    },
+    {
+      "template": "section",
+      "id": "crafting-interpreters-scanning-p04",
+      "kicker": "The switch (قلب الماسح)",
+      "kicker_en": "One character, one token",
+      "title": "محرف واحد، رمز واحد",
+      "title_en": "One character, one token",
+      "title_px": 88,
+      "items": [
+        "الأقواس والفاصلة والنقطة: رمز من محرف واحد",
+        "أربعة معاملات في Lox تتكوّن من محرفين",
+        "match يقِز ولا يستهلك إلا إذا طابق"
+      ],
+      "code": "switch (c) {\n  case '(': addToken(LEFT_PAREN); break;\n  case '!':\n    addToken(match('=') ? BANG_EQUAL : BANG);\n    break;",
+      "code_caption": "من scanToken",
+      "item_px": 36,
+      "item_pad": 22,
+      "reveal_at": "auto",
+      "duration": 41.3,
+      "narration": "قلب الماسح جدول قرارات: محرف واحد رمز واحد، القوس والفاصلة والنقطة. وأربعة معاملات في Lox تتكون من محرفين، مثل علامة التعجب ثم المساواة. هنا لا يكفي المحرف الحالي فننظر إلى التالي بـ match. إن كان مساويًا أكلناه وأصدرنا الرمز الطويل، وإن لم يكن أصدرنا القصير وتركنا المحرف في مكانه. والخطأ الوحيد الذي يجب أن تتجنبه هو أن تستهلك المحرف في الحالتين، فيختفي نصف برنامج المستخدم بلا رسالة."
+    },
+    {
+      "template": "section",
+      "id": "crafting-interpreters-scanning-p05",
+      "kicker": "Longer lexemes (رموز أطول)",
+      "kicker_en": "Consume until the end",
+      "title": "نأكل حتى النهاية",
+      "title_en": "Consume until the end",
+      "title_px": 96,
+      "items": [
+        "العدد: أرقام، ثم نقطة، ثم أرقام",
+        "النص: حتى علامة التنصيص المغلقة",
+        "التعليق: يُستهلك ولا يُصدر رمزًا"
+      ],
+      "code": "while (isDigit(peek())) advance();\nif (peek() == '.' && isDigit(peekNext())) {\n  advance();\n  while (isDigit(peek())) advance();\n}",
+      "code_caption": "من دالة number",
+      "item_px": 36,
+      "item_pad": 22,
+      "reveal_at": "auto",
+      "duration": 51.1,
+      "narration": "حتى الآن كل رمز بطول محرف. لكن الأعداد والنصوص والتعليقات لا تعرف طولها مسبقًا. والقاعدة واحدة في الحالات الثلاث: بعد أن نعرف أن الرمز بدأ نأكل المحارف حتى نعرف أنه انتهى. العدد أرقام ثم نقطة ثم أرقام، والنص حتى علامة التنصيص المغلقة، ولو نفد الملف قبلها فهو خطأ نبلغ عنه. والتعليق نأكله كاملًا ولا نصدر منه رمزًا لأن المحلل النحوي لا يريد أن يسمع عنه شيئًا. وفي النص والعدد نحسب القيمة الحرفية هنا مرة واحدة بدل أن نتركها نصًا يعيد المفسر قراءته لاحقًا."
+    },
+    {
+      "template": "section",
+      "id": "crafting-interpreters-scanning-p06",
+      "kicker": "What comes next (ما بعد الفحص)",
+      "kicker_en": "A flat list, not a tree",
+      "title": "قائمة مسطّحة، لا شجرة",
+      "title_en": "A flat list, not a tree",
+      "title_px": 88,
+      "items": [
+        "الماسح لا يعرف القواعد النحوية",
+        "المخرج رموز مرتّبة، والمحلّل النحوي يبني منها شجرة",
+        "بعد الخطأ المعجمي نُكمل، لا نتوقّف"
+      ],
+      "item_px": 36,
+      "item_pad": 22,
+      "reveal_at": "auto",
+      "duration": 42.2,
+      "narration": "ماذا خرجنا به؟ قائمة مسطحة من الرموز، لا شجرة ولا معنى. الماسح لا يعرف أن قوسين يجب أن يغلقا ولا أن var يتبعها اسم. وهذا ليس نقصًا فيه بل حد عمله. والمخرج هو مدخل الفصل القادم: المحلل النحوي الذي يأخذ هذه القائمة ويبني منها شجرة. وقاعدة أخيرة من الفصل: إذا صادف محرفًا لا يعرفه أبلغ عنه وواصل. خطأ واحد في كل مرة يعني أن المستخدم سيصلح عشر مرات."
+    },
+    {
+      "template": "closing",
+      "id": "crafting-interpreters-scanning-p07",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "التحليل المعجمي عند الطلب",
+      "title_en": "Scanning on Demand",
+      "title_px": 72,
+      "url": "/book/crafting-interpreters/scanning-on-demand/index",
+      "note": "Crafting Interpreters — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+      "reveal_at": "auto",
+      "duration": 9.9,
+      "narration": "وبهذا ينتهي الفصل الأول. وفي القسم التالي نبنيه على مهل: التحليل المعجمي عند الطلب."
     }
-   ],
-   "narration": "هذا أوّل فصل حقيقي في الكتاب: قبل أن نمسح شيفرة، نرسم شكل مفسّرنا jlox، ثم نبدأ بأوّل مرحلة في كلّ لغة: تحويل نصّ الشيفرة إلى رموز. فالمحلّل لا يرى حروفًا، بل رموزًا يقول كلّ منها ما هو وما موضعه.",
-   "duration": 23,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "section",
-   "id": "crafting-interpreters-scanning-p02",
-   "kicker": "الرموز",
-   "kicker_en": "Lexemes",
-   "title": "وحدات ورموز",
-   "title_en": "Lexemes and tokens",
-   "title_px": 100,
-   "items": [
-    "التسلسل var يعني شيئًا، و g-u-a لا يعني",
-    "الوحدة المعجمية أصغر تسلسل ذي معنى",
-    "والرمز يحمل نوعه وموضعه ونصّه"
-   ],
-   "item_px": 36,
-   "item_pad": 24,
-   "narration": "في سطر مثل var language = \"lox\"; تسلسل الحروف v-a-r يعني شيئًا، بينما ثلاثة حروف من وسط language لا تعني شيئًا بذاتها. فمهمّة المحلّل المعجمي أن يجمّع المحارف في أصغر تسلسلات لا تزال تعني شيئًا، وكلّ تسلسل منها وحدة معجمية. والرمز هو تلك الوحدة مع نوعها وموضعها في الملفّ.",
-   "duration": 27,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "section",
-   "id": "crafting-interpreters-scanning-p03",
-   "kicker": "الحلقة",
-   "kicker_en": "The loop",
-   "title": "حلقة تأكل المحارف",
-   "title_en": "A loop that eats characters",
-   "title_px": 100,
-   "items": [
-    "حدّد أيّ رمز ينتمي إليه المحرف",
-    "ثم استهلكه وكلّ ما يكمله",
-    "ثم أخرج رمزًا وابدأ من جديد"
-   ],
-   "item_px": 36,
-   "item_pad": 24,
-   "narration": "جوهر المحلّل حلقة: من أوّل محرف في الشيفرة، يحدّد أيّ رمز ينتمي إليه ذلك المحرف، ثم يستهلكه وكلّ محرف تالٍ يكون جزءًا من الرمز نفسه، ثم يُخرج رمزًا ويعود ليبدأ من المحرف التالي. ويستمرّ يأكل المحارف ويُخرج الرموز حتى يبلغ نهاية المدخل.",
-   "duration": 24,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "section",
-   "id": "crafting-interpreters-scanning-p04",
-   "kicker": "الصنف",
-   "kicker_en": "The class",
-   "title": "صنف المحلّل",
-   "title_en": "The scanner class",
-   "title_px": 100,
-   "items": [
-    "الشيفرة الخام نصّ بسيط",
-    "وقائمة تملأ بالرموز",
-    "ومؤشّران: البداية والحالي"
-   ],
-   "item_px": 36,
-   "item_pad": 24,
-   "narration": "المحلّل صنف صغير: يخزّن الشيفرة المصدرية كنصّ بسيط، ويحمل قائمة تملأ بالرموز، ومؤشّرين يشيران إلى بداية الرمز الحالي وموضع القراءة. والحلقة التي وصفناها تُكتب في هذا الصنف، وكلّ ما تحتاجه من مساعدين يعيش معه.",
-   "duration": 21,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "section",
-   "id": "crafting-interpreters-scanning-p05",
-   "kicker": "التعرّف",
-   "kicker_en": "Recognition",
-   "title": "رموز من محرف واحد",
-   "title_en": "Single-character tokens",
-   "title_px": 100,
-   "items": [
-    "نبدأ بالأسهل: رمز بطول محرف",
-    "واستهلاك المحرف التالي واختيار نوعه",
-    "ثم الرموز ذات المحرفين والتوابع"
-   ],
-   "item_px": 36,
-   "item_pad": 24,
-   "narration": "نبدأ بالأسهل: تخيّل أنّ كلّ رمز بطول محرف واحد، فكلّ ما عليك فعله هو استهلاك المحرف التالي واختيار نوع رمز له. وعدّة رموز في Lox هي فعلًا محرف واحد، فنبدأ بها، ثم نضيف الرموز ذات المحرفين مثل علامة التعادل والترتيب، ثم الرموز الأطول التي تحتاج شيفرة خاصة بها.",
-   "duration": 27,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "section",
-   "id": "crafting-interpreters-scanning-p06",
-   "kicker": "الكلمات",
-   "kicker_en": "Words",
-   "title": "المعرّفات والكلمات المحجوزة",
-   "title_en": "Identifiers and keywords",
-   "title_px": 100,
-   "items": [
-    "لا تطابق or كمحرفين ثم تنتهي",
-    "فمتغيّر اسمه orchid يبدأ بـ or",
-    "فامسح الكلمة كاملة ثم ابحث عنها"
-   ],
-   "item_px": 36,
-   "item_pad": 24,
-   "narration": "لا يمكن مطابقة كلمة محجوزة مثل or كما تطابق رمزًا من محرفين، لأنّ مستخدمًا يسمّي متغيّره orchid سيرى المحلّل أوّل حرفين ويُخرج رمز or. فالطريق الصحيح أن تمسك الكلمة كاملة ما دامت حروفًا، ثم تبحث عنها في جدول الكلمات المحجوزة، فإن لم تجدها فهي معرّف.",
-   "duration": 25,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "takeaway",
-   "id": "crafting-interpreters-scanning-p07",
-   "eyebrow": "الخلاصة",
-   "eyebrow_en": "The takeaway",
-   "title": "ما يبقى معك",
-   "title_en": "What stays with you",
-   "title_px": 100,
-   "items": [
-    "المحلّل يحوّل المحارف إلى وحدات معجمية",
-    "ثم إلى رموز بنوعها وموضعها",
-    "وحلقة واحدة تفعل ذلك من أوّل الملفّ إلى آخره"
-   ],
-   "item_px": 38,
-   "item_pad": 22,
-   "narration": "ما يبقى أن هذه المرحلة الأولى تعطي المحلّل ما يحتاجه: قائمة رموز، كلّ رمز فيها يقول ما هو ومن أين جاء. وبها ينتهي تعامل المفسّر مع المحارف، ويبدأ تعامله مع معانٍ يمكن أن تُبنى في شجرة.",
-   "duration": 22,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "crafting-interpreters-scanning-p08",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "التحليل المعجمي عند الطلب",
-   "title_en": "Scanning on Demand",
-   "title_px": 96,
-   "url": "/book/crafting-interpreters/scanning-on-demand/index",
-   "note": "Crafting Interpreters — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
-   "narration": "ثم ننتقل إلى النسخة الثانية: المحلّل المعجمي نفسه، لكن هذه المرّة على الطلب وفي C.",
-   "duration": 13,
-   "reveal_at": "auto"
-  }
- ]
+  ]
 }
