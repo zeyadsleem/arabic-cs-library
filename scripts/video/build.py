@@ -637,6 +637,40 @@ def declared_total(spec):
     return round(sum(float(scene.get("duration") or 0) for scene in spec.get("scenes", [])), 3)
 
 
+def card_stamp(spec, spec_path):
+    """What the film should carry so a reader can tell whether it still matches its spec.
+
+    A card is drawn from a spec, and the two can drift apart afterwards: a spec edited
+    after its film was cut leaves a film that passes every spec-side check and prints
+    something the spec no longer says. Nothing in the chain could see that until this.
+
+    So the mux writes the card's own identity into the container, and a reader compares it
+    to the spec without decoding a frame. The stamp proves what the film says about
+    itself - NOT what a viewer sees. A card rendered wrong by the renderer carries a stamp
+    that agrees with the spec, because both came from the same fields. That is the frame's
+    job, and it is why this is prevention rather than verification.
+    """
+    scenes = spec.get("scenes") or []
+    closing = None
+    for scene in scenes:
+        if (scene.get("template") or "") == "closing":
+            closing = scene
+    card = json.dumps(closing or {}, ensure_ascii=False, sort_keys=True).encode("utf-8")
+    spec_bytes = b""
+    if spec_path and os.path.exists(spec_path):
+        with open(spec_path, "rb") as fh:
+            spec_bytes = fh.read()
+    # One supported mp4 key, not custom keys: the mov muxer silently drops metadata
+    # names it does not know, and a stamp that is dropped is a stamp that reads as
+    # "no stamp" - the failure this whole file exists to stop. `comment` is carried by
+    # every mp4 reader, and the value says what it is.
+    value = "acsl1 card=%s spec=%s url=%s" % (
+        hashlib.sha256(card).hexdigest(),
+        hashlib.sha256(spec_bytes).hexdigest() if spec_bytes else "-",
+        (closing or {}).get("url") or "-")
+    return {"comment": value}
+
+
 def guard_rebuild_over_delivered(video_path, spec, tolerance=DELIVERED_TOLERANCE):
     """A resume guard: it fires only when a delivered film already sits at the output path.
 
@@ -1290,7 +1324,8 @@ def main(argv=None):
                   f"was built, so the mux runs again", flush=True)
         assemble.build(built, audio_path, video_path, work,
                        poster_scene=poster_index, poster_at=poster_at,
-                       crf=args.crf, audio_kbps=args.audio_kbps, true_peak=args.true_peak)
+                       crf=args.crf, audio_kbps=args.audio_kbps, true_peak=args.true_peak,
+                       metadata=card_stamp(spec, args.spec))
         # The uploader wants the poster beside the video, not buried in work/.
         shutil.copyfile(os.path.join(work, "poster.jpg"), poster_path)
         with open(mux_record, "w", encoding="utf-8") as fh:

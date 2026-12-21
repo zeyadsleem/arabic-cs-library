@@ -240,7 +240,7 @@ def delivered_true_peak(path):
 
 
 def concat_and_mux(segments, audio, out_mp4, workdir, total, audio_kbps=96,
-                   true_peak=-2.0):
+                   true_peak=-2.0, metadata=None):
     listing = os.path.join(workdir, "segments.txt")
     with open(listing, "w", encoding="utf-8") as fh:
         for seg in segments:
@@ -277,7 +277,10 @@ def concat_and_mux(segments, audio, out_mp4, workdir, total, audio_kbps=96,
                    "-i", listing, "-i", audio, "-map", "0:v", "-map", "1:a",
                    "-c:v", "copy", "-af", filters, "-c:a", "aac",
                    "-b:a", f"{audio_kbps}k", "-ar", "48000",
-                   "-t", f"{total:.3f}", "-movflags", "+faststart", path]
+                   "-t", f"{total:.3f}", "-movflags", "+faststart"]
+            for key, value in (metadata or {}).items():
+                cmd += ["-metadata", f"{key}={value}"]
+            cmd.append(path)
             res = _run(cmd)
             if res.returncode != 0 or not os.path.exists(path):
                 raise SystemExit(f"mux failed:\n{res.stderr[-1200:]}")
@@ -398,7 +401,7 @@ def poster(video, at, out_jpg):
 
 
 def build(scenes, audio, out_mp4, workdir, poster_scene=None, poster_at=1.5,
-          crf=18, audio_kbps=96, true_peak=-2.0):
+          crf=18, audio_kbps=96, true_peak=-2.0, metadata=None):
     """scenes: [{id, a_png, b_png, duration, reveal_at}] in play order."""
     os.makedirs(workdir, exist_ok=True)
     total = round(sum(float(s["duration"]) for s in scenes), 3)
@@ -413,7 +416,7 @@ def build(scenes, audio, out_mp4, workdir, poster_scene=None, poster_at=1.5,
                                        crf=crf))
         offset = cum_time
     concat_and_mux(segments, audio, out_mp4, workdir, total, audio_kbps=audio_kbps,
-                   true_peak=true_peak)
+                   true_peak=true_peak, metadata=metadata)
 
     poster_path = None
     if poster_scene is not None:
