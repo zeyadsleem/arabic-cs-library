@@ -1292,7 +1292,8 @@ def main(argv=None):
         if name == "captions":
             caption_notes.extend(caps.boundary_notes(cue_list, pauses))
             return (qc.gate_captions(caps.qc_cues(cue_list, total))
-                    + caption_coverage_gate(cue_list, total))
+                    + caption_coverage_gate(cue_list, total,
+                                           closing_pad=tail_for(spec["scenes"][-1])))
         raise SystemExit(f"unknown gate {name!r}; pick from {', '.join(GATE_NAMES)}")
 
     if args.stage == "all":
