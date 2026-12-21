@@ -30,8 +30,14 @@ class AGatesRunDoesNotBuild(unittest.TestCase):
         self.assertIn("--stage mux --resume", why)
 
     def test_an_artifact_built_from_other_cards_is_a_refusal(self):
-        why = build.gates_stage_refusal("/tmp/hono-basic.mp4", "/out/work/mux-cards.sha256",
-                                        "cards-before", "cards-now")
+        # A real file, made here rather than named: the first version of this test
+        # pointed at /tmp/hono-basic.mp4, so it passed on the machine that had built
+        # that film and failed on every other, including CI. A test whose subject is
+        # "the artifact exists but was built from other cards" has to make one.
+        import tempfile
+        with tempfile.NamedTemporaryFile(suffix=".mp4") as fh:
+            why = build.gates_stage_refusal(fh.name, "/out/work/mux-cards.sha256",
+                                            "cards-before", "cards-now")
         self.assertIn("different cards", why)
         self.assertIn("--stage mux --resume", why)
 
