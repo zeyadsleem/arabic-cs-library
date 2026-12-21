@@ -341,3 +341,31 @@ class CaptionCoverage(unittest.TestCase):
 
     def test_an_empty_track_is_reported(self):
         self.assertEqual(captions.coverage_problem([], 51.199), "the caption track is empty")
+
+
+class ShortClips(unittest.TestCase):
+    """Text against audio at the film's own pace - the pair that can see a truncated clip."""
+
+    def scenes(self, rates):
+        # 100 characters each, so a duration in seconds sets the rate directly
+        return [("x" * 100, dur) for dur in rates]
+
+    def test_a_clip_at_63_percent_of_its_expected_length_is_reported(self):
+        # five scenes at ~9.4 chars/s, one cut to 63% - the mathematics-for-cs case
+        scenes = self.scenes([10.6, 10.7, 10.5, 6.7, 10.6])
+        found = captions.short_clip_problems(scenes)
+        self.assertEqual(len(found), 1)
+        self.assertIn("scene 4", found[0])
+        self.assertIn("truncated", found[0])
+
+    def test_a_film_that_speaks_slowly_is_not_a_defect(self):
+        # a whole film at 6 chars/s: every clip is uniform, so nothing is an outlier
+        self.assertEqual(captions.short_clip_problems(self.scenes([16.7, 16.8, 16.6, 16.7])), [])
+
+    def test_a_fast_book_is_not_penalised_either(self):
+        self.assertEqual(captions.short_clip_problems(self.scenes([7.7, 7.6, 7.8, 7.7])), [])
+
+    def test_the_track_against_the_film_is_not_the_test(self):
+        # a truncated clip and its track agree perfectly; only text-against-audio sees it
+        scenes = self.scenes([10.6, 10.7, 10.5, 6.7])
+        self.assertEqual(len(captions.short_clip_problems(scenes)), 1)

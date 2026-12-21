@@ -551,6 +551,53 @@ COVERAGE_TOLERANCE = 2.0   # a track may stop this far before the film and still
 DEFAULT_CLOSING_PAD = 3.00
 
 
+SHORT_CLIP_TOLERANCE = 0.30   # a clip may run this much under its film's own pace
+
+
+def short_clip_problems(scenes, tolerance: float = SHORT_CLIP_TOLERANCE):
+    """Scenes whose audio is materially shorter than their own text at their film's pace.
+
+    The caption track is generated FROM the clip, so a truncated clip produces a track that
+    covers the truncated film exactly - track end and film duration agree to the frame, and a
+    check comparing those two reads green on the defect it was built for. The pair that
+    discriminates is the text against the audio.
+
+    The rate is the film's own, the median characters-per-second of its scenes, not a fixed
+    ceiling: a book that speaks at 9.4 characters a second is not defective for being slower
+    than one that speaks at 13, and a ceiling set for the fastest book would pass a clip that
+    lost a third of itself in a slow one. Against the film's own pace, a clip that is 58% of
+    its expected length is an outlier however fast the book speaks.
+
+    The speaking band is not a substitute for this and must not be read as one: a clip at 9.4
+    characters a second has to lose more than a third of itself before it passes 14, so on a
+    25s clip about 8s has to vanish before the band fires and losing 3s leaves it at 10.6 and
+    passing. The band is a coarse net for a badly wrong clip; this is the check for a slightly
+    short one.
+
+    Precondition: the durations must be measurements. On a spec whose durations are still
+    estimates this compares the text against a number nobody measured and reports it with the
+    confidence of a real result - a plan in the duration field poisons every check that reads it,
+    which this tree has now demonstrated three times in one night. The build prints whether the
+    spec on disk matches the commit, and the caller that wires this should require that answer
+    before calling: no measurements, no verdict.
+    """
+    rows = [(text, float(dur)) for text, dur in scenes if text and dur and float(dur) > 0]
+    if len(rows) < 3:
+        return []
+    rates = sorted(len(text) / dur for text, dur in rows)
+    pace = rates[len(rates) // 2]
+    problems = []
+    for i, (text, dur) in enumerate(rows, start=1):
+        expected = len(text) / pace
+        if dur < expected * (1.0 - tolerance):
+            problems.append(
+                "scene %d: %d characters at this film's own pace of %.1f/s should run about "
+                "%.1fs, but the audio is %.1fs (%.0f%% of it) - the clip is probably truncated, "
+                "and the caption track will have been cut with it"
+                % (i, len(text), pace, expected, dur, 100.0 * dur / expected))
+    return problems
+
+
 def coverage_problem(cues, duration, closing_pad: float = DEFAULT_CLOSING_PAD,
                      tolerance: float = COVERAGE_TOLERANCE):
     """None when the caption track covers the film, or a message saying where it stops.
