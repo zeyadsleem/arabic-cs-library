@@ -160,11 +160,27 @@ ARABIC_CLAIM_ONLY = re.compile(
     r"\u0627\u0644\u0642\u0633\u0645|\u0627\u0644\u062c\u0632\u0621)\s+[^)]*\)\s*")
 
 
+# A head can carry a position and nothing else - "Lecture 9 of 16". The label strip below
+# keeps whatever follows the label as "the title", which on that head is the fragment "of 16":
+# 403 kinney spec heads render as "of 16" that way, and 49 of them are published films waiting
+# to be re-cut. The strip exists to remove a claim the card's own headline repeats; where the
+# position is the whole head there is nothing to repeat it, so removing it deletes the only copy.
+# This pattern is what makes the difference: a remainder that is a position is not a title, and
+# a remainder that is nothing at all (a claim-only head) still empties as it always did.
+POSITION_ONLY = re.compile(r"^(?:of\s+\d+|\d+)\s*$", re.IGNORECASE)
+
+
 def without_chapter_number(text):
-    """The same head with its chapter claim removed, and nothing else changed."""
+    """The same head with its chapter claim removed, and nothing else changed.
+
+    A head that is a position and nothing else - "Lecture 9 of 16" - keeps the position: the
+    claim is the head, so there is no title underneath it to keep instead, and a stripped
+    "of 16" is a fragment rather than a head.
+    """
     t = (text or "").strip()
     if not t:
         return t
+    original = t
     if "\u00b7" in t:
         first, rest = t.split("\u00b7", 1)
         if CHAPTER_CLAIM.match(first.strip()) and rest.strip():
@@ -177,7 +193,10 @@ def without_chapter_number(text):
         t = stripped
     m = re.match(r"^(?:Chapter|Lecture|Part|Section)\s+[^\s:\u00b7\u2014-]+[:\u00b7\u2014-]?\s*(.*)$", t)
     if m:
-        t = m.group(1).strip()
+        rest = m.group(1).strip()
+        if POSITION_ONLY.match(rest):
+            return original
+        t = rest
     return t
 
 
