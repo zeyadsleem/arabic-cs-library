@@ -68,6 +68,16 @@ class WriteBack(unittest.TestCase):
         self.assertEqual(changed, 0)
         self.assertEqual(self.text(), before)
 
+    def test_the_refusal_names_both_suspects(self):
+        """A refusal that reads as a build error sends the next person to the wrong file."""
+        self.write()
+        with self.assertRaises(SystemExit) as caught:
+            build.write_durations(SPEC, self.path, [31.0, 18.0, 7.18])
+        message = str(caught.exception)
+        self.assertIn("not the one this scene was written for", message)
+        self.assertIn("never measured", message)
+        self.assertIn("--retime", message)
+
     def test_indent_and_trailing_newline_survive(self):
         self.write(indent=2)
         build.write_durations(SPEC, self.path, [21.437, 18.0, 7.18])

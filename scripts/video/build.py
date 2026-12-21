@@ -360,8 +360,12 @@ def write_durations(spec, spec_path, durations, tolerance=2.0, retime=False):
         raise SystemExit(
             f"refusing to write {len(moved)} scene duration(s) that move by more than "
             f"{tolerance:.1f}s:\n{lines}\n"
-            f"  the clip is probably not the one this scene was written for. Check the "
-            f"audio directory, or pass --retime if the difference is the point.")
+            f"  two things can produce this, and they are different jobs. Either the clip is "
+            f"not the one this scene was written for - check the audio directory - or the "
+            f"declared duration was never measured, an estimate in the spec rather than a "
+            f"reading of the audio. When the clips are the right ones, the spec's numbers are "
+            f"the suspect and --retime is the path: it writes what the clips measure instead "
+            f"of refusing.")
     if not changed:
         return 0
     indent = 1
