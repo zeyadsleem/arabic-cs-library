@@ -458,6 +458,7 @@ def concat_and_mux(segments, audio, out_mp4, workdir, total, audio_kbps=96,
 
 
 POSTER_SETTLE = 0.6     # a beat past the reveal, so the state is fully drawn
+POSTER_FADE_CLEAR = 0.15  # how far outside the blend a poster must sit to be the card
 
 
 def poster_sample_at(poster_cfg, reveal_at, duration=None):
@@ -481,11 +482,58 @@ def poster_sample_at(poster_cfg, reveal_at, duration=None):
         want = round(max(0.5, reveal - POSTER_SETTLE), 3) if reveal > 0 else 1.5
     else:
         want = round(float(at), 3)
+    moved = want
+    if reveal > 0:
+        want = clear_of_fade(want, reveal, duration)
     if duration:
         # The frame has to exist: a scene shorter than the moment would sample
         # the next card instead of this one.
         want = round(min(want, max(float(duration) - 0.2, 0.1)), 3)
-    return want, bool(reveal > 0 and want >= reveal)
+    # A sample moved past the blend on purpose is not the late sample this reports:
+    # the card fades in too early to sample ahead of it, and the finished state is
+    # the legible one there. "Before the reveal" was a proxy for a stable frame, and
+    # the blend is what it was standing in for.
+    moved_after = want != moved and want > reveal
+    return want, bool(reveal > 0 and want >= reveal and not moved_after)
+
+
+def fade_window(reveal_at):
+    """(from, to) of the A-to-B blend, in the scene's own seconds.
+
+    encode_segment centres the crossfade on the reveal: A is held to reveal +
+    CROSSFADE/2 and B is held from reveal - CROSSFADE/2, so the blend occupies
+    half a crossfade either side of the reveal and nowhere else.
+    """
+    reveal = float(reveal_at or 0)
+    half = CROSSFADE / 2
+    return round(reveal - half, 3), round(reveal + half, 3)
+
+
+def in_fade(at, reveal_at):
+    """Is this moment inside the blend, where a frame shows half-drawn items?"""
+    from_s, to_s = fade_window(reveal_at)
+    return from_s <= float(at) <= to_s
+
+
+def clear_of_fade(want, reveal_at, duration=None):
+    """The nearest sample time outside the blend, preferring the one before it.
+
+    Before the blend is the card's first state, the one measured to read at
+    thumbnail size. After it is the finished card, acceptable where the card
+    fades in too early to sample ahead of it. Inside is the only moment that is
+    never acceptable: the items are half-drawn and the frame is a blend of two
+    states rather than a card.
+    """
+    if not in_fade(want, reveal_at):
+        return round(float(want), 3)
+    from_s, to_s = fade_window(reveal_at)
+    before = round(from_s - POSTER_FADE_CLEAR, 3)
+    if before >= 0.5:
+        return before
+    after = round(to_s + POSTER_FADE_CLEAR, 3)
+    if duration and after <= float(duration) - 0.2:
+        return after
+    return max(before, 0.1)
 
 
 def poster(video, at, out_jpg):

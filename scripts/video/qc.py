@@ -3117,6 +3117,40 @@ def gate_cuts(video, scene_starts, scene_pngs, workdir, intended_dips=None):
     return problems
 
 
+def gate_poster_fade(block):
+    """Problems with a poster sampled inside its card's fade, or that cannot be judged.
+
+    The poster is one frame a reader meets at thumbnail size, and the card's A-to-B
+    reveal is a crossfade centred on reveal_at. A frame from inside that blend shows
+    the items half-drawn: neither the first state nor the finished card, and the one
+    moment that is never acceptable. Pre-fade and post-fade both read.
+
+    This judges the fact the build wrote down rather than the film: the mux records the
+    reveal it encoded, the blend it drew around it, and where the poster was sampled, so
+    the question is answerable from the tree with no decode. A film built before those
+    fields existed is reported as unjudged, not as passing - a poster nobody checked is
+    not a poster that agrees.
+    """
+    block = block or {}
+    at = block.get("at")
+    reveal = block.get("reveal_at")
+    if at is None:
+        return []
+    from_s, to_s = block.get("fade_from"), block.get("fade_to")
+    if from_s is None or to_s is None:
+        if not reveal:
+            return []
+        return ["the poster's fade is not recorded for this film (poster.at %s, reveal %s), "
+                "so whether it was sampled inside the blend cannot be answered from the "
+                "tree - rebuild it to record the fade" % (at, reveal)]
+    if float(from_s) <= float(at) <= float(to_s):
+        return ["the poster is sampled at %ss, inside the card's fade from %ss to %ss: the "
+                "frame is a blend of the card's two states with the items half-drawn, and "
+                "at thumbnail size it reads as damage. Sample before the fade, or after it "
+                "where the card fades in too early to sample ahead of" % (at, from_s, to_s)]
+    return []
+
+
 def gate_poster(jpg):
     if not jpg or not os.path.exists(jpg):
         return ["no poster frame"]
