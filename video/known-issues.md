@@ -1943,3 +1943,17 @@ early is caught when the frame can be compared and not otherwise.
 
 The same rule covers the head: a head string is per page. Both belong in the spec that
 produced the film, and both were re-cut one film at a time for that reason.
+
+## A green chain does not mean the probe ran (21 Dec)
+
+The head-invariant probe speaks only when a card is rendered, and a cached tree renders none: a
+full build of this branch finishes in 32 seconds and mentions the probe nowhere, because nothing
+changed a card. So a green chain is not evidence that the probe looked at the tree and found it
+clean - it is evidence that nothing asked it anything.
+
+What proves the probe is the test: `test_a_rendered_card_carries_the_probe_and_the_head_rects`
+renders a real card with a real head pair and asserts the probe version, both head rects and a row
+width above zero, and `test_a_probe_that_throws_is_reported_not_defaulted` makes the load handler
+throw the ReferenceError that caused the original defect and asserts the card is reported as
+un-checked with the identifier in the message. The trigger for proving it on the chain is a spec
+that changes a card.
