@@ -722,6 +722,46 @@ def caption_coverage_gate(cue_list, total, closing_pad=TAIL):
     return [why] if why else []
 
 
+def file_sha256(path):
+    """The digest a gate run must leave alone."""
+    h = hashlib.sha256()
+    with open(path, "rb") as fh:
+        for block in iter(lambda: fh.read(1 << 20), b""):
+            h.update(block)
+    return h.hexdigest()
+
+
+def gates_stage_refusal(video_path, mux_record, cards_before, cards_now):
+    """Why a gates-only run may not proceed, or None.
+
+    A gate run reads. It used to mux, and the mux is where the audio is levelled and
+    the picture re-encoded, so re-running the gates on a film re-levelled it by 0.60 dB
+    and re-encoded it: six gates that had passed had passed on bytes that no longer
+    existed. Two builders found that independently within an hour, which is what made
+    it a property of the chain rather than of one film.
+
+    So a gates run refuses rather than quietly becoming a mux. The refusal names the
+    command that does build it.
+    """
+    if not os.path.exists(video_path):
+        return (f"no film at {video_path} to gate.\n"
+                f"  run --stage mux --resume first; a gates run does not build one")
+    if cards_before != cards_now:
+        return (f"{video_path} was built from different cards than the ones on disk now\n"
+                f"  ({os.path.basename(mux_record)} does not match this run's cards).\n"
+                f"  run --stage mux --resume first; a gates run does not re-encode one")
+    return None
+
+
+def artifact_moved(before, after, what):
+    """Why a file the gates judged changed under them, or None."""
+    if before == after:
+        return None
+    return (f"{what} changed while the gates ran: {before[:12]} -> {after[:12]}.\n"
+            f"  A gate run must not write to what it judges, and a verdict about bytes\n"
+            f"  that no longer exist is not a verdict. The run is void.")
+
+
 def unfinished_artifact_problem(video_path):
     """Why this path is not a finished film, or None.
 
@@ -1150,7 +1190,7 @@ def main(argv=None):
               f"{derived_at}s - using {derived_at}s", flush=True)
         poster_at = derived_at
         derived_used = True
-        if write_poster_at(spec, args.spec, poster_index, derived_at):
+        if args.stage != "gates" and write_poster_at(spec, args.spec, poster_index, derived_at):
             print("  spec: poster.at written back from the cut's own reveal", flush=True)
     poster_at, poster_late = assemble.poster_sample_at(
         {"scene": poster_index, "at": poster_at}, poster_scene.get("reveal_at"), poster_scene.get("duration"))
@@ -1223,7 +1263,12 @@ def main(argv=None):
              and os.path.exists(video_path)
              and os.path.getsize(video_path) > 10000 and os.path.exists(poster_path)
              and cards_before == cards_now)
-    if muxed:
+    if args.stage == "gates":
+        refusal = gates_stage_refusal(video_path, mux_record, cards_before, cards_now)
+        if refusal:
+            raise SystemExit(refusal)
+        print(f"mux: {video_path} reused (a gates run does not build one)", flush=True)
+    elif muxed:
         print(f"mux: {video_path} reused", flush=True)
     else:
         if args.resume and reused and cards_before and cards_before != cards_now:
@@ -1240,7 +1285,8 @@ def main(argv=None):
     # A mux that stops during the audio raise leaves a complete-looking mp4 and
     # no poster; say so here rather than letting a later gate find it.
     assert_mux_outputs(video_path, poster_path)
-    publish_assets(spec, poster_path, video_path)
+    if args.stage != "gates":
+        publish_assets(spec, poster_path, video_path)
 
     # The paragraph span is the speech, not the scene. `durations` is the clip plus the
     # scene's hold (tail_for on the last scene, LEAD on the first), so spreading the
@@ -1259,8 +1305,9 @@ def main(argv=None):
         cursor += dur
     pauses = caps.detect_silences(audio_path) if audio_path else []
     cue_list = caps.build_cues(paragraphs, pauses)
-    open(vtt_path, "w", encoding="utf-8").write(caps.to_vtt(cue_list))
-    open(srt_path, "w", encoding="utf-8").write(caps.to_srt(cue_list))
+    if args.stage != "gates":
+        open(vtt_path, "w", encoding="utf-8").write(caps.to_vtt(cue_list))
+        open(srt_path, "w", encoding="utf-8").write(caps.to_srt(cue_list))
 
     if args.stage == "mux":
         print(f"{spec['id']}: {total:.2f}s muxed at {os.path.getsize(video_path) / 1e6:.1f} MB, "
@@ -1280,6 +1327,7 @@ def main(argv=None):
             previous = json.load(open(report_path, encoding="utf-8"))
         except ValueError:
             previous = {}
+    judged_before = (file_sha256(video_path), file_sha256(args.spec)) if os.path.exists(video_path) else (None, None)
     gates = dict(previous.get("gates") or {})
     inputs = gate_inputs(video_path, poster_path, vtt_path, spec.get("id"))
     if gates and not cached_gates_are_current(previous, inputs):
@@ -1358,6 +1406,17 @@ def main(argv=None):
     for name in wanted:
         print(f"gate {name}...", flush=True)
         gates[name] = run_gate(name)
+
+    # The postcondition, and it covers both halves: the artifact and the spec. A gates
+    # run used to be able to rewrite the spec's poster.at and then judge the spec it had
+    # just edited - a guard on the artifact alone would let the quieter write through.
+    if args.stage != "cards" and judged_before[0] is not None:
+        moved = artifact_moved(judged_before[0], file_sha256(video_path), video_path)
+        if moved:
+            raise SystemExit(moved)
+        moved = artifact_moved(judged_before[1], file_sha256(args.spec), args.spec)
+        if moved:
+            raise SystemExit(moved)
 
     pending = [g for g in GATE_NAMES if g not in gates]
     failures = {k: v for k, v in gates.items() if v}
