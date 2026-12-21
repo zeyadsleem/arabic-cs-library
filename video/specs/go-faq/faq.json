@@ -231,7 +231,7 @@
   {
    "id": "go-faq-faq-p11",
    "template": "closing",
-   "url": "/book/go-style/index/",
+   "url": "/book/go-style/index/index/",
    "title": "نظرة عامة على دليل أسلوب Go",
    "title_en": "Go Style",
    "title_px": 104,
