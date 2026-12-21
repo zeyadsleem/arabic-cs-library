@@ -113,8 +113,21 @@ def main(argv=None):
     if hasattr(qc, "card_note"):
         scene["note"] = qc.card_note(spec.get("book"), scene.get("note"), qc.load_licences())
 
-    head_left = spec.get("head_left", theme.DEFAULT_HEAD_LEFT)
-    head_right = spec.get("head_right", theme.DEFAULT_HEAD_RIGHT)
+    # The head is the book's, and it has to be said. Four use-the-index-luke films carry an
+    # appended closing card drawn on the theme's DEFAULT head - "Structure and Interpretation
+    # of Computer Programs / Section by section" - because the card json that built them
+    # named no head and the fallback below was silent. A film that ends naming another book
+    # is a defect a viewer sees, so the absence is now a refusal rather than a default: an
+    # append without a head is a card that will print the wrong book's name.
+    missing = [k for k in ("head_left", "head_right") if not (spec.get(k) or "").strip()]
+    if missing:
+        raise SystemExit(
+            "card json names no %s: an appended card draws the running head of the book it "
+            "belongs to, and the theme's default names a different book. Add the book's head "
+            "to the card json - see any spec in the same book for the pair."
+            % " or ".join(missing))
+    head_left = spec["head_left"]
+    head_right = spec["head_right"]
     body = scene_lib.build(scene)
     a_png = os.path.join(png_dir, f"{scene['id']}-A.png")
     probe = render.render(theme.page(body, "A", scene.get("extra_css", ""), head_right, head_left),
