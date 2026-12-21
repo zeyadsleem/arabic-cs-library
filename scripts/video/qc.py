@@ -351,7 +351,8 @@ def load_closing_rebuilds(path=CLOSING_CARD_REBUILDS):
     """
     rows, bad = {}, []
     try:
-        text = open(path, encoding="utf-8").read().split("\n")
+        with open(path, encoding="utf-8") as f:
+            text = f.read().split("\n")
     except OSError:
         return rows, bad
     for n, row in enumerate(text, 1):
@@ -2845,6 +2846,55 @@ def builder_pads(scene):
     return lead, tail
 
 
+CODE_DWELL_BASELINE = "video/code-dwell-baseline.tsv"
+
+
+def load_code_dwell_baseline(path=CODE_DWELL_BASELINE):
+    """Code cards served under the floor that were built before the floor landed.
+
+    The floor is a rule for films built after it. A hard floor with no exception
+    blocks every film made before it, which is most of the library, and a gate
+    that fails a whole class of things that were correct when they were made is
+    the shape this pipeline has spent a day removing. So a row here passes its own
+    card and nothing else, and the table may only shrink: a row whose card now
+    reaches the floor is reported as stale, so the fix and the row come out in the
+    same commit. A row carries the measured dwell and the date the floor landed,
+    so a new defect cannot be laundered in by appending a path.
+
+    A row is keyed by (page, card), not by card alone. Scene ids are not unique
+    across the library - sicp-c0-frontmatter-p01 is a card id in four different
+    films - so a table keyed by the id would let one film's row excuse the same
+    id in every other film that happens to use it. Keyed by page and card, every
+    one of the 1,206 code cards in the tree is its own row, and a row excuses the
+    card it names and no other.
+    """
+    rows, bad = {}, []
+    try:
+        with open(path, encoding="utf-8") as f:
+            text = f.read().split("\n")
+    except OSError:
+        return rows, bad
+    for n, row in enumerate(text, 1):
+        if not row.strip() or row.lstrip().startswith("#"):
+            continue
+        cols = row.split("\t")
+        if cols[0].strip() == "book":
+            continue
+        if len(cols) < 6:
+            bad.append(f"{path}:{n}: a row needs book, page, film, card, dwell and the floor date")
+            continue
+        book, page, film, card, dwell, floor_on = (c.strip() for c in cols[:6])
+        if not card or not dwell or not floor_on:
+            bad.append(f"{path}:{n}: {card or page} is listed with no dwell or no floor date")
+            continue
+        try:
+            rows[(page, card)] = {"book": book, "page": page, "film": film,
+                                  "dwell": float(dwell), "floor_landed": floor_on}
+        except ValueError:
+            bad.append(f"{path}:{n}: {card} carries {dwell!r} where a measured dwell belongs")
+    return rows, bad
+
+
 def gate_code_dwell(spec, durations, clip_durations=None, notes=None):
     """A card carrying code has to stay up long enough to read it.
 
@@ -2860,12 +2910,24 @@ def gate_code_dwell(spec, durations, clip_durations=None, notes=None):
     narration; the gate says which of the two it is asking for.
     """
     problems = []
+    baseline, baseline_bad = load_code_dwell_baseline(CODE_DWELL_BASELINE)
+    print(f"code-dwell: {len(baseline)} baseline row(s) recorded under the {CODE_DWELL:.0f}s "
+          f"floor; the table may only shrink", flush=True)
+    problems.extend(baseline_bad)
+    page = (spec.get("provenance") or {}).get("page") or ""
     scenes = spec.get("scenes") or []
     for scene, dur in zip(scenes, durations):
         if not (scene.get("code") or "").strip():
             continue
         sid = scene.get("id", "?")
+        key = (page, sid)
         if dur + 1e-6 >= CODE_DWELL:
+            if key in baseline:
+                problems.append(
+                    f"{sid}: reaches the {CODE_DWELL:.0f}s floor now ({dur:.2f}s) but is still "
+                    f"listed in {CODE_DWELL_BASELINE}; remove the row in the same commit")
+            continue
+        if key in baseline:
             continue
         deficit = CODE_DWELL - dur
         clip = (clip_durations or {}).get(scene.get("id"))
