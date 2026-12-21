@@ -14,13 +14,36 @@ from scripts.video import assemble, qc, render
 
 
 class HeadWrap(unittest.TestCase):
-    def test_a_two_line_head_is_reported(self):
+    """How many lines a head may take, which is three - not one.
+
+    The rule used to be a one-line proxy, and it became false when the layout changed to put the
+    book name on its own second line beside a whole chapter head: the renderer was made to produce
+    exactly what the check refused. The cap moved to three lines, and the guards that keep the
+    relaxation from opening a hole - a head wider than its row, halves painted over each other, a
+    line breaking inside a parenthetical pair - are tested alongside it.
+    """
+
+    def test_a_three_line_head_passes(self):
         probe = {"fonts": {}, "overflow": [], "headLines": [
-            {"text": "Lecture 2 · Command Line Environment (بيئة سطر الأوامر)",
-             "lines": 2}]}
+            {"half": "head_right", "text": "Lecture 2 · Command Line Environment (بيئة سطر الأوامر)",
+             "lines": 3}]}
+        self.assertEqual(qc.gate_render({"s-01": probe}), [])
+
+    def test_a_four_line_head_is_reported(self):
+        probe = {"fonts": {}, "overflow": [], "headLines": [
+            {"half": "head_right", "text": "Lecture 2 · Command Line Environment (بيئة سطر الأوامر)",
+             "lines": 4}]}
         found = qc.gate_render({"s-01": probe})
         self.assertEqual(len(found), 1)
-        self.assertIn("running head wraps to 2 lines", found[0])
+        self.assertIn("three is the cap", found[0])
+
+    def test_a_line_breaking_inside_a_parenthetical_pair_is_reported(self):
+        probe = {"fonts": {}, "overflow": [], "headLines": [
+            {"half": "head_right", "text": "Lecture 2 · Command Line Environment (بيئة سطر الأوامر)",
+             "lines": 4, "broken": ["(بيئة سطر الأوامر"]}]}
+        found = qc.gate_render({"s-01": probe})
+        self.assertEqual(len(found), 2)
+        self.assertTrue(any("parenthetical pair" in f for f in found), found)
 
     def test_a_one_line_head_passes(self):
         probe = {"fonts": {}, "overflow": [], "headLines": []}
