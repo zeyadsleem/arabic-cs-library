@@ -122,12 +122,13 @@
     },
     {
       "template": "closing",
+      "url": "/book/select-star-sql/innocence/index/",
       "id": "sss-bz-p06",
       "kicker": "خلاصة الفصل",
       "kicker_en": "What stays with you",
-      "title": "صفًا صفًا",
+      "title": "براءة محتملة",
       "title_px": 84,
-      "title_en": "Row by row",
+      "title_en": "Possible Innocence",
       "items": [
         "SELECT للأعمدة، FROM للجدول، و WHERE للشرط",
         "الحاسوب يمرّ صفًا صفًا ويحتفظ بما يصدق شرطه",

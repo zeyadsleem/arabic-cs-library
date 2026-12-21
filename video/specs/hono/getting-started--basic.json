@@ -22,7 +22,8 @@
   "narration_source": "Taken from the delivered .vtt (static/media/hono/getting-started--basic.ar.vtt): each scene's narration is the cues that fall inside that scene",
   "durations_source": "measured from the delivered mp4 in archive.org arabic-cs-library-videos (hono--getting-started--basic.mp4, 272.270 s): scene boundaries read off the file's own cuts, so the durations sum to its length",
   "cards_source": "transcribed from the delivered frames; every card re-rendered and compared pixel for pixel",
-  "known_drift": "The delivered cards were rendered by an earlier theme, so this spec describes the file but a rebuild would not match it. Rebuilt today, the section card's English title line prints right-aligned, where the delivered file has it at the left edge of the text column (x 704), and the item rows set larger and tighter than the current defaults produce. Measured at 480x270 with the progress bar cropped: this card reads 6.5 to 8.0 mean against the delivered frame for every item size and padding tried, while a control card rebuilt from its own spec reads 1.88 with no pixel over 8. The words match; the geometry cannot. Do not rebuild this clip to chase pixel identity."
+  "known_drift": "The delivered cards were rendered by an earlier theme, so this spec describes the file but a rebuild would not match it. Rebuilt today, the section card's English title line prints right-aligned, where the delivered file has it at the left edge of the text column (x 704), and the item rows set larger and tighter than the current defaults produce. Measured at 480x270 with the progress bar cropped: this card reads 6.5 to 8.0 mean against the delivered frame for every item size and padding tried, while a control card rebuilt from its own spec reads 1.88 with no pixel over 8. The words match; the geometry cannot. Do not rebuild this clip to chase pixel identity.",
+  "closing_card_reconstructed": "21 Dec 2026: the film's own closing card was not conforming - it pointed back at the chapter index the page already sits under, printed no credit line, and printed the source name with a typo (لليوب). The card is written from the page and the register instead: the next page by order is cloudflare-workers, and the note is the required_credit the licences table carries for hono. The film is re-cut to this card."
  },
  "version": 1,
  "scenes": [
@@ -198,6 +199,20 @@
    "note": "التالي: صفحة المنصة التي تختارها.",
    "narration": "خلاصة الدرس: قالب واحد يجهّز المشروع، وملف واحد فيه تطبيق كامل. app.get و c.text و c.json هي الأساس، و c.req للطلب و c.header للاستجابة. والوسائط والـ adapters تأتي عند الحاجة إلى ميزة خاصة ببيئة. بهذا تكون جاهزًا للانتقال إلى المنصة التي تختارها.",
    "duration": 35.87,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hono-gsb-p10",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "بيئة تشغيل JavaScript على الحافة",
+   "title_en": "Cloudflare Workers",
+   "byline": "الصفحة التالية · Cloudflare Workers",
+   "url": "/book/hono/getting-started/cloudflare-workers/",
+   "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+   "narration": "",
+   "duration": 4.941,
    "reveal_at": "auto"
   }
  ]
