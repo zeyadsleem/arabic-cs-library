@@ -215,7 +215,6 @@
       "title": "بنى بيانات متزامنة قائمة على الأقفال",
       "title_en": "Chapter 29 Lock-based Concurrent Data Structures",
       "title_px": 96,
-      "byline": "الفيديو التاسع والعشرون · استخدام الأقفال",
       "url": "/book/ostep/threads-locks-usage/index/",
       "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
       "narration": "بهذا صار عندنا قفل يعمل. ويبقى سؤال عملي: كيف نستخدمه بلا أن نعطّل البرنامج أو نجمّده؟ وهذا موضوع الفصل التالي.",

@@ -96,7 +96,6 @@
       "title": "المصادقة بحالة التخزين",
       "title_en": "Storage State Authentication",
       "title_px": 80,
-      "byline": "القسم التالي · المصادقة بحالة التخزين",
       "url": "/book/kinney/self-testing-ai-agents/storage-state-authentication/",
       "note": "Self-Testing AI Agents — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
       "narration": "بعد أن يعمل الخادم بلا مفاجآت، يأتي السؤال التالي: كيف يدخل الاختبار إلى تطبيق محمي؟ الجواب في المصادقة بحالة التخزين.",

@@ -96,7 +96,6 @@
       "title": "مزالق أداء Context API",
       "title_en": "Context API Performance Pitfalls",
       "title_px": 62,
-      "byline": "القسم التالي · مزالق أداء Context API",
       "url": "/book/kinney/react-performance/context-api-performance-pitfalls/",
       "note": "React Performance — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
       "narration": "بعد فحوص التساوي المخصّصة، تأتي قيم السياق ومزالقها.",

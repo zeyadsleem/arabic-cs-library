@@ -219,7 +219,6 @@
       "title": "أمن الأنظمة الموزّعة",
       "title_en": "Distributed system security",
       "title_px": 96,
-      "byline": "الفصل السابع والخمسون · أمن الأنظمة الموزّعة",
       "url": "/book/ostep/security-distributed/index/",
       "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
       "narration": "بهذا صار عندنا أداة تعمية وحدودها. ويبدأ الفصل التالي بالسؤال الذي يفرضه البعد: كيف تعرف أن الطرف الآخر على الشبكة هو من يدّعي أنه هو؟",

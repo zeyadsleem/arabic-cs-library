@@ -126,7 +126,6 @@
    "eyebrow_en": "Next",
    "title": "المقاطعات ومُشغّلات الأجهزة",
    "title_en": "Interrupts and device drivers",
-   "byline": "الفصل السادس",
    "url": "/book/xv6/interrupt/index/",
    "note": "xv6 — نظام يونكس تعليمي — Russ Cox, Frans Kaashoek and Robert Morris (MIT) · الترجمة العربية · opensource.org/licenses/MIT",
    "narration": "في الفصل التالي نخرج من الذاكرة إلى الأجهزة: المقاطعات ومُشغّلاتها.",

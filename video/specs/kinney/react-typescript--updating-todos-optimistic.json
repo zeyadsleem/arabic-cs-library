@@ -86,7 +86,6 @@
    "title": "طلبات DELETE وتنظيف الحالة",
    "title_en": "DELETE Requests and State Cleanup",
    "title_px": 88,
-   "byline": "القسم التالي · طلبات DELETE وتنظيف الحالة",
    "url": "/book/kinney/react-typescript/deleting-todos-state-cleanup/",
    "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "للانتقال إلى الحذف وتنظيف الحالة، انتقل إلى طلبات DELETE وتنظيف الحالة.",

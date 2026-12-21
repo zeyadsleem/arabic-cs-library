@@ -274,7 +274,6 @@
    "title": "الصلاحيات",
    "title_en": "Privileges",
    "title_px": 104,
-   "byline": "الفيديو الحادي والعشرون · منح الصلاحيات",
    "url": "/book/database-foundations/sql-privileges/index/",
    "note": "Database Foundations — Steven Engels, Jan Van Hee and Bram Van Impe (المصدر لا يذكر ترخيصًا)",
    "narration": "صار عندك مخطط وجداول وبيانات، ويبقى سؤال واحد: من يحق له أن يقرأ ويعدّل؟ الفصل التالي في الصلاحيات، ومن يملك ومن يُمنح.",

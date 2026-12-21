@@ -236,7 +236,6 @@
    "title": "بند LIMIT",
    "title_en": "The LIMIT clause",
    "title_px": 84,
-   "byline": "الفصل الثاني عشر · بند LIMIT",
    "url": "/book/database-foundations/sql-limit/index/",
    "note": "Database Foundations — Steven Engels, Jan Van Hee and Bram Van Impe (المصدر لا يذكر ترخيصًا)",
    "narration": "وفي الفصل الثاني عشر نأخذ بند LIMIT: كيف نطلب أول عدد محدود من الصفوف، ولماذا لا يكون ذلك مفيدًا إلا مع ترتيب.",

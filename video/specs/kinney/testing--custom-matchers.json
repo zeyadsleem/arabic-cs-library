@@ -81,7 +81,6 @@
       "title": "تنقيح أخطاء اختبارات Vitest",
       "title_en": "Debugging Vitest Tests",
       "title_px": 88,
-      "byline": "القسم التالي · تنقيح أخطاء اختبارات Vitest",
       "url": "/book/kinney/testing/debugging-vitest-tests/",
       "note": "Introduction to Testing — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
       "narration": "في الصفحة التالية: تنقيح أخطاء اختبارات Vitest، أي حين يخبرك الاختبار بشيء لا تفهمه.",

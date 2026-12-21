@@ -179,7 +179,6 @@
       "title": "مصفوفات الأقراص",
       "title_en": "RAIDs",
       "title_px": 96,
-      "byline": "الفصل الثامن والثلاثون · المصفوفات المتكرّرة من الأقراص الرخيصة",
       "url": "/book/ostep/file-raid/index/",
       "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
       "narration": "بهذا صار القرص الواحد مفهومًا بزمنه وجدولته. والسؤال التالي طبيعي: ماذا لو جمعنا عدة أقراص معًا لنكسب سرعة أكبر أو أمانًا ضد العطل؟",

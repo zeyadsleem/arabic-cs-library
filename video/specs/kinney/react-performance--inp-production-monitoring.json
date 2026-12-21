@@ -89,7 +89,6 @@
    "title": "كشف تسرّبات الذاكرة في تطبيقات React",
    "title_en": "Memory Leak Detection in React Applications",
    "title_px": 88,
-   "byline": "القسم التالي · كشف تسرّبات الذاكرة في تطبيقات React",
    "url": "/book/kinney/react-performance/memory-leak-detection/",
    "note": "React Performance — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "للانتقال إلى كشف تسرّبات الذاكرة، انتقل إلى كشف تسرّبات الذاكرة في تطبيقات React.",

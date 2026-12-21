@@ -89,7 +89,6 @@
    "eyebrow_en": "Next",
    "title": "البرمجية الوسيطة JWT Auth",
    "title_en": "JWT Auth Middleware",
-   "byline": "الصفحة التالية · البرمجية الوسيطة JWT Auth",
    "url": "/book/hono/middleware-builtin/jwt/",
    "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
    "narration": "ثم ننتقل إلى مصادقة JWT.",

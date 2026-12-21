@@ -150,7 +150,6 @@
    "title": "المرور على القطاعات والقوائم",
    "title_en": "Ranges, Slices and Maps",
    "title_px": 80,
-   "byline": "القسم التالي · المرور على القطاعات والقوائم",
    "url": "/book/go-production/go/range-and-maps",
    "note": "Production grade Go from scratch — Sriniously (YouTube playlist) (المصدر لا يذكر ترخيصًا)",
    "id": "go-production-slices-and-append-p07",

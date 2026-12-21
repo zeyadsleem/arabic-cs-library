@@ -238,7 +238,6 @@
    "eyebrow_en": "Next",
    "title": "التحكّم في الازدحام",
    "title_en": "Congestion Control",
-   "byline": "التحكّم في الازدحام",
    "url": "/book/networks-systems-approach/ch06/index/",
    "note": "Computer Networks: A Systems Approach — Peterson & Davie (CC BY 4.0) · creativecommons.org/licenses/by/4.0",
    "narration": "بهذا نغلق الفصل الخامس. وفي الصفحة التالية ننتقل إلى التحكّم في الازدحام: ما يحدث حين تتقاسم تدفّقات كثيرة سعة الشبكة نفسها.",

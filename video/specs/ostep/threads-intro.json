@@ -196,7 +196,6 @@
       "title": "واجهة الخيوط",
       "title_en": "The thread API",
       "title_px": 96,
-      "byline": "الفصل السابع والعشرون · واجهة الخيوط",
       "url": "/book/ostep/threads-api/index/",
       "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
       "narration": "بهذا عرفنا المسألة. في الفصل التالي نرى الواجهة التي ننشئ بها الخيوط وننتظرها، ثم نبدأ في بناء الأدوات التي تحمي الحالة المشتركة.",

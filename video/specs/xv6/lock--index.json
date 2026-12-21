@@ -174,7 +174,6 @@
    "eyebrow_en": "Next",
    "title": "الجدولة",
    "title_en": "Scheduling",
-   "byline": "الفصل الثامن",
    "url": "/book/xv6/sched/index/",
    "note": "xv6 — نظام يونكس تعليمي — Russ Cox, Frans Kaashoek and Robert Morris (MIT) · الترجمة العربية · opensource.org/licenses/MIT",
    "narration": "في الفصل التالي الجدولة: كيف تتقاسم العمليات المعالج؟",

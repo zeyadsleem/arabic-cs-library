@@ -89,7 +89,6 @@
    "eyebrow_en": "Next",
    "title": "HonoRequest",
    "title_en": "`HonoRequest`",
-   "byline": "الصفحة التالية · HonoRequest",
    "url": "/book/hono/api/request/",
    "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
    "narration": "ثم ننتقل إلى الطلب نفسه: كيف تُقرأ معاملاته واستعلامه وجسمه.",

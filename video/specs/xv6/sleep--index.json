@@ -142,7 +142,6 @@
    "eyebrow_en": "Next",
    "title": "نظام الملفات",
    "title_en": "File system",
-   "byline": "الفصل العاشر",
    "url": "/book/xv6/fs/index/",
    "note": "xv6 — نظام يونكس تعليمي — Russ Cox, Frans Kaashoek and Robert Morris (MIT) · الترجمة العربية · opensource.org/licenses/MIT",
    "narration": "في الفصل التالي أكبر بنية في النظام: نظام الملفات.",

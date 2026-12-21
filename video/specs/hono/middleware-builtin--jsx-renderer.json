@@ -104,7 +104,6 @@
    "eyebrow_en": "Next",
    "title": "البرمجية الوسيطة JWK Auth",
    "title_en": "JWK Auth Middleware",
-   "byline": "الصفحة التالية · البرمجية الوسيطة JWK Auth",
    "url": "/book/hono/middleware-builtin/jwk/",
    "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
    "narration": "ثم ننتقل إلى مصادقة JWK.",

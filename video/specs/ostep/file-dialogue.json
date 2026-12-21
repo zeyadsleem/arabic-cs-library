@@ -159,7 +159,6 @@
       "title": "حوار حول الأنظمة الموزّعة",
       "title_en": "Chapter 47 A Dialogue on Distribution",
       "title_px": 96,
-      "byline": "الفصل السابع والأربعون · حوار حول الأنظمة الموزّعة",
       "url": "/book/ostep/dialogue-distribution/index/",
       "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
       "narration": "بهذا تُغلق الاستمرارية على جهاز واحد. ويبدأ سؤال جديد: ماذا يحدث حين يصير العمل على أجهزة كثيرة تتخاطب عبر شبكة قد تفقد رسائلها؟",

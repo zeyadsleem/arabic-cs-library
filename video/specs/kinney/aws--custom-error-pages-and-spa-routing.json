@@ -95,7 +95,6 @@
    "title": "وسياسات الأمان",
    "title_en": "Headers, CORS, and Security Policies",
    "title_px": 88,
-   "byline": "القسم التالي · الترويسات و CORS وسياسات الأمان",
    "url": "/book/kinney/aws/cloudfront-headers-cors-and-security/",
    "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي ننتقل إلى الترويسات وCORS وسياسات الأمان.",

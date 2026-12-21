@@ -102,7 +102,6 @@
    "title": "استخدام useMemo",
    "title_en": "useMemo and useCallback",
    "title_px": 88,
-   "byline": "القسم التالي · استخدام useMemo",
    "url": "/book/kinney/react-performance/usememo-usecallback-in-react-19/",
    "note": "React Performance — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "للتفريق بين الغلاف وخطّافات الحفظ، انتقل إلى قسم استخدام useMemo.",

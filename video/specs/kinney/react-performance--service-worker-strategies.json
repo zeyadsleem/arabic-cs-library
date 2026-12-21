@@ -96,7 +96,6 @@
       "title": "قواعد التخمين وتحسين ذاكرة bfcache",
       "title_en": "Speculation Rules & bfcache Optimization",
       "title_px": 54,
-      "byline": "القسم التالي · قواعد التخمين وتحسين ذاكرة bfcache",
       "url": "/book/kinney/react-performance/speculation-rules-bfcache/",
       "note": "React Performance — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
       "narration": "من تخزين الاستجابات إلى تخمين الطلب التالي: قواعد التخمين وذاكرة الرجوع السريع.",

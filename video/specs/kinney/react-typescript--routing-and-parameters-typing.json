@@ -89,7 +89,6 @@
    "title": "التصيير من جانب الخادم المتدفق مع TypeScript",
    "title_en": "Streaming SSR with TypeScript",
    "title_px": 88,
-   "byline": "القسم التالي · التصيير من جانب الخادم المتدفق مع TypeScript",
    "url": "/book/kinney/react-typescript/streaming-ssr-typescript/",
    "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "للانتقال إلى التصيير المتدفق مع الأنواع، انتقل إلى التصيير من جانب الخادم المتدفق مع TypeScript.",

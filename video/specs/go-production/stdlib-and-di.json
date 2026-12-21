@@ -150,7 +150,6 @@
    "title": "معالجة الأخطاء وبنية المشروع",
    "title_en": "Error handling in Go",
    "title_px": 80,
-   "byline": "القسم التالي · معالجة الأخطاء وبنية المشروع",
    "url": "/book/go-production/go/errors-and-structure",
    "note": "Production grade Go from scratch — Sriniously (YouTube playlist) (المصدر لا يذكر ترخيصًا)",
    "id": "go-production-stdlib-and-di-p07",

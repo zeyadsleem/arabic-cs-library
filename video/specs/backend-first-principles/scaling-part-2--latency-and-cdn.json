@@ -153,7 +153,6 @@
    "title": "ما لا يحتاج أن ينتظر",
    "title_en": "Background jobs, queues and service boundaries",
    "title_px": 56,
-   "byline": "القسم التالي · ما لا يحتاج أن ينتظر",
    "url": "/book/backend-first-principles/scaling-part-2/async-and-services/",
    "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
    "narration": "بعض العمل لا يحتاج أن ينتظر أحدًا. القسم التالي يخرج ما لا يحتاج نتيجة فورية إلى طوابير وخدمات خلفية، ويقف عند حدّ الخدمة الواحدة.",

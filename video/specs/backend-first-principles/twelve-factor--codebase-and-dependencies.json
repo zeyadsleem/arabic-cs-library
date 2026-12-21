@@ -153,7 +153,6 @@
    "title": "config في البيئة، و backing services تُعلَّق لا تُبنى",
    "title_en": "Config in the environment, services attached",
    "title_px": 56,
-   "byline": "القسم التالي · config في البيئة، وbacking services تُعلَّق لا تُبنى",
    "url": "/book/backend-first-principles/twelve-factor/config-and-backing-services/",
    "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
    "narration": "القسم التالي: أين تسكن التهيئة، وكيف تكون الخدمة المساندة موردًا معلّقًا لا شيئًا تبنيه.",

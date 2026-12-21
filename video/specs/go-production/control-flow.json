@@ -150,7 +150,6 @@
    "title": "defer والأنواع المرجعية",
    "title_en": "Defer and Reference Types",
    "title_px": 88,
-   "byline": "القسم التالي · defer والأنواع المرجعية",
    "url": "/book/go-production/go/defer-and-reference-types",
    "note": "Production grade Go from scratch — Sriniously (YouTube playlist) (المصدر لا يذكر ترخيصًا)",
    "id": "go-production-control-flow-p07",

@@ -126,7 +126,6 @@
    "eyebrow_en": "Next",
    "title": "المفرد",
    "title_en": "The Singleton Pattern",
-   "byline": "المفرد",
    "url": "/book/game-programming-patterns/singleton/index/",
    "note": "أنماط برمجة الألعاب — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · الترجمة العربية · creativecommons.org/licenses/by-nc-nd/4.0",
    "narration": "في الفصل القادم ننتقل إلى المفرد: النمط الذي يعرضه الكتاب ليبيّن كيف لا يُستعمل.",

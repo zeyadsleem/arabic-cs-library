@@ -82,7 +82,6 @@
       "title": "البرمجية الوسيطة Request ID",
       "title_en": "Request ID Middleware",
       "title_px": 96,
-      "byline": "الصفحة التالية · البرمجية الوسيطة Request ID",
       "url": "/book/hono/middleware-builtin/request-id/",
       "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
       "reveal_at": "auto",

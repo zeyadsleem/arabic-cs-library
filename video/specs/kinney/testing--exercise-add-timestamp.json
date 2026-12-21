@@ -95,7 +95,6 @@
    "title": "عامل الخدمة المُحاكى",
    "title_en": "Mock Service Worker",
    "title_px": 88,
-   "byline": "القسم التالي · عامل الخدمة المُحاكى",
    "url": "/book/kinney/testing/testing-with-mock-service-worker/",
    "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي محاكاة الشبكة: عامل الخدمة المُحاكى.",

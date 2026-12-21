@@ -95,7 +95,6 @@
    "title": "التخزين المؤقت في CDN والأصول غير القابلة للتغيير",
    "title_en": "CDN Caching & Immutable Assets",
    "title_px": 88,
-   "byline": "القسم التالي · التخزين المؤقت في CDN والأصول غير القابلة للتغيير",
    "url": "/book/kinney/react-performance/cdn-caching-immutable-assets/",
    "note": "React Performance — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي ننتقل إلى التخزين المؤقت في CDN والأصول غير القابلة للتغيير.",

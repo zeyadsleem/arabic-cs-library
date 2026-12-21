@@ -137,7 +137,6 @@
       "title": "التشفير بالمفتاح العام",
       "title_en": "Public-Key Cryptography",
       "title_px": 96,
-      "byline": "القسم التالي · التشفير بالمفتاح العام",
       "url": "/book/algorithms-unplugged/ch16_public_key_cryptography/index/",
       "note": "Algorithms Unplugged — Berthold Vöcking, Helmut Alt, Martin Dietzfelbinger, Rüdiger Reischuk, Christian Scheideler, Heribert Vollmer, Dorothea Wagner (editors)",
       "reveal_at": "auto",

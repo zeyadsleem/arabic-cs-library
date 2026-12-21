@@ -89,7 +89,6 @@
    "title": "وأنواع حمولات الترطيب",
    "title_en": "Edge, SSR, and Hydration Payload Types",
    "title_px": 88,
-   "byline": "القسم التالي · وأنواع حمولات الترطيب",
    "url": "/book/kinney/react-typescript/edge-ssr-hydration/",
    "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "للتفصيل في الترطيب وأنواع الحمولات، انتقل إلى قسم أنواع حمولات الترطيب.",

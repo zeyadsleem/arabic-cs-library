@@ -95,7 +95,6 @@
    "title": "صفحات الأخطاء المخصّصة وتوجيه SPA",
    "title_en": "Custom Error Pages and SPA Routing",
    "title_px": 88,
-   "byline": "القسم التالي · صفحات الأخطاء المخصّصة وتوجيه SPA",
    "url": "/book/kinney/aws/custom-error-pages-and-spa-routing/",
    "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي ننتقل إلى صفحات الأخطاء المخصّصة وتوجيه SPA.",

@@ -89,7 +89,6 @@
    "eyebrow_en": "Next",
    "title": "مكوّنات العميل",
    "title_en": "Client Components",
-   "byline": "الصفحة التالية · مكوّنات العميل",
    "url": "/book/hono/guides/jsx-dom/",
    "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
    "narration": "ثم ننتقل إلى مكوّنات العميل: نفس الصياغة، لكن تعمل في المتصفّح.",

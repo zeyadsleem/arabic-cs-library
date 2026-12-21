@@ -95,7 +95,6 @@
    "title": "الحل",
    "title_en": "Solution",
    "title_px": 88,
-   "byline": "تمرين توجيه النطاق في Route 53 · الحل",
    "url": "/book/kinney/aws/route-53-dns-solution/",
    "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي حلّ تمرين توجيه النطاق في Route 53: سجلات alias للنطاق المجرّد وللنطاق الفرعي، والتحقق منها.",

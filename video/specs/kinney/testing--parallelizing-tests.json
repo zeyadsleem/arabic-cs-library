@@ -81,7 +81,6 @@
       "title": "توليد الاختبارات",
       "title_en": "Generating Tests with test.each and describe.each",
       "title_px": 88,
-      "byline": "القسم التالي · توليد الاختبارات باستخدام test.each و describe.each",
       "url": "/book/kinney/testing/parameterizing-tests/",
       "note": "Introduction to Testing — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
       "narration": "في الصفحة التالية: توليد الاختبارات من جدول مدخلات، أي حين تتكرر الحالة نفسها بمدخلات مختلفة.",

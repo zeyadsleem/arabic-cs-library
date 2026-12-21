@@ -187,7 +187,6 @@
       "title": "CLI",
       "title_en": "CLI",
       "title_px": 84,
-      "byline": "الصفحة التالية · CLI",
       "url": "/book/better-auth/concepts/cli/",
       "note": "Better Auth — مصادقة شاملة لـ TypeScript — Bereket Engida (MIT) · الترجمة العربية · github.com/better-auth/better-auth/blob/main/LICENSE",
       "narration": "وفي الصفحة التالية ننتقل إلى CLI: أداة سطر الأوامر في Better Auth.",

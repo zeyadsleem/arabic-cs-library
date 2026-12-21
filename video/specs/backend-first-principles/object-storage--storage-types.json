@@ -153,7 +153,6 @@
    "title": "مفاتيح لا مجلدات",
    "title_en": "Keys, prefixes and a flat namespace",
    "title_px": 56,
-   "byline": "القسم التالي · مفاتيح لا مجلدات",
    "url": "/book/backend-first-principles/object-storage/keys-and-prefixes/",
    "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي نرى كيف يعمل هذا التخزين المسطّح عمليًّا: المفتاح والبادئة، ولماذا تبدو المجلدات موجودة وهي ليست كذلك.",

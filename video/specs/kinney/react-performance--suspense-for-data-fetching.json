@@ -96,7 +96,6 @@
       "title": "تحليل الحزم بعمق",
       "title_en": "Bundle Analysis Deep Dive",
       "title_px": 62,
-      "byline": "القسم التالي · تحليل الحزم بعمق",
       "url": "/book/kinney/react-performance/bundle-analysis-deep-dive/",
       "note": "React Performance — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
       "narration": "بعد أن صار التحميل تدريجيًّا، يأتي ما يُقاس فعلًا: حجم الحزمة وتحليلها.",

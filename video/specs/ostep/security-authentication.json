@@ -198,7 +198,6 @@
       "title": "التحكّم في الوصول",
       "title_en": "Access control",
       "title_px": 96,
-      "byline": "الفصل الخامس والخمسون · التحكّم في الوصول",
       "url": "/book/ostep/security-access/index/",
       "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
       "narration": "بهذا عرفنا كيف يُثبت الطالب هويته. ويبدأ الفصل التالي بالسؤال الذي يليه: بعد أن عرفنا من أنت، ماذا يُسمح لك أن تفعل، وكيف يُكتب ذلك في النظام؟",

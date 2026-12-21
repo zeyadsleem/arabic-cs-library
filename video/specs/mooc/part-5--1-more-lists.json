@@ -220,7 +220,6 @@
       "title": "المراجع",
       "title_en": "References",
       "title_px": 92,
-      "byline": "الجزء 5 · القسم الثاني · المراجع",
       "url": "/book/mooc/part-5/2-references/",
       "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-NC-SA 4.0)",
       "narration": "في القسم التالي نفتح الفكرة التي لمّحنا إليها: المرجع. المتغيّر في Python لا يحمل القائمة نفسها، بل يشير إليها، وهذا يفسّر سلوكًا يبدو غريبًا حين تنسخ قائمة أو تمرّرها إلى دالة.",

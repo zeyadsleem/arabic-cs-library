@@ -180,7 +180,6 @@
       "title": "المحلّية",
       "title_en": "Locality",
       "title_px": 96,
-      "byline": "الفصل الحادي والأربعون · المحلّية ونظام الملفات السريع",
       "url": "/book/ostep/file-ffs/index/",
       "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
       "narration": "بهذا صار عندك نظام ملفات كاملًا على الورق: عقد وأدلّة ومساحة حرة ومسار وصول. والسؤال التالي كيف نجعله أسرع، والجواب يبدأ بكلمة واحدة: المحلّية.",

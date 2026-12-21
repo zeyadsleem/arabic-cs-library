@@ -110,7 +110,6 @@
    "eyebrow_en": "Next",
    "title": "التقسيم المكاني",
    "title_en": "Intent",
-   "byline": "التقسيم المكاني",
    "url": "/book/game-programming-patterns/spatial-partition/index/",
    "note": "أنماط برمجة الألعاب — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · الترجمة العربية · creativecommons.org/licenses/by-nc-nd/4.0",
    "narration": "في الفصل القادم ننتقل إلى التقسيم المكاني: كيف تُخزَّن الكائنات بحسب مواضعها.",

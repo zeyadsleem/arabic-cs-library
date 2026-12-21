@@ -172,7 +172,6 @@
    "title": "توسيع العاملين ومعالجة الفشل",
    "title_en": "Scaling workers and handling failure",
    "title_px": 56,
-   "byline": "القسم التالي · توسيع العاملين ومعالجة الفشل",
    "url": "/book/backend-first-principles/task-queues/scaling-and-failure/",
    "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
    "narration": "القسم التالي: كيف يزيد عدد العاملين حين يزداد العمل، وما يجب أن تراقبه في عملية لا تراها.",

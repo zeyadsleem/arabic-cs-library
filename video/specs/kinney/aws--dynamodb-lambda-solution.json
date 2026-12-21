@@ -95,7 +95,6 @@
    "title": "مشكلة الأسرار المضمّنة في الشيفرة",
    "title_en": "The Problem with Hardcoded Secrets",
    "title_px": 88,
-   "byline": "القسم التالي · مشكلة الأسرار المضمّنة في الشيفرة",
    "url": "/book/kinney/aws/the-problem-with-hardcoded-secrets/",
    "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي ننتقل إلى مشكلة الأسرار المضمّنة في الشيفرة.",

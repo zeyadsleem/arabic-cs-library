@@ -236,7 +236,6 @@
    "title": "ربط الجداول بواسطة INNER JOIN",
    "title_en": "Combining tables with INNER JOIN",
    "title_px": 84,
-   "byline": "الفصل الرابع عشر · ربط الجداول بواسطة INNER JOIN",
    "url": "/book/database-foundations/sql-innerjoin/index/",
    "note": "Database Foundations — Steven Engels, Jan Van Hee and Bram Van Impe (المصدر لا يذكر ترخيصًا)",
    "narration": "وفي الفصل الرابع عشر نجمع الجدولين في استعلام واحد، ونقرأ من الجدولين معًا بند الوصل الداخلي.",

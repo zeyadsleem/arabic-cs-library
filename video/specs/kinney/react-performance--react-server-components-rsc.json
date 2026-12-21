@@ -96,7 +96,6 @@
       "title": "أداء البيانات الزمنية الحقيقية في React",
       "title_en": "Real-Time Data Performance in React",
       "title_px": 58,
-      "byline": "القسم التالي · أداء البيانات الزمنية الحقيقية في React",
       "url": "/book/kinney/react-performance/real-time-data-performance/",
       "note": "React Performance — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
       "narration": "من الحساب على الخادم إلى البيانات التي تتغيّر كل لحظة: أداء البيانات الزمنية الحقيقية.",

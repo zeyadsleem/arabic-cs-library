@@ -89,7 +89,6 @@
    "title": "الاتصال بـ OpenClaw بأمان عبر Tailscale",
    "title_en": "Connecting to Your OpenClaw Securely with Tailscale",
    "title_px": 88,
-   "byline": "القسم التالي · الاتصال بـ OpenClaw بأمان عبر Tailscale",
    "url": "/book/kinney/openclaw/connecting-securely-with-tailscale/",
    "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "للوصول إلى هذه الجلسات بأمان من خارج الشبكة، انتقل إلى الاتصال بـ OpenClaw بأمان عبر Tailscale.",

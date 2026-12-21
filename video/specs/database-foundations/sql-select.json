@@ -240,7 +240,6 @@
    "title": "بند WHERE بالتفصيل",
    "title_en": "The WHERE clause in detail",
    "title_px": 84,
-   "byline": "الفصل التاسع · بند WHERE بالتفصيل",
    "url": "/book/database-foundations/sql-where/index/",
    "note": "Database Foundations — Steven Engels, Jan Van Hee and Bram Van Impe (المصدر لا يذكر ترخيصًا)",
    "narration": "وفي الفصل التاسع نأخذ بند WHERE بالتفصيل: كيف نختار الصفوف التي نريد، ونترك الباقي خارج الناتج.",

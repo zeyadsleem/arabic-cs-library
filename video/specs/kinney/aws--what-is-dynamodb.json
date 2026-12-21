@@ -97,7 +97,6 @@
       "title": "الجداول ومفاتيح التقسيم ومفاتيح الفرز",
       "title_en": "Tables, Partition Keys, and Sort Keys",
       "title_px": 88,
-      "byline": "القسم التالي · الجداول ومفاتيح التقسيم ومفاتيح الفرز",
       "url": "/book/kinney/aws/dynamodb-tables-and-keys/",
       "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
       "narration": "في الصفحة التالية: الجداول ومفاتيح التقسيم ومفاتيح الفرز، أي كيف يصير التصميم حول الوصول ملموسًا.",

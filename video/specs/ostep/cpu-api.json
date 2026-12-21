@@ -142,7 +142,6 @@
       "eyebrow_en": "Next",
       "title": "الآلية: التنفيذ المباشر المحدود",
       "title_en": "Mechanism: Limited Direct Execution",
-      "byline": "الفصل السادس · الآلية: التنفيذ المباشر المحدود",
       "url": "/book/ostep/cpu-mechanisms/index/",
       "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
       "narration": "بهذا نغلق درس واجهة برمجة العمليات. وفي الفصل التالي ننتقل إلى الفصل السادس، الآلية: التنفيذ المباشر المحدود، حيث نرى كيف يشغل النظام عملية دون أن يفقد السيطرة.",

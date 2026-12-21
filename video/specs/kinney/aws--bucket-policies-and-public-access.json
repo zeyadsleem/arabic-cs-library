@@ -97,7 +97,6 @@
       "title": "استضافة موقع ثابت على S3",
       "title_en": "Static Website Hosting on S3",
       "title_px": 88,
-      "byline": "القسم التالي · استضافة موقع ثابت على S3",
       "url": "/book/kinney/aws/static-website-hosting-on-s3/",
       "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
       "narration": "في الصفحة التالية: استضافة موقع ثابت على S3، حيث تصير هذه السياسة موقعًا يفتحه الناس.",

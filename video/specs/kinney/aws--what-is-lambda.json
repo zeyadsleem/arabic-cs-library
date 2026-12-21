@@ -95,7 +95,6 @@
    "title": "كتابة معالج Lambda في TypeScript",
    "title_en": "Writing a Lambda Handler in TypeScript",
    "title_px": 88,
-   "byline": "القسم التالي · كتابة معالج Lambda في TypeScript",
    "url": "/book/kinney/aws/writing-a-lambda-handler/",
    "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي ننتقل إلى كتابة معالج Lambda في TypeScript.",

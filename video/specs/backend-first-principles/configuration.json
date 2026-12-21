@@ -217,7 +217,6 @@
    "title_en": "Feature flags, business rules and per-region settings",
    "title": "أعلام الميزات وقواعد العمل",
    "title_px": 84,
-   "byline": "القسم التالي: أعلام الميزات وإعدادات كل منطقة",
    "url": "/book/backend-first-principles/configuration/flags-rules-and-regions/",
    "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
    "reveal_at": 0,

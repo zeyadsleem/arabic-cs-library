@@ -104,7 +104,6 @@
    "eyebrow_en": "Next",
    "title": "النسخ المتماثل المتدفّق",
    "title_en": "Streaming Replication",
-   "byline": "النسخ المتماثل المتدفّق",
    "url": "/book/postgres-internals/pgsql11/index/",
    "note": "The Internals of PostgreSQL — Hironobu Suzuki (كل الحقوق محفوظة)",
    "narration": "ثم ننتقل إلى النسخ المتماثل المتدفّق.",

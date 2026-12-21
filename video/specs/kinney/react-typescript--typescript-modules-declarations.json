@@ -86,7 +86,6 @@
    "title": "أنماط React الخاصة بـ TypeScript",
    "title_en": "React-Specific TypeScript Patterns",
    "title_px": 88,
-   "byline": "القسم التالي · أنماط React الخاصة بـ TypeScript",
    "url": "/book/kinney/react-typescript/typescript-react-patterns/",
    "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "للانتقال إلى أنماط الأنواع الخاصة بالمكتبة، انتقل إلى أنماط React الخاصة بـ TypeScript.",

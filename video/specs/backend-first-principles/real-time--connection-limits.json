@@ -124,7 +124,6 @@
       "title": "التوزيع وإعادة الاتصال",
       "title_en": "Pub/sub fan-out, reconnection and shared state",
       "title_px": 56,
-      "byline": "الفيديو السادس والعشرون · التوزيع وإعادة الاتصال",
       "url": "/book/backend-first-principles/real-time/fanout-and-reconnect/",
       "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
       "narration": "يبقى كيف تتوزّع الأحداث بين نسخ كثيرة، وماذا يحدث حين تسقط نسخة. الدرس التالي يعرض النشر والاشتراك، والفجوة التي تظهر عند السقوط، وكيف تُعالَج.",

@@ -174,7 +174,6 @@
       "eyebrow_en": "Next",
       "title": "مفاهيم OCaml",
       "title_en": "OCaml Concepts: A Closer Look",
-      "byline": "الفصل التالي · مفاهيم OCaml",
       "url": "/book/learn-ocaml/ocaml-concepts/index/",
       "note": "تعلّم البرمجة بلغة OCaml — Sylvain Conchon and Jean-Christophe Filliâtre · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 4.0)",
       "narration": "في الفصل القادم ننظر عن قرب إلى مفاهيم OCaml: كيف يتحقّق المدقّق من الأنواع، وكيف يعمل البرنامج في وقت التشغيل.",

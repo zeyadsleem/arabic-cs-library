@@ -95,7 +95,6 @@
    "title": "رموز حالة تطبيقات SPA باستخدام Lambda@Edge",
    "title_en": "SPA Status Codes with Lambda@Edge",
    "title_px": 88,
-   "byline": "القسم التالي · رموز حالة تطبيقات SPA باستخدام Lambda@Edge",
    "url": "/book/kinney/aws/spa-status-codes-with-lambda-edge/",
    "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي ننتقل إلى رموز حالة تطبيقات SPA باستخدام Lambda@Edge.",

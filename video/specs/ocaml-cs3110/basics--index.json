@@ -190,7 +190,6 @@
       "eyebrow_en": "Next",
       "title": "البيانات والأنواع",
       "title_en": "Data and Types",
-      "byline": "البيانات والأنواع",
       "url": "/book/ocaml-cs3110/data/index/",
       "note": "Cornell CS 3110 (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
       "narration": "في الفصل التالي أنواع البيانات: كيف تُبنى أنواعك الخاصة وتُطابق أنماطها.",

@@ -219,7 +219,6 @@
       "title": "نظام ملفات الشبكة",
       "title_en": "A network file system",
       "title_px": 96,
-      "byline": "الفصل التاسع والأربعون · نظام ملفات الشبكة (NFS)",
       "url": "/book/ostep/dist-nfs/index/",
       "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
       "narration": "بهذا صار عندنا اتصال موثوق فوق شبكة غير موثوقة. ويبدأ الفصل التالي ببناء أكبر: نظام ملفات كامل يعمل عبر الشبكة.",

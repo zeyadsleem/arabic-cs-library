@@ -191,7 +191,6 @@
    "title": "الصور والطبقات وعملية الـ daemon",
    "title_en": "Images, daemons and layers",
    "title_px": 56,
-   "byline": "القسم التالي · الصور والطبقات وعملية الـ daemon",
    "url": "/book/backend-first-principles/devops/containers-and-images/",
    "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي ننتقل من البناء إلى التشغيل: ما الصورة، وكيف تُبنى طبقاتها، وما الذي يفعله الـ daemon خلفها.",

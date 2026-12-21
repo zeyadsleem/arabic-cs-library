@@ -92,7 +92,6 @@
    "title": "كتابة دالة Lambda@Edge",
    "title_en": "Writing a Lambda@Edge Function",
    "title_px": 88,
-   "byline": "القسم التالي · كتابة دالة Lambda@Edge",
    "url": "/book/kinney/aws/writing-a-lambda-at-edge-function/",
    "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي كتابة دالة أثقل: كتابة دالة Lambda@Edge.",

@@ -96,7 +96,6 @@
       "title": "دليل تنفيذ اختبارات الأداء",
       "title_en": "Performance Testing Implementation Guide",
       "title_px": 58,
-      "byline": "القسم التالي · دليل تنفيذ اختبارات الأداء",
       "url": "/book/kinney/react-performance/performance-testing-implementation/",
       "note": "React Performance — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
       "narration": "بعد أن عرفت ما تقيس، يأتي كيف تنفّذه: دليل تنفيذ اختبارات الأداء.",

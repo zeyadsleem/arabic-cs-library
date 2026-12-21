@@ -89,7 +89,6 @@
    "eyebrow_en": "Next",
    "title": "المكوّنات بلا عرض",
    "title_en": "Renderless components",
-   "byline": "المكوّنات بلا عرض",
    "url": "/book/patterns-dev/vue/renderless-components/",
    "note": "Patterns.dev — Lydia Hallie & Addy Osmani (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
    "narration": "ثم ننتقل إلى المكوّنات بلا عرض.",

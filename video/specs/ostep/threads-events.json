@@ -179,7 +179,6 @@
       "title": "حوار ختامي حول التزامن",
       "title_en": "Chapter 34 Summary Dialogue on Concurrency",
       "title_px": 96,
-      "byline": "الفصل الرابع والثلاثون · حوار ختامي حول التزامن",
       "url": "/book/ostep/threads-dialogue/index/",
       "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
       "narration": "بهذا انتهى التزامن على الخيوط والأحداث معًا. وقبل أن ننتقل إلى الحفظ، نلتقي حوارًا ختاميًا يجمع ما قيل عن التزامن في هذا الجزء.",

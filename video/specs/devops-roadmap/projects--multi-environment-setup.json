@@ -135,7 +135,6 @@
       "title": "أتمتة الإصدار",
       "title_en": "Release automation",
       "title_px": 88,
-      "byline": "المشروع التالي · أتمتة إصدار المخارج",
       "url": "/book/devops-roadmap/projects/release-automation/",
       "note": "خارطة طريق DevOps الديناميكية — DevOps Hive · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 4.0)",
       "narration": "في المشروع التالي نؤتمت الإصدار. خط أنابيب ينتج مخرجات موقّعة وسجلّ تغييرات، كلها من المستودع.",

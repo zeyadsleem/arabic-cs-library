@@ -97,7 +97,6 @@
       "title": "تمرين: تهيئة DNS لموقعك",
       "title_en": "Exercise: Configure DNS for Your Site",
       "title_px": 88,
-      "byline": "القسم التالي · تمرين: تهيئة DNS لموقعك",
       "url": "/book/kinney/aws/route-53-dns-exercise/",
       "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
       "narration": "في الصفحة التالية: تمرين تهيئة DNS لموقعك، حيث تضع السجلات التي تعلّمتها على نطاقك.",

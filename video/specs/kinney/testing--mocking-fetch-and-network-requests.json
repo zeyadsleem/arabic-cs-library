@@ -81,7 +81,6 @@
       "title": "اختبار الوقت",
       "title_en": "Testing Time",
       "title_px": 88,
-      "byline": "القسم التالي · اختبار الوقت",
       "url": "/book/kinney/testing/mocking-time/",
       "note": "Introduction to Testing — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
       "narration": "في الصفحة التالية: اختبار الوقت، أي حين يعتمد سلوكك على الساعة لا على المدخلات.",

@@ -126,7 +126,6 @@
    "eyebrow_en": "Next",
    "title": "الملحق أ: لمحة سريعة عن قرارات تصميم قواعد البيانات الجذرية",
    "title_en": "Appendix A: A Brief Look at Fundamental Database Design Decisions",
-   "byline": "الملحق أ: لمحة سريعة عن قرارات تصميم قواعد البيانات الجذرية",
    "url": "/book/db-performance-at-scale/appendix-a/index/",
    "note": "Database Performance at Scale — Cardeneti Mendes, Sarna, Emelyanov & Dunlop (CC BY 4.0) · creativecommons.org/licenses/by/4.0",
    "narration": "في الملحق نعود إلى الأساس: قرارات تصميم قواعد البيانات الجذرية.",

@@ -239,7 +239,6 @@
       "title": "نظام ملفات أندرو",
       "title_en": "The Andrew file system",
       "title_px": 96,
-      "byline": "الفصل الخمسون · نظام ملفات أندرو (AFS)",
       "url": "/book/ostep/dist-afs/index/",
       "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
       "narration": "بهذا صار عندنا نظام ملفات يعمل عبر الشبكة ويتعافى بسرعة. ويأتي بعده نظام جرؤ على خطوة أكبر: أن يخزّن الملف كله عند العميل، لا كتلًا منه.",

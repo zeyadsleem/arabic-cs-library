@@ -95,7 +95,6 @@
    "title": "توجيه نطاق إلى CloudFront",
    "title_en": "Pointing a Domain to CloudFront",
    "title_px": 88,
-   "byline": "القسم التالي · توجيه نطاق إلى CloudFront",
    "url": "/book/kinney/aws/pointing-a-domain-to-cloudfront/",
    "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي ننتقل إلى توجيه نطاق إلى CloudFront.",

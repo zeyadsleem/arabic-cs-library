@@ -149,7 +149,6 @@
    "eyebrow_en": "Next",
    "title": "النسخ الاحتياطي الأساسي والاستعادة الزمنية",
    "title_en": "Base Backup and Point-In-Time Recovery",
-   "byline": "النسخ الاحتياطي الأساسي والاستعادة الزمنية",
    "url": "/book/postgres-internals/pgsql10/index/",
    "note": "The Internals of PostgreSQL — Hironobu Suzuki (كل الحقوق محفوظة)",
    "narration": "ثم ننتقل إلى النسخ الاحتياطي الأساسي والاستعادة الزمنية.",

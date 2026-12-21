@@ -92,7 +92,6 @@
    "title": "إرفاق شهادة SSL",
    "title_en": "Attaching an SSL Certificate",
    "title_px": 88,
-   "byline": "القسم التالي · إرفاق شهادة SSL",
    "url": "/book/kinney/aws/attaching-an-ssl-certificate/",
    "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي إرفاق الشهادة بالتوزيع خطوةً خطوة: إرفاق شهادة SSL.",

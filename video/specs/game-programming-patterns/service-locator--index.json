@@ -126,7 +126,6 @@
    "eyebrow_en": "Next",
    "title": "أنماط التسلسل",
    "title_en": "The Patterns",
-   "byline": "أنماط التسلسل",
    "url": "/book/game-programming-patterns/sequencing-patterns/index/",
    "note": "أنماط برمجة الألعاب — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · الترجمة العربية · creativecommons.org/licenses/by-nc-nd/4.0",
    "narration": "في الفصل القادم نبدأ قسم أنماط التسلسل: كيف يتقدّم الزمن داخل اللعبة.",

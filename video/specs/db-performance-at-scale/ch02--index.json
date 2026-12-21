@@ -174,7 +174,6 @@
    "eyebrow_en": "Next",
    "title": "داخليات قواعد البيانات: تفاعل العتاد ونظام التشغيل",
    "title_en": "Database Internals: Hardware and Operating System Interactions",
-   "byline": "داخليات قواعد البيانات: تفاعل العتاد ونظام التشغيل",
    "url": "/book/db-performance-at-scale/ch03/index/",
    "note": "Database Performance at Scale — Cardeneti Mendes, Sarna, Emelyanov & Dunlop (CC BY 4.0) · creativecommons.org/licenses/by/4.0",
    "narration": "في الفصل التالي ننزل إلى العتاد ونظام التشغيل: ما يجري تحت قاعدة البيانات.",

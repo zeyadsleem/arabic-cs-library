@@ -126,7 +126,6 @@
    "eyebrow_en": "Next",
    "title": "النموذج الأولي",
    "title_en": "The Prototype Design Pattern",
-   "byline": "النموذج الأولي",
    "url": "/book/game-programming-patterns/prototype/index/",
    "note": "أنماط برمجة الألعاب — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · الترجمة العربية · creativecommons.org/licenses/by-nc-nd/4.0",
    "narration": "في الفصل القادم ننتقل إلى النموذج الأولي: كيف تُنشأ كائنات كثيرة من كائن واحد بدل بناء كل واحد من الصفر.",

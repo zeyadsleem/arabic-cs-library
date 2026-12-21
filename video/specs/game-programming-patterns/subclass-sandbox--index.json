@@ -110,7 +110,6 @@
    "eyebrow_en": "Next",
    "title": "شيفرة البايت",
    "title_en": "Intent",
-   "byline": "شيفرة البايت",
    "url": "/book/game-programming-patterns/bytecode/index/",
    "note": "أنماط برمجة الألعاب — Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code) · الترجمة العربية · creativecommons.org/licenses/by-nc-nd/4.0",
    "narration": "في الفصل القادم ننتقل إلى شيفرة البايت: كيف يُعطى السلوك مرونة البيانات عبر تعليمات لآلة افتراضية.",

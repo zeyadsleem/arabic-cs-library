@@ -134,7 +134,6 @@
    "title": "التطوير المدفوع بالاختبار",
    "title_en": "Test-driven development: what it is good for",
    "title_px": 56,
-   "byline": "القسم التالي · التطوير المدفوع بالاختبار",
    "url": "/book/backend-first-principles/testing/tdd/",
    "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
    "narration": "القسم التالي: ماذا يشتري لك أن تكتب الاختبار قبل الكود، ولماذا لا تُترك مرحلته الثالثة.",

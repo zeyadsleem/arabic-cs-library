@@ -97,7 +97,6 @@
       "title": "المراحل والنشر والنطاقات المخصّصة",
       "title_en": "Stages, Deployments, and Custom Domains",
       "title_px": 88,
-      "byline": "القسم التالي · المراحل والنشر والنطاقات المخصّصة",
       "url": "/book/kinney/aws/api-gateway-stages-and-custom-domains/",
       "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
       "narration": "في الصفحة التالية: المراحل والنشر والنطاقات المخصّصة، كيف تنتقل الواجهة من نسخة تجريبية إلى عنوان ثابت.",

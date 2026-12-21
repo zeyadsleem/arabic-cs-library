@@ -255,7 +255,6 @@
       "title": "أنظمة ذاكرة افتراضية كاملة",
       "title_en": "Chapter 23 Complete Virtual Memory Systems",
       "title_px": 96,
-      "byline": "الفصل الثالث والعشرون · أنظمة ذاكرة افتراضية كاملة",
       "url": "/book/ostep/vm-complete/index/",
       "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
       "narration": "بهذا تكتمل سياسات الذاكرة الافتراضية. ويبقى أن نرى كيف تجتمع هذه الأفكار في نظام كامل.",

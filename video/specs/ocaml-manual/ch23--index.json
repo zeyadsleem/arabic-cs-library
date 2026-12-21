@@ -190,7 +190,6 @@
       "eyebrow_en": "Next",
       "title": "التحسين باستخدام Flambda",
       "title_en": "24 Optimisation with Flambda",
-      "byline": "الفصل التالي · التحسين باستخدام Flambda",
       "url": "/book/ocaml-manual/ch24/index/",
       "note": "دليل لغة OCaml — Xavier Leroy, Damien Doligez, Alain Frisch, Jacques Garrigue, Didier Rémy, KC Sivaramakrishnan and Jérôme Vouillon, INRIA · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 4.0)",
       "narration": "في الفصل القادم ننتقل إلى التحسين: ما يفعله مترجم Flambda بالشيفرة، وكيف يُضبط بلا مفاجآت.",

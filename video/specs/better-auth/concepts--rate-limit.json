@@ -146,7 +146,6 @@
       "title": "إدارة الجلسات",
       "title_en": "Session Management",
       "title_px": 96,
-      "byline": "الصفحة التالية · إدارة الجلسات",
       "url": "/book/better-auth/concepts/session-management/",
       "note": "Better Auth — مصادقة شاملة لـ TypeScript — Bereket Engida (MIT) · الترجمة العربية · github.com/better-auth/better-auth/blob/main/LICENSE",
       "id": "better-auth-concepts-rate-limit-closing",

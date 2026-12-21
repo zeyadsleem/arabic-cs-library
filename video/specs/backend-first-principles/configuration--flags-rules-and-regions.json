@@ -172,7 +172,6 @@
    "title": "الملفات وصيغها وأي قيمة تفوز عند التعارض",
    "title_en": "Files, formats and which value wins",
    "title_px": 56,
-   "byline": "القسم التالي · الملفات وصيغها وأي قيمة تفوز عند التعارض",
    "url": "/book/backend-first-principles/configuration/files-formats-and-precedence/",
    "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي ننتقل إلى الشكل: أي صيغة تكتب بها هذه الأنواع، وأي قيمة تفوز حين توجد في أكثر من مكان.",

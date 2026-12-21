@@ -210,7 +210,6 @@
    "title": "رفع الخطأ إلى الأعلى دون أن يفقد معناه",
    "title_en": "Carrying an error up without losing its meaning",
    "title_px": 56,
-   "byline": "القسم التالي · رفع الخطأ إلى الأعلى دون أن يفقد معناه",
    "url": "/book/backend-first-principles/error-handling/propagating-and-classifying/",
    "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي يبدأ الخطأ رحلته إلى الأعلى: كيف يصعد من الطبقة التي وقع فيها إلى طبقة واحدة تعرف أن تصنّفه.",

@@ -238,7 +238,6 @@
       "title_en": "Where the cache lives",
       "title": "أين يعيش التخزين المؤقت",
       "title_px": 84,
-      "byline": "القسم التالي: DNS والـCDN والمتصفح ونظام التشغيل",
       "url": "/book/backend-first-principles/caching/where-caches-live/",
       "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
       "reveal_at": 0,

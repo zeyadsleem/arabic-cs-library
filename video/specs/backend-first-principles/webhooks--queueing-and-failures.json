@@ -172,7 +172,6 @@
    "title": "الكمون وإعادة المحاولات والرصد",
    "title_en": "Latency, retries and observability",
    "title_px": 56,
-   "byline": "القسم التالي · الكمون وإعادة المحاولات والرصد",
    "url": "/book/backend-first-principles/webhooks/operating-webhooks/",
    "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
    "narration": "القسم التالي: الـ webhook إشعار لا نسخة، وما تراقبه في التشغيل قبل أن يعطّل المزوّد عنوانك.",

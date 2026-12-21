@@ -92,7 +92,6 @@
    "title": "إعداد AWS CLI",
    "title_en": "Setting Up the AWS CLI",
    "title_px": 88,
-   "byline": "القسم التالي · إعداد AWS CLI",
    "url": "/book/kinney/aws/setting-up-the-aws-cli/",
    "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي إعداد أداة سطر الأوامر التي ستعمل بها: إعداد AWS CLI.",

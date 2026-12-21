@@ -174,7 +174,6 @@
    "eyebrow_en": "Next",
    "title": "جداول الصفحات",
    "title_en": "Page tables",
-   "byline": "الفصل الثالث",
    "url": "/book/xv6/mem/index/",
    "note": "xv6 — نظام يونكس تعليمي — Russ Cox, Frans Kaashoek and Robert Morris (MIT) · الترجمة العربية · opensource.org/licenses/MIT",
    "narration": "في الفصل التالي الآلية التي تمنح كل عملية ذاكرتها الخاصة: جداول الصفحات.",

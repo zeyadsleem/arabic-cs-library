@@ -105,7 +105,6 @@
    "title": "وسيط أخطاء محدّد الأنواع مع Express",
    "title_en": "Typed Error Middleware with Express",
    "title_px": 88,
-   "byline": "القسم التالي · وسيط أخطاء محدّد الأنواع مع Express",
    "url": "/book/kinney/full-stack-typescript/typed-error-middleware-with-express/",
    "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "للتعامل مع الأخطاء التي تنتج عن ذلك، انتقل إلى وسيط أخطاء محدّد الأنواع مع Express.",

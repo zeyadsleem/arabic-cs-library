@@ -215,7 +215,6 @@
       "title": "مشروعك من منظور أداء قواعد البيانات",
       "title_en": "Your Project, Through the Lens of Database Performance",
       "title_px": 104,
-      "byline": "مشروعك من منظور أداء قواعد البيانات",
       "url": "/book/db-performance-at-scale/ch02/index/",
       "note": "Database Performance at Scale — Cardeneti Mendes, Sarna, Emelyanov & Dunlop (CC BY 4.0) · creativecommons.org/licenses/by/4.0",
       "narration": "بهذا نغلق هذا الدرس. وفي الصفحة التالية ننتقل إلى مشروعك من منظور أداء قواعد البيانات.",

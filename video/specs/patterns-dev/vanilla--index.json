@@ -90,7 +90,6 @@
    "eyebrow_en": "Next",
    "title": "تقسيم الحزمة",
    "title_en": "Bundle Splitting",
-   "byline": "تقسيم الحزمة",
    "url": "/book/patterns-dev/vanilla/bundle-splitting/",
    "note": "Patterns.dev — Lydia Hallie & Addy Osmani (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
    "narration": "ثم نبدأ بأنماط الأداء، وأولها تقسيم الحزمة.",

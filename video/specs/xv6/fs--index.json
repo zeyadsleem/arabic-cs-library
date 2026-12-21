@@ -190,7 +190,6 @@
    "eyebrow_en": "Next",
    "title": "التسجيل",
    "title_en": "Logging",
-   "byline": "الفصل الحادي عشر",
    "url": "/book/xv6/log/index/",
    "note": "xv6 — نظام يونكس تعليمي — Russ Cox, Frans Kaashoek and Robert Morris (MIT) · الترجمة العربية · opensource.org/licenses/MIT",
    "narration": "في الفصل التالي كيف ينجو نظام الملفات من الانهيار في منتصف العملية: التسجيل.",

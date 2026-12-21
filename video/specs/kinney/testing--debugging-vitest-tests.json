@@ -79,7 +79,6 @@
    "title": "الفروق بين Jest",
    "title_en": "Differences Between Jest and Vitest",
    "title_px": 88,
-   "byline": "القسم التالي · الفروق بين Jest",
    "url": "/book/kinney/testing/differences-between-jest-and-vitest/",
    "note": "Introduction to Testing — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي ننتقل إلى الفروق بين Jest وVitest.",

@@ -94,7 +94,6 @@
    "eyebrow_en": "Next",
    "title": "التمييز بين مُسندات الوصول والترشيح",
    "title_en": "Distinguishing Access and Filter-Predicates",
-   "byline": "التمييز بين مُسندات الوصول والترشيح",
    "url": "/book/use-the-index-luke/sql-explain-plan-db2-filter-predicates/index/",
    "note": "Use The Index, Luke — use-the-index-luke.com (كل الحقوق محفوظة — Markus Winand) · هذه ترجمة عربية غير رسمية",
    "narration": "بهذا نغلق درس العمليات. وفي الصفحة التالية ننتقل إلى التمييز الذي يفسّر بطء كثير من الخطط: مُسندات الوصول مقابل مُسندات الترشيح.",

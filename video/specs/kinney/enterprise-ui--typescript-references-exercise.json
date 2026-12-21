@@ -97,7 +97,6 @@
       "title": "كتابة قواعد ESLint الخاصة بنا",
       "title_en": "Writing Our Own ESLint Rules",
       "title_px": 88,
-      "byline": "القسم التالي · كتابة قواعد ESLint الخاصة بنا",
       "url": "/book/kinney/enterprise-ui/writing-eslint-rules/",
       "note": "Enterprise UI — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
       "narration": "في الصفحة التالية: كتابة قواعد ESLint الخاصة بنا، أي الطبقة التي تفرض القواعد بعد أن صار الفحص سريعًا.",

@@ -119,7 +119,6 @@
    "eyebrow_en": "Next",
    "title": "التحكّم بالتزامن",
    "title_en": "Concurrency Control",
-   "byline": "التحكّم بالتزامن",
    "url": "/book/postgres-internals/pgsql05/index/",
    "note": "The Internals of PostgreSQL — Hironobu Suzuki (كل الحقوق محفوظة)",
    "narration": "ثم ننتقل إلى التحكّم بالتزامن.",

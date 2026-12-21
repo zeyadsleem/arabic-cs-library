@@ -96,7 +96,6 @@
       "title": "إدارة الذاكرة بعمق",
       "title_en": "Memory Management Deep Dive",
       "title_px": 62,
-      "byline": "القسم التالي · إدارة الذاكرة بعمق",
       "url": "/book/kinney/react-performance/memory-management-deep-dive/",
       "note": "React Performance — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
       "narration": "لفهم ما يحدث تحت السطح، يأتي ما بعدها: إدارة الذاكرة بعمق.",

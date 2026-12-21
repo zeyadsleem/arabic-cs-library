@@ -173,7 +173,6 @@
       "title": "أتمتة النشر بـ GitOps",
       "title_en": "GitOps deployment automation",
       "title_px": 88,
-      "byline": "المشروع التالي · أتمتة النشر المستمر",
       "url": "/book/devops-roadmap/projects/deployment-automation/",
       "note": "خارطة طريق DevOps الديناميكية — DevOps Hive · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ (CC BY-SA 4.0)",
       "narration": "في المشروع التالي ننتقل من بناء الصورة إلى نشرها. مستودع Git يقود النشر، وأداة تراقبه وتوائم الحالة.",

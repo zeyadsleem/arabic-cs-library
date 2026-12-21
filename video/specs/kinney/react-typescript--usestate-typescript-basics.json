@@ -99,7 +99,6 @@
    "title": "الأنواع الاتحادية المُميَّزة",
    "title_en": "Discriminated Unions",
    "title_px": 88,
-   "byline": "القسم التالي · الأنواع الاتحادية المُميَّزة",
    "url": "/book/kinney/react-typescript/typescript-discriminated-unions/",
    "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي ننتقل إلى الأنواع الاتحادية المُميَّزة، أقوى نمط في إدارة الحالة.",

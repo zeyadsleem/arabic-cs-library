@@ -174,7 +174,6 @@
    "eyebrow_en": "Next",
    "title": "دوال ذات مداخل لا نهائية، وآلات ذاتية، وتعبيرات نمطية",
    "title_en": "Functions with Infinite domains, Automata, and Regular expressions",
-   "byline": "دوال ذات مداخل لا نهائية، وآلات ذاتية، وتعبيرات نمطية",
    "url": "/book/introtcs/lec_05_infinite/index/",
    "note": "Introduction to Theoretical Computer Science — Boaz Barak (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
    "narration": "في الفصل القادم ننتقل إلى المداخل غير المحدودة: دوال بطول متغيّر، والآلات الذاتية، والتعبيرات النمطية.",

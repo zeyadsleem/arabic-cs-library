@@ -153,7 +153,6 @@
    "title": "بيانات تجريبية واستعلامات تُكتب ببارامترات، مع الترقيم والتصفية",
    "title_en": "Sample data, parameterised queries, pagination and filtering",
    "title_px": 50,
-   "byline": "الفيديو الثاني عشر · بيانات تجريبية واستعلامات تُكتب ببارامترات",
    "url": "/book/backend-first-principles/databases/transactions-and-queries/",
    "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي نملأ القاعدة ببيانات تجريبية، ونكتب استعلامات ببارامترات، مع الترقيم والتصفية.",

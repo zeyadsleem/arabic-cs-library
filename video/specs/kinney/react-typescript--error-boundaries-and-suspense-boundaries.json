@@ -95,7 +95,6 @@
    "title": "جلب البيانات والتحقّق وقت التشغيل",
    "title_en": "Data Fetching and Runtime Validation",
    "title_px": 88,
-   "byline": "القسم التالي · جلب البيانات والتحقّق وقت التشغيل",
    "url": "/book/kinney/react-typescript/data-fetching-and-runtime-validation/",
    "note": "React with TypeScript — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "narration": "في القسم التالي ننتقل إلى جلب البيانات والتحقّق وقت التشغيل.",
