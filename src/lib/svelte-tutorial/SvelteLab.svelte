@@ -8,7 +8,7 @@
   let error = $state('');
   let srcdoc = $state('');
   let showSolution = $state(false);
-  let timer;
+  let timer; let mounted = $state(false);
 
   async function run() {
     try {
@@ -29,7 +29,7 @@ mount(Component, { target: document.getElementById('app') });
     }
   }
   function edit(v) { code = v; clearTimeout(timer); timer = setTimeout(run, 600); }
-  $effect(() => { run(); });
+  $effect(() => { mounted = true; run(); });
 </script>
 
 <section class="lab" aria-label="محرر Svelte الحي">
@@ -40,7 +40,7 @@ mount(Component, { target: document.getElementById('app') });
     {#if solution}<button type="button" onclick={() => { showSolution = !showSolution; if (showSolution) { code = solution; run(); } }}>{showSolution ? 'إخفاء الحل' : 'عرض حل الكورس'}</button>{/if}
     {#if sourceUrl}<a href={sourceUrl} target="_blank" rel="noreferrer">الدرس الرسمي</a>{/if}
   </div>
-  <textarea dir="ltr" lang="en" aria-label="شيفرة مكوّن Svelte" spellcheck="false" value={code} oninput={(e) => edit(e.currentTarget.value)}></textarea>
+  <textarea dir="ltr" lang="en" aria-label="شيفرة مكوّن Svelte" spellcheck="false" value={mounted ? code : ''} oninput={(e) => edit(e.currentTarget.value)}></textarea>
   {#if error}<p class="err" dir="ltr">{error}</p>{/if}
   <iframe title="نتيجة مكوّن Svelte" sandbox="allow-scripts" {srcdoc}></iframe>
 </section>
