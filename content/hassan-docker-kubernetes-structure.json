@@ -1,0 +1,60 @@
+{
+  "chapters": [
+    {
+      "key": "images",
+      "title": "Images and containers",
+      "titleAr": "الصور والحاويات",
+      "order": 0,
+      "sourceUrl": "https://tech-mentors.net/ar/courses/",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Images and containers (الصور والحاويات)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "compose",
+      "title": "Docker Compose",
+      "titleAr": "Docker Compose للتطوير",
+      "order": 1,
+      "sourceUrl": "https://tech-mentors.net/ar/courses/",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Docker Compose (Docker Compose للتطوير)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "k8s-core",
+      "title": "Kubernetes core",
+      "titleAr": "Kubernetes: Pods وServices",
+      "order": 2,
+      "sourceUrl": "https://tech-mentors.net/ar/courses/",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Kubernetes core (Kubernetes: Pods وServices)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Workers vs Kubernetes",
+      "titleAr": "Workers مقابل Kubernetes",
+      "order": 3,
+      "sourceUrl": "https://tech-mentors.net/ar/courses/",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Workers vs Kubernetes (Workers مقابل Kubernetes)",
+          "order": 0
+        }
+      ]
+    }
+  ]
+}

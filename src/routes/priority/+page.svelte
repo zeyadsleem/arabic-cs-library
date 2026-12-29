@@ -7,7 +7,7 @@
   <title>كورسات الأولوية | {library.library}</title>
   <meta
     name="description"
-    content="كل كتب مكتبة علوم الحاسب العربية الستون مرتبة بالأولوية للفهم العميق: MIT والخوارزميات والرياضيات والأنظمة والشبكات وقواعد البيانات والويب وGo والمعمارية والأمن، مع مراجع خارجية مختارة بجانب مراحلها."
+    content="خطة تأهل لوظيفة مطور بستاكنا: SvelteKit وTypeScript وHono وoRPC وDrizzle وD1 وCloudflare، بكل كتب المكتبة موزعة على مراحل وظيفية ببناء عملي ومعيار إتمام قابل للقياس."
   />
 </svelte:head>
 
@@ -15,10 +15,13 @@
   <div class="container">
     <h1 class="press-sheet__title">كورسات الأولوية</h1>
     <p class="press-sheet__lead">
-      كل كتب المكتبة الستون هنا، مرتبة بالأولوية للفهم العميق: فهم الكود وعلوم
-      الحاسب أولًا، وكورس MIT في البداية ليس رفاهية. لا كتاب محذوف بحجة
-      التأجيل؛ الترتيب نفسه هو الأولوية. الكورسات الخارجية المدفوعة مراجع
-      ثانوية بجانب مرحلتها فقط، لا تتصدر الترتيب ولا تحل محل كتاب.
+      هذه ليست قائمة كتب مرصوصة، بل خطة تأهل لوظيفة مطور بالستاك الذي نبني
+      به أعمالنا فعلًا: Svelte/SvelteKit وTypeScript، UI SDK، TanStack،
+      Hono وoRPC، Drizzle وD1، Better Auth وRBAC، Cloudflare، واختبارات
+      Playwright وVitest. كل مرحلة مهارة تطلبها إعلانات الوظائف، وكتب
+      المكتبة كلها موزعة عليها بلا حذف، وبناء عملي من مشاريعنا، ومعيار
+      إتمام قابل للقياس. الأساسيات العميقة وMIT في البداية لأنها تخدم
+      الوظيفة والفهم معًا.
     </p>
   </div>
 </section>
@@ -29,6 +32,9 @@
       <div>
         <h2 class="stage__title">{stage.title}</h2>
         <p class="stage__description">{stage.why}</p>
+        {#if stage.jobReq}<p class="stage__description"><strong>من إعلانات الوظائف:</strong> {stage.jobReq}</p>{/if}
+        {#if stage.build}<p class="stage__description"><strong>البناء العملي:</strong> {stage.build}</p>{/if}
+        {#if stage.criterion}<p class="stage__description"><strong>معيار الإتمام:</strong> {stage.criterion}</p>{/if}
         <ol class="steps">
           {#each stage.items as item}
             {@const book = getBook(item.book)}

@@ -1,0 +1,60 @@
+{
+  "chapters": [
+    {
+      "key": "handshake",
+      "title": "WebSocket handshake",
+      "titleAr": "مصافحة WebSocket وإطاراته",
+      "order": 0,
+      "sourceUrl": "https://www.udemy.com/course/scalable-real-time-backends-with-websockets",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "WebSocket handshake (مصافحة WebSocket وإطاراته)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "rooms",
+      "title": "Rooms and presence",
+      "titleAr": "الغرف والحضور والبث",
+      "order": 1,
+      "sourceUrl": "https://www.udemy.com/course/scalable-real-time-backends-with-websockets",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Rooms and presence (الغرف والحضور والبث)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "scaling",
+      "title": "Scaling realtime",
+      "titleAr": "توسيع الزمن الحقيقي",
+      "order": 2,
+      "sourceUrl": "https://www.udemy.com/course/scalable-real-time-backends-with-websockets",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Scaling realtime (توسيع الزمن الحقيقي)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "resilience",
+      "title": "Reconnection",
+      "titleAr": "إعادة الاتصال والموثوقية",
+      "order": 3,
+      "sourceUrl": "https://www.udemy.com/course/scalable-real-time-backends-with-websockets",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Reconnection (إعادة الاتصال والموثوقية)",
+          "order": 0
+        }
+      ]
+    }
+  ]
+}

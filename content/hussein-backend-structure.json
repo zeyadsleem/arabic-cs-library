@@ -1,0 +1,116 @@
+{
+  "chapters": [
+    {
+      "key": "communication",
+      "title": "Communication patterns",
+      "titleAr": "أنماط التواصل بين الخدمات",
+      "order": 0,
+      "sourceUrl": "https://backend.win",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Communication patterns (أنماط التواصل بين الخدمات)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "protocols",
+      "title": "Protocols",
+      "titleAr": "البروتوكولات: HTTP وWebSocket وgRPC",
+      "order": 1,
+      "sourceUrl": "https://backend.win",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Protocols (البروتوكولات: HTTP وWebSocket وgRPC)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "proxies-lb",
+      "title": "Proxies and load balancing",
+      "titleAr": "البروكسيات وموازنات الحمل",
+      "order": 2,
+      "sourceUrl": "https://backend.win",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Proxies and load balancing (البروكسيات وموازنات الحمل)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "caching",
+      "title": "Caching",
+      "titleAr": "التخزين المؤقت على كل طبقة",
+      "order": 3,
+      "sourceUrl": "https://backend.win",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Caching (التخزين المؤقت على كل طبقة)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "queues",
+      "title": "Queues and background jobs",
+      "titleAr": "الطوابير والمهام الخلفية",
+      "order": 4,
+      "sourceUrl": "https://backend.win",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Queues and background jobs (الطوابير والمهام الخلفية)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "security",
+      "title": "Backend security",
+      "titleAr": "أمان الباك إند",
+      "order": 5,
+      "sourceUrl": "https://backend.win",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Backend security (أمان الباك إند)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "scaling",
+      "title": "Scaling",
+      "titleAr": "التوسع والأداء",
+      "order": 6,
+      "sourceUrl": "https://backend.win",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Scaling (التوسع والأداء)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "observability",
+      "title": "Observability",
+      "titleAr": "المراقبة والسجلات والتتبع",
+      "order": 7,
+      "sourceUrl": "https://backend.win",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Observability (المراقبة والسجلات والتتبع)",
+          "order": 0
+        }
+      ]
+    }
+  ]
+}

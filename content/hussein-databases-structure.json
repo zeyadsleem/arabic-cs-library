@@ -1,0 +1,116 @@
+{
+  "chapters": [
+    {
+      "key": "modeling",
+      "title": "Data modeling",
+      "titleAr": "نمذجة البيانات والعلاقات",
+      "order": 0,
+      "sourceUrl": "https://databases.win",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Data modeling (نمذجة البيانات والعلاقات)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "storage",
+      "title": "Storage engines",
+      "titleAr": "محركات التخزين والصفحات",
+      "order": 1,
+      "sourceUrl": "https://databases.win",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Storage engines (محركات التخزين والصفحات)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "indexes",
+      "title": "Indexes and query plans",
+      "titleAr": "الفهارس وخطط التنفيذ",
+      "order": 2,
+      "sourceUrl": "https://databases.win",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Indexes and query plans (الفهارس وخطط التنفيذ)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "transactions",
+      "title": "Transactions and isolation",
+      "titleAr": "المعاملات وACID والعزل",
+      "order": 3,
+      "sourceUrl": "https://databases.win",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Transactions and isolation (المعاملات وACID والعزل)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "concurrency",
+      "title": "Concurrency and locking",
+      "titleAr": "التزامن والقفل والسباقات",
+      "order": 4,
+      "sourceUrl": "https://databases.win",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Concurrency and locking (التزامن والقفل والسباقات)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "replication",
+      "title": "Replication and sharding",
+      "titleAr": "التكرار والتقسيم والتوسع",
+      "order": 5,
+      "sourceUrl": "https://databases.win",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Replication and sharding (التكرار والتقسيم والتوسع)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "pooling",
+      "title": "Connection pooling",
+      "titleAr": "تجميع الاتصالات والأداء",
+      "order": 6,
+      "sourceUrl": "https://databases.win",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Connection pooling (تجميع الاتصالات والأداء)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "migrations",
+      "title": "Migrations and backups",
+      "titleAr": "الترحيلات والنسخ الاحتياطي",
+      "order": 7,
+      "sourceUrl": "https://databases.win",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Migrations and backups (الترحيلات والنسخ الاحتياطي)",
+          "order": 0
+        }
+      ]
+    }
+  ]
+}

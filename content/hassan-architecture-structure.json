@@ -1,0 +1,74 @@
+{
+  "chapters": [
+    {
+      "key": "layers",
+      "title": "Layered architecture",
+      "titleAr": "المعمارية الطبقية",
+      "order": 0,
+      "sourceUrl": "https://tech-mentors.net/ar/courses/",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Layered architecture (المعمارية الطبقية)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "modular-monolith",
+      "title": "Modular monolith",
+      "titleAr": "المونوليث المعياري",
+      "order": 1,
+      "sourceUrl": "https://tech-mentors.net/ar/courses/",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Modular monolith (المونوليث المعياري)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "clean-hex",
+      "title": "Clean and hexagonal",
+      "titleAr": "المعمارية النظيفة والسداسية",
+      "order": 2,
+      "sourceUrl": "https://tech-mentors.net/ar/courses/",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Clean and hexagonal (المعمارية النظيفة والسداسية)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "decisions",
+      "title": "Architecture decisions",
+      "titleAr": "قرارات المعمارية وصفات الجودة",
+      "order": 3,
+      "sourceUrl": "https://tech-mentors.net/ar/courses/",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Architecture decisions (قرارات المعمارية وصفات الجودة)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "patterns",
+      "title": "Architecture patterns",
+      "titleAr": "أنماط معمارية عملية",
+      "order": 4,
+      "sourceUrl": "https://tech-mentors.net/ar/courses/",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Architecture patterns (أنماط معمارية عملية)",
+          "order": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "chapters": [
+    {
+      "key": "v8",
+      "title": "V8 engine",
+      "titleAr": "محرك V8 وتنفيذ جافاسكربت",
+      "order": 0,
+      "sourceUrl": "https://www.udemy.com/course/nodejs-internals-and-architecture/",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "V8 engine (محرك V8 وتنفيذ جافاسكربت)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "event-loop",
+      "title": "Event loop and libuv",
+      "titleAr": "حلقة الأحداث وlibuv",
+      "order": 1,
+      "sourceUrl": "https://www.udemy.com/course/nodejs-internals-and-architecture/",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Event loop and libuv (حلقة الأحداث وlibuv)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "streams",
+      "title": "Streams and backpressure",
+      "titleAr": "التدفقات والضغط الخلفي",
+      "order": 2,
+      "sourceUrl": "https://www.udemy.com/course/nodejs-internals-and-architecture/",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Streams and backpressure (التدفقات والضغط الخلفي)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "workers",
+      "title": "Workers and clustering",
+      "titleAr": "العمليات والخيوط العاملة",
+      "order": 3,
+      "sourceUrl": "https://www.udemy.com/course/nodejs-internals-and-architecture/",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Workers and clustering (العمليات والخيوط العاملة)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "modules",
+      "title": "Modules and packages",
+      "titleAr": "الوحدات والحزم",
+      "order": 4,
+      "sourceUrl": "https://www.udemy.com/course/nodejs-internals-and-architecture/",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Modules and packages (الوحدات والحزم)",
+          "order": 0
+        }
+      ]
+    }
+  ]
+}

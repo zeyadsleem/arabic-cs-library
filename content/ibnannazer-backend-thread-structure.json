@@ -1,0 +1,88 @@
+{
+  "chapters": [
+    {
+      "key": "cross-cutting-1",
+      "title": "Cross-cutting I",
+      "titleAr": "الاهتمامات العابرة: الهيكل والمصادقة والبيانات",
+      "order": 0,
+      "sourceUrl": "https://x.com/ibnannazer/status/2002940774183301459",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Cross-cutting I (الاهتمامات العابرة: الهيكل والمصادقة والبيانات)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "cross-cutting-2",
+      "title": "Cross-cutting II",
+      "titleAr": "الاهتمامات العابرة: التشغيل والأداء",
+      "order": 1,
+      "sourceUrl": "https://x.com/ibnannazer/status/2002940774183301459",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Cross-cutting II (الاهتمامات العابرة: التشغيل والأداء)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "cross-cutting-3",
+      "title": "Cross-cutting III",
+      "titleAr": "الاهتمامات العابرة: الواجهات والتوسع",
+      "order": 2,
+      "sourceUrl": "https://x.com/ibnannazer/status/2002940774183301459",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Cross-cutting III (الاهتمامات العابرة: الواجهات والتوسع)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "domain",
+      "title": "Domain concerns",
+      "titleAr": "اهتمامات المجال",
+      "order": 3,
+      "sourceUrl": "https://x.com/ibnannazer/status/2002940774183301459",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Domain concerns (اهتمامات المجال)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "framework-internals",
+      "title": "Framework internals",
+      "titleAr": "فهم الفريم وورك من الداخل",
+      "order": 4,
+      "sourceUrl": "https://x.com/ibnannazer/status/2002940774183301459",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Framework internals (فهم الفريم وورك من الداخل)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "sources",
+      "title": "Thread sources",
+      "titleAr": "مصادر الرسالة",
+      "order": 5,
+      "sourceUrl": "https://x.com/ibnannazer/status/2002940774183301459",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Thread sources (مصادر الرسالة)",
+          "order": 0
+        }
+      ]
+    }
+  ]
+}
