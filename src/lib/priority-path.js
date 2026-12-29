@@ -327,6 +327,12 @@ export const priorityStages = [
         "href": "https://www.udemy.com/course/discovering-backend-bottlenecks-unlocking-peak-performance/",
         "size": "نحو 10.5 ساعة · Udemy مدفوع",
         "why": "تشخيص بطء نظام لا تملك شيفرته."
+      },
+      {
+        "title": "الرسالة السباكية: إرشاد المبتدي وتذكرة المنتهي — ابن الناظر",
+        "href": "https://x.com/ibnannazer/status/2002940774183301459",
+        "size": "ثريد على X · مجاني",
+        "why": "خريطة مفاهيم الباك إند: cross-cutting concerns (هيكل المشروع، auth وOAuth وRBAC، ORM، CORS، validation، serialization، logging، error handling، caching، rate limiting، المعاملات والترحيلات والأقفال، config، i18n، الترميز، API versioning وتوثيقها، REST وGraphQL وgRPC وWebSockets، الجدولة، الاختبار، observability، التخزين والبريد وDNS والتوسع) وdomain-related concerns (نمذجة المتطلبات، invariants، DDD، CQRS، الأحداث، الأنواع) ثم فهم internals الفريم وورك نفسه. يُقرأ مع هندسة الخلفية من المبادئ الأولى وكورسات حسين ناصر، وكل مفهوم فيه يُطبَّق على مشروع المكتبة الجاري."
       }
     ]
   },
