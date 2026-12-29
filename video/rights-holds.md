@@ -161,6 +161,19 @@ before anything is built on them.
   preface ("does not mean open source"). The user ruled on it on 15 Dec; the
   rights note stays on cpu-intro alone.
 
+## User decision of 29 Dec 2026: all videos approved, non-commercial only
+
+On 29 Dec 2026 the user ruled, in his words, that all the videos are approved
+and fine «طالما مش استخدام تجاري» — as long as the use is non-commercial.
+That answers the use-the-index-luke licence question put to him on 17 Dec and
+covers kinney's paid-source films too: no new film for either book is held
+back on rights grounds while the library stays non-commercial. The
+NonCommercial constraint itself does not move: if the library is ever
+monetised, the NC films and pages, and the paid-source and all-rights-reserved
+films this decision covers, come down first. This is the user's recorded
+permission for his own non-commercial project, not a licence from any author,
+and the credit lines on the cards stay exactly as they are.
+
 ## How to re-read this register
 
     python3 - <<'PY'
