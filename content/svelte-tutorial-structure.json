@@ -8,7 +8,7 @@
       "sourceUrl": "https://svelte.dev/tutorial/svelte/welcome-to-svelte",
       "sections": [
         {
-          "slug": "welcome-to-svelte",
+          "slug": "index",
           "title": "Welcome to Svelte (Welcome to Svelte)",
           "order": 0
         },
@@ -47,7 +47,7 @@
       "sourceUrl": "https://svelte.dev/tutorial/svelte/welcome-to-svelte",
       "sections": [
         {
-          "slug": "state",
+          "slug": "index",
           "title": "State (State)",
           "order": 0
         },
@@ -86,7 +86,7 @@
       "sourceUrl": "https://svelte.dev/tutorial/svelte/welcome-to-svelte",
       "sections": [
         {
-          "slug": "declaring-props",
+          "slug": "index",
           "title": "Declaring props (Declaring props)",
           "order": 0
         },
@@ -110,7 +110,7 @@
       "sourceUrl": "https://svelte.dev/tutorial/svelte/welcome-to-svelte",
       "sections": [
         {
-          "slug": "if-blocks",
+          "slug": "index",
           "title": "If blocks (If blocks)",
           "order": 0
         },
@@ -149,7 +149,7 @@
       "sourceUrl": "https://svelte.dev/tutorial/svelte/welcome-to-svelte",
       "sections": [
         {
-          "slug": "dom-events",
+          "slug": "index",
           "title": "DOM events (DOM events)",
           "order": 0
         },
@@ -183,7 +183,7 @@
       "sourceUrl": "https://svelte.dev/tutorial/svelte/welcome-to-svelte",
       "sections": [
         {
-          "slug": "text-inputs",
+          "slug": "index",
           "title": "Text inputs (Text inputs)",
           "order": 0
         },
@@ -227,7 +227,7 @@
       "sourceUrl": "https://svelte.dev/tutorial/svelte/welcome-to-svelte",
       "sections": [
         {
-          "slug": "classes",
+          "slug": "index",
           "title": "The class attribute (The class attribute)",
           "order": 0
         },
@@ -251,7 +251,7 @@
       "sourceUrl": "https://svelte.dev/tutorial/svelte/welcome-to-svelte",
       "sections": [
         {
-          "slug": "attach",
+          "slug": "index",
           "title": "The attach tag (The attach tag)",
           "order": 0
         },
@@ -270,7 +270,7 @@
       "sourceUrl": "https://svelte.dev/tutorial/svelte/welcome-to-svelte",
       "sections": [
         {
-          "slug": "transition",
+          "slug": "index",
           "title": "The transition directive (The transition directive)",
           "order": 0
         },
@@ -319,7 +319,7 @@
       "sourceUrl": "https://svelte.dev/tutorial/svelte/welcome-to-svelte",
       "sections": [
         {
-          "slug": "raw-state",
+          "slug": "index",
           "title": "Raw state (Raw state)",
           "order": 0
         },
@@ -353,7 +353,7 @@
       "sourceUrl": "https://svelte.dev/tutorial/svelte/welcome-to-svelte",
       "sections": [
         {
-          "slug": "snippets-and-render-tags",
+          "slug": "index",
           "title": "Snippets and render tags (Snippets and render tags)",
           "order": 0
         },
@@ -377,7 +377,7 @@
       "sourceUrl": "https://svelte.dev/tutorial/svelte/welcome-to-svelte",
       "sections": [
         {
-          "slug": "tweens",
+          "slug": "index",
           "title": "Tweened values (Tweened values)",
           "order": 0
         },
@@ -396,7 +396,7 @@
       "sourceUrl": "https://svelte.dev/tutorial/svelte/welcome-to-svelte",
       "sections": [
         {
-          "slug": "contenteditable-bindings",
+          "slug": "index",
           "title": "Contenteditable bindings (Contenteditable bindings)",
           "order": 0
         },
@@ -440,7 +440,7 @@
       "sourceUrl": "https://svelte.dev/tutorial/svelte/welcome-to-svelte",
       "sections": [
         {
-          "slug": "deferred-transitions",
+          "slug": "index",
           "title": "Deferred transitions (Deferred transitions)",
           "order": 0
         },
@@ -459,7 +459,7 @@
       "sourceUrl": "https://svelte.dev/tutorial/svelte/welcome-to-svelte",
       "sections": [
         {
-          "slug": "context-api",
+          "slug": "index",
           "title": "setContext and getContext (setContext and getContext)",
           "order": 0
         }
@@ -473,7 +473,7 @@
       "sourceUrl": "https://svelte.dev/tutorial/svelte/welcome-to-svelte",
       "sections": [
         {
-          "slug": "svelte-window",
+          "slug": "index",
           "title": "<svelte:window> (<svelte:window>)",
           "order": 0
         },
@@ -517,7 +517,7 @@
       "sourceUrl": "https://svelte.dev/tutorial/svelte/welcome-to-svelte",
       "sections": [
         {
-          "slug": "sharing-code",
+          "slug": "index",
           "title": "Sharing code (Sharing code)",
           "order": 0
         },
@@ -536,7 +536,7 @@
       "sourceUrl": "https://svelte.dev/tutorial/svelte/welcome-to-svelte",
       "sections": [
         {
-          "slug": "congratulations",
+          "slug": "index",
           "title": "Congratulations! (Congratulations!)",
           "order": 0
         }
@@ -550,7 +550,7 @@
       "sourceUrl": "https://svelte.dev/tutorial/svelte/welcome-to-svelte",
       "sections": [
         {
-          "slug": "debug",
+          "slug": "index",
           "title": "The @debug tag (The @debug tag)",
           "order": 0
         },

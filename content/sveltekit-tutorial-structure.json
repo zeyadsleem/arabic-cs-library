@@ -8,7 +8,7 @@
       "sourceUrl": "https://svelte.dev/tutorial/kit/introducing-sveltekit",
       "sections": [
         {
-          "slug": "introducing-sveltekit",
+          "slug": "index",
           "title": "What is SvelteKit? (What is SvelteKit?)",
           "order": 0
         }
@@ -22,7 +22,7 @@
       "sourceUrl": "https://svelte.dev/tutorial/kit/introducing-sveltekit",
       "sections": [
         {
-          "slug": "pages",
+          "slug": "index",
           "title": "Pages (Pages)",
           "order": 0
         },
@@ -46,7 +46,7 @@
       "sourceUrl": "https://svelte.dev/tutorial/kit/introducing-sveltekit",
       "sections": [
         {
-          "slug": "page-data",
+          "slug": "index",
           "title": "Page data (Page data)",
           "order": 0
         },
@@ -65,7 +65,7 @@
       "sourceUrl": "https://svelte.dev/tutorial/kit/introducing-sveltekit",
       "sections": [
         {
-          "slug": "headers",
+          "slug": "index",
           "title": "Setting headers (Setting headers)",
           "order": 0
         },
@@ -84,7 +84,7 @@
       "sourceUrl": "https://svelte.dev/tutorial/kit/introducing-sveltekit",
       "sections": [
         {
-          "slug": "lib",
+          "slug": "index",
           "title": "'The #lib subpath import' ('The #lib subpath import')",
           "order": 0
         }
@@ -98,7 +98,7 @@
       "sourceUrl": "https://svelte.dev/tutorial/kit/introducing-sveltekit",
       "sections": [
         {
-          "slug": "the-form-element",
+          "slug": "index",
           "title": "The <form> element (The <form> element)",
           "order": 0
         },
@@ -132,7 +132,7 @@
       "sourceUrl": "https://svelte.dev/tutorial/kit/introducing-sveltekit",
       "sections": [
         {
-          "slug": "get-handlers",
+          "slug": "index",
           "title": "GET handlers (GET handlers)",
           "order": 0
         },
@@ -156,7 +156,7 @@
       "sourceUrl": "https://svelte.dev/tutorial/kit/introducing-sveltekit",
       "sections": [
         {
-          "slug": "page-state",
+          "slug": "index",
           "title": "page (page)",
           "order": 0
         },
@@ -180,7 +180,7 @@
       "sourceUrl": "https://svelte.dev/tutorial/kit/introducing-sveltekit",
       "sections": [
         {
-          "slug": "error-basics",
+          "slug": "index",
           "title": "Basics (Basics)",
           "order": 0
         },
@@ -214,7 +214,7 @@
       "sourceUrl": "https://svelte.dev/tutorial/kit/introducing-sveltekit",
       "sections": [
         {
-          "slug": "handle",
+          "slug": "index",
           "title": "handle (handle)",
           "order": 0
         },
@@ -243,7 +243,7 @@
       "sourceUrl": "https://svelte.dev/tutorial/kit/introducing-sveltekit",
       "sections": [
         {
-          "slug": "page-options",
+          "slug": "index",
           "title": "Basics (Basics)",
           "order": 0
         },
@@ -277,7 +277,7 @@
       "sourceUrl": "https://svelte.dev/tutorial/kit/introducing-sveltekit",
       "sections": [
         {
-          "slug": "preload",
+          "slug": "index",
           "title": "Preloading (Preloading)",
           "order": 0
         },
@@ -296,7 +296,7 @@
       "sourceUrl": "https://svelte.dev/tutorial/kit/introducing-sveltekit",
       "sections": [
         {
-          "slug": "optional-params",
+          "slug": "index",
           "title": "Optional parameters (Optional parameters)",
           "order": 0
         },
@@ -330,7 +330,7 @@
       "sourceUrl": "https://svelte.dev/tutorial/kit/introducing-sveltekit",
       "sections": [
         {
-          "slug": "universal-load-functions",
+          "slug": "index",
           "title": "Universal load functions (Universal load functions)",
           "order": 0
         },
@@ -369,7 +369,7 @@
       "sourceUrl": "https://svelte.dev/tutorial/kit/introducing-sveltekit",
       "sections": [
         {
-          "slug": "env-private",
+          "slug": "index",
           "title": "$app/env/private ($app/env/private)",
           "order": 0
         },
@@ -388,7 +388,7 @@
       "sourceUrl": "https://svelte.dev/tutorial/kit/introducing-sveltekit",
       "sections": [
         {
-          "slug": "next-steps",
+          "slug": "index",
           "title": "Next steps (Next steps)",
           "order": 0
         }
