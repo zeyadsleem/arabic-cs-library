@@ -13,10 +13,8 @@
   let term = $state('');
 
   const navItems = [
-    { href: withBasePath('/'), label: 'المكتبة' },
-    { href: withBasePath('/path'), label: 'خارطة التعلّم' },
-    { href: withBasePath('/path/study'), label: 'المسار التعليمي' },
-    { href: withBasePath('/path/career'), label: 'خطة العمل' },
+    { href: withBasePath('/'), label: 'الكتب' },
+    { href: withBasePath('/priority'), label: 'كورسات الأولوية' },
     { href: withBasePath('/about'), label: 'عن المكتبة' },
   ];
 
@@ -162,8 +160,7 @@
     </div>
     <nav class="press-footer__links" aria-label="روابط التذييل">
       <a href={withBasePath('/')}>الكتب</a>
-      <a href={withBasePath('/path')}>خارطة التعلّم</a>
-      <a href={withBasePath('/path/study')}>المسار التعليمي</a>
+      <a href={withBasePath('/priority')}>كورسات الأولوية</a>
       <a href={withBasePath('/search')}>البحث</a>
       <a href={withBasePath('/about')}>عن المكتبة</a>
     </nav>
