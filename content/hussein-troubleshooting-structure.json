@@ -1,0 +1,74 @@
+{
+  "chapters": [
+    {
+      "key": "method",
+      "title": "Troubleshooting method",
+      "titleAr": "منهج التشخيص",
+      "order": 0,
+      "sourceUrl": "https://www.udemy.com/course/discovering-backend-bottlenecks-unlocking-peak-performance/",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Troubleshooting method (منهج التشخيص)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "latency",
+      "title": "Latency percentiles",
+      "titleAr": "زمن الاستجابة والنسب المئوية",
+      "order": 1,
+      "sourceUrl": "https://www.udemy.com/course/discovering-backend-bottlenecks-unlocking-peak-performance/",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Latency percentiles (زمن الاستجابة والنسب المئوية)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "db-bottleneck",
+      "title": "Database bottlenecks",
+      "titleAr": "عنق زجاجة قاعدة البيانات",
+      "order": 2,
+      "sourceUrl": "https://www.udemy.com/course/discovering-backend-bottlenecks-unlocking-peak-performance/",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Database bottlenecks (عنق زجاجة قاعدة البيانات)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "network-bottleneck",
+      "title": "Network bottlenecks",
+      "titleAr": "عنق زجاجة الشبكة",
+      "order": 3,
+      "sourceUrl": "https://www.udemy.com/course/discovering-backend-bottlenecks-unlocking-peak-performance/",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Network bottlenecks (عنق زجاجة الشبكة)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "cpu-memory",
+      "title": "CPU and memory",
+      "titleAr": "المعالج والذاكرة",
+      "order": 4,
+      "sourceUrl": "https://www.udemy.com/course/discovering-backend-bottlenecks-unlocking-peak-performance/",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "CPU and memory (المعالج والذاكرة)",
+          "order": 0
+        }
+      ]
+    }
+  ]
+}

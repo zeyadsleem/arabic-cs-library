@@ -1,0 +1,46 @@
+{
+  "chapters": [
+    {
+      "key": "beginner",
+      "title": "Beginner playlist",
+      "titleAr": "قائمة المبتدئ",
+      "order": 0,
+      "sourceUrl": "https://www.youtube.com/playlist?list=PLQnljOFTspQUNnO4p00ua_C5mKTfldiYT",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Beginner playlist (قائمة المبتدئ)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "intermediate",
+      "title": "Intermediate playlist",
+      "titleAr": "قائمة المتوسط",
+      "order": 1,
+      "sourceUrl": "https://www.youtube.com/playlist?list=PLQnljOFTspQUNnO4p00ua_C5mKTfldiYT",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Intermediate playlist (قائمة المتوسط)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "advanced",
+      "title": "Advanced playlist",
+      "titleAr": "قائمة المتقدم",
+      "order": 2,
+      "sourceUrl": "https://www.youtube.com/playlist?list=PLQnljOFTspQUNnO4p00ua_C5mKTfldiYT",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Advanced playlist (قائمة المتقدم)",
+          "order": 0
+        }
+      ]
+    }
+  ]
+}

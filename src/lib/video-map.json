@@ -4166,17 +4166,6 @@
       "sha256": "247c55aef5995ea9b395ae46511c2bf0534665a19f3fb1ef4ec12b1a56839b0c",
       "added": "2026-12-16"
     },
-    "/book/mckinsey-ar/agents-robots-us/index/": {
-      "label": "الفيديو الأول · الوكلاء والروبوتات ونحن",
-      "src": "https://archive.org/download/arabic-cs-library-videos/agents-robots-us--index-v2.mp4",
-      "poster": "/media/mckinsey-ar/agents-robots-us--index-poster.jpg",
-      "captions": "/media/mckinsey-ar/agents-robots-us--index.ar.vtt",
-      "duration": "2:57",
-      "bytes": 5082717,
-      "sha256": "6f40f52460a72da798d3048f738e1e41b98bc50c99608ec993b5cba06ed5fd74",
-      "added": "2026-12-12",
-      "appended": "2026-12-14"
-    },
     "/book/missing-semester/agentic-coding/index/": {
       "label": "الفيديو السابع · البرمجة بالوكلاء",
       "src": "https://archive.org/download/arabic-cs-library-videos/missing-semester--agentic-coding--index-v3.mp4",

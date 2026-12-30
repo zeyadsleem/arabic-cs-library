@@ -1,0 +1,60 @@
+{
+  "chapters": [
+    {
+      "key": "when",
+      "title": "When to split",
+      "titleAr": "متى نفكك ومتى لا",
+      "order": 0,
+      "sourceUrl": "https://tech-mentors.net/ar/courses/",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "When to split (متى نفكك ومتى لا)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "communication",
+      "title": "Service communication",
+      "titleAr": "تواصل الخدمات",
+      "order": 1,
+      "sourceUrl": "https://tech-mentors.net/ar/courses/",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Service communication (تواصل الخدمات)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "data",
+      "title": "Distributed data and Saga",
+      "titleAr": "البيانات الموزعة وSaga",
+      "order": 2,
+      "sourceUrl": "https://tech-mentors.net/ar/courses/",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Distributed data and Saga (البيانات الموزعة وSaga)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "resilience",
+      "title": "Resilience",
+      "titleAr": "المرونة وقواطع الدائرة",
+      "order": 3,
+      "sourceUrl": "https://tech-mentors.net/ar/courses/",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Resilience (المرونة وقواطع الدائرة)",
+          "order": 0
+        }
+      ]
+    }
+  ]
+}

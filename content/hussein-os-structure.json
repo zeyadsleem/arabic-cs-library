@@ -1,0 +1,88 @@
+{
+  "chapters": [
+    {
+      "key": "processes",
+      "title": "Processes and threads",
+      "titleAr": "العمليات والخيوط",
+      "order": 0,
+      "sourceUrl": "https://oscourse.win",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Processes and threads (العمليات والخيوط)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "scheduling",
+      "title": "Scheduling",
+      "titleAr": "الجدولة",
+      "order": 1,
+      "sourceUrl": "https://oscourse.win",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Scheduling (الجدولة)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "memory",
+      "title": "Virtual memory",
+      "titleAr": "الذاكرة الافتراضية",
+      "order": 2,
+      "sourceUrl": "https://oscourse.win",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Virtual memory (الذاكرة الافتراضية)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "sync",
+      "title": "Synchronization",
+      "titleAr": "المزامنة والأقفال",
+      "order": 3,
+      "sourceUrl": "https://oscourse.win",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Synchronization (المزامنة والأقفال)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "io",
+      "title": "I/O and event loops",
+      "titleAr": "الإدخال والإخراج وحلقة الأحداث",
+      "order": 4,
+      "sourceUrl": "https://oscourse.win",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "I/O and event loops (الإدخال والإخراج وحلقة الأحداث)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "filesystem",
+      "title": "File systems",
+      "titleAr": "أنظمة الملفات",
+      "order": 5,
+      "sourceUrl": "https://oscourse.win",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "File systems (أنظمة الملفات)",
+          "order": 0
+        }
+      ]
+    }
+  ]
+}

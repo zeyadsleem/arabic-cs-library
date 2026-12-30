@@ -1,0 +1,398 @@
+{
+  "chapters": [
+    {
+      "key": "concepts",
+      "title": "01-concepts",
+      "titleAr": "المفاهيم",
+      "order": 0,
+      "sourceUrl": "https://svelte.dev/tutorial/kit/introducing-sveltekit",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "What is SvelteKit? (What is SvelteKit?)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "routing",
+      "title": "02-routing",
+      "titleAr": "التوجيه",
+      "order": 1,
+      "sourceUrl": "https://svelte.dev/tutorial/kit/introducing-sveltekit",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Pages (Pages)",
+          "order": 0
+        },
+        {
+          "slug": "layouts",
+          "title": "Layouts (Layouts)",
+          "order": 1
+        },
+        {
+          "slug": "params",
+          "title": "Route parameters (Route parameters)",
+          "order": 2
+        }
+      ]
+    },
+    {
+      "key": "loading-data",
+      "title": "03-loading-data",
+      "titleAr": "تحميل البيانات",
+      "order": 2,
+      "sourceUrl": "https://svelte.dev/tutorial/kit/introducing-sveltekit",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Page data (Page data)",
+          "order": 0
+        },
+        {
+          "slug": "layout-data",
+          "title": "Layout data (Layout data)",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "key": "headers-and-cookies",
+      "title": "04-headers-and-cookies",
+      "titleAr": "الرؤوس والكوكيز",
+      "order": 3,
+      "sourceUrl": "https://svelte.dev/tutorial/kit/introducing-sveltekit",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Setting headers (Setting headers)",
+          "order": 0
+        },
+        {
+          "slug": "cookies",
+          "title": "Reading and writing cookies (Reading and writing cookies)",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "key": "shared-modules",
+      "title": "05-shared-modules",
+      "titleAr": "الوحدات المشتركة",
+      "order": 4,
+      "sourceUrl": "https://svelte.dev/tutorial/kit/introducing-sveltekit",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "'The #lib subpath import' ('The #lib subpath import')",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "forms",
+      "title": "06-forms",
+      "titleAr": "النماذج",
+      "order": 5,
+      "sourceUrl": "https://svelte.dev/tutorial/kit/introducing-sveltekit",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "The <form> element (The <form> element)",
+          "order": 0
+        },
+        {
+          "slug": "named-form-actions",
+          "title": "Named form actions (Named form actions)",
+          "order": 1
+        },
+        {
+          "slug": "form-validation",
+          "title": "Validation (Validation)",
+          "order": 2
+        },
+        {
+          "slug": "progressive-enhancement",
+          "title": "Progressive enhancement (Progressive enhancement)",
+          "order": 3
+        },
+        {
+          "slug": "customizing-enhance",
+          "title": "Customizing enhance (Customizing enhance)",
+          "order": 4
+        }
+      ]
+    },
+    {
+      "key": "api-routes",
+      "title": "07-api-routes",
+      "titleAr": "مسارات API",
+      "order": 6,
+      "sourceUrl": "https://svelte.dev/tutorial/kit/introducing-sveltekit",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "GET handlers (GET handlers)",
+          "order": 0
+        },
+        {
+          "slug": "post-handlers",
+          "title": "POST handlers (POST handlers)",
+          "order": 1
+        },
+        {
+          "slug": "other-handlers",
+          "title": "Other handlers (Other handlers)",
+          "order": 2
+        }
+      ]
+    },
+    {
+      "key": "app-state",
+      "title": "08-app-state",
+      "titleAr": "حالة التطبيق",
+      "order": 7,
+      "sourceUrl": "https://svelte.dev/tutorial/kit/introducing-sveltekit",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "page (page)",
+          "order": 0
+        },
+        {
+          "slug": "navigating-state",
+          "title": "navigating (navigating)",
+          "order": 1
+        },
+        {
+          "slug": "updated-state",
+          "title": "updated (updated)",
+          "order": 2
+        }
+      ]
+    },
+    {
+      "key": "errors-and-redirects",
+      "title": "09-errors-and-redirects",
+      "titleAr": "الأخطاء وإعادة التوجيه",
+      "order": 8,
+      "sourceUrl": "https://svelte.dev/tutorial/kit/introducing-sveltekit",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Basics (Basics)",
+          "order": 0
+        },
+        {
+          "slug": "error-pages",
+          "title": "Error pages (Error pages)",
+          "order": 1
+        },
+        {
+          "slug": "fallback-errors",
+          "title": "Fallback errors (Fallback errors)",
+          "order": 2
+        },
+        {
+          "slug": "custom-error-messages",
+          "title": "Customising the error message (Customising the error message)",
+          "order": 3
+        },
+        {
+          "slug": "redirects",
+          "title": "Redirects (Redirects)",
+          "order": 4
+        }
+      ]
+    },
+    {
+      "key": "adv-hooks",
+      "title": "01-hooks",
+      "titleAr": "الخطافات",
+      "order": 9,
+      "sourceUrl": "https://svelte.dev/tutorial/kit/introducing-sveltekit",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "handle (handle)",
+          "order": 0
+        },
+        {
+          "slug": "event",
+          "title": "The RequestEvent object (The RequestEvent object)",
+          "order": 1
+        },
+        {
+          "slug": "handlefetch",
+          "title": "handleFetch (handleFetch)",
+          "order": 2
+        },
+        {
+          "slug": "handleerror",
+          "title": "handleError (handleError)",
+          "order": 3
+        }
+      ]
+    },
+    {
+      "key": "adv-page-options",
+      "title": "02-page-options",
+      "titleAr": "خيارات الصفحة",
+      "order": 10,
+      "sourceUrl": "https://svelte.dev/tutorial/kit/introducing-sveltekit",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Basics (Basics)",
+          "order": 0
+        },
+        {
+          "slug": "ssr",
+          "title": "ssr (ssr)",
+          "order": 1
+        },
+        {
+          "slug": "csr",
+          "title": "csr (csr)",
+          "order": 2
+        },
+        {
+          "slug": "prerender",
+          "title": "prerender (prerender)",
+          "order": 3
+        },
+        {
+          "slug": "trailingslash",
+          "title": "trailingSlash (trailingSlash)",
+          "order": 4
+        }
+      ]
+    },
+    {
+      "key": "adv-link-options",
+      "title": "03-link-options",
+      "titleAr": "خيارات الروابط",
+      "order": 11,
+      "sourceUrl": "https://svelte.dev/tutorial/kit/introducing-sveltekit",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Preloading (Preloading)",
+          "order": 0
+        },
+        {
+          "slug": "reload",
+          "title": "Reloading the page (Reloading the page)",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "key": "adv-advanced-routing",
+      "title": "04-advanced-routing",
+      "titleAr": "التوجيه المتقدم",
+      "order": 12,
+      "sourceUrl": "https://svelte.dev/tutorial/kit/introducing-sveltekit",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Optional parameters (Optional parameters)",
+          "order": 0
+        },
+        {
+          "slug": "rest-params",
+          "title": "Rest parameters (Rest parameters)",
+          "order": 1
+        },
+        {
+          "slug": "param-matchers",
+          "title": "Param matchers (Param matchers)",
+          "order": 2
+        },
+        {
+          "slug": "route-groups",
+          "title": "Route groups (Route groups)",
+          "order": 3
+        },
+        {
+          "slug": "breaking-out-of-layouts",
+          "title": "Breaking out of layouts (Breaking out of layouts)",
+          "order": 4
+        }
+      ]
+    },
+    {
+      "key": "adv-advanced-loading",
+      "title": "05-advanced-loading",
+      "titleAr": "التحميل المتقدم",
+      "order": 13,
+      "sourceUrl": "https://svelte.dev/tutorial/kit/introducing-sveltekit",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Universal load functions (Universal load functions)",
+          "order": 0
+        },
+        {
+          "slug": "using-both-load-functions",
+          "title": "Using both load functions (Using both load functions)",
+          "order": 1
+        },
+        {
+          "slug": "await-parent",
+          "title": "Using parent data (Using parent data)",
+          "order": 2
+        },
+        {
+          "slug": "invalidation",
+          "title": "Invalidation (Invalidation)",
+          "order": 3
+        },
+        {
+          "slug": "custom-dependencies",
+          "title": "Custom dependencies (Custom dependencies)",
+          "order": 4
+        },
+        {
+          "slug": "refresh-all",
+          "title": "refreshAll (refreshAll)",
+          "order": 5
+        }
+      ]
+    },
+    {
+      "key": "adv-environment-variables",
+      "title": "06-environment-variables",
+      "titleAr": "متغيرات البيئة",
+      "order": 14,
+      "sourceUrl": "https://svelte.dev/tutorial/kit/introducing-sveltekit",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "$app/env/private ($app/env/private)",
+          "order": 0
+        },
+        {
+          "slug": "env-public",
+          "title": "$app/env/public ($app/env/public)",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "key": "adv-conclusion",
+      "title": "07-conclusion",
+      "titleAr": "الخاتمة",
+      "order": 15,
+      "sourceUrl": "https://svelte.dev/tutorial/kit/introducing-sveltekit",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Next steps (Next steps)",
+          "order": 0
+        }
+      ]
+    }
+  ]
+}

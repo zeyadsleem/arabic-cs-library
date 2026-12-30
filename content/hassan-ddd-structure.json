@@ -1,0 +1,60 @@
+{
+  "chapters": [
+    {
+      "key": "language",
+      "title": "Ubiquitous language",
+      "titleAr": "اللغة المشتركة ونمذجة المجال",
+      "order": 0,
+      "sourceUrl": "https://tech-mentors.net/ar/courses/",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Ubiquitous language (اللغة المشتركة ونمذجة المجال)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "contexts",
+      "title": "Bounded contexts",
+      "titleAr": "السياقات المحدودة وخريطة السياقات",
+      "order": 1,
+      "sourceUrl": "https://tech-mentors.net/ar/courses/",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Bounded contexts (السياقات المحدودة وخريطة السياقات)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "aggregates",
+      "title": "Aggregates and entities",
+      "titleAr": "التجميعات والكيانات وقيم الأشياء",
+      "order": 2,
+      "sourceUrl": "https://tech-mentors.net/ar/courses/",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Aggregates and entities (التجميعات والكيانات وقيم الأشياء)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "events",
+      "title": "Domain events",
+      "titleAr": "أحداث المجال",
+      "order": 3,
+      "sourceUrl": "https://tech-mentors.net/ar/courses/",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Domain events (أحداث المجال)",
+          "order": 0
+        }
+      ]
+    }
+  ]
+}

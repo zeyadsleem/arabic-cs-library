@@ -1,0 +1,88 @@
+{
+  "chapters": [
+    {
+      "key": "observability",
+      "title": "Observability",
+      "titleAr": "ما المراقبة ولماذا",
+      "order": 0,
+      "sourceUrl": "https://www.boot.dev/courses/learn-logging-observability-golang",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Observability (ما المراقبة ولماذا)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "logging",
+      "title": "Structured logging",
+      "titleAr": "التسجيل المنظم",
+      "order": 1,
+      "sourceUrl": "https://www.boot.dev/courses/learn-logging-observability-golang",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Structured logging (التسجيل المنظم)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "strategies",
+      "title": "Log strategies and errors",
+      "titleAr": "استراتيجيات التسجيل والأخطاء",
+      "order": 2,
+      "sourceUrl": "https://www.boot.dev/courses/learn-logging-observability-golang",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Log strategies and errors (استراتيجيات التسجيل والأخطاء)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "storage-security",
+      "title": "Log storage and security",
+      "titleAr": "تخزين السجلات وأمنها",
+      "order": 3,
+      "sourceUrl": "https://www.boot.dev/courses/learn-logging-observability-golang",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Log storage and security (تخزين السجلات وأمنها)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "metrics-alerting",
+      "title": "Metrics and alerting",
+      "titleAr": "المقاييس والتنبيهات",
+      "order": 4,
+      "sourceUrl": "https://www.boot.dev/courses/learn-logging-observability-golang",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Metrics and alerting (المقاييس والتنبيهات)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "profiling-tracing",
+      "title": "Profiling and tracing",
+      "titleAr": "توصيف الأداء والتتبع",
+      "order": 5,
+      "sourceUrl": "https://www.boot.dev/courses/learn-logging-observability-golang",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Profiling and tracing (توصيف الأداء والتتبع)",
+          "order": 0
+        }
+      ]
+    }
+  ]
+}

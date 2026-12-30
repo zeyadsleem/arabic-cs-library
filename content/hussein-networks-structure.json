@@ -1,0 +1,116 @@
+{
+  "chapters": [
+    {
+      "key": "layers",
+      "title": "Network layers and OSI",
+      "titleAr": "طبقات الشبكة ونموذج OSI",
+      "order": 0,
+      "sourceUrl": "https://network.husseinnasser.com",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Network layers and OSI (طبقات الشبكة ونموذج OSI)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "ip",
+      "title": "IP addressing and subnetting",
+      "titleAr": "عناوين IP والشبكات الفرعية",
+      "order": 1,
+      "sourceUrl": "https://network.husseinnasser.com",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "IP addressing and subnetting (عناوين IP والشبكات الفرعية)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "routing",
+      "title": "Routing and switching",
+      "titleAr": "التوجيه والمبدّلات",
+      "order": 2,
+      "sourceUrl": "https://network.husseinnasser.com",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Routing and switching (التوجيه والمبدّلات)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "tcp-udp",
+      "title": "TCP and UDP",
+      "titleAr": "TCP وUDP",
+      "order": 3,
+      "sourceUrl": "https://network.husseinnasser.com",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "TCP and UDP (TCP وUDP)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "dns",
+      "title": "DNS deep dive",
+      "titleAr": "DNS من الداخل",
+      "order": 4,
+      "sourceUrl": "https://network.husseinnasser.com",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "DNS deep dive (DNS من الداخل)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "http-tls",
+      "title": "HTTP, TLS, HTTP/2 and HTTP/3",
+      "titleAr": "HTTP وTLS وHTTP/2 وHTTP/3",
+      "order": 5,
+      "sourceUrl": "https://network.husseinnasser.com",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "HTTP, TLS, HTTP/2 and HTTP/3 (HTTP وTLS وHTTP/2 وHTTP/3)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "proxies",
+      "title": "Proxies, load balancers and CDN",
+      "titleAr": "البروكسيات وموازنات الحمل وCDN",
+      "order": 6,
+      "sourceUrl": "https://network.husseinnasser.com",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Proxies, load balancers and CDN (البروكسيات وموازنات الحمل وCDN)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "troubleshoot",
+      "title": "Network troubleshooting",
+      "titleAr": "تشخيص أعطال الشبكة",
+      "order": 7,
+      "sourceUrl": "https://network.husseinnasser.com",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Network troubleshooting (تشخيص أعطال الشبكة)",
+          "order": 0
+        }
+      ]
+    }
+  ]
+}

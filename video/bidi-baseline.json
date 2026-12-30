@@ -2905,13 +2905,6 @@
     "text": "وهذا التعريف مفيد لا غريب. خذ مواصفة نظا"
    }
   ],
-  "/book/mckinsey-ar/agents-robots-us/index/": [
-   {
-    "scene": "mckinsey-ar-agents-robots-us-p06",
-    "rule": "narration_waw",
-    "text": "والقيمة المقدّرة 2.9 تريليون دولار لا تأ"
-   }
-  ],
   "/book/missing-semester/qa/index/": [
    {
     "scene": "missing-semester-qa-p03",
@@ -5206,7 +5199,6 @@
   "kinney": 52,
   "learn-ocaml": 1,
   "mathematics-for-cs": 59,
-  "mckinsey-ar": 1,
   "missing-semester": 10,
   "mit-6100l": 64,
   "mooc": 55,

@@ -1,0 +1,46 @@
+{
+  "chapters": [
+    {
+      "key": "smells",
+      "title": "Code smells",
+      "titleAr": "روائح الكود",
+      "order": 0,
+      "sourceUrl": "https://tech-mentors.net/ar/courses/",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Code smells (روائح الكود)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "techniques",
+      "title": "Refactoring techniques",
+      "titleAr": "تقنيات إعادة الهيكلة",
+      "order": 1,
+      "sourceUrl": "https://tech-mentors.net/ar/courses/",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Refactoring techniques (تقنيات إعادة الهيكلة)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "safety",
+      "title": "Safety net",
+      "titleAr": "شبكة الأمان: الاختبارات",
+      "order": 2,
+      "sourceUrl": "https://tech-mentors.net/ar/courses/",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Safety net (شبكة الأمان: الاختبارات)",
+          "order": 0
+        }
+      ]
+    }
+  ]
+}

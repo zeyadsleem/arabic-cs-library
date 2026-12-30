@@ -1,0 +1,565 @@
+{
+  "chapters": [
+    {
+      "key": "introduction",
+      "title": "01-introduction",
+      "titleAr": "المقدمة",
+      "order": 0,
+      "sourceUrl": "https://svelte.dev/tutorial/svelte/welcome-to-svelte",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Welcome to Svelte (Welcome to Svelte)",
+          "order": 0
+        },
+        {
+          "slug": "your-first-component",
+          "title": "Your first component (Your first component)",
+          "order": 1
+        },
+        {
+          "slug": "dynamic-attributes",
+          "title": "Dynamic attributes (Dynamic attributes)",
+          "order": 2
+        },
+        {
+          "slug": "styling",
+          "title": "Styling (Styling)",
+          "order": 3
+        },
+        {
+          "slug": "nested-components",
+          "title": "Nested components (Nested components)",
+          "order": 4
+        },
+        {
+          "slug": "html-tags",
+          "title": "HTML tags (HTML tags)",
+          "order": 5
+        }
+      ]
+    },
+    {
+      "key": "reactivity",
+      "title": "02-reactivity",
+      "titleAr": "التفاعلية",
+      "order": 1,
+      "sourceUrl": "https://svelte.dev/tutorial/svelte/welcome-to-svelte",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "State (State)",
+          "order": 0
+        },
+        {
+          "slug": "deep-state",
+          "title": "Deep state (Deep state)",
+          "order": 1
+        },
+        {
+          "slug": "derived-state",
+          "title": "Derived state (Derived state)",
+          "order": 2
+        },
+        {
+          "slug": "inspecting-state",
+          "title": "Inspecting state (Inspecting state)",
+          "order": 3
+        },
+        {
+          "slug": "effects",
+          "title": "Effects (Effects)",
+          "order": 4
+        },
+        {
+          "slug": "universal-reactivity",
+          "title": "Universal reactivity (Universal reactivity)",
+          "order": 5
+        }
+      ]
+    },
+    {
+      "key": "props",
+      "title": "03-props",
+      "titleAr": "الخصائص",
+      "order": 2,
+      "sourceUrl": "https://svelte.dev/tutorial/svelte/welcome-to-svelte",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Declaring props (Declaring props)",
+          "order": 0
+        },
+        {
+          "slug": "default-values",
+          "title": "Default values (Default values)",
+          "order": 1
+        },
+        {
+          "slug": "spread-props",
+          "title": "Spread props (Spread props)",
+          "order": 2
+        }
+      ]
+    },
+    {
+      "key": "logic",
+      "title": "04-logic",
+      "titleAr": "المنطق",
+      "order": 3,
+      "sourceUrl": "https://svelte.dev/tutorial/svelte/welcome-to-svelte",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "If blocks (If blocks)",
+          "order": 0
+        },
+        {
+          "slug": "else-blocks",
+          "title": "Else blocks (Else blocks)",
+          "order": 1
+        },
+        {
+          "slug": "else-if-blocks",
+          "title": "Else-if blocks (Else-if blocks)",
+          "order": 2
+        },
+        {
+          "slug": "each-blocks",
+          "title": "Each blocks (Each blocks)",
+          "order": 3
+        },
+        {
+          "slug": "keyed-each-blocks",
+          "title": "Keyed each blocks (Keyed each blocks)",
+          "order": 4
+        },
+        {
+          "slug": "await-blocks",
+          "title": "Await blocks (Await blocks)",
+          "order": 5
+        }
+      ]
+    },
+    {
+      "key": "events",
+      "title": "05-events",
+      "titleAr": "الأحداث",
+      "order": 4,
+      "sourceUrl": "https://svelte.dev/tutorial/svelte/welcome-to-svelte",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "DOM events (DOM events)",
+          "order": 0
+        },
+        {
+          "slug": "inline-handlers",
+          "title": "Inline handlers (Inline handlers)",
+          "order": 1
+        },
+        {
+          "slug": "capturing",
+          "title": "Capturing (Capturing)",
+          "order": 2
+        },
+        {
+          "slug": "component-events",
+          "title": "Component events (Component events)",
+          "order": 3
+        },
+        {
+          "slug": "spreading-events",
+          "title": "Spreading events (Spreading events)",
+          "order": 4
+        }
+      ]
+    },
+    {
+      "key": "bindings",
+      "title": "06-bindings",
+      "titleAr": "الربط",
+      "order": 5,
+      "sourceUrl": "https://svelte.dev/tutorial/svelte/welcome-to-svelte",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Text inputs (Text inputs)",
+          "order": 0
+        },
+        {
+          "slug": "numeric-inputs",
+          "title": "Numeric inputs (Numeric inputs)",
+          "order": 1
+        },
+        {
+          "slug": "checkbox-inputs",
+          "title": "Checkbox inputs (Checkbox inputs)",
+          "order": 2
+        },
+        {
+          "slug": "select-bindings",
+          "title": "Select bindings (Select bindings)",
+          "order": 3
+        },
+        {
+          "slug": "group-inputs",
+          "title": "Group inputs (Group inputs)",
+          "order": 4
+        },
+        {
+          "slug": "multiple-select-bindings",
+          "title": "Select multiple (Select multiple)",
+          "order": 5
+        },
+        {
+          "slug": "textarea-inputs",
+          "title": "Textarea inputs (Textarea inputs)",
+          "order": 6
+        }
+      ]
+    },
+    {
+      "key": "classes-and-styles",
+      "title": "07-classes-and-styles",
+      "titleAr": "الأصناف والأنماط",
+      "order": 6,
+      "sourceUrl": "https://svelte.dev/tutorial/svelte/welcome-to-svelte",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "The class attribute (The class attribute)",
+          "order": 0
+        },
+        {
+          "slug": "styles",
+          "title": "The style directive (The style directive)",
+          "order": 1
+        },
+        {
+          "slug": "component-styles",
+          "title": "Component styles (Component styles)",
+          "order": 2
+        }
+      ]
+    },
+    {
+      "key": "attachments",
+      "title": "08-attachments",
+      "titleAr": "المرفقات",
+      "order": 7,
+      "sourceUrl": "https://svelte.dev/tutorial/svelte/welcome-to-svelte",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "The attach tag (The attach tag)",
+          "order": 0
+        },
+        {
+          "slug": "attachment-factories",
+          "title": "Attachment factories (Attachment factories)",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "key": "transitions",
+      "title": "09-transitions",
+      "titleAr": "الانتقالات",
+      "order": 8,
+      "sourceUrl": "https://svelte.dev/tutorial/svelte/welcome-to-svelte",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "The transition directive (The transition directive)",
+          "order": 0
+        },
+        {
+          "slug": "adding-parameters-to-transitions",
+          "title": "Adding parameters (Adding parameters)",
+          "order": 1
+        },
+        {
+          "slug": "in-and-out",
+          "title": "In and out (In and out)",
+          "order": 2
+        },
+        {
+          "slug": "custom-css-transitions",
+          "title": "Custom CSS transitions (Custom CSS transitions)",
+          "order": 3
+        },
+        {
+          "slug": "custom-js-transitions",
+          "title": "Custom JS transitions (Custom JS transitions)",
+          "order": 4
+        },
+        {
+          "slug": "transition-events",
+          "title": "Transition events (Transition events)",
+          "order": 5
+        },
+        {
+          "slug": "global-transitions",
+          "title": "Global transitions (Global transitions)",
+          "order": 6
+        },
+        {
+          "slug": "key-blocks",
+          "title": "Key blocks (Key blocks)",
+          "order": 7
+        }
+      ]
+    },
+    {
+      "key": "adv-advanced-reactivity",
+      "title": "01-advanced-reactivity",
+      "titleAr": "التفاعلية المتقدمة",
+      "order": 9,
+      "sourceUrl": "https://svelte.dev/tutorial/svelte/welcome-to-svelte",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Raw state (Raw state)",
+          "order": 0
+        },
+        {
+          "slug": "reactive-classes",
+          "title": "Reactive classes (Reactive classes)",
+          "order": 1
+        },
+        {
+          "slug": "getters-and-setters",
+          "title": "Getters and setters (Getters and setters)",
+          "order": 2
+        },
+        {
+          "slug": "reactive-builtins",
+          "title": "Reactive built-ins (Reactive built-ins)",
+          "order": 3
+        },
+        {
+          "slug": "stores",
+          "title": "Stores (Stores)",
+          "order": 4
+        }
+      ]
+    },
+    {
+      "key": "adv-snippets",
+      "title": "02-snippets",
+      "titleAr": "المقتطفات",
+      "order": 10,
+      "sourceUrl": "https://svelte.dev/tutorial/svelte/welcome-to-svelte",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Snippets and render tags (Snippets and render tags)",
+          "order": 0
+        },
+        {
+          "slug": "passing-snippets",
+          "title": "Passing snippets to components (Passing snippets to components)",
+          "order": 1
+        },
+        {
+          "slug": "implicit-snippet-props",
+          "title": "Implicit snippet props (Implicit snippet props)",
+          "order": 2
+        }
+      ]
+    },
+    {
+      "key": "adv-motion",
+      "title": "03-motion",
+      "titleAr": "الحركة",
+      "order": 11,
+      "sourceUrl": "https://svelte.dev/tutorial/svelte/welcome-to-svelte",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Tweened values (Tweened values)",
+          "order": 0
+        },
+        {
+          "slug": "springs",
+          "title": "Springs (Springs)",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "key": "adv-advanced-bindings",
+      "title": "04-advanced-bindings",
+      "titleAr": "الربط المتقدم",
+      "order": 12,
+      "sourceUrl": "https://svelte.dev/tutorial/svelte/welcome-to-svelte",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Contenteditable bindings (Contenteditable bindings)",
+          "order": 0
+        },
+        {
+          "slug": "each-block-bindings",
+          "title": "Each block bindings (Each block bindings)",
+          "order": 1
+        },
+        {
+          "slug": "media-elements",
+          "title": "Media elements (Media elements)",
+          "order": 2
+        },
+        {
+          "slug": "dimensions",
+          "title": "Dimensions (Dimensions)",
+          "order": 3
+        },
+        {
+          "slug": "bind-this",
+          "title": "This (This)",
+          "order": 4
+        },
+        {
+          "slug": "component-bindings",
+          "title": "Component bindings (Component bindings)",
+          "order": 5
+        },
+        {
+          "slug": "component-this",
+          "title": "Binding to component instances (Binding to component instances)",
+          "order": 6
+        }
+      ]
+    },
+    {
+      "key": "adv-advanced-transitions",
+      "title": "05-advanced-transitions",
+      "titleAr": "الانتقالات المتقدمة",
+      "order": 13,
+      "sourceUrl": "https://svelte.dev/tutorial/svelte/welcome-to-svelte",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Deferred transitions (Deferred transitions)",
+          "order": 0
+        },
+        {
+          "slug": "animations",
+          "title": "Animations (Animations)",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "key": "adv-context",
+      "title": "06-context",
+      "titleAr": "السياق",
+      "order": 14,
+      "sourceUrl": "https://svelte.dev/tutorial/svelte/welcome-to-svelte",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "setContext and getContext (setContext and getContext)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "adv-special-elements",
+      "title": "07-special-elements",
+      "titleAr": "العناصر الخاصة",
+      "order": 15,
+      "sourceUrl": "https://svelte.dev/tutorial/svelte/welcome-to-svelte",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "<svelte:window> (<svelte:window>)",
+          "order": 0
+        },
+        {
+          "slug": "svelte-window-bindings",
+          "title": "<svelte:window> bindings (<svelte:window> bindings)",
+          "order": 1
+        },
+        {
+          "slug": "svelte-document",
+          "title": "<svelte:document> (<svelte:document>)",
+          "order": 2
+        },
+        {
+          "slug": "svelte-body",
+          "title": "<svelte:body> (<svelte:body>)",
+          "order": 3
+        },
+        {
+          "slug": "svelte-head",
+          "title": "<svelte:head> (<svelte:head>)",
+          "order": 4
+        },
+        {
+          "slug": "svelte-element",
+          "title": "<svelte:element> (<svelte:element>)",
+          "order": 5
+        },
+        {
+          "slug": "svelte-boundary",
+          "title": "<svelte:boundary> (<svelte:boundary>)",
+          "order": 6
+        }
+      ]
+    },
+    {
+      "key": "adv-script-module",
+      "title": "08-script-module",
+      "titleAr": "08-script-module",
+      "order": 16,
+      "sourceUrl": "https://svelte.dev/tutorial/svelte/welcome-to-svelte",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Sharing code (Sharing code)",
+          "order": 0
+        },
+        {
+          "slug": "module-exports",
+          "title": "Exports (Exports)",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "key": "adv-next-steps",
+      "title": "09-next-steps",
+      "titleAr": "09-next-steps",
+      "order": 17,
+      "sourceUrl": "https://svelte.dev/tutorial/svelte/welcome-to-svelte",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Congratulations! (Congratulations!)",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "adv-xx-currently-unused",
+      "title": "xx-currently-unused",
+      "titleAr": "xx-currently-unused",
+      "order": 18,
+      "sourceUrl": "https://svelte.dev/tutorial/svelte/welcome-to-svelte",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "The @debug tag (The @debug tag)",
+          "order": 0
+        },
+        {
+          "slug": "svelte-self",
+          "title": "<svelte:self> (<svelte:self>)",
+          "order": 1
+        }
+      ]
+    }
+  ]
+}

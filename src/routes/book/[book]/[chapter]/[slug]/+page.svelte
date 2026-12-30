@@ -8,6 +8,8 @@
   import { scrollEdges } from '$lib/scroll-edges.js';
   import { goto } from '$app/navigation';
   import GoLab from '$lib/tour/GoLab.svelte';
+  import SvelteLab from '$lib/svelte-tutorial/SvelteLab.svelte';
+  import svelteLabs from '$lib/svelte-tutorial/lessons.json';
 
   let { data } = $props();
   const { book, chapter, section, content, prev, next } = $derived(data);
@@ -24,19 +26,13 @@
   const headings = $derived(content?.headings || []);
   const examples = $derived(content?.examples || []);
   const isTour = $derived(book.id === 'go-tour');
-  /**
-   * The source this page was translated from. Most pages record their own in
-   * frontmatter, and the credit is the page's, not the book's; a page that
-   * records none falls back to the book root, which is what every page printed
-   * before this existed.
-   */
-  const pageSource = $derived(content?.source || book.sourceUrl);
   /** The quiz for this lesson, if the lesson ships one. */
   const quizFile = $derived.by(() => {
     const file = quizMap.quizzes?.[`/book/${book.id}/${chapter.key}/${section.slug}/`];
     return file ? withBasePath(`/quiz/${file}`) : null;
   });
   const isInteractive = $derived(isTour && examples.length > 0);
+  const svelteLab = $derived(svelteLabs[`${book.id}/${chapter.key}/${section.slug}`] || null);
   /** This lesson's own video, when one has been published to this page. */
   const lessonVideo = $derived(
     videoMap.videos?.[`/book/${book.id}/${chapter.key}/${section.slug}/`] ?? null
@@ -240,6 +236,11 @@
           progress = height > 0 ? Math.min(1, pane.scrollTop / height) : 1;
         }}>
           {@html withBase(content?.html) || ''}
+        {#if svelteLab}
+          {#key `${book.id}/${chapter.key}/${section.slug}`}
+            <SvelteLab starter={svelteLab.starter} solution={svelteLab.solution} sourceUrl={book.sourceUrl} />
+          {/key}
+        {/if}
           {#if content?.original}
             <details class="original-accordion">
               <summary>النص الأصلي بالإنجليزية</summary>
@@ -282,6 +283,11 @@
     {:else}
       <div class="reader-content" use:scrollEdges>
         {@html withBase(content?.html) || ''}
+        {#if svelteLab}
+          {#key `${book.id}/${chapter.key}/${section.slug}`}
+            <SvelteLab starter={svelteLab.starter} solution={svelteLab.solution} sourceUrl={book.sourceUrl} />
+          {/key}
+        {/if}
         {#if isTour && content?.original}
           <details class="original-accordion">
             <summary>النص الأصلي بالإنجليزية</summary>
@@ -308,8 +314,11 @@
         <p><a href={book.licenseUrl} target="_blank" rel="noopener noreferrer">{book.licenseUrl}</a></p>
       {/if}
       <p>ترجمة عربية غير رسمية وغير تجارية.</p>
-      {#if pageSource}
-        <p><a href={pageSource} target="_blank" rel="noopener noreferrer">{pageSource}</a></p>
+      {#if content?.source}
+        <p><a href={content.source} target="_blank" rel="noopener noreferrer">{content.source}</a></p>
+      {/if}
+      {#if book.sourceUrl && book.sourceUrl !== content?.source}
+        <p><a href={book.sourceUrl} target="_blank" rel="noopener noreferrer">{book.sourceUrl}</a></p>
       {/if}
     </section>
 
