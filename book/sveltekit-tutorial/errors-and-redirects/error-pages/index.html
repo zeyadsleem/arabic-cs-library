@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0f1215" media="(prefers-color-scheme: dark)" />
+
+    <!-- Fonts are served from this site: no third-party request, no blocked-CDN
+         failure, and the arabic subset arrives with the first paint. -->
+    <link rel="stylesheet" href="../../../../fonts/fonts.css" />
+    <link
+      rel="preload"
+      href="../../../../fonts/plex-arabic-400-arabic.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="preload"
+      href="../../../../fonts/plex-arabic-700-arabic.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin="anonymous"
+    />
+
+    <script>
+      (function () {
+        try {
+          var theme = localStorage.getItem('theme');
+          if (theme === 'dark') {
+            document.documentElement.dataset.theme = 'dark';
+          }
+          var prefsRaw = localStorage.getItem('arabic-cs-library:reader-prefs');
+          if (prefsRaw) {
+            var prefs = JSON.parse(prefsRaw);
+            // The naskh face is the default; only an explicit "sans" preference
+            // switches the reading column to the UI face.
+            if (prefs && prefs.font === 'sans') {
+              document.documentElement.dataset.readingFont = 'sans';
+            }
+            if (prefs && (prefs.size === 'sm' || prefs.size === 'lg')) {
+              document.documentElement.dataset.readingSize = prefs.size;
+            }
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
+    <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
+    <script src="../../../../quiz/arabic-quiz.js" defer></script>
+    <!-- مسوّدة لكل تمرين: practice/arabic-practice.css و practice/arabic-practice.js -->
+    <link rel="stylesheet" href="../../../../practice/arabic-practice.css" />
+    <script src="../../../../practice/arabic-practice.js" defer></script>
+    <link href="../../../../_app/immutable/entry/start.Bjb9GTbr.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BlVXNvb6.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BNltzqTl.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DGPp6gBX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DKrb0hpb.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.BHneyW9Q.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/ByLADYRu.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DTmeCVzM.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/fphK6WqU.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.Dts1g9Vv.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/D3Gvmn3d.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/XJhMF79h.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Px9fJiXG.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B8pga4Iy.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/D-eaVb5R.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dv-rFSsX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.BANPDftM.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BbZk3gR1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CJ45h1Qe.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DrwhBsJm.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/guPImO4f.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BOns-p-B.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Bs7-tPtO.js" rel="modulepreload">
+		<!--12qhfyh--><meta name="description" content="ترجمات عربية كاملة لكتب علوم الحاسوب: الخوارزميات وبنى البيانات والأنظمة والشبكات وقواعد البيانات ولغات البرمجة، تُقرأ من المتصفّح."/><!----><!--1s55fxa--><meta name="description" content="Error pages (درس Error pages) — الأخطاء وإعادة التوجيه"/><!----><title>Error pages (درس Error pages) | كورس SvelteKit الرسمي التفاعلي</title>
+		<link href="../../../../_app/immutable/assets/0.Bx9yqvlZ.css" rel="stylesheet">
+		<link href="../../../../_app/immutable/assets/5.V6qMN6Zz.css" rel="stylesheet">
+  </head>
+  <body data-sveltekit-preload-data="hover">
+    <div style="display: contents"><!--[--><!--[0--><!--[--><a class="skip-link" href="#main">الانتقال إلى المحتوى</a> <header class="press-header"><div class="press-header__rule"></div> <div class="container press-header__inner"><a class="press-mark" href="../../../../"><span class="press-mark__name">المكتبة العربية</span> <span class="press-mark__desk">لعلوم الحاسوب</span></a> <form class="header-search" method="get" action="../../../../search" role="search"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"></circle><path d="M15 15l5 5"></path></svg> <input type="search" name="q" placeholder="ابحث في الكتب والأقسام…" value="" aria-label="البحث في المكتبة"/></form> <nav class="press-nav" aria-label="التنقل"><!--[--><a href="../../../../">الكتب</a><a href="../../../../priority">كورسات الأولوية</a><a href="../../../../about">عن المكتبة</a><!--]--> <a href="../../../../search">البحث</a></nav> <button class="press-nav theme-toggle" aria-label="تبديل السمة" title="تبديل السمة"><!--[-1--><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"></path></svg><!--]--></button> <button class="press-nav press-menu-toggle" aria-label="فتح القائمة" aria-expanded="false"><!--[-1--><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"></path></svg><!--]--></button></div></header> <main id="main"><!--[--><div class="reader-bar"><div class="container reader-bar__inner"><a class="reader-bar__book" href="../../../../book/sveltekit-tutorial">كورس SvelteKit الرسمي التفاعلي</a> <span class="reader-bar__chapter">› الأخطاء وإعادة التوجيه</span> <button class="reader-tool contents-toggle svelte-1s55fxa" aria-expanded="false" aria-controls="tour-reader-toc">فهرس الكتاب</button> <span class="reader-bar__spacer"></span> <span class="reader-tool reader-tool__count" dir="ltr" aria-label="الفصل 9 من 16">9 / 16</span> <button class="reader-tool"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10v16l-5-4-5 4z"></path></svg> احفظ</button> <!--[0--><a class="reader-tool" href="../../../../book/sveltekit-tutorial/errors-and-redirects/index">السابق</a><!--]--> <!--[0--><a class="reader-tool" href="../../../../book/sveltekit-tutorial/errors-and-redirects/fallback-errors">التالي</a><!--]--></div> <div class="reader-progress" style="--progress:0"></div></div> <div class="container reader-layout svelte-1s55fxa"><aside id="tour-reader-toc" class="reader-aside svelte-1s55fxa" aria-label="فهرس الكتاب"><button class="reader-tool contents-close svelte-1s55fxa">إغلاق الفهرس</button> <p class="reader-aside__title">فهرس الكتاب</p> <!--[--><h3>المفاهيم</h3> <ul><!--[--><li><a href="../../../../book/sveltekit-tutorial/concepts/index">What is SvelteKit? (درس What is SvelteKit?)</a></li><!--]--></ul><h3>التوجيه</h3> <ul><!--[--><li><a href="../../../../book/sveltekit-tutorial/routing/index">Pages (درس Pages)</a></li><li><a href="../../../../book/sveltekit-tutorial/routing/layouts">Layouts (درس Layouts)</a></li><li><a href="../../../../book/sveltekit-tutorial/routing/params">Route parameters (درس Route parameters)</a></li><!--]--></ul><h3>تحميل البيانات</h3> <ul><!--[--><li><a href="../../../../book/sveltekit-tutorial/loading-data/index">Page data (درس Page data)</a></li><li><a href="../../../../book/sveltekit-tutorial/loading-data/layout-data">Layout data (درس Layout data)</a></li><!--]--></ul><h3>الرؤوس والكوكيز</h3> <ul><!--[--><li><a href="../../../../book/sveltekit-tutorial/headers-and-cookies/index">Setting headers (درس Setting headers)</a></li><li><a href="../../../../book/sveltekit-tutorial/headers-and-cookies/cookies">Reading and writing cookies (درس Reading and writing cookies)</a></li><!--]--></ul><h3>الوحدات المشتركة</h3> <ul><!--[--><li><a href="../../../../book/sveltekit-tutorial/shared-modules/index">'The #lib subpath import' (درس 'The #lib subpath import')</a></li><!--]--></ul><h3>النماذج</h3> <ul><!--[--><li><a href="../../../../book/sveltekit-tutorial/forms/index">The &lt;form> element (درس The &lt;form> element)</a></li><li><a href="../../../../book/sveltekit-tutorial/forms/named-form-actions">Named form actions (درس Named form actions)</a></li><li><a href="../../../../book/sveltekit-tutorial/forms/form-validation">Validation (درس Validation)</a></li><li><a href="../../../../book/sveltekit-tutorial/forms/progressive-enhancement">Progressive enhancement (درس Progressive enhancement)</a></li><li><a href="../../../../book/sveltekit-tutorial/forms/customizing-enhance">Customizing enhance (درس Customizing enhance)</a></li><!--]--></ul><h3>مسارات API</h3> <ul><!--[--><li><a href="../../../../book/sveltekit-tutorial/api-routes/index">GET handlers (درس GET handlers)</a></li><li><a href="../../../../book/sveltekit-tutorial/api-routes/post-handlers">POST handlers (درس POST handlers)</a></li><li><a href="../../../../book/sveltekit-tutorial/api-routes/other-handlers">Other handlers (درس Other handlers)</a></li><!--]--></ul><h3>حالة التطبيق</h3> <ul><!--[--><li><a href="../../../../book/sveltekit-tutorial/app-state/index">page (درس page)</a></li><li><a href="../../../../book/sveltekit-tutorial/app-state/navigating-state">navigating (درس navigating)</a></li><li><a href="../../../../book/sveltekit-tutorial/app-state/updated-state">updated (درس updated)</a></li><!--]--></ul><h3 class="active-chapter">الأخطاء وإعادة التوجيه</h3> <ul><!--[--><li><a href="../../../../book/sveltekit-tutorial/errors-and-redirects/index">Basics (درس Basics)</a></li><li><a href="../../../../book/sveltekit-tutorial/errors-and-redirects/error-pages" class="active">Error pages (درس Error pages)</a></li><li><a href="../../../../book/sveltekit-tutorial/errors-and-redirects/fallback-errors">Fallback errors (درس Fallback errors)</a></li><li><a href="../../../../book/sveltekit-tutorial/errors-and-redirects/custom-error-messages">Customising the error message (درس Customising the error message)</a></li><li><a href="../../../../book/sveltekit-tutorial/errors-and-redirects/redirects">Redirects (درس Redirects)</a></li><!--]--></ul><h3>الخطافات</h3> <ul><!--[--><li><a href="../../../../book/sveltekit-tutorial/adv-hooks/index">handle (درس handle)</a></li><li><a href="../../../../book/sveltekit-tutorial/adv-hooks/event">The RequestEvent object (درس The RequestEvent object)</a></li><li><a href="../../../../book/sveltekit-tutorial/adv-hooks/handlefetch">handleFetch (درس handleFetch)</a></li><li><a href="../../../../book/sveltekit-tutorial/adv-hooks/handleerror">handleError (درس handleError)</a></li><!--]--></ul><h3>خيارات الصفحة</h3> <ul><!--[--><li><a href="../../../../book/sveltekit-tutorial/adv-page-options/index">Basics (درس Basics)</a></li><li><a href="../../../../book/sveltekit-tutorial/adv-page-options/ssr">ssr (درس ssr)</a></li><li><a href="../../../../book/sveltekit-tutorial/adv-page-options/csr">csr (درس csr)</a></li><li><a href="../../../../book/sveltekit-tutorial/adv-page-options/prerender">prerender (درس prerender)</a></li><li><a href="../../../../book/sveltekit-tutorial/adv-page-options/trailingslash">trailingSlash (درس trailingSlash)</a></li><!--]--></ul><h3>خيارات الروابط</h3> <ul><!--[--><li><a href="../../../../book/sveltekit-tutorial/adv-link-options/index">Preloading (درس Preloading)</a></li><li><a href="../../../../book/sveltekit-tutorial/adv-link-options/reload">Reloading the page (درس Reloading the page)</a></li><!--]--></ul><h3>التوجيه المتقدم</h3> <ul><!--[--><li><a href="../../../../book/sveltekit-tutorial/adv-advanced-routing/index">Optional parameters (درس Optional parameters)</a></li><li><a href="../../../../book/sveltekit-tutorial/adv-advanced-routing/rest-params">Rest parameters (درس Rest parameters)</a></li><li><a href="../../../../book/sveltekit-tutorial/adv-advanced-routing/param-matchers">Param matchers (درس Param matchers)</a></li><li><a href="../../../../book/sveltekit-tutorial/adv-advanced-routing/route-groups">Route groups (درس Route groups)</a></li><li><a href="../../../../book/sveltekit-tutorial/adv-advanced-routing/breaking-out-of-layouts">Breaking out of layouts (درس Breaking out of layouts)</a></li><!--]--></ul><h3>التحميل المتقدم</h3> <ul><!--[--><li><a href="../../../../book/sveltekit-tutorial/adv-advanced-loading/index">Universal load functions (درس Universal load functions)</a></li><li><a href="../../../../book/sveltekit-tutorial/adv-advanced-loading/using-both-load-functions">Using both load functions (درس Using both load functions)</a></li><li><a href="../../../../book/sveltekit-tutorial/adv-advanced-loading/await-parent">Using parent data (درس Using parent data)</a></li><li><a href="../../../../book/sveltekit-tutorial/adv-advanced-loading/invalidation">Invalidation (درس Invalidation)</a></li><li><a href="../../../../book/sveltekit-tutorial/adv-advanced-loading/custom-dependencies">Custom dependencies (درس Custom dependencies)</a></li><li><a href="../../../../book/sveltekit-tutorial/adv-advanced-loading/refresh-all">refreshAll (درس refreshAll)</a></li><!--]--></ul><h3>متغيرات البيئة</h3> <ul><!--[--><li><a href="../../../../book/sveltekit-tutorial/adv-environment-variables/index">$app/env/private (درس $app/env/private)</a></li><li><a href="../../../../book/sveltekit-tutorial/adv-environment-variables/env-public">$app/env/public (درس $app/env/public)</a></li><!--]--></ul><h3>الخاتمة</h3> <ul><!--[--><li><a href="../../../../book/sveltekit-tutorial/adv-conclusion/index">Next steps (درس Next steps)</a></li><!--]--></ul><!--]--></aside> <article class="reader-sheet svelte-1s55fxa"><h1 dir="auto">Error pages (درس Error pages)</h1> <!--[-1--><!--]--> <!--[0--><nav class="toc-inline" aria-label="في هذا القسم"><p>في هذا القسم</p> <ul><!--[--><li dir="auto"><a href="#what-this-lesson-teaches-ما-الذي-يعلمه-هذا-الدرس">What this lesson teaches (ما الذي يعلمه هذا الدرس)</a></li><li dir="auto"><a href="#exercise-التمرين">Exercise (التمرين)</a></li><li dir="auto"><a href="#references-المراجع">References (المراجع)</a></li><!--]--></ul></nav><!--]--> <!--[-1--><div class="reader-content"><!----><h2 id="what-this-lesson-teaches-ما-الذي-يعلمه-هذا-الدرس" dir="ltr">What this lesson teaches <bdi dir="rtl">(ما الذي يعلمه هذا الدرس)</bdi></h2>
+<p>هذا درس «Error pages» من الكورس الرسمي، مترجم الشرح والتمرين للعربية مع إبقاء الشيفرة كما هي. اعمل في المحرر الحي أسفل الصفحة: عدّل مكوّن البداية، وشاهد النتيجة فورًا، ثم قارن بحل الكورس الرسمي عند الحاجة. الدرس الأصلي بتفاعله الكامل على <a href="https://svelte.dev/tutorial/kit/error-pages">svelte.dev</a>.</p>
+<h2 id="exercise-التمرين" dir="ltr">Exercise <bdi dir="rtl">(التمرين)</bdi></h2>
+<p>افتح المحرر، وجرّب تغيير النص والقيم والمنطق، واكسر الشيفرة عمدًا مرة لترى رسالة الخطأ، ثم أصلحها. معيار الإتمام: تستطيع إعادة كتابة فكرة الدرس من ذاكرتك في مكوّن جديد داخل مشروع من مشاريعنا.</p>
+<h2 id="references-المراجع" dir="ltr">References <bdi dir="rtl">(المراجع)</bdi></h2>
+<ul>
+<li><a href="https://svelte.dev/tutorial/kit/error-pages">الدرس الرسمي: Error pages</a></li>
+<li><a href="https://svelte.dev/docs">توثيق Svelte الرسمي</a></li>
+</ul>
+<!----> <!--[0--><!----><section class="lab svelte-2jkcx0" aria-label="محرر Svelte الحي"><div class="bar svelte-2jkcx0"><strong>المحرر الحي</strong> <button type="button" class="svelte-2jkcx0">تشغيل</button> <button type="button" class="svelte-2jkcx0">إعادة البداية</button> <!--[-1--><!--]--> <!--[0--><a href="https://svelte.dev/tutorial/kit/introducing-sveltekit" target="_blank" rel="noreferrer" class="svelte-2jkcx0">الدرس الرسمي</a><!--]--></div> <textarea dir="ltr" lang="en" aria-label="شيفرة مكوّن Svelte" spellcheck="false" class="svelte-2jkcx0"></textarea> <!--[-1--><!--]--> <iframe title="نتيجة مكوّن Svelte" sandbox="allow-scripts" srcdoc="" class="svelte-2jkcx0"></iframe></section><!----><!--]--> <!--[-1--><!--]--></div><!--]--> <!--[-1--><!--]--> <section class="attribution svelte-1s55fxa" data-attribution="" aria-label="الإسناد والترخيص"><p class="svelte-1s55fxa">فريق Svelte؛ الترجمة العربية: المكتبة العربية لعلوم الحاسوب — MIT للمحتوى الرسمي؛ ترجمة عربية غير تجارية والحقوق محفوظة لفريق Svelte</p> <!--[0--><p class="svelte-1s55fxa"><a href="https://github.com/sveltejs/svelte.dev/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">https://github.com/sveltejs/svelte.dev/blob/main/LICENSE</a></p><!--]--> <p class="svelte-1s55fxa">ترجمة عربية غير رسمية وغير تجارية.</p> <!--[0--><p class="svelte-1s55fxa"><a href="https://svelte.dev/tutorial/kit/error-pages" target="_blank" rel="noopener noreferrer">https://svelte.dev/tutorial/kit/error-pages</a></p><!--]--> <!--[0--><p class="svelte-1s55fxa"><a href="https://svelte.dev/tutorial/kit/introducing-sveltekit" target="_blank" rel="noopener noreferrer">https://svelte.dev/tutorial/kit/introducing-sveltekit</a></p><!--]--></section> <div class="prev-next"><!--[0--><a href="../../../../book/sveltekit-tutorial/errors-and-redirects/index"><span class="prev-next__label">السابق</span> <span class="prev-next__title"><bdi>Basics (درس Basics)</bdi></span></a><!--]--> <!--[0--><a href="../../../../book/sveltekit-tutorial/errors-and-redirects/fallback-errors"><span class="prev-next__label">التالي</span> <span class="prev-next__title"><bdi>Fallback errors (درس Fallback errors)</bdi></span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
+        الفكرية للمؤلفين الأصليين، وكل كتاب يحتفظ بترخيصه الأصلي المذكور في
+        صفحته.</p> <p>المحتوى الأصلي متاح على المواقع والمستودعات المذكورة في كل صفحة كتاب.</p></div> <nav class="press-footer__links" aria-label="روابط التذييل"><a href="../../../../">الكتب</a> <a href="../../../../priority">كورسات الأولوية</a> <a href="../../../../search">البحث</a> <a href="../../../../about">عن المكتبة</a></nav></div></footer><!--]--><!--]--> <!--[-1--><!--]--><!--]-->
+			
+			<script>
+				{
+					__sveltekit_s9ubxx = {
+						base: new URL("../../../..", location).pathname.slice(0, -1),
+						assets: "/arabic-cs-library"
+					};
+
+					const element = document.currentScript.parentElement;
+
+					Promise.all([
+						import("../../../../_app/immutable/entry/start.Bjb9GTbr.js"),
+						import("../../../../_app/immutable/entry/app.BHneyW9Q.js")
+					]).then(([kit, app]) => {
+						kit.start(app, element, {
+							node_ids: [0, 5],
+							data: [null,null],
+							form: null,
+							error: null
+						});
+					});
+				}
+			</script>
+		</div>
+  </body>
+</html>

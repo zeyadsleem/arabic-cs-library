@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0f1215" media="(prefers-color-scheme: dark)" />
+
+    <!-- Fonts are served from this site: no third-party request, no blocked-CDN
+         failure, and the arabic subset arrives with the first paint. -->
+    <link rel="stylesheet" href="../../../../fonts/fonts.css" />
+    <link
+      rel="preload"
+      href="../../../../fonts/plex-arabic-400-arabic.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="preload"
+      href="../../../../fonts/plex-arabic-700-arabic.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin="anonymous"
+    />
+
+    <script>
+      (function () {
+        try {
+          var theme = localStorage.getItem('theme');
+          if (theme === 'dark') {
+            document.documentElement.dataset.theme = 'dark';
+          }
+          var prefsRaw = localStorage.getItem('arabic-cs-library:reader-prefs');
+          if (prefsRaw) {
+            var prefs = JSON.parse(prefsRaw);
+            // The naskh face is the default; only an explicit "sans" preference
+            // switches the reading column to the UI face.
+            if (prefs && prefs.font === 'sans') {
+              document.documentElement.dataset.readingFont = 'sans';
+            }
+            if (prefs && (prefs.size === 'sm' || prefs.size === 'lg')) {
+              document.documentElement.dataset.readingSize = prefs.size;
+            }
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
+    <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
+    <script src="../../../../quiz/arabic-quiz.js" defer></script>
+    <!-- مسوّدة لكل تمرين: practice/arabic-practice.css و practice/arabic-practice.js -->
+    <link rel="stylesheet" href="../../../../practice/arabic-practice.css" />
+    <script src="../../../../practice/arabic-practice.js" defer></script>
+    <link href="../../../../_app/immutable/entry/start.Bjb9GTbr.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BlVXNvb6.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BNltzqTl.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DGPp6gBX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DKrb0hpb.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.BHneyW9Q.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/ByLADYRu.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DTmeCVzM.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/fphK6WqU.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.Dts1g9Vv.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/D3Gvmn3d.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/XJhMF79h.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Px9fJiXG.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B8pga4Iy.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/D-eaVb5R.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dv-rFSsX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.BANPDftM.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BbZk3gR1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CJ45h1Qe.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DrwhBsJm.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/guPImO4f.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BOns-p-B.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Bs7-tPtO.js" rel="modulepreload">
+		<!--12qhfyh--><meta name="description" content="ترجمات عربية كاملة لكتب علوم الحاسوب: الخوارزميات وبنى البيانات والأنظمة والشبكات وقواعد البيانات ولغات البرمجة، تُقرأ من المتصفّح."/><!----><!--1s55fxa--><meta name="description" content="Keyed each blocks (درس Keyed each blocks) — المنطق"/><!----><title>Keyed each blocks (درس Keyed each blocks) | كورس Svelte الرسمي التفاعلي</title>
+		<link href="../../../../_app/immutable/assets/0.Bx9yqvlZ.css" rel="stylesheet">
+		<link href="../../../../_app/immutable/assets/5.V6qMN6Zz.css" rel="stylesheet">
+  </head>
+  <body data-sveltekit-preload-data="hover">
+    <div style="display: contents"><!--[--><!--[0--><!--[--><a class="skip-link" href="#main">الانتقال إلى المحتوى</a> <header class="press-header"><div class="press-header__rule"></div> <div class="container press-header__inner"><a class="press-mark" href="../../../../"><span class="press-mark__name">المكتبة العربية</span> <span class="press-mark__desk">لعلوم الحاسوب</span></a> <form class="header-search" method="get" action="../../../../search" role="search"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"></circle><path d="M15 15l5 5"></path></svg> <input type="search" name="q" placeholder="ابحث في الكتب والأقسام…" value="" aria-label="البحث في المكتبة"/></form> <nav class="press-nav" aria-label="التنقل"><!--[--><a href="../../../../">الكتب</a><a href="../../../../priority">كورسات الأولوية</a><a href="../../../../about">عن المكتبة</a><!--]--> <a href="../../../../search">البحث</a></nav> <button class="press-nav theme-toggle" aria-label="تبديل السمة" title="تبديل السمة"><!--[-1--><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"></path></svg><!--]--></button> <button class="press-nav press-menu-toggle" aria-label="فتح القائمة" aria-expanded="false"><!--[-1--><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"></path></svg><!--]--></button></div></header> <main id="main"><!--[--><div class="reader-bar"><div class="container reader-bar__inner"><a class="reader-bar__book" href="../../../../book/svelte-tutorial">كورس Svelte الرسمي التفاعلي</a> <span class="reader-bar__chapter">› المنطق</span> <button class="reader-tool contents-toggle svelte-1s55fxa" aria-expanded="false" aria-controls="tour-reader-toc">فهرس الكتاب</button> <span class="reader-bar__spacer"></span> <span class="reader-tool reader-tool__count" dir="ltr" aria-label="الفصل 4 من 19">4 / 19</span> <button class="reader-tool"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10v16l-5-4-5 4z"></path></svg> احفظ</button> <!--[0--><a class="reader-tool" href="../../../../book/svelte-tutorial/logic/each-blocks">السابق</a><!--]--> <!--[0--><a class="reader-tool" href="../../../../book/svelte-tutorial/logic/await-blocks">التالي</a><!--]--></div> <div class="reader-progress" style="--progress:0"></div></div> <div class="container reader-layout svelte-1s55fxa"><aside id="tour-reader-toc" class="reader-aside svelte-1s55fxa" aria-label="فهرس الكتاب"><button class="reader-tool contents-close svelte-1s55fxa">إغلاق الفهرس</button> <p class="reader-aside__title">فهرس الكتاب</p> <!--[--><h3>المقدمة</h3> <ul><!--[--><li><a href="../../../../book/svelte-tutorial/introduction/index">Welcome to Svelte (درس Welcome to Svelte)</a></li><li><a href="../../../../book/svelte-tutorial/introduction/your-first-component">Your first component (درس Your first component)</a></li><li><a href="../../../../book/svelte-tutorial/introduction/dynamic-attributes">Dynamic attributes (درس Dynamic attributes)</a></li><li><a href="../../../../book/svelte-tutorial/introduction/styling">Styling (درس Styling)</a></li><li><a href="../../../../book/svelte-tutorial/introduction/nested-components">Nested components (درس Nested components)</a></li><li><a href="../../../../book/svelte-tutorial/introduction/html-tags">HTML tags (درس HTML tags)</a></li><!--]--></ul><h3>التفاعلية</h3> <ul><!--[--><li><a href="../../../../book/svelte-tutorial/reactivity/index">State (درس State)</a></li><li><a href="../../../../book/svelte-tutorial/reactivity/deep-state">Deep state (درس Deep state)</a></li><li><a href="../../../../book/svelte-tutorial/reactivity/derived-state">Derived state (درس Derived state)</a></li><li><a href="../../../../book/svelte-tutorial/reactivity/inspecting-state">Inspecting state (درس Inspecting state)</a></li><li><a href="../../../../book/svelte-tutorial/reactivity/effects">Effects (درس Effects)</a></li><li><a href="../../../../book/svelte-tutorial/reactivity/universal-reactivity">Universal reactivity (درس Universal reactivity)</a></li><!--]--></ul><h3>الخصائص</h3> <ul><!--[--><li><a href="../../../../book/svelte-tutorial/props/index">Declaring props (درس Declaring props)</a></li><li><a href="../../../../book/svelte-tutorial/props/default-values">Default values (درس Default values)</a></li><li><a href="../../../../book/svelte-tutorial/props/spread-props">Spread props (درس Spread props)</a></li><!--]--></ul><h3 class="active-chapter">المنطق</h3> <ul><!--[--><li><a href="../../../../book/svelte-tutorial/logic/index">If blocks (درس If blocks)</a></li><li><a href="../../../../book/svelte-tutorial/logic/else-blocks">Else blocks (درس Else blocks)</a></li><li><a href="../../../../book/svelte-tutorial/logic/else-if-blocks">Else-if blocks (درس Else-if blocks)</a></li><li><a href="../../../../book/svelte-tutorial/logic/each-blocks">Each blocks (درس Each blocks)</a></li><li><a href="../../../../book/svelte-tutorial/logic/keyed-each-blocks" class="active">Keyed each blocks (درس Keyed each blocks)</a></li><li><a href="../../../../book/svelte-tutorial/logic/await-blocks">Await blocks (درس Await blocks)</a></li><!--]--></ul><h3>الأحداث</h3> <ul><!--[--><li><a href="../../../../book/svelte-tutorial/events/index">DOM events (درس DOM events)</a></li><li><a href="../../../../book/svelte-tutorial/events/inline-handlers">Inline handlers (درس Inline handlers)</a></li><li><a href="../../../../book/svelte-tutorial/events/capturing">Capturing (درس Capturing)</a></li><li><a href="../../../../book/svelte-tutorial/events/component-events">Component events (درس Component events)</a></li><li><a href="../../../../book/svelte-tutorial/events/spreading-events">Spreading events (درس Spreading events)</a></li><!--]--></ul><h3>الربط</h3> <ul><!--[--><li><a href="../../../../book/svelte-tutorial/bindings/index">Text inputs (درس Text inputs)</a></li><li><a href="../../../../book/svelte-tutorial/bindings/numeric-inputs">Numeric inputs (درس Numeric inputs)</a></li><li><a href="../../../../book/svelte-tutorial/bindings/checkbox-inputs">Checkbox inputs (درس Checkbox inputs)</a></li><li><a href="../../../../book/svelte-tutorial/bindings/select-bindings">Select bindings (درس Select bindings)</a></li><li><a href="../../../../book/svelte-tutorial/bindings/group-inputs">Group inputs (درس Group inputs)</a></li><li><a href="../../../../book/svelte-tutorial/bindings/multiple-select-bindings">Select multiple (درس Select multiple)</a></li><li><a href="../../../../book/svelte-tutorial/bindings/textarea-inputs">Textarea inputs (درس Textarea inputs)</a></li><!--]--></ul><h3>الأصناف والأنماط</h3> <ul><!--[--><li><a href="../../../../book/svelte-tutorial/classes-and-styles/index">The class attribute (درس The class attribute)</a></li><li><a href="../../../../book/svelte-tutorial/classes-and-styles/styles">The style directive (درس The style directive)</a></li><li><a href="../../../../book/svelte-tutorial/classes-and-styles/component-styles">Component styles (درس Component styles)</a></li><!--]--></ul><h3>المرفقات</h3> <ul><!--[--><li><a href="../../../../book/svelte-tutorial/attachments/index">The attach tag (درس The attach tag)</a></li><li><a href="../../../../book/svelte-tutorial/attachments/attachment-factories">Attachment factories (درس Attachment factories)</a></li><!--]--></ul><h3>الانتقالات</h3> <ul><!--[--><li><a href="../../../../book/svelte-tutorial/transitions/index">The transition directive (درس The transition directive)</a></li><li><a href="../../../../book/svelte-tutorial/transitions/adding-parameters-to-transitions">Adding parameters (درس Adding parameters)</a></li><li><a href="../../../../book/svelte-tutorial/transitions/in-and-out">In and out (درس In and out)</a></li><li><a href="../../../../book/svelte-tutorial/transitions/custom-css-transitions">Custom CSS transitions (درس Custom CSS transitions)</a></li><li><a href="../../../../book/svelte-tutorial/transitions/custom-js-transitions">Custom JS transitions (درس Custom JS transitions)</a></li><li><a href="../../../../book/svelte-tutorial/transitions/transition-events">Transition events (درس Transition events)</a></li><li><a href="../../../../book/svelte-tutorial/transitions/global-transitions">Global transitions (درس Global transitions)</a></li><li><a href="../../../../book/svelte-tutorial/transitions/key-blocks">Key blocks (درس Key blocks)</a></li><!--]--></ul><h3>التفاعلية المتقدمة</h3> <ul><!--[--><li><a href="../../../../book/svelte-tutorial/adv-advanced-reactivity/index">Raw state (درس Raw state)</a></li><li><a href="../../../../book/svelte-tutorial/adv-advanced-reactivity/reactive-classes">Reactive classes (درس Reactive classes)</a></li><li><a href="../../../../book/svelte-tutorial/adv-advanced-reactivity/getters-and-setters">Getters and setters (درس Getters and setters)</a></li><li><a href="../../../../book/svelte-tutorial/adv-advanced-reactivity/reactive-builtins">Reactive built-ins (درس Reactive built-ins)</a></li><li><a href="../../../../book/svelte-tutorial/adv-advanced-reactivity/stores">Stores (درس Stores)</a></li><!--]--></ul><h3>المقتطفات</h3> <ul><!--[--><li><a href="../../../../book/svelte-tutorial/adv-snippets/index">Snippets and render tags (درس Snippets and render tags)</a></li><li><a href="../../../../book/svelte-tutorial/adv-snippets/passing-snippets">Passing snippets to components (درس Passing snippets to components)</a></li><li><a href="../../../../book/svelte-tutorial/adv-snippets/implicit-snippet-props">Implicit snippet props (درس Implicit snippet props)</a></li><!--]--></ul><h3>الحركة</h3> <ul><!--[--><li><a href="../../../../book/svelte-tutorial/adv-motion/index">Tweened values (درس Tweened values)</a></li><li><a href="../../../../book/svelte-tutorial/adv-motion/springs">Springs (درس Springs)</a></li><!--]--></ul><h3>الربط المتقدم</h3> <ul><!--[--><li><a href="../../../../book/svelte-tutorial/adv-advanced-bindings/index">Contenteditable bindings (درس Contenteditable bindings)</a></li><li><a href="../../../../book/svelte-tutorial/adv-advanced-bindings/each-block-bindings">Each block bindings (درس Each block bindings)</a></li><li><a href="../../../../book/svelte-tutorial/adv-advanced-bindings/media-elements">Media elements (درس Media elements)</a></li><li><a href="../../../../book/svelte-tutorial/adv-advanced-bindings/dimensions">Dimensions (درس Dimensions)</a></li><li><a href="../../../../book/svelte-tutorial/adv-advanced-bindings/bind-this">This (درس This)</a></li><li><a href="../../../../book/svelte-tutorial/adv-advanced-bindings/component-bindings">Component bindings (درس Component bindings)</a></li><li><a href="../../../../book/svelte-tutorial/adv-advanced-bindings/component-this">Binding to component instances (درس Binding to component instances)</a></li><!--]--></ul><h3>الانتقالات المتقدمة</h3> <ul><!--[--><li><a href="../../../../book/svelte-tutorial/adv-advanced-transitions/index">Deferred transitions (درس Deferred transitions)</a></li><li><a href="../../../../book/svelte-tutorial/adv-advanced-transitions/animations">Animations (درس Animations)</a></li><!--]--></ul><h3>السياق</h3> <ul><!--[--><li><a href="../../../../book/svelte-tutorial/adv-context/index">setContext and getContext (درس setContext and getContext)</a></li><!--]--></ul><h3>العناصر الخاصة</h3> <ul><!--[--><li><a href="../../../../book/svelte-tutorial/adv-special-elements/index">&lt;svelte:window> (درس &lt;svelte:window>)</a></li><li><a href="../../../../book/svelte-tutorial/adv-special-elements/svelte-window-bindings">&lt;svelte:window> bindings (درس &lt;svelte:window> bindings)</a></li><li><a href="../../../../book/svelte-tutorial/adv-special-elements/svelte-document">&lt;svelte:document> (درس &lt;svelte:document>)</a></li><li><a href="../../../../book/svelte-tutorial/adv-special-elements/svelte-body">&lt;svelte:body> (درس &lt;svelte:body>)</a></li><li><a href="../../../../book/svelte-tutorial/adv-special-elements/svelte-head">&lt;svelte:head> (درس &lt;svelte:head>)</a></li><li><a href="../../../../book/svelte-tutorial/adv-special-elements/svelte-element">&lt;svelte:element> (درس &lt;svelte:element>)</a></li><li><a href="../../../../book/svelte-tutorial/adv-special-elements/svelte-boundary">&lt;svelte:boundary> (درس &lt;svelte:boundary>)</a></li><!--]--></ul><h3>08-script-module</h3> <ul><!--[--><li><a href="../../../../book/svelte-tutorial/adv-script-module/index">Sharing code (درس Sharing code)</a></li><li><a href="../../../../book/svelte-tutorial/adv-script-module/module-exports">Exports (درس Exports)</a></li><!--]--></ul><h3>09-next-steps</h3> <ul><!--[--><li><a href="../../../../book/svelte-tutorial/adv-next-steps/index">Congratulations! (درس Congratulations!)</a></li><!--]--></ul><h3>xx-currently-unused</h3> <ul><!--[--><li><a href="../../../../book/svelte-tutorial/adv-xx-currently-unused/index">The @debug tag (درس The @debug tag)</a></li><li><a href="../../../../book/svelte-tutorial/adv-xx-currently-unused/svelte-self">&lt;svelte:self> (درس &lt;svelte:self>)</a></li><!--]--></ul><!--]--></aside> <article class="reader-sheet svelte-1s55fxa"><h1 dir="auto">Keyed each blocks (درس Keyed each blocks)</h1> <!--[-1--><!--]--> <!--[0--><nav class="toc-inline" aria-label="في هذا القسم"><p>في هذا القسم</p> <ul><!--[--><li dir="auto"><a href="#what-this-lesson-teaches-ما-الذي-يعلمه-هذا-الدرس">What this lesson teaches (ما الذي يعلمه هذا الدرس)</a></li><li dir="auto"><a href="#exercise-التمرين">Exercise (التمرين)</a></li><li dir="auto"><a href="#references-المراجع">References (المراجع)</a></li><!--]--></ul></nav><!--]--> <!--[-1--><div class="reader-content"><!----><h2 id="what-this-lesson-teaches-ما-الذي-يعلمه-هذا-الدرس" dir="ltr">What this lesson teaches <bdi dir="rtl">(ما الذي يعلمه هذا الدرس)</bdi></h2>
+<p>هذا درس «Keyed each blocks» من الكورس الرسمي، مترجم الشرح والتمرين للعربية مع إبقاء الشيفرة كما هي. اعمل في المحرر الحي أسفل الصفحة: عدّل مكوّن البداية، وشاهد النتيجة فورًا، ثم قارن بحل الكورس الرسمي عند الحاجة. الدرس الأصلي بتفاعله الكامل على <a href="https://svelte.dev/tutorial/svelte/keyed-each-blocks">svelte.dev</a>.</p>
+<h2 id="exercise-التمرين" dir="ltr">Exercise <bdi dir="rtl">(التمرين)</bdi></h2>
+<p>افتح المحرر، وجرّب تغيير النص والقيم والمنطق، واكسر الشيفرة عمدًا مرة لترى رسالة الخطأ، ثم أصلحها. معيار الإتمام: تستطيع إعادة كتابة فكرة الدرس من ذاكرتك في مكوّن جديد داخل مشروع من مشاريعنا.</p>
+<h2 id="references-المراجع" dir="ltr">References <bdi dir="rtl">(المراجع)</bdi></h2>
+<ul>
+<li><a href="https://svelte.dev/tutorial/svelte/keyed-each-blocks">الدرس الرسمي: Keyed each blocks</a></li>
+<li><a href="https://svelte.dev/docs">توثيق Svelte الرسمي</a></li>
+</ul>
+<!----> <!--[0--><!----><section class="lab svelte-2jkcx0" aria-label="محرر Svelte الحي"><div class="bar svelte-2jkcx0"><strong>المحرر الحي</strong> <button type="button" class="svelte-2jkcx0">تشغيل</button> <button type="button" class="svelte-2jkcx0">إعادة البداية</button> <!--[-1--><!--]--> <!--[0--><a href="https://svelte.dev/tutorial/svelte/welcome-to-svelte" target="_blank" rel="noreferrer" class="svelte-2jkcx0">الدرس الرسمي</a><!--]--></div> <textarea dir="ltr" lang="en" aria-label="شيفرة مكوّن Svelte" spellcheck="false" class="svelte-2jkcx0"></textarea> <!--[-1--><!--]--> <iframe title="نتيجة مكوّن Svelte" sandbox="allow-scripts" srcdoc="" class="svelte-2jkcx0"></iframe></section><!----><!--]--> <!--[-1--><!--]--></div><!--]--> <!--[-1--><!--]--> <section class="attribution svelte-1s55fxa" data-attribution="" aria-label="الإسناد والترخيص"><p class="svelte-1s55fxa">فريق Svelte؛ الترجمة العربية: المكتبة العربية لعلوم الحاسوب — MIT للمحتوى الرسمي؛ ترجمة عربية غير تجارية والحقوق محفوظة لفريق Svelte</p> <!--[0--><p class="svelte-1s55fxa"><a href="https://github.com/sveltejs/svelte.dev/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">https://github.com/sveltejs/svelte.dev/blob/main/LICENSE</a></p><!--]--> <p class="svelte-1s55fxa">ترجمة عربية غير رسمية وغير تجارية.</p> <!--[0--><p class="svelte-1s55fxa"><a href="https://svelte.dev/tutorial/svelte/keyed-each-blocks" target="_blank" rel="noopener noreferrer">https://svelte.dev/tutorial/svelte/keyed-each-blocks</a></p><!--]--> <!--[0--><p class="svelte-1s55fxa"><a href="https://svelte.dev/tutorial/svelte/welcome-to-svelte" target="_blank" rel="noopener noreferrer">https://svelte.dev/tutorial/svelte/welcome-to-svelte</a></p><!--]--></section> <div class="prev-next"><!--[0--><a href="../../../../book/svelte-tutorial/logic/each-blocks"><span class="prev-next__label">السابق</span> <span class="prev-next__title"><bdi>Each blocks (درس Each blocks)</bdi></span></a><!--]--> <!--[0--><a href="../../../../book/svelte-tutorial/logic/await-blocks"><span class="prev-next__label">التالي</span> <span class="prev-next__title"><bdi>Await blocks (درس Await blocks)</bdi></span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
+        الفكرية للمؤلفين الأصليين، وكل كتاب يحتفظ بترخيصه الأصلي المذكور في
+        صفحته.</p> <p>المحتوى الأصلي متاح على المواقع والمستودعات المذكورة في كل صفحة كتاب.</p></div> <nav class="press-footer__links" aria-label="روابط التذييل"><a href="../../../../">الكتب</a> <a href="../../../../priority">كورسات الأولوية</a> <a href="../../../../search">البحث</a> <a href="../../../../about">عن المكتبة</a></nav></div></footer><!--]--><!--]--> <!--[-1--><!--]--><!--]-->
+			
+			<script>
+				{
+					__sveltekit_s9ubxx = {
+						base: new URL("../../../..", location).pathname.slice(0, -1),
+						assets: "/arabic-cs-library"
+					};
+
+					const element = document.currentScript.parentElement;
+
+					Promise.all([
+						import("../../../../_app/immutable/entry/start.Bjb9GTbr.js"),
+						import("../../../../_app/immutable/entry/app.BHneyW9Q.js")
+					]).then(([kit, app]) => {
+						kit.start(app, element, {
+							node_ids: [0, 5],
+							data: [null,null],
+							form: null,
+							error: null
+						});
+					});
+				}
+			</script>
+		</div>
+  </body>
+</html>

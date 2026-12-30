@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0f1215" media="(prefers-color-scheme: dark)" />
+
+    <!-- Fonts are served from this site: no third-party request, no blocked-CDN
+         failure, and the arabic subset arrives with the first paint. -->
+    <link rel="stylesheet" href="../../../../fonts/fonts.css" />
+    <link
+      rel="preload"
+      href="../../../../fonts/plex-arabic-400-arabic.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="preload"
+      href="../../../../fonts/plex-arabic-700-arabic.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin="anonymous"
+    />
+
+    <script>
+      (function () {
+        try {
+          var theme = localStorage.getItem('theme');
+          if (theme === 'dark') {
+            document.documentElement.dataset.theme = 'dark';
+          }
+          var prefsRaw = localStorage.getItem('arabic-cs-library:reader-prefs');
+          if (prefsRaw) {
+            var prefs = JSON.parse(prefsRaw);
+            // The naskh face is the default; only an explicit "sans" preference
+            // switches the reading column to the UI face.
+            if (prefs && prefs.font === 'sans') {
+              document.documentElement.dataset.readingFont = 'sans';
+            }
+            if (prefs && (prefs.size === 'sm' || prefs.size === 'lg')) {
+              document.documentElement.dataset.readingSize = prefs.size;
+            }
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
+    <link rel="stylesheet" href="../../../../quiz/arabic-quiz.css" />
+    <script src="../../../../quiz/arabic-quiz.js" defer></script>
+    <!-- مسوّدة لكل تمرين: practice/arabic-practice.css و practice/arabic-practice.js -->
+    <link rel="stylesheet" href="../../../../practice/arabic-practice.css" />
+    <script src="../../../../practice/arabic-practice.js" defer></script>
+    <link href="../../../../_app/immutable/entry/start.Bjb9GTbr.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BlVXNvb6.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BNltzqTl.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DGPp6gBX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DKrb0hpb.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.BHneyW9Q.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/ByLADYRu.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DTmeCVzM.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/fphK6WqU.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.Dts1g9Vv.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/D3Gvmn3d.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/XJhMF79h.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Px9fJiXG.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B8pga4Iy.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/D-eaVb5R.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dv-rFSsX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.BANPDftM.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BbZk3gR1.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CJ45h1Qe.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DrwhBsJm.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/guPImO4f.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BOns-p-B.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Bs7-tPtO.js" rel="modulepreload">
+		<!--12qhfyh--><meta name="description" content="ترجمات عربية كاملة لكتب علوم الحاسوب: الخوارزميات وبنى البيانات والأنظمة والشبكات وقواعد البيانات ولغات البرمجة، تُقرأ من المتصفّح."/><!----><!--1s55fxa--><meta name="description" content="Data modeling (نمذجة البيانات والعلاقات) — نمذجة البيانات والعلاقات"/><!----><title>Data modeling (نمذجة البيانات والعلاقات) | أساسيات هندسة قواعد البيانات — حسين ناصر</title>
+		<link href="../../../../_app/immutable/assets/0.Bx9yqvlZ.css" rel="stylesheet">
+		<link href="../../../../_app/immutable/assets/5.V6qMN6Zz.css" rel="stylesheet">
+  </head>
+  <body data-sveltekit-preload-data="hover">
+    <div style="display: contents"><!--[--><!--[0--><!--[--><a class="skip-link" href="#main">الانتقال إلى المحتوى</a> <header class="press-header"><div class="press-header__rule"></div> <div class="container press-header__inner"><a class="press-mark" href="../../../../"><span class="press-mark__name">المكتبة العربية</span> <span class="press-mark__desk">لعلوم الحاسوب</span></a> <form class="header-search" method="get" action="../../../../search" role="search"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"></circle><path d="M15 15l5 5"></path></svg> <input type="search" name="q" placeholder="ابحث في الكتب والأقسام…" value="" aria-label="البحث في المكتبة"/></form> <nav class="press-nav" aria-label="التنقل"><!--[--><a href="../../../../">الكتب</a><a href="../../../../priority">كورسات الأولوية</a><a href="../../../../about">عن المكتبة</a><!--]--> <a href="../../../../search">البحث</a></nav> <button class="press-nav theme-toggle" aria-label="تبديل السمة" title="تبديل السمة"><!--[-1--><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"></path></svg><!--]--></button> <button class="press-nav press-menu-toggle" aria-label="فتح القائمة" aria-expanded="false"><!--[-1--><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"></path></svg><!--]--></button></div></header> <main id="main"><!--[--><div class="reader-bar"><div class="container reader-bar__inner"><a class="reader-bar__book" href="../../../../book/hussein-databases">أساسيات هندسة قواعد البيانات — حسين ناصر</a> <span class="reader-bar__chapter">› نمذجة البيانات والعلاقات</span> <button class="reader-tool contents-toggle svelte-1s55fxa" aria-expanded="false" aria-controls="tour-reader-toc">فهرس الكتاب</button> <span class="reader-bar__spacer"></span> <span class="reader-tool reader-tool__count" dir="ltr" aria-label="الفصل 1 من 8">1 / 8</span> <button class="reader-tool"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10v16l-5-4-5 4z"></path></svg> احفظ</button> <!--[-1--><!--]--> <!--[0--><a class="reader-tool" href="../../../../book/hussein-databases/storage/index">التالي</a><!--]--></div> <div class="reader-progress" style="--progress:0"></div></div> <div class="container reader-layout svelte-1s55fxa"><aside id="tour-reader-toc" class="reader-aside svelte-1s55fxa" aria-label="فهرس الكتاب"><button class="reader-tool contents-close svelte-1s55fxa">إغلاق الفهرس</button> <p class="reader-aside__title">فهرس الكتاب</p> <!--[--><h3 class="active-chapter">نمذجة البيانات والعلاقات</h3> <ul><!--[--><li><a href="../../../../book/hussein-databases/modeling/index" class="active">Data modeling (نمذجة البيانات والعلاقات)</a></li><!--]--></ul><h3>محركات التخزين والصفحات</h3> <ul><!--[--><li><a href="../../../../book/hussein-databases/storage/index">Storage engines (محركات التخزين والصفحات)</a></li><!--]--></ul><h3>الفهارس وخطط التنفيذ</h3> <ul><!--[--><li><a href="../../../../book/hussein-databases/indexes/index">Indexes and query plans (الفهارس وخطط التنفيذ)</a></li><!--]--></ul><h3>المعاملات وACID والعزل</h3> <ul><!--[--><li><a href="../../../../book/hussein-databases/transactions/index">Transactions and isolation (المعاملات وACID والعزل)</a></li><!--]--></ul><h3>التزامن والقفل والسباقات</h3> <ul><!--[--><li><a href="../../../../book/hussein-databases/concurrency/index">Concurrency and locking (التزامن والقفل والسباقات)</a></li><!--]--></ul><h3>التكرار والتقسيم والتوسع</h3> <ul><!--[--><li><a href="../../../../book/hussein-databases/replication/index">Replication and sharding (التكرار والتقسيم والتوسع)</a></li><!--]--></ul><h3>تجميع الاتصالات والأداء</h3> <ul><!--[--><li><a href="../../../../book/hussein-databases/pooling/index">Connection pooling (تجميع الاتصالات والأداء)</a></li><!--]--></ul><h3>الترحيلات والنسخ الاحتياطي</h3> <ul><!--[--><li><a href="../../../../book/hussein-databases/migrations/index">Migrations and backups (الترحيلات والنسخ الاحتياطي)</a></li><!--]--></ul><!--]--></aside> <article class="reader-sheet svelte-1s55fxa"><h1 dir="auto">Data modeling (نمذجة البيانات والعلاقات)</h1> <!--[-1--><!--]--> <!--[0--><nav class="toc-inline" aria-label="في هذا القسم"><p>في هذا القسم</p> <ul><!--[--><li dir="auto"><a href="#what-you-will-learn-ما-الذي-ستتعلمه">What you will learn (ما الذي ستتعلمه)</a></li><li dir="auto"><a href="#core-concepts-المفاهيم-الأساسية">Core concepts (المفاهيم الأساسية)</a></li><li dir="auto"><a href="#how-it-connects-to-the-library-صلته-بالمكتبة">How it connects to the library (صلته بالمكتبة)</a></li><li dir="auto"><a href="#practice-التطبيق-العملي">Practice (التطبيق العملي)</a></li><li dir="auto"><a href="#completion-check-معيار-الإتمام">Completion check (معيار الإتمام)</a></li><li dir="auto"><a href="#references-المراجع">References (المراجع)</a></li><!--]--></ul></nav><!--]--> <!--[-1--><div class="reader-content"><!----><h2 id="what-you-will-learn-ما-الذي-ستتعلمه" dir="ltr">What you will learn <bdi dir="rtl">(ما الذي ستتعلمه)</bdi></h2>
+<p>هذا الدرس شرحٌ عربيٌّ مؤلَّف عن منهج «أساسيات هندسة قواعد البيانات — حسين ناصر» في مصدره الخارجي، لا نسخٌ لمحتواه المدفوع. محوره: الكيانات والعلاقات والتطبيع، متى نكسر التطبيع. الهدف أن تخرج قادرًا على شرح كل مفهوم بمثال من مشاريعنا، لا أن تحفظ تعريفاته.</p>
+<h2 id="core-concepts-المفاهيم-الأساسية" dir="ltr">Core concepts <bdi dir="rtl">(المفاهيم الأساسية)</bdi></h2>
+<ul>
+<li><strong>الكيانات والعلاقات والتطبيع</strong>: افهمه بسؤالين: ما المشكلة التي يحلها؟ وما كلفته أو مقايضته؟ ثم اربطه بموضع ظهوره في ستاكنا (SvelteKit وHono وoRPC وDrizzle وD1 وCloudflare).</li>
+<li><strong>متى نكسر التطبيع</strong>: افهمه بسؤالين: ما المشكلة التي يحلها؟ وما كلفته أو مقايضته؟ ثم اربطه بموضع ظهوره في ستاكنا (SvelteKit وHono وoRPC وDrizzle وD1 وCloudflare).</li>
+</ul>
+<h2 id="how-it-connects-to-the-library-صلته-بالمكتبة" dir="ltr">How it connects to the library <bdi dir="rtl">(صلته بالمكتبة)</bdi></h2>
+<p>يُقرأ هذا الدرس مع كتاب المكتبة المرتبط به في صفحة الأولوية، ويُطبَّق فورًا على مشروع حي من مشاريعنا (موعد أو نور أو وصل أو مساحة أو فاتورتي). القاعدة: لا درس بلا تطبيق في نفس الأسبوع.</p>
+<h2 id="practice-التطبيق-العملي" dir="ltr">Practice <bdi dir="rtl">(التطبيق العملي)</bdi></h2>
+<p>نمذج مؤسسات موعد وخدماتها وحجوزاتها. وثّق النتيجة بأرقام أو لقطة أو اختبار، فهذا ما يميّز مرشحًا في مقابلة وظيفة: قرار حقيقي وقياس حقيقي.</p>
+<h2 id="completion-check-معيار-الإتمام" dir="ltr">Completion check <bdi dir="rtl">(معيار الإتمام)</bdi></h2>
+<p>تستطيع شرح مفاهيم الدرس بصوتك في خمس دقائق، وتطبيقك العملي منشور أو مدمج، وتستطيع الإجابة عن: ماذا ينكسر لو حذفنا هذا المفهوم من النظام؟</p>
+<h2 id="references-المراجع" dir="ltr">References <bdi dir="rtl">(المراجع)</bdi></h2>
+<ul>
+<li><a href="https://databases.win">المصدر الخارجي: Fundamentals of Database Engineering</a></li>
+</ul>
+<!----> <!--[-1--><!--]--> <!--[-1--><!--]--></div><!--]--> <!--[-1--><!--]--> <section class="attribution svelte-1s55fxa" data-attribution="" aria-label="الإسناد والترخيص"><p class="svelte-1s55fxa">حسين ناصر؛ الشرح العربي: المكتبة العربية لعلوم الحاسوب — شرح عربي مؤلَّف عن منهج المصدر، غير تجاري؛ جميع الحقوق في العمل الأصلي محفوظة لصاحبه</p> <!--[0--><p class="svelte-1s55fxa"><a href="https://databases.win" target="_blank" rel="noopener noreferrer">https://databases.win</a></p><!--]--> <p class="svelte-1s55fxa">ترجمة عربية غير رسمية وغير تجارية.</p> <!--[0--><p class="svelte-1s55fxa"><a href="https://databases.win" target="_blank" rel="noopener noreferrer">https://databases.win</a></p><!--]--> <!--[-1--><!--]--></section> <div class="prev-next"><!--[-1--><a href="../../../../book/hussein-databases"><span class="prev-next__label">العودة</span> <span class="prev-next__title">فهرس الكتاب</span></a><!--]--> <!--[0--><a href="../../../../book/hussein-databases/storage/index"><span class="prev-next__label">التالي</span> <span class="prev-next__title"><bdi>Storage engines (محركات التخزين والصفحات)</bdi></span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
+        الفكرية للمؤلفين الأصليين، وكل كتاب يحتفظ بترخيصه الأصلي المذكور في
+        صفحته.</p> <p>المحتوى الأصلي متاح على المواقع والمستودعات المذكورة في كل صفحة كتاب.</p></div> <nav class="press-footer__links" aria-label="روابط التذييل"><a href="../../../../">الكتب</a> <a href="../../../../priority">كورسات الأولوية</a> <a href="../../../../search">البحث</a> <a href="../../../../about">عن المكتبة</a></nav></div></footer><!--]--><!--]--> <!--[-1--><!--]--><!--]-->
+			
+			<script>
+				{
+					__sveltekit_s9ubxx = {
+						base: new URL("../../../..", location).pathname.slice(0, -1),
+						assets: "/arabic-cs-library"
+					};
+
+					const element = document.currentScript.parentElement;
+
+					Promise.all([
+						import("../../../../_app/immutable/entry/start.Bjb9GTbr.js"),
+						import("../../../../_app/immutable/entry/app.BHneyW9Q.js")
+					]).then(([kit, app]) => {
+						kit.start(app, element, {
+							node_ids: [0, 5],
+							data: [null,null],
+							form: null,
+							error: null
+						});
+					});
+				}
+			</script>
+		</div>
+  </body>
+</html>

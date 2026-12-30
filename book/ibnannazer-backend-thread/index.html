@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0f1215" media="(prefers-color-scheme: dark)" />
+
+    <!-- Fonts are served from this site: no third-party request, no blocked-CDN
+         failure, and the arabic subset arrives with the first paint. -->
+    <link rel="stylesheet" href="../../fonts/fonts.css" />
+    <link
+      rel="preload"
+      href="../../fonts/plex-arabic-400-arabic.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="preload"
+      href="../../fonts/plex-arabic-700-arabic.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin="anonymous"
+    />
+
+    <script>
+      (function () {
+        try {
+          var theme = localStorage.getItem('theme');
+          if (theme === 'dark') {
+            document.documentElement.dataset.theme = 'dark';
+          }
+          var prefsRaw = localStorage.getItem('arabic-cs-library:reader-prefs');
+          if (prefsRaw) {
+            var prefs = JSON.parse(prefsRaw);
+            // The naskh face is the default; only an explicit "sans" preference
+            // switches the reading column to the UI face.
+            if (prefs && prefs.font === 'sans') {
+              document.documentElement.dataset.readingFont = 'sans';
+            }
+            if (prefs && (prefs.size === 'sm' || prefs.size === 'lg')) {
+              document.documentElement.dataset.readingSize = prefs.size;
+            }
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <!-- أسئلة قصيرة بعد كل درس: quiz/arabic-quiz.css و quiz/arabic-quiz.js -->
+    <link rel="stylesheet" href="../../quiz/arabic-quiz.css" />
+    <script src="../../quiz/arabic-quiz.js" defer></script>
+    <!-- مسوّدة لكل تمرين: practice/arabic-practice.css و practice/arabic-practice.js -->
+    <link rel="stylesheet" href="../../practice/arabic-practice.css" />
+    <script src="../../practice/arabic-practice.js" defer></script>
+    <link href="../../_app/immutable/entry/start.Bjb9GTbr.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/BlVXNvb6.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/BNltzqTl.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/DGPp6gBX.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/DKrb0hpb.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
+		<link href="../../_app/immutable/entry/app.BHneyW9Q.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/ByLADYRu.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/DTmeCVzM.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/fphK6WqU.js" rel="modulepreload">
+		<link href="../../_app/immutable/nodes/0.Dts1g9Vv.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/D3Gvmn3d.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/XJhMF79h.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/Px9fJiXG.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/B8pga4Iy.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/D-eaVb5R.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/Dv-rFSsX.js" rel="modulepreload">
+		<link href="../../_app/immutable/nodes/4.BP_jMmtj.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/BbZk3gR1.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/DrwhBsJm.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/qGgQZjZm.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/BOns-p-B.js" rel="modulepreload">
+		<!--12qhfyh--><meta name="description" content="ترجمات عربية كاملة لكتب علوم الحاسوب: الخوارزميات وبنى البيانات والأنظمة والشبكات وقواعد البيانات ولغات البرمجة، تُقرأ من المتصفّح."/><!----><!--ohiipa--><meta name="description" content="خريطة مفاهيم الباك إند كاملة في كتاب: اهتمامات عابرة للمشاريع، واهتمامات المجال، وفهم الفريم وورك من الداخل، مرتبة دروسًا تطبق على ستاكنا."/><!----><title>الرسالة السباكية: إرشاد المبتدي وتذكرة المنتهي — ابن الناظر | The Backend Thread by Ibn al-Nazer</title>
+		<link href="../../_app/immutable/assets/0.Bx9yqvlZ.css" rel="stylesheet">
+  </head>
+  <body data-sveltekit-preload-data="hover">
+    <div style="display: contents"><!--[--><!--[0--><!--[--><a class="skip-link" href="#main">الانتقال إلى المحتوى</a> <header class="press-header"><div class="press-header__rule"></div> <div class="container press-header__inner"><a class="press-mark" href="../../"><span class="press-mark__name">المكتبة العربية</span> <span class="press-mark__desk">لعلوم الحاسوب</span></a> <form class="header-search" method="get" action="../../search" role="search"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"></circle><path d="M15 15l5 5"></path></svg> <input type="search" name="q" placeholder="ابحث في الكتب والأقسام…" value="" aria-label="البحث في المكتبة"/></form> <nav class="press-nav" aria-label="التنقل"><!--[--><a href="../../">الكتب</a><a href="../../priority">كورسات الأولوية</a><a href="../../about">عن المكتبة</a><!--]--> <a href="../../search">البحث</a></nav> <button class="press-nav theme-toggle" aria-label="تبديل السمة" title="تبديل السمة"><!--[-1--><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"></path></svg><!--]--></button> <button class="press-nav press-menu-toggle" aria-label="فتح القائمة" aria-expanded="false"><!--[-1--><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"></path></svg><!--]--></button></div></header> <main id="main"><!--[--><section class="book-head"><div class="container book-head__layout"><div class="book-cover" style="--book-cloth:#3d3352" aria-hidden="true"><span class="book-cover__title">الرسالة السباكية: إرشاد المبتدي وتذكرة المنتهي — ابن الناظر</span> <!--[0--><span class="book-cover__pages">6 صفحات</span><!--]--></div> <div><p class="book-head__meta">The Backend Thread by Ibn al-Nazer · ابن الناظر؛ الشرح العربي: المكتبة العربية لعلوم الحاسوب</p> <h1 class="book-head__title">الرسالة السباكية: إرشاد المبتدي وتذكرة المنتهي — ابن الناظر</h1> <p class="book-head__lead">خريطة مفاهيم الباك إند كاملة في كتاب: اهتمامات عابرة للمشاريع، واهتمامات المجال، وفهم الفريم وورك من الداخل، مرتبة دروسًا تطبق على ستاكنا.</p> <div class="book-facts"><div><span class="book-fact__label">الحالة</span> <span class="book-fact__value">مترجم بالكامل</span></div> <!--[0--><div><span class="book-fact__label">الصفحات</span> <span class="book-fact__value">6</span></div><!--]--> <!--[0--><div><span class="book-fact__label">الأقسام</span> <span class="book-fact__value">6</span></div><!--]--> <!--[0--><div><span class="book-fact__label">من خارطة التعلّم</span> <span class="book-fact__value">تطوير الويب الكامل</span></div><!--]--> <!--[0--><div><span class="book-fact__label">الترخيص</span> <span class="book-fact__value"><!--[0--><a href="https://x.com/ibnannazer/status/2002940774183301459" target="_blank" rel="noopener noreferrer">شرح عربي مؤلَّف عن منهج المصدر، غير تجاري؛ جميع الحقوق في العمل الأصلي محفوظة لصاحبه</a><!--]--></span></div><!--]--> <!--[-1--><!--]--></div> <!--[-1--><!--]--> <div class="book-actions"><!--[0--><!--[-1--><a class="button" href="../../book/ibnannazer-backend-thread/cross-cutting-1/index">ابدأ القراءة</a><!--]--><!--]--> <!--[-1--><!--]--> <!--[0--><a class="button button--quiet" href="https://x.com/ibnannazer/status/2002940774183301459" target="_blank" rel="noopener noreferrer">المصدر الأصلي</a><!--]--></div> <!--[-1--><!--]--> <!--[-1--><!--]--> <!--[0--><p class="sheet-note">ثريد على X · مجاني. شرح عربي مؤلَّف عن المنهج؛ المحتوى الأصلي عند صاحبه والحقوق محفوظة له، والاستخدام غير تجاري.</p><!--]--> <!--[-1--><!--]--> <section class="aside-card" data-book-credit=""><h2>الإسناد</h2> <ul><li>ابن الناظر؛ الشرح العربي: المكتبة العربية لعلوم الحاسوب</li> <!--[1--><li>شرح عربي مؤلَّف عن منهج المصدر، غير تجاري؛ جميع الحقوق في العمل الأصلي محفوظة لصاحبه</li><!--]--> <li>ترجمة عربية غير رسمية وغير تجارية.</li> <!--[--><!--]--></ul></section><!----></div></div></section> <!--[0--><div class="container book-body"><div><ul class="toc-list"><!--[--><li class="toc-chapter"><div class="toc-chapter__head"><h2 class="toc-chapter__title">الاهتمامات العابرة: الهيكل والمصادقة والبيانات</h2> <span class="toc-chapter__count">01</span></div> <ul class="toc-sections"><!--[--><li><a href="../../book/ibnannazer-backend-thread/cross-cutting-1/index"><span class="toc-sections__num">01</span> <span><bdi>Cross-cutting I (الاهتمامات العابرة: الهيكل والمصادقة والبيانات)</bdi></span></a></li><!--]--></ul></li><li class="toc-chapter"><div class="toc-chapter__head"><h2 class="toc-chapter__title">الاهتمامات العابرة: التشغيل والأداء</h2> <span class="toc-chapter__count">01</span></div> <ul class="toc-sections"><!--[--><li><a href="../../book/ibnannazer-backend-thread/cross-cutting-2/index"><span class="toc-sections__num">01</span> <span><bdi>Cross-cutting II (الاهتمامات العابرة: التشغيل والأداء)</bdi></span></a></li><!--]--></ul></li><li class="toc-chapter"><div class="toc-chapter__head"><h2 class="toc-chapter__title">الاهتمامات العابرة: الواجهات والتوسع</h2> <span class="toc-chapter__count">01</span></div> <ul class="toc-sections"><!--[--><li><a href="../../book/ibnannazer-backend-thread/cross-cutting-3/index"><span class="toc-sections__num">01</span> <span><bdi>Cross-cutting III (الاهتمامات العابرة: الواجهات والتوسع)</bdi></span></a></li><!--]--></ul></li><li class="toc-chapter"><div class="toc-chapter__head"><h2 class="toc-chapter__title">اهتمامات المجال</h2> <span class="toc-chapter__count">01</span></div> <ul class="toc-sections"><!--[--><li><a href="../../book/ibnannazer-backend-thread/domain/index"><span class="toc-sections__num">01</span> <span><bdi>Domain concerns (اهتمامات المجال)</bdi></span></a></li><!--]--></ul></li><li class="toc-chapter"><div class="toc-chapter__head"><h2 class="toc-chapter__title">فهم الفريم وورك من الداخل</h2> <span class="toc-chapter__count">01</span></div> <ul class="toc-sections"><!--[--><li><a href="../../book/ibnannazer-backend-thread/framework-internals/index"><span class="toc-sections__num">01</span> <span><bdi>Framework internals (فهم الفريم وورك من الداخل)</bdi></span></a></li><!--]--></ul></li><li class="toc-chapter"><div class="toc-chapter__head"><h2 class="toc-chapter__title">مصادر الرسالة</h2> <span class="toc-chapter__count">01</span></div> <ul class="toc-sections"><!--[--><li><a href="../../book/ibnannazer-backend-thread/sources/index"><span class="toc-sections__num">01</span> <span><bdi>Thread sources (مصادر الرسالة)</bdi></span></a></li><!--]--></ul></li><!--]--></ul></div> <aside class="book-aside"><!--[0--><section class="aside-card"><h2>من المرحلة نفسها</h2> <ul><!--[--><li><a href="../../book/patterns-dev">أنماط تصميم تطبيقات الويب</a></li><li><a href="../../book/ahastack">مجموعة AHA: Astro وhtmx وAlpine</a></li><li><a href="../../book/fullstack-open-ar">Full Stack open — النسخة العربية</a></li><li><a href="../../book/frontend-architecture">أساسيات معمارية الواجهات الأمامية</a></li><li><a href="../../book/webdev-learn-ar">معمل التعلّم: تعلّم تطوير الويب</a></li><!--]--></ul></section><!--]--> <!--[-1--><!--]--> <section class="aside-card" data-book-credit=""><h2>الإسناد</h2> <ul><li>ابن الناظر؛ الشرح العربي: المكتبة العربية لعلوم الحاسوب</li> <!--[1--><li>شرح عربي مؤلَّف عن منهج المصدر، غير تجاري؛ جميع الحقوق في العمل الأصلي محفوظة لصاحبه</li><!--]--> <li>ترجمة عربية غير رسمية وغير تجارية.</li> <!--[--><!--]--></ul></section><!----></aside></div><!--]--><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
+        الفكرية للمؤلفين الأصليين، وكل كتاب يحتفظ بترخيصه الأصلي المذكور في
+        صفحته.</p> <p>المحتوى الأصلي متاح على المواقع والمستودعات المذكورة في كل صفحة كتاب.</p></div> <nav class="press-footer__links" aria-label="روابط التذييل"><a href="../../">الكتب</a> <a href="../../priority">كورسات الأولوية</a> <a href="../../search">البحث</a> <a href="../../about">عن المكتبة</a></nav></div></footer><!--]--><!--]--> <!--[-1--><!--]--><!--]-->
+			
+			<script>
+				{
+					__sveltekit_s9ubxx = {
+						base: new URL("../..", location).pathname.slice(0, -1),
+						assets: "/arabic-cs-library"
+					};
+
+					const element = document.currentScript.parentElement;
+
+					Promise.all([
+						import("../../_app/immutable/entry/start.Bjb9GTbr.js"),
+						import("../../_app/immutable/entry/app.BHneyW9Q.js")
+					]).then(([kit, app]) => {
+						kit.start(app, element, {
+							node_ids: [0, 4],
+							data: [null,null],
+							form: null,
+							error: null
+						});
+					});
+				}
+			</script>
+		</div>
+  </body>
+</html>
