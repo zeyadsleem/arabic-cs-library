@@ -1521,6 +1521,65 @@ html[dir='ltr'] .press-header__rule {
   font-size: var(--text-2xl);
 }
 
+.stage__body {
+  min-width: 0;
+}
+
+.steps {
+  display: grid;
+  gap: var(--space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: step;
+}
+
+.step {
+  min-width: 0;
+  padding: var(--space-4) var(--space-5);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  background: var(--surface);
+}
+
+.step__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--space-1) var(--space-3);
+  min-width: 0;
+}
+
+.step__book {
+  color: var(--ink);
+  font-size: var(--text-m);
+  font-weight: 700;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.step__en {
+  color: var(--ink-3);
+  font-family: var(--font-mono);
+  font-size: var(--text-3xs);
+  unicode-bidi: isolate;
+}
+
+.step__meta {
+  color: var(--ink-3);
+  font-size: var(--text-3xs);
+  font-variant-numeric: tabular-nums;
+}
+
+.step__do {
+  max-width: 68ch;
+  margin: var(--space-2) 0 0;
+  color: var(--ink-2);
+  font-size: var(--text-s);
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+}
+
 .stage__description {
   max-width: 68ch;
   margin: var(--space-2) 0 var(--space-5);

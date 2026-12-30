@@ -27,9 +27,10 @@
 </section>
 
 <div class="container path">
-  {#each priorityStages as stage}
+  {#each priorityStages as stage, index}
     <section class="stage" id={stage.id}>
-      <div>
+      <div class="stage__num" aria-hidden="true">{String(index + 1).padStart(2, '0')}</div>
+      <div class="stage__body">
         <h2 class="stage__title">{stage.title}</h2>
         <p class="stage__description">{stage.why}</p>
         {#if stage.jobReq}<p class="stage__description"><strong>من إعلانات الوظائف:</strong> {stage.jobReq}</p>{/if}
