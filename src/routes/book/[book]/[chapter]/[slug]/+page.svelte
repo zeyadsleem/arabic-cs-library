@@ -314,7 +314,10 @@
         <p><a href={book.licenseUrl} target="_blank" rel="noopener noreferrer">{book.licenseUrl}</a></p>
       {/if}
       <p>ترجمة عربية غير رسمية وغير تجارية.</p>
-      {#if book.sourceUrl}
+      {#if content?.source}
+        <p><a href={content.source} target="_blank" rel="noopener noreferrer">{content.source}</a></p>
+      {/if}
+      {#if book.sourceUrl && book.sourceUrl !== content?.source}
         <p><a href={book.sourceUrl} target="_blank" rel="noopener noreferrer">{book.sourceUrl}</a></p>
       {/if}
     </section>
